@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 «Özəl tibb fəaliyyəti haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 2000-ci il 6 mart tarixli 296 nömrəli Fərmanının 1-ci bəndinin 5-ci abzasının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Özəl tibbi praktika ilə məşğul olmaq üçün zəruri olan tibbi iş stajı həkimlər üçün — 5 ildən, orta tibb işçiləri üçün isə 3 ildən az olmayaraq müəyyən edilsin.
-2. «Özəl tibbi praktika ilə məşğul olmaq üçün müvafiq sertifikat alınması Qaydası» təsdiq edilsin (əlavə olunur).
+2. «Özəl tibbi praktika ilə məşğul olmaq üçün müvafiq sertifikat alınması Qaydası» təsdiq edilsin (əlavə olunur).[^1]
 3. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 7 noyabr 2001-ci il
@@ -27,3 +27,8 @@ Sertifikat Azərbaycan Respublikasının səhiyyə naziri (o olmadıqda müavini
 12. Sertifikat 5 il müddətinə verilir.
 Sertifikatın qüvvədə olma müddətinin uzadılması onun verilməsi üçün müəyyən olunmuş qaydada həyata keçirilir.
 Müddəti bitmiş sertifikat etibarsız sayılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1 sentyabr 2004-cü il tarixli 119 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 9, maddə 737)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: Azərbaycan Respublikası Nazirlər Kabinetinin 1 sentyabr 2004-cü il tarixli 119 nömrəli qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 7 noyabr tarixli 177 nömrəli qərarının adından "və müvafiq sertifikat alınması" sözləri və 2-ci bəndi çıxarılmışdır.
