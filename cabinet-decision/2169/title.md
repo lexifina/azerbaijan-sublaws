@@ -1,0 +1,8 @@
+Azərbaycan Respublikasının keçmiş Dövlət Elm və Texnika Komitəsinin nəzdində olmuş Gəncə Elm və Texnika Mərkəzinin ləğv edilməsi və Azərbaycan Respublikası Nazirlər Kabinetinin "Gəncə Elmi-Texniki İnformasiya və Təbliğat Mərkəzinin bazasında Gəncə Elm və Texnika Mərkəzinin yaradılması haqqında" 1998-ci il 16 iyun tarixli 132 nömrəli və "Naxçıvan Sahələrarası Ərazi Elmi-Texniki və Təbliğat Mərkəzinin bazasında Naxçıvan Elm və Texnika Mərkəzinin yaradılması haqqında" 1999-cu il 22 yanvar tarixli 9 nömrəli qərarlarının qüvvədən düşmüş hesab edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyinin yaradılması haqqında" Azərbaycan Respublikası Prezidentinin 2001-ci il 27 dekabr tarixli 623 nömrəli Fərmanına uyğun olaraq Azərbaycan Respublikası Dövlət Elm və Texnika Komitəsinin ləğv edilməsi ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikasının keçmiş Dövlət Elm və Texnika Komitəsinin nəzdində olmuş Gəncə Elm və Texnika Mərkəzi ləğv edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin "Gəncə Elmi-Texniki İnformasiya və Təbliğat Mərkəzinin bazasında Gəncə Elm və Texnika Mərkəzinin yaradılması haqqında" 1998-ci il 6 iyun tarixli 132 nömrəli və "Naxçıvan Sahələrarası Ərazi Elmi-Texniki və Təbliğat Mərkəzinin bazasında Naxçıvan Elm və Texnika Mərkəzinin yaradılması haqqında" 1999-cu il 22 yanvar tarixli 9 nömrəli qərarları (3-cü bəndləri istisna olmaqla) qüvvədən düşmüş hesab edilsin.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 14 aprel 2003-cü il № 48
