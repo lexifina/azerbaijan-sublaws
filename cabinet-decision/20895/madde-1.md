@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər qarşılıqlı fayda əsasında mövcud ixtisaslaşmanı, habelə sahə səviyyəli xidmətlərin göstərilməsi, məhsulun istehsalı, işlənib hazırlanması və satılması sahəsində müəssisələr və təşkilatlar arasında istehsalat və elmi-texniki kooperasiyanı, o cümlədən bunun üçün tələb olunan xammalın, materialların, komplektləşdirici məmulatların, yarımfabrikatların göndərilməsi ilə bağlı kooperasiya əlaqələrini qoruyub saxlamağı öhdələrinə götürürlər.
