@@ -1,0 +1,23 @@
+“Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+“Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+1.1. qüvvədə olan qanunvericilik aktlarının “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. həmin Qanunun 15.2-ci maddəsində nəzərdə tutulan müvafiq icra hakimiyyəti orqanlarının fövqəladə vəziyyət rejiminin təmin olunmasında iştirak etmiş əməkdaşlarının, hərbi qulluqçularının, eləcə də digər şəxslərin qeydiyyata alınması qaydasını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanunun 20.1-ci maddəsində nəzərdə tutulan fövqəladə vəziyyətin tətbiqinə səbəb olmuş şəraitin aradan qaldırılması ilə əlaqədar dövlət tərəfindən cəlb olunan ehtiyatların həcmi aparılan işlərin maliyyələşdirilməsinin və maddi-texniki təminatının ölçüləri və qaydasını, o cümlədən fövqəladə vəziyyətin tətbiqinə səbəb olmuş şərait nəticəsində zərər çəkmiş vətəndaşlara sosial ödənişlərin və kompensasiyaların, eləcə də fövqəladə vəziyyət şəraitində tətbiq olunan digər tədbirlərin görülməsi ilə əlaqədar sakinlərin müvəqqəti olaraq təhlükəsiz rayonlara köçürülməsi tədbirlərinin maliyyələşdirilməsi qaydasını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.5. həmin Qanunun 22.1-ci maddəsində nəzərdə tutulan qəza-xilasetmə və digər təxirəsalınmaz işlərin yerinə yetirilməsi və təmin edilməsi üçün səfərbər olunmuş şəxslərə əməyə görə ödəniş verilməsi qaydalarını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.6. həmin Qanunun 22.2-ci maddəsində nəzərdə tutulan fövqəladə vəziyyətin tətbiqi üçün əsas olmuş hallar nəticəsində və ya həmin halların, yaxud onların nəticələrinin aradan qaldırılması üçün müvafiq tədbirlərin tətbiq edilməsi ilə əlaqədar zərər çəkmiş şəxslərə yaşayış yerlərinin verilməsi, dəymiş maddi zərərin ödənilməsi, işə düzəlmək üçün yardım və digər zəruri köməklik göstərilməsi qaydasını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.7. həmin Qanunun 22.3-cü maddəsində nəzərdə tutulan əmlak və resursları sərf olunan təşkilatlara dəymiş zərərin ödənilməsi qaydası və məbləğini müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.8. həmin Qanunun 1-ci, 2-ci, 8.0.1-ci maddələrində, 10-cu maddənin adında və mətnində, 11-ci, 12.1-ci, 12.2-ci, 13.2.1-ci, 13.3-cü, 13.5-ci, 15.1-ci, 16.0-cı, 17.2-ci, 18.3-cü, 21.1-ci və 28-ci maddələrində nəzərdə tutulan ”müvafiq icra hakimiyyəti orqanları”nın və 12.2.5-ci maddəsində nəzərdə tutulan ”müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini həyata keçirən icra hakimiyyəti orqanları barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.9. həmin Qanunun pozulmasına görə məsuliyyət növlərini müəyyən edən normativ hüquqi aktın layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.10. öz səlahiyyətləri daxilində ”Fövqəladə vəziyyət haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki:
+2.1. “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun 4.1-ci, 5.1-ci, 7-ci, 8.0-cı, 12.1-ci, 13.1-ci, 13.2.7-ci maddələrində, 13.4-cü maddəsinin ikinci cümləsində, 14.1-ci, 16.0-cı, 17.1-ci maddələrində, 17.3-cü maddəsinin birinci cümləsində, 18.2-ci maddəsinin birinci və ikinci cümlələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+2.2. həmin Qanunun 15.2-ci, 20.1-ci, 22.1-ci, 22.2-ci və 22.3-cü maddələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+2.3. həmin Qanunun 30.1-ci, 30.2-ci və 31-ci maddələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Xarici İşlər Nazirliyi həyata keçirir.
+3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 19 iyul 2004-cü il
+№ 90
