@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 1 may tarixli 79 nömrəli qərarı ilə təsdiq edilmiş "Radioaktiv və kimyəvi çirklənməyə məruz qalmış torpaqların təsərrüfat dövriyyəsindən çıxarılması, konservasiya edilməsi, mühafizəsi, sağlamlaşdırılması və istifadəsi Qaydaları"na əlavələr edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Torpaqların münbitliyi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsinə dair əlavə tədbirlər barədə" Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 979 nömrəli Fərmanına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 1 may tarixli 79 nömrəli qərarı ilə təsdiq edilmiş "Radioaktiv və kimyəvi çirklənməyə məruz qalmış torpaqların təsərrüfat dövriyyəsindən çıxarılması, konservasiya edilməsi, mühafizə, sağlamlaşdırılması və istifadəsi Qaydaları"nın 1-ci bəndində "Səhiyyə Nazirliyinin" sözlərindən sonra "Azərbaycan Respublikasının Nazirlər Kabineti yanında Meliorasiya və Su Təsərrüfatı Komitəsinin" sözləri və 6-cı bəndində "Səhiyyə Nazirliyi" sözlərindən sonra "Kənd Təsərrüfatı Nazirliyi, Azərbaycan Respublikası Nazirlər Kabineti yanında Meliorasiya və Su Təsərrüfatı Komitəsi" sözləri əlavə edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 24 fevral 2004-cü il № 17
