@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikasında dövlət dili haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2003-cü il 2 yanvar tarixli 835 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan SSR Nazirlər Sovetinin 1980-cı il 5 noyabr tarixli 461 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan SSR nazirliklərində, baş idarələrində, müəssisələrində, idarələrində, təşkilatlarında, Naxçıvan MSSR Nazirlər Sovetində, Dağlıq Qarabağ Muxtar Vilayəti Xalq Deputatları Sovetinin İcraiyyə Komitəsində, rayon, şəhər, qəsəbə və kənd xalq deputatları Sovetlərinin İcraiyyə Komitələrində kargüzarlığa dair nümunəvi təlimat"ın 2-ci bölməsinin 2.1.5-ci və 2.1.11-ci bəndlərində "türk dilində" sözləri "Azərbaycan dilində" sözləri ilə əvəz edilsin.
+2. "Azərbaycan Respublikası hökuməti qərarlarına dəyişiklik və əlavələr haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 5 mart tarixli 137 nömrəli qərarının 2-ci bəndində "türk dilində" sözləri "Azərbaycan dilində" sözləri ilə əvəz edilsin.
+3. Azərbaycan Respublikası Nazirlər Kabinetininin 1993-cü il 1 iyul tarixli 343 nömrəli qərarı ilə təsdiq edilmiş "Milli sertifikatlaşdırma sistemi haqqında Əsasnamə"nin 2.1.7-ci bəndində "türk dilidir" və "türk dilində" sözləri müvafiq olaraq "Azərbaycan dilidir" və "Azərbaycan dilində" sözləri ilə əvəz edilsin.
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 12 mart tarixli 109 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikası ümumtəhsil məktəbinin nümunəvi Əsasnamə"sinin 6-cı bəndində "türk dilidir" və "türk dili" sözləri müvafiq olaraq "Azərbaycan dilidir" və "Azərbaycan dili" sözləri ilə əvəz edilsin.
+5. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 13 fevral 2003-cü il № 22
