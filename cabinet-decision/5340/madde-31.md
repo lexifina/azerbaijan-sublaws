@@ -1,0 +1,3 @@
+Maddə 31
+«a» bəndinə, həmçinin gözün funksiyasının proqressiv zəifləməsi fonduna hər iki gözdə torlu qişanın postravmatik laylanmasının uğursuz təkrarı cərrahi əməliyyatlardan sonrakı hallar aiddir.
+Hər iki gözün torlu qişasının travmatik etiologiyalı qopulmasını keçirmiş, «Xəstəliklər cədvəlinin» III qrafası ilə şəhadətləndirilənlər, gözün funksiyalarının vəziyyətinin yaxşı olması şərti ilə, fərdi qaydada hərbi xidmətə yararlı hesab oluna bilərlər. Onlar tankların, piyadaların döyüş maşınlarının, zirehli maşınların, raket buraxıcı qurğularının ekipajının tərkibində, nəqliyyat vasitələrində sürücü, həmçinin bədənin vibrasiyası ilə əlaqədar işlərdə xidmət etmək üçün yararsız hesab olunurlar.

@@ -1,0 +1,10 @@
+Maddə 21
+Bu maddə mərkəzi sinir sisteminin generalizə olunmuş və ya parsial tutmalarla, ruhi ekvivalentlərlə və ya spesifik şəxsiyyət dəyişmələri ilə müşayiət edilən xroniki xəstəliyi — epilepsiyanı nəzərdə tutur.
+Simptomatik epilepsiya bu maddəyə aid edilmir. Belə hallarda tibbi yoxlama qıcolma sindromunun inkişafına səbəb olan xəstəliyə görə aparılır.
+Tutmanın olması stasionar şəraitində həkim müşahidəsinə əsasən təsdiq edilməlidir. Stasionar şəraitində müşahidə müddəti 1 aydan az olmamalıdır. Bir sıra hallarda təsvir olunan tutma və tutmadan sonrakı vəziyyət, onun epileptik tutma olmasını qəbul etməyə əsas verərsə, qeyri-tibbi heyət tərəfindən imzalanan və komandirlərin (rəislərin) təsdiq etdiyi aktlar nəzər alına bilər.
+Şübhəli hallarda, yaşayış, təhsil, iş və hərbi xidmət yerində məlumat tələb etmək lazımdır.
+Tez-tez baş verən tutmalar (ildə 3 və daha çox) və ya qıcolma tutmalarının ruhi ekvivalentləri, həmçinin psixikanın getdikcə pisləşən pozuntuları olduqda, tibbi şəhadətləndirilmə «a» bəndinə müvafiq aparılır.
+Nadir (ildə 3 dəfədən az) baş verən tutmalar, o cümlədən ekvivalentsiz və epilepsiya üçün xarakterik olan digər ruhi pozuntular olmadan qıcolma ilə müşayiət olunmayan paroksizmlərlə şəhadətləndirilmə «b» bəndinə müvafiq aparılır.
+Tibb müəssisələrinin sənədləri ilə keçmişdə epilepsiya tutmaları təsdiq edilərsə, ancaq son 5 ildə tutma müşahidə edilməyibsə, lakin elektroensefaloqrafiyada, sakit şəraitdə, funksional yük altında spesifik epileptik fəallıq (zirvələr, kəskin dalğalar, zirvə-dalğa komplekslər, cəld zirvələr və ya kəskin dalğalar seriyası) aşkar edilərsə, şəhadətləndirilmə «b» bəndinə müvafiq aparılır.
+Keçmişdə müşahidə edilmiş istənilən xarakterli yeganə tutma (epileptik reaksiya) və ya zəif ifadə olunan və nadir hallarda baş verən kiçik tutmalarda, qıcolmasız praksizmlərdə və ya əhval-ruhiyyənin spesifik pozuntuları olduqda, lakin elektroensefaloqrafiyada sakit şəraitdə və ya funksional yük altında qeyri-spesifik dəyişikliklər (ritm və digər dəyişikliklər) aşkar edilərsə, hərbi xidmətə yararlılıq dərəcəsi yalnız stasionar müayinədən sonra həll edilir.
+Sİnİr sİstemİ xəstəlİklərİ

@@ -1,0 +1,2 @@
+Maddə 32
+Qlaukoma diaqnozu stasionar şəraitində gərginlik sınaqları tətbiq edilməklə təsdiq edilməlidir. Hərbi xidmətə yararlılıq kateqoriyası qlaukoma prosesinin və görmə orqanının funksiyalarının (görmə qabiliyyətinin itiliyi, görmə sahəsinin, parasentral skotomların, o cümlədən gərginlik sınaqlarında olması, həmçinin görmə sinirinin diskinin oyuğu və s.) müalicədən (medikamentoz və ya cərrahi) sonra sabitləşmə dərəcəsi nəzərə alınmaqla həll edilir. Bu maddə ilə həmçinin, ikincili qlaukoması olan şəxslər də şəhadətləndirilir.

@@ -1,0 +1,10 @@
+Maddə 16
+Bu maddə ümumi infeksiyalar, intoksikasiyalar, müxtəlif mənşəli somatik xəstəliklər, doğuş, klimaks, maddələr mübadiləsi pozuntuları və başqa səbəblərlə əlaqələnən psixoz və digər ruhi pozuntuları nəzərdə tutur. RM*, İŞM*, RYK*, EMS* mənbələri və digər amillərin təsiri ilə əlaqədar meydana çıxan ruhi pozuntular da buraya aid edilir.
+Anamnezində yuxarıda göstərilən ruhi pozuntular olan və daxili orqanlar və ruhi-əsəb sferası tərəfindən patologiya olmadıqda şəhadətləndirilmə bu maddənin «ç» bəndi üzrə aparılır. Belə ruhi pozuntuların sağalmaqla nəticələnməsi tibb müəssisələrində müayinə ilə təsdiq olunmalıdır.
+Müayinə və şəhadətləndirilmənin nəticələri haqqında sənədlərdə ruhi pozuntunun inkişafına səbəb olan əsas xəstəlik göstərilməlidir.
+«a» bəndinə kəskin kliniki əlamətlərlə ifadə olunmuş və ya davamlı gedişli şəxsiyyətin ifadə olunmuş dəyişməsi ilə müşayiət edilən psixotik vəziyyətlər aid edilir.
+«b» bəndinə üzvi tipli şəxsiyyət dəyişkənliyinə səbəb olan orta dərəcəli və ya təkrarlanan psixotik və qeyri-psixotik vəziyyətlər və ya kəskin dərəcədə ifadə olunmuş (3 aydan artıq) asteniya (serebrasteniya), o cümlədən mərkəzi sinir sisteminin üzvi zədələnməsi əlamətləri ilə ifadə olunan hallar aid edilir.
+Xəstəlik əlamətlərinin davamlı kompensasiyası ilə nəticələnən xoş gedişli xəstəliklər olan hallarda zabitlər, gizirlər, miçmanlar sıradankənar hərbi xidmətə «b» bəndi ilə yararlı sayıla bilərlər.
+«c» bəndinə, keçirilmiş infeksiyadan sonra, mərkəzi sinir sisteminin üzvi zədələnməsi əlamətləri olmadan, orta dərəcəli, uzun müddət (3 aya qədər) davam edən astenik vəziyyətlər aid edilir. Bu bənd ilə, birinci dəfə, «Xəstəliklər cədvəlinin» I və II qrafası ilə şəhadətləndirilənlər 28-ci maddə əsasında hərbi xidmətə müvəqqəti yararsız sayılırlar.
+Alkohol və ya narkotik (toksiki) maddələrlə kəskin zəhərlənmə keçirmiş şəxslərə xəstəliyə görə məzuniyyət verilmir.
+«ç» bəndinə kəskin xəstəliklər nəticəsində baş verən, yüngül və qısamüddətli (2-3 həftəyədək) asteniya ilə cərəyan edən və sağalma ilə qurtaran ruhi pozuntular aid edilir.

@@ -1,0 +1,12 @@
+Maddə 44
+«a» bəndinə aiddir:
+III dərəcəli tac qan dövranı pozulması;
+II dərəcəli tac qan dövranı pozulması ilə II mərhələ ümumi qan dövranı pozulmalarının müştərəkliyi.
+Bu bəndə eləcə də aiddir: (tac qan dövranının çatışmazlığının dərəcəsindən və qan dövranının vəziyyətindən asılı olmayaraq):
+ürək anevrizması və ya miokardın geniş transmural və ya təkrar infarktları nəticəsində inkişaf edən iriocaqlı kardiosklerozu;
+ürəyin işemiya xəstəliyi nəticəsində ürək ritminin və keçiriciliyinin pozulmasının ayrı-ayrı davamlı, müalicə olunmayan formaları (tam AV-blokada, paroksizmal taxiaritmiya, politor mədəcik ekstrasistoliyası).
+Tac qan dövranı çatışmazlığının dərəcəsi aşağıdakılarla obyektivləşdirilməlidir:
+II dərəcəli tac qan dövranı çatışmazlığı olduqda, anamnezlə (miokardın ötəri ocaqlı dəyişiklikləri və ya miokardın infarktı ilə nəticələnən stenokardiya tutmalarının tezləşməsi), müayinə məlumatları ilə (fiziki yükə dözümlüyünün azalması və EKQ-də davamlı və ya ötəri dəyişikliklər — ST seqmentinin işemik tip üzrə yerdəyişməsi, T dişinin aşağı enməsi və ya inverziyası (çevrilməsi), ürək ritminin və keçiriciliyinin pozulmasının yaranması). Koronaroqrafiya zamanı okklyuziya və ya bir iri tac arteriyasının təsirli dərəcədə ifadə olunmuş (75 faizdən artıq) stenozu aşkar olunur;
+III dərəcəli tac qan dövranı çatışmazlığı olduqda — anamnezlə (stenokardiya tutmaları sutkada 10-15 dəfəyədək cüz`i gərginliyin təsiri altında çox vaxt sakit vəziyyətdə, hətta gecə yuxu vaxtı baş verir, bəzən ürək astması ilə müşayiət olunur), EKQ-də ritmin və keçiriciliyin pozuntuları ilə miokardın aydın dərəcədə ifadə olunmuş dəyişiklikləri;
+veloerqometriya zamanı — fiziki yükə dözümlüyünün çox aşağı, EKQ-də — ST seqmentinin aşağıya 2 mm və daha artıq enməsi və ya ST-nin qalxması, T-dişinin inversiyası, bərpa dövrünün 10 dəqiqədən artıq olması ilə xarakterdirlər. Koronaroqrafiya zamanı — yayılmış stenozlaşdırıcı proses və ya sol tac arteriyasının gövdəsinin diametrinin 50 faizdən artıq tutulması, sol tac arteriyasının qabaq mədəciklərarası şaxəsinin təcrid olunmuş yüksək dərəcədə tutulması.
+Sün`i ritm idarəedici qoyulduqdan sonra «Xəstəliklər cədvəlinin» III qrafası üzrə, aorta-tac qan damarı şuntlaşdırılması keçirmiş şəxslər, «a» bəndi üzrə hərbi xidmətə yararsız hesab edilirlər. Bəzi hallarda, belə vəziyyətlər zamanı hərbi xidmətkeçmənin son yaş həddinə çatmamış zabitlər, hərbi xidmət vəzifələrini icra etmək qabiliyyəti qalıbsa, «b» bəndi üzrə şəhadətləndirilə bilərlər.

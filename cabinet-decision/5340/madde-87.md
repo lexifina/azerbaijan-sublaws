@@ -1,0 +1,3 @@
+Maddə 87
+Yaxşı fiziki inkişafı və qidalanması mütənasib bədən quruluşu, boyu 148 sm-dan yuxarı və çəkisi 45 kq-dan artıq olan, «Xəstəliklər cədvəlinin» I, II qrafaları üzrə şəhadətləndirilənlər hərbi xidmətə yararlı hesab edilirlər və ƏTC-yə müvafiq olaraq Silahlı Qüvvələrin növləri və qoşun növləri üzrə təyin edilirlər.
+Çəkisi 45 kq və az, boyu 148 sm və az olan, «Xəstəliklər cədvəlinin» I qrafası üzrə şəhadətləndirilənlər endokrinoloq tərəfindən müayinə edilməlidirlər. Bu şəxslər «b» bəndi əsasında 12 ay müddətinə iki dəfədən artıq olmayaraq, hərbi xidmətə müvəqqəti yararsız hesab edilirlər. Fiziki inkişaf qeyri-qənaətbəxş qaldıqda şəhadətləndirilmə «a» bəndi üzrə keçirilir.

@@ -1,0 +1,6 @@
+Maddə 55
+Bu maddənin tətbiq edilməsi üçün əsas, şəhadətləndirilənlərdə paradontitin generalizə olunmuş (yayılmış) formasının, tez-tez kəskinləşmələrlə və absesləşmə ilə müşayiət olunan parodontozun olmasıdır.
+Parodontit, parodontoz diaqnozu, bütün diş-çənə sisteminin rentgenoqrafiyası ilə və yanaşı gedən xəstəliklərin aşkar edilməsi ilə müfəssəl müayinəsindən sonra təyin edilir. Parodontoz və parodontit xəstəliyi olan vətəndaşlar ilkin hərbi qeydiyyata götürülərkən müalicəyə təyin edilirlər.
+«a» bəndinə parodontal cibin dərinliyinin 5 mm və daha artıq diş yuvasının sümük toxumasının kökün uzunluğunun 2/3-nə qədər rezorbsiyası, II-III dərəcəli diş laxlaması ilə müşayiət olunan parodontit aiddir.
+«b» bəndinə ağız boşluğunun selikli qişasının çətin müalicə olunan xəstəlikləri aiddir. Stomatitlər, xeylitlər, gingivitlər, leykoplakiyalar və prekanserozlar da daxil edilməklə, digər xəstəliklər olduqda, vətəndaşlar ilkin hərbi qeydiyyata götürülərkən müalicəyə təyin edilirlər.
+«c» bəndinə əsasən dişlərarası arakəsmələrin nahiyəsində diş əti cibinin dərinliyi 3 mm-ə qədər olan, dişlərarası arakəsmələrin sümük toxumasının dağılmasının başlanğıc dərəcəsi, dişlərarası arakəsmələrin hündürlüyünün 1/3-dən az azalması ilə səciyyələnən, lakin dişlərin laxlaması olmayan yüngül dərəcəli parodontit aiddir.
