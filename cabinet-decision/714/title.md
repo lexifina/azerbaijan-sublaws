@@ -7,7 +7,8 @@ Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 7 iyul 2000-ci il № 114
 Azərbaycan Respublikası Nazirlər Kabinetinin
 2000-ci il 7 iyul tarixli, 114 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Qanunsuz dövriyyədən müsadirə edilmiş, lakin dərman preparatları şəklində olduğuna və tibbi məqsədlərlə istifadə oluna biləcəyinə görə məhv edilməsi məqsədəuyğun olmayan narkotik vasitələrin və psixotrop maddələrin tibbi məqsədlərlə istifadə edilməsi üçün təhvil verilməsi QAYDASI
+Qanunsuz dövriyyədən müsadirə edilmiş, lakin dərman preparatları şəklində olduğuna və tibbi məqsədlərlə istifadə oluna biləcəyinə görə məhv edilməsi məqsədəuyğun olmayan narkotik vasitələrin və psixotrop maddələrin tibbi məqsədlərlə istifadə edilməsi üçün təhvil verilməsi
+QAYDASI
 1. Qanunsuz dövriyyədən müsadirə edilmiş, lakin dərman preparatları şəklində olduğuna və tibbi məqsədlərlə istifadə oluna biləcəyinə görə məhv edilməsi məqsədəuyğun olmayan narkotik vasitələrin və psixotrop maddələrin nümunələri, müsadirə etmiş orqan tərəfindən, yoxlanılmaq üçün Səhiyyə Nazirliyinə təqdim edilir.
 2. Analiz üçün göndərilən narkotik vasitələrin və psixotrop maddələrin nümunələrinin miqdarı aşağıdakı kimi müəyyənləşdirilir:
 toz şəklində 2 qr;
