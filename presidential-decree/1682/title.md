@@ -1,0 +1,10 @@
+"Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikasının Qanununa və "Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikasının Qanununa və "Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+qüvvədə olan qanunvericilik aktlarının "Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikasının Qanununa və "Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikası Qanununa uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+öz səlahiyyətləri daxilində "Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikasının Qanununa və "Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikası Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+Heydər ƏLİYEV, Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 27 may 2002-ci il № 705
