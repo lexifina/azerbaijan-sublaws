@@ -1,0 +1,5 @@
+Maddə 16. Vətəndaşın alternativ xidmət (əmək mükəlləfiyyəti) keçmək üçün göndərildiyi müəssisənin, idarənin, təşkilatın müdiriyyəti onu göndərişdə göstərilmiş işlə təmin etməlidir.
+Alternativ xidmətə (əmək mükəlləfiyyətinə) çağırılmış vətəndaşın, bu Əsasnamə ilə məhdudlaşdırılmış hüquq və vəzifələri istisna olmaqla, əmək münasibətləri Azərbaycan Respublikasının mövcud əmək qanunvericiliyi ilə tənzim edilir.
+Alternativ xidmətə (əmək mükəlləfiyyətinə) çağırılmış vətəndaş xidmət etdiyi müəssisə, idarə və təşkilatda fəhlələr üçün nəzərdə tutulmuş əmək haqqı səviyyəsində (tarif dərəcələrinə uyğun) əmək haqqı alır, lakin alternativ xidmətin təşkili xərclərinin ödənilməsi üçün onların aylıq əmək haqqından 10 faiz həcmində dövlət vergisi tutulur.[^1]
+
+[^1]: 26 dekabr 2001-ci il tarixli 615 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı maddəsinin üçüncü hissəsindən "lakin alternativ xidmətin təşkili xərclərinin ödənilməsi üçün onların aylıq əmək haqqından 10 faiz həcmində dövlət vergisi tutulur" sözləri çıxarılmışdır.
