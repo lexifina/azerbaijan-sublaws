@@ -5,13 +5,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 2 may tarixli 37 nömrəli qərarı qüvvədən düşmüş hesab edilsin.
 3. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
-Bakı şəhəri, 10 may 2001-ci il № 92
+Bakı şəhəri, 10 may 2001-ci il
+№ 92
 Azərbaycan Respublikası Nazirlər Kabinetinin
-2001-ci il 10 may tarixli 92 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Özəlləşdirmə prosesində yaradılan səhmdar cəmiyyətlərində səhmlərin
-nəzarət zərfinin və ya məhdudlaşdırıcı hissəsinin dövlət mülkiyyətində
-saxlanıldığı hallarda, həmin səhmdar cəmiyyətlərinin idarəetmə
-orqanlarında dövlət nümayəndələrinin iştirakı QAYDALARI
+2001-ci il 10 may tarixli 92 nömrəli qərarı ilə
+TƏSDİQ EDİLMİŞDİR
+Özəlləşdirmə prosesində yaradılan səhmdar cəmiyyətlərində səhmlərin nəzarət zərfinin və ya məhdudlaşdırıcı hissəsinin dövlət mülkiyyətində saxlanıldığı hallarda, həmin səhmdar cəmiyyətlərinin idarəetmə orqanlarında dövlət nümayəndələrinin iştirakı
+QAYDALARI
 1. Bu Qaydalar Azərbaycan Respublikasının Mülki Məcəlləsinə, “Dövlət əmlakının özəlləşdirilməsi haqqında” və “Səhmdar cəmiyyəti haqqında” Azərbaycan Respublikasının qanunlarına, Azərbaycan Respublikasının 1996-cı il 29 noyabr tarixli 208-IQ nömrəli Qanunun ilə təsdiq edilmiş “Dövlət müəssisəsinin səhmdar cəmiyyətinə çevrilməsi qaydaları haqqında Əsasnamə”yə, Azərbaycan Respublikası Prezidentinin 2000-ci il 10 avqust tarixli 383 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı”na uyğun olaraq hazırlanmışdır və özəlləşdirmə prosesində yaradılan səhmdar cəmiyyətlərinin səhmlərinin nəzarət zərfinin (51 faizinin) və ya məhdudlaşdırıcı hissəsinin (25,5 faizinin) dövlət mülkiyyətində saxlanıldığı hallarda, həmin səhmdar cəmiyyətlərinin idarəetmə orqanlarında dövlət nümayəndələrinin iştirakı qaydalarını müəyyən edir.
 2. Özəlləşdirmə prosesində yaradılan səhmdar cəmiyyətlərində səhmlərin nəzarət zərfinin və ya məhdudlaşdırıcı hissəsinin dövlət mülkiyyətində saxlanıldığı hallarda, həmin səhmdar cəmiyyətlərinin səhmdarlarının ümumi yığıncağında və digər idarəetmə orqanlarında dövlət adından çıxış etmək məqsədilə nümayəndələr aşağıdakı qaydada təyin edirlər;
 səhmdar cəmiyyətin səhmlərinin nəzarət zərfi dövlət mülkiyyətində saxlanıldıqda aidiyyəti dövlət orqanlarının təqdimatı əsasında Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyinin (bundan sonra – İqtisadi İnkişaf Nazirliyi) qərarı ilə;
