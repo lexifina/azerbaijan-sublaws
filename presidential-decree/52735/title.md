@@ -1,7 +1,7 @@
 “İcarəyə verilmiş dövlət əmlakının özəlləşdirilməsi haqqında” Əsasnamənin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının 1995-ci il 29 sentyabr tarixli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikasında 1995—1998-ci illərdə dövlət mülkiyyətinin özəlləşdirilməsinin dövlət proqramı”nın həyata keçirilməsini tə’min etmək məqsədi ilə qərara alıram:
-1. “İcarəyə verilmiş dövlət əmlakının özəlləşdirilməsi haqqında” Əsasnamə təsdiq edilsin (əlavə edilir):
+1. “İcarəyə verilmiş dövlət əmlakının özəlləşdirilməsi haqqında” Əsasnamə təsdiq edilsin (əlavə edilir):[^1]
 2. Azərbaycan Respublikasının Dövlət Əmlak Komitəsinə tapşırılsın ki, bu fərmandan irəli gələn lazımi tədbirləri həyata keçirsin.
 3. “Dövlət müəssisəsinin səhmdar cəmiyyətinə çevrilməsinin qaydaları haqqında” Əsasnamənin təsdiq edilməsi barədə Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 1996-cı il 17 dekabr tarixli fərmanının 1-ci bəndinin birinci abzasında “bəndində” sözü “yarımbəndində” sözü ilə, ikinci abzasında “7.9-cu bəndin” sözləri “7.8-ci yarımbəndinin” sözləri ilə, dördüncü abzasında “7.9-cu bəndinin” sözləri “7.8-ci yarımbəndinin” sözləri ilə əvəz edilsin.
 4. Bu fərman dərc edildiyi gündən qüvvəyə minir.
@@ -38,3 +38,8 @@ müvafiq dövlət müəssisəsinin (obyektinin) hüquqi şəxs olan bölməsinin
 icarəyə verilmiş əmlak DƏK tərəfindən 100 faiz dəyəri ilə icarəçiyə təklif olunur. İcarəçi icarəyə götürdüyü əmlakı almağa razılıq verdikdə onunla DƏK arasında alqı-satqı müqaviləsi bağlanılır
 İcarəçi icarəyə götürdüyü əmlakı almaqdan imtina etdikdə həmin əmlak Dövlət Proqramında nəzərdə tutulmuş qaydada müəssisə ilə birlikdə özəlləşdirilir.
 Azərbaycan Respublikası Prezidentinin 1997-ci il 7 fevral tarixli 550 nömrəli fərmanı ilə təsdiq edilmiş Əsasnaməyə Əlavə Azərbaycan Respublikası Dövlət Əmlak Komitəsi mülkiyyət haqqında Şəhadətnamə / Bu şəhadətnamə verilir _________________________________________________________ (hüquqi şəxsin adı, fiziki şəxsin S.A.A. və ünvanı) ondan ötəri ki, o (onlar) həqiqətən _______________________________________________, (obyektin ünvanı və adı) Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən edilmiş qaydada mülkiyyətçisidir. Əmlakın tərkibi bu şəhadətnamənin ayrılmaz hissəsi olan əlavədə göstərilir. Bu şəhadətnamə ilə rəsmiləşdirilən ______________________________________________ (obyektin adı) _________________________________________________________ xüsusi mülkiyyətidir. (hüquqi şəxsin adı, fiziki şəxsin S.A.A.) / Reyestr kitabı № _____________________ Səhifə _______________________________ / Qeydiyyat № ___________________________ Tarix ________________________________ / Sədr Qeydiyyat icraçısı
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 dekabr 2000-ci il tarixli 432 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 12, maddə 844)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 dekabr 2000-ci il tarixli 432 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 1-ci və 2-ci bəndlər ləğv edilmişdir.
