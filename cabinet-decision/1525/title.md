@@ -1,0 +1,30 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişiklik və əlavələr edilməsi və "Sərxoşluğun və alkoqolizmin aradan qaldırılması, özbaşına araqçəkmənin ləğv edilməsi tədbirləri haqqında" Azərbaycan SSR Nazirlər Sovetinin 1985-ci il 23 may tarixli, 165 nömrəli qərarına qismən dəyişikliklər edilməsi barədə" Azərbaycan SSR Nazirlər Sovetinin 1985-ci il 12 avqust tarixli, 266 nömrəli qərarının qüvvədən düşmüş hesab edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Üzümçülük və şərabçılıq haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2002-ci il 29 yanvar tarixli, 667 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+I. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 4 mart tarixli, 33 nömrəli qərarına aşağıdakı əlavələr edilsin:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 4 mart tarixli, 33 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikası ərazisində etil (yeyinti) spirtinin, alkoqollu içkilərin və tütün məmulatının istehsalı üçün lisenziya verilməsi Qaydaları"na aşağıdakı əlavələr edilsin:
+a) 2.1.8-ci yarımbəndə aşağıdakı redaksiyada yeni abzaslar əlavə edilsin:
+"şərabçılıq məhsullarının etiketlərinin qanunvericiliyin tələblərinə cavab verən nümunəvi formaları;
+«şərabçılıq məhsulları istehsal edən müəssisələr, müstəqil sexlər, sınaq laboratoriyaları digər istehsal bölmələri istehsal olunan məhsulların insanların həyatı və sağlamlığına, habelə ətraf mühitin mühafizəsinə zəmanət verən texniki, ekoloji, sanitariya, yanğından mühafizə normalarına və qaydalarına uyğunluğuna görə icbari attestasiyadan keçirilməsini təsdiq edən müvafiq sənəd;
+patent və ya patent sahibi ilə bağlanmış lisenziya müqaviləsinin surəti".
+b) 6.1-ci bəndə aşağıdakı redaksiyada yeni abzaslar əlavə edilsin:
+"Şərabçılıq məhsulları müvafiq standartların tələblərinə, sanitariya normalarına və qaydalarına riayət olunmaqla, təsdiq edilmiş texnoloji təlimatlara və resepturaya uyğun istehsal olunur və onların hazırlanmasında yalnız yeyinti məhsullarından alınan etil spirtindən istifadə edilməlidir, onların sinkləşdirilmiş metal, kapron və karton qablara süzülməsinə və saxlanmasına yol verilmir. Şampan və qazlaşdırılmış şərabların istehsalı və saxlanması proseslərində hermetikləşdirmə şərtlərinə əməl olunmalıdır.
+İstehsal mənşəyinə görə adlar verilən şərablar müəyyən üzüm sortlarının yüksək keyfiyyətli üzümlərindən ənənəvi və ya orijinal texnologiyaların tətbiqi əsasında hazırlanır və onların istehsalında etil (yeyinti) spirtinin, saxarozanın, üzüm konsentratlarının, ətirli və süni boya maddələrinin, digər inqrediyentlərin istifadəsinə yol verilmir.
+İstehsal mənşəyinə görə adlar verilən şərabların hazırlanmasında istifadə edilən üzümlərdə şəkərlilik dərəcəsi qüvvədə olan standartların tələblərinə uyğun olmalı, hər şərab növünə onun hazırlanması üzrə ayrıca texnoloji təlimat tərtib edilməli və məhsulun attestasiyası zamanı təsdiq edilməlidir.
+Yüksək keyfiyyətli (markalı) brendi (konyak) istehsalı üçün konyak spirti yalnız palıd çəlləklərdə və yaxud palıd taxtalar döşənmiş minalı çənlərdə dincə qoyulur və bunların istehsalında kükürd anhidridindən istifadə edilməsinə yol verilmir.".
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 4 mart tarixli, 33 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikası ərazisində etil (yeyinti) spirtinin, alkoqollu içkilərin və tütün məmulatının idxalı üçün lisenziya verilməsi Qaydaları"nın 6.1-ci bəndinə aşağıdakı redaksiyada yeni abzas əlavə edilsin:
+"Azərbaycan Respublikasına idxal olunan şərabçılıq məhsullarının keyfiyyəti qüvvədə olan standartların və gigiyenik normativlərin tələblərinə cavab verməlidir".
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 4 mart tarixli 33 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikası ərazisində etil (yeyinti) spirtinin, alkoqollu içkilərin və tütün məmulatının satış Qaydaları"na aşağıdakı əlavələr edilsin:
+a) 3-cü bəndə aşağıdakı redaksiyada yeni abzaslar əlavə edilsin:
+"şərabçılıq məhsulları istehsal markasına uyğun gəldikdə;
+"şərabçılıq məhsullarının keyfiyyəti, qablaşdırılması və etiketləşdirilməsi qüvvədə olan standartların tələblərinə və gigiyenik normativlərə uyğun gəldikdə.";
+b) 4-cü bəndə aşağıdakı redaksiyada yeni abzas əlavə edilsin:
+"Pərakəndə satışa çıxarılan şərabçılıq məhsullarının müşayiətedici sənədlərində Azərbaycan Respublikasının dövlət dilində qanunvericilikdə müəyyən edilmiş məlumatlar olmalıdır";
+c) 5-ci bəndə aşağıdakı redaksiyada yeni abzas əlavə edilsin:
+"Yuxarıda sadalanan məhdudiyyətlərdən əlavə şərabçılıq məhsullarının kütləvi tədbirlər və idman yarışları keçirilən yerlərdə, yataqxanalarda, onlara bitişik ərazilərdə, bələdiyyələr və rayon (şəhər) icra hakimiyyəti orqanları tərəfindən müəyyən edilmiş digər yerlərdə, markalı və kolleksiya şərablarının isə qablara süzülmədən açıq halda pərakəndə satışına yol verilmir".
+II. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 22 may tarixli, 85 nömrəli qərarının 2-ci bəndinin dördüncü abzasında "(sayğacların)" sözlərindən sonra mötərizədə "(plomblanmış spirtölçmə-nəzarət cihazlarının)" sözləri əlavə edilsin və "Dövlət Standartlaşdırma və Metrologiya Mərkəzi" sözləri "Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyi" sözləri ilə əvəz edilsin.
+III. “Sərxoşluğun və alkoqolizmin aradan qaldırılması, özbaşına araqçəkmənin ləğv edilməsi tədbirləri haqqında" Azərbaycan SSR Nazirlər Sovetinin 1985-ci il 23 may tarixli, 165 nömrəli qərarının 13-cü bəndinin ikinci və üçüncü abzasları çıxarılsın.
+IV. "Sərxoşluğun və alkoqolizmin aradan qaldırılması, özbaşına araqçəkmənin ləğv edilməsi tədbirləri haqqında" Azərbaycan SSR Nazirlər Sovetinin 1985-ci il 23 may tarixli, 165 nömrəli qərarına qismən dəyişikliklər edilməsi barədə" Azərbaycan SSR Nazirlər Sovetinin 1985-ci il 12 avqust tarixli, 266 nömrəli qərarı qüvvədən düşmüş hesab edilsin.
+V. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 15 aprel 2002-ci il № 67
