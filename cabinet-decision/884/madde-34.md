@@ -1,0 +1,7 @@
+Maddə 34
+Refraksiya anomaliyalarının növü və dərəcəsi skiaskopiya və ya refraktometriya ilə təyin edilir.
+«Xəstəliklər cədvəli»nin III qrafasına görə, bu maddədə göstərilən refraksiya anomaliyaları hallarında, HDQ, ÜH, DP, XQ-də xidmətə yararlılıq dərəcəsinin təyin edilməsi fərdi nəzərdə tutulursa, görmə itiliyinə həlledici əhəmiyyət verilir.
+Akkomodasiyanın davamlı spazmı, parezi və iflici hallarında nevropatoloq, terapevt və digər ixtisaslı həkimlərin iştirakı ilə müayinə aparılmalıdır. Əgər akkomodasiyanın davamlı spazmı, parezi və ya iflici sinir sisteminin, daxili orqanların xəstəlikləri ilə əlaqədardırsa, belə hallarda rəy əsas xəstəliyə görə verilir.
+Akkomodasiyanın spazmı, sikloplegiyada təyin edilən refraksiya, optimal mənfi korreksiyaedici linzanın sikloplegiyaya qədər olan gücündən daha zəif olan hallarda, funksional xəstəlikdir.
+Uğursuz stasionar müalicədən sonra bir və ya hər iki gözdə akkomodasiyanın spazmı, parezi olduqda yararlılıq kateqoriyası «Xəstəliklər cədvəli»nin 34 və 35-ci maddəsinə əsasən, korreksiya ilə görmə itiliyindən və təkrarı sikloplegiyadan sonra əvvəlki səviyyəsinə qayıdan ametropiyanın dərəcəsindən asılı olaraq təyin edilir.
+Akkomodasiyanın bir gözdə davamlı iflici olduqda hərbi xidmətə, hərbi-uçot ixtisası üzrə xidmətə yararlılıq kateqoriyası gözün funksiyasından (korreksiya ilə görmə itiliyindən, görmə sahəsindən və s.) asılı olaraq təyin edilir.

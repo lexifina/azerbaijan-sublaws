@@ -1,0 +1,3 @@
+Maddə 20
+«a» bəndinə ağır və orta dərəcəli kəmağıllıq, həmçinin kəskin dərəcədə ifadə olunmuş debillik aid edilir. İntellektin xeyli və aşkar görünən qüsurlarına görə, «Xəstəliklər cədvəli»nin I qrafasına əsasən, şəhadətləndirilənlərin hərbi xidmətə yararlılığı stasionar müayinə aparılmadan təyin edilə bilər.
+«b» bəndinə orta və yüngül dərəcəli debillik aiddir. Bu diaqnoz təyin edilərkən, həkim müayinəsinin nəticələri ilə, şəxsin məişətdə, istehsalatda, xidmət yerində və digər şəraitdə, davranışını xarakterizə edən məlumatlar bir-birinə uyğun gəlmədikdə, mütləq stasionar müayinəsi aparılmalıdır.

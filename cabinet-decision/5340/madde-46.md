@@ -1,3 +1,0 @@
-Maddə 46
-Bu maddə ilə «Xəstəliklər cədvəlinin» I-III qrafaları üzrə şəhadətləndirilənlərə, tibbi göstərişlər olduqda, cərrahi və ya konservativ müalicə təklif edilir. Müalicənin nəticəsi qeyri-qənaətbəxş olduqda və ya ondan imtina edildiyi hallarda, ikinci anemiyanın ifadə olunma dərəcəsindən və kəskinləşmələrin təkrarlanmasının gec-tezliyindən asılı olaraq, şəhadətləndirilmə «a» və ya «b» bəndi üzrə keçirilir.
-Babasilin tez-tez təkrarlanan kəskinləşmələrinə, şəhadətləndirilənin qanaxmaya, tromboza, I-III dərəcəli iltihaba və ya babasil düyünlərinin xaricə çıxmasına görə ildə 3 dəfə və daha çox, uzunmüddətli (1 ay və daha artıq) stasionar müalicədə olması, habelə xəstəliyin stasionar müalicə tələb edən təkrar qanaxmalarla fəsadlaşması halları aiddir.

@@ -1,7 +1,0 @@
-Maddə 19
-Bu maddə narkotik maddələr və digər toksik maddələrdən sui-istifadə nəticəsində yaranan ruhi pozuntuları, o cümlədən alkohol (metalkohol) və intoksikasiya psixozları nəzərdə tutur.
-Vətəndaşların ilkin hərbi qeydiyyata alınması, hərbi xidmətə çağırılması, hərbi xidmətə könüllü daxil olması zamanı və hərbi qulluqçuların şəhadətləndirilməsi stasionar müayinədən sonra aparılır.
-«a» bəndinə kəskin dərəcədə ifadə edilmiş şəxsiyyətin dəyişməsi ilə, intellektualmnestik pozuntularla təzahür edən xroniki alkoholizm, o cümlədən uzunmüddətli və ya təkrarlanan alkohol (metalkohol) psixozları, narkomaniya və toksikomaniyalar aid edilir.
-«b» bəndinə şəxsiyyətin orta dərəcədə dəyişməsi, özünə tənqidin enməsi, müalicəyə müsbət meylin olmaması, həmçinin stasionar müalicənin uğursuzluğu ilə nəticələnən narkomaniya və toksikomaniyalar aid edilir.
-«c» bəndinə şəxsiyyət pozuntuları, reaktivliyin dəyişməsi halları və fiziki asılılığın olmadığı xroniki alkoholizmin başlanğıc mərhələsi aiddir. Zabitlər, müalicəyə qəti meylli olduqda, komandanlığın rəyi nəzərə alınmaqla, hərbi xidmətə yararlı sayıla bilərlər. Hərbi xidmətə könüllü daxil olmuş gizirlər, miçmanlar, əsgərlər, matroslar və çavuşlar dinc dövrdə hərbi xidmətə yararsız, müharibə dövründə məhdud yararlı sayılırlar.
-Ruhi pozuntu yoxsa, ara-sıra və ya epizodik narkotik və ya digər toksiki maddələrin qəbul edilməsi bu maddənin tətbiq edilməsi üçün əsas ola bilməz.

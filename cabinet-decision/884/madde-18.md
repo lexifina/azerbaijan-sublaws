@@ -1,0 +1,8 @@
+Maddə 18
+Bu maddə psixopatiyaları, şəxsiyyətin patoloji inkişafını, ruhi infantilizmi (onun bütün formalarını) və digər pozuntuları nəzərdə tutur.
+Şəxsiyyət pozuntularının diaqnostikası üçün obyektiv anamnestik məlumatlar, həmçinin psixiatriya stasionarı şəraitində hərtərəfli müayinə tələb olunur. Hərbi qulluqçuların şəhadətləndirilməsi şəxsi işlərin, xidməti və tibbi xasiyyətnamələrin öyrənilməsindən sonra aparılmalıdır.
+«a» bəndinə kəskin dərəcədə ifadə olunmuş, kompensasiya olmayan nüvə forması adlanan psixopatiyalar və hərbi xidmət vəzifələrini uzun müddət icra etməyə imkan verməyən, dərin və davamlı xəstəlik əlamətləri ilə xarakterizə edilən şəxsiyyətin patoloji inkişafı (paranoyal, opsessiv-fobik və digər) pozuntuları aid edilir.
+«b» bəndinə affektiv tutmalar, asanlıqla reaktiv hallara səbəb olan, vegetativ əsəb sisteminin aydın görünən qeyri-sabitlik əlamətləri ilə təzahür edən, orta dərəcəli şəxsiyyət pozuntuları, psixopatiyalar və şəxsiyyətin patoloji inkişafı kimi formalar aid edilir.
+«c» bəndinə, tibb müəssisələri, təhsil müəssisələri və iş yerinin sənədləri ilə təsdiq edilən, psixopatiya səviyyəsinə çatmayan, davamlı (3 ildən çox) emosional-iradi və digər patoloji əlamətlər verməyən, ruhi infantilizm və digər şəxsiyyət pozuntuları (tranzitor, parsial) aid edilir.
+Konkret xarici zərərli amillərlə (infeksiyalar, intoksikasiyalar, travmalar və i.a.) əlaqədar yaranan psixopatobənzər vəziyyətlər, həmçinin maraqpozuntuları olan şəxslər «Xəstəliklər cədvəli»nin ruhi-əsəb pozuntularının müvafiq nozoloji formalarına uyğun olaraq tibbi şəhadətləndirilirlər.
+Şəxsiyyətin patoloji xüsusiyyətlərindən irəli gəlməyən, qondarma, qəsdən yaradılan davranış və intizamsızlıq əlamətləri kimi hallar şəxsiyyət pozuntuları kimi qiymətləndirilə bilməz.

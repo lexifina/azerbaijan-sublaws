@@ -1,6 +1,0 @@
-Maddə 40
-Bu maddə ilə «Xəstəliklər cədvəlinin» I-II qrafaları üzrə şəhadətləndirilənlər üçün hərbi xidmətkeçməyə mane olmayan, pıçıltılı nitqi eşitmə bir qulaqla 1 m, digər qulaqla 4 m-dən az olmamalı və ya hər iki qulaqda 3 m-dən az olmamalıdır.
-Lal-karlıq və ya hər iki qulağın karlığı, lal-karlar üçün yaradılmış səhiyyə müəssisələri, təşkilatlar və tədris müəssisələri tərəfindən təsdiq edilməlidir. Qışqırığın qulaq seyvanı yanında eşidilməməsini karlıq hesab etmək lazımdır.
-Eşitmənin zəifləməsi dərəcəsini təyin edərkən pıçıltılı nitqlə adi müayinədən başqa, danışıq və pıçıltılı nitq, kamertonlarla çoxsaylı (5 dəfədən az olmayaraq) xüsusi müayinələr və qulaqların barofunksiyasının mütləq təyin edilməsi ilə tonal həddi audiometriya müayinəsi lazımdır. Bir qulağın və ya hər iki qulağın karlığına şübhə olduqda, karlığın obyektiv təyin edilməsi üsullarından, yəni Barani şıqqıldağının tətbiqindən, Hovseyev, Popov, Stenger, Hilov təcrübələrindən və s. istifadə edilir.
-Eşitməni yaxşılaşdıran cərrahi əməliyyatlardan sonra «Xəstəliklər cədvəlinin» III qrafası üzrə şəhadətləndirilənlərə ayrı-ayrı hallarda 41-ci maddə ilə xəstəliyə görə məzuniyyət verilir*.
-Qan dövranı sİstemİnİn xəstəlİklərİ

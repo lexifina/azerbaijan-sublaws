@@ -1,0 +1,2 @@
+Maddə 4
+Cüzam diaqnozu təyin edildiyi halda hərbi qulluqçular hərbi xidmətə yararsız hesab edilirlər. Müvafiq səhiyyə orqanı tərəfindən qeydiyyata götürülmüş cüzama tutulan xəstənin ailəsindən olan vətəndaşlar ilkin hərbi qeydiyyata götürülərkən və hərbi xidmətə çağırılarkən, habelə belə ailələrdən olan hərbi qulluqçular hərbi xidmətə yararsız hesab edilirlər. Anamnezində qeyri-ailə təması olan şəxslər müayinəyə göndərilirlər və yoluxma əlamətləri olmadıqda hərbi xidmətə yararlı hesab edilirlər.

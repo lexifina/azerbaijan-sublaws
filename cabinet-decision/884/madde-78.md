@@ -1,0 +1,5 @@
+Maddə 78
+Bu maddə ilə vətəndaşlar, ilkin hərbi qeydiyyata götürülərkən, hərbi xidmətə çağırılarkən, hərbi xidmətə könüllü daxil olarkən, əgər onlarda böyrəklərin keçirilmiş kəskin iltihabi xəstəliyindən sonra sidikdə patoloji dəyişikliklər qalırsa, 12 ay müddətinə hərbi xidmətə müvəqqəti yararsız hesab edilirlər.
+Hərbi qulluqçuların xəstəliyə görə məzuniyyətə ehtiyacı olması barədə rəy yalnız kəskin diffuz qlomerulonefritlərdə, kəskin pielonefritlərin uzun çəkən fəsadlaşma ilə keçməsindən, habelə qadın cinsiyyət orqanlarının kəskin (2 aydan artıq olmayan müddətdə) iltihabi xəstəliklərindən (bartolinit, vulvit, kolpit, endometrit, andeksit) sonra çıxarılır.
+Böyrəklərin kəskin iltihabi xəstəliklərindən sonra böyrəklərin funksiyasının pozulması və sidikdə patoloji dəyişikliklər barəsində məlumatlar olmadıqda, şəhadətləndirilənlər hərbi xidmətə yararlı hesab edilirlər. Xroniki nefritin (pielonefritin) olub-olmaması barədə son nəticə təkrar stasionar müayinədən sonra çıxarıla bilər.
+Hamiləlik, doğuş, doğuşdan sonrakı dövr və onların fəsadları

@@ -1,0 +1,5 @@
+Maddə 9
+«a» bəndinə keçirilən müalicənin səmərəsi olmadıqda və ya müvəqqəti xarakter daşıdıqda qanın və qanyaratma orqanlarının bədxassəli xəstəlikləri aiddir.
+Tədricən şiddətlənən, müalicəsi uzunmüddətli müsbət səmərə verən, ildə bir dəfədən artıq olmayaraq kəskinləşən və hərbi xidmət vəzifələrini icra etmək imkanı saxlanılan xəstəlik olduqda şəhadətləndirilmə «b» bəndi üzrə keçirilir.
+«c» bəndinə qanın və qanyaratma orqanlarının bədxassəli xəstəliklərinə görə şüa və sitostatik terapiyadan sonrakı vəziyyətlər aiddir. Xəstəliyə görə məzuniyyət yalnız şüa və sitostatik terapiyanın birinci kursundan sonra verilir.
+«Xəstəliklər cədvəli»nin III qrafası ilə şəhadətləndirilən və hərbi xidmətkeçmənin son yaş həddinə çatan, habelə, təşkilati-ştat tədbirləri ilə əlaqədar, başqa səbəblərə görə hərbi xidmətdən buraxılmalı olan hərbi qulluqçular bədxassəli prosesin nahiyəsindən, mərhələsindən və yayılmasından, habelə xəstəliyin başlanğıcından keçən vaxtdan asılı olmayaraq, «a» bəndi üzrə şəhadətləndirilirlər.
