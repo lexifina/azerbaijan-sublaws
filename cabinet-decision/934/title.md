@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikasının Qanununa və "Narkoloji xidmət və nəzarət haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2002-ci il 27 may tarixli, 705 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+I. Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 11 sentyabr tarixli, 165 nömrəli qərarı ilə təsdiq edilmiş "Narkotik vasitələrin və psixotrop maddələrin tibbi məqsədlərlə istifadə edilməsi Qaydası və şərtləri, habelə narkoloji xəstələr barəsində tibbi tədbirlərin tətbiq edilməsi Qaydası"nın ikinci bölməsinin 1-ci bəndi və Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 4 fevral tarixli, 21 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikası Nazirlər Kabinetinin dəyişikliklər və əlavələr edilən bəzi qərarlarının Siyahısı"nın 4-cü bəndinin 4-cü abzası aşağıdakı yeni redaksiyada verilsin:
+"1. Azərbaycan Respublikasının ərazisində narkoloji xəstəliklərin müalicəsi cəzaçəkmə müəssisələri və istintaq təcridxanaları istisna olmaqla, yalnız narkoloji tibb müəssisələrində həyata keçirilir".
+II. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 27 sentyabr 2002-ci il № 148
