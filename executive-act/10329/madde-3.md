@@ -1,0 +1,8 @@
+Maddə 3. Cəmiyyətin məqsədi və fəaliyyətinin predmeti.
+3.1. Cəmiyyətin əsas məqsədi mənfəət əldə etməkdir.
+3.2.Səhmdar cəmiyyətin əsas fəaliyyət növləri:
+______________________________________________________________________________________
+______________________________________________________________________________________
+______________________________________________________________________________________
+(konkret fəaliyyət növləri göstərilir)
+Azərbaycan Respublikası qanunvericiliyi ilə qadağan edilməyən digər fəaliyyət növünü həyata keçirir.
