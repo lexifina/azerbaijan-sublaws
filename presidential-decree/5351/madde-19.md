@@ -1,0 +1,4 @@
+Maddə 19. Yerli icra hakimiyyətlərinin dövlət mülkiyyətinin tərkibinə daxil olmayan müəssisə, idarə və təşkilatlarla münasibətləri
+1. Yerli icra hakimiyyətlərinin qeyri-dövlət müəssisə, idarə və təşkilatlarla münasibətləri müqavilə əsasında qurulur.
+2. Yerli icra hakimiyyəti başçıları müvafiq ərazilərdə sahibkarlıq fəaliyyətinin inkişafına kömək göstərirlər.
+3. Yerli icra hakimiyyəti başçıları müvafiq ərazinin kompleks sosial-iqtisadi inkişafında bütün müəssisələrin və təşkilatların iştirakını və qarşılıqlı əlaqəsini təmin edirlər, istehsal və sosial infrastrukturun, təbiəti mühafizə tədbirlərinin (obyektlərinin) maliyyələşdirilməsi, tikintisi, təmiri və saxlanılması məqsədi ilə könüllülük əsasında fiziki və hüquqi şəxslərin vəsaitlərini cəlb edə bilərlər, həmin vəsaitləri yerli icra hakimiyyəti orqanlarının vəsaitləri ilə birləşdirə bilərlər.

@@ -1,0 +1,3 @@
+Maddə 20. Yerli icra hakimiyyətlərinin maddi-texniki təminatı
+1. Yerli icra hakimiyyətlərinin, habelə onların tabeliyində olan müəssisələrin, idarələrin və təşkilatların maddi-texniki təminatı müəyyən edilmiş qaydada birbaşa təsərrüfat əlaqələri, topdansatış və pərakəndə ticarət əsasında, habelə müəyyən edilmiş digər qaydada həyata keçirilir.
+2. Ərazinin sosial-iqtisadi inkişafı üçün zəruri maddi resurslar yerli icra hakimiyyətlərinə Azərbaycan Respublikasının Nazirlər Kabineti, Naxçıvan Muxtar Respublikasında həm də Naxçıvan Muxtar Respublikasının Nazirlər Kabineti, habelə müvafiq mərkəzi icra hakimiyyəti orqanları tərəfindən qanunvericiliklə müəyyən edilmiş qaydada ayrılır.
