@@ -7,7 +7,7 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1. “Kənd (şəhər, qəsəbə, sahə) inzibati ərazi dairəsi üzrə mal-qara və quşların uçota alınmasının yekunları haqqında” 6 №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Kənd (şəhər, qəsəbə, sahə) inzibati ərazi dairəsi üzrə mal-qara və quşların uçota alınmasının yekunları haqqında” 6 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.2. “Kənd (şəhər, qəsəbə, sahə) inzibati ərazi dairəsi üzrə mal-qara və quşların uçota alınmasının yekunları haqqında” 6 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).[^1]
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Dövlət Statistika Komitəsinin 06 iyul 2011-ci il tarixli 23/11 №-li sərəncamı ilə təsdiq edilmiş “Kənd inzibati ərazi dairəsi üzrə mal-qaranın uçota alınmasının yekunları haqqında” 6 №-li illik rəsmi statistika hesabatı forması ləğv edilsin.
 4. Kənd təsərrüfatı və ekologiya statistikası şöbəsi (R.Bayramov):
@@ -50,3 +50,8 @@ Hesabat formasının 1-ci sütununda inək naxırının cəmi, 2-ci sütunda o c
 47-ci sütunda su siçovulları (qunduzlar), 48-ci sütunda onlardan ana su siçovulları göstərilir.
 49-cu sütunda zebuların sayı göstərilir.
 Rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 oktyabr 2025-ci il tarixli 25/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202510012511, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2025-ci il) (Bu Qərar 2027-ci il martın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 oktyabr 2025-ci il tarixli 25/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202510012511, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2025-ci il) (Bu Qərar 2027-ci il martın 1-dən qüvvəyə minir.) ilə 1-ci hissəsi ləğv edilmişdir.
