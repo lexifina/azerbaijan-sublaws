@@ -1,0 +1,7 @@
+"Azərbaycan Respublikasında dövlət dili haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi və "Azərbaycan Respublikasında dövlət dili haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi barədə "Azərbaycan Respublikası Milli Məclisinin 1992-ci il 22 dekabr tarixli 414 nömrəli Qərarının qüvvədən düşmüş hesab edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Azərbaycan Respublikasında dövlət dili haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi və "Azərbaycan Respublikasında dövlət dili haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi barədə "Azərbaycan Respublikası Milli Məclisinin 1992-ci il 22 dekabr tarixli 414 nömrəli Qərarının qüvvədən düşmüş hesab edilməsi haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
+1. Müəyyən edilsin ki, "Ərazi quruluşu və inzibati ərazi bölgüsü haqqında" Azərbaycan Respublikası Qanununun 9.9-cu maddəsində nəzərdə tutulmuş "müvafiq qurum"un səlahiyyətlərini Azərbaycan Respublikasının Dövlət Dil Komissiyası həyata keçirir.
+2. Bu Fərman imzalandığı gündən qüvvəyə minir.
+İlham ƏLİYEV, Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 29 yanvar 2004-cü il № 17
