@@ -1,0 +1,15 @@
+"Bələdiyyələrin fəaliyyətinə inzibati nəzarət haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunlarına əlavələr edilməsi barədə" Azərbaycan Respublikası Qanununun icrasının təmin edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Bələdiyyələrin fəaliyyətinə inzibati nəzarət haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunlarına əlavələr edilməsi barədə" Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun icrasını təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki, Azərbaycan Respublikasının 1996-cı il 17 may tarixli 74-lQ nömrəli Qanunu ilə təsdiq edilmiş ""Azərbaycan Respublikası Milli Məclisinin Daxili Nizamnaməsi"nin 21.1-ci maddəsinin adında və dördüncü hissəsində, "Bələdiyyələrin statusu haqqında' Azərbaycan Respublikası Qanununun 48-ci maddəsinin 1-ci bəndinin ikinci cümləsində, "Bələdiyyə torpaqlarının idarə edilməsi haqqında" Azərbaycan Respublikası Qanununun 6.7-ci maddəsinin üçüncü cümləsində və Azərbaycan Respublikasının 2002-ci il 15 mart tarixli 274-1IQ nömrəli Qanunu ilə təsdiq edilmiş "Bələdiyyə torpaqlarının ayrılmasına dair sənədlərin hazırlanması və razılaşdırılması qaydaları haqqında Əsasnamənin 16-cı bəndinin dördüncü cümləsində nəzərdə tutulmuş "bələdiyyələrin fəaliyyətinə inzibati nəzarəti həyata keçirən orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Ədliyyə Nazirliyi həyata keçirir.
+2. "Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2000-ci il 29 avqust tarixli 389 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 8, III kitab, maddə 612; 2001-ci il, № 7, maddə 462, № 12, maddə 755; 2002-ci il, № 1, maddə 49, № 5, maddələr 260, 275, № 8, maddələr 478, 484, 486; 2003-cü il, № 6, maddə 299, № 8, maddə 434, № 9, maddə 478, № 10, maddələr 546, 547, 560, 571, 582; Azərbaycan Respublikası Prezidentinin 2004-cü il 9 yanvar tarixli 12 nömrəli, 29 yanvar tarixli 20 nömrəli, 12 fevral tarixli 30 nömrəli, 3 mart tarixli 37 nömrəli və 23 aprel tarixli 55 nömrəli fərmanları) 2-ci bəndinə aşağıdakı məzmunda iyirmi səkkizinci abzas əlavə edilsin: [^1]
+"həmin Məcəllənin 326.1-cı maddəsində "bələdiyyələrin fəaliyyətinə inzibati nəzarəti həyata keçirən orqan" dedikdə Azərbaycan Respublikasının Ədliyyə Nazirliyi nəzərdə tutulur.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 26 may 2004-cü il
+№ 73
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+3 avqust 2004-cü il tarixli 99 nömrəli Fərman (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004cü il, № 8, maddə 607)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 avqust 2004-cü il tarixli 99 nömrəli Fərman ilə 2-ci bəndin birinci abzasında "aşağıdakı məzmunda iyirmi dördüncü" sözləri "2-ci bəndinə aşağıdakı məzmunda iyirmi səkkizinci" sözləri ilə əvəz edilmişdir.
