@@ -1,0 +1,5 @@
+Dövlət qeydiyyatına alınmışdır." Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat №-3108 "28" yanvar 2005-ci il Nazir ___________ F.Məmmədov | "Təsdiq edirəm" Azərbaycan Respublikasının Dövlət Gömrük Komitəsi Əmr №-003 "11" yanvar 2005-ci il Sədr _____________ K.Heydərov
+"Xarici dövlətlərin avtonəqliyyat vasitələrinin Azərbaycan Respublikası ərazisinə
+daxil olması və bu ərazidən sərnişin və yük daşınması üçün istifadə etməsinə görə yol vergilərinin hesablanıb tutulması haqqında Təlimat"a dəyişiklik.
+Azərbaycan Respublikası Dövlət Gömrük Komitəsinin 14.03.2003-cü il tarixli, 026 nömrəli əmri ilə təsdiq edilmiş, Azərbaycan Respublikasının Ədliyyə Nazirliyində 24.03.2003-cü il tarixli, 2967 nömrəli şəhadətnamə verilməklə dövlət qeydiyyatına alınmış "Xarici dövlətlərin avtonəqliyyat vasitələrinin Azərbaycan Respublikası ərazisinə daxil olması və bu ərazidən sərnişin və yük daşınması üçün istifadə etməsinə görə yol vergilərinin hesablanıb tutulması haqqında Təlimat”a aşağıdakı dəyişiklik edilsin:
+1) 2.1.3-cü bəndin cədvəlindəki "1 həftəyədək" sözləri "2 həftəyədək" sözləri ilə əvəz edilsin.
