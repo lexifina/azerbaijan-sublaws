@@ -1,0 +1,9 @@
+"Dövlət satınalmaları haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Dövlət satınalmaları haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2002-ci il 29 yanvar tarixli, 668 nömrəli Fərmanının icrası məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 2 dekabr tarixli, 168 nömrəli qərarı ilə təsdiq edilmiş "Nümunəvi özəl kənd təsərrüfatı müəssisələrinin yaradılması layihəsinin tətbiqi üzrə rayon işçi orqanı haqqında Əsasnamə"nin 2.1.-ci bəndinin beşinci abzasında "(tender müsabiqələrinin keçirilməsi vasitəsi ilə inventar, avadanlıq, nəqliyyat vasitələri və digər məsələlərin həlli və s.)" sözləri "(dövlət satınalmaları haqqında qanunvericiliyə uyğun inventar, avadanlıq, nəqliyyat vasitələrinin alınması, bu sahədə digər məsələlərin həlli və s.)" sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 15 aprel tarixli, 77 nömrəli qərarı ilə təsdiq edilmiş "Dövlət büdcəsinin "İqtisadi islahatların həyata keçirilməsi ilə bağlı xərclər" maddəsində nəzərdə tutulan vəsaitdən istifadə olunması haqqında Əsasnamə"nin 3.2-ci bəndində "tender əsasında" sözləri "dövlət satınalmaları haqqında qanunvericiliyə uyğun" sözləri ilə əvəz edilsin.
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 2 fevral tarixli, 32 nömrəli qərarı ilə təsdiq edilmiş "Dövlət əmlakının özəlləşdirilməsində iştirak etmək üçün təqdim edilməli sənədlərin siyahısı və qaydaları"nın 2.3-cü bəndinin dördüncü abzasında "tender" sözü "müsabiqə" sözü ilə əvəz edilsin.
+4. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 16 avqust 2002-ci il № 134
