@@ -1,7 +1,7 @@
 Çernobıl AES-də 30 kilometrlik zona (köçürülmə zonası) daxilində qəza nəticələrini aradan qaldırmaq işində iştirak etmiş şəxslərə bəzi əlavə güzəştlər haqqında
 AZƏRBAYCAN SSR NAZİRLƏR SOVETİNİN QƏRARI
 Çernobıl AES-də 30 kilometrlik zona (köçürülmə zonası) daxilində qəza nəticələrini aradan qaldırmaq işində iştirak etmiş şəxslərin sosial təminatını yaxşılaşdırmaq məqsədi ilə Azərbaycan SSR Nazirlər Soveti qərara alır:
-1. Çernobıl AES-də 1988-ci ildə qəza nəticələrini aradan qaldırmağın iştirakçılar güzəştlərdə 1986-1987-ci illərdə həmin işlərin iştirakçılarına bərabər tutulsunlar.
+1. Çernobıl AES-də 1988-ci ildə qəza nəticələrini aradan qaldırmağın iştirakçılar güzəştlərdə 1986-1987-ci illərdə həmin işlərin iştirakçılarına bərabər tutulsunlar.[^1]
 2. Çeonobıl AES-də qəza nəticələrini aradan qaldırmaqda iştirak etmiş şəxslər onların uşaqlarının məktəbəqədər uşaq tərbiyə müəssisələrində və internat məktəblərdə olmasına görə haqq ödəməkdən azad edilsinlər.
 3. Çernobıl AES-də qəza nəticələrini aradan qaldırmaqda iştirak etmiş şəxslərə istifadə olunmamış sanatoriya-kurort putyovkasının əvəzi Böyük Vətən müharibəsi əlilləri üçün qoyulmuş qaydada ödənilsin.
 4. Çernobıl AES-də qəza nəticələrini aradan qaldırmaqda iştirak etmiş şəxslərə respublikanın şəhərlərinə və kənd yerlərində inzibati rayon daxilində taksidən savayı sərnişin nəqliyyatının bütün növlərində pulsuz gediş hüququ verilsin.
@@ -15,3 +15,8 @@ Azərbaycan SSR Nazirlər Sovetinin sədri H. HƏSƏNOV
 Azərbaycan SSR Nazirlər Soveti işlər müdirinin müavini İ. HACIYEV
 Bakı şəhəri, 20 dekabr 1990-cı il
 № 577
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 fevral 1994-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 fevral 1994-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 1, 3, 4, 7, 8, 9, 10-cu bəndləri qüvvəsini itirmiş hesab edilmişdir.
