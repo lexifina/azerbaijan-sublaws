@@ -1,0 +1,21 @@
+Kolxozların əmlakının dövlət icbari sığortası haqqında
+AZƏRBAYCAN SSR NAZİRLƏR SOVETİ QƏRAR
+«SSRİ-də kooperasiya haqqında» SSRİ Qanununun həyata keçirilməsi qaydası barədə SSRİ Ali Sovetinin 1988-ci il 26 may tarixli qərarına əsasən 1991-ci ilin 1 yanvarından kolxozların əmlakının dövlət icbari sığortasını könüllü sığorta ilə əvəz etmək nəzərdə tutulur.
+Kolxozların mülkiyyətinin sığortasında icbari forma həmişə üstünlük təşkil etmişdir. Respublikanın kənd təsərrüfatı istehsalı onun təbii iqlim şəraitindən bilavasitə asılıdır. Təbii fəlakətlər və əlverişsiz hava nəticəsində onların istehsal sahələrində böyük itkilər törətməsi ayrı-ayrı təsərrüfatların deyil, bütünlükdə respublikanın iqtisadiyyatına zərər vurur.
+Uzunmüddətli iş təcrübəsi göstərir ki, icbari sığorta öz mahiyyətinə görə könüllü sığortadan üstündür. İcbari sığorta ilə müqayisədə könüllü sığortanın tədiyyə tariflərinin miqdarı artır və bu xüsusilə riskli əkinçilik təsərrüfatlarının iqtisadiyyatına mənfi təsir göstərir.
+Kolxozların əmlakının dövlət icbari sığortasının onların iqtisadiyyatında üstünlüyünü nəzərə alaraq, Azərbaycan SSR Nazirlər Soveti qərara alır:
+1. 1991-ci ilin yanvarın 1-dən başlayaraq kolxozların əmlakının dövlət icbari sığortasının respublikanın ərazisində saxlanılması haqqında Azərbaycan SSR Maliyyə Nazirliyi və Azərbaycan SSR Dövlət Aqrar-Sənaye Komitəsinin təklifi qəbul edilsin.
+2. Kolxozların, sovxozların və digər dövlət kənd təsərrüfatı müəssisələrinin əmlakının dövlət icbari sığortası üzrə qüvvədə olan qanunvericiliyin ayrı-ayrı müddəalarında aşağıdakı dəyişikliklər edilsin:
+sığorta tədiyələri axırıncı beş il üçün orta məhsuldarlıq və qüvvədə olan dövlət alış qiymətləri nəzərə alınmaqla, cari ilə təsərrüfatda əkilmiş bitkilərin sahəsinə hesablamalı;
+damazlıq şəhadətnamələri olan (Dövlət damazlıq kitabında qeyd olunmayan) cins heyvanların xəstəliklər, təbii fəlakətlər, yanğın, elektrik cərəyanının vurması və başqa bədbəxt hadisələr nəticəsində məhv olması (tələf olması, məcburi kəsilməsi və ya məhv edilməsi) hallarında sığorta etməli;
+yumurta verən cinsdən olan ev quşlarının 5 aylıq yaşında, broyler istehsalı üçün ixtisaslaşan quş fabriklərindəki quşların 1 aylıq yaşında keçici xəstəliklər, təbii fəlakətlər, yanğın və elektrik cərəyanının vurması nəticəsində məhv olması (tələf olması, məcburi kəsilməsi və ya məhv edilməsi) hallarından sığorta etmək;
+əmlakın konkret növünə görə verilmiş illik tədiyələrdən 30%-ə qədər miqdarında güzəştlər verməli (əgər kənd təsərrüfatı müəssisəsi hər hansı kənd təsərrüfatı bitkiləri, heyvanlar və çoxillik əkmələr üçün kənd təsərrüfatı müəssisələrinə 3 il ərzində sığorta ödənişi verməmişdirsə — 10%, 4 ildə — 20%, 5 ildə və daha çox illərdə — 30% miqdarında güzəşt verməli);
+kolxozların əmlakının sığortası üzrə respublika ehtiyat fondu və sovxozların və digər kənd təsərrüfatı müəssisələri əmlakının sığortası üzrə respublika ehtiyat fondunu kolxozların, sovxozların və digər kənd təsərrüfatı müəssisələri əmlakının sığortası üzrə respublika ehtiyat fondunda birləşdirməli.
+Kənd təsərrüfatı müəssisələri əmlakının dövlət icbari sığortası üzrə ilin axırına respublika dövlət sığortası orqanlarında əmələ gələn mədaxilin məxaricdən artıq olan məbləğinin bölüşdürülməsi qaydasını aşağıdakı kimi dəyişməli:
+75%-i respublika dövlət sığortası orqanlarının sərəncamında kolxozların, sovxozların və digər kənd təsərrüfatı müəssisələrinin əmlakının sığortası üzrə respublika ehtiyat fondunda qalmalı vəsait kredit idarələrinin xüsusi hesabında saxlanmalı;
+25%-i pul ehtiyatlarından geri alınası ssudaların, habelə bu fondda olan respublika vəsaitləri hüdudunda qaytarılmayan ssudaların verilməsi üçün istifadə ediləcək kolxozların, sovxozların və digər dövlət kənd təsərrüfatı müəssisələri əmlakının sığortası üzrə ümumittifaq respublikalararası ehtiyat fonduna yönəldilməli.
+Kolxoz və sovxozlar üzrə tədiyələrin tarifləri elə dəqiqləşdirilməlidir ki, onlar kənd təsərrüfatı bitkiləri və çoxillik əkmələr üzrə — 10 il üçün, heyvanlar, binalar, tikililər və digər əmlak üzrə — 5 il üçün, verilmiş sığorta ödənişlərinin əmələ gəlmiş orta səviyyəsinə müvafiq olsun.
+Azərbaycan SSR Nazirlər Sovetinin sədri H.HƏSƏNOV
+Azərbaycan SSR Nazirlər Soveti işlər müdirinin müavini İ.HACIYEV
+Bakı şəhəri, 4 fevral 1991-ci il
+№ 119
