@@ -1,0 +1,58 @@
+Azərbaycan Respublikası vətəndaşlarının 1997-ci ilin oktyabr ayında həqiqi hərbi xidmətə çağırılmasının təmin edilməsi tədbirləri haqqında
+Azərbaycan Respublİkası Nazİrlər Kabİnetİnİn Qərarı
+Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası vətəndaşlarının 1997-ci ilin oktyabr ayında həqiqi hərbi xidmətə çağırılması haqqında” 1997-ci il 20 sentyabr tarixli 633 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikasının Müdafiə Nazirliyi və Səhiyyə Nazirliyi tərəfindən təqdim edilmiş 1997-ci il oktyabr ayının 1-dən 20-nə qədər həqiqi hərbi xidmətə çağırış vaxtı rayon (şəhər) çağırış komissiyalarına rəhbərlik və onların fəaliyyətinə nəzarət üzrə Respublika Çağırış Komissiyasının tərkibi təsdiq edilsin (əlavə olunur).
+2. Naxçıvan Muxtar Respublikasının Nazirlər Kabineti Naxçıvan Muxtar Respublikasının Respublika çağırış komissiyasını, respublikanın şəhər və rayonlarının icra hakimiyyəti başçıları isə müvafiq şəhər və rayon çağırış komissiyalarını yaratsınlar.
+Çağırış komissiyaları:
+çağırışçıların həqiqi hərbi xidmətə çağırılması və xidmət yerlərinə getmələri üçün onların respublika toplanış məntəqəsinə göndərilməsini təmin etsinlər;
+həqiqi hərbi xidmətə yararlılığı yoxlamaq məqsədilə çağırış komissiyalarından keçmək üçün vətəndaşların hərbi komissarlıqların çağırış məntəqələrinə mütəşəkkil gəlişinin təminatı ilə bağlı tədbir görsünlər və bu məqsədlər üçün lazımi nəqliyyat ayırsınlar;
+hərbi komissarlıqları bu məqsədlərə uyğunlaşdırılmış avadanlıqla təchiz edilmiş toplanış məntəqələri ilə təmin etsinlər, lazımi sayda həkim, texniki işçi və xidməti şəxslər ayırsınlar;
+çağırışçıların həqiqi hərbi xidmətə təntənəli yola salınmasını təşkil etsinlər;
+həqiqi hərbi xidmətə çağırılmış vətəndaşların ailələrinə qayğı göstərsinlər, bu ailələrin güzəştləri və müavinətləri haqqında qüvvədə olan qanunvericiliyə ciddi əməl edilməsi üçün tədbir görsünlər.
+Respublika şəhərlərinin və rayonlarının icra hakimiyyəti orqanları vətəndaşların həqiqi hərbi xidmətə çağırışının hazırlanması, təşkili və keçirilməsində hərbi komissarlıqlara hərtərəfli yardım etsinlər.
+3. Azərbaycan Respublikasının Səhiyyə Nazirliyi respublika, şəhər və rayon çağırış komissiyalarında işləmək üçün lazımi sayda ixtisaslı həkim-mütəxəssislərin və orta tibb işçilərinin ayırılmasını, onların müvafiq tibbi texnika, alətlər və digər vasitələrlə komplektləşdirilməsini təmin etsin. Çağırışçıların tibbi yoxlanışının keyfiyyəti üzərində nəzarət təmin etsin.
+4. Azərbaycan Respublikasının Daxili İşlər Nazirliyi vətəndaşların həqiqi hərbi xidmətə çağırışını həyata keçirməkdə hərbi komissarlıqlara hərtərəfli kömək və yardım etsin. Ümumi hərbi mükəlləfiyyətdən yayınan şəxslərin axtarışı həyata keçirilsin, yoxlama məntəqələrində, hərbi komissarlıqların toplanış və çağırış məntəqələrində ictimai asayişin təmin edilməsi üçün lazımi sayda polis işçiləri, habelə respublika ərazisində çağırışçıları daşıyan avtomobil dəstələrinin müşayiəti üçün Dövlət Yol Polisi patrul maşınları ayırsın.
+5. Azərbaycan Dövlət Dəmir Yolu Azərbaycan Respublikası Müdafiə Nazirliyinin təqdim etdiyi çağırışçıların daşınması planına uyğun onların vaxtında xidmət yerlərinə göndərilməsini təmin etsin.
+6. “Azəravtonəqliyyat” Dövlət Konserni Azərbaycan Respublikası Müdafiə Nazirliyinin təqdimatı üzrə respublika ərazisində çağırışçıların daşınmasını təmin etsin.
+Bakı şəhəri İcra Hakimiyyətinin “Sərnişinnəqliyyat” Baş İdarəsi Azərbaycan Respublikası Müdafiə Nazirliyinin təqdimatı üzrə Bakı şəhərində çağırışçıların daşınmasını təmin etsin və 1997-ci il oktyabr ayının 1-dən 20-dək respublika toplanış məntəqəsinin və tibbi komissiyasının işini təşkil etmək üçün 6 avtobus ayırsın.
+7. Azərbaycan Respublikasının Rabitə Nazirliyi respublika toplanış məntəqəsini, rayon və şəhər hərbi komissarlıqlarının çağırış məntəqələrini etibarlı və fasiləsiz telefon rabitəsi ilə təmin etsin.
+8. Azərbaycan Respublikasının Mədəniyyət Nazirliyi çağırış dövründə respublika toplanış məntəqəsinə, həmçinin rayon və şəhər hərbi komissarlıqlarının çağırış məntəqələrinə bədii kollektivləri, konsert briqadalarını və incəsənət ustalarını cəlb etməklə mədəni hamilik işinin aparılmasını təşkil etsin.
+9. Bu qərarın icrasına nəzarət Azərbaycan Respublikasının Müdafiə Nazirliyi və Nazirlər Kabineti İşlər İdarəsinin hərbi və inzibati orqanlar şöbəsinə həvalə edilsin.
+Azərbaycan Respublikasının Baş naziri
+A. Rasİzadə
+Bakı şəhəri, 30 sentyabr 1997-ci il
+№ 112
+Azərbaycan Respublikası Nazirlər Kabinetinin
+1997-ci il 30 sentyabr tarixli 112 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+1997-ci il oktyabr ayının 1-dən 20-nə qədər həqiqi hərbi xidmətə çağırış vaxtı rayon (şəhər) çağırış komissiyalarına rəhbərlik və onların fəaliyyətinə nəzarət üzrə Respublika Çağırış Komissiyasının
+Tərkİbİ
+Ə. Hüseynov | Azərbaycan Respublikasının hərbi komissarı — Komissiyanın sədri
+T. Səfərəliyev | Daxili İşlər Nazirliyi ictimai təhlükəsizlik idarəsinin rəis müavini
+A. Rəfiyev | Ədliyyə nazirinin müavini
+A. Nəcəfov | ANK sədrinin müavini
+K. Xalıqov | Azərbaycan Respublikası xalq təsərrüfatı üçün təxsislə işçi qüvvəsi saxlayan Respublika Komissiyasının məsul katibi
+A. Abbasquliyev | Səhiyyə Nazirliyinin baş psixiatrı, professor
+Ə. İbrahimov | Tibb Universitetinin daxili xəstəliklər kafedrasının assistenti, terapevt, tibb elmləri namizədi
+F. Ceyranov | Səhiyyə Nazirliyinin baş cərrahı, tibb elmləri doktoru, professor
+M. Novruzov | Səhiyyə Nazirliyinin baş ftiziatrı, tibb elmləri doktoru
+N. Əfəndiyev | Səhiyyə Nazirliyinin baş oftalmoloqu, tibb elmləri doktoru
+A. Musayev | Səhiyyə Nazirliyinin nevropatoloqu, tibb elmləri doktoru
+Ə. Fərzəliyev | Azərbaycan Respublikası Hərbi Komissarlığının hərbi həkim komissiyasının sədri
+Ü. Hüseynov | Azərbaycan Respublikası Hərbi Komissarlığının hərbi həkim komissiyası sədrinin müavini
+M. Cəbrayılov | Azərbaycan Respublikası Hərbi Komissarlığının hərbi həkim komissiyasının həkim-mütəxəssisi
+Ş. Məhəliyev | Bakı şəhər təcili yardım xəstəxanasının həkimi
+S. Sadıxova | Bakı şəhər 6 nömrəli uşaq xəstəxanasının həkim-terapevti
+A. Manafov | Neftçilər xəstəxanasının həkim-nevropatoloqu
+F. Cəfərov | Bakı şəhər psixonevroloji dispanserin həkim-psixiatrı
+N. Quluzadə | Səhiyyə Nazirliyinin göz xəstəlikləri ETİ-nin həkim-oftolmoloqu
+Q. Məmmədov | Akademik Mirqasımov adına Respublika klinik xəstəxananın həkim-otolarinqoloqu
+S. Fərəcova | Bakı şəhər 2 nömrəli dəri-zöhrəvi dispanserin həkim-dermatoveneroloqu
+F. Hüseynov | Bakı şəhər 2 nömrəli stomotoloji poliklinikanın həkim-stomatoloqu
+E. Sabayeva | Akademik Mirqasımov adına Respublika klinik xəstəxananın həkim-rentgenoloqu
+D. Rüstəmova | F. Əfəndiyev adına şəhər klinik xəstəxananın həkim-terapevti
+C. Topçubaşov | Bakı şəhər 2 nömrəli klinik xəstəxananın həkim-cərrahı
+S. Bağırova | Bakı şəhər 16 nömrəli poliklinikanın həkim-oftolmoloqu
+V. Mirqasımov | Bakı şəhər 2 nömrəli klinik psixonevroloji xəstəxanasının həkim-psixiatrı
+A. Məmmədova | Bakı şəhər 4 nömrəli vərəm əleyhinə dispanserin həkim-ftiziatrı
+D. Nəsibova | Akademik Mirqasimov adına Respublika klinik xəstəxananın həkim-terapevti
+E. Məmmədova | Bakı şəhər 15 nömrəli Birləşmiş xəstəxananın həkim-nevropatoloqu
