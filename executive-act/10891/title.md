@@ -1,0 +1,15 @@
+“QEYDƏ ALINMIŞDIR” Azərbaycan Respublikası Ədliyyə Nazirliyində Qeydiyyat № ___2127___ “25” oktyabr 2000-ci il Nazir____________ F. Məmmədov | “TƏSDİQ EDİRƏM” Azərbaycan Respublikası Maliyyə Naziri ________________ Ə. Ələkbərov Əmr № _____İ-155_____ “17” oktyabr 2000-ci il
+“ Büdcədənkənar vəsaitlərin formalaşdırılması, istifadə edilməsi, uçota alınması və hesabatın təqdim olunması qaydaları haqqında təlimat”da dəyişikliklər və əlavələr
+“Büdcədənkənar vəsaitlərin formalaşdırılması, istifadə edilməsi, uçota alınması və hesabatın təqdim olunması qaydaları haqqında təlimat”a aşağıdakı dəyişikliklər və əlavələr edilir:
+Təlimatın 1-ci bölməsinin 1-ci bəndinin 3-cü abzasının 2-ci sətrindəki “ayrıca cari hesablarında” sözlərinin əvəzinə “müvafiq xəzinə hesablarında” sözləri yazılsın.
+2-ci bölmənin 7-ci bəndinin 1-ci abzasından sonra aşağıdakı redaksiyada yeni abzas əlavə edilsin:
+“Azərbaycan Respublikası ərazisində büdcə təşkilatlarının ayrı-ayrı gəlir növlərinin, o cümlədən istehsal-texniki malların satışından, işlərin görülməsindən və xidmətlərin göstərilməsindən, habelə digər fəaliyyətdən əldə olunacaq gəlirlər üzrə dövriyyələrin əlavə dəyər vergisinə cəlb olunması “Əlavə dəyər vergisi haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir”;
+20-ci bəndin əvvəlinə “Yerli struktur vahidlərində yığılaraq mərkəzləşdirilmiş qaydada xərclənmək üçün bütövlükdə onların tabe olduqları yuxarı orqanın sərəncamına köçürüləsi vəsaitlər istisna edilməklə” sözləri əlavə edilsin;
+23-cü bənd aşağıdakı yeni redaksiyada verilsin:
+“Dövlət büdcəsindən maliyyələşən təşkilatların xüsusi vəsaitlər üzrə əməliyyatlarını həyata keçirmək üçün xəzinə orqanlarında müvafiq qaydada xəzinə hesabı açılır”.
+25-ci bəndin 1-ci abzasında “qalıqların” sözlərindən sonra “(xarici dövlətlər, beynəlxalq təşkilatlar, hüquqi və fiziki şəxslər tərəfindən büdcə təşkilatlarına əvəzsiz olaraq verilmiş maddi yardım və qrantlar istisna olmaqla)” sözləri, “əmələ gələn qalıqların 50 faizi” sözlərindən sonra “kitabxanalar üzrə bütövlükdə 100 faiz” sözləri əlavə edilsin və “(bu bölgü ilin sonuna büdcə vəsaitlərini istifadə olunmayaraq təşkilatın xüsusi vəsaitinə aid edilən məbləğlərinə şamil edilmir)” sözləri mətndən çıxarılsın;
+25-ci bəndin 1-ci abzasından sonra aşağıdakı məzmunda yeni abzas əlavə edilsin:
+“Büdcə təşkilatları xüsusi vəsait kimi əldə etdikləri gəlirlərin 5 faizinədək hissəsini tabe olduqları yuxarı təşkilatların sərəncamına köçürə bilər”.
+4-cü bölmənin 35-ci bəndinin 1-ci abzasında “Depozit məbləğləri sözlərindən sonra “bankdakı cari hesabda” sözləri “xəzinə hesabla ında” sözləri ilə əvəz edilsin.
+36-cı bəndin 4-cü sətrindəki “bank hesablarından və Xəzinə Hesabı Kitabından” sözlərinin əvəzinə “xəzinə hesablarından” sözləri ilə əvəz edilsin.
+Təlimatda “Respublika büdcəsi” sözləri “Dövlət büdcəsinin mərkəzləşdirilmiş xərcləri” sözləri ilə, “Yerli büdcə” sözləri “Dövlət büdcəsinin yerli xərcləri” sözləri ilə, “Naxçıvan Muxtar Respublikasının Maliyyə Nazirliyi” sözləri “Naxçıvan Muxtar Respublikasının Maliyyə-İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilsin.
