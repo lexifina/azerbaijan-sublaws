@@ -1,3 +1,0 @@
-Maddə 71. İntizam batalyonundan azad edilmiş şəxslərə bu sənədlər verilir: intizam batalyonundan azad edilmək haqqında arayış, xidməti uçot vərəqəsi, hərbi bilet, tibb kitabçası, ərzaq, əşya və pul attestatları. Xidməti vərəqə və xasiyyətnamə hərbi hissəyə poçt vasitəsilə göndərilir.
-Ordenlər, medallar, deş nişanları və onların sənədləri, pul və qiymətli şeylər, habelə başqa şəxsi əşyalar məhkuma verilir və bu barədə ona şəxsi əşyaların siyahısında və paylama cədvəlində qol çəkdirilir. Şəxsi əşyaların siyahısı intizam batalyonunun qərargahında, paylama cədvəli isə intizam batalyonunun maliyyə xidməti bölməsində saxlanılır.
-Yararsız vəziyyətə düşmüş geyim və ayaqqabı tam yararlı olanları ilə dəyişdirilir.

@@ -1,1 +1,0 @@
-Maddə 18. İntizam batalyonuna göndərilən məhkumlar müddətli xidmət hərbi qulluqçuları üçün müəyyən edilmiş təchizat normasına uyğun olaraq onların istifadəsində olan parad-istirahət və gündəlik geyim formaları ilə təmin edilirlər.

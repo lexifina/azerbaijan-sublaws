@@ -1,1 +1,0 @@
-Maddə 25. Məhkumların yerləşdirilməsi və onlara xidmət üçün nəzərdə tutulmuş yaşayış və qeyri-yaşayış binaları yerləşən ərazi möhkəm hasar və hündürlüyü ən azı 2,5 m olan iki sıra tikanlı məftillə əhatə olunmalı və texniki mühafizə avadanlıqları ilə təmin edilməlidir.

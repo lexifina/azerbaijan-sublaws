@@ -1,2 +1,0 @@
-Maddə 31. Bağlamalarda, sovqatlarda, banderollarda, məktublarda aşkar olunan və məhkuma qadağan edilmiş predmetlər, əşyalar alınır, məhkumun şəxsi əşyalarının siyahısına daxil edilir, cəza müddəti çəkilib qurtaranadək onun digər şəxsi əşyaları ilə birlikdə saxlanılır.
-Silah, bıçaq, zəhərli və narkotik maddələr alınır və məhkuma qaytarılmır. Belə predmetlərin və maddələrin aşkar edilməsi barədə intizam batalyonunun komandiri dərhal hərbi prokurora məlumat verir.

@@ -1,1 +1,0 @@
-Maddə 36. İntizam batalyonunda cəza çəkmə dövründə bütün məhkumlar sıravi əsgər (matros) paqonu daşıyırlar. Məhkumlara müraciət edərkən onları rütbəsi (“sıravi” və ya “matros”) və familiyası ilə çağırırlar. Məhkumlar rəislərinə, özlərindən vəzifəcə böyük olanlara Silahlı Qüvvələrin Daxili xidmət nizamnaməsinin tələblərinə uyğun müraciət edirlər.

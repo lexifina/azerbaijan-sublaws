@@ -1,5 +1,0 @@
-Maddə 41. Rotalarda məhkumların islah edilməsi və yenidən tərbiyə olunması işində intizam batalyonunun komandanlığına kömək məqsədi ilə nümunəvi davranışı olan, əməyə və hərbi xidmətə vicdanla yanaşan şəxslərdən ictimai şuralar təşkil edilir.
-İctimai şura məhkumların yığıncaqlarında seçilir və intizam batalyonunun komandiri tərəfindən təsdiq edilir.
-İctimai şuranın qəbul etdiyi qərarları intizam batalyonunun komandiri təsdiq edir.
-İctimai şura öz işi haqqında məhkumların yığıncaqlarında vaxtaşırı hesabat verir.
-Məhkumların ictimai orqanı olan şura müxtəlif tərbiyə tədbirlərinin təşkilində və keçirilməsində komandirə kömək edir; məhkumların götürdükləri öhdəliklərin yerinə yetirilməsinə nəzarətə və yarışın nəticələrinə yekun vurmağa cəlb olunur; bədii öz-fəaliyyətin, kütləvi-idman işinin təşkilində və divar qəzetlərinin buraxılmasında iştirak edir; intizamsız məhkumlarla fərdi izahat işi aparır; islah olmaqda olanlar sırasına daxil edilməyə və şərti olaraq vaxtından əvvəl azad edilməyə təqdim olunanların namizədliyinin müzakirəsində iştirak edir.

@@ -1,2 +1,0 @@
-Maddə 11. İntizam batalyonunda zabitlərin xidmət müddəti bundan çox olmamalıdır: intizam batalyonunun komandiri vəzifəsini tutan zabitlər üçün 5 il, başqa vəzifə tutanlar üçün isə—3 il. İntizam batalyonunda xidmət müddəti zabitlərin arzusu ilə uzadıla bilər.
-Xidmət müddəti başa çatdıqdan sonra attestasiyadan müsbət keçən zabitlərə gələcəkdə xidmət etmək, o cümlədən attestasiyanın nəticələrinin həyata keçirilməsi qaydasında daha yüksək vəzifəyə təyin olunmaqla xidmət etmək üçün qarnizonu seçmək hüququ verilir.

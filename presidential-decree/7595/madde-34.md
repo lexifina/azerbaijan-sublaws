@@ -1,3 +1,0 @@
-Maddə 34. Məhkumlara qohumları ilə görüşmək üçün ayda iki dəfə dörd saatadək görüş verilir. Bundan əlavə intizam batalyonu komandirinin icazəsi ilə məhkumların məhkum olunmamışdan əvvəl qulluq etdikləri hərbi hissələrin nümayəndələri və digər şəxslərlə görüşlərinə yol verilir.
-Qohumlarla və ya digər şəxslərlə görüş işdən və məşğələdən asudə vaxtda, intizam batalyonu komandirinin təyin etdiyi günlərdə və saatlarda xüsusi olaraq hazırlanmış otaqda hissə üzrə növbətçinin nəzarəti altında keçirilir.
-Görüşə gələn şəxslərin gətirdikləri ərzaq məhsulları, məhkumun istifadə etməsinə icazə verilən əşyalar və predmetlər bu Əsasnamənin 30-cu maddəsində müəyyən olunmuş qaydada məhkuma verilmək üçün intizam batalyonu komandirinin təyin etdiyi şəxsə təhvil verilir.

@@ -1,1 +1,0 @@
-Maddə 72. İntizam batalyonundan azad edilmiş şəxslər hərbi hissələrə və ya yaşayış yerlərinə mühafizəsiz göndərilirlər. Yol üçün onlar gediş sənədləri ilə, ərzaq-yol pulu və ya müəyyən edilmiş norma üzrə ümumordu quru ərzaq payı ilə, habelə tualet ehtiyacları üçün sabunla təmin olunurlar.

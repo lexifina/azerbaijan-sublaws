@@ -1,1 +1,0 @@
-Maddə 16. Məhkum intizam batalyonuna hökm qanuni qüvvəyə mindikdən sonra göndərilir. Qanuni qüvvəyə minmiş hökmün icrası haqqında məhkəmədən sərəncam aldıqdan sonra hissə komandiri məhkumu üç gün müddətinə mühafizə dəstəsi ilə intizam batalyonuna göndərməlidir.

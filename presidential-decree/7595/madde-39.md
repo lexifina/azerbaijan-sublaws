@@ -1,3 +1,0 @@
-Maddə 39. Məhkumlar istehsalat müəssisələrində, intizam batalyonunun emalatxanalarında, Azərbaycan Respublikası Müdafiə Nazirliyinin tikintilərində və başqa obyektlərində, bir qayda olaraq, texnika tətbiq edilməklə işə cəlb olunurlar. Əməyin təşkili məhkumların islah olunması və yenidən tərbiyə edilməsi vəzifəsinə tabe edilməli, onların daimi və tam məşğuliyyətini təmin etməlidir.
-Məhkumlara işə görə əmək haqqı verilmir.
-Məhkumlar Azərbaycan Respublikasının Müdafiə Nazirliyinin təsərrüfat hesablı müəssisələrində və təşkilatlarında işə cəlb olunduğu hallarda qazanılmış pul məbləği dövlət büdcəsinin gəlirinə təhvil verilməlidir.

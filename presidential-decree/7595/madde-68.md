@@ -1,4 +1,0 @@
-Maddə 68. İntizam batalyonunun komandiri cəza müddətinin qurtarmasına bir-iki ay qalmış azad olunacaq məhkumların siyahısını aşağıdakı məlumatlarla Baş Qərargaha göndərir:
-familiyası, adı, atasının adı, anadan olduğu il, çağırış tarixi, məhkum haradan göndərilmişdir, hərbi ixtisası və hərbi rütbəsi, nə üçün, nə vaxt və hansı müddətə məhkum edilmişdir, nə vaxt azad olunmalıdır, habelə məhkumun xasiyyətnaməsi.
-Şərti olaraq vaxtından əvvəl azad edilmiş şəxslərin xidməti davam etdirmək üçün göndərilməsi məsələsini məhkəmənin qərardadı çıxarıldıqdan ən geci yeddi gün sonra Azərbaycan Respublikası Silahlı Qüvvələrinin Baş Qərargahı həll edir.
-Cəzanı çəkməkdən şərti olaraq vaxtından əvvəl azad edilmiş şəxslərlə cəzanın çəkilməmiş hissəsi ərzində əsgəri kollektivlərin ictimaiyyətinin fəal iştirakı ilə tərbiyə işi aparılır.

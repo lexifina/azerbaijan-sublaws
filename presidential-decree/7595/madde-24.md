@@ -1,1 +1,0 @@
-Maddə 24. Mühafizə, xidmət bölmələrinin, intizam rotaları serjantlarının yerləşdirilməsi üçün nəzərdə tutulmuş bütün xidmət və yaşayış binaları, zabitlərin, müddətdən artıq xidmət edən hərbi qulluqçuların mənzilləri, habelə atıcı silah və hərbi sursat anbarları məhkumların yerləşdirilməsi və onlara xidmət üçün ayrılmış ərazidən (zonadan) kənarda yerləşir.
