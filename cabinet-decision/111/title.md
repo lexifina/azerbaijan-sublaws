@@ -7,8 +7,8 @@ Azərbaycan Respublikasının Baş naziri A. Rasİzadə
 Bakı şəhəri, 31 may 2000-ci il № 96
 Azərbaycan Respublikası Nazirlər Kabinetinin
 2000-ci il 31 may tarixli, 96 nömrəli qərarı ilə təsdİq edİlmİşdİr
-Müsadirə edilmiş narkotik vasitələrin, psixotrop
-maddələrin və prekursorların məhv edilməsi QAYDASI
+Müsadirə edilmiş narkotik vasitələrin, psixotrop maddələrin və prekursorların məhv edilməsi
+QAYDASI
 1. Narkotik vasitələr, psixotrop maddələr və prekursorlar ekspert rəyi ilə istifadə edilmək üçün məqsədəuyğun hesab edilmədikdə, tam həcmdə məhv edilməlidir.
 2. Müsadirə edilmiş və üzərinə həbs qoyulmuş narkotik vasitələr, psixotrop maddələr və prekursorlar məhkəmə baxışı zamanı və ya istintaq prosesi müddətində bu maddələr barəsində istintaq aparan orqanlara məxsus xüsusi təchiz olunmuş otaqlarda maddi sübutların saxlanması barədə müəyyən olunmuş qaydalara əsasən müvəqqəti olaraq ciddi nəzarət altında saxlanılmalıdır.
 3. Narkotik vasitələrin, psixotrop maddələrin və prekursorların məhv edilməsi üçün əsas kimi məhkəmənin qərarı, habelə müstəntiqin, yaxud təhqiqat orqanının qanunvericilikdə nəzərdə tutulmuş hallarda cinayət işinə xitam verilməsi və ya cinayət işinin qaldırılmasına rədd verilməsi barədə qərarı hesab olunur.
