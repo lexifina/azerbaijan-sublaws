@@ -1,0 +1,12 @@
+Azərbaycan Respublikası Dövlət Xüsusi Maşınqayırma və konversiya komitəsinin müəssisələrində Dövlət proqramlarının yerinə yetirilməsinin həyata keçirmək tədbirləri haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Dövlət xüsusi Maşınqayırma və Konversiya Komitəsinin tərkibinə daxil olan müəssisələrdə Respublika üçün mühüm əhəmiyyətə malik olan xüsusi təyinatlı məsulların mənimsədilməsi və istehsalı üzrə Dövlət proqramının, Konversiya proqramının və digər vacib məsələlərin yerinə yetirilməsində ortaya çıxan çətinlikləri aradan qaldırmaq məqsədilə Azərbaycan Respublikası Nazirlər Kabineti qərara alır:
+1. Dövlət Xüsusi Maşınqayırma və Konversiya Komitəsinin tərkibinə daxil olan müəssisələrin istehsalat fəaliyyətinin davam etdirmək üçün lazım olan xammal, material və komplektləşdirici hissələrin böyük əksəriyyətinin uzun illər ərzində əmələ gəlmiş əlaqələr əsasında keçmiş SSRİ-nin digər respublikalardan aldıqlarını nəzərə alaraq, bu müəssisələrə, müstəsna hal kimi, məsuliyyətli müəssisə rəhbərlərinin üzərində saxlamaq şərti ilə haqqı qabaqcadan ödənilmiş malların Respublikadan kənara satılmasına və idxal əməliyyatları zamanı məsulların haqqını qabaqcadan ödənişinə icazə verilsin.
+2. İqtisadiyyat və Maliyyə Nazirlikləri Dövlət Xüsusi Maşınqayırma və Konversiya Komitəsinin tərkibinə daxil olan müəssisələr üçün Respublika Vahid Valyuta Fondundan limit ayrılması barəsində təklif versinlər.
+3. Respublika Sənaye İnvestisiya Bankı Dövlət Xüsusi Maşınqayırma və Konversiya Komitəsinin tərkibinə daxil olan müəssisələr üçün güzəştli kredit verilməsini İqtisadiyyat və Maliyyə Nazirlikləri ilə razılaşdırıb həll etsin.
+4. İqtisadiyyat, Maliyyə və Əmək və Əhalinin Sosial Müdafiəsi Nazirlikləri Dövlət Xüsusi Maşınqayırma və Konversiya Komitəsinin tərkibinə daxil olan müəssisələr üçün maya dəyərinə minimum əmək haqqının daxil edilmə mislinin artırılması haqqında təkliflərini Nazirlər Kabinetinə təqdim etsinlər.
+5. Dövlət Xüsusi Maşınqayırma və Konversiya Komitəsi İqtisadiyyat, Maliyyə Nazirlikləri və Nazirlər Kabinetinin uyğun şöbələri ilə birlikdə respublikada radio-elektronika, cihazqayırma və onların element bazasını təşkil edən sənayenin inkişaf etdirilməsi haqqında proqramın layihəsini 30 gün müddətində hazırlayıb təsdiq edilmək üçün Nazirlər Kabinetinə təqdim etsinlər.
+6. Bu qərarın icrasına nəzarət Azərbaycan Respublikası Nazirlər Kabineti İşlər İdarəsinin müdafiə və müdafiə sənayesi şöbəsinə tapşırılsın.
+Baş Nazir S. Hüseynov
+9 Fevral 1994-cü il Bakı şəhəri
+№ 52
