@@ -1,0 +1,8 @@
+"Azərbaycan Respublikasının icra və məhkəmə hakimiyyəti orqanları işçilərinin əmək haqlarının artırılması haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 29 yanvar tarixli, 28 nömrəli qərarına əlavə edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikası Dövlət Televiziya və Radio Verilişləri Şirkətinin işçilərinin əmək haqları barədə" Azərbaycan Respublikası Prezidentinin 2001-ci il 22 may tarixli, 723 nömrəli Sərəncamına əsasən Azərbaycan Respublikası Dövlət Televiziya və Radio Verilişləri Şirkətinin Maliyyə Nazirliyi, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi və Ədliyyə Nazirliyi ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Dövlət Televiziya və Radio Verilişləri Şirkətinin mərkəzi aparat işçilərinin əməyinin ödənilməsi şərtləri respublika mərkəzi icra hakimiyyəti orqanlarının aparat işçilərinin əməyinin ödənilməsi şərtlərinə bərabər tutularaq işçilərinin vəzifə maaşları respublika nazirliklərinin aparat işçilərinin vəzifə maaşları səviyyəsində müəyyənləşdirilsin və Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 29 yanvar tarixli, 28 nömrəli qərarı Şirkətin mərkəzi aparat işçilərinə şamil edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 29 yanvar tarixli, 28 nömrəli qərarının 1 nömrəli əlavəsinin "Vəzifələrin adı" qrafasının I bölməsində "mərkəzi icra hakimiyyəti orqanlarının" sözlərindən sonra "Azərbaycan Respublikası Dövlət Televiziya və Radio Verilişləri Şirkətinin" sözləri əlavə edilsin.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 27 avqust 2002-ci il № 141
