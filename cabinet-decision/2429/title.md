@@ -1,0 +1,9 @@
+Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsində Mənzil istismar departamentinin yaradılması haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Maliyyə Nazirliyi ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikası Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Prezidentinin "Azərbaycan torpaqlarının erməni silahlı qüvvələri tərəfindən işğalı nəticəsində Ağdam və Füzuli rayonlarından didərgin düşmüş və çadır düşərgələrində müvəqqəti yerləşdirilmiş məcburi köçkünlərin bir qisminin həmin rayonların ərazisində məskunlaşdırılması ilə bağlı bəzi tədbirlər haqqında" 2001-ci il 7 sentyabr tarixli 577 nömrəli və "Biləsuvar rayonu ərazisində yerləşən beş çadır düşərgəsində məskunlaşmış məcburi köçkünlərin sosial-məişət vəziyyətinin yaxşılaşdırılması ilə bağlı bəzi tədbirlər haqqında" 2002-ci il 13 may tarixli 700 nömrəli Fərmanlarının icrası ilə bağlı məcburi köçkünlərin müvəqqəti yaşamaları üçün inşa edilmiş, Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin balansında saxlanılan mənzil fondunun normal fəaliyyətini təmin etmək məqsədilə həmin komitənin nəzdində Mənzil istismar departamenti yaradılsın.
+2. Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinə on səkkiz ştat vahidi və bir minik avtomobili limit ayrılsın.
+3. Bu məqsədlə həmin departamentinin saxlanılması üçün tələb olunan vəsaitin 2003-cü ildə Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin saxlanılması üçün təsdiq olunmuş xərclər dairəsində ödənilməsi və 2004-cü il üçün müvafiq qaydada nəzərə alınması Maliyyə Nazirliyinə tapşırılsın.
+4. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikası Baş nazirinin birinci müavini A.Rasİzadə
+Bakı şəhəri, 31 oktyabr 2003-cü il № 148
