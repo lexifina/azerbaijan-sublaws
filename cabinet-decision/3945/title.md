@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 3 mart tarixli 44 nömrəli qərarı ilə təsdiq edilmiş "Əmtəə birjası fəaliyyətinə xüsusi razılıq (lisenziya) verilməsi Qaydaları"na dəyişikliklər və əlavələr edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikasında ticarətin tənzimlənməsi sahəsində əlavə tədbirlər haqqında" Azərbaycan Respublikası Prezidentinin 1999-cu il 23 iyul tarixli 160 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 3 mart tarixli 44 nömrəli qərarı ilə təsdiq edilmiş "Əmtəə birjası fəaliyyətinə xüsusi razılıq (lisenziya) verilməsi Qaydaları"nın 1.2. bəndində "Dövlət Antiinhisar Siyasəti və Sahibkarlığa Kömək Komitəsi (bundan sonra - Antiinhisar Komitəsi)" sözləri "Ticarət Nazirliyi (bundan sonra - Ticarət Nazirliyi)" sözləri ilə, 3.1.1. yarımbəndində "Dövlət Antiinhisar Siyasəti və Sahibkarlığa Kömək Komitəsinin" sözləri "Ticarət Nazirliyinin" sözləri ilə, 2.1., 2.3., 2.5., 2.6., 3.2., 5.2., 5.3., 5.5., 5.6., 6.2., 6.3., 6.4., 6.5., 6.6., 7.1., 7.2., 7.3., 7.4., 7.6., 8.1. və 8.2. bəndlərində "Aniinhisar Komitəsi" sözləri "Ticarət Nazirliyi" sözləri ilə, 3.2. bəndində isə "Komitənin" sözü "Nazirliyin" sözü ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 25 avqust 1999-cu il № 135
