@@ -1,0 +1,14 @@
+"Azərbaycan Respublikasının bəzi qanunlarına əlavələr və dəyişikliklər edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına əlavələr edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Azərbaycan Respublikasının bəzi qanunlarına əlavələr və dəyişikliklər edilməsi haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədilə qərara alıram:
+1. "Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2000-ci il 29 avqust tarixli 389 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci ü, №8, (III kitab), maddə 612; 2001-ci ü, № 7, maddə 462, №12, maddə 755; 2002-ci il, №1, maddə 49, №5, maddələr 260, 275, №8, maddələr 478. 484, 486; 2003-cü il, № 6, maddə 299, № 8, maddə 434, № 9, maddə 478, №10, maddələr 546. 547, 560, 571, 582; Azərbaycan Respublikası Prezidentinin 2004-cü il 9 yanvar tarixli 12 nömrəli, 29 yanvar tarixli 20 nömrəli, 12 fevral tarixli 30 nömrəli, 3 mart tarixli 37 nömrəli və 23 aprel tarixli 55 nömrəli fərmanları) aşağıdakı əlavələr edilsin:
+1.1. 2-ci bəndə aşağıdakı məzmunda iyirmi beşinci abzas əlavə edilsin:
+"həmin Məcəllənin 326-2-ci və 402.3-cü maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı" dedikdə Azərbaycan Respublikasının Nazirlər Kabineti yanında Dövlət Feldyeger Xidməti nəzərdə tutulur".
+1.2. 3-cü bəndə aşağıdakı məzmunda qırxıncı abzas əlavə edilsin:
+"həmin Məcəllənin 326-2-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Nazirlər Kabineti yanında Dövlət Feldyeger Xidməti baxır".
+2. "Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 387 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il №8, (III kitab), maddə 610; 2001-ci il, № 10, maddə 646, 2002-ci il, № 5, maddə 273, № 7, maddə 413, № 8, maddə 478, № 9, maddə 563; 2003-cü il, № 8, maddə 434; Azərbaycan Respublikası Prezidentinin 2004-cü il 9 yanvar tarixli 12 nömrəli Fərmanı) 2-ci bəndinə aşağıdakı məzmunda altıncı abzas əlavə edilsin:
+"həmin Məcəllənin 255.0-cı maddəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti yanında Dövlət Feldyeger Xidməti həyata keçirir".
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 26 may 2004-cü il
+№ 72
