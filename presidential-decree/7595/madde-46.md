@@ -1,0 +1,4 @@
+Maddə 46. Nümunəvi davranışı, əməyə və əsgəri borca vicdanlı münasibəti ilə islah olunduğunu sübut edərək islah olmaqda olanlar siyahısına daxil edilmiş məhkumları intizam batalyonunun komandiri qanunla müəyyən olunmuş qaydada cəzanı çəkməkdən şərti olaraq vaxtından əvvəl azad edilməyə və ya cəzanın çəkilməmiş hissəsini daha yüngül cəza ilə əvəz etməyə təqdim edə bilər.
+Təqdimatda məhkumun cəza çəkdiyi müddətdə davranışını, əməyə və əsgəri borca münasibətini səciyyələndirən məlumatlar" olmalıdır. Təqdimatla bərabər məhkumun şəxsi işi də məhkəməyə göndərilməlidir.
+Məhkumun şərti olaraq vaxtından əvvəl azad olunması haqqında məhkəmə rədd cavabı verərsə, intizam batalyonunun komandiri bu məsələ üzrə təkrar təqdimatı rədd cavabı haqqında qərardad çıxarılan gündən ən tezi altı ay sonra göndərə bilər.
+İntizam batalyonunun komandiri məhkumun şərti olaraq vaxtından əvvəl azad edilməsi haqqında təqdimatın əsaslı və obyektiv olmasına məsuliyyət daşıyır.

@@ -1,0 +1,1 @@
+Maddə 42. Məhkumların döyüş hazırlığı xüsusi proqram üzrə təşkil edilir və keçirilir. Döyüş hazırlığı məşğələləri süngüsüz və çaxmaqsız təlim silahı ilə keçirilir və onların keçirilməsi üçün lazımi tədris-material bazası yaradılır.

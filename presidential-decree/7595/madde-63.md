@@ -1,0 +1,1 @@
+Maddə 63. Məhkumlarda sabun, diş fırçası, diş tozu və ya pastası, daraq, cib dəsmalı, tütün məmulatı, kibrit, yazı kağızı, kitab, zərf, qələm və karandaş olmasına icazə verilir. Göstərilən predmetlərə təchizat normasından əlavə ehtiyac olduqda, bunlar məhkumların şəxsi vəsaiti hesabına nağdsız hesablaşma üzrə mütəşəkkil alınır.

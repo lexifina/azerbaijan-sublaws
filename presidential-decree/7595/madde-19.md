@@ -1,0 +1,2 @@
+Maddə 19. İntizam batalyonunun komandiri məhkumun intizam batalyonuna gəlməsi, siyahıda göstərilən sənədlərin və əşyaların alınması barədə şəxsi əşyaların siyahısının ikinci nüsxəsində qol çəkir, onu gerbli möhürlə təsdiq edir və həmin nüsxəni mühafizə dəstəsinin rəisi ilə məhkumun əvvəl xidmət etdiyi hissənin komandirinə göndərir. Şəxsi əşyaların siyahısının birinci nüsxəsi intizam batalyonunda qalır.
+İntizam batalyonunun rəisi məhkumun qəbul edilməsi haqqında hökmü çıxarmış məhkəməyə də məlumat verir.

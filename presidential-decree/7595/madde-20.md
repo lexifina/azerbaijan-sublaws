@@ -1,0 +1,1 @@
+Maddə 20. Mühafizə dəstəsinin rəisi məhkuma məxsus pulu və qiymətli əşyaları intizam batalyonunun maliyyə xidmətinə təhvil verir və bunlar məhkumun şəxsi hesabına daxil edilir. Məhkumun ordenləri, medalları, döş nişanları və onlara dair sənədlər intizam batalyonunun qərargahında möhürlənmiş seyfdə (dəmir şkafda), qalan şəxsi əşyaları isə xüsusi anbarda saxlanılır.

@@ -1,0 +1,1 @@
+Maddə 62. Bütün məhkumlara verilən pul təminatı müddətli xidmətin birinci ilində əsgər və matroslar üçün müəyyən edilmiş maaşın və tütün təminatının əvəzinə verilən pul kompensasiyasının miqdarında hər ay onların şəxsi hesabına köçürülür və intizam batalyonundan azad olunduqdan sonra onlara verilir.

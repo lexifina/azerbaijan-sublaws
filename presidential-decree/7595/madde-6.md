@@ -1,0 +1,3 @@
+Maddə 6. Məhkumun intizam batalyonunda olduğu vaxt həqiqi hərbi xidmət müddətinə daxil edilmir. Azərbaycan Respublikasının müdafiə nazirinə, Azərbaycan Respublikası Dövlət Sərhədini Mühafizə Komitəsinin sədrinə və Azərbaycan Respublikasının daxili işlər nazirinə aşağıdakıların intizam-batalyonunda olduğu vaxtı həqiqi hərbi xidmət müddətinə daxil etmək hüququ verilir:
+hərbi ixtisasa yiyələnmiş olan, əsgəri nizamnamələrin tələblərini yaxşı bilən və dəqiq yerinə yetirən, intizam batalyonundan azad edildikdən sonra nöqsansız xidmət edən şəxslərin;
+həmçağırışçıları ehtiyata buraxıldıqdan sonra intizam batalyonundan azad edilən, cəzanı çəkən zaman islah yoluna qətiyyətlə qədəm qoyan, yüksək nizam-intizam göstərən, əməyə və hərbi xidmətə vicdanlı münasibət bəsləyən şəxslərin.

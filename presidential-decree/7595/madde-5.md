@@ -1,0 +1,2 @@
+Maddə 5. Məhkumun islah olunmasının və yenidən tərbiyə edilməsinin əsas vasitələri bunlardır: cəzanın çəkilməsinin intizam batalyonu üçün müəyyən edilmiş qaydası və rejimi, ictimai-faydalı əmək, tərbiyə işi və döyüş hazırlığı.
+Məhkumun islah olunması və yenidən tərbiyə edilməsi vasitələri onun törətdiyi cinayətin xarakteri və ictimai təhlükəlilik dərəcəsi, şəxsiyyəti, habelə davranışı və əməyə, hərbi xidmətə münasibəti nəzərə alınmaqla tətbiq edilməlidir.

@@ -1,0 +1,1 @@
+Maddə 9. İntizam batalyonuna Azərbaycan Respublikasının Müdafiə Nazirliyi rəhbərlik edir. Müdafiə Nazirliyi zabit kadrların seçilməsini və yerləşdirilməsini, intizam batalyonunun işlə daim təmin edilməsini həyata keçirir və məhkumların əməyinin təşkilinə, hərbi hazırlığına və tərbiyəsinə nəzarət edir.

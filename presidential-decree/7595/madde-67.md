@@ -1,0 +1,1 @@
+Maddə 67. İntizam batalyonundan azad edilmiş şəxslər xidməti davam etdirmək üçün Azərbaycan Respublikasının Silahlı Qüvvələri Baş Qərargahının göstərişi ilə, bir qayda olaraq, məhkum olunmamışdan əvvəl xidmət etdikləri hissələrə göndərilirlər.

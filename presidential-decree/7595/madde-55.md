@@ -1,0 +1,1 @@
+Maddə 55. İnzibati qaydada həbs edilmiş məhkumlar Silahlı Qüvvələrin Qarnizon və qarovul xidməti nizamnaməsinin tələblərinə uyğun olaraq həbs cəzasını intizam batalyonunun hauptvaxtında çəkirlər və bu zaman dustaqlar təkadamlıq kameralarda saxlanılırlar.

@@ -1,0 +1,2 @@
+Maddə 10. İntizam batalyonunda zabit heyəti və serjant vəzifələri intizamlı, iradəli, hərbi cəhətdən yaxşı hazırlıqlı, tabeliyində olan şəxsləri tərbiyələndirmək və öyrətmək təcrübəsi, məhkumlar arasında lazımi qayda-qanun və möhkəm nizam-intizam yaratmaq qabiliyyəti olan zabitlər və serjantlarla komplektləşdirilir.
+İntizam batalyonunda rota komandiri və onun müavini, vzvod komandiri vəzifələrinə təyin edilən zabitlərin qoşun hissələrində azı iki il xidmət stajı olmalıdır.

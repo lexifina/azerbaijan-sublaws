@@ -1,0 +1,1 @@
+Maddə 45. Nümunəvi davranışı, əməyə və əsgəri borca vicdanlı münasibəti ilə islah yoluna qəti qədəm qoyduğunu sübut edən və ictimai işdə fəal iştirak edən məhkumlar cəza müddətinin ən azı üçdə birini çəkdikdən sonra intizam batalyonu komandirinin əmri ilə islah olmaqda olanlar sırasına daxil edilirlər.
