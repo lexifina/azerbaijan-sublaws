@@ -216,6 +216,7 @@ yeraltı qazma qurğusu;
 yeraltı yol xəttinə texniki xidmət sahəsi;
 şaxtalarda texnoloji avadanlıqlara xidmət sahəsi;
 şaxtalarda elektrik avadanlıqlarına xidmət sahəsi.
+* (“Asbest hasilatı Yeraltı dağ-mədən işləri:” bölməsində Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
 Dağ-mədən işlərinin açılması:
 mədən yataqlarını axtarmaq üçün qazılan lülələrdə iş sahəsi;
 şpur qazan qurğular;
@@ -237,8 +238,8 @@ filizlərin və asbestin qəbul sahəsi;
 texnoloji dağ-mədən avadanlıqlarına texniki xidmət sahəsi;
 texnoloji dağ-mədən elektrik avadanlıqlarına texniki xidmət sahəsi;
 şaxtalarda siqnalizasiya, mərkəzləşdirmə və blokirovka cihazlarına texniki xidmət sahəsi.
-Metropolitenlərin, tunellərin və digər yeraltı tikililərin
-(qurğuların) inşası və yenidən qurulması:
+* (“Dağ-mədən işlərinin açılması:” bölməsində Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
+Metropolitenlərin, tunellərin və digər yeraltı tikililərin (qurğuların) inşası və yenidən qurulması:
 şaxtalarda və tunellərdə armatur hazırlanan sahə;
 şaxtalarda yeraltı beton hazırlanan sahə;
 şaxtalarda yeraltı şpur qazılan sahə;
@@ -368,3 +369,6 @@ daimi olaraq tunellərdə istifadə edilən ekskavator və digər mexanizmlər;
 yeraltı sanitar – texniki avadanlıqlara xidmət sahəsi;
 tunel işlərində daimi istifadə edilən eskalatorlara təmir xidməti sahəsi;
 tunel yarımstansiyalarında civədüzləndirici qurğu.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 sentyabr 2026-cı il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166) (Bu Qərar 2027-ci il iyulun 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
