@@ -1,4 +1,4 @@
-Xam neftin və neft məhsullarının qiymətlərinin respublika daxilində tənzimlənməsi barədə
+Xam neftin və neft məhsullarının qiymətlərinin respublika daxilində tənzimlənməsi barədə[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2002-ci il 25 mart tarixli 893 nömrəli Sərəncamı ilə təsdiq edilmiş "Enerji sektorunda maliyyə intizamının gücləndirilməsi Proqramı"nın 2.5.2-ci yarımbəndinə müvafiq olaraq Azərbaycan Respublikası Nazirlər Kabineti qərara alır:
 1. Neft məhsullarının şirkətdaxili, topdan və pərakəndə satış qiymətləri, aksiz vergisi və təchizat xərcləri bu qərarla təsdiq edilmiş əlavəyə uyğun olaraq 2003-cü il 10 fevral tarixindən tətbiq olunsun.
@@ -54,3 +54,8 @@ pərakəndə satış qiymətlərinə neft məhsullarının respublika ərazisind
 mülkiyyət formasından asılı olmayaraq bütün hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxslər neft məhsullarının topdan və pərakəndə satışını əlavədə nəzərdə tutulmuş müvafiq qiymətlər ilə həyata keçirirlər;
 ölkəyə idxal olunan neft məhsullarının satışı qanunvericiliklə müəyyən edilmiş və topdansatış qiymətlərində nəzərə alınmış vergilər ödənilməklə əlavədə verilmiş qiymətlər əsasında həyata keçirilir;
 əlavədə verilmiş qiymətlər respublikada tətbiq olunan müvafiq standartların tələblərinə cavab verən neft məhsulları üçün nəzərdə tutulmuşdur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1 noyabr 2004-cü il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 11, maddə 956)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 noyabr 2004-cü il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 10 fevral tarixli 20 nömrəli qərarı (6-cı bəndi istisna olmaqla) qüvvədən düşmüş hesab edilmişdir.
