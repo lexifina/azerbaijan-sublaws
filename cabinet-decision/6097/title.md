@@ -1,4 +1,4 @@
-"Azərbaycan Respublikasının ərazisində aşkar olunmayan və ya məhdud dairədə yayılan ziyanvericilərin, bitki xəstəlikləri törədicilərinin və alaq otlarının (karantin obyektlərinin) Siyahısı" nın təsdiq edilməsi haqqında
+"Azərbaycan Respublikasının ərazisində aşkar olunmayan və ya məhdud dairədə yayılan ziyanvericilərin, bitki xəstəlikləri törədicilərinin və alaq otlarının (karantin obyektlərinin) Siyahısı"nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "Bitki karantini haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. "Azərbaycan Respublikasının ərazisində aşkar olunmayan və ya məhdud dairədə yayılan ziyanvericilərin, bitki xəstəlikləri törədicilərinin və alaq otlarının (karantin obyektlərinin) Siyahısı" təsdiq edilsin (əlavə olunur).
@@ -9,9 +9,7 @@ Bakı şəhəri, 13 aprel 2004-cü il
 Azərbaycan Respublikası Nazirlər Kabinetinin
 2004-cü il 13 aprel tarixli 44 nömrəli qərarı ilə
 TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikasının ərazisində aşkar olunmayan və ya
-məhdud dairədə yayılan ziyanvericilərin, bitki xəstəlikləri törədicilərinin
-və alaq otlarının (karantin obyektlərinin)
+Azərbaycan Respublikasının ərazisində aşkar olunmayan və ya məhdud dairədə yayılan ziyanvericilərin, bitki xəstəlikləri törədicilərinin və alaq otlarının (karantin obyektlərinin)
 S İ Y A H I S I
 AZƏRBAYCAN RESPUBLİKASININ ƏRAZİSİNDƏ AŞKAR OLUNMAYAN KARANTİN OBYEKTLƏRİ
 Ziyanvericilər
