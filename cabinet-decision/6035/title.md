@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına əlavə və dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikasında sosial-iqtisadi inkişafın sürətləndirilməsi tədbirləri haqqında" 2003-cü il 24 noyabr tarixli 4 nömrəli və "Azərbaycan Respublikası regionlarının sosial-iqtisadi inkişafı Dövlət Proqramının (2004-2008-ci illər) təsdiq edilməsi haqqında" 2004-cü il 11 fevral tarixli 24 nömrəli Azərbaycan Respublikası Prezidentinin fərmanlarına uyğun olaraq, qeyri-neft sektorunun sürətli inkişafını və Azərbaycanın kənd təsərrüfatında ənənəvi sahələrdən biri olan baramaçılığın inkişafının prioritetliyini təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 13 iyul tarixli 124 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikası ərazisinə gətirilən, əlavə dəyər vergisindən azad olunan malların siyahısı"nda 05-ci mal qrupunda 1-ci sütunda "051199500" mal mövqeyindən və 2-ci sütunda onun adından sonra müvafiq olaraq "0511998010" mal mövqeyi və "barama qurdunun toxumu" sözləri əlavə edilsin.
+2. "Azərbaycan Respublikasında ixrac-idxal əməliyyatları üzrə gömrük rüsumlarının dərəcələri, gömrük rəsmiləşdirilməsinə görə alınan yığımların miqdarı haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 12 aprel tarixli 80 nömrəli qərarına əlavə olunmuş, Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 22 dekabr tarixli 161 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikasının ərazisinə gətirilən mallar üzrə gömrük idxal rüsumlarının dərəcələri"ndə 05-ci mal qrupunda "0511998010" mal mövqeyi üzrə "15" tarif dərəcəsi "0" tarif dərəcəsi ilə əvəz edilsin.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş Naziri A.RASİZADƏ
+Bakı şəhəri, 24 may 2004-cü il
+№ 73
