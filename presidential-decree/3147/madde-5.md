@@ -1,0 +1,2 @@
+Maddə 5
+Tərəflər məhsulların göndərilməsi üzrə kontraktların (müqavilələrin) bağlanması və icrası zamanı onların üçüncü ölkəyə ixracı istisna olmaqla, məhsulların istehsalı ilə əlaqədar olmayan malların qarşılıqlı göndərilməsi və xidmət göstərilməsi, məhsulun dəyərinin sərbəst dönərli valyuta ilə ödənilməsi barədə malgöndərənlər tərəfindən birtərəfli qaydada əlavə şərtlərin irəli sürülməsinə yol verilməməsi üzrə tədbirlər görürlər.
