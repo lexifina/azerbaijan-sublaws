@@ -1,0 +1,39 @@
+Azərbaycan Respublikası Ədliyyə Nazirliyi Qeydə alınmışdır Qeydiyyat №185 “18” 08 1999-cu il Nazir ________ S. Həsənova | Təsdiq edirəm Azərbaycan Respublikasının Maliyyə Naziri Ə. Ələkbərov _____________ Əmr İ-96 “13” avqust 1999-cu il
+Dövlət Vergi Xidməti sistemində istifadə olunan Qeyri-vergi tədiyyələrinin qəbulu üçün qəbzin (forma №10 V) və Əhalidən vergilərin qəbulu üçün qəbzin (Forma № 24 V) forma və rekvizitləri və onlardan istifadə qaydaları
+1. Bu Qaydalar “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununa və Azərbaycan Respublikası Nazirlər Kabinetinin 20 aprel 1998-ci il tarixli 86 №-li Qərarı ilə təsdiq edilmiş “Maliyyə hesabatı kimi istifadə olunan biletlərin, qəbzlərin, talonların. putyovkaların və onlara bərabər tutulan digər sənədlərin hazırlanmasına xüsusi razılıq (lisenziya) verilməsi qaydaları”na əsasən hazırlanmışdır.
+2. Bu Qaydalar “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq uçot aparan əhali ilə vergi ödənişləri üzrə nağd pullu hesablaşmaları həyat keçirən Dövlət Vergi Xidməti Orqanları üçün nəzərdə tutulmuşdur.
+3. Bu Qaydalar yuxarıda göstərilən Qərarla təsdiq edilmiş Qaydaların 6.1.1. bəndinin tələblərinin yerinə yetirilməsini, bu tərkibə daxil edilən bütün ciddi hesabat blanklarının keyfiyyətinin artırılmasını və bu sahədə mühasibat uçotunun düzgün aparılmasını nəzərdə tutur.
+4. Ciddi hesabat blanklarının forma və rekvizitləri, onlardan istifadə qaydaları və eyni nömrə ilə çap ediləcək nüsxələrin miqdarı, qanunvericilikdə nəzərdə tutulduğu kimi Azərbaycan Respublikası Maliyyə Nazirliyi tərəfindən təsdiq edildikdən sonra yalnız onun xüsusi razılıq (lisenziya) verdiyi şəxs (mətbəə) tərəfindən Dövlət Vergi Xidməti orqanlarının vəsaiti hesabına çap edilib yayılır.
+5. Xüsusi razılıq (lisenziya) verilmiş mətbəə çap etdiyi ciddi hesabat blanklarının adını, seriyasını, nömrəsini və digər lazımi göstəricilərini, eyni zamanda onları sifariş verən hüquqi və ya fiziki şəxsin tam adını, VÖİN-i, ünvanını və digər lazımi göstəricilərini özündə əks etdirən məlumatı hər ay Azərbaycan Respublikası Maliyyə Nazirliyinə və Baş Dövlət Vergi Müfəttişliyinə təqdim edir.
+6. Xüsusi razılıq (lisenziya) verilmiş mətbəə ciddi hesabat blanklarının üzərinə aşağıdakı rekvizitləri mütləq həkk edir:
+- sifarişçinin tam adını və vergi ödəyicisinin identifikasiya nömrəsini (VÖİN);
+- ciddi hesabat blanklarını çap edən mətbəənin özünümüdafiə məqsədilə özünü gizli nişanlarını (şərti qəbul edilmiş emblem, tor və s.) və VÖİN-ni;
+- ciddi hesabat blanklarının seriya və nömrələrini;
+- Azərbaycan Respublikası Maliyyə Nazirliyinin gerbli dairəvi möhürünün diametrinin 1-1,5 sm kiçildilmiş çox rəngli formasını;
+7. Eyni adda, eyni seriyada və eyni nömrədə ciddi hesabat blanklarından təkrar çap etmək qadağan edilir.
+8. Ciddi hesabat blanklarının istifadəsinə nəzarət onun seriya və nömrələrinə əsasən həyata keçirilir.
+9. Dövlət Vergi Xidməti orqanlarının vergilərin ödənilməsi barədə qəbz yazan vergi müfəttişləri qəbul etdikləri vergi məbləğləri barədə hesabatlar tərtib edərək, hesabata dövlət vergi müfəttişi istifadə edilmiş qəbzlərin surətlərini və alınmı vəsaitlərin bank idarəsinə təhvil verilməsi barədə bankın sənədlərinin surətini əlavə edərək tabe olduğu şəxsə təqdim edir.
+Hesabatlar dövlət vergi müfəttişliyinin müvafiq şöbəsinin rəhbəri tərəfindən yoxlanılıb təsdiq edilir.
+10. Nağd alınmış məbləğlər qəbzlərin yazıldığı gündən sonrakı üç iş günündən gec olmayaraq müəyyən olunmuş qaydada müvafiq bank idarələrinə təhvil verilir.
+11. Ciddi hesabat blanklarını cırmağa, pozmağa, ləkələməyə və onların üzərində düzəliş aparmağa yol verilmir (korlanmış ciddi hesabat blanklarını əvəzinə başqası doldurulur). Korlanmış ciddi hesabat blankları müvafiq qaydada mühasibatlığa təhvil verilir. Həmin blanklar yoxlama (təftiş) keçirildikdən sonra sənədlərin arxivə təhvil verilməsi üçün mövcud olan qaydalar əsasında arxivə təhvil verilir.
+12. Ciddi hesabat blankları qanunvericilikdə nəzərdə tutulmuş qaydada müəssisənin anbarında saxlanılmaqla uçotu aparılır, müəssisə rəhbərinin icazəsilə anbardan təhtəlhesab şəxslərə (icraçılara) qaimə-faktura əsasında verilir və onlarla tam maddi-məsuliyyət barədə nümunəvi fərdi müqavilə bağlanır. Verilmiş ciddi hesabat blanklarının uçotu 006 saylı (büdcə idarələrində 004 saylı) “ciddi hesabat blankları” adlı balansarxası hesabda, mədaxil və məxarici üzrə hərəkətinin qeydiyyatı isə əmlakın (qiymətlilərin) uçotu kartı f. № 1Q-dk materialların uçotu qaydasında aparılır.
+17. Ciddi hesabat blanklarının (forma № 10V, forma № 24V) forma və rekvizitləri:
+17.1. “Qeyri vergi tədiyyələrin qəbulu üçün qəbz” forma № 10V iki hissədən: “Qeyri vergi tədiyyələrin qəbulu üçün qəbz”in kötüyündən ibarətdir. Qəbzin əsli və kötüyü eyni rekvizitə malik olur. Qəbzlərin əsli və sürəti rəngli xüsusi surətçıxaran kağızda çap olunur ki, onları üst-üstə qoyub dolduruan zaman kötüyünə surəti çıxa bilsin.
+“Müəssisənin adı, VÖİN-i, ünvanı və digər lazımi göstəriciləri” rekvizitində - qəbzi tərtib edən vergi müfəttişinin işlədiyi vergi xidməti orqanının adı və VÖİ-i və digər lazımi rekvizitləri göstərilir.
+“Tədiyəçi” rekvizitində, hüquqi şəxslər olduqda, qeyri-vergi tədiyələrini ödəyən vergi ödəyicisinin tam adı, VÖİN-i, ünvanı və digər lazımi göstəriciləri, ödəyici fiziki şəxs olduqda isə onun soyadı, adı, atasının adı, ünvanı və digər lazımi göstəriciləri göstərilir.
+“Tədiyənin adı” rekvizitində ödənilən qeyri-vergi tədiyələrinin adı yazılır.
+“Ödəniş dövrü” rekvizitində maliyyə sanksiyasının tətbiq edilməsinə əsas olan yoxlama aktının tarixi, inzibati cərimə məbləğlərinin ödənilməsi üçün isə əsas olan inzibati hüquqpozmalar haqqında iş üzrə sənədin adı, seriyası, nömrəsi, tarixi və digər lazımi göstəriciləri yazılır.
+“Məbləğ” rekvizitində ödənilmiş məbləğ rəqəm və yazı ilə göstərilir.
+“Tədiyyəçinin imzası” rekvizitində qeyri-vergi tədiyələrini ödəyən vergi ödəyicisi soyadını, adını, atasının adını və tarixi (gün, ay, il) yazmaqla imza edir (hüquqi şəxs olduqda - vəzifəli şəxsin soyadı, adı, atasının adı, imza və tarix (gün, ay, il) göstərilir).
+“M.Y.” rekvizitində dövlət vergi xidməti orqanının möhürü vurulur.
+“İcraçı” rekvizitində qeyri-vergi tədiyələrini qəbul edən dövlət vergi xidməti orqanının işçisi soyadını, adını, atasının adını və tarixi (gün, ay, il) göstərməklə imza edir.
+17.2. “Əhalidən vergilərini qəbulu üçün qəbz” forma № 24V iki hissədən: “Əhalidən vergilərin qəbulu üçün qəbz”in əslindən və “əhalidən vergilərin qəbulu üçün qəbz”in kötüyündən ibarətdir. Qəbzin əsli və kötüyü eyni rekvizitə malik olur. Qəbzlərin əsli və surəti rəngli xüsusi surətçıxaran kağızda çap olunur ki, onları üst-üstə qoyub dolduran zaman kötüyünə surətə çıxa bilsin.
+“Müəssisənin adı, VÖİN-i və digər lazımi göstəriciləri” rekvizitində qəbzi tərtib edən vergi müfəttişinin işlədiyi vergi xidməti orqanının adı, VÖİN-ni və digər lazımi rekvizitləri göstərilir.
+“Ödəyici” rekvizitində, hüquqi şəxslər olduqda, vergi ödəyicisinin adı, VÖİN-i, ünvanı və digər lazımi göstəriciləri, ödəyici fiziki şəxs olduqda isə onun soyadı, adı, atasının adı, ünvanı və digər lazımi göstəriciləri yazılır.
+“Ödənişin adı” rekvizitində ödənilən verginin tədiyyə növü yazılır.
+“Ödəniş dövrü” rekvizitində vergilərin (müamillərin) hesablandığı hesabat dövrü yazılır.
+“Məbləğ” rekvizitində ödənilmiş məbləğ rəqəm və yazı ilə göstərilir.
+“Ödəyicinin imzası” rekvizitində vergiləri (penyaları) ödəyən vergi ödəyicisi soyadını, adını, atasının adını və tarixi (gün, ay, il) yazmaqla imza edir (hüquqi şəxs olduqda - vəzifəli şəxsin soyadı, adı, atasının adı, imza və tarix göstərilir).
+“M.Y.” rekvizitində dövlət vergi xidməti orqanının möhürü vurulur.
+“İcraçı” rekvizitində vergiləri qəbul edən dövlət vergi xidməti orqanının işçisi soyadını, adını, atasının adını və tarixi (gün, ay, il) göstərməklə imza edir.
+18. Bu Qaydaların tələblərini pozanlar Azərbaycan RespublikasInın qüvvədə olan qanunvericiliyi ilə müəyyən edilmiş qaydada məsuliyyət daşıyır.
