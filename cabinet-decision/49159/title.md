@@ -1,0 +1,18 @@
+Azərbaycan Respublikası ərazisində beynəlxalq avtomobil daşımalarını tənzimləyən “İcazə Sistemi”nin tətbiqi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası ilə xarici dövlətlər arasında bağlanmış hökumətlərarası Sazişlərin tələblərinə müvafiq olaraq Azərbaycan Respublikasının ərazisində beynəlxalq avtomobil daşımalarının dövlət tərəfindən tənzimlənməsini təmin etmək üçün Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Xarici avtonəqliyyat vasitələrinin Azərbaycan Respublikasının ərazisinə gəlib-getməsinə, yüklənməsinə, həmçinin onların tranzitlə keçməsinə “İcazə Sistemi” tətbiq edilsin.
+2. “Azəravtonəqliyyat” Dövlət Konserninə tapşırılsın:
+2.1. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi, Ədliyyə və Xarici İqtisadi Əlaqələr nazirlikləri ilə razılaşdırmaqla, 20 gün ərzində beynəlxalq avtomobil daşımalarını tənzimləyən “İcazə Sistemi” haqqında Əsasnaməni işləyib təsdiq etmək üçün Nazirlər Kabinetinə təqdim etsinlər.
+2.2. Beynəlxalq avtomobil daşımalarında istifadə ediləcək “İcazə” blankının nümunəsini təsdiq etsin.
+3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi:
+3.1. “Azəravtonəqliyyat” Dövlət Konserni ilə birlikdə Azərbaycan Respublikası ilə qarşılıqlı Sazişi olmayan dövlətlərlə beynəlxalq avtomobil daşımaları haqqında ikitərəfli müqavilələrin mətnini işləyib, hazırlasın.
+3.2. Azərbaycan Respublikasında yerləşən və bu işdə marağı olan xarici dövlətlərin nümayəndəliklərinə qəbul edilmiş qaydada, Azərbaycan Respublikasında beynəlxalq avtomobil daşımaları üzrə “İcazə Sistemi”nin tətbiqi və dövlət sərhədindən nəqliyyat vasitələrinin, sərnişlərin, yüklərin hərəkəti qaydaları barədə məlumat versin.
+4. Daxili İşlər və Milli Təhlükəsizlik nazirlikləri, Dövlət Gömrük Komitəsi, “Azəravtonəqliyyat” Dövlət Konserni Beynəlxalq daşımaları həyata keçirən xarici ölkələrin avtonəqliyyat vasitələrinin respublika ərazisinə daxil olmasına, çıxmasına, tranzit hərəkətinə, icazə vərəqələrinin olub-olmamasına, təyin olunmuş marşrutla və ölkədə qalmaq vaxtına əməl etməsinə nəzarət etsinlər.
+5. Azərbaycan Respublikasının Maliyyə Nazirliyi “Azəravtonəqliyyət” Dövlət Konserni ilə birlikdə bir ay müddətində kvotalarla müəyyən edildiyindən artıq nəqliyyat vasitələrinin ölkəyə daxil olması və həmçinin Azərbaycan Respublikası ilə hökumətlərarası Sazişi olmayan xarici dövlətlərin nəqliyyat vasitələrinin Azərbaycan Respublikası ərazisinə gəlib-getməsi və ya tranzitlə keçməsinə icazənin verilməsi üçün ödəmənin miqdarını müəyyən edib, təsdiq etsin.
+6. Bu qərar Azərbaycan Respublikası ərazisində “İcazə Sistemi”nin tətbiqi ilə bağlı avtomobil nəqliyyatı vasitələrinin hərəkətinin qarşılıqlı tənzimlənməsi üçün kvotaların miqdarının müəyyən edilməsi haqqında hər bir ölkə ilə ayrı-ayrılıqda dövlətlərarası Saziş və Müqavilə imzalandığı vaxtdan qüvvəyə minir.
+7. Qərarın yerinə yetirilməsinə nəzarət Azərbaycan Respublikası Nazirlər Kabineti İşlər İdarəsinin nəqliyyat və rabitə, xarici iqtisadi əlaqələr şöbələrinə tapşırılsın.
+A. Rasizadə
+Baş nazirin birinci müavini
+Bakı şəhəri, 14 oktyabr 1996-cı il
+№ 141
