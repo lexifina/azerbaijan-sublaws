@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin "Qrant alınması və verilməsi barədə məlumatların verilməsi haqqında" 1999-cu il 24 sentyabr tarixli, 155 nömrəli qərarının qüvvədən düşmüş hesab edilməsi və "Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi haqqında Əsasnamənin təsdiq edilməsi ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarının qüvvədən düşmüş hesab edilməsi və bəzi qərarlarına dəyişikliklər və əlavə edilməsi barədə" 2001-ci il 25 oktyabr tarixli, 169 nömrəli qərarına dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2003-cü il 2 yanvar tarixli, 834 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. "Qrant alınması və verilməsi barədə məlumatların verilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 24 sentyabr tarixli, 155 nömrəli qərarı qüvvədən düşmüş hesab edilsin.
+2. "Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi haqqında Əsasnamənin təsdiq edilməsi ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarının qüvvədən düşmüş hesab edilməsi və bəzi qərarlarına dəyişikliklər və əlavə edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 oktyabr tarixli, 169 nömrəli qərarının 3-cü bölməsinin ikinci abzası çıxarılsın.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 13 may 2003-cü il № 56
