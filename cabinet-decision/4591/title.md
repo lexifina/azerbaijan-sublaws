@@ -1,0 +1,18 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişikliklər və əlavələr edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 387 nömrəli Fərmanının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+I. Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına aşağıdakı dəyişikliklər və əlavələr edilsin:
+1. "Zabit heyətinə mənsub şəxslərə, praporşiklərə, miçmanlara, müddətindən artıq xidmətdə qalan hərbi qulluqçulara, daxili işlər, ədliyyə orqanlarının rəis və sıravi heyətinə mənsub şəxslərə və onların ailələrinə pensiya və müavinət təyin edilib verilməsi üçün uzun müddət xidmət vaxtının hesablanması qaydası haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 23 noyabr tarixli 631 nömrəli qərarının 1-ci bəndinin 6-cı abzası aşağıdakı redaksiyada verilsin:
+"Azərbaycan Respublikasının qanunvericiliyinə əsasən cinayət prosesini həyata keçirən orqanın səhvi və ya sui-istifadəsi nəticəsində vurulmuş ziyanın ödənilməsi hüququna malik hərbi qulluqçuların, daxili işlər və ədliyyə orqanlarının rəis və sıravi heyətinə mənsub şəxslərin həbsdə olduğu, azadlığı məhdudlaşdırıldığı və azadlıqdan məhrum edilmə yerlərində olduğu müddət"
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 5 dekabr tarixli 135 nömrəli qərarı ilə təsdiq edilmiş "Xroniki alkoqoliklərin və narkomanların ixtisaslaşdırılmış tibbi müəssisələrində saxlanması rejimi, normativləri və müalicəsi haqqında Əsasnamə"yə aşağıdakı dəyişikliklər və əlavələr edilsin:
+1.2-ci və 8-ci bəndlərində "Azadlıqdan məhrumetmə" sözlərindən sonra "və azadlığın məhdudlaşdırılması" sözləri əlavə edilsin;
+1.2-ci bəndində "azadlıqdan məhrumetmə yerlərindən" sözləri "penitensiar müəssisələrdən" sözləri ilə əvəz edilsin;
+5.3.-cü bəndində "azadlıqdan məhrum olunan" sözlərindən sonra "və ya azadlığı məhdudlaşdırılan" sözləri əlavə edilsin.
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 1 may tarixli 103 nömrəli qərarı ilə təsdiq edilmiş "Pullu hüquqi xidmətlərə xüsusi razılıq (lisenziya) verilməsi Qaydaları"nın 1.2.2-ci yarımbəndi aşağıdakı redaksiyada verilsin:
+"1.2.2. cinayət prosesində zərər çəkmişlərin, mülki iddiaçıların, mülki cavabdehlərin nümayəndələri kimi iştirak etmək".
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 6 aprel tarixli 60 nömrəli qərarı ilə təsdiq edilmiş "Yol hərəkətinin təhlükəsizliyi göstəricilərinin siyahısı, uçot və hesabat qaydası"nın 3.4-cü bəndindən "Azərbaycan Respublikasının İnzibati Hüquqpozmalar haqqında, Cinayət və Cinayət-Prosessusal Məcəllələrinə müvafiq olaraq" sözləri çıxarılsın.
+5. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 7 iyun tarixli 94 nömrəli qərarı ilə təsdiq edilmiş "Dövlət torpaq kadastrı fondunun yaradılması, istifadəsi və mühafizəsi haqqında Əsasnamə"nin 3-cü bölməsinin 8-ci bəndindən "və məhkəmələrin" sözləri çıxarılsın.
+6. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 24 sentyabr tarixli 152 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikasında balıq ehtiyatlarının mühafizəsi və balıq ovu Qaydaları"nın 5-ci bəndinin 3-cü abzasından "cinayətkarlıq və" sözləri çıxarılsın.
+II . Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 24 yanvar 2001-ci il № 21
