@@ -1,0 +1,7 @@
+"Erməni silahlı qüvvələrninin hərbi təcavüzünə məruz qalmış ərazilərin yaşayış məntəqələrindəki fiziki və hüquqi şəxslərin 1998-ci ilin yanvarın 1-dən 2002-ci ilin yanvarın 1-dək əmlak vergisini ödəməkdən azad edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Erməni silahlı qüvvələrinin hərbi təcavüzünə məruz qalmış ərazilərin yaşayış məntəqələrindəki fiziki və hüquqi şəxslərin 1998-ci ilin yanvarın 1-dən 2002-ci ilin yanvarın 1-dək əmlak vergisini ödəməkdən azad edilməsi haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki, "Erməni silahlı qüvvələrinin hərbi təcavüzünə məruz qalmış ərazilərin yaşayış məntəqələrindəki fiziki və hüquqi şəxslərin 1998-ci ilin yanvarın 1-dən 2002-ci ilin yanvarın 1-dək əmlak vergisini ödəməkdən azad edilməsi haqqında" Azərbaycan Respublikası Qanununun 2-ci bəndində nəzərdə tutulmuş "Azərbaycan Respublikasının müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+2. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, erməni silahlı qüvvələrinin hərbi təcavüzünə məruz qalmış ərazilərin yaşayış məntəqələrinin siyahısını bir ay müddətində müəyyən etsin.
+Azərbaycan Respublikasının Prezidenti HEYDƏR ƏLİYEV
+Bakı şəhəri, 14 may 1999-cu il № 128
