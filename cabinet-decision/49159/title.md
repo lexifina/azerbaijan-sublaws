@@ -18,6 +18,8 @@ Bakı şəhəri, 14 oktyabr 1996-cı il
 № 141
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 iyul 1998-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 7, maddə 476)
+2. 23 mart 2002-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 3, maddə 148)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 iyul 1998-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 5-ci bəndində “miqdarını” sözündən sonra “və “İcazə Sistemi”nin tətbiqindən daxil olan vəsaitin bölüşdürülməsi qaydasını” sözləri əlavə edilmişdir.
+    23 mart 2002-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 5-ci bəndi qüvvədən düşmüş hesab edilmişdir.
