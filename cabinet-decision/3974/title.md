@@ -1,0 +1,17 @@
+Naxçıvan Muxtar Respublikasının elektrik enerjisi ilə təmin edilməsi haqqında
+Azərbaycan Respublİkası NAZİRLӘR KABİNETİNİN Qərarı
+Naxçıvan Muxtar Respublikasının elektrik enerjisinə olan tələbatının bir qisminin təmin edilməsi üçün «Azərenerji» Səhmdar Cəmiyyəti tərəfindən İran İslam Respublikasından 1997-ci ildə alınacaq elektrik enerjisinin dəyərinin ödənilməsi məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Nəzərə alınsın ki:
+«Azərenerji» Səhmdar Cəmiyyəti və İran Elektrik Enerjisi İstehsalı və Nəqli («Təvanir») Səhmdar Şirkəti arasında 1997-ci il 1 yanvar tarixli kontrakta əsasən, İran İslam Respublikasından Naxçıvan Muxtar Respublikasına 1997-ci ildə ötürüləcək 200 mln kilovatsaata qədər elektrik enerjisinin əvəzində İran Milli Neft Şirkətinə 65150 ton dizel yanacağı göndəriləcək və öz növbəsində İran Milli Neft Şirkəti İran Elektrik Enerjisi İstehsalı və Nəqli («Təvanir») Səhmdar Şirkəti ilə hesablaşma aparacaqdır;
+Azərbaycan Respublikasının Dövlət Neft Şirkəti «Azərenerji» Səhmdar Cəmiyyəti ilə bağladığı Protokol əsasında, Naxçıvan Muxtar Respublikasına verilən 200 mln kilovatsaata qədər elektrik enerjisinin əvəzində İran Milli Neft Şirkətinə 65150 ton dizel yanacağı göndərəcəkdir;
+Yuxarıda qeyd edilmiş kontraktı həyata keçirmək üçün Azərbaycan Respublikasının İqtisadiyyat Nazirliyi «Azərenerji» Səhmdar Cəmiyyətinə 65150 ton miqdarında dizel yanacağı ayırmışdır.
+2. Azərbaycan Respublikasının Ticarət Nazirliyi «Azərenerji» Səhmdar Cəmiyyətinin İran Elektrik Enerjisi və Nəqli («Təvanir») Səhmdar Şirkəti ilə 1997-ci il 1 yanvar tarixində bağlanmış İran İslam Respublikasından Naxçıvan Muxtar Respublikasına 200 milyon kilovatsaata qədər elektrik enerjisi alınması barədə kontraktı müəyyən olunmuş qaydada qeydiyyatdan keçirsin.
+3. İqtisadiyyat Nazirliyi və Maliyyə Nazirliyi Naxçıvan Muxtar Respublikasını elektrik enerjisi ilə təmin etmək üçün ayrılan dizel yanacağının dəyərini, daşınma və əməliyyat xərclərini «Azərenerji» Səhmdar Cəmiyyətinin istehsal etdiyi elektrik və istilik enerjisinin tarifləri tənzimlənərkən bu məhsulun maya dəyərində məsrəf kimi nəzərə alsınlar.
+4. Dövlət Neft Şirkəti ayrılmış dizel yanacağının Naxçıvan Muxtar Respublikasına verilən elektrik enerjisinin miqdarına uyğun olaraq, «Azərenerji» Səhmdar Cəmiyyətinin sifarişi əsasında 1997-ci il ərzində razılaşdırılmış müddətlərdə İrana göndərilməsini və İran Milli Neft Şirkəti ilə olan müqavilə əsasında Ənzəli və Nouşəhr limanlarında onun İran İslam Respublikasının Neft Şirkətinə təhvil verilməsini təmin etsin.
+5. Bu qərarın 4-cü bəndinə uyğun olaraq, «Azərenerji» Səhmdar Cəmiyyəti və Dövlət Neft Şirkəti, ayrılmış dizel yanacağının dəyərinin ödənilməsini respublikadaxili topdansatış qiymətlərlə, dizel yanacağının İran İslam Respublikasına göndəriləndən sonra, ikitərəfli qarşılıqlı hesablaşma (məqbul) əsasında aparsınlar.
+6. Xəzər Dəniz Gəmiçiliyi ayrılmış dizel yanacağının İran İslam Respublikasına vaxtında çatdırılmasını və onun barter əsasında həyata keçiriləcəyini nəzərə alaraq, «Azərenerji» Səhmdar Cəmiyyəti ilə aparılacaq hesabat əməliyyatlarında nəqliyyat xərclərini respublikadaxili qiymətlə manatla ödənilməsini təmin etsin.
+7. Qərarın icrasına nəzarət Azərbaycan Respublikası Nazirlər Kabineti İşlər İdarəsinin maşınqayırma və energetika, neft və kimya şöbələrinə həvalə edilsin.
+Azərbaycan Respublikasının Baş naziri
+A. RASİZADƏ
+Bakı şəhəri, 13 noyabr 1997-ci il
+№ 125
