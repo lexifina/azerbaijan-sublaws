@@ -1,0 +1,5 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat N 2944 “28” noyabr 2002-ci il Nazir____________ F. Məmmədov | Azərbaycan Respublikası Dövlət Statistika Komitəsi Kollegiyasının “13” noyabr 2002-ci il tarixli 20 sayı qərarı İlə təsdiq edilmişdir Sədr____________ K. Heydərov
+“Azərbaycan Respublikasında statistik məlumatların verilməsi qaydaları haqqında” Əsasnaməyə əlavənin edilməsi barədə
+“Azərbaycan Respublikasında statistik məlumatların verilməsi qaydaları haqqında” Əsasnaməyə İnzibati Xətalar Məcəlləsinin 425.1.2. maddəsinə uyğun olaraq zəruri düzəlişin edilməsini nəzərə alaraq
+K O L L E G İ Y A Q Ə R A R A A L I R:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 23.11.2000-ci il tarixli kollegiya qərarı ilə təsdiq edilmiş və Ədliyyə Nazirliyində 30.10.2000-ci il tarixində 2203 nömrəli şəhadətnamə verilməklə dövlət qeydiyyatına alınmış “Azərbaycan Respublikasında statistik məlumatların verilməsi qaydaları haqqında” Əsasnamənin 14-cü bəndinin 3-cü abzasının axırına “inzibati xəta barədə iş üzrə icraatın dayandırılması” sözləri əlavə edilsin.
