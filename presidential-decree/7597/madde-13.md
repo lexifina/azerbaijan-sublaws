@@ -1,0 +1,1 @@
+Maddə 13. Çağırış komissiyası alternativ xidmətə (əmək mükəlləfiyyətinə) göndərilmə barədə ərizəyə əməl edilməsi haqqında qərar qəbul etdikdən sonra keçən vaxt ərzində vətəndaş üçün möhlət almağa, yaxud alternativ xidmətə çağırışdan azad edilməyə əsas yaranarsa, onun çağırış komissiyasına müvafiq ərizə ilə müraciət etməyə ixtiyarı vardır.

@@ -1,0 +1,1 @@
+Maddə 24. Alternativ xidmətin (əmək mükəlləfiyyətinin) təxirə salındığı müddət, üzürlü səbəblər olmadan işə çıxılmamasının və inzibati həbslərin müddətləri nəzərə alınmadan alternativ xidmət (əmək mükəlləfiyyəti) müəyyən edilmiş müddətdə dayandırılır.

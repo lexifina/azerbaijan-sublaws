@@ -1,0 +1,2 @@
+Maddə 7. Bu Əsasnamənin 2-ci maddəsində göstərilmiş vətəndaşlar alternativ xidmət (əmək mükəlləfiyyəti) keçmək üçün həqiqi hərbi xidmətə çağırışa ən geci iki ay qalmış rayonun (şəhərin) çağırış komissiyasına əsaslandırılmış ərizə verirlər.
+Alternativ xidmətə (əmək mükəlləfiyyətinə) göndərilmə barədə ərizəyə onun verildiyi gündən etibarən bir ay ərzində çağırış komissiyası tərəfindən baxılır. Lazım gəldikdə komissiya bu müddəti uzada bilər.

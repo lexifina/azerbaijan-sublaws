@@ -1,0 +1,1 @@
+Maddə 19. Alternativ xidmət (əmək mükəlləfiyyəti) keçəl vətəndaşlar özlərinin arzusu ilə və ya müdiriyyətin təşəbbüsü ilə işdən azad edilə bilməzlər, rəhbər vəzifələr tuta bilməzlər, müəssisələrin, idarələrin, təşkilatların idarə aparatında xidmət edə bilməzlər; onlara növbəti məzuniyyətlər verilmir.

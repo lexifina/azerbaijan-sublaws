@@ -1,0 +1,2 @@
+Maddə 2. “Azərbaycan Respublikasının Silahlı Qüvvələri haqqında” Azərbaycan Respublikası Qanununun 9-cu maddəsinə uyğun olaraq öz əqidəsinə görə hərbi xidmət keçə bilməyən Azərbaycan Respublikasının kişi cinsindən olan 18 yaşından 25 yaşınadək vətəndaşları alternativ xidmət (əmək mükəlləfiyyəti) keçirlər.
+Bu əsasnamədə Azərbaycan Respublikası vətəndaşının hərbi xidmət keçməyə imkan verməyən əqidəsi dedikdə ruhani vəzifə tutan din xadimlərinin və dini tədris məktəbləri şagirdlərinin etiqad etdikləri dini əqidə başa düşülür.

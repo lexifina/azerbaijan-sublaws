@@ -1,0 +1,1 @@
+Maddə 12. Azərbaycan Respublikasının Prezidenti hərbi alternativ xidmətə çağırış elan etdikdən sonra və çağırış komissiyasının müvafiq qərarı əsasında hərbi komissarlıq vətəndaşın imzasını almaqla alternativ xidmətə keçmək üçün göndərişi (çağırış vərəqəsini) ona təqdim edir.

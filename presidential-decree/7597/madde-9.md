@@ -1,0 +1,1 @@
+Maddə 9. Rayon (şəhər) çağırış komissiyası ərizəyə baxılmasının nəticələri əsasında qərar qəbul edir (ərizə rədd edilərsə səbəbləri izah edilməklə), qərarın surəti on gün ərzində ərizəçiyə təqdim edilir və respublika çağırış komissiyasına məruzə edilir.

@@ -1,0 +1,1 @@
+Maddə 28. hərbi komissarlıq bu Əsasnamənin 27-ci maddəsinin 2–4-cü bəndlərində nəzərdə tutulmuş hallarda müvafiq qərar qəbul edir və həmin qərar müəssisənin, idarənin, təşkilatın müdiriyyəti üçün icbaridir.

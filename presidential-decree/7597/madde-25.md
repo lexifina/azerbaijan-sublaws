@@ -1,0 +1,2 @@
+Maddə 25. Müvafiq hərbi komissarlıq alternativ xidmət (əmək mükəlləfiyyəti) müddətinin başa çatmasına ən geci on gün qalmış vətəndaşın alternativ xidməti (əmək mükəlləfiyyətini) dayandıracağı barədə müəssisəni, idarəni, təşkilatı xəbərdar edir.
+Müəssisənin, idarənin, təşkilatın müdiriyyəti vətəndaşın alternativ xidmət (əmək mükəlləfiyyəti) keçməkdən müəyyən edilmiş müddətdə azad edildiyini hərbi komissarlığa dərhal bildirməlidir.
