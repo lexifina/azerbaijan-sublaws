@@ -1,0 +1,37 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Naziri Qeydiyyat № 2890 “26” 07 2002-ci il F. Məmmədov__________________ | “Təsdiq edirəm” Azərbaycan Respublikasının Maliyyə Naziri Əmr № İ-120 “12” 07 2002-ci il Ə. Ələkbərov____________________
+“Yaşayış sahələrindən istifadə qaydalarının pozulmasına görə cərimə qəbzi”nin (forma №CQ-6), “Özbaşına tikinti işlərinin aparılmasına görə cərimə qəbzi”nin (forma №CQ-7) və “Sahələri və digər yaşayış məntəqələrini abadlaşdırma qaydalarının pozulmasına görə cərimə qəbzi”nin (forma №CQ-8) forma və rekvizitləri və onlardan istifadə qaydaları
+I. Ümumi müddəalar
+1.1. Bu Qaydalar “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununa, “Maliyyə hesabatı kimi istifadə olunan biletlərin, qəbzlərin, talonların, putyovkaların və onlara bərabər tutulan digər sənədlərin hazırlanmasına xüsusi razılıq (lisenziya) verilməsi qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikasının Nazirlər Kabinetinin 20 aprel 1998-ci il tarixli 86 saylı Qərarına əsasən hazırlanmışdır.
+1.2. Bu qaydalarda nəzərdə tutulan müddəalar Azərbaycan Respublikasının müvafiq qanunvericiliyinin tələbinə uyğun olaraq yaşayış sahələrinin istifadəsinə, özbaşına tikinti işlərinə, şəhərləri və digər yaşayış məntəqələrini abadlaşdırma qaydalarına nəzarət edən orqanlara şamil edilir.
+1.3. “Yaşayış sahələrindən istifadə qaydalarının pozulmasına görə cərimə qəbzi” (forma №CQ-6), “Özbaşına tikinti işlərinin aparılmasına görə cərimə qəbzi” (forma № CQ-7) və “Şəhərləri və digər yaşayış məntəqələrini abadlaşdırma qaydalarının pozulmasına görə cərimə qəbzi” (forma № CQ-8, bundan sonra ciddi hesabat blankları adlandırılacaqdır) yuxarıda göstərilən Qərarın 6,11 bəndinin tələblərinə uyğun hazırlanaraq bu sahədə nağd hesablaşmaların aparılması və onların mühasibat uçotunda düzgün əks etdirilməsi üçün nəzərdə tutulmuşdur.
+II. Ciddi hesabat blanklarının rekvizitləri
+2.1. Azərbaycan Respublikası Maliyyə Nazirliyi tərəfindən xüsusi razılıq (lisenziya) verilmiş şəxs (mətbəə) ciddi hesabat blanklarının üzərinə aşağıdakı rekvizitləri mütləq həkk edir:
+- müəssisənin tam adını və vergi ödəyicisinin eyniləşdirmə nömrəsini (VÖEN-nin);
+- ciddi hesabat blanklarını çap edən mətbəənin özünü müdafiə məqsədilə gizli nişanlarını (şərti qəbul edilmiş emblem, tor və s.) və VÖEN-ni;
+- ciddi hesabat blanklarının seriya və nömrələrini;
+- Azərbaycan Respublikası Maliyyə Nazirliyinin gerbli dairəvi möhürünün diametrinin 1-1,5 sm-dək kiçildilmiş çoxrəngli formasını.
+2.2. Hər hansı bir sifarişçi üçün eyni adda, eyni seriyada və eyni nömrədə ciddi hesabat blanklarından təkrar çap etmək qadağan edilir.
+2.3. Ciddi hesabat blanklarının istifadəsinə nəzarət, onun seriya və nömrələrinə əsasən həyata keçirilir.
+2.4. Ciddi hesabat blankları yalnız onun xüsusi razılıq (lisenziya) verdiyi şəxs (mətbəə) tərəfindən sifarişçilərin vəsaiti hesabına çap edilir.
+2.5. Xüsusi razılıq (lisenziya) verilmiş şəxs (mətbəə) çap etdiyi ciddi hesabat blanklarının adını, seriyasını, nömrəsini və digər lazımi göstəricilərini, eyni zamanda onları təsdiq edən şəxsin (sifarişçinin) tam adını, VÖEN-ini, ünvanını və digər lazımi göstəricilərini özündə əks etdirən məlumatı hər ay Azərbaycan Respublikası Maliyyə Nazirliyinə və Vergilər Nazirliyinə təqdim edir.
+III. Ciddi hesabat blanklarının tərtibi qaydaları
+3.1. “Yaşayış sahələrindən istifadə qaydalarının pozulmasına görə cərimə qəbzi” (forma №CQ-6), “özbaşına tikinti işlərinin aparılmasına görə cərimə qəbzi” (forma № CQ-7) və “Şəhərləri və digər yaşayış məntəqələrini abadlaşdırma qaydalarının pozulmasına görə cərimə qəbzi”(forma № CQ-8) (bundan sonra qəbz adlandırılacaq) iki hissədən: qəbz və qəbzin kötüyündən ibarətdir.
+Qəbz və onun kötüyü eyni rekvizitlərə malik olmaqla xüsusi surətçıxaran kağızda elə çap edilir ki, onları üst-üstə qoyub dolduran zaman surəti onun kötüyünə çıxa bilsin.
+Qəbz və qəbzin kötüyünə mətbəə tərəfindən eyni seriya və eyni nömrələr həkk edilir.
+Bu qəbzlərlə cərimə qanunvericilikdə nəzərdə tutulan qaydada tətbiq edilir.
+3.2. Forma №CQ-6 “Yaşayış sahələrindən istifadə qaydalarının pozulmasına görə cərimə qəbzi”nin, Forma № CQ-7 “Özbaşına tikinti işlərinin aparılmasına görə cərimə qəbzi”nin və Forma № CQ-8 “Şəhərləri və digər yaşayış məntəqələrini abadlaşdırma qaydalarının pozulmasına görə cərimə qəbzi”nin tətbiqi müvafiq olaraq Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 193-cü, 194-ci və 197-cü maddələrinin tələblərinə uyğun həyata keçirilir.
+3.3. “Yaşayış sahələrindən istifadə qaydalarının pozulmasına görə cərimə qəbzi”nin (forma №CQ-6), “Özbaşına tikinti işlərinin aparılmasına görə cərimə qəbzi”nin (forma № CQ-7) və “Şəhərləri və digər yaşayış məntəqələrini abadlaşdırma qaydalarının pozulmasına görə cərimə qəbzi”nin (forma № CQ-8) rekvizitləri aşağıdakı kimi doldurulur:
+- “Müəssisənin adı, VÖEN-i və digər lazımi göstəriciləri” rekvizitində inzibati xəta törətmiş şəxslərə cərimə tətbiq etmək səlahiyyəti olan orqanın tam adı, VÖEN-i və digər lazımi göstəriciləri mətbəə tərəfindən çap edilir;
+- “Verilmə tarixi” rekvizitində cərimə qəbzinin verilmə tarixi yazılır;
+- “İnzibati cərimə tətbiq edən vəzifəli şəxs” rekvizitində inzibati cəriməni tətbiq etməyə səlahiyyəti olan vəzifəli şəxsin (icraçının) soyadı, adı, atasının adı, vəzifəsi göstərilir;
+- “İnzibati məsuliyyətə cəlb edilən şəxs barədə məlumatlar” rekvizitində inzibati xəta törətmiş şəxsin soyadı, adı, atasının adı və digər lazımi məlumatlar yazılır;
+- “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 193-cü (194-cü və ya 197-ci) maddəsinə əsasən tətbiq edilir” rekvizitində həmin maddənin müvafiq bəndinin nömrəsi göstərilir;
+- “İnzibati xətanın törədildiyi yer və vaxt” rekvizitində inzibati xətanın törədildiyi yer və vaxt göstərilir;
+- “Cərimə məbləği” rekvizitində İnzibati Xətalar Məcəlləsinin 193-cü (194-cü və ya 197-ci) maddəsi üzrə nəzərdə tutulan cərimənin müvafiq qaydada məbləği yazılır;
+- “İnzibati cəriməni tətbiq edən vəzifəli şəxs” rekvizitində həmin vəzifəli şəxs imza edir;
+- “İnzibati məsuliyyətə cəlb edilən şəxs” rekvizitində həmin şəxs imza edir.
+3.4. Cəriməni tətbiq edən vəzifəli şəxs (icraçı) gün ərzində cərimələrdən topladığı pul vəsaitini müəssisənin kassasına təhvil verir və kassa mədaxil orderinin, qəbzini asır. Müəssisə isə həmin vəsaiti aidiyyatı üzrə büdcəyə köçürür.
+3.5. Ciddi hesabat blankları qanunvericilikdə nəzərdə tutulmuş qaydada müəssisənin anbarında saxlanılmaqla uçotu aparılır, müəssisə rəhbərinin icazəsi ilə anbardan təhtəlhesab şəxslərə (icraçılara) qaimə-faktura əsasında verilir və onlarla tam maddi-məsuliyyət barədə nümunəvi fərdi müqavilə bağlanılır. Verilmiş ciddi hesabat blanklarının uçotu “Ciddi hesabat blankları” adlı balansarxası hesabda, mədaxil və məxaric üzrə hərəkətinin qeydiyyatı isə əmlakın (qiymətlilərin) uçot kartı forma №-1Q-də materialların uçotu qaydasında aparılır.
+3.6. Ciddi hesabat blanklarını cırmaq, pozmaq, ləkələmək və onların üzərində düzəliş aparmaq olmaz (korlanmış ciddi hesabat blanklarının əvəzinə başqası doldurulur), Korlanmış ciddi hesabat blankları müvafiq qaydada mühasibata təhvil verilir. Mühasibatda yoxlama (təftiş) keçirildikdən sonra həmin blanklar sənədlərin arxivə təhvil verilməsi üçün mövcud olan müvafiq qaydalar əsasında arxivə təhvil verilir.
+IV. Məsuliyyət
+4.1. Bu Qaydaların tələblərini pozanlar Azərbaycan Respublikasının qüvvədə olan qanunvericiliyi ilə müəyyən edilmiş qaydada məsuliyyət daşıyırlar.
