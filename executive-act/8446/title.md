@@ -1,0 +1,23 @@
+"Təsdiq edilmişdir" Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi 166 №-li Əmr "30" sentyabr 2005-ci il Sədr_________________H.Babayev
+Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi
+__________________________________________________________________________________
+QİYMƏTLİ KAĞIZLARIN EMİSSİYASININ YEKUNLARI HAQQINDA
+HESABATIN QEYDİYYATI HAQQINDA
+ARAYIŞ
+Emitentin adı:_______________________________________________________________________
+Qiymətli kağızların növü:_____________________________________________________________
+Qiymətli kağızların forması:__________________________________________________________
+Qiymətli kağızın nominal dəyəri: yeni qiymətlər miqyasında______________________________
+(rəqəm və yazı ilə)
+köhnə qiymətlər miqyasında -_______________________________________________________
+(rəqəm və yazı ilə)
+Yerləşdirilmiş qiymətli kağızların miqdarı:____________________________________________
+(rəqəm və yazı ilə)
+Qiymətli kağızlar buraxılışının qeydiyyat nömrəsi:______________________________________
+Həmin qeydiyyat nömrəsi olan yerləşdirilmiş qiymətli kağızların ümumi miqdarı:___________
+(rəqəm və yazı ilə)
+Qiymətli kağızların emissiyasının yekunları haqqında hesabatın qeydiyyat tarixi:__________
+_____________________ _____________________________________
+(Məsul şəxsin vəzifəsi) (Məsul şəxsin adı, soyadı və imzası)
+______________________________________________________________________________________________________
+(Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsinin möhürü)
