@@ -1,0 +1,12 @@
+Maddə 16
+Bu maddə ümumi infeksiyalar, intoksikasiyalar, müxtəlif mənşəli somatik xəstəliklər, doğuş, klimaks, maddələr mübadiləsi pozuntuları və başqa səbəblərlə bağlı olan psixoz və digər ruhi pozuntuları nəzərdə tutur. RM, İŞM, RYK, EMS mənbələri və digər amillərin təsiri ilə əlaqədar meydana çıxan ruhi pozuntular da buraya aid edilir.
+Daxili orqanlar və ruhi-əsəb sferası tərəfindən patologiya aşkar olunmayan və anamnezində yuxarıda göstərilən ruhi pozuntular qeyd ediləndə şəhadətləndirilmə bu maddənin «ç» bəndi üzrə aparılır. Belə ruhi pozuntuların sağalmaqla nəticələnməsi tibb müəssisələrində müayinə ilə təsdiq olunmalıdır.
+Müayinə və şəhadətləndirilmənin nəticələri haqqında sənədlərdə ruhi pozuntunun inkişafına səbəb olan əsas xəstəlik göstərilməlidir.
+«a» bəndinə kəskin kliniki əlamətlərlə ifadə olunmuş və ya davamlı gedişli şəxsiyyətin mühüm dərəcədə ifadə olunmuş dəyişməsi ilə müşayiət edilən psixotik vəziyyətlər aid edilir.
+«b» bəndinə üzvi tipli şəxsiyyət dəyişkənliyinə səbəb olan orta dərəcəli və ya təkrarlanan psixotik və qeyri-psixotik vəziyyətlər və ya kəskin dərəcədə ifadə olunmuş (3 aydan artıq) asteniya (serebrasteniya), o cümlədən mərkəzi sinir sisteminin üzvi zədələnməsi əlamətləri ilə ifadə olunan hallar aid edilir.
+Xəstəlik əlamətlərinin davamlı kompensasiyası ilə nəticələnən xoş gedişli, xəstəliklər olan hallarda zabitlər, gizirlər, miçmanlar sıradankənar hərbi xidmətə yararlı sayıla bilərlər.
+«c» bəndinə keçirilmiş infeksiyadan sonra, mərkəzi sinir sisteminin üzvi zədələnməsi əlamətləri olmadan, orta dərəcəli, uzun müddət (3 aya qədər) davam edən astenik vəziyyətlər aid edilir. Bu bənd ilə birinci dəfə «Xəstəliklər cədvəli»nin I və II qrafası ilə şəhadətləndirilənlər 28-ci maddə əsasında hərbi xidmətə müvəqqəti yararsız sayılırlar.
+Alkohol , narkotik vasitələr, psixotrop (toksiki) maddələrlə kəskin zəhərlənmə keçirmiş şəxslərə xəstəliyə görə məzuniyyət verilmir.[^1]
+«ç» bəndinə kəskin xəstəliklər nəticəsində baş verən, yüngül və qısamüddətli asteniya ilə (2-3 həftəyədək) müşayiət olunan və sağalma ilə nəticələnmiş ruhi pozuntular aid edilir.
+
+[^1]: 3 noyabr 2005-ci il tarixli 201 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə "Hərbi-həkim ekspertizası haqqında Əsasnamə"nin "Xəstəliklər cədvəli"nin maddələrinin tətbiqinə dair izahatları»nın 16-cı maddənin səkkizinci abzasında "və ya narkotik" sözləri ", narkotik vasitələr, psixotrop" sözləri ilə əvəz edilmişdir.
