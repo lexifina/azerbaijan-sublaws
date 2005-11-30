@@ -1,0 +1,4 @@
+" Təsdiq edirəm” Azərbaycan Respublikasının Maliyyə Nazirliyi Əmr N-İ-128 "27" oktyabr 2005-ci il Nazir________ Əvəz Ələkbərov
+"Dövlət qeydiyyatına alınmışdır.” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat N-3198 "18" noyabr 2005-ci il Nazir________ Fikrət Məmmədov
+Azərbaycan Respublikası Maliyyə Nazirliyinin 2005-ci il 04 may tarixli İ-53 nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən 2005-ci il 18 may tarixdə dövlət qeydiyyatına alınmış (qeydiyyat 3144) "Azərbaycan Respublikasında sığorta və təkrar sığorta brokerlərinin fəaliyyət Qaydaları"na dəyişiklik
+"Qaydalar"ın 2.3-cü bəndinin 2-ci abzasında "4,0 (dörd) milyard" sözləri "800 səkkiz yüz) min" sözlər ilə, 3-cü abzasında 1 (bir) milyard" sözləri "200 (iki yüz) min" sözləri ilə əvəz edilsin.
