@@ -1,0 +1,17 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 10 dekabr tarixli, 194 nömrəli qərarı ilə təsdiq edilmiş "Bakıelektrikşəbəkə", "Sumqayıtelektrikşəbəkə" səhmdar cəmiyyətlərinin[^1] idarəetməyə verilməsi ilə bağlı "Azərenerji" Səhmdar Cəmiyyətinin dövlət büdcəsinə və digər subyektlərə yaranan borcları üzrə hesablaşma" Qaydasının 2.3-cü bəndinə dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Gəncəelektrikşəbəkə", "Əli Bayramlıelektrikşəbəkə" və "Sumqayıtelektrikşəbəkə" səhmdar cəmiyyətlərini idarə etmək hüququna dair müqavilələrin təsdiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2002-ci il 28 avqust tarixli, 1030 nömrəli Sərəncamının 4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 10 dekabr tarixli, 194 nömrəli qərarı ilə təsdiq edilmiş "Bakıelektrikşəbəkə", "Sumqayıtelektrikşəbəkə" səhmdar cəmiyyətini idarəetməyə verilməsi ilə bağlı "Azərenerji" Səhmdar Cəmiyyətinin dövlət büdcəsinə və digər subyektlərə yaranan borcları üzrə hesablaşma" Qaydasının 2.3-cü bəndi aşağıdakı yeni redaksiyada verilsin:
+"Azərenerji" Səhmdar Cəmiyyətinin Azərbaycan Respublikası Dövlət Neft Şirkətinə, "Azəriqaz" Səhmdar Cəmiyyətinə, dövlət büdcəsinə, Dövlət Sosial Müdafiə Fonduna və digər subyektlərə "Bakıelektrikşəbəkə", "Sumqayıtelektrikşəbəkə" səhmdar cəmiyyətlərinin idarəetməyə verilmə tarixinə mövcud olan borcları bu Qaydanın 2.1-ci bəndində göstərildiyi ikimi dəqiqləşdirilir və "Azərenerji" Səhmdar Cəmiyyətinin "Bakıelektrikşəbəkə", "Sumqayıtelektrikşəbəkə" səhmdar cəmiyyətlərindən alınmasına möhlət verilən borca müvafiq məbləğdə Azərbaycan Respublikası Dövlət Neft Şirkətinə, "Azəriqaz" Səhmdar Cəmiyyətinə, dövlət büdcəsinə, Dövlət Sosial Müdafiə Fonduna və digәr subyektlərə olan borc hissəsinin ödənilməsinə möhlət verilməsi ilə bağlı birgə protokollar tərtib edilir və bu barədə Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyinə, Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsinə, Vergilər Nazirliyinə və Maliyyə Nazirliyinə məlumat verilir.".[^2]
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 21 iyul 2003-cü il № 91
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 yanvar 2006-cı il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 1, maddə 59)
+2. 13 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 373)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 21 iyul tarixli 91 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+    qərarın adından və 1-ci bəndindən "Gəncəelektrikşəbəkə", "Əli Bayramlıelektrikşəbəkə" sözləri çıxarılsın;
+    qərarın preambulasında "Gəncəelektrikşəbəkə", "Əli Bayramhelektrikşəbəkə" və "Sumqayıtelektrikşəbəkə" səhmdar cəmiyyətlərini" sözləri "Sumqayıtelektrikşəbəkə" Səhmdar Cəmiyyətini" sözləri ilə əvəz edilsin.
+[^2]: 31 yanvar 2006-cı il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarının 1-ci bəndinin ikinci abzasında “İqtisadi İnkişaf Nazirliyinə” sözlərindən sonra “Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsinə” sözləri əlavə edilmişdir.
