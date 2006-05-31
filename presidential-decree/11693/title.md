@@ -1,0 +1,9 @@
+“Azərbaycan Respublikasının ərazisində dövriyyəsi qadağan edilmiş, məhdudlaşdırılmış və nəzarət edilən narkotik vasitələrin, psixotrop maddələrin, habelə Azərbaycan Respublikasının ərazisində idxalına, ixracına, tranzit nəql edilməsinə və istehsalına lisenziya (xüsusi razılıq) tələb olunan prekursorların siyahılarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2005-ci il 30 dekabr tarixli 48-IIIQD nömrəli Qanununun icrasının təmin edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+“Azərbaycan Respublikasının ərazisində dövriyyəsi qadağan edilmiş, məhdudlaşdırılmış və nəzarət edilən narkotik vasitələrin, psixotrop maddələrin, habelə Azərbaycan Respublikasının ərazisində idxalına, ixracına, tranzit nəql edilməsinə və istehsalına lisenziya (xüsusi razılıq) tələb olunan prekursorların siyahılarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2005-ci il 30 dekabr tarixli 48-IIIQD nömrəli Qanununun icrasını təmin etmək məqsədilə qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2005-ci il 12 sentyabr tarixli 292 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 9, maddə 798, № 10, maddə 918) ilə təsdiq edilmiş Əlavə 2 - “Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların dövriyyəsinə xüsusi icazə verən mərkəzi icra hakimiyyəti orqanlarının Siyahısı”nın 8-ci bəndindən “və prekursorlar” sözləri çıxarılsın.
+2. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 25 may 2006-cı il
+№ 410
