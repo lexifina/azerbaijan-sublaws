@@ -1,0 +1,255 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 noyabr tarixli 174 nömrəli qərarı ilə təsdiq edilmiş «Daşınmaz əmlakın dövlət reyestrindən çıxarışının forması və tərtibi Qaydası»na əlavələr və dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİ QƏRARI
+«Daşınmaz əmlaka hüquqların dövlət qeydiyyatının həyata keçirilməsinin təmin edilməsi haqqında» Azərbaycan Respublikası Prezidentinin 2005-ci il 7 fevral tarixli 188 nömrəli Fərmanını rəhbər tutaraq daşınmaz əmlakın dövlət qeydiyyatının aparılmasının təkmilləşdirilməsi və ipotekanın dövlət qeydiyyatının daha təkmil sxem üzrə aparılması məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alIr:
+I. Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 noyabr tarixli 174 nömrəli qərarı ilə təsdiq edilmiş «Daşınmaz əmlakın dövlət reyestrindən çıxarışının forması və tərtibi Qaydası»na aşağıdakı dəyişikliklər və əlavələr edilsin:
+1. Qaydanın 1.3-cü bəndində «Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyinin nəzdində» sözləri «Azərbaycan Respublikasının» sözləri ilə əvəz edilsin; [^1]
+2. 2.1-ci və 2.2-ci yarımbəndləri aşağıdakı redaksiyada verilsin:
+«2.1. Dövlət reyestrindən çıxarışlar «Daşınmaz əmlakın dövlət reyestri haqqında» Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş daşınmaz əmlakın bölmələrinə uyğun olaraq tərtib edilir (fərdi yaşayış və bağ evi üçün - 1 nömrəli əlavə, mənzil üçün - 2 nömrəli əlavə, qeyri-yaşayış binası, qurğular, kommunikasiyalar, qeyri-yaşayış sahələri, əmlak kompleksi kimi müəssisələr və onların filialları üçün – 3 nömrəli əlavə, çoxmərtəbəli yaşayış binası üçün - 4 nömrəli əlavə, torpaq, çoxillik əkmələr, meşə, su obyektləri (sututarları) və yerin təki üçün - 5 nömrəli əlavə) və Azərbaycan Respublikasının dövlət dilində xüsusi kağızda çap olunur (çıxarışın formaları əlavə olunur ).
+2.2. Dövlət reyestrindən çıxarışda daşınmaz əmlakın növündən asılı olaraq aşağıdakılar göstərilir:
+2.2.1. Azərbaycan Respublikası Dövlət gerbinin təsviri;
+2.2.2. Azərbaycan Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin adı;
+2.2.3. hüquqların dövlət qeydiyyatı haqqında çıxarış blankının seriya və nömrəsi;
+2.2.4. hüquq sahibi(ləri) haqqında məlumat:
+fiziki şəxs olduqda - onun soyadı, adı, atasının adı;
+hüquqi şəxs olduqda - onun tam adı (təşkilati-hüquqi forması);
+2.2.5. daşınmaz əmlakın adı (təsviri), ünvanı (olduğu yer);
+2.2.6. daşınmaz əmlak ümumi paylı mülkiyytədə olduqda hər bir hüquq sahiblərinə məxsus paylar;
+2.2.7. hüququn növü;
+2.2.8. daşınmaz əmlakın reyestr nömrəsi;
+2.2.9. reyestr kitabının və onun vərəqəsinin nömrəsi;
+2.2.10. hüququn qeydiyyat nömrəsi və tarixi;
+2.2.11. dövlət reyestrindən çıxarışı təsdiq edən vəzifəli şəxsin vəzifəsi, adının baş hərfi, soyadı və imzası;
+2.2.12. qeydiyyat icraçısının adının baş hərfi, soyadı və imzası.
+Hüquqların yüklülüyü barədə daşınmaz əmlakın dövlət reyestrindən müəyyən edilmiş formada çıxarış verilir (6 nömrəli əlavə);
+Daşınmaz əmlakın dövlət reyestrindən çıxarış əmlak kompleksi kimi müəssisəslər və onların filiallarına verildikdə, əmlakın tərkibi çıxarışın ayrılmaz hissəsi olan əlavədə göstərilir.
+Daşınmaz əmlakın və ona aid olan hüquqların növündən asılı olaraq çıxarışa digər məlumatlar da daxil edilə bilər.»;
+3. 2.5-ci bənddə «Tərtib olunmuş» sözləri çıxarılsın;
+4. 2.6-cı bəndə ikinci hissə əlavə edilsin:
+«Dövlət reyestrindən çıxarış itirildikdə, dublikatın alınması ilə bağlı ərizəyə mətbuatda çıxarışın itirilməsi ilə əlaqədar onun etibarsız hesab olunması barədə məlumatı əks etdirən qəzet səhifəsi, daxili işlər orqanlarının müvafiq arayışı əlavə edilməlidir.»;
+5. 2.7.3-cü bənddə «ipotekaqoyan» sözündən sonra «, ipoteka kağızı rəsmiləşdirildiyi halda isə eyni zamanda ipoteka kağızı» sözləri əlavə edilsin;
+6. 2.8-ci bənd çıxarılsın;
+7. 2.9-cu bənddə «paylı» sözü çıxarılsın.
+II. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 22 dekabr 2005-ci il
+№ 237
+1 nömrəli əlavə [^2]
+AZƏRBAYCAN RESPUBLİKASININ DAŞINMAZ ƏMLAKIN DÖVLƏT REYESTRİ XİDMƏTİ
+Hüquqların dövlət qeydiyyatı haqqında
+Daşınmaz əmlakın dövlət reyestrindən
+ÇIXARIŞ
+Seriya MH N 00000000
+Verilir____________________________________________________________________________________
+_________________________________________________________________________________________
+ondan ötrü ki _______________şəhəri ___________________rayonu____________________ qəsəbəsi (kəndi) _________________________________________________________________
+(prospekt, küçə, döngə və s.)
+___________________olan_________________torpaq sahəsində yerləşən_______________ mərtəbəli
+(mülkiyyət, istifadə və ya icarə) (kv. metr, ha)
+______otaqlı____________yaşayış____________qeyri-yaşayış______________________köməkçi sahədən
+(kv. metr) (kv. metr) (kv. metr)
+ibarət _______nömrəli__________________evi _______________________________mülkiyyət hüququ üzrə
+(fərdi yaşayış, bağ) (tam, ümumi birgə və ya paylı)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+adına (adlarına) daşınmaz əmlakın dövlət reyestrində ___________ nömrəli reyestr kitabının ________ nömrəli vərəqində qeydiyyata alınmışdır.
+Reyestr nömrəsi ________________________________
+Qeydiyyat nömrəsi ________________________________
+Qeydiyyat tarixi ________________________________
+Rəis __________________ ____________ M.Y.
+(adının baş hərfi, soyadı) (imza)
+Qeydiyyat icraçısı __________________ ____________
+(adının baş hərfi, soyadı) (imza)
+2 nömrəli əlavə
+AZƏRBAYCAN RESPUBLİKASININ DAŞINMAZ ƏMLAKIN DÖVLƏT REYESTRİ XİDMƏTİ
+Hüquqların dövlət qeydiyyatı haqqında
+Daşınmaz əmlakın dövlət reyestrindən
+ÇIXARIŞ
+Seriya MH N 00000000
+Verilir____________________________________________________________________________________
+_________________________________________________________________________________________
+ondan ötrü ki ________________________şəhəri ______________________ rayonu____________________
+qəsəbəsi (kəndi) ___________________________________________________________
+(prospekt, küçə, döngə və s.)
+_____________________olan____________________torpaq sahəsində yerləşən____________ nömrəli
+(mülkiyyət, istifadə və ya icarə) (kv. metr, ha)
+____________mərtəbəli binanın_______________girişində ___________mərtəbəsində yerləşən ________
+(kv. metr)
+ümumi _______________yaşayış sahəsindən ibarət___________ otaqlı__________________ nömrəli mənzil
+(kv. metr)
+_______________________ mülkiyyət hüququ üzrə_______________________________
+(tam, ümumi birgə və ya paylı)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+____________________________________________________________________________________________________________________________________________
+adına (adlarına) daşınmaz əmlakın dövlət reyestrində ____________ nömrəli reyestr kitabının ________ nömrəli vərəqində qeydiyyata alınmışdır.
+Reyestr nömrəsi ________________________________
+Qeydiyyat nömrəsi ________________________________
+Qeydiyyat tarixi ________________________________
+Rəis __________________ ____________ M.Y.
+(adının baş hərfi, soyadı) (imza)
+Qeydiyyat icraçısı __________________ ____________
+(adının baş hərfi, soyadı) (imza)
+3 nömrəli əlavə
+AZƏRBAYCAN RESPUBLİKASININ DAŞINMAZ ƏMLAKIN DÖVLƏT REYESTRİ XİDMƏTİ
+Hüquqların dövlət qeydiyyatı haqqında
+Daşınmaz əmlakın dövlət reyestrindən
+ÇIXARIŞ
+Seriya MH N 00000000
+Verilir____________________________________________________________________________________
+_________________________________________________________________________________________
+ondan ötrü ki ____________________şəhəri _____________________ rayonu_________________________
+qəsəbəsi (kəndi)_____________________________________ ___________________________________olan
+(prospekt, küçə, döngə və s.) (mülkiyyət, istifadə və ya icarə)
+______________torpaq sahəsində yerləşən __________________ nömrəli bina(nın)_________________
+(kv. metr, ha) (mərtəbililiyi)
+____________girişində_____________ümumi____________əsas_______________köməkçi sahədən
+(kv.metr) (kv.metr) (kv.metr)
+ibarət ____________________________________________________________________________________
+(qeyri-yaşayış binası və ya sahəsi, əmlak kompleksi kimi müəssisə, müəssisə filialı)
+______________________________________________________________________
+________________________mülkiyyət hüququ üzrə______________________________________________
+(tam, ümumi birgə və ya paylı)
+______________________________________________________________________
+____________________________________________________________________________________________________________________________________________
+adına (adlarına) daşınmaz əmlakın dövlət reyestrində ___________ nömrəli reyestr kitabının ________ nömrəli vərəqində qeydiyyata alınmışdır.
+Əmlakın tərkibi bu çıxarışın ayrılmaz hissəsi olan əlavədə göstərilir.
+Reyestr nömrəsi ________________________________
+Qeydiyyat nömrəsi ________________________________
+Qeydiyyat tarixi ________________________________
+Rəis __________________ ____________ M.Y.
+(adının baş hərfi, soyadı) (imza)
+Qeydiyyat icraçısı __________________ ____________
+(adının baş hərfi, soyadı) (imza)
+əlavə: ____ vərəqdə
+Hüquqların dövlət qeydiyyatı haqqında
+Daşınmaz əmlakın dövlət reyestrindən
+ÇIXARIŞA əlavə
+Seriya MH N 00000000
+ƏMLAKIN TƏRKİBİ
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+Rəis __________________ ____________ M.Y.
+(adının baş hərfi, soyadı) (imza)
+Qeydiyyat icraçısı __________________ ____________
+(adının baş hərfi, soyadı) (imza)
+4 nömrəli əlavə
+AZƏRBAYCAN RESPUBLİKASININ DAŞINMAZ ƏMLAKIN DÖVLƏT REYESTRİ XİDMƏTİ
+Hüquqların dövlət qeydiyyatı haqqında
+Daşınmaz əmlakın dövlət reyestrindən
+ÇIXARIŞ
+Seriya MH N 00000000
+Verilir____________________________________________________________________________________
+_______________________________________________________________
+ondan ötrü ki _____________şəhəri_______________ rayonu_____________ qəsəbəsi (kəndi)___________________________________________________________________________________
+(prospekt, küçə, döngə və s.)
+______________________olan_____________torpaq sahəsində yerləşən______________ mərtəbədən
+(mülkiyyət, istifadə və ya icarə) (kv. metr və ya ha)
+___________girişdən_______keçiddən_________mənzildən,____________ümumi_____________yaşayış
+(kv.metr) (kv.metr)
+___________________köməkçi________________qeyri-yaşayış sahəsindən ibarət çoxmənzilli yaşayış binası
+(kv.metr) (kv.metr)
+_______________________________ mülkiyyət hüququ üzrə_______________________________________
+(tam, ümumi birgə və ya paylı)
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+______________________________________________________________________
+adına (adlarına) daşınmaz əmlakın dövlət reyestrində ___________ nömrəli reyestr kitabının ________ nömrəli vərəqində qeydiyyata alınmışdır.
+Reyestr nömrəsi ________________________________
+Qeydiyyat nömrəsi ________________________________
+Qeydiyyat tarixi ________________________________
+Rəis __________________ ____________ M.Y.
+(adının baş hərfi, soyadı) (imza)
+Qeydiyyat icraçısı __________________ ____________
+(adının baş hərfi, soyadı) (imza)
+5 nömrəli əlavə
+AZƏRBAYCAN RESPUBLİKASININ DAŞINMAZ ƏMLAKIN DÖVLƏT REYESTRİ XİDMƏTİ
+Hüquqların dövlət qeydiyyatı haqqında
+Daşınmaz əmlakın dövlət reyestrindən
+ÇIXARIŞ
+Seriya MH N 00000000
+Hüquq sahibi(ləri) _____________________________________________________________________
+_____________________________________________________________________
+_____________________________________________________________________
+_____________________________________________________________________
+_____________________________________________________________________
+Hüququn növü _____________________________________________________________________
+Hüquq obyektinin adı ____________________________________________________________________
+Ünvanı (olduğu yer) _____________________________________________________________________
+_____________________________________________________________________
+Sahəsi (ölçüsü) ______________________________________________________________________
+Təyinatı (kateqoriyası) ____________________________________________________________________
+Məqsədli istifadə növü _____________________________________________________________________
+Daşınmaz əmlakın dövlət reyestrində ___________ nömrəli reyestr kitabının ________ nömrəli vərəqində qeydiyyata alınmışdır.
+Reyestr nömrəsi ________________________________
+Qeydiyyat nömrəsi ________________________________
+Qeydiyyat tarixi ________________________________
+Rəis __________________ ____________ M.Y.
+(adının baş hərfi, soyadı) (imza)
+Qeydiyyat icraçısı __________________ ____________
+(adının baş hərfi, soyadı) (imza)
+6 nömrəli əlavə
+AZƏRBAYCAN RESPUBLİKASININ DAŞINMAZ ƏMLAKIN DÖVLƏT REYESTRİ XİDMƏTİ
+Hüquqların dövlət qeydiyyatı haqqında
+Daşınmaz əmlakın dövlət reyestrindən
+ÇIXARIŞ
+Seriya MH N 00000000
+Hüququ yüklü edilən şəxs(lər) _______________________________________________________________
+_________________________________________________________________________________________
+_________________________________________________________________________________________
+Xeyrinə hüquq yüklü edilən şəxs(lər) _________________________________________________________
+_________________________________________________________________________________________
+_________________________________________________________________________________________
+Yüklülüyün növü __________________________________________________________________________
+Yüklü edilən əmlakın təsviri ________________________________________________________________
+__________________________________________________________________________________________________________________________________________________________________________________
+Yüklülüyün müddəti _______________________________________________________________________
+Əsas öhdəliyin təsviri və müddəti_____________________________________________________________
+_________________________________________________________________________________________
+_________________________________________________________________________________________
+Hüququn əvvəlki yüklülüyü _________________________________________________________________
+_________________________________________________________________________________________
+İpoteka kağızının rəsmiləşdirilməsi __________________________________________________________
+_________________________________________________________________________________________
+Daşınmaz əmlakın dövlət reyestrində ___________ nömrəli reyestr kitabının ________ nömrəli vərəqində qeydiyyat (əlavə qeydiyyat) aparılmışdır.
+Reyestr nömrəsi ________________________________
+Qeydiyyat nömrəsi ________________________________
+Qeydiyyat tarixi və anı ________________________________
+Rəis __________________ ____________ M.Y.
+(adının baş hərfi, soyadı) (imza)
+Qeydiyyat icraçısı __________________ ____________
+(adının baş hərfi, soyadı) (imza)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 9 avqust 2006-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, №08, maddə 731)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 9 avqust 2006-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bəndində və 2-ci bəndinin beşinci abzasında “Azərbaycan Respublikası Nazirlər Kabinetinin yanında” sözləri “Azərbaycan Respublikasının” sözləri ilə əvəz edilmişdir.
+[^2]: 9 avqust 2006-cı il tarixli 192 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə bu qərarın 1-6 nömrəli əlavələrində “Azərbaycan Respublikası Nazirlər Kabinetinin yanında” sözləri “Azərbaycan Respublikasının” sözləri ilə əvəz edilmişdir.
