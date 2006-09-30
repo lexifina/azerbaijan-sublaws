@@ -1,0 +1,13 @@
+Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişikliklər edilməsi və bəzi fərmanlarının qüvvədən düşmüş hesab edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+“Azərbaycan Respublikasının Gənclər və İdman Nazirliyi haqqında Əsasnamənin, nazirliyin strukturunun təsdiq edilməsi və aparatının işçilərinin say həddinin müəyyən edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 392 nömrəli Fərmanının 4.1-ci bəndinə uyğun olaraq qərara alıram:
+1. “Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına və sərəncamlarına dəyişikliklər və əlavələr edilməsi və bəzi fərmanlarının qüvvədən düşmüş hesab edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 980 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, №10, maddə 585) 25-ci bəndi çıxarılsın.
+2. “Azərbaycan Respublikasının Gənclər, İdman və Turizm Nazirliyi haqqında” Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 18 sentyabr tarixli 582 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, maddə 597) 1-ci və 2-ci bəndləri qüvvədən düşmüş hesab edilsin.
+3. “Azərbaycan Respublikasının Gənclər, İdman və Turizm Nazirliyi haqqında Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 18 sentyabr tarixli 582 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 20 fevral tarixli 34 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, №2, maddə 72) qüvvədən düşmüş hesab edilsin.
+4. “Azərbaycan Respublikası Prezidentinin 2001-ci il 18 sentyabr tarixli 582 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Gənclər, İdman və Turizm Nazirliyi haqqında Əsasnamə”yə əlavə edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2004-cü il 3 avqust tarixli 107 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, №8, maddə 615) qüvvədən düşmüş hesab edilsin.
+5. “Azərbaycan Respublikası Prezidentinin 2001-ci il 18 sentyabr tarixli 582 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Gənclər, İdman və Turizm Nazirliyi haqqında Əsasnamə”yə əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 11 avqust tarixli 281 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, №8, maddə 713) qüvvədən düşmüş hesab edilsin.
+6. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 27 sentyabr 2006-cı il
+№ 467
