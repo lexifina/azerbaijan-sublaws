@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına dəyişikliklər edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının VIII fəslinə müvafiq olaraq qərara alıram:
-1. Azərbaycan Respublikası Prezidentinin 2001-ci il 11 iyun tarixli 495 nömrəli fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi haqqında Əsasnamə"yə (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 6, maddə 393) aşağıdakı dəyişikliklər edilsin:
+1. Azərbaycan Respublikası Prezidentinin 2001-ci il 11 iyun tarixli 495 nömrəli fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi haqqında Əsasnamə"yə (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 6, maddə 393) aşağıdakı dəyişikliklər edilsin: [^1]
 1.1. Əsasnamənin 16-cı bəndində "Naxçıvan Muxtar Respublikasının müvafiq iqtisadi strukturlarının rəhbərlərindən," sözləri çıxarılsın;
 1.2. Əsasnamənin 21-ci bəndində "ümumi strukturuna" sözləri "sisteminə" sözü ilə əvəz edilsin.
 2. Azərbaycan Respublikası Prezidentinin 2001-ci il 6 sentyabr tarixli 576 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Dövlət Torpaq və Xəritəçəkmə Komitəsi haqqında Əsasnamə"yə (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 9, maddə 591) aşağıdakı dəyişikliklər edilsin:
@@ -15,3 +15,5 @@ Azərbaycan Respublikası Konstitusiyasının VIII fəslinə müvafiq olaraq qə
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 dekabr 2004-cü il
 № 148
+
+[^1]: 28 dekabr 2006-cı il tarixli 504 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
