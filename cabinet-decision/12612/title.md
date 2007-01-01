@@ -1,0 +1,10 @@
+“Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məşğulluq xidməti orqanlarının və Azərbaycan Respublikasının Əlilləri Sosial Müdafiə Fondunun idarə aparatının yeni strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 19 fevral tarixli 29 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Maliyyə Nazirliyi, Ədliyyə Nazirliyi və Dövlət Sosial Müdafiə Fondu ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məşğulluq xidməti orqanlarının və Azərbaycan Respublikasının Əlilləri Sosial Müdafiə Fondunun idarə aparatının yeni strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 19 fevral tarixli 29 nömrəli qərarının 1-ci bəndi aşağıdakı redaksiyada verilsin:
+“1. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Miqrasiya İdarəsinin ştat vahidlərinin sayı 15, məşğulluq xidməti orqanlarının ştat vahidlərinin sayı 577, o cümlədən Baş Məşğulluq İdarəsi üzrə 64, Naxçıvan Muxtar Respublikasının Məşğulluq İdarəsi üzrə 15, Bakı Şəhəri Məşğulluq İdarəsi üzrə 8, Bakı Regional Tədris Mərkəzi üzrə 15, Naxçıvan Regional Tədris Mərkəzi üzrə 15, Göyçay Regional Tədris Mərkəzi üzrə 15, rayon (şəhər) məşğulluq mərkəzləri üzrə 445 vahid müəyyən edilsin.”.
+2. “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məşğulluq xidməti orqanlarının və Azərbaycan Respublikasının Əlilləri Sosial Müdafiə Fondunun idarə aparatının yeni strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 19 fevral tarixli 29 nömrəli qərarına dəyişiklik edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 8 noyabr tarixli 149 nömrəli qərarı qüvvədən düşmüş hesab edilsin.
+3. Bu qərar 2007-ci il yanvarın 1-dən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 30 dekabr 2006-cı il
+№ 282
