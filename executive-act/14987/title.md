@@ -1,0 +1,3 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3332 20 iyun 2007-ci il Nazir________ Fikrət Məmmədov
+“Ədliyyə orqanlarına qulluğa qəbul olunmaq üçün müraciət etmiş şəxslərin sənədlərinin toplanması və yoxlanılması Qaydaları”na dəyişikliklər
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2006-cı il 09 iyun tarixli, 9-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2006-cı il 09 iyun tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3226) “Ədliyyə orqanlarına qulluğa qəbul olunmaq üçün müraciət etmiş şəxslərin sənədlərinin toplanması və yoxlanılması Qaydaları”nın 4-cü və 7-ci bəndlərində “kadrlar xidməti” sözləri ismin müvafiq hallarında “Kadrlar idarəsi” sözləri ilə əvəz edilsin.
