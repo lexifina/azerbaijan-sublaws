@@ -1,0 +1,3 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3334 20 iyun 2007-ci il Nazir_________ Fikrət Məmmədov
+“İctimai işlər növündə cəzanın icrası Qaydaları”na dəyişikliklər
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2004-cü il 04 fevral tarixli, 4-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2004-cü il 02 mart tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3037) “İctimai işlər növündə cəzanın icrası Qaydaları”nın 2.1.8-ci yarımbəndində “Məhkəmə nəzarətçiləri və məhkəmə icraçıları idarəsinə” sözləri “Məhkəmə icraçıları baş idarəsinə” sözləri ilə, 8.2.1-ci yarımbəndində “VVADQ orqanının” sözləri “vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatını aparan orqanın” sözləri ilə əvəz edilsin.
