@@ -1,0 +1,5 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3337 20 iyun 2007-ci il Nazir________ Fikrət Məmmədov
+“Ədliyyə orqanlarında işə qəbul olunmaq üçün namizədlərlə müsabiqənin keçirilməsinə dair müvəqqəti Qaydalar”a dəyişikliklər
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2006-cı il 28 aprel tarixli, 5-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2006-cı il 01 may tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3220) “Ədliyyə orqanlarında işə qəbul olunmaq üçün namizədlərlə müsabiqənin keçirilməsinə dair müvəqqəti Qaydalar”a aşağıdakı dəyişikliklər edilsin:
+1. 1.2-ci bəndində “Ədliyyə Nazirliyi yanında Hüquq Tədris Mərkəzinə, Elmi-Tədqiqat Məhkəmə Ekspertizası, Kriminalistika və Kriminologiya Problemləri İnstitutuna” sözləri “Ədliyyə Akademiyasına, Məhkəmə ekspertizası mərkəzinə” sözləri ilə əvəz edilsin.
+2. 3.1-ci bəndində “tibb xidmətinin” sözləri “Tibb baş idarəsinin” sözləri ilə, 3.3-cü bəndində isə “Kadrlar şöbəsi” sözləri “Kadrlar idarəsi” sözləri ilə əvəz edilsin.
