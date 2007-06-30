@@ -1,0 +1,7 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3311 19 iyun 2007-ci il Nazir Fikrət Məmmədov
+“Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”na dəyişikliklər və əlavələr
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2004-cü il 24 mart tarixli, 13-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2004-cü il 09 aprel tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3044) “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”na aşağıdakı dəyişikliklər və əlavələr edilsin:
+1. 3-cü bənddə “Məhkəmə Qərarlarının İcrası Baş İdarəsi” sözləri “Penitensiar xidmət” sözləri, mətnində və əlavələrdə “MQİBİ” sözləri ismin müvafiq hallarında “PX” sözləri ilə əvəz edilsin;
+2. 82-ci bənddə və əlavə 13-də “Ədliyyə Nazirliyinin” sözlərindən sonra “, Tibb baş idarəsinin” sözləri, 332-ci bənddə “Nazirliyinə” sözündən sonra “,Tibb baş idarəsinə” sözləri əlavə edilsin;
+3. 138-ci bəndə aşağıdakı məzmunda ikinci abzas əlavə edilsin:
+“Məhkumların islah edilməsində ictimaiyyətin iştirakının və penitensiar müəssisələrin işinə ictimai nəzarətin həyata keçirilməsində qeyri-hökumət təşkilatlarının və ictimaiyyətin geniş dairəsinin iştirakını təmin etmək məqsədilə təşkil olunmuş İctimai Komitənin üzvləri zəruri hallarda penitensiar müəssisələrin nümayəndəsinə görmək imkanı verən, lakin eşitməyi istisna edən şəraitdə məhkumlarla təklikdə söhbət edə bilərlər.”.
