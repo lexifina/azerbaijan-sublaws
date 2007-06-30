@@ -1,0 +1,3 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3333 20 iyun 2007-ci il Nazir_______ Fikrət Məmmədov
+“Müəyyən müddətə azadlıqdan məhrumetmə və ömürlük azadlıqdan məhrumetmə növündə cəzalara məhkum olmuş şəxslərlə tərbiyə işinin təşkili haqqında Təlimat”a dəyişiklik
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2002-ci il 05 iyul tarixli, 20-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2002-ci il 18 iyul tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 2872) “Müəyyən müddətə azadlıqdan məhrumetmə və ömürlük azadlıqdan məhrumetmə növündə cəzalara məhkum olmuş şəxslərlə tərbiyə işinin təşkili haqqında Təlimat”a Əlavə 2-də “MQİBİ-nin” sözləri “PX-in” sözləri ilə əvəz edilsin.
