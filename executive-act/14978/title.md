@@ -1,0 +1,5 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3323 20 iyun 2007-ci il Nazir________ Fikrət Məmmədov
+“Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı ilə bağlı fəaliyyətin yoxlanılması Qaydası”na dəyişikliklər
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 02 iyun tarixli, 11-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2005-ci il 17 iyun tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3160) “Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı ilə bağlı fəaliyyətin yoxlanılması Qaydası”na aşağıdakı dəyişikliklər edilsin:
+1. Qaydanın mətnində “Ədliyyə Nazirliyi yanında Notariat və VVA idarəsi” sözləri “Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsi” sözləri ilə, “Notariat və VVA idarəsi” sözləri “Qeydiyyat və notariat baş idarəsi” sözləri ilə, “VVADQ orqanı”, “VVADQ şöbəsi” sözləri isə ismin müvafiq hallarında “qeydiyyat şöbəsi” sözləri ilə əvəz edilsin;
+2. 2.1.5-ci yarımbənddə “VVADQ əməliyyatlarının” sözləri “qeydiyyat əməliyyatlarının” sözləri ilə əvəz edilsin.
