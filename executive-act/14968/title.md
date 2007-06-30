@@ -1,0 +1,3 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3313 19 iyun 2007-ci il Nazir _________Fikrət Məmmədov
+“Tərbiyə müəssisələrində valideynlər komitəsinin fəaliyyəti haqqında Əsasnamə”yə dəyişiklik
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2002-ci il 09 aprel tarixli, 7-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2002-ci il 18 aprel tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 2791) “Tərbiyə müəssisələrində valideynlər komitəsinin fəaliyyəti haqqında Əsasnamə”nin 3-cü bəndinin səkkizinci abzasında “Gənclər, İdman və Turizm nazirliyi” sözləri “Gənclər və İdman Nazirliyi” sözləri ilə əvəz edilsin.
