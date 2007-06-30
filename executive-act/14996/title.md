@@ -1,0 +1,3 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3336 20 iyun 2007-ci il Nazir________ Fikrət Məmmədov
+“İslah işləri növündə cəzanın icrası Qaydaları”na dəyişikliklər
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2004-cü il 03 fevral tarixli, 3-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2004-cü il 02 mart tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3039) “İslah işləri növündə cəzanın icrası Qaydaları”nın 8.8.2-ci yarımbəndində “Məhkəmə Nəzarətçiləri və Məhkəmə İcraçıları İdarəsinə” sözləri “Məhkəmə icraçıları baş idarəsinə” sözləri ilə, 11.4.7-ci yarımbəndində “VVADQ orqanının” sözləri “vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatını aparan orqanın” sözləri ilə əvəz edilsin.
