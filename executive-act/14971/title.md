@@ -1,0 +1,3 @@
+“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3316 19 iyun 2007-ci il Nazir_________ Fikrət Məmmədov
+“Azərbaycan Respublikasının penitensiar sistemində arxiv işinin təşkili haqqında Təlimat”a dəyişikliklər
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2004-cü il 15 noyabr tarixli, 31-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2004-cü il 08 dekabr tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3102) “Azərbaycan Respublikasının penitensiar sistemində arxiv işinin təşkili haqqında Təlimat”ın mətnində və əlavələrdə “Məhkəmə Qərarlarının İcrası Baş İdarəsi” sözləri “Penitensiar xidmət” sözləri, “MQİBİ” sözü isə ismin müvafiq hallarında “PX” sözü ilə əvəz edilsin.
