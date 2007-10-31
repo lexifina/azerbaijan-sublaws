@@ -1,0 +1,12 @@
+Azərbaycan Respublikası Prezidentinin 2003-cü il 4 avqust tarixli 911 nömrəli Fərmanı ilə təsdiq edilmiş "İnzibati və yardımçı vəzifələrin təsnifat toplusu"na və "Dövlət qulluqçularının əməkhaqlarının artırılması haqqında" Azərbaycan Respublikası Prezidentinin 2007-ci il 23 yanvar tarixli 1909 nömrəli Sərəncamına əlavələr edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Azərbaycan Respublikasının bəzi qanunlarına əlavələr və dəyişikliklər edilməsi barədə" Azərbaycan Respublikasının 2007-ci il 17 aprel tarixli 319-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2007-ci il 14 may tarixli 2166 nömrəli Sərəncamına uyğun olaraq qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2003-cü il 4 avqust tarixli 911 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 8, maddə 440; 2006-cı il, № 3, maddə 229, № 6, maddə 498; 2007-ci il, № 2, maddələr 86, 101, № 3, maddələr 217, 227; Azərbaycan Respublikası Prezidentinin 2007-ci il 3 iyul tarixli 607 nömrəli və 27 sentyabr 629 nömrəli fərmanları) ilə təsdiq edilmiş "İnzibati və yardımçı vəzifələrin təsnifat toplusu"nun 2.1.4-cü və 3.2.4-cü bəndlərinin dördüncü abzaslarında, 2.1.6-cı və 3.2.6-cı bəndlərinin ikinci abzaslarında (hər iki halda) "məhkəmə iclasının katibi" sözlərindən əvvəl "hakimin köməkçisi, " sözləri əlavə edilsin.
+2. "Dövlət qulluqçularının əməkhaqlarının artırılması haqqında" Azərbaycan Respublikası Prezidentinin 2007-ci il 23 yanvar tarixli 1909 nömrəli Sərəncamına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 1, maddə 32, № 2, maddə 101, № 3, maddə 244; Azərbaycan Respublikası Prezidentinin 2007-ci il 3 iyul tarixli 607 nömrəli və 27 sentyabr 629 nömrəli fərmanları) Əlavə 2 - "Azərbaycan Respublikasının dövlət orqanlarında çalışan dövlət qulluqçularının vəzifə maaşları"nın "Təsnifatlar üzrə inzibati və yardımçı vəzifələrin adları" sütununa aşağıdakı əlavələr edilsin:
+2.1. İnzibati vəzifələrin təsnifatı üzrə "Dördüncü təsnifat"ın on altıncı qrafasında "Ali Məhkəməsinin Aparatında" sözlərindən sonra "hakimin köməkçisi, " sözləri əlavə edilsin;
+2.2. İnzibati vəzifələrin təsnifatı üzrə "Altıncı təsnifat"ın on altıncı və on yeddinci qrafalarında "məhkəmə iclasının katibi" sözlərindən əvvəl "hakimin köməkçisi, " sözləri əlavə edilsin.
+3. Bu Fərman dərc olunduğu gündən qüvvəyə minir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 26 oktyabr 2007-ci il
+№ 643
