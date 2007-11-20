@@ -1,0 +1,8 @@
+“Kənd təsərrüfatı məhsullarının istehsalçılarına əkin sahəsinin becərilməsində istifadə etdiyi yanacaq və motor yağlarına görə dövlət büdcəsinin vəsaiti hesabına yardımın verilməsi Qaydaları”nın və “Aqrolizinq” Açıq Səhmdar Cəmiyyəti və digər hüquqi və fiziki şəxslər tərəfindən kənd təsərrüfatı məhsullarının istehsalçılarına mineral gübrələrin güzəştlə satılması Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 15 fevral tarixli 32 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikasının Nazirlər Kabineti qərara alIr:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 15 fevral tarixli 32 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 2, maddə 192) ilə təsdiq edilmiş 4 nömrəli əlavədə - “Kənd təsərrüfatı məhsullarının istehsalçısı olan hüquqi və fiziki şəxslərə hər hektar əkin sahəsinin becərilməsində istifadə etdiyi yanacaq və motor yağlarına görə dövlət tərəfindən büdcə vəsaiti hesabına 40 manat yardım verilməsi, habelə “Aqrolizinq” Açıq Səhmdar Cəmiyyəti və digər hüquqi və fiziki şəxslər tərəfindən istehsalçılara satılan mineral gübrələrin dəyərinin orta hesabla 50 faizinin dövlət tərəfindən ödənilməsinin təmin edilməsi üzrə Respublika Komissiyasının tərkibi”ndə “Məmməd Həsən oğlu Hacıyev – Azərbaycan Respublikasının Dövlət Statistika Komitəsi sədrinin müavini” sözləri “Seyfəddin Osman oğlu Yusifov – Azərbaycan Respublikası Dövlət Statistika Komitəsinin kənd təsərrüfatı statistikası şöbəsinin müdiri” sözləri ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 20 noyabr 2007-ci il
+№ 184
