@@ -1,0 +1,13 @@
+“Gender (kişi və qadınların) bərabərliyinin təminatları haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZiDENTİNİN FƏRMANI
+“Gender (kişi və qadınların) bərabərliyinin təminatları haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2007-ci il 1 oktyabr tarixli 424-IIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+1.1. qüvvədə olan qanunvericilik aktlarının “Gender (kişi və qadınların) bərabərliyinin təminatları haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 60-1-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan dövlət orqanı barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.4. öz səlahiyyətləri daxilində “Gender (kişi və qadınların) bərabərliyinin təminatları haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki, Azərbaycan Respublikasının 1996-cı il 17 may tarixli 74-IQ nömrəli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikası Milli Məclisinin Daxili Nizamnaməsi”nin 21-1-ci maddəsinin adında və yeddinci hissəsində nəzərdə tutulmuş “gender bərabərliyinin təmin edilməsinə nəzarəti həyata keçirən müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi həyata keçirir.
+3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+İlham Əliyev, Azərbaycan Respublikasının Prezidenti.
+Bakı şəhəri, 23 noyabr 2007-ci il
+№ 665
