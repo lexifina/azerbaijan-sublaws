@@ -1,0 +1,19 @@
+«Yol hərəkəti qaydalarının pozulmasına görə məsuliyyətin gücləndirilməsi məqsədilə Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında» Azərbaycan Respublikasının 2007-ci il 6 noyabr tarixli 481-IIIQD nömrəli Qanununun tətbiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+«Yol hərəkəti qaydalarının pozulmasına görə məsuliyyətin gücləndirilməsi məqsədilə Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında» Azərbaycan Respublikasının 2007-ci il 6 noyabr tarixli 481-IIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+1.1. qüvvədə olan qanunvericilik aktlarının «Yol hərəkəti qaydalarının pozulmasına görə məsuliyyətin gücləndirilməsi məqsədilə Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında» Azərbaycan Respublikasının 2007-ci il 6 noyabr tarixli 481-IIIQD nömrəli Qanununa uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. öz səlahiyyətləri daxilində «Yol hərəkəti qaydalarının pozulmasına görə məsuliyyətin gücləndirilməsi məqsədilə Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında» Azərbaycan Respublikasının 2007-ci il 6 noyabr tarixli 481-IIIQD nömrəli Qanunundan və bu Fərmandan irəli gələn digər məsələləri həll etsin.
+2. “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 29 avqust tarixli 389 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 8, III kitab, maddə 612; 2001-ci il, № 7, maddə 462, № 10, maddə 640, № 12, maddə 755; 2002-ci il, № 1, maddə 49, № 5, maddələr 260, 275, № 8, maddələr 478, 484, 486; 2003-cü il, № 6, maddə 299, № 8, maddə 434, № 9, maddə 478, № 10, maddələr 546, 547, 560, 571, 582; 2004-cü il, № 1, maddələr 19, 26, № 3, maddələr 138, 141, № 4, maddə 235, № 5, maddələr 340, 341, 343, 345, 346, № 8, maddələr 607, 608, № 11, maddə 909, № 12, maddə 1005; 2005-ci il, № 2, maddələr 67, 69, № 4, maddələr 299, 303, № 8, maddə 702, № 9, maddələr 801, 802; № 12, maddə 1101; 2006-cı il, № 2, maddə 83, № 4, maddələr 321, 322, № 5, maddə 407, № 7, maddə 590, № 8, maddələr 662, 663, 674, 675, 679, № 9, maddə 743, № 11, maddələr 942, 945; 2007-ci il, № 1, maddə 11, № 2, maddə 87, № 3, maddə 230, № 7, maddə 715; Azərbaycan Respublikası Prezidentinin 2007-ci il 16 avqust tarixli 619 nömrəli Fərmanı) aşağıdakı əlavələr və dəyişikliklər edilsin:
+2.1. 2.8-ci bənddə “151.3-cü,” rəqəmindən sonra “154.5-ci,” rəqəmi əlavə edilsin;
+2.2. 3.3-cü bənd üzrə:
+2.2.1. “151.1—151.5-ci” rəqəmləri “151.1—151.4-cü” rəqəmləri ilə əvəz edilsin;
+2.2.2. “152.1—152.3-cü,” rəqəmlərindən sonra ”152-1.1—152-1.3-cü, 152-2.1-ci, 152-3-cü, 152-4-cü, 152-5-ci,” rəqəmləri əlavə edilsin;
+2.2.3. “154-cü” rəqəmi “154.1-ci, 154.4-cü” rəqəmləri ilə əvəz edilsin;
+2.2.4. “156—162-ci” rəqəmləri “156—160-cı, 162-ci,” rəqəmləri ilə əvəz edilsin;
+2.3. 3.47-ci bənddə “163.0.3—163.0.10-cu” rəqəmləri “ 161-ci, 163.0.3—163.0.10-cu, 163.0.13-cü” rəqəmləri ilə əvəz edilsin.
+3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+İlham Əliyev, Azərbaycan Respublikasının Prezidenti.
+Bakı şəhəri, 23 noyabr 2007-ci il.
+№ 672
