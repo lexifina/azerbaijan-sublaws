@@ -1,0 +1,9 @@
+"Azərbaycan Respublikasının Dövlət Tikinti və Arxitektura Komitəsi tərəfindən həyata keçirilən nəzarət tədbirlərinin aparılması Qaydaları"n təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 31 oktyabr tarixli 146 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Bəzi fəaliyyət növlərinə xüsusi razılıq (lisenziya) verilməsi qaydalarının təkmilləşdirilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2002-ci il 2 sentyabr tarixli 782 nömrəli Fərmanına əlavələr və dəyişiklik edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2007-ci il 13 noyabr tarixli 650 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 31 oktyabr tarixli 146 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 10, maddə 628; 2006-cı il, № 2, maddə 203) ilə təsdiq edilmiş "Azərbaycan Respublikasının Dövlət Tikinti və Arxitektura Komitəsi tərəfindən həyata keçirilən nəzarət tədbirlərinin aparılması Qaydaları"nın 3.4-cü bəndi aşağıdakı redaksiyada verilsin:
+"3.4. Dövlət standartlarına uyğun olaraq I və II məsuliyyət səviyyəli bina və qurğuların mühəndis-axtarış işləri, 12 metr hündürlüyədək fərdi yaşayış və bağ evləri istisna olmaqla, bina və qurğuların tikinti-quraşdırma işləri qanunvericiliklə nəzərdə tutulmuş qaydada Azərbaycan Respublikası Fövqəladə Hallar Nazirliyi tərəfindən, dövlət standartlarına uyğun olaraq I və II məsuliyyət səviyyəli bina və qurğuların layihələndirilməsi Dövlət Şəhərsalma və Arxitektura Komitəsi tərəfindən verilmiş xüsusi razılıq (lisenziya) əsasında həyata keçirilir".
+2.Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 30 dekabr 2007-ci il
+№ 218
