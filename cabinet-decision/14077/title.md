@@ -1,0 +1,8 @@
+«Azərbaycan Respublikası vahid büdcə təsnifatının təsdiq edilməsi barədə» Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli qərarına əlavə edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+«Məhkəmələr və hakimlər haqqında» Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə» Azərbaycan Respublikasının 2008-ci il 22 fevral tarixli 551-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında» Azərbaycan Respublikası Prezidentinin 2008-ci il 6 mart tarixli 2704 nömrəli Sərəncamının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 10, maddə 866; 2006-cı il, № 3, maddə 303, № 5 maddələr 463, 468, № 8, maddə 731, № 9, maddə 822, № 11, maddə 994; 2007-ci il, № 1, maddə 50, № 10, maddə 1021; Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 19 dekabr tarixli 207 nömrəli və 30 dekabr tarixli 217 nömrəli, 2008-ci il 22 fevral tarixli 50 nömrəli qərarları) ilə təsdiq edilmiş 4 nömrəli əlavənin - «Büdcə xərclərinin inzibati təsnifatı»nın «Məhkəmə və prokurorluq orqanları» bölməsinin 8-ci sətrində «Ağır cinayətlərə dair işlər üzrə Naxçıvan Muxtar Respublikasının məhkəməsi» sözlərindən sonra «, Naxçıvan Muxtar Respublikasının ərazisində Ağır cinayətlərə dair işlər üzrə hərbi məhkəmənin yurisdiksiyasını həyata keçirən müvafiq hərbi məhkəmə» sözləri əlavə edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 14 aprel 2008-ci il
+№ 88
