@@ -1,0 +1,21 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası İqtisadi İnkişaf Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2006-cı il 28 dekabr tarixli 504 nömrəli Fərmanından irəli gələn məsələlər barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 5 mart tarixli 717 nömrəli Fərmanının 4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Azərbaycan Respublikasının Ticarət Nazirliyi nəzdində İstehlak Mallarının Ekspertizası Mərkəzinin fəaliyyətinin təşkili və “Malın mənşəyi haqqında sertifikat” formasının təsdiqi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 5 dekabr tarixli 211 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 12, maddə 862; 2003-cü il, № 8, maddə 456) aşağıdakı dəyişikliklər edilsin:
+1.1. adı aşağıdakı redaksiyada verilsin:
+“Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi yanında İstehlak Bazarına Nəzarət üzrə Dövlət Xidmətinin fəaliyyətinin təşkili və “Malın mənşəyi haqqında sertifikat” formasının təsdiq edilməsi haqqında”;
+1.2. 3-cü və 4-cü bəndləri aşağıdakı redaksiyada verilsin:
+“3. Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi nəzdində İstehlak Mallarının Ekspertizası Mərkəzinin sərəncamında olan Səbail rayonu, Xaqani küçəsi, 36 ünvanındakı sahə Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi yanında İstehlak Bazarına Nəzarət üzrə Dövlət Xidmətinin balansına verilsin.
+4. İstehlakçıların hüquqlarının müdafiəsini təmin etmək məqsədi ilə Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi yanında İstehlak Bazarına Nəzarət üzrə Dövlət Xidməti tabeliyində olan qurumlar vasitəsi ilə sifarişçilərin müraciətləri əsasında ödənişli yolla idxal və ixrac olunan, eləcə də istehlak bazarında dövriyyədə olan istehlak mallarının mənşə ölkəsinin müəyyən edilməsi üzrə ekspertizaların aparılmasını, onların nəticələrini təsdiq edən bu qərara əlavə olunan formalar üzrə “Malın mənşə sertifikatları”nın verilməsi ilə bağlı tədbirlər görsün.”;
+1.3. 6-cı bəndində aşağıdakı dəyişikliklər edilsin:
+1.3.1. birinci abzasda “Ticarət Nazirliyi” sözləri “İqtisadi İnkişaf Nazirliyi” sözləri ilə əvəz edilsin;
+1.3.2. ikinci abzas aşağıdakı redaksiyada verilsin:
+“sifarişçilərin müraciətləri əsasında ödənişli yolla idxal və ixrac olunan, eləcə də istehlak bazarında dövriyyədə olan istehlak mallarının mənşə ölkəsinin müəyyən edilməsi üzrə ekspertizaların aparılmasını, onların nəticələrini təsdiq edən sənədlərin verilməsi ilə bağlı zəruri normativ hüquqi aktların təsdiq edilib dövlət qeydiyyatına alınmasını təmin etsin;”;
+1.3.3. dördüncü abzas aşağıdakı redaksiyada verilsin:
+“öz səlahiyyətləri daxilində Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi yanında İstehlak Bazarına Nəzarət üzrə Dövlət Xidməti tabeliyində olan qurumların fəaliyyətinin təmin olunması ilə bağlı digər məsələləri həll etsin.”;
+1.4. 7-ci bəndi və 8-ci bəndinin ikinci cümləsi çıxarılsın.
+2. “Azərbaycan Respublikasının Ticarət Nazirliyi nəzdində İstehlak Mallarının Ekspertizası Mərkəzinin fəaliyyətinin təşkili və “Malın mənşəyi haqqında sertifikat” formasının təsdiqi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 5 dekabr tarixli 211 nömrəli qərarında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 7 avqust tarixli 100 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 8, maddə 456) adında və 1-ci bəndində “Azərbaycan Respublikasının Ticarət Nazirliyi nəzdində İstehlak Mallarının Ekspertizası Mərkəzinin fəaliyyətinin təşkili və “Malın mənşəyi haqqında sertifikat” formasının təsdiqi haqqında” sözləri “Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi yanında İstehlak Bazarına Nəzarət üzrə Dövlət Xidmətinin fəaliyyətinin təşkili və “Malın mənşəyi haqqında sertifikat” formasının təsdiq edilməsi haqqında” sözləri ilə əvəz edilsin.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 25 aprel 2008-ci il
+№ 101
