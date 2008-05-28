@@ -1,0 +1,10 @@
+"Sosial sığorta haqqında" Azərbaycan Respublikasının Qanununda və "Əmək pensiyaları haqqında" Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiqi ilə bağlı Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Sosial sığorta haqqında" Azərbaycan Respublikasının Qanununda və "Əmək pensiyaları haqqında" Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2008-ci il 10 aprel tarixli 2758 nömrəli sərəncamının icrasını təmin etmək məqsədi ilə qərara alıram:
+1. "Azərbaycan Respublikası Əhalisinin Dövlət Reyestrinin yaradılması haqqında" Azərbaycan Respublikası Prezidentinin 2004-cü il 21 fevral tarixli 35 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, №2, maddə 73, №10, maddə 790; 2007-ci il, №2, maddə 91) preambulasının birinci abzasının üçüncü cümləsində "sığorta olunanlar" sözləri "sığortaolunanlar" sözü ilə əvəz edilsin.
+2. "Sosial müavinətlər haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2006-cı il 24 fevral tarixli 373 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, №2, maddə 90, №12, maddə 1034; 2007-ci il, №1, maddə 7, №10, maddə 942) 2.4-cü bəndində "sığorta olunan şəxslərə" sözləri "sığortaolunanlara" sözü ilə əvəz edilsin.
+3. "Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavə edilməsi barədə" Azərbaycan Respublikasının 2007-ci il 17 aprel tarixli 317-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikasının Prezidentinin 2007-ci il 21 iyun tarixli 598 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, №6, maddə 611) 2.2-ci bəndində "sığorta olunan şəxslərə" sözləri "sığortaolunanlara" sözü ilə əvəz edilsin.
+4. Bu fərman dərc edildiyi gündən qüvvəyə minir.
+İlham ƏLİYEV, Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 27 may 2008-ci il
+№ 763
