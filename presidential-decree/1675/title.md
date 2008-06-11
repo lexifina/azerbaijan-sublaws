@@ -1,0 +1,18 @@
+"Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Mülki Məcəlləsinin tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi və bəzi qanunvericilik aktlarının qüvvədən düşmüş hesab edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Mülki Məcəlləsinin tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi və bəzi qanunvericilik aktlarının qüvvədən düşmüş hesab edilməsi haqqında" Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+qüvvədə olan qanunvericilik aktlarının "Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Mülki Məcəlləsinin tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi və bəzi qanunvericilik aktlarının qüvvədən düşmüş hesab edilməsi haqqında" Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+öz səlahiyyətləri daxilində "Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında" Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Mülki Məcəlləsinin tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi və bəzi qanunvericilik aktlarının qüvvədən düşmüş hesab edilməsi haqqında" Azərbaycan Respublikası Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki, "Damazlıq işi haqqında" Azərbaycan Respublikası Qanununun 8-ci maddəsinin dördüncü abzasında nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir. [^1]
+3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+Heydər ƏLİYEV, Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 6 may 2002-ci il № 698
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 dekabr 2006-cı il tarixli 502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 12, maddə 1049)
+2. 10 iyun 2008-ci il tarixli 770 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 11 iyun 2008-ci il, № 126 ,Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 488)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 dekabr 2006-cı il tarixli 502 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndindən “və “Toxumçuluq haqqında” Azərbaycan Respublikası Qanununun 8-ci maddəsinin on birinci abzasında” sözləri çıxarılmışdır.
+    10 iyun 2008-ci il tarixli 770 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2-ci bəndi çıxarılmışdır.
