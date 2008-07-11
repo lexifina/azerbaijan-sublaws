@@ -1,0 +1,18 @@
+Dövlət əmlakının özəlləşdirilməsi ilə bağlı Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına əlavələr və dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikasında dövriyyəyə buraxılmış dövlət özəlləşdirmə paylarının (çeklərinin) dövlət əmlakının özəlləşdirilməsində istifadəsinin artırılmasını, yerli və xarici investorların özəlləşdirmə prosesində iştirakının genişləndirilməsini və dövlət əmlakından daha səmərəli istifadə edilməsini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2000-ci il 10 avqust tarixli, 383 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı”na (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 8, III kitab, maddə 606; 2001-ci il, № 10, maddə 640; 2002-ci il, № 4, II kitab, maddə 189, № 10, maddə 592; 2003-cü il, № 10, maddələr 566, 569; 2004-cü il, № 6, maddə 432; 2005-ci il, № 5, maddələr 400, 403, 405; 2006-cı il, № 7, maddə 590, № 8, maddə 678, № 9, maddə 742) aşağıdakı əlavələr və dəyişikliklər edilsin:
+1.1. 4.1.1-ci bənddə “çıxarılır” sözündən sonra “səhmlərin yerdə qalan hissələri (əmək kollektivinə güzəştli satışa yönəldilən hissə istisna olmaqla) Azərbaycan Respublikası Prezidentinin və ya Azərbaycan Respublikası Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsinin qərarı ilə pul hərraclarına və ixtisaslaşdırılmış çek hərraclarına yönəldilir və ya investisiya müsabiqəsi vasitəsilə satılır” sözləri əlavə edilsin.
+1.2. 4.4.1-ci və 7.4.1-ci bəndlərə aşağıdakı məzmunda müvafiq olaraq üçüncü və ikinci abzaslar əlavə edilsin:
+“Satıcının müəyyən etdiyi hallarda tərəfin razılığı ilə özəlləşdirilən dövlət əmlakının dəyəri ödəniş tarixinə Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsindən alınan rəsmi məlumatlar əsasında bazar dəyəri müəyyən edilən dövlət özəlləşdirmə payları (çekləri) ilə pul ekvivalentinə münasib şəkildə ödənilə bilər.”.
+1.3. 16.4-cü bəndin beşinci abzasında “hərraclarına” sözündən sonra “və ya investisiya müsabiqəsinə” sözləri əlavə edilsin.
+1.4. Aşağıdakı məzmunda 16.6-cı bənd əlavə edilsin:
+“Özəlləşdirilən dövlət müəssisə və obyektlərinin balansında olan mülki dövriyyədən çıxarılmış, mülki dövriyyəsi məhdudlaşdırılmış əmlak, xüsusi qiymətlilər və ya qiymətli metallar Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş qaydada müvafiq icra hakimiyyəti orqanlarının sərəncamına verilir.”.
+2. “Dövlət əmlakının özəlləşdirilməsi haqqında” Azərbaycan Respublikası Qanununun icrası ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 23 dekabr tarixli, 432 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət əmlakının hərraclar vasitəsilə satışı Qaydaları”nın (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 12, maddə 844; 2001-ci il, № 7, maddə 470, № 10, maddə 64; 2002-ci il, № 12, maddə 725; 2003-cü il, № 9, maddə 475, № 10, maddə 569; 2004-cü il, № 9, maddə 678; 2005-ci il, № 5, maddə 400) 5.3-cü bəndinə aşağıdakı məzmunda ikinci abzas əlavə edilsin:
+“Alqı-satqı müqaviləsinin şərtlərində ödənişin dövlət özəlləşdirmə payları (çekləri) ilə həyata keçirilməsi nəzərdə tutulduğu halda alıcı ən geci 5 (beş) bank günü müddətində dövlət özəlləşdirmə paylarını (çeklərini) satıcıya təqdim edir.”.
+3. Bu Fərmanın müddəaları bu Fərman qüvvəyə minənədək bağlanmış özəlləşdirmə əqdləri üzrə tam dəyəri ödənilməmiş dövlət əmlakına münasibətdə də tətbiq olunur.
+4. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
+5. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
+İlham Əliyev, Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 8 iyul 2008-ci il
+№ 795
