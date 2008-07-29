@@ -1,0 +1,16 @@
+Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində olan müəssisələrin dövlətə olan borclarının, həmçinin kreditor və debitor borclarının tənzimlənməsi barədə
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində olan müəssisələrin fəaliyyətinin sağlamlaşdırılması tədbirləri haqqında” Azərbaycan Respublikası Prezidentinin 2008-ci il 24 iyun tarixli 785 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikasının Vergilər Nazirliyinə tapşırılsın ki:
+1.1. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində olan müəssisələrin əvvəlki illərdə yaranmış və Azərbaycan Respublikasının Vergi Məcəlləsində müəyyən edilmiş ödənilmə müddətləri ötmüş vergi borclarının silinməsini təmin etsin və həmin müəssisələrin 2008-ci il aprelin 1-nə olan vergi borclarının və onlara hesablanmış penya və maliyyə sanksiyalarının ödənilməsinə qanunvericiliklə nəzərdə tutulmuş qaydada möhlət versin;
+1.2. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində olan müəssisələr tərəfindən dövlət büdcəsinə artıq ödənilmiş vergilərin və digər ödənişlərin qaytarılması üçün qanunvericiliyə uyğun tədbirlər görsün.
+2. Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyinə tapşırılsın ki, tabeliyində olan müəssisələrin 2008-ci il 1 aprel tarixinə qaz, su və elektrik enerjisinə görə kreditor borclarının, habelə həmin tarixə olan debitor borclarının məbləği barədə (aidiyyəti təşkilatlarla imzalanmış üzləşmə aktları əsasında) Azərbaycan Respublikasının Maliyyə Nazirliyinə məlumat versin.
+3. Azərbaycan Respublikasının Maliyyə Nazirliyinə tapşırılsın ki:
+3.1. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin “Peyk” zavodu və “Azərsimtel” Azərbaycan-Türkiyə Birgə Müəssisəsi tərəfindən dövlət zəmanəti ilə alınmış kreditlərin dövlət büdcəsinin vəsaitləri hesabına ödənildiyini nəzərə alaraq, bu kreditlər üzrə dövlət büdcəsinə olan borcların məbləğini dəqiqləşdirib onların dövlət borcunun uçotu reyestrindən çıxarılmasını təmin etsin;
+3.2. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində olan müəssisələrin qaz, su və elektrik enerjisinə görə 2008-ci il aprelin 1-nə olan kreditor borclarının və həmin tarixə olan debitor borclarının ödənilməsinin tənzimlənməsi və bununla əlaqədar dövlətin maliyyə dəstəyinin verilməsi məqsədi ilə Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin xeyrinə, onun tabeliyində olan müəssisələrin borclarının inventarlaşdırılması əsasında 2.876.600,0 (iki milyon səkkiz yüz yetmiş altı min altı yüz) manat məbləğində xəzinə veksellərinin buraxılmasını təmin etsin;
+3.3. xəzinə veksellərinin buraxılması ilə əlaqədar aidiyyəti dövlət orqanları ilə birlikdə qanunvericiliklə müəyyən edilmiş digər tədbirləri həyata keçirsin.
+4. Azərbaycan Respublikasının Müdafiə Nazirliyi Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində olan müəssisələrə 2008-ci il aprelin 1-nə olan kreditor borclarından 702.500,0 (yeddi yüz iki min beş yüz) manat vəsaitin cari ildə nəzərdə tutulmuş xərclər smetası hesabına ödənilməsini təmin etsin.
+5. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 29 iyul 2008-ci il
+№ 173
