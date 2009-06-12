@@ -1,0 +1,8 @@
+"Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin immiqrant statusunun verilməsi barədə qərarının forması"nın və "Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin immiqrant statusunun verilməsi barədə qərarının formasının ciddi hesabat sənədi kimi uçotu Qaydaları"nın təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 28 iyul tarixli 171 nömrəli qərarının qüvvədən düşmüş hesab edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikasının ərazisində müvəqqəti və daimi yaşamaq üçün icazə vəsiqələrinin, habelə əcnəbilərin və vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasında müvəqqəti olma müddətinin uzadılması barədə qərarın təsvir, spesifikasiya və nümunələrinin təsdiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2009-cu il 8 aprel tarixli 78 nömrəli Fərmanının 2.5-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. "Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin immiqrant statusunun verilməsi barədə qərarının forması"nın və "Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin immiqrant statusunun verilməsi barədə qərarının formasının ciddi hesabat sənədi kimi uçotu Qaydaları"nın təsdiq edilməsi haqqında Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 28 iyul tarixli 171 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 7, maddə 690) qüvvədən düşmüş hesab edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
+Bakı şəhəri, 12 iyun 2009-cu il
+№ 92
