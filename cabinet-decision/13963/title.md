@@ -36,7 +36,7 @@ Qiymətli metalların və qiymətli daşların inventarlaşdırılması maddi m�
 16. Binalarda qiymətli metalların və qiymətli daşların saxlanılması texniki möhkəmləndirmə və avadanlıqlar üzrə xüsusi tələblərə cavab verən mühafizə və yanğın siqnalizasiyaları vasitəsilə həyata keçirilir.
 17. Qiymətli metallar və qiymətli daşlar xüsusi nəqliyyat növündə mühafizəçilərin və maddi məsul şəxslərin müşayiəti ilə daşına bilər.
 18. Qiymətli metalları, qiymətli daşları hasil və istehsal edən müəssisələr tərəfindən onların daşınması istehsalat xüsusiyyətləri nəzərə alınmaqla, işlənmiş xüsusi təlimatlara uyğun olaraq həyata keçirilir.
-19. Azərbaycan Respublikasının Milli Bankı qiymətli metalların və qiymətli daşların maliyyə uçotunu və hesabatını "Milli Bank haqqında" Azərbaycan Respublikasının Qanununa uyğun olaraq aparır.
+19. Azərbaycan Respublikasının Mərkəzi Bankı qiymətli metalların və qiymətli daşların maliyyə uçotunu və hesabatını “Mərkəzi Bank haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq aparır.[^1]
 20. Təşkilatlar Dövlət Statistika Komitəsi tərəfindən təsdiq edilmiş qiymətli metalların və qiymətli daşların hərəkətinə statistik nəzarət formaları üzrə və bu formalarda nəzərdə tutulmuş vaxtda qiymətli metalların və qiymətli daşların uçotunun aparılması üçün məlumatları Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edirlər.
 Azərbaycan Respublikasının Maliyyə Nazirliyi təşkilatlardan toplanmış məlumatları ümumiləşdirir və onlara dair ümumi yekun məlumatı Dövlət Statistika Komitəsinə təqdim edir.
 21. Qiymətli metallar və qiymətli daşlarla əməliyyatlar aparılması halları aşağıdakılardır:
@@ -48,3 +48,8 @@ qiymətli metalların və qiymətli daşların, onlardan hazırlanmış məhsull
 qiymətli metallardan və qiymətli daşlardan hazırlanmış məhsulların sertifikatlaşdırılması;
 qiymətli metalların ekspertizası və qiymətli daşların diaqnostikası.
 22. Bu Qaydaların pozulmasına görə təqsirli bilinən şəxslər qanunvericiliyə uyğun olaraq məsuliyyət daşıyırlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2009-cu il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 07, maddə 610)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2009-cu il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın mətnində ismin müvafiq hallarında “Milli Bank” sözləri ismin müvafiq hallarında “Mərkəzi Bank” sözləri ilə əvəz edilmişdir.
