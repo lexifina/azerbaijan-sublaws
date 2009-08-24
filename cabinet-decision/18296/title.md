@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİ QƏRAR
+"Azərbaycan Respublikasının Satınalmalar üzrə Dövlət Agentliyinin strukturunun təsdiq edilməsi və aparatının işçilərinin say həddinin müəyyən edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 23 iyul tarixli 140 nömrəli Fərmanının 3.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. "Azərbaycan Respublikasının Satınalmalar üzrə Dövlət Agentliyi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 24 sentyabr tarixli 151 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 9, maddə 559; 2000-ci il, № 2, maddə 121; 2003-cü il, № 9, maddə 531) 2-ci bəndi qüvvədən düşmüş hesab edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 28 avqust tarixli 136 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 8, maddə 861, № 9, maddə 923, № 10, maddə 1021, № 12, maddə 1331; 2009-cu il, № 1, maddələr 22, 32, № 2, maddə 150, № 4, maddələr 282, 293; Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 7 avqust tarixli 121, 122 nömrəli qərarları) ilə təsdiq edilmiş "İnzibati orqanların Təsnifatı"nın 34.1-ci bəndi çıxarılsın.
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 dekabr tarixli 277 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 2, maddə 153, № 4, maddə 282; Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 27 iyul tarixli 108 nömrəli, 7 avqust tarixli 121 nömrəli qərarları) ilə təsdiq edilmiş "Dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) və onun bölmələrinin adlarından "Azərbaycan Respublikası Satınalmalar üzrə Dövlət Agentliyinin ərazi şöbələri" qrafası çıxarılsın.
+4. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. Rasi-zadə
+Bakı şəhəri, 24 avqust 2009-cu il
+№ 127
