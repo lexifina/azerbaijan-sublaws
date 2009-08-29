@@ -1,0 +1,14 @@
+“Ərazi quruluşu və inzibati ərazi bölgüsü haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikasının 2009-cu il 30 iyun tarixli 853-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+“Ərazi quruluşu və inzibati ərazi bölgüsü haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikasının 2009-cu il 30 iyun tarixli 853-IIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, iki ay müddətində:
+1.1. qüvvədə olan qanunvericilik aktlarının “Ərazi quruluşu və inzibati ərazi bölgüsü haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikasının 2009-cu il 30 iyun tarixli 853-IIIQD nömrəli Qanununa uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. “Ərazi quruluşu və inzibati ərazi bölgüsü haqqında” Azərbaycan Respublikası Qanununun 13-1.1-ci maddəsində nəzərdə tutulmuş ərazi vahidlərinin və inzibati ərazi dairələrinin xəritələrinin hazırlanması qaydası barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.4. öz səlahiyyətləri daxilində “Ərazi quruluşu və inzibati ərazi bölgüsü haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikasının 2009-cu il 30 iyun tarixli 853-IIIQD nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki, "Ərazi quruluşu və inzibati ərazi bölgüsü haqqında" Azərbaycan Respublikası Qanununun 12.3.1-ci və 13-1.1-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+3. "Ərazi quruluşu və inzibati ərazi bölgüsü haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2000-ci il 21 oktyabr tarixli 406 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 10, maddə 721; 2001-ci il, № 12, maddə 755) 2-ci bəndinin dördüncü abzasından “, habelə 12.3.1-ci maddəsinə nəzərdə tutulmuş "icra hakimiyyəti orqanlarının müvafiq nümayəndəlikləri"nin səlahiyyətlərini” sözləri çıxarılsın və həmin bəndin beşinci abzasında “13.2-ci” sözləri “13.3-cü” sözləri ilə əvəz edilsin.
+İlham Əliyev,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 27 avqust 2009-cu il.
+№ 148
