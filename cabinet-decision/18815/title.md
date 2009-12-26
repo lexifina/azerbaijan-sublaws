@@ -1,0 +1,15 @@
+«Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq xüsusi razılıq (lisenziya) verilməsi üçün tələb olunan əlavə şərtlər barədə» Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 7 noyabr tarixli 174 nömrəli qərarına əlavə edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 7 noyabr tarixli 174 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 11, maddə 676; 2004-cü il, № 2, maddə 115; 2005-ci il, № 9, maddə 860, № 12, maddə 1234; 2006-cı il, № 2, maddələr 204, 205, № 9, maddə 822, № 12, maddə 1159; 2007-ci il, № 8, maddələr 849, 857, № 10, maddə 1025; 2008-ci il, № 1, maddə 37, № 10, maddə 928, № 12, maddələr 1110, 1114; 2009-cu il, № 1, maddələr 22, 32, № 2, maddə 156, № 4, maddə 279, № 8, maddə 670; Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 10 sentyabr tarixli 135 nömrəli və 24 sentyabr tarixli 150 nömrəli qərarları) ilə təsdiq edilmiş «Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq xüsusi razılıq (lisenziya) verilməsi üçün tələb olunan əlavə şərtlər»ə aşağıdakı məzmunda 49-cu bənd əlavə edilsin:
+«49. İnformasiya mühafizəsi vasitələrinin layihələndirilməsi və istehsalı sahəsində fəaliyyətə xüsusi razılıq (lisenziya) verilməsi üçün tələb olunan əlavə şərtlər:
+49.1. fəaliyyət növünü həyata keçirən ərizəçinin mütəxəssislərinin müvafiq ixtisaslarını, fəaliyyət növünün həyata keçirilməsi, təhlükəsizliyin və məxfiliyin təmin edilməsi üçün lazımi avadanlıqların mövcudluğunu və zəruri şəraitin olmasını təsdiq edən sənədlərin surəti;
+49.2. layihələndirmə və ya istehsal zamanı Milli Təhlükəsizlik Nazirliyi tərəfindən texniki ekspertizanın həyata keçirilməsi üçün müvafiq vasitələrin təqdim olunması barədə zəmanət məktubu;
+49.3. dövlət orqanları üçün nəzərdə tutulmuş informasiya mühafizə vasitələrinin Milli Təhlükəsizlik Nazirliyi ilə razılaşdırmaqla layihələndirilməsi və istehsalı barədə zəmanət məktubu;
+49.4. fəaliyyətin təşkili üçün istifadə olunan vasitələr və qurğular üzrə ərizəçinin mülkiyyət hüququnu təsdiq edən sənədlərin surəti;
+49.5. ərizəçinin və ya fərdi əmək müqaviləsi əsasında cəlb edilmiş işçilərin əvvəllər ağır və ya xüsusilə ağır cinayət törətmiş və buna görə məhkum olunmuş, qanunvericiliklə müəyyən edilmiş qaydada məhkumluğu ödənilməmiş, barəsində müəyyən fəaliyyətlə məşğul olmasının məhdudlaşdırılması və ya tibbi xarakterli məcburi tədbirlərin tətbiq edilməsi haqqında qanuni qüvvəyə minmiş məhkəmə qərarı çıxarılan şəxslər olmaması bərədə ərizəsində müvafiq qeyd;
+49.6. fəaliyyət növü ilə əlaqədar avadanlıq və texnologiyaların dövlət standartlarının tələblərinə uyğun olması barədə Azərbaycan Respublikası Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin təsdiqedici sənədi.».
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
+Bakı şəhəri, 26 dekabr 2009-cu il
+№ 203
