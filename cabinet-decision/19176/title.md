@@ -1,0 +1,12 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişiklik və əlavələr edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikası dövlət sərhədinin buraxılış məntəqələrindən keçirilən malların və nəqliyyat vasitələrinin yoxlanılmasında "bir pəncərə" prinsipinin tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2009-cu il 21 dekabr tarixli 651 nömrəli Sərəncamının 2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. "Fitosanitar nəzarəti sahəsində bəzi normativ hüquqi aktların təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 29 dekabr tarixli 280 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 12, maddə 1165; 2008-ci il, № 9, maddə 853; 2009-cu il, № 1, maddə 34) 1-ci bəndində "Azərbaycan Respublikasının ərazisində daşınmasına, təkrar ixracına" sözləri "təkrar ixracına, Azərbaycan Respublikasının ərazisində daşınmasına" sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 21 aprel tarixli 66 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 4, maddə 283) ilə təsdiq edilmiş "Dövlət baytarlıq nəzarətində olan məhsullara, o cümlədən idxal və ixrac edilən yüklərə dövlət baytarlıq nəzarətinin təşkili, idxal-ixrac edilən heyvanların, heyvan mənşəli məhsulların və xammalın baytarlıq (baytarlıq-sanitariya) vəziyyətinin yoxlanılması və müvafiq baytarlıq sənədinin verilməsi, dövlət baytarlıq nəzarətində olan yüklərin Azərbaycan Respublikasına gətirilməsi və ölkə daxilində daşınması Qaydaları"na aşağıdakı əlavələr edilsin:
+2.1. 1.1-ci bəndə aşağıdakı məzmunda ikinci abzas əlavə edilsin:
+"Azərbaycan Respublikasının dövlət sərhədinin buraxılış məntəqələrində baytarlıq nəzarətini gömrük orqanları həyata keçirir və bu sahədə öz fəaliyyətini qanunvericiliklə müəyyən edilmiş qaydada dövlət baytarlıq xidməti orqanları ilə əlaqələndirirlər";
+2.2. 6.1-ci bənddə "tranziti" sözündən sonra "(dövlət sərhədinin buraxılış məntəqələrində istisna olmaqla)" sözləri əlavə edilsin.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
+Bakı şəhəri, 27 yanvar 2010-cu il
+№ 20
