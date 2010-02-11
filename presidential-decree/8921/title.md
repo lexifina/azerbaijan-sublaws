@@ -1,0 +1,50 @@
+Əhalinin sosial müdafiəsinin gücləndirilməsi və iqtisadiyyatın maliyyə vəziyyətinin sabitləşdirilməsi tədbirləri haqqında[^1]
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Son vaxtlar inflyasiyanın artması və istehsalın həcminin azalması əhalinin dolanacaq səviyyəsinin pisləşməsinə gətirib çıxarmış, respublikanın maliyyə vəziyyətinə mənfi təsir göstərmişdir. Bu əsas etibarı ilə dövlət müəssisə və təşkilatlarının maliyyə və kredit ehtiyatlarından səmərəsiz istifadə olunması, onların əsassız surətdə qeyri-dövlət strukturlarına axıdılmalı, qiymət siyasətinin həyata keçirilməsinin, əmək haqqının və valyuta bazarının tənzimlənməsinin dəqiq mexanizminin olmaması ilə bağlıdır. Bütün bunlar bazar münasibətlərinə keçid proqramının tətbiq olunmasında çətinliklər yaradır və respublikada sosial-iqtisadi gərginliyin artmasına səbəb olur.
+Əhalinin sosial müdafiəsini gücləndirilən və iqtisadiyyatın maliyyə vəziyyətinin sabitləşməsini təmin etmək məqsədi ilə qərara alıram:
+1. 1994-cü il iyunun 1-dən əməyin ödənilməsinin minimum məbləği ayda 2000 manat müəyyən edilsin.
+2. (Qüvvədən düşüb) [^2]
+3. Azərbaycan Respublikasının Nazirlər Kabineti iqtisadiyyatda maliyyə vəziyyətinin sabitləşməsini təmin etmək məqsədi ilə aşağıdakı antiinflyasiya tədbirləri sistemini həyata keçirsin:
+— 1994-cü il iyunun 16-dan enerji daşıyıcılarının və çörək məmulatının qiymətlərini artırsın və bundan sonra kvartalda bir dəfədən gec olmayaraq həmin qiymətləri nəzərdən keçirib inflyasiyanın sürətinə uyğun şəkildə dəyişdirsin;[^3]
+— azmaaşlı və yüksəkmaaşlı işçi kateqoriyalarının əmək haqları arasında kəskin fərq yaranmasının qarşısını almaq məqsədi ilə üç gün ərzində fəhlə və qulluqçuların əməyinin ödənilməsinin Vahid Tarif Cədvəlində maliyyə, əmək və əhalinin sosial müdafiəsi nazirliklərinin razılaşdırılmış təklifləri əsasında müvafiq dəyişikliklər etsin;
+— cari ilin buraxılış tikintiləri istisna olmaqla respublika büdcəsi vəsaiti hesabına maliyyələşdirilən obyektlərin tikintisini 1994-cü ilin axırınadək dayandırsın və bu obyektlərin salamat saxlanılmasını təmin edən tədbirlər həyata keçirsin;
+— dövlət müəssisələrinə və təşkilatlarına güzəştli kreditlər verilməsi haqqında özünün əvvəllər qəbul etdiyi qərarları ləğv etsin;
+— banklarla qarşılıqlı fəaliyyət göstərərək dövlət müəssisələrinin kreditləri müəyyən edilmiş müddətlərdə ödənməsini təmin etmək üçün tədbirlər görsün;
+— mərkəzi dövlət idarəetmə orqanlarını” sayını, habelə onların işçilərinin say tərkibini və inzibati-idarəetmə xərclərini, o cümlədən xidməti minik avtomobillərinin sayının ixtisarı hesabına azaltmaq üçün həmin orqanların strukturunun yenidən təşkilinə dair iki həftə ərzində təkliflər təqdim etsin;
+— on gün ərzində dövlət müəssisə və təşkilatlarının vəsaitinin xeyriyyəçilik məqsədləri üçün ayrılmasının qaydalarını və şərtlərini hazırlasın və bu vəsaitin məqsədyönlü istifadəsini təmin edən ciddi nəzarət mexanizmi tətbiq etsin;
+— dövlət müəssisələrinin və təşkilatlarının mənfəətindən əmək haqqı üçün istifadə olunması normasının son həddini on gün ərzində təsdiq etsin;
+— büdcənin kəsirini qismən doldurmaq məqsədi ilə lazımi miqdarda dövlət qiymətli kağızlarının buraxılmasını və satılmasını təmin etsin;
+— fiziki və hüquqi şəxslərin ayrı-ayrı kateqoriyaları üçün vermiş və qeyri-vergi imtiyazları sistemindən əhalinin sosial cəhətdən az müdafiə olunan təbəqələrinə pul kompensasiyası sisteminə keçilməsi haqqında təklifləri bir ay ərzində hazırlayıb təqdim etsin;
+— ali və orta ixtisas təhsili müəssisələrinin qeydiyyata alınması və sertifikat verilməsi haqqında qanunvericiliyə ciddi əməl olunmasını təmin etsin, dövlət büdcəsindən maliyyələşdirilən texniki peşə məktəblərinə şagird, ali təhsil müəssisələrinin axşam və qiyabi şöbələrinə tələbə qəbulunun azaldılması üçün lazımi tədbirlər görsün;
+— sığorta təbabətinə keçilməsinin konsepsiyasını, habelə onun hüquqi təminatına dair təklifləri bur ay ərzində hazırlayıb baxılmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim etsin.
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Dövlət Antiinhisar Siyasəti və Sahibkarlığa Kömək Komitəsi inhisarçı dövlət müəssisələrində qiymətqoyma üzərində nəzarəti gücləndirsinlər, istehsal etdikləri məhsullara (xidmətlərə) bazar qiymətlərindən fərqli qiymət qoyulmasına yol verən müəssisələr barədə Azərbaycan Respublikasının Nazirlər Kabinetinə müntəzəm olaraq məlumat versinlər. Azərbaycan Respublikasının Nazirlər Kabineti belə hallara yol verən müəssisə rəhbərlərinə qarşı ciddi tədbirlər tətbiq etsin.
+5. Azərbaycan Respublikasının Maliyyə Nazirliyi:
+— dövlət müəssisələrinin və təşkilatlarının iqtisadiyyatın qeyri-dövlət sektoruna qoyduqları təsis vəsaitinin və digər vəsaitin bir ay ərzində təftişini keçirsin.
+Azərbaycan Respublikasının Nazirlər Kabineti bu vəsaitlərin daha səmərəli istifadəsi üçün konkret tədbirlərin həyata keçirilməsini təmin etsin;
+— respublika büdcəsi ilə yerli büdcələr arasında dəqiq hədd qoyulmasını təmin etsin, yerli büdcələri formalaşdırmağın vəsaitlərindən daha dolğun istifadə olunması şərti ilə yerli büdcələrin müstəqilliyini təmin etsin;
+— Azərbaycan Respublikasının Baş Dövlət Vergi Müfəttişliyi ilə birlikdə hər kvartal büdcəyə vergi daxilolmalarına dair tapşırıqları nəzərdən keçirib inflyasiyaya uyğun şəkildə dəyişdirsin.
+6. Azərbaycan Respublikasının Mərkəzi Bankına təklif edilsin ki:
+— ehtiyat vəsait barəsində səhmdar-kommersiya və kommersiya bankları qarşısında qoyulan tələbləri sərtləşdirsin və inflyasiyanın artım sürətinə uyğun olaraq hər kvartal mərkəzləşdirilmiş kredit ehtiyatları üçün uçot dərəcələrini nəzərdən keçirib dəyişdirsin;
+— kredit hesabına müəssisə və təşkilatların bir-birinə olan borclarının qarşılıqlı surətdə silinməsinə yol verməsin;
+— hesabında valyuta vəsaiti olan müəssisə və təşkilatlara kredit buraxılmasına son qoymaq üçün tədbirlər görsün;
+— manatın məzənnəsinin sabitləşməsini və Bakı Banklararası Valyuta Birjasının nizamlı işini təmin etmək üçün lazımi tədbirləri həyata, keçirsin. Bu məqsədlə Azərbaycan Respublikasının Mərkəzi Bankına icazə verilsin ki, banklararası valyuta birjasında təmkinli müdaxilə üçün Azərbaycan Respublikası Prezidentinin razılığı ilə Sabitləşdirmə Fondunun vəsaitindən istifadə etsin;
+— ehtiyatlarla təmin edilməyən kredit emissiyasının qarşısını almaq məqsədi ilə respublika səhmdar-kommersiya Aqrar-Sənaye Bankının və Sənaye-İnvestisiya Bankının 1994-cü il iyulun 1-dən müxbir hesabları sisteminə keçməsini həmin banklarla birlikdə təmin etsin;
+— Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Baş Dövlət Vergi Müfəttişliyi ilə birlikdə depozitlər üçün stimullaşdırıcı faiz dərəcələri müəyyən etmək və pul tədavülü sahəsində kommersiya sektorunun fəaliyyətini tənzimləmək yolu ilə pul tədavülünün sabitləşməsi və pul emissiyasının azalması üçün tədbirlər görsün.
+7. Dövlətin maliyyə ehtiyatlarından istifadə olunmasının səmərəliliyini yüksəltmək məqsədi ilə dövlət müəssisələrinə və təşkilatlarına təklif edilsin ki, onlara bütün kredit-hesablaşma və kassa xidmətlərini səhmlərinin nəzarət zərfi dövlətin ixtiyarında olan səhmdar-kommersiya banklarına keçirsinlər. Azərbaycan Respublikasının Nazirlər Kabineti bu sahədə təxirəsalınmaz tədbirlər həyata keçirsin.
+8. Azərbaycan Respublikasının Milli Məclisinə təklif edilsin ki, iqtisadiyyatı və maliyyəni sabitləşdirməyin mühüm vasitəsi kimi 1994-cü il üçün Azərbaycan Respublikasının pul-kredit siyasətinin əsas istiqamətlərinin, Özəlləşdirməyə dair Dövlət Proqramının təsdiq olunmasını, əmlak vergisi haqqında qanunun və bazar iqtisadiyyatına keçidin hüquqi əsasını təmin edən digər qanunvericilik aktlarının qəbul edilməsini sürətləndirsin.
+9. Azərbaycan Respublikasının Nazirlər Kabinetinə və Azərbaycan Respublikasının Mərkəzi Bankına tapşırılsın ki, bu Fərmanın icrası barədə Azərbaycan Respublikasının Prezidentinə hər ay məlumat təqdim etsin.
+Azərbaycan Respublikasının Prezidenti
+Heydər ƏLİYEV.
+Bakı şəhəri, 15 iyun 1994-cü il.
+№ 152.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 oktyabr 1994-cü il tarixli 234 nömrəli Fərman (Azərbaycan Respublikası Ali Sovetinin məlumatı, 1994-cü il, № 20, maddə 308)
+2. 14 iyun 2007-ci il tarixli 588 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 6, maddə 601)
+3. 10 fevral 2010-cu il tarixli 216 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 11 fevral 2010-cu il, № 32, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 2, maddə 80)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 fevral 2010-cu il tarixli 216 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə mətnində ismin müvafiq hallarında "Milli Bank" sözləri ismin müvafiq hallarında "Mərkəzi Bank" sözləri ilə əvəz edilmişdir.
+[^2]: 24 oktyabr 1994-cü il tarixli 234 nömrəli Fərman (Azərbaycan Respublikası Ali Sovetinin məlumatı, 1994-cü il, № 20, maddə 308) ilə 2-ci bənd 1994-cü ilin oktyabr ayının 15-dən qüvvədən düşmüş hesab edilmişdir. Əvvəlki redaksiyada deyilirdi:
+    2. 1994-cü il iyunun 1-dən sosial və işləməyən pensiyaçılara, ali və orta ixtisas təhsili müəssisələrinin gündüz şöbələrində oxuyan tələbələrə və texniki peşə məktəblərinin şagirdlərinə ayda 1500 manat, adambaşına aylıq gəliri minimum əmək haqqının 2 mislindən az olan ailələrdə 16 yaşınadək uşaqların hər birinə ayda 750 manat məbləğində pul kompensasiyası təyin edilsin. Bu kompensasiyalar respublika büdcəsinin vəsaiti hesabına verilsin.
+    Bununla əlaqədar olaraq “İşləməyən pensiyaçılara kompensasiya verilməsi haqqında” Azərbaycan Respublikası Prezidentinin 1993-cü il 22 noyabr tarixli Fərmanı və “Çörəyin və çörək məmulatlarının Qiymətlərinin tənzimlənməsi və əhalinin aztəminatlı təbəqələrinin sosial müdafiəsinin gücləndirilməsi sahəsində əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 1993-cü il 22 noyabr tarixli Fərmanının 2-ci bəndi qüvvədən düşmüş hesab edilsin.
+[^3]: 14 iyun 2007-ci il tarixli 588 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3-cü bəndinin ikinci abzası çıxarılmışdır.
