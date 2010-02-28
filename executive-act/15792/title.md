@@ -1,0 +1,28 @@
+“Dövlət qeydiyyatına alınmışdır” | “Təsdiq edilmişdir”
+Azərbaycan Respublikasının | Azərbaycan Respublikasının
+Ədliyyə Nazirliyi | Əmlak Məsələləri Dövlət Komitəsi
+Qeydiyyat № 3407 | Əmr № 161
+27 sentyabr 2008-ci il | 16 sentyabr 2008-ci il
+Nazir müavini_________ Toğrul Musayev | Sədr_______________ Kərəm Həsənov
+Dövlət orqanlarının, dövlət büdcəsindən maliyyələşən təşkilatların, dövlət müəssisələrinin və təsərrüfat cəmiyyətlərinin fəaliyyəti üçün lazım olmayan və yararsız olan əmlakın Əmlak Məsələləri Dövlət Komitəsinin sərəncamına götürülməsi[^1]
+QAYDALARI
+1. Ümumi müddəalar
+1.1. Bu Qaydalar Azərbaycan Respublikası Prezidentinin "Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında" 2007-ci il 06 iyun tarixli, 586 nömrəli fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasında dövlət əmlakının idarə edilməsinin təkmilləşdirilməsi üzrə Dövlət Proqramı"nın (bundan sonra Dövlət Proqramı) 6.4-cü bəndinə uyğun olaraq hazırlanmışdır və dövlət orqanlarının, dövlət büdcəsindən maliyyələşən təşkilatların, dövlət müəssisələrinin və təsərrüfat cəmiyyətlərinin fəaliyyəti üçün lazım olmayan və yararsız olan, habelə uçotdan və qeydiyyatdan yayınmış dövlət əmlakının Əmlak Məsələləri Dövlət Komitəsinin (bundan sonra Komitə) sərəncamına götürülməsinin qaydalarını müəyyən edir.
+1.2. Bu Qaydaların məqsədləri üçün tabeliyindən və sahə mənsubiyyətindən asılı olmayaraq dövlət orqanlarının, dövlət büdcəsindən maliyyələşən təşkilatların, dövlət müəssisələrinin və təsərrüfat cəmiyyətlərinin fəaliyyəti üçün lazım olmayan və yararsız olan əmlak dedikdə, bu təşkilatların sərəncamında olan tələbatdan artıq və ya səmərəsiz istifadə edilən (və ya faktiki istifadə edilməyən) daşınmaz və daşınar dövlət əmlakı nəzərdə tutulur.
+1.2.1. Uçotdan və qeydiyyatdan yayınmış dövlət əmlakı dedikdə, bu və ya digər səbəbdən Əmlak Məsələləri Dövlət Komitəsi tərəfindən aparılan Azərbaycan Respublikasının dövlət əmlakının Registrində dövlət qeydiyyatına alınmamış, lakin faktiki mövcud olan daşınmaz dövlət əmlakı nəzərdə tutulur.
+1.3. Dövlət Proqramına və bu Qaydalara əsasən sərəncama götürülmüş daşınmaz və daşınar dövlət əmlakının özəlləşdirilməsi və ya hüquqi və fiziki şəxslərə icarəyə verilməsi Komitənin qərarı ilə, qanunvericiliyə müvafiq olaraq müəyyən edilmiş normativlərə uyğun olaraq dövlət orqanlarına, müəssisə və təşkilatlarına verilməsi Komitənin təqdimatı əsasında Azərbaycan Respublikası Nazirlər Kabinetinin sərəncamı ilə həyata keçirilir.
+2. Əmlakın sərəncama götürülməsi
+2.1. Dövlət orqanlarının, dövlət büdcəsindən maliyyələşən təşkilatların, dövlət müəssisələrinin və təsərrüfat cəmiyyətlərinin sərəncamında olan tələbatdan artıq və ya səmərəsiz istifadə edilən (və ya faktiki istifadə edilməyən) əmlak dövlət orqanlarının, müəssisə və təşkilatlarının rəhbərlərinin və ya onların müavinlərinin yazılı müraciətləri əsasında Komitənin sərəncamına götürülür. Müraciətlərdə göstərilən məlumatların dürüstlüyünə görə onları imzalamış vəzifəli şəxslər məsuliyyət daşıyırlar.
+2.2. Komitəyə daxil olmuş müraciətlər aidiyyəti struktur bölmələri tərəfindən əmlakın tərkibi, ölçüləri, dəyəri və digər göstəriciləri müəyyən edilərək araşdırılır, müvafiq sənədlər əsasında Azərbaycan Respublikasının dövlət əmlakının Registrində müvafiq qeydiyyat aparılır.
+2.3. Müvafıq təhvil-təslim işləri həyata keçirildikdən sonra sərəncama götürülmüş əmlakın özəlləşdirilməsi və ya icarəyə verilməsi imkanları öyrənilir, bu zaman digər dövlət orqanları, müəssisə və təşkilatlarının daşınmaz əmlakla bağlı tələbatları nəzərə alınır.
+2.4. Araşdırmaların nəticələrindən asılı olaraq sərəncama götürülən əmlak "Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı" çərçivəsində özəlləşdirilir və ya qanunvericiliyə uyğun hüquqi və fiziki şəxslərə icarəyə verilir Dövlət təşkilatlarının ehtiyaclarının ödənilməsi zərurəti yarandıqda, sərəncama götürülən əmlakın qanunvericiliklə müəyyən edilmiş normativlər əsasında digər dövlət orqanları, müəssisə və təşkilatlarının balansına verilməsi üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdimat verilir.
+2.5. Uçotdan və qeydiyyatdan yayınmış, lakin faktiki mövcud olan daşınmaz dövlət əmlakı aşkar edildikdə Komitənin aidiyyəti struktur bölmələri tərəfindən bu barədə müvafiq akt tərtib olunur.
+Əmlakın tərkibi, ölçüləri, dəyəri və digər göstəriciləri müəyyən edildikdən sonra həmin əmlakın və onun yerləşdiyi torpaq sahəsinin Azərbaycan Respublikasının dövlət əmlakının Registrində dövlət qeydiyyatına alınması təmin olunur.
+2.6. Əmlak dövlət əmlakının Registrində dövlət qeydiyyatına alındıqdan sonra bu Qaydalarla müəyyən edilmiş qaydalar nəzərə alınmaqla qanuna uyğun üsullarla özəlləşdirilir və ya icarəyə verilir, habelə "Azərbaycan Respublikasında dövlət əmlakının idarə edilməsinin təkmilləşdirilməsi üzrə Dövlət Proqramı"na uyğun olaraq onun idarə edilməsi təmin olunur.
+3. Yekun müddəalar
+3.1. Bu Qaydalar Azərbaycan Respublikasının Ədliyyə Nazirliyində dövlət qeydiyyatına alındıqdan sonra qüvvəyə minir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 dekabr 2009-cu il tarixli 114 nömrəli Azərbaycan Respublikası Əmlak Məsələləri Dövlət Komitəsinin Əmri (Azərbaycan Respublikasının Normativ Aktlarının Bülleteni, 2010-cu il, № 01-02)
+BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 dekabr 2009-cu il tarixli 114 nömrəli Azərbaycan Respublikası Əmlak Məsələləri Dövlət Komitəsinin Əmri ilə Qaydaların rekvizitində, adında, 1.1-ci bəndində, 1.2.1-ci yarımbəndində ismin müvafiq hallarında verilmiş “Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi” sözləri ismin müvafiq hallarında “Əmlak Məsələləri Dövlət Komitəsi” sözləri ilə əvəz edilmişdir.
