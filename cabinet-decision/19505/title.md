@@ -1,0 +1,10 @@
+“Atçılıqla bağlı bəzi normativ hüquqi aktların təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 23 aprel tarixli, 93 nömrəli qərarına əlavələr və dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin 2009-cu il 5 mart tarixli, 70 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi haqqında Əsasnamə”nin 8.7-ci bəndinə əsasən və cıdır-şans (totalizator) oyunlarının təşkilini təkmilləşdirmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 23 aprel tarixli, 93 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 4, maddə 313, 2009-cu il, № 1, maddə 22) ilə təsdiq edilmiş “Cıdır-şans (totalizator) oyunlarının təşkili və keçirilməsi, dövriyyəsindən əldə olunan vəsaitin və uduş fondunun bölünməsi Qaydaları”nın 2.3-cü bəndinə aşağıdakı məzmunda ikinci və üçüncü abzaslar əlavə edilsin və ikinci abzas müvafiq olaraq dördüncü abzas hesab edilsin:
+“Azərbaycan Respublikası Qiymətli Kağızlar üzrə Dövlət Komitəsinin səlahiyyətli əməkdaşlarının cıdır-şans (totalizator) oyunları ilə məşğul olan subyektlərin obyektlərinə daxil olmaq, onlardan müvafiq məlumatlar almaq hüquqları vardır.
+Cıdır-şans (totalizator) oyunları ilə məşğul olan subyektlər tərəfindən yol verilmiş pozuntuların aradan qaldırılması üçün onlara qanunvericiliklə müəyyən edilmiş qaydada icrası məcburi olan göstərişlər yazılı formada verilir. Göstərişlər əmr və sərəncam formasında rəsmiləşdirilir. İcrası məcburi olan göstərişlər yerinə yetirilmədikdə, müvafiq cıdır-şans (totalizator) oyunları ilə məşğul olan subyektlərin fəaliyyətini dayandırmaq barədə məhkəməyə müraciət olunur, onlar qanunvericiliklə müəyyən edilmiş qaydada məsuliyyətə cəlb edilirlər.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A.Rasi-zadə
+Bakı şəhəri, 17 mart 2010-cu il
+№ 48
