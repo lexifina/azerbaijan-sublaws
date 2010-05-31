@@ -1,0 +1,16 @@
+“Dövlət qeydiyyatına alınmışdır” | “Təsdiq edilmişdir”
+Azərbaycan Respublikasının | Azərbaycan Respublikası
+Ədliyyə Nazirliyi | Dövlət Statistika Komitəsinin
+Qeydiyyat № 3788 | 28 aprel 2010-cu il tarixli,
+07 may 2010-cu il | 10/4 nömrəli kollegiya qərarı
+Nazir müavini ________ Toğrul Musayev | Sədr _____________ Arif Vəliyev
+Azərbaycan Respublikasında statistik məlumatların verilməsi qaydalarının pozulmasına görə inzibati məsuliyyət tədbirlərinin tətbiqi Qaydalarına dəyişikliklər və əlavə
+Azərbaycan Respublikası Dövlət Statistika Komitəsinin 25.10.2006-cı il tarixli, 66 nömrəli kollegiya qərarı ilə təsdiq edilmiş və Ədliyyə Nazirliyində 01.11.2006-cı il tarixdə 3245 nömrəli şəhadətnamə verilməklə dövlət qeydiyyatına alınmış “Azərbaycan Respublikasında statistik məlumatların verilməsi qaydalarının pozulmasına görə inzibati məsuliyyət tədbirlərinin tətbiqi Qaydaları”na aşağıdakı dəyişikliklər və əlavə edilsin:
+1) 2.3-cü bəndinin birinci abzası və ikinci abzasından “yenidən təşkil edildikdə və ya” sözləri və “formalarının blanklarında hesabat, habelə statistik vahidlərin Dövlət registrində müvafiq dəyişiklik etmək üçün yenidən təşkili və ya ləğv edilməsi haqqında rəsmi sənədin surətini” sözləri çıxarılsın;
+2) 2.4-cü bəndin birinci abzası aşağıdakı redaksiyada verilsin:
+“Azərbaycan Respublikasının icra hakimiyyəti orqanları, mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq hüquqi şəxsləri (onların nümayəndəlik və filialları), Azərbaycan Respublikasının hüdudlarından kənarda yerləşən Azərbaycan Respublikasının hüquqi şəxsləri və Azərbaycan Respublikasının ərazisində fəaliyyət göstərən xarici hüquqi şəxslərin nümayəndəlikləri, filialları, həmçinin Azərbaycan Respublikasının vətəndaşları və fiziki şəxsləri dövlət (region) müşahidələrinin aparılması üçün Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən müəyyən edilmiş həcmdə və müddətlərdə haqqı ödənilmədən kağız və ya müvafiq qanunvericiliyə uyğun olaraq məlumatların təqdim edilməsi təsdiq oluna bilən elektron sənəd formasında dövlət statistika orqanlarına lazım olan dolğun və etibarlı statistik məlumatları təqdim etməyə borcludurlar.”;
+3) 2.6-cı bəndin birinci abzasında “vaxtdan gec olmamalıdır” sözləri “tarix hesab olunur və bu vaxtdan gec təqdim etmə rəsmi statistika hesabatının təqdim edilməsi müddətinin pozulması sayılır.” sözləri ilə, ikinci abzasının birinci cümləsində “verildiyi gün və ya” sözləri “verildiyi və ya müəyyən edilmiş qaydada elektron sənəd formasında göndərildiyi, yaxud poçt vasitəsilə göndərildiyi hallarda” sözləri ilə əvəz edilsin və ikinci cümlə çıxarılsın;
+4) 3.17-ci bənddə “hüquqi şəxslər” sözlərindən sonra “(onların nümayəndəlik və filialları)” sözləri əlavə edilsin;
+5) 3.18-ci bənddə “vəziyyəti nəzərə alınmaqla inzibati cərimənin ödənilməsi üç ayadək müddətə uzadıla bilər” sözləri “vəziyyətini nəzərə almaqla, inzibati cərimənin ödənilməsini üç ayadək müddətə uzada bilər” sözləri ilə əvəz edilsin;
+6) Qaydalara “2 nömrəli əlavədə” “şərti maliyyə vahidinin _____ misli” sözləri “________ manat” sözü ilə əvəz edilsin
+7) Qaydalara 2, 3, 4 və 5 nömrəli əlavələrdə “və tutduğu vəzifəni göstərməklə işlədiyi təşkilatın adı” sözləri “, işlədiyi təşkilatın adı və tutduğu vəzifə” sözləri ilə əvəz edilsin.
