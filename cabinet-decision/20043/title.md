@@ -1,0 +1,14 @@
+"Hüquqi şəxslərin dövlət reyestrinin aparılması, istifadəsi və mühafizəsi Qaydaları", "Dövlət reyestr kitabı", "Qeyri-kommersiya hüquqi şəxslərinin dövlət qeydiyyatı haqqında şəhadətnamə", "Qeyri-kommersiya qurumlarının dövlət reyestrindən çıxarışın forması və çıxarışda göstərilən məlumatların həcmi" və "Qeyri-kommersiya qurumlarının dövlət qeydiyyatına alınması barədə ərizənin forması"nın təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 13 aprel tarixli 70 nömrəli qərarına dəyişikliklər və əlavə edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Ədliyyə Nazirliyinin aidiyyəti orqanlarla razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. "Hüquqi şəxslərin dövlət reyestrinin aparılması, istifadəsi və mühafizəsi Qaydaları", "Dövlət reyestr kitabı", "Qeyri-kommersiya hüquqi şəxslərinin dövlət qeydiyyatı haqqında şəhadətnamə", "Qeyri-kommersiya qurumlarının dövlət reyestrindən çıxarışın forması və çıxarışda göstərilən məlumatların həcmi" və "Qeyri-kommersiya qurumlarının dövlət qeydiyyatına alınması barədə ərizənin forması"nın təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 13 aprel tarixli 70 nömrəli qərarına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 4, maddə 384, № 9, maddə 868, № 12, maddə 1228; 2006-cı il, № 10, maddə 902; 2008-ci il, № 9, maddə 853, № 12, maddə 1104; Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 3 iyun tarixli 102 nömrəli qərarı) aşağıdakı dəyişikliklər və əlavə edilsin:
+1.1. həmin qərarla təsdiq edilmiş "Hüquqi şəxslərin dövlət reyestrinin aparılması, istifadəsi və mühafizəsi Qaydaları"nın 1.4-cü bəndi aşağıdakı redaksiyada verilsin:
+"1.4. Qeyri-kommersiya hüquqi şəxslərinin dövlət reyestri Azərbaycan Respublikasının Ədliyyə Nazirliyi və Azərbaycan Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbələri, Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi və Naxçıvan Muxtar Respublikasının Ədliyyə Nazirliyi tərəfindən öz səlahiyyətləri daxilində aparılır.";
+1.2. həmin qərarla təsdiq edilmiş "Qeyri-kommersiya qurumlarının dövlət reyestrindən çıxarışın forması və çıxarışda göstərilən məlumatların həcmi"nə 2 nömrəli əlavə"yə aşağıdakı məzmunda 15-ci bənd əlavə edilsin, 15-ci və 16-cı bəndlər müvafiq olaraq 16-cı və 17-ci bəndlər hesab edilsin:
+"15. Hüquqi varislik";
+1.3. həmin qərarla təsdiq edilmiş "Xarici hüquqi şəxslərin filial və nümayəndəliklərinin dövlət reyestri"nin adında "Xarici hüquqi şəxslərin" sözləri "Xarici qeyri-kommersiya hüquqi şəxslərinin" sözləri ilə əvəz edilsin və "E" yarımbəndi çıxarılsın.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+A. RASİZADƏ
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 16 iyul 2010-cu il
+№140
