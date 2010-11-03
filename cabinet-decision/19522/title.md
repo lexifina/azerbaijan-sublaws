@@ -39,6 +39,8 @@ CƏMİ | 10 | 6300
 Aparatın rəhbəri A. HACIYEV
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 noyabr 2010-cu il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 11, maddə 1033)
+2. 7 mart 2023-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 9 mart 2023-cü il, “Xalq” qəzeti, 11 mart 2023-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 420)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 noyabr 2010-cu il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adından, 2-ci bəndindən və 2 nömrəli əlavəsinin adından “və işçilərinin aylıq vəzifə maaşları” sözləri çıxarılmışdır, 2 nömrəli əlavəsindəki cədvəlin “Aylıq vəzifə maaşı (manat)” sütunu qüvvədən düşmüş hesab edilmişdir.
+    7 mart 2023-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv edilmişdir.
