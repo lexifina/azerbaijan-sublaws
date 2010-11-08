@@ -1,0 +1,10 @@
+“Bakının tarixi mərkəzinin konservasiyası üzrə ətraflı Baş Plan”ın təsdiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğunun Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi, Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi və Azərbaycan Milli Elmlər Akademiyası ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Bakının tarixi mərkəzinin konservasiyası üzrə ətraflı Baş Plan”ı təsdiq edilsin (əlavə olunur)*.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
+Bakı şəhəri, 8 noyabr 2010-cu il
+№ 206
+__________________
+* Baş Plan dərc edilmir.
