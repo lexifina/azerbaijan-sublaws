@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 dekabr tarixli 277 nömrəli qərarı ilə təsdiq edilmiş “Dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) və onun bölmələrinin adları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Məhkəmə quruluşunda bəzi dəyişikliklər, hakimlərin ümumi sayı və məhkəmələrin ərazi yurisdiksiyası haqqında” Azərbaycan Respublikası Prezidentinin 2010-cu il 9 avqust tarixli 310 nömrəli Fərmanının 7.3.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 dekabr tarixli 277 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 12, maddə 1115; 2009-cu il, № 2, maddə 153, № 4, maddə 282, № 7, maddə 605, № 8, maddələr 674, 680, № 10, maddələr 846, 852, 856; 2010-cu il, № 1, maddə 60, № 2, maddələr 146, 161) ilə təsdiq edilmiş “Dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) və onun bölmələrinin adları”nda “Azərbaycan Respublikası hərbi məhkəmələrinin aparatları (Bakı Hərbi Məhkəməsi, Ağdam Hərbi Məhkəməsi, Füzuli-Qubadlı Hərbi Məhkəməsi, Gəncə Hərbi Məhkəməsi, Qazax Hərbi Məhkəməsi, Lənkəran Hərbi Məhkəməsi, Sumqayıt Hərbi Məhkəməsi, Tərtər Hərbi Məhkəməsi)” sözləri “Azərbaycan Respublikası hərbi məhkəmələrinin aparatları (Naxçıvan Muxtar Respublikasının Hərbi Məhkəməsi, Bakı Hərbi Məhkəməsi, Cəlilabad Hərbi Məhkəməsi, Füzuli Hərbi Məhkəməsi, Gəncə Hərbi Məhkəməsi, Tərtər Hərbi Məhkəməsi)” sözləri ilə əvəz edilsin.
+2. Bu qərar 2011-ci il yanvarın 1-dən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 21 oktyabr 2010-cu il
+№ 181
