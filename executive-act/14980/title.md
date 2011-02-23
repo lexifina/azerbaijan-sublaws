@@ -1,3 +1,0 @@
-“Dövlət qeydiyyatına alınmışdır” Azərbaycan Respublikasının Ədliyyə Nazirliyi Qeydiyyat № 3325 20 iyun 2007-ci il Nazir Fikrət Məmmədov
-“Şərti məhkum edilmiş şəxslər üzərində nəzarətin həyata keçirilməsi qaydaları haqqında Təlimat”a dəyişiklik
-Azərbaycan Respublikası Ədliyyə Nazirliyinin 2004-cü il 10 fevral tarixli, 8-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 2004-cü il 02 mart tarixdə dövlət qeydiyyatına alınmış (şəhadətnamə № 3040) “Şərti məhkum edilmiş şəxslər üzərində nəzarətin həyata keçirilməsi qaydaları haqqında Təlimat”ın 6.2.1-ci yarımbəndində “VVADQ orqanının” sözləri “vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatını aparan orqanın” sözləri ilə əvəz edilsin.
