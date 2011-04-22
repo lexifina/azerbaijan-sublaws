@@ -1,0 +1,2 @@
+Maddə 6
+Tərəflər, təbii qazın nəql edilməsini, sıxılmasını və reqazifikasiyasını təmin edən obyektlərdə təbii fəlakətlərin, qəzaların, digər fövqəladə halların qarşısını almaq və aradan qaldırmaq üçün bir-birinə lazımı köməkliyi göstərəcəklər, həmçinin, təhlükəsizlik, ətraf mühitin mühafizəsi, qarşılıqlı maraq kəsb edən obyektlərdə və/və ya layihələrdə iştirak edən şəxslərin həyat və sağlamlıqlarının qorunması proqramlarının işlənilib hazırlanması və həyata keçirilməsi üzrə müvafiq tədbirlər görəcəklər.

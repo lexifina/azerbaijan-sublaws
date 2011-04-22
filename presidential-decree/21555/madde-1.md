@@ -1,0 +1,4 @@
+Maddə 1
+Tərəflər, qarşılıqlı faydalı əsaslarla hərəkət edərək, sıxılmış qazın çatdırılması imkanlarının müəyyən edilməsi və Ukrayna bazarına sıxılmış qazın çatdırılmasına aid olan layihələrin həyata keçirilməsi üçün zəruri hüquqi və təşkilati şərtlərlə təminatı sahəsindəki əməkdaşlığı hərtərəfli olaraq inkişaf etdirəcəklər.
+Əlavə olaraq Tərəflər, işlərin icrası üzrə müqavilələrin təsərrüfat subyektləri tərəfindən imzalanması və yerinə yetirilməsi üçün, təbii qazın nəql edilmə infrastrukturunun yaradılması, onun sıxılması və reqazifikasiyası ilə əlaqədar olan xidmətlərin göstərilməsi üçün lazımı tədbirlər görəcəklər.
+İşlərin icrasının həcm və şərtləri, xidmətlərin göstərilməsi və malların çatdırılması Tərəflərin müvafiq təsərrüfat subyektləri arasında ayrı-ayn razılaşmalarla müəyyən ediləcəkdir.

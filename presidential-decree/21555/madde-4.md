@@ -1,0 +1,2 @@
+Maddə 4
+Tərəflər, iqtisadi əməkdaşlığı inkişaf etdirəcək, habelə Azərbaycan Respublikasının qazın çatdırılması üzrə ixracat imkanlarının, həmçinin, Ukraynanın tranzit infrastrukturunun, o cümlədən öz ərazisində sıxılmış təbii qazı qəbul etmək imkanlarının inkişaf etdirilməsi məsələlərində bir-birinə qarşılıqlı dəstək verəcəklər. Bununla əlaqədar olaraq, hər iki dövlətin Hökumətləri bu istiqamətdə Tərəflərin səylərinin uyğunlaşdırılması üzrə bir sıra məsələləri ən qısa zamanda müzakirə edəcəklər.
