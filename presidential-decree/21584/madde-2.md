@@ -1,0 +1,6 @@
+Maddə 2. Məqsədlər
+1. Bu Memorandumun məqsədi əməkdaşlıq çərçivələrini təmin etməklə, qarşılıqlı anlaşmanı və ikitərəfli əlaqələri genişləndirməklə, texniki və tənzimləyici informasiya mübadiləsini gücləndirməklə, habelə tədqiqat sahəsində yardımı təmin etməklə tənzimlənən fond bazarlarının inteqrasiyasını təşviq etməkdən və investorların hüquqlarının müdafiəsindən ibarətdir.
+2. Bu Memorandum Azərbaycan Respublikası və Gürcüstanın milli qanunvericiliyinə uyğun olaraq Tərəflər arasında onların səlahiyyətləri çərçivəsində əməkdaşlığın əsasını təşkil edir.
+3. Bu Memorandumun müddəalarının tətbiqi Tərəflərin dövlətlərinin milli qanunvericiliyi və tərəfdar çıxdığı beynəlxalq müqavilələri çərçivəsində həyata keçiriləcəkdir.
+4. Tərəflər, Azərbaycan Respublikası və Gürcüstanın milli qanunvericiliyinə müvafiq olaraq, digər Tərəfi onun yurisdiksiyasına aid olan milli qanunvericiliyin pozulmasına və ya pozula biləcəyinə dair şübhə yaradan məlumatlarla təmin etmək üçün lazımi səylər görəcəklər.
+5. Tərəflər baş verən və ya ehtimal olunan böhranın qarşısının alınması üçün zəruri məlumat mübadiləsinin vacib bir amil olduğuna inanaraq, hər bir Tərəf öz yurisdiksiyasında olan bazarlarda baş verən və digər Tərəfin tənzimlənən bazarlara ziyan vura biləcək hadisələrə qarşı həssas olacaq və öz qanunvericiliyinə uyğun olaraq digər Tərəfi bu barədə xəbərdar edəcəkdir.
