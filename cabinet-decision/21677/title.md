@@ -1,0 +1,9 @@
+“Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məşğulluq xidməti orqanlarının və Azərbaycan Respublikasının Əlilləri Sosial Müdafiə Fondunun idarə aparatının yeni strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 19 fevral tarixli 29 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanının 8.2.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məşğulluq xidməti orqanlarının və Azərbaycan Respublikasının Əlilləri Sosial Müdafiə Fondunun idarə aparatının yeni strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 19 fevral tarixli 29 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 2, maddə 107; 2003-cü il, № 11, maddə 665; 2006-cı il, № 12, maddə 1167; Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 17 fevral tarixli 30 nömrəli qərarı) 1-ci hissəsi aşağıdakı redaksiyada verilsin:
+“1. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məşğulluq xidməti orqanlarının ştat vahidlərinin sayı 452, o cümlədən Dövlət Məşğulluq xidməti üzrə 54, rayon (şəhər) məşğulluq mərkəzləri üzrə 303, Naxçıvan Muxtar Respublikasının Məşğulluq Xidməti üzrə 15, onun rayon (şəhər) məşğulluq orqanları üzrə 35, Bakı Regional Tədris Mərkəzi üzrə 15, Naxçıvan Regional Tədris Mərkəzi üzrə 15, Göyçay Regional Tədris Mərkəzi üzrə 15 vahid müəyyən edilsin.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 10 may 2011-ci il
+№ 77
