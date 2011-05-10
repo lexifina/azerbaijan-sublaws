@@ -1,0 +1,15 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarının və onların struktur elementlərinin ləğv edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanının 8.2.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin aşağıda göstərilən qərarları və onların struktur elementləri ləğv edilsin:
+1.1. “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin fəaliyyətinin təşkili və sisteminin strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 15 fevral tarixli 81 nömrəli qərarının 10-cu hissəsi;
+1.2. “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin fəaliyyətinin təşkili və sisteminin strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 15 fevral tarixli 81 saylı qərarında dəyişiklik edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 8 oktyabr tarixli 538 nömrəli qərarı;
+1.3. “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzdində Dövlət Əmək Müfəttişliyinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin Fərmanının həyata keçirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 28 aprel tarixli 31 nömrəli qərarının 3-cü, 5-ci, 7-ci və 8-ci hissələri;
+1.4. “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzdində Dövlət Əmək Müfəttişliyinin Əsasnaməsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 9 fevral tarixli 20 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 2, maddə 118; 2001-ci il, № 7, maddə 512; 2003-cü il, № 4, maddə 223; 2006-cı il, № 9, maddə 830; 2008-ci il, № 2, maddə 130; 2009-cu il, № 10, maddə 857) 1-ci hissəsi;
+1.5. “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin məşğulluq xidməti orqanlarının və Azərbaycan Respublikasının Əlilləri Sosial Müdafiə Fondunun idarə aparatının yeni strukturu haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 19 fevral tarixli 29 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 2, maddə 107; 2003-cü il, № 11, maddə 665; 2006-cı il, № 12, maddə 1167; Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 17 fevral tarixli 30 nömrəli qərarı) 3-cü hissəsi;
+1.6. “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin mərkəzi aparatının strukturunun təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 13 aprel tarixli 48 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 4, maddə 297).
+2. Bu qərarın 1.1-ci və 1.2-ci bəndləri 2012-ci il 1 yanvar tarixindən qüvvəyə minir.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 10 may 2011-ci il
+№ 75
