@@ -1,0 +1,13 @@
+“Dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) və onun bölmələrinin adlarının təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 dekabr tarixli 277 nömrəli qərarında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanının 8.2.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 dekabr tarixli 277 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 12, maddə 1115; 2009-cu il, № 2, maddə 153, № 4, maddə 282, № 7, maddə 605, № 8, maddələr 674, 680, № 10, maddələr 846, 852, 856; 2010-cu il, № 1, maddə 60, № 2, maddələr 146, 161, № 10, maddələr 906, 912; Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 25 yanvar tarixli 15 nömrəli qərarı) ilə təsdiq edilmiş "Dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) və onun bölmələrinin adları"nda aşağıdakı dəyişikliklər edilsin:
+1.1. “Naxçıvan Muxtar Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Dövlət Əmək Müfəttişliyinin Aparatı” sözləri "Naxçıvan Muxtar Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Dövlət Əmək Müfəttişliyi Xidmətinin Aparatı" sözləri ilə əvəz edilsin;
+1.2. "Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin yanında, tabeliyində olan:” bölmədə:
+1.2.1. “Dövlət Əmək Müfəttişliyi, onun tabeliyində olan bölgələr üzrə dövlət əmək müfəttişlikləri” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti, onun yerli bölmələri" sözləri ilə əvəz edilsin və həmin sözlərdən sonra “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti, rayon (şəhər) məşğulluq orqanları. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Təminat Xidməti, onun yerli bölmələri” sözləri əlavə edilsin;
+1.2.2. “Rayon, şəhər əhalinin sosial müdafiəsi mərkəzləri” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin yerli bölmələri” sözləri ilə əvəz edilsin;
+1.2.3. “Bakı Şəhər Əhalinin Sosial Müdafiəsi İdarəsi” sözləri çıxarılsın.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 10 may 2011-ci il
+№ 73
