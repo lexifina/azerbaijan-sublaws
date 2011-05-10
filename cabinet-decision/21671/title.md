@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 13 aprel tarixli 70 nömrəli qərarı ilə təsdiq edilmiş “Hüquqi şəxslərin dövlət reyestrinin aparılması, istifadəsi və mühafizəsi Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikasının 2010-cu il 21 dekabr tarixli 38-IVQD nömrəli Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 fevral tarixli 1322 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 13 aprel tarixli 70 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 4, maddə 384, № 9, maddə 868, № 12, maddə 1228; 2006-cı il, № 10, maddə 902; 2008-ci il, № 9, maddə 853, № 12, maddə 1104; 2010-cu il, № 7, maddə 705) ilə təsdiq edilmiş “Hüquqi şəxslərin dövlət reyestrinin aparılması, istifadəsi və mühafizəsi Qaydaları”nın 1.1-ci bəndində “qeyri-kommersiya hüquqi şəxslərin” sözlərindən sonra “, habelə təhsil müəssisələrinin” sözləri əlavə edilsin, 1.4-cü bəndində “Qeyri-kommersiya hüquqi şəxslərinin dövlət reyestri” sözləri “Qeyri-kommersiya hüquqi şəxslərinin, habelə təhsil müəssisələrinin dövlət reyestri (bundan sonra - qeyri-kommersiya hüquqi şəxslərinin dövlət reyestri)” sözləri ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 10 may 2011-ci il
+№ 72
