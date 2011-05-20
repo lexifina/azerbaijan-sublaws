@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarı ilə təsdiq edilmiş “Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2011-ci il 4 mart tarixli 80-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 13 aprel tarixli 1423 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 3, maddə 195; 2001-ci il, № 10, maddə 663; 2003-cü il, № 6, maddə 342; 2006-cı il, № 5, maddələr 463, 472, № 9, maddə 822, № 10, maddə 902, № 11, maddə 989; 2008-ci il, № 2, maddələr 116, 125, № 8, maddə 782; 2009-cu il, № 6, maddə 491; 2010-cu il, № 8, maddə 764) ilə təsdiq edilmiş “Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında Əsasnamə"nin 1.3-cü bəndində “uçota alınması,” sözlərindən sonra “sahibinin mülki məsuliyyətinin icbari sığortasının təmin edilməsi,” sözləri əlavə edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 20 may 2011-ci il
+№ 82
