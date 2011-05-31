@@ -1,0 +1,2 @@
+Maddə 7
+Sazişin 6-cı Maddəsinin ikinci abzası aşağıdakı redaksiyada oxunsun: “Büdcənin təsdiq edilməsi yolu ilə kredit resurslarından istifadəyə nəzarət və kredit tam ödənilənədək ona əməl olunması Koordinasiya Şurasının müstəsna səlahiyyətindədir. Əvvəlki ilin 1 dekabr tarixinə kimi büdcənin təsdiq edilmədiyi təqdirdə, Borcalan Koordinasiya Şurasının həmsədrlərini əvvəlcədən məlumatlandırmaqla vəsaitlərin səmərəli istifadəsini və xərclənməsini davam etdirmək hüququna malikdir”.

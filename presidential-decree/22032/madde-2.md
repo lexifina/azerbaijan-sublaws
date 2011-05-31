@@ -1,0 +1,2 @@
+Maddə 2
+Sazişin 3-cü Maddəsinin ikinci abzası aşağıdakı redaksiyada oxunsun: “- Layihənin başa çatmasına və kreditin tam ödənilməsinə qədər qismən və ya tam özəlləşdirilməyəcək və ya ləğv olunmayacaq “Marabda-Kartsaxi Dəmir Yolu” MMC-yə (bundan sonra – “Borcalan”) Layihənin həyata keçirilməsi üzrə səlahiyyətlərin verilməsi (“Marabda-Kartsaxi Dəmir Yolu”) MMC-nin 100%-lik sahibi Gürcüstan dövlətidir);”

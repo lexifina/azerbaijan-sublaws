@@ -1,0 +1,3 @@
+Maddə 1
+Sazişin 1-ci Maddəsi aşağıdakı redaksiyada oxunsun:
+“Bu Sazişin predmeti, “Bakı-Tbilisi-Qars yeni dəmir yolu bağlantısı” layihəsinin (bundan sonra – “Layihə”) həyata keçirilməsi çərçivəsində Marabda-Axalkalaki sahəsinin inşasını, reabilitasiya-rekonstruksiyasını, Axalkalakidən Türkiyə Respublikası sərhədinə qədər olan sahənin, həmçinin müvafiq infrastruktur obyektlərinin tikintisini nəzərdə tutan, Marabda-Türkiyə Respublikasının sərhədinə qədər olan dəmir yolu sahəsinin (bundan sonra – “Sahə”) maliyyələşdirilməsi, layihələndirilməsi, tikintisi, reabilitasiya-rekonstruksiyası, həmçinin istismarının prinsip və şərtlərindən ibarətdir.”
