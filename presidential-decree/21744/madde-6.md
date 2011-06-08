@@ -1,0 +1,4 @@
+Maddə 6
+Tərəflər bu Sazişin yerinə yetirilməsi ilə bağlı əməkdaşlıq məsələlərinin idarə edilməsi məqsədilə milli əlaqələndiricilərini təyin edəcəklər. Tərəflər milli əlaqələndiricilərinin adlarını bir-birlərinə bildirəcəklər. Milli əlaqələndiricilərin dəyişdirilməsi zamanı Tərəflər bir-birlərinə yazılı bildiriş təqdim etməlidirlər.
+Tərəflərin milli əlaqələndiriciləri bu Sazişin 3-cü maddəsində göstərilən əməkdaşlıq fəaliyyətləri üzrə konkret planlar daxil edilən İşçi Proqramı işləyib hazırlayacaqlar.
+Tərəflər arasında qarşılıqlı razılaşma əsasında milli əlaqələndiricilər ətraf mühitin mühafizəsi sahəsində əməkdaşlıqları ilə bağlı görüşərək, bu Saziş çərçivəsində əməkdaşlıqlarmı və yaxud digər məsələləri müzakirə edə bilərlər. Belə görüşlərin vaxtı və yeri qarşılıqlı razılaşma əsasında təyin ediləcəkdir.

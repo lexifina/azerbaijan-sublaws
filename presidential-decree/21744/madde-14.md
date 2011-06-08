@@ -1,0 +1,2 @@
+Maddə 14
+Tərəflər səlahiyyətli orqanları və müxtəlif müəssisələri arasında mədəni irs sahəsində (abidələrin və mədəni irsə aid sərvətlərin qorunması və bərpası), o cümlədən qeyri-maddi mədəni irs (diyarşünaslıq, folklor və sənətkarlıq) və hər iki ölkənin muzeyləri arasında ikitərəfli münasibətlərin yaradılması və sərgilərin mübadiləsinin həyata keçirilməsi sahəsində sıx əməkdaşlığı dəstəkləyəcəklər.
