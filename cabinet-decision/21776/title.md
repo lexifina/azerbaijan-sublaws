@@ -1,0 +1,11 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 41 nömrəli qərarı ilə təsdiq edilmiş "Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə"də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə dəyişikliklər və əlavələr edilməsi haqqında” Azərbaycan Respublikasının 2011-ci il 11 fevral tarixli 66-IVQD nömrəli Qanununun tətbiq edilməsi və “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 29 avqust tarixli 389 nömrəli Fərmanında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 3 mart tarixli 393 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 41 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 3, maddə 197; 2003-cü il, № 6, maddə 342; 2006-cı il, № 9, maddə 822, № 11, maddə 989; 2008-ci il, № 2, maddələr 116, 125, № 9, maddə 853, № 10, maddə 928; 2009-cu il, № 6, maddə 491; 2010-cu il, № 8, maddə 764) ilə təsdiq edilmiş “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 2.13-cü bəndi aşağıdakı redaksiyada verilsin:
+“Nəqliyyat vasitəsini idarəetmə hüququnun məhdudlaşdırılması müddəti qurtardıqda, sürücülük vəsiqəsi aşağıdakı qaydada qaytarılır:
+nəqliyyat vasitəsini idarəetmə hüququ bir ildən çox müddətə məhdudlaşdırılmış şəxslərə nəqliyyat vasitəsini idarəetmə vərdişləri üzrə təcrübi imtahanı müvəffəqiyyətlə verdiyi gün;
+nəqliyyat vasitəsini idarəetmə hüququ bir il və daha az müddətə məhdudlaşdırılmış şəxslərə imtahansız, həmin müddət bitdiyi gün.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 9 iyun 2011-ci il
+№ 93
