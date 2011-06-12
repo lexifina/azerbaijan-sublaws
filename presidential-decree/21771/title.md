@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 2002-ci il 2 sentyabr tarixli 782 nömrəli Fərmanına 2 nömrəli Əlavə - “Xüsusi razılıq (lisenziya) tələb olunan fəaliyyət növlərinin siyahısı və həmin fəaliyyət növlərinə xüsusi razılıq (lisenziya) verilməsinə görə ödənilən dövlət rüsumunun məbləğləri”ndə dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2002-ci il 2 sentyabr tarixli 782 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 9, maddə 555; 2003-cü il, № 3, maddə 153, № 10, maddə 570; 2005-ci il, № 2, maddə 69, № 4, maddələr 301, 307, № 8, maddə 721, № 10, maddə 919, № 12, maddələr 1104, 1117; 2006-cı il, № 7, maddə 591, № 9, maddə 743, № 11, maddə 945, № 12, maddə 1057; 2007-ci il, № 6, maddə 618, № 8, maddələr 759, 765, № 10, maddə 943, № 11, maddələr 1098, 1106; 2008-ci il, № 8, maddə 718, № 9, maddə 799, № 11, maddə 969, № 12, maddə 1059; 2009-cu il, № 2, maddə 64, № 3, maddə 163, № 8, maddələr 619, 621, № 10, maddə 785, № 11, maddə 884; 2010-cu il, № 2, maddə 80, № 3, maddə 180, № 9, maddə 776, № 12, maddə 1061; 2011-ci il, № 2, maddə 85, № 4, maddə 288) 2 nömrəli Əlavə - “Xüsusi razılıq (lisenziya) tələb olunan fəaliyyət növlərinin siyahısı və həmin fəaliyyət növlərinə xüsusi razılıq (lisenziya) verilməsinə görə ödənilən dövlət rüsumunun məbləğləri”nin 13-cü hissəsinin “Lisenziya verən icra hakimiyyəti orqanı” sütununda “Nəqliyyat Nazirliyi” sözləri “Dövlət Dəniz Administrasiyası” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 iyun 2011-ci il
+№ 436
