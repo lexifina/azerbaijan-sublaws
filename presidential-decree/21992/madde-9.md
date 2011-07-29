@@ -1,0 +1,3 @@
+Maddə 9
+Göndərən Tərəf nümayəndə heyətinin, incəsənət qrupunun və sərgini müşayiət edən şəxslərin, həmçinin səhnə və sərgi əşyalarının Qəbul edən Tərəfin paytaxtına qədər yol, yük və sığorta xərclərini öz öhdəsinə götürür, reklam materialları və kataloqlarla təmin edir.
+Qəbul edən Tərəf öz ərazisində yük və səhnə əşyalarının daşınması, sığorta xərclərini və təhlükəsizliyi təmin edir, reklamı və ekspozisiyanın quraşdırılma və sökülməsini təşkil edir, nümayəndə heyətinin Üzvləri və sərgini müşayiət edən şəxslərin mehmanxana, yemək və nəqliyyat xərclərini ödəyir, onları tərcüməçilər ilə təmin edir, zəruri hallarda təcili tibbi yardımla təmin edir.
