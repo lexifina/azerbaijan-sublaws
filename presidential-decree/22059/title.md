@@ -1,0 +1,16 @@
+“Azərbaycan Respublikasının Mülki Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2011-ci il 10 iyun tarixli 159- IVQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 386 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Mülki Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2011-ci il 10 iyun tarixli 159-IVQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti üç ay müddətində:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Mülki Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. vəsiyyətnamələrin saxlanmağa (depozitə) qəbul edilməsi prosedurunun təkmilləşdirilməsi məqsədi ilə notariat hərəkətlərinin aparılması qaydasını müəyyənləşdirən Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarında Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müvafiq dəyişikliklər etsin;
+1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi normativ xarakterli aktların “Azərbaycan Respublikasının Mülki Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı tədbirlər görsün.
+3. “Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 386 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 8 (III kitab), maddə 609; 2001, № 10, maddə 640; 2003, № 8, maddə 435, № 10, maddə 552; 2004, № 6, maddə 435; 2005, № 2, maddə 64, № 5, maddə 403; 2006, № 7, maddə 590, № 12, maddə 1034; 2007, № 3, maddə 228, № 6, maddə 606, № 11, maddə 1110, № 12, maddə 1246; 2008, № 6, maddə 493; 2009, № 3, maddə 163, № 5, maddə 324; 2010, № 7, maddə 610) 3-cü hissəsinə aşağıdakı məzmunda on ikinci bənd əlavə edilsin:
+“həmin Məcəllənin 1179.2-ci maddəsində “müvafiq icra hakimiyyəti orqanları” dedikdə rayon, şəhər, şəhər rayonu icra hakimiyyətinin nümayəndələri nəzərdə tutulur.”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 8 avqust 2011-ci il
+№ 491
