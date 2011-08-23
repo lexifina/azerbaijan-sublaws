@@ -1,0 +1,9 @@
+“Özəlləşdirilən dövlət müəssisə və obyektlərinin, habelə hüquqi və fiziki şəxslər tərəfindən inşa edilmiş müəssisə və obyektlərin yerləşdiyi dövlət torpaq sahələrinin normativ qiyməti haqqında Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 27 aprel tarixli 93 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına və sərəncamlarına dəyişikliklər və əlavələr edilməsi və “Azərbaycan Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin bəzi məsələləri haqqında” 2005-ci il 26 oktyabr tarixli 1065 nömrəli Sərəncamının qüvvədən düşmüş hesab edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 2 iyul tarixli 291 nömrəli Fərmanının 13-cü və 19-cu bəndlərinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 27 aprel tarixli 93 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 4, maddə 301, № 7, maddə 477; 2000, № 5, maddə 369, № 7, maddə 560; 2008, № 5, maddələr 432, 443, № 10, maddə 937; 2009, № 10, maddə 846) ilə təsdiq edilmiş “Özəlləşdirilən dövlət müəssisə və obyektlərinin, habelə hüquqi və fiziki şəxslər tərəfindən inşa edilmiş müəssisə və obyektlərin yerləşdiyi dövlət torpaq sahələrinin normativ qiyməti haqqında Əsasnamə”nin 8-ci hissəsinə aşağıdakı məzmunda üçüncü abzas əlavə edilsin:
+“Dövlət müəssisə, idarə və təşkilatlarının istifadəsində olan və ya dövlət obyektlərinin tikintisi layihələşdirilmiş, habelə üzərində hüquqi və fiziki şəxslər tərəfindən inşa edilmiş müəssisə və obyektlərin yerləşdiyi dövlətə məxsus torpaqların icarə haqqı bu Əsasnaməyə uyğun müəyyən edilir.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 23 avqust 2011-ci il
+№ 140
