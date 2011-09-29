@@ -1,0 +1,9 @@
+“Ətraf mühitin mühafizəsi üzrə dövlət fondu haqqında Əsasnamə”, “Ekoloji auditor fəaliyyətinin aparılması Qaydaları” və “Dövlət ekoloji ekspertizasının maliyyələşdirilməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 22 fevral tarixli 41 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin ətraf mühitin mühafizəsinə dövlət nəzarətini həyata keçirən və ətraf mühitdən istifadənin tənzimlənməsi sahəsində çalışan əməkdaşlarının sosial müdafiəsinin gücləndirilməsi ilə əlaqədar bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 1 iyul tarixli 461 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 22 fevral tarixli 41 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, №2, maddə 119; 2002, № 7, maddə 451, № 11, maddə 675; 2003, № 4, maddə 215; 2004, № 9, maddə 745; 2005, № 1, maddə 49, № 7, maddə 667; 2008, № 9, maddə 856) ilə təsdiq edilmiş “Ətraf mühitin mühafizəsi üzrə dövlət fondu haqqında Əsasnamə”yə aşağıdakı məzmunda 7-1-ci hissə əlavə edilsin:
+“7-1. “Ətraf mühitin mühafizəsi haqqında” Azərbaycan Respublikası Qanununun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən ödənilən cərimələrdən daxil olan vəsaitin 25 faizindən Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin ətraf mühitin mühafizəsinə dövlət nəzarətini həyata keçirən və ətraf mühitdən istifadənin tənzimlənməsi sahəsində çalışan əməkdaşlarının aylıq vəzifə maaşlarına əlavənin verilməsi üçün istifadə edilir.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 29 sentyabr 2011-ci il
+№ 157
