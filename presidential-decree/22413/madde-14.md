@@ -1,0 +1,6 @@
+Maddə 14
+1. Bu Proqram çərçivəsində həyata keçirilən sənətçi qrupların mübadiləsi, səfərlərin qrafiki və gündəlikləri və onların maliyyə şərtləri cəlb olunmuş qurumlar arasında fərdi şəkildə razılaşdırılacaqdır. Bu barədə digər qərar verilmədikdə, mübadilə aşağıda sadalanmış şərtlərə uyğun olacaqdır:
+1) göndərən Tərəf sənətçi qrupların üzvlərinin yol xərcləri ilə birgə səhnə elementlərinin, kostyumların, avadanlığın və musiqi alətlərinin daşınma (gediş-gəliş) xərclərini ödəyəcək;
+2) qəbul edən Tərəf yaşayış və yemək xərclərini ödəyəcəkdir.
+2. Mübadilə iştirakçılarının (təcrübə keçmək və tədqiqat səfərləri də daxil olmaqla) yol, yaşayış və yemək xərcləri ilə bağlı məsələlər müvafiq qurumlar arasında işçi qaydada hər bir hal üçün məxsusi olaraq razılaşdırılacaqdır.
+3. Proqram çərçivəsində digər Tərəfin ərazisində qaldığı müddətdə mübadilədə iştirak edən fərdlərlə bağlı fövqəladə hal baş verərsə, qəbul edən Tərəf onları tibbi yardımla təmin edəcəkdir. Göndərən Tərəf əmin olmalıdır ki, mübadilədə iştirak edən fərdlərin qəbul edən Tərəfin ölkəsində qüvvədə olan qanunvericiliyində nəzərdə tutulmuş meyarlara uyğun olan, qəfil xəstəlik və bədbəxt hadisə zamanı zəruri yardım xərclərini ödəyən və həmçinin vətəndaşı olduğu ölkəyə tibbi nəqliyyat xərclərini ödəyən sığortası (polisi) vardır.
