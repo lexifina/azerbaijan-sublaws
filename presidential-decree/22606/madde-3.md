@@ -1,0 +1,3 @@
+Maddə 3
+İki ölkənin səhiyyə sistemlərinə, onların işləmə mexanizminə dair qarşılıqlı biliklərə nail olmaq, habelə səhiyyə işçilərinin və tədqiqat aparan işçilərin təlimatlandırılmasını təkmilləşdirmək məqsədilə Tərəflər ekspertlərdən ibarət nümayəndə heyətlərinin prioritet sayılan mövzular üzrə təlim səfərlərini təşkil edəcək.
+Qarşılıqlı razılaşma yolu ilə təyin olunmuş tarixdən 30 gün əvvəl, hər Tərəf digər Tərəfə öz ekspertlərinin adı, vəzifəsi və ixtisasına, habelə təklif olunan təlim səfərlərinin mövzularına dair məlumat göndərəcək. Gəliş tarixi, habelə səyahət marşrutu göndərən Tərəfdən qəbul edən Tərəfə ən azı 15 gün əvvəl bildiriləcək.

@@ -1,0 +1,3 @@
+Maddə 8
+Hazırkı Anlaşma Memorandumundan irəli gələn fəaliyyətlər Tərəflərin müvafiq büdcəsi hesabına və onların dövlətlərinin qanunvericiliklərinə və tərəfdar çıxdıqları beynəlxalq müqavilələrinə uyğun olaraq həyata keçiriləcək.
+Bu Memorandumun 2-ci və 7-ci Maddələrinin müddəalarına əsasən ekspert səfəri zamanı göndərən Tərəf iki paytaxt şəhəri arasında hər iki istiqamətdə (gediş-gəliş) səyahət xərclərini ödəyəcək. Qəbul edən Tərəf səfər müddətində yemək, mənzil və daxili səyahət xərclərini qarşılayacaq. Xəstəxanalar, ixtisaslaşmış tibb müəssisələri və tibbi tədqiqat və təlim müəssisələri arasında birbaşa əməkdaşlıq çərçivəsində xaricə səfər edən ekspertlər üçün səfər xərcləri Tərəflərin razılaşması əsasında həyata keçiriləcək.
