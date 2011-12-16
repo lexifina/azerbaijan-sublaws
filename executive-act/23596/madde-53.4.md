@@ -1,0 +1,1 @@
+Maddə 53.4. Bu şəhadətnamənin kimin adına verilməsindən asılı olmayaraq, …burada qeyd olunan avtonəqliyyat vasitəsini qanuni əsaslarla istifadə edən istənilən şəxs üçüncü şəxslər qarşısında mülki məsuliyyətinə görə əmlak mənafeyi sığortalanmış sığorta olunan hesab edilir.

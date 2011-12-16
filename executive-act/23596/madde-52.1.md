@@ -1,0 +1,1 @@
+Maddə 52.1. Avtonəqliyyat vasitəsinin Azərbaycan Respublikasının ərazisində istifadəsi nəticəsində zərərçəkən üçüncü şəxslərin sağlamlığına və (və ya) əmlakına dəymiş zərərin əvəzinin ödənilməsi üzrə mülki məsuliyyətin yaranması faktının – sığorta risklərinin baş verməsi sığorta hadisəsi hesab olunur.

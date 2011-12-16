@@ -1,0 +1,1 @@
+Maddə 45.2. Bu şəhadətnamənin kimin adına verilməsindən asılı olmayaraq, burada qeyd olunan əmlakı qanuni əsaslarla istifadə edən və ya onun ərazisində belə əsaslarla fəaliyyət göstərən istənilən şəxs üçüncü şəxslər qarşısında mülki məsuliyyətinə görə əmlak mənafeyi sığortalanmış sığorta olunan hesab edilir.

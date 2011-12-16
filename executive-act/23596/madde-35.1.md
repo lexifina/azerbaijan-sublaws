@@ -1,0 +1,1 @@
+Maddə 35.1. Daşınmaz əmlakın icbari sığortası daşınmaz əmlakın yanğın və ya digər hadisələr nəticəsində zədələnməsi, məhv olması, yaxud hər hansı formada itkisi ilə bağlı dəyən zərərin əvəzinin ödənilməsi məqsədi ilə tətbiq edilir.

@@ -1,0 +1,1 @@
+Maddə 5.3. Mülkiyyətində daşınmaz əmlak olan və ya ona faktiki sahibliyi həyata keçirən şəxs həmin əmlakla bağlı icbari sığorta müqaviləsi bağlamaq üçün daşınmaz əmlakın icbari sığorta növünün aparılmasına icazəsi olan hər hansı sığortaçını seçməkdə sərbəstdirlər.
