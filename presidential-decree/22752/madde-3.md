@@ -1,0 +1,2 @@
+Maddə 3
+Tərəflər Sumqayıt şəhərinin (Azərbaycan Respublikası) və Stavropol diyarının Nevinnomıssk şəhərinin (Rusiya Federasiyası) ərazilərində yerləşən müəssisələr və təşkilatlar (bundan sonra - təsərrüfat subyektləri) arasında ticarət-iqtisadi və təsərrüfat əlaqələrinin yaradılması, qorunması və genişləndirilməsi üçün əlverişli şəraitin yaradılmasına, təsərrüfat subyektləri arasında birbaşa müqavilələr (kontraktlar) əsasında texniki-istehsal təyinatlı əmtəələrin, kənd təsərrüfatı məhsullarının qarşılıqlı tədarükünün həyata keçirilməsinə köməklik göstərəcəklər.
