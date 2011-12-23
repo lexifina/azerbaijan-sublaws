@@ -1,0 +1,2 @@
+Maddə 4
+Regional və beynəlxalq təhlükəsizlik və sabitliyin möhkəmlənməsinə hərtərəfli yardım edəcəklərinə hazırlıqlarını təsdiq edərək, Tərəflər beynəlxalq təşkilatlar çərçivəsində, o cümlədən Birləşmiş Millətlər Təşkilatı, Avropada Təhlükəsizlik və Əməkdaşlıq Təşkilatı, Asiyada Qarşılıqlı Fəaliyyət və Etimad Tədbirləri Müşavirəsi, İslam Əməkdaşlığı Təşkilatı, Türkdilli Dövlətlərin Əməkdaşlıq Şurası və s. əməkdaşlığın daha da dərinləşməsi və fəallaşmasının vacibliyini vurğulayır.
