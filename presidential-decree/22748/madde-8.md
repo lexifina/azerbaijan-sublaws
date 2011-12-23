@@ -1,0 +1,4 @@
+Maddə 8
+“Azərbaycan Respublikasının Hökuməti və Avstriya Federal Hökuməti arasında ikitərəfli ticarət və iqtisadi əlaqələr haqqında saziş” (13 noyabr 1998-ci il tarixində imzalanmışdır) çərçivəsində, bu Anlaşma Memorandumu əsasında yaradılacaq Birgə İşçi Qrup mütəmadi olaraq illik əsasda, hər iki tərəfdən nümayəndələr, infrastruktur operatorları və layihə əlaqələndiricilərinin iştirakı ilə toplanacaq, problemlər, mübahisələr və onların həll yollarını müzakirə edəcəkdir.
+Birgə İşçi Qrup təsbit edilmiş əməkdaşlıq sahələri üzrə ticari əsasda konkret layihələri müəyyən edəcək və onları bu Anlaşma Memorandumunun tərkib hissəsini təşkil edən layihə siyahısında sıralayacaq.
+Layihələr ikitərəfli əməkdaşlıqdan asılı olacaq. Tərəflər onlarla müvafiq infrastruktur sənayesi arasında əlaqələri təmin edəcək layihə əlaqələndiricilərini təyin edəcək.
