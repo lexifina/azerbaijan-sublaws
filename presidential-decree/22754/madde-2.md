@@ -1,0 +1,2 @@
+Maddə 2
+1-ci maddədə qeyd olunan məsləhətləşmələr Azərbaycan Respublikası və Ekvador Respublikasının Xarici İşlər Nazirlikləri arasında xarici işlər nazirinin müavini səviyyəsində, və ya Tərəflər arzu edərlərsə Beynəlxalq Təşkilatlar yanında Daimi Nümayəndəliklər arasında və ya Beynəlxalq Konfranslar zamanı keçiriləcəkdir. Hər toplantının tarix və gündəliyi ümumi razılıqla, diplomatik yolla müəyyən ediləcəkdir.
