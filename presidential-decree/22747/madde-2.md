@@ -1,0 +1,2 @@
+Maddə 2
+Tərəflər Azərbaycan Respublikasının qanunvericiliyinə və Rusiya Federasiyasının qanunvericiliyinə uyğun aşağıdakı sahələrdə əməkdaşlıq edir: qarşılıqlı faydalı ticarət-iqtisadi əlaqələrin, sənaye və aqrar-sənaye kompleksin inkişafı, informasiya mübadiləsinin təkmilləşdirilməsi, elm və yüksək texnologiyaların inkişafı, elmi-tədqiqat və təcrübə konstruktor işləri, arxitektura və inşaat, mədəniyyət, turizm, idman, təhsilin inkişafı, eləcə də uşaq və qadınların hüquqlarının müdafiəsinin təmin edilməsi.

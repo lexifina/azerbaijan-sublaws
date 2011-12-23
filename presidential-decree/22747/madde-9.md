@@ -1,0 +1,2 @@
+Maddə 9
+Tərəflər mədəniyyət, ədəbiyyat və incəsənət sahələrində əlaqələri genişləndirir və dərinləşdirir, mədəniyyət müəssisələri arasında əməkdaşlığın inkişafına, Azərbaycan Respublikasının və Dağıstan Respublikasının (Rusiya Federasiyası) peşəkar, özfəaliyyət və uşaq kollektivlərinin onların ərazilərində keçirilən festivallarda, baxışlarda, xalq yaradıcılığı müsabiqələrində, incəsənət sərgilərində iştirakına, konsert qastrollarının və bədii ədəbiyyatın mübadiləsinə yardım edirlər.
