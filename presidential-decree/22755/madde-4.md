@@ -1,0 +1,3 @@
+Maddə 4
+Bu Saziş əsasında həyata keçirilən birgə layihələrin konkret formaları və ölçüləri Azərbaycan Respublikasının və Həştərxan vilayətinin (Rusiya Federasiyası) təsərrüfat subyektləri arasında mülkiyyət formalarından asılı olmayaraq bağlanılan müqavilələrlə müəyyən edilir.
+Tərəflər öz səlahiyyətləri çərçivəsində dövlət sirri hesab edilən məlumat istisna olmaqla ticarət-iqtisadi əlaqələrin müxtəlif istiqamətlərində, xammal, komplektləşdiricilər, hazır məhsullara tələbat və maddi vəsaitlərin tədarük imkanları üzrə məlumat mübadiləsini aparır, həmçinin müəssisə və təşkilatların Tərəflərin keçirdiyi yarmarkalarda, sərgilərdə, auksionlarda və təqdimatlarda iştirakı üçün şəraiti təmin edirlər.
