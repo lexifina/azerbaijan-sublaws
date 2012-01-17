@@ -1,0 +1,14 @@
+“Xüsusi təyinatlı yaşayış sahələrinin kirayə müqaviləsinin forması”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 80 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin 7-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Azərbaycan Respublikasının Ədliyyə Nazirliyi ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 aprel tarixli 80 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 4, maddə 370) ilə təsdiq edilmiş “Xüsusi təyinatlı yaşayış sahələrinin kirayə müqaviləsinin forması”nda aşağıdakı dəyişikliklər edilsin:
+1.1. 1.1-ci bənddə “haqqı ödənilməklə” sözlərindən, 2.1-ci bənddə “hüququ vardır” sözlərindən, 2.4.8-ci yarımbənddə “ödəmək” sözündən, 3.1-ci və 3.2-ci bəndlərdə “ödəməlidir” sözündən, 3.3-cü bənddə “məlumatlandırmalıdır” sözündən, 5.4.2-ci yarımbənddə “ödəmədikdə” sözündən sonra “(müvafiq dövlət proqramları və ya tədbirlərinin icrası və yardım layihələri əsasında müvəqqəti məskunlaşdırılmış məcburi köçkünlər istisna olmaqla)” sözləri əlavə edilsin;
+1.2. aşağıdakı məzmunda 5.7-ci bənd əlavə edilsin:
+“5.7. Kirayəçi müvafiq dövlət proqramları və ya tədbirlərinin icrası və yardım layihələri əsasında müvəqqəti məskunlaşdırılmış məcburi köçkün olduqda, aşağıdakı hallarda xüsusi təyinatlı yaşayış sahəsinin kirayə müqaviləsi Kirayəyə verənin tələbi ilə məhkəmə qaydasında ləğv edilə bilər:
+5.7.1. Kirayəçi və ailə üzvləri (Kirayəçi ilə birgə yaşayan arvadı (əri), uşaqları və valideynləri, habelə Kirayəçi tərəfindən yaşayış sahəsinə köçürülmüş və onunla birgə təsərrüfat aparan digər qohumlar və əmək qabiliyyəti olmayan Kirayəçinin himayəsində olanlar, müstəsna hallarda məhkəmə qaydasında Kirayəçinin ailə üzvləri hesab edilən digər şəxslər) yaşayış sahəsində fasiləsiz olaraq 3 aydan artıq müddətdə üzrlü səbəb olmadan yaşamadıqda;
+5.7.2. Kirayəçi və ailə üzvləri (Kirayəçi ilə birgə yaşayan arvadı (əri), uşaqları və valideynləri, habelə Kirayəçi tərəfindən yaşayış sahəsinə köçürülmüş və onunla birgə təsərrüfat aparan digər qohumlar və əmək qabiliyyəti olmayan Kirayəçinin himayəsində olanlar, müstəsna hallarda məhkəmə qaydasında Kirayəçinin ailə üzvləri hesab edilən digər şəxslər) yaşayış sahəsindən əsas yaşayış yeri kimi istifadə etmədikdə;
+5.7.3. Kirayəçi və ailə üzvləri mənzil qanunvericiliyinə və ya mülki hüquqi əqdlərə əsasən şəxsi vəsaiti hesabına (ayrı təsərrüfatın yaranması istisna olmaqla) ayrıca yaşayış sahəsi əldə etdikdə.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 17 yanvar 2012-ci il
+№ 8
