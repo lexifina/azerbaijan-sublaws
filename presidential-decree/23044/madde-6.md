@@ -1,0 +1,2 @@
+Maddə 6
+Əməkdaşlıq fəaliyyətinin maliyyələşdirilməsi Tərəflərin qarşılıqlı razılaşması əsasında həyata keçiriləcəkdir.
