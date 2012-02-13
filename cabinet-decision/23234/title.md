@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 15 sentyabr tarixli 189 nömrəli qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası üzrə ödəmələrin və əmək qabiliyyətini müvəqqəti itirmiş işçilərə sığortaedənin vəsaiti hesabına ödənilən müavinətin hesablanması və ödənilməsi haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Sosial sığorta haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2011-ci il 30 sentyabr tarixli 208-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 26 oktyabr tarixli 1800 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 15 sentyabr tarixli 189 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 596; 2000, № 10, maddə 764; 2001, № 3, maddə 214; 2003, № 6, maddə 342; 2005, № 7, maddə 661, № 9, maddələr 857, 858, № 12, maddə 1244; 2006, № 1, maddə 58, № 3, maddə 291, № 4, maddə 370, № 9, maddələr 819, 821, № 10, maddələr 902, 903; 2007, № 2, maddələr 185, 188, № 5, maddə 544; 2008, № 2, maddələr 114, 129, 130, № 9, maddə 853; 2009, № 10, maddə 857; 2010, № 3, maddələr 263, 264, № 8, maddə 763, № 12, maddə 1123; 2011, № 5, maddə 449, № 7, maddə 742) ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası üzrə ödəmələrin və əmək qabiliyyətini müvəqqəti itirmiş işçilərə sığortaedənin vəsaiti hesabına ödənilən müavinətin hesablanması və ödənilməsi haqqında Əsasnamə”nin 2-ci hissəsinə aşağıdakı məzmunda doqquzuncu abzas əlavə edilsin:
+“işsizlik müavinəti.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 13 fevral 2012-ci il
+№ 35
