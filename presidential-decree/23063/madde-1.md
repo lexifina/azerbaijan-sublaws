@@ -1,0 +1,3 @@
+Maddə 1. Məqsəd
+1.1. Layihə Abşeron yarımadası sakinləri üçün təhlükəsiz və təmiz su təminatının həyata keçirilməsi ilə Azərbaycan Respublikasının iqlim dəyişikliyinə uyğunlaşa bilmə potensialının yaxşılaşdırılmasına, həmçinin çirkab sularının təmizlənməsi və yenidən istifadəsini təmin etməklə yarımadanın ətraf mühit şərtlərinin yaxşılaşdırılmasına töhfə verəcəkdir.
+1.2. Çirkab sularını təmizlənməsi qurğusunun təmin edilməsi vasitəsilə Layihə eyni zamanda, Azərbaycan hökumətinin alternativ su resurslarının inkişaf etdirilməsinə yönəlmiş fəaliyyətinə dəstək verəcəkdir. Bu da öz növbəsində Azərbaycan Respublikasında yaşıllaşma prosesini sürətləndirə bilər.
