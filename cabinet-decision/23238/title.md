@@ -1,0 +1,8 @@
+“Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında Əsasnamənin və Nəqliyyat vasitəsinin özgəninkiləşdirilməsi və girov qoyulması qaydasının təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2011-ci il 15 noyabr tarixli 245-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 22 dekabr tarixli 1916 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 3, maddə 195; 2001, № 10, maddə 663; 2003, № 6, maddə 342; 2006, № 5, maddələr 463, 472, № 9, maddə 822, № 10, maddə 902, № 11, maddə 989; 2008, № 2, maddələr 116, 125, № 8, maddə 782; 2009, № 6, maddə 491; 2010, № 8, maddə 764; 2011, № 5, maddə 454) ilə təsdiq edilmiş “Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında Əsasnamə”nin 2.8-ci bəndinin 4-cü yarımbəndində “rüsumların” sözündən sonra “(nəqliyyat vasitələrinin təkrar qeydiyyatı istisna olmaqla)” sözləri əlavə edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 21 fevral 2012-ci il
+№ 41
