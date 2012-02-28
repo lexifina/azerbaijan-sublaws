@@ -1,0 +1,3 @@
+Maddə 11
+Tərəflər Serbiya Respublikasında “Magistral Yol E-763”, “Dəhliz 11” adlı layihənin müəyyən hissəsinin icrasında əməkdaşlıq etməyə dair razılığa gəlirlər. Bu layihənin Lyiq-Bolykovac, Bolykovac-Takovo və Takovo-Prelyina partiyalarından ibarət Lyiqdən Prelyinayadək olan hissəsinin tikintisi Tərəflər arasında daha sonra yazılı formada razılaşdırılacaq şəkildə və şərtlərlə Azərbaycan Respublikası tərəfindən maliyyələşdirilməsi nəzərdə tutulmuşdur.
+Tərəflər Azərbaycan Respublikası və Serbiya Respublikası şirkətlərinin Tərəflər arasında razılaşdırılacaq şəkildə sözügedən layihənin icrasına cəlb ediləcəyinə və baş podratçının Azərbaycan Respublikasına məxsus hüquqi şəxsin olacağına dair razılığa gəlirlər.

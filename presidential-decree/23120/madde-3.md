@@ -1,0 +1,2 @@
+Maddə 3
+Bu Sazişlə nəzərdə tutulan fəaliyyət, hər iki ölkənin dövlət qurumlarının razılığı ilə resurslardan istifadə üzrə fəaliyyət planlarını və prosedurlarını hazırlamalı olan və digər qarşılıqlı maraq kəsb edən məsələləri həll etməli olan hər iki Tərəfin əlaqədar təşkilatları, qurumları və şirkətləri tərəfindən hazırlanacaq sazişlərə, kontraktlara, proqramlara və ya layihələrə qoşulma yolu ilə həyata keçirilir.
