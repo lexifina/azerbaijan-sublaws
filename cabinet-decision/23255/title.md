@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası ərazisində dövlət mühafizəsinə götürülmüş daşınmaz tarix və mədəniyyət abidələrinin əhəmiyyət dərəcələrinə görə bölgüsünün təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 2 avqust tarixli 132 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Gədəbəy rayonunun bəzi ərazi vahidlərinin adlarının dəyişdirilməsi haqqında” Azərbaycan Respublikasının 2011-ci il 25 oktyabr tarixli 223-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 22 dekabr tarixli 1913 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 2 avqust tarixli 132 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 8, maddə 555; 2005, № 11, maddə 1065; 2006, № 12, maddə 1161; 2007, № 7, maddələr 737, 738; 2008, № 1, maddə 36, № 2, maddə 104, № 6, maddələr 582, 584, 586, № 7, maddələr 680, 681, 682; 2009, № 7, maddə 609, № 10, maddə 848; 2010, № 6, maddə 566, № 7, maddə 704, № 8, maddə 760) ilə təsdiq edilmiş 2 nömrəli əlavə - “Ölkə əhəmiyyətli daşınmaz tarix və mədəniyyət abidələrinin siyahısı”nın “Arxeoloji abidələr” bölməsinin “Gədəbəy rayonu” hissəsinin “Yerləşdiyi ünvan” sütununun 1005-ci və 1006-cı bəndlərində “Əliismayıllı” sözü “Alnabat” sözü ilə, 1029-cu bəndində isə “Rüstəm Əliyev” sözləri “Miskinli” sözü ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 15 mart 2012-ci il
+№ 67
