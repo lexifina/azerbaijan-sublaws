@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər gənclərlə iş üzrə dövlət orqanlarının, milli və regional gənclər birliklərinin xətti ilə gənclərlə iş sahəsində bərabərhüquqlu və qarşılıqlı faydalı əməkdaşlığın möhkəmləndirilməsinə və inkişafına öz səlahiyyətləri çərçivəsində və milli qanunvericiliyə uyğun hərtərəfli kömək edirlər, gənclər əməkdaşlığının intensivləşdirilməsinə yönəlmiş təşəbbüslərini, gənclərin mədəni irslə tanışlığını, onların gənclərlə iş sahəsində layihə və proqramların həyata keçirilməsində iştirakını fəal şəkildə dəstəkləyirlər.
