@@ -1,0 +1,4 @@
+Maddə 5
+Beynəlxalq əməkdaşlıq və üçüncü bazarlara çıxış
+Tərəflər öz milli qanunvericiliklərinə uyğun olaraq, mina problemləri olan dövlətlər, onların bu problemlə məşğul olan hökumət orqanları və minalara qarşı fəaliyyət üzrə təşkilatlar arasında minalara qarşı fəaliyyət və minalardan təmizləmə sahəsində beynəlxalq əməkdaşlıq fəaliyyətlərində aidiyyəti üzrə birgə çıxış etmək və əməkdaşlıq etmək barədə razılığa gəlirlər.
+Bu mənada beynəlxalq əməkdaşlıq təcrübə və məlumat mübadiləsi, birgə təlim və qeyd olunan fəaliyyətlərin əlaqələndirilməsi, eləcə də Tərəflərin bütün dünya bazarlarında və xüsusilə, mina problemləri olan dövlətlərdə birgə iştirakı kimi fəaliyyətləri əhatə edir. Belə əməkdaşlıq Tərəflərin regiondaxili və beynəlxalq səviyyələrdə malik olduqları texnologiya, təcrübə və imkanların ixracına əsaslanır.
