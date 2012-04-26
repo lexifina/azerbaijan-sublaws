@@ -1,0 +1,2 @@
+Maddə 4
+Tərəflər sənaye və energetika sahəsində fəaliyyət göstərən təsərrüfat subyektləri arasında birbaşa əlaqələrin qurulmasında və qeyd olunan sahələrin və Tərəflərin zəruri hesab etdikləri digər sahələrin inkişafında əməkdaşlıq mühitinin yaradılması məqsədi ilə sənaye və energetika sahəsində təlim və inkişaf proqramları üçün birgə seminarların, konfransların, forumların təşkil edilməsini dəstəkləyəcəklər.

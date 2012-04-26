@@ -1,0 +1,2 @@
+Maddə 2
+Tərəflər müvafiq daxili qanunvericiliyə tam uyğun olaraq neft və qaz yataqlarının kəşfiyyatı, işlənilməsi, hasilatı, emalı, nəqli, paylanması və həmçinin elektrik və istilik enerjisinin istehsalı, nəqli və paylanması sahələri üzrə birgə elmi-texniki araşdırmaların aparılması və bu sahə üzrə mütəxəssislərin hazırlanması və onların ixtisaslarının artırılması üçün əlverişli şəraitin yaradılmasını dəstəkləyəcəklər.
