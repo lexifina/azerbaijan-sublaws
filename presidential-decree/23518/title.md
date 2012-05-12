@@ -1,0 +1,16 @@
+“İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2012-ci il 20 aprel tarixli 323-IVQD nömrəli Qanununun tətbiqi və "İnformasiya əldə etmək haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 dekabr tarixli 326 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2012-ci il 20 aprel tarixli 323-IVQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. üç ay müddətində:
+1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlasın və Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.1.3. “İnformasiya əldə etmək haqqında” Azərbaycan Respublikası Qanununun 26.4-cü maddəsinə uyğun olaraq, haqq ödənilməklə göstərilən informasiya xidmətlərinin siyahısını, informasiyanın hazırlanıb təqdim olunmasına görə ödəniş qaydalarını, informasiyanın haqqı qabaqcadan ödənilməklə təqdim edilmə hallarını, ödəniş zamanı edilə biləcək güzəştin şərtlərini və müqavilə yolu ilə informasiya sorğusunun təmin edilmə şərtlərini və qaydalarını Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkili (ombudsman) ilə razılaşdırmaqla müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. “İnformasiya əldə etmək haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 dekabr tarixli 326 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 12, maddə 1095) 2.1-ci bəndi ləğv edilsin.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 8 may 2012-ci il
+№ 623
