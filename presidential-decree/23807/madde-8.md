@@ -1,0 +1,4 @@
+Maddə 8
+8.1. Bu Anlaşma Memorandumuna Tərəflərin qarşılıqlı razılığı ilə onun ayrılmaz tərkib hissəsi olan və 9-cu maddədə nəzərdə tutulmuş prosedura uyğun olaraq qüvvəyə minən, ayrıca protokollar formasında rəsmiləşdirilən əlavə və düzəlişlər edilə bilər.
+8.2. Tərəflərin yenidən təşkil edilməsi Anlaşma Memorandumunun etibarlılığına təsir etmir. Tərəflərin təşkilati və hüquqi dəyişikliyi/transformasiyası nəticəsində yaranan qurumlar əlavə müqavilələr imzalamadan həmin Tərəflərin hüquq və öhdəliklərini avtomatik olaraq üzərlərinə götürürlər.
+8.3. Bu Anlaşma Memorandumu konfidensial xarakter daşıyır. Tərəflər əməkdaşlıq yolu ilə əldə etdikləri xəbərin bu Memoranduma əsasən konfidensiallığını anlayır və həmin xəbəri üçüncü tərəfdən gizli saxlayacaqlarını öhdələrinə götürürlər. Xüsusilə, bir Tərəf digər Tərəfin yazılı razılığı olmadıqda, onun strategiya və digər biznes planları, texnoloji təcrübəsi ilə əlaqədar məlumatlarını gizli saxlamağı öhdələrinə götürürlər.
