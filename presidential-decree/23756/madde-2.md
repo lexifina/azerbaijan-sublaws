@@ -1,0 +1,2 @@
+Maddə 2
+Razılığa gələn Tərəflər təlim və texnoloji araşdırmalar sahəsində əməkdaşlıq vasitəsilə bu sahələrin qorunması və idarə olunmasını təkmilləşdirmək və onların milli qanunvericiliklərinə uyğun olaraq turizm sahəsində sərmayələri artırmaq məqsədilə turizm sektorunun inkişafını təşviq etmək üçün əməkdaşlığı gücləndirməyə səy göstərir və turizm marketinqinin təşviqinə yönəlmiş ekspert mübadiləsini həvəsləndirirlər.
