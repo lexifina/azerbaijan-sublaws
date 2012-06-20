@@ -1,0 +1,2 @@
+Maddə 5
+Tərəflər hazırkı Sazişə və öz dövlətinin milli qanunvericiliyinə uyğun olaraq, səlahiyyətləri çərçivəsində mədəni sərvətlərin qeyri-qanuni gətirilməsi və daşınması nəticəsində Tərəflərin ərazilərinə gətirilmiş mədəni sərvətlərin aşkar edilməsi və geri qaytarılması üzrə əməkdaşlığı inkişaf etdirir, həmçinin bu məsələ ilə bağlı məlumat mübadiləsi aparır və qanunsuz daşınmış mədəni sərvətlərin geri qaytarılmasına köməklik göstərirlər.
