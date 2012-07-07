@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 40 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat vasitələrinə və onların qoşqularına dövlət texniki baxışının keçirilməsi qaydaları haqqında Nümunəvi Əsasnamə”də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2012-ci il 6 aprel tarixli 320-IVQD nömrəli Qanununun tətbiqi və “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 8 may tarixli 630 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 40 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 3, maddə 196; 2001, № 10, maddə 663; 2003, № 6, maddə 342; 2005, № 4, maddə 386; 2006, № 5, maddə 463, № 9, maddə 822; 2008, № 2, maddə 125, № 8, maddə 782; 2011, № 5, maddə 455; Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 11 may tarixli 114 nömrəli qərarı) ilə təsdiq edilmiş “Nəqliyyat vasitələrinə və onların qoşqularına dövlət texniki baxışının keçirilməsi qaydaları haqqında Nümunəvi Əsasnamə”nin 3.2-ci bəndinin 4-cü yarımbəndində “rüsumun və ya verginin” sözləri “dövlət rüsumunun və yol vergisinin” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikası
+Baş nazirinin birinci müavini Yaqub Eyyubov
+Bakı şəhəri, 6 iyul 2012-ci il
+№ 150
