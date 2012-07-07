@@ -1,0 +1,4 @@
+Maddə 5
+Sorğu edilən Tərəfin səlahiyyətli orqanı sorğunun vaxtında, tam və keyfiyyətli icra edilməsinin təmin olunması üçün bütün zəruri tədbirləri görür.
+Sorğunun icra edilməsinə mane olan və ya onun icrasını əhəmiyyətli dərəcədə gecikdirən hallar mövcud olduqda, sorğu edilən Tərəfin səlahiyyətli orqanına bu barədə dərhal məlumat verilir.
+Sorğu edilən Tərəfin səlahiyyətli orqanı sorğunun icra edilməsinin bu Sazişin iştirakçısı olan və sorğu edilən dövlətin ərazisində həyata keçirilən cinayət icraatına və ya digər icraata mane ola biləcəyini güman etdiyi təqdirdə, o, sorğu edən Tərəfin səlahiyyətli orqanı ilə məsləhətləşmədən sonra sorğunun icra edilməsini təxirə sala, və ya onun icra edilməsini zəruri şərtlər qismində müəyyən olunmuş şərtlərə riayət etməklə əlaqələndirə bilər. Sorğu edən Tərəfin səlahiyyətli orqanı sorğu edilən Tərəfin səlahiyyətli orqanının həmin şərtlər əsasında yardımını qəbul etdiyi təqdirdə, həmin şərtlərə riayət edilməlidir.

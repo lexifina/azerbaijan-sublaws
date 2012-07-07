@@ -1,0 +1,5 @@
+Maddə 3
+Tərəflərin səlahiyyətli orqanları tərəfindən narkotiklərin və onların prekursorlarının nümunələrinin ötürülməsi bu Sazişin 1 saylı qoşmasına əsasən həyata keçirilir.
+Narkotiklərin və onların prekursorlarının nümunələrinin bu Sazişin iştirakçısı olan dövlətlərin dövlət (gömrük) sərhədlərindən keçirilməsi, eləcə də bu Sazişin iştirakçısı olan dövlətlərin ərazisindən tranzitlə keçirilməsi təxirəsalınmaz (prioritet) qaydada həyata keçirilir. Bu zaman narkotik vasitə, psixotrop maddə və onların prekursorunun nümunəsi bu Sazişin 2 və 3 saylı qoşmalarına müvafiq olaraq tərtib olunmuş Uçot kartını gömrük orqanlarına təqdim etmək şərti ilə gömrük bəyannaməsi qismində nəqliyyat (daşıma), kommersiya sənədlərindən və (və ya) digər sənədlərdən istifadə oluna bilər.
+Narkotiklərin və onların prekursorlarının istifadə olunan nümunələri bu Sazişin 1 saylı qoşmasında nəzərdə tutulmuş müddəalara riayət etmək şərti ilə gömrük nəzarətindən azad edilir.
+Tərəflərdən hər biri narkotiklər və onların prekursorlarının nümunələrinin dövlət nəzarəti altında keçirilməsinin sadələşdirilməsi üçün tədbirlər görə bilər.
