@@ -1,0 +1,9 @@
+“Azərbaycan Respublikasında dövlət büdcəsindən maliyyələşən idarə, müəssisə və təşkilatlarda nəqliyyat vasitələrindən istifadə qaydalarının təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasında Dövlət Avtomatlaşdırılmış “Seçkilər” İnformasiya Sisteminin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2000-ci il 3 sentyabr tarixli 528 nömrəli Sərəncamında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 26 oktyabr tarixli 1803 nömrəli Sərəncamının 3-cü hissəsinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. “Azərbaycan Respublikasında dövlət büdcəsindən maliyyələşən idarə, müəssisə və təşkilatlarda nəqliyyat vasitələrindən istifadə qaydalarının təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 7, maddə 747) ilə təsdiq edilmiş 2 nömrəli əlavə – “Azərbaycan Respublikasının mərkəzi icra hakimiyyəti və məhkəmə orqanlarının aparatları (hərbi qurumlar, milli təhlükəsizlik, hüquq-mühafizə və prokurorluq orqanları, rayon (şəhər) məhkəmələri istisna olmaqla), mərkəzi icra hakimiyyəti orqanlarının yerli bölmələri, onların yanında, tabeliyində olan orqanlar, mərkəzi icra hakimiyyəti orqanlarının yanında yaradılan dövlət agentliklərinin, dövlət xidmətlərinin aparatları və onların yerli bölmələri üçün xidməti minik avtomobillərinin say həddi (limiti)”nin cədvəlində 25-ci sıranın “cəmi” və “aparat üzrə” sütunlarındakı “17” rəqəmi “19” rəqəmi ilə əvəz edilsin.
+2. Azərbaycan Respublikasının Maliyyə Nazirliyi bu qərardan irəli gələn məsələləri həll etsin.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 10 avqust 2012-ci il
+№ 179
