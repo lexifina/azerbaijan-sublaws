@@ -1,0 +1,20 @@
+“Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi, hesabat dövrləri və dərc edilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli 97 nömrəli qərarında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2012-ci il 1 may tarixli 350-IVQD nömrəli Qanununun tətbiqi və “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 7 fevral tarixli 192 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 iyun tarixli 647 nömrəli Fərmanının 1-ci hissəsinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi, hesabat dövrləri və dərc edilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli 97 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 5, maddə 474) aşağıdakı dəyişikliklər edilsin:
+1.1. adından və 1-ci hissədən “, hesabat dövrləri” sözləri çıxarılsın;
+1.2. həmin qərarla təsdiq edilmiş “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi, hesabat dövrləri və dərc edilməsi Qaydaları” üzrə:
+1.2.1. adından və 1.1-ci bənddən “, hesabat dövrləri” sözləri çıxarılsın;
+1.2.2. 3.4-cü bənd aşağıdakı redaksiyada verilsin:
+“3.4. Kommersiya təşkilatının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi barədə məlumatlar onların tabe olduqları yuxarı təşkilat və ya təsisçi (təsisçilər) tərəfindən bu hesabatların sonuncu təqdimetmə günündən sonra 10 gün ərzində Azərbaycan Respublikasının Maliyyə Nazirliyinə verilir.”;
+1.2.3. 3.5-ci bənd aşağıdakı redaksiyada verilsin:
+“3.5. Dövlət zəmanəti ilə kredit alan və ya dövlət borcunun xərclənməsi ilə bağlı layihələrdə iştirak edən, həmçinin büdcədən subsidiya, subvensiya, qrant və ya müəyyən səlahiyyətlərin yerinə yetirilməsi ilə bağlı büdcə vəsaiti ayrılan kommersiya təşkilatları illik maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını qanunla müəyyən edilmiş hallarda və qaydada auditor rəyi ilə birlikdə Maliyyə Nazirliyinə təqdim edirlər.”;
+1.2.4. 3.6-cı, 3.7-ci bəndlər və 4-cü hissə çıxarılsın;
+1.2.5. 5-ci hissənin mətni aşağıdakı redaksiyada verilsin:
+“5.1. İctimai əhəmiyyətli qurumlardan və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını hazırlayan, habelə dövlət zəmanəti ilə kredit alan və ya dövlət borcunun xərclənməsi ilə bağlı layihələrdə iştirak edən, həmçinin büdcədən subsidiya, subvensiya, qrant və ya müəyyən səlahiyyətlərin yerinə yetirilməsi ilə bağlı büdcə vəsaiti ayrılan kommersiya təşkilatlarından həmçinin aşağıdakılar tələb olunur:
+5.1.1. qurumun internet səhifəsi olduqda, həmin məlumatlardan sərbəst istifadə edilməsini təmin etmək şərtilə, illik maliyyə hesabatının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının qanunla müəyyən edilmiş hallarda auditor rəyi ilə birlikdə həmin internet səhifəsində dərc olunması;
+5.1.2. qurumun illik maliyyə hesabatının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının qanunla müəyyən edilmiş hallarda auditor rəyi ilə birlikdə mətbu orqanda dərc olunması.
+5.2. Maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını qanunla müəyyən edilmiş hallarda auditor rəyi ilə birlikdə dərc etməli olan kommersiya təşkilatlarının siyahısını Azərbaycan Respublikasının Vergilər Nazirliyi ildə bir dəfə mart ayının 31-dək Maliyyə Nazirliyinə təqdim edir.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 6 sentyabr 2012-ci il
+№ 191
