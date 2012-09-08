@@ -1,0 +1,15 @@
+“Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 416-IVQD nömrəli Qanununun tətbiqi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 416-IVQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. üç ay müddətində Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlasın və Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. üç ay müddətində Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. rayon (şəhər) məhkəmələrinin baxdığı inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslərin siyahısını üç ay müddətində hazırlasın və Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 229-1-ci maddəsində nəzərdə tutulmuş inzibati xətalarla bağlı protokolu dərman vasitələrinə münasibətdə Azərbaycan Respublikasının Səhiyyə Nazirliyi, audiovizual əsərlərə, fonoqramlara, kompyuter proqramlarına, məlumat toplularına, kitab nüsxələrinə münasibətdə Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi, dini təyinatlı ədəbiyyata (kağız və elektron daşıyıcılarda), audio və video materiallara, mal və məmulatlara və dini məzmunlu başqa məlumat materiallarına münasibətdə inzibati xətanı aşkar etmiş Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi və ya yerli icra hakimiyyəti orqanları, həmin maddədə nəzərdə tutulmuş inzibati xətalar vergi nəzarəti zamanı aşkar edildiyi hallarda isə Azərbaycan Respublikasının Vergilər Nazirliyi həmin Məcəlləyə uyğun tərtib edərək baxılmaq üçün müvafiq məhkəməyə göndərirlər.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 4 sentyabr 2012-ci il
+№ 698
