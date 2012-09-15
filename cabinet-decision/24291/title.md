@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 25 dekabr tarixli 199 nömrəli qərarı ilə təsdiq edilmiş "Xüsusi iqtisadi zonanın sərhədlərində gömrük nəzarətinin, gömrük məntəqələrinin fəaliyyətinin, malların gömrük rəsmiləşdirilməsinin, nəqliyyat vasitələrinin və fiziki şəxslərin sərhəddən buraxılma rejiminin sadələşdirilmiş Qaydaları"nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 25 dekabr tarixli 199 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 12, maddə 1074) ilə təsdiq edilmiş "Xüsusi iqtisadi zonanın sərhədlərində gömrük nəzarətinin, gömrük məntəqələrinin fəaliyyətinin, malların gömrük rəsmiləşdirilməsinin, nəqliyyat vasitələrinin və fiziki şəxslərin sərhəddən buraxılma rejiminin sadələşdirilmiş Qaydaları"nın 5.3-cü bəndində, 7-ci hissəsinin adında və 7.1-ci bəndində ismin müvafiq hallarında "rejim" sözü ismin müvafiq hallarında "prosedur" sözü ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 13 sentyabr 2012-ci il
+№ 203
