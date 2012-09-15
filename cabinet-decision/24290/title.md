@@ -1,0 +1,7 @@
+"Azərbaycan Respublikasında ixrac-idxal əməliyyatları üzrə gömrük rüsumlarının dərəcələri, gömrük rəsmiləşdirilməsinə görə alınan yığımların miqdarı haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 12 aprel tarixli 80 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 12 aprel tarixli 80 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 4, maddə 289, № 8, maddə 560; 2002, № 8, maddə 549, № 9, maddə 581, № 10, maddə 647; 2003, № 2, maddə 147, № 4, maddə 226, № 10, maddə 614, № 12 (II kitab), maddə 749; 2004, № 3, maddə 196, № 4, maddə 307, № 5, maddələr 389, 390, № 9, maddə 743; 2005, № 10, maddə 980; 2006, № 4, maddə 363, №7, maddə 652; 2007, №5, maddə 548, №6, 700, № 11, maddə 1187; 2008, № 4, maddə 325; 2009, №11, maddə 938; 2010, № 1, maddə 68) ilə təsdiq edilmiş “Gömrük rəsmiləşdirilməsinə görə alınan gömrük yığımlarının miqdarı”nın 4-cü hissəsində “rejimi” sözü “proseduru” sözü ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 13 sentyabr 2012-ci il
+№ 202
