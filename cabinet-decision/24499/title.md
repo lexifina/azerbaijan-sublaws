@@ -1,0 +1,8 @@
+“Keçmiş SSRİ Əmanət Bankının Azərbaycan Respublikası Bankının Azərbaycan Respublikasının vətəndaşları olan əmanətçilərinə fərdi birdəfəlik ödəmələrin verilməsi ilə bağlı bəzi məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 30 mart tarixli 72 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+“Keçmiş SSRİ Əmanət Bankının Azərbaycan Respublikası Bankının Azərbaycan Respublikasının vətəndaşları olan əmanətçilərinə fərdi birdəfəlik ödəmələrin verilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 14 mart tarixli 602 nömrəli Fərmanına uyğun olaraq, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Ədliyyə Nazirliyi ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. “Keçmiş SSRİ Əmanət Bankının Azərbaycan Respublikası Bankının Azərbaycan Respublikasının vətəndaşları olan əmanətçilərinə fərdi birdəfəlik ödəmələrin verilməsi ilə bağlı bəzi məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 30 mart tarixli 72 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 3, maddə 269) 1-ci hissəsində “Babək Hüseynov - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin sosial təminat siyasəti şöbəsi müdirinin müavini” sözləri “Vasif Məmmədov - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin sosial təminat siyasəti şöbəsinin məsləhətçisi” sözləri ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 22 oktyabr 2012-ci il
+№ 243
