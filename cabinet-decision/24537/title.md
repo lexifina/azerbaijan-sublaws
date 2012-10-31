@@ -1,0 +1,7 @@
+“Azərbaycan Respublikasında dövlət enerjinəzarəti (elektrik və istilik üzrə) haqqında Əsasnamə”nin təsdiq edilməsi, Azərbaycan Respublikasının Sənaye və Energetika Nazirliyinin “Dövlət Enerjinəzarət” İdarəsinin işçilərinin say tərkibinin və vəzifə maaşlarının müəyyənləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 29 iyul tarixli 117 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Prezidentinin 2006-cı il 13 fevral tarixli 363 nömrəli Fərmanı ilə təsdiq edilmiş “Mərkəzi icra hakimiyyəti orqanlarının Nümunəvi Əsasnaməsi”ndə dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 14 mart tarixli 597 nömrəli Fərmanının 2.1.3-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+“Azərbaycan Respublikasında dövlət enerjinəzarəti (elektrik və istilik üzrə) haqqında Əsasnamə”nin təsdiq edilməsi, Azərbaycan Respublikasının Sənaye və Energetika Nazirliyinin “Dövlət Enerjinəzarət” İdarəsinin işçilərinin say tərkibinin və vəzifə maaşlarının müəyyənləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 29 iyul tarixli 117 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 7, maddə 454; 2005, № 1, maddə 52; 2006, № 7, maddə 647) 1-ci hissəsi ləğv edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 31 oktyabr 2012-ci il
+№255
