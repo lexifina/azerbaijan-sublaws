@@ -1,0 +1,2 @@
+Maddə 2
+Tərəflər məxfi xarakterli məlumatlar istisna olmaqla, qeydiyyatdan keçmiş dərman vasitələrini, onların istifadəsi zamanı müəyyən olunmuş yan təsirlər, o cümlədən qeydiyyat və keyfiyyətə nəzarət haqqında məlumatların pulsuz mübadiləsini, eləcə də dərman vasitələrinin dövriyyədən çıxarılması və ya onların istifadəsinin məhdudlaşdırılması haqqında operativ məlumatların mübadiləsini həyata keçirirlər.
