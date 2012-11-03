@@ -1,0 +1,2 @@
+Maddə 4
+Bu Anlaşma Memorandumuna uyğun olaraq Tərəflər qarşılıqlı fayda əsasında müvafiq sahə üzrə əlaqələndirici orqanlara əqli mülkiyyət hüquqları və (müəlliflik hüququ, əlaqəli hüquqlar, inteqral sxem topologiyalarına və məlumat toplularına dair hüquqlar) sənaye mülkiyyəti hüquqları ilə bağlı (ixtiralar, faydalı modellər, sənaye nümunələri, əmtəə nişanları və coğrafi göstəricilərə olan hüquqlar) birgə proqram təqdim edəcəklər.
