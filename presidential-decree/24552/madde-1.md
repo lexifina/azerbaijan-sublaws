@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər bir biri ilə daha sıx münasibətlərin və əlaqələrin qurulması, çoxtərəfli və ikitərəfli əlaqə kanallarından tam istifadə edilməsi, başlıca ikitərəfli iqtisadi və ticarət məsələləri ilə bağlı məsləhətləşmələrin və planlaşdırmanın gücləndirilməsi və ikitərəfli iqtisadi və ticarət əməkdaşlığı sahəsinin genişləndirilməsi və əməkdaşlıq potensialının araşdırılması məqsədilə strategiya və tədbirlərin fəal şəkildə tədqiq edilməsi barədə razılığa gəlirlər.
