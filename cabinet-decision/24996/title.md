@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 31 oktyabr tarixli 145 nömrəli qərarı ilə təsdiq edilmiş "Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı Qaydası"nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Hərbi vəzifə və hərbi xidmət haqqında" Azərbaycan Respublikası Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 13 fevral tarixli 593 nömrəli Fərmanının 4.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 31 oktyabr tarixli 145 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 10, maddə 627; 2005, № 7, maddə 678; 2006, № 2, maddə 185, № 4, maddə 378, № 5, maddə 470, № 9, maddə 819, № 10, maddə 902; 2007, № 5, maddə 546, № 10, maddə 1026; 2008, № 2, maddə 114; 2010, № 7, maddə 700; 2011, № 7, maddə 737; 2012, № 2, maddə 178; Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 16 noyabr tarixli 264 nömrəli və 21 noyabr tarixli 274 nömrəli qərarları) ilə təsdiq edilmiş "Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı Qaydası"nın 1.17-ci bəndində və 8.13-cü bəndinin birinci cümləsində "hərbi uçot yeri üzrə rayon, şəhər, şəhərdə rayon hərbi komissarlığına" sözləri "hərbi qeydiyyat yeri üzrə Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli idarə, şöbə və bölməsinə" sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 11 dekabr 2012-ci il
+№ 295
