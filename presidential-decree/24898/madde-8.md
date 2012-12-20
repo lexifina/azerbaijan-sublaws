@@ -1,0 +1,10 @@
+Maddə 8
+Məlumat və sənədlərdən istifadəyə görə məhdudiyyətlər
+Tərəflər Saziş çərçivəsində təqdim olunan şəxsi və konfidensial məlumatın yalnız burada qeyd olunan məqsədlə və insan hüquqları haqqında beynəlxalq konvensiyaların müddəalarına müvafiq olaraq istifadə olunacağına dair razılıq əldə edirlər.
+Tərəflər arasında mübadilə edilən şəxsi və konfidensial məlumat hər iki Tərəfin daxili qanunvericiliyinə müvafiq olaraq, informasiya təhlükəsizliyi sahəsində tətbiq olunan standartlara əsasən mühafizə olunacaqdır.
+Hər iki Tərəf Sazişə əsasən əldə olunan şəxsi məlumatın mühafizəsini eyni dərəcədə təmin edəcək və onun təsadüfən və ya qanunsuz olaraq məhv edilməsi, təsadüfən itirilməsi yaxud icazə verilmədən açıqlanması, dəyişdirilməsi, məlumata giriş və ya hər hansı qaydada icazə verilməmiş emalından mühafizə etmək üçün lazımi texniki tədbirlər qəbul edəcəklər.
+Tərəflər şəxsi məlumata girişə yalnız buna hüququ olanların malik olduğunu təmin etmək üçün müvafiq tədbirlər görəcəklər.
+Sazişə əsasən hər hansı səlahiyyətli orqan tərəfindən təmin olunmuş məlumat və sənədlər onları təqdim edən Tərəfin səlahiyyətli orqanının ilkin yazılı razılığı olmadan üçüncü tərəflərə ötürülə və ya xahiş edildikləri və təmin olunduqları məqsəddən başqa digər məqsədlər üçün istifadə oluna bilməz.
+Məlumatı təmin edən Tərəfin xahişi ilə bu Sazişə əsasən qəbul olunmuş məlumatın qeyri-düzgün və ya natamam olduğu yaxud həmin məlumatın toplanmasının və gələcək emalının bu Sazişə və ya məlumatı təqdim edən Tərəfə aid qaydalarla ziddiyyət təşkil edildiyi müəyyən edilərsə, onu qəbul edən Tərəf öz milli qanunvericiliyə müvafiq olaraq onu düzəltməli, ona mane olmalı və ya ləğv etməli olacaqdır.
+Hər hansı Tərəf Sazişə əsasən digər Tərəfdən qəbul etdiyi məlumatın düzgün olmadığını bildikdə yanlış olaraq həmin məlumata əsaslanmanın qarşısını almaq üçün bütün müvafiq tədbirləri görəcəkdir.
+Hər bir Tərəf Sazişə əsasən digər Tərəfə göndərdiyi və ya digər Tərəfdən qəbul etdiyi məlumatın qeyri-düzgün və ya etibarsız olması yaxud onunla bağlı əhəmiyyətli şübhələrin mövcudluğundan xəbərdar olarsa, bu barədə digər Tərəfə də məlumat verəcəkdir.
