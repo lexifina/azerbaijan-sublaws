@@ -1,0 +1,2 @@
+Maddə 15
+Hazırkı Saziş Macarıstanın Avropa Birliyinə üzvlüyündən irəli gələn öhdəliklərinə təsir etmir. Bunun nəticəsi olaraq, hazırkı Sazişin müddəaları Macarıstanın Avropa Birliyinin əsasını təşkil edən sazişlərdən, həmçinin Avropa Birliyinin birinci və ikinci dərəcəli qanunvericiliyindən irəli gələn öhdəliklərini ləğv edəcək, düzəliş edəcək və ya hər hansı bir digər təsir göstərə biləcək mənada təfsir olunmamalıdır.
