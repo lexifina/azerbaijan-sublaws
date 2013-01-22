@@ -1,0 +1,9 @@
+AZƏRBAYCAN RESPUBLİKASI DÖVLƏT GÖMRÜK KOMİTƏSİ
+QƏRAR
+№ 100/001
+Bakı şəhəri 22 yanvar 2013-cü il
+Dövlət Gömrük Komitəsinin 044 nömrəli, 18 iyun 2002-ci il tarixli əmri ilə təsdiq edilmiş, Azərbaycan Xəzər Dəniz Gəmiçiliyi İdarəsi və Azərbaycan Respublikası Milli Təhlükəsizliyi Nazirliyi Sərhəd Qoşunlarının Komandanı ilə razılaşdırılmış və Azərbaycan Respublikasının Ədliyyə Nazirliyində 28 iyun 2002-ci il tarixdə, 2865 nömrə ilə dövlət qeydiyyatına alınmış “Ticarət gəmiçiliyində istifadə olunan gəmilər, digər üzən nəqliyyat vasitələri və həmin nəqliyyat vasitələri ilə daşınan mallar üzərində gömrük nəzarəti və gömrük rəsmiləşdirilməsi Qaydaları”nın ləğv edilməsi haqqında
+Azərbaycan Respublikası Nazirlər Kabinetinin 7 nömrəli, 18 yanvar 2013-cü il tarixli Qərarı ilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın təsdiq edilməsi ilə əlaqədar olaraq “Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 499 nömrəli, 15 sentyabr 2011-ci il tarixli Fərmanının 27.1-ci bəndinə əsasən qərara alıram:
+1. Dövlət Gömrük Komitəsinin 044 nömrəli, 18 iyun 2002-ci il tarixli əmri ilə təsdiq edilmiş, Azərbaycan Xəzər Dəniz Gəmiçiliyi İdarəsi və Azərbaycan Respublikası Milli Təhlükəsizliyi Nazirliyi Sərhəd Qoşunlarının Komandanı ilə razılaşdırılmış və Azərbaycan Respublikasının Ədliyyə Nazirliyində 28 iyun 2002-ci il tarixdə, 2865 nömrə ilə dövlət qeydiyyatına alınmış “Ticarət gəmiçiliyində istifadə olunan gəmilər, digər üzən nəqliyyat vasitələri və həmin nəqliyyat vasitələri ilə daşınan mallar üzərində gömrük nəzarəti və gömrük rəsmiləşdirilməsi Qaydaları” ləğv edilsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat verilsin.
+2. İşlər İdarəsi (Rizvan Mustafayev) qərarın surətinin aidiyyəti üzrə göndərilməsini təmin etsin.
+Sədr Aydın Əliyev
