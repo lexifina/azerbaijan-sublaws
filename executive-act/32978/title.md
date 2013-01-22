@@ -1,0 +1,9 @@
+AZƏRBAYCAN RESPUBLİKASI DÖVLƏT GÖMRÜK KOMİTƏSİ
+QƏRAR
+№ 100/004
+Bakı şəhəri 22 yanvar 2013-cü il
+Dövlət Gömrük Komitəsinin 043 nömrəli, 23 may 2001-ci il tarixli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 30 may 2001-ci il tarixdə, 2692 nömrə ilə dövlət qeydiyyatına alınmış “Azərbaycan Respublikasının beynəlxalq uçuşlar üçün açıq olan hava limanlarında gömrük nəzarətinin həyata keçirilməsi Qaydaları” və ona Dövlət Gömrük Komitəsinin 012 nömrəli, 31 yanvar 2008-ci il əmri ilə edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 11 fevral 2008-ci il tarixdə, 3380 nömrəli ilə dövlət qeydiyyatına alınmış əlavənin ləğv edilməsi haqqında
+Azərbaycan Respublikası Nazirlər Kabinetinin 7 nömrəli, 18 yanvar 2013-cü il tarixli Qərarı ilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın təsdiq edilməsi ilə əlaqədar olaraq “Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 499 nömrəli, 15 sentyabr 2011-ci il tarixli Fərmanının 27.1-ci bəndinə əsasən qərara alıram:
+1. Dövlət Gömrük Komitəsinin 043 nömrəli, 23 may 2001-ci il tarixli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 30 may 2001-ci il tarixdə, 2692 nömrə ilə dövlət qeydiyyatına alınmış “Azərbaycan Respublikasının beynəlxalq uçuşlar üçün açıq olan hava limanlarında gömrük nəzarətinin həyata keçirilməsi Qaydaları” və ona Dövlət Gömrük Komitəsinin 012 nömrəli, 31 yanvar 2008-ci il əmri ilə edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyində 11 fevral 2008-ci il tarixdə, 3380 nömrəli ilə dövlət qeydiyyatına alınmış əlavə ləğv edilsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat verilsin.
+2. İşlər İdarəsi (Rizvan Mustafayev) qərarın surətinin aidiyyəti üzrə göndərilməsini təmin etsin.
+Sədr Aydın Əliyev
