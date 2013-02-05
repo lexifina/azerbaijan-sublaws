@@ -1,0 +1,23 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 3/08
+Bakı şəhəri “ 23 ” yanvar 2013-cü il
+“Büdcə təşkilatının maliyyə vəziyyəti, gəlirləri (daxilolmaları) və xərcləri haqqında” 2-büdcə №-li illik rəsmi statistika hesabatı forması haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli, 115 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə"nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Dövlət Statistika Komitəsi
+QƏRARA ALIR:
+1. Maliyyə statistikası üzrə hazırlanmış “Büdcə təşkilatının maliyyə vəziyyəti, gəlirləri (daxilolmaları) və xərcləri haqqında” 2-büdcə №-li illik rəsmi statistika hesabatı forması təsdiq edilsin (əlavə olunur).
+2. Qərar qəbul edildiyi gündən üç gün ərzində Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Milli hesablar və makroiqtisadi göstəricilər statistikası şöbəsi (N.Süleymanov) rəsmi statistika hesabatının müəyyənləşdirilmiş qaydada və vaxtda toplanıb işlənməsinə nəzarəti həyata keçirsin.
+4. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə edilsin.
+Sədr Arif Vəliyev
+/ “Təsdiq edilmişdir” / Azərbaycan Respublikası / Dövlət Statistika Komitəsi / Qərar № 3/08 / 23 yanvar 2013-cü il / Sədr / ___________________ / Arif Vəliyev / 2 – büdcə №-li forma İllik
+R Ə S M İ S T A T İ S T İ K A H E S A B A T I Büdcə təşkilatının maliyyə vəziyyəti, gəlirləri (daxilolmaları) və xərcləri haqqında
+ | Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
+Hesabat təqdim edən təşkilatın:
+adı___________________________________________ | Baş kredit sərəncamçıları olan büdcə təşkilatları icmal hesabatları iyulun 15-dək Dövlət Statistika Komitəsinə və ya elektron hesabatı (məlumatı) http://www.stat.gov.az internet səhifəsində real-vaxt rejimində təqdim edirlər Formaya və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifə: http://www.stat.gov.az
+______________________________________________ ünvanı_______________________________________
+rayon (şəhər) ______________________________________________
+İdarə sənədlərinin təsnifatı üzrə formanın kodu | Müəssisənin identifikasiya (statistik) kodu | VÖEN
+0 3 1 0 1 1 8 1
+201______ il üzrə
+I Bölmə. Maliyyə vəziyyəti min manat / Göstəricinin adı Sətrin №-si ilin əvvəlinə ilin sonuna / A B 1 2 / Qısamüddətli aktivlər 1 / o cümlədən: / Pul vəsaitləri və onların ekvivalentləri 2 / ondan: / - valyutada olan pul vəsaitləri 3 / Qısamüddətli debitor borcları 4 / Ehtiyatlar 5 / Sair qısamüddətli maliyyə aktivləri 6 / Sair qısamüddətli aktivlər 7 / Uzunmüddətli aktivlər 8 / o cümlədən: / Sair uzunmüddətli maliyyə aktivləri 9 / Torpaq, tikili avadanlıq və digər uzunmüddətli aktivlər 10 / Qeyri-maddi aktivlər 11 / Sair uzunmüddətli qeyri-maliyyə aktivləri 12 / Cəmi aktivlər 13 / Qısamüddətli öhdəliklər 14 / o cümlədən: / Qısamüddətli kreditor borcları 15 / Qısamüddətli faiz xərcləri yaradan öhdəliklər 16 / Qısamüddətli qiymətləndirilmiş öhdəliklər 17 / Sair qısamüddətli öhdəliklər 18 / Uzunmüddətli öhdəliklər 19 / o cümlədən: / Uzunmüddətli kreditor borcları 20 / Uzunmüddətli faiz xərcləri yaradan öhdəliklər 21 / Uzunmüddətli qiymətləndirilmiş öhdəliklər 22 / Cəmi öhdəliklər 23 / Ödənilmiş nizamnamə (nominal) kapitalı 24 / Geri alınmış kapital (səhmlər) 25 / Kapital ehtiyatları 26 / Bölüşdürülməmiş mənfəət (ödənilməmiş zərər) 27 / Cəmi xalis aktivlər (kapital) 28 / Cəmi xalis aktivlər (kapital) və öhdəliklər 29 II Bölmə. Gəlirlər (daxilolmalar) xərclər və maliyyə fəaliyyətinin nəticələri min manat / Göstəricinin adı Sətrin №-si ilin əvvəlindən / A B 1 / Qeyri-birja əməliyyatlarından gəlir 30 / Birja əməliyyatlarından gəlir 31 / ondan: / - malların satışından və xidmətlərin göstərilməsindən 32 / Sair əməliyyat gəliri 33 / Cəmi gəlirlər (daxilolmalar) 34 / Cəmi xərclər 35 / Ümumi mənfəət 36 / Kapital ehtiyatları 37 / Hesabat dövrü üzrə xalis mənfəət (zərər) 38 __________________________________ ______________________ İcraçının vəzifəsi, soyadı, tel. nömrəsi Rəhbərin soyadı, imzası “ ___ ” ____________ 201 il Qeyd: Hesabat Azərbaycan Respublikası Maliyyə Nazirliyinin 2012-ci il 9 fevral tarixli Q-02 nömrəli qərarı ilə təsdiq edilmiş “Dövlət büdcəsindən maliyyələşən təşkilatlarda büdcə təşkilatları üçün milli mühasibat uçotu standartlarına uyğun olaraq mühasibat uçotunun təşkili və aparılmasına dair təlimat”a uyğun doldurulur.
