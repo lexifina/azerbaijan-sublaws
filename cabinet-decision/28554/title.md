@@ -1,0 +1,8 @@
+Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 26 yanvar tarixli 20 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin Azərbaycan Respublikasının Gənclər və İdman Nazirliyi yanında Gənclər Fondunun yaradılması haqqında Azərbaycan Respublikası Prezidentinin 2011-ci il 19 dekabr tarixli 542 nömrəli Fərmanında dəyişikliklər edilməsi barədə 2012-ci il 29 dekabr tarixli 801 nömrəli Fərmanının 2.3-cü bəndinin və Azərbaycan Respublikasının Prezidenti yanında Gənclər Fondunun yaradılması haqqında Azərbaycan Respublikası Prezidentinin 2011-ci il 19 dekabr tarixli 542 nömrəli Fərmanında dəyişikliklər edilməsi barədə 2013-cü il 7 fevral tarixli 826 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır
+1. Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 26 yanvar tarixli 20 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 1, maddə 41, № 3, maddə 267, № 8, maddə 832, № 10, maddə 1026, № 11, maddə 1195) 18 nömrəli əlavəsi - Azərbaycan Respublikasının Gənclər və İdman Nazirliyi yanında Gənclər Fondunun işçilərinin aylıq vəzifə maaşlarının sxeminin adında “Gənclər və İdman Nazirliyi” sözləri “Prezidenti” sözləri ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 7 mart 2013-cü il
+№ 39
