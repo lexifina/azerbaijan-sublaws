@@ -1,0 +1,3 @@
+Maddə 3
+Tərəflər İKT sahəsində fəaliyyətlərin təşviq olunması, əməkdaşlığın inkişaf etdirilməsi, yeni texnologiyaların tətbiq edilməsi və birgə müəssisələrin təşviqi məqsədi ilə hər iki ölkənin aidiyyəti orqan, təşkilat və müəssisələrini bu sahədə sıx əlaqələrin və məlumat mübadiləsinin təkmilləşdirilməsinə, eləcə də mümkün olduqda xüsusi proqramların və layihələrin yerinə yetirilməsi sahəsində əməkdaşlığa həvəsləndirəcəklər.
+Tərəflər kəndlərdə telekommunikasiyanın inkişaf etdirilməsi, rəqəmsallara keçidin təmin edilməsi və lokal şəbəkələrin tənzimlənməsi sahəsində Azərbaycan Respublikasının və Serbiya Respublikasının təcrübəsinin tətbiqi üçün hər iki tərəfin mütəxəssislərinin birgə iş aparmasını təmin edəcəklər.
