@@ -1,0 +1,2 @@
+Maddə 13
+Razılığa gələn Tərəflər turizm sektorunun inkişafı üçün əməkdaşlığı genişləndirməyə səy göstərəcək və bu məqsədlə öz dövlətlərinin milli qanunvericiliklərinə uyğun olaraq müvafiq ərazilərin daha yaxşı qorunması və idarə edilməsi, turizm investisiyalarının inkişafı məqsədilə treninq və texnoloji tədqiqat sektorlarında əməkdaşlıq etməklə turizm marketinqini təşviq etmək üçün ekspertlər mübadiləsini dəstəkləyəcəklər.

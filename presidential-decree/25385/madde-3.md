@@ -1,0 +1,2 @@
+Maddə 3
+Razılığa gələn Tərəflər dövlət muzey və kitabxanaları arasında əməkdaşlığı dəstəkləyəcəklər. Mədəni mülkiyyət nümunələrinin sərgisi keçirildiyi halda Razılığa gələn Tərəflər dövlətlərinin milli qanunvericiliklərinə uyğun olaraq onların qorunması və təhlükəsizliyi üçün lazımi tədbirlər görəcəklər. Bundan əlavə, onlar milli kitabxanalar arasında birbaşa əlaqələri, xüsusilə Azərbaycan və Albaniya mövzusunda materiallara çıxışı dəstəkləyəcəklər.

@@ -1,0 +1,2 @@
+Maddə 10
+Razılığa Gələn Tərəflər hər iki ölkənin ərazisindəki mədəniyyət və mədəni irs üzrə məsul olan təsisat və mədəniyyət təşkilatlarının tarixi dəyəri olan mədəni irsin tanıdılması, təbliği və onlara qarşılıqlı hörmətə yönəlmiş təşəbbüslərini dəstəkləyəcəklər. Onlar həmçinin YUNESKO-nun Dünya Mədəni İrsi siyahısına daxil edilmiş abidələrə tədqiqat səfərlərini təşkil etməyi və onların idarə edilməsi üsullarının təkmilləşdirilməsində köməklik göstərməyi öz üzərinə götürür.
