@@ -1,0 +1,2 @@
+Maddə 2
+Çin Tərəfi bu Sazişin 1-ci maddəsində təsdiq olunmuş hərbi əmlakın Azərbaycan Tərəfindən təyin edilmiş dövlət sərhəd buraxılış məntəqəsinə çatdırılmasına cavabdehdir. Tərəflərin təyin etdiyi nümayəndələr bu dövlət sərhəd buraxılış məntəqəsində əmlakın təhvil və təslimini rəsmiləşdirirlər. Çin Tərəfi əmlakın təyin edilmiş dövlət sərhəd buraxılış məntəqəsində Çindən nəql edilməsinə görə xərcləri öz üzərinə götürür, sonrakı xərclər isə Azərbaycan Tərəfinin hesabınadır.
