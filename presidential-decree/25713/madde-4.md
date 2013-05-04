@@ -1,0 +1,2 @@
+Maddə 4
+Federal İqtisadiyyat və Texnologiya Nazirliyi öz imkanları daxilində proqramın maliyyələşdirilməsinə hazır olduğunu bir daha təsdiqləyir. Menecerlər üçün ikitərəfli ixtisasartırma proqramına Almaniya tərəfinin töhfəsi Almaniya Federativ Respublikasında ixtisaslaşdırılmış məşğələlərlə və praktiki treninqlərlə müşayiət olunan təcrübə keçmə, müşahidə dövrləri və seçilmiş müəssisələrə məqsədyönlü səfərləri, eləcə də müvafiq tədbirlərin keçirilməsini nəzərdə tutur.

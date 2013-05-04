@@ -1,0 +1,2 @@
+Maddə 5
+Ayrı-ayrı tədbirlərin davamlılığı və məzmunu Azərbaycan Respublikasının menecerlərinin peşəkarlıq tələblərindən və dil biliklərinin səviyyəsindən, eləcə də Federal İqtisadiyyat və Texnologiya Nazirliyinin maliyyə imkanlarından asılı olacaqdır. Almaniyada qəbul ediləcək menecerlərin sayı, Almaniyanın federal büdcəsində nəzərdə tutulmuş maliyyələşdirmədən asılı olacaq illik ayrılan maliyyələşdirmə məbləğinə əsaslanmalıdır.

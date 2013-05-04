@@ -1,0 +1,2 @@
+Maddə 3
+Əlaqələndirmə işinin tərkib hissəsi kimi, Azərbaycan Respublikasında əlaqələndirici, İkitərəfli Proqramın (Milli Proqram/Azərbaycan Respublikasında menecerlərin ixtisasının artırılması) alınan hissəsi üçün zəruri peşəkarlığa və xarici dil biliklərinə malik lazımi sayda namizədlərin cəlb edilməsi ilə bağlı hazırlığını bəyan edir. Bu, uyğun gələn namizədlər üçün bərabər şərtlərin yaradılmasını və ölkənin bütün regionlarının proqrama cəlb edilməsini təmin etmək məqsədi daşıyır.

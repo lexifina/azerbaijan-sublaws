@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər 2009-cu ilin 12 oktyabr tarixində Bakıda imzalanmış Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi və Almaniya Federativ Respublikasının Federal İqtisadiyyat və Texnologiyalar Nazirliyi arasında Azərbaycandan olan biznes idarəçilərinin ixtisasının artırılması üzrə əməkdaşlıq haqqında Anlaşma Memorandumunda nəzərdə tutulmuş, Azərbaycanın biznes ictimaiyyətindən menecerlərin ixtisasının artırılması üzrə İkitərəfli Proqramı davam etdirəcəklər.
