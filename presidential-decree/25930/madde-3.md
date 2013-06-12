@@ -1,0 +1,3 @@
+Maddə 3
+Tərəflər əməkdaşlığın həyata keçirilməsi çərçivəsində razılaşdırılmaq üçün müvafiq təkliflərin hazırlanması və təqdim edilməsi, zəruri işlərin yerinə yetirilməsi məqsədi ilə səlahiyyətli nümayəndələrini təyin edəcək və bu şəxslərin əlaqə rekvizitləri barədə bir-birinə məlumat verəcəklər.
+Tərəflərin nümayəndələri bu Anlaşma Memorandumuna və öz dövlətlərinin milli qanunvericiliklərinə əsaslanaraq öz səlahiyyətləri çərçivəsində bir-birinə köməklik göstərəcəklər. Zəruri hallarda Tərəflərin səlahiyyətli nümayəndələri bu Anlaşma Memorandumunun yerinə yetirilməsi ilə bağlı məsələlərin müzakirəsi üçün görüşlər keçirəcəklər.
