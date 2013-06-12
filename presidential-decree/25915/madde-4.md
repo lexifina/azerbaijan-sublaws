@@ -1,0 +1,2 @@
+Maddə 4
+Tərəflər xarici işlər nazirliklərin həyata keçirdiyi siyasi məsləhətləşmələrdə iki ölkə arasındakı ikitərəfli münasibətlərin siyasi, iqtisadi, konsulluq, mədəni, humanitar, texnologiya və elm sahələrində baş verən inkişafını nəzərdən keçirəcək və qiymətləndirəcəklər. Tərəflər eyni zamanda beynəlxalq və regional məsələlər, eləcə də ümumi maraq kəsb edən məsələlər barədə fikir mübadiləsi aparacaqlar.
