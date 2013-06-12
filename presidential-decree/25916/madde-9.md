@@ -1,0 +1,3 @@
+Maddə 9
+Fitosanitar nəzarəti zamanı karantin tətbiq edilən zərərli orqanizmlər aşkar edildiyi hallarda, belə karantin nəzarətində olan materiallar, ixracatçı ölkəyə geri qaytarılmalı və ya zərərsizləşdirilməlidir, əgər zərərsizləşdirmənin nəticəsi qənaətbəxş deyildirsə, onda yük sahibinin iştirakı ilə müəyyən sənədlərin rəsmiləşdirilməsindən sonra yük məhv edilməlidir.
+Karantin nəzarətində olan materiallar fitosanitar və ya təkrar ixracat fitosanitar sertifikatı ilə müşayiət olunmadıqda geri qaytarılmalıdır. Bütün hallarda Tərəflərin səlahiyyətli orqanları uyğunsuzluq barədə Beynəlxalq Bitki Mühafizəsi Konvensiyasının 13 nömrəli Fitosanitar Tədbirləri üzrə Beynəlxalq Standartının tələblərinə uyğun olaraq bildiriş verməlidirlər.

@@ -1,0 +1,2 @@
+Maddə 10
+Bu Sazişin maddələrinin həyata keçirilməsi ilə əlaqədar praktiki məsələlərin həlli üçün Tərəflərin səlahiyyətli orqanları zərurət olduqda, iki ildə bir dəfədən az olmamaq şərtilə hər bir Tərəfin dövlət ərazisində növbə ilə birgə müşavirələr təşkil edirlər. Müşavirənin yeri, tarixi və müzakirə olunan məsələlərin siyahısı Tərəflərin səlahiyyətli orqanları tərəfindən iki ay öncədən müəyyən edilir. Müşavirənin keçirilməsi ilə bağlı xərcləri qəbul edən Tərəf ödəyir. Nəqliyyat, kommunal və gündəlik xərcləri hər bir Tərəf özü ödəyir.

@@ -1,0 +1,3 @@
+Maddə 7
+Karantin nəzarətində olan materialların Tərəflərin dövlət ərazisindən ixracı zamanı qablaşdırma materialı kimi milli qanunvericiliyə əsasən və Beynəlxalq Bitki Mühafizəsi Konvensiyasının 15 nömrəli Fitosanitar Tədbirləri üzrə Beynəlxalq Standartın tələblərinə uyğun olaraq xüsusi işləmədən keçən ağacdan olan, fitosanitar karantin tətbiq edilən zərərli orqanizmlərin daşıyıcıları olmayan və torpaqdan azad olan taxta kəpəyi, yonqar, kağız, plastik və digər materiallar tətbiq edilir.
+Tərəflərin birinin dövlət ərazisindən digər Tərəfin dövlət ərazisinə karantin nəzarətində olan materialların daşınmasında istifadə olunan nəqliyyat vasitələri əsaslı təmizlənməli və zərurət yarandıqda zərərsizləşdirilməlidir.
