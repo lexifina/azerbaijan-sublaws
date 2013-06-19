@@ -1,0 +1,9 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT GÖMRÜK KOMİTƏSİ
+Q Ə R A R
+№ 100/011
+Bakı şəhəri “ 19 ” iyun 2013-cü il
+Dövlət Gömrük Komitəsinin 065 nömrəli, 23 iyun 2009-cu il tarixli əmri ilə təsdiq edilmiş, Azərbaycan Respublikasının Ədliyyə Nazirliyində 1 iyul 2009-cu il tarixdə, 3455 nömrə ilə qeydiyyata alınmış və Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi ilə razılaşdırılmış “Mədəniyyət sərvətlərinin Azərbaycan Respublikasının gömrük sərhədindən keçirilməsi Qaydaları”nın ləğv edilməsi haqqında
+“Mədəniyyət haqqında” Azərbaycan Respublikasının 2012-ci il 21 dekabr tarixli 506-IVQD nömrəli Qanununun qəbul edilməsi ilə əlaqədar Dövlət Gömrük Komitəsinin 065 nömrəli, 23 iyun 2009-cu il tarixli əmri ilə təsdiq edilmiş, Azərbaycan Respublikasının Ədliyyə Nazirliyində 1 iyul 2009-cu il tarixdə, 3455 nömrə ilə qeydiyyata alınmış və Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi ilə razılaşdırılmış “Mədəniyyət sərvətlərinin Azərbaycan Respublikasının gömrük sərhədindən keçirilməsi Qaydaları”nın normalarının yuxarıda qeyd olunan qanunla ziddiyyət təşkil etdiyini nəzərə alaraq “Normativ hüquqi aktlar haqqında” Azərbaycan Respublikası Qanununun 76.1-ci maddəsinə əsasən qərara alıram:
+1. Dövlət Gömrük Komitəsinin 065 nömrəli, 23 iyun 2009-cu il tarixli əmri ilə təsdiq edilmiş, Azərbaycan Respublikasının Ədliyyə Nazirliyində 1 iyul 2009-cu il tarixdə, 3455 nömrə ilə qeydiyyata alınmış və Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi ilə razılaşdırılmış “Mədəniyyət sərvətlərinin Azərbaycan Respublikasının gömrük sərhədindən keçirilməsi Qaydaları” ləğv edilsin və qeyd olunan normativ hüquqi aktın dövlət qeydiyyatının ləğv edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə müraciət olunsun.
+2. İşlər İdarəsi (Rizvan Mustafayev) qərarın aidiyyəti üzrə göndərilməsini təmin etsin.
+Sədr Aydın Əliyev
