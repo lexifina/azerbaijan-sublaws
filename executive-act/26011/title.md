@@ -41,3 +41,6 @@ Hesabat forması dənli bitkilər, paxlalılar, tərəvəz-bostan bitkiləri, te
 Hesabat forması doldurularkən aşağıdakı bərabərlik təmin olunmalıdır:
 süt.1 + süt.2 + süt.3 – süt.4 = süt.6.
 Rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+5. 7 noyabr 2025-ci il tarixli 32/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202511073211, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 noyabr 2025-ci il) (Bu Qərar 2027-ci il fevralın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
