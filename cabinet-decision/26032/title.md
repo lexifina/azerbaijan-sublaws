@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarı ilə təsdiq edilmiş “Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında Əsasnamə”də dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Vergi Məcəlləsində dəyişikliklər edilməsi haqqında" Azərbaycan Respublikasının 2012-ci il 21 dekabr tarixli 509-IVQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 29 dekabr tarixli 802 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 3, maddə 195; 2001, № 10, maddə 663; 2003, № 6, maddə 342; 2006, № 5, maddələr 463, 472, № 9, maddə 822, № 10, maddə 902, № 11, maddə 989; 2008, № 2, maddələr 116, 125, № 8, maddə 782; 2009, № 6, maddə 491; 2010, № 8, maddə 764; 2011, № 5, maddə 454; 2012, № 2, maddə 185, № 5, maddə 486) ilə təsdiq edilmiş “Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında Əsasnamə"nin 12-ci hissəsinin birinci abzasında "iki il" sözləri "beş il" sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 12 iyun 2013-cü il
+№ 135
