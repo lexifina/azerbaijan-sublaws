@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 31 may tarixli 105 nömrəli qərarı ilə təsdiq edilmiş “Fiziki şəxslər tərəfindən istehsal və kommersiya məqsədləri üçün nəzərdə tutulmayan malların Azərbaycan Respublikasının gömrük sərhədindən keçirilməsi Qaydaları”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Vergi Məcəlləsində dəyişikliklər edilməsi haqqında" Azərbaycan Respublikasının 2012-ci il 21 dekabr tarixli 509-IVQD nömrəli qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 29 dekabr tarixli 802 nömrəli fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 31 may tarixli 105 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 5, maddə 355; 2002, № 11, maddə 678; 2003, № 6, maddə 342; 2004, № 4, maddə 308, № 5, maddə 385, № 8, maddə 655, № 11, maddə 966; 2005, № 6, maddə 558, № 11, maddə 1061; 2006, № 3, maddə 297, № 5, maddə 463; 2007, № 5, maddə 543; 2008, № 2, maddə 118; 2010, № 4, maddə 352) ilə təsdiq edilmiş “Fiziki şəxslər tərəfindən istehsal və kommersiya məqsədləri üçün nəzərdə tutulmayan malların Azərbaycan Respublikasının gömrük sərhədindən keçirilməsi Qaydaları”nın 2.10-cu bəndində “3 blok” sözləri “600 ədəd” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 12 iyun 2013-cü il
+№ 138
