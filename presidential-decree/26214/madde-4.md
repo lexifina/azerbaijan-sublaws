@@ -1,0 +1,3 @@
+Maddə 4
+Tərəflərdən birinin bu Sazişlə nəzərdə tutulmuş öz öhdəliklərini yerinə yetirməsinə maneçilik törədən hallar, yaxud bu Sazişin müddəalarının tətbiqi və (və ya) təfsiri ilə bağlı fikir ayrılığı yarandığı təqdirdə, Tərəflərin dövlətlərinin səlahiyyətli orqanları göstərilmiş halların, yaxud fikir ayrılığının aradan qaldırılması və bu Sazişin icrasının təmin edilməsi barədə qarşılıqlı məqbul qərarların qəbul edilməsi məqsədi ilə məsləhətləşmələr aparırlar.
+Tərəflərin dövlətlərinin səlahiyyətli orqanları arasında məsləhətləşmələr yolu ilə aradan qaldırıla bilməyən fikir ayrılığı Tərəflər arasında danışıqlar yolu ilə həll edilir.
