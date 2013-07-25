@@ -1,0 +1,3 @@
+Maddə 5
+Tərəflər arasında birbaşa tərəfdaşlıq münasibətlərinin daha səmərəli inkişafı, bu Sazişdə nəzərdə tutulmuş istiqamətlər üzrə əməkdaşlığın konkret formalarının müəyyən edilməsi məqsədi ilə Azərbaycan Respublikasının və Volqoqrad vilayətinin (Rusiya Federasiyası) səlahiyyətli dövlət hakimiyyəti orqanları və təsərrüfat subyektləri öz səlahiyyətləri çərçivəsində, Azərbaycan Respublikasının və Rusiya Federasiyasının qanunvericiliyinə uyğun olaraq öz aralarında birbaşa əlaqələr yaradırlar.
+Tərəflər öz səlahiyyətləri çərçivəsində təsərrüfat fəaliyyətinin müxtəlif sahələrində rəsmi nümayəndə heyətlərinin və mütəxəssislərin mübadiləsini həyata keçirirlər.
