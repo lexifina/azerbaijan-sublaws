@@ -1,0 +1,3 @@
+Maddə 9
+1. Razılığa gələn Tərəflər, Tərəflərdən birinin xahişi ilə Sazişin həyata keçirilməsi ilə əlaqədar hər hansı məsələlər üzrə bir-biri ilə məsləhətləşəcək və özlərinin müvafiq qanun və qaydalarına uyğun şəkildə Kreditlərin müvafiq və səmərəli istifadəsini təmin etmək üçün bütün zəruri tədbirləri həyata keçirəcəklər.
+2. Bu Sazişə hər hansı əlavə və ya düzəlişlər Razılığa gələn Tərəflərin qarşılıqlı yazılı razılığı əsasında edilə bilər. Belə əlavə və ya düzəlişlər bu Sazişin ayrılmaz tərkib hissəsi sayılacaq və 10-cu maddənin 1-ci bəndində qeyd edilmiş prosedurlara uyğun olaraq qüvvəyə minəcəkdir.

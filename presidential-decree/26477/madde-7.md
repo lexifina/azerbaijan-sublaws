@@ -1,0 +1,2 @@
+Maddə 7
+Bu Sazişə əsasən Kreditlər və Banka ödənilən faiz dərəcələrinin vergiyə cəlb edilməsi ilə bağlı məsələlər 2008-ci il 19 may tarixində Azərbaycan Respublikası Hökuməti və Koreya Respublikası Hökuməti arasında gəlirlərə və əmlaka görə vergilərə münasibətdə ikiqat vergitutmanın aradan qaldırılması və vergidən yayınmanın qarşısının alınması haqqında Konvensiyanın müvafiq müddəalarına əsasən tənzimlənəcəkdir.

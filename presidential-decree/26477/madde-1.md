@@ -1,0 +1,2 @@
+Maddə 1
+Koreya Respublikası Hökuməti, öz qanun və qaydalarına uyğun olaraq, Razılığa gələn Tərəflər arasında razılaşdırılmış layihələrin (bundan sonra "Layihələr" adlandırılacaq) həyata keçirilməsi üçün İqtisadi İnkişaf üzrə Əməkdaşlıq Fondundan (bundan sonra "İİƏF" adlandırılacaq) Azərbaycan Respublikası Hökumətinə və yaxud onun təyin edilmiş qurumuna (bundan sonra "Borcalan" adlandırılacaq) kreditlər verəcəkdir.
