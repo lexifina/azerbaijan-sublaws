@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 yanvar tarixli 13 nömrəli qərarı ilə təsdiq edilmiş “Avtomobil yolları” Məqsədli Büdcə Fondunun vəsaitinin ölkə ərazisində ümumi istifadədə olan respublika və yerli əhəmiyyətli avtomobil yollarının saxlanması və istismarı üçün xərclənməsi Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2013-cü il 5 aprel tarixli 596-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 17 aprel tarixli 2853 nömrəli Sərəncamının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 yanvar tarixli 13 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 1, maddə 57; 2008, № 2, maddə 125) ilə təsdiq edilmiş “Avtomobil yolları” Məqsədli Büdcə Fondunun vəsaitinin ölkə ərazisində ümumi istifadədə olan respublika və yerli əhəmiyyətli avtomobil yollarının saxlanması və istismarı üçün xərclənməsi Qaydaları”nın 2.1.6-cı yarımbəndində “illik texniki baxışdan” sözləri “qanunla müəyyən edilmiş hallarda texniki baxışdan” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 21 avqust 2013-cü il
+№ 226
