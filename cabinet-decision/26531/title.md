@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 dekabr tarixli 277 nömrəli qərarı ilə təsdiq edilmiş “Dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) və onun bölmələrinin adları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi yanında Elektron Təhlükəsizlik Mərkəzinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 5 mart tarixli 833 nömrəli fərmanından irəli gələrək və “Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondu haqqında Əsasnamə"nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 2 aprel tarixli 853 nömrəli fərmanının 3.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 dekabr tarixli 277 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 12, maddə 1115; 2009, № 2, maddə 153, № 4, maddə 282, № 7, maddə 605, № 8, maddələr 674, 680, № 10, maddələr 846, 852, 856; 2010, № 1, maddə 60, № 2, maddələr 146, 161, № 10, maddələr 906, 912, № 11, maddə 1040; 2011, № 1, maddə 66, № 5, maddə 446, № 9, maddələr 856, 862; 2012, № 5, maddə 479, № 8, maddə 818, № 10, maddə 1027, № 11, maddə 1205; 2013, № 1, maddə 74) ilə təsdiq edilmiş “Dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) və onun bölmələrinin adları”na “Rayon (şəhər) mədəniyyət və turizm şöbələri” sətrindən sonra aşağıdakı məzmunda sətirlər əlavə edilsin:
+“Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin yanında, tabeliyində olan:
+Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi yanında Elektron Təhlükəsizlik Mərkəzi
+Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondu”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 30 avqust 2013-cü il
+№ 241
