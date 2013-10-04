@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 19 avqust tarixli 93 nömrəli qərarı ilə təsdiq edilmiş "Tibbi- sosial ekspert komissiyaları haqqında Əsasnamə"də dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Hərbi vəzifə və hərbi xidmət haqqında" Azərbaycan Respublikası Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 13 fevral tarixli 593 nömrəli Fərmanının 4.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 19 avqust tarixli 93 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997, № 2, maddə 160; 2001, № 11, maddə 725, № 12, maddə 803; 2003, № 4, maddə 219, № 6, maddə 342; 2006, № 9, maddə 819, № 10, maddə 903; 2008, № 2, maddə 130, № 8, maddə 787; 2010, № 12, maddə 1123; 2011, № 1, maddə 54, № 5, maddə 449; 2012, № 10, maddə 1013) ilə təsdiq edilmiş "Tibbi-sosial ekspert komissiyaları haqqında Əsasnamə"nin 2.10-cu bəndinə "Daxili İşlər Nazirliyinin" sözlərindən əvvəl "Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin," sözləri əlavə edilsin və 3.1-ci bəndinin on altıncı abzasında "hərbi komissarlığa" sözləri "Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinə" sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 2 oktyabr 2013-cü il
+№ 277
