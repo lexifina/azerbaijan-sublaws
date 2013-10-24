@@ -1,0 +1,10 @@
+Maddə 4
+Akademiya hər Tərəfin bir nümayəndəsindən, habelə Türk Akademiyasının Prezidenti və vitse-prezidentlərindən ibarət olan Elmi Şuranın sədrlik etdiyi beynəlxalq təşkilat kimi fəaliyyət göstərir. Elmi Şuraya sədrlik Elmi Şura üzvlərinin Tərəflərin rəsmi adlarının ingilis dilində yazılmış əlifba sırası ilə illik rotasiyası əsasında müəyyən olunur.
+Elmi Şurada qərarlar səs çoxluğu ilə qəbul olunur.
+Akademiyanın icraedici orqanının funksiyalarını Elmi Şuranın təklifi əsasında Türk Şurasının Dövlət Başçıları Şurasının (bundan sonra “DBŞ” adlandırılacaq) təyin etdiyi prezident həyata keçirir. Vitse-prezidentlər, prezidentin vətəndaşı olduğu Tərəf istisna olmaqla, hər bir Tərəfdən təyin olunurlar.
+Prezident Tərəflərin vətəndaşları arasından növbəti müddətə uzadılma imkanı ilə dörd il müddətinə təyin edilir. İlk prezident Qazaxıstan vətəndaşları arasından, daha sonrakı prezidentlər isə Tərəflərin ingilis dilində yazılmış rəsmi adlarına uyğun olaraq əlifba sırası ilə təyin olunur: Azərbaycan, Qırğızıstan və Türkiyə.
+Prezident dərhal tədbir görülməsini zəruri edən səlahiyyətindən sui-istifadə etdiyi və ya səhhəti ilə bağlı fəaliyyətini davam etdirə bilmədiyi təqdirdə, Elmi Şuranın təklifi əsasında DBŞ tərəfindən vəzifəsindən müvəqqəti və/və ya tamamilə azad edilə bilər.
+Vitse-prezidentləri, Tərəflərin vətəndaşları arasından növbəti müddətə uzadılma imkanı ilə dörd il müddətinə Elmi Şura təyin edir.
+Vitse-prezidentlər dərhal tədbir görülməsini zəruri edən səlahiyyətlərindən sui-istifadə etdikləri və ya səhhətləri ilə bağlı fəaliyyətlərini davam etdirə bilmədikləri təqdirdə, Elmi Şura tərəfindən vəzifələrindən müvəqqəti və/və ya tamamilə azad edilə bilərlər.
+Elmi araşdırmaların sahələri Elmi Şura tərəfindən müəyyən edilir. Akademiya elmi nailiyyətlərini nəzərə alaraq elmi tədqiqatçıları işə götürə bilər. Həmin alimlər müqavilə əsasında müəyyən edilmiş müddətə araşdırma mövzusu zəruri olan məsələlər üzrə işə götürülürlər.
+Türk Akademiyasının heyəti prezident tərəfindən təyin olunur.
