@@ -1,0 +1,4 @@
+Maddə 7. Məsləhətləşmələr
+1. Tərəflər bu Memorandumun icrasını daimi nəzarətdə saxlayır və onun icrasının təkmilləşdirilməsinə və irəli sürülə bilən hər hansı məsələlərin həllinə dair məsləhətləşmələr aparırlar. Xüsusilə, məsləhətləşmələr Tərəflərdən birinin bu Memorandum üzrə digər Tərəfin sorğusuna və ya təklifinə etiraz bildirdiyi və ya icrasından imtina etdiyi təqdirdə aparılır.
+2. Bu Memorandumun 4.1 və 4.2-ci bəndlərinə müvafiq olaraq, Tərəflər istənilən vaxt sorğuya və ya təqdim edilən hər hansı məlumatlara dair qeyri-rəsmi məsləhətləşmələr apara bilərlər. Aydınlaşdırılması zəruri olan məsələlər üzrə əlavə məlumat sorğu edilə bilər.
+3. Tərəflər, öz milli qanunvericiliklərində bu Memorandumun fəaliyyətinə təsir göstərən mühüm dəyişikliklər baş verdiyi halda, məsləhətləşə və Memorandumun şərtlərini nəzərdən keçirə bilərlər.

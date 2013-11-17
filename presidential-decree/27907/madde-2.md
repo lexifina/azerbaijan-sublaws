@@ -1,0 +1,8 @@
+Maddə 2. Məqsədlər
+1. Bu Memorandumun məqsədi kommunikasiya üçün imkanlar daxil olmaqla əməkdaşlıq üçün çərçivəni, qarşılıqlı anlaşma, tənzimləyici və texniki informasiya mübadiləsini gücləndirməklə, təhqiqat sahəsində yardımı təmin etməklə sərmayədarların müdafiəsi və maliyyə bazarlarının bütövlüyünü təşviq etməkdən ibarətdir.
+2. Bu Memorandum üçüncü tərəflərə münasibətdə hər hansı öhdəlik yaratmır və Tərəflərin dövlətlərinin tərəfdar çıxdığı digər beynəlxalq müqavilələr üzrə hüquq və öhdəliklərinə təsir etmir.
+3. Bu Memorandumun müddəaları Tərəflərin dövlətlərinin milli qanunvericiliklərinə uyğun olaraq və Tərəflərin malik olduğu məlumat resursları çərçivəsində həyata keçirilir. Bu Memorandum çərçivəsində öhdəliklərin icrası Sorğu alan Tərəfin milli maraqlarına zidd olmur.
+4. Tərəflər, Azərbaycan Respublikası və Ukraynanın milli qanunvericilikləri çərçivəsində, bir-birini digər Tərəfin milli qanunvericiliyinin pozulmasına və ya pozula biləcəyinə dair şübhə yaradan məlumatlarla təmin etmək üçün lazımi səylər göstərirlər.
+5. Tərəflər sorğu edilən məlumatın digər Tərəfin milli qanunvericiliyinin pozulması və pozula biləcəyi mövzusuna aid olmadığı təqdirdə də bir-birini məlumatlarla təmin etmək üçün müvafiq səylər göstərirlər. Bu kimi sorğular, Sorğu edən Tərəfin öz milli qanunvericiliyindən irəli gələn vəzifələrinin icrası və açıq, ədalətli və səmərəli bazarların inkişafı və qorunmasının təmin edilməsi məqsədi ilə həyata keçirilir.
+6. Hər bir Tərəf öz yurisdiksiyasında baş verən və digər Tərəfin yurisdiksiyasındakı tənzimlənən bazarlara mənfi təsir edə biləcək hadisələrə həssaslıq nümayiş etdirir və digər Tərəfin belə bir hal barədə xəbərdar edilməsinin məqsədəuyğunluğunu nəzərdən keçirir.
+Fəsil II. QARŞILIQLI YARDIM
