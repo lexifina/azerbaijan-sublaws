@@ -6,5 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Baş nazirinin birinci müavini Yaqub EYYUBOV
 Bakı şəhəri, 6 dekabr 2013-cü il
 № 337
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 aprel 2021-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 397)
 
 [^1]: [*] Əlavə dərc olunmur.
