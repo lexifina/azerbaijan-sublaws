@@ -1,0 +1,3 @@
+Maddə 7
+Tərəflər, bu Sazişin 2-ci maddəsində qeyd edilən mütəxəssis mübadiləsi ilə bağlı növbəti ilin fəaliyyət proqramının müəyyən edilməsi məqsədi ilə hər il dekabr ayının sonuna qədər nümayəndə heyətlərinin sayı və səfər proqramı haqqında bir-birlərini məlumatlandıracaqlar.
+Tərəflər arasında sənəd, məlumat və mütəxəssis mübadiləsi sahəsində qurulacaq əməkdaşlığın gerçəkləşdiriləcəyi üçün koordinasiya Azərbaycan Respublikasından Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin beynəlxalq əlaqələr şöbəsi, Türkiyə Respublikasından isə Əmək və Sosial Müdafiə Nazirliyinin Xarici Əlaqələr və Xaricdəki İşçi Xidmətləri Baş İdarəsi tərəfindən həyata keçiriləcəkdir.

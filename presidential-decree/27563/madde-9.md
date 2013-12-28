@@ -1,0 +1,2 @@
+Maddə 9
+Tərəflər hər iki Nazirliyin müştərək səlahiyyət sahələrinə aid olmayan, lakin ayrılıqda səlahiyyət sahələrinə aid olan sosial müdafiə, əmək miqrasiyası, səhiyyə xidmətlərinin göstərilməsi, sosial xidmətlər, ehtiyacı olan vətəndaşlara göstərilən sosial yardımlar, qayğıya ehtiyacı olan uşaqların və əlillərin reabilitasiyası, dövlət idarəçiliyi və s. mövzularda ölkələrində fəaliyyət göstərən digər əlaqədar nazirlik, qurum və təşkilatlarla koordinasiyanı təmin edəcəklər.
