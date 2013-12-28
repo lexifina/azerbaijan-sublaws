@@ -1,0 +1,2 @@
+Maddə 6
+Sorğuda göstərilən faktlarla bağlı sorğu edilən Tərəfin dövlətinin ərazisində məhkəmə baxışı artıq aparılırsa, Tərəflər məlumatı təqdim etməyə məcbur deyildirlər. Məlumatın təqdim edilməsinin sorğu edilən Tərəfin dövlətinin suverenliyinə, təhlükəsizliyinə, ictimai asayişinə və ya digər mühüm milli maraqlarına zərər vuracağı güman edildikdə, yaxud onun qanunvericiliyinə zidd olduğu təqdirdə, Tərəflər məlumatın təqdim edilməsindən imtina edirlər.
