@@ -1,0 +1,7 @@
+“Azərbaycan Respublikası vahid büdcə təsnifatının təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2013-cü il 22 oktyabr tarixli 786-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 1 noyabr tarixli 27 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 10, maddə 866; 2006, № 3, maddə 303, № 5, maddələr 463, 468, № 8, maddə 731, № 9, maddə 822, № 11, maddə 994; 2007, № 1, maddə 50, № 10, maddə 1021, № 12, maddələr 1343, 1352; 2008, № 2, maddə 130, № 4, maddə 308, № 10, maddə 936; 2009, № 1, maddələr 22, 32, № 2, maddələr 144, 150, № 9, maddələr 736, 753; 2010, № 4, maddə 369, № 11, maddə 1048; 2011, № 1, maddə 66, № 4, maddə 365; 2012, № 9, maddə 934; 2013, № 8, maddə 1000, № 10, maddə 1202) ilə təsdiq edilmiş 1 nömrəli əlavə - “Büdcə gəlirlərinin təsnifatı”nın 1.4.2.2.1.6 kodunda “illik texniki baxışdan” sözləri “qanunla müəyyən edilmiş hallarda texniki baxışdan” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 17 yanvar 2014-cü il
+№ 10
