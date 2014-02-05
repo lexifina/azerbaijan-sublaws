@@ -1,0 +1,5 @@
+Maddə 8.1-1. İcbari sığorta müqaviləsi yalnız “İcbari sığortalar haqqında” Azərbaycan Respublikası Qanununda nəzərdə tutulmuş informasiya sistemi vasitəsilə bağlandığı və həmin sistemin informasiya ehtiyatında mövcud olduğu halda etibarlıdır.[^1]
+
+[^1]: 24 yanvar 2014-cü il tarixli Q-02 nömrəli Azərbaycan Respublikasının Maliyyə Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201401240002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 05 fevral 2014-cü il) ilə “Daşınmaz əmlakın icbari sığortası üzrə sığorta şəhadətnaməsinin forması, onun çap olunması və doldurulması Qaydaları”na Əlavənin “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanunundan Çıxarış” hissəsində ikinci abzas yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Maddə 9.5. Sığorta ödənişi verildikdə, …bu şəhadətnamə sığortaçı tərəfindən geri alınır və sığortalının sığorta məbləğini qanunvericiliklə müəyyənləşdirilmiş miqdarda bərpa etmək üçün tələb olunan məbləğə mütənasib olaraq əlavə sığorta haqqı ödəməsi şərtilə ona bu şəhadətnamənin son qüvvədə olma tarixinədək müddətə qüvvədə olan şəhadətnaməyə əlavə verilir.
