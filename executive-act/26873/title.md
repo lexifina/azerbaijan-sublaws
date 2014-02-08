@@ -95,3 +95,6 @@ Yuxarıda göstərilən mühəndis-kommunikasiya təminatı növləri üzrə evl
 Ümumi sahə o vaxt qazla təchiz olunmuş sayılır ki, mənzillərdə yaşayanların məişət tələbatlarının ödənilməsi üçün qaz plitələrinə qaz şəbəkəsindən və yaxud gətirilmiş maye qaz balonlarından qaz verilir.
 16.8. Əgər əvvəlki illərdə tikilmiş yaşayış evlərinin üstündə tikilmiş və ya onlara əlavə tikilmiş tikililər (əgər yeni mənzildirsə) mühəndis-kommunikasiya təminatının hər hansı bir növü ilə təchiz olunarsa, belə tikililərin mühəndis-kommunikasiya təminatı ilə təchiz olunmasına dair məlumatlar bölmənin müvafiq sətirlərinin yalnız 2-ci və 4-cü sütunlarında nəzərə alınmalıdır.
 Hesabatın sonunda qeyddə göstərildiyi kimi hesabatın 1-ci bölməsi rüblük olaraq, 2-ci, 3-cü və 4-cü bölmələri isə yalnız yanvar-dekabr ayları olmaqla ildə bir dəfə doldurulur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 mart 2024-cü il tarixli 8/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202403280814, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2024-cü il) (Bu Qərar 2025-ci il fevralın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
