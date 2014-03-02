@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 1 fevral tarixli 22 nömrəli qərarı ilə təsdiq edilmiş “Radiotezliklərin ayrılması, qeydiyyatı, istifadəsi və ödənişlərin təyin olunması Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin tabeliyində “Hərbi Vətənpərvərlik və Mütəxəssis Hazırlığı Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 13 iyul tarixli 681 nömrəli Fərmanının 7-ci hissəsinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 1 fevral tarixli 22 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 2, maddə 182; 2009, № 2, maddə 144) ilə təsdiq edilmiş “Radiotezliklərin ayrılması, qeydiyyatı, istifadəsi və ödənişlərin təyin olunması Qaydaları”nın 2.9-cu bəndində “Respublikanın ərazisində fəaliyyət göstərən radiohəvəskarların Könüllü Hərbi Vətənpərvərlik Texniki İdman Cəmiyyətinin Bakı Radiotexniki Məktəbinin” sözləri “Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin tabeliyində “Hərbi Vətənpərvərlik və Mütəxəssis Hazırlığı Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinin” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 25 fevral 2014-cü il
+№ 62
