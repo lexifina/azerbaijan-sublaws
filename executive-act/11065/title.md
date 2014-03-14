@@ -10,7 +10,7 @@ saxlama təcridxanalarında daxili nizam
 Qaydalarının təsdiq edilməsi haqqında”
 Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 saylı fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamənin" 4.1.5. və 5.3.6. maddələrini rəhbər tutaraq müvəqqəti saxlama təcridxanalarının fəaliyyətinin yeni cinayət-prosessual qanunvericiliyinə uyğunlaşdırılması, habelə saxlanılan şəxslərin qanunla qorunan hüquqlarının təmin olunması məqsədilə,
 ƏMR EDİRƏM
-1. "Polis orqanlarının müvəqqəti saxlama təcridxanalarında saxlanılan şəxslərin mühafizəsi və müşayiəti qaydalarına dair” Təlimat (1 saylı əlavə) və "Polis orqanlarının müvəqqəti saxlama təcridxanalarında daxili nizam Qaydaları" (2 saylı əlavə) təsdiq edilsin.
+1. "Polis orqanlarının müvəqqəti saxlama təcridxanalarında saxlanılan şəxslərin mühafizəsi və müşayiəti qaydalarına dair” Təlimat (1 saylı əlavə) və "Polis orqanlarının müvəqqəti saxlama təcridxanalarında daxili nizam Qaydaları" (2 saylı əlavə) təsdiq edilsin. [^1]
 2. Naxçıvan MR-in Daxili İşlər Nazirinə, DİN-m baş idarə və idarə, BBPİ, NBPİ, şəhər-rayon-xətt polis orqanlarının rəislərinə:
 2.1. Bir ay müddətinə müvəqqəti saxlama təcridxanalarının xüsusi təyinatlı avtomobillərin, məhkəmələrin iclas zallarının və müvəqqəti saxlama otaqlarının komisyon müayinəsi təşkil edilsin, müəyyən edilmiş nöqsan və qüsurların aradan qaldırılması üçün taxirəsalınmaz tədbirlər görülsün, nəticəsi barədə Daxili İşlər Nazirliyinin rəhbərliyinə məruzə edilsin.
 2.2. MST-də saxlanılan şəxslərin hüquqlarının təmin olunmasına, habelə onların etibarlı mühafizəsinə nəzarət gücləndirilsin.
@@ -20,3 +20,8 @@ Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 saylı f�
 6. Əmr respublika daxili işlər orqanlarında elan olunsun.
 NAZİR
 GENERAL-LEYTENANT R.USUBOV
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 mart 2014-cü il tarixli Ə220-001-14 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Əmri
+BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 mart 2014-cü il tarixli Ə220-001-14 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Əmri ilə ləğv edilmişdir.
