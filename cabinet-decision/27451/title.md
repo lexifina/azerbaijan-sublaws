@@ -1,0 +1,14 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 28 sentyabr tarixli 156 nömrəli qərarı ilə təsdiq edilmiş “Elektron vergi hesab-fakturalarının tətbiqi, uçotu və istifadə Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 28 sentyabr tarixli 156 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 9, maddə 760) ilə təsdiq edilmiş “Elektron vergi hesab-fakturalarının tətbiqi, uçotu və istifadə Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+1. 4.1-ci bəndin ikinci abzası çıxarılsın.
+2. Aşağıdakı məzmunda 4-1-ci, 4-2-ci və 4-3-cü bəndlər əlavə edilsin:
+“4-1. Satıcı elektron vergi hesab-fakturasını Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 27 iyul tarixli 120 nömrəli qərarı ilə təsdiq edilmiş “Vergi hesabatının elektron sənəd formasında göndərilməsi Qaydaları”na əsasən vergi orqanından alınmış istifadəçi kodu, parol və şifrə, yaxud “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa və Azərbaycan Respublikası Nazirlər Kabinetinin 28 yanvar 2006-cı il tarixli 27 nömrəli qərarına uyğun olaraq əldə edilmiş gücləndirilmiş elektron imza vasitəsilə Azərbaycan Respublikası Vergilər Nazirliyinin rəsmi internet səhifəsi olan İnternet Vergi İdarəsinə (www.e-taxes.gov.az) daxil olaraq hazırlayır. Elektron vergi hesab-fakturasının tərtib edilməsi, ləğv edilməsi, dəqiqləşdirilməsi, əvəzləşdirilən elektron vergi hesab-fakturaları barədə məlumatların sistemə daxil edilməsi üzrə əməliyyatların həyata keçirilməsi qaydaları Azərbaycan Respublikası Vergilər Nazirliyinin kollegiyası tərəfindən təsdiq edilmiş inzibati reqlamentlə müəyyən edilir.
+4-2. Bu Qaydaların 4-1-ci bəndinə uyğun olaraq hazırlanmış elektron vergi hesab-fakturasının təsdiq edilərək göndərilməsini satıcı qismində aşağıdakı şəxslər gücləndirilmiş elektron imza vasitəsilə həyata keçirə bilərlər:
+4-2.1. vergi ödəyicisi olan fiziki şəxsin özü və ya hüquqi şəxsin rəhbəri;
+4-2.2. bu Qaydaların 4-2.1-ci yarımbəndində qeyd edilmiş şəxsin özü və ödəniş sənədlərini təsdiq etməyə səlahiyyəti olan digər şəxs (şəxslər).
+4-3. Elektron vergi hesab-fakturasının bu Qaydaların 4-2.2-ci yarımbəndinə uyğun təsdiq edilərək göndərilməsinin ödəniş sənədlərini təsdiq etməyə səlahiyyəti olan digər şəxs (şəxslər) tərəfindən həyata keçirilməsinə icazənin verilməsi bu Qaydaların 4-2.1-ci yarımbəndində qeyd edilmiş şəxslər tərəfindən İnternet Vergi İdarəsində yaradılmış “Səlahiyyətlərin idarə edilməsi” menyusundan istifadə edilməklə, gücləndirilmiş elektron imza vasitəsilə təsdiq edilir.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 19 mart 2014-cü il
+№ 84
