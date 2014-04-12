@@ -1,0 +1,4 @@
+Maddə 3
+Sülh məqsədləri ilə istifadə öhdəliyi və zəmanət
+1. Hökumət bu Saziş çərçivəsində alınmış texniki yardımdan yalnız atom enerjisinin sülh məqsədləri üçün tətbiqində istifadə ediləcəyi və bu yardımdan xüsusilə də nüvə silahlarının istehsalı, hər hansı hərbi məqsədin həyata keçirilməsi və nüvə silahının yayılmasına töhfə verə biləcək, partlayıcı nüvə avadanlıqlarının tədqiqatı, təkmilləşdirilməsi, sınaqdan keçirilməsi və ya istehsalı məqsədi ilə istifadə olunmayacağına zəmanət verir.
+2. Bu məqsədlə və Agentliyin İdarə Şurasının tələb etdiyi dərəcədə, Agentliyin Nizamnaməsinin 12-ci maddəsinin A bəndində göstərilən hüquq və öhdəliklər bu Saziş çərçivəsində həyata keçirilən layihəyə münasibətdə, Hökumət və Agentlik arasında qüvvədə olan təminat sazişinə və yaxud belə saziş olmadığı təqdirdə, layihə üçün təsdiq edilmiş yardım göstərilməzdən əvvəl Hökumətlə Agentlik arasında bağlanılan təminat sazişinə uyğun olaraq tətbiq edilir və onlara riayət olunur.
