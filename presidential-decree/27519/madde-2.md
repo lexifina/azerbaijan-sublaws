@@ -1,0 +1,5 @@
+Maddə 2
+Bu Sazişin məqsədləri üçün istifadə edilən terminlər aşağıdakı mənaları ifadə edir.
+teletibb - pasiyentə və ya bilavasitə pasiyenti müayinə və ya müalicə edən həkimə milli standartlara zidd olmayan informasiya-kommunikasiya texnologiyalarından istifadə etməklə, digər həkimin distant məsləhətini almaq imkanı verən, distant tibbi məsləhətləşmə xidmətinin həyata keçirilməsini təmin edən təşkilati, maliyyə və texnoloji tədbirlər kompleksi;
+teletibb xidmətləri - qeyri-təcili distant tibbi məsləhətlər, real zamanda məsləhətlər, pasiyentin orqanizminin fizioloji parametrlərinə nəzarət, diaqnostik və müalicə manipulyasiyalarının aparılması, pasiyentin müayinə nəticələrinin mübadiləsi, digər tibbi xidmətlər, həmçinin informasiya-kommunikasiya texnologiyalarından istifadə etməklə həyata keçirilən tibbi videokonfranslar, telekonsiliumlar, teleseminarlar, telemühazirələr;
+uyğun milli teletibb sistemi - teletibb sahəsində beynəlxalq standartlardan istifadə əsasında digər dövlətlərin milli teletibb sistemləri ilə effektiv qarşılıqlı fəaliyyəti təmin edən teletibb xidmətlərinin göstərilməsi üzrə milli sistem.
