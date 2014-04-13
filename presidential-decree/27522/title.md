@@ -1,0 +1,17 @@
+“Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2014-cü il 4 mart tarixli 917-IVQD nömrəli Qanununun tətbiqi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2014-cü il 4 mart tarixli 917-IVQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin mərkəzi informasiya sistemi haqqında Əsasnamənin layihəsini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.3. foto və ya video qeydiyyat funksiyalarına malik xüsusi texniki vasitələrin köməyi ilə aşkar edilmiş inzibati xətalar barədə nəqliyyat vasitəsinin istifadəçisinə məlumat verilməsi, yolların müvəqqəti bağlanması və bu sahədə digər tədbirlərlə bağlı SMS məlumatlandırma sisteminin üç ay müddətində Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Nəqliyyat Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə birlikdə yaradılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.6. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin 151-1.1-ci maddəsində nəzərdə tutulmuş inzibati xəta haqqında iş üzrə həmin Məcəllənin 410-1-ci maddəsində müəyyən edilmiş qaydada icraat bu Fərmanın 1.3-cü bəndində göstərilən SMS məlumatlandırma sistemi yaradıldıqdan sonra həyata keçirilsin.
+4. Müəyyən edilsin ki, Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin 391.1-1-ci və 410-1.1-ci maddələrində “müvafiq icra hakimiyyəti orqanının mərkəzi informasiya sistemi” dedikdə Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin mərkəzi informasiya sistemi nəzərdə tutulur.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 11 aprel 2014-cü il
+№ 136
