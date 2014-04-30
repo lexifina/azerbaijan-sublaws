@@ -1,0 +1,8 @@
+“Kəşfiyyat və əks-kəşfiyyat fəaliyyəti subyektlərinin səlahiyyət dairəsinin, vəzifə və hüquqlarının bölgüsünün, kəşfiyyat və əks-kəşfiyyat tədbirlərinin həyata keçirilməsi səlahiyyətlərinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2005-ci il 28 yanvar tarixli 186 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Kəşfiyyat və əks-kəşfiyyat fəaliyyəti subyektlərinin səlahiyyət dairəsinin, vəzifə və hüquqlarının bölgüsünün, kəşfiyyat və əks-kəşfiyyat tədbirlərinin həyata keçirilməsi səlahiyyətlərinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2005-ci il 28 yanvar tarixli 186 nömrəli Fərmanını “Azərbaycan Respublikasının Müdafiə Nazirliyi haqqında Əsasnamənin, Nazirliyin strukturunun, hərbi qulluqçularının və mülki işçilərinin ümumi say tərkibinin və Nazirlikdə ali hərbi rütbəli vəzifələrin siyahısının təsdiqi barədə” Azərbaycan Respublikası Prezidentinin 2013-cü il 18 dekabr tarixli 54 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Kəşfiyyat və əks-kəşfiyyat fəaliyyəti subyektlərinin səlahiyyət dairəsinin, vəzifə və hüquqlarının bölgüsünün, kəşfiyyat və əks-kəşfiyyat tədbirlərinin həyata keçirilməsi səlahiyyətlərinin müəyyən edilməsı haqqında” Azərbaycan Respublikası Prezidentinin 2005-ci il 28 yanvar tarixli 186 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 1, maddə 20) 1-ci hissəsində “hərbi sahədə kəşfiyyat” sözləri “müdafiə sahəsində hərbi kəşfiyyat” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 11 aprel 2014-cü il
+№ 150
