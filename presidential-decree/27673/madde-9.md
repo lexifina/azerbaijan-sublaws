@@ -1,0 +1,5 @@
+Maddə 9
+Bu Anlaşma Memorandumu beş (5) illik müddətə bağlanılır və onun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirilməsi barədə Tərəflərin sonuncu yazılı bildirişinin diplomatik kanallar vasitəsilə alındığı tarixdən qüvvəyə minir.
+Tərəflərdən biri bu Anlaşma Memorandumunun müddətinin bitməsinə ən azı altı (6) ay qalmış onu ləğv etmək niyyəti barədə digər Tərəfə diplomatik kanallar vasitəsilə yazılı bildiriş göndərmədiyi təqdirdə, avtomatik olaraq bu Anlaşma Memorandumunun qüvvəsi növbəti beş (5) illik müddətlərə uzadılacaqdır.
+Bakı şəhərində 21 aprel 2014-cü il tarixində, hər biri Azərbaycan, Khmer və ingilis dillərində olmaqla, iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Bu Anlaşma Memorandumunun təfsiri zamanı fikir ayrılığı yarandığı təqdirdə, ingilis dilindəki mətndən istifadə ediləcəkdir.
+Azərbaycan Respublikasının Xarici İşlər Nazirliyi adından (imza) | Kamboca Krallığının Xarici İşlər və Beynəlxalq Əməkdaşlıq Nazirliyi adından (imza)
