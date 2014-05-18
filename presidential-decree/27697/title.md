@@ -1,0 +1,18 @@
+“Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 4 aprel tarixli 924-IVQD nömrəli Qanununun tətbiqi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 4 aprel tarixli 924-IVQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyinin təklifləri əsasında:
+1.4.1. Azərbaycan Respublikasının Abşeron Milli Parkının sanitariya-mühafizə zonasını bir ay müddətində müəyyən edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4.2. Azərbaycan Respublikasının ərazisində yerləşən dövlət təbiət qoruqlarının, o cümlədən biosfer qoruqların, milli parkların (Azərbaycan Respublikasının Abşeron Milli Parkı istisna olmaqla), təbiət parklarının, ekoloji parkların, dövlət təbiət yasaqlıqlarının, təbiət abidələrinin, zooloji parkların, nəbatat bağlarının və dendroloji parkların, müalicə-sağlamlaşdırma yerlərinin və kurortların sanitariya-mühafizə zonalarını üç ay müddətində müəyyən edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.5. “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, aidiyyəti yerli icra hakimiyyəti orqanları ilə birgə, xüsusi mühafizə olunan təbiət ərazilərinin sanitariya-mühafizə zonalarına dair təkliflərini Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsin.
+3. Müəyyən edilsin ki, “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikası Qanununun 10-1.4-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini birinci halda Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, ikinci halda Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 15 may 2014-cü il
+№ 166
