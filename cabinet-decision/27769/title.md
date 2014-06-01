@@ -1,0 +1,7 @@
+“Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 31 oktyabr tarixli 145 nömrəli qərarı ilə təsdiq edilmiş "Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı Qaydası”nda dəyişiklik edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 21 noyabr tarixli 274 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə" Azərbaycan Respublikasının 2013-cü il 19 aprel tarixli 617-IVQD nömrəli qanununda dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2013-cü il 27 dekabr tarixli 861-IVQD nömrəli qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 16 yanvar tarixli 228 nömrəli sərəncamına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 31 oktyabr tarixli 145 nömrəli qərarı ilə təsdiq edilmiş “Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı Qaydası"nda dəyişiklik edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 21 noyabr tarixli 274 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 11, maddə 1212) 2-ci hissəsində “2014-cü ilin yanvarın 1-dən” sözləri “2015-ci il dekabrın 1-dən” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 19 may 2014-cü il
+№ 155
