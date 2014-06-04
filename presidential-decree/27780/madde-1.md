@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər bu Anlaşma Memorandumu çərçivəsində bərabərlik, qarşılıqlı fayda və qarşılılıq əsasında, öz milli qanunvericiliklərinə uyğun olaraq, meteorologiya, iqlimşünaslıq və tətbiqi hidrometeorologiya, meteorologiya üçün radarın istifadəsi, müşahidə şəbəkəsi məsələləri, qəfil daşqınlar üzrə proqnozlar və erkən xəbərdarlıq məsələləri, eləcə də rəqəmsal hava proqnozu modelləri sahə-sində əməkdaşlıq edirlər.
