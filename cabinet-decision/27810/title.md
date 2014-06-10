@@ -1,0 +1,7 @@
+“Ölkədə sahibkarlığın inkişafı ilə bağlı digər mənbələrdə nəzərdə tutulan vəsaitlərin Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunda cəmləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 28 noyabr tarixli 189 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası İqtisadiyyat və Sənaye Nazirliyinin fəaliyyətinin təmin edilməsi və “Azərbaycan Respublikası İqtisadi İnkişaf Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2006-cı il 28 dekabr tarixli 504 nömrəli fərmanında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 20 fevral tarixli 111 nömrəli fərmanının 5.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Ölkədə sahibkarlığın inkişafı ilə bağlı digər mənbələrdə nəzərdə tutulan vəsaitlərin Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunda cəmləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 28 noyabr tarixli 189 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 11, maddə 691; 2013, № 8, maddə 1039; 2014, № 2, maddə 201) 1-ci hissəsinin ikinci abzasından “(informasiya-kommunikasiya texnologiyaları sahəsi istisna olmaqla)” sözləri çıxarılsın.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 5 iyun 2014-cü il
+№ 180
