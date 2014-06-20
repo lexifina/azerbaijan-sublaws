@@ -126,7 +126,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 «16.3-1. Nazirliyin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 15.6. 16.11-ci bənd aşağıdakı redaksiyada verilsin:
 «16.11. müəyyən edilmiş struktur, əməkhaqqı fondu, hərbi qulluqçuların və işçilərin say həddi daxilində Nazirliyin aparatının və tabeliyində olan qurumların strukturunu, ştat cədvəlini və ayrılmış büdcə təxsisatı daxilində onların xərclər smetasını təsdiq edir;».
-16. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli, 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970; 2009-cu il, № 7, maddə 533) ilə təsdiq edilmiş «Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin:
+16. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli, 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970; 2009-cu il, № 7, maddə 533) ilə təsdiq edilmiş «Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^1]
 16.1. aşağıdakı məzmunda 9.4-1-ci bənd əlavə edilsin:
 «9.4-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək;»;
 16.2. 10.43-cü bənd aşağıdakı redaksiyada verilsin:
@@ -346,3 +346,5 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 dekabr 2009-cu il
 № 195
+
+[^1]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.

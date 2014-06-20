@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 “Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 23 fevral tarixli 66 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikası Prezidentinin 2001-ci il 20 iyul tarixli 544 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 7, maddə 481; 2005-ci il, № 5, maddə 403; 2008-ci il, № 3, maddə 175, № 11, maddə 970) ilə təsdiq edilmiş “Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi haqqında Əsasnamə”yə aşağıdakı məzmunda 8.4-1-ci bənd əlavə edilsin:
 “8.4-1. dini qurumlara münasibətdə qanunla nəzərdə tutulmuş qaydada və hallarda cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı nəzarət orqanının funksiyalarını həyata keçirir;”.
-2. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970) ilə təsdiq edilmiş “Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə”yə aşağıdakı məzmunda 10.18-1-ci bənd əlavə edilsin:
+2. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970) ilə təsdiq edilmiş “Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə”yə aşağıdakı məzmunda 10.18-1-ci bənd əlavə edilsin: [^1]
 “10.18-1. poçt xidməti göstərən müəssisələrə münasibətdə qanunla nəzərdə tutulmuş qaydada və hallarda cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı nəzarət orqanının funksiyalarını həyata keçirir;”.
 3. Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 391 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 323, № 12, maddə 1034; 2007-ci il, № 11, maddə 1105, № 12, maddə 1246) ilə təsdiq edilmiş “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”yə aşağıdakı məzmunda 9.32-1-ci bənd əlavə edilsin:
 “9.32-1. qeyri-hökumət təşkilatlarına münasibətdə qanunla nəzərdə tutulmuş qaydada və hallarda cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı nəzarət orqanının funksiyalarını həyata keçirmək;”.
@@ -20,3 +20,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti.
 Bakı şəhəri, 20 iyul 2009-cu il.
 № 130
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 20 iyun 2014-cü il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 6, maddə 635)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
