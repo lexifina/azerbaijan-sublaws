@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 2001-ci il 3 sentyabr tarixli 567 nömrəli Fərmanı ilə təsdiq edilmiş “Sınaq müddəti ilə müvafiq dövlət orqanlarında dövlət qulluğuna qəbul üçün əmək müqaviləsinin (kontraktının) nümunəsi”ndə dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2013-cü il 27 dekabr tarixli 875-IVQD nömrəli Qanununun tətbiqi ilə əlaqədar qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2001-ci il 3 sentyabr tarixli 567 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 9, maddə 582; 2003, № 8, maddə 441; 2005, № 9, maddə 800; 2009, № 6, maddə 419) ilə təsdiq edilmiş “Sınaq müddəti ilə müvafiq dövlət orqanlarında dövlət qulluğuna qəbul üçün əmək müqaviləsinin (kontraktının) nümunəsi”nin 1.1-ci bəndində “dövlət orqanının adı” sözlərindən sonra “, vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN)” sözləri əlavə edilsin, “vətəndaşlığı, şəxsiyyətini təsdiq edən sənəd, onun nömrəsi, verildiyi tarix və onu verən orqanın adı” sözləri “vətəndaşlığı, şəxsiyyətini təsdiq edən sənədin adı, onun seriya və nömrəsi, pin kodu, verildiyi tarix və onu verən orqanın adı” sözləri ilə əvəz edilsin, “təhsili, ixtisası, sənəti, peşəsi, bitirdiyi təhsil müəssisəsinin adı” sözlərindən sonra “, ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla, dövlət sosial sığorta şəhadətnaməsinin nömrəsi (SSN)” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 8 iyul 2014-cü il
+№ 208
