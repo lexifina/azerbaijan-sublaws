@@ -8,7 +8,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 2.3. həmin Qanunun 29.4-cü və 31.6-cı maddələrinin birinci cümlələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirir.”.
 2. “Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2003-cü il 2 yanvar tarixli 834 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, №1, maddə 26; 2006-cı il, №7, maddə 590; 2008-ci il, №3, maddə 174) 3-cü bəndinin ikinci cümləsi aşağıdakı redaksiyada verilsin:
 “Qeydə alınmayan qrant verilməsi və ya alınması haqqında müqavilələr (qərarlar) üzrə əməliyyatlar keçirilə bilməz.”.
-3. Azərbaycan Respublikası Prezidentinin 2004-cü il 12 fevral tarixli 27 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, №2, maddə 65) ilə təsdiq edilmiş “Qrant alınmasına (verilməsinə) dair müqavilələrin (qərarların) qeydiyyata alınması Qaydaları”nın 1.4-cü bəndi aşağıdakı redaksiyada verilsin:
+3. Azərbaycan Respublikası Prezidentinin 2004-cü il 12 fevral tarixli 27 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, №2, maddə 65) ilə təsdiq edilmiş “Qrant alınmasına (verilməsinə) dair müqavilələrin (qərarların) qeydiyyata alınması Qaydaları”nın 1.4-cü bəndi aşağıdakı redaksiyada verilsin: [^1]
 “Qeydə alınmayan qrant verilməsi və ya alınması haqqında müqavilələr (qərarlar) üzrə əməliyyatlar keçirilə bilməz.”.
 4. Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 391 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, №4, maddə 323, №12, maddə 1034; 2007-ci il, №11, maddə 1105, №12, maddə 1246; 2009-cu il, №7, maddə 533; №8, maddə 627; Azərbaycan Respublikası Prezidentinin 2009-cu il 1 oktyabr tarixli 160 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”yə aşağıdakı məzmunda 9.11-1-ci bənd əlavə edilsin:
 “9.11-1. qanunvericilikdə nəzərdə tutulmuş qaydada xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəliklərinin dövlət qeydiyyatı ilə bağlı sazişin hazırlanması üçün danışıqlar aparmaq;”.
@@ -20,3 +20,5 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 dekabr 2009-cu il.
 № 200
+
+[^1]: 24 iyul 2014-cü il tarixli 240 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
