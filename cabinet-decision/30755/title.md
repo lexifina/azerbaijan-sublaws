@@ -1,0 +1,11 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 27 avqust tarixli 118 nömrəli qərarı ilə təsdiq edilmiş "Müəssisə və təşkilatların, habelə sahibkarlıqla məşğul olan fiziki şəxslərin iş xüsusiyyətlərinə uyğun olaraq ciddi hesabat blanklarının tərtibi və tətbiqi Qaydaları"nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2010-cu il 11 avqust tarixli 1056 nömrəli Sərəncamı ilə təsdiq edilmiş "Azərbaycan Respublikasında rabitə və informasiya texnologiyalarının inkişafı üzrə 2010-2012-ci illər üçün Dövlət Proqramı"na (Elektron Azərbaycan)" əsasən "Azərbaycan Hava Yolları" Qapalı Səhmdar Cəmiyyətinin Müxtəlif Yığımlar üzrə Mərkəzləşdirilmiş İnformasiya Sisteminin yaradılması ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 27 avqust tarixli 118 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 8, maddə 662; 2005, № 2, maddə 134; 2006, № 3, maddə 299; 2009, № 2, maddə 157, № 10, maddə 853; 2012, № 3, maddə 252; Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 iyun tarixli 194 nömrəli qərarı) ilə təsdiq edilmiş "Müəssisə və təşkilatların, habelə sahibkarlıqla məşğul olan fiziki şəxslərin iş xüsusiyyətlərinə uyğun olaraq ciddi hesabat blanklarının tərtibi və tətbiqi Qaydaları"nda aşağıdakı dəyişikliklər edilsin:
+1.1. 1.2-ci və 1.6-cı bəndlərə "Azərbaycan Respublikasının Mərkəzi Bankı" sözlərindən əvvəl "Azərbaycan Hava Yolları" Qapalı Səhmdar Cəmiyyətinin Müxtəlif Yığımlar üzrə Mərkəzləşdirilmiş İnformasiya Sisteminin," sözləri əlavə edilsin;
+1.2. 1.5-ci bəndə "Kütləvi Ödənişlər üzrə Mərkəzləşdirilmiş İnformasiya Sisteminin" sözlərindən əvvəl "Azərbaycan Hava Yolları" Qapalı Səhmdar Cəmiyyətinin Müxtəlif Yığımlar üzrə Mərkəzləşdirilmiş İnformasiya Sisteminin," sözləri, "Azərbaycan Respublikasının Mərkəzi Bankı" sözlərindən əvvəl isə "Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası," sözləri əlavə edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Yaqub Eyyubov,
+Azərbaycan Respublikası Baş nazirinin birinci müavini
+Bakı şəhəri, 25 avqust 2014-cü il
+№ 289
