@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası vahid büdcə təsnifatının təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“ADA” Universitetinin Nizamnaməsi”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 8 iyul tarixli 211 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 10, maddə 866; 2006, № 3, maddə 303, № 5, maddələr 463, 468, № 8, maddə 731, № 9, maddə 822, № 11, maddə 994; 2007, № 1, maddə 50, № 10, maddə 1021, № 12, maddələr 1343, 1352; 2008, № 2, maddə 130, № 4, maddə 308, № 10, maddə 936; 2009, № 1, maddələr 22, 32, № 2, maddələr 144, 150, № 9, maddələr 736, 753; 2010, № 4, maddə 369, № 11, maddə 1048; 2011, № 1, maddə 66, № 4, maddə 365; 2012, № 9, maddə 934; 2013, № 8, maddə 1000, № 10, maddə 1202; 2014, № 1, maddələr 59, 69, № 2, maddə 201, № 5, maddə 557; Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 12 iyun tarixli 192 nömrəli və 13 iyun tarixli 194 nömrəli qərarları) ilə təsdiq edilmiş 4 nömrəli əlavə - “Büdcə xərclərinin inzibati təsnifatı”nın “Baş kredit sərəncamçıları” sütununda “Diplomatik Akademiyası” sözləri “ADA” Universiteti” sözləri ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİZADƏ
+Bakı şəhəri, 12 sentyabr 2014-cü il
+№ 306
