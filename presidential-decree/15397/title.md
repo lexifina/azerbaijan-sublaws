@@ -22,7 +22,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 13. “Əməliyyat-axtarış fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 11 noyabr tarixli 206 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, №11, maddə 622; 2002-ci il, №8, maddə 478; 2005-ci il, №4, maddə 299; 2006-cı il, №2, maddə 92) 2-ci bəndinə aşağıdakı əlavə və dəyişiklik edilsin:
 13.1. ikinci abzasında “II hissəsində” sözlərindən sonra “və 10-cu maddəsinin IX hissəsində” sözləri əlavə edilsin;
 13.2. üçüncü abzasında “10-cu maddəsinin IX və X hissələrində” sözləri “10-cu maddəsinin X hissəsində” sözləri ilə əvəz edilsin.
-14. “Əmək miqrasiyası haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 15 yanvar tarixli 250 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №1, maddə 29; 2004-cü il, №1, maddə 19) 3-cü bəndi çıxarılsın.
+14. “Əmək miqrasiyası haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 15 yanvar tarixli 250 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №1, maddə 29; 2004-cü il, №1, maddə 19) 3-cü bəndi çıxarılsın. [^1]
 15. “Özəl tibb fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 6 mart tarixli 296 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №3, I kitab, maddə 163; 2002-ci il, №8, maddə 481) 2-ci bəndinin üçüncü abzasından “və 17-ci maddəsinin ikinci hissəsində” sözləri çıxarılsın.
 16. “Texniki təhlükəsizlik haqqında” Azərbaycan Respublikası Qanununun icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 29 iyun tarixli 357 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №6, maddə 436) 2-ci bəndi çıxarılsın.
 17. “Azərbaycan Respublikasında vərəmlə mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 15 iyul tarixli 367 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №7, maddə 507) 2-ci bəndinin yeddinci abzasında “, Azərbaycan Respublikası Prezidentinin 1997-ci il 4 oktyabr tarixli 637 nömrəli Fərmanı ilə təsdiq olunmuş “Xüsusi razılıq (lisenziya) tələb olunan fəaliyyət növlərinin və onları verən icra hakimiyyəti orqanlarının siyahısı”nın 36-cı bəndinə müvafiq surətdə verilmiş” sözləri “qanunvericiliklə müəyyən edilmiş” sözləri ilə əvəz edilsin.
@@ -62,3 +62,5 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 İlham Əliyev, Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 sentyabr 2008-ci il
 № 826
+
+[^1]: 11 sentyabr 2014-cü il tarixli 275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 14-cü bənd ləğv edilmişdir.

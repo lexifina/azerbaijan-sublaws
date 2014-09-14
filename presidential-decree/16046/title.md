@@ -1,7 +1,7 @@
 Miqrasiya sahəsində Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına dəyişikliklər və əlavələr edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 "Miqrasiya idarəetmə sisteminin inkişafı və "Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi barədə" Azərbaycan Respublikasının 2008-ci il 24 iyun tarixli 658-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2008-ci il 5 avqust tarixli 805 nömrəli Fərmanına uyğun olaraq qərara alıram:
-1. Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 773 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 8, maddə 493; 2008-ci il, № 3, maddə 168) ilə təsdiq edilmiş "Azərbaycan Respublikasına immiqrasiya haqqında vəsatətə baxılması Qaydaları"na aşağıdakı dəyişikliklər və əlavələr edilsin:
+1. Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 773 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 8, maddə 493; 2008-ci il, № 3, maddə 168) ilə təsdiq edilmiş "Azərbaycan Respublikasına immiqrasiya haqqında vəsatətə baxılması Qaydaları"na aşağıdakı dəyişikliklər və əlavələr edilsin: [^1]
 1.1. 1-ci bənd aşağıdakı redaksiyada verilsin:
 "1. Azı iki il Azərbaycan Respublikasında qanuni əsaslarla müvəqqəti yaşayan, 18 yaşına çatmış, fəaliyyət qabiliyyəti olan əcnəbilər və vətəndaşlığı olmayan şəxslər Azərbaycan Respublikasında daimi yaşamaq üçün (immiqrant statusu almaq üçün) Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətinə vəsatət verə bilər.";
 1.2. 2-ci bənddə "Azərbaycan Respublikasına immiqrasiya üçün icazəni" sözləri "İmmiqrant statusunu" sözləri ilə əvəz edilsin;
@@ -40,3 +40,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 yanvar 2009-cu il
 № 44
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 sentyabr 2014-cü il tarixli 275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 14 sentyabr 2014-cü il, № 200; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 09, maddə 1055)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 sentyabr 2014-cü il tarixli 275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-bənd ləğv edilmişdir.

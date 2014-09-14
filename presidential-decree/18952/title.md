@@ -12,7 +12,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 4. “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 29 avqust tarixli 389 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 8, III kitab, maddə 612; 2001-ci il, № 7, maddə 462, № 10, maddə 640, № 12, maddə 755; 2002-ci il, № 1, maddə 49, № 5, maddələr 260, 275, № 8, maddələr 478, 484, 486; 2003-cü il, № 6, maddə 299, № 8, maddə 434, № 9, maddə 478, № 10, maddələr 546, 547, 560, 571, 582; 2004-cü il, № 1, maddələr 19, 26, № 3, maddələr 138, 141, № 4, maddə 235, № 5, maddələr 340, 341, 343, 345, 346, № 8, maddələr 607, 608, № 11, maddə 909, № 12, maddə 1005; 2005-ci il, № 2, maddələr 67, 69, № 4, maddələr 299, 303, № 8, maddə 702, № 9, maddələr 801, 802, № 12, maddə 1101; 2006-cı il, № 2, maddə 83, № 4, maddələr 321, 322, № 5, maddə 407, № 7, maddə 590, № 8, maddələr 662, 663, 674, 675, 679, № 9, maddə 743, № 11, maddələr 942, 945; 2007-ci il, № 1, maddə 11, № 2, maddə 87, № 3, maddə 230, № 7, maddə 715, № 8, maddələr 767, 769, № 11, maddələr 1110, 1116, 1120, № 12, maddə 1227; 2008-ci il, №1, maddə 7, № 3, maddə 186, № 6, maddə 504, № 8, maddə 713, № 10, maddə 894, № 11, maddə 969, № 12, maddələr 1060, 1061, 1062, 1065; 2009-cu il, № 3, maddə 163, № 4, maddə 226, № 5, maddə 330, № 7, maddələr 532, 535, 539, 540, 542, № 9, maddə 688) aşağıdakı məzmunda 2.39-cu və 2.40-cı bəndlər əlavə edilsin:
 “2.39. həmin Məcəllənin 398.1.6-cı maddəsində “müvafiq icra hakimiyyəti orqanı” dedikdə, Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti nəzərdə tutulur;
 2.40. həmin Məcəllənin 457.2-ci, 457.2-1-ci, 457.4-cü maddələrində “müvafiq icra hakimiyyəti orqanı” dedikdə, həmçinin Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti nəzərdə tutulur.”.
-5. Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 773 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, №8, maddə 493; 2008-ci il, №3, maddə 168; 2009-cu il, №1, maddə 11, №5, maddə 331, № 7, maddə 532) ilə təsdiq edilmiş “Azərbaycan Respublikasına immiqrasiya haqqında vəsatətə baxılması Qaydaları”na aşağıdakı əlavələr edilsin:
+5. Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 773 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, №8, maddə 493; 2008-ci il, №3, maddə 168; 2009-cu il, №1, maddə 11, №5, maddə 331, № 7, maddə 532) ilə təsdiq edilmiş “Azərbaycan Respublikasına immiqrasiya haqqında vəsatətə baxılması Qaydaları”na aşağıdakı əlavələr edilsin: [^1]
 1.1. 1-ci bəndə aşağıdakı məzmunda ikinci cümlə əlavə edilsin:
 “Vəsatət şəxsin Azərbaycan Respublikasında müvəqqəti yaşamaq üçün icazəsinin müddətinin bitməsinə azı 3 ay qalmış verilməlidir.”;
 1.2. 8-ci bəndə aşağıdakı məzmunda dördüncü cümlə əlavə edilsin:
@@ -23,3 +23,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 25 dekabr 2009-cu il
 № 205
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 sentyabr 2014-cü il tarixli 275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 14 sentyabr 2014-cü il, № 200; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 09, maddə 1055)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 sentyabr 2014-cü il tarixli 275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci bənd ləğv edilmişdir.
