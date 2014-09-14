@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin fəaliyyətinin təmin edilməsi ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına və sərəncamlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 6 mart tarixli 719 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin fəaliyyətinin təmin edilməsi ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına və sərəncamlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 6 mart tarixli 719 nömrəli Fərmanını Azərbaycan Respublikasının Miqrasiya Məcəlləsinə uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin fəaliyyətinin təmin edilməsi ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına və sərəncamlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 6 mart tarixli 719 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, №3, maddə 168; 2009, № 7, maddə 532) II hissəsinin 1-ci bəndinin ikinci cümləsinə “uçot məlumatları” sözlərindən sonra “, habelə Azərbaycan Respublikası konsulluğunun olmadığı xarici ölkələrdə (yerlərdə) yaşayan vətəndaşların yaşayış yeri barədə elektron qaydada Azərbaycan Respublikasının Xarici İşlər Nazirliyinə verdiyi məlumatlar” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 11 sentyabr 2014-cü il
+№ 274
