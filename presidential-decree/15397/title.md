@@ -53,7 +53,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 30.8. 7.4-cü bəndində “lisenziyanın” və “lisenziyanı” sözlərindən sonra müvafiq olaraq “və ya icazənin” və “və ya icazəni” sözləri əlavə edilsin;
 30.9. 7.5-ci bəndindən “, yerin təkindən istifadəyə lisenziya verilməsi Qaydalarının” sözləri çıxarılsın.
 31. Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 975 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, №10, maddə 580; 2006-cı il, №7, maddə 590) ilə təsdiq edilmiş “Radioaktiv xammalın çıxarılması və radioaktiv tullantıların, zərərli maddələrin basdırılması üçün yerin təkindən istifadə olunması Qaydaları”nın 1.1-ci və 2.2-ci bəndlərində “xüsusi razılıq (lisenziya) ” sözlərindən sonra “və ya icazə” sözləri əlavə edilsin.
-32. Azərbaycan Respublikası Prezidentinin 2007-ci il 19 mart tarixli 556 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, №3, maddə 235) ilə təsdiq edilmiş “Qiymətli metallar və qiymətli daşlarla əməliyyatlar aparan hüquqi şəxslərin, hərbi hissələrin, hərbi qurumların və sahibkarlıq fəaliyyəti ilə hüquqi şəxs yaratmadan məşğul olan fiziki şəxslərin uçotunun aparılması Qaydaları”na aşağıdakı əlavələr və dəyişiklik edilsin:
+32. Azərbaycan Respublikası Prezidentinin 2007-ci il 19 mart tarixli 556 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, №3, maddə 235) ilə təsdiq edilmiş “Qiymətli metallar və qiymətli daşlarla əməliyyatlar aparan hüquqi şəxslərin, hərbi hissələrin, hərbi qurumların və sahibkarlıq fəaliyyəti ilə hüquqi şəxs yaratmadan məşğul olan fiziki şəxslərin uçotunun aparılması Qaydaları”na aşağıdakı əlavələr və dəyişiklik edilsin:[^2]
 32.1. 2.3.1-ci bəndində “xüsusi icazənin (lisenziyanın) ” sözləri “xüsusi razılığın (lisenziyanın) və ya icazənin” sözləri ilə əvəz edilsin;
 32.2. 3.3.2-ci, 3.3.3-cü, 3.3.4-cü və 4.4-cü bəndlərində ismin müvafiq hallarında “xüsusi razılıq (lisenziya) ” sözlərindən sonra ismin müvafiq hallarında “və ya icazə” sözləri əlavə edilsin.
 33. Azərbaycan Respublikası Prezidentinin 2000-ci il 6 mart tarixli 351 nömrəli Sərəncamı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №3, II kitab, maddə 190; 2001-ci il, №10, maddə 640; 2003-cü il, №9, maddə 512) ilə təsdiq edilmiş “İstifadəyə verilən yer təki sahələrinin və onlarla əlaqədar işlərin dövlət qeydiyyatı və dövlət uçotunun aparılması Qaydaları”nın 2.1-ci bəndinin beşinci abzasında, 3.5-ci bəndinin birinci abzasında və 3.8-ci bəndində ismin müvafiq hallarında “xüsusi razılıq (lisenziya) ” sözlərindən sonra ismin müvafiq hallarında “və ya icazə” sözləri əlavə edilsin.
@@ -62,5 +62,10 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 İlham Əliyev, Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 sentyabr 2008-ci il
 № 826
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 31 avqust 2009-cu il tarixli 154 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 03 sentyabr 2009-cu il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 08, maddə 630)
+2. 11 sentyabr 2014-cü il tarixli 275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 14 sentyabr 2014-cü il, № 200; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 09, maddə 1055)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 11 sentyabr 2014-cü il tarixli 275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 14-cü bənd ləğv edilmişdir.
+[^2]: 31 avqust 2009-cu il tarixli 154 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 32-ci bənd ləğv edilmişdir.
