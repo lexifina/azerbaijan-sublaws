@@ -1,0 +1,7 @@
+“Azərbaycan Respublikasında avtomobil yollarının təsnifat göstəriciləri”nin və “Ümumi istifadədə olan avtomobil yollarının adlandırılması, indeksasiyası və qeydiyyata alınması Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 1 iyul tarixli 91 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Avtomobil yolları haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 20 iyun tarixli 997-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 11 iyul tarixli 230 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 1 iyul tarixli 91 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 7, maddə 582; 2007, № 11, maddə 1177; 2008, № 2, maddə 132; 2009, № 8, maddə 677; 2012, № 11, maddə 1197; 2014, № 5, maddə 549) ilə təsdiq edilmiş “Ümumi istifadədə olan avtomobil yollarının adlandırılması, indeksasiyası və qeydiyyata alınması Qaydaları”nın 7-ci hissəsində “bələdiyyələr tərəfindən” sözləri “bələdiyyələrin rəyi nəzərə alınmaqla, yerli icra hakimiyyəti orqanları tərəfindən” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 2 oktyabr 2014-cü il
+№ 322
