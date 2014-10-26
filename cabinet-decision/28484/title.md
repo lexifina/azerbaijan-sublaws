@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 28 sentyabr tarixli 197 nömrəli qərarı ilə təsdiq edilmiş “Suların vəziyyətinə təsir edən müəssisələrin, qurğuların və digər obyektlərin tikiləcəyi yerlərin müəyyənləşdirilməsi və onların tikinti layihələrinin razılaşdırılması, onların dövlət ekspertizası və istismara verilmə Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dəniz limanları haqqında” Azərbaycan Respublikasının 2014-cü il 18 aprel tarixli 945-IVQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli 395 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə”də dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 14 may tarixli 161 nömrəli Fərmanının 1.1.4-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 28 sentyabr tarixli 197 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 603; 2005, № 1, maddə 49, № 6, maddə 558; 2006, № 4, maddə 370, № 9, maddə 822; 2012, № 5, maddə 478; 2013, № 6, maddə 731) ilə təsdiq edilmiş “Suların vəziyyətinə təsir edən müəssisələrin, qurğuların və digər obyektlərin tikiləcəyi yerlərin müəyyənləşdirilməsi və onların tikinti layihələrinin razılaşdırılması, onların dövlət ekspertizası və istismara verilmə Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+1. 1.3-cü bənddə “liman xidməti” sözləri “liman idarəsi” sözləri ilə əvəz edilsin.
+2. 5.1-ci bənddə “liman xidməti nəzarətinin” sözləri “liman idarəsinin” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 23 oktyabr 2014-cü il
+№ 342
