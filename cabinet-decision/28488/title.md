@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 23 yanvar tarixli 12 nömrəli qərarı ilə təsdiq edilmiş "Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı"nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Dəniz limanları haqqında" Azərbaycan Respublikasının 2014-cü il 18 aprel tarixli 945-IVQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli 395 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə"də dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2014-cü il 14 may tarixli 161 nömrəli Fərmanının 1.1.4-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 23 yanvar tarixli 12 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 1, maddə 56; 2008, № 8, maddə 792, № 10, maddə 926; 2010, № 3, maddə 264, № 4, maddə 351) ilə təsdiq edilmiş "Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı"nın 21.2-ci bəndinin c) yarımbəndinin beşinci abzasında "yükvurma-yükboşaltma" sözləri "yükün aşırılması" sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 23 oktyabr 2014-cü il
+№ 347
