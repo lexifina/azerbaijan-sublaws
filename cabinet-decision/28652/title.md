@@ -1,0 +1,7 @@
+“Dəniz üzgüçülüyünün təhlükəsizliyi məsələləri üzrə normativ aktların təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 8 may tarixli 83 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dəniz limanları haqqında” Azərbaycan Respublikasının 2014-cü il 18 aprel tarixli 945-IVQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli 395 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə”də dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 14 may tarixli 161 nömrəli Fərmanının 1.1.4-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Dəniz üzgüçülüyünün təhlükəsizliyi məsələləri üzrə normativ aktların təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 8 may tarixli 83 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 5, maddə 364; 2003, № 8, maddə 460; 2006, № 6, maddə 584; 2007, № 10, maddə 1021; 2012, № 10, maddə 1031) 1-ci hissəsinin on birinci abzasında “Nizamnaməsi;” sözü “Nizamnaməsi təsdiq edilsin (əlavə olunur).” sözləri ilə əvəz edilsin, on ikinci abzası ləğv olunsun.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 23 oktyabr 2014-cü il
+№ 353
