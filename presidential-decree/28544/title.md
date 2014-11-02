@@ -1,0 +1,15 @@
+Azərbaycan Respublikası Prezidentinin 2005-ci il 12 sentyabr tarixli 292 nömrəli Fərmanı ilə təsdiq edilmiş “Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların dövriyyəsinə xüsusi icazə verilməsi Qaydaları”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikasının 2013-cü il 2 iyul tarixli 714-IVQ nömrəli Qanununun tətbiqi ilə əlaqədar qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2005-ci il 12 sentyabr tarixli 292 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 9, maddə 798, № 10, maddə 918; 2006, № 5, maddə 408; 2007, № 3, maddə 232, № 8, maddə 765; 2008, № 1, maddə 7, № 8, maddə 719; 2009, № 3, maddə 163; 2013, № 6, maddə 654; 2014, № 2, maddə 112) ilə təsdiq edilmiş “Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların dövriyyəsinə xüsusi icazə verilməsi Qaydaları”nın 3.2-ci bəndi aşağıdakı redaksiyada verilsin:
+“3.2. Xüsusi icazə sahiblərinin (sahibkarlar istisna olmaqla) fəaliyyətinin əşyaların dövriyyəsi şərtlərinə uyğunluğunun yoxlanılması məqsədi ilə ildə bir dəfə növbəti yoxlamalar, dövlət və yerli özünüidarəetmə orqanlarının, həmçinin hüquqi və fiziki şəxslərin əsaslandırılmış müraciətləri əsasında isə növbədənkənar yoxlamalar aparılır. Xüsusi icazə verilmiş sahibkarların fəaliyyətinin əşyaların dövriyyəsi şərtlərinə uyğunluğu “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş hallarda və qaydada yoxlanılır.”.
+2. Azərbaycan Respublikasının Nazirlər Kabineti:
+2.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+2.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+2.4. bu Fərmandan irəli gələn digər məsələləri həll etsin.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 31 oktyabr 2014-cü il
+№ 335
