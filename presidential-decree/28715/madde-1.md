@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər Azərbaycan Respublikasının və Tacikistan Respublikasının milli qanunvericiliyinə uyğun olaraq, səhiyyə sahəsində əməkdaşlığa yardım göstərir və dərinləşdirir, tibb elminin və texnologiyanın inkişafına, səhiyyənin maddi-texniki bazasının möhkəmləndirilməsinə, əhalinin sağlamlığının qorunmasına və hər iki Tərəfin vətəndaşlarının ixtisaslaşmış tibb müəssisələrinə müraciət və bərabərhüquqlu istifadə imkanının qorunub saxlanılmasına dair birgə tədbirlər həyata keçirəcəklər.

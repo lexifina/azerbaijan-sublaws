@@ -1,0 +1,2 @@
+Maddə 7
+Tərəflər dövlətlərinin ərazilərində aparılmış kliniki, bioekvivalent və digər sınaqların (tədqiqatların), dərman vasitələrinin (dərman preparatlarının), tibbi təyinatlı məmulatların və tibbi texnikanın (tibbi məmulatların) kliniköncəsi araşdırılmasının (tədqiqatının) nəticələrini, əczaçılıq müəssisələrinin, tibbi təyinatlı məmulatların və tibbi texnikanın (tibbi məmulatların) istehsalı müəssisələrinin təftiş yoxlamalarının nəticələrini tanıyacaqlar. Tərəflər, zərurət yarandıqda, əlavə sınaq, araşdırma, təftiş yoxlamaları təyin etmək hüququnu özlərində saxlayacaqlar.
