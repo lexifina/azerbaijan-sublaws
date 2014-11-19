@@ -1,0 +1,2 @@
+Maddə 7
+Torpaqdan istifadə və şəhərsalma fəaliyyəti ilə bağlı obyektin qorunması, istifadəsi və dövlət qorunması sahəsində münasibətlər Rusiya Federasiyasının torpaq qanunvericiliyi, şəhərsalma və memarlıq fəaliyyəti barədə Rusiya Federasiyasının qanunvericiliyi, ətraf mühitin mühafizəsi barədə Rusiya Federasiyasının qanunvericiliyi, həmçinin Rusiya Federasiyası xalqlarının mədəni irs obyektlərinin (mədəniyyət və tarixi abidələrin) qorunması, istifadəsi, yayılması və dövlət qorunması sahəsində Rusiya Federasiyasının qanunvericiliyi ilə tənzimlənir.
