@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər öz ölkələrinin ərazilərini heyvanların, heyvan mənşəli məhsulların və xammalın, heyvan genetik materiallarının, baytarlıq preparatlarının, yemlərin və baytarlıq nəzarətinə aid digər malların Tərəflərin ölkələrinin ərazilərindən ixrac, idxal və tranziti zamanı heyvanların infeksion və parazitar xəstəliklərə yoluxmasının və ərazilərində yayılmasının qarşısını almaq məqsədi ilə əməkdaşlığı həyata keçirirlər.
