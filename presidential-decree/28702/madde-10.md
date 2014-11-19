@@ -1,0 +1,2 @@
+Maddə 10
+Bu Protokolun müddəaları Tərəflərin dövlətlərinin iştirakçısı olduğu digər beynəlxalq müqavilələrdən irəli gələn hüquq və öhdəliklərə toxunmur.

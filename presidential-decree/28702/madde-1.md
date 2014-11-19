@@ -1,0 +1,4 @@
+Maddə 1
+Tərəflər, təyinat məntəqəsinin digər Tərəfin dövlətinin ərazisində yerləşdiyi təqdirdə, bir Tərəfin dövlətinin ərazisindən aparılan malların və nəqliyyat vasitələrinin dövlət sərhədində qeydiyyatı zamanı eldə etdikləri məlumatın (bundan sonra - ilkin məlumat) və həmin Tərəfin dövlətinin ərazisinə malların və nəqliyyat vasitələrinin gətirilməsi zamanı digər Tərəfin əldə etdiyi məlumatların (bundan sonra - gətirilmə barədə məlumatlar) elektron mübadiləsini mütəmadi əsasda təşkil edir və həyata keçirirlər.
+Tərəflər ilkin məlumat və gətirilmə barədə məlumatlardan ticarətin təhlükəsizliyinin artırılması və sadələşdirilməsi məqsədi ilə istifadə edəcəklər.
+Tərəflər məlumat mübadiləsini öz səlahiyyətləri çərçivəsində və Tərəflərin dövlətlərinin milli qanunvericiliyinə uyğun olaraq həyata keçirəcəklər.
