@@ -1,0 +1,15 @@
+“Azərbaycan Respublikasının Əmək Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2014-cü il 17 oktyabr tarixli 1059-IVQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 15 aprel tarixli 122 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2014-cü il 17 oktyabr tarixli 1059-IVQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. Müəyyən edilsin ki, Azərbaycan Respublikasının Əmək Məcəlləsinin 13-cü maddəsinin 6-cı hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir.
+4. “Azərbaycan Respublikasının Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 15 aprel tarixli 122 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 4, maddə 231; 2000, № 3, I kitab, maddə 159; 2008, № 7, maddə 611, № 8, maddə 719, № 10, maddə 896; 2009, № 2, maddə 71, № 12, maddələr 977, 987; 2011, № 7, maddə 633; 2012, № 6, maddə 545; 2014, № 7, maddə 791) ikinci hissəsinin yeddinci abzasının “a” bəndində “Azərbaycan Respublikası Əmək Məcəlləsinin” sözlərindən sonra “13-cü maddəsinin altıncı hissəsində,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 21 noyabr 2014-cü il
+№ 368
