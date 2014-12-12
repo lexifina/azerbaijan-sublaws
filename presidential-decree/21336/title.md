@@ -89,7 +89,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 14.1. 9.20-ci bənddə “ixtisaslarının artırılmasını” sözləri “əlavə təhsilini” sözləri ilə əvəz edilsin;
 14.2. aşağıdakı məzmunda 9.20-1-ci bənd əlavə edilsin:
 “9.20-1. qanunvericiliyə uyğun olaraq tabeliyində olan dövlət təhsil müəssisələrinin maliyyələşdirilməsini həyata keçirir;”.
-15. Azərbaycan Respublikası Prezidentinin 2003-cü il 4 yanvar tarixli 837 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 1, maddə 29; 2007-ci il, № 5, maddə 451; 2008-ci il, № 7, maddə 616; 2010-cu il, № 10, maddə 852; Azərbaycan Respublikası Prezidentinin 2011-ci il 17 yanvar tarixli 369 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Milli Elmlər Akademiyasının Nizamnaməsi”nə aşağıdakı dəyişikliklər edilsin:
+15. Azərbaycan Respublikası Prezidentinin 2003-cü il 4 yanvar tarixli 837 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 1, maddə 29; 2007-ci il, № 5, maddə 451; 2008-ci il, № 7, maddə 616; 2010-cu il, № 10, maddə 852; Azərbaycan Respublikası Prezidentinin 2011-ci il 17 yanvar tarixli 369 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Milli Elmlər Akademiyasının Nizamnaməsi”nə aşağıdakı dəyişikliklər edilsin: [^1]
 15.1. 15-ci bəndin onuncu abzasında “aspirantura” sözü “dissertantlıq” sözü ilə əvəz edilsin;
 15.2. 39-cu bəndin dördüncü abzasında “ali məktəblərin” sözləri “ali təhsil müəssisələrinin” sözləri ilə, on beşinci abzasında “ixtisaslarının artırılmasını” sözləri “əlavə təhsilini” sözləri ilə əvəz edilsin;
 15.3. 47-ci bənddə “ali məktəblərin” sözləri “o cümlədən ali təhsil müəssisələrinin” sözləri ilə əvəz edilsin;
@@ -497,3 +497,5 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 15 fevral 2011-ci il
 № 381
+
+[^1]: 11 dekabr 2014-cü il tarixli 386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 15-bənd ləğv edilmişdir.
