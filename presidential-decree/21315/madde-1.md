@@ -1,0 +1,2 @@
+Maddə 1 Məqsəd
+Bu Anlaşma Memorandumunun məqsədi, Tərəflərin hər birinin qanunvericiliyinə, qanun və qaydalara və hər bir dövlətdə ehtiyatların idarə olunması ilə bağlı prinsiplərə ciddi şəkildə riayət etməklə, qarşılıqlı fayda, bərabərlik və qarşılıq əsasında, bərpa olunan enerji, yəni külək, günəş, geotermal, biokütlə, hidro, hidrogen və “elektrokimyəvi akkumulyasiya elementi” və s. sahədə ikitərəfli texniki əməkdaşlığı həvəsləndirmək və təşviq etmək üçün hökumət və özəl sektor müəssisələri, qurumları və şirkətləri arasında əməkdaşlığa əsas yaratmaqdan ibarətdir.
