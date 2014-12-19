@@ -323,7 +323,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 40.3. 9.3-cü bənddə “məktəbəqədər uşaq” sözləri “məktəbəqədər təhsil” sözləri ilə əvəz edilsin;
 40.4. 9.8-ci bənddə “tədris” sözü “təhsil” sözü ilə əvəz edilsin, “, həkimlərin, əczaçıların və digər səhiyyə işçilərinin peşəkarlığının yüksəldilməsi üzrə tədbirləri, o cümlədən onların müəyyən olunmuş qaydada attestasiyasını həyata keçirmək” sözləri çıxarılsın.
 41. Azərbaycan Respublikası Prezidentinin 2006-cı il 27 sentyabr tarixli 462 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 9, maddə 740; 2008-ci il, № 1, maddə 6; 2009-cu il, № 12, maddə 983) ilə təsdiq edilmiş “Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi haqqında Əsasnamə”nin 8.8-ci bəndində “ixtisasının artırılması” sözləri “əlavə təhsili” sözləri ilə əvəz edilsin.
-42. Azərbaycan Respublikası Prezidentinin 2006-cı il 15 dekabr tarixli 488 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 12, maddə 1035; 2007-cı il, № 2, maddə 91) ilə təsdiq edilmiş “Azərbaycan Respublikası Xarici İşlər Nazirliyinin Diplomatik Akademiyasının Nizamnaməsi”nə aşağıdakı dəyişikliklər və əlavələr edilsin:
+42. Azərbaycan Respublikası Prezidentinin 2006-cı il 15 dekabr tarixli 488 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 12, maddə 1035; 2007-cı il, № 2, maddə 91) ilə təsdiq edilmiş “Azərbaycan Respublikası Xarici İşlər Nazirliyinin Diplomatik Akademiyasının Nizamnaməsi”nə aşağıdakı dəyişikliklər və əlavələr edilsin: :[^2]
 42.1. 1.2-ci bənd aşağıdakı redaksiyada verilsin:
 “1.2. Akademiya Azərbaycan Respublikası Xarici İşlər Nazirliyini və digər dövlət orqanlarını, beynəlxalq və qeyri-hökumət təşkilatlarını, xarici və yerli özəl qurumları xüsusi ixtisaslı kadrlarla təmin edən, ali və əlavə təhsil proqramlarını həyata keçirən, fundamental və tətbiqi elmi tədqiqatlar aparan ali təhsil müəssisəsidir.”;
 42.2. 1.4-cü bəndin üçüncü cümləsində “tədris-elm-istehsalat birlikləri (assosiasiyaları) yaratmaq, ərazi tədris-istehsalat birliklərinə və assosiasiyalarına daxil olmaq” sözləri “təhsil birlikləri, assosiasiyaları və ittifaqları yaratmaq, eləcə də bu kimi təşkilatlara üzv olmaq” sözləri ilə əvəz edilsin və bəndə aşağıdakı məzmunda dördüncü cümlə əlavə edilsin:
@@ -499,3 +499,4 @@ Bakı şəhəri, 15 fevral 2011-ci il
 № 381
 
 [^1]: 11 dekabr 2014-cü il tarixli 386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 15-bənd ləğv edilmişdir.
+[^2]: 15 dekabr 2014-cü il tarixli 401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 42-ci bənd ləğv edilmişdir.

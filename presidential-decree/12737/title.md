@@ -47,7 +47,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 "Zərurət yarandıqda, bu müddət Dövlət Reyestr Xidməti tərəfindən əsaslandırılmaqla 1 aydan çox olmayan müddətə uzadıla bilər.";
 2.2.16. Əsasnaməyə aşağıdakı məzmunda 27-ci bənd əlavə edilsin:
 "27. Şəxsin müraciəti əsasında ona Dövlət Reyestrindən çıxarış təqdim oluna bilər. Dövlət Reyestrinin informasiya sistemindən alınmış çıxarış Dövlət Reyestri Xidmətinin vəzifəli şəxsi tərəfindən imzalanmalıdır. Xüsusi proqram təminatı vasitəsilə verilən Dövlət Reyestrinin məlumatı elektron imza vasitəsilə də təsdiq edilə bilər.".
-3. Azərbaycan Respublikası Prezidentinin 2006-cı il 15 dekabr tarixli 488 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikası Xarici Işlər Nazirliyinin Diplomatik Akademiyasının Nizamnaməsi"nin 1.6-cı bəndi çıxarılsın, 1.7-ci bəndi müvafiq olaraq 1.6-cı bənd hesab edilsin.
+3. Azərbaycan Respublikası Prezidentinin 2006-cı il 15 dekabr tarixli 488 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikası Xarici Işlər Nazirliyinin Diplomatik Akademiyasının Nizamnaməsi"nin 1.6-cı bəndi çıxarılsın, 1.7-ci bəndi müvafiq olaraq 1.6-cı bənd hesab edilsin.[^1]
 4. Azərbaycan Respublikası Prezidentinin 2005-ci il 21 oktyabr tarixli 1055 nömrəli Sərəncamı ilə təsdiq edilmiş "Azərbaycan Respublikasında rabitə və informasiya texnologiyalarının inkişafı üzrə 2005-2008-ci illər üçün Dövlət Proqramı (Elektron Azərbaycan)"nda (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 10, maddə 943; 2006-cı il, № 7, maddə 590, № 9, maddə 743) aşağıdakı dəyişikliklər edilsin:
 4.1. IV bölmənin 4.3-cü bəndində "Registrinin" sözü "Reyestrinin" sözü ilə əvəz edilsin;
 4.2. VII bölmənin 7.3.16-cı bəndində "Registrinin" sözü "Reyestrinin" sözü ilə əvəz edilsin.
@@ -56,3 +56,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 fevral 2007-ci il
 № 525
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2014-cü il tarixli 401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 19 dekabr 2014-cü il, № 278, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 12, maddə 1555)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2014-cü il tarixli 401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
