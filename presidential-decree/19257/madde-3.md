@@ -1,0 +1,4 @@
+Maddə 3 Məqsədlər
+1. Bu Memorandumun müddəalarının tətbiqi Azərbaycan Respublikasının və Moldova Respublikasının qanunvericiliyinə və Tərəflərin dövlətlərinin qoşulduğu beynəlxalq müqavilələrə uyğundur və Tərəflərin milli maraqlarına zidd olmayaraq həyata keçirilir.
+2. Tərəflər, Azərbaycan Respublikası və Moldova Respublikasının milli qanunvericiliyinə müvafiq olaraq, digər Tərəfi onun yurisdiksiyasına aid olan milli qanunvericiliyin pozulmasına və ya pozula biləcəyinə dair şübhə yaradan məlumatlarla təmin etmək üçün lazımi səylər göstərirlər.
+3. Tərəflər baş verən və ya ehtimal olunan böhranın qarşısının alınması üçün zəruri məlumat mübadiləsinin vacib bir amil olduğuna inanaraq, öz yurisdiksiyasında olan bazarlarda baş verən və digər Tərəfin tənzimlənən bazarlarına ziyan vura biləcək hadisələrə xüsusi diqqət yetirir və öz milli qanunvericiliyinə uyğun olaraq digər Tərəfi bu barədə xəbərdar edirlər.
