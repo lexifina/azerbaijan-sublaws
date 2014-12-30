@@ -1,0 +1,2 @@
+Maddə 7 Məxfilik
+Hər bir Tərəf digər Tərəfin təqdim etdiyi texniki sənədlər, patentlər və ya digər texniki məlumatların və biliyin (məsələn, əqli mülkiyyət hüquqları çərçivəsində) məhdud çərçivədə istifadəsi və ya hər hansı üçüncü tərəfə məhdud çərçivədə ötürülməsi ilə bağlı şərtlərə əməl edir. Bu Anlaşma Memorandumu çərçivəsində mübadilə edilən məlumat və sənədlər həmin məlumatı və sənədləri təqdim edən Tərəfin əvvəlcədən yazılı razılığı olmadan üçüncü tərəflərə ötürülməməlidir.
