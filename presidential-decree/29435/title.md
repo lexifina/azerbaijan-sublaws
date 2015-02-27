@@ -1,0 +1,14 @@
+“Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 20 iyun tarixli 984-IVQD nömrəli Qanununun tətbiqi və “Dövlət sirri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2004-cü il 5 noyabr tarixli 139 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 8 iyul tarixli 217 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+1. “Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 20 iyun tarixli 984-IVQD nömrəli Qanununun tətbiqi və “Dövlət sirri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2004-cü il 5 noyabr tarixli 139 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 8 iyul tarixli 217 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 7, maddə 799) 4-cü hissəsi aşağıdakı redaksiyada verilsin:
+“4. Azərbaycan Respublikasının Baş Prokurorluğuna tövsiyə edilsin, Azərbaycan Respublikasının Daxili İşlər Nazirliyinə, Azərbaycan Respublikasının Dövlət Sərhəd Xidmətinə və Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidmətinə tapşırılsın ki, şəxsin xüsusi əhəmiyyətli, tam məxfi və məxfi məlumatlarla işləməyə buraxılması ilə bağlı yoxlama tədbirlərini keçirərkən, “Dövlət sirri haqqında” Azərbaycan Respublikası Qanununun 23.1.7-ci maddəsində nəzərdə tutulan əsasın olub-olmaması barədə Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin rəyini alsınlar.”.
+2. Azərbaycan Respublikasının Nazirlər Kabineti:
+2.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+2.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 26 fevral 2015-ci il
+№ 480
