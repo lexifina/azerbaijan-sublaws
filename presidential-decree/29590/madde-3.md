@@ -1,0 +1,3 @@
+Maddə 3
+Tərəflər öz səlahiyyətləri çərçivəsində Azərbaycan Respublikasının və Şimali Osetiya-Alaniya Respublikasının (Rusiya Federasiyası) ərazilərində qeydiyyatdan keçmiş təsərrüfat subyektləri (bundan sonra - təsərrüfat subyektləri) arasında təşkilati-hüquqi formasından asılı olmayaraq, onlar tərəfindən Azərbaycan Respublikasının qanunvericiliyinə və Rusiya Federasiyasının qanunvericiliyinə uyğun olaraq bağlanmış müqavilələr əsasında birbaşa əlaqələrin qurulmasına yardım edirlər.
+Göndərilən malların və göstərilən xidmətlərin həcmi, nomenklaturası, qiyməti, həmçinin qarşılıqlı hesablaşma qaydaları və şərtləri təsərrüfat subyektləri tərəfindən bağlanılan müvafiq müqavilələrdə göstərilir. Tərəflər bu müqavilələrdən irəli gələn öhdəliklərə görə məsuliyyət daşımırlar.

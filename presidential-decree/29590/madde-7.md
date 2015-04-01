@@ -1,0 +1,2 @@
+Maddə 7
+Tərəflər öz səlahiyyətləri çərçivəsində müəssisələrin yenidən qurulması və müasirləşdirilməsinə yönəldilmiş birgə investisiya layihələrinin həyata keçirilməsinə, yeni istehsal güclərinin yaradılmasına, həmçinin Azərbaycan Respublikasının qanunvericiliyinə və Rusiya Federasiyasının qanunvericiliyinə uyğun həyata keçirilən və Tərəflər arasında ayrıca müqavilələrlə müəyyən edilən digər sərmayə qoyuluşlarına yardım edirlər.
