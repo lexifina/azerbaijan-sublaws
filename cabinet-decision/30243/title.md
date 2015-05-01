@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 12 dekabr tarixli 308 nömrəli qərarı ilə təsdiq edilmiş “Təbii fəlakətlər və digər fövqəladə hallar zamanı zəruri olan malların və nəqliyyat vasitələrinin, canlı heyvanların, tez xarab olan malların, radioaktiv maddələrin, kütləvi informasiya məqsədləri üçün materialların, Azərbaycan Respublikasının qanunvericilik, icra və məhkəmə hakimiyyəti orqanlarının, Azərbaycan Respublikası Mərkəzi Bankının ünvanlarına göndərilən və bu qəbildən olan başqa malların gömrük rəsmiləşdirilməsinin güzəştli və sadələşdirilmiş Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 12 dekabr tarixli 308 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 12, maddə 1372) ilə təsdiq edilmiş “Təbii fəlakətlər və digər fövqəladə hallar zamanı zəruri olan malların və nəqliyyat vasitələrinin, canlı heyvanların, tez xarab olan malların, radioaktiv maddələrin, kütləvi informasiya məqsədləri üçün materialların, Azərbaycan Respublikasının qanunvericilik, icra və məhkəmə hakimiyyəti orqanlarının, Azərbaycan Respublikası Mərkəzi Bankının ünvanlarına göndərilən və bu qəbildən olan başqa malların gömrük rəsmiləşdirilməsinin güzəştli və sadələşdirilmiş Qaydaları”nın sonuna aşağıdakı məzmunda “Qeyd” əlavə edilsin:
+“Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.”.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 1 may 2015-ci il
+№ 154
