@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 30 iyun tarixli 110 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat vasitələrinin təhlükəsiz hərəkətinin təmin edilməsinə nəzarət Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 16 dekabr tarixli 1133-IVQD nömrəli Qanununun tətbiqi və “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 2 fevral tarixli 448 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 30 iyun tarixli 110 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 6, maddə 475; 2002, № 11, maddə 675; 2003, № 8, maddə 460; 2005, № 10, maddə 973; 2006, № 6, maddə 584; 2007, № 10, maddə 1021; 2008, № 2, maddə 116; 2009, № 2, maddə 144, № 9, maddə 736; 2013, № 8, maddə 1023) ilə təsdiq edilmiş “Nəqliyyat vasitələrinin təhlükəsiz hərəkətinin təmin edilməsinə nəzarət Qaydaları”nın 2.2-ci bəndində “texniki nəzarətetmə vasitələrinin” sözləri “xüsusi texniki vasitələrinin” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 21 aprel 2015-ci il
+№ 115
