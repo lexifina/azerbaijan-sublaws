@@ -1,0 +1,8 @@
+"İxrac nəzarəti haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə bağlı bəzi normativ aktların təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 15 dekabr tarixli 230 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 15 dekabr tarixli 230 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 12, maddə 1230; 2006, № 9, maddə 822, № 11, maddə 1000; 2007, № 4, maddə 387, № 10, maddə 1021, № 12, maddə 1337; 2009, № 2, maddə 144; 2010, № 6, maddə 558; 2012, № 9, maddə 925; 2014, № 1, maddə 69, № 6, maddə 747) ilə təsdiq edilmiş "İxrac nəzarətinə düşən malların nomenklaturuna uyğun, habelə işlərin, xidmətlərin, əqli fəaliyyətin nəticələrinin qanunvericiliklə müəyyən edilmiş siyahısındakı malların (işlərin, xidmətlərin, əqli fəaliyyətin nəticələrinin) kateqoriyaları və bölmələri üzrə xüsusi icazə verən, ixrac nəzarətini, xüsusi icazə verilməsindən əvvəl və sonra yoxlamaları, ikili təyinatlı malların sifariş edilmiş məqsədlər üçün istifadə olunmasına nəzarəti həyata keçirən icra hakimiyyəti orqanlarının Siyahısı"nın "10-İML Hərbi təyinatlı mallar" kateqoriyasının "ML10" bölməsinin 4-cü sütununa birinci halda "Azərbaycan Respublikasının Müdafiə Nazirliyi," sözlərindən sonra "Milli Təhlükəsizlik Nazirliyi," sözləri əlavə edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 12 may 2015-ci il
+№ 179
