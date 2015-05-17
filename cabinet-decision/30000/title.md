@@ -1,0 +1,7 @@
+“Qaz təchizatında mühafizə zonaları və təhlükəsizlik tədbirləri Qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 21 iyun tarixli 103 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Standartlaşdırma haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 30 sentyabr tarixli 1046-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 31 oktyabr tarixli 817 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 21 iyun tarixli 103 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 6, maddə 381; 2002, № 11, maddə 675; 2004, № 9, maddə 750, № 12, maddə 1077; 2006, № 9, maddə 822; 2007, № 2, maddə 185; 2008, № 5, maddələr 430, 432; 2009, № 9, maddələr 738, 757, № 10, maddə 857; 2014, № 1, maddə 57, № 6, maddə 747) ilə təsdiq edilmiş “Qaz təchizatında mühafizə zonaları və təhlükəsizlik tədbirləri Qaydaları”nın 1.1-ci bəndində “insanların həyatını, sağlamlığını və əmlakını” sözləri “insan həyatı və ya sağlamlığını, ətraf mühiti və dövlətin əmlak maraqlarını” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 12 may 2015-ci il
+№ 181
