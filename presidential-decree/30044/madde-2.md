@@ -1,0 +1,2 @@
+Maddə 2
+Tərəflər, barəsində cinayət yolu ilə əldə edilmiş gəlirlərin leqallaşdırılması, terrorçuluğun maliyyələşdirilməsi və əlaqədar cinayət fəaliyyəti ilə bağlı olmasına dair şübhələrin mövcud olduğu pul vəsaitləri və ya digər əmlakla əməliyyatlarla əlaqədar sərəncamlarında olan məlumatların toplanması, emalı və təhlili mərhələlərində qarşılıqlı əməkdaşlıq edir, o cümlədən məlumat mübadiləsini həyata keçirir, həmçinin həmin əməliyyatların aparılmasında iştirak edən fiziki və hüquqi şəxslərin fəaliyyətinə dair məlumat mübadiləsində qarşılıqlı əməkdaşlığı həyata keçirirlər.

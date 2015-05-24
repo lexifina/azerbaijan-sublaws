@@ -1,0 +1,3 @@
+Maddə 4
+1. Sorğunun icrası sorğu edilən Tərəfin dövlətinin suverenliyinə, təhlükəsizliyinə, ictimai asayişinə və ya digər mühüm maraqlarına zərər verdiyi, sorğu edilən Tərəfin dövlətinin qanunvericiliyinə və (və ya) beynəlxalq öhdəliklərinə zidd olduğu, həmçinin sorğuda göstərilən faktlar barədə sorğu edilən Tərəfin dövlətində artıq məhkəmə araşdırması aparıldığı halda, sorğunun icrasından tam və ya qismən imtina edilə bilər.
+2. Əgər sorğu edilən Tərəf sorğunun icrasından imtina edilməsinə dair qərar qəbul edərsə, həmin qərarın qəbul edilməsinin səbəbini göstərməklə, sorğu edən Tərəfi bu barədə məlumatlandırır.

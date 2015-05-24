@@ -1,0 +1,5 @@
+Maddə 5
+1. Bu Saziş çərçivəsində əldə edilmiş məlumatdan onu təqdim etmiş Tərəfin yazılı razılığı olmadan sorğu edilmə və təqdim olunma məqsədlərindən başqa digər məqsədlər üçün istifadə edilə bilməz.
+2. Bu Saziş çərçivəsində əldə edilmiş məlumat məxfidir və ona məlumatı alan Tərəfin dövlətinin qanunvericiliyi ilə yerli mənbələrdən əldə olunmuş eyni xarakterli məlumatlara münasibətdə tətbiq olunan məxfilik prinsipi şamil olunur.
+3. Tərəflər, dövlətlərinin hər birinin qanunvericiliyini və beynəlxalq öhdəliklərini rəhbər tutaraq, bu Saziş çərçivəsində əldə edilmiş məlumatın təsadüfi və ya qeyri-qanuni surətdə məhv edilməkdən, dəyişdirilməkdən, açıqlanmaqdan, həmçinin istənilən digər sanksiyalaşdırılmamış istifadə hallarından qorunmasına yönəlmiş zəruri təşkilati və texniki tədbirləri yerinə yetirirlər.
+4. Bu Saziş çərçivəsində əldə edilmiş məlumat onun təqdim edilmə məqsədlərinin tələb etdiyindən artıq olmayan müddətdə saxlanılır. Məlumat Tərəflərin dövlətlərinin hər birinin hüquqi aktlarına uyğun olaraq məhv edilməlidir.
