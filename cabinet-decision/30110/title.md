@@ -1,0 +1,7 @@
+“Sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nın və “Ailənin orta aylıq gəlirinin hesablanması Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 2 fevral tarixli 32 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Ünvanlı dövlət sosial yardımı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2015-ci il 24 fevral tarixli 1204-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 16 mart tarixli 1106 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 2 fevral tarixli 32 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 2, maddə 181, № 11, maddə 994; 2007, №3, maddə 301, № 4, maddə 395; 2008, № 2, maddə 130, № 7, maddə 678; 2010, № 3, maddə 264, № 4, maddə 359; 2011, № 5, maddə 449; 2012, № 12, maddə 1365) ilə təsdiq edilmiş “Sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nın 3.8-ci bəndində “1 il” sözləri “2 il” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 22 may 2015-ci il
+№ 197
