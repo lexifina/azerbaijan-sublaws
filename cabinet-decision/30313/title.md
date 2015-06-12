@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin kollegiyasının tərkibi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 14 iyun tarixli 146 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 18 dekabr tarixli 409 nömrəli Fərmanının 4.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin kollegiyasının tərkibi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 14 iyun tarixli 146 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 6, maddə 574; 2007, № 11, maddə 1180; 2008, № 7, maddə 691; 2011, № 12, maddə 1254; 2014, № 10, maddə 1327; Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 16 mart tarixli 78 nömrəli qərarı) 2-ci hissəsinin “Kollegiyanın üzvləri” bölməsindən “Sultanov Zakir İmran oğlu - Tikilən Obyektlərin Birləşmiş Müdiriyyətinin rəisi” sözləri çıxarılsın və həmin bölməyə “Bayramov Rafiq Yasin oğlu - Mədəniyyət və Turizm Nazirliyi aparatının rəhbəri” sözlərindən sonra “Sultanov Zakir İmran oğlu - Mədəniyyət və Turizm Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinin rəisi” sözləri əlavə edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 12 iyun 2015-ci il
+№ 226
