@@ -8,3 +8,6 @@ Bakı şəhəri, 16 iyun 2015-ci il
 № 231
 ___________________________
 * Əlavə dərc olunmur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyun 2021-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 iyun 2021-ci il, № 133 Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 686)
+2. 18 may 2022-ci il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 559)
