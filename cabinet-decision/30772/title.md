@@ -1,0 +1,9 @@
+Torpağın alınmasını zəruri edən dövlət ehtiyacının və həmin torpağı alan orqanın müəyyən edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Torpaqların dövlət ehtiyacları üçün alınması haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar əlavə tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 fevral tarixli 382 nömrəli Fərmanının 1.1-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Samur-Abşeron suvarma sisteminin yenidən qurulması” layihəsinə daxil olan “Taxtakörpü su anbarının SES ilə birlikdə tikintisi”, “Vəlvələçay-Taxtakörpü kanalının tikintisi”, “Taxtakörpü-Ceyranbatan kanalının tikintisi”, “Şabran, Siyəzən və Xızı rayonlarının ərazisində mövcud suvarılan torpaqların su təminatının yaxşılaşdırılması və yeni suvarılan torpaqların istifadəyə verilməsi”, “Şimal çaylarında sugötürən qurğuların və nəqledici kanalların tikintisi”, habelə “Şəmkirçay çayı üzərində dəryaçanın tikintisi” kompleks layihəsinə daxil olan “Şəmkirçay təsərrüfatlararası paylayıcı kanalların və suvarma şəbəkələrinin tikintisi” layihələrinin həyata keçirilməsi zamanı tikinti altına düşən torpaq sahələrini dövlət ehtiyacları üçün alan orqan Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti müəyyən edilsin.
+2. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinə tapşırılsın ki, bu qərarın 1-ci hissəsində adları çəkilən layihələr üzrə torpaq sahələrinin dövlət ehtiyacları üçün alınması ilə bağlı hazırlıq tədbirlərini “Torpaqların dövlət ehtiyacları üçün alınması haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq həyata keçirsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər təqdim etsin.
+3. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 3 avqust 2015-ci il
+№ 272
