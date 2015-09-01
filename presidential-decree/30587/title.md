@@ -1,0 +1,8 @@
+“Məhkəmələr və hakimlər haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi və məhkəmə islahatlarının həyata keçirilməsinə dair tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 1 dekabr tarixli 30 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Məhkəmələr və hakimlər haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi və məhkəmə islahatlarının həyata keçirilməsinə dair tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 1 dekabr tarixli 30 nömrəli Fərmanını “Məhkəmələr və hakimlər haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 30 dekabr tarixli 1168-IVQD nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Məhkəmələr və hakimlər haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi və məhkəmə islahatlarının həyata keçirilməsinə dair tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 1 dekabr tarixli 30 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 12, maddə 744; 2000, № 1, maddə 34; 2001, № 10, maddə 640; 2002, № 8, maddə 478; 2006, № 7, maddələr 590, 593; 2009, № 11, maddə 888; 2010, № 7, maddə 610; 2015, № 1, maddə 16) 7-ci hissəsinin birinci abzasında “Qanununun” sözündən sonra “110-cu maddəsinin beşinci abzasında nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 31 avqust 2015-ci il
+№ 586
