@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 12 fevral tarixli 27 nömrəli qərarı ilə təsdiq edilmiş “İstifadəyə yararsız yeyinti məhsullarının götürülməsi, zərərsizləşdirilməsi və ya məhv edilməsi Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 28 aprel tarixli 1267-IVQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 5 iyun tarixli 1259 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 12 fevral tarixli 27 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 2, maddə 128; 2009, № 1, maddə 32; 2014, № 2, maddə 201, № 7, maddə 930) ilə təsdiq edilmiş “İstifadəyə yararsız yeyinti məhsullarının götürülməsi, zərərsizləşdirilməsi və ya məhv edilməsi Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+1. 1-ci və 2-ci hissələrə “yararlılıq müddəti qurtarmış” sözlərindən sonra “, genetik modifikasiya olunmuş bitkilərin, yaxud müasir biotexnoloji və gen mühəndisliyi metodları ilə yaradılmış kənd təsərrüfatı bitki materiallarının və ya genetik modifikasiya olunmuş bitkilərin genetik materiallarından istifadə edilərək istehsal olunmuş” sözləri əlavə edilsin.
+2. 15-ci hissəyə “məhv edilir” sözlərindən əvvəl “, habelə genetik modifikasiya olunmuş bitkilər, yaxud müasir biotexnoloji və gen mühəndisliyi metodları ilə yaradılmış kənd təsərrüfatı bitki materialları və ya genetik modifikasiya olunmuş bitkilərin genetik materiallarından istifadə edilərək istehsal olunan yeyinti məhsulları” sözləri əlavə edilsin.
+Azərbaycan Respublikasının Baş naziri Artur RASİ-ZADƏ
+Bakı şəhəri, 5 oktyabr 2015-ci il
+№ 316
