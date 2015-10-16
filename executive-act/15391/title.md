@@ -1,0 +1,70 @@
+“Dövlət qeydiyyatına alınmışdır”
+Azərbaycan Respublikasının
+Ədliyyə Nazirliyi
+Qeydiyyat № 3359
+24 avqust 2007-ci il
+Nazir ___________ Fikrət Məmmədov
+Mətbu nəşrlərin təsis edilməsi barədə müraciətlərin qəbuluna və uçotunun aparılmasına dair
+Q A Y DA L A R[^1]
+Ümumi müddəalar
+1. Bu Qaydalar “Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikası Qanununa dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 11.05.2002-ci il tarixli Fərmanı ilə mətbu nəşrlərin təsis edilməsi ilə əlaqədar Ədliyyə Nazirliyinə həvalə edilmiş vəzifələrin icrası qaydalarını müəyyən edir.
+2. Qanunvericiliyə uyğun olaraq dövlət orqanları, bələdiyyələr, siyasi partiyalar, ictimai birliklər, idarə, müəssisə və təşkilatlar, Azərbaycan Respublikası ərazisində daimi yaşayan vətəndaşlar təklikdə və ya başqaları ilə birlikdə mətbu nəşrlər təsis etmək hüququna malikdirlər.
+3. Xarici dövlətlərin hüquqi və fiziki şəxslərinin Azərbaycan Respublikası ərazisində mətbu nəşr təsis etməsi Azərbaycan Respublikasının bağladığı beynəlxalq müqavilələrlə tənzimlənir.
+4. Məhkəmənin qanuni qüvvəyə minmiş hökmü ilə cəzaçəkmə müəssisələrində cəza çəkən, fəaliyyət qabiliyyətsizliyi məhkəmə tərəfindən təsdiq edilən şəxslər, habelə dövlət qeydiyyatından keçməyən, yaxud fəaliyyəti qanunla qadağan olunan ictimai birliklər, siyasi partiyalar mətbu nəşr təsis edə bilməzlər.
+Mətbu nəşrlərin təsis edilməsi barədə müraciətlərin qəbulu
+5. Mətbu nəşr təsis etmək istəyən şəxs və ya səlahiyyətli nümayəndəsi həmin nəşrin çapından 7 gün əvvəl müəyyən edilmiş nümunəyə əsasən (əlavə 1 və əlavə 2) Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsinə rəsmi müraciət edir.
+İki nüsxədə tərtib edilən müraciətdə mətbu nəşr barədə aşağıdakı məlumatlar əks etdirilir:
+5.1. adı, məqsədi, dövriliyi, hüquqi ünvanı;
+5.2. təsisçisinin, əgər təyin edilibsə redaktorunun (baş redaktorunun) adı, soyadı, şəxsiyyətini təsdiq edən sənədin nömrəsi və verilmə tarixi;[^2]
+5.3. təsisçi fiziki şəxsdirsə, onun fəaliyyət qabiliyyətli olması və hazırda cəzaçəkmə müəssisəsində cəza çəkməməsi;
+5.4. Müraciətə aşağıdakı sənədlər əlavə olunur: [^3]
+- mətbu nəşr fiziki şəxs tərəfindən təsis olunduqda onun şəxsiyyətini təsdiq edən sənədin surəti;
+- mətbu nəşrin redaktorunun (baş redaktorunun) şəxsiyyətini təsdiq edən sənədin surəti;
+- mətbu nəşrin redaktorunun (baş redaktorunun) ali təhsilini təsdiq edən sənədin notarial qaydada təsdiq olunmuş surəti.
+Təsisçi fiziki şəxsdirsə, imzası notariat qaydasında təsdiq edilməlidir və şəxsiyyətini təsdiq edən sənədin surəti əlavə edilir.
+Mətbu nəşrin təsisçisi, yaxud redaksiyası hüquqi şəxsdirsə, müraciətdə bu barədə məlumatlar göstərilməlidir. Məlumata hüquqi şəxsin adı, dövlət qeydiyyatına alındığı tarix, qeydiyyat nömrəsi və dövlət qeydiyyatını həyata keçirən orqanın adı göstərilməlidir. Həmçinin həmin hüquqi şəxsin notariat qaydasında təsdiq olunmuş nizamnaməsi müraciətə əlavə olunur.
+Mətbu nəşrin təsis edilməsinə dair müraciətdə əks olunan məlumatların düzgünlüyünə müraciət edən şəxs məsuliyyət daşıyır və bu barədə müraciətdə müvafiq qeyd aparılır.
+Müraciətin hər iki nüsxəsinə qəbul edilmə tarixi yazılır.
+6. Müraciətin hər iki nüsxəsi kargüzarlıqda qeydiyyatdan keçirilərək Qeydiyyat və notariat baş idarəsinin Hüquqi şəxslər və vətəndaşlıq vəziyyəti idarəsinə təqdim edilir.
+7. Müraciətin müəyyən edilmiş formaya uyğun tərtib edilməsi, nəzərdə tutulan bütün məlumatların onda əks etdirilməsi məsul əməkdaş tərəfindən yoxlanılır.
+Əgər müraciətdə nöqsanlar varsa 5 gün müddətində onların aradan qaldırılması barədə müvafiq izah verilir.
+Mətbu nəşr reyestrə daxil edilərkən müraciətlərin hər iki nüsxəsinə məsul əməkdaş tərəfindən müvafiq ştamp vurulmaqla reyestrə daxil edilmə nömrəsi əks etdirilir və müraciətin bir nüsxəsi təsisçinin ünvanına poçt xidməti vasitəsilə göndərilir. Eyni zamanda, təsisçinin arzusu ilə həmin nüsxə fərdi qaydada ona təqdim edilə bilər.
+9. Mətbu nəşrlərin reyestrinə daxil edilmiş məlumatlar dəyişdiyi halda həmin məlumatlar reyestrə daxil edilmək üçün təsisçi və ya səlahiyyətli şəxs tərəfindən təqdim olunmalıdır.
+10. Naxçıvan Muxtar Respublikasının Ədliyyə Nazirliyi və yerlərdə rayon (şəhər) qeydiyyat şöbələri vahid dövlət reyestrinin aparılması məqsədilə hüquqi şəxs kimi dövlət qeydiyyatına alınmış mətbu nəşrlərin redaksiyası və onlarla bağlı dövlət reyestrində edilmiş bütün dəyişikliklər barəsində Ədliyyə Nazirliyinə mütəmadi məlumat təqdim edirlər.
+Mətbu nəşrlərin uçotunun aparılması
+11. Mətbu nəşrlərin uçotu Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsinin Hüquqi şəxslər və vətəndaşlıq vəziyyəti idarəsi tərəfindən kağız və elektron formada tərtib olunan reyestrin aparılmasını təşkil edir. Reyestrə məlumatların daxil edilməsini idarənin məsul əməkdaşı həyata keçirir və o, reyestr məlumatlarının təhrif edilməsinə görə məsuliyyət daşıyır.
+12. Reyestr kitabı (əlavə 3) illər üzrə tərtib edilir və bütün məlumatlar kompüterləşdirilməklə vahid informasiya-sorğu sistemi təşkil edilir.
+13. Hər bir mətbu nəşr üzrə məlumatlar müraciətin daxil olma ardıcıllığına və qeydiyyat nömrəsinə uyğun olaraq 5 gün müddətində reyestrə daxil edilir. Müraciətdə göstərilmiş bütün məlumatlar reyestr kitabında qeyd edilir.
+14. Eyni adlı mətbu nəşrlərin buraxılışının qarşısını almaq məqsədilə müraciət qəbul edilərkən eyni adlı mətbu nəşrin mövcudluğu araşdırılmalı və bu barədə ərizəçiyə məlumat verilərək bunun "Əmtəə nişanları və coğrafi göstəricilər haqqında" Azərbaycan Respublikasının Qanununa müvafiq olaraq yolverilməzliyi izah edilməlidir.
+15. Reyestrə daxil edilmiş mətbu nəşrlərin təsisçilərinin tərkibi dəyişildikdə həmin faktın reyestrə daxil edilməsi məqsədilə Ədliyyə Nazirliyinə müraciət edilməlidir. Müraciətdə mətbu nəşrin adı, qeydiyyat tarixi və nömrəsi, təsisçi fiziki şəxs olduqda onun soyadı, adı, atasının adı və yeni təsisçi və ya təsisçilər fiziki şəxs olduqda onun və ya onların soyadı, adı, atasının adı, hüquqi şəxs və ya şəxslər olduqda isə onun və ya onların firma adı, qeydiyyat tarixi və nömrəsi göstərilməlidir. Müraciət təsisçilər və ya səlahiyyətli şəxslər tərəfindən imzalanmalıdır.
+Təsisçisi hüquqi şəxs olan mətbu nəşrlərin təsisçilərinin tərkibi dəyişildikdə həmin faktın reyestrə daxil edilməsi məqsədilə Ədliyyə Nazirliyinə təqdim edilən müraciətdə habelə təsisçinin firma adı, qeydiyyat tarixi və nömrəsi göstərilməlidir.
+16. Mətbu nəşrlərin reyestrə daxil edilməsini təsdiq edən müraciət itirildikdə və ya yararsız hala düşdükdə onun dublikatını almaq üçün həmin mətbu nəşrin təsisçisi fiziki şəxs olduqda notariat qaydasında təsdiq olunmuş yeni müraciət, hüquqi şəxs olduqda isə qurumun öz möhürü ilə təsdiq edilmiş müraciət tərtib edilərək Ədliyyə Nazirliyinə təqdim olunmalıdır. Həmin müraciətə təsisçinin ərizəsi, sənədin itirilməsi barədə dərc edilmiş elan, sənədin tapılmadığı barədə Polis İdarəsindən arayış əlavə olunur.
+17. Reyestrin kağız və elektron variantları arasında uyğunsuzluq aşkar edildikdə, kağız varianta üstünlük verilir.
+18. Reyestr kitabında yol verilmiş yanlışlıq yalnız əlavə qeydlər edilməklə aradan qaldırılır, qüvvəsini itirmiş qeydlərin üzərindən xətt çəkilir, qeydin aparılması tarixi göstərilir və soyadı qeyd olunmaqla reyestri tərtib edən şəxs tərəfindən imzalanır.
+19. Mətbu nəşrin təsis edilməsi barədə təqdim edilmiş məlumatların yanlış olması və ya mətbu nəşrin buna hüququ olmayan şəxslər tərəfindən təsis edilməsi sonradan məlumat daxil olduqda, mətbu nəşrin fəaliyyətinə xitam verilməsi barədə müvafiq məhkəmə qarşısında məsələ qaldırılır və bu məsələ öz həllini tapdıqdan sonra həmin mətbu nəşr reyestrdən çıxarılır.
+20. Mətbu nəşrin təsisçisi Ədliyyə Nazirliyinə rəsmi müraciət etmədən yayıldıqda, yaxud müraciətdə göstərilən məlumatların doğru olmadığı aşkarlandıqda, Nazirliyin Qeydiyyat və notariat baş idarəsi həmin nəşrin fəaliyyətinə xitam verilməsi barədə müvafiq məhkəmə qarşısında məsələ qaldırmaq hüququna malikdir.
+21. Hər bir mətbu nəşr barəsində təqdim edilmiş sənədlər müvafiq qovluqda reyestrdəki sıra ardıcıllığı ilə nömrələnməklə tikilir və saxlanılır.
+22. Reyestr məlumatları açıqdır və yeni mətbu nəşrlər barəsində məlumatlar mütəmadi olaraq "Ədliyyə" qəzetində dərc olunur və müvafiq dövlət orqanlarına göndərilir.
+ | Mətbu nəşrlərin təsis edilməsi barədə müraciətlərin qəbuluna və uçotunun aparılmasına dair Qaydalara 1 №-li əlavə (fiziki şəxslər üçün müəyyən edilmişdir)
+Azərbaycan Respublikasının Ədliyyə Nazirliyinə MÜRACİƏT
+“Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq mətbu nəşr təsis etmək və “___” _____________ 200___-ci il tarixdən etibarən həmin nəşrin çapına başlamaq arzusundayam. Bununla əlaqədar qeyd edilən Qanunun 14-cü maddəsinə müvafiq olaraq aşağıdakı məlumatları bildirirəm: 1. Mətbu nəşrin adı: ___________________________________________________________________ 2. Məqsədi: __________________________________________________________________________ 3. Dövriliyi: __________________________________________________________________________ 4. Hüquqi ünvanı: _____________________________________________________________________ _____________________________________________________________________________________ 5. Təsisçinin vətəndaşlığı, şəxsiyyətini təsdiq edən sənədin nömrəsi və verilmə tarixi: _____________________________________________________________________________________ _____________________________________________________________________________________ 6. Təsisçinin fəaliyyət qabiliyyətliliyi: ____________________________________________________ 7. Təsisçinin məhkumluğu (cəza çəkilməsi): ______________________________________________ 8. Redaktorun (baş redaktorun) adı, soyadı, yaşadığı ünvan: ________________________________ _____________________________________________________________________________________ 9. Redaktorun (baş redaktorun) vətəndaşlığı və təhsili: _____________________________________ _____________________________________________________________________________________ “Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikası Qanununun 14 və 22-ci maddələrinin və Müraciətdə göstərilən məlumatların düzgünlüyünü təsdiq edirəm və məzmunu ilə tanış olduğumu bildirirəm. Yanlış məlumat verilməsinə görə qanunla məsuliyyət müəyyən edilməsindən xəbərdaram.
+İmza: | __________________________________ (imza notariat qaydasında təsdiq edilir) | (________________________________) (adı və soyadı)
+Əlaqə telefonları: _______________________________________________________ Tarix: “___” ______________ 200___-ci il
+ | Mətbu nəşrlərin təsis edilməsi barədə müraciətlərin qəbuluna və uçotunun aparılmasına dair Qaydalara 2 №-li əlavə (hüquqi şəxslər üçün müəyyən edilmişdir)
+Azərbaycan Respublikasının Ədliyyə Nazirliyinə MÜRACİƏT
+“Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq mətbu nəşr təsis etmək və “___” _____________ 200___-ci il tarixdən etibarən həmin nəşrin çapına başlamaq arzusundayam. Bununla əlaqədar qeyd edilən Qanunun 14-cü maddəsinə müvafiq olaraq aşağıdakı məlumatları bildirirəm: 1. Mətbu nəşrin adı: ___________________________________________________________________ 2. Məqsədi: __________________________________________________________________________ 3. Dövriliyi: __________________________________________________________________________ 4. Hüquqi ünvanı: ____________________________________________________________________ _____________________________________________________________________________________ 5. Təsisçinin firma adı, qeydiyyat nömrəsi, tarixi və hüquqi ünvanı: _____________________________________________________________________________________ _____________________________________________________________________________________ _____________________________________________________________________________________ 6. Redaktorun (baş redaktorun) adı, soyadı, yaşadığı ünvan: _______________________________ _____________________________________________________________________________________ 9. Redaktorun (baş redaktorun) vətəndaşlığı və təhsili: ____________________________________ _____________________________________________________________________________________ “Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikası Qanununun 14 və 22-ci maddələrinin və “Mətbu nəşrlərin təsis edilməsi barədə müraciətlərin qəbulu və uçotunun aparılmasına dair” Qaydaların məzmunu ilə tanış olduğumu bildirirəm və müraciətdə göstərilən məlumatların düzgünlüyünü təsdiq edirəm.
+İmza: | __________________________________ | (________________________________)
+ | (imza hüquqi şəxsin möhürü ilə təsdiq edilir) | (adı və soyadı)
+Əlaqə telefonları: _______________________________________________________ Tarix: “___” ______________ 200___-ci il
+Mətbu nəşrlərin təsis edilməsi barədə müraciətlərin qəbuluna və uçotunun aparılmasına dair
+müvəqqəti Qaydalara 3 №-li əlavə
+Mətbu nəşrlərin uçotunun aparılmasına dair reyestr kitabı
+a) reyestr №-si b) reyestrə daxil edilmə tarixi | c) mətbu nəşrin adı | e) məqsədi l) dövriliyi | m) hüquqi ünvanı n) əlaqə telefonu | v) təsisçi haqqında məlumat | f) redaktor (baş redaktor) haqqında məlumat
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 iyun 2009-cu il tarixli 20-T nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı (Azərbaycan Respublikasının Normativ Aktlarının Bülleteni, 2009-cu il, № 06)
+2. 14 oktyabr 2015-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı
+BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 oktyabr 2015-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı ilə ləğv edilmişdir.
+[^2]: 23 iyun 2009-cu il tarixli 20-T nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı ilə 5.2-ci bənddə "surəti" sözü "nömrəsi və verilmə tarixi" sözləri ilə əvəz edilmişdir.
+[^3]: 23 iyun 2009-cu il tarixli 20-T nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı ilə 5.4-cü bənd əlavə edilmişdir.
