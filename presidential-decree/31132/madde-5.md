@@ -1,0 +1,2 @@
+Maddə 5
+Tərəflər muzey, kitabxana və ictimai arxivlər arasında əməkdaşlığı dəstəkləyirlər. Mədəni mülkiyyət nümunələri nümayiş etdirildikdə, Tərəflər öz qanunvericiliklərinə və tərəfdar çıxdıqları beynəlxalq müqavilələrə uyğun olaraq, onların qorunması və təhlükəsizliyi üçün bütün lazımi tədbirləri görürlər. Bundan əlavə, onlar milli kitabxanalar arasında birbaşa əlaqələri, xüsusilə Azərbaycan və Argentina mövzusunda materialların əldə olunmasını dəstəkləyirlər.
