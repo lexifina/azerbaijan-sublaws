@@ -1,0 +1,2 @@
+Maddə 3
+Razılığa gələn Tərəflər dövlət muzey və kitabxanaları arasında əməkdaşlığı dəstəkləyirlər. Mədəni mülkiyyətin nümayiş etdirilməsi halında, Tərəflər dövlətlərinin milli qanunvericiliklərinə və iştirakçısı olduqları beynəlxalq müqavilələrə əsasən, onların qorunması və təhlükəsizliyi üçün lazımi tədbirlər görürlər. Bundan əlavə, onlar milli kitabxanalar arasında birbaşa əlaqələri, xüsusilə Azərbaycan və Uruqvayla bağlı materiallara çıxışı dəstəkləyirlər.
