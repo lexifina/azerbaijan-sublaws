@@ -1,0 +1,62 @@
+Büdcədən maliyyələşdirilən müəssisələrdə, təşkilatlarda çalışmış və özlərindən asılı olmayaraq iş yerindən məhrum olmuş məcburi köçkünlərin həyat şəraitinin yaxşılaşdırılması tədbirləri haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Respublikaya edilmiş hərbi təcavüz nəticəsində 1000-ə yaxın təhsil və 700-dən çox səhiyyə müəssisəsi, 2000-dən artıq mədəniyyət ocağı və digər humanitar istiqamətli sosial obyektlər işğal altında qalmış, burada işləyən on minlərlə qulluqçu və fəhlələr iş yerlərindən məhrum olaraq acınacaqlı vəziyyətə düşmüşlər.
+Bu qəbildən olan məcburi köçkünlərin ağır həyat şəraitini yaxşılaşdırmaq, işlə təmin etmək və onlara mütəmadi olaraq əmək haqqı verilməsi məqsədilə Nazirlər Kabineti qərara alır:
+1. Respublikanın əlaqədar nazirlik, dövlət komitələri, idarə və müəssisə rəhbərləri, yerli icra hakimiyyəti orqanları əraziləri işğal olunmuş rayonların mövcud idarəetmə strukturlarını saxlamaq və onların fəaliyyətindən bilavasitə istifadə etməklə büdcədən maliyyələşdirilən müəssisə və təşkilatlarda işləmiş məcburi köçkünlərin təcili surətdə işlə təmin edilməsi üçün qəti tədbirlər görsünlər.
+Məcburi köçkünlərin müvəqqəti məskunlaşmış olduqları şəhər və rayon icra hakimiyyətləri işlə təmin edilmiş köçkünlərə əmək haqlarının verilməsi ilə əlaqədar müvafiq dövlət orqanlarına lazımi köməklik göstərsinlər.
+[^1]2. Maliyyə Nazirliyi və müvafiq icra hakimiyyəti orqanları büdcədən maliyyələşdirilən müəssisə və təşkilatlarda işləmiş, lakin özlərindən asılı olmayan səbəblərə görə işlə təmin edilməmiş məcburi köçkünlərə 2017-ci il yanvarın 1-dək orta əmək haqlarının verilməsini təmin etsinlər.[^2]
+3. Dövlətstatkom və Dövlətqaçqınkom əraziləri işğal edilmiş rayonların icra hakimiyyətləri ilə birlikdə işlə təmin olunmuş məcburi köçkünlərin dəqiq uçotunun aparılmasını təşkil etsinlər və hər ay bu barədə Maliyyə Nazirliyinə məlumat təqdim etsinlər.[^3]
+4. Maliyyə Nazirliyinə və Dövlətqaçqınkoma tapşırılsın ki, işlə təmin olunmuş məcburi köçkünlərə onların işlə təmin olunduqları aydan başlayaraq nəzərdə tutulmuş müavinətlərin verilməsini dayandırsınlar (müavinətin dayandırılması yalnız köçkün ailəsinin işlə təmin olunmuş üzvünə aiddir).[^4]
+4-1. Büdcədən maliyyələşdirilən müəssisə və təşkilatlarda çalışmış, lakin özlərindən asılı olmayan səbəblərə görə işlə təmin edilməmiş məcburi köçkünlərə pensiya yaşına çatdıqda, orta aylıq əməkhaqqının verilməsi dayandırılır.[^5]
+5. Nəzərə alınsın ki, “Qaçqınların və məcburi köçkünlərin statusu haqqında”, “Azərbaycan Respublikasında əhalinin məşğulluğu haqqında” və “Vətəndaşların pensiya təminatları haqqında” Azərbaycan Respublikasının qanunlarında və eləcə də bu qanunlar barədə Nazirlər Kabinetinin qəbul etdiyi normativ sənədlərdə məcburi köçkün problemlərinin həlli öz əksini tapmışdır.
+Baş nazir S.HÜSEYNOV
+Bakı şəhəri, 10 may 1994-cü il
+№ 181
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 oktyabr 1994-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+2. 14 fevral 1995-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+3. 30 mart 1999-cu il tarixli 56 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, №3, maddə 210)
+4. 10 may 1999-cu il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, №5, maddə 328)
+5. 30 dekabr 1999-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, №12, maddə 775)
+6. 21 dekabr 2000-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №12, maddə 874)
+7. 18 yanvar 2002-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, №1, maddə 89)
+8. 13 fevral 2003-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, №2, maddə 136)
+9. 2 mart 2004-cü il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, №3, maddə 186)
+10. 18 aprel 2005-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, №4, maddə 385)
+11. 22 may 2006-cı il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, №5, maddə 475)
+12. 22 avqust 2007-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, №8, maddə 856)
+13. 9 aprel 2009-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 04, maddə 278)
+14. 6 aprel 2010-cu il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 04, maddə 353)
+15. 9 mart 2011-ci il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti 10 mart 2011-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011-ci il, № 03, maddə 233)
+16. 6 aprel 2012-ci il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ( Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 04, maddə 389)
+17. 11 fevral 2013-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 14 fevral 2013-cü il, № 34; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 02, maddə 191)
+18. 19 may 2014-cü il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 05, maddə 584)
+19. 16 mart 2015-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 3, maddə 322)
+20. 18 sentyabr 2015-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 2 oktyabr 2015-ci il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 10, maddə 1221)
+21. 17 mart 2016-cı il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 03, maddə 625)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 mart 2004-cü il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2005-ci il yanvarın 1-dək uzadılmışdır.
+    18 aprel 2005-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2006-cı il yanvarın 1-dək uzadılmışdır.
+    22 may 2006-cı il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2006-cı il dekabrın 30-dək uzadılmışdır.
+    13 mart 2007-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2007-ci il iyunun 30-dək uzadılmışdır.
+    22 avqust 2007-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2008-ci il yanvarın 1-dək uzadılmışdır.
+[^2]: 28 oktyabr 1994-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ikinci bəndinin müddəti 1995-ci il yanvarın 1-dək uzadılmışdır.
+    2 mart 2004-cü il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2005-ci il yanvarın 1-dək uzadılmışdır.
+    14 fevral 1995-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ikinci bəndinin müddəti 1995-ci il sentyabrın 1-dək uzadılmışdır.
+    30 mart 1999-cu il tarixli 56 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının ikinci bəndinin müddəti 2000-ci il yanvarın 1-dək uzadılmışdır.
+    30 dekabr 1999-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2001-ci il yanvarın 1-dək uzadılmışdır.
+    21 dekabr 2000-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli, 181 nömrəli qərarının 2-ci bəndinin müddəti 2002-ci ilin yanvarın 1-dək uzadılmışdır.
+    18 yanvar 2002-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli, 181 nömrəli qərarının 2-ci bəndinin müddəti 2003-cü il yanvarın 1-dək uzadılmışdır.
+    13 fevral 2003-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2004-cü il yanvarın 1-dək uzadılmışdır.
+    9 aprel 2009-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2010-cu il yanvarın 1-dək uzadılmışdır.
+    6 aprel 2010-cu il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci bəndinin müddəti 2011-ci il yanvarın 1-dək uzadılmışdır.
+    9 mart 2011-ci il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci hissəsinin müddəti 2012-ci il yanvarın 1-dək uzadılmışdır.
+    6 aprel 2012-ci il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci hissəsinin müddəti 2013-cü il yanvarın 1-dək uzadılmışdır.
+    11 fevral 2013-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci hissəsinin müddəti 2014-cü il yanvarın 1-dək uzadılmışdır.
+    16 mart 2015-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci hissəsinin müddəti 2016-cı il yanvarın 1-dək uzadılmışdır.
+    17 mart 2016-cı il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 2-ci hissəsinin müddəti 2017-ci il yanvarın 1-dək uzadılmışdır.
+[^3]: 28 oktyabr 1994-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə üçüncü bəndindəki “Dövlətqaçqınkom” sözündən sonra, “Respublikanın əlaqədar nazirlik, dövlət komitələri, idarə və müəssisələri”sözləri əlavə edilmişdir.
+[^4]: 10 may 1999-cu il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 181 nömrəli qərarının 4-cü bəndi qüvvədən düşmüş hesab edilmişdir.
+[^5]: 19 may 2014-cü il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-1-ci hissə əlavə edilmişdir.
+    18 sentyabr 2015-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-1-ci hissəsində “dövlət büdcəsindən maliyyələşən müəssisələrdə çalışmanın yaş həddinə çatdıqda” sözləri “pensiya yaşına çatdıqda” sözləri ilə əvəz edilmişdir.
