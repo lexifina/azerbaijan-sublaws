@@ -1,0 +1,7 @@
+Maddə 3
+Əməkdaşlıq formaları
+1. Tərələr əməkdaşlığı aşağıdakı formalarda həyata keçirəcəklər:
+- rəhbərlərin qarşılıqlı səfərləri, rəsmi və xalq əlaqələri kimi qüvvədə olan əməkdaşlıq mexanizmləri əsasında məlumat mübadiləsi üçün çoxtərəfli platforma yaratmaq;
+- hər iki Tərəfin ümumi tələblərinə cavab verərək, ümumi analiz, kooperativ planlaşdırma, texniki-iqtisadi qarşılıqlı fəaliyyət, bilik mübadiləsi və potensialın artırılması vasitəsilə beynəlxalq, bazar və peşəkar standartlar üzrə əhəmiyyətli nümunəvi layihələr hazırlayacaq, birgə tədqiqatları, kadrların mübadiləsini və hazırlanmasını təşkil edəcək, “İpək Yolu İqtisadi Kəməri”nin birgə yaradılmasına müvafiq ölkələri və beynəlxalq təşkilatları cəlb edəcəklər;
+- Tərəflər “İpək Yolu İqtisadi Kəməri” təşəbbüsü çərçivəsində qarşılıqlı faydalı əməkdaşlığın uyğun modellərini geniş şəkildə tətbiq edəcək və infrastruktur tikintisi, daşıma proseslərində və nəqliyyat əməliyyatlarında logistika texnologiyalarının tətbiqinin stimullaşdırılmasma, sənaye parklarına, istehsal gücünün birləşdirilməsinə yönəldilmiş böyük layihələrin işlənilib hazırlanmasını və həyata keçirilməsini dəstəkləyəcək və bazar əməliyyatları, kömək qismində vasitələr, beynəlxalq və sosial kapital, eləcə də qarışıq hökumət və sosial kapital hesabına böyük layihələrin maliyyələşdirilməsini təşviq edəcək, mübadilə və əməkdaşlığı gücləndirəcək, layihələrin təhlükəsizliyini təmin edəcəklər.
+2. Tərəflər bəzi spesifik sahələrdə müvafiq sənədlərin imzalanması yolu ilə əməkdaşlıq edə bilərlər.
