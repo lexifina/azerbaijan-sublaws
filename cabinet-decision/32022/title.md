@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 20 iyul tarixli 383 nömrəli Sərəncamında dəyişikliklər edilməsi və Səhmdar Cəmiyyətinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 18 sentyabr tarixli 622 nömrəli Fərmanının 2.8-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 9, maddə 869; 2007, № 1, maddə 45, № 3, maddə 312, № 10, maddə 1021; 2008, № 2, maddə 116; 2009, № 6, maddə 491, № 10, maddə 846, № 12, maddə 1061; 2010, № 3, maddə 264, № 4, maddə 359, № 7, maddə 702, № 12, maddə 1122; 2014, № 3, maddə 321, № 10, maddə 1322; 2015, № 4, maddə 474) ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”nın 12-ci hissəsindən birinci halda “, respublika ərazisində yük və sərnişin daşıma” sözləri çıxarılsın.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 28 yanvar 2016-cı il
+№ 23
