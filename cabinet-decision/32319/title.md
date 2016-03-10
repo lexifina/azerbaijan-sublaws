@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 9 fevral tarixli 39 nömrəli qərarı ilə təsdiq edilmiş “Narkotik vasitələrin və psixotrop maddələrin tibbi məqsədlərlə istifadə edilməsi qaydası və şərtləri, habelə narkomanlıq xəstəliyinə düçar olan şəxslər barəsində tibbi tədbirlərin tətbiq edilməsi Qaydası”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin 2013-cü il 24 iyun tarixli 2966 nömrəli Sərəncamı ilə təsdiq edilmiş “Narkotik vasitələrin, psixotrop maddələrin və onların prekursorlarının qanunsuz dövriyyəsinə və narkomanlığa qarşı mübarizəyə dair 2013-2018-ci illər üçün Dövlət Proqramı”nın həyata keçirilməsi üzrə Tədbirlər Planının 4.2.1-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 9 fevral tarixli 39 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 2, maddə 187; 2008, № 2, maddələr 123, 130; 2015, № 2, maddə 242) ilə təsdiq edilmiş “Narkotik vasitələrin və psixotrop maddələrin tibbi məqsədlərlə istifadə edilməsi qaydası və şərtləri, habelə narkomanlıq xəstəliyinə düçar olan şəxslər barəsində tibbi tədbirlərin tətbiq edilməsi Qaydası”nın “II. Narkomanlıq xəstəliyinə düçar olan şəxslər barəsində tibbi tədbirlərin tətbiq edilməsi” bölməsinin 2.2.8-ci yarımbəndi ləğv edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 22 fevral 2016-cı il
+№ 75
