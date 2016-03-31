@@ -1,0 +1,7 @@
+“İqtisadi fəaliyyət növləri üzrə kiçik sahibkarlıq subyektlərinin müəyyənləşdirilməsi meyarlarının hədləri”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 20 aprel tarixli 57 nömrəli qərarının ləğv edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Kiçik sahibkarlığa dövlət köməyi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2015-ci il 6 oktyabr tarixli 1357-IVQD nömrəli Qanununun tətbiqi və “Kiçik sahibkarlığa dövlət köməyi haqqında” Azərbaycan Respublikasının Qanununa dəyişiklik edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2003-cü il 23 dekabr tarixli 6 nömrəli Fərmanının ləğvi barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 12 noyabr tarixli 675 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“İqtisadi fəaliyyət növləri üzrə kiçik sahibkarlıq subyektlərinin müəyyənləşdirilməsi meyarlarının hədləri”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 20 aprel tarixli 57 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 4, maddə 306; 2009, №12, maddə 1067) ləğv edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 25 fevral 2016-cı il
+№ 84
