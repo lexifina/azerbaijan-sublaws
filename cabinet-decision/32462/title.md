@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Tranzit Yükdaşımalar üzrə Koordinasiya Şurasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 21 oktyabr tarixli 655 nömrəli Fərmanının 6.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 9, maddə 869; 2007, № 1, maddə 45, № 3, maddə 312, № 10, maddə 1021; 2008, № 2, maddə 116; 2009, № 6, maddə 491, № 10, maddə 846, № 12, maddə 1061; 2010, № 3, maddə 264, № 4, maddə 359, № 7, maddə 702, № 12, maddə 1122; 2014, № 3, maddə 321, № 10, maddə 1322; 2015, № 4, maddə 474; Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 28 yanvar tarixli 23 nömrəli qərarı) ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”na aşağıdakı məzmunda 12-1-ci sətir əlavə edilsin:
+12-1. | Dəmir yolu və dəniz nəqliyyatı ilə tranzit yüklərin daşınması, tranzit yüklərlə bağlı liman qurğularının istismarı, dəniz terminalları tərəfindən yükaşırma və dəniz limanında göstərilən digər xidmətlər, həmçinin bu xidmətlər üzrə nəqliyyat-ekspedisiya xidmətləri
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 25 fevral 2016-cı il
+№ 89
