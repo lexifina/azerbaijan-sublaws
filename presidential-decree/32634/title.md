@@ -1,0 +1,12 @@
+“Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 388 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 388 nömrəli Fərmanını “Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 6 oktyabr tarixli 1364-IVQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 12 noyabr tarixli 677 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 388 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 8, III kitab, maddə 611; 2002, № 8, maddə 478; 2008, № 3, maddələr 168, 170, № 7, maddə 618; 2011, № 4, maddə 479; 2013, № 8, maddə 893) 3-cü hissəsində aşağıdakı dəyişikliklər edilsin:
+1. İkinci abzasa “Məcəlləsinin” sözündən sonra “17-1.2, 17-1.7,” rəqəmləri əlavə edilsin.
+2. Üçüncü abzasa “Məcəllənin” sözündən sonra “17-1.3,” rəqəmləri əlavə edilsin.
+3. On altıncı abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda on yeddinci abzas əlavə edilsin:
+“həmin Məcəllənin 17-1.5-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir.”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 20 aprel 2016-cı il
+№ 871
