@@ -1,0 +1,2 @@
+Maddə 8
+Tərəflər arasında qarşılıqlı əməkdaşlığın mərhələlərinin maliyyələşdirilməsini təşkil etmək məqsədi ilə göndərən Tərəf qəbul edən ölkəyə öz nümayəndələrinin gediş-gəlişi üzrə nəqliyyat xərclərini, qəbul edən Tərəf isə yerləşdirilmə, yerli nəqliyyat və təcili hallarda, hər iki Tərəfin əməl etdiyi standartlara uyğun olaraq digər Tərəfin nümayəndə heyətlərinin müalicə xərclərini öz üzərinə götürür.
