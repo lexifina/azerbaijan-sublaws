@@ -1,0 +1,3 @@
+Maddə 2
+İdarəetmə Komitəsi
+Bu Anlaşma Memorandumunun (bundan sonra “bu Memorandum” adlandırılacaq) səmərəli icrası üçün hər bir Tərəf İdarəetmə Komitəsi yaradır. Bu Memorandumdan irəli gələn əməkdaşlıq məqsədi ilə İdarəetmə Komitəsi müvafiq olaraq iki ildən bir Azərbaycan Respublikasından və Qətər Dövlətində keçiriləcək görüşlərdə maliyyə şərtləri və bununla bağlı digər məsələlər də daxil olmaqla xüsusi tapşırıqları, öhdəlikləri, şərtləri və praktiki məsələləri müəyyənləşdirəcəkdir. İdarəetmə Komitəsi həmçinin gələcək fəaliyyət üçün təlimat kimi əməkdaşlığın həyata keçirilməsini qiymətləndirəcək və monitorinqini aparacaqdır.
