@@ -1,0 +1,2 @@
+Maddə 6
+Tərəflər ali təhsil, elmi tədqiqat və texnologiya sahəsində əlaqələrin dərinləşdirilməsini təşviq edir, ayrı-ayrı razılaşmalar əsasında və bu Anlaşma Memorandumu çərçivəsində hər iki ölkənin dövlət qurumlarına, tədqiqat və ali təhsil müəssisələrinə, ictimai və özəl institutlarına proqram, layihə, elmi və texniki sahələrin digər əməkdaşlıq formalarının hazırlanması və tətbiqi məqsədi ilə qarşılıqlı maliyyə və inzibati dəstək göstərirlər.
