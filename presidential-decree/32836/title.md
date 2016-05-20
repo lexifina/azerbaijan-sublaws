@@ -1,0 +1,15 @@
+Bəzi tikinti obyektlərinin istismarına icazə verilməsinin sadələşdirilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, bəzi tikinti obyektlərinin istismarına icazə verilməsinin sadələşdirilməsi məqsədi ilə qərara alıram:
+1. Müəyyən edilsin ki, Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsi qüvvəyə minənədək yerli icra hakimiyyəti orqanı ilə razılaşdırılmış layihə və ya yerli icra hakimiyyəti orqanının qərarı əsasında mülkiyyətində, istifadəsində və ya icarəsində olan torpaq sahəsində tikinti layihəsi ekspertizadan keçirilmədən inşa edilmiş, mərtəbəsinin sayı 1-dən, hündürlüyü 4 metrdən, aşırımlarının uzunluğu 6 metrdən, ümumi sahəsi 500 kvadratmetrdən çox olmayan, həmçinin mərtəbələrinin sayı 2-dən, hər mərtəbəsinin hündürlüyü 4 metrdən, aşırımlarının uzunluğu 6 metrdən, ümumi sahəsi 500 kvadratmetrdən çox olmayan, istismar təyinatı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən qeyri-yaşayış binalarının (tikinti obyektlərinin) istismarına icazə verilməsi aşağıdakı qaydada həyata keçirilir:
+1.1. 2018-ci il yanvarın 1-dək tikinti obyektinin sahibinin (sifarişçisinin) müraciəti əsasında (müraciətə layihəçi tərəfindən tikinti obyekti barəsində tərtib edilmiş memarlıq-planlaşdırma bölməsi əlavə edilir) Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi tikinti obyektinin yükdaşıyan konstruksiyalarının dayanıqlığı, möhkəmliyi və istismara yararlılığı, yanğın təhlükəsizliyi tələblərinə cavab verməsi, mühəndis-kommunikasiya təminatı sistemlərinin istismara hazırlığı baxımından 20 gün müddətində müayinə aparır və müayinənin nəticələri müsbət olduğu halda tikinti obyektinin sahibinə (sifarişçisinə) obyektin istismara hazırlığı barədə rəy verir;
+1.2. yerli icra hakimiyyəti orqanı bu Fərmanın 1.1-ci hissəsində nəzərdə tutulmuş və aparılmış müayinənin nəticələrinə əsasən istismara hazırlığı barədə rəy verilmiş tikinti obyektinin sahibinin (sifarişçisinin) müraciəti əsasında ona 5 gün müddətində həmin obyektin istismarına icazə verir və bu barədə Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinə yazılı məlumat göndərir.
+2. Azərbaycan Respublikasının Nazirlər Kabineti:
+2.1. bu Fərmanın 1-ci hissəsində nəzərdə tutulmuş tikinti obyektlərinin istismar təyinatının siyahısını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla bir ay müddətində müəyyən etsin;
+2.2. bu Fərmanın 1-ci hissəsində nəzərdə tutulmuş və aparılmış müayinənin nəticələrinə əsasən istismara hazırlığı barədə rəy verilmiş tikinti obyektinin istismarına icazənin formasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla bir ay müddətində müəyyən etsin;
+2.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
+3. Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi bu Fərmanın 1-ci hissəsində nəzərdə tutulmuş tikinti obyektləri ilə bağlı görülmüş tədbirlər barədə hər altı aydan bir Azərbaycan Respublikasının Prezidentinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 19 may 2016-cı il
+№ 895
