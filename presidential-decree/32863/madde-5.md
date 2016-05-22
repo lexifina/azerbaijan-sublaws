@@ -1,0 +1,6 @@
+Maddə 5
+İdxal, ixrac və tranzit üzrə tələblər
+1. Bu Sazişdə istinad olunan malların idxalı, ixracı və tranziti Məcəllədə göstərilən sanitariya, karantin və diaqnostika təlimatlarına uyğun şəkildə həyata keçirilir.
+2. Bu Sazişdə istinad olunan malların hər bir Razılığa gələn Tərəfin dövlətinin ərazisinə idxalı üçün idxal edən Razılığa gələn Tərəfin səlahiyyətli qurumundan ilkin icazə alınmalıdır. Bu icazələr idxal edən ölkənin dilində və tələb olunduğu təqdirdə ingilis dilində yazılmış sanitariya idxal tələblərini ehtiva edir.
+3. İxrac edən Razılığa gələn Tərəfin səlahiyyətli qurumu idxal edən Razılığa gələn Tərəfin sanitariya tələblərinin yerinə yetirilməsini təmin edir və ingilis dilində beynəlxalq baytarlıq sertifikatı verməklə sertifikatın Məcəllədə göstərilmiş tələblərə uyğunluğunu təsdiq edir. Verilmiş beynəlxalq baytarlıq sertifikatının əsli idxal edən dövlətin gömrük sərhəd buraxılış məntəqəsində baytar nəzarətini həyata keçirən səlahiyyətli əməkdaşa təqdim olunması üçün malları keçirən şəxsə verilir.
+4. Bu Sazişdə istinad olunmuş malların Razılığa gələn Tərəflərdən birinin ərazisi vasitəsilə tranziti onların səlahiyyətli qurumlarından əvvəlcədən icazənin alınmasından və mənşə ölkəsinin səlahiyyətli qurumu tərəfindən verilmiş beynəlxalq baytarlıq sertifikatının əslinin təqdim olunmasından sonra həyata keçirilir.

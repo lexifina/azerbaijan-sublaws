@@ -1,0 +1,7 @@
+Maddə 4
+Məlumat mübadiləsi
+1. Razılığa gələn Tərəflər, Məcəllədə göstərilən təlimatlara uyğun olaraq xəstəliklərə dair hesabat formalarını göndərməklə yanaşı, birbaşa məlumat mübadiləsi edirlər.
+2. Razılığa gələn Tərəflər Məcəllədə göstərilən xəstəliklərə nəzarət, onların qarşısının alınması və aradan qaldırılması sahəsində özlərinin qanun və qaydalarının son nüsxələrini mübadilə edirlər.
+Yuxarıda qeyd olunan qanun və qaydalara edilən hər hansı dəyişikliklər barədə mümkün qədər tez və bu dəyişikliklərin hər bir Razılığa gələn Tərəfin dövlətinin ərazisində qüvvəyə mindiyi tarixdən sonra 30 gündən gec olmamaq şərtilə digər Tərəfə məlumat verilir.
+3. Razılığa gələn Tərəflər özlərinin elmi tədqiqat mərkəzləri arasında Məcəllədə göstərilən xəstəliklərə nəzarət, onların qarşısının alınması və aradan qaldırılması sahəsində ikitərəfli əməkdaşlığı təşviq etməyə çalışır və bu əməkdaşlıqdan əldə olunmuş nəticələri və məlumatı digər Razılığa gələn Tərəfin əvvəlcədən verilmiş yazılı razılığı olmadan üçüncü tərəfə vermir. Bununla yanaşı, onlar gələcək qarşılıqlı tədbirlərə və razılıqlara uyğun olaraq bir-birini müraciət əsasında qarşılıqlı yardım ilə təmin edirlər.
+4. Razılığa gələn Tərəflər Məcəllədə göstərilən xəstəliklərə nəzarət, onların qarşısının alınması və aradan qaldırılması sahəsində yeni elmi, tədqiqat və texniki nailiyyətlər barədə bir-birini məlumatlandırırlar. Bu nailiyyətlərin müəllifi digər Razılığa gələn Tərəfin dövlətinin ərazisində əqli mülkiyyət hüquqları üzrə hüquqi dəstəkdən faydalanır.
