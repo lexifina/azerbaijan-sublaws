@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 2015-ci il 29 aprel tarixli 503 nömrəli Fərmanı ilə təsdiq edilmiş “Yerli icra hakimiyyəti orqanlarında vətəndaşların müraciətləri üzrə vahid elektron informasiya sistemindən istifadə Qaydaları”nda dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2015-ci il 29 aprel tarixli 503 nömrəli Fərmanı ilə təsdiq edilmiş “Yerli icra hakimiyyəti orqanlarında vətəndaşların müraciətləri üzrə vahid elektron informasiya sistemindən istifadə Qaydaları”nı “Vətəndaşların müraciətləri haqqında” Azərbaycan Respublikasının 2015-ci il 30 sentyabr tarixli 1308-IVQ nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2015-ci il 29 aprel tarixli 503 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 382) ilə təsdiq edilmiş “Yerli icra hakimiyyəti orqanlarında vətəndaşların müraciətləri üzrə vahid elektron informasiya sistemindən istifadə Qaydaları”nın 1.1-ci bəndinə “vətəndaşların” sözündən sonra “, o cümlədən müraciət edən digər fiziki və hüquqi şəxslərin (bundan sonra – vətəndaşların)” sözləri əlavə edilsin və həmin bənddə “Vətəndaşların müraciətlərinə baxılması qaydası haqqında” Azərbaycan Respublikasının 1997-ci il 10 iyun tarixli 314-IQ nömrəli Qanunu” sözləri “Vətəndaşların müraciətləri haqqında” Azərbaycan Respublikasının 2015-ci il 30 sentyabr tarixli 1308-IVQ nömrəli Qanunu” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 20 may 2016-cı il
+№ 897
