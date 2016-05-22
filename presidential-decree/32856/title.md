@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Prezidentinin 2012-ci il 6 iyun tarixli 648 nömrəli Fərmanı ilə təsdiq edilmiş “Yerli icra hakimiyyətləri haqqında Əsasnamə”də dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2012-ci il 6 iyun tarixli 648 nömrəli Fərmanı ilə təsdiq edilmiş “Yerli icra hakimiyyətləri haqqında Əsasnamə”ni “Azərbaycan Respublikasının mərkəzi və yerli icra hakimiyyəti orqanlarında Apellyasiya Şuralarının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 3 fevral tarixli 762 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2012-ci il 6 iyun tarixli 648 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 6, maddə 542; 2013, № 1, maddə 29, № 2, maddə 117, № 3, maddə 246, № 8, maddə 909, № 10, maddə 1155, № 12, maddə 1514; 2014, № 5, maddə 477, № 9, maddə 1027, № 12, maddə 1577; 2015, № 3, maddə 271, № 9, maddə 1005, № 11, maddə 1322, № 12, maddə 1448; 2016, № 2, maddə 273) ilə təsdiq edilmiş “Yerli icra hakimiyyətləri haqqında Əsasnamə”yə aşağıdakı məzmunda 2.10-1-ci və 2.10-2-ci bəndlər əlavə edilsin:
+“2.10-1. Yerli icra hakimiyyətində, sahibkarlıq fəaliyyəti göstərən fiziki və hüquqi şəxslər tərəfindən özlərinin sahibkarlıq fəaliyyəti ilə bağlı orqanın və ya onun struktur (yerli) qurumlarının qərarlarından, hərəkət və ya hərəkətsizliyindən (korrupsiya ilə əlaqədar hüquqpozmalarla bağlı müraciətlər istisna olmaqla) verilmiş təkrar şikayətlərə baxan, ictimai (ödənişsiz) əsaslarla fəaliyyət göstərən və kollegial orqan olan Apellyasiya Şurası yaradılır.
+2.10-2. Apellyasiya Şurasının sədrini, habelə Apellyasiya Şurasının sədrinin təqdimatı (təklifi) əsasında Apellyasiya Şurasının digər üzvlərini, Katibliyin rəhbərini və tərkibini yerli icra hakimiyyətinin başçısı təsdiq edir.”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 20 may 2016-cı il
+№ 903
