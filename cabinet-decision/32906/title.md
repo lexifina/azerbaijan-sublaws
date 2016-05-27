@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli 97 nömrəli qərarı ilə təsdiq edilmiş “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nda dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“İnvestisiya fondları haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 4 mart tarixli 146-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 9 mart tarixli 821 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli 97 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 5, maddə 474; 2012, № 9, maddə 917) ilə təsdiq edilmiş “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+1. 3.4-cü bəndə “Kommersiya təşkilatının” sözlərindən sonra “(investisiya fondları və onların idarəçiləri istisna olmaqla)” sözləri, “Nazirliyinə” sözündən sonra “, investisiya fondlarının və onların idarəçilərinin məlumatları isə Maliyyə Bazarlarına Nəzarət Palatasına” sözləri əlavə edilsin.
+2. 5.2-ci bənd aşağıdakı redaksiyada verilsin:
+“5.2. Azərbaycan Respublikasının Vergilər Nazirliyi ildə bir dəfə mart ayının 31-dək maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını qanunla müəyyən edilmiş hallarda auditor rəyi ilə birlikdə dərc etməli olan kommersiya təşkilatlarının (investisiya fondları və onların idarəçiləri istisna olmaqla) siyahısını Azərbaycan Respublikasının Maliyyə Nazirliyinə, investisiya fondlarının və onların idarəçilərinin siyahısını isə Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatasına təqdim edir.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 24 may 2016-cı il
+№ 201
