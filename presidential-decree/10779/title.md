@@ -42,9 +42,11 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 20. "Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 941 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 10, maddə 546) II bölməsinin 13-cü bəndi qüvvədən düşmüş hesab edilsin.
 21. "Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyinin Əsasnaməsinin təsdiq edilməsi ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi Fərmanlarına dəyişikliklər edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 966 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 10, maddə 571) 9-cu və 10-cu bəndləri qüvvədən düşmüş hesab edilsin.
 22. "Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin Əsasnaməsinin təsdiq edilməsilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi Fərmanlarına və sərəncamlarına əlavələr və dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2004-cü il 9 yanvar tarixli 12 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 1, maddə 19) 6-cı bəndi qüvvədən düşmüş hesab edilsin.
-23. "Azərbaycan Respublikasında ipoteka kreditləri sisteminin yaradılması haqqında" Azərbaycan Respublikası Prezidentinin 2005-ci il 16 sentyabr tarixli 299 nömrəli Fərmanının 3-cü bəndində "Azərbaycan Respublikasının Nazirlər Kabineti yanında Daşınmaz Əmlakın Dövlət Reyestri Xidməti" sözləri "Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin.
+23. "Azərbaycan Respublikasında ipoteka kreditləri sisteminin yaradılması haqqında" Azərbaycan Respublikası Prezidentinin 2005-ci il 16 sentyabr tarixli 299 nömrəli Fərmanının 3-cü bəndində "Azərbaycan Respublikasının Nazirlər Kabineti yanında Daşınmaz Əmlakın Dövlət Reyestri Xidməti" sözləri "Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin. [^1]
 24. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 10 oktyabr 2005-ci il
 N 301
+
+[^1]: 22 iyun 2016-cı il tarixli 940 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 23-cü bənd ləğv edilmişdir.
