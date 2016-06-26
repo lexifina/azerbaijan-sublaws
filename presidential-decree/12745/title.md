@@ -14,12 +14,17 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 8. Azərbaycan Respublikası Prezidentinin 2003-cü il 26 sentyabr tarixli 920 nömrəli Fərmanı ilə təsdiq edilmiş "Özəlləşdirilən və idarəetməyə verilən dövlət müəssisələrinin sosial ödənişləri üzrə yaranmış borclarının ödənilməsi Qaydaları"nın (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 9, maddə 471; 2006-cı il, № 7, maddə 590) 1.2.2.1-ci yarımbəndində "Vətəndaşların pensiya təminatı haqqında" sözləri "Əmək pensiyaları haqqında" sözləri ilə əvəz edilsin.
 9. "Məşğulluq haqqında" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarının qüvvədən düşmüş hesab edilməsi və bəzi qanunlarına dəyişikliklər və əlavələr edilməsi barədə" Azərbaycan Respublikası Qanununun icrasının təmin edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2004-cü il 3 avqust tarixli 99 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 607) 1-ci bəndi çıxarılsın.
 10. "Pensiyaçıların sosial müdafiəsinin yaxşılaşdırılması haqqında" Azərbaycan Respublikası Prezidentinin 2004-cü il 29 dekabr tarixli 164 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 12, maddə 1010) 1-ci və 2-ci bəndləri çıxarılsın.
-11. "Hərbi qulluqçuların pensiya təminatı haqqında" Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavə edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2005-ci il 10 oktyabr tarixli 302 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 10, maddə 911) 2-ci bəndi çıxarılsın.
+11. "Hərbi qulluqçuların pensiya təminatı haqqında" Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavə edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2005-ci il 10 oktyabr tarixli 302 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 10, maddə 911) 2-ci bəndi çıxarılsın.[^2]
 12. "Vətəndaşların pensiya təminatı haqqında" Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavələr edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 1997-ci il 25 iyul tarixli 625 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997-ci il, № 6, maddə 454) qüvvədən düşmüş hesab edilsin.
 13. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 fevral 2007-ci il
 № 531
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+23 noyabr 2007-ci il tarixli 669 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 11, maddə 1117)
+24 iyun 2016-cı il tarixli 976 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 26 iyun 2016-cı il, № 137, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 6, maddə 1072)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 iyun 2016-cı il tarixli 976 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı ləğv edilmişdir.
+[^2]: 23 noyabr 2007-ci il tarixli 669 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 11-ci bənd ləğv edilmişdir.
