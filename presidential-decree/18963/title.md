@@ -56,7 +56,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 7.4. 15.8-ci bənd aşağıdakı redaksiyada verilsin:
 «15.8. Nazirliyin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 7.5. 19-cu bənddə «rəhbərləri» sözü «nümayəndələri» sözü ilə əvəz edilsin.
-8. Azərbaycan Respublikası Prezidentinin 2002-ci il 31 avqust tarixli, 781 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 8, maddə 501; 2003-cü il, № 8, maddə 437; 2004-cü il, № 12, maddə 994; 2005-ci il, № 9, maddə 800; 2006-cı il, № 12, maddə 1046; 2007-ci il, № 2, maddə 97, № 4, maddə 325; 2008-ci il, № 2, maddə 51, № 3, maddə 187, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin:
+8. Azərbaycan Respublikası Prezidentinin 2002-ci il 31 avqust tarixli, 781 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 8, maddə 501; 2003-cü il, № 8, maddə 437; 2004-cü il, № 12, maddə 994; 2005-ci il, № 9, maddə 800; 2006-cı il, № 12, maddə 1046; 2007-ci il, № 2, maddə 97, № 4, maddə 325; 2008-ci il, № 2, maddə 51, № 3, maddə 187, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^1]
 8.1. aşağıdakı məzmunda 8.13-1-ci bənd əlavə edilsin:
 «8.13-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək;»;
 8.2. 9.12-ci bənd aşağıdakı redaksiyada verilsin:
@@ -126,7 +126,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 «16.3-1. Nazirliyin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 15.6. 16.11-ci bənd aşağıdakı redaksiyada verilsin:
 «16.11. müəyyən edilmiş struktur, əməkhaqqı fondu, hərbi qulluqçuların və işçilərin say həddi daxilində Nazirliyin aparatının və tabeliyində olan qurumların strukturunu, ştat cədvəlini və ayrılmış büdcə təxsisatı daxilində onların xərclər smetasını təsdiq edir;».
-16. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli, 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970; 2009-cu il, № 7, maddə 533) ilə təsdiq edilmiş «Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^1]
+16. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli, 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970; 2009-cu il, № 7, maddə 533) ilə təsdiq edilmiş «Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^2]
 16.1. aşağıdakı məzmunda 9.4-1-ci bənd əlavə edilsin:
 «9.4-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək;»;
 16.2. 10.43-cü bənd aşağıdakı redaksiyada verilsin:
@@ -347,4 +347,5 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 dekabr 2009-cu il
 № 195
 
-[^1]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.
+[^1]: 24 iyun 2016-cı il tarixli 976 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8-ci bənd ləğv edilmişdir.
+[^2]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.
