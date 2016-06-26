@@ -1,0 +1,11 @@
+Azərbaycan Respublikası Prezidentinin 2003-cü il 4 avqust tarixli 911 nömrəli Fərmanı ilə təsdiq edilmiş “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”nda dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2003-cü il 4 avqust tarixli 911 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 8, maddə 440; 2006, № 3, maddə 229, № 6, maddə 498; 2007, № 2, maddələr 86, 101, № 3, maddələr 217, 227, № 7, maddə 714, № 9, maddə 867, № 10, maddə 948, № 12, maddə 1242; 2008, № 1, maddə 9, № 3, maddələr 173, 179, № 6, maddə 499, № 8, maddələr 717, 723; 2009, № 2, maddə 66, № 6, maddələr 419, 421, 422; 2010, № 2, maddə 80, № 3, maddə 183, № 10, maddə 850; 2011, № 2, maddə 85; 2012, № 11, maddə 1078; 2013, № 3, maddə 236, № 8, maddə 901; 2014, № 9, maddə 1027) ilə təsdiq edilmiş “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”nda aşağıdakı dəyişikliklər edilsin:
+1. 2.1.3-cü yarımbəndin on dördüncü abzasında “Azərbaycan Respublikası Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondunun icraçı direktoru” sözlərindən sonra “, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun direktoru” sözləri əlavə edilsin.
+2. 2.1.4-cü yarımbəndin iyirmi birinci abzasında “Azərbaycan Respublikası Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondunun icraçı direktorunun müavinləri” sözlərindən sonra “, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun direktorunun müavinləri” sözləri əlavə edilsin.
+3. 2.1.6-cı yarımbəndin doqquzuncu abzasında, 2.1.7-ci və 2.3.3-cü yarımbəndlərin ikinci abzasında “Azərbaycan Respublikası Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondunun” sözlərindən sonra “, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 24 iyun 2016-cı il
+№ 977
