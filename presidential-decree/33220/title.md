@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 15 aprel tarixli 122 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 15 aprel tarixli 122 nömrəli Fərmanını “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 91-VQD nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikası Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 15 aprel tarixli 122 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 4, maddə 231; 2000, № 3 (I kitab), maddə 159; 2008, № 7, maddə 611, № 8, maddə 719, № 10, maddə 896; 2009, № 2, maddə 71, № 12, maddələr 977, 987; 2011, № 7, maddə 633; 2012, № 6, maddə 545; 2014, № 7, maddə 791, № 11, maddə 1408, № 12, maddə 1570; 2015, № 1, maddə 20) 2-ci hissəsinin dördüncü abzasına “87-ci maddəsinin altıncı hissəsində,” sözlərindən sonra “96-cı maddəsinin 3-cü hissəsində,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 23 iyun 2016-cı il
+№ 954
