@@ -1,0 +1,10 @@
+“Azərbaycan Respublikasında dövlət büdcəsindən maliyyələşən idarə, müəssisə və təşkilatlarda nəqliyyat vasitələrindən istifadə qaydalarının təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli qərarında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası publik hüquqi şəxsin yaradılması haqqında” 2016-cı il 3 fevral tarixli 760 nömrəli Fərmanının 7.4-cü bəndinə və 2016-cı il 24 iyun tarixli 2183 nömrəli Sərəncamına əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 7, maddə 747; 2012, №8, maddələr 827, 830; 2013, №3, maddə 347, №7, maddə 886, №8, maddə 1017, № 10, maddə 1218; 2014, № 1, maddələr 51, 69, № 2, maddə 201, №4, maddə 441, № 5, maddələr 572, 594, № 6, maddə 747, № 8, maddə 1015, №12, maddələr 1658, 1666; 2015, №2, maddə 227, №11, maddə 1417; 2016, №3, maddə 609, №4, maddə 831, №5, maddə 955) ilə təsdiq edilmiş 2 nömrəli əlavə - “Azərbaycan Respublikasının mərkəzi icra hakimiyyəti və məhkəmə orqanlarının aparatları (hərbi qurumlar, milli təhlükəsizlik, hüquq mühafizə və prokurorluq orqanları, rayon (şəhər) məhkəmələri istisna olmaqla), mərkəzi icra hakimiyyəti orqanlarının yerli bölmələri, onların yanında, tabeliyində olan orqanlar, mərkəzi icra hakimiyyəti orqanlarının yanında yaradılan dövlət agentliklərinin, dövlət xidmətlərinin aparatları və onların yerli bölmələri üçün xidməti minik avtomobillərinin say həddi (limiti)”nin cədvəlində aşağıdakı dəyişikliklər edilsin:
+1.1. 9-cu hissənin 3-cü sütununda “83” rəqəmi “84” rəqəmi ilə, 4-cü sütununda “17” rəqəmi “18” rəqəmi ilə əvəz edilsin;
+1.2. 20-ci və 40-cı hissələr ləğv edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 15 iyul 2016-cı il
+№ 274
