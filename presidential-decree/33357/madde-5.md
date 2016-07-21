@@ -1,0 +1,8 @@
+Maddə 5
+Ümumi əsaslar
+1. Qəbul edən Dövlət tərəfindən Əlavə A-dakı sxemdə göstərilən Bakıda “Qızıl Şərq” hərbi şəhərciyində olan yeddi bina, bir qaraj, bir idman kompleksi ilə Əlavə B-dəki sxemdə göstərilən Hacı Zeynalabdin qəsəbəsindəki aerodromda yerləşən terminal binası bütünlüklə təmənnasız olaraq Göndərən Dövlətin şəxsi heyətinin istifadəsi üçün ayrılır.
+2. Bu Protokolun qüvvəyə minməsi ilə binalardan istifadə hüququ Göndərən Dövlətə verilmiş hesab edilir. Sözügedən bina/qurğuların qulluq, təmir və onlara dəyişikliklər edilməsi xərclərini Göndərən Dövlət ödəyir.
+3. Binaların Göndərən Dövlətin şəxsi heyətinin istifadəsi üçün aidiyyəti tənzimlənmə Bakıdakı Silahlı Qüvvələr Attaşeliyi tərəfindən həyata keçirilir.
+4. Binaların təhvil alınmasından sonra, binaların ümumi ehtiyacları (qaz, su, elektrik, zibil tullanılması kimi) mövcud qurğularla təmin olunur, qurğuların işlək vəziyyətdə olması və tələb olunan vergi, rüsum və digər xərclərin ödənilməsi Qəbul edən Dövlət tərəfindən həyata keçirilir. Sözügedən bina və tikililərin elektrik, zibil tullanılması xərclərinin ödənilməsi Göndərən Dövlət tərəfindən, qaz, su və digər xərclərin ödənilməsi Qəbul edən Dövlət tərəfindən həyata keçirilir.
+5. Binalara ediləcək hər cür təxribat və aksiyalara qarşı, binalarla bağlı xarici təhlükəsizlik tədbirləri Qəbul edən Dövlət tərəfindən təmin edilir. Protokolda qeyd olunan inzibati və texniki məsələlər Tərəflərin səlahiyyətli orqanları arasındakı yazılı razılaşma ilə müəyyən edilir.
+6. Hərbi əməkdaşlıq fəaliyyətləri üçün Hacı Zeynalabdin qəsəbəsindəki aerodroma enəcək Göndərən Dövlətin təyyarələrindən aerodromdan istifadə (enmə-dayanacaq) üçün ödəniş alınmır.

@@ -1,0 +1,5 @@
+Maddə 6
+Binalardan istifadə
+1. Binalar bütünlüklə Göndərən Dövlətin silahlı qüvvələrinin şəxsi heyəti və ailə üzvləri tərəfindən istifadə ediləcək, istifadə müddətində binalarda Qəbul edən Dövlətin razılığı ilə əlavə böyük dəyişikliklər edilə biləcəkdir.
+2. İstifadə müddəti ərzində, binalar və ətrafındakı səhiyyə müəssisəsi qorunacaq, yanğının qarşısının alınması və digər təhlükəsizlik tədbirlərinə riayət ediləcəkdir. Şəxsi heyətin xətası səbəbindən binalara hər hansı bir ziyan vurularsa, Göndərən Dövlət bu ziyanın təzminatı məsələsində Qəbul edən Dövlətə zəmanət verir. Görüləcək tədbirlərlə qarşısının alınması mümkün olmayan təbiət hadisələri səbəbindən yarana bilən zərərlər yuxarıda qeyd olunan zəmanət xaricindədir.
+3. Binalar, təhsil, əməkdaşlıq, əlaqələndirmə və koordinasiya fəaliyyətlərinin bütünlüklə başa çatmasından sonra, Qəbul edən Dövlətə mövcud vəziyyəti ilə təslim ediləcəkdir. Binaların təchiz edilməsi məqsədilə Göndərən Dövlət tərəfindən verilən materiallarla bağlı prosedurlar Göndərən Dövlət tərəfindən müəyyənləşdiriləcəkdir.
