@@ -1,0 +1,10 @@
+“Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununa, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununa və “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli 168 nömrəli Fərmanında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununa, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununa və “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli 168 nömrəli Fərmanını “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2015-ci il 30 sentyabr tarixli 1326-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 12 noyabr tarixli 673 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununa, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununa və “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli 168 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 10, maddə 781) aşağıdakı dəyişikliklər edilsin:
+1. 1.4-cü bənd ləğv edilsin.
+2. 2-ci hissədən “, 13-cü maddəsinin 6-cı hissəsinin dördüncü abzasında” sözləri çıxarılsın.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 18 iyul 2016-cı il
+№ 997
