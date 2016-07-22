@@ -1,0 +1,10 @@
+“Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununa, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununa və “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikasının Qanununa əlavələr edilməsi barədə” Azərbaycan Respublikasının 2010-cu il 2 aprel tarixli 980-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2010-cu il 24 may tarixli 262 nömrəli Fərmanında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununa, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununa və “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikasının Qanununa əlavələr edilməsi barədə” Azərbaycan Respublikasının 2010-cu il 2 aprel tarixli 980-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2010-cu il 24 may tarixli 262 nömrəli Fərmanını “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2015-ci il 30 sentyabr tarixli 1326-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 12 noyabr tarixli 673 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununa, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununa və “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikasının Qanununa əlavələr edilməsi barədə” Azərbaycan Respublikasının 2010-cu il 2 aprel tarixli 980-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2010-cu il 24 may tarixli 262 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 5, maddə 391) aşağıdakı dəyişikliklər edilsin:
+1. 1.4-cü bənd ləğv edilsin.
+2. 2-ci hissədən “, “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 11-ci hissəsinin ikinci cümləsində” sözləri çıxarılsın.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 18 iyul 2016-cı il
+№ 1000
