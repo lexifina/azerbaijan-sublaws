@@ -1,0 +1,8 @@
+“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə əlaqədar əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 1999-cu il 10 avqust tarixli 178 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə əlaqədar əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 1999-cu il 10 avqust tarixli 178 nömrəli Fərmanını “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2015-ci il 30 sentyabr tarixli 1326-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 12 noyabr tarixli 673 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə əlaqədar əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 1999-cu il 10 avqust tarixli 178 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 8, maddə 488; 2000, № 7, maddə 498; 2001, № 10, maddə 640; 2003, № 10, maddə 546; 2007, № 8, maddə 769; 2008, № 8, maddə 719, № 9, maddə 798; 2009, № 11, maddə 886; 2010, № 3, maddə 181, № 10, maddə 857; 2014, № 2, maddə 112, № 5, maddə 477, № 10, maddə 1200) 1-ci hissəsinin dördüncü bəndindən “və 13-cü maddəsinin 6-cı hissəsinin dördüncü abzasında” sözləri çıxarılsın.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 18 iyul 2016-cı il
+№ 999
