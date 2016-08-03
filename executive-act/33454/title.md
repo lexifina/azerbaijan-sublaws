@@ -1,0 +1,160 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASI ƏMƏK VƏ ƏHALİNİN SOSİAL MÜDAFİƏSİ NAZİRLİYİ KOLLEGİYASININ QƏRARI
+Qəbul edildiyi tarix | 26.07.2016
+Qeydiyyat nömrəsi | 5
+Adı | Azərbaycan Respublikası Prezidentinin 2016-cı il 18 mart tarixli 853 nömrəli Fərmanının icrası ilə əlaqədar Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondunun Kollegiyası tərəfindən təsdiq edilmiş bir sıra normativ hüquqi aktlarda dəyişikliklər edilməsi və “Ödəniş müəssisələri tərəfindən işləməyən əhaliyə pensiya və müavinətlərin çatdırılmasına dair təlimatın təsdiq edilməsi barədə” Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının 2002-ci il 30 avqust tarixli 12-5 nömrəli qərarının ləğv edilməsi barədə
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 03.08.2016
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 080.010.040
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201607260005
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 02.08.2016
+“Əhalinin sosial müdafiəsi sahəsində idarəetmənin təkmilləşdirilməsi tədbirləri haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 18 mart tarixli 853 nömrəli Fərmanını rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi haqqında Əsasnamə”nin 5.10-cu bəndinə əsasən Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyası qərara alır:
+1. Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun Kollegiyasının 2011-ci il 21 noyabr tarixli 17 nömrəli qərarı ilə təsdiq edilmiş “Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununa əsasən əmək pensiyalarının təyin edilməsi, sosial sığorta stajının müəyyən olunması, əmək pensiyası sənədlərinin rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nda dəyişikliklər təsdiq edilsin (əlavə olunur).
+2. “Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu tərəfindən göstərilən elektron xidmətlər üzrə inzibati reqlamentlərin təsdiq edilməsi haqqında” Azərbaycan Respublikası Dövlət Sosial Müdafiəsi Fondunun Kollegiyasının 2013-cü il 03 aprel tarixli 6 nömrəli qərarında dəyişikliklər təsdiq edilsin (əlavə olunur).
+3. Azərbaycan Respublikası Dövlət Sosial Müdafiəsi Fondunun Kollegiyasının 2014-cü il 18 noyabr tarixli 04 nömrəli qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığorta haqqının toplanması Qaydaları”nda və “Məcburi dövlət sosial sığortası üzrə sığorta iştirakçılarının uçotu Qaydaları”nda dəyişikliklər təsdiq edilsin (əlavə olunur).
+4. “Ödəniş müəssisələri tərəfindən işləməyən əhaliyə pensiya və müavinətlərin çatdırılmasına dair təlimatın təsdiq edilməsi barədə” Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının 2002-ci il 30 avqust tarixli 12-5 nömrəli qərarı ləğv edilsin.
+5. Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Aparatının Hüquq şöbəsinə (G.İsgəndərova) tapşırılsın ki, bu Qərarın qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+6. Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Aparatının Ümumi şöbəsinə (L.Abdullayeva) tapşırılsın ki, bu Qərarın surətinin çoxaldılaraq Nazirliyin aidiyyəti struktur bölmələrinə çatdırılmasını təmin etsin.
+7. Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
+Nazir | Səlim Müslümov
+Azərbaycan Respublikasının Əmək və Əhalinin
+Sosial Müdafiəsi Nazirliyi Kollegiyasının
+26 iyul 2016-cı il tarixli 5 nömrəli qərarı
+ilə təsdiq edilmişdir.
+Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun Kollegiyasının 2011-ci il 21 noyabr tarixli 17 nömrəli qərarı ilə təsdiq edilmiş “Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununa əsasən əmək pensiyalarının təyin edilməsi, sosial sığorta stajının müəyyən olunması, əmək pensiyası sənədlərinin rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nda edilmiş dəyişikliklər
+1. “Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununa əsasən əmək pensiyalarının təyin edilməsi, sosial sığorta stajının müəyyən olunması, əmək pensiyası sənədlərinin rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları” üzrə:
+1.1. 2.1.8-ci yarımbəndin beşinci abzasında “Dövlət Sosial Müdafiə Fondunun (bundan sonra Fond) rayon şöbəsinə” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbəsinə (bundan sonra – Şöbə)” sözləri ilə əvəz edilsin;
+1.2. 2.2.6-cı yarımbəndin ikinci və dördüncü abzaslarında, 2.8-ci bəndin ikinci abzasında “Fondun rayon şöbəsinə” sözləri “Şöbəyə” sözü ilə əvəz edilsin;
+1.3. 2.4.5-ci, 2.6.5-ci və 2.9.1-ci yarımbəndlərin ikinci abzaslarında “Fondun yerli şöbəsinə” sözləri “Şöbəyə” sözü ilə əvəz edilsin;
+1.4. 3.1.2-ci yarımbəndin ikinci abzasında “Fondun yerli orqanına” sözləri “Şöbəyə” sözü ilə əvəz edilsin;
+1.5. 3.3.3-cü yarımbəndin yeddinci abzasında “Fondun şəhər (rayon) şöbələrinin” sözləri ”Şöbələrin” sözü ilə əvəz edilsin;
+1.6. 4.1.1-ci yarımbənddə “Fondun yerli orqanına (bundan sonra - şöbəyə)” sözləri “Şöbəyə” sözü ilə əvəz edilsin;
+1.7. 4.1.4-cü yarımbənddə hər iki halda “iş departamentinə” sözləri “iş idarəsinə” sözləri ilə əvəz edilsin;
+1.8. 4.2.4-cü yarımbənddə və 4.3.8-ci yarımbəndin ikinci abzasında “Pensiya təyinatı sektorunun sahə məsləhətçisinə” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun əməkdaşına (müvafiq sahə üzrə)” sözləri ilə əvəz edilsin;
+1.9. 4.2.4-cü, 4.2.8-ci yarımbəndlərdə, 4.3.4-cü yarımbəndin ikinci, 4.3.8-ci yarımbəndin üçüncü, 4.4.5-ci yarımbəndin ikinci abzasında, 4.5.6-cı yarımbənddə, ismin müvafiq hallarında “Pensiya təyinatı sektorunun müdiri” sözləri ismin müvafiq hallarında “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun müdiri” sözləri ilə əvəz edilsin;
+1.10. 4.2.6-cı yarımbəndin birinci abzasında və 4.2.7-ci, 4.2.8-ci, 4.2.9-cu, yarımbəndlərdə, 4.3.4-cü yarımbəndin birinci abzasında, 4.3.5-ci yarımbənddə, 4.3.8-ci yarımbəndin birinci abzasında (hər iki halda) ismin müvafiq hallarında “Pensiya təyinatı sektorunun məsləhətçisi” sözləri ismin müvafiq hallarında “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun əməkdaşı (müvafiq sahə üzrə)” sözləri ilə əvəz edilsin;
+1.11. 4.3.1-ci yarımbənddə “Pensiya təyinatı sektorunun müdirindən (üzv), Maliyyə-uçot sektorunun müdiri-baş mühasibdən (üzv) və Fərdi uçotun təşkili sektorunun müdirindən (üzv)” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun müdirindən (üzv), Mühasibat uçotu sektorunun müdirindən (üzv) və Sosial sığorta sektorunun müdirindən (üzv)” sözləri ilə əvəz edilsin;
+1.12. 4.3.8-ci yarımbəndin birinci və ikinci abzaslarında ismin müvafiq hallarında “Maliyyə-uçot sektorunun məsləhətçi-mühasibi” sözləri ismin müvafiq hallarında “Mühasibat uçotu sektorunun əməkdaşı (müvafiq sahə üzrə)” sözləri ilə, birinci abzasında “Pensiya təyinatı sektorunda” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunda” sözləri ilə əvəz edilsin;
+1.13. 4.4.2-ci yarımbəndin ikinci abzasında “Pensiya təyinatı sektorunun müdiri və Maliyyə-uçot sektorunun müdiri-baş mühasib” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun müdiri və Mühasibat uçotu sektorunun müdiri” sözləri ilə əvəz edilsin;
+1.14. 4.4.3-cü yarımbəndin birinci abzasında “aparıcı məsləhətçi-nəzarətçi mühasib tərəfindən alınan məlumatlar üzrə Pensiya təyinatı sektorunun məsləhətçiləri və Maliyyə-uçot sektorunun məsləhətçi-mühasibləri” sözləri “şöbənin əməkdaşı tərəfindən alınan məlumatlar üzrə Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun və Mühasibat uçotu sektorunun müvafiq sahələr üzrə əməkdaşları” sözləri ilə əvəz edilsin;
+1.15. 4.5.4-cü yarımbəndin birinci abzasında “Maliyyə-uçot sektorunun müdiri-baş mühasib, Pensiya təyinatı sektorunun müdiri, məsləhətçi-nəzarətçi mühasibdən ibarət komissiya yaradılır və komissiyanın işinə sahələr üzrə məsləhətçilər və məsləhətçi-mühasiblər cəlb olunur” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun müdiri, Mühasibat uçotu sektorunun müdiri və baş məsləhətçisindən ibarət komissiya yaradılır və komissiyanın işinə müvafiq sahələr üzrə sektorların əməkdaşları cəlb olunur” sözləri ilə əvəz edilsin;
+1.16. 4.5.6-cı yarımbənddə “Pensiya təyinatı sektorunun məsləhətçiləri” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun əməkdaşları” sözləri ilə əvəz edilsin.
+2. Həmin Qaydalara Əlavələr üzrə:
+2.1. 1 nömrəli əlavədə “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondu” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri, “Dövlət Sosial Müdafiə Fondunun yerli orqanına” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbəsinə” sözləri ilə əvəz edilsin;
+2.2. 2 nömrəli əlavədə - “Sığortaolunanın ümumi iş (sosial sığorta) stajı barədə Məlumat”da “Dövlət Sosial Müdafiə Fondunun rayon, şəhər şöbəsinə” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbəsinə” sözləri, “Sığortaolunanın ümumi iş (sosial sığorta) stajı barədə Məlumatın doldurulma qaydası haqqında Təlimat”ın 2.1-ci bəndində “Dövlət Sosial Müdafiə Fondu şöbəsinin” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbəsinin” sözləri ilə əvəz edilsin;
+2.3. 3 nömrəli əlavədə “Gəlirlər sektorunun müdiri” sözləri “Sosial sığorta sektorunun müdiri” sözləri ilə əvəz edilsin;
+2.4. 4 nömrəli əlavədə “DSMF-nun” sözü “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin” sözləri, “Fərdi uçotun təşkili sektorunun müdiri” sözləri “Sosial sığorta sektorunun müdiri” sözləri ilə əvəz edilsin;
+2.5. 7 nömrəli əlavənin mətnində (hər iki halda) “Pensiya təyinatı sektorunun müdiri” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun müdiri” sözləri, “Pensiya təyinatı sektorunun məsləhətçisi” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun əməkdaşı (müvafiq sahə üzrə)” sözləri ilə əvəz edilsin;
+2.6. 8 nömrəli əlavədə “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun rayon (şəhər) şöbəsinin” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbəsinin” sözləri, “Pensiya təyinatı sektorunun müdiri” sözləri “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun müdiri” sözləri, “Maliyyə uçot sektorunun müdiri – baş mühasib” sözləri “Mühasibat uçotu sektorunun müdiri” sözləri, “Fərdi uçotun təşkili sektorunun müdiri” sözləri “Sosial sığorta sektorunun müdiri” sözləri, “məsləhətçi-mühasib” sözləri “baş məsləhətçi” sözləri ilə əvəz edilsin;
+2.7. 9 nömrəli əlavədə “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondu” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri, “Maliyyə uçot sektorunun müdiri – baş mühasib” sözləri “Mühasibat uçotu sektorunun müdiri” sözləri, “Pensiya təyinatı sektorunun müdiri” sözləri Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun müdiri” sözləri, “Fərdi uçotun təşkili sektorunun müdiri” sözləri “Sosial sığorta sektorunun müdiri” sözləri ilə əvəz edilsin;
+2.8. 10 nömrəli əlavədə “Pensiya təyinatı sektorunun məsləhətçisi” sözləri ismin müvafiq hallarında “Pensiya (Pensiya, sosial yardım və müavinətlər) sektorunun əməkdaşı (müvafiq sahə üzrə)” sözləri, “Maliyyə-uçot sektorunun məsləhətçi-mühasibinin” sözləri “Mühasibat uçotu sektorunun əməkdaşının” sözləri ilə əvəz edilsin;
+2.9. 11 nömrəli əlavədə “Aparıcı-məsləhətçi mühasib” sözləri “Mühasibat uçotu sektorunun əməkdaşı” sözləri, hər iki halda “Maliyyə uçot sektorunun müdiri – baş mühasib” sözləri “Mühasibat uçotu sektorunun müdiri” sözləri ilə əvəz edilsin;
+2.10. 12 nömrəli əlavədə hər iki halda “Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri, “rayon (şəhər) şöbəsi” sözləri “şəhər, rayon şöbəsi” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Əmək və Əhalinin
+Sosial Müdafiəsi Nazirliyi Kollegiyasının
+26 iyul 2016-cı il tarixli 5 nömrəli qərarı
+ilə təsdiq edilmişdir.
+“Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu tərəfindən göstərilən elektron xidmətlər üzrə inzibati reqlamentlərin təsdiq edilməsi haqqında” Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun Kollegiyasının 2013-cü il 3 aprel tarixli 6 nömrəli Qərarında edilmiş dəyişikliklər
+1. Həmin Qərarla təsdiq edilmiş “Sığortaedənin (hüquqi şəxs) onlayn uçota alınması” üzrə inzibati reqlamenti üzrə:
+1.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+1.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+1.3. 3 nömrəli əlavənin “Sığortaedənin məcburi dövlət sosial sığortası üzrə DSMF orqanında uçota alınması barədə bildiriş”i üzrə:
+1.3.1. adında, ikinci, dördüncü (hər üç halda), yeddinci, onuncu, on birinci, on üçüncü və on dördüncü abzaslarda ismin müvafiq hallarında “DSMF orqanı” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin orqanı” sözləri ilə əvəz edilsin;
+1.3.2. üçüncü və onuncu abzaslarda ismin müvafiq hallarında “Dövlət Sosial Müdafiə Fondu” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+1.3.3. üçüncü abzasda “DSMF-də” sözü “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-də” sözləri ilə əvəz edilsin.
+2. Həmin Qərarla təsdiq edilmiş “Sığortaedənin (fiziki şəxs) onlayn uçota alınması” üzrə inzibati reqlamenti üzrə:
+2.1. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+2.2. 3 nömrəli əlavənin “Sığortaedənin məcburi dövlət sosial sığortası üzrə DSMF orqanında uçota alınması barədə bildiriş”i üzrə:
+2.2.1. adında, ikinci, dördüncü (hər üç halda), yeddinci, onuncu, on birinci, on üçüncü və on dördüncü abzaslarda ismin müvafiq hallarında “DSMF orqanı” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin orqanı” sözləri ilə əvəz edilsin;
+2.2.2. üçüncü və onuncu abzaslarda ismin müvafiq hallarında “Dövlət Sosial Müdafiə Fondu” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+2.2.3. üçüncü abzasda “DSMF-də” sözü “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-də” sözləri ilə əvəz edilsin.
+3. Həmin Qərarla təsdiq edilmiş “Ailə kəndli təsərrüfatının onlayn uçota alınması” üzrə inzibati reqlamenti üzrə:
+3.1. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+3.2. 3 nömrəli əlavənin “Sığortaedənin məcburi dövlət sosial sığortası üzrə DSMF orqanında uçota alınması barədə bildiriş”i üzrə:
+3.2.1. adında, ikinci, dördüncü (hər üç halda), yeddinci, onuncu, on birinci, on üçüncü və on dördüncü abzaslarda ismin müvafiq hallarında “DSMF orqanı” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin orqanı” sözləri ilə əvəz edilsin;
+3.2.2. üçüncü və onuncu abzaslarda ismin müvafiq hallarında “Dövlət Sosial Müdafiə Fondu” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+3.2.3. üçüncü abzasda “DSMF-də” sözü “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-də” sözləri ilə əvəz edilsin.
+4. Həmin Qərarla təsdiq edilmiş “Kənd təsərrüfatına yararlı torpaq sahəsi olan şəxsin onlayn uçota alınması” üzrə inzibati reqlamenti üzrə:
+4.1. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+4.2. 3 nömrəli əlavənin “Sığortaedənin məcburi dövlət sosial sığortası üzrə DSMF orqanında uçota alınması barədə bildiriş”i üzrə:
+4.2.1. adında, ikinci, dördüncü (hər üç halda), yeddinci, onuncu, on birinci, on üçüncü və on dördüncü abzaslarda ismin müvafiq hallarında “DSMF orqanı” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin orqanı” sözləri ilə əvəz edilsin;
+4.2.2. üçüncü və onuncu abzaslarda ismin müvafiq hallarında “Dövlət Sosial Müdafiə Fondu” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+4.2.3. üçüncü abzasda “DSMF-də” sözü “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-də” sözləri ilə əvəz edilsin.
+5. Həmin Qərarla təsdiq edilmiş “Sığortaolunanın onlayn uçota alınması” üzrə inzibati reqlamenti üzrə:
+5.1. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+5.2. 1.8-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin.
+6. Həmin Qərarla təsdiq edilmiş “Bankda və ya digər kredit təşkilatında hesabın açılması üçün sığortaedənə şəhadətnamənin verilməsi ilə bağlı müraciətin və sənədlərin qəbulu” üzrə inzibati reqlamenti üzrə:
+6.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+6.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+7. Həmin Qərarla təsdiq edilmiş “Məcburi dövlət sosial sığortası üzrə hesabatların təqdim edilməsi” üzrə inzibati reqlamenti üzrə:
+7.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+7.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+7.3. 2 nömrəli əlavənin “Hesabat məlumatlarında olan uyğunsuzluqların aradan qaldırılması barədə müraciət”in mətnində ismin müvafiq hallarında “DSMF orqanı” sözləri ismin müvafiq hallarında “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin orqanı” sözləri ilə əvəz edilsin.
+8. Həmin Qərarla təsdiq edilmiş “Məcburi dövlət sosial sığorta haqqı üzrə sığortaolunanlar haqqında məlumatın təqdim edilməsi” üzrə inzibati reqlamenti üzrə:
+8.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+8.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+8.3. 2 nömrəli əlavə üzrə:
+8.3.1. “Məcburi dövlət sosial sığortası üzrə sığortaolunanlar haqqında məlumatdan çıxarış”ında:
+8.3.1.1. 1-ci hissədə “DSMF-dəki” sözü “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-dəki” sözləri ilə əvəz edilsin;
+8.3.1.2. 10-cu hissədə “DSMF-nin yerli orqanının” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin orqanının” sözləri ilə əvəz edilsin;
+8.4. 3 nömrəli əlavənin “Sığortaedənin məcburi dövlət sosial sığortası üzrə hesabatı ilə sığortaolunanlar haqqında məlumat arasında uyğunsuzluq aktı”nın 10-cu hissəsində “DSMF-nin yerli orqanının” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında DSMF-nin orqanının” sözləri ilə əvəz edilsin.
+9. Həmin Qərarla təsdiq edilmiş “Əmək şəraitinə görə güzəştli əmək stajı hesablanan işçilərin siyahısının təqdim edilməsi” üzrə inzibati reqlamenti üzrə:
+9.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+9.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+10. Həmin Qərarla təsdiq edilmiş “Məcburi dövlət sosial sığorta haqqı üzrə borcu barədə arayışın sığortaedənə verilməsi” üzrə inzibati reqlamenti üzrə:
+10.1. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+10.2. 3.2.1-ci yarımbənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin.
+11. Həmin Qərarla təsdiq edilmiş “Dövlət sosial sığorta şəhadətnaməsinin dəyişdirilməsi və ya dublikatının verilməsi üçün müraciətin qəbulu” üzrə inzibati reqlamenti üzrə:
+11.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+11.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+12. Həmin Qərarla təsdiq edilmiş “Əmək qabiliyyətinin müvəqqəti itirilməsinə görə müavinətlə bağlı haqq-hesab cədvəlinin təqdim edilməsi” üzrə inzibati reqlamenti üzrə:
+12.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+12.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+13. Həmin Qərarla təsdiq edilmiş “Hamiləliyə və doğuma görə müavinətlə bağlı haqq-hesab cədvəlinin təqdim edilməsi” üzrə inzibati reqlamenti üzrə:
+13.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+13.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+14. Həmin Qərarla təsdiq edilmiş “Uşağın anadan olmasına görə müavinətlə bağlı haqq-hesab cədvəlinin təqdim edilməsi” üzrə inzibati reqlamenti üzrə:
+14.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+14.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+15. Həmin Qərarla təsdiq edilmiş “Uşağın üç yaşı tamam olanadək ona qulluq etməyə görə müavinətlə bağlı haqq-hesab cədvəlinin təqdim edilməsi” üzrə inzibati reqlamenti üzrə:
+15.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+15.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+16. Həmin Qərarla təsdiq edilmiş “Sığortaolunanlara məlumatların verilməsi” üzrə inzibati reqlamentinin 1.4-cü bəndində “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+17. Həmin Qərarla təsdiq edilmiş “Pensiya kalkulyatoru” üzrə inzibati reqlamentinin 1.4-cü bəndində “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+18. Həmin Qərarla təsdiq edilmiş “Pensiya təyinatının və pensiya növünün dəyişdirilməsi üçün müraciətin və sənədlərin qəbulu” üzrə inzibati reqlamenti üzrə:
+18.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun Hərbi qulluqçular və xüsusi rütbəli şəxslərlə iş departamenti, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun Hərbi qulluqçular və xüsusi rütbəli şəxslərlə iş idarəsi, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+18.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+19. Həmin Qərarla təsdiq edilmiş “Pensiyaçıya məlumatların verilməsi” üzrə inzibati reqlamentinin 1.4-cü bəndində “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+20. Həmin Qərarla təsdiq edilmiş “Məcburi dövlət sosial sığorta vəsaitlərinin onlayn ödənilməsi” üzrə inzibati reqlamenti üzrə:
+20.1. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+20.2. 3.2.1-ci yarımbənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin.
+21. Həmin Qərarla təsdiq edilmiş “Dəfn üçün müavinətin ödənilməsi ilə bağlı müraciətin və sənədlərin qəbulu” üzrə inzibati reqlamenti üzrə:
+21.1. 1.2-ci bənddə “Dövlət Sosial Müdafiə Fondunun departamentləri, rayon (şəhər) şöbələri” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun idarələri, şəhər, rayon şöbələri” sözləri ilə əvəz edilsin;
+21.2. 1.4-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Əmək və Əhalinin
+Sosial Müdafiəsi Nazirliyi Kollegiyasının
+26 iyul 2016-cı il tarixli 5 nömrəli qərarı
+ilə təsdiq edilmişdir.
+Azərbaycan Respublikası Dövlət Sosial Müdafiəsi Fondunun Kollegiyasının 2014-cü il 18 noyabr tarixli 04 nömrəli Qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığorta haqqının toplanması Qaydaları”nda və “Məcburi dövlət sosial sığorta üzrə sığorta iştirakçılarının uçotu Qaydaları”nda edilmiş dəyişikliklər
+1. “Məcburi dövlət sosial sığorta haqqının toplanması Qaydaları” üzrə:
+1.1. 1.2.3-cü yarımbənddə “Dövlət Sosial Müdafiə Fondu (DSMF)” sözləri, “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu (bundan sonra - DSMF)” sözləri ilə əvəz edilsin;
+1.2. 3.3-cü və 8.15-ci bəndlərdə ismin müvafiq hallarında “Dövlət Sosial Müdafiə Fondu orqanında” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu orqanında” sözləri ilə əvəz edilsin;
+1.3. 7.5-ci bəndin birinci cümləsində “Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondunun müvafiq yerli orqanına” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun müvafiq orqanına” sözləri, ikinci cümləsində “Fondun müvafiq yerli orqanına” sözləri “DSMF-nin müvafiq orqanına” sözləri ilə əvəz edilsin;
+1.4. 7.13-cü bənddə “Dövlət Sosial Müdafiə Fondu” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi” sözləri ilə əvəz edilsin;
+1.5. 8.14-cü bənddə “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondu orqanında” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu orqanında” sözləri ilə əvəz edilsin;
+1.6. 8.16-cı bənddə “Dövlət Sosial Müdafiə Fondunun yerli orqanları” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun orqanları” sözləri ilə əvəz edilsin;
+1.7. 8.23-cü bənddə “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun orqanları” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu orqanları” sözləri ilə əvəz edilsin;
+1.8. 9.16.12-ci yarımbənddə “DSMF-nin müvafiq şöbələrinə” sözləri “DSMF-nin müvafiq orqanlarına” sözləri ilə əvəz edilsin;
+1.9. Həmin Qaydalara 5 nömrəli əlavədə “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun yerli orqanlarına” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun orqanlarına” sözləri ilə əvəz edilsin.
+1.10. Həmin Qaydalara 5, 5.1, 6.1, 7 və 21 nömrəli əlavələrdə “DSMF-nin yerli orqanının kodu” sözləri “DSMF orqanının kodu” sözləri ilə əvəz edilsin;
+1.11. həmin Qaydalara 6 nömrəli əlavədə “DSMF yerli orqanın kodu” sözləri “DSMF orqanının kodu” sözləri ilə əvəz edilsin.
+2. “Məcburi dövlət sosial sığorta üzrə sığorta iştirakçılarının uçotu Qaydaları” üzrə:
+2.1. 1.2.2-ci yarımbənddə “Dövlət Sosial Müdafiə Fondu (DSMF)” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu (bundan sonra - DSMF)” sözləri ilə əvəz edilsin;
+2.2. 2.5-ci, 2.7-ci bəndlərdə, 2.7.1-ci, 2.7.2-ci yarımbəndlərdə, 2.7.4-cü yarımbənddə (hər iki halda), 2.7.4.1-ci, 2.7.5-ci, 2.7.25-ci yarımbəndlərdə, ismin müvafiq hallarında “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondu” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+2.3. 4.7-ci bənddə “Fonda” sözü “DSMF-yə” sözü ilə əvəz edilsin.
+3. Həmin Qaydalara Əlavələr üzrə:
+3.1. 1, 2, 2.1, 3, 4, 7, 9 nömrəli əlavələrin adında ismin müvafiq hallarında “Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu orqanı” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu orqanı” sözləri ilə əvəz edilsin;
+3.2. 5 nömrəli əlavənin adında “Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+3.3. 10 nömrəli əlavənin 1-ci hissəsində, 17 nömrəli əlavənin üçüncü abzasında, 18, 19, 20, 21 nömrəli əlavələrin adında ismin müvafiq hallarında “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondu” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilsin;
+3.4. 11 və 22 nömrəli əlavələrin birinci abzaslarında “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun orqanı” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun orqanı” sözləri ilə əvəz edilsin;
+3.5. 11 nömrəli əlavənin ikinci abzasında “Dövlət Sosial Müdafiə Fondu orqanında” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu orqanında” sözləri ilə əvəz edilsin.
