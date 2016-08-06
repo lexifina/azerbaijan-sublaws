@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Yeyinti məhsulları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2015-ci il 30 sentyabr tarixli 1334-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 12 noyabr tarixli 1520 nömrəli Sərəncamının 1.4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 9, maddə 869; 2007, № 1, maddə 45, № 3, maddə 312, № 10, maddə 1021; 2008, № 2, maddə 116; 2009, № 6, maddə 491, № 10, maddə 846, № 12, maddə 1061; 2010, № 3, maddə 264, № 4, maddə 359, № 7, maddə 702, № 12, maddə 1122; 2014, № 3, maddə 321, № 10, maddə 1322; 2015, № 4, maddə 474; 2016, № 2, II kitab, maddə 366, № 3, maddə 610; Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 191 nömrəli qərarı) ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”na aşağıdakı məzmunda 41-ci hissə əlavə edilsin:
+“41. Yoxlama və digər nəzarət tədbirləri çərçivəsində yoxlayıcı orqanlar tərəfindən fiziki və hüquqi şəxslərdən malların (məhsulların) götürülməsi, daşınması, saxlanılması, zərərsizləşdirilməsi və ya məhv edilməsi ilə bağlı xidmətlər”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 2 avqust 2016-cı il
+№ 291
