@@ -1,0 +1,14 @@
+“Azərbaycan Respublikasında dövlət büdcəsindən maliyyələşən idarə, müəssisə və təşkilatlarda nəqliyyat vasitələrindən istifadə qaydalarının təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin fəaliyyətinin təmin edilməsi və “Bir sıra mərkəzi icra hakimiyyəti orqanlarının strukturlarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2010-cu il 14 iyul tarixli 1015 nömrəli Sərəncamında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 3 oktyabr tarixli 761 nömrəli Sərəncamının 7.5-ci bəndinə və “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin strukturuna daxil olan bəzi qurumların əsasnamələrinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 23 iyul tarixli 571 nömrəli Fərmanının 4.4-cü bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 18 iyul tarixli 120 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 7, maddə 747; 2012, № 8, maddələr 827, 830; 2013, № 3, maddə 347, № 7, maddə 886, № 8, maddə 1017, № 10, maddə 1218; 2014, № 1, maddələr 51, 69, № 2, maddə 201, № 4, maddə 441, № 5, maddələr 572, 594, № 6, maddə 747, № 8, maddə 1015, № 12, maddələr 1658, 1666; 2015, № 2, maddə 227, № 11, maddə 1417; 2016, № 3, maddə 609, № 4, maddə 831, № 5, maddə 955; Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 15 iyul tarixli 274 nömrəli qərarı) ilə təsdiq edilmiş 2 nömrəli əlavə - “Azərbaycan Respublikasının mərkəzi icra hakimiyyəti və məhkəmə orqanlarının aparatları (hərbi qurumlar, milli təhlükəsizlik, hüquq mühafizə və prokurorluq orqanları, rayon (şəhər) məhkəmələri istisna olmaqla), mərkəzi icra hakimiyyəti orqanlarının yerli bölmələri, onların yanında, tabeliyində olan orqanlar, mərkəzi icra hakimiyyəti orqanlarının yanında yaradılan dövlət agentliklərinin, dövlət xidmətlərinin aparatları və onların yerli bölmələri üçün xidməti minik avtomobillərinin say həddi (limiti)”- nin cədvəlində aşağıdakı dəyişikliklər edilsin:
+1.1. 2-ci hissənin 3-cü sütununda “22” rəqəmi “81” rəqəmi ilə, 4-cü sütununda “12” rəqəmi “19” rəqəmi ilə, 6-cı sütununda “10” rəqəmi “60” rəqəmi ilə əvəz edilsin və 5-ci sütuna “2” rəqəmi əlavə edilsin;
+1.2. 33-cü və 34-cü hissələrin 3-cü və 4-cü sütunlarında “2” rəqəmi “3” rəqəmi ilə əvəz edilsin;
+1.3. aşağıdakı məzmunda 34-1-ci hissə əlavə edilsin:
+334-1 | Azərbaycan Respublikasının Kənd Təsərrüfatı
+ | Nazirliyi yanında Bitki Sortlarının Qeydiyyatı
+və Toxum Nəzarəti üzrə Dövlət | 3 | 3
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur RASİ-ZADƏ
+Bakı şəhəri, 9 avqust 2016-cı il
+№299
