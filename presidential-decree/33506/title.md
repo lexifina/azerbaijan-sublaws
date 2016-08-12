@@ -1,0 +1,13 @@
+“Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin və “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanlarının təsvirləri”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 14 may tarixli 572 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin və “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanlarının təsvirləri”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 14 may tarixli 572 nömrəli Fərmanını “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin və Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 dekabr tarixli 706 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin və “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanlarının təsvirləri”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 14 may tarixli 572 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 5, maddə 454; 2009, № 8, maddə 617) aşağıdakı dəyişikliklər edilsin:
+1. Adında (hər iki halda), 1-ci, 2-ci hissələrində, 3.1-ci bəndində, 4.1-ci və 4.2-ci bəndlərində “Milli Təhlükəsizlik Nazirliyinin” sözləri “Dövlət Təhlükəsizliyi Xidmətinin” sözləri ilə əvəz edilsin.
+2. 4-cü hissəsində “Milli Təhlükəsizlik Nazirliyinə” sözləri “Dövlət Təhlükəsizliyi Xidmətinə” sözləri ilə əvəz edilsin.
+3. Həmin Fərmanla təsdiq edilmiş “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”də və “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin hərbi qulluqçularının hərbi geyim forması və fərqləndirmə nişanlarının təsviri”ndə dəyişikliklər təsdiq edilsin (əlavə olunur)[^1].
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 11 avqust 2016-cı il
+№ 1021
+
+[^1]: [*] Əlavə dərc edilmir
