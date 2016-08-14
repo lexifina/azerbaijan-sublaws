@@ -1,0 +1,7 @@
+“Daşınmaz əmlak üzərində hüquqların dövlət qeydiyyatı üçün sənədlərin qəbulu, yoxlanılması və verilməsinin prosedur Qaydaları”nın və “Daşınmaz əmlakın təsvirinə, bu əmlak üzərində dövlət reyestrində qeydə alınmış hüquqlara və onların məhdudlaşdırılmasına (yüklülüyünə) dair arayışın verilməsi haqqında Təlimat”ın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 5 oktyabr tarixli 319 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 5 aprel tarixli 191-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 28 aprel tarixli 2000 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 5 oktyabr tarixli 319 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1233) ilə təsdiq edilmiş “Daşınmaz əmlak üzərində hüquqların dövlət qeydiyyatı üçün sənədlərin qəbulu, yoxlanılması və verilməsinin prosedur Qaydaları”na 2 nömrəli əlavə - “Daşınmaz əmlak üzərində hüquqların dövlət qeydiyyatı ilə bağlı təqdim edilən sənədlərə münasibətin bildirilməsi barədə Sorğu”da “10 (on)” sözləri “7 (yeddi)” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 5 avqust 2016-cı il
+№ 296
