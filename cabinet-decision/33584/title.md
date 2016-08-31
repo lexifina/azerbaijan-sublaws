@@ -1,0 +1,8 @@
+"Azərbaycan Respublikasının ərazisinə gətirilən aksiz vergisinə cəlb olunan malların aksiz dərəcələrinin təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 19 yanvar tarixli 20 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikası Dövlət Neft Şirkətinin Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Vergilər Nazirliyi və Azərbaycan Respublikasının Dövlət Gömrük Komitəsi ilə razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. "Azərbaycan Respublikasının ərazisinə gətirilən aksiz vergisinə cəlb olunan malların aksiz dərəcələrinin təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 19 yanvar tarixli 20 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 1, maddə 69; 2002, № 2, maddə 112, № 10, maddə 647; 2005, № 1, maddə 58, № 11, maddə 1069; 2013, № 7, maddə 870; 2014, № 1, maddə 64, № 2, maddə 196; 2015, № 1, maddə 69) əlavəsi olan Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 29 yanvar tarixli 17 nömrəli qərarı ilə təsdiq edilmiş mətndə "Azərbaycan Respublikasının ərazisinə gətirilən aksizli malların aksiz dərəcələri"ndə "2710124100" və "2710125101" mal mövqelərinə aid sətirlərin "Aksiz dərəcələri (ölçü vahidinə görə manatla)" sütununda "200" rəqəmi "1,0" rəqəmi ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir və 60 (altmış) gün müddətində qüvvədədir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 16 avqust 2016-cı il
+№ 307
