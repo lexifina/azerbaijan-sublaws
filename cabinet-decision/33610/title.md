@@ -1,0 +1,7 @@
+“Küçə reklamının yayımı və reklam tarifi zonalarının müəyyən edilməsi Qaydaları”nın və “Küçə reklamı lövhəsinin yerləşdirilməsinə verilən icazə sənədinin forması”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 23 aprel tarixli 92 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Reklam haqqında” Azərbaycan Respublikasının 2015-ci il 15 may tarixli 1281-IVQ nömrəli Qanununun tətbiqi və “Reklam haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 24 noyabr tarixli 644 nömrəli Fərmanının ləğvi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 iyul tarixli 554 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Küçə reklamının yayımı və reklam tarifi zonalarının müəyyən edilməsi Qaydaları”nın və “Küçə reklamı lövhəsinin yerləşdirilməsinə verilən icazə sənədinin forması”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 23 aprel tarixli 92 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, N 4, maddə 312; 2009, N 6, maddə 491) 1-ci hissəsindən “Küçə reklamının yayımı və reklam tarifi zonalarının müəyyən edilməsi Qaydaları” sözləri çıxarılsın.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 1 sentyabr 2016-cı il
+№ 332
