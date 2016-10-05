@@ -1,0 +1,9 @@
+Maddə 6
+Bu Anlaşma Memorandumu onun qüvvəyə minməsi üçün zəruri olan müvafiq dövlətdaxili prosedurlarının yerinə yetirilməsi barədə Azərbaycan tərəfinin diplomatik kanallar vasitəsilə göndərdiyi yazılı bildirişin alındığı tarixdən qüvvəyə minir.
+Bu Anlaşma Memorandumu beş (5) il müddətinə bağlanılır və Tərəflərdən biri ən azı altı (6) ay öncədən bu Anlaşma Memorandumunu ləğv etmək niyyəti barədə diplomatik kanallarla digər Tərəfə yazılı şəkildə bildiriş göndərmədiyi təqdirdə, bundan sonra avtomatik olaraq növbəti beşillik müddətlərə qüvvədə qalır.
+Bu Anlaşma Memorandumu qüvvəyə mindiyi tarixdən 20 may 2002-ci il tarixli “Azərbaycan Respublikası Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyi ilə İran Standartlar və Sənaye Tədqiqatları İnstitutu arasında standartlaşdırma, sertifikatlaşdırma və metrologiya sahəsində əməkdaşlığa dair Memorandum” ləğv olunur.
+Bakı şəhərində 7 avqust 2016-cı il tarixində, müvafiq olaraq 17 mordad 1395-ci il tarixində, hər biri Azərbaycan, fars və ingilis dillərində olmaqla, iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Təfsir zamanı fikir ayrılığı yarandığı təqdirdə, ingilis dilindəki mətnə üstünlük verilir.
+Azərbaycan Respublikasının | İranın
+Standartlaşdırma, Metrologiya və | Standartlar və Sənaye
+Patent üzrə Dövlət Komitəsi adından | Tədqiqatları İnstitutu adından
+(imza) | (imza)
