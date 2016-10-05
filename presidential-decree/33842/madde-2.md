@@ -1,0 +1,6 @@
+Maddə 2
+Şimal-Cənub Beynəlxalq Nəqliyyat Dəhlizinin mümkün qısa müddətdə reallaşdırılmasını dəstəkləmək üçün Tərəflər İran İslam Respublikasının ərazisində tikintisi planlaşdırılan Rəşt-Astara dəmir yolu xətti (layihəsi) üzrə aşağıdakılar barədə razılığa gəlirlər:
+- hər bir halda şərtlərin Tərəflər arasında yazılı şəkildə razılaşdırılması yolu ilə, layihənin inşasının Azərbaycan Respublikası Hökumətinin İran İslam Respublikasının Hökumətinə ayırdığı kredit vəsaiti (hər bir Tərəfin müvafiq qanunvericiliyinin yol verdiyi dərəcədə) və ya İran İslam Respublikasının dövlət şirkətinə (bankına) İran İslam Respublikasının Hökuməti adından Maliyyə və İqtisadi Məsələlər Nazirliyinin verdiyi dövlət zəmanəti əsasında olan kredit vəsaiti formasında maliyyələşdirilməsi;
+- bu məqsədlə tələb olunan hüquqi bazanın və çərçivənin yaradılması üçün danışıqların aparılması, zəruri sənəd layihələrinin hazırlanması və razılaşdırılması;
+- hər iki Tərəfin aidiyyəti qurumlarının iştirakı ilə müvafiq işçi qrupların yaradılması;
+- işçi qruplar yuxarıda qeyd olunan maliyyələşmə mexanizmləri üzrə işlərin vaxtında tamamlanması məqsədilə 1 ay ərzində vaxt çərçivələrinə əsasən müəyyənləşdirilmiş tədbirlər planını razılaşdırırlar.
