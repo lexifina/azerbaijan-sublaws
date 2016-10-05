@@ -1,0 +1,2 @@
+Maddə 1
+Qarşılıqlı faydaya əsaslanmaqla, milli qanunvericiliklərinə, beynəlxalq hüququn müvafiq prinsip və normalarına və bu Anlaşma Memorandumuna uyğun olaraq, Tərəflər səlahiyyətləri çərçivəsində əməkdaşlıq edir, ölkədaxili və transsərhəd əsas informasiya infrastrukturlarının mühafizə səviyyəsini təkmilləşdirir və əsas informasiya infrastrukturlarının mühafizəsi üçün təhlükəsizlik məsələlərini gücləndirirlər.
