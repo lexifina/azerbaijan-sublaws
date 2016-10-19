@@ -31,6 +31,10 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 mart 2009-cu il
 № 71
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 iyun 2016-cı il tarixli 940 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 23 iyun 2016-cı il, № 134, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 6, maddə 1036)
+2. 18 oktyabr 2016-cı il tarixli 1077 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 19 oktyabr 2016-cı il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, №10, maddə 1077)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 oktyabr 2016-cı il tarixli 1077 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 10-cu bənd ləğv edilmişdir.
 [^2]: 22 iyun 2016-cı il tarixli 940 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 21-ci bənd ləğv edilmişdir.
