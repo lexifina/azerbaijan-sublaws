@@ -1,0 +1,7 @@
+“Turistlərə elektron viza almaq hüququnu əldə etmək üçün Azərbaycan Respublikasında fəaliyyət göstərən turizm şirkətlərinin akkreditasiyadan keçməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 29 iyun tarixli 247 nömrəli qərarının ləğv edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Miqrasiya Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2016-cı il 14 iyun tarixli 280-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Miqrasiya Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2013-cü il 2 iyul tarixli 713-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2013-cü il 8 iyul tarixli 938 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 23 iyun tarixli 948 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Turistlərə elektron viza almaq hüququnu əldə etmək üçün Azərbaycan Respublikasında fəaliyyət göstərən turizm şirkətlərinin akkreditasiyadan keçməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 29 iyun tarixli 247 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 7, maddə 881) ləğv edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 13 oktyabr 2016-cı il
+№ 412
