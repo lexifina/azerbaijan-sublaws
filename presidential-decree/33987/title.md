@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Prezidentinin 2014-cü il 27 fevral tarixli 118 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası regionlarının 2014 - 2018-ci illərdə sosial-iqtisadi inkişafı Dövlət Proqramı”nda dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2014-cü il 27 fevral tarixli 118 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 2, maddə 125; Azərbaycan Respublikası Prezidentinin 2016-cı il 1 iyun tarixli 931 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikası regionlarının 2014 - 2018-ci illərdə sosial-iqtisadi inkişafı Dövlət Proqramı”nın həyata keçirilməsi üzrə Tədbirlər Planı”nda aşağıdakı dəyişikliklər edilsin:
+1. 4.1.26-cı bəndə, 4.2.1.1-ci, 4.2.2.1-ci, 4.2.4.1-ci, 4.2.4.11-ci, 4.2.5.1-ci, 4.2.6.1-ci, 4.2.8.1-ci və 4.2.9.1-ci yarımbəndlərə “Nəqliyyat Nazirliyi” sözlərindən sonra “, “Azəravtoyol” Açıq Səhmdar Cəmiyyəti” sözləri əlavə edilsin.
+2. 4.2.1.28-ci, 4.2.1.46-cı, 4.2.2.41-ci, 4.2.2.59-cu, 4.2.2.79-cu, 4.2.2.98-ci, 4.2.2.114-cü, 4.2.2.133-cü, 4.2.2.152-ci, 4.2.2.171-ci, 4.2.2.191-ci, 4.2.2.208-ci, 4.2.2.228-ci, 4.2.2.243-cü, 4.2.2.259-cu, 4.2.2.277-ci, 4.2.2.278-ci, 4.2.2.297-ci, 4.2.2.315-cı, 4.2.3.1-ci, 4.2.3.9-cu, 4.2.3.29-cu, 4.2.3.47-ci, 4.2.3.65-ci, 4.2.4.39-cu, 4.2.4.57-ci, 4.2.4.73-cü, 4.2.4.91-ci, 4.2.4.107-ci, 4.2.4.123-cü, 4.2.4.144-cü, 4.2.4.164-cü, 4.2.4.182-ci, 4.2.5.12-ci, 4.2.5.31-ci, 4.2.5.50-cı, 4.2.5.66-cı, 4.2.5.83-cü, 4.2.6.11-ci, 4.2.6.30-cu, 4.2.6.47-ci, 4.2.6.66-cı, 4.2.6.85-ci, 4.2.6.102-ci, 4.2.8.10-cu, 4.2.8.26-ci, 4.2.8.42-cı, 4.2.8.59-cu, 4.2.8.75-ci, 4.2.8.94-cü, 4.2.9.9-cu, 4.2.9.23-cü və 4.2.9.39-cu yarımbəndlərə “yerli icra hakimiyyəti” sözlərindən sonra “, “Azəravtoyol” Açıq Səhmdar Cəmiyyəti” sözləri əlavə edilsin
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 5 oktyabr 2016-cı il
+№ 1065
