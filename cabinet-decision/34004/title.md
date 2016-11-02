@@ -1,0 +1,7 @@
+“Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsinin sahilboyu 20-50 metrlik zolağının qrafik təsviri”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 24 avqust tarixli 315 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 18 dekabr tarixli 57-VQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 yanvar tarixli 739 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 4 oktyabr tarixli 1054 nömrəli Fərmanının 2-ci hissəsinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsinin sahilboyu 20-50 metrlik zolağının qrafik təsviri”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 24 avqust tarixli 315 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 8, maddə 1452) adına və 1-ci hissəsinə “zolağının” sözündən sonra “kağız üzərində və elektron formada (ArcGİS proqramında mdb formatda, gücləndirilmiş elektron imzalı)” sözləri əlavə edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 1 noyabr 2016-cı il
+№ 430
