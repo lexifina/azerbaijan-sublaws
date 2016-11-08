@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 6 yanvar tarixli 3 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının sərhədyanı ərazilərində, o cümlədən sərhəd çaylarında, Xəzər dənizinin (gölünün) Azərbaycan hissəsində telekommunikasiya vasitələrinin və qurğularının tikintisi, istismarı və qəza-bərpa işlərinin aparılması Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 20 iyul tarixli 383 nömrəli Sərəncamında dəyişikliklər edilməsi və Səhmdar Cəmiyyətinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 18 sentyabr tarixli 622 nömrəli Fərmanının 2.8-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 6 yanvar tarixli 3 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 1, maddə 36, № 5, maddə 472; 2014, № 6, maddə 747; Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 22 sentyabr tarixli 360 nömrəli qərarı) ilə təsdiq edilmiş “Azərbaycan Respublikasının sərhədyanı ərazilərində, o cümlədən sərhəd çaylarında, Xəzər dənizinin (gölünün) Azərbaycan hissəsində telekommunikasiya vasitələrinin və qurğularının tikintisi, istismarı və qəza-bərpa işlərinin aparılması Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+1. 1.11-ci bəndin “ç” yarımbəndində “orqanların” sözü “qurumların” sözü ilə əvəz edilsin.
+2. 1.23-cü bənddə “Azərbaycan Respublikasının Nəqliyyat Nazirliyi” sözləri “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti və ya “Azəravtoyol” Açıq Səhmdar Cəmiyyəti” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 7 noyabr 2016-cı il
+№ 441
