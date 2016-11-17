@@ -1,0 +1,8 @@
+“Ən yaxşı ümumi təhsil müəssisəsi müsabiqəsinin keçirilməsi Qaydaları və ümumi təhsil müəssisələrinə verilmiş mükafatın istifadə istiqamətləri”nin və “Ən yaxşı müəllim müsabiqəsinin keçirilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 fevral tarixli 714 nömrəli Fərmanının ləğv edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Ən yaxşı ümumi təhsil müəssisəsi və ən yaxşı müəllim mükafatlarının təsis edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 4 sentyabr tarixli 2373 nömrəli Sərəncamının ləğv edilməsi və Azərbaycan Respublikası Prezidentinin 2015-ci il 19 yanvar tarixli 995 nömrəli Sərəncamı ilə təsdiq edilmiş “Azərbaycan Respublikasında təhsilin inkişafı üzrə Dövlət Strategiyası”nın həyata keçirilməsi ilə bağlı Fəaliyyət Planı”nın icrası ilə əlaqədar bəzi məsələlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 3 avqust tarixli 2255 nömrəli Sərəncamına uyğun olaraq qərara alıram:
+“Ən yaxşı ümumi təhsil müəssisəsi müsabiqəsinin keçirilməsi Qaydaları və ümumi təhsil müəssisələrinə verilmiş mükafatın istifadə istiqamətləri”nin və “Ən yaxşı müəllim müsabiqəsinin keçirilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 fevral tarixli 714 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 2, maddə 55; 2011, № 22, maddə 85) ləğv edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 14 noyabr 2016-cı il
+№ 1108
