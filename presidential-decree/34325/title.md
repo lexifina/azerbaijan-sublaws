@@ -1,0 +1,8 @@
+“Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2001-ci il 18 iyul tarixli 535 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2001-ci il 18 iyul tarixli 535 nömrəli Fərmanını Azərbaycan Respublikası Prezidentinin 2016-cı il 4 avqust tarixli 1007 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Polis Akademiyasının Nizamnaməsi”nə uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2001-ci il 18 iyul tarixli 535 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 7, maddə 472; 2008, № 3, maddə 171; 2010, № 12, maddə 1067; 2013, № 5, maddə 521) 4-cü hissəsinə “təyin olunma” sözlərindən sonra “Polis Akademiyasının rəisinə münasibətdə Azərbaycan Respublikası daxili işlər nazirinin təqdimatına əsasən Azərbaycan Respublikasının Prezidenti tərəfindən, digər vəzifələrə münasibətdə” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 6 dekabr 2016-cı il
+№ 1140
