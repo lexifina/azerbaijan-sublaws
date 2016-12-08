@@ -1,0 +1,15 @@
+“Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 28 oktyabr tarixli 382-VQD nömrəli Qanununun tətbiqi və “Reklam haqqında” Azərbaycan Respublikasının 2015-ci il 15 may tarixli 1281-IVQ nömrəli Qanununun tətbiqi və “Reklam haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 24 noyabr tarixli 644 nömrəli Fərmanının ləğvi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 iyul tarixli 554 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 28 oktyabr tarixli 382-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. “Reklam haqqında” Azərbaycan Respublikasının 2015-ci il 15 may tarixli 1281-IVQ nömrəli Qanununun tətbiqi və “Reklam haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 24 noyabr tarixli 644 nömrəli Fərmanının ləğvi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 iyul tarixli 554 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 7, maddə 822; 2016, № 8, maddə 1384) 2.10-cu bəndi aşağıdakı redaksiyada verilsin:
+“2.10. həmin Qanunun 32.1-ci maddəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Gənclər və İdman Nazirliyi həyata keçirir;”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 dekabr 2016-cı il
+№ 1144
