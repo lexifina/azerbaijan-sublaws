@@ -1,0 +1,21 @@
+Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin yaradılması ilə bağlı tədbirlər haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasında mülki aviasiyada uçuşların təhlükəsizliyinin daha səmərəli təşkilini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin yaradılmasını bir ay müddətində təmin etsin;
+1.2. “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin nizamnaməsini və strukturunu Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla bir ay müddətində təsdiq etsin;
+1.3. “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin ilkin dövrdə fəaliyyətini təmin etmək üçün nizamnamə fondunun formalaşmasını təmin etsin;
+1.4. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılmasına dair təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.5. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.6. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.7. bu Fərmandan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki:
+2.1. bu Fərmanın 1.1-ci bəndinə əsasən yaradılacaq publik hüquqi şəxsin təsisçisinin “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2.1-ci və 8.2.2-ci maddələrində nəzərdə tutulan səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti, 8.2.3–8.2.6-cı maddələrində nəzərdə tutulan səlahiyyətlərini isə Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası həyata keçirir;
+2.2. bu Fərmanın 1.1-ci bəndinə əsasən yaradılacaq publik hüquqi şəxsin saxlanması və fəaliyyətinin təmin edilməsi xərcləri onun fəaliyyətindən əldə edilən gəlirlər (o cümlədən aldığı kreditlər, qrantlar, habelə işlərin görülməsindən, xidmətlər göstərilməsindən daxilolmalar və s.) hesabına maliyyələşdirilir.
+3. Azərbaycan Respublikasının Vergilər Nazirliyi “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin dövlət qeydiyyatı ilə bağlı zəruri tədbirləri həyata keçirsin.
+4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+5. Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası bu Fərmandan irəli gələn məsələləri həll etsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 2 fevral 2017-ci il
+№ 1223
