@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli 97 nömrəli qərarı ilə təsdiq edilmiş “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nda dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 30 sentyabr tarixli 319-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 18 noyabr tarixli 2444 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli 97 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 5, maddə 474; 2012, № 9, maddə 917; 2016, № 5, maddə 960, № 8, maddə 1427, № 10, maddə 1734) ilə təsdiq edilmiş “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nın 3.4-cü və 5.2-ci bəndlərinə ismin müvafiq hallarında “sığorta şirkətləri” sözlərindən sonra ismin müvafiq hallarında “, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər” sözləri əlavə edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 3 fevral 2017-ci il
+№ 28
