@@ -1,0 +1,7 @@
+“Azərbaycan Respublikası ərazisində beynəlxalq avtomobil daşımalarını tənzimləyən “İcazə Sistemi” haqqında Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 10 yanvar tarixli 6 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 28 oktyabr tarixli 379-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 30 noyabr tarixli 2476 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 10 yanvar tarixli 6 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 3, maddə 148; 2003, № 8, maddə 460; 2009, № 1, maddə 34) ilə təsdiq edilmiş “Azərbaycan Respublikası ərazisində beynəlxalq avtomobil daşımalarını tənzimləyən “İcazə Sistemi” haqqında Əsasnamə”nin 7-ci hissəsinə “blanklarının” sözündən sonra “və Beynəlxalq Nəqliyyat Forumunun atmosfer havasına atılan zərərli maddələr üzrə Avro-4, Avro-5 və daha yüksək ekoloji normalara uyğun olan yük avtonəqliyyat vasitələri üçün etibarlılıq müddəti bir il olan, həmçinin yük avtonəqliyyat vasitələri üçün etibarlılıq müddəti bir ay olan çoxtərəfli “İcazə”lərinin” sözləri əlavə edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 7 fevral 2017-ci il
+№ 33
