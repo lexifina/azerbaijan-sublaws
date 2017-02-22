@@ -1,0 +1,31 @@
+“Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi”nin və “2016-cı il iyulun 1-dən 30-dək müddətli həqiqi hərbi xidmətə çağırılan çağırışçıların say bölgüsü”nün təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikası Qanununun tətbiqi və “Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti haqqında Əsasnamə”nin təsdiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 13 fevral tarixli 593 nömrəli Fərmanının 5.2-ci bəndinə uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi” təsdiq edilsin (1 nömrəli əlavə).
+2. “Azərbaycan Respublikası vətəndaşlarının 2016-cı il iyulun 1-dən 30-dək müddətli həqiqi hərbi xidmətə çağırılması və müddətli həqiqi hərbi xidmət hərbi qulluqçularının ehtiyata buraxılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 2 iyun tarixli 2089 nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədi ilə “2016-cı il iyulun 1-dən 30-dək müddətli həqiqi hərbi xidmətə çağırılan çağırışçıların say bölgüsü” təsdiq edilsin (2 nömrəli əlavə, məxfi).
+3. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Nəqliyyat Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi və yerli icra hakimiyyəti orqanları 2016-cı il iyulun 1-dən 30-dək Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırılmasının təmin edilməsi üçün qanunvericilikdə nəzərdə tutulmuş tədbirləri həyata keçirsinlər.
+4. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 14 iyun 2016-cı il
+№ 229
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 14 iyun tarixli 229 nömrəli qərarı ilə təsdiq edilmişdir. 1 nömrəli əlavə
+Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının
+T Ə R K İ B İ
+Komissiyanın sədri
+Arzu Rəhimov | - | Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin rəisi
+Komissiya sədrinin müavini
+Kərim Vəliyev | - | Azərbaycan Respublikası müdafiə nazirinin müavini
+Komissiyanın üzvləri:
+Abbas Vəlibəyov | - | Azərbaycan Respublikası səhiyyə nazirinin müavini
+Oruc Zalov | - | Azərbaycan Respublikası daxili işlər nazirinin müavini
+Ragim Lətifov | - | Azərbaycan Respublikası fövqəladə hallar nazirinin müavini
+Toğrul Musayev | - | Azərbaycan Respublikası ədliyyə nazirinin müavini
+Ceyhun Bayramov | - | Azərbaycan Respublikası təhsil nazirinin müavini
+İntiqam Babayev | - | Azərbaycan Respublikası gənclər və idman nazirinin müavini[^1]
+Azad Ələkbərov | - | Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini
+Niyazi Hacıyev | - | Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidməti rəisinin müavini
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 fevral 2017-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 316)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 fevral 2017-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi”nin “Komissiyanın üzvləri” hissəsinə “Toğrul Musayev - Azərbaycan Respublikası ədliyyə nazirinin müavini” sözlərindən sonra “Ceyhun Bayramov - Azərbaycan Respublikası təhsil nazirinin müavini” və “İntiqam Babayev - Azərbaycan Respublikası gənclər və idman nazirinin müavini” sözləri əlavə edilmişdir.
