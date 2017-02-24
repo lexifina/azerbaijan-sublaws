@@ -1,0 +1,2 @@
+Maddə 5
+Tərəflər bir-birlərinin təcrübələrini öyrənmək üçün mütəxəssis və təlimçilərdən ibarət nümayəndə heyətlərini mübadilə etmək, məsləhət xidmətlərini təmin etmək və standartlaşdırma, uyğunluğun qiymətləndirilməsi və metrologiya sahəsi üzrə ekspertlərin təlimini keçirmək, standartlaşdırma, sertifikatlaşdırma, keyfiyyət və metrologiya sahəsində birgə seminarlar təşkil etmək və qarşılıqlı maraq kəsb edən layihələrdə tədqiqat aparmaq sahəsində əməkdaşlıq etməyə razılaşırlar.
