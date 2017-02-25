@@ -10,7 +10,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 3.2. "Naxçıvan Gömrük Komitəsinin" sözləri "Naxçıvan Muxtar Respublikası Dövlət Gömrük Komitəsinin" sözləri ilə əvəz edilsin;
 3.3. Siyahının "Naxçıvan Muxtar Respublikası Dövlət Gömrük Komitəsinin" vəzifəli şəxslərinə aid hissəsində "qaçaqmalçılıq və gömrük qaydalarının pozulması ilə mübarizə şöbəsinin" sözləri "gömrük hüquqpozmalarına qarşı mübarizə şöbəsinin" sözləri ilə əvəz edilsin;
 3.4. Siyahının "Dövlət Gömrük Komitəsi sisteminə daxil olan gömrük idarələrinin" vəzifəli şəxslərinə aid hissəsində "qaçaqmalçılıq və gömrük qaydalarının pozulması ilə mübarizə şöbələrinin" sözləri "gömrük hüquqpozmalarına qarşı mübarizə şöbələrinin" sözləri ilə əvəz edilsin.
-4. Azərbaycan Respublikası Prezidentinin 2007-ci il 28 sentyabr tarixli 634 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, №9, maddə 872; 2008-ci il, №3, maddələr 169, 186, №5, maddə 364, № 6, maddələr 483, 504) ilə təsdiq edilmiş "İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı"nın 4.1-ci bəndində aşağıdakı dəyişikliklər edilsin:
+4. Azərbaycan Respublikası Prezidentinin 2007-ci il 28 sentyabr tarixli 634 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, №9, maddə 872; 2008-ci il, №3, maddələr 169, 186, №5, maddə 364, № 6, maddələr 483, 504) ilə təsdiq edilmiş "İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı"nın 4.1-ci bəndində aşağıdakı dəyişikliklər edilsin: [^1]
 4.1. "Qaçaqmalçılıq və Gömrük Qaydalarının Pozulması ilə Mübarizə Baş İdarəsinin" sözləri "Gömrük Sahəsində Hüquqpozmalara Qarşı Mübarizə Baş İdarəsinin" sözləri ilə əvəz edilsin;
 4.2. "Naxçıvan Muxtar Respublikasının Gömrük Komitəsinin" sözləri "Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin" sözləri ilə əvəz edilsin.
 5. Azərbaycan Respublikasının Nazirlər Kabineti bu fərmandan irəli gələn məsələləri həll etsin.
@@ -19,3 +19,5 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 dekabr 2008-ci il
 № 28
+
+[^1]: 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.

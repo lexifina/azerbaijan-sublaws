@@ -8,7 +8,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.4. aşağıdakı məzmunda 3.51-ci və 3.52-ci bəndlər əlavə edilsin:
 ”3.51. həmin Məcəllənin 199-cu maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə sığorta, təkrarsığorta və sığorta vasitəçiliyi fəaliyyətinə münasibətdə Azərbaycan Respublikasının Maliyyə Nazirliyi baxır;
 3.52. həmin Məcəllənin 253-1-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə nəqliyyat vasitəsi sahiblərinin mülki məsuliyyətinin icbari sığortasına münasibətdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, yanğından icbari sığortaya münasibətdə Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, icbari ekoloji sığortaya münasibətdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, sərnişinlərin icbari sığortasına münasibətdə Azərbaycan Respublikasının Nəqliyyat Nazirliyi baxır.”.
-2. Azərbaycan Respublikası Prezidentinin 2007-ci il 28 sentyabr tarixli 634 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 872; 2008-ci il, № 3, maddələr 169, 186) ilə təsdiq edilmiş “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”na aşağıdakı əlavələr və dəyişiklik edilsin:
+2. Azərbaycan Respublikası Prezidentinin 2007-ci il 28 sentyabr tarixli 634 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 872; 2008-ci il, № 3, maddələr 169, 186) ilə təsdiq edilmiş “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”na aşağıdakı əlavələr və dəyişiklik edilsin: [^1]
 2.1. 2.1-ci bənddə “234-cü,” rəqəmindən sonra “253-1-ci (öz səlahiyyətləri daxilində)” sözləri əlavə edilsin;
 2.2. 2.2-ci bənddə “221.2-ci” rəqəmindən sonra “, 253-1-ci (öz səlahiyyətləri daxilində)” sözləri əlavə edilsin;
 2.3. 2.3-cü bənddən “157-ci,” rəqəmi çıxarılsın, “166.1-ci” rəqəmindən sonra “, 253-1-ci (öz səlahiyyətləri daxilində)” sözləri əlavə edilsin.
@@ -20,3 +20,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 İlham Əliyev, Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 24 iyun 2008-ci il
 № 786
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 25 fevral 2017-ci il, № 43; “Xalq” qəzeti, 3 mart 2017-ci il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 200)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.

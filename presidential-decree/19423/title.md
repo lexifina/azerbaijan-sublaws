@@ -11,10 +11,15 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin fəaliyyətinin təkmil
 1.5. aşağıdakı məzmunda 16.11-1-ci və 16.12-3-cü bəndlər əlavə edilsin: "16.11-1. dövlət büdcəsindən ayrılan vəsaitlərin, büdcədənkənar xüsusi
 vəsaitlərin sərəncamçısı olmaqla, maliyyə vəsaitini tabeliyindəki qurumlar arasında bölüşdürür, ayrılmış vəsaitlərin həddi nəzərə alınmaqla işçilərin vəzifə maaşlarına əlavələr təyin edir, o cümlədən qulluq stajına, xüsusi rütbələr və ixtisas dərəcələrinə görə əlavələrin, maddi yardım və mükafatların verilməsini təmin edir;
 16.12-3. Dövlət Miqrasiya Xidmətinin rəmzlərinin təsis edilməsi barədə Azərbaycan Respublikasının Prezidentinə təkliflər verir;".
-2. Azərbaycan Respublikası Prezidentinin 2007-ci il 28 sentyabr tarixli 634 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 872; 2008-ci il, № 3, maddələr 169, 186, № 5, maddə 364, № 6, maddələr 483, 504, № 12, maddə 1057; 2009-cu il, № 2, maddələr 59, 69, 73, № 5, maddə 321, № 6, maddə 421, Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli 216 nömrəli Fərmanı) ilə təsdiq edilmiş "İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı"na aşağıdakı məzmunda 15-ci bənd əlavə edilsin:
+2. Azərbaycan Respublikası Prezidentinin 2007-ci il 28 sentyabr tarixli 634 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 872; 2008-ci il, № 3, maddələr 169, 186, № 5, maddə 364, № 6, maddələr 483, 504, № 12, maddə 1057; 2009-cu il, № 2, maddələr 59, 69, 73, № 5, maddə 321, № 6, maddə 421, Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli 216 nömrəli Fərmanı) ilə təsdiq edilmiş "İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı"na aşağıdakı məzmunda 15-ci bənd əlavə edilsin: [^1]
 "15. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti adından:
 15.1. Məcəllənin 330-cu, 331-ci, 339-cu və 340-cı maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə (öz səlahiyyətləri daxilində) - Xidmətin rəisi, onun müavinləri, Xidmətin Miqrasiya nəzarəti baş idarəsinin rəisi, onun müavini, həmin baş idarənin idarələrinin rəisləri, onların müavinləri, müvafiq şöbələrinin rəisləri, baş inspektorları, regional miqrasiya idarələrinin rəisləri, onların müavinləri, həmin idarələrin müvafiq şöbələrinin rəisləri, baş inspektorları.".
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 17 mart 2010-cu il
 № 242
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 25 fevral 2017-ci il, № 43; “Xalq” qəzeti, 3 mart 2017-ci il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 200)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
