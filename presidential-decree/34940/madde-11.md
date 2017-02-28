@@ -1,0 +1,2 @@
+Maddə 11
+BMqT yaranmış fors-major halları ilə, o cümlədən baş verən ictimai iğtişaşlarla, hərbi əməliyyatlarla, təbii fəlakətlərlə və BMqT-dən asılı olmayan digər vəziyyətlərlə əlaqədar bu Sazişdən irəli gələn öhdəliklərin icra olunması istiqamətində yaranan ləngimələrə və ya bu öhdəliklərin ümumiyyətlə həyata keçirilməməsinə məsuliyyət daşımır. Belə olan halda BMqT bu cür səbəblərin və ya halların mövcudluğu və ləngimələrin ehtimal olunması barədə bildirişi dərhal yazılı surətdə Donora təqdim edəcək.
