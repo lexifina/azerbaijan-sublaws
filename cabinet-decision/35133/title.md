@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin kollegiyasının tərkibi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 19 may tarixli 81 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Prezidentinin 2007-ci il 9 noyabr tarixli 647 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi haqqında Əsasnamə”nin 16-cı hissəsinə əsasən, Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+1. “Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin kollegiyasının tərkibi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 19 may tarixli 81 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, №5, maddə 389; 2010, №7, maddə 699; 2015, №12, maddə 1596) “Kollegiyanın üzvləri” hissəsində “Muxtarov Cəfər Məhərrəm oğlu” sözləri “Rüstəmov Hicran Yaqub oğlu” sözləri ilə, “Hüseynzadə Elmar Əli Muxtar oğlu” sözləri “Canmirzəyev Ağamirzə Ağababa oğlu” sözləri ilə, “Canmirzəyev Ağamirzə Ağababa oğlu - Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Texniki normalar və lisenziya şöbəsinin müdiri” sözləri “Cabbarov Süleyman Müzəffər oğlu - Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin “Azərmemarlayihə” Dövlət Baş Layihə İnstitutunun direktoru” sözləri ilə əvəz edilsin.
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 06 mart 2017-ci il
+№ 75
