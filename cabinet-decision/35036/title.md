@@ -1,0 +1,7 @@
+“Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında və 2012-ci il 17 fevral tarixli 38s nömrəli sərəncamında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 7 oktyabr tarixli 321 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası vətəndaşının yeni nəsil şəxsiyyət vəsiqəsinin və 15 yaşı tamam olmamış Azərbaycan Respublikası vətəndaşının fərdi identifikasiya kartının tətbiqi müddətləri ilə əlaqədar Azərbaycan Respublikasının bəzi qanunlarında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 28 aprel tarixli 1276-IVQD nömrəli Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 29 noyabr tarixli 433-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 16 dekabr tarixli 2545 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında və 2012-ci il 17 fevral tarixli 38s nömrəli sərəncamında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 7 oktyabr tarixli 321 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1235) 1-4-cü hissələrində “2017-ci il” sözləri “2018-ci il” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 3 mart 2017-ci il
+№ 74
