@@ -1,0 +1,16 @@
+“Azərbaycan Respublikasının 1997-ci il 3 oktyabr tarixli 377-IQ nömrəli Qanunu ilə təsdiq edilmiş “Hərbi xidmətkeçmə haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 1 fevral tarixli 506-VQD nömrəli Qanununun tətbiqi və “Hərbi xidmətkeçmə haqqında” Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 1998-ci il 30 mart tarixli 692 nömrəli Fərmanında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının 1997-ci il 3 oktyabr tarixli 377-IQ nömrəli Qanunu ilə təsdiq edilmiş “Hərbi xidmətkeçmə haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 1 fevral tarixli 506-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının 1997-ci il 3 oktyabr tarixli 377-IQ nömrəli Qanunu ilə təsdiq edilmiş “Hərbi xidmətkeçmə haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının 1997-ci il 3 oktyabr tarixli 377-IQ nömrəli Qanunu ilə təsdiq edilmiş “Hərbi xidmətkeçmə haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. “Hərbi xidmətkeçmə haqqında” Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 1998-ci il 30 mart tarixli 692 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 3, maddə 176; 2002, № 8, maddə 478; 2004, № 1, maddə 19; 2005, № 4, maddə 299; 2007, № 11, maddə 1117; 2008, № 8, maddə 719; 2010, № 10, maddə 845; 2015, № 5, maddə 541) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+3.1. altıncı və onuncu abzaslarda “Ali Dövlət Hakimiyyəti və İdarəetmə Orqanlarını Baş Mühafizə İdarəsi” sözləri “Xüsusi Dövlət Mühafizə Xidməti” sözləri ilə əvəz edilsin;
+3.2. səkkizinci abzas ləğv edilsin və doqquzuncu – iyirmi birinci abzaslar, müvafiq olaraq, səkkizinci – iyirminci abzaslar hesab edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 9 mart 2017-ci il
+№ 1288
