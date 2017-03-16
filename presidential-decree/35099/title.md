@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 2007-ci il 28 dekabr tarixli 695 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Sənayedə İşlərin Təhlükəsiz Görülməsi və Dağ-Mədən Nəzarəti Dövlət Agentliyi haqqında Əsasnamə”də dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2007-ci il 28 dekabr tarixli 695 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Sənayedə İşlərin Təhlükəsiz Görülməsi və Dağ-Mədən Nəzarəti Dövlət Agentliyi haqqında Əsasnamə”ni “Uyğunluğun qiymətləndirilməsi sahəsində akkreditasiya haqqında” Azərbaycan Respublikasının 2014-cü il 30 may tarixli 965-IVQ nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2007-ci il 28 dekabr tarixli 695 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 12, maddə 1245; 2008, № 10, maddə 898; 2009, № 4, maddə 219, № 12, maddə 983; 2011, № 2, maddə 85; 2016, № 3, maddə 458 ) ilə təsdiq edilmiş “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Sənayedə İşlərin Təhlükəsiz Görülməsi və Dağ-Mədən Nəzarəti Dövlət Agentliyi haqqında Əsasnamə”nin 8.1-ci bəndində “texniki təhlükəsizlik norma və qaydalarının tələblərinə” sözləri “müvafiq standartda, texniki reqlamentdə və digər normativ hüquqi aktda müəyyən olunmuş tələblərə” sözləri ilə, “aparmaq” sözü “təşkil etmək” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 9 mart 2017-ci il
+№ 1282
