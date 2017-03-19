@@ -1,0 +1,8 @@
+“Məhkəmə və hüquq mühafizə orqanları işçilərinin dövlət müdafiəsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 13 fevral tarixli 106 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin və Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 dekabr tarixli 706 nömrəli Fərmanına, “Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanına və “Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 725 nömrəli Fərmanına uyğun olaraq qərara alıram:
+“Məhkəmə və hüquq mühafizə orqanları işçilərinin dövlət müdafiəsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 13 fevral tarixli 106 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 2, maddə 89; 2002, № 8, maddə 478; 2004, № 1, maddə 19; 2009, № 12, maddə 993; 2013, № 2, maddə 123) 2-ci hissəsinin ikinci abzasından “Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılsın və həmin abzasa “Fövqəladə Hallar Nazirliyi,” sözlərindən sonra “Dövlət Təhlükəsizliyi Xidməti, Xarici Kəşfiyyat Xidməti,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 16 mart 2017-ci il
+№ 1301
