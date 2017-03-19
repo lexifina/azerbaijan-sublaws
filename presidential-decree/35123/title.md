@@ -1,0 +1,8 @@
+“Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 277 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin və Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 dekabr tarixli 706 nömrəli Fərmanına, “Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanına və “Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 725 nömrəli Fərmanına uyğun olaraq qərara alıram:
+“Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 277 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 8, maddə 709; 2006, № 5, maddə 404, № 11, maddə 947; 2007, № 6, maddə 601; 2009, № 4, maddə 226; 2014, № 5, maddə 477, № 9, maddə 1027; 2016, № 8, maddə 1384) 2.9-cu bəndindən “Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılsın və həmin bəndə “Müdafiə Nazirliyi,” sözlərindən sonra “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 16 mart 2017-ci il
+№ 1304
