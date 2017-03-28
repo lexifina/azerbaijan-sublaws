@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin və Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 dekabr tarixli 706 nömrəli Fərmanına, “Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanına və “Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 725 nömrəli Fərmanına uyğun olaraq qərara alıram:
+“Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 9, maddə 793; 2014, № 5, maddə 477, № 9, maddə 1027, № 10, maddə 1194; 2016, № 8, maddə 1384) 28.9-cu bəndindən “Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılsın və həmin bəndə “Fövqəladə Hallar Nazirliyi,” sözlərindən sonra “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 16 mart 2017-ci il
+№ 1306
