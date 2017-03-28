@@ -1,0 +1,16 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 11 sentyabr tarixli 167 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında notariat hərəkətlərinin aparılması qaydaları haqqında Təlimat”da dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 11 sentyabr tarixli 167 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 9, maddə 693; 2001, № 11, maddə 722; 2002, № 3, maddə 148, № 7, maddə 455, № 10, maddə 635; 2003, № 10, maddə 629; 2005, № 4, maddə 386, № 6, maddə 534, № 8, maddə 782, № 10, maddə 977, № 11, maddə 1061, № 12, maddələr 1228,1231; 2006, № 3, maddə 297, № 8, maddə 731, № 9, maddə 830, № 10, maddə 902, № 11, maddə 994; 2008, № 2, maddə 108, № 4, maddə 316, № 8, maddə 787; 2009, № 2, maddə 148, № 10, maddələr 846, 849, № 12, maddə 1079; 2010, № 6, maddə 555; 2011, № 10, maddə 971; 2012, № 3, maddə 263, № 5, maddələr 489, 495, № 7, maddə 777, № 11, maddə 1206, № 12, maddə 1354; 2013, № 4, maddə 444, № 5, maddə 578; 2014, № 1, maddə 74, № 5, maddələr 552, 589, № 6, maddə 746, № 8, maddə 1019, № 12, maddə 1685; 2015, № 12, maddə 1580; 2016, № 3, maddə 611, № 4, maddələr 777, 814, № 6, maddə 1226, № 8, maddə 1449, № 11, maddə 1937) ilə təsdiq edilmiş “Azərbaycan Respublikasında notariat hərəkətlərinin aparılması qaydaları haqqında Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1. 48-ci hissənin birinci abzasına aşağıdakı məzmunda ikinci cümlə əlavə edilsin:
+“Ərizədə arayışın daşınmaz əmlakın sərəncam verilməsinə dair notariat hərəkətinin aparılması məqsədi ilə əldə edilməsi göstərilməli və müraciət edən şəxsin imzasının həqiqiliyi notarius tərəfindən təsdiq edilməlidir.”.
+2. 79-cu hissə üzrə:
+2.1. dördüncü abzas aşağıdakı redaksiyada verilsin:
+“Etibar edilmişi başqasına etibaretmə qaydasında verilmiş etibarnamə üzrə səlahiyyətlər bütünlüklə digər şəxsə ötürüldükdə həmin etibarnamənin əsli, səlahiyyətlərin bir hissəsi ötürüldükdə isə bu Təlimatın 31-ci hissəsinin ikinci abzasına uyğun olaraq onun surəti notariat işinə əlavə edilir.”;
+2.2. aşağıdakı məzmunda altıncı-səkkizinci abzaslar əlavə edilsin:
+“Etibarnaməni vermiş və ya etibarnamə verilmiş şəxsin notariat qaydasında təsdiq edilmiş ərizəsi əsasında etibarnaməyə xitam verilir. Etibarnaməyə xitam verildikdə, etibar edilmişi başqasına etibaretmə qüvvədən düşür.
+Bir və ya bir neçə şəxsin adından bir və ya bir neçə şəxsə verilmiş etibarnamə onların hər hansı birinin notariat qaydasında təsdiq edilmiş ərizəsinə əsasən seçdiyi şəxsə qarşı etibarnamə hissəvi xitam olunur.
+Əgər etibarnamə başqa notariat kontorunda təsdiq edilibsə, etibarnaməyə xitam verilməsi barədə ərizəni qəbul edən notarius “Elektron notariat” informasiya sistemində etibarnaməyə xitam verilməsi barədə qeyd yazmaqla, etibarnaməyə xitam verir və ərizəni dərhal sistem vasitəsilə etibarnaməni təsdiq etmiş notariusa göndərir. Həmin notarius isə dərhal notariat reyestrində etibarnaməyə xitam verilməsi barədə müvafiq qeyd aparır.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 17 mart 2017-ci il
+№ 95
