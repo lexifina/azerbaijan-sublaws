@@ -1,0 +1,8 @@
+“Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2011-ci il 30 sentyabr tarixli 204-IVQD nömrəli Qanununun tətbiqi haqqında və “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikası Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli 113 nömrəli Fərmanında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 24 noyabr tarixli 526 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndin! rəhbər tutaraq, “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 14 oktyabr tarixli 342-VQD nömrəli Qanununun tətbiqi ilə əlaqədar qərara alıram:
+“Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2011-ci il 30 sentyabr tarixli 204-IVQD nömrəli Qanununun tətbiqi haqqında və “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikası Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli 113 nömrəli Fərmanında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 24 noyabr tarixli 526 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 11, maddə 998) 3-cü və 4-cü hissələri ləğv edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 2 mart 2017-ci il
+№ 1271
