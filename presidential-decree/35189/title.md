@@ -1,0 +1,13 @@
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanını “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2016-cı il 28 oktyabr tarixli 366-VQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 9 dekabr tarixli 1152 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 259, № 3, maddə 460, № 4, maddə 670, № 6, maddələr 1025, 1063, № 7, maddə 1272, № 9, maddə 1468, № 10, maddələr 1614, 1638; Azərbaycan Respublikası Prezidentinin 2017-ci il 10 fevral tarixli 1232 nömrəli, 23 fevral tarixli 1258 nömrəli və 2 mart tarixli 1273 nömrəli fərmanları) aşağıdakı dəyişikliklər edilsin:
+1. Aşağıdakı məzmunda 4.11-1-ci bənd əlavə edilsin:
+“4.11-1. həmin Məcəllənin 88.1.5-1-ci maddəsində “müvafiq icra hakimiyyəti orqanı” dedikdə, Azərbaycan Respublikasının Daxili İşlər Nazirliyi və Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti nəzərdə tutulur;”.
+2. 4.47-1-ci bənddə “4.47-1. həmin Məcəlləsinin” sözləri “4.47-2. həmin Məcəllənin” sözləri ilə əvəz edilsin.
+3. Aşağıdakı məzmunda 4.47-1-ci bənd əlavə edilsin:
+“4.47-1. həmin Məcəllənin 592-1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası (Azərbaycan Respublikası Müdafiə Nazirliyinin, Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin, Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin və Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidmətinin rəyləri nəzərə alınmaqla) həyata keçirir;”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 5 aprel 2017-ci il
+№ 1316
