@@ -1,0 +1,5 @@
+Maddə 6
+Hüquqi məsələlər
+1. Hüquqi məsələlərdə GÖ və ESÖ arasında qüvvədə olan müqavilələrin aidiyyəti müddəaları əsas götürüləcəkdir.
+2. Tərəflər arasında qüvvədə olan müqavilələrdə aidiyyəti müddəalar olmadığı təqdirdə, GÖ-nün şəxsi heyəti Təlim fəaliyyətləri çərçivəsində Türkiyədə olduqları müddətdə ESÖ qanunları ilə bilavasitə ziddiyyət təşkil etməyən nizam-intizam qaydaları və nizamnamələri xaricində, ESÖ-nün qanunlarına riayət edəcək və ESÖ-nün qaydalarına və ənənələrinə hörmət edəcəkdir. GÖ-nün nizam-intizam qanunvericiliyi və qaydalarına görə aparılan proseslər barədə ESÖ orqanları xəbərdar ediləcəkdir.
+3. GÖ-nün şəxsi heyətinin bu TR-də nəzərdə tutulan müddəalara zidd davranışı və ya bu TR-in məqsədləri xaricində fəaliyyət göstərməsi hallarında, bu vəziyyət ESÖ tərəfindən ən qısa zamanda GÖ-yə bildiriləcəkdir. Sözügedən şəxsi heyətin Təlimdə iştirakı dayandırılaraq, o, ən qısa müddətdə öz ölkəsinə göndəriləcək və həmin şəxsi heyət barəsində yuxarıda bu maddənin birinci və ikinci bəndlərində göstərilən müddəalar çərçivəsində tədbirlər görüləcəkdir.
