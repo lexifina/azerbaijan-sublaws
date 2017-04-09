@@ -1,0 +1,3 @@
+Maddə 5
+Tərəflər bu Anlaşma Memorandumunun müddəalarının icrası üçün hər iki Tərəfdən ümumi əlaqələndiricilər təyin edir və bu əlaqələndiricilər Tərəflərin bu Anlaşma Memorandumunun icrası ilə əlaqədar müəyyən etdikləri hər mövzu üzrə aidiyyəti üzrə ixtisaslaşmış dövlət və özəl ekspertlərə istinad edirlər.
+Tərəflər bu əməkdaşlıq çərçivəsində mübadilə etdikləri məxfi məlumatların öz milli qanunvericiliklərinə uyğun olaraq qorunması üçün zəruri tədbirlər görmək, həmçinin belə məlumatı təqdim etmiş Tərəfin yazılı icazəsi olmadan bu məlumatı üçüncü tərəfə yaymamaq öhdəliyini daşıyırlar. Bu müddəa bu Anlaşma Memorandumu qüvvədən düşdükdən sonra da qüvvədə qalır.

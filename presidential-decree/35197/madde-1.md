@@ -1,0 +1,2 @@
+Maddə 1
+Bu Anlaşma Memorandumunun əsas məqsədi təcrübənin bölüşülməsinə və qarşılıqlı maraq kəsb edən layihələrin həyata keçirilməsinə yönəlmiş təşəbbüsləri dəstəkləmək üçün innovasiya və İKT sahələrində Azərbaycan Respublikasının və Fransa Respublikasının nazirlikləri, yerli hakimiyyət orqanları, elmi tədqiqat təşkilatları, müəssisə və qurumları ilə birgə Tərəflər arasında əməkdaşlığı dəstəkləməkdir.
