@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 7 oktyabr tarixli 320 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdində dövlət uşaq müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin Nizamnaməsi”ndə dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, 2016-cı il 26 sentyabr tarixli referendum nəticəsində qəbul edilmiş “Azərbaycan Respublikasının Konstitusiyasında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Referendum Aktının qüvvəyə minməsi ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 7 oktyabr tarixli 320 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1234; 2016, № 11, maddə 1976) ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdində dövlət uşaq müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin Nizamnaməsi”nin 1.2-ci bəndində “milli” sözü “etnik” sözü ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 10 aprel 2017-ci il
+№ 132
