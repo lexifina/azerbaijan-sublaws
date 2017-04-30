@@ -1,0 +1,9 @@
+“Dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin Vahid Tarif Cədvəli ilə müəyyən edilmiş aylıq tarif (vəzifə) maaşlarının tənzimlənməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 3 mart tarixli 106 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Elm haqqında” Azərbaycan Respublikasının 2016-cı il 14 iyun tarixli 271-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 9 avqust tarixli 1009 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Dövlət büdcəsindən maliyyələşdirilən sahələrdə çalışan işçilərin Vahid Tarif Cədvəli ilə müəyyən edilmiş aylıq tarif (vəzifə) maaşlarının tənzimlənməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 3 mart tarixli 106 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 3, maddə 618) aşağıdakı dəyişikliklər edilsin:
+1. Həmin qərarla təsdiq edilmiş 1 nömrəli əlavə - “Dövlət büdcəsindən maliyyələşdirilən müəssisələrdə (Azərbaycan Milli Elmlər Akademiyasının (AMEA), AMEA-nın Naxçıvan və Gəncə bölmələrinin tabeliyində olan elm və elmi tədqiqat müəssisələri istisna olmaqla) çalışan işçilərin əməyinin ödənilməsinin Vahid Tarif Cədvəli”nin adında “elm və elmi tədqiqat müəssisələri” sözləri “elmi müəssisə və təşkilatlar” sözləri ilə əvəz edilsin.
+2. Həmin qərarla təsdiq edilmiş 2 nömrəli əlavə - “Azərbaycan Milli Elmlər Akademiyasının (AMEA), AMEA-nın Naxçıvan və Gəncə bölmələrinin tabeliyində olan dövlət büdcəsindən maliyyələşdirilən elm və elmi tədqiqat müəssisələrində çalışan işçilərin əməyinin ödənilməsinin Vahid Tarif Cədvəli”nin adında “elm və elmi tədqiqat müəssisələrində” sözləri “elmi müəssisə və təşkilatlarda” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 28 aprel 2017-ci il
+№ 190
