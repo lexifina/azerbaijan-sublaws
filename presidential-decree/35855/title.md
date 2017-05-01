@@ -1,0 +1,21 @@
+“Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 25 aprel tarixli 646-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 25 aprel tarixli 646-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu. 2011, № 9. maddə 793; 2014, № 5, maddə 477, № 9, maddə 1027, № 10, maddə 1194; 2016, № 8, maddə 1384; 2017, № 3, maddə 384) aşağıdakı dəyişikliklər edilsin:
+3.1. aşağıdakı məzmunda 28.1-1, 28.1-2 və 28.1-3-cü bəndlər əlavə edilsin:
+“28.1-1. həmin Məcəllənin 334-cü maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini vəsaitlərin orqanlar arasında bölgüsü hissəsində Azərbaycan Respublikasının Prezidenti, vəsaitlərdən istifadə qaydası hissəsində isə Azərbaycan Respublikasının Prezidenti (Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçularına münasibətdə) və Azərbaycan Respublikasının Nazirlər Kabineti (Azərbaycan Respublikası Dövlət Gömrük Komitəsinin xüsusi rütbəsi olan əməkdaşlarına və mülki işçilərinə münasibətdə) həyata keçirirlər;
+28.1-2. həmin Məcəllənin 334-cü maddəsinin birinci cümləsində (birinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikası Prezidentinin Administrasiyası və Azərbaycan Respublikasının Dövlət Gömrük Komitəsi həyata keçirirlər;
+28.1-3. həmin Məcəllənin 334-cü maddəsinin birinci cümləsində “müvafiq icra hakimiyyəti orqanlarının işçiləri” dedikdə, Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçuları, həmçinin Azərbaycan Respublikası Dövlət Gömrük Komitəsinin xüsusi rütbəsi olan əməkdaşları və mülki işçiləri nəzərdə tutulur;”;
+3.2. 28.5-ci bənddən “və 334.2-ci maddəsində” sözləri çıxarılsın;
+3.3. 28.7-ci bənddə “328.4-cü və 334.1-ci maddələrində” sözləri “328.4-cü maddəsində və 334-cü maddəsinin birinci cümləsində” sözləri ilə əvəz edilsin.
+4. Bu Fərman 2017-ci il mayın 1-dən qüvvəyə minir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 1 may 2017-ci il
+№ 1357
