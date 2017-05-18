@@ -167,7 +167,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 22.4. 18.5-ci bənd aşağıdakı redaksiyada verilsin:
 «18.5. Nazirliyin aparatının struktur bölmələrinin və bilavasitə tabeliyində olan qurumlarının əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 22.5. 25-ci bənddən «rəhbərləri» sözü çıxarılsın.
-23. Azərbaycan Respublikası Prezidentinin 2005-ci il 3 iyun tarixli, 247 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 6, maddə 484; 2007-ci il, № 11, maddə 1108; 2008-ci il, № 5, maddələr 360, 363, № 11, maddə 970; 2009-cu il, № 6, maddə 419) ilə təsdiq edilmiş «Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin:
+23. Azərbaycan Respublikası Prezidentinin 2005-ci il 3 iyun tarixli 247 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 6, maddə 484; 2007-ci il, № 11, maddə 1108; 2008-ci il, № 5, maddələr 360, 363, № 11, maddə 970; 2009-cu il, № 6, maddə 419) ilə təsdiq edilmiş «Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin: [^3]
 23.1. 7-ci bənd aşağıdakı redaksiyada verilsin:
 «7. Komissiyanın saxlanma xərcləri və fəaliyyəti Azərbaycan Respublikasının dövlət büdcəsi və qanunvericilikdə nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.»;
 23.2. aşağıdakı məzmunda 9.6-2-ci və 9.6-3-cü bəndlər əlavə edilsin:
@@ -349,3 +349,4 @@ Bakı şəhəri, 21 dekabr 2009-cu il
 
 [^1]: 24 iyun 2016-cı il tarixli 976 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8-ci bənd ləğv edilmişdir.
 [^2]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.
+[^3]: 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 23-cü bənd ləğv edilmişdir.
