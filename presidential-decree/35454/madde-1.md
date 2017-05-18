@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər dövlətlərinin milli qanunvericiliklərinə uyğun olaraq vəhşi təbiət və qorunan ərazilər ilə bağlı layihələr çərçivəsində proqramlanrı həyata keçirilməsi və ya tədqiqatların aparılması üçün zəruri addımlar atır, ətraf mühitin tədqiqatı və kökü kəsilmək təhlükəsi qarşısında olan vəhşi fauna və yabanı flora növlərinin biomüxtəlifliyinin mühafizəsi və ətraf mühit sistemlərinin bərpası sahələrində potensial proqramlara dəstək verirlər.
