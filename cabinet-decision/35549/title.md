@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 3 aprel tarixli 52 nömrəli qərarı ilə təsdiq edilmiş “Avtomobil nəqliyyatı ilə müntəzəm şəhərdaxili (rayondaxili), şəhərlərarası (rayonlararası) və beynəlxalq marşrutlar üzrə sərnişin daşımalarına daşıyıcıların cəlb olunmasına dair müsabiqənin keçirilməsi Qaydası”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 469-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 3 fevral tarixli 1225 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 3 aprel tarixli 52 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 4, maddə 270; 2016, № 4, maddələr 803, 813; Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 25 aprel tarixli 165 nömrəli qərarı) ilə təsdiq edilmiş “Avtomobil nəqliyyatı ilə müntəzəm şəhərdaxili (rayondaxili), şəhərlərarası (rayonlararası) və beynəlxalq marşrutlar üzrə sərnişin daşımalarına daşıyıcıların cəlb olunmasına dair müsabiqənin keçirilməsi Qaydası”na 3 nömrəli əlavə - “İxtisas məlumatlarının nümunəvi forması”nın 4-cü hissəsində “peşə fəaliyyətinə və davranışına dair xüsusi proqram” sözləri “Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən peşə fəaliyyətinə və davranışına, habelə iş və istirahət rejiminin xüsusiyyətlərinə dair təsdiq olunmuş xüsusi proqram” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikası
+Baş nazirinin birinci müavini Yaqub Eyyubov
+Bakı şəhəri, 17 may 2017-ci il
+№ 208
