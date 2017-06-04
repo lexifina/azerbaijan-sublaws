@@ -3,7 +3,7 @@ Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına dəyişikliklər v�
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının vergi sisteminin təkmilləşdirilməsi sahəsində görülən işləri nəzərə alaraq və Azərbaycan Respublikası Prezidentinin bir sıra fərmanlarının Azərbaycan Respublikasının Vergi Məcəlləsinə uyğunlaşdırılmasını təmin etmək məqsədilə qərara alıram:
 1. “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 8, III kitab, maddə 616) 1-ci bəndinin üçüncü abzasından “90.3-cü,” sözləri çıxarılsın.
-2. Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 453 nömrəli Fərmanı ilə təsdiq edilmiş “Vergi qanunvericiliyinin pozulmasına görə məsuliyyətə cəlb edilən şəxsdən maliyyə sanksiyalarının alınması Qaydaları” na (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 3, maddə 161) aşağıdakı dəyişiklik və əlavə edilsin:
+2. Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 453 nömrəli Fərmanı ilə təsdiq edilmiş “Vergi qanunvericiliyinin pozulmasına görə məsuliyyətə cəlb edilən şəxsdən maliyyə sanksiyalarının alınması Qaydaları” na (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 3, maddə 161) aşağıdakı dəyişiklik və əlavə edilsin: [^1]
 2.1. 1.3-cu bənd aşağıdakı redaksiyada verilsin:
 “1.3. Vergi ödəyicisi vergi hesabatı dövrü qurtardıqdan sonra 3 il ərzində ondan düzgün tutulmamış vergilərin, faizlərin və maliyyə sanksiyalarının hesablanmasını və hesablanmış məbləğin yenidən hesablanmasını, artıq ödənilmiş vergilərin, faizlərin və maliyyə sanksiyalarının məbləğinin qaytarılmasını və ya əvəzləşdirilməsini 5 il ərzində tələb etmək hüququna malikdir.”;
 2.2. 2.2-ci bənddə “təsdiq edən üsulla” sözlərindən sonra “Vergi ödəyicisi olan hüquqi şəxsin dövlət qeydiyyatı haqqında sənədlərində və ya vergi ödəyicisi olan fiziki şəxsin uçot sənədlərində sonuncu ünvan kimi qeyd olunmuş ünvana” sözləri əlavə edilsin.
@@ -23,3 +23,5 @@ Azərbaycan Respublikasının vergi sisteminin təkmilləşdirilməsi sahəsind�
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 may 2006-cı il
 № 402
+
+[^1]: 31 may 2017-ci il tarixli 1441 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
