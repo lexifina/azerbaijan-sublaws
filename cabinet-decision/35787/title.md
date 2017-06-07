@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 4 fevral tarixli 7 nömrəli qərarı ilə təsdiq edilmiş “Pensiya yaşına çatmasına, əlilliyinə və ya sağlamlıq imkanlarının məhdudluğuna görə könüllü işdən çıxmış, dövlət qulluğunda xidmət illərinin minimum həddinə və əmək pensiyası almaq hüququna malik olmayan dövlət qulluqçularına təyin edilən ömürlük müavinətin təyin olunması Qaydası”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Nağdsız hesablaşmalar haqqında” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 461-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 23 dekabr tarixli 1175 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 4 fevral tarixli 7 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 2, maddə 114, № 11, maddə 969; 2005, № 1, maddə 51; 2008, № 8, maddə 787; 2017, № 2, maddə 325) ilə təsdiq edilmiş “Pensiya yaşına çatmasına, əlilliyinə və ya sağlamlıq imkanlarının məhdudluğuna görə könüllü işdən çıxmış, dövlət qulluğunda xidmət illərinin minimum həddinə və əmək pensiyası almaq hüququna malik olmayan dövlət qulluqçularına təyin edilən ömürlük müavinətin təyin olunması Qaydası”nın 6-cı hissəsinin üçüncü cümləsi aşağıdakı redaksiyada verilsin:
+“Müavinət müavinət alan şəxsin arzusu ilə onun və ya müvafiq qaydada etibarnamə verilmiş şəxsin Azərbaycan Respublikasında fəaliyyət göstərən bankdakı hesabına köçürülür.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 5 iyun 2017-ci il
+№ 249
