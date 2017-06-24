@@ -1,0 +1,2 @@
+Maddə 3
+Tərəflər Azərbaycan Respublikası və Qazaxıstan Respublikası tədqiqatçılarına dövlət arxivlərində saxlanılan sənəd irsinin öyrənilməsi işində yardım göstərəcəklər. Tərəflərdən hər biri öz dövlətlərinin milli qanunvericiliklərinə uyğun olaraq, digər Tərəfin tədqiqatçılarına dövlət arxivlərinin fondları, elmi-məlumat aparatı, nəşr olunmuş və ya olunmamış məlumat materialları ilə işləməsinə imkan yaradır.
