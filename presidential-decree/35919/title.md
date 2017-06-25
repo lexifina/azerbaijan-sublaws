@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 386 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 14 dekabr tarixli 1153 nömrəli Fərmanının tətbiqi ilə əlaqədar qərara alıram:
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 259, № 3, maddə 460, № 4, maddə 670, № 6, maddələr 1025, 1063, № 7, maddə 1272, № 9, maddə 1468, № 10, maddələr 1613, 1638; 2017, № 2, maddələr 176, 202, № 3, maddə 351, № 7, maddələr 530, 537) 5.41-ci bəndinə “kommersiya qurumlarına” sözlərindən sonra “və publik hüquqi şəxslərə” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 21 iyun 2017-ci il
+№ 1485
