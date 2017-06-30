@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikasının Qanununa və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikasının Mülki Məcəlləsinə dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 279 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 386 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 14 dekabr tarixli 1153 nömrəli Fərmanının tətbiqi ilə əlaqədar qərara alıram:
+“Azərbaycan Respublikası Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikasının Qanununa və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikasının Mülki Məcəlləsinə dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 279 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 8, maddə 7; 2007, № 6, maddə 606; 2010, № 7, maddə 610) 2-ci hissəsi ləğv edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 21 iyun 2017-ci il
+№ 1492
