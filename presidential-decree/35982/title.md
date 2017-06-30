@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Müdafiə Nazirliyi, Azərbaycan Respublikası Daxili İşlər Nazirliyi, Azərbaycan Respublikası Ədliyyə Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti, Azərbaycan Respublikası Dövlət Sərhəd Xidməti, Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidməti, Azərbaycan Respublikası Dövlət Gömrük Komitəsi və Azərbaycan Respublikası Prokurorluğunun ştatlarının hərəkəti haqqında hesabatın verilməsi Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2004-cü il 27 sentyabr tarixli 130-2fər nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasında dövlət idarəçiliyinin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 24 noyabr tarixli 1125 nömrəli Fərmanının tətbiqi ilə əlaqədar qərara alıram:
+“Azərbaycan Respublikası Müdafiə Nazirliyi, Azərbaycan Respublikası Daxili işlər Nazirliyi, Azərbaycan Respublikası Ədliyyə Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti. Azərbaycan Respublikası Dövlət Sərhəd Xidməti, Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidməti, Azərbaycan Respublikası Dövlət Gömrük Komitəsi və Azərbaycan Respublikası Prokurorluğunun ştatlarının hərəkəti haqqında hesabatın verilməsi Qaydalarının təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2004-cü il 27 sentyabr tarixli 130-2fər nömrəli Fərmanında dəyişiklik təsdiq edilsin (əlavə olunur).
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 21 iyun 2017-ci il
+№ 1476
