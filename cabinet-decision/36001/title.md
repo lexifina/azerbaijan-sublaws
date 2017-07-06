@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 14 mart tarixli 125 nömrəli qərarı ilə təsdiq edilmiş “Dövlət və bələdiyyə tərəfindən yaradılan tibb müəssisələrinin Nümunəvi Nizamnaməsi”ndə dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 1 fevral tarixli 511-VQD nömrəli Qanununun tətbiqi və “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 7 fevral tarixli 192 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 9 mart tarixli 1289 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 14 mart tarixli 125 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 4, maddə 791, № 10, maddə 1735) ilə təsdiq edilmiş “Dövlət və bələdiyyə tərəfindən yaradılan tibb müəssisələrinin Nümunəvi Nizamnaməsi”nin 3.1.23-cü yarımbəndində “mühasibat uçotunu aparmaq” sözləri “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1-ci maddəsinə uyğun olaraq, mühasibat uçotunu aparmaq və maliyyə hesabatlarını tərtib etmək” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 5 iyul 2017-ci il
+№ 275
