@@ -1,4 +1,3 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
 Aktın növü | AZƏRBAYCAN RESPUBLİKASININ QİYMƏTLİ KAĞIZLAR ÜZRƏ DÖVLƏT KOMİTƏSİNİN QƏRARI
 Qəbul edildiyi tarix | 03.02.2016
 Qeydiyyat nömrəsi | 12-q
@@ -10,7 +9,7 @@ Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201602030012
 Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 10.02.2016
 “Qiymətli kağızlar bazarı haqqında” Azərbaycan Respublikasının 2015-ci il 15 may tarixli 1284-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 iyul tarixli 566 nömrəli Fərmanının 3.1-ci bəndini və Azərbaycan Respublikası Prezidentinin 2009-cu il 5 mart tarixli 70 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi haqqında” Əsasnamənin 14.5-ci bəndini rəhbər tutaraq Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi (Komitə)
 Q Ə R A R A A L I R:
-1. “İnvestisiya şirkətləri tərəfindən investisiya xidmətlərinin (əməliyyatlarının) həyata keçirilməsi Qaydası” təsdiq edilsin (Əlavə olunur).
+1. “İnvestisiya şirkətləri tərəfindən investisiya xidmətlərinin (əməliyyatlarının) həyata keçirilməsi Qaydası” təsdiq edilsin (Əlavə olunur).[^1]
 2. Hüquq şöbəsinə (K.Babayev) tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
 3. Strateji təhlil və infrastrukturun tənzimlənməsi şöbəsinə (C.Nəzərov) tapşırılsın ki, bu Qərardan irəli gələn məsələləri həll etsin.
 4. Ümumi şöbəyə (E.İsayev) tapşırılsın ki, Komitənin aparatının və Komitənin Naxçıvan Muxtar Respublikası üzrə İdarəsinin bu Qərarla tanış olmalarını təmin etsin.
@@ -335,3 +334,8 @@ MÜŞTƏRİ ANKETİ fiziki şəxs üçün İdentifikasiya N-si________ 1. S.A.A.
 MÜŞTƏRİ ANKETİ hüquqi şəxs üçün İdentifikasiya N-si_______ 1. Hüquqi şəxsin tam adı: __________________________________________________________ 2. Yerləşdiyi ünvan: _______________________________________________________________ _________________________________________________________________________________ 3. Rəhbər şəxs (vəzifəsi, S.A.A.): ____________________________________________________ 4. Müqaviləni imzalamaq hüququ olan səlahiyyətli şəxs (vəzifəsi, S.A.A.): __________________________________________________________________________________ 5. Vergi ödəyicisinin eyniləşdirmə nömrəsi:___________________________________________ 6. Hüquqi şəxsin bank rekvizitləri: __________________________________________________ _________________________________________________________________________________ 7. Dövlət qeydiyyatı haqqında şəhadətnamənin nömrəsi və tarixi: _______________________ _________________________________________________________________________________ 8. Əlaqə vasitələri ____________________/___________________/_________________________ telefon faks e-mail
 9. Möhürün nümunəsi:
  |  | İmza: ______________/__________________/ “______”_______________ “______”___il
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 iyul 2017-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 14201707070277, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 iyul 2017-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 14201707070277, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə 1-ci hissə ləğv edilmişdir.

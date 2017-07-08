@@ -5,7 +5,7 @@ Bakı şəhəri 3 fevral 2016-cı il
 “İnvestisiya şirkətinin hesabatlarının tərtib və təqdim olunma Qaydaları”nın təsdiq edilməsi barədə
 “Qiymətli kağızlar bazarı haqqında” Azərbaycan Respublikasının 2015-ci il 15 may tarixli 1284-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 iyul tarixli 566 nömrəli Fərmanının 3.1-ci bəndini və Azərbaycan Respublikası Prezidentinin 2009-cu il 5 mart tarixli 70 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi haqqında” Əsasnamənin 14.5-ci bəndini rəhbər tutaraq Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi (Komitə)
 Q Ə R A R A A L I R:
-1. “İnvestisiya şirkətinin hesabatlarının tərtib və təqdim olunma Qaydası” təsdiq edilsin (Əlavə olunur).
+1. “İnvestisiya şirkətinin hesabatlarının tərtib və təqdim olunma Qaydası” təsdiq edilsin (Əlavə olunur). [^1]
 2. Hüquq şöbəsinə (K.Babayev) tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
 3. Strateji təhlil və infrastrukturun tənzimlənməsi şöbəsinə (C.Nəzərov) tapşırılsın ki, bu Qərardan irəli gələn məsələləri həll etsin.
 4. Ümumi şöbəyə (E.İsayev) tapşırılsın ki, Komitənin aparatının və Komitənin Naxçıvan Muxtar Respublikası üzrə İdarəsinin bu Qərarla tanış olmalarını təmin etsin.
@@ -402,3 +402,8 @@ tərtib və təqdim olunma Qaydaları”na
 “Törəmə maliyyə alətləri ilə bağlanmış əqdlər haqqında hesabat”
 İnvestisiya şirkəti
 Əqdin bağlanma tarixi | Əqdin bağlanma vaxtı | Əqdin nömrəsi | Əqdin istiqaməti | Əqdin bağlanma yeri | Əqd üzrə investisiya şirkətinin vəzifəsi | Fərdin eyniləşdirmə nömrəsi | Törəmə maliyyə alətinin növü | Törəmə maliyyə alətinin İdentifikasiya kodu | Baza aktivinin növü | Baza aktivinin identifikasiya kodu | Put/Call | Ödəmə tarixi | Qiymət | Valyuta | Say | Məbləğ | Qiymət multiplikatoru
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 7 iyul 2017-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 14201707070277, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 iyul 2017-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 14201707070277, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə 1-ci hissə ləğv edilmişdir.
