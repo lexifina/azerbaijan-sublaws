@@ -1,0 +1,15 @@
+“Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 13 iyun tarixli 742-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının 1999-cu il 25 iyun tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikasının Torpaq Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 4 avqust tarixli 176 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLIKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 13 iyun tarixli 742-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. Müəyyən edilsin ki, Azərbaycan Respublikası Torpaq Məcəlləsinin 46-cı maddəsinin 2-1-ci hissəsinin yeddinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini yerli icra hakimiyyəti orqanları həyata keçirirlər.
+4. “Azərbaycan Respublikasının 1999-cu il 25 iyun tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikasının Torpaq Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 4 avqust tarixli 176 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 8, maddə 486; 2000, № 3 (I kitab), maddə 158; 2001, № 12, maddə 755; 2003, № 10, maddə 546; 2004, № 4, maddə 231; 2006, № 8, maddə 660; 2008, № 3, maddə 174, № 8, maddə 714; 2009, № 7, maddə 542; 2012, № 11, maddə 1080; 2014, № 10, maddə 1217, № 12, maddə 1552; 2016, № 2 (II kitab), maddə 239) 2.3-cü bəndinə “43-cü maddəsinin 4-cü və 5-ci bəndlərində,” sözlərindən sonra “46-cı maddəsinin 2-1-ci hissəsinin yeddinci cümləsində,” sözləri əlavə edilsin.
+İlham Əliyev,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 12 iyul 2017-ci il
+№1510
