@@ -1,0 +1,40 @@
+“Gömrük tarifi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Gömrük tarifi haqqında” Azərbaycan Respublikasının 2013-cü il 13 iyun tarixli 687-IVQ nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. üç ay müddətində:
+1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Gömrük tarifi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.1.3. həmin Qanunun 19.6-cı maddəsinə uyğun olaraq, malların preferensial və qeyri-preferensial mənşəyinin müəyyən edilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+1.1.4. həmin Qanunun 7.3-cü maddəsinə uyğun olaraq, məlumat daşıyıcısı vasitələrinin gömrük dəyərləndirilməsi qaydalarını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.1.5. həmin Qanunun 13.5-ci maddəsinə uyğun olaraq, mallara dair bəyannamənin təsdiq edildiyi gündən 1 (bir) il müddətində malların qüsurlu olması ilə əlaqədar sövdələşmə qiymətinə düzəlişlər edilməsi hallarını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.2. beş ay müddətində:
+1.2.1. “Gömrük tarifi haqqında” Azərbaycan Respublikası Qanununun 6.5-ci maddəsinə uyğun olaraq, xüsusi, antidempinq və ya kompensasiya rüsumlarının formalaşdırılması və tətbiqi qaydasını tənzimləyən müvafiq qanun layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Gömrük tarifi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. Müəyyən edilsin ki:
+3.1. “Gömrük tarifi haqqında” Azərbaycan Respublikası Qanununun 8.2-ci, 19.6-cı və 20.0.9-cu maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həyata keçirir;
+3.1-1. həmin Qanunun 20.0.17-ci (birinci halda), 20.0.18-ci (birinci halda), 20.0.19-cu (birinci halda) və 20.0.20-ci (birinci və ikinci hallarda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
+3.2. həmin Qanunun 1.1.3-cü, 1.1.4-cü, 3.2-ci, 3.3-cü, 5-ci, 7.3-cü, 13.5-ci, 19.2-ci və 19.3-cü maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+3.3. həmin Qanunun 17.3-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dövlət Gömrük Komitəsi həyata keçirir;
+3.4. həmin Qanunun 20.0.11-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Gənclər və İdman Nazirliyi həyata keçirir;
+3.5. həmin Qanunun 20.0.17-ci (ikinci halda) və 20.0.20-ci (üçüncü halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir; [^2]
+3.6. həmin Qanunun 20.0.18-ci (ikinci halda) və 20.0.19-cu (ikinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini sənaye parklarına münasibətdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Bakı şəhərinin Pirallahı rayonunda yaradılmış Yüksək Texnologiyalar Parkına münasibətdə Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, digər texnologiyalar parklarına münasibətdə isə Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən səlahiyyətli orqan həyata keçirir;[^3]
+3.7. həmin Qanunun 20.0.20-ci maddəsində “sənaye parkı” dedikdə, Azərbaycan Respublikası Prezidentinin 2015-ci il 3 iyun tarixli 1255 nömrəli Sərəncamına əsasən yaradılmış Qaradağ Sənaye Parkı, “müəyyən etdiyi fəaliyyətlə məşğul olan sənaye parkının rezidenti” dedikdə, gəmiqayırma fəaliyyəti ilə məşğul olan sənaye parkının rezidenti nəzərdə tutulur.[^4]
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 4 iyul 2013-cü il
+№ 936
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 20 fevral 2016-cı il, № 39; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 02, II kitab, maddə 260)
+2. 1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 7 iyun 2016-cı il, № 121, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 6, maddə 1022)
+3. 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 avqust 2017-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 8, maddə 1521)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.1-1-ci bənd əlavə edilmişdir.
+    1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-1-ci bənddə “və 20.0.19-cu (birinci halda)” sözləri “, 20.0.19-cu (birinci halda) və 20.0.20-ci (birinci və ikinci hallarda)” sözləri ilə əvəz edilmişdir
+[^2]: 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.5-ci və 3.6-cı bəndlər əlavə edilmişdir.
+    1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci bənddə “maddəsində” sözü “və 20.0.20-ci (üçüncü halda) maddələrində” sözləri ilə əvəz edilmişdir
+[^3]: 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bəndinə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
+[^4]: 1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilməklə yeni məzmunda 3.7-ci bənd əlavə edilmişdir
