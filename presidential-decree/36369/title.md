@@ -1,0 +1,10 @@
+“Əməliyyat-axtarış fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 11 noyabr tarixli 206 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLIKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanına və “Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 725 nömrəli Fərmanına uyğun olaraq qərara alıram:
+“Əməliyyat-axtarış fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 11 noyabr tarixli 206 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 11, maddə 622; 2002, № 8, maddə 478; 2005, № 4, maddə 299; 2006, № 2, maddə 92; 2008, № 9, maddə 798; 2011, № 7, maddə 644; 2014, № 5, maddə 476) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+1. Dördüncü abzasdan “Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılsın, həmin abzasda “öz səlahiyyətləri daxilində” sözləri “Əməliyyat-axtarış tədbirlərinin həyata keçirilməsində əməliyyat-axtarış subyektlərinin səlahiyyət bölgüsü haqqında” Azərbaycan Respublikası Prezidentinin 2001-ci il 19 iyun tarixli 507 nömrəli Fərmanına uyğun olaraq” sözləri ilə, “Azərbaycan Respublikası Ali Dövlət Hakimiyyət və İdarəetmə Orqanlarının Baş Mühafizə İdarəsi” sözləri “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti, Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti” sözləri ilə əvəz edilsin.
+2. Beşinci abzasda “Milli Təhlükəsizlik Nazirliyi” sözləri “Dövlət Təhlükəsizliyi Xidməti” sözləri ilə əvəz edilsin.
+İlham Əliyev,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 21 avqust 2017-ci il
+№1579
