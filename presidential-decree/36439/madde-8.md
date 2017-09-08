@@ -1,0 +1,5 @@
+Maddə 8
+Bu Protokolun həyata keçirilməsi məqsədilə Tərəflər ilkin məlumatın elektron mübadiləsi texnologiyasının hazırlanması üçün sınaq yoxlamaları təşkil edirlər.
+Tərəflər məktub mübadiləsi yolu ilə əsas texnoloji prinsipləri, ilkin məlumatın ötürülməsi qaydasını, məlumatların strukturu və formatını, ilkin məlumatın mühafizəsi üzrə tələbləri, ilkin məlumatın konkret mallar və nəqliyyat vasitələri ilə eyniləşdirmə qaydasını, haqqında ilkin məlumat mübadiləsinin həyata keçiriləcəyi nəqliyyat növlərini, test sınaqlarının həyata keçiriləcəyi Tərəf dövlətlərin gömrük orqanlarının siyahısını, həmçinin onların həyata keçirilmə müddətini razılaşdırırlar.
+Bu maddədə qeyd olunan məsələlər razılaşdırıldıqdan sonra Tərəflər zəruri təşkilati və texniki tədbirlər görür və test sınaqlarını həyata keçirməyə hazır olduqları barədə bir-birini yazılı şəkildə məlumatlandırırlar.
+İlkin məlumat mübadiləsi üzrə sınaq yoxlamalarının həyata keçirilmə müddəti altı ay təşkil edir. Zərurət yarandığı təqdirdə bu müddət Tərəflərin qarşılıqlı razılığı ilə uzadıla bilər.

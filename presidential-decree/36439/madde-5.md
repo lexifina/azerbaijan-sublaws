@@ -1,0 +1,2 @@
+Maddə 5
+Tərəflərdən hər biri, təyinat məntəqəsi digər Tərəf dövlətin ərazisində yerləşdiyi təqdirdə, malların mənşə və göndərilmə ölkəsi olan bir Tərəf dövlətin ərazisindən malların çıxarılmasını nəzərdə tutan gömrük prosedurları altında yerləşdirilən malların bəyan edilməsi ilə əlaqədar gömrük və mallarla bağlı digər əməliyyatların tamamlanmasından sonra onların buraxılışı barədə məlumatları digər Tərəfə təqdim edir.
