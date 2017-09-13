@@ -1,0 +1,38 @@
+"Mülki aviasiya uçuş və uçuş-sınaq heyətində işləyənlərin sığorta stajlarının hesablanması Qaydaları"nın təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+"Əmək pensiyaları haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2006-cı il 6 mart tarixli 377 nömrəli Fərmanının 1.4-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. "Mülki aviasiya uçuş və uçuş-sınaq heyətində işləyənlərin sığorta stajlarının hesablanması Qaydaları" təsdiq edilsin (əlavə olunur).
+2. Bu qərar imzalandığı gündən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
+Bakı şəhəri, 26 oktyabr 2006-cı il
+№ 231
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 26 oktyabr tarixli 231 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Mülki aviasiya uçuş və uçuş-sınaq heyətində işləyənlərin sığorta stajlarının hesablanması
+QAYDALARI
+1. Bu Qaydalar "Əmək pensiyaları haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2006-cı il 6 mart tarixli 377 nömrəli Fərmanına əsasən hazırlanmışdır və mülki aviasiya uçuş və uçuş-sınaq heyətində işləyənlərin sığorta stajlarının hesablanması mexanizmini müəyyən edir.
+2. "Əmək pensiyaları haqqında" Azərbaycan Respublikası Qanununun 9.3-cü maddəsinə müvafıq olaraq mülki aviasiyanın uçuş və uçuş-sınaq heyətində işləyən aşağıdakı şəxslər güzəştli şərtlərlə pensiya almaq hüququna malikdirlər:
+2.1. hava gəmisinin və digər uçuş aparatlarının heyət üzvləri (kapitan, ikinci pilot, naviqator (şturman), bort mühəndisi, bortmexanik, bortradist və digər uçuş mütəxəssisləri);
+2.2. uçuş-təlimatçı heyət üzvləri (təlimatçı kapitan, böyük təlimatçı pilot, təlimatçı pilot, təlimatçı naviqator (şturman), təlimatçı bort mühəndisi, təlimatçı bortmexanik, təlimatçı bortradist);
+2.3. komanda-uçuş heyəti, müvafıq qanunvericiliyə uyğun yaradılmış hüquqi şəxslərin və onların struktur bölmələrinin tərkibində uçuş zamanı hava gəmilərinin uçuş heyətinin və ya digər uçuş aparatlarının ekipajlarının hazırlığını, onlara rəhbərliyi, nəzarəti və müfəttiş yoxlamasını həyata keçirən inspektorlar və digər uçuş xidməti mütəxəssisləri;
+2.4. paraşütçü bölmələrinin rəhbərləri, paraşütçülər, xilasedici paraşütçülər, axtarış və xilasetmə ilə məşğul olan paraşütçülər, ən azı 10 metr hündürlükdə vertolyotdan asılan xüsusi enən (qalxan) qurğudan paraşütlə tullanan, ştatda olan və ştatdankənar paraşüt-desant qrupları.
+3. "Əmək pensiyaları haqqında" Azərbaycan Respublikası Qanununun 9.3-cü və 22.3-cü maddələrinə müvafiq olaraq mülki aviasiya uçuş və uçuş-sınaq heyətində işləyənlərin və güzəştli şərtlərlə pensiya almaq hüququ olan şəxslərin sığorta stajı aşağıdakı qaydada hesablanır:
+3.1. təyyarədə çalışan sıravi ekipaj üzvləri üçün ümumi sığorta stajı - sıravi ekipaj üzvü qismində uçuş işinin bütün dövrü ərzində faktiki uçuş saatı 18-ə, alınan nəticə isə 12 aya bölünür;
+3.2. avia-kimyəvi işlərdə, aerofotoçəkilişlərdə, keşikçəkmə, atmosferi zondla tədqiqetmə zamanı və digər xüsusi xarakterli iş növlərində vertolyotların sıravi ekipaj üzvləri, təyyarələrin sıravi ekipaj üzvləri, habelə komanda-uçuş, inspektor, təlimatçı heyətlərinin üzvləri və uçuş heyətində digər mütəxəssislər üçün ümumi sığorta stajı - uçuş işinin bütün dövrü ərzində faktiki uçuş saatı 10-a, alınan nəticə isə 12 aya bölünür.
+Uçuş və uçuş-sınaq heyətinin üzvlərinə pensiya təyin edilərkən 3.1-ci və 3.2-ci yarımbəndlərdə nəzərdə tutulmuş sığorta stajının hesablanması qaydası yaş məhdudiyyəti nəzərə alınmadan kişilərə ən azı 25 il, qadınlara isə azı 20 il sığorta stajı, uçuş işindən səhhətinə görə azad olmuş kişilərə isə azı 20 il, qadınlara - azı 15 il sığorta stajı olduqda və fərdi hesabın sığorta hissəsində qeydə alınmış pensiya kapitalı əmək pensiyasının minimum məbləğindən az olmayan pensiya təminatına imkan verdikdə tətbiq olunur;[^1]
+3.3. hava gəmiləri uçuş heyətinin qəza-xilasetmə (axtarış-xilasetmə) bölmələrinin tərkibində - işlədiyi hər bir ilə görə il yarım sığorta stajı hesablanır;
+3.4. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin tabeliyində “Hərbi Vətənpərvərlik və Mütəxəssis Hazırlığı Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinin idman aviasiya təşkilatlarının uçuş heyəti vəzifələrində - bir il işə görə il yarım sığorta stajı hesablanır, bu şərtlə ki, onlar uçuş hazırlığının tədris planmı yerinə yetirmiş olsunlar. Bir il ərzində mürəkkəb və ya ali pilotaj elementlərinin yerinə yetirilməsinə görə - iki il sığorta stajı hesablanır;[^2]
+3.5. bu qərarın 2.4-cü bəndində göstərilən uçuş heyəti işçilərinin bir illik işinə görə il yarım sığorta stajı hesablanır, bu şərtlə ki, onlar porşenli təyyarələrdən, vertolyotlardan, ən azı 10 metr hündürlükdə olan vertolyotlardan xüsusi enən (qalxan) qurğulardan illik tullanma normasını yerinə yetirmiş olsunlar. Reaktiv təyyarə və vertolyotlardan illik tullanma norması bir il ərzində yerinə yetirildikdə isə iki il sığorta stajı hesablanır.
+4. İmtiyazlı sığorta stajının hesablanması şərtləri yerinə yetirilmədikdə 3.4-cü və 3.5-ci yarımbəndlərə uyğun olaraq bir illik işə görə - bir il sığorta stajı hesablanır.
+5. Bu qərarın 3.1-ci və 3.2-ci yarımbəndlərində qeyd olunmuş vəzifələrdə çalışan mütəxəssislərin qarışıq uçuş saatı mövcud olduqda, sığorta stajı hər yarımbənd üzrə ayrı-ayrılıqda müəyyən edilir. Uçuş işinin bütün dövrü ərzində ümumi sığorta stajı 3.1-ci və 3.2-ci yarımbəndlər üzrə sığorta stajının toplanması yolu ilə müəyyən olunur.
+6. Uçuş heyəti işçilərinin sığorta stajına aşağıdakılar da aid edilir:
+6.1. silahlı qüvvələrin uçuş heyəti vəzifələrində və uçuş-sınaq heyətində xidmət müddəti (müvafiq olaraq hərbi qulluqçular və uçuş-sınaq heyəti üçün müəyyən edilmiş qaydada);
+6.2. xarici mülki aviasiyanın uçuş heyəti vəzifələrində xaricdəki iş müddəti (müvafıq uçuş işləri üçün bu qərarın 3-cü bəndi ilə müəyyən edilmiş qaydada), məcburi dövlət sosial sığorta ödəmələrini köçürmək şərtilə (iş müddəti ərzində);
+6.3. ali və orta aviasiya tədris müəssisələrinin əyani şöbələrindəki təhsil müddəti (faktiki davamiyyət üzrə);
+6.4. qanunvericiliklə müəyyən olunmuş qaydada qadınların uşağa qulluqla bağlı haqqı ödənilən məzuniyyət müddəti.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 fevral 2014-cü il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 2 mart 2014-cü il, № 46, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 02, maddə 215)
+2. 12 sentyabr 2017-ci il tarixli 373 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 sentyabr 2017-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №9 , maddə 1730)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 sentyabr 2017-ci il tarixli 373 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülki aviasiya uçuş və uçuş-sınaq heyətində işləyənlərin sığorta stajlarının hesablanması Qaydaları”nın 3.2-ci bəndinin ikinci abzasına “15 il sığorta stajı olduqda” sözlərindən sonra “və fərdi hesabın sığorta hissəsində qeydə alınmış pensiya kapitalı əmək pensiyasının minimum məbləğindən az olmayan pensiya təminatına imkan verdikdə” sözləri əlavə edilmişdir.
+[^2]: 25 fevral 2014-cü il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.4-cü bəndində “Azərbaycan Respublikası Könüllü Hərbi Vətənpərvərlik Texniki İdman Cəmiyyətinin (KHVTİC)” sözləri “Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin tabeliyində “Hərbi Vətənpərvərlik və Mütəxəssis Hazırlığı Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinin” sözləri ilə əvəz edilmişdir.
