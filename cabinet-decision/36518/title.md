@@ -1,0 +1,7 @@
+“Uşaqlar üçün valideynlərinin aliment tutulan, manat və xarici valyuta ilə aldıqları əmək haqqının və (və ya) başqa gəlirlərinin növlərinin müəyyən edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 23 may tarixli 98 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 31 may tarixli 704-VQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 21 iyun tarixli 3013 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 23 may tarixli 98 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 5, maddə 348; 2004, № 9, maddə 747; 2005, № 12, maddə 1244; 2006, № 9, maddə 819; 2007, № 2, maddə 185; 2008, № 8, maddə 780; 2009, № 10, maddə 857) ilə təsdiq edilmiş “Uşaqlar üçün valideynlərinin aliment tutulan, manat və xarici valyuta ilə aldıqları əmək haqqının və (və ya) başqa gəlirlərinin növləri”nin 2-ci hissəsində “dövlət sosial müdafiə fonduna və digər məcburi ayırmaların ödənilməsi” sözləri “məcburi dövlət sosial sığorta haqqı və digər məcburi ödənişlərin tutulması” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 22 sentyabr 2017-ci il
+№ 384
