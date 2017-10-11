@@ -1,0 +1,11 @@
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanını “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 468-VQD nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 259, № 3, maddə 460, № 4, maddə 670, № 6, maddələr 1025, 1063, № 7, maddə 1272, № 9, maddə 1468, № 10, maddələr 1614, 1638; 2017, № 2, maddələr 176, 202, № 3, maddə 351, № 4, maddələr 530, 537, № 6, maddə 1101, № 7, maddələr 1314, 1346) aşağıdakı dəyişikliklər edilsin:
+1. 4.8-ci bənddə “127-1.6 (üçüncü halda)” sözləri “127-1.6-cı (üçüncü halda) maddələrində, 127-2.1-ci maddəsinin ikinci cümləsində, 127-2.2-ci maddəsində, 127-2.4-cü maddəsinin birinci cümləsində (ikinci halda)” sözləri ilə əvəz edilsin.
+2. 4.9-cu bənddə “127-1.8 (birinci halda),” sözləri “127-1.8-ci (birinci halda) maddələrində, 127-2.4-cü maddəsinin birinci cümləsində (birinci və üçüncü hallarda) və ikinci cümləsində (hər iki halda), 127-2.6,” sözləri ilə əvəz edilsin.
+3. 5.1-ci bənddə “322.0.2,” rəqəmlərindən sonra “322.0.8,” rəqəmləri, “342.1.10,” rəqəmlərindən sonra isə “342.1.11,” rəqəmləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 10 oktyabr 2017-ci il
+№ 1631
