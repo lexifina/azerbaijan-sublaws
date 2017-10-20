@@ -1,0 +1,8 @@
+“Xüsusi təhsil müəssisələri haqqında Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 10 may tarixli 78 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 31 may tarixli 691-VQD nömrəli Qanununun tətbiqi və “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 19 iyul tarixli 540 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 12 iyul tarixli 1520 nömrəli Fərmanının 1.2-ci bəndinin icrası məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 10 may tarixli 78 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 5, maddə 315; 2005, № 3, maddə 255; 2007, № 2, maddə 185; 2009, № 10, maddə 857; 2017, № 4, maddə 629) ilə təsdiq edilmiş “Xüsusi təhsil müəssisələri haqqında Əsasnamə”nin 8-ci hissəsi aşağıdakı redaksiyada verilsin:
+“8. Xüsusi təhsil müəssisəsinin akkreditasiyası, xüsusi təhsilin keyfiyyətinə nəzarət və təhsil alanların attestasiyası “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında” Azərbaycan Respublikası Qanununun 24-cü maddəsinə uyğun həyata keçirilir.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 17 oktyabr 2017-ci il
+№ 448
