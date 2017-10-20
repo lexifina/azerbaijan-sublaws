@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 25 sentyabr tarixli 265 nömrəli qərarı ilə təsdiq edilmiş “Təhlükəsiz ixrac sxemi çərçivəsində malların qablaşdırılması, yüklənməsi, daşınması və boşaldılması Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 13 iyun tarixli 744-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 13 iyul tarixli 1525 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 25 sentyabr tarixli 265 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 9, maddə 1140; 2015, № 2, maddə 225) ilə təsdiq edilmiş “Təhlükəsiz ixrac sxemi çərçivəsində malların qablaşdırılması, yüklənməsi, daşınması və boşaldılması Qaydaları”nın 6.1-ci bəndinə “yazılı” sözündən sonra “, o cümlədən elektron” sözləri və 6.2-ci bəndinə “yazılı” sözündən sonra “, o cümlədən elektron formada” sözləri əlavə edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 17 oktyabr 2017-ci il
+№ 447
