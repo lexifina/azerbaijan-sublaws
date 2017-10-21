@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 9 yanvar tarixli 2 nömrəli qərarı ilə təsdiq edilmiş “Kommunal, nəqliyyat və digər xidmətlər üzrə güzəştlərin müavinətlərlə əvəz olunması ilə əlaqədar həmin müavinətlərin vətəndaşlara verilməsi Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Nağdsız hesablaşmalar haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 13 iyun tarixli 729-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 13 iyul tarixli 3092 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 9 yanvar tarixli 2 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 1, maddə 81; 2003, № 4, maddə 217; 2006, № 6, maddə 578; 2007, № 2, maddə 199, № 5, maddə 549; 2016, № 11, maddə 1976; 2017, № 5, maddə 998) ilə təsdiq edilmiş “Kommunal, nəqliyyat və digər xidmətlər üzrə güzəştlərin müavinətlərlə əvəz olunması ilə əlaqədar həmin müavinətlərin vətəndaşlara verilməsi Qaydaları”nın 1-ci və 7-ci hissələrində “yalnız nağdsız qaydada” sözləri “Nağdsız hesablaşmalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 18 oktyabr 2017-ci il
+№ 452
