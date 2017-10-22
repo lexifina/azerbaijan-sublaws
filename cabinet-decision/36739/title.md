@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 11 mart tarixli 73 nömrəli qərarı ilə təsdiq edilmiş “Tikinti obyektlərinin enerji səmərəliliyinin artırılması və enerji resurslarına qənaət edilməsi üzrə Qaydalar”da dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 16 may tarixli 673-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 24 may tarixli 1421 nömrəli Fərmanının 1.4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 11 mart tarixli 73 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 3, maddə 306; 2015, № 12, maddə 1565) ilə təsdiq edilmiş “Tikinti obyektlərinin enerji səmərəliliyinin artırılması və enerji resurslarına qənaət edilməsi üzrə Qaydaları”nın 1.2.2-ci yarımbəndində “80-ci maddəsi” sözləri “79.2-ci və 80.1-ci maddələri” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 20 oktyabr 2017-ci il
+№ 462
