@@ -1,0 +1,17 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASI DÖVLƏT STATİSTİKA KOMİTƏSİNİN QƏRARI
+Qəbul edildiyi tarix | 13.10.2017
+Qeydiyyat nömrəsi | 25/18
+Adı | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 26 fevral tarixli 9/09 nömrəli qərarı ilə təsdiq edilmiş “Yol hərəkəti və onun təhlükəsizliyi göstəriciləri haqqında” 2 №-li (DYP) rüblük rəsmi statistika hesabatı formasında dəyişikliklər edilməsi barədə
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 26.10.2017
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 370.050.000
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201710132518
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 25.10.2017
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 468-VQD nömrəli Qanununun tətbiqi barədə” 2017-ci il 3 fevral tarixli 1224 nömrəli Fərmanının və “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2016-cı il 30 dekabr tarixli 488-VQD nömrəli Qanununun tətbiqi barədə” 2017-ci il 3 fevral tarixli 2643 nömrəli Sərəncamının 2-ci, “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nın təsdiq edilməsi barədə” 2017-ci il 23 fevral tarixli 1256 nömrəli Fərmanının 4-cü, “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” 2017-ci il 11 iyul tarixli 1504 nömrəli Fərmanının 3-cü və “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” 2017-ci il 10 oktyabr tarixli 1631 nömrəli Fərmanının 3-cü hissələrinə uyğun olaraq Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 26 fevral tarixli 9/09 nömrəli qərarı ilə təsdiq edilmiş “Yol hərəkəti və onun təhlükəsizliyi göstəriciləri haqqında” 2 №-li (DYP) rüblük rəsmi statistika hesabatı formasının “I bölmə. Yol hərəkəti ilə bağlı inzibatı xətalar” cədvəlinə aşağıdakı məzmunda 6-1 – 6-3, 108-1, 136-1 – 136-6-cı sətirlər əlavə edilsin:
+322.0.8. taksilərin xüsusi olaraq müəyyən edilmiş və 5.14 nişanı ilə işarələnmiş duracaq yerlərindən kənar yerlərdə sifariş qəbul etmək məqsədilə durması | 6-1
+322.0.9. qeyri-müntəzəm sərnişin daşımalarının müntəzəm avtobus marşrutları üçün müəyyən edilmiş hərəkət cədvəlləri ilə yerinə yetirilməsi | 6-2
+322.0.10. qeyri-müntəzəm sərnişin daşımaları yerinə yetirilərkən, müntəzəm marşrutlar üçün müəyyən edilmiş dayanacaqlarda sərnişinlərin mindirilməsi və düşürülməsi | 6-3
+342.1.11. “əlil” tanınma nişanından qanunsuz istifadə edilməsi | 108-1
