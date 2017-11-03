@@ -1,0 +1,2 @@
+Maddə 7
+Bu Anlaşma Memorandumunun heç bir müddəası İştirakçıların beynəlxalq öhdəlikləri və ya milli qanunvericiliyi ilə uyğun olmayan və ya ziddiyyət təşkil edəcək tərzdə təfsir və ya tətbiq edilmir. Bu Anlaşma Memorandumu Beynəlxalq müqavilələr hüququ haqqında Vyana Konvensiyasında təsbit olunmuş qaydaların predmeti deyildir və onun tətbiqi yalnız İştirakçıların milli qanunvericiliyi ilə tənzimlənir.
