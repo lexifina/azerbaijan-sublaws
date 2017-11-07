@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 yanvar tarixli 13 nömrəli qərarı ilə təsdiq edilmiş “Avtomobil yolları” Məqsədli Büdcə Fondunun vəsaitinin ölkə ərazisində ümumi istifadədə olan respublika və yerli əhəmiyyətli avtomobil yollarının saxlanması və istismarı üçün xərclənməsi Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının dövlət büdcəsinin tərkibində “Avtomobil yolları” Məqsədli Büdcə Fondunun yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2006-cı il 12 oktyabr tarixli 1729 nömrəli Sərəncamında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 22 dekabr tarixli 943 nömrəli Sərəncamının 2-ci hissəsinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 yanvar tarixli 13 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 1, maddə 57; 2008, № 2, maddə 125; 2013, № 8, maddə 1024; 2016, № 10, maddə 1724, № 11, maddə 1972; Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 20 iyun tarixli 263 nömrəli qərarı) ilə təsdiq edilmiş “Avtomobil yolları” Məqsədli Büdcə Fondunun vəsaitinin ölkə ərazisində ümumi istifadədə olan respublika və yerli əhəmiyyətli avtomobil yollarının saxlanması və istismarı üçün xərclənməsi Qaydaları”nın 2.1.7-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda 2.1.8-ci yarımbənd əlavə edilsin:
+“2.1.8. dövlət büdcəsindən ayrılan vəsait.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 3 noyabr 2017-ci il
+№ 475
