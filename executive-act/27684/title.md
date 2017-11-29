@@ -1,17 +1,11 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin Kollegiyasının Qərarı
-Qəbul edildiyi tarix | 10.04.2014
-Qeydiyyat nömrəsi | 1/1-07
-Adı | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin “Çağrı” mərkəzinin fəaliyyətinin təşkili Qaydaları”nda dəyişikliklər edilməsi və “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” və “ASAN Kommunal” mərkəzlərində göstərilən xidmətlərin səyyar formada göstərilməsinin təşkili Qaydaları”nın təsdiq edilməsi barədə[^1]
-Rəsmi dərc edildiyi mənbə
-Qüvvəyə minmə tarixi | 28.04.2014
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 010.180.000
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201404101107
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 27.04.2014
+AZƏRBAYCAN RESPUBLİKASININ PREZİDENTİ YANINDA VƏTƏNDAŞLARA XİDMƏT VƏ SOSİAL İNNOVASİYALAR ÜZRƏ DÖVLƏT AGENTLİYİ
+QƏRARI
+№1/1-07 | 10 aprel 2022-ci il
+Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin “Çağrı” mərkəzinin fəaliyyətinin təşkili Qaydaları”nda dəyişikliklər edilməsi və “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” və “ASAN Kommunal” mərkəzlərində göstərilən xidmətlərin səyyar formada göstərilməsinin təşkili Qaydaları”nın təsdiq edilməsi barədə[^1]
 Azərbaycan Respublikası Prezidentinin 2012-ci il 5 sentyabr tarixli 706 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi haqqında Əsasnamə”nin 3.1.7-1-ci, 5.8-ci və 5.9-cu yarımbəndlərinə əsasən Kollegiya
 QƏRARA ALIR:
 1. “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin “Çağrı” mərkəzinin fəaliyyətinin təşkili Qaydaları”nda dəyişikliklər təsdiq edilsin (Əlavə olunur).[^2]
-2. “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” və “ASAN Kommunal” mərkəzlərində göstərilən xidmətlərin səyyar formada göstərilməsinin təşkili Qaydaları” təsdiq edilsin(Əlavə olunur).[^3]
+2. “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” və “ASAN Kommunal” mərkəzlərində göstərilən xidmətlərin səyyar formada göstərilməsinin təşkili Qaydaları” təsdiq edilsin(Əlavə olunur).[^2]
 3. Hüquqi təminat şöbəsinin müdiri İlhamə Qədimovaya tapşırılsın ki, bu Qərarın qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
 Kollegiyanın sədri: İnam Kərimov
  | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin kollegiyasının 10 aprel 2014-cü il tarixli 1/1-07 nömrəli qərarı ilə təsdiq edilmişdir.
@@ -130,20 +124,20 @@ Müraciət edən şəxs | Müraciət edən şəxsin rekvizitləri | Müraciəti 
 Müraciət edən şəxs | Müraciət edən şəxsin rekvizitləri | Müraciəti qəbul edən əməkdaş | Müraciətin qəbul edildiyi tarix | Nömrə | Müraciətin aid olduğu dövlət orqanı | Müraciətə baxılmasının nəticəsi
  | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin kollegiyasının “10” aprel 2014-cü il tarixli 1/1-07 nömrəli qərarı ilə təsdiq edilmişdir
 Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” və “ASAN Kommunal” mərkəzlərində göstərilən xidmətlərin səyyar formada göstərilməsinin təşkili
-Qaydaları[^4]
+Qaydaları[^2]
 1. Ümumi müddəalar
 1.1. Bu Qaydalar Azərbaycan Respublikası Prezidentinin 2012-ci il 5 sentyabr tarixli 706 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi haqqında Əsasnamə”nin 3.1.7-1-ci yarımbəndinə əsasən hazırlanmışdır və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin (bundan sonra - Dövlət Agentliyi) tabeliyində olan “ASAN xidmət” və “ASAN Kommunal” mərkəzlərində (bundan sonra –mərkəz) göstərilən xidmətlərin səyyar formada göstərilməsinin təşkilini və həyata keçirilməsini tənzimləyir.
-1.2. Səyyar xidmətlərin bu Qaydalara uyğun təşkilinə və həyata keçirilməsinə nəzarəti Dövlət Agentliyinin Səyyar xidmətlərin təşkili şöbəsi (bundan sonra – Şöbə), həmçinin istifadəsinə xüsusi nəqliyyat vasitəsi verilmiş mərkəzlərin direktorları (həmin nəqliyyat vasitəsində həyata keçirilən xidmətlərə münasibətdə) həyata keçirir.[^5]
+1.2. Səyyar xidmətlərin bu Qaydalara uyğun təşkilinə və həyata keçirilməsinə nəzarəti Dövlət Agentliyinin Səyyar xidmətlərin təşkili şöbəsi (bundan sonra – Şöbə), həmçinin istifadəsinə xüsusi nəqliyyat vasitəsi verilmiş mərkəzlərin direktorları (həmin nəqliyyat vasitəsində həyata keçirilən xidmətlərə münasibətdə) həyata keçirir.[^2]
 1.3. Səyyar xidmətlər aşağıdakı iki formada həyata keçirilir:
-1.3.1.səyyar xidmət – fiziki və hüquqi şəxslərin (bundan sonra – sifarişçilər) bu Qaydaların 3.1-ci bəndində nəzərdə tutulmuş üsullarla sifariş verməklə mərkəzdə göstərilən xidmətlərdən ödənişli əsaslarla yararlanmasını təmin edən fəaliyyət; [^6]
-1.3.2.mobil “ASAN xidmət” – Dövlət Agentliyinin təşəbbüsü ilə Azərbaycan Respublikasının regionlarında xüsusi avtobus, qatar və digər səyyar xidmət vasitələrində əhalinin mərkəzdə göstərilən xidmətlərdən yararlanmasını təmin edən fəaliyyət. [^7]
+1.3.1.səyyar xidmət – fiziki və hüquqi şəxslərin (bundan sonra – sifarişçilər) bu Qaydaların 3.1-ci bəndində nəzərdə tutulmuş üsullarla sifariş verməklə mərkəzdə göstərilən xidmətlərdən ödənişli əsaslarla yararlanmasını təmin edən fəaliyyət; [^2]
+1.3.2.mobil “ASAN xidmət” – Dövlət Agentliyinin təşəbbüsü ilə Azərbaycan Respublikasının regionlarında xüsusi avtobus, qatar və digər səyyar xidmət vasitələrində əhalinin mərkəzdə göstərilən xidmətlərdən yararlanmasını təmin edən fəaliyyət. [^2]
 2. Səyyar xidmətin təşkili və həyata keçirilməsinin ümumi şərtləri
-2.1. Bu Qaydaların 1.3.1-ci yarımbəndində nəzərdə tutulan səyyar xidmət bilavasitə sifarişçinin sifarişində göstərdiyi ünvanda Dövlət Agentliyinin tabeliyində olan “İnnovasiyalar Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinin (bundan sonra – İnnovasiyalar Mərkəzi) nümayəndələri vasitəsilə, İnnovasiyalar Mərkəzi və sifarişçi arasında bağlanmış səyyar xidmət müqaviləsi (bundan sonra - müqavilə) əsasında həyata keçirilir. [^8]
+2.1. Bu Qaydaların 1.3.1-ci yarımbəndində nəzərdə tutulan səyyar xidmət bilavasitə sifarişçinin sifarişində göstərdiyi ünvanda Dövlət Agentliyinin tabeliyində olan “İnnovasiyalar Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinin (bundan sonra – İnnovasiyalar Mərkəzi) nümayəndələri vasitəsilə, İnnovasiyalar Mərkəzi və sifarişçi arasında bağlanmış səyyar xidmət müqaviləsi (bundan sonra - müqavilə) əsasında həyata keçirilir. [^2]
 2.2. Müqavilə bu Qaydaların 1 nömrəli əlavəsinə uyğun 2 (iki) nüsxədə tərtib edilir. Müqavilənin bir nüsxəsi sifarişçiyə, digər nüsxəsi İnnovasiyalar Mərkəzinə və surəti Şöbəyə təqdim edilir.
 2.3. Səyyar xidmət mərkəzin iş qrafikinə uyğun həyata keçirilir. Sifarişçilərin sayının çoxluğunu, ünvanlarının uzaqlığını, habelə bayram və qeyri-iş günlərini nəzərə alaraq gündəlik (həftəlik) səyyar xidmət sayı Şöbə tərəfindən məhdudlaşdırıla bilər.
 2.4. Sifarişçi tərəfindən xidmətin göstərilməsi üçün təhvil verilən sənədlər və ya xidmətin nəticəsi olaraq sifarişçiyə təqdim edilməli olan sənədlər onun yaşayış, iş yerində, habelə olduğu yerdə müvafiq olaraq təhvil götürülə və ya verilə bilər.
 2.5. Xidmət göstərilərkən qanunvericiliyə müvafiq tələb olunan sənədlərdən başqa sənəd (lər) tələb oluna bilməz.
-2.6. Səyyar xidmət üzrə sifarişçilər və (və ya) dövlət qurumu nümayəndələri ilə sənədlərin təhvil-təslim aktı (2 nömrəli əlavəyə uyğun) tərtib edilir. Aktın əsli Şöbəyə, surətləri isə onu imzalamış tərəflərə təqdim edilir. [^9]
+2.6. Səyyar xidmət üzrə sifarişçilər və (və ya) dövlət qurumu nümayəndələri ilə sənədlərin təhvil-təslim aktı (2 nömrəli əlavəyə uyğun) tərtib edilir. Aktın əsli Şöbəyə, surətləri isə onu imzalamış tərəflərə təqdim edilir. [^2]
 3. Səyyar xidmət sifarişi vermə üsulları
 3.1. Səyyar xidmət sifarişi aşağıda qeyd edilmiş üsullarla verilə bilər:
 3.1.1.“Çağrı” mərkəzinə (108, 9108 nömrələri) zəng etməklə;
@@ -153,7 +147,7 @@ Qaydaları[^4]
 3.3. Səyyar xidmət sifarişi edərkən yalan məlumatlar vermiş və ya xidmətin göstərilməsindən əsassız imtina edən şəxslərə xəbərdarlıq edilir və onlar barədə məlumat xüsusi proqram təminatında qeyd edilir. Bu hal yenidən təkrarlanarsa onlara səyyar xidmət göstərilməsindən imtina olunur.
 4. Səyyar xidmət sifarişinin qəbulu və xidmətə hazırlıq tədbirlərinin görülməsi
 4.1.Səyyar xidmət sifarişi vermə üsulundan asılı olmayaraq “Çağrı” mərkəzinin operatoru sifarişçi ilə əlaqə saxlayır, sifarişçiyə müvafiq xidmətin göstərilməsi üçün şərtləri (dövlət rüsumu, xidmət haqqı, icra müddəti, tələb olunan sənədlər və s.) izah edir, sifarişçidə olan və xidmət üçün tələb olunan sənədlərin mövcudluğunu öyrənir.
-4.2. Sifarişçinin sifariş etmək istədiyi xidmətin qəbul edilməsi mümkün olmazsa və bunun səbəbi mərkəzdə göstərilən digər xidmətin göstərilməsi ilə aradan qaldırılması mümkün olarsa ona həmin xidmət təklif olunur.[^10]
+4.2. Sifarişçinin sifariş etmək istədiyi xidmətin qəbul edilməsi mümkün olmazsa və bunun səbəbi mərkəzdə göstərilən digər xidmətin göstərilməsi ilə aradan qaldırılması mümkün olarsa ona həmin xidmət təklif olunur.[^2]
 4.3. Sifarişçi xidmət şərtləri ilə razılaşdıqda və xidmət üçün tələb olunan sənədlərinin mövcudluğunu bildirdikdə onun haqqında məlumatlar (ad, soyad, ata adı, ünvanı, əlaqə nömrələri, xidmətin göstərilmə yeri və vaxt, şəxsiyyətini təsdiq edən sənədin seriya və nömrəsi və s.) öyrənilərək qeyd olunur, sonra operator xüsusi proqram təminatı vasitəsilə xidmətin göstərilməsi üçün uyğun olan vaxtı(tarix və saat) müəyyən edir, vaxtla bağlı sifarişçinin razılığı olarsa sifarişi qəbul edir və sifariş qrafikinə daxil edir.
 4.4. Səyyar xidmət üzrə sifarişçiyə xidmətin xüsusiyyətlərindən asılı olaraq xidmətdən imtina halları barədə məlumat verilir.
 4.5. Səyyar xidmət sifarişi operator tərəfindən qəbul edilərək təsdiqləndikdən sonra mərkəzləşdirilmiş qaydada xüsusi proqram təminatı vasitəsilə Şöbənin məsul əməkdaşına ötürülür.
@@ -184,13 +178,13 @@ Qaydaları[^4]
 5.5.1. sifariş qəbul edilərkən sifarişçiyə hazır sənədin çatdırılma vaxtı barədə məlumat verilir;
 5.5.2. Şöbənin səlahiyyət verilmiş əməkdaşı sənədin hazır olma vaxtında mərkəzin aidiyyəti xidmət bölməsindən sənədi təhvil alaraq sifarişçiyə çatdırılması üçün müvafiq əməkdaşa təqdim edir;
 5.5.3. əməkdaş sifarişdə göstərilən ünvana çatdıqda xidməti vəsiqəsini sifarişçiyə göstərməklə özünü təqdim edir, sifarişçinin şəxsiyyətini müəyyən edir, sonra sifarişçiyə xidmətin şərtlərini izah edir, sənədlər qaydasında olduqda sifarişçi ilə müqavilə bağlanılır, səyyar xidmət haqqı qəbul edilir və sənədlər ona təslim edilir.
-5.6.Səyyar xidmətin həyata keçirilməsi haqqında şikayət və təkliflərini çatdırması üçün sifarişçiyə məmnunluq anketinin (4 nömrəli əlavəyə uyğun) doldurulması təklif edilir. Sifarişçi tərəfindən doldurulmuş məmnunluq anketləri Şöbəyə, Şöbə tərəfindən Dövlət Agentliyinin sorğu informasiya sisteminə daxil edilir.[^11]
+5.6.Səyyar xidmətin həyata keçirilməsi haqqında şikayət və təkliflərini çatdırması üçün sifarişçiyə məmnunluq anketinin (4 nömrəli əlavəyə uyğun) doldurulması təklif edilir. Sifarişçi tərəfindən doldurulmuş məmnunluq anketləri Şöbəyə, Şöbə tərəfindən Dövlət Agentliyinin sorğu informasiya sisteminə daxil edilir.[^2]
 6. Səyyar xidmət qrupunun tərkibi
 6.1. Səyyar qrupun tərkibi və üzvlərin sayı bu Qaydaların 6.2-ci bəndi nəzərə alınmaqla Şöbə tərəfindən müəyyən edilir və dəyişdirilir.
 6.2. Xidmət xüsusiyyətlərindən asılı olaraq səyyar qrupun tərkibi aşağıdakı şəxslərdən formalaşdırılır:
 6.2.1. Dövlət Agentliyinin əməkdaşı - səyyar qrupun rəhbəri;
 6.2.2. İnnovasiyalar Mərkəzinin əməkdaşları;
-6.2.3. müvafiq xidmətlər üzrə dövlət qurumlarının əməkdaşları; [^12]
+6.2.3. müvafiq xidmətlər üzrə dövlət qurumlarının əməkdaşları; [^2]
 6.2.4. notarius;
 6.2.5. funksional yardımçı xidmətlərin əməkdaşları.
 6.3. Səyyar qrupun rəhbəri aşağıdakı səlahiyyətləri həyata keçirir:
@@ -200,7 +194,7 @@ Qaydaları[^4]
 6.3.4. səyyar xidmətin həyata keçirilməsi zamanı müvafiq qeydlər aparır;
 6.3.5. tam olmayan sənədlərin tamamlanması ilə bağlı sifarişçiyə kömək edir;
 6.3.6. sifarişçinin xidmətlə bağlı irad və təkliflərini dinləyir, məmnunluq anketinin doldurulmasını sifarişçiyə təklif edir;
-6.3.7. xidmətin qanunvericiliyə uyğun həyata keçirilməsini təmin edir; [^13]
+6.3.7. xidmətin qanunvericiliyə uyğun həyata keçirilməsini təmin edir; [^2]
 6.3.8. xidmət zamanı yaranmış problemlər və xidmətin nəticəsi barədə xidmətdən dərhal sonra Şöbəyə məlumat verir, lazımi sənədləri təqdim edir;
 6.3.9. xidmətin həyata keçirilməsi üçün digər tədbirlər görür.
 6.4.Səyyar qrupun digər üzvləri səlahiyyətləri daxilində aidiyyəti xidmətin həyata keçirilməsini təmin edirlər.
@@ -213,51 +207,51 @@ Qaydaları[^4]
 7.1.2. “Notariat haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən notariat hərəkətləri ilə əlaqədar göstərilən xidmətə görə - haqq;
 7.1.3. Azərbaycan Respublikasının Tarif (qiymət) Şurasının Qərarı ilə müəyyən edilən müvafiq xidmət üzrə - xidmət haqqı;
 7.1.4. İnnovasiyalar Mərkəzi tərəfindən bilavasitə səyyar xidmətin təşkili üçün müəyyən edilmiş xidmət haqqı - əlavə ödəniş;
-7.1.5. “Səyyar xidmət müqaviləsi”ndə tərəflər arasında razılaşdırılaraq müəyyən edilmiş ödəniş.[^14]
+7.1.5. “Səyyar xidmət müqaviləsi”ndə tərəflər arasında razılaşdırılaraq müəyyən edilmiş ödəniş.[^2]
 7.2.Sifarişçidən ödənişlər aşağıdakı üsullarla qəbul edilir:
 7.2.1. POS-terminal vasitəsilə;
-7.2.2. kassa mədaxil orderi vasitəsilə; [^15]
+7.2.2. kassa mədaxil orderi vasitəsilə; [^2]
 7.2.3. ödəniş sistemləri vasitəsilə (on-line).
 7.3. Bu Qaydaların 5.1.1 və 5.1.2-ci yarımbəndlərində nəzərdə tutulmuş səyyar xidmət növləri həyata keçirilərkən ödənişlər sənədlərin sifarişçi tərəfindən təhvil verilməsi ilə birlikdə həyata keçirilir.
 7.4. Bu Qaydaların 5.1.3-cü yarımbəndində nəzərdə tutulmuş səyyar xidmət növü həyata keçirilərkən əlavə ödəniş sifariş zamanı və ya hazır sənədin təslim alınması zamanı aparılır.
 7.5. Səyyar xidmət zamanı sifarişçidən xidmətlərlə bağlı cərimə ödənişləri qəbul edilir.
 7.6. Sifarişçiyə ödənişin qarşılığında ödəniş edilməsini təsdiq edən sənəd təqdim edilir.
 7.7. Səyyar xidmət aşağıda qeyd edilmiş şəxslər üçün əlavə ödəniş aparılmadan həyata keçirilir:
-7.7.1. kənardan qulluğa və yardıma ehtiyacı olan I dərəcə əlilliyi olan şəxslər (Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən verilmiş əlillik vəsiqəsinə əsasən müəyyən edilir);[^16]
-7.7.2. sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar (Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsinin “Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı”nda olan məlumatlara əsasən müəyyən edilir).[^17]
-7.8. Bu Qaydaların 7.7-ci bəndində qeyd edilmiş şəxslər tibbi-sosial ekspert komissiyalarının rəyi (arayışı) və ya müvafiq halı təsdiq edən vəsiqə əsasında müəyyən olunur.[^18]
+7.7.1. kənardan qulluğa və yardıma ehtiyacı olan I dərəcə əlilliyi olan şəxslər (Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən verilmiş əlillik vəsiqəsinə əsasən müəyyən edilir);[^2]
+7.7.2. sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar (Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsinin “Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankı”nda olan məlumatlara əsasən müəyyən edilir).[^2]
+7.8. Bu Qaydaların 7.7-ci bəndində qeyd edilmiş şəxslər tibbi-sosial ekspert komissiyalarının rəyi (arayışı) və ya müvafiq halı təsdiq edən vəsiqə əsasında müəyyən olunur.[^2]
 8. Səyyar xidmət üzrə statistikanın aparılması
 8.1. Bu Qaydalara uyğun olaraq daxil olan və təsdiqlənmiş səyyar xidmət sifarişlərinin statistikası Şöbənin məsul şəxsləri tərəfindən aparılır.
 8.2. Şöbə xidmətlərin həyata keçirilməsi üzrə aşağıdakı parametrlər üzrə statistik hesabatlar hazırlayır:
 8.2.1. səyyar xidmət sifarişlərinin sayı (üsul və növləri üzrə ayrı-ayrı);
 8.2.2. ödənişlərin məbləği;
 8.2.3. səyyar xidmət sifarişi təmin edilənlərin və təmin edilməyənlərin sayı;
-8.2.4. səyyar xidmət sifarişi təmin edilənlərdən məmnunluq anketini dolduran və doldurmayanların sayı; [^19]
-8.2.5. səyyar xidmət sifarişi təmin edilməyənlərlə bağlı səbəblərin və problemlərin sayı; [^20]
+8.2.4. səyyar xidmət sifarişi təmin edilənlərdən məmnunluq anketini dolduran və doldurmayanların sayı; [^2]
+8.2.5. səyyar xidmət sifarişi təmin edilməyənlərlə bağlı səbəblərin və problemlərin sayı; [^2]
 8.2.6. səyyar xidmət sifarişlərinin ayrı-ayrı xidmətlər üzrə sayı;
-8.2.7. müraciət edən şəxslərin sosial status bölgüsü (kənardan qulluğa və yardıma ehtiyacı olan əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar, sosial aksiya iştirakçıları və digər şəxslər) üzrə sayı;[^21]
+8.2.7. müraciət edən şəxslərin sosial status bölgüsü (kənardan qulluğa və yardıma ehtiyacı olan əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar, sosial aksiya iştirakçıları və digər şəxslər) üzrə sayı;[^2]
 8.2.8. xidmət keyfiyyətinin yüksəldilməsinə yönəlmiş digər parametrlər üzrə.
-9. Xüsusi nəqliyyat vasitələri ilə səyyar xidmətlərin təşkili və həyata keçirilməsi[^22]
-9.1. Bu Qaydaların 1.3.2-ci yarımbəndində nəzərdə tutulan səyyar xidmətlərin təşkili üçün Şöbə tərəfindən müvafiq regionların əhali sayı, iqlim və hava şəraiti, istifadəsinə xüsusi nəqliyyat vasitələri verilmiş mərkəzlərin təklifləri nəzərə alınmaqla qabaqcadan xidmətin həyata keçiriləcəyi yerlər və günlər müəyyənləşdirilir. Hər ilin dekabr ayı ərzində növbəti il üzrə fəaliyyət qrafiki təsdiqlənir və Dövlət Agentliyinin internet informasiya ehtiyatında ictimaiyyətə açıqlanır.[^23]
-9.2. Müvafiq avadanlıqlarla təchiz edilmiş xüsusi nəqliyyat vasitələri müəyyən olunmuş yerlərə yollanır və xidmətlərin birbaşa həyata keçirilməsi üçün nəzərdə tutulmuş məkanlarda yerləşdirilir. [^24]
+9. Xüsusi nəqliyyat vasitələri ilə səyyar xidmətlərin təşkili və həyata keçirilməsi[^2]
+9.1. Bu Qaydaların 1.3.2-ci yarımbəndində nəzərdə tutulan səyyar xidmətlərin təşkili üçün Şöbə tərəfindən müvafiq regionların əhali sayı, iqlim və hava şəraiti, istifadəsinə xüsusi nəqliyyat vasitələri verilmiş mərkəzlərin təklifləri nəzərə alınmaqla qabaqcadan xidmətin həyata keçiriləcəyi yerlər və günlər müəyyənləşdirilir. Hər ilin dekabr ayı ərzində növbəti il üzrə fəaliyyət qrafiki təsdiqlənir və Dövlət Agentliyinin internet informasiya ehtiyatında ictimaiyyətə açıqlanır.[^2]
+9.2. Müvafiq avadanlıqlarla təchiz edilmiş xüsusi nəqliyyat vasitələri müəyyən olunmuş yerlərə yollanır və xidmətlərin birbaşa həyata keçirilməsi üçün nəzərdə tutulmuş məkanlarda yerləşdirilir. [^2]
 9.3. Xidmətdə iştirak edəcək qrupun tərkibi və qrup rəhbəri (Dövlət Agentliyinin əməkdaşlarından biri) xidmət gününə ən azı 3 gün qalmış Şöbə tərəfindən hazırlanmış təqdimata əsasən Dövlət Agentliyinin sədrinin əmri ilə təsdiq edilir.
-9.4. Qrupun tərkibi aşağıdakı şəxslərdən formalaşdırılır: [^25]
+9.4. Qrupun tərkibi aşağıdakı şəxslərdən formalaşdırılır: [^2]
 9.4.1. Dövlət Agentliyinin əməkdaşları;
 9.4.2. müvafiq xidmətlər üzrə dövlət qurumlarının əməkdaşları;
 9.4.3. funksional yardımçı xidmətlərin əməkdaşları;
-9.4.4. texniki heyət (qrup rəhbərinə tabe olan - texniki rəhbər, sürücülər, İT əməkdaşları, təmizlik xidməti əməkdaşları). [^26]
-9.5. Xidmətlərin həyata keçirilməsi üçün qrup üzvləri xüsusi nəqliyyat vasitələrinin yerləşdiyi yerlərə ezam edilir və ya xidmət yerinə təhkim edilir. [^27]
-9.6. Xidmətə başlamadan azı üç gün əvvəl və xidmət dövründə Dövlət Agentliyinin İnformasiya təminatı şöbəsi tərəfindən ölkə və yerli kütləvi informasiya vasitələrində xidmətin həyata keçiriləcəyi yer, müddəti və göstəriləcək xidmətlər barədə əhaliyə ətraflı məlumat verilməsi təmin edilir.[^28]
-9.7. Xidmətə müraciət etmək istəyən şəxs şəxsiyyətini təsdiq edən sənədlə həmin yerə gəlməklə orada quraşdırılmış elektron növbə sistemi vasitəsilə qeydiyyatdan keçir (növbə götürür), avtobuslarda və digər səyyar xidmət vasitələrində yerləşdirilmiş xidmət yerinə yaxınlaşır və zəruri sənədləri aidiyyəti dövlət qurumunun nümayəndəsinə təqdim edir. [^29]
+9.4.4. texniki heyət (qrup rəhbərinə tabe olan - texniki rəhbər, sürücülər, İT əməkdaşları, təmizlik xidməti əməkdaşları). [^2]
+9.5. Xidmətlərin həyata keçirilməsi üçün qrup üzvləri xüsusi nəqliyyat vasitələrinin yerləşdiyi yerlərə ezam edilir və ya xidmət yerinə təhkim edilir. [^2]
+9.6. Xidmətə başlamadan azı üç gün əvvəl və xidmət dövründə Dövlət Agentliyinin İnformasiya təminatı şöbəsi tərəfindən ölkə və yerli kütləvi informasiya vasitələrində xidmətin həyata keçiriləcəyi yer, müddəti və göstəriləcək xidmətlər barədə əhaliyə ətraflı məlumat verilməsi təmin edilir.[^2]
+9.7. Xidmətə müraciət etmək istəyən şəxs şəxsiyyətini təsdiq edən sənədlə həmin yerə gəlməklə orada quraşdırılmış elektron növbə sistemi vasitəsilə qeydiyyatdan keçir (növbə götürür), avtobuslarda və digər səyyar xidmət vasitələrində yerləşdirilmiş xidmət yerinə yaxınlaşır və zəruri sənədləri aidiyyəti dövlət qurumunun nümayəndəsinə təqdim edir. [^2]
 9.8. Aidiyyəti dövlət qurumunun nümayəndəsi təqdim edilmiş sənədlərin qanunauyğunluğunu və tamlığını yoxlayaraq yerində xidmət göstərir.
-9.9. Əgər sənədin yerində verilməsi mümkün olmazsa sənədlər xidməti həyata keçirən müvafiq dövlət orqanının yerli qurumuna göndərilir və müraciət etmiş şəxs növbəti mərhələlər barədə ətraflı məlumatlandırılır. [^30]
-9.10. Xidmət (həftənin bazar günü, iş günü hesab edilməyən bayram günləri və ümumxalq hüzn günü istisna olmaqla) saat 10:00-da başlayır 18:00-da bitirir. Saat 14:00-dan 15:00-dək nahar fasiləsi müəyyən edilir. [^31]
-9.11. Xidmətin göstərilməsinə mane olan fövqəladə hallar baş verdikdə xidmətin göstərilməsi dayandırılır. [^32]
-9.12. Xidmət həyata keçirilərkən xidmət üçün müraciət edən şəxslərin sənədlərinin hazırlanması, vətəndaş axınının idarə olunması və digər texniki işlərin görülməsi üçün yerli əhalidən xidmət prosesinə könüllülər cəlb olunur. Xidmətə cəlb edilməmişdən qabaq qrup rəhbəri könüllülərlə görüş keçirir, onları təlimatlandırır. Xidmət zamanı fərqlənmiş könüllülər sertifikatla təltif olunurlar. [^33]
-9.13. Xüsusi nəqliyyat vasitələri ilə göstərilən xidmətlər qanunvericiliklə müəyyən edilmiş qaydada həyata keçirilir. [^34]
-9.14. Xidmət keyfiyyətinin müəyyən edilməsi üçün müraciət etmiş şəxslər arasında mütəmadi sorğular keçirilir. Sorğunun nəticələri Şöbəyə, sorğu mərkəzlərin istifadəsində olan xüsusi nəqliyyat vasitələrində həyata keçirilirsə həmin mərkəzlərə təqdim edilir. Nəticələr müvafiq mərkəz və Şöbə tərəfindən Dövlət Agentliyinin rəy sorğusu sisteminə daxil edilir.[^35]
-10. Xüsusi nəqliyyat vasitələri ilə həyata keçirilən səyyar xidmətin qrup üzvlərinin vəzifələri[^36]
-10.1. Qrup rəhbəri: [^37]
+9.9. Əgər sənədin yerində verilməsi mümkün olmazsa sənədlər xidməti həyata keçirən müvafiq dövlət orqanının yerli qurumuna göndərilir və müraciət etmiş şəxs növbəti mərhələlər barədə ətraflı məlumatlandırılır. [^2]
+9.10. Xidmət (həftənin bazar günü, iş günü hesab edilməyən bayram günləri və ümumxalq hüzn günü istisna olmaqla) saat 10:00-da başlayır 18:00-da bitirir. Saat 14:00-dan 15:00-dək nahar fasiləsi müəyyən edilir. [^2]
+9.11. Xidmətin göstərilməsinə mane olan fövqəladə hallar baş verdikdə xidmətin göstərilməsi dayandırılır. [^2]
+9.12. Xidmət həyata keçirilərkən xidmət üçün müraciət edən şəxslərin sənədlərinin hazırlanması, vətəndaş axınının idarə olunması və digər texniki işlərin görülməsi üçün yerli əhalidən xidmət prosesinə könüllülər cəlb olunur. Xidmətə cəlb edilməmişdən qabaq qrup rəhbəri könüllülərlə görüş keçirir, onları təlimatlandırır. Xidmət zamanı fərqlənmiş könüllülər sertifikatla təltif olunurlar. [^2]
+9.13. Xüsusi nəqliyyat vasitələri ilə göstərilən xidmətlər qanunvericiliklə müəyyən edilmiş qaydada həyata keçirilir. [^2]
+9.14. Xidmət keyfiyyətinin müəyyən edilməsi üçün müraciət etmiş şəxslər arasında mütəmadi sorğular keçirilir. Sorğunun nəticələri Şöbəyə, sorğu mərkəzlərin istifadəsində olan xüsusi nəqliyyat vasitələrində həyata keçirilirsə həmin mərkəzlərə təqdim edilir. Nəticələr müvafiq mərkəz və Şöbə tərəfindən Dövlət Agentliyinin rəy sorğusu sisteminə daxil edilir.[^2]
+10. Xüsusi nəqliyyat vasitələri ilə həyata keçirilən səyyar xidmətin qrup üzvlərinin vəzifələri[^2]
+10.1. Qrup rəhbəri: [^2]
 10.1.1. qrup üzvləri ilə əlaqə saxlayır, onlara lazımi tapşırıqlar və məlumatlar verir;
 10.1.2. qrup üzvləri üçün ezam müddəti ərzində yaşayış yerinin təmin edilməsi üçün tədbirlər görür;
 10.1.3. xidmətlə bağlı müvafiq ərazi üzrə yerli icra hakimiyyəti orqanının məsul şəxsi ilə əlaqə saxlayır;
@@ -266,10 +260,10 @@ Qaydaları[^4]
 10.1.6. sənədlərin icra müddətinə nəzarət edir;
 10.1.7. müraciət etmiş şəxsləri qəbul edir;
 10.1.8. xidmət dövründə yaranmış problemlər barədə Şöbəyə məlumat verir;
-10.1.9. hesabatların (gündəlik və xidmət sonunda ümumi) hazırlanaraq Şöbəyə və xidmət mərkəzin istifadəsində olan xüsusi nəqliyyat vasitəsində həyata keçirilirsə eyni zamanda mərkəzin direktoruna elektron qaydada göndərilməsini təmin edir;[^38]
+10.1.9. hesabatların (gündəlik və xidmət sonunda ümumi) hazırlanaraq Şöbəyə və xidmət mərkəzin istifadəsində olan xüsusi nəqliyyat vasitəsində həyata keçirilirsə eyni zamanda mərkəzin direktoruna elektron qaydada göndərilməsini təmin edir;[^2]
 10.1.10. əməkdaşlar arasında əlaqələndirməni təmin etmək məqsədilə tədbirlər görür;
-10.1.11. müvafiq qrup üzvlərinə maddi-texniki təchizat və digər ləvazimatın xidmətə yararlığı aktını (5 nömrəli əlavəyə uyğun) imzaladır;[^39]
-10.1.12. xüsusi nəqliyyat vasitəsinin müəyyən edilmiş yerdə yerləşdirilməsini təmin edir; [^40]
+10.1.11. müvafiq qrup üzvlərinə maddi-texniki təchizat və digər ləvazimatın xidmətə yararlığı aktını (5 nömrəli əlavəyə uyğun) imzaladır;[^2]
+10.1.12. xüsusi nəqliyyat vasitəsinin müəyyən edilmiş yerdə yerləşdirilməsini təmin edir; [^2]
 10.1.13. xidmət üçün nəzərdə tutulmuş avadanlıqların xidmətə yararlı formada qurulmasına nəzarət edir;
 10.1.14. xüsusi nəqliyyat vasitəsi və digər qurğulara elektrik enerjisinin verilməsini təşkil edir;
 10.1.15. internetin, optik kabelin və digər əlaqə xətlərinin çəkilməsinə nəzarəti həyata keçirir;
@@ -279,7 +273,7 @@ Qaydaları[^4]
 10.1.19. xidmətin təşkili ilə bağlı yaranmış texniki problemlər barədə Şöbəyə məlumat verir;
 10.1.20. xidmət yerində əməyin mühafizəsi ilə bağlı tədbirlər görür;
 10.1.21. xidmətin həyata keçirilməsindən irəli gələn digər tədbirlər görür.
-10.2. Texniki rəhbər: [^41]
+10.2. Texniki rəhbər: [^2]
 10.2.1. səyyar avtobusun müəyyən edilmiş yerdə yerləşdirilməsini təmin edir;
 10.2.2. xidmət üçün nəzərdə tutulmuş avadanlıqların xidmətə yararlı formada qurulmasına nəzarət edir;
 10.2.3. səyyar avtobusa və digər qurğulara elektrik enerjisinin verilməsini təşkil edir;
@@ -300,7 +294,7 @@ Qaydaları[^4]
 10.3.7. zərurət yaranarsa qrup rəhbərinin göstərişi əsasında əlavə işlər görürlər.
 10.4. Xidmət keyfiyyətinin yüksəldilməsi üçün qrup üzvləri müxtəlif təlimlərə (səyyar xidmətlərin hüquqi əsasları, etik-davranış, ünsiyyət texnikası və s.) cəlb edilirlər.
  | “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” və “ASAN Kommunal” mərkəzlərində göstərilən xidmətlərin səyyar formada göstərilməsinin təşkili Qaydaları”na 1 nömrəli Əlavə
-Səyyar xidmət müqaviləsinin nümunəvi forması [^42] Səyyar xidmət MÜQAVİLƏSİ №___
+Səyyar xidmət müqaviləsinin nümunəvi forması [^2] Səyyar xidmət MÜQAVİLƏSİ №___
 İmzalandığı yer:____________ |  | “___”_______ ___ 201___ il
 Nizamnamə əsasında fəaliyyət göstərən “İnnovasiyalar Mərkəzi” MMC, onun direktoru (və ya vəkalətli nümayəndəsi)______________________________________________________________şəxsində (bundan sonra – “İcraçı”) bir tərəfdən və___________________________________________ şəxsində (bundan sonra – “Sifarişçi”) digər tərəfdən (birlikdə “İcraçı” və “Sifarişçi” “Tərəflər” adlandırılacaq) aşağıdakılar barədə razılığa gələrək bu müqaviləni imzaladılar:
 1. Müqavilənin predmeti
@@ -408,45 +402,5 @@ Sifarişçi tərəfindən doldurulmuş məmnunluq anketi zərfə qoyulur və Ş�
 Əvvəlki redaksiyada deyilirdi:
 Səyyar xidmət müqaviləsinin nümunəvi forması Səyyar xidmət MÜQAVİLƏSİ №___ Bakı şəhəri, “___”___________ 201__ il Nizamnamə əsasında fəaliyyət göstərən “İnnovasiyalar Mərkəzi” MMC, onun direktoru (və ya vəkalətli nümayəndəsi)_____________________________________________________________________şəxsində (bundan sonra – “İcraçı”) bir tərəfdən və _________________________________________________şəxsində (bundan sonra – “Sifarişçi”) digər tərəfdən (birlikdə “İcraçı” və “Sifarişçi” “Tərəflər” adlandırılacaq) aşağıdakılar barədə razılığa gələrək bu müqaviləni imzaladılar: 1. Müqavilənin predmeti Sifarişçi sifariş edir, İcraçı isə hazırkı müqavilədə göstərilmiş şərtlərlə _______________________________________________________________________________________xidməti üzrə, _______________________________________________________________________________________________________ ____________________________________________________________________________________üzərinə götürür. 2. Müqavilənin müddəti Müqavilə Sifarişçi tərəfindən imzalandığı gündən qüvvəyə minir və müqavilədə nəzərdə tutulan xidmətin icrası başa çatanadək qüvvədədir. 3. İcraçıya ödənilən xidmət haqqı və dövlət rüsumunun məbləği, ödənilməsi qaydası. 3.1. İcraçıya ödəniləcək məbləğlər: 3.1.1. dövlət rüsumu ____ (yazı ilə:__________________________________________________________) manat; 3.1.2. müvafiq xidmət üzrə xidmət haqqı və (və ya) haqq ______________________________________ (yazı ilə:_____________________________________________________________________________________) manat; 3.1.3. səyyar xidmət üzrə xidmət haqqı (əlavə ödəniş)______________________________________________ (yazı ilə:____________________________________________________________________________________) manat; 3.1.4. digər ödənişlər _____ (yazı ilə:________________________________________________________ ) manat. 3.2. Bu Müqavilə ilə nəzərdə tutulmuş ödənişlər müqavilə imzalanadək İcraçıya ödənilir. Qeyd: rüsum və ya xidmət haqqı (digər ödənişlər) nəzərdə tutulmadığı halda “yazı ilə” hissədə “yoxdur” sözü yazılmalıdır. 4. Tərəflərin hüquq və vəzifələri 4.1. Sifarişçi: - bu müqavilənin icrası ilə əlaqədar zəruri olan bütün sənədləri və məlumatları icraçıya verməyi; - icraçının işinin bu müqavilənin şərtlərinə uyğun olan nəticələrini qəbul etməyi; - müvafiq xidmət üzrə ödənişləri bu müqavilənin 3-cü hissəsində nəzərdə tutulmuş qaydada ödəməyi öhdəsinə götürür. 4.2. Sifarişçi işin vaxtında və keyfiyyətlə yerinə yetirilməsini tələb etmək hüququna malikdir. 4.3. İcraçı: - hazırkı müqavilənin 1-ci hissəsində göstərilmiş işləri Sifarişçinin tapşırığına uyğun olaraq tam keyfiyyətlə və vaxtında yerinə yetirilməsini; - bu tapşırığın icrası ilə əlaqədar digər şəxslərin müstəsna hüquqlarını pozmamağı öz üzərinə götürür. 4.4. İcraçı: - zərurət olduğu hallarda tapşırığının icrasına üçüncü şəxsləri cəlb etmək; - gördüyü əlavə işlərin haqqının ödənilməsini tələb etmək hüququna malikdir. 4.5. Tərəflərdən hər biri hazırkı Müqavilə bağlanarkən və bu Müqavilədən irəli gələn öhdəliklərin yerinə yetirilməsi zamanı onlara məlum olmuş məxfi informasiyanı heç bir vəchlə yaymamaq barədə öz üzərilərinə öhdəlik götürürlər. 5. Tərəflərin məsuliyyəti 5.1. Bu Müqavilənin şərtlərinin pozulması və ya yerinə yetirilməməsi nəticəsində tərəflər bir-birinə vurduqları zərərə görə hüquqi məsuliyyət daşıyırlar. 5.2. Ziyanın məbləği Tərəflərin razılığı əsasında müəyyənləşdirilir. Bu mümkün olmadıqda, ziyanın məbləği müstəqil auditor tərəfindən müəyyənləşdirilir. 6. Müqavilənin şərtlərinin dəyişdirilməsi, müqaviləyə xitam verilməsi 6.1. Müqavilənin şərtlərinin dəyişdirilməsi Tərəflərin razılığı ilə baş verir və bu barədə onlar arasında müvafiq müqavilə imzalanır. 6.2. Müqaviləyə aşağıdakı hallarda xitam verilir: 6.2.1. Tərəflər öz öhdəliklərini yerinə yetirmədikdə; 6.2.2. Tərəflər Müqaviləyə xitam verilməsi barədə razılıq əldə etdikdə; 6.2.3. Fors Major hadisəsi baş verdikdə. 7. Fors major 7.1. Fors Major dedikdə Tərəflərin iradəsindən asılı olmayaraq baş verən və inkişaf edən, onların və ya onlardan birinin Müqavilə üzrə öz öhdəliklərinin yerinə yetirilməsini qeyri-mümkün edən aşağıdakı hadisə və hallar nəzərdə tutulur: 7.1.1. hərbi akt, hərbi müdaxilə, silahlı münaqişə, embarqo, terror aktı, hərbi vəziyyətin elan olunması, birgə fəaliyyətin davam etdirilməsinə mane olan dövlət orqanının qərarı və s. bu kimi hadisələr; 7.1.2. təbii qəzalar (ildırım, zəlzələ, yer sürüşməsi, sunami, daşqın və s.); 7.1.3. texnogen qəzalar (yanğın, partlayış, kimyəvi zəhərlənmə və s.). 7.2. Müqavilə üzrə öhdəliklərin həyata keçirilməsi ilə bağlı Tərəflərin hüquqi münasibətlərdə olduqları şəxslərin hərəkətləri Fors Major hesab edilmir. 7.3. Fors Major hadisəsinə məruz qalan Tərəf digər Tərəfi Fors Major hadisəsi baş verdikdən 5 (beş) iş günü müddətində yazılı surətdə xəbərdar edir. 7.4. Fors Major hadisəsi 1 (bir) aydan çox davam etdikdə 6.2.3-cü bəndə uyğun olaraq Müqaviləyə xitam verilir. 7.5. Fors Major hadisəsi dövründə Tərəflər Müqavilə üzrə öhdəliklərin yerinə yetirilməməsi və ya lazımınca yerinə yetirilməməsinə görə məsuliyyət daşımır. 8. Xüsusi şərtlər 8.1. İcraçı bu Müqavilədə göstərilmiş xidmət üzrə öhdəliklərini yerinə yetirmədən müqaviləyə xitam verdiyi halda Sifarişçidən aldığı ödənişləri geri qaytarır. 8.2. Sifarişçi xidmət yerinə yetirilənədək müqaviləyə xitam verdiyi halda, İcraçıya ödənilmiş səyyar xidmət üzrə xidmət haqqı geri qaytarılmır. Bu vaxt Sifarişçi xidmətin icrası ilə bağlı çəkilmiş xərcləri ödəməlidir. 8.3. Xidmətin icrası ilə bağlı Sifarişçi tərəfindən İcraçıya sənədlərin təqdim edilməsi, habelə xidmətin icrası nəticəsində əldə olunanların Sifariş verənə verilməsi Tərəflər arasında imzalanan səyyar xidmət üzrə sənədlərin təhvil-təslim aktı ilə rəsmiləşdirilir. 9. Mübahisələrin həlli 9.1. Müqavilənin yerinə yetirilməsi prosesində yaranmış mübahisələr danışıqlar yolu ilə həll edilir. 9.2. Mübahisələri danışıqlar yolu ilə həll etmək mümkün olmadıqda, onlar məhkəmə qaydasında həll olunur. 10. Yekun müddəalar 10.1. Bu Müqavilə Azərbaycan Respublikasının qanunvericiliyi ilə tənzimlənir və onun əsasında tərtib olunmuşdur. 10.2. Bu Müqavilə Azərbaycan dilində eyni hüquqi qüvvəyə malik olan 2 (iki) nüsxədə tərtib olunur. Nüsxələrin biri Sifarişçiyə təqdim edilir, digər nüsxəsi isə İcraçıda qalır. 10.3. Bu Müqavilə 3 (üç) səhifədən ibarətdir. TƏRƏFLƏRİN REKVİZİTLƏRİ: İcraçı: Sifarişçi: _________________ _________________ M.Y. M.Y.
 
-[^1]: (note text missing in the source)
+[^1]: 20 noyabr 2017-ci il 170102500044 nömrəli Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201711200044, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 noyabr 2017-ci il) ilə qərarın adından “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin “Çağrı” mərkəzinin fəaliyyətinin təşkili Qaydaları”nda dəyişikliklər edilməsi və“ sözləri çıxarılmışdır və “ASAN xidmət” sözlərindən sonra “və “ASAN Kommunal” sözləri əlavə edilmişdir.
 [^2]: (note text missing in the source)
-[^3]: (note text missing in the source)
-[^4]: (note text missing in the source)
-[^5]: (note text missing in the source)
-[^6]: (note text missing in the source)
-[^7]: (note text missing in the source)
-[^8]: (note text missing in the source)
-[^9]: (note text missing in the source)
-[^10]: (note text missing in the source)
-[^11]: (note text missing in the source)
-[^12]: (note text missing in the source)
-[^13]: (note text missing in the source)
-[^14]: (note text missing in the source)
-[^15]: (note text missing in the source)
-[^16]: (note text missing in the source)
-[^17]: (note text missing in the source)
-[^18]: (note text missing in the source)
-[^19]: (note text missing in the source)
-[^20]: (note text missing in the source)
-[^21]: (note text missing in the source)
-[^22]: (note text missing in the source)
-[^23]: (note text missing in the source)
-[^24]: (note text missing in the source)
-[^25]: (note text missing in the source)
-[^26]: (note text missing in the source)
-[^27]: (note text missing in the source)
-[^28]: (note text missing in the source)
-[^29]: (note text missing in the source)
-[^30]: (note text missing in the source)
-[^31]: (note text missing in the source)
-[^32]: (note text missing in the source)
-[^33]: (note text missing in the source)
-[^34]: (note text missing in the source)
-[^35]: (note text missing in the source)
-[^36]: (note text missing in the source)
-[^37]: (note text missing in the source)
-[^38]: (note text missing in the source)
-[^39]: (note text missing in the source)
-[^40]: (note text missing in the source)
-[^41]: (note text missing in the source)
-[^42]: (note text missing in the source)
