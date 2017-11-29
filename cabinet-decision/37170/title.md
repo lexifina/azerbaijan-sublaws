@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 8 may tarixli 82 nömrəli qərarı ilə təsdiq edilmiş “Balıqçılıq və ovçuluq təsərrüfatlarının ehtiyacları üçün su obyektlərindən istifadə Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Su Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 30 iyun tarixli 759-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının 1997-ci il 26 dekabr tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikası Su Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 mart tarixli 685 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 5 sentyabr tarixli 1587 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 8 may tarixli 82 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 5, maddə 363; 2004, № 9, maddə 745; 2014, № 11, maddə 1509) ilə təsdiq edilmiş “Balıqçılıq və ovçuluq təsərrüfatlarının ehtiyacları üçün su obyektlərindən istifadə Qaydaları”nın 5-ci hissəsinin səkkizinci abzasında “pullu” sözü “ödənişli” sözü ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 27 noyabr 2017-ci il
+№ 516
