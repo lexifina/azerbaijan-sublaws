@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər hüquq bərabərliyinə və qarşılıqlı mənfəətə əsaslanaraq hər iki dövlətin vətəndaşlarını hər iki dövlətin xalqlarının iqtisadi sahədəki nailiyyətləri, sosial inkişafı, mədəni nailiyyətləri, təbii görməli məkanları, tarixi abidələri və milli ənənələri ilə tanış etmək məqsədilə Tərəflərin dövlətlərinin qanunvericiliklərinə və iştirakçısı olduqları beynəlxalq müqavilələrə uyğun olaraq turizm sahəsində əməkdaşlığın inkişafına kömək edəcəklər.
