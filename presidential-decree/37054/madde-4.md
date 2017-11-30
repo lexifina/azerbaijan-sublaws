@@ -1,0 +1,2 @@
+Maddə 4
+Tərəflər mədəni əməkdaşlıq üzrə razılaşdırılmış ikitərəfli plan və proqramlar əsasında bədii kollektivlərinin və ifaçılarının qastrollarını təşkil etməyə, Milli Kitabxana fondlarını zənginləşdirmək məqsədi ilə ölkələrində buraxılan çap və elektron nəşrlərin qarşılıqlı mübadiləsinə, kitabxanalararası abonement sisteminin yaradılmasına, elektron kataloq və elektron kitabxanalardan sərbəst istifadə olunmasına, həmçinin bədii sərgi və muzey eksponatları mübadilələrinin aparılmasına hazır olduqlarını ifadə edirlər.

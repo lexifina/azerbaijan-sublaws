@@ -1,0 +1,2 @@
+Maddə 2
+Tərəflər Azərbaycan və türkmən xalqlarının mənəvi ünsiyyətində mədəniyyətin rolunun artırılmasının mühümlüyünü nəzərə alaraq, hər iki milli mədəniyyətin özünəməxsusluğuna hörmət və ümumbəşəri mədəni irsin zənginləşdirilməsi əsasında mədəniyyət təsisatları arasında əməkdaşlığı genişləndirməyə, həmçinin hər iki ölkənin mədəniyyət sahəsində çalışan ziyalıları arasında yaradıcılıq əlaqələrinin inkişafına kömək göstərməyə çalışacaqlar.
