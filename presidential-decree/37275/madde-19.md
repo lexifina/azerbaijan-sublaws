@@ -1,0 +1,2 @@
+Maddə 19
+Tərəflər bu Sazişdən irəli gələn əməkdaşlıq layihələrinə rəsmi olaraq cəlb olunmuş iştirakçıların gəlişi, qalması və gedişi üçün lazım olan bütün imkanları təmin edirlər. Qəbul edən ölkədə qüvvədə olan miqrasiya, vergi, gömrük, sanitariya və milli təhlükəsizlik qaydaları bu iştirakçılara tətbiq olunur və öz funksiyalarına aid olmayan hər hansı digər fəaliyyətlərdə bu sahədə səlahiyyətli hakimiyyət orqanlarının əvvəlcədən icazəsi olmadan iştirak edə bilmirlər. İştirakçılar qəbul edən ölkəni onun qanun və qaydalarına uyğun şəkildə tərk edirlər.
