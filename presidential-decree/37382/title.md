@@ -1,0 +1,16 @@
+“Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 17 noyabr tarixli 867-VQD nömrəli Qanununun tətbiqi və “Reklam haqqında” Azərbaycan Respublikasının 2015-ci il 15 may tarixli 1281-IVQ nömrəli Qanununun tətbiqi və “Reklam haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 24 noyabr tarixli 644 nömrəli Fərmanının ləğvi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 iyul tarixli 554 nömrəli Fərmanında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 17 noyabr tarixli 867-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını iki ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə üç ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. “Reklam haqqında” Azərbaycan Respublikasının 2015-ci il 15 may tarixli 1281-IVQ nömrəli Qanununun tətbiqi və “Reklam haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 24 noyabr tarixli 644 nömrəli Fərmanının ləğvi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 14 iyul tarixli 554 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 7, maddə 822; 2016, № 8, maddə 1384, № 11, maddə 1821, № 12, maddə 2062; 2017, № 3, maddə 354, № 7, maddə 1378) aşağıdakı dəyişikliklər edilsin:
+2.1. 2.1-ci bənddə “26.3-cü, 34.2-ci və 37.0.3-cü maddələrində” sözləri “26.2-2.2-ci, 26.2-3-cü maddələrində, 26.3-cü və 34.2-ci maddələrində ikinci halda, 35.3-cü maddəsinin birinci cümləsində və 37.0.3-cü maddəsində” sözləri ilə əvəz edilsin;
+2.2. 2.4-cü bəndə “cümlələrində,” sözündən sonra “26.2-2.2-ci, 26.2-3-cü,” sözləri əlavə edilsin.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Reklam haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 15 dekabr 2017-ci il
+№ 1727
