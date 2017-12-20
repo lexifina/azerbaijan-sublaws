@@ -1,0 +1,7 @@
+“Azərbaycan Respublikasının şəhər və qəsəbələrinin yaşıllıq ərazilərinin (ağac, kol, gül-çiçək və ot bitkiləri ilə əhatə olunan torpaq sahələri ayrı-ayrılıqda göstərilməklə) sərhədlərinin qrafik təsvirini (müvafiq döngə nöqtələri və onların koordinatları) əks etdirən xəritələrin kağız üzərində və elektron formada (ArcGİS proqramında mdb formatda, gücləndirilmiş elektron imzalı)” təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Tikinti fəaliyyəti həyata keçirilərkən yaşıllıqların mühafizəsi və sürüşmə zonalarında təhlükəsizliyin təmin olunması sahəsində əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 1 dekabr tarixli 1136 nömrəli Fərmanının 1-ci hissəsinin icrası və Azərbaycan Respublikasının şəhərlərində və rayon inzibati ərazi vahidlərinin mərkəzi olan qəsəbələrində tikinti aparılması üçün yararlı olan torpaq sahələrinin müəyyən edilməsi məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Azərbaycan Respublikasının şəhər və qəsəbələrinin yaşıllıq ərazilərinin (ağac, kol, gül-çiçək və ot bitkiləri ilə əhatə olunan torpaq sahələri ayrı-ayrılıqda göstərilməklə) sərhədlərinin qrafik təsvirini (müvafiq döngə nöqtələri və onların koordinatları) əks etdirən xəritələr kağız üzərində və elektron formada (ArcGİS proqramında mdb formatda, gücləndirilmiş elektron imzalı)” təsdiq edilsin (əlavə olunur).
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 18 dekabr 2017-ci il
+№ 566
