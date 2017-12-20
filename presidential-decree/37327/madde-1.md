@@ -1,0 +1,4 @@
+Maddə 1
+Hüquqi əsas
+1. Tərəflər məlumat mübadiləsini və vergi tələblərinin alınmasında qarşılıqlı inzibati yardımı 2010-cu il Protokolu ilə düzəlişlər edilmiş 1988-ci il 25 yanvar tarixli “Vergi məsələləri üzrə qarşılıqlı inzibati yardım haqqında Konvensiya” (bundan sonra “Çoxtərəfli Konvensiya”) və 2004-cü il 2 aprel tarixli “Azərbaycan Respublikası Hökuməti ilə Litva Respublikası Hökuməti arasında gəlirlərə və əmlaka görə vergilərə münasibətdə ikiqat vergitutmanın aradan qaldırılması və vergitutmadan yayınmanın qarşısının alınması haqqında Konvensiyamın (bundan sonra “Konvensiya”) 27-ci maddəsi əsasında bu Anlaşma Memorandumunda müəyyən edilmiş prosedurlara uyğun həyata keçirirlər.
+2. Bu Anlaşma Memorandumu ilə əhatə olunmayan məsələlər Çoxtərəfli Konvensiyanın müddəaları və Konvensiya ilə tənzimlənəcəkdir.

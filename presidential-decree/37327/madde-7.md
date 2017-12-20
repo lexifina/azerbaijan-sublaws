@@ -1,0 +1,9 @@
+Maddə 7
+Eynivaxtlı vergi yoxlamaları
+1. Məlumat mübadiləsində səmərəliliyin daha da artırılması və vergilərin ödənilməməsi və ya vergidən yayınma halları ilə daha effektiv mübarizə aparmaq məqsədi ilə Tərəflər hər iki Tərəfin dövlətində fəaliyyət göstərən seçilmiş vergi ödəyicisinin və ya vergi ödəyiciləri qrupunun eynivaxtlı vergi yoxlamalarını apara bilərlər.
+2. Eynivaxtlı vergi yoxlamaları, hər hansı bir şəxsin və ya şəxslərin vergi məsələsi Tərəflərdə ortaq və ya aidiyyəti maraq doğurması, eyni vaxtda vergi yoxlamalarının yalnız bir Tərəfin apardığı yoxlamadan daha səmərəli hesab edilməsi, əldə edilən istənilən müvafiq məlumatların Tərəflər arasında mübadilə edilməsi məqsədi ilə hər birinin öz dövlətinin ərazisində eyni vaxtda yoxlamaların keçirilməsinə dair Tərəflər arasında olan razılaşmanı bildirir.
+3. Eynivaxtlı yoxlamanın keçirilməsi üçün sorğu müraciət edən Tərəf tərəfindən eynivaxtlı yoxlamanın keçirilməsinin məqsədəuyğunluğu əsaslandırılan və işin təsviri verilən rəsmi məktubla müraciət edilir. Sorğu edilən Tərəf sorğu barədə mümkün qədər qısa müddətdə, lakin sorğunu aldıqdan 30 gündən gec olmayan müddətdə sorğu ilə bağlı qərar qəbul edir.
+4. Əgər sorğu edilən Tərəf müraciət edən Tərəfin eynivaxtlı vergi yoxlamalarının keçirilməsi ilə bağlı təklifini qəbul edərsə, bu halda o, müraciət edən Tərəfi bu qərarı barədə yazılı formada məlumatlandırır və müraciət edən Tərəf razılıq məktubunu aldıqdan sonra yoxlanılacaq şəxslər və hallar, eləcə də yoxlamanın müddəti əlavə rəsmi yazışmalarla Tərəflər arasında razılaşdırılır.
+5. Sorğu edilən Tərəf sorğunu məqsədəuyğun hesab etmədiyi təqdirdə, sorğunu rədd edə bilər. O, yoxlamalarla bağlı inzibati işlərin qeyri-mütənasib xərclərə səbəb olduğunu və həmin Tərəfə sərfəli olmadığını müəyyən edərsə, yoxlamaların başlanılmasından sonra da ondan imtina edə bilər.
+Fəsil III
+VERGİ TƏLƏBLƏRİNİN ALINMASI
