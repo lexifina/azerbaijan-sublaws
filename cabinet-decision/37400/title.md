@@ -1,0 +1,7 @@
+“Ölçmələrin vəhdətinin təmin edilməsi haqqında” Azərbaycan Respublikasının 2013-cü il 13 iyun tarixli 686-IVQ nömrəli Qanununun tətbiqi ilə bağlı bəzi normativ hüquqi aktların təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 9 iyun tarixli 187 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin 2016-cı il 27 aprel tarixli 1993 nömrəli Sərəncamı ilə təsdiq edilmiş “Açıq hökumətin təşviqinə dair 2016-2018-ci illər üçün Milli Fəaliyyət Planı”nın 1.4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 9 iyun tarixli 187 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 741) ilə təsdiq edilmiş 7 nömrəli əlavə - “Standart nümunələrin və ya ölçmə vasitələrinin tipinin təsdiqi məqsədi ilə sınaqların keçirilməsi, standart nümunələrin və ya ölçmə vasitələrinin tipinin təsdiqi, bu barədə sertifikatın verilməsi, ölçmə vasitələrinin yoxlamalararası intervalının müəyyən edilməsi və dəyişdirilməsi qaydası, standart nümunələrin və ölçmə vasitələrinin tipini təsdiq edən nişanlara dair tələblər və həmin nişanların vurulma Qaydası”nın 1.4.6-cı yarımbəndi ləğv edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 21 dekabr 2017-ci il
+№ 581
