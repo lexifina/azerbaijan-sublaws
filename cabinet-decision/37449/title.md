@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 2 sentyabr tarixli 156 nömrəli qərarı ilə təsdiq edilmiş “Borcların icra qeydləri əsasında mübahisəsiz qaydada alınmasına əsas olan sənədlərin Siyahısı”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“İpoteka haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 2 oktyabr tarixli 794-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 17 oktyabr tarixli 3301 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 2 sentyabr tarixli 156 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 9, maddə 682; 2002, № 3, maddə 145; 2003, № 6, maddə 342; 2005, № 8, maddə 782; 2006, № 10, maddə 903; 2008, № 2, maddə 106; 2010, № 3, maddə 264, № 12, maddə 1123; 2014, № 10, maddə 1315; 2016, № 9, maddə 1585) ilə təsdiq edilmiş “Borcların icra qeydləri əsasında mübahisəsiz qaydada alınmasına əsas olan sənədlərin Siyahısı”nın 1-1-ci hissəsinin “a” abzasında “qeydiyyatını” sözü “dövlət qeydiyyatını” sözləri ilə, “qeydə (qeydiyyata)” sözləri isə “dövlət qeydiyyatına” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 26 dekabr 2017-ci il
+№ 599
