@@ -1,0 +1,9 @@
+“İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının 2017-ci il 30 iyun tarixli 765-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 5 avqust tarixli 1569 nömrəli Fərmanının icrası ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarının ləğv edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 31 may tarixli 675-VQD nömrəli Qanununun tətbiqi barədə” 2017-ci il 13 iyun tarixli 2980 nömrəli Sərəncamının 1.2-ci bəndinin və “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının 2017-ci il 30 iyun tarixli 765-VQ nömrəli Qanununun tətbiqi barədə” 2017-ci il 5 avqust tarixli 1569 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “İşsizlik müavinətinin hesablanması və ödənilməsi Qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 22 yanvar tarixli 12 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 1, maddə 90; 2011, № 5, maddə 449; 2017, № 4, maddə 620, № 5, maddə 999) ləğv edilsin.
+2. “İşsizlik müavinətlərinin maliyyələşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 4 may tarixli 76 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 5, maddə 313; 2004, № 9, maddə 750; 2008, № 2, maddə 130; 2011, № 2, maddə 157, № 5, maddə 449; 2012, № 2, maddə 179; 2014, № 6, maddə 747; 2016, № 7, maddə 1339, № 11, maddə 1976; 2017, № 3, maddə 500) ləğv edilsin.
+3. Bu qərar 2018-ci il yanvarın 1-dən qüvvəyə minir.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 28 dekabr 2017-ci il
+№ 608
