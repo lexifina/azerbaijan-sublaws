@@ -2,7 +2,7 @@ AZƏRBAYCAN RESPUBLİKASI MALİYYƏ NAZİRLİYİNİN KOLLEGİYASI
 QƏRAR
 № Q-10
 Bakı şəhəri “ 30 ” yanvar 2015-ci il
-Yaşıl Kart Sistemi çərçivəsində fəaliyyət göstərmək istəyən sığortaçıların İcbari Sığorta Bürosu tərəfindən formalaşdırılan cari öhdəliklər ehtiyatı ilə bağlı hesaba ödədikləri birdəfəlik pul vəsaitinin məbləğinin və Yaşıl Kart Sistemi çərçivəsində fəaliyyət göstərmək hüququ olan sığortaçılar tərəfindən bu sistem üzrə tətbiq ediləcək sığorta haqlarının müəyyən edilməsi haqqında
+Yaşıl Kart Sistemi çərçivəsində fəaliyyət göstərmək istəyən sığortaçıların İcbari Sığorta Bürosu tərəfindən formalaşdırılan cari öhdəliklər ehtiyatı ilə bağlı hesaba ödədikləri birdəfəlik pul vəsaitinin məbləğinin və Yaşıl Kart Sistemi çərçivəsində fəaliyyət göstərmək hüququ olan sığortaçılar tərəfindən bu sistem üzrə tətbiq ediləcək sığorta haqlarının müəyyən edilməsi haqqında[^1]
 “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2014-cü il 28 noyabr tarixli 1113-IVQD nömrəli Qanununun tətbiqi və “İcbari sığortalar haqqında” Azərbaycan Respublikasının 2011-ci il 24 iyun tarixli 165-IVQ nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 500 nömrəli Fərmanında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 22 dekabr tarixli 415 nömrəli Fərmanının 2-ci hissəsinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
 QƏRARA ALIR:
 1. “İcbari Sığortalar haqqında” Azərbaycan Respublikası Qanununun 63-4.3-cü maddəsində nəzərdə tutulmuş, Yaşıl Kart Sistemi çərçivəsində fəaliyyət göstərmək istəyən sığortaçıların İcbari Sığorta Bürosu tərəfindən formalaşdırılan cari öhdəliklər ehtiyatı ilə bağlı hesaba ödənilən birdəfəlik pul vəsaitinin məbləği 10 000 (on min) manat müəyyən edilsin.
@@ -87,3 +87,8 @@ S.n. | Avtomqliyyat vasitəsinin növü | Yaşıl Kart müqaviləsinin müddəti
 4. | Motosikletlər və motorollerlər | 100 | 70 | 50 | 30
 5. | Qoşqular və yarımqoşqular | 120 | 80 | 60 | 35
 6. | Traktorlar, yol-tikinti işlərində, meşə və kənd təsərrüfatında istifadə olunan avtonəqliyyat vasitələri | 250 | 180 | 110 | 60
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 dekabr 2017-ci il tarixli Q-16 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712290016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 yanvar 2018-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: . 29 dekabr 2017-ci il tarixli Q-16 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712290016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 yanvar 2018-ci il) ilə ləğv edilmişdir.

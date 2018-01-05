@@ -19,7 +19,7 @@ QƏRARA ALIR:
 3.9. İşlərin aparılmasi xərcləri haqqında hesabat (rüblük və illik) – Forma № 19 (11 nömrəli əlavə);
 3.10. Sığorta nəzarətinin həyata keçirilməsinin əlavə maliyyələşdirilməsi üzrə məcburi ayırmalar haqqında hesabat (rüblük və illik) – Forma № 20 (12 nömrəli əlavə);
 3.11. Sığorta vasitəçilərinə hesablanmış komisyon muzdlar haqqında hesabat (rüblük və illik) – Forma № 21 (13 nömrəli əlavə);
-3.12. Sığorta brokerinin fəaliyyəti haqqında hesabat (rüblük və illik) – Forma № 22 (14 nömrəli əlavə);
+3.12. Sığorta brokerinin fəaliyyəti haqqında hesabat (rüblük və illik) – Forma № 22 (14 nömrəli əlavə);[^1]
 3.13. Sığortaçı (təkrarsığortaçı) və hüquqi şəxs sığorta brokerinin bəzi göstəriciləri haqqında hesabat (rüblük və illik) – Forma № 23 (15 nömrəli əlavə);
 3.14. Sığortaçının (təkrarsığortaçının) səhmdarları və onların (səhmdarların) nizamnamə kapitalinda iştirak edən şəxslər haqqında hesabat (rüblük və illik) – Forma № 23/1 (16 nömrəli əlavə).
 4. Aktuar hesablamaların aparılmasına dair təlimat təsdiq edilsin (17 nömrəli əlavə).
@@ -762,3 +762,8 @@ fiziki şəxslər üzrə | hüquqi şəxslər üzrə | fiziki şəxslər üzrə 
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
  | Cəmi
  | Qeyd: Sığorta agenti bu hesabatı vasitəçilik xidməti göstərdiyi hər bir sığortaçıya münasibətdə ayrılıqda tərtib etməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 dekabr 2017-ci il tarixli Q-16 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712290016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 yanvar 2018-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2017-ci il tarixli Q-16 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərar (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712290016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 yanvar 2018-ci il) ilə 3.12-ci bənd və 7-ci hissə ləğv edilmişdir

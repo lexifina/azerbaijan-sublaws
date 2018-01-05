@@ -6,7 +6,7 @@ Bakı şəhəri 24 yanvar 2014-cü il
 Sığortaçının tələb olunan kapitalının minimum məbləğinin müəyyən edilməsi haqqında
 “Sığorta fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2013-cü il 29 oktyabr tarixli 806-IVQD nömrəli Qanununun tətbiqi və “Sığorta fəaliyyəti haqqında” Azərbaycan Respublikasının 2007-ci il 25 dekabr tarixli 519-IIIQ nömrəli Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 13 mart tarixli 735 nömrəli Fərmanında dəyişiklik edilməsi haqqında Azərbaycan Respublikası Prezidentinin 2013-cü il 16 dekabr tarixli 49 nömrəli Fərmanının 4.1.5-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
 QƏRARA ALIR:
-1. Sığortaçıların tələb olunan kapitalının minimum məbləği aşağıdakı kimi müəyyən edilsin:
+1. Sığortaçıların tələb olunan kapitalının minimum məbləği aşağıdakı kimi müəyyən edilsin:[^1]
 1.1. Qeyri-həyat sığortası fəaliyyəti üzrə:
 1.1.1. fəaliyyətdə olan sığortaçılar üçün - 5 000 000 (beş milyon) manat;
 1.1.2. yeni təsis edilən sığortaçılar üçün - 5 000 000 (beş milyon) manat;
@@ -27,3 +27,8 @@ QƏRARA ALIR:
 2. Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının “Sığortaçıların və təkrarsığortaçıların tələb olunan kapitalının müəyyən edilməsi haqqında” 2008-ci 31 iyul tarixli Q-09 nömrəli və “Sığortaçıların və təkrarsığortaçıların tələb olunan kapitalının müəyyən edilməsi haqqında Kollegiya qərarına dəyişiklik edilməsi barədə” 2010-cu il 29 noyabr tarixli Q-13 nömrəli Qərarları ləğv edilsin.
 3. Maliyyə və sığorta bazarının tənzimlənməsi şöbəsinə və Dövlət Sığorta Nəzarəti Xidmətinə tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsinlər.
 Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Samir Şərifov
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 dekabr 2017-ci il tarixli Q-16 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712290016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 yanvar 2018-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2017-ci il tarixli Q-16 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712290016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 yanvar 2018-ci il) ilə 1-ci hissə ləğv edilmişdir.
