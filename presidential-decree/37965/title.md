@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 2017-ci il 23 fevral tarixli 1256 nömrəli Fərmanı ilə təsdiq edilmiş “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 1 fevral tarixli 981-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2017-ci il 23 fevral tarixli 1256 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 2, maddə 200, № 6, maddə 1105, № 9, maddə 1638, № 11, maddə 1984) ilə təsdiq edilmiş “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nın 4.1-ci bəndində “394.0.3–394.0.7” rəqəmləri “394.0.3, 394.0.4, 394.0.5 (açıq məkanda reklam qurğularının tikintisi zamanı tikinti norma və qaydalarının pozulması istisna olmaqla), 394.0.6 (açıq məkanda reklam qurğularının istismara verilməsi qaydalarının pozulması istisna olmaqla), 394.0.7 (reklam qurğularının tikintisi işləri ilə bağlı Azərbaycan Respublikası Dövlət Reklam Agentliyinin, “İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqlarının ərazisində isə “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin göstərişlərinə və qərarlarına əməl edilməməsi istisna olmaqla)” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 20 fevral 2018-ci il
+№ 1835
