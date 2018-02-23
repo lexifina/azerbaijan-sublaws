@@ -1,0 +1,21 @@
+“Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 1 fevral tarixli 981-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 1 fevral tarixli 981-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 259, № 3, maddə 460, № 4, maddə 670, № 6, maddələr 1025, 1063, № 7, maddə 1272, № 9, maddə 1468, № 10, maddələr 1613, 1638; 2017, № 2, maddələr 176, 202, № 3, maddə 351, № 4, maddələr 530, 537, № 6, maddə 1101, № 7, maddələr 1314, 1346, № 8, maddə 1521, № 9, maddə 1637, № 10, maddələr 1788, 1798, № 11, maddələr 2003, 2027, № 12, maddələr 2290, 2320; Azərbaycan Respublikası Prezidentinin 2018-ci il 11 yanvar tarixli 1780 nömrəli Fərmanı) aşağıdakı dəyişikliklər edilsin:
+3.1. 4.1-ci bənddə “42.2” rəqəmlərindən sonra “, 43.1 (birinci halda)” sözləri əlavə edilsin, “421” rəqəmləri “394.0.7 (ikinci halda), 395.1-1, 421, 428.7.3” sözləri ilə əvəz edilsin;
+3.2. 4.27-ci bəndə “394.0.7-ci” sözlərindən sonra “(birinci halda)” sözləri əlavə edilsin;
+3.3. 4.33-cü bəndə “43.1” rəqəmlərindən sonra “(ikinci halda)” sözləri əlavə edilsin;
+3.4. 4.34-cü bənd aşağıdakı redaksiyada verilsin:
+“4.34. həmin Məcəllənin 43.1, 394.0.7, 395.1-1 və 428.7.3-cü maddələrində “qurum” dedikdə Azərbaycan Respublikasının Dövlət Reklam Agentliyi, “İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqları ərazisində isə “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi nəzərdə tutulur;”;
+3.5. 5.30-cu bənddə “395” rəqəmləri “395.1, 395.2” rəqəmləri ilə əvəz edilsin;
+3.6. 5.40-cı bənddə “394.0.3–394.0.7-ci” sözləri “394.0.3-cü, 394.0.4-cü, 394.0.5-ci (açıq məkanda reklam qurğularının tikintisi zamanı tikinti norma və qaydalarının pozulması istisna olmaqla), 394.0.6-cı (açıq məkanda reklam qurğularının istismara verilməsi qaydalarının pozulması istisna olmaqla), 394.0.7-ci (reklam qurğularının tikintisi işləri ilə bağlı bu Fərmanın 4.34-cü bəndində nəzərdə tutulmuş qurumların göstərişlərinə və qərarlarına əməl edilməməsi istisna olmaqla)” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 20 fevral 2018-ci il
+№ 1834
