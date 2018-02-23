@@ -1,0 +1,8 @@
+“Müdafiəçilərə, tərcüməçilərə, mütəxəssislərə və ekspertlərə ödənilməli olan məbləğlərin miqdarı haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 1 fevral tarixli 31 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Vəkillər və vəkillik fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 31 oktyabr tarixli 855-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 7 noyabr tarixli 3361 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Müdafiəçilərə, tərcüməçilərə, mütəxəssislərə və ekspertlərə ödənilməli olan məbləğlərin miqdarı haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 1 fevral tarixli 31 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 2, maddə 110, № 7, maddə 512; 2002, № 9, maddə 580; 2005, № 6, maddə 559; 2006, № 8, maddə 730; 2009, № 9, maddə 755; 2010, № 1, maddə 67; 2016, № 12, maddə 2230) 5-ci hissəsi aşağıdakı redaksiyada verilsin:
+“5. Bu qərarın 1-ci və 4-cü hissələri Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 66.3-cü maddəsində nəzərdə tutulmuş hallara, həmçinin mülki işlər və inzibati mübahisələrə dair işlər üzrə şəxsin Azərbaycan Respublikasının Ali Məhkəməsində təmsil edilməsi zamanı vəkilin xidmətlərini ödəmək üçün kifayət qədər vəsaiti olmadıqda, vəkil tərəfindən göstərilən hüquqi yardım hallarına da şamil edilir.”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 21 fevral 2018-ci il
+№ 59
