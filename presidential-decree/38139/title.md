@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 1992-ci il 31 iyul tarixli 94 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşlarının alternativ xidmət (əmək mükəlləfiyyəti) keçməsi qaydası haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 1992-ci il 31 iyul tarixli 94 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşlarının alternativ xidmət (əmək mükəlləfiyyəti) keçməsi qaydası haqqında Əsasnamə”ni “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin Əsasnaməsinin, strukturunun və hərbi qulluqçularının və işçilərinin ümumi say tərkibinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2002-ci il 12 dekabr tarixli 823 nömrəli Fərmanında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 5 iyun tarixli 1454 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+Azərbaycan Respublikası Prezidentinin 1992-ci il 31 iyul tarixli 94 nömrəli Fərmanı (Azərbaycan Respublikası Ali Sovetinin Məlumatı, 1992, № 15, maddə 642; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 12, maddə 761) ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşlarının alternativ xidmət (əmək mükəlləfiyyəti) keçməsi qaydası haqqında Əsasnamə”yə Əlavə − “Alternativ xidmət keçən vətəndaşların əməyindən istifadə etmək üçün müəyyən edilmiş iş və ixtisas növlərinin Siyahısı”nın 2-ci hissəsində “nəzarət-buraxılış” sözləri “dövlət sərhədindən buraxılış” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 6 mart 2018-ci il
+№1862
