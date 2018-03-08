@@ -1,0 +1,12 @@
+Azərbaycan Respublikası Prezidentinin 2017-ci il 3 may tarixli 1361 nömrəli Fərmanı ilə təsdiq edilmiş “Rayon (şəhər) məhkəmələrinin baxdığı inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 20 oktyabr tarixli 817-VQD nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2017-ci il 3 may tarixli 1361 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 5, maddə 765, № 9, maddə 1650, № 10, maddə 1789; Azərbaycan Respublikası Prezidentinin 2017-ci il 19 dekabr tarixli 1746 nömrəli, 22 dekabr tarixli 1753 nömrəli, 2018-ci il 26 yanvar tarixli 1798 nömrəli və 20 fevral tarixli 1836 nömrəli fərmanları) ilə təsdiq edilmiş “Rayon (şəhər) məhkəmələrinin baxdığı inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nda aşağıdakı dəyişikliklər edilsin:
+1. 1-ci hissədə “227-1” rəqəmləri “227” rəqəmləri ilə əvəz edilsin.
+2. 58-ci hissədə “528, 529.1, 529.2 və 529.4-cü” sözləri “528.1 (ictimai işlər növündə inzibati tənbehin, habelə probasiya nəzarətinin tətbiqi ilə bağlı məhkəmə qərarlarının icrası ilə əlaqədar icra məmurunun qanuni tələblərinin yerinə yetirilməməsi halları istisna olmaqla), 528.2, 528.3, 529.1 və 529.2-ci” sözləri ilə əvəz edilsin.
+3. Aşağıdakı məzmunda 58-1-ci hissə əlavə edilsin:
+“58-1. Məcəllənin 528.1 (ictimai işlər növündə inzibati tənbehin, habelə probasiya nəzarətinin tətbiqi ilə bağlı məhkəmə qərarlarının icrası ilə əlaqədar icra məmurunun qanuni tələblərinin yerinə yetirilməməsinə münasibətdə), 528-1.1, 528-1.2 və 529.4-cü maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlər üzrə protokol Azərbaycan Respublikasının Ədliyyə Nazirliyi adından – ədliyyə naziri, onun müavinləri, Nazirliyin Aparatının Probasiya xidmətinin rəisi, onun müavini, Naxçıvan Muxtar Respublikasının ədliyyə naziri, onun müavini, Naxçıvan Muxtar Respublikasının Ədliyyə Nazirliyi Aparatının Probasiya qurumunun rəisi, yerli probasiya qurumlarının rəisləri, onların müavinləri və icra məmurları.”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 mart 2018-ci il
+№1880
