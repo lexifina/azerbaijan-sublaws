@@ -1,0 +1,8 @@
+“Dövlət və bələdiyyə əmlakının və vəsaitlərinin idarə olunması sahəsində korrupsiya ilə əlaqədar hüquqpozmalara qarşı mübarizənin gücləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 22 iyun tarixli 103 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Dövlət və bələdiyyə əmlakının və vəsaitlərinin idarə olunması sahəsində korrupsiya ilə əlaqədar hüquqpozmalara qarşı mübarizənin gücləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 22 iyun tarixli 103 nömrəli Fərmanını “Hesablama Palatası haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 31 oktyabr tarixli 846-VQD nömrəli Qanununa uyğunlaşdırmaq məqsədilə qərara alıram:
+“Dövlət və bələdiyyə əmlakının və vəsaitlərinin idarə olunması sahəsində korrupsiya ilə əlaqədar hüquqpozmalara qarşı mübarizənin gücləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 22 iyun tarixli 103 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 6, maddə 415; 2016, № 5, maddələr 859, 861) 7.1-ci bəndində “cinayət əlamətləri olan hüquqpozmalar aşkar etdikdə təxirəsalınmadan müvafiq materialların” sözləri “inzibati xəta və ya cinayət əlamətləri olan hüquqpozmalar aşkar etdikdə, materialların təxirə salınmadan, müvafiq olaraq, Azərbaycan Respublikasının Maliyyə Nazirliyinə və ya” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 mart 2018-ci il
+№1873
