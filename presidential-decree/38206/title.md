@@ -1,0 +1,12 @@
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanını “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 20 oktyabr tarixli 817-VQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 7 noyabr tarixli 1669 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 259, № 3, maddə 460, № 4, maddə 670, № 6, maddələr 1025, 1063, № 7, maddə 1272, № 9, maddə 1468, № 10, maddələr 1613, 1638; 2017, № 2, maddələr 176, 202, № 3, maddə 351, № 4, maddələr 530, 537, № 6, maddə 1101, № 7, maddələr 1314, 1346, № 8, maddə 1521, № 9, maddə 1637, № 10, maddələr 1788, 1798, № 11, maddələr 2003, 2027; Azərbaycan Respublikası Prezidentinin 2017-ci il 14 dekabr tarixli 1722 nömrəli, 22 dekabr tarixli 1752 nömrəli və 2018-ci il 11 yanvar tarixli 1780 nömrəli fərmanları) aşağıdakı dəyişikliklər edilsin:
+1. 4.3-cü bənddə “114.4” rəqəmləri “114.4-cü maddələrində, 154.1-ci maddəsinin ikinci cümləsində” sözləri ilə əvəz edilsin.
+2. 4.5-ci bənddən “28.1,” rəqəmləri çıxarılsın və həmin bənddə “59.2, 154.1, 154.3” rəqəmləri “59.2-ci maddələrində, 154.1-ci maddəsinin birinci cümləsində, 154.1-1-ci maddəsində (birinci halda), 154.1-2-ci maddəsinin ikinci cümləsində, 154.9” sözləri ilə əvəz edilsin.
+3. 4.17-ci bəndə “dördüncü cümləsində,” sözlərindən sonra “154.1-1-ci maddəsində (ikinci halda), 528-1.1-ci maddəsində,” sözləri əlavə edilsin.
+4. 5.1-ci bənddən “227,” rəqəmləri çıxarılsın.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 mart 2018-ci il
+№1878
