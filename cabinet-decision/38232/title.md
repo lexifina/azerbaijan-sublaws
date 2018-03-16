@@ -1,0 +1,7 @@
+“Büdcədən maliyyələşdirilən müəssisə, idarə və təşkilatlarda tədris məşğələlərinin aparılmasına cəlb edilən işçilərin əməyinin saathesabı ödənilməsi məbləğləri haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 20 noyabr tarixli 205 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 31 oktyabr tarixli 834-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 14 dekabr tarixli 3491 nömrəli Sərəncamının 1.4-cü bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 20 noyabr tarixli 205 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 11, maddə 826; 2002, № 10, maddə 637; 2003, № 9, maddə 523; 2005, № 8, maddə 780; 2006, № 6, maddə 563, №11, maddə 998; 2007, № 9, maddə 924; 2008, № 4, maddə 303, № 10, maddə 939; 2011, № 4, maddə 362; 2015, № 12, maddə 1578; 2016, № 4, maddə 828; 2017, № 5, maddə 970, № 8, maddə 1605) ilə təsdiq edilmiş “Büdcədən maliyyələşdirilən müəssisə, idarə və təşkilatlarda tədris məşğələlərinin aparılmasına cəlb edilən işçilərin əməyinin saathesabı ödənilməsi məbləğləri”nin cədvəlinin üçüncü sətrində “Aspirantlar” sözü “Doktorantlar” sözü ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 14 mart 2018-ci il
+№ 95
