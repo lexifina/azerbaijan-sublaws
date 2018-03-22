@@ -1,0 +1,8 @@
+“Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sisteminin istismarının təşkili Qaydaları”nın və “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemi daxilində dövlət orqanlarının informasiya resurslarından istifadəyə buraxılış dərəcəsi”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 12 yanvar tarixli 5 nömrəli qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Respublikasının Miqrasiya Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 31 oktyabr tarixli 852-VQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 4 dekabr tarixli 3441 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 12 yanvar tarixli 5 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 1, maddə 29; 2013, № 8, maddələr 999, 1033; 2014, № 5, maddə 561, № 6, maddə 747; 2016, № 8, maddə 1453, № 9, maddə 1585; 2017, № 1, maddə 122, № 5, maddə 963, № 10, maddə 1880, № 11, maddə 2185) ilə təsdiq edilmiş 1 nömrəli əlavə - “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sisteminin istismarının təşkili Qaydaları”nın 6.7.1.8-ci yarımbəndi aşağıdakı redaksiyada verilsin:
+“6.7.1.8. məhkum edilmiş, lakin cəzasının çəkilməsi təxirə salınan şəxslər haqqında məlumatlar;”.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 16 mart 2018-ci il
+№ 106
