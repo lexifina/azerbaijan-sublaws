@@ -178,7 +178,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 23.4. aşağıdakı məzmunda 15.4-1-ci bənd əlavə edilsin:
 «15.4-1. Komissiyanın aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 23.5. 21-ci bənddən «rəhbərləri,» sözü çıxarılsın.
-24. Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli, 287 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 8, maddə 719; 2008-ci il, № 11, maddə 970; Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli, 176 nömrəli Fərmanı) ilə təsdiq edilmiş «Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin:
+24. Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 287 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 8, maddə 719; 2008-ci il, № 11, maddə 970; Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli, 176 nömrəli Fərmanı) ilə təsdiq edilmiş «Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^4]
 24.1. aşağıdakı məzmunda 7.9-1-ci bənd əlavə edilsin:
 «7.9-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək;»;
 24.2. 14.3-cü və 14.4-cü bəndlər aşağıdakı redaksiyada verilsin:
@@ -350,3 +350,4 @@ Bakı şəhəri, 21 dekabr 2009-cu il
 [^1]: 24 iyun 2016-cı il tarixli 976 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8-ci bənd ləğv edilmişdir.
 [^2]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.
 [^3]: 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 23-cü bənd ləğv edilmişdir.
+[^4]: 4 aprel 2018-ci il tarixli 1906 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 24-cü bənd ləğv edilmişdir.

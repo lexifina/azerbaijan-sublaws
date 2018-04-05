@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 “həmin Qanunun 13-cü maddəsinin üçüncü hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir.”.
 2. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, №11, maddə 666; 2001-ci il, №7, maddə 459; 2003-cü il, №10, maddələr 546, 571; 2004-cü il, №8, maddə 617, №12, maddə 1005; 2006-cı il, №9, maddə 743) 2-ci bəndinin dördüncü abzasında “16-cı maddəsinin 1-ci hissəsinin üçüncü cümləsində” sözlərindən sonra “(birinci halda)” sözləri əlavə edilsin və həmin bəndə aşağıdakı məzmunda iyirmi yeddinci abzas əlavə edilsin:
 “həmin Qanunun 16-cı maddəsinin 1-ci hissəsinin üçüncü cümləsində (ikinci halda) nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir.”.
-3. Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 287 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, №8, maddə 719) ilə təsdiq edilmiş “Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi haqqında Əsasnamə”nin 7.7-ci bəndində “qeydiyyatını aparmaq” sözləri “uçotunu aparmaq” sözləri ilə əvəz edilsin.
+3. Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 287 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, №8, maddə 719) ilə təsdiq edilmiş “Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi haqqında Əsasnamə”nin 7.7-ci bəndində “qeydiyyatını aparmaq” sözləri “uçotunu aparmaq” sözləri ilə əvəz edilsin. [^1]
 4. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 22 noyabr tarixli 316 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, №11, maddə 1011) 1.4-cü və 1.54-cü bəndləri çıxarılsın.
 5. “Qiymətli metallar və qiymətli daşlar haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 22 noyabr tarixli 317 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, №11, maddə 1012; 2008-ci il, №3, maddə 165) 1.4-cü və 2.5-ci bəndləri çıxarılsın.
 6. “Müəlliflik hüququ və əlaqəli hüquqlar haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1996-cı il 8 oktyabr tarixli 438 nömrəli Sərəncamının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997-ci il, №3, maddə 168) 2-ci bəndinə aşağıdakı məzmunda dördüncü abzas əlavə edilsin:
@@ -15,3 +15,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 avqust 2009-cu il.
 № 154
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+4 aprel 2018-ci il tarixli 1906 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 aprel 2018-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 4, maddə 657)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 4 aprel 2018-ci il tarixli 1906 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
