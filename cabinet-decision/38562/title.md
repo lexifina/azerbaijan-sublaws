@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 21 iyun tarixli 103 nömrəli qərarı ilə təsdiq edilmiş “Qaz təchizatında mühafizə zonaları və təhlükəsizlik tədbirləri Qaydaları”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Tütün məmulatlarının istifadəsinin məhdudlaşdırılması haqqında” Azərbaycan Respublikasının 2017-ci il 1 dekabr tarixli 887-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 29 dekabr tarixli 1774 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 21 iyun tarixli 103 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 6, maddə 381; 2002, № 11, maddə 675; 2004, № 9, maddə 750, № 12, maddə 1077; 2006, № 9, maddə 822; 2007, № 2, maddə 185; 2008, № 5, maddələr 430, 432; 2009, № 9, maddələr 738, 757, № 10, maddə 857; 2014, № 1, maddə 57, № 6, maddə 747; 2015, № 5, maddə 662; 2016, № 4, maddə 833) ilə təsdiq edilmiş “Qaz təchizatında mühafizə zonaları və təhlükəsizlik tədbirləri Qaydaları”nın 7.32-ci bəndinin dördüncü abzasında, 7.137-ci, 7.138-ci bəndlərində və 8.60-cı bəndinin birinci abzasında “papiros” sözü “tütün” sözü ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 17 aprel 2018-ci il
+150
