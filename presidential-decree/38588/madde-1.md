@@ -1,0 +1,4 @@
+Maddə 1
+Tərəflər Xəzər dənizinin dibinin və təkinin karbohidrogen ehtiyatlarının istismarı məqsədilə Azərbaycan Respublikası və İran İslam Respublikası arasında gələcəkdə delimitasiya ediləcək müvafiq sektorlarında yerləşən Blok 1 və Blok 2-ni 50/50 prinsipi əsasında öz milli neft şirkətləri olan SOCAR və NIOC vasitəsilə birgə istismar edirlər.
+Qeyd olunan blokların koordinatları bu Anlaşma Memorandumuna əlavə olunan coğrafi xəritədə göstərilir.
+Bu maddənin müddəası bundan sonra heç bir halda Xəzər dənizində Azərbaycan Respublikası və İran İslam Respublikasının gələcəkdə delimitasiya olunacaq sektorlarına münasibətdə birgə sahiblik və Xəzər dənizində digər neft və qaz yataqlarının birgə işlənməsi üçün əsas kimi təfsir edilə bilməz və hər bir Tərəfin gələcəkdə delimitasiya olunacaq sektorlarına münasibətdə suveren hüquqlarına toxunmur.
