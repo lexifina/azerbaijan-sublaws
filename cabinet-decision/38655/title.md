@@ -1,0 +1,17 @@
+“Mülki dövriyyəsi məhdudlaşdırılmış əşyaların dövriyyəsinə və onun şərtlərinin gözlənilməsinə nəzarət Qaydaları”nın və “Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq mülki dövriyyəsi məhdudlaşdırılmış əşyaların dövriyyəsi üçün tələb olunan əlavə Şərtlər”in təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 8 may tarixli 120 nömrəli qərarında dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların siyahısı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 25 aprel tarixli 655-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 16 iyun tarixli 2997 nömrəli Sərəncamının 1.4-cü bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Mülki dövriyyəsi məhdudlaşdırılmış əşyaların dövriyyəsinə və onun şərtlərinin gözlənilməsinə nəzarət Qaydaları”nın və “Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq mülki dövriyyəsi məhdudlaşdırılmış əşyaların dövriyyəsi üçün tələb olunan əlavə Şərtlər”in təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 8 may tarixli 120 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 5, maddə 464; 2007, № 8, maddə 852, № 12, maddə 1336; 2008, № 1, maddə 39; 2014, № 7, maddə 935; 2015, № 1, maddə 63, № 5, maddə 670) aşağıdakı dəyişikliklər edilsin:
+1. Aşağıdakı məzmunda 2-1-ci bənd əlavə edilsin:
+“2-1. Bu qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”.
+2. Həmin qərarla təsdiq edilmiş “Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq mülki dövriyyəsi məhdudlaşdırılmış əşyaların dövriyyəsi üçün tələb olunan əlavə Şərtlər” üzrə:
+2.1. aşağıdakı məzmunda 15-ci hissə əlavə edilsin:
+“15. Gözün buynuz qişasının dövriyyəsi üçün tələb olunan əlavə şərtlər:
+15.1. gözün buynuz qişasının idxalı üçün:
+15.1.1. ixtisaslaşdırılmış tibb müəssisəsinin Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 17 noyabr tarixli 187 nömrəli qərarı ilə təsdiq edilmiş “İnsan orqan və (və ya) toxumalarının transplantasiyasının həyata keçirildiyi ixtisaslaşdırılmış tibb müəssisələrinin Siyahısı”nda olması;
+15.1.2. gözün buynuz qişasının Göz Bankı Assosiasiyaları Qlobal İttifaqı (Global Alliance of Eye Bank Associations) tərəfindən akkreditasiya olunmuş Göz Bankı tərəfindən tədarük olunmasını təsdiq edən sənəd;
+15.2. gözün buynuz qişasının götürülməsi, hazırlanması (konservasiyası) və saxlanılması (Göz Bankının fəaliyyəti) üçün ixtisaslaşdırılmış tibb müəssisəsinin Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 17 noyabr tarixli 187 nömrəli qərarı ilə təsdiq edilmiş “İnsan orqan və (və ya) toxumalarının transplantasiyasının həyata keçirildiyi ixtisaslaşdırılmış tibb müəssisələrinin Siyahısı”nda olması;
+15.3. gözün buynuz qişasının ixracı üçün bu əlavə Şərtlərin 15.2-ci bəndində göstərilənlərlə yanaşı, ixtisaslaşdırılmış tibb müəssisəsinin Göz Bankı Assosiasiyaları Qlobal İttifaqı (Global Alliance of Eye Bank Associations) tərəfindən akkreditasiya olunmuş Göz Bankının olması.”.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 27 aprel 2018-ci il
+№ 177
