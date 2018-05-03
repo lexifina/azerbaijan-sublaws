@@ -1,0 +1,7 @@
+“Avtomobil yollarının layihələndirilməsi, tikintisi, yenidən qurulması, təmiri və avtomobil yollarının qəbul edilməsi zamanı müayinənin, yoxlamanın və sınağın keçirilməsi qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 7 fevral tarixli 16 nömrəli qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Avtomobil yolları haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 15 dekabr tarixli 950-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 31 yanvar tarixli 3613 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 7 fevral tarixli 16 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 2, maddə 115; 2002, № 11, maddə 675; 2003, № 8, maddə 460; 2005, № 1, maddə 49; 2006, № 9, maddə 822; 2008, № 2, maddə 130, № 5, maddə 432; 2015, № 5, maddə 652, № 8, maddə 961; 2016, № 9, maddə 1554; 2017, № 8, maddə 1600) ilə təsdiq edilmiş “Avtomobil yollarının qəbul edilməsi zamanı müayinənin, yoxlamanın və sınağın keçirilməsi Qaydaları”nın 3.13-cü bəndində “dayanacaqlar” sözü “ümumi istifadədə olan nəqliyyat vasitələrinin dayanacaq məntəqələri, taksi minik avtomobillərinin duracaq yerləri, parklanma yerləri” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 1 may 2018-ci il
+№ 194
