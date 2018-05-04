@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 1997-ci il 24 iyun tarixli 609 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasında idxal-ixrac əməliyyatlarının tənzimlənməsi Qaydaları”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanının icrasını təmin etmək məqsədilə qərara alıram:
+“Azərbaycan Respublikasında xarici ticarətin daha da liberallaşdırılması haqqında” Azərbaycan Respublikası Prezidentinin 1997-ci il 24 iyun tarixli 609 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 3, maddə 175; 2000, № 8 (III kitab), maddə 615; 2001, № 10, maddə 640, № 12, maddələr 754, 755; 2003, № 10, maddələr 546, 568, 571, 585; 2004, № 12, maddə 1005; 2005, № 2, maddə 69, № 3, maddə 170, № 7, maddə 592, № 8, maddə 720, № 12, maddələr 1104, 1112; 2006, № 9, maddə 743; 2007, № 3, maddə 234, № 8, maddə 766; 2008, № 6, maddə 498, № 9, maddə 798, № 11, maddə 969; 2009, № 2, maddə 70, № 4, maddə 226, № 10, maddələr 776, 779; 2010, № 4, maddə 296, № 5, maddə 389; 2013, № 9, maddə 1056; 2014, № 4, maddə 364, № 5, maddə 477, № 7, maddə 805, № 9, maddə 1027; 2016, № 11, maddə 1817; 2017, № 2, maddə 177, № 8, maddə 1521) ilə təsdiq edilmiş “Azərbaycan Respublikasında idxal-ixrac əməliyyatlarının tənzimlənməsi Qaydaları”nın 14.9-cu bəndində “Vergilər Nazirliyinə,” sözlərindən sonra “Qida Təhlükəsizliyi Agentliyinə,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 3 may 2018-ci il
+№ 34
