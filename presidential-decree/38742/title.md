@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyinin Qiymətli Metallara və Qiymətli Daşlara Nəzarət Dövlət Xidməti haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyinin Qiymətli Metallara və Qiymətli Daşlara Nəzarət Dövlət Xidməti haqqında Əsasnamə”ni “Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 13 iyun tarixli 736-VQD nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 2, maddə 61, № 7, maddə 533, № 10, maddə 780, № 12, maddə 983; 2010, № 2, maddələr 77, 80; 2011, № 2, maddə 85; 2015, № 2, maddə 108, № 9, maddə 988; 2016, № 9, maddə 1479; 2017, № 5, maddə 771, № 6, maddə 1081; 2018, № 1, maddə 47) ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyinin Qiymətli Metallara və Qiymətli Daşlara Nəzarət Dövlət Xidməti haqqında Əsasnamə”nin 8.2-1-ci bəndinə “məşğul olan” sözlərindən sonra “fiziki və ya” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 may 2018-ci il
+№44
