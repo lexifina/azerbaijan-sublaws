@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Prezidentinin 2013-cü il 23 oktyabr tarixli 3 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə Əsasnamə”də dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2013-cü il 23 oktyabr tarixli 3 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə Əsasnamə”ni “Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 1 dekabr tarixli 911-VQD nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2013-cü il 23 oktyabr tarixli 3 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 10, maddə 1148, № 12, maddə 1549; 2015, № 10, maddə 1141; 2016, № 6, maddə 1055, № 10, maddə 1634, № 12, maddə 2078; 2017, № 8, maddə 1521, № 12 (I kitab), maddə 2285; 2018, № 1, maddə 48) ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə Əsasnamə”nin 3.3-cü bəndinin üçüncü cümləsində “itirilməsinə görə inzibati cərimə və şəxsiyyət vəsiqəsinin” sözləri “itirilməsi ilə əlaqədar yenidən” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 10 may 2018-ci il
+№ 61
