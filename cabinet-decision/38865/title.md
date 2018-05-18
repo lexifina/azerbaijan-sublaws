@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 3 aprel tarixli 94 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında ticarət, ictimai iaşə, məişət və digər növ xidmət Qaydaları”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Prezidentinin 2015-ci il 23 dekabr tarixli 1645 nömrəli Sərəncamı ilə təsdiq edilmiş “Azərbaycan Respublikasında qeyri-infeksion xəstəliklərlə mübarizəyə dair 2015-2020-ci illər üçün Strategiya”nın 9.2.1-ci yarımbəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 3 aprel tarixli 94 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 4, maddə 440, № 11, maddə 1513; 2015, № 5, maddə 665; 2016, № 3, maddə 615, № 5, maddə 955, № 9, maddə 1563, № 10, maddə 1733; 2017, № 1, maddə 123, № 8, maddələr 1616, 1623, № 9, maddə 1758; 2018, № 2, maddə 343; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 19 mart tarixli 112 nömrəli və 17 aprel tarixli 161 nömrəli qərarları) ilə təsdiq edilmiş “Azərbaycan Respublikasında ticarət, ictimai iaşə, məişət və digər növ xidmət Qaydaları”na aşağıdakı məzmunda 3.3-2-ci bənd əlavə edilsin:
+“3.3-2. Etil (yeyinti) spirtinin, alkoqollu içkilərin və ya tütün məmulatlarının satışını həyata keçirən ticarət (xidmət) obyektlərinin giriş hissəsində etil (yeyinti) spirtinin, alkoqollu içkilərin və ya tütün məmulatlarının yetkinlik yaşına çatmayanlara satılmasının qadağan edildiyini əks etdirən elan yerləşdirilməlidir.”.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 16 may 2018-ci il
+№ 218
