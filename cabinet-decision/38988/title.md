@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 9 yanvar tarixli 3 nömrəli qərarı ilə təsdiq edilmiş “İstehsalat qəzası və yaxud peşə xəstəliyi nəticəsində sağlamlığı pozulmuş işçiyə və ya bu səbəbdən həlak olmuş işçinin ailə üzvlərinə və himayəsində olan digər şəxslərə ödənclərin verilməsi qaydaları, şərtləri və məbləği”ndə dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Əmək Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 15 dekabr tarixli 931-VQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 31 yanvar tarixli 3612 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 9 yanvar tarixli 3 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 1, maddə 66; 2004, № 8, maddə 657; 2008, № 2, maddə 130, № 9, maddə 855; 2009, № 10, maddə 857; 2010, № 3, maddə 262; 2017, № 5, maddə 1001, № 10, maddə 1915) ilə təsdiq edilmiş “İstehsalat qəzası və yaxud peşə xəstəliyi nəticəsində sağlamlığı pozulmuş işçiyə və ya bu səbəbdən həlak olmuş işçinin ailə üzvlərinə və himayəsində olan digər şəxslərə ödənclərin verilməsi qaydaları, şərtləri və məbləği”nin 1.1-ci bəndinin üçüncü abzasının birinci cümləsində “təhqiqat aktına” sözləri “araşdırılması barədə müvafiq akta” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 17 may 2018-ci il
+№ 229
