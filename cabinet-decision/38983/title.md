@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 3 dekabr tarixli 381 nömrəli qərarı ilə təsdiq edilmiş “Yolların müvəqqəti bağlanması və bu sahədə digər tədbirlərlə bağlı SMS məlumatlandırma Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 29 dekabr tarixli 966-VQD nömrəli Qanununun tətbiqi və “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 20 fevral tarixli 1833 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 3 dekabr tarixli 381 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 12, maddə 1659; 2016, № 4, maddə 805) ilə təsdiq edilmiş “Yolların müvəqqəti bağlanması və bu sahədə digər tədbirlərlə bağlı SMS məlumatlandırma Qaydaları”nın 2.2-ci bəndində “Azərbaycan Respublikası Nəqliyyat Nazirliyinin” sözləri “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 17 may 2018-ci il
+№ 227
