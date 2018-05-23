@@ -228,7 +228,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 28.1.9. 10.10.8-ci bənddə «mərkəzi» sözü «Nazirliyin» sözü ilə əvəz edilsin;
 28.1.10. 10.21-ci bənddən «rəhbərləri» sözü çıxarılsın;
 28.2. həmin Fərmanla təsdiq edilmiş «Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinin Strukturu»nun birinci abzasından «Mərkəzi» sözü çıxarılsın.
-29. Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli, 395 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 327; 2008-ci il, № 8, maddə 720, № 11, maddələr 970, 980) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin:
+29. Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli, 395 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 327; 2008-ci il, № 8, maddə 720, № 11, maddələr 970, 980) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin: [^5]
 29.1. 5-ci bənddə «mövcud qanunvericiliyə zidd olmayan» sözləri «qanunvericilikdə nəzərdə tutulan» sözləri ilə əvəz edilsin;
 29.2. 8.10-cu bənddə «məlumatlandırılmasını» sözündən sonra «, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini» sözləri əlavə edilsin;
 29.3. 8.11-ci bənddə «təmin etmək» sözlərindən sonra «, həmçinin mütəxəssislərin hazırlanması və ixtisasının artırılması üçün tədbirlər görmək» sözləri əlavə edilsin;
@@ -351,3 +351,4 @@ Bakı şəhəri, 21 dekabr 2009-cu il
 [^2]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.
 [^3]: 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 23-cü bənd ləğv edilmişdir.
 [^4]: 4 aprel 2018-ci il tarixli 1906 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 24-cü bənd ləğv edilmişdir.
+[^5]: 22 may 2018-ci il tarixli 90 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 29-cu bənd ləğv edilmişdir.

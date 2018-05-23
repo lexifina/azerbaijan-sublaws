@@ -18,7 +18,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 4. “Azərbaycan Respublikasının Ticarət Gəmiçiliyi Məcəlləsinin icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 3 noyabr tarixli 594 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, №11, maddə 702; 2003, № 6, maddə 286; 2006, №11, maddə 945; 2008, №8, maddə 719, № 11, maddə 980) 1-ci hissəsində aşağıdakı dəyişikliklər edilsin:
 4.1. birinci bəndində “13.2-ci,” sözlərindən sonra “15.3-cü,” sözləri, “44.4-cü” sözlərindən sonra “maddələrində, 61.2-ci maddəsinin birinci cümləsində,” sözləri, “61.3-cü,” sözlərindən sonra “62.1-ci, 63.1-ci, 63.2-ci, 63.3-cü, 64.1-ci,” sözləri əlavə edilsin;
 4.2. ikinci bəndində “və” sözü vergül işarəsi ilə əvəz edilsin və “27.2-ci” sözlərindən sonra “və 275.3-cü” sözləri əlavə edilsin.
-5. Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli 395 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 4, maddə 327; 2008, № 8, maddə 720, № 11, maddələr 970, 980; 2009 № 12, maddə 983; 2011, № 2, maddə 85) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə»də aşağıdakı dəyişikliklər edilsin:
+5. Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli 395 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 4, maddə 327; 2008, № 8, maddə 720, № 11, maddələr 970, 980; 2009 № 12, maddə 983; 2011, № 2, maddə 85) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə»də aşağıdakı dəyişikliklər edilsin: [^1]
 5.1. 8.17-ci bənddə “həyata keçirmək” sözlərindən sonra “,gəmilərin hərəkətini tənzimləmək məqsədi ilə gəmi sürücülərinə icrası məcburi olan göstərişlər vermək” sözləri əlavə edilsin;
 5.2. 8.22-ci bənd aşağıdakı redaksiyada verilsin:
 “8.22. Azərbaycan Respublikasında təsnifat cəmiyyətlərinin fəaliyyət göstərməsinə razılıq vermək və onların fəaliyyətinə nəzarət etmək;”;
@@ -30,3 +30,5 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 iyul 2012-ci il
 № 669
+
+[^1]: 22 may 2018-ci il tarixli 90 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci hissə ləğv edilmişdir.
