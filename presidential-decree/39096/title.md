@@ -1,0 +1,8 @@
+“Azərbaycan Respublikasının 1997-ci il 26 dekabr tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikası Su Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 mart tarixli 685 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının 1997-ci il 26 dekabr tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikası Su Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 mart tarixli 685 nömrəli Fərmanını “Azərbaycan Respublikasında dövlət idarəçiliyinin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 24 noyabr tarixli 1125 nömrəli Fərmanına uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikasının 1997-ci il 26 dekabr tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikası Su Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 mart tarixli 685 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 3, maddə 169; 2003, № 10, maddə 546; 2007, № 2, maddə 87; 2008, № 8, maddə 719; 2012, № 10, maddə 952; 2013, № 11, maddə 1333; 2014, № 10, maddə 1214, № 12, maddə 1550; 2017, № 9, maddə 1634) 2.6-cı və 2.9-cu bəndlərində “Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi” sözləri “Energetika Nazirliyi” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 31 may 2018-ci il
+№ 100
