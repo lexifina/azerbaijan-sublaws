@@ -1,0 +1,8 @@
+“Xəzər dənizinin Azərbaycan sektorunda Əşrəfi-Dan ulduzu-Aypara sahəsinin kəşfiyyatı, işlənməsi və hasilatın pay bölgüsü haqqında Azərbaycan Respublikası Dövlət Neft Şirkəti ilə Statoil Azərbaycan Əşrəfi-Dan ulduzu-Aypara BV və SOCAR-ın Ortaq Neft Şirkəti arasında Saziş”ə Azərbaycan Respublikası Hökumətinin təminatı və öhdəlikləri barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Xəzər dənizinin Azərbaycan sektorunda Əşrəfi-Dan ulduzu-Aypara sahəsinin kəşfiyyatı, işlənməsi və hasilatın pay bölgüsü haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 mart tarixli 3751 nömrəli Sərəncamına əsasən, 2018-ci il 30 may tarixində imzalanmış “Xəzər dənizinin Azərbaycan sektorunda Əşrəfi-Dan ulduzu-Aypara sahəsinin kəşfiyyatı, işlənməsi və hasilatın pay bölgüsü haqqında Azərbaycan Respublikası Dövlət Neft Şirkəti ilə Statoil Azərbaycan Əşrəfi-Dan ulduzu-Aypara BV və SOCAR-ın Ortaq Neft Şirkəti arasında Saziş”ə uyğun olaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Xəzər dənizinin Azərbaycan sektorunda Əşrəfi-Dan ulduzu-Aypara sahəsinin kəşfiyyatı, işlənməsi və hasilatın pay bölgüsü haqqında Azərbaycan Respublikası Dövlət Neft Şirkəti ilə Statoil Azərbaycan Əşrəfi-Dan ulduzu-Aypara BV və SOCAR-ın Ortaq Neft Şirkəti arasında Saziş”in 5-ci əlavəsində qeyd olunmuş “Azərbaycan Respublikası Hökumətinin təminatı və öhdəlikləri” təsdiq edilsin.
+(Azərbaycan Respublikası Baş nazirinin yanında 2018-ci il 8 iyun tarixində keçirilmiş iclasın 2 nömrəli protokolu əlavə olunur).
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 8 iyun 2018-ci il
+№ 258
