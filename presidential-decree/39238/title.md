@@ -1,0 +1,10 @@
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanını “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının 2017-ci il 30 iyun tarixli 765-VQ nömrəli Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
+“Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 259, № 3, maddə 460, № 4, maddə 670, № 6, maddələr 1025, 1063, № 7, maddə 1272, № 9, maddə 1468, № 10, maddələr 1614, 1638; 2017, № 2, maddələr 176, 202, № 3, maddə 351, № 4, maddələr 530, 537, № 6, maddə 1101, № 7, maddələr 1314, 1346, № 8, maddə 1521, № 9, maddə 1637; № 10, maddələr 1788, 1798, № 11, maddə 2003, № 11, maddə 2027, № 12 (I kitab), maddələr 2290, 2320; 2018, № 1, maddə 36, № 2, maddələr 198, 201, № 3, maddələr 418, 428, 443, 445; Azərbaycan Respublikası Prezidentinin 2018-ci il 7 may tarixli 46 nömrəli, 10 may tarixli 50 və 58 nömrəli, 22 may tarixli 87 nömrəli fərmanları) aşağıdakı dəyişikliklər edilsin:
+1. 5.4-cü bəndə “477-ci” sözlərindən sonra “, 477-1-ci” sözləri əlavə edilsin.
+2. 5.55-ci bəndə “Azərbaycan Respublikasının Vergilər Nazirliyi,” sözlərindən sonra “işsizlikdən sığorta və” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 25 iyun 2018-ci il
+№ 144
