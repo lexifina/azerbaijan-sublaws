@@ -1,0 +1,15 @@
+“Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 1 may tarixli 1102-VQD nömrəli Qanununun tətbiqi və “Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 277 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 1 may tarixli 1102-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. “Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun 16.1 ci maddəsinə uyğun olaraq, hərbi vəziyyət şəraitində rabitədən istifadə üçün xüsusi qaydaları üç ay müddətində müəyyən edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. “Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 277 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 8, maddə 709; 2006, № 5, maddə 404, № 11, maddə 947; 2007, № 6, maddə 601; 2009, № 4, maddə 226; 2014, № 5, maddə 477, № 9, maddə 1027; 2016, № 8, maddə 1384; 2017, № 3, maddələr 374, 382; № 6, maddələr 1066, 1095, № 8, maddə 1521, № 12, maddə 2322) 2.2-ci bəndinə “13-1.2-ci,” sözlərindən sonra “16.1 ci maddəsinin ikinci cümləsində,” sözləri əlavə edilsin.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham Əliyev
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 25 iyun 2018-ci il
+№147
