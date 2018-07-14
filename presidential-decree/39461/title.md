@@ -1,0 +1,12 @@
+Azərbaycan Respublikası Prezidentinin 2017-ci il 23 fevral tarixli 1256 nömrəli Fərmanı ilə təsdiq edilmiş “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2017-ci il 23 fevral tarixli 1256 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2, maddə 200; 2017, № 6, maddə 1105, № 9, maddə 1638, № 11, maddə 1984; 2018, № 2, maddə 199, № 3, maddələr 415, 419, 429; Azərbaycan Respublikası Prezidentinin 2018-ci il 7 may tarixli 47 nömrəli və 10 may tarixli 59 nömrəli fərmanları) ilə təsdiq edilmiş “İnzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan vəzifəli şəxslərin Siyahısı”na aşağıdakı məzmunda 16-cı və 17-ci hissələr əlavə edilsin:
+“16. “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi adından:
+16.0. Məcəllənin 231.2-ci maddəsində (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqları ərazisində yerləşən mədəni sərvətlərə münasibətdə törədildikdə), 231.3-cü və 231.4-cü maddələrində (“İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqları ərazisində törədildikdə) nəzərdə tutulmuş inzibati xətalar haqqında işlərə – İdarə Heyətinin sədri və digər üzvləri, Aparat rəhbəri və onun müavinləri, şöbə müdirləri və onların müavinləri, sektor müdirləri, baş məsləhətçilər və böyük məsləhətçilər.
+17. Bakı Nəqliyyat Agentliyi adından:
+17.0. Məcəllənin 319.1-ci, 320.1-ci və 322.0.3–322.0.6-cı maddələrində (Bakı şəhərinin inzibati ərazisində avtomobil nəqliyyatı ilə müntəzəm şəhərdaxili sərnişindaşımaya münasibətdə), 346-cı, 346-1-ci və 350.2-ci maddələrində (Bakı şəhərinin inzibati ərazisində), habelə iş üzrə icraat Agentliyin vəzifəli şəxsləri tərəfindən başlanıldıqda Məcəllənin 322.0.1-ci və 322.0.7-ci maddələrində (Bakı şəhərinin inzibati ərazisində avtomobil nəqliyyatı ilə müntəzəm şəhərdaxili sərnişindaşımaya və taksi minik avtomobilləri ilə sərnişindaşımaya münasibətdə), 352.0.2-ci, 354.0.1-ci, 354.0.4-cü, 354.0.5-ci və 354.0.8-ci maddələrində (Bakı şəhərinin inzibati ərazisində) nəzərdə tutulmuş inzibati xətalar haqqında işlərə – İdarə Heyətinin sədri, onun müavinləri, Aparat rəhbəri və şöbə müdirləri.”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 13 iyul 2018-ci il
+№195
