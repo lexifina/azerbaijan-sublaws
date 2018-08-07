@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 37 nömrəli qərarı ilə təsdiq edilmiş “Ünvanlı dövlət sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Ünvanlı dövlət sosial yardımı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 24 aprel tarixli 1084-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 17 may tarixli 105 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 37 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 379, № 7, maddə 1342, № 11, maddələr 1965, 1976, № 12, maddə 2239) ilə təsdiq edilmiş “Ünvanlı dövlət sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nın 1.2.4-cü yarımbəndinə “orqanında” sözündən sonra “dövlət orqanının və ya hüquqi şəxsin ləğv edilməsi və ya işçilərin sayı və ya ştatların ixtisar edilməsi ilə əlaqədar” sözləri əlavə edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 3 avqust 2018-ci il
+№ 340
