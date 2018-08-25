@@ -1,0 +1,26 @@
+“Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1198-VQD nömrəli Qanununun tətbiqi və “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 31 oktyabr tarixli 809 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1198-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını iki ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. 2019-cu ilin icmal büdcəsinin və dövlət büdcəsinin layihələri hazırlanarkən büdcə qaydasından istifadəni təmin etsin;
+1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Maliyyə Nazirliyi:
+2.1. “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun 11-1.4-cü maddəsinə uyğun olaraq, icmal büdcənin qeyri-neft baza kəsirinin qeyri-neft ümumi daxili məhsula nisbətinin ortamüddətli dövr (2019-cu il və sonrakı üç il) üçün hədəfləri barədə təkliflərini iki ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin.
+2.2. “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun 11-1.7-ci maddəsinə əsasən, büdcə qaydasına uyğun icmal büdcə xərclərinin yuxarı həddinin hesablanması qaydasının layihəsini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin.
+3. “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 31 oktyabr tarixli 809 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 10, maddə 605; 2004, № 12, maddə 1014; 2009, № 7, maddə 527; 2010, № 2, maddə 77; 2014, № 5, maddə 477, № 10, maddə 1187; 2016, № 8, maddə 1384; 2017, № 1, maddə 36, № 11, maddə 2025, № 12 (I kitab), maddə 2327) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+3.1. ikinci abzasda “6.4-cü” sözlərindən sonra “, 11.3-cü (üçüncü halda), 11.3-1-ci (hər üç halda)” sözləri, “11.16-cı” sözlərindən sonra “, 11-1.2.3-cü (hər iki halda), 11-1.4-cü, 11-1.6-cı (hər iki halda), 11-1.7-ci” sözləri, “20.4-2-ci” sözlərindən sonra “, 23.4-cü (hər iki halda)” sözləri əlavə edilsin;
+3.2. on ikinci abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda on üçüncü – on səkkizinci abzaslar əlavə edilsin:
+“həmin Qanunun 11-1.4-cü, 11-1.7-ci və 23.4-cü (ikinci halda) maddələrində “orqan” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
+həmin Qanunun 11-1.6-cı (ikinci halda) və 23.4-cü (birinci halda) maddələrində “orqan” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
+həmin Qanunun 11.3-cü, 11.3-1-ci (ikinci və üçüncü hallarda), 11-1.6-cı (birinci halda) maddələrində “orqan” dedikdə Azərbaycan Respublikasının Maliyyə Nazirliyi nəzərdə tutulur;
+həmin Qanunun 11.3-1-ci (birinci halda) maddəsində “orqan” dedikdə Azərbaycan Respublikasının Vergilər Nazirliyi, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi və Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi nəzərdə tutulur;
+həmin Qanunun 11-1.2.3-cü (hər iki halda) maddəsində “orqan” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondu qismində Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur;
+həmin Qanunun 23.4-cü maddəsində nəzərdə tutulmuş cari ilin dövlət büdcəsinə yenidən baxılaraq sekvestr tətbiq olunması və (və ya) dövlət büdcəsinin təsdiq olunmuş xərclərinin çatışmayan hissəsinin təmin edilməsi məqsədilə büdcə qaydasının tətbiqinin dayandırılması ilə bağlı Azərbaycan Respublikasının Nazirlər Kabineti Azərbaycan Respublikası Maliyyə Nazirliyinin təklifi əsasında Azərbaycan Respublikasının Prezidenti qarşısında məsələ qaldırır.”.
+4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 24 avqust 2018-ci il
+№ 234
