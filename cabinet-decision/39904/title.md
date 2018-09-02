@@ -1,0 +1,11 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 12 yanvar tarixli 6 nömrəli qərarı ilə təsdiq edilmiş “Müfəssəl plan olmadığı və ya onun müddəti bitdiyi hallarda tikintiyə icazə verilməsi və ya məlumatlandırma icraatı məqsədləri üçün tikinti layihələrinin onların həyata keçiriləcəkləri ərazinin planlaşdırılması sənədlərinə (baş planlara və (və ya) ümumi planlara), habelə müfəssəl planın hazırlanması zamanı nəzərə alınan tələblərə uyğunluğunun müəyyənləşdirilməsi Qaydaları”nda dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 12 yanvar tarixli 6 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 1, maddə 58, № 10, maddə 1210; 2016, № 2 (II kitab), maddə 364; 2017, № 3, maddə 515) ilə təsdiq edilmiş “Müfəssəl plan olmadığı və ya onun müddəti bitdiyi hallarda tikintiyə icazə verilməsi və ya məlumatlandırma icraatı məqsədləri üçün tikinti layihələrinin onların həyata keçiriləcəkləri ərazinin planlaşdırılması sənədlərinə (baş planlara və (və ya) ümumi planlara), habelə müfəssəl planın hazırlanması zamanı nəzərə alınan tələblərə uyğunluğunun müəyyənləşdirilməsi Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+1. 1.8-ci bənddə “Məcəllənin 75.2.1-75.2.3-cü maddələrində müəyyən edilən sənədləri” sözləri “Məcəllənin 75.2.1-ci, 75.2.3-cü maddələrində göstərilən sənədləri, habelə Məcəllənin 75.2.2-ci maddəsində nəzərdə tutulan tikinti layihəsinin tikinti ərazisinin baş planı və tikinti layihəsinin memarlıq-planlaşdırma bölmələrini” sözləri ilə əvəz edilsin.
+2. 3.2-ci bəndə “orqanının” sözündən sonra “, Bakı şəhərinin və digər şəhərlərin inzibati ərazisində isə Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin” sözləri əlavə edilsin.
+3. 3.3-cü bənd aşağıdakı redaksiyada verilsin:
+“3.3. Şəhərsalma əsaslandırılması dörd nüsxədə işlənilməlidir. Bir nüsxə layihəçidə qalır, bir nüsxə sifarişçiyə verilir, digər nüsxələri isə tikintiyə icazə verən orqanda (qurumda) və Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsində saxlanılır.”.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 30 avqust 2018-ci il
+№ 369
