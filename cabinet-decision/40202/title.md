@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 28 dekabr tarixli 212 nömrəli qərarı ilə təsdiq edilmiş “Mobil cihazların qeydiyyatının aparılması Qaydası”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1187-VQD nömrəli Qanununun tətbiqi və “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 26 dekabr tarixli 621 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 26 iyun tarixli 149 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 28 dekabr tarixli 212 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 12, maddə 1257; 2014, № 4, maddə 444, № 6, maddə 747; 2016, № 10, maddə 1717) ilə təsdiq edilmiş “Mobil cihazların qeydiyyatının aparılması Qaydası”na aşağıdakı məzmunda 4.4-1-ci bənd əlavə edilsin:
+“4.4-1. Satış və digər sahibkarlıq fəaliyyəti məqsədi ilə hüquqi və fiziki şəxslər tərəfindən idxal olunarkən gömrük rüsumu və əlavə dəyər vergisi tutulmaqla rəsmiləşdirilmiş mobil cihazlar istisna olmaqla, fiziki şəxs tərəfindən şəxsi istehlakı üçün ölkəyə gətirilən mobil cihazların qeydiyyata alınmasına görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilmiş məbləğdə dövlət rüsumu ödənilir.”.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 18 sentyabr 2018-ci il
+№ 402
