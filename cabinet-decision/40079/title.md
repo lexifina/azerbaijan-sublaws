@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 oktyabr tarixli 442 nömrəli qərarı ilə təsdiq edilmiş “Vergi orqanları işçilərinin sosial müdafiəsinin gücləndirilməsi, vergi orqanlarının maddi-texniki bazasının möhkəmləndirilməsi, vergi sahəsində elmi-texniki potensialın artırılması məqsədi ilə Azərbaycan Respublikası Vergilər Nazirliyinin hesabına köçürülən vəsaitdən istifadə Qaydası”nda dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikası Vergilər Nazirliyinin təklifinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 oktyabr tarixli 442 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 10, maddə 1904; 2018, № 3, maddə 587) ilə təsdiq edilmiş “Vergi orqanları işçilərinin sosial müdafiəsinin gücləndirilməsi, vergi orqanlarının maddi-texniki bazasının möhkəmləndirilməsi, vergi sahəsində elmi-texniki potensialın artırılması məqsədi ilə Azərbaycan Respublikası Vergilər Nazirliyinin hesabına köçürülən vəsaitdən istifadə Qaydası”nın 3.2.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda 3.2.7-ci yarımbənd əlavə edilsin:
+“3.2.7. Vergilər Nazirliyinin təsisçisi olduğu və ya idarəetməsində olan kütləvi informasiya vasitələrinə, o cümlədən sahibi olduğu internet informasiya ehtiyatlarına maliyyə yardımının ayrılmasına.”.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 18 sentyabr 2018-ci il
+№ 399
