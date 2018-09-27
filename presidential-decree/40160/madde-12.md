@@ -1,0 +1,10 @@
+Maddə 12 - Məsuliyyət
+12.1. Bu Saziş və ya İcra Anlaşmaları çərçivəsində həyata keçirilən fəaliyyətlərlə əlaqədar olaraq, Tərəflərdən heç biri özünün və ya aidiyyəti qurumlarının işçilərinin xəsarət alması və ya ölümü və ya özünün və ya aidiyyəti qurumlarının əmlakına dəyən hər hansı zərər və ya itki və ya tapşırıqların uğursuzluğu ilə bağlı, qəsdən törədilməsi istisna olmaqla, belə yaralanmaların, ölümün, itkinin və ya uğursuzluğun laqeydlik və digər səbəblərdən irəli gəlməsindən asılı olmayaraq, digər Tərəfə və ya digər Tərəfin aidiyyəti qurumuna qarşı iddia qaldırmır.
+12.2. Bundan əlavə, hər bir Tərəf məsuliyyətdən qarşılıqlı azad olunmanı özünün aidiyyəti qurumuna İcra Anlaşması çərçivəsində həyata keçirilən tədbirlərlə bağlı olan və ya ondan irəli gələn yaralanma, ölüm, zərər, itki və ya uğursuzluq üçün digər Tərəfə, digər Tərəfin aidiyyəti qurumuna və digər Tərəfin və ya onun aidiyyəti qurumunun işçilərinə qarşı bütün iddialardan imtina etməsini tələb etməklə, kontrakt bağlamaqla və digər formada şamil edir.
+12.3. Məsuliyyətdən qarşılıqlı şəkildə azadolunma aşağıdakılara şamil edilmir:
+a) Tərəf və onun aidiyyəti qurumu arasında və ya onun aidiyyəti qurumları arasında olan iddialara;
+b) bədən xəsarəti, sağlamlığın digər formada pozulması və ya ölüm halları ilə əlaqədar fiziki şəxs, onun vərəsələri və ya hüququn subroqasiya qaydasında ötürüldüyü şəxslər tərəfindən qaldırılan iddialara;
+c) əqli mülkiyyətlə əlaqədar iddialara; və
+d) Tərəfin qarşılıqlı şəkildə məsuliyyətdən azadolunmaya riayət etməməsi və ya Tərəfin aidiyyəti qurumu tərəfindən qarşılıqlı şəkildə məsuliyyətdən azadolunmaya riayət edilməsini təmin edə bilməməsi səbəbindən irəli gələn zərər üzrə iddialara.
+12.4. Üçüncü şəxslərin iddialarına görə məsuliyyət daşıya biləcəkləri təqdirdə, Tərəflər istənilən mümkün məsuliyyətin müvafiq qaydada və ədalətli şəkildə bölüşdürülməsini təmin etmək məqsədilə və hər hansı belə iddialardan müdafiə barədə dərhal məsləhətləşmələr aparırlar.
+12.5. Bu Saziş Tərəflərin dövlətlərinin Tərəf olduğu digər beynəlxalq sazişlərdən irəli gələn hüquqlarına və öhdəliklərinə təsir etmir.
