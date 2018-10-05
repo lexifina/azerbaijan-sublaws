@@ -1,0 +1,5 @@
+Maddə 11
+Bu Saziş qeyri-müəyyən müddətə bağlanılır və Tərəflərin onun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirilməsi barədə diplomatik kanallar vasitəsilə sonuncu yazılı bildirişinin alındığı tarixdən qüvvəyə minir və Tərəflərdən birinin digər Tərəfə ən azı 6 (altı) ay qalmış ləğv etmək niyyəti barədə yazılı şəkildə bildiriş göndərmədiyi təqdirdə qüvvədə qalır.
+Bu Sazişin qüvvədən düşməsi bu Saziş çərçivəsində onun qüvvədə olduğu müddətdə təsərrüfat subyektlərinin bağladıqları müqavilələrdə nəzərdə tutulan öhdəliklərin yerinə yetirilməsinə təsir göstərmir.
+Bakı şəhərində 2018-ci il 10 avqust tarixində, iki əsl nüsxədə, hər biri Azərbaycan, tacik və rus dillərində imzalanmışdır, bütün mətnlər eyni qüvvəyə malikdir. Bu Sazişin müddəalarının təfsiri ilə bağlı fikir ayrılığı yarandığı təqdirdə, rus dilində olan mətndən istifadə ediləcəkdir.
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi adından (imza) | Tacikistan Respublikasının İqtisadi İnkişaf və Ticarət Nazirliyi adından (imza)

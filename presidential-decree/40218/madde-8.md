@@ -1,0 +1,2 @@
+Maddə 8
+Tərəflər bu Sazişin effektiv şəkildə həyata keçirilməsi, praktiki birgə fəaliyyətin əlaqələndirilməsi və bu Sazişin həyata keçirilməsi ilə bağlı yaranan problemlərin müəyyənləşdirilməsində qarşılıqlı məqbul həllərin hazırlanması məqsədilə Azərbaycan Respublikası ilə Tacikistan Respublikası arasında ticarət-iqtisadi əməkdaşlıq üzrə Hökumətlərarası Komissiya çərçivəsində müzakirələr və məsləhətləşmələr aparırlar.
