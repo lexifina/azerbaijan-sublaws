@@ -1,4 +1,4 @@
-Azərbaycan Respublikası Prezidentinin 2016-cı il 10 mart tarixli 828 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatasının Nizamnaməsi”ndə dəyişikliklər edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2016-cı il 10 mart tarixli 828 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatasının Nizamnaməsi”ndə dəyişikliklər edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikası Prezidentinin 2016-cı il 10 mart tarixli 828 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 3, maddə 449) ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatasının Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
@@ -23,3 +23,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 iyun 2017-ci il
 № 1499
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+4 oktyabr 2018-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 oktyabr 2018-ci il, № 223, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 10, maddə 1988)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 oktyabr 2018-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə ləğv edilmişdir.
