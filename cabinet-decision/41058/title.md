@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 noyabr tarixli 500 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikası Dövlət Neft Şirkətinin Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Vergilər Nazirliyi, Azərbaycan Respublikasının Energetika Nazirliyi və Azərbaycan Respublikasının Dövlət Gömrük Komitəsi ilə razılaşdırılmış təklifinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 noyabr tarixli 500 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 11, maddə 2164; 2018, № 3, maddə 586; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 3 sentyabr tarixli 375 nömrəli qərarı) ilə təsdiq edilmiş “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “2710 12 413 0” və “2710 12 510 1” alt yarımmövqelərinə aid sətirlərinin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “15” rəqəmi “0” rəqəmi ilə əvəz edilsin.
+2. Bu qərar 2018-ci ilin 1 oktyabr tarixindən tətbiq olunur və 90 (doxsan) gün müddətində qüvvədədir.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 17 oktyabr 2018-ci il
+№ 455
