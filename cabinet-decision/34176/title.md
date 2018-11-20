@@ -1,0 +1,64 @@
+“Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın təsdiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının 2016-cı il 15 mart tarixli 176-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 20 aprel tarixli 866 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı” təsdiq edilsin (əlavə olunur).
+Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
+Bakı şəhəri, 24 noyabr 2016-cı il
+№ 481
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 24 noyabr tarixli 481 nömrəli qərarı ilə təsdiq edilmişdir.
+Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin
+SİYAHISI
+1. Dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və videomaterialların, mal (məmulatların) və dini məzmunlu digər məlumat materiallarının istehsalına, idxalına, ixracına və yayılmasına razılıq.
+2. Dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və videomaterialların, mal (məmulatların) və dini məzmunlu digər məlumat materiallarının satışı ilə bağlı ixtisaslaşdırılmış satış məntəqələrinin yaradılmasına razılıq.
+3. Dəniz nəqliyyatı sahəsində beynəlxalq müqavilələrə uyğun olaraq verilən sənədlər.
+4. Gəmi agenti xidmətlərinin göstərilməsi üçün sertifikat.
+5. “İxrac nəzarəti haqqında” Azərbaycan Respublikasının Qanununa əsasən ixrac nəzarətinə düşən malların (işlərin, xidmətlərin, əqli fəaliyyətin nəticələrinin) ixracı, təkrar ixracı, idxalı, təkrar idxalı və tranziti üçün icazə.
+6. İxrac məqsədli neft-qaz fəaliyyətinə xüsusi iqtisadi rejimin tətbiqi haqqında şəhadətnamə.
+7. İxrac məqsədli neft-qaz fəaliyyətinə görə güzəştləri əldə etmək üçün Azərbaycan Respublikasına idxal ediləcək avadanlıq və materialların siyahısının (idxal siyahısının) qeydə alınması.
+8. Avtovağzalın (avtostansiyanın) fəaliyyət göstərməsi üçün verilən pasport.
+9. Beynəlxalq avtomobil daşımalarını həyata keçirən xarici dövlətlərin nəqliyyat vasitələrinin Azərbaycan Respublikasının ərazisinə giriş-çıxış, yüklənmə və tranzit keçid hüququnu müəyyənləşdirən “İcazə” blankı.
+10. Azərbaycan Respublikası ilə beynəlxalq avtomobil daşımaları haqqında beynəlxalq müqavilə bağlamış xarici ölkələrin ərazisində beynəlxalq avtomobil daşımalarını yerinə yetirmək üçün avtodaşıyıcılara verilən xarici ölkələrin “İcazə” blankı.
+11. Azərbaycan Respublikası ərazisində avtomobil nəqliyyatı vasitələri ilə sərnişin və yük daşımalarını həyata keçirən vergi ödəyicilərinin hər bir avtomobil nəqliyyatı vasitəsi üçün verilən “Fərqlənmə nişanı”.
+12. Vergi ödəyicilərinin öz istehsal fəaliyyətini təmin etmək üçün işçilərinin və özünəməxsus yüklərin daşınmasında istifadə olunan avtomobil nəqliyyatı vasitələri üçün verilən “Xüsusi fərqlənmə nişanı”.
+13. Avtomobil nəqliyyatı ilə müntəzəm şəhərdaxili (rayondaxili), şəhərlərarası (rayonlararası) və beynəlxalq marşrut üzrə sərnişin daşınması (sərnişin daşınmasının təşkili) haqqında müqavilə.
+14. Təsisçisi və ya redaksiyasının daimi yeri Azərbaycan Respublikasının hüdudlarından kənarda olan xarici dövri mətbu nəşrlərin Azərbaycan Respublikasında yayılmasına razılıq.
+15. Qida təhlükəsizliyi sertifikatı, qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınmasına dair reyestrdən çıxarış.[^1]
+16. Dərman vasitəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsi.
+17. Dərman vasitələrinin Azərbaycan Respublikasının ərazisinə idxalına icazə.
+18. Səlahiyyətli iqtisadi operator statusunun verilməsi haqqında qərar.
+19. Rüsumsuz ticarət mağazasının yaradılmasına icazə.
+20. Elektrik enerjisinin nəqlinə icazə.
+21. Elektrik enerjisinin paylanmasına icazə.
+22. Elektrik enerjisinin ixrac və idxal edilməsinə icazə.
+23. Müvafiq icra hakimiyyəti orqanı tərəfindən müəyyən edilən güc həddindən yuxarı elektrik qurğularının istismara buraxılış aktı.
+24. Qazın istehsalına və təbii qazın emalına icazə.
+25. Qazın nəqli üçün icazə.
+26. Qazın paylanmasına icazə.
+27. Yeraltı qaz anbarlarının işlənməsi, tikilməsi və istismarına icazə.
+28. Sənaye qaz qurğusunun istismarına icazə.
+29. Neft və qaz yataqlarının kəşfiyyatına icazə.
+30. Neft və qaz yataqlarının işlənməsi və hasilatına icazə.
+31. Neft və neft məhsullarının emalına icazə.
+32. Neft və neft məhsullarının boru kəmərləri vasitəsilə nəqlinə icazə.
+33. Əcnəbilərin və vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasının ərazisində haqqı ödənilən əmək fəaliyyəti ilə məşğul olmaları üçün iş icazəsi.
+34. İdman mərc oyunlarının həyata keçirilməsi məqsədi ilə hüquqi şəxsin akkreditasiyası haqqında qərar.
+35. Xüsusi iqtisadi zonanın qeydiyyat şəhadətnaməsi.
+36. Qiymətli metallardan hazırlanmış məhsulların, o cümlədən zərgərlik və digər məişət məmulatlarının dövlət əyar damğası.
+37. Sənaye parkının qeydiyyat şəhadətnaməsi.
+38. Texnologiyalar parkının qeydiyyat şəhadətnaməsi.
+39. Texnoloji biznes inkubatorunun qeydiyyat şəhadətnaməsi.
+40. Sənaye, yaxud texnologiyalar parklarının rezidenti, idarəedici təşkilatı və operatoru, habelə investisiya təşviqi sənədi almış hüquqi şəxslər və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslər tərəfindən texnikanın, texnoloji avadanlıqların və qurğuların idxalı üçün təsdiqedici sənəd.
+41. İnvestisiya təşviqi sənədi.
+42. Açıq məkanda reklamın yerləşdirilməsinə icazə.
+43. Ümumi istifadədə olan avtomobil yolları istisna olmaqla, avtomobil yollarının qorunma (mühafizə) zolağında sahibkarlıq fəaliyyəti ilə məşğul olmaq istəyən hüquqi və fiziki şəxslərlə bağlanılan müqavilə.
+44. Tikintiyə icazə.
+45. Tikinti obyektinin istismarına icazə.
+46. Audiovizual əsərin, fonoqramın, kompüter proqramının, məlumat toplusunun, kitabın nüsxələrinə verilən nəzarət markası.
+47. Səyyar (mövsümi) ticarət və xidmət yerlərinin müəyyən edilməsinə görə icazə.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 noyabr 2018-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2439)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 15-ci hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    15. Yeyinti məhsullarının gigiyenik sertifikatı.
