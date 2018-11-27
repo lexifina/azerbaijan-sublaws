@@ -1,0 +1,3 @@
+Maddə 1
+Tərəflər uzunmüddətli tərəfdaşlıq, hüquq bərabərliyi prinsipləri, Tərəflərin dövlətlərinin qarşılıqlı mənfəəti əsasında, beynəlxalq hüququn hamılıqla qəbul edilmiş prinsip və normalarını nəzərə alaraq və Azərbaycan Respublikasının qanunvericiliyinə və Rusiya Federasiyasının qanunvericiliyinə uyğun olaraq Tərəflərin dövlətləri arasında iqtisadi əməkdaşlığın inkişafına yardım edirlər.
+Tərəflərdən hər biri öz dövlətinin ərazisində və öz dövlətinin qanunvericiliyinə uyğun olaraq əməkdaşlıq edən təsərrüfat subyektlərinə əlverişli şərait yaradır və digər Tərəfin maraqlarına zərər vura biləcək hərəkətlərdən çəkinir.

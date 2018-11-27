@@ -1,0 +1,3 @@
+Maddə 4
+Tərəflər Azərbaycan Respublikasının qanunvericiliyinə və Rusiya Federasiyasının qanunvericiliyinə uyğun olaraq bağlanmış müqavilələr əsasında təşkilati-hüquqi formasından və mülkiyyət formasından asılı olmayaraq təsərrüfat subyektləri arasında birbaşa əlaqələrin qurulmasına yardım edirlər.
+Göndərilən malların və göstərilən xidmətlərin həcmi, nomenklatura, qiymətləri, eləcə də qarşılıqlı hesablaşmaların şərtləri və qaydaları təsərrüfat subyektlərinin bağladıqları müvafiq müqavilələrdə göstərilir. Tərəflər dövlətlərinin qanunvericiliyində başqa hal nəzərdə tutulmayıbsa, bu müqavilədən irəli gələn öhdəliklər üzrə məsuliyyət daşımırlar.
