@@ -1,0 +1,4 @@
+Maddə 2
+Bu Protokol əsasında məlumat mübadiləsi Tərəflərin razılığı ilə müəyyən edilən formaya uyğun olaraq, rus dilində məlumatın ötürülməsi yolu ilə həyata keçirilir.
+Bu Protokol əsasında məlumat mübadiləsi Tərəflərin dövlətlərinin qanunvericiliyinə müvafiq olaraq və bu Protokolun 1-ci maddəsində göstərilən, Tərəflərin səlahiyyətli bölmələrinin və səlahiyyətli bölmələrinin məsul şəxslərinin səlahiyyətləri çərçivəsində həyata keçirilir.
+Tərəflərin dövlətlərinin fiziki və hüquqi şəxslərinin nəzarət edilən, idxal-ixracı məhdudlaşdırılmış, həmçinin keçirilməsi qadağan olunmuş mallar barədə məlumatlandırılması məqsədilə Tərəflər belə malların siyahısını Tərəflərin dövlətlərinin vətəndaşları üçün açıq rəsmi internet resurslarında bu malların Tərəflərin dövlətlərinin dövlət sərhədlərindən keçirilməsinə icazə verən Tərəflərin dövlətlərinin rəsmi orqanlarının adlarını qeyd etməklə dərc edirlər.
