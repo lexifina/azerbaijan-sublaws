@@ -1,0 +1,2 @@
+Maddə 5
+Tərəflər bu Saziş çərçivəsində digər Tərəfdən alınan surətlərin (rəqəmsal surətlərin) yalnız elmi tədqiqat məqsədləri üçün, həmçinin hər iki dövlətin tarixi ilə bağlı olan mühüm tədbirlərin (sərgilərin, konfransların və s.) keçirilməsi üçün istifadə edilməsi barədə razılığa gəldilər. Belə sənədlərin hər hansı nəşri yalnız həmin sənədlərin əslinin saxlandığı Tərəfin yazılı razılığı ilə mümkündür.
