@@ -1,0 +1,2 @@
+Maddə 4
+Məsləhətləşmələrin gündəliyi, tarixi və yeri, eləcə də heyətlərin tərkibi diplomatik kanallar vasitəsilə əlaqələndirilir. Tərəflər görüş keçirilən yerə gediş-gəliş nəqliyyat xərcləri və mehmanxana xərcləri də daxil olmaqla görüşlərdə iştirakla bağlı öz müvafiq xərclərini ödəyir və ev sahibliyi edən Tərəf məsləhətləşmələrin keçirilməsi üçün zəruri olan ofis imkanlarım və yerli nəqliyyatı təmin edir.

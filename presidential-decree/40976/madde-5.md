@@ -1,0 +1,2 @@
+Maddə 5
+Tərəflər, məsləhətləşmə görüşlərdə ikitərəfli münasibətlərin siyasi, iqtisadi, konsulluq, mədəni, texnoloji və elmi sahələrdə inkişafını nəzərdən keçirir və qiymətləndirir və bu münasibətlərin daha da genişləndirilməsi üçün fikir mübadiləsi aparırlar. Tərəflər, həmçinin beynəlxalq və regional məsələlər və ümumi maraq doğuran proseslərə dair fikir mübadiləsi aparır və zəruri olduqda, regional və ya beynəlxalq məsələlərdə ikitərəfli əməkdaşlığı müzakirə edirlər.
