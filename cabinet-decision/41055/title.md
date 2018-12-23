@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 24 may tarixli 75 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət büdcəsinin tərtibi və icrası Qaydaları”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1198-VQD nömrəli Qanununun tətbiqi və “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 31 oktyabr tarixli 809 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 234 nömrəli Fərmanının 1.2-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 24 may tarixli 75 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 5, maddə 391; 2005, № 4, maddə 377, № 6, maddə 548; 2007, № 2, maddələr 197, 201; 2008, № 2, maddə 105, № 9, maddə 862; 2009, № 11, maddə 936; 2012, № 1, maddə 44; 2014, № 2, maddə 201; 2016, № 5, maddə 955, № 9, maddə 1596; 2017, № 6, maddə 1237, № 10, maddə 1934, № 11, maddələr 2153, 2159; 2018, № 4, maddə 782; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 27 oktyabr tarixli 468 nömrəli Qərarı) ilə təsdiq edilmiş “Dövlət büdcəsinin tərtibi və icrası Qaydaları”nın 6.4-cü bəndi ləğv edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 20 dekabr 2018-ci il
+№ 554
