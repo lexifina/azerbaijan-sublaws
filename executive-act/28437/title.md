@@ -1,13 +1,7 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü | AZƏRBAYCAN RESPUBLİKASI SƏHİYYƏ NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
-Qəbul edildiyi tarix | 13.10.2014
-Qeydiyyat nömrəsi | 39
-Adı | Rezidenturanı bitirən həkim-mütəxəssislərin iş yerlərinə göndərilməsi qaydalarının təsdiq edilməsi barədə
-Rəsmi dərc edildiyi mənbə
-Qüvvəyə minmə tarixi | 21.10.2014
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 220.010.000
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201410130039
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 20.10.2014
+AZƏRBAYCAN RESPUBLİKASI SƏHİYYƏ NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
+№39
+Bakı şəhəri | 13 oktyabr 2014-cü
+“Rezidenturanı bitirən həkim-mütəxəssislərin iş yerlərinə göndərilməsi qaydalarının təsdiq edilməsi barədə”
 Azərbaycan Respublikası Prezidentinin 2006-cı il 25 may tarixli 413 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.13-cü və 14.5-ci bəndlərini rəhbər tutaraq Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyası
 qərara alır:
 1. “Rezidenturanı bitirən həkim-mütəxəssislərin iş yerlərinə göndərilməsi Qaydaları” təsdiq edilsin (əlavə olunur).
@@ -36,7 +30,7 @@ QAYDALARI
 - müvəffəqiyyət göstəricilərinin (yekun attestasiyanın nəticələri) yüksək olması;
 - rezidenturada oxuyarkən şəxsin apardığı elmi-tədqiqat fəaliyyəti.
 Həmçinin təyinat aparılarkən evli cütlüyün təyinat vaxtı eyni ərəzi üzrə işləmək arzuları nəzərə alınır.
-2.9. Özü və ya himayəsindəki ailə üzvü (valideyn, həyat yoldaşı) I və ya II dərəcə əlilliyi olan şəxs, həmçinin sağlamlıq imkanları məhdud uşağı olan həkim-mütəxəssislərə istəkləri nəzərə alınmaqla təyinat və ya azad təyinat haqqında arayış (2 nömrəli əlavə) verilir. Əri (arvadı) hərbi qulluqçu (zabit, gizir, miçman və müddətdən artıq həqiqi hərbi xidmət keçən hərbi qulluqçu) olan həkim-mütəxəssislərə öz ərinin (arvadının) xidmət yeri nəzərə alınmaqla təyinat verilir, belə imkan olmadıqda isə (yaxud özləri istəsələr) onlara azad təyinat haqqında arayış verilir.[^1]
+2.9. Özü və ya himayəsindəki ailə üzvü (valideyn, həyat yoldaşı) orqanizmin funksiyalarının 61-80 faiz və ya 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxs, həmçinin uşağının əlilliyi müəyyən edilmiş həkim-mütəxəssislərə istəkləri nəzərə alınmaqla təyinat və ya azad təyinat haqqında arayış (2 nömrəli əlavə) verilir. Əri (arvadı) hərbi qulluqçu (zabit, gizir, miçman və müddətdən artıq həqiqi hərbi xidmət keçən hərbi qulluqçu) olan həkim-mütəxəssislərə öz ərinin (arvadının) xidmət yeri nəzərə alınmaqla təyinat verilir, belə imkan olmadıqda isə (yaxud özləri istəsələr) onlara azad təyinat haqqında arayış verilir.[^1]
 2.10. Təyinatı aparılan şəxslər Komissiyanın iclası barədə iclasa 5 iş günü qalmış təhsil aldıqları kilinik baza vasitəsi ilə və Nazirliyin rəsmi internet saytında elan verilməklə məlumatlandırılırlar. Təyinat haqqında qərar həkim-mütəxəssisin iştirakı ilə qəbul edilir. Həkim-mütəxəssis komissiyaya gəlmədiyi təqdirdə təyinat haqqında qərar onun iştirakı olmadan qəbul edilir.
 2.11. Komissiya açıq səsvermə yolu ilə sadə səs çoxluğuna əsasən təyinat barədə qərar qəbul edir. Səslər bərabər olduqda komissiya sədrinin səsi həlledici hesab olunur.
 2.12. Həkim-mütəxəssisin komissiyanın qəbul etdiyi qərardan inzibati və ya məhkəmə qaydasında şikayət etmə hüququ vardır.
@@ -74,7 +68,8 @@ uyğun olaraq azad təyinat verilir.
 / Azərbaycan Respublikası Səhiyyə Nazirliyinin Kadrlar, elm və təhsil şöbəsinin müdiri / _____________________________________ ______________________________________ / (SAA) (imza) / М.Y. / __ ____________ 20__ -ci il.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 dekabr 2018-ci il tarixli 76 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201812170076, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 dekabr 2018-ci il)
+2. 22 noyabr 2021-ci il tarixli 39 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111220039, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 02 dekabr 2021-ci il) (2022-ci ilin iyulun 1-dən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
-[1] 17 dekabr 2018-ci il tarixli 76 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201812170076, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 dekabr 2018-ci il) ilə “Rezidenturanı bitirən həkim-mütəxəssislərin iş yerlərinə göndərilməsi Qaydaları”nın 2.9-cu bəndinin birinci cümləsində “qrup əlil” sözləri “dərəcə əlilliyi olan şəxs” sözləri ilə əvəz edilmişdir.
 
-[^1]: (note text missing in the source)
+[^1]: 17 dekabr 2018-ci il tarixli 76 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201812170076, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 dekabr 2018-ci il) ilə “Rezidenturanı bitirən həkim-mütəxəssislərin iş yerlərinə göndərilməsi Qaydaları”nın 2.9-cu bəndinin birinci cümləsində “qrup əlil” sözləri “dərəcə əlilliyi olan şəxs” sözləri ilə əvəz edilmişdir.
+    22 noyabr 2021-ci il tarixli 39 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111220039, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 02 dekabr 2021-ci il) ilə “Rezidenturanı bitirən həkim-mütəxəssislərin iş yerlərinə göndərilməsi Qaydaları”nın 2.9-cu bəndinin birinci cümləsində “I və ya II dərəcə əlilliyi olan” sözləri “orqanizmin funksiyalarının 61-80 faiz və ya 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş” sözləri ilə və “sağlamlıq imkanları məhdud uşağı olan” sözləri “uşağının əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
