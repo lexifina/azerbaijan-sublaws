@@ -1,0 +1,21 @@
+“Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1375-VQD nömrəli Qanununun tətbiqi və “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 4 iyul tarixli 792 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1375-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasına dair təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+3. “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 4 iyul tarixli 792 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 7, maddə 610; 2009, № 10, maddə 779; 2016, № 4, maddə 661, № 6, maddə 1064, № 11, maddə 1840; 2017, № 6, maddə 1083) aşağıdakı dəyişikliklər edilsin:
+3.1. 2.1-ci bənd aşağıdakı redaksiyada verilsin:
+“2.1. “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun 6.5-ci, 21.1-ci maddələrində, 27.3-cü maddəsinin dördüncü cümləsində və 59-cu maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;”
+3.2. aşağıdakı məzmunda 2.1-1-ci bənd əlavə edilsin:
+“2.1-1. həmin Qanunun 7.7-ci, 9.2-ci, 14.1-1.1-ci və 14.1-1.4-cü maddələrində, 15.5-ci maddəsinin ikinci cümləsində, 18-ci, 21.7-ci, 21-1.4-cü, 26.3-cü maddələrində, 27.3-cü maddəsinin birinci cümləsində və 48.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;”;
+3.3. 2.2-1-ci bənddə “nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini” sözləri “orqan (qurum)” dedikdə” sözləri ilə, “dayanacaq məntəqələrinə və avtomobil duracaqlarına, habelə yerüstü və yeraltı keçidlərə və xüsusi operativ nəqliyyat vasitələri üçün əlavə yollara” sözləri “yeraltı keçidlərə, metro çıxışlarına və velosiped zolaqlarına” sözləri ilə, “həyata keçirir” sözləri “nəzərdə tutulur” sözləri ilə əvəz edilsin və həmin bənddən “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılsın;
+3.4. 2.2-2-ci və 2.2-3-cü bəndlərdə “nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini” sözləri “orqan (qurum)” dedikdə” sözləri ilə, “həyata keçirir” sözləri “nəzərdə tutulur” sözləri ilə əvəz edilsin və həmin bəndlərdən “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılsın;
+3.5. 2.4-cü bənddə “müvafiq icra hakimiyyəti orqanı” sözləri “orqan (qurum)” sözləri ilə əvəz edilsin və həmin bənddən “Azərbaycan Respublikasının Nazirlər Kabineti yanında” sözləri çıxarılsın.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 27 dekabr 2018-ci il
+№ 443
