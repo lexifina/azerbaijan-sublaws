@@ -1,0 +1,17 @@
+“Azərbaycan Respublikasının Əmək Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1448-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 15 aprel tarixli 122 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1448-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. “Azərbaycan Respublikası Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 15 aprel tarixli 122 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 4, maddə 231; 2000, № 3 (I kitab), maddə 159; 2008, № 7, maddə 611, № 8, maddə 719, № 10, maddə 896; 2009, № 2, maddə 71, № 12, maddələr 977, 987; 2011, № 7, maddə 633; 2012, № 6, maddə 545; 2014, № 7, maddə 791, № 11, maddə 1408, № 12, maddə 1570; 2015, № 1, maddə 20; 2016, № 6, maddə 1050; 2018, № 10, maddə 2007) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+2.1. ikinci abzasa “Məcəlləsinin” sözündən sonra “3-cü maddəsinin 5-1-ci hissəsində,” sözləri əlavə edilsin və həmin abzasda “3-cü hissəsinin birinci cümləsində” sözləri “2-2-ci (hər iki halda) və 4-cü hissələrində, 3-cü hissəsinin birinci cümləsində” sözləri ilə əvəz edilsin;
+2.2. iyirmi ikinci abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda iyirmi üçüncü abzas əlavə edilsin:
+“həmin Məcəllənin 3-cü maddəsinin 5-1-ci hissəsində, 49-cu maddəsinin 2-2-ci (hər iki halda) və 4-cü hissələrində “orqan” dedikdə Azərbaycan Respublikasının Vergilər Nazirliyi nəzərdə tutulur.”.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının Əmək Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 28 dekabr 2018-ci il
+№ 458
