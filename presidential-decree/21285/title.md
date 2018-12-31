@@ -1,0 +1,25 @@
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin yol patrul xidməti əməkdaşlarının sosial müdafiəsinin gücləndirilməsi və yol hərəkətinin tənzimlənməsi sahəsində bəzi tədbirlər haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin yol patrul xidmətini həyata keçirən əməkdaşlarının sosial müdafiəsini gücləndirmək və onlar tərəfindən qulluq vəzifələrinin icrasına nəzarəti artırmaq məqsədi ilə qərara alıram:
+1. Yol hərəkəti qaydalarının, yol hərəkəti təhlükəsizliyinin təmin edilməsi və avtomobil yollarından istifadə qaydalarının pozulmasına görə Azərbaycan Respublikası Daxili İşlər Nazirliyinin Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən tətbiq etdiyi cərimələrdən, nəqliyyat vasitələrinin müşayiət olunması və haqqı ödənilən digər əlavə xidmətlərdən həmin Nazirliyin “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 23-cü maddəsinin II hissəsində nəzərdə tutulan hesabına köçürülən vəsaitin 25 faizi Azərbaycan Respublikası Daxili İşlər Nazirliyinin yol patrul xidmətini həyata keçirən və yol hərəkətinin tənzimlənməsinə cəlb edilən əməkdaşlarının aylıq vəzifə maaşlarına əlavələrin verilməsi üçün istifadə olunsun.[^1]
+2. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+2.1. yol hərəkəti qaydalarının pozulması ilə əlaqədar törədilmiş inzibati xətalara görə cərimələrin yalnız bank və ya plastik kart vasitəsilə ödənilməsini təmin etmək üçün qanunvericiliyə müvafiq dəyişikliklərin edilməsi barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.2. inzibati xəta törətmiş şəxsin sürücülük vəsiqəsinin götürülməsi ilə əlaqədar “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun müddəalarının Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin müvafiq müddəalarına uyğunlaşdırılmasına dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.3. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 6 aprel tarixli 60 nömrəli qərarı ilə təsdiq edilmiş “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən ödənilən cərimələrdən daxil olan vəsaitin təyinatı üzrə istifadə olunması Qaydası”nı bu Fərmana uyğunlaşdırsın;
+2.4. bu Fərmandan irəli gələn digər məsələləri həll etsin.
+3. Azərbaycan Respublikasının Daxili İşlər Nazirliyinə tapşırılsın ki:
+3.1. yol hərəkəti qaydalarının pozulması ilə əlaqədar inzibati xəta törətmiş şəxslərdən sürücülük vəsiqələrinin yalnız Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində nəzərdə tutulmuş hallarda götürülməsini təmin etsin;
+3.2. yol hərəkəti təhlükəsizliyinin təmin edilməsi sahəsində xidmət edən əməkdaşlar tərəfindən qulluq vəzifələrinin icrası və inzibati xətalara baxılması zamanı qanunvericiliyin tələblərinə ciddi riayət olunmasına nəzarəti gücləndirsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 14 fevral 2011-ci il
+№ 378
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+22 may 2018-ci il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 may 2018-ci il, № 115, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №5, maddə 954)
+25 dekabr 2018-ci il tarixli 438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 12, I kitab, maddə 2595)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 may 2018-ci il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən ödənilən cərimələrdən daxil olan vəsaitin 25 faizi Azərbaycan Respublikası Daxili İşlər Nazirliyinin yol patrul xidmətini həyata keçirən və yol hərəkətinin tənzimlənməsinə cəlb olunan əməkdaşlarının aylıq vəzifə maaşlarına əlavənin verilməsi üçün istifadə olunsun.
+    25 dekabr 2018-ci il tarixli 438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsində “və yol hərəkəti təhlükəsizliyinin təmin edilməsi” sözləri “, yol hərəkəti təhlükəsizliyinin təmin edilməsi və avtomobil yollarından istifadə” sözləri ilə əvəz edilmişdir.
