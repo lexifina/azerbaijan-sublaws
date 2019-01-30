@@ -1,0 +1,3 @@
+Maddə 3
+Bu Saziş çərçivəsində əldə edilmiş əqli mülkiyyət və tədqiqatların nəticələri üzərində hüquqlar Tərəflərin töhfələrinə uyğun olaraq müştərək mülkiyyət hesab ediləcək. Bu Sazişin icrasına məsul olan səlahiyyətli orqanlar arasında belə əqli mülkiyyətin istifadə qaydaları və şərtləri haqqında yazılı protokollar və müqavilələr hazırlana bilər.
+Tərəflər bu Saziş çərçivəsində özləri və onların nümayəndələri tərəfindən əməkdaşlıq dövründə əldə edilmiş elmi və texnoloji məlumatları Tərəflərin yazılı razılığı olmadan dərc etməməyi və hər hansı üçüncü bir tərəfə ötürməməyi öhdələrinə götürürlər.
