@@ -1,0 +1,7 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 25 mart tarixli 55 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası Dövlət bayrağının qaldırılması (asılması), endirilməsi, saxlanılması və istehsalı Qaydaları”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Dövlət Bayrağının təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 2 noyabr tarixli 1331-VKQ nömrəli Konstitusiya Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 14 noyabr tarixli 682 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 25 mart tarixli 55 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 3, maddə 260; 2013, № 10, maddə 1234; 2017, № 4, maddə 620; 2018, № 6, maddə 1370) ilə təsdiq edilmiş “Azərbaycan Respublikası Dövlət bayrağının qaldırılması (asılması), endirilməsi, saxlanılması və istehsalı Qaydaları”nın 15-ci hissəsində “Azərbaycan Respublikasının Konstitusiyasında və Qanunun 9.2-ci maddəsində” sözləri “Azərbaycan Respublikası Dövlət Bayrağının təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının Konstitusiya Qanununda” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 13 fevral 2019-cu il
+№ 51
