@@ -60,6 +60,10 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 24 iyun 2009-cu il
 № 107
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 18 may 2017-ci il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 5, maddə 801)
+2. 11 fevral 2019-cu il tarixli 527 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 2, maddə 226)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 10-cu bənd ləğv edilmişdir.
 [^2]: 11 fevral 2019-cu il tarixli 527 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 13-cü bənd ləğv edilmişdir.
