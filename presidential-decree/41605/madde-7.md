@@ -1,0 +1,4 @@
+Maddə 7
+1. Əgər sorğu edilən Tərəf yardımın yerinə yetirilməsinin onun müstəqilliyinə, təhlükəsizliyinə, ictimai qaydaya və ya dövlətin digər əsaslı maraqlarına zərər verdiyini düşünərsə, yaxud da sorğu edilən Tərəfin qanunvericiliyi və ya beynəlxalq öhdəlikləri ilə ziddiyyət təşkil edərsə, bu Saziş çərçivəsində yardımın yerinə yetirilməsindən tam və ya qismən imtina edilir.
+2. Sorğu edilən Tərəf bu maddənin 1-ci bəndinə əsasən yardımın göstərilməsindən imtina olunması haqqında qərar qəbul etməzdən əvvəl, sorğu üzrə yardım göstərilməsinin sorğu edilən Tərəfin zəruri hesab etdiyi şərtlərə əməl edilməklə mümkünlüyü məsələsinə baxılması üçün sorğu edən Tərəflə, mümkün olduqda, məsləhətləşmələr aparır. Sorğu edən Tərəf ona göstərilən yardımın şərtlərinə əməl edir.
+3. Sorğunun yerinə yetirilməsindən tam və ya qismən imtina olunması barədə sorğu edən Tərəfə səbəbi göstərilməklə yazılı məlumat verilir.
