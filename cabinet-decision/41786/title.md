@@ -1,0 +1,7 @@
+“Dövlət zəmanəti ilə alınan borcların Təminat Fondunun vəsaitinin idarə olunması, uçotunun aparılması və istifadəsi Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 10 aprel tarixli 84 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dövlət borcu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 7 dekabr tarixli 1380-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 10 yanvar tarixli 880 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 10 aprel tarixli 84 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 4, maddə 306; 2009, № 11, maddə 936; 2017, № 3, maddə 503, № 7, maddə 1474; 2018, № 8, maddə 1796, № 9, maddə 1938) ilə təsdiq edilmiş “Dövlət zəmanəti ilə alınan borcların Təminat Fondunun vəsaitinin idarə olunması, uçotunun aparılması və istifadəsi Qaydaları”nın 3.4-1-ci bəndində “kredit təşkilatlarına borcları barədə kredit bürosundan müvafiq kredit tarixçəsindən kredit hesabatını və” sözləri “kredit bürosundan özünə aid kredit hesabatını və kredit hesabatında əksini tapmayan” sözləri ilə əvəz edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 18 mart 2019-cu il
+№ 112
