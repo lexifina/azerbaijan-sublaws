@@ -1,0 +1,8 @@
+“Sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması haqqında” Azərbaycan Respublikasının 2015-ci il 20 oktyabr tarixli 1410-IVQ nömrəli Qanununun tətbiqi və sahibkarlıq sahəsində aparılan yoxlamaların dövlət tənzimlənməsinə dair əlavə tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 26 oktyabr tarixli 660 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1430-VQD nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
+“Sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması haqqında” Azərbaycan Respublikasının 2015-ci il 20 oktyabr tarixli 1410-IVQ nömrəli Qanununun tətbiqi və sahibkarlıq sahəsində aparılan yoxlamaların dövlət tənzimlənməsinə dair əlavə tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 26 oktyabr tarixli 660 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1132; 2016, № 8, maddə 1384, № 10, maddə 1633; 2017, № 4, maddə 564, № 11, maddə 1997; Azərbaycan Respublikası Prezidentinin 2019-cu il 23 fevral tarixli 548 nömrəli, 27 fevral tarixli 550 nömrəli və 7 mart tarixli 575 nömrəli fərmanları) 1.1-ci bəndinə “vergi yoxlamalarına” sözlərindən sonra “, gömrük auditinə” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 10 aprel 2019-cu il
+№ 621
