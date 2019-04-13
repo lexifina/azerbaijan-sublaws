@@ -1,0 +1,67 @@
+AZƏRBAYCAN RESPUBLİKASI
+ƏMƏK VƏ ƏHALİNİN SOSİAL MÜDAFİƏSİ NAZİRLİYİNİN KOLLEGİYASI
+Q Ə R A R
+№ 1905000017
+Bakı şəhəri “ 05 “ aprel 2019-cu il
+İşaxtaran kimi qeydiyyata alınmaq üçün elektron ərizənin formasının təsdiq edilməsi barədə
+“Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 3.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi haqqında Əsasnamə”nin 5.10-cu bəndini rəhbər tutaraq Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyası
+qərara alır:
+1.“İşaxtaran kimi qeydiyyata alınmaq üçün elektron ərizənin forması” təsdiq edilsin (əlavə olunur).
+2.Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Hüquq şöbəsinə (G.İsgəndərova) tapşırılsın ki, bu Qərarın qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3.Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Aparatının Ümumi şöbəsinə (L.Abdullayeva) tapşırılsın ki, bu Qərarın surətinin çoxaldılaraq Nazirliyin aidiyyəti struktur bölmələrinə çatdırılmasını təmin etsin.
+4.Qərarın icrasına nəzarət Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin 2019-cu il 19 fevral tarixli 19020011499 nömrəli əmri ilə müəyyən edilmiş kurasiya bölgüsünə əsasən həyata keçirilsin.
+Kollegiyanın sədri Sahil Babayev
+ | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının 5 aprel 2019-cu il tarixli 1905000017 nömrəli qərarı ilə təsdiq edilmişdir.
+İşaxtaran kimi qeydiyyata alınmaq üçün elektron ərizənin forması
+1. FƏRDİ MƏLUMATLAR
+FİN |  | DAXİL ET
+ |  |  | Şəxsiyyət vəsiqəsi
+Adı: |  |  |  | Seriya |  | №
+Soyadı: |  |  | Verilmişdir: |  | Etibarlıdır:
+Ata adı: |  |  | Qeydiyyat ünvanı:
+Doğum tarixi: | gün | ay | il |  | Doğulduğu yer:
+Ailə vəziyyəti | evli | ⃝ | subay | ⃝ |  | Məlumatların doğruluğunu təsdiq et!
+Cinsi: | kişi | ⃝ | qadın | ⃝
+Vətəndaşlığı: | AR vətəndaşı | ⃝ | Əcnəbi və vətəndaşlığı olmayan | ⃝ |  | DOĞRUDUR | YALNIŞDIR
+Əcnəbi və vətəndaşlığı olmayan şəxsin Azərbaycan Respublikasının ərazisində daimi yaşamaq üçün icazə vəsiqəsinin nömrəsi |  | DAXİL ET
+Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxs
+Əlilliyi olan şəxs | ⃝ | Pensiya yaşına iki ildən az qalmış şəxs | ⃝ | Cəzaçəkmə yerlərindən azad edilmiş şəxs | ⃝
+Məcburi köçkün | ⃝ | Yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideyn | ⃝
+20 yaşadək gənc | ⃝ | Sağlamlıq imkanları məhdud 18 yaşınadək uşaqları tərbiyə edən valideyn | ⃝
+ | DAXİL ET
+Ünvanlı dövlət sosial yardımı alan şəxs | ⃝
+ | DAXİL ET
+2. TƏHSİLİ, PEŞƏSİ (İXTİSASI)
+Təhsili: | ali | ⃝ | orta-ixtisas | ⃝ | peşə təhsili | ⃝ | tam orta | ⃝ | ümumi orta | ⃝ | təhsili yoxdur | ⃝⃝
+Təhsil müəssisəsinin adı | Daxil olduğu tarix | Bitirdiyi tarix | İxtisas | Təsdiqedici sənədin №-si
+DİGƏR BİLİK VƏ BACARIQLARI:
+Əsas: - işlə bağlı riyazi hesablama - xarici dil bilikləri - informasiya və kommunikasiya texnologiyaları üzrə bilikləri - ofis avadanlıqları ilə işləmək bacarığı - sahibkarlıq - digər | Ümumi: - planlaşdırma və hesabat vermə - sağlamlıq və əməyin mühafizəsi - digər | Spesifik (peşə üzrə): - peşə üzrə nəzəri bilikləri - peşə üzrə istehsalat təlimi - sürücülük vəsiqəsi - digər
+ |  |  |  |  | DAXİL ET
+Qeyd: Məlumatlar ardıcıllıqla daxil edilir
+3. MƏŞĞULLUQ TARİXÇƏSİ
+İş stajı: | < 1 il | ⃝ | 1 il < 3 il | ⃝ | 3 il < 5 il | ⃝ | 5 il < 10 il | ⃝ | 10 il < | ⃝
+Muzdla işləyən - Azərbaycan Respublikasının Əmək Məcəlləsinə uyğun olaraq işəgötürənlə əmək müqaviləsi (kontrakt) bağlayaraq, müvafiq iş yerlərində əmək fəaliyyətini əməkhaqqı müqabilində yerinə yetirən şəxs | ⃝
+İş yeri | Vəzifəsi | Daxil olduğu tarix | Çıxdığı tarix
+ |  |  |  | DAXİL ET
+Qeyd: Məlumatlar ardıcıllıqla daxil edilir
+Haqqı ödənilən vəzifəyə seçilən, təyin və ya təsdiq edilən | ⃝
+İş yeri | Vəzifəsi | Daxil olduğu tarix | Çıxdığı tarix
+ |  |  |  | DAXİL ET
+Qeyd: Məlumatlar ardıcıllıqla daxil edilir
+Mülki-hüquqi xarakterli müqavilələrlə işləyən - Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq qarşı tərəflə müqavilə bağlayıb əmək münasibətləri yaratmadan müəyyən haqq müqabilində işləri (xidmətləri) yerinə yetirən şəxs | ⃝
+Sifarişçi | İşin (xidmətin) adı | Başlanma | Bitmə
+ |  |  |  | DAXİL ET
+Qeyd: Məlumatlar ardıcıllıqla daxil edilir
+Sahibkar, mülkiyyətində kənd təsərrüfatına yararlı torpaq payı olan, ailə kəndli təsərrüfatının üzvi
+Sahibkar | Fəaliyyət növü | Başlama vaxtı | Bitmə vaxtı
+⃝ |  |  |  | DAXİL ET
+Mülkiyyətində kənd təsərrüfatına yararlı torpaq payı olan | Başlama vaxtı | Bitmə vaxtı
+⃝ |  |  | DAXİL ET
+Ailə kəndli təsərrüfatının üzvi | Başlama vaxtı | Bitmə vaxtı
+⃝ |  |  | DAXİL ET
+Qeyd: Məlumatlar ardıcıllıqla daxil edilir
+Azərbaycan Respublikasının hüdudlarından kənarda qanuni əsaslarla əmək fəaliyyəti ilə məşğul olan Azərbaycan Respublikasının vətəndaşı | ⃝
+İş yeri | Vəzifəsi | Daxil olduğu tarix | Çıxdığı tarix
+ |  |  |  | DAXİL ET
+Qeyd: Məlumatlar ardıcıllıqla daxil edilir
+ | QEYDİYYATDAN KEÇ!
