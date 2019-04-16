@@ -1,0 +1,7 @@
+Maddə 4
+1. Bu Protokolun müddəalarına uyğun olaraq əldə edilən məlumat konfidensial xarakterli hesab edilir və yalnız bu Protokolun həyata keçirilməsi məqsədləri üçün istifadə edilir və belə məlumatı təmin edən Tərəfin yazılı razılığı olmadan üçüncü tərəflərə verilə və ya başqa məqsədlər üçün istifadə edilə bilməz.
+2. Tərəflərdən birinin bu Protokola uyğun olaraq əldə etdiyi məlumat, onun dövlətinin milli qanunvericiliyi ilə özünün analoji xarakterli və məzmunlu məlumatı üçün nəzərdə tutulan eyni konfidensiallıq rejimi ilə təmin olunur.
+3. Belə məlumatdan məhkəmələrdə sübut qismində istifadə Tərəflərin dövlətlərinin milli qanunvericiliyinə müvafiq olaraq müəyyən edilir.
+4. Bu Protokol çərçivəsində emal olunan fərdi məlumatlar Tərəflərin dövlətlərinin milli qanunvericiliyinə, habelə “Fərdi məlumatların avtomatlaşdırılmış qaydada işlənməsi ilə əlaqədar şəxslərin qorunması haqqında” 1981-ci il 28 yanvar tarixli Konvensiyaya uyğun olmalıdır.
+5. Fərdi məlumatların işlənilməsi bu Protokolun müddəalarına uyğun deyildirsə və bu məlumatların işlənilməsi məqsədəuyğun və münasib deyildirsə və ya onların əldə edilməsi məqsədindən kənara çıxırsa, Tərəflər fərdi məlumatların müvafiq düzəlişinin, məhv edilməsinin və ya bloklaşdırılmasının təmin edilməsi üçün bütün zəruri tədbirləri həyata keçirir.
+Belə tədbirlərə, həmçinin, digər Tərəflərin fərdi məlumatların hər bir düzəlişi, məhv edilməsi və ya bloklaşdırılması haqda məlumatlandırılması da daxildir.
