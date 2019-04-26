@@ -1,0 +1,31 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASININ MALİYYƏ NAZİRLİYİNİN KOLLEGİYASI QƏRARI
+Qəbul edildiyi tarix | 15.04.2019
+Qeydiyyat nömrəsi | Q-05
+Adı | “Xidmətlər zərfinin baza hissəsi və əlavə hissəsi üzrə dövlət büdcəsinin vəsaiti hesabına ödənilən sığorta haqları barədə hesabatın forması və təqdim edilməsi Qaydası”nın təsdiq edilməsi haqqında
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 26.04.2019
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 220.030.000
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201904150005
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 25.04.2019
+“Tibbi sığorta haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1441-VQD nömrəli Qanununun tətbiqi və “Tibbi sığorta haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 30 dekabr tarixli 241 nömrəli Fərmanının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 31 yanvar tarixli 502 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası[^1]
+qərara alır:
+1. “Xidmətlər zərfinin baza hissəsi və əlavə hissəsi üzrə dövlət büdcəsinin vəsaiti hesabına ödənilən sığorta haqları barədə hesabatın forması və təqdim edilməsi Qaydası” təsdiq edilsin (əlavə olunur).
+2. Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Xəzinədarlıq Agentliyinə tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin və bu qərardan irəli gələn digər məsələləri həll etsin.
+Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Samir Şərifov
+ | Maliyyə Nazirliyinin 15 aprel 2019-cu il tarixli Q-05 nömrəli Kollegiya Qərarı ilə təsdiq edilmişdir.
+Xidmətlər zərfinin baza hissəsi və əlavə hissəsi üzrə dövlət büdcəsinin vəsaiti hesabına ödənilən sığorta haqları barədə hesabatın forması və təqdim edilməsi
+Q A Y D A S I
+1. Bu Qayda “Tibbi sığorta haqqında” Azərbaycan Respublikasının Qanununun 15-11.13-cü maddəsinə uyğun olaraq hazırlanmışdır və xidmətlər zərfinin baza hissəsi və xidmətlər zərfinin əlavə hissəsi üzrə dövlət büdcəsinin vəsaiti hesabına ödənilən sığorta haqları barədə hesabatın (bundan sonra – hesabat) formasını və təqdim edilməsi qaydasını müəyyən edir.
+2. Bu Qaydada istifadə edilmiş anlayışlar “Tibbi sığorta haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş mənaları ifadə edir.
+3. Hesabat bu Qaydaya əlavə ilə müəyyən edilmiş formada xidmətlər zərfinin baza hissəsi və əlavə hissəsi üzrə dövlət büdcəsinin vəsaiti hesabına ödənilən sığorta haqlarının təsdiq edilmiş bölgüsünə uyğun olaraq İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin təqdim etdiyi sifariş sənədləri üzrə aparılmış maliyyələşmələr əsasında rüblük (artan yekunla) tərtib olunmaqla Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Xəzinədarlıq Agentliyinin direktoru və Nazirliyin aparatının Sosial sahələrin maliyyəsi şöbəsinin müdiri tərəfindən imzalanır.
+4. Hesabat hər rüb bitdikdən sonra 30 gün müddətindən gec olmayaraq Azərbaycan Respublikasının Maliyyə Nazirliyi tərəfindən İcbari Tibbi Sığorta üzrə Dövlət Agentliyinə təqdim olunur.
+ | “Xidmətlər zərfinin baza hissəsi və əlavə hissəsi üzrə dövlət büdcəsinin vəsaiti hesabına ödənilən sığorta haqları barədə hesabatın forması və təqdim edilməsi Qaydası”na əlavə
+Xidmətlər zərfinin baza hissəsi və xidmətlər zərfinin əlavə hissəsi üzrə dövlət büdcəsinin vəsaiti hesabına ödənilən sığorta haqları barədə hesabat / 20___ilin __rübü / min manatla / Sıra N Maddə Kontingentin sayı, nəfərlə Adambaşına düşən sığorta haqqının məbləği, manatla Plan Açılıb Qalıq / 1. Xidmətlər zərfinin baza hissəsi üzrə / 2. Xidmətlər zərfinin əlavə hissəsi üzrə: / 2.1. Azərbaycan Respublikasının Əmək Məcəlləsinə uyğun olaraq bağlanmış və hüquqi qüvvəyə minmiş əmək müqaviləsi və ya Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq mülki-hüquqi müqavilə əsasında işləmədiyi və sahibkarlıq fəaliyyəti ilə məşğul olmadığı hallarda: / 2.1.1. Azərbaycan Respublikasının vətəndaşı olan 18 yaşınadək şəxslər / 2.1.2. Peşə təhsili, orta iхtisas təhsili və ya ali təhsil müəssisələrində əyani təhsilalma forması üzrə təhsil alan 23 yaşınadək olan Azərbaycan Respublikasının vətəndaşları / 2.1.3. “Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanununa əsasən növündən asılı olmayaraq əmək pensiyası alan şəxslər / 2.1.4. “Sosial müavinətlər haqqında” Azərbaycan Respublikasının Qanununa əsasən sosial müavinət almaq hüququna malik olan əmək qabiliyyəti olmayan şəxslər / 2.1.5. “Ünvanlı dövlət sosial yardım haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq ünvanlı dövlət sosial yardımı alan ailələrin üzvləri / 2.1.6. Ərazi poliklinikalarında və qadın məsləhətxanalarında qeydiyyatdan keçmiş hamilə qadınlar, habelə doğuşdan sonra 42 gün müddətində qadınlar / 2.1.7. Azərbaycan Respublikasının Əmək Məcəlləsinə əsasən qismən ödənişli sosial məzuniyyətdə olan qadınlar / 3. Cəmi xərclər / / Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Хəzinədаrlıq Аgentliyinin direktoru: ______________________________ (adı, soyadı və imzası) / Azərbaycan Respublikası Maliyyə Nazirliyinin Sosiаl sаhələrin mаliyyəsi şöbəsinin müdiri: _______________________________ (adı, soyadı və imzası)
+Tarix: "__"________________ 20 ____ il M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 aprel 2020-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202004270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 may 2020-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+[1] 27 aprel 2020-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202004270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 may 2020-ci il) ilə ləğv edilmişdir.
+
+[^1]: (note text missing in the source)
