@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1.1. 2.1.3-cü yarımbəndin 13-cü abzasından “Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunun icraçı direktoru,” sözləri çıxarılsın;
 1.2. 2.1.4-cü yarımbəndin 19-cu abzasından “Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunun icraçı direktorunun müavini,” sözləri çıxarılsın;
 1.3. 2.1.6-cı yarımbəndin 8-ci, 2.1.7-ci və 2.3.3-cü yarımbəndlərin 1-ci abzaslarından “Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunun,” sözləri çıxarılsın.
-2. Azərbaycan Respublikası Prezidentinin 2012-ci il 7 fevral tarixli 583 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 72, № 12, maddə 1249; 2017, № 3, maddə 380, № 11, maddə 2001; 2018, № 5, maddələr 911, 961, № 6, maddə 1207) ilə təsdiq edilmiş “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 9-cu hissəsindən “, Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunun icraçı direktoru və onun müavini” sözləri çıxarılsın.
+2. Azərbaycan Respublikası Prezidentinin 2012-ci il 7 fevral tarixli 583 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 72, № 12, maddə 1249; 2017, № 3, maddə 380, № 11, maddə 2001; 2018, № 5, maddələr 911, 961, № 6, maddə 1207) ilə təsdiq edilmiş “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 9-cu hissəsindən “, Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunun icraçı direktoru və onun müavini” sözləri çıxarılsın.[^1]
 3. “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin fəaliyyətinin təmin edilməsi və “Azərbaycan Respublikası İqtisadi İnkişaf Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2006-cı il 28 dekabr tarixli 504 nömrəli Fərmanında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 20 fevral tarixli 111 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 2, maddə 118; 2016, № 5, maddə 862, № 8, maddələr 1373, 1384; 2017, № 1, maddə 46, № 7, maddə 1345, № 12 (I kitab), maddə 2340; Azərbaycan Respublikası Prezidentinin 2018-ci il 18 oktyabr tarixli 310 nömrəli Fərmanı) aşağıdakı dəyişikliklər edilsin:
 3.1. 3-cü hissədən “Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondunun işçilərinin say həddi 50 ştat vahidi,” sözləri çıxarılsın;
 3.2. həmin Fərmanla təsdiq edilmiş Əlavə 2 - “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Strukturu”nun 3-cü hissəsi ləğv edilsin.
@@ -49,3 +49,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 noyabr 2018-ci il
 №374
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+11 aprel 2019-cu il tarixli 622 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 04, maddə 622)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 aprel 2019-cu il tarixli 622 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
