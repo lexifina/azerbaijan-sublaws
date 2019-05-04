@@ -1,0 +1,47 @@
+Azərbaycan Respublikası Prezidentinin “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin fəaliyyətinin təmin edilməsi haqqında” 2017-ci il 7 avqust tarixli 1573 nömrəli, “Azərbaycan Respublikası Mədəniyyət Nazirliyinin fəaliyyətinin təmin edilməsi haqqında” 2018-ci il 6 iyun tarixli 119 nömrəli və “Azərbaycan Respublikası Dövlət Turizm Agentliyinin fəaliyyətinin təmin edilməsi haqqında” 2018-ci il 21 sentyabr tarixli 278 nömrəli fərmanlarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2017-ci il 7 avqust tarixli 1573 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 8, maddə 1520) ilə təsdiq edilmiş “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
+1.1. aşağıdakı məzmunda 3.1.3-1-3.1.3-5-ci yarımbəndlər əlavə edilsin:
+“3.1.3-1. Qoruqların ərazisində mədəniyyət sahəsində dövlət monitorinqini həyata keçirmək;
+3.1.3-2. Qoruqların ərazisində mədəni irs abidələrinin mühafizə zonalarını müəyyən etmək;
+3.1.3-3. Qoruqların ərazisində mühafizə dərəcəsi olan mədəni sərvətlərin, həmçinin tarix və mədəniyyət abidələrinin mülkiyyətçisi və ya istifadəçisi ilə həmin mədəni sərvətlərin qorunmasına dair mühafizə müqavilələri bağlamaq;
+3.1.3-4. konservasiya mühafizə dərəcəsi olan daşınmaz mədəni sərvətlərdən məhdud dairədə istifadə olunmasına nəzarət etmək;
+3.1.3-5. qabaqlayıcı mühafizə dərəcəsi tətbiq edilmiş mədəni sərvətlərin sökülməsinə, məhv edilməsinə, parçalanmasına, yeni quruluşa salınmasına, başqa yerə köçürülməsinə və zahiri görkəminin dəyişdirilməsinə razılıq vermək;”;
+1.2. 3.1.13-cü yarımbənddən “və abidələrin əhəmiyyətinə dair müvafiq siyahıları tərtib etmək” sözləri çıxarılsın;
+1.3. 3.1.15-ci yarımbəndə “özəlləşdirilməsinə” sözündən sonra “, icarəyə” sözü əlavə edilsin və həmin yarımbənddən “və qoruma öhdəliklərinə dair müqavilələr bağlamaq” sözləri çıxarılsın;
+1.4. 3.1.16-cı yarımbənddə “məhdudlaşdırılması və ya qadağan edilməsi üçün qanunvericiliyə uyğun qaydada tədbirlər görmək” sözləri “hərəkətini məhdudlaşdırmaq və ya qadağan etmək” sözləri ilə əvəz edilsin;
+1.5. aşağıdakı məzmunda 3.1.16-1-ci və 3.1.16-2-ci yarımbəndlər əlavə edilsin:
+“3.1.16-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində və mühafizə zonalarında tarix və mədəniyyət abidələri üçün təhlükə yarada biləcək dövlət əhəmiyyətli tikinti və mühəndis-kommunikasiya işləri zamanı abidələrin təhlükəsizliyini təmin etmək üçün qabaqlayıcı tədbirlər görülməsi barədə qərar qəbul etmək;
+3.1.16-2. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, yerli əhəmiyyətli abidələrin köçürülməsinə icazə vermək, döyüş təhlükəsi olan ərazilərdən və döyüş zonalarından daşınar abidələrin köçürülməsini həyata keçirmək;”;
+1.6. 3.1.22-ci yarımbənddə “qanunvericiliyə uyğun olaraq icazə verilən arxeoloji işləri” sözləri “qanuna uyğun olaraq icazə verilən arxeoloji qazıntı və arxeoloji mədəni sərvətlərin tədqiqi məqsədilə onlarla təmasda yerinə yetirilən elmi tədqiqat işlərini” sözləri ilə əvəz edilsin;
+1.7. 3.1.23-cü yarımbənddə “dövlət qeydiyyatına alınması, pasportlaşdırılması” sözləri “siyahıya və dövlət qeydiyyatına alınmasını, pasportlaşdırılmasını həyata keçirmək” sözləri ilə, “əhəmiyyəti” sözü “əhəmiyyət dərəcəsi” sözləri ilə əvəz edilsin;
+1.8. 3.2.8-ci yarımbənddə “qazıntı işlərinin aparılmasını təşkil edən” sözləri “bu Nizamnamənin 3.1.22-ci yarımbəndində qeyd olunan işləri aparan (yerinə yetirən)” sözləri ilə əvəz edilsin və həmin yarımbəndə “hesabat” sözündən sonra “və arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını” sözləri əlavə edilsin.
+2. “Azərbaycan Respublikası Mədəniyyət Nazirliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 6 iyun tarixli 119 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 6, maddə 1209, № 10, maddə 2002) aşağıdakı dəyişikliklər edilsin:
+2.1. həmin Fərmanla təsdiq edilmiş “Azərbaycan Respublikasının Mədəniyyət Nazirliyi haqqında Əsasnamə” üzrə:
+2.1.1. 3.2.9-cu yarımbəndə “hesabat” sözündən sonra “və arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını” sözləri əlavə edilsin;
+2.1.2. 3.2.17-ci yarımbənddən “dövlət mühafizəsinə götürülməsi və onların” sözləri çıxarılsın və həmin yarımbəndə “təkliflər verir” sözlərindən sonra “, abidələrin siyahıya və dövlət qeydiyyatına alınmasını, pasportlaşdırılmasını həyata keçirir” sözləri əlavə edilsin;
+2.1.3. 3.2.22-ci yarımbəndə “icazə verir” sözlərindən sonra “, döyüş təhlükəsi olan ərazilərdən və döyüş zonalarından daşınar abidələrin köçürülməsini həyata keçirir” sözləri əlavə edilsin;
+2.1.4. aşağıdakı məzmunda 4.2.1-1-ci yarımbənd əlavə edilsin:
+“4.2.1-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində və mühafizə zonalarında tarix və mədəniyyət abidələri üçün təhlükə yarada biləcək dövlət əhəmiyyətli tikinti və mühəndis-kommunikasiya işləri zamanı abidələrin təhlükəsizliyini təmin etmək üçün qabaqlayıcı tədbirlər görülməsi barədə qərar qəbul edir, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində nəqliyyat vasitələrinin hərəkəti abidələrin qorunmasına təhlükə yaratdıqda, onların hərəkətini məhdudlaşdırır və ya qadağan edir;”;
+2.2. həmin Fərmanla təsdiq edilmiş “Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidməti haqqında Əsasnamə” üzrə:
+2.2.1. 3.0.30-cu yarımbəndə “hesabat” sözündən sonra “və arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını” sözləri əlavə edilsin;
+2.2.2. aşağıdakı məzmunda 4.0.5-1-ci yarımbənd əlavə edilsin:
+“4.0.5-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində və mühafizə zonalarında tarix və mədəniyyət abidələri üçün təhlükə yarada biləcək dövlət əhəmiyyətli tikinti və mühəndis-kommunikasiya işləri zamanı abidələrin təhlükəsizliyini təmin etmək üçün qabaqlayıcı tədbirlər görülməsi barədə qərar qəbul etmək, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində nəqliyyat vasitələrinin hərəkəti abidələrin qorunmasına təhlükə yaratdıqda, onların hərəkətini məhdudlaşdırmaq və ya qadağan etmək;”.
+3. Azərbaycan Respublikası Prezidentinin 2018-ci il 21 sentyabr tarixli 278 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 9, maddə 1841) ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
+3.1. 3.0.31-ci yarımbəndə “dövlət nəzarətini” sözlərindən sonra “və dövlət monitorinqini” sözləri əlavə edilsin;
+3.2. aşağıdakı məzmunda 3.0.33-1-ci yarımbənd əlavə edilsin:
+“3.0.33-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində yerləşən yerli əhəmiyyətli abidələrin köçürülməsinə icazə vermək, döyüş təhlükəsi olan ərazilərdən və döyüş zonalarından daşınar abidələrin köçürülməsini həyata keçirmək;”;
+3.3. 3.0.36-cı yarımbənd aşağıdakı redaksiyada verilsin:
+“3.0.36. Qoruqların ərazilərində mühafizə dərəcəsi olan mədəni sərvətlərin, həmçinin tarix və mədəniyyət abidələrinin mülkiyyətçisi və ya istifadəçisi ilə həmin mədəni sərvətlərin qorunmasına dair mühafizə müqavilələri bağlamaq;”;
+3.4. aşağıdakı məzmunda 3.0.36-1-ci və 3.0.36-2-ci yarımbəndlər əlavə edilsin:
+“3.0.36-1. konservasiya mühafizə dərəcəsi olan daşınmaz mədəni sərvətlərdən məhdud dairədə istifadə olunmasına nəzarət etmək;
+3.0.36-2. qabaqlayıcı mühafizə dərəcəsi tətbiq edilmiş mədəni sərvətlərin sökülməsinə, məhv edilməsinə, parçalanmasına, yeni quruluşa salınmasına, başqa yerə köçürülməsinə və zahiri görkəminin dəyişdirilməsinə razılıq vermək;”;
+3.5. 3.0.38-ci yarımbənddə “arxeoloji işləri qeydə almaq” sözləri “arxeoloji qazıntı və arxeoloji mədəni sərvətlərin tədqiqi məqsədilə onlarla təmasda yerinə yetirilən elmi tədqiqat işlərini qeydə almaq, bu işləri aparan (yerinə yetirən) şəxslərdən aparılmış tədqiqat işləri barədə hesabat qəbul etmək, arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını tələb etmək” sözləri ilə əvəz edilsin;
+3.6. aşağıdakı məzmunda 3.0.45-1-ci və 4.0.15-1-ci yarımbəndlər əlavə edilsin:
+“3.0.45-1. Qoruqların ərazilərində yerləşən tarix və mədəniyyət abidələrini siyahıya və dövlət qeydiyyatına almaq, pasportlaşdırılmasını həyata keçirmək;”;
+“4.0.15-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində və mühafizə zonalarında tarix və mədəniyyət abidələri üçün təhlükə yarada biləcək dövlət əhəmiyyətli tikinti və mühəndis-kommunikasiya işləri zamanı abidələrin təhlükəsizliyini təmin etmək üçün qabaqlayıcı tədbirlər görülməsi barədə qərar qəbul etmək, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində nəqliyyat vasitələrinin hərəkəti abidələrin qorunmasına təhlükə yaratdıqda, onların hərəkətini məhdudlaşdırmaq və ya qadağan etmək;”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 2 may 2019-cu il
+№ 670
