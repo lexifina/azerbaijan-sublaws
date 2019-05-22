@@ -1,13 +1,8 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü | AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
-Qəbul edildiyi tarix | 19.05.2015
-Qeydiyyat nömrəsi | 1517050000003100
-Adı | “Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın təsdiq edilməsi haqqında [^1]
-Rəsmi dərc edildiyi mənbə
-Qüvvəyə minmə tarixi | 03.06.2015
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 090.030.000
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201505193100
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 02.06.2015
+AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 1517050000003100
+Bakı şəhəri “19” may 2015-ci il
+“Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın təsdiq edilməsi haqqında [^1]
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2012-ci il 21 dekabr tarixli 509-IVQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 29 dekabr 2012-ci il tarixli 802 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 10.04.2013-cü il tarixli 1317050000001700 nömrəli Qərarı ilə “Fiziki şəxslərin vergi uçotuna alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları” təsdiq edilmişdir. Qanunvericiliyin tələblərinə müvafiq olaraq qeyd olunan Qaydaların yenidən təsdiq edilməsi zərurətini nəzərə alaraq və Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 454 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vergilər Nazirliyi haqqında Əsasnamə”nin 17-ci bəndini rəhbər tutaraq Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyası
 QƏRARA ALIR
 1. Azərbaycan Respublikası Vergilər Nazirliyi Kollegiyasının 10.04.2013-cü il tarixli 1317050000001700 nömrəli Qərarı və həmin Kollegiyanın 04.02.2015-ci il tarixli 1517050000001700 nömrəli Qərarı ləğv edilsin.
@@ -15,7 +10,7 @@ QƏRARA ALIR
 3. Azərbaycan Respublikası Vergilər Nazirliyinin Hüquq baş idarəsinin rəisi, baş vergi xidməti müşaviri Samirə Musayevaya tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 gün müddətində Azərbaycan Respublikası Ədliyyə Nazirliyinə göndərilməsini təmin etsin.
 4. Azərbaycan Respublikası Vergilər Nazirliyinin Vergi ödəyicilərinə xidmət baş idarəsinin rəisi, 3-cü dərəcəli dövlət vergi xidməti müşaviri Elçin Məmmədova tapşırılsın ki, bu Qərarla təsdiq edilmiş Qaydaların Azərbaycan Respublikası Vergilər Nazirliyinin rəsmi internet səhifəsində yerləşdirilməsini təmin etsin.
 Vergilər naziri, 1-ci dərəcəli dövlət vergi xidməti müşaviri | Fazil Məmmədov
- | Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 3 may 2019-cu il tarixli 1917050000006200 nömrəli qərarı ilə təsdiq edilmişdir.[^3]
+ | Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 3 may 2019-cu il tarixli 1917050000006200 nömrəli qərarı ilə təsdiq edilmişdir.[^2]
 Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması
 Qaydaları
 1. Ümumi müddəalar
@@ -24,12 +19,12 @@ Qaydaları
 1.2.1. VÖEN – Azərbaycan Respublikasında vergi ödəyicisinin eyniləşdirmə nömrəsidir. VÖEN on rəqəmli olur və birinci iki rəqəm ərazi inzibati vahidinin kodunu, sonrakı altı rəqəm sıra sayını göstərir. Proqram təminatı VÖEN-in doqquzuncu rəqəmini xüsusi alqoritm vasitəsilə, onuncu rəqəmini isə vergi ödəyicisinin hüquqi statusuna (fiziki və ya hüquqi şəxs olmasına) uyğun olaraq müəyyən edir;
 1.2.2. Fiziki şəxsin uçotu haqqında şəhadətnamə - vergi ödəyicisinə elektron formada göndərilən, habelə Vergi Məcəlləsinin 34.2-1-ci maddəsində nəzərdə tutulmuş halda vergi orqanı tərəfindən kağız formada verilən və özündə fiziki şəxsin adını, VÖEN-ini əks etdirən sənəddir;
 1.2.3. Vergi orqanı – fiziki şəxslərin uçota alınmasını, yenidən uçota alınmasını, uçotdan çıxarılmasını və uçot məlumatlarında dəyişiklik edilməsini həyata keçirən orqandır;
-1.2.4. Proqram təminatı – Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin (bundan sonra – Dövlət Vergi Xidməti) istismarında olan “Avtomatlaşdırılmış Vergi İnformasiya Sistemi”nin “VÖEN” altsistemində vergi ödəyicilərinin uçotunun aparılması üçün tətbiq edilən proqram tərtibatıdır;[^4]
-1.2.5. Elektron kabinet – vergi orqanı ilə vergi ödəyicisi arasında bağlanmış müqaviləyə əsasən Dövlət Vergi Xidmətinin informasiya sistemində yaradılan, vergi orqanı tərəfindən verilən kod-parol ilə daxil olmağa imkan verən, vergi ödəyicisi ilə vergi orqanı arasında qarşılıqlı məlumat mübadiləsini təmin edən fərdi elektron səhifədir; [^5]
+1.2.4. Proqram təminatı – Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin (bundan sonra – Dövlət Vergi Xidməti) istismarında olan “Avtomatlaşdırılmış Vergi İnformasiya Sistemi”nin “VÖEN” altsistemində vergi ödəyicilərinin uçotunun aparılması üçün tətbiq edilən proqram tərtibatıdır;[^2]
+1.2.5. Elektron kabinet – vergi orqanı ilə vergi ödəyicisi arasında bağlanmış müqaviləyə əsasən Dövlət Vergi Xidmətinin informasiya sistemində yaradılan, vergi orqanı tərəfindən verilən kod-parol ilə daxil olmağa imkan verən, vergi ödəyicisi ilə vergi orqanı arasında qarşılıqlı məlumat mübadiləsini təmin edən fərdi elektron səhifədir; [^2]
 1.2.6. Şəxsiyyəti təsdiq edən sənəd - Azərbaycan Respublikasının vətəndaşları üçün şəxsiyyət vəsiqəsi, əcnəbilər və vətəndaşlığı olmayan şəxslər üçün, habelə qaçqın statusu almış əcnəbilər və vətəndaşlığı olmayan şəxslər üçün müvafiq olaraq Azərbaycan Respublikası Dövlət Miqrasiya Xidməti tərəfindən verilmiş müvəqqəti və ya daimi yaşamaq üçün icazə vəsiqəsi və ya qaçqın vəsiqəsidir;
 1.2.7. Ailə kəndli təsərrüfatı- ailə üzvlərinin və onlarla birgə fəaliyyət göstərən şəxslərin fərdi əməyi və mülkiyyətində və ya icarəsində olan əmlak əsasında hüquqi şəxs yaratmadan kənd yerlərində istehsal və digər təsərrüfat fəaliyyətinin birgə həyata keçirilməsidir;
 1.2.8. Mülkiyyətində olan kənd təsərrüfatına yararlı torpaqları istifadə edən şəxslər (bundan sonra - torpaq mülkiyyətçiləri) - özü-özlərini və kənd təsərrüfatına yararlı torpaqlardan istifadə edən əmək qabiliyyətli ailə üzvlərini (ailə kəndli təsərrüfatları və hüquqi şəxs yaradanlardan başqa) sığorta edən fiziki şəxslərdir;
-1.2.9. Torpağa mülkiyyət hüququnu təsdiq edən sənəd - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən verilən “Hüquqların dövlət qeydiyyatı haqqında daşınmaz əmlakın dövlət reyestrindən çıxarış”dır ( o cümlədən daşınmaz əmlak üzərində hüquqları təsdiq edən aktlar, şəhadətnamələr, qeydiyyat vəsiqələri). [^6]
+1.2.9. Torpağa mülkiyyət hüququnu təsdiq edən sənəd - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən verilən “Hüquqların dövlət qeydiyyatı haqqında daşınmaz əmlakın dövlət reyestrindən çıxarış”dır ( o cümlədən daşınmaz əmlak üzərində hüquqları təsdiq edən aktlar, şəhadətnamələr, qeydiyyat vəsiqələri). [^2]
 1.3. Aşağıda qeyd edilən şəxslər vergi orqanlarında uçota alınırlar:
 1.3.1. Vergi Məcəlləsinin 33.4-cü maddəsində nəzərdə tutulan fiziki şəxslər;
 1.3.2. ailə kəndli təsərrüfatlarının başçıları;
@@ -56,13 +51,13 @@ Qaydaları
 2.11. Təqdim edilən sənədlərdə uyğunsuzluqlar aşkar edildikdə müraciət edən şəxsə forması Dövlət Vergi Xidməti tərəfindən təsdiq edilmiş “Uçota alınmaq və ya uçot məlumatlarında dəyişiklik aparılması üçün təqdim edilmiş ərizə və sənədlərdəki uyğunsuzluqlar barədə bildiriş” təqdim olunur. Uyğunsuzluqlar aradan qaldırıldıqdan sonra, uçota dair sənədlər vergi orqanı tərəfindən yenidən baxılmaq üçün qəbul edilir.
 2.12. Vergi orqanı uçota alınmanı “Fiziki şəxsin uçotu haqqında ərizə” və tələb edilən digər sənədlər vergi orqanına daxil olduğu gündən sonrakı 1 gün müddətində (fiziki şəxslərin elektron formatda uçota alınması istisna olmaqla) həyata keçirməli və fiziki şəxsin uçotu haqqında şəhadətnaməni vergi ödəyicisinin elektron kabinetinə göndərməlidir. Vergi ödəyicisi tərəfindən şəhadətnamənin kağız daşıyıcıda da verilməsi ərizədə qeyd olunduğu halda şəhadətnamə fiziki şəxsə və ya onun səlahiyyətli nümayəndəsinə müvafiq jurnala imza atılmaqla təqdim edilir. Vergi orqanı tərəfindən fiziki şəxsin uçotu haqqında şəhadətnamə fiziki şəxsə bir dəfə verilir və onda saxlanılır. Fiziki şəxsin uçotu haqqında şəhadətnamə itirildikdə və ya yararsız hala düşdükdə fiziki şəxsin müraciəti əsasında 2 gündən gec olmayaraq şəhadətnamənin yeni nüsxəsi verilir. Bu zaman verilən nüsxənin üzərində fiziki şəxsin uçotu haqqında şəhadətnamənin yeni nüsxə olması barədə müvafiq qeyd aparılır.
 2.13. Fiziki şəxsin soyadı, adı, atasının adı dəyişdikdə, ona müraciəti əsasında yeni fiziki şəxsin uçotu haqqında şəhadətnamə verilir. Bu zaman fiziki şəxsin əvvəlki uçot haqqında şəhadətnaməsi geri alınır (vergi orqanından təhvil götürüldüyü halda).
-2.14. Fiziki şəxslərin elektron formada vergi uçotuna alınması Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2017-ci il 27 yanvar tarixli 1717050000005500 nömrəli Qərarı ilə təsdiq edilmiş inzibati reqlamentə uyğun olaraq aparılır. [^7]
+2.14. Fiziki şəxslərin elektron formada vergi uçotuna alınması Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2017-ci il 27 yanvar tarixli 1717050000005500 nömrəli Qərarı ilə təsdiq edilmiş inzibati reqlamentə uyğun olaraq aparılır. [^2]
 2.15. Fiziki şəxsin uçot sənədlərinin qəbul edilməsi zamanı fiziki şəxsə və ya onun səlahiyyətli nümayəndəsinə əsas fəaliyyət növünə uyğun olaraq vergi qanunvericiliyinin zəruri hesab olunan tələbləri və mövcud elektron xidmətlərin üstünlükləri barədə məlumat verilir.
 3. Fiziki şəxslərin yenidən uçota alınması və uçot məlumatlarının dəyişdirilməsi
 3.1. Vergi Məcəlləsinin 34.3-cü maddəsinin 1-ci abzasına əsasən vergi ödəyicisinin olduğu yer və ya yaşadığı yer dəyişdikdə, vergi orqanına bu cür dəyişiklik baş verdiyi gündən 40 gün müddətində ərizə verməlidir.
 3.2. Fiziki şəxs uçotda olduğu vergi orqanına olduğu yerin və ya yaşadığı yerin dəyişməsi barədə ərizə ilə müraciət etdiyi gündən sonrakı 15 gün müddətində həmin vergi orqanı vergi ödəyicisinin yenidən uçota alınmasını (yəni əvvəlki vergi orqanından uçotdan çıxarılması və yeni vergi orqanında uçota alınması) həyata keçirməlidir.
 3.3. Vergi ödəyicisinin bir təsərrüfat subyekti (obyekti) olduqda və həmin təsərrüfat subyekti (obyekti) vergi ödəyicisinin qeydiyyatda olduğu vergi orqanından kənarda olduqda vergi ödəyicisi həmin təsərrüfat subyektinin (obyektinin) olduğu ünvan üzrə yenidən uçota alınır. Vergi ödəyicisinin iki və daha çox təsərrüfat subyekti (obyekti) olduqda həmin vergi ödəyicisi iqtisadi maraqlar mərkəzinin yerləşdiyi ünvan üzrə yenidən uçota alınır.
-3.4. Vergi ödəyicisinin təsərrüfat subyekti (obyekti) üzrə yenidən uçota alınması qaydası Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən müəyyən edilir. [^8]
+3.4. Vergi ödəyicisinin təsərrüfat subyekti (obyekti) üzrə yenidən uçota alınması qaydası Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən müəyyən edilir. [^2]
 3.5. Vergi Məcəlləsinin 34.3-cü maddəsinin 2-ci abzasına əsasən vergi ödəyicisi vergi orqanında uçota alınmaq üçün verilmiş ərizə formasında olan məlumatlarda hər hansı dəyişiklik baş verdikdə, dəyişiklik baş verən gündən 40 gün müddətində vergi orqanına məlumat verməlidir.
 3.6. Vergi Məcəlləsinin 33.4-cü maddəsinin müddəalarına əsasən uçota alınmış fiziki şəxslərin sonradan ailə kəndli təsərrüfatının başçısı və ya torpaq mülkiyyətçisi kimi uçota alınmaq öhdəliyi yarandıqda bu Qaydaların 2.5.2 və ya 2.5.3-cü yarımbəndlərinə uyğun olaraq vergi orqanına müraciət edilməlidir.
 3.7. Ailə kəndli təsərrüfatının başçısı və ya torpaq mülkiyyətçisinin sonradan Vergi Məcəlləsinin 33.4-cü maddəsinin müddəalarına əsasən uçota alınmaq öhdəliyi yarandıqda bu Qaydaların 2.5.1-ci yarımbəndinə uyğun olaraq vergi orqanına müraciət edilməlidir.
@@ -204,11 +199,7 @@ tarixi | nömrəsi | adı | VÖEN-i | Soyadı adı, atasının adı | imzası
 [7] 20 iyul 2020-ci il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007200004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 avqust 2020-ci il) ilə “Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın 2.14-cü bəndinə “alınması” sözündən sonra “Azərbaycan Respublikası” sözləri əlavə edilmişdir.
 [8] 20 iyul 2020-ci il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007200004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 avqust 2020-ci il) ilə “Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın 3.4-cü bəndində “Vergilər Nazirliyi” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 
-[^1]: (note text missing in the source)
+[^1]: 3 may 2019-cu il tarixli 1917050000006200 nömrəli Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905036200, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2019-cu il) ilə qərarın adı yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    “Fiziki şəxslərin vergi uçotuna alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın təsdiq edilməsi haqqında
 [^2]: (note text missing in the source)
-[^3]: (note text missing in the source)
-[^4]: (note text missing in the source)
-[^5]: (note text missing in the source)
-[^6]: (note text missing in the source)
-[^7]: (note text missing in the source)
-[^8]: (note text missing in the source)
