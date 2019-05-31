@@ -19,6 +19,10 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 dekabr 2008-ci il
 № 28
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 25 fevral 2017-ci il, № 43; “Xalq” qəzeti, 3 mart 2017-ci il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 200)
+3 may 2019-cu il tarixli 675 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının qanunvericilik toplusu, 2019-cu il, № 5, maddə 827)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 may 2019-cu il tarixli 675 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının qanunvericilik toplusu, 2019-cu il, № 5, maddə 827) ilə 3-cü bənd ləğv edilmişdir.
 [^2]: 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.
