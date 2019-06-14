@@ -1,0 +1,7 @@
+“Zabit heyətinə mənsub şəxslərə, gizirlərə, miçmanlara, müddətdən artıq həqiqi hərbi xidmət hərbi qulluqçularına, daxili işlər, ədliyyə, gömrük, miqrasiya, fövqəladə hallar orqanlarının rəis və sıravi heyətinə mənsub şəxslərə və onların ailələrinə pensiya təyin edilib verilməsi üçün uzun müddət xidmət vaxtının hesablanması qaydası haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 23 noyabr tarixli 631 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Zabit heyətinə mənsub şəxslərə, gizirlərə, miçmanlara, müddətdən artıq həqiqi hərbi xidmət hərbi qulluqçularına, daxili işlər, ədliyyə, gömrük, miqrasiya, fövqəladə hallar orqanlarının rəis və sıravi heyətinə mənsub şəxslərə və onların ailələrinə pensiya təyin edilib verilməsi üçün uzun müddət xidmət vaxtının hesablanması qaydası haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 23 noyabr tarixli 631 nömrəli Qərarının 2-ci hissəsinin “b” bəndinin on ikinci abzasının ikinci cümləsinə “Azərbaycan Respublikası Müdafiə Nazirliyinin” sözlərindən sonra “, Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin” sözləri əlavə edilsin.
+Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
+Bakı şəhəri, 12 iyun 2019-cu il
+№ 267
