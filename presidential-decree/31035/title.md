@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Rabitə və Yüksək Texnologiyalar Nazirliyinin fəaliyyətinin təmin edilməsi ilə əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərman və sərəncamlarında dəyişikliklər edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
-1. “Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondu haqqında Əsasnamə”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 2 aprel tarixli 853 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 4, maddə 367, 2014, № 5, maddə 477) aşağıdakı dəyişikliklər edilsin:
+1. “Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondu haqqında Əsasnamə”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 2 aprel tarixli 853 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 4, maddə 367, 2014, № 5, maddə 477) aşağıdakı dəyişikliklər edilsin:[^1]
 1.1. adında, 1-ci, 2-ci və 5-ci hissələrində ismin müvafiq hallarında “Rabitə və İnformasiya Texnologiyaları Nazirliyi” sözləri ismin müvafiq hallarında “Rabitə və Yüksək Texnologiyalar Nazirliyi” sözləri ilə əvəz edilsin;
 1.2. həmin Fərmanla təsdiq edilmiş Əlavə I – “Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondu haqqında Əsasnamə”nin adında, 1.1-ci və 5.2-ci bəndlərində, 5.6.1-ci yarımbəndində, 5.7-ci və 5.8-ci bəndlərində, 5.10.5-ci, 5.10.13-cü, 5.10.14-cü, 5.10.15-ci, 6.2.2-ci, 6.2.11-ci və 6.2.18-ci yarımbəndlərində ismin müvafiq hallarında “Rabitə və İnformasiya Texnologiyaları Nazirliyi” sözləri ismin müvafiq hallarında “Rabitə və Yüksək Texnologiyalar Nazirliyi” sözləri ilə, 1.4-cü, 5.3-cü və 5.9-cu bəndlərində ismin müvafiq hallarında “rabitə və informasiya texnologiyaları naziri” sözləri ismin müvafiq hallarında “rabitə və yüksək texnologiyalar naziri” sözləri ilə, 1.4-cü bəndində “Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin Əsasnaməsini” sözləri “Azərbaycan Respubiikasının Rabitə və Yüksək Texnologiyalar Nazirliyi haqqında Əsasnaməni” sözləri ilə əvəz edilsin;
 1.3 həmin Fərmanla təsdiq edilmiş Əlavə II – “Azərbaycan Respublikası Rabitə və İnformasiya Texnologiyaları Nazirliyinin tabeliyində İnformasiya Texnologiyalarının İnkişafı Dövlət Fondunun vəsaitinin istifadəsi Qaydaları”nın adında və 1.1-ci bəndində “Rabitə və İnformasiya Texnologiyaları Nazirliyinin” sözləri “Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri ilə əvəz edilsin.
@@ -32,3 +32,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 noyabr 2014-cü il
 № 374
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 iyun 2019-cu il tarixli 742 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 15 iyun 2019-cu il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №6, maddə 1034)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 iyun 2019-cu il tarixli 742 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
