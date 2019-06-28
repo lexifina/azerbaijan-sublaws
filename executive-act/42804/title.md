@@ -1,0 +1,12 @@
+AZƏRBAYCAN RESPUBLİKASININ ƏDLİYYƏ NAZİRLİYİ
+KOLLEGİYA QƏRARI
+№ 13-N
+Bakı şəhəri 28 iyun 2019-cu il
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2002-ci il 5 noyabr tarixli 33-T nömrəli əmri ilə təsdiq edilmiş “Müəyyən müddətə azadlıqdan məhrumetmə və ömürlük azadlıqdan məhrumetmə növündə cəzaya məhkum olunmuş şəxslərə pensiya və müavinətlərin təyin olunması və ödənilməsi üçün sənədlərin rəsmiləşdirilməsi qaydası haqqında Təlimat”ın ləğv edilməsi barədə
+Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Əmək Məcəlləsində və Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2019-cu il 19 fevral tarixli 1507-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 388 nömrəli Fərmanında dəyişiklik edilməsi haqqında” 2019-cu il 15 aprel tarixli 626 nömrəli Fərmanının 2-ci hissəsinin icrasını təmin etmək məqsədi ilə Ədliyyə Nazirliyi haqqında Əsasnamənin 19-cu bəndini rəhbər tutaraq Kollegiya
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Ədliyyə Nazirliyinin 2002-ci il 5 noyabr tarixli 33-T nömrəli əmri ilə təsdiq edilmiş və Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən 2002-ci il 15 noyabr tarixli 2940 nömrəli şəhadətnamə verilməklə dövlət qeydiyyatına alınmış “Müəyyən müddətə azadlıqdan məhrumetmə və ömürlük azadlıqdan məhrumetmə növündə cəzaya məhkum olunmuş şəxslərə pensiya və müavinətlərin təyin olunması və ödənilməsi üçün sənədlərin rəsmiləşdirilməsi qaydası haqqında Təlimat” ləğv edilsin.
+2. Bu Qərar “Cəza çəkən məhkumlar və həbs edilmiş şəxslər” informasiya sistemi ilə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi arasında inteqrasiya və məlumat mübadiləsinin təşkili təmin edildikdən sonra qüvvəyə minir.
+3. Bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A.Əliyev).
+4. Qərar aidiyyəti ədliyyə orqanlarına göndərilsin (E.Qasımov).
+Azərbaycan Respublikasının ədliyyə naziri I dərəcəli dövlət ədliyyə müşaviri | Fikrət Məmmədov
