@@ -1,0 +1,13 @@
+Azərbaycan Respublikası Prezidentinin 2017-ci il 21 iyun tarixli 1480 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət qulluğu vəzifəsinin tutulması məqsədi ilə müsahibə keçirilməsi Qaydası”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Dövlət qulluğu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 7 dekabr tarixli 1386-VQD nömrəli Qanununun tətbiqi və “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 29 dekabr tarixli 435 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 25 yanvar tarixli 485 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2017-ci il 21 iyun tarixli 1480 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 6, maddə 1096, № 12 (I kitab), maddə 2337) ilə təsdiq edilmiş “Dövlət qulluğu vəzifəsinin tutulması məqsədi ilə müsahibə keçirilməsi Qaydası”nın 1.1-ci bəndində “yerli icra hakimiyyəti orqanlarının yanındakı orqanlar və” sözləri “Bakı Şəhər İcra Hakimiyyəti başçısının yanında olan orqanlar, yerli icra hakimiyyəti başçılarının yanında avtomobil nəqliyyatı ilə sərnişindaşıma idarələri, yerli icra hakimiyyəti başçılarının inzibati ərazi dairələri üzrə nümayəndəlikləri və sahə” sözləri ilə əvəz edilsin və “təsnifatına” sözündən sonra “(Azərbaycan Respublikasının xarici ölkələrdə fəaliyyət göstərən səfirlik və konsulluqlarında təyin olunan ticarət nümayəndələri istisna olmaqla)” sözləri əlavə edilsin.
+2. Azərbaycan Respublikasının Nazirlər Kabineti:
+2.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+2.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 19 iyul 2019-cu il
+№787
