@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Prezidentinin 2017-ci il 3 may tarixli 1361 nömrəli Fərmanı ilə təsdiq edilmiş “Rayon (şəhər) məhkəmələrinin baxdığı inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Aqrar sahədə idarəetmənin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 14 yanvar tarixli 467 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2017-ci il 3 may tarixli 1361 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 5, maddə 765, № 9, maddə 1650, № 10, maddə 1789, № 12 (I kitab), maddələr 2314, 2321; 2018, № 1, maddə 54, № 2, maddələr 200, 219, № 3, maddələr 416, 430, 448, № 5, maddələr 916, 919, № 6, maddə 1243, № 9, maddələr 1828, 1840, № 11, maddələr 2274, 2289, № 12 (I kitab), maddələr 2540, 2587, 2601; 2019, № 1, maddə 82, № 2, maddə 216, № 3, maddə 431, № 4, maddə 620, № 5, maddələr 819, 824, 835, 866; Azərbaycan Respublikası Prezidentinin 2019-cu il 3 iyul tarixli 773 nömrəli Fərmanı) ilə təsdiq edilmiş “Rayon (şəhər) məhkəmələrinin baxdığı inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nda aşağıdakı dəyişikliklər edilsin:
+1. 23-cü hissədə “Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidmətinin rəisi” sözləri “Aqrar Xidmətlər Agentliyinin sədri” sözləri ilə əvəz edilsin və həmin hissədən “yerli bölmələrinin rəhbərləri, onların müavinləri,” sözləri çıxarılsın.
+2. 24-cü hissədə “Dövlət Baytarlıq Nəzarəti Xidmətinin rəisi” sözləri “Aqrar Xidmətlər Agentliyinin sədri” sözləri ilə əvəz edilsin və həmin hissədən “yerli bölmələrinin rəhbərləri, onların müavinləri,” sözləri çıxarılsın.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 5 avqust 2019-cu il
+№ 805
