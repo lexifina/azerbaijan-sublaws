@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının və hərbi qulluqçularının hərbi rütbəyə görə maaşlarının məbləğlərinin təsdiq edilməsi, Azərbaycan Respublikası Nazirlər Kabinetinin “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının aylıq pul təminatının və mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğlərinin təsdiq edilməsi haqqında” 2008-ci il 6 sentyabr tarixli 205-24 nömrəli və “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının təsdiq edilməsi və “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 10 oktyabr tarixli 296-14 nömrəli Qərarında dəyişiklik edilməsi haqqında” 2018-ci il 17 aprel tarixli 173-13 nömrəli qərarlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının aylıq pul təminatının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 18 iyun tarixli 1256 nömrəli Sərəncamının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -9,8 +10,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 6. “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının aylıq pul təminatının və mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 6 sentyabr tarixli 205-24 nömrəli Qərarının 3-cü hissəsi ləğv edilsin.
 7. “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının təsdiq edilməsi və “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 10 oktyabr tarixli 296-14 nömrəli Qərarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 17 aprel tarixli 173-13 nömrəli Qərarının (Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 27 iyun tarixli 280 nömrəli Qərarı) 1-ci və 2-ci hissələri ləğv edilsin.
 8. Bu Qərar 2019-cu il sentyabrın 1-dən tətbiq edilir.
-________
-*Əlavələr dərc edilmir.
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 13 sentyabr 2019-cu il
 № 406
+____________________________
+*Əlavələr dərc edilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 dekabr 2023-cü il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1785)
+2. 24 yanvar 2024-cü il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 yanvar 2024-cü il, “Xalq” qəzeti, 27 yanvar 2024-ci il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 106)
+3. 19 mart 2025-ci il tarixli 90 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 301)
