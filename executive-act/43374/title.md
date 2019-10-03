@@ -1,0 +1,15 @@
+AZƏRBAYCAN RESPUBLİKASI ƏMƏK VƏ ƏHALİNİN SOSİAL MÜDAFİƏSİ
+NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 1905000047
+Bakı şəhəri 17 sentyabr 2019-cu il
+Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının 1997-ci il 11 iyun tarixli 20-3 nömrəli qərarı ilə təsdiq edilmiş “Metropoliten sahəsinə aid olan fəhlə peşələri və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nda dəyişiklik edilməsi haqqında
+“Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlər haqqında”, “Çernobıl qəzasının ləğvində iştirak etmiş və həmin qəza nəticəsində zərər çəkmiş vətəndaşların statusu və sosial müdafiəsi haqqında”, “Həmkarlar ittifaqları haqqında”, “Dövlət Əmlakının özəlləşdirilməsi haqqında”, “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsili) haqqında”, “Dövlət rüsumu haqqında”, “Mühasibat uçotu haqqında”, “Ədliyyə orqanlarında qulluqkeçmə haqqında”, “Bədən tərbiyəsi və idman haqqında”, “Hərbi vəzifə və hərbi xidmət haqqında”, “Lisenziyalar və icazələr haqqında” və “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1552-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 22 may tarixli 1193 nömrəli Sərəncamının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə və Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi haqqında Əsasnamə”nin 5.10-cu bəndini rəhbər tutaraq Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının 1997-ci il 11 iyun tarixli 20-3 nömrəli qərarı ilə təsdiq edilmiş “Metropoliten sahəsinə aid olan fəhlə peşələri və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nda dəyişiklik təsdiq edilsin (əlavə olunur).
+2. Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Aparatının Hüquq şöbəsinə (G.İsgəndərova) tapşırılsın ki, bu Qərarın qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə çatdırılmasını təmin etsin.
+3. Bu Qərarın icrasına nəzarət nazir müavini M. Kərimliyə həvalə edilsin.
+Kollegiyanın sədri Sahil Babayev
+ | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının 17 sentyabr 2019-cu il tarixli 1905000047 nömrəli qərarı ilə təsdiq edilmişdir.
+Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının 1997-ci il 11 iyun tarixli 20-3 nömrəli qərarı ilə təsdiq edilmiş “Metropoliten sahəsinə aid olan fəhlə peşələri və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nda dəyişiklik
+1. “ESKALATORLARA XİDMƏT GÖSTƏRİLMƏSİ VƏ TƏMİRİ ÜZRƏ ELEKTRİK ÇİLİNGƏRİ (7-ci dərəcə)” hissəsinin üçüncü abzasında “Orta peşə” sözləri “Peşə” sözü ilə əvəz edilsin.
