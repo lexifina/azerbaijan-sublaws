@@ -1,0 +1,2 @@
+Maddə 6
+Tərəflər Azərbaycan Respublikasının və Rusiya Federasiyasının qanunvericiliklərinə uyğun olaraq və öz səlahiyyətləri çərçivəsində Azərbaycan Respublikasının və Leninqrad vilayətinin (Rusiya Federasiyası) ərazilərində qeydiyyatdan keçmiş təhsil və elmi təşkilatlar, səhiyyə və mədəniyyət təşkilatları, eləcə də turizm, bədən tərbiyəsi, idman sahələrində fəaliyyət göstərən təşkilatlar və gənclər təşkilatları arasında əlaqələrin qurulmasına yardım edirlər.

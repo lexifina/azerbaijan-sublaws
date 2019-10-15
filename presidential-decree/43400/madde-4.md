@@ -1,0 +1,2 @@
+Maddə 4
+Tərəflər Azərbaycan Respublikasının və Rusiya Federasiyasının qanunvericiliklərinə uyğun olaraq öz səlahiyyətləri çərçivəsində məlumat mübadiləsi, birgə yarmarkaların, sərgilərin təşkil olunması, Azərbaycan Respublikasının və Leninqrad vilayətinin (Rusiya Federasiyası) ərazisində istehsal olunan məhsulların və göstərilən xidmətlərin Azərbaycan Respublikasının və Leninqrad vilayətinin (Rusiya Federasiyası) bazarına çıxarılması yolu ilə xarici iqtisadi əlaqələr sahəsində əməkdaşlığı inkişaf etdirirlər.
