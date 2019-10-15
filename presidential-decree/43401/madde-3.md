@@ -1,0 +1,2 @@
+Maddə 3
+Polşa tərəfi Azərbaycan tərəfinə Avropa İttifaqında bitki mühafizəsi sahəsində Bitki Mühafizəsi üzrə Beynəlxalq Konvensiyaya müvafiq olaraq qüvvədə olan qanunvericilik və standartların tətbiqinin praktiki aspektləri ilə tanışlıq üçün azərbaycanlı mütəxəssislərin Polşa Respublikasının Bitki Mühafizəsi və Toxumçuluq üzrə Dövlət Müfəttişliyinin strukturuna səfər etməsinə və təlim keçməsinə dəstək göstərəcəklər.
