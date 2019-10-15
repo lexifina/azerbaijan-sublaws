@@ -1,0 +1,3 @@
+Maddə 3
+Tərəflər öz səlahiyyətləri daxilində, dövlətlərinin qanunvericiliyinə müvafiq olaraq və 2004-cü il Sazişi çərçivəsində Tərəflərdən birinin dövlətinin ərazisindən digər Tərəfin dövlətinin ərazisinə ixrac edilən mallara və nəqliyyat vasitələrinə münasibətdə gömrük əməliyyatlarının həyata keçirilməsi zamanı əldə etdikləri ilkin məlumatların mübadiləsini təşkil edirlər.
+İlkin məlumatlar Tərəflərdən birinin dövlətinin ərazisindən digər Tərəfin dövlətinin ərazisinə gətirilən malların gömrük proseduru altında yerləşdirildiyi gündən sonrakı növbəti bir iş günündən gec olmamaq şərtilə göndərilir.
