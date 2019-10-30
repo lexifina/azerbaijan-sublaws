@@ -1,0 +1,37 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
+Qəbul edildiyi tarix | 15.10.2019
+Qeydiyyat nömrəsi | 1917050000014500
+Adı | Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2016-cı il 7 sentyabr tarixli 1617050000011400 nömrəli Qərarı ilə təsdiq edilmiş “Bəyannamələrin, hesabatların və arayışların kameral vergi yoxlamalarının aparılmasına dair Qaydalar”da, 2017-ci il 27 yanvar tarixli 1717050000006200 nömrəli Qərarı ilə təsdiq edilmiş “Nəzarət olunan əməliyyatlar barədə Arayış”ın tərtib edilmə Qaydası”nda və 2018-ci il 1 oktyabr tarixli 1817050000008600 nömrəli Qərarı ilə təsdiq edilmiş “Kommersiya və (və ya) vergi sirri təşkil edən məlumatları əldə edə bilən vəzifəli şəxslərin siyahısı”nda dəyişiklik edilməsi haqqında
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 30.10.2019
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 090.030.010
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201910154500
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 29.10.2019
+“Azərbaycan Respublikasının Mülki Məcəlləsində, Azərbaycan Respublikasının Mülki Prosessual Məcəlləsində, Azərbaycan Respublikasının Vergi Məcəlləsində və Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2019-cu il 3 may tarixli 1575-VQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 22 may tarixli 1196 nömrəli Sərəncamının 1.3-cü bəndinin və “Azərbaycan Respublikası Vergilər Nazirliyinin strukturunun təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 24 iyul tarixli 1340 nömrəli Sərəncamının 2.3-cü bəndinin icrasının təmin edilməsi məqsədi ilə Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 454 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vergilər Nazirliyi haqqında Əsasnamə”nin 17-ci hissəsini rəhbər tutaraq Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyası
+QƏRARA ALIR
+1. Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2016-cı il 7 sentyabr tarixli 1617050000011400 nömrəli Qərarı ilə təsdiq edilmiş “Bəyannamələrin, hesabatların və arayışların kameral vergi yoxlamalarının aparılmasına dair Qaydalar”da, 2017-ci il 27 yanvar tarixli 1717050000006200 nömrəli Qərarı ilə təsdiq edilmiş “Nəzarət olunan əməliyyatlar barədə Arayış”ın tərtib edilmə Qaydası”nda və 2018-ci il 1 oktyabr tarixli 1817050000008600 nömrəli Qərarı ilə təsdiq edilmiş “Kommersiya və (və ya) vergi sirri təşkil edən məlumatları əldə edə bilən vəzifəli şəxslərin siyahısı”nda dəyişikliklər təsdiq edilsin (əlavə olunur).
+2. Azərbaycan Respublikası Vergilər Nazirliyinin Aparatının Hüquq baş idarəsinə tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 gün müddətində Azərbaycan Respublikası Ədliyyə Nazirliyinə göndərilməsini təmin etsin.
+3. Azərbaycan Respublikası Vergilər Nazirliyinin Aparatının Media və kommunikasiya idarəsinə tapşırılsın ki, bu Qərar Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrində dərc edildikdən sonra bu Qərarla edilmiş dəyişikliklər nəzərə alınmaqla normativ hüquqi aktların Azərbaycan Respublikası Vergilər Nazirliyinin rəsmi internet saytında yerləşdirilməsini təmin etsin.
+4. Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
+Nazir, 2-ci dərəcəli dövlət vergi xidməti müşaviri Mikayıl Cabbarov
+ | Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2019-cu il 15 oktyabr tarixli 1917050000014500 nömrəli Qərarı ilə təsdiq edilmişdir
+1. Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2016-cı il 7 sentyabr tarixli 1617050000011400 nömrəli Qərarı ilə təsdiq edilmiş “Bəyannamələrin, hesabatların və arayışların kameral vergi yoxlamalarının aparılmasına dair Qaydalar”da edilmiş dəyişikliklər:
+1.1. 6.2.2-ci yarımbəndin birinci cümləsində “şöbə (bölmə) rəhbəri” sözləri “şöbə (bölmə) rəisi” sözləri ilə, ikinci cümləsində “Şöbə (bölmə) rəhbəri” sözləri isə “Şöbə (bölmə) rəisi” sözləri ilə əvəz edilsin;
+1.2. 6.2.6-cı yarımbəndin birinci cümləsində, 6.2.13-cü yarımbəndin ikinci cümləsində, 6.2.14-cü, 7.2.1-ci, 7.2.2-ci yarımbəndin birinci və ikinci cümlələrində, 7.2.7-ci yarımbənddə (hər iki halda), 7.2.12-ci yarımbəndin birinci cümləsində, 7.2.20-ci yarımbəndin ikinci cümləsində, 7.2.23-cü, 7.2.26-cı yarımbəndlərdə və 9.13-cü bəndin ikinci cümləsində ismin müvafiq hallarında “şöbə (bölmə) rəhbəri” sözləri ismin müvafiq hallarında “şöbə (bölmə) rəisi” sözləri ilə əvəz edilsin;
+1.3. 6.2.12-ci, 6.2.15-ci, 7.2.8-ci və 7.2.24-cü yarımbəndlərdə “Şöbə (bölmə) rəhbəri” sözləri “Şöbə (bölmə) rəisi” sözləri ilə əvəz edilsin;
+1.4. 7.2.9-cu və 7.2.11-ci yarımbəndlərdə ismin müvafiq hallarında “departamentin (idarənin, şöbənin) baş direktoru (direktoru, rəhbəri)” sözləri ismin müvafiq hallarında “baş idarənin (idarənin, şöbənin) rəisi” sözləri ilə əvəz edilsin;
+1.5. 7.2.10-cu yarımbənddə “departamentin (idarənin, şöbənin) baş direktoru (direktoru, rəhbəri)” sözləri “baş idarənin (idarənin, şöbənin) rəisi” sözləri ilə və “şöbə (bölmə) rəhbəri” sözləri “şöbə (bölmə) rəisi” sözləri ilə əvəz edilsin;
+1.6. 7.2.13-cü yarımbənddə “Departamentin (idarənin, şöbənin) baş direktoru (direktoru, rəhbəri)” sözləri “Baş idarənin (idarənin, şöbənin) rəisi” sözləri ilə, “şöbə (bölmə) rəhbərinin” sözləri “şöbə (bölmə) rəisinin” sözləri ilə əvəz edilsin;
+1.7. 7.2.14.1-ci yarımbənddə “Departamentin (idarənin, şöbənin) baş direktoru (direktoru, rəhbəri)” sözləri “Baş idarənin (idarənin, şöbənin) rəisi” sözləri ilə əvəz edilsin;
+1.8. 7.2.25-ci yarımbəndin birinci cümləsində “Şöbə (bölmə) rəhbəri” sözləri “Şöbə (bölmə) rəisi” sözləri ilə, ikinci cümləsində “şöbə (bölmə) rəhbərinə” sözləri isə “şöbə (bölmə) rəisinə” sözləri ilə əvəz edilsin;
+1.9. 8.2.4-cü yarımbənddə “ləğvetmə komissiyası” sözlərindən sonra “(təsviyəçi, ləğvedici)” sözləri əlavə edilsin;
+1.10. 2, 3 və 5 - 7 nömrəli əlavələrdə “baş direktoru (direktoru)” sözləri “rəisi” sözü ilə əvəz edilsin;
+1.11. 8 nömrəli əlavədə “Vergilər Nazirliyi yanında Çağrı Mərkəzi Departamentinə” sözləri “Vergilər Nazirliyinin Çağrı Mərkəzinə” sözləri ilə və “baş direktoru (direktoru)” sözləri “rəisi” sözü ilə əvəz edilsin.
+2. Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2017-ci il 27 yanvar tarixli 1717050000006200 nömrəli Qərarı ilə təsdiq edilmiş “Nəzarət olunan əməliyyatlar barədə Arayış”ın tərtib edilmə Qaydası”nda “ləğvetmə komissiyası” sözlərindən sonra “(təsviyəçi, ləğvedici)” sözləri əlavə edilsin.
+3. Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2018-ci il 1 oktyabr tarixli 1817050000008600 nömrəli Qərarı ilə təsdiq edilmiş “Kommersiya və (və ya) vergi sirri təşkil edən məlumatları əldə edə bilən vəzifəli şəxslərin siyahısı”nda edilmiş dəyişikliklər:
+3.1. 1.7-ci bənd aşağıdakı redaksiyada verilsin:
+“1.7. Azərbaycan Respublikası Vergilər Nazirliyinin Aparatının baş idarələrinin, idarələrinin, şöbələrinin və bölmələrinin rəisləri, onların müavinləri, habelə baş idarələrin tərkibində idarələrin və şöbələrin (bölmələrin) rəisləri və idarələrin tərkibində şöbələrin (bölmələrin) rəisləri;”;
+3.2. 1.8-ci bənd aşağıdakı redaksiyada verilsin:
+“1.8. Azərbaycan Respublikası Vergilər Nazirliyinin strukturuna daxil olan qurumların rəisləri, onların müavinləri, habelə həmin qurumların tərkibində idarələrin, şöbələrin (bölmələrin) rəisləri.”;
+3.3. 1.9-cu və 1.10-cu bəndlər ləğv edilsin.
