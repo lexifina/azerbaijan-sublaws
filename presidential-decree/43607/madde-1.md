@@ -1,0 +1,3 @@
+Maddə 1
+Bu Sazişin məqsədi Azərbaycan Respublikasının qanunvericiliyi və Rusiya Federasiyasının qanunvericiliyi, habelə Azərbaycan Respublikasının və Rusiya Federasiyasının iştirakçısı olduqları beynəlxalq müqavilələrə uyğun olaraq Tərəflər arasında ticarət-iqtisadi, elmi-texniki və digər sahələrdə (bundan sonra - əməkdaşlıq sahələri) beynəlxalq və xarici iqtisadi əlaqələrin həyata keçirilməsində əməkdaşlığın genişləndirilməsi və möhkəmləndirilməsidir.
+Tərəflər bu Sazişin vicdanlı və səmərəli reallaşdırılması məqsədilə Saziş çərçivəsində fəaliyyətlərinin lazımi qaydada əlaqələndirilməsinə səy göstərirlər.
