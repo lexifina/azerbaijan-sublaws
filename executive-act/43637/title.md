@@ -1,0 +1,18 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASI DÖVLƏT MİQRASİYA XİDMƏTİ KOLLEGİYASININ QƏRARI
+Qəbul edildiyi tarix | 07.11.2019
+Qeydiyyat nömrəsi | 04
+Adı | Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının 2015-ci il 17 sentyabr tarixli 22 nömrəli qərarı ilə təsdiq edilmiş “Əcnəbinin və vətəndaşlığı olmayan şəxsin Azərbaycan Respublikasının ərazisində haqqı ödənilən əmək fəaliyyəti ilə məşğul olması üçün iş icazəsinin müddətinin uzadılması üçün müraciətin və sənədlərin qəbulu üzrə inzibati reqlament”də dəyişiklik edilməsi barədə
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 16.11.2019
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 010.180.050 440.040.000
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201911070004
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 15.11.2019
+“Azərbaycan Respublikasının Miqrasiya Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2019-cu il 27 iyun tarixli 1623-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Miqrasiya Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2013-cü il 2 iyul tarixli 713-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2013-cü il 8 iyul tarixli 938 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 22 iyul tarixli 793 nömrəli Fərmanının 2-ci hissəsinin, “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 27 iyun tarixli 1624-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 22 iyul tarixli 1335 nömrəli Sərəncamının 2-ci hissəsinin icrası məqsədi ilə Azərbaycan Respublikası Prezidentinin 2007-ci il 19 mart tarixli 560 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti haqqında Əsasnamə”nin 18-ci bəndinə əsasən Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyası
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının 2015-ci il 17 sentyabr tarixli 22 nömrəli qərarı ilə təsdiq edilmiş “Əcnəbinin və vətəndaşlığı olmayan şəxsin Azərbaycan Respublikasının ərazisində haqqı ödənilən əmək fəaliyyəti ilə məşğul olması üçün iş icazəsinin müddətinin uzadılması üçün müraciətin və sənədlərin qəbulu üzrə inzibati reqlament”də aşağıdakı dəyişikliklər edilsin:
+1.1. 1.7-ci bənddə “23 (iyirmi üç) iş günü” sözləri “Dövlət rüsumu haqqında" Azərbaycan Respublikasının Qanununa əsasən ödənilən dövlət rüsumunun məbləğinə müvafiq olaraq həmin qanunda nəzərdə tutulmuş müddətə” sözləri ilə əvəz edilsin.
+1.2. 2.2.1-ci yarımbənddə “3 ayadək” sözlərindən əvvəl “on iş günü müddətində uzadıldıqda - 3 ayadək 700 manat, 6 ayadək 900 manat, 1 ilədək 1400 manat, on beş iş günü müddətində uzadıldıqda - 3 ayadək 500 manat, 6 ayadək 700 manat, 1 ilədək 1200 manat, iyirmi iş günü müddətində uzadıldıqda” sözləri əlavə edilsin.
+1.3. 3.3.2.10-cu yarımbənddə “20 iş günü ərzində” sözləri “Dövlət rüsumu haqqında" Azərbaycan Respublikasının Qanununa əsasən ödədiyi dövlət rüsumunun məbləğinə müvafiq olaraq həmin qanunda nəzərdə tutulmuş müddətdə” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunsun.
+Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin rəisi III dərəcəli dövlət miqrasiya xidməti müşaviri | Vüsal Hüseynov
