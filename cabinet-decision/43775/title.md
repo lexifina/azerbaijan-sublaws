@@ -1,0 +1,8 @@
+“Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankının təşkili və aparılması Qaydası”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 5 nömrəli Qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi haqqında Əsasnamənin, komitənin strukturunun təsdiq edilməsi və aparatının işçilərinin say həddinin müəyyən edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 9 avqust tarixli 444 nömrəli Fərmanında və 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 19 iyul tarixli 785 nömrəli Fərmanının 3.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 5 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 1, maddə 66; 2016, № 7, maddə 1343) ilə təsdiq edilmiş “Uşaq hüquqlarının həyata keçirilməsinə dair elektron məlumat bankının təşkili və aparılması Qaydası”na əlavə - “Elektron anketin forması”nın 18-ci hissəsində “Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi” sözləri ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 5 dekabr 2019-cu il
+№ 465
