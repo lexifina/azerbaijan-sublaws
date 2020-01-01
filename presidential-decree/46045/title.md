@@ -1,0 +1,39 @@
+“Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2019-cu il 29 noyabr tarixli 1704-VQD nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
+1. “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı” təsdiq edilsin (əlavə olunur).
+2. Bu Fərman 2020-ci il yanvarın 1-dən tətbiq edilir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 30 iyul 2020-ci il
+№ 1119
+ | Azərbaycan Respublikası Prezidentinin 2020-ci il 30 iyul tarixli 1119 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
+Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin
+SİYAHISI
+1. Azərbaycan Respublikasının Mənzil İnşaatı Dövlət Agentliyi
+2. Azərbaycan Respublikasının Maliyyə Monitorinqi Xidməti
+3. Sosial Tədqiqatlar Mərkəzi
+4. Beynəlxalq Münasibətlərin Təhlili Mərkəzi
+5. Azərbaycan Dövlət İnformasiya Agentliyi (AZƏRTAC)
+6. Dənizkənarı Bulvar İdarəsi
+7. “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi
+8. Azərbaycan Respublikasının Gənclər Fondu
+9. Azərbaycan Dövlət Tərcümə Mərkəzi
+10. Bakı Nəqliyyat Agentliyi
+11. İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi
+12. Azərbaycan İlahiyyat İnstitutu
+13. Azərbaycan Milli Antidopinq Agentliyi
+14. Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi
+15. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin tabeliyində Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi
+16. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin tabeliyində Nəqliyyat və Texniki-Təminat İdarəsi
+17. Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar Agentliyi
+18. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində Aqrar Tədqiqatlar Mərkəzi
+19. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində Tərəvəzçilik Elmi Tədqiqat İnstitutu
+20. Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin tabeliyində Azərbaycan Qida Təhlükəsizliyi İnstitutu
+21. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi
+22. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində “Elektron Hökumətin İnkişafı Mərkəzi”
+23. Azərbaycan Metrologiya İnstitutu
+24. Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzi
+25. Azərbaycan Respublikasının Diasporla iş üzrə Dövlət Komitəsinin tabeliyində Azərbaycan Diasporuna Dəstək Fondu
+26. Azərbaycan Respublikası Səhiyyə Nazirliyinin tabeliyində Bakı Sağlamlıq Mərkəzi
+27. Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində Milli Hematologiya və Transfuziologiya Mərkəzi.
