@@ -1,0 +1,2 @@
+Maddə 6
+Bu Anlaşma Memorandumu heç bir Tərəfə digər Tərəfin hər hansı patentlər, müəlliflik hüquqları, əmtəə nişanları, firma adları, xidmət nişanları və ya digər əqli mülkiyyət obyektlərindən istifadə hüququnu vermir. Digər Tərəfin əqli mülkiyyət hüquqlarından istifadə etmək və ya əqli mülkiyyətin birgə istifadəsi ilə nəticələnən fəaliyyətlər ilə məşğul olmaq üçün Tərəflər ayrıca yazılı razılığa gəlirlər.
