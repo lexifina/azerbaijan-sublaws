@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Prezidentinin 2012-ci il 4 iyun tarixli 646 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikası Prezidentinin 2008-ci il 22 aprel tarixli 744 nömrəli Fərmanı ilə təsdiq edilmiş “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemi haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 3 iyun tarixli 717 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2012-ci il 4 iyun tarixli 646 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 6, maddə 540; 2013, № 12, maddə 1552; 2014, № 1, maddə 14; 2015, № 6, maddə 699; 2016, № 9, maddə 1487, № 10, maddə 1626; 2017, № 12 (I kitab), maddə 2333; 2018, № 7 (I kitab), maddə 1487; 2019, № 6, maddə 1031) ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə”yə aşağıdakı məzmunda 3.1.43-3-cü yarımbənd əlavə edilsin:
+“3.1.43-3. gömrük sərhədini keçən fiziki şəxslər barədə gömrük qanunvericiliyinin pozulmasına dair əməliyyat məlumatı olduqda həmin məlumatları, habelə gömrük qaydaları əleyhinə olan inzibati xətaların törədilməsinə görə son bir il ərzində barəsində inzibati tənbeh tətbiq edilən və ibtidai istintaqı Azərbaycan Respublikasının Dövlət Gömrük Komitəsi tərəfindən aparılan cinayətlərə görə məhkumluğu olan şəxslər barədə məlumatları “Sərhədkeçmə zamanı xüsusi diqqət siyahısı”na daxil etmək və müvafiq əsaslar aradan qalxdıqda məlumatların aktiv statusunu dəyişdirmək;”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 24 fevral 2020-ci il
+№ 939
