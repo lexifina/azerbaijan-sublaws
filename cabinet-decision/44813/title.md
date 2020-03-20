@@ -1,0 +1,37 @@
+“Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 1.1.10-cu yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları” təsdiq edilsin (əlavə olunur).
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş Naziri
+Bakı şəhəri, 17 mart 2020-ci il
+№ 97
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 17 mart tarixli 97 nömrəli Qərarı ilə təsdiq edilmişdir.
+Sosial müəssisələrin və kvotadan əlavə iş yerlərinin
+STANDARTLARI
+1. Ümumi müddəalar
+1.1. Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları (bundan sonra – Standartlar) “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun 26.2-ci maddəsinə əsasən hazırlanmışdır, sosial müəssisələrin və kvotadan əlavə iş yerlərinin standartlarını müəyyən edir.
+1.2. Bu Standartlarda istifadə olunan anlayışlar “Məşğulluq haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyənləşdirilmiş mənaları ifadə edir.
+1.3. Sosial müəssisələr bu Standartların tələblərinə uyğun olaraq, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi (bundan sonra – Nazirlik) və hüquqi və ya fiziki şəxs tərəfindən yaradıla bilər.
+2. Sosial müəssisələrin və kvotadan əlavə iş yerlərinin ümumi standartları
+2.1. Sosial müəssisələrin və kvotadan əlavə iş yerlərinin ümumi standartları aşağıdakılardır:
+2.1.1. Azərbaycan Respublikasının Əmək Məcəlləsinin 54-cü maddəsi ilə müəyyən edilmiş əmək şəraiti ilə təmin olunur;
+2.1.2. əlilliyi olan şəxslər üçün nəzərdə tutulan iş yerləri Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 3 sentyabr tarixli 380 nömrəli Qərarı ilə təsdiq edilmiş “Əlilliyi olan şəxslərin iş yerlərinin standartları”na uyğun yaradılır;
+2.1.3. əlilliyi olan şəxslər “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikası Qanununun 11-ci maddəsinə uyğun olaraq təsdiq edilmiş “Fərdi Reabilitasiya Proqramı” nəzərə alınaraq iş yerləri ilə təmin olunurlar;
+2.1.4. əmək müqaviləsi bağlanılarkən, qadınların və yaşı 18-dən az olan işçilərin işləməsi üçün müvafiq normativ hüquqi aktlarla qadağan olunan istehsalat sahələrinin siyahıları nəzərə alınır.
+2.2. Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər kateqoriyasına aid edilmə vəziyyətindən asılı olaraq, Azərbaycan Respublikasının Əmək Məcəlləsinin 45-ci maddəsinə əsasən müddətli və ya müddətsiz əmək müqaviləsi bağlanıla bilər.
+3. Sosial müəssisələrin standartları
+3.1. Sosial müəssisələr öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin aktlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını və digər normativ hüquqi aktları, həmçinin bu Standartları rəhbər tuturlar.
+3.2. Sosial müəssisələrin standartları aşağıdakılardır:
+3.2.1. işçilərin orta illik sayının azı 80 faizini Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin yerli məşğulluq qurumları və ya “DOST” mərkəzlərinin göndərişi ilə işə qəbul olunmuş sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər - əlilliyi olan şəxslər, 20 yaşadək gənclər, yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideynlər, sağlamlıq imkanları məhdud 18 yaşınadək uşaqları tərbiyə edən valideynlər, pensiya yaşına iki ildən az qalmış şəxslər, cəzaçəkmə yerlərindən azad edilmiş şəxslər, məcburi köçkünlər (bundan sonra – Şəxslər) təşkil edirlər;
+3.2.2. Şəxslərə məşğulluq imkanlarının artırılması üçün iş yerində təlim, o cümlədən peşəyönümü və peşəhazırlığı istiqamətində məsləhət xidmətləri göstərir;
+3.2.3. Şəxslərin peşə-əmək reabilitasiyası ilə bağlı tədbirləri həyata keçirir.
+3.3. Bu Standartların 3.2.2-ci və 3.2.3-cü yarımbəndlərində nəzərdə tutulmuş tədbirlər işəgötürənin və ya işsizlikdən sığorta vəsaiti hesabına həyata keçirilə bilər.
+3.4. Sosial müəssisələrdə Şəxslər üçün nəzərdə tutulan iş yerlərinə Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin yerli məşğulluq qurumları və ya “DOST” mərkəzləri tərəfindən işçi göndərilmədiyi halda, sosial müəssisə tərəfindən həmin iş yerlərinə bu kateqoriyadan olan digər şəxslər işə qəbul edilə bilərlər.
+4. Kvotadan əlavə iş yerlərinə dair standartlar
+4.1. Kvotadan əlavə iş yerləri:
+4.1.1. işəgötürənin vəsaiti, yaxud qanunla qadağan edilməyən digər mənbələr hesabına yaradıla bilər;
+4.1.2. müəssisədə əvvəldən işləyən işçilərin işdən azad edilməsi yolu ilə yaradıla bilməz və müəssisədə mövcud olan daimi vakansiyalar əlavə iş yerləri hesab edilmir;
+4.1.3. iş yerlərinin sayı işəgötürən tərəfindən müəyyən edilir.
+4.2. Kvotadan əlavə yaradılan iş yerlərinin sayı həmin müəssisə və təşkilatda kvota üzrə müəyyən edilmiş iş yerlərinin sayına təsir göstərmir.
