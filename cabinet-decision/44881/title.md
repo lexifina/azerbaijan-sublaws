@@ -1,0 +1,8 @@
+“Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin təsdiq edilməsi və “İlk peşə-ixtisas təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 29 dekabr tarixli 359 nömrəli Qərarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 26 fevral tarixli 65 nömrəli Qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının “Məişət zorakılığının qarşısının alınması haqqında”, “Sosial xidmət haqqında”, “Dağınıq skleroz xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında”, “Həbs yerlərində saxlanılan şəxslərin hüquq və azadlıqlarının təmin edilməsi haqqında” və “Peşə təhsili haqqında” qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 8 oktyabr tarixli 1676-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 14 noyabr tarixli 1563 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 26 fevral tarixli 65 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 2, maddə 361, № 10, maddə 1677) ilə təsdiq edilmiş “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.17-ci yarımbəndinə “təşkil etmək” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 8 aprel 2020-ci il
+№ 131
