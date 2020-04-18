@@ -1,0 +1,2 @@
+Maddə 3
+Tərəflər müxtəlif idman növləri üzrə milli, regional və ya klub komandaları arasında təcrübə mübadiləsinə yardım edəcəklər. Tərəflər hər iki ölkədə idmanın inkişafı üçün birbaşa əlaqələrin qurulması və qarşılıqlı əməkdaşlığın və mübadilənin möhkəmləndirilməsi məsələləri ilə bağlı öz milli idman assosiasiyalarına kömək etməlidirlər. Təcrübə mübadiləsi üzrə proqramlar hər iki Tərəfin müvafiq idman təşkilatları və ya idman assosiasiyaları tərəfindən məsləhətləşmələr yolu ilə həll olunmalıdır.
