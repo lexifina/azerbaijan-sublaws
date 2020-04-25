@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflərin əməkdaşlığı işgüzar mühitin təkmilləşdirilməsi, bütün təsərrüfat subyektləri üçün sahibkarlıq fəaliyyətinin aparılmasının bərabər şəraitinin təmin olunması, sahibkarlıq fəaliyyətinin tənzimlənməsi, lisenziyalaşdırma və icazə sistemi sahəsində dövlət siyasətinin həyata keçirilməsi, sahibkarlıq fəaliyyəti və rəqabət mühitinin yaradılması üzrə tədbirlərin həyata keçirilməsi, sahibkarlıq təşəbbüsünə hərtərəfli dəstəyin göstərilməsi üzrə nəzarət (yoxlama) sahələrinə yönəlmişdir.
