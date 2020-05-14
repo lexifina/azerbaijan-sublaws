@@ -21,7 +21,7 @@ Azərbaycan Respublikası Prezidentinin bir sıra fərmanlarının Azərbaycan R
 1.17. həmin Məcəllənin 194.2.2-ci maddəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyi Azərbaycan Respublikasının Vergilər Nazirliyinin iştirakı ilə həyata keçirir;
 1.18. həmin Məcəllənin 212.2-ci və 212.5-ci (birinci halda), 220.7-ci (hər iki halda) maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir;
 1.19. həmin Məcəllənin 221.4.7-ci maddəsində (hər iki halda), 221.4.8-ci maddəsinin birinci abzasında, 221.4.9-cu, 221.4.10-cu (birinci halda) maddələrində, 221.4.13-cü maddəsinin birinci abzasında və ikinci abzasında (birinci halda) maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Nəqliyyat Nazirliyi həyata keçirir.".
-2. Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 454 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 3, maddə 162; 2005-ci il, № 9, maddə 797; 2006-cı il, № 5, maddə 400; 2007-ci il, № 4, maddə 323, № 12, maddə 1246) ilə təsdiq edilmiş "Azərbaycan Respublikasının Vergilər Nazirliyi haqqında Əsasnamə"yə aşağıdakı məzmunda 11.21-ci bənd əlavə edilsin:
+2. Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 454 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 3, maddə 162; 2005-ci il, № 9, maddə 797; 2006-cı il, № 5, maddə 400; 2007-ci il, № 4, maddə 323, № 12, maddə 1246) ilə təsdiq edilmiş "Azərbaycan Respublikasının Vergilər Nazirliyi haqqında Əsasnamə"yə aşağıdakı məzmunda 11.21-ci bənd əlavə edilsin: [^1]
 "11.21. Qanunla müəyyən edilmiş hallarda kommersiya qurumlarının dövlət qeydiyyatının ləğv edilməsi barədə məhkəmədə iddia qaldırmaq.".
 3. "Azərbaycan Respublikasının Vergi Məcəlləsinə əlavə və dəyişikliklər edilməsi barədə" Azərbaycan Respublikasının 2005-ci il 21 oktyabr tarixli 1028-IIQD nömrəli Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2005-ci il 16 dekabr tarixli 330 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 12, maddə 1099; 2008-ci il, № 3, maddə 166) 2.5-ci bəndində "221.4.7-ci maddəsinin ikinci abzasında" sözləri "221.4.7-ci maddəsində" sözləri ilə əvəz edilsin.
 4. Bu Fərman dərc olunduğu gündən qüvvəyə minir.
@@ -29,3 +29,8 @@ Azərbaycan Respublikası Prezidentinin bir sıra fərmanlarının Azərbaycan R
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 noyabr 2008-ci il.
 № 16
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 may 2020-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 542)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.

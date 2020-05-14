@@ -7,7 +7,7 @@ Azərbaycan Respublikasının vergi sisteminin təkmilləşdirilməsi sahəsind�
 2.1. 1.3-cu bənd aşağıdakı redaksiyada verilsin:
 “1.3. Vergi ödəyicisi vergi hesabatı dövrü qurtardıqdan sonra 3 il ərzində ondan düzgün tutulmamış vergilərin, faizlərin və maliyyə sanksiyalarının hesablanmasını və hesablanmış məbləğin yenidən hesablanmasını, artıq ödənilmiş vergilərin, faizlərin və maliyyə sanksiyalarının məbləğinin qaytarılmasını və ya əvəzləşdirilməsini 5 il ərzində tələb etmək hüququna malikdir.”;
 2.2. 2.2-ci bənddə “təsdiq edən üsulla” sözlərindən sonra “Vergi ödəyicisi olan hüquqi şəxsin dövlət qeydiyyatı haqqında sənədlərində və ya vergi ödəyicisi olan fiziki şəxsin uçot sənədlərində sonuncu ünvan kimi qeyd olunmuş ünvana” sözləri əlavə edilsin.
-3. Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 454 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vergilər Nazirliyi haqqında Əsasnamə”yə (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 3, maddə 162; 2005-ci il, № 9, maddə 797) aşağıdakı əlavələr və dəyişikliklər edilsin:
+3. Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 454 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vergilər Nazirliyi haqqında Əsasnamə”yə (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 3, maddə 162; 2005-ci il, № 9, maddə 797) aşağıdakı əlavələr və dəyişikliklər edilsin: [^2]
 3.1. 8.1-ci bənddə “Azərbaycan Respublikasının” sözlərindən əvvəl “öz səlahiyyətləri daxilində” sözləri əlavə edilsin;
 3.2. 9.15-ci bənddən “Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırmaqla” sözləri çıxarılsın;
 3.3. 11.4-cü bənddə “binalarda” sözündən sonra mötərizədə “(ərazilərdə)” sözü və “əşyaları götürmək” sözlərindən sonra “, mülkiyyətində və ya istifadəsində olan əmlakın (yaşayış sahələri istisna olmaqla) Azərbaycan Respublikasının Vergi Məcəlləsində müəyyən edilmiş hallarda Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilmiş qaydada inventarizasiyasını aparmaq” sözləri əlavə edilsin;
@@ -25,3 +25,4 @@ Bakı şəhəri, 12 may 2006-cı il
 № 402
 
 [^1]: 31 may 2017-ci il tarixli 1441 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
+[^2]: 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə ləğv 3-cü bənd edilmişdir.
