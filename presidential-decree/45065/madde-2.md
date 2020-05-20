@@ -1,0 +1,3 @@
+Maddə 2
+Tərəflər əməkdaşlığın həyata keçirilməsi məqsədilə hazırlanmış təkliflərin razılaşdırılması üçün təqdim edilməsi və onların icrası ilə bağlı işlərin yerinə yetirilməsi məqsədilə məqbul hesab etdikləri nümayəndələrini təyin və həmin şəxslərin əlaqə məlumatlarım bir-birlərinə təqdim edirlər.
+Tərəflərin nümayəndələri bu Anlaşma Memorandumuna və öz dövlətlərinin milli qanunvericiliklərinə uyğun olaraq öz səlahiyyətləri çərçivəsində bir-birlərinə yardım edirlər. Zəruri olduğu təqdirdə, Tərəflərin məqbul hesab etdikləri nümayəndələri bu Anlaşma Memorandumunun yerinə yetirilməsi ilə bağlı məsələlərin müzakirəsi üçün görüşürlər.
