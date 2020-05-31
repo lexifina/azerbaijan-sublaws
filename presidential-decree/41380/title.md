@@ -13,7 +13,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 “2.1-10. həmin qanunun 4.1-3-cü maddəsində “orqanın işçiləri” dedikdə Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçuları, həmçinin Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin işçiləri nəzərdə tutulurlar;
 2.1-11. həmin qanunun 4.1-3-cü maddəsində (ikinci halda) “orqan” dedikdə Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi nəzərdə tutulur;
 2.1-12. həmin qanunun 4.1-3-cü maddəsində (üçüncü halda) “orqan” dedikdə Azərbaycan Respublikası Prezidentinin Administrasiyası və Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi nəzərdə tutulur;”.
-3. “Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçularının sosial müdafiəsinin gücləndirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 1 may tarixli 1358 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 5, maddə 762, № 11, maddə 2023, № 12 (I kitab), maddə 2343; 2018, № 6, maddə 1235, № 9, maddə 1842; Azərbaycan Respublikası Prezidentinin 2018-ci il 10 dekabr tarixli 398 nömrəli və 27 dekabr tarixli 446 nömrəli fərmanları) aşağıdakı dəyişikliklər edilsin:
+3. “Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçularının sosial müdafiəsinin gücləndirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 1 may tarixli 1358 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 5, maddə 762, № 11, maddə 2023, № 12 (I kitab), maddə 2343; 2018, № 6, maddə 1235, № 9, maddə 1842; Azərbaycan Respublikası Prezidentinin 2018-ci il 10 dekabr tarixli 398 nömrəli və 27 dekabr tarixli 446 nömrəli fərmanları) aşağıdakı dəyişikliklər edilsin:[^1]
 3.1. aşağıdakı məzmunda 2.14-cü bənd əlavə edilsin:
 “2.14. “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 4.1-3-cü maddəsinə əsasən həmin qanunun 33-5-ci maddəsinə uyğun olaraq mobil cihazların qeydiyyatına görə Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinə ödənilən dövlət rüsumunun 30 faizi aşağıdakı kimi bölüşdürülür:
 2.14.1. 5 faiz Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçularının sosial müdafiəsini gücləndirmək məqsədi ilə Azərbaycan Respublikası Prezidenti Administrasiyasının hesabına köçürülür;
@@ -31,3 +31,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 yanvar 2019-cu il
 № 505
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 may 2020-ci il tarixli 1033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 558)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 may 2020-ci il tarixli 1033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.

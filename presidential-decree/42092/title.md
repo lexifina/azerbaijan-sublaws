@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1.4. 4.9.16-cı yarımbənddə “meydançaları və parklanma yerlərinin” sözləri “meydançalarının” sözü ilə əvəz edilsin;
 1.5. 4.15.9-cu yarımbənddə “mərkəzi icra hakimiyyəti orqanlarına” sözləri “dövlət orqanlarına (qurumlarına)” sözləri ilə əvəz edilsin;
 1.6. 4.15.9-1-ci yarımbənd ləğv edilsin.
-2. “Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçularının sosial müdafiəsinin gücləndirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 1 may tarixli 1358 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 5, maddə 762, № 11, maddə 2023, № 12 (I kitab), maddə 2343; 2018, № 6, maddə 1235, № 9, maddə 1842) aşağıdakı dəyişikliklər edilsin:
+2. “Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçularının sosial müdafiəsinin gücləndirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 1 may tarixli 1358 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 5, maddə 762, № 11, maddə 2023, № 12 (I kitab), maddə 2343; 2018, № 6, maddə 1235, № 9, maddə 1842) aşağıdakı dəyişikliklər edilsin:[^1]
 2.1. 2.1-ci bənddə “və yol hərəkəti təhlükəsizliyinin təmin edilməsi” sözləri “, yol hərəkəti təhlükəsizliyinin təmin edilməsi və avtomobil yollarından istifadə” sözləri ilə əvəz edilsin və həmin bəndə “Daxili İşlər Nazirliyi” sözlərindən sonra “, Azərbaycan Avtomobil Yolları Dövlət Agentliyi və Bakı Nəqliyyat Agentliyi” sözləri, “cərimələrdən,” sözündən sonra “o cümlədən Azərbaycan Respublikasının Daxili İşlər Nazirliyi tərəfindən” sözləri əlavə edilsin;
 2.2. 2.1.2-ci yarımbəndə “əməkdaşlarının” sözündən sonra “, habelə Azərbaycan Avtomobil Yolları Dövlət Agentliyinin və Bakı Nəqliyyat Agentliyinin işçilərinin” sözləri, “məqsədi ilə” sözlərindən sonra “tətbiq olunan cərimələrə və göstərilən xidmətlərə müvafiq olaraq” sözləri, ikinci halda “Daxili İşlər Nazirliyinin” sözlərindən sonra “, Azərbaycan Avtomobil Yolları Dövlət Agentliyinin və Bakı Nəqliyyat Agentliyinin” sözləri əlavə edilsin;
 2.3. 3-cü hissədə “25 faizi Azərbaycan Respublikası Daxili İşlər Nazirliyinin yol patrul xidmətini həyata keçirən və yol hərəkətinin tənzimlənməsinə cəlb olunan əməkdaşlarının” sözləri “tətbiq olunan cərimələrə və göstərilən xidmətlərə müvafiq olaraq 25 faizi Azərbaycan Respublikası Daxili İşlər Nazirliyinin yol patrul xidmətini həyata keçirən və yol hərəkətinin tənzimlənməsinə cəlb olunan əməkdaşlarının və Azərbaycan Avtomobil Yolları Dövlət Agentliyinin işçilərinin, 5 faizi Bakı Nəqliyyat Agentliyinin işçilərinin” sözləri ilə əvəz edilsin;
@@ -18,3 +18,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 25 dekabr 2018-ci il
 №439
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 may 2020-ci il tarixli 1033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 558)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 may 2020-ci il tarixli 1033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
