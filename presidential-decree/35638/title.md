@@ -1,0 +1,26 @@
+“Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 16 may tarixli 673-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanında dəyişikliklər edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 16 may tarixli 673-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabineti:
+1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin 83.0.6-cı maddəsinə uyğun olaraq, tikinti layihəsinin ekoloji bölməsinin hazırlanmasının tələb olunduğu halları iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdıraraq müəyyən etsin;
+1.3. həmin Məcəllənin 84.1-ci maddəsində qeyd olunmuş texniki şərtlərin və layihə-smeta sənədlərinin “ASAN Kommunal” mərkəzləri (“ASAN Kommunal” mərkəzləri yaradılmayan regionlarda – bu mərkəzlər yaradılanadək “ASAN Xidmət” mərkəzləri) vasitəsilə alınması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;[^1]
+1.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.6. Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin 23.6-1-ci maddəsinə uyğun olaraq, aidiyyəti təchizat müəssisələri tərəfindən müfəssəl planlarla əhatə olunan ərazilərdə mühəndis-kommunikasiya təminatı sisteminin (vasitələrinin və qurğularının), habelə qoşulma nöqtələrinin tikintisi (quraşdırılması) üçün ərazinin müfəssəl planı üzrə tələb olunan mühəndis təminatı ilə bağlı tədbirlərin həyata keçirilməsini mütəmadi olaraq nəzarətdə saxlasın;
+1.7. həmin Qanundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki, Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin 84.1-ci maddəsinin birinci cümləsində (ikinci halda) və ikinci cümləsində (birinci halda) “müvafiq icra hakimiyyəti orqanı” dedikdə Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi nəzərdə tutulur.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
+4. “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 9, maddə 847; 2014, № 10, maddə 1196; 2015, № 3, maddə 270, № 5, maddə 531, № 9, maddə 1006; 2016, № 6, maddə 1059, № 11, maddə 1824; 2017, № 1, maddə 40) aşağıdakı dəyişikliklər edilsin:
+4.1. 4.1-ci bənddə “47.3-cü,” sözlərindən sonra “75.11-ci maddələrində, 84.1-ci maddəsinin ikinci cümləsində (ikinci halda), ” sözləri əlavə edilsin;
+4.2. 4.2-ci bənddə “83.0.5-ci,” sözlərindən sonra “83.0.6-cı,” sözləri əlavə edilsin;
+4.3. 4.7-1-ci bəndə “75.1-ci maddəsinin birinci cümləsində,” sözlərindən sonra “75.1-1-ci maddənin birinci cümləsində,” sözləri, “75.4-cü maddəsinin birinci cümləsində (birinci halda) və üçüncü cümləsində,” sözlərindən sonra “75.4-1-ci maddəsində” sözləri, “84.1-ci maddəsinin birinci cümləsində” sözlərindən sonra “(birinci halda)” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 24 may 2017-ci il
+№ 1421
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 iyun 2020-ci il tarixli 1042 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2020-ci il, № 103, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 6, maddə 684)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 iyun 2020-ci il tarixli 1042 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bəndi və 2-ci hissəsi ləğv edilmişdir.
