@@ -1,0 +1,8 @@
+“Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq xüsusi razılıq (lisenziya) verilməsi üçün tələb olunan əlavə şərtlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 7 noyabr tarixli 174 nömrəli Qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 7 noyabr tarixli 174 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 11, maddə 676; 2004, № 2, maddə 115; 2005, № 9, maddə 860, № 12, maddə 1234; 2006, № 2, maddələr 204, 205, № 9, maddə 822, № 12, maddə 1159; 2007, № 8, maddələr 849, 857, № 10, maddə 1025; 2008, № 1, maddə 37, № 10, maddə 928, № 12, maddələr 1110, 1114; 2009, № 1, maddələr 22, 32, № 2, maddə 156, № 4, maddə 279, № 8, maddə 670, № 9, maddələr 739, 754, № 12, maddə 1078; 2010, № 3, maddə 264; 2011, № 1, maddə 63; 2012, № 9, maddə 931; 2013, № 2, maddə 203, № 6, maddə 735; 2014, № 10, maddə 1290; 2015, № 5, maddə 608, № 12, maddə 1567; 2016, № 1, maddə 179, № 4, maddə 807, № 9, maddə 1585; 2018, № 8, maddə 1817, № 12 (II kitab), maddə 2737; 2019, № 12, maddə 2091) ilə təsdiq edilmiş “Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq xüsusi razılıq (lisenziya) verilməsi üçün tələb olunan əlavə şərtlər”in 26.2-ci bəndində “Dövlət Ekspertiza İdarəsi” sözləri “tabeliyində Dövlət Ekoloji Ekspertiza Agentliyi” sözləri ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 13 iyun 2020-ci il
+№ 204
