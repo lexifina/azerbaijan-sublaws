@@ -1,0 +1,9 @@
+“Tarix və mədəniyyət abidələrinin qorunması haqqında” və “Azərbaycan Respublikasında dövlət dili haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 8 may tarixli 96-VIQD nömrəli Qanununun tətbiqi və “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 725 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Tarix və mədəniyyət abidələrinin qorunması haqqında” və “Azərbaycan Respublikasında dövlət dili haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 8 may tarixli 96-VIQD nömrəli Qanununun tətbiqi ilə əlaqədar qərara alıram:
+1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 725 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 6, maddə 386; 2002, № 1, maddə 14; 2006, № 9, maddə 743, № 11, maddə 943; 2007, № 11, maddə 1115; 2008, № 1, maddə 8, № 6, maddə 498; 2010, № 8, maddə 723; 2013, № 3, maddə 241, № 5, maddə 498; 2015, № 9, maddə 1004; 2016, № 3, maddə 463; 2018, № 11, maddə 2245; 2019, № 10, maddə 1589) 2.1-ci və 2.4-cü bəndlərindən “və yeddinci hissəsində” sözləri çıxarılsın.
+2. Azərbaycan Respublikasının Nazirlər Kabineti “Tarix və mədəniyyət abidələrinin qorunması haqqında” və “Azərbaycan Respublikasında dövlət dili haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn məsələləri həll etsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 12 iyun 2020-ci il
+№ 1054
