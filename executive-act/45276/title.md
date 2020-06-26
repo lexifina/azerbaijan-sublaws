@@ -1,4 +1,3 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
 Aktın növü | AZƏRBAYCAN RESPUBLİKASI FÖVQƏLADƏ HALLAR NAZİRLİYİNİN QƏRARI
 Qəbul edildiyi tarix | 24.06.2020
 Qeydiyyat nömrəsi | 20/01-002
@@ -24,7 +23,7 @@ Q A Y D A L A R I
 2.1. Fövqəladə hallar orqanlarında Azərbaycan Respublikasının Dövlət Himni aşağıdakı hallarda mütləq ifa edilir:
 2.1.1. Azərbaycan Respublikasının bayramlarına həsr olunmuş təntənəli yığıncaqların, iclasların açılışı və bağlanışı zamanı;
 2.1.2. Azərbaycan dövləti və xalqı üçün mühüm tarixi hadisələr olduqda;
-2.1.3. Azərbaycanın görkəmli dövlət, siyasi, ictimai, elm, ədəbiyyat, incəsənət xadimlərinin və Azərbaycanın Milli Qəhrəmanlarının abidələrinin və ya xatirə lövhələrinin açılışı zamanı;
+2.1.3. Azərbaycanın görkəmli dövlət, siyasi, ictimai, elm, ədəbiyyat, incəsənət xadimlərinin, Azərbaycan Respublikasının Vətən Müharibəsi Qəhrəmanlarının və Azərbaycanın Milli Qəhrəmanlarının abidələrinin və ya xatirə lövhələrinin açılışı zamanı;[^1]
 2.1.4. Fövqəladə Hallar Nazirliyi işçilərinin peşə bayramı ilə bağlı keçirilən tədbirlərdə;
 2.1.5. Fövqəladə hallar orqanlarına qəbul edilən şəxslərin andiçmə mərasimi zamanı;
 2.1.6. digər tədbirlərdə.
@@ -37,3 +36,8 @@ Q A Y D A L A R I
 4. Qaydaların icrasına nəzarət
 4.1. Bu Qaydaların tələblərinə riayət olunmasına nəzarət Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Fövqəladə halların xəbərdar edilməsi və daxili təhlükəsizlik Baş idarəsi tərəfindən müvafiq qaydada həyata keçirilir.
 4.2. Əməkdaş bu qaydaların tələblərini pozmasına görə qanunla nəzərdə tutulmuş qaydada məsuliyyət daşıyır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2021-ci il tarixli 20/01-002 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109101002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2021-ci il tarixli 20/01-002 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109101002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Fövqəladə hallar orqanlarının əməkdaşları tərəfindən Azərbaycan Respublikasının Dövlət Himninin ifa edilməsi, ifa edilən zaman əsgəri (hərbi) salam verilməsi, dinlənilməsi və oxunması Qaydaları”nın 2.1.3-cü yarımbəndinə “incəsənət xadimlərinin” sözlərindən sonra “, Azərbaycan Respublikasının Vətən Müharibəsi Qəhrəmanlarının” sözləri əlavə edilmişdir.
