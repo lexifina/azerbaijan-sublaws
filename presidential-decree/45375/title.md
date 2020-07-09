@@ -1,0 +1,16 @@
+“Azərbaycan Respublikasının “İstehsalat və məişət tullantıları haqqında”, “Heyvanlar aləmi haqqında”, “Ekoloji təhlükəsizlik haqqında”, “Bələdiyyələrin su təsərrüfatı haqqında” və “Ətraf mühitə dair informasiya almaq haqqında” qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 19 may tarixli 102-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1998-ci il 26 oktyabr tarixli 3 nömrəli, “Heyvanlar aləmi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1999-cu il 30 avqust tarixli 186 nömrəli fərmanlarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının “İstehsalat və məişət tullantıları haqqında”, “Heyvanlar aləmi haqqında”, “Ekoloji təhlükəsizlik haqqında”, “Bələdiyyələrin su təsərrüfatı haqqında” və “Ətraf mühitə dair informasiya almaq haqqında” qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 19 may tarixli 102-VIQD nömrəli Qanununun tətbiqi ilə əlaqədar qərara alıram:
+1. “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 26 oktyabr tarixli 3 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 10, maddə 611; 2003, № 10, maddə 546; 2007, № 2, maddə 87, № 6, maddə 601; 2012, № 7, maddə 681; 2016, № 1, maddə 51; 2019, № 1, maddə 67) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+1.1. 2.1-ci bəndə “Qanununun” sözündən sonra “7-ci maddəsinin dördüncü hissəsində və” sözləri əlavə edilsin;
+1.2. 2.11-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda 2.12-ci bənd əlavə edilsin:
+“2.12. həmin Qanunun 7-ci maddəsinin dördüncü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur.”.
+2. “Heyvanlar aləmi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 30 avqust tarixli 186 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 8, maddə 496; 2003, № 10, maddə 546) 3-cü hissəsində aşağıdakı dəyişikliklər edilsin:
+2.1. beşinci abzasa “6-cı hissəsində” sözlərindən sonra “və 31-ci maddəsinin 2-ci hissəsində” sözləri əlavə edilsin;
+2.2. səkkizinci abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda doqquzuncu abzas əlavə edilsin:
+“həmin Qanunun 31-ci maddəsinin 2-ci hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur.”.
+3. Azərbaycan Respublikasının Nazirlər Kabineti “Azərbaycan Respublikasının “İstehsalat və məişət tullantıları haqqında”, “Heyvanlar aləmi haqqında”, “Ekoloji təhlükəsizlik haqqında”, “Bələdiyyələrin su təsərrüfatı haqqında” və “Ətraf mühitə dair informasiya almaq haqqında” qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn məsələləri həll etsin.
+İlham Əliyev
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 iyul 2020-ci il
+№1089
