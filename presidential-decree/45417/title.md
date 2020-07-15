@@ -1,0 +1,15 @@
+“Azərbaycan Respublikasının Əmək Məcəlləsində, Torpaq Məcəlləsində, Mülki Məcəlləsində, Mülki Prosessual Məcəlləsində, Ailə Məcəlləsində, Cinayət Məcəlləsində, Vergi Məcəlləsində, Cinayət-Prosessual Məcəlləsində, Cəzaların İcrası Məcəlləsində, Seçki Məcəlləsində, Mənzil Məcəlləsində, Gömrük Məcəlləsində, Şəhərsalma və Tikinti Məcəlləsində və Miqrasiya Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2020-ci il 19 may tarixli 114-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası Seçki Məcəlləsinin tətbiq edilməsi barədə” 2003-cü il 3 iyun tarixli 875 nömrəli və “Azərbaycan Respublikasının Mənzil Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2011-ci il 15 noyabr tarixli 253-IVQD nömrəli Qanununun tətbiqi barədə” 2011-ci il 22 dekabr tarixli 550 nömrəli fərmanlarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Əmək Məcəlləsində, Torpaq Məcəlləsində, Mülki Məcəlləsində, Mülki Prosessual Məcəlləsində, Ailə Məcəlləsində, Cinayət Məcəlləsində, Vergi Məcəlləsində, Cinayət-Prosessual Məcəlləsində, Cəzaların İcrası Məcəlləsində, Seçki Məcəlləsində, Mənzil Məcəlləsində, Gömrük Məcəlləsində, Şəhərsalma və Tikinti Məcəlləsində və Miqrasiya Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2020-ci il 19 may tarixli 114-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki:
+1.1. Azərbaycan Respublikasının Seçki Məcəlləsinin 73-1.3-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+1.2. həmin Məcəllənin 73-1.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur.
+2. “Azərbaycan Respublikası Seçki Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2003-cü il 3 iyun tarixli 875 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 6, maddə 281; 2008, № 6, maddə 502) 3-cü hissəsində aşağıdakı dəyişikliklər edilsin:
+2.1. ikinci abzasda “96.3-cü maddəsində” sözləri “73-1.3-cü və 96.3-cü maddələrində” sözləri ilə əvəz edilsin;
+2.2. onuncu abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda 11-ci abzas əlavə edilsin:
+“- həmin Məcəllənin 73-1.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur.”.
+3. “Azərbaycan Respublikasının Mənzil Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2011-ci il 15 noyabr tarixli 253-IVQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 22 dekabr tarixli 550 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 12, maddə 1126) 3-cü hissəsi ləğv edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 10 iyul 2020-ci il
+№ 1099
