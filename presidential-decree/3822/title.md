@@ -1,0 +1,42 @@
+“Əlillərin sosial müdafiəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında
+Azərbaycan RESPUBLİKASI Prezİdentİnİn Fərmanı[^1]
+“Əlillərin sosial müdafiəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
+I. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+qüvvədə olan qanunvericilik aktlarının “Əlillərin sosial müdafiəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması haqqında təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ-hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+“Əlilliyin qarşısının alınması, əlillərin reabilitasiyası və sosial müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin dördüncü hissəsində nəzərdə tutulmuş tibbi-sosial ekspert komissiyaları haqqında və əlilliyin müəyyən olunması meyarlarına dair əsasnamələri təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+həmin Qanunun 14-2-ci maddəsinin ikinci hissəsində nəzərdə tutulmuş dövlət reabilitasiya müəssisələrinin nümunəvi əsasnaməsini təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+öz səlahiyyətləri daxilində “Əlillərin sosial müdafiəsi haqqında” Azərbaycan Respublikası Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki: [^2]
+“Əlilliyin qarşısının alınması, əlillərin reabilitasiyası və sosial müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 5-ci maddəsinin ikinci və beşinci hissələrində, 14-2-ci maddəsinin üçüncü hissəsində, 25-ci maddəsinin ikinci hissəsində, 28-ci maddəsinin dördüncü hissəsində, 44-cü maddəsinin beşinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+həmin Qanunun 6-cı maddəsinin birinci və üçüncü hissələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Səhiyyə Nazirliyi, Təhsil Nazirliyi, Mədəniyyət və Turizm Nazirliyi, Gənclər və İdman Nazirliyi, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi və yerli icra hakimiyyəti orqanları həyata keçirir; [^3]
+həmin Qanunun 6-cı maddəsinin ikinci hissəsində, 9-cu maddəsinin ikinci hissəsində, 14-cü maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi və Səhiyyə Nazirliyi həyata keçirir;
+əlillərin sosial müdafiəsinə və digər problemlərinə dair həmin Qanunun 6-cı maddəsinin dördüncü hissəsində nəzərdə tutulmuş təkliflər Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən Azərbaycan Respublikasının Nazirlər Kabinetinə verilir;
+həmin Qanunun 7-ci maddəsinin dördüncü hissəsində, 30-cu maddəsində, 34-cü maddəsinin ikinci, üçüncü və beşinci hissələrində, 35-ci maddəsinin birinci hissəsində, 43-cü maddəsinin üçüncü hissəsində, 44-cü maddəsinin dördüncü hissəsində, 46-cı maddəsinin ikinci hissəsində, 47-ci maddəsində, 51-ci maddəsinin beşinci hissəsində, 54-cü maddəsinin ikinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini yerli icra hakimiyyəti orqanları həyata keçirirlər;
+həmin Qanunun 8-ci maddəsinin ikinci hissəsində, 25-ci maddəsinin üçüncü hissəsində, 41-1-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir;
+həmin Qanunun 15-ci maddəsinin ikinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının Təhsil Nazirliyi, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Səhiyyə Nazirliyi və onların yerli qurumları, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi həyata keçirir;
+həmin Qanunun 16-cı maddəsinin birinci hissəsində, 17-ci maddəsinin birinci hissəsində və 18-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının Təhsil Nazirliyi və onun yerli qurumları həyata keçirir;
+həmin Qanunun 25-ci maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini yerli icra hakimiyyəti orqanları və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin yerli qurumları həyata keçirir;
+həmin Qanunun 27-ci maddəsinin üçüncü hissəsində nəzərdə tutulmuş «müvafiq icra hakimiyyəti orqanları»nın səlahiyyətlərini yerli icra hakimiyyəti orqanları və Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir; [^4]
+həmin Qanunun 31-ci maddəsində v 33-cü maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının nazirlikləri, dövlət komitələri, baş idarələri və yerli icra hakimiyyəti orqanları həyata keçirir.
+3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə tapşırılsın ki, bir ay müddətində:
+“Əlilliyin qarşısının alınması, əlillərin reabilitasiyası və sosial müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 4-1-ci maddəsinin üçüncü hissəsində nəzərdə tutulmuş əlilə verilən vəsiqənin nümunəsini təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+əlillərin əməyindən istifadə üçün ixtisaslaşdırılmış iş yerlərinin həmin Qanunun 27-ci maddəsinin ikinci hissəsində nəzərdə tutulmuş respublika standartlarını təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin.
+Azərbaycan Respublikasının Prezidenti Heydər ƏLİYEV
+Bakı şəhəri, 5 iyun 1997-ci il
+№ 595
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 avqust 1998-ci il tarixli 754 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 8, maddə 504)
+2. 4 iyul 2001-ci il tarixli 522 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 7, maddə 459)
+3. 27 sentyabr 2006-cı il tarixli 466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 9, maddə 743)
+4. 22 may 2007-ci il tarixli 577 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 5, maddə 459)
+5. 14 avqust 2020-ci il tarixli 1134 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 15 avqust 2020-ci il, № 160, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-cü il, № 8, maddə 1037)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 avqust 2020-ci il tarixli 1134 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə ləğv edilmişdir.
+[^2]: 22 may 2007-ci il tarixli 577 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndinin üçüncü abzasında «Gənclər və İdman Nazirliyi» sözlərindən, səkkizinci abzasında «yerli qurumları» sözlərindən sonra « , Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi» sözləri əlavə edilmişdir.
+[^3]: 4 iyul 2001-ci il tarixli 522 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndin üçüncü abzasında "Gənclər və İdman" sözləri "Gənclər, İdman və Turizm" sözləri ilə əvəz edilmişdir.
+    27 sentyabr 2006-cı il tarixli 466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndinin üçüncü abzasında «Mədəniyyət Nazirliyi, Gənclər, İdman və Turizm» sözləri «Mədəniyyət və Turizm Nazirliyi, Gənclər və İdman» sözləri ilə əvəz edilmişdir.
+[^4]: 19 avqust 1998-ci il tarixli 754 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndin on birinci abzası yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    həmin Qanunun 27-ci maddəsinin üçüncü hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi və müvafiq nazirlikləri, dövlət komitələri və baş idarələri həyata keçirir;
