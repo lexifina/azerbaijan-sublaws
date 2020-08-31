@@ -1,0 +1,6 @@
+Maddə 15
+Xəritələr, sxemlər, fotoşəkillər və kəşfiyyat fəaliyyətləri
+1. “Anadolu Ankası” Təlimində iştirak edən GÖ-nün ehtiyac duyacağı rəqəmsal coğrafi məlumatlar, xəritələr, planlar, sxemlər və aerofotoşəkillərin miqyası və miqdarları planlaşdırma iclaslarında müəyyənləşdiriləcək və ESÖ bu ehtiyacları imkan və qabiliyyətləri çərçivəsində və mövcud qanunvericiliyə uyğun olaraq təmin edəcəkdir. Bu məqsədlə:
+a. GÖ xəritələrin təhvil alınmasına icazə verilmiş şəxsi heyətin adlarını “Anadolu Ankası” Təlimi başlamadan əvvəl ESÖ-yə bildirəcəkdir. Rəqəmsal coğrafi məlumatlar, xəritələr, planlar və sxemlər qeyd olunan şəxsi heyətə sənəd əsasında veriləcək və “Anadolu Ankası” Təliminin sonuncu günündən əvvəlki bir tarixdə eyni sənəd təqdim edilərək geri təhvil alınacaqdır.
+b. rəqəmsal coğrafi məlumatlar, xəritələr, planlar, sxemlər və aerofotoşəkillər diqqətlə qorunacaq, çoxaldılmayacaq, üçüncü şəxslərlə paylaşılmayacaq, Təlim fəaliyyətlərindən kənarda istifadə olunmayacaqdır. Bu məlumatlarda çap edilənlər təhrif edilməyəcək, kəsilməyəcək və zədələnmiş olsalar da, necə varsa, ESÖ təmsilçisinə geri qaytarılacaqdır.
+2. GÖ ESÖ icazə vermədiyi təqdirdə, Türkiyə ərazisi üzərində aerofotoşəkil çəkilişi aparmayacaqdır.

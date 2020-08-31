@@ -1,0 +1,6 @@
+Maddə 6
+Hüquqi məsələlər
+1. Hüquqi məsələlərdə GÖ ilə bağlanmış olan və preambulada göstərilən 1992-ci il 11 avqust tarixli Müqavilənin 4-cü maddəsi ilə 1996-cı il 10 iyun tarixli Sazişin 8-ci maddəsinin müddəaları əsas götürüləcəkdir.
+2. İkitərəfli müqavilələrdə müvafiq müddəalar olmadığı halda, GÖ-nün şəxsi heyəti Təlim fəaliyyətləri çərçivəsində Türkiyədə olduqları müddətdə, ESÖ qanunları ilə birbaşa ziddiyyət təşkil etməyən GÖ-nün nizam-intizam qaydaları və nizamnamələri istisna olmaqla, ESÖ-nün qanunlarına riayət edəcək və ESÖ-nün qayda və ənənələrinə hörmət edəcəkdir. GÖ-nün nizam-intizam qaydaları və nizamnamələrinə görə icra edilən proseslər barədə ESÖ orqanları xəbərdar ediləcəkdir.
+3. GÖ və ESÖ-nün uçuş heyəti bir-birlərinin hava nəqliyyatı vasitəsilə həyata keçirəcəkləri uçuşlardan əvvəl bu Texniki Razılaşmanın Əlavəsində göstərilən Təzminat iltizamnaməsini doldurub imzalayacaqlar.
+4. GÖ-nün şəxsi heyəti bu Texniki Razılaşmada nəzərdə tutulan müddəalara zidd hərəkət etdikdə və ya bu Texniki Razılaşmanın məqsədlərindən kənar fəaliyyət göstərdikdə, belə hallar ESÖ tərəfindən ən qısa vaxtda GÖ-yə bildiriləcəkdir. Sözügedən şəxsi heyət üzvünün “Anadolu Ankası” Təlimində iştirakı dayandırılacaq, şəxs ən qısa müddətdə öz ölkəsinə göndəriləcək və barəsində yuxarıda birinci və ikinci bəndlərdə göstərilən müddəalar çərçivəsində tədbirlər görüləcəkdir.
