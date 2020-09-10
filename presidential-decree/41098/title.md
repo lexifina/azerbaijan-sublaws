@@ -1,7 +1,7 @@
 “Azərbaycan Respublikasının Maliyyə Sabitliyi Şurasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 iyul tarixli 995 nömrəli Fərmanında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
-1. “Azərbaycan Respublikasının Maliyyə Sabitliyi Şurasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 iyul tarixli 995 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 7, maddə 1266; 2018, № 5, maddə 959) aşağıdakı dəyişikliklər edilsin:
+1. “Azərbaycan Respublikasının Maliyyə Sabitliyi Şurasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 iyul tarixli 995 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 7, maddə 1266; 2018, № 5, maddə 959) aşağıdakı dəyişikliklər edilsin:[^1]
 1.1. 1-ci hissə üzrə:
 1.1.1. “aşağıdakı tərkibdə” sözləri çıxarılsın;
 1.1.2. “(bundan sonra – Şura) yaradılsın:” sözləri “yaradılsın.” sözü ilə əvəz edilsin;
@@ -30,3 +30,8 @@ Azərbaycan Respublikası Dövlət Neft Fondunun icraçı direktoru.”.
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 25 dekabr 2018-ci il
 № 436
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2020-ci il tarixli 1151 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 10 sentyabr 2020-ci il, № 182, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1141)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 sentyabr 2020-ci il tarixli 1151 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
