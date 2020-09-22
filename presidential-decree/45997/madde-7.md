@@ -1,0 +1,2 @@
+Maddə 7
+Bu Anlaşma Memorandumunun təfsiri zamanı yarana biləcək hər hansı fikir ayrılığı Tərəflər arasında danışıqlar və məsləhətləşmələr yolu ilə həll edilir.

@@ -1,0 +1,7 @@
+Maddə 8
+Tərəflərin qarşılıqlı razılığı ilə bu Anlaşma Memorandumuna hər hansı əlavə və dəyişikliklər edilə bilər. Belə əlavə və dəyişikliklər bu Anlaşma Memorandumunun ayrılmaz tərkib hissəsi olan ayrıca protokollar formasında rəsmiləşdirilir və bu Anlaşma Memorandumunun 9-cu maddəsinin müddəalarına uyğun olaraq qüvvəyə minir.
+Bu Anlaşma Memorandumu onun qüvvəyə minməsi üçün zəruri olan müvafiq dövlətdaxili prosedurların tamamlandığını təsdiq edən Azərbaycan tərəfinin sonuncu yazılı bildirişinin Macarıstan tərəfindən diplomatik kanallar vasitəsilə alındığı tarixdən qüvvəyə minir.
+Bu Anlaşma Memorandumu 5 (beş) il müddətinə bağlanılır və Tərəflərdən hər hansı biri bu Anlaşma Memorandumunu ləğv etmək niyyəti barədə ən azı 6 (altı) ay əvvəlcədən diplomatik kanallar vasitəsilə digər Tərəfə yazılı bildiriş vermədiyi təqdirdə, avtomatik olaraq növbəti 5 (beş) illik müddətlərə qüvvədə qalır.
+Bu Anlaşma Memorandumunun ləğvi, bu Anlaşma Memorandumu çərçivəsində hazırlanmış proqram və/və ya tədbirlərin etibarlılığına və müddətinə onlar tamamlananadək təsir etmir.
+Bakı şəhərində 17 iyul 2020-ci il tarixində, hər biri Azərbaycan, macar və ingilis dillərində olmaqla, iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Təfsir zamanı fikir ayrılığı yarandığı təqdirdə, ingilis dilindəki mətnə üstünlük verilir.
+Azərbaycan Respublikasının Səhiyyə Nazirliyi adından (imza) | Macarıstanın İnsan Resursları Nazirliyi adından (imza)
