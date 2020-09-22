@@ -1,0 +1,9 @@
+Maddə 8
+Eynivaxtlı vergi yoxlamaları
+1. Məlumat mübadiləsində səmərəliliyin daha da artırılması və vergilərin ödənilməməsi və ya vergidən yayınma halları ilə daha səmərəli mübarizə aparmaq məqsədilə Tərəflər həm Azərbaycan Respublikasında, həm də Macarıstanda fəaliyyət göstərən seçilmiş vergi ödəyicisində və ya vergi ödəyicisi qruplarında eynivaxtlı vergi yoxlamalarını apara bilərlər.
+2. Eynivaxtlı vergi yoxlamaları, hər hansı bir şəxsin və ya şəxslərin vergi məsələlərinə dair Tərəflərin ortaq və ya aidiyyəti marağı olduğu halda, əgər belə vergi yoxlamaları yalnız bir Tərəfin apardığı yoxlamadan daha səmərəli hesab edilərsə, əldə edilən hər hansı müvafiq məlumatın Tərəflər arasında mübadilə edilməsi məqsədilə Tərəflərin hər birinin öz dövlətinin ərazisində eyni vaxtda vergi yoxlamalarının keçirilməsinə dair Tərəflər arasında olan razılaşmanı bildirir.
+3. Eynivaxtlı yoxlamanın keçirilməsi üçün sorğu, müraciət edən Tərəf tərəfindən eynivaxtlı yoxlamanın keçirilməsinin məqsədəuyğunluğu əsaslandırılan və işin təsviri verilən rəsmi məktubla təqdim edilir. Sorğu edilən Tərəf mümkün qədər qısa müddətdə, lakin sorğunu aldıqdan sonra 30 gündən gec olmayaraq sorğu ilə bağlı qərar qəbul edir.
+4. Əgər sorğu edilən Tərəf müraciət edən Tərəfin eynivaxtlı vergi yoxlamalarının keçirilməsi ilə bağlı təklifini qəbul edərsə, o, müraciət edən Tərəfi bu qərarı barədə yazılı şəkildə məlumatlandırır və müraciət edən Tərəf razılıq məktubunu aldıqdan sonra yoxlanılacaq şəxslər və hallar, eləcə də yoxlamanın müddəti əlavə rəsmi yazışmalarla Tərəflər arasında razılaşdırılır.
+5. Sorğu edilən Tərəf məqsədəuyğun hesab etmədiyi təqdirdə, sorğunu rədd edə bilər. O, yoxlamalarla bağlı inzibati yükün qeyri-mütənasib xərclərə səbəb olduğunu və həmin Tərəfə faydalı olmadığını müəyyən edərsə, yoxlamaların başlanılmasından sonra da ondan imtina edə bilər.
+FƏSİL III
+VERGİ TƏLƏFLƏRİNİN ALINMASI
