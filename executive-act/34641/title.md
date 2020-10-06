@@ -1,13 +1,8 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü | AZƏRBAYCAN RESPUBLİKASI ƏDLİYYƏ NAZİRLİYİ KOLLEGİYASININ QƏRARI
-Qəbul edildiyi tarix | 30.06.2015
-Qeydiyyat nömrəsi | 7-N
-Adı | "Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat"ın təsdiq edilməsi barədə
-Rəsmi dərc edildiyi mənbə
-Qüvvəyə minmə tarixi | 11.07.2015
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 380.010.000
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201506300007
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 10.07.2015
+AZƏRBAYCAN RESPUBLİKASININ ƏDLİYYƏ NAZİRLİYİ
+KOLLEGİYA QƏRARI
+№ 7-N
+Bakı şəhəri 30 iyun 2015-ci il
+“Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”ın təsdiq edilməsi barədə
 "Həbs yerlərində saxlanılan şəxslərin hüquq və azadlıqlarının təmin edilməsi haqqında" Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə" Azərbaycan Respublikasının 2014-cü il 20 iyun tarixli 989-IVQD nömrəli Qanununun tətbiqi haqqında" ölkə Prezidentinin 2014-cü il 8 iyul tarixli 617 nömrəli Sərəncamının 2-ci hissəsinin icrası məqsədi ilə "Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə"nin 19-cu bəndinə əsasən Kollegiya
 QƏRARA ALIR:
 1. "Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat" təsdiq edilsin (əlavə olunur).
@@ -1077,8 +1072,8 @@ S İ Y A H I S I
 Odlu və soyuq silahların bütün növləri, döyüş sursatları, partlayıcı maddələr və onların hissələri, xüsusi vasitələr, zəhərli (insan həyatı üçün təhlükəli olan) maddələr. Konstruksiyasına görə soyuq silaha oxşar kəsici və deşici alətlər. Narkotik vasitələr, psixotrop maddələr və onların rekursorları. Güclü təsir edən dərman vasitələri. Spirtli içkilərin bütün növləri, pivə, spirt qarışığı olan maddələr. Radiodalğaların (elektromaqnit dalğaların) ötürücü-boğucu qurğuları, radioelektron cihazlar və elementlər, dinləmə qurğuları və gizli kameraların detektorları (aşkaredici qurğular). Radioqəbuledici və ötürücülərin bütün növləri, peycer, mobil telefon, faks, kompüter, internet şəbəkəsinə daxil olmaq üçün vasitəçi qurğular. Müharibəni, zorakılığı, ekstrezmi, terroru və qəddarlığı təbliğ edən, milli, dini və irqi ədavəti qızışdıran, habelə pornoqrafiya xarakterli nəşrlər, audio-video daşıyıcıları.
 Azərbaycan Respublikasının Cinayət Məcəlləsindən Ç I X A R I Ş
 
-[^1]: (note text missing in the source)
-[^2]: (note text missing in the source)
-[^3]: (note text missing in the source)
-[^4]: (note text missing in the source)
-[^5]: (note text missing in the source)
+[^1]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”ın 1.3.10-cu yarımbəndinə “cəzanı çəkməkdən azad edilməsi,” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilməsi,” sözləri əlavə edilmişdir.
+[^2]: 13 noyabr 2018-ci il tarixli 27-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811130027, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 noyabr 2018-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”nın 5.5.3-cü yarımbəndinə “yerli icra” sözlərindən sonra “və probasiya” sözləri əlavə edilmişdir.
+[^3]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”ın 11.38-ci bəndinə “cəza çəkməkdən azad edilmiş,” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilmiş,” sözləri əlavə edilmişdir.
+[^4]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”a əlavə 1 – Həbs edilmiş şəxslərin və məhkumların şəxsi işlərinin formasının 1-ci qoşma I hissənin ikinci abzasına “xəstəliyə görə cəza çəkməkdən azad edilməsinə” sözlərindən sonra “, zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilməsinə)” sözləri əlavə edilmişdir.
+[^5]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”a əlavə 1 – Həbs edilmiş şəxslərin və məhkumların şəxsi işlərinin formasının 2-ci qoşma II hissənin ikinci abzasına “təqdimatının surəti;” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad etmə barədə cəzaçəkmə müəssisəsinin təqdimatının surəti;” sözləri əlavə edilmişdir.
