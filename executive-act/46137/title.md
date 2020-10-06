@@ -1,0 +1,30 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASI ƏDLİYYƏ NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
+Qəbul edildiyi tarix | 05.10.2020
+Qeydiyyat nömrəsi | 13-N
+Adı | Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”nda, 2015-ci il 30 iyun tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”da və 2019-cu il 31 oktyabr tarixli 21-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında Əsasnamə”də dəyişiklik edilməsi barədə
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 06.10.2020
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 380.010.000; 410.020.000
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15202010050013
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 05.10.2020
+Azərbaycan Respublikası Nazirlər Kabinetinin “Azərbaycan Respublikasının Cinayət Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2020-ci il 1 may tarixli 68-VIQD nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər barədə” 2020-ci il 8 iyun tarixli 248s nömrəli və “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2020-ci il 25 iyun tarixli 140-VIQD nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər barədə” 2020-ci il 21 iyul tarixli 371s nömrəli sərəncamlarının 4-cü hissələrinin icrasını təmin etmək məqsədi ilə Ədliyyə Nazirliyi haqqında Əsasnamənin 19-cu bəndini rəhbər tutaraq Kollegiya
+QƏRARA ALIR:
+1. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”nda, 2015-ci il 30 iyun tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”da və 2019-cu il 31 oktyabr tarixli 21-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında Əsasnamə”də dəyişikliklər təsdiq edilsin (əlavə olunur).
+2. Bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A. Əliyev).
+3. Qərar aidiyyəti ədliyyə orqanlarına göndərilsin (E.Qasımov).
+Azərbaycan Respublikasının Ədliyyə naziri
+I dərəcəli dövlət ədliyyə müşaviri | Fikrət Məmmədov
+ | Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının “05” oktyabr 2020-ci il tarixli “13-N” nömrəli qərarı ilə təsdiq edilmişdir
+Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”nda, 2015-ci il 30 iyun tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”da və 2019-cu il 31 oktyabr tarixli 21-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında Əsasnamə”də dəyişikliklər:
+1. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları” üzrə:
+1.1. 29-cu hissənin adında “əvəz edilmə və xəstəliyə görə cəzanı çəkməkdən azad edilməsi” sözləri “əvəz edilməsi, xəstəliyə görə cəzanı çəkməkdən azad edilməsi, zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə əlaqədar cəzanı çəkməkdən azad edilməsi” sözləri ilə əvəz edilsin;
+1.2. aşağıdakı məzmunda 29.2-1-ci bənd əlavə edilsin:
+“29.2-1. Azərbaycan Respublikası Cinayət Məcəlləsinin 80-1-ci maddəsinə müvafiq olaraq zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad etmə barədə məhkəməyə məhkumun özü, yaxud onun müdafiəçisi və ya qanuni nümayəndəsi ərizə, cəzaçəkmə müəssisəsinin rəisi isə təqdimat verir.”.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2015-ci il 30 iyun tarixli 7-N nömrəli qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat” üzrə:
+2.1. 1.3.10-cu yarımbəndə “cəzanı çəkməkdən azad edilməsi,” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilməsi,” sözləri əlavə edilsin;
+2.2. 11.38-ci bəndə “cəza çəkməkdən azad edilmiş,” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilmiş,” sözləri əlavə edilsin;
+2.3. Təlimata əlavə 1 – Həbs edilmiş şəxslərin və məhkumların şəxsi işlərinin forması üzrə:
+2.3.1. 1-ci qoşma I hissənin ikinci abzasına “xəstəliyə görə cəza çəkməkdən azad edilməsinə” sözlərindən sonra “, zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilməsinə)” sözləri əlavə edilsin;
+2.3.2. 2-ci qoşma II hissənin ikinci abzasına “təqdimatının surəti;” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad etmə barədə cəzaçəkmə müəssisəsinin təqdimatının surəti;” sözləri əlavə edilsin.
+3. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2019-cu il 31 oktyabr tarixli 21-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında Əsasnamə”nin 3.1.9-cu yarımbəndində “və xəstəliyə görə” sözləri “, xəstəliyə görə, habelə zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı” sözləri ilə əvəz edilsin.
