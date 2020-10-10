@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin “Azərbaycan Respublikasında ticarət, ictimai iaşə, məişət və digər növ xidmət Qaydaları”nın təsdiq edilməsi haqqında” 2014-cü il 3 aprel tarixli 94 nömrəli və “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın təsdiq edilməsi barədə” 2016-cı il 2 mart tarixli 100 nömrəli qərarlarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 3 aprel tarixli 94 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 4, maddə 440, № 11, maddə 1513; 2015, № 5, maddə 665; 2016, № 3, maddə 615, № 5, maddə 955, № 9, maddə 1563, № 10, maddə 1733; 2017, № 1, maddə 123, № 8, maddələr 1616, 1623, № 9, maddə 1758; 2018, № 2, maddə 343, № 3, maddə 622, № 4, maddə 809, № 5, maddə 1126, № 8, maddə 1817, № 10, maddə 2162, № 11, maddə 2439; 2019, № 3, maddə 522, № 12, maddə 2101; 2020, № 2, maddə 206) ilə təsdiq edilmiş “Azərbaycan Respublikasında ticarət, ictimai iaşə, məişət və digər növ xidmət Qaydaları”nın 3.3-2-ci bəndinə (hər iki halda) “alkoqollu” sözündən sonra “və energetik” sözləri əlavə edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 2 mart tarixli 100 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 4, maddə 773; 2018, № 7 (II kitab), maddə 1629; 2019, № 7, maddə 1322) ilə təsdiq edilmiş “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 2.9-cu bəndinə “Uşaq verilişlərində” sözlərindən sonra “alkoqollu və energetik içkilərin” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş Naziri
+Bakı şəhəri, 8 oktyabr 2020-ci il
+№ 382
