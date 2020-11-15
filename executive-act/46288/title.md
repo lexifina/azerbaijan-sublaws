@@ -1,0 +1,16 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASI DAXİLİ İŞLƏR NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
+Qəbul edildiyi tarix | 03.11.2020
+Qeydiyyat nömrəsi | Q43-001-20
+Adı | Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2013-cü il 14 yanvar tarixli Q1-001-13 nömrəli Qərarı ilə təsdiq edilmiş “Polis orqanlarının müvəqqəti saxlama yerlərində saxlanılan şəxslərin mühafizəsi və müşayiəti qaydalarına dair Təlimat”da dəyişiklik edilməsi barədə
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 15.11.2020
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 370.010.000
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15202011030043
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 14.11.2020
+“Polis haqqında”, “Avtomobil yolları haqqında”, “Azərbaycan Respublikasında vərəmlə mübarizə haqqında”, “Dövlət qulluğu haqqında”, “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında”, “Psixiatriya yardımı haqqında”, “Dövlət qulluqçularının ayrı-ayrı kateqoriyaları üçün qısaldılmış iş vaxtı haqqında”, “Narkoloji xidmət və nəzarət haqqında”, “Prokurorluq orqanlarında qulluq keçmə haqqında”, “Dövlət rüsumu haqqında”, “İcra haqqında”, “Gənclər siyasəti haqqında”, “Şəkərli diabet xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” və “Azərbaycan Respublikasının xarici ölkələrdə və beynəlxalq təşkilatlarda fəaliyyət göstərən diplomatik nümayəndəliklərində qulluq edən şəxslərin icbari sığortası haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 19 may tarixli 110-VIQD nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 23 iyul tarixli 396s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.6-cı bəndini rəhbər tutaraq, Kollegiya
+Q Ə R A R A A L I R:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2013-cü il 14 yanvar tarixli Q1-001-13 nömrəli Qərarı (2015-ci il 11 mart tarixli Q5-001-1 nömrəli, 2017-ci il 16 yanvar tarixli Q2-001-17 nömrəli, 2018-ci il 7 mart tarixli Q13-001-18 nömrəli, 2019-cu il 3 yanvar tarixli Q1-001-19 nömrəli, 2020-ci il 20 mart tarixli Q6-001-20 nömrəli, 2020-ci il 17 iyul tarixli Q20-001-20 nömrəli və 2020-ci il 12 sentyabr tarixli Q27-001-20 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Polis orqanlarının müvəqqəti saxlama yerlərində saxlanılan şəxslərin mühafizəsi və müşayiəti qaydalarına dair Təlimat”ın 10.2.2-ci yarımbəndində “yaxud digər fiziki və ya psixi qüsurları” sözləri “o cümlədən sağlamlıq imkanlarının məhdudluğu, yaxud digər fiziki və ya psixi pozuntuları” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Qərar respublika daxili işlər orqanlarında elan olunsun.
+Kollegiyanın sədri general-polkovnik | Vilayət Eyvazov
