@@ -7,8 +7,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Taxıl haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
-3. “Taxıl haqqında” Azərbaycan Respublikası Qanununun icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 959 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 10, maddə 564; 2014, № 5, maddə 477; 2015, № 2, maddə 131; 2016, № 8, maddə 1384) 1-ci hissəsinin ikinci abzasından “14.2-ci,” sözləri çıxarılsın.
+3. “Taxıl haqqında” Azərbaycan Respublikası Qanununun icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 959 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 10, maddə 564; 2014, № 5, maddə 477; 2015, № 2, maddə 131; 2016, № 8, maddə 1384) 1-ci hissəsinin ikinci abzasından “14.2-ci,” sözləri çıxarılsın. [^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 30 may 2017-ci il
 № 1432
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 dekabr 2020-ci il tarixli 1199 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 5 dekabr 2020-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, I kitab, maddə 1461)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 dekabr 2020-ci il tarixli 1199 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3-bənd ləğv edilmişdir.
