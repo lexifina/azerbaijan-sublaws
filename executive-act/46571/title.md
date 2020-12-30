@@ -1,0 +1,22 @@
+AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
+Aktın növü | AZƏRBAYCAN RESPUBLİKASI İQTİSADİYYAT NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
+Qəbul edildiyi tarix | 22.12.2020
+Qeydiyyat nömrəsi | 9
+Adı | Azərbaycan Respublikası Vergilər Nazirliyinin 2003-cü il 26 avqust tarixli A-162 nömrəli əmri ilə təsdiq edilmiş “Məhkəmənin qərarı ilə müsadirə edilmiş aksiz markası olmayan və ya saxta aksiz markaları ilə markalanmış malların satışının təşkili Qaydaları”nda dəyişiklik edilməsi haqqında
+Rəsmi dərc edildiyi mənbə
+Qüvvəyə minmə tarixi | 30.12.2020
+Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 090.010.000
+Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15202012220009
+Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 29.12.2020
+“Azərbaycan Respublikasının Əmək Məcəlləsində, Torpaq Məcəlləsində, Vergi Məcəlləsində, Gömrük Məcəlləsində və Şəhərsalma və Tikinti Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2020-ci il 1 may tarixli 72-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” 2000-ci il 30 avqust tarixli 393 nömrəli, “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2019-cu il 12 iyul tarixli 1648-VQD nömrəli Qanununun tətbiqi və həmin Qanunun tətbiqi ilə əlaqədar bir sıra məsələlərin tənzimlənməsi barədə” 2019-cu il 21 avqust tarixli 814 nömrəli, “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2019-cu il 29 noyabr tarixli 1704-VQD nömrəli Qanununun tətbiqi və həmin Qanunun tətbiqi ilə əlaqədar bir sıra məsələlərin tənzimlənməsi barədə” 2019-cu il 25 dekabr tarixli 902 nömrəli və “Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” 2011-ci il 15 sentyabr tarixli 499 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 22 may tarixli 1035 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 10 iyun tarixli 256s nömrəli Sərəncamının 3-cü hissəsinin icrasının təmin edilməsi məqsədi ilə Azərbaycan Respublikası Prezidentinin 2019-cu il 30 dekabr tarixli 911 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi haqqında Əsasnamə”nin 5.11.6-cı yarımbəndini rəhbər tutaraq Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyası
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Vergilər Nazirliyinin 2003-cü il 26 avqust tarixli A-162 nömrəli əmri ilə təsdiq edilmiş “Məhkəmənin qərarı ilə müsadirə edilmiş aksiz markası olmayan və ya saxta aksiz markaları ilə markalanmış malların satışının təşkili Qaydaları”nda dəyişikliklər təsdiq edilsin (əlavə olunur).
+2. Hüquq şöbəsinin müdiri Tural İsgəndərova tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi məqsədi ilə 3 gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilməsi üçün zəruri tədbirlər görülməsini təmin etsin.
+3. Kollegiyanın məsul katibi, Daxili nəzarət şöbəsinin müdir müavini Elnur Əliyevə tapşırılsın ki, bu Qərarın surətinin göndərilmə siyahısına uyğun çatdırılmasını təmin etsin.
+4. Bu Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
+Əsas: Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiya iclasının protokolu.
+Sədr, iqtisadiyyat naziri | Mikayıl Cabbarov
+ | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının 2020-ci il 22 dekabr tarixli 9 nömrəli Qərarı ilə təsdiq edilmişdir
+Azərbaycan Respublikası Vergilər Nazirliyinin 2003-cü il 26 avqust tarixli A-162 nömrəli əmri ilə təsdiq edilmiş “Məhkəmənin qərarı ilə müsadirə edilmiş aksiz markası olmayan və ya saxta aksiz markaları ilə markalanmış malların satışının təşkili Qaydaları”nda dəyişikliklər:
+1. 5.6-cı bənddə “nağd yaxud köçürmə yolu ilə məhkəmə orqanının qərarında göstərilən hesaba keçirilir” sözləri “Vergi Məcəlləsinin 22-1.1-ci maddəsinə uyğun olaraq müvafiq hesaba köçürülür” sözləri ilə əvəz edilsin.
+2. Qaydalara 1 saylı əlavənin 5-ci hissəsinin ikinci abzasında “hesablara” sözü “hesaba” sözü ilə əvəz edilsin.
