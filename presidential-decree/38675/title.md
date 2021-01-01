@@ -9,7 +9,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.3. 4.4.10-cu yarımbənd ləğv edilsin.
 3. Azərbaycan Respublikasının Nazirlər Kabineti:
 3.1. Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun (bundan sonra – Fond) vergi öhdəliklərindən azad edilməsi, habelə bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş Qaydaya uyğun olaraq, Fond tərəfindən təminat üzrə ödəniş edilməsi hallarında borcalanların və müvəkkil bankların vergi öhdəliklərindən azad edilməsi ilə bağlı qanun layihəsini bir ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-3.2. 2018-ci il yanvarın 1-dən 2020-ci il dekabrın 31-dək sahibkarlar tərəfindən banklardan manatla alınan kreditlər üzrə hesablanmış faizlərə görə 2019–2023-cü illərdə subsidiyaların verilməsi üçün tələb olunacaq vəsaitin həcmini Fond ilə birlikdə müəyyənləşdirib, müvafiq illərin dövlət büdcəsi layihələrində nəzərə alınmasını təmin etsin;[^1]
+3.2. 2018-ci il yanvarın 1-dən 2022-ci il dekabrın 31-dək sahibkarlar tərəfindən banklardan manatla alınan kreditlər üzrə hesablanmış faizlərə görə 2019–2025-ci illərdə subsidiyaların verilməsi üçün tələb olunacaq vəsaitin həcmini Fond ilə birlikdə müəyyənləşdirib, müvafiq illərin dövlət büdcəsi layihələrində nəzərə alınmasını təmin etsin;[^1]
 3.3. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılmasına dair təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 3.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 3.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin.
@@ -93,7 +93,9 @@ Bu Qayda Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun (bunda
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 dekabr 2018-ci il tarixli 435 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 27 dekabr 2018-ci il, № 293, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 12, I kitab, maddə 2592)
 2. 16 dekabr 2019-cu il tarixli 880 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 17 dekabr 2019-cu il, № 280, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 12, maddə 1923)
+3. 21 sentyabr 2021-ci il tarixli 1445 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 sentyabr 2021-ci il, № 202, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 985)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 dekabr 2018-ci il tarixli 435 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndə “yanvarın 1-dən” sözlərindən sonra “2019-cu il” sözləri əlavə edilmişdir və həmin bənddə “2021” rəqəmləri “2022” rəqəmləri ilə əvəz edilmişdir.
     16 dekabr 2019-cu il tarixli 880 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndində “2019-cu” sözləri “2020-ci” sözləri, “2019–2022-ci” sözləri “2019–2023-cü” sözləri ilə əvəz edilmişdir.
+    21 sentyabr 2021-ci il tarixli 1445 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “2020-ci" sözləri “2022-ci” sözləri ilə, “2023-cü” sözləri isə “2025-ci” sözləri ilə əvəz edilmişdir.
