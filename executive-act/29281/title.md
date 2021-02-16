@@ -80,13 +80,13 @@ QAYDASI
 2.1.1. birinci rüblük hesabat dövrü – hər ilin 01 yanvar tarixindən 31 mart tarixinə kimi (31 mart daxil olmaqla);
 2.1.2. ikinci rüblük hesabat dövrü – hər ilin 01 aprel tarixindən 30 iyun tarixinə kimi (30 iyun daxil olmaqla);
 2.1.3. üçüncü rüblük hesabat dövrü – hər ilin 01 iyul tarixindən 30 sentyabr tarixinə kimi (30 sentyabr daxil olmaqla);
-2.1.4. dördüncü rüblük hesabat dövrü – hər ilin 01 oktyabr tarixindən 31 dekabr tarixinə kimi (31 dekabr daxil olmaqla).[^2]
+2.1.4. dördüncü rüblük hesabat dövrü – hər ilin 01 oktyabr tarixindən 31 dekabr tarixinə kimi (31 dekabr daxil olmaqla).[^1]
 2.2. Hesabat-statistik məlumat hər hesabat dövründən sonrakı ayın ilk 10 iş günündən gec olmayaraq rezident tərəfindən operatora təqdim edilir.
 2.3. Hesabat-statistik məlumatda aşağıdakı məlumatlar göstərilir:
 2.3.1. rezidentin adı və sənaye parkının qeydiyyat şəhadətnaməsinin nömrəsi;
-2.3.2. rezident tərəfindən istehsal (emal) olunan məhsulların (işlərin, xidmətlərin) və bu prosesdə istifadə olunan xammalın adı, həcmi və dəyəri, texniki xarakteristikası, habelə xammalın mənşə ölkəsi;[^3]
-2.3.3. məhsulların (işlərin, xidmətlərin) ölkə daxili satışı və ixracı ayrı-ayrılıqda göstərilməklə, satılmış məhsulların dəyəri və həcmi;[^4]
-2.3.4. rezidentin işçilərinin sayı və orta aylıq əmək haqqı;[^5]
+2.3.2. rezident tərəfindən istehsal (emal) olunan məhsulların (işlərin, xidmətlərin) və bu prosesdə istifadə olunan xammalın adı, həcmi və dəyəri, texniki xarakteristikası, habelə xammalın mənşə ölkəsi;[^1]
+2.3.3. məhsulların (işlərin, xidmətlərin) ölkə daxili satışı və ixracı ayrı-ayrılıqda göstərilməklə, satılmış məhsulların dəyəri və həcmi;[^1]
+2.3.4. rezidentin, habelə qeyri-rezidentin işçilərinin sayı və orta aylıq əmək haqqı;[^2]
 2.3.5. innovasiyaların tətbiq olunması (məhsullara, istehsal prosesinə və s.) ilə bağlı görülən işlər;
 2.3.6. sənaye parkına qoyulan investisiyaların həcmi.
 2.4. Hesabat-statistik məlumat yazılı şəkildə şəxsən təqdim olunur və ya poçt rabitəsi vasitəsilə, yaxud elektron üsulla göndərilir.
@@ -152,7 +152,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [5] 1 fevral 2021-ci il tarixli 1 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202102010001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 fevral 2021-ci il) ilə “Sənaye parkının rezidentlərinin fəaliyyətləri haqqında hesabat-statistik məlumatların alınması, onların fəaliyyətinin monitorinqinin həyata keçirilməsi Qaydası”nın 2.3.4-cü yarımbəndində “sayı” sözündən sonra “və orta aylıq əmək haqqı” sözləri əlavə edilmişdir.
 
 [^1]: (note text missing in the source)
-[^2]: (note text missing in the source)
-[^3]: (note text missing in the source)
-[^4]: (note text missing in the source)
-[^5]: (note text missing in the source)
+[^2]: 1 fevral 2021-ci il tarixli 1 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202102010001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 fevral 2021-ci il) ilə “Sənaye parkının rezidentlərinin fəaliyyətləri haqqında hesabat-statistik məlumatların alınması, onların fəaliyyətinin monitorinqinin həyata keçirilməsi Qaydası”nın 2.3.4-cü yarımbəndində “sayı” sözündən sonra “və orta aylıq əmək haqqı” sözləri əlavə edilmişdir.
