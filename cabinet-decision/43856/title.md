@@ -9,20 +9,254 @@ Bakı şəhəri, 12 dekabr 2019-cu il
 № 475
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 12 dekabr tarixli 475 nömrəli Qərarı ilə təsdiq edilmişdir. 1 nömrəli əlavə
 Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi
-1. Kənd təsərrüfatı, meşə təsərrüfatı və balıqçılıq sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Xidmətlər Agentliyi – bir nəfər; - Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət Aqrar Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-2. Mədənçıxarma sənayesində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Energetika Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Neft Şirkəti (SOCAR) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət Neft və Sənaye Universiteti – bir nəfər (səsvermə hüquqlu); - Bakı Ali Neft Məktəbi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-3. Emal sənayesində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Texnologiya Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-4. Elektrik enerjisi, qaz, hava, su, buxar təchizatı və tullantıların təmizlənməsi sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Energetika Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi - bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Neft Şirkəti (SOCAR) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-5. Tikinti sahəsində tikintidə bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Memarlıq və İnşaat Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-6. Nəqliyyat və məişət texnikası vasitələrinin təmiri sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-7. Nəqliyyat və logistika sahəsində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi - bir nəfər (səsvermə hüquqlu); - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-8. Turizm, istirahət və əyləncə sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Dövlət Turizm Agentliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Mədəniyyət Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Turizm və Menecment Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət Mədəniyyət və İncəsənət Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-9. İctimai iaşə və qida sənayesində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Səhiyyə Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Texnologiya Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-10. Ticarət, biznesin idarə olunması və fərdi xidmətlərin göstərilməsi sahəsində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Turizm və Menecment Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-11. İnformasiya-kommunikasiya texnologiyaları və rabitə sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-12. Maliyyə, sığorta və daşınmaz əmlakla əlaqədar əməliyyatlar sahəsində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Maliyyə Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti – bir nəfər; Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-13. Təhsil, elm, mədəniyyət və incəsənət sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Mədəniyyət Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Milli Elmlər Akademiyası – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Dövlət Mədəniyyət və İncəsənət Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
-14. Səhiyyə və sosial xidmətlər sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir. Üzvlər: - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər; - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti – bir nəfər; - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər; - Azərbaycan Respublikasının Səhiyyə Nazirliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu); - Azərbaycan Tibb Universiteti – bir nəfər (səsvermə hüquqlu); - Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu); - Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu); - müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər; - müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+1. Kənd təsərrüfatı, meşə təsərrüfatı və balıqçılıq sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər; [^1]
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Xidmətlər Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət Aqrar Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+2. Mədənçıxarma sənayesində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Energetika Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Neft Şirkəti (SOCAR) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət Neft və Sənaye Universiteti – bir nəfər (səsvermə hüquqlu);
+- Bakı Ali Neft Məktəbi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+3. Emal sənayesində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Texnologiya Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+4. Elektrik enerjisi, qaz, hava, su, buxar təchizatı və tullantıların təmizlənməsi sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Energetika Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi - bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Neft Şirkəti (SOCAR) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+5. Tikinti sahəsində tikintidə bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Memarlıq və İnşaat Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+6. Nəqliyyat və məişət texnikası vasitələrinin təmiri sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+7. Nəqliyyat və logistika sahəsində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi - bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+8. Turizm, istirahət və əyləncə sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Dövlət Turizm Agentliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Mədəniyyət Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Turizm və Menecment Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət Mədəniyyət və İncəsənət Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+9. İctimai iaşə və qida sənayesində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Səhiyyə Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Texnologiya Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+10. Ticarət, biznesin idarə olunması və fərdi xidmətlərin göstərilməsi sahəsində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Turizm və Menecment Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+11. İnformasiya-kommunikasiya texnologiyaları və rabitə sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+12. Maliyyə, sığorta və daşınmaz əmlakla əlaqədar əməliyyatlar sahəsində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Maliyyə Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti – bir nəfər;
+Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+13. Təhsil, elm, mədəniyyət və incəsənət sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Mədəniyyət Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Milli Elmlər Akademiyası – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Dövlət Mədəniyyət və İncəsənət Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
+14. Səhiyyə və sosial xidmətlər sahələrində bacarıqların inkişaf etdirilməsi üzrə sahə komissiyası
+Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir il müddətinə növbə ilə seçilir.
+Üzvlər:
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
+- Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Səhiyyə Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Tibb Universiteti – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyası (ASK) – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Həmkarlar İttifaqları Konfederasiyası – bir nəfər (səsvermə hüquqlu);
+- müvafiq sahədə fəaliyyət göstərən peşə assosiasiyası (assosiasiyalar Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – bir nəfər;
+- müvafiq sahədə fəaliyyət göstərən üç aparıcı müəssisə (müəssisələr Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən müəyyən edilir) – üç nəfər.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 12 dekabr tarixli 475 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyasının
 ƏSASNAMƏSİ
@@ -77,3 +311,8 @@ Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyasının
 5. Komissiyanın fəaliyyətinin maliyyələşdirilməsi
 5.1. Komissiyanın fəaliyyət istiqamətlərinə dair tədbir və layihələr qanunvericiliklə qadağan edilməyən mənbələr hesabına maliyyələşdirilə bilər.
 5.2. Komissiyanın fəaliyyəti ilə bağlı maddi-texniki təminat xərcləri “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada “İşsizlikdən sığorta haqqında” Azərbaycan Respublikası Qanununun 19-cu və 20-ci maddələrinə uyğun olaraq İşsizlikdən Sığorta Fondunun vəsaitləri və qanunvericiliklə qadağan edilməyən digər mənbələr hesabına həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 mart 2021-ci il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 277)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi”nin 1-14-cü bölmələrinin “Üzvlər” hissələrinin dördüncü abzaslarında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi” sözləri ilə əvəz edilmişdir.
