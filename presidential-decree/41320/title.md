@@ -1833,7 +1833,7 @@ Qeyri-neft sektorunun inkişafı
 Yol təsərrüfatı və nəqliyyatın inkişafı
 7.4.5. | Naxçıvan Beynəlxalq Hava Limanında yeni uçuş-enmə zolağının tikintisi | 2019- 2023 | Naxçıvan Muxtar Respublikasının Nazirlər Kabineti
 7.4.6. | Culfa-Ordubad magistral avtomobil yolunun yenidən qurulması | 2019- 2023 | Naxçıvan Muxtar Respublikasının Nazirlər Kabineti
-7.4.7. | Şərur rayonunun Xanlıqlar-Şərur şəhər-Yengicə-Şəhriyar-Kürçülü-Kərimbəyli-Dəmirçi kəndləri üzrə avtomobil yolunun tikintisi | 2019- 2023 | Naxçıvan Muxtar Respublikasının Nazirlər Kabineti
+7.4.7. | Şərur rayonunun Xanlıqlar-Şərur şəhər-Yengicə-Şəhriyar-Kürçülü-Kərimbəyli (Şərur rayonu) -Dəmirçi kəndləri üzrə avtomobil yolunun tikintisi[^6] | 2019- 2023 | Naxçıvan Muxtar Respublikasının Nazirlər Kabineti
 Kommunal xidmətlərin yaxşılaşdırılması
 7.4.8. | Gücü 36 Mvt olan Ordubad Su Elektrik Stansiyasının tikintisi | 2019- 2023 | Naxçıvan Muxtar Respublikasının Nazirlər Kabineti
 7.4.9. | Ordubad-Naxçıvan hava elektrik xəttinin çəkilişi | 2019- 2023 | Naxçıvan Muxtar Respublikasının Nazirlər Kabineti
@@ -1860,3 +1860,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası regionlarının 2019–2023-cü illərdə sosial-iqtisadi inkişafı Dövlət Proqramı”nın 7.1.41-ci yarımbəndində “Tədrisi” sözü “Təhsil” sözü ilə əvəz edilmişdir.
 [^4]: 14 avqust 2020-ci il tarixli 1136 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası regionlarının 2019–2023-cü illərdə sosial-iqtisadi inkişafı Dövlət Proqramı”nın 7.1.63-cü yarımbəndində “əlillərinin” sözü “ilə əlaqədar əlilliyi olan şəxslərin” sözləri ilə əvəz edilmişdir.
 [^5]: 24 dekabr 2020-ci il tarixli 1217 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası regionlarının 2019–2023-cü illərdə sosial-iqtisadi inkişafı Dövlət Proqramı”nın 7.3.25.7-ci yarımbəndində “Saqiyan” sözü “Günəşli” sözü ilə əvəz edilmişdir.
+[^6]: 13 mart 2021-ci il tarixli 1301 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası regionlarının 2019–2023-cü illərdə sosial-iqtisadi inkişafı Dövlət Proqramı”nın 7.4.7-ci yarımbəndindən “Şərur rayonunun” sözləri çıxarılmışdır və həmin yarımbəndə “Kərimbəyli” sözündən sonra “(Şərur rayonu)” sözləri əlavə edilmişdir.
