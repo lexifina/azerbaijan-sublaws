@@ -11,7 +11,7 @@ Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin so
 ƏSASNAMƏ
 I. ÜMUMİ MÜDDƏALAR
 1.1. Bu Əsasnamə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiyası haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 3 iyul tarixli 606 nömrəli Fərmanının 1.3-cü bəndinin icrası ilə əlaqədar hazırlanmışdır və penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin fəaliyyətinin hüquqi əsaslarını müəyyən edir.
-1.2. Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzləri Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin nəzdində yaradılır və fəaliyyət göstərir.
+1.2. Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzləri Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin nəzdində yaradılır və fəaliyyət göstərir. [^1]
 1.3. Sosial adaptasiya mərkəzi öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, digər müvafiq qanunvericilik aktlarını, habelə bu Əsasnaməni rəhbər tutur.
 1.4. Sosial adaptasiya mərkəzi qeyri-kommersiya qurumudur.
 1.5. Sosial adaptasiya mərkəzi müstəqil balansı, xəzinə hesabları, üzərində Dövlət gerbinin təsviri, Azərbaycan və ingilis dillərində adı yazılmış möhürü, ştampı, blankları və digər atributları olan hüquqi şəxsdir.
@@ -32,12 +32,12 @@ II. SOSİAL ADAPTASİYA MƏRKƏZİNİN HÜQUQ VƏ VƏZİFƏLƏRİ
 2.4.3. cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya potensialını müəyyən edir;
 2.4.4. cəza çəkməkdən azad edilmiş şəxslərə şəxsiyyətini təsdiq edən və digər sənədlərlə təmin olunmasına yardım edir;
 2.4.5. cəza çəkməkdən azad edilmiş şəxslərin müalicə profilaktika müəssisələrinə göndərilməsini təşkil edir;
-2.4.6. cəza çəkməkdən azad edilmiş şəxslərin peşə təhsili və əlavə təhsil, habelə qısamüddətli peşə hazırlığı kursları vasitəsilə peşələrə yiyələnməsinə yardım edir;[^1]
+2.4.6. cəza çəkməkdən azad edilmiş şəxslərin peşə təhsili və əlavə təhsil, habelə qısamüddətli peşə hazırlığı kursları vasitəsilə peşələrə yiyələnməsinə yardım edir;[^2]
 2.4.7. cəza çəkməkdən azad edilmiş şəxslərin peşə hazırlığı işinin təşkili, onların işlə, tibbi və sosial yardımla təmin edilməsi sahəsində müvafiq tədbirləri həyata keçirir;
-2.4.8. cəza çəkməkdən azad edilmiş qadınların himayəsində olan 14 yaşına çatmamış uşaqların məktəbəqədər təhsil müəssisələrinə və ya internat məktəblərinə yerləşdirilməsinə yardım edir;[^2]
+2.4.8. cəza çəkməkdən azad edilmiş qadınların himayəsində olan 14 yaşına çatmamış uşaqların məktəbəqədər təhsil müəssisələrinə və ya internat məktəblərinə yerləşdirilməsinə yardım edir;[^3]
 2.4.9. cəza çəkməkdən azad edilmiş şəxsləri gün ərzində bir dəfədən az olmamaq şərtilə pulsuz isti yeməklə təmin edir;
 2.4.10. cəza çəkməkdən azad edilmiş şəxslərə hüquqi, psixoloji və informasiya yardımının göstərilməsini təşkil edir;
-2.4.11. valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş cəza çəkməkdən azad edilmiş yetkinlik yaşına çatmayanların yaşayış sahəsi olmadıqda, onların internat məktəblərinə göndərilməsinə və sosial kirayə müqaviləsinə əsasən növbədənkənar yaşayış sahələrinin verilməsinə yardım edir.[^3]
+2.4.11. valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş cəza çəkməkdən azad edilmiş yetkinlik yaşına çatmayanların yaşayış sahəsi olmadıqda, onların internat məktəblərinə göndərilməsinə və sosial kirayə müqaviləsinə əsasən növbədənkənar yaşayış sahələrinin verilməsinə yardım edir.[^4]
 III. PENİTENSİAR MÜƏSSİSƏLƏRDƏ CƏZA ÇƏKMƏKDƏN AZAD EDİLMİŞ ŞƏXSLƏRİN HÜQUQ VƏ VƏZİFƏLƏRİ
 3.1. Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiyası onların razılığı əsasında aparılır.
 Bu şəxslər öz imkanları daxilində adaptasiyanın hazırlanması, təşkil edilməsi və keçirilməsi üçün lazım olan düzgün və tam məlumat verməyə, eləcə də fərdi sosial adaptasiya planlarında nəzərdə tutulan adaptasiya rejiminə riayət etməyə borcludurlar.
@@ -62,7 +62,7 @@ IV. SOSİAL ADAPTASİYA MƏRKƏZİNDƏ İŞİN TƏŞKİLİ QAYDALARI
 4.8. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Təhsil Nazirliyi və Azərbaycan Respublikasının Səhiyyə Nazirliyi öz səlahiyyətləri daxilində penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərə hüquqi, psixoloji və informasiya yardımlarının göstərilməsini təmin edirlər.
 V. SOSİAL ADAPTASİYA MƏRKƏZİNİN STRUKTURU VƏ İDARƏ OLUNMASI
 5.1. Sosial adaptasiya mərkəzi Azərbaycan Respublikasının qanunvericiliyinə və mərkəzin nizamnaməsinə uyğun olaraq idarə edilir.
-5.2. Sosial adaptasiya mərkəzinin strukturu və işçilərinin sayı cəza çəkməkdən azad edilmiş və manevr fondu yaşayış sahəsi ilə təmin edilməli şəxslərin sayından asılı olaraq, Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.[^4]
+5.2. Sosial adaptasiya mərkəzinin strukturu və işçilərinin sayı cəza çəkməkdən azad edilmiş və manevr fondu yaşayış sahəsi ilə təmin edilməli şəxslərin sayından asılı olaraq, Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.[^5]
 5.3. Sosial adaptasiya mərkəzinə direktor rəhbərlik edir. Sosial adaptasiya mərkəzinin direktoru ali ixtisas təhsilinə və müvafiq sahədə 5 ildən az olmayan iş stajına malik olmalıdır.
 5.4. Azərbaycan Respublikasının əmək və əhalinin sosial müdafiəsi naziri sosial adaptasiya mərkəzinin direktorunu təyin və işdən azad edir.
 5.5. Sosial adaptasiya mərkəzinin direktoru aşağıdakıları həyata keçirir:
@@ -83,9 +83,11 @@ Sosial adaptasiya mərkəzinin yenidən təşkili və ləğv edilməsi qanunveri
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 2. 17 oktyabr 2018-ci il tarixli 456 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 oktyabr 2018-ci il, № 235, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 10, maddə 2170)
+3. 5 mart 2021-ci il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2021-ci il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 280)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 17 oktyabr 2018-ci il tarixli 456 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə”nin 2.4.6-cı yarımbəndində “orta peşə-ixtisas və texniki-peşə təhsili” sözləri “peşə təhsili və əlavə təhsil” sözləri ilə əvəz edilmişdir.
-[^2]: 17 oktyabr 2018-ci il tarixli 456 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə”nin 2.4.8-ci yarımbəndində “tərbiyə” sözü “təhsil” sözü ilə əvəz edilmişdir.
-[^3]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə"nin 2.4.11-ci yarımbənddə "göndərilməsinə" sözündən sonra "və sosial kirayə müqaviləsinə əsasən növbədənkənar yaşayış sahələrinin verilməsinə" sözləri əlavə edilmişdir.
-[^4]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə"nin 5.2-ci bənddə "müvəqqəti yaşayış sahəsi" sözləri "manevr fondu yaşayış sahəsi" sözləri ilə əvəz edilmişdir.
+[^1]: 5 mart 2021-ci il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə”nin 1.2-ci bəndinə “Nazirliyinin” sözündən sonra “tabeliyində Sosial Xidmətlər Agentliyinin” sözləri əlavə edilmişdir.
+[^2]: 17 oktyabr 2018-ci il tarixli 456 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə”nin 2.4.6-cı yarımbəndində “orta peşə-ixtisas və texniki-peşə təhsili” sözləri “peşə təhsili və əlavə təhsil” sözləri ilə əvəz edilmişdir.
+[^3]: 17 oktyabr 2018-ci il tarixli 456 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə”nin 2.4.8-ci yarımbəndində “tərbiyə” sözü “təhsil” sözü ilə əvəz edilmişdir.
+[^4]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə"nin 2.4.11-ci yarımbənddə "göndərilməsinə" sözündən sonra "və sosial kirayə müqaviləsinə əsasən növbədənkənar yaşayış sahələrinin verilməsinə" sözləri əlavə edilmişdir.
+[^5]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə"nin 5.2-ci bənddə "müvəqqəti yaşayış sahəsi" sözləri "manevr fondu yaşayış sahəsi" sözləri ilə əvəz edilmişdir.
