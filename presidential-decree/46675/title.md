@@ -195,6 +195,7 @@ NİZAMNAMƏSİ
 5. Agentliyin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
 5.1. Agentliyin nizamnamə fondunun məbləği 285 405 (iki yüz səksən beş min dörd yüz beş) manatdır.
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
+5.2-1. Agentliyin Müşahidə Şurası formalaşanadək bu Fərmanın 2-ci hissəsi ilə təsdiq edilən Nizamnamənin 4.7.4-cü və 4.7.6-cı yarımbəndlərində nəzərdə tutulan vəzifələri Agentliyin İcraçı direktoru həyata keçirir.[^1]
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir, balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Prezidentinin qərarı ilə dövlət büdcəsinə köçürülür.
@@ -209,3 +210,8 @@ NİZAMNAMƏSİ
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 mart 2021-ci il tarixli 1307 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 231)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 mart 2021-ci il tarixli 1307 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 5.2-1-ci bənd əlavə edilmişdir.
