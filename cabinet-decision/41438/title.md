@@ -56,6 +56,7 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 34. | 050213 | Sosiologiya
 35. | 050214 | Tarix
 36. | 050215 | Tərcümə (dillər üzrə)
+36-1. [^1] | 050216 | Kommunikasiya və rəqəmsal media
 3. Mədəniyyət və incəsənət ixtisasları qrupu
 37. | 050301 | Aktyor sənəti
 38. | 050302 | Bədii yaradıcılıq və ekran dramaturgiyası
@@ -109,7 +110,7 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 83. | 050608 | Energetika mühəndisliyi
 84. | 050609 | Gəmi energetik qurğularının istismarı mühəndisliyi
 85. | 050610 | Gəmiqayırma və gəmi təmiri mühəndisliyi
-86. | 050611 | Geologiya və geofizika mühəndisliyi[^1]
+86. | 050611 | Geologiya və geofizika mühəndisliyi[^2]
 87. | 050612 | Geomatika və geodeziya mühəndisliyi
 88. | 050613 | Hava nəqliyyatının hərəkətinin təşkili
 89. | 050614 | Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi
@@ -178,6 +179,8 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 148. | XTB050108 | İctimai təhlükəsizlik və idarəetmə
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 noyabr 2019-cu il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1858)
+2. 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 aprel 2021-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 298)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nın 86-cı hissəsində “Geofizika mühəndisliyi” sözləri “Geologiya və geofizika mühəndisliyi” sözləri ilə əvəz edilmişdir.
+[^1]: 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 36-1-ci hissə əlavə edilmişdir.
+[^2]: 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nın 86-cı hissəsində “Geofizika mühəndisliyi” sözləri “Geologiya və geofizika mühəndisliyi” sözləri ilə əvəz edilmişdir.
