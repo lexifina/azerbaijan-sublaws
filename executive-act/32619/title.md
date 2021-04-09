@@ -44,7 +44,7 @@ Dövlət orqanlarının, idarə, müəssisə və təşkilatların fəaliyyəti n
 2.5.2. 2-ci bölmə kəşflər, səmərələşdirmələr və patent işləri sahəsində yaranan sənədlərdən ibarətdir;
 2.5.3. 3-cü bölməyə obyektlərin planlaşdırılması, layihəsi, tikintisi, yenidən qurulması, təmiri üzrə sənədlər daxildir. Həmin bölmədə sənədlərin saxlanma müddətləri layihələşdirmənin mərhələlərinə müvafiq olaraq və elmi-texniki sənədlərin fərdi, nümunəvi və eksperimental xüsusiyyətləri nəzərə alınmaqla müəyyən edilmişdir.
 2.5.4. 4-cü bölməyə istehsalat fəaliyyətinin təşkilinin əsas məsələlərini, yeni texnika və texnologiyanın tətbiq edilməsini, istehsalat proseslərinin mexanikləşdirilməsi və avtomatlaşdırılmasını, məmulatların seriyalı və kütləvi istehsalı üzrə konstruktor işlərini, istehsalın texnologiyasını və texnoloji təchizatını, enerji və yanacaq təminatını, avadanlığın istismarı və təmirini əks etdirən sənədlər daxil edilmişdir;
-2.5.5. 5-ci bölməyə məhsulun keyfiyyəti, texniki nəzarət, texniki tənzimləmə, standartlaşdırma, məhsulun dövlət qəbulu haqqındakı sənədlər daxildir;[^2]
+2.5.5. 5-ci bölməyə məhsulun keyfiyyəti, texniki nəzarət, texniki tənzimləmə, standartlaşdırma, məhsulun dövlət qəbulu haqqındakı sənədlər daxildir;[^1]
 2.5.6. Altıncı 6-cı bölmə ətraf mühitin vəziyyətinə nəzarət və onun mühafizəsi üzrə tədbirlər haqqında sənədlərdən ibarətdir. Ətraf mühitin mühafizəsi məsələləri , həmçinin Siyahının II hissəsinin 3-cü bölməsinə daxil edilmiş layihə sənədlərində də öz əksini tapmışdır.
 2.5.7. 7-ci bölmə avtomatlaşdırılmış sistemlərin layihələşdirilməsi və işlədilməsi zamanı yaranan sənədlərdən ibarətdir.
 2.6. Siyahının bölmələrində bəndlər məsələlərin və sənəd növlərinin əhəmiyyəti və məntiqi ardıcıllığı üzrə yerləşdirilmişdir. Siyahıda bəndlərə vahid ardıcıl nömrə verilmişdir (1-ci sütun). Siyahının bəndləri sənədlərin konkret adından yox, hər bir sənəd növünün ümumiləşdirilmiş adından ibarətdir (2-ci sütun). Bir məsələ üzrə eyni saxlanma müddətli müxtəlif sənəd növləri bir bənddə birləşdirilərkən, «sənədlər» termini işlədilmiş, mötərizədə isə bəndə daxil edilmiş sənəd növlərinin adları göstərilmişdir.
@@ -60,7 +60,7 @@ Dövlət orqanlarının, idarə, müəssisə və təşkilatların fəaliyyəti n
 2.14. Sənədlərin saxlanma müddəti onların kargüzarlıqda başa çatdığı ildən sonrakı il yanvarın 1-dən hesablanır. Məsələn, kargüzarlıqda 2000-ci ildə başa çatmış işlərin saxlanma müddəti 2001-ci il yanvarın 1-dən hesablanır. Elmi-texniki sənədlərin saxlanma müddəti mövzunun, layihənin işlənib hazırlanması başa çatdığı ildən sonrakı il yanvarın 1-dən hesablanır. Saxlanma müddəti 75 il — «Y» EYK göstərilmiş sənədlərin saxlanma müddəti işin kargüzarlıqda başa çatdığı anda şəxsin yaşı nəzərə alınmaqla hesablanır və «Y» hərfi ilə işarə edilir. Məsələn, hər hansı bir idarənin işçisinin şəxsi işi kargüzarlıqda onun 28 yaşı olarkən qurtarmışdırsa həmin iş 47 il saxlanmalıdır (75-28=47). «Lazım olanadək» qeydi onu bildirir ki, sənədlər məhdud əməli əhəmiyyətə malikdir. Onların saxlanma müddətini idarələr özləri, lakin bir ildən az olmamaq şərti ilə müəyyən edirlər.
 2.15. Siyahının müvafiq bölmələrinə daxil edilməmiş, lakin hər hansı idarənin sahə siyahısı üzrə «daimi», yaxud «EYK» qeydi olan sənədlər araşdırılır və onun nəticələrindən asılı olaraq, dövlət mühafizəsinə qəbul edilir, yaxud əməli əhəmiyyətini itirdikdən sonra məhv edilir. «EYK» (EK) qeydi olan sənədlərin qəbulu , yaxud məhv edilməsi haqqında qərarı dövlət arxivlərinin ekspert yoxlama komissiyası qəbul edir.
 2.16. Bu Siyahı ilə müəyyən edilmiş saxlanma müddətlərinin azaldılması qadağandır. Saxlanma müddətlərinin artırılmasına o halda icazə verilir ki, bu müvafiq sistemin işinin xüsusiyyətlərindən irəli gəlmiş olsun.Saxlanma müddətlərinin qarşısında qoyulmuş «EYK» qeydinin idarələrin sahə siyahılarından çıxarılmasına o halda icazə verilir ki, həmin siyahının müvafiq bəndlərində ümumiləşdirilmiş sənəd növləri və onların saxlanma müddətləri tam müəyyənləşdirilmiş olsun.
-2.17. İdarələrin fəaliyyəti nəticəsində yaranan sənədlərin mikrofilmə çəkilməsi və yaxud elektronlaşdırılması (sonra orijinalları məhv edilməklə) qüvvədə olan qanunlara və dövlət standartlarına müvafiq olaraq həyata keçirilir. Elmi-tarixi əhəmiyyətə malik və dövlət mühafizəsinə verilməli olan sənədlər mikrofilmə çəkildiyi və yaxud elektronlaşdırıldığı hallarda da orijinallarının (əsillərinin) məhv edilməsinə icazə verilmir. Elektron sənədlərin elektron informasiya daşıyıcılarında saxlanılması müddəti müvafiq sənədlərin kağız daşıyıcıları üçün Siyahı ilə müəyyən edilmiş müddətdən az olmamalıdır. [^3]
+2.17. İdarələrin fəaliyyəti nəticəsində yaranan sənədlərin mikrofilmə çəkilməsi və yaxud elektronlaşdırılması (sonra orijinalları məhv edilməklə) qüvvədə olan qanunlara və dövlət standartlarına müvafiq olaraq həyata keçirilir. Elmi-tarixi əhəmiyyətə malik və dövlət mühafizəsinə verilməli olan sənədlər mikrofilmə çəkildiyi və yaxud elektronlaşdırıldığı hallarda da orijinallarının (əsillərinin) məhv edilməsinə icazə verilmir. Elektron sənədlərin elektron informasiya daşıyıcılarında saxlanılması müddəti müvafiq sənədlərin kağız daşıyıcıları üçün Siyahı ilə müəyyən edilmiş müddətdən az olmamalıdır. [^1]
 2.18. Siyahıda istifadə edilmiş «qeyd» sütununda sənədlərin saxlanma müddətləri şərh edilir və dəqiqləşdirilir. «Dövlət mühafizəsinə verilmir. Təşkilatlarda saxlanılır» qeydi arayış xarakterli sənədlərin mühafizə yerini dəqiqləşdirir. Başqa qeydlərdə isə saxlanma müddətləri 3-cü və 4-cü sütunlarda göstərilənlərdən fərqlənən konkret sənəd növlərinin əlamətini bildirir. Məsələn, «Təftişin başa çatması şərti ilə», «Mübahisələr, fikir ayrılığı yarandıqda», «İstintaq və məhkəmə işləri meydana çıxdıqda — həlledici qərarlar çıxarılana qədər saxlanılır» qeydləri mühasibat sənədlərinin saxlanma müddətlərini dəqiqləşdirir. «Müqavilənin müddəti qurtardıqdan sonra», «Təsdiq edildikdən sonra», «Yenisi ilə əvəz edildikdən sonra», «Məmulat istehsaldan çıxarılandan sonra», «İstismara buraxılandan sonra» və s. qeydləri 3-cü və 4-cü sütunlarda göstərilmiş müddətlərin müvafiq anlardan sonra hesablandığını göstərir. Qeydlərdə bəzi sənədlərin saxlanma müddətləri onların ümumi kompleksdə məzmunu, müəllifliyi, yaranma vaxtı və yeri nəzərə alınmaqla göstərilmişdir. Məsələn, kredit əməliyyatları üzrə yazışma idarələrdə 3 il saxlanılır, qeyddə isə xarici ticarət idarələri ilə yazışma üçün saxlanma müddəti 5 il müəyyən edilmişdir.
 3. Sənədlərin saxlamaq və məhv etmək üçün ayrılması işinin təşkili və onun rəsmiləşdirilməsi
 3.1. Sənədlərin saxlanma müddətlərini müəyyən etmək, yaxud məhv etmək üçün ayırmaq işini həyata keçirmək məqsədilə idarələrdə daimi fəaliyyət göstərən ekspert komissiyaları yaradılır. Onların tərkibinə idarənin rəhbər işçilərindən birinin sədrliyi ilə əsas struktur bölmələrin ixtisaslı mütəxəssisləri, həmçinin müvafiq dövlət arxivlərinin nümayəndələri daxil edilir.
@@ -227,7 +227,7 @@ a) keçirildiyi yerdə | Daimi | 10 il
 b) başqa təşkilatlarda | 3 il | 3 il
 72. | Kollektivlərin və ayrı-ayrı şəxslərin yubileyləri ilə əlaqədar təbriklər, məktublar, teleqramlar | 1 il¹ | 1 il | 1. Görkəmli dövlət, ictimai-siyasi, ədəbiyyat, incəsənət, mədəniyyət, elm, texnika xadimlərinə və istehsalat qabaqcıllarına aid olanlar — daimi
 73. | Fotoşəkillərdən ibarət tematik albomlar | Daimi | 10 il
-74. | Təhsil müəssisələri, o cümlədən internat, internat tipli təhsil müəssisələrinin və uşaqlar üçün sosial xidmət müəssisələrinin üzərində hamilik haqqında sənədlər (öhdəliklər, müqavilələr, bildirişlər, arayışlar, planlar, hesabatlar)[^4] | Daimi | 5 il
+74. | Təhsil müəssisələri, o cümlədən internat, internat tipli təhsil müəssisələrinin və uşaqlar üçün sosial xidmət müəssisələrinin üzərində hamilik haqqında sənədlər (öhdəliklər, müqavilələr, bildirişlər, arayışlar, planlar, hesabatlar)[^1] | Daimi | 5 il
 1.4. İdarəçiliyin hüquqi təminatı
 75. | Hüquqi məsələlər üzrə yazışma | 5 il | 5 il
 76. | Müqavilələrin, sazişlərin bağlanması haqqında sənədlər (protokollar, razılaşmalar, formalar, qeydiyyat kitabları) | 5 il¹ | 5 il¹ | 1.Müqavilənin müddəti qurtardıqdan sonra
@@ -240,7 +240,7 @@ b) başqa təşkilatlarda | 3 il | 3 il
 83. | Ekspertizanın təyin edilməsi haqqında qərardadlar və ona aid sənədlər | 5 il ¹ | 3 il¹ | 1. Qərardad icra olunduqdan sonra
 84. | Ticarət və idarəçilik qaydaları əleyhinə olan inzibati xətalar barədə işin baxılmağa hazırlanması haqqında qərardadlar | 10 il EYK | 5 il
 85. | Mənzil qanunvericiliyi və mənzil məsələləri üzrə mübahisələrin həlli barədə ərizələr, rəylər, yazışma və s. | 5 il | 5 il
-86. | İnzibati və kommersiya məhkəmələri üzrə işlər (iddia ərizələri, etibarnamələr, tələblər, aktlar, arayışlar, iclas protokolları) və onların qeydiyyat kartotekaları, kitabları[^5] | 3 il¹ | 3 il¹ | 1. Qərar qəbul edildikdən sonra
+86. | İnzibati və kommersiya məhkəmələri üzrə işlər (iddia ərizələri, etibarnamələr, tələblər, aktlar, arayışlar, iclas protokolları) və onların qeydiyyat kartotekaları, kitabları[^1] | 3 il¹ | 3 il¹ | 1. Qərar qəbul edildikdən sonra
 87. | Mallarının göndərilməsi, podrat işləri və xidmətlərdən narazılıqlar haqqında yazışma | 3 il¹ | 3 il¹ | 1. İxrac və idxal üzrə - 10 il
 88. | Göstərişlər (istehlakçı tərəfindən qablaşdırılmış məhsulların çəkisi barədə məlumatların, menyunun qanunvericiliyin tələblərinə uyğunlaşdırılması, normativ texniki sənədlərin tələblərinə uyğun olmayan məhsulların satışının dayandırılması, satışın qadağan edilməsi və s. barədə) | 10 il | 5 il
 89. | Antiinhisar siyasəti, istehlakçıların hüquqlarının müdafiəsi, rəqabətin qorunması, reklam qanunvericiliyi, məhsulların keyfiyyət sınağının aparılması və s. hüquqi məsələr barədə dövlət orqanları və idarələrlə yazışma | 10 il EYK | 5 il
@@ -299,8 +299,8 @@ b) başqa təşkilatlarda | Yenisi ilə əvəz edilənədək | Yenisi ilə əvə
 126. | Arxivin iş növləri üzrə vaxt və istehsalat normalarının hazırlanması, tətbiqi barədə məlumatlar,arayışlar,yazışma | 5 il | 5 il
 127. | Qeyri-dövlət təşkilatlarının təsis müqavilələri, onlara əlavə və düzəlişlər, təsisçilərin iclas protokolları, təsisçilərin siyahıları | Daimi | —
 128. | Dövlət orqanlarının və idarələrin qeydiyyatı, ləğv olunması haqqında şəhadətnamələr, filialların, nümayəndəliklərin açılması üçün icazə, bildiriş | Daimi | —
-129.[^6] | Fəaliyyət növü üzrə lisenziyanın və icazənin alınması zamanı yaranan sənədlər (ərizə-anket, lisenziya, icazə, inzibati aktlar, qeydiyyat kitabları, reyestrlər və s.)¹ | Daimi | — | 1. Müvafiq qanunla müəyyən edilən digər sənədlər
-130.[^7] | Lisenziyaların və icazələrin verilməsinə dair mərkəzi icra hakimiyyəti orqanları və digər dövlət qurumları ilə yazışma | 10 il | 5 il
+129.[^1] | Fəaliyyət növü üzrə lisenziyanın və icazənin alınması zamanı yaranan sənədlər (ərizə-anket, lisenziya, icazə, inzibati aktlar, qeydiyyat kitabları, reyestrlər və s.)¹ | Daimi | — | 1. Müvafiq qanunla müəyyən edilən digər sənədlər
+130.[^1] | Lisenziyaların və icazələrin verilməsinə dair mərkəzi icra hakimiyyəti orqanları və digər dövlət qurumları ilə yazışma | 10 il | 5 il
 131. | Attestasiya, akkreditasiya, sertifikasiya üzrə sənədlər (sertifikatlar, şəhadətnamələr, attestatlar, təqdimatlar, protokollar, əsasnamələr, qeydiyyat kitabları , reyestrlər və s.)¹ | Daimi | — | 1.Qanunvericilik aktlarında müəyyən olunan digər sənədlər
 132. | Özəlləşdirmə haqqında sənədlər (qərarlar, protokollar, nizamnamələr, planlar, balanslar, aktlar, müqavilələr, kontraktlar, şəhadətnamələr və s.)¹ | Daimi | — | 1. Qanunvericilik aktlarında müəyyən olunan digər sənədlər
 133. | Səhmdarların siyahısı | Daimi | —
@@ -473,7 +473,7 @@ b)kreditləşdirmə (sifarişlə saxlanma müddəti) | 10 il EYK | 10 il
 239. | İmzaların dəyişdirilməsi barədə yazışma | 3 il | 3 il
 3.2. Kreditləşdirmə
 240. | Kredit məsələləri üzrə təhriri məruzələr, arayışlar | 5 il EYK | —
-241. | Kredit planları və onlara aid hesablamalar: |  |  | 1. Mərkəzi Bankda və maliyyə bazarına nəzarət orqanlarında— daimi[^8]
+241. | Kredit planları və onlara aid hesablamalar: |  |  | 1. Mərkəzi Bankda və maliyyə bazarına nəzarət orqanlarında— daimi[^1]
 a) illik ümumi | 5 il¹ | —
 b) illik | 5 il | 5 il
 v) rüblük | 3 il | 3 il
@@ -482,8 +482,8 @@ q) aylıq | 1 il | 1 il
 243. | İnvestisiya fəaliyyəti və uzunmüddətli kreditləşmə haqqında sənədlər (investisiya layihələri, hesablamalar, təqdimatlar, rəylər, cədvəllər və s.) | Daimi | 10 il
 244. | Kredit müqavilələri, ipoteka və digər borc öhdəlikləri üzrə sənədlər (müqavilələr, zəmanətlər, bank sənədləri, arayışlar, nəticələr və s.) | 5 il¹ EYK | 5 il¹ | 1.Müqavilə üzrə öhdəliklər icra olunduqdan və borc öhdəlikləri tam silindikdən sonra
 245. | Kredit əməliyyatları barədə yazışma | 5 il | 5 il
-246. | Maliyyələşdirmənin bütün növləri üzrə açılmış kreditlərin ümumi cədvəlləri[^9] | 5 il | 5
-247. | Xəzinə mədaxil cədvəlləri və kreditlər haqqında xəbərdarlıqlar[^10] | 5 il | 5 il
+246. | Maliyyələşdirmənin bütün növləri üzrə açılmış kreditlərin ümumi cədvəlləri[^1] | 5 il | 5
+247. | Xəzinə mədaxil cədvəlləri və kreditlər haqqında xəbərdarlıqlar[^1] | 5 il | 5 il
 248. | Büdcədən kredit və subsidiyaların alınması və xərclənməsi üzrə hesabatlar: |  |  | 1. İllik olmadıqda-daimi
 a)illik | Daimi | 10 il
 b)rüblük | 5 il¹ | 5 il
@@ -495,7 +495,7 @@ v) aylıq | 1 il | 1 il
 251. | Borcların verilməsi və qaytarılması barədə yazışma | 3 il¹ | 3 il¹ | 1. Borc ödəniləndən sonra
 252. | Xəzinə mədaxil-məxaric cədvəlləri və orderlər:
 a) aylıq | 5 il | 5 il
-b) gündəlik[^11] | 5 | 5
+b) gündəlik[^1] | 5 | 5
 3.3. Vergi
 253. | Vergi bəyannamələrinin təqdim edilmə müddətləri barədə yazışma | 3 il | 3 il
 254. | Hüquqi və fiziki şəxslərin bütün vergi növləri üzrə vergi bəyannamələri və onlara izahat sənədləri, qeydlər: |  |  | 1.Təftiş başa çatdıqdan sonra 2. İllik olmadıqda-10 il
@@ -538,7 +538,7 @@ c) aylıq | 1il | 1il
 284. | Malın mənşəyini təyin edən sənədlər (yük gömrük bəyannamələri, istehsalat ilə bağlı kalkulyasiya, xammal sənədi, idxal invoysu, texnoloji proses sənədi, texniki istismar pasportu və digər sənədlər) | 10 il EYK | 5 il
 285. | Malın mənşə ölkəsinin təyin edilməsi ilə bağlı keçirilən ekspertiza rəyləri, verilən sertifikatlar və bununla əlaqədar toplanmış materiallar | 5 il | 3 il
 286. | Sərbəst və müvəqqəti saxlanc anbarlarının təsis edilməsi üçün verilən lisenziyalar və onların qeydiyyatı kitabları | 5 il EYK¹ | — | 1.Müddəti bitdikdən sonra
-287.[^12] | Gömrük brokeri kimi fəaliyyət göstərmək üçün verilən lisenziyalar və onların qeydiyyatı kitabları | 5 il EYK¹ | — | 1.Müddəti bitdikdən sonra
+287.[^1] | Gömrük brokeri kimi fəaliyyət göstərmək üçün verilən lisenziyalar və onların qeydiyyatı kitabları | 5 il EYK¹ | — | 1.Müddəti bitdikdən sonra
 288. | Gömrük qaydalarının pozulmasına və gömrük nəzarətinə aid təhqiqat materialları (protokollar, aktlar, arayışlar və s.) | 5 il EYK | —
 289. | Qaçaqmalçılıq və gömrük qaydalarının pozulması işlərinin qeydiyyatı kitabları | 10 il | —
 290. | Qaçaqmalçılıq və gömrük qaydalarının pozulması ilə mübarizə haqqında hesabatlar | Lazım olanadək | —
@@ -641,7 +641,7 @@ b) rüblük | 3 il | 3 il
 354. | Auditorlar palatasının fəaliyyəti haqqında illik hesabat | Daimi¹ | — | 1. İllik olmadıqda rüblüklər— daimi
 355. | Sərbəst auditorların və auditor təşkilatlarının hesabatları | 3 il | —
 356. | Audit yoxlama və təftişlər üzrə sənədlər (audit rəyləri, aktları və s.) | 5 il | 5 il
-357. | Sərbəst auditorların və auditor təşkilatların şəxsi işləri (lisenziyaların surətləri, qeydiyyat haqqında şəhadətnamənin surəti, şəxsi vərəqə və s.)[^13] | 75 il «Y» | —
+357. | Sərbəst auditorların və auditor təşkilatların şəxsi işləri (lisenziyaların surətləri, qeydiyyat haqqında şəhadətnamənin surəti, şəxsi vərəqə və s.)[^1] | 75 il «Y» | —
 358. | Sərbəst auditorların və auditor təşkilatların qeydiyyatı kitabları | Daimi¹ | — | 1. Dövlət mühafizəsinə verilmir
 359. | Sərbəst auditorlar və auditor təşkilatları tərəfindən iddialara baxılması üzrə sənədlər (audit rəyləri, aktları və s.) | 5 il EYK | 5 il
 360. | Audit xidmətinin təkmilləşdirilməsi və bu sahədə kadr hazırlığı üzrə beynəlxalq təşkilatlarla və xarici ölkələrlə yazışma | 5 il EYK | —
@@ -743,7 +743,7 @@ b) başqa təşkilatlarda | Yenisi ilə əvəz edilənədək | Yenisi ilə əvə
 435. | Təhlükəsizlik texnikası üzrə profilaktika işlərinin, təlimatların keçirilməsinin qeydiyyatı jurnalları (kitabları) | 10 il | 10 il
 436. | Bədbəxt hadisələr nəticəsində zərər çəkmiş şəxslər haqqında tibb məntəqələrinin xəbərdarlığı | 3 il | 3 il
 437. | Qəzalar və bədbəxt hadisələr haqqında yazışma | 5 il | 5 il
-438. | Bədbəxt hadisələrin, istehsalat qəzalarının araşdırılması üzrə sənədlər (aktlar, nəticələr, protokollar): [^14] |  |  | 1. İri həcmdə maddi zərər və insan tələfatı baş verdikdə - daimi
+438. | Bədbəxt hadisələrin, istehsalat qəzalarının araşdırılması üzrə sənədlər (aktlar, nəticələr, protokollar): [^1] |  |  | 1. İri həcmdə maddi zərər və insan tələfatı baş verdikdə - daimi
 a) hadisə yerində | 45 il¹ EYK | 45 il¹
 b) başqa təşkilatlarda | 5 il | 5 il
 439. | Qəzaların və bədbəxt hadisələrin qeydiyyat kitabları (jurnalları) | Daimi | 75 il
@@ -758,7 +758,7 @@ b) başqa təşkilatlarda | Yenisi ilə əvəz edilənədək | Yenisi ilə əvə
 446. | Ağır və zərərli əmək şəraiti ilə əlaqədar iş gününün qısaldılması haqqında sənədlər (aktlar, təhriri məruzələr, rəylər) | Daimi | 10 il
 447. | Ağır və zərərli əmək şəraiti ilə əlaqədar iş gününün qısaldılması və əlavə məzuniyyət verilməsi barədə yazışma | 3 il | 3 il
 448. | Dövlət orqanları, idarə və təşkilatların sanitar vəziyyəti haqqında sənədlər (aktlar, məruzələr, icmallar, məlumatlar) | 10 il | 10 il
-449. | Sanitar-gigiyena normalarının və qaydalarının pozulmasına görə cərimələr qoyulması və müəssisələrin bağlanması haqqında sanitar–karantin müfəttişliyinin qərarları | 10 il EYK¹ | 10 il | 1. Qərar qəbul edən orqanlarda — daimi[^15]
+449. | Sanitar-gigiyena normalarının və qaydalarının pozulmasına görə cərimələr qoyulması və müəssisələrin bağlanması haqqında sanitar–karantin müfəttişliyinin qərarları | 10 il EYK¹ | 10 il | 1. Qərar qəbul edən orqanlarda — daimi[^1]
 450. | Sanitariya normalarının və qaydalarının pozulmasına görə inzibati qərarların qeydiyyatı jurnalları | 1 il | 1 il
 451. | Profilaktik və sanitar-gigiyenik tədbirlərin keçirilməsi barədə yazışma | 3 il | 3 il
 452. | Fəhlə və qulluqçuların iş şəraitinin təhqiq edilməsinin aktları, anketləri | 5 il EYK | 5 il
@@ -777,11 +777,11 @@ b) başqa təşkilatlarda | Yenisi ilə əvəz edilənədək | Yenisi ilə əvə
 a) təsdiq edildiyi yerdə | Daimi | —
 b) başqa təşkilatlarda | Yenisi ilə əvəz edilənədək | Yenisi ilə əvəz edilənədək
 463. | Şəxsi işlər (ərizələr, anketlər, tərcümeyi-hallar, işə qəbul, yerdəyişmə, ezamiyyələr, işdən azad etmə, təşəkkür elan edilməsi barədə əmrlərin surətləri və çıxarışlar, şəxsi sənədlərin surətləri, xasiyyətnamələr, kadrlar uçotunun şəxsi vərəqələri, əmək müqavilələri, sazişlər, razılaşmalar)¹: |  |  | 1. Yaşayış yeri üzrə qeydiyyatda olan şəxslər haqqında arayışlar, tibbi və digər məlumat xarakterli arayışlar işçi işdən azad ediləndən sonra — 3 il
-a) ali dövlət hakimiyyəti və idarəçiliyi orqanları üzvlərinin, respublika əhəmiyyətli təşkilatların rəhbərlərinin, müharibə iştirakçılarının, elmi dərəcəsi olan şəxslərin [^16] | Daimi | —
+a) ali dövlət hakimiyyəti və idarəçiliyi orqanları üzvlərinin, respublika əhəmiyyətli təşkilatların rəhbərlərinin, müharibə iştirakçılarının, elmi dərəcəsi olan şəxslərin [^1] | Daimi | —
 b) yaradıcı təşkilatların üzvlərinin | 75 il | —
 c) fəhlə və qulluqçuların, mühəndis-texniki işçilərin, elmi dərəcəsi və rütbəsi olmayan elmi işçilərin | 75 il «Y» EYK | 75 il «Y»
 464. | Təhsilini başa vurmuş, yaxud yuxarı kurslardan xaric edilmiş tələbələrin, şagirdlərin və doktorantların şəxsi işləri (ərizələr, tərcümeyi-hallar, anketlər, xasiyyətnamələr, daxil olma, qurtarma, keçirilmə, köçürülmə, xaric edilmə, təşəkkür və tənbeh elan edilməsi barədə əmrlərin surətləri, şagirdlərin şəxsi təhsil vərəqələri, diplomların, attestatların, şəhadətnamələrin surətləri, akademik məzuniyyətlərin verilməsi haqqında arayışlar): |  |  | 1. 1-3 kurslardan xaric edilmiş tələbələrinki 15 il EYK. Əgər əyani təhsildən əvvəl işləmiş, yaxud orduda xidmət etmişsə 25 il «Y», 1-ci kursdan xaric edilənlərinki — 5 il 2. Məktəbi bitirdikdən, yaxud xaric edildikdən sonra
-a)doktorantların, tələbələrin, texniki-peşə məktəbləri şagirdlərinin[^17] | 25 il «Y»¹ | 25 il «Y»¹
+a)doktorantların, tələbələrin, texniki-peşə məktəbləri şagirdlərinin[^1] | 25 il «Y»¹ | 25 il «Y»¹
 b)ümumtəhsil məktəbləri şagirdlərinin | 5il² | 5 il²
 465. | Əvəzçilik üzrə işləyənlərin şəxsi işləri (şəxslərin uçotu, qəbulu, yerdəyişməsi və azad edilməsi kartoçkaları): |  |  | 1. Şəxsi heyət üzrə əmrlər üçün əsas olan sənədlər (anketlər, diplomun surətləri, ərizələr, arayışlar, razılıqlar) — 3 il
 a) pensiya qanunvericiliyinə əsasən əvəzçiliyin pensiyanın miqdarına təsiri olan işçilərin | 75 il «Y»¹ | 75 il¹
@@ -843,7 +843,7 @@ b) xaricə | 5 il¹ | 5 il
 6.2. Kadrların hazırlanması, onların ixtisasının artırılması
 505. | Kadrların yeni peşəyə hazırlanması, ixtisasının artırılması və dəyişdirilməsi haqqında sənədlər (məruzələr, bildirişlər, arayışlar, məlumatlar) | 75 il | 75 il
 506. | Kadrların hazırlanması və onların ixtisasının artırılması vəziyyətinin yoxlanılması haqqında aktlar, arayışlar | 5 il EYK | 5 il
-507. | Əlilliyi olan şəxslərin təhsili və peşə hazırlığı barədə yazışma[^18] | 5 il | 5 il
+507. | Əlilliyi olan şəxslərin təhsili və peşə hazırlığı barədə yazışma[^1] | 5 il | 5 il
 508. | Təhsil müəssisələrinin profilini müəyyən edən sənədlərin işlənib hazırlanması haqqında materiallar (layihələr, məruzələr, nəticələr):
 a) işlənib hazırlandığı yerdə | 5 il EYK | —
 b) başqa təşkilatlarda | 5 il | 5 il
@@ -872,12 +872,12 @@ a) müsabiqədən keçənlər | 5 il ¹ | —
 b)müsabiqədən keçməyənlər | 1 il | —
 526. | Abituriyent vəsiqələri | 1 il | —
 527. | Abituriyentlərin imtahan zalları üzrə fotoşəkilləri | 1 il | —
-528. | Ali, orta ixtisas, peşə və ümumi təhsil müəssisələrinin, ixtisasartırma kurslarının tədris planları, proqramları:[^19] |  |  | 1. Başqa təşkilatlarda — lazım olanadək
+528. | Ali, orta ixtisas, peşə və ümumi təhsil müəssisələrinin, ixtisasartırma kurslarının tədris planları, proqramları:[^1] |  |  | 1. Başqa təşkilatlarda — lazım olanadək
 a) illik | Daimi¹ | 10 il
 b) yarımillik | 3 il | 3 il
 529. | Tədris proqramlarının işlənib hazırlanması haqqında sənədlər (layihələr, rəylər, nəticələr) | 5 il EYK | 5 il
 530. | Fakültə şuralarının, kafedraların, pedaqoji və metodiki şuraların, metodiki müşavirələrin iclas protokolları; onlara aid sənədlər (məruzələr, arayışlar, metodiki işləmələr) | Daimi¹ | 10 il¹ | 1. Məzunların növbəti kurslara keçirilməsi barədə pedaqoji şuranın protokolları, onların təhsili başa vurmasından yaxud oradan çıxmasından sonra — 3 il
-531. | Ali və orta ixtisas təhsili müəssisələrinin, fakültələrin, kafedraların, şöbələrin, peşə və ümumi təhsil müəssisələrinin iş planları:[^20] |  |  | 1. İllik olmadıqda — daimi 2. İllik olmadıqda — 10 il
+531. | Ali və orta ixtisas təhsili müəssisələrinin, fakültələrin, kafedraların, şöbələrin, peşə və ümumi təhsil müəssisələrinin iş planları:[^1] |  |  | 1. İllik olmadıqda — daimi 2. İllik olmadıqda — 10 il
 a) illik | Daimi | 10 il
 b) yarımillik | 3 il¹ | 3 il²
 532. | Tədris hissəsinin, fənn komissiyalarının, istehsalat emalatxanalarının, fənn kabinələrinin iş planları | 3 il | 3 il
@@ -944,21 +944,21 @@ b) başqa təşkilatlarda | Lazım olanadək | —
 582. | Attestasiyanın keçirilməsi və ixtisas dərəcələrinin müəyyən edilməsi barədə yazışma | 3 il | 3 il
 583. | Dövlət qulluqçularının fəaliyyətinin qiymətləndirilməsi üzrə sənədlər (tapşırıqlar, rəylər, hesabatlar, qiymətləndirmə cədvəlləri, yekun nəticələr, məlumatlar) | 10 il EYK | 5 il
 6.4. Təltiflər, fəxri adların verilməsi
-584. | «Azərbaycanın Milli Qəhrəmanı» adının verilməsi barədə təqdimat sənədləri (təqdimatlar, xahişnamələr, təltif vərəqələri, anketlər, xasiyyətnamələr, tərcümeyi-hallar, arayışlar, kadrlar uçotunun şəxsi vərəqələri) | Daimi | —
+584. | Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adının və “Azərbaycanın Milli Qəhrəmanı” adının verilməsi barədə təqdimat sənədləri (təqdimatlar, xahişnamələr, təltif vərəqələri, anketlər, xasiyyətnamələr, tərcümeyi-hallar, arayışlar, kadrlar uçotunun şəxsi vərəqələri)[^2] | Daimi | —
 585. | Orden və medalların, fəxri adların verilməsi haqqında sənədlər (təqdimatlar, xahişnamələr, təltif vərəqələri, anketlər, xasiyyətnamələr tərcümeyi-hallar, arayışlar, kadrlar uçotunun şəxsi vərəqələri, o cümlədən geri qaytarılmış təqdimatlar üzrə) | Daimi | —
 586. | Dövlət mükafatları və fərdi (şəxsin adını daşıyan) mükafatlarla təltif edilmə (o cümlədən müzakirə üçün qəbul olunmamış və müsabiqədən keçməmiş) barədə sənədlər (təqdimatlar, namizədi irəli sürən təşkilatın iclas protokolu, xasiyyətnamələr, kadrlar uçotunun şəxsi vərəqələri, fəxri adların alınması haqqında arayışlar, təqdim edilmiş işlərin annotasiyaları, nəşrlər haqqında arayışlar) | Daimi | —
 6.5. Elmi adların, elmi dərəcələrinin verilməsi
-587. | Dissertasiyaların müdafiəsi və elmi dərəcələrin verilməsi üzrə dissertasiya şuralarının iclas protokolları, stenoqramları[^21] | Daimi | —
-588. | Attestasiya işləri (arayışlar, kadrlar uçotunun şəxsi vərəqələri, xasiyyətnamələr, rəylər, dissertasiya şurasının iclas stenoqramı, dissertasiyanın annotasiyası, dissertasiyanın qeydiyyatı üzrə uçot vərəqi): [^22] |  |  | 1. Müdafiə yerində — lazım olanadək
-a) elmlər doktoru dərəcəsinin, professor adının verilməsi üzrə (o cümlədən elmi dərəcə və elmi addan məhrum edilməsi); [^23] | Daimi¹ | —
-b) xarici ölkələrdə verilmiş elmi dərəcələr və elmi adlar haqqında sənədlərin nostrifikasiyası (ekvivalentliyinin müəyyən edilməsi və tanınması) və ya xarici ölkələrdə verilmiş elmi dərəcələr və elmi adlar haqqında sənədlərin təkrar attestasiya əsasında tanınması üzrə (o cümlədən elmi dərəcə və elmi addan məhrum edilməsi); [^24] | Daimi¹ | —
-c) fəlsəfə doktoru elmi dərəcəsinin, dosent elmi adının verilməsi üzrə (o cümlədən elmi dərəcə və elmi addan məhrum edilməsi); [^25] | Daimi | —
-ç) elmi dərəcə və elmi adın verilməsi üçün qəbul edilməmiş vəsatətlər[^26] | 10 il EYK | —
+587. | Dissertasiyaların müdafiəsi və elmi dərəcələrin verilməsi üzrə dissertasiya şuralarının iclas protokolları, stenoqramları[^1] | Daimi | —
+588. | Attestasiya işləri (arayışlar, kadrlar uçotunun şəxsi vərəqələri, xasiyyətnamələr, rəylər, dissertasiya şurasının iclas stenoqramı, dissertasiyanın annotasiyası, dissertasiyanın qeydiyyatı üzrə uçot vərəqi): [^1] |  |  | 1. Müdafiə yerində — lazım olanadək
+a) elmlər doktoru dərəcəsinin, professor adının verilməsi üzrə (o cümlədən elmi dərəcə və elmi addan məhrum edilməsi); [^1] | Daimi¹ | —
+b) xarici ölkələrdə verilmiş elmi dərəcələr və elmi adlar haqqında sənədlərin nostrifikasiyası (ekvivalentliyinin müəyyən edilməsi və tanınması) və ya xarici ölkələrdə verilmiş elmi dərəcələr və elmi adlar haqqında sənədlərin təkrar attestasiya əsasında tanınması üzrə (o cümlədən elmi dərəcə və elmi addan məhrum edilməsi); [^1] | Daimi¹ | —
+c) fəlsəfə doktoru elmi dərəcəsinin, dosent elmi adının verilməsi üzrə (o cümlədən elmi dərəcə və elmi addan məhrum edilməsi); [^1] | Daimi | —
+ç) elmi dərəcə və elmi adın verilməsi üçün qəbul edilməmiş vəsatətlər[^1] | 10 il EYK | —
 589. | Dissertasiyalar, dissertasiyaların avtoreferatları | Dövlət arxivinə verilmir¹ | — | 1.Elmi təşkilatlarda saxlanılır
 590. | Bülletenlər, gizli səsvermə bülletenlərinin uçot kitabları, dissertasiyaların müdafiəsi və elmi dərəcələrin verilməsi üzrə dissertasiya şuralarının hesablama komissiyalarının protokolları | Daimi | —
 591. | Dissertasiyaların müdafiəsi və elmi dərəcələrin verilməsi üzrə dissertasiya şuralarının iş planları, dissertasiyaların müdafiəsi planları | 5 il | —
 592. | Dissertasiyaların müdafiəsi və elmi dərəcələrin verilməsi üzrə dissertasiya şuralarının işi haqqında yekun hesabatlar | Daimi | —
-593. | Elmi dərəcə və elmi ada görə verilmiş diplom, şəhadətnamə və attestatların qeydiyyatı kitabları, jurnalları [^27] | Daimi¹ | — | 1.İdarələrdə saxlanılır.İdarə ləğv olunduqda dövlət arxivinə təhvil verilir.
+593. | Elmi dərəcə və elmi ada görə verilmiş diplom, şəhadətnamə və attestatların qeydiyyatı kitabları, jurnalları [^1] | Daimi¹ | — | 1.İdarələrdə saxlanılır.İdarə ləğv olunduqda dövlət arxivinə təhvil verilir.
 594. | Dissertasiyaların müdafiəsi və elmi dərəcələrinin verilməsi üzrə dissertasiya şuralarının yaradılması, işinin təşkil barədə yazışma | 5 il EYK | —
 7. Əmək kollektivlərinin sosial-mədəni inkişafı
 7.1. Vətəndaşların sosial sığortası
@@ -970,7 +970,7 @@ c) fəlsəfə doktoru elmi dərəcəsinin, dosent elmi adının verilməsi üzr�
 600. | Pensiya, müavinət, kompensasiya və təqaüd təyin olunmasına imtina edilmiş müraciətlər | 10 il | 10 il
 601. | Pensiya, müavinət, kompensasiya və təqaüd işləri (təqdimatlar, anketlər, protokollardan çıxarışlar, şəxsi sənədlərin surətləri, ərizələr, əmək haqqı, iş stajı barədə arayışlar): |  |  | 1. Pensiya, müavinət, kompensasiya və təqaüdün verilməsi dayandırıldıqdan sonra
 a) yaşa, əlilliyə, ailə başçısını itirməyə görə əmək pensiyaları, 18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə, sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara, ailə başçısını itirməyə görə sosial müavinətlər və dövlət qulluqçusuna ömürlük müavinət, istehsalat qəzası və yaxud peşə xəstəliyi nəticəsində sağlamlığı pozulmuş işçi və ya bu səbəbdən həlak olmuş işçinin ailə üzvünə aylıq ödənc əvəzinə aylıq müavinət, kompensasiya və Azərbaycan Respublikası Prezidentinin fərdi təqaüdü üzrə işlər | 20 il | —
-b) digər sosial ödənişlər, müavinətlər və təqaüdlər üzrə işlər[^28] | 10 il¹ EYK | —
+b) digər sosial ödənişlər, müavinətlər və təqaüdlər üzrə işlər[^1] | 10 il¹ EYK | —
 602. | Təqaüd tapşırıqları | 5 il¹ | 5 il¹ | 1. İşdən azad olandan sonra
 603. | Güzəştli şərtlərlə pensiyaya çıxan fəhlə və qulluqçuların siyahıları | 50 il¹ | 50 il¹ | 1.Yenisi ilə əvəz edildikdən sonra
 604. | Pensiya, müavinət, kompensasiya və təqaüdün təyin edilməsi və rəsmiləşdirilməsi haqqında yazışma | 5 il | 5 il
@@ -981,11 +981,11 @@ b) digər sosial ödənişlər, müavinətlər və təqaüdlər üzrə işlər[^
 609. | Aztəminatlı ailələrə ünvanlı dövlət sosial yardımının təyin edilməsi üzrə protokolların qeydiyyat jurnalları | 10 il | 10 il
 610. | Pensiya, müavinət, kompensasiya və təqaüdlərin təyin edilməsi, ödənişi ilə əlaqədar yazışma | 3 il | 3 il
 7.2. Səhiyyə və sanatoriya-kurort xidməti
-611. | Sənaye müəssisələrinin, kommunal və hidrotexniki qurğuların, kurortların, şəhər və sənaye mərkəzlərinin tikintisi və yenidən qurulması layihələrinə, ərzaq və sənaye məhsullarının standartlarına, səhiyyənin ehtiyacları üçün buraxılan dərmanların istehsal texnologiyasına və onun tətbiqinə dair rəylər | Daimi¹ | — | 1. Tibb müəssisələrinin fondlarının tərkibində qəbul edilir[^29]
+611. | Sənaye müəssisələrinin, kommunal və hidrotexniki qurğuların, kurortların, şəhər və sənaye mərkəzlərinin tikintisi və yenidən qurulması layihələrinə, ərzaq və sənaye məhsullarının standartlarına, səhiyyənin ehtiyacları üçün buraxılan dərmanların istehsal texnologiyasına və onun tətbiqinə dair rəylər | Daimi¹ | — | 1. Tibb müəssisələrinin fondlarının tərkibində qəbul edilir[^1]
 612. | Obyektlərin sanitar-gigiyena normalarının və qaydalarının pozulması haqqında sanitar –karantin müfəttişliyinin qərarları, aktları | 5 il | —
 613. | Atmosfer havasının, su hövzələrinin, yaşayış məskənlərinin, təbii müalicə ocaqlarının, dəmir və avtomobil yollarının sanitar mühafizəsi haqqında materiallar | Daimi | —
 614. | Quru, dəniz və hava sərhədlərinin sanitar mühafizəsi, sərhədboyu rayonların sanitar vəziyyətinin yoxlanılması (müayinəsi) haqqında materiallar | Daimi | —
-615. | Peşələr üzrə (uçuş heyəti, yeraltı və sualtı işlər və s.) sanitar-profilaktika işləri və həkim nəzarəti məsələləri haqqında xülasələr, hesabatlar, arayışlar, analizlər barədə materiallar | Daimi¹ | — | 1. Tibb müəssisələri ilə yanaşı müvafiq müəssisələrin fondlarının tərkibində qəbul edilə bilər[^30]
+615. | Peşələr üzrə (uçuş heyəti, yeraltı və sualtı işlər və s.) sanitar-profilaktika işləri və həkim nəzarəti məsələləri haqqında xülasələr, hesabatlar, arayışlar, analizlər barədə materiallar | Daimi¹ | — | 1. Tibb müəssisələri ilə yanaşı müvafiq müəssisələrin fondlarının tərkibində qəbul edilə bilər[^1]
 616. | Əhaliyə göstərilən ürək-damar, onkoloji, cərrahiyyə, mamalıq-ginekoloji və digər xəstəliklər üzrə ixtisaslaşdırılmış müalicə-profilaktik yardımın yekunlarına aid materiallar (hesabatlar, məruzələr, izahlı arayışlar və s.) | Daimi | —
 617. | Müalicə-profilaktika və sanitariya-kurort təşkilatlarının yaradılması, təşkili və fəaliyyəti haqqında sənədlər (məruzələr, təhriri məruzələr, icmallar, məlumatlar, arayışlar, müayinə aktları) | 5 il EYK | 5 il
 618. | Müalicə - profilaktika yardımı və sanatoriya-kurort xidmətlərinin təşkili haqqında yazışma | 3 il | 3 il
@@ -1003,13 +1003,14 @@ b) digər sosial ödənişlər, müavinətlər və təqaüdlər üzrə işlər[^
 630. | İdarə və təşkilatların işçilərinin xəstələnmə səbəbləri haqqında hesabatlar, arayışlar | 10 il EYK | 10 il
 631. | Müvəqqəti iş qabiliyyətinin itirilməsinin ekspertizası və iş qabiliyyətini itirmə vərəqələrinin verilməsi qaydaları barədə yazışma | 5 il | 5 il
 632. | Tibbi-sosial ekspert komissiyalarının qərarları və onların qeydiyyatı kitabları, həkim məsləhət komissiyalarının rəyləri | 10 il¹ EYK | 10 il | 1. Xəstə tam reabilitasiya olunduqdan sonra
+632-1.[^3] | “İnsan orqan və toxumalarının donorluğu və transplantasiyası haqqında” Azərbaycan Respublikasının 2020-ci il 20 oktyabr tarixli 189-VIQ nömrəli Qanununun 25.3-cü maddəsinə uyğun olaraq, bioloji ölüm və beyin ölümü faktının müəyyən edilməsi barədə qərar | 15 il¹ EYK | 15 il¹ EYK | 1. Elmi-tədqiqat və klinik müalicə-profilaktika müəssisələrində profilaktikanın səmərəli metodlarının öyrənilməsi, diaqnostikası, o cümlədən səhiyyə tarixinin inkişafı üçün əhəmiyyəti olanlar-daimi
 633. | İş qabiliyyətini itirmə vərəqələri, onların düzgün doldurulması və verilməsinin yoxlanılması haqqında aktlar, hesabatlar, arayışlar, qeydiyyat jurnalları | 5 il | 5 il
 634. | Tibbi yardım məntəqələrində və poliklinikalarda xidmət göstərilən fəhlə və qulluqçuların sayı, xəstələnmələri haqqında birdəfəlik məlumatlar | 3 il | 3 il
 635. | Tibb kartoçkaları (xəstəlik tarixçələri): |  |  | 1. Elmi-tədqiqat və klinik müalicə-profilaktika müəssisələrində profilaktikanın səmərəli metodlarının öyrənilməsi, diaqnostikası, səhiyyə tarixinin inkişafı üçün əhəmiyyəti olan xəstəlik tarixçələri — daimi
 a) stasionar xəstələrin | 25 il¹ | 25 il
 b) ambulator xəstələrin | 5 il | 5 il
 c) tibbi-psixoterapiya üzrə | 50 il | 50 il
-636.[^31] | Uşaqların valideynləri, yaşayış yeri, sağlamlığı və əlilliyi barədə məlumatları əks etdirən sənədlər (şəxsi işlər, tibbi arayışlar, tibbi dəyişmə vərəqələri, fərdi uçot vərəqələri və s.)
+636.[^1] | Uşaqların valideynləri, yaşayış yeri, sağlamlığı və əlilliyi barədə məlumatları əks etdirən sənədlər (şəxsi işlər, tibbi arayışlar, tibbi dəyişmə vərəqələri, fərdi uçot vərəqələri və s.)
 a) doğum evlərində, internat və internat tipli təhsil müəssisələrində, uşaqlar üçün sosial xidmət müəssisələrində | 75 il “Y” | 75 il “Y”
 b) körpələr evi və uşaq bağçalarında | 5 il | 5 il
 637. | Uşaqların övladlığa yaxud qəyyumluğa götürülməsinə dair sənədlər (arayışlar, aktlar, müqavilələr, rəylər, qeydiyyat kitabları) | Daimi¹ | Daimi | 1. Müvafiq idarələrdə saxlanılır
@@ -1056,20 +1057,20 @@ c)yoluxucu xəstəliklərin | 15 il | 15 il
 674. | Əmək haqqı və mənzil haqqı barədə sənədlər (bildirişlər, surətlər, məlumatlar, hesablamalar, cədvəllər, arayışlar) | — | 3 il
 675. | Kirayənişinlərin şəxsi hesabları | — | 3 il¹ | 1. Yenisi ilə əvəz edilənədək
 7.4. Uşaqlarla aparılan sağlamlıq-tərbiyə işləri
-676. | İnternat və internat tipli təhsil müəssisələrinin, uşaqlar üçün sosial xidmət müəssisələrinin təşkili və fəaliyyəti barədə yazışma[^32] | 3 il | 3 il
-677. | İnternat və internat tipli təhsil müəssisələrinin, uşaqlar üçün sosial xidmət müəssisələrinin təchizatı barədə yazışma[^33] | 3 il | 3 il
+676. | İnternat və internat tipli təhsil müəssisələrinin, uşaqlar üçün sosial xidmət müəssisələrinin təşkili və fəaliyyəti barədə yazışma[^1] | 3 il | 3 il
+677. | İnternat və internat tipli təhsil müəssisələrinin, uşaqlar üçün sosial xidmət müəssisələrinin təchizatı barədə yazışma[^1] | 3 il | 3 il
 678. | Uşaqların qış tətili günlərində istirahətinin təşkili haqqında sənədlər (təhriri məruzələr, məlumatlar, arayışlar) | 3 il | 3 il
-679. | Uşaqlar üçün sosial xidmət müəssisələrində müalicə-profilaktiki və sağlamlıq işi barədə sənədlər (arayışlar, məlumatlar, rəylər, yazışma və s.)[^34] | 3 il | 3 il
-680. | İnternat, internat tipli təhsil müəssisələrində və uşaqlar üçün sosial xidmət müəssisələrində uşaqlara yer verilməsi haqqında sənədlər (planlar, təhriri məruzələr, ərizələr, göndəriş vərəqələri, yazışma)[^35] | 3 il | 3 il
-681. | İnternat və internat tipli təhsil müəssisələrinin, uşaqlar üçün sosial xidmət müəssisələrinin maliyyə-təsərrüfat fəaliyyətinin yoxlanılması haqqında sənədlər (aktlar, arayışlar, məruzələr və s.)[^36] | 5 il¹ | 5 il¹ | 1.Yoxlama başa çatdıqdan sonra
+679. | Uşaqlar üçün sosial xidmət müəssisələrində müalicə-profilaktiki və sağlamlıq işi barədə sənədlər (arayışlar, məlumatlar, rəylər, yazışma və s.)[^1] | 3 il | 3 il
+680. | İnternat, internat tipli təhsil müəssisələrində və uşaqlar üçün sosial xidmət müəssisələrində uşaqlara yer verilməsi haqqında sənədlər (planlar, təhriri məruzələr, ərizələr, göndəriş vərəqələri, yazışma)[^1] | 3 il | 3 il
+681. | İnternat və internat tipli təhsil müəssisələrinin, uşaqlar üçün sosial xidmət müəssisələrinin maliyyə-təsərrüfat fəaliyyətinin yoxlanılması haqqında sənədlər (aktlar, arayışlar, məruzələr və s.)[^1] | 5 il¹ | 5 il¹ | 1.Yoxlama başa çatdıqdan sonra
 682. | Valideyn iclaslarının və valideyn komitələri iclaslarının protokolları | — | 5 il
-683. | Uşaqlar üçün sosial xidmət müəssisələrində pedoqoji prosesin gedişi haqqında müşahidə kitabları [^37] | 3 il | 3 il
+683. | Uşaqlar üçün sosial xidmət müəssisələrində pedoqoji prosesin gedişi haqqında müşahidə kitabları [^1] | 3 il | 3 il
 684. | Uşaq bağçalarında və körpələr evində uşaqların hərəkəti (yerdəyişməsi) kitabları | — | 5 il¹ | 1. Kitab üzrə sonuncu qeydiyyat tarixindən sonra
 685. | Uşaq bağçalarında və körpələr evlərində uşaqların siyahıları | Yenisi ilə əvəz edilənədək | Yenisi ilə əvəz edilənədək
 686. | Sağlamlıq düşərgələrinə göndərilmiş uşaqların siyahıları | 1 il | 1 il
 687. | Uşaqları körpələr evlərinə və uşaq bağçalarına qəbul edərkən təqdim edilən sənədlər (doğum haqqında şəhadətnamələrin surətləri, tibbi arayışlar və analizlər, valideynlərin iş yerindən arayışlar) | — | 1 il¹ | 1. Uşaq xaric olandan sonra
-688.[^38] | Uşaqların uşaq müəssisələrinə göndərilməsi barədə göndəriş vərəqələri | — | 3 il
-689. | İnternat və internat tipli təhsil müəssisələrinə, uşaqlar üçün sosial xidmət müəssisələrinə, körpələr evi və uşaq bağçalarına daxil olan qida məhsullarının, pulun və digər avadanlıq və vasitələrin uçot cədvəlləri, menyu-tələbnamələr[^39] | 3 il | 3 il
+688.[^1] | Uşaqların uşaq müəssisələrinə göndərilməsi barədə göndəriş vərəqələri | — | 3 il
+689. | İnternat və internat tipli təhsil müəssisələrinə, uşaqlar üçün sosial xidmət müəssisələrinə, körpələr evi və uşaq bağçalarına daxil olan qida məhsullarının, pulun və digər avadanlıq və vasitələrin uçot cədvəlləri, menyu-tələbnamələr[^1] | 3 il | 3 il
 7.5. Vətəndaşların asudə vaxtının təşkili, mədəniyyət məsələləri
 690. | Vətəndaşlar arasında mədəni-kütləvi işlərin vəziyyəti haqqında sənədlər (məlumatlar, təhriri məruzələr, arayışlar):
 a) tərtib edildiyi yerdə | Daimi | 10 il
@@ -1413,7 +1414,7 @@ b) başqa qəzalar üzrə | 5 il | 5 il
 970. | Telefonların qoyulması və çıxarılması barədə ərizələr, müqavilələr | 3 il¹ | 3 il¹ | 1. Telefon qoyulduqdan və müqavilənin müddəti qurtardıqdan sonra
 971. | Telefonların, radio qurğularının qoyulması, yerinin dəyişdirilməsi telekomunikasiya xəttlərinin və rabitə şəbəkəsinin qorunması haqqında yazışma | 3 il | 3 il
 972. | Rabitə xidmətinin təşkili, istismarı və tarif qiymətləri haqqında mobil operatorlarla yazışma | 5 il | 5 il
-973. | Abunəçilərə mobil rabitə xidmətlərinin göstərilməsi, mobil vasitələrin, telefon nömrələrinin alqı-satqısı, istifadəsi və istismarı üzrə sənədlər (anket-ərizələr, abunəçi müqavilələri, aktlar, məlumatlar, yazışma və s.)[^40] | 10 il¹ | 10 il¹ | 1. Müqavilənin müddəti qurtardıqdan və yaxud ləğv edildikdən sonra
+973. | Abunəçilərə mobil rabitə xidmətlərinin göstərilməsi, mobil vasitələrin, telefon nömrələrinin alqı-satqısı, istifadəsi və istismarı üzrə sənədlər (anket-ərizələr, abunəçi müqavilələri, aktlar, məlumatlar, yazışma və s.)[^1] | 10 il¹ | 10 il¹ | 1. Müqavilənin müddəti qurtardıqdan və yaxud ləğv edildikdən sonra
 974. | Abunə kartoçkaları, abunə xətti haqqında məlumatların qeyd jurnalları | 1 il | 1 il
 975. | Abunəçilərin telefon şəbəkəsinə qoşulması haqqında raportlar | 1 il | 1 il
 976. | Rabitə vasitələrinin bütün növlərinə texniki baxış jurnalları, nəzarət vərəqələri | 6 ay | 6 ay
@@ -1548,7 +1549,7 @@ e) işin dayandırılması, yaxud yarıda saxlanılmasına görə istehsal üç�
 1072. | Konstruktor işlərinin və məmulatların nümunələrinə baxışın nəticələri üzrə komissiyanın protokolları və aktları | Daimi | —
 1073. | Məmulatların layihələrinin konstruktor işləmələri üzrə hesabatlar | Daimi¹ | — | 1. Layihə təsdiq ediləndən sonra işləyib hazırlayan təşkilatlarda
 1074. | Məmulatların eskiz-layihələrinin, texniki layihələrin əməli iş sənədlərinin hazırlanması haqqında sənədlər (sxemlər, qrafiklər, arayışlar və yazışma) | 3 il¹ | — | 1. Layihə təsdiq ediləndən sonra işləyib hazırlayan təşkilatlarda
-1075. | Texniki tələblərin texniki tapşırıqlara, dövlət standartlarına və sahə standartlarına uyğunluğu haqqında arayışlar[^41] | Daimi¹ | — | 1. Layihə təsdiq ediləndən sonra işləyib hazırlayan təşkilatlarda
+1075. | Texniki tələblərin texniki tapşırıqlara, dövlət standartlarına və sahə standartlarına uyğunluğu haqqında arayışlar[^1] | Daimi¹ | — | 1. Layihə təsdiq ediləndən sonra işləyib hazırlayan təşkilatlarda
 1076. | İstehsal üçün qəbul edilmiş tikililərə, məmulatlara, yığma nümunələrinə, cihazlara texniki və eskiz layihələrinin variantları | 10 il EYK | —
 1077. | Hesablama-mətn sənədləri, proqramlar, aktlar, protokollar:
 a) əsas istehsalın orijinal məmulatları üçün avadanlıqların, cihazların, taraların, alətlərin layihələşdirilməsi və seriya ilə buraxılmasının mənimsənilməsi üzrə | Daimi | 10 il
@@ -1987,7 +1988,7 @@ b) bölmələr üzrə | 10 il EYK | 10 il
 1395. | Zavoddaxili texniki-istehsalata dair tələblər | 10 il EYK | Lazım olanadək
 1396. | Məhsullara texniki sənədlərin hazırlanması və təsdiq edilməsi barədə protokollar | 10 il EYK | —
 1397. | Məmulatların sınaq nümunələrinin hazırlanması haqqında sənədlər (təkliflər, əsaslandırmalar, rəylər) | Daimi | 10 il
-1398. | Məmulatların (məhsulların) texniki reqlamentə və standarta uyğunluğunun yoxlanması haqqında hesabatlar, aktlar: [^42]
+1398. | Məmulatların (məhsulların) texniki reqlamentə və standarta uyğunluğunun yoxlanması haqqında hesabatlar, aktlar: [^1]
 a) əsas istehsal üzrə | Daimi | 10 il
 b) yardımçı istehsal üzrə | 10 il | 5 il
 1399. | Məmulatların və yığma hissələrin komplektləşdirilməsi haqqında sənədlər:
@@ -2198,7 +2199,7 @@ b) təsdiq edildiyi yerdə | 10 il | —
 1559. | Avadanlıqların, qurğuların və alətlərin təmir edilməsinə sifarişlər | 1 il | 1 il
 1560. | Yeni avadanlığın quraşdırılması, sınaq buraxılışı və istismara qəbul aktları | 1 il | 1 il
 1561. | Avadanlıqların istismarı və aşınmasını göstərən cədvəllər | Lazım olanadək | Lazım olanadək
-1562. | Avadanlıqların müvafiq texniki reqlamentlərə və standartlara uyğun olmasının uçot kitabları[^43] | 5 il | 5 il
+1562. | Avadanlıqların müvafiq texniki reqlamentlərə və standartlara uyğun olmasının uçot kitabları[^1] | 5 il | 5 il
 1563. | Yeyilmiş detal və avadanlıqları dəyişdirmək üçün lazım olan materiallara illik tələbat cizgiləri | 3 il | 3 il
 1564. | Müəssisələrin avadanlıqlarının ümumi siyahıları | 3 il | 3 il
 1565. | Avadanlıqların işlənməsinin normaları və hesablamaları | 5 il | 5 il
@@ -2300,7 +2301,7 @@ b) rüblük | 1 il | 1 il
 1649. | Avadanlıqların təmirdən sonra işə buraxılmasının uçot jurnalları | 3 il | 3 il
 1650. | Avadanlıqların əsaslı təmirinin təsdiq edilmiş titul siyahıları | 5 il | 5 il
 1651. | Avadanlıqların texniki vəziyyətinin növbə jurnalları | 3 il | 3 il
-5. Məhsulların keyfiyyəti, texniki nəzarət, texniki tənzimləmə və standartlaşdırma[^44]
+5. Məhsulların keyfiyyəti, texniki nəzarət, texniki tənzimləmə və standartlaşdırma[^1]
 5.1. Məhsulların keyfiyyəti və texniki nəzarət
 1652. | Texniki şərtlərin işlənib hazırlanması və təsdiq edilməsi üzrə müşavirələrin protokolları | 10 il EYK | —
 Məhsulların keyfiyyəti üzrə komissiyanın iclas protokolları:
@@ -2370,20 +2371,20 @@ b) başqa təşkilatlarda | 10 il | 10 il
 1708. | Metrologiya üzrə metodiki göstərişlər, tövsiyələr | Yenisi ilə əvəz edilənədək | Yenisi ilə əvəz edilənədək
 1709. | Metroloji hədlərin müzakirəsi və təsdiq edilməsi haqqında protokollar | Daimi | 10 il
 1710. | Metrologiya barədə yazışma | 3 il | —
-5.2. Texniki tənzimləmə və standartlaşdırma [^45]
-1711. [^46] | Standartların layihələrinin işlənib hazırlanmasına texniki tapşırıqlar | 5 il EYK | —
-1711-1. [^47] | Milli standartlaşdırma proqramları | Daimi | __
-1712. | Texniki reqlamentlərin, dövlət standartlarının və texniki şərtlərin layihələri, onlar üzrə rəylər, təkliflər və yazışma: [^48]
+5.2. Texniki tənzimləmə və standartlaşdırma [^1]
+1711. [^1] | Standartların layihələrinin işlənib hazırlanmasına texniki tapşırıqlar | 5 il EYK | —
+1711-1. [^1] | Milli standartlaşdırma proqramları | Daimi | __
+1712. | Texniki reqlamentlərin, dövlət standartlarının və texniki şərtlərin layihələri, onlar üzrə rəylər, təkliflər və yazışma: [^1]
 a) tərtib edildiyi yerdə | 10 il EYK | —
 c) rəy yazmaq üçün göndərilən yerlərdə d) | Lazım olanadək | Lazım olanadək
-1713. | Qəbul edilmiş texniki reqlamentlər, dövlət standartları və ilkin dövlət standartları: [^49]
+1713. | Qəbul edilmiş texniki reqlamentlər, dövlət standartları və ilkin dövlət standartları: [^1]
 a) qəbul edildiyi yerdə | Daimi | —
 b) başqa təşkilatlarda | Yenisi ilə əvəz edilənədək | Yenisi ilə əvəz edilənədək
-1714. [^50] | Təsdiq olunmuş sahə standartları:
+1714. [^1] | Təsdiq olunmuş sahə standartları:
 a) təsdiq edildiyi yerdə (əsilləri ) | Daimi | —
 b) rəhbərlik və məlumat üçün göndərilənlər | Yenisi ilə əvəz edilənədək | Yenisi ilə əvəz edilənədək
 1715. | Məhsulların keyfiyyətinin yaxşılaşdırılması üzrə müəssisələrin standartlar kompleksi | Yenisi ilə əvəz edilənədək | Yenisi ilə əvəz edilənədək
-1716. | Qəbul edilmiş texniki şərtlər: [^51]
+1716. | Qəbul edilmiş texniki şərtlər: [^1]
 a) qəbul edildiyi yerdə | Daimi | Daimi
 b) rəhbərlik və məlumat üçün göndərilənlər | Yenisi ilə əvəz edilənədək | Yenisi ilə əvəz edilənədək
 1717. | Təsdiq edilmiş əmtəə nişanları və onların siyahıları:
@@ -2392,30 +2393,30 @@ b) məlumat üçün göndərilənlər | Yenisi ilə əvəz edilənədək | Yenis
 1718. | Əmtəə nişanlarının hazırlanması, qeydiyyatı, uçotu və təsdiq edilməsi barədə yazışma | 3 il | 3 il
 1719. | Qeydə alınmış əmtəə nişanlarının və xidmət nişanlarının nömrə kartotekaları | Daimi | —
 1720. | Beynəlxalq standartların kataloqları və onlara aid rəylər | Lazım olanadək | Lazım olanadək
-1721. | Texniki reqlamentlərin və standartların tətbiq edilməsi üzrə tədbirlər planı[^52] | Daimi | 10 il
+1721. | Texniki reqlamentlərin və standartların tətbiq edilməsi üzrə tədbirlər planı[^1] | Daimi | 10 il
 1722. | Standartlaşdırma planlarının formalaşdırılması üzrə yazışma | 3 il | 3 il
 1723. | Texniki reqlamentlərin və standartların istehsalatda tətbiq edilməsi üzrə hesabatlar:
 a) tərtib edildiyi yerdə | Daimi | 10 il
 b) başqa təşkilatlarda | Lazım olanadək | Lazım olanadək
-1724. | Texniki reqlamentlərin, standartların və texniki şərtlərin tətbiqi barədə yazışma[^53] | 5 il | 5 il
+1724. | Texniki reqlamentlərin, standartların və texniki şərtlərin tətbiqi barədə yazışma[^1] | 5 il | 5 il
 1725. | Dövlət standartlarının müəyyən olunması və təqdim edilməsi barədə yazışma | 5 il | 5 il
 1726. | Texniki reqlamentlərin və standartların işlənib hazırlanması barədə yazışma | 10 il | —
-1727. | Texniki reqlamentlərə, dövlət standartlarına və texniki şərtlərə riayət edilməsinin yoxlanılması barədə yazışma[^54] | 3 il | 3 il
+1727. | Texniki reqlamentlərə, dövlət standartlarına və texniki şərtlərə riayət edilməsinin yoxlanılması barədə yazışma[^1] | 3 il | 3 il
 1728. | Standartlaşdırma və metrologiya üzrə işlərin yerinə yetirilməsi barədə müqavilələr | 5 il¹ | — | 1. Müqavilənin müddəti qurtardıqdan sonra
-1729. | Sahə standartlarının, müəssisə standartlarının, texniki şərtlərin qeydiyyat kitabları[^55] | Daimi | —
+1729. | Sahə standartlarının, müəssisə standartlarının, texniki şərtlərin qeydiyyat kitabları[^1] | Daimi | —
 1730. | İdarəçilik sisteminin unifikasiyası və standartlaşdırılması barədə yazışma | 5 il EYK | 5 il
 1731. | Cihazların, avadanlıqların və alətlərin eyniləşdirilməsi, tipləşdirilməsi barədə yazışma | 5 il | —
-1732. | Mallara (xidmətlərə, işlərə) və proseslərə dair kataloq vərəqələri[^56] | Lazım olanadək | Lazım olanadək
-1733. | Texniki reqlamentlərə və dövlət standartlarına riayət edilməsinə nəzarətin təşkili üzrə sənədlər (yoxlama aktları, rəylər, protokollar, yazışma) [^57] | 5 il¹ | 5 il | 1. Müvafiq qərar icra olunduqdan sonra
-1734. | Malın (xidmətin, işin), onunla əlaqəli prosesin (o cümlədən idarəetmə sisteminin), istehsal metodunun təsnifatının hazırlanması və tətbiqi barədə yazışma[^58] | 5 il | —
+1732. | Mallara (xidmətlərə, işlərə) və proseslərə dair kataloq vərəqələri[^1] | Lazım olanadək | Lazım olanadək
+1733. | Texniki reqlamentlərə və dövlət standartlarına riayət edilməsinə nəzarətin təşkili üzrə sənədlər (yoxlama aktları, rəylər, protokollar, yazışma) [^1] | 5 il¹ | 5 il | 1. Müvafiq qərar icra olunduqdan sonra
+1734. | Malın (xidmətin, işin), onunla əlaqəli prosesin (o cümlədən idarəetmə sisteminin), istehsal metodunun təsnifatının hazırlanması və tətbiqi barədə yazışma[^1] | 5 il | —
 1735. | Hissələrin etalon nümunələrinin və hazır məmulatların təsdiq edilməsi aktları:
 a) təsdiq edildiyi yerdə | Daimi | —
 b) rəhbərlik üçün göndərilənlər | Lazım olanadək | Lazım olanadək
 1736. | Etalonlaşdırma barədə yazışma | 3 il | 3 il
-1737. | Texniki reqlamentlərin və dövlət standartların tətbiqinə dair sənədlər (protokollar, aktlar, hesabatlar, arayışlar) [^59] | 5 il¹ EYK | 5 il¹ | 1. Yenisi ilə əvəz edildikdən, yaxud texniki reqlamentlərdə, dövlət standartlarında dəyişiklik edildikdən sonra[^60]
+1737. | Texniki reqlamentlərin və dövlət standartların tətbiqinə dair sənədlər (protokollar, aktlar, hesabatlar, arayışlar) [^1] | 5 il¹ EYK | 5 il¹ | 1. Yenisi ilə əvəz edildikdən, yaxud texniki reqlamentlərdə, dövlət standartlarında dəyişiklik edildikdən sonra[^1]
 1738. | Maddi ehtiyatların normalaşdırılması və qənaəti haqqında arayışlar, məruzələr | 10 il | 10 il
-1739. | Qüvvədə olan sahə standartlarına və texniki şərtlərə yenidən baxılması, yeni sahə standartlarının və texniki şərtlərin tətbiqi barədə yazışma[^61] | 3 il | 3 il
-1739-1. [^62] | Texniki şərtlərdən üçüncü şəxslərin istifadəsi üçün texniki şərt sahibinin razılığını bildirən müvafiq müqavilələr və onların qeydiyyat kitabları | 5 il¹ | 5 il | 1. Müqavilənin müddəti qurtardıqdan sonra
+1739. | Qüvvədə olan sahə standartlarına və texniki şərtlərə yenidən baxılması, yeni sahə standartlarının və texniki şərtlərin tətbiqi barədə yazışma[^1] | 3 il | 3 il
+1739-1. [^1] | Texniki şərtlərdən üçüncü şəxslərin istifadəsi üçün texniki şərt sahibinin razılığını bildirən müvafiq müqavilələr və onların qeydiyyat kitabları | 5 il¹ | 5 il | 1. Müqavilənin müddəti qurtardıqdan sonra
 1739-2. | Texniki reqlamentlərin tələblərinə uyğunluğun qiymətləndirməsi ilə bağlı tərtib edilmiş sənədlər | Daimi | 10 il
 6. Ətraf mühitin mühafizəsi
 6.1. Təşkilati məsələlər
@@ -2666,64 +2667,5 @@ b) doğum evlərində və uşaq müəssisələrində | 50 il «Y» | 50 il «Y»
 [62] 3 iyun 2020-ci il tarixli 5 nömrəli Azərbaycan Respublikası Milli Arxiv İdarəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202006030005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 iyun 2020-ci il) ilə “Dövlət orqanlarının, idarə, müəssisə və təşkilatların fəaliyyəti nəticəsində yaranan sənədlərin saxlanma müddətləri göstərilməklə nümunəvi Siyahısı”na yeni məzmunda 1739-1-ci və 1739-2-ci bəndlər əlavə edilmişdir.
 
 [^1]: (note text missing in the source)
-[^2]: (note text missing in the source)
-[^3]: (note text missing in the source)
-[^4]: (note text missing in the source)
-[^5]: (note text missing in the source)
-[^6]: (note text missing in the source)
-[^7]: (note text missing in the source)
-[^8]: (note text missing in the source)
-[^9]: (note text missing in the source)
-[^10]: (note text missing in the source)
-[^11]: (note text missing in the source)
-[^12]: (note text missing in the source)
-[^13]: (note text missing in the source)
-[^14]: (note text missing in the source)
-[^15]: (note text missing in the source)
-[^16]: (note text missing in the source)
-[^17]: (note text missing in the source)
-[^18]: (note text missing in the source)
-[^19]: (note text missing in the source)
-[^20]: (note text missing in the source)
-[^21]: (note text missing in the source)
-[^22]: (note text missing in the source)
-[^23]: (note text missing in the source)
-[^24]: (note text missing in the source)
-[^25]: (note text missing in the source)
-[^26]: (note text missing in the source)
-[^27]: (note text missing in the source)
-[^28]: (note text missing in the source)
-[^29]: (note text missing in the source)
-[^30]: (note text missing in the source)
-[^31]: (note text missing in the source)
-[^32]: (note text missing in the source)
-[^33]: (note text missing in the source)
-[^34]: (note text missing in the source)
-[^35]: (note text missing in the source)
-[^36]: (note text missing in the source)
-[^37]: (note text missing in the source)
-[^38]: (note text missing in the source)
-[^39]: (note text missing in the source)
-[^40]: (note text missing in the source)
-[^41]: (note text missing in the source)
-[^42]: (note text missing in the source)
-[^43]: (note text missing in the source)
-[^44]: (note text missing in the source)
-[^45]: (note text missing in the source)
-[^46]: (note text missing in the source)
-[^47]: (note text missing in the source)
-[^48]: (note text missing in the source)
-[^49]: (note text missing in the source)
-[^50]: (note text missing in the source)
-[^51]: (note text missing in the source)
-[^52]: (note text missing in the source)
-[^53]: (note text missing in the source)
-[^54]: (note text missing in the source)
-[^55]: (note text missing in the source)
-[^56]: (note text missing in the source)
-[^57]: (note text missing in the source)
-[^58]: (note text missing in the source)
-[^59]: (note text missing in the source)
-[^60]: (note text missing in the source)
-[^61]: (note text missing in the source)
-[^62]: (note text missing in the source)
+[^2]: 5 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası Milli Arxiv İdarəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104050003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2021-ci il) ilə “Dövlət orqanlarının, idarə, müəssisə və təşkilatların fəaliyyəti nəticəsində yaranan sənədlərin saxlanma müddətləri göstərilməklə nümunəvi Siyahısı”nda 584-cü bəndin 2-ci sütununda “Azərbaycanın Milli Qəhrəmanı” sözlərindən əvvəl “Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adının və” sözləri əlavə edilmişdir.
+[^3]: 5 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası Milli Arxiv İdarəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104050003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2021-ci il) ilə “Dövlət orqanlarının, idarə, müəssisə və təşkilatların fəaliyyəti nəticəsində yaranan sənədlərin saxlanma müddətləri göstərilməklə nümunəvi Siyahısı”na yeni məzmunda 632-1-ci bənd əlavə edilmişdir.
