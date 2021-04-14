@@ -15,20 +15,20 @@ Bakı şəhəri, 10 yanvar 2020-ci il
 2. Əsas anlayışlar
 2.1. Bu Sənəddə istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. sığortaolunan – sağlamlığı icbari qaydada sığortalanmış fiziki şəxs;
-2.1.2. ilkin səhiyyə xidməti - əhali arasında geniş yayılmış və ixtisaslaşdırılmış yardım tələb etməyən vəziyyətlərin və xəstəliklərin diaqnostikası və müalicəsi, tibbi profilaktik tədbirlərin həyata keçirilməsi, ana və uşaqların sağlamlığının mühafizəsi, tibbi-sanitar maarifləndirmə işinin aparılmasından ibarət tibbi yardım növü;
+2.1.2. ilkin tibbi-sanitariya yardımı - əhali arasında geniş yayılmış və ixtisaslaşdırılmış yardım tələb etməyən vəziyyətlərin və xəstəliklərin diaqnostikası və müalicəsi, tibbi profilaktik tədbirlərin həyata keçirilməsi, ana və uşaqların sağlamlığının mühafizəsi, tibbi-sanitar maarifləndirmə işinin aparılmasından ibarət tibbi yardım növü;[^1]
 2.1.3. təcili və təxirəsalınmaz tibbi xidmət - tibb müəssisəsindən kənar, o cümlədən ambulator və stasionar şəraitdə təcili və təxirəsalınmaz tibbi müdaxilə tələb olunan hallarda (qəfləti kəskin hallar, xroniki xəstəliklərin kəskinləşməsi, zədələnmə və zərərçəkənin həyatı üçün təhlükə yaranan hallarda) göstərilən tibbi yardım növü;
 2.1.4. ixtisaslaşdırılmış ambulator tibbi xidmət - tibb müəssisəsində tibbi müşahidə və müalicə tələb olunmayan hallarda xəstəliklərin və sağlamlıqla bağlı problemlərin aradan qaldırılması üçün ixtisaslı həkim tərəfindən göstərilən tibbi yardım növü;
 2.1.5. stasionar tibbi xidmət – terapevtik və cərrahi növlərdən ibarət olmaqla, xəstəliklərin və sağlamlıqla bağlı problemlərin aradan qaldırılması üçün tibb müəssisəsində tibbi müşahidə və müalicə tələb olunan hallarda tibb müəssisələrində ixtisaslı həkim tərəfindən göstərilən tibbi yardım növü;
 2.1.6. tibbi göstəriş – “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 34-cü maddəsində nəzərdə tutulmuş standartlara uyğun zəruri diaqnostik və müalicə tədbirlərinin həyata keçirilməsi üçün əsas olan patoloji prosesin xüsusiyyətləri, lokalizasiyası, inkişafı və onunla bağlı baş verən pozuntular;
 2.1.7. göndəriş vərəqəsi – tibb müəssisəsində sığortaolunana tələb olunan tibbi xidmətlərin göstərilməsi mümkün olmadığı təqdirdə, həmin tibb müəssisəsinin bu xidmətləri göstərmək imkanına malik olan digər tibb müəssisəsinə yazılı göstərişi.
 3. Tibbi xidmətlərin siyahısı və tibbi xidmətlərin tarifləri
-3.1. Xidmətlər Zərfinə daxil olan tibbi xidmətlər təcili və təxirəsalınmaz tibbi yardım, ilkin səhiyyə xidməti, ixtisaslaşdırılmış ambulator yardım, stasionar tibbi yardım növlərini əhatə edir.
+3.1. Xidmətlər Zərfinə daxil olan tibbi xidmətlər təcili və təxirəsalınmaz tibbi yardım, ilkin tibbi-sanitariya yardımı, ixtisaslaşdırılmış ambulator yardım, stasionar tibbi yardım növlərini əhatə edir.
 3.2. Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tibbi xidmətlərin tarifləri bu Sənədin əlavəsinə uyğun olaraq müəyyən edilir.
-4. İlkin səhiyyə xidmətinin göstərilməsinin şərtləri
-4.1. İlkin səhiyyə xidməti Qanunun 15-15.2-ci maddəsi ilə müəyyən edilmiş qaydada ilkin səhiyyə xidməti üzrə tibbi xidmət göstərən dövlət tibb müəssisəsinə təhkim olunmuş şəxslərə göstərilir.
-4.2. Ailə həkimi (sahə-terapevti, sahə-pediatrı) ilkin səhiyyə xidmətini ambulator qəbul və evdə xidmət (çağırışlar və fəal gedişlər) vasitəsilə həyata keçirir.
-4.3. İlkin səhiyyə xidməti çərçivəsində evdə xidmət ailə həkimi və (və ya) onunla birgə çalışan orta tibb işçisi tərəfindən dövlət tibb müəssisəsinə təhkim olunmuş şəxsin bilavasitə yaşayış ünvanında həyata keçirilir.
-4.4. İlkin səhiyyə xidməti üzrə sığorta ödənişi dövlət tibb müəssisəsinə təhkim olunmuş şəxslərin sayına əsasən ödənilir.
+4. İlkin tibbi-sanitariya yardımının göstərilməsinin şərtləri
+4.1. İlkin tibbi-sanitariya yardımı Qanunun 15-15.2-ci maddəsi ilə müəyyən edilmiş qaydada ilkin tibbi-sanitariya yardımı üzrə tibbi xidmət göstərən dövlət tibb müəssisəsinə təhkim olunmuş şəxslərə göstərilir.
+4.2. Ailə həkimi (sahə-terapevti, sahə-pediatrı) ilkin tibbi-sanitariya yardımını ambulator qəbul və evdə xidmət (çağırışlar və fəal gedişlər) vasitəsilə həyata keçirir.
+4.3. İlkin tibbi-sanitariya yardımı çərçivəsində evdə xidmət ailə həkimi və (və ya) onunla birgə çalışan orta tibb işçisi tərəfindən dövlət tibb müəssisəsinə təhkim olunmuş şəxsin bilavasitə yaşayış ünvanında həyata keçirilir.
+4.4. İlkin tibbi-sanitariya yardımı üzrə sığorta ödənişi dövlət tibb müəssisəsinə təhkim olunmuş şəxslərin sayına əsasən ödənilir.
 5. Təcili və təxirəsalınmaz tibbi xidmətin göstərilməsi şərtləri
 5.1. Təcili və təxirəsalınmaz tibbi xidmət çərçivəsində ambulans xidmətinin maliyyələşdirilməsi müvafiq tibb müəssisəsinin xidmət göstərdiyi ərazi vahidlərində yaşayan əhalinin (yaşayış yeri və ya olduğu yer üzrə qeydiyyatda olan şəxslərin) adambaşı sayına görə həyata keçirilir.
 5.2. Ambulator və ya stasionar şəraitdə göstərilən təcili və təxirəsalınmaz tibbi xidmət bu Sənədin əlavəsində göstərilmiş müvafiq tariflərə uyğun olaraq İcbari Tibbi Sığorta üzrə Dövlət Agentliyi ilə müqavilə bağlamış tibb müəssisəsinə həmin müqavilədə qeyd olunmuş həcmdə ödənilir.
@@ -89,12 +89,12 @@ Bakı şəhəri, 10 yanvar 2020-ci il
 11.1.2. instrumental diaqnostik və laborator müayinələr üçün göndəriş verildiyi tarixdən 14 (on dörd) gündən gec olmayaraq;
 11.1.3. koxlear implant sisteminin və oynaqdaxili endoprotezlərin yerləşdirilməsi istisna olmaqla, planlı stasionar tibbi yardım üçün sığortaolunana göndəriş verildiyi tarixdən 20 (iyirmi) gündən gec olmayaraq.
 11.2. Təcili və təxirəsalınmaz hallarda, sığortaolunana tibbi yardım tibbi göstərişə əsasən dərhal göstərilir.
- |  |  | "İcbari tibbi sığorta üzrə Xidmətlər Zərfi"nə Əlavə
+ |  |  | “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə
 XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ
 SIRA №-si | Xəstəliklərin beynəlxalq təsnifatinin9-cu baxışı (XBT- 09)/ 10-cu baxışı (XBT-10) üzrə prosedur/xəstəlik kodu | Tibbi xidmətin adi | Qeyd | Tibbi xidmətin tarifi *
 1 | 2 | 2 | 4 | 5
 XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ
-1.1. İLKİN SƏHİYYƏ XİDMƏTİ ÜZRƏ
+1.1. İLKİN TİBBİ-SANİTARİYA YARDIMI ÜZRƏ[^2]
 1.1.1 | Tətbiq edilmir | Təsdiq edilmiş müayinə cədvəlinə əsasən uşaqların icbari dispanserizasiyasının aparılması və müayinə zamanı ehtiyac yaranarsa, müvafiq həkim-mütəxəssisə əlavə müayinə-müalicəüçün göndərişlərin verilməsi |  | Hər təhkim olunmuş şəxsə görə illik 16 manat
 1.1.2 | Tətbiq edilmir | 18 yaşdan yuxarı əhalinin müraciəti əsasında profilaktik tibbimüayinələrin aparılması
 1.1.3 | Tətbiq edilmir | Milli Peyvənd Təqviminə əsasən immunizasiya tədbirlərininaparılması
@@ -112,7 +112,7 @@ XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİF
 1.1.15 | Tətbiq edilmir | Uşaq əhalisinin ağız boşluğu sağlamlığına dair mütəmadi müayinəsi və ağız boşluğu sağlamlığına aid sanitar-gigiyenikvərdişlərin öyrədilməsi, mütəmadi məsləhətlərin verilməsi
 1.1.16 | Tətbiq edilmir | Sağlam həyat tərzi, yenidoğulmuşlara qulluq və ana südü ilə qidalanma, uşaq və yeniyetmələrin sağlam qidalanmasına dairməsləhətlərin verilməsi və əhali arasında sanitar maarifi işi
 1.1.17 | Tətbiq edilmir | Tütün, narkotik vasitələr və onların prekursorları, alkoqolluiçkilərin zərəri haqqında əhali arasında sanitar maarifi işi
-1.1.18 | Tətbiq edilmir | İlkin səhiyyə müəssisəsinə müraciət etmiş şəxslərə ilkin psixoloji yardım
+1.1.18 | Tətbiq edilmir | İlkin tibbi-sanitariya yardımı göstərən tibb müəssisəsinə müraciət etmiş şəxslərə ilkin psixoloji yardım[^3]
 1.1.19 | Tətbiq edilmir | Arterial təzyiqin ölçülməsi, nəbzin sayılması
 1.1.20 | Tətbiq edilmir | Qanın ümumi analizi üçün qan nümunəsinin alınması
 1.1.21 | Tətbiq edilmir | Sidiyin ümumi analizi üçün sidik nümunəsinin alınması
@@ -5127,3 +5127,10 @@ SIRA №-si | QEYD | Qeydin açıqlanması
 12* | *Dr | Ambulator tibbi xidmətin göstərilməsi zamanı istifadə edilən dərman
 ** Təcili və təxirəsalınmaz tibbi xidmət (ambulans) üzrə göstərilən xidmətin ümumi həcmi və sığorta ödənişinin ümumi məbləği "Tibbi sığorta haqqqında" Azərbaycan Respublikasının 15-19-cu maddəsinə uyğun olaraq bağlanılan müqavilənin şərtlərinə əsasən müəyyənləşdirilir.
 * "Özəl tibb fəaliyyəti haqqında"Qanuna uyğun olaraq özəl tibb müəssisələri tərəfindən daha aşağı tariflərin tətbiq edilməsi barədə razılıq əldə edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 aprel 2021-ci il, № 76)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”ndə 2.1.2-ci yarımbənddə, 3.1-ci bənddə, 4-cü hissənin adında, 4.1-ci bənddə (hər iki halda) və 4.2-4.4-cü bəndlərdə ismin müvafiq hallarında “səhiyyə xidməti” sözləri ismin müvafiq hallarında “tibbi-sanitariya yardımı” sözləri ilə əvəz edilmişdir.
+[^2]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ” üzrə 1.1-ci bənddə “SƏHİYYƏ XİDMƏTİ” sözləri “TİBBİ-SANİTARİYA YARDIMI” sözləri ilə əvəz edilmişdir.
+[^3]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ” üzrə 1.1.18-ci yarımbənddə “səhiyyə” sözü “tibbi-sanitariya yardımı göstərən tibb” sözləri ilə əvəz edilmişdir.

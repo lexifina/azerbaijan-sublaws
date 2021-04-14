@@ -45,7 +45,7 @@ ____________________________________________________________________________
 2.4.7. həyata keçirilmiş sığorta əməliyyatlarına dair sənədləri, habelə belə əməliyyatlar üzrə elektron daşıyıcılarda olan məlumatları müvafiq hüquq münasibətlərinə xitam verildikdən sonra ən azı 5 (beş) il müddətində saxlamaq.
 3. Tibbi xidmətlərin göstərilməsinin şərtləri
 3.1. Tibb müəssisəsi tərəfindən göstərilən tibbi xidmətlərə görə sığorta ödənişləri Qanunun tələblərinə uyğun olaraq həyata keçirilir.
-3.2. Xidmətlər zərfində nəzərdə tutulmuş ilkin səhiyyə xidməti üzrə sığorta ödənişi Qanunun 15-15.2-ci maddəsinə əsasən ilkin səhiyyə xidməti göstərən tibb müəssisəsinə təhkim olunmuş şəxslərin sayına uyğun ödənilir.
+3.2. Xidmətlər zərfində nəzərdə tutulmuş ilkin tibbi-sanitariya yardımı üzrə sığorta ödənişi Qanunun 15-15.2-ci maddəsinə əsasən ilkin tibbi-sanitariya yardımı göstərən tibb müəssisəsinə təhkim olunmuş şəxslərin sayına uyğun ödənilir.[^1]
 3.3. Təcili və təxirəsalınmaz tibbi xidmət göstərən tibb müəssisələri tərəfindən göstərilən tibbi xidmətlərə görə sığorta ödənişinin verilməsi qaydası Müqaviləyə əlavələr edilmək yolu ilə Tərəflər arasında razılaşdırılır. Şəxsə təcili və təxirəsalınmaz hallarda tibb müəssisəsi tərəfindən göstərilən tibbi yardım “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 33-cü maddəsinə əsasən həyata keçirilir.
 4. Sığorta ödənişlərinin həyata keçirilməsi şərtləri
 4.1. Tibb müəssisələri Agentlik tərəfindən sığorta ödənişinin həyata keçirilməsi üzrə göstərilmiş tibbi xidmətlər barədə bu Müqavilənin 4.6-cı bəndində nəzərdə tutulmuş qaydada Agentliyə elektron hesabat təqdim edirlər.
@@ -54,7 +54,7 @@ ____________________________________________________________________________
 4.4. Ekspertiza nəticəsində aşkar olunmuş uyğunsuzluqlar və nöqsanlar aradan qaldırıldıqdan sonra tibb müəssisəsi tərəfindən yekun hesabat hazırlanır və tibb müəssisəsi rəhbərinin gücləndirilmiş elektron imzası ilə yenidən təsdiq olunur. Yekun elektron hesabat üzrə tibb müəssisəsi tərəfindən sığorta ödənişinin həyata keçirilməsi üçün akt hazırlanaraq Agentliyə təqdim edilir.
 4.5. Aktın Agentliyə təqdim edildiyi gündən etibarən 5 (beş) iş günü müddətində sığorta ödənişi Agentlik tərəfindən həyata keçirilir.
 4.6. Elektron hesabatın və aktın forması və təqdim edilməsi müddətləri Müqaviləyə əlavələr edilməsi yolu ilə Tərəflər arasında razılaşdırılır.
-4.7. İlkin səhiyyə xidmətləri göstərən tibb müəssisəsi tərəfindən göstərilən tibbi xidmətlərə görə sığorta ödənişi tibb müəssisəsinə təhkim olunmuş əhali sayına əsasən hər ayın ilk 5 (beş) iş günü müddətində bank hesabına köçürülməklə həyata keçirilir.
+4.7. İlkin tibbi-sanitariya yardımı göstərən tibb müəssisəsi tərəfindən göstərilən tibbi xidmətlərə görə sığorta ödənişi tibb müəssisəsinə təhkim olunmuş əhali sayına əsasən hər ayın ilk 5 (beş) iş günü müddətində bank hesabına köçürülməklə həyata keçirilir.[^2]
 5. Müqavilənin müddəti və Müqaviləyə xitam verilməsi şərtləri
 5.1. Müqavilə hər iki Tərəf tərəfindən imzalandığı gündən qüvvəyə minir.
 5.2. Müqaviləyə aşağıdakı hallarda xitam verilir:
@@ -81,3 +81,9 @@ ____________________________________________________________________________
 9.4. Qanunvericiliyə və bu Müqavilənin şərtlərinə zidd olmamaq şərtilə Müqavilədə dəyişiklik edilə bilər. Müqavilədə dəyişiklik edilməsinə yalnız Tərəflərin qarşılıqlı razılığına əsasən yol verilir və hər iki Tərəfin imzası və möhürü ilə rəsmiləşdirilir. Həmin dəyişiklik Müqavilənin ayrılmaz tərkib hissəsi hesab olunur.
 10. Tərəflərin hüquqi ünvanları və bank rekvizitləri
 İcbari Tibbi Sığorta üzrə Dövlət Agеntliyi Hüquqi ünvanı _____________________ VÖEN _____________________________ Bank rekvizitləri____________________ Səlahiyyətli şəxsin__________________ (vəzifəsi, adı, soyadı və atasının adı) İmzası _________ M.Y. | _________________________________ (tibb müəssisəsinin adı) Hüquqi ünvanı ___________________ VÖEN ___________________________ Bank rekvizitləri___________________ Səlahiyyətli şəxsin__________________ (vəzifəsi, adı, soyadı və atasının adı) İmzası _________ M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 aprel 2021-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 395)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi xidmətlərin göstərilməsi haqqında Müqavilə”nin Nümunəvi forması”nın 3.2-ci bəndində hər iki halda “səhiyyə xidməti” sözləri “tibbi-sanitariya yardımı” sözləri ilə əvəz edilmişdir.
+[^2]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi xidmətlərin göstərilməsi haqqında Müqavilə”nin Nümunəvi forması”nın 4.7-ci bəndində “səhiyyə xidmətləri” sözləri “tibbi-sanitariya yardımı” sözləri ilə əvəz edilmişdir.
