@@ -50,8 +50,8 @@ QAYDALARI
 3.1. Markalanmalı malların istehsal binasının hüdudlarından kənara çıxarılması, idxalı və ya təqdim edilməsinə aşağıdakı şərtlərə əməl edildiyi hallarda yol verilir:
 3.1.1. həmin malların istehsalı, idxalı və ya satışı bunun üçün lisenziyası olan vergi ödəyiciləri tərəfindən həyata keçirildikdə;[^1]
 3.1.2. həmin malları təqdim edən şəxs tərəfindən malların dəyərinin nağdsız qaydada ödənilməklə əldə edilməsini təsdiq edən sənədlər mövcud olduqda (istehsalçılar tərəfindən həmin malların təqdim edilməsi halları istisna olmaqla);
-3.1.3. həmin malın təqdim edilməsi (fiziki şəxslərin fərdi istehlakının ödənilməsi məqsədi ilə pərakəndə ticarət və iaşə obyektlərində təqdim edilmə halları istisna olmaqla) ciddi hesabat blankı ilə rəsmiləşdirildikdə (istehsalçılar tərəfindən həmçinin elektron vergi hesab-fakturası ilə).
-3.2. Markalanmalı malların (pərakəndə satış istisna olmaqla) satılması və satış məqsədi ilə alınması zamanı həmin malların dəyərinin nağd qaydada ödənilməsinə yol verilmir.[^2]
+3.1.3. həmin malın təqdim edilməsi (fiziki şəxslərin fərdi istehlakının ödənilməsi məqsədi ilə pərakəndə ticarət və iaşə obyektlərində təqdim edilmə halları istisna olmaqla) ciddi hesabat blankı ilə rəsmiləşdirildikdə (istehsalçılar tərəfindən həmçinin elektron qaimə-faktura ilə). [^2]
+3.2. Markalanmalı malların (pərakəndə satış istisna olmaqla) satılması və satış məqsədi ilə alınması zamanı həmin malların dəyərinin nağd qaydada ödənilməsinə yol verilmir.[^3]
 3.3. Markalanmalı malları istehsal edən, idxal edən, satan və alan (fərdi istehlakının ödənilməsi məqsədi ilə alan fiziki şəxslər istisna olmaqla) şəxslər həmin malların əldə edilməsini təsdiq edən müvafiq sənədləri bu sahədə nəzarəti həyata keçirən Azərbaycan Respublikası Vergilər Nazirliyinin əməkdaşlarına onların tələbi ilə təqdim etməlidirlər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 avqust 2016-cı il tarixli 1022 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 8, maddə 1383)
@@ -60,5 +60,6 @@ QAYDALARI
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 noyabr 2016-cı il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.1-ci yarımbənd ləğv edilmişdir.
-[^2]: 16 avqust 2016-cı il tarixli 1022 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndinə “tütün” sözündən əvvəl “pivənin və” sözləri əlavə edilmişdir.
+[^2]: 19 aprel 2021-ci il tarixli 1318 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı “Aksiz markası ilə markalanmalı olan malların Azərbaycan Respublikasının ərazisində dövriyyəsinin tənzimlənməsi Qaydaları”nın 3.1.3-cü yarımbəndində “elektron vergi hesab-fakturası” sözləri “elektron qaimə-faktura” sözləri ilə əvəz edilmişdir.
+[^3]: 16 avqust 2016-cı il tarixli 1022 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndinə “tütün” sözündən əvvəl “pivənin və” sözləri əlavə edilmişdir.
     23 dekabr 2016-cı il tarixli 1172 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aksiz markası ilə markalanmalı olan malların Azərbaycan Respublikasının ərazisində dövriyyəsinin tənzimlənməsi Qaydaları”nın 3.2-ci bəndində “(pivənin və tütün məmulatlarının pərakəndə satışı istisna olmaqla)” sözləri “(pərakəndə satış istisna olmaqla)” sözləri ilə əvəz edilmişdir.
