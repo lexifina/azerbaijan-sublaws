@@ -1,17 +1,17 @@
-“Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi , hesabat dövrləri və dərc edilməsi Qaydaları”nın təsdiq edilməsi haqqında[^1]
+“Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12.1-ci maddəsinə əsasən və Azərbaycan Respublikası Maliyyə Nazirliyinin aidiyyəti orqanlarla razılaşdırılmış təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi , hesabat dövrləri və dərc edilməsi Qaydaları” təsdiq edilsin (əlavə olunur).
+1. “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 27 may 2010-cu il
 № 97
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli, 97 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi , hesabat dövrləri və dərc edilməsi
+Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi
 QAYDALARI[^2]
 1. Ümumi müddəalar
 1.1. Bu Qaydalar “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununa əsasən hazırlanmışdır və kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi , hesabat dövrləri və dərc edilməsi qaydalarını müəyyən edir.
-1.2. Bu Qaydalar kredit təşkilatları, mikro və kiçik sahibkarlıq subyektləri istisna olmaqla, kommersiya təşkilatlarına (bundan sonra — kommersiya təşkilatları) şamil edilir. [^3]
+1.2. Bu Qaydalar kredit təşkilatları, mikro və kiçik sahibkarlıq subyektləri istisna olmaqla, kommersiya təşkilatlarına (bundan sonra – kommersiya təşkilatları) şamil edilir.[^3]
 1.3. İctimai əhəmiyyətli qurumlar illik maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını Maliyyə Hesabatlarının Beynəlxalq Standartlarına uyğun şəkildə tərtib edirlər.
 1.4. Kommersiya təşkilatları illik maliyyə hesabatlarını və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını Maliyyə Hesabatlarının Beynəlxalq Standartlarına və ya Kiçik və Orta Sahibkarlıq Subyektləri üçün Maliyyə Hesabatlarının Beynəlxalq Standartlarına uyğun tərtib edirlər. [^4]
 2. İllik maliyyə hesabatlarının tərkibi[^5]
@@ -49,11 +49,13 @@ QAYDALARI[^2]
 4. 21 oktyabr 2016-cı il tarixli 417 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 oktyabr 2016-cı il, № 233, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 10, maddə 1734)
 5. 3 fevral 2017-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 fevral 2017-ci il, № 27, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 281)
 6. 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 sentyabr 2018-ci il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1938)
+7. 20 aprel 2021-ci il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 aprel 2021-ci il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 406)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 sentyabr 2012-ci il tarixli 191 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adından və 1-ci hissədən “, hesabat dövrləri” sözləri çıxarılmışdır.
 [^2]: 6 sentyabr 2012-ci il tarixli 191 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adından və 1.1-ci bənddən “, hesabat dövrləri” sözləri çıxarılmışdır.
 [^3]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nın 1.2-ci bəndə “kredit təşkilatları” sözlərindən sonra “, mikro” sözü əlavə edilmişdir.
+    20 aprel 2021-ci il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nın 1.2-ci bəndindən “və kiçik” sözləri çıxarılmışdır.
 [^4]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”nın 1.4-cü bəndində “Kommersiya Təşkilatları üçün Milli Mühasibat Uçotu Standartlarına” sözləri “Kiçik və Orta Sahibkarlıq Subyektləri üçün Maliyyə Hesabatlarının Beynəlxalq Standartlarına” sözləri ilə əvəz edilmişdir.
 [^5]: 21 oktyabr 2016-cı il tarixli 417 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2. İllik maliyyə hesabatlarının tərkibi” hissə yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
