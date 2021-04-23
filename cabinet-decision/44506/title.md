@@ -140,11 +140,11 @@ burada:
 Vdər - mövcud vergi dərəcəsi;
 İ - proqnoz ili üçün istehlakın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər;
-3.1.9.2. yaşayış, qeyri-yaşayış və torpaq sahələrinin təqdim edilməsi nəzərə alınmaqla, əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+3.1.9.2. fiziki şəxslər tərəfindən yaşayış, qeyri-yaşayış və torpaq sahələrinin təqdim edilməsi nəzərə alınmaqla, əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:[^1]
 * * *
 növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
 burada:
-- vergi güzəşti tətbiq olunan yaşayış, qeyri-yaşayış və torpaq sahəsi;
+- vergi güzəşti tətbiq olunan fiziki şəxslərə məxsus yaşayış, qeyri-yaşayış və torpaq sahəsi;[^2]
 - vergitutma obyektinin hər kvadratmetri üçün nəzərdə tutulan vergi məbləği;
 - tətbiq olunan zona əmsalı;
 - tətbiq olunan yüksəldici əmsal;
@@ -226,3 +226,9 @@ Vergi və gömrük güzəştləri üzrə müraciət forması
 9. | Güzəştin müddəti
 10. | Hesablanmış güzəştin (vergi, gömrük rüsumu) cəmi məbləği
 11. | Dövlət büdcəsinə itkinin və ya əlavə gəlirin proqnozu
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2021-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 410)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nın 3.1.9.2-ci yarımbəndinin birinci abzasına “yaşayış,” sözündən əvvəl “fiziki şəxslər tərəfindən” sözləri əlavə edilmişdir.
+[^2]: 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nın 3.1.9.2-ci yarımbəndinin altıncı abzasına “yaşayış,” sözündən əvvəl “fiziki şəxslərə məxsus” sözləri əlavə edilmişdir.
