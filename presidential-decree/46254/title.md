@@ -36,7 +36,7 @@ siyahısı
 8. “Azərsu” Açıq Səhmdar Cəmiyyəti
 9. “Azərişıq” Açıq Səhmdar Cəmiyyəti
 10. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti
-11. “Azərkosmos” Açıq Səhmdar Cəmiyyəti
+11. “Azərkosmos” Açıq Səhmdar Cəmiyyəti[^1]
 12. “Azərbaycan Beynəlxalq Bankı” Açıq Səhmdar Cəmiyyəti
 13. “Azər-Türk Bank” Açıq Səhmdar Cəmiyyəti
 14. “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyəti
@@ -47,10 +47,12 @@ siyahısı
 16.3. “Azerbaijan International Telecom” (AzInTelecom)” Məhdud Məsuliyyətli Cəmiyyəti
 16.4. “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti
 16.5. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti
-16-1. Bakı Nəqliyyat Agentliyinin tabeliyindəki “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti[^1]
+16-1. Bakı Nəqliyyat Agentliyinin tabeliyindəki “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti[^2]
 17. Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 26 yanvar 2021-ci il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 1, maddə 29)
+2. 27 aprel 2021-ci il tarixli 1324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 28 aprel 2021-ci il, № 88, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 329)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”na yeni məzmunda 16-1-ci hissə əlavə edilmişdir.
+[^1]: 27 aprel 2021-ci il tarixli 1324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 11-ci hissəsi və 16.2 – 16.5-ci bəndləri ləğv edilmişdir.
+[^2]: 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”na yeni məzmunda 16-1-ci hissə əlavə edilmişdir.
