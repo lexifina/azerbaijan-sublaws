@@ -278,7 +278,7 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 57. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti | 02/2023-03/2023
 58. | Bakı Şəhər İcra Hakimiyyəti | 02/2023-03/2023
 59. | Azərbaycan Respublikasının Ədliyyə Nazirliyi | 04/2023-05/2023
-60. | Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondu | 04/2023-05/2023
+60. | Azərbaycan Respublikasının Medianın İnkişafı Agentliyi[^2] | 04/2023-05/2023
 61. | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi | 04/2023-05/2023
 62. | “Bakı Metropoliteni” QSC | 04/2023-05/2023
 63. | Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi | 06/2023-07/2023
@@ -292,14 +292,14 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 71. | Bərdə Rаyоn İcrа Hаkimiyyəti | 08/2023-09/2023
 72. | Azərbaycan Akkreditasiya Mərkəzi | 08/2023-09/2023
 73. | Patent və Əmtəə Nişanlarının Ekspertizası Mərkəzi | 10/2023-11/2023
-74. | Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi[^2] | 10/2023-11/2023
+74. | Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi[^3] | 10/2023-11/2023
 75. | Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondu | 10/2023-11/2023
 76. | “Azərbaycan Dəmir Yolları” QSC | 10/2023-11/2023
 77. | Azərbaycan Respublikasının Prezidenti yanında Dövlət İdarəçilik Akademiyası | 10/2023-11/2023
 78. | Bakı Dövlət Universiteti | 12/2023-01/2024
 79. | Azərbaycan Dövlət İqtisad Universiteti | 12/2023-01/2024
 80. | Azərbaycan Dillər Universiteti | 12/2023-01/2024
-81. | “Aqrolizinq” ASC | 12/2023-01/2024
+81. | “Aqroservis” ASC[^4] | 12/2023-01/2024
 82. | “Azəristiliktəchizat” ASC | 02/2024-03/2024
 83. | Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondu | 02/2024-03/2024
 84. | “Azərişıq” ASC | 02/2024-03/2024
@@ -307,11 +307,16 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 86. | “Аzərbаycаn Bеynəlхаlq Bаnkı” ASC | 04/2024-05/2024
 87. | “Аzər-Türk Bаnk” ASC | 04/2024-05/2024
 88. | “Аqrаrkrеdit” QSC | 06/2024-07/2024
+89. | Qarabağ Dirçəliş Fondu[^5]
 Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və aparılması üçün informasiya sistemlərinin və ehtiyatlarının həcmini və zaman planlamalarını hər növbəti təqvim ili üçün operatorla birgə hazırlayacaqdır və bunun əsasında tələb olunan vəsait barədə operatordan alınmış təklifləri hər növbəti ilin dövlət büdcəsində nəzərə alınması üçün hökumətə təqdim edəcəkdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 fevral 2021-ci il, № 40)
-2. 26 aprel 2021-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89)
+1. 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 fevral 2021-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 203)
+2. 26 aprel 2021-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 416)
+3. 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 418)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 aprel 2021-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 28-ci sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik” sözləri “Azərbaycan Respublikasının Minatəmizləmə Agentliyi” sözləri ilə əvəz edilmişdir.
-[^2]: 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 74-cü sətrinin “Dövlət qurumunun adı” sütununda “Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi” sözləri “Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 60-cı sətrində “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondu” sözləri “Azərbaycan Respublikasının Medianın İnkişafı Agentliyi” sözləri ilə əvəz edilmişdir.
+[^3]: 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 74-cü sətrinin “Dövlət qurumunun adı” sütununda “Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi” sözləri “Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^4]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 81-ci sətrinin “Dövlət qurumunun adı” sütununda “Aqrolizinq” sözü “Aqroservis” sözü ilə əvəz edilmişdir.
+[^5]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 89-cu sətir əlavə edilmişdir.
