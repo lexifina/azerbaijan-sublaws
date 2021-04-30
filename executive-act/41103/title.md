@@ -1827,7 +1827,7 @@ Maliyyə Hesabatının bölməsi/ bvbvvsi | Hesabın №-si | Tövsiyə olunan s
 74.15.1.5.4. tanınan qiymətdən düşmə zərərləri;
 74.15.1.5.5. hesabat verən təşkilatın xarici fəaliyyətinin təqdimat valyutasına keçməsi daxil olmaqla, maliyyə hesabatlarının əməliyyat valyutasından təqdimat valyutasına yenidən hesablanması nəticəsində yaranan xalis məzənnə fərqləri.
 74.15.2. Torpaq, tikili və avadanlıqların hər bir sinfi üçün maliyyə hesabatlarında əlavə olaraq həmçinin aşağıdakılar açıqlanmalıdır:
-74.15.2.1. mülkiyyət hüquqları məhdud olan aktivlərin mövcud olması və onların balans dəyərləri və həmçinin öhdəliklər üzrə təminat şəklində girov qoyulan torpaq, tikili və avadanlıqlara aid aktivlərin balans dəyərləri;
+74.15.2.1. mülkiyyət hüquqları məhdud olan aktivlərin mövcud olması və onların balans dəyərləri və həmçinin öhdəliklər üzrə təminat şəklində girov (ipoteka) qoyulan torpaq, tikili və avadanlıqlara aid aktivlərin balans dəyərləri;[^2]
 74.15.2.2. torpaq, tikili və avadanlıqların inşası müddəti ərzində onların balans dəyərində tanınan məsrəflərin həcmi;
 74.15.2.3. torpaq, tikili və avadanlıqların əldə edilməsi üzrə müqavilə öhdəliklərinin həcmi;
 74.15.2.4. Maliyyə fəaliyyətinin nəticələri haqqında hesabata daxil edilmiş qiymətdən düşmüş, itirilmiş və ya imtina edilmiş Torpaq, tikili və avadanlıqlar obyektləri üzrə üçüncü tərəflərdən əldə olunmuş kompensasiyanın məbləği.
@@ -2072,6 +2072,8 @@ Rəhbər
 Baş mühasib | “___”__________20____ il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 oktyabr 2019-cu il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201910170011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2019-cu il)
+2. 24 aprel 2021-ci il tarixli Q-09 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104240009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 aprel 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 oktyabr 2019-cu il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201910170011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2019-cu il) ilə “İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən mühasibat uçotunun aparılması qaydaları”nın 10.72-ci bəndindən “texniki” sözü çıxarılmışdır.
+[^2]: 24 aprel 2021-ci il tarixli Q-09 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104240009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 aprel 2021-ci il) ilə “İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən mühasibat uçotunun aparılması qaydaları”nın 74.15.2.1-ci yarımbəndində “girov” sözündən sonra “(ipoteka)” sözü əlavə edilmişdir.

@@ -1,0 +1,10 @@
+AZƏRBAYCAN RESPUBLİKASI MALİYYƏ NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ Q-09
+Bakı şəhəri 24 aprel 2021-ci il
+“İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən mühasibat uçotunun aparılması qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 2018-ci il 25 dekabr tarixli Q-13 nömrəli Qərarında dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyi haqqında Əsasnamə”nin 7.11-ci bəndini və 21-ci hissəsini rəhbər tutaraq, “Azərbaycan Respublikasının Meşə Məcəlləsində, Azərbaycan Respublikasının Torpaq Məcəlləsində, Azərbaycan Respublikasının Mülki Məcəlləsində, “Torpaq islahatı haqqında”, “Torpaq bazarı haqqında”, “Bələdiyyə torpaqlarının idarə edilməsi haqqında”, “Dövlət rüsumu haqqında”, “Daşınmaz əmlakın dövlət reyestri haqqında” və “Torpaqların dövlət ehtiyacları üçün alınması haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 20 noyabr tarixli 198-VIQD nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 30 dekabr 2020-ci il tarixli 725s nömrəli Sərəncamının icrasını təmin etmək məqsədilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 2018-ci il 25 dekabr tarixli Q-13 nömrəli Qərarı ilə təsdiq edilmiş “İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən mühasibat uçotunun aparılması qaydaları”nın 74.15.2.1-ci yarımbəndində “girov” sözündən sonra “(ipoteka)” sözü əlavə edilsin:
+2. Nazirliyin aparatının Uçot siyasəti şöbəsinə tapşırılsın ki, bu qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
+Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Samir Şərifov
