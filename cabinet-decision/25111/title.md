@@ -137,9 +137,9 @@ Q A Y D A S I
 10.1. Aviasiya təhlükəsizliyinin keyfiyyətinə nəzarət tədbirlərini həyata keçirən personala hər hansı bir nəzarət tədbirinə dair hüququn verilməsi zamanı cinayət məsuliyyətinə cəlb edilmə halları da daxil olmaqla, həmin şəxsin şəxsiyyətinin və əmək fəaliyyətinin araşdırılması məqsədi ilə anket məlumatlarının toplanılması və yoxlanılması həyata keçirilir.
 10.2. Şəxsə dair məlumatların toplanılması və yoxlanılması NRYTN yanında DMAA-nın sorğusu əsasında həyata keçirilir.
 10.3. Anket məlumatlarının yoxlanılması üçün aşağıdakılar nəzərdə tutulur:
-10.3.1. şəxsiyyəti təsdiq edən sənədlərin yoxlanılması yolu ilə namizədin şəxsiyyətinin müəyyən edilməsi;
+10.3.1. müvafiq sənədlərin yoxlanılması yolu ilə namizədin şəxsiyyətinin müəyyən edilməsi;[^2]
 10.3.2. cinayət məsuliyyətinə cəlb olunması barədə məlumatların yoxlanılması;
-10.3.3. ən azı son 5 (beş) il müddətində əmək fəaliyyəti, təhsili və yaxud digər fəaliyyəti barədə məlumatların yoxlanılması.
+10.3.3. ən azı son 5 (beş) il müddətində əvvəlki əmək fəaliyyəti, təhsili və yaxud digər fəaliyyəti barədə məlumatların yoxlanılması.[^3]
 10.4. Anket məlumatlarının yoxlanılması namizədin keyfiyyətə nəzarət tədbirlərinə cəlb olunmasına və Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən olunmuş qaydada məxfi məlumatlarla işləməyə buraxılış verilməsinə qədər başa çatdırılmalıdır.
 11. Yoxlamaların aparılmasına cəlb edilən şəxslərin (auditorların) iş prinsipi
 11.1. Yoxlamaların aparılmasına cəlb edilən şəxs aşağıdakılara diqqət yetirməlidir:
@@ -179,6 +179,9 @@ Q A Y D A S I
 13.7. Bu Qaydada nəzərdə tutulan müddəalar fərdi məlumatların və dövlət sirrinin mühafizəsi ilə bağlı Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə uyğun həyata keçirilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 yanvar 2019-cu il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 164)
+2. 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 396)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2019-cu il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 2.1-ci bəndində “Dövlət Mülki Aviasiya Administrasiyası (bundan sonra – DMAA)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – NRYTN yanında DMAA)” sözləri ilə, 2.4-cü, 6.1-ci (birinci cümləsində), 7.1-ci (birinci və ikinci cümlələrində), 7.3-cü, 10.2-ci, 13.2-ci, 13.4-cü, 13.5-ci və 13.6-cı (birinci cümləsində) bəndlərində və 12.1.1-ci yarımbəndində ismin müvafiq hallarında “DMAA” abreviaturası ismin müvafiq hallarında “NRYTN yanında DMAA” sözləri ilə əvəz edil edilmişdir.
+[^2]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.1-ci yarımbəndində “şəxsiyyəti təsdiq edən” sözləri “müvafiq” sözü ilə əvəz edilmişdir.
+[^3]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.3-cü yarımbəndinə “əmək” sözündən əvvəl “əvvəlki” sözü əlavə edilmişdir.

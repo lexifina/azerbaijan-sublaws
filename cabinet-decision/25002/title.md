@@ -17,16 +17,18 @@ QAYDALARI
 2.1.2. baxış üçün xüsusi texniki vasitələrdən (avadanlıqlardan);
 2.1.3. perimetr boyunca siqnalizasiyadan, mühafizə siqnalizasiyasından və qapalı videomüşahidə sistemlərindən;
 2.1.4. torpaq və ya qumdan hazırlanmış müdafiə sığınacaqlarından.
-2.2. Hər bir hava limanı Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – Agentlik) sertifikatlaşdırdığı və Azərbaycan Respublikasının dövlət standartlarına uyğun olan aşağıdakı xüsusi texniki vasitələrlə (avadanlıqlarla) təchiz edilir:[^1]
-2.2.1. stasionar rentgen-televizor intraskopu - əl yükünün, baqajın və yükün daxili tutumuna monitorun ekranında kölgəli görünüş yaratmaqla təhlükəsizlik baxımından nəzarət olunması üçün;
-2.2.2. daşınan intraskop - hava gəmisinin bortunda və hava limanının nəzarət olunan zonalarında tanınmayan predmetlərin, məmulatların, qurğuların açılmadan və yeri dəyişilmədən identifikasiyası üçün;
+2.2. Hər bir hava limanı aşağıdakı xüsusi texniki vasitələrlə (avadanlıqlarla) təchiz edilir:[^1]
+2.2.1. stasionar rentgen avadanlığı - əl yükünün, baqajın və yükün daxili tutumuna monitorun ekranında kölgəli görünüş yaratmaqla təhlükəsizlik baxımından nəzarət olunması üçün;[^2]
+2.2.2. daşınan rentgen avadanlığı - hava gəmisinin bortunda və hava limanının nəzarət olunan zonalarında tanınmayan predmetlərin, məmulatların, qurğuların açılmadan və yeri dəyişilmədən identifikasiyası üçün;[^3]
 2.2.3. stasionar (tağlı) metalaxtaran - insanın bədənində və geyimində metal, odlu və soyuq silahların aşkarlanması üçün;
 2.2.4. portativ (əl) metalaxtaran - stasionar metalaxtaranlarla qeydə alınmış metal əşyaların aşkar edilməsi məqsədi ilə təkrar baxış üçün, həmçinin stasionar metalaxtaranlar olmayan məntəqələrdə hava gəmisinin bortunda və trapın yanında sərnişinlərə baxış üçün;
 2.2.5. skaner portalı - insan bədənində gizlədilmiş əşyaların aşkar edilməsi üçün avadanlıq;
-2.2.6. telefon abunəçi nömrəsinin fiksasiya edilməsi üçün aparat - anonim telefon informasiyasının müəllifinin müəyyən edilməsi məqsəd ilə istifadə edilir;[^2]
+2.2.6. telefon abunəçi nömrəsinin fiksasiya edilməsi üçün aparat - anonim telefon informasiyasının müəllifinin müəyyən edilməsi məqsəd ilə istifadə edilir;[^4]
 2.2.7. partlayıcı maddələrin (mayelər daxil olmaqla) və qurğuların aşkarlanması üçün qurğu və detektor;
 2.2.8. partlayıcı maddələrin buxarını aşkarlayan qurğu və detektor;
-2.2.9. aviasiya təhlükəsizliyi sahəsində istifadəsinə Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən olunmuş qaydada icazə verilən beynəlxalq və yerli tələblərə cavab verən digər avadanlıqlar.
+2.2.8-1. mayelərin, aerozolların və qazların aşkarlanması üçün qurğular;
+2.2.8-2. kompüter tomoqrafiyası – rentgenoloji müayinə üsulu ilə obyektin daxili quruluşunu müəyyənetmə vasitəsi;[^5]
+2.2.9. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi (bundan sonra – NRYTN yanında DMAA) ilə razılaşdırmaqla, digər avadanlıq.[^6]
 2.3. Xüsusi texniki vasitələr onların ölçü parametrlərinə və istismar şərtlərinə (temperatur, rütubətlilik) cavab verən otaqlarda (baxış məntəqələrində) yerləşdirilir.
 2.4. Mülki aviasiyanın təhlükəsizliyinin təmin edilməsi üçün texniki vasitələrin və avadanlıqların daim işlək vəziyyətdə saxlanılması üçün onların istismarı aviasiya təhlükəsizliyi xidmətinin sertifikatlaşdırılmış personalı tərəfindən həyata keçirilir.
 2.5. Texniki vasitələrə və avadanlıqlara texniki xidmət xüsusi texniki bölmələrin sertifikatlaşdırılmış personalı tərəfindən göstərilir.
@@ -41,7 +43,7 @@ QAYDALARI
 2.8. Hava limanının və aviamüəssisələrin aviasiya təhlükəsizliyi proqramlarında xüsusi texniki vasitələrə texniki xidmət və onların təmiri üzrə qrafiklər və həmin texniki vasitələrin yoxlanmasının dövriliyi haqqında məlumatlar əks olunur.
 2.9. Partlayıcı maddələrin aşkarlanması üçün avadanlıqlara texniki xidmət NRYTN yanında DMAA tərəfindən müəyyən edilmiş qaydada sınaq nümunələrindən və ya qurğulardan istifadə etməklə, onların işçi göstəricilərinin müntəzəm ölçülməsi yolu ilə həyata keçirilir.
 2.10. Təsdiq edilmiş sınaq nümunələrindən istifadə etməklə avadanlıqların dövri yoxlanılması NRYTN yanında DMAA-nin müəyyən etdiyi qaydada həyata keçirilir.
-2.11. Stasionar (tağlı) metalaxtaranların sınaq nəticələri həmin detektorun istifadə edildiyi müddət ərzində hava limanında saxlanılır və bu nəticələr qeydiyyata alındıqdan sonra NRYTN yanında DMAA-yə təqdim edilir.
+2.11. Stasionar (tağlı) metalaxtaranların sınaq nəticələri həmin detektorun istifadə edildiyi müddət ərzində hava limanında saxlanılır və NRYTN yanında DMAA-nın tələbinə əsasən təqdim edilir.[^7]
 2.12. Hava limanlarının təhlükəsizliyinin təmin edilməsi üçün texniki vasitələr və avadanlıqlarla təchizatı aviasiya təhlükəsizliyi xidmətinin təqdimatı əsasında hava limanları tərəfindən həyata keçirilir.
 2.13. Hava limanlarında baxış keçirilməsi və mühafizə üzrə xüsusi texniki vasitələrin istismarı üzrə təlimatlar NRYTN yanında DMAA tərəfindən təsdiq olunur.
 3. Aviasiya təhlükəsizliyinin təminatı sahəsində istifadə edilən xüsusi texniki vasitələrə dair tələblər
@@ -55,8 +57,9 @@ QAYDALARI
 4. Texniki təhlükəsizliyə və sağlamlığın qorunmasına dair tələblər
 4.1. Rentgen qurğularından istifadə qüvvədə olan qanunvericiliyə uyğun olaraq tətbiq edilir.
 4.2. Operatorların və yaxında olan personalların təhlükəsizliyinin təmin edilməsi üçün ionlaşdırılmış şüalanmanın yol verilən səviyyəsinin müəyyən edilmiş norması dəqiq göstərilir və ona riayət edilməsinə nəzarət edilir.
-5. Kombinə edilmiş sınaq nümunəsindən istifadə etməklə dövri yoxlamalar
-5.1. Kombinə edilmiş sınaq nümunəsindən (“STP”) istifadə etməklə baxış keçirilməsi məqsədi ilə tətbiq edilən rentgen avadanlıqlarının dövri yoxlanması, Dövlət Proqramı çərçivəsində daimi əsaslarla tətbiq edilən rentgen avadanlıqlarının işçi xarakteristikasının yoxlanması üçün nəzərdə tutulmuşdur.
+5. Kombinə edilmiş sınaq nümunəsindən istifadə etməklə ümumi yoxlamalar[^8]
+5.1. Kombinə edilmiş sınaq nümunəsindən (“STP”) istifadə etməklə baxış keçirilməsi məqsədi ilə tətbiq edilən rentgen avadanlıqlarının ümumi yoxlanması, Dövlət Proqramı çərçivəsində daimi əsaslarla tətbiq edilən rentgen avadanlıqlarının işçi xarakteristikasının yoxlanması üçün nəzərdə tutulmuşdur.
+5.1-1. Kombinə edilmiş sınaq nümunəsindən istifadə etməklə rentgen avadanlıqlarının ümumi yoxlanılması NRYTN yanında DMAA-nın müəyyən etdiyi qaydada həyata keçirilir, onların yoxlanılmasının dövriliyi isə aeroportun aviasiya xidmətləri tərəfindən müəyyən edilir.[^9]
 5.2. Kombinə edilmiş sınaq nümunəsi istismar edilən avadanlıqların görüntülərinin lazımi səviyyədə olmasını və tələb edilən qaydada işləməsinin təmin etdiyini müəyyənləşdirmək üçün gündəlik keçirilən vaxtaşırı dövri sınaq üçün nəzərdə tutulmuş vasitə qismində istifadə edilir.
 5.3. Kombinə edilmiş sınaq nümunəsi operator tərəfindən əl yükünə və baqaja baxış üçün istifadə edilən rentgen sistemlərinin xarakteristikasının beynəlxalq standartlara uyğun olub-olmamasını təyin edir.
 5.4. Kombinə edilmiş sınaq nümunələrindən istifadə zamanı əldə edilən nəticələr nəzərə alınır və sınağın məlumat cədvəlində qeyd edilir.
@@ -71,4 +74,17 @@ QAYDALARI
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2019-cu il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.2-ci bəndində “Dövlət Mülki Aviasiya Administrasiyasının (bundan sonra – DMAA)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – Agentlik)” sözləri ilə, 2.9-cu, 2.10-cu, 2.11-ci, 2.13-cü və 3.7-ci bəndlərində ismin müvafiq hallarında “DMAA” abreviaturası ismin müvafiq hallarında “NRYTN yanında DMAA” sözləri ilə əvəz edilmişdir.
-[^2]: 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.2.6-cı yarımbəndində “abonent” sözü “abunəçi” sözü ilə əvəz edilmişdir.
+    12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.2-ci bəndinin birinci abzası yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.2. Hər bir hava limanı Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – Agentlik) sertifikatlaşdırdığı və Azərbaycan Respublikasının dövlət standartlarına uyğun olan aşağıdakı xüsusi texniki vasitələrlə (avadanlıqlarla) təchiz edilir:
+[^2]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.2.1-ci yarımbəndində “-televizor intraskopu” sözləri “avadanlığı” sözü ilə əvəz edilmişdir.
+[^3]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.2.2-ci yarımbəndində “intraskop” sözü “rentgen avadanlığı” sözləri ilə əvəz edilmişdir.
+[^4]: 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.2.6-cı yarımbəndində “abonent” sözü “abunəçi” sözü ilə əvəz edilmişdir.
+[^5]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”na yeni məzmunda 2.2.8-1-ci və 2.2.8-2-ci yarımbəndlər əlavə edilmişdir.
+[^6]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.2.5-ci və 2.2.9-cu yarımbəndləri yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.2.5. skaner portalı - insan bədənində gizlədilmiş əşyaların aşkar edilməsi üçün avadanlıq;
+    2.2.9. aviasiya təhlükəsizliyi sahəsində istifadəsinə Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən olunmuş qaydada icazə verilən beynəlxalq və yerli tələblərə cavab verən digər avadanlıqlar.
+[^7]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.11-ci bəndində “bu nəticələr qeydiyyata alındıqdan sonra NRYTN yanında DMAA-ya” sözləri “NRYTN yanında DMAA-nın tələbinə əsasən” sözləri ilə əvəz edilmişdir.
+[^8]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 5-ci hissəsinin adında və 5.1-ci bəndində “dövri” sözü “ümumi” sözü ilə əvəz edilmişdir.
+[^9]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”na yeni məzmunda 5.1-1-ci bənd əlavə edilmişdir.
