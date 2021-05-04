@@ -1,6 +1,6 @@
 “Narkoloji yardımın dövlət büdcəsinin vəsaiti hesabına həyata keçirilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-“Narkoloji xidmət və nəzarət haqqında” Azərbaycan Respublika-sının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2012-ci il 7 mart tarixli 313-IVQD nömrəli Qanununun tətbiqi və “Narkoloji xidmət və nəzarət haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 17 sentyabr tarixli 581 nömrəli Fərmanında dəyişikliklər edil-məsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 25 aprel tarixli 614 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti QƏRARA ALIR:
+“Narkoloji xidmət və nəzarət haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2012-ci il 7 mart tarixli 313-IVQD nömrəli Qanununun tətbiqi və “Narkoloji xidmət və nəzarət haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 17 sentyabr tarixli 581 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 25 aprel tarixli 614 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Narkoloji yardımın dövlət büdcəsinin vəsaiti hesabına həyata keçirilməsi Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
@@ -30,7 +30,9 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 fevral 2020-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 2, maddə 211)
 2. 30 noyabr 2020-ci il tarixli 467 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1410)
+3. 3 may 2021-ci il tarixli 126 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 may 2021-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 505)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkoloji yardımın dövlət büdcəsinin vəsaiti hesabına həyata keçirilməsi Qaydası”nın 2.1.6-cı yarımbəndində “sosial-psixoloji reabilitasiya” sözləri “psixoloji reabilitasiya və psixoloji korreksiya” sözləri ilə əvəz edilmişdir.
 [^2]: 30 noyabr 2020-ci il tarixli 467 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkoloji yardımın dövlət büdcəsinin vəsaiti hesabına həyata keçirilməsi Qaydası”nın 3.3-cü bəndindən “və onun yerli orqanları” sözləri çıxarılmışdır.
+    3 may 2021-ci il tarixli 126 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı “Narkoloji yardımın dövlət büdcəsinin vəsaiti hesabına həyata keçirilməsi Qaydası”nın 3.3-cü bəndindən “pulsuz” sözü çıxarılmışdır.

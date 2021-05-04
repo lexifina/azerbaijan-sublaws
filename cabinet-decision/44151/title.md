@@ -15,7 +15,7 @@ Bakı şəhəri, 10 yanvar 2020-ci il
 2. Əsas anlayışlar
 2.1. Bu Sənəddə istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. sığortaolunan – sağlamlığı icbari qaydada sığortalanmış fiziki şəxs;
-2.1.2. ilkin tibbi-sanitariya yardımı - əhali arasında geniş yayılmış və ixtisaslaşdırılmış yardım tələb etməyən vəziyyətlərin və xəstəliklərin diaqnostikası və müalicəsi, tibbi profilaktik tədbirlərin həyata keçirilməsi, ana və uşaqların sağlamlığının mühafizəsi, tibbi-sanitar maarifləndirmə işinin aparılmasından ibarət tibbi yardım növü;[^1]
+2.1.2. ilkin tibbi-sanitariya yardımı - əhali arasında geniş yayılmış və ixtisaslaşdırılmış yardım tələb etməyən halların və xəstəliklərin diaqnostikası və müalicəsi, tibbi profilaktik tədbirlərin həyata keçirilməsi, ana və uşaqların sağlamlığının mühafizəsi, tibbi-sanitar maarifləndirmə işinin aparılmasından ibarət tibbi yardım növü;[^1]
 2.1.3. təcili və təxirəsalınmaz tibbi xidmət - tibb müəssisəsindən kənar, o cümlədən ambulator və stasionar şəraitdə təcili və təxirəsalınmaz tibbi müdaxilə tələb olunan hallarda (qəfləti kəskin hallar, xroniki xəstəliklərin kəskinləşməsi, zədələnmə və zərərçəkənin həyatı üçün təhlükə yaranan hallarda) göstərilən tibbi yardım növü;
 2.1.4. ixtisaslaşdırılmış ambulator tibbi xidmət - tibb müəssisəsində tibbi müşahidə və müalicə tələb olunmayan hallarda xəstəliklərin və sağlamlıqla bağlı problemlərin aradan qaldırılması üçün ixtisaslı həkim tərəfindən göstərilən tibbi yardım növü;
 2.1.5. stasionar tibbi xidmət – terapevtik və cərrahi növlərdən ibarət olmaqla, xəstəliklərin və sağlamlıqla bağlı problemlərin aradan qaldırılması üçün tibb müəssisəsində tibbi müşahidə və müalicə tələb olunan hallarda tibb müəssisələrində ixtisaslı həkim tərəfindən göstərilən tibbi yardım növü;
@@ -5128,9 +5128,11 @@ SIRA №-si | QEYD | Qeydin açıqlanması
 ** Təcili və təxirəsalınmaz tibbi xidmət (ambulans) üzrə göstərilən xidmətin ümumi həcmi və sığorta ödənişinin ümumi məbləği "Tibbi sığorta haqqqında" Azərbaycan Respublikasının 15-19-cu maddəsinə uyğun olaraq bağlanılan müqavilənin şərtlərinə əsasən müəyyənləşdirilir.
 * "Özəl tibb fəaliyyəti haqqında"Qanuna uyğun olaraq özəl tibb müəssisələri tərəfindən daha aşağı tariflərin tətbiq edilməsi barədə razılıq əldə edilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 aprel 2021-ci il, № 76)
+1. 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 aprel 2021-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 395)
+2. 3 may 2021-ci il tarixli 126 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 may 2021-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 505)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”ndə 2.1.2-ci yarımbənddə, 3.1-ci bənddə, 4-cü hissənin adında, 4.1-ci bənddə (hər iki halda) və 4.2-4.4-cü bəndlərdə ismin müvafiq hallarında “səhiyyə xidməti” sözləri ismin müvafiq hallarında “tibbi-sanitariya yardımı” sözləri ilə əvəz edilmişdir.
+    3 may 2021-ci il tarixli 126 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nin 2.1.2-ci yarımbəndində “vəziyyətlərin” sözü “halların” sözü ilə əvəz edilmişdir
 [^2]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ” üzrə 1.1-ci bənddə “SƏHİYYƏ XİDMƏTİ” sözləri “TİBBİ-SANİTARİYA YARDIMI” sözləri ilə əvəz edilmişdir.
 [^3]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə Əlavə - “XİDMƏTLƏR ZƏRFİNƏ DAXİL OLAN TİBBİ XİDMƏTLƏRİN SİYAHISI VƏ TARİFLƏRİ” üzrə 1.1.18-ci yarımbənddə “səhiyyə” sözü “tibbi-sanitariya yardımı göstərən tibb” sözləri ilə əvəz edilmişdir.
