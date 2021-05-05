@@ -1,7 +1,7 @@
 Sosial baxımdan həssas əhali qrupuna aid edilən ailələrin üzvü olan tələbələrin təhsil haqqı xərclərinin ödənilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Koronavirus (COVID-19) pandemiyasının və bundan irəli gələrək dünya enerji və səhm bazarlarında baş verən kəskin dalğalanmaların Azərbaycan Respublikasının iqtisadiyyatına, makroiqtisadi sabitliyə, ölkədə məşğulluq məsələlərinə və sahibkarlıq subyektlərinə mənfi təsirinin azaldılması ilə bağlı bir sıra tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 19 mart tarixli 1950 nömrəli Sərəncamına əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikasının təhsil müəssisələrində normativ təhsil müddətində ödənişli əsaslarla əyani təhsil alan (təkrar ali və orta ixtisas təhsili istisna olmaqla) və sosial baxımdan aşağıdakı həssas əhali qrupuna aid edilən ailələrin üzvü olan tələbələrin 2020-ci ildə tədris semestrləri (yarımillikləri) üçün təhsil haqqı xərcləri dövlət büdcəsinin vəsaiti hesabına ödənilsin:
+1. Azərbaycan Respublikasının təhsil müəssisələrində normativ təhsil müddətində ödənişli əsaslarla əyani təhsil alan (təkrar ali və orta ixtisas təhsili istisna olmaqla) və sosial baxımdan aşağıdakı həssas əhali qrupuna aid edilən ailələrin üzvü olan tələbələrin 2020-ci ildə tədris semestrləri (yarımillikləri), eləcə də 2020/2021-ci tədris ilinin yaz semestri (yarımili) üçün təhsil haqqı xərcləri dövlət büdcəsinin vəsaiti hesabına ödənilsin:[^1]
 1.1. ünvanlı dövlət sosial yardımı alanlar;
 1.2. hər iki valideyni (tək valideyni olduqda isə həmin şəxs) və ya qanuni nümayəndələri aşağıdakı kateqoriyaların hər hansı birinə aid olanlar:
 1.2.1. I və II dərəcə əlilliyi olan şəxslər;
@@ -17,3 +17,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 13 aprel 2020-ci il
 № 138
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 may 2021-ci il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 may 2021-ci il, № 94, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 508)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 may 2021-ci il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəyə “semestrləri (yarımillikləri)” sözlərindən sonra “, eləcə də 2020/2021-ci tədris ilinin yaz semestri (yarımili)” sözləri əlavə edilmişdir.
