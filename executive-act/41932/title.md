@@ -26,7 +26,7 @@ Vətəndaşlığı: | AR vətəndaşı | ⃝ | Əcnəbi və vətəndaşlığı o
 Əcnəbi və vətəndaşlığı olmayan şəxsin Azərbaycan Respublikasının ərazisində daimi yaşamaq üçün icazə vəsiqəsinin nömrəsi |  | DAXİL ET
 Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxs
 Əlilliyi olan şəxs | ⃝ | Pensiya yaşına iki ildən az qalmış şəxs | ⃝ | Cəzaçəkmə yerlərindən azad edilmiş şəxs | ⃝
-Məcburi köçkün | ⃝ | Yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideyn | ⃝
+Məcburi köçkün | ⃝ | Yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideyn | ⃝ | Şəhid ailəsinin üzvləri[^1] | ⃝
 20 yaşadək gənc | ⃝ | Sağlamlıq imkanları məhdud 18 yaşınadək uşaqları tərbiyə edən valideyn | ⃝
  | DAXİL ET
 Ünvanlı dövlət sosial yardımı alan şəxs | ⃝
@@ -65,3 +65,9 @@ Azərbaycan Respublikasının hüdudlarından kənarda qanuni əsaslarla əmək 
  |  |  |  | DAXİL ET
 Qeyd: Məlumatlar ardıcıllıqla daxil edilir
  | QEYDİYYATDAN KEÇ!
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 aprel 2021-ci il tarixli 21050000172 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280172, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 may 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 aprel 2021-ci il tarixli 21050000172 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280172, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 may 2021-ci il) ilə “İşaxtaran kimi qeydiyyata alınmaq üçün elektron ərizənin forması”nda “1. Fərdi məlumatlar” bölməsinin “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxs” hissəsinin üçüncü sətrində beşinci və altıncı sütunlar yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
