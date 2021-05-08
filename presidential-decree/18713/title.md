@@ -10,14 +10,16 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 3.1. birinci abzasda “87, 88, 91-ci maddələrində” sözləri “87-ci maddələrində, 88-ci maddəsinin dördüncü hissəsində, 91-ci maddəsində” sözləri ilə əvəz edilsin;
 3.2. ikinci abzasda “88-ci maddəsində” sözləri “88-ci maddəsinin dördüncü hissəsində” sözləri ilə əvəz edilsin.
 4. “Ədliyyə orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 25 iyul tarixli 430 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 7, maddə 594; 2007-ci il, № 11, maddə 1117, № 12, maddə 1223; 2008-ci il, № 8, maddə 724; 2009-cu il, №6, maddə 419) 2.1-ci bəndində “4.7-ci maddəsinin” sözlərindən sonra “birinci abzasının” sözləri əlavə edilsin.
-İlham Əliyev
+İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 noyabr 2009-cu il
 № 185
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 may 2020-ci il tarixli 1011 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 2 may 2020-ci il, № 85, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 536)
 2. 7 iyul 2020-ci il tarixli 1091 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 iyul 2020-ci il, № 130, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 871)
+3. 7 may 2021-ci il tarixli 1332 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 8 may 2021-ci il, № 97, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 439)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 may 2020-ci il tarixli 1011 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsindən “Notariat haqqında” Azərbaycan Respublikası Qanununun 4-cü maddəsinin dördüncü hissəsində və 14-1-ci maddəsində,” sözləri çıxarılmışdır.
     7 iyul 2020-ci il tarixli 1091 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədən “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 22-1.9-cu maddəsində,” sözləri çıxarılmışdır.
+    7 may 2021-ci il tarixli 1332 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədən “Prokurorluq haqqında” Azərbaycan Respublikası Qanununun 29-cu maddəsinin üçüncü hissəsinin birinci cümləsində,” və “Prokurorluq orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun 4.4-1-ci maddəsində,” sözləri çıxarılmışdır.
