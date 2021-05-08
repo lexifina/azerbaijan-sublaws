@@ -1,0 +1,13 @@
+“Prokurorluq haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 27 aprel tarixli 307-VIQD nömrəli Qanununun tətbiqi və “Prokurorluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 24 dekabr tarixli 232 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Prokurorluq haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 27 aprel tarixli 307-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. “Prokurorluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 24 dekabr tarixli 232 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 12, maddə 712; 2014, № 7, maddə 817; 2016, № 10, maddə 1639; 2019, № 2, maddə 230) 4-cü hissəsinin ikinci abzasında “hissələrində” sözündən sonra “, 39-cu maddəsinin beşinci hissəsində” sözləri əlavə edilsin.
+2. Azərbaycan Respublikası prokurorluq orqanlarının fəaliyyətində müasir informasiya-kommunikasiya texnologiyalarının tətbiqini təmin edən “Elektron prokurorluq” informasiya sistemi yaradılsın.
+3. Azərbaycan Respublikasının Nazirlər Kabineti:
+3.1. “Elektron prokurorluq” informasiya sistemi haqqında əsasnamənin layihəsini Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na uyğun olaraq iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+3.2. “Prokurorluq haqqında” Azərbaycan Respublikası Qanununun 39-cu maddəsinin dördüncü hissəsində nəzərdə tutulmuş, prokurorluq işçilərinin sosial müdafiəsini gücləndirmək və prokurorluq orqanlarının maddi-texniki bazasını möhkəmləndirmək məqsədilə Azərbaycan Respublikası Prokurorluğunun xəzinə hesabına köçürülən vəsaitdən istifadə qaydasının layihəsini bir ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+3.3. “Prokurorluq haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 27 aprel tarixli 307-VIQD nömrəli Qanunundan və bu Fərmandan irəli gələn digər məsələləri həll etsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 may 2021-ci il
+№ 1333
