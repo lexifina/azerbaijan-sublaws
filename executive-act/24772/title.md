@@ -16,8 +16,8 @@ Sədr Arif Vəliyev
  | “Təsdiq edilmişdir” Azərbaycan Respublikası Dövlət Statistika Komitəsi Qərar № 90/9 “21” noyabr 2012-ci il Sədr ________________ A.Vəliyev 14 №-li forma illik
 Tibb müəssisələrinin stasionar fəaliyyəti haqqında
 RƏSMİ STATİSTİKA HESABATI
-Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
-Hesabat təqdim edən müəssisənin:
+“Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir[^1]
+Hesabat təqdim edən statistik vahidin:
 adı
 ünvanı
 rayonun (şəhərin) adı və kodu
@@ -291,10 +291,10 @@ A | B | C | 1 | 2 | 3 | 4
 10 | Cinsin dəyişdirilməsi üzrə əməliyyat | 64.5
 11 | Digər əməliyyatlar
 12 | Cəmi
-4600 | Orqanların və (və ya) toxumaların transplantasiyası Cərrahiyyə əməliyyatlarının ümumi sayından (cədvəl 4000)
-Sıra sayı | Transplantasiyanın obyektləri | XBT-9-KM² üzrə kodu | Əməliyyatların sayı - cəmi | Resipiyent | Transplantasiyanın növü | Ağırlaşmaların sayı | onlardan: transplantantın ölümü və ayrılması | Retransplantasiyaların sayı | Resipiyentin ölümü
-Cəmi | onlardan qadınlar | 0-17 yaşa qədər uşaqlar | auto- | hetero-
-diri donordan | ölü donordan
+4600 | İnsan orqan və toxumalarının transplantasiyası[^2] Cərrahiyyə əməliyyatlarının ümumi sayından (cədvəl 4000)
+Sıra sayı | Transplantasiyanın obyektləri | XBT-9-KM² üzrə kodu | Əməliyyatların sayı - cəmi | Resipiyent | Transplantasiyanın növü | Ağırlaşmaların sayı | onlardan: transplantantın ölümü və ya ayrılması | Retransplantasiyaların sayı | Resipiyentin ölümü
+Cəmi | onlardan | autotransplantasiya | allotrans-plantasiya
+qadınlar | 0-17 yaşda uşaqlar | canlı donordan | meyit donordan
 A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
 1 | Gözün buynuz qişası | 11.6
 2 | Ağciyər və onun seqmentləri | 33.5
@@ -375,10 +375,34 @@ Cədvəl 4500. Plastik cərrahiyyə
 Cədvəldə aparılmış plastik əməliyyatlar haqqında məlumat daxil edilir. Sütun 1-də əməliyyatların ümumi sayı, sütun 2-də rekonstruktiv və sütun 3-də isə estetik əməliyyatlar qeyd edilir. Sütun 4-də ümumi plastik əməliyyatların sayından (sütun 1) 0-17 yaş qrupundakı uşaqlarda aparılan əməliyyatlar göstərilir.
 1-11-ci sətirlərdə plastik əməliyyatların növləri göstərilib ki, buradakı rəqəmlərin cəmi sətir 12 sütun 1-4-də göstərilən ədədə bərabər olmalıdır.
 Cədvəl 4500-dəki rəqəmlər cədvəl 4000-nə daxildir.
-Cədvəl 4600. Orqan və toxumaların transplantasiyası
-Cədvəldə orqan və toxumaların tranplantasiyası üzrə əməliyyatlar, resipiyentlər, transplantatların növləri və bu əməliyyatların nəticələri haqqında məlumat göstərilir.
+Cədvəl 4600. İnsan orqan və toxumalarının transplantasiyası[^3]
+Cədvəlin sətirlərində transplantasiyanın hər bir obyekti üzrə insan orqan və toxumalarının tranplantasiyası üzrə əməliyyatlar, resipiyentlər, transplantasiyanın növləri və bu əməliyyatların nəticələri haqqında məlumat göstərilir.
 Sütun 1-də aparılmış əməliyyatların ümumi sayı qeyd edilir. Resipiyentlərin ümumi sayı, onlardan qadınlar və 0-17 yaş uşaqlar sütun 2-4-də göstərilir.
 Transplantatların növləri – avtotransplantatlar sütun 5-də, diri donordan heterotransplantat sütun 6-da və ölü donordan heterotransplantat sütun 7-də qeyd edilir.
 Sütun 8-də ağırlaşmaların ümumi sayı göstərilir, sütun 9-da isə onlardan (sütun 8) ölən və ayrılan transplantatlar qeyd edilir. Sütun 10-da retransplantasiyaların sayı, sütun 11-də ölmüş resipiyentlərin sayı göstərilir.
 1-11-ci sətirlərdə transplantasiya obyektlərinə görə əməliyyatlar qruplaşdırılmışdır ki, burdakı rəqəmlərin cəmi 12 sətirdə 1-11-ci sütunlar üzrə bərabər olmalıdır.
 Cədvəl 4600-dəki rəqəmlər cədvəl 4000-nə daxildir.
+
+[^1]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı forması”nda “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə əvəz edilmişdir, “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu”, “kəndin (küçənin) adı və kodu” sözləri çıxarılmışdır.
+[^2]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı forması”nda Cədvəl 4600 yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    4600 | Orqanların və (və ya) toxumaların transplantasiyası Cərrahiyyə əməliyyatlarının ümumi sayından (cədvəl 4000)
+    Sıra sayı | Transplantasiyanın obyektləri | XBT-9-KM² üzrə kodu | Əməliyyatların sayı - cəmi | Resipiyent | Transplantasiyanın növü | Ağırlaşmaların sayı | onlardan: transplantantın ölümü və ayrılması | Retransplantasiyaların sayı | Resipiyentin ölümü
+    Cəmi | onlardan qadınlar | 0-17 yaşa qədər uşaqlar | auto- | hetero-
+    diri donordan | ölü donordan
+    A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
+    1 | Gözün buynuz qişası | 11.6
+    2 | Ağciyər və onun seqmentləri | 33.5
+    3 | Ürək-ağciyər kompleksi | 33.6
+    4 | Ürək və onun seqmentləri | 37.5
+    5 | Sümük iliyi | 41.0
+    6 | Qaraciyər və onun seqmentləri | 50.5
+    7 | Mədəaltı vəzi və onun seqmentləri | 52.8
+    8 | Böyrəklər və onun seqmentləri | 55.6
+    9 | Sümüklər və onların seqmentləri | 78.0
+    10 | Əzələlərin və vətərlərin transplantasiyası | 82.56, 82.58, 83.81, 83.82
+    11 | Digər orqan və (və ya) toxumalar
+    12 | Cəmi
+[^3]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “CƏDVƏL 4600. Orqan və toxumaların transplantasiyası” bölməsinin adında “Orqan və toxumaların” sözləri “İnsan orqan və toxumalarının” sözləri ilə, birinci hissəsində “Cədvəldə orqan və toxumaların” sözləri “Cədvəlin sətirlərində transplantasiyanın hər bir obyekti üzrə insan orqan və toxumalarının” sözləri ilə, “transplantatların” sözü “transplantasiyanın” sözü ilə əvəz edilmişdir, üçüncü hissəsi “Transplantasiyanın növləri – autotransplantasiya sütun 5-də, canlı donordan allotransplantasiya sütun 6-da və meyit donordan allotransplantasiya sütun 7-də qeyd edilir.” redaksiyasında verilmişdir, beşinci hissəsi çıxarılmışdır.
+    Əvvəlki redaksiyada deyilirdi:
+    Transplantatların növləri – avtotransplantatlar sütun 5-də, diri donordan heterotransplantat sütun 6-da və ölü donordan heterotransplantat sütun 7-də qeyd edilir.
