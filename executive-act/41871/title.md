@@ -1,13 +1,9 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü | AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
-Qəbul edildiyi tarix | 15.03.2019
-Qeydiyyat nömrəsi | 1917050000004800
-Adı | Bir sıra normativ hüquqi aktların təsdiq edilməsi haqqında
-Rəsmi dərc edildiyi mənbə
-Qüvvəyə minmə tarixi | 04.04.2019
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 090.030.010
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201903154800
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 03.04.2019
+AZƏRBAYCAN RESPUBLİKASI
+VERGİLƏR NAZİRLİYİNİN KOLLEGİYASININ
+QƏRAR
+№ 1917050000004800
+Bakı şəhəri 15 mart 2019-cu il
+Bir sıra normativ hüquqi aktların təsdiq edilməsi haqqında
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1356-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş “Azərbaycan Respublikasının Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 20 dekabr tarixli 414 nömrəli Fərmanının 3.1.1-ci, 3.1.2-ci və 3.1.4-cü yarımbəndlərinin icrasının təmin edilməsi məqsədi ilə Azərbaycan Respublikası Prezidentinin 2001-ci il 29 mart tarixli 454 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vergilər Nazirliyi haqqında Əsasnamə”nin 17-ci hissəsini rəhbər tutaraq Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyası
 QƏRARA ALIR
 1. “Vergi orqanı ilə vergi ödəyicisi arasında qarşılıqlı məlumat mübadiləsinə dair müqavilə forması” təsdiq edilsin (1 nömrəli əlavə).
@@ -268,10 +264,10 @@ hesablanan faiz borcu | ödənilmiş faiz borcu | ödənilmiş borc məbləği
 3
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 iyul 2020-ci il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007200004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 avqust 2020-ci il)
+2. 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
-[1] 20 iyul 2020-ci il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007200004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 avqust 2020-ci il) ilə “Vergi orqanı ilə vergi ödəyicisi arasında qarşılıqlı məlumat mübadiləsinə dair müqavilə forması”nın preambulasında və 1.1-ci bəndində “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
 
-[^1]: (note text missing in the source)
+[^1]: 20 iyul 2020-ci il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007200004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 avqust 2020-ci il) ilə “Vergi orqanı ilə vergi ödəyicisi arasında qarşılıqlı məlumat mübadiləsinə dair müqavilə forması”nın preambulasında və 1.1-ci bəndində “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
 [^2]: 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Vergi orqanı ilə vergi ödəyicisi arasında qarşılıqlı məlumat mübadiləsinə dair müqavilə forması”nın 1.2-ci bənddə “kağız daşıyıcıda” sözlərindən sonra “və ya rəqəmsal əl imzası avadanlığı vasitəsilə” sözləri əlavə edilmişdir və həmin bənddən “fiziki şəxslərin vergi orqanında elektron uçotu və yerli və ya xarici investisiyalı məhdud məsuliyyətli cəmiyyətin elektron dövlət qeydiyyatı zamanı” sözləri çıxarılmışdır.
 [^3]: 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Vergi orqanı ilə vergi ödəyicisi arasında qarşılıqlı məlumat mübadiləsinə dair müqavilə forması”nın 9.1-ci bənddə “qeydiyyat və” sözlərindən sonra “vergi ödəyicilərinə” sözləri əlavə edilmişdir.
 [^4]: 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Vergi orqanı ilə vergi ödəyicisi arasında qarşılıqlı məlumat mübadiləsinə dair müqavilə forması”nın 9.4-cü bənd yeni redaksiyada verilmişdir.
