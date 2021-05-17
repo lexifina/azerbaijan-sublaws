@@ -44,7 +44,8 @@ Qaydaları
 2.5.2. Bu Qaydaların 1.3.2-ci yarımbəndində qeyd edilən şəxslər üzrə - uçota dayanmaq istəyən fiziki şəxsin şəxsiyyətini təsdiq edən sənədin və ailə kəndli təsərrüfatının bələdiyyə orqanlarında uçotuna götürülməsi barədə onun başçısına və ailə üzvlərinə verilən vəsiqənin surəti;
 2.5.3. Qaydaların 1.3.3-cü yarımbəndində qeyd edilən şəxslər üzrə - uçota dayanmaq istəyən fiziki şəxsin şəxsiyyətini təsdiq edən sənədin, torpağa mülkiyyət hüququnu təsdiq edən sənədin və "Torpaq sahəsinin planı və ölçüsü"nün surəti.
 2.6. Kağız daşıyıcısında ərizələrin təqdim edilməsi bilavasitə aidiyyəti orqana gəlməklə və ya poçt vasitəsilə həyata keçirilir. Poçt vasitəsilə daxil olmuş və qeydiyyata alınmış ərizələrin düzgünlüyünün yoxlanılması, orada qeyd edilən məlumatların (rekvizitlərin) proqram təminatına tam şəkildə işlənilməsi vergi orqanı tərəfindən həyata keçirilir.
-2.7. Müraciət edən şəxs kağız daşıyıcısında ərizəni bilavasitə aidiyyəti orqana təqdim etdikdə, ərizəni qəbul edən vergi orqanı əməkdaşı tərəfindən ona müraciətin qəbul edilməsi haqqında müvafiq sənəd verilir. Sənəddə müraciətin vergi orqanındakı kargüzarlıq (qeydiyyat) nömrəsi və müraciətə baxılmanın nəticəsi olaraq sənədin hazır olma tarixi göstərilir və müraciəti qəbul edən vergi orqanı əməkdaşı tərəfindən imzalanır.
+2.6-1. Bilavasitə aidiyyəti orqana müraciət edildikdə rəqəmsal əl imzası avadanlığı vasitəsilə imzalanaraq elektron daşıyıcıda tərtib edilməklə də ərizələrin təqdim edilməsi həyata keçirilir.[^3]
+2.7. Müraciət edən şəxs kağız daşıyıcısında və ya rəqəmsal əl imzası avadanlığı vasitəsilə imzalanaraq elektron daşıyıcıda tərtib edilən ərizəni bilavasitə aidiyyəti orqana təqdim etdikdə, ərizəni qəbul edən vergi orqanı əməkdaşı tərəfindən ona müraciətin qəbul edilməsi haqqında müvafiq sənəd verilir. Sənəddə müraciətin vergi orqanındakı kargüzarlıq (qeydiyyat) nömrəsi və müraciətə baxılmanın nəticəsi olaraq sənədin hazır olma tarixi göstərilir və müraciəti qəbul edən vergi orqanı əməkdaşı tərəfindən imzalanır.[^4]
 2.8. Sənədlərin qəbulu və yoxlanılması ilə məşğul olan vergi orqanı əməkdaşı qəbul etdiyi ərizənin düzgün doldurulmasını müraciət edənin iştirakı ilə yoxlayır. Bu zaman ərizədə tələb olunan yerlərə Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən təsdiq edilmiş “İqtisadi fəaliyyət növlərinin təsnifatı”nın müvafiq statistik təsnifat kodları daxil edilir.
 2.9. Vergi Məcəlləsinin 33.5-ci maddəsinə əsasən həmin Məcəllənin 33.3-cü maddəsində nəzərdə tutulmuş halda vergi uçotuna alınmış fiziki şəxsə 5 gün ərzində bu barədə vergi orqanı tərəfindən məlumat verilir.
 2.10. Sənədlərin proqram təminatına işlənməsi ilə məşğul olan vergi orqanı əməkdaşı ərizə və ona əlavə edilən sənədlərin rekvizitlərinin proqram təminatına düzgün daxil edilməsinə görə məsuliyyət daşıyır.
@@ -85,7 +86,8 @@ Qaydaları
 4.6.5. fiziki şəxsin aktiv bank hesablarının olub-olmaması;
 4.6.6. fiziki şəxsin dövlət büdcəsinə borcunun olub-olmaması;
 4.6.7. təqdim edilməmiş bəyannamələrin (hesabatların) olub-olmaması.
-4.6.8. torpaq mülkiyyətçisi və ailə kəndli təsərrüfatının başçısı kimi vergi orqanında uçotda olub-olmaması.
+4.6.8. torpaq mülkiyyətçisi və ailə kəndli təsərrüfatının başçısı kimi vergi orqanında uçotda olub-olmaması;
+4.6.9. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemində qüvvədə olan aktiv əmək müqavilələrinin olub-olmaması.[^5]
 4.7. Bu Qaydaların 4.6-cı bəndində qeyd edilən hallar aşkar edildikdə fiziki şəxsin uçotdan çıxarılması ilə əlaqədar müraciət edən şəxs (fiziki şəxsin səlahiyyətli nümayəndəsi, varisi və s.) aşağıdakı hərəkətlərin yerinə yetirilməsi zərurəti barədə məlumatlandırılmalıdır:
 4.7.1. vergi ödəyicisinin əlavə dəyər vergisinin məqsədləri üçün qeydiyyatının ləğv edilməsi barədə ərizənin təqdim edilməsi;
 4.7.2. vergi ödəyicisinin təsərrüfat subyektinin (obyektin) uçotdan çıxarılması barədə ərizənin təqdim edilməsi;
@@ -93,7 +95,8 @@ Qaydaları
 4.7.4. vergi ödəyicisinin təsərrüfat subyektində (obyektində) olduğu yer üzrə qeydiyyata alınmış Pos-terminalların qeydiyyatdan çıxarılması;
 4.7.5. fiziki şəxsin aktiv bank hesablarının bağlanılması;
 4.7.6. müraciətin edilməsi tarixinə, fiziki şəxsin dövlət büdcəsinə borcunun ödənilməsi;
-4.7.7. təqdim edilməmiş bəyannamələrin (hesabatların) vergi orqanına təqdim edilməsi.
+4.7.7. təqdim edilməmiş bəyannamələrin (hesabatların) vergi orqanına təqdim edilməsi;
+4.7.8. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemində qüvvədə olan aktiv əmək müqavilələrinin ləğv edilməsi.[^6]
 4.8. Bu Qaydaların 4.6.1-4.6.4 və 4.7.1-4.7.4-cü yarımbəndləri torpaq mülkiyyətçilərinə və ailə kəndli təsərrüfatlarının başçılarına münasibətdə tətbiq edilmir.
 4.9. Bu Qaydaların 4.6-cı bəndində qeyd edilən hallar mövcud olduqda fiziki şəxs tərəfindən həmin hallar aradan qaldırıldıqdan sonra fiziki şəxs uçotdan çıxarılır.
 4.10. Bu Qaydaların 1.3.1-1.3.3-cü yarımbəndlərinə əsasən uçota alınmış fiziki şəxslərin uçotu bütün yarımbəndlər üzrə ləğv edildikdə, ona verilmiş VÖEN uçot məlumat bazasında ləğv edilmiş kimi arxivləşdirilir.
@@ -203,3 +206,7 @@ tarixi | nömrəsi | adı | VÖEN-i | Soyadı adı, atasının adı | imzası
     əvvəlki redaksiyada deyilirdi:
     “Fiziki şəxslərin vergi uçotuna alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın təsdiq edilməsi haqqında
 [^2]: (note text missing in the source)
+[^3]: 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”na yeni məzmunda 2.6-1-ci bənd əlavə edilmişdir.
+[^4]: 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın 2.7-ci bəndin birinci cümləsində “kağız daşıyıcısında” sözlərindən sonra “və ya rəqəmsal əl imzası avadanlığı vasitəsilə imzalanaraq elektron daşıyıcıda tərtib edilən” sözləri əlavə edilmişdir.
+[^5]: 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın 4.6.8-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 4.6.9-cu yarımbənd əlavə edilmişdir.
+[^6]: 28 aprel 2021-ci il tarixli 3 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Fiziki şəxslərin uçota alınması, yenidən uçota alınması və uçotdan çıxarılması Qaydaları”nın 4.7.7-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 4.7.8-ci yarımbənd əlavə edilmişdir.
