@@ -83,7 +83,7 @@ Q A Y D A S I
 7.2.4. depozitə qoyulmuş məqalələrin, icmalların, monoqrafiyaların və digər materialların əlyazmaları üçün – onların depozitə qoyulma tarixi;
 7.2.5. elmi-texniki məlumat orqanlarında olan elmi tədqiqat işləri haqqında hesabat, təcrübə-konstruktor işləri üçün izahedici qeydlər və digər konstruktor, texnoloji və layihə sənədləri üçün - onların bu orqanlara daxil olduğu tarix;
 7.2.6. normativ-texniki sənədlər üzrə:
-7.2.6.1. Azərbaycan Respublikasının dövlət standartları üçün - onların rəsmi dərc olunduğu tarix;
+7.2.6.1. Azərbaycan Respublikasının texniki reqlamentləri və dövlət standartları üçün - onların rəsmi dərc olunduğu tarix;[^1]
 7.2.6.2. sanitar-epidemioloji rəylər (gigiyenik sertifikatlar) üçün - sanitar-epidemioloji rəylərin müvafiq reyestrə daxil edildiyi tarix;
 7.2.6.3. əlyazma kimi nəşr edilmiş dissertasiya materialları və dissertasiyaların avtoreferatları üçün - onların kitabxanaya daxil olduğu tarix;
 7.2.6.4. müsabiqəyə qəbul edilmiş işlər üçün - onların tanışlıq üçün çıxarıldığı, müsabiqəyə aid sənədlərlə təsdiq edildiyi tarix;
@@ -244,3 +244,8 @@ Q A Y D A S I
 14. Sənədin surətinin təqdim edilməsinə dair ərizəçinin xahişi təmin edildiyi halda, sənədin surəti müşayiətedici məktubla birlikdə ərizəçiyə təqdim olunur (göndərilir).
 15. İddia sənədi ilə tanışlıq mümkün olmadıqda və ya tələb olunan sənəd (sənədlər) iddia sənədinin tərkibində olmadıqda, bu Qaydanın 5-ci hissəsinə uyğun olaraq ərizəçi tərəfindən ödənilmiş haqq geri qaytarılmır.
 16. Bu Qaydanın müddəaları məxfi ixtiraya dair iddia sənədlərinə şamil edilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 may 2021-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 521)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 may 2021-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İddia sənədi üzrə məlumat axtarışının və mahiyyətcə ekspertizanın aparılması Qaydası”nın 7.2.6.1-ci yarımbəndinə “dövlət” sözündən əvvəl “texniki reqlamentləri və” sözləri əlavə edilmişdir.
