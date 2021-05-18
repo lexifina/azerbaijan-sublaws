@@ -32,7 +32,7 @@ QAYDASI
 1.1. Qanın, qan komponentlərinin və onlardan hazırlanan preparatların resipiyentlərə köçürülməsini həyata keçirən müalicə müəssisələri həmin məhsulların təhlükəsizlik və keyfiyyət göstəricilərinə əməl olunmasına nəzarəti həyata keçirirlər. Bu məhsulların təhlükəsiz və faydalı olması üçün istehsalın bütün mərhələləri (tədarük, emal, saxlanma, daşınma və buraxılma) Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən təsdiq edilmiş qaydalarla aparılmalıdır.
 1.2. Qanın, qan komponentlərinin və onlardan hazırlanan preparatların təhlükəsizliyinə və keyfiyyətinə nəzarət sistemlərinin yaradılmasında məqsəd qanköçürmə zamanı hər hansı mənfi, arzuolunmaz halların qarşısının alınmasına, onların təhlili, qanköçürmə zənciri boyu təkmilləşmələrin həyata keçirilməsinə və bütöv qanköçürmə prosesinin təhlükəsizliyinin artırılmasına xidmət edir.
 1.3. İstehsal olunmuş qan komponentlərinin keyfiyyəti iki əsas amildən asılıdır:
-məhsula olan tələblər və ya standartlardan;
+məhsula olan tələblərdən;[^1]
 məhsulun müvafiq tələblərə cavab verməsini etibarlı təmin edən keyfiyyətin idarə olunması sistemlərindən.
 2. KEYFİYYƏTLİ İSTEHSAL PRAKTİKASININ (KİP-in) ƏSAS TƏLƏBLƏRİ
 2.1. KİP-in qan komponentlərinin hazırlanmasına olan əsas tələbləri aşağıdakılardır:
@@ -87,8 +87,8 @@ Avadanlığın qulluğu, təmizlənməsi və kalibrasiyası sənədləşdirilmə
 8.4. Vaxtı keçmiş materialların istifadəsinin qarşısını almaq məqsədilə materialların inventarizasiya sənədləri izləmə üçün saxlanılmalıdır. Vacib materiallar (qan torbaları, filtr sistemləri, sınaq dəsti) üçün karantin və təhvilalma əməliyyatı nəzərdə tutulmalıdır.
 8.5. Materialların və avadanlığın keyfiyyətindəki və istifadəsi zamanı müşahidə edilən çatışmazlıqlar araşdırılmalı və bu barədə rəhbərliyə təcili məlumat verilməlidir. Müəyyən çatışmazlıqlar barədə məlumat həm də istehsalçıya göndərilməlidir.
 9. SƏNƏDLƏŞDİRMƏ
-9.1. Sənədləşdirmə qan komponentlərinin istehsalının bütün mərhələlərində aparılan işlərin standartlara uyğunluğunu və izləmənin mümkün olmasını təmin edir. Yazılı sənədləşdirmə şifahi ünsiyyət nəticəsində yarana biləcək səhvlərin qarşısını alır. Sənədləşdirmə donordan tutmuş qan komponentlərinin resipiyentinə qədər və əks istiqamətdə istehsal mərhələlərinin və qan komponentlərinin keyfiyyətinə təsir edə biləcək bütün amillərin yoxlanılmasına imkan yaratmalıdır.
-9.2. Ümumiyyətlə, donorluğa aid səınədlər və xüsusilə, donorluqdan müvəqqəti məhrumetmə sənədləri qan komponentlərinin hazırlanması üçün tərtib olunmuş sənədlər kimi nəzarətdə olmalıdır.
+9.1. Sənədləşdirmə qan komponentlərinin istehsalının bütün mərhələlərində aparılan işlərin normativ hüquqi aktlara uyğunluğunu və izləmənin mümkün olmasını təmin edir. Yazılı sənədləşdirmə şifahi ünsiyyət nəticəsində yarana biləcək səhvlərin qarşısını alır. Sənədləşdirmə donordan tutmuş qan komponentlərinin resipiyentinə qədər və əks istiqamətdə istehsal mərhələlərinin və qan komponentlərinin keyfiyyətinə təsir edə biləcək bütün amillərin yoxlanılmasına imkan yaratmalıdır. [^2]
+9.2. Ümumiyyətlə, donorluğa aid sənədlər və xüsusilə, donorluqdan müvəqqəti məhrumetmə sənədləri qan komponentlərinin hazırlanması üçün tərtib olunmuş sənədlər kimi nəzarətdə olmalıdır.
 9.3. Sənədləşdirmə ən azı aşağıda göstərilənləri əhatə etməlidir:
 keyfiyyət təlimatı;
 spesifikasiyalar (materiallar, yarlıqlar, avadanlıq, qan komponentləri, reagentlər);
@@ -143,3 +143,9 @@ Donordan məhsula və əksinə, tibbi məhsuldan və onun son istifadəçisində
 19.2. Müstəqil şəxslər tərəfindən həyata keçirilən xarici audit vacibdir.
 Xarici auditlər təyin olunmuş səriştəli şəxslər tərəfindən aparılır.
 19.3. Bütün audit və nəzarət əməliyyatları sənədləşdirilməli və qeydlər aparılmalıdır. Təklif olunmuş lazımi düzəliş tədbirlərinin həyata keçirilməsini təmin etmək üçün şəffaf əməliyyatlar mövcud olmalıdır. Bu tədbirlər və onların başa çatdırılması sənədləşdirilməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 may 2021-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 520)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 may 2021-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qanın, qan komponentlərinin və onlardan hazırlanan preparatların təhlükəsizlik və keyfiyyət göstəricilərinə əməl olunmasına nəzarətin həyata keçirilməsi Qaydası”nın 1.3-cü bəndin ikinci abzasında “tələblər və ya standartlardan” sözləri “tələblərdən” sözü ilə əvəz edilmişdir.
+[^2]: 8 may 2021-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qanın, qan komponentlərinin və onlardan hazırlanan preparatların təhlükəsizlik və keyfiyyət göstəricilərinə əməl olunmasına nəzarətin həyata keçirilməsi Qaydası”nın 9.1-ci bəndin birinci cümləsində “standartlara” sözü “normativ hüquqi aktlara” sözləri ilə əvəz edilmişdir.
