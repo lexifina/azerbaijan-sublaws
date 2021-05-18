@@ -5,8 +5,10 @@ QAYDASI
 1.1. Bu Qayda “Qeyri-hökumət təşkilatları (ictimai birliklər və fondlar) haqqında” Azərbaycan Respublikası Qanununun 24-2.1-ci maddəsinə uyğun olaraq hazırlanmışdır.
 1.2. Bu Qayda qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri (bundan sonra - qeyri-hökumət təşkilatı) tərəfindən xarici maliyyə mənbələri hesabına xidmətlərin göstərilməsi və ya işlərin görülməsi üzrə müqavilələrin (bundan sonra - müqavilələr) qeydiyyata alınması qaydasını tənzimləyir. Bu Qaydada müqavilələrin qeydiyyata alınması ilə bağlı nəzərdə tutulmuş tələblər əlavə müqavilələrə, habelə onlara istənilən dəyişikliklərin edilməsi hallarına da şamil olunur.
 1.3. Müqavilələr, bağlanıldığı tarixdən 15 (on beş) gündən gec olmayaraq, xidmət göstərən (iş görən) qeyri-hökumət təşkilatı tərəfindən qeydiyyata alınması üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə (bundan sonra - Ədliyyə Nazirliyi) təqdim edilir.
+1.3-1. Qeyri-hökumət təşkilatları müqavilələrin “Qeyri-hökumət təşkilatları (ictimai birliklər və fondlar) haqqında” Azərbaycan Respublikası Qanununun 24-3-cü maddəsinə uyğun olaraq qeydə alınmasının Ədliyyə Nazirliyinin “Fərdi elektron pəncərə” elektron məlumat sistemi vasitəsilə elektron qaydada həyata keçirilməsi üçün müraciət edə bilərlər.
 1.4. Müqavilələrin qeydiyyatı Ədliyyə Nazirliyinin aidiyyəti qurumu tərəfindən bu Qaydanın 4.1-ci bəndinə uyğun olaraq bildirişlə təsdiq olunur.
 1.5. Müqavilə olmadan və ya qeydiyyata alınmayan müqavilələr üzrə bank əməliyyatları və hər hansı digər əməliyyatlar aparıla bilməz.
+1.6. Qeyri-hökumət təşkilatlarının bank hesabları üzrə maliyyə əməliyyatlarının aparılması zamanı Ədliyyə Nazirliyinin “Fərdi elektron pəncərə” elektron məlumat sistemi vasitəsilə əldə edilmiş sənədlərdən kağız daşıyıcılarda, yaxud “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq elektron qaydada istifadə edilir.[^1]
 2. Müqavilələrin qeydiyyata alınması üçün təqdim edilən sənədlər
 2.1. Müqavilənin qeydiyyata alınması üçün bu Qaydanın 1 və 2 nömrəli əlavələrində göstərilmiş ərizəyə aşağıdakı sənədlər əlavə edilir:
 2.1.1. müqavilənin, o cümlədən əlavə müqavilənin və ya ona edilmiş dəyişikliyin tərəflərin imzaladığı əslinin nüsxəsi;
@@ -102,3 +104,8 @@ Müqavilənin fərdi qeydiyyat nömrəsi ______________ Müqavilənin qeydiyyat 
 II BÖLMƏ XİDMƏTLƏRİN GÖSTƏRİLMƏSİ VƏ YA İŞLƏRİN GÖRÜLMƏSİ HAQQINDA MÜQAVİLƏ BARƏDƏ MƏLUMAT
 Xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilənin adı, məqsədi | Xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilə üzrə həyata keçirilməsi nəzərdə tutulan layihə barədə qısa məlumat | Xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilə üzrə ödənilən vəsaitin məbləği | Qeydiyyata alınmış xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilədə edilmiş dəyişikliyə dair məlumat (tarixi və nömrəsi) | Qeyd
  |  |  | Səhifə ______________
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 may 2021-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 516)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 may 2021-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri tərəfindən xarici maliyyə mənbələri hesabına xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilələrin qeydiyyata alınması Qaydası”na yeni məzmunda 1.3-1-ci və 1.6-cı bəndlər əlavə edilmişdir.
