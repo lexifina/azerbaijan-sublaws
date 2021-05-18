@@ -2,7 +2,7 @@ Azərbaycan Respublikası Nazirlər Kabineti yanında Baş Arxiv İdarəsinin Ə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikası Nazirlər Kabineti yanında Baş Arxiv İdarəsinin Əsasnaməsi təsdiq edilsin (əlavə olunur).
-2. Azərbaycan Respublikası Nazirlər Kabineti yanında Baş Arxiv İdarəsi Mərkəzi Aparatının strukturu təsdiq edilsin (əlavə olunur).
+2. Azərbaycan Respublikası Nazirlər Kabineti yanında Baş Arxiv İdarəsi Mərkəzi Aparatının strukturu təsdiq edilsin (əlavə olunur).[^1]
 3. Azərbaycan Respublikası dövlət arxivləri şəbəkəsi təsdiq edilsin (əlavə olunur).
 4. Azərbaycan Respublikası Nazirlər Kabineti yanında Baş Arxiv İdarəsinin təklifi nəzərə alınaraq, Azərbaycan Respublikası Dövlət Elm və Texnika Sənədləri Arxivində bilavasitə elm və texnikaya aid sənədləri cəmləşdirmək məqsədilə, indiyə qədər həmin arxivdə saxlanılan tibb sənədləri Azərbaycan Respublikası Dövlət Arxivinə verilsin.
 5. Azərbaycan SSR Nazirlər Sovetinin “Azərbaycan SSR Nazirlər Soveti yanında Baş Arxiv İdarəsinin məsələləri haqqında” 1980-ci il 15 avqust tarixli, 352 nömrəli qərarının 1-ci, 2-ci və 3-cü bəndləri, habelə Azərbaycan SSR Nazirlər Sovetinin 1988-ci il 31 avqust tarixli, 293 nömrəli qərarının 2-ci bəndi öz qüvvəsini itirmiş hesab edilsin.
@@ -10,7 +10,8 @@ Baş nazir S.HÜSEYNOV
 Bakı şəhəri, 11 mart 1994-cü il
 № 107
 Azərbaycan Respublikası Nazirlər Kabinetinin
-1994-cü il 11 mart tarixli, 107 saylı qərarı ilə TƏSDİQ EDİLMİŞDİR
+1994-cü il 11 mart tarixli, 107 saylı qərarı ilə
+TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikası Nazirlər Kabineti yanında Baş Arxiv İdarəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
@@ -136,7 +137,7 @@ Qobustan rayon dövlət arxivi
 Qubadlı rayon dövlət arxivi
 Qusar rayon dövlət arxivi
 Daşkəsən rayon dövlət arxivi
-Şabran rayon dövlət arxivi[^1]
+Şabran rayon dövlət arxivi[^2]
 Zaqatala rayon dövlət arxivi
 Zəngilan rayon dövlət arxivi
 Zərdab rayon dövlət arxivi
@@ -179,6 +180,8 @@ Culfa rayon dövlət arxivi
 İşlər müdiri İ.HACIYEV
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 iyun 2010-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 6, maddə 566)
+2. 8 may 2021-ci il tarixli 143 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 522)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 25 iyun 2010-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “III. Azərbaycan Respublikası sənədləri dəyişən tərkibli şəhər və rayon dövlət arxivləri” bölməsinin on səkkizinci abzasında “Dəvəçi” sözü “Şabran” sözü ilə əvəz edilmişdir.
+[^1]: 8 may 2021-ci il tarixli 143 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 1-ci və 2-ci hissələri ləğv edilmişdir.
+[^2]: 25 iyun 2010-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “III. Azərbaycan Respublikası sənədləri dəyişən tərkibli şəhər və rayon dövlət arxivləri” bölməsinin on səkkizinci abzasında “Dəvəçi” sözü “Şabran” sözü ilə əvəz edilmişdir.
