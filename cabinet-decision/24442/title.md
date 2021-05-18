@@ -18,7 +18,7 @@ QAYDALARI
 2.1.2. mallar ixrac edildiyi andan 3 (üç) il müddətində gömrük ərazisinə qaytarılmalıdır;
 2.1.3. təbii aşınma nəticəsində dəyişikliklər, normal şəraitdə daşınma və saxlanc itkiləri, həmçinin bu Qaydaların 2.7-ci bəndi ilə müəyyən edilən digər hallar istisna edilməklə, mallar aparıldığı vəziyyətdə olmalıdır.
 2.2. İxrac olunmuş malların gətirilmə tarixi gömrük rəsmiləşdirilməsi üçün tələb olunan sənədlərin qəbul olunduğu gündən hesablanmalıdır.
-2.3. Təbii aşınma nəticəsində dəyişikliklər, normal şəraitdə daşınma və saxlanc itkiləri standartlarla və həmin kateqoriya mallara aid normativ aktlarla müəyyən edilməlidir.
+2.3. Təbii aşınma nəticəsində dəyişikliklər, normal şəraitdə daşınma və saxlanc itkiləri standartlarla və həmin kateqoriya mallara aid normativ hüquqi aktlarla müəyyən edilməlidir.[^1]
 2.4. Azərbaycan Respublikasının ərazisindən ixrac olunaraq aparılmış mallar təkrar idxal gömrük proseduru altında yerləşdirilərkən malların eyniləşdirilməsi, onların aparılma vaxtı və faktı, eləcə də həmin malların daxili mallar olması gömrük orqanının vəzifəli şəxsinə sübut edilməlidir. Göstərilən halların sübut edilməsi bəyannaməçiyə həvalə olunur.
 2.5. Azərbaycan Respublikasının hüdudlarından kənarda mallardan istifadə edilməsi həmin malların təkrar idxal gömrük proseduru altında yerləşdirilməsinə mane ola bilməz.
 2.6. Malların təkrar idxalı zamanı gömrük orqanları malların geriyə gətirilməsinin onları aparmış şəxs tərəfindən deyil, malların təkrar idxalına müvafiq səlahiyyətə malik olan və malların eyniləşdirilməsini sübut və dəlillərlə təmin edə bilən başqa şəxs tərəfindən həyata keçirilməsinə icazə verirlər.
@@ -33,10 +33,12 @@ QAYDALARI
 3.2.2. təkrar idxal olunan mallara tələb olunduqda qanunvericilikdə nəzərdə tutulmuş dövlət orqanlarının icazəsi;
 3.2.3. təkrar idxal olunan malların ixrac zamanı rəsmiləşdirildiyi gömrük bəyannaməsinin nüsxəsi.
 3.3. Təsdiqedici məlumatlar və ya sənədlər olmadığı təqdirdə, malların təkrar idxal proseduru altında yerləşdirilməsinə icazə verilmir.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər. [^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər. [^2]
 “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”na əlavə Ə R İ Z Ə F O R M A S I 1. Gömrük orqanının adı __________________________________________ 2. Müraciət edən şəxsin rekvizitləri __________________________________ __________________________________________________________________ __________________________________________________________________ 3. Gömrük proseduru və əməliyyatlar _______________________________ __________________________________________________________________ 4. Mallar haqqında məlumatlar / Malın gətirildiyi (aparıldığı) ölkə Malın adı Miqdarı Çəkisi Faktura dəyəri / / / / 5. Nəqliyyat qaiməsinin nömrəsi__________________________________ 6. Gömrük prosedurlarının və gömrük orqanlarının tələblərinin yerinə yetirilməsi təmin ediləcəkdir 7. Müraciət edən şəxsin təsdiqi Səlahiyyətli şəxs _________ M.Y. İmza __________________ Tarix "____" ________ 20___ il 8. Gömrük orqanının qeydləri _______________________________________ __________________________________________________________________ Gömrük orqanının rəisi və ya onu əvəz edən şəxs M.Y. İmza ________________ Tarix "____" __________ 20___ il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 158 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 644)
+2. 8 may 2021-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 523)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 01 may 2015-ci il tarixli 158 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 8 may 2021-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 2.3-cü bəndindən “standartlarla və” sözləri çıxarılmışdır və həmin bəndə “normativ” sözündən sonra “hüquqi” sözü əlavə edilmişdir.
+[^2]: 01 may 2015-ci il tarixli 158 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.

@@ -49,7 +49,7 @@ QAYDALARI
 3. Aviasiya təhlükəsizliyinin təminatı sahəsində istifadə edilən xüsusi texniki vasitələrə dair tələblər
 3.1. Alınan sistemlərin istismarı ilə əlaqədar müvafiq işləri həyata keçirən personallara istismar qaydalarının öyrədilməsinə dair qısa kursun keçirilməsi nəzərdə tutulur.
 3.2. Baxışdan keçirilməsi nəzərdə tutulmuş sərnişinlərin və predmetlərin, həmçinin onların baqajının emalı üzrə, dəqiqədə adamların sayı ilə, saatda baqaj yerlərinin sayı ilə və s. ifadə edilən yüksək buraxılış qabiliyyətinə malik partlayıcı maddələrin aşkarlanması üçün nəzərdə tutulmuş sistemlər quraşdırılır.
-3.3. Aviasiyanın təhlükəsizliyi məqsədləri ilə istifadə olunan sistem hər dəfə sərnişinlərə və obyektlərə baxışa başlamazdan əvvəl, onun müəyyən edilmiş standartlara uyğunluğunun və qurğuların düzgün işləməsinin təmin edilməsi üçün daimi yoxlanılır.
+3.3. Aviasiyanın təhlükəsizliyi məqsədləri ilə istifadə olunan sistem hər dəfə sərnişinlərə və obyektlərə baxışa başlamazdan əvvəl, onun beynəlxalq standartlara uyğunluğunun və qurğuların düzgün işləməsinin təmin edilməsi üçün daimi yoxlanılır.[^8]
 3.4. Aviasiya təhlükəsizliyi məqsədləri üçün istifadə edilən avadanlıqların yoxlanılması bu avadanlıqlarla işləyən və onların düzgün işləməsinə məsuliyyət daşıyan aviasiya təhlükəsizliyi personalı tərəfindən daimi həyata keçirilir.
 3.5. Bu yoxlamalar aviasiya təhlükəsizliyi personalı üçün asan başa düşülən olmalıdır və ixtisaslı texniki mütəxəssislər tərəfindən aradan qaldırılması nəzərdə tutulmuş nasazlıqların aşkarlanmasına imkan yaratmalıdır.
 3.6. İstənilən hava limanında xüsusi texniki vasitələr sıradan çıxdıqda baxışın fasiləsiz keçirilməsinin təmin edilməsinə dair fəaliyyət planı işlənib hazırlanır və təsdiq edilir.
@@ -57,9 +57,9 @@ QAYDALARI
 4. Texniki təhlükəsizliyə və sağlamlığın qorunmasına dair tələblər
 4.1. Rentgen qurğularından istifadə qüvvədə olan qanunvericiliyə uyğun olaraq tətbiq edilir.
 4.2. Operatorların və yaxında olan personalların təhlükəsizliyinin təmin edilməsi üçün ionlaşdırılmış şüalanmanın yol verilən səviyyəsinin müəyyən edilmiş norması dəqiq göstərilir və ona riayət edilməsinə nəzarət edilir.
-5. Kombinə edilmiş sınaq nümunəsindən istifadə etməklə ümumi yoxlamalar[^8]
+5. Kombinə edilmiş sınaq nümunəsindən istifadə etməklə ümumi yoxlamalar[^9]
 5.1. Kombinə edilmiş sınaq nümunəsindən (“STP”) istifadə etməklə baxış keçirilməsi məqsədi ilə tətbiq edilən rentgen avadanlıqlarının ümumi yoxlanması, Dövlət Proqramı çərçivəsində daimi əsaslarla tətbiq edilən rentgen avadanlıqlarının işçi xarakteristikasının yoxlanması üçün nəzərdə tutulmuşdur.
-5.1-1. Kombinə edilmiş sınaq nümunəsindən istifadə etməklə rentgen avadanlıqlarının ümumi yoxlanılması NRYTN yanında DMAA-nın müəyyən etdiyi qaydada həyata keçirilir, onların yoxlanılmasının dövriliyi isə aeroportun aviasiya xidmətləri tərəfindən müəyyən edilir.[^9]
+5.1-1. Kombinə edilmiş sınaq nümunəsindən istifadə etməklə rentgen avadanlıqlarının ümumi yoxlanılması NRYTN yanında DMAA-nın müəyyən etdiyi qaydada həyata keçirilir, onların yoxlanılmasının dövriliyi isə aeroportun aviasiya xidmətləri tərəfindən müəyyən edilir.[^10]
 5.2. Kombinə edilmiş sınaq nümunəsi istismar edilən avadanlıqların görüntülərinin lazımi səviyyədə olmasını və tələb edilən qaydada işləməsinin təmin etdiyini müəyyənləşdirmək üçün gündəlik keçirilən vaxtaşırı dövri sınaq üçün nəzərdə tutulmuş vasitə qismində istifadə edilir.
 5.3. Kombinə edilmiş sınaq nümunəsi operator tərəfindən əl yükünə və baqaja baxış üçün istifadə edilən rentgen sistemlərinin xarakteristikasının beynəlxalq standartlara uyğun olub-olmamasını təyin edir.
 5.4. Kombinə edilmiş sınaq nümunələrindən istifadə zamanı əldə edilən nəticələr nəzərə alınır və sınağın məlumat cədvəlində qeyd edilir.
@@ -86,5 +86,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2.2.5. skaner portalı - insan bədənində gizlədilmiş əşyaların aşkar edilməsi üçün avadanlıq;
     2.2.9. aviasiya təhlükəsizliyi sahəsində istifadəsinə Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən olunmuş qaydada icazə verilən beynəlxalq və yerli tələblərə cavab verən digər avadanlıqlar.
 [^7]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 2.11-ci bəndində “bu nəticələr qeydiyyata alındıqdan sonra NRYTN yanında DMAA-ya” sözləri “NRYTN yanında DMAA-nın tələbinə əsasən” sözləri ilə əvəz edilmişdir.
-[^8]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 5-ci hissəsinin adında və 5.1-ci bəndində “dövri” sözü “ümumi” sözü ilə əvəz edilmişdir.
-[^9]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”na yeni məzmunda 5.1-1-ci bənd əlavə edilmişdir.
+[^8]: 8 may 2021-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 3.3-cü bəndində “müəyyən edilmiş” sözləri “beynəlxalq” sözü ilə əvəz edilmişdir.
+[^9]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 5-ci hissəsinin adında və 5.1-ci bəndində “dövri” sözü “ümumi” sözü ilə əvəz edilmişdir.
+[^10]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”na yeni məzmunda 5.1-1-ci bənd əlavə edilmişdir.
