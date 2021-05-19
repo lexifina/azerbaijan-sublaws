@@ -176,7 +176,7 @@ Dövlət Sosial Müdafiə Fondunun Nizamnaməsi
 5.4. Fond öz əmlakından yalnız Nizamnaməsində müəyyən olunmuş məqsədlərə uyğun istifadə edir. Fond balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.5. Qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Fondun onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququ vardır.
 5.6. Fondun mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə, müvafiq olaraq, dövlət büdcəsinə və ya yerli büdcəyə köçürülə bilər.
-5.7. Fondun gəlir və xərcləri üzrə əməliyyatlar (saxlanma xərcləri istisna olmaqla) xəzinə hesabı vasitəsilə həyata keçirilir.
+5.7. Fondun gəlir və xərcləri üzrə əməliyyatlar (saxlanma xərcləri və dövlət icbari şəxsi sığortası vəsaitləri istisna olmaqla) xəzinə hesabı vasitəsilə həyata keçirilir.[^1]
 5.8. Fondun məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənən qiymətlərə aid deyildir.
 6. Fondun fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Fondun fəaliyyətinə nəzarəti Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -631,3 +631,5 @@ Sosial Xidmətlər Agentliyinin Nizamnaməsi
 7.5. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+
+[^1]: 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 5.7-ci bəndinə “saxlanma xərcləri” sözlərindən sonra “və dövlət icbari şəxsi sığortası vəsaitləri” sözləri əlavə edilmişdir.
