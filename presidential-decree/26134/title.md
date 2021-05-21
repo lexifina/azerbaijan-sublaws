@@ -19,7 +19,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 1.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının “Avtomobil yolları haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Nəqliyyat Nazirliyi “Avtomobil yolları haqqında” Azərbaycan Respublikası Qanununun 34-1-ci maddəsinin birinci hissəsinin on birinci bəndinə uyğun olaraq, avtomobillərin karxana avtomobillərinə aid edilməsinə dair tələbləri iki ay müddətində müəyyən etsin.
-3. Müəyyən edilsin ki:
+3. Müəyyən edilsin ki:[^1]
 3.1. “Avtomobil yolları haqqında” Azərbaycan Respublikası Qanununun 21-ci maddəsinin altıncı hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 3.2. həmin Qanunun 10-1-ci maddəsinin üçüncü, 14-cü maddəsinin ikinci, 15-ci maddəsinin səkkizinci, 15-1-ci maddəsinin üçüncü, 15-2-ci maddəsinin ikinci, 19-2-ci maddəsinin birinci, 25-ci maddəsinin yeddinci, 29-cu maddəsinin on ikinci və 40-2-ci maddəsinin birinci hissələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
 3.3. həmin Qanunun 15-1-ci maddəsinin dördüncü hissəsində, 19-2-ci maddəsinin ikinci hissəsinin birinci cümləsində, 25-ci maddəsinin ikinci, beşinci və altıncı hissələrində, 34-1-ci maddəsinin birinci hissəsinin on birinci bəndində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nəqliyyat Nazirliyi həyata keçirir;
@@ -31,3 +31,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 iyul 2013-cü il
 № 933
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 may 2021-ci il tarixli 1342 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 21 may 2021-ci il, № 103, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 449)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 may 2021-ci il tarixli 1342 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə ləğv edilmişdir.

@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Avtomobil yolları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
-3. Müəyyən edilsin ki:
+3. Müəyyən edilsin ki:[^1]
 3.1. “Avtomobil yolları haqqında” Azərbaycan Respublikası Qanununun 14-cü maddəsinin üçüncü hissəsinin üçüncü abzasında, 15-1-ci maddəsinin dördüncü və altıncı hissələrində, 18-ci maddəsinin birinci və 19-2-ci maddəsinin ikinci hissələrinin birinci cümlələrində, 21-ci maddəsinin altıncı (hər iki halda), 25-ci maddəsinin ikinci, beşinci və altıncı hissələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 3.2. həmin Qanunun 21-ci maddəsinin altıncı hissəsində ikinci halda “orqan” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
 3.3. həmin Qanunun 14-cü maddəsinin üçüncü hissəsinin üçüncü abzasında və 15-1-ci maddəsinin altıncı hissəsində “orqan (qurum)” dedikdə yol hərəkətinin təhlükəsizliyi sahəsində Azərbaycan Respublikasının Daxili İşlər Nazirliyi, habelə Bakı şəhərinin inzibati ərazisində Bakı Nəqliyyat Agentliyi, sərnişin və yük daşımaları sahəsində Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Bakı, Sumqayıt və Gəncə şəhərlərinin inzibati ərazilərində müntəzəm şəhərdaxili sərnişindaşımaya münasibətdə isə, müvafiq olaraq, Bakı Nəqliyyat Agentliyi, Sumqayıt və Gəncə şəhər icra hakimiyyətlərinin başçıları yanında Avtomobil Nəqliyyatı ilə Sərnişindaşıma idarələri nəzərdə tutulur;
@@ -18,3 +18,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 yanvar 2019-cu il
 № 504
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 may 2021-ci il tarixli 1342 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 21 may 2021-ci il, № 103, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 449)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 may 2021-ci il tarixli 1342 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə ləğv edilmişdir.
