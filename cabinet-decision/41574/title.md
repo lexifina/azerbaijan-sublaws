@@ -28,6 +28,7 @@ QAYDALARI
 2.1.9. domen adlarının reyestri (bundan sonra – Reyestr) - “az” ölkə kodlu yüksək səviyyəli domen zonasında qeydiyyata alınan domen adları haqqında məlumatları özündə cəmləşdirən elektron informasiya ehtiyatı;
 2.1.10. qeydiyyatın ləğv edilməsi - domen adı haqqında məlumatların Reyestrdən çıxarılması;
 2.1.11. Sifarişçi - bu Qaydalara uyğun olaraq domen adının qeydiyyatı ilə bağlı domen adlarının qeydiyyatçısına müraciət edən hüquqi və ya fiziki şəxs;
+2.1.11-1. domen adlarının milli inzibatçısı - “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının inzibatçılığını həyata keçirən səlahiyyətli şəxs.[^1]
 2.1.12. “Stop-list” siyahısı - domen adı kimi qeydiyyatına məhdudiyyət və ya qadağa qoyulmuş söz və ya ifadələrdən ibarət siyahı;
 2.1.13. ehtiyatda saxlanılan domen adları - dövlət ehtiyacları üçün nəzərdə tutulan domen adları, ümuməhəmiyyətli domen adları, ümumistifadəli ikinci səviyyəli domen adları;
 2.1.14. DNS - domen adları sistemi (Domain Name System). İnternetə qoşulmuş kompüter, xidmət və digər resurslara ad verən iyerarxik mərkəzləşmiş sistem;
@@ -37,7 +38,7 @@ QAYDALARI
 2.2. İstifadəçilərin istifadəsi üçün “biz.az”, “co.az”, “com.az”, “info.az”, “int.az”, “edu.az”, “gov.az”, “mil.az” “name.az”, “net.az”, “org.az” və “pp.az” kimi ikinci səviyyəli (“generic” tipli) domen zonaları müəyyənləşdirilir.
 2.3. Bu Qaydalarda istifadə olunan digər anlayışlar “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş mənaları ifadə edir.
 3. Domen adlarının qeydiyyatı
-3.1. “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının inzibatçılığı domen adlarının milli inzibatçısı (bundan sonra – Milli inzibatçı), domen adlarının qeydiyyatı və onlara texniki xidmət isə yerli və ya xarici qeydiyyatçılar tərəfindən aparılır.
+3.1. “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının inzibatçılığı domen adlarının milli inzibatçısı (bundan sonra – Milli inzibatçı), domen adlarının qeydiyyatı və onlara texniki xidmət isə yerli və ya xarici qeydiyyatçılar tərəfindən aparılır. “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının qeydiyyatı və onlara texniki xidmət üzrə ödənişin məbləği Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra – Nazirlik) ilə razılaşdırılmaqla, Milli inzibatçı tərəfindən müəyyən edilir. [^2]
 3.2. “gov.az” domen zonasının inzibatçılığı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş müvafiq qaydalara uyğun tənzimlənir.
 3.3. Bu Qaydaların tələblərinə cavab verən domen adlarının qeydiyyatı aparılır.
 3.4. Qeydiyyatçılar domen adlarının qeydiyyatının sadələş-dirilməsi və sürətləndirilməsi məqsədi ilə bu Qaydaların tələbləri nəzərə alınmaqla, qeydiyyatın elektron formada aparılmasını təşkil edirlər.
@@ -70,7 +71,7 @@ QAYDALARI
 4.1.1. domen adı ən azı 3 (üç) və ən çoxu 63 simvoldan ibarət ola bilər;
 4.1.2. domen adında yalnız ingilis (Azərbaycan Respublikasının dövlət dilində domen adlarının qeydiyyatı tətbiq edildiyi halda isə, həmçinin Azərbaycan) əlifbasında mövcud olan hərflər, ərəb rəqəmləri (0-9) və defis (-) işarəsi ola bilər;
 4.1.3. domen adının başlanğıcında və sonunda defis (-) işarəsindən, habelə domen adında ardıcıl defis (-) işarələrindən istifadə oluna bilməz.
-4.2. Domen adının seçilməsi zamanı Azərbaycan Respublikasına aid coğrafi adlardan (rayon, şəhər, bölgə, dağ, çay, qoruq və s.), özünün, varislərinin və ya qanuni nümayəndələrinin razılığı olmadan görkəmli və tanınmış şəxsiyyətlərin soyadlarından, adlarından, təxəllüslərindən və bunlardan yaranan ifadələrdən, onların müxtəlif dillərə tərcümə edilmiş formalarından istifadəyə yol verilmir. Belə domen adlarının qeydiyyatı həmin şəxslərin, onların varislərinin və ya qanuni nümayəndələrinin razılığı əsasında və Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ilə (bundan sonra - Nazirlik) razılaşdırıldıqdan sonra qeydiyyata alınır.
+4.2. Domen adının seçilməsi zamanı Azərbaycan Respublikasına aid coğrafi adlardan (rayon, şəhər, bölgə, dağ, çay, qoruq və s.), özünün, varislərinin və ya qanuni nümayəndələrinin razılığı olmadan görkəmli və tanınmış şəxsiyyətlərin soyadlarından, adlarından, təxəllüslərindən və bunlardan yaranan ifadələrdən, onların müxtəlif dillərə tərcümə edilmiş formalarından istifadəyə yol verilmir. Belə domen adlarının qeydiyyatı həmin şəxslərin, onların varislərinin və ya qanuni nümayəndələrinin razılığı əsasında və Nazirliklə razılaşdırıldıqdan sonra qeydiyyata alınır. [^3]
 4.3. İctimai qaydaya, mənəviyyata və ya əxlaqi normalara zidd, insan ləyaqətini alçaldan, milli ədavəti qızışdıran, dini dəyərləri təhqir və təhrif edən, qəddarlığı, zorakılığı və qanunla qadağan edilən digər hərəkətləri müdafiə edən söz və ya ifadələrin domen adında istifadəsinin qarşısının alınması məqsədi ilə sahə üzrə beynəlxalq təcrübə və Nazirliyin rəyi nəzərə alınmaqla, Milli inzibatçı tərəfindən “Stop-list” siyahısı müəyyən olunur.
 4.4. Domen adında ictimai qaydaya, mənəviyyata və ya əxlaqi normalara zidd, insan ləyaqətini alçaldan, milli ədavəti qızışdıran, dini dəyərləri təhqir və təhrif edən, zorakılığı və qanunla qadağan edilən digər hərəkətləri ifadə edən söz və ya ifadələrdən, onların qısaldılmış və ya müxtəlif dillərə tərcümə edilmiş formalarından istifadəyə yol verilmir. Belə hallar olduqda Qeydiyyatçı domen adının qeydiyyata alınmasından imtina etmək və ya qeydiyyatı ləğv etməklə yanaşı, müvafiq domen adının “Stop-list” siyahısına daxil edilməsi məqsədi ilə Milli inzibatçıya bildiriş göndərir.
 4.5. Domen adının seçilməsi zamanı sifarişçilərə rəsmi adlarına, fəaliyyət istiqamətlərinə və ya onların həyata keçirəcəyi layihənin mahiyyətinə uyğun olan domen adının seçilməsi tövsiyə edilir.
@@ -165,7 +166,7 @@ Bir tərəfdən _____________________ (bundan sonra – Qeydiyyatçı) şəxsind
 2.1. Qeydiyyatçı Sifarişçinin müraciəti əsasında bu Müqavilədə göstərilən şərtlərlə aşağıdakı cədvəldə qeyd olunan “az” ölkə kodlu yüksək səviyyəli domen adını Sifarişçiyə təsis edir. Bu domen adına texniki xidmətin göstərilməsi və müvafiq məlumatların “Domen adların reyestrinə” (bundan sonra – Reyestr) daxil edilməsi öhdəliyini müəyyən olunmuş müddətdə üzərinə götürür.
 Sıra №-si | Domen adı | Müddət (il) | Qeyd
 2.2. Domen adının qeydiyyata alınması və ona texniki xidmətin göstərilməsi yalnız xidməthaqqı ödənildikdən sonra həyata keçirilir. Domen adı ilə bağlı məlumatlar Reyestrə daxil edildiyi andan qeydiyyata alınmış hesab edilir.
-3. Təkliflərin hüquq və vəzifələri
+3. Tərəflərin hüquq və vəzifələri[^4]
 3.1. Sifarişçinin vəzifələri:
 3.1.1. ona təsis edilmiş domen adı ilə bağlı fəaliyyətini Azərbaycan Respublikasının qanunvericiliyinə, həmçinin “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”na (bundan sonra – Qaydalar) uyğun olaraq təşkil etmək;
 3.1.2. domen adının qeydiyyatı zamanı başqalarının məlumatlarından istifadə etməmək, düzgün, tam və həqiqi məlumatlar təqdim etmək, üçüncü şəxslərin hüquqlarını və qanuni mənafelərini pozmamaq və Qaydalardan irəli gələn digər öhdəlikləri təmin etmək;
@@ -249,3 +250,11 @@ Sıra №-si | Məlumatın adı
 4.1. | əsas DNS serverin adı və İP ünvanı
 4.2. | əlavə DNS serverin adı və İP ünvanı
 5. | Qeydiyyat müddəti
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 may 2021-ci il, № 107, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 526)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”na yeni məzmunda 2.1.11-1-ci yarımbənd əlavə edilmişdir.
+[^2]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”nın 3.1-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^3]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”nın 4.2-ci bəndində “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ilə (bundan sonra – Nazirlik)” sözləri “Nazirliklə” sözü ilə əvəz edilmişdir.
+[^4]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”nın “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”na əlavənin 3-cü hissəsinin adında “Təkliflərin” sözü “Tərəflərin” sözü ilə əvəz edilmişdir.
