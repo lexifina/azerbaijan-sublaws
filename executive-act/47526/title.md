@@ -1,0 +1,12 @@
+AZƏRBAYCAN RESPUBLİKASI MALİYYƏ NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ Q-12
+Bakı şəhəri | 21 may 2021-ci il
+“Azərbaycan Respublikasının Vahid Büdcə Təsnifatına uyğun olaraq büdcə xərclərinin iqtisadi təsnifatı üzrə ayrılmış vəsaitlərin istifadəsinin İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən maliyyə hesabatlarını tərtib edən dövlət büdcəsindən maliyyələşən təşkilatlar üçün Hesablar Planının müvafiq hesablarında və subhesablarında əks etdirilməsi qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 2020-ci il 10 mart tarixli Q-08 nömrəli Qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyi haqqında Əsasnamə”nin 7.11-ci bəndini və 21-ci hissəsini rəhbər tutaraq, “Sosial müavinətlər haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 29 dekabr tarixli 241-VIQD nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 15 yanvar tarixli 39s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 2020-ci il 10 mart tarixli Q-08 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vahid Büdcə Təsnifatına uyğun olaraq büdcə xərclərinin iqtisadi təsnifatı üzrə ayrılmış vəsaitlərin istifadəsinin İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən maliyyə hesabatlarını tərtib edən dövlət büdcəsindən maliyyələşən təşkilatlar üçün Hesablar Planının müvafiq hesablarında və subhesablarında əks etdirilməsi qaydası”nın 2.7.2-ci yarımbəndində aşağıdakı dəyişikliklər edilsin:
+1.1. birinci cümlədə “hərbi xidmətdə olanların” sözləri “həqiqi hərbi xidmət hərbi qulluqçularının” sözləri ilə əvəz edilsin;
+1.2. 2-ci abzasın ikinci cümləsində “xidmətdə olan ailələrin” sözləri “xidmət hərbi qulluqçularının” sözləri ilə əvəz edilsin.
+2. Nazirliyin aparatının Uçot siyasəti şöbəsinə tapşırılsın ki, bu qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
+Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Samir Şərifov
