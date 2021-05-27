@@ -374,7 +374,7 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 1.11.3.4 | Müfəssəl ərazi planlaşdırılması sənədlərinin hazırlanması | 500 000,0 | 500 000,0
 1.11.4 | Geodeziya və faydalı qazıntılar | 15 100 000,0 | 15 100 000,0
 1.11.4.1 | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi | 6 900 000,0 | 6 900 000,0
-1.11.4.2 | Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik | 8 200 000,0 | 8 200 000,0
+1.11.4.2 | Azərbaycan Respublikasının Minatəmizləmə Agentliyi[^1] | 8 200 000,0 | 8 200 000,0
 1.11.5 | Yanacaq və enerji kompleksi | 1 900 000,0 | 1 900 000,0
 1.11.5.1 | Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi | 1 900 000,0 | 1 900 000,0
 1.11.6 | İqtisadi fəaliyyət sahələri üzrə tətbiqi tədqiqatlar | 1 500 000,0 | 1 500 000,0
@@ -474,4 +474,9 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 30 dekabr 2020-ci il
-№1241
+№ 1241
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 may 2021-ci il tarixli 1345 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 27 may 2021-ci il, № 108)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 may 2021-ci il tarixli 1345 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.4.2-ci yarımbənddə “Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik” sözləri “Azərbaycan Respublikasının Minatəmizləmə Agentliyi” sözləri ilə əvəz edilmişdir.

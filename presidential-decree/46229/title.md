@@ -14,7 +14,7 @@ Ermənistan Respublikası silahlı qüvvələrinin 2020-ci il sentyabrın 27-də
 4.6. Azərbaycan Respublikasının Maliyyə Nazirliyi;
 4.7. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi;
 4.8. Azərbaycan Respublikasının Mədəniyyət Nazirliyi;
-4.9. Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik;
+4.9. Azərbaycan Respublikasının Minatəmizləmə Agentliyi;[^2]
 4.10. müvafiq yerli icra hakimiyyəti orqanları.
 5. Zərurət olduqda, əməliyyat qərargahlarının fəaliyyətinə bu Fərmanın 4-cü hissəsində nəzərdə tutulanlardan başqa, digər dövlət orqanlarının (qurumlarının) nümayəndələri cəlb oluna bilər.
 6. Müvəqqəti komendantlıqlar fəaliyyət göstərdikləri ərazilərdə aşağıdakı vəzifələrin yerinə yetirilməsini təşkil etsinlər:
@@ -23,8 +23,8 @@ Ermənistan Respublikası silahlı qüvvələrinin 2020-ci il sentyabrın 27-də
 6.3. aşkar edilən hərbi texnikanın, silahın, döyüş sursatının, zəhərləyici və partlayıcı maddələrin toplanması, inventarlaşdırılması və mühafizəsi;
 6.4. kənd təsərrüfatı texnikası istisna olmaqla, digər mülki təyinatlı texnikanın, nəqliyyat vasitələrinin inventarlaşdırılması, saxlanılması və mühafizəsi;
 6.5. aşkar edilmiş sənədlərin uçotunun aparılması və sonrakı təhlil üçün mühafizəsi;
-6.5-1. Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsinin müəyyən etdiyi giriş-çıxışın xüsusi rejiminin tətbiqinin təmin edilməsi.[^2]
-6.6. hərbi vəziyyət rejiminin təmin olunması üçün “Hərbi vəziyyət haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş digər tədbirlərin həyata keçirilməsi.[^3]
+6.5-1. Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsinin müəyyən etdiyi giriş-çıxışın xüsusi rejiminin tətbiqinin təmin edilməsi.[^3]
+6.6. hərbi vəziyyət rejiminin təmin olunması üçün “Hərbi vəziyyət haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş digər tədbirlərin həyata keçirilməsi.[^4]
 7. Müvəqqəti komendantlıqlar aidiyyəti dövlət orqanları (qurumları) ilə birlikdə aşağıdakı vəzifələri yerinə yetirsinlər:
 7.1. Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik ilə birlikdə minalardan təmizləmə və zərərsizləşdirmə işlərinin aparılması üçün zəruri tədbirlər görülməsi;
 7.2. Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti ilə birlikdə terrorçuluq, casusluq, təxribat və Azərbaycan Respublikasına qarşı yönəldilmiş digər qanunazidd fəaliyyətin qarşısının alınması;
@@ -39,7 +39,7 @@ Ermənistan Respublikası silahlı qüvvələrinin 2020-ci il sentyabrın 27-də
 10. Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının İcbari Tibbi Sığorta üzrə Dövlət Agentliyi işğaldan azad olunmuş ərazilərdə fəaliyyət göstərən dövlət orqanlarının (qurumlarının) əməkdaşlarına təxirəsalınmaz tibbi yardım göstərilməsinin və digər səhiyyə xidmətlərinin təşkili məqsədilə zəruri tədbirlər görsünlər.
 11. “Azərişıq” Açıq Səhmdar Cəmiyyəti, “Azərsu” Açıq Səhmdar Cəmiyyəti və Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi işğaldan azad olunmuş ərazilərdə dövlət orqanlarının (qurumlarının) normal fəaliyyəti üçün müvafiq binaların elektrik enerjisi, su və təbii qaz ilə təminatını həyata keçirsinlər.
 12. “Azərkosmos” Açıq Səhmdar Cəmiyyəti işğaldan azad olunmuş ərazilərin peyk təsvirlərini, digər geoinformasiya məlumatlarını və müxtəlif məzmunlu təhlilləri müvafiq dövlət orqanlarının (qurumlarının) sorğuları əsasında onlara təqdim etsin.
-12-1. Bu Fərmanın 4-cü, 5-ci, 7-ci və 8-ci hissələri Azərbaycan Respublikası Prezidentinin xüsusi nümayəndələrinin təyin edildiyi ərazilərə şamil edilmir.[^4]
+12-1. Bu Fərmanın 4-cü, 5-ci, 7-ci və 8-ci hissələri Azərbaycan Respublikası Prezidentinin xüsusi nümayəndələrinin təyin edildiyi ərazilərə şamil edilmir.[^5]
 13. Azərbaycan Respublikası Prezidentinin Administrasiyası müvəqqəti komendantlıqların fəaliyyətinə ümumi nəzarəti həyata keçirsin.
 14. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Fərmanda nəzərdə tutulan tədbirlərin maliyyələşməsinə dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin.
 15. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn digər məsələləri həll etsin.
@@ -53,6 +53,7 @@ Bakı şəhəri, 29 oktyabr 2020-ci il
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 dekabr 2020-ci il tarixli 1210 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Preambulanın ikinci abzasından “və “Hərbi vəziyyət elan edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 27 sentyabr tarixli 1166 nömrəli Fərmanından irəli gələn vəzifələrin icrasının təmin olunması” sözləri çıxarılmışdır.
-[^2]: 4 fevral 2021-ci il tarixli 1278 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.5-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 6.5-1-ci yarımbənd əlavə edilmişdir.
-[^3]: 11 dekabr 2020-ci il tarixli 1210 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.5-ci bəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur və 6.6-cı bənd ləğv edilmişdir.
-[^4]: 4 fevral 2021-ci il tarixli 1278 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 12-1-ci hissə əlavə edilmişdir.
+[^2]: 26 may 2021-ci il tarixli 1345 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.9-cu və 7.1-ci bəndlərdə “Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik” sözləri “Azərbaycan Respublikasının Minatəmizləmə Agentliyi” sözləri ilə əvəz edilmişdir.
+[^3]: 4 fevral 2021-ci il tarixli 1278 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.5-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 6.5-1-ci yarımbənd əlavə edilmişdir.
+[^4]: 11 dekabr 2020-ci il tarixli 1210 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.5-ci bəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur və 6.6-cı bənd ləğv edilmişdir.
+[^5]: 4 fevral 2021-ci il tarixli 1278 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 12-1-ci hissə əlavə edilmişdir.
