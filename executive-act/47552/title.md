@@ -1,0 +1,16 @@
+AZƏRBAYCAN RESPUBLİKASININ ƏDLİYYƏ NAZİRLİYİ
+KOLLEGİYA QƏRARI
+№ 3-N
+Bakı şəhəri 21 may 2021-ci il
+Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”nda və 2015-ci il 30 iyun tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”da dəyişiklik edilməsi barədə
+“Şərti maliyyə vahidi haqqında” Azərbaycan Respublikası Qanununun ləğv edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 22 dekabr tarixli 229-VIQ nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər haqqında” Nazirlər Kabinetinin 2021-ci il 19 yanvar tarixli 54s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 391 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”nin 19-cu bəndini rəhbər tutaraq Kollegiya
+QƏRARA ALIR:
+1. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”nda və 2015-ci il 30 iyun tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”da dəyişikliklər təsdiq edilsin (əlavə olunur).
+2. Bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A. Əliyev).
+3. Qərar aidiyyəti ədliyyə orqanlarına göndərilsin (E.Qasımov).
+Azərbaycan Respublikasının ədliyyə naziri
+I dərəcəli dövlət ədliyyə müşaviri | Fikrət Məmmədov
+ | Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının “21” may 2021-ci il tarixli “3-N” nömrəli qərarı ilə təsdiq edilmişdir
+Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”nda və 2015-ci il 30 iyun tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”da dəyişikliklər:
+1. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2011-ci il 29 dekabr tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Cəzaçəkmə müəssisələrinin Daxili İntizam Qaydaları”na 6, 20, və 25 nömrəli əlavələrdə “şərti maliyyə vahidi məbləğinin min mislindən iki min mislinədək” sözləri “min manatdan iki min manatadək” sözləri ilə “şərti maliyyə vahidi məbləğinin üç min mislindən beş min mislinədək” sözləri “üç min manatdan beş min manatadək” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2015-ci il 30 iyun tarixli 7-N nömrəli Qərarı ilə təsdiq edilmiş “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”a 35 nömrəli əlavədə “şərti maliyyə vahidi məbləğinin min mislindən iki min mislinədək” sözləri “min manatdan iki min manatadək” sözləri ilə “şərti maliyyə vahidi məbləğinin üç min mislindən beş min mislinədək” sözləri “üç min manatdan beş min manatadək” sözləri ilə əvəz edilsin.
