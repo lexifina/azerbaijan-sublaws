@@ -29,7 +29,7 @@ Qeyd edilən halların aradan qaldırılması, ölkənin milli sərvətlərinin,
 4.11. Azərbaycan Respublikası Prezidentinin 2003-cü il 23 oktyabr tarixli 975 nömrəli Fərmanı ilə təsdiq edilmiş “Yer təkinin istifadəyə verilməsi üzrə müsabiqə və hərracların keçirilməsi qaydaları və şərtləri haqqında Əsasnamə”də müsabiqə və hərracın keçirilmə mexanizminin təkmilləşdirilməsi ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.12. yerin təkinin geoloji öyrənilməsinə və mineral xammal bazasından səmərəli istifadəyə dair dövlət proqramının layihəsini altı ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.13. Azərbaycan Respublikasında yayılmış faydalı qazıntı yataqlarının qanunsuz işlənməsi nəticəsində dəymiş ziyana görə normativləri iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
-4.14. yerin təkinin istifadəyə birbaşa danışıqlar yolu ilə verilməsi hallarının yeni siyahısını iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+4.14. yerin təkinin (qiymətli və əlvan (o cümlədən nəcib) metallar, qiymətli daş yataqları və təzahürləri istisna olmaqla) istifadəyə birbaşa danışıqlar yolu ilə verilməsi hallarının yeni siyahısını iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;[^1]
 4.15. beynəlxalq təcrübə nəzərə alınmaqla, faydalı qazıntı ehtiyatlarının və proqnoz resurslarının təsnifatını iki ay müddətində müəyyən edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.16. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 5. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi:
@@ -60,3 +60,8 @@ Qeyd edilən halların aradan qaldırılması, ölkənin milli sərvətlərinin,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 iyul 2018-ci il
 №205
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 may 2021-ci il tarixli 1349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 may 2021-ci il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 456)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 may 2021-ci il tarixli 1349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.14-cü bəndinə “yerin təkinin” sözlərindən sonra “(qiymətli və əlvan (o cümlədən nəcib) metallar, qiymətli daş yataqları və təzahürləri istisna olmaqla)” sözləri əlavə edilmişdir.
