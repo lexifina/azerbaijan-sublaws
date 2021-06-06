@@ -15,6 +15,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.3. yaşı 18-dən aşağı olan şəxslərdən başqa, idman və sağlamlıq-bərpa obyektlərindən yalnız COVID-19 pasportu (COVID-19-a qarşı peyvənd sertifikatına malik olan) və ya COVID-19-a qarşı immunitet sertifikatı (COVID-19-dan sağalaraq immunitetə malik olan) olan şəxslər istifadə edə bilərlər;
 2.4. 2021-ci il iyulun 1-dən etibarən COVID-19 pasportu və ya COVID-19-a qarşı immunitet sertifikatı tələbi müəyyən edilən iş və xidmət sahələrinin işçilərinin ən azı 80 faizinin belə pasporta və ya sertifikata malik olması tələb olunur;
 2.5. bu Qərarın 2.1-ci və 2.2-ci bəndlərində nəzərdə tutulan iş və xidmət sahələrində koronavirus infeksiyasına qarşı Azərbaycan Respublikası Nazirlər Kabinetinin qərarları ilə, həmçinin digər dövlət orqanları (qurumları) tərəfindən müəyyən edilmiş bütün tələblərə və metodiki göstərişlərə əməl edilməsi məcburidir;
+2.5-1. 2021-ci il 10 iyun tarixindən etibarən hava nəqliyyatı vasitəsilə aşağıdakı şəxslərin Azərbaycan Respublikasına giriş-çıxışına icazə verilir:[^1]
+2.5-1.1. Rusiya Federasiyasının və Türkiyə Respublikasının vətəndaşlarına:
+1. yaşı 18-dən yuxarı olan şəxslərə münasibətdə – yalnız COVID-19 pasportu (COVID-19-a qarşı tam peyvənd olunmasını və ya COVID-19-dan sağalaraq immunitetə malik olmasını təsdiq edən sənəd) və uçuşdan əvvəl 72 saat ərzində verilmiş COVID-19-a dair PCR testinin neqativ nəticəsini təsdiq edən sənəd əsasında;
+2. 1–18 yaş arasında olan şəxslərə münasibətdə – yalnız uçuşdan əvvəl 72 saat ərzində verilmiş COVID-19-a dair PCR testinin neqativ nəticəsini təsdiq sənəd əsasında;
+2.5-1.2. 2021-ci ildə futbol üzrə Avropa çempionatının Bakı şəhərində keçiriləcək 4 oyununda iştirak edən futbol komandalarının təmsil etdikləri ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan vətəndaşlığı olmayan şəxslərə münasibətdə - Azərbaycan Respublikası Prezidentinin 2021-ci il 13 aprel tarixli 2576 nömrəli Sərəncamının 2-ci hissəsində göstərilən sənədlərdən hər hansı birini və uçuşdan əvvəl 72 saat ərzində verilmiş COVID-19-a dair PCR testinin neqativ nəticəsini təsdiq edən sənəd əsasında.
+2.5-1.3. bu Qərarın 2.5-1-ci bəndində nəzərdə tutulan şəxslər Azərbaycan Respublikasını tərk edərkən onlardan COVID-19-a dair PCR testi tələb olunmur.
 2.6. 2021-ci ildə futbol üzrə Avropa çempionatının Bakı şəhərində keçiriləcək 4 oyununda məhdud sayda tamaşaçının iştirakına icazə verilir;
 2.7. bu Qərarın tələblərinin pozulmasına görə fiziki, hüquqi və vəzifəli şəxslər Azərbaycan Respublikasının İnzibati Xətalar və Cinayət məcəllələrində nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
 3. “Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 12 sentyabr tarixli 336 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 9, maddələr 1209, 1231, № 10, maddələr 1274, 1275, 1278, 1283, 1298, 1314, 1315, № 11, maddələr 1387, 1394, № 12, maddələr 1588, 1592, 1612; 2021, № 1, maddələr 92, 106; Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 3 mart tarixli 48 nömrəli, 19 mart tarixli 71, 72 nömrəli və 19 aprel tarixli 100 nömrəli qərarları) aşağıdakı dəyişikliklər edilsin:
@@ -31,3 +37,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 26 may 2021-ci il
 № 151
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 iyun 2021-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 iyun 2021-ci il, № 116)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 iyun 2021-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-1-ci bənd əlavə edilmişdir.
