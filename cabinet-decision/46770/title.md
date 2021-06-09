@@ -20,7 +20,7 @@ QAYDASI
 1.4. Reyestr Azərbaycan Respublikasının mülkiyyətidir.
 1.5. Reyestrin saxlanılması, fəaliyyəti və inkişafı üzrə xərclər dövlət büdcəsi və qanunvericiliklə qadağan edilməyən digər mənbələr hesabına maliyyələşdirilir.
 1.6. Reyestr Azərbaycan Respublikasının dövlət dilində elektron daşıyıcılarda aparılır.
-1.7. Reyestrin formalaşdırılması, aparılması, digər dövlət qurumlarının informasiya sistemləri və ehtiyatları ilə inteqrasiyası, arxivləşdirilməsi və digər məsələlər Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” (bundan sonra – Qaydalar) ilə tənzimlənir.
+1.7. Reyestrlə bağlı bu Qayda ilə tənzimlənməyən məsələlər Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” (bundan sonra – Qaydalar) ilə tənzimlənir.[^1]
 1.8. Reyestrin aparılmasını təmin edən səlahiyyətli orqan Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyidir (bundan sonra – operator).
 2. Reyestrin fəaliyyət prinsipləri
 2.1. Reyestr operatorun hüquqlarının həyata keçirilməsi, funksiyalarının və vəzifələrinin icrası məqsədilə Qaydaların 2.1-ci bəndində qeyd edilən prinsiplər nəzərə alınmaqla formalaşdırılır.
@@ -46,7 +46,7 @@ QAYDASI
 4.3. Reyestrin fəaliyyətinin və məlumat mübadiləsinin təkmilləşdirilməsi məqsədilə profilaktik tədbirlər görülür.
 4.4. İstifadəçi fiziki şəxslər özləri haqqında e-sosial internet portalında yaradılmış elektron kabinetləri vasitəsilə istifadəçi dövlət və yerli özünüidarəetmə orqanları, hüquqi şəxslər isə Qaydaların 4-cü hissəsi ilə müəyyən edilmiş qaydada Reyestrdən məlumat əldə edirlər.
 4.5. İstifadəçilər Reyestrin fəaliyyəti ilə bağlı operatora təkliflər verə bilərlər.
-5. Reyestrə inteqrasiya olunmalı məlumatlar və onların dövriliyi
+5. Reyestrə inteqrasiya olunmalı məlumatlar və onların dövriliyi[^2]
 5.1. Reyestrə, habelə Reyestrdən Elektron Hökumət İnformasiya Sistemi vasitəsilə digər dövlət informasiya ehtiyatlarına və sistemlərinə ötürülən məlumatlar aşağıdakılardır:
 5.1.1. əlilliyi olan şəxsin:
 1. şəxsiyyətini təsdiq edən sənədin tipi;
@@ -85,15 +85,15 @@ QAYDASI
 5.1.12. əmək müqaviləsi bildirişi üzrə:
 1. müqavilənin bağlanılma tarixi;
 2. müddətli (müddət göstərilməklə)/müddətsiz olması;
-3. əməkhaqqının məbləği;
-4. vəzifəsi;
+3. işçinin aylıq əməkhaqqının məbləği (manatla); [^3]
+4. işçinin vəzifəsinin (peşəsinin) adı;
 5. işəgötürənin adı;
 5.1.13. məşğulluq üzrə:
 1. işaxtaran və ya işsiz kimi qeydiyyata alındığı tarix;
 2. işsizlikdən sığorta ödənişinin aylıq məbləği;
 3. kvota üzrə işlə təmin olunma barədə məlumat;
 4. özünüməşğulluq proqramı üzrə məlumatlar;
-5.1.14. pensiya, müavinət, təqaüd və ünvanlı dövlət sosial yardımı ödənişləri üzrə:
+5.1.14. əmək pensiyası, sosial müavinət, təqaüd və ünvanlı dövlət sosial yardımı ödənişləri üzrə: [^4]
 1. ödəniş və onun növü;
 2. təyinat tarixi;
 3. məbləği;
@@ -142,9 +142,21 @@ QAYDASI
 9. icbari tibbi sığorta çərçivəsində əlilliyi olan şəxslərə göstərilmiş tibbi xidmətlər və onların növləri;
 10. icbari tibbi sığorta çərçivəsində əlilliyi olan şəxslərə göstərilmiş tibbi xidmətlərin dəyəri;
 5.1.20. azadlıqdan məhrum edilmiş əlilliyi olan şəxslərin sayı və ümumi məhkum sayında çəkisi;
-5.1.21. ümumi və əlilliyi olan abituriyentlərin sayı;
+5.1.21. ümumi və əlilliyi olan abituriyentlərin sayı; [^5]
 5.1.22. dövlət qulluğuna qəbul olunmaq üçün imtahanlarda iştirak etmiş əlilliyi olan şəxslərin sayı;
 5.1.23. dövlət qulluğuna qəbul olunmaq üçün sertifikat almış əlilliyi olan şəxslərin sayı;
 5.1.24. ümumi və əlilliyi olan dövlət qulluqçularının sayı.
 5.2. Bu Qaydanın 5.1-ci bəndində qeyd edilən məlumatların MEİS-ə inteqrasiyası Qaydaların 4-cü hissəsinə uyğun olaraq həyata keçirilir.
 5.3. Bu Qaydanın 5.1-ci bəndində qeyd edilən məlumatlar Reyestr vasitəsilə verilmiş elektron sorğular əsasında və ya real vaxt rejimində inteqrasiya olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 671)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 1.7-ci bəndində “Reyestrin formalaşdırılması, aparılması, digər dövlət qurumlarının informasiya sistemləri və ehtiyatları ilə inteqrasiyası, arxivləşdirilməsi və digər” sözləri “Reyestrlə bağlı bu Qayda ilə tənzimlənməyən” sözləri ilə əvəz edilmişdir.
+[^2]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5-ci hissənin adından “və onların dövriliyi” sözləri çıxarılmışdır.
+[^3]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.12-ci yarımbəndin 3-cü və 4-cü abzasları yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3. əməkhaqqının məbləği;
+    4. vəzifəsi;
+[^4]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.14-cü yarımbəndində “pensiya, müavinət” sözləri “əmək pensiyası, sosial müavinət” sözləri ilə əvəz edilmişdir.
+[^5]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.21-ci və 5.1.24-cü yarımbəndlərindən “ümumi və” sözləri çıxarılmışdır.
