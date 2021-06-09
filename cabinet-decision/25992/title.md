@@ -27,7 +27,7 @@ Bakı şəhəri, 10 iyun 2013-cü il
 5.1. Xəstəlik, əlillik və ya ahıllıqla əlaqədar özünəqulluq qabiliyyəti olmayan, habelə ona qulluq və kömək göstərə biləcək əmək qabiliyyətli qohumları və ya qanuni nümayəndələri olmayan şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlər aşağıdakılardır:
 5.1.1. səhiyyə idarə və müəssisələri tərəfindən verilmiş tibbi arayış ;
 5.1.2. şəxsin əlilliyini müəyyən edən TSEK-in qərarı; [^4]
-5.1.3. şəxsə qulluq və kömək göstərə biləcək qohumlarının və ya qanuni nümayəndələrinin olmaması barədə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələrinin qərarı.[^5]
+5.1.3. şəxsə qulluq və kömək göstərə biləcək qohumlarının və ya qanuni nümayəndələrinin olmaması barədə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin müvafiq yerli qurumlarının qərarı.[^5]
 6. İctimai təhlükəli xəstəliyə tutulmalarına görə həyat fəaliyyəti məhdudlaşan şəxslər üzrə
 6.1. İctimai təhlükəli xəstəliyə tutulmasına görə həyat fəaliyyəti məhdudlaşan şəxsin çətin həyat şəraitində olması müayinənin nəticələri barədə ərazi üzrə səhiyyə idarə və müəssisələri tərəfindən verilmiş tibbi arayış əsasında təsdiq edilir.
 7. İnsan alverinin qurbanı olan şəxslər üzrə
@@ -56,6 +56,7 @@ Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002
 1. 28 fevral 2017-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2017-ci il, № 47Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 325)
 2. 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2019-cu il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 518)
 3. 25 aprel 2020-ci il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 aprel 2020-ci il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 495)
+4. 5 iyun 2021-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 667)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 aprel 2020-ci il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısı”nın 2.1.7-ci yarımbəndində “tərbiyə, müalicə, əhaliyə sosial xidmət və digər analoji müəssisələrdən” sözləri “uşaqlar üçün sosial xidmət müəssisələrindən” sözləri ilə əvəz edilmişdir.
@@ -63,4 +64,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısı”nın 3.1-ci bəndində “TSEK-nın müayinə aktından çıxarışla” sözləri “TSEK-in qərarı ilə” sözləri ilə əvəz edilmişdir.
 [^4]: 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısı”nın 5.1.2-ci yarımbəndində “təsdiq edən TSEK-nın müayinə aktından çıxarış” sözləri “müəyyən edən TSEK-in qərarı” sözləri ilə əvəz edilmişdir.
 [^5]: 28 fevral 2017-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.1.3-cü yarımbənddə “Dövlət Sosial Təminat Xidmətinin şəhər, rayon əhalisinin sosial müdafiəsi mərkəzlərinin” sözləri “Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələrinin” sözləri ilə əvəz edilmişdir.
+    5 iyun 2021-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısı”nın 5.1.3-cü yarımbəndində “Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələrinin” sözləri “Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin müvafiq yerli qurumlarının” sözləri ilə əvəz edilmişdir.
 [^6]: 28 fevral 2017-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11-ci hissənin mətnindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.

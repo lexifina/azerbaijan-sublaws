@@ -30,8 +30,8 @@ Burada :
 Ə - inzibati xəta haqqında protokol tərtib edən işçilərin vəzifə maaşına əlavə;
 ƏTPDM - əməkdaşın tərtib etdiyi protokoldan daxil olan cərimənin məbləğidir;
 3.3.2. qalan vəsait inzibati xətalar haqqında işlər üzrə icraatın aparılmasında iştirak edən digər işçilərin sayına bölünərək, onların vəzifə maaşına əlavə kimi ödənilir.
-3.4. Aylıq vəzifə maaşına əlavəyə gəlir vergisi və Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fonduna ayırmalar müvafiq qanunvericiliyə uyğun olaraq tətbiq edilir.
-4. Yekun müddəa[^5]
+3.4. Aylıq vəzifə maaşına əlavədən qanunla müəyyən edilmiş qaydada vergi, məcburi dövlət sosial sığorta haqqı, işsizlikdən sığorta haqqı və icbari tibbi sığorta haqqı tutulur.[^5]
+4. Yekun müddəa[^6]
 4.1. Bu Qaydaya Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla dəyişiklik edilə bilər.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 12 iyun tarixli 225 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 2 nömrəli əlavə
 Vəzifə (tarif) maaşlarına əlavə verilən işçilərin
@@ -45,10 +45,14 @@ SİYAHISI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 avqust 2019-cu il tarixli 339 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2019-cu il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №8, maddə 1446)
 2. 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 noyabr 2020-ci il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1384)
+3. 5 iyun 2021-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 667)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2-1-ci hissə əlavə edilmişdir.
 [^2]: 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 1.2-ci bəndində “25” rəqəmləri “18” rəqəmləri ilə əvəz edilmişdir.
 [^3]: 1 avqust 2019-cu il tarixli 339 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 2.1-ci bəndində “Azərbaycan Respublikası Maliyyə Nazirliyinin Dövlət Xəzinədarlığı Agentliyində” sözləri “Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Xəzinədarlıq Agentliyində” sözləri ilə əvəz edilmişdir.
 [^4]: 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 2.5-ci bəndində “1997-ci il 10 mart tarixli 16 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət” sözləri “2017-ci il 17 noyabr tarixli 502 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının dövlət” sözləri ilə əvəz edilmişdir.
-[^5]: 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 4-cü hissəsi ləğv edilmişdir.
+[^5]: 5 iyun 2021-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 3.4-cü bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.4. Aylıq vəzifə maaşına əlavəyə gəlir vergisi və Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fonduna ayırmalar müvafiq qanunvericiliyə uyğun olaraq tətbiq edilir.
+[^6]: 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 4-cü hissəsi ləğv edilmişdir.
