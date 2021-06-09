@@ -156,7 +156,7 @@ Bakı şəhəri, 30 dekabr 2015-ci il
 4.2. İkinci və üçüncü dərəcə əlillik 5 (beş) il müddətinə müəyyən edilir.İkinci dərəcə əlillik fasiləsiz olaraq 10 (on) il, üçüncü dərəcə əlillik fasiləsiz olaraq 15 (on beş) il təyin olunduğu halda əlillik müddətsiz müəyyən edilir.
 4.3. Əlillik dərəcəsindən asılı olmayaraq Azərbaycan Respublikasının “Əmək pensiyaları haqqında” və “Sosial müavinətlər haqqında” qanunları ilə müəyyən edilmiş yaşa görə əmək pensiyası və yaxud sosial müavinət almaq hüququ verən yaş həddinə çatan şəxslərə əlillik müddət göstərilmədən təyin edilir.
 4.4. Bu Əsasnamənin 3.1.1. – 3.1.22-ci bəndlərində göstərilən hallarda 18 yaşadək uşaqların sağlamlıq imkanlarının məhdudluğu 18 yaşından yuxarı olmamaqla 3 (üç) il müddətinə, qalan hallarda isə 18 yaşınadək müəyyən olunur. 18 yaşının tamam olmasına 6 (altı) ay və ondan daha az qalan uşaqların sağlamlıq imkanlarının məhdudluğu 18 yaşınadək müəyyən edilir.
-5. Əlillərə və sağlamlıq imkanları məhdud uşaqlara texniki və digər reabilitasiya vasitələri verilməsinə tibbi göstərişlər
+5. Əlillərə və sağlamlıq imkanları məhdud uşaqlara texniki və digər reabilitasiya vasitələri verilməsinə tibbi göstərişlər[^1]
 5.1. Texniki reabilitasiya vasitələrinin (ətrafların və ya duyğu orqanlarının pozulmuş funksiyalarını əvəz etmək üçün tətbiq olunan xüsusi avadanlıq, cihazlar və tərtibatlar) verilməsi aşağıdakı hallarda tövsiyə edilir:
 5.1.1. nəzərə çarpan monoparez, hemiparez, paraparez, triparez (G81-G81.9, G82-G82.9,G83-G83.2);
 5.1.2. nəzərəçarpan ataksiya (R57.0);
@@ -210,3 +210,8 @@ Bakı şəhəri, 30 dekabr 2015-ci il
 6.1. Bu Əsasnamənin təsdiq edildiyi günədək əlilliyi müəyyən edilmiş və həmin günədək əlillik müddəti başa çatmamış ikinci və üçüncü dərəcə əlilliyi olan şəxslərin əlillik müddəti TSERAS tərəfindən 5 (beş) il müddətinə uzadılır.
 6.2. Bu Əsasnamənin təsdiq edildiyi günədək əlilliyi müəyyən edilmiş və əlillik müddəti başa çatmamış birinci dərəcə əlilliyi olan şəxslərin əlillik müddəti başa çatdıqdan sonra TSERAS tərəfindən müddətsiz müəyyən edilir.
 6.3. Bu Əsasnamənin 3.1.1- 3.1.22-ci yarımbəndlərində göstərilən səbəblərdən sağlamlıq imkanlarının məhdudluğu müəyyən edilmiş və bu Əsasnamənin təsdiq edildiyi günədək sağlamlıq imkanlarının məhdudluğu müddəti başa çatmamış 18 yaşadək uşaqların sağlamlıq imkanlarının məhdudluğu TSERAS tərəfindən, 18 yaşından yuxarı olmamaqla 3 (üç) il müddətinə uzadılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 iyun 2021-ci il tarixli 163 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 669)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 iyun 2021-ci il tarixli 163 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyin və sağlamlıq imkanlarının məhdudluğunun müəyyən olunması meyarlarına dair Əsasnamə”nin 5-ci hissəsi ləğv edilmişdir.
