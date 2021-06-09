@@ -15,7 +15,7 @@ QAYDASI
 2. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin məqsədi
 2.1. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin məqsədi bu sahədə dövlət siyasətinin həyata keçirilməsinin cari vəziyyətinin öyrənilməsi, çatışmazlıqların və həyata keçiriləcək dövlət siyasəti istiqamətlərinin və tədbirlərin müəyyən edilməsidir.
 3. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqini həyata keçirən subyektlər
-3.1. Azərbaycan Respublikasında əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqi Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi (bundan sonra - Nazirlik) tərəfindən həyata keçirilir. Nazirlik monitorinqi Nazirlik yanında Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Xidməti (bundan sonra – Xidmət), Nazirliyin tabeliyindəki Dayanıqlı və Operativ Sosial Təminat Agentliyi (bundan sonra – DOST Agentliyi) və strukturuna daxil olan digər qurumlar vasitəsilə həyata keçirir.
+3.1. Azərbaycan Respublikasında əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqi Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi (bundan sonra – Nazirlik) tərəfindən həyata keçirilir. Nazirlik monitorinqi Nazirliyin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyi (bundan sonra – Agentlik), Nazirliyin tabeliyindəki Dayanıqlı və Operativ Sosial Təminat Agentliyi (bundan sonra – DOST Agentliyi) və strukturuna daxil olan digər qurumlar vasitəsilə həyata keçirir.[^1]
 3.2. Azərbaycan Respublikasında əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi məqsədilə Nazirliyin əməkdaşlarından ibarət daimi fəaliyyət göstərən komissiyalar yaradılır. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin nəticələrindən asılı olaraq, komissiyanın tərkibində zərurət yarandıqda müvafiq mütəxəssislər, qeyri-hökumət təşkilatlarının nümayəndələri, o cümlədən ekspertlərdən ibarət yardımçı işçi qrup yaradıla bilər. Yardımçı işçi qrupun üzvləri ictimai əsaslarla fəaliyyət göstərir.
 3.3. Əlilliyi olan şəxslər və onları təmsil edən ixtisaslaşmış qeyri-hökumət təşkilatları əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqi prosesində iştirak edə bilərlər.
 4. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi istiqamətləri
@@ -44,7 +44,7 @@ QAYDASI
 7.1.3. ağlabatan uyğunlaşdırma sahəsində məlumatlılığın müşahidəsi;
 7.1.4. ağlabatan uyğunlaşdırmanın təmin edilməsi sahəsində müşahidənin aparılması.
 8. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi
-8.1. Xidmət tərəfindən DOST Agentliyi ilə birlikdə cari ilin sonuncu rübündə müşahidələrin aparılması barədə əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin növbəti il üçün tədbirlər planı hazırlanaraq, təsdiq olunmaq üçün Nazirliyə təqdim olunur.
+8.1. Agentlik tərəfindən DOST Agentliyi ilə birlikdə cari ilin sonuncu rübündə müşahidələrin aparılması barədə əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin növbəti il üçün tədbirlər planı hazırlanaraq, təsdiq olunmaq üçün Nazirliyə təqdim olunur.[^2]
 8.2. Bu Qaydanın 3.2-ci bəndinə və təsdiq edilmiş tədbirlər planına uyğun olaraq komissiya yaradılır.
 8.3. Tədbirlər planında aşağıdakı məlumatlar qeyd edilir:
 8.3.1. tədbirlər planını təsdiq edən dövlət orqanının adı;
@@ -78,3 +78,9 @@ QAYDASI
 12.1. Əlilliyi olan şəxslərin hüquqları sahəsində həyata keçirilən dövlət monitorinqinin nəticələri əsasında komissiya tərəfindən hesabat tərtib olunur.
 12.2. Tərtib olunmuş hesabat komissiya tərəfindən müvafiq tədbirlərin görülməsi üçün Nazirliyə təqdim edilir.
 12.3. Təqdim olunmuş hesabat əsasında hər hansı bir dəyişiklik aparılmasına ehtiyac olarsa, o zaman Nazirlik tərəfindən təkliflər hazırlanaraq ictimaiyyətin rəy və təklifləri nəzərə alınmaqla, həmçinin aidiyyəti dövlət orqanları ilə razılaşdırılmaqla, müvafiq qərar qəbul olunması üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 666)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 3.1-ci bəndinin ikinci cümləsində “Nazirlik yanında Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Xidməti (bundan sonra – Xidmət)” sözləri “Nazirliyin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyi (bundan sonra – Agentlik)” sözləri ilə əvəz edilmişdir.
+[^2]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 8.1-ci bəndində “Xidmət” sözü “Agentlik” sözü ilə əvəz edilmişdir.

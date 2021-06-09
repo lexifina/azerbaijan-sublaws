@@ -11,7 +11,7 @@ Bakı şəhəri, 25 iyul 2019-cu il
 İşaxtaran və işsiz şəxslərin qeydiyyata alınması
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 5.1-ci maddəsinə əsasən hazırlanmışdır və işaxtaran və işsiz şəxslərin Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin şəhər, rayon məşğulluq orqanlarında və “DOST” mərkəzlərində (bundan sonra – Mərkəz) qeydiyyata alınması qaydasını müəyyən edir.
+1.1. Bu Qayda “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 5.1-ci maddəsinə əsasən hazırlanmışdır və işaxtaran və işsiz şəxslərin Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumlarında və “DOST” mərkəzlərində (bundan sonra – Mərkəz) qeydiyyata alınması qaydasını müəyyən edir.[^1]
 1.2. Bu Qaydada istifadə olunan anlayışlar Azərbaycan Respublikasının Əmək Məcəlləsi, “Məşğulluq haqqında” və “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının qanunları ilə müəyyənləşdirilmiş mənaları ifadə edir.
 2. İşaxtaran və işsiz şəxslərin qeydiyyata alınması
 2.1. 15 yaşı tamam olmuş hər bir şəxs işaxtaran kimi qeydiyyata alınmaq üçün “Elektron hökumət” və ya “e-sosial” portallarının mövcud autentifikasiya vasitələrindən istifadə etməklə, Mərkəzləşdirilmiş Elektron İnformasiya Sisteminin (bundan sonra – MEİS) “Məşğulluq” altsistemində (bundan sonra – MAS) forması Qanunun 5.3-cü maddəsinə uyğun olaraq müəyyən edilmiş “Müraciət-Ərizə”ni dolduraraq təsdiq etməlidir.
@@ -42,3 +42,8 @@ QAYDASI
 5.1. Qanunun 5.8-5.12-ci maddələri ilə müəyyən edilmiş hallar MEİS tərəfindən aşkar edildiyi halda, işaxtaran və işsiz kimi qeydiyyata alınmış şəxslərin müvafiq olaraq qeydiyyatdan müvəqqəti çıxarılması, qeydiyyatının ləğv edilməsi və qeydiyyata alınmasından imtina edilməsi barədə Mərkəz tərəfindən qərar qəbul olunur.
 5.2. İşsiz kimi qeydiyyata alınmayan və ya Qanunun 5.11.4-cü maddəsinə əsasən işsiz kimi qeydiyyatı ləğv olunan şəxs işaxtaran kimi qeydiyyatda saxlanılır və işsiz kimi qeydiyyata alınmaq üçün 1 (bir) aydan sonra təkrar müraciət etmək hüququna malikdir.
 5.3. Qanunun 5.14-cü maddəsinə əsasən işaxtaran kimi qeydiyyatı ləğv edilmiş şəxs həmin hal aradan qaldırıldıqdan sonra işaxtaran kimi qeydiyyata alınmaq üçün təkrar müraciət etmək hüququna malikdir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 1.1-ci bəndində “Nazirliyi yanında Dövlət Məşğulluq Xidmətinin şəhər, rayon məşğulluq orqanlarında” sözləri “Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumlarında” sözləri ilə əvəz edilmişdir.
