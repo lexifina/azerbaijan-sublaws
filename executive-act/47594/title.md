@@ -1,0 +1,14 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 10/09
+Bakı şəhəri 08 iyun 2021-ci il
+“Prokurorun işi haqqında” 1-P №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2020-ci il 29 oktyabr tarixli 26/09 nömrəli qərarında dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Sumqayıt Ağır Cinayətlər Məhkəməsinin təşkili haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 3 fevral tarixli 2476 nömrəli Sərəncamının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 15 fevral tarixli 125s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. “Prokurorun işi haqqında” 1-P №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2020-ci il 29 oktyabr tarixli 26/09 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+1.1. Həmin qərarla təsdiq edilmiş “Prokurorun işi haqqında” 1-P №-li (yarımillik, illik) rəsmi statistika hesabatı formasının “II. BÖLMƏ. Ədalət mühakiməsinin həyata keçirilməsində prokurorun iştirakı və dövlət ittihamının müdafiəsi.” bölməsinin “1-ci cədvəl. Birinci instansiya məhkəməsində baxış”ın birinci cədvəlinin “Gəncə Ağır Cinayətlər Məhkəməsi” sütununun 14-cü altsütunundan sonra 14-1 və 14-2-ci altsütunlardan ibarət “Sumqayıt Ağır Cinayətlər Məhkəməsi” sütunu, ikinci cədvəlinin 7-ci sətrindən sonra “Sumqayıt Ağır Cinayətlər Məhkəməsi” məzmununda 7-1-ci sətir əlavə edilsin.
+1.2. Həmin qərarla təsdiq edilmiş “Prokurorun işi haqqında” 1-P №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 5.1.2-ci yarımbəndinin üçüncü cümləsində “13-cü,” sözündən sonra “Sumqayıt Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 14-1-ci,” sözləri, dördüncü cümləsində “14,” rəqəmlərindən sonra “14-2,” rəqəmləri əlavə edilsin, 5.1.3-cü yarımbəndinin birinci cümləsində “13,” rəqəmlərindən sonra “14-1,” rəqəmləri, ikinci cümləsində “14,” rəqəmlərindən sonra “14-2,” rəqəmləri əlavə edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+4. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədr Tahir Budaqov

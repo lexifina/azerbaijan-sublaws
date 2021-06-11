@@ -110,8 +110,8 @@ O cümlədən təmin edilib | 3
 II. BÖLMƏ. Ədalət mühakiməsinin həyata keçirilməsində prokurorun iştirakı və dövlət ittihamının müdafiəsi.
 1-ci cədvəl. Birinci instansiya məhkəməsində baxış
 Qəbul edilən qərarlar | Sətrin №-si | Baxılan işlərin və şəxslərin sayı | Rayon (şəhər) məhkəmələri | Hərbi məhkəmələr | Ağır cinayətlər məhkəmələri | onlardan
-Bakı Ağır Cinayətlər Məhkəməsi | Lənkəran Ağır Cinayətlər Məhkəməsi | Gəncə Ağır Cinayətlər Məhkəməsi | Şəki Ağır Cinayətlər Məhkəməsi | Naxçıvan MR Ağır Cinayətlər Məhkəməsi
-A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18
+Bakı Ağır Cinayətlər Məhkəməsi | Lənkəran Ağır Cinayətlər Məhkəməsi | Gəncə Ağır Cinayətlər Məhkəməsi | Sumqayıt Ağır Cinayətlər Məhkəməsi[^1] | Şəki Ağır Cinayətlər Məhkəməsi | Naxçıvan MR Ağır Cinayətlər Məhkəməsi
+A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 14-1 | 14-2 | 15 | 16 | 17 | 18
 Hazırlıq iclası | 1
 o cümlədən | Məhkəmə baxışı təyin edilib | 2
 Cinayət işinin (məhkəməyədək sadələşdirilmiş icraat materiallarının) baxılmasına xitam verilməklə iş prokurora qaytarılıb | 3
@@ -128,6 +128,7 @@ Ağır cinayətlər məhkəmələrində | 4
 Onlardan | Bakı Ağır Cinayətlər Məhkəməsi | 5
 Lənkəran Ağır Cinayətlər Məhkəməsi | 6
 Gəncə Ağır Cinayətlər Məhkəməsi | 7
+Sumqayıt Ağır Cinayətlər Məhkəməsi | 7-1
 Şəki Ağır Cinayətlər Məhkəməsi | 8
 Naxçıvan MR Ağır Cinayətlər Məhkəməsi | 9
 o cümlədən, y/y çatmayanlar haqqında | 10
@@ -353,8 +354,8 @@ GÖSTƏRİŞ
 5. II BÖLMƏ. Ədalət mühakiməsinin həyata keçirilməsində prokurorun iştirakı və dövlət ittihamının müdafiəsi
 5.1. Birinci instansiya məhkəməsində baxış ( 1-ci cədvəl)
 5.1.1. 1-ci cədvəldə birinci instansiya məhkəməsində hazırlıq iclası və məhkəmə iclası mərhələlərində işlərə baxılmasında prokurorun iştirakı və dövlət ittihamının müdafiə edilməsi əks etdirilir.
-5.1.2. Hazırlıq iclasında baxılan bütün işlərin cəmi 1-ci sətir 1-ci sütunda, məhkəməyə verilən şəxslərin ümumi sayı isə 2-ci sütunda göstərilir. 3, 5 və 7-ci sütunlar üzrə birinci instansiya məhkəmələri-rayon (şəhər) məhkəmələri, hərbi məhkəmələr, ağır cinayətlər məhkəmələrində baxılmış işlərin sayı göstərilir. Bakı Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 9-cu, Lənkəran Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 11-ci, Gəncə Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 13-cü, Şəki Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 15-ci, Naxçıvan MR Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 17-ci sütunda qeyd olunur. 10, 12, 14, 16 və 18-ci sütunlarda isə müvafiq məhkəmələrə verilən təqsirləndirilən şəxslərin sayı göstərilir.
-5.1.3. 7-ci sütun 1-ci sətrin rəqəmi 9, 11, 13, 15 və 17-ci sütunların 1-ci sətirlərinin cəminə bərabər olmalıdır. Müvafiq olaraq şəxslərin sayı da 10, 12, 14, 16 və 18-ci sütunların 1-ci sətirlərindəki rəqəmlərinin cəmi 8-ci sütun 1-ci sətrin rəqəminə bərabər olmalıdır.
+5.1.2. Hazırlıq iclasında baxılan bütün işlərin cəmi 1-ci sətir 1-ci sütunda, məhkəməyə verilən şəxslərin ümumi sayı isə 2-ci sütunda göstərilir. 3, 5 və 7-ci sütunlar üzrə birinci instansiya məhkəmələri-rayon (şəhər) məhkəmələri, hərbi məhkəmələr, ağır cinayətlər məhkəmələrində baxılmış işlərin sayı göstərilir. Bakı Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 9-cu, Lənkəran Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 11-ci, Gəncə Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 13-cü, Sumqayıt Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 14-1-ci, Şəki Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 15-ci, Naxçıvan MR Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 17-ci sütunda qeyd olunur. 10, 12, 14, 14-2, 16 və 18-ci sütunlarda isə müvafiq məhkəmələrə verilən təqsirləndirilən şəxslərin sayı göstərilir. [^2]
+5.1.3. 7-ci sütun 1-ci sətrin rəqəmi 9, 11, 13, 14-1, 15 və 17-ci sütunların 1-ci sətirlərinin cəminə bərabər olmalıdır. Müvafiq olaraq şəxslərin sayı da 10, 12, 14, 14-2, 16 və 18-ci sütunların 1-ci sətirlərindəki rəqəmlərinin cəmi 8-ci sütun 1-ci sətrin rəqəminə bərabər olmalıdır.
 5.1.4. 2-6-cı sətirlərdə hazırlıq iclası nəticəsində məhkəmənin çıxardığı qərarların bölgüsü verilmişdir. Məhkəmə baxışı təyin edilməsi qərarı 2-ci, cinayət işinin və ya məhkəməyədək sadələşdirilmiş icraat materialının baxılmasına xitam verilməklə işin prokurora qaytarılması 3-cü, icraatın dayandırılması 4-cü, icraatın xitamı 5-ci, aidiyyəti üzrə göndərilənlər 6-cı sətirdə göstərilir.
 5.1.5. Bu cədvəlin ardı birinci instansiya məhkəməsində işin baxışa təyin edildikdən sonra məhkəmə iclasının nəticələrini əks etdirir.
 5.1.6. 1-ci sətirdə birinci instansiya məhkəmələrində baxılan işlərin cəmi 1-ci sütunda, şəxslərin cəmi 2-ci sütunda verilir. 2-4-cü sətirlərdə birinci instansiya məhkəmələri sadalanır. 5-9-cu sətirlərdə regionlar üzrə ağır cinayətlər məhkəmələri göstərilir. 1-ci sətrin göstəricilərindən yetkinlik yaşına çatmayanlar haqqında baxılan işlər 10-cu sətirdə ayrıca qeyd edilir.
@@ -464,3 +465,9 @@ GÖSTƏRİŞ
 7.8. 1, 4, 5-ci sətirlərdə göstərilən hüquqi təbliğat formalarının göstəriciləri 11-18-ci sətirlərdə mövzularına, 19-20-cu sətirlərin göstəriciləri isə auditoriyasına görə açılmalıdır.
 7.9. Cədvəldə mövzular tam əhatə olunmadığına görə 11-18-ci sətirlərin göstəricilərinin cəmi 1, 4, 5-ci sətirlərdəki rəqəmlərin cəmindən çox ola bilməz.
 7.10. Mətbuatda, radio, televiziya ilə məruzə və söhbətlər bir neçə məsələni əhatə edə bilər, lakin hesabat formasında yalnız bir dəfə çıxışın əsas mövzusuna əsasən hesablanmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 iyun 2021-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202106081009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 iyun 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 iyun 2021-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202106081009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 iyun 2021-ci il) ilə “Prokurorun işi haqqında” 1-P №-li (yarımillik, illik) rəsmi statistika hesabatı formasının “II. BÖLMƏ. Ədalət mühakiməsinin həyata keçirilməsində prokurorun iştirakı və dövlət ittihamının müdafiəsi.” bölməsinin “1-ci cədvəl. Birinci instansiya məhkəməsində baxış”ın birinci cədvəlinin “Gəncə Ağır Cinayətlər Məhkəməsi” sütununun 14-cü altsütunundan sonra 14-1 və 14-2-ci altsütunlardan ibarət “Sumqayıt Ağır Cinayətlər Məhkəməsi” sütunu, ikinci cədvəlinin 7-ci sətrindən sonra “Sumqayıt Ağır Cinayətlər Məhkəməsi” məzmununda 7-1-ci sətir əlavə edilmişdir.
+[^2]: 8 iyun 2021-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202106081009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 iyun 2021-ci il) ilə “Prokurorun işi haqqında” 1-P №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 5.1.2-ci yarımbəndinin üçüncü cümləsində “13-cü,” sözündən sonra “Sumqayıt Ağır Cinayətlər Məhkəməsində baxılmış işlərin sayı 14-1-ci,” sözləri, dördüncü cümləsində “14,” rəqəmlərindən sonra “14-2,” rəqəmləri əlavə edilsin, 5.1.3-cü yarımbəndinin birinci cümləsində “13,” rəqəmlərindən sonra “14-1,” rəqəmləri, ikinci cümləsində “14,” rəqəmlərindən sonra “14-2,” rəqəmləri əlavə edilmişdir.
