@@ -89,8 +89,8 @@ QAYDALARI
 3.2.3. İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartları üzrə – I səviyyə peşəkar mühasib sertifikatı;
 3.2.4. İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartları üzrə – II səviyyə peşəkar mühasib sertifikatı.
 3.3. Bu Qaydaların 3.2.1-ci yarımbəndində göstərilən sertifikatı əldə etmiş peşəkar mühasiblər aşağıdakı təşkilatlarda baş mühasib vəzifəsini tuta bilərlər:
-3.3.1. mikro, kiçik və orta sahibkarlıq subyektinə aid edilən paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərdə;
-3.3.2. iri sahibkarlıq subyektlərində;
+3.3.1. mikro və kiçik sahibkarlıq subyektinə aid edilən paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərdə;[^1]
+3.3.2. iri və orta sahibkarlıq subyektlərində;[^2]
 3.3.3. illik maliyyə hesabatlarını və ya birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını dərc edən “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1.2.1-ci maddəsində göstərilən publik hüquqi şəxslərdə.
 3.4. Bu Qaydaların 3.2.2-ci yarımbəndində göstərilən sertifikatı əldə etmiş peşəkar mühasiblər aşağıdakı təşkilatlarda baş mühasib vəzifəsini tuta bilərlər:
 3.4.1. ictimai əhəmiyyətli qurumlarda;
@@ -158,3 +158,9 @@ Rəhbər __________________________________________ | __________________________
 (imza) | (adı, atasının adı, soyadı)
 “____” _______________ _______ il | ____________________________________________
  | (icraçının soyadı və telefonu)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 iyun 2021-ci il, № 123, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 675)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.1-ci yarımbəndində “, kiçik və orta” sözləri “və kiçik” sözləri ilə əvəz edilmişdir.
+[^2]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.2-ci yarımbəndinə “iri” sözündən sonra “və orta” sözləri əlavə edilmişdir.
