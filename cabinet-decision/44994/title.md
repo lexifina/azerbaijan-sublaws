@@ -8,7 +8,9 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 1.4. ictimai nəqliyyatın fəaliyyəti;
 1.5. vətəndaşların qəbulunu həyata keçirən qurumların fəaliyyəti;
 1.6. müxtəlif ticarət və xidmət sahələrinin, ofislərin fəaliyyəti;
-1.7. çimərliklərin fəaliyyəti.[^1]
+1.7. çimərliklərin fəaliyyəti;[^1]
+1.8. idman və sağlamlıq-bərpa obyektlərinin fəaliyyəti;
+1.9. ibadət yerlərinin fəaliyyəti.[^2]
 2. Azərbaycan Respublikasının baş dövlət sanitariya həkimi “Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin tələblərinə uyğun olaraq aşağıdakı metodiki göstərişləri təsdiq etsin:
 2.1. “Qida məhsullarının ticarəti ilə məşğul olan müəssisələrdə (topdan və pərakəndə satış obyektləri, bazar, yarmarka və s.) koronavirus (COVID-19) infeksiyasının profilaktikasına dair metodiki göstərişlər”;
 2.2. “İctimai iaşə müəssisələrində koronavirus (COVID-19) infeksiyasının profilaktikasına dair metodiki göstərişlər”;
@@ -22,6 +24,8 @@ Bakı şəhəri, 1 may 2020-ci il
 № 160
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 avqust 2020-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 avqust 2020-ci il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 8, maddə 1096)
+2. 16 iyun 2021-ci il tarixli 172 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyun 2021-ci il, № 124)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2020-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.6-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.7-ci bənd əlavə edilmişdir.
+[^2]: 16 iyun 2021-ci il tarixli 172 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.7-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.8-ci və 1.9-cu bəndlər əlavə edilmişdir.
