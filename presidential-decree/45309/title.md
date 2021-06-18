@@ -366,7 +366,7 @@ Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi
 3.1.3. əlilliyin və reabilitasiya imkanlarının qiymətləndirilməsi əsasında şəxsin əlilliyinin dərəcəsini, əlilliyin müddəti və səbəbi barədə qərar qəbulunu təmin etmək;
 3.1.4. tibbi-sosial ekspert komissiyaları vasitəsilə əlilliyi müəyyən olunan şəxslərin Fərdi Reabilitasiya Proqramını tərtib etmək və onun icrasına nəzarət etmək;
 3.1.5. istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində işçinin peşə əmək qabiliyyətini, fiziki şəxsin sağlamlığına xəsarət yetirilmə nəticəsində və ya başqa şəkildə pozulmuş əmək qabiliyyətinin itirilmə faizini, habelə istehsalatda bədbəxt hadisələr və peşə xəstəliyi ilə əlaqədar işçinin (sağlamlığı xəsarət yetirilmə nəticəsində və ya başqa şəkildə pozulmuş fiziki şəxsin) əlavə xərclərə (müalicəyə, əlavə qidalanmaya, dərman alınmasına, protezləşdirməyə, başqasının qulluğuna, sanatoriya-kurort müalicəsinə, xüsusi nəqliyyat vasitəsinin verilməsinə və başqa peşə öyrədilməsinə) ehtiyacı olub-olmadığını tibbi-sosial ekspert komissiyaları vasitəsilə müəyyən etmək;
-3.1.6. əlilliyi olan şəxsin müayinə və müalicə məqsədilə səhiyyə və ya reabilitasiya müəssisəsinə göndərilməsi barədə qərar qəbul etmək;
+3.1.6. əlilliyi olan şəxsin müayinə və müalicə məqsədilə tibb və ya reabilitasiya müəssisəsinə göndərilməsi barədə qərar qəbul etmək; [^2]
 3.1.7. istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində əlilliyi müəyyən edilmiş şəxslərin ölümünün qeyd edilən hadisələrlə əlaqəsinin tibbi-sosial ekspert komissiyaları tərəfindən müəyyənləşdirilməsini təmin etmək;
 3.1.8. əlilliyin yaranmasına, inkişafına və nəticəsinə təsir göstərən səbəblər, şərait və amillərlə, habelə əlilliyin qarşısının alınması ilə bağlı təkliflərini Nazirliyə təqdim etmək;
 3.1.9. əlilliyi olan şəxslərə “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq psixoloji yardım göstərmək;
@@ -633,3 +633,4 @@ Sosial Xidmətlər Agentliyinin Nizamnaməsi
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 
 [^1]: 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 5.7-ci bəndinə “saxlanma xərcləri” sözlərindən sonra “və dövlət icbari şəxsi sığortası vəsaitləri” sözləri əlavə edilmişdir.
+[^2]: 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi”nin 3.1.6-cı yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
