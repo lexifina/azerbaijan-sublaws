@@ -631,6 +631,10 @@ Sosial Xidmətlər Agentliyinin Nizamnaməsi
 7.5. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 may 2021-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 446)
+2. 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 13 iyun 2021-ci il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 572)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 5.7-ci bəndinə “saxlanma xərcləri” sözlərindən sonra “və dövlət icbari şəxsi sığortası vəsaitləri” sözləri əlavə edilmişdir.
 [^2]: 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi”nin 3.1.6-cı yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
