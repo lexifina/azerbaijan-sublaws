@@ -14,11 +14,22 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 1.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Dağınıq skleroz xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
-3. Müəyyən edilsin ki:
-3.1. “Dağınıq skleroz xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun 5.1-ci, 6.1-ci, 6.2-ci, 6.3-cü, 6.7-ci və 7.0.2-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
-3.2. həmin Qanunun 4.1-ci və 6.4-cü maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
-3.3. həmin Qanunun 6.6-cı maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Təhsil Nazirliyi həyata keçirirlər.
+3. Müəyyən edilsin ki:[^1]
+3.1. “Dağınıq skleroz xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun 4.1-ci (hər iki halda) maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+3.2. həmin Qanunun 5.1-ci, 6.1 – 6.3-cü, 6.7-ci və 7.0.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+3.3. həmin Qanunun 4.1-ci maddəsində “orqan (qurum)” dedikdə birinci halda İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, ikinci halda Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Təhsil Nazirliyi nəzərdə tutulur;
+3.4. həmin Qanunun 6.4-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 9 aprel 2012-ci il
 № 606
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 iyun 2021-ci il tarixli 1358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 573)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 iyun 2021-ci il tarixli 1358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3. Müəyyən edilsin ki:
+    3.1. “Dağınıq skleroz xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun 5.1-ci, 6.1-ci, 6.2-ci, 6.3-cü, 6.7-ci və 7.0.2-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+    3.2. həmin Qanunun 4.1-ci və 6.4-cü maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
+    3.3. həmin Qanunun 6.6-cı maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Təhsil Nazirliyi həyata keçirirlər.
