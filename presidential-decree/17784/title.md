@@ -1,0 +1,45 @@
+“Dini etiqad azadlığı haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+“Dini etiqad azadlığı haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədi ilə qərara alıram:
+1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
+1.1. qüvvədə olan qanunvericilik aktlarının “Dini etiqad azadlığı haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması haqqında təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.2. Azərbaycan Respublikası Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. öz səlahiyyətləri daxilində “Dini etiqad azadlığı haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
+2. Müəyyən edilsin ki:
+2.1. “Dini etiqad azadlığı haqqında” Azərbaycan Respublikası Qanununun 6.3-cü maddəsinin birinci cümləsində, 6.4-cü, 6-1.2-ci, 6-1.3-cü maddələrində, 8-ci maddəsinin üçüncü hissəsinin ikinci cümləsində, dördüncü və beşinci hissələrində, 9-1.4-cü maddəsinin ikinci cümləsində, 12-1-ci maddəsinin ikinci hissəsinin 8-1-ci bəndində və beşinci hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
+2.1-1. həmin Qanunun 22-ci maddəsinin dördüncü hissəsində və beşinci hissəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^2]
+2.2. həmin Qanunun 8-ci maddəsinin üçüncü hissəsinin birinci cümləsində, 12-ci maddəsinin birinci hissəsinin birinci cümləsində, ikinci hissəsinin üçüncü cümləsində, üçüncü, dördüncü və beşinci hissələrində, 12-1-ci maddəsinin birinci hissəsinin 2-ci bəndində və ikinci hissəsinin 9-cu bəndində, üçüncü hissəsində, 21-ci maddəsinin üçüncü hissəsinin ikinci cümləsində, 22-ci maddəsinin birinci və ikinci hissələrində, 29-cu maddəsinin adında və birinci abzasında nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi həyata keçirir;[^3]
+2.3. həmin Qanunun 22-ci maddəsinin üçüncü hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi və yerli icra hakimiyyəti orqanları həyata keçirirlər;[^4]
+2.3-1. həmin Qanunun 22-ci maddəsinin altıncı hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;
+2.4. həmin Qanunun 24-cü maddəsinin ikinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi və Azərbaycan Respublikasının Təhsil Nazirliyi öz səlahiyyətləri daxilində həyata keçirirlər;
+2.5. həmin Qanunun 29-cu maddəsinin on birinci abzasında nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Təhsil Nazirliyi həyata keçirir;[^5]
+2.5-1. həmin Qanunun 6.3-cü maddəsinin birinci cümləsində, 6.4-cü, 6-1.2-ci, 6-1.3-cü maddələrində, 8-ci maddəsinin üçüncü hissəsinin ikinci cümləsində, dördüncü və beşinci hissələrində, 9-1.4-cü maddəsinin ikinci cümləsində, 12-1-ci maddəsinin ikinci hissəsinin 8-1-ci bəndində və beşinci hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi nəzərdə tutulur;
+2.6. “Dini etiqad azadlığı haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun II bəndinin birinci abzasının birinci və ikinci cümlələrində və ikinci abzasında nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi həyata keçirir.[^6]
+2.7. həmin Qanunun 22-ci maddəsinin dördüncü hissəsində və beşinci hissəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^7]
+2.8. həmin Qanunun 22-ci maddəsinin altıncı hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir.[^8]
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 29 may 2009-cu il
+№ 97
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 aprel 2012-ci il tarixli 615 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti 26 aprel 2012-ci il, № 90, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 04, maddə 294)
+2. 28 avqust 2013-cü il tarixli 965 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti 30 avqust 2013-cü il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 08, maddə 908)
+3. 16 sentyabr 2015-ci il tarixli 600 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 17 sentyabr 2015-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, №9, maddə 987)
+4. 21 iyun 2017-ci il tarixli 1481 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti 23 iyun 2017-ci il, № 134, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 6, maddə 1097)
+5. 15 may 2019-cu il tarixli 688 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 16 may 2019-cu il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №5, maddə 840)
+6. 16 iyun 2021-ci il tarixli 1363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 578)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 iyun 2021-ci il tarixli 1363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.1. “Dini etiqad azadlığı haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsinin ikinci hissəsində nəzərdə tutulmuş xüsusi razılığın (lisenziyanın) verilməsi Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsinin rəyi nəzərə alınmaqla Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən həyata keçirilir;
+[^2]: 16 iyun 2021-ci il tarixli 1363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.1-1-ci, 2.3-1-ci və 2.5-1-ci bəndlər əlavə edilmişdir.
+[^3]: 28 avqust 2013-cü il tarixli 965 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “22-ci maddəsinin ikinci hissəsində” sözləri “22-ci maddəsinin birinci və ikinci hissələrində” sözləri ilə əvəz edilmişdir.
+    21 iyun 2017-ci il tarixli 1481 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndində “9-cu bəndində,” sözlərindən sonra “21-ci maddəsinin üçüncü hissəsinin ikinci cümləsində,” sözləri əlavə edilmişdir.
+    16 iyun 2021-ci il tarixli 1363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndə “həmin Qanunun” sözlərindən sonra “8-ci maddəsinin üçüncü hissəsinin birinci cümləsində,” sözləri, “üçüncü cümləsində, üçüncü” sözlərindən sonra “, dördüncü” sözləri, “ikinci hissəsinin 9-cu bəndində,” sözlərindən sonra “üçüncü hissəsində,” sözləri əlavə edilmişdir.
+[^4]: 25 aprel 2012-ci il tarixli 615 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndində “və yerli icra hakimiyyəti orqanları həyata keçirirlər” sözləri “həyata keçirir” sözləri ilə əvəz edilmişdir.
+    28 avqust 2013-cü il tarixli 965 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “həyata keçirir” sözləri “və yerli icra hakimiyyəti orqanları həyata keçirirlər” sözləri ilə əvəz edilmişdir.
+[^5]: 16 iyun 2021-ci il tarixli 1363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bənddə “on ikinci” sözləri “on birinci” sözləri ilə əvəz edilmişdir.
+[^6]: 16 iyun 2021-ci il tarixli 1363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur, 2.7-ci və 2.8-ci bəndlər ləğv edilmişdir.
+[^7]: 16 sentyabr 2015-ci il tarixli 600 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.7-ci və 2.8-ci bəndlər əlavə edilmişdir.
+[^8]: 15 may 2019-cu il tarixli 688 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.8-ci bəndə “Maliyyə Nazirliyi” sözləri “Vergilər Nazirliyi” sözləri ilə əvəz edilmişdir.
