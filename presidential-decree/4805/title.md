@@ -10,7 +10,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.6. bu fərmanın 2-ci bəndində Azərbaycan Respublikası Nazirlər Kabinetinin səlahiyyətlərinə aid edilmiş digər məsələlərə dair normativ hüquqi aktların işlənib hazırlanmasını və təsdiq edilməsini təmin etsin;
 1.7. öz səlahiyyətləri daxilində “Şəkərli diabet xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
-2.1. “Şəkərli diabet xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun 4.1-ci, 6.1-ci, 7.1-ci, 7.2-ci və 7.3-cü maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+2.1. “Şəkərli diabet xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun 5.1-ci maddəsində (hər iki halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
+2.1-1. həmin Qanunun 4.1-ci, 6.1-ci, 7.1-ci, 7.2-ci və 7.3-cü maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir; [^2]
 2.2. həmin qanunun 4.2-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikası Prezidentinin İcra Aparatı həyata keçirir;
 2.3. həmin qanunun 5.1-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
 2.4. həmin qanunun 7.4-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Təhsil Nazirliyi öz səlahiyyətləri daxilində həyata keçirirlər.
@@ -19,3 +20,6 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 fevral 2004-cü il
 № 32
+
+[^1]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd 2.1-1-ci bənd hesab edilmişdir və yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
+[^2]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-1-ci bənddə “Şəkərli diabet xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun” sözləri “həmin Qanunun” sözləri ilə əvəz edilmişdir.
