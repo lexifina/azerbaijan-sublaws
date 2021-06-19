@@ -1,13 +1,7 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü | AZƏRBAYCAN RESPUBLİKASI TƏHSİL NAZİRLİYİNİN KOLLEGİYASININ QƏRARI
-Qəbul edildiyi tarix | 06.11.2014
-Qeydiyyat nömrəsi | 1/3
-Adı | “Uşaqların (şagirdlərin) ümumi təhsil müəssisələrinə qəbulu və yerdəyişməsi Qaydaları”nın təsdiq edilməsi haqqında
-Rəsmi dərc edildiyi mənbə
-Qüvvəyə minmə tarixi | 22.11.2014
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 190.010.000
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201411060013
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 21.11.2014
+AZƏRBAYCAN RESPUBLİKASI TƏHSİL NAZİRLİYİNİN KOLLEGİYASI
+QƏRARI
+№ 1/3 06 noyabr 2014-cü il
+“Uşaqların (şagirdlərin) ümumi təhsil müəssisələrinə qəbulu və yerdəyişməsi Qaydaları”nın təsdiq edilməsi haqqında
 Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 13 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmiş “Ümumtəhsil məktəbinin Nümunəvi Nizamnaməsi”nin 4.8-ci bəndinin tələblərini nəzərə alaraq və Azərbaycan Respublikası Prezidentinin 2005-ci il 1 mart tarixli 203 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamə”nin 8.1-ci, 8.3-cü bəndlərini və 16-cı hissəsini rəhbər tutaraq Azərbaycan Respublikası Təhsil Nazirliyinin Kollegiyası
 QƏRARA ALIR:
 1. “Uşaqların (şagirdlərin) ümumi təhsil müəssisələrinə qəbulu və yerdəyişməsi Qaydaları” təsdiq edilsin (əlavə olunur).
@@ -39,7 +33,7 @@ Qəbul elektron formada aparıldıqda təqdim edilən elektron ərizə və sən�
 2.6. Məktəbəhazırlıq mərhələsini keçmiş uşaqlar Nümunəvi Nizamnamənin 2.6-2.6-2-ci bəndləri nəzərə alınaraq ayrıca sinifdə komplektləşdirilir.
 2.7. Üzrlü səbəb olduğu halda (fövqəladə hallarda, uşağın və ya valideynlərin müalicəsi, valideynlərin xidməti ezamiyyətə getməsi) oktyabrın 15-dək ərizə və sənədlərin qəbuluna icazə verilir. Həmin müddətdən sonra sənəd qəbulu aparılmır.
 2.8. Hər təqvim ilinin sonunadək 8 yaşı tamam olan uşaqlar I sinifə qəbul edilirlər. 8 yaşdan yuxarı təhsildən kənarda qalmış uşaqların I sinifdə təhsilə cəlb edilməsi məktəblərdə müəyyən olunmuş qaydalar daxilində fərdi təhsil təyin edilməklə həyata keçirilir.
-2.9. Şagirdlərin X sinfə qəbulu onların ümumi orta təhsil haqqında şəhadətnaməni aldıqları vaxtdan növbəti tədris ili başlayanadək həyata keçirilir. Bu zaman təhsilalan Qaydaların 1.4-cü bəndində qeyd olunan məlumat əsasında məktəb seçimində sərbəstdir. Ümumtəhsil məktəbinin X sinfinə qəbul valideynin ərizəsi və ümumi orta təhsil haqqında şəhadətnamə əsasında həyata keçirilir. Ümumtəhsil məktəbinin X sinfinə qəbula Qaydaların 3-cü hissəsi şamil edilmir.
+2.9. Şagirdlərin X sinfə qəbulu onların ümumi orta təhsil haqqında dövlət sənədini – attestatını aldıqları vaxtdan növbəti tədris ili başlayanadək həyata keçirilir. Bu zaman təhsilalan Qaydaların 1.4-cü bəndində qeyd olunan məlumat əsasında məktəb seçimində sərbəstdir. Ümumtəhsil məktəbinin X sinfinə qəbul valideynin ərizəsi və ümumi orta təhsil haqqında dövlət sənədi – attestat əsasında həyata keçirilir. Ümumtəhsil məktəbinin X sinfinə qəbula Qaydaların 3-cü hissəsi şamil edilmir.[^1]
 2.10. Digər məktəbdən gələn şagirdin X sinfə qəbulu zamanı onun əvvəl oxuduğu məktəbdə öyrəndiyi xarici dil mütləq nəzərə alınır. Şagird digər xarici dil tədris olunan məktəbin X sinfinə yaşadığı (köçdüyü) ərazidə əvvəl öyrəndiyi xarici dil tədris edilən başqa tam orta məktəb olmadığı halda qəbul edilir.
 2.11. Ümumi orta təhsil səviyyəsini bitirdikdən sonra ilk peşə və ya orta ixtisas təhsili müəssisəsinə sənəd verib daxil ola bilməyən şagirdlərin ümumtəhsil məktəbində X sinfə qəbulu yalnız sentyabr-oktyabr ayları ərzində aparılır.
 2.12. Xüsusi tədris proqramları tətbiq edilən məktəb, gimnaziya və liseylərə, özəl məktəblərə uşaqların (şagirdlərin) qəbulu həmin təhsil müəssisələrinin nizamnamələrinə uyğun aparılır.
@@ -67,3 +61,8 @@ Qəbul elektron formada aparıldıqda təqdim edilən elektron ərizə və sən�
 4.4.3.2. Azərbaycan dilini tədris dili səviyyəsində bildikləri halda, şagirdlər tədris Azərbaycan dilində olan siniflərə qəbul edilirlər. Həmin şagirdlərin tədris dilini dəyişməsinə valideynin ərizəsinə əsasən məktəbdə baxılır;
 4.4.3.3. Tədris rus və ya gürcü dilində olan məktəblərə qəbul edilmiş şagirdlərə əvvəl oxuduqları məktəbdə tədris olunmayan fənlərdən (Azərbaycan dili, Azərbaycan tarixi, Azərbaycan coğrafiyası və s.) əlavə məşğələlər təşkil edilir.
 4.5. Xarici ölkələrdə təhsil almış uşaqların Azərbaycan Respublikasının dövlət məktəblərinə qəbuluna valideynin ərizəsinə əsasən, Azərbaycan Respublikasının məktəblərindəki tədris dillərindən biri üzrə xüsusi hazırlıq keçib həmin dili mənimsədikləri təsdiq olunduğu halda, yerli təhsili idarəetmə orqanları tərəfindən fərdi qaydada baxılıb razılıq verilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 iyun 2021-ci il tarixli KQ-11 nömrəli Azərbaycan Respublikası Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202106160011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyun 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 iyun 2021-ci il tarixli KQ-11 nömrəli Azərbaycan Respublikası Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202106160011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyun 2021-ci il) ilə “Uşaqların (şagirdlərin) ümumi təhsil müəssisələrinə qəbulu və yerdəyişməsi Qaydaları”nın 2.9-cu bəndinin birinci və üçüncü cümlələrində ismin müvafiq hallarında “şəhadətnamə” sözü ismin müvafiq hallarında “dövlət sənədi – attestat” sözləri ilə əvəz edilmişdir.
