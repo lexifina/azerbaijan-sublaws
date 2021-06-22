@@ -37,9 +37,14 @@ SİYAHISI
 25. Azərbaycan Respublikasının Diasporla iş üzrə Dövlət Komitəsinin tabeliyində Azərbaycan Diasporuna Dəstək Fondu
 26. Azərbaycan Respublikası Səhiyyə Nazirliyinin tabeliyində Bakı Sağlamlıq Mərkəzi
 27. Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində Milli Hematologiya və Transfuziologiya Mərkəzi
-28. Qarabağ Dirçəliş Fondu.[^1]
+28. Qarabağ Dirçəliş Fondu[^1]
+29. Azərbaycan Respublikası Təhsil Nazirliyinin tabeliyində Təhsildə Keyfiyyət Təminatı Agentliyi
+30. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyi
+31. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyi.[^2]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 9 may 2021-ci il, № 98)
+1. 8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 9 may 2021-ci il, № 98, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 443)
+2. 21 iyun 2021-ci il tarixli 1369 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 iyun 2021-ci il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 584)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 27-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 28-ci hissə əlavə edilmişdir.
+[^2]: 21 iyun 2021-ci il tarixli 1369 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 28-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 29 – 31-ci hissələr əlavə edilmişdir.
