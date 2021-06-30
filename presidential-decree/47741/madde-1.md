@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər heyvanların, baytarlıq preparatlarının, yem və yem əlavələrinin və bu Sazişin 3-cü maddəsində qeyd olunan digər malların bir Tərəfin dövlətinin ərazisi ilə digər Tərəfin dövlətinin ərazisinə ixracı, idxalı və/və ya tranziti zamanı heyvanların infeksion və parazitar xəstəliklərinin daxil olmasından və yayılmasından öz dövlətlərinin mühafizəsi məqsədilə birbaşa və ya Tərəflərin tabeliyindəki səlahiyyətli orqanlar vasitəsilə əməkdaşlıq edirlər.
