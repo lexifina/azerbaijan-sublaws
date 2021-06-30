@@ -20,8 +20,16 @@ Bakı şəhəri, 23 oktyabr 2019-cu il
  | Azərbaycan Respublikası Prezidentinin 2019-cu il 23 oktyabr tarixli 845 nömrəli Fərmanı ilə təsdiq edilmişdir
 Azərbaycan Respublikasının İqtisadiyyat Nazirliyinin strukturu
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin aparatı (şöbələr və sektorlar).
-2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti.
-3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti.
-4. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti.
+1-1. Çağrı Mərkəzi.[^1]
+2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti və tabeliyindəki vergi orqanları. [^2]
+3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti və onun yerli bölmələri. [^3]
+4. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti və onun yerli bölmələri.
 5. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin regional bölmələri.
 6. Azərbaycan Respublikasının xarici ölkələrdə fəaliyyət göstərən səfirlik və konsulluqlarında ticarət nümayəndələrinin aparatları.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 iyun 2021-ci il tarixli 1382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 iyun 2021-ci il, №133)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 iyun 2021-ci il tarixli 1382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İqtisadiyyat Nazirliyinin strukturu”na yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
+[^2]: 26 iyun 2021-ci il tarixli 1382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İqtisadiyyat Nazirliyinin strukturu”nun 2-ci hissəyə “Xidməti” sözündən sonra “və tabeliyindəki vergi orqanları” sözləri əlavə edilmişdir.
+[^3]: 26 iyun 2021-ci il tarixli 1382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının İqtisadiyyat Nazirliyinin strukturu”nun 3-cü və 4-cü hissələrə “Xidməti” sözündən sonra “və onun yerli bölmələri” sözləri əlavə edilmişdir.
