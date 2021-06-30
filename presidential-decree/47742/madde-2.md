@@ -1,0 +1,2 @@
+Maddə 2
+Bu Protokolun 3-cü maddəsində qeyd olunan buraxılış məntəqəsində yerləşən təyinat ölkəsinin gömrük orqanı, göndərən ölkənin gömrük orqanının bu Protokolun Əlavəsində göstərilən mallara münasibətdə həyata keçirdiyi gömrük nəzarətinin nəticələrini tanıyır və onları risklərin idarəedilməsi sistemi çərçivəsində gömrük yoxlaması (YBK-dan istifadə etməklə baxış) formasında gömrük nəzarətinin həyata keçirilməsi barədə qərarın qəbul edilməsi zamanı istifadə edir.
