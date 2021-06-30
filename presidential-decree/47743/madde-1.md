@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər bərabərlik və qarşılıqlı fayda prinsipləri əsasında hər bir Tərəfin dövlətinin qanunvericiliyinə və hər bir Tərəfin dövlətinin iştirakçısı olduğu beynəlxalq müqavilələrə uyğun olaraq rabitə, informasiya texnologiyaları sahəsində uzunmüddətli əməkdaşlığı inkişaf etdirir, iki dövlətin maraqlı təşkilatları arasında əlaqələrin yaradılmasına və zərurət yarandığı halda, onlar arasında konkret əməkdaşlıq layihələrinin həyata keçirilməsinə səy göstərirlər.
