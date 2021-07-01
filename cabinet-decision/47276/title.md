@@ -23,9 +23,9 @@ QAYDASI
 2.6. TSEK əlilliyi olan şəxsə və (və ya) onun qanuni nümayəndəsinə reabilitasiya tədbirlərinin məqsədi, vəzifəsi, sosial-hüquqi səmərəsi və gözlənilən nəticələr barədə məlumat verir.
 2.7. Fərdi proqram hazırlanan zaman əlilliyi olan şəxsin və (və ya) onun qanuni nümayəndəsinin fikirləri nəzərə alınır.
 2.8. Əlilliyi olan şəxs və (və ya) onun qanuni nümayəndəsi Fərdi proqramın tərtib edilməsindən imtina etdikdə bu məsələ TSEK tərəfindən 1 (bir) iş günü müddətində aktlaşdırılır və həmin gün MEİS-ə daxil edilir.
-2.9. Aparılmış araşdırmalar nəticəsində və ya əlilliyin əsassız müəyyən olunması ilə bağlı hüquqi və fiziki şəxslərdən daxil olmuş müraciətlərlə əlaqədar əlilliyi olan şəxsin Fərdi proqramına yenidən baxılması zərurəti yarandıqda TSEK həmin şəxsi dəvət edir. Bununla əlaqədar MEİS üzərindən həmin əlilliyi olan şəxsin əlaqə vasitələrindən birinə (telefon, elektron poçt və ya mobil tətbiqlər vasitəsilə və s.) məlumat göndərilir.
-2.10. Fərdi proqramla müəyyən edilmiş tədbirlərin effektivliyinin və ya hər hansı əlavə və dəyişikliklərin zəruriliyinin müəyyən olunması məqsədilə əlilliyi olan şəxslərə münasibətdə ildə bir dəfə, sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara münasibətdə isə altı ayda bir dəfə TSEK tərəfindən aidiyyəti üzrə tədbirlərə yenidən baxılır.
-2.11. Hazırlanmış Fərdi proqram Nazirliyin “e-sosial” internet portalında əlilliyi olan şəxsin şəxsi kabinetində (bundan sonra – şəxsi kabinet) xüsusi bölmədə əks olunur. Şəxsi kabinetdə əlilliyi olan şəxsin fərdi məlumatları, əlillik dərəcəsi, əlilliyin səbəbi, müddəti, Fərdi proqramın təsdiq olunma tarixi, proqram üzrə keçiriləcək reabilitasiya tədbirləri, onların başlanma və bitmə tarixləri, habelə onların icra vəziyyəti barədə məlumatlar əks olunur.
+2.9. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 16 yanvar tarixli 11 nömrəli Qərarı ilə təsdiq edilmiş “Əlilliyin qiymətləndirilməsi Qaydası”nın 3.7-ci bəndinə əsasən TSEK-in qəbul etdiyi qərarın dəyişdirilməsi barədə qərar qəbul edildiyi halda əlilliyi olan şəxsin Fərdi proqramına yenidən baxılması məqsədilə TSEK həmin şəxsi dəvət edir. Bununla əlaqədar MEİS üzərindən həmin əlilliyi olan şəxsin əlaqə vasitələrindən birinə (telefon, elektron poçt və ya mobil tətbiqlər vasitəsilə və s.) məlumat göndərilir.[^1]
+2.10. Fərdi proqramla müəyyən edilmiş tədbirlərin effektivliyinin və ya hər hansı əlavə və dəyişikliklərin zəruriliyinin müəyyən olunması məqsədilə əlilliyi olan şəxslərə münasibətdə ildə bir dəfə, 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə münasibətdə isə altı ayda bir dəfə TSEK tərəfindən aidiyyəti üzrə tədbirlərə yenidən baxılır.[^2]
+2.11. Hazırlanmış Fərdi proqram Nazirliyin “e-sosial” internet portalında əlilliyi olan şəxsin şəxsi kabinetində (bundan sonra – şəxsi kabinet) xüsusi bölmədə əks olunur. Şəxsi kabinetdə əlilliyi olan şəxsin fərdi məlumatları, orqanizmin funksiyalarının pozulması faizi, səbəbi, müddəti, Fərdi proqramın təsdiq olunma tarixi, proqram üzrə keçiriləcək reabilitasiya tədbirləri, onların başlanma və bitmə tarixləri, habelə onların icra vəziyyəti barədə məlumatlar əks olunur.[^3]
 2.12. Əlilliyi olan şəxs və (və ya) onun qanuni nümayəndəsi TSEK tərəfindən müəyyənləşdirilmiş Fərdi proqram üzrə keçiriləcək reabilitasiya tədbirləri ilə razı olmadığı təqdirdə “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq inzibati qaydada və ya məhkəməyə şikayət edə bilər.
 3 Əlilliyi olan şəxslərin Fərdi proqramının həyata keçirilməsi
 3.1. Fərdi proqram üzrə müəyyənləşdirilmiş tədbirlərin həyata keçirilməsi üçün Fərdi proqramdan çıxarış elektron qaydada, texniki səbəblərə görə bu mümkün olmadıqda isə kağız daşıyıcıda bu tədbirlərin icraçısı kimi müəyyənləşdirilmiş icraçılara göndərilir.
@@ -45,7 +45,7 @@ Fərdi Reabilitasiya Proqramı
 7. Telefon _______________________
 8. Ailə vəziyyəti ___________________
 9. Ailə tərkibi (say) _________________
-10. Orqanizmin funksiyalarının pozulması faizi[^1] _________________
+10. Orqanizmin funksiyalarının pozulması faizi[^4] _________________
 11. Əlilliyin səbəbi _________________
 12. Əlillik müddəti _________________
 Əlilliyi olan şəxsə verilən suallar:
@@ -108,7 +108,7 @@ Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı | Tədbirlərin həyata ke
 Əsas təhsil bacarıqlarının (sayma, yazma, oxumaq) bərpasına dair xüsusi tədris vəsaitlərindən və metodlarından istifadə etməklə korreksiya aparılması
 İbtidai bacarıqların (peşə, sosial, məişət) formalaşdırılması (bərpası), o cümlədən məişət şəraitində elementar hərəkətləri yerinə yetirmək istiqamətində təlimlərin aparılması
 Sosial ünsiyyətin və mənimsəmə vərdişlərinin öyrədilməsi
-18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə özünəxidmət vərdişlərinin öyrədilməsinə dair valideynlərə təlimlərin təşkili[^2]
+18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə özünəxidmət vərdişlərinin öyrədilməsinə dair valideynlərə təlimlərin təşkili[^5]
 Loqopedik korreksiyanın aparılması
 Surdopedaqoji yardım göstərilməsi
 Psixodiaqnostik dəyərləndirmə
@@ -170,6 +170,15 @@ Tibbi-sosial ekspert komissiyasının üzvü ___________________________________
  |  | (imzası)
 Tibbi-sosial ekspert komissiyasının üzvü ________________________________________
  |  | (imzası)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 iyun 2021-ci il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 670)
+2. 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 dekabr 2021-ci il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 12, maddə 1532) (2022-ci il iyulun 1-dən qüvvəyə minir)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 10-cu bənddə “Əlillik dərəcəsi” sözləri “Orqanizmin funksiyalarının pozulması faizi” sözləri ilə əvəz edilmişdir.
-[^2]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 27-ci bəndin cədvəlinin “Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı” sütununun dördüncü sətrində “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
+[^1]: 7 iyun 2021-ci il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”nın 2.9-cu bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.9. Aparılmış araşdırmalar nəticəsində və ya əlilliyin əsassız müəyyən olunması ilə bağlı hüquqi və fiziki şəxslərdən daxil olmuş müraciətlərlə əlaqədar əlilliyi olan şəxsin Fərdi proqramına yenidən baxılması zərurəti yarandıqda TSEK həmin şəxsi dəvət edir. Bununla əlaqədar MEİS üzərindən həmin əlilliyi olan şəxsin əlaqə vasitələrindən birinə (telefon, elektron poçt və ya mobil tətbiqlər vasitəsilə və s.) məlumat göndərilir.
+[^2]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”nın 2.10-cu bənddə “sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
+[^3]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”nın 2.11-ci bəndin ikinci cümləsində “əlillik dərəcəsi, əlilliyin səbəbi” sözləri “orqanizmin funksiyalarının pozulması faizi, səbəbi” sözləri ilə əvəz edilmişdir.
+[^4]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 10-cu bənddə “Əlillik dərəcəsi” sözləri “Orqanizmin funksiyalarının pozulması faizi” sözləri ilə əvəz edilmişdir.
+[^5]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 27-ci bəndin cədvəlinin “Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı” sütununun dördüncü sətrində “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
