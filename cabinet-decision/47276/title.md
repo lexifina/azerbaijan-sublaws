@@ -45,7 +45,7 @@ Fərdi Reabilitasiya Proqramı
 7. Telefon _______________________
 8. Ailə vəziyyəti ___________________
 9. Ailə tərkibi (say) _________________
-10. Əlillik dərəcəsi _________________
+10. Orqanizmin funksiyalarının pozulması faizi[^1] _________________
 11. Əlilliyin səbəbi _________________
 12. Əlillik müddəti _________________
 Əlilliyi olan şəxsə verilən suallar:
@@ -108,7 +108,7 @@ Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı | Tədbirlərin həyata ke
 Əsas təhsil bacarıqlarının (sayma, yazma, oxumaq) bərpasına dair xüsusi tədris vəsaitlərindən və metodlarından istifadə etməklə korreksiya aparılması
 İbtidai bacarıqların (peşə, sosial, məişət) formalaşdırılması (bərpası), o cümlədən məişət şəraitində elementar hərəkətləri yerinə yetirmək istiqamətində təlimlərin aparılması
 Sosial ünsiyyətin və mənimsəmə vərdişlərinin öyrədilməsi
-Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara özünəxidmət vərdişlərinin öyrədilməsinə dair valideynlərə təlimlərin təşkili
+18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə özünəxidmət vərdişlərinin öyrədilməsinə dair valideynlərə təlimlərin təşkili[^2]
 Loqopedik korreksiyanın aparılması
 Surdopedaqoji yardım göstərilməsi
 Psixodiaqnostik dəyərləndirmə
@@ -170,3 +170,6 @@ Tibbi-sosial ekspert komissiyasının üzvü ___________________________________
  |  | (imzası)
 Tibbi-sosial ekspert komissiyasının üzvü ________________________________________
  |  | (imzası)
+
+[^1]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 10-cu bənddə “Əlillik dərəcəsi” sözləri “Orqanizmin funksiyalarının pozulması faizi” sözləri ilə əvəz edilmişdir.
+[^2]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 27-ci bəndin cədvəlinin “Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı” sütununun dördüncü sətrində “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
