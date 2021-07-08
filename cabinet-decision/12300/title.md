@@ -23,13 +23,13 @@ Sıra №-si | Adı | Bir sutkada istifadə miqdarı həddi (milliqramla)
 2. | Dihidrokodein | 0,2
 3. | Etilmorfin | 0,2
 4. | Fentanil | 0,0004
-5. | Kodein və duzları | 0,2
+5. | Kodein (əsası və duzları)[^1] | 0,2
 6. | Metadon | 0,02
-7. | Morfin və duzları | 0,05
-8. | Para-fluorofentanil | 0,0005
-9. | Piritramid[^1] | 0,05
+7. | Morfin (əsası və duzları)[^2] | 0,05
+8. | Para-flüorofentanil[^3] | 0,0005
+9. | Piritramid[^4] | 0,05
 10. | Properidin | 0,5
-11. | Papaveratum | 0,05
+11. | Papaveratum (pantapon, omnopon)[^5] | 0,05
 12. | Sulfentanil | 0,0005
 13. | Tebain | 0,2
 14. | Tilidin | 0,2
@@ -40,7 +40,7 @@ Sıra №-si | Adı | Bir sutkada istifadə miqdarı həddi (milliqramla)
 1. | Amobarbital | 0,6
 2. | Buprenorfin | 0,05
 3. | Butalbital | 0,75
-4. | Katin (+) – Norpsevdoefedrin[^2] | 0,2
+4. | Katin (+) – Norpsevdoefedrin[^6] | 0,2
 5. | Qlütetimid | 2,5
 6. | Pentazosin | 0,03
 7. | Pentobarbital | 0,6
@@ -48,9 +48,9 @@ Sıra №-si | Adı | Bir sutkada istifadə miqdarı həddi (milliqramla)
 3. Azərbaycan Respublikasının ərazisində dövriyyəsinə nəzarət edilən psixotrop maddələr
 Sıra №-si | Adı | Bir sutkada istifadə miqdarı həddi (milliqramla)
 1. | Allobarbital | 1,0
-2. | Alprozolam | 0,03
+2. | Alprazolam[^7] | 0,03
 3. | Aminoreks | 0,01
-4. | Amfepramon-Dietilpropion[^3] | 0,075
+4. | Amfepramon (dietilpropion, fepranon)[^8] | 0,075
 5. | Barbital | 0,6
 6. | Benzfetamin | 0,75
 7. | Bromazepam | 1,0
@@ -112,8 +112,15 @@ Sıra №-si | Adı | Bir sutkada istifadə miqdarı həddi (milliqramla)
 63. | Zolpidem | 1,0
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 30 yanvar 2010-cu il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cı il, № 1, maddə 68)
+2. 7 iyul 2021-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 iyul 2021-ci il, № 140, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-cı il, № 7, maddə 859)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
-[^1]: 30 yanvar 2010-cu il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikasının ərazisindən tranzit keçən xəstənin müalicə məqsədi ilə narkotik vasitələr və psixotrop maddələr aparması Qaydası və onlardan istifadə miqdarı həddi"nin II bölməsində 1. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdud-laşdırılmış narkotik vasitələr"in 9-cu bəndinin "Adı" sütununda "Pritramid" sözü "Piritramid" sözü ilə əvəz edilmişdir.
-[^2]: 30 yanvar 2010-cu il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikasının ərazisindən tranzit keçən xəstənin müalicə məqsədi ilə narkotik vasitələr və psixotrop maddələr aparması Qaydası və onlardan istifadə miqdarı həddi"nin II bölməsində 2. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdud-laşdırılmış psixotrop maddələr"in 4-cü bəndinin "Adı" sütununda "Katin" sözü "Katin (+) - Norpsevdoefedrin" sözləri ilə əvəz edilmişdir.
-[^3]: 30 yanvar 2010-cu il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikasının ərazisindən tranzit keçən xəstənin müalicə məqsədi ilə narkotik vasitələr və psixotrop maddələr aparması Qaydası və onlardan istifadə miqdarı həddi"nin II bölməsində 3. Azərbaycan Respublikasının ərazisində dövriyyəsinə nəzarət edilən psixotrop maddələr"in 4-cü bəndinin "Adı" sütununda "Amfepramon" sözü "Amfepramon-Dietilpropion" sözləri ilə əvəz edilmişdir.
+[^1]: 7 iyul 2021-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “1. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdudlaşdırılmış narkotik vasitələr”in “Adı” sütunun 5-ci bəndində “Kodein və duzları” sözləri “Kodein (əsası və duzları)” sözləri ilə əvəz edilmişdir.
+[^2]: 7 iyul 2021-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “1. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdudlaşdırılmış narkotik vasitələr”in “Adı” sütunun 7-ci bəndində “Morfin və duzları” sözləri “Morfin (əsası və duzları)” sözləri ilə əvəz edilmişdir.
+[^3]: 7 iyul 2021-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “1. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdudlaşdırılmış narkotik vasitələr”in “Adı” sütunun 8-ci bəndində “Para-fluorofentanil” sözləri “Para-flüorofentanil” sözləri ilə əvəz edilmişdir.
+[^4]: 30 yanvar 2010-cu il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikasının ərazisindən tranzit keçən xəstənin müalicə məqsədi ilə narkotik vasitələr və psixotrop maddələr aparması Qaydası və onlardan istifadə miqdarı həddi"nin II bölməsində 1. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdud-laşdırılmış narkotik vasitələr"in 9-cu bəndinin "Adı" sütununda "Pritramid" sözü "Piritramid" sözü ilə əvəz edilmişdir.
+[^5]: 7 iyul 2021-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “1. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdudlaşdırılmış narkotik vasitələr”in “Adı” sütunun 11-ci bəndinə “Papaveratum” sözündən sonra “(pantapon, omnopon)” sözləri əlavə edilmişdir.
+[^6]: 30 yanvar 2010-cu il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikasının ərazisindən tranzit keçən xəstənin müalicə məqsədi ilə narkotik vasitələr və psixotrop maddələr aparması Qaydası və onlardan istifadə miqdarı həddi"nin II bölməsində 2. Azərbaycan Respublikasının ərazisində dövriyyəsi məhdud-laşdırılmış psixotrop maddələr"in 4-cü bəndinin "Adı" sütununda "Katin" sözü "Katin (+) - Norpsevdoefedrin" sözləri ilə əvəz edilmişdir.
+[^7]: 7 iyul 2021-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “3. Azərbaycan Respublikasının ərazisində dövriyyəsinə nəzarət edilən psixotrop maddələr”in “Adı” sütunun 2-ci bəndində “Alprozolam” sözü “Alprazolam” sözü ilə əvəz edilmişdir.
+[^8]: 30 yanvar 2010-cu il tarixli 22 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikasının ərazisindən tranzit keçən xəstənin müalicə məqsədi ilə narkotik vasitələr və psixotrop maddələr aparması Qaydası və onlardan istifadə miqdarı həddi"nin II bölməsində 3. Azərbaycan Respublikasının ərazisində dövriyyəsinə nəzarət edilən psixotrop maddələr"in 4-cü bəndinin "Adı" sütununda "Amfepramon" sözü "Amfepramon-Dietilpropion" sözləri ilə əvəz edilmişdir.
+    7 iyul 2021-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “3. Azərbaycan Respublikasının ərazisində dövriyyəsinə nəzarət edilən psixotrop maddələr”in “Adı” sütunun 4-cü bəndində “Amfepramon-Dietilpropion” sözləri “Amfepramon (dietilpropion, fepranon)” sözləri ilə əvəz edilmişdir.
