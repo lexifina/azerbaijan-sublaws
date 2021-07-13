@@ -24,7 +24,7 @@ STANDARTLARI
 3. Sosial müəssisələrin standartları
 3.1. Sosial müəssisələr öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin aktlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını və digər normativ hüquqi aktları, həmçinin bu Standartları rəhbər tuturlar.
 3.2. Sosial müəssisələrin standartları aşağıdakılardır:
-3.2.1. işçilərin orta illik sayının azı 80 faizini Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumları və ya “DOST” mərkəzlərinin göndərişi ilə işə qəbul olunmuş sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər - əlilliyi olan şəxslər, 20 yaşadək gənclər, yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideynlər, sağlamlıq imkanları məhdud 18 yaşınadək uşaqları tərbiyə edən valideynlər, pensiya yaşına iki ildən az qalmış şəxslər, cəzaçəkmə yerlərindən azad edilmiş şəxslər, məcburi köçkünlər (bundan sonra – Şəxslər) təşkil edirlər;[^1]
+3.2.1. işçilərin orta illik sayının azı 80 faizini Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumları və ya “DOST” mərkəzlərinin göndərişi ilə işə qəbul olunmuş sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər - əlilliyi olan şəxslər, şəhid ailəsinin üzvləri, 20 yaşadək gənclər, yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideynlər, sağlamlıq imkanları məhdud 18 yaşınadək uşaqları tərbiyə edən valideynlər, pensiya yaşına iki ildən az qalmış şəxslər, cəzaçəkmə yerlərindən azad edilmiş şəxslər, məcburi köçkünlər (bundan sonra – Şəxslər) təşkil edirlər; [^1]
 3.2.2. Şəxslərə məşğulluq imkanlarının artırılması üçün iş yerində təlim, o cümlədən peşəyönümü və peşəhazırlığı istiqamətində məsləhət xidmətləri göstərir;
 3.2.3. Şəxslərin peşə-əmək reabilitasiyası ilə bağlı tədbirləri həyata keçirir.
 3.3. Bu Standartların 3.2.2-ci və 3.2.3-cü yarımbəndlərində nəzərdə tutulmuş tədbirlər işəgötürənin və ya işsizlikdən sığorta vəsaiti hesabına həyata keçirilə bilər.
@@ -37,6 +37,8 @@ STANDARTLARI
 4.2. Kvotadan əlavə yaradılan iş yerlərinin sayı həmin müəssisə və təşkilatda kvota üzrə müəyyən edilmiş iş yerlərinin sayına təsir göstərmir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118)
+2. 12 iyul 2021-ci il tarixli 201 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 iyul 2021-ci il, № 144)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.2.1-ci yarımbəndində və 3.4-cü bəndində “yerli məşğulluq” sözləri “müvafiq yerli” sözləri ilə əvəz edilmişdir.
+    12 iyul 2021-ci il tarixli 201 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.2.1-ci yarımbəndinə “əlilliyi olan şəxslər,” sözlərindən sonra “şəhid ailəsinin üzvləri,” sözləri əlavə edilmişdir.
