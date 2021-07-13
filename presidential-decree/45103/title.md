@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5. Azərbaycan Respublikasının Nazirlər Kabineti:
 5.1. bu Fərmana 1–3 nömrəli əlavələrdəki yerquruluşu planlarında göstərilmiş torpaqların “Torpaqların dövlət ehtiyacları üçün alınması haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun alınması istiqamətində zəruri tədbirlər görsün;
 5.2. bu Fərmanın 5.1-ci bəndinə uyğun olaraq torpaqların dövlət ehtiyacı üçün alınması yekunlaşdıqdan sonra bu Fərmana 1–3 nömrəli əlavələrdəki yerquruluşu planlarında göstərilmiş torpaqların Azad Zona səlahiyyətli qurumuna birdəfəlik, əvəzsiz və daimi istifadə hüququ ilə verilməsi barədə təkliflərini müvafiq yerquruluşu planları ilə birlikdə Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-5.3. “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyətinə ayrılmış ərazinin Ələt azad iqtisadi zonasının ərazisinə daxil edilməsi üçün zəruri normativ hüquqi aktların layihələrini üç ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+5.3. “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyətinə ayrılmış ərazinin Ələt azad iqtisadi zonasının ərazisinə daxil edilməsi üçün zəruri normativ hüquqi aktların layihələrini üç ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;[^1]
 5.4. “Ələt azad iqtisadi zonası haqqında” Azərbaycan Respublikası Qanununun 8-ci maddəsinə uyğun olaraq, Azad Zona səlahiyyətli qurumunun öz hüquq və vəzifələrini həyata keçirməsi üçün maliyyələşmə məsələlərinin həllini təmin etsin;
 5.5. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 6. Azad Zona səlahiyyətli qurumu Azad Zona səlahiyyətli qurumunun təşkilati strukturunun müəyyən edilməsi ilə bağlı təkliflərini on beş gün müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin.
@@ -18,3 +18,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 may 2020-ci il
 № 1032
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 iyul 2021-ci il tarixli 1389 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 13 iyul 2021-ci il, № 144, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 723)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 iyul 2021-ci il tarixli 1389 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bənd ləğv edilmişdir.
