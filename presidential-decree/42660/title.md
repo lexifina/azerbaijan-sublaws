@@ -10,9 +10,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3. Müəyyən edilsin ki:
 3.1. “Dəniz limanları haqqında” Azərbaycan Respublikası Qanununun 5.4-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 3.2. həmin Qanunun 5.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur;
-3.3. “Tikinti və infrastruktur obyektləri ilə əlaqədar investisiya layihələrinin xüsusi maliyyələşmə əsasında həyata keçirilməsi haqqında” Azərbaycan Respublikası Qanununun 3.5-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+3.3. “Tikinti və infrastruktur obyektləri ilə əlaqədar investisiya layihələrinin xüsusi maliyyələşmə əsasında həyata keçirilməsi haqqında” Azərbaycan Respublikası Qanununun 3.5-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
 3.4. həmin Qanunun 3.5-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 iyun 2019-cu il
 № 732
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyul 2021-ci il tarixli 1392 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Xalq” qəzeti 14 iyul 2021-ci il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 726)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyul 2021-ci il tarixli 1392 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3.3-cü və 3.4-cü bəndlər ləğv edilmişdir.

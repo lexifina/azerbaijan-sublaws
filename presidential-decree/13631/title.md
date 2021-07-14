@@ -12,7 +12,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.8. həmin Qanunun 14-cü maddəsinin ikinci hissəsində nəzərdə tutulmuş "səlahiyyətli orqan" barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.9. həmin Qanunun 18-ci maddəsinin ikinci hissəsində nəzərdə tutulmuş tullantıların yığılması (toplanması), yerləşdirilməsi, istifadəsi və zərərsizləşdirilməsinə görə haqqın müəyyən edilməsi qaydasını hazırlayıb təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.10. öz səlahiyyətləri daxilində "İstehsalat və məişət tullantıları haqqında" Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavələr edilməsi barədə" Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
-2. Müəyyən edilsin ki:
+2. Müəyyən edilsin ki:[^1]
 2.1. "İstehsalat və məişət tullantıları haqqında" Azərbaycan Respublikası Qanununun 8-ci maddəsinin birinci hissəsinin beşinci abzasında (birinci halda), 12-3-cü maddəsinin üçüncü hissəsində, 12-4-cü maddəsinin birinci hissəsində, 12-5-ci maddəsində və 14-cü maddəsinin üçüncü hissəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
 2.2. həmin Qanunun 6-cı maddəsinin ikinci hissəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi və yerli icra hakimiyyəti orqanları öz səlahiyyətləri daxilində həyata keçirirlər;
 2.3. həmin Qanunun 6-cı maddəsinin üçüncü hissəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanları"nın səlahiyyətlərini Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi və yerli icra hakimiyyəti orqanları öz səlahiyyətləri daxilində həyata keçirirlər;
@@ -24,3 +24,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 iyul 2007-ci il
 № 609
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyul 2021-ci il tarixli 1392 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Xalq” qəzeti 14 iyul 2021-ci il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 726)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyul 2021-ci il tarixli 1392 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
