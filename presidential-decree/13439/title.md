@@ -7,8 +7,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNiN FƏRMANI
 1.3. Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 53-4-cü maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə baxmağa səlahiyyəti olan dövlət orqanı barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.4. öz səlahiyyətləri daxilində «Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavə edilməsi barədə» Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
-2.1. «Hərbi qulluqçuların statusu haqqında» Azərbaycan Respublikası Qanununun 21-ci maddəsinin 3-cü bəndində nəzərdə tutulmuş «müvafiq icra hakimiyyəti orqanı»nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
-2.2. Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 53-4.1-ci və 53-4.2-ci maddələrində «müvafiq icra hakimiyyəti» orqanları dedikdə, üç yaşınadək uşağa qulluğa görə müavinət, uşağın anadan olmasına görə müavinət və dəfn üçün müavinət üzrə «Sosial sığorta haqqında» Azərbaycan Respublikasının Qanununa uyğun olaraq, sığortaolunanlara münasibətdə Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun rayon (şəhər) şöbələri, digər hallarda isə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin rayon (şəhər) əhalinin sosial müdafiəsi mərkəzləri nəzərdə tutulur. [^1]
+2.1. «Hərbi qulluqçuların statusu haqqında» Azərbaycan Respublikası Qanununun 21-ci maddəsinin 3-cü bəndində nəzərdə tutulmuş «müvafiq icra hakimiyyəti orqanı»nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir; [^1]
+2.2. Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 53-4.1-ci və 53-4.2-ci maddələrində «müvafiq icra hakimiyyəti» orqanları dedikdə, üç yaşınadək uşağa qulluğa görə müavinət, uşağın anadan olmasına görə müavinət və dəfn üçün müavinət üzrə «Sosial sığorta haqqında» Azərbaycan Respublikasının Qanununa uyğun olaraq, sığortaolunanlara münasibətdə Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun rayon (şəhər) şöbələri, digər hallarda isə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin rayon (şəhər) əhalinin sosial müdafiəsi mərkəzləri nəzərdə tutulur. [^2]
 3. «Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqların sosial müdafiəsi haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 1999-cu il 30 avqust tarixli, 188 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 8, maddə 498; 2001-ci il, № 7, maddə 459; 2002-ci il, № 8, maddə 487; 2006-cı il, № 9, maddə 743) 2-ci bəndində:
 3.1. bəndə aşağıdakı məzmunda ikinci abzas əlavə edilsin:
 «Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqların sosial müdafiəsi haqqında» Azərbaycan Respublikası Qanununun 3-cü maddəsinin dördüncü hissəsində nəzərdə tutulmuş «müvafiq icra hakimiyyəti orqanı»nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;»;
@@ -23,6 +23,8 @@ Bakı şəhəri, 21 iyun 2007-ci il
 № 598
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 27 may 2008-ci il tarixli 763 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №5, maddə 374)
+2. 13 iyul 2021-ci il tarixli 1396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti 14 iyul 2021-ci il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 730)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
-[^1]: 27 may 2008-ci il tarixli 763 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2.2-ci bəndində "sığorta olunan şəxslərə" sözləri "sığortaolunanlara" sözü ilə əvəz edilmişdir.
+[^1]: 13 iyul 2021-ci il tarixli 1396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd ləğv edilmişdir.
+[^2]: 27 may 2008-ci il tarixli 763 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2.2-ci bəndində "sığorta olunan şəxslərə" sözləri "sığortaolunanlara" sözü ilə əvəz edilmişdir.
