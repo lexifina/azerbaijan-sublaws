@@ -44,7 +44,7 @@ QAYDASI
 2.2.3. elektrik və istilik enerjisi təchizatı sahəsində fəaliyyət göstərən müəssisələrdə enerji istehsalına sərf olunan yanacaq normalarının azaldılması məqsədi ilə tədbirlərin həyata keçirilməsi;
 2.2.4. elektrik və istilik enerjisi təchizatı şəbəkələrində, habelə enerji verilməsində, qurğularda, avadanlıqlarda baş vermiş hadisələrin, yaxud istismar olunan avadanlığın sıradan çıxması hallarının qarşısının alınması üçün təşkilati-texniki tədbirlərin yerinə yetirilməsi;
 2.2.5. istehlak olunan elektrik və istilik enerjisinə görə hesablaşmaların müvafiq sayğaclar vasitəsilə aparılması.
-2.3. Agentlik tərəfindən bu Qaydanın 2.1.5-ci yarımbəndinə uyğun olaraq Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi güc həddindən yuxarı elektrik qurğularının istismarına buraxılış aktı vermək üçün texniki baxış sifarişçilərin təqdim etdiyi aşağıdakı sənədlər əsasında keçirilir:
+2.3. Agentlik tərəfindən bu Qaydanın 2.1.5-ci yarımbəndinə uyğun olaraq Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi güc həddindən yuxarı elektrik qurğularının istismarına buraxılış aktı vermək üçün texniki baxış sifarişçilərin təqdim etdiyi ərizə və aşağıdakı sənədlər əsasında keçirilir:[^2]
 2.3.1. enerji təchizatı müəssisəsinin və ya dövlət elektroenergetika müəssisəsinin verdiyi texniki şərtlər;
 2.3.2. Agentlik və enerji təchizatı müəssisəsi ilə razılaşdırılmış enerji təchizatı layihəsi;
 2.3.3. tikinti-quraşdırma işlərini aparmış şəxslə sifarişçi arasında təhvil-təslim aktı;
@@ -52,7 +52,8 @@ QAYDASI
 2.3.5. kontur torpaqlama müqavimətinin ölçülməsi protokolu;
 2.3.6. transformatorun və avadanlıqların sınaq-sazlama protokolu;
 2.3.7. elektrik veriliş xəttinin sınaq protokolu və qapalı işlər aktı;
-2.3.8. elektrik sayğacının quraşdırılması aktı.
+2.3.8. elektrik sayğacının quraşdırılması aktı;
+2.3.9. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.2.1 – 18.2.4-cü maddələrində göstərilən sənədlər.[^3]
 2.4. Agentlik bu Qaydanın 2.1.5-ci yarımbəndində nəzərdə tutulmuş halda texniki baxış keçirərkən aşağıdakılar müəyyən edilir:
 2.4.1. elektrik xətlərinin çəkilməsinin və tikinti-quraşdırma işlərinin texniki şərtlərin və enerji təchizatı layihəsinin tələblərinə uyğunluğu;
 2.4.2. elektrik xətlərinin çəkilməsi və tikinti-quraşdırma işlərinin elektrik qurğularının quraşdırılması qaydalarının tələblərinə uyğunluğu.
@@ -82,13 +83,14 @@ QAYDASI
 3.2.3. qazpaylayıcı şəbəkələrdə, habelə qaz verilməsində, qurğularda, avadanlıqlarda baş vermiş hadisələrin, yaxud istismar olunan avadanlığın sıradan çıxması hallarının qarşısının alınması üçün təşkilati-texniki tədbirlərin yerinə yetirilməsi;
 3.2.4. istehlak olunan təbii qaza görə hesablaşmaların müvafiq sayğaclar vasitəsilə aparılması;
 3.2.5. qazdan səmərəli və qənaətlə istifadə olunması məqsədi ilə təşkilati-texniki tədbirlərin həyata keçirilməsi.
-3.3. Agentlik tərəfindən bu Qaydanın 3.1.2-ci yarımbəndinə uyğun olaraq texniki baxış sifarişçilərin təqdim etdiyi aşağıdakı sənədlər əsasında həyata keçirilir:
+3.3. Agentlik tərəfindən bu Qaydanın 3.1.2-ci yarımbəndinə uyğun olaraq texniki baxış sifarişçilərin təqdim etdiyi ərizə və aşağıdakı sənədlər əsasında həyata keçirilir:[^4]
 3.3.1. qaz paylayıcısının verdiyi texniki şərt;
 3.3.2. Agentlik və qaz paylayıcısı ilə razılaşdırılmış qaz təchizatı layihəsi;
 3.3.3. tikinti-quraşdırma işlərini aparmış şəxslə sifarişçi arasında təhvil-təslim aktı;
 3.3.4. buraxılış-sazlama və rejim-sazlama işlərinin yekununa dair akt;
 3.3.5. quraşdırılmış sənaye qaz qurğularının texniki pasportları;
-3.3.6. qaz sayğacının quraşdırılması aktı.
+3.3.6. qaz sayğacının quraşdırılması aktı;
+3.3.7. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.2.1 – 18.2.4-cü maddələrində göstərilən sənədlər.[^5]
 3.4. Agentlik tərəfindən bu Qaydanın 3.1.2-ci yarımbəndində nəzərdə tutulmuş halda texniki baxış keçirilərkən aşağıdakılar müəyyən edilir:
 3.4.1. tikinti-quraşdırma işlərinin texniki şərtlərin və qaz təchizatı layihəsinin tələblərinə uyğunluğu;
 3.4.2. tikinti-quraşdırma işlərinin tikinti norma və qaydalarına uyğunluğu.
@@ -109,6 +111,11 @@ QAYDASI
 Nəzarətin nəticələri “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada rəsmiləşdirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 iyul 2020-ci il tarixli 1116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 iyul 2020-ci il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №7, maddə 896)
+2. 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 iyul 2021-ci il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 729)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 iyul 2020-ci il tarixli 1116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 2.1.2-ci yarımbəndində “üzrə müvafiq normalara” sözləri “məqsədilə “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” və “Elektroenergetika haqqında” Azərbaycan Respublikasının qanunlarına” sözləri ilə əvəz edilmişdir.
+[^2]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 2.3-cü bəndinə “təqdim etdiyi” sözlərindən sonra “ərizə və” sözləri əlavə edilmişdir.
+[^3]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 22.3.8-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.3.9-cu yarımbənd əlavə edilmişdir.
+[^4]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 3.3-cü bəndinə “təqdim etdiyi” sözlərindən sonra “ərizə və” sözləri əlavə edilmişdir.
+[^5]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 3.3.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.3.7-ci yarımbənd əlavə edilmişdir.
