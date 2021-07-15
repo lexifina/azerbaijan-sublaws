@@ -19,7 +19,7 @@ Sıra nömrəsi | Fəaliyyət növünün adı
 2. | Maye və təbii qaz təsərrüfatı obyektlərinin:
 2.1. | quraşdırılması
 2.2. | istismarı
-3. | Dağ-mədən işləri, dağ və buruq qazmalarının aparılması
+3. | Dağ-mədən işləri, dağ və buruq qazmalarının aparılması[^1]
 4. | Qaldırıcı qurğuların, metallurgiya avadanlığının, təzyiq altında işləyən qazanların, tutumların quraşdırılması və təmiri
 5. | Təhlükə potensiallı obyektlərdə istismar olunan avadanlığın və texniki qurğuların diaqnostikası və digər texniki yoxlamaların keçirilməsi
 6. | Tikintisinə icazə tələb olunan bina və qurğuların mühəndis-axtarış işləri:
@@ -94,3 +94,8 @@ Sıra nömrəsi | İcazənin adı
 15.10. | hündürlüyü 100 metrdən artıq olan qurğular (qüllələr, dorlar və borular)
 15.11. | Xəzər dənizi akvatoriyasında inşa edilən obyektlər
 15.12. | dövlət və beynəlxalq əhəmiyyətli neft, qaz boru kəmərləri, tutumu 10 min kubmetr və daha artıq olan neft, neft və kimya məhsullarının saxlandığı qurğular
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 728)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı”nın 3-cü hissəsi ləğv edilmişdir.
