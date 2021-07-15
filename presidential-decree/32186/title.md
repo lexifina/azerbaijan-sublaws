@@ -291,6 +291,8 @@ Bakı şəhəri, 15 fevral 2016-cı il
 83. 18 may 2021-ci il tarixli 1337 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 21 may 2021-ci il, № 103)
 84. 12 iyun 2021-ci il tarixli 1350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 13 iyun 2021-ci il, № 122)
 85. 12 iyun 2021-ci il tarixli 1360 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125)
+86. 13 iyul 2021-ci il tarixli 1390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146)
+87. 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 fevral 2017-ci il tarixli 1232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3.2-ci yarımbəndində “qüvvədə olan” sözləri “Azərbaycan Respublikasının Vergi Məcəlləsi istisna olmaqla, qüvvədə olan digər” sözləri ilə əvəz edilmişdir.
@@ -480,6 +482,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     5.43. həmin Məcəllənin 414 – 427, 428.8, 428.9, 429 və 548-ci maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi baxır;
     1 iyun 2016-cı il tarixli 929 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.43-cü bəndində “438” rəqəmləri “438.1” rəqəmləri ilə əvəz edilmişdir.
+    13 iyul 2021-ci il tarixli 1390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.43-cü bənddən “440,” rəqəmləri çıxarılmışdır.
 [^88]: 21 noyabr 2017-ci il tarixli 1688 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.44-cü bənddə “və 544.2-ci” sözləri “, 544.2 və 602-1-ci (Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən törədilən inzibati xətalar istisna olmaqla)” sözləri ilə əvəz edilmişdir.
     22 may 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.44-cü bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
