@@ -146,7 +146,7 @@ Tərəflər qarşılıqlı əlaqələrin sosial tərəfdaşlıq prinsipləri əs
 4.1.11. ölkənin şəhər və rayonlarında məktəbyaşlı uşaqların təhsildən yayınması hallarının üzə çıxarılması, onun səbəblərinin araşdırılması və uşaqların məktəblərə qaytarılması üzrə yerli icra hakimiyyəti, həmkarlar ittifaqı və təhsil orqanlarının nümayəndələrindən ibarət komissiyaların yaradılması;
 4.1.12. ali, orta ixtisas və peşə təhsili müəssisələrində təhsilalanların yataqxana ilə təmin olunması məqsədilə tədbirlərin davam etdirilməsi;
 4.1.13. əlilliyi olan şəxslərin stasionar şəraitdə tibbi və sosial reabilitasiyasının genişləndirilməsi;
-4.1.14. Azərbaycanın Milli qəhrəmanlarının imtiyazları və güzəştləri haqqında Azərbaycan Respublikası Qanununun qəbul olunmasına dair təkliflərin hazırlanması;
+4.1.14. Azərbaycan Respublikasının Vətən Müharibəsi Qəhrəmanlarının və Azərbaycanın Milli Qəhrəmanlarının imtiyazları və güzəştləri haqqında Azərbaycan Respublikası Qanununun qəbul olunmasına dair təkliflərin hazırlanması;[^1]
 4.1.15. ünvanlı dövlət sosial yardımı və tibbi-sosial ekspertiza xidmətlərinin elektron texnologiyalar üzərində avtomatlaşdırılması işinin təkmilləşdirilməsinin davam etdirilməsi;
 4.1.16. sığorta-pensiya sisteminin davamlı və dinamik inkişafına nail olunması məqsədilə islahatların davam etdirilməsi;
 4.1.17. işəgötürənlər tərəfindən sosial sığorta haqlarının vaxtında və tam həcmdə köçürülməsi üzərində birgə nəzarətin gücləndirilməsi;
@@ -259,3 +259,8 @@ Bir iş yeri vakansiyasına düşən işsiz kimi qeydiyyata alınanların sayı.
 Əsas növlər üzrə peşə xəstəlikləri (hər il iyun ayının ikinci ongünlüyü).
 Layiqli əməyə dair mövcud göstəricilər.
 Muzdla işləyənlərin xüsusi çəkisi (faizlə), o cümlədən qadınların (hər il iyun ayının ikinci ongünlüyü).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 iyul 2021-ci il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 iyul 2021-ci il, № 147, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 871)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 iyul 2021-ci il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Nazirlər Kabineti, Azərbaycan Həmkarlar İttifaqları Konfederasiyası və Azərbaycan Respublikası Sahibkarlar (İşəgötürənlər) Təşkilatlarının Milli Konfederasiyası arasında 2020-2022-ci illər üçün Baş Kollektiv Saziş”in 4.1.14-cü yarımbəndində “Azərbaycanın Milli qəhrəmanlarının” sözləri “Azərbaycan Respublikasının Vətən Müharibəsi Qəhrəmanlarının və Azərbaycanın Milli Qəhrəmanlarının” sözləri ilə əvəz edilmişdir.
