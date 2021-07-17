@@ -1,0 +1,12 @@
+“Xüsusi karantin rejiminin müddətinin uzadılması və bəzi məhdudiyyətlərin aradan qaldırılması ilə bağlı tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 26 may tarixli 151 nömrəli Qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 25-ci maddəsinə və Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 28 fevral tarixli 73-1 nömrəli Qərarı ilə təsdiq edilmiş “Yoluxucu, parazitar və kütləvi qeyri-yoluxucu xəstəliklərin əmələ gəlməsi, yaxud yayılması təhlükəsi yarandıqda karantin-təşkilat, profilaktika və digər zəruri tədbirlərin görülməsi Qaydaları”na əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Xüsusi karantin rejiminin müddətinin uzadılması və bəzi məhdudiyyətlərin aradan qaldırılması ilə bağlı tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 26 may tarixli 151 nömrəli Qərarına aşağıdakı məzmunda 2.5-4-cü bənd əlavə edilsin:
+“2.5-4. 2021-ci il 17 iyul tarixindən etibarən İran İslam Respublikası ilə əldə olunmuş müvafiq razılaşmanın tələblərinə uyğun olaraq, Bakı-Naxçıvan-Bakı müntəzəm avtobus marşrutunun (bundan sonra – avtobus marşrutu) İran İslam Respublikasının ərazisindən keçməklə həyata keçirilməsinə aşağıdakı tələblərə riayət etməklə icazə verilir:
+2.5-4.1. avtobus marşrutu ilə hərəkət edən sərnişinlərdən COVID-19-a dair PCR testi barədə arayış tələb olunmur, ölkə ərazisində Biləsuvar gömrük-sərhəd buraxılış məntəqəsinə gələn həmin sərnişinlərdən tibbi personal tərəfindən COVID-19-a dair PCR testinin keçirilməsi məqsədilə yaxma götürülür və Azərbaycan Respublikasının vətəndaşları üçün bu müayinələr ödənişsiz əsaslarla aparılır;
+2.5-4.2. səfər zamanı daşıyıcı, sərnişinlər və sərnişin avtonəqliyyat vasitəsinin işçi heyəti tərəfindən xüsusi karantin rejiminin tələblərinə və koronavirus (COVID-19) infeksiyasına qarşı mübarizə çərçivəsində qəbul edilmiş tələblərə əməl edilməsi məcburidir.”.
+2. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Azərbaycan Respublikasının Xarici İşlər Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, İcbari Tibbi Sığorta üzrə Dövlət Agentliyi və Naxçıvan Muxtar Respublikasının Nazirlər Kabineti bu qərardan irəli gələn zəruri məsələləri həll etsinlər.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 16 iyul 2021-ci il
+№ 210
