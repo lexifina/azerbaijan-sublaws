@@ -14,7 +14,7 @@ QAYDASI
 1.2. “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun 23-cü maddəsinə əsasən birjalar və yarmarkalar əmək bazarında tələb və təklif, habelə daxil olan sifarişlər əsasında əhalinin müvəqqəti məşğulluğunun təmin olunması, işaxtaran və işsiz şəxslərin müvafiq inzibati ərazi vahidi üzrə mövcud olan vakant iş yerləri haqqında məlumat əldə etməsi, aktiv məşğulluq tədbirlərinə cəlb olunması, işəgötürənlərin qısa müddətdə zəruri peşəyə, ixtisasa və təcrübəyə malik olan kadrların seçiminə köməklik göstərilməsi məqsədilə təşkil edilir.
 1.3. Bu Qaydada istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
 1.3.1. yarmarka – Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) müvafiq yerli qurumları və ya “DOST” mərkəzləri tərəfindən işsiz və işaxtaran şəxslərin işəgötürənlərlə bilavasitə təmas yaratmaqla işə düzəlmələrinə köməklik göstərilməsi məqsədilə keçirilən aktiv məşğulluq tədbiridir;[^1]
-1.3.2. birja – hüquqi və ya fiziki şəxslərdən (bundan sonra – Sifarişçi) daxil olan sifarişlər əsasında işsiz və işaxtaran şəxslərin müvəqqəti məşğulluğunun təmin olunması məqsədilə Agentliyin müvafiq yerli qurumları və ya “DOST” mərkəzləri tərəfindən həyata keçirilən xidmətdir.[^2]
+1.3.2. birja – hüquqi və ya fiziki şəxslərdən (bundan sonra – Sifarişçi) daxil olan sifarişlər əsasında işsiz və işaxtaran şəxslərin müvəqqəti məşğulluğunun təmin olunması məqsədilə Agentliyin müvafiq yerli qurumları və ya “DOST” mərkəzləri tərəfindən elektron qaydada həyata keçirilən xidmətdir.[^2]
 1.4. Bu Qaydada istifadə olunan digər anlayışlar Azərbaycan Respublikasının Əmək Məcəlləsi, “Məşğulluq haqqında” və “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının qanunları ilə müəyyənləşdirilmiş mənaları ifadə edir.
 2. Yarmarkanın təşkili məqsədi və formaları
 2.1. Yarmarkanın təşkili məqsədləri aşağıdakılardır:
@@ -45,7 +45,7 @@ QAYDASI
 4.2. İşaxtaran və ya işsiz kimi qeydiyyata alınmış şəxs Birjada qeydiyyata alınmaq hüququna malikdir. Bunun üçün həmin şəxs “Elektron hökumət” və ya “e-sosial” portallarının mövcud autentifikasiya vasitələrindən istifadə etməklə MAS-da bu Qaydanın 1 nömrəli əlavəsinə uyğun “Müraciət-Ərizə”ni dolduraraq təsdiq edir.
 4.3. Birja tərəfindən sifarişlərin qəbulu Sifarişçi tərəfindən MAS-da bu Qaydanın 2 nömrəli əlavəsinə uyğun doldurularaq təsdiq edilmiş “Müraciət-Ərizə” əsasında, telefon vasitəsilə və ya birbaşa Agentliyin müvafiq yerli qurumlarına və ya “DOST” mərkəzlərinə müraciət etməklə qəbul olunur. Telefon vasitəsilə daxil olan hər bir sifariş və onu yerinə yetirən şəxs barədə məlumatlar Agentliyin müvafiq yerli qurumları və ya “DOST” mərkəzləri tərəfindən MAS-a daxil edilir.
 4.4. Birjada sifarişlərin qəbul edilməsi, işaxtaran və işsiz şəxslərin qeydiyyatı və müvəqqəti işlə təmin edilməsi, habelə məlumat verilməsi, məsləhət xidmətlərinin göstərilməsi ödənişsiz həyata keçirilir.
-4.5. Sifarişçi və bu Qaydanın 4.2-ci bəndində nəzərdə tutulmuş şəxs arasında münasibətlər onlar arasında bağlanılmış əmək müqaviləsi və ya mülki-hüquqi xarakterli müqavilə əsasında tənzimlənir.
+4.5. Sifarişçi və işaxtaran və ya işsiz kimi qeydiyyata alınmış şəxslər arasında münasibətlər onlar arasında bağlanılmış əmək müqaviləsi və ya mülki-hüquqi xarakterli müqavilə əsasında tənzimlənir. [^4]
  | “Əmək birjalarının və əmək yarmarkalarının təşkili və fəaliyyəti Qaydası”na 1 nömrəli əlavə
 İşaxtaran və ya işsiz kimi qeydiyyata alınmış şəxslərin Birjada qeydiyyata alınması üçün
 Müraciət-Ərizə
@@ -70,9 +70,12 @@ Tələb olunan işçilərin sayı
 İşin yerinə yetirilməsi vaxtı və müddəti
 Qeyd
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118)
+1. 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 666)
+2. 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 iyul 2021-ci il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 873)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək birjalarının və əmək yarmarkalarının təşkili və fəaliyyəti Qaydası”nın 1.3.1-ci yarımbəndində “Nazirliyi yanında Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) şəhər, rayon məşğulluq orqanları” sözləri “Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) müvafiq yerli qurumları” sözləri ilə əvəz edilmişdir.
 [^2]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək birjalarının və əmək yarmarkalarının təşkili və fəaliyyəti Qaydası”nın 1.3.2-ci yarımbəndində, 3.1-ci bəndində, 4.3-cü bəndin birinci və ikinci cümlələrində ismin müvafiq hallarında “Xidmətin şəhər, rayon məşğulluq orqanları” sözləri ismin müvafiq hallarında “Agentliyin müvafiq yerli qurumları” sözləri ilə əvəz edilmişdir.
+    17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək birjalarının və əmək yarmarkalarının təşkili və fəaliyyəti Qaydası”nın 1.3.2-ci yarımbəndinə “həyata keçirilən” sözlərindən əvvəl “elektron qaydada” sözləri əlavə edilmişdir.
 [^3]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək birjalarının və əmək yarmarkalarının təşkili və fəaliyyəti Qaydası”nın 3.2-ci və 3.3-cü bəndlərinin birinci cümlələrində “Xidmət” sözü “Agentlik” sözü ilə əvəz edilmişdir.
+[^4]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək birjalarının və əmək yarmarkalarının təşkili və fəaliyyəti Qaydası”nın 4.5-ci bəndində “bu Qaydanın 4.2-ci bəndində nəzərdə tutulmuş şəxs” sözləri “işaxtaran və ya işsiz kimi qeydiyyata alınmış şəxslər” sözləri ilə əvəz edilmişdir.
