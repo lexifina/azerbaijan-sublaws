@@ -1,0 +1,7 @@
+Maddə 12
+Məxfilik dərəcəli məlumatların mühafizəsi
+12.1. Tərəflər milli qanunvericiliklərinə uyğun olaraq bu Sazişin tətbiqi və ya birgə fəaliyyətlər çərçivəsində mübadilə ediləcək məlumatın, sənədin, eləcə də material və təchizata aid bütün məlumatların mühafizəsini təmin edir. Mübadilə edilən məlumatın məxfilik dərəcəsi dəyişdirilə bilməz. Bu çərçivədə, eyni dərəcədə məxfilik dərəcəsi daşıyan özlərinə aid məlumatların mühafizəsi üçün tətbiq edilən tədbirləri görür. Mübadilə edilən məlumatlara uyğun məxfilik dərəcəsi verilir.
+12.2. Tərəflərdən biri digər Tərəfin yazılı razılığı olmadan bu Saziş çərçivəsində əməkdaşlıq sahələrinin həyata keçirilməsi zamanı əldə olunan, yaxud alınan silah, material və təchizatı, onların istehsalı ilə əlaqədar texniki sənədləri və ya digər məlumat və sənədləri üçüncü tərəflərə satmır və ötürmür, yaxud bu ölkəyə və hüquqi şəxslərə açıqlamır.
+12.3. Tərəflərdən biri bu Sazişin müddəalarının tətbiqi zamanı əldə edilən məlumatı digər Tərəfin və ya üçüncü tərəflərin mənafeyi əleyhinə istifadə edə bilməz.
+12.4. Tərəflərin bu Saziş qüvvədən düşdükdən sonra da məxfilik dərəcəli məlumatların mühafizəsinə və məxfilik qrifinin ləğv olunmasının qarşısının alınmasına dair cavabdehliyi davam edir.
+12.5. Bu Sazişin tətbiqi çərçivəsində mübadilə edilən məlumatların gözlənilmədən açıqlanması və ya sızması halında bu vəziyyəti müəyyən edən Tərəf digər Tərəfə vəziyyət barədə dərhal məlumat verir.
