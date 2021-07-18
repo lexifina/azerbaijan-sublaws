@@ -1,0 +1,3 @@
+Maddə 14
+1. Bu Sazişin həyata keçirilməsi ilə bağlı məlumatın mübadiləsi, mühafizəsi və məlumatla işləmə müvafiq milli qanunvericiliyə və 2011-ci il 14 noyabr tarixində Bakı şəhərində imzalanmış “Azərbaycan Respublikası Hökuməti və Bolqarıstan Respublikası Hökuməti arasında məxfi informasiyanın qarşılıqlı mühafizəsi və mübadiləsi haqqında Saziş”in müddəalarına uyğun olaraq həyata keçirilir.
+2. Təhsilalanlar tərəfindən treninq (təhsil) müddətində Qəbul edən Tərəfdən əldə edilmiş tədris materialları Qəbul edən Ölkənin müvafiq müəssisələri tərəfindən aparılan yoxlamadan sonra ölkələrin müdafiə (hərbi) attaşeləri vasitəsilə göndərilir.
