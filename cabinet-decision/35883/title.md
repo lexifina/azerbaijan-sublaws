@@ -211,7 +211,7 @@ Sıra №-si | Xərclərin adı | Ölçü vahidi | Vahid-lərin sayı | Vahid-in
 001 099 | Digər | ay
 Cəmi
 2. | Əməkhaqqına əlavə
-002 001 | Dövlət Sosial Müdafiə Fonduna ayırmalar - 22% | manat |  | 0,22
+002 001 | Dövlət Sosial Müdafiə Fonduna “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş ayırmalar - 22%[^1] | manat |  | 0,22
 002 002 | İcbari sığorta xərci | manat |  | 0,2
 Cəmi
 3. | İdarənin saxlanılması
@@ -341,3 +341,8 @@ Qeydlər:
  | 1. Sıra ardıcıllığı fəaliyyətlərin sayı qədər artırıla bilər.
  | 2. Nəzərdə tutulan işlər icra vaxtı ardıcıllığı ilə qeyd edilməlidir.
  | 3. Fəaliyyətin icra vaxtı hissəsində müvafiq xanalar rəngli verilməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 iyul 2021-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 iyul 2021-ci il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 874)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 iyul 2021-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsildə inkişaf və innovasiyalar üzrə qrantların məbləği və ayrılması şərtləri, o cümlədən vəsaitlərin verilmə prosedurları, monitorinqin aparılması, hesabat və qiymətləndirmə üzrə tələblər”ə 5 nömrəli əlavə - “Xərclər Smetası”nın ikinci cədvəlinin “002 001” sırasının “Xərclərin adı” sütununa “Fonduna” sözündən sonra “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş” sözləri əlavə edilmişdir.
