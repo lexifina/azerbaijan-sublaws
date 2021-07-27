@@ -5,7 +5,7 @@ Bakı şəhəri “ 29 ” oktyabr 2013-cü il
 “Neft və qaz quyularının tikintisi haqqında” 1-TIG (qazma) №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
+1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:[^1]
 1.1. “Neft və qaz quyularının tikintisi haqqında” 1-TİG (qazma) №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
 1.2. “Neft və qaz quyularının tikintisi haqqında” 1-TİG (qazma) №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
@@ -249,3 +249,8 @@ a) qazma başa çatdıqdan sonra quyuların sınağı və sınağı gözləməsi
 b) qazma prosesində obyektlərin sınağının təqvim vaxtı (bu işlərin hesabat ilində və ya əvvəlki illərdə aparılmasından asılı olmayaraq, bütün obyektlər üzrə nəzərə alınır).
 Hesabat ilində tikintisi başa çatmış quyular üzrə buruq tikintisinin və avadanlıqların quraşdırılmasının təqvim vaxtı müvafiq aktla rəsmiləşdirilmiş quyu nöqtəsində hər bir quyu üzrə buruq-quraşdırma işlərinin faktiki başlanması tarixindən başa çatması tarixinədək bu işlərin hesabat ilində və ya əvvəlki illərdə aparılmasından asılı olmayaraq, bayram və istirahət günləri də daxil olmaqla sutkada 24 saat hesabı ilə nəzərə alınır.
 Hesabat ilində tikintisi başa çatmış quyular üzrə qazmanın təqvim vaxtı, qazmanın hesabat ilində və ya əvvəlki illərdə aparılmasından asılı olmayaraq, hər bir quyu üzrə onların qazmasının başlandığı tarixdən başa çatdığı tarixədək nəzərə alınır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 iyul 2021-ci il tarixli 13/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202107161312, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 26 iyul 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 iyul 2021-ci il tarixli 13/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202107161312, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 26 iyul 2021-ci il) ilə 1-ci hissə ləğv edilmişdir.
