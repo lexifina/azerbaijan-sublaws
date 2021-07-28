@@ -1,0 +1,19 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 12/18
+Bakı şəhəri 16 iyul 2021-ci il
+Azərbaycan Respublikası Dövlət Statistika Komitəsinin “Yol hərəkəti və onun təhlükəsizliyi göstəriciləri haqqında” 2 №-li (DYP) rüblük rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” 2013-cü il 26 fevral tarixli 9/09 nömrəli və “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarlarında dəyişikliklər edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2021-ci il 23 fevral tarixli 270-VIQD nömrəli Qanununun tətbiqi, Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” 2016-cı il 15 fevral tarixli 795 nömrəli və “ASAN ödəniş” sistemi haqqında Əsasnamə”nin təsdiq edilməsi barədə” 2015-ci il 11 fevral tarixli 463 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 12 aprel tarixli 1312 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 22 aprel tarixli 255s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 26 fevral tarixli 9/09 nömrəli qərarı ilə təsdiq edilmiş “Yol hərəkəti və onun təhlükəsizliyi göstəriciləri haqqında” 2 №-li (DYP) rüblük rəsmi statistika hesabatı formasının “I bölmə. Yol hərəkəti ilə bağlı inzibati xətalar” cədvəlində aşağıdakı dəyişikliklər edilsin:
+1.1. 142-ci sətir aşağıdakı redaksiyada verilsin:
+350.2. Avtomobil yollarında svetoforlar, yol nişanları, nişanlama xətləri və yol hərəkətinin təşkilinin digər texniki vasitələrinin Azərbaycan Respublikası Daxili İşlər Nazirliyinin, Bakı şəhərinin inzibati ərazisində isə Bakı Nəqliyyat Agentliyinin qərarı olmadan tətbiq olunması | 142
+1.2. 186-cı sətirdə “nəqliyyat” sözündən əvvəl “mexaniki” sözü, “qərəzli” sözündən əvvəl “İnzibati Xətalar Məcəlləsinin 511.1.1-511.1.3-cü maddələrində nəzərdə tutulmuş” sözləri əlavə edilsin, “müxtəlif üsullarla” sözləri çıxarılsın;
+1.3. 187-ci sətirdə “Eyni” sözü “İnzibati Xətalar Məcəlləsinin 511.1-ci maddəsində nəzərdə tutulmuş” sözləri ilə əvəz edilsin;
+1.4. 187-ci sətirdən sonra aşağıdakı məzmunda 187-1-ci sətir əlavə edilsin:
+511.3. İnzibati Xətalar Məcəlləsinin 511.1-ci maddəsində nəzərdə tutulmuş hərəkətlərin yolda müəyyən edilmiş hərəkət sürəti həddini 60 km/saatdan artıq aşmaqla törədilməsi | 187-1
+2. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 225-ci sətrində (hər iki halda) “icraat zamanı müddətlərin” sözləri “icraatın aparılması qaydasının” sözləri ilə əvəz edilsin.
+3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+4. Aparatın Xidmət statistikası və Sosial statistika şöbələrinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsinlər.
+5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədr | Tahir Budaqov
