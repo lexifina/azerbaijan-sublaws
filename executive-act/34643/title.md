@@ -550,8 +550,8 @@ A | B | C | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30
 201 | İpoteka haqqında qanunvericiliyin pozulması | 559
 202 | Dövlət əmlakının icarəyə və istifadəyə verilməsi qaydalarının pozulması | 560
 203 | Obyektlərin (əsas vəsaitlərin) balansdan balansa verilməsi və silinməsi qaydalarının pozulması | 561
-204 | Tibb müəssisəsi tərəfindən doğum haqqında məlumatın müvafiq icra hakimiyyəti orqanına dərhal ötürülməməsinə və ya düzgün olmayan məlumatın ötürülməsinə görə | 562.1
-205 | Doğum haqqında məlumatın müvafiq icra hakimiyyəti orqanı tərəfindən müvafiq informasiya sisteminə ötürülməməsinə və ya düzgün olmayan məlumatın ötürülməsinə görə | 562.2
+204 | Tibb müəssisəsi tərəfindən doğum haqqında məlumatın müvafiq icra hakimiyyəti orqanının müəyyən etdiyi orqanına (qurumuna) dərhal ötürülməməsinə və ya düzgün olmayan məlumatın ötürülməsinə görə | 562.1
+205 | Doğum haqqında məlumatın müvafiq icra hakimiyyəti orqanının müəyyən etdiyi orqan (qurum) orqanı tərəfindən müvafiq informasiya sisteminə ötürülməməsinə və ya düzgün olmayan məlumatın ötürülməsinə görə | 562.2
 206 | Vəzifəli şəxslər tərəfindən fiziki şəxsləri qeydiyyata almaqdan əsassız imtina edilməsinə, qeydiyyata almaq üçün qanunvericilikdə nəzərdə tutulmayan sənədlər tələb edilməsinə, habelə qeydiyyata almaqda süründürməçiliyə yol verilməsinə görə | 563.2
 207 | Şəxsiyyət vəsiqəsinin, pasportun və ya dənizçinin şəxsiyyət sənədinin verilməsi qaydalarının pozulması, qanunsuz alınması və ya girov götürülməsi, Azərbaycan Respublikasına qayıdış şəhadətnaməsinin verilməsi (dəyişdirilməsi) qaydalarının pozulması | 567
 208 | Əcnəbilərə və vətəndaşlığı olmayan şəxslərə viza verilməsi, Azərbaycan Respublikasının ərazisində onların olduğu yer üzrə qeydiyyata alınması, müvəqqəti olma müddətinin uzadılması, onlara müvəqqəti və ya daimi yaşamaq üçün icazənin və iş icazəsinin verilməsi (müddətinin uzadılması) qaydalarının pozulması | 568
@@ -572,7 +572,7 @@ A | B | C | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30
 223 | Dövlət orqanlarının və vəzifəli şəxslərinin, siyasi partiyaların, həmkarlar ittifaqlarının və digər ictimai birliklərin, habelə ayrı-ayrı vətəndaşların fəaliyyətinin və ya işinin tənqid edilməsi ilə bağlı, yaxud vətəndaşın və ya digər şəxslərin hüquq və azadlıqlarının bərpası və müdafiəsi məqsədi ilə edilən müraciətə görə vətəndaşın təqib edilməsi | 594-1.1.4.
 223-1 | Korrupsiya ilə əlaqədar hüquqpozmalarla bağlı məlumat verən şəxsin dövlət müdafiəsi ilə bağlı qanunvericiliyin tələblərinin pozulması | 594-2
 224 | İnzibati prosessual qanunvericiliyin pozulması | 595
-225 | İnzibati xəta haqqında iş üzrə icraat zamanı müddətlərin pozulması | 596
+225 | İnzibati xəta haqqında iş üzrə icraatın aparılması qaydasının pozulması | 596
 226 | Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında qanunvericiliyin pozulması | 598
 227 | Azərbaycan Respublikasında fəaliyyət göstərən bütün təhsil müəssisələrinin “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə, ali və orta ixtisas təhsili müəssisələrinin “Tələbə-məzun”, ümumi təhsil və peşə təhsili müəssisələrinin “Şagird-məzun” dövlət elektron məlumat sistemlərinə qoşulmaması və ya məlumatların həmin sistemə vaxtında, tam və ya düzgün daxil edilməməsi[^51] | 599
 228 | Dövlət qulluqçuları haqqında məlumatların vaxtında, tam və ya düzgün verilməməsi | 600
@@ -661,6 +661,8 @@ GÖSTƏRİŞ
 23. 29 oktyabr 2020-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010292309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 noyabr 2020-ci il)
 24. 28 yanvar 2021-ci il tarixli 1/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202101280109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 fevral 2021-ci il)
 25. 19 aprel 2021-ci il tarixli 5/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104190509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 aprel 2021-ci il)
+26. 16 iyul 2021-ci il tarixli 12/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202107161218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2021-ci il)
+27. 16 iyul 2021-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202107161409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 avqust 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 dekabr 2018-ci il tarixli 52/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201812125209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 dekabr 2018-ci il) ilə “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsından “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir”, “Hesabat təqdim edən statistik vahidin:”, “adı_____”, “ünvanı_____” və “rayonun (şəhərin) adı” sözləri çıxarılmışdır.
