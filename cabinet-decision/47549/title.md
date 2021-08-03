@@ -46,6 +46,27 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-4. 2021-ci il 17 iyul tarixindən etibarən İran İslam Respublikası ilə əldə olunmuş müvafiq razılaşmanın tələblərinə uyğun olaraq, Bakı-Naxçıvan-Bakı müntəzəm avtobus marşrutunun (bundan sonra – avtobus marşrutu) İran İslam Respublikasının ərazisindən keçməklə həyata keçirilməsinə aşağıdakı tələblərə riayət etməklə icazə verilir:[^8]
 2.5-4.1. avtobus marşrutu ilə hərəkət edən sərnişinlərdən COVID-19-a dair PCR testi barədə arayış tələb olunmur, ölkə ərazisində Biləsuvar gömrük-sərhəd buraxılış məntəqəsinə gələn həmin sərnişinlərdən tibbi personal tərəfindən COVID-19-a dair PCR testinin keçirilməsi məqsədilə yaxma götürülür və Azərbaycan Respublikasının vətəndaşları üçün bu müayinələr ödənişsiz əsaslarla aparılır;
 2.5-4.2. səfər zamanı daşıyıcı, sərnişinlər və sərnişin avtonəqliyyat vasitəsinin işçi heyəti tərəfindən xüsusi karantin rejiminin tələblərinə və koronavirus (COVID-19) infeksiyasına qarşı mübarizə çərçivəsində qəbul edilmiş tələblərə əməl edilməsi məcburidir.
+2.5-4-1. 2021-ci il 5 avqust tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^9]
+2.5-4-1.1. Almaniya Federativ Respublikası;
+2.5-4-1.2. Avstriya Respublikası;
+2.5-4-1.3. Belçika Krallığı;
+2.5-4-1.4. Çexiya Respublikası;
+2.5-4-1.5. Danimarka Krallığı;
+2.5-4-1.6. İrlandiya Respublikası;
+2.5-4-1.7. İspaniya Krallığı;
+2.5-4-1.8. İsveç Krallığı;
+2.5-4-1.9. İsveçrə Konfederasiyası;
+2.5-4-1.10. Kanada;
+2.5-4-1.11. Lüksemburq Böyük Hersoqluğu;
+2.5-4-1.12. Malta Respublikası;
+2.5-4-1.13. Niderland Krallığı;
+2.5-4-1.14. Polşa Respublikası;
+2.5-4-1.15. Portuqaliya Respublikası;
+2.5-4-1.16. Serbiya Respublikası;
+2.5-4-1.17. Sinqapur Respublikası;
+2.5-4-1.18. Sloveniya Respublikası;
+2.5-4-1.19. Slovakiya Respublikası;
+2.5-4-1.20. Yunanıstan Respublikası.
 2.5-5. 2021-ci il 1 sentyabr tarixindən etibarən:
 2.5-5.1. dövlət orqanlarının (qurumlarının) əməkdaşlarının, habelə aşağıda qeyd olunan müəssisələrin işçilərinin (əmək və ya mülki müqavilələrlə işləməsindən asılı olmayaraq) azı 80 faizinin COVID-19-a qarşı birinci doza, 1 oktyabr tarixindən etibarən isə ikinci doza peyvənd olunması və ya COVID-19-a qarşı immunitet sertifikatının olması tələb edilir.
 1. mülkiyyət formasından asılı olmayaraq bütün tibb və əczaçılıq müəssisələri;
@@ -55,7 +76,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-5.3. yaşı 18-dən yuxarı olan şəxslər aşağıdakı yerlərdə qapalı məkanda göstərilən xidmətlərdən yalnız COVID-19 pasportu olduğu halda istifadə edə bilərlər:
 1. ictimai iaşə müəssisələrində;
 2. mehmanxanalarda;
-3. iri ticarət mərkəzlərində.[^9]
+3. iri ticarət mərkəzlərində.[^10]
 2.6. 2021-ci ildə futbol üzrə Avropa çempionatının Bakı şəhərində keçiriləcək 4 oyununda məhdud sayda tamaşaçının iştirakına icazə verilir;
 2.7. bu Qərarın tələblərinin pozulmasına görə fiziki, hüquqi və vəzifəli şəxslər Azərbaycan Respublikasının İnzibati Xətalar və Cinayət məcəllələrində nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
 3. “Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 12 sentyabr tarixli 336 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 9, maddələr 1209, 1231, № 10, maddələr 1274, 1275, 1278, 1283, 1298, 1314, 1315, № 11, maddələr 1387, 1394, № 12, maddələr 1588, 1592, 1612; 2021, № 1, maddələr 92, 106; Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 3 mart tarixli 48 nömrəli, 19 mart tarixli 71, 72 nömrəli və 19 aprel tarixli 100 nömrəli qərarları) aşağıdakı dəyişikliklər edilsin:
@@ -127,6 +148,7 @@ SİYAHISI
 4. 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyul 2021-ci il, № 148)
 5. 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 iyul 2021-ci il, № 153)
 6. 28 iyul 2021-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 iyul 2021-ci il, № 155)
+7. 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2021-ci il, № 159)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “(COVID-19-a qarşı peyvənd sertifikatına malik olan) və ya COVID-19-a qarşı immunitet sertifikatı (COVID-19-dan sağalaraq immunitetə malik olan)” sözləri “(COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı)” sözləri ilə əvəz edilmişdir.
@@ -140,4 +162,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 28 iyul 2021-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-2-1-ci bənd əlavə edilmişdir.
 [^7]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-3-cü bənd əlavə edilmişdir.
 [^8]: 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-cü bənd əlavə edilmişdir.
-[^9]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
+[^9]: 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-1-ci bənd əlavə edilmişdir.
+[^10]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
