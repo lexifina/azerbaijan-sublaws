@@ -47,7 +47,7 @@ həmin Məcəllənin 92-ci maddəsinin üçüncü və dördüncü hissələrind�
 1.19. Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, №6, maddə 416; 2004-cü il, №6, maddə 440, №9, maddə 674; 2005-ci il, №6, maddə 491, №12, maddə 1102; Azərbaycan Respublikası Prezidentinin 2006-cı il 25 iyul tarixli 428 nömrəli və 1 avqust tarixli 433 nömrəli fərmanları) ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”yə aşağıdakı dəyişikliklər edilsin:
 1.19.1. 1.3-cü bəndinin ikinci abzasından “yanğın təhlükəsizliyi qurumları,” sözləri çıxarılsın;
 1.19.2. 2.1.4-cü, 3.1.19-cu və 4.1.11-ci bəndlər çıxarılsın.
-1.20. “Azərbaycan Respublikasının Ticarət Gəmiçiliyi Məcəlləsinin icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 3 noyabr tarixli 594 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, №11, maddə 702; 2003-cü il, №6, maddə 286) 1-ci bəndinə aşağıdakı məzmunda ikinci abzas əlavə edilsin:
+1.20. “Azərbaycan Respublikasının Ticarət Gəmiçiliyi Məcəlləsinin icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 3 noyabr tarixli 594 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, №11, maddə 702; 2003-cü il, №6, maddə 286) 1-ci bəndinə aşağıdakı məzmunda ikinci abzas əlavə edilsin: [^1]
 “həmin Məcəllənin 20-ci və 27.2-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi həyata keçirir.”.
 1.21. Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 769 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, №8, maddə 489; 2004-cü il, №8, maddə 616; 2005-ci il, №1, maddələr 15, 19) ilə təsdiq edilmiş “Azərbaycan Respublikasının ərazisində xidməti və mülki silahın satış Qaydaları”nın 6-cı bəndindən “yanğından mühafizə orqanlarının,” sözləri çıxarılsın.
 1.22. Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 769 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, №8, maddə 489; 2004-cü il, №8, maddə 616; 2005-ci il, №1, maddələr 15, 19) ilə təsdiq edilmiş “Xidməti və mülki silahın uçotu, saxlanılması, gəzdirilməsi, daşınması, göndərilməsi və təyinatı üzrə istifadə olunması Qaydaları”nın 3.5-ci bəndindən “yanğından mühafizə orqanlarının,” sözləri çıxarılsın.
@@ -80,3 +80,5 @@ həmin Məcəllənin 92-ci maddəsinin üçüncü və dördüncü hissələrind�
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 avqust 2008-ci il
 № 812
+
+[^1]: 9 avqust 2021-ci il tarixli 1417 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.20-ci bənd ləğv edilmişdir.
