@@ -26,7 +26,7 @@ QAYDALARI
 6-4.2. altıncı – yeddinci təsnifat inzibati vəzifələr üçün – ixtisas dərəcəsində qulluq müddəti 2 il təşkil etməlidir;
 6-4.3. birinci – ikinci təsnifat yardımçı vəzifələr üçün – ixtisas dərəcəsində qulluq müddəti ardıcıl olaraq 2 il təşkil etməlidir;
 6-4.4. üçüncü – dördüncü təsnifat yardımçı vəzifələr üçün – ixtisas dərəcəsində qulluq müddəti ardıcıl olaraq 1 il təşkil etməlidir.
-7. Dövlət qulluqçusuna ilk dəfə ixtisas dərəcəsi inzibati vəzifələrin ali – dördüncü təsnifatına uyğun olan müvafiq vəzifələrə təyin edildikdə və beşinci – yeddinci təsnifatına uyğun olan vəzifələrə sınaq müddəti bitdikdən sonra daimi dövlət qulluğuna qəbul edildikdə yardımçı vəzifə iddiasında olanlar isə müvafiq vəzifəyə təyin edildikdə verilir.[^8]
+7. Dövlət qulluqçusuna ilk dəfə ixtisas dərəcəsi ali kateqoriya dövlət orqanlarında inzibati vəzifələrin ali – üçüncü təsnifatına uyğun olan vəzifəyə təyin edildikdə və 1 – 5-ci kateqoriya dövlət orqanlarında inzibati vəzifələrin birinci – yeddinci təsnifatına uyğun olan vəzifələr üzrə daimi dövlət qulluğuna qəbul edildikdə, yardımçı vəzifə iddiasında olanlara isə müvafiq vəzifəyə təyin edildikdə verilir.[^8]
 8. Dövlət qulluqçusuna bu Qaydaların 6-1 – 6-4-cü hissələrində müəyyən edilmiş tələblər nəzərə alınmadan daha yüksək (növbəti) ixtisas dərəcəsi aşağıdakı hallarda verilə bilər: [^9]
 8.1. xidməti fəaliyyətin qiymətləndirilməsinin nəticəsinə uyğun olaraq qulluq funksiyalarını nümunəvi icra etdiyinə və işindəki yüksək nailiyyətlərinə görə;
 8.2. yuxarı təsnifat dövlət qulluğu vəzifəsinə təyin edildikdə.
@@ -70,6 +70,7 @@ QAYDALARI
 6. 11 fevral 2015-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 12 fevral 2015-ci il, № 33, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 2, maddə 120)
 7. 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 30 dekabr 2020-ci il, № 276)
 8. 10 mart 2021-ci il tarixli 1297 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 mart 2021-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 221)
+9. 09 avqust 2021-ci il tarixli 1414 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 10 avqust 2021-ci il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 906)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın adında və 1-ci bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilmişdir.
@@ -103,6 +104,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     üçüncü – dördüncü təsnifat vəzifələri üçün – ixtisas dərəcəsində qulluq müddəti ardıcıl olaraq 1 il təşkil etməlidir.
 [^7]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 6-1 – 6-4-cü hissələr əlavə edilmişdir.
 [^8]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 7-ci bəndində "1-9" rəqəmləri "1-5" rəqəmləri, "10-14" rəqəmləri "6-9" rəqəmləri ilə əvəz edilsin və "qulluğuna götürüldükdə" sözlərindən sonra "yardımçı vəzifə iddiasında olanlar isə müvafiq vəzifəyə təyin edildikdə" sözləri əlavə edilmişdir.
+    09 avqust 2021-ci il tarixli 1414 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 7-ci hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    7. Dövlət qulluqçusuna ilk dəfə ixtisas dərəcəsi inzibati vəzifələrin ali – dördüncü təsnifatına uyğun olan müvafiq vəzifələrə təyin edildikdə və beşinci – yeddinci təsnifatına uyğun olan vəzifələrə sınaq müddəti bitdikdən sonra daimi dövlət qulluğuna qəbul edildikdə yardımçı vəzifə iddiasında olanlar isə müvafiq vəzifəyə təyin edildikdə verilir.
 [^9]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 8-ci bəndində "Qaydaların 4-cü və 5-ci bəndlərində müəyyən edilən qaydada" sözləri "Qaydalara əsasən" sözləri ilə əvəz edilmişdir.
     24 iyun 2009-cu il tarixli 107 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 7-ci bənddə “götürüldükdə” sözü “qəbul edildikdə” sözləri ilə əvəz edilmişdir.
     2 dekabr 2013-cü il tarixli 39 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissədə "1 – 5-ci" sözləri “ali – dördüncü” sözləri ilə, “6 – 9-cu” sözləri “beşinci – yeddinci” sözləri ilə əvəz edilmişdir.
