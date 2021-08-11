@@ -1,0 +1,11 @@
+Azərbaycan Respublikası Prezidentinin 2018-ci il 26 iyun tarixli 148 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyinin Nizamnaməsi”ndə dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2018-ci il 26 iyun tarixli 148 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 6, maddə 1238, № 10, maddə 1991, № 11, maddə 2287; 2019, № 3, maddə 411, № 4, maddə 619, № 5, maddələr 839, 855, № 6, maddə 1027, № 12, maddə 1921; 2020, № 1, maddə 5, № 2, maddə 100, № 8, maddə 1039, № 11, maddə 1357; 2021, № 1, maddə 30; Azərbaycan Respublikası Prezidentinin 2021-ci il 16 iyun tarixli 1364 nömrəli və 23 iyun tarixli 1378 nömrəli fərmanları) ilə təsdiq edilmiş “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
+1. 3.1.28-ci yarımbənd aşağıdakı redaksiyada verilsin:
+“3.1.28. sahibkarlıq fəaliyyətinin həyata keçirilməsi üçün zəruri olan məlumatların (sahibkarlıq fəaliyyətinin həyata keçirilməsi üçün normativ hüquqi aktlarda nəzərdə tutulan sənədlər, ödəniləcək vergi və rüsumlar, hesabatlar, lisenziya və icazələr və s.) mərkəzləşdirilmiş qaydada əldə edilməsini asanlaşdırmaq məqsədilə “e-KOB evi” portalının (bundan sonra – portal) yaradılmasını, fəaliyyətini, portalda “Sahibkarın elektron kabineti” və “Biznes Naviqator” altsistemlərinin yaradılmasını, dövlət orqanları (qurumları) tərəfindən KOB evlərində göstərilən və Dövlət Xidmətlərinin Elektron Reyestrinə daxil edilmiş, habelə Elektron Hökumət İnformasiya Sisteminə (bundan sonra − EHİS) inteqrasiya olunmuş elektron xidmətlərin, EHİS vasitəsilə portal üzərindən elektron formada göstərilməsini təmin etmək;”.
+2. 3.1.29-cu yarımbənddə “işini əlaqələndirmək” sözləri “əlaqələndirilməsini” sözü ilə, “təşkil etmək üçün portalın daxilində “KOB e-şəbəkə”sini yaratmaq və elektron xidmətlərin mərkəzləşdirilmiş dövlət informasiya sistemləri ilə inteqrasiyasını təmin etmək” sözləri “portalın “Biznes Naviqator” altsistemi vasitəsilə təşkil etmək” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 9 avqust 2021-ci il
+№ 1416
