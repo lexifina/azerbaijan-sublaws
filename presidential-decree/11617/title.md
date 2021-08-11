@@ -39,6 +39,8 @@ Bakı şəhəri, 6 mart 2006-cı il
 8. 22 aprel 2019-cu il tarixli 655 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 aprel 2019-cu il, № 87, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 4, maddə 653)
 9. 3 iyul 2019-cu il tarixli 772 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyul 2019-cu il, № 142, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 7, maddə 1220)
 10. 14 avqust 2019-cu il tarixli 807 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 16 avqust 2019-cu il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 8, maddə 1390)
+11. 23 iyul 2021-ci il tarixli 1406 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 25 iyul 2021-ci il, № 152, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 740)
+12. 9 avqust 2021-ci il tarixli 1418 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 11 avqust 2021-ci il, № 166, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 910)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 may 2017-ci il tarixli 1352 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-сi bənddə “1.0.5-ci, 1.0.6-cı, 10.1-ci, 29.4-cü və 45-ci maddələrində” sözləri “1.0.17-ci, 1.0.18-ci maddələrində, 26.3-cü maddəsinin ikinci cümləsində və 45-ci maddəsinin birinci cümləsində” sözləri ilə əvəz edilmişdir.
