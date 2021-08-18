@@ -14,7 +14,7 @@ Bakı şəhəri, 4 oktyabr 2018-ci il
 Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqları və sərhəd hərbi dəniz bayraqları haqqında
 ƏSASNAMƏ
 1. Döyüş bayrağı əsgəri şərəf, sücaət və şöhrət rəmzidir. Döyüş bayrağı Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin hər bir hərbi qulluqçusuna Vətənə sədaqətlə xidmət etmək, öz qanını və canını belə əsirgəmədən onu müdafiə etmək, Azərbaycan Respublikası dövlət sərhədinin toxunulmazlığını və təhlükəsizliyini təmin etmək, dövlət sərhədinin mühafizəsi üzrə tapşırıqları ləyaqətlə yerinə yetirmək, Vətən torpağının hər qarışını düşməndən qorumaq borcunu xatırlatmaq üçündür.
-2. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayrağı Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin iş otağında və Xidmətin Hərbi Şurasının zalında, hərbi birləşmələrin (Sərhəd Qoşunları, Çevik Hərəkət Qüvvələri, Sahil Mühafizəsi, Sərhəd Nəzarəti) və hərbi birləşmələr tərkibinə daxil edilməyən hərbi hissələrin döyüş bayraqları isə Azərbaycan Respublikası Silahlı Qüvvələrinin hərbi nizamnamələrinə uyğun olaraq təyin edilmiş yerlərdə, Azərbaycan Respublikasının Dövlət Bayrağı ilə birlikdə, “Azərbaycan Respublikası Dövlət bayrağının istifadəsi qaydaları haqqında” Azərbaycan Respublikası Qanununun tələblərinə müvafiq olaraq daimi yerləşdirilir.
+2. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayrağı Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin iş otağında və Xidmətin Hərbi Şurasının zalında, hərbi birləşmələrin (Sərhəd Qoşunları, Çevik Hərəkət Qüvvələri, Xüsusi Hava Əməliyyatları Qüvvələri, Sahil Mühafizəsi, Sərhəd Nəzarəti) və hərbi birləşmələr tərkibinə daxil edilməyən hərbi hissələrin döyüş bayraqları isə Azərbaycan Respublikası Silahlı Qüvvələrinin hərbi nizamnamələrinə uyğun olaraq təyin edilmiş yerlərdə, Azərbaycan Respublikasının Dövlət Bayrağı ilə birlikdə, “Azərbaycan Respublikası Dövlət bayrağının istifadəsi qaydaları haqqında” Azərbaycan Respublikası Qanununun tələblərinə müvafiq olaraq daimi yerləşdirilir. [^1]
 3. Hərbi hissənin döyüş bayrağı daim hərbi hissədə, döyüş meydanında isə həmin hərbi hissənin döyüş əməliyyatları bölgəsində olmalıdır.
 4. Hərbi hissənin adının və nömrəsinin dəyişməsindən asılı olmayaraq, döyüş bayrağı hərbi hissədə həmişəlik qalır. Hərbi hissənin adının və nömrəsinin dəyişməsi döyüş bayrağı ilə birlikdə verilən təqdimatda qeyd olunur.
 5. Hərbi hissənin bütün şəxsi heyəti döyüş bayrağını fədakarlıq və mərdliklə qorumalı, onun düşmənin əlinə keçməsinə yol verməməlidir. Döyüş bayrağı itirildikdə, hərbi hissənin komandiri və məsul hərbi qulluqçular qanunla müəyyən edilmiş qaydada məsuliyyətə cəlb olunmalı, hərbi hissə isə ləğv edilməlidir.
@@ -27,21 +27,27 @@ Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqları və
 Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri
 1. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqları ikiüzlü qumaşdan, dəstəkdən və qotazlı qaytandan ibarətdir (şəkil 1-9).
 2. Bayrağın qumaşı Azərbaycan Respublikası Dövlət Bayrağının rənglərinə uyğun üçrəngli, ikiqat ipək faydan hazırlanır, uzunluğu 150 sm, eni 90 sm-dir, kənarları üç tərəfdən qızılı rəngli ipək saçaqlarla köbələnmişdir.
-3. Qumaşın üz tərəfi “Azərbaycan Respublikası Dövlət Bayrağının təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Konstitusiya Qanununun tələblərinə müvafiq olaraq, Azərbaycan Respublikası Dövlət Bayrağının təsviri şəklindədir (şəkil 1).[^1]
+3. Qumaşın üz tərəfi “Azərbaycan Respublikası Dövlət Bayrağının təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Konstitusiya Qanununun tələblərinə müvafiq olaraq, Azərbaycan Respublikası Dövlət Bayrağının təsviri şəklindədir (şəkil 1).[^2]
 4. Qumaşın arxa tərəfində qırmızı zolağın ortasına ipək parçadan Dövlət Sərhəd Xidmətinin hündürlüyü 55 sm olan emblemi tikilir (şəkil 2-9).
 5. Qumaşın arxa tərəfində yaşıl zolağın aşağı kənarı boyunca qızılı rəngli ipək sapla aşağıdakı sözlər yazılır:
 5.1. Dövlət Sərhəd Xidmətinin döyüş bayrağında - “Dövlət Sərhəd Xidməti”;
 5.2. Sərhəd Qoşunlarının döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Qoşunları”;
 5.3. Çevik Hərəkət Qüvvələrinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Çevik Hərəkət Qüvvələri”;
+5.3-1. Xüsusi Hava Əməliyyatları Qüvvələrinin döyüş bayrağında – “Dövlət Sərhəd Xidməti Xüsusi Hava Əməliyyatları Qüvvələri”;[^3]
 5.4. Sahil Mühafizəsinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Sahil Mühafizəsi”;
 5.5. Sərhəd Nəzarətinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Nəzarəti”;
 5.6. Naxçıvan Əlahiddə sərhəd diviziyasının döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Qoşunları Naxçıvan Əlahiddə Sərhəd Diviziyası”;
+5.6-1. Qubadlı Əlahiddə sərhəd diviziyasının döyüş bayrağında – “Dövlət Sərhəd Xidməti Sərhəd Qoşunları Qubadlı Əlahiddə Sərhəd Diviziyası”;[^4]
+5.6-2. Qazax Əlahiddə sərhəd diviziyasının döyüş bayrağında – “Dövlət Sərhəd Xidməti Sərhəd Qoşunları Qazax Əlahiddə Sərhəd Diviziyası”;[^5]
 5.7. sərhəd dəstəsinin döyüş bayrağında - “Dövlət Sərhəd Xidməti Sərhəd Qoşunları 00-сı (sərhəd dəstəsinin nömrəsi) sərhəd dəstəsi”;
 5.8. hərbi hissənin döyüş bayrağında - “Dövlət Sərhəd Xidməti 0000 (hərbi hissənin nömrəsi) saylı hərbi hissə” (hərbi hissənin adı göstərilməklə).
 6. Rəqəmlərin hündürlüyü 7 sm, hərflərin hündürlüyü 4,5 sm-dir. Hərbi hissənin adındakı hərflərin sayından asılı olaraq rəqəmlərin ölçüsü 5 sm-ə, hərflərin ölçüsü 4 sm-ə qədər azaldıla bilər.
 7. Bayrağın dəstəyi en kəsiyinin diametri 4 sm, uzunluğu 250 sm olan girdə taxtadandır.
 8. Dəstək tünd qəhvəyi boya ilə rənglənir, laklanır, aşağı ucunda metal halqa, yuxarı ucunda isə nikellənmiş fiqurlu ucluq olur.
 9. Bayrağın qaytanı eşmə olub, qızılı rəngli ipəkdən hazırlanır, hər iki ucunda qotaz vardır. Qaytanın uzunluğu 270-285 sm-dir.
+Şəkil 4-1. Xüsusi Hava Əməliyyatları Qüvvələrinin döyüş bayrağı (arxa tərəf) [^6]
+Şəkil 7-1. Qubadlı Əlahiddə Sərhəd Diviziyasının döyüş bayrağı (arxa tərəf) [^7]
+Şəkil 7-2. Qazax Əlahiddə Sərhəd Diviziyasının döyüş bayrağı (arxa tərəf)
  | Azərbaycan Respublikası Prezidentinin 2018-ci il 4 oktyabr tarixli 283 nömrəli Fərmanı ilə təsdiq edilmişdir
 Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin sərhəd hərbi dəniz bayraqlarının təsviri
 1. Sərhəd hərbi dəniz bayraqlarının (şəkil 10-15) yaşıl qumaşı ipək faydan hazırlanır. Bayrağın yuxarı sol dörddə birində (breyd-vımpelin və vımpelin solunda) ağ fonun aşağı kənarı boyunca iki dalğavarı mavi zolaq, ağ fonun üzərində sol tərəfdə qırmızı rəngli aypara və səkkizguşəli ulduz, sağ tərəfdə isə üzərinə lövbər kəndiri dolanmış mavi rəngli lövbər təsvir olunmuşdur.
@@ -55,6 +61,13 @@ Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin sərhəd hərbi dəniz b
 9. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin sərhəd hərbi dəniz bayraqlarının hər iki üzü eynitəsvirli olur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 iyul 2019-cu il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyul 2019-cu il, № 142, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 7, maddə 1218)
+2. 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 18 avqust 2021-ci il, № 172, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 921)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 iyul 2019-cu il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nin 3-cü hissəsində “Azərbaycan Respublikasının Dövlət bayrağı haqqında” Azərbaycan Respublikası” sözləri “Azərbaycan Respublikası Dövlət Bayrağının təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Konstitusiya” sözləri ilə əvəz edilmişdir.
+[^1]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqları və sərhəd hərbi dəniz bayraqları haqqında Əsasnamə”nin 2-ci hissəsinə “Çevik Hərəkət Qüvvələri,” sözlərindən sonra “Xüsusi Hava Əməliyyatları Qüvvələri,” sözləri əlavə edilmişdir.
+[^2]: 3 iyul 2019-cu il tarixli 770 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nin 3-cü hissəsində “Azərbaycan Respublikasının Dövlət bayrağı haqqında” Azərbaycan Respublikası” sözləri “Azərbaycan Respublikası Dövlət Bayrağının təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Konstitusiya” sözləri ilə əvəz edilmişdir.
+[^3]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə yeni məzmunda 5.3-1-ci bənd əlavə edilmişdir.
+[^4]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə yeni məzmunda 5.6-1-ci bənd əlavə edilmişdir.
+[^5]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə yeni məzmunda 5.6-2-ci bənd əlavə edilmişdir.
+[^6]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə 4-1 nömrəli şəkil əlavə edilmişdir.
+[^7]: 17 avqust 2021-ci il tarixli 1429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin döyüş bayraqlarının təsviri”nə 7-1 və 7-2 nömrəli şəkillər əlavə edilmişdir.
