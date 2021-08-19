@@ -1,0 +1,13 @@
+AZƏRBAYCAN RESPUBLİKASI İQTİSADİYYAT NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 10
+Bakı şəhəri 4 avqust 2021-ci il
+“Vergi inzibatçılığının təkmilləşdirilməsi məqsədi ilə bir sıra normativ hüquqi aktların təsdiq edilməsi haqqında” Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2016-cı il 7 sentyabr tarixli 1617050000011400 nömrəli Qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Nazirlər Kabinetinin “Azərbaycan Respublikasının Əmək Məcəlləsində və Azərbaycan Respublikasının Ailə Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2020-ci il 20 noyabr tarixli 199-VIQD nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər barədə” 2021-ci il 14 yanvar tarixli 29s nömrəli və “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 29 dekabr tarixli 239-VIQD nömrəli Qanununun tətbiqi ilə bağlı bəzi məsələlər haqqında” 2021-ci il 15 yanvar tarixli 38s nömrəli sərəncamlarının 3-cü hissələrinin icrasının təmin edilməsi məqsədilə Azərbaycan Respublikası Prezidentinin 2019-cu il 30 dekabr tarixli 911 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi haqqında Əsasnamə”nin 5.11.6-cı yarımbəndini rəhbər tutaraq Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyası
+QƏRARA ALIR:
+1. “Vergi inzibatçılığının təkmilləşdirilməsi məqsədi ilə bir sıra normativ hüquqi aktların təsdiq edilməsi haqqında” Azərbaycan Respublikası Vergilər Nazirliyinin Kollegiyasının 2016-cı il 7 sentyabr tarixli 1617050000011400 nömrəli Qərarı ilə təsdiq edilmiş “Səyyar vergi yoxlamasının keçirilməsi Qaydaları”nın 42.1.19-cu yarımbəndində “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fonduna, İcbari Tibbi Sığorta üzrə Dövlət Agentliyinə” sözləri “Dövlət sosial müdafiə fonduna, işsizlikdən sığorta fonduna və icbari tibbi sığorta fonduna” sözləri ilə əvəz edilsin.
+2. Hüquq şöbəsinin müdiri Tural İsgəndərova tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi məqsədilə 3 gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilməsi üçün zəruri tədbirlər görülməsini təmin etsin.
+3. Kollegiyanın məsul katibi, Daxili nəzarət şöbəsinin müdir müavini Elnur Əliyevə tapşırılsın ki, bu Qərarın surətinin göndərilmə siyahısına uyğun çatdırılmasını təmin etsin.
+4. Bu Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
+Əsas: Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiya iclasının protokolu.
+Sədr, iqtisadiyyat naziri | Mikayıl Cabbarov
