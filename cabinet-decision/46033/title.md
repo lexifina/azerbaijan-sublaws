@@ -34,7 +34,7 @@ Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurası haqqında
 2.2.1. səlahiyyətləri daxilində Azərbaycan Respublikasının icra hakimiyyəti və yerli özünüidarəetmə orqanlarından, fiziki və hüquqi şəxslərdən razılaşdırılmış həcmdə informasiya, istinad və digər materialların əldə edilməsinə dair sorğu vermək;
 2.2.2. Şuranın fəaliyyətinin istiqamətləri üzrə komitələr, müvəqqəti işçi qruplar yaratmaq və onların vəzifələrini müəyyən etmək;
 2.2.3. Şuranın səlahiyyətinə aid edilən problemlərin və məsələlərin elmi-texniki, iqtisadi, ekoloji, sosial və digər ekspertizasının keçirilməsi üçün ekspertləri və məsləhətçiləri cəlb etmək;
-2.2.4. kosmik fəaliyyətin nəticələrindən istifadə sahəsində Azərbaycan Respublikasının Nazirlər Kabinetinə, “Azərkosmos” Açıq Səhmdar Cəmiyyətinə, habelə müvafiq razılaşmalar əsasında dövlət və yerli özünüidarəetmə orqanlarına, təşkilatlara təkliflər vermək;
+2.2.4. kosmik fəaliyyətin nəticələrindən istifadə sahəsində Azərbaycan Respublikasının Nazirlər Kabinetinə, Azərbaycan Respublikasının Kosmik Agentliyinə (Azərkosmosa), habelə müvafiq razılaşmalar əsasında dövlət və yerli özünüidarəetmə orqanlarına, təşkilatlara təkliflər vermək;[^1]
 2.2.5. kosmik fəaliyyət, kosmik tədqiqatlar və onların tətbiqi sahələrində konfranslar, forumlar, simpoziumlar və seminarlar təşkil etmək, keçirmək və belə tədbirlərdə iştirak etmək.
 3. Şuranın tərkibi, strukturu və fəaliyyətinin təşkili
 3.1. Şuranın tərkibi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.
@@ -57,7 +57,7 @@ Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurası haqqında
 3.6.2. Şuranın üzvlərini, Şuranın növbəti iclasının keçirilmə vaxtı və yeri barədə məlumatlandırır və onları zəruri materiallarla təmin edir;
 3.6.3. Şuranın protokollarının əsl nüsxələrini, habelə Şuraya daxil olmuş və toplanmış sənədləri saxlayır;
 3.6.4. Şuranın sədrinin göstərişlərini icra edir.
-3.7. Şuranın cari fəaliyyətinin zəruri təşkilati təminatını “Azərkosmos” Açıq Səhmdar Cəmiyyəti həyata keçirir.
+3.7. Şuranın cari fəaliyyətinin zəruri təşkilati təminatını Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos) həyata keçirir.
 3.8. Şuranın iclasları ildə bir dəfədən az olmayaraq keçirilir. İclaslara Şuranın sədri rəhbərlik edir.
 3.9. Şuranın iclasları onun üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın qərarları iclasda iştirak edən üzvlərinin sadə səs çoxluğu ilə qəbul olunur. Şuranın qərarı qəbul edilərkən səslər bərabər olarsa, Şura sədrinin səsi həlledici hesab edilir.
 3.10. Şuranın qərarları iclasa sədrlik edənin və Şuranın katibinin imzaladığı iclas protokolları ilə rəsmiləşdirilir. Şuranın qərarları iclas protokolundan çıxarış şəklində maraqlı şəxslərin nəzərinə çatdırılır.
@@ -69,9 +69,17 @@ Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi
 3. Azərbaycan Respublikasının Maliyyə naziri
 4. Azərbaycan Respublikasının Kənd Təsərrüfatı naziri
 5. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər naziri
+5-1. Azərbaycan Respublikasının nəqliyyat, rabitə və yüksək texnologiyalar naziri[^2]
 6. Milli Aviasiya Akademiyasının rektoru
 7. Azərbaycan Milli Elmlər Akademiyasının Riyaziyyat və Mexanika İnstitutunun direktoru
 8. “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinin prezidenti
-9. “Azərkosmos” Açıq Səhmdar Cəmiyyətinin sədri
+9. Azərbaycan Respublikası Kosmik Agentliyinin (Azərkosmos) İdarə Heyətinin sədri[^3]
 10. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin Milli Aerokosmik Agentliyinin baş direktoru
 11. Milli Aviasiya Akademiyasının aviakosmik məsələlər üzrə məsləhətçisi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 avqust 2021-ci il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 966)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurası haqqında Əsasnamə”nin 2.2.4-cü yarımbəndində və 3.7-ci bəndində ismin müvafiq hallarında “Azərkosmos” Açıq Səhmdar Cəmiyyəti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” sözləri ilə əvəz edilmişdir.
+[^2]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nə yeni məzmunda 5-1-ci hissə əlavə edilmişdir.
+[^3]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nin 9-cu hissəsində “Azərkosmos” Açıq Səhmdar Cəmiyyətinin sədri” sözləri “Azərbaycan Respublikası Kosmik Agentliyinin (Azərkosmos) İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.
