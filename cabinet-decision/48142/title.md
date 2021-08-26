@@ -1,0 +1,10 @@
+“Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətində səmərəliliyin artırılması ilə bağlı bir sıra normativ hüquqi aktların təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 4 iyun tarixli 257 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Respublikasının İqtisadi Şurası haqqında Əsasnamə”nin təsdiqi və “Azərbaycan Respublikasının Maliyyə Sabitliyi Şurasının Əsasnaməsi”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 31 iyul tarixli 1565 nömrəli Fərmanının ləğv edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2021-ci il 12 fevral tarixli 1285 nömrəli Fərmanının 2-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətində səmərəliliyin artırılması ilə bağlı bir sıra normativ hüquqi aktların təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 4 iyun tarixli 257 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 6, maddə 1146) aşağıdakı dəyişikliklər edilsin:
+1. Həmin Qərarla təsdiq edilmiş 1 nömrəli əlavə - “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”nın 4.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şura” sözləri ilə, 4.2.1-ci yarımbəndində “Maliyyə Sabitliyi Şurasına” sözləri “İqtisadi Şurasına” sözləri ilə əvəz edilsin.
+2. Həmin Qərarla təsdiq edilmiş 2 nömrəli əlavə - “Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları”nın 10.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şurası” sözləri ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 25 avqust 2021-ci il
+№ 241
