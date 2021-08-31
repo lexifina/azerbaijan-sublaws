@@ -19,12 +19,12 @@ Kollegiyanın məsul katibi | Tahirə Əliyeva
 Ticarət festivallarının təşkili
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 454-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikasının Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 23 dekabr tarixli 1171 nömrəli Fərmanının 4-cü hissəsinin icrasını təmin etmək məqsədilə hazırlanmışdır. Bu Qayda Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi (bundan sonra - Nazirlik) tərəfindən ticarət festivallarının təşkili qaydasını müəyyən edir.
-1.2. Nazirlik Bakı Şəhər İcra Hakimiyyəti, digər dövlət və özəl sektor nümayəndələri ilə birlikdə ticarət festivallarını təşkil edir.
-1.3. Ticarət festivallarının təşkili məqsədi ilə bütün zəruri maliyyələşmə, ümumi təşkilati və idarə etmə işlərinə nəzarət Nazirlik tərəfindən həyata keçirilir.
-1.4. “Azərbaycan Respublikasında ixtisaslaşmış turizm sənayesinin inkişafına dair Strateji Yol Xəritəsi”ndəki təyin edilmiş hədəflərə nail olmaq üçün Nazirlik və ya onun təyin etdiyi Operator tərəfindən alış-veriş kampaniyalarının təşkil olunması, satış nöqtələri və alıcılarla işlərin qurulması, festival iştirakçılarının brendləşdirilməsi, turizm agentlikləri, hava yolları və qonaqlama müəssisələri ilə birlikdə turistlərin cəlb edilməsi üzrə proqramların həyata keçirilməsi, əyləncə tədbirləri və stimullaşdırıcı proqramların təşkili, sponsor və partnyorlarla əməkdaşlığın qurulması və idarə olunması, marketinq və kommunikasiyaların təşkili və aidiyyəti dövlət qurumları ilə fəaliyyətlərin əlaqələndirilməsi üzrə zəruri olan bütün hərəkətlər həyata keçirilir.
-1.5. Ticarət festivalı – “Azərbaycan Respublikasında turizmin inkişafı ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 1 sentyabr tarixli 2295 nömrəli Sərəncamının 4.1-ci bəndinə uyğun olaraq 2017-ci ildən etibarən Nazirlik tərəfindən təşkil edilən, keçirilən və idarə olunan pərakəndə satış, əyləncə və turizm xidmətlərini əhatə edən kompleks kampaniya.
-1.6. Operator – Nazirlik tərəfindən müəyyən olunan və ticarət festivallarının təşkilini, keçirilməsini və idarə olunmasını təmin edən hüquqi şəxs.
+1.1. Bu Qayda “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 454-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikasının Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 23 dekabr tarixli 1171 nömrəli Fərmanının 4-cü hissəsinin icrasını təmin etmək məqsədilə hazırlanmışdır. Bu Qayda Azərbaycan Respublikasının Dövlət Turizm Agentliyi (bundan sonra – Agentlik) tərəfindən ticarət festivallarının təşkili qaydasını müəyyən edir.[^1]
+1.2. Agentlik Bakı Şəhər İcra Hakimiyyəti, digər dövlət və özəl sektor nümayəndələri ilə birlikdə ticarət festivallarını təşkil edir.[^2]
+1.3. Ticarət festivallarının təşkili məqsədi ilə bütün zəruri maliyyələşmə, ümumi təşkilati və idarə etmə işlərinə nəzarət Agentlik tərəfindən həyata keçirilir.
+1.4. “Azərbaycan Respublikasında ixtisaslaşmış turizm sənayesinin inkişafına dair Strateji Yol Xəritəsi”ndəki təyin edilmiş hədəflərə nail olmaq üçün Agentlik və ya onun təyin etdiyi Operator tərəfindən alış-veriş kampaniyalarının təşkil olunması, satış nöqtələri və alıcılarla işlərin qurulması, festival iştirakçılarının brendləşdirilməsi, turizm agentlikləri, hava yolları və qonaqlama müəssisələri ilə birlikdə turistlərin cəlb edilməsi üzrə proqramların həyata keçirilməsi, əyləncə tədbirləri və stimullaşdırıcı proqramların təşkili, sponsor və partnyorlarla əməkdaşlığın qurulması və idarə olunması, marketinq və kommunikasiyaların təşkili və aidiyyəti dövlət qurumları ilə fəaliyyətlərin əlaqələndirilməsi üzrə zəruri olan bütün hərəkətlər həyata keçirilir.
+1.5. Ticarət festivalı – “Azərbaycan Respublikasında turizmin inkişafı ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 1 sentyabr tarixli 2295 nömrəli Sərəncamının 4.1-ci bəndinə uyğun olaraq 2017-ci ildən etibarən Agentlik tərəfindən təşkil edilən, keçirilən və idarə olunan pərakəndə satış, əyləncə və turizm xidmətlərini əhatə edən kompleks kampaniya.
+1.6. Operator – Agentlik tərəfindən müəyyən olunan və ticarət festivallarının təşkilini, keçirilməsini və idarə olunmasını təmin edən hüquqi şəxs.
 1.7. İştirakçılar – Ticarət festivallarında iştirak edən yerli və xarici ticarət müəssisələri, satış nöqtələri, hava və digər nəqliyyat xidməti göstərən qurumlar, restoranlar və digər ictimai iaşə obyektləri, turizm agentlikləri, qonaqlama obyektləri və digər xidmətlər göstərən yerli və xarici müəssisələr və fərdi sahibkarlar.
 2. Ticarət festivallarının təşkili və idarə olunması
 2.1. Nazirlik hədəf turizm bazarları üzrə müxtəlif meyarlar, turist daxilolmaları və Operatorun təklifləri nəzərə alınmaqla ticarət festivallarının yerini, vaxtını və müddətini təyin edir.
@@ -50,7 +50,7 @@ QAYDASI
 2.5.16. ticarət festivallarının təşkili, keçirilməsi və idarə olunması ilə bağlı üçüncü şəxslərin cəlb edilməsi, onlarla işlərin görülməsi, xidmətlərin göstərilməsi və ya malların təchizatı üçün müqavilələr bağlayır və sözügedən müqavilələr üzrə öhdəlikləri yerinə yetirir;
 2.5.17. ticarət festivallarında yerli və xarici iştirakçıların müxtəlif tədbirlərində tələb olunan logistika və təhlükəsizlik tədbirlərini təmin edir;
 2.5.18. ticarət festivallarının təşkili və keçirilməsi ilə əlaqədar fəaliyyət məsələləri ilə bağlı bütün dövlət və ictimai qurumlar, hüquqi və fiziki şəxslərlə münasibətlərin qurulmasını və əməkdaşlıq edilməsini həyata keçirir;
-2.5.19. ticarət festivallarına aid fəaliyyəti barədə mütəmadi olaraq Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirinə hesabat verir.
+2.5.19. ticarət festivallarına aid fəaliyyəti barədə mütəmadi olaraq Azərbaycan Respublikasının Dövlət Turizm Agentlyinin sədrinə hesabat verir.[^3]
 3. Ticarət festivallarının maliyyələşdirilməsi
 3.1. Festivalların Bu Qaydanın 1.3-cü, 2.1-ci bəndlərinə və 2.5.2-ci yarımbəndinə uyğun olaraq tərtib edilmiş büdcələri aşağıdakı mənbələr hesabına formalaşır:
 3.1.1. dövlət vəsaitləri hesabına;
@@ -84,7 +84,7 @@ QAYDASI
 6.12. Operatorun qəbul etdiyi qərarlardan və vəzifəli şəxslərin hərəkətlərindən Nazirliyə şikayət verilə bilər.
 6.13. İmtinaya səbəb olmuş çatışmazlıqlar aradan qaldırıldıqda iştirakçılığa namizəd yenidən qeydiyyat üçün müraciət edə bilər.
 6.14. İştirakçı kimi qeydiyyata aşağıdakı hallarda xitam verilir:
-6.14.1. “Ticarət festivalları dövründə ƏDV-nin qaytarılması şərti ilə satış həyata keçirmək üçün vergi ödəyicilərinin qeydiyyatının aparılması qaydası” sənədindəki 3-cü hissəsinin hər hansı biri üzrə qeydiyyatına Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən xitam verilməsi səbəbləri nəzərə alınmaqla Operatorun qərarına əsasən;[^1]
+6.14.1. “Ticarət festivalları dövründə ƏDV-nin qaytarılması şərti ilə satış həyata keçirmək üçün vergi ödəyicilərinin qeydiyyatının aparılması qaydası” sənədindəki 3-cü hissəsinin hər hansı biri üzrə qeydiyyatına Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən xitam verilməsi səbəbləri nəzərə alınmaqla Operatorun qərarına əsasən;[^4]
 6.14.2. Operator ilə razılaşdırılmadan festivalların brend və simvollarından icazəsiz istifadə etdikdə;
 6.14.3. İştirak paketinin tələblərinə uyğun olaraq üzərinə götürdüyü öhdəlikləri yerinə yetirmədikdə (məsələn, endirimlərin təqdim edilməsi);
 6.14.4. Ticarət festivallarının ümumi siyasət və prosedurlarını, keyfiyyət və müştəri məmnuniyyəti ilə bağlı şikayətlər daxil olduqda və onları verilmiş vaxt ərzində aradan qaldırmadıqda;
@@ -121,7 +121,7 @@ Xeyr
 7. | Əcnəbilər və vətəndaşlığı olmayan şəxslərə və rezidentlərə ƏDV-nin qaytarılması ilə bağlı qeydiyyatdan keçmisinizmi? | Bəli
 Xeyr
 8. | Müəssisənin (sahibkarın) hüquqi ünvanı
-9. | Müəssisənin (sahibkarın) ticarət festivalında iştirak edəcək obyektlərinin ünvanları[^2] | 1.
+9. | Müəssisənin (sahibkarın) ticarət festivalında iştirak edəcək obyektlərinin ünvanları[^4] | 1.
 2.
 3.
 10. | Müəssisənin (sahibkarın) ticarət festivalında iştirak edəcək obyektlərinin sahəsi (m²) | 1.
@@ -131,7 +131,7 @@ Xeyr
 2.
 3.
 12. | Bakı Ticarət Festivalında iştirak edəcək müəssisənin (sahibkarın) sponsor və partnyorlar ilə sahiblik əlaqəsi varsa qeyd edin
-13. | Ticarət festival çərçivəsində keçiriləcək tədbirlərdə könüllü olaraq iştirak etmək istərdinizmi?[^3] | o Stimullaşdırıcı satış kampaniyalarında
+13. | Ticarət festival çərçivəsində keçiriləcək tədbirlərdə könüllü olaraq iştirak etmək istərdinizmi?[^4] | o Stimullaşdırıcı satış kampaniyalarında
 o Lotereya və müxtəlif uduşlarda
 o Loyallıq kampaniyalarında
 o Əyləncə tədbirlərində
@@ -253,7 +253,7 @@ Qoşma №1 Müəssisənin (sahibkarın) adı __________________________________
 98
 99
 100
-Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin 2017-ci il 3 mart tarixli 1/1 nömrəli Kollegiya qərarı ilə təsdiq edilmiş Qaydaya 2 nömrəli Əlavə AZƏRBAYCAN RESPUBLİKASI MƏDƏNİYYƏT VƏ TURİZM NAZİRLİYİ “Ticarət Festivallarının İştirakçısı” kimi qeydiyyata alınma haqqında B İ L D İ R İŞ №________ ________________________________________________________________________tərəfindən verilmiş bu bildiriş ____________________________________________________________ fərdi sahibkarın/hüquqi şəxsin tam adı və ünvanı
+Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin 2017-ci il 3 mart tarixli 1/1 nömrəli Kollegiya qərarı ilə təsdiq edilmiş Qaydaya 2 nömrəli Əlavə AZƏRBAYCAN RESPUBLİKASI DÖVLƏT TURİZM AGENTLİYİ[^5] “Ticarət Festivallarının İştirakçısı” kimi qeydiyyata alınma haqqında B İ L D İ R İŞ №________ ________________________________________________________________________tərəfindən verilmiş bu bildiriş ____________________________________________________________ fərdi sahibkarın/hüquqi şəxsin tam adı və ünvanı
 / | VÖEN
 ticarət festivalları dövründə “Ticarət Festivallarının İştirakçısı” kimi qeydiyyata alındığını təsdiq edir. Bildirişin verilmə tarixi ______________________ ______________________ Direktor (direktor müavini) ____________________________ İmza soyadı və adı M.Y.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
@@ -267,7 +267,8 @@ Birdən çox kateqoriya seçilə bilər.
 [1] 27 oktyabr 2020-ci il tarixli 05 nömrəli Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyasının qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010270005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 noyabr 2020-ci il) ilə “Ticarət festivallarının təşkili Qaydası”nın 6.14.1-ci yarımbəndində “Azərbaycan Respublikasının Vergilər Nazirliyi” sözləri “Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
 [2] 10 iyun 2020-ci il tarixli 04 nömrəli Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyasının qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202006100004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 iyun 2020-ci il) ilə “Ticarət festivallarının təşkili Qaydası”na 1 nömrəli Əlavə “Bakı Ticarət Festivallarında iştirak üçün qeydiyyat ərizəsi”nin “Təqdim ediləcək sənədlərin siyahısı” hissəsinin 7-ci bəndi ləğv edilmişdir.
 
-[^1]: (note text missing in the source)
-[^2]: (note text missing in the source)
-[^3]: (note text missing in the source)
+[^1]: 16 avqust 2021-ci il tarixli 08 nömrəli Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyasının qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108160008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 avqust 2021-ci il) ilə “Ticarət festivallarının təşkili Qaydası”nın 1.1-ci bənddə “Mədəniyyət və Turizm Nazirliyi (bundan sonra – Nazirlik)” sözləri “Dövlət Turizm Agentliyi (bundan sonra – Agentlik)” sözləri ilə əvəz edilmişdir.
+[^2]: 16 avqust 2021-ci il tarixli 08 nömrəli Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyasının qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108160008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 avqust 2021-ci il) ilə “Ticarət festivallarının təşkili Qaydası”nın 1.2-1.6-cı, 2.1-2.4-cü bəndlərdə, 2.5.2-ci, 2.5.3-cü, 2.5.5-ci, 2.5.6-cı yarımbəndlərdə, 4.1-ci, 4.2-ci və 6.12-ci bəndlərdə ismin müvafiq hallarında “Nazirlik” sözü ismin müvafiq hallarında “Agentlik” sözləri ilə əvəz edilmişdir.
+[^3]: 16 avqust 2021-ci il tarixli 08 nömrəli Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyasının qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108160008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 avqust 2021-ci il) ilə “Ticarət festivallarının təşkili Qaydası”nın 2.5.19-cu yarımbənddə “Mədəniyyət və Turizm Nazirinə” sözləri “Dövlət Turizm Agentlyinin sədrinə” sözləri ilə əvəz edilmişdir.
 [^4]: (note text missing in the source)
+[^5]: 16 avqust 2021-ci il tarixli 08 nömrəli Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyasının qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108160008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 avqust 2021-ci il) ilə “Ticarət festivallarının təşkili Qaydası”nın 2 nömrəli Əlavənin adında “Mədəniyyət və Turizm Nazirliyi” sözləri “Dövlət Turizm Agentliyi” sözləri ilə əvəz edilmişdir.
