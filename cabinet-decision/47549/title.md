@@ -34,8 +34,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-2-1.2. yaxın qohumu Azərbaycan Respublikasının vətəndaşı (valideynlərindən biri, bacısı, qardaşı, əri, arvadı və ya övladı, babası, nənəsi və nəvəsi) olan əcnəbilərə və vətəndaşlığı olmayan şəxslərə, o cümlədən onların ailə üzvlərinə (əri, arvadı, valideynləri, uşaqları) münasibətdə – qohumluq dərəcəsini təsdiq edən sənəd və uçuşdan əvvəl 72 saat ərzində verilmiş COVID-19-a dair PCR testinin neqativ nəticəsini təsdiq edən sənəd əsasında.
 2.5-3. 2021-ci il 1 iyul tarixindən aşağıdakı tələblərə riayət etməklə şənlik mərasimlərinin (toy, nişan, ad günləri və s.) keçirilməsinə icazə verilir: [^7]
 2.5-3.1. şənlik mərasimləri “İctimai iaşə müəssisələrində koronavirus (COVID-19) infeksiyasının profilaktikasına dair metodiki göstərişlər”də müəyyən olunmuş tələblərə uyğun təşkil edilməli, qonaqların ümumi sayı 150 (yüz əlli) nəfərdən çox olmamalı və şənlik mərasiminin keçirildiyi məkanın sahəsi nəzərə alınmaqla hər bir zal üzrə qonaq tutumu müəyyənləşdirilməlidir;
-2.5-3.2. 50 nəfərə qədər şəxsin iştirakı ilə təşkil olunan şənlik mərasimlərində tənəffüs yollarını qoruyan fərdi vasitələrdən istifadə məcburidir və həmin şənlik mərasimlərində iştirak üçün COVID-19 pasportunun təqdim olunması tələb olunmur;
-2.5-3.3. 50 nəfərdən 150 nəfərə qədər şəxsin iştirakı ilə təşkil olunan şənlik mərasimlərində iştirak edən yaşı 18-dən yuxarı bütün qonaqların COVID-19-a qarşı tam peyvənd olmaları və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədi (bundan sonra – COVID-19 pasportu) olmalıdır və şənlik mərasimlərində iştirak edən qonaqlar üçün tənəffüs yollarını qoruyan fərdi vasitələrdən məcburi istifadə tələb olunmur;
+2.5-3.2. 50 nəfərə qədər şəxsin iştirakı ilə təşkil olunan şənlik mərasimlərində tənəffüs yollarını qoruyan fərdi vasitələrdən istifadə məcburidir və həmin şənlik mərasimlərində iştirak üçün COVID-19 pasportunun təqdim olunması tələb olunmur; [^8]
+2.5-3.3. 50 nəfərdən 150 nəfərə qədər şəxsin iştirakı ilə təşkil olunan şənlik mərasimlərində iştirak edən yaşı 18-dən yuxarı bütün qonaqların COVID-19-a qarşı tam peyvənd olmaları və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədi (bundan sonra – COVID-19 pasportu) olmalıdır və şənlik mərasimlərində iştirak edən qonaqlar üçün tənəffüs yollarını qoruyan fərdi vasitələrdən məcburi istifadə tələb olunmur; [^9]
 2.5-3.4. şənlik mərasimlərinin təşkil olunduğu məkanlarda çalışan işçi heyət (müvəqqəti işə cəlb edilmiş işçilər daxil olmaqla) bu Qərarın 2.4-cü bəndinin tələblərinə cavab verməlidir;
 2.5-3.5. şənlik mərasimində xidmət göstərən heyətin (musiqiçilər istisna olmaqla) tibbi maskalardan, əlcəklərdən və digər fərdi qoruyucu vasitələrdən istifadəsi məcburidir;
 2.5-3.6. şənlik mərasimi keçirilən məkanın və ya müəssisənin sahibi həmin obyekt daxilində fəaliyyət göstərən tədbir zalları, onların tutumu və çalışan işçi heyət (müvəqqəti işə cəlb edilmiş işçilər daxil olmaqla) barədə, habelə şənlik mərasiminin keçirilməsi tarixinə ən azı 5 (beş) gün qalmış mərasimin keçirilmə tarixi, başlama və bitmə vaxtı (saat 00:00-dan gec olmamaqla), qonaq sayı haqqında məlumatları “icaze.e-gov.az” portalına daxil etməlidir;
@@ -43,10 +43,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-3.8. bu Qərarın 2.5-3.1-2.5-3.7-ci bəndlərinin tələbləri pozulmaqla şənlik mərasimlərinin keçirilməsi qadağandır;
 2.5-3.9. ictimai iaşə obyektlərində monitorinqlər, habelə 50 nəfərdən 150 nəfərə qədər şəxsin iştirakı ilə təşkil olunan şənlik mərasimlərində koronavirus (COVID-19) infeksiyasının idarə olunması ilə bağlı nəzarət tədbirləri Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən həyata keçirilir;
 2.5-3.10. “icaze.e-gov.az” portalı ilə bağlı yaranan çətinliklərlə əlaqədar Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin (ASAN Xidmətin) 9108 Çağrı Mərkəzinə müraciət edilə bilər.
-2.5-4. 2021-ci il 17 iyul tarixindən etibarən İran İslam Respublikası ilə əldə olunmuş müvafiq razılaşmanın tələblərinə uyğun olaraq, Bakı-Naxçıvan-Bakı müntəzəm avtobus marşrutunun (bundan sonra – avtobus marşrutu) İran İslam Respublikasının ərazisindən keçməklə həyata keçirilməsinə aşağıdakı tələblərə riayət etməklə icazə verilir:[^8]
+2.5-4. 2021-ci il 17 iyul tarixindən etibarən İran İslam Respublikası ilə əldə olunmuş müvafiq razılaşmanın tələblərinə uyğun olaraq, Bakı-Naxçıvan-Bakı müntəzəm avtobus marşrutunun (bundan sonra – avtobus marşrutu) İran İslam Respublikasının ərazisindən keçməklə həyata keçirilməsinə aşağıdakı tələblərə riayət etməklə icazə verilir:[^10]
 2.5-4.1. avtobus marşrutu ilə hərəkət edən sərnişinlərdən COVID-19-a dair PCR testi barədə arayış tələb olunmur, ölkə ərazisində Biləsuvar gömrük-sərhəd buraxılış məntəqəsinə gələn həmin sərnişinlərdən tibbi personal tərəfindən COVID-19-a dair PCR testinin keçirilməsi məqsədilə yaxma götürülür və Azərbaycan Respublikasının vətəndaşları üçün bu müayinələr ödənişsiz əsaslarla aparılır;
 2.5-4.2. səfər zamanı daşıyıcı, sərnişinlər və sərnişin avtonəqliyyat vasitəsinin işçi heyəti tərəfindən xüsusi karantin rejiminin tələblərinə və koronavirus (COVID-19) infeksiyasına qarşı mübarizə çərçivəsində qəbul edilmiş tələblərə əməl edilməsi məcburidir.
-2.5-4-1. 2021-ci il 5 avqust tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^9]
+2.5-4-1. 2021-ci il 5 avqust tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^11]
 2.5-4-1.1. Almaniya Federativ Respublikası;
 2.5-4-1.2. Avstriya Respublikası;
 2.5-4-1.3. Belçika Krallığı;
@@ -76,7 +76,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-5.3. yaşı 18-dən yuxarı olan şəxslər aşağıdakı yerlərdə qapalı məkanda göstərilən xidmətlərdən yalnız COVID-19 pasportu olduğu halda istifadə edə bilərlər:
 1. ictimai iaşə müəssisələrində;
 2. mehmanxanalarda;
-3. iri ticarət mərkəzlərində.[^10]
+3. iri ticarət mərkəzlərində.[^12]
 2.6. 2021-ci ildə futbol üzrə Avropa çempionatının Bakı şəhərində keçiriləcək 4 oyununda məhdud sayda tamaşaçının iştirakına icazə verilir;
 2.7. bu Qərarın tələblərinin pozulmasına görə fiziki, hüquqi və vəzifəli şəxslər Azərbaycan Respublikasının İnzibati Xətalar və Cinayət məcəllələrində nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
 3. “Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 12 sentyabr tarixli 336 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 9, maddələr 1209, 1231, № 10, maddələr 1274, 1275, 1278, 1283, 1298, 1314, 1315, № 11, maddələr 1387, 1394, № 12, maddələr 1588, 1592, 1612; 2021, № 1, maddələr 92, 106; Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 3 mart tarixli 48 nömrəli, 19 mart tarixli 71, 72 nömrəli və 19 aprel tarixli 100 nömrəli qərarları) aşağıdakı dəyişikliklər edilsin:
@@ -149,6 +149,7 @@ SİYAHISI
 5. 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 iyul 2021-ci il, № 153)
 6. 28 iyul 2021-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 iyul 2021-ci il, № 155)
 7. 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2021-ci il, № 159)
+8. 28 avqust 2021-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 avqust 2021-ci il, № 183)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “(COVID-19-a qarşı peyvənd sertifikatına malik olan) və ya COVID-19-a qarşı immunitet sertifikatı (COVID-19-dan sağalaraq immunitetə malik olan)” sözləri “(COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı)” sözləri ilə əvəz edilmişdir.
@@ -161,6 +162,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 16 iyun 2021-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-2-ci bənd əlavə edilmişdir.
 [^6]: 28 iyul 2021-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-2-1-ci bənd əlavə edilmişdir.
 [^7]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-3-cü bənd əlavə edilmişdir.
-[^8]: 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-cü bənd əlavə edilmişdir.
-[^9]: 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-1-ci bənd əlavə edilmişdir.
-[^10]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
+[^8]: 28 avqust 2021-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-3.2-ci bənd ləğv edilmişdir.
+[^9]: 28 avqust 2021-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-3.3-cü və 2.5-3.9-cu bəndlərdən “50 nəfərdən” sözləri çıxarılmışdır.
+[^10]: 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-cü bənd əlavə edilmişdir.
+[^11]: 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-1-ci bənd əlavə edilmişdir.
+[^12]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
