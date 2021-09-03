@@ -20,14 +20,15 @@ Dövlət orqanlarında (qurumlarında) rəqəmsal idarəçiliyin inkişafı, dax
 6. Mərkəzi və yerli icra hakimiyyəti orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər 2020-ci il dekabrın 31-dək Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin təklifləri əsasında elektron sənəd dövriyyəsi altsisteminə qoşulmanı, elektron sənəd dövriyyəsi sistemi mövcud olduğu təqdirdə isə inteqrasiyanı təmin etsinlər.
 7. Bu Fərmanın 6-cı hissəsində nəzərdə tutulan orqanlardan (qurumlardan) başqa, idarələrarası elektron sənəd dövriyyəsi sisteminin digər iştirakçılarına tövsiyə edilsin ki, daxili idarəetmə sistemlərinin elektronlaşdırılmasını, bu sistemlərin Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Data Mərkəzində saxlanılmasını və daxili sənəd dövriyyəsi sistemlərinin idarələrarası elektron sənəd dövriyyəsi sisteminə inteqrasiyasını təmin etsinlər.
 8. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi:
-8.1. bu Fərmanın 5-ci və 6-cı hissələrinə əsasən yaradılan daxili idarəetmə proseslərinin elektron sistemlərinin istifadəçiləri üçün elektron imza və Data Mərkəzindən istifadə ilə bağlı tariflərin, Azərbaycan Respublikası Prezidentinin Administrasiyası ilə razılaşdırmaqla təsdiq olunmasını təmin etsin;
+8.1. bu Fərmanın 5-ci və 6-cı hissələrinə əsasən yaradılan daxili idarəetmə proseslərinin elektron sistemlərinin istifadəçiləri üçün elektron imza və Data Mərkəzindən istifadə ilə bağlı tariflərin, Azərbaycan Respublikası Prezidentinin Administrasiyası ilə razılaşdırmaqla təsdiq olunmasını təmin etsin;[^3]
 8.2. bu Fərmanın 5-ci və 6-cı hissələrində göstərilən daxili idarəetmə proseslərinin elektron sistemlərinin Data Mərkəzində saxlanılmasının təşkili üçün tədbirlər görsün.
 9. Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti bu Fərmanda göstərilən elektron sistemlərin mühafizə olunan rabitə kanallarına çıxışını təmin etsin.
 10. Azərbaycan Respublikasının Nazirlər Kabineti:
 10.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 10.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 10.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
-10.3-1. Azərbaycan Respublikası Nazirlər Kabinetinin Aparatında 2020-ci il dekabrın 31-dək “Elektron sənəd dövriyyəsi sistemi”nin proqram təminatının hazırlanmasını və tətbiqini təmin etsin, eləcə də idarələrarası elektron sənəd dövriyyəsi sisteminə inteqrasiyası ilə bağlı zəruri tədbirləri həyata keçirsin;[^3]
+10.3-1. Azərbaycan Respublikası Nazirlər Kabinetinin Aparatında 2020-ci il dekabrın 31-dək “Elektron sənəd dövriyyəsi sistemi”nin proqram təminatının hazırlanmasını və tətbiqini təmin etsin, eləcə də idarələrarası elektron sənəd dövriyyəsi sisteminə inteqrasiyası ilə bağlı zəruri tədbirləri həyata keçirsin;[^4]
+10.3-2. bu Fərmanın 5-ci və 6-cı hissələrinə əsasən yaradılan daxili idarəetmə proseslərinin elektron sistemlərinin istifadəçiləri üçün elektron imza və Data Mərkəzindən istifadə ilə bağlı tarifləri Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^5]
 10.4. bu Fərmanda nəzərdə tutulmuş tədbirlərin maliyyələşdirilməsini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təmin etsin;
 10.5. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 11. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
@@ -38,8 +39,11 @@ Bakı şəhəri, 27 oktyabr 2018-ci il
 № 314
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 399)
+2. 2 sentyabr 2021-ci il tarixli 1437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 sentyabr 2021-ci il, № 186, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 977)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəyə “Administrasiyasında” sözündən sonra “və Azərbaycan Respublikası Nazirlər Kabinetinin Aparatında” sözləri əlavə edilmişdir.
 [^2]: 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəyə “sahibi funksiyasını” sözlərindən sonra “müvafiq olaraq” sözləri əlavə edilsin və həmin hissədə “Administrasiyası,” sözü “Administrasiyası və Azərbaycan Respublikası Nazirlər Kabinetinin Aparatı,” sözləri ilə əvəz edilmişdir.
-[^3]: 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 10.3-1-ci bənd əlavə edilmişdir.
+[^3]: 2 sentyabr 2021-ci il tarixli 1437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8.1-ci bənd ləğv edilmişdir.
+[^4]: 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 10.3-1-ci bənd əlavə edilmişdir.
+[^5]: 2 sentyabr 2021-ci il tarixli 1437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 10.3-2-ci bənd əlavə edilmişdir.
