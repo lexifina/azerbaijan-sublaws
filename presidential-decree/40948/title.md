@@ -6,7 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3. Müəyyən edilsin ki:
 3.1. Cəmiyyət “Ərzaq məhsullarının tədarükü və təchizatı” Açıq Səhmdar Cəmiyyətinin hüquqi varisidir və onun bütün hüquq və öhdəlikləri, habelə əmlakı Cəmiyyətə keçir;
 3.2. bu Fərmanın 6-cı hissəsində nəzərdə tutulan müddət ərzində “Ərzaq məhsullarının tədarükü və təchizatı” Açıq Səhmdar Cəmiyyətinin fəaliyyətinə ümumi rəhbərliyi və nəzarəti Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi həyata keçirir;
-3.3. Cəmiyyət dövlət sifarişi ilə kənd təsərrüfatı və ərzaq məhsullarının istehsalçılardan və satıcılardan mərkəzləşdirilmiş qaydada satın alınmasını və ixracını, habelə tədarük edilərək satınalan təşkilatların müraciətləri əsasında onlara təqdim edilməsini həyata keçirən, eləcə də qeyd olunan istiqamətlərdə fəaliyyətin təşkili ilə bağlı digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsidir;
+3.3. Cəmiyyət ərzaq məhsullarının dövlət sifarişi ilə bağlı alqı-satqı əməliyyatlarının “Ərzaq məhsullarının dövlət sifarişi ilə satın alınması” elektron portalı vasitəsilə aparılmasını, eləcə də bu sahədə fəaliyyətin təşkili üçün digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsidir;[^1]
 3.4. Cəmiyyətin fəaliyyətinə ümumi rəhbərliyi və nəzarəti üç üzvdən ibarət İdarə Heyəti həyata keçirir;
 3.5. Cəmiyyətin İdarə Heyətinin sədrini və digər üzvlərini Azərbaycan Respublikasının kənd təsərrüfatı naziri vəzifəyə təyin və vəzifədən azad edir.
 4. Cəmiyyətdə ümumi yığıncağının səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
@@ -31,3 +31,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 dekabr 2018-ci il
 № 400
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 sentyabr 2021-ci il tarixli 1438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 04 sentyabr 2021-ci il, № 187, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 978)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 03 sentyabr 2021-ci il tarixli 1438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.3. Cəmiyyət dövlət sifarişi ilə kənd təsərrüfatı və ərzaq məhsullarının istehsalçılardan və satıcılardan mərkəzləşdirilmiş qaydada satın alınmasını və ixracını, habelə tədarük edilərək satınalan təşkilatların müraciətləri əsasında onlara təqdim edilməsini həyata keçirən, eləcə də qeyd olunan istiqamətlərdə fəaliyyətin təşkili ilə bağlı digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsidir;
