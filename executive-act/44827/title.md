@@ -21,7 +21,7 @@ Q A Y D A L A R I
 2.1. Daxili işlər orqanlarında Azərbaycan Respublikasının Dövlət Himni aşağıdakı hallarda mütləq ifa edilir:
 2.1.1. Azərbaycan Respublikasının bayramlarına həsr olunmuş təntənəli yığıncaqların, iclasların açılışı və bağlanışı zamanı;
 2.1.2. Azərbaycan dövləti və xalqı üçün mühüm tarixi hadisələr olduqda;
-2.1.3. Azərbaycanın görkəmli dövlət, siyasi, ictimai, elm, ədəbiyyat, incəsənət xadimlərinin və Azərbaycanın Milli Qəhrəmanlarının abidələrinin və ya xatirə lövhələrinin açılışı zamanı;
+2.1.3. Azərbaycanın görkəmli dövlət, siyasi, ictimai, elm, ədəbiyyat, incəsənət xadimlərinin, Azərbaycan Respublikasının Vətən Müharibəsi Qəhrəmanlarının və Azərbaycanın Milli Qəhrəmanlarının abidələrinin və ya xatirə lövhələrinin açılışı zamanı;[^1]
 2.1.4. xidmətə qəbul edilən şəxslərin andiçmə mərasimi zamanı.
 3. Daxili işlər orqanlarında Azərbaycan Respublikasının Dövlət Himninin ifa edilməsinə, ifa edilən zaman əsgəri (hərbi) salam verilməsinə, dinlənilməsinə və oxunmasına dair tələblər
 3.1. Azərbaycan Respublikasının Dövlət Himni musiqisinə (partiturasına) uyğun orkestr, xor və ya orkestr-xor tərəfindən, yaxud başqa vokal üsulla və ya alətlər vasitəsilə, həmçinin səsyazma vasitəsindən istifadə etməklə bütün hallarda tam ifa edilir.
@@ -31,3 +31,8 @@ Q A Y D A L A R I
 3.5. Əməkdaşlar tərəfindən Azərbaycan Respublikasının Dövlət Himninin təhrifinə və başqa dildə oxunmasına yol verilmir.
 4. Qaydaların icrasına nəzarət
 Bu Qaydaların tələblərinə riayət olunmasına nəzarət təminat sahəsinin kurator Nazir müavini və DİN-in Şəxsi Heyətlə İş İdarəsi tərəfindən həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 sentyabr 2021-ci il tarixli Q15-001-21 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109030015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 sentyabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 sentyabr 2021-ci il tarixli Q15-001-21 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109030015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası daxili işlər orqanlarının əməkdaşları tərəfindən Azərbaycan Respublikasının Dövlət Himninin ifa edilməsi, ifa edilən zaman əsgəri (hərbi) salam verilməsi, dinlənilməsi və oxunması Qaydaları”nın 2.1.3-cü yarımbəndinə “incəsənət xadimlərinin” sözlərindən sonra “, Azərbaycan Respublikasının Vətən Müharibəsi Qəhrəmanlarının” sözləri əlavə edilmişdir.
