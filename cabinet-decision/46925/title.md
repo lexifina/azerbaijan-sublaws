@@ -1,7 +1,7 @@
 Ərzaqlıq buğdanın idxal qiymətinin artmasının ölkə daxilində satılan un və un məmulatlarının qiymətinə mənfi təsirlərinin azaldılması ilə bağlı əlavə tədbirlər barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Un istehsalı ilə məşğul olan şəxslərə satılan unun hər tonuna görə bu Qərarın 2-ci hissəsi ilə müəyyən edilmiş qaydada 2021-ci il fevralın 1-dən mayın 1-dək olan dövrdə 35 (otuz beş) manat məbləğində subsidiya verilsin.
+1. Un istehsalı ilə məşğul olan şəxslərə satılan unun hər tonuna görə bu Qərarın 2-ci hissəsi ilə müəyyən edilmiş qaydada 2021-ci il fevralın 1-dən sentyabrın 1-dək olan dövrdə 35 (otuz beş) manat məbləğində subsidiya verilsin.[^1]
 2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi:
 2.1. Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırmaqla, satılan unun hər tonuna görə un istehsalçılarına subsidiyanın verilməsi qaydasını təsdiq etsin;
 2.2. un istehsalçılarına verilən subsidiyanın bu qaydaya uyğun ödənilməsini təmin etsin;
@@ -13,3 +13,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 16 fevral 2021-ci il
 № 37
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2021-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 sentyabr 2021-ci il, № 193)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2021-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədə “mayın 1-dək” sözləri “sentyabrın 1-dək” sözləri ilə əvəz edilmişdir.
