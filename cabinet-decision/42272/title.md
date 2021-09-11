@@ -4,8 +4,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1. “Əsərlərin dövlət varidatı elan edilməsi Qaydaları” təsdiq edilsin (1 nömrəli əlavə).
 2. “Əsərləri dövlət varidatı elan edilən müəlliflərin və dövlət varidatı elan edilən filmlərin Siyahısı” təsdiq edilsin (2 nömrəli əlavə).
 3. Dövlət varidatı elan edilmiş əsərlərdən istifadəyə görə müəllif qonorarı səviyyəsində xüsusi ödənişlər istifadəçilər tərəfindən “Müəlliflik hüququ və əlaqəli hüquqlar haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə bağlı məsələlər haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 2 may tarixli 38 nömrəli Qərarı ilə təsdiq edilmiş Əlavə 3 - “Ədəbiyyat və incəsənət əsərlərinin kütləvi ifasına görə müəllif qonorarının minimum miqdarı”nda göstərilən tarif dərəcələrinə uyğun hesablanaraq, Azərbaycan Respublikası Əqli Mülkiyyət Agentliyinin xəzinə hesabına köçürülür.
-4. Müəyyən edilsin ki, dövlət varidatı elan edilmiş əsərlərin nəşri (çapı) üçün tirajın ümumi məbləğinin 2 (iki) faizi həcmində ödəniş hesablanaraq, Azərbaycan Respublikası Əqli Mülkiyyət Agentliyinin xəzinə hesabına köçürülür.
-5. Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi dövlət varidatı elan edilmiş əsərlərdən istifadəyə görə xəzinə hesabına daxil olan vəsaitin dövlət büdcəsinə köçürülməsini təmin etsin.
+4. Müəyyən edilsin ki, dövlət varidatı elan edilmiş əsərlərin nəşri (çapı) üçün tirajın ümumi məbləğinin 2 (iki) faizi həcmində ödəniş hesablanaraq, Azərbaycan Respublikası Əqli Mülkiyyət Agentliyinin xəzinə hesabına köçürülür.[^1]
+5. Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi dövlət varidatı elan edilmiş əsərlərdən istifadəyə görə xəzinə hesabına daxil olan vəsaitin dövlət büdcəsinə köçürülməsini təmin etsin.[^2]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 7 may 2019-cu il
 № 211
@@ -16,10 +16,10 @@ QAYDALARI
 2. Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi (bundan sonra - Agentlik) qorunma müddəti bitdiyinə görə ictimai varidata keçmiş əsərləri müəyyənləşdirir və onların uçotunu aparır.
 3. Agentlik ictimai varidat dairəsinə aid edilmiş Azərbaycan müəlliflərinin elm, ədəbiyyat və incəsənət əsərlərindən elmin, ədəbiyyatın, kino tarixinin və incəsənətin zənginləşməsində müstəsna rol oynayan, geniş oxucu və tamaşaçı kütləsinin dərin rəğbətini qazanan, habelə yüksək bədii, estetik və sənətkarlıq dəyərlərinə malik olan əsərləri aidiyyəti dövlət orqanları və yaradıcılıq təşkilatları ilə razılaşdırmaqla seçərək, onların dövlət varidatı elan olunması üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər verir.
 4. İctimai varidat dairəsinə aid edilmiş əsərlərdən dövlət varidatı elan edilməsi üçün təklif olunan əsərlər Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə dövlət varidatı elan edilir.
-5. Dövlət varidatı elan edilmiş əsərlərdən istifadə edən hüquqi və fiziki şəxslər həmin əsərlərdən istifadə barədə Agentliyə məlumat verir və istifadənin hər növünə görə müvafiq xüsusi ödənişləri Agentliyin xəzinə hesabına köçürürlər.
+5. Dövlət varidatı elan edilmiş əsərlərdən istifadə edən hüquqi və fiziki şəxslər həmin əsərlərdən istifadə barədə Agentliyə məlumat verir və istifadənin hər növünə görə müvafiq xüsusi ödənişləri Agentliyin xəzinə hesabına köçürürlər.[^3]
 6. Agentlik dövlət varidatı elan edilmiş əsərlərdən istifadəyə görə xüsusi ödənişlərin yığımını təşkil edir və onların elektron məlumat bazasını yaradır.
 7. Dövlət varidatı elan edilmiş əsərlər istisna olmaqla, ictimai varidat dairəsinə keçmiş əsərlərdən istifadə sərbəstdir və onlardan istifadəyə görə qonorar ödənilmir.
-8. Agentlik dövlət varidatı elan edilmiş əsərlərdən istifadə ilə bağlı məlumatları ümumiləşdirir və nəticələr barədə Azərbaycan Respublikasının Nazirlər Kabinetinə ildə ən azı bir dəfə hesabat təqdim edir.
+8. Agentlik dövlət varidatı elan edilmiş əsərlərdən istifadə ilə bağlı məlumatları ümumiləşdirir və nəticələr barədə Azərbaycan Respublikasının Nazirlər Kabinetinə ildə ən azı bir dəfə hesabat təqdim edir.[^4]
 9. Dövlət varidatı elan edilmiş əsərlərin müəlliflərinin Qanunda təsbit edilmiş şəxsi hüquqları pozulduqda, əsərin mənası dəyişdirildikdə, məzmunu təhrif olunduqda, həmin müəlliflərin vərəsələri və yaxud Agentlik tərəfindən həmin hüquqların bərpası məqsədilə müvafiq məhkəmə iddiası qaldırılır.
 10. Bu Qaydalar dövlət varidatı elan edilmiş əsərlərin dövlət sifarişi əsasında və dövlət büdcəsindən ayrılmış vəsait hesabına qeyri-kommersiya məqsədilə istifadəsinə şamil olunmur.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 may tarixli 211 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
@@ -73,3 +73,11 @@ SİYAHISI
 2.9. “Bir ailə”(1943-cü ildə çəkilmişdir);
 2.10. “Arşın mal alan” (1945-ci ildə çəkilmişdir);
 2.11. “Görüş” (1955-ci ildə çəkilmişdir).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 sentyabr 2021-ci il tarixli 249 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 sentyabr 2021-ci il, № 193, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1049)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 sentyabr 2021-ci il tarixli 249 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü və 4-cü hissələrdən “xəzinə” sözü çıxarılmışdır.
+[^2]: 2 sentyabr 2021-ci il tarixli 249 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci hissə ləğv edilmişdir.
+[^3]: 2 sentyabr 2021-ci il tarixli 249 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əsərlərin dövlət varidatı elan edilməsi Qaydaları”nın 5-ci hissəsindən “xəzinə” sözü çıxarılmışdır.
+[^4]: 2 sentyabr 2021-ci il tarixli 249 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əsərlərin dövlət varidatı elan edilməsi Qaydaları”nın 8-ci hissəsi ləğv edilmişdir.
