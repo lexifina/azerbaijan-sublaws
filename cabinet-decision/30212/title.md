@@ -99,7 +99,7 @@ M Ə L U M A T
 17. | Donor tərəfindən müqaviləni imzalamış şəxsin soyadı, adı və vəzifəsi
 18. | Resipiyent tərəfindən müqaviləni imzalamış şəxsin soyadı, adı, atasının adı, doğum tarixi, şəxsiyyətini təsdiq edən sənədin nömrəsi, vəzifəsi
 19. | Müqavilə (qərar) qanuni təmsilçi olmayan şəxs tərəfindən imzalandıqda, onun müvafiq səlahiyyətə malik olması (vəkalətnamə haqqında məlumatlar, soyadı, adı, atasının adı, doğum tarixi, şəxsiyyətini təsdiq edən sənədin nömrəsi, vəzifəsi)
-20.[^19] | Mövzuların qiymətləndirilməsi və qeyri-hökumət təşkilatına qrantın verilməsi məsələsinə dair Azərbaycan Respublikasının Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının (gənclər siyasəti sahəsində qrantlara münasibətdə həmçinin Azərbaycan Respublikası Gənclər Fondunun) rəyləri (rəydə göstərilən məlumatlar)
+20. | Mövzuların qiymətləndirilməsi və qeyri-hökumət təşkilatına qrantın verilməsi məsələsinə dair Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyinin (gənclər siyasəti sahəsində qrantlara münasibətdə həmçinin Azərbaycan Respublikası Gənclər Fondunun) rəyləri (rəydə göstərilən məlumatlar) [^19]
 21. | Donorun elektron poçt ünvanı
 22. | Resipiyentin elektron poçt ünvanı
 23. | Bankın elektron poçt ünvanı
@@ -120,6 +120,7 @@ II BÖLMƏ QRANT MÜQAVİLƏSİ (QƏRARI) BARƏDƏ MƏLUMAT / Qrant müqaviləsi
 4. 11 yanvar 2017-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 yanvar 2017-ci il, № 06, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 1, maddə 118)
 5. 14 mart 2019-cu il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 mart 2019-cu il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 527)
 6. 7 noyabr 2020-ci il tarixli 446 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1390)
+7. 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 sentyabr 2021-ci il, № 196)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 fevral 2016-cı il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qrant müqavilələrinin (qərarlarının) qeydə alınması Qaydası”nın 1.2-ci bəndə “Azərbaycan Respublikasının hüquqi və fiziki şəxsləri” sözlərindən sonra “, habelə xarici dövlətlərin qeyri-kommersiya qurumlarının filial və ya nümayəndəlikləri” sözləri əlavə edilmişdir.
@@ -149,4 +150,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^18]: 11 yanvar 2017-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 5.1.5-ci yarımbənd əlavə edilmişdir.
 [^19]: 22 fevral 2016-cı il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qrant müqavilələrinin (qərarlarının) qeydə alınması Qaydası”na 5 nömrəli əlavə - “Dövlət büdcəsi hesabına verilmiş qrant barədə Məlumat”ın 20-ci sətrində “Şuranın” sözü “Azərbaycan Respublikasının Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının” sözləri ilə əvəz edilmişdir.
     14 mart 2019-cu il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 5 nömrəli əlavə - “Dövlət büdcəsi hesabına verilmiş qrant barədə Məlumat”ın 20-ci sətrinə “Şurasının” sözündən sonra “(gənclər siyasəti sahəsində qrantlara münasibətdə həmçinin Azərbaycan Respublikası Gənclər Fondunun)” sözləri əlavə edilmişdir.
+    13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qrant müqavilələrinin (qərarlarının) qeydə alınması Qaydası”na 5 nömrəli əlavə - “Dövlət büdcəsi hesabına verilmiş qrant barədə Məlumat”ın 20-ci sətrində “Azərbaycan Respublikasının Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının” sözləri “Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyinin” sözləri ilə əvəz edilmişdir.
 [^20]: 11 yanvar 2017-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 6 nömrəli əlavə - “Qrant alınmasına (verilməsinə) dair müqavilələrin (qərarların) qeydə alınması barədə bildirişin forması” ləğv edilmişdir.
