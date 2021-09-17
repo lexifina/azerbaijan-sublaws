@@ -11,7 +11,7 @@ QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda "Avtomobil yolları haqqında" Azərbaycan Respublikası Qanununun 25-ci maddəsinin yeddinci hissəsinə əsasən hazırlanmışdır və avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi qaydasını müəyyən edir.
 1.2. Avtomobil yollarının vahid dövlət reyestri (bundan sonra - reyestr) mülkiyyət növündən və əhəmiyyətindən asılı olmayaraq, avtomobil yolları haqqında məlumatları əks etdirən dövlət informasiya ehtiyatıdır.
-1.3. Reyestr Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən yaradılır və aparılır.
+1.3. Reyestr Azərbaycan Avtomobil Yolları Dövlət Agentliyi tərəfindən yaradılır və aparılır.
 1.4. Reyestr kağız və elektron daşıyıcılarda aparılır. Kağız daşıyıcı ilə elektron daşıyıcıda olan məlumatlar arasında uyğunsuzluq olduqda, kağız daşıyıcıda olan məlumatlara üstünlük verilir.
 1.5. Elektron daşıyıcıda olan məlumatlar dövlət reyestrinin məlumat bazasında qeydiyyata alınır.
 2. Reyestrin aparılması prinsipləri
@@ -23,9 +23,9 @@ QAYDASI
 2.4.2. məlumatların reyestrə daxil edilməsinin, dəyişdirilməsinin və silinməsinin qeydiyyatının aparılmasını;
 2.4.3. digər aidiyyəti dövlət elektron informasiya ehtiyatlarına inteqrasiya olunmasını.
 2.5. Reyestrə daxil edilən məlumatların itirilməsinin, təhrif edilməsinin və qanunsuz əldə olunmasının qarşısının alınması üçün onun müdafiə sistemi yaradılır.
-2.6. Reyestrin qeydiyyat informasiya sisteminin yaradılması, idarə olunması, təkmilləşdirilməsi və ondan səmərəli istifadənin təmin edilməsi məqsədi ilə texniki proqram kompleksinin formalaşdırılması və ona texniki xidmətin göstərilməsi Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən həyata keçirilir.
+2.6. Reyestrin qeydiyyat informasiya sisteminin yaradılması, idarə olunması, təkmilləşdirilməsi və ondan səmərəli istifadənin təmin edilməsi məqsədi ilə texniki proqram kompleksinin formalaşdırılması və ona texniki xidmətin göstərilməsi Azərbaycan Avtomobil Yolları Dövlət Agentliyi tərəfindən həyata keçirilir.
 2.7. Reyestrin qeydiyyat informasiya sistemində yalnız lisenziyalı texniki proqram və sertifikatlaşdırılmış mühafizə vasitələrindən istifadə edilir.
-2.8. Azərbaycan Respublikasının Nəqliyyat Nazirliyi avtomobil yollarının vahid dövlət reyestrinin digər aidiyyəti dövlət elektron informasiya ehtiyatlarına inteqrasiya olunmasını təmin edir.
+2.8. Azərbaycan Avtomobil Yolları Dövlət Agentliyi avtomobil yollarının vahid dövlət reyestrinin digər aidiyyəti dövlət elektron informasiya ehtiyatlarına inteqrasiya olunmasını təmin edir.
 3. Reyestrin yaradılması
 3.1. Reyestrə hər bir avtomobil yoluna dair aşağıdakılar barədə məlumatlar daxil edilir:
 3.1.1. avtomobil yolunun mülkiyyətçisi və sahibi;
@@ -68,10 +68,10 @@ QAYDASI
 4.7. Avtomobil yolları istismardan çıxarıldığı, bir neçə yerə bölündüyü və ya bir neçə yolun bir yol kimi birləşdirildiyi hallarda avtomobil yolunun köhnə indeks nömrələrinə uyğun qovluqlar bağlanılır və reyestr arxiv bölməsinə təhvil verilir. Reyestr qovluğunda qovluğun arxivə təhvil verilməsi haqqında sənədin əsası və tarixi göstərilir. Yerinə yetirilən əməliyyatlar qeydiyyat jurnalında da qeyd edilir.
 4.8. Reyestrin sənədləri daimi olaraq qorunmalıdır. Reyestrdən hər hansı bir sənədin götürülməsi və ya məhv edilməsi qadağandır. Reyestr qovluqlarının daimi saxlanılması üçün dövlət arxivlərinə verilməsi mövcud qanunvericiliyə uyğun aparılır.
 4.9. Reyestr kənar şəxslərin daxil olması mümkün olmayan, məlumatların oğurlanmasının, korlanmasının, dəyişikliklər edilməsinin qarşısını almağa imkan verən xüsusi yerlərdə saxlanılır.
-4.10. Elektron daşıyıcılarda olan reyestr məlumatlarının itirilməsinin qarşısını almaq məqsədi ilə Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən elektron daşıyıcılarda olan məlumatların ehtiyat surətləri yaradılır və xüsusi yerlərdə saxlanılır.
-4.11. Qeydiyyat jurnalının, çıxarışların qeydiyyatı jurnalının elektron daşıyıcılarda reyestr məlumatlarının yaradılması və onlarda dəyişikliklər edilməsi qaydaları Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən müəyyən edilir.
+4.10. Elektron daşıyıcılarda olan reyestr məlumatlarının itirilməsinin qarşısını almaq məqsədi ilə Azərbaycan Avtomobil Yolları Dövlət Agentliyi tərəfindən elektron daşıyıcılarda olan məlumatların ehtiyat surətləri yaradılır və xüsusi yerlərdə saxlanılır.
+4.11. Qeydiyyat jurnalının, çıxarışların qeydiyyatı jurnalının elektron daşıyıcılarda reyestr məlumatlarının yaradılması və onlarda dəyişikliklər edilməsi qaydaları Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən müəyyən edilir.[^1]
 5. Reyestrə daxil edilmiş məlumatların verilməsi
-5.1. Dövlət və kommersiya sirri təşkil edən məlumatlar istisna olmaqla, reyestrə daxil edilmiş digər məlumatlar Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən reyestrdən çıxarış hər bir maraqlı şəxsə qanunda nəzərdə tutulmuş qaydada verilir.
+5.1. Dövlət və kommersiya sirri təşkil edən məlumatlar istisna olmaqla, reyestrə daxil edilmiş digər məlumatlar Azərbaycan Avtomobil Yolları Dövlət Agentliyi tərəfindən reyestrdən çıxarış hər bir maraqlı şəxsə qanunda nəzərdə tutulmuş qaydada verilir.[^2]
 5.2. Reyestrə daxil edilmiş məlumatların reyestrdən çıxarış şəklində (2 nömrəli əlavə) verilməsi (və ya reyestrdən çıxarışın verilməsindən imtina edilməsi) bu haqda sorğu daxil olduğu gündən 10 gün müddətində yerinə yetirilir.
 5.3. Reyestrə daxil edilmiş məlumatların reyestrdən çıxarış şəklində verilməsi (və ya reyestrdən çıxarışın verilməsində imtina edilməsi) barədə məlumatlar çıxarışların qeydiyyatı jurnalında qeyd edilir.
 "Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası"na 1 nömrəli əlavə
@@ -89,10 +89,17 @@ avtomobil yolu haqqında məlumatları özündə əks etdirir
 Avtomobil yollarının vahid dövlət reyestrinə daxil edilmiş məlumatlar
 / Sıra №-si Məlumatların adı ** Məlumatların təsviri *** / 1. / 2. / 3.
 Vəzifəli şəxs ___________________________________________________________________________________
-(struktur bölmənin tam adı)
+(struktur bölmənin tam adı)[^3]
 ________________________ | _________________________________________
 (imza) | (soyadı, adı və atasının adı)
 ___________________________________________________________________________________________
 *Avtomobil yoluna reyestr nömrəsinin verildiyi gün, ay və ilin son iki rəqəmi.
 ** Məlumatların adı avtomobil yolunun məlumat vərəqəsinə uyğun olaraq göstərilir.
 *** Məlumatlar olmayan sütunda "yox" sözü yazılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 sentyabr 2021-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1065)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası”nın 4.11-ci bəndi ləğv edilmişdir.
+[^2]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası”nda 1.3-cü, 2.6-cı, 2.8-ci, 4.10-cu və 5.1-ci bəndlərdə “Azərbaycan Respublikasının Nəqliyyat Nazirliyi” sözləri “Azərbaycan Avtomobil Yolları Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^3]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrindən Çıxarış”ın formasından “(struktur bölmənin tam adı)” sözləri çıxarılmışdır.
