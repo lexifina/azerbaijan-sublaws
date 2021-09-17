@@ -1,0 +1,5 @@
+Maddə 8
+1. Bu Anlaşma Memorandumu onun qüvvəyə minməsi üçün zəruri olan müvafiq prosedurların yerinə yetirilməsini təsdiq edən Azərbaycan tərəfinin diplomatik kanallar vasitəsilə göndərdiyi yazılı bildirişin alındığı tarixdə qüvvəyə minir.
+2. Bu Anlaşma Memorandumu beş (5) il müddətinə bağlanılır və Tərəflərdən biri onun müddətinin bitməsinə ən azı altı (6) ay qalmış onu ləğv etmək niyyəti barədə digər Tərəfə diplomatik kanallar vasitəsilə yazılı bildiriş göndərmədiyi təqdirdə, avtomatik olaraq növbəti beş (5) illik müddətlərə uzadılır.
+Bu Anlaşma Memorandumu Bakı şəhərində, 2021-ci il 6 iyul tarixində, Azərbaycan, serb və ingilis dillərində olmaqla, iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Bu Anlaşma Memorandumunun təfsiri zamanı fikir ayrılıqları yarandığı təqdirdə, ingilis dilindəki mətn üstünlük təşkil edir.
+Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi adından Sahil BABAYEV nazir | Serbiya Respublikasının Əmək, Məşğulluq, Veteranlar və Sosial İşlər Nazirliyi adından Prof. Dr.Dariya Kisiç TEPAVÇEVİÇ nazir
