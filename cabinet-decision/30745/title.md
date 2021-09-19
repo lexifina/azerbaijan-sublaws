@@ -83,7 +83,7 @@ PROQRAM
 7.1. Müalicə-reabilitasiya və resosializasiya proqramlarının həyata keçirilməsi narkotik istifadəçilərinin aşkar edilməsi və onların müalicə-reabilitasiya və resosializasiya proqramlarına cəlb olunmasını təmin edən tədbirlər sisteminin yaradılmasını tələb edir.
 7.2. Narkotik istifadəçilərinin müstəqil olaraq kompleks reabilitasiya və resosializasiya xidmətlərinin göstərilməsi üçün müraciət etmələrinə bütün zəruri şərtlər yaradılmalıdır. Belə bir müraciətin edilməsinə köməkliyi narkotik istifadəçisinin özü, eləcə də onun mikrososial ətrafı (dəyər verdiyi yaxınları) göstərməlidirlər.
 7.3. Bu istiqamətdə narkotik istifadəçilərinin aşkarlanması aşağıdakı mütəxəssislər tərəfindən həyata keçirilir:
-7.3.1. təşkilati-hüquqi formasından asılı olmayaraq, səhiyyə təşkilatlarının tibb işçiləri;
+7.3.1. təşkilati-hüquqi formasından asılı olmayaraq, tibb müəssisələrinin tibb işçiləri;[^3]
 7.3.2. pedaqoji işçilər, psixoloqlar və digər tədris müəssisəsinin mütəxəssisləri;
 7.3.3. yetkinlik yaşına çatmayanların nəzarətdən kənarda qalmaması və hüquq pozuntularının profilaktikası sistemi üzrə mütəxəssislər;
 7.3.4. psixoloqlar, sosial iş üzrə mütəxəssislər, narkotik istifadəçilərinin kompleks reabilitasiya və resosializasiya proqramını keçmələri üçün cəlbetməni həyata keçirən təşkilatların məsləhətçiləri və könüllüləri;
@@ -107,7 +107,7 @@ PROQRAM
 9.2. Narkotiklərdən imtina etmiş şəxslərin resosializasiyası terapevtik icmalarda və qarşılıqlı yardım qruplarında keçirilir.
 9.3. Sosial dezadaptasiyanın, motivasiyanın və səhhətinin vəziyyətindən, situasion və digər faktorlardan asılı olaraq, resosializasiya reabilitasiya ilə eyni zamanda həyata keçirilə bilər.
 9.4. Narkotik vasitə istifadəçisi müalicə-reabilitasiya və resosializasiya proqramını bitirdikdən sonra 2 (iki) il müddətində onda residiv müşahidə edilmədikdə və həmin şəxs bu müddətdə sosial münasibətlərini tam bərpa etdikdə nəticə uğurlu hesab edilir.
-9.5. Reabilitasiya kursu keçmiş və narkotiklərdən imtina etmiş şəxslərin, eləcə də tərkibində narkotik istifadəçisi olan ailələrin reabilitasiyadan sonrakı sosial patronajı, səhiyyə, təhsil müəssisələri ilə əlaqəli əhalinin sosial müdafiə işçiləri tərəfindən həyata keçirilir.
+9.5. Reabilitasiya kursu keçmiş və narkotiklərdən imtina etmiş şəxslərin, eləcə də tərkibində narkotik istifadəçisi olan ailələrin reabilitasiyadan sonrakı sosial patronajı, tibb, təhsil müəssisələri ilə əlaqəli əhalinin sosial müdafiə işçiləri tərəfindən həyata keçirilir.[^4]
 9.6. Reabilitasiyadan sonrakı sosial patronaj narkotiklərdən imtina edilən bütün dövr ərzində aşağıda göstərilən üsullarla həyata keçirilir:
 9.6.1. patronajı həyata keçirən təşkilatın nümayəndələrinin yaşayış yeri üzrə nəzarəti;
 9.6.2. müəyyən olunmuş vaxtda reabilitasiya kursu keçmiş narkotik istifadəçisinin dövri müayinə məqsədi ilə ərazi üzrə narkoloji müəssisəyə gəlməsinin təmin edilməsi;
@@ -130,7 +130,10 @@ Sıra №-si | Tədbirin adı | İcraçı orqanlar | İcra müddəti (illər üz
 11.10. | Narkoloji xəstələrə reabilitasiyadan sonrakı patronaj və resosializasiya xidmətinin təşkili | Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Səhiyyə Nazirliyi | mütəmadi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 fevral 2020-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 2, maddə 211)
+2. 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 sentyabr 2021-ci il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1069)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”da 4.4-cü bəndin üçüncü cümləsində “sosial-psixoloji reabilitasiya” sözləri “psixoloji reabilitasiya və psixoloji korreksiya” sözləri ilə əvəz edilmişdir.
 [^2]: 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”nın 4.5-ci bəndinə “psixoloq” sözündən əvvəl “klinik (tibbi)” sözləri əlavə edilmişdir və həmin bənddə “sosial-psixoloji reabilitasiya” sözləri “psixoloji reabilitasiya və psixoloji korreksiya” sözləri ilə əvəz edilmişdir.
+[^3]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”ın 7.3.1-ci yarımbəndində “səhiyyə təşkilatlarının” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^4]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”ın 9.5-ci bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.

@@ -2443,11 +2443,11 @@ buxarlayıcı-presləyici;
 ləkətəmizləyən;
 quruducu;
 həlledicilərlə təmizləyən.
-XXXIII. Səhİyyə, tİbbİ-əmək ekspertİzası təşkİlatları, baytarlıq İdarələrİ, tİbbİ elmİ tədqİqat və təhsİl müəssİsələrİ, bakterİyalar və vİruslu preparatların İstehsalı üzrə müəssİsələr və əczaçı fabrİklərİ
-Səhiyyə və tibb əmək ekspertizası təşkilatları:
+XXXIII. Tibb müəssisələri, tİbbİ-əmək ekspertİzası təşkİlatları, baytarlıq İdarələrİ, tİbbİ elmİ tədqİqat və təhsİl müəssİsələrİ, bakterİyalar və vİruslu preparatların İstehsalı üzrə müəssİsələr və əczaçı fabrİklərİ
+Tibb müəssisələri və tibb-əmək ekspertizası təşkilatları:[^1]
 təcili və təxirəsalınmaz tibbi yardım stansiyalarının (bölmələrinin) səyyar tibb heyəti;
 vərəm, infeksion, dəri-zöhrəvi və psixi xəstələrə, xroniki alkoqolizmdən və narkomaniyadan əziyyət çəkən xəstələrə xidmətlə məşğul olan işçilər;
-uşaq psixiartiya, psixonevrologiya təşkilatlarında, əqli və fiziki cəhətdən pozuntusu olan uşaqlar üçün təşkilatlarda məşğul olan işçilər;[^1]
+uşaq psixiartiya, psixonevrologiya təşkilatlarında, əqli və fiziki cəhətdən pozuntusu olan uşaqlar üçün təşkilatlarda məşğul olan işçilər;[^2]
 leproz (leprozəleyhinə) təşkilatlarda, palatalarda, izolyatorlarda, kabinetlərdə və məntəqələrdə məşğul olan işçilər;
 barooperasiya və çoxyerli barokameralarda məşğul olan işçilər;
 anesteziya-reanimasiya, reanimasiya və intensiv terapiya bölmələrində (palatalarında) məşğul olan işçilər;
@@ -2460,7 +2460,7 @@ hidrogen-sulfid sularının hazırlanmasında məşğul olan işçilər;
 palçıqların, ozokeritin gətirilməsi, qızdırılması, hazırlanması və buraxılması ilə və brezentlərin yuyulması ilə məşğul olan fəhlələr;
 hidrogen-sulfidli, kükürdlü, karbonhi40ftalan və radonlu vanna otaqlarında məşğul olan orta və kiçik tibb heyəti;
 tibbi-məhkəmə ekspertizasının orta və kiçik tibb heyəti.
-Tibbi elmi tədqiqat təşkilatları və təhsil müəssisələri, səhiyyə təşkilatlarının laboratoriyaları:
+Tibbi elmi tədqiqat təşkilatları və təhsil müəssisələri, tibb müəssisələrinin laboratoriyaları:[^3]
 xüsusi təhlükəli infeksiya, bakteriologiya, virusologiya, dərin mikoz və eksperimental sifilis laboratoriyalarında (bölmələrində), zəhərli və çox güclü maddələr istifadə olunan işlərdə məşğul olan işçilər;
 meyit toxumalarının, əzalarının, qanın konservasiyası üzrə laboratoriyalarda, patomorfologiya laboratoriyalarında (bölmələrində, şöbələrində) vivariumlarda, volyerlərdə məşğul olan işçilər.
 Əczaçılıq fabrikləri (istehsalları):
@@ -2601,4 +2601,6 @@ Qeyd. Əgər siyahıya fəhlə peşələri ümumi ad altında daxil edilibsə, m
 1. 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 noyabr 2020-ci il, № 249, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1401)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin üçüncü abzasında “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
+[^1]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin adında və “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin adında “Səhiyyə” sözü “Tibb müəssisələri” sözləri ilə əvəz edilmişdir.
+[^2]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin üçüncü abzasında “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
+[^3]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Tibbi elmi tədqiqat təşkilatları və təhsil müəssisələri, səhiyyə təşkilatlarının laboratoriyaları” hissəsinin adında “səhiyyə təşkilatlarının” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
