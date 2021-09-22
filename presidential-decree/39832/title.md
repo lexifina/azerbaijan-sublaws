@@ -57,7 +57,7 @@ QAYDASI
 4.3.3.3. Neft Fondunun vəsaiti hesabına həyata keçirilən layihələrin maliyyələşdirilməsi üçün sifarişçi təşkilatların vəsait ehtiyacı barədə proqnoz məlumatı;
 4.3.3.4. Neft Fondunun aktivlərinin orta gəlirlilik dərəcəsi;
 4.3.4. Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən İqtisadiyyat Nazirliyinin təqdim etdiyi formaya uyğun olaraq, əvvəlki il üçün ilkin statistik məlumatlar;
-4.3.5. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən cari il gözlənilən, növbəti il və sonrakı üç il üçün Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun, işsizlikdən sığorta fondunun gəlir və xərcləri, ortaaylıq əməkhaqqı, yaşayış minimumu, minimum əməkhaqqı, ehtiyac meyarı, məşğulluq, sosial və demoqrafik göstəricilər barədə məlumatlar;
+4.3.5. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən cari il gözlənilən, növbəti il və sonrakı üç il üçün dövlət sosial müdafiə fondunun, işsizlikdən sığorta fondunun gəlir və xərcləri, ortaaylıq əməkhaqqı, yaşayış minimumu, minimum əməkhaqqı, ehtiyac meyarı, məşğulluq, sosial və demoqrafik göstəricilər barədə məlumatlar;[^2]
 4.3.6. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi tərəfindən idxal-ixrac əməliyyatları üzrə əvvəlki ilin faktiki göstəriciləri, cari il gözlənilən, növbəti il və sonrakı üç il üçün isə proqnozlaşdırılan məlumatlar.
 4.4. İqtisadiyyat Nazirliyi respublikanın ortamüddətli dövrə proqnoz göstəricilərinin tərtibi üçün əlavə əsaslandırıcı materialları və hesablamaları mərkəzi və yerli icra hakimiyyəti orqanlarından, həmçinin onların struktur bölmələrindən, mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq digər hüquqi şəxslərdən, bələdiyyələrdən, büdcə və büdcədənkənar dövlət fondlarından tələb edə bilər.
 4.5. Aidiyyəti orqanların nümayəndələri ortamüddətli dövrə proqnoz göstəricilərinin tərtibində iş qaydasında iştirak edirlər.
@@ -79,7 +79,9 @@ QAYDASI
 4.21. Zərurət yarandıqda, Maliyyə Nazirliyi büdcə təşkilatlarından əlavə məlumatları tələb edə bilər.
 4.22. Maliyyə Nazirliyi təsdiq olunmuş OMXÇ sənədi əsasında büdcə təşkilatlarına büdcə tərtibi prosesinin növbəti mərhələsində illik büdcə sifarişlərini hazırlayıb təqdim etmək üçün iyul ayının 1-dək təlimat məktublarını göndərir. Təlimat məktubunda hər bir büdcə təşkilatı üçün xərclərin yuxarı hədləri, o cümlədən mövcud və davam etməkdə olan xərclərin baza proqnozları və təsdiq edilmiş YST üzrə sublimit hədləri aydın göstərilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-4 fevral 2019-cu il tarixli 513 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 fevral 2019-cu il, № 28, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 2, maddə 212)
+1. 4 fevral 2019-cu il tarixli 513 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 fevral 2019-cu il, № 28, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 2, maddə 212)
+2. 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 sentyabr 2021-ci il, № 202)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 fevral 2019-cu il tarixli 513 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bənddə “2020-ci və 2021-ci illərin” sözləri “2021-ci ilin” sözləri ilə əvəz edilmişdir və həmin bəndə “etsin” sözündən sonra “və bu məqsədlə 2019-cu il ərzində müvafiq hazırlıq işlərini həyata keçirsin” sözləri əlavə edilmişdir.
+[^2]: 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ortamüddətli xərclər çərçivəsinin hazırlanması Qaydası”nın 4.3.5-ci yarımbəndində “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun” sözləri “dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilmişdir.

@@ -58,8 +58,8 @@ Dövlət Sosial Müdafiə Fondunun Nizamnaməsi
 3. Fondun vəzifələri və hüquqları
 3.1. Bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq Fondun vəzifələri aşağıdakılardır:
 3.1.1. müvafiq sahədə normativ-hüquqi aktların, inkişaf konsepsiyalarının və məqsədli proqramların hazırlanmasında və həyata keçirilməsində iştirak etmək;
-3.1.2. Fondun büdcə layihəsini hazırlayıb Nazirliyə təqdim etmək;
-3.1.3. “Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununun 6.2-ci maddəsinə əsasən, əmək pensiyalarının Azərbaycan Respublikasının dövlət büdcəsinin vəsaiti hesabına maliyyələşdirilməli olan hissəsi üçün dövlət büdcəsindən ayrılmalı olan, həmçinin ayrılacaq vəsaitin hər il üçün aylıq, rüblük və illik bölgüsünü Fondun növbəti il üçün büdcəsinin tərtibi zamanı Nazirliyə təqdim etmək;
+3.1.2. dövlət sosial müdafiə fondunun büdcə layihəsini hazırlayıb Nazirliyə təqdim etmək;[^1]
+3.1.3. “Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununun 6.2-ci maddəsinə əsasən, əmək pensiyalarının Azərbaycan Respublikasının dövlət büdcəsinin vəsaiti hesabına maliyyələşdirilməli olan hissəsi üçün dövlət büdcəsindən ayrılmalı olan, həmçinin ayrılacaq vəsaitin hər il üçün aylıq, rüblük və illik bölgüsünü növbəti il üçün dövlət sosial müdafiə fondunun büdcəsinin tərtibi zamanı Nazirliyə təqdim etmək;[^2]
 3.1.4. dövlət sosial sığorta sistemində fərdi uçotu həyata keçirmək, Azərbaycan Respublikası İqtisadiyyat Nazirliyinin təqdim etdiyi məlumatlar əsasında məcburi dövlət sosial sığortası sahəsində sığortaedənlərin və sığortaedənlərin məlumatları əsasında sığortaolunanların uçotunu aparmaq, habelə sığortaolunana dövlət sosial sığorta nömrəsi əsasında fərdi şəxsi hesab açmaq;
 3.1.5. sığortaedən və sığortaolunan barədə təqdim olunan məlumatların fərdi şəxsi hesablara vaxtında və dürüst daxil edilməsini, onların etibarlı saxlanmasını və mühafizəsini təmin etmək, eləcə də sığortaolunanın fərdi şəxsi hesabında qeydə alınan pensiya kapitalı barədə məlumatlandırılmasını təmin etmək;
 3.1.6. sığortaolunanın rəsmi müraciətinə əsasən, ona fərdi şəxsi hesabındakı məlumatları əldəetmə qaydasını izah etmək;
@@ -95,7 +95,7 @@ Dövlət Sosial Müdafiə Fondunun Nizamnaməsi
 3.1.36. bu Nizamnamə ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 3.2. Bu Nizamnamə ilə müəyyən edilmiş vəzifələri həyata keçirmək üçün Fondun aşağıdakı hüquqları vardır:
 3.2.1. müvafiq sahədə normativ-hüquqi aktın layihəsinin qəbul olunması, aktda dəyişiklik edilməsi, aktın şərh edilməsi, qüvvəsinin dayandırılması və ya ləğv edilməsi barədə Nazirliyə təkliflər vermək;
-3.2.2. Fondun büdcəsinin xərcləri hesabına maliyyələşdirilən tədbirlər, habelə sosial sığorta ödəmələrinin həcmi və verilmə əsasları barədə sığortaedənlərdən arayış almaq;
+3.2.2. dövlət sosial müdafiə fondunun büdcəsinin xərcləri hesabına maliyyələşdirilən tədbirlər, habelə sosial sığorta ödəmələrinin həcmi və verilmə əsasları barədə sığortaedənlərdən arayış almaq;
 3.2.3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyindən məcburi dövlət sosial sığorta haqları üzrə məlumat və hesabatlar almaq;
 3.2.4. məcburi dövlət sosial sığorta haqları üzrə hesabatlarla bağlı sığortaedənlərdən və sığortaolunanlardan arayış və məlumatlar tələb etmək;
 3.2.5. sığortaedənlər tərəfindən müvafiq sahə üzrə qanunvericiliyin tələblərinə əməl edilməsinin elektron monitorinqini aparmaq, monitorinqin nəticələri barədə Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə məlumat vermək;
@@ -134,7 +134,7 @@ Dövlət Sosial Müdafiə Fondunun Nizamnaməsi
 4.5.11. Fondda daxili audit bölməsi yaradıldığı halda, daxili audit bölməsinin fəaliyyətinə nəzarət etmək və fəaliyyətinə dair hesabatlar almaq, bu Nizamnamənin 4.11.11-ci yarımbəndi nəzərə alınmaqla, onun üzvlərini vəzifəyə təyin və vəzifədən azad etmək;
 4.5.12. Nazirliyin razılığı ilə Fondun xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Fondun aktivlərinin 5 faizini və daha çox hissəsini təşkil edən əqdin bağlanması haqqında qərar qəbul etmək;
 4.5.13. aidiyyəti şəxslə dəyəri Fondun aktivlərinin 5 faizədək hissəsini təşkil edən əqdin bağlanması haqqında qərar qəbul etmək;
-4.5.14. Fondun strateji məqsəd və planlarının, habelə büdcəsinin icrasına nəzarət etmək;
+4.5.14. Fondun strateji məqsəd və planlarının, habelə dövlət sosial müdafiə fondunun büdcəsinin icrasına nəzarət etmək;[^3]
 4.5.15. İdarə Heyəti üzvlərinin müraciətlərinə baxmaq və qərar qəbul etmək;
 4.5.16. bu Nizamnamənin 3.1.34-cü yarımbəndində nəzərdə tutulan vəsaitdən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
 4.5.17. bu Nizamnamənin 3.1.1-ci və 3.2.1-ci yarımbəndlərində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görmək;
@@ -176,7 +176,7 @@ Dövlət Sosial Müdafiə Fondunun Nizamnaməsi
 5.4. Fond öz əmlakından yalnız Nizamnaməsində müəyyən olunmuş məqsədlərə uyğun istifadə edir. Fond balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.5. Qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Fondun onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququ vardır.
 5.6. Fondun mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə, müvafiq olaraq, dövlət büdcəsinə və ya yerli büdcəyə köçürülə bilər.
-5.7. Fondun gəlir və xərcləri üzrə əməliyyatlar (saxlanma xərcləri və dövlət icbari şəxsi sığortası vəsaitləri istisna olmaqla) xəzinə hesabı vasitəsilə həyata keçirilir.[^1]
+5.7. Fondun gəlir və xərcləri üzrə əməliyyatlar (saxlanma xərcləri və dövlət icbari şəxsi sığortası vəsaitləri istisna olmaqla) xəzinə hesabı vasitəsilə həyata keçirilir.[^4]
 5.8. Fondun məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənən qiymətlərə aid deyildir.
 6. Fondun fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Fondun fəaliyyətinə nəzarəti Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -366,7 +366,7 @@ Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi
 3.1.3. əlilliyin və reabilitasiya imkanlarının qiymətləndirilməsi əsasında şəxsin əlilliyinin dərəcəsini, əlilliyin müddəti və səbəbi barədə qərar qəbulunu təmin etmək;
 3.1.4. tibbi-sosial ekspert komissiyaları vasitəsilə əlilliyi müəyyən olunan şəxslərin Fərdi Reabilitasiya Proqramını tərtib etmək və onun icrasına nəzarət etmək;
 3.1.5. istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində işçinin peşə əmək qabiliyyətini, fiziki şəxsin sağlamlığına xəsarət yetirilmə nəticəsində və ya başqa şəkildə pozulmuş əmək qabiliyyətinin itirilmə faizini, habelə istehsalatda bədbəxt hadisələr və peşə xəstəliyi ilə əlaqədar işçinin (sağlamlığı xəsarət yetirilmə nəticəsində və ya başqa şəkildə pozulmuş fiziki şəxsin) əlavə xərclərə (müalicəyə, əlavə qidalanmaya, dərman alınmasına, protezləşdirməyə, başqasının qulluğuna, sanatoriya-kurort müalicəsinə, xüsusi nəqliyyat vasitəsinin verilməsinə və başqa peşə öyrədilməsinə) ehtiyacı olub-olmadığını tibbi-sosial ekspert komissiyaları vasitəsilə müəyyən etmək;
-3.1.6. əlilliyi olan şəxsin müayinə və müalicə məqsədilə tibb və ya reabilitasiya müəssisəsinə göndərilməsi barədə qərar qəbul etmək; [^2]
+3.1.6. əlilliyi olan şəxsin müayinə və müalicə məqsədilə tibb və ya reabilitasiya müəssisəsinə göndərilməsi barədə qərar qəbul etmək; [^5]
 3.1.7. istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində əlilliyi müəyyən edilmiş şəxslərin ölümünün qeyd edilən hadisələrlə əlaqəsinin tibbi-sosial ekspert komissiyaları tərəfindən müəyyənləşdirilməsini təmin etmək;
 3.1.8. əlilliyin yaranmasına, inkişafına və nəticəsinə təsir göstərən səbəblər, şərait və amillərlə, habelə əlilliyin qarşısının alınması ilə bağlı təkliflərini Nazirliyə təqdim etmək;
 3.1.9. əlilliyi olan şəxslərə “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq psixoloji yardım göstərmək;
@@ -634,7 +634,11 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 may 2021-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 446)
 2. 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 13 iyun 2021-ci il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 572)
+3. 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 sentyabr 2021-ci il, № 202, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 987)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 5.7-ci bəndinə “saxlanma xərcləri” sözlərindən sonra “və dövlət icbari şəxsi sığortası vəsaitləri” sözləri əlavə edilmişdir.
-[^2]: 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi”nin 3.1.6-cı yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^1]: 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 3.1.2-ci və 3.2.2-ci yarımbəndlərində “Fondun” sözü “dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilmişdir.
+[^2]: 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 3.1.3-cü yarımbəndində “Fondun növbəti il üçün” sözləri “növbəti il üçün dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilmişdir.
+[^3]: 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 4.5.14-cü yarımbəndinə “habelə” sözündən sonra “dövlət sosial müdafiə fondunun” sözləri əlavə edilmişdir.
+[^4]: 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 5.7-ci bəndinə “saxlanma xərcləri” sözlərindən sonra “və dövlət icbari şəxsi sığortası vəsaitləri” sözləri əlavə edilmişdir.
+[^5]: 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi”nin 3.1.6-cı yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
