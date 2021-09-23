@@ -91,7 +91,7 @@ köçürmə dövrü üçün lazımi idarəetmə strukturları və köçürmə or
 Köçürmə tədbirlərinin təşkili və yerinə yetirilməsi qaydaları fövqəladə hallarda əhalini mühafizə haqqında Azərbaycan Respublikası Nazirlər Kabinetinin sərəncamı ilə müəyyən edilir.
 4.6. Əhalinin mühafizəsi üzrə təbii tədbirlər - adamların zədələnməsinin qarşısını almaq, yaxud zədələnməni zəiflətmək, zərərçəkənlərə vaxtında yardım göstərmək və onları müalicə etmək, fövqəladə hallar yaranmış rayonlarda epidemioloji təhlükəsizliyi təmin etmək işlərindən ibarətdir.
 Bunun üçün:
-sahə tabeliyindən asılı olmayaraq bütün mövcud səhiyyə orqanları qüvvələrinin və vasitələrinin fəaliyyətini planlaşdırmaq və onlardan istifadə etmək;
+sahə tabeliyindən asılı olmayaraq bütün mövcud tibb müəssisələrinin qüvvələrinin və vasitələrinin fəaliyyətini planlaşdırmaq və onlardan istifadə etmək;[^7]
 fövqəladə vəziyyət yaranarkən kifayət qədər tibb müəssisələri açmaq;
 tibbi profilaktika vasitələrindən vaxtında istifadə etmək;
 ərzaq mallarına və suya nəzarət etmək;
@@ -173,3 +173,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Mühafizə Azərbaycan Respublikasının bütün ərazisində ərazi-istehsalat prinsipi üzrə təşkil edilir. Respublikanın bütün əhalisi mühafizə edilməlidir, mülki mühafizənin mühafizə tədbirləri respublikanın ərazisində digər ölkə vətəndaşlarını da əhatə edə bilər; bu tədbirlər fasiləsiz xarakter daşıyır, həm sülh, həm də müharibə dövrlərində yerinə yetirilir.
 [^5]: 22 iyun 1998-ci il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2-ci bəndin ikinci abzasının birinci cümləsində “respublikanın ərazisi zonalara ayrılır” sözləri “Azərbaycan Respublikasının ərazisi zonalara, şəhərləri qruplara, təsərrüfat obyektləri isə dərəcələrə bölünür” sözləri ilə əvəz edilmişdir.
 [^6]: 2 oktyabr 2013-cü il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.5-ci bəndinin üçüncü abzasında “hərbi komissarlığın” sözləri “Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^7]: 21 sentyabr 2021-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.6-cı bəndinin üçüncü abzasında “səhiyyə orqanları” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.

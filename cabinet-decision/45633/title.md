@@ -159,7 +159,7 @@ QAYDALARI
 5. uzun xalat;
 6. biotəhlükəli tullantılar üçün birdəfəlik torba;
 11.1.6. qeydiyyat masasının işçisi COVID-19-a yoluxma təhlükəsi ilə əlaqədar mehmanxanada tətbiq olunan profilaktik tədbirlər, habelə qonaqlar tərəfindən tələb oluna biləcək digər xidmətlər (tibb, aptek xidmətləri və s.) barədə qonaqları məlumatlandırmalıdır;
-11.1.7. qeydiyyat masasında COVID-19 pandemiyası ilə əlaqədar müvafiq dövlət orqanları (qurumları) tərəfindən açıqlanmış ən son tövsiyələr, habelə səhiyyə orqanlarının, tibb mərkəzlərinin, dövlət və özəl xəstəxanaların, yardım mərkəzlərinin əlaqə vasitələri barədə məlumatlar olmalıdır;
+11.1.7. qeydiyyat masasında COVID-19 pandemiyası ilə əlaqədar müvafiq dövlət orqanları (qurumları) tərəfindən açıqlanmış ən son tövsiyələr, habelə Azərbaycan Respublikası Səhiyyə Nazirliyinin və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin, tibb mərkəzlərinin, dövlət və özəl xəstəxanaların, yardım mərkəzlərinin əlaqə vasitələri barədə məlumatlar olmalıdır;[^2]
 11.1.8. qeydiyyat masasında xəbərdaredici və məlumatlandırıcı işarələr qoyulmalıdır;
 11.1.9. bütün qonaqların səfər tarixçəsi və sağlamlıq vəziyyəti barədə məlumatlarının sorğu edilməsi və bu barədə müvafiq blankın doldurulması tövsiyə edilir;
 11.1.10. həmin blanklarda həmçinin qəbul zamanı qonaqlardan son 14 gün ərzində getdikləri yerlər, xroniki xəstəlikləri (əgər varsa), COVID-19 keçirib-keçirmədikləri, əgər xəstəlik keçirmişlərsə, son testin nəticəsinin neqativ çıxması tarixindən 14 gün keçib-keçmədiyi, habelə testin nəticəsi pozitiv çıxmış şəxslərlə təmasda olması səbəbindən özünütəcrid rejimində olub-olmadıqları barədə məlumatlar sorğu edilir;
@@ -386,6 +386,8 @@ Qeyd. Bu Qaydalarda qeyd edilənlərlə yanaşı, mehman-xanaların ictimai iaş
 13.3. Bu Qaydaların tələblərinə riayət edən mehmanxanalar Azərbaycan Respublikasının Dövlət Turizm Agentliyi tərəfindən “SAHMAN” – sanitariya və gigiyena nişanı ilə təmin edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 sentyabr 2020-ci il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 sentyabr 2020-ci il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1198)
+2. 21 sentyabr 2021-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 sentyabr 2021-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1073)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 sentyabr 2020-ci il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında mehmanxanaların fəaliyyətinin təşkili Qaydaları”nın 4.14.2-ci və 11.1.11-ci yarımbəndləri ləğv edilmişdir.
+[^2]: 21 sentyabr 2021-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında mehmanxanaların fəaliyyətinin təşkili Qaydaları”nın 11.1.7-ci yarımbəndində “səhiyyə orqanlarının” sözləri “Azərbaycan Respublikası Səhiyyə Nazirliyinin və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin” sözləri ilə əvəz edilmişdir.
