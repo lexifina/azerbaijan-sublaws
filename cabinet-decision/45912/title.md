@@ -21,7 +21,8 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 2.6. Təhsil müəssisəsində növbəli iş rejimi müəssisənin tutumu və mövcud təhsil alanların sayı əsasında təhsil müəssisəsi tərəfindən müəyyən edilməlidir.
 2.7. Təhsil müəssisəsində şəxsi gigiyena qaydalarına əməl edilməsi və dezinfeksiya tədbirlərinin görülməsi üçün zəruri olan vasitələrin yetərli qədər olması təmin edilməlidir.
 2.8. Təhsil alanların və təhsil verənlərin iştirakı ilə tədris prosesindən kənar kütləvi tədbirlərin keçirilməsinə yol verilmir.
-2.9. Evdə təhsil formasında təhsil prosesi sanitariya və gigiyena qaydalarına riayət olunmaqla, Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən təşkil edilir.
+2.9. Evdə təhsil formasında təhsil prosesi sanitariya və gigiyena qaydalarına riayət olunmaqla, Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən təşkil edilir.
+2.10. Təhsil müəssisələrinin işçilərinin azı 80 faizinin COVID-19 pasportunun (COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı) olması tələb edilir. Bu tələb təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələrinə şamil edilmir.[^1]
 3. Operativ nəzarət və daxili tədbirlər planı
 3.1. Bu Qaydaların tələblərinə əməl edilməsinə nəzarət müəssisənin rəhbərində saxlanılmaqla təhsil müəssisələrində operativ nəzarət üzrə məsul şəxs (şəxslər) təyin olunur.
 3.2. Operativ nəzarət üzrə məsul şəxs (şəxslər) COVID-19-a yoluxma hallarının qarşısının alınması məqsədilə qabaqlayıcı tədbirlərin təşkili, yoluxma hallarının effektiv idarə olunması, tədris və təlim-tərbiyə prosesinin iştirakçılarına bu cür hallarla bağlı təsirlərin minimuma endirilməsi üçün məsuldur.
@@ -31,9 +32,10 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 3.6. Operativ nəzarət üzrə məsul şəxs (şəxslər) Azərbaycan Respublikasının Nazirlər Kabineti yanında Operativ Qərargahın, Azərbaycan Respublikası Təhsil Nazirliyinin, Azərbaycan Respublikası Səhiyyə Nazirliyinin, Azərbaycan Respublikası Daxili İşlər Nazirliyinin, İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin məsul şəxslərinin adları, soyadları və əlaqə nömrələrinin olduğu məlumat kitabçası ilə təmin edilir.
 4. Tədris və təlim-tərbiyə prosesinin təşkilinə dair xüsusi tələblər
 4.1. Təhsil müəssisələrinə giriş və çıxış üzrə tələblər:
-4.1.1. təhsil müəssisəsinə daxil olan şəxslərin termal kamera sistemləri və ya təmassız termometr vasitəsilə hərarəti ölçülür, bədən hərarətinin 37.1°C və ya daha yüksək olduğu müəyyən edildikdə, onların müəssisəyə daxil olmasına yol verilmir;
+4.1.1. təhsil müəssisəsinə daxil olan şəxslərin termal kamera sistemləri və ya təmassız termometr vasitəsilə hərarəti ölçülür, bədən hərarətinin 37.1°C və ya daha yüksək olan, yaxud respirator əlamətləri olanların müəssisəyə daxil olmasına yol verilmir;[^2]
+4.1.1-1. ali və orta-ixtisas təhsili müəssisəsində təhsil alan yaşı 18-dən yuxarı olan bütün şəxslərin COVID-19 pasportu (COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı) olmalıdır;[^3]
 4.1.2. təhsil müəssisəsində sıxlığın qarşısının alınması və fiziki (sosial) məsafənin təmin olunması məqsədilə müəssisənin bütün qapılarının giriş və çıxış üçün istifadəsi təmin edilir;
-4.1.3. təhsil müəssisələrinə giriş və çıxış zamanı şəxslər (təhsil alanlar, təhsil verənlər və s.) arasında minimum 1,5 metr sosial məsafə təmin olunur və bu məqsədlə təhsil müəssisəsinin girişindəki meydançanın yeri döşəmə işarələri ilə işarələnir;
+4.1.3. təhsil müəssisələrinə giriş və çıxış zamanı şəxslər (təhsil alanlar, təhsil verənlər və s.) arasında minimum 1 metr sosial məsafə təmin olunur və bu məqsədlə təhsil müəssisəsinin girişindəki meydançanın yeri döşəmə işarələri ilə işarələnir;[^4]
 4.1.4. təhsil müəssisəsinin girişi və çıxışı üçün nəzərdə tutulmuş ərazilər spirt tərkibli əl üçün dezinfeksiyaedici vasitələrlə təmin edilir;
 4.1.5. təhsil müəssisəsinə bu Qaydalarla tibbi maska taxma tələbi qoyulan şəxslərin maskasız daxil olması qadağandır;
 4.1.6. məktəbəqədər və icma əsaslı məktəbəqədər təhsil müəssisələrində, ümumi təhsil müəssisələrinin ibtidai və məktəbəhazırlıq qruplarında təhsil alanların müəssisəni sinif müəlliminin nəzarəti altında tərk etməsi təmin edilir.
@@ -48,7 +50,7 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 4.7.8. COVID-19 testinin nəticəsi pozitiv çıxan və ya test nəticəsi pozitiv çıxmış şəxslə təmasda olduğu üçün təcridolunma rejimində olan və ya test nəticəsi pozitiv çıxmış və sağalmış, lakin sonuncu test nəticəsinin neqativ olmasından hələ 14 gün keçməyən, habelə özündə və ya birlikdə yaşadığı şəxslərdə şübhəli əlamətlərin olması səbəbindən götürülmüş test nümunələrinin cavabları aşkarlananadək, həmin şəxslərin işə başlamasına icazə verilmir.
 4.2.9. Bu Qaydalarla təhsil verənlərə münasibətdə müəyyən edilmiş tələblər təhsil müəssisəsinin tədris etməyən inzibati heyətinə də aiddir.
 4.3. Təhsil alanlara dair tələblər:
-4.3.1. təhsil alanların məktəbəqədər və ümumi təhsil müəssisələrində, uşaq musiqi, incəsənət və rəssamlıq məktəblərində maskadan istifadəsi onların valideynlərinin və ya digər qanuni nümayəndələrinin seçiminə verilir, peşə, orta ixtisas və ali təhsil müəssisələrində isə maskadan istifadə məcburidir;
+4.3.1. təhsil alanların məktəbəqədər, məktəbdənkənar və ümumi təhsil müəssisələrində, uşaq musiqi, incəsənət və rəssamlıq məktəblərində maskadan istifadəsi onların valideynlərinin və ya digər qanuni nümayəndələrinin seçiminə verilir, peşə, orta ixtisas və ali təhsil müəssisələrində isə maskadan istifadə məcburidir;[^5]
 4.3.2. təhsil alan müəssisəyə daxil olarkən və müəssisə daxilində sosial məsafə gözlənilir;
 4.3.3. şəxsi gigiyena qaydalarına (o cümlədən mütəmadi əlləri yumaq) əməl edilir;
 4.3.4. dərs (məşğələ) müddətində təhsil alan, onun üçün müəyyənləşdirilmiş yerdə oturur;
@@ -77,7 +79,7 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 4.5.10. valideyn himayəsindən məhrum olmuş uşaqlar üçün internat məktəblərində, cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrində və xüsusi peşə təhsili müəssisələrində dərslər bir növbədə təşkil edilir;
 4.5.11. xüsusi internat məktəblərində evdən gələn şagirdlərlə fiziki təmasın məhdudlaşdırılması məqsədilə (mümkün olduğu halda) eyni sinif üzrə təhsil alan, evə gedib-gələn və gecə qalan şagirdlər üçün ayrı-ayrılıqda siniflər təşkil edilir.
 4.6. Dərslərarası (məşğələlərarası) fasilələrə, gəzinti müddətinə dair tələblər:
-4.6.1. dərslərarası (məşğələlərarası) fasilələr 10 dəqiqədən az olmayaraq müəyyən edilir. Fasilələrdə təhsil alanların imkan daxilində təmiz havada olması təmin edlir;
+4.6.1. dərslərarası (məşğələlərarası) fasilələrdə təhsil alanların təmiz havada olmasına şərait yaradılır;[^6]
 4.6.2. dəhlizlərdə və həyətyanı sahədə sıxlığı azaltmaq məqsədilə tənəffüslərin vaxtı bu Qaydaların 4.5.3-cü yarımbəndi ilə müəyyən edilən qrafikə uyğun tənzimlənir;
 4.6.3. fasilə müddətində tədris otağında pəncərələr (mümkün olduğu halda) açıq saxlanılır və sinif otaqlarının havası mütəmadi dəyişdirilir;
 4.6.4. mərkəzi havalandırma sistemi olan otaqların havalandırılması təmiz hava sirkulyasiyasını təmin edəcək tərzdə qurulmalı, havalandırma sistemlərinə texniki xidmətin göstərilməsi və filtrlərin dəyişdirilməsi tələblərə uyğun olaraq həyata keçirilməlidir;
@@ -85,12 +87,12 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 4.7. Tədris (sinif) otağına və müəllim otağına dair tələblər:
 4.7.1. hər bir sinfin (qrupun) bütün dərs günü ərzində istifadəsi üçün bir sinif otağı (auditoriya) və ya kabinet müəyyən edilir;
 4.7.2. kimya, fizika, biologiya kabinetləri və s. otaqlardan növbəli istifadə zərurəti olduqda, həmin kabinetlərdə (otaqlarda) növbəti dərs saatı bütün səthlərin dezinfeksiyasından və otaqda hava mübadiləsi təmin edildikdən sonra başlanılır;
-4.7.3. tədris otaqlarında hər parta (masa) arxasında yalnız bir təhsil alanın oturması və təhsil alanlar arasında məsafənın hər tərəfdən 1,5 metrdən az olmaması təmin olunur;
+4.7.3. ali və orta ixtisas təhsili müəssisələrində sinif otaqlarından (auditoriyalardan) eyni vaxtda mövcud yerlərin 70 faizindən çox olmamaqla sanitariya və gigiyena qaydalarına riayət olunmaqla istifadə edilir;[^7]
 4.7.4. təhsil alanların həmişə eyni parta (masa) arxasında oturması təmin edilir;
 4.7.5. dərslərarası (məşğələlərarası) tənəffüslərdə sinif (qrup) otağının (auditoriyanın) havalandırılması təmin edilir;
 4.7.6. növbələrarası fasilələrdə partaların (masaların), qapı və pəncərə tutacaqlarının təmizlənməsi və dezinfeksiyası təmin edilir;
 4.7.7. partaların (masaların) bir-birindən 1,5 m aralıda düzülməsi təmin edilir;
-4.7.8. müəllim otağında (kafedralarda) iş masalarının ara məsafəsinin 1,5 m olmasına nəzarət edilir. Müəllimlərin (professor-müəllim heyətinin) eyni zamanda otağa (kafedraya) toplaşması məhdudlaşdırılır;
+4.7.8. müəllimlərin (professor-müəllim heyətinin) eyni zamanda, müəllim otağına (kafedraya) toplaşması məhdudlaşdırılır.[^8]
 4.7.9. müəllim otağının (kafedraların) gün ərzində mütəmadi havalandırılması və 2 dəfədən az olmamaq şərtilə təmizlənməsi və dezinfeksiya edilməsi təmin edilir.
 4.8. Laboratoriyalara, tədris-istehsalat emalatxanalarına, tamaşa otaqlarına dair tələblər:
 4.8.1. laboratoriyalar, tədris-istehsalat emalatxanaları mütəmadi olaraq havalandırılır;
@@ -134,10 +136,10 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 4.11.12. əllərlə tez-tez təmas edilən səthlər (qapılar, dolablar, elektrik düymələri və s.) gün ərzində 2 dəfədən az olmamaq şərtilə təmizlənməlidir;
 4.11.13. yataqxanada mətbəx, camaşırxana, paltarların qurudulması və ütülənməsi otaqları, tibbi xidmət və digər inzibati-təsərrüfat otaqları müvafiq təmizlik və dezinfeksiya tədbirlərinə uyğun olaraq, aidiyyəti bölmələrdə xidmət göstərən işçi heyət tərəfindən təmizlənməli və dezinfeksiya edilməlidir.
 4.12. İdman və akt zallarına, kitabxanaya və hovuza dair tələblər:
-Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman və akt zallarından, kitabxana və hovuzdan istifadə dayandırılır.
+Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman, akt zallarından, kitabxana və hovuzdan sanitariya və gigiyena qaydalarına riayət olunmaqla və sosial məsafə gözlənilməklə, habelə istifadəçi sayı məhdudlaşdırılmaqla istifadə edilə bilər.[^9]
 5. Xəstəlik daşıyıcıları ilə bağlı nəzarət tədbirləri
 5.1. Təhsil müəssisəsində COVID-19 virusunun şübhə olduğu hallarda ünsiyyət üçün yetərli sayda müvafiq qoruyucu geyimlərin (üz üçün sipər, baxil, tibbi əlcək, tibbi maska) olması təmin edilməlidir.
-5.2. Xəstəlik şübhəsi olan şəxs dərhal yaşadığı yerə göndərilməli (təhsil alandırsa, valideyninə və ya digər qanuni nümayəndəsinə məlumat verilməli) və 103 Təcili Tibbi Yardıma müraciət edilərək həkimlər tərəfindən laboratoriya müayinəsindən, tələb olunduğu halda COVID-19 testindən keçməli və yaşadığı yerdə özünütəcrid rejimində olmalıdır. Xəstəlik şübhəsi olan təhsil alanın valideyni və ya digər qanuni nümayəndəsi olmadığı təqdirdə, təhsil müəssisəsi onun dərhal COVID-19 testindən keçirilməsi üçün 103 Təcili Tibbi Yardıma müraciət etməli və tibb müəssisəsi tərəfindən təhsil alanın xəstəxanaya yerləşdirilməsi təmin edilməlidir.
+5.2. Xəstəlik şübhəsi olan şəxs dərhal yaşadığı yerə göndərilməli (təhsil alandırsa, valideyninə və ya digər qanuni nümayəndəsinə məlumat verilməli) və 103 Təcili Tibbi Yardıma müraciət edilərək həkimlər tərəfindən laboratoriya müayinəsindən, tələb olunduğu halda COVID-19 testindən keçməli və yaşadığı yerdə özünütəcrid rejimində olmalıdır. Xəstəlik şübhəsi olan təhsil alanın valideyni və ya digər qanuni nümayəndəsi olmadığı təqdirdə, təhsil müəssisəsi onun dərhal COVID-19 testindən keçirilməsi üçün 103 Təcili Tibbi Yardıma müraciət etməlidir.[^10]
 5.3. Təhsil müəssisəsi daxilində xüsusi karantin otağı (otaqları) ayrılmalıdır.
 5.4. Xəstəlik şübhəsi olan şəxs yaşadığı yerə gedənədək (təhsil alandırsa, valideyninə və ya digər qanuni nümayəndəsinə məlumat verilənədək), izolyasiya edilməsi məqsədilə xüsusi karantin otağında yerləşdirilir.
 5.5. Xəstəlik şübhəsi olan şəxsin təhsil müəssisəsində olan digər şəxslərlə təması minimuma endirilir və onunla təmasda olan şəxslərin fərdi mühafizə vasitələrindən (tibbi maska, əlcək, üz sipəri, baxil) istifadəsi təmin edilir.
@@ -190,3 +192,22 @@ Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman və akt z
 9. Yekun müddəalar
 9.1. Bu Qaydaların tələblərinə riayət olunmasına ümumi nəzarət və koordinasiya Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən həyata keçirilir.
 9.2. Bu qaydaların tələblərinə riayət edilməsinə dövlət nəzarəti Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən həyata keçirilir.
+
+[^1]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”na yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
+[^2]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nın 4.1.1-ci yarımbəndində “olduğu müəyyən edildikdə, onların” sözləri “olan, yaxud respirator əlamətləri olanların” sözləri ilə əvəz edilmişdir.
+[^3]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”na yeni məzmunda 4.1.1-1-ci yarımbənd əlavə edilmişdir.
+[^4]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nın 4.1.3-cü yarımbəndində “1,5” rəqəmləri “1” rəqəmi ilə əvəz edilmişdir.
+[^5]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nın 4.3.1-ci yarımbəndinə “məktəbəqədər” sözündən sonra “, məktəbdənkənar” sözü əlavə edilmişdir.
+[^6]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nın 4.6.1-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    4.6.1. dərslərarası (məşğələlərarası) fasilələr 10 dəqiqədən az olmayaraq müəyyən edilir. Fasilələrdə təhsil alanların imkan daxilində təmiz havada olması təmin edlir;
+[^7]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nın 4.7.3-cü bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    4.7.3. tədris otaqlarında hər parta (masa) arxasında yalnız bir təhsil alanın oturması və təhsil alanlar arasında məsafənın hər tərəfdən 1,5 metrdən az olmaması təmin olunur;
+[^8]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nın 4.7.8-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    4.7.8. müəllim otağında (kafedralarda) iş masalarının ara məsafəsinin 1,5 m olmasına nəzarət edilir. Müəllimlərin (professor-müəllim heyətinin) eyni zamanda otağa (kafedraya) toplaşması məhdudlaşdırılır;
+[^9]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nda 4.12-ci bəndin ikinci abzası yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman və akt zallarından, kitabxana və hovuzdan istifadə dayandırılır.
+[^10]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nda 5.2-ci bəndin ikinci cümləsində “etməli və tibb müəssisəsi tərəfindən təhsil alanın xəstəxanaya yerləşdirilməsi təmin edilməlidir” sözləri “etməlidir” sözü ilə əvəz edilmişdir.
