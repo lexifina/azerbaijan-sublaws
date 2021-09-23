@@ -6,7 +6,7 @@ Nizamnamə kapitalında dövlətə məxsus səhmlər olan bankların və bank ol
 1.1.1. kredit təşkilatının Müşahidə Şurasının və Audit Komitəsinin (Təftiş Komissiyasının) üzvlərinin seçilməsi və onların səlahiyyətlərinə vaxtından əvvəl xitam verilməsi; [^1]
 1.1.2. kredit təşkilatının icra orqanlarının yaradılması və onların səlahiyyətlərinə vaxtından əvvəl xitam verilməsi;
 1.1.3. kredit təşkilatının illik hesabatlarının, maliyyə hesabatlarının təsdiq edilməsi, mənfəətinin və zərərinin bölüşdürülməsi; [^2]
-1.1.4. kredit təşkilatının xalis aktivlərinin dəyərinin iyirmi beş faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin), eləcə də müstəqil auditorun rəyi ilə aidiyyəti şəxslə dəyəri kredit təşkilatının aktivlərinin beş faizini və daha çox hissəsini təşkil edən əqdin bağlanması haqqında qərar qəbul edilməsi; [^3]
+1.1.4. Azərbaycan Respublikası Mülki Məcəlləsinin tələbləri nəzərə alınmaqla, kredit təşkilatının xalis aktivlərinin dəyərinin iyirmi beş faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin), eləcə də müstəqil auditorun rəyi ilə aidiyyəti şəxslə dəyəri kredit təşkilatının aktivlərinin beş faizini və daha çox hissəsini təşkil edən əqdin bağlanması haqqında qərar qəbul edilməsi;[^3]
 1.1.5. kredit təşkilatının reqlamentinin qəbul edilməsi və reqlamentə əlavə və dəyişikliklərin edilməsi;
 1.1.6. kredit təşkilatının faiz dərəcələri, aktivlərin yerləşdirilməsi və kateqoriyaları barəsində siyasətinin, habelə bankın ümumi maliyyə, uçot, inzibati və kadr siyasətinin müəyyənləşdirilməsi;
 1.1.7. növbəti və tələb olunduğu hallarda növbədənkənar auditin keçirilməsi barədə qərarın qəbul edilməsi və bu məqsədlə kənar auditorun təyin edilməsi;
@@ -21,7 +21,8 @@ Nizamnamə kapitalında dövlətə məxsus səhmlər olan bankların və bank ol
 1.2.2. Azərbaycan Respublikası Maliyyə Nazirliyinin təklifi əsasında kredit təşkilatının nümayəndəlik və filiallarının yaradılması və ya ləğv edilməsi, tabeliyində olan hüquqi şəxs statuslu qurumların yaradılması, yenidən təşkili və ya ləğv edilməsi;
 1.2.3. bu Fərmanla müəyyən edilmiş səlahiyyətlər istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsi ilə ümumi yığıncağın səlahiyyətlərinə aid edilmiş digər məsələlərin Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırmaqla həll edilməsi.
 2. Azərbaycan Respublikasının Maliyyə Nazirliyinə tapşırılsın ki, bu Fərmanın 1.1-ci bəndində göstərilən məsələlərin həllində iştirak edərək, nizamnamə kapitalında dövlətə məxsus səhmlər olan kredit təşkilatlarının səmərəli idarə edilməsi ilə bağlı müvafiq tədbirlər görsün və bu barədə ildə bir dəfə Azərbaycan Respublikası Prezidentinə məlumat versin.
-İlham Əliyev,
+3. Bu Fərmanın 1-ci hissəsinin müddəaları Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş kredit təşkilatlarına şamil olunmur.[^4]
+İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 avqust 2009-cu il
 № 144
@@ -34,3 +35,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^1]: 15 aprel 2019-cu il tarixli 635 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.1-ci yarımbəndindən “və Audit Komitəsinin (Təftiş Komissiyasının)” sözləri çıxarılmışdır.
 [^2]: 1 mart 2019-cu il tarixli 572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.3-cü yarımbəndində “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilmişdir.
 [^3]: 26 fevral 2016-cı il tarixli 805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.4-cü yarımbəndində “bağlanmasına razılıq verilməsi” sözləri “, eləcə də müstəqil auditorun rəyi ilə aidiyyəti şəxslə dəyəri kredit təşkilatının aktivlərinin beş faizini və daha çox hissəsini təşkil edən əqdin bağlanması haqqında qərar qəbul edilməsi” sözləri ilə əvəz olunmuşdur.
+    22 sentyabr 2021-ci il tarixli 1448 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.4-cü yarımbəndə birinci halda “kredit təşkilatının” sözlərindən əvvəl “Azərbaycan Respublikası Mülki Məcəlləsinin tələbləri nəzərə alınmaqla,” sözləri əlavə edilmişdir.
+[^4]: 22 sentyabr 2021-ci il tarixli 1448 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3-cü hissə əlavə edilmişdir.
