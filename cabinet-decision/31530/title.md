@@ -39,11 +39,11 @@ STRUKTURU
 2.24. Torpaqşünaslıq və Aqrokimya İnstitutu;
 2.25. Eroziya və Suvarma İnstitutu;[^2]
 2.26. Abbasqulu Ağa Bakıxanov adına Tarix İnstitutu;
-2.27. Arxeologiya və Etnoqrafiya İnstitutu;
+2.27. Arxeologiya, Etnoqrafiya və Antropologiya İnstitutu;[^3]
 2.28. Akademik Ziya Bünyadov adına Şərqşünaslıq İnstitutu;
-2.29. Fəlsəfə və Sosiologiya İnstitutu;[^3]
+2.29. Fəlsəfə və Sosiologiya İnstitutu;[^4]
 2.30. İqtisadiyyat İnstitutu;
-2.31. Hüquq və İnsan Haqları İnstitutu;[^4]
+2.31. Hüquq və İnsan Haqları İnstitutu;[^5]
 2.32. Nizami Gəncəvi adına Ədəbiyyat İnstitutu;
 2.33. Nəsimi adına Dilçilik İnstitutu;
 2.34. Memarlıq və İncəsənət İnstitutu;
@@ -82,23 +82,27 @@ STRUKTURU
 7.3. “Nafta” Elmi İstehsalat Birliyi;
 7.4. “Aşqar” Elmi İstehsalat Birliyi;
 7.5. “Kompozit” Elmi İstehsalat Birliyi.
-8. Azərbaycan Milli Elmlər Akademiyasının tabeliyində “AMEA Yüksək Texnologiyalar Parkı” Məhdud Məsuliyyətli Cəmiyyəti.[^5]
+8. Azərbaycan Milli Elmlər Akademiyasının tabeliyində “AMEA Yüksək Texnologiyalar Parkı” Məhdud Məsuliyyətli Cəmiyyəti.[^6]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 iyul 2016-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, №7, maddə 1356)
 2. 20 iyul 2016-cı il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, №7, maddə 1359)
 3. 24 yanvar 2017-ci il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 yanvar 2017-ci il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 1, maddə 127)
 4. 3 oktyabr 2020-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 oktyabr 2020-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1263)
+5. 23 sentyabr 2021-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 sentyabr 2021-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1076)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 iyul 2016-cı il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının Strukturu”na yeni məzmunda 2.5-1-ci bənd əlavə edilmişdir.
 [^2]: 18 iyul 2016-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.25-ci bənd ləğv edilmişdir.
-[^3]: 18 iyul 2016-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.29-cu bənd yeni redaksiyada verilmişdir.
+[^3]: 23 sentyabr 2021-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının strukturu”nun 2.27-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.27. Arxeologiya və Etnoqrafiya İnstitutu;
+[^4]: 18 iyul 2016-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.29-cu bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.29. Fəlsəfə və Hüquq İnstitutu;
     3 oktyabr 2020-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının Strukturu”nda 2.29-cu bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.29. Fəlsəfə İnstitutu;
-[^4]: 18 iyul 2016-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.31-ci bənd yeni redaksiyada verilmişdir.
+[^5]: 18 iyul 2016-cı il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.31-ci bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.31. İnsan Hüquqları üzrə Elmi-Tədqiqat İnstitutu;
-[^5]: 24 yanvar 2017-ci il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının Strukturu”na yeni məzmunda 8-ci hissə əlavə edilmişdir.
+[^6]: 24 yanvar 2017-ci il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının Strukturu”na yeni məzmunda 8-ci hissə əlavə edilmişdir.
