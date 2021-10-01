@@ -72,12 +72,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1. mülkiyyət formasından asılı olmayaraq bütün tibb və əczaçılıq müəssisələri;
 2. mülkiyyət formasından asılı olmayaraq bütün elm və təhsil müəssisələri;
 3. bu Qərarın 2.4-cü bəndi nəzərə alınmaqla, bu Qərarın əlavəsində qeyd olunan iş və xidmət sahələrində fəaliyyət göstərən müəssisələr;
-2.5-5.2. ali və orta-ixtisas təhsili müəssisəsində təhsil alan yaşı 18-dən yuxarı olan bütün şəxslərin COVID-19 pasportunun olması tələb edilir;
+2.5-5.2. ali və orta-ixtisas təhsili müəssisəsində təhsil alan yaşı 18-dən yuxarı olan bütün şəxslərin COVID-19 pasportunun olması tələb edilir (təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələri istisna olmaqla);[^12]
 2.5-5.3. yaşı 18-dən yuxarı olan şəxslər aşağıdakı yerlərdə qapalı məkanda göstərilən xidmətlərdən yalnız COVID-19 pasportu olduğu halda istifadə edə bilərlər:
 1. ictimai iaşə müəssisələrində;
 2. mehmanxanalarda;
-3. iri ticarət mərkəzlərində.[^12]
-2.5-6. 2021-ci il 6 sentyabr tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^13]
+3. iri ticarət mərkəzlərində.[^13]
+2.5-6. 2021-ci il 6 sentyabr tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^14]
 2.5-6.1. Çin Xalq Respublikası;
 2.5-6.2. Estoniya Respublikası;
 2.5-6.3. Finlandiya Respublikası;
@@ -154,10 +154,12 @@ SİYAHISI
 7.18. dərzi xidmətləri;
 7.19. bərbərxana və gözəllik salonları;
 7.20. baytarlıq fəaliyyəti;
-7.21. heyvan sığınacaqları.
+7.21. heyvan sığınacaqları;
+7.22. istirahət və əyləncə məkanlarının, həmçinin uşaq əyləncə məkanlarının fəaliyyəti;
+7.23. mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və konfrans zallarının fəaliyyəti.[^15]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 5 iyun 2021-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 iyun 2021-ci il, № 116)
-2. 16 iyun 2021-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyun 2021-ci il, № 124)
+1. 5 iyun 2021-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 iyun 2021-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 668)
+2. 16 iyun 2021-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyun 2021-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 679)
 3. 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 iyun 2021-ci il, № 129)
 4. 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyul 2021-ci il, № 148)
 5. 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 iyul 2021-ci il, № 153)
@@ -165,6 +167,7 @@ SİYAHISI
 7. 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2021-ci il, № 159)
 8. 28 avqust 2021-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 avqust 2021-ci il, № 183)
 9. 3 sentyabr 2021-ci il tarixli 251 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+10. 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 sentyabr 2021-ci il, № 207)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “(COVID-19-a qarşı peyvənd sertifikatına malik olan) və ya COVID-19-a qarşı immunitet sertifikatı (COVID-19-dan sağalaraq immunitetə malik olan)” sözləri “(COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı)” sözləri ilə əvəz edilmişdir.
@@ -181,5 +184,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^9]: 28 avqust 2021-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-3.3-cü və 2.5-3.9-cu bəndlərdən “50 nəfərdən” sözləri çıxarılmışdır.
 [^10]: 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-cü bənd əlavə edilmişdir.
 [^11]: 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-1-ci bənd əlavə edilmişdir.
-[^12]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
-[^13]: 3 sentyabr 2021-ci il tarixli 251 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-6-cı bənd əlavə edilmişdir.
+[^12]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.2-ci bəndə “tələb edilir” sözlərindən sonra “(təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
+[^13]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
+[^14]: 3 sentyabr 2021-ci il tarixli 251 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-6-cı bənd əlavə edilmişdir.
+[^15]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin Siyahısı”nın 7.21-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.22-ci və 7.23-cü bəndlər əlavə edilmişdir.
