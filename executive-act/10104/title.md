@@ -29,7 +29,7 @@ c) aşağıdakı müstəsna hallarda:
 • Məhkumların və onların qohumlarının ərizəsinə və ya şifahi müraciətinə əsasən;
 • Cəzaçəkmə müəssisələrinin tibbi - sanitariya hissəsinin təşəbbüsü ilə;
 • Beynəlxalq Qırmızı Xaç Komitəsinin təşəbbüsü ilə;
-• Səhiyyə İdarəsinin rəisinin təşəbbüsü ilə və əsaslandırılmış qərarı əsasında;
+• Azərbaycan Respublikası Ədliyyə Nazirliyinin Tibb baş idarəsinin təşəbbüsü ilə və əsaslandırılmış qərarı əsasında;[^3]
 • Cəzaçəkmə müəssisəsinin əməliyyat hissəsinin təşəbbüsü ilə;
 • Cəzaçəkmə müəssisəsinin rəisinin təşəbbüsü ilə və əsaslandırılmış qərarı əsasında.
 6. Keçirmə məsələsinə baxılan zaman məhkumun qohumluq əlaqələri, yaşadığı yer, ailə vəziyyəti, səhhətti, habelə əməyə münasibəti və islah olunmasına mənfi təsir edəcək hallar nəzərə alınmalıdır.
@@ -73,7 +73,7 @@ ________________________________________________________________________________
 _________________________________________________________________________________
 _________ AR CİM-nin 73.2-ci maddəsinin tələblərini rəhbər tutaraq,
 QƏRARA GƏLDİM
-1. Məhkum cəzasının qalan
+1. Məhkum________________________________________ cəzasının qalan
 hissəsini çəkmək üçün eyni rejimli_____________ saylı CM-nə keçirilsin.
 2. Qərarın surəti məhkum________________________________ şəxsi işinə tikilsin.
 3. Qərar ƏN Penitensiar xidmətin arxivinə verilsin.
@@ -90,7 +90,9 @@ ______________________________
 “_____”_________________ 20______ -ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 iyun 2007-ci il tarixli 3306 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı (Azərbaycan Respublikasının Normativ Aktlarının Bülleteni, 2007-ci il, № 05-06)
+2. 30 sentyabr 2021-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109300010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2021-ci il)
 BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 iyun 2007-ci il tarixli 3306 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı ilə “Məhkumların eyni rejimli bir cəzaçəkmə müəssisəsindən digərinə keçirilməsi Qaydası”nın 3-cü bəndində “Baş İdarənin” sözləri “Penitensiar xidmətin” sözləri ilə əvəz edilmişdir.
 [^2]: 18 iyun 2007-ci il tarixli 3306 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı ilə “Məhkumların eyni rejimli bir cəzaçəkmə müəssisəsindən digərinə keçirilməsi Qaydası”nın 4-cü bəndində “Məhkəmə Qərarlarının İcrası Baş İdarəsinin (bundan sonra — MQİBİ)” sözləri, əlavə 1-də isə “MQİBİ-nin” sözləri “Penitensiar xidmətin” sözləri ilə əvəz edilmişdir.
+[^3]: 30 sentyabr 2021-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109300010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2021-ci il) ilə “Məhkumların eyni rejimli bir cəzaçəkmə müəssisəsindən digərinə keçirilməsi Qaydası”nın 5-ci hissəsinin beşinci abzasında “Səhiyyə İdarəsinin” sözləri “Azərbaycan Respublikası Ədliyyə Nazirliyinin Tibb baş idarəsinin” sözləri ilə əvəz edilmişdir.
