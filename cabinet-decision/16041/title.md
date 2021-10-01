@@ -45,9 +45,11 @@ su təminatı və kanalizasiya, yol və abadlıq işləri ilə əlaqədar olan t
 5.1. Kurortlarda müalicə Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən təsdiq edilmiş, elmi cəhətdən əsaslandırılmış metodika əsasında həyata keçirilir.
 5.2. Kurortlarda müalicə-sağlamlaşdırma məqsədi ilə təbii müalicə ehtiyatlarının istifadə olunması Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən təsdiq edilmiş konkret göstəriş və əks-göstərişlərə uyğun həyata keçirilir.
 5.3. Şəxslərin sanatoriya-kurort müalicəsinə seçilməsi və göndərilməsi müəyyən olunmuş qaydada həyata keçirilir.
-5.4. İstirahət və müalicə məqsədi ilə kurorta göndərilmiş şəxslərdə yoluxucu və digər xəstəliklər aşkar edildikdə və ya onların sağlamlıq vəziyyətinin kəskin pisləşdiyi hallarda, onlar yerli səhiyyə müəssisələrinə hospitalizə olunurlar.
+5.4. İstirahət və müalicə məqsədi ilə kurorta göndərilmiş şəxslərdə yoluxucu və digər xəstəliklər aşkar edildikdə və ya onların sağlamlıq vəziyyətinin kəskin pisləşdiyi hallarda, onlar yerli tibb müəssisələrinə hospitalizə olunurlar.[^2]
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 19 mart 2009-cu il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, №03, maddə 200)
+28 sentyabr 2021-ci il tarixli 286 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 oktyabr 2021-ci il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1085)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 19 mart 2009-cu il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Kurortlar haqqında Nümunəvi Əsasnamə"nin 1.3-cü bəndində "respublika" sözü "ölkə" sözü ilə əvəz edilmişdir.
+[^2]: 28 sentyabr 2021-ci il tarixli 286 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kurortlar haqqında Nümunəvi Əsasnamə”nin 5.4-cü bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
