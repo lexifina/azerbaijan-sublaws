@@ -39,7 +39,7 @@ QAYDASI
 3.5. Yardım mərkəzlərində zərər çəkmiş şəxslərə yardım göstərmək məqsədi ilə hər bir şəxs üçün fərdi yardım planı tərtib edilir.
 3.6. Zərər çəkmiş şəxslərə fərdi yardım planı aşağıdakı qurumlar tərəfindən həyata keçirilir:
 3.6.1. hüquqi, ilkin tibbi və psixoloji yardım - yardım mərkəzləri tərəfindən;
-3.6.2. ixtisaslaşdırılmış tibbi yardım - Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən;
+3.6.2. ixtisaslaşdırılmış tibbi yardım - dövlət tibb müəssisələri tərəfindən;[^3]
 3.6.3. məişət zorakılığından zərər çəkmiş şəxslərin işlə təmin edilməsi, yeni peşələrə yiyələnməsi, sosial müdafiəsi ilə bağlı digər tədbirlər - yardım mərkəzləri və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən;
 3.6.4. zərər çəkmiş şəxslərin təhsilinin davam etdirilməsi - yardım mərkəzləri və Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən.
 3.7. Zərər çəkmiş uşaqlar yardım mərkəzində 3 (üç) ay müddətinədək, digər zərər çəkmiş şəxslər isə 2 (iki) ay müddətinədək öz xahişləri, cinayət təqibini həyata keçirən orqanın və ya məişət zorakılığı barədə şikayətə baxan orqanın göndərişi əsasında sığınacaqla təmin oluna bilərlər. Sığınacaqla təminetmə zərər çəkmiş şəxsin və ya onun qanuni nümayəndəsinin razılığı ilə həyata keçirilir. Uşaq sığınacaqda yerləşdirilərkən onun hüquq və mənafelərini müdafiə edən şəxsin iştirakı təmin edilməlidir. 10 yaşından böyük uşaqların məsələyə dair münasibəti öyrənilir və nəzərə alınır.
@@ -96,7 +96,9 @@ QAYDALARI
 5.3. Akkreditasiyadan imtina edilməsi və akkreditasiyanın ləğv edilməsi barədə qərarlardan inzibati və məhkəmə qaydasında şikayət verilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 fevral 2020-ci il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 fevral 2020-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 2, maddə 209)
+2. 29 sentyabr 2021-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 oktyabr 2021-ci il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1087)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 fevral 2020-ci il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məişət zorakılığından zərər çəkmiş şəxslərə yardım mərkəzlərinin fəaliyyəti Qaydası”nın 1.2-ci bəndində “psixi” sözü “psixoloji” sözü ilə əvəz edilmişdir.
 [^2]: 21 fevral 2020-ci il tarixli 61 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məişət zorakılığından zərər çəkmiş şəxslərə yardım mərkəzlərinin fəaliyyəti Qaydası”nın 3.1.3-cü yarımbəndə “reabilitasiya” sözündən sonra “və psixoloji korreksiya” sözləri əlavə edilmişdir.
+[^3]: 29 sentyabr 2021-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Məişət zorakılığından zərər çəkmiş şəxslərə yardım mərkəzlərinin fəaliyyəti Qaydası”nın 3.6.2-ci yarımbəndində “Azərbaycan Respublikasının Səhiyyə Nazirliyi” sözləri “dövlət tibb müəssisələri” sözləri ilə əvəz edilmişdir.
