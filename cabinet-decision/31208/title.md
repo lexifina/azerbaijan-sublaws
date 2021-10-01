@@ -136,20 +136,26 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 1.5.4. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti.
 2. Aylıq müavinətin, təqaüdün və kompensasiyanın təyin edilməsi üçün növlər üzrə aşağıdakı sənədlər və məlumatlar da təqdim edilməlidir:[^31]
 2.1. çoxuşaqlı analara yaşa görə müavinətin təyin edilməsi üçün:
-2.1.1. qadının 3 və daha çox uşaq doğub onları 8 yaşınadək tərbiyə etməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı;
+2.1.1. qadının 5 və daha çox uşaq doğub onları 8 yaşınadək tərbiyə etməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı;[^32]
 2.1.2. uşaqların doğum haqqında şəhadətnamələrinin surəti;
 2.2. sağlamlıq imkanları məhdud övladını 8 yaşınadək tərbiyə etmiş qadınlara yaşa görə müavinətin təyin edilməsi üçün:
 2.2.1. qadının sağlamlıq imkanları məhdud övladını 8 yaşınadək tərbiyə etməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı;
 2.2.2. uşağın 18 yaşınadək sağlamlıq imkanlarının məhdudluğunun müəyyən edilməsi barədə tibbi-sosial ekspert komissiyasının müayinə aktından çıxarış;
 2.2.3. uşağın doğum haqqında şəhadətnaməsinin surəti;
 2.3. uşaqlarını təkbaşına böyüdən atalara yaşa görə müavinətin təyin edilməsi üçün:
-2.3.1. atanın 3 və daha çox uşağı və ya sağlamlıq imkanları məhdud övladını növbəti nikah bağlamadan təkbaşına 8 yaşınadək tərbiyə etməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı;
+2.3.1. atanın 5 və daha çox uşağı və ya sağlamlıq imkanları məhdud övladını növbəti nikah bağlamadan təkbaşına 8 yaşınadək böyütməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı; [^33]
 2.3.2. ananın ölüm haqqında şəhadətnaməsinin və ya analıq hüququndan məhrum edilməsi barədə məhkəmənin qərarının surəti;
 2.3.3. uşaqların doğum haqqında şəhadətnamələrinin surəti;
 2.3.4. atanın növbəti nikaha daxil olmaması barədə Azərbaycan Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbəsinin arayışı;
+2.3-1. 5 və daha çox uşağı 8 yaşınadək böyüdən qəyyum kişilərə yaşa görə müavinətin təyin edilməsi üçün:
+2.3-1.1. qəyyumluğu təsdiq edən sənədin surəti;
+2.3-1.2. qəyyum kişinin 5 və daha çox uşağı 8 yaşınadək böyütməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı;
+2.3-2. 5 və daha çox uşağı övladlığa götürüb təkbaşına 8 yaşınadək böyüdən atalara yaşa görə müavinətin təyin edilməsi üçün:
+2.3-2.1. atanın 5 və daha çox uşağı növbəti nikah bağlamadan təkbaşına 8 yaşınadək böyütməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı;
+2.3-2.2. uşağın övladlığa götürülməsi haqqında məhkəmənin qanuni qüvvəyə minmiş qətnaməsinin surəti;[^34]
 2.4. beşdən çox uşağı olan qadınlara müavinətin təyin edilməsi üçün:
 2.4.1. uşaqların doğum haqqında şəhadətnamələrinin və şəxsiyyət vəsiqələrinin surəti;
-2.5. 18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinətin təyin edilməsi üçün:[^32]
+2.5. 18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinətin təyin edilməsi üçün:[^35]
 2.5.1. əlillik dərəcəsinin müddətini və səbəbini müəyyən edən tibbi-sosial ekspert komissiyasının müayinə aktından çıxarış;
 2.5.2. hərbi həkim komissiyasının qərarının surəti;
 2.6. sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara sosial müavinətin təyin edilməsi üçün:
@@ -160,7 +166,7 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 2.7.2. vəfat etmiş şəxsin 8 yaşına çatmamış uşaqlarına baxan və işləməyən valideynin və ya digər qanuni nümayəndəsinin (qəyyumu, himayəçisi) şəxsiyyətini təsdiq edən sənədin surəti;
 2.7.3. vəfat etmiş şəxsin 18 yaşına çatmamış (əyani təhsil alanlar təhsilini bitirənədək, lakin 23 yaşdan çox olmamaqla) uşaqlarının təhsil alması barədə arayışı;
 2.7.4. vəfat etmiş şəxsin 18 yaşına çatanadək sağlamlıq imkanlarının məhdudluğu müəyyən olunmuş 18 yaşından yuxarı əlil uşaqlarının tibbi-sosial ekspert komissiyasının müayinə aktından çıxarış;
-2.8. şəhidin 16 yaşına (ümumtəhsil məktəblərində təhsil alanlar 18 yaşına) çatmamış uşaqlarına müavinətin təyin edilməsi üçün:[^33]
+2.8. şəhidin 16 yaşına (ümumtəhsil məktəblərində təhsil alanlar 18 yaşına) çatmamış uşaqlarına müavinətin təyin edilməsi üçün:[^36]
 2.8.1. şəhid statusunu təsdiq edən sənədin surəti;
 2.8.2. şəhidin ölüm haqqında şəhadətnaməsinin surəti;
 2.8.3. uşaqların doğum haqqında şəhadətnamələrinin surəti;
@@ -173,7 +179,7 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 2.10.1. şəxsin müharibə əlili və ya 20 Yanvar hadisələri zamanı əlil olmasını təsdiq edən tibbi-sosial ekspert komissiyasının müayinə aktından çıxarış;
 2.10.2. uşaqların doğum haqqında şəhadətnamələrinin surəti;
 2.10.3. ümumtəhsil məktəblərində təhsilalma haqqında arayış;
-2.11. Çernobıl AES qəzası nəticəsində I və II dərəcə əlilliyi müəyyən edilmiş, yaxud vəfat etmiş valideynlərin uşaqlarına, Çernobıl AES qəzası nəticələrinin aradan qaldırılmasında iştirak edənlərin dispanser qeydiyyatında olan uşaqlarına müavinətin təyin edilməsi üçün:[^34]
+2.11. Çernobıl AES qəzası nəticəsində I və II dərəcə əlilliyi müəyyən edilmiş, yaxud vəfat etmiş valideynlərin uşaqlarına, Çernobıl AES qəzası nəticələrinin aradan qaldırılmasında iştirak edənlərin dispanser qeydiyyatında olan uşaqlarına müavinətin təyin edilməsi üçün:[^37]
 2.11.1. şəxsin Çernobıl AES qəzası nəticəsində I və II qrup əlil olmasını təsdiq edən tibbi-sosial ekspert komissiyasının müayinə aktından çıxarış və ya ölüm haqqında şəhadətnaməsinin surəti;
 2.11.2. ÇernobılAES qəzası nəticələrinin aradan qaldırılmasında iştirak edənlərin uşaqlarının dispanser qeydiyyatında olması barədə Azərbaycan Respublikası Səhiyyə Nazirliyinin İdarələrarası Ekspert Şurasının rəyi;
 2.11.3. uşaqların doğum haqqında şəhadətnamələrinin surəti;
@@ -203,11 +209,11 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 2.17. cəza çəkməkdən azad edilmiş və sosial adaptasiyaya ehtiyacı olan şəxslərə birdəfəlik müavinətin təyin edilməsi üçün:
 2.17.1. cəza çəkməkdən azad edilmə barədə cəzaçəkmə müəssisəsinin arayışı, məhkəmənin bəraətverici əsaslarla şəxsin cinayət məsuliyyətindən və ya cəzasının qalan hissəsini çəkməkdən azad edilməsi barədə qərarının surəti;
 2.18. özəlləşdirilən və idarəetməyə verilən dövlət müəssisələrinin istehsalat qəzası və ya peşə xəstəliyi nəticəsində sağlamlığı pozulmuş işçisinə və yaxud bu səbəbdən həlak olmuş işçisinin ailə üzvlərinə və himayəsində olan digər şəxslərə aylıq və ya birdəfəlik müavinətin təyin edilməsi üçün:
-2.18.1. istehsalatda baş vermiş bədbəxt hadisə haqqında qanunvericiliklə müəyyən edilmiş formada tərtib olunmuş akt və ya peşə xəstəliyinə dair Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin V.Y.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutunun arayışı və işəgötürən tərəfindən əməyin mühafizəsi qaydalarına əməl olunmadığına görə istehsalatda işçi ilə bədbəxt hadisənin baş verməsi barədə məhkəmənin qərarının surəti;[^35]
+2.18.1. istehsalatda baş vermiş bədbəxt hadisə haqqında qanunvericiliklə müəyyən edilmiş formada tərtib olunmuş akt və ya peşə xəstəliyinə dair Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin V.Y.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutunun arayışı və işəgötürən tərəfindən əməyin mühafizəsi qaydalarına əməl olunmadığına görə istehsalatda işçi ilə bədbəxt hadisənin baş verməsi barədə məhkəmənin qərarının surəti;[^38]
 2.18.2. işçinin peşə əmək qabiliyyətinin itirilmə faizi barədə tibbi-sosial ekspert komissiyasının müayinə aktından çıxarış;
 2.18.3. aylıq ödəncin hansı tarixədək ödənilməsini təsdiq edən sənəd;
 2.18.4. həlak olmuş işçinin ailə üzvlərinə və himayəsində olan digər şəxslərə aylıq müavinətin təyin edilməsi üçün işçinin ölüm haqqında şəhadətnaməsi, habelə Azərbaycan Respublikasının Mülki Məcəlləsinin 1121-ci maddəsi ilə müəyyən edilən şəxs olmasını təsdiq edən sənədlər (şəxsin həlak olan işçi ilə qohumluğunu təsdiq edən doğum və nikah haqqında şəhadətnamələrinin surəti);
-2.19. Ermənistan Respublikasının müəssisələrində istehsalatda bədbəxt hadisələr və ya peşə xəstəliyi nəticəsində dəymiş zərərə görə ödənc almaq hüququ olan qaçqın statuslu zərərçəkənlərə və ləğv edilmiş kolxoz və sovxozlarda istehsalatda bədbəxt hadisələr nəticəsində zərərçəkənlərə zərərə görə ödəncin əvəzinə aylıq kompensasiyanın təyin edilməsi üçün:[^36]
+2.19. Ermənistan Respublikasının müəssisələrində istehsalatda bədbəxt hadisələr və ya peşə xəstəliyi nəticəsində dəymiş zərərə görə ödənc almaq hüququ olan qaçqın statuslu zərərçəkənlərə və ləğv edilmiş kolxoz və sovxozlarda istehsalatda bədbəxt hadisələr nəticəsində zərərçəkənlərə zərərə görə ödəncin əvəzinə aylıq kompensasiyanın təyin edilməsi üçün:[^39]
 2.19.1. istehsalatda baş vermiş bədbəxt hadisə haqqında qanunvericiliklə müəyyən edilmiş formada tərtib olunmuş akt və ya işəgötürən tərəfindən əməyin mühafizəsi qaydalarına əməl olunmadığına görə istehsalatda işçi ilə bədbəxt hadisənin baş verməsi barədə məhkəmənin qərarının surəti;
 2.19.2. işçinin əlilliyinin səbəbi və peşə əmək qabiliyyətinin itirilmə faizi barədə tibbi-sosial ekspert komissiyasının müayinə aktından çıxarış;
 2.19.3. istehsalatda baş vermiş bədbəxt hadisə zamanı həlak olmuş işçinin ölüm haqqında şəhadətnaməsinin surəti;
@@ -220,7 +226,7 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 2.21. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşaqlara kommunal, nəqliyyat və digər xidmətlərə görə müavinətin təyin edilməsi üçün:
 2.21.1. uşağın doğum haqqında şəhadətnaməsinin surəti;
 2.21.2. valideynlik hüququndan və ya valideyn himayəsindən məhrumolma haqqında məhkəmənin qərarının surəti;
-2.22. müharibə veteranlarına kommunal, nəqliyyat və digər xidmətlərə görə müavinətin təyin edilməsi üçün: [^37]
+2.22. müharibə veteranlarına kommunal, nəqliyyat və digər xidmətlərə görə müavinətin təyin edilməsi üçün: [^40]
 2.22.1. müharibə veteranı vəsiqəsinin surəti;
 2.22.2. əmək pensiyasına hüququnun olmaması barədə yaşayış yeri üzrə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbəsinin arayışı;
 2.23. şəhid ailəsinin üzvlərinə kommunal, nəqliyyat və digər xidmətlərə görə müavinətin təyin edilməsi üçün:
@@ -245,7 +251,7 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 2.28.2. şəhidin ölüm haqqında şəhadətnaməsinin surəti;
 2.28.3. təqaüd almaq hüququ olan ailə üzvləri barədə məlumat (şəxsin şəhidlə qohumluğunu təsdiq edən doğum, nikah və vəfat etmiş ailə üzvlərinin ölüm haqqında şəhadətnamələrinin surəti);
 2.28.4. şəhidin dul arvadının yeni nikaha daxil olub-olmaması barədə Azərbaycan Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbəsinin arayışı;
-2.28-1. Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adı verilmiş şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün: [^38]
+2.28-1. Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adı verilmiş şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün: [^41]
 2.28-1.1. Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adı ilə təltifolunma haqqında vəsiqənin və ya Azərbaycan Respublikası Prezidentinin müvafiq Sərəncamının surəti;
 2.29. Azərbaycan Respublikasının Milli Qəhrəmanı adı verilmiş şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:
 2.29.1. Azərbaycan Respublikasının Milli Qəhrəmanı adı ilə təltifolunma haqqında vəsiqənin və ya Azərbaycan Respublikası Prezidentinin müvafiq Fərmanının və ya Sərəncamının surəti;
@@ -263,9 +269,9 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 2.32.3. Əfqanıstanda Sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən itkin düşmüş və məhkəmə qaydasında ölmüş elan edilməsi barədə məhkəmənin qərarının surəti;
 2.32.4. təqaüd almaq hüququ olan ailə üzvləri barədə məlumat (şəxsin Əfqanıstanda Sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olmuş, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilmiş hərbi qulluqçu ilə qohumluğunu təsdiq edən doğum, nikah və vəfat etmiş ailə üzvlərinin ölüm haqqında şəhadətnamələrinin surəti);
 2.32.5. Əfqanıstanda Sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olmuş, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilmiş hərbi qulluqçunun dul arvadının yeni nikaha daxil olub-olmaması barədə Azərbaycan Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbəsinin arayışı.
-2.33. müharibə veteranlarına Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:[^39]
+2.33. müharibə veteranlarına Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:[^42]
 2.33.1. müharibə veteranı vəsiqəsinin surəti;
-2.34. əmək kitabçasında müvafiq qeydiyyat aparılan əsas iş yeri üzrə elmi müəssisə və təşkilatlarda və ya təhsil müəssisələrində azı 25 il çalışmış, elmi dərəcəsi olan, işləməyən, əmək pensiyası hüququ olan şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:[^40]
+2.34. əmək kitabçasında müvafiq qeydiyyat aparılan əsas iş yeri üzrə elmi müəssisə və təşkilatlarda və ya təhsil müəssisələrində azı 25 il çalışmış, elmi dərəcəsi olan, işləməyən, əmək pensiyası hüququ olan şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:[^43]
 2.34.1. əmək kitabçasının surəti;
 2.34.2. fəlsəfə doktoru və ya elmlər doktoru elmi dərəcələri barədə diplomların surəti.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
@@ -285,6 +291,7 @@ Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb oluna
 14. 16 mart 2021-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2021-ci il, № 60, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 289)
 15. 19 aprel 2021-ci il tarixli 101 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 aprel 2021-ci il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 404)
 16. 8 may 2021-ci il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2021-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 525)
+17. 28 sentyabr 2021-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 oktyabr 2021-ci il, № 210)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 fevral 2018-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adına və 1-ci hissəsinə “sənədlərin” sözündən sonra “və məlumatların” sözləri əlavə edilmişdir.
@@ -345,12 +352,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^29]: 15 iyul 2019-cu il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 1.4-cü bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.4-1-ci bənd əlavə edilmişdir.
 [^30]: 16 fevral 2018-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”na yeni məzmunda 1.5-ci bənd əlavə edilmişdir.
 [^31]: 16 fevral 2018-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2-ci hissəsində “sənədlər də” sözləri “sənədlər və məlumatlar da” sözləri ilə əvəz edilmişdir.
-[^32]: 8 oktyabr 2020-ci il tarixli 381 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.5-ci bəndinə “əlilliyə” sözündən əvvəl “18 yaşından yuxarı əlilliyi olan şəxslərə” sözləri əlavə edilmişdir.
-[^33]: 19 aprel 2021-ci il tarixli 101 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nın 7 nömrəli əlavəsi - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.8-ci və 2.11-ci bəndləri ləğv edilmişdir.
-[^34]: 8 oktyabr 2020-ci il tarixli 381 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.11-ci bəndində “qrup əlil olmuş” sözləri “dərəcə əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
-[^35]: 30 noyabr 2020-ci il tarixli 468 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.18.1-ci yarımbəndində “Azərbaycan Respublikası Səhiyyə Nazirliyinin Milli Elmi Tədqiqat” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin V.Y.Axundov adına Elmi-Tədqiqat” sözləri ilə əvəz edilmişdir.
-[^36]: 8 oktyabr 2020-ci il tarixli 381 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.19-cu bəndində (hər iki halda) “əmək xəsarəti” sözləri “istehsalatda bədbəxt hadisələr” sözləri ilə əvəz edilmişdir.
-[^37]: 29 may 2019-cu il tarixli 250 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nın 2.22-ci və 2.24-cü bəndlər ləğv edilmişdir.
-[^38]: 16 mart 2021-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”na yeni məzmunda 2.28-1-ci bənd əlavə edilmişdir.
-[^39]: 29 may 2019-cu il tarixli 250 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na yeni məzmunda 2.33-cü bənd əlavə edilmişdir.
-[^40]: 8 may 2021-ci il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.33.1-ci yarımbəndində nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.34-cü bənd əlavə edilmişdir.
+[^32]: 28 sentyabr 2021-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.1.1-ci yarımbənddə “3” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
+[^33]: 28 sentyabr 2021-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.3.1-ci yarımbənddə “3” rəqəmi “5” rəqəmi ilə, “tərbiyə etməsi” sözləri “böyütməsi” sözü ilə əvəz edilmişdir və həmin yarımbənddən “və ya sağlamlıq imkanları məhdud övladını” sözləri çıxarılmışdır.
+[^34]: 28 sentyabr 2021-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”na yeni məzmunda 2.3-1-ci və 2.3-2-ci bəndlər əlavə edilmişdir.
+[^35]: 8 oktyabr 2020-ci il tarixli 381 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.5-ci bəndinə “əlilliyə” sözündən əvvəl “18 yaşından yuxarı əlilliyi olan şəxslərə” sözləri əlavə edilmişdir.
+[^36]: 19 aprel 2021-ci il tarixli 101 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nın 7 nömrəli əlavəsi - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.8-ci və 2.11-ci bəndləri ləğv edilmişdir.
+[^37]: 8 oktyabr 2020-ci il tarixli 381 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.11-ci bəndində “qrup əlil olmuş” sözləri “dərəcə əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
+[^38]: 30 noyabr 2020-ci il tarixli 468 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.18.1-ci yarımbəndində “Azərbaycan Respublikası Səhiyyə Nazirliyinin Milli Elmi Tədqiqat” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin V.Y.Axundov adına Elmi-Tədqiqat” sözləri ilə əvəz edilmişdir.
+[^39]: 8 oktyabr 2020-ci il tarixli 381 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.19-cu bəndində (hər iki halda) “əmək xəsarəti” sözləri “istehsalatda bədbəxt hadisələr” sözləri ilə əvəz edilmişdir.
+[^40]: 29 may 2019-cu il tarixli 250 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nın 2.22-ci və 2.24-cü bəndlər ləğv edilmişdir.
+[^41]: 16 mart 2021-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”na yeni məzmunda 2.28-1-ci bənd əlavə edilmişdir.
+[^42]: 29 may 2019-cu il tarixli 250 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na yeni məzmunda 2.33-cü bənd əlavə edilmişdir.
+[^43]: 8 may 2021-ci il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.33.1-ci yarımbəndində nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.34-cü bənd əlavə edilmişdir.
