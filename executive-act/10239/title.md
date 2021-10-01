@@ -18,7 +18,7 @@ II. YOXLAMANIN APARILMASI
 2.1.3. Əməkdaşların nəzəri və peşə hazırlığı (qanunların, normativ hüquqi aktların, Ədliyyə Nazirliyinin kollegiya qərarlarının, əmr və göstərişlərinin əməkdaşlar tərəfindən öyrənilməsi və icra olunması vəziyyəti);
 2.1.4. Əvvəlki yoxlama ilə aşkara çıxarılmış nöqsanlar, onların təhlili və aradan qaldırılması üçün görülmüş tədbirlər;
 2.1.5. İlin yekununda ayrı-ayrı qeydiyyat əməliyyatlarının rəsmiləşdirilməsi sahəsindəki təcrübənin ümumiləşdirilməsi, bununla bağlı təkliflərin verilməsi, fəaliyyətində tətbiq edilməsi;[^2]
-2.1.6. Səhiyyə orqanları ilə əməkdaşlığın vəziyyəti;
+2.1.6. Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi ilə əməkdaşlığın vəziyyəti;[^3]
 2.1.7. İşin planlaşdırılması vəziyyəti (planda nəzərdə tutulan məsələlərin aktuallığı, icra vəziyyəti, görülmüş tədbirlər və sair);
 2.1.8. İş bölgüsünün aparılması, bu bölgünün iş həcminə uyğunluğu və ona riayət olunması;
 2.1.9. qeydiyyat şöbəsində, icra hakimiyyəti nümayəndəliyində vətəndaşların qəbulu işinin təşkili;
@@ -58,7 +58,9 @@ Naxçıvan Muxtar Respublikası ərazisində yoxlamanın nəticələri Naxçıva
 Qeyd: Qeydiyyat şöbəsi icra hakimiyyəti nümayəndəliyində vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı aparılarkən qanun pozuntusu və nöqsanlara yol verildiyini aşkar edərsə, tədbir görülməsi üçün bu barədə yerli İcra hakimiyyəti orqanına məlumat verməlidir. Göstərilən hallar mütəmadi baş verdikdə və ya ciddi nöqsanlar mövcud olduqda bu barədə müvafiq tədbirlərin görülməsi üçün Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsinə, Naxçıvan Muxtar Respublikası ərazisində Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinə məlumat verilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 iyun 2007-ci il tarixli 3323 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı (Azərbaycan Respublikasının Normativ Aktlarının Bülleteni, 2007-ci il, № 05-06)
+2. 30 sentyabr 2021-ci il tarixli 7-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109300007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2021-ci il)
 BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 iyun 2007-ci il tarixli 3323 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı ilə Qaydanın mətnində “Ədliyyə Nazirliyi yanında Notariat və VVA idarəsi” sözləri “Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsi” sözləri ilə, “Notariat və VVA idarəsi” sözləri “Qeydiyyat və notariat baş idarəsi” sözləri ilə, “VVADQ orqanı”, “VVADQ şöbəsi” sözləri isə ismin müvafiq hallarında “qeydiyyat şöbəsi” sözləri ilə əvəz edilmişdir.
 [^2]: 20 iyun 2007-ci il tarixli 3323 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı ilə 2.1.5-ci yarımbənddə “VVADQ əməliyyatlarının” sözləri “qeydiyyat əməliyyatlarının” sözləri ilə əvəz edilmişdir.
+[^3]: 30 sentyabr 2021-ci il tarixli 7-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202109300007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2021-ci il) ilə “Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı ilə bağlı fəaliyyətin yoxlanılması Qaydası”nın 2.1.6-cı yarımbənddə “Səhiyyə orqanları” sözləri “Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.

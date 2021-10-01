@@ -1,0 +1,17 @@
+AZƏRBAYCAN RESPUBLİKASININ ƏDLİYYƏ NAZİRLİYİ
+KOLLEGİYA QƏRARI
+№ 7-N
+Bakı şəhəri | 30 sentyabr 2021-ci il
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 2 iyun tarixli 11-T nömrəli əmri ilə təsdiq edilmiş “Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı ilə bağlı fəaliyyətin yoxlanılması Qaydası”nda dəyişiklik edilməsi barədə
+“Azərbaycan Respublikasının Meşə Məcəlləsində, Azərbaycan Respublikasının Əmək Məcəlləsində, Azərbaycan Respublikasının Ailə Məcəlləsində, Azərbaycan Respublikasının Cinayət Məcəlləsində, Azərbaycan Respublikasının Vergi Məcəlləsində, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2021-ci il 23 aprel tarixli 301-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Cinayət Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 8 fevral tarixli 278 nömrəli, “Azərbaycan Respublikasının Ailə Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 6 mart tarixli 297 nömrəli, “Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi barədə” 2000-ci il 25 avqust tarixli 387 nömrəli, “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” 2016-cı il 15 fevral tarixli 795 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 12 iyun tarixli 1350 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 24 iyun tarixli 368s nömrəli Sərəncamının 4-cü hissəsinin icrasının təmin edilməsi məqsədilə Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 391 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”nin 19-cu bəndini rəhbər tutaraq Kollegiya
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 2 iyun tarixli 11-T nömrəli əmri ilə təsdiq edilmiş “Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı ilə bağlı fəaliyyətin yoxlanılması Qaydası”nda dəyişiklik təsdiq edilsin (əlavə olunur).
+2. Bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A.Əliyev).
+3. Qərar aidiyyəti ədliyyə orqanlarına göndərilsin (E.Qasımov).
+Azərbaycan Respublikasının
+ədliyyə naziri
+I dərəcəli dövlət ədliyyə
+müşaviri | Fikrət Məmmədov
+ | Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının “30” sentyabr 2021-ci il tarixli “7-N” nömrəli qərarı ilə təsdiq edilmişdir
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 2 iyun tarixli 11-T nömrəli əmri ilə təsdiq edilmiş “Vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı ilə bağlı fəaliyyətin yoxlanılması Qaydası”nda edilmiş dəyişiklik:
+1. 2.1.6-cı yarımbənddə “Səhiyyə orqanları” sözləri “Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri ilə əvəz edilsin.
