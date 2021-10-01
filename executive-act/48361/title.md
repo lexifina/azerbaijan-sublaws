@@ -1,0 +1,20 @@
+AZƏRBAYCAN RESPUBLİKASININ ƏDLİYYƏ NAZİRLİYİ
+KOLLEGİYA QƏRARI
+№ 8-N
+Bakı şəhəri | 30 sentyabr 2021-ci il
+Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının “Fərdi elektron pəncərə” elektron məlumat sistemindən istifadə qaydaları barədə inzibati reqlament”in və “Fərdi elektron pəncərə” elektron məlumat sisteminə daxil ediləcək məlumatların və məlumatları təqdim etməli olan qurumların siyahısı”nın təsdiq edilməsi barədə” 2014-cü il 30 may tarixli 2-N nömrəli qərarında dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” 2000-ci il 30 avqust tarixli 393 nömrəli və “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 20 oktyabr tarixli 1384-IVQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” 2015-ci il 7 dekabr tarixli 700 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 27 aprel tarixli 268s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 391 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”nin 19-cu bəndini rəhbər tutaraq Kollegiya
+QƏRARA ALIR:
+1. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2014-cü il 30 may tarixli 2-N nömrəli qərarı ilə təsdiq edilmiş “Fərdi elektron pəncərə” elektron məlumat sistemindən istifadə qaydaları barədə inzibati reqlament”də və “Fərdi elektron pəncərə” elektron məlumat sisteminə daxil ediləcək məlumatların və məlumatları təqdim etməli olan qurumların siyahısı”nda dəyişiklik təsdiq edilsin (əlavə olunur).
+2. Bu qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A.Əliyev).
+3. Qərar aidiyyəti ədliyyə orqanlarına göndərilsin (E.Qasımov).
+Azərbaycan Respublikasının
+ədliyyə naziri
+I dərəcəli dövlət ədliyyə
+müşaviri | Fikrət Məmmədov
+ | Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının “30” sentyabr 2021-ci il tarixli “8-N” nömrəli qərarı ilə təsdiq edilmişdir
+Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2014-cü il 30 may tarixli 2-N nömrəli qərarı ilə təsdiq edilmiş “Fərdi elektron pəncərə” elektron məlumat sistemindən istifadə qaydaları barədə inzibati reqlament”də və “Fərdi elektron pəncərə” elektron məlumat sisteminə daxil ediləcək məlumatların və məlumatları təqdim etməli olan qurumların siyahısı”nda edilmiş dəyişikliklər:
+1. “Fərdi elektron pəncərə” elektron məlumat sistemindən istifadə qaydaları barədə inzibati reqlament”in 1.5-ci bəndində “Azərbaycan Respublikasının Vergilər Nazirliyi” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə, “Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyin yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilsin.
+2. “Fərdi elektron pəncərə” elektron məlumat sisteminə daxil ediləcək məlumatların və məlumatları təqdim etməli olan qurumların Siyahısı” üzrə:
+2.1. 3-cü hissənin birinci abzasında “Azərbaycan Respublikasının Vergilər Nazirliyi” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilsin;
+2.2. 9-cu hissənin birinci abzasında “Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilsin.
