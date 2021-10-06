@@ -1,0 +1,31 @@
+Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində xidmət göstərən dövlət orqanlarının fəaliyyətinin təşkilinə dair Əlaqələndirmə Komissiyasının yaradılması barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərinin yaradılması və fəaliyyətinin təşkili haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 25 iyun tarixli 1380 nömrəli Fərmanının 8.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində xidmət göstərən dövlət orqanlarının (qurumlarının) fəaliyyətinin təşkilinə dair aşağıdakı tərkibdə Əlaqələndirmə Komissiyası yaradılsın:
+Komissiyanın sədri
+Azərbaycan Respublikasının əmək və əhalinin sosial müdafiəsi naziri
+Komissiyanın üzvləri:
+Azərbaycan Respublikası müdafiə nazirinin müavini
+Azərbaycan Respublikası səhiyyə nazirinin müavini
+Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müavini
+Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti rəisinin birinci müavini
+İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini
+Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin İdarə Heyəti sədrinin birinci müavini
+Bakı Şəhər İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Nərimanov Rayon İcra Hakimiyyəti başçısının birinci müavini
+Bakı şəhəri Pirallahı Rayon İcra Hakimiyyəti başçısının birinci müavini
+Bakı şəhəri Nizami Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Suraxanı Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Qaradağ Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Xətai Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Səbail Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Binəqədi Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Xəzər Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Nəsimi Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Sabunçu Rayon İcra Hakimiyyəti başçısının müavini
+Bakı şəhəri Yasamal Rayon İcra Hakimiyyəti başçısının müavini.
+2. Komissiyaya tapşırılsın ki, vahid əlaqələndirmə mərkəzlərində xidmət göstərən dövlət orqanlarının (qurumlarının) fəaliyyətinin əlaqələndirilməsini həyata keçirsin.
+Əli ƏSƏDOV,
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 2 oktyabr 2021-ci il
+№ 289
