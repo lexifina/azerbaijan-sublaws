@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində “Dördüncü Sənaye İnqilabının Təhlili və Koordinasiya Mərkəzi” publik hüquqi şəxs yaradılsın.
 2. Müəyyən edilsin ki:
 2.1. Dördüncü Sənaye İnqilabının Təhlili və Koordinasiya Mərkəzi (bundan sonra – Mərkəz) Azərbaycan Respublikası ilə Dördüncü Sənaye İnqilabı sahəsində fəaliyyət göstərən beynəlxalq təşkilatlarla əməkdaşlığı və bu sahədə əlaqələndirməni, habelə rəqəmsal iqtisadiyyat üzrə çağırışların, təşəbbüslərin, strategiyaların və layihələrin təhlilini və koordinasiyasını həyata keçirən publik hüquqi şəxsdir;
-2.2. Mərkəzin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək məqsədilə 3 (üç) üzvdən ibarət Müşahidə Şurası yaradılır;
+2.2. Mərkəzin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək məqsədilə 5 (beş) üzvdən ibarət Müşahidə Şurası yaradılır;[^1]
 2.3. Mərkəzin fəaliyyətinə cari rəhbərliyi İcraçı direktor həyata keçirir.
 3. Mərkəzdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 3.1. Azərbaycan Respublikasının Prezidentinə:
@@ -25,3 +25,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 yanvar 2021-ci il
 № 1245
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 oktyabr 2021-ci il tarixli 1454 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 6 oktyabr 2021-ci il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, №10, maddə 1097)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 oktyabr 2021-ci il tarixli 1454 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndində “3 (üç)” sözləri “5 (beş)” sözləri ilə əvəz edilmişdir.
