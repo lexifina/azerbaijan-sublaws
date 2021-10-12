@@ -1,0 +1,42 @@
+Sahibkarlığın inkişafına dövlət dəstəyi sahəsində idarəetmənin təkmilləşdirilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, iqtisadiyyatın qeyri-neft sektoruna investisiya qoyuluşunun təşviqi, sahibkarlığın inkişafına dövlət dəstəyi sahəsində idarəetmə sisteminin optimallaşdırılması və səmərəliliyinin yüksəldilməsi, əlaqələndirmənin gücləndirilməsi, bu sahədə şəffaflığın və sahibkar məmnunluğunun daha da artırılması məqsədilə qərara alıram:
+1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyindəki “Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu” publik hüquqi şəxsin və “Azərbaycan İnvestisiya Şirkəti” Açıq Səhmdar Cəmiyyətinin birləşmə formasında yenidən təşkili yolu ilə Azərbaycan Respublikası İqtisadiyyat Nazirliyinin (bundan sonra – Nazirlik) tabeliyində “Azərbaycan Biznesinin İnkişafı Fondu” (bundan sonra – Fond) publik hüquqi şəxs yaradılsın.
+2. Fond Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun və “Azərbaycan İnvestisiya Şirkəti” Açıq Səhmdar Cəmiyyətinin hüquqi varisidir, onların hüquq və öhdəlikləri, habelə əmlakı Fonda keçir.
+3. Müəyyən edilsin ki:
+3.1. Fond iqtisadiyyatın qeyri-neft sahələrinin inkişafını dəstəkləyən, bu sahədə fəaliyyətin stimullaşdırılmasını təmin edən, habelə sahibkarlığın inkişafına maliyyə dəstəyi göstərən publik hüquqi şəxsdir;
+3.2. Fondun fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün 9 (doqquz) üzvdən ibarət Müşahidə Şurası yaradılır;
+3.3. Müşahidə Şurasının 5 (beş) üzvünü Nazirlik, 4 (dörd) üzvünü isə aşağıdakı dövlət qurumları (hər qurumdan bir nəfər olmaqla) təyin edirlər:
+3.3.1. Azərbaycan Respublikasının Mərkəzi Bankı;
+3.3.2. Azərbaycan Respublikasının Maliyyə Nazirliyi;
+3.3.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi;
+3.3.4. Azərbaycan Respublikasının Dövlət Turizm Agentliyi;
+3.4. Müşahidə Şurasının sədri Azərbaycan Respublikasının iqtisadiyyat naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilir;
+3.5. Fondun fəaliyyətinə cari rəhbərliyi 5 (beş) üzvdən ibarət İdarə Heyəti həyata keçirir. İdarə Heyətinin üzvlərini, o cümlədən sədrini Azərbaycan Respublikasının iqtisadiyyat naziri vəzifəyə təyin və vəzifədən azad edir.
+4. Fondda təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
+4.1. Azərbaycan Respublikasının Prezidentinə:
+4.1.1. Fondun nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi, onların dəyişdirilməsi;
+4.1.2. Fondun idarəetmə orqanlarının yaradılması;
+4.1.3. Fondun yenidən təşkili və ləğvi;
+4.2. Nazirliyə:
+4.2.1. bu Fərmanın 4.1-ci bəndində qeyd edilənlər istisna olunmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
+5. Azərbaycan Respublikasının Nazirlər Kabineti:
+5.1. üç ay müddətində:
+5.1.1. Nazirliyin təklifləri əsasında Fondun yaradılması ilə əlaqədar, habelə ləğvetmə prosesində olan müvəkkil kredit təşkilatları vasitəsilə Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu tərəfindən sahibkarlıq subyektlərinə verilmiş güzəştli kreditlərin geri qaytarılması, mövcud kreditlərin sağlamlaşdırılması və yenidən dövriyyəyə daxil edilməsi, eləcə də qeyri-işlək (toksik) aktivlərin idarəolunması məsələlərinin tənzimlənməsinə dair təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+5.1.2. Fondun nizamnaməsinin layihəsini, habelə nizamnamə fondunun miqdarı barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+5.1.3. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+5.1.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+5.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının, habelə normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
+5.3. Fond “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı gündən bir ay müddətində Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun və “Azərbaycan İnvestisiya Şirkəti” Açıq Səhmdar Cəmiyyətinin balansında olan dövlət əmlakının Fondun balansına verilməsi ilə bağlı tədbirlər görsün;
+5.4. bu Fərmandan irəli gələn digər məsələləri həll etsin.
+6. Aidiyyəti dövlət orqanları bu Fərmanın 3.3-cü bəndinə əsasən Fondun Müşahidə Şurası üzvlərinin təyin olunmasını bir ay müddətində təmin etsinlər.
+7. Azərbaycan Respublikasının Mərkəzi Bankına tövsiyə edilsin ki, bu Fərmanın 3.3-cü bəndinə əsasən Fondun Müşahidə Şurası üzvünün təyin olunmasını bir ay müddətində təmin etsin.
+8. Fond “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı günədək Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondu və “Azərbaycan İnvestisiya Şirkəti” Açıq Səhmdar Cəmiyyəti fəaliyyətini davam etdirsinlər.
+9. Nazirlik:
+9.1. Fondun dövlət qeydiyyatına alınması üçün onun nizamnaməsi təsdiq edildikdən sonra 3 (üç) gün müddətində “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada tədbirlər görsün;
+9.2. dövlət qeydiyyatına alındığı gündən Fondun fəaliyyətinin təşkili üçün maddi-texniki təminat məsələlərini bir ay müddətində həll etsin;
+9.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 11 oktyabr 2021-ci il
+№1461
