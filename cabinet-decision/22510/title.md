@@ -108,6 +108,12 @@ Lokal şəbəkələrə xidmət üzrə texnik
 Telekommunikasiyada kompyuter texnikasının istismarı üzrə operator
 Veb-dizayner
 Kompyuter operatoru
+Qrafik dizayner
+Kompüter şəbəkə inzibatçısı
+İnformasiya texnologiyaları üzrə texniki dəstək mütəxəssisi
+030220 | Kosmetologiya | Kosmetoloq, texnik
+Kosmesevt
+Masajist[^3]
 III. “KƏND TƏSƏRRÜFATI, BALIQ VƏ MEŞƏ TƏSƏRRÜFATI” PEŞƏ İSTİQAMƏTİ ÜZRƏ
 030301 | Bitkiçilik | Üzüm ustası
 Tərəvəz ustası
@@ -196,6 +202,7 @@ Kağızhazırlayan (kartonhazırlayan) maşınların maşinisti (torçu)
 Prespat maşinisti (torçu)
 Kağızhazırlayan (kartonhazırlayan) maşınların presçisi
 Kağızhazırlayan (kartonhazırlayan) maşınların quruducusu
+Mebel ustası[^4]
 IV. “ENERGETİKA, ELEKTROTEXNİKA, CİHAZQAYIRMA VƏ OPTİK TEXNİKA, RADİOTEXNİKA, RABİTƏ VƏ İNFORMASİYA TEXNOLOGİYALARI” PEŞƏ İSTİQAMƏTİ ÜZRƏ
 030401 | Qazanxana maşın və avadanlıqlarına xidmət | Qazanxana maşinisti
 Qazanxana avadanlıqlarına baxan maşinist
@@ -446,6 +453,7 @@ Dizel mühərriklərində yanacaq aparatlarının çilingəri
 Avtomobil təmiri üzrə tənəkəçi-qaynaqçı
 Avtomobil üzrə elektrik
 Avtomobil sürücüsü
+Avtomobil diaqnostikası və təmiri ustası[^5]
 030625 | Avtomotonəqliyyat vasitələrinin texniki vəziyyəti | Avtomobil mühərriklərinin yığıcısı
 Avtomotonəqliyyat vasitələrinin texniki vəziyyətinin yoxlayıcısı
 030626 | Yolbasan maşınına xidmət | Hamar vallı özügedən yolbasan maşinisti
@@ -633,6 +641,7 @@ Marqarin istehsalı xəttinin operatoru
 Yağ özüllərinin tamperasiyaçısı
 030812 | Yeyinti məhsulları istehsalı avadanlıqları | Yeyinti məhsulları istehsalı avadanlıqlarının sazlayıcısı
 Tomat və tərəvəz konservləri hazırlayan usta
+Üzümçülük və şərab ustası[^6]
 030813 | Toxuculuq istehsalı | Keyfiyyət yoxlayıcısı
 Zərif darama avadanlığının operatoru
 Eşmə avadanlığının operatoru
@@ -715,6 +724,7 @@ Betonqarışdıran qurğuların motorçusu
 030913 | İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları | Sanitar-texniki sistemlərin hissə və qovşaqlarının hazırlanması üzrə çilingər
 Ventilyasiya, havanın kondisiyalaşması, pnevmonəqliyyat və aspirasiya sistemlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər və quraşdırıcı
 Texnoloji boru kəmərlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər
+İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı[^7]
 030914 | Büzücü və divar materiallarının istehsalında texniki avadanlıqlara xidmət | Tikinti məmulatlarının istehsalında avadanlıqların idarəetmə pultunun operatoru
 030915 | Daş emalı | Daşyonan
 Daş mişarçısı
@@ -734,12 +744,18 @@ Yol maşın və mexanizmlərinin təmiri çilingəri
 Yol montyoru
 Yolun və süni qurğuların cari təmiri və saxlanması üzrə briqadir
 Qeydlər:
-1. Tabeliyindən asılı olmayaraq, peşə təhsili sahəsi üzrə kadr hazırlığı Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən təsdiq edilmiş peşə və ixtisaslar üzrə nümunəvi təhsil proqramları (kurikulumlar) əsasında həyata keçirilir.[^3]
+1. Tabeliyindən asılı olmayaraq, peşə təhsili sahəsi üzrə kadr hazırlığı Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən təsdiq edilmiş peşə və ixtisaslar üzrə nümunəvi təhsil proqramları (kurikulumlar) əsasında həyata keçirilir.[^8]
 2. Adları bu Təsnifata daxil olmayan peşə və ixtisaslar üzrə kadr hazırlanması müəssisə və təşkilatların (işəgötürənlərin) sifarişi əsasında Azərbaycan Respublikası Təhsil Nazirliyinin razılığı ilə müvafiq qaydada həyata keçirilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 dekabr 2018-ci il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №12, II kitab, maddə 2740)
+2. 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 oktyabr 2021-ci il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1179)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın adında və 1-ci hissəsində “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
 [^2]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İlk peşə-ixtisas təhsili üzrə ixtisasların Təsnifatı”n adında “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
-[^3]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İlk peşə-ixtisas təhsili üzrə ixtisasların Təsnifatı”nda “Qeydlər”in 1-ci hissəsində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+[^3]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “II. “İqtisadiyyat, xidmət, avtomatika və idarəetmə” peşə istiqaməti üzrə” hissəsinin “030219 İnformasiya-kommunikasiya texnologiyası və hesablama texnikasının təmiri və servis xidməti” ixtisas qrupuna “Kompüter operatoru” ixtisasından sonra “Qrafik dizayner”, “Kompüter şəbəkə inzibatçısı”, “İnformasiya texnologiyaları üzrə texniki dəstək mütəxəssisi” ixtisasları və həmin ixtisas qrupundan sonra yeni məzmunda “030220 Kosmetologiya” ixtisas qrupu əlavə edilmişdir.
+[^4]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “III. “Kənd təsərrüfatı, balıq və meşə təsərrüfatı” peşə istiqaməti üzrə” hissəsinin “030321 Ağac emalı qurğuları, mebel sənayesi, ağac məmulatları və yarımfabrikatların hazırlanması” ixtisas qrupuna “Kağızhazırlayan (kartonhazırlayan) maşınların quruducusu” ixtisasından sonra “Mebel ustası” ixtisası əlavə edilmişdir.
+[^5]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VI. “Aviasiya, kosmik raket, dəniz texnikası və nəqliyyat vasitələri” peşə istiqaməti üzrə” hissəsinin “030624 Avtomobillərin təmiri - sürücülük” ixtisas qrupuna “Avtomobil sürücüsü” ixtisasından sonra “Avtomobil diaqnostikası və təmiri ustası” ixtisası əlavə edilmişdir.
+[^6]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030812 Yeyinti məhsulları istehsalı avadanlıqları” ixtisas qrupuna “Tomat və tərəvəz konservləri hazırlayan usta” ixtisasından sonra “Üzümçülük və şərab ustası” ixtisası əlavə edilmişdir.
+[^7]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030913 İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları” ixtisas qrupuna “Texnoloji boru kəmərlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər” ixtisasından sonra “İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı” ixtisası əlavə edilmişdir.
+[^8]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İlk peşə-ixtisas təhsili üzrə ixtisasların Təsnifatı”nda “Qeydlər”in 1-ci hissəsində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
