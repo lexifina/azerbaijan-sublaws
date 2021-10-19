@@ -229,17 +229,17 @@ Azərbaycan Respublikası Nazirlər
 Kabinetinin 1992-ci il 3 mart
 tarixli 122 nömrəli qərarına
 7 nömrəli əlavə[^9]
-Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları
-İqtisadi rayonlar | Ekoloji vəziyyət əmsalı, K1 | Atmosfer havasının ekoloji əhəmiyyət əmsalı, K2
+Azərbaycan Respublikasının ərazisində ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları[^10]
+Azərbaycan Respublikasının ərazisi üzrə:[^11] | Ekoloji vəziyyət əmsalı, K1 | Atmosfer havasının ekoloji əhəmiyyət əmsalı, K2
 1. Bakı şəhərinin rayonları:
-Xətai, Nizami, Nərimanov, Səbayıl, Nəsimi, Yasamal | 5 | 1
-Əzizbəyov, Binəqədi, Sabunçu, Suraxanı, Qaradağ | 3 | 1
+Xətai, Nizami, Nərimanov, Səbail, Nəsimi, Yasamal[^12] | 5 | 1
+Xəzər, Pirallahı, Binəqədi, Sabunçu, Suraxanı, Qaradağ | 3 | 1
 2. Sumqayıt şəhəri | 5 | 1
 3. Gəncə şəhəri | 3 | 1
 4. Mingəçevir şəhəri | 3 | 1
-5. Şirvan şəhəri[^10] | 4 | 1
-6. Meşəlik və kurort zonasına aid rayonlar: Astara, Ağdərə, Balakən, Cəbrayıl, Daşkəsən, Zaqatala, Zəngilan, İsmayıllı, Gədəbəy, Kəlbəcər, Qaz, Qubadlı, Quba, Qusar, Qəbələ, Laçın, Lənkəran, Lerik, Masallı, Oğuz, Samux, Xaçmaz, Göygöl, Xocavənd, Xocalı, Şamaxı, Şuşa, Şəki, Yardımlı[^11] | 1 | 3
-7. Qalan bütün rayonlar | 1 | 1
+5. Şirvan şəhəri[^13] | 4 | 1
+6. Meşəlik və kurort zonasına aid rayonlar: Astara, Ağdərə, Balakən, Cəbrayıl, Daşkəsən, Zaqatala, Zəngilan, İsmayıllı, Gədəbəy, Kəlbəcər, Qaz, Qubadlı, Quba, Qusar, Qəbələ, Laçın, Lənkəran, Lerik, Masallı, Oğuz, Samux, Xaçmaz, Göygöl, Xocavənd, Xocalı, Şamaxı, Şuşa, Şəki, Yardımlı[^14] | 1 | 3
+7. Qalan bütün rayonlar və şəhərlər[^15] | 1 | 1
 8. Xəzər dənizinin akvatoriyası | 1 | 3
 İşlər müdirinin müavini İ.Hacıyev
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
@@ -249,6 +249,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 4. 7 mart 2002-ci il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, №3, maddə 144)
 5. 9 iyun 2008-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 584)
 6. 10 iyun 2008-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 586)
+7. 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 19 oktyabr 2021-ci il, № 225, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1180)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 3 fevral 1995-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12-ci bəndinin üçüncü yarımbəndindən «və meşə ehtiyatlarından» sözləri çıxarılmışdır və həmin bənd yeni yarımbəndlə tamamlanmışdır.
@@ -282,5 +283,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Respublikanın qalan rayonları | 1
     Kurort və meşə zonalarının yerləşdiyi rayonlar (Astara, Balakən, Cəlilabad, Zaqatala, Zəngilan, İsmayıllı, Qusar, Qax, Quba, Qəbələ, Lənkəran, Lerik, Masallı, Oğuz, Xaçmaz, Xanlar, Şuşa, Şəki, Yardımlı) üçün ərazilərin ekoloji əhəmiyyəti əmsalı 3 götürülür.
     İşlər müdirinin müavini İ.Hacıyev
-[^10]: 10 iyun 2008-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları»ndakı cədvəlin 5-ci bəndinin «İqtisadi rayonlar» sütununda «Əli-Bayramlı» sözləri «Şirvan» sözü ilə əvəz edilmişdir.
-[^11]: 9 iyun 2008-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları» cədvəlinin 6-cı bəndinin «İqtisadi rayonlar» sütununda «Xanlar» sözü «Göygöl» sözü ilə əvəz edilmişdir.
+[^10]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın adında “Azərbaycanın iqtisadi rayonlarında” sözləri “Azərbaycan Respublikasının ərazisində” sözləri ilə əvəz edilmişdir.
+[^11]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin “İqtisadi rayonlar” sütununda “İqtisadi rayonlar” sözləri “Azərbaycan Respublikasının ərazisi üzrə:” sözləri ilə əvəz edilmişdir.
+[^12]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin 1-ci bənddə “Səbayel” sözü “Səbail” sözü ilə, “Əzizbəyov” sözü “Xəzər, Pirallahı” sözləri ilə əvəz edilmişdir.
+[^13]: 10 iyun 2008-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları»ndakı cədvəlin 5-ci bəndinin «İqtisadi rayonlar» sütununda «Əli-Bayramlı» sözləri «Şirvan» sözü ilə əvəz edilmişdir.
+[^14]: 9 iyun 2008-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları» cədvəlinin 6-cı bəndinin «İqtisadi rayonlar» sütununda «Xanlar» sözü «Göygöl» sözü ilə əvəz edilmişdir.
+[^15]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin 17-ci bəndə “rayonlar” sözündən sonra “və şəhərlər” sözləri əlavə edilmişdir.

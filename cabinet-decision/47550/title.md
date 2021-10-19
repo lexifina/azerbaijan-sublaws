@@ -864,9 +864,14 @@ Sıra №-si | Respublikanın, bölgələrin adları | Təyin olunmuş qış vax
 başlanğıc | son
 1 | 2 | 3 | 4 | 5
 1. | Naxçıvan Muxtar Respublikası | 20.XII | 25.II | 0,8
-2. | Yuxarı Qarabağ | 20.XII | 25.II | 0,8
+2. | Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları[^1] | 20.XII | 25.II | 0,8
 3. | Daşkəsən və Kəlbəcər rayonları | 1.XII | 20.III | 1,3
 4. | Gədəbəy və Quba rayonları | 15.XII | 10.III | 1
 5. | Qusar rayonu | 25.XII | 1.III | 0,8
 6. | Laçın, Qəbələ və Şamaxı rayonları | 1.I | 10.II | 0,5
 7. | Qazax, Oğuz və Şəmkir rayonları | 5.I | 25.I | 0,2
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 19 oktyabr 2021-ci il, № 225, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1180)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti-quraşdırma işlərinin qış vaxtında yerinə yetirilməsi ilə əlaqədar olan əlavə xərclərin smeta normaları toplusu”nun 4 nömrəli cədvəlinin 2-ci hissəsinin “Respublikanın, bölgələrin adları” sütununda “Yuxarı Qarabağ” sözləri “Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları” sözləri ilə əvəz edilmişdir.
