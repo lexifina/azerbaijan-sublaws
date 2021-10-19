@@ -17,14 +17,14 @@ QƏRARA ALIR:
 Sədr Arif Vəliyev
 / “Təsdiq edilmişdir” / Azərbaycan Respublikasının / Dövlət Statistika Komitəsi / Qərar № 123/11 / 5 noyabr 2013-cü il / Sədr / ___________________ / Arif Vəliyev / 29-kt №-li forma İllik
 R Ə S M İ S T A T İ S T İ K A H E S A B A T I Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında
- | Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
-Hesabat təqdim edən müəssisənin:
-adı ______________________________________________ | Əkin sahəsi, təbii biçənəyi və çoxillik əkmələri olan bütün kənd təsərrüfatı müəssisələri (onların filial və nümayəndəlikləri) hesabatı dekabrın 5-nə kimi yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron formada www.stat.gov.az internet səhifəsində real-vaxt rejimində təqdim edilməlidirlər. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifəmiz: www.stat.gov.az
-ünvanı __________________________________________ rayonun (şəhərin) adı və kodu __________________________________________________
+ | “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir[^1]
+Hesabat təqdim edən statistik vahidin:
+adı ______________________________________________ | Hesabat kənd təsərrüfatı müəssisələri (onların filial və nümayəndəlikləri) tərəfindən dekabr ayının 15-dək elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə bilərsiniz. Elektron poçt ünvanı: hesabat@stat.gov.az Veb səhifəmiz: www.stat.gov.az
+inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı __________________________________________________ rayonun (şəhərin) adı və kodu __________________________________________________
 kəndin (küçənin) adı və kodu
-İdarə sənədlərinin təsnifatı üzrə formanın kodu | Müəssisənin identifikasiya (statistik) kodu | VÖEN
+Hesabat formasının kodu | Statistik vahidin identifikasiya (statistik) kodu | VÖEN
 03105189
-201 ___ il üçün
+20 ___ il üçün
 I. Kənd təsərrüfatı bitkiləri
 Kənd təsərrüfatı bitkilərinin adı | Sət-rin №-si | MNT kodu | Bütün suvarılan və suvarılmayan torpaq sahələrində (0010)
 Dürüstləş- dirilmiş əkin sahəsi, hektar | Ümumi yığım sahəsi, hektar | Məhsulun faktiki yığımı, sentner | Cərgəarası və təkrar əkindən məhsul, sentner
@@ -36,32 +36,34 @@ Yazlıq əkinlərin səpininin axırına payızlıqların salamat qalmış sahə
 Payızlıq buğda | 04 | 01.11.11.10; 12.10;.12.20
 Payızlıq çovdar | 05 | 01.11.32.10-12
 Payızlıq arpa | 06 | 01.11.31.10-12
-Yazlıq buğda | 07 | 01.11.11.20;12.30; 12.40;.12.50
+Yazlıq buğda | 07 | 01.11.11.20;12.30; 12.40;12.90[^2]
 Yazlıq çovdar | 08 | 01.11.32.20-22
 Yazlıq arpa | 09 | 01.11.31.20-22
-Vələmir | 10 | 01.11.33.10-12
+Vələmir | 10 | 01.11.33.10; 33.20
 Pərinc | 11 | 01.11.12.60-62
 Tam yetişmiş qarğıdalı dən üçün | 12 | 01.11.20
-Qarabaşaq | 13 | 01.11.41.10
-Darı | 14 | 01.11.42.10-12
-Çəltik | 15 | 01.12.10.10-12
-Sorqo dən üçün (hind darısı) | 16 | 01.11.49.00
-Noxud (nut) | 17 | 01.11.62.30;75.10
-Lobya | 18 | 01.11.61.10;71.10
-Mərci | 19 | 01.11.62.20; 74.10
-Lərgə | 20 | 01.11.62.30
-Maş | 21 | 01.11.72.10-12
-Yemlik paxla dən üçün | 22 | 01.11.61.20
+Qarabaşaq | 13 | 01.19.39.10-12
+Darı | 14 | 01.11.42.10; 42.20
+Çəltik | 15 | 01.12.10.10; 10.20
+Sorqo dən üçün (hind darısı) | 16 | 01.11.41.10; 41.20
+Noxud (nut) | 17 | 01.11.75.10; 75.20
+Lobya | 18 | 01.11.71.10; 71.20
+Mərci | 19 | 01.11.74.10; 74.20
+Lərgə | 20 | 01.11.79.10; 79.20
+Maş | 21 | 01.11.72.10; 72.20
+Yemlik paxla dən üçün | 22 | 01.11.79.10; 79.20
 Sair paxlalılar | 23
 Dənli və dənli paxlalıların cəmi (04-23 sətirlərin cəmi) | 24
 Payızlıq və yazlıq buğdanın ümumi miqdarından (04+07):
-Bərk buğda 1) | 24.1 | 01.11.11.10-22
-Yumşaq buğda | 24.2 | 01.11.12.10-42
-ondan, qüvvəli yumşaq buğda | 24.3 | 01.11.12.10-42
+Bərk buğda1) | 24.1 | 01.11.11
+ondan ərzaqlıq bərk buğda | 24.1.1 | 01.11.11.11; 11.21 | x | x |  |  | x
+Yumşaq buğda | 24.2 | 01.11.12
+ondan: qüvvəli yumşaq buğda | 24.2.1 | 01.11.12.10-13; 12.40-43
+ərzaqlıq yumşaq buğda | 24.2.2 | 01.11.12.11; 12.21; 12.31; 12.41 | x | x |  |  | x
 2. Texniki bitkilər
 Pambıq – cəmi | 25 | 01.16.11 |  |  | x | 1) | x
 Şəkər çuğunduru (sənaye emalı üçün) | 26 | 01.13.71.00; 01.13.72.10-20 |  |  |  | 1)
-Anac şəkər çuğunduru | 27 | 01.13.60.10-13 |  |  |  | x | x
+Anac şəkər çuğunduru | 27 | 01.13.72.21 |  |  |  | x | x
 Tütün | 28 | 01.15.10.10 |  |  | x | 1) | x
 Dən üçün günəbaxan | 29 | 01.11.95.00
 Dərman bitkiləri | 30 | 01.28.30.20 |  | x | x | x | x
@@ -81,7 +83,7 @@ xörək çuğunduru | 42 | 01.13.41.20 |  |  |  | x
 yerkökü | 43 | 01.13.41.10 |  |  |  | x
 baş soğan | 44 | 01.13.43.11 |  |  |  | x
 sarımsaq | 45 | 01.13.42 |  |  |  | x
-göy noxud | 46 | 01.11.62.10 |  |  |  | x
+göy noxud | 46 | 01.11.62.00 |  |  |  | x
 sair tərəvəz bitkiləri-cəmi | 47 |  |  |  |  | x
 ondan: qabaq | 48 | 01.13.39.10-11 |  |  |  | x
 badımcan | 49 | 01.13.33.00 |  |  |  | x
@@ -92,9 +94,9 @@ turp | 52 | 01.13.41.40-42 |  |  |  | x
 Birillik tərəvəz bitkilərinin toxumluqları | 54 | 01.13.60.11 |  |  |  | x | x
 Köçürülmüş ikiillik bitkilərin toxumluqları | 55 | 01.13.60.12 |  |  |  | x | x
 Arpacıq soğan | 56 | 01.13.43.12 |  |  |  | x
-Ərzaq üçün bostan bitkiləri-cəmi | 57 | 01.13.21.10; 20 |  |  |  | x
-o cümlədən, qarpız | 58 | 01.13.21.10 |  |  |  | x
-yemiş | 59 | 01.13.21.20 |  |  |  | x
+Ərzaq üçün bostan bitkiləri-cəmi | 57 | 01.13.21.00; 29.10 |  |  |  | x
+o cümlədən, qarpız | 58 | 01.13.21.00 |  |  |  | x
+yemiş | 59 | 01.13.29.10 |  |  |  | x
 Toxumluq bostan bitkiləri | 60 | 01.13.60.20; 40 |  |  |  | x
 Kartof, tərəvəz və bostan bitkilərinin cəmi (sət.36+37+53+54+55+56+57+60) | 61 | 01.13.1-5 |  | x | x | x | x
 Örtülü torpaq sahələrindən tərəvəz yığılmışdır-cəmi | 62 | 01.13.1; 3; 4 | 2) | x |  | x | x
@@ -170,11 +172,11 @@ Nar | 115 | 01.22.19.11
 Xurma | 116 | 01.22.13.00
 Əncir | 117 | 01.22.14.00
 Zeytun | 118 | 01.26.11.00; 12.00
-İnnab | 119 | 01.22.19.10
-İydə | 120 | 01.22.19.10
+İnnab | 119 | 01.22.19.90[^3]
+İydə | 120 | 01.22.19.90
 Zoğal | 121 | 01.24.29.22
-Əzgil | 122 | 01.22.19.13
-Feyxoa | 123 | 01.22.19.12
+Əzgil | 122 | 01.22.19.30
+Feyxoa | 123 | 01.22.19.20
 Limon | 124 | 01.23.12.00
 Portağal | 125 | 01.23.13.00
 Naringi | 126 | 01.23.14.00
@@ -186,8 +188,8 @@ Bağlar və giləmeyvəliklərin cəmi (101-129 sətirlərin cəmi) | 131 | 01.2
 Üzümlüklər | 132 | 01.21.1
 Talvar üzümü, ədədlə | 133 | 01.21.1
 Çay əkmələri | 134 | 01.27.12.10-12
-Tut (meyvə üçün), ədədlə | 135 | 01.25.19.10
-Çəkil əkmələri (yarpaq üçün) | 136 | 01.25.19.20
+Tut (meyvə üçün), ədədlə | 135 | 01.25.19.20
+Çəkil əkmələri (yarpaq üçün) | 136 | 01.25.19.21
 Dəfnə ağacı, ədədlə | 137 | 01.28.19.50
 Sair əkmələr | 138
 Təsərrüfatda il ərzində yetişdirilmiş tinglərdən satılmış və təsərrüfat daxilində istifadə edilmişdir: (ədədlə)
@@ -205,7 +207,7 @@ Hesabatın tərtib olunmasına sərf edilən vaxt ________ (adam-saat) Baş müh
  | Arif Vəliyev
 “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair
 GÖSTƏRİŞ
-1. “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı forması (bundan sonra-hesabat forması) ildə bir dəfə əkini və ya bağ sahəsi olan kənd təsərrüfatı müəssisələri və təşkilatları tərəfindən tərtib edilir və yerli statistika orqanlarına təqdim olunur.
+1. Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı forması (bundan sonra-hesabat forması) ildə bir dəfə, əkin sahəsi, təbii biçənəyi və çoxillik əkmələri olan kənd təsərrüfatı müəssisələri (onların filial və nümayəndəlikləri) tərəfindən dekabr ayının 15-dək Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir.[^4]
 Bir qayda olaraq dekabrın 1-nə qədər kənd təsərrüfatı bitkilərinin yığımı əsasən başa çatır və əkinlərin faktiki istifadə edilməsi artıq məlum olur və ona görə əkin sahələrinin ölçüsü və hər bir bitki üzrə məhsul (faktiki olaraq istifadə edilməsinə əsaslanaraq) yığımı haqqında məlumatların düzgünlüyü diqqətlə yoxlanılmalıdır.
 Əgər təsərrüfatda hesabat forması tərtib edildiyi vaxt kənd təsərrüfatı bitkilərinin məhsulu tam yığılmamışdırsa, onda kənd təsərrüfatı bitkilərinin gözlənilən məhsulunun yığımı orta məhsuldarlıq nəzərə alınmaqla müəyyən edilir.
 Bu zaman cari ilin məhsul yığımı şəraiti nəzərə alınmalı, keçən ilin dekabr ayının 1-dən sonra təsərrüfatda faktiki olaraq əldə edilən məhsulun miqdarı müəyyən edilməlidir.
@@ -288,7 +290,13 @@ Hal-hazırda ölkəmizdə 30-dan çox buğda sortu rayonlaşdırılmışdır. Az
 1. Payızlıq bərk sortlar - Mirbəşir 50, Qaraqılçıq 2, Tərtər, Vüqar, Şir-aslan 23, Turan, Bərəkətli 95, Əlincə 84, Qarabağ.
 2. Payızlıq yumşaq sortlar: Bezostaya 1, Birlik, Pərvizan 1, Mirbəşir 128, Tərəqqi, Azəri, Əkinçi 84, Qiymətli 2/17, Əzəmətli 95, Nurlu 99, Qobustan, Şəki 1, Ruzi 84, Uğur, Aran, Pamyat, Moskviçka, Tanya, Nota, Batko, Krasnodar 99.
 3. Qüvvəli yumşaq sortlar: Bezostaya 1, Azəri, Aran, Pamyat, Nota, Tanya, Moskviçka, Batko.
-Bərk, yumşaq və ondan qüvvəli yumşaq buğdanın əkin sahələrinin göstəriciləri hesabat formasının 24.1, 24.2 və 24.3 sətirlərində dən üçün payızlıq və yazlıq buğdanın əkin sahələrinin və məhsulun faktiki yığımının ümumi miqdarından müvafiq olaraq bərk buğda, yumşaq buğda və ondan qüvvəli yumşaq buğda sortlarının əkin sahələri hektarla, məhsul yığımı isə sentnerlə göstərilir. Bu zaman buğda əkinin və məhsulun faktiki yığımının ümumi miqdarı hesabatın 04 və 07 sətrindəki göstəriciləri cəmləməklə müəyyən edilir.
+Keyfiyyətinə görə buğda aşağıdakılara bölünür:
+- ərzaqlıq yüksək keyfiyyətli yumşaq buğda (1-ci və 2-ci siniflər);
+- ərzaqlıq orta keyfiyyətli yumşaq buğda (3-cü sinif);
+- ərzaqlıq yüksək keyfiyyətli bərk buğda (1-ci və 2-ci siniflər);
+- ərzaqlıq orta keyfiyyətli bərk buğda (3-cü sinif);
+- aşağı keyfiyyətli buğda (4-cü və 5-ci siniflərə aid yumşaq və bərk buğda).
+Payızlıq və yazlıq buğdanın ümumi həcmindən (04-cü və 07-ci sətirlərin cəmindən) 24.1-ci sətrə bərk buğdaya, 24.1.1-ci sətrə ondan ərzaqlıq bərk buğdaya (1-ci, 2-ci və 3-cü sinif), 24.2-ci sətrə yumşaq buğdaya, 24.2.1-ci sətrə ondan qüvvəli yumşaq buğdaya və 24.2.2-ci sətrə ərzaqlıq yumşaq buğdaya (1-ci, 2-ci və 3-cü sinif) dair məlumatlar müvafiq sütunlar üzrə qeyd olunur.[^5]
 Küləşi süpürgəyə istifadə olunan dən üçün sorqo əkinləri dənli bitkilər qrupuna daxil edilir.
 Sütül-mum mərhələsində yığılan süpürgə sortu sorqo əkinləri texniki bitkilər qrupunda “sair” kimi uçota alınır.
 9. Kartof və digər kənd təsərrüfatı bitkilərinin məhsulu hesablama çəkidə deyil fiziki çəkidə (ibtidai mədaxil çəkisində) göstərilir.
@@ -364,4 +372,27 @@ Yabanı meyvə ağacları və onlardan alınan məhsul hesabata daxil edilmir.
 Ümumi yığım tam ədədlə, sentnerlə göstərilir.
 Üzümlüklərə texniki, süfrə və kişmiş sortlarının sahəsi, ümumi məhsul yığımı, eləcə də dayaqda (şpalerdə) olan üzümlüklər daxildir.
 Tingliklər üzrə (139-141-ci sətirlər) 2-ci sütunda il ərzində təsərrüfatda yetişdirilərək istifadə edilmiş və satılmış tinglərin sayı göstərilir.
-Rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+Hesabatın tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurmaqla müəyyənləşdirilir.[^6]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 08 oktyabr 2021-ci il tarixli 20/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 08 oktyabr 2021-ci il tarixli 20/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı formasının “Alınmış ilkin məlumatların məxfi saxlanılmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin:” sözləri “Hesabat təqdim edən statistik vahidin:” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə, elektron poçt ünvanını əks etdirən hissədə “hesabat@azstat.org” sözləri “hesabat@stat.gov.az” sözləri ilə, hesabatın dövriliyini və tərtib edildiyi tarixi əks etdirən hissələrdə “201” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir, birinci halda “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu”, “kəndin (küçənin) adı və kodu” və “Veb səhifəmiz: www.stat.gov.az” sözləri çıxarılmışdır, təqdimetmə qaydalarını əks etdirən hissə yeni redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Əkin sahəsi, təbii biçənəyi və çoxillik əkmələri olan bütün kənd təsərrüfatı müəssisələri (onların filial və nümayəndəlikləri) hesabatı dekabrın 5-nə kimi yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron formada www.stat.gov.az internet səhifəsində real-vaxt rejimində təqdim edilməlidirlər.
+    Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz.
+[^2]: 08 oktyabr 2021-ci il tarixli 20/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı formasının “I. Kənd təsərrüfatı bitkiləri” bölməsinin C sütunu üzrə 07-ci sətrində “.12.50” rəqəmləri “12.90” rəqəmləri ilə, 10-cu sətrində “01.11.33.10-12” rəqəmləri “01.11.33.10; 33.20” rəqəmləri ilə, 13-cü sətrində “01.11.41.10” rəqəmləri “01.19.39.10-12” rəqəmləri ilə, 14-cü sətrində “01.11.42.10-12” rəqəmləri “01.11.42.10; 42.20” rəqəmləri ilə, 15-ci sətrində “01.12.10.10-12” rəqəmləri “01.12.10.10; 10.20” rəqəmləri ilə, 16-cı sətrində “01.11.49.00” rəqəmləri “01.11.41.10; 41.20” rəqəmləri ilə, 17-ci sətrində “01.11.62.30; 75.10” rəqəmləri “01.11.75.10; 75.20” rəqəmləri ilə, 18-ci sətrində “01.11.61.10;71.10” rəqəmləri “01.11.71.10; 71.20” rəqəmləri ilə, 19-cu sətrində “01.11.62.20; 74.10” rəqəmləri “01.11.74.10; 74.20” rəqəmləri ilə, 20-ci sətrində “01.11.62.30” rəqəmləri “01.11.79.10; 79.20” rəqəmləri ilə, 21-ci sətrində “01.11.72.10-12” rəqəmləri “01.11.72.10; 72.20” rəqəmləri ilə, 22-ci sətrində “01.11.61.20” rəqəmləri “01.11.79.10; 79.20” rəqəmləri ilə, 27-ci sətrində “01.13.60.10-13” rəqəmləri “01.13.72.21” rəqəmləri ilə, 46-cı sətrində “01.11.62.10” rəqəmləri “01.11.62.00” rəqəmləri ilə, 57-ci sətrində “01.13.21.10; 20” rəqəmləri “01.13.21.00; 29.10” rəqəmləri ilə, 58-ci sətrində “01.13.21.10” rəqəmləri “01.13.21.00” rəqəmləri ilə, 59-cu sətrində “01.13.21.20” rəqəmləri “01.13.29.10” rəqəmləri ilə əvəz edilmişdir və 24.1-24.3-cü sətirləri aşağıdakı redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Bərk buğda 1) | 24.1 | 01.11.11.10-22
+    Yumşaq buğda | 24.2 | 01.11.12.10-42
+    ondan, qüvvəli yumşaq buğda | 24.3 | 01.11.12.10-42
+[^3]: 08 oktyabr 2021-ci il tarixli 20/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı formasının “II. Çoxillik əkmələr” bölməsinin C sütunu üzrə 119-cu və 120-ci sətirlərində “01.22.19.10” rəqəmləri “01.22.19.90” rəqəmləri ilə, 122-ci sətrində “01.22.19.13” rəqəmləri “01.22.19.30” rəqəmləri ilə, 123-cü sətrində “01.22.19.12” rəqəmləri “01.22.19.20” rəqəmləri ilə, 135-ci sətrində “01.25.19.10” rəqəmləri “01.25.19.20” rəqəmləri ilə və 136-cı sətrində “01.25.19.20” rəqəmləri “01.25.19.21” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 08 oktyabr 2021-ci il tarixli 20/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”nin 1-ci hissənin birinci abzası yeni redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı forması (bundan sonra-hesabat forması) ildə bir dəfə əkini və ya bağ sahəsi olan kənd təsərrüfatı müəssisələri və təşkilatları tərəfindən tərtib edilir və yerli statistika orqanlarına təqdim olunur.
+[^5]: 08 oktyabr 2021-ci il tarixli 20/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”nin 8.1-ci bəndin doqquzuncu abzası yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Bərk, yumşaq və ondan qüvvəli yumşaq buğdanın əkin sahələrinin göstəriciləri hesabat formasının 24.1, 24.2 və 24.3 sətirlərində dən üçün payızlıq və yazlıq buğdanın əkin sahələrinin və məhsulun faktiki yığımının ümumi miqdarından müvafiq olaraq bərk buğda, yumşaq buğda və ondan qüvvəli yumşaq buğda sortlarının əkin sahələri hektarla, məhsul yığımı isə sentnerlə göstərilir. Bu zaman buğda əkinin və məhsulun faktiki yığımının ümumi miqdarı hesabatın 04 və 07 sətrindəki göstəriciləri cəmləməklə müəyyən edilir.
+[^6]: 08 oktyabr 2021-ci il tarixli 20/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-kt №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”nin 16-cı hissənin on səkkizinci abzası yeni redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
