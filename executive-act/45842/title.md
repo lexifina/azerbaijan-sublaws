@@ -1,13 +1,8 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü | AZƏRBAYCAN RESPUBLİKASI DÖVLƏT STATİSTİKA KOMİTƏSİNİN QƏRARI
-Qəbul edildiyi tarix | 05.11.2013
-Qeydiyyat nömrəsi | 124/11
-Adı | “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə forması və onun doldurulmasına dair göstəriş haqqında
-Rəsmi dərc edildiyi mənbə
-Qüvvəyə minmə tarixi | 14.11.2013
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu | 100.060.010
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi | 15201311050124
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix | 13.11.2013
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 124/11
+Bakı şəhəri “ 14 ” noyabr 2013-cü il
+“Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə forması və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 QƏRARA ALIR:
 1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
@@ -24,10 +19,7 @@ Sədr | Arif Vəliyev
 R Ə S M İ S T A T İ S T İ K A M Ü Ş A H İ D Ə S İ
 Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında
 kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında
-Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
-Hesabat təqdim edən təsərrüfatın: adı ________________________________________ ünvanı _____________________________________ rayonun (şəhərin) adı və kodu _______________________________________________ kəndin (küçənin) adı və kodu Kənd inzibati ərazi dairəsi _______________________________ | Əkin sahəsi, təbii biçənəyi və çoxillik əkmələri olan fərdi sahibkar, ailə kəndli və ev təsərrüfatları hesabatı kənd inzibati ərazi dairəsi üzrə yerli icra hakimiyyəti başçısının nümayəndəliyinə, onlar isə dekabrın 15-nə kimi yerləşdiyi rayonun (şəhərin) statistika orqanına təqdim edirlər. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifəmiz: www.stat.gov.az
-Kateqoriyası (altından xətt çəkilir): 1. Fərdi sahibkar; 2. Ailə kəndli və ev təsərrüfatı.
-201____ il üçün
+/ Hörmətli respondent! Azərbaycan Respublikasının Dövlət Statistika Komitəsi kənd təsərrüfatı bitkiləri məhsullarının toplanışına dair daha ətraflı statistik məlumatlar əldə etmək məqsədilə təsadüfi qaydada seçilmiş fərdi sahibkar, ailə kəndli və ev təsərrüfatları arasında müşahidə aparır. “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müşahidə forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir.[^1] / Fərdi sahibkar, ailə kəndli və ev təsərrüfatı başçısının: adı ________________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı _______________________________________________ rayonun (şəhərin) adı və kodu _______________________________________________ kəndin (küçənin) adı və kodu Kənd inzibati ərazi dairəsi _______________________________ Müşahidə formasını şəhər, rayon və şəhər rayonlarının icra hakimiyyəti başçılarının inzibati ərazi dairələri və sahə inzibati ərazi dairələri üzrə nümayəndələri Dövlət Statistika Komitəsi tərəfindən seçmə qaydada müəyyən edilmiş fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında sorğu aparmaqla doldurur və inzibati ərazi dairələri üzrə yekun məlumatları dekabr ayının 15-dək yerləşdiyi rayonun (şəhərin) statistika orqanına təqdim edirlər. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifəmiz: www.stat.gov.az / Kateqoriyası (altından xətt çəkilir): 1. Fərdi sahibkar; 2. Ailə kəndli və ev təsərrüfatı. 20____ il üçün
 I. Kənd təsərrüfatı bitkiləri
 Sətrin №-si | Göstəricilərin adı | Əkin sahəsi, kvadrat metr | Məhsul yığımı, kiloqram | Məhsuldarlıq kq/kv.m
 A | B | 1 | 2 | 3
@@ -50,8 +42,10 @@ A | B | 1 | 2 | 3
 24 | Dənli və dənli paxlalıların cəmi (04-dən 25-dək sətirlərin cəmi)
  | Payızlıq və yazlıq buğdanın ümumi miqdarından (04+07):
 24.1 | Bərk buğda
+24.1.1 | ondan ərzaqlıq bərk buğda | x |  | x
 24.2 | Yumşaq buğda
-24.3 | ondan, qüvvəli yumşaq buğda
+24.2.1 | ondan: qüvvəli yumşaq buğda
+24.2.2 | ərzaqlıq yumşaq buğda[^2] | x |  | x
 25 | 2. Texniki bitkilər Pambıq - cəmi
 26 | Şəkər çuğunduru (sənaye emalı üçün)
 27 | Anac şəkər çuğunduru
@@ -171,7 +165,7 @@ Təsərrüfatın rəhbəri (başçısı) ________________________ (soyadı və a
  | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 124/11 “05” noyabr 2013-cü il Sədr _______________ Arif Vəliyev
 “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə formasının doldurulmasına dair
 GÖSTƏRİŞ
-1. “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə forması (bundan sonra-müşahidə forması) ildə bir dəfə əkini və ya bağ sahəsi olan fərdi sahibkar, ailə kəndli və ev təsərrüfatları tərəfindən tərtib edilərək kənd inzibati ərazi dairəsi üzrə yerli icra hakimiyyəti başçısının nümayəndəliyinə təqdim olunur. Nümayəndəlik isə yekun müşahidə formasını dekabrın 15-nə kimi yerləşdiyi rayonun (şəhərin) statistika orqanına təqdim edir.
+1. Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə forması (bundan sonra-müşahidə forması) ildə bir dəfə, əkin sahəsi, təbii biçənəyi və çoxillik əkmələri olan və Dövlət Statistika Komitəsi tərəfindən seçmə qaydada müəyyən edilmiş fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında şəhər, rayon və şəhər rayonlarının icra hakimiyyəti başçılarının inzibati ərazi dairələri və sahə inzibati ərazi dairələri üzrə nümayəndələri tərəfindən sorğu aparılmaqla doldurulur. İnzibati ərazi dairələri üzrə yekun məlumatlar nümayəndəliklər tərəfindən dekabr ayının 15-dək yerləşdiyi rayonun (şəhərin) statistika orqanına təqdim edilir.[^3]
 Bir qayda olaraq dekabrın 1-nə qədər kənd təsərrüfatı bitkilərinin yığımı əsasən başa çatır və əkinlərin faktiki istifadə edilməsi artıq məlum olur və ona görə əkin sahələrinin ölçüsü və hər bir bitki üzrə məhsul (faktiki olaraq istifadə edilməsinə əsaslanaraq) yığımı haqqında məlumatların düzgünlüyü diqqətlə yoxlanılmalıdır.
 Əgər təsərrüfatda müşahidə forması tərtib edildiyi vaxt kənd təsərrüfatı bitkilərinin məhsulu tam yığılmamışdırsa, onda kənd təsərrüfatı bitkilərinin gözlənilən məhsulunun yığımı orta məhsuldarlıq nəzərə alınmaqla müəyyən edilir.
 Bu zaman cari ilin məhsul yığımı şəraiti nəzərə alınmalı, keçən ilin dekabr ayının 1-dən sonra təsərrüfatda faktiki olaraq əldə edilən məhsulun miqdarı müəyyən edilməlidir.
@@ -193,7 +187,13 @@ Hal-hazırda ölkəmizdə 30-dan çox buğda sortu rayonlaşdırılmışdır. Az
 1. Payızlıq bərk sortlar - Mirbəşir 50, Qaraqılçıq 2, Tərtər, Vüqar, Şir-aslan 23, Turan, Bərəkətli 95, Əlincə 84, Qarabağ.
 2. Payızlıq yumşaq sortlar: Bezostaya 1, Birlik, Pərvizan 1, Mirbəşir 128, Tərəqqi, Azəri, Əkinçi 84, Qiymətli 2/17, Əzəmətli 95, Nurlu 99, Qobustan, Şəki 1, Ruzi 84, Uğur, Aran, Pamyat, Moskviçka, Tanya, Nota, Batko, Krasnodar 99.
 3. Qüvvəli yumşaq sortlar: Bezostaya 1, Azəri, Aran, Pamyat, Nota, Tanya, Moskviçka, Batko.
-Bərk, yumşaq və ondan qüvvəli yumşaq buğdanın əkin sahələrinin göstəriciləri hesabat formasının 24.1, 24.2 və 24.3 sətirlərində dən üçün payızlıq və yazlıq buğdanın əkin sahələrinin və məhsulun faktiki yığımının ümumi miqdarından müvafiq olaraq bərk buğda, yumşaq buğda və ondan qüvvəli yumşaq buğda sortlarının əkin sahələri hektarla, məhsul yığımı isə sentnerlə göstərilir. Bu zaman buğda əkinin və məhsulun faktiki yığımının ümumi miqdarı hesabatın 04 və 07 sətrindəki göstəriciləri cəmləməklə müəyyən edilir.
+Keyfiyyətinə görə buğda aşağıdakılara bölünür:
+- ərzaqlıq yüksək keyfiyyətli yumşaq buğda (1-ci və 2-ci siniflər);
+- ərzaqlıq orta keyfiyyətli yumşaq buğda (3-cü sinif);
+- ərzaqlıq yüksək keyfiyyətli bərk buğda (1-ci və 2-ci siniflər);
+- ərzaqlıq orta keyfiyyətli bərk buğda (3-cü sinif);
+- aşağı keyfiyyətli buğda (4-cü və 5-ci siniflərə aid yumşaq və bərk buğda).
+Payızlıq və yazlıq buğdanın ümumi həcmindən (04-cü və 07-ci sətirlərin cəmindən) 24.1-ci sətrə bərk buğdaya, 24.1.1-ci sətrə ondan ərzaqlıq bərk buğdaya (1-ci, 2-ci və 3-cü sinif), 24.2-ci sətrə yumşaq buğdaya, 24.2.1-ci sətrə ondan qüvvəli yumşaq buğdaya və 24.2.2-ci sətrə ərzaqlıq yumşaq buğdaya (1-ci, 2-ci və 3-cü sinif) dair məlumatlar müvafiq sütunlar üzrə qeyd olunur.[^4]
 8. Kartof və digər kənd təsərrüfatı bitkilərinin məhsulu hesablama çəkidə deyil fiziki çəkidə (ibtidai mədaxil çəkisində) göstərilir.
 Pambıq üzrə məhsul (xam pambıq) hesabat tarixinə tədarük məlumatı əsasında hesablama çəkidə göstərilir (sətir 25).
 Şəkər çuğundurunun əkin sahəsi və ondan toplanan məhsul istifadə olunmasından asılı olaraq ya “şəkər çuğunduru” (sənaye emalı üçün) 26-cı sətirdə, yaxud mal-qara üçün şəkər çuğunduru 66-cı sətirdə göstərilir.
@@ -233,3 +233,22 @@ Yabanı meyvə ağacları və onlardan alınan məhsul hesabata daxil edilmir.
 Ümumi yığım kiloqramla tam ədədlə göstərilir.
 Üzümlüklərə texniki, süfrə və kişmiş sortlarının sahəsi, ümumi məhsul yığımı, eləcə də dayaqda (şpalerdə) olan üzümlüklər daxildir.
 Tingliklər üzrə (139-141-ci sətirlər) 2-ci sütunda il ərzində təsərrüfatda yetişdirilərək istifadə edilmiş və satılmış tinglərin sayı göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 08 oktyabr 2021-ci il tarixli 21/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082111, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 08 oktyabr 2021-ci il tarixli 21/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082111, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə formasının “Alınmış ilkin məlumatların məxfi saxlanılmasına zəmanət verilir” sözləri “Hörmətli respondent! Azərbaycan Respublikasının Dövlət Statistika Komitəsi kənd təsərrüfatı bitkiləri məhsullarının toplanışına dair daha ətraflı statistik məlumatlar əldə etmək məqsədilə təsadüfi qaydada seçilmiş fərdi sahibkar, ailə kəndli və ev təsərrüfatları arasında müşahidə aparır. “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müşahidə forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir.” sözləri ilə, “Hesabat təqdim edən təsərrüfatın:” sözləri “Fərdi sahibkar, ailə kəndli və ev təsərrüfatı başçısının:” sözləri ilə, hesabatın dövriliyini və tərtib edildiyi tarixi əks etdirən hissələrdə “201” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir, birinci halda “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu”, “kəndin (küçənin) adı və kodu”, “Kənd inzibati ərazi dairəsi ____” sözləri və elektron poçt ünvanını əks etdirən hissə çıxarılmışdır, təqdimetmə qaydalarını əks etdirən hissə yeni redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Əkin sahəsi, təbii biçənəyi və çoxillik əkmələri olan fərdi sahibkar, ailə kəndli və ev təsərrüfatları hesabatı kənd inzibati ərazi dairəsi üzrə yerli icra hakimiyyəti başçısının nümayəndəliyinə, onlar isə dekabrın 15-nə kimi yerləşdiyi rayonun (şəhərin) statistika orqanına təqdim edirlər.
+    Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz.
+[^2]: 08 oktyabr 2021-ci il tarixli 21/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082111, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə formasının “I. Kənd təsərrüfatı bitkiləri” bölməsinin 24.1-24.3-cü sətirləri yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    24.1 | Bərk buğda
+    24.2 | Yumşaq buğda
+    24.3 | ondan, qüvvəli yumşaq buğda
+[^3]: 08 oktyabr 2021-ci il tarixli 21/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082111, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”in 1-ci hissənin birinci abzası yeni redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə forması (bundan sonra-müşahidə forması) ildə bir dəfə əkini və ya bağ sahəsi olan fərdi sahibkar, ailə kəndli və ev təsərrüfatları tərəfindən tərtib edilərək kənd inzibati ərazi dairəsi üzrə yerli icra hakimiyyəti başçısının nümayəndəliyinə təqdim olunur. Nümayəndəlik isə yekun müşahidə formasını dekabrın 15-nə kimi yerləşdiyi rayonun (şəhərin) statistika orqanına təqdim edir.
+[^4]: 08 oktyabr 2021-ci il tarixli 21/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082111, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 oktyabr 2021-ci il) ilə “Fərdi sahibkar, ailə kəndli və ev təsərrüfatlarında kənd təsərrüfatı bitkiləri məhsullarının toplanışı haqqında” 29-a-kt №-li illik rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”in 7.1-ci bəndin doqquzuncu abzası yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Bərk, yumşaq və ondan qüvvəli yumşaq buğdanın əkin sahələrinin göstəriciləri hesabat formasının 24.1, 24.2 və 24.3 sətirlərində dən üçün payızlıq və yazlıq buğdanın əkin sahələrinin və məhsulun faktiki yığımının ümumi miqdarından müvafiq olaraq bərk buğda, yumşaq buğda və ondan qüvvəli yumşaq buğda sortlarının əkin sahələri hektarla, məhsul yığımı isə sentnerlə göstərilir. Bu zaman buğda əkinin və məhsulun faktiki yığımının ümumi miqdarı hesabatın 04 və 07 sətrindəki göstəriciləri cəmləməklə müəyyən edilir.
