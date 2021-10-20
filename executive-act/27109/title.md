@@ -222,96 +222,99 @@ adı | uzunluğu, km | örtüyün tipi | yolun uzunluğu, km | texniki dərəcə
 4 | ... | 4 | ...
 5 | ... | 5 | ...
 ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ... | ...
-VIII bölmə. Regionlar üzrə avtomobil yolları və yol qurğularının əsas göstəriciləri
-İqtisadi rayon, rayon və şəhərin adı | Sətrin kodu | Avtomobil yollarının uzunluğu, km | Körpülər | İl ərzində təmir olunmuş avtomobil yolları, km | İl ərzində yeni çəkilmiş avtomobil yollarının uzunluğu, km
+VIII bölmə. İqtisadi rayonlar və inzibati ərazi vahidləri üzrə avtomobil yolları və yol qurğularının əsas göstəriciləri[^3]
+İqtisadi rayonlar və inzibati ərazi vahidləri | Sətrin kodu | Avtomobil yollarının uzunluğu, km | Körpülər | İl ərzində təmir olunmuş avtomobil yolları, km | İl ərzində yeni çəkilmiş avtomobil yollarının uzunluğu, km
 Cəmi | o cümlədən texniki dərəcələrinə görə: | sayı, ədəd | uzunluğu, poq.m
 I | II | III | IV | V
 А | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
-Cəmi | 30
-Bakı şəhəri (qəsəbələrlə) | 31
-Abşeron iqtisadi rayonu | 32
-Abşeron rayonu | 33
-Xızı rayonu | 34
-Sumqayıt şəhəri | 35
-Gəncə-Qazax iqtisadi rayonu | 36
-Ağstafa rayonu | 37
-Daşkəsən rayonu | 38
-Gədəbəy rayonu | 39
-Gəncə şəhəri | 40
-Goranboy rayonu | 41
-Göygöl rayonu | 42
-Qazax rayonu | 43
-Naftalan şəhəri | 44
-Samux rayonu | 45
-Şəmkir rayonu | 46
-Tovuz rayonu | 47
-Şəki-Zaqatala iqtisadi rayonu | 48
-Balakən rayonu | 49
-Qax rayonu | 50
-Qəbələ rayonu | 51
-Oğuz rayonu | 52
-Şəki şəhəri | 53
-Zaqatala rayonu | 54
-Lənkəran iqtisadi rayonu | 55
-Astara rayonu | 56
-Cəlilabad rayonu | 57
-Lerik rayonu | 58
-Lənkəran şəhəri | 59
-Masallı rayonu | 60
-Yardımlı rayonu | 61
-Quba-Xaçmaz iqtisadi rayonu | 62
-Xaçmaz rayonu | 63
-Quba rayonu | 64
-Qusar rayonu | 65
-Siyəzən rayonu | 66
-Şabran rayonu | 67
-Aran iqtisadi rayonu | 68
-Ağcabədi rayonu | 69
-Ağdaş rayonu | 70
-Beyləqan rayonu | 71
-Bərdə rayonu | 72
-Biləsuvar rayonu | 73
-Göyçay rayonu | 74
-Hacıqabul rayonu | 75
-İmişli rayonu | 76
-Kürdəmir rayonu | 77
-Mingəçevir şəhəri | 78
-Neftçala rayonu | 79
-Saatlı rayonu | 80
-Sabirabad rayonu | 81
-Salyan rayonu | 82
-Şirvan şəhəri | 83
-Ucar rayonu | 84
-Yevlax şəhəri | 85
-Zərdab rayonu | 86
-Yuxarı Qarabağ iqtisadi rayonu | 87
-Ağdam rayonu | 88
-Cəbrayıl rayonu | 89
-Füzuli rayonu | 90
-Xankəndi şəhəri | 91
-Xocalı rayonu | 92
-Xocavənd rayonu | 93
-Şuşa rayonu | 94
-Tərtər rayonu | 95
-Kəlbəcər-Laçın iqtisadi rayonu | 96
-Kəlbəcər rayonu | 97
-Qubadlı rayonu | 98
-Laçın rayonu | 99
-Zəngilan rayonu | 100
-Dağlıq Şirvan iqtisadi rayonu | 101
-Ağsu rayonu | 102
-İsmayıllı rayonu | 103
-Qobustan rayonu | 104
-Şamaxı rayonu | 105
-Naxçıvan Muxtar Respublikası | 106
-Naxçıvan şəhəri | 107
-Babək rayonu | 108
-Culfa rayonu | 109
-Ordubad rayonu | 110
-Sədərək rayonu | 111
-Şahbuz rayonu | 112
-Şərur rayonu | 113
-Kəngərli rayonu | 114
+Azərbaycan Respublikası - cəmi | 30
+Bakı iqtisadi rayonu | 31
+Naxçıvan iqtisadi rayonu | 32
+Naxçıvan şəhəri | 33
+Babək rayonu | 34
+Culfa rayonu | 35
+Kəngərli rayonu | 36
+Ordubad rayonu | 37
+Sədərək rayonu | 38
+Şahbuz rayonu | 39
+Şərur rayonu | 40
+Abşeron-Xızı iqtisadi rayonu | 41
+Sumqayıt şəhəri | 42
+Abşeron rayonu | 43
+Xızı rayonu | 44
+Dağlıq Şirvan iqtisadi rayonu | 45
+Ağsu rayonu | 46
+İsmayıllı rayonu | 47
+Qobustan rayonu | 48
+Şamaxı rayonu | 49
+Gəncə-Daşkəsən iqtisadi rayonu | 50
+Gəncə şəhəri | 51
+Naftalan şəhəri | 52
+Daşkəsən rayonu | 53
+Goranboy rayonu | 54
+Göygöl rayonu | 55
+Samux rayonu | 56
+Qarabağ iqtisadi rayonu | 57
+Xankəndi şəhəri | 58
+Ağcabədi rayonu | 59
+Ağdam rayonu | 60
+Bərdə rayonu | 61
+Füzuli rayonu | 62
+Xocalı rayonu | 63
+Xocavənd rayonu | 64
+Şuşa rayonu | 65
+Tərtər rayonu | 66
+Qazax-Tovuz iqtisadi rayonu | 67
+Ağstafa rayonu | 68
+Gədəbəy rayonu | 69
+Qazax rayonu | 70
+Şəmkir rayonu | 71
+Tovuz rayonu | 72
+Quba-Xaçmaz iqtisadi rayonu | 73
+Xaçmaz rayonu | 74
+Quba rayonu | 75
+Qusar rayonu | 76
+Siyəzən rayonu | 77
+Şabran rayonu | 78
+Lənkəran-Astara iqtisadi rayonu | 79
+Astara rayonu | 80
+Cəlilabad rayonu | 81
+Lerik rayonu | 82
+Lənkəran rayonu | 83
+Masallı rayonu | 84
+Yardımlı rayonu | 85
+Mərkəzi Aran iqtisadi rayonu | 86
+Mingəçevir şəhəri | 87
+Ağdaş rayonu | 87
+Göyçay rayonu | 88
+Kürdəmir rayonu | 89
+Ucar rayonu | 90
+Yevlax rayonu | 91
+Zərdab rayonu | 92
+Mil-Muğan iqtisadi rayonu | 93
+Beyləqan rayonu | 94
+İmişli rayonu | 95
+Saatlı rayonu | 96
+Sabirabad rayonu | 97
+Şəki-Zaqatala iqtisadi rayonu | 98
+Balakən rayonu | 99
+Qax rayonu | 100
+Qəbələ rayonu | 101
+Oğuz rayonu | 102
+Şəki rayonu | 103
+Zaqatala rayonu | 104
+Şərqi Zəngəzur iqtisadi rayonu | 105
+Cəbrayıl rayonu | 106
+Kəlbəcər rayonu | 107
+Qubadlı rayonu | 108
+Laçın rayonu | 109
+Zəngilan rayonu | 110
+Şirvan-Salyan iqtisadi rayonu | 111
+Şirvan şəhəri | 112
+Biləsuvar rayonu | 113
+Hacıqabul rayonu | 114
+Neftçala rayonu | 115
+Salyan rayonu | 116
 Hesabatın tərtib olunmasına sərf edilən vaxt * _________________ (adam-saat) * Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurulmaqla müəyyənləşdirilir. _____________________________________ ___________________________ İcraçının vəzifəsi, soyadı, adı, telefon nömrəsi Rəhbərin soyadı, adı, imzası “ ____” ____________ 20 ___ il
  | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2019-cu il 21 yanvar tarixli 5/18 nömrəli qərarı ilə təsdiq edilmişdir.
 “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 1-yol №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair
@@ -326,7 +329,7 @@ Yol qurğuları - yolda hərəkətin fasiləsizliyini və təhlükəsizliyini ha
 Respublika əhəmiyyətli avtomobil yolları ümumi istifadədə olan avtomobil yolları şəbəkəsinin tərkib hissəsi olmaqla ölkə ərazisində avtomobillərlə zəruri yük və sərnişin daşınmalarına xidmət edir.
 Yerli əhəmiyyətli avtomobil yolları ümumi istifadədə olan avtomobil yollarının tərkibinə daxil olmaqla, rayonlararası və konkret şəhər və rayonla onun inzibati ərazi, habelə təsərrüfat vahidləri arasında nəqliyyat əlaqələrini təmin edir.
 Şəhər avtomobil yolları ümumi istifadədə olan avtomobil yollarının tərkibinə daxil olmaqla, şəhərlərin inzibati-ərazi hüdudları daxilindəki küçə və prospektləri əhatə edir.
-Sahə avtomobil yollarına təsərrüfatdaxili və texnoloji daşımaları, habelə digər ehtiyacları ödəmək üçün müvafiq qaydada müəssisə və təşkilatların mülkiyyətində və ya istifadəsində olan, həmçinin bu məqsədlə onların öz vəsaitləri hesabına yaradılan avtomobil yolları aiddir. [^3]
+Sahə avtomobil yollarına təsərrüfatdaxili və texnoloji daşımaları, habelə digər ehtiyacları ödəmək üçün müvafiq qaydada müəssisə və təşkilatların mülkiyyətində və ya istifadəsində olan, həmçinin bu məqsədlə onların öz vəsaitləri hesabına yaradılan avtomobil yolları aiddir. [^4]
 Bələdiyyə avtomobil yollarına şəhərlərin və rayon mərkəzlərinin məhəllədaxili yolları, habelə kənd və qəsəbələrinin ərazisində yerləşən və onların mülkiyyətində olan küçələr, keçidlər, ictimai nəqliyyat xətləri, digər yollar və yol qurğuları aiddir. Bələdiyyə yolları bələdiyyə qurumlarının ərazisi hüdudlarında avtomobil və başqa nəqliyyat əlaqələrini təmin edir.
 Özəl avtomobil yollarına hüquqi və fiziki şəxslərin xüsusi mülkiyyətində olan qeyri-dövlət avtomobil yolları aiddir.
 3. Hesabat formasının doldurulmasına dair izahlar
@@ -341,14 +344,14 @@ Yolların illik saxlanmasına sərf olunan vəsait sətir 29-da əks olunur.
 Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 1 iyul tarixli 91 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında avtomobil yollarının Təsnifat göstəriciləri”nə uyğun olaraq II-VII bölmələrdə respublika və yerli əhəmiyyətli, şəhər, sahə, bələdiyyə və özəl avtomobil yollarına aid olan hər bir yol haqqında məlumatlar ayrı-ayrılıqda göstərilir.
 II-IV bölmələrin 1-ci və 2-ci sütunlarında yolun indeksi və nömrəsi, adı ilə bağlı məlumatlar Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 5 yanvar tarixli 1 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının respublika əhəmiyyətli avtomobil yollarının Siyahısı”na uyğun şəkildə qeyd olunur.
 II-IV bölmələrin 3-cü sütununda yolun uzunluğu göstərilir.
-II-IV bölmələrin 4-cü sütununda yol örtüyünün tipləri qeyd olunmuşdur. Burada sement-beton örtüklü yollar üçün - “1”, asfalt-beton üçün – “2”, qara örtüklü yollar üçün – “3”, çınqıl-qırmadaş yollar üçün – “4”, torpaq yollar üçün “5” rəqəmi göstərilmişdir. II-IV bölmələrin 5-ci sütununda yol örtüyünün tiplərinə uyğun olaraq yolun uzunluğu qeyd edilir.
+II-IV bölmələrin 4-cü sütununda yol örtüyünün tipləri qeyd olunmuşdur. Burada sement-beton örtüklü yollar üçün - “ 1” , asfalt-beton üçün – “ 2” , qara örtüklü yollar üçün – “ 3” , çınqıl-qırmadaş yollar üçün – “ 4” , torpaq yollar üçün “ 5” rəqəmi göstərilmişdir. II-IV bölmələrin 5-ci sütununda yol örtüyünün tiplərinə uyğun olaraq yolun uzunluğu qeyd edilir.
 II-IV bölmələrin 6-cı sütununda avtomobil yolunun texniki dərəcələri qeyd olunmuşdur. II-IV bölmələrin 7-ci sütununda texniki dərəcələrə uyğun olaraq yolun uzunluğu göstərilir.
 Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 7 fevral tarixli, 16 nömrəli qərarı ilə təsdiq edilmiş “Avtomobil yollarının layihələşdirilməsi, tikintisi, yenidən qurulması və təmiri Qaydaları”na əsasən II-IV bölmələrin 8-ci sütununda yolun texniki normalara tam uyğun gələn hissəsinin uzunluğu qeyd olunur. 9-cu sütunda yolun texniki normaların bir və ya bir neçə tələbinə cavab verməyən hissəsinin uzunluğu, 10-cu sütunda isə uyğunsuzluğun səbəbi göstərilir. 11-ci sütunda yolun texniki normaların heç bir tələbinə uyğun gəlməyən hissəsinin uzunluğu, 12-ci sütunda isə uyğunsuzluğun səbəbi qeyd olunur.
 V-VII bölmələrin 1-ci sütununda yolun adı, 2-ci sütununda yolun uzunluğu göstərilir.
 V-VII bölmələrin 3-sütununda yol örtüyünün tipləri qeyd olunmuşdur. 4-cü sütunda yol örtüyünün tiplərinə uyğun olaraq yolun uzunluğu göstərilir.
 V-VII bölmələrin 5-ci sütununda avtomobil yolunun texniki dərəcələri qeyd olunmuşdur. 6-cı sütunda texniki dərəcələrə uyğun olaraq yolun uzunluğu göstərilir.
 V-VII bölmələrin 7-ci sütununda yolun texniki normalara tam uyğun gələn hissəsinin uzunluğu qeyd olunur. 8-ci sütunda yolun texniki normaların bir və ya bir neçə tələbinə cavab verməyən hissəsinin uzunluğu, 9-cu sütunda isə uyğunsuzluğun səbəbi göstərilir. 10-cu sütunda yolun texniki normaların heç bir tələbinə uyğun gəlməyən hissəsinin uzunluğu, 11-ci sütunda isə uyğunsuzluğun səbəbi qeyd olunur.
-“Regionlar üzrə avtomobil yolları və yol qurğularının əsas göstəriciləri” adlı VIII bölmənin 1-ci sütununda avtomobil yollarının ümumi uzunluğu, o cümlədən 2-6-cı sütunlarda yolların texniki dərəcələrinə görə bölgüsü üzrə uzunluğu göstərilir.
+“İqtisadi rayonlar və inzibati ərazi vahidləri üzrə avtomobil yolları və yol qurğularının əsas göstəriciləri” adlı VIII bölmənin 1-ci sütununda avtomobil yollarının ümumi uzunluğu, o cümlədən 2-6-cı sütunlarda yolların texniki dərəcələrinə görə bölgüsü üzrə uzunluğu göstərilir. [^5]
 İqtisadi rayon, rayon və şəhər bölgüsündə körpülərin sayı 7-ci sütunda, onların uzunluğu isə 8-ci sütunda qeyd olunur.
 İl ərzində təmir olunmuş avtomobil yollarının uzunluğu barədə məlumat 9-cu sütunda göstərilir.
 İl ərzində yeni çəkilmiş avtomobil yollarının uzunluğuna dair qeydlər 10-cu sütunda aparılır.
@@ -357,6 +360,7 @@ V-VII bölmələrin 7-ci sütununda yolun texniki normalara tam uyğun gələn h
 2. 25 dekabr 2017-ci il tarixli 31/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712253118, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 dekabr 2017-ci il)
 3. 21 yanvar 2019-cu il tarixli 5/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901210518, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 fevral 2019-cu il)
 4. 10 may 2019-cu il tarixli 23/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905102318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2019-cu il)
+5. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2019-cu il tarixli 5/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901210518, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 fevral 2019-cu il) ilə qərarın adında, 1.1 və 1.2-ci bəndlərində “41 №-li (yol)” sözləri “1-yol №-li” sözləri ilə əvəz edilmişdir.
@@ -364,4 +368,97 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     11 aprel 2016-cı il tarixli 4/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201604110418, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 aprel 2016-cı il) ilə “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 41 №-li (yol) illik rəsmi statistika hesabatı forması”nın “Nəqliyyat Nazirliyinin “Azəryolservis” sözləri “Azəravtoyol” sözü ilə əvəz edilmişdir.
     25 dekabr 2017-ci il tarixli 31/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712253118, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 dekabr 2017-ci il) ilə “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 41 №-li (yol) illik rəsmi statistika hesabatı formasında “Azəravtoyol” ASC” sözləri “Azərbaycan Avtomobil Yolları Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
     21 yanvar 2019-cu il tarixli 5/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901210518, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 fevral 2019-cu il) ilə “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 41 №-li (yol) illik rəsmi statistika hesabatı forması” və “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 41 №-li (yol) illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada təsdiq edilmişdir.
-[^3]: 10 may 2019-cu il tarixli 23/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905102318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2019-cu il) ilə “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 1-yol №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2. Əsas anlayışlar” bölməsinin yeddinci hissəsində “, təsərrüfat və ya əməli idarəçiliyində” sözləri “və ya istifadəsində” sözləri ilə əvəz edilmişdir.
+[^3]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 1-yol №-li illik rəsmi statistika hesabatı formasının VIII bölməsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    VIII bölmə. Regionlar üzrə avtomobil yolları və yol qurğularının əsas göstəriciləri
+    İqtisadi rayon, rayon və şəhərin adı | Sətrin kodu | Avtomobil yollarının uzunluğu, km | Körpülər | İl ərzində təmir olunmuş avtomobil yolları, km | İl ərzində yeni çəkilmiş avtomobil yollarının uzunluğu, km
+    Cəmi | o cümlədən texniki dərəcələrinə görə: | sayı, ədəd | uzunluğu, poq.m
+    I | II | III | IV | V
+    А | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+    Cəmi | 11
+    Bakı şəhəri (qəsəbələrlə) | 12
+    Abşeron iqtisadi rayonu | 13
+    Abşeron rayonu | 14
+    Xızı rayonu | 15
+    Sumqayıt şəhəri | 16
+    Gəncə-Qazax iqtisadi rayonu | 17
+    Ağstafa rayonu | 18
+    Daşkəsən rayonu | 19
+    Gədəbəy rayonu | 20
+    Gəncə şəhəri | 21
+    Goranboy rayonu | 22
+    Göygöl rayonu | 23
+    Qazax rayonu | 24
+    Naftalan şəhəri | 25
+    Samux rayonu | 26
+    Şəmkir rayonu | 27
+    Tovuz rayonu | 28
+    Şəki-Zaqatala iqtisadi rayonu | 29
+    Balakən rayonu | 30
+    Qax rayonu | 31
+    Qəbələ rayonu | 32
+    Oğuz rayonu | 33
+    Şəki şəhəri | 34
+    Zaqatala rayonu | 35
+    Lənkəran iqtisadi rayonu | 36
+    Astara rayonu | 37
+    Cəlilabad rayonu | 38
+    Lerik rayonu | 39
+    Lənkəran şəhəri | 40
+    Masallı rayonu | 41
+    Yardımlı rayonu | 42
+    Quba-Xaçmaz iqtisadi rayonu | 43
+    Xaçmaz rayonu | 44
+    Quba rayonu | 45
+    Qusar rayonu | 46
+    Siyəzən rayonu | 47
+    Şabran rayonu | 48
+    Aran iqtisadi rayonu | 49
+    Ağcabədi rayonu | 50
+    Ağdaş rayonu | 51
+    Beyləqan rayonu | 52
+    Bərdə rayonu | 53
+    Biləsuvar rayonu | 54
+    Göyçay rayonu | 55
+    Hacıqabul rayonu | 56
+    İmişli rayonu | 57
+    Kürdəmir rayonu | 58
+    Mingəçevir şəhəri | 59
+    Neftçala rayonu | 60
+    Saatlı rayonu | 61
+    Sabirabad rayonu | 62
+    Salyan rayonu | 63
+    Şirvan şəhəri | 64
+    Ucar rayonu | 65
+    Yevlax şəhəri | 66
+    Zərdab rayonu | 67
+    Yuxarı Qarabağ iqtisadi rayonu | 68
+    Ağdam rayonu | 69
+    Cəbrayıl rayonu | 70
+    Füzuli rayonu | 71
+    Xankəndi şəhəri | 72
+    Xocalı rayonu | 73
+    Xocavənd rayonu | 74
+    Şuşa rayonu | 75
+    Tərtər rayonu | 76
+    Kəlbəcər-Laçın iqtisadi rayonu | 77
+    Kəlbəcər rayonu | 78
+    Qubadlı rayonu | 79
+    Laçın rayonu | 80
+    Zəngilan rayonu | 81
+    Dağlıq Şirvan iqtisadi rayonu | 82
+    Ağsu rayonu | 83
+    İsmayıllı rayonu | 84
+    Qobustan rayonu | 85
+    Şamaxı rayonu | 86
+    Naxçıvan Muxtar Respublikası | 87
+    Naxçıvan şəhəri | 88
+    Babək rayonu | 89
+    Culfa rayonu | 90
+    Ordubad rayonu | 91
+    Sədərək rayonu | 92
+    Şahbuz rayonu | 93
+    Şərur rayonu | 94
+    Kəngərli rayonu | 95
+[^4]: 10 may 2019-cu il tarixli 23/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905102318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2019-cu il) ilə “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 1-yol №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2. Əsas anlayışlar” bölməsinin yeddinci hissəsində “, təsərrüfat və ya əməli idarəçiliyində” sözləri “və ya istifadəsində” sözləri ilə əvəz edilmişdir.
+[^5]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Ümumi istifadədə olan avtomobil yolları və yol qurğuları haqqında” 1-yol №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahlar” bölməsinin on doqquzuncu hissəsində “Regionlar” sözü “İqtisadi rayonlar və inzibati ərazi vahidləri” sözləri ilə əvəz edilmişdir.

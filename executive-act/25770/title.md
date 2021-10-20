@@ -200,91 +200,111 @@ Cəmi | o cümlədən əhali üçün
  | Sabit genişzolaqlı internet trafiki | EB
  | İstifadə olunan beynəlxalq internet tutumu (trafik) | Mbit/s
  | Beynəlxalq internet kanalının tutumu (tezlik diapazonu) | -//-
-III bölmə. Mobil telefon abunəçilərinin sayı, abunəçi (ildə bir dəfə, ilin yekunu üzrə doldurulur)
-Sətrin nömrəsi | Rayonların (şəhərlərin) adı | Abunəçilərin sayı
+III bölmə. Mobil telefon abunəçilərinin sayı, abunəçi (ildə bir dəfə, ilin yekunu üzrə doldurulur) [^2]
+Sətrin nömrəsi | İqtisadi rayonlar və inzibati ərazi vahidləri | Abunəçilərin sayı
 A | B | 1
- | Ölkə üzrə, cəmi
- | Bakı şəhəri
- | Abşeron iqtisadi rayonu
- | Xızı rayonu
- | Abşeron rayonu
- | Sumqayıt şəhəri
- | Gəncə-Qazax iqtisadi rayonu
- | Gəncə şəhəri
- | Qazax rayonu
- | Ağstafa rayonu
- | Tovuz rayonu
- | Şəmkir rayonu
- | Gədəbəy rayonu
- | Daşkəsən rayonu
- | Samux rayonu
- | Göygöl rayonu
- | Goranboy rayonu
- | Naftalan şəhəri
- | Şəki-Zaqatala iqtisadi rayonu
- | Balakən rayonu
- | Zaqatala rayonu
- | Qax rayonu
- | Şəki şəhəri
- | Oğuz rayonu
- | Qəbələ rayonu
- | Lənkəran iqtisadi rayonu
- | Astara rayonu
- | Lənkəran şəhəri
- | Lerik rayonu
- | Yardımlı rayonu
- | Masallı rayonu
- | Cəlilabad rayonu
- | Quba-Xaçmaz iqtisadi rayonu
- | Qusar rayonu
- | Xaçmaz rayonu
- | Quba rayonu
- | Şabran rayonu
- | Siyəzən rayonu
- | Aran iqtisadi rayonu
- | Göycay rayonu
- | Beyləqan rayonu
- | Ağcabədi rayonu
- | Bərdə rayonu
- | Neftçala rayonu
- | Biləsuvar rayonu
- | Salyan rayonu
- | Yevlax şəhəri
- | Mingəçevir şəhəri
- | Ağdaş rayonu
- | Ucar rayonu
- | Zərdab rayonu
- | Kürdəmir rayonu
- | İmişli rayonu
- | Saatlı rayonu
- | Sabirabad rayonu
- | Hacıqabul rayonu
- | Şirvan şəhəri
- | Yuxarı Qarabağ iqtisadi rayonu
- | Cəbrayıl rayonu
- | Füzuli rayonu
- | Ağdam rayonu
- | Tərtər rayonu
- | Xocalı rayonu
- | Kəlbəcər-Laçın iqtisadi rayonu
- | Kəlbəcər rayonu
- | Laçın rayonu
- | Qubadlı rayonu
- | Zəngilan rayonu
- | Dağlıq Şirvan iqtisadi rayonu
- | Qobustan rayonu
- | İsmayıllı rayonu
- | Ağsu rayonu
- | Şamaxı rayonu
- | Naxçıvan Muxtar Respublikası
- | Naxçıvan şəhəri
- | Şərur rayonu
- | Babək rayonu
- | Ordubad rayonu
- | Culfa rayonu
- | Kəngərli rayonu
- | Şahbuz rayonu
- | Sədərək rayonu
+176 | Azərbaycan Respublikası - cəmi
+177 | Bakı iqtisadi rayonu
+177.1 | Binəqədi rayonu
+177.2 | Xətai rayonu
+177.3 | Xəzər rayonu
+177.4 | Qaradağ rayonu
+177.5 | Nərimanov rayonu
+177.6 | Nəsimi rayonu
+177.7 | Nizami rayonu
+177.8 | Pirallahı rayonu
+177.9 | Sabunçu rayonu
+177.10 | Səbail rayonu
+177.11 | Suraxanı rayonu
+177.12 | Yasamal rayonu
+178 | Naxçıvan iqtisadi rayonu
+179 | Naxçıvan şəhəri
+180 | Babək rayonu
+181 | Culfa rayonu
+182 | Kəngərli rayonu
+183 | Ordubad rayonu
+184 | Sədərək rayonu
+185 | Şahbuz rayonu
+186 | Şərur rayonu
+187 | Abşeron-Xızı iqtisadi rayonu
+188 | Sumqayıt şəhəri
+189 | Abşeron rayonu
+190 | Xızı rayonu
+191 | Dağlıq Şirvan iqtisadi rayonu
+192 | Ağsu rayonu
+193 | İsmayıllı rayonu
+194 | Qobustan rayonu
+195 | Şamaxı rayonu
+196 | Gəncə-Daşkəsən iqtisadi rayonu
+197 | Gəncə şəhəri
+197.1 | Kəpəz rayonu
+197.2 | Nizami rayonu
+198 | Naftalan şəhəri
+199 | Daşkəsən rayonu
+200 | Goranboy rayonu
+201 | Göygöl rayonu
+202 | Samux rayonu
+203 | Qarabağ iqtisadi rayonu
+204 | Xankəndi şəhəri
+205 | Ağcabədi rayonu
+206 | Ağdam rayonu
+207 | Bərdə rayonu
+208 | Füzuli rayonu
+209 | Xocalı rayonu
+210 | Xocavənd rayonu
+211 | Şuşa rayonu
+212 | Tərtər rayonu
+213 | Qazax-Tovuz iqtisadi rayonu
+214 | Ağstafa rayonu
+215 | Gədəbəy rayonu
+216 | Qazax rayonu
+217 | Şəmkir rayonu
+218 | Tovuz rayonu
+219 | Quba-Xaçmaz iqtisadi rayonu
+220 | Xaçmaz rayonu
+221 | Quba rayonu
+222 | Qusar rayonu
+223 | Siyəzən rayonu
+224 | Şabran rayonu
+225 | Lənkəran-Astara iqtisadi rayonu
+226 | Astara rayonu
+227 | Cəlilabad rayonu
+228 | Lerik rayonu
+229 | Lənkəran rayonu
+230 | Masallı rayonu
+231 | Yardımlı rayonu
+232 | Mərkəzi Aran iqtisadi rayonu
+233 | Mingəçevir şəhəri
+234 | Ağdaş rayonu
+235 | Göyçay rayonu
+236 | Kürdəmir rayonu
+237 | Ucar rayonu
+238 | Yevlax rayonu
+239 | Zərdab rayonu
+240 | Mil-Muğan iqtisadi rayonu
+241 | Beyləqan rayonu
+242 | İmişli rayonu
+243 | Saatlı rayonu
+244 | Sabirabad rayonu
+245 | Şəki-Zaqatala iqtisadi rayonu
+246 | Balakən rayonu
+247 | Qax rayonu
+248 | Qəbələ rayonu
+249 | Oğuz rayonu
+250 | Şəki rayonu
+251 | Zaqatala rayonu
+252 | Şərqi Zəngəzur iqtisadi rayonu
+253 | Cəbrayıl rayonu
+254 | Kəlbəcər rayonu
+255 | Qubadlı rayonu
+256 | Laçın rayonu
+257 | Zəngilan rayonu
+258 | Şirvan-Salyan iqtisadi rayonu
+259 | Şirvan şəhəri
+260 | Biləsuvar rayonu
+261 | Hacıqabul rayonu
+262 | Neftçala rayonu
+263 | Salyan rayonu
 Hesabatın tərtib olunmasına sərf edilən vaxt* _________________ (adam-saat) *Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatlarla müəyyənləşdirilir və dövr ərzində hər hansı hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayının onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır. _________________________________________ ___________________________________ İcraçının vəzifəsi, soyadı, adı, telefon nömrəsi Rəhbərin soyadı, adı və imzası “______” ______________ 20 __ il
  | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2018-ci il 16 noyabr tarixli 39/18 nömrəli qərarı ilə təsdiq edilmişdir.
 “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının doldurulmasına dair
@@ -377,10 +397,11 @@ Müvəqqəti genişzolaqlı qoşulma istifadəçiləri (məsələn, PWLAN qaynar
 173-cü sətirdə son istifadəçinin qoşulma məntəqəsində ölçülən və genişzolaqlı stasionar abunəçilər tərəfindən təşkil edilən trafikin həcmi göstərilir. Bu, həmçinin giriş və çıxış trafikin həcmi ümumiləşdirildiyi halda ölçülməlidir. Bura irimiqyaslı trafik, məhdud çərçivədə internetə qoşulma, IPTV və kabel TV trafiki daxil edilməməlidir.
 174-cü sətirdə İnternet trafiki daşıyan beynəlxalq fiber-optik kabellərin və radio rabitə xətlərinin orta hesabla götürülən trafik yükü qeyd olunur. Burada bütün beynəlxalq internet xətləri ilə ötürülən trafik nəzərə alınmalıdır. Əgər trafik qeyri-bərabər şəkildə ötürülərsə (yəni, çıxış trafikinə nisbətən giriş trafiki nisbətən çox olarsa), o zaman orta hesabla götürülən giriş trafikinin yükü təmin edilməlidir. Müxtəlif beynəlxalq internet xətlərinin orta hesabla götürülən ümumi trafik yükü hər bir xəttin orta hesabla götürülən trafik yükünə əlavə kimi qəbul edilə bilər.
 175-ci sətirdə internet trafiki daşıyan beynəlxalq fiber-optik kabellərin ümumi buraxılma imkanı göstərilir. Beynəlxalq xətlərə malik olan trans-milli operatorların beynəlxalq internet tezlik diapazonu, o cümlədən yerli internet xidməti provayderlərinə beynəlxalq internet xidmətini icarəyə verən irimiqyaslı şirkətlərin qoşulma imkanları bura aid edilməlidir. Əgər trafik tutumunda uyğunsuzluq olarsa (yəni, çıxış trafikinə nisbətən giriş trafik həcmi çox olarsa), giriş trafik həcmi təmin edilməlidir.
-“Mobil telefon abunəçilərinin sayı” adlı üçüncü bölmədə abunəçilərin sayı əks olunur (sətir 176-257). Bu bölmə ildə bir dəfə, dördüncü rübdə doldurulur.
+“Mobil telefon abunəçilərinin sayı” adlı üçüncü bölmədə abunəçilərin sayı əks olunur (sətir 176-263). Bu bölmə ildə bir dəfə, dördüncü rübdə doldurulur. [^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 dekabr 2017-ci il tarixli 32/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712273218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2018-ci il)
 2. 16 noyabr 2018-ci il tarixli 39/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811163918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 noyabr 2018-ci il)
+3. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 dekabr 2017-ci il tarixli 32/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712273218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2018-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının “I bölmə. Rabitə xidmətlərinin dəyər ifadəsində həcmi, manat” cədvəlinin A sütunu üzrə 3-cü sətrində “Feldyeger-poçt və xüsusi” sözləri “Xüsusi” sözü ilə əvəz edilmişdir.
@@ -775,3 +796,91 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Digər sətirlərdə isə (sətir 80-85) sair xidmətlərdən əldə olunan gəlirlərin daha ətraflı göstərilməsi nəzərdə tutulur.
     Əməliyyatlar sütunlarda (sütun 1-10) ölkələr üzrə göstərilir.
     86-cı sətirdə hesabatın tərtib olunmasına sərf edilən vaxt göstərilir.
+[^2]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının III bölməsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    III bölmə. Mobil telefon abunəçilərinin sayı, abunəçi (ildə bir dəfə, ilin yekunu üzrə doldurulur)
+    Sətrin nömrəsi | Rayonların (şəhərlərin) adı | Abunəçilərin sayı
+    A | B | 1
+     | Ölkə üzrə, cəmi
+     | Bakı şəhəri
+     | Abşeron iqtisadi rayonu
+     | Xızı rayonu
+     | Abşeron rayonu
+     | Sumqayıt şəhəri
+     | Gəncə-Qazax iqtisadi rayonu
+     | Gəncə şəhəri
+     | Qazax rayonu
+     | Ağstafa rayonu
+     | Tovuz rayonu
+     | Şəmkir rayonu
+     | Gədəbəy rayonu
+     | Daşkəsən rayonu
+     | Samux rayonu
+     | Göygöl rayonu
+     | Goranboy rayonu
+     | Naftalan şəhəri
+     | Şəki-Zaqatala iqtisadi rayonu
+     | Balakən rayonu
+     | Zaqatala rayonu
+     | Qax rayonu
+     | Şəki şəhəri
+     | Oğuz rayonu
+     | Qəbələ rayonu
+     | Lənkəran iqtisadi rayonu
+     | Astara rayonu
+     | Lənkəran şəhəri
+     | Lerik rayonu
+     | Yardımlı rayonu
+     | Masallı rayonu
+     | Cəlilabad rayonu
+     | Quba-Xaçmaz iqtisadi rayonu
+     | Qusar rayonu
+     | Xaçmaz rayonu
+     | Quba rayonu
+     | Şabran rayonu
+     | Siyəzən rayonu
+     | Aran iqtisadi rayonu
+     | Göycay rayonu
+     | Beyləqan rayonu
+     | Ağcabədi rayonu
+     | Bərdə rayonu
+     | Neftçala rayonu
+     | Biləsuvar rayonu
+     | Salyan rayonu
+     | Yevlax şəhəri
+     | Mingəçevir şəhəri
+     | Ağdaş rayonu
+     | Ucar rayonu
+     | Zərdab rayonu
+     | Kürdəmir rayonu
+     | İmişli rayonu
+     | Saatlı rayonu
+     | Sabirabad rayonu
+     | Hacıqabul rayonu
+     | Şirvan şəhəri
+     | Yuxarı Qarabağ iqtisadi rayonu
+     | Cəbrayıl rayonu
+     | Füzuli rayonu
+     | Ağdam rayonu
+     | Tərtər rayonu
+     | Xocalı rayonu
+     | Kəlbəcər-Laçın iqtisadi rayonu
+     | Kəlbəcər rayonu
+     | Laçın rayonu
+     | Qubadlı rayonu
+     | Zəngilan rayonu
+     | Dağlıq Şirvan iqtisadi rayonu
+     | Qobustan rayonu
+     | İsmayıllı rayonu
+     | Ağsu rayonu
+     | Şamaxı rayonu
+     | Naxçıvan Muxtar Respublikası
+     | Naxçıvan şəhəri
+     | Şərur rayonu
+     | Babək rayonu
+     | Ordubad rayonu
+     | Culfa rayonu
+     | Kəngərli rayonu
+     | Şahbuz rayonu
+     | Sədərək rayonu
+[^3]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahlar” bölməsinin “Mobil telefon abunəçilərinin sayı” hissəsinin birinci cümləsində “257” rəqəmləri “263” rəqəmləri ilə əvəz edilmişdir.

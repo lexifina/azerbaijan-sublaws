@@ -7,7 +7,7 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Aparatın Xidmət statistikası şöbəsi tərəfindən hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1. “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasına əlavə “Bədən tərbiyəsi və idmanın iqtisadi və inzibati rayonlar üzrə göstəriciləri” (əlavə olunur);
+1.2. “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasına əlavə “İqtisadi rayonlar və inzibati ərazi vahidləri üzrə bədən tərbiyəsi və idmanın göstəriciləri” (əlavə olunur);[^1]
 1.3. “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən 3 gün müddətinə Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının yenidən təsdiq edilməsi ilə əlaqədar olaraq, Dövlət Statistika Komitəsinin 2010-cu il 14 iyul tarixli 49/5 №-li sərəncamı ilə təsdiq edilmiş “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair 2009-cu il 27 oktyabr tarixli 35/5 №-li sərəncamla təsdiq edilmiş metodoloji izahlar ləğv edilsin.
@@ -16,8 +16,8 @@ QƏRARA ALIR:
 Sədrin birinci müavini | Həmid Bağırov
  | / / “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 36/09 “24” noyabr 2014-cü il Sədrin birinci müavini _____________________ Həmid Bağırov 1-idman №-li forma İllik
 R Ə S M İ S T A T İ S T İ K A H E S A B A T I BƏDƏN TƏRBİYƏSİ VƏ İDMAN HAQQINDA
-/ “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir [^1]
-Hesabat təqdim edən statistik vahidin:[^2] adı _________________________________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı _____________________________________________________ rayon (şəhərin) adı və kodu ______________________________________________________ kənd( küçənin)adı və kodu mülkiyyət növü ___________________________________________ | Tabeçiliyindən və mülkiyyət formasından asılı olmayaraq bütün bədən tərbiyəsi və idman yönümlü təşkilatlar, müxtəlif tipli idman obyektləri olan məktəbəqədər, ümumi, məktəbdənkənar, peşə, orta ixtisas və ali təhsil müəssisələri və digər təşkilatlar hesabatı fevral ayının 1-dək yerləşdiyi rayonun (şəhərin) Gənclər və İdman idarələrinə, Naxçıvan MR-də fəaliyyət göstərənlər isə aidiyyəti üzrə fevral ayının 15-dək Naxçıvan MR Gənclər və İdman Nazirliyinə təqdim etməlidirlər. Azərbaycan Respublikasının Gənclər və İdman Nazirliyi mart ayının 15-dək Dövlət Statistika Komitəsinə kağız və elektron formada www.stat.gov.az internet səhifəsində real-vaxt rejimində təqdim edir. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin internet səhifəsində əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org internet səhifə: www.stat.gov.az
+/ “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir [^2]
+Hesabat təqdim edən statistik vahidin:[^3] adı _________________________________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı _____________________________________________________ rayon (şəhərin) adı və kodu ______________________________________________________ kənd( küçənin)adı və kodu mülkiyyət növü ___________________________________________ | Tabeçiliyindən və mülkiyyət formasından asılı olmayaraq bütün bədən tərbiyəsi və idman yönümlü təşkilatlar, müxtəlif tipli idman obyektləri olan məktəbəqədər, ümumi, məktəbdənkənar, peşə, orta ixtisas və ali təhsil müəssisələri və digər təşkilatlar hesabatı fevral ayının 1-dək yerləşdiyi rayonun (şəhərin) Gənclər və İdman idarələrinə, Naxçıvan MR-də fəaliyyət göstərənlər isə aidiyyəti üzrə fevral ayının 15-dək Naxçıvan MR Gənclər və İdman Nazirliyinə təqdim etməlidirlər. Azərbaycan Respublikasının Gənclər və İdman Nazirliyi mart ayının 15-dək Dövlət Statistika Komitəsinə kağız və elektron formada www.stat.gov.az internet səhifəsində real-vaxt rejimində təqdim edir. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin internet səhifəsində əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org internet səhifə: www.stat.gov.az
 / Hesabat formasının kodu Statistik vahidin identifikasiya (statistik) kodu VÖEN / 03112218
 20___ il
 I bölmə. İdman qurğuları və bədən tərbiyəsi - sağlamlıq mərkəzləri
@@ -56,15 +56,15 @@ Digər qurğular | 25
 II Bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar
  | Sətrin kodu | Müəssisələr, təşkilatlar, birliklərin sayı | Bədən tərbiyəsi və idmanla məşğul olanların ümumi sayı | Məşğul olanların ümumi sayından (2-ci sütundan) - pullu ödənişlə
 Cəmi | onlardan:
-qadınlar | [^3] əlilliyi olan şəxslər | 3-5 yaşlı uşaqlar | 6-13 yaşlı uşaqlar | 14-17 yaşlı uşaqlar | 18-29 yaşlı gənclər | Bədən tərbiyəsi dərslərində iştirak edənlər | kənd yerlərində
+qadınlar | [^4] əlilliyi olan şəxslər | 3-5 yaşlı uşaqlar | 6-13 yaşlı uşaqlar | 14-17 yaşlı uşaqlar | 18-29 yaşlı gənclər | Bədən tərbiyəsi dərslərində iştirak edənlər | kənd yerlərində
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
 Cəmi (27-37 sətirlərin cəmi) | 26
 o cümlədən: məktəbəqədər təhsil müəssisələrində | 27
 ümumi təhsil müəssisələrində | 28
-peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində)[^4] | 29
+peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində)[^5] | 29
 orta ixtisas təhsil müəssisələrində | 30
 ali təhsil müəssisələrində | 31
-məktəbdənkənar təhsil müəssisələrində[^5] | 32
+məktəbdənkənar təhsil müəssisələrində[^6] | 32
 bədən tərbiyəsi kollektivlərində | 33
 idman klublarında | 34
 idman cəmiyyətlərində | 35
@@ -78,10 +78,10 @@ Cəmi (39-49 sətirlərin cəmi) | 38
 o cümlədən:
 məktəbəqədər təhsil müəssisələrində | 39
 ümumi təhsil müəssisələrində | 40
-peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində)[^6] | 41
+peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində)[^7] | 41
 orta ixtisas təhsil müəssisələrində | 42
 ali təhsil müəssisələrində | 43
-məktəbdənkənar təhsil müəssisələrində[^7] | 44
+məktəbdənkənar təhsil müəssisələrində[^8] | 44
 bədən tərbiyəsi kollektivlərində | 45
 idman klublarında | 46
 idman cəmiyyətlərində | 47
@@ -177,10 +177,10 @@ Cəmi (117-127 sətirlərin cəmi) | 116
 o cümlədən: | 117
 məktəbəqədər təhsil müəssisələrində
 ümumi təhsil müəssisələrində | 118
-peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində)[^8] | 119
+peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində)[^9] | 119
 orta ixtisas təhsil müəssisələrində | 120
 ali təhsil müəssisələrində | 121
-məktəbdənkənar təhsil müəssisələrində[^9] | 122
+məktəbdənkənar təhsil müəssisələrində[^10] | 122
 bədən tərbiyəsi kollektivlərində | 123
 idman klublarında | 124
 idman cəmiyyətlərində | 125
@@ -190,128 +190,113 @@ Hesabatın tərtib olunmasına sərf edilən vaxt ________ (adam-saat)
 "_____" ________________ 20 __ il
 _______________________________ |  |  |  |  |  |  |  |  |  | ___________________ |  | _________________________________
 icraçının adı,soyadı və telefon №-si |  |  |  |  |  |  |  |  | imza |  | rəhbərin adı, soyadı
- |  |  |  |  |  |  |  |  | Bədən tərbiyəsi və idman haqqında 1-idman №-li illik rəsmi statistika hesabatı formasına
- |  |  |  |  |  |  |  |  | Əlavə
-Bədən tərbiyəsi və idmanın iqtisadi və inzibati rayonlar üzrə göstəriciləri
-İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyə-si və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
+ |  |  |  |  |  | Bədən tərbiyəsi və idman haqqında 1-idman №-li illik rəsmi statistika hesabatı formasına
+ |  |  |  |  |  | Əlavə
+İqtisadi rayonlar və inzibati ərazi vahidləri üzrə bədən tərbiyəsi və idmanın göstəriciləri[^11]
+İqtisadi rayonlar və inzibati ərazi vahidləri | Sətrin kodu | İdman qurğularının sayı | İdman saraylarının say | Olimpiya İdman komplek slərinin sayı | Tribunala rında 1500 və daha çox yer olan stadionlar | Tribunalarında 1500-dən aşağı yer olan stadionlar | Kompleks idman qurğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaqlarının idman zalları | Bədən tərbiyəsi və idmanla məşğul olanların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
 Azərbaycan Respublikası - cəmi | 1
-Bakı şəhəri - cəmi | 2
-o cümlədən:
-Binəqədi rayonu | 3
-Qaradağ rayonu | 4
-Xəzər rayonu | 5
-Səbail rayonu | 6
-Sabunçu rayonu | 7
-Suraxanı rayonu | 8
-Nərimanov rayonu | 9
-Nəsimi rayonu | 10
-Nizami rayonu | 11
-Xətai rayonu | 12
-Yasamal rayonu | 13
-Pirallahı rayonu | 14
-Abşeron iqtisadi rayonu - cəmi | 15
-o cümlədən:
-Xızı rayonu | 16
-Abşeron rayonu | 17
-Sumqayıt şəhər | 18
- |  |  |  |  |  |  |  |  |  |  | cədvəlin ardı
-İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala-rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyə-si və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
-A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
-Gəncə - Qazax iqtisadi rayonu - cəmi | 19
-o cümlədən:
-Gəncə şəhər | 20
-Qazax rayonu | 21
-Ağstafa rayonu | 22
-Tovuz rayonu | 23
-Şəmkir rayonu | 24
-Gədəbəy rayonu | 25
-Daşkəsən rayonu | 26
+Bakı iqtisadi rayonu | 2
+Binəqədi rayonu | 2.1
+Xətai rayonu | 2.2
+Xəzər rayonu | 2.3
+Qaradağ rayonu | 2.4
+Nərimanov rayonu | 2.5
+Nəsimi rayonu | 2.6
+Nizami rayonu | 2.7
+Pirallahı rayonu | 2.8
+Sabunçu rayonu | 2.9
+Səbail rayonu | 2.10
+Suraxanı rayonu | 2.11
+Yasamal rayonu | 2.12
+Naxçıvan iqtisadi rayonu | 3
+Naxçıvan şəhəri | 4
+Babək rayonu | 5
+Culfa rayonu | 6
+Kəngərli rayonu | 7
+Ordubad rayonu | 8
+Sədərək rayonu | 9
+Şahbuz rayonu | 10
+Şərur rayonu | 11
+Abşeron-Xızı iqtisadi rayonu | 12
+Sumqayıt şəhəri | 13
+Abşeron rayonu | 14
+Xızı rayonu | 15
+Dağlıq Şirvan iqtisadi rayonu | 16
+Ağsu rayonu | 17
+İsmayıllı rayonu | 18
+Qobustan rayonu | 19
+Şamaxı rayonu | 20
+Gəncə-Daşkəsən iqtisadi rayonu | 21
+Gəncə şəhəri | 22
+Kəpəz rayonu | 22.1
+Nizami rayonu | 22.2
+Naftalan şəhəri | 23
+Daşkəsən rayonu | 24
+Goranboy rayonu | 25
+Göygöl rayonu | 26
 Samux rayonu | 27
-Göygöl rayonu | 28
-Goranboy rayonu | 29
-Naftalan şəhər | 30
-Şəki - Zaqatala iqtisadi rayonu - cəmi | 31
-o cümlədən:
-Balakən rayonu | 32
-Zaqatala rayonu | 33
-Qax rayonu | 34
-Şəki rayonu | 35
-Oğuz rayonu | 36
-Qəbələ rayonu | 37
-Lənkəran iqtisadi rayonu - cəmi | 38
-o cümlədən:
-Astara rayonu | 39
-Lənkəran rayonu | 40
-Lerik rayonu | 41
-Yardımlı rayonu | 42
-Masallı rayonu | 43
-Cəlilabad rayonu | 44
- |  |  |  |  |  |  |  |  |  |  | cədvəlin ardı
-İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala- rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyəsi və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
-A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
-Quba -Xaçmaz iqtisadi rayonu - cəmi | 45
-o cümlədən:
-Qusar rayonu | 46
-Xaçmaz rayonu | 47
-Quba rayonu | 48
+Qarabağ iqtisadi rayonu | 28
+Xankəndi şəhəri | 29
+Ağcabədi rayonu | 30
+Ağdam rayonu | 31
+Bərdə rayonu | 32
+Füzuli rayonu | 33
+Xocalı rayonu | 34
+Xocavənd rayonu | 35
+Şuşa rayonu | 36
+Tərtər rayonu | 37
+Qazax-Tovuz iqtisadi rayonu | 38
+Ağstafa rayonu | 39
+Gədəbəy rayonu | 40
+Qazax rayonu | 41
+Şəmkir rayonu | 42
+Tovuz rayonu | 43
+Quba-Xaçmaz iqtisadi rayonu | 44
+Xaçmaz rayonu | 45
+Quba rayonu | 46
+Qusar rayonu | 47
+Siyəzən rayonu | 48
 Şabran rayonu | 49
-Siyəzən rayonu | 50
-Aran iqtisadi rayonu - cəmi | 51
-o cümlədən:
-Göyçay rayonu | 52
-Beyləqan rayonu | 53
-Ağcabədi rayonu | 54
-Bərdə rayonu | 55
-Neftçala rayonu | 56
-Biləsuvar rayonu | 57
-Salyan rayonu | 58
-Yevlax rayonu | 59
-Mingəçevir şəhəri | 60
-Ağdaş rayonu | 61
+Lənkəran-Astara iqtisadi rayonu | 50
+Astara rayonu | 51
+Cəlilabad rayonu | 52
+Lerik rayonu | 53
+Lənkəran rayonu | 54
+Masallı rayonu | 55
+Yardımlı rayonu | 56
+Mərkəzi Aran iqtisadi rayonu | 57
+Mingəçevir şəhəri | 58
+Ağdaş rayonu | 59
+Göyçay rayonu | 60
+Kürdəmir rayonu | 61
 Ucar rayonu | 62
-Zərdab rayonu | 63
-Kürdəmir rayonu | 64
-İmişli rayonu | 65
-Saatlı rayonu | 66
-Sabirabad rayonu | 67
-Hacıqabul rayonu | 68
-Şirvan şəhər | 69
-Yuxarı Qarabağ iqtisadi rayonu - cəmi | 70
-o cümlədən:
-Cəbrayıl rayonu | 71
-Füzuli rayonu | 72
-Ağdam rayonu | 73
-Tərtər rayonu | 74
-Xocalı rayonu | 75
-Şuşa rayonu | 76
-Xocavənd rayonu | 77
-Xankəndi şəhər | 78
- |  |  |  |  |  |  |  |  |  |  | cədvəlin ardı
-İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyə-si və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
-A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
-Kəlbəcər - Laçın iqtisadi rayonu - cəmi | 79
-o cümlədən:
-Kəlbəcər rayonu | 80
+Yevlax rayonu | 63
+Zərdab rayonu | 64
+Mil-Muğan iqtisadi rayonu | 65
+Beyləqan rayonu | 66
+İmişli rayonu | 67
+Saatlı rayonu | 68
+Sabirabad rayonu | 69
+Şəki-Zaqatala iqtisadi rayonu | 70
+Balakən rayonu | 71
+Qax rayonu | 72
+Qəbələ rayonu | 73
+Oğuz rayonu | 74
+Şəki rayonu | 75
+Zaqatala rayonu | 76
+Şərqi Zəngəzur iqtisadi rayonu | 77
+Cəbrayıl rayonu | 78
+Kəlbəcər rayonu | 79
+Qubadlı rayonu | 80
 Laçın rayonu | 81
-Qubadlı rayonu | 82
-Zəngilan rayonu | 83
-Dağlıq Şirvan iqtisadi rayonu - cəmi | 84
-o cümlədən:
-Qobustan rayonu | 85
-İsmayıllı rayonu | 86
-Ağsu rayonu | 87
-Şamaxı rayonu | 88
-Naxçıvan iqtisadi rayonu - cəmi | 89
-o cümlədən:
-Naxçıvan şəhər | 90
-Babək rayonu | 91
-Culfa rayonu | 92
-Kəngərli rayonu | 93
-Ordubad rayonu | 94
-Sədərək rayonu | 95
-Şahbuz rayonu | 96
-Şərur rayonu | 97
+Zəngilan rayonu | 82
+Şirvan-Salyan iqtisadi rayonu | 83
+Şirvan şəhəri | 84
+Biləsuvar rayonu | 85
+Hacıqabul rayonu | 86
+Neftçala rayonu | 87
+Salyan rayonu | 88
 "_____" ________________ 20 __ il
 _______________________________ |  |  |  |  |  | ___________________ | _________________________________
 icraçının adı, soyadı və telefon №-si |  |  |  |  |  | imza | rəhbərin adı, soyadı
@@ -319,7 +304,7 @@ icraçının adı, soyadı və telefon №-si |  |  |  |  |  | imza | rəhbərin
 “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatının doldurulmasına dair
 GÖSTƏRİŞ
 Azərbaycan Respublikasının “Bədən tərbiyəsi və idman haqqında” 30 iyun 2009-cu il tarixli Qanununun 4.0.24-cü bəndinə uyğun olaraq ölkə ərazisində fəaliyyət göstərən, tabeçiliyindən və mülkiyyət formasından asılı olmayaraq bütün bədən tərbiyəsi və idman yönümlü təşkilatlar, müxtəlif tipli idman məktəbləri il ərzindəki fəaliyyətlərinin yekunları haqqında təsdiq edilmiş forma əsasında statistik hesabatlar hazırlamalı və yerli gənclər və idman (baş) idarələrinə təqdim etməlidirlər.
-1-idman nömrəli hesabat formasının müvafiq sətirlərində təlim-məşq, idman sağlamlıq və yarış keçirilməsi üçün nəzərdə tutulan, idman növləri üzrə qaydalara cavab verən, pasportu və yaxud uçot vərəqəsi olan, müəyyən olunmuş qaydada bədən tərbiyəsi və idman üzrə dövlət idarəetmə orqanlarında qeydiyyatdan keçmiş idman obyektlərinin, eləcə də məktəbəqədər, ümumi, məktəbdənkənar, peşə, orta ixtisas və ali təhsil müəssisələrinin, əlilliyi olan şəxslərlə işləyən idman təşkilatlarının, əhali arasında bədən tərbiyəsi və idman üzrə iş aparan müvafiq icra hakimiyyəti orqanlarının və bələdiyyələrin öz fəaliyyətləri barədə məlumatları göstərilir.[^10]
+1-idman nömrəli hesabat formasının müvafiq sətirlərində təlim-məşq, idman sağlamlıq və yarış keçirilməsi üçün nəzərdə tutulan, idman növləri üzrə qaydalara cavab verən, pasportu və yaxud uçot vərəqəsi olan, müəyyən olunmuş qaydada bədən tərbiyəsi və idman üzrə dövlət idarəetmə orqanlarında qeydiyyatdan keçmiş idman obyektlərinin, eləcə də məktəbəqədər, ümumi, məktəbdənkənar, peşə, orta ixtisas və ali təhsil müəssisələrinin, əlilliyi olan şəxslərlə işləyən idman təşkilatlarının, əhali arasında bədən tərbiyəsi və idman üzrə iş aparan müvafiq icra hakimiyyəti orqanlarının və bələdiyyələrin öz fəaliyyətləri barədə məlumatları göstərilir.[^12]
 Hesabatda mənsubiyyətindən asılı olmayaraq fəaliyyət göstərən və yaxud əsaslı təmirdə olan bütün idman obyektləri qeydə alınmalıdır.
 Müəssisə, təşkilat və ya təhsil ocağının bir neçə idman obyekti olduğu halda, həmin müəssisənin məsul işçisi hesabat formasının I-III və V bölmələrinin müvafiq sətirlərini dolduraraq onların cəmlərini 1-ci, 26-cı, 38-ci və 112-ci sətirlərdə göstərməlidir. IV bölmədə idman növləri üzrə məşğul olanların cəmi 111-ci sətirdə verilməlidir.
 I bölmə. İdman qurğuları və bədən tərbiyəsi-sağlamlıq mərkəzləri
@@ -346,7 +331,7 @@ Məsələn, kənd yerində yerləşən və sahəsi 9x18 m olan bir idman zalı v
 II bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar
 II bölmədə əhalinin müxtəlif yaş qrupları arasında müəssisə, təşkilat və təhsil ocaqları üzrə idman və bədən tərbiyəsi ilə məşğul olanların sayı öz əksini tapmalıdır. II bölmə 12 sətirdən (26-37) və 11 sütundan (1-11) ibarətdir.
 Bədən tərbiyəsi və idmanla məşğul olanlar haqqında məlumatlar qrup, bölmə və seksiyaların hesabat jurnalları əsasında doldurulur. Bir neçə idman növü ilə məşğul olanlar yalnız bir idman növü üzrə qeydə alınır. 26-cı sətir üzrə göstəricilər 27-37-ci sətirlərdə qeyd olunan göstəricilərin cəminə bərabər olmalıdır. Bu bölmənin 26-cı sətrinin 1-ci sütununda hesabat təqdim edən təşkilatın əhatə etdiyi müəssisələrin, təşkilatların, təhsil müəssisələrinin, birliklərin və s. bütövlükdə ümum sayı göstərilir. 27-37-ci sətirlərin 1-ci sütunları ilə müvafiq təşkilatların ümumi sayı göstərilir. Bu bölmənin 26-cı sətrinin 2-ci sütununda müəssisə, təşkilat və təhsil ocaqlarında bədən tərbiyəsi, eləcə də idmanla məşğul olanların ümumi sayı qeyd olunduğundan bu göstərici, təkcə idmanla məşğul olanların sayını əks etdirən IV bölmənin 111-ci sətrinin 2-ci sütunundakı göstəricilərdən yüksək olmalıdır.
-27-ci sətirdə məktəbəqədər təhsil müəssisələrində, 28-ci sətirdə ümumi təhsil müəssisələrində (dövlət və ya qeyri-dövlət ibtidai, orta, tam orta ümumtəhsil məktəbləri, gimnaziyalar, liseylər və digər ümumi təhsil verən müəssisələr), 29-cu sətirdə peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində), 30-cu sətirdə orta ixtisas təhsil müəssisələrində, 31-ci sətirdə ali təhsil müəssisələrində, 32-ci sətirdə məktəbdənkənar təhsil müəssisələrində, 33-cü sətirdə bədən tərbiyəsi kollektivlərində (bədən tərbiyəsi və idman siyasətini həyata keçirən dövlət orqanları və bələdiyyə nəzdində olan nümayəndəliklər, mənzil kommunal təsərrüfat idarələrinin nəzdində olan kollektivlər, mülkiyyətindən asılı olmayaraq bədən tərbiyəsi-idman təşkilatları, idmançılar və onların kollektivlərində), 34-cü sətirdə idman klublarında, 35-ci sətirdə idman cəmiyyətlərində (o cümlədən İdman Sağlamlıq Mərkəzlərində), 36-cı sətirdə Olimpiya idman Komplekslərində və 37-ci sətirdə digər təşkilatlarda (bədən tərbiyəsi və idman yönümlü, lakin bu siyahıda adı göstərilməmiş dövlət və qeyri-dövlət təşkilatları) bədən tərbiyəsi və idmanla məşğul olanlar barədə məlumatlar nəzərdə tutulur.[^11]
+27-ci sətirdə məktəbəqədər təhsil müəssisələrində, 28-ci sətirdə ümumi təhsil müəssisələrində (dövlət və ya qeyri-dövlət ibtidai, orta, tam orta ümumtəhsil məktəbləri, gimnaziyalar, liseylər və digər ümumi təhsil verən müəssisələr), 29-cu sətirdə peşə təhsili müəssisələrində (peşə məktəblərində və peşə liseylərində), 30-cu sətirdə orta ixtisas təhsil müəssisələrində, 31-ci sətirdə ali təhsil müəssisələrində, 32-ci sətirdə məktəbdənkənar təhsil müəssisələrində, 33-cü sətirdə bədən tərbiyəsi kollektivlərində (bədən tərbiyəsi və idman siyasətini həyata keçirən dövlət orqanları və bələdiyyə nəzdində olan nümayəndəliklər, mənzil kommunal təsərrüfat idarələrinin nəzdində olan kollektivlər, mülkiyyətindən asılı olmayaraq bədən tərbiyəsi-idman təşkilatları, idmançılar və onların kollektivlərində), 34-cü sətirdə idman klublarında, 35-ci sətirdə idman cəmiyyətlərində (o cümlədən İdman Sağlamlıq Mərkəzlərində), 36-cı sətirdə Olimpiya idman Komplekslərində və 37-ci sətirdə digər təşkilatlarda (bədən tərbiyəsi və idman yönümlü, lakin bu siyahıda adı göstərilməmiş dövlət və qeyri-dövlət təşkilatları) bədən tərbiyəsi və idmanla məşğul olanlar barədə məlumatlar nəzərdə tutulur.[^13]
 2-ci sütunda - idman növləri üzrə bölmələrdə, qruplarda, seksiyalarda, klublarda, bədən tərbiyəsi-sağlamlıq yönümlü qruplarda məşğul olanların ümumi sayı nəzərdə tutulur.
 2-ci sütunda qeyd olunmuş bədən tərbiyəsi ilə məşğul olanların ümumi say tərkibindən:
 3-cü sütunda qadınların sayı;
@@ -361,7 +346,7 @@ III bölmə. Bədən tərbiyəsi kadrları
 Bu bölmədə müxtəlif müəssisə, təşkilat və təhsil ocaqları üzrə bədən tərbiyəsi və idmanı tədris edən bədən tərbiyəsi və idman müəssisələrinin işçilərinin sayı qeyd olunmalıdır. İdman müəssisəsi işçiləri fiziki bədən tərbiyəsi və sağlamlıq ilə məşğul olan və müvafiq normativə uyğun peşəkar sertifikatı olan şəxslərdir.
 III bölmə 12 sətirdən (38-49) və 10 sütundan (1-10) ibarətdir.
 1-ci sütunda ali və orta ixtisaslı bədən tərbiyəsi təhsili olanların (2-ci və 3-cü sütunların) cəmi göstərilir. 1-ci sütunun 38-ci sətri, 39-49-cu sətirlərinin göstəricilərinin cəmindən ibarətdir.
-Burada, 39-43-cü sətirlərdə müxtəlif təhsil ocaqlarında bədən tərbiyəsini tədris edən, bədən tərbiyəsi təhsili olan ştatlı işçilərin ümumi sayı nəzərdə tutulur. 44-49-cu sətirlərdə məktəbdənkənar təhsil müəssisələri, bədən tərbiyəsi kollektivləri, idman klubları, idman cəmiyyətləri, Olimpiya idman kompleksləri və digər təşkilatlarda (bədən tərbiyəsi və idman yönümlü, lakin bu siyahıda adı göstərilməmiş dövlət və qeyri-dövlət təşkilatları) bədən tərbiyəsi təhsilli olan ştatlı işçilərin sayı qeyd olunur.[^12]
+Burada, 39-43-cü sətirlərdə müxtəlif təhsil ocaqlarında bədən tərbiyəsini tədris edən, bədən tərbiyəsi təhsili olan ştatlı işçilərin ümumi sayı nəzərdə tutulur. 44-49-cu sətirlərdə məktəbdənkənar təhsil müəssisələri, bədən tərbiyəsi kollektivləri, idman klubları, idman cəmiyyətləri, Olimpiya idman kompleksləri və digər təşkilatlarda (bədən tərbiyəsi və idman yönümlü, lakin bu siyahıda adı göstərilməmiş dövlət və qeyri-dövlət təşkilatları) bədən tərbiyəsi təhsilli olan ştatlı işçilərin sayı qeyd olunur.[^14]
 2-ci sütunda–ali bədən tərbiyəsi təhsili bütün işçilərin;
 3-cü sütunda– orta ixtisas bədən tərbiyəsi təhsilli bütün işçilərin;
 4-cü sütunda-1-ci sütunda qeyd olunmuş bədən tərbiyəsi işçilərinin ümumi say tərkibindən qadınların sayı;
@@ -403,22 +388,147 @@ Hesabatda göstərilən məlumatlar aparılan sənədlər əsasında ilin əvvə
 Hesabatda hər hansı bir göstərici olmadığı halda həmin sütunun sətrində xətt çəkilir.
 Hesabatı imzalayan vəzifəli şəxs orada göstərilən məlumatların düzgünlüyünə görə şəxsən məsuliyyət daşıyır.
 Hesabat formasını doldurduqdan sonra, hesabatın doldurulmasına sərf edilən vaxt, icra edənin vəzifəsi, soy adı, telefon nömrəsi qeyd edilir. Hazır hesabat formasına rəhbərin imzası, soy adı və formanın doldurulma tarixi göstərilir.
-Hesabat formasının əlavəsində bədən tərbiyəsi və idmanın iqtisadı və inzibati rayonlar üzrə göstəriciləri doldurulur.
+Hesabat formasının əlavəsində iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bədən tərbiyəsi və idmanın göstəriciləri doldurulur. [^15]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il)
 2. 5 mart 2019-cu il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903051009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 mart 2019-cu il)
+3. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 mart 2019-cu il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903051009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 mart 2019-cu il) ilə “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasının “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə əvəz edilmişdir, “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu” və “kənd (küçənin) adı və kodu” sözləri çıxarılmışdır.
-[^2]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə və “ilk peşə ixtisası” sözləri “məktəbdənkənar, peşə” sözləri ilə əvəz edilmişdir.
-[^3]: 5 mart 2019-cu il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903051009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 mart 2019-cu il) ilə “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasının “II Bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” cədvəlinin 4-cü sütununun və “IV bölmə. İdman növləri üzrə məşğul olanlar” cədvəlinin 7-ci sütununun adlarında “əlillər” sözü “əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.
-[^4]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “II Bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” cədvəlinin A sütunun 29-cu sətirdə “ilk peşə-ixtisas” sözləri “peşə təhsili” sözləri ilə əvəz edilmişdir və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır.
-[^5]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “II Bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” cədvəlinin A sütunun 32-ci sətirdə “idman məktəblərində” sözləri “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^6]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “III Bölmə. Bədən tərbiyəsi kadrları” cədvəlinin A sütunun 41-ci sətirdə “ilk peşə-ixtisas” sözləri “peşə təhsili” sözləri ilə əvəz edilmişdir və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır.
-[^7]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “III Bölmə. Bədən tərbiyəsi kadrları” cədvəlinin A sütunun 44-cü sətirdə “idman məktəblərində” sözləri “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^8]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “VI bölmə. Maliyyə vəsaitlərinin daxil olması və istifadə edilməsi (min manat, onda bir dəqiqliklə)” cədvəlinin A sütunun 119-cu sətirdə “ilk peşə-ixtisas” sözləri “peşə təhsili” sözləri ilə əvəz edilmişdir və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır.
-[^9]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “VI bölmə. Maliyyə vəsaitlərinin daxil olması və istifadə edilməsi (min manat, onda bir dəqiqliklə)” cədvəlinin A sütunun 122-ci sətirdə “idman məktəblərində” sözləri “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^10]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə preambulanın ikinci hissəsində “ümumi,” sözündən sonra “məktəbdənkənar,” sözü əlavə edilmişdir və “ilk peşə ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+[^1]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə 1.2-ci bənddə “Bədən tərbiyəsi və idmanın iqtisadi və inzibati rayonlar üzrə” sözləri “İqtisadi rayonlar və inzibati ərazi vahidləri üzrə bədən tərbiyəsi və idmanın” sözləri ilə əvəz edilmişdir.
+[^2]: 5 mart 2019-cu il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903051009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 mart 2019-cu il) ilə “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasının “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə əvəz edilmişdir, “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu” və “kənd (küçənin) adı və kodu” sözləri çıxarılmışdır.
+[^3]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə və “ilk peşə ixtisası” sözləri “məktəbdənkənar, peşə” sözləri ilə əvəz edilmişdir.
+[^4]: 5 mart 2019-cu il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903051009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 mart 2019-cu il) ilə “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasının “II Bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” cədvəlinin 4-cü sütununun və “IV bölmə. İdman növləri üzrə məşğul olanlar” cədvəlinin 7-ci sütununun adlarında “əlillər” sözü “əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.
+[^5]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “II Bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” cədvəlinin A sütunun 29-cu sətirdə “ilk peşə-ixtisas” sözləri “peşə təhsili” sözləri ilə əvəz edilmişdir və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır.
+[^6]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “II Bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” cədvəlinin A sütunun 32-ci sətirdə “idman məktəblərində” sözləri “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^7]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “III Bölmə. Bədən tərbiyəsi kadrları” cədvəlinin A sütunun 41-ci sətirdə “ilk peşə-ixtisas” sözləri “peşə təhsili” sözləri ilə əvəz edilmişdir və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır.
+[^8]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “III Bölmə. Bədən tərbiyəsi kadrları” cədvəlinin A sütunun 44-cü sətirdə “idman məktəblərində” sözləri “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^9]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “VI bölmə. Maliyyə vəsaitlərinin daxil olması və istifadə edilməsi (min manat, onda bir dəqiqliklə)” cədvəlinin A sütunun 119-cu sətirdə “ilk peşə-ixtisas” sözləri “peşə təhsili” sözləri ilə əvəz edilmişdir və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır.
+[^10]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “VI bölmə. Maliyyə vəsaitlərinin daxil olması və istifadə edilməsi (min manat, onda bir dəqiqliklə)” cədvəlinin A sütunun 122-ci sətirdə “idman məktəblərində” sözləri “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^11]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasına Əlavə yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Bədən tərbiyəsi və idmanın iqtisadi və inzibati rayonlar üzrə göstəriciləri
+    İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyə-si və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
+    A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+    Azərbaycan Respublikası - cəmi | 1
+    Bakı şəhəri - cəmi | 2
+    o cümlədən:
+    Binəqədi rayonu | 3
+    Qaradağ rayonu | 4
+    Xəzər rayonu | 5
+    Səbail rayonu | 6
+    Sabunçu rayonu | 7
+    Suraxanı rayonu | 8
+    Nərimanov rayonu | 9
+    Nəsimi rayonu | 10
+    Nizami rayonu | 11
+    Xətai rayonu | 12
+    Yasamal rayonu | 13
+    Pirallahı rayonu | 14
+    Abşeron iqtisadi rayonu - cəmi | 15
+    o cümlədən:
+    Xızı rayonu | 16
+    Abşeron rayonu | 17
+    Sumqayıt şəhər | 18
+     |  |  |  |  |  |  |  |  |  |  | cədvəlin ardı
+    İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala-rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyə-si və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
+    A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+    Gəncə - Qazax iqtisadi rayonu - cəmi | 19
+    o cümlədən:
+    Gəncə şəhər | 20
+    Qazax rayonu | 21
+    Ağstafa rayonu | 22
+    Tovuz rayonu | 23
+    Şəmkir rayonu | 24
+    Gədəbəy rayonu | 25
+    Daşkəsən rayonu | 26
+    Samux rayonu | 27
+    Göygöl rayonu | 28
+    Goranboy rayonu | 29
+    Naftalan şəhər | 30
+    Şəki - Zaqatala iqtisadi rayonu - cəmi | 31
+    o cümlədən:
+    Balakən rayonu | 32
+    Zaqatala rayonu | 33
+    Qax rayonu | 34
+    Şəki rayonu | 35
+    Oğuz rayonu | 36
+    Qəbələ rayonu | 37
+    Lənkəran iqtisadi rayonu - cəmi | 38
+    o cümlədən:
+    Astara rayonu | 39
+    Lənkəran rayonu | 40
+    Lerik rayonu | 41
+    Yardımlı rayonu | 42
+    Masallı rayonu | 43
+    Cəlilabad rayonu | 44
+     |  |  |  |  |  |  |  |  |  |  | cədvəlin ardı
+    İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala- rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyəsi və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
+    A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+    Quba -Xaçmaz iqtisadi rayonu - cəmi | 45
+    o cümlədən:
+    Qusar rayonu | 46
+    Xaçmaz rayonu | 47
+    Quba rayonu | 48
+    Şabran rayonu | 49
+    Siyəzən rayonu | 50
+    Aran iqtisadi rayonu - cəmi | 51
+    o cümlədən:
+    Göyçay rayonu | 52
+    Beyləqan rayonu | 53
+    Ağcabədi rayonu | 54
+    Bərdə rayonu | 55
+    Neftçala rayonu | 56
+    Biləsuvar rayonu | 57
+    Salyan rayonu | 58
+    Yevlax rayonu | 59
+    Mingəçevir şəhəri | 60
+    Ağdaş rayonu | 61
+    Ucar rayonu | 62
+    Zərdab rayonu | 63
+    Kürdəmir rayonu | 64
+    İmişli rayonu | 65
+    Saatlı rayonu | 66
+    Sabirabad rayonu | 67
+    Hacıqabul rayonu | 68
+    Şirvan şəhər | 69
+    Yuxarı Qarabağ iqtisadi rayonu - cəmi | 70
+    o cümlədən:
+    Cəbrayıl rayonu | 71
+    Füzuli rayonu | 72
+    Ağdam rayonu | 73
+    Tərtər rayonu | 74
+    Xocalı rayonu | 75
+    Şuşa rayonu | 76
+    Xocavənd rayonu | 77
+    Xankəndi şəhər | 78
+     |  |  |  |  |  |  |  |  |  |  | cədvəlin ardı
+    İqtisadi rayonlar | Sətrin kodu | İdman qurğularının sayı | Idman sarayları-nın say | Olimpiya İdman kompleks-lərinin sayı | Tribunala rında 1500 və daha çox yer olan stadionlar | Tribunala-rında1500-dən aşağı yer olan stadionlar | Kompleks idman qur-ğusu | Üzgüçülük hovuzları | Atıcılıq tirləri | Təhsil ocaq-larının idman zalları | Bədən tərbiyə-si və idmanla məşğul olan-ların ümumi sayı | o cümlədən qadınlar | Təşkilatların ümumi sayı
+    A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
+    Kəlbəcər - Laçın iqtisadi rayonu - cəmi | 79
+    o cümlədən:
+    Kəlbəcər rayonu | 80
+    Laçın rayonu | 81
+    Qubadlı rayonu | 82
+    Zəngilan rayonu | 83
+    Dağlıq Şirvan iqtisadi rayonu - cəmi | 84
+    o cümlədən:
+    Qobustan rayonu | 85
+    İsmayıllı rayonu | 86
+    Ağsu rayonu | 87
+    Şamaxı rayonu | 88
+    Naxçıvan iqtisadi rayonu - cəmi | 89
+    o cümlədən:
+    Naxçıvan şəhər | 90
+    Babək rayonu | 91
+    Culfa rayonu | 92
+    Kəngərli rayonu | 93
+    Ordubad rayonu | 94
+    Sədərək rayonu | 95
+    Şahbuz rayonu | 96
+    Şərur rayonu | 97
+[^12]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə preambulanın ikinci hissəsində “ümumi,” sözündən sonra “məktəbdənkənar,” sözü əlavə edilmişdir və “ilk peşə ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
     5 mart 2019-cu il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903051009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 mart 2019-cu il) ilə “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in preambulasının ikinci hissəsində “əlillərlə” sözləri “əlilliyi olan şəxslərlə” sözləri ilə, “II bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” bölməsinin beşinci hissəsinin üçüncü abzasında və “IV bölmə. İdman növləri üzrə məşğul olanlar” bölməsinin üçüncü hissəsinin ikinci cümləsində “əlillərin” sözü “əlilliyi olan şəxslərin” sözləri ilə əvəz edilmişdir.
-[^11]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “II bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” bölməsinin üçüncü hissəsində “(dövlət və ya qeyri-dövlət ibtidai, orta, tam orta ümumtəhsil məktəbləri, gimnaziyalar, liseylər və digər ümumi təhsil verən müəssisələr)” sözləri və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır, “ilk peşə - ixtisas” sözləri “peşə təhsili” sözləri ilə, “idman məktəblərində” sözləri isə “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^12]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “III bölmə. Bədən tərbiyəsi kadrları” bölməsinin dördüncü hissəsində “idman məktəbləri” sözləri “məktəbdənkənar təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^13]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “II bölmə. Bədən tərbiyəsi və idmanla məşğul olanlar” bölməsinin üçüncü hissəsində “(dövlət və ya qeyri-dövlət ibtidai, orta, tam orta ümumtəhsil məktəbləri, gimnaziyalar, liseylər və digər ümumi təhsil verən müəssisələr)” sözləri və “(peşə məktəblərində və peşə liseylərində)” sözləri çıxarılmışdır, “ilk peşə - ixtisas” sözləri “peşə təhsili” sözləri ilə, “idman məktəblərində” sözləri isə “məktəbdənkənar təhsil müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^14]: 2 noyabr 2018-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 noyabr 2018-ci il) ilə “III bölmə. Bədən tərbiyəsi kadrları” bölməsinin dördüncü hissəsində “idman məktəbləri” sözləri “məktəbdənkənar təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^15]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Bədən tərbiyəsi və idman haqqında” 1-idman №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “VI bölmə. Maliyyə vəsaitlərinin daxil olması və istifadə edilməsi” bölməsinin səkkizinci hissəsində “bədən tərbiyəsi və idmanın iqtisadi və inzibati rayonlar üzrə” sözləri “iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bədən tərbiyəsi və idmanın” sözləri ilə əvəz edilmişdir.

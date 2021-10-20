@@ -128,124 +128,8 @@ Digər | 7
 IV Bölmə. Çarpayıların ixtisaslara görə bölgüsü
 / Göstəricinin adı Sətrin kodu Bakı şəhəri Naxçıvan MR Digər rayonların cəmi Respublikanın yekunu (1+2+3) / А B 1 2 3 4 / Xəstəxana çarpayılarının sayı, cəmi (I bölmə, sütun 4, sətir 1.2) 1 / o cümlədən, xəstələr üçün: terapevtik 1.1 / cərrahi 1.2 / onkoloji 1.3 / ginekoloji 1.4 / vərəm 1.5 / infeksion 1.6 / oftalmoloji 1.7 / otolorinqoloji 1.8 / dəri-zöhrəvi 1.9 / psixi 1.10 / narkoloji 1.11 / nevroloji 1.12 / hamilə və zahı qadınlar üçün 1.13 / ümumi çarpayılar 1.14 / sair çarpayılar 1.15 / Xəstəxana çarpayılarının ümumi sayından xəstə uşaqlar üçün çarpayılar, cəmi 2
 Qeyd: Terapevtik xəstələr üçün çarpayıların sayına kardioloji, qastroentoroloji, allerqoloji, bərpaedici müalicədə olan, endikrinoloji və revmatoloji, qematoloji, nevroloji, pulmonoloji; cərrahiyyə xəstələri üçün çarpayıların sayına neyrocərrahi, kardiocərrahi, travmatoloji, ortopedik, uroloji, stomatoloji, irinli, torakal, damar cərrahiyyəsi və yanıqlı xəstələr üçün çarpayılar; onkoloji xəstələr üçün çarpayıların sayına radioloji və rentgenoloji çarpayılar; xəstə uşaqlar üçün çarpayıların sayına uşaqların müalicəsi üçün təyin olunmuş bütün ixtisaslar üzrə çarpayılar daxil edilir.
-Bölmə V. Ölkənin iqtisadi və inzibati rayon və şəhərləri üzrə səhiyyənin əsas göstəriciləri
-İqtisadi və inzibati rayon və şəhərlərin adları | Sətrin kodu | Həkimlərin sayı, nəfər | Orta tibb işçilərinin sayı, nəfər | Xəstəxanaların sayı | Xəstəxana çarpayılarının sayı | Əhaliyə ambulatoriya-poliklinika yardımı göstərən müalicə müəssisələrinin sayı | Ambulator-poliklinik müəssisələrinin gücü
-A | B | 1 | 2 | 3 | 4 | 5 | 6
-Azərbaycan Respublikası - cəmi | 1
-Bakı şəhəri - cəmi | 2
-o cümlədən:
-Binəqədi rayonu | 3
-Qaradağ rayonu | 4
-Xəzər rayonu | 5
-Səbail rayonu | 6
-Sabunçu rayonu | 7
-Suraxanı rayonu | 8
-Nərimanov rayonu | 9
-Nəsimi rayonu | 10
-Nizami rayonu | 11
-Xətai rayonu | 12
-Yasamal rayonu | 13
-Pirallahı rayonu[^3] | 13-1
-Abşeron iqtisadi rayonu - cəmi | 14
-o cümlədən:
-Xızı rayonu | 15
-Abşeron rayonu | 16
-Sumqayıt şəhəri | 17
-Gəncə - Qazax iqtisadi rayonu – cəmi | 18
-o cümlədən:
-Gəncə şəhəri | 19
-Qazax rayonu | 20
-Ağstafa rayonu | 21
-Tovuz rayonu | 22
-Şəmkir rayonu | 23
-Gədəbəy rayonu | 24
-Daşkəsən rayonu | 25
-Samux rayonu | 26
-Göygöl rayonu | 27
-Goranboy rayonu | 28
-Naftalan şəhəri | 29
-Şəki - Zaqatala iqtisadi rayonu - cəmi | 30
-o cümlədən:
-Balakən rayonu | 31
-Zaqatala rayonu | 32
-Qax rayonu | 33
-Şəki şəhəri | 34
-5-ci bölmənin davamı
-İqtisadi və inzibati rayon və şəhərlərin adları | Sətrin kodu | Həkimlərin sayı, nəfər | Orta tibb işçilərinin sayı, nəfər | Xəstəxanaların sayı | Xəstəxana çarpayılarının sayı | Əhaliyə ambulatoriya-poliklinika yardımı göstərən müalicə müəssisələrinin sayı | Ambulator-poliklinik müəssisələrinin gücü
-A | B | 1 | 2 | 3 | 4 | 5 | 6
-Oğuz rayonu | 35
-Qəbələ rayonu | 36
-Lənkəran iqtisadi rayonu - cəmi | 37
-o cümlədən:
-Astara rayonu | 38
-Lənkəran şəhəri | 39
-Lerik rayonu | 40
-Yardımlı rayonu | 41
-Masallı rayonu | 42
-Cəlilabad rayonu | 43
-Quba - Xaçmaz iqtisadi rayonu - cəmi | 44
-o cümlədən:
-Qusar rayonu | 45
-Xaçmaz rayonu | 46
-Quba rayonu | 47
-Şabran rayonu | 48
-Siyəzən rayonu | 49
-Aran iqtisadi rayonu - cəmi | 50
-o cümlədən:
-Göyçay rayonu | 51
-Beyləqan rayonu | 52
-Ağcabədi rayonu | 53
-Bərdə rayonu | 54
-Neftçala rayonu | 55
-Biləsuvar rayonu | 56
-Salyan rayonu | 57
-Yevlax şəhəri | 58
-Mingəçevir şəhəri | 59
-Ağdaş rayonu | 60
-Ucar rayonu | 61
-Zərdab rayonu | 62
-Kürdəmir rayonu | 63
-İmişli rayonu | 64
-Saatlı rayonu | 65
-Sabirabad rayonu | 66
-Hacıqabul rayonu | 67
-Şirvan şəhəri | 68
-Yuxarı Qarabağ iqtisadi rayonu - cəmi | 69
-o cümlədən:
-Cəbrayıl rayonu | 70
-Füzuli rayonu | 71
-Ağdam rayonu | 72
-5-ci bölmənin davamı
-İqtisadi və inzibati rayon və şəhərlərin adları | Sətrin kodu | Həkimlərin sayı, nəfər | Orta tibb işçilərinin sayı, nəfər | Xəstəxanaların sayı | Xəstəxana çarpayılarının sayı | Əhaliyə ambulatoriya-poliklinika yardımı göstərən müalicə müəssisələrinin sayı | Ambulator-poliklinik müəssisələrinin gücü
-A | B | 1 | 2 | 3 | 4 | 5 | 6
-Tərtər rayonu | 73
-Xocalı rayonu | 74
-Şuşa rayonu | 75
-Xocavənd rayonu | 76
-Xankəndi şəhəri | 77
-Kəlbəcər-Laçın iqtisadi rayonu - cəmi | 78
-o cümlədən:
-Kəlbəcər rayonu | 79
-Laçın rayonu | 80
-Qubadlı rayonu | 81
-Zəngilan rayonu | 82
-Dağlıq Şirvan iqtisadi rayonu - cəmi | 83
-o cümlədən:
-Qobustan rayonu | 84
-İsmayıllı rayonu | 85
-Ağsu rayonu | 86
-Şamaxı rayonu | 87
-Naxçıvan iqtisadi rayonu - cəmi | 88
-o cümlədən:
-Naxçıvan şəhəri ə/d | 89
-Babək rayonu | 90
-Culfa rayonu | 91
-Kəngərli rayonu | 92
-Ordubad rayonu | 93
-Sədərək rayonu | 94
-Şahbuz rayonu | 95
-Şərur rayonu | 96
-Hesabatın tərtib olunmasına sərf edilən vaxt ________ (adam-saat) ______________________________ ______________________ İcraçının vəzifəsi, soyadı, tel. nömrəsi Rəhbərin soyadı, imzası “ ___” ____________ 20 _____ il
+Bölmə V. İqtisadi rayonlar və inzibati ərazi vahidləri üzrə səhiyyənin əsas göstəriciləri[^3] / İqtisadi rayonlar və inzibati ərazi vahidləri Sətrin kodu Həkimlərin sayı, nəfər Orta tibb işçilərinin sayı, nəfər Xəstəxanaların sayı Xəstəxana çarpayılarının sayı Əhaliyə ambulatoriya-poliklinika yardımı göstərən müalicə müəssisələrinin sayı Ambulator-poliklinika müəssisələrinin gücü, növbədə qəbul / A B 1 2 3 4 5 6 / Azərbaycan Respublikası - cəmi 1 / Bakı iqtisadi rayonu 2 / Binəqədi rayonu 2.1 / Xətai rayonu 2.2 / Xəzər rayonu 2.3 / Qaradağ rayonu 2.4 / Nərimanov rayonu 2.5 / Nəsimi rayonu 2.6 / Nizami rayonu 2.7 / Pirallahı rayonu 2.8 / Sabunçu rayonu 2.9 / Səbail rayonu 2.10 / Suraxanı rayonu 2.11 / Yasamal rayonu 2.12 / Naxçıvan iqtisadi rayonu 3 / Naxçıvan şəhəri 4 / Babək rayonu 5 / Culfa rayonu 6 / Kəngərli rayonu 7 / Ordubad rayonu 8 / Sədərək rayonu 9 / Şahbuz rayonu 10 / Şərur rayonu 11 / Abşeron-Xızı iqtisadi rayonu 12 / Sumqayıt şəhəri 13 / Abşeron rayonu 14 / Xızı rayonu 15 / Dağlıq Şirvan iqtisadi rayonu 16 / Ağsu rayonu 17 / İsmayıllı rayonu 18 / Qobustan rayonu 19 / Şamaxı rayonu 20 / Gəncə-Daşkəsən iqtisadi rayonu 21 / Gəncə şəhəri 22 / Kəpəz rayonu 22.1 / Nizami rayonu 22.2 / Naftalan şəhəri 23 / Daşkəsən rayonu 24 / Goranboy rayonu 25 / Göygöl rayonu 26 / Samux rayonu 27 / Qarabağ iqtisadi rayonu 28 / Xankəndi şəhəri 29 / Ağcabədi rayonu 30 / Ağdam rayonu 31 / Bərdə rayonu 32 / Füzuli rayonu 33 / Xocalı rayonu 34 / Xocavənd rayonu 35 / Şuşa rayonu 36 / Tərtər rayonu 37 / Qazax-Tovuz iqtisadi rayonu 38 / Ağstafa rayonu 39 / Gədəbəy rayonu 40 / Qazax rayonu 41 / Şəmkir rayonu 42 / Tovuz rayonu 43 / Quba-Xaçmaz iqtisadi rayonu 44 / Xaçmaz rayonu 45 / Quba rayonu 46 / Qusar rayonu 47 / Siyəzən rayonu 48 / Şabran rayonu 49 / Lənkəran-Astara iqtisadi rayonu 50 / Astara rayonu 51 / Cəlilabad rayonu 52 / Lerik rayonu 53 / Lənkəran rayonu 54 / Masallı rayonu 55 / Yardımlı rayonu 56 / Mərkəzi Aran iqtisadi rayonu 57 / Mingəçevir şəhəri 58 / Ağdaş rayonu 59 / Göyçay rayonu 60 / Kürdəmir rayonu 61 / Ucar rayonu 62 / Yevlax rayonu 63 / Zərdab rayonu 64 / Mil-Muğan iqtisadi rayonu 65 / Beyləqan rayonu 66 / İmişli rayonu 67 / Saatlı rayonu 68 / Sabirabad rayonu 69 / Şəki-Zaqatala iqtisadi rayonu 70 / Balakən rayonu 71 / Qax rayonu 72 / Qəbələ rayonu 73 / Oğuz rayonu 74 / Şəki rayonu 75 / Zaqatala rayonu 76 / Şərqi Zəngəzur iqtisadi rayonu 77 / Cəbrayıl rayonu 78 / Kəlbəcər rayonu 79 / Qubadlı rayonu 80 / Laçın rayonu 81 / Zəngilan rayonu 82 / Şirvan-Salyan iqtisadi rayonu 83 / Şirvan şəhəri 84 / Biləsuvar rayonu 85 / Hacıqabul rayonu 86 / Neftçala rayonu 87 / Salyan rayonu 88
+Hesabatın tərtib olunmasına sərf edilən vaxt ________ (adam-saat) ____________________________________________ __________________________________ İcraçının vəzifəsi, soyadı, tel. nömrəsi Rəhbərin soyadı, imzası “ ___” ____________ 20 _____ il
  | “Təsdiq edilmişdir”
  | Azərbaycan Respublikası
  | Dövlət Statistika Komitəsi
@@ -294,6 +178,7 @@ Sətir 1.13 hamilə və zahi qadınlar üçün çarpayıların sayına patoloji 
 V bölmə üzrə məlumatlar tibb müəssisələrinin yerləşdikləri müvafiq inzibati ərazi vahidlərinə aid sətirlərdə doldurulur.[^6]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il)
+2. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri, “hesabat@azstat.org” sözləri “hesabat@stat.gov.az” sözləri ilə əvəz edilmişdir, birinci halda “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilsin, “rayon (şəhər) və kodu” və “kənd (küçə) və kodu” sözləri çıxarılmışdır, təqdimetmə qaydalarını əks etdirən hissəsi yeni redaksiyada verilmişdir.
@@ -301,6 +186,125 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Müalicə-profilaktika müəssisələri olan nazirlik, təşkilat və idarələr mart ayının 5-dən gec olmayaraq Dövlət Statistika Komitəsinin BHM-nə və ya elektron hesabatı(məlumatı) www.azstat.org internet səhifəsində real-vaxt rejimində təqdim etməlidirlər;
 [^2]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “I bölmə. Tibb müəssisələrinin şəbəkəsi” cədvəlinin 6.3.1-ci sətrində “yetimlərin” sözü “valideynlərini itirmiş uşaqların” sözləri ilə əvəz edilmişdir.
 [^3]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Bölmə V. Ölkənin iqtisadi və inzibati rayon və şəhərləri üzrə səhiyyənin əsas göstəriciləri” cədvəlinin 13-cü sətrindən sonra “Pirallahı rayonu” məzmununda 13-1-ci sətir əlavə edilmişdir, 17-ci, 19-cu və 77-ci sətirlərində “şəhər ə/d” sözləri “şəhəri” sözü ilə, 29-cu sətrində “şəhər ə/v” sözləri “şəhəri” sözü ilə, 34-cü, 39-cu və 58-ci sətirlərində “rayonu” sözü “şəhəri” sözü ilə əvəz edilmişdir, 89-cu sətrində “ə/d” sözü çıxarılmışdır.
+    8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının V bölməsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Bölmə V. Ölkənin iqtisadi və inzibati rayon və şəhərləri üzrə səhiyyənin əsas göstəriciləri
+    İqtisadi və inzibati rayon və şəhərlərin adları | Sətrin kodu | Həkimlərin sayı, nəfər | Orta tibb işçilərinin sayı, nəfər | Xəstəxanaların sayı | Xəstəxana çarpayılarının sayı | Əhaliyə ambulatoriya-poliklinika yardımı göstərən müalicə müəssisələrinin sayı | Ambulator-poliklinik müəssisələrinin gücü
+    A | B | 1 | 2 | 3 | 4 | 5 | 6
+    Azərbaycan Respublikası - cəmi | 1
+    Bakı şəhəri - cəmi | 2
+    o cümlədən:
+    Binəqədi rayonu | 3
+    Qaradağ rayonu | 4
+    Xəzər rayonu | 5
+    Səbail rayonu | 6
+    Sabunçu rayonu | 7
+    Suraxanı rayonu | 8
+    Nərimanov rayonu | 9
+    Nəsimi rayonu | 10
+    Nizami rayonu | 11
+    Xətai rayonu | 12
+    Yasamal rayonu | 13
+    Pirallahı rayonu | 13-1
+    Abşeron iqtisadi rayonu - cəmi | 14
+    o cümlədən:
+    Xızı rayonu | 15
+    Abşeron rayonu | 16
+    Sumqayıt şəhəri | 17
+    Gəncə - Qazax iqtisadi rayonu – cəmi | 18
+    o cümlədən:
+    Gəncə şəhəri | 19
+    Qazax rayonu | 20
+    Ağstafa rayonu | 21
+    Tovuz rayonu | 22
+    Şəmkir rayonu | 23
+    Gədəbəy rayonu | 24
+    Daşkəsən rayonu | 25
+    Samux rayonu | 26
+    Göygöl rayonu | 27
+    Goranboy rayonu | 28
+    Naftalan şəhəri | 29
+    Şəki - Zaqatala iqtisadi rayonu - cəmi | 30
+    o cümlədən:
+    Balakən rayonu | 31
+    Zaqatala rayonu | 32
+    Qax rayonu | 33
+    Şəki şəhəri | 34
+    5-ci bölmənin davamı
+    İqtisadi və inzibati rayon və şəhərlərin adları | Sətrin kodu | Həkimlərin sayı, nəfər | Orta tibb işçilərinin sayı, nəfər | Xəstəxanaların sayı | Xəstəxana çarpayılarının sayı | Əhaliyə ambulatoriya-poliklinika yardımı göstərən müalicə müəssisələrinin sayı | Ambulator-poliklinik müəssisələrinin gücü
+    A | B | 1 | 2 | 3 | 4 | 5 | 6
+    Oğuz rayonu | 35
+    Qəbələ rayonu | 36
+    Lənkəran iqtisadi rayonu - cəmi | 37
+    o cümlədən:
+    Astara rayonu | 38
+    Lənkəran şəhəri | 39
+    Lerik rayonu | 40
+    Yardımlı rayonu | 41
+    Masallı rayonu | 42
+    Cəlilabad rayonu | 43
+    Quba - Xaçmaz iqtisadi rayonu - cəmi | 44
+    o cümlədən:
+    Qusar rayonu | 45
+    Xaçmaz rayonu | 46
+    Quba rayonu | 47
+    Şabran rayonu | 48
+    Siyəzən rayonu | 49
+    Aran iqtisadi rayonu - cəmi | 50
+    o cümlədən:
+    Göyçay rayonu | 51
+    Beyləqan rayonu | 52
+    Ağcabədi rayonu | 53
+    Bərdə rayonu | 54
+    Neftçala rayonu | 55
+    Biləsuvar rayonu | 56
+    Salyan rayonu | 57
+    Yevlax şəhəri | 58
+    Mingəçevir şəhəri | 59
+    Ağdaş rayonu | 60
+    Ucar rayonu | 61
+    Zərdab rayonu | 62
+    Kürdəmir rayonu | 63
+    İmişli rayonu | 64
+    Saatlı rayonu | 65
+    Sabirabad rayonu | 66
+    Hacıqabul rayonu | 67
+    Şirvan şəhəri | 68
+    Yuxarı Qarabağ iqtisadi rayonu - cəmi | 69
+    o cümlədən:
+    Cəbrayıl rayonu | 70
+    Füzuli rayonu | 71
+    Ağdam rayonu | 72
+    5-ci bölmənin davamı
+    İqtisadi və inzibati rayon və şəhərlərin adları | Sətrin kodu | Həkimlərin sayı, nəfər | Orta tibb işçilərinin sayı, nəfər | Xəstəxanaların sayı | Xəstəxana çarpayılarının sayı | Əhaliyə ambulatoriya-poliklinika yardımı göstərən müalicə müəssisələrinin sayı | Ambulator-poliklinik müəssisələrinin gücü
+    A | B | 1 | 2 | 3 | 4 | 5 | 6
+    Tərtər rayonu | 73
+    Xocalı rayonu | 74
+    Şuşa rayonu | 75
+    Xocavənd rayonu | 76
+    Xankəndi şəhəri | 77
+    Kəlbəcər-Laçın iqtisadi rayonu - cəmi | 78
+    o cümlədən:
+    Kəlbəcər rayonu | 79
+    Laçın rayonu | 80
+    Qubadlı rayonu | 81
+    Zəngilan rayonu | 82
+    Dağlıq Şirvan iqtisadi rayonu - cəmi | 83
+    o cümlədən:
+    Qobustan rayonu | 84
+    İsmayıllı rayonu | 85
+    Ağsu rayonu | 86
+    Şamaxı rayonu | 87
+    Naxçıvan iqtisadi rayonu - cəmi | 88
+    o cümlədən:
+    Naxçıvan şəhəri ə/d | 89
+    Babək rayonu | 90
+    Culfa rayonu | 91
+    Kəngərli rayonu | 92
+    Ordubad rayonu | 93
+    Sədərək rayonu | 94
+    Şahbuz rayonu | 95
+    Şərur rayonu | 96
 [^4]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” 1-səhiyyə №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in birinci hissəsi yeni redaksiyada deyilirdi.
     əvvəlki redaksiyada deyilirdi:
     1-Səhiyyə №-li “Müalicə-profilaktika müəssisələrinin şəbəkəsi, fəaliyyəti və kadrları haqqında” illik rəsmi statistika hesabatı formasını mart ayının 5-dən gec olmayaraq müalicə-profilaktika müəssisələrinə malik olan nazirliklər, təşkilat və idarələr təqdim edirlər.

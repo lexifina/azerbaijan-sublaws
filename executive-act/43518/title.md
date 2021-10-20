@@ -274,121 +274,114 @@ XI bölmə. Yataqxana ilə təminat, nəfər
 А | B | 1 | 2
 Yataqxanaya ehtiyacı olan tələbələrin sayı | 01
 onlardan yataqxanalarda yaşayanlar | 02
-XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü, nəfər
- | Sətrin №-si | Qəbul olunub | o cümlədən: | İlin sonuna tələbələrin sayı
+XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər[^1]
+İqtisadi rayonlar və inzibati ərazi vahidləri | Sətrin №-si | Qəbul olunub | o cümlədən: | İlin sonuna tələbələrin sayı
 ümumi orta təhsili olanlar | tam orta təhsili olanlar | peşə təhsili olanlar | orta ixtisas təhsili olanlar | ali təhsili olanlar
 cəmi | qadın | cəmi | qadın | cari ildə təhsilini bitirmiş | cəmi | qadın | cari ildə təhsilini bitirmiş | cəmi | qadın | cəmi | qadın | cəmi | qadın | cəmi | qadın
 cəmi | qadın | cəmi | qadın
 А | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18
-Azərbaycan Respublikası - cəmi | 01
-o cümlədən:
-Bakı şəhəri - cəmi | 02
-o cümlədən:
-Binəqədi rayonu | 03
-Qaradağ rayonu | 04
-Xəzər rayonu | 05
-Səbail rayonu | 06
-Sabunçu rayonu | 07
-Suraxanı rayonu | 08
-Nərimanov rayonu | 09
-Nəsimi rayonu | 10
-Nizami rayonu | 11
-Xətai rayonu | 12
-Yasamal rayonu | 13
-Pirallahı rayonu | 14
-Abşeron iqtisadi rayonu-cəmi | 15
-o cümlədən:
-Xızı rayonu | 16
-Abşeron rayonu | 17
-Sumqayıt şəhəri | 18
-Gəncə-Qazax iqtisadi rayonu - cəmi | 19
-o cümlədən:
-Gəncə şəhəri | 20
-Qazax rayonu | 21
-Ağstafa rayonu | 22
-Tovuz rayonu | 23
-Şəmkir rayonu | 24
-Gədəbəy rayonu | 25
-Daşkəsən rayonu | 26
+Azərbaycan Respublikası - cəmi | 1
+Bakı iqtisadi rayonu | 2
+Binəqədi rayonu | 2.1
+Xətai rayonu | 2.2
+Xəzər rayonu | 2.3
+Qaradağ rayonu | 2.4
+Nərimanov rayonu | 2.5
+Nəsimi rayonu | 2.6
+Nizami rayonu | 2.7
+Pirallahı rayonu | 2.8
+Sabunçu rayonu | 2.9
+Səbail rayonu | 2.10
+Suraxanı rayonu | 2.11
+Yasamal rayonu | 2.12
+Naxçıvan iqtisadi rayonu | 3
+Naxçıvan şəhəri | 4
+Babək rayonu | 5
+Culfa rayonu | 6
+Kəngərli rayonu | 7
+Ordubad rayonu | 8
+Sədərək rayonu | 9
+Şahbuz rayonu | 10
+Şərur rayonu | 11
+Abşeron-Xızı iqtisadi rayonu | 12
+Sumqayıt şəhəri | 13
+Abşeron rayonu | 14
+Xızı rayonu | 15
+Dağlıq Şirvan iqtisadi rayonu | 16
+Ağsu rayonu | 17
+İsmayıllı rayonu | 18
+Qobustan rayonu | 19
+Şamaxı rayonu | 20
+Gəncə-Daşkəsən iqtisadi rayonu | 21
+Gəncə şəhəri | 22
+Kəpəz rayonu | 22.1
+Nizami rayonu | 22.2
+Naftalan şəhəri | 23
+Daşkəsən rayonu | 24
+Goranboy rayonu | 25
+Göygöl rayonu | 26
 Samux rayonu | 27
-Göygöl rayonu | 28
-Goranboy rayonu | 29
-Naftalan şəhəri | 30
-Şəki-Zaqatala iqtisadi rayonu - cəmi | 31
-o cümlədən:
-Balakən rayonu | 32
-Zaqatala rayonu | 33
-Qax rayonu | 34
-Şəki şəhəri | 35
-Oğuz rayonu | 36
-Qəbələ rayonu | 37
-Lənkəran iqtisadi rayonu - cəmi | 38
-o cümlədən:
-Astara rayonu | 39
-Lənkəran şəhəri | 40
-Lerik rayonu | 41
-Yardımlı rayonu | 42
-Masallı rayonu | 43
-Cəlilabad rayonu | 44
-Quba-Xaçmaz iqtisadi rayonu - cəmi | 45
-o cümlədən:
-Qusar rayonu | 46
-Xaçmaz rayonu | 47
-Quba rayonu | 48
+Qarabağ iqtisadi rayonu | 28
+Xankəndi şəhəri | 29
+Ağcabədi rayonu | 30
+Ağdam rayonu | 31
+Bərdə rayonu | 32
+Füzuli rayonu | 33
+Xocalı rayonu | 34
+Xocavənd rayonu | 35
+Şuşa rayonu | 36
+Tərtər rayonu | 37
+Qazax-Tovuz iqtisadi rayonu | 38
+Ağstafa rayonu | 39
+Gədəbəy rayonu | 40
+Qazax rayonu | 41
+Şəmkir rayonu | 42
+Tovuz rayonu | 43
+Quba-Xaçmaz iqtisadi rayonu | 44
+Xaçmaz rayonu | 45
+Quba rayonu | 46
+Qusar rayonu | 47
+Siyəzən rayonu | 48
 Şabran rayonu | 49
-Siyəzən rayonu | 50
-Aran iqtisadi rayonu - cəmi | 51
-o cümlədən:
-Göyçay rayonu | 52
-Beyləqan rayonu | 53
-Ağcabədi rayonu | 54
-Bərdə rayonu | 55
-Neftçala rayonu | 56
-Biləsuvar rayonu | 57
-Salyan rayonu | 58
-Yevlax şəhəri | 59
-Mingəçevir şəhəri | 60
-Ağdaş rayonu | 61
+Lənkəran-Astara iqtisadi rayonu | 50
+Astara rayonu | 51
+Cəlilabad rayonu | 52
+Lerik rayonu | 53
+Lənkəran rayonu | 54
+Masallı rayonu | 55
+Yardımlı rayonu | 56
+Mərkəzi Aran iqtisadi rayonu | 57
+Mingəçevir şəhəri | 58
+Ağdaş rayonu | 59
+Göyçay rayonu | 60
+Kürdəmir rayonu | 61
 Ucar rayonu | 62
-Zərdab rayonu | 63
-Kürdəmir rayonu | 64
-İmişli rayonu | 65
-Saatlı rayonu | 66
-Sabirabad rayonu | 67
-Hacıqabul rayonu | 68
-Şirvan şəhəri | 69
-Yuxarı Qarabağ iqtisadi rayonu - cəmi | 70
-o cümlədən:
-Cəbrayıl rayonu | 71
-Füzuli rayonu | 72
-Ağdam rayonu | 73
-Tərtər rayonu | 74
-Xocalı rayonu | 75
-Şuşa rayonu | 76
-Xocavənd rayonu | 77
-Xankəndi şəhəri | 78
-Kəlbəcər-Laçın iqtisadi rayonu - cəmi | 79
-o cümlədən:
-Kəlbəcər rayonu | 80
+Yevlax rayonu | 63
+Zərdab rayonu | 64
+Mil-Muğan iqtisadi rayonu | 65
+Beyləqan rayonu | 66
+İmişli rayonu | 67
+Saatlı rayonu | 68
+Sabirabad rayonu | 69
+Şəki-Zaqatala iqtisadi rayonu | 70
+Balakən rayonu | 71
+Qax rayonu | 72
+Qəbələ rayonu | 73
+Oğuz rayonu | 74
+Şəki rayonu | 75
+Zaqatala rayonu | 76
+Şərqi Zəngəzur iqtisadi rayonu | 77
+Cəbrayıl rayonu | 78
+Kəlbəcər rayonu | 79
+Qubadlı rayonu | 80
 Laçın rayonu | 81
-Qubadlı rayonu | 82
-Zəngilan rayonu | 83
-Dağlıq Şirvan iqtisadi rayonu - cəmi | 84
-o cümlədən:
-Qobustan rayonu | 85
-İsmayıllı rayonu | 86
-Ağsu rayonu | 87
-Şamaxı rayonu | 88
-Naxçıvan Muxtar Respublikası - cəmi | 89
-o cümlədən:
-Naxçıvan şəhəri | 90
-Şərur rayonu | 91
-Babək rayonu | 92
-Ordubad rayonu | 93
-Culfa rayonu | 94
-Kəngərli rayonu | 95
-Şahbuz rayonu | 96
-Sədərək rayonu | 97
+Zəngilan rayonu | 82
+Şirvan-Salyan iqtisadi rayonu | 83
+Şirvan şəhəri | 84
+Biləsuvar rayonu | 85
+Hacıqabul rayonu | 86
+Neftçala rayonu | 87
+Salyan rayonu | 88
 Hesabatın tərtib olunmasına sərf edilən vaxt* ______________ (adam-saat)
 * Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurmaqla müəyyənləşdirilir.
 __________________________________________ |  |  |  |  |  |  |  | _______________________________
@@ -430,6 +423,128 @@ Bu bölmədə peşə təhsili müəssisələrinin maddi-texniki bazası və təl
 Əgər 10-cu, 11-ci, 14-cü, 15-ci, 17-ci, 18-ci və 19-cu sətirlərdəki göstəricilər mövcuddursa “1”, əks halda “0” rəqəmi qeyd olunur.
 XI bölmə. Yataqxana ilə təminat
 1-ci və 2-ci sütunlar üzrə sətirlərdə müvafiq olaraq yаtаqхаnаyа еhtiyаcı оlаn tələbələrin sаyı və onlardan yataqxanalarda yaşayanlar haqqında məlumat göstərilir. 1-ci sütunun hər bir sətri üzrə tələbələrin cəmi sayı, 2-ci sütunun hər bir sətri üzrə isə onlardan ailəli olanların sayı qeyd olunur.
-XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü
-1-16-cı sütunlar üzrə sətirlərdə hesabat ilində peşə təhsili müəssisələrinə qəbul olunan tələbələrin rayon və şəhərlər üzrə bölgüsü haqqında məlumatlar göstərilir. 1-ci sütunun hər bir sətri üzrə məlumatlar 3-cü, 7-ci, 11-ci, 13-cü və 15-ci sütunlar üzrə müvafiq sətirlərin məlumatlarının, 2-ci sütunun hər bir sətri üzrə məlumatlar isə 4-cü, 8-ci, 12-ci, 14-cü və 16-cı sütunlar üzrə müvafiq sətirlərin məlumatlarının cəminə bərabər olmalıdır.
-17-ci və 18-ci sütunlar üzrə sətirlərdə hesabat ilinin sonuna peşə təhsili müəssisələrində təhsil alan tələbələrin rayon və şəhərlər üzrə bölgüsü haqqında məlumatlar göstərilir.
+XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü[^2]
+1-16-cı sütunlar üzrə sətirlərdə hesabat ilində peşə təhsili müəssisələrinə qəbul olunan tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü haqqında məlumatlar göstərilir. 1-ci sütunun hər bir sətri üzrə məlumatlar 3-cü, 7-ci, 11-ci, 13-cü və 15-ci sütunlar üzrə müvafiq sətirlərin məlumatlarının, 2-ci sütunun hər bir sətri üzrə məlumatlar isə 4-cü, 8-ci, 12-ci, 14-cü və 16-cı sütunlar üzrə müvafiq sətirlərin məlumatlarının cəminə bərabər olmalıdır.
+17-ci və 18-ci sütunlar üzrə sətirlərdə hesabat ilinin sonuna peşə təhsili müəssisələrində təhsil alan tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü haqqında məlumatlar göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının XII bölməsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü, nəfər
+     | Sətrin №-si | Qəbul olunub | o cümlədən: | İlin sonuna tələbələrin sayı
+    ümumi orta təhsili olanlar | tam orta təhsili olanlar | peşə təhsili olanlar | orta ixtisas təhsili olanlar | ali təhsili olanlar
+    cəmi | qadın | cəmi | qadın | cari ildə təhsilini bitirmiş | cəmi | qadın | cari ildə təhsilini bitirmiş | cəmi | qadın | cəmi | qadın | cəmi | qadın | cəmi | qadın
+    cəmi | qadın | cəmi | qadın
+    А | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18
+    Azərbaycan Respublikası - cəmi | 01
+    o cümlədən:
+    Bakı şəhəri - cəmi | 02
+    o cümlədən:
+    Binəqədi rayonu | 03
+    Qaradağ rayonu | 04
+    Xəzər rayonu | 05
+    Səbail rayonu | 06
+    Sabunçu rayonu | 07
+    Suraxanı rayonu | 08
+    Nərimanov rayonu | 09
+    Nəsimi rayonu | 10
+    Nizami rayonu | 11
+    Xətai rayonu | 12
+    Yasamal rayonu | 13
+    Pirallahı rayonu | 14
+    Abşeron iqtisadi rayonu-cəmi | 15
+    o cümlədən:
+    Xızı rayonu | 16
+    Abşeron rayonu | 17
+    Sumqayıt şəhəri | 18
+    Gəncə-Qazax iqtisadi rayonu - cəmi | 19
+    o cümlədən:
+    Gəncə şəhəri | 20
+    Qazax rayonu | 21
+    Ağstafa rayonu | 22
+    Tovuz rayonu | 23
+    Şəmkir rayonu | 24
+    Gədəbəy rayonu | 25
+    Daşkəsən rayonu | 26
+    Samux rayonu | 27
+    Göygöl rayonu | 28
+    Goranboy rayonu | 29
+    Naftalan şəhəri | 30
+    Şəki-Zaqatala iqtisadi rayonu - cəmi | 31
+    o cümlədən:
+    Balakən rayonu | 32
+    Zaqatala rayonu | 33
+    Qax rayonu | 34
+    Şəki şəhəri | 35
+    Oğuz rayonu | 36
+    Qəbələ rayonu | 37
+    Lənkəran iqtisadi rayonu - cəmi | 38
+    o cümlədən:
+    Astara rayonu | 39
+    Lənkəran şəhəri | 40
+    Lerik rayonu | 41
+    Yardımlı rayonu | 42
+    Masallı rayonu | 43
+    Cəlilabad rayonu | 44
+    Quba-Xaçmaz iqtisadi rayonu - cəmi | 45
+    o cümlədən:
+    Qusar rayonu | 46
+    Xaçmaz rayonu | 47
+    Quba rayonu | 48
+    Şabran rayonu | 49
+    Siyəzən rayonu | 50
+    Aran iqtisadi rayonu - cəmi | 51
+    o cümlədən:
+    Göyçay rayonu | 52
+    Beyləqan rayonu | 53
+    Ağcabədi rayonu | 54
+    Bərdə rayonu | 55
+    Neftçala rayonu | 56
+    Biləsuvar rayonu | 57
+    Salyan rayonu | 58
+    Yevlax şəhəri | 59
+    Mingəçevir şəhəri | 60
+    Ağdaş rayonu | 61
+    Ucar rayonu | 62
+    Zərdab rayonu | 63
+    Kürdəmir rayonu | 64
+    İmişli rayonu | 65
+    Saatlı rayonu | 66
+    Sabirabad rayonu | 67
+    Hacıqabul rayonu | 68
+    Şirvan şəhəri | 69
+    Yuxarı Qarabağ iqtisadi rayonu - cəmi | 70
+    o cümlədən:
+    Cəbrayıl rayonu | 71
+    Füzuli rayonu | 72
+    Ağdam rayonu | 73
+    Tərtər rayonu | 74
+    Xocalı rayonu | 75
+    Şuşa rayonu | 76
+    Xocavənd rayonu | 77
+    Xankəndi şəhəri | 78
+    Kəlbəcər-Laçın iqtisadi rayonu - cəmi | 79
+    o cümlədən:
+    Kəlbəcər rayonu | 80
+    Laçın rayonu | 81
+    Qubadlı rayonu | 82
+    Zəngilan rayonu | 83
+    Dağlıq Şirvan iqtisadi rayonu - cəmi | 84
+    o cümlədən:
+    Qobustan rayonu | 85
+    İsmayıllı rayonu | 86
+    Ağsu rayonu | 87
+    Şamaxı rayonu | 88
+    Naxçıvan Muxtar Respublikası - cəmi | 89
+    o cümlədən:
+    Naxçıvan şəhəri | 90
+    Şərur rayonu | 91
+    Babək rayonu | 92
+    Ordubad rayonu | 93
+    Culfa rayonu | 94
+    Kəngərli rayonu | 95
+    Şahbuz rayonu | 96
+    Sədərək rayonu | 97
+[^2]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü” bölməsinin adında, birinci hissəsinin birinci cümləsində və ikinci hissəsində “rayon və şəhərlər” sözləri “iqtisadi rayonlar və inzibati ərazi vahidləri” sözləri ilə əvəz edilmişdir.
