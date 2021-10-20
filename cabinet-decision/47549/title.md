@@ -91,7 +91,32 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-6.11. Malayziya;
 2.5-6.12. Səudiyyə Ərəbistanı Krallığı;
 2.5-6.13. Yaponiya.
+2.5-7. Hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:
+2.5-7.1. Argentina Respublikası;
+2.5-7.2. Avstraliya İttifaqı;
+2.5-7.3. Braziliya Federativ Respublikası;
+2.5-7.4. Bruney Darüssalam;
+2.5-7.5. Cənubi Koreya Respublikası;
+2.5-7.6. Çili Respublikası;
+2.5-7.7. Ekvador Respublikası;
+2.5-7.8. Kamboca Krallığı;
+2.5-7.9. Kosta Rika Respublikası;
+2.5-7.10. Kuba Respublikası;
+2.5-7.11. Küveyt Dövləti;
+2.5-7.12. Qazaxıstan Respublikası;
+2.5-7.13. Maldiv Respublikası;
+2.5-7.14. Meksika Birləşmiş Ştatları;
+2.5-7.15. Mərakeş Krallığı;
+2.5-7.16. Monqolustan;
+2.5-7.17. Monteneqro;
+2.5-7.18. Norveç Krallığı;
+2.5-7.19. Oman Sultanlığı;
+2.5-7.20. Panama Respublikası;
+2.5-7.21. Salvador;
+2.5-7.22. Uruqvay Şərq Respublikası;
+2.5-7.23. Yeni Zelandiya.
 2.6. 2021-ci ildə futbol üzrə Avropa çempionatının Bakı şəhərində keçiriləcək 4 oyununda məhdud sayda tamaşaçının iştirakına icazə verilir;
+2.6-1. Bu Qərarda nəzərdə tutulan (2.4-cü, 2.5-2-ci, 2.5-6-cı, 2.5-7-ci, 2.5-1.1-ci, 2.5-4-1-ci və 2.5-5.1-ci bəndlər istisna olmaqla) COVID-19 pasportu tələbi müəyyən edilən hallarda COVID-19 infeksiyası əleyhinə peyvəndə əks-göstərişi müəyyən edilmiş şəxslərdən əks-göstəriş sertifikatının olması tələb olunur.[^15]
 2.7. bu Qərarın tələblərinin pozulmasına görə fiziki, hüquqi və vəzifəli şəxslər Azərbaycan Respublikasının İnzibati Xətalar və Cinayət məcəllələrində nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
 3. “Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 12 sentyabr tarixli 336 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 9, maddələr 1209, 1231, № 10, maddələr 1274, 1275, 1278, 1283, 1298, 1314, 1315, № 11, maddələr 1387, 1394, № 12, maddələr 1588, 1592, 1612; 2021, № 1, maddələr 92, 106; Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 3 mart tarixli 48 nömrəli, 19 mart tarixli 71, 72 nömrəli və 19 aprel tarixli 100 nömrəli qərarları) aşağıdakı dəyişikliklər edilsin:
 3.1. 1.1-ci bənddə “1 iyun” sözləri “1 avqust” sözləri ilə əvəz edilsin;
@@ -156,18 +181,19 @@ SİYAHISI
 7.20. baytarlıq fəaliyyəti;
 7.21. heyvan sığınacaqları;
 7.22. istirahət və əyləncə məkanlarının, həmçinin uşaq əyləncə məkanlarının fəaliyyəti;
-7.23. mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və konfrans zallarının fəaliyyəti.[^15]
+7.23. mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və konfrans zallarının fəaliyyəti.[^16]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 iyun 2021-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 iyun 2021-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 668)
 2. 16 iyun 2021-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyun 2021-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 679)
 3. 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 iyun 2021-ci il, № 129)
-4. 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyul 2021-ci il, № 148)
-5. 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 iyul 2021-ci il, № 153)
-6. 28 iyul 2021-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 iyul 2021-ci il, № 155)
-7. 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2021-ci il, № 159)
-8. 28 avqust 2021-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 avqust 2021-ci il, № 183)
+4. 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyul 2021-ci il, № 148, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 872)
+5. 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 iyul 2021-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 890)
+6. 28 iyul 2021-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 iyul 2021-ci il, № 155, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 891)
+7. 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2021-ci il, № 159, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 957)
+8. 28 avqust 2021-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 avqust 2021-ci il, № 183, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 971)
 9. 3 sentyabr 2021-ci il tarixli 251 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
 10. 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 sentyabr 2021-ci il, № 207)
+11. 15 oktyabr 2021-ci il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 oktyabr 2021-ci il, № 226)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “(COVID-19-a qarşı peyvənd sertifikatına malik olan) və ya COVID-19-a qarşı immunitet sertifikatı (COVID-19-dan sağalaraq immunitetə malik olan)” sözləri “(COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı)” sözləri ilə əvəz edilmişdir.
@@ -187,4 +213,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^12]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.2-ci bəndə “tələb edilir” sözlərindən sonra “(təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
 [^13]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
 [^14]: 3 sentyabr 2021-ci il tarixli 251 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-6-cı bənd əlavə edilmişdir.
-[^15]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin Siyahısı”nın 7.21-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.22-ci və 7.23-cü bəndlər əlavə edilmişdir.
+[^15]: 15 oktyabr 2021-ci il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-7-ci və 2.6-1-ci bəndlər əlavə edilmişdir.
+[^16]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin Siyahısı”nın 7.21-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.22-ci və 7.23-cü bəndlər əlavə edilmişdir.
