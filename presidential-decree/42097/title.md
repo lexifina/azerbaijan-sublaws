@@ -40,7 +40,9 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 dekabr 2018-ci il
 №446
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 22 may 2020-ci il tarixli 1037 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 may 2020-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №5, maddə 562)
+1. 22 may 2020-ci il tarixli 1033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 558)
+2. 22 may 2020-ci il tarixli 1037 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 may 2020-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №5, maddə 562)
+3. 27 oktyabr 2021-ci il tarixli 1469 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 28 oktyabr 2021-ci il, № 233, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, №10, maddə 1113)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 may 2020-ci il tarixli 1037 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddən “Azərbaycan Respublikası Prezidentinin müəyyən etdiyi qaydada bölüşdürülür və” sözlər çıxarılmışdır.
