@@ -103,7 +103,8 @@ QAYDASI
 11.1. Əgər tərəflər mediasiya nəticəsində barışıq əldə edirlərsə, mediator tərəflərin xahişi ilə barışıq sazişinin hazırlanmasına kömək edə bilər. Mediator tərəflərin qarşılıqlı razılığı ilə barışıq sazişinin şərtlərini müəyyən edir və tərəflərə bildirir.
 11.2. Barışıq sazişi tərəflər arasında yazılı formada bağlanılır. Barışıq sazişində Qanunun 33.1-ci maddəsində qeyd olunan məlumatlar göstərilir.
 11.3. Barışıq sazişi tərəflər və mediator tərəfindən imzalanır. Barışıq sazişinin nüsxələri tərəflərin və təqdim ediləcəyi orqanların (qurumların) sayına uyğun olaraq tərtib olunur. Barışıq sazişi imzalandığı gün tərəflərə təqdim edilməlidir. Barışıq sazişinin müvafiq orqana (quruma) təqdim edilməli olan nüsxəsini tərəflərdən biri həmin nüsxənin ona təqdim edildiyi tarixdən 1 (bir) iş günü müddətində müvafiq orqana (quruma) təqdim edir.
-11.4. Barışıq sazişi qüvvədə olan qanunvericiliyə və Qanunun 3.3-cü maddəsinin birinci cümləsinin müddəalarına zidd olmamalıdır.
+11.3-1. Uşağın böyüməsinə, inkişafına və digər maraqlarına toxunan barışıq sazişi mediator tərəfindən yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanlarına təqdim edilməlidir.[^2]
+11.4. Barışıq sazişi qanuna və Qanunun 3.3-cü maddəsinin birinci cümləsinin müddəalarına zidd olmamalıdır. [^3]
 11.5. Barışıq sazişi təmsilçi vasitəsilə bağlanıla bilər. Təmsilçiyə verilən etibarnamədə onun bu səlahiyyətləri xüsusi olaraq göstərilməlidir.
 11.6. Qanunun 29.3-cü maddəsinə uyğun olaraq qanunvericiliyə əsasən ilkin mediasiya sessiyasında iştirak tələb edilən hallarda tərəflərdən biri və ya hər ikisi mediasiya prosesini davam etdirməyə razılıq vermədikdə, habelə Qanunun 3.3-cü və 26.4-cü maddələrinə əsasən mediator mediasiya prosesinin həyata keçirilməsindən imtina etdikdə, mediator mediasiya prosesinə xitam verir və “İlkin mediasiya sessiyasından sonra prosesin davam etdirilə bilməməsi” ilə bağlı arayışı tərəflərə təqdim edir.
 12. Mediasiya prosesinə xitam verilməsi
@@ -124,13 +125,16 @@ QAYDASI
 13. Barışıq sazişinin icrası
 Barışıq sazişi Qanunun 34-cü maddəsinə uyğun olaraq icra edilir.
 14. Keçid müddəa
-Bu Qaydanın ilkin mediasiya sessiyası ilə bağlı müddəaları 2021-ci il iyulun 1-dən qüvvəyə minir.[^2]
+Bu Qaydanın ilkin mediasiya sessiyası ilə bağlı müddəaları 2021-ci il iyulun 1-dən qüvvəyə minir.[^4]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 sentyabr 2020-ci il tarixli 347 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 sentyabr 2020-ci il, № 194, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1220)
 2. 26 sentyabr 2020-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 sentyabr 2020-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1229)
 3. 19 mart 2021-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 aprel 2021-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 292)
+4. 26 oktyabr 2021-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 oktyabr 2021-ci il, № 234, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1184)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 sentyabr 2020-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 7.2-ci bəndində “iqtisadi mübahisələr” sözləri “kommersiya mübahisələri” sözləri ilə əvəz edilmişdir.
-[^2]: 21 sentyabr 2020-ci il tarixli 347 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 14-cü hissəsində “2020-ci il iyulun 1-dən” sözləri “2021-ci il yanvarın 1-dən” sözləri ilə əvəz edilmişdir.
+[^2]: 26 oktyabr 2021-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”na yeni məzmunda 11.3-1-ci bənd əlavə edilmişdir.
+[^3]: 26 oktyabr 2021-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 11.4-cü bəndində “qüvvədə olan qanunvericiliyə” sözləri “qanuna” sözü ilə əvəz edilmişdir.
+[^4]: 21 sentyabr 2020-ci il tarixli 347 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 14-cü hissəsində “2020-ci il iyulun 1-dən” sözləri “2021-ci il yanvarın 1-dən” sözləri ilə əvəz edilmişdir.
     19 mart 2021-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 14-cü hissəsində “yanvarın 1-dən” sözləri “iyulun 1-dən” sözləri ilə əvəz edilmişdir.
