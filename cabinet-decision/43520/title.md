@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin “Dövlət qulluqçularının aylıq vəzifə maaşlarının müəyyən edilməsi və “Dövlət qulluqçularının aylıq vəzifə maaşının müəyyən edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 13 mart tarixli 3787 nömrəli Sərəncamında dəyişilik edilməsi barədə” 2019-cu il 18 iyun tarixli 1268 nömrəli Sərəncamının 4.4-cü bəndinə, “Minimum aylıq əməkhaqqının artırılması haqqında” 2019-cu il 18 iyun tarixli 1265 nömrəli Sərəncamının 2.2-ci bəndinə və “Azərbaycan Respublikası Vergilər Nazirliyinin strukturunun təsdiq edilməsi haqqında” 2019-cu il 24 iyul tarixli 1340 nömrəli Sərəncamının 2.2-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikasının vergi orqanları işçilərinin aylıq vəzifə maaşları Azərbaycan Respublikasında dövlət qulluqçularının aylıq vəzifə maaşlarının məbləğlərinə müvafiq qaydada təsdiq edilsin (1-3 nömrəli əlavələr).
 2. “Azərbaycan Respublikası Vergilər Nazirliyinin Tədris Mərkəzinin işçilərinin aylıq vəzifə maaşları” təsdiq edilsin (4 nömrəli əlavə).
-3. Bu Qərarla təsdiq edilmiş 1-4 nömrəli əlavələrdə nəzərdə tutulmayan vəzifələr üzrə maaşlar Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi ilə razılaşdırılmaqla, Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən təsdiq edilir.
+3. Bu Qərarla təsdiq edilmiş 1-4 nömrəli əlavələrdə nəzərdə tutulmayan vəzifələr üzrə maaşlar Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi ilə razılaşdırılmaqla, Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən təsdiq edilir.[^1]
 4. Azərbaycan Respublikasının Maliyyə Nazirliyi vergi orqanları işçilərinin vəzifə maaşlarının artırılması ilə bağlı tələb olunan xərclərin maliyyələşdirilməsi üçün müvafiq tədbirlər görsün.
 5. Naxçıvan Muxtar Respublikasının Nazirlər Kabinetinə Naxçıvan Muxtar Respublikası ərazisində fəaliyyət göstərən vergi orqanları işçilərinin vəzifə maaşları ilə bağlı müvafiq qərarın qəbul edilməsi tövsiyə edilsin.
 6. “Azərbaycan Respublikasının vergi orqanları işçilərinin aylıq vəzifə maaşları və “Azərbaycan Respublikasının vergi orqanları işçilərinin aylıq vəzifə maaşları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 4 fevral tarixli 32 nömrəli qərarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 30 mart tarixli 124 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 3, maddə 633; 2019, № 6, maddə 1162) 1-5-ci hissələri ləğv edilsin.
@@ -75,3 +75,8 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 7. | Elmi işçi, aparıcı mütəxəssis | 855
 8. | Müəllim, mütəxəssis | 840
 9. | Xəzinədar | 345
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 oktyabr 2021-ci il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 oktyabr 2021-ci il, № 236, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1186)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 oktyabr 2021-ci il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-3-cü hissələri ləğv edilmişdir.
