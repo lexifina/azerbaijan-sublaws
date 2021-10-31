@@ -8,3 +8,5 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 15 oktyabr 2021-ci il
 № 1466
 *Əsasnamə Fərmanın əslinə əlavə olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2026-cı il tarixli 603 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 122)
