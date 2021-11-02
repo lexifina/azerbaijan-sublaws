@@ -21,7 +21,7 @@ Təbii müalicə ehtiyatlarından, müalicə-sağlamlaşdırma yerlərindən və
 2.6. Təbii müalicə ehtiyatlarının istifadəsi üçün nəzərdə tutulmuş texnologiyalar mənbənin vaxtından əvvəl tükənməməsinə, çirklənməməsinə, faydalı qazıntıların qorunmasına və müalicəvi xassələrinin saxlanmasına zəmanət verməlidir.
 2.7. Təbii müalicə ehtiyatlarının müalicəvi əhəmiyyəti və hazırkı vəziyyəti, müalicə-sağlamlaşdırma yerləri və kurortların ərazisi, onların müalicə ehtiyatlarını əks etdirən məlumatlar daxil olmaqla, dövlət geoloji və sanitar-epidemioloji ekspertizalar əsasında müəyyən edilir.
 2.8. Təbii müalicə ehtiyatlarının, müalicə-sağlamlaşdırma yerlərinin və kurortların ərazisində səs-küy və ətraf mühitin çirklənməsi əleyhinə tədbirləri, ictimai asayişin və insanların təhlükəsizliyinin qorunmasını, nəqliyyat vasitələrinin, xidmət müəssisələrinin və mədəni tədbirlərin işini tənzimləyən ümumi istifadə rejimi həyata keçirilir.
-2.9. Müalicə-sağlamlaşdırma yerlərinin və kurortların ərazisində sanitar-epidemioloji vəziyyətə nəzarət məqsədi ilə dövlət sanitar-epidemioloji nəzarət orqanları tərəfindən mütəmadi olaraq tədbirlər həyata keçirilir.
+2.9. Müalicə-sağlamlaşdırma yerlərinin və kurortların ərazisində sanitar-epidemioloji vəziyyətə nəzarət məqsədi ilə dövlət sanitariya nəzarəti orqanları tərəfindən mütəmadi olaraq tədbirlər həyata keçirilir.[^2]
 2.10. Müalicə-sağlamlaşdırma yerlərinin və kurortların ərazisi xüsusi mühafizə olunan təbiət əraziləri üçün qəbul edilmiş qaydalara, ekoloji və sanitar-epidemioloji normalara uyğun olmalıdır.
 3. Təbii müalicə ehtiyatlarının, müalicə-sağlamlaşdırma yerlərinin və kurortların ərazilərinin sanitariya mühafizəsi
 3.1. Təbii müalicə ehtiyatlarının, müalicə-sağlamlaşdırma yerlərinin və kurortların mühafizəsi məqsədi ilə onların ətrafında sanitariya mühafizə zonaları müəyyən edilir.
@@ -40,6 +40,8 @@ Parklarda, meşə-parklarda və digər yaşıllıqlarda bitkilərin kütləvi ş
 3.4. Bir neçə müalicə-sağlamlaşdırma yerləri və kurortlar tərəfindən bir və ya bir neçə mineral su mənbələrindən, çimərliklərdən və digər təbii müalicə ehtiyatlarından istifadə olunması zamanı onlar üçün vahid sanitariya mühafizə zonaları müəyyən edilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 6 oktyabr 2016-cı il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti 9 oktyabr 2016-cı il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 10, maddə 1715)
+2. 30 oktyabr 2021-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 noyabr 2021-ci il, № 237, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1194)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 oktyabr 2016-cı il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii müalicə ehtiyatlarından, müalicə-sağlamlaşdırma yerlərindən və kurortlardan istifadə Qaydası və rejimi”nin 2.1-ci bəndində “tibb fəaliyyətinə xüsusi razılıq (lisenziya)” sözləri “özəl tibb fəaliyyətinə lisenziya” sözləri ilə əvəz edilmişdir.
+[^2]: 30 oktyabr 2021-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii müalicə ehtiyatlarından, müalicə-sağlamlaşdırma yerlərindən və kurortlardan istifadə Qaydası və rejimi”nin 2.9-cu bəndində “sanitar-epidemioloji nəzarət” sözləri “sanitariya nəzarəti” sözləri ilə əvəz edilmişdir.
