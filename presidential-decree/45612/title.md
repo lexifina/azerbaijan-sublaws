@@ -76,6 +76,7 @@ NİZAMNAMƏSİ
 3.1.10. dövlət müəssisələrinin restrukturizasiyası ilə bağlı təkliflər vermək;
 3.1.11. dövlət müəssisələrinin hesabatlarına dair tələbləri müəyyənləşdirmək və təqdim edilmiş hesabatların monitorinqini aparmaq;
 3.1.12. dövlət müəssisələrinin fəaliyyətinin beynəlxalq təcrübə nəzərə alınmaqla əlaqələndirilməsi və onların iqtisadi səmərəliliyinin, o cümlədən maliyyə dayanıqlılığının artırılması ilə bağlı tədbirlər görmək;
+3.1.12-1. dövlət müəssisələrinin idarə olunmasına dair korporativ idarəetmə standartlarını təsdiq etmək.[^2]
 3.1.13. dövlət müəssisələrinin fəaliyyətinin səmərəliliyini onların səmərəlilik göstəricilərinin təhlil nəticələri əsasında qiymətləndirmək;
 3.1.14. dövlət müəssisələrinin xərclərinin optimallaşdırılması məqsədilə onlardan zəruri məlumatları və hesabatları tələb etmək, bu məlumatları və hesabatları təhlil edərək, dövlət müəssisələrinin idarəetmə orqanlarına müvafiq göstərişlər vermək;
 3.1.15. dövlət müəssisələrinin idarəetmə orqanlarının tərkibinin tam formalaşdırılması üçün tədbirlər görmək;
@@ -139,7 +140,7 @@ NİZAMNAMƏSİ
 4.7.15. bu Nizamnamənin 4.19-cu bəndinə uyğun olaraq İdarə Heyəti üzvlərini vəzifəyə təyin və vəzifədən azad etmək;
 4.7.16. “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 3.3-cü maddəsində nəzərdə tutulmuş qərarı qəbul etmək;
 4.7.17. AİH-in fəaliyyətinə dair illik hesabatı dinləmək;
-4.7.18. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq dövlət müəssisələrinin ali idarəetmə orqanının müstəsna səlahiyyətinə aid edilmiş məsələləri Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həll etmək; [^2]
+4.7.18. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq dövlət müəssisələrinin ali idarəetmə orqanının müstəsna səlahiyyətinə aid edilmiş məsələləri Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həll etmək; [^3]
 4.7.19. dövlət müəssisələrinin Müşahidə Şurası üzvlərinin fəaliyyətinin qiymətləndirilməsi sistemini təsdiq etmək;
 4.7.20. bu Nizamnamə ilə müəyyən edilmiş digər vəzifələri həyata keçirmək.
 4.8. Şuranın sədri ildə azı bir dəfə Şuranın iclasını çağırır. Şura iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya İdarə Heyətinin sədri çıxış edir. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasında qərarlar hər üzvün bir səsi olmaqla sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.
@@ -229,7 +230,9 @@ NİZAMNAMƏSİ
 AİH-in ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 noyabr 2020-ci il tarixli 1173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 6 noyabr 2020-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1342)
+2. 2 noyabr 2021-ci il tarixli 1473 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 noyabr 2021-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1211)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 noyabr 2020-ci il tarixli 1173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndinə “idarəetməsinə” sözündən əvvəl “Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla,” sözləri əlavə edilmişdir.
-[^2]: 5 noyabr 2020-ci il tarixli 1173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin Nizamnaməsi”nin 4.7.18-ci yarımbəndinə birinci halda “Azərbaycan Respublikasının” sözlərindən əvvəl “Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla,” sözləri əlavə edilmişdir.
+[^2]: 2 noyabr 2021-ci il tarixli 1473 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin Nizamnaməsi”nə yeni məzmunda 3.1.12-1-ci yarımbənd əlavə edilmişdir.
+[^3]: 5 noyabr 2020-ci il tarixli 1173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin Nizamnaməsi”nin 4.7.18-ci yarımbəndinə birinci halda “Azərbaycan Respublikasının” sözlərindən əvvəl “Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla,” sözləri əlavə edilmişdir.
