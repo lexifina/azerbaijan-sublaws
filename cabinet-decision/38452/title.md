@@ -45,7 +45,7 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 8. | Avtomobil sürücüsü | 460
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 avqust tarixli 348 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
 Azərbaycan Respublikasının Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının Katibliyinin işçilərinin aylıq vəzifə maaşlarının
-CƏDVƏLİ
+CƏDVƏLİ[^7]
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 1. | İcraçı direktor | 1980
 2. | Baş mühasib | 1450
@@ -130,7 +130,7 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 8. | Kinomexanik, katibə-kompüter operatoru, kompüter operatoru | 295
 9. | Yanğınsöndürən, gözətçi, film daşıyıcısı, xidməti otaqları yığışdıran, dalandar | 260
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 avqust tarixli 348 nömrəli Qərarı ilə təsdiq edilmişdir. 10 nömrəli əlavə
-Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Aqrar Elm və İnnovasiya Mərkəzinin Aparatı, Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi, Azərbaycan Respublikası Mədəniyyət Nazirliyinin Mədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi işçilərinin aylıq vəzifə maaşlarının[^7]
+Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Aqrar Elm və İnnovasiya Mərkəzinin Aparatı, Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi, Azərbaycan Respublikası Mədəniyyət Nazirliyinin Mədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi işçilərinin aylıq vəzifə maaşlarının[^8]
 CƏDVƏLİ
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 1. | Baş direktor, direktor, müdir | 1080
@@ -220,7 +220,7 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 12. | Laborant, rentgen-laborant, texnik-laborant, fotolaborant, fotoqraf, dispetçer, arxiv müdiri, tibb qeydiyyatçısı, əmək terapiyası üzrə təlimatçı, kiçik tibb bacısı, dəftərxana müdiri, anbar müdiri | 310
 13. | Xəzinədar, kompüter operatoru, katibə-kompüter operatoru, arxivçi, ekspeditor | 295
 14. | Sanitar-bufetçi, sanitar, növbətçi sanitar, bağban, gözətçi, yardımçı fəhlə, xidməti otaqları yığışdıran və fəhlə kateqoriyasına aid edilən digər xidmətedici heyət | 260
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 avqust tarixli 348 nömrəli Qərarı ilə təsdiq edilmişdir. 15 nömrəli əlavə[^8]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 avqust tarixli 348 nömrəli Qərarı ilə təsdiq edilmişdir. 15 nömrəli əlavə[^9]
 Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdindəki dövlət uşaq müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin işçilərinin aylıq vəzifə maaşlarının
 CƏDVƏLİ
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
@@ -282,8 +282,8 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 8. | Avtomobil sürücüsü | 320
 9. | Xəzinədar, katibə, kompüter operatoru | 295
 10. | Gözətçi, xidməti otaqları yığışdıran və fəhlə kateqoriyasına aid edilən digər xidmətedici heyət | 260
-*Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 1 noyabr tarixli 431 nömrəli Qərarı ilə TƏSDİQ EDİLMİŞDİR 20 nömrəli əlavə[^9]
+*Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.[^10]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 1 noyabr tarixli 431 nömrəli Qərarı ilə TƏSDİQ EDİLMİŞDİR 20 nömrəli əlavə[^11]
 Heydər Əliyev Mərkəzinin işçilərinin aylıq vəzifə maaşlarının
 CƏDVƏLİ
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
@@ -309,6 +309,8 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 7. 5 mart 2021-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 mart 2021-ci il, № 56, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 279)
 8. 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 418)
 9. 7 may 2021-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 515)
+10. 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 sentyabr 2021-ci il, № 196, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1064)
+11. 30 oktyabr 2021-ci il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 noyabr 2019-cu il tarixli 431 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədə “1-19” rəqəmləri “1-20” rəqəmləri ilə əvəz edilmişdir.
@@ -602,6 +604,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 22 may 2020-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının (AMEA) Rəyasət Heyətinin və Aparatının, AMEA-nın Gəncə bölməsinin aparatının işçilərinin aylıq vəzifə maaşlarının Cədvəli”nin 4-cü sətrinə “müşavirləri,” sözündən sonra “AMEA-nın prezidentinin müşaviri, katibliyin rəisi,” sözləri, 7-ci sətrinə “AMEA-nın prezidentinin köməkçisi” sözlərindən sonra “, AMEA-nın akademik-katibinin köməkçisi” sözləri və 8-ci sətrinə “şöbənin rəisi” sözlərindən sonra “, sektor müdiri” sözləri əlavə edilmişdir.
 [^5]: 22 may 2020-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının (AMEA) Rəyasət Heyətinin və Aparatının, AMEA-nın Gəncə bölməsinin aparatının işçilərinin aylıq vəzifə maaşlarının Cədvəli”nin 13-18-ci sətirlər ləğv edilmişdir.
 [^6]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondunun, Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondunun işçilərinin aylıq vəzifə maaşlarının Cədvəli”nin adından “, Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondunun” sözləri çıxarılmışdır.
-[^7]: 7 may 2021-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10 nömrəli əlavə - “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Aqrar Elm və İnnovasiya Mərkəzinin Aparatı, Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi, Azərbaycan Respublikası Mədəniyyət Nazirliyinin Mədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi işçilərinin aylıq vəzifə maaşlarının Cədvəli”nin adından “Elm və” sözləri çıxarılmışdır.
-[^8]: 5 mart 2021-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın 15 nömrəli əlavəsi ləğv edilmişdir.
-[^9]: 1 noyabr 2019-cu il tarixli 431 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərara 20 nömrəli əlavə - “Heydər Əliyev Mərkəzinin işçilərinin aylıq vəzifə maaşlarının Cədvəli” təsdiq edilmişdir.
+[^7]: 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - Azərbaycan Respublikasının Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının Katibliyinin işçilərinin aylıq vəzifə maaşlarının Cədvəli” ləğv edilmişdir.
+[^8]: 7 may 2021-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10 nömrəli əlavə - “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Aqrar Elm və İnnovasiya Mərkəzinin Aparatı, Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Maliyyə Elm-Tədris Mərkəzi, Azərbaycan Respublikası Mədəniyyət Nazirliyinin Mədəniyyət üzrə Elmi-Metodiki və İxtisasartırma Mərkəzi işçilərinin aylıq vəzifə maaşlarının Cədvəli”nin adından “Elm və” sözləri çıxarılmışdır.
+[^9]: 5 mart 2021-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın 15 nömrəli əlavəsi ləğv edilmişdir.
+[^10]: 30 oktyabr 2021-ci il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 19 nömrəli əlavə - “İcra hakimiyyəti orqanlarının nəzdindəki mərkəzləşdirilmiş mühasibatlıq işçilərinin aylıq vəzifə maaşlarının Cədvəli”nin qeydindən “, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində” sözləri çıxarılmışdır.
+[^11]: 1 noyabr 2019-cu il tarixli 431 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərara 20 nömrəli əlavə - “Heydər Əliyev Mərkəzinin işçilərinin aylıq vəzifə maaşlarının Cədvəli” təsdiq edilmişdir.
