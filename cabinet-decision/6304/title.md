@@ -7535,7 +7535,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 95 | Həkim-məhkəmə-tibb eksperti (o cümlədən şöbənin, bölmənin rəhbəri) | 6
 96 | Meyit və meyit materialları ilə iş üzrə kiçik və orta tibbi heyət | 6
 97 | Ambulatoriyada işləyən tibb bacısı, feldşer, tibb qeydiyyatçısı və sanitar | 6
- | Sanitariya-epidemioloji müəssisələr
+ | Sanitariya-epidemioloji xidmət müəssisələri[^5]
 98 | Sanitariya-profilaktika və epidemiyaya qarşı tədbirlərin aparılması üzrə işlərdə bilavasitə məşğul olan işçilər | 6
 99 | Həkim-epidemioloq, həkim-parazitoloq, sanitar həkim (bütün adlarda), entomoloq, həmçinin onların köməkçiləri; bioloq, zooloq, dezinfektor və təlimatçı dezinfektor, laborant, həkim-laborant | 6
 100 | Bakterioloji, parazitoloji, virusoloji və immunoloji laboratoriyaların (bölmələrin) həkimi (o cümlədən həkim-rəhbər), orta və kiçik tibbi heyət, həkim-bakterioloq, həkim-virusoloq, həkim-immunoloq, bakte-riologiya, virusologiya, immunologiya, parazitologiya üzrə laborant | 6
@@ -7572,7 +7572,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 127 | Laborant, tibbi zəlilərin yetişdiricisi, yuyucu, qablaşdırıcı-bağlamalaşdırıcı, istehsalat sahələrini yığışdıran | 6
  | Qanköçürmə stansiyaları və şöbələri
 128 | Qanın, qan preparatlarının və qan əvəzedicilərinin tədarükü, emalı və qurudulması üzrə işlərdə məşğul olan bokslanmış cərrahiyyə otaqlarının və boksların işçiləri | 6
- | Aptek müəssisələri (həmçinin səhiyyə və sosial təminat müəssisələrinin ştatlarında olanlar)
+ | Aptek müəssisələri (həmçinin tibb və sosial təminat müəssisələrinin ştatlarında olanlar)[^6]
 129 | Dərmanların hazırlanması və nəzarəti üzrə bilavasitə işləyən müalicə-profilaktika müəssisəsinin aptek şöbəsinin və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin aptek şöbələrinin müdiri (rəisi) və onun müavini | 6
 130 | İstehsalat vəzifələrini yerinə yetirməkdən azad olmayan şöbənin (bölmənin) müdiri və onun müavini | 6
 131 | Aptek məntəqəsinin, aptek mağazasının müdiri | 6
@@ -7608,7 +7608,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Tibbi ayıltma məntəqələri
 155 | Həkim | 6
 156 | Orta və kiçik tibbi heyət | 6
- | Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri
+ | Tibb, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri[^7]
 157 | Barokameralarda və kessonlarda işləyən həkim, orta tibbi heyət | 12
 158 | Müalicəvi barokameralarda bilavasitə işləyən mühəndis-texniki işçilər.. | 12
 159 | Qapalı zöhrəvi stasionarların həkimi, orta tibbi heyəti | 12
@@ -7623,10 +7623,10 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 168 | Səhiyyə, maarif, sosial təminat müəssisələrinin və istirahət evlərinin həkimi | 6
 169 | Stasionar doğum evində, doğum şöbəsində (palatalarda) işləyən mama, tibb məntəqəsinin, lazaretin, feldşer-mama məntəqəsinin maması; feldşer-mama məntəqəsinin feldşeri; müstəqil sahədə işləyən və feldşer məntəqəsinin feldşer funksiyalarını yerinə yetirən hərbi hissənin feldşeri | 6
 170 | Neft çıxarılmasının süni adalarındakı ambulatoriyalarda və sağlamlıq bölmələrində həkim, orta və kiçik tibbi heyət | 6
-171 | Səhiyyə və sosial təminat müəssisələrinin uşaq stasionarlarının (şöbələrin, palataların və qrupların) orta və kiçik tibbi heyəti, körpələr evlərinin və körpələr evi-uşaq bağçalarının qrup tibb heyəti | 6
-172 | Səhiyyə uşaq (qeyri-stasionar) müəssisələrinin (şöbə, kabinetlər) kiçik tibbi heyəti | 6
-173 | Səhiyyə, təhsil və sosial təminat tibb müəssisələrinin orta tibbi heyəti | 6
-174 | Səhiyyə və sosial təminat müəssisələrinin stasionarlarının, eləcə də zərərli əmək şəraiti ilə bağlı bütün işçilər üçün əlavə məzuniyyət müəy-yənləşdirilmiş sexlərin səhiyyə və tibb məntəqələrinin kiçik tibbi heyəti | 6
+171 | Tibb və sosial təminat müəssisələrinin uşaq stasionarlarının (şöbələrin, palataların və qrupların) orta və kiçik tibbi heyəti, körpələr evlərinin və körpələr evi-uşaq bağçalarının qrup tibb heyəti | 6
+172 | Uşaq tibb (qeyri-stasionar) müəssisələrinin (şöbə, kabinetlər) kiçik tibbi heyəti[^8] | 6
+173 | Tibb, təhsil və sosial təminat tibb müəssisələrinin orta tibbi heyəti[^9] | 6
+174 | Tibb və sosial təminat müəssisələrinin stasionarlarının, eləcə də zərərli əmək şəraiti ilə bağlı bütün işçilər üçün əlavə məzuniyyət müəy-yənləşdirilmiş sexlərin səhiyyə və tibb məntəqələrinin kiçik tibbi heyəti | 6
 175 | Protezləmə üzrə tibbi şöbə və stasionarların kiçik tibbi heyəti | 6
 176 | İş ili ərzində aşağıdakı çaparaq saatlar zamanı həkim, feldşer və tibb bacısı:
  | 50 saatdan 200 saata kimi | 6
@@ -7635,14 +7635,14 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | 401 saatdan 500 saata kimi | 24
  | 500 saatdan yuxarı | 30
 177 | Dəmir yol nəqliyyatında səyyar feldşer | 6
-178 | Psixikası pozulmadan fiziki cəhətdən pozuntusu və ya dayaq hərəkət apa-ratı pozulmaqla mərkəzi sinir sisteminin zədələnmələri olan uşaqlar üçün müalicə-profilaktika, sosial təminat (şöbələrinin, qrupların) təhsil müəssisələrinin (qrupların) həkimi, orta və kiçik tibbi heyəti[^5] | 6
-179 | Müalicə-profilaktika müəssisələrində və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində onurğa beyni və onurğa sütunu zədəli xəstələr üçün (spinal xəstələr) şöbələrin və palataların həkimi, orta və kiçik tibbi heyəti, eləcə də bu xəstələrə xidmətlə məşğul olan mədəni-kütləvi işlər üzrə təlimatçı[^6] | 6
+178 | Psixikası pozulmadan fiziki cəhətdən pozuntusu və ya dayaq hərəkət apa-ratı pozulmaqla mərkəzi sinir sisteminin zədələnmələri olan uşaqlar üçün müalicə-profilaktika, sosial təminat (şöbələrinin, qrupların) təhsil müəssisələrinin (qrupların) həkimi, orta və kiçik tibbi heyəti[^10] | 6
+179 | Müalicə-profilaktika müəssisələrində və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində onurğa beyni və onurğa sütunu zədəli xəstələr üçün (spinal xəstələr) şöbələrin və palataların həkimi, orta və kiçik tibbi heyəti, eləcə də bu xəstələrə xidmətlə məşğul olan mədəni-kütləvi işlər üzrə təlimatçı[^11] | 6
 180 | Müalicə profilaktika müəssisələrində mənbəli, kameralı və profilaktiki dezinfeksiyalar, deratizasiyalarda məşğul olan dezinfektor | 6
 181 | Yanıq şöbələrinin (palatalarının) orta tibbi heyəti | 6
 182 | Plitələr və avtoklavlar qarşısında işləyən, süd mətbəxinin tibb bacısı (dieta üzrə) və sanitar qadını | 6
 183 | Bokslarda işləyən, qanın yığılması və emalı üzrə həkim, orta və kiçik tibb heyəti və preparator | 6
 184 | Meyit qanı və toxumalarının tədarükü və konservasiyası ilə məşğul olan laboratoriyaların, şöbələrin və bölmələrin işçiləri | 6
-185 | Ümumi tipli ahıllar və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin həkimi və orta tibbi heyəti[^7] | 6
+185 | Ümumi tipli ahıllar və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin həkimi və orta tibbi heyəti[^12] | 6
 186 | Sosial təminat sistemi müəssisələrinin əmək üzrə təlimatçısı:
  | a) vərəm | 6
  | b) ruhi xroniki | 18
@@ -7671,7 +7671,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | b) iş yerində fəallığı II sinif işlərə müvafiq olan | 12
  | c) iş yerində fəallığı I sinif işlərə müvafiq olan | 18
 10 | Təbii və süni radon vannalarının hazırlanması və onlara xidmət ilə bilavasitə məşğul olan işçilər | 6
- | Qeyd. Müəssisə və idarələrin rəhbərliyi işin sinfini yerli həmkarlar təşkilatları ilə birgə Azərbaycan Respublikası Səhiyyə Nazirliyinin sanitar-epidemioloji xidmətinin müvafiq orqanları və idarələri ilə razılaşdırmaqla qüvvədə olan radioaktiv maddələrlə və digər ion-şüalanma mənbələri ilə işlərin əsas sanitar qaydalarında nəzərdə tutulmuş tələblərə uyğun olaraq təyin edirlər.
+ | Qeyd. Müəssisə və idarələrin rəhbərliyi işin sinfini yerli həmkarlar təşkilatları ilə birgə dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri ilə razılaşdırmaqla qüvvədə olan radioaktiv maddələrlə və digər ion-şüalanma mənbələri ilə işlərin əsas sanitar qaydalarında nəzərdə tutulmuş tələblərə uyğun olaraq təyin edirlər.[^13]
  | XXXIX. Laboratoriyalar, elmi-tədqiqat laboratoriyaları, institutlar, idarə və təşkilatlar, tədris ocaqlarının laboratoriyaları
 1 | Laborant və preparator mühəndis, texnik, kimyaçı, usta, böyük laborant, böyük mühəndis, böyük texnik, böyük usta, aparatçı, böyük və kiçik elmi işçi, aparıcı elmi işçi, elmi işçi, laboratoriya müdiri və onun müavini, bioloq, biofizik, biokimyaçı, tibbi həkim, baytar həkimi, zooloq, zootexnik, kiçik və orta tibbi heyət, provizor, farmakoloq, entomoloq, mikoloq, mikrobioloq, məhkəmə tibb eksperti:
  | a) xəstəliktörədici mikrob, virus və aktinomisetlərlə, heyvan və buğumayaqlılarla yoluxmuş xəstəliktörədici mikrob, virus, toksoplazmalarla ümumi sahələrdə və bokslarda, eləcə də yoluxucu xəstəlikləri olan ifrazat və qanın tədqiqatı üzrə işləri həyata keçirənlər (xəstəliktörədici mikrob, viruslara aiddir:
@@ -8139,7 +8139,13 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «İstehsalat, peşə və vəzifələrin adı» sütununda «XXXVII. Səhiyyə» bölməsinin mətnində «əlillər» sözündən sonra «(sağlamlıq imkanları məhdud uşaqlar)» sözləri əlavə edilmişdir.
     7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoluxucu, göbələkli və vərəmli xəstələr üçün (vərəmə qarşı) müalicə-profilaktika müəssisələri, şöbələri, palataları, kabinetləri; sanator-meşə məktəbləri və internat məktəbləri, uşaq evləri, uşaq bağçaları (qrupları), körpələr evi (qrupları), körpələr evi-bağçalar (qruplar) və xroniki dizenteriya xəstəliyi olan uşaq evləri (qrupları); vərəm xəstəliyi olan xəstələr üçün əlillər (sağlamlıq imkanları məhdud uşaqlar) evi (şöbələri); vərəm xəstəliyi olan əlillər üçün tədris məktəbləri” hissəsində “xəstələr üçün əlillər (sağlamlıq imkanları məhdud uşaqlar) evi” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə və ikinci halda “əlillər” sözü “əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.
 [^4]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstələr üçün əlillər evi (şöbələr)” hissəsində “xəstələr üçün əlillər evi” sözləri “xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
-[^5]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 178-ci hissəsində “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
-[^6]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 179-cu bəndində “əlillər evində” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^7]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 129-cu və 185-ci bəndlərində “əlillər evlərinin” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^5]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVII. Səhiyyə” bölməsi üzrə “Sanitariya-epidemioloji müəssisələr” hissəsinin adında “müəssisələr” sözü “xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
+[^6]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Aptek müəssisələri (həmçinin səhiyyə və sosial təminat müəssisələrinin ştatlarında olanlar)” hissəsinin adında “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^7]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə adında, 168-ci, 171-ci və 174-cü bəndlərində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir.
+[^8]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 172-ci bənddə “Səhiyyə uşaq” sözləri “Uşaq tibb” sözləri ilə əvəz edilmişdir.
+[^9]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 173-cü bənddə “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir və həmin bənddən “tibb” sözü çıxarılmışdır.
+[^10]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 178-ci hissəsində “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
+[^11]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 179-cu bəndində “əlillər evində” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^12]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 129-cu və 185-ci bəndlərində “əlillər evlərinin” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin” sözləri ilə əvəz edilmişdir.
     24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 185-ci hissəsində “qocalar” sözü “ahıllar” sözü ilə əvəz edilmişdir.
+[^13]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVIII. Radioaktiv maddələrlə və ion şüalanma mənbələri ilə işlər” bölməsinin “Açıq radioaktiv mənbələrin tətbiqi ilə işlər” hissəsinin “Qeyd”ində “Azərbaycan Respublikası Səhiyyə Nazirliyinin sanitar-epidemioloji xidmətinin müvafiq orqanları və idarələri” sözləri “dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri” sözləri ilə əvəz edilmişdir.

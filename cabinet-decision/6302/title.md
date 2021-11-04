@@ -211,12 +211,12 @@ təsərrüfat-içməli suyun monitorinqi;
 Xəzər dənizinin Azərbaycan Respublikasına mənsub olan bölməsində əhalinin rekreasiya məqsədilə istifadə etdiyi sahil zolaqlarının monitorinqi;
 əhalinin radiasiya təhlükəsizliyinin monitorinqi.
 6.10.1. Atmosfer havasının sanitariya-epidemioloji monitorinqi
-Seliteb zonanın atmosfer havasının sanitariya-epidemioloji monitorinqi, əsasən, sənayenin inkişafı, avtomobil nəqliyyatının intensivliyi və s. nəzərə alınmaqla dövlət sanitariya orqanları tərəfindən müəyyənləşdirilmiş yerlərdə və tezlikdə təşkil olunur.
-İş zonasının havasının monitorinqi - işçinin əmək fəaliyyəti prosesində daimi və müvəqqəti olduğu meydança və ya döşəmədən 2 m-dək hündürlükdə olan sahənin havası üzərində dövlət sanitariya-epidemioloji xidməti tərəfindən aparılan nəzarəti əhatə edir.
+Seliteb zonanın atmosfer havasının sanitariya-epidemioloji monitorinqi, əsasən, sənayenin inkişafı, avtomobil nəqliyyatının intensivliyi və s. nəzərə alınmaqla dövlət sanitariya nəzarəti orqanları tərəfindən müəyyənləşdirilmiş yerlərdə və tezlikdə təşkil olunur.
+İş zonasının havasının monitorinqi - işçinin əmək fəaliyyəti prosesində daimi və müvəqqəti olduğu meydança və ya döşəmədən 2 m-dək hündürlükdə olan sahənin havası üzərində dövlət sanitariya-epidemioloji xidmət müəssisəsi tərəfindən aparılan nəzarəti əhatə edir.[^5]
 Monitorinq 17.12.2002-ci il tarixli GN-4336/01-01 nömrəli "Yaşayış yerlərində atmosfer havasını çirkləndirən maddələrin yol verilən konsentrasiya həddi" gigiyena normaları ilə reqlamentləşdirilən göstəricilər üzərində aparılır.
 6.10.2. Əhalinin təsərrüfat-içməli su təchizatında və rekreasiya məqsədilə istifadə olunan açıq su mənbələrinin monitorinqi - əhalinin açıq su mənbələrindən təsərrüfat-içməli və rekreasiya məqsədilə istifadə etdiyi açıq su mənbələrinin üzərində nəzarətin həyata keçirilməsindən ibarətdir.
 Monitorinq Səhiyyə Nazirliyi tərəfindən qanunvericiliklə müəyyən olunmuş qaydada təsdiq edilmiş sanitariya norma və qaydaları ilə müəyyənləşdirilmiş orqanoleptik, sanitariya-kimyəvi, bakterioloji, radioloji, toksikoloji göstəricilər üzərində ayda bir dəfədən az olmamaq şərti ilə aparılır.
-Radioloji göstəricilər müəyyənləşdirilərkən Fövqəladə Hallar Nazirliyi ilə razılaşdırılmalıdır.[^5]
+Radioloji göstəricilər müəyyənləşdirilərkən Fövqəladə Hallar Nazirliyi ilə razılaşdırılmalıdır.[^6]
 6.10.3. Torpağın sanitariya-epidemioloji monitorinqi aşağıdakı yerlərdə təşkil olunur:
 bitkilərin yetişdirildiyi yerlərdə;
 sənaye müəssisələrinin ərazisində;
@@ -225,10 +225,10 @@ zəhərli maddələrin saxlanma yerlərində;
 uşaqlar üçün sosial xidmət müəssisələri və idman-sağlamlıq meydançalarının ərazisində;
 yeni yaşayış və ictimai binaların, habelə əhalinin müntəzəm istifadə etdiyi obyektlərin tikintisi planlaşdırılan ərazilərdə.
 Monitorinq kimyəvi göstəricilərin, o cümlədən üzvi birləşmələr, ağır metallar, pestisidlər, bakterioloji göstəricilər, helmintlər və radioaktiv maddələrin miqdarı üzərində rübdə bir dəfədən az olmamaqla həyata keçirilir.
-Radioaktiv maddələrin miqdarı barədə məlumat rübdə bir dəfədən az olmamaqla, Fövqəladə Hallar Nazirliyinə təqdim edilməlidir.[^6]
+Radioaktiv maddələrin miqdarı barədə məlumat rübdə bir dəfədən az olmamaqla, Fövqəladə Hallar Nazirliyinə təqdim edilməlidir.[^7]
 6.10.4. Təsərrüfat-içməli suyun sanitariya-epidemioloji monitorinqi - əhali tərəfindən təsərrüfat-içməli su kimi istifadə olunan su mənbələrinin çirklənməsinin qarşısının alınması məqsədilə həyata keçirilir.
 Monitorinq müvafiq standartlar və sanitariya normaları və qaydaları ilə reqlamentləşdirilən göstəricilər əsasında, su mənbələrində, su təmizləyici qurğularda, su hovuzlarında, paylayıcı şəbəkələrdə aparılır.
-Monitorinqin keçirilmə tezliyi ayda bir dəfədən az olmamaqla sanitariya-epidemioloji xidmət orqanları tərəfindən müəyyənləşdirilir.
+Monitorinqin keçirilmə tezliyi ayda bir dəfədən az olmamaqla dövlət sanitariya nəzarəti orqanları tərəfindən müəyyənləşdirilir.[^8]
 6.10.5. Xəzər dənizinin sanitariya-epidemioloji monitorinqi - əhalinin rekreasiya məqsədilə istifadə etdiyi sahil zolağında aparılır.
 Monitorinq çimərlik mövsümü (may-sentyabr) ərzində həftədə bir dəfədən az olmamaqla, qalan vaxtlarda isə ayda bir dəfə aparılır.
 Monitorinq dəniz suyunda insan sağlamlığına mənfi təsir göstərən neft məhsullarının, fenolun, mikrobioloji göstəricilərin, asılı maddələrin təyini məqsədilə həyata keçirilir.
@@ -278,11 +278,14 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, №08, maddə 675)
 2. 19 noyabr 2014-cü il tarixli 371 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 23 noyabr 2014-cü il, № 256; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 11, maddə 1510)
 3. 9 aprel 2020-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 aprel 2020-ci il, № 68, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №4, maddə 482)
+4. 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1198)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 19 noyabr 2014-cü il tarixli 371 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.2.1.4-cü yarımbəndin onuncu abzasında “balıqların və digər dəniz canlılarının” sözləri “balıq və digər su bioresurslarının” sözləri ilə əvəz edilmişdir.
 [^2]: 19 noyabr 2014-cü il tarixli 371 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.5.2-ci yarımbəndin birinci abzasında “balıq ehtiyatlarının” sözləri “balıq və digər su bioresurslarının” sözləri ilə əvəz edilmişdir.
 [^3]: 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə"nin 6.7.1-ci bəndin ikinci və üçüncü abzaslarında "Ekologiya və Təbii Sərvətlər Nazirliyinə" sözlərindən əvvəl "Fövqəladə Hallar Nazirliyinə və" sözləri əlavə edilmişdir.
 [^4]: 9 aprel 2020-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə”nin 6.10-cu bəndinin dördüncü abzasında və 6.10.3-cü yarımbəndinin altıncı abzasında ismin müvafiq hallarında “uşaq müəssisələri” sözləri ismin müvafiq hallarında “uşaqlar üçün sosial xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
-[^5]: 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə"nin 6.10.2-ci bəndə üçüncü abzas əlavə edilmişdir.
-[^6]: 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə"nin 6.10.3-cü bəndə doqquzuncu abzas əlavə edilmişdir.
+[^5]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə”də 6.10.1-ci yarımbənd üzrə birinci abzasa “sanitariya” sözündən sonra “nəzarəti” sözü əlavə edilmişdir və ikinci abzasda “xidməti” sözü “xidmət müəssisəsi” sözləri ilə əvəz edilmişdir.
+[^6]: 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə"nin 6.10.2-ci bəndə üçüncü abzas əlavə edilmişdir.
+[^7]: 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə"nin 6.10.3-cü bəndə doqquzuncu abzas əlavə edilmişdir.
+[^8]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin və təbii ehtiyatların dövlət monitorinqinin aparılması qaydaları haqqında Əsasnamə”də 6.10.4-cü yarımbəndin üçüncü abzasında “sanitariya-epidemioloji xidmət” sözləri “dövlət sanitariya nəzarəti” sözləri ilə əvəz edilmişdir.
