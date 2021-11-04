@@ -117,7 +117,7 @@ QAYDALAR
 6. belə icazə verilmədikdə sərnişin şəxsi və ya gəlmə uçuşunu icra etmiş aviadaşıyıcı hesabına karantinə və ya müalicəyə alınır.
 8. Hava gəmilərində təmizlik və təminat prosedurları, salonların təmizlənməsi və dezinfeksiyası
 8.1. Hava gəmisi salonlarının təmizlənməsi və dezinfeksiyası hava gəmisi geri uçuş yerinə yetirərkən və uçuşdan sonra həyata keçirilir.
-8.2. Tullantıların utilizasiyası ehtiyat tədbirlərə riayət olunmaqla, səlahiyyətli sanitar orqanların tövsiyələrinə müvafiq qaydada həyata keçirilir.
+8.2. Tullantıların utilizasiyası ehtiyat tədbirlərə riayət olunmaqla, dövlət sanitariya nəzarəti orqanlarının tövsiyələrinə müvafiq qaydada həyata keçirilir.[^27]
 8.3. Hava gəmisi kabinəsində havatəmizləyici filtrlərə nəzarət və onların dəyişdirilməsi epidemioloji vəziyyət zamanı müəyyən edilmiş reqlamentə uyğun həyata keçirilir.
 8.4. Təyyarədə oturacaqların cibində yerləşən, istifadəsi birdəfəlik olanlar istisna olmaqla, digər kartlar, bukletlər və s. təsdiqlənmiş dezinfektantlarla zərərsizləşdirilir.
 8.5. Təyyarədə oturacaqların cibində bioloji materiallarla kontaktı olan vasitələrin atılması üçün ağzı kip bağlanan paketlər olur.
@@ -127,7 +127,7 @@ QAYDALAR
 9.1.2. avtolift təmiz olmalı və dezinfeksiya edilməlidir;
 9.1.3. hava gəmisinə yaxınlaşarkən işçilər hava gəmisinə xidmət proseduruna uyğun hərəkət etməlidirlər;
 9.1.4. ketrinq xidməti tərəfindən istifadə olunan hava gəmisi avadanlığı (arabalar, sobalar, bokslar və s.) təmiz olmalı və dezinfeksiya edilməlidir;
-9.1.5. sərnişinlərə xidmət üçün birdəfəlik istifadə qabları təqdim olunmalıdır. Hava gəmisinə xidmət başa çatdıqdan sonra bazaya qayıdış və qoruyucu vasitələrin utilizasiyası həyata keçirilir.[^27]
+9.1.5. sərnişinlərə xidmət üçün birdəfəlik istifadə qabları təqdim olunmalıdır. Hava gəmisinə xidmət başa çatdıqdan sonra bazaya qayıdış və qoruyucu vasitələrin utilizasiyası həyata keçirilir.[^28]
 9.2. Uçub gələn hava gəmiləri üçün:
 9.2.1. xidmətə cəlb olunan bütün işçilər qida təminatı sexindən çıxış zamanı prosedura əsasən qoruyucu vasitələrdən (maska, eynək, əlcəklər) istifadə etməlidirlər;
 9.2.2. avtolift təmiz olmalı və dezinfeksiya edilməlidir;
@@ -135,7 +135,7 @@ QAYDALAR
 9.2.4. hava gəmisindən qabların və ketrinq xidməti tərəfindən istifadə olunan hava gəmisi avadanlığı (arabalar, sobalar, bokslar və s.) çıxarılmalıdır;
 9.2.5. hava gəmisinin boşaldılması başa çatdıqdan dərhal sonra avtoliftin daxili hissəsi dezinfeksiya edilməlidir;
 9.2.6. bazaya qayıdarkən, avadanlıq boşaldılmalı, avtolif yuyulmalı və dezinfeksiya edilməlidir;
-9.2.7. birdəfəlik istifadə qabları, qida tullantıları və qoruyucu vasitələr utilizasiya olunmalıdır.[^28]
+9.2.7. birdəfəlik istifadə qabları, qida tullantıları və qoruyucu vasitələr utilizasiya olunmalıdır.[^29]
 10. Hava gəmilərində məişət xidmətləri proseduru
 10.1. Uçub gedən hava gəmiləri üçün:
 10.1.1. xidmətə cəlb olunan bütün işçilər sanitar-məişət xidməti binasından çıxış zamanı prosedura əsasən qoruyucu vasitələrdən (maska, eynək, əlcəklər) istifadə etməlidirlər;
@@ -222,6 +222,7 @@ QAYDALAR
 2. 1 iyun 2021-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 iyun 2021-ci il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 662)
 3. 9 iyun 2021-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 iyun 2021-ci il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 673)
 4. 24 iyul 2021-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 iyul 2021-ci il, № 152, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 884)
+5. 30 oktyabr 2021-ci il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 may 2021-ci il tarixli 124 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”nın 1.1-ci bəndində “faktlarına” sözü “nəticələrinə” sözü ilə, “xarici beynəlxalq aeroportların və aviaşirkətlərin” sözləri “xarici ölkələrin beynəlxalq aeroportlarının və xarici aviaşirkətlərin” sözləri ilə, “tərtib olunmuşdur” sözləri “hazırlanmışdır” sözü ilə əvəz edilmişdir.
@@ -293,5 +294,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^26]: 1 may 2021-ci il tarixli 124 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”na yeni məzmunda 6.5-1-ci bənd əlavə edilmişdir.
     1 iyun 2021-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”da 6.5-1-ci bənddən “, həmçinin onlar tərəfindən doldurulmuş Bəyannamələri toplayır” sözləri çıxarılmışdır.
     9 iyun 2021-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”nın 6.5-1-ci yarımbəndinə “sərnişinlərdə” sözündən sonra “COVID-19 pasportu və” sözləri əlavə edilmişdir.
-[^27]: 9 iyun 2021-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”nın 9.1.5-ci yarımbəndinin birinci cümləsi ləğv edilmişdir.
-[^28]: 9 iyun 2021-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”nın 9.2.7-ci yarımbəndindən “birdəfəlik istifadə qabları,” sözləri çıxarılmışdır.
+[^27]: 30 oktyabr 2021-ci il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”ın 8.2-ci bəndində “səlahiyyətli sanitar orqanların” sözləri “dövlət sanitariya nəzarəti orqanlarının” sözləri ilə əvəz edilmişdir.
+[^28]: 9 iyun 2021-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”nın 9.1.5-ci yarımbəndinin birinci cümləsi ləğv edilmişdir.
+[^29]: 9 iyun 2021-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”nın 9.2.7-ci yarımbəndindən “birdəfəlik istifadə qabları,” sözləri çıxarılmışdır.

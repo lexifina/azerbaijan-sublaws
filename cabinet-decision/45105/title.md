@@ -7,9 +7,9 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.3. dövlət orqanlarının (qurumlarının) binalarında vətəndaşların qəbulu və vətəndaşlara xidmət üçün nəzərdə tutulan sahələrdə;
 1.4. fiziki və hüquqi şəxslərə məxsus binaların müştərilərə xidmət göstərilməsi üçün istifadə edilən sahələrində;
 1.5. açıq sahəli ofislərdə və istehsalat yerlərində;
-1.6. tarix və mədəniyyət abidələri hesab edilən qapalı məkanlarda, ibadət yerlərində, elm və səhiyyə müəssisələrində, sosial, mədəniyyət və digər bu kimi qapalı obyektlərdə;
+1.6. tarix və mədəniyyət abidələri hesab edilən qapalı məkanlarda, ibadət yerlərində, elm və tibb müəssisələrində, sosial, mədəniyyət və digər bu kimi qapalı obyektlərdə; [^2]
 1.7. ictimai nəqliyyat dayanacaqlarında, bilet kassalarının, bankomatların (ATM) və ödəniş terminallarının, ticarət, iş və xidmət obyektlərinin qarşısında növbədə;
-1.8. insanların toplaşdığı və yaxın təmasda olduğu açıq havadakı ictimai yerlərdə onlar arasında sosial məsafənin qorunmasının mümkün olmadığı digər hallarda.[^2]
+1.8. insanların toplaşdığı və yaxın təmasda olduğu açıq havadakı ictimai yerlərdə onlar arasında sosial məsafənin qorunmasının mümkün olmadığı digər hallarda.[^3]
 2. Tənəffüs yollarını qoruyan fərdi vasitələrin istifadəsi yeni növ koronavirus (COVID-19) infeksiyasına qarşı digər qoruyucu tədbirləri (gigiyena, sosial məsafə və s.) əvəz etmir və həmin qoruyucu tədbirlərin görülməsi davam etdirilməlidir.
 3. Bu Qərarın 1-ci hissəsinin tələblərinin pozulması Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsi ilə müəyyən edilmiş məsuliyyətə səbəb olur.
 Əli ƏSƏDOV
@@ -18,7 +18,9 @@ Bakı şəhəri, 29 may 2020-ci il
 № 189
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 may 2021-ci il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 may 2021-ci il, № 109, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 530)
+2. 30 oktyabr 2021-ci il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1197)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 may 2021-ci il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2-ci bəndə “bazarlarda” sözündən əvvəl “qapalı” sözü əlavə edilmişdir.
-[^2]: 26 may 2021-ci il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.7-ci və 1.8-ci bəndlər ləğv edilmişdir.
+[^2]: 30 oktyabr 2021-ci il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.6-cı bəndə “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir
+[^3]: 26 may 2021-ci il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.7-ci və 1.8-ci bəndlər ləğv edilmişdir.
