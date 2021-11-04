@@ -79,4 +79,9 @@ TƏLƏBLƏR
 5.1.4. psixoloji yardımın zəruri avadanlıq və əyani vəsaitlərlə təchiz olunmuş yerlərdə göstərilməsi.
 6. Yekun müddəalar
 6.1. Psixoloji yardım göstərilən müəssisədə psixoloji yardımın bu sənədlə müəyyən edilmiş minimum tələblərə uyğun olaraq göstərilməsinə həmin müəssisənin rəhbəri və ya onun müəyyən etdiyi məsul şəxs tərəfindən nəzarət edilir.
-6.2. Səhiyyə müəssisəsinin rəhbəri növbəti ilin ilk 10 (on) iş günü müddətində səhiyyə müəssisəsində göstərilən psixoloji yardımla bağlı illik hesabatı Azərbaycan Respublikasının Səhiyyə Nazirliyinə təqdim etməlidir.
+6.2. Tibb müəssisəsinin rəhbəri növbəti ilin ilk 10 (on) iş günü müddətində Tibb müəssisəsində göstərilən psixoloji yardımla bağlı illik hesabatı Azərbaycan Respublikasının Səhiyyə Nazirliyinə təqdim etməlidir.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1259)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixoloji yardımın növünə, formasına, müddətinə və keyfiyyətinə dair minimum Tələblər”in 6.2-ci bəndində birinci halda “Səhiyyə” sözü “Tibb” sözü ilə və “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.

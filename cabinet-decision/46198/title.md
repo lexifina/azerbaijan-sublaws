@@ -11,7 +11,7 @@ Bakı şəhəri, 16 oktyabr 2020-ci il
 Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi
 QAYDASI
 1. Ümumi müddəa
-1.1. Bu Qayda “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 18.3-cü maddəsinə uyğun olaraq hazırlanmışdır və səhiyyə müəssisəsində psixoloji yardım göstərmək üçün klinik (tibbi) psixoloqlara (bundan sonra – psixoloq) Azərbaycan Respublikasının Səhiyyə Nazirliyi (bundan sonra – Nazirlik) tərəfindən verilən ixtisas attestatının formasını və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi qaydasını müəyyən edir.
+1.1. Bu Qayda “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 18.3-cü maddəsinə uyğun olaraq hazırlanmışdır və tibb müəssisəsində psixoloji yardım göstərmək üçün klinik (tibbi) psixoloqlara (bundan sonra – psixoloq) Azərbaycan Respublikasının Səhiyyə Nazirliyi (bundan sonra – Nazirlik) tərəfindən verilən ixtisas attestatının formasını və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi qaydasını müəyyən edir.[^1]
 2. Psixoloqa ixtisas attestatının verilməsinə dair ümumi tələblər
 2.1. Psixoloqa ixtisas attestatının verilməsi məqsədilə onun bu Qaydanın 3.11-ci bəndində göstərilən sahələrdə biliyə malik olubolmaması Nazirlik tərəfindən müasir texnologiyalardan istifadə edilməklə test üsulu ilə və müsahibə vasitəsilə müəyyən edilir.
 2.2. İxtisas attestatı almaq üçün şəxs Nazirliyin rəsmi internet səhifəsində müvafiq elektron xidmət bölməsi vasitəsilə elektron qaydada müraciət edir. Şəxsin ərizəsinə aşağıdakı sənədlər əlavə olunmalıdır:
@@ -89,7 +89,7 @@ QAYDASI
 3.33. Nazirlik hər bir namizədin tapşırıqlar kitabçasının və cavab kartlarının 1 (bir) il müddətində saxlanılmasını təmin edir.
 4. İxtisas attestatının qüvvəsinin dayandırılması və ya ləğv edilməsi
 4.1. Psixoloq öz fəaliyyətini həyata keçirərkən Qanunun, həmin sahədə yaranan münasibətləri tənzimləyən digər normativ hüquqi aktların və bu Qaydanın tələblərinə riayət etməlidir.
-4.2. Psixoloq Qanunun tələblərini və şərtlərini pozduğuna görə Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq inzibati məsuliyyətə cəlb olunduğu tarixdən 1 (bir) il müddətində təkrar qeyd edilən pozuntuya yol verdikdə, səhiyyə müəssisəsinin rəhbəri ixtisas attestatının qüvvəsinin dayandırılması barədə Nazirliyə müraciət edir. Müraciətə baxılarkən psixoloqun Qanunun tələblərini və şərtlərini yerinə yetirməməsi barədə kifayət qədər əsas olduqda, psixoloqun ixtisas attestatının qüvvəsi 6 (altı) ay müddətinə Nazirlik tərəfindən dayandırılır.
+4.2. Psixoloq Qanunun tələblərini və şərtlərini pozduğuna görə Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq inzibati məsuliyyətə cəlb olunduğu tarixdən 1 (bir) il müddətində təkrar qeyd edilən pozuntuya yol verdikdə, tibb müəssisəsinin rəhbəri ixtisas attestatının qüvvəsinin dayandırılması barədə Nazirliyə müraciət edir. Müraciətə baxılarkən psixoloqun Qanunun tələblərini və şərtlərini yerinə yetirməməsi barədə kifayət qədər əsas olduqda, psixoloqun ixtisas attestatının qüvvəsi 6 (altı) ay müddətinə Nazirlik tərəfindən dayandırılır.
 4.3. İxtisas attestatının qüvvəsinin dayandırılması Nazirlik tərəfindən qəbul edilmiş qərarla müəyyən olunur. Qərarda ixtisas attestatının qüvvəsinin dayandırılmasına əsas olan hallar və attestatın qüvvəsinin dayandırıldığı müddət göstərilir.
 4.4. İxtisas attestatının qüvvəsinin dayandırılmasına səbəb olmuş hallar 6 (altı) ay müddətində aradan qaldırılmadıqda, Nazirlik ixtisas attestatının ləğv edilməsi barədə qərar qəbul edir.
 4.5. İxtisas attestatı aşağıdakı hallarda ləğv edilir:
@@ -97,7 +97,12 @@ QAYDASI
 4.5.2. klinik (tibbi) psixoloq vəfat etdikdə;
 4.5.3. klinik (tibbi) psixoloqun fəaliyyət qabiliyyətinin olmaması və ya itkin düşməsi barədə məhkəmənin qanuni qüvvəyə minmiş qərarı olduqda.
 4.6. İxtisas attestatı Nazirliyin qərarı ilə ləğv edilir. Bu zaman psixoloq ixtisas attestatı almaq üçün attestat ləğv edildiyi tarixdən 6 (altı) ay keçdikdən sonra bu Qaydaya uyğun olaraq təkrar müraciət edə bilər.
-4.7. İxtisas attestatının qüvvəsinin dayandırılması və ya onun ləğv edilməsi barədə qərarın surəti 3 (üç) iş günü müddətində barəsində qərar çıxarılmış psixoloqa və səhiyyə müəssisəsinə göndərilir, həmçinin Nazirliyin rəsmi internet səhifəsində yerləşdirilir.
+4.7. İxtisas attestatının qüvvəsinin dayandırılması və ya onun ləğv edilməsi barədə qərarın surəti 3 (üç) iş günü müddətində barəsində qərar çıxarılmış psixoloqa və tibb müəssisəsinə göndərilir, həmçinin Nazirliyin rəsmi internet səhifəsində yerləşdirilir.
 4.8. Psixoloq ixtisas attestatının qüvvəsinin dayandırılması və ya onun ləğv edilməsi barədə qərarla razılaşmadıqda, inzibati qaydada və məhkəməyə şikayət edə bilər.
- | “Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi Qaydası”na əlavə
+ | “Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi Qaydası”na ƏLAVƏ
 / Azərbaycan Respublikasının Səhiyyə Nazirliyi KLİNİK (TİBBİ) PSİXOLOQUN İxtisas attestatı № _____ / / (soyadı, adı və atasının adı) / / İxtisas attestatının verilməsi tarixi / / İxtisas attestatının qüvvədəolma müddəti / / / Azərbaycan Respublikasının / Səhiyyə naziri ______________________________________ ____________ / (soyadı, adı və atasının adı) (imza) / / M.Y. /
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1259)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi Qaydası”nın 1.1-ci bəndində, 4.2-ci bəndinin birinci cümləsində və 4.7-ci bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.

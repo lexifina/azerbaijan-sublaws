@@ -40,7 +40,7 @@ Bakı şəhəri, 16 oktyabr 2020-ci il
 3.7.3. psixoloji yardımın növü və forması;
 3.7.4. psixoloji yardımın müddəti;
 3.7.5. gözlənilən və əldə olunan nəticə.
-3.8. Ödənişsiz klinik psixoloji yardım yalnız dövlət səhiyyə müəssisələri tərəfindən göstərilir.
+3.8. Ödənişsiz klinik psixoloji yardım yalnız dövlət tibb müəssisələri tərəfindən göstərilir.[^1]
 4. Ayrı-ayrı kateqoriyadan olan şəxslərə ödənişsiz psixoloji yardımın göstərilməsi xüsusiyyətləri
 4.1. “Tibbi sığorta haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq təcili və təxirəsalınmaz hallarda Azərbaycan Respublikasının vətəndaşlarına psixoloji yardım icbari tibbi sığorta vəsaiti hesabına yaşadıqları və ya olduqları yer üzrə dövlət ambulator-poliklinika müəssisəsində və ya həmin müəssisənin göndərişi ilə ixtisaslaşdırılmış dövlət tibb müəssisəsində göstərilir.
 4.2. Təhsilalanlara psixoloji xidmətin göstərilməsi dövlət büdcəsinin vəsaiti hesabına tabeliyindən, təşkilati-hüquqi formasından asılı olmayaraq təhsil aldıqları təhsil müəssisələrində Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 30 aprel tarixli 157 nömrəli Qərarı ilə təsdiq edilmiş “Təhsil müəssisələrində psixoloji xidmətin təşkili Qaydaları”na əsasən həyata keçirilir.
@@ -89,3 +89,8 @@ Bakı şəhəri, 16 oktyabr 2020-ci il
 4.13.7. psixoloji yardım göstərilərkən, psixodiaqnostik metodlardan istifadə edilir. Mərkəzdə saxlanılan əcnəbinin və ya vətəndaşlığı olmayan şəxsin həyata maraqları, sosial vəziyyəti öyrənilir. Bu şəxslərlə aparılan psixoloji iş, o cümlədən onlara göstərilmiş yardım işi, keçirilən metodlar və nəticələri, şəxsin psixoloji xarakteristikası psixoloji yardım dəftərində qeyd edilir;
 4.13.8. psixoloq tərəfindən Mərkəzdə saxlanılan əcnəbinin və ya vətəndaşlığı olmayan şəxsin ilkin psixoloji xarakteristikası tərtib edilir və işinə əlavə olunur. Mərkəzdə saxlanılan əcnəbinin və ya vətəndaşlığı olmayan şəxsin ilkin psixoloji xarakteristikasında onun temperament tipi, aparılan ilkin müşahidənin nəticələri, fərdi söhbət zamanı davranışı, şəxsiyyətə xas xüsusiyyətləri (xarakterin aksentuasiyası, özünüqiymətləndirmə, kommunikativ xüsusiyyətləri, kollektivdə qarşılıqlı münasibəti, sosial adaptasiya səviyyəsi, intellektual səviyyəsi, təfəkkür xüsusiyyətləri, təşkilatçılığı, iş qabiliyyəti və s.), kriminalyönlü xüsusiyyətləri (iradi özünənəzarət, emosional-psixi stabilliyi, aqressiv tendensiyanın təzahürü, konfliktliliyinin növü, impulsivliyi, digər şəxslərlə ünsiyyət zamanı yaranan problemin səbəbləri və adekvatlılıq dərəcəsi) əks olunur.
 4.14. “Dağınıq skleroz xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq dağınıq skleroz xəstəliyinə tutulmuş şəxslər dövlət büdcəsinin vəsaiti hesabına müalicə aldıqları dövlət tibb müəssisələrində psixoloji yardımla təmin olunurlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1259)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ödənişsiz psixoloji yardımın göstərilməsi Qaydası və Şərtləri”nin 3.8-ci bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
