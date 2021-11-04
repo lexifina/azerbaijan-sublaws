@@ -428,6 +428,7 @@ Sıra №-si | Yuyucu və gigiyena məhsullarının adları və ölçü vahidlə
 3. 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2019-cu il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 518)
 4. 8 aprel 2020-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 aprel 2020-ci il, № 67,Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 477)
 5. 3 noyabr 2020-ci il tarixli 437 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 noyabr 2020-ci il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1381)
+6. 2 noyabr 2021-ci il tarixli 335 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1258)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 noyabr 2020-ci il tarixli 437 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qanunsuz miqrantların saxlanılması mərkəzlərinin daxili intizam Qaydaları”nın 21 nömrəli əlavəsində - “Qanunsuz miqrantların saxlanılması mərkəzində saxlanılan əcnəbilərin və vətəndaşlığı olmayan şəxslərin daktiloskopik qeydiyyat vərəqi”nin “Fərqli əlamətləri və ya fiziki qüsurları” hissəsində “qüsurları” sözü “pozuntuları” sözü ilə əvəz edilmişdir.
