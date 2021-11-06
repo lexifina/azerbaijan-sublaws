@@ -118,7 +118,7 @@ A | B | C | D | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 87 | terapevtik və cərrahi müdaxilələrin ağırlaşmaları | XX.7 | Y40-Y84
 88 | xəstələnmə və ölümün xarici səbəblərinin təsirlərinin nəticələri | XX.8 | Y85-Y89
 89 | digər rubrikalarda təsnif olunmuş, xəstələnmə və ölümə aid olan əlavə faktorlar | XX.9 | Y90-Y98
-90 | Əhalinin sağlamlıq vəziyyətinə təsir edən amillər və səhiyyə müəssisəsinə müraciət | XXI | Z00-Z99 |  |  | X |  |  |  | X | X
+90 | Əhalinin sağlamlıq vəziyyətinə təsir edən amillər və tibb müəssisəsinə müraciət[^2] | XXI | Z00-Z99 |  |  | X |  |  |  | X | X
 2100 |  | 2200
 Bundan əlavə başqa xəstəxanalara köçürülən xəstələr |  | Ölənlərin ümumi sayından (1-ci sətir cədvəl 2000) 0-6 günlüyündə ölən yenidoğulanlar | Stasionara daxil olanlardan 24 saat ərzində ölənlər
 Cəmi | onlardan yenidoğulmuşlar | doğulandan sonra 0-24 saat ərzində ölənlər | 1 yaşına qədər (doğulandan 24 saat ərzində ölənlər olmadan) | o cümlədən pnevmoniyadan
@@ -291,7 +291,7 @@ A | B | C | 1 | 2 | 3 | 4
 10 | Cinsin dəyişdirilməsi üzrə əməliyyat | 64.5
 11 | Digər əməliyyatlar
 12 | Cəmi
-4600 | İnsan orqan və toxumalarının transplantasiyası[^2] Cərrahiyyə əməliyyatlarının ümumi sayından (cədvəl 4000)
+4600 | İnsan orqan və toxumalarının transplantasiyası[^3] Cərrahiyyə əməliyyatlarının ümumi sayından (cədvəl 4000)
 Sıra sayı | Transplantasiyanın obyektləri | XBT-9-KM² üzrə kodu | Əməliyyatların sayı - cəmi | Resipiyent | Transplantasiyanın növü | Ağırlaşmaların sayı | onlardan: transplantantın ölümü və ya ayrılması | Retransplantasiyaların sayı | Resipiyentin ölümü
 Cəmi | onlardan | autotransplantasiya | allotrans-plantasiya
 qadınlar | 0-17 yaşda uşaqlar | canlı donordan | meyit donordan
@@ -375,7 +375,7 @@ Cədvəl 4500. Plastik cərrahiyyə
 Cədvəldə aparılmış plastik əməliyyatlar haqqında məlumat daxil edilir. Sütun 1-də əməliyyatların ümumi sayı, sütun 2-də rekonstruktiv və sütun 3-də isə estetik əməliyyatlar qeyd edilir. Sütun 4-də ümumi plastik əməliyyatların sayından (sütun 1) 0-17 yaş qrupundakı uşaqlarda aparılan əməliyyatlar göstərilir.
 1-11-ci sətirlərdə plastik əməliyyatların növləri göstərilib ki, buradakı rəqəmlərin cəmi sətir 12 sütun 1-4-də göstərilən ədədə bərabər olmalıdır.
 Cədvəl 4500-dəki rəqəmlər cədvəl 4000-nə daxildir.
-Cədvəl 4600. İnsan orqan və toxumalarının transplantasiyası[^3]
+Cədvəl 4600. İnsan orqan və toxumalarının transplantasiyası[^4]
 Cədvəlin sətirlərində transplantasiyanın hər bir obyekti üzrə insan orqan və toxumalarının tranplantasiyası üzrə əməliyyatlar, resipiyentlər, transplantasiyanın növləri və bu əməliyyatların nəticələri haqqında məlumat göstərilir.
 Sütun 1-də aparılmış əməliyyatların ümumi sayı qeyd edilir. Resipiyentlərin ümumi sayı, onlardan qadınlar və 0-17 yaş uşaqlar sütun 2-4-də göstərilir.
 Transplantatların növləri – avtotransplantatlar sütun 5-də, diri donordan heterotransplantat sütun 6-da və ölü donordan heterotransplantat sütun 7-də qeyd edilir.
@@ -384,7 +384,8 @@ Sütun 8-də ağırlaşmaların ümumi sayı göstərilir, sütun 9-da isə onla
 Cədvəl 4600-dəki rəqəmlər cədvəl 4000-nə daxildir.
 
 [^1]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı forması”nda “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə əvəz edilmişdir, “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu”, “kəndin (küçənin) adı və kodu” sözləri çıxarılmışdır.
-[^2]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı forması”nda Cədvəl 4600 yeni redaksiyada verilmişdir.
+[^2]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı formasının “2000 Xəstəxanada olan xəstələrin tərkibi, müalicənin müddəti və nəticəsi” cədvəlinin B sütununun 90-cı sətrində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^3]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı forması”nda Cədvəl 4600 yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4600 | Orqanların və (və ya) toxumaların transplantasiyası Cərrahiyyə əməliyyatlarının ümumi sayından (cədvəl 4000)
     Sıra sayı | Transplantasiyanın obyektləri | XBT-9-KM² üzrə kodu | Əməliyyatların sayı - cəmi | Resipiyent | Transplantasiyanın növü | Ağırlaşmaların sayı | onlardan: transplantantın ölümü və ayrılması | Retransplantasiyaların sayı | Resipiyentin ölümü
@@ -403,6 +404,6 @@ Cədvəl 4600-dəki rəqəmlər cədvəl 4000-nə daxildir.
     10 | Əzələlərin və vətərlərin transplantasiyası | 82.56, 82.58, 83.81, 83.82
     11 | Digər orqan və (və ya) toxumalar
     12 | Cəmi
-[^3]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “CƏDVƏL 4600. Orqan və toxumaların transplantasiyası” bölməsinin adında “Orqan və toxumaların” sözləri “İnsan orqan və toxumalarının” sözləri ilə, birinci hissəsində “Cədvəldə orqan və toxumaların” sözləri “Cədvəlin sətirlərində transplantasiyanın hər bir obyekti üzrə insan orqan və toxumalarının” sözləri ilə, “transplantatların” sözü “transplantasiyanın” sözü ilə əvəz edilmişdir, üçüncü hissəsi “Transplantasiyanın növləri – autotransplantasiya sütun 5-də, canlı donordan allotransplantasiya sütun 6-da və meyit donordan allotransplantasiya sütun 7-də qeyd edilir.” redaksiyasında verilmişdir, beşinci hissəsi çıxarılmışdır.
+[^4]: 28 aprel 2021-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 may 2021-ci il) ilə “Tibb müəssisələrinin stasionar fəaliyyəti haqqında” 14 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “CƏDVƏL 4600. Orqan və toxumaların transplantasiyası” bölməsinin adında “Orqan və toxumaların” sözləri “İnsan orqan və toxumalarının” sözləri ilə, birinci hissəsində “Cədvəldə orqan və toxumaların” sözləri “Cədvəlin sətirlərində transplantasiyanın hər bir obyekti üzrə insan orqan və toxumalarının” sözləri ilə, “transplantatların” sözü “transplantasiyanın” sözü ilə əvəz edilmişdir, üçüncü hissəsi “Transplantasiyanın növləri – autotransplantasiya sütun 5-də, canlı donordan allotransplantasiya sütun 6-da və meyit donordan allotransplantasiya sütun 7-də qeyd edilir.” redaksiyasında verilmişdir, beşinci hissəsi çıxarılmışdır.
     Əvvəlki redaksiyada deyilirdi:
     Transplantatların növləri – avtotransplantatlar sütun 5-də, diri donordan heterotransplantat sütun 6-da və ölü donordan heterotransplantat sütun 7-də qeyd edilir.

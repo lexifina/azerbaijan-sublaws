@@ -15,13 +15,13 @@ QƏRARA ALIR:
 Sədr Arif Vəliyev
 / “Təsdiq edilmişdir” / Azərbaycan Respublikası / Dövlət Statistika Komitəsi / Qərar № 81/9 / 20 noyabr 2012-ci il / Sədr / ________________ / A.Vəliyev / 17 №-li forma illik
 Tibbi kadrlar haqqında RƏSMİ STATİSTİKA HESABATI
- | Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
-Hesabat təqdim edən müəssisənin:
+ | “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir[^1]
+Hesabat təqdim edən statistik vahidin:
 adı________________________________________ | Təqdim edirlər: 1. Bütün tibb müəssisələri (tabeçiliyindən və mülkiyyət formasından asılı olmayaraq), gigiyena və epidemiologiya mərkəzləri ayrı-ayrılıqda Azərbaycan Respublikası Səhiyyə Nazirliyinin İnformatika və Statistika İdarəsinə, müəyyən olunmuş vaxtda. 2. Azərbaycan Respublikasının Səhiyyə Nazirliyi mart ayının 31-dək Azərbaycan Respublikasının Dövlət Statistika Komitəsinə.
-ünvanı_____________________________________
+inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı_____________________________________
 rayonun (şəhərin) adı və kodu _________________________________
 kəndin (küçənin) adı və kodu
-İdarə sənədlərinin təsnifatı üzrə formanın kodu | Müəssisənin identifikasiya (statistik) kodu | VÖEN
+Hesabat formasının kodu | Statistik vahidin identifikasiya (statistik) kodu | VÖEN
 03112231
 20_____ il üçün
 1000 Həkimlər
@@ -150,12 +150,13 @@ Laboratoriya işi | 66
 Genetika | 67
 Rezidentura | 68
 Digərləri | 69
-Həkimlərin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışan | 70
-idarə tibb xidməti müəssisələrində çalışanlar | 71
+Həkimlərin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışanlar [^2] | 70
+Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində olan tibb müəssisələrində çalışanlar | 70-1
+digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb müəssisələrində çalışanlar | 71
 özəl tibb fəaliyyəti sahəsində çalışanlar | 72
 Tibb müəssisələrində çalışan ali təhsilli əczaçılıq mütəxəssisləri | 73
 Aptek təşkilatlarında çalışan ali təhsilli əczaçılıq mütəxəssisləri | 74
-Qeyd: 1000 və 1001 saylı cədvəllərdə sütun 1-də (CƏMİ) hər bir sətirdə mütəxəssislərin ümumi sayı və onlardan qadınların sayı göstərilməlidir. * Şəhərdə - şəhərə aiddir: şəhərlər, rayon mərkəzləri və şəhər tipli qəsəbələr
+Qeyd: 1000 və 1001 saylı cədvəllərdə sütun 1-də (CƏMİ) hər bir sətirdə mütəxəssislərin ümumi sayı və onlardan qadınların sayı göstərilməlidir. *Şəhər yerlərinə şəhər və qəsəbələr aid edilir.
 İxtisasların adları | Sıra sayı | Həkimlərin ümumi sayından (sütun 1)
 ixtisas dərəcəsi vardır | müəssisələrdə işləyənlər
 ali | I | II | I səviyyə | II səviyyə | III səviyyə
@@ -186,8 +187,9 @@ Laboratoriya işi | 66 |  |  |  | X
 Genetika | 67 |  |  |  | X
 Rezidentura | 68 |  |  |  | X
 Digərləri | 69 |  |  |  | X
-Həkimlərin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışan | 70
-idarə tibb xidməti müəssisələrində çalışanlar | 71 |  |  |  | X | X
+Həkimlərin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışanlar | 70
+Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində olan tibb müəssisələrində çalışanlar | 70-1
+digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb müəssisələrində çalışanlar | 71 |  |  |  | X | X
 özəl tibb fəaliyyəti sahəsində çalışanlar | 72 |  |  |  | X | X
 Tibb müəssisələrində çalışan ali təhsilli əczaçılıq mütəxəssisləri | 73 |  |  |  | X
 Aptek təşkilatlarında çalışan ali təhsilli əczaçılıq mütəxəssisləri | 74 |  |  |  | X | X
@@ -214,8 +216,9 @@ Diş texniki | 15
 Laborant: feldşer - laborant | 16
 laborant | 17
 Digərləri | 18
-Orta tibb işçilərinin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışan | 19
-idarə tibb xidməti müəssisələrində çalışanlar | 20
+Orta tibb işçilərinin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışanlar[^3] | 19
+Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində olan tibb müəssisələrində çalışanlar | 19-1
+digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb müəssisələrində çalışanlar | 20
 özəl tibb fəaliyyəti sahəsində çalışanlar | 21
 Tibb müəssisələrində çalışan orta təhsilli əczaçılıq mütəxəssisləri | 22
 Aptek təşkilatlarında çalışan orta təhsilli əczaçılıq mütəxəssisləri | 23
@@ -241,8 +244,9 @@ Diş texniki | 15 |  |  |  | X
 Laborant: feldşer - laborant | 16 |  |  |  | X
 laborant | 17 |  |  |  | X
 Digərləri | 18 |  |  |  | X
-Orta tibb işçilərinin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışan | 19
-idarə tibb xidməti müəssisələrində çalışanlar | 20 |  |  |  | X | X
+Orta tibb işçilərinin ümumi sayından (sətir 1): Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində çalışanlar | 19
+Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində olan tibb müəssisələrində çalışanlar | 19-1
+digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb müəssisələrində çalışanlar | 20 |  |  |  | X | X
 özəl tibb fəaliyyəti sahəsində çalışanlar | 21 |  |  |  | X | X
 Tibb müəssisələrində çalışan orta təhsilli əczaçılıq mütəxəssisləri | 22 |  |  |  | X
 Aptek təşkilatlarında çalışan orta təhsilli əczaçılıq mütəxəssisləri | 23 |  |  |  | X | X
@@ -273,7 +277,7 @@ GÖSTƏRİŞ
 Hesabat verən müəssisə 17 №-li illik rəsmi statistika hesabatı formasının ünvan hissəsində müəssisənin tam adını və ünvanını, identifikasiya kodunu və müəssisənin VÖEN-ini göstərməlidir.
 Hər bir doldurulmalı xanada rəqəm və ya məlumatın yoxluğunu bildirən “–“ işarəsi olmalıdır.
 Formanın doldurulma qaydası
-Səhiyyə müəssisələri işçiləri, ali və orta tibb təhsili verən təhsil və elmi-tədqiqat müəssisələri işçiləri haqqında məlumatlar 17 №-li illik rəsmi statistika hesabatı formasında qeyd edilir.
+Tibb müəssisələri işçiləri, ali və orta tibb təhsili verən təhsil və elmi-tədqiqat müəssisələri işçiləri haqqında məlumatlar 17 №-li illik rəsmi statistika hesabatı formasında qeyd edilir. [^4]
 17 №-li illik rəsmi statistika hesabatı forması Səhiyyə Nazirliyinin 119 saylı 01.09.2008-ci il tarixli əmri ilə təsdiq edilmiş tibb işçilərinin ixtisas nomenklaturasına müvafiq tərtib edilir.
 Tibb işçiləri haqqında məlumatlar təhsil haqqında sənədlər əsasında daxil edilir: təhsil haqqında diplom, təkmilləşdirmə kursunu bitirmə haqqında şəhadətnamə, internatura və/və ya rezidenturanı bitirmə haqqında şəhadətnamə, klinik ordinaturanı bitirmə haqqında şəhadətnamə, aspiranturanı bitirmə haqqında sənəd, ixtisas üzrə sertifikat.
 17 №-li illik rəsmi statistika hesabatı formasında peşə fəaliyyəti qeyd edilən ixtisas və ona müvafiq tutulmuş vəzifə üzrə əsas məşğulluq növü olan işçilərin – fiziki şəxslərin sayı göstərilir. Belə ki, bunlar tutulmuş vəzifə üzrə daimi və müvəqqəti (əgər bu müddət ərzində daimi işləri olmayıbsa) işi icra edən şəxslərdir. İşləyənlərdən əlavə, həmçinin əmək kitabçası həmin müəssisədə lakin müxtəlif səbəblərdən (analıq məzuniyyəti, uzun müddət xəstələnən, onların vəzifələrində müvəqqəti işləyənlər) uzun müddət işləməyənlərdə hesabata daxil edilir.
@@ -282,7 +286,7 @@ Tibb işçisini bu və ya digər ixtisas aid etmək aşağıdakı maddələr əs
 − peşə hazırlığı keçən və yeni ixtisas alınmış mütəxəssislər ixtisası alma ilindən və ixtisas üzrə iş stajından asılı olmayaraq müvafiq sətirdə göstərilir;
 − ixtisas üzrə sertifikatı, ixtisas dərəcəsi olan mütəxəssislər dərəcəni alma ilindən və ixtisas üzrə iş stajından asılı olmayaraq müvafiq ixtisasa aid edilirlər.
 Cədvəl 1000 – həkimlər haqqında məlumat
-Bu cədvəldə hesabat ilində səhiyyə müəssisələrinin və struktur bölmələrinin rəhbər vəzifələrini tutan həkimlər, ixtisaslar üzrə həkimlər, ali əczaçılıq təhsili olan mütəxəssislər göstərilir.
+Bu cədvəldə hesabat ilində tibb müəssisələrinin və struktur bölmələrinin rəhbər vəzifələrini tutan həkimlər, ixtisaslar üzrə həkimlər, ali əczaçılıq təhsili olan mütəxəssislər göstərilir. [^5]
 Sütun 1-də ümumi həkimlərin sayı – fiziki şəxslər qeyd edilir.
 Sütun 2-də həkimlərin ümumi sayından (sütun 1) qadınlar, sütun 3-də isə şəhər yerlərində (şəhərlərdə, rayon mərkəzlərində və şəhər tipli qəsəbələrdə) işləyən həkimlər və sütun 4-də isə onlardan (sütun 3) qadınlar göstərilir.
 Sütun 5-də 65 və yuxarı yaşda olan həkimlər qeyd edilir.
@@ -297,16 +301,29 @@ Sütun 11-13-də göstərilmiş ədədlərin cəmi sütun 1-dəki saya bərabər
 Sətir 1-də həkimlərin ümumi sayı, sətir 2-də onlardan (sətir 1) qadınların sayı göstərilir.
 Sətir 3-69-da həkimlərin ixtisaslar üzrə bölgüsü verilmişdir. Həmçinin bəzi ixtisasların müvafiq vəzifələr üzrə bölgüsü də göstərilmişdir.
 Sətir 1-də verilmiş ədəd 3, 7, 15-26, 29-40, 44, 45, 48-55, 58, 62, 66-69-cu sətirlərdə göstərilmiş rəqəmlərin bütün sütunlar üzrə cəminə bərabər olmalıdır.
-Sətir 70-də Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində, sətir 71-də digər təşkilatların müəssisələrində və sətir 72-də isə özəl tibb müəssislərində işləyən həkimlər (sətir 1-dəki ümumi saydan) göstərilir.
+Sətir 70-də Səhiyyə Nazirliyinin, sətir 70-1-də Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin, sətir 71-də digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb müəssisələrində və sətir 72-də isə özəl tibb müəssislərində işləyən həkimlər (sətir 1-dəki ümumi saydan) göstərilir.
 Sətir 73-də tibb müəssisələrində işləyən ali əczaçılıq təhsili olan mütəxəssislər, sətir 74-də isə əczaçılıq idarələrində çalışanlar qeyd edilir. Sətir 73 və 74-də göstərilmiş məlumatlar həkimlərin ümumi sayına – sətir 1-ə daxil edilmir.
 Cədvəl 1001 – orta tibb işçiləri haqqında məlumat
 Bu cədvələ orta tibb və əczaçılıq təhsili olan mütəxəssislər haqqında məlumat daxil edilir.
 Cədvəl 1001-in 1-13-cü sütunlarının doldurulması qaydası cədvəlin 1000-nin 1-13-cü sütunlarının doldurulması ilə eynidir.
 Sətir 1-də orta tibb işçilərinin ümumi sayı, sətir 2-də onlardan (sətir 1) qadınların sayı göstərilir.
 Sətir 3-18-də orta tibb işçilərinin ixtisaslar üzrə bölgüsü verilmişdir. Sətir 3-18-də göstərilmiş rəqəmlərin bütün sütunlar üzrə cəmi sətir 1-dəki ədədə bərabər olmalıdır.
-Sətir 19-21-də Səhiyyə Nazirliyinin tabeliyində olan tibb müəssisələrində, digər təşkilatların müəssisələrində və özəl tibb müəssisələrində çalışanlar göstərilir.
+Sətir 19-21-də Səhiyyə Nazirliyinin, Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin, digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb müəssisələrində və özəl tibb müəssisələrində çalışanlar göstərilir. [^6]
 Sətir 22 və 23-də tibb müəssisələrində və əczaçılıq idarələrində işləyən orta tibb təhsilli mütəxəssislərin sayı qeyd edilir ki, bu məlumat sətir 1-ə daxil edilmir.
 Cədvəl 1003-də elmi dərəcəsi olan ali tibb və əczaçılıq təhsili olan mütəxəssislər haqqında məlumat göstərilir.
 Cədvəl 1004-də təkmilləşdirmə kursu keçənlər haqqında məlumat qeyd edilir. Sütun 1-də kurs keçənlərin ümumi sayı, sütun 2-5-də isə mütəxəssislərin işçi dərəcələrinə görə bölgüsü göstərilir. Sütun 2-5-dəki ədədlərin bütün sətirlər üzrə cəmi sütun 1-də göstərilən saya bərabər olmalıdır.
 Sətir 1-də təkmilləşdirmə kursu keçən mütəxəssislərin ümumi sayı, sətir 2-də onlardan (sətir 1) neçəsinin xaricdə təkmilləşdirmə keçməsi qeyd olunur. Sətir 3-də ümumi saydan (sətir 1) 30 yaşına qədər kursu bitirən gənc mütəxəssislərin sayı göstərilir.
-Cədvəl 1005-də təhsilindən asılı olmayaraq səhiyyə müəssisələrində işləyən bütün işçilər – sütun 1-də ümumi say, onlardan qadınlar sütun 2-də göstərilir.
+Cədvəl 1005-də təhsilindən asılı olmayaraq tibb müəssisələrində işləyən bütün işçilər – sütun 1-də ümumi say, onlardan qadınlar sütun 2-də göstərilir. [^7]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibbi kadrlar haqqında” 17 №-li illik rəsmi statistika hesabatı formasının “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin:” sözləri “Hesabat təqdim edən statistik vahidin:” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə əvəz edilmişdir, “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu” və “kəndin (küçənin) adı və kodu” sözləri çıxarılmışdır.
+[^2]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibbi kadrlar haqqında” 17 №-li illik rəsmi statistika hesabatı formasının“1000 Həkimlər” cədvəlinin A sütununun 70-ci sətrində (hər iki halda) “çalışan” sözü “çalışanlar” sözü ilə, 71-ci sətrində (hər iki halda) “idarə tibb xidməti” sözləri “digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb” sözləri ilə əvəz edilmişdir, 70-ci sətrindən sonra (hər iki halda) “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində olan tibb müəssisələrində çalışanlar” məzmununda 70-1-ci sətir əlavə edilsin, “Qeyd” hissəsinin birinci abzası çıxarılmışdır, ikinci abzası “*Şəhər yerlərinə şəhər və qəsəbələr aid edilir.” redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    * Şəhərdə - şəhərə aiddir: şəhərlər, rayon mərkəzləri və şəhər tipli qəsəbələr
+[^3]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibbi kadrlar haqqında” 17 №-li illik rəsmi statistika hesabatı formasının 1001 Orta tibb işçiləri” cədvəlinin A sütununun 19-cu sətrində (hər iki halda) “çalışan” sözü “çalışanlar” sözü ilə, 20-ci sətrində (hər iki halda) “idarə tibb xidməti” sözləri “digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb” sözləri ilə əvəz edilmişdir, 19-cu sətrindən sonra (hər iki halda) “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyində olan tibb müəssisələrində çalışanlar” məzmununda 19-1-ci sətir əlavə edilmişdir.
+[^4]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibbi kadrlar haqqında” 17 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”nin “Formanın doldurulma qaydası” bölməsinin birinci hissəsində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir.
+[^5]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibbi kadrlar haqqında” 17 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstərişin “Cədvəl 1000 – həkimlər haqqında məlumat” bölməsinin birinci hissəsində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir, on dördüncü hissəsində “tabeliyində olan tibb müəssisələrində, sətir 71-də digər təşkilatların” sözləri “, sətir 70-1-də Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin, sətir 71-də digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb” sözləri ilə əvəz edilmişdir.
+[^6]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibbi kadrlar haqqında” 17 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstərişin “Cədvəl 1001 – orta tibb işçiləri haqqında məlumat” bölməsinin beşinci hissəsində “tabeliyində olan tibb müəssisələrində, digər təşkilatların” sözləri “, Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin, digər dövlət orqanlarının (qurumlarının) tabeliyində olan tibb” sözləri ilə əvəz edilmişdir.
+[^7]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Tibbi kadrlar haqqında” 17 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstərişin “Cədvəl 1005” hissəsində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
