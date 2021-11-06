@@ -1,4 +1,3 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
 Aktın növü | AZƏRBAYCAN RESPUBLİKASI DÖVLƏT STATİSTİKA KOMİTƏSİNİN QƏRARI
 Qəbul edildiyi tarix | 04.08.2014
 Qeydiyyat nömrəsi | 24/14
@@ -12,7 +11,7 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Sənaye və tikinti statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1 “Elektrik və istilik enerjisinin ehtiyatları və istifadəsi haqqında” 9-energetika №-li yarımillik, illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2 “Elektrik və istilik enerjisinin ehtiyatları və istifadəsi haqqında” 9-energetika №-li yarımillik, illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.2 “Elektrik və istilik enerjisinin ehtiyatları və istifadəsi haqqında” 9-energetika №-li yarımillik, illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).[^1]
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Azərbaycan Respublikası Dövlət Statistika Komitəsinin 11 iyun 2010-cu il tarixli, 32/7 №-li sərəncamı ilə təsdiq edilmiş “Elektrik və istilik enerjisinin ehtiyatları və istifadəsi haqqında” 9-energetika №-li rüblük rəsmi statistika hesabatı və onun tərtib edilməsinə dair metodoloji izahlar ləğv edilsin.
 4. Sənaye və tikinti statistikası şöbəsi (H.Dadaşov):
@@ -56,7 +55,7 @@ digər yanacaq | 6.4 | manat /ton
 II bölmə. Elektrik və istilik enerjisinin balansı
 Göstəricilər | Sətrin kodu | İlin əvvəlindən
 A | B | 1
-1a. Elektrik enerjisinin balansı, min kVt.saat[^1]
+1a. Elektrik enerjisinin balansı, min kVt.saat[^2]
 Elektrik enerjisinin istehsalı, cəmi | 10
 o cümlədən: | istilik elektrik stansiyalarında | 10.1
 su elektrik stansiyalarında | 10.2
@@ -205,7 +204,7 @@ paylayıcı şəbəkənin paylama xərcləri | 45.3
 1 kVt.s elektrik enerjisinin ötürülməsinin maya dəyəri, manat | 47 |  | x
 1 kVt.s elektrik enerjisinin paylanılmasının maya dəyəri, manat | 48 |  | x
 V bölmə. 201___ilin rayon elektrik və ya istilik şəbəkələrinin göstəriciləri
-“Azərenerji” ASC (REŞ-lər) və ya “Azəristiliktəchizat” ASC üzrə – cəmi Rayon və şəhərlərin adları[^2] | Sətrin kodu | Ölçü vahidi (min kVt.saat; Q.kal) | Ümumi şəbəkəyə verilən elektrik enerjisi və istilik enerjisi | o cümlədən:
+“Azərenerji” ASC (REŞ-lər) və ya “Azəristiliktəchizat” ASC üzrə – cəmi Rayon və şəhərlərin adları[^3] | Sətrin kodu | Ölçü vahidi (min kVt.saat; Q.kal) | Ümumi şəbəkəyə verilən elektrik enerjisi və istilik enerjisi | o cümlədən:
 İtki | Əhali | Qeyri-əhali
 A | B | C | 1 | 2 | 3 | 4
 Cəmi | 50
@@ -241,14 +240,14 @@ II BÖLMƏ. Elektrik və istilik enerjisinin balansı
 II bölmənin A sütununda göstəricilərin adı, B sütununda kodu, 1-ci sütunda göstəricilərin ilin əvvəlindən məlumatları yazılır.
 1a. Elektrik enerjisinin balansı (ES və İES-lər üçün)
 Elektrik stansiyalarının enerji balansı müvafiq olaraq Azərbaycan Respublikasında fəaliyyət göstərən elektrik stansiyalarında istehsal olunan elektrik və istilik enerjisinin göstəriciləri əsasında müəyyənləşdirilir.
-10-cu sətirdə elektrik enerjisinin cəmi istehsalı, 10.1 sətrində istilik elektrik stansiyalarının istehsalı olan elektrik enerjisinin, 10.2 sətrində su elektrik stansiyalarının, 10.3 sətrində isə günəş elektrik stansiyalarının istehsalı olan elektrik enerjisinin istehsalı göstərilir.[^3]
+10-cu sətirdə elektrik enerjisinin cəmi istehsalı, 10.1 sətrində istilik elektrik stansiyalarının istehsalı olan elektrik enerjisinin, 10.2 sətrində su elektrik stansiyalarının, 10.3 sətrində isə günəş elektrik stansiyalarının istehsalı olan elektrik enerjisinin istehsalı göstərilir.[^4]
 Elektrik enerjisinin istehsalı stansiyanın generatorlarında qoyulmuş sayğaclar vasitəsilə hər ayın 1-də, saat 00.00-da qeydiyyata alınır və kVt.saatla ölçülür.
-11-ci sətirdə enerjinin istehsalı zamanı sərf olunmuş elektrik enerjisinin xüsusi sərfinin miqdarı göstərilir. 11.1 sətrində elektrik enerjisinin istehsalına, o cümlədən 11.1.1 sətrində istilik elektrik stansiyalarında, 11.1.2 sətrində su elektrik stansiyalarında, 11.1.3 sətrində isə günəş elektrik stansiyalarında elektrik enerjisinin istehsalına sərf olunan elektrik enerjisinin xüsusi sərfinin miqdarı əks etdirilir. İstilik elektrik stansiyalarında istilik enerjisinin istehsalına sərf olunan elektrik enerjisinin xüsusi sərfinin miqdarı haqqında məlumat 11.2 sətrində əks etdirilir.[^4]
+11-ci sətirdə enerjinin istehsalı zamanı sərf olunmuş elektrik enerjisinin xüsusi sərfinin miqdarı göstərilir. 11.1 sətrində elektrik enerjisinin istehsalına, o cümlədən 11.1.1 sətrində istilik elektrik stansiyalarında, 11.1.2 sətrində su elektrik stansiyalarında, 11.1.3 sətrində isə günəş elektrik stansiyalarında elektrik enerjisinin istehsalına sərf olunan elektrik enerjisinin xüsusi sərfinin miqdarı əks etdirilir. İstilik elektrik stansiyalarında istilik enerjisinin istehsalına sərf olunan elektrik enerjisinin xüsusi sərfinin miqdarı haqqında məlumat 11.2 sətrində əks etdirilir.[^5]
 Stansiyada enerjinin istehsalı üçün xüsusi sərfiyyat transformatorlarda quraşdırılmış sayğacların göstəriciləri əsasında təyin olunur:
-11 sət. = 11.1.1 sət. + 11.1.2 sət. + 11.1.3+ 11.2 sət. [^5]
+11 sət. = 11.1.1 sət. + 11.1.2 sət. + 11.1.3+ 11.2 sət. [^6]
 12-ci sətirdə elektrik enerjisinin şindən ümumi buraxılışı göstərilir.
 12 sət. = 10 sət. – 11 sət.
-həmçinin, 12 sət.=12.1 sət.+12.2 sət.+12.3 sət. [^6]
+həmçinin, 12 sət.=12.1 sət.+12.2 sət.+12.3 sət. [^7]
 Şindən buraxılan elektrik enerjisi generatorda istehsal olunan enerji ilə xüsusi sərfiyyata işlədilən elektrik enerjisinin fərqi kimi hesablanır:
 Eşin.b.= Eist. – Exüs.s.
 Elektrik stansiyasının balansında olan blok transformatorlarında və xətlərdə elektrik enerjisinin itkiləri 13-cü sətirdə yazılmalıdır. İtkilər hər bir stansiya üzrə hesablanıb planlaşdırılmış normalar həddində qəbul olunur.
@@ -355,38 +354,33 @@ Elektrik stansiyalarının istehsal xərcləri - 45.1 sətirində, ötürücü e
 48-ci sətirdə verilən 1 kVt.saat elektrik enerjisinin paylanmasının maya dəyəri – paylayıcı şəbəkədə elektrik enerjisinin paylama xərclərinin paylayıcı elektrik şəbəkəsinin faydalı buraxılışına olan nisbətinə bərabərdir:
 48 sət. = 45.3 sət. : 25 sət. (1-ci sütun)
 V bölmə. Elektrik və istilik şəbəkələrinin göstəricisi
-Hesabatın V bölməsində Elektrik və istilik şəbəkələrinin (“Azərenerji” ASC-nin REŞ-i və “Azəristiliktəchizat” ASC-i) ümumi şəbəkəyə verilən elektrik və istilik enerjisi, itki, əhali və qeyri-əhali üzrə göstəriciləri rayon və şəhərlər üzrə göstərilməlidir. Bununla yanaşı, ümumi şəbəkəyə verilən elektrik və ya istilik enerjisinin yekunu, itki, əhali və qeyri-əhaliyə ötürülmüş elektrik və ya istilik enerjisinin cəminə bərabərdir.[^7]
+Hesabatın V bölməsində Elektrik və istilik şəbəkələrinin (“Azərenerji” ASC-nin REŞ-i və “Azəristiliktəchizat” ASC-i) ümumi şəbəkəyə verilən elektrik və istilik enerjisi, itki, əhali və qeyri-əhali üzrə göstəriciləri rayon və şəhərlər üzrə göstərilməlidir. Bununla yanaşı, ümumi şəbəkəyə verilən elektrik və ya istilik enerjisinin yekunu, itki, əhali və qeyri-əhaliyə ötürülmüş elektrik və ya istilik enerjisinin cəminə bərabərdir.[^8]
 sütun 1 = sütun 2 + sütun 3 + sütun 4
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il)
+27 oktyabr 2021-ci il tarixli 24/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110272412, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
-[1] 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “II bölmə. Elektrik və istilik enerjisinin balansı” cədvəlinin “1a. Elektrik enerjisinin balansı, min kVt.saat” hissəsi yeni redaksiyada verilmişdir.
-Əvvəlki redaksiyada deyilirdi:
-1a. Elektrik enerjisinin balansı, min kVt.saat
-Elektrik enerjisinin istehsalı, cəmi | 10
-o cümlədən: | istilik elektrik stansiyalarında | 10.1
-su elektrik stansiyalarında | 10.2
-Enerjinin istehsalına elektrik enerjisinin xüsusi sərfi, cəmi | 11
-o cümlədən: | elektrik enerjisi istehsalına | 11.1
-ondan: | istilik elektrik stansiyalarında | 11.1.1
-su elektrik stansiyalarında | 11.1.2
-istilik elektrik stansiyalarında istilik enerjisinin istehsalına | 11.2
-Elektrik enerjisinin şindən buraxılışı | 12
-o cümlədən: | istilik elektrik stansiyalarında | 12.1
-su elektrik stansiyalarında | 12.2
-Stansiyanın texnoloji itkiləri | 13
-Stansiyanın faydalı buraxılışı | 14
-[2] 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “V bölmə. 201___ilin rayon elektrik və ya istilik şəbəkələrinin göstəriciləri” cədvəlinin “A” sütununun adında “Azərenerji” ASC (REŞ-lər) və ya “Azəristiliktəchizat” ASC üzrə – cəmi” sözləri çıxarılmışdır, “o cümlədən: rayonlar” sözləri “Rayon və şəhərlərin adları” sözləri ilə əvəz edilmişdir.
-[3] 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə II bölmə üzrə “10.2 sətrində isə su elektrik stansiyalarının” sözləri “10.2 sətrində su elektrik stansiyalarının, 10.3 sətrində isə günəş elektrik stansiyalarının” sözləri ilə əvəz edilmişdir.
-[4] 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə II bölmə üzrə “11.1.2 sətrində isə su elektrik stansiyalarında” sözləri “11.1.2 sətrində su elektrik stansiyalarında, 11.1.3 sətrində isə günəş elektrik stansiyalarında” sözləri ilə əvəz edilmişdir.
-[5] 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “11 sət. = 11.1.1 sət. + 11.1.2 sət. + 11.2 sət.” sözləri “11 sət. = 11.1.1 sət. + 11.1.2 sət.+11.1.3 + 11.2 sət.” sözləri ilə əvəz edilmişdir.
-[6] 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “12 sət. = 10 sət. – 11 sət.” sözlərindən sonra “həmçinin, 12 sət.=12.1 sət.+12.2 sət.+12.3 sət.” sözləri əlavə edilmişdir.
-[7] 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə V bölmədə “(“Azərenerji” ASC-nin REŞ-i və “Azəristiliktəchizat” ASC-i)” sözləri çıxarılmışdır, “rayonlar” sözü “rayon və şəhərlər” sözləri ilə əvəz edilmişdir.
 
-[^1]: (note text missing in the source)
-[^2]: (note text missing in the source)
-[^3]: (note text missing in the source)
-[^4]: (note text missing in the source)
-[^5]: (note text missing in the source)
-[^6]: (note text missing in the source)
-[^7]: (note text missing in the source)
+[^1]: 27 oktyabr 2021-ci il tarixli 24/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110272412, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə 1-ci hissəsi ləğv edilmişdir.
+[^2]: 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “II bölmə. Elektrik və istilik enerjisinin balansı” cədvəlinin “1a. Elektrik enerjisinin balansı, min kVt.saat” hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1a. Elektrik enerjisinin balansı, min kVt.saat
+    Elektrik enerjisinin istehsalı, cəmi | 10
+    o cümlədən: | istilik elektrik stansiyalarında | 10.1
+    su elektrik stansiyalarında | 10.2
+    Enerjinin istehsalına elektrik enerjisinin xüsusi sərfi, cəmi | 11
+    o cümlədən: | elektrik enerjisi istehsalına | 11.1
+    ondan: | istilik elektrik stansiyalarında | 11.1.1
+    su elektrik stansiyalarında | 11.1.2
+    istilik elektrik stansiyalarında istilik enerjisinin istehsalına | 11.2
+    Elektrik enerjisinin şindən buraxılışı | 12
+    o cümlədən: | istilik elektrik stansiyalarında | 12.1
+    su elektrik stansiyalarında | 12.2
+    Stansiyanın texnoloji itkiləri | 13
+    Stansiyanın faydalı buraxılışı | 14
+[^3]: 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “V bölmə. 201___ilin rayon elektrik və ya istilik şəbəkələrinin göstəriciləri” cədvəlinin “A” sütununun adında “Azərenerji” ASC (REŞ-lər) və ya “Azəristiliktəchizat” ASC üzrə – cəmi” sözləri çıxarılmışdır, “o cümlədən: rayonlar” sözləri “Rayon və şəhərlərin adları” sözləri ilə əvəz edilmişdir.
+[^4]: 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə II bölmə üzrə “10.2 sətrində isə su elektrik stansiyalarının” sözləri “10.2 sətrində su elektrik stansiyalarının, 10.3 sətrində isə günəş elektrik stansiyalarının” sözləri ilə əvəz edilmişdir.
+[^5]: 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə II bölmə üzrə “11.1.2 sətrində isə su elektrik stansiyalarında” sözləri “11.1.2 sətrində su elektrik stansiyalarında, 11.1.3 sətrində isə günəş elektrik stansiyalarında” sözləri ilə əvəz edilmişdir.
+[^6]: 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “11 sət. = 11.1.1 sət. + 11.1.2 sət. + 11.2 sət.” sözləri “11 sət. = 11.1.1 sət. + 11.1.2 sət.+11.1.3 + 11.2 sət.” sözləri ilə əvəz edilmişdir.
+[^7]: 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə “12 sət. = 10 sət. – 11 sət.” sözlərindən sonra “həmçinin, 12 sət.=12.1 sət.+12.2 sət.+12.3 sət.” sözləri əlavə edilmişdir.
+[^8]: 12 oktyabr 2016-cı il tarixli 11/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610121112, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2016-cı il) ilə V bölmədə “(“Azərenerji” ASC-nin REŞ-i və “Azəristiliktəchizat” ASC-i)” sözləri çıxarılmışdır, “rayonlar” sözü “rayon və şəhərlər” sözləri ilə əvəz edilmişdir.
