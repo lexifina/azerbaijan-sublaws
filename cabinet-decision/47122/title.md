@@ -8,12 +8,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 29 dekabr tarixli 619 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 12 (II kitab), maddə 2564; 2018, № 12 (II kitab), maddə 2730; 2019, № 3, maddə 532, № 7, maddələr 1318, 1334) ilə təsdiq edilmiş “Fərdi məşğulluq proqramının yerinə yetirilməsi Qaydası və hesabatın forması”nda aşağıdakı dəyişikliklər edilsin:
 2.1. 1.1-ci bənddə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) yerli orqanları” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) yerli qurumları” sözləri ilə əvəz edilsin;
 2.2. 2.1-ci, 5.1-ci və 5.2-ci bəndlərdə ismin müvafiq hallarında “Xidmət” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilsin;
-2.3. 2.2-ci, 2.5-ci və 2.6-cı bəndlərdə ismin müvafiq hallarında “Xidmətin yerli orqanları” sözləri ismin müvafiq hallarında “Agentliyin yerli qurumları” sözləri ilə əvəz edilsin;
-2.4. 3.1-ci bənddə, 3.3-cü bəndin birinci cümləsində, 4.2-ci bəndin ikinci cümləsində (hər iki halda), 4.3-cü bənddə, 1 və 2 nömrəli əlavələrdə (hər üç halda) ismin müvafiq hallarında “Xidmətin yerli orqanı” sözləri ismin müvafiq hallarında “Agentliyin yerli qurumu” sözləri ilə əvəz edilsin.
+2.3. 2.2-ci və 2.5-ci bəndlərdə ismin müvafiq hallarında “Xidmətin yerli orqanları” sözləri ismin müvafiq hallarında “Agentliyin yerli qurumları” sözləri ilə əvəz edilsin;[^1]
+2.4. 3.1-ci bənddə, 3.3-cü bəndin birinci cümləsində, 4.2-ci bəndin ikinci cümləsində (hər iki halda), 4.3-cü bənddə, 1 və 2 nömrəli əlavələrdə (hər iki halda) ismin müvafiq hallarında “Xidmətin yerli orqanı” sözləri ismin müvafiq hallarında “Agentliyin yerli qurumu” sözləri ilə əvəz edilsin.[^2]
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 29 dekabr tarixli 620 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 12 (II kitab), maddə 2565; 2018, № 12 (II kitab), maddə 2730; 2019, № 7, maddələr 1318, 1334) ilə təsdiq edilmiş “Sığorta ödənişinin verilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:
 3.1. 1.1-ci bənddə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) yerli orqanları” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) yerli qurumları” sözləri ilə əvəz edilsin;
 3.2. 1.2-ci, 2.2-ci, 6.2-ci, 7.1-ci və 7.2-ci bəndlərdə ismin müvafiq hallarında “Xidmət” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilsin;
-3.3. 6.3-cü bənddə “Xidmətin yerli orqanları” sözləri “Agentliyin yerli qurumları” sözləri ilə əvəz edilsin;
+3.3. 6.3-cü bənddə “Xidmətin yerli orqanları” sözləri “Agentliyin yerli qurumları” sözləri ilə əvəz edilsin;[^3]
 3.4. həmin Qaydanın 2 nömrəli əlavəsinin “Qeyd”inin 2-ci hissəsinin ikinci cümləsində və 3-cü hissəsində “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti orqanlarına” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin yerli qurumlarına” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 29 dekabr tarixli 621 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 12 (II kitab), maddə 2566; 2018, № 6, maddə 1350; 2019, № 7, maddə 1321) ilə təsdiq edilmiş “İşsizlikdən sığorta vəsaitlərinin uçotunun aparılması və hesabatın təqdim olunması Qaydası”nda aşağıdakı dəyişikliklər edilsin:
 4.1. 2.2-ci bənddə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində” sözləri ilə əvəz edilsin;
@@ -28,3 +28,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 mart 2021-ci il
 № 60
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 noyabr 2021-ci il, № 247)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “, 2.5-ci və 2.6-cı” sözləri “və 2.5-ci” sözləri ilə əvəz edilmişdir.
+[^2]: 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.4-cü bənddə “hər üç halda” sözləri “hər iki halda” sözləri ilə əvəz edilmişdir.
+[^3]: 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.3-cü bənd ləğv edilmişdir.
