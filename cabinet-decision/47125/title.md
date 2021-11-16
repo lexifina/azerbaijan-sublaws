@@ -19,8 +19,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 7.5.2. ikinci və üçüncü abzaslarda ismin müvafiq hallarında “məşğulluq mərkəzi” sözləri ismin müvafiq hallarında “yerli qurum və ya mərkəz” sözləri ilə əvəz edilsin;
 7.5.3. dördüncü abzasda “məşğulluq mərkəzləri” sözləri “yerli qurumlar” sözləri ilə əvəz edilsin;
 7.6. 3.4-cü bənddə “məşğulluq mərkəzləri” sözləri “yerli qurumlar” sözləri ilə əvəz edilsin;
-7.7. həmin Qaydaların Əlavəsində “Xidmətinin rəisi” sözləri “Agentliyinin İdarə Heyətinin sədri” sözləri ilə, “Məşğulluq mərkəzləri” sözləri “Yerli qurumlar” sözləri ilə və “Məşğulluq mərkəzinin” sözləri “Yerli qurumun” sözləri ilə əvəz edilsin.
+7.7. həmin Qaydaların Əlavəsində “Xidmətinin rəisi” sözləri “Agentliyinin İdarə Heyətinin sədri” sözləri ilə, “Məşğulluq mərkəzləri” sözləri “Yerli qurumlar” sözləri ilə və “Məşğulluq mərkəzinin” sözləri “Yerli qurumun” sözləri ilə əvəz edilsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 mart 2021-ci il
 № 63
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 noyabr 2021-ci il tarixli 346 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 noyabr 2021-ci il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1269)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 noyabr 2021-ci il tarixli 346 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7.6-cı və 7.7-ci bəndlər ləğv edilmişdir.
