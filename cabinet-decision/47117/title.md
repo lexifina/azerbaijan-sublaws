@@ -3,11 +3,11 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin fəaliyyətinin təmin edilməsi ilə bağlı bir sıra tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 30 iyun tarixli 1077 nömrəli Fərmanının 6.3-cü bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 iyun tarixli 261 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 6, maddə 1150) ilə təsdiq edilmiş “İşaxtaran və işsiz şəxslərin peşə hazırlığının təşkili Qaydası”nda aşağıdakı dəyişikliklər edilsin:
 1.1. 1.2-ci bənddə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi (bundan sonra – Nazirlik) yanında Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) şəhər, rayon məşğulluq orqanları” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra – Nazirlik) tabeliyində Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) yerli qurumları” sözləri ilə əvəz edilsin;
-1.2. 1.3-cü bənddə “Xidmətin şəhər, rayon məşğulluq orqanları” sözləri “Agentliyin yerli qurumları” sözləri ilə və “Xidmət” sözü “Agentlik” sözü ilə əvəz edilsin;
-1.3. 1.4-cü bənddə (hər iki halda), 2.1-ci bəndin birinci abzasında, 2.1.4-cü yarımbənddə (hər iki halda), 2.3-cü və 2.6-cı bəndlərdə, 3.2-ci bəndin birinci abzasında, 3.2.1-ci yarımbənddə və 3.2.2-ci yarımbəndin ikinci cümləsində ismin müvafiq hallarında “Xidmət” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilsin;
+1.2. 1.3-cü bənddə “Xidmətin şəhər, rayon məşğulluq orqanları” sözləri “Agentliyin yerli qurumları” sözləri ilə və “Xidmət” sözü “Agentlik” sözü ilə əvəz edilsin;[^1]
+1.3. 2.1-ci bəndin birinci abzasında və 2.6-cı bənddə ismin müvafiq hallarında “Xidmət” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilsin;[^2]
 1.4. 2.1.2-ci yarımbənddə, 2.2-ci bənddə və 2.8-ci bəndin ikinci cümləsində ismin müvafiq hallarında “Xidmətin şəhər, rayon məşğulluq orqanları” sözləri ismin müvafiq hallarında “Agentliyin yerli qurumları” sözləri ilə əvəz edilsin;
-1.5. həmin Qaydanın 1 nömrəli əlavəsində “şəhər, rayon məşğulluq orqanı” sözləri “Dövlət Məşğulluq Agentliyinin yerli qurumu” sözləri ilə əvəz edilsin;
-1.6. həmin Qaydanın 2 və 3 nömrəli əlavələrində “Dövlət Məşğulluq Xidməti” sözləri “Dövlət Məşğulluq Agentliyi” sözləri ilə, 2.1.1-ci, 2.2.1-ci, 2.2.2.2-ci, 2.2.2.3-cü yarımbəndlərində və 4-cü hissəsində ismin müvafiq hallarında “Xidmət” sözü ismin müvafiq hallarında “Agentlik” sözü ilə və 2.1.1.2-ci yarımbəndində “Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) şəhər, rayon məşğulluq orqanları” sözləri “Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) yerli qurumları” sözləri ilə əvəz edilsin.
+1.5. həmin Qaydanın 1 nömrəli əlavəsində “şəhər, rayon məşğulluq orqanı” sözləri “Dövlət Məşğulluq Agentliyinin yerli qurumu” sözləri ilə əvəz edilsin.
+1.6. həmin Qaydanın 2 və 3 nömrəli əlavələrində “Dövlət Məşğulluq Xidməti” sözləri “Dövlət Məşğulluq Agentliyi” sözləri ilə, 2.1.1-ci, 2.2.1-ci, 2.2.2.2-ci, 2.2.2.3-cü yarımbəndlərində və 4-cü hissəsində ismin müvafiq hallarında “Xidmət” sözü ismin müvafiq hallarında “Agentlik” sözü ilə və 2.1.1.2-ci yarımbəndində “Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) şəhər, rayon məşğulluq orqanları” sözləri “Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) yerli qurumları” sözləri ilə əvəz edilsin.[^3]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 iyun tarixli 266 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 6, maddə 1155) ilə təsdiq edilmiş “Peşəyönümünə dair məsləhət xidmətlərinin göstərilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:
 2.1. 1.3-cü bənddə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) şəhər, rayon məşğulluq orqanları” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) yerli qurumları” sözləri ilə əvəz edilsin;
 2.2. 1.4-cü bənddə “Xidmətlə” sözü “Agentliklə” sözü ilə əvəz edilsin.
@@ -26,3 +26,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 mart 2021-ci il
 № 58
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 11 noyabr 2021-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 noyabr 2021-ci il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1268)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 noyabr 2021-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci və 1.2-ci bəndlər ləğv edilmişdir.
+[^2]: 11 noyabr 2021-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.3-cü bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1.3. 1.4-cü bənddə (hər iki halda), 2.1-ci bəndin birinci abzasında, 2.1.4-cü yarımbənddə (hər iki halda), 2.3-cü və 2.6-cı bəndlərdə, 3.2-ci bəndin birinci abzasında, 3.2.1-ci yarımbənddə və 3.2.2-ci yarımbəndin ikinci cümləsində ismin müvafiq hallarında “Xidmət” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilsin;
+[^3]: 11 noyabr 2021-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.5-ci bəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 1.6-cı bənd ləğv edilmişdir.
