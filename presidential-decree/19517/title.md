@@ -1,7 +1,7 @@
 Azərbaycan Respublikasının Elm, mədəniyyət və ədəbiyyat üzrə dövlət mükafatları komissiyasının tərkibi və Əsasnaməsinin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
-"Azərbaycan Respublikasının Elm, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatlarının təsis edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2004-cü il 3 mart tarixli, 113 nömrəli Sərəncamına əsasən qərara alıram:
-1. Azərbaycan Respublikasının Elm, texnika, memarlıq, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları komissiyasının tərkibi və Əsasnaməsi təsdiq edilsin (əlavə olunur).[^1]
+“Azərbaycan Respublikasının Elm, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatlarının təsis edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2004-cü il 3 mart tarixli, 113 nömrəli Sərəncamına əsasən qərara alıram:
+1. Azərbaycan Respublikasının Elm, texnologiya, memarlıq, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları komissiyasının tərkibi və Əsasnaməsi təsdiq edilsin (əlavə olunur).[^1]
 2. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki:
 2.1. Elm, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları komissiyası ilə birlikdə Dövlət Mükafatları laureatlarının diplomu və fəxri döş nişanlarının təsvirinə dair təklifləri iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.2. Dövlət Mükafatları komissiyasının fəaliyyətinin təşkili ilə bağlı olan və bu Fərmandan irəli gələn digər məsələləri həll etsin.
@@ -89,6 +89,7 @@ III. KOMİSSİYA TƏRƏFİNDƏN MÜKAFATIN VERİLMƏSİ BARƏDƏ QƏRARIN QƏBUL
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 noyabr 2012-ci il tarixli 727 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 1-ci hissədə “Elm,” sözündən sonra “texnika, memarlıq,” sözləri əlavə edilmişdir.
+    16 noyabr 2021-ci il tarixli 1477 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 1-ci hissədən “tərkibi və” sözləri çıxarılmışdır.
 [^2]: 10 dekabr 2013-cü il tarixli 48 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 1-ci hissəsi ilə təsdiq edilmiş "Azərbaycan Respublikasının Elm, texnika, memarlıq, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları Komissiyasının tərkibi" ləğv edilmişdir.
 [^3]: 1 noyabr 2012-ci il tarixli 727 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Elm, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları Komissiyasının tərkibi”nin adında “Elm,” sözündən sonra “texnika, memarlıq,” sözləri əlavə edilmişdir.
 [^4]: 1 noyabr 2012-ci il tarixli 727 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Elm, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları Komissiyasının tərkibi”nin “Komissiyanın üzvləri” bölməsində “Respublikası Nazirlər Kabinetinin Elm, mədəniyyət, xalq təhsili və sosial problemlər” sözləri “Respublikasının Nazirlər Kabineti Aparatının Humanitar məsələlər” sözləri ilə əvəz edilmişdir.
