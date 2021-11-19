@@ -15,6 +15,7 @@ QAYDASI
 1.1. Bu Qayda “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətində səmərəliliyin artırılması ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 5 sentyabr tarixli 2300 nömrəli Sərəncamının 1.1.1-ci yarımbəndinin icrasını təmin etmək məqsədilə hazırlanmışdır.
 1.2. Bu Qayda paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi meyarlarına əsasən qiymətləndirmə prosedurunu tənzimləyir.
 1.3. Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər (bundan sonra – hüquqi şəxs) dedikdə, paylarının (səhmlərinin) 51 və daha artıq faizi birbaşa və dolayısilə dövlətə məxsus olan səhmdar cəmiyyətlər, məhdud məsuliyyətli cəmiyyətlər nəzərdə tutulur.
+1.3-1. Bu Qərar “Azərbaycan İnvestisiya Holdinqinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 5 noyabr tarixli 1174 nömrəli Fərmanına uyğun olaraq Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş dövlət müəssisələrinə şamil olunmur.[^1]
 1.4. Səmərəliliyin qiymətləndirilməsi dövri olaraq səmərəlilik göstəricilərinin hesablanması ilə həyata keçirilir.
 1.5. Bu Qayda paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan banklarda və digər kredit təşkilatlarında, habelə sığortaçı və təkrarsığortaçılarda, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslərdə, investisiya fondlarında (idarəçilərdə) və lisenziyalaşdırılan ödəniş sistemlərinin fəaliyyətini təşkil edən hüquqi şəxslərdə müvafiq sahə üçün qəbul olunmuş normativ hüquqi aktlar və normativ xarakterli aktlar nəzərə alınmaqla tətbiq edilir.
 1.6. Bu Qayda ilə Müşahidə Şurasına (Direktorlar Şurasına) həvalə edilmiş səlahiyyətlər, o olmadıqda icra orqanı tərəfindən həyata keçirilir.
@@ -33,7 +34,7 @@ QAYDASI
 3.2. SG-lərin hesablanması üçün ekspertlər, mütəxəssislər, məsləhətçilər və digər şəxslər cəlb edilə bilərlər.
 4. SG-nin proqnoz (hədəf) qiymətləri
 4.1. SG-nin illik proqnoz (hədəf) göstəriciləri hüquqi şəxs tərəfindən aşağıdakı qurumlarla razılaşdırılaraq təsdiq edilir:
-4.1.1. banklar və digər kredit təşkilatları, sığortaçı və təkrarsığortaçılar, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər, investisiya fondları və lisenziyalaşdırılan ödəniş sistemlərinə münasibətdə - Azərbaycan Respublikasının İqtisadi Şura;[^1]
+4.1.1. banklar və digər kredit təşkilatları, sığortaçı və təkrarsığortaçılar, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər, investisiya fondları və lisenziyalaşdırılan ödəniş sistemlərinə münasibətdə - Azərbaycan Respublikasının İqtisadi Şura;[^2]
 4.1.2. digər hüquqi şəxslərə münasibətdə - Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli Qərarı ilə yaradılmış Komissiya.
 4.2. İllik SG-nin proqnoz (hədəf) göstəriciləri hüquqi şəxsin Müşahidə Şurası (Direktorlar Şurası) tərəfindən təsdiq olunduqdan sonra hesabat ilindən əvvəlki ilin noyabr ayının 1-dək aşağıdakı qurumlara məlumat üçün təqdim edilir:
 4.2.1. banklar və digər kredit təşkilatları, sığortaçı və təkrarsığortaçılar, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər, investisiya fondları və lisenziyalaşdırılan ödəniş sistemlərinə münasibətdə - Azərbaycan Respublikasının İqtisadi Şurasına;
@@ -369,7 +370,7 @@ QAYDALARI və STANDARTLARI
 9.3. Sosial öhdəliklərin icrası ilə bağlı səhmdar cəmiyyətlərlə maraqlı tərəflər arasında müqavilələr və sazişlər imzalanır.
 10. Yekun müddəalar
 10.1. Bu Qaydalar və Standartların 3-9-cu hissələrində göstərilən standartların tətbiqi ilə bağlı aşağıdakı qurumlar tərəfindən zəruri tədbirlər həyata keçirilir:
-10.1.1. banklar və digər kredit təşkilatları, sığortaçı və təkrarsığortaçılar, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər, investisiya fondları və lisenziyalaşdırılan ödəniş sistemlərinə münasibətdə – Azərbaycan Respublikasının İqtisadi Şurası; [^2]
+10.1.1. banklar və digər kredit təşkilatları, sığortaçı və təkrarsığortaçılar, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər, investisiya fondları və lisenziyalaşdırılan ödəniş sistemlərinə münasibətdə – Azərbaycan Respublikasının İqtisadi Şurası; [^3]
 10.1.2. səhmlərinin nəzarət zərfi dövlətə məxsus olan digər səhmdar cəmiyyətlərə münasibətdə – Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli Qərarı ilə yaradılmış Komissiya.
 10.2. Səhmdar cəmiyyətlər bu Qaydalar və Standartların 3-9-cu hissələrində nəzərdə tutulan standartların icrası barədə 10.1-ci bənddə göstərilən aidiyyəti qurumlara ildə bir dəfə hesabat təqdim etməlidirlər. Hesabat növbəti ilin aprel ayının 1-dək təqdim edilir.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 4 iyun tarixli 257 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
@@ -424,7 +425,9 @@ QAYDASI
 6.1. Hesabat ili ərzində idarəetmə orqanlarının üzvlərinə verilən bonusun məcmu məbləği növbəti ilin hesabatında qeyd olunmaqla ictimaiyyətə açıqlanır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 avqust 2021-ci il, № 179, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 967)
+2. 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 noyabr 2021-ci il, № 250, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1276)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”nın 4.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şura” sözləri ilə, 4.2.1-ci yarımbəndində “Maliyyə Sabitliyi Şurasına” sözləri “İqtisadi Şurasına” sözləri ilə əvəz edilmişdir.
-[^2]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları”nın 10.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şurası” sözləri ilə əvəz edilmişdir.
+[^1]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”na yeni məzmunda 1.3-1-ci bənd əlavə edilmişdir.
+[^2]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”nın 4.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şura” sözləri ilə, 4.2.1-ci yarımbəndində “Maliyyə Sabitliyi Şurasına” sözləri “İqtisadi Şurasına” sözləri ilə əvəz edilmişdir.
+[^3]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları”nın 10.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şurası” sözləri ilə əvəz edilmişdir.

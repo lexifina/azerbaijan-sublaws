@@ -1,7 +1,7 @@
-“Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın təsdiq edilməsi və Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarının ləğv edilməsi haqqında
+“Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın təsdiq edilməsi və Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarının ləğv edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasında nəqliyyat, rabitə və yüksək texnologiyalar sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanının 11.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı” təsdiq edilsin (əlavə olunur).
+1. “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikası Nazirlər Kabinetinin aşağıdakı qərarları ləğv edilsin:
 2.1. “Azərbaycan Respublikası Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 2 may tarixli 66 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 5, maddə 440; 2014, № 12, maddə 1680; 2018, № 1, maddə 123);
 2.2. “Azərbaycan Respublikası Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 12 yanvar tarixli 4 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 1, maddə 28; 2015, № 6, maddə 785; 2016, № 2 (II kitab), maddə 368, № 4, maddə 783, № 6, maddə 1216);
@@ -11,14 +11,14 @@ Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 12 iyul 2018-ci il
 № 292
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 12 iyul tarixli 292 nömrəli qərarı ilə təsdiq edilmişdir.
-Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların
-SİYAHISI
+Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların
+SİYAHISI[^2]
 1. “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti.
 2. “Aztelekom” Məhdud Məsuliyyətli Cəmiyyəti.
 3. “AzInTelekom” Məhdud Məsuliyyətli Cəmiyyəti.
 4. “Azərmarka” Məhdud Məsuliyyətli Cəmiyyəti.
 5. “Avtomobil Nəqliyyatı ilə Daşımaların Təşkili” Məhdud Məsuliyyətli Cəmiyyəti.
-6. “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti.
+6. “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti.[^3]
 7. “Bakı Taksi Xidməti” Məhdud Məsuliyyətli Cəmiyyəti.
 8. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti.
 9. “Hərbiləşdirilmiş Mühafizə İdarəsi” Məhdud Məsuliyyətli Cəmiyyəti.
@@ -60,3 +60,10 @@ SİYAHISI
 23.3. Layihə Axtarış Kontoru;
 23.4. Rabitə Qurğularının Təmiri və Tikintisi İdarəsi.
 Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 noyabr 2021-ci il, № 250, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1276)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri ilə əvəz edilmişdir.
+[^2]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı” üzrə adında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri ilə əvəz edilmişdir.
+[^3]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 6-cı hissəsi ləğv edilmişdir.
