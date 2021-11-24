@@ -2,12 +2,12 @@ AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
 Q Ə R A R
 № 56/14
 Bakı şəhəri 17 iyul 2012-ci il
-“Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
+“Bərpa olunan enerji mənbələrindən istifadə haqqında” 1-bərpa olunan enerji №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında[^1]
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 14.4-cü bəndinin icrasını təmin etmək məqsədilə Dövlət Statistika Komitəsi
 QƏRARA ALIR:
 1. Sənaye və tikinti statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
-1.1 “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2 “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.1 “Bərpa olunan enerji mənbələrindən istifadə haqqında” 1-bərpa olunan enerji №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
+1.2 “Bərpa olunan enerji mənbələrindən istifadə haqqında” 1-bərpa olunan enerji №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən üç gün keçənədək Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Azərbaycan Respublikası Dövlət Statistika Komitəsinin 30 noyabr 2010-cu il tarixli 71/7 №-li sərancamı ilə təsdiq edilmiş “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı və onun tərtib edilməsinə dair metodoloji izahlar ləğv edilsin.
 4. Sənaye və tikinti statistikası şöbəsi (A.Abbasəliyev):
@@ -15,13 +15,13 @@ QƏRARA ALIR:
 - hesabatın müəyyənləşdirilmiş qaydada və vaxtda toplanıb işlənməsinə nəzarəti həyata keçirsin.
 5. Qərarın yerinə yetirilməsinə nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə olunsun.
 Sədr Arif Vəliyev
- | “Təsdiq edilmişdir” Azərbaycan Respublikası Dövlət Statistika Komitəsi Qərar № 56/14 “17” iyul 2012-ci il Sədr ______________ A.Vəliyev 1-alternativ enerji №-li forma İllik
+ | “Təsdiq edilmişdir” Azərbaycan Respublikası Dövlət Statistika Komitəsi Qərar № 56/14 “17” iyul 2012-ci il Sədr ______________ A.Vəliyev 1-bərpa olunan enerji №-li forma İllik
 R Ə S M İ S T A T İ S T İ K A H E S A B A T I
-Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında
-Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
-Hesabat təqdim edən müəssisənin: adı _______________________________________ ünvanı ____________________________________ rayon (şəhər) adı və kodu __________________________________________ kənd (küçə) adı və kodu | Mülkiyyət növündən asılı olmayaraq alternativ və bərpa olunan enerji mənbələri hesabına enerji istehsalı ilə məşğul olan hüquqi və fiziki şəxslər martın 15-dək yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron hesabatı (məlumatı) www.azstat.org internet səhifəsində real-vaxt rejimində təqdim etməlidir.
-/ İdarə sənədlərinin təsnifatı üzrə formanın kodu Müəssisənin identifikasiya (statistik) kodu VÖEN / 03107309 | Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifə: www.azstat.org
-201__ il üçün
+Bərpa olunan enerji mənbələrindən istifadə haqqında
+“Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir[^2]
+Hesabat təqdim edən statistik vahidin: adı _______________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı ___________________________________________ rayon (şəhər) adı və kodu __________________________________________ kənd (küçə) adı və kodu | Hesabat mülkiyyət növündən asılı olmayaraq bərpa olunan enerji mənbələri hesabına enerji istehsalı ilə məşğul olan hüquqi və fiziki şəxslər tərəfindən mart ayının 15-dək elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikası Dövlət Statistika Komitəsinin elektron poçt ünvanına (hesabat@stat.gov.az) göndərə bilərsiniz.
+/ Hesabat formasının kodu Statistik vahidin identifikasiya (statistik) kodu VÖEN / 03107309
+20__ il üçün
 I bölmə. Hidroenerji (çay və su axınları)
 İstifadə sferası | Sətrin kodu | Qurğuların sayı, ədəd | Qurğuların layihə gücü, kVt | Elektrik enerjisinin ümumi istehsalı, min kVt.saat | Elektrik enerjisinin xalis istehsalı, min kVt.saat
 A | B | 1 | 2 | 3 | 4
@@ -114,7 +114,7 @@ A | B | 1 | 2 | 3 | 4 | 5 | 6
 Hidrogendən alınan elektrik enerjisi | 25 |  |  | x |  | x | x
 Hidrogendən alınan istilik enerjisi | 26 |  | x |  | x |  | x
 İstehsal olunan hidrogenin miqdarı | 27 |  | x | x | x | x
-X bölmə. Alternativ və bərpa olunan enerji mənbələri hesabına alınan məhsulların istifadə sahəsi
+X bölmə. Bərpa olunan enerji mənbələri hesabına alınan məhsulların istifadə sahəsi[^3]
 İstifadə sferası | Sətrin kodu | Elektrik enerjisi, min kVt.saat | İstilik enerjisi, Q.kal | Bioqaz, min kub metr | Biodizel, ton | Biobenzin, ton | Hidrogen, ton | Gübrə, ton | Digər məhsullar, ton
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 Ehtiyatlar - cəmi (sətir 29+30+31) | 28
@@ -136,18 +136,18 @@ Kənd təsərrüfatında | 33.3.6
 Digər sahələrdə | 33.3.7
 İxrac | 34 | x | x
 İlin axırına qalıq | 35 | x | x
-Hesabatın tərtib edilməsinə sərf edilən vaxt _____ adam-saat Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır. __________________________________________ ___________________________ İcraçının vəzifəsi, soyadı, telefon nömrəsi Rəhbərin soyadı, imzası “____” _____________ 201 ___ il
+Hesabatın tərtib edilməsinə sərf edilən vaxt* _____ adam-saat * Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurulmaqla müəyyənləşdirilir.[^4] __________________________________________ ___________________________ İcraçının vəzifəsi, soyadı, telefon nömrəsi Rəhbərin soyadı, imzası “____” _____________ 201 ___ il
  | “Təsdiq edilmişdir” Azərbaycan Respublikası Dövlət Statistika Komitəsi Qərar № 56/14 “17” iyul 2012-ci il Sədr ______________ A.Vəliyev
-“Alternativ və bərpa olunan enerji mənbələrindən
-istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika
-hesabatı formasının doldurulmasına dair
+Bərpa olunan enerji mənbələrindən
+istifadə haqqında” 1-bərpa olunan enerji №-li illik rəsmi statistika
+hesabatı formasının doldurulmasına dair[^5]
 GÖSTƏRİŞ
-“Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı forması (bundan sonra hesabat) istehsal-texniki sənədlərin ilkin mühasibat uçotu məlumatları əsasında tərtib edilir.
-1-alternativ enerji rəsmi statistika hesabatı forması 7 bölmədən ibarətdir.
+“Bərpa olunan enerji mənbələrindən istifadə haqqında” 1-bərpa olunan enerji №-li illik rəsmi statistika hesabatı forması (bundan sonra hesabat) istehsal-texniki sənədlərin ilkin mühasibat uçotu məlumatları əsasında tərtib edilir. [^6]
+Hesabat forması 7 bölmədən ibarətdir.
 Hesabatın bütün bölmələrinin “A” sütununda istifadə sferası, “B” sütununda sətirlərin kodu göstərilmişdir.
 Ümumi anlayışlar
-Alternativ enerji - karbohidrogen yanacağının istilik və elektrik enerjisinə çevrilməsindən alınan enerjidən başqa, digər mənbələr (bərpa olunan mənbələr) əsasında istehsal olunan bütün növ istilik və elektrik enerjisidir.
-Bərpa olunan enerji mənbələri - ətraf mühitdə daim mövcud olan, yaxud mütəmadi yaranan enerji mənbələridir (günəş, külək, yerin geotermal su axınları, biokütlə, su axınları və s.).
+Alternativ enerji - karbohidrogen yanacağının istilik və elektrik enerjisinə çevrilməsindən alınan enerjidən başqa, digər mənbələr (bərpa olunan mənbələr) əsasında istehsal olunan bütün növ istilik və elektrik enerjisidir.[^7]
+Bərpa olunan enerji mənbələri - ətraf mühitdə daim mövcud olan, yaxud mütəmadi yaranan enerji mənbələridir (hidroenerji, külək enerjisi, günəş enerjisi, geotermal enerji, biokütlə enerjisi, dəniz və okeanlarda dalğa enerjisi, qabarma və çəkilmə enerjisi, su axınlarının enerjisi və s.).
 Külək enerjisi - Küləyin kinetik enerjisindən istifadə etməklə külək mühərriklərinin köməyi ilə alınmış elektrik enerjisidir.
 Hidroenerji - Suyun potensial və kinetik enerjisinin su elektrik stansiyalarında elektrik enerjisinə çevrilməsi nəticəsində istehsal edilmiş elektrik enerjisidir.
 Günəş enerjisi - günəş şüalarının fotoelektrik və termodinamik üsullarla elektrik enerjisi və istiliyə çevrilməsidir.
@@ -212,8 +212,8 @@ IX bölmə. Hidrogen enerjisi
 Doqquzuncu bölmədə suyun parçalanması nəticəsində alınan hidrogenin yandırılması prosesində əldə olunan elektrik enerjisi, istilik enerjisi və hidrogen istehsalı (25-27-ci sətirlərdə) ilə bağlı məlumatlar əks etdirilir.
 Cədvəlin 25-ci sətrində hidrogenin yandırılması nəticəsində elektrik enerjisinin, 26-cı sətrində istilik enerjisinin istehsalı, 27-ci sətrində hidrogenin istehsalı ilə bağlı məlumatlar göstərilir.
 Cədvəlin 1-ci sütununda sətirlərə uyğun olaraq qurğuların sayı (ədəd), 2-ci və 3-cü sütunlarında qurğuların layihə gücü (elektrik – kVt-la; istilik – kVt termlə), 4-cü sütununda elektrik enerjisinin istehsalı (kVt saat), 5-ci sütununda istilik enerjisinin istehsalı (Q.kal), 6-cı sütununda hidrogen istehsalı (min kub metr) göstərilir.
-X bölmə. Alternativ və bərpa olunan enerji mənbələri
-hesabına alınan məhsulların istifadə sahəsi
+X bölmə. Bərpa olunan enerji mənbələri
+hesabına alınan məhsulların istifadə sahəsi[^8]
 Hesabatın X bölməsində alternativ və bərpa olunan enerji mənbələri hesabına alınan enerji və qeyri-enerji məhsullarının balansı göstərilməlidir.
 Cədvəl 2 hissədən ibarətdir: ehtiyatlar və bölüşdürmə.
 Ehtiyatlar hissəsi (28-ci sətir) ilin əvvəlinə qalıq (29), istehsal (30) və ölkəyə idxal olunan məhsullar (31) sətirlərinin cəminə;
@@ -221,3 +221,21 @@ Bölüşdürmə hissəsi (32-ci sətir) ölkə daxilində istifadə (33), ixrac 
 Uyğun olaraq, 33-cü sətir 33.1, 33.2 və 33.3 sətirlərinin;
 33.3 sətri isə 33.3.1-33.3.7 alt sətirlərin cəminə bərabər olmalıdır.
 Cədvəlin 1-ci sütununda elektrik enerjisinin (min kVt.saatla), 2-ci sütununda istilik enerjisinin (qiqakalorilə), 3-cü sütununda bioqazın (min kub metrlə), 4-cü sütununda biodizelin (tonla), 5-ci sütununda biobenzinin (tonla), 6-cı sütununda hidrogenin (tonla), 7-ci sütununda gübrənin (tonla), 8-ci sütununda isə digər məhsulların (tonla) istifadə sahələri göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə qərarın adında, 1.1-ci və 1.2-ci bəndlərində “Alternativ və bərpa” sözləri “Bərpa” sözü ilə, “1-alternativ” sözü “1-bərpa olunan” sözləri ilə əvəz edilmişdir.
+[^2]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının “1-alternativ” sözü “1-bərpa olunan” sözləri ilə, “Alternativ və bərpa” sözləri “Bərpa” sözü ilə, “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin:” sözləri “Hesabat təqdim edən statistik vahidin:” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə, hesabatın dövriliyini və tərtib edildiyi tarixi əks etdirən hissələrdə “201” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir, birinci halda “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayon (şəhər) adı və kodu”, “kənd (küçə) adı və kodu” sözləri çıxarılmışdır, təqdimetmə qaydalarını əks etdirən hissə yeni redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Mülkiyyət növündən asılı olmayaraq alternativ və bərpa olunan enerji mənbələri hesabına enerji istehsalı ilə məşğul olan hüquqi və fiziki şəxslər martın 15-dək yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron hesabatı (məlumatı) www.azstat.org internet səhifəsində real-vaxt rejimində təqdim etməlidir.
+    Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifə: www.azstat.org
+[^3]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının “X bölmə. Alternativ və bərpa olunan enerji mənbələri hesabına alınan məhsulların istifadə sahəsi” cədvəlinin adında “Alternativ və bərpa” sözləri “Bərpa” sözü ilə əvəz edilmişdir.
+[^4]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının “Hesabatın tərtib edilməsinə sərf edilən vaxt _____ adam-saat” hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Hesabatın tərtib edilməsinə sərf edilən vaxt _____ adam-saat
+    Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+[^5]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in adında “Alternativ və bərpa” sözləri “Bərpa” sözü ilə, “1-alternativ” sözü “1-bərpa olunan” sözləri ilə əvəz edilmişdir.
+[^6]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in preambulanın birinci hissəsində “Alternativ və bərpa” sözləri “Bərpa” sözü ilə, “1-alternativ” sözü “1-bərpa olunan” sözləri ilə, ikinci hissəsində “1-alternativ enerji rəsmi statistika hesabatı” sözləri “Hesabat” sözü ilə əvəz edilmişdir.
+[^7]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “Ümumi anlayışlar” bölməsinin birinci hissəsi çıxarılmışdır, ikinci hissəsində “(günəş, külək, yerin geotermal su axınları, biokütlə, su axınları və s.)” sözləri “(hidroenerji, külək enerjisi, günəş enerjisi, geotermal enerji, biokütlə enerjisi, dəniz və okeanlarda dalğa enerjisi, qabarma və çəkilmə enerjisi, su axınlarının enerjisi və s.)” sözləri ilə əvəz edilmişdir.
+[^8]: 15 noyabr 2021-cı il tarixli 25/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111152512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 noyabr 2021-cı il) ilə “Alternativ və bərpa olunan enerji mənbələrindən istifadə haqqında” 1-alternativ enerji №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “X bölmə. Alternativ və bərpa olunan enerji mənbələri hesabına alınan məhsulların istifadə sahəsi” bölməsinin adında “Alternativ və bərpa” sözləri “Bərpa” sözü ilə əvəz edilsin, birinci hissəsindən “alternativ və” sözləri çıxarılmışdır.
