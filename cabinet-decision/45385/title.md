@@ -129,9 +129,9 @@ cəmi (saat) | nəzəri hissə (mühazirələr) (saat) | praktiki hissə (saat)
 11. Hüquq, vəzifə və məsuliyyət
 11.1. | - daşıyıcıların və sürücülərin hüquq, vəzifələri və məsuliyyəti | 2 | 2 | -
 12. Yük avtonəqliyyat vasitəsində və ya yük avtonəqliyyat vasitəsinin simulyatorunda (avtotrenajorunda) sürmə təlimi
-12.1. | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət | 5 | - | 5
+12.1.[^1] | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət; - ekoloji səmərəliliyin təmin edilməsi, yanacaq sərfiyyatının azaldılması və yanacağa qənaət məqsədilə yük avtonəqliyyat vasitələrinin “ekosürmə” üsulu ilə idarə edilməsi | 7 | 2 | 5
  | İmtahan | 2 | - | -
- | Cəmi | 79 | 61 | 16
+ | Cəmi[^2] | 81 | 63 | 16
  | “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin (şəxslərinin), habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının keçirilməsi Qaydası”na 3 nömrəli əlavə
 Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair
 PROQRAM
@@ -169,6 +169,18 @@ cəmi (saat) | nəzəri hissə (mühazirələr) (saat) | praktiki hissə (saat)
 12. Hüquq, vəzifə və məsuliyyət
 12.1. | - daşıyıcıların, sürücülərin, sərnişinlərin hüquq, vəzifələri və məsuliyyəti | 2,5 | 2,5 | -
 13. Sərnişin avtonəqliyyat vasitəsində və ya avtobus simulyatorunda (avtotrenajorunda) sürmə təlimi
-13.1. | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət | 5 | - | 5
+13.1.[^3] | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət; - ekoloji səmərəliliyin təmin edilməsi, yanacaq sərfiyyatının azaldılması və yanacağa qənaət məqsədilə avtobusların “ekosürmə” üsulu ilə idarə edilməsi | 7 | 2 | 5
  | İmtahan | 2 | - | -
- | Cəmi | 66 | 50 | 14
+ | Cəmi[^4] | 68 | 52 | 14
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 noyabr 2021-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1285)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 2 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə 12.1-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    12.1. | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət | 5 | - | 5
+[^2]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 2 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə “Cəmi” sətrində “79” rəqəmləri “81” rəqəmləri ilə, “61” rəqəmləri “63” rəqəmləri ilə əvəz edilmişdir.
+[^3]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 3 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə 13.1-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    13.1. | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət | 5 | - | 5
+[^4]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 3 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə “Cəmi” sətrində “66” rəqəmləri “68” rəqəmləri ilə, “50” rəqəmləri “52” rəqəmləri ilə əvəz edilmişdir.
