@@ -37,6 +37,9 @@ Sıra №-si | Xidmətin adı
 1.4. | əmək pensiyası və sosial müavinətlər üzrə müraciətlərin qəbulu
 1.5. | Azərbaycan Respublikası Prezidentinin təqaüdləri üzrə müraciətlərin qəbulu
 1.6. | sosial xidmət sahəsində göstərilən xidmətlər, o cümlədən əlilliyi olan şəxslərin peşə-əmək reabilitasiyası, sosial məişət xidmətlərinin göstərilməsi, sanatoriya-kurort putyovkaları (yollayışları) ilə təminat
+1.7. [^1] | şəhid statusu verilmiş şəxsin vərəsələrinə dövlət icbari şəxsi sığortası üzrə sığorta ödənişlərinin verilməsi ilə bağlı müraciətlərin qəbulu
+1.8. | müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxslərə dövlət icbari şəxsi sığortası üzrə sığorta ödənişlərinin verilməsi ilə bağlı müraciətlərin qəbulu
+1.9 | hərbi xidmət vəzifələrinin (xidməti vəzifələrinin) yerinə yetirilməsi ilə əlaqədar xəsarət (yaralanma, travma, kontuziya) alan hərbi qulluqçulara dövlət icbari şəxsi sığortası üzrə sığorta ödənişlərinin verilməsi ilə bağlı müraciətlərin qəbulu
 2. Azərbaycan Respublikasının Müdafiə Nazirliyi
 2.1. | şəhid və şəhid ailəsi statusunun əldə olunması üçün arayışlar verilməsi məqsədilə müraciətlərin qəbulu (zabit və gizir heyətinə münasibətdə)
 2.2. | müharibə veteranı adının və vəsiqəsinin verilməsi üçün müraciətlərin qəbulu (Azərbaycan Ordusuna münasibətdə)
@@ -47,7 +50,7 @@ Sıra №-si | Xidmətin adı
 3.1. | tabeliyində olan tibb müəssisələrində tibbi yardım göstərilməsi ilə bağlı müraciətlərin qəbulu
 4. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti
 4.1. | hərbi xidmətkeçmə haqqında arayış verilməsi
-4.2. | çağırışçılara müddətli həqiqi hərbi xidməti hansı hərbi hissədə keçdikləri barədə məlumat verilməsi
+4.2. | müddətli həqiqi hərbi xidmətdə olmasına dair arayış verilməsi[^2]
 4.3. | müharibə veteranlarına və şəhid ailələrinə müvafiq arayışlar verilməsi
 4.4. | hərbi qeydiyyatda olma barədə arayış verilməsi
 5. Yerli icra hakimiyyəti orqanları
@@ -114,3 +117,8 @@ Sıra №-si | Xidmətin adı
 4.16. Səyyar xidmət göstərilməsinə dair müraciəti operator qəbul edərək təsdiqlədikdən sonra həmin müraciət xüsusi proqram təminatı vasitəsilə müvafiq Mərkəzə ötürülür.
 4.17. Mərkəzin səyyar xidmət göstərəcək əməkdaşı müraciətdə qeyd edilən ünvana getməzdən əvvəl xidmətin qüvvədə olmasını dəqiqləşdirir.
 4.18. “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 19-cu maddəsinə əsasən, səyyar sosial xidmətlər Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydaya uyğun olaraq göstərilir.
+
+[^1]: 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”na yeni məzmunda 1.7 – 1.9-cu bəndlər əlavə edilmişdir.
+[^2]: 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”nın 4.2-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.2. | çağırışçılara müddətli həqiqi hərbi xidməti hansı hərbi hissədə keçdikləri barədə məlumat verilməsi
