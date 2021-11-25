@@ -16,7 +16,7 @@ b) bu qərarla təsdiq edilmiş “Daşınmaz əmlakın dövlət reyestrindən �
 1.8. Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 noyabr tarixli 174 nömrəli qərarı ilə təsdiq edilmiş “Daşınmaz əmlakın dövlət reyestrindən çıxarışının forması və tərtibi Qaydası”na əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 22 dekabr tarixli 237 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
 a) 1-ci bəndində və 2-ci bəndinin beşinci abzasında “Azərbaycan Respublikası Nazirlər Kabinetinin yanında” sözləri “Azərbaycan Respublikasının” sözləri ilə əvəz edilsin;
 b) bu qərarın 1-6 nömrəli əlavələrində “Azərbaycan Respublikası Nazirlər Kabinetinin yanında” sözləri “Azərbaycan Respublikasının” sözləri ilə əvəz edilsin;
-1.9. “Azərbaycan Respublikası Nazirlər Kabinetinin yanında Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin kollegiya üzvlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 18 yanvar tarixli 13 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+1.9. “Azərbaycan Respublikası Nazirlər Kabinetinin yanında Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin kollegiya üzvlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 18 yanvar tarixli 13 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:[^1]
 a) adında, preambulasında, 1-ci bəndində və 2-ci bəndinin birinci və üçüncü abzaslarında “Azərbaycan Respublikası Nazirlər Kabinetinin yanında” sözləri “Azərbaycan Respublikasının” sözləri ilə əvəz edilsin;
 b) 2-ci bəndinin səkkizinci abzasında “Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin yanında” sözləri “Naxçıvan Muxtar Respublikasının” sözləri ilə əvəz edilsin;
 1.10. “Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 20 fevral tarixli 55 nömrəli qərarının preambulasında, 1-ci bəndinin ikinci abzasında, 4-cü bəndinin “b” və “c” yarımbəndlərində və 9-cu bəndində “Azərbaycan Respublikası Nazirlər Kabinetinin yanında” sözləri “Azərbaycan Respublikasının” sözləri ilə əvəz edilsin;
@@ -30,3 +30,8 @@ b) 2-ci bəndinin səkkizinci abzasında “Naxçıvan Muxtar Respublikası Nazi
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 9 avqust 2006-cı il
 № 192
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 noyabr 2021-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 noyabr 2021-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1282)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 noyabr 2021-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.9-cu bənd ləğv edilmişdir.
