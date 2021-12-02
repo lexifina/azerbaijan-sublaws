@@ -36,8 +36,8 @@ Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil forma
 4.4.4. bilik, bacarıq, səriştə və təcrübənin ərizəçi tərəfindən yazılı təsviri;
 4.4.5. nümunələr (olduğu halda);
 4.4.6. əmək kitabçası (olduğu halda);
-4.4.7. iş təcrübəsi haqqında arayış və müvafiq sertifikatlar (olduğu halda);
-4.4.8. məcburi dövlət sosial sığorta şəhadətnaməsi (olduğu halda).
+4.4.7. iş təcrübəsi haqqında arayış və müvafiq sertifikatlar (olduğu halda).
+4.4.8. məcburi dövlət sosial sığorta şəhadətnaməsi (olduğu halda).[^1]
 4.5. İlkin baxış sənəd qəbulu yekunlaşdıqdan sonra 30 (otuz) gündən gec olmayaraq başlayır.
 4.6. İlkin baxış ərizəçilərlə müsahibə və təqdim edilmiş sənədlərin (materialların) qiymətləndirilməsi mərhələlərindən ibarətdir. Müsahibə mərhələsində aşağıdakı məlumatlar əldə edilir:
 4.6.1. müvafiq səriştə üzrə nəzəri və praktiki biliklərə dair məlumat;
@@ -85,3 +85,8 @@ Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil forma
 7.3. Müraciət edən ərizəçinin şikayəti əsassız olduqda, onun təkrar qiymətləndirilməyə buraxılmasından imtina edilir.
 7.4. Apelyasiya Komissiyasının qəbul etdiyi qərara dair bildiriş elektron formada 5 (beş) iş günü müddətində müraciəti edən ərizəçinin “Şəxsi kabinet”inə göndərilir.
 7.5. Apelyasiya Komissiyasının qərarlarından inzibati qaydada və ya məhkəməyə şikayət verilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 dekabr 2021-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1296)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin qiymətləndirilməsi və tanınması məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi Qaydası”nın 4.4.7-ci yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 4.4.8-ci yarımbəndi ləğv edilmişdir.
