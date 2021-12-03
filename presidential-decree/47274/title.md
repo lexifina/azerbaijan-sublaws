@@ -37,6 +37,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 7.9. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 8. Agentlik:
 8.1. Agentliyin strukturu, işçilərinin say həddi və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini bir ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+8.1-1. bu Fərmanın 7.2-ci və 7.3-cü bəndləri icra olunanadək, qeyri-hökumət təşkilatlarının qrant maliyyələşməsi ilə bağlı müsabiqələrin keçirilməsinin müvəqqəti qaydasını, qrant məbləğinin müəyyən edilməsinin müvəqqəti meyarlarını və hər mövzu üzrə qrant məbləğinin yuxarı həddini, habelə Agentliyin maliyyələşdirdiyi layihələrin əlaqələndirilməsi və icrasına nəzarətin həyata keçirilməsi, icra olunan layihələrin monitorinqinin və qiymətləndirilməsinin aparılmasının müvəqqəti qaydasını təsdiq etsin;[^1]
 8.2. “Qeyri-hökumət təşkilatlarına elektron xidmətlərin göstərilməsinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 20 noyabr tarixli 26 nömrəli Fərmanı nəzərə alınmaqla, qeyri-hökumət təşkilatlarına və onların iştirakı ilə keçirilən layihələrə dair informasiya ehtiyatının formalaşdırılmasını “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq təmin etsin;
 8.3. Azərbaycan Respublikasının Prezidenti yanında Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının işçilərinin Agentlikdə müvafiq vəzifələrə təyin olunmaları ilə bağlı tədbirlər görsün və nəticəsi barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin;
 8.4. Agentliyin dövlət qeydiyyatına alınması üçün bu Fərman qüvvəyə mindiyi tarixdən 3 (üç) gün müddətində “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə müraciət etsin;
@@ -206,3 +207,8 @@ NİZAMNAMƏSİ
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 dekabr 2021-ci il tarixli 1483 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 dekabr 2021-cu il, № 262, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1348)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 dekabr 2021-ci il tarixli 1483 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 8.1-1-ci bənd əlavə edilmişdir.
