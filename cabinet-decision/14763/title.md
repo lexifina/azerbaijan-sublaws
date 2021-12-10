@@ -6,9 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 23 aprel 2008-ci il
 № 93
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2008-ci il 23 aprel tarixli 93 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 23 aprel tarixli 93 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Cins atların dövlət qeydiyyatının aparılması, onlara pasportun (şəhadətnamənin) tərtib edilməsi və verilməsi, habelə cins atlara xarici dövlətlərdə verilmiş pasportların (şəhadətnamələrin) tanınması
 Q A Y D A L A R I
 ÜMUMİ MÜDDƏA
@@ -56,11 +54,7 @@ təqdim edilən at Azərbaycan Respublikasının milli at cinslərinə aiddirsə
 beynəlxalq at cinslərinə aid olan atların pasportları (şəhadətnamələri) həmin cinslərin müvafiq beynəlxalq qurumları tərəfindən qəbul edilmiş vahid nümunəyə uyğun olsun.
 5.2. Xarici dövlətlərdə verilmiş pasportların (şəhadətnamələrin) nümunələrinin Azərbaycan Respublikasında tanınması Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi tərəfindən həyata keçirilir.
 5.3. Bütün hallarda cins atlara xarici ölkələrdə verilmiş pasportlar (şəhadətnamələr) müvafiq ölkələrin dövlət damazlıq təşkilatları, peşəkar ictimai birliklər və digər səlahiyyətli qurumlar tərəfindən möhürlənməklə səlahiyyətli şəxsin imzası ilə təsdiq edilməlidir.
-“Cins atların dövlət qeydiyyatının aparılması, onlara
-pasportların (şəhadətnamələrin) tərtib edilməsi və
-verilməsi, cins atlara xarici dövlətlərdə verilmiş pasportların
-(şəhadətnamələrin) tanınması qaydaları”na
-1 nömrəli əlavə
+ | “Cins atların dövlət qeydiyyatının aparılması, onlara pasportların (şəhadətnamələrin) tərtib edilməsi və verilməsi, cins atlara xarici dövlətlərdə verilmiş pasportların (şəhadətnamələrin) tanınması qaydaları”na 1 nömrəli əlavə
 Azərbaycan Respublikası Nazirlər Kabinetinin
 2008-ci il 23 aprel tarixli 93 nömrəli qərarı ilə
 TƏSDİQ EDİLMİŞDİR
@@ -391,9 +385,7 @@ Atlar cıdır meydanından təsərrüfata qaytarılarkən, istehsalat şöbəsi 
 18.4. Cıdır meydanları tərəfindən Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə və at sahiblərinə cıdırların nəticələri də daxil olmaqla, hər sınaq gününün proqramı göndərilir.
 18.5. Sınaq mövsümü bitəndən sonra iki ay ərzində cıdır mövsümünün hesabatı hazırlanıb, Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə təqdim edilir.
 18.6. Sınaq mövsümündə yaxşı iştirak etmiş atların kataloqu hazırlanır. Kataloqda sınaqda iştirak edən atların rəngli fotoşəkilləri, ləqəbi, əsli, rəngi, cinsiyyəti, ümumi ölçüləri, sınaqlarının nəticələri, ümumi uduş məbləği, çıxışların və mükafat yerlərinin sayı və handikap xalları, əsas jokeylərin və məşqçilərin adı göstərilir.
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2008-ci il 23 aprel tarixli 93 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 23 aprel tarixli 93 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Atüstü oyunların keçirilməsi
 Q A Y D A L A R I
 1. ÜMUMİ MÜDDƏALAR
@@ -422,9 +414,7 @@ Q A Y D A L A R I
 5.2. Oyunda papağı əldə 4 saniyədən çox saxlamaq və onu zərbəsiz komanda yoldaşına ötürmək, rəqibin hərəkətinə mane olmaq, atan oyunçuya zərbə endirmək, cərimə xəttini keçib dairəyə papaq atmaq, hakim və digər iştirakçılarla mübahisə etmək qadağandır.
 5.3. Qayda pozuntusuna görə qorunmayan dairəyə cərimə zərbəsi təyin edilir, müəyyən müddətə hətta oyunun axırına qədər, oyunun qaydasını pozan oyunçu oyundan kənarlaşdırılır.
 5.4. Oyunu bir nəfər baş, iki nəfər yan hakim və bir nəfər saniyəçi idarə edir.
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2008-ci il 23 aprel tarixli 93 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 23 aprel tarixli 93 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 At sərgilərinin təşkili və keçirilməsi
 Q A Y D A L A R I
 1. ÜMUMİ MÜDDƏALAR
@@ -436,6 +426,7 @@ Q A Y D A L A R I
 2.2. Mülkiyyət formasından asılı olmayaraq, atçılıqla məşğul olan bütün hüquqi və fiziki şəxslər sərgidə iştirak edə bilərlər.
 2.3. Sərgidə nümayiş etdirmək üçün atın müvafiq sənədləri (şəhadətnamə, baytarlıq sənədi, şəkli və s.) əvvəlcədən təqdim olunmalıdır.
 2.4. Sərgi Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi və onun müvafiq qurumları tərəfindən təşkil olunur.
+2.5. Şuşa şəhərinin ərazisində at sərgilərinin keçirilməsi Şuşa Şəhəri Dövlət Qoruğu İdarəsi ilə əvvəlcədən razılaşdırılmalıdır.[^2]
 3. EKSPERT KOMİSSİYASI
 3.1. Ekspert komissiyası Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi tərəfindən atçılıq üzrə yüksəkixtisaslı mütəxəssislərdən təşkil olunur.
 3.2. Komissiyanın sədri baş ekspert sayılır.
@@ -597,8 +588,8 @@ Q A Y D A L A R I
 2. CIDIR-ŞANS (TOTALİZATOR) OYUNLARININ TƏŞKİLİ
 2.1. Cıdır-şans (totalizator) oyunları cıdır yarışlarında keçirilir.
 2.2. Bu Qaydalara riayət olunması ilə cıdır-şans (totalizator) oyunlarının keçirilməsi öz səlahiyyətləri daxilində Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi və cıdır meydanının rəhbərliyi tərəfindən təmin edilir.
-2.3. Mülkiyyət formasından və tabeçiliyindən asılı olmayaraq, bütün cıdır meydanlarının, atları yarışda iştirak edən təsərrüfatların və şəxslərin bu Qaydalara əməl etmələrinə Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi öz səlahiyyətləri daxilində nəzarət edir.[^2]
-Azərbaycan Respublikası Qiymətli Kağızlar üzrə Dövlət Komitəsinin səlahiyyətli əməkdaşlarının cıdır-şans (totalizator) oyunları ilə məşğul olan subyektlərin obyektlərinə daxil olmaq, onlardan müvafiq məlumatlar almaq hüquqları vardır.[^3]
+2.3. Mülkiyyət formasından və tabeçiliyindən asılı olmayaraq, bütün cıdır meydanlarının, atları yarışda iştirak edən təsərrüfatların və şəxslərin bu Qaydalara əməl etmələrinə Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi öz səlahiyyətləri daxilində nəzarət edir.[^3]
+Azərbaycan Respublikası Qiymətli Kağızlar üzrə Dövlət Komitəsinin səlahiyyətli əməkdaşlarının cıdır-şans (totalizator) oyunları ilə məşğul olan subyektlərin obyektlərinə daxil olmaq, onlardan müvafiq məlumatlar almaq hüquqları vardır.[^4]
 Cıdır-şans (totalizator) oyunları ilə məşğul olan subyektlər tərəfindən yol verilmiş pozuntuların aradan qaldırılması üçün onlara qanunvericiliklə müəyyən edilmiş qaydada icrası məcburi olan göstərişlər yazılı formada verilir. Göstərişlər əmr və sərəncam formasında rəsmiləşdirilir. İcrası məcburi olan göstərişlər yerinə yetirilmədikdə, müvafiq cıdır-şans (totalizator) oyunları ilə məşğul olan subyektlərin fəaliyyətini dayandırmaq barədə məhkəməyə müraciət olunur, onlar qanunvericiliklə müəyyən edilmiş qaydada məsuliyyətə cəlb edilirlər.
 Azərbaycan Respublikasının ərazisində bu Qaydalara əməl edilmədən keçirilən cıdır-şans (totalizator) oyunları etibarsız hesab edilir.
 2.4. Cıdır-şans (totalizator) oyunlarının təşkili üçün ilk növbədə aşağıdakı tədbirlər görülür:
@@ -643,9 +634,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 6 yanvar 2009-cu il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, №01, maddə 22)
 2. 17 mart 2010-cu il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 03, maddə 259)
 3. 12 avqust 2011-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011-ci il, № 08, maddə 780)
+4. 6 dekabr 2021-ci il tarixli 383 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 dekabr 2021-ci il, № 268, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1509)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 12 avqust 2011-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsindən "Cıdır meydanlarında cins atların sınaqlarının, ənənəvi mükafatlar uğrunda cıdır yarışlarının keçirilməsi Qaydaları", və "Mükafat fondunun formalaşması və bölünməsi Qaydaları" və "Cıdır-şans (totalizator) oyunlarının təşkili və keçirilməsi, dövriyyəsindən əldə olunan vəsaitin və uduş fondunun bölünməsi Qaydaları" sözləri çıxarılmışdır.
     12 avqust 2011-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Cıdır meydanlarında cins atların sınaqlarının, ənənəvi mükafatlar uğrunda cıdır yarışlarının keçirilməsi Qaydaları", "Mükafat fondunun formalaşması və bölünməsi Qaydaları" və "Cıdır-şans (totalizator) oyunlarının təşkili və keçirilməsi, dövriyyəsindən əldə olunan vəsaitin və uduş fondunun bölünməsi Qaydaları" ləğv edilmişdir.
-[^2]: 6 yanvar 2009-cu il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Cıdır-şans (totalizator) oyunlarının təşkili və keçirilməsi, dövriyyəsindən əldə olunan vəsaitin və uduş fondunun bölünməsi Qaydaları"nın 2.2-ci və 2.3-cü bəndlərindən "Prezidenti yanında" sözləri çıxarılmışdır.
-[^3]: 17 mart 2010-cu il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Cıdır-şans (totalizator) oyunlarının təşkili və keçirilməsi, dövriyyəsindən əldə olunan vəsaitin və uduş fondunun bölünməsi Qaydaları”nın 2.3-cü bəndinə ikinci və üçüncü abzaslar əlavə edilmişdir və ikinci abzas müvafiq olaraq dördüncü abzas hesab edilmişdir.
+[^2]: 6 dekabr 2021-ci il tarixli 383 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “At sərgilərinin təşkili və keçirilməsi Qaydaları”na yeni məzmunda 2.5-ci bənd əlavə edilmişdir.
+[^3]: 6 yanvar 2009-cu il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Cıdır-şans (totalizator) oyunlarının təşkili və keçirilməsi, dövriyyəsindən əldə olunan vəsaitin və uduş fondunun bölünməsi Qaydaları"nın 2.2-ci və 2.3-cü bəndlərindən "Prezidenti yanında" sözləri çıxarılmışdır.
+[^4]: 17 mart 2010-cu il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Cıdır-şans (totalizator) oyunlarının təşkili və keçirilməsi, dövriyyəsindən əldə olunan vəsaitin və uduş fondunun bölünməsi Qaydaları”nın 2.3-cü bəndinə ikinci və üçüncü abzaslar əlavə edilmişdir və ikinci abzas müvafiq olaraq dördüncü abzas hesab edilmişdir.
