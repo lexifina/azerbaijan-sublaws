@@ -25,7 +25,7 @@ Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Q
 7. Qusar
 8. Siyəzən
 9. Qubadlı
-10. Şuşa
+10. Şuşa (Şuşa şəhərinin ərazisi istisna olmaqla)[^1]
 11. Xankəndi
 12. Zəngilan
 3. Dövlət Xidmətinin Qəbələ Regional İdarəsi
@@ -86,3 +86,8 @@ Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Q
 16. Cəbrayıl
 17. Xocavənd
 18. Füzuli
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 dekabr 2021-ci il, № 268, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1510)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Mədəniyyət Nazirliyi yanında Mədəni İrsin Qorunması, İnkişafı və Bərpası üzrə Dövlət Xidmətinin regional idarələrinin ərazi mənsubiyyətinin bölgüsü”nün “2. Dövlət Xidmətinin Şabran Regional İdarəsi” bölməsinin 10-cu sətrinə “Şuşa” sözündən sonra “(Şuşa şəhərinin ərazisi istisna olmaqla)” sözləri əlavə edilmişdir.
