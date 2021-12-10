@@ -314,6 +314,8 @@ Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və ap
 1. 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 fevral 2021-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 203)
 2. 26 aprel 2021-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 416)
 3. 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 418)
+4. 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 sentyabr 2021-ci il, № 196, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1064)
+5. 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 dekabr 2021-ci il, № 268)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 23-cü sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında QeyriHökumət Təşkilatlarına Dövlət Dəstəyi Şurası” sözləri “Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi” sözləri ilə əvəz edilmişdir.
