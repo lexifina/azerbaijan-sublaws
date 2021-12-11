@@ -1,7 +1,6 @@
-AZƏRBAYCAN RESPUBLİKASININ
-DÖVLƏT TƏHLÜKƏSİZLİYİ XİDMƏTİNİN
-QƏRARI
-№Q/15
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT TƏHLÜKƏSİZLİYİ XİDMƏTİ
+QƏRAR
+№ Q/15
 Bakı şəhəri | “20” iyul 2017-ci il
 “Götürülmüş əşyaların, pulların və digər qiymətlilərin məhkəmənin qərarınadək Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətində uçotu, saxlanılması və aidiyyəti üzrə təhvil verilməsi barədə Təlimat”ın təsdiq edilməsi haqqında
 ”Müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın və dəfinələrin uçotu, qiymətləndirilməsi, saxlanılması, istifadəsi və satışı barədə Əsasnamənin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 18 aprel tarixli 69 nömrəli Qərarının 2-ci hissəsinə müvafiq olaraq, “Normativ hüquqi aktlar haqqında” Azərbaycan Respublikasının Konstitusiya Qanununun 20.3-cü maddəsini, Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti haqqında Əsasnamə”nin müvafiq müddəalarını rəhbər tutaraq,
@@ -97,8 +96,13 @@ Bu Təlimat Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti (b
 5.7. İcraatı dayandırılmış cinayət işləri üzrə maddi sübutların saxlanılma vəziyyəti xüsusi qeyd edilir.
 5.8. Maddi sübutların, qiymətli əşyaların və sair əmlakın uçotu, saxlanılma şəraitinin və verilməsinin lazımi qaydada təmin edilməməsi onların korlanmasına, itirilməsinə səbəb olarsa, bunda da təqsiri olan şəxslər qanunvericilikdə nəzərdə tutulan qaydada məsuliyyət daşırlar.
 5.9. Əmlakın hərraclar vasitəsilə satışından daxil olan vəsaitlərin dövlət büdcəsinə köçürülməsinə nəzarət Azərbaycan Respublikası Maliyyə Nazirliyi tərəfindən həyata keçirilir.
-5.10. Məhkəmə orqanlarının qərarları, onların vəzifəli şəxslərin hərəkətləri (hərəkətsizliyi) barəsində müvafiq orqanlara verilmiş şikayətlərə (iddia ərizələrinə) Azərbaycan Respublikasının Mülki Prosessual Məcəlləsi ilə müəyyən edilmiş qaydada baxılır.
+5.10. Məhkəmə orqanlarının qərarları, onların vəzifəli şəxslərin hərəkətləri (hərəkətsizliyi) barəsində müvafiq orqanlara verilmiş şikayətlərə (iddia ərizələrinə) Azərbaycan Respublikasının Mülki Prosessual Məcəlləsi ilə müəyyən edilmiş qaydada baxılır.[^1]
  |  |  |  |  |  |  |  |  | Əlavə №1
 Maddi sübutların, qiymətli əşyaların və sair əmlakın uçotu K İ T A B I
 Sıra №-si | Saxlamağa daxil olma tarixi | Cinayət işinin №-si, təqsirləndirilən şəxsin S.A.A. adı | Götürülmüş əşyaların adları, fərqləndirici əlamətləri | Sayı (məbləği) | Daxil olmuş əşyalar nə vaxt, kim tərəfindən və harada götürülmüşdür | Saxlama yeri, saxlanmağa məsul şəxsin vəzifəsi, soyadı | Maddi sübutların, pulların, qiymətli əşyaların kimə qaytarılması və ya hara təhvil verilməsi barədə qeyd və qərarın tarixi, qərar verən orqanın adı | Maddi sübutları, pulları, qiymətli əşyaları qəbul edən idarənin adı və məsul şəxsin vəzifəsi, soyadı | Qəbul edən idarənin möhürü və məsul şəxsin imzası, qəbuletmə tarixi | Qaytarılmış əşyaları, qiymətli əşyaları götürən şəxsin S.A.A. adı, pasport nömrəsi, seriyası, tarixi və alma barədə imzası
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 noyabr 2021-ci il tarixli Q/29 nömrəli Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111240029, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 dekabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 noyabr 2021-ci il tarixli Q/29 nömrəli Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111240029, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 dekabr 2021-ci il) ilə “Götürülmüş əşyaların, pulların və digər qiymətlilərin məhkəmənin qərarınadək Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətində uçotu, saxlanılması və aidiyyəti üzrə təhvil verilməsi barədə Təlimat”ın 5.10-cu bəndi ləğv edilmişdir.

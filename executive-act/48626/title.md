@@ -1,0 +1,10 @@
+AZƏRBAYCAN RESPUBLİKASI DÖVLƏT TƏHLÜKƏSİZLİYİ XİDMƏTİNİN
+Q Ə R A R I
+№ Q/29
+Bakı şəhəri | “24” noyabr 2021-ci il
+Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin 2017-ci il 20 iyul tarixli Q/15 nömrəli Qərarı ilə təsdiq edilmiş “Götürülmüş əşyaların, pulların və digər qiymətlilərin məhkəmənin qərarınadək Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətində uçotu, saxlanılması və aidiyyəti üzrə təhvil verilməsi barədə Təlimat”da dəyişiklik edilməsi barədə
+“Azərbaycan Respublikasının Mülki Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2021-ci il 9 iyul tarixli 363-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Mülki Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 22 yanvar tarixli 265 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 16 iyul tarixli 1403 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 23 iyul tarixli 462s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə, Azərbaycan Respublikası Prezidentinin 2016-cı il 13 yanvar tarixli 724 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti haqqında Əsasnamə”nin 5.7.5-ci yarımbəndini rəhbər tutaraq
+qərara alıram:
+1. Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin 2017-ci il 20 iyul tarixli Q/15 nömrəli Qərarı ilə təsdiq edilmiş “Götürülmüş əşyaların, pulların və digər qiymətlilərin məhkəmənin qərarınadək Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətində uçotu, saxlanılması və aidiyyəti üzrə təhvil verilməsi barədə Təlimat”ın 5.10-cu bəndi ləğv edilsin.
+2. Hüquqi təminat idarəsi: bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunması təmin edilsin.
+Rəis general-polkovnik | Əli Nağıyev
