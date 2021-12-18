@@ -36,29 +36,29 @@ Biologiya və Tibb elmləri bölməsi [^8]
 4. [^9] | Genetik Ehtiyatlar İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 5. | Torpaqşünaslıq və Aqrokimya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 6. | Mikrobiologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^10]
-7. | Dendrologiya İnstitutu[^11] | fəlsəfə doktoru üzrə | -
-8.[^12] | Molekulyar Biologiya və Biotexnologiyalar İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
- | Aqrar elmlər bölməsi[^13]
+7. | Dendrologiya İnstitutu[^11] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^12]
+8.[^13] | Molekulyar Biologiya və Biotexnologiyalar İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+ | Aqrar elmlər bölməsi[^14]
 1. | Torpaqşünaslıq və Aqrokimya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | Genetik Ehtiyatlar İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-3. | Eroziya və Suvarma İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^14]
- | Humanitar elmlər bölməsi[^15]
+3. | Eroziya və Suvarma İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^15]
+ | Humanitar elmlər bölməsi[^16]
 1. | N.Gəncəvi adına Ədəbiyyat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | Nəsimi adına Dilçilik İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | Folklor İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 4. | Memarlıq və İncəsənət İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 5. | M.Füzuli adına Əlyazmalar İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-6.[^16] | N.Gəncəvi adına Milli Azərbaycan Ədəbiyyatı Muzeyi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+6.[^17] | N.Gəncəvi adına Milli Azərbaycan Ədəbiyyatı Muzeyi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 İctimai elmlər bölməsi
 1. | A.Bakıxanov adına Tarix İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-2. | Arxeologiya və Etnoqrafiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-3. | Fəlsəfə İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+2. | Arxeologiya, Etnoqrafiya və Antropologiya İnstitutu[^18] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+3. | Fəlsəfə və Sosiologiya İnstitutu[^19] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 4. | Hüquq və İnsan Haqları İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 5. | İqtisadiyyat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 6. | Akademik Z.Bünyadov adına Şərqşünaslıq İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 7. | Milli Azərbaycan Tarixi Muzeyi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-8.[^17] | N.Gəncəvi adına Milli Azərbaycan Ədəbiyyatı Muzeyi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
- | Naxçıvan bölməsi[^18]
+8.[^20] | N.Gəncəvi adına Milli Azərbaycan Ədəbiyyatı Muzeyi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+ | Naxçıvan bölməsi[^21]
 1. | Tarix, Etnoqrafiya və Arxeologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | İncəsənət, Dil və Ədəbiyyat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | Təbii Ehtiyatlar İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
@@ -74,94 +74,94 @@ Biologiya və Tibb elmləri bölməsi [^8]
 6. | Aqrar Problemlər İnstitutu | fəlsəfə doktoru üzrə | -
  | Azərbaycan Respublikasının Təhsil Nazirliyi üzrə
 1. | Bakı Dövlət Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-2. [^19] | Azərbaycan Dövlət Neft və Sənaye Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+2. [^22] | Azərbaycan Dövlət Neft və Sənaye Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | Azərbaycan Texniki Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 4. | Azərbaycan Dövlət İqtisad Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 5. | Azərbaycan Memarlıq və İnşaat Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 6. | Azərbaycan Dövlət Pedaqoji Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 7. | Bakı Slavyan Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 8. | Azərbaycan Dillər Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-9. [^20] | Azərbaycan Müəllimlər İnstitutu | fəlsəfə doktoru üzrə | -
+9. [^23] | Azərbaycan Müəllimlər İnstitutu | fəlsəfə doktoru üzrə | -
 10. | Azərbaycan Milli Konservatoriyası | fəlsəfə doktoru üzrə | -
 11. | Ü.Hacıbəyli adına Bakı Musiqi Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 12. | Azərbaycan Dövlət Mədəniyyət və İncəsənət Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 13. | Azərbaycan Dövlət Rəssamlıq Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 14. | Naxçıvan Dövlət Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-15. | Sumqayıt Dövlət Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə [^21]
+15. | Sumqayıt Dövlət Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə [^24]
 16. | Gəncə Dövlət Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 17. | Azərbaycan Texnologiya Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 18. | Lənkəran Dövlət Universiteti | fəlsəfə doktoru üzrə | -
-19. | Azərbaycan Respublikasının Təhsil İnstitutu [^22] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+19. | Azərbaycan Respublikasının Təhsil İnstitutu [^25] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 20. | Azərbaycan Respublikası Prezidenti yanında Dövlət İdarəçilik Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 21. | Azərbaycan Universiteti | fəlsəfə doktoru üzrə | -
-22.[^23] | Qafqaz Universiteti | fəlsəfə doktoru üzrə | -
+22.[^26] | Qafqaz Universiteti | fəlsəfə doktoru üzrə | -
 23. | Odlar Yurdu Universiteti | fəlsəfə doktoru üzrə | -
 24. | Xəzər Universiteti | fəlsəfə doktoru üzrə | -
-25.[^24] | Elm və Təhsil Mərkəzi “Təfəkkür “ Universiteti | fəlsəfə doktoru üzrə | -
-26.[^25] | Qərbi Kaspi Universiteti[^26] | fəlsəfə doktoru üzrə | -
+25.[^27] | Elm və Təhsil Mərkəzi “Təfəkkür “ Universiteti | fəlsəfə doktoru üzrə | -
+26.[^28] | Qərbi Kaspi Universiteti[^29] | fəlsəfə doktoru üzrə | -
 27. | Azərbaycan Dövlət Neft və Sənaye Universitetinin nəzdindəki “Neftin, qazın geotexnoloji problemləri və kimya” Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-28.[^27] | Bakı Avrasiya Universiteti | fəlsəfə doktoru üzrə | -
-29.[^28] | “Naxçıvan” Universiteti | fəlsəfə doktoru üzrə | -
+28.[^30] | Bakı Avrasiya Universiteti | fəlsəfə doktoru üzrə | -
+29.[^31] | “Naxçıvan” Universiteti | fəlsəfə doktoru üzrə | -
 30. | Bakı Mühəndislik Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-31.[^29] | Bakı Biznes Universiteti | fəlsəfə doktoru üzrə | -
-32.[^30] | Naxçıvan Müəllimlər İnstitutu | fəlsəfə doktoru üzrə | -
-Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə[^31]
+31.[^32] | Bakı Biznes Universiteti | fəlsəfə doktoru üzrə | -
+32.[^33] | Naxçıvan Müəllimlər İnstitutu | fəlsəfə doktoru üzrə | -
+Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə[^34]
 1. | Azərbaycan Dövlət Aqrar Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | Əkinçilik Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | Baytarlıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 4. | Tərəvəzçilik Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-5. | Aqrar Tədqiqatlar Mərkəzi[^32] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+5. | Aqrar Tədqiqatlar Mərkəzi[^35] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 6. | Bitki Mühafizə və Texniki Bitkilər Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
-7. | Üzümçülük və Şərabçılıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^33]
-8.[^34] | Meyvəçilik və Çayçılıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | ___
-9. [^35] | Heyvandarlıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | ___
+7. | Üzümçülük və Şərabçılıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^36]
+8.[^37] | Meyvəçilik və Çayçılıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | ___
+9. [^38] | Heyvandarlıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | ___
 Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə
 1. | Azərbaycan Tibb Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | Ə.Əliyev adına Dövlət Həkimləri Təkmilləş dirmə İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | Milli Onkologiya Mərkəzi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 4. | Akad. Z.Əliyeva adına Milli Oftalmologiya Mərkəzi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-5. [^36] | C.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+5. [^39] | C.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 6. | M.Topçubaşov adına Cərrahiyyə Mərkəzi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 7. | K.Fərəcova adına Elmi-Tədqiqat Pediatriya İnstitutu | fəlsəfə doktoru üzrə | -
 8. | Elmi-Tədqiqat Mamalıq-Ginekologiya İnstitutu | fəlsəfə doktoru üzrə | -
 9. | Elmi-Tədqiqat Tibbi Bərpa İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 10. | Elmi-Tədqiqat Travmatologiya və Ortopediya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 11. | V.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-12. | B.Eyvazov adına Elmi-Tədqiqat Hematologiya və Transfuziologiya İnstitutu | fəlsəfə doktoru üzrə[^37] | -
+12. | B.Eyvazov adına Elmi-Tədqiqat Hematologiya və Transfuziologiya İnstitutu | fəlsəfə doktoru üzrə[^40] | -
 13. | Elmi-Tədqiqat Ağ Ciyər Xəstəlikləri İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi üzrə[^38]
+Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi üzrə[^41]
 1. | Hidrometeorologiya Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
 2. | Azərbaycan Elmi-Tədqiqat Balıqçılıq Təsərrüfatı İnstitutu | fəlsəfə doktoru üzrə | -
 3. | Bioloji Müxtəlifliyin Qorunması və Xüsusi Mühafizə Olunan Təbiət Ərazilərinin İnkişafı Departamenti | fəlsəfə doktoru üzrə | -
 Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi üzrə
 1. | Milli Aerokosmik Agentliyi (MAKA) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
- | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi üzrə[^39]
-1. | İqtisadi Elmi Tədqiqat İnstitutu[^40] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+ | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi üzrə[^42]
+1. | İqtisadi Elmi Tədqiqat İnstitutu[^43] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
  | Azərbaycan Respublikasının Ədliyyə Nazirliyi üzrə
 1. | Məhkəmə Ekspertiza Mərkəzi | fəlsəfə doktoru üzrə | -
- | Azərbaycan Respublikasının Müdafiə Nazirliyi üzrə[^41]
+ | Azərbaycan Respublikasının Müdafiə Nazirliyi üzrə[^44]
 1. | Silahlı Qüvvələrin Hərbi Akademiyası | fəlsəfə doktoru | elmlər
- | Azərbaycan Respublikasının Daxili İşlər Nazirliyi üzrə[^42]
+ | Azərbaycan Respublikasının Daxili İşlər Nazirliyi üzrə[^45]
 1. | Polis Akademiyası | fəlsəfə doktoru üzrə | --------
- | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi üzrə[^43]
+ | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi üzrə[^46]
 1. | Əmək və Sosial Problemlər üzrə Elmi-Tədqiqat və Tədris Mərkəzi | fəlsəfə doktoru üzrə | -
-Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə[^44]
-1. | Azərbaycan Turizm və Menecment Universiteti [^45] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-2.[^46] | Bakı Xoreoqrafiya Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə[^47]
+Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə[^47]
+1. | Azərbaycan Turizm və Menecment Universiteti [^48] | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+2.[^49] | Bakı Xoreoqrafiya Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə[^50]
 1. | “Milli Nüvə Tədqiqatları Mərkəzi” Qapalı Səhmdar Cəmiyyəti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-Azərbaycan Respublikasının Gənclər və İdman Nazirliyi üzrə[^48]
+Azərbaycan Respublikasının Gənclər və İdman Nazirliyi üzrə[^51]
 1. | Azərbaycan Dövlət Bədən Tərbiyəsi və İdman Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi üzrə
 1. | Azərbaycan İnşaat və Memarlıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi üzrə [^35]
+Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi üzrə [^38]
 1. | Azərbaycan İlahiyyat İnstitutu | fəlsəfə doktoru üzrə | -
-Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə[^49]
+Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə[^52]
 1. | Azərbaycan Turizm və Menecment Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə
 1. | “Neftqazelmitədqiqatlayihə” İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-2. [^50] | “Geofizika” Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
-3.[^51] | Bakı Ali Neft Məktəbi | fəlsəfə doktoru üzrə | -
+2. [^53] | “Geofizika” Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
+3.[^54] | Bakı Ali Neft Məktəbi | fəlsəfə doktoru üzrə | -
 “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyəti üzrə
 1. | Milli Aviasiya Akademiyası (MAA) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 “Azərenerji” Açıq Səhmdar Cəmiyyəti üzrə
@@ -169,15 +169,15 @@ Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə
 Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə
 1. | Azərbaycan Elmi-Tədqiqat Su Problemləri İnstitutu (AzETSPİ) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | “Azərbaycan Hidrotexnika və Meliorasiya” Elmi-İstehsalat Birliyi (“AzH və M” EİB) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-“Azərsu” Açıq Səhmdar Cəmiyyəti üzrə [^52]
+“Azərsu” Açıq Səhmdar Cəmiyyəti üzrə [^55]
 1. | “Sukanal” Elmi-Tədqiqat və Layihə İnstitutu | fəlsəfə doktoru üzrə | ___
-“Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə[^53]
+“Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə[^56]
 1. | Azərbaycan Dövlət Dəniz Akademiyası | fəlsəfə doktoru üzrə | -
 Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə
-1. | Azərbaycan Kooperasiya Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^54]
+1. | Azərbaycan Kooperasiya Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^57]
 “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə
-1. | Milli Hematologiya və Transfuziologiya Mərkəzi | fəlsəfə doktoru üzrə[^55] | -
-2. [^56] | Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+1. | Milli Hematologiya və Transfuziologiya Mərkəzi | fəlsəfə doktoru üzrə[^58] | -
+2. [^59] | Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | M.A.Topçubaşov adına Elmi Cərrahiyyə Mərkəzi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 4. | K.Y.Fərəcova adına Elmi-Tədqiqat Pediatriya İnstitutu | fəlsəfə doktoru üzrə | -
 5. | Elmi-Tədqiqat Mamalıq və Ginekologiya İnstitutu | fəlsəfə doktoru üzrə | -
@@ -226,10 +226,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^9]: 24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” “Biologiya elmləri bölməsi”ndən 4-cü və 5-ci hissələr çıxarılmışdır.
 [^10]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Biologiya və Tibb elmləri bölməsi”nin 6-cı hissəsinin dördüncü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
 [^11]: 25 iyun 2014-cü il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” bölməsində “Mərdəkan Dendrarisi” sözləri “Dendrologiya İnstitutu” sözləri ilə əvəz edilmişdir.
-[^12]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Biologiya və Tibb elmləri bölməsi”nə yeni məzmunda 8-ci hissə əlavə edilmişdir.
-[^13]: 24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” “Biologiya elmləri bölməsi”ndən sonra yeni məzmunda “Aqrar elmlər bölməsi” əlavə edilmişdir.
-[^14]: 08 avqust 2016-cı il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” bölməsinin "Aqrar elmlər bölməsi"nin 3-cü hissəsi ləğv edilmişdir.
-[^15]: 25 iyun 2014-cü il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” bölməsində “Fəlsəfə, Sosiologiya və Hüquq İnstitutu” sözləri “Fəlsəfə və Hüquq İnstitutu” sözləri ilə əvəz edilmişdir.
+[^12]: 17 dekabr 2021-ci il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Biologiya və Tibb elmləri bölməsi”nin 7-ci hissəsinin 4-cü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
+[^13]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Biologiya və Tibb elmləri bölməsi”nə yeni məzmunda 8-ci hissə əlavə edilmişdir.
+[^14]: 24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” “Biologiya elmləri bölməsi”ndən sonra yeni məzmunda “Aqrar elmlər bölməsi” əlavə edilmişdir.
+[^15]: 08 avqust 2016-cı il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” bölməsinin "Aqrar elmlər bölməsi"nin 3-cü hissəsi ləğv edilmişdir.
+[^16]: 25 iyun 2014-cü il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” bölməsində “Fəlsəfə, Sosiologiya və Hüquq İnstitutu” sözləri “Fəlsəfə və Hüquq İnstitutu” sözləri ilə əvəz edilmişdir.
     24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” “Humanitar və İctimai elmlər bölməsi”ndən 16-cı və 17-ci hissələr çıxarılmışdır.
     08 avqust 2016-cı il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” bölməsinin "Humanitar və İctimai elmlər bölməsi" yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
@@ -251,22 +252,24 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     15. | Elmi İnnovasiyalar Mərkəzi | fəlsəfə doktoru üzrə | -
     16. | Naxçıvan bölməsi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
     17. | Gəncə Regional Elmi Mərkəzi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-[^16]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Humanitar elmlər bölməsi”nə yeni məzmunda 6-cı hissə əlavə edilmişdir.
-[^17]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “İctimai elmlər bölməsi”nin 8-ci hissəsi ləğv edilmişdir.
-[^18]: 24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” “Humanitar və İctimai elmlər bölməsi”ndən sonra yeni məzmunda “Naxçıvan bölməsi” və “Gəncə bölməsi” əlavə edilmişdir.
-[^19]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənin 2-ci və 27-ci hissələrində ismin müvafiq hallarında olan “Azərbaycan Dövlət Neft Akademiyası” sözləri ismin müvafiq hallarında “Azərbaycan Dövlət Neft və Sənaye Universiteti” sözləri ilə əvəz edilmişdir.
-[^20]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənin 9-cu hissəsi ləğv edilmişdir.
-[^21]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənin 15-ci hissənin 4-cü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
-[^22]: 10 fevral 2017-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinin 19-cu hissəsində “Təhsil Problemləri” sözləri “Təhsil” sözü ilə əvəz edilmişdir.
-[^23]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinin 22-ci hissəsi ləğv edilmişdir.
-[^24]: 14 avqust 2019-cu il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsindən 25-ci hissə ləğv edilmişdir.
-[^25]: 7 sentyabr 2011-ci il tarixli 143 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə 26-cı və 27-ci hissələr əlavə edilmişdir.
-[^26]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinin 26-cı hissəsində “Qərb Universiteti” sözləri “Qərbi Kaspi Universiteti” sözləri ilə əvəz edilmişdir.
-[^27]: 19 iyul 2013-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə 28-ci hissə əlavə edilmişdir.
-[^28]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənə yeni məzmunda 29-cu hissə əlavə edilmişdir.
-[^29]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə yeni məzmunda 30-cu və 31-ci hissələr əlavə edilmişdir.
-[^30]: 14 avqust 2019-cu il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə yeni məzmunda 32-ci hissə əlavə edilmişdir.
-[^31]: 24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsindən 9-cu hissə çıxarılmışdır.
+[^17]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Humanitar elmlər bölməsi”nə yeni məzmunda 6-cı hissə əlavə edilmişdir.
+[^18]: 17 dekabr 2021-ci il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “İctimai elmlər bölməsi” üzrə 2-ci hissədə “Arxeologiya və Etnoqrafiya İnstitutu” sözləri “Arxeologiya, Etnoqrafiya və Antropologiya İnstitutu” sözləri ilə əvəz edilmişdir.
+[^19]: 17 dekabr 2021-ci il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “İctimai elmlər bölməsi” üzrə 3-cü hissədə “Fəlsəfə İnstitutu” sözləri “Fəlsəfə və Sosiologiya İnstitutu” sözləri ilə əvəz edilmişdir.
+[^20]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “İctimai elmlər bölməsi”nin 8-ci hissəsi ləğv edilmişdir.
+[^21]: 24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyası üzrə” “Humanitar və İctimai elmlər bölməsi”ndən sonra yeni məzmunda “Naxçıvan bölməsi” və “Gəncə bölməsi” əlavə edilmişdir.
+[^22]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənin 2-ci və 27-ci hissələrində ismin müvafiq hallarında olan “Azərbaycan Dövlət Neft Akademiyası” sözləri ismin müvafiq hallarında “Azərbaycan Dövlət Neft və Sənaye Universiteti” sözləri ilə əvəz edilmişdir.
+[^23]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənin 9-cu hissəsi ləğv edilmişdir.
+[^24]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənin 15-ci hissənin 4-cü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
+[^25]: 10 fevral 2017-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinin 19-cu hissəsində “Təhsil Problemləri” sözləri “Təhsil” sözü ilə əvəz edilmişdir.
+[^26]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinin 22-ci hissəsi ləğv edilmişdir.
+[^27]: 14 avqust 2019-cu il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsindən 25-ci hissə ləğv edilmişdir.
+[^28]: 7 sentyabr 2011-ci il tarixli 143 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə 26-cı və 27-ci hissələr əlavə edilmişdir.
+[^29]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinin 26-cı hissəsində “Qərb Universiteti” sözləri “Qərbi Kaspi Universiteti” sözləri ilə əvəz edilmişdir.
+[^30]: 19 iyul 2013-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə 28-ci hissə əlavə edilmişdir.
+[^31]: 21 iyun 2016-cı il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölmənə yeni məzmunda 29-cu hissə əlavə edilmişdir.
+[^32]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə yeni məzmunda 30-cu və 31-ci hissələr əlavə edilmişdir.
+[^33]: 14 avqust 2019-cu il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Təhsil Nazirliyi üzrə” bölməsinə yeni məzmunda 32-ci hissə əlavə edilmişdir.
+[^34]: 24 oktyabr 2013-cü il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsindən 9-cu hissə çıxarılmışdır.
     19 iyul 2013-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinə 11-ci və 12-ci hissələr əlavə edilmişdir.
     18 avqust 2015-ci il tarixli 282 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
@@ -283,29 +286,29 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     10. | Azərbaycan Dövlət Aqrar Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
     11. | Azərbaycan Elmi-Tədqiqat Aqromexanika İnstitutu | fəlsəfə doktoru üzrə | -
     12. | Azərbaycan Elmi-Tədqiqat Üzümçülük və Şərabçılıq İnstitutu | fəlsəfə doktoru üzrə | -
-[^32]: 7 avqust 2018-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinin 5-ci hissəsində “Kənd Təsərrüfatının İqtisadiyyatı Elmi-Tədqiqat İnstitutu” sözləri “Aqrar Tədqiqatlar Mərkəzi” sözləri ilə əvəz edilmişdir.
-[^33]: 15 yanvar 2019-cu il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinin 7-ci hissənin dördüncü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
-[^34]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinə yeni məzmunda 8-ci hissə əlavə edilmişdir.
-[^35]: 15 yanvar 2019-cu il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinə yeni məzmunda 9-cu hissə əlavə edilmişdir.
-[^36]: 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə” bölməsinin 5-11-ci və 13-cü hissələri ləğv edilmişdir.
-[^37]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə” bölməsinin 12-ci hissəsi ləğv edilmişdir.
-[^38]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi üzrə” bölməsi ləğv edilmişdir.
-[^39]: 5 iyun 2014-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nda “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
+[^35]: 7 avqust 2018-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinin 5-ci hissəsində “Kənd Təsərrüfatının İqtisadiyyatı Elmi-Tədqiqat İnstitutu” sözləri “Aqrar Tədqiqatlar Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^36]: 15 yanvar 2019-cu il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinin 7-ci hissənin dördüncü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
+[^37]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinə yeni məzmunda 8-ci hissə əlavə edilmişdir.
+[^38]: 15 yanvar 2019-cu il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinə yeni məzmunda 9-cu hissə əlavə edilmişdir.
+[^39]: 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə” bölməsinin 5-11-ci və 13-cü hissələri ləğv edilmişdir.
+[^40]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə” bölməsinin 12-ci hissəsi ləğv edilmişdir.
+[^41]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi üzrə” bölməsi ləğv edilmişdir.
+[^42]: 5 iyun 2014-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nda “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
     13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”ndan “və Sənaye” sözləri çıxarılmışdır.
-[^40]: 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi üzrə” bölməsinin 1-ci hissəsinin 2-ci sütununda “İqtisadi İslahatlar Elmi-Tədqiqat İnstitutu” sözləri “İqtisadi Elmi Tədqiqat İnstitutu” sözləri ilə əvəz edilmişdir.
-[^41]: 25 iyun 2014-cü il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Ədliyyə Nazirliyi üzrə” bölməsindən sonra “Azərbaycan Respublikasının Müdafiə Nazirliyi üzrə” bölməsi əlavə edilmişdir.
-[^42]: 12 mart 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Müdafiə Nazirliyi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Daxili İşlər Nazirliyi üzrə” bölməsi əlavə edilmişdir.
-[^43]: 28 dekabr 2019-cu il tarixli 508 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi üzrə” bölməsi ləğv edilmişdir.
-[^44]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsinin adından “və Turizm” sözləri çıxarılmışdır və həmin bölmənin 1-ci hissəsi ləğv edilmişdir.
-[^45]: 16 mart 2015-ci il tarixli 78 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsində “İnstitutu” sözü “və Menecment Universiteti” sözləri ilə əvəz edilmişdir.
-[^46]: 17 noyabr 2016-cı il tarixli 465 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsinə yeni məzmunda 2-ci hissə əlavə edilmişdir.
-[^47]: 25 oktyabr 2017-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”na “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə” bölməsi əlavə edilmişdir.
-[^48]: 28 dekabr 2019-cu il tarixli 508 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə” bölməsindən sonra yeni məzmunda bölmə əlavə edilmişdir.
-[^49]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə” bölməsi əlavə edilmişdir.
-[^50]: 12 mart 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinin 2-ci hissəsi ləğv edilmişdir.
-[^51]: 31 yanvar 2020-ci il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinə yeni məzmunda 3-cü hissə əlavə edilmişdir.
-[^52]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə” bölməsindən sonra yeni məzmunda “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə” bölməsi əlavə edilmişdir.
-[^53]: 15 yanvar 2014-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nda “Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi üzrə” sözləri “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə” sözləri ilə əvəz edilmişdir.
-[^54]: 8 oktyabr 2021-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsinin 1-ci hissəsinin 4-cü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
-[^55]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsindən sonra yeni məzmunda “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsi əlavə edilmişdir.
-[^56]: 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsinə yeni məzmunda 2-9-cu hissələr əlavə edilmişdir.
+[^43]: 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi üzrə” bölməsinin 1-ci hissəsinin 2-ci sütununda “İqtisadi İslahatlar Elmi-Tədqiqat İnstitutu” sözləri “İqtisadi Elmi Tədqiqat İnstitutu” sözləri ilə əvəz edilmişdir.
+[^44]: 25 iyun 2014-cü il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Ədliyyə Nazirliyi üzrə” bölməsindən sonra “Azərbaycan Respublikasının Müdafiə Nazirliyi üzrə” bölməsi əlavə edilmişdir.
+[^45]: 12 mart 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Müdafiə Nazirliyi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Daxili İşlər Nazirliyi üzrə” bölməsi əlavə edilmişdir.
+[^46]: 28 dekabr 2019-cu il tarixli 508 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi üzrə” bölməsi ləğv edilmişdir.
+[^47]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsinin adından “və Turizm” sözləri çıxarılmışdır və həmin bölmənin 1-ci hissəsi ləğv edilmişdir.
+[^48]: 16 mart 2015-ci il tarixli 78 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsində “İnstitutu” sözü “və Menecment Universiteti” sözləri ilə əvəz edilmişdir.
+[^49]: 17 noyabr 2016-cı il tarixli 465 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsinə yeni məzmunda 2-ci hissə əlavə edilmişdir.
+[^50]: 25 oktyabr 2017-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”na “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə” bölməsi əlavə edilmişdir.
+[^51]: 28 dekabr 2019-cu il tarixli 508 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə” bölməsindən sonra yeni məzmunda bölmə əlavə edilmişdir.
+[^52]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə” bölməsi əlavə edilmişdir.
+[^53]: 12 mart 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinin 2-ci hissəsi ləğv edilmişdir.
+[^54]: 31 yanvar 2020-ci il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinə yeni məzmunda 3-cü hissə əlavə edilmişdir.
+[^55]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə” bölməsindən sonra yeni məzmunda “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə” bölməsi əlavə edilmişdir.
+[^56]: 15 yanvar 2014-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nda “Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi üzrə” sözləri “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə” sözləri ilə əvəz edilmişdir.
+[^57]: 8 oktyabr 2021-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsinin 1-ci hissəsinin 4-cü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
+[^58]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsindən sonra yeni məzmunda “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsi əlavə edilmişdir.
+[^59]: 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsinə yeni məzmunda 2-9-cu hissələr əlavə edilmişdir.
