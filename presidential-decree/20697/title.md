@@ -29,7 +29,7 @@ QAYDASI
 1.8.1. kiçik heyət və baş rəis heyəti (gömrük xidməti mayoru və tibb xidməti mayoru xüsusi rütbələri nəzərdə tutan vəzifələr istisna olmaqla) üçün nəzərdə tutulan vəzifələrə qəbul olunmaq üçün müraciət edən namizədlərlə;
 1.8.2. prokurorluqda və digər hüquq mühafizə orqanlarında xüsusi və ya hərbi rütbə nəzərdə tutulan vəzifələrdə işləyən şəxslərlə;
 1.8.3. digər dövlət orqanlarında inzibati vəzifə tutan dövlət qulluqçularla;
-1.8.4. hüquq sahəsində elmi dərəcəsi olan şəxslərlə;
+1.8.4. hüquq sahəsində elmlər doktoru elmi dərəcəsi olan şəxslərlə;[^1]
 1.8.5. gömrük xidmətində istifadə olunan texnika və ya informasiya texnologiyaları sahəsi üzrə yüksək biliyə və təcrübəyə malik mütəxəssislərlə.
 2. Müsabiqə komissiyası
 2.1. Müsabiqənin keçirilməsi üçün müsabiqə komissiyası (bundan sonra - komissiya) yaradılır. Komissiyanın tərkibi Azərbaycan Respublikası Dövlət Gömrük Komitəsinin sədri tərəfindən təsdiq olunur.
@@ -39,3 +39,8 @@ QAYDASI
 3. Müsabiqənin keçirilməsi
 3.1. Namizədlərin müsabiqəyə buraxılması, müsabiqənin şəffaf üsullarla keçirilməsinin təşkilinə dair digər məsələlər müvafiq normativ hüquqi aktlara uyğun olaraq, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi tərəfindən müəyyən olunur və ictimaiyyətə çatdırılır.
 3.2. Müsabiqənin müəyyən edilmiş qaydada keçirilməsini təmin etmək məqsədi ilə digər müvafiq dövlət qurumları cəlb oluna bilərlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 dekabr 2021-ci il tarixli 1490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 dekabr 2021-ci il, № 276, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1355)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 dekabr 2021-ci il tarixli 1490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gömrük orqanlarına xidmətə qəbul ilə əlaqədar müsabiqənin keçirilməsi Qaydası”nın 1.8.4-cü yarımbəndinə “sahəsində” sözündən sonra “elmlər doktoru” sözləri əlavə edilmişdir.
