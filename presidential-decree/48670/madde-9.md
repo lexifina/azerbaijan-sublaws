@@ -1,0 +1,7 @@
+Maddə 9
+Qüvvəyəminmə, müddət və ləğvetmə
+1) Tərəflər bu Protokolun qüvvəyə minməsi üçün zəruri olan dövlətdaxili hüquqi prosedurların tamamlanması barədə depozitariyə diplomatik kanallar vasitəsilə yazılı məlumat verirlər. Bu Protokol depozitarinin bütün Tərəflərin bu Protokolun qüvvəyə minməsi üçün tələb olunan dövlətdaxili hüquqi prosedurları bitirməsi barədə digər Tərəflərə məlumat verdiyi tarixdən sonrakı otuzuncu gün qüvvəyə minir.
+2) Bu Protokol qeyri-müəyyən müddətə bağlanılır və Tərəflərdən hər hansı biri diplomatik kanallar vasitəsilə bu Protokolu ləğv etmək niyyəti barədə yazılı bildiriş göndərməklə onu ləğv edə bilər. Belə halda, bu Protokol bu cür bildirişin alındığı tarixdən üç ay sonra ləğv edilir. Bu Protokolun ləğv edilməsi artıq icra edilməkdə olan fəaliyyətlərə təsir göstərmir.
+3) Türkiyə Respublikası Hökuməti bu Protokolun depozitarisidir. Depozitari bütün Tərəfləri bu Protokolun təsdiq edilmiş nüsxəsi ilə təmin edir.
+İzmir şəhərində 2021-ci il 8 oktyabr tarixində, üç orijinal nüsxədə hər biri Azərbaycan, gürcü, türk və ingilis dillərində imzalanmışdır, bütün mətnlər bərabər autentikdir. Bu Protokolun təfsirində fikir ayrılığı yarandığı təqdirdə, ingilis dilindəki mətnə üstünlük verilir.
+Azərbaycan Respublikası Hökuməti adından Səfər MEHDİYEV, Dövlət Gömrük Komitəsinin sədri | Gürcüstan Hökuməti adından Levan KAKAVA, Gəlirlər Xidmətinin Baş direktoru | Türkiyə Respublikası Hökuməti adından Riza Tuna TURAQAY, Ticarət Nazirliyi nazir müavini
