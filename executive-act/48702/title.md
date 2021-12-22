@@ -1,0 +1,15 @@
+AZƏRBAYCAN RESPUBLİKASI
+ƏMƏK VƏ ƏHALİNİN SOSİAL MÜDAFİƏSİ NAZİRLİYİNİN KOLLEGİYASI
+Q Ə R A R
+№ 21050000387
+Bakı şəhəri 7 dekabr 2021-ci il
+Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının 2021-ci il 26 fevral tarixli 21050000071 nömrəli qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası məqsədilə sığortaedənlərin və sığortaolunanların uçotu Qaydası”nda dəyişiklik edilməsi haqqında
+“Azərbaycan Respublikasının Əmək Məcəlləsində, Azərbaycan Respublikasının Mülki Prosessual Məcəlləsində, Azərbaycan Respublikasının Ailə Məcəlləsində, Azərbaycan Respublikasının Mülki Məcəlləsində, Azərbaycan Respublikasının Vergi Məcəlləsində, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində, Azərbaycan Respublikasının İnzibati Prosessual Məcəlləsində, “Sosial sığorta haqqında”, “Tibbi sığorta haqqında”, “Dövlət rüsumu haqqında”, “Məhkəmə-Hüquq Şurası haqqında” və “İnzibati icraat haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 9 iyul tarixli 360-VIQD nömrəli Qanununun tətbiqi məqsədilə, Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi haqqında Əsasnamə”nin 5.10-cu bəndini rəhbər tutaraq Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının 2021-ci il 26 fevral tarixli 21050000071 nömrəli qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası məqsədilə sığortaedənlərin və sığortaolunanların uçotu Qaydası”nda dəyişiklik təsdiq edilsin (əlavə olunur).
+2. Nazirliyin Aparatının Hüquq şöbəsinə (G.İsgəndərova) tapşırılsın ki, bu Qərarın qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə çatdırılmasını təmin etsin.
+3. Qərarın icrasına nəzarət Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin 2020-ci il 02 aprel tarixli 20040005357 nömrəli əmri ilə müəyyən edilmiş vəzifə bölgüsünə əsasən həyata keçirilsin.
+Kollegiyanın sədri Sahil Babayev
+ | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının 07 dekabr 2021-ci il tarixli 21050000387 nömrəli qərarı ilə təsdiq edilmişdir.
+Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının 2021-ci il 26 fevral tarixli 21050000071 nömrəli qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası məqsədilə sığortaedənlərin və sığortaolunanların uçotu Qaydası”nda dəyişiklik
+1. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının 2021-ci il 26 fevral tarixli 21050000071 nömrəli qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası məqsədilə sığortaedənlərin və sığortaolunanların uçotu Qaydası”nın 1.2.6-cı yarımbəndinə “xüsusi notariuslar,” sözlərindən sonra “sərbəst mediatorlar,” sözləri əlavə edilsin.
