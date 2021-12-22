@@ -10,8 +10,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 3. Müəyyən edilsin ki:
 3.1. “Banklar haqqında” Azərbaycan Respublikası Qanununun 1-ci maddəsinin iyirmi üçüncü abzasında nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 3.2. həmin Qanunun 1-ci maddəsinin iyirmi üçüncü abzasında “qurum” dedikdə, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur;
-3.3. həmin Qanunun 43.1-ci (hər iki halda) maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirir.
+3.3. həmin Qanunun 43.1-ci (hər iki halda) maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirir.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 9 mart 2016-cı il
 № 819
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 22 dekabr 2021-ci il, № 278, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1373)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3.3-cü bənd ləğv edilmişdir.

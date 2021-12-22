@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
 2.1. “Valyuta tənzimi haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin 5-ci hissəsində və 13-10.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
-2.2. həmin Qanunun 3-cü maddəsinin 9-cu hissəsində və 13-1.2.6-cı maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir;
+2.2. həmin Qanunun 3-cü maddəsinin 9-cu hissəsində və 13-1.2.6-cı maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir; [^2]
 2.3. həmin Qanunun 13-1.2.7-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir;
 2.4. həmin Qanunun 13-11.1-ci maddəsində “rəsmi dövri mətbu nəşr” dedikdə “Azərbaycan” və “Xalq qəzeti” qəzetləri nəzərdə tutulur;
 2.5. həmin Qanunun 13-10.1-ci maddəsində nəzərdə tutulmuş girov vəsaitinin məbləği:
@@ -18,7 +18,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3. Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası:
 3.1. üç ay müddətində aşağıdakı normativ xarakterli aktları qəbul edib həmin aktların Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi barədə Azərbaycan Respublikasının Prezidentinə məlumat versin:
 3.1.1. “Valyuta tənzimi haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin 5-ci hissəsinə uyğun olaraq, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, valyuta əməliyyatlarının aparılması qaydasını;
-3.1.2. həmin Qanunun 3-cü maddəsinin 9-cu hissəsinə uyğun olaraq, Azərbaycan Respublikasının Vergilər Nazirliyi ilə razılaşdırmaqla, valyuta mübadiləsi fəaliyyətinə lisenziya almış şəxslər tərəfindən valyuta mübadiləsi əməliyyatları üzrə gəlirlərin və xərclərin uçotunun aparılması qaydasını;
+3.1.2. həmin Qanunun 3-cü maddəsinin 9-cu hissəsinə uyğun olaraq, Azərbaycan Respublikasının Vergilər Nazirliyi ilə razılaşdırmaqla, valyuta mübadiləsi fəaliyyətinə lisenziya almış şəxslər tərəfindən valyuta mübadiləsi əməliyyatları üzrə gəlirlərin və xərclərin uçotunun aparılması qaydasını; [^3]
 3.1.3. həmin Qanunun 13-1.1-ci maddəsinə uyğun olaraq, valyuta mübadiləsi fəaliyyətinə lisenziyanın alınması üçün ərizənin formasını;
 3.1.4. həmin Qanunun 13-9-cu maddəsinə uyğun olaraq, valyuta mübadiləsi fəaliyyətinə nəzarətin həyata keçirilməsi qaydasını;
 3.1.5. həmin Qanunun 13-10.4-cü maddəsinə uyğun olaraq, girov vəsaitinin geri alınmasına dair rəyin formasını;
@@ -32,6 +32,9 @@ Bakı şəhəri, 18 may 2017-ci il
 № 1415
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1 mart 2019-cu il tarixli 567 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 3 mart 2019-cu il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №3, maddə 408)
+21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 22 dekabr 2021-ci il, № 278, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1373)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 mart 2019-cu il tarixli 567 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “, 13-2.5-ci və 13-10.1-ci maddələrində” sözləri “və 13-10.1-ci maddəsində” sözləri ilə əvəz edilmişdir.
+[^2]: 21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2.2-ci bənddən “3-cü maddəsinin 9-cu hissəsində və” sözləri çıxarılmışdır.
+[^3]: 21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3.1.2-ci yarımbənd ləğv edilmişdir.
