@@ -1,0 +1,3 @@
+Maddə 1
+Hüquqi əsas
+Tərəflər məlumat mübadiləsi və vergi tələblərinin alınmasında qarşılıqlı yardımı 2010-cu il Protokolu ilə düzəlişlər edilmiş “Vergi məsələləri üzrə qarşılıqlı inzibati yardım haqqında” 1988-ci il 25 yanvar tarixli Konvensiya (bundan sonra - Çoxtərəfli Konvensiya) və “Azərbaycan Respublikası və Xorvatiya Respublikası arasında gəlirlərə və əmlaka görə vergilərə münasibətdə ikiqat vergitutmanın aradan qaldırılması və vergidən yayınmanın qarşısının alınması haqqında” 2012-ci il 12 mart tarixli Sazişin (bundan sonra - Saziş) müddəaları əsasında Anlaşma Memorandumu ilə müəyyən edilmiş prosedurlara uyğun olaraq təmin edirlər. Bu Anlaşma Memorandumu ilə əhatə olunmayan məsələlər Çoxtərəfli Konvensiyanın və Sazişin müddəaları ilə tənzimlənir.
