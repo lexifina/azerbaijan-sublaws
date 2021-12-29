@@ -5,7 +5,7 @@ Bakı şəhəri “ 29 ” dekabr 2011-ci il
 “Ev təsərrüfatları tədqiqatında istifadə olunan dövlət statistika müşahidə formalarının və ev təsərrüfatları tədqiqatının təşkil edilməsi və aparılmasına dair təlimatın təsdiq edilməsi haqqında”
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamənin 14.4-cü bəndinin icrasını təmin etmək məqsədilə Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Ev təsərrüfatları tədqiqatında istifadə olunan aşağıdakı sənədlər təsdiq edilsin:
+1. Ev təsərrüfatları tədqiqatında istifadə olunan aşağıdakı sənədlər təsdiq edilsin:[^1]
 1.1 “Ev təsərrüfatlarının həyat səviyyəsinin tədqiqatı” 1 büdcə nömrəli, rüblük (əlavə olunur);
 1.2 “Gündəlik xərclərin uçotu” 2 büdcə nömrəli, həftəlik (əlavə olunur);
 1.3 “Rüblük gəlir və xərclərin uçotu” 3 büdcə nömrəli, rüblük (əlavə olunur);
@@ -20,8 +20,7 @@ Sədr Arif Vəliyev
 “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 41/3 “29” dekabr 2011-ci il Sədr ________________ A.Vəliyev
 1 büdcə
 RƏSMİ STATİSTİKA MÜŞAHİDƏSİ
-«Rəsmi statistika haqqında» Qanuna uyğun olaraq məlumatların məxfi
-saxlanmasına statistika orqanları zəmanət verir
+«Rəsmi statistika haqqında» Qanuna uyğun olaraq məlumatların məxfi saxlanmasına statistika orqanları zəmanət verir
 EV TƏSƏRRÜFATLARININ HƏYAT SƏVİYYƏSİNİN TƏDQİQATI
 Ə S A S S O R Ğ U A N K E T İ
 ______ RÜB
@@ -3078,3 +3077,8 @@ Təsnifat kodu | İstehlak olunan mal, məhsul və xidmətlərin adı | İdentif
 1270020 | Dini xidmətlər ( ölünün yuyulması, kəfənlənməsi, ölü duası,ziyarətgaha qurbanlar və s. ) | 522
 1270030 | Mərasim xidmətləri ( dəfn üzrə mərasimin təşkili xidmətləri, qəbrə qulluq və s. ) | 523
 1270040 | Vasitəçilik və sair xidmətlər(kserokopiya, doğum, ölüm, kəbin sənədlərinin verilməsi və s.) | 524
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2021-ci il tarixli 29/03 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112152903, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 dekabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2021-ci il tarixli 29/03 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112152903, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 dekabr 2021-ci il) ilə qərarın 1-ci hissəsi ləğv edilmişdir.
