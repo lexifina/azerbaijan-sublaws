@@ -1,9 +1,8 @@
 AZƏRBAYCAN RESPUBLİKASI
-QAÇQINLARIN VƏ MƏCBURİ KÖÇKÜNLƏRİN İŞLƏRİ
-ÜZRƏ DÖVLƏT KOMİTƏSİ
+QAÇQINLARIN VƏ MƏCBURİ KÖÇKÜNLƏRİN İŞLƏRİ ÜZRƏ DÖVLƏT KOMİTƏSİ
 QƏRAR
 № 1
-Bakı şəhəri “23 ” may 2013-cü il
+Bakı şəhəri 23 may 2013-cü il
 “Azərbaycan Respublikasında məcburi köçkünlərə (ölkə daxilində köçürülmüş şəxslərə) “məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməsinə dair Qaydalar”ın təsdiq edilməsi haqqında
 Azərbaycan Respublikasının “Qaçqınların və məcburi köçkünlərin (ölkə daxilində köçürülmüş şəxslərin) statusu haqqında” 21 may 1999-cu il tarixli Qanununun 9-cu maddəsinə, Azərbaycan Respublikası Prezidentinin həmin Qanunun tətbiq edilməsi barədə 8 iyul 1999-cu il tarixli 148 nömrəli Fərmanına və Azərbaycan Respublikası Prezidentinin 1 fevral 2005-ci il tarixli 187 nömrəli Fərmanı ilə təsdiq olunmuş Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Əsasnaməsinin tələblərinə əsasən “məcburi köçkün” statusu, onu təsdiq edən sənədin (vəsiqənin) verilməsi və bu statusdan məhrumetmə səlahiyyətləri Komitəyə həvalə edilmişdir.
 “Məcburi köçkün” statusu və həmin statusu təsdiq edən sənədin verilməsi Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Kollegiyası tərəfindən 2004-cü il 16 iyul tarixli qərarla təsdiq olunmuş “Qaçqınlara və məcburi köçkünlərə (ölkə daxilində köçürülmüş şəxslərə) status sənədlərinin verilməsinə dair Qaydalar”a əsasən həyata keçirilmişdir. Lakin həmin Qaydalar mövcud qanunvericiliyə görə Dövlət Reyestrinə daxil edilməmişdir.
@@ -14,15 +13,14 @@ QƏRARA ALIRAM:
 2. Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Kollegiyası tərəfindən 2004-cü il 16 iyul tarixli qərarla təsdiq olunmuş “Qaçqınlara və məcburi köçkünlərə (ölkə daxilində köçürülmüş şəxslərə) status sənədlərinin verilməsinə dair Qaydalar” ləğv edilsin.
 3. Qərar qəbul edildiyi gündən üç gün ərzində Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi tərəfindən Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
 4. Qərarın icrasına nəzarət Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi sədrinin müavini Fuad Hüseynova tapşırılsın.
-Baş nazirin müavini -
-Dövlətqaçqınkomun sədri Əli Həsənov
+Baş nazirin müavini - Dövlətqaçqınkomun sədri Əli Həsənov
  | Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin 2013-cü il 23 may tarixli 1 №-li qərarı ilə təsdiq edilmişdir Azərbaycan Respublikası Baş nazirinin müavini – Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin sədri _________________ Əli Həsənov 23 may 2013-cü il
 Azərbaycan Respublikasında məcburi köçkünlərə (ölkə daxilində köçürülmüş şəxslərə) “məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməsinə dair
 QAYDALAR
 Bu Qaydalar Azərbaycan Respublikasının “Qaçqınların və məcburi köçkünlərin (ölkə daxilində köçürülmüş şəxslərin) statusu haqqında” 21 may 1999-cu il tarixli 668-İQ nömrəli, “Məcburi köçkünlərin və onlara bərabər tutulan şəxslərin sosial müdafiəsi haqqında” 21 may 1999-cu il tarixli 669-İQ nömrəli, “Yaşayış yeri və olduğu yer üzrə qeydiyyat haqqında” 4 aprel 1996-cı il tarixli 55-İQ nömrəli Qanunlarının, “Qaçqınların və məcburi köçkünlərin (ölkə daxilində köçürülmüş şəxslərin) statusu haqqında” 21 may 1999-cu il tarixli Qanunun tətbiq edilməsi barədə Azərbaycan Respublikası Prezidentinin 8 iyul 1999-cu il tarixli 148 nömrəli Fərmanına, Azərbaycan Respublikası Prezidentinin 2005-ci il 1 fevral tarixli 187 nömrəli Fərmanı ilə təsdiq olunmuş Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi haqqında Əsasnamənin tələblərinə uyğun olaraq hazırlanmış, məcburi köçkünlərə (ölkə daxilində köçürülmüş şəxslərə) “məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməsi qaydalarını müəyyən edir.
 Əsas anlayışlar:
 Məcburi köçkün (ölkə daxilində köçürülmüş şəxs) – Azərbaycan Respublikası ərazisində hərbi təcavüz, təbii və texnogen fəlakət nəticəsində daimi yaşayış yerini tərk etməyə məcbur olub başqa yerə köçmüş şəxsdir.
-Şəxsin yaşayış yeri – tam həcmdə fəaliyyət qabiliyyətli şəxsin mülkiyyətçi kimi icarə və ya kirayə müqaviləsi üzrə, yaxud Azərbaycan Respublikasının qanunvericiliyi ilə nəzərdə tutulmuş digər əsaslarla daimi və ya daha çox yaşadığı ev, mənzil, xidməti yaşayış sahəsi, yataqxana, ahıllar və əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün sosial xidmət müəssisələri, xüsusi təhsil müəssisələri və digər bu kimi yaşayış yerləri başa düşülür. [^1]
+Şəxsin yaşayış yeri – tam həcmdə fəaliyyət qabiliyyətli şəxsin mülkiyyətçi kimi icarə və ya kirayə müqaviləsi üzrə, yaxud Azərbaycan Respublikasının qanunvericiliyi ilə nəzərdə tutulmuş digər əsaslarla daimi və ya daha çox yaşadığı ev, mənzil, xidməti yaşayış sahəsi, yataqxana, ahıllar və əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün sosial xidmət müəssisələri, xüsusi təhsil müəssisələri və digər bu kimi yaşayış yerləri başa düşülür.[^1]
 Bu Qaydalarda nəzərdə tutulan daimi yaşayış yeri dedikdə, sakini olduğu rayon və ya şəhər işğal edilənədək, həmin rayon və ya şəhərdə yaşayış yeri üzrə daimi qeydiyyatda (pasport, hərbi) olmaqla yaşadığı yer başa düşülür.
 Yetkinlik yaşına çatmayanların yaşayış yeri onların qanuni nümayəndələrinin – müvafiq olaraq valideynlərinin, övladlığa götürənlərin, qəyyumların və himayəçilərin yaşayış yeri sayılır.
 I. Ümumi müddəalar
@@ -39,7 +37,7 @@ II. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 2.4.1. Rayonun işğal zamanı yaşı 18-dən yuxarı olan kişilər üçün:
 2.4.1.1. Ərizə forması;
 2.4.1.2. Şəxsiyyət vəsiqəsinin və hərbi biletin surəti (əsli ilə birlikdə);
-2.4.1.3. Hərbi biletini itirmiş şəxslər işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin (bundan sonra SHXÇDX) rayon şöbəsi və ya Daxili İşlər Nazirliyinin (bundan sonra DİN) rayon şöbəsi tərəfindən verilmiş arayış;
+2.4.1.3. Hərbi biletini itirmiş şəxslər işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin (bundan sonra SHXÇDX) yerli baş idarə, idarə, şöbə və bölmələri və ya Daxili İşlər Nazirliyinin (bundan sonra DİN) rayon şöbəsi tərəfindən verilmiş arayış;[^2]
 2.4.1.4. Məcburi köçkün düşməsi barədə işğal nəticəsində məcburən tərk etdiyi rayonun icra hakimiyyətinin başçısı və ya müavini tərəfindən verilmiş arayış;
 2.4.1.5. 2 ədəd 3x4 ölçüdə rəngli fotoşəkil.
 2.4.2. Rayonun işğal zamanı 18 yaşına (yetkinlik yaşına) çatmış və nikaha daxil olmamış qadınlar üçün:
@@ -53,7 +51,7 @@ II. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 2.4.3.2. Şəxsiyyət vəsiqəsinin surəti (əsli ilə birlikdə);
 2.4.3.3. Nikah haqqında şəhadətnamənin surəti (əsli ilə birlikdə);
 2.4.3.4. Nikaha daxil olduğu şəxsin (ərinin) şəxsiyyət vəsiqəsinin və hərbi biletinin surətləri (əsli ilə birlikdə);
-2.4.3.5. Nikaha daxil olduğu şəxsin (ərinin) hərbi bileti itirildiyi halda ərinin işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin rayon şöbəsi və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
+2.4.3.5. Nikaha daxil olduğu şəxsin (ərinin) hərbi bileti itirildiyi halda ərinin işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin yerli baş idarə, idarə, şöbə və bölmələri və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
 2.4.3.6. Nikaha daxil olduğu şəxsin (ərinin) məcburi köçkün düşməsi barədə işğal nəticəsində məcburən tərk etdiyi rayonun icra hakimiyyətinin başçısı və ya müavini tərəfindən verilmiş arayış;
 2.4.2.7. 2 ədəd 3x4 ölçüdə rəngli fotoşəkil.
 2.4.4. Rayonun işğalından sonra nikahı pozulmuş qadınlar və onların övladları üçün:
@@ -61,7 +59,7 @@ II. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 2.4.4.2. Qadının və uşağın şəxsiyyət vəsiqələrinin surəti (əsli ilə birlikdə);
 2.4.4.3. Uşağın doğum şəhadətnaməsinin surəti (əsli ilə birlikdə);
 2.4.4.4. Boşanmaya dair məhkəmə qətnaməsinin və nikahın pozulmasına dair şəhadətnamənin surəti (əsli ilə birlikdə);
-2.4.4.5. Ərin (atanın) işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin rayon şöbəsi və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
+2.4.4.5. Ərin (atanın) işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin yerli baş idarə, idarə, şöbə və bölmələri və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
 2.4.4.6. Qadının və ərinin məcburi köçkün düşməsi barədə işğal nəticəsində məcburən tərk etdiyi rayonun icra hakimiyyətinin başçısı və ya müavini tərəfindən verilmiş arayış;
 2.4.4.7. 2 ədəd 3x4 ölçüdə rəngli fotoşəkil.
 2.4.5. Rayonun işğalından əvvəl nikahı pozulmuş qadınlar və onların övladları üçün:
@@ -76,7 +74,7 @@ II. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 2.4.6.1. Ərizə forması;
 2.4.6.2. Şəxsiyyət vəsiqəsinin və doğum haqqında şəhadətnamənin surəti (əsli ilə birlikdə);
 2.4.6.3. Atanın şəxsiyyət vəsiqəsi və hərbi biletinin surəti (əsli ilə birlikdə);
-2.4.6.4. Atanın hərbi bileti itirildiyi halda atanın işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin rayon şöbəsi və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
+2.4.6.4. Atanın hərbi bileti itirildiyi halda atanın işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin yerli baş idarə, idarə, şöbə və bölmələri və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
 2.4.6.5. Atanın məcburi köçkün düşməsi barədə işğal nəticəsində məcburən tərk etdiyi rayonun icra hakimiyyətinin başçısı və ya müavini tərəfindən verilmiş arayış.
 2.4.6.6. 2 ədəd 3x4 ölçüdə rəngli fotoşəkil.
 2.4.7. Rayonun işğal zamanı 18 yaşına (yetkinlik yaşına) çatmamış və işğaldan əvvəl ailə başçısını (atanı) itirmiş şəxslər üçün:
@@ -98,7 +96,7 @@ II. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 2.4.9.1. Ərizə forması;
 2.4.9.2. Şəxsiyyət vəsiqəsinin və doğum haqqında şəhadətnamənin surəti (əsli ilə birlikdə);
 2.4.9.3. Valideynlərinin ölüm haqqında şəhadətnamələrinin surəti (əsli ilə birlikdə);
-2.4.9.4. Valideynlərinin işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin rayon şöbəsi və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
+2.4.9.4. Valideynlərinin işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin yerli baş idarə, idarə, şöbə və bölmələri və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
 2.4.9.5. Valideynlərinin məcburi köçkün düşməsi barədə işğal nəticəsində məcburən tərk etdiyi rayonun icra hakimiyyətinin başçısı və ya müavini tərəfindən verilmiş arayış;
 2.4.9.6. 2 ədəd 3x4 ölçüdə rəngli fotoşəkil.
 2.4.10. Rayonun işğal zamanı 18 yaşına (yetkinlik yaşına) çatmamış və başqa şəxslər tərəfindən övladlığa, himayəyə, qəyyumluğa götürülmüş şəxslər üçün:
@@ -106,7 +104,7 @@ II. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 2.4.10.2. Şəxsiyyət vəsiqəsinin və doğum haqqında şəhadətnamənin surəti (əsli ilə birlikdə);
 2.4.10.3. Övladlığa götürənin, himayəçinin və qəyyumun şəxsiyyət vəsiqəsinin surəti (əsli ilə birlikdə);
 2.4.10.4. Övladlığa, himayəyə və qəyyumluğa verilmə barədə müvafiq sənədin surəti (əsli ilə birlikdə);
-2.4.10.5. Övladlığa, himayəyə və qəyyumluğa götürənin işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin rayon şöbəsi və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
+2.4.10.5. Övladlığa, himayəyə və qəyyumluğa götürənin işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin yerli baş idarə, idarə, şöbə və bölmələri və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
 2.5.10.6. Övladlığa, himayəyə və qəyyumluğa götürənin adına məcburi köçkün düşməsi barədə işğal nəticəsində məcburən tərk etdiyi rayonun icra hakimiyyətinin başçısı və ya müavini tərəfindən verilmiş arayışı;
 2.5.10.7. 2 ədəd 3x4 ölçüdə rəngli fotoşəkil.
 2.4.11. Rayonun işğal zamanı hərbi qulluqda olan (həqiqi hərbi xidmət istisna olmaqla) şəxslərə və onun ailə üzvlərinə:
@@ -121,7 +119,7 @@ II. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 2.4.12.1. Ərizə forması;
 2.4.12.2. Şəxsiyyət vəsiqəsinin və hərbi biletin surəti (əsli ilə birlikdə);
 2.4.12.3. Ali, orta ixtisas və peşə təhsili müəssisəsinin diplomunun surəti (əsli ilə birlikdə);
-2.4.12.4. Hərbi biletini itirmiş şəxslər işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin rayon şöbəsi və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
+2.4.12.4. Hərbi biletini itirmiş şəxslər işğal zamanı məcburi köçkün düşdüyü rayonda hərbi və ya pasport qeydiyyatında olması barədə SHXÇDX-nin yerli baş idarə, idarə, şöbə və bölmələri və ya DİN-nin rayon şöbəsi tərəfindən verilmiş arayış;
 2.4.12.5. İşğal illərində tələbə olmuş şəxsin təhsil aldığı dövrdə müvəqqəti qeydiyyatda olduğu ünvanda tərtib olunmuş sənədin təsdiqlənmiş surəti (Forma-A və ya Forma-13);
 2.4.12.6. Məcburi köçkün düşməsi barədə işğal nəticəsində məcburən tərk etdiyi rayonun icra hakimiyyətinin başçısı və ya müavini tərəfindən verilmiş arayış;
 2.4.12.7. 2 ədəd 3x4 ölçüdə rəngli fotoşəkil.
@@ -149,7 +147,7 @@ IV. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməs
 4.1.3. Sakini olduqları rayon işğal edilənədək daimi yaşayış yeri üzrə həqiqi hərbi xidmətə çağırılmış və işğal zamanı həqiqi hərbi xidmətdə olmuş şəxslərə;
 4.1.4. Hərbi qulluğa daxil olmuş və işğal zamanı işğal bölgəsində müddətli hərbi xidmətdə olan işğal edilmiş rayonun sakinlərinə (hərbi xidmətdən tərxis olunduqdan sonra);
 4.1.5. Sakini olduqları rayon işğal edilən zaman Azərbaycan Respublikasında və MDB ölkələrində ali, orta-ixtisas və peşə məktəblərində təhsil alan, təhsil müddətində sakini olduğu rayonda daimi yaşadığı ünvandan qeydiyyatdan çıxmadan təhsil müəssisəsinin yerləşdiyi şəhərdə (rayonda) müvəqqəti qeydiyyatda olan şəxslərə;
-4.1.6. Valideynlərindən atası “məcburi köçkün” statusuna malik olan və hər iki valideyninin qeydiyyatı daimi yaşayış yeri üzrə işğal olunmuş rayon (şəhər) olan, Azərbaycan Respublikasının şəxsiyyət vəsiqəsini almış uşaqlara;[^2]
+4.1.6. Valideynlərindən atası “məcburi köçkün” statusuna malik olan və hər iki valideyninin qeydiyyatı daimi yaşayış yeri üzrə işğal olunmuş rayon (şəhər) olan, Azərbaycan Respublikasının şəxsiyyət vəsiqəsini almış uşaqlara;[^3]
 4.1.7. Məcburi köçkünlüyü yaradan hallardan əvvəl işğal olunmuş rayonun sakini (məcburi köçkün) ilə nikahda olmuş, lakin öz rayonundan pasport qeydiyyatından çıxmayan, işğaldan sonra ərinin yaşayış yeri üzrə qeydiyyata düşmüş qadınlara;
 4.1.8. “Məcburi köçkün” statusuna malik olan valideynlərini itirmiş və Azərbaycan Respublikasının şəxsiyyət vəsiqəsini almış şəxslərə.
 4.2. “Məcburi köçkün” statusu və onu təsdiq edən vəsiqə aşağıdakı şəxslərə verilmir:
@@ -206,10 +204,12 @@ ________________________________________________________________________________
 1. 9 sentyabr 2013-cü il tarixli 2 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 sentyabr 2013-cü il)
 2. 16 noyabr 2020-ci il tarixli 1 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202001160001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 dekabr 2020-ci il)
 3. 29 dekabr 2021-ci il tarixli 1 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112290001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2022-ci il)
+4. 3 avqust 2022-ci il tarixli 1 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202208030001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 noyabr 2020-ci il tarixli 1 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202001160001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 dekabr 2020-ci il) ilə “Əsas anlayışlar” hissəsində “qoca və əlil evləri, sağlamlıq imkanları məhdud uşaqlar üçün internat evləri” sözləri “ahıllar və əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün sosial xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
     29 dekabr 2021-ci il tarixli 1 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112290001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2022-ci il) ilə “Azərbaycan Respublikasında məcburi köçkünlərə (ölkə daxilində köçürülmüş şəxslərə) “məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməsinə dair Qaydalar”ın “Əsas anlayışlar” hissəsinin ikinci abzasından “, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar” sözləri çıxarılmışdır.
-[^2]: 9 sentyabr 2013-cü il tarixli 2 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 sentyabr 2013-cü il) ilə 4.1.6-cı bəndi yeni redaksiyada verilmişdir.
+[^2]: 3 avqust 2022-ci il tarixli 1 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202208030001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2022-ci il) ilə “Azərbaycan Respublikasında məcburi köçkünlərə (ölkə daxilində köçürülmüş şəxslərə) “məcburi köçkün” statusu və onu təsdiq edən vəsiqənin verilməsinə dair Qaydalar”ın 2.4.1.3-cü, 2.4.3.5-ci, 2.4.4.5-ci, 2.4.6.4-cü, 2.4.9.4-cü, 2.4.10.5-ci və 2.4.12.4-cü yarımbəndlərində (birinci halda) “rayon şöbəsi” sözləri “yerli baş idarə, idarə, şöbə və bölmələri” sözləri ilə əvəz edilmişdir.
+[^3]: 9 sentyabr 2013-cü il tarixli 2 nömrəli Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 sentyabr 2013-cü il) ilə 4.1.6-cı bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.1.6. Valideynlərindən hər ikisi “məcburi köçkün” statusuna malik olan və Azərbaycan Respublikasının şəxsiyyət vəsiqəsini almış uşaqlara;
