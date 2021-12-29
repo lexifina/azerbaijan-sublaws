@@ -56,8 +56,8 @@ QAYDALARI
 2. kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə sığorta müqaviləsində hər baş heyvan üçün müəyyən edilmiş sığorta məbləğinin 5 faizindən 30 faizinədək;
 3. akvakultura məhsullarının sığortası üzrə sığorta məbləğinin 5 faizindən 30 faizinədək.
 1.6.8. Bu Qaydaların 1.6.7-ci yarımbəndinə uyğun olaraq, hər bir sığorta məhsulu üzrə şərtsiz azadolma məbləği sığorta məhsulunun şərtləri ilə müəyyən olunur. Şərtsiz azadolma məbləği müəyyən edilərkən bu Qaydaların 1.9.4-cü yarımbəndinin 2-ci abzası və 1.9.8-ci yarımbəndində nəzərdə tutulmuş sığorta haqqına güzəşt və əlavələr, habelə sığortalı tərəfindən bu Qaydaların 1.14.2-ci yarımbəndinin 11-12-ci və 14-cü abzaslarında göstərilmiş vəzifələrin yerinə yetirilməsi amilləri nəzərə alınır.
-1.6.9. Kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının sığortası üzrə riskin qiymətləndirilməsi nəticəsində bağlanılan müqavilələrdə 7 gün şərtsiz gözləmə müddəti müəyyən olunur.
-1.6.10. Kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə bu Qaydaların 3.2.1-ci yarımbəndinin 1-ci, 2-ci və 3-cü abzaslarında nəzərdə tutulmuş riskləri ilə bağlı 7 gün şərtsiz gözləmə müddəti müəyyən olunur.
+1.6.9. Kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının sığortası üzrə riskin qiymətləndirilməsi nəticəsində bağlanılan müqavilələrdə 7 gün şərtsiz gözləmə müddəti müəyyən olunur.[^1]
+1.6.10. Kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə bu Qaydaların 3.2.1-ci yarımbəndinin 1-ci, 2-ci, 3-cü və 3-1-ci abzaslarında nəzərdə tutulmuş riskləri ilə bağlı 7 gün şərtsiz gözləmə müddəti müəyyən olunur.[^2]
 1.6.11. Akvakultura məhsullarının sığortası üzrə 14 gün şərtsiz gözləmə müddəti müəyyən olunur.
 1.6.12. Kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə sığorta müqaviləsi fasiləsiz olaraq davam etdikdə, yeni sığorta müqaviləsi bağlanılan zaman əvvəlki sığorta müqaviləsində müəyyən edilmiş predmetlərə münasibətdə bu Qaydaların 1.6.10-cu yarımbəndində göstərilən şərtsiz gözləmə müddəti tətbiq edilmir.
 1.7. Qismən sığorta
@@ -266,14 +266,14 @@ QAYDALARI
 1. sığortalının və ya faydalanan şəxsin idarəedici quruma ünvanladığı, sığorta hadisəsinin təfərrüatlarını və nəticəsini əks etdirən sığorta tələbi;
 2. sığorta hadisəsinin araşdırılması və zərərin qiymətləndirilməsi üzrə müstəqil ekspertin rəyi;
 3. yanğın riskinə münasibətdə Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin təqdim etdiyi sığorta hadisəsi hesab edilə bilən halın təfərrüatlarını (hadisənin baş vermə vaxtı, yeri, hadisənin baş verməsində təqsirli olan və (və ya) zərərçəkən şəxs (şəxslər), həmçinin zərər dəymiş əmlak, zərərin xüsusiyyətlərini) əks etdirən və müvafiq faktı təsdiq edən sənəd;
-4. dolu, fırtına, qasırğa, torpaq sürüşməsi risklərinə münasibətdə Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin təqdim etdiyi sığorta hadisəsi hesab edilə bilən halın təfərrüatlarını (hadisənin baş vermə vaxtı, yeri və s.) əks etdirən və müvafiq faktı təsdiq edən sənəd;
+4. dolu, fırtına, qasırğa, torpaq sürüşməsi, sel və ya subasma, leysan, ildırım, şaxtavurma (donvurma), normadan artıq yağan qar yağıntıları risklərinə münasibətdə Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin təqdim etdiyi sığorta hadisəsi hesab edilə bilən halın təfərrüatlarını (hadisənin baş vermə vaxtı, yeri və s.) əks etdirən və müvafiq faktı təsdiq edən sənəd;[^3]
 5. zəlzələ riskinə dair Azərbaycan Respublikası Milli Elmlər Akademiyasının nəzdində Respublika Seysmoloji Xidmət Mərkəzinin təqdim etdiyi sığorta hadisəsi hesab edilə bilən halın təfərrüatlarını (hadisənin baş vermə vaxtı, yeri və s.) əks etdirən və müvafiq faktı təsdiq edən sənəd;
 6. üçüncü şəxslərin hərəkətlərinə münasibətdə müvafiq səlahiyyətli dövlət orqanının təqdim etdiyi sığorta hadisəsi hesab edilə bilən halın təfərrüatlarını (hadisənin baş vermə vaxtı, yeri, hadisənin baş verməsində təqsirli olan və (və ya) zərərçəkən şəxs (şəxslər), həmçinin zərər dəymiş əmlak, zərərin xüsusiyyətlərini) əks etdirən və müvafiq faktı təsdiq edən sənəd;
 7. kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının sığortası üzrə birillik əkmələrə münasibətdə toxumların sortluq və səpin keyfiyyətlərini təsdiq edən uyğunluq sertifikatı;
 8. kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə sığortalanmış heyvan kəsimi məntəqəsində məcburi kəsildikdə bu barədə akt və heyvanın çəkisinə dair sənəd;
 9. bu Qaydaların 3.1.2-ci yarımbəndinin 3-cü abzasında və 4.1.4-cü yarımbəndinin 8-ci abzasında göstərilmiş peyvəndləmələrin edildiyini təsdiq edən sənəd;
 10. bu Qaydaların 3.2.1-ci yarımbəndinin 1-ci və 3-cü abzaslarında nəzərdə tutulmuş risklərə münasibətdə Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 23 yanvar tarixli 11 nömrəli Qərarı ilə təsdiq edilmiş “Baytarlıq tədbirlərinin təşkili və həyata keçirilməsi Qaydaları” və Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 30 yanvar tarixli 19 nömrəli Qərarı ilə təsdiq edilmiş “Heyvanların saxlanması, yetişdirilməsi və istifadə olunması Qaydaları”nın tələblərinə riayət edilməsini təsdiq edən sənədlər;
-11. bu Qaydaların 3.2.1-ci yarımbəndinin 1-ci, 2-ci, 3-cü və 6-cı abzaslarında nəzərdə tutulmuş risklərə münasibətdə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinin təqdim etdiyi sığorta hadisəsi hesab edilə bilən halın təfərrüatlarını (hadisənin baş vermə vaxtı, yeri və s.) əks etdirən və müvafiq faktı təsdiq edən sənəd;
+11. bu Qaydaların 3.2.1-ci yarımbəndinin 1-ci, 2-ci, 3-cü, 3-1-ci və 6-cı abzaslarında nəzərdə tutulmuş risklərə münasibətdə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinin təqdim etdiyi sığorta hadisəsi hesab edilə bilən halın təfərrüatlarını (hadisənin baş vermə vaxtı, yeri və s.) əks etdirən və müvafiq faktı təsdiq edən sənəd;
 12. kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə ölüm səbəbinin müəyyən edilməsi və ya müqavilə üzrə təminat verilmiş sığorta risklərinə münasibətdə əlavə araşdırılmanın aparılması müstəqil ekspert tərəfindən zəruri hesab edildiyi hallarda laboratoriyaya göndərilən nümunələrlə əlaqədar laboratoriya analizinin nəticələri;
 13. bu Qaydaların 4.2.1-ci yarımbəndinin 1-ci abzasında nəzərdə tutulmuş sığorta riskinə münasibətdə ölüm səbəbinin müəyyən edilməsinə dair akvakultura məhsulunun, onun saxlandığı suyun və ona verilən yemlərin, bu Qaydaların 4.2.1-ci yarımbəndinin 3-cü abzasında nəzərdə tutulmuş sığorta riskinə münasibətdə isə ölüm səbəbinin müəyyən edilməsinə dair akvakultura məhsulunun laboratoriya analizlərinin nəticələri.
 1.21.2. Bu Qaydaların 1.21.1-ci yarımbəndinin 1-ci, 7-10-cu, 12-ci və 13-cü abzaslarında müəyyən edilmiş sənədlər sığortalı, 2-ci abzasında müəyyən edilmiş sənədlər isə müstəqil ekspert tərəfindən idarəedici quruma təqdim edilir. Digər sənədlərin toplanılması idarəedici qurum tərəfindən təmin edilir.
@@ -307,16 +307,20 @@ QAYDALARI
 1.25.3. Sığorta müqaviləsi üzrə hüquqlarının idarəedici qurum və ya vasitəçi aqrar sığortaçı tərəfindən pozulduğunu hesab edən sığortalı və ya faydalanan şəxs Azərbaycan Respublikasının Mərkəzi Bankına və Fonda şikayət ərizəsi ilə müraciət edə bilər.
 2. Kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının sığortasına dair ümumi şərtlər
 2.1. Sığortanın predmeti
-2.1.1. Bu Qaydalara əsasən, kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının sığortası üzrə buğda, arpa, qarğıdalı, kartof, şəkər çuğunduru, portağal, limon, naringi, çay, çəltik, tütün, üzüm, fındıq və pambıq sığortanın predmeti hesab olunur.
-2.1.2. Sığorta predmeti hesab olunan kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının aşağıdakı hissələrinə sığorta təminatı verilir:
-1. buğda, arpa, çəltik, dən məqsədilə yetişdirilən qarğıdalı - dən (bu Qaydaların 2.2.3-cü yarımbəndində nəzərdə tutulmuş hallarda gövdə);
+2.1.1. Bu Qaydalara əsasən, kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının sığortası üzrə buğda, arpa, qarğıdalı, kartof, şəkər çuğunduru, portağal, limon, naringi, çay, çəltik, tütün, üzüm, fındıq, pambıq, günəbaxan, soya, yonca, noxud, yaşıl noxud, alça, albalı, alma, armud, çiyələk, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, badam, qoz, soğan, kələm, qarpız, yemiş (qovun), pomidor, sarımsaq və darı sığortanın predmeti hesab olunur.[^4]
+2.1.2. Sığorta predmeti hesab olunan kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının aşağıdakı hissələrinə sığorta təminatı verilir:[^5]
+1. buğda, arpa, çəltik, dən məqsədilə yetişdirilən qarğıdalı, günəbaxan, soya, noxud, yaşıl noxud və darı - dən (bu Qaydaların 2.2.3-cü yarımbəndində nəzərdə tutulmuş hallarda gövdə);
 2. pambıq - lif;
-3. şəkər çuğunduru - kök;
-4. kartof - yumru;
-5. tütün - yarpaq;
-6. çay - məhsul təminatına dair müqavilələrdə yarpaq, şitil və ya kol təminatına dair müqavilələrdə müvafiq olaraq şitil və ya kol;
-7. portağal, limon, naringi, üzüm, fındıq - məhsul təminatına dair müqavilələrdə meyvə, ting və ya ağac təminatına dair müqavilələrdə müvafiq olaraq ting və ya ağac;
-8. yemlik qarğıdalı (silos) - bütün yaşıl hissə.
+3. şəkər çuğunduru - kökümeyvə;
+4. kartof - kökyumrusu;
+5. soğan, sarımsaq - soğanaq;
+6. tütün - yarpaq;
+7. kələm - növlərindən asılı olaraq baş, gövdə, yarpaq və ya çiçək;
+8. çay - məhsul təminatına dair müqavilələrdə yarpaq, şitil və ya kol təminatına dair müqavilələrdə müvafiq olaraq şitil və ya kol;
+9. portağal, limon, naringi, üzüm, fındıq, alça, albalı, alma, armud, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, badam, qoz - məhsul təminatına dair müqavilələrdə meyvə, ting və ya ağac təminatına dair müqavilələrdə müvafiq olaraq ting və ya ağac;
+10. yemlik qarğıdalı (silos), yonca - bütün yaşıl hissə;
+11. çiyələk - məhsul təminatına dair müqavilələrdə meyvə, şitil və ya kol təminatına dair müqavilələrdə müvafiq olaraq şitil və ya kol;
+12. pomidor, qarpız və yemiş (qovun) - məhsul təminatına dair müqavilələrdə meyvə, şitil təminatına dair müqavilələrdə şitil.
 2.1.3. İstehsalı, emalı, idxalı və dövriyyəsi qadağan olunan, habelə karantin və məhdudiyyət tədbirləri tətbiq edilən ərazidəki kənd təsərrüfatı məhsulları sığortanın predmeti ola bilməz.
 2.2. Təminat verilən risklər
 2.2.1. Sığorta məhsulunun şərtləri ilə müəyyən olunmuş aşağıda qeyd olunan bir və ya bir neçə risk nəticəsində kənd təsərrüfatı bitkilərinə dəymiş zərərin miqdarına sığorta müqaviləsi ilə təminat verilir:
@@ -326,11 +330,16 @@ QAYDALARI
 4. torpaq sürüşməsi;
 5. qasırğa;
 6. fırtına;
+6-1. sel və ya subasma;
+6-2. leysan;
+6-3. şaxtavurma (donvurma);
+6-4. normadan artıq yağan qar yağıntıları;
 7. bitki xəstəlikləri və zərərvericiləri;
+7-1. vəhşi heyvanların hücumu;[^6]
 8. xüsusi təhlükəli ziyanvericilərin yayılması və hücumu;
 9. üçüncü şəxslərin hərəkətləri.
-2.2.2. Sığortalının seçimi əsasında əlavə sığorta haqqı ödəməklə, portağal, limon, naringi və üzüm bitkilərinin məhsul təminatına dair sığorta müqavilələrində onların məhsullarında dolu riski nəticəsində yaranan miqdar itkisi ilə yanaşı, keyfiyyət itkisinə də təminat verilə bilər.
-2.2.3. Sığortalının seçimi əsasında əlavə sığorta haqqı ödəməklə, bu Qaydaların 2.2.1-ci yarımbəndində nəzərdə tutulmuş risklərin baş verməsi nəticəsində buğda və arpa bitkilərinin dən hissəsi ilə yanaşı, gövdə hissəsində də yaranan miqdar itkisinə təminat verilə bilər və bu təminat üzrə sığorta məbləği bitkinin dən hissəsi üzrə sığorta məbləğinin 40 faizindən çox ola bilməz.
+2.2.2. Sığortalının seçimi əsasında əlavə sığorta haqqı ödəməklə, portağal, limon, naringi, üzüm, tütün, alça, albalı, alma, armud, çiyələk, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, kələm, qarpız, yemiş (qovun) və pomidor bitkilərinin məhsul təminatına dair sığorta müqavilələrində onların məhsullarında dolu riski nəticəsində yaranan miqdar itkisi ilə yanaşı, keyfiyyət itkisinə də təminat verilə bilər.[^7]
+2.2.3. Sığortalının seçimi əsasında əlavə sığorta haqqı ödəməklə, bu Qaydaların 2.2.1-ci yarımbəndində nəzərdə tutulmuş risklərin baş verməsi nəticəsində buğda, arpa və darı bitkilərinin dən hissəsi ilə yanaşı, gövdə hissəsində də yaranan miqdar itkisinə təminat verilə bilər və bu təminat üzrə sığorta məbləği bitkinin dən hissəsi üzrə sığorta məbləğinin 40 faizindən çox ola bilməz.[^8]
 2.2.4. Bu Qaydaların 2.2.1-ci, 2.2.2-ci və 2.2.3-cü yarımbəndlərində nəzərdə tutulan risklərdən təminatlar aşağıdakı hallar nəticəsində yaranan zərərləri əhatə edir:
 1. dolu riski təminatı - dolu dənələrinin birbaşa dəyməsi nəticəsində yaranan zərərlər;
 2. yanğın riski təminatı - yanğının, ildırımın, partlayışın, həmçinin yanğın və partlayış nəticəsində meydana gələn duman, buxar və istiliyin təsiri ilə yaranan zərərlər;
@@ -338,9 +347,14 @@ QAYDALARI
 4. torpaq sürüşməsi riski təminatı - ağırlıq qüvvəsi, meyillilik, şiddətli yağış, sel və digər oxşar hadisələrin baş verməsi nəticəsində torpağın və ya torpaqdan ibarət olan kütlələrin hərəkəti nəticəsində yaranan zərərlər;
 5. qasırğa riski təminatı - məhdud bir ərazidə qəflətən baş verən atmosfer təzyiqi dəyişikliyi nəticəsində burulğan şəklindəki çox şiddətli küləyin təsiri ilə meydana gələn zərərlər;
 6. fırtına riski təminatı - yağış, qar və dolu yağıntılarından ən azı biri ilə birlikdə və ya qeyd olunan yağıntılar olmadan, 10 metr yüksəklikdə və sürəti 25 m/saniyədən çox olan küləklərin əsməsi nəticəsində, həmçinin külək zamanı onun aşırdığı, sürüdüyü və ya atdığı əşyaların dəyməsi nəticəsində yaranan zərərlər;
-7. dolu riski nəticəsində məhsullarda yaranan keyfiyyət itkisi təminatı - dolu dənələrinin birbaşa dəyməsi nəticəsində üzüm, limon, naringi və portağal bitkilərinin məhsullarında yaranan keyfiyyət itkisi;
+7. dolu riski nəticəsində məhsullarda yaranan keyfiyyət itkisi təminatı - dolu dənələrinin birbaşa dəyməsi nəticəsində üzüm, limon, naringi, portağal, tütün, alça, albalı, alma, armud, çiyələk, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, kələm, qarpız, yemiş (qovun) və pomidor bitkilərinin məhsullarında yaranan keyfiyyət itkisi;[^9]
+7-1. sel və ya subasma riski təminatı – davamlı yağış yağması və ya qar əriməsi nəticəsində əmələ gələn ani su kütlələrinin təsiri ilə çay, göl, dərə, kanal və digər su hövzələrində suyun miqdarının artaraq daşması, yamaclardan suyun axması, həmçinin bunların nəticəsində torpağın alt qatına suyun yığılması və ya torpağın sukeçirmə qabiliyyətindən artıq miqdarda suyun torpağın üst qatında toplanması nəticəsində məhsula və gövdəyə dəyən zərərlər;
+7-2. leysan riski təminatı – damcılarının diametri 1,00 mm-dən çox, intensivliyi 1-3 mm/dəqiqə və daha çox olan lokal xarakterli yağıntıların təsiri nəticəsində dəyən zərərlər (bu təminat gilas və üzüm bitkilərində meyvə yetişməsi, məhsulun yığım dövrlərində yağıntıların təsiri ilə meyvənin qismən irilənməsi və irilənmə nəticəsində meyvənin üzərində (qabığında) çatların əmələ gəlməsi, pambıq bitkisində isə qozanın açıldığı vaxtdan yığıma qədər olan dövrdə yağıntıların təsiri nəticəsində açılmış qozaların yerə düşməsi ilə bağlı yaranan zərərlərə görə verilir);
+7-3. şaxtavurma (donvurma) riski təminatı – havanın temperaturunun 0 dərəcədən aşağı düşməsi nəticəsində portağal, limon, naringi, üzüm, fındıq, alça, albalı, alma, armud, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, badam və qoz bitkilərinin gövdəsində və ya məhsulunda yaranan zərərlər;
+7-4. normadan artıq yağan qar yağıntıları riski təminatı – qar yağması səbəbindən bitkilərin çətirində budaq və gövdələrin sınması nəticəsində yaranan zərərlər;
 8. bitki xəstəlik və zərərvericiləri - Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 29 dekabr tarixli 280 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında aşkar edilməyən, məhdud dairədə yayılmış və ölkə üçün potensial təhlükə törədə bilən karantin tətbiq edilən zərərli orqanizmlərin Siyahısı”nda göstərilənlər istisna olmaqla, digər bitki xəstəliklərinin və zərərvericilərinin yayılması nəticəsində yaranan zərərlər;
 9. xüsusi təhlükəli ziyanvericilərin yayılması və hücumu - Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 7 dekabr tarixli 260 nömrəli Qərarı ilə təsdiq edilmiş “Karantin elan olunan ərazilərdə fitosanitar tədbirlərin aparılması xərcləri dövlət büdcəsi hesabına həyata keçirilən Hallar”ın 2.2-ci bəndində göstərilənlər istisna olmaqla, digər xüsusi təhlükəli ziyanvericilərin yayılması və hücumu nəticəsində yaranan zərərlər;
+9-1. vəhşi heyvanların hücumu təminat verilmiş bitkilərdə vəhşi heyvanların hücumu nəticəsində yaranan zərərlər;
 10. üçüncü şəxslərin hərəkətləri - sığortalı və ya faydalanan şəxsin ailə üzvləri istisna olmaqla, digər şəxslərin hərəkəti və ya hərəkətsizliyi nəticəsində dəyən zərərlər.
 2.2.5. Bu Qaydaların 2.2.4-cü yarımbəndinin 10-cu abzasında “ailə üzvləri” dedikdə, şəxsin uşaqları (övladlığa götürülmüş uşaqları), ölümündən sonra doğulmuş uşaqları, arvadı (əri), valideynləri (övladlığa götürənləri) başa düşülür.
 2.2.6. Zərərin bu Qaydaların 2.2.4-cü yarımbəndində göstərilmiş risklərdən hər hansının baş verməsi nəticəsində yaranmasının müəyyən edilməsində müstəqil ekspertin və sığorta hadisəsinin baş verməsini təsdiqləyən səlahiyyətli dövlət orqanlarının (qurumlarının) rəyləri əsas götürülür.
@@ -357,7 +371,10 @@ QAYDALARI
 9. sığorta tələbi təminat verilən riskin baş verməsi nəticəsində yaranan dolayı zərərlə bağlı olduqda;
 10. sığorta tələbi sığorta müqaviləsində göstərilən sığorta predmetinə təminat verilmiş ərazinin xaricində müəyyən edilən zərərlə bağlı olduqda;
 11. sığorta müqaviləsində göstərilən və təminat verilən kənd təsərrüfatı məhsulu, həmin məhsulun növü ilə ərazidə aşkar olunan məhsul və növün fərqli olması faktı;
-12. bu Qaydaların 2.2.2-ci yarımbəndi istisna olmaqla, təminat verilən risklər nəticəsində məhsulda yaranan keyfiyyət itkisi.
+12. bu Qaydaların 2.2.2-ci yarımbəndi istisna olmaqla, təminat verilən risklər nəticəsində məhsulda yaranan keyfiyyət itkisi;
+13. sığorta tələbi qrunt sularının səviyyəsinin artması nəticəsində əmələ gələn zərərlərlə bağlı olduqda;
+14. sığorta tələbi sel və ya subasma riskinin baş verməsinin qarşısının alınması məqsədilə quraşdırılan maneələrlə göl, çay, dərə və kanallar arasında qalan ərazilərdə əkilmiş bitkilərin məhsullarına dəyən zərərlə bağlı olduqda;
+15. sığorta tələbi günəbaxan bitkisində dən əmələ gəlməsindən əvvəlki fenoloji dövrlərdə quşların vurduğu zərərlərlə bağlı olduqda.[^10]
 2.4. Sığorta müqaviləsinin bağlanılma qaydası və bağlanılma müddətləri
 2.4.1. Sığorta predmeti hesab olunan kənd təsərrüfatı bitkilərini və bitkiçilik məhsullarını sığortalamaq istəyən hüquqi və ya fiziki şəxslər vasitəçi aqrar sığortaçıya müraciət edirlər. Sığorta müqaviləsi bağlamaq istəyən şəxslər vasitəçi aqrar sığortaçılar vasitəsilə ASİS-də qeydiyyatdan keçirlər.
 2.4.2. Sığorta müqaviləsi bağlamaq istəyən şəxsin təqdim etdiyi məlumatların doğruluğu EKTİS-də olan məlumatlarla müqayisə edilərək yoxlanıldıqdan sonra onun müraciəti qəbul edilir.
@@ -365,14 +382,22 @@ QAYDALARI
 2.4.4. Şəxsin təqdim etdiyi məlumatlarla EKTİS-də qeyd olunan məlumatlar eyni olduqda onunla idarəedici qurum Fondun adından sığorta müqaviləsi bağlayır.
 2.4.5. Sığorta müqaviləsi bağlamaq istəyən şəxs məhsul təminatına dair sığorta müqaviləsinin bağlanılması ilə bağlı müraciətini məhsullara, risklərə və coğrafi ərazilərə görə aqrar sığorta məhsulunun şərtləri ilə müəyyən edilmiş və Fondun rəsmi internet səhifəsində dərc edilmiş tarixlər ərzində müraciət edir. Sığorta müqaviləsi bağlamaq istəyən şəxs ting (şitil) və ya ağac (kol) təminatına dair sığorta müqaviləsinin bağlanılması ilə bağlı istənilən vaxt müraciət edə bilər.
 2.4.6. Məhsul təminatına dair sığorta müqavilələrində sığorta müqaviləsinin bağlanılmasına dair müraciət hər bir bitki növü üzrə bu Qaydaların 2.4.7-ci yarımbəndində müəyyən edilmiş sığorta təminatının başlanmasından əvvəlki 15 günə qədər qəbul edilir.
-2.4.7. Məhsul təminatına dair sığorta müqavilələrində dolu, fırtına, qasırğa risklərinə münasibətdə sığorta təminatının başlanğıc vaxtları aşağıdakı kimi müəyyən edilir:
-1. buğda, arpa, qarğıdalı, çəltik, pambıq, kartof, şəkər çuğunduru və tütün bitkilərində bitkinin cücərməsindən;
+2.4.7. Məhsul təminatına dair sığorta müqavilələrində dolu, fırtına, qasırğa, sel və ya subasma, habelə şaxtavurma (donvurma) risklərinə münasibətdə sığorta təminatının başlanğıc vaxtları aşağıdakı kimi müəyyən edilir:[^11]
+1. buğda, arpa, qarğıdalı, çəltik, pambıq, kartof, şəkər çuğunduru, tütün, günəbaxan, soya, yonca, noxud, yaşıl noxud, soğan, qarpız, yemiş (qovun), sarımsaq və darı bitkilərində bitkinin cücərməsindən;
 2. üzüm bitkisində tumurcuqların oyanmasından;
 3. fındıq bitkisində dişi çiçəklərin ətrafını əhatə edən pulcuqlardan ayrılıb saplaqların formalaşdığı və ilk yarpaqcıqların göründüyü vaxtdan;
-4. limon, portağal, naringi bitkilərinin ilk çiçəklənmə dövrünün başlanmasından (ilk çiçəklənmə dövrü - bir ağacda çiçəklərin 5 faizinin açdığı dövrdür);
-5. çay bitkisinin ilk tumurcuqlarının cücərməsindən.
-2.4.8. Bu Qaydaların 2.4.7-ci yarımbəndinin 1-3-cü və 5-ci abzaslarında qeyd olunan fenoloji dövrlər ümumilikdə əkilmiş bitkilərin 90 faizinin (hər bir bitkinin isə ən azı 20 faizində) olduqda baş vermiş hesab olunur.
-2.4.9. Məhsul təminatına dair sığorta müqavilələrində zəlzələ, torpaq sürüşməsi, yanğın, bitki xəstəliklərinin və zərərvericilərin, xüsusi təhlükəli ziyanvericilərin yayılması və hücumu, habelə üçüncü şəxslərin hərəkətləri risklərinə münasibətdə, ting (şitil) və ağac (kol) təminatına dair sığorta müqavilələrində sığorta təminatı bu Qaydaların 1.6.9-cu yarımbəndinin tələbləri nəzərə alınmaqla, sığorta müqaviləsi qüvvəyə mindiyi vaxtdan başlayır.
+4. limon, portağal, naringi, alça, albalı, ərik, gavalı, gilas, xurma, nar, şaftalı, zeytun və badam bitkilərinin ilk çiçəklənmə dövrünün başlanmasından (ilk çiçəklənmə dövrü - bir ağacda çiçəklərin 5 faizinin açdığı dövrdür);
+5. çay bitkisinin ilk tumurcuqlarının cücərməsindən;
+6. alma, armud və heyva bitkilərində çiçək tumurcuqlarının əmələ gəlməsindən;
+7. çiyələk bitkisinin bığcıqlarının əmələ gəlməsindən;
+8. qoz bitkisinin zoğlarında ilk yarpaqcıqların yaranmasından;
+9. kələm və pomidor bitkilərində bitkinin cücərməsindən və ya şitilin torpağa əkilməsindən.
+2.4.7-1. Məhsul təminatına dair sığorta müqavilələrində leysan riskinə münasibətdə sığorta təminatının başlanğıc vaxtları aşağıdakı kimi müəyyən edilir:[^12]
+1. üzüm və gilas bitkilərində meyvənin yetişməsindən;
+2. pambıq bitkisində qozaların açılmasından.
+2.4.8. Bu Qaydaların 2.4.7-ci yarımbəndinin 1-3-cü, 5-ci və 7-9-cu abzaslarında qeyd olunan fenoloji dövrlər ümumilikdə əkilmiş bitkilərin 90 faizində (hər bir bitkinin isə ən azı 20 faizində) olduqda, 6-cı abzasında qeyd olunan fenoloji dövr isə ağaclardakı tumurcuqların 20 faizi açıldıqda baş vermiş hesab edilir.
+2.4.9. Məhsul təminatına dair sığorta müqavilələrində zəlzələ, torpaq sürüşməsi, normadan artıq yağan qar yağıntıları, vəhşi heyvanların hücumu (bu Qaydaların 2.4.9-1-ci yarımbəndində nəzərdə tutulmuş hal istisna olmaqla), yanğın, bitki xəstəliklərinin və zərərvericilərin, xüsusi təhlükəli ziyanvericilərin yayılması və hücumu, habelə üçüncü şəxslərin hərəkətləri risklərinə münasibətdə, ting (şitil) və ağac (kol) təminatına dair sığorta müqavilələrində sığorta təminatı bu Qaydaların 1.6.9-cu yarımbəndinin tələbləri nəzərə alınmaqla, sığorta müqaviləsi qüvvəyə mindiyi vaxtdan başlayır.[^13]
+2.4.9-1. Qarğıdalı, günəbaxan, çəltik, üzüm, gilas, nar, xurma və çiyələk bitkiləri üzrə məhsul təminatına dair sığorta müqavilələrində vəhşi quşların hücumu riskinə münasibətdə sığorta təminatı məhsulun yetişməsindən sonra başlayır.
 2.4.10. Eyni ərazidə yetişdirilən və ASİS-də ayrı-ayrı qeydiyyata alınmış predmetin hər bir növü üçün ayrılıqda sığorta müqaviləsi bağlanılır.
 2.4.11. EKTİS-də qeydiyyata alınmayan predmetlər üzrə sığorta müqaviləsi bağlanılmır.
 2.4.12. Aşağıdakı hallarda sığorta müqaviləsinin bağlanılıb-bağlanılmaması barədə qərar qəbul etmək üçün riskin qiymətləndirilməsi məqsədilə idarəedici qurum tərəfindən ASİS vasitəsilə müstəqil ekspert təyin edilir:
@@ -400,7 +425,7 @@ QAYDALARI
 3. təminat verilmiş risklər nəticəsində sığortalanmış predmetə zərər dəysə də, müstəqil ekspertin rəyinə əsasən sığortalının əldə edəcəyi məhsulun məbləği sığorta müqaviləsində göstərilən sığorta məbləğindən çox olduqda.
 3. Kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortasına dair xüsusi şərtlər
 3.1. Sığortanın predmeti
-3.1.1. Bu Qaydalara əsasən 1 yaşdan 7 yaşadək südlük inəklər və camışlar sığortanın predmeti hesab olunur.
+3.1.1. Bu Qaydalara əsasən iribuynuzlu mal-qara (südlük istiqaməti üzrə 11-ci gündən 7 yaşa qədər, ətlik istiqaməti üzrə 11-ci gündən 3 yaşa qədər) və xırdabuynuzlu heyvanlar (11-ci gündən 5 yaşa qədər) sığortanın predmeti hesab olunur.[^14]
 3.1.2. Yalnız aşağıdakı tələblərə riayət olunmaqla saxlanılan heyvanlar sığortanın predmeti hesab olunur:
 1. heyvan qapalı yerdə saxlanıldıqda və saxlanıldığı yer Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 30 yanvar tarixli 19 nömrəli Qərarı ilə təsdiq edilmiş “Heyvanların saxlanması, yetişdirilməsi və istifadə olunması Qaydaları”na uyğun olduqda;
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 23 yanvar tarixli 11 nömrəli Qərarı ilə təsdiq edilmiş “Baytarlıq tədbirlərinin təşkili və həyata keçirilməsi Qaydaları”na uyğun heyvana qulluq göstərilməsi və onların yemlənməsi təmin edildikdə;
@@ -414,10 +439,12 @@ QAYDALARI
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 7 mart tarixli 65 nömrəli Qərarı ilə təsdiq edilmiş “Baytarlıq sahəsində profilaktikası, diaqnostikası və ləğvi dövlət büdcəsindən maliyyələşdirilən heyvanların xüsusi təhlükəli xəstəliklərinin siyahısı”na və 2007-ci il 16 aprel tarixli 66 nömrəli Qərarı ilə təsdiq edilmiş “Bir sıra karantin və xüsusi təhlükəli yoluxucu xəstəliklər baş verdikdə, həmin xəstəliklərin ləğv edilməsi zamanı hüquqi və fiziki şəxslərə dəymiş maddi ziyanın əvəzinin ödənilməsi Qaydaları”nda göstərilmiş karantin və xüsusi təhlükəli yoluxucu (ekzotik) xəstəliklərin siyahısına daxil olan xəstəliklər istisna olmaqla digər yoluxucu xəstəliklər;
 2. ilan və ya həşərat sancması;
 3. zəhərli otlar və ya yemlərdən zəhərlənmə;
-4. təbii fəlakətlər (zəlzələ, torpaq sürüşməsi, qasırğa, fırtına və dolu);
+3-1. kimyəvi maddələrin təsirindən zəhərlənmə;[^15]
+4. təbii fəlakətlər (zəlzələ, torpaq sürüşməsi, qasırğa, fırtına, dolu, sel və ya subasma, leysan, ildırım, şaxtavurma (donvurma) və normadan artıq yağan qar yağıntıları);
 5. yanğın;
 6. vəhşi heyvanların hücumu;
 7. üçüncü şəxslərin hərəkətləri.
+3.2.1-1. Bu Qaydaların 3.2.1-ci yarımbəndinin 3-1-ci abzasında nəzərdə tutulmuş kimyəvi maddələrin təsirindən zəhərlənmə riskinə baytarlıq preparatlarından, dezinfeksiya, dezinseksiya və deratizasiya təyinatlı maddələrdən, ektoparazitlərə qarşı (çimizdirilmə, dəri üzərinə istifadə və s.) istifadə olunan kimyəvi dərman vasitələrindən, bitkilərə zərər verən orqanizmlərə qarşı istifadə olunan pestisid və aqrokimyəvi maddələrdən sığortalanmış heyvana dəyən zərərlərə görə təminat verilir.[^16]
 3.2.2. Üçüncü şəxslərin hərəkətlərinə daxil olan oğurluq, soyğunçuluq və quldurluq riskləri üzrə heyvanın sığorta müqaviləsində göstərilən saxlanıldığı yerə aşağıda qeyd olunan yollardan biri ilə daxil olaraq əldə edilməsi nəticəsində dəymiş zərərlərə təminat verilir:
 1. qırmaq, deşmək, yıxmaq, aşırmaq və ya zor tətbiq etməklə;
 2. müxtəlif alət və vasitələrdən istifadə edərək dırmanmaq və ya aşmaqla;
@@ -468,7 +495,7 @@ QAYDALARI
 4. idarəedici qurum və (və ya) müstəqil ekspert tərəfindən heyvanlara baxış keçirildikdən sonra verilmiş tövsiyələrə əməl etməli.
 3.6. Qalıq dəyəri
 3.6.1. Sığorta hadisəsi nəticəsində zərər dəymiş heyvanın dərisinin yararlı olması halında həmin dərinin soyulub-soyulmamasından asılı olmayaraq, hər bir heyvana görə müəyyən edilən sığorta məbləğinin ən azı 0,5 faizi həcmində qalıq dəyəri hesablanır və sığorta ödənişinin məbləğindən çıxılır.
-3.6.2. Sığorta hadisəsi nəticəsində zərər dəymiş heyvanın ətinin yararlı olması halında hər bir heyvana görə müəyyən edilən sığorta məbləğinin ən azı 30 faizi həcmində qalıq dəyəri hesablanır və sığorta ödənişinin məbləğindən çıxılır.
+3.6.2. Sığorta hadisəsi nəticəsində zərər dəymiş heyvanın ətinin yararlı olması halında hər bir heyvana görə müəyyən edilən sığorta məbləğinin ən azı 10 faizi həcmində qalıq dəyəri hesablanır və sığorta ödənişinin məbləğindən çıxılır.[^17]
 3.6.3. Təminat verilən sığorta riskləri nəticəsində dəymiş zərərin minumuma endirilməsi məqsədilə müstəqil ekspert tərəfindən verilmiş rəyə əsasən zərər dəymiş heyvan məcburi kəsimə sövq edilir.
 3.6.4. Təminat verilən sığorta riskləri nəticəsində zərər dəymiş kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanlar müstəqil ekspertin rəyinə əsasən məcburi kəsimə sövq edildikdə bu hal sığorta hadisəsi hesab olunur və bu Qaydaların 3.6.1-ci və 3.6.2-ci yarımbəndləri nəzərə alınmaqla sığorta ödənişi həyata keçirilir.
 4. Akvakultura məhsullarının sığortasına dair xüsusi şərtlər
@@ -496,7 +523,7 @@ QAYDALARI
 4.2. Təminat verilən risklər
 4.2.1. Bu Qaydalara əsasən aşağıdakı risklər nəticəsində sığortalanmış balığın ölümü təminat altına alınır:
 1. kütləvi zəhərlənmə nəticəsində;
-2. təbii fəlakətlər (zəlzələ, torpaq sürüşməsi, qasırğa, fırtına və dolu) nəticəsində;
+2. təbii fəlakətlər (zəlzələ, torpaq sürüşməsi, qasırğa, fırtına, dolu, sel və ya subasma, ildırım və normadan artıq yağan qar yağıntıları) nəticəsində;[^18]
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 7 mart tarixli 65 nömrəli Qərarı ilə təsdiq edilmiş “Baytarlıq sahəsində profilaktikası, diaqnostikası və ləğvi dövlət büdcəsindən maliyyələşdirilən heyvanların xüsusi təhlükəli xəstəliklərinin siyahısı”na daxil olan xəstəliklər istisna olmaqla digər yoluxucu xəstəliklər nəticəsində;
 4. vəhşi heyvanların hücumu nəticəsində;
 5. yanğının birbaşa və ya dolayısilə təsiri nəticəsində;
@@ -604,7 +631,7 @@ Məcmu sığorta ödənişinin qazanılmış məcmu sığorta haqqına nisbəti 
 > 300 | 2,000 | 3,500 | 8,500
 Qeyd. Kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə məcmu sığorta ödənişinin qazanılmış məcmu sığorta haqqına nisbəti (65-76) faiz intervalında olduqda sığorta haqqına güzəşt və əlavələr tətbiq edilmir.
  | “Aqrar sığorta Qaydaları”na 2 nömrəli əlavə
-Kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının sığortası üzrə sığorta tarifləri və onların iqtisadi əsaslandırılması
+Kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının sığortası üzrə sığorta tarifləri və onların iqtisadi əsaslandırılması[^19]
 Tarif dərəcələri əsaslandırılarkən əvvəlcə netto-dərəcələr hesablanır. Netto-dərəcələrin hesablanmasında aşağıdakı məlumatlardan istifadə edilir:
 1) sığorta hadisəsinin baş verməsi ehtimalı (q) - 0,02;
 2) bir sığorta müqaviləsi üzrə sığorta məbləği (So) - 10 000 manat;
@@ -612,21 +639,26 @@ Tarif dərəcələri əsaslandırılarkən əvvəlcə netto-dərəcələr hesabl
 4) bağlanılacaq sığorta müqavilələrinin sayı (n) - 1 000.
 Tn, Tə və Tr ilə müvafiq olaraq netto-dərəcə, onun əsas hissəsi və risk üstəliyi işarə edilərək, netto-dərəcənin əsas hissəsi 100 manat sığorta məbləğinə uyğun olaraq aşağıdakı düsturla hesablanır:
 Tə = 100 x q x Sö/So = 100 x 0,02 x 7 500/10 000 = 1,5 manat
-Risk üstəliyini hesablamaq üçün təminat ehtimalının 0,95 götürüldüyü halda həmin ehtimala uyğun əmsal a = 1,645 olur. Risk üstəliyi aşağıdakı düsturla hesablanır:
-½ |  | ½
-Tr = 1,2 x Tə x a x ((1 - q)/(n x q)) | = | 1,5 x 1,2 x 1,645 x ((1 - 0,02)/(1000 x 0,02)) = | 0,66 manat
+Risk üstəliyini hesablamaq üçün təminat ehtimalının 0,95 götürüldüyü halda, həmin ehtimala uyğun əmsal a = 1,645 olur. Risk üstəliyi aşağıdakı düsturla hesablanır:
+½ | ½
+Tr = 1,2 x Tə x a x ((1 - q)/(n x q))=1,5 x 1,2 x 1,645 x ((1 - 0,02)/(1000 x 0,02)) =0,66 manat
 Tn = Tə + Tr = 1,5 + 0,66 = 2,16 manat
 Tarif dərəcəsinin strukturu: netto-dərəcə - 65%, yüklənmə - 35%, o cümlədən işlərin aparılması xərcləri - 35%.
 Brutto-dərəcə Tb ilə işarə edilməklə aşağıdakı düstura əsasən hesablanır:
 Tb = Tn/(1 - f) = 2,16/(1 - 0,35) = 3,3 manat
-Tarif dərəcələri predmetlərin növlərindən və risklərin kateqoriyalarından asılı olaraq diferensiallaşdırılır. O cümlədən kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının növləri üzrə aqrar sığorta məhsulunun şərtlərində nəzərdə tutulan əmsallar tətbiq olunaraq aşağıdakı intervallarda tarif dərəcələri müəyyən edilir:
+Tarif dərəcələri predmetlərin növlərindən və risklərin kateqoriyalarından asılı olaraq diferensiallaşdırılır. O cümlədən kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının növləri üzrə Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 dekabr tarixli 472 nömrəli Qərarı ilə təsdiq edilmiş “Aqrar Sığorta Fondunun Nizamnaməsi”nin 4.8.1-ci yarımbəndinin 8-ci abzasında nəzərdə tutulmuş dəqiq və düzgün aktuar hesablamaların aparılması və anderraytinqin peşəkar səviyyədə həyata keçirilməsi normalarının tələbləri nəzərə alınmaqla aqrar sığorta məhsulunun şərtlərində qeyd olunan əmsallar tətbiq edilərək aşağıdakı intervallarda tarif dərəcələri müəyyən edilir:
 buğda, arpa, çəltik, dən məqsədilə yetişdirilən qarğıdalı - 0,7%-10%;
-pambıq - 1%-10%;
-şəkər çuğunduru və kartof - 0,5%-10%;
+pambıq, sarımsaq, soğan, zeytun, kələm - 1%-10%;
+yonca, noxud, yaşıl noxud, xurma, yemiş (qovun), pomidor - 1%-15%;
+alça, albalı, alma, armud, gavalı, gilas - 3%-20%;
+şəkər çuğunduru, kartof, soya, nar, darı - 0,5%-10%;
 tütün və çay - 0,3%-10%;
-yemlik qarğıdalı (silos) - 0,3%-5%;
-portağal, limon, naringi, üzüm, fındıq - 0,5%-30%.
-Bitki xəstəliklərinin, zərərvericilərin və xüsusi təhlükəli ziyanvericilərin yayılması riskləri üzrə sığortalanma zamanı yuxarıdakı tarif dərəcələrinə 55 faizədək əlavə nəzərdə tutulur.
+yemlik qarğıdalı (silos), günəbaxan - 0,3%-5%;
+çiyələk, şaftalı - 2%-20%;
+heyva, qoz, qarpız - 2%-15%;
+üzüm, fındıq, badam - 0,5%-20%;
+portağal, limon, naringi, ərik - 0,5%-30%.
+Bitki xəstəlikləri və zərərvericiləri, xüsusi təhlükəli ziyanvericilərin yayılması və hücumu riskləri üzrə sığortalanma zamanı yuxarıdakı tarif dərəcələrinə 55 faizədək, şaxtavurma (donvurma) riski üzrə 40 faizədək əlavə nəzərdə tutulur.
 Kənd təsərrüfatı heyvanları və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə sığorta tarifləri və onların iqtisadi əsaslandırılması
 Tarif dərəcələri əsaslandırılarkən əvvəlcə netto-dərəcələr hesablanır. Netto-dərəcələrin hesablanmasında aşağıdakı məlumatlardan istifadə edilir:
 1) sığorta hadisəsinin baş verməsi ehtimalı (q) - 0,06;
@@ -659,3 +691,68 @@ Tarif dərəcəsinin strukturu: netto-dərəcə - 65%, yüklənmə - 35%, o cüm
 Brutto-dərəcə Tb ilə işarə edilərək aşağıdakı düstura əsasən hesablanır:
 Tb = Tn/(1 - f) = 3,17/(1 - 0,35) = 4,88 manat
 Tarif dərəcələri risk kateqoriyaları üzrə diferensiallaşdırılır. Tarif dərəcələri balıqların növləri və risk kateqoriyaları üzrə aqrar sığorta məhsulunun şərtlərində nəzərdə tutulan əmsallar tətbiq olunaraq 0,3-10% intervallarında müəyyən edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 dekabr 2021-ci il, № 284, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1523)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 1.6.9-cu yarımbəndindən “riskin qiymətləndirilməsi nəticəsində bağlanılan müqavilələrdə” sözləri çıxarılmışdır.
+[^2]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 1.6.10-cu yarımbəndində “və 3-cü” sözləri “, 3-cü və 3-1-ci” sözləri ilə əvəz edilmişdir.
+[^3]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 1.21.1-ci yarımbəndinin 4-cü abzasına “torpaq sürüşməsi” sözlərindən sonra “, sel və ya subasma, leysan, ildırım, şaxtavurma (donvurma), normadan artıq yağan qar yağıntıları” sözləri və 11-ci abzasına “3-cü” sözündən sonra “, 3-1-ci” sözləri əlavə edilmişdir.
+[^4]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.1.1-ci yarımbəndində “və pambıq” sözləri “, pambıq, günəbaxan, soya, yonca, noxud, yaşıl noxud, alça, albalı, alma, armud, çiyələk, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, badam, qoz, soğan, kələm, qarpız, yemiş (qovun), pomidor, sarımsaq və darı” sözləri ilə əvəz edilmişdir.
+[^5]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.1.2-ci yarımbənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.1.2. Sığorta predmeti hesab olunan kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının aşağıdakı hissələrinə sığorta təminatı verilir:
+    1. buğda, arpa, çəltik, dən məqsədilə yetişdirilən qarğıdalı - dən (bu Qaydaların 2.2.3-cü yarımbəndində nəzərdə tutulmuş hallarda gövdə);
+    2. pambıq - lif;
+    3. şəkər çuğunduru - kök;
+    4. kartof - yumru;
+    5. tütün - yarpaq;
+    6. çay - məhsul təminatına dair müqavilələrdə yarpaq, şitil və ya kol təminatına dair müqavilələrdə müvafiq olaraq şitil və ya kol;
+    7. portağal, limon, naringi, üzüm, fındıq - məhsul təminatına dair müqavilələrdə meyvə, ting və ya ağac təminatına dair müqavilələrdə müvafiq olaraq ting və ya ağac;
+    8. yemlik qarğıdalı (silos) - bütün yaşıl hissə.
+[^6]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.2.1-ci yarımbəndinə yeni məzmunda 6-1-6-4-cü və 7-1-ci abzaslar əlavə edilmişdir.
+[^7]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.2.2-ci yarımbəndində “və üzüm” sözləri “, üzüm, tütün, alça, albalı, alma, armud, çiyələk, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, kələm, qarpız, yemiş (qovun) və pomidor” sözləri ilə əvəz edilmişdir.
+[^8]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.2.3-cü yarımbəndində “və arpa” sözləri “, arpa və darı” sözləri ilə əvəz edilmişdir.
+[^9]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.2.4-cü yarımbəndin 7-ci abzasında “və portağal” sözləri “, portağal, tütün, alça, albalı, alma, armud, çiyələk, ərik, gavalı, gilas, heyva, xurma, nar, şaftalı, zeytun, kələm, qarpız, yemiş (qovun) və pomidor” sözləri ilə əvəz edilmişdir və yeni məzmunda 7-1-7-4-cü və 9-1-ci abzaslar əlavə edilmişdir.
+[^10]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.3.1-ci yarımbəndində 3-cü abzas ləğv edilmişdir,12-ci abzasın sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və həmin yarımbəndə yeni məzmunda 13-15-ci abzaslar əlavə edilmişdir.
+[^11]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.4.7-ci və 2.4.8-ci yarımbəndləri yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.4.7. Məhsul təminatına dair sığorta müqavilələrində dolu, fırtına, qasırğa risklərinə münasibətdə sığorta təminatının başlanğıc vaxtları aşağıdakı kimi müəyyən edilir:
+    1. buğda, arpa, qarğıdalı, çəltik, pambıq, kartof, şəkər çuğunduru və tütün bitkilərində bitkinin cücərməsindən;
+    2. üzüm bitkisində tumurcuqların oyanmasından;
+    3. fındıq bitkisində dişi çiçəklərin ətrafını əhatə edən pulcuqlardan ayrılıb saplaqların formalaşdığı və ilk yarpaqcıqların göründüyü vaxtdan;
+    4. limon, portağal, naringi bitkilərinin ilk çiçəklənmə dövrünün başlanmasından (ilk çiçəklənmə dövrü - bir ağacda çiçəklərin 5 faizinin açdığı dövrdür);
+    5. çay bitkisinin ilk tumurcuqlarının cücərməsindən.
+    2.4.8. Bu Qaydaların 2.4.7-ci yarımbəndinin 1-3-cü və 5-ci abzaslarında qeyd olunan fenoloji dövrlər ümumilikdə əkilmiş bitkilərin 90 faizinin (hər bir bitkinin isə ən azı 20 faizində) olduqda baş vermiş hesab olunur.
+[^12]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”na yeni məzmunda 2.4.7-1-ci və 2.4.9-1-ci yarımbəndlər əlavə edilmişdir.
+[^13]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 2.4.9-cu yarımbəndinə “torpaq sürüşməsi,” sözlərindən sonra “normadan artıq yağan qar yağıntıları, vəhşi heyvanların hücumu (bu Qaydaların 2.4.9-1-ci yarımbəndində nəzərdə tutulmuş hal istisna olmaqla),” sözləri əlavə edilmişdir.
+[^14]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 3.1.1-ci yarımbəndində “1 yaşdan 7 yaşadək südlük inək və camışlar” sözləri “iribuynuzlu mal-qara (südlük istiqaməti üzrə 11-ci gündən 7 yaşa qədər, ətlik istiqaməti üzrə 11-ci gündən 3 yaşa qədər) və xırdabuynuzlu heyvanlar (11-ci gündən 5 yaşa qədər)” sözləri ilə əvəz edilmişdir.
+[^15]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 3.2.1-ci yarımbəndinə yeni məzmunda 3-1-ci abzas əlavə edilmişdir və həmin yarımbəndin 4-cü abzasında “və dolu” sözləri “, dolu, sel və ya subasma, leysan, ildırım, şaxtavurma (donvurma) və normadan artıq yağan qar yağıntıları” sözləri ilə əvəz edilmişdir.
+[^16]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”na yeni məzmunda 3.2.1-1-ci yarımbənd əlavə edilmişdir.
+[^17]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 3.6.2-ci yarımbəndində “30” rəqəmləri “10” rəqəmləri ilə əvəz edilmişdir.
+[^18]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”nın 4.2.1-ci yarımbəndinin 2-ci abzasında “və dolu” sözləri “, dolu, sel və ya subasma, ildırım və normadan artıq yağan qar yağıntıları” sözləri ilə əvəz edilmişdir.
+[^19]: 21 dekabr 2021-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta Qaydaları”na 2 nömrəli əlavənin “Kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının sığortası üzrə sığorta tarifləri və onların iqtisadi əsaslandırılması” bölməsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının sığortası üzrə sığorta tarifləri və onların iqtisadi əsaslandırılması
+    Tarif dərəcələri əsaslandırılarkən əvvəlcə netto-dərəcələr hesablanır. Netto-dərəcələrin hesablanmasında aşağıdakı məlumatlardan istifadə edilir:
+    1) sığorta hadisəsinin baş verməsi ehtimalı (q) - 0,02;
+    2) bir sığorta müqaviləsi üzrə sığorta məbləği (So) - 10 000 manat;
+    3) bir sığorta hadisəsi üzrə orta sığorta ödənişi (Sö) - 7 500 manat;
+    4) bağlanılacaq sığorta müqavilələrinin sayı (n) - 1 000.
+    Tn, Tə və Tr ilə müvafiq olaraq netto-dərəcə, onun əsas hissəsi və risk üstəliyi işarə edilərək, netto-dərəcənin əsas hissəsi 100 manat sığorta məbləğinə uyğun olaraq aşağıdakı düsturla hesablanır:
+    Tə = 100 x q x Sö/So = 100 x 0,02 x 7 500/10 000 = 1,5 manat
+    Risk üstəliyini hesablamaq üçün təminat ehtimalının 0,95 götürüldüyü halda həmin ehtimala uyğun əmsal a = 1,645 olur. Risk üstəliyi aşağıdakı düsturla hesablanır:
+    ½ |  | ½
+    Tr = 1,2 x Tə x a x ((1 - q)/(n x q)) | = | 1,5 x 1,2 x 1,645 x ((1 - 0,02)/(1000 x 0,02)) = | 0,66 manat
+    Tn = Tə + Tr = 1,5 + 0,66 = 2,16 manat
+    Tarif dərəcəsinin strukturu: netto-dərəcə - 65%, yüklənmə - 35%, o cümlədən işlərin aparılması xərcləri - 35%.
+    Brutto-dərəcə Tb ilə işarə edilməklə aşağıdakı düstura əsasən hesablanır:
+    Tb = Tn/(1 - f) = 2,16/(1 - 0,35) = 3,3 manat
+    Tarif dərəcələri predmetlərin növlərindən və risklərin kateqoriyalarından asılı olaraq diferensiallaşdırılır. O cümlədən kənd təsərrüfatı bitkiləri və bitkiçilik məhsullarının növləri üzrə aqrar sığorta məhsulunun şərtlərində nəzərdə tutulan əmsallar tətbiq olunaraq aşağıdakı intervallarda tarif dərəcələri müəyyən edilir:
+    buğda, arpa, çəltik, dən məqsədilə yetişdirilən qarğıdalı - 0,7%-10%;
+    pambıq - 1%-10%;
+    şəkər çuğunduru və kartof - 0,5%-10%;
+    tütün və çay - 0,3%-10%;
+    yemlik qarğıdalı (silos) - 0,3%-5%;
+    portağal, limon, naringi, üzüm, fındıq - 0,5%-30%.
+    Bitki xəstəliklərinin, zərərvericilərin və xüsusi təhlükəli ziyanvericilərin yayılması riskləri üzrə sığortalanma zamanı yuxarıdakı tarif dərəcələrinə 55 faizədək əlavə nəzərdə tutulur.
