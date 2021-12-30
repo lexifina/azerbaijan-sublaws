@@ -24,8 +24,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3.8. həmin Əsasnaməyə Əlavə – “15 yaşı tamam olmamış Azərbaycan Respublikasının vətəndaşına fərdi identifikasiya kartının verilməsi (dəyişdirilməsi) haqqında Ərizə-Anket” üzrə:
 3.8.1. 1-ci hissənin birinci abzasına “qanuni nümayəndəsi” sözlərindən sonra “(onun notariat qaydasında təsdiq edilmiş etibarnaməsi əsasında təyin olunmuş şəxs)” sözləri əlavə edilsin;
 3.8.2. 2.1-ci bəndə “qanuni nümayəndəsinin” sözlərindən sonra “(onun notariat qaydasında təsdiq edilmiş etibarnaməsi əsasında təyin olunmuş şəxsin)” sözləri əlavə edilsin;
-3.8.3. 2.2.9-cu yarımbəndə “və ya qəyyumu” sözlərindən sonra “, yaxud qanuni nümayəndənin notariat qaydasında təsdiq edilmiş etibarnaməsi əsasında təyin olunmuş şəxs” sözləri əlavə edilsin.
+3.8.3. 2.2.9-cu yarımbəndə “və ya qəyyumu” sözlərindən sonra “, yaxud qanuni nümayəndənin notariat qaydasında təsdiq edilmiş etibarnaməsi əsasında təyin olunmuş şəxs” sözləri əlavə edilsin.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 mart 2019-cu il
 № 581
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 dekabr 2021-ci il tarixli 1554 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1419)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2021-ci il tarixli 1554 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3 maddə ləğv edilmişdir.

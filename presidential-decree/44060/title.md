@@ -5,8 +5,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. Azərbaycan Respublikası Prezidentinin 2013-cü il 23 oktyabr tarixli 3 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 10, maddə 1148, № 12, maddə 1549; 2015, № 10, maddə 1141; 2016, № 6, maddə 1055, № 10, maddə 1634, № 12, maddə 2078; 2017, № 8, maddə 1521, № 12 (I kitab), maddə 2285; 2018, № 1, maddə 48, № 5, maddə 929, № 8, maddə 1704, № 9, maddə 1833) ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə Əsasnamə”nin 6.1-ci bəndində (hər iki halda) “2020-ci” sözləri “2022-ci” sözləri ilə əvəz edilsin.
 3. “15 yaşı tamam olmamış Azərbaycan Respublikası vətəndaşının fərdi identifikasiya kartı haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə Əsasnamə”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 9 sentyabr tarixli 248 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 9, maddə 1028; 2015, № 10, maddə 1141; 2016, № 8, maddə 1384; 2017, № 3, maddə 376; 2018, № 9, maddə 1834; 2019, № 3, maddə 421) aşağıdakı dəyişikliklər edilsin:
 3.1. 2.1-ci bənddə və 4-cü hissədə “2020-ci” sözləri “2022-ci” sözləri ilə əvəz edilsin;
-3.2. həmin Fərmanla təsdiq edilmiş “15 yaşı tamam olmamış Azərbaycan Respublikası vətəndaşının fərdi identifikasiya kartı haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə Əsasnamə”nin 2.5-ci və 2.6-cı bəndlərində “2020-ci” sözləri “2022-ci” sözləri ilə əvəz edilsin.
+3.2. həmin Fərmanla təsdiq edilmiş “15 yaşı tamam olmamış Azərbaycan Respublikası vətəndaşının fərdi identifikasiya kartı haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə Əsasnamə”nin 2.5-ci və 2.6-cı bəndlərində “2020-ci” sözləri “2022-ci” sözləri ilə əvəz edilsin.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 dekabr 2019-cu il
 № 904
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 dekabr 2021-ci il tarixli 1554 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1419)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2021-ci il tarixli 1554 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3 maddə ləğv edilmişdir.
