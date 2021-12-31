@@ -82,8 +82,10 @@ QAYDASI
 1. 4 fevral 2019-cu il tarixli 513 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 fevral 2019-cu il, № 28, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 2, maddə 212)
 2. 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 sentyabr 2021-ci il, № 202, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 987)
 3. 28 sentyabr 2021-ci il tarixli 1451 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 29 sentyabr 2021-ci il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 991)
+4. 30 dekabr 2021-ci il tarixli 1569 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 dekabr 2021-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1434)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 fevral 2019-cu il tarixli 513 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bənddə “2020-ci və 2021-ci illərin” sözləri “2021-ci ilin” sözləri ilə əvəz edilmişdir və həmin bəndə “etsin” sözündən sonra “və bu məqsədlə 2019-cu il ərzində müvafiq hazırlıq işlərini həyata keçirsin” sözləri əlavə edilmişdir.
 [^2]: 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ortamüddətli xərclər çərçivəsinin hazırlanması Qaydası”nın 4.3.5-ci yarımbəndində “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun” sözləri “dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilmişdir.
 [^3]: 28 sentyabr 2021-ci il tarixli 1451 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ortamüddətli xərclər çərçivəsinin hazırlanması Qaydası”nın 4.17-ci və 4.19-cu bəndlərində “Maliyyə Sabitliyi” sözləri “Azərbaycan Respublikasının İqtisadi” sözləri ilə əvəz edilmişdir.
+    30 dekabr 2021-ci il tarixli 1569 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ortamüddətli xərclər çərçivəsinin hazırlanması Qaydası”nın 4.17-ci bəndindən “xərclənə bilən neft gəlirləri,” sözləri çıxarılmışdır.

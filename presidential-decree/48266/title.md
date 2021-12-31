@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.1. 6.4-cü bənd aşağıdakı redaksiyada verilsin:
 “6.4. dövlət sosial müdafiə fondunun büdcəsi;”;
 4.2. 8.5-ci bənddə “Dövlət Sosial Müdafiə Fondunun” sözləri “dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilsin.
-5. Azərbaycan Respublikası Prezidentinin 2018-ci il 18 dekabr tarixli 411 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 12 (I kitab), maddə 2568; 2019, № 11, maddə 1698) ilə təsdiq edilmiş “Büdcə qaydasına uyğun icmal büdcə xərclərinin yuxarı həddinin hesablanması Qaydası”nın 3.5.3-cü yarımbəndində hər iki halda “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun” sözləri “dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilsin.
+5. Azərbaycan Respublikası Prezidentinin 2018-ci il 18 dekabr tarixli 411 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 12 (I kitab), maddə 2568; 2019, № 11, maddə 1698) ilə təsdiq edilmiş “Büdcə qaydasına uyğun icmal büdcə xərclərinin yuxarı həddinin hesablanması Qaydası”nın 3.5.3-cü yarımbəndində hər iki halda “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun” sözləri “dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilsin.[^1]
 6. Azərbaycan Respublikası Prezidentinin 2020-ci il 30 iyun tarixli 1077 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 6, maddə 718; 2021, № 5, maddə 446; Azərbaycan Respublikası Prezidentinin 2021-ci il 12 iyun tarixli 1357 nömrəli Fərmanı) ilə təsdiq edilmiş “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 6.1. 3.1.2-ci və 3.2.2-ci yarımbəndlərdə “Fondun” sözü “dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilsin;
 6.2. 3.1.3-cü yarımbənddə “Fondun növbəti il üçün” sözləri “növbəti il üçün dövlət sosial müdafiə fondunun” sözləri ilə əvəz edilsin;
@@ -17,3 +17,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 sentyabr 2021-ci il
 № 1447
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 dekabr 2021-ci il tarixli 1569 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 dekabr 2021-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1434)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 dekabr 2021-ci il tarixli 1569 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci bənd ləğv edilmişdir.
