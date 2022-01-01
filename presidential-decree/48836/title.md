@@ -1,0 +1,17 @@
+“Məhkəmə və hüquq mühafizə orqanları işçilərinin dövlət icbari şəxsi sığortası haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 419-VIQD nömrəli Qanununun tətbiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Məhkəmə və hüquq mühafizə orqanları işçilərinin dövlət icbari şəxsi sığortası haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 419-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki:
+1.1. “Məhkəmə və hüquq mühafizə orqanları işçilərinin dövlət icbari şəxsi sığortası haqqında” Azərbaycan Respublikası Qanununun 2.1.2-ci, 2.1.3-cü, 2.1.4-cü, 4-1.2.1-ci, 4-1.2.2-ci, 4-2.1.2-ci, 4-2.1.4-cü, 4-2.2.3-cü, 4-3.2.5-ci, 4 4-cü maddələrində, 5-ci maddəsinin üçüncü hissəsində, 7.1-ci maddəsinin birinci və ikinci cümlələrində, 8-1.1.3-cü, 8-1.2.3-cü, 8-1.4-cü maddələrində, 8-2-ci maddəsinin adında və mətnində (hər iki halda), 9.1-ci və 9.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+1.2. həmin Qanunun 8-1.2.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
+1.3. həmin Qanunun 4-3.2.5-ci, 4-4-cü maddələrində, 5-ci maddəsinin üçüncü hissəsində, 7.1-ci maddəsinin ikinci cümləsində, 8-1.1.3-cü və 8-1.4-cü maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
+1.4. həmin Qanunun 2.1.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi və Azərbaycan Respublikasının Dövlət Gömrük Komitəsi nəzərdə tutulur;
+1.5. həmin Qanunun 2.1.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;
+1.6. həmin Qanunun 4-1.2.1-ci, 4-1.2.2-ci, 4-2.1.2-ci, 4-2.1.4-cü, 4-2.2.3-cü maddələrində, 7.1-ci maddəsinin birinci cümləsində, 8-2-ci maddəsinin adında və mətnində (hər iki halda), 9.1-ci və 9.2-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur;
+1.7. həmin Qanunun 2.1.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu qismində Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur.
+2. Azərbaycan Respublikasının Nazirlər Kabineti “Məhkəmə və hüquq mühafizə orqanları işçilərinin dövlət icbari şəxsi sığortası haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 419-VIQD nömrəli Qanunundan irəli gələn məsələləri həll etsin.
+3. Bu Fərman 2022-ci il yanvarın 1-dən qüvvəyə minir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 29 dekabr 2021-ci il
+№ 1545
