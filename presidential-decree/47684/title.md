@@ -177,7 +177,7 @@ NİZAMNAMƏSİ
 5.4. İdarə qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra İdarənin, onun nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. İdarənin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Prezidentinin qərarı ilə dövlət büdcəsinə köçürülür.
 5.6. İdarə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətləri göstərdiyinə (hüquqi hərəkətləri həyata keçirdiyinə) görə həmin Qanunla müəyyən edilmiş qaydada və məbləğdə dövlət rüsumu, habelə qanunla müəyyən edildiyi hallarda digər ödənişlər tutur.
-5.7. İdarənin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi İdarənin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür.
+5.7. İdarənin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi İdarənin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür. [^1]
 5.8. “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.2-3-cü maddəsinə müvafiq olaraq İdarənin açıq məkanda reklam yayımına görə tutduğu haqqın məbləği dövlət tərəfindən tənzimlənən qiymətlərə (tariflərə) aiddir.
 6. İdarənin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. İdarənin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, Azərbaycan Respublikası Prezidentinin Şuşa rayonunda xüsusi nümayəndəsi, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -189,3 +189,8 @@ NİZAMNAMƏSİ
 7.4. İdarə öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. İdarənin ləğvi və yenidən təşkili
 İdarənin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1405)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.2.10-cu yarımbəndi və 5.7-ci bəndi ləğv edilmişdir.

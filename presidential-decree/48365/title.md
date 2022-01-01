@@ -217,7 +217,7 @@ NİZAMNAMƏSİ
 5.4. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Nazirliyin qərarı ilə dövlət büdcəsinə köçürülür.
 5.6. Agentlik dənizçilik sahəsində xidmətlərə və ya hüquqi hərəkətlərə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada və məbləğdə dövlət rüsumu tutur.
-5.7. Agentliyin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi Agentliyin fəaliyyətinin maliyyələşdirilməsi məqsədilə Agentliyin hesabına köçürülür.
+5.7. Agentliyin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi Agentliyin fəaliyyətinin maliyyələşdirilməsi məqsədilə Agentliyin hesabına köçürülür.[^1]
 5.8. Agentliyin “Dəniz limanları haqqında” Azərbaycan Respublikası Qanununun 15.3-cü maddəsində göstərilən dəniz üzgüçülüyünün təhlükəsizliyi fəaliyyəti ilə bağlı xidmətlərin qiymətləri (tarifləri) tənzimlənən qiymətlərə (tariflərə) aiddir.
 6. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Agentliyin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -229,3 +229,8 @@ NİZAMNAMƏSİ
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1405)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Dəniz və Liman Agentliyinin Nizamnaməsi”nin 3.2.6-cı yarımbəndi və 5.7-ci bəndi ləğv edilmişdir.
