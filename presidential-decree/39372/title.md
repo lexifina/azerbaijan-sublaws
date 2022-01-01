@@ -112,7 +112,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 4.14-3.2. bu Nizamnamənin 4.11-ci bəndində nəzərdə tutulmuş vəzifəni icra edir;[^16]
 4.14-3.3. Şuranın iclaslarının protokollarını tərtib edir və imzalanmaq üçün Şuranın üzvlərinə təqdim edir;
 4.14-3.4. Şuranın qərarlarının layihələrini hazırlayır, baxılmaq və imzalanmaq üçün Şuranın sədrinə təqdim edir;
-4.14-3.5. Şuranın qəbul etdiyi qərarların aidiyyəti üzrə göndərilməsini təmin edir.[^17]
+4.14-3.5. Şuranın qəbul etdiyi qərarların aidiyyəti üzrə göndərilməsini təmin edir. [^17]
 4.15. Şuranın sədri:
 4.15.1. Şuranın işini təşkil edir və onun fəaliyyətinə rəhbərlik edir, habelə özünün və Qurumun icra orqanlarının vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir; [^18]
 4.15.2. Şuranın iclaslarının gündəliyini müəyyənləşdirir, iclaslar çağırır və iclaslara sədrlik edir;
@@ -195,6 +195,8 @@ Qurumun ləğvini və yenidən təşkilini təsisçi həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 14 noyabr 2018-ci il tarixli 341 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 15 noyabr 2018-ci il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2254)
 21 dekabr 2020-ci il tarixli 1213 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 dekabr 2020-ci il, № 226, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, I kitab, maddə 1475)
+19 aprel 2021-ci il tarixli 1316 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 20 aprel 2021-ci il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 321)
+29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1405)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 aprel 2021-ci il tarixli 1316 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin Nümunəvi Nizamnaməsi”nin 1.5-ci bəndinə “adı” sözündən sonra “və “Azərbaycan Respublikasının Dövlət Gerbindən istifadə qaydaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, həmçinin Azərbaycan Respublikasının Dövlət Gerbinin təsviri” sözləri əlavə edilmişdir.
@@ -206,6 +208,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.1.7. müvafiq sahədə elektron xidmətləri “Dövlət orqanlarının və Azərbaycan Respublikasının Prezidenti tərəfindən yaradılan publik hüquqi şəxslərin elektron xidmətlər göstərməsinin təşkili sahəsində bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 23 may tarixli 429 nömrəli Fərmanına uyğun olaraq təşkil etmək;
     3.2.13. Qurumun Nizamnaməsində sahibkarlıq fəaliyyəti ilə məşğul olmaq imkanı nəzərdə tutulduğu halda təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;
 [^6]: 21 dekabr 2020-ci il tarixli 1213 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin Nümunəvi Nizamnaməsi”nin 3.2.6-cı yarımbənddə “Azərbaycan Respublikası Prezidentinin müəyyən etdiyi” sözləri “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən” sözləri ilə əvəz edilmişdir.
+    29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin Nümunəvi Nizamnaməsi”nin 3.2.6-cı yarımbəndi və 5.6-cı bəndi ləğv edilmişdir.
 [^7]: 21 dekabr 2020-ci il tarixli 1213 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin Nümunəvi Nizamnaməsi”nin 4.2-ci bəndə “quruma” sözündən sonra “, o cümlədən publik hüquqi şəxsin özünə” sözləri əlavə edilmişdir.
 [^8]: 21 dekabr 2020-ci il tarixli 1213 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin Nümunəvi Nizamnaməsi”nin 4.3.1-ci yarımbəndə və 4.28-ci bəndə ismin müvafiq hallarında “Baş direktor,” sözlərindən sonra ismin müvafiq hallarında “Baş İcraçı direktor,” sözləri əlavə edilmişdir.
 [^9]: 21 dekabr 2020-ci il tarixli 1213 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin Nümunəvi Nizamnaməsi”nin yeni məzmunda 4.3-1-ci bənd əlavə edilmişdir.
