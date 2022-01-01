@@ -21,6 +21,7 @@ QAYDASI
 1.2. Bu Qayda paylarının (səhmlərinin) 51 və daha artıq faizi birbaşa və ya dolayısı ilə dövlətə məxsus olan bankların, bank olmayan kredit təşkilatlarının və sığorta şirkətlərinin borcalmasına şamil olunmur.
 1.3. Dövlətə məxsus olan hüquqi şəxslərin dövlət zəmanəti ilə borcalması “Dövlət borcu haqqında” Azərbaycan Respublikasının Qanunu və “Azərbaycan Respublikası adından borc alınması və zəmanət verilməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 18 dekabr tarixli 410 nömrəli Fərmanına uyğun olaraq həyata keçirilir.[^1]
 1.4. Mikro, kiçik və orta sahibkarlıq subyektlərinin dəstəklənməsi məqsədilə xarici borcalma bu Qaydaya və “Sahibkarlığın dəstəklənməsi məqsədilə xarici dövlətlərin və beynəlxalq təşkilatların maliyyələşdirdikləri proqramların (layihələrin) əlaqələndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 2 iyul tarixli 768 nömrəli Fərmanına uyğun olaraq həyata keçirilir.[^2]
+1.5. Müqavilə əsasında idarəetməyə verilən və payları (səhmləri) yüz faiz dövlətə məxsus lotereya təşkilatçısı və (və ya) idman mərc oyunları operatoru olan hüquqi şəxsə bu Qaydanın müddəaları idarəetmə müqaviləsi qüvvədə olduğu müddət ərzində şamil edilmir.[^3]
 2. Əsas anlayışlar
 2.0. Bu Qaydada istifadə olunmuş anlayışlar aşağıdakı mənaları ifadə edir:
 2.0.1. dövlətə məxsus olan hüquqi şəxslər dedikdə:
@@ -41,7 +42,7 @@ QAYDASI
 4.2.2. borcalma investisiya layihəsi ilə bağlı həyata keçirildikdə Azərbaycan Respublikası İqtisadiyyat Nazirliyinin müsbət rəyi;
 4.2.3. dövlətə məxsus olan hüquqi şəxsin müraciət olunan il üçün müvafiq qaydada təsdiq edilmiş gəlir və xərclər smetasının ilkin göstəriciləri;
 4.2.4. “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq, son maliyyə ili üçün auditor yoxlamasından keçmiş maliyyə hesabatları və auditor rəyi;
-4.2.5. kredit bürosundan dövlətə məxsus olan hüquqi şəxsə aid kredit hesabatı, həmçinin dövlətə məxsus olan hüquqi şəxsin kredit hesabatında əksini tapmayan digər borcları haqqında məlumat.[^3]
+4.2.5. kredit bürosundan dövlətə məxsus olan hüquqi şəxsə aid kredit hesabatı, həmçinin dövlətə məxsus olan hüquqi şəxsin kredit hesabatında əksini tapmayan digər borcları haqqında məlumat.[^4]
 4.3. Azərbaycan Respublikasının Maliyyə Nazirliyi borcalmaya razılıq verilməsi ilə bağlı dövlətə məxsus olan hüquqi şəxsdən təqdim edilmiş sənədlərə dair izahat və əlavə məlumat tələb edə bilər.
 4.4. Azərbaycan Respublikasının Maliyyə Nazirliyi dövlətə məxsus olan hüquqi şəxs tərəfindən təqdim olunmuş müraciətə və bu Qaydanın 4.2-ci bəndində nəzərdə tutulmuş sənədlərə 30 gündən gec olmayaraq baxır, borcalmaya razılıq verilməsi və ya ondan imtina barədə qərar qəbul edir və bununla bağlı həmin hüquqi şəxsə yazılı məlumat verir. Borcalmaya razılıq verilməsindən imtina edildikdə imtinanın səbəbləri məlumatda göstərilir.
 4.5. Təqdim edilmiş sənədlərdə çatışmazlıqlar aşkar edildikdə, bu barədə dövlətə məxsus olan hüquqi şəxsə sənədlər təqdim edildiyi gündən başlayaraq 3 gündən gec olmayaraq, yazılı məlumat verilir. Çatışmazlıqlar aradan qaldırıldıqdan sonra, bu Qaydanın 4.4-cü bəndinə uyğun baxılaraq, borcalmaya razılıq verilməsi barədə qərar qəbul edilir.
@@ -59,10 +60,12 @@ Dövlətə məxsus olan hüquqi şəxslərin borcalmasına razılıq verilməsi 
 1. 4 oktyabr 2018-ci il tarixli 291 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 oktyabr 2018-ci il, № 223, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 10, maddə 1991)
 2. 16 aprel 2019-cu il tarixli 645 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 17 aprel 2019-cu il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №4, maddə 644)
 3. 30 yanvar 2020-ci il tarixli 916 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 yanvar 2020-ci il, № 20, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 1, maddə 5)
+4. 30 dekabr 2021-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 31 dekabr 2021-ci il, № 286)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 aprel 2019-cu il tarixli 645 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlətə məxsus olan hüquqi şəxslərin daxili və xarici borcalması Qaydası”nın 1.3-cü bəndində “Dövlət zəmanəti ilə alınan kreditlərə dair sazişlərin bağlanması qaydaları haqqında” Azərbaycan Respublikası Prezidentinin 2006-cı il 13 fevral tarixli 368 nömrəli Fərmanına” sözləri “Azərbaycan Respublikası adından borc alınması və zəmanət verilməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 18 dekabr tarixli 410 nömrəli Fərmanına” sözləri ilə əvəz edilmişdir.
 [^2]: 30 yanvar 2020-ci il tarixli 916 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlətə məxsus olan hüquqi şəxslərin daxili və xarici borcalması Qaydası”na yeni məzmunda 1.4-cü bənd əlavə edilmişdir.
-[^3]: 4 oktyabr 2018-ci il tarixli 291 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlətə məxsus olan hüquqi şəxslərin daxili və xarici borcalması Qaydası”nın 4.2.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^3]: 30 dekabr 2021-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlətə məxsus olan hüquqi şəxslərin daxili və xarici borcalması Qaydası”na yeni məzmunda 1.5-ci bənd əlavə edilmişdir.
+[^4]: 4 oktyabr 2018-ci il tarixli 291 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlətə məxsus olan hüquqi şəxslərin daxili və xarici borcalması Qaydası”nın 4.2.5-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.2.5. dövlətə məxsus olan hüquqi şəxsin kredit təşkilatlarına borcları barədə Azərbaycan Respublikası Maliyyə Bazarlarına Nəzarət Palatasının mərkəzləşdirilmiş kredit reyestrindən çıxarış və ya kredit bürosundan müvafiq kredit tarixçəsindən kredit hesabatı, həmçinin digər borcları haqqında məlumat.
