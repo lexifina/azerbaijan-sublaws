@@ -1,7 +1,7 @@
 Azərbaycan Respublikasının daxilində təbii qaz təchizatının təşkil edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, daxili bazarda təbii qazın alqı-satqı əməliyyatlarının optimallaşdırılması, səmərəliliyinin artırılması və bunlarla bağlı mərkəzləşdirilmiş idarəetmənin təmin edilməsi məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikasında daxili bazarda təbii qazın 2021-ci il 1 yanvar tarixdən etibarən qaz istehsalçılarından satın alınması, onun nəqlinın, ölkədaxili paylayıcı və istehlakçılara satışının təşkil olunması Azərbaycan Respublikasının Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinə (bundan sonra – “Azərkontrakt” ASC) həvalə edilsin.
+1. Azərbaycan Respublikasında daxili bazarda təbii qazın 2021-ci il 1 yanvar tarixdən etibarən qaz istehsalçılarından satın alınması, onun nəqlinın, ölkədaxili paylayıcı və istehlakçılara satışının təşkil olunması Azərbaycan Respublikasının Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinə (bundan sonra – “Azərkontrakt” ASC) həvalə edilsin. Müəyyən edilsin ki, bu fəaliyyət üzrə “Azərkontrakt” ASC-nin illik dövriyyəsinin 0,5 faizinədək məbləğdə vəsait onun idarəetmə xərclərinə, o cümlədən maddi-texniki bazasının təkmilləşdirilməsinə, işçilərin əməyinin ödənilməsinə və digər formada maddi həvəsləndirilməsi məqsədlərinə, habelə ölkədə qaz təchizatı ilə əlaqəli proqnoz xarakterli tədqiqatların aparılmasına və müvafiq təkliflərin hazırlanmasına yönəldilir.[^1]
 2. Bu Qərarın 1-ci hissəsində qeyd olunmuş məqsədlər üçün Azərbaycan Respublikasının Dövlət Neft Şirkəti (bundan sonra – SOCAR):
 2.1. SOCAR və onun strukturuna daxil olan qurumlar (“Azneft” İstehsalat Birliyi) tərəfindən hasil edilən əmtəəlik qazın, hər il üçün təsdiq olunan Yanacaq-Enerji Balansına uyğun olaraq ixrac üçün nəzərdə tutulan qaz həcmləri istisna olmaqla, müvafiq alqı-satqı müqavilələri əsasında “Azərkontrakt” ASC-yə satılmasını təmin etsin;
 2.2. SOCAR və onun strukturuna daxil olan qurumlar tərəfindən Azərbaycan Respublikasının daxilində fəaliyyət göstərən qaz hasilatçıları (müvafiq hasilatın pay bölgüsü haqqında və bu qəbildən olan digər sazişlərə əsasən fəaliyyət göstərən birgə müəssisələr, əməliyyat şirkətləri və podratçılar) ilə alıcı qismində tərəf olduqları qaz təchizatına dair müqavilələr üzrə hüquq və öhdəliklərin həmin müqavilələrin şərtlərinə və tətbiq olunan qanunvericiliyə uyğun olaraq “Azərkontrakt” ASC-yə ötürülməsini təmin etsin;
@@ -17,3 +17,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 28 dekabr 2020-ci il
 № 513
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 dekabr 2021-ci il tarixli 414 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 dekabr 2021-ci il, № 284)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 dekabr 2021-ci il tarixli 414 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
