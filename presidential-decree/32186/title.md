@@ -295,7 +295,9 @@ Bakı şəhəri, 15 fevral 2016-cı il
 86. 13 iyul 2021-ci il tarixli 1390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 724)
 87. 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 728)
 88. 23 iyul 2021-ci il tarixli 1407 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 25 iyul 2021-ci il, № 152, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 741)
-89. 7 oktyabr 2021-ci il tarixli 1457 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 oktyabr 2021-ci il, № 216)
+89. 7 oktyabr 2021-ci il tarixli 1457 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 oktyabr 2021-ci il, № 216, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, №10, maddə 1101)
+90. 29 dekabr 2021-ci il tarixli 1542 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 31 dekabr 2021-ci il, № 286)
+91. 30 dekabr 2021-ci il tarixli 1558 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 31 dekabr 2021-ci il, № 286)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 fevral 2017-ci il tarixli 1232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3.2-ci yarımbəndində “qüvvədə olan” sözləri “Azərbaycan Respublikasının Vergi Məcəlləsi istisna olmaqla, qüvvədə olan digər” sözləri ilə əvəz edilmişdir.
@@ -323,6 +325,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     6 iyul 2018-ci il tarixli 179 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-1-ci bənddən “40.0.3,” sözləri çıxarılmışdır.
     14 iyun 2019-cu il tarixli 743 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-1-ci bənddən “, 462” rəqəmləri çıxarılmışdır.
     21 avqust 2019-cu il tarixli 813 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-1-ci bənddən “471,” rəqəmləri çıxarılmışdır.
+    30 dekabr 2021-ci il tarixli 1558 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-1-ci bənddən “429.0.2,” rəqəmləri çıxarılmışdır.
 [^4]: 21 avqust 2019-cu il tarixli 813 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-1-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 4.1-2-ci bənd əlavə edilmişdir.
 [^5]: 4 oktyabr 2016-cı il tarixli 1055 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.3-cü bənddən “189.2,” rəqəmləri çıxarılmışdır.
     11 iyul 2017-ci il tarixli 1504 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.3-cü bənddə “290.1.9-cu” sözlərindən sonra “, 307.4-cü” sözləri əlavə edilmişdir.
@@ -492,6 +495,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     5.43. həmin Məcəllənin 414 – 427, 428.8, 428.9, 429 və 548-ci maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi baxır;
     1 iyun 2016-cı il tarixli 929 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.43-cü bəndində “438” rəqəmləri “438.1” rəqəmləri ilə əvəz edilmişdir.
     13 iyul 2021-ci il tarixli 1390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.43-cü bənddən “440,” rəqəmləri çıxarılmışdır.
+    30 dekabr 2021-ci il tarixli 1558 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.43-cü bənddən “428.9, 429,” rəqəmləri çıxarılmışdır.
 [^89]: 21 noyabr 2017-ci il tarixli 1688 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.44-cü bənddə “və 544.2-ci” sözləri “, 544.2 və 602-1-ci (Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən törədilən inzibati xətalar istisna olmaqla)” sözləri ilə əvəz edilmişdir.
     22 may 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.44-cü bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
