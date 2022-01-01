@@ -2599,6 +2599,8 @@ bilavasitə metallurgiya və kimya istehsalatlarında, sexlərində və istehsal
 Qeyd. Əgər siyahıya fəhlə peşələri ümumi ad altında daxil edilibsə, məsələn: boruların soyuq halda prokatı üzrə yaymaçı poladəridən, quyuların əl ilə qazılması qazmaçısı və s., onda 18 yaşına çatmamış şəxslərin əməyinin tətbiqinin qadağan edilməsi həmin peşələrin əlaltılarına, köməkçilərinə və böyük fəhlələrinə şamil edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 noyabr 2020-ci il, № 249, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1401)
+2. 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 may 2021-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 424)
+3. 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 sentyabr 2021-ci il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1069)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin adında və “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin adında “Səhiyyə” sözü “Tibb müəssisələri” sözləri ilə əvəz edilmişdir.
