@@ -7610,7 +7610,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 156 | Orta və kiçik tibbi heyət | 6
  | Tibb, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri[^7]
 157 | Barokameralarda və kessonlarda işləyən həkim, orta tibbi heyət | 12
-158 | Müalicəvi barokameralarda bilavasitə işləyən mühəndis-texniki işçilər.. | 12
+158 | Müalicəvi barokameralarda bilavasitə işləyən mühəndis-texniki işçilər | 12
 159 | Qapalı zöhrəvi stasionarların həkimi, orta tibbi heyəti | 12
 160 | Dəri-zöhrəvi müəssisə, şöbə, palata və kabinetlərin kiçik tibbi heyəti | 6
 161 | Stasionarların cərrahiyyə şöbələrinin və palatalarının bütün profillər üzrə həkimi, orta və kiçik tibbi heyəti | 6
@@ -7620,7 +7620,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 165 | Həkim-anestezioloq-reanimatoloq, anestezist tibb bacısı, eləcə də anesteziologiya-reanimasiya bölmələrinin (qrupların), reanimasiya və intensiv terapiya üçün palataların həkimi, orta tibbi heyəti (həkim- laborant, böyük tibb bacısı və laborantdan başqa) | 12
 166 | Anesteziologiya-reanimasiya şöbəsinin (qruplarının), reanimasiya və intensiv terapiya üçün palataların həkim laborantı, böyük tibb bacısı və laborant | 6
 167 | Həkim - sahə terapevti, həkim-pediator, həkim-onkoloq, həkim nevropatoloq, stasionarın həkim-mama-ginekoloqu; sağlamlıq məntəqəsinin və tibb məntəqəsinin həkimi (stomatoloq və diş həkimlərindən başqa), sex həkim sahəsinin həkim sahə terapevti; yeniyetmə həkim-terapevti, antirabik peyvənd kabinetlərinin həkimi; həkim-bölmələrin, şöbələrin, laboratoriyaların, kabinetlərin, sakitlik sahələrinin müdiri; sahə və rayon (kənd rayonunun) xəstəxanasının, kənd yerlərinin ambulatoriyalarının həkim-terapevti, həmçinin kənd yerlərinə aid olan rayon mərkəzlərində və yaşayış məntəqələrində yerləşən hospitalın, lazaretin, tibbi sanitar batalyonunun, tibbi sanitar tağımının həkimi | 6
-168 | Səhiyyə, maarif, sosial təminat müəssisələrinin və istirahət evlərinin həkimi | 6
+168 | Tibb, maarif, sosial təminat müəssisələrinin və istirahət evlərinin həkimi | 6
 169 | Stasionar doğum evində, doğum şöbəsində (palatalarda) işləyən mama, tibb məntəqəsinin, lazaretin, feldşer-mama məntəqəsinin maması; feldşer-mama məntəqəsinin feldşeri; müstəqil sahədə işləyən və feldşer məntəqəsinin feldşer funksiyalarını yerinə yetirən hərbi hissənin feldşeri | 6
 170 | Neft çıxarılmasının süni adalarındakı ambulatoriyalarda və sağlamlıq bölmələrində həkim, orta və kiçik tibbi heyət | 6
 171 | Tibb və sosial təminat müəssisələrinin uşaq stasionarlarının (şöbələrin, palataların və qrupların) orta və kiçik tibbi heyəti, körpələr evlərinin və körpələr evi-uşaq bağçalarının qrup tibb heyəti | 6
@@ -8131,6 +8131,8 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 4. 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 iyul 2019-cu il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 7, maddə 1333)
 5. 26 oktyabr 2020-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1310)
 6. 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 noyabr 2020-ci il, № 249, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1401)
+7. 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 may 2021-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 424)
+8. 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1198)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 17-ci bəndində “abonenti” sözü “abunəçisi” sözü ilə, “abonent” sözü “abunəçi” sözü ilə, 18-ci bənddə isə “abonentlərə” sözü “abunəçilərə” sözü ilə əvəz edilmişdir.
