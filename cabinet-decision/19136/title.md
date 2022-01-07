@@ -187,8 +187,8 @@ Nəqliyyat vasitəsinin icazə verilən ümumi kütləsi (çəkisi) 2 nömrəli 
 2 nömrəli cədvəl
 1. Yük avtomobilləri
 ikioxlu avtomobil üçün | 18 t
-üçoxlu avtomobil üçün | 24 t
-aparıcı oxa malik olan üçoxlu, hava və ya ona ekvivalent asqı ilə təchiz olunmuş iki cüt təkərdən ibarət olan avtomobil üçün | 25 t
+üçoxlu avtomobil üçün | 25 t
+aparıcı oxa malik olan üçoxlu, hava və ya ona ekvivalent asqı ilə təchiz olunmuş iki cüt təkərdən ibarət olan avtomobil üçün | 26 t[^13]
 dördoxlu, iki oxu aparıcı olan, hər biri iki cüt təkərdən ibarət olan hava və ya ona ekvivalent asqıya malik olan avtomobil | 32 t
 2. Kombinə edilmiş nəqliyyat vasitəsinin bir hissəsini təşkil edən nəqliyyat vasitələri
 ikioxlu qoşqu üçün | 18 t
@@ -197,9 +197,10 @@ ikioxlu qoşqu üçün | 18 t
 3.1. Yəhərli avtoqatarlar üçün:
 ikioxlu dartıcı ikioxlu yarımqoşqu ilə yarımqoşqunun oxları arasında məsafəsi 1,3 və ya daha çox, lakin 1,8 m-dən çox olmayan | 36 t
 ikioxlu dartıcı ikioxlu yarımqoşqu ilə yarımqoşqunun oxları arasında məsafəsi 1,8-dən çox olduqda | 38 t
-ikioxlu dartıcı üçoxlu yarımqoşqu ilə | 38 t
-üçoxlu dartıcı ikioxlu yanmqoşqu ilə | 38 t
-üçoxlu dartıcı üçoxlu yanmqoşqu ilə | 38 t
+ikioxlu dartıcı üçoxlu yarımqoşqu ilə | 40 t
+üçoxlu dartıcı ikioxlu yanmqoşqu ilə | 40 t
+üçoxlu dartıcı üçoxlu yanmqoşqu ilə | 40 t[^14]
+üçoxlu dartıcı ikioxlu və ya üçoxlu yarımqoşqu ilə uzunluğu 12,192 m, eni 2,438 m, hündürlüyü 2,438 m və ya 2,591 m, yaxud 2,896 m olan konteynerin (40 futluq konteyner) daşınması zamanı | 44 t[^15]
 3.2. Qoşqulu avtoqatarlar üçün:
 ikioxlu yük avtomobili ikioxlu qoşqu ilə | 36 t
 ikioxlu yük avtomobili üçoxlu qoşqu ilə | 42 t
@@ -212,41 +213,46 @@ ikioxlu üçün | 18 t
 üçoxlu şarnirlə birləşdirilmiş üçün | 28 t
 dördoxlu şarnirlə birləşdirilmiş üçün | 28 t
 4. NƏQLİYYAT VASİTƏSİNİN OXUNA DÜŞƏN YÜKÜN İCAZƏ VERİLƏN KÜTLƏSİ (ÇƏKİSİ)
-4.1. Nəqliyyat vasitəsinin oxuna düşən yükün icazə verilən kütləsi (çəkisi) 3 nömrəli cədvəllə müəyyən edilmiş hədləri aşmamalıdır:
-3 nömrəli cədvəl
-1. İkioxlu nəqliyyat vasitələrində bir ox üçün
-aparan | 10 t
-aparılan | 10 t
-Cütlənmiş oxlar, ikimeyilli (bir oxun hər tərəfində iki təkər olduqda) təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
-0,5 m-dən 1 m-ə qədər | 12 t
-1 m-dən 1,3 m-ə qədər | 14 t
-1,3 m-dən 1,8 m-ə qədər | 16 t
-1,8 m-ə bərabər və ya çox | 18 t
+4.1. Nəqliyyat vasitəsinin oxuna düşən yükün icazə verilən kütləsi (çəkisi) 3 nömrəli cədvəl ilə müəyyən edilmiş hədləri aşmamalıdır:[^16]
+ |  | 3 nömrəli cədvəl
+Oxun növü və oxlar arasındakı məsafə | 10 ton hesabi yükə hesablanmış yüngülləşdirilmiş və keçid tipli yol geyimlərində | 11,5 ton hesabi yükə hesablanmış əsaslı tip yol geyimlərində
+İkioxlu nəqliyyat vasitələrində bir ox üçün
+Aparan | 10 t | 11,5 t
+Aparılan | 10 t | 11,5 t
+Cütlənmiş oxlar, ikimeyilli (bir oxun hər tərəfində iki təkər olduqda) təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası aşağıdakı məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
+0,5 m-dən 1 m-ə qədər | 12 t | 12,5 t
+1 m-dən 1,3 m-ə qədər | 14 t | 16 t
+1,3 m-dən 1,8 m-ə qədər | 16 t | 18 t
+1,8 m-ə bərabər və ya çox | 18 t | 20 t
 Cütlənmiş oxlar, birmeyilli (bir oxun hər tərəfində bir təkər olduqda) təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası aşağıdakı məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
-0,5 m-dən 1 m-ə qədər | 11 t
-1 m-dən 1,3 m-ə qədər | 13 t
-1,3 m-dən 1,8 m-ə qədər | 15 t
-1,8 m-ə bərabər və ya çox | 17 t
-Üçoxlu oxlar, ikimeyilli təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası aşağıdakı göstəriciləri aşmamalıdır:
-0,5 m-dən 1 m-ə qədər | 16,5 t
-1 m-dən 1,3 m-ə qədər | 19,5 t
-1,3 m-dən 1,8 m-ə qədər | 22,5 t
-1,8 m-ə bərabər və ya çox | 25,5 t
-Üçoxlu oxlar, birmeyilli təkərlərə malik qoşqular və ya yarımqoşqular üçün oxlararası məsafə:
-0,5 m-dən 1 m-ə qədər | 15 t
-1 m-dən 1,3 m-ə qədər | 18,3 t
-1,3 m-dən 1,8 m-ə qədər | 21 t
-1,8 m-ə bərabər və ya çox | 24 t
-İkimeyilli təkərləri olan yük avtomobili və ya avtobusun cütlənmiş aparıcı ox kütlələrinin cəmi aşağıda göstərildiyindən çox olmamalıdır:
-0,5 m-dən 1 m-ə qədər | 12 t
-1 m-dən 1,3 m-ə qədər | 14 t
-1,3 m-dən 1,8 m-ə qədər | 16 t
-1,8 m-ə bərabər və ya çox | 18 t
-və eləcə də hava asqısı və ya ekvivalenti ilə bərkidiləndə | 19 t
-Birmeyilli təkərləri olan yük avtomobili və ya avtobusun cütlənmiş aparıcı oxları üçün ox kütlələrinin cəmi aşağıda göstərildiyindən çox olmamalıdır:
-0,5 m-dən 1 m-ə qədər | 11 t
-1 m-dən 1,3 m-ə qədər | 13 t
-1,3 m-dən 1,8 m-ə qədər | 15 t
+0,5 m-dən 1 m-ə qədər | 11 t | 11,5 t
+1 m-dən 1,3 m-ə qədər | 13 t | 14 t
+1,3 m-dən 1,8 m-ə qədər | 15 t | 17 t
+1,8 m-ə bərabər və ya çox | 17 t | 18 t
+Üçoxlu oxlar, ikimeyilli təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası aşağıdakı məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
+0,5 m-dən 1 m-ə qədər | 16,5 t | 18 t
+1 m-dən 1,3 m-ə qədər | 19,5 t | 21 t
+1,3 m-dən 1,8 m-ə qədər | 22,5 t | 24 t
+1,8 m-ə bərabər və ya çox | 25,5 t | 26 t
+Üçoxlu oxlar, birmeyilli təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası aşağıdakı məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
+0,5 m-dən 1 m-ə qədər | 15 t | 17 t
+1 m-dən 1,3 m-ə qədər | 18,3 t | 20 t
+1,3 m-dən 1,8 m-ə qədər | 21 t | 23,5 t
+1,8 m-ə bərabər və ya çox | 24 t | 25 t
+İkimeyilli təkərləri olan yük avtomobili və ya avtobusun cütlənmiş aparıcı ox kütlələrinin cəmi aşağıdakı məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
+0,5 m-dən 1 m-ə qədər | 12 t | 14 t
+1 m-dən 1,3 m-ə qədər | 14 t | 16 t
+1,3 m-dən 1,8 m-ə qədər, eləcə də hava asqısı və ya ekvivalenti ilə bərkidiləndə | 16 t | 18 t
+17 t | 19 t
+1,8 m-ə bərabər və ya çox, eləcə də hava asqısı və ya ekvivalenti ilə bərkidiləndə | 18 t | 20 t
+19 t | 20 t
+Birmeyilli təkərləri olan yük avtomobili və ya avtobusun cütlənmiş aparıcı oxları üçün ox kütlələrinin cəmi aşağıdakı məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
+0,5 m-dən 1 m-ə qədər | 11 t | 12 t
+1 m-dən 1,3 m-ə qədər | 13 t | 14 t
+1,3 m-dən 1,8 m-ə qədər, eləcə də hava asqısı və ya ekvivalenti ilə bərkidiləndə | 15 t | 17 t
+16 t | 18 t
+1,8 m-ə bərabər və ya çox, eləcə də hava asqısı və ya ekvivalenti ilə bərkidiləndə | 17 t | 18 t
+18 t | 18 t
 4.2. Avtomobilin və ya kombinə edilmiş nəqliyyat vasitəsinin aparıcı oxu və ya oxları üzərinə düşən ağırlıq avtomobilin və ya kombinə edilmiş nəqliyyat vasitələrinin ümumi kütləsinin 25 faizindən az olmamalıdır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 aprel 2014-cü il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 04, maddə 454)
@@ -254,6 +260,7 @@ Birmeyilli təkərləri olan yük avtomobili və ya avtobusun cütlənmiş apar�
 3. 26 yanvar 2017-ci il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 yanvar 2017-ci il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 1, maddə 129)
 4. 23 yanvar 2018-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 25 yanvar 2018-ci il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 1, maddə 139)
 5. 21 yanvar 2019-cu il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 161)
+6. 28 dekabr 2021-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 yanvar 2022-ci il, № 2)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2019-cu il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ümumi istifadədə olan avtomobil yolları ilə iriqabaritli və ağırçəkili nəqliyyat vasitələrinin hərəkət etməsi və onların hərəkətinə xüsusi icazənin verilməsi Qaydası”nın 1.9-cu bəndin ikinci cümləsində hər iki halda, 2.1-ci, 3.1-ci, 3.3-cü, 3.4-cü, 3.9-cu, 3.13-cü bəndlərdə, 3.18-ci və 3.20-ci bəndlərin birinci cümlələrində ismin müvafiq hallarında “Nəqliyyat Nazirliyi” sözləri ismin müvafiq hallarında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi” sözləri ilə əvəz edilmişdir.
@@ -278,3 +285,43 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^10]: 21 yanvar 2019-cu il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 3 nömrəli əlavədə ismin müvafiq hallarında “Nəqliyyat Nazirliyi” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^11]: 21 yanvar 2019-cu il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 4 nömrəli əlavədə ismin müvafiq hallarında “Nəqliyyat Nazirliyi” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^12]: 21 yanvar 2019-cu il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ümumi istifadədə olan avtomobil yolları ilə hərəkət edən avtonəqliyyat vasitələrinin icazə verilən qabarit və çəki parametrləri”nin 1.3-cü bəndində “Nəqliyyat” sözü “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
+[^13]: 28 dekabr 2021-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ümumi istifadədə olan avtomobil yolları ilə hərəkət edən avtonəqliyyat vasitələrinin icazə verilən qabarit və çəki parametrləri”ndə 3-cü hissənin 2 nömrəli cədvəli üzrə 1-ci hissənin ikinci abzasında “24” rəqəmləri “25” rəqəmləri ilə və üçüncü abzasında “25” rəqəmləri “26” rəqəmləri ilə əvəz edilmişdir.
+[^14]: 28 dekabr 2021-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ümumi istifadədə olan avtomobil yolları ilə hərəkət edən avtonəqliyyat vasitələrinin icazə verilən qabarit və çəki parametrləri”ndə 3-cü hissənin 2 nömrəli cədvəli üzrə 3.1-ci bəndin üçüncü, dördüncü və beşinci abzaslarında “38” rəqəmləri müvafiq olaraq “40” rəqəmləri ilə əvəz edilmişdir.
+[^15]: 28 dekabr 2021-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ümumi istifadədə olan avtomobil yolları ilə hərəkət edən avtonəqliyyat vasitələrinin icazə verilən qabarit və çəki parametrləri”ndə 3-cü hissənin 2 nömrəli cədvəli üzrə 3.1-ci bəndə yeni məzmunda altıncı abzas əlavə edilmişdir.
+[^16]: 28 dekabr 2021-ci il tarixli 415 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ümumi istifadədə olan avtomobil yolları ilə hərəkət edən avtonəqliyyat vasitələrinin icazə verilən qabarit və çəki parametrləri”ndə 4.1-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    4.1. Nəqliyyat vasitəsinin oxuna düşən yükün icazə verilən kütləsi (çəkisi) 3 nömrəli cədvəllə müəyyən edilmiş hədləri aşmamalıdır:
+    3 nömrəli cədvəl
+    1. İkioxlu nəqliyyat vasitələrində bir ox üçün
+    aparan | 10 t
+    aparılan | 10 t
+    Cütlənmiş oxlar, ikimeyilli (bir oxun hər tərəfində iki təkər olduqda) təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
+    0,5 m-dən 1 m-ə qədər | 12 t
+    1 m-dən 1,3 m-ə qədər | 14 t
+    1,3 m-dən 1,8 m-ə qədər | 16 t
+    1,8 m-ə bərabər və ya çox | 18 t
+    Cütlənmiş oxlar, birmeyilli (bir oxun hər tərəfində bir təkər olduqda) təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası aşağıdakı məsafələrə uyğun olaraq aşağıdakı göstəriciləri aşmamalıdır:
+    0,5 m-dən 1 m-ə qədər | 11 t
+    1 m-dən 1,3 m-ə qədər | 13 t
+    1,3 m-dən 1,8 m-ə qədər | 15 t
+    1,8 m-ə bərabər və ya çox | 17 t
+    Üçoxlu oxlar, ikimeyilli təkərlərə malik qoşqular və ya yarımqoşqular üçün ox kütlələrinin cəmi oxlararası aşağıdakı göstəriciləri aşmamalıdır:
+    0,5 m-dən 1 m-ə qədər | 16,5 t
+    1 m-dən 1,3 m-ə qədər | 19,5 t
+    1,3 m-dən 1,8 m-ə qədər | 22,5 t
+    1,8 m-ə bərabər və ya çox | 25,5 t
+    Üçoxlu oxlar, birmeyilli təkərlərə malik qoşqular və ya yarımqoşqular üçün oxlararası məsafə:
+    0,5 m-dən 1 m-ə qədər | 15 t
+    1 m-dən 1,3 m-ə qədər | 18,3 t
+    1,3 m-dən 1,8 m-ə qədər | 21 t
+    1,8 m-ə bərabər və ya çox | 24 t
+    İkimeyilli təkərləri olan yük avtomobili və ya avtobusun cütlənmiş aparıcı ox kütlələrinin cəmi aşağıda göstərildiyindən çox olmamalıdır:
+    0,5 m-dən 1 m-ə qədər | 12 t
+    1 m-dən 1,3 m-ə qədər | 14 t
+    1,3 m-dən 1,8 m-ə qədər | 16 t
+    1,8 m-ə bərabər və ya çox | 18 t
+    və eləcə də hava asqısı və ya ekvivalenti ilə bərkidiləndə | 19 t
+    Birmeyilli təkərləri olan yük avtomobili və ya avtobusun cütlənmiş aparıcı oxları üçün ox kütlələrinin cəmi aşağıda göstərildiyindən çox olmamalıdır:
+    0,5 m-dən 1 m-ə qədər | 11 t
+    1 m-dən 1,3 m-ə qədər | 13 t
+    1,3 m-dən 1,8 m-ə qədər | 15 t
