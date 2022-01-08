@@ -23,3 +23,9 @@ Azərbaycan Tibb Universitetinin Tədris-Cərrahiyyə Klinikası | qaraciyər, b
 “Dünya Göz Azərbaycan” MMC | gözün buynuz qişası
 Bakı Sağlamlıq Mərkəzi | qaraciyər, ağciyər, böyrəklər
 Baku Medical Plaza | ağciyər
+Bona Dea Beynəlxalq Xəstəxanası | ürək, böyrəklər, qaraciyər, mədəaltı vəzi, nazik bağırsağın bir hissəsi, gözün buynuz qişası[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 yanvar 2022-ci il tarixli 3 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 yanvar 2022-ci il, № 3, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 55)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 yanvar 2022-ci il tarixli 3 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Donor orqanların transplantasiyasını həyata keçirən ixtisaslaşdırılmış tibb müəssisələrinin Siyahısı”na yeni məzmunda on dördüncü sətir əlavə edilmişdir.
