@@ -5,7 +5,7 @@ Bakı şəhəri 15 may 2012-ci il
 “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketi və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 14.4-cü bəndinin icrasının təmin edilməsi məqsədilə Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Əmək statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
+1. Əmək statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:[^1]
 1.1. “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketi (əlavə olunur);
 1.2. “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən üç gün keçənədək Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
@@ -16,7 +16,7 @@ QƏRARA ALIR:
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə edilsin.
 Sədr Arif Vəliyev
  |  | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 26/6 15 may 2012-ci il Sədr _______________ A.Vəliyev
-RƏSMİ STATİSTİKA MÜŞAHİDƏSİ ƏHALİNİN İQTİSADİ FƏALLIĞINA DAİR SEÇMƏ STATİSTİK MÜAYİNƏNİN SORĞU ANKETİ / “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müayinə forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir. [^1] Yaşadığınız ünvan:____________________________________________________________________________ (Muxtar respublika, rayon, şəhər) Şəhər, qəsəbə, kənd ərazi dairəsinin adı _________________________________________________________ Yaşayış məntəqəsinin adı __________________________________________________________________ Prospekt, küçə _______________________________________________________________________________ Evin №-si ______mənzilin №-si _____telefon № si _____________________ Ev sahibinin adı və soyadı _____________________________________________________________________ Respondent № 1______________________________________________________________________________ Respondent № 2______________________________________________________________________________ Respondent № 3______________________________________________________________________________ Respondent № 4______________________________________________________________________________ Respondent № 5______________________________________________________________________________ (Respondentin adı, soyadı, atasının adı)
+RƏSMİ STATİSTİKA MÜŞAHİDƏSİ ƏHALİNİN İQTİSADİ FƏALLIĞINA DAİR SEÇMƏ STATİSTİK MÜAYİNƏNİN SORĞU ANKETİ / “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müayinə forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir. [^2] Yaşadığınız ünvan:____________________________________________________________________________ (Muxtar respublika, rayon, şəhər) Şəhər, qəsəbə, kənd ərazi dairəsinin adı _________________________________________________________ Yaşayış məntəqəsinin adı __________________________________________________________________ Prospekt, küçə _______________________________________________________________________________ Evin №-si ______mənzilin №-si _____telefon № si _____________________ Ev sahibinin adı və soyadı _____________________________________________________________________ Respondent № 1______________________________________________________________________________ Respondent № 2______________________________________________________________________________ Respondent № 3______________________________________________________________________________ Respondent № 4______________________________________________________________________________ Respondent № 5______________________________________________________________________________ (Respondentin adı, soyadı, atasının adı)
 15 və yuxarı yaşlı şəxslər üçün doldurulur. |  | Sorğu anketinin kodu - 03102410
 ərazi kodu | ərazilər (şəhər-1, kənd-2)
 Kodlar yerli statistika orqanları tərəfindən doldurulur
@@ -60,11 +60,11 @@ Nəvəsi |  | 7 | 7 | 7 | 7 | -> 6
 Digər qohumluq əlaqəsi |  | 8 | 8 | 8 | 8 | -> 6
 Qohum deyiləm |  | 9 | 9 | 9 | 9 | -> 6
  | Respon-dent № 1 | Respon-dent № 2 | Respon-dent № 3 | Respon-dent № 4 | Respon-dent № 5 | Suala keçid
-6. Təhsiliniz? [^2]
+6. Təhsiliniz? [^3]
 Doktorantura - Elmlər doktoru elmi dərəcəsi - Fəlsəfə doktoru elmi dərəcəsi Magistratura Bakalavriat Orta ixtisas təhsili Peşə təhsili - İlk peşə təhsili - Texniki peşə təhsili - Yüksək texniki peşə təhsili Tam orta təhsil Ümumi orta təhsil İbtidai təhsil Təhsilim yoxdur | 1 2 3 4 5 6 7 8 9 10 11 12 | 1 2 3 4 5 6 7 8 9 10 11 12 | 1 2 3 4 5 6 7 8 9 10 11 12 | 1 2 3 4 5 6 7 8 9 10 11 12 | 1 2 3 4 5 6 7 8 9 10 11 12 | -> 7 -> 7 -> 7 -> 7 -> 7 -> 7 -> 7 -> 7 -> 7 -> 7 -> 7 -> 7
 CARİ İQTİSADİ FƏALLIQ
 Anketdə qoyulmuş bütün suallar ______ il _______ ayının ____-dən _____-dək olan dövrü əhatə edir.
-7. Pulla yaxud natura ilə haqqı ödənilən işiniz yaxud müayinə keçirilən həftədə qazanc (gəlir) gətirən məşğuliyyətiniz olub (ayrı-ayrı xidmətlər də daxil olmaqla), hətta onlar həftənin bir saatını təşkil etmişlərsə?[^3]
+7. Pulla yaxud natura ilə haqqı ödənilən işiniz yaxud müayinə keçirilən həftədə qazanc (gəlir) gətirən məşğuliyyətiniz olub (ayrı-ayrı xidmətlər də daxil olmaqla), hətta onlar həftənin bir saatını təşkil etmişlərsə?[^4]
 Bəli | 1 | 1 | 1 | 1 | 1 | -> 10
 Xeyr | 2 | 2 | 2 | 2 | 2 | -> 8
 8. Ailə müəssisəsində, ailə kəndli təsərrüfatında, yaxud yaxın qohumlarınızdan birinin yanında haqqı ödənilməyən hər hansı bir işi yerinə yetirmisiniz?
@@ -82,7 +82,7 @@ Saatların sayı* | !__!__! | !__!__! | !__!__! | !__!__! | !__!__! | -> 11
 Saatların sayı* | !__!__! | !__!__! | !__!__! | !__!__! | !__!__! | -> 12
 0 (sıfır) saat | 0 | 0 | 0 | 0 | 0 | -> 14
  | Respon-dent № 1 | Respon-dent № 2 | Respon-dent № 3 | Respon-dent № 4 | Respon-dent № 5 | Suala keçid
-/ / 12. QEYDİYYATÇI TƏRƏFİNDƏN DOLDURULUR
+/ 12. QEYDİYYATÇI TƏRƏFİNDƏN DOLDURULUR
 Müayinə keçirilən həftədə respondent işləyib:
 iş həftəsinin normal davamiyyətinə bərabər saat | 1 | 1 | 1 | 1 | 1 | -> 15
 iş həftəsinin normal davamiyyətindən artıq saat | 2 | 2 | 2 | 2 | 2 | -> 13
@@ -116,7 +116,7 @@ Uzun müddətdir iş tapa bilmirəm | 17 | 17 | 17 | 17 | 17 | -> 39
 Digər (göstərin) | 18 | 18 | 18 | 18 | 18 | -> 15
  | ______ | ______ | ______ | ______ | ______
  | Respon-dent № 1 | Respon-dent № 2 | Respon-dent № 3 | Respon-dent № 4 | Respon-dent № 5 | Suala keçid
-/ /
+/
 ƏSAS İŞİN ƏLAMƏTLƏRİ
 15. Müayinə həftəsində əsas işiniz olub:
 Dövlət müəssisəsində, idarəsində, təşkilatında | 1 | 1 | 1 | 1 | 1 | -> 16
@@ -170,7 +170,7 @@ Xeyr | 2 | 2 | 2 | 2 | 2 | -> 25
 Bilmirəm | 3 | 3 | 3 | 3 | 3 | -> 25
 25. Əsas işinizdə neçə müddət işləmisiniz? | !__!__! il | !__!__! il | !__!__! il | !__!__! il | !__!__! il | -> 26
  | !__!__! ay | !__!__! ay | !__!__! ay | !__!__! ay | !__!__! ay | -> 26
-26. Əsas işinizdə tutduğunuz vəzifənizin (ixtisasınızın) və ya peşənizin (gördüyünüz işin növü) və ya məşğuliyyətinizin adını (özünüməşğulluq) göstərin. [^4] | -> 27
+26. Əsas işinizdə tutduğunuz vəzifənizin (ixtisasınızın) və ya peşənizin (gördüyünüz işin növü) və ya məşğuliyyətinizin adını (özünüməşğulluq) göstərin. [^5] | -> 27
  | Respondent № 1 | Respondent № 2 | Respondent № 3 | Respondent № 4 | Respondent № 5
 KOD | !___!___!___!___! | !___!___!___!___! | !___!___!___!___! | !___!___!___!___! | !___!___!___!___!
  | Respon-dent № 1 | Respon-dent № 2 | Respon-dent № 3 | Respon-dent № 4 | Respon-dent № 5 | Suala keçid
@@ -189,7 +189,7 @@ Turistlərin yerləşdirilməsi və ictimai iaşə | 9 | 9 | 9 | 9 | 9 | -> 28
 Maliyyə və sığorta fəaliyyəti | 11 | 11 | 11 | 11 | 11 | -> 29
 Daşınmaz əmlakla əlaqədar əməliyyatlar | 12 | 12 | 12 | 12 | 12 | -> 28
 Peşə, elmi və texniki fəaliyyət | 13 | 13 | 13 | 13 | 13 | -> 28
-/ / İnzibati və yardımçı xidmətlərin göstərilməsi | 14 | 14 | 14 | 14 | 14 | -> 28
+/ İnzibati və yardımçı xidmətlərin göstərilməsi | 14 | 14 | 14 | 14 | 14 | -> 28
 Dövlət idarəetməsi və müdafiə; Sosial təminat | 15 | 15 | 15 | 15 | 15 | -> 29
 Təhsil | 16 | 16 | 16 | 16 | 16 | -> 28
 Əhaliyə səhiyyə və sosial xidmətlərin göstərilməsi | 17 | 17 | 17 | 17 | 17 | -> 28
@@ -201,7 +201,7 @@ Qismən istifadə üçün, həmçinin dəyişdirmə üçün (satış) | 2 | 2 | 
 Ancaq satış üçün və ya dəyişdirmək üçün (rəsmi) | 3 | 3 | 3 | 3 | 3 | -> 29
 Qeyri-formal xidmətin göstərilməsi üçün (müvafiq icra hakimiyyəti orqanından rəsmi qeydiyyatdan keçmədən göstərilən fəaliyyət) | 4 | 4 | 4 | 4 | 4 | -> 29
 ƏLAVƏ İŞ
-29. Yuxarıda dediyinizdən başqa müayinə keçirilən həftədə sizin haqqı ödənilən işiniz, yaxud qazanc (gəlir) gətirən məşğuliyyətiniz (ayrı-ayrı xidmətlər daxil olmaqla) olub? [^5]
+29. Yuxarıda dediyinizdən başqa müayinə keçirilən həftədə sizin haqqı ödənilən işiniz, yaxud qazanc (gəlir) gətirən məşğuliyyətiniz (ayrı-ayrı xidmətlər daxil olmaqla) olub? [^6]
 Bəli | 1 | 1 | 1 | 1 | 1 | -> 30
 Xeyr | 2 | 2 | 2 | 2 | 2 | -> 31
  | Respon-dent № 1 | Respon-dent № 2 | Respon-dent № 3 | Respon-dent № 4 | Respon-dent № 5 | Suala keçid
@@ -290,7 +290,7 @@ Səhhətimlə əlaqədar | 8 | 8 | 8 | 8 | 8 | -> 45
 Əyani təhsillə əlaqədar | 10 | 10 | 10 | 10 | 10 | -> 52
 Digər (göstərin) | 11 | 11 | 11 | 11 | 11 | -> 52
  | _______ | _______ | _______ | _______ | _______
-45. Neçə müddətdir ki, işiniz və ya qazanc (gəlir) gətirən məşğuliyyətiniz yoxdur? [^6]
+45. Neçə müddətdir ki, işiniz və ya qazanc (gəlir) gətirən məşğuliyyətiniz yoxdur? [^7]
 1 aydan az | 1 | 1 | 1 | 1 | 1 | -> 46
 1 aydan 3 aya qədər | 2 | 2 | 2 | 2 | 2 | -> 46
 3 aydan 6 aya qədər | 3 | 3 | 3 | 3 | 3 | -> 46
@@ -313,7 +313,7 @@ Turistlərin yerləşdirilməsi və ictimai iaşə | 9 | 9 | 9 | 9 | 9 | -> 47
 İnformasiya və rabitə | 10 | 10 | 10 | 10 | 10 | -> 47
 Maliyyə və sığorta fəaliyyəti | 11 | 11 | 11 | 11 | 11 | -> 47
 Daşınmaz əmlakla əlaqədar əməliyyatlar | 12 | 12 | 12 | 12 | 12 | -> 47
-/ / Peşə, elmi və texniki fəaliyyət | 13 | 13 | 13 | 13 | 13 | -> 47
+/ Peşə, elmi və texniki fəaliyyət | 13 | 13 | 13 | 13 | 13 | -> 47
 İnzibati və yardımçı xidmətlərin göstərilməsi | 14 | 14 | 14 | 14 | 14 | -> 47
 Dövlət idarəetməsi və müdafiə; Sosial təminat | 15 | 15 | 15 | 15 | 15 | -> 47
 Təhsil | 16 | 16 | 16 | 16 | 16 | -> 47
@@ -365,7 +365,7 @@ Ev işlərini yerinə yetirən, uşaqlara və digər ailə üzvlərinə qulluq e
 Məşğul şəxslər | 7 | 7 | 7 | 7 | 7 | -> 53
 İşsiz şəxslər | 8 | 8 | 8 | 8 | 8 | -> 53
  | Respon-dent № 1 | Respon-dent № 2 | Respon-dent № 3 | Respon-dent № 4 | Respon-dent № 5 | Suala keçid
-QAZANC (GƏLİR) MƏNBƏYİ[^7]
+QAZANC (GƏLİR) MƏNBƏYİ[^8]
 53. Müayinə keçirilən həftədə gəliriniz hansı mənbələrdən daxil olub?
 Muzdlu iş (əmək haqqı) | 1 | 1 | 1 | 1 | 1 | SON
 Özünüməşğulluq (qazanc (gəlir)) | 2 | 2 | 2 | 2 | 2 | SON
@@ -429,7 +429,7 @@ v “Doktorantura” (ali təhsilin üçüncü səviyyəsi) – fundamental elmi
 v “Magistratura” (ali təhsilin ikinci səviyyəsi) – institut, akademiya, universitet və s. kimi ali təhsil müəssisələrinin magistr dərəcəsi haqqında diplomuna malik olan şəxslər üçün qeyd olunur.
 v “Bakalavriat” (ali təhsilin birinci səviyyəsi) – institut, akademiya, universitet və s. kimi ali təhsil müəssisələrinin bakalavr dərəcəsi haqqında diplomuna malik olan şəxslər üçün qeyd olunur.
 v “Orta ixtisas təhsili” – texnikum, kollec və digər orta ixtisas təhsil müəssisələrini bitirmiş şəxslər üçün qeyd olunur.
-v Peşə təhsili – ümumi orta təhsil və tam orta təhsil bazasında peşə təhsili müəssisələrini (peşə məktəbini, peşə liseyini, peşə təhsil mərkəzini) bitirmiş və peşə təhsilinin müvafiq səviyyəsinə uyğun olaraq diplom/sertifikat almış şəxslər üçün bu təhsil pilləsinin aşağıdakı səviyyələrindən biri qeyd olunur: [^8]
+v Peşə təhsili – ümumi orta təhsil və tam orta təhsil bazasında peşə təhsili müəssisələrini (peşə məktəbini, peşə liseyini, peşə təhsil mərkəzini) bitirmiş və peşə təhsilinin müvafiq səviyyəsinə uyğun olaraq diplom/sertifikat almış şəxslər üçün bu təhsil pilləsinin aşağıdakı səviyyələrindən biri qeyd olunur: [^9]
 - ilk peşə təhsili – müxtəlif peşə istiqamətlərinə aid fəaliyyətin spesifik sahəsi üzrə sadə vəzifələrin icrasına imkan verən nəzəri, metodiki və praktiki hazırlıqdır;
 - texniki peşə təhsili – müxtəlif peşə istiqamətlərinə aid fəaliyyətin spesifik sahəsi üzrə sadə, xüsusi və mürəkkəb işləri yerinə yetirmək imkanı verən nəzəri, metodiki və praktiki hazırlıqdır;
 - yüksək texniki peşə təhsili – müxtəlif peşə istiqamətlərinə aid fəaliyyətin spesifik sahəsi üzrə həyata keçiriləcək işlərin planlaşdırılması, təşkili və idarə edilməsi daxil olmaqla sadə, xüsusi və mürəkkəb işləri müstəqil yerinə yetirməyə imkan verən yüksək nəzəri, metodiki və praktiki hazırlıqdır.”.
@@ -437,7 +437,7 @@ v “Tam orta təhsil” – orta ümumtəhsil məktəbinin ХI sinfini, lisey, 
 v “Ümumi orta təhsil” – orta ümumtəhsil məktəbinin IХ sinfini bitirənlər üçün qeyd olunur.
 v “İbtidai təhsil” – orta ümumtəhsil məktəbinin IV sinfini bitirənlər üçün qeyd olunur.
 v “Təhsilim yoxdur” – yəni ümumiyyətlə təhsili olmayanlara aiddir.
-Sual 7-9. Qeydiyyatçı 7-ci və 8-ci suallarda respondentin müayinə keçirilən həftədə əməyi ödənilən hər hansı bir işi yerinə yetirdiyini, yaxud onun qazanc (gəlir) gətirən daimi, müvəqqəti, mövsümi, təsadüfi və ya başqa bir işinin olub-olmamasını müəyyənləşdirməlidir (fərdi əmək fəaliyyəti və müxtəlif xidmətlərin göstərilməsi daxil olmaqla). Bu iş ödənişin və ya qazancın (gəlirin) əldə edilmə vaxtından asılı olmayaraq müayinə keçirilən həftənin hətta bir saatını da təşkil edə bilər. [^9]
+Sual 7-9. Qeydiyyatçı 7-ci və 8-ci suallarda respondentin müayinə keçirilən həftədə əməyi ödənilən hər hansı bir işi yerinə yetirdiyini, yaxud onun qazanc (gəlir) gətirən daimi, müvəqqəti, mövsümi, təsadüfi və ya başqa bir işinin olub-olmamasını müəyyənləşdirməlidir (fərdi əmək fəaliyyəti və müxtəlif xidmətlərin göstərilməsi daxil olmaqla). Bu iş ödənişin və ya qazancın (gəlirin) əldə edilmə vaxtından asılı olmayaraq müayinə keçirilən həftənin hətta bir saatını da təşkil edə bilər. [^10]
 Hərbi peşə məktəbində və hərbi akademiyada, doktoranturada əyani təhsil formasında təhsil almaq ödənişli iş sayılmır.
 7-ci və 8-ci suallara “Xeyr” cavabı verildiyi halda 9-cu sualda respondentin müvəqqəti olaraq iştirak etmədiyi haqqı ödənilən işinin (məşğuliyyətinin) olub-olmaması müəyyənləşdirilir. Müvəqqəti iştirak etməməyin (cavab “Bəli” olarsa) aşağıdakı səbəbləri ola bilər:
 - xəstəlik, yaxud zədə alma, xəstəyə qulluq;
@@ -458,7 +458,7 @@ Sual 10. Ölkə qanunvericiliyinə əsasən, 8 saatlıq gündəlik normal iş va
 Normal davamiyyətli iş həftəsinin iş saatı, ay üçün təyin olunmuş ümumi iş saatlarının sayının, aydakı həftələrin sayına bölməklə müəyyən edilir.
 Sual 11. Respondent tərəfindən müayinə keçirilən həftədə yalnız onun ƏSAS işində işlədiyi FAKTİKİ iş saatlarının həcmi qeyd olunur. Bura əvəzçiliklə müəssisə, təşkilat daxilində, yaxud müxtəlif yerlərdə işlənmiş saatlar daxil edilmir. Respondent həftənin hansı günündə nə qədər işlədiyi haqqında məlumat verməlidir.
 Əgər respondent dərhal cavab verməyə çətinlik çəkərsə, onun müayinə keçirilən həftənin hər günü haqqında olan məlumatı bərpa etməsinə yardım etmək lazımdır.
-Əgər respondent müayinə həftəsində əsas işində müvəqqəti olaraq olmayıbsa və 9-cu sualda “Bəli” cavabı verilibsə, 11-ci sualda “0” (sıfır) saat qeyd olunmalıdır.
+Əgər respondent müayinə həftəsində əsas işində müvəqqəti olaraq olmayıbsa və 9-cu sualda “Bəli” cavabı verilibsə, 11-ci sualda “ 0” (sıfır) saat qeyd olunmalıdır.
 Həftə ərzində, iş vaxtının yekunlaşdırılmış uçotuna dair cavabda müayinə keçirilən həftədə faktiki işlənmiş iş vaxtının həcmi yazılır.
 Sual 12. Bu sual respondentə verilmir, cavablar 10-cu və 11-ci sualların cavabları ilə müqayisə edilərək qeydiyyatçı tərəfindən qeyd olunur.
 12-ci sualın kodları 1 2 3 | 10-cu və 11-ci sualların cavablarının müqayisəsi 11 = 10 11 > 10 11 < 10
@@ -466,15 +466,15 @@ Sual 13. Bu suala qeydiyyatçı respondentin əsas işində iş həftəsinin nor
 Qeyd: Göstərilmiş səbəblər verilmiş suala uyğun olmadığı halda, “Digər” bölməsində hər bir respondent üçün ayrılmış yerdə suala uyğun müvafiq cavab yazılır. Bu üsul 14-cü, 42-ci, 44-cü, 45-ci, 49-cu və 53-cü suallarda da tətbiq olunur.
 Sual 14. Əgər səbəblər bir neçədirsə, onda respondentin normadan az işləməsinin daha uzunmüddətli olan səbəbi əsas səbəb kimi göstərilir (yalnız bir cavab).
 Sual 15. Bu sualda respondentin əsas işinin iqtisadiyyatın hansı sektorunda, dövlət və ya qeyri-dövlət bölməsində olması müəyyənləşdirilir.
-Sual 16. Cavab “1” muzdla işi olan, pulla yaxud natura ilə əmək haqqı alan şəxslər üçün qeyd olunur.
-Cavab “2” sərbəst, yaxud bir və ya bir neçə iş adamları ilə öz müəssisəsində işləyən, muzdla işləyən cəlb olunmuş və ya olunmamış işçilərlə, həmçinin onların iş həmkarları üçün qeyd olunur.
-Zəhmət haqqı ödənilməyən ailə işçiləri iş həmkarları sayılmırlar. Onlara “3” cavabı qeyd edilir.
+Sual 16. Cavab “ 1” muzdla işi olan, pulla yaxud natura ilə əmək haqqı alan şəxslər üçün qeyd olunur.
+Cavab “ 2” sərbəst, yaxud bir və ya bir neçə iş adamları ilə öz müəssisəsində işləyən, muzdla işləyən cəlb olunmuş və ya olunmamış işçilərlə, həmçinin onların iş həmkarları üçün qeyd olunur.
+Zəhmət haqqı ödənilməyən ailə işçiləri iş həmkarları sayılmırlar. Onlara “ 3” cavabı qeyd edilir.
 Sual 17-18. Cavab 2 və 3 öz müəssisəsində işləmək üçün muzdla işləyən işçi götürən şəxslər və onların iş həmkarları üçün qeyd olunur.
-Sual 19. Cavab “1” müddətsiz əmək müqaviləsi əsasında işə qəbul olunmuş şəxslər üçün qeyd olunur.
+Sual 19. Cavab “ 1” müddətsiz əmək müqaviləsi əsasında işə qəbul olunmuş şəxslər üçün qeyd olunur.
 Müddətsiz əmək müqaviləsi əsasında işə qəbul olunmuş şəxslər:
-4 əmək müqaviləsinin müddəti mövsümi amillərdən asılıdır və altı aydan çox olmur (mövsümi işçilər) - cavab “2” qeyd olunur;
-4 əmək müqaviləsinin müddəti 2 aydan çox olmayan, həmçinin müvəqqəti işdə olmayanların iş yerinin saxlanması şərti ilə əvəz etmədə iştirak edən şəxslər üçün cavab “3” qeyd olunur;
-4 birdəfəlik, təsadüfi işlərin görülməsinə görə əmək müqaviləsi əsasında (yazılı və ya şifahi formada) işə qəbul olunmuş şəxslər üçün cavab “4” qeyd olunur.
+4 əmək müqaviləsinin müddəti mövsümi amillərdən asılıdır və altı aydan çox olmur (mövsümi işçilər) - cavab “ 2” qeyd olunur;
+4 əmək müqaviləsinin müddəti 2 aydan çox olmayan, həmçinin müvəqqəti işdə olmayanların iş yerinin saxlanması şərti ilə əvəz etmədə iştirak edən şəxslər üçün cavab “ 3” qeyd olunur;
+4 birdəfəlik, təsadüfi işlərin görülməsinə görə əmək müqaviləsi əsasında (yazılı və ya şifahi formada) işə qəbul olunmuş şəxslər üçün cavab “ 4” qeyd olunur.
 Sual 20-24. Bu suallar o məqsədə verilir ki, respondentin iqtisadiyyatın formal və ya qeyri-formal bölmədə işlədiyi dəqiqləşdirilir.
 Sual 25. Respondentin əsas işində işlədiyi müddət olaraq il və yaxud ay göstərilir.
 Sual 26. Fərdi qaydada işləyən şəxslər üçün peşənin (məşğuliyyətin) adı göstərilməlidir, məsələn, “geyimlərin tikişi”, “çəkməçi”, “şəkil çəkən”, “diş həkimi”, “rəssam”, “ekstrasens”, “satıcı” və s. Qeyd olunmuş peşə və vəzifəyə qeydiyyatçı tərəfindən uyğun kod yazılmalıdır.
@@ -489,14 +489,14 @@ Sual 29-31. Bu suallarda respondentin əlavə (ikinci) işinin və ya gəlirli m
 Sual 30. Bu sualda respondentin əlavə (ikinci) işində çalışan işçilərin sayının sualda göstərilən say intervallarından hansına uyğun gəlməsi müəyyən edilir və onlardan biri seçilərək qeyd olunur.
 Sual 32. Bu sualda qeydiyyatçı respondentin əlavə (ikinci) işində neçə ay işlədiyini qeydə alır.
 33-36-cı suallara cavab – əlavə (ikinci) işi olan respondentlər üçün qeyd olunur. 34-cü və 35-ci sualların doldurulması zamanı mövcud göstərişin 19-cu və 26-cı suallarına dair verilən göstərişlər əsas götürülməlidir.
-36-cı sualda respondentin həftə ərzində əlavə işdə işlədiyi faktiki iş saatlarının ümumi sayı (saatların ümumi miqdarı) göstərilir. Əgər respondent müayinə həftəsində müvəqqəti olaraq əlavə işdə olmayıbsa onda, “saat” sətrində “00” göstərmək lazımdır.
+36-cı sualda respondentin həftə ərzində əlavə işdə işlədiyi faktiki iş saatlarının ümumi sayı (saatların ümumi miqdarı) göstərilir. Əgər respondent müayinə həftəsində müvəqqəti olaraq əlavə işdə olmayıbsa onda, “saat” sətrində “ 00” göstərmək lazımdır.
 Sual 37. Müayinə keçirilən həftədə normal iş saatından çox işləməyə hazır olmaları haqqında məlumat verilir.
-Sual 38. 26-cı suala əsasən respondenti onun indiki işi nə dərəcədə qane etmir və ya müəyyən dərəcədə qane edir və o işini dəyişməyə hazırdır və ya hazırkı işində daha çox saat işləmək, ya da qazanc (gəlir)gətirən əlavə iş (məşğuliyyət) istədiyi müəyyənləşdirilir. Bu sualla onun nə dərəcədə fəal iş axtarmağı müəyyənləşdirilir. [^10]
+Sual 38. 26-cı suala əsasən respondenti onun indiki işi nə dərəcədə qane etmir və ya müəyyən dərəcədə qane edir və o işini dəyişməyə hazırdır və ya hazırkı işində daha çox saat işləmək, ya da qazanc (gəlir)gətirən əlavə iş (məşğuliyyət) istədiyi müəyyənləşdirilir. Bu sualla onun nə dərəcədə fəal iş axtarmağı müəyyənləşdirilir. [^11]
 39-51–ci suallar müayinə həftəsində işi və ya məşğuliyyəti olmayan şəxslərə verilir.
-Sual 45 və Sual 47-ci suallardan əldə olunan cavablara uyğun olaraq, hər hansı bir təsadüfi işdə haqqı ödənilən işin və ya qazanc (gəlir) gətirən məşğuliyyətin olmadığı müddət müəyyənləşdirilir. [^11]
+Sual 45 və Sual 47-ci suallardan əldə olunan cavablara uyğun olaraq, hər hansı bir təsadüfi işdə haqqı ödənilən işin və ya qazanc (gəlir) gətirən məşğuliyyətin olmadığı müddət müəyyənləşdirilir. [^12]
 Sual 48. Bu suala cavab verərkən mövcud göstərişdə 19-cu suala əsaslanmaq lazımdır.
 Sual 52. Respondent adı çəkilən kateqoriyalardan birinə özünü aid edə bilər.
-Sual 53. Bu sualda respondentin müayinə keçirilən həftədə qazanc (gəlir) gətirən mənbəyi müəyyənləşdirilir. Qeydiyyatçı respondentin qazanc (gəlir) gətirən mənbələrdən bir neçəsini qeydə ala bilər. [^12]
+Sual 53. Bu sualda respondentin müayinə keçirilən həftədə qazanc (gəlir) gətirən mənbəyi müəyyənləşdirilir. Qeydiyyatçı respondentin qazanc (gəlir) gətirən mənbələrdən bir neçəsini qeydə ala bilər. [^13]
 Qazanc (gəlir) gətirən mənbəyə aşağıdakılar aiddir:
 - muzdlu iş (əmək haqqı);
 - özünüməşğulluq (qazanc (gəlir));
@@ -514,10 +514,12 @@ c) digər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il)
 2. 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il)
+3. 27 dekabr 2021-ci il tarixli 32/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112273206, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: [i] 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketi üzrə “Rəsmi statistika haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq, ilkin məlumatların məxfiliyinə zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müayinə forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Sorğu anketinin kodu” sözləri ilə əvəz edilmişdir.
-[^2]: [ii] 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketi üzrə “RESPONDENT HAQQINDA MƏLUMAT” bölməsinin “6. Təhsiliniz” sualının cavab variantları yeni redaksiyada verilmişdir.
+[^1]: 27 dekabr 2021-ci il tarixli 32/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112273206, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2022-ci il) ilə 1-ci hissə ləğv edilmişdir.
+[^2]: [ii] 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketi üzrə “Rəsmi statistika haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq, ilkin məlumatların məxfiliyinə zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müayinə forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Sorğu anketinin kodu” sözləri ilə əvəz edilmişdir.
+[^3]: [iii] 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketi üzrə “RESPONDENT HAQQINDA MƏLUMAT” bölməsinin “6. Təhsiliniz” sualının cavab variantları yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     6. Təhsiliniz?
     Doktorantura - Elmlər doktoru elmi dərəcəsi | 1 | 1 | 1 | 1 | 1 | -> 7
@@ -530,15 +532,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Ümumi orta təhsil | 8 | 8 | 8 | 8 | 8 | -> 7
     İbtidai təhsil | 9 | 9 | 9 | 9 | 9 | -> 7
     Təhsilim yoxdur | 10 | 10 | 10 | 10 | 10 | -> 7
-[^3]: [iii] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “CARİ İQTİSADİ FƏALLIQ” bölməsinin 7-ci və 9-cu suallarında “gəlir” sözü “qazanc (gəlir)” sözləri ilə əvəz edilmişdir.
-[^4]: [iv] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “ƏSAS İŞİN ƏLAMƏTLƏRİ” bölməsinin 26-cı və 27-ci suallarında “sərbəst məşğulluq” sözləri “özünüməşğulluq” sözü ilə, 28-ci sualının cavab variantlarında “Qeyri-rəsmi” sözü “Qeyri-formal” sözü ilə əvəz edilmişdir.
-[^5]: [v] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “ƏLAVƏ İŞ” bölməsinin 29-cu sualında “gəlir” sözü “qazanc (gəlir)” sözləri ilə, 35-ci sualında “sərbəst məşğulluq” sözləri “özünüməşğulluq” sözü ilə əvəz edilmişdir.
-[^6]: [vi] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “İŞSİZLİK, İQTİSADİ QEYRİ-FƏALLIQ” bölməsinin 45-ci sualında “gəlir” sözü “qazanc (gəlir)” sözləri ilə, 46-cı sualında “sərbəst məşğulluğunuzun” sözləri “özünüməşğulluğunuz” sözü ilə, 47-ci sualında “ödənilən işiniz yaxud gəlirli” sözləri “haqqı ödənilən işiniz, yaxud qazanc (gəlir) gətirən” sözləri ilə, 51-ci sualında “statusunuz varmı” sözləri “kimi qeydiyyata alınmısınızmı” sözləri ilə, 52-ci sualın cavab variantlarında “İşləyənlər” sözü “Məşğul şəxslər” sözləri ilə, “İşsizlər” sözü “İşsiz şəxslər” sözləri ilə əvəz edilmişdir.
-[^7]: [vii] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “GƏLİR MƏNBƏYİ” bölməsinin adında “GƏLİR” sözü “QAZANC (GƏLİR)” sözləri ilə, 53-cü sualın cavab variantlarında “Özü məşğul (gəlir, qazanc)” sözləri “Özünüməşğulluq (qazanc (gəlir))” sözləri ilə əvəz edilmişdir.
-[^8]: 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə ““Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair göstəriş”in “Sual 6” hissəsinin səkkizinci abzası yeni redaksiyada verilmişdir.
+[^4]: [iv] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “CARİ İQTİSADİ FƏALLIQ” bölməsinin 7-ci və 9-cu suallarında “gəlir” sözü “qazanc (gəlir)” sözləri ilə əvəz edilmişdir.
+[^5]: [v] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “ƏSAS İŞİN ƏLAMƏTLƏRİ” bölməsinin 26-cı və 27-ci suallarında “sərbəst məşğulluq” sözləri “özünüməşğulluq” sözü ilə, 28-ci sualının cavab variantlarında “Qeyri-rəsmi” sözü “Qeyri-formal” sözü ilə əvəz edilmişdir.
+[^6]: [vi] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “ƏLAVƏ İŞ” bölməsinin 29-cu sualında “gəlir” sözü “qazanc (gəlir)” sözləri ilə, 35-ci sualında “sərbəst məşğulluq” sözləri “özünüməşğulluq” sözü ilə əvəz edilmişdir.
+[^7]: [vii] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “İŞSİZLİK, İQTİSADİ QEYRİ-FƏALLIQ” bölməsinin 45-ci sualında “gəlir” sözü “qazanc (gəlir)” sözləri ilə, 46-cı sualında “sərbəst məşğulluğunuzun” sözləri “özünüməşğulluğunuz” sözü ilə, 47-ci sualında “ödənilən işiniz yaxud gəlirli” sözləri “haqqı ödənilən işiniz, yaxud qazanc (gəlir) gətirən” sözləri ilə, 51-ci sualında “statusunuz varmı” sözləri “kimi qeydiyyata alınmısınızmı” sözləri ilə, 52-ci sualın cavab variantlarında “İşləyənlər” sözü “Məşğul şəxslər” sözləri ilə, “İşsizlər” sözü “İşsiz şəxslər” sözləri ilə əvəz edilmişdir.
+[^8]: [viii] 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin “GƏLİR MƏNBƏYİ” bölməsinin adında “GƏLİR” sözü “QAZANC (GƏLİR)” sözləri ilə, 53-cü sualın cavab variantlarında “Özü məşğul (gəlir, qazanc)” sözləri “Özünüməşğulluq (qazanc (gəlir))” sözləri ilə əvəz edilmişdir.
+[^9]: 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə ““Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair göstəriş”in “Sual 6” hissəsinin səkkizinci abzası yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     “İlk peşə-ixtisas təhsili” – ümumi orta təhsil bazasında peşə məktəbləri və peşə liseyləri kimi təhsil müəssisələrini bitirmiş, tam orta təhsil olmaqla ilk peşə-ixtisas təhsili haqqında diplom və attestat almış şəxslər üçün qeyd olunur.
-[^9]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 7-9.” hissəsinin birinci abzasının birinci cümləsində “gəlir” sözü “qazanc (gəlir)” sözləri ilə, ikinci cümləsində “gəlirin alınma” sözləri “qazancın (gəlirin) əldə edilmə” sözləri ilə əvəz edilsin, üçüncü abzasının birinci cümləsində “ödənilən” sözündən əvvəl “haqqı” sözü əlavə edilmişdir.
-[^10]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 38.” hissəsinin birinci cümləsində “gəlir” sözü “qazanc (gəlir)” sözləri ilə əvəz edilmişdir.
-[^11]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 45 və Sual 47” hissəsində “ödənilən” sözündən əvvəl “haqqı” sözü əlavə edilsin, “gəlir” sözü “qazanc (gəlir)” sözləri ilə əvəz edilmişdir.
-[^12]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 53.” hissəsinin birinci abzasının birinci və ikinci cümlələrində “gəlir” sözü “qazanc (gəlir)” sözləri ilə, ikinci abzasında “Gəlir” sözü “Qazanc (gəlir)” sözləri ilə, dördüncü abzasında “özüməşğul (gəlir, qazanc)” sözləri “özünüməşğulluq (qazanc (gəlir))” sözləri ilə əvəz edilmişdir.
+[^10]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 7- 9.” hissəsinin birinci abzasının birinci cümləsində “gəlir” sözü “qazanc (gəlir)” sözləri ilə, ikinci cümləsində “gəlirin alınma” sözləri “qazancın (gəlirin) əldə edilmə” sözləri ilə əvəz edilsin, üçüncü abzasının birinci cümləsində “ödənilən” sözündən əvvəl “haqqı” sözü əlavə edilmişdir.
+[^11]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 38.” hissəsinin birinci cümləsində “gəlir” sözü “qazanc (gəlir)” sözləri ilə əvəz edilmişdir.
+[^12]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 45 və Sual 47” hissəsində “ödənilən” sözündən əvvəl “haqqı” sözü əlavə edilsin, “gəlir” sözü “qazanc (gəlir)” sözləri ilə əvəz edilmişdir.
+[^13]: 11 mart 2019-cu il tarixli 14/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903111406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2019-cu il) ilə “Əhalinin iqtisadi fəallığına dair” seçmə statistik müayinənin sorğu anketinin doldurulmasına dair “Sual 53.” hissəsinin birinci abzasının birinci və ikinci cümlələrində “gəlir” sözü “qazanc (gəlir)” sözləri ilə, ikinci abzasında “Gəlir” sözü “Qazanc (gəlir)” sözləri ilə, dördüncü abzasında “özüməşğul (gəlir, qazanc)” sözləri “özünüməşğulluq (qazanc (gəlir))” sözləri ilə əvəz edilmişdir.
