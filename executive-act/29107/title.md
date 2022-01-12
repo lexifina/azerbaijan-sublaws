@@ -129,6 +129,7 @@ A | B | C | Ç | D | 1 | 2
 97 | Parket üçün lak |  | 0431014
 98 | Divar kağızları |  | 0431021
 99 | Pənсərə şüşəsi |  | 0431031
+99-1[^18] | Plastik pəncərə |  | 0431032
 100 | Su tənzimləyiсi сihaz |  | 0431041
 101 | Vannalar |  | 0431042
 102 | Çanaqlar |  | 0431043
@@ -158,7 +159,7 @@ A | B | C | Ç | D | 1 | 2
 124 | Mətbəx üçün masa və kətil (dəst) |  | 0511102
 125 | Yataq mebeli |  | 0511201
 126 | Çarpayı |  | 0511202
-127 | Ortopedik döşəklər[^18] |  | 0511203
+127 | Ortopedik döşəklər[^19] |  | 0511203
 128 | Servant |  | 0511310
 129 | Oturaсaq dəsti |  | 0511320
 130 | Yumşaq mebel dəsti |  | 0511330
@@ -182,7 +183,7 @@ A | B | C | Ç | D | 1 | 2
 146 | Paltaryuyan maşınlar |  | 0531210
 147 | Qaz plitəsi |  | 0531311
 148 | Elektrik sobası |  | 0531312
-149 | Havanın isidilməsi üçün qızdırıcılar[^19] |  | 0531411
+149 | Havanın isidilməsi üçün qızdırıcılar[^20] |  | 0531411
 150 | Kondisionerlər |  | 0531412
 151 | Yuyuсu və sadə tozsoranlar |  | 0531511
 152 | Tikiş maşınları |  | 0531521
@@ -207,7 +208,7 @@ A | B | C | Ç | D | 1 | 2
 169 | Vedrə |  | 0540303
 170 | Ləyən |  | 0540304
 171 | Qazan |  | 0540305
-172 | Elektrik ətçəkən[^20] |  | 0540306
+172 | Elektrik ətçəkən[^21] |  | 0540306
 173 | Termos |  | 0540307
 174 | Elektrik dreli |  | 0551011
 175 | Elektrik lampaları |  | 0552101
@@ -250,9 +251,9 @@ A | B | C | Ç | D | 1 | 2
 210 | Kaptopril (təzyiq dərmanı) |  | 0611017
 211 | Ampisilin |  | 0611018
 212 | Biseptol |  | 0611019
-213 | Amlodipine[^21] |  | 0611021
+213 | Amlodipine[^22] |  | 0611021
 214 | Tibb termometri |  | 0612001
-215 | Qan təzyiqini ölçmək üçün elektron aparatlar[^22] |  | 0612002
+215 | Qan təzyiqini ölçmək üçün elektron aparatlar[^23] |  | 0612002
 216 | Bint |  | 0612003
 217 | İynələr |  | 0612005
 ardı
@@ -264,7 +265,7 @@ A | B | C | Ç | D | 1 | 2
 222 | Eynək |  | 0613101
 223 | Minik avtomobili |  | 0711001
 224 | Velosipedlər |  | 0713000
-225 | Minik avtomobili üçün ehtiyat hissələri və avadanlıqlar |  | 0721011
+225 | Avtomobil üçün şin dəsti[^24] |  | 0721011
 226 | Akkumulyator |  | 0721012
 227 | Amortizatorlar |  | 0721013
 228 | Avtomobil qaçırdılmasına qarşı qurğular |  | 0721014
@@ -338,13 +339,13 @@ A | B | C | Ç | D | 1 | 2
  | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar №3/04 “06” yanvar 2015-ci il Sədrin birinci müavini __________________ Həmid Bağırov
 “Qeyri - ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə formasının doldurulmasına dair
 GÖSTƏRİŞ
-Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə forması şəhər (rayon) üzrə seçilmiş ticarət məntəqələrində doldurulur. Qiymətlərin müşahidəsi qeyri-ərzaq mallarının satışı üzrə ixtisaslaşmış ticarət məntəqələrində (ayaqqabı, geyim, məişət texnikası, elektrik mallarının satışı və s.) və yarmarkalarda aparılmalıdır. Malların qiymətlərinin qeydiyyatı hər ayın üçüncü ongünlüyündə aparılmalıdır.[^23]
+Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə forması şəhər (rayon) üzrə seçilmiş ticarət məntəqələrində doldurulur. Qiymətlərin müşahidəsi qeyri-ərzaq mallarının satışı üzrə ixtisaslaşmış ticarət məntəqələrində (ayaqqabı, geyim, məişət texnikası, elektrik mallarının satışı və s.) və yarmarkalarda aparılmalıdır. Malların qiymətlərinin qeydiyyatı hər ayın üçüncü ongünlüyündə aparılmalıdır.[^25]
 Qeydiyyat zamanı ticarət məntəqəsində seçilmiş mal olmadıqda, onun səbəbini aşkar etmək və aşağıdakılara əməl etmək lazımdır:
 a) olmayan malların qiymətləri təkrar edilməli (bir aydan artıq olmayaraq);
-b) olmayan malı bu ticarət məntəqəsində digər oxşar malla əvəz etmək və bazis qiymətlərdə düzəlişlər etmək; [^24]
+b) olmayan malı bu ticarət məntəqəsində digər oxşar malla əvəz etmək və bazis qiymətlərdə düzəlişlər etmək; [^26]
 v) ticarət məntəqəsini dəyişib eyni xüsusiyyətlərə malik oxşar malı müşahidə etmək.
 Mövsümi mal satışda olmadıqda, onun qiymətinin qeydiyyatı aparılmır, həmin mal satışa yenidən çıxdıqda isə onun bazis qiymətlərinə düzəlişlər edilir.
-“Qeyri - ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə forması aşağıdakı kimi doldurulur: [^25]
+“Qeyri - ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə forması aşağıdakı kimi doldurulur: [^27]
 A sütununda malın sıra sayı göstərilir;
 B sütununda malın adı göstərilir;
 C sütununda malın səciyyəvi xüsusiyyəti göstərilir;
@@ -373,13 +374,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^15]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 86-cı sətirdə “tuflilər” sözü “yay ayaqqabıları” sözləri ilə əvəz edilmişdir.
 [^16]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 90-cı sətirdə “İsti çəkmələr” sözləri “Qış ayaqqabıları” sözləri ilə əvəz edilmişdir.
 [^17]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 91-ci sətirdə “Tuflilər” sözü “Yay ayaqqabıları” sözləri ilə əvəz edilmişdir.
-[^18]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 127-ci sətirdə “Yaylı” sözü “Ortopedik” sözü ilə əvəz edilmişdir.
-[^19]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 149-cu sətirdə “Qızdırıcılar” sözü “Havanın isidilməsi üçün qızdırıcılar” sözləri ilə əvəz edilmişdir.
-[^20]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 172-ci sətirdə “Ətçəkən” sözü “Elektrik ətçəkən” sözləri ilə əvəz edilmişdir.
-[^21]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 213-cü sətirdə “Сentrum” sözü “Amlodipine” sözü ilə əvəz edilmişdir.
-[^22]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 215-ci sətirdə “Təzyiq ölçmək üçün aparatlar” sözləri “Qan təzyiqini ölçmək üçün elektron aparatlar” sözləri ilə əvəz edilmişdir.
-[^23]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”inin Birinci hissəsi “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə forması şəhər (rayon) üzrə seçilmiş ticarət məntəqələrində doldurulur. Qiymətlərin müşahidəsi qeyri-ərzaq mallarının satışı üzrə ixtisaslaşmış ticarət məntəqələrində (ayaqqabı, geyim, məişət texnikası, elektrik mallarının satışı və s.) və yarmarkalarda aparılmalıdır. Malların qiymətlərinin qeydiyyatı hər ayın üçüncü ongünlüyündə aparılmalıdır.” redaksiyasında verilmişdir.
+[^18]: 29 dekabr 2021-ci il tarixli 34/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112293404, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2022-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə forması üzrə 99-cu, 122-ci, 150-ci, 179-cu, 204-cü, 213-cü, 221-ci, 230-cu, 244-cü, 276-cı və 290-cı sətirlərdən sonra müvafiq olaraq yeni məzmunda 99-1-ci, 122-1-ci, 150-1-ci, 179-1 – 179-2-ci, 204-1 – 204-2-ci, 213-1-ci, 221-1 – 221-2-ci, 230-1-ci, 244-1-ci, 276-1-ci və 290-1-ci sətirlər əlavə edilmişdir.
+[^19]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 127-ci sətirdə “Yaylı” sözü “Ortopedik” sözü ilə əvəz edilmişdir.
+[^20]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 149-cu sətirdə “Qızdırıcılar” sözü “Havanın isidilməsi üçün qızdırıcılar” sözləri ilə əvəz edilmişdir.
+[^21]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 172-ci sətirdə “Ətçəkən” sözü “Elektrik ətçəkən” sözləri ilə əvəz edilmişdir.
+[^22]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 213-cü sətirdə “Сentrum” sözü “Amlodipine” sözü ilə əvəz edilmişdir.
+[^23]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə formasının Cədvəlin B sütununun 215-ci sətirdə “Təzyiq ölçmək üçün aparatlar” sözləri “Qan təzyiqini ölçmək üçün elektron aparatlar” sözləri ilə əvəz edilmişdir.
+[^24]: 29 dekabr 2021-ci il tarixli 34/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112293404, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2022-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” 1 №-li (İQİ-qeyri-ərzaq) aylıq rəsmi statistika müşahidə forması üzrə 225-ci sətrin B sütununda “Minik avtomobili üçün ehtiyat hissələri və avadanlıqlar” sözləri “Avtomobil üçün şin dəsti” sözləri ilə əvəz edilmişdir.
+[^25]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”inin Birinci hissəsi “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə forması şəhər (rayon) üzrə seçilmiş ticarət məntəqələrində doldurulur. Qiymətlərin müşahidəsi qeyri-ərzaq mallarının satışı üzrə ixtisaslaşmış ticarət məntəqələrində (ayaqqabı, geyim, məişət texnikası, elektrik mallarının satışı və s.) və yarmarkalarda aparılmalıdır. Malların qiymətlərinin qeydiyyatı hər ayın üçüncü ongünlüyündə aparılmalıdır.” redaksiyasında verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     “Qeyri - ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə forması şəhər (rayon) üzrə seçilmiş ticarət məntəqələrində doldurulur. Rayon üzrə ticarət məntəqələrinin sayı rayonun ərazi vahidindən asılı olaraq müəyyənləşdirilir. Ticarət məntəqələrini tam əhatə etmək üçün iri şəhər və rayonların ərazisini bir neçə hissəyə bölmək lazımdır. Müşahidə sisteminə mütləq bazar və qeyri-ərzaq mallarının satışı üzrə ixtisaslaşmış bir neçə mağaza (ayaqqabı, geyim, məişət texnikası, elektrik mallarının satışı və s.) daxil edilməsi zəruridir. Malların qeydiyyatı ayda 1 dəfə ayın axırında aparılır.
-[^24]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”inin İkinci hissəsinin “a” bəndi bütövlükdə, “b” bəndində isə “və bazis qiymətlərdə düzəlişlər etmək” sözləri çıxarılmışdır.
-[^25]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”inin Üçüncü hissəsi çıxarılmışdır.
+[^26]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”inin İkinci hissəsinin “a” bəndi bütövlükdə, “b” bəndində isə “və bazis qiymətlərdə düzəlişlər etmək” sözləri çıxarılmışdır.
+[^27]: 4 iyul 2017-ci il tarixli 13/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041304, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə “Qeyri-ərzaq mallarının qiymətləri haqqında” rəsmi statistika müşahidə formasının doldurulmasına dair göstəriş”inin Üçüncü hissəsi çıxarılmışdır.
