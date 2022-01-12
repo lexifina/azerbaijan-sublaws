@@ -15,7 +15,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Gömrük tarifi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 3. Müəyyən edilsin ki:
 3.1. “Gömrük tarifi haqqında” Azərbaycan Respublikası Qanununun 8.2-ci, 19.6-cı və 20.0.9-cu maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həyata keçirir;
-3.1-1. həmin Qanunun 20.0.17-ci (birinci halda), 20.0.18-ci (birinci halda), 20.0.19-cu (birinci halda) və 20.0.20-ci (birinci və ikinci hallarda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
+3.1-1. həmin Qanunun 20.0.17-ci (birinci halda), 20.0.18-ci (birinci halda), 20.0.19-cu (birinci halda), 20.0.20-ci (birinci və ikinci hallarda) və 20.0.21-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
 3.2. həmin Qanunun 1.1.3-cü, 1.1.4-cü, 3.2-ci, 3.3-cü, 5-ci, 7.3-cü, 13.5-ci, 19.2-ci və 19.3-cü maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
 3.3. həmin Qanunun 17.3-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dövlət Gömrük Komitəsi həyata keçirir;
 3.4. həmin Qanunun 20.0.11-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Gənclər və İdman Nazirliyi həyata keçirir;
@@ -34,6 +34,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.1-1-ci bənd əlavə edilmişdir.
     1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-1-ci bənddə “və 20.0.19-cu (birinci halda)” sözləri “, 20.0.19-cu (birinci halda) və 20.0.20-ci (birinci və ikinci hallarda)” sözləri ilə əvəz edilmişdir
+    11 yanvar 2022-ci il tarixli 1572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-1-ci bənddə “və 20.0.20-ci (birinci və ikinci hallarda)” sözləri “, 20.0.20-ci (birinci və ikinci hallarda) və 20.0.21-ci” sözləri ilə əvəz edilmişdir.
 [^2]: 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.5-ci və 3.6-cı bəndlər əlavə edilmişdir.
     1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci bənddə “maddəsində” sözü “və 20.0.20-ci (üçüncü halda) maddələrində” sözləri ilə əvəz edilmişdir
 [^3]: 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bəndinə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
