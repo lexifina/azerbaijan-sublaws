@@ -65,11 +65,13 @@ Bakı şəhəri, 24 avqust 2018-ci il
 3. 21 sentyabr 2020-ci il tarixli 1152 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 23 sentyabr 2020-ci il, № 193, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1142)
 4. 12 iyul 2021-ci il tarixli 1388 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 13 iyul 2021-ci il, № 144, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 722)
 5. 13 iyul 2021-ci il tarixli 1391 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 14 iyul 2021-ci il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 725)
+6. 17 yanvar 2022-ci il tarixli 1576 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 yanvar 2022-ci il, № 11, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 23)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 sentyabr 2020-ci il tarixli 1152 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “4.4.1-ci, 4.4.2-ci (hər iki halda), 4.4.3-cü, 4.4.4-cü (hər iki halda), 4.4.5–4.4.9-cu, 4.4.10-cu (hər iki halda), 4.5-ci, 4.6-cı” sözləri “4.4.1.1-ci, 4.4.1.2-ci (hər üç halda), 4.4.2-ci (hər iki halda), 4.4.3-cü (hər üç halda), 4.4.4-cü (hər iki halda), 4.4.8-ci, 4.4.10-cu” sözləri ilə, “24.1–24.4-cü” sözləri “24.1-ci, 24.2-ci (hər iki halda), 24.3-cü, 24.4-cü” sözləri ilə əvəz edilmişdir və həmin bənddən “25.2-ci” sözlərindən sonra “(hər iki halda)” sözləri çıxarılmışdır.
     12 iyul 2021-ci il tarixli 1388 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bəndə “24.11-ci,” sözlərindən sonra “24.12-ci (hər iki halda), 24.13-cü,” sözləri əlavə edilmişdir.
     13 iyul 2021-ci il tarixli 1391 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci və 2.5-ci bəndlərindən “16.2-ci,” sözləri çıxarılmışdır.
+    17 yanvar 2022-ci il tarixli 1576 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci və 2.5-ci bəndlərindən “24.8-ci,” sözləri çıxarılmışdır.
 [^2]: 21 sentyabr 2020-ci il tarixli 1152 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “4.4.2-ci” sözləri “4.4.1.2-ci” sözləri ilə əvəz edilsin və həmin bənddən “25.2-ci (ikinci halda),” sözləri çıxarılmışdır.
 [^3]: 22 may 2020-ci il tarixli 1036 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
