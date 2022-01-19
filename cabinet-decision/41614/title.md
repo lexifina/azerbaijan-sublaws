@@ -57,9 +57,10 @@ Vahid Tarif Cədvəli
 Aparatın rəhbəri Xələf Xələfov
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 avqust 2019-cu il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 avqust 2019-cu il, № 173, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 8, maddə 1452)
+2. 14 yanvar 2022-cu il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 yanvar 2022-ci il, № 12, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 64)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 7 avqust 2019-cu il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədə “1 və 2 nömrəli əlavələrinə” sözləri “əlavəsinə” sözü ilə əvəz edilmişdir.
+[^1]: 14 yanvar 2022-cu il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissə ləğv edilmişdir.
 [^2]: 7 avqust 2019-cu il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dövlət büdcəsindən maliyyələşdirilən müəssisələrdə (Azərbaycan Milli Elmlər Akademiyasının (AMEA-nın), AMEA-nın Naxçıvan və Gəncə bölmələrinin tabeliyində olan elmi müəssisə və təşkilatlar istisna olmaqla) çalışan işçilərin əməyinin ödənilməsinin Vahid Tarif Cədvəli” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
      | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 28 fevral tarixli 68 nömrəli Qərarına 1 nömrəli əlavə
