@@ -21,7 +21,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 4.3. 7.1-ci bəndin birinci abzasına “Fondun” sözündən sonra “yerli qurumları” sözləri əlavə edilsin;
 4.4. 7.1.1-ci yarımbənddə “orqanları” sözü “yerli qurumları” sözləri ilə əvəz edilsin;
 4.5. 7.2-ci bənddə (birinci halda) “orqanlarının” sözü “qurumlarının” sözü ilə əvəz edilsin.
-5. “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 14 mart tarixli 94 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 3, maddə 604, № 5, maddə 1115; 2019, № 2, maddə 365, № 7, maddə 1347, № 8, maddə 1455, № 11, maddə 1851; 2020, № 5, maddə 657) aşağıdakı dəyişikliklər edilsin:
+5. “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 14 mart tarixli 94 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 3, maddə 604, № 5, maddə 1115; 2019, № 2, maddə 365, № 7, maddə 1347, № 8, maddə 1455, № 11, maddə 1851; 2020, № 5, maddə 657) aşağıdakı dəyişikliklər edilsin:[^4]
 5.1. 2-ci hissədə “9-18-ci” sözləri “9-14-cü, 16-18-ci” sözləri ilə əvəz edilsin;
 5.2. həmin Qərarın 15 nömrəli əlavəsində - “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdindəki uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin işçilərinin aylıq vəzifə maaşlarının Cədvəli” ləğv edilsin.
 Əli ƏSƏDOV
@@ -29,9 +29,11 @@ Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 mart 2021-ci il
 № 60
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 noyabr 2021-ci il, № 247)
+1. 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 noyabr 2021-ci il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1267)
+2. 14 yanvar 2022-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 yanvar 2022-ci il, № 13)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “, 2.5-ci və 2.6-cı” sözləri “və 2.5-ci” sözləri ilə əvəz edilmişdir.
 [^2]: 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.4-cü bənddə “hər üç halda” sözləri “hər iki halda” sözləri ilə əvəz edilmişdir.
 [^3]: 11 noyabr 2021-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.3-cü bənd ləğv edilmişdir.
+[^4]: 14 yanvar 2022-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.

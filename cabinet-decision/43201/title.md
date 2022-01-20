@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Nazirlər Kabinetinin “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında” 2018-ci il 14 mart tarixli 94 nömrəli, “Azərbaycan Respublikasının Prezidenti yanında Qeyri-hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının Katibliyinin xərclər smetası, işçilərinin say həddi və aylıq vəzifə maaşları haqqında” 2008-ci il 1 iyul tarixli 149 nömrəli və “Mənəvi Dəyərlərin Təbliği Fondunun işçilərinin say həddinin müəyyən edilməsi və aylıq vəzifə maaşlarının təsdiq edilməsi barədə” 2017-ci il 16 noyabr tarixli 494 nömrəli qərarlarında dəyişikliklər edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin əməkhaqlarının artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 18 iyun tarixli 1260 nömrəli Sərəncamının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 14 mart tarixli 94 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 3, maddə 604, № 5, maddə 1115; 2019, № 2, maddə 365; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 25 iyul tarixli 325 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin:
+1. “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 14 mart tarixli 94 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 3, maddə 604, № 5, maddə 1115; 2019, № 2, maddə 365; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 25 iyul tarixli 325 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin:[^1]
 1.1. 2-ci hissəsi aşağıdakı redaksiyada verilsin:
 “2. Dövlət büdcəsindən maliyyələşdirilən bir sıra təşkilatlarda bilavasitə ixtisası üzrə çalışan işçilərə bu Qərarın 1-7-ci və 9-18-ci əlavələrdə göstərilən vəzifə maaşlarına elmlər doktoru elmi dərəcəsi üzrə 100 manat, fəlsəfə doktoru elmi dərəcəsi üzrə 60 manat, 8-ci və 19-cu əlavələrində göstərilən vəzifə maaşlarına elmlər doktoru elmi dərəcəsi üzrə 80 manat, fəlsəfə doktoru elmi dərəcəsi üzrə 40 manat məbləğində əlavələr ödənilsin.”;
 1.2. həmin Qərarla təsdiq edilmiş 1-19 nömrəli əlavələr yeni redaksiyada təsdiq edilsin (əlavə olunur).
@@ -229,7 +229,7 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 14. | Sanitar-bufetçi, sanitar, növbətçi sanitar, bağban, gözətçi, yardımçı fəhlə, xidməti otaqları yığışdıran və fəhlə kateqoriyasına aid edilən digər xidmətedici heyət | 260
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 avqust tarixli 348 nömrəli Qərarı ilə təsdiq edilmişdir. 15 nömrəli əlavə
 Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdindəki uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin işçilərinin aylıq vəzifə maaşlarının
-CƏDVƏLİ[^1]
+CƏDVƏLİ[^2]
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 1. | Direktor | 845
 2. | Mühasib, hüquqşünas, psixoloq, anbar müdiri - komendant | 505
@@ -292,6 +292,8 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 *Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 9 aprel 2020-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 aprel 2020-ci il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 479)
+2. 14 yanvar 2022-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 yanvar 2022-ci il, № 13)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 9 aprel 2020-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 15 nömrəli əlavə - “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdindəki dövlət uşaq müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin işçilərinin aylıq vəzifə maaşlarının cədvəli”nin adında “dövlət uşaq müəssisələrinin” sözləri “uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^1]: 14 yanvar 2022-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
+[^2]: 9 aprel 2020-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 15 nömrəli əlavə - “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdindəki dövlət uşaq müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin işçilərinin aylıq vəzifə maaşlarının cədvəli”nin adında “dövlət uşaq müəssisələrinin” sözləri “uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin” sözləri ilə əvəz edilmişdir.
