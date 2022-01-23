@@ -278,11 +278,12 @@ V. Keçid müddəaları[^74]
 41. 1 iyul 2019-cu il tarixli 762 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №7, maddə 1211)
 42. 28 avqust 2019-cu il tarixli 823 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №8, maddə 1405)
 43. 30 aprel 2020-ci il tarixli 1006 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №4, maddə 423)
-44. 18 iyun 2020-ci il tarixli 1067 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 iyun 2020-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 6 maddə 708)
+44. 18 iyun 2020-ci il tarixli 1067 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 iyun 2020-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 6, maddə 708)
 45. 4 fevral 2021-ci il tarixli 1279 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 fevral 2021-ci il, № 26, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2 maddə 121)
 46. 22 fevral 2021-ci il tarixli 1291 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 fevral 2021-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2 maddə 133)
 47. 23 iyul 2021-ci il tarixli 1410 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 24 iyul 2021-ci il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 744)
 48. 20 sentyabr 2021-ci il tarixli 1442 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 21 sentyabr 2021-ci il, № 201, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 982)
+49. 22 yanvar 2022-ci il tarixli 1580 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 23 yanvar 2022-ci il, № 15)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 fevral 2010-cu il tarixli 216 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3-cü bənddə (hər iki halda) "Prezidentinin İcra Aparatının" sözləri "Prezidentinin Administrasiyasının" sözləri ilə əvəz edilmişdir.
@@ -341,6 +342,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^14]: 4 fevral 2021-ci il tarixli 1279 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”na yeni məzmunda 1.9.7-1-ci və 1.9.10-1-ci yarımbəndlər əlavə edilmişdir.
 [^15]: 13 iyul 2018-ci il tarixli 200 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”na yeni məzmunda 1.9.17-1-ci yarımbənd əlavə edilmişdir.
 [^16]: 25 yanvar 2019-cu il tarixli 486 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”na yeni məzmunda 1.9.26-1-ci yarımbənd əlavə edilmişdir.
+    22 yanvar 2022-ci il tarixli 1580 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”nun 1.9.26-1-ci yarımbəndindən, 2.1.3-cü yarımbəndinin 13-cü abzasından, 2.1.7-ci yarımbəndinin 1-ci abzasından və 2.3.3-cü yarımbəndinin 1-ci abzasından “fəaliyyət göstərən səfirlik və konsulluqlarında təyin olunan” sözləri çıxarılmışdır.
 [^17]: 5 avqust 2017-ci il tarixli 1572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”na yeni məzmunda 1.9.39-1-ci yarımbənd əlavə edilmişdir.
 [^18]: 1 noyabr 2012-ci il tarixli 718 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə təsdiq edilmiş “İnzibati və yardımçı vəzifələrin Təsnifat Toplusu”nun 2-ci və 3-cü hissələri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
