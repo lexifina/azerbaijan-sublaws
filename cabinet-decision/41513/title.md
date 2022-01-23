@@ -43,5 +43,10 @@ Sıra №-si | Xəstəliklərin Beynəlxalq Təsnifatı üzrə (XBT-10) kodu | X
 30. | F98.5 | Kəkələmə (xüsusi təhsil müəssisələri istisna olmaqla)
 31. | H90.5 | Eşitmənin dəqiqləşdirilməmiş neyrosensor tipli itirilməsi (xüsusi təhsil müəssisələri istisna olmaqla)
 32. | J38.0 | Səs büküşlərinin və qırtlağın iflici
-33. | H54.0 | Binokulyar korluq (xüsusi təhsil müəssisələri istisna olmaqla)
-34. | H54.1 | Binokulyar ağır görmə pozuntusu (xüsusi təhsil müəssisələri istisna olmaqla)
+33. | H54.0 | Binokulyar korluq (xüsusi təhsil müəssisələri, uşaq musiqi və incəsənət məktəbləri istisna olmaqla)[^1]
+34. | H54.1 | Binokulyar ağır görmə pozuntusu (xüsusi təhsil müəssisələri, uşaq musiqi və incəsənət məktəbləri istisna olmaqla)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 yanvar 2022-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 yanvar 2022-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 75)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 yanvar 2022-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olmağa yol verməyən xəstəliklərin Siyahısı”nın 33-cü və 34-cü hissələrinin “Xəstəliklərin adı” sütununa “müəssisələri” sözündən sonra “, uşaq musiqi və incəsənət məktəbləri” sözləri əlavə edilmişdir.
