@@ -75,7 +75,7 @@ QAYDASI
 5.1.3. peyvəndləməyə əks göstərişi təsdiqləyən sertifikat üzrə – Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin ambulator-poliklinik tibb müəssisələrinin peyvəndləmə prosesinə nəzarət komissiyaları tərəfindən göndərilən tibbi arayışlara baxılaraq, Azərbaycan Respublikası Səhiyyə Nazirliyinin əsaslandırılmış rəyinə əsasən müəyyən edilmiş müddətə;
 5.1.4. neqativ PZR test nəticəsini əks etdirən sertifikat üzrə – 72 saat (nəticənin elan olunduğu saatdan).
 5.2. Xarici sertifikatların etibarlılıq müddəti xarici ölkələrin vətəndaşlarına və vətəndaşlığı olmayan şəxslərə münasibətdə beynəlxalq təcrübədə nəzərdə tutulmuş razılaşmalarla, Azərbaycan Respublikası vətəndaşlarına münasibətdə isə bu Qaydanın 5.1-ci bəndinə uyğun olaraq müəyyən edilir.
-5.3. COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikat şəxsin pozitiv PZR test nəticəsi tarixindən 14 gün sonra verilir.
+5.3. COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikat şəxsin pozitiv PZR test nəticəsi tarixindən 7 gün sonra verilir.[^1]
 5.4. COVID sertifikatlarının elektron və onların kağız şəklində nüsxələri eyni hüquqi qüvvəyə malikdir.
 5.5. COVID sertifikatlarının formalaşdırılması və verilməsi beynəlxalq standartlara və qabaqcıl təcrübəyə uyğun olan və etibarlılığının təsdiqlənməsi zamanı qarşılıqlı əlaqəni təmin edən format və alqoritmlərdən istifadə etməklə həyata keçirilir.
 5.6. COVID sertifikatlarının və xarici sertifikatların etibarlılığını yoxlamaq üçün Azərbaycan Respublikası Daxili İşlər Nazirliyinin, Azərbaycan Respublikası Səhiyyə Nazirliyinin, Azərbaycan Respublikası Xarici İşlər Nazirliyinin, Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin müvafiq əməkdaşları sertifikatlarda göstərilən məlumatlara, həmçinin müşayiətedici sənədlərdəki məlumatlara (təqdimatı lazım olduqda) daxil olmaq hüququna malikdirlər, lakin bu məlumatları qeydə ala və hər hansı məlumat bazasında saxlaya bilməzlər.
@@ -101,3 +101,5 @@ FORMASI
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 27 noyabr tarixli 371 nömrəli Qərarı ilə təsdiq edilmişdir. 5 nömrəli əlavə
 “İmmunitet Sertifikatı”nın
 FORMASI
+
+[^1]: 22 yanvar 2022-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “COVID-19 xəstəliyinə qarşı peyvənd olunmanı, peyvəndləməyə əks göstərişi, neqativ PZR test nəticəsini əks etdirən və COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikatların tanınması Qaydası”nın 5.3-cü bəndində “14” rəqəmləri “7” rəqəmi ilə əvəz edilmişdir.
