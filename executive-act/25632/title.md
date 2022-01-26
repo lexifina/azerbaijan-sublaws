@@ -7,7 +7,7 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Xidmət statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1. “Dəniz limanlarında yüklərin yüklənməsi-boşaldılması, hərəkəti, mövcudluğu (qalığı) və baş vermiş qəzalar haqqında” 9 №-li (liman) aylıq rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Dəniz limanlarında yüklərin yüklənməsi-boşaldılması, hərəkəti, mövcudluğu (qalığı) və baş vermiş qəzalar haqqında” 9 №-li (liman) aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.2. “Dəniz limanlarında yüklərin yüklənməsi-boşaldılması, hərəkəti, mövcudluğu (qalığı) və baş vermiş qəzalar haqqında” 9 №-li (liman) aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).[^1]
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə təqdim edilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Dövlət Statistika Komitəsinin 7 iyun 2006-cı il tarixli 24/14 saylı sərəncamı ilə təsdiq edilmiş “Yüklərin işlənməsi, hərəkəti, mövcudluğu (qalığı) haqqında” 9-dəniz (liman) №-li aylıq rəsmi statistika hesabatı forması və 25 noyabr 2005-ci il tarixli 53/14 saylı sərəncamı ilə təsdiq edilmiş “Yüklərin işlənməsi, hərəkəti və mövcudluğu (qalığı) haqqında” metodoloji tövsiyələr ləğv edilsin.
 4. Xidmət statistikası şöbəsi (Elçin Hacı):
@@ -53,3 +53,8 @@ III bölmə. Növlər üzrə yük daşınması
 Yüklərin adı A sütununda, nəqliyyat statistikası üçün yük təsnifatına uyğun kodu B sütununda, sətrin kodu C sütununda, daşınmış yüklərin həcmi 1-ci sütunda, 2-ci sütunda isə tranzit yük daşımalarının həcmi göstərilir.
 Bu bölmənin sətirlərində (sətir 50-70) növlər üzrə yük daşınmasının həcmi ildə bir dəfə olaraq, ilin yekunu üzrə doldurulur.
 71-ci sətirdə hesabatın tərtib olunmasına sərf edilən vaxt göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+13 yanvar 2022-ci il tarixli 2/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 yanvar 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 yanvar 2022-ci il tarixli 2/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 yanvar 2022-ci il) ilə 1-ci hissəsi ləğv edilmişdir.
