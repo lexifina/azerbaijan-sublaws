@@ -28,3 +28,6 @@ Azərbaycan Respublikası Prezidentinin 2012-ci il 6 iyun tarixli 648 nömrəli 
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 7 yanvar 2022-ci il
 № 5
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 sentyabr 2026-cı il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2026-cı il, “Azərbaycan” qəzeti, 24 sentyabr 2026-cı il, № 174) (Bu Qərarın 6-cı hissəsi Cəmiyyət “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı gündən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
