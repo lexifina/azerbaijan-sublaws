@@ -60,7 +60,7 @@ QAYDALARI
 14. Bu Qaydaların 13-1-ci hissəsində nəzərdə tutulan hal istisna olmaqla, dövlət qulluğuna xitam verildiyi digər hallarda dövlət qulluqçusu ona verilmiş ixtisas dərəcəsini saxlayır.[^17]
 15. Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 25.2-ci maddəsinə əsasən intizam tənbehi qaydasında dövlət qulluqçusunun ixtisas dərəcəsi (bu Qaydaların 11-ci hissəsinə uyğun olaraq verilmiş ixtisas dərəcələri istisna olmaqla) bir pillə aşağı salına bilər. İntizam tənbehinin tətbiqi qaydasında dövlət qulluqçusunun ixtisas dərəcəsi təqvim ili ərzində yalnız bir dəfə aşağı salına bilər. Bu qaydada aşağı salınmış ixtisas dərəcəsində qulluq müddəti həmin intizam tənbehinin verilməsi haqqında əmrin imzalandığı gündən hesablanır.[^18]
 15-1. İxtisas dərəcəsinin verilməsi, aşağı salınması və ixtisas dərəcəsindən məhrumetmə tətbiq olunarkən dövlət qulluqçusunun əmək kitabçasında və şəxsi işində müvafiq qeydlər edilir.[^19]
-16. Dövlət qulluqçularına bu Qaydaların 5.2-ci bəndində nəzərdə tutulan ixtisas dərəcələrinin verilməsi ilə əlaqədar mübahisələrə, ilk növbədə, ixtisas dərəcəsini verən müvafiq dövlət orqanında, həmin orqanın və ya dövlət qulluqçusunun müraciəti əsasında Azərbaycan Respublikasının Dövlət Qulluğunu İdarəetmə Şurasında və ya bilavasitə məhkəmədə baxılır.[^20]
+16. Dövlət qulluqçularına bu Qaydaların 5.2-ci bəndində nəzərdə tutulan ixtisas dərəcələrinin verilməsi ilə əlaqədar mübahisələrə, ilk növbədə, ixtisas dərəcəsini verən müvafiq dövlət orqanında, həmin orqanın və ya dövlət qulluqçusunun, habelə dövlət qulluğuna xitam verilmiş şəxsin müraciəti əsasında Azərbaycan Respublikasının Dövlət Qulluğunu İdarəetmə Şurasında və ya bilavasitə məhkəmədə baxılır.[^20]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 8, maddə 441)
 2. 16 noyabr 2005-ci il tarixli 314 nömrəli Azərbaycan Respublikası Prezidentinin Fərman (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 11, maddə 1009)
@@ -71,6 +71,7 @@ QAYDALARI
 7. 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 30 dekabr 2020-ci il, № 276)
 8. 10 mart 2021-ci il tarixli 1297 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 mart 2021-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 221)
 9. 09 avqust 2021-ci il tarixli 1414 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 10 avqust 2021-ci il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 906)
+10. 1 fevral 2022-ci il tarixli 2014 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 1 fevral 2023-cü il, “Azərbaycan” qəzeti, 2 fevral 2023-cü il, № 23)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın adında və 1-ci bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilmişdir.
@@ -159,3 +160,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^19]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 15-1-ci hissə əlavə edilmişdir.
 [^20]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 16-cı bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilmişdir.
     26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı hissəyə “Dövlət qulluqçularına” sözlərindən sonra “bu Qaydaların 5.2-ci bəndində nəzərdə tutulan” sözləri əlavə edilmişdir və həmin hissədən “ilk növbədə” sözləri çıxarılmışdır.
+    1 fevral 2022-ci il tarixli 2014 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 16-cı hissəsinə “və ya dövlət qulluqçusunun” sözlərindən sonra “, habelə dövlət qulluğuna xitam verilmiş şəxsin” sözləri əlavə edilmişdir.
