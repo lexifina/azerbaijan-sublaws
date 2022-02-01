@@ -7,7 +7,7 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Ticarət statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1. “Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) nömrəli rüblük rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) nömrəli rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.2. “Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) nömrəli rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).[^1]
 2. Qərar qəbul edildiyi gündən üç gün keçənədək Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Dövlət Statistika Komitəsinin 9 iyun 2010-cu il tarixli 31/13 №-li sərəncamı ilə təsdiq edilmiş “Fiziki şəxslərin ticarət və xidmət fəaliyyətinə dair” 1-ticarət (fiziki şəxs) nömrəli rüblük rəsmi statistika hesabatı forması və onun tərtibinə dair metodoloji izahat ləğv edilsin.
 4. Ticarət statistikası şöbəsi (R.Suleymanov):
@@ -16,9 +16,9 @@ QƏRARA ALIR:
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə edilsin.
 Sədr Arif Vəliyev
  | “Təsdiq edilmişdir” Azərbaycan Respublikası Dövlət Statistika Komitəsi Qərar № 59/13 19 iyul 2012-ci il Sədr __________________ A.Vəliyev 1 – ticarət (fiziki şəxs) №-li forma Rüblük
-R Ə S M İ S T A T İ S T İ K A H E S A B A T I Fiziki şəxslərin ticarət fəaliyyəti haqqında / Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir / Hesabat təqdim edən müəssisənin: / adı Ticarət, nəqliyyat vasitələrinin təmiri və onlara texniki qulluq fəaliyyəti, içki və yeməklərin satışı ilə məşğul olan fərdi sahibkarlardan statistika orqanlarının müəyyən etdiyi siyahı üzrə seçməyə düşmüş fiziki şəxslər yanvar, aprel, iyul və oktyabr aylarının 20-dək yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron hesabatı (məlumatı) www.azstat.org internet səhifəsində real-vaxt rejimində təqdim etməlidir.[^1] / ünvanı / rayonun (şəhərin) adı və kodu / / İdarə sənədlərinin təsnifatı üzrə formanın kodu Müəssisənin identifikasiya (statistik) kodu VÖEN Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifə :www.azstat.org / / 03108053 201_ c ilin ____ rübündə
+R Ə S M İ S T A T İ S T İ K A H E S A B A T I Fiziki şəxslərin ticarət fəaliyyəti haqqında / Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir / Hesabat təqdim edən müəssisənin: / adı Ticarət, nəqliyyat vasitələrinin təmiri və onlara texniki qulluq fəaliyyəti, içki və yeməklərin satışı ilə məşğul olan fərdi sahibkarlardan statistika orqanlarının müəyyən etdiyi siyahı üzrə seçməyə düşmüş fiziki şəxslər yanvar, aprel, iyul və oktyabr aylarının 20-dək yerləşdiyi rayonun (şəhərin) statistika orqanına və ya elektron hesabatı (məlumatı) www.azstat.org internet səhifəsində real-vaxt rejimində təqdim etməlidir.[^2] / ünvanı / rayonun (şəhərin) adı və kodu / / İdarə sənədlərinin təsnifatı üzrə formanın kodu Müəssisənin identifikasiya (statistik) kodu VÖEN Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifə :www.azstat.org / / 03108053 201_ c ilin ____ rübündə
 I bölmə. Pərakəndə ticarət dövriyyəsinin əsas göstəriciləri haqqında, manatla
-Sətrin kodu | Göstəricilərin adı | 201_ c_ ilin “__” rübündə[^2]
+Sətrin kodu | Göstəricilərin adı | 201_ c_ ilin “__” rübündə[^3]
 A | B | 1
 010 | Pərakəndə ticarət dövriyyəsinin həcmi
 011 | ondan: ərzaq mallarının dövriyyəsi
@@ -43,7 +43,7 @@ Sətrin kodu | Göstəricilərin adı | 201_ c_ ilin “__” rübündə
 A | B | 1
 025 | Əldə edilən ümumi gəlir
 026 | Çəkilmiş xərclər
-026-1[^3] | o cümlədən: məhsul istehsalı, satışı və xidmətlərin göstərilməsi ilə bağlı mal və materialların alınmasına çəkilmiş xərclər (satış üçün alınmış mallar istisna olmaqla)
+026-1[^4] | o cümlədən: məhsul istehsalı, satışı və xidmətlərin göstərilməsi ilə bağlı mal və materialların alınmasına çəkilmiş xərclər (satış üçün alınmış mallar istisna olmaqla)
 026-2 | elektrik enerjisi xərcləri
 026-3 | nəqliyyat xərcləri
 026-4 | sosial sığorta üzrə ödənişlər
@@ -58,7 +58,7 @@ A | B | 1
 026-13 | sadələşdirilmiş vergi
 027 | İşçilərin sayı, nəfərlə
 028 | ondan: əcnəbi işçilərin sayı
-028-1[^4] | Sahibkarın özü və məşğul ailə üzvlərinin sayı, nəfər
+028-1[^5] | Sahibkarın özü və məşğul ailə üzvlərinin sayı, nəfər
 029 | Pərakəndə ticarətdə işçilərin sayı
 030 | Topdansatış ticarətdə işçilərin sayı
 031 | Əmək haqqının məbləği
@@ -74,14 +74,14 @@ A | B | 1
 038 | ondan: apteklər
 039 | Meyvə, tərəvəz, kartof və s. anbarların sayı, vahid
 040 | Yanacaq doldurma məntəqələrinin sayı, vahid
-041[^5] | İaşə obyektlərində oturacaq yerlərinin sayı, yer
-V bölmə. Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında, manatla[^6]
-Növün adı | Sətrin kodu*) | Növün kodu*) | Pərakəndə satış (010-cu sətir) | Topdan satış (018-ci sətir) | Topdan satış ticarətdə müqavilə əsasında təqdim edilən mallar üzrə gəlir (024-cü sətir) | Pərakəndə ticarətdə əmtəə qalığı (016-cı sətir) | Topdansatış ticarətdə əmtəə qalığı (023-cü sətir) | Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmətlər (025-ci sətir)[^7]
-A | B | C | 1 | 2 | 3 | 4 | 5 | 6[^8]
+041[^6] | İaşə obyektlərində oturacaq yerlərinin sayı, yer
+V bölmə. Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında, manatla[^7]
+Növün adı | Sətrin kodu*) | Növün kodu*) | Pərakəndə satış (010-cu sətir) | Topdan satış (018-ci sətir) | Topdan satış ticarətdə müqavilə əsasında təqdim edilən mallar üzrə gəlir (024-cü sətir) | Pərakəndə ticarətdə əmtəə qalığı (016-cı sətir) | Topdansatış ticarətdə əmtəə qalığı (023-cü sətir) | Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmətlər (025-ci sətir)[^8]
+A | B | C | 1 | 2 | 3 | 4 | 5 | 6[^9]
  | 56 |  | x | x | x | x | x
  | 56 |  | x | x | x | x | x
  | 60 |  | x | x | x | x | x
- | 60[^9] |  | x | x | x | x | x
+ | 60[^10] |  | x | x | x | x | x
  | 70 |  |  | x | x |  | x | x
  | 70 |  |  | x | x |  | x | x
  | 70 |  |  | x | x |  | x | x
@@ -135,8 +135,8 @@ A | B | C | 1 | 2 | 3 | 4 | 5 | 6[^8]
  | 90 |  | x | x |  | x | x | x
  | 90 |  | x | x |  | x | x | x
  | 90 |  | x | x |  | x | x | x
-QEYD: V bölmə göstərişin 1№, 2№, 3№ və 4№-li əlavələri əsasında doldurulur.[^10]
-VI bölmə. Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin əsas göstəriciləri haqqında, manatla[^11]
+QEYD: V bölmə göstərişin 1№, 2№, 3№ və 4№-li əlavələri əsasında doldurulur.[^11]
+VI bölmə. Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin əsas göstəriciləri haqqında, manatla[^12]
 Sətrin kodu | Göstəricilərin adı | 201 –c_ ilin “___” rübündə
 A | B | 1
 050 | Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin həcmi
@@ -177,10 +177,10 @@ III bölmə. Digər iqtisadi göstəricilər haqqında
 “025” sətrində fərdi sahibkarların əsas və digər fəaliyyət növləri üzrə əldə etdiyi ümumi gəlir göstərilir. Pərakəndə və topdansatış ticarət fəaliyyəti üzrə bu göstərici malların alış və satış qiymətləri arasındakı fərqlə ölçülür;
 “026” sətrində fərdi sahibkarların əsas və digər fəaliyyət növləri üzrə çəkdiyi xərclərin həcmi göstərilir. Bu xərclərə pərakəndə və ya topdansatış ticarətdə satmaq üçün fərdi sahibkarın hesabat rübündə əldə etdiyi malların dəyəri daxil edilmir;
 “026-1”-dən “026-9”-dək sətirlərdə çəkilmiş xərclərin növlər üzrə bölgüsü göstərilir;
-“026-10” sətrində vergi orqanlarına ödənişlərin həcmi və “026-11”-dən “026-13”-dək sətirlərdə vergilərin növlər üzrə bölgüsü göstərilir;[^12]
+“026-10” sətrində vergi orqanlarına ödənişlərin həcmi və “026-11”-dən “026-13”-dək sətirlərdə vergilərin növlər üzrə bölgüsü göstərilir;[^13]
 “027” sətrində hesabat rübünün sonuna işçilərin sayı göstərilir. İşçi-işəgötürənlə fərdi qaydada yazılı əmək müqaviləsi (kontrakt) bağlayaraq müvafiq iş yerində haqqı ödənilməklə çalışan fiziki şəxsdir.
 “028” sətrində əcnəbi işçilərin sayı göstərilir;
-“028-1” sətrində sahibkarın özü və məşğul ailə üzvlərinin sayına dair məlumat göstərilir;[^13]
+“028-1” sətrində sahibkarın özü və məşğul ailə üzvlərinin sayına dair məlumat göstərilir;[^14]
 “029” sətrində pərakəndə ticarətdə işçilərin sayı göstərilir;
 “030” sətrində topdansatış ticarətdə işçilərin sayı göstərilir;
 “031” sətrində xərclərin ümumi məbləğindən əmək haqqının məbləği göstərilir. Əmək haqqı – müvafiq iş vaxtı ərzində əmək funksiyasını yerinə yetirmək üçün əmək müqaviləsi ilə müəyyən edilmiş, işçinin gördüyü işə (göstərdiyi xidmətlərə) görə işəgötürən tərəfindən pul və natura formasında ödənilən gündəlik və ya aylıq məbləğ, habelə ona edilən əlavələrin, mükafatların və digər ödənclərin məcmusudur;
@@ -189,7 +189,7 @@ III bölmə. Digər iqtisadi göstəricilər haqqında
 IV bölmə. Ticarət və anbar şəbəkəsi haqqında
 “A” sütununda göstəricilərin sıra sayı göstərilir;
 “B” sütununda göstəricilərin adı göstərilir;
-“1” sütununda hesabat rübündə ticarət, iaşə və anbar şəbəkəsinin sayı göstərilir və bu sütun aşağıdakı göstəricilər (sətirlər) üzrə doldurulur:[^14]
+“1” sütununda hesabat rübündə ticarət, iaşə və anbar şəbəkəsinin sayı göstərilir və bu sütun aşağıdakı göstəricilər (sətirlər) üzrə doldurulur:[^15]
 “034” sətrində mağazaların sayı göstərilir. Bir binada bir neçə ticarət yeri olan, bir müdiriyyətlə idarə olunan mağaza bir mağaza kimi uçota alınır. Bir mağaza bir neçə binada yerləşərsə, hətta bir müdiriyyətlə idarə olunarsa belə, hər bir bina ayrıca mağaza kimi uçota alınır;
 “035” sətrində aptek mağazalarının sayı göstərilir;
 “036” sətrində mağazaların ticarət sahəsi göstərilir. Ticarət sahəsi malların satılması və alıcıya xidmət göstərilməsi üçün ayrılmış sahələrin cəmidir;
@@ -197,28 +197,28 @@ IV bölmə. Ticarət və anbar şəbəkəsi haqqında
 “038” sətrində aptek köşklərinin sayı göstərilir;
 “039” sətrində tərəvəz, meyvə, kartof saxlama və digər anbarların sayı haqqında məlumatlar göstərilir. Anbarlar, soyuducu-anbarlar ayrı-ayrı şöbələrə (kameralara) bölünübsə, o vaxt onların sayından asılı olmayaraq hesabatda bir anbar (soyuducu) kimi göstərilir;
 “040” sətrində yanacaq doldurma məntəqələrinin sayı göstərilir;
-“041” sətrində iaşə obyektlərində oturacaq yerlərinin sayı göstərilir.[^15]
-V bölmə. Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında[^16]
-Bu bölmə pərakəndə və topdansatış ticarətdə satılan əmtəə növlərinin, nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmət növlərinin adı və kodu haqqında 1№, 2№, 3№ və 4№-li əlavələr əsasında tərtib edilir:[^17]
+“041” sətrində iaşə obyektlərində oturacaq yerlərinin sayı göstərilir.[^16]
+V bölmə. Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında[^17]
+Bu bölmə pərakəndə və topdansatış ticarətdə satılan əmtəə növlərinin, nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmət növlərinin adı və kodu haqqında 1№, 2№, 3№ və 4№-li əlavələr əsasında tərtib edilir:[^18]
 “1№- li əlavə”də-pərakəndə ticarətdə satılan malların siyahısı verilir;
 “2№- li əlavə”də-topdansatış ticarətdə satılan malların siyahısı verilir;
 “3№-li əlavə”də-topdansatış ticarətdə müqavilə əsasında vasitəçilik fəaliyyəti üzrə satılan malların siyahısı verilir;
-“4№-li əlavə”də - nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmətlərin siyahısı verilir;[^18]
-“A” sütununda 1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin adı göstərilir;[^19]
-“B” sütununda ticarət və xidmət növlərinə uyğun olaraq aşağıdakı kodlar göstərilir:[^20]
-“56” kodu - içki və yeməklərin satışı üzrə xidmət növünü əks etdirir;[^21]
-“60” kodu – nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmət növünü əks etdirir;[^22]
+“4№-li əlavə”də - nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmətlərin siyahısı verilir;[^19]
+“A” sütununda 1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin adı göstərilir;[^20]
+“B” sütununda ticarət və xidmət növlərinə uyğun olaraq aşağıdakı kodlar göstərilir:[^21]
+“56” kodu - içki və yeməklərin satışı üzrə xidmət növünü əks etdirir;[^22]
+“60” kodu – nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmət növünü əks etdirir;[^23]
 “70” kodu – pərakəndə ticarət növünü əks etdirir;
 “80” kodu – topdansatış ticarət növünü əks etdirir;
 “90” kodu – topdansatış ticarətdə müqavilə əsasında vasitəçilik fəaliyyətini əks etdirir;
-“C” sütununda “1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin kodları yazılır;[^23]
+“C” sütununda “1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin kodları yazılır;[^24]
 “1” sütununda pərakəndə ticarətdə satılmış malların əmtəə növləri üzrə dəyər ifadəsində həcmi göstərilir;
 “2” sütununda topdansatış ticarətdə satılmış malların əmtəə növləri üzrə dəyər ifadəsində həcmi göstərilir;
 “3” sütununda topdansatış ticarətdə müqavilə əsasında vasitəçilik fəaliyyəti üzrə əldə edilən gəlirin dəyər ifadəsində həcmi göstərilir;
 “4” sütununda pərakəndə ticarətdə əmtəə növləri üzrə qalığın dəyər ifadəsində həcmi göstərilir;
 “5” sütununda topdansatış ticarətdə əmtəə növləri üzrə qalığın dəyər ifadəsində həcmi göstərilir;
-“6” sütununda nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmətlərin növlər üzrə həcmi göstərilir.[^24]
-VI bölmə. Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin əsas göstəriciləri haqqında[^25]
+“6” sütununda nəqliyyat vasitələrinin təmiri və onlara texniki qulluq, içki və yeməklərin satışı üzrə xidmətlərin növlər üzrə həcmi göstərilir.[^25]
+VI bölmə. Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin əsas göstəriciləri haqqında[^26]
 “A” sütununda göstəricilərin sıra sayı göstərilir;
 “B” sütununda göstəricilərin adı göstərilir;
 “1” sütununda hesabat rübündə göstəricilərin həcmi göstərilir və bu sütun aşağıdakı göstəricilər (sətirlər) üzrə doldurulur:
@@ -521,8 +521,8 @@ Məhsul Növlərinin Təsnifatı üzrə siyahısı
 125 | 46.18.11.00 | Əczaçılıq və tibb mallarının, ətriyyat və tualet əşyalarının və təmizləyici-yuyucu maddələrin topdan satışı
 126 | 46.18.12.00 | Oyun və oyuncaqların, idman mallarının, velosipedlərin, kitabların, qəzetlərin, jurnalların və dəftərxana məmulatlarının, musiqi alətlərinin, saatların, zərgərlik məmulatlarının, fotoqrafiya və optik avadanlıqların topdan satışı
 127 | 46.18.19.00 | Digər qruplara daxil edilməyən sair xüsusi malların topdan satışı
- |  | 4 № ƏLAVƏ[^26]
-Məhsul Növləri Təsnifatı üzrə xidmətlərin siyahısı[^27]
+ |  | 4 № ƏLAVƏ[^27]
+Məhsul Növləri Təsnifatı üzrə xidmətlərin siyahısı[^28]
 Sıra №si | MNT-üzrə kodu | MNT üzrə adı
 600 |  | Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlər
 001 | 45.20.11.00 | Sərnişin daşınmalarını yerinə yetirən nəqliyyat vasitələrinə adi texniki qulluq və təmir üzrə xidmətlər, elektrik sisteminin, şin və gövdələrin təmiri üzrə xidmətlər istisna olmaqla
@@ -535,7 +535,7 @@ Sıra №si | MNT-üzrə kodu | MNT üzrə adı
 008 | 45.20.30.10 | Nəqliyyat vasitələrinin yuyulması və təmizlənməsi
 009 | 45.20.30.40 | Nəqliyyat vasitələrinə yolda təcili texniki qulluq göstərilməsi üzrə xidmətlər
 010 | 45.40.50.00 | Motosikletlərin təmiri və onlara texniki xidmət
-560[^28] | İçki və yeməklərin satışı üzrə xidmətlər
+560[^29] | İçki və yeməklərin satışı üzrə xidmətlər
 011 | 56.10.11.10 | Tam restoran xidməti göstərilməklə iaşə xidmətləri (şadlıq evlərinin (saraylarının) xidmətləri nəzərə alınmadan
 012 | 56.10.11.20 | Şadlıq evlərinin (saraylarının) iaşə xidmətləri
 013 | 56.10.12.00 | Dəmir yolu vaqon-restoranlarında və gəmilərdə iaşə xidmətləri
@@ -548,40 +548,42 @@ Sıra №si | MNT-üzrə kodu | MNT üzrə adı
 020 | 56.30.10.00 | İçkilərin satışı üzrə xidmətlər
 021 | 56.10.19.00 | Sair iaşə xidmətləri
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı
-21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı
+1. 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013)
+2. 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015)
+3. 27 avqust 2021-ci il tarixli 17/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108271713, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 08 sentyabr 2021)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə rəsmi statistika hesabatı formasının birinci səhifəsində hesabatın təqdim edilməsinə dair cümlədə “Ticarətlə” sözü “Ticarət, nəqliyyat vasitələrinin təmiri və onlara texniki qulluq fəaliyyəti, içki və yeməklərin satışı ilə” sözləri ilə əvəz edilmişdir.
-[^2]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə rəsmi statistika hesabatı formasının I, II, III və IV bölmələrinin 1-ci sütunun adında “2013-cü ilin “__” rübündə” sözləri “201_ c_ ilin “__” rübündə” sözləri ilə əvəz edilmişdir.
-[^3]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə “Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) №-li rəsmi statistika hesabatı formasının (bundan sonra-hesabat forması) III bölməsinin “026” sətrindən sonra yeni 026-1-026-13 yarımbəndlər əlavə edilmişdir.
-[^4]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) №-li rəsmi statistika hesabatı formasının (bundan sonra-hesabat forması) III bölməsinin “028” sətrindən sonra yeni sətir əlavə edilmişdir.
-[^5]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının IV bölməsinin “040” sətrindən sonra “İaşə obyektlərində oturacaq yerlərinin sayı, yer” adlı “041” sətri əlavə edilmişdir.
-[^6]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının V bölməsinin adında “Əmtəə növləri üzrə ticarət dövriyyəsi və əmtəə qalığı haqqında, manatla” sözləri “Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında, manatla” sözləri ilə əvəz edilmişdir; həmin bölmənin “A” sütunun adında “Əmtəələrin adı” sözləri “növün adı” sözləri ilə əvəz edilmişdir, “C” sütunun adında “əmtəələrin kodu” sözləri “növün kodu” sözləri ilə əvəz edilmişdir.
-[^7]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının V bölməsinin “5” sütunundan sonra yeni məzmunda “6” sütunu əlavə edilmişdir.
-    21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının V bölməsinin “6” sütununun adında “texniki qulluq” sözlərindən sonra “, içki və yeməklərin satışı” sözləri əlavə edilmişdir.
-[^8]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının V bölməsinin “6” sütununun bütün hallarda “70”, “80” və “90” sətirlərində “x” işarələri qeyd edilmişdir.
-[^9]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının V bölməsinin birinci halda “70” sətrindən əvvəl yeni (56, 56, 60, 60) sətirlər əlavə edilmişdir.
-[^10]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının “Əmtəə növləri üzrə ticarət dövriyyəsi və əmtəə qalığı haqqında, manatla” V bölməsinin “QEYD” hissəsində “V bölmə metodoloji izahatın 1, 2 və 3 №-li əlavələri əsasında doldurulur” sözləri “V bölmə göstərişin 1№, 2№, 3№ və 4№-li əlavələri əsasında doldurulur” sözləri ilə əvəz edilmişdir.
-[^11]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasına V bölmədən sonra yeni məzmunda VI bölmə əlavə edilmişdir.
-[^12]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişin III bölməsinə 10-cu sətirdən sonra ““026-1”-dən “026-9”-dək sətirlərdə çəkilmiş xərclərin növlər üzrə bölgüsü göstərilir;” sözləri və ““026-10” sətrində vergi orqanlarına ödənişlərin həcmi və “026-11”-dən “026-13”-dək sətirlərdə vergilərin növlər üzrə bölgüsü göstərilir;” sözləri əlavə edilmişdir.
-[^13]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişin III bölməsinə 14-cü sətirdən sonra ““028-1” sətrində sahibkarın özü və məşğul ailə üzvlərinin sayına dair məlumat göstərilir;” sözləri əlavə edilmişdir.
-[^14]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının doldurulmasına dair göstərişin IV bölməsinin 3-cü abzasında “ticarət” sözündən sonra “, iaşə” sözü əlavə edilmişdir.
-[^15]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişin IV bölməsinin 10-cu abzasında nöqtə işarəsi nöqtəli-vergül işarəsi ilə əvəz edilmişdir və ““041” sətrində iaşə obyektlərində oturacaq yerlərinin sayı göstərilir.” abzası əlavə edilmişdir.
-[^16]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə “Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) №-li rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in V bölməsinin adında “Əmtəə növləri üzrə ticarət dövriyyəsi və əmtəə qalığı haqqında” sözləri “Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında” sözləri ilə əvəz edilmişdir və həmin bölmənin 1-ci abzası yeni redaksiyada verilmişdir.
+[^1]: 27 avqust 2021-ci il tarixli 17/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108271713, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 08 sentyabr 2021) ilə 1-ci hissə ləğv edilmişdir.
+[^2]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) ilə rəsmi statistika hesabatı formasının birinci səhifəsində hesabatın təqdim edilməsinə dair cümlədə “Ticarətlə” sözü “Ticarət, nəqliyyat vasitələrinin təmiri və onlara texniki qulluq fəaliyyəti, içki və yeməklərin satışı ilə” sözləri ilə əvəz edilmişdir.
+[^3]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) rəsmi statistika hesabatı formasının I, II, III və IV bölmələrinin 1-ci sütunun adında “2013-cü ilin “__” rübündə” sözləri “201_ c_ ilin “__” rübündə” sözləri ilə əvəz edilmişdir.
+[^4]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə “Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) №-li rəsmi statistika hesabatı formasının (bundan sonra-hesabat forması) III bölməsinin “026” sətrindən sonra yeni 026-1-026-13 yarımbəndlər əlavə edilmişdir.
+[^5]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) №-li rəsmi statistika hesabatı formasının (bundan sonra-hesabat forması) III bölməsinin “028” sətrindən sonra yeni sətir əlavə edilmişdir.
+[^6]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) hesabat formasının IV bölməsinin “040” sətrindən sonra “İaşə obyektlərində oturacaq yerlərinin sayı, yer” adlı “041” sətri əlavə edilmişdir.
+[^7]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə hesabat formasının V bölməsinin adında “Əmtəə növləri üzrə ticarət dövriyyəsi və əmtəə qalığı haqqında, manatla” sözləri “Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında, manatla” sözləri ilə əvəz edilmişdir; həmin bölmənin “A” sütunun adında “Əmtəələrin adı” sözləri “növün adı” sözləri ilə əvəz edilmişdir, “C” sütunun adında “əmtəələrin kodu” sözləri “növün kodu” sözləri ilə əvəz edilmişdir.
+[^8]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə hesabat formasının V bölməsinin “5” sütunundan sonra yeni məzmunda “6” sütunu əlavə edilmişdir.
+    21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) hesabat formasının V bölməsinin “6” sütununun adında “texniki qulluq” sözlərindən sonra “, içki və yeməklərin satışı” sözləri əlavə edilmişdir.
+[^9]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) hesabat formasının V bölməsinin “6” sütununun bütün hallarda “70”, “80” və “90” sətirlərində “x” işarələri qeyd edilmişdir.
+[^10]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) hesabat formasının V bölməsinin birinci halda “70” sətrindən əvvəl yeni (56, 56, 60, 60) sətirlər əlavə edilmişdir.
+[^11]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə hesabat formasının “Əmtəə növləri üzrə ticarət dövriyyəsi və əmtəə qalığı haqqında, manatla” V bölməsinin “QEYD” hissəsində “V bölmə metodoloji izahatın 1, 2 və 3 №-li əlavələri əsasında doldurulur” sözləri “V bölmə göstərişin 1№, 2№, 3№ və 4№-li əlavələri əsasında doldurulur” sözləri ilə əvəz edilmişdir.
+[^12]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə hesabat formasına V bölmədən sonra yeni məzmunda VI bölmə əlavə edilmişdir.
+[^13]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişin III bölməsinə 10-cu sətirdən sonra ““026-1”-dən “026-9”-dək sətirlərdə çəkilmiş xərclərin növlər üzrə bölgüsü göstərilir;” sözləri və ““026-10” sətrində vergi orqanlarına ödənişlərin həcmi və “026-11”-dən “026-13”-dək sətirlərdə vergilərin növlər üzrə bölgüsü göstərilir;” sözləri əlavə edilmişdir.
+[^14]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişin III bölməsinə 14-cü sətirdən sonra ““028-1” sətrində sahibkarın özü və məşğul ailə üzvlərinin sayına dair məlumat göstərilir;” sözləri əlavə edilmişdir.
+[^15]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) hesabat formasının doldurulmasına dair göstərişin IV bölməsinin 3-cü abzasında “ticarət” sözündən sonra “, iaşə” sözü əlavə edilmişdir.
+[^16]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) göstərişin IV bölməsinin 10-cu abzasında nöqtə işarəsi nöqtəli-vergül işarəsi ilə əvəz edilmişdir və ““041” sətrində iaşə obyektlərində oturacaq yerlərinin sayı göstərilir.” abzası əlavə edilmişdir.
+[^17]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə “Fiziki şəxslərin ticarət fəaliyyəti haqqında” 1-ticarət (fiziki şəxs) №-li rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in V bölməsinin adında “Əmtəə növləri üzrə ticarət dövriyyəsi və əmtəə qalığı haqqında” sözləri “Əmtəə və xidmətlərin növlər üzrə bölgüsü haqqında” sözləri ilə əvəz edilmişdir və həmin bölmənin 1-ci abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Bu bölmə ticarətdə satılan əmtəə növlərinin adı və kodu haqqında 1№, 2№ və 3№- li əlavələr əsasında tərtib edilir:
-[^17]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişin V bölməsinin 1-ci, 5-ci və 18-ci abzaslarında “texniki qulluq” sözlərindən sonra “, içki və yeməklərin satışı” sözləri əlavə edilmişdir.
-[^18]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişinin V bölməsində 6-cı sətirdən sonra ““4№-li əlavə”də - nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin siyahısı verilir;” sözləri əlavə edilmişdir.
-[^19]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişinin V bölməsində 7-ci sətir üzrə ““A” sütununda 1№, 2№ və 3№-li əlavələr üzrə əmtəə növlərinin adı göstərilir;” sözləri ““A” sütununda 1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin adı göstərilir;” sözləri ilə əvəz edilmişdir.
-[^20]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişinin V bölməsində 8-ci sətir üzrə ““B” sütununda ticarətin fəaliyyət növlərinə uyğun olaraq aşağıdakı kodlar göstərilir:” sözləri ““B” sütununda ticarət və xidmət növlərinə uyğun olaraq aşağıdakı kodlar göstərilir:” sözləri ilə əvəz edilmişdir.
-[^21]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişin V bölməsinin 7-ci abzasından sonra ““56” kodu - içki və yeməklərin satışı üzrə xidmət növünü əks etdirir;” abzası əlavə edilmişdir.
-[^22]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişinin V bölməsində 8-ci sətirdən sonra ““60” kodu – nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmət növünü əks etdirir;” sözləri əlavə edilmişdir.
-[^23]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişinin V bölməsində 13-cü sətir üzrə ““C” sütununda 1№, 2№ və 3№-li əlavələr üzrə əmtəə növlərinin kodları yazılır;” sözləri ““C” sütununda “1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin kodları yazılır;” sözləri ilə əvəz edilmişdir.
-[^24]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişinin V bölməsində 23-cü sətirdən sonra “6” sütununda nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin növlər üzrə həcmi göstərilir.” sözləri əlavə edilmişdir.
-[^25]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişin V bölməsində 23-cü sətirdən sonra “VI bölmə. Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin əsas göstəriciləri haqqında” VI bölmə əlavə edilmişdir.
-[^26]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə göstərişə “Məhsul Növləri Təsnifatı üzrə nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin siyahısı”na dair “4№-li əlavə” əlavə olunmuşdur.
-[^27]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının doldurulmasına dair göstərişin “4 №-li əlavə”sinin adı yeni redaksiyada verilmişdir.
+[^18]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) göstərişin V bölməsinin 1-ci, 5-ci və 18-ci abzaslarında “texniki qulluq” sözlərindən sonra “, içki və yeməklərin satışı” sözləri əlavə edilmişdir.
+[^19]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişinin V bölməsində 6-cı sətirdən sonra ““4№-li əlavə”də - nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin siyahısı verilir;” sözləri əlavə edilmişdir.
+[^20]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişinin V bölməsində 7-ci sətir üzrə ““A” sütununda 1№, 2№ və 3№-li əlavələr üzrə əmtəə növlərinin adı göstərilir;” sözləri ““A” sütununda 1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin adı göstərilir;” sözləri ilə əvəz edilmişdir.
+[^21]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişinin V bölməsində 8-ci sətir üzrə ““B” sütununda ticarətin fəaliyyət növlərinə uyğun olaraq aşağıdakı kodlar göstərilir:” sözləri ““B” sütununda ticarət və xidmət növlərinə uyğun olaraq aşağıdakı kodlar göstərilir:” sözləri ilə əvəz edilmişdir.
+[^22]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) göstərişin V bölməsinin 7-ci abzasından sonra ““56” kodu - içki və yeməklərin satışı üzrə xidmət növünü əks etdirir;” abzası əlavə edilmişdir.
+[^23]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişinin V bölməsində 8-ci sətirdən sonra ““60” kodu – nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmət növünü əks etdirir;” sözləri əlavə edilmişdir.
+[^24]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişinin V bölməsində 13-cü sətir üzrə ““C” sütununda 1№, 2№ və 3№-li əlavələr üzrə əmtəə növlərinin kodları yazılır;” sözləri ““C” sütununda “1№, 2№, 3№ və 4№-li əlavələr üzrə əmtəə və xidmət növlərinin kodları yazılır;” sözləri ilə əvəz edilmişdir.
+[^25]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişinin V bölməsində 23-cü sətirdən sonra “6” sütununda nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin növlər üzrə həcmi göstərilir.” sözləri əlavə edilmişdir.
+[^26]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişin V bölməsində 23-cü sətirdən sonra “VI bölmə. Nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin əsas göstəriciləri haqqında” VI bölmə əlavə edilmişdir.
+[^27]: 9 sentyabr 2013-cü il tarixli 106/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201309090106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2013) ilə göstərişə “Məhsul Növləri Təsnifatı üzrə nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin siyahısı”na dair “4№-li əlavə” əlavə olunmuşdur.
+[^28]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) hesabat formasının doldurulmasına dair göstərişin “4 №-li əlavə”sinin adı yeni redaksiyada verilmişdir.
     Əvvəli redaksiyada deyilirdi:
     Məhsul Növləri Təsnifatı üzrə nəqliyyat vasitələrinin təmiri və onlara texniki qulluq üzrə xidmətlərin siyahısı
-[^28]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə hesabat formasının doldurulmasına dair göstərişin “4 №-li əlavə”sinin “010” sətrindən sonra yeni sətirlər əlavə edilmişdir.
+[^29]: 21 iyul 2015-ci il tarixli 26/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı ilə (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201507212613, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 iyul 2015) hesabat formasının doldurulmasına dair göstərişin “4 №-li əlavə”sinin “010” sətrindən sonra yeni sətirlər əlavə edilmişdir.
