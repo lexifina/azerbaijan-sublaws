@@ -82,21 +82,29 @@ Sıra №-si | Əşyaların adı | Bir nəfər üçün miqdarı | İstifadə mü
 2.31. | Qara rəngli göndən şalvar kəməri | 1 ədəd | 2 il
 2.32. | Qalstuk üçün sıxac | 2 ədəd | 5 il
 3. Bütün şəxsi heyət üçün səhra geyim forması
-3.1. | Tünd-göy rəngli hərbi nümunəli kepi | 1 ədəd | 2 il
-3.2. | Tünd-göy rəngli hərbi nümunəli qış papağı | 1 ədəd | 3 il
-3.3. | Tünd-göy rəngli isti içlikli gödəkcə (poqonlarla və qol nişanı ilə) | 1 ədəd | 5 il
-3.4. | Tünd-göy rəngli hərbi nümunəli köynək (poqonlarla) və şalvar | 1 dəst | 2 il
-3.5. | Tünd-göy rəngli mayka | 2 ədəd | 1 il
+3.1. | Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş yay papağı[^3] | 1 ədəd | 2 il
+3.2. | Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş qış papağı[^4] | 1 ədəd | 3 il
+3.3. | Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş isti içlikli qış gödəkcəsi[^5] | 1 ədəd | 5 il
+3.4. | Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş yay gödəkcəsi (poqonlarla) və şalvar[^6] | 1 dəst | 2 il
+3.4-1. | Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş qısaqol yay köynəyi və şalvar[^7] | 1 dəst | 2 il
+3.5. | Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş mayka (qış üçün qalın, yay üçün nazik)[^8] | 2 ədəd | 1 il
 3.6. | Sarı rəngli yay örtüyü (orta rəis heyəti və kiçik heyət üçün) | 1 ədəd | 3 il
 3.7. | Qara rəngli əlcək | 1 cüt | 3 il
 3.8. | Qara rəngli corab | 4 cüt | 1 il
 3.9. | Qara rəngli hərbi nümunəli uzunboğaz çəkmə | 1 cüt | 3 il
 3.10. | Xüsusi bel kəməri (orta rəis heyəti və kiçik heyət üçün) | 1 ədəd | 3 il
-Qeyd. Fərqlənmə nişanları ali, baş, orta rəis heyətinə və kiçik heyətə daxil olan vəzifəli şəxslərə hər geyim forması üçün 1,5 il müddətinə verilir.[^3]
+Qeyd. Fərqlənmə nişanları ali, baş, orta rəis heyətinə və kiçik heyətə daxil olan vəzifəli şəxslərə hər geyim forması üçün 1,5 il müddətinə verilir.[^9]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 fevral 2015-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 2, maddə 240)
+2. 28 yanvar 2022-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 fevral 2022-ci il, № 22, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 81)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2015-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları"nın 1.1-ci, 1.26-cı, 1.27-ci, 2.7-ci, 2.24-cü bəndlərdə "5 il" sözləri "4 il" sözləri ilə, 1.3-cü, 1.6-cı, 2.3-cü bəndlərdə "3 il" sözləri "1,5 il" sözləri ilə, 1.4-cü, 1.5-ci, 2.2-ci, 2.4-cü, 2.5-ci bəndlərdə "2 il" sözləri "1,5 il" sözləri ilə, 1.14-cü, 1.15-ci, 1.23-cü, 1.24-cü, 1.25-ci, 2.13-cü, 2.14-cü bəndlərdə "3 il" sözləri "2 il" sözləri ilə, 1.22-ci, 2.19-cu bəndlərdə "2 il" sözləri "1 il" sözləri ilə, 1.32-ci, 1.33-cü, 2.29-cu, 2.30-cu bəndlərdə "3 il" sözləri "1 il" sözləri ilə, 1.34-cü, 2.31-ci bəndlərdə "5 il" sözləri "2 il" sözləri ilə, 1.35-ci, 2.32-ci bəndlərdə "1 ədəd" sözləri "2 ədəd" sözləri ilə, 3.10-cu bənddə "6 il" sözləri "3 il" sözləri ilə əvəz edilmişdir.
 [^2]: 26 fevral 2015-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları"nın 11.7-ci, 1.10-cu, 1.11-ci, 1.18-ci, 2.9-cu, 2.10-cu, 2.17-ci, 2.18-ci, 3.3-cü bəndlərdən "(poqonlarla və qol nişanı ilə)" sözləri, 1.8-ci, 1.9-cu, 1.12-ci, 1.13-cü, 1.14-cü, 1.15-ci, 2.6-cı, 2.8-ci, 2.11-ci, 2.12-ci, 2.13-cü, 2.14-cü bəndlərdən "(poqonlarla, qol və yaxa nişanları ilə)" sözləri, 1.16-cı, 2.15-ci və 3.4-cü bəndlərdən "(poqonlarla)" sözləri çıxarılmışdır.
-[^3]: 26 fevral 2015-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları"nın cədvəlin sonuna yeni məzmunda "Qeyd" əlavə edilmişdir.
+[^3]: 28 yanvar 2022-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları”nın 3.1-ci bəndində “Tünd-göy rəngli hərbi nümunəli kepi” sözləri “Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş yay papağı” sözləri ilə əvəz edilmişdir.
+[^4]: 28 yanvar 2022-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları”nın 3.2-ci bəndində “Tünd-göy rəngli hərbi nümunəli qış papağı” sözləri “Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş qış papağı” sözləri ilə əvəz edilmişdir.
+[^5]: 28 yanvar 2022-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları”nın 3.3-cü bəndində “Tünd-göy rəngli isti içlikli gödəkcə” sözləri “Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş isti içlikli qış gödəkcəsi” sözləri ilə əvəz edilmişdir.
+[^6]: 28 yanvar 2022-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları”nın 3.4-cü bəndində “Tünd-göy rəngli hərbi nümunəli köynək” sözləri “Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş yay gödəkcəsi” sözləri ilə əvəz edilmişdir.
+[^7]: 28 yanvar 2022-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları”na yeni məzmunda 3.4-1-ci bənd əlavə edilmişdir.
+[^8]: 28 yanvar 2022-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları”nın 3.5-ci bəndində “Tünd-göy rəngli mayka” sözləri “Açıq mavi, qara və boz rənglərlə kamuflyaj edilmiş mayka (qış üçün qalın, yay üçün nazik)” sözləri ilə əvəz edilmişdir.
+[^9]: 26 fevral 2015-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin xüsusi geyim forması və fərqlənmə nişanları ilə təchizat Normaları"nın cədvəlin sonuna yeni məzmunda "Qeyd" əlavə edilmişdir.
