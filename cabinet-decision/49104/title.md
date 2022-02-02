@@ -1,0 +1,10 @@
+“Yerin təkinin istifadəyə birbaşa danışıqlar yolu ilə verilməsi hallarının Siyahısı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 10 may tarixli 216 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Prezidentinin “Yerin təkindən istifadə olunmasının, onun mühafizəsi və idarə edilməsi mexanizmlərinin təkmilləşdirilməsi, bu sahəyə dövlət nəzarətinin gücləndirilməsi tədbirləri haqqında” 2018-ci il 16 iyul tarixli 205 nömrəli və “Yerin təki haqqında”, “İstehsalat və məişət tullantıları haqqında”, “Qaz təchizatı haqqında”, “Energetika haqqında” və “Tikinti və infrastruktur obyektləri ilə əlaqədar investisiya layihələrinin xüsusi maliyyələşmə əsasında həyata keçirilməsi haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 22 oktyabr tarixli 1683-VQD nömrəli Qanununun tətbiqi haqqında” 2019-cu il 29 noyabr tarixli 865 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2021-ci il 29 may tarixli 1349 nömrəli Fərmanına əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Yerin təkinin istifadəyə birbaşa danışıqlar yolu ilə verilməsi hallarının Siyahısı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 10 may tarixli 216 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 5, maddə 950) aşağıdakı dəyişiklikər edilsin:
+1. Adına və 1-ci hissəyə “Yerin təkinin” sözlərindən sonra “(qiymətli və əlvan (o cümlədən nəcib) metallar, qiymətli daş yataqları və təzahürləri istisna olmaqla)” sözləri əlavə edilsin.
+2. Həmin Qərarla təsdiq edilmiş “Yerin təkinin istifadəyə birbaşa danışıqlar yolu ilə verilməsi hallarının Siyahısı”nın adında “Yerin təkinin” sözlərindən sonra “(qiymətli və əlvan (o cümlədən nəcib) metallar, qiymətli daş yataqları və təzahürləri istisna olmaqla)” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 29 yanvar 2022-ci il
+№ 37
