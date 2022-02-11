@@ -67,7 +67,7 @@ A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
  | 17
 B. İstifadə olunmalar, min manat
  | Sətrin №-si | Hesabat ili ərzində istifadə edilmiş vəsait, cəmi (2+3+4+7+ 8+9) | o cümlədən: |  | İlin sonuna qalıq sət.16 süt.(1+ 2+10)- sət.17süt.1
-Əmək haqqı xərcləri və işçilərə verilən digər ödənişlər üzrə xərclər | Dövlət Sosial Müdafiə Fonduna ayırmalar və əmək haqqına digər əlavələr | Malların (iş və xidmətlərin) satın alınmasına | ondan: | Əsaslı tikintiyə və əsas vəsaitlərin əldə olunmasına | Xidməti ezamiyyə xərcləri | Digər məqsədlərə
+Əmək haqqı xərcləri və işçilərə verilən digər ödənişlər üzrə xərclər | Məcburi dövlət sosial sığorta haqqı ödənişləri və əmək haqqına digər əlavələr[^2] | Malların (iş və xidmətlərin) satın alınmasına | ondan: | Əsaslı tikintiyə və əsas vəsaitlərin əldə olunmasına | Xidməti ezamiyyə xərcləri | Digər məqsədlərə
 istehlak mallarının və materialların alınması | kommunal və kommunikasiya xidmətlərinin ödənilməsinə
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
  | 18
@@ -114,7 +114,7 @@ A. Daxilolmalar, min manat
 B. İstifadə olunmalar, min manat
 1-ci sütunda il ərzində istifadə olunmuş maliyyə vəsaitlərinin ümumi məbləği əks etdirilir (2, 3, 4, 7, 8, 9-cu sütunların cəmi);
 2-ci sütunda ştatda olan və ştatdankənar işçilərin pul formasında aldıqları əmək haqları, həmçinin işçilərə verilən mükafatlar, maddi yardımlar, iş günü hesab edilməyən bayram günləri və ümumxalq hüzn günü işə çıxmaqla bağlı verilən ödənişlər üzrə xərclərin məbləği əks etdirilir;
-3-cü sütunda işçilərin əmək haqları üzrə Dövlət Sosial Müdafiə Fonduna ödənişlərinin, habelə müəssisənin icbarı dövlət və tibbi sığorta üzrə xərclərinin ümumi məbləği göstərilir;
+3-cü sütunda işçilərin əmək haqları üzrə məcburi dövlət sosial sığorta haqqı ödənişlərinin, habelə müəssisənin icbarı dövlət və tibbi sığorta üzrə xərclərinin ümumi məbləği göstərilir; [^3]
 4-cü sütunda malların (iş və xidmətlərin) satın alınmasına çəkilən xərclərin ümumi məbləği əks etdirilir. Bura müəssisənin saxlanması xərcləri, müəssisənin balansında olan və ya icarəyə götürülmüş nəqliyyat vasitələrinin saxlanması, istehlak mallarının, materiallarının və digər xidmətlərin ödənilməsi ilə bağlı xərclər daxildir;
 5-ci sütunda ümumi istifadə üçün alınmış istehlak malları və göstərilmiş xidmətlərin ödənilməsi xərclərinin, o cümlədən dərman və sarğı ləvazimatlarının və materiallarının (mineral sular, vaksinlər, vitaminlər və s.) alınmasına, yumşaq inventar, yataq ləvazimatları və geyimlərin alınması, tikilməsi və təmirinə, ərzaq məhsullarının və digər istehlak mal və xidmətlərinin alınmasına çəkilmiş xərclərin ümumi məbləği göstərilir;
 6-cı sütunda istehlak olunmuş elektrik enerjisi, su, qaz və istilik enerjisinin dəyərinin, kanalizasiya və digər kommunal xidmətlərinin, poçt və rabitə xidmətlərinin ödənilməsi xərclərinin, habelə sayğacların quraşdırılması, xətlərin çəkilişi, onların cari təmiri, bu xidmətlərlə bağlı köməkçi avadanlıqların alınması ilə bağlı xərclərin ümumi məbləği əks etdirilir;
@@ -129,6 +129,9 @@ IV bölmənin maliyyə vəsaitlərinin istifadə olunması hissəsinin
 2-ci sütunundan ştatdan kənar işçilərin əmək haqlarına çəkilən xərclər qeyd edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 12 sentyabr 2018-ci il tarixli 31/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201809123109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 sentyabr 2018-ci il)
+31 yanvar 2022-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201310709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 fevral 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 sentyabr 2018-ci il tarixli 31/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201809123109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 sentyabr 2018-ci il) ilə “Uşaq musiqi, incəsənət, rəssamlıq və muğam məktəbləri haqqında” 1-MİRM №-li illik rəsmi statistika hesabatı formasından “və Turizm” sözləri çıxarılmışdır.
+[^2]: 31 yanvar 2022-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201310709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 fevral 2022-ci il) ilə “Uşaq musiqi, incəsənət, rəssamlıq və muğam məktəbləri haqqında” 1-MİRM №-li illik rəsmi statistika hesabatı formasının “IV bölmə. Maliyyə vəsaitlərinin daxil olması və istifadəsi” bölməsinin “B. İstifadə olunmalar, min manat” cədvəlinin 3-cü sütununun adında “Dövlət Sosial Müdafiə Fonduna ayırmalar” sözləri “Məcburi dövlət sosial sığorta haqqı ödənişləri” sözləri ilə əvəz edilmişdir.
+[^3]: 31 yanvar 2022-ci il tarixli 7/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201310709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 fevral 2022-ci il) ilə “Uşaq musiqi, incəsənət, rəssamlıq və muğam məktəbləri haqqında” 1-MİRM №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “IV bölmə. Maliyyə vəsaitlərinin daxilolması və istifadəsi” bölməsinin “B. İstifadə olunmalar, min manat” bəndinin üçüncü abzasında “Dövlət Sosial Müdafiə Fonduna” sözləri “məcburi dövlət sosial sığorta haqqı” sözləri ilə əvəz edilmişdir.
