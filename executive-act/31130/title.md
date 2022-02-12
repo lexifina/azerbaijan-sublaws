@@ -75,10 +75,15 @@ Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində Dövl�
 6.6.3. müəyyən edilmiş əməyin ödənilməsi fondu və işçilərin say həddi daxilində Fondun strukturunu, ştat cədvəlini və xərclər smetasının layihələrini hazırlayıb təsdiq edilmək üçün Nazirliyə təqdim edir;
 6.6.4. Fondun sədr müavininin və struktur bölmələrinin rəhbərlərinin vəzifələrini müəyyən edir və həmin vəzifələrin həyata keçirilməsinə nəzarət edir;
 6.6.5. Fondun struktur bölmələrinin rəhbərlərini vəzifəyə təyin və vəzifədən azad edilməsi, barələrində həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi ilə bağlı Azərbaycan Respublikasının kənd təsərrüfatı nazirinə təqdimat verir;
-6.6.6. Fondun işçilərini (Fondun sədr müavini və struktur bölmələrinin rəhbərləri istisna olmaqla) vəzifəyə təyin və vəzifədən azad edir, barələrində həvəsləndirmə və intizam tənbehi tədbirləri görür və Fond tərəfindən icrası məcburi olan əmr və göstərişlər verir;
+6.6.6. Fondun işçilərini (Fondun sədr müavini və struktur bölmələrinin rəhbərləri istisna olmaqla) Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edir, barələrində həvəsləndirmə və intizam tənbehi tədbirləri görür və Fond tərəfindən icrası məcburi olan əmr və göstərişlər verir;[^1]
 6.6.7. Fondun strukturunun və fəaliyyətinin təkmilləşdirilməsi ilə bağlı təkliflərini Nazirliyə təqdim edir;
 6.6.8. Nazirliyin iş planında və kollegiyasının qərarlarında, Azərbaycan Respublikasının kənd təsərrüfatı nazirinin əmr, sərəncam, qərar və göstərişlərində nəzərdə tutulmuş aidiyyəti tədbirlərin yerinə yetirilməsini təmin edir;
 6.6.9. Fondda vətəndaşların qəbulunu və müraciətlərinə baxılmasını təmin edir;
 6.6.10. Fonda dövlət büdcəsindən ayrılan və qanunla qadağan edilməyən digər mənbələrdən daxil olan vəsaitin xərclənməsinə dair hesabatları rübdə bir dəfə Nazirliyə təqdim edir;
 6.6.11. Fondun fəaliyyəti barədə Nazirliyə mütəmadi olaraq hesabat verir;
 6.6.12. Fondun xərclər smetasına uyğun olaraq ayrılmış vəsaitin təyinatı üzrə xərclənməsini təmin edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+31 yanvar 2022-ci il tarixli MİHO/1.2-3.2-2022-1 nömrəli Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201310221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 fevral 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 yanvar 2022-ci il tarixli MİHO/1.2-3.2-2022-1 nömrəli Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201310221, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 fevral 2022-ci il) ilə “Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində Dövlət Toxum Fondu haqqında Əsasnamə”nin 6.6.6-cı yarımbəndinə “vəzifəyə” sözündən əvvəl “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
