@@ -39,7 +39,7 @@ QAYDASI
 4.1.1. COVID-19 xəstəliyinə qarşı peyvənd olunmanı təsdiqləyən Sertifikatda:
 4.1.1.1. Azərbaycan və ingilis dillərində sertifikat sahibinin soyadı, adı, atasının adı, vətəndaşlığı, cinsi;
 4.1.1.2. sertifikat sahibinin doğum tarixi;
-4.1.1.3. sertifikat sahibinin fərdi identifikasiya nömrəsi (olduğu halda) və sərhədkeçmə sənədinin nömrəsi;
+4.1.1.3. sertifikat sahibinin fərdi identifikasiya nömrəsi (olduğu halda) və sərhədkeçmə sənədinin nömrəsi (olduğu halda);[^1]
 4.1.1.4. COVID-19-a qarşı peyvənd olunma (peyvənd haqqında məlumat, tibbi istifadə təlimatına uyğun olaraq peyvəndin dozaları, alınan peyvənd dozasının seriya nömrəsi və dozaların vurulma tarixi, peyvənd olunma ölkəsi, peyvənd statusu);
 4.1.1.5. sertifikatın unikal nömrəsi;
 4.1.1.6. sertifikatın etibarlılıq müddəti;
@@ -56,7 +56,7 @@ QAYDASI
 4.1.3. Neqativ PZR test nəticəsini əks etdirən Sertifikatda:
 4.1.3.1. Azərbaycan və ingilis dillərində sertifikat sahibinin soyadı, adı, atasının adı, cinsi;
 4.1.3.2. sertifikat sahibinin doğum tarixi;
-4.1.3.3. sertifikat sahibinin fərdi identifikasiya nömrəsi (olduğu halda);
+4.1.3.3. sertifikat sahibinin fərdi identifikasiya nömrəsi və sərhədkeçmə sənədinin nömrəsi (olduğu halda);[^2]
 4.1.3.4. COVID-19 xəstəliyi üçün neqativ PZR testin nəticəsi (test, bioloji materialdan nümunə götürülmə tarixi və saatı, test nəticəsinin tarixi və saatı, tibb müəssisəsi barədə məlumat).
 4.1.4. COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən Sertifikatda:
 4.1.4.1. Azərbaycan və ingilis dillərində sertifikat sahibinin soyadı, adı, atasının adı, vətəndaşlığı, cinsi;
@@ -70,12 +70,12 @@ QAYDASI
 4.1.4.9. sertifikatın qüvvəyə minmə tarixi.
 5. COVID sertifikatlarının və xarici sertifikatların etibarlılığı
 5.1. COVID sertifikatlarının etibarlılıq müddəti aşağıdakı kimidir:
-5.1.1. COVID-19 xəstəliyinə qarşı peyvənd olunmanı təsdiqləyən sertifikat üzrə – müddətsiz;
+5.1.1. COVID-19 xəstəliyinə qarşı peyvənd olunmanı təsdiqləyən sertifikat üzrə – 6 ay, həmin müddət bitdikdən sonra peyvənd istehsalçısının istifadə təlimatında 2 doza vurulması nəzərdə tutulan peyvəndin 1 dozasını aldıqda – müddətsiz;[^3]
 5.1.2. COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikat üzrə - 6 ay, həmin müddət bitdikdən sonra peyvənd istehsalçısının istifadə təlimatında 2 doza vurulması nəzərdə tutulan peyvəndin 1 dozasını 56 gün ərzində aldıqda – müddətsiz;
 5.1.3. peyvəndləməyə əks göstərişi təsdiqləyən sertifikat üzrə – Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin ambulator-poliklinik tibb müəssisələrinin peyvəndləmə prosesinə nəzarət komissiyaları tərəfindən göndərilən tibbi arayışlara baxılaraq, Azərbaycan Respublikası Səhiyyə Nazirliyinin əsaslandırılmış rəyinə əsasən müəyyən edilmiş müddətə;
 5.1.4. neqativ PZR test nəticəsini əks etdirən sertifikat üzrə – 72 saat (nəticənin elan olunduğu saatdan).
 5.2. Xarici sertifikatların etibarlılıq müddəti xarici ölkələrin vətəndaşlarına və vətəndaşlığı olmayan şəxslərə münasibətdə beynəlxalq təcrübədə nəzərdə tutulmuş razılaşmalarla, Azərbaycan Respublikası vətəndaşlarına münasibətdə isə bu Qaydanın 5.1-ci bəndinə uyğun olaraq müəyyən edilir.
-5.3. COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikat şəxsin pozitiv PZR test nəticəsi tarixindən 7 gün sonra verilir.[^1]
+5.3. COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikat şəxsin pozitiv PZR test nəticəsi tarixindən 7 gün sonra verilir.[^4]
 5.4. COVID sertifikatlarının elektron və onların kağız şəklində nüsxələri eyni hüquqi qüvvəyə malikdir.
 5.5. COVID sertifikatlarının formalaşdırılması və verilməsi beynəlxalq standartlara və qabaqcıl təcrübəyə uyğun olan və etibarlılığının təsdiqlənməsi zamanı qarşılıqlı əlaqəni təmin edən format və alqoritmlərdən istifadə etməklə həyata keçirilir.
 5.6. COVID sertifikatlarının və xarici sertifikatların etibarlılığını yoxlamaq üçün Azərbaycan Respublikası Daxili İşlər Nazirliyinin, Azərbaycan Respublikası Səhiyyə Nazirliyinin, Azərbaycan Respublikası Xarici İşlər Nazirliyinin, Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin müvafiq əməkdaşları sertifikatlarda göstərilən məlumatlara, həmçinin müşayiətedici sənədlərdəki məlumatlara (təqdimatı lazım olduqda) daxil olmaq hüququna malikdirlər, lakin bu məlumatları qeydə ala və hər hansı məlumat bazasında saxlaya bilməzlər.
@@ -90,8 +90,22 @@ QAYDASI
 7.1. COVID sertifikatlarının Azərbaycan Respublikasının hüdudlarından kənarda tanınması və xarici sertifikatların Azərbaycan Respublikasında tanınması məqsədilə İcbari Tibbi Sığorta üzrə Dövlət Agentliyi beynəlxalq təcrübədə mövcud olan razılaşmaların şərtləri nəzərə alınmaqla və texniki cəhətdən mümkün olduğu təqdirdə, Azərbaycan Respublikasının Xarici İşlər Nazirliyi vasitəsilə xarici dövlətlərin səlahiyyətli orqanları ilə COVID sertifikatlarında və xarici sertifikatlarda olan məlumatların həqiqiliyinin təsdiqlənməsi funksiyaları olan proqram təminatı ilə mübadiləsini həyata keçirir, Azərbaycan Respublikasının Daxili İşlər Nazirliyini, Azərbaycan Respublikasının Dövlət Sərhəd Xidmətini, Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətini proqram təminatı ilə təmin edir və aidiyyəti informasiya sistemləri ilə inteqrasiya əsasında zəruri məlumatları ötürür.
 7.2. COVID sertifikatlarının Azərbaycan Respublikasının hüdudlarından kənarda tanınmasını tənzimləyən beynəlxalq razılaşmalar COVID sertifikatlarına dair texniki və təhlükəsizlik tələblərindən fərqli şərtlər də nəzərdə tuta bilər. Bu zaman xarici ölkələrin səlahiyyətli orqanları ilə proqram təminatına dair məlumatların mübadiləsi zamanı COVID sertifikatlarına dair texniki və təhlükəsizlik tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi tərəfindən həyata keçirilir.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 27 noyabr tarixli 371 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
-“Peyvənd Sertifikatı”nın
-FORMASI
+“Peyvənd Sertifikatı”nın FORMASI
+ | AZƏRBAYCAN RESPUBLİKASI THE REPUBLİC OF AZERBAİJAN
+RƏQƏMSAL COVID SERTİFİKATI | DIGITAL COVID CERTIFICATE PEYVƏND SERTİFİKATI | VACCINE CERTIFICATE
+Soyadı / Surname |  | Adı / Given name
+Atasının adı / Patronymic |  | Cinsi / Sex
+Doğulduğu tarix / Date of birth
+Vətəndaşlığı / Nationality
+Fərdi identifikasiya nömrosi / Personal İD
+Sərhədkeçmə son ad in in nömrəsi / Travel document number
+Xəstəliyin adı / Disease or agent targeted
+Peyvənd olunma ölkəsi / Country of vaccination
+Peyvəndin adı / Vaccine medicinal product
+İstehsalçı şirkət / Manufacturer
+Dozaların sıra sayı, vurulduğu tarixlər, seriya nömrələri/ Number of doses, injection dates and batch numbers: 1. 2. Qeyd. Əlavə peyvənd dozaları Sertifikatda göstərilir.[^5]
+Peyvənd statusu / Status | Etibarlılıq müddəti / Valid until
+Sertifikatın unikal nömrəsi / Certificate unique number Sertifikatı verən qurum / Issuing Authority
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 27 noyabr tarixli 371 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
 “Əks-göstəriş Sertifikatı”nın
 FORMASI
@@ -102,4 +116,11 @@ FORMASI
 “İmmunitet Sertifikatı”nın
 FORMASI
 
-[^1]: 22 yanvar 2022-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “COVID-19 xəstəliyinə qarşı peyvənd olunmanı, peyvəndləməyə əks göstərişi, neqativ PZR test nəticəsini əks etdirən və COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikatların tanınması Qaydası”nın 5.3-cü bəndində “14” rəqəmləri “7” rəqəmi ilə əvəz edilmişdir.
+[^1]: 30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “COVID-19 xəstəliyinə qarşı peyvənd olunmanı, peyvəndləməyə əks göstərişi, neqativ PZR test nəticəsini əks etdirən və COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikatların tanınması Qaydası”nın 4.1.1.3-cü, 4.1.2.3-cü, 4.1.4.3-cü yarımbəndlərdən “(olduğu halda)” sözləri çıxarılsın və həmin yarımbəndlərə “sənədinin nömrəsi” sözlərindən sonra “(olduğu halda)” sözləri əlavə edilmişdir.
+[^2]: 30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “COVID-19 xəstəliyinə qarşı peyvənd olunmanı, peyvəndləməyə əks göstərişi, neqativ PZR test nəticəsini əks etdirən və COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikatların tanınması Qaydası”nın 4.1.3.3-cü yarımbəndə “nömrəsi” sözündən sonra “və sərhədkeçmə sənədinin nömrəsi” sözləri əlavə edilmişdir.
+[^3]: 30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “COVID-19 xəstəliyinə qarşı peyvənd olunmanı, peyvəndləməyə əks göstərişi, neqativ PZR test nəticəsini əks etdirən və COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikatların tanınması Qaydası”nın 5.1.1-ci yarımbənddə “müddətsiz” sözü “6 ay, həmin müddət bitdikdən sonra peyvənd istehsalçısının istifadə təlimatında 2 doza vurulması nəzərdə tutulan peyvəndin 1 dozasını aldıqda – müddətsiz” sözləri ilə əvəz edilmişdir.
+[^4]: 22 yanvar 2022-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “COVID-19 xəstəliyinə qarşı peyvənd olunmanı, peyvəndləməyə əks göstərişi, neqativ PZR test nəticəsini əks etdirən və COVID-19 xəstəliyinə yoluxmuş şəxslərin sağalaraq immunitetə malik olmalarını təsdiq edən sertifikatların tanınması Qaydası”nın 5.3-cü bəndində “14” rəqəmləri “7” rəqəmi ilə əvəz edilmişdir.
+[^5]: 30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peyvənd Sertifikatı”nın forması”nda “1-ci dozanın tarixi/Date of 1st dose”, “2-ci dozanın tarixi/Date of 2nd dose”, hər iki halda “Peyvəndin seriya nömrəsi/Batch number” sözləri “Dozaların sıra sayı, vurulduğu tarixlər, seriya nömrələri/ Number of doses, injection dates and batch numbers:
+    1.
+    2.
+    Qeyd. Əlavə peyvənd dozaları Sertifikatda göstərilir.” sözləri ilə əvəz edilmişdir.
