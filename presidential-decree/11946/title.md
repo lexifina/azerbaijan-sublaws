@@ -35,7 +35,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.24.3. 3.2.2.39-cu, 3.2.2.87-ci, 3.2.3.12-ci, 3.2.3.74-cü, 3.2.3.78-ci, 3.2.4.28-ci, 3.2.6.68-ci, 3.2.9.28-ci, 3.2.9.49-cu bəndlərində «Mədəniyyət» sözü «Mədəniyyət və Turizm» sözləri ilə;
 1.24.4. 3.1.11-ci, 3.1.13-cü və 3.2.5.47-ci bəndlərində «Gənclər, İdman» sözləri «Gənclər və İdman Nazirliyi, Mədəniyyət» sözləri ilə;
 1.24.5. 3.2.5.72-ci bəndində «Gənclər, İdman və Turizm Nazirliyi, Mədəniyyət» sözləri, 3.2.8.35-ci bəndində «Mədəniyyət Nazirliyi, Gənclər, İdman və Turizm» sözləri «Mədəniyyət və Turizm» sözləri ilə əvəz edilsin.
-1.25. «Turizm haqqında» Azərbaycan Respublikasının Qanununa əlavə edilməsi barədə» Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında» Azərbaycan Respublikası Prezidentinin 2004-cü il 23 aprel tarixli 56 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 4, maddə 236) 2.1-ci bəndində «Gənclər, İdman» sözləri «Mədəniyyət» sözü ilə əvəz edilsin.
+1.25. «Turizm haqqında» Azərbaycan Respublikasının Qanununa əlavə edilməsi barədə» Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında» Azərbaycan Respublikası Prezidentinin 2004-cü il 23 aprel tarixli 56 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 4, maddə 236) 2.1-ci bəndində «Gənclər, İdman» sözləri «Mədəniyyət» sözü ilə əvəz edilsin. [^1]
 1.26. Azərbaycan Respublikası Prezidentinin 2005-ci il 22 noyabr tarixli 315 nömrəli Fərmanı ilə təsdiq edilmiş «Azərbaycan Respublikasının Nazirlər Kabineti yanında «İçərişəhər» Dövlət Tarix-Memarlıq Qoruğu İdarəsi haqqında Əsasnamə»nin (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 11, maddə 1010) 2-ci bəndinin ikinci abzasında «Mədəniyyət» sözü «Mədəniyyət və Turizm» sözləri ilə əvəz edilsin.
 1.27. «Azərbaycan xalça sənətinin qorunması və inkişaf etdirilməsi haqqında» Azərbaycan Respublikası Qanununun icrasının təmin edilməsi barədə» Azərbaycan Respublikası Prezidentinin 2005-ci il 28 dekabr tarixli 344 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 12, maddə 1113) 1.1-ci bəndində «Mədəniyyət» sözü «Mədəniyyət və Turizm» sözləri ilə əvəz edilsin.
 1.28. «Türkiyə Respublikası ilə iqtisadi əməkdaşlıq məsələləri üzrə Azərbaycan Respublikasının daimi fəaliyyət göstərəcək hökumətlərarası Dövlət Komissiyası haqqında» Azərbaycan Respublikası Prezidentinin 1996-cı il 12 aprel tarixli 295 nömrəli Sərəncamının 2-ci bəndində «Polad Bülbüloğlu - Azərbaycan Respublikasının mədəniyyət naziri» sözləri «Əbülfəz Qarayev - Azərbaycan Respublikasının mədəniyyət və turizm naziri» sözləri ilə əvəz edilsin.
@@ -97,3 +97,5 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 Sentyabr 2006-cı il
 № 466
+
+[^1]: 18 fevral 2022-ci il tarixli 1604 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.25-ci bənd ləğv edilmişdir.
