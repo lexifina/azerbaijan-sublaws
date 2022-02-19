@@ -86,6 +86,7 @@ Bakı şəhəri, 27 noyabr 2017-ci il
 2.2.49. Zərdab İstilik Sistemləri İstismar Sahəsi;
 2.2.50. Yardımlı İstilik Sistemləri İstismar Sahəsi;
 2.2.51. Yevlax İstilik Sistemləri İstismar Sahəsi.
+2.2.52. Şuşa İstilik Sistemləri İstismar Sahəsi.[^1]
 3. Mərkəzləşdirilmiş istehsalat xidmətləri:
 3.1. Mərkəzi dispetçer xidməti;
 3.2. Nəzarət ölçü cihazları və avtomatika xidməti;
@@ -101,3 +102,8 @@ Bakı şəhəri, 27 noyabr 2017-ci il
 4. “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyətinin tabeliyində hüquqi şəxs olan təşkilatlar:
 4.1. “İstilik Sistemləri və Qurğuları Layihə Smeta Elmi Tədqiqat Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti;
 4.2. “İxtisasartırma və kadrların yenidən hazırlanması Tədris Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 fevral 2022-ci il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 fevral 2022-ci il, № 38, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 170)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 fevral 2022-ci il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyətinin strukturu”na yeni məzmunda 2.2.52-ci yarımbənd əlavə edilmişdir.
