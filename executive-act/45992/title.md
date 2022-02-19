@@ -17,7 +17,7 @@ QAYDASI
 1. Ümumi müddəalar
 1.1. Sellülar (mobil) rabitə xidmətləri (texnoloji standartın adı göstərilməklə) fəaliyyət növü üzrə “Lisenziya müqaviləsinin forması və bağlanılma Qaydası” (bundan sonra - Qayda) “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 19.8-1-ci və həmin Qanunun 2 nömrəli əlavəsinin 4-1-ci maddələrinə əsasən, “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 10 mart tarixli 541-VQD nömrəli Qanununun tətbiqi və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının 2016-cı il 15 mart tarixli 176-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 20 aprel tarixli 866 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 5 aprel tarixli 1318 nömrəli Fərmanının 3.1-ci bəndinin icrası məqsədilə hazırlanmışdır.
 1.2. Bu Qayda “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar sellülar (mobil) rabitə xidmətləri (texnoloji standartın adı göstərilməklə) fəaliyyət növü üzrə lisenziya müqaviləsinin (bundan sonra - lisenziya müqaviləsi) formasını və bağlanılma qaydasını müəyyən edir.
-1.3. Sellülar (mobil) rabitə xidmətləri (texnoloji standartın adı göstərilməklə) fəaliyyət növünə hüquqi şəxs olan telekommunikasiya operatoruna lisenziya verildiyi tarixdən 30 (otuz) gün müddətində Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra - Nazirlik) ilə lisenziya sahibi arasında lisenziya müqaviləsi bağlanılır.
+1.3. Sellülar (mobil) rabitə xidmətləri (texnoloji standartın adı göstərilməklə) fəaliyyət növünə hüquqi şəxs olan telekommunikasiya operatoruna lisenziya verildiyi tarixdən 30 (otuz) gün müddətində Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra - Nazirlik) ilə lisenziya sahibi arasında lisenziya müqaviləsi bağlanılır.[^1]
 1.4. Lisenziya müqaviləsində Azərbaycan Respublikasının ərazisində sellülar (mobil) rabitə şəbəkəsinin qurulması, istismarı, genişləndirilməsi və təkmilləşdirilməsi, bu şəbəkə vasitəsilə telekommunikasiya xidmətlərinin göstərilməsi, habelə radiotezliklərdən və nömrə resurslarından istifadə şərtləri, həmçinin tərəflərin hüquq və vəzifələri müəyyən edilir. Lisenziya müqaviləsi yazılı formada bağlanılır (lisenziya müqaviləsinin forması əlavə olunur).
 1.5. Lisenziya müqaviləsi sellülar (mobil) rabitə xidmətləri (texnoloji standartın adı göstərilməklə) fəaliyyət növünə verilən lisenziya müddətinə bağlanılır və lisenziyanın müddəti müqavilə qüvvəyə mindiyi tarixdən hesablanır.
 1.6. Bu Qaydada istifadə olunmuş anlayışlar “Telekommunikasiya haqqında” və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının qanunlarında nəzərdə tutulan mənaları ifadə edir.
@@ -40,11 +40,11 @@ QAYDASI
 Lisenziya müqaviləsinin forması
 Nəzərə alaraq ki, aşağıda Operator kimi istinad edilən _________________________________________________________________________
 ________________ tarixində sellülar (mobil) rabitə xidmətləri (texnoloji standartın adı göstərilməklə) fəaliyyət növü üzrə Lisenziya verilməsi üçün müraciət etmişdir;
-Nəzərə alaraq ki, Lisenziyanın verilməsinə münasibətdə dövlət orqanının səlahiyyətlərini Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi həyata keçirir;
+Nəzərə alaraq ki, Lisenziyanın verilməsinə münasibətdə dövlət orqanının səlahiyyətlərini Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi həyata keçirir;
 Nəzərə alaraq ki, _________________ tarixində Operatora _________________ nömrəli Lisenziya verilmişdir;
 Nəzərə alaraq ki, “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 19.8-1-ci və həmin Qanunun 2 nömrəli əlavəsinin 4-1-ci maddələrinə əsasən Lisenziyanın verildiyi tarixdən 30 (otuz) gün müddətində lisenziya sahibi ilə lisenziya verən orqan arasında lisenziya müqaviləsi bağlanılır.
 1. Müqavilənin tərəfləri
-Bu Müqavilə bir tərəfdən, bundan sonra “Nazirlik” adlandırılacaq, Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq yaradılmış və fəaliyyət göstərən Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (VÖEN: ____________)
+Bu Müqavilə bir tərəfdən, bundan sonra “Nazirlik” adlandırılacaq, Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq yaradılmış və fəaliyyət göstərən Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (VÖEN: ____________)
 _________________________________________________________________________
 _________________________________________________________________________
 (səlahiyyətli şəxsinin vəzifəsi, soyadı, adı və atasının adı)
@@ -254,7 +254,7 @@ Müştəri məmnunluğu yoxlamaları bütün operatorlar üçün eyni metodlar t
 14.1. Hazırki müqavilə Nazirlik və Operator arasında bağlanıldığı tarixdən qüvvəyə minir və tərəflər üçün məcburidir.
 14.2. Bu Müqavilə eyni hüquqi qüvvəyə malik olan iki nüsxədə tərtib edilir və imzalandıqdan sonra bir nüsxə Nazirlikdə, digər nüsxəsi isə Operatorda saxlanılır.
 15. Tərəflərin imzaları və möhürləri
-Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ___________________________________ Səlahiyyətli şəxsin vəzifəsi, soyadı, adı ___________________________________ və atasının adı İmza: ____________ M.Y. |  | Lisenziya sahibi/ Operator __________________________________ Səlahiyyətli şəxsin vəzifəsi, soyadı, adı ___________________________________ və atasının adı İmza: ____________ M.Y.
+Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ___________________________________ Səlahiyyətli şəxsin vəzifəsi, soyadı, adı ___________________________________ və atasının adı İmza: ____________ M.Y. |  | Lisenziya sahibi/ Operator __________________________________ Səlahiyyətli şəxsin vəzifəsi, soyadı, adı ___________________________________ və atasının adı İmza: ____________ M.Y.
 Lisenziya müqaviləsinin formasına
 1 nömrəli Əlavə
 Müqavilə üzrə Operatorun ödənişləri
@@ -295,3 +295,8 @@ Test Area Coverage | Test edilən sahədə şəbəkənin əhatə dairəsi
 Call success ratio | Baş tutan zənglərin norması
 Call setup time | Zəngin baş tutma vaxtı
 Speech quality | Danışıq keyfiyyəti
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 fevral 2022-ci il tarixli KQ-3/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202202140322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 fevral 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 fevral 2022-ci il tarixli KQ-3/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202202140322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 fevral 2022-ci il) ilə “Lisenziya müqaviləsinin forması və bağlanılma Qaydası”nın 1.3-cü bəndində və həmin Qaydaya əlavə − “Lisenziya müqaviləsinin forması”nda mətn üzrə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
