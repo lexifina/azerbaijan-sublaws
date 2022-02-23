@@ -39,13 +39,14 @@ SİYAHISI
 1. Vəzifə (tarif) maaşlarına əlavə verilən işçilər aşağıdakılardır:
 1.1. İnzibati xətalar haqqında işlər üzrə icraatın aparılmasında iştirak edən Azərbaycan Respublikası Səhiyyə Nazirliyinin işçiləri:
 1.1.1. inzibati xətalar haqqında işlər üzrə icraatı aparan Aparatın şöbə müdirləri, şöbə müdirlərinin müavinləri, sektor müdirləri, baş və böyük məsləhətçiləri;
-1.1.2. sanitar-epidemioloji nəzarət xidmətinin işçiləri;
+1.1.2. dövlət sanitariya nəzarəti orqanlarının və sanitariya-epidemioloji xidmət müəssisələrinin işçiləri; [^7]
 1.1.3. inzibati xəta haqqında protokol tərtib edən işçilər;
 1.1.4. icraatın aparılmasında iştirak edən digər işçilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 avqust 2019-cu il tarixli 339 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2019-cu il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №8, maddə 1446)
 2. 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 noyabr 2020-ci il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1384)
 3. 5 iyun 2021-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 667)
+4. 21 fevral 2022-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 fevral 2022-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 172)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2-1-ci hissə əlavə edilmişdir.
@@ -56,3 +57,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     3.4. Aylıq vəzifə maaşına əlavəyə gəlir vergisi və Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fonduna ayırmalar müvafiq qanunvericiliyə uyğun olaraq tətbiq edilir.
 [^6]: 3 noyabr 2020-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 4-cü hissəsi ləğv edilmişdir.
+[^7]: 21 fevral 2022-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Vəzifə (tarif) maaşlarına əlavə verilən işçilərin Siyahısı”nın 1.1.2-ci yarımbəndində “sanitar-epidemioloji nəzarət xidmətinin” sözləri “dövlət sanitariya nəzarəti orqanlarının və sanitariya-epidemioloji xidmət müəssisələrinin” sözləri ilə əvəz edilmişdir.
