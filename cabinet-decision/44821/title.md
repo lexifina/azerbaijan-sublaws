@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.1. tibbi profilaktik tədbirləri həyata keçirən işçilərə - aylıq vəzifə (tarif) maaşının 3 misli məbləğində;
 1.2. təcili tibbi yardım xidməti göstərən tibb işçilərinə, həmçinin bioloji materialın müayinəsi ilə məşğul olan laboratoriya işçilərinə, o cümlədən Məhkəmə Tibbi Ekspertiza və Patoloji Anatomiya Birliyinin və Azərbaycan Qida Təhlükəsizliyi İnstitutunun işçilərinə - aylıq vəzifə (tarif) maaşının 4 misli məbləğində;
 1.3. pasiyentlərə stasionar tibbi xidmət göstərən işçilərə - aylıq vəzifə (tarif) maaşının 5 misli məbləğində.
-2. Bu Qərarın 1-ci hissəsində göstərilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il martın 1-dən 2021-ci il 2022-ci il yanvarın 1-dək olan müddət üçün ödənilir.[^1]
+2. Bu Qərarın 1-ci hissəsində göstərilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il martın 1-dən 2022-ci il martın 1-dək olan müddət üçün ödənilir.[^1]
 3. Azərbaycan Respublikasının Səhiyyə Nazirliyinə və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinə tapşırılsın ki, yeni növ koronavirus (COVID-19) infeksiyası ilə mübarizə tədbirlərinə cəlb edilən özəl tibb müəssisələri işçilərinin və könüllülərin əməyinin ödənilməsi şərtlərinə, habelə tibbi profilaktik tədbirləri həyata keçirən işçilərin əhatə dairəsinin müəyyən edilməsinə dair təkliflərini 5 (beş) gün müddətində hazırlayıb Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsin.
 4. Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə birlikdə bu Qərardan irəli gələn digər məsələləri həll etsinlər.
 Əli ƏSƏDOV
@@ -22,6 +22,7 @@ Bakı şəhəri, 25 mart 2020-ci il
 7. 23 avqust 2021-ci il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 avqust 2021-ci il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 964)
 8. 7 oktyabr 2021-ci il tarixli 298 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 oktyabr 2021-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1167)
 9. 26 noyabr 2021-ci il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 noyabr 2021-ci il, № 258, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1291)
+10. 22 fevral 2022-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 fevral 2022-ci il, № 42)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2020-ci il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “iyunun 1-dək” sözləri “iyulun 1-dək” sözləri ilə əvəz edilmişdir.
@@ -33,3 +34,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     23 avqust 2021-ci il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “avqustun 1-dək” sözləri “sentyabrın 1-dək” sözləri ilə əvəz edilmişdir.
     7 oktyabr 2021-ci il tarixli 298 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “sentyabrın 1-dək” sözləri “noyabrın 1-dək” sözləri ilə əvəz edilmişdir.
     26 noyabr 2021-ci il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “noyabrın 1-dək” sözləri “2022-ci il yanvarın 1-dək” sözləri ilə əvəz edilmişdir.
+    22 fevral 2022-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “2021-ci il 2022-ci il yanvarın 1-dək” sözləri “2022-ci il martın 1-dək” sözləri ilə əvəz edilmişdir.
