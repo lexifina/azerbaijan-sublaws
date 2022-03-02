@@ -15,10 +15,10 @@ NİZAMNAMƏSİ
 1.2. Azərbaycan Dövlət İqtisad Universiteti (ingilis dilində adı “University of Economics” (bundan sonra - UNEC)) ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olub, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq səviyyələr üzrə ali təhsil, habelə orta ixtisas və əlavə təhsil proqramlarını həyata keçirən, “Elm haqqında” Azərbaycan Respublikasının Qanununa əsasən fundamental, nəzəri-metodoloji, pedaqoji-metodiki və tətbiqi elmi tədqiqatlar aparan publik hüquqi şəxsdir.
 1.3. UNEC öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının Mülki Məcəlləsini, Azərbaycan Respublikasının “Publik hüquqi şəxslər haqqında”, “Təhsil haqqında”, “Elm haqqında” qanunlarını və digər normativ hüquqi aktlarını, Azərbaycan Respublikası Təhsil Nazirliyinin əmr və sərəncamlarını və öz Nizamnaməsini rəhbər tutur.
 1.4. UNEC-in müstəqil balansı, istifadəsində olan dövlət əmlakı, bank hesabı, üzərində Azərbaycan Respublikası Təhsil Nazirliyinin və öz adı həkk olunmuş möhürü, müvafiq ştampları və blankları vardır.
-1.5. UNEC “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. UNEC-in hüquq qabiliyyətinə onun ləğvinin başa çatdığı an xitam verilir.
+1.5. UNEC “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. UNEC-in hüquq qabiliyyətinə onun ləğvinin başa çatdığı an xitam verilir.[^1]
 1.6. UNEC öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.7. Qanunvericiliyə uyğun olaraq, UNEC-in əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək hüququ, həmçinin vəzifələri vardır. UNEC məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
-1.8. UNEC-in fəaliyyətinə lisenziya Azərbaycan Respublikasının “Lisenziyalar və icazələr haqqında” və “Təhsil haqqında” qanunlarına uyğun olaraq verilir. [^1]
+1.8. UNEC-in fəaliyyətinə lisenziya Azərbaycan Respublikasının “Lisenziyalar və icazələr haqqında” və “Təhsil haqqında” qanunlarına uyğun olaraq verilir. [^2]
 1.9. UNEC “Təhsil haqqında” Azərbaycan Respublikasının Qanununa, UNEC-in elmi qurumları isə “Elm haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq akkreditasiya edilir.
 1.10. UNEC-də siyasi partiyaların və dini qurumların strukturlarının yaradılmasına və fəaliyyətinə yol verilmir.
 1.11. UNEC öz fəaliyyəti barədə ictimaiyyəti “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada məlumatlandırır.
@@ -46,7 +46,7 @@ NİZAMNAMƏSİ
 3.1.10. UNEC-in müvafiq sahədə beynəlxalq fəaliyyətini və xarici əlaqələrini təmin etmək;
 3.1.11. qabaqcıl beynəlxalq təcrübəni nəzərə almaqla, müvafiq sahədə elmi-texniki nailiyyətlərin tətbiqini təmin etmək;
 3.1.12. “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, iaşə xidmətini, tibbi və psixoloji xidməti təşkil etmək;
-3.1.13. hər bir təhsilalanın, valideynin və ya digər qanuni nümayəndənin UNEC-in Nizamnaməsi, lisenziyası və dövlət akkreditasiyası haqqında sənədlə tanış olmasına şərait yaratmaq; [^2]
+3.1.13. hər bir təhsilalanın, valideynin və ya digər qanuni nümayəndənin UNEC-in Nizamnaməsi, lisenziyası və dövlət akkreditasiyası haqqında sənədlə tanış olmasına şərait yaratmaq; [^3]
 3.1.14. UNEC-in əməkdaşlarının əlavə təhsilinin və peşəkarlığının yüksəldilməsi üçün tədbirlər görmək;
 3.1.15. müvafiq sahədə inzibati xəta və cinayət əlamətləri aşkar etdikdə, aidiyyəti üzrə məlumat vermək;
 3.1.16. UNEC-in fəaliyyəti ilə bağlı daxil olan müraciətlərə Azərbaycan Respublikasının “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” və “İnformasiya əldə etmək haqqında” qanunlarına uyğun olaraq baxmaq və qanunla müəyyən edilmiş qaydada tədbirlər görmək;
@@ -145,7 +145,7 @@ NİZAMNAMƏSİ
 6.1. UNEC-in fəaliyyətinə nəzarəti Azərbaycan Respublikasının Təhsil Nazirliyi, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada UNEC-in idarəetmə orqanları həyata keçirirlər.
 6.2. Azərbaycan Respublikasının Təhsil Nazirliyi UNEC-də plan üzrə və ya plandankənar yoxlamalar həyata keçirə bilər.
 6.3. UNEC-in fəaliyyətinə dair illik hesabat Azərbaycan Respublikasının Təhsil Nazirliyinə təqdim edilir.
-6.4. UNEC-in fəaliyyətinə nəzarətin digər formaları Azərbaycan Respublikasının “Təhsil haqqında və “Publik hüquqi şəxslər haqqında” qanunları ilə müəyyən edilir. [^3]
+6.4. UNEC-in fəaliyyətinə nəzarətin digər formaları Azərbaycan Respublikasının “Təhsil haqqında və “Publik hüquqi şəxslər haqqında” qanunları ilə müəyyən edilir. [^4]
 6.5. UNEC idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.
 6.6. UNEC-in fəaliyyətinin müstəqil surətdə yoxlanılması üçün Himayəçilər Şurası kənar auditor təyin edir və onun audit hesabatını qəbul edir.
 6.7. UNEC-də daxili audit bölməsi yaradıldığı halda, Himayəçilər Şurası həmin bölmənin fəaliyyətinə nəzarət edir və fəaliyyətinə dair hesabatlar alır, habelə onun üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi barədə qərar qəbul edir.
@@ -156,8 +156,10 @@ NİZAMNAMƏSİ
 8.1. UNEC-in yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2020-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1378)
+2. 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2022-ci il, № 47)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 1.8-ci bəndi ləğv edilmişdir.
-[^2]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 3.1.13-cü yarımbəndindən “, lisenziyası” sözü çıxarılmışdır.
-[^3]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 6.4-cü bənddə “, “Publik hüquqi şəxslər haqqında” və “Lisenziyalar və icazələr haqqında” sözləri “və “Publik hüquqi şəxslər haqqında” sözləri ilə əvəz edilmişdir.
+[^1]: 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 1.5-ci bəndinin birinci cümləsində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
+[^2]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 1.8-ci bəndi ləğv edilmişdir.
+[^3]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 3.1.13-cü yarımbəndindən “, lisenziyası” sözü çıxarılmışdır.
+[^4]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 6.4-cü bənddə “, “Publik hüquqi şəxslər haqqında” və “Lisenziyalar və icazələr haqqında” sözləri “və “Publik hüquqi şəxslər haqqında” sözləri ilə əvəz edilmişdir.

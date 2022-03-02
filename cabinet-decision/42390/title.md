@@ -17,7 +17,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 1.5. Mərkəz öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının “Publik hüquqi şəxslər haqqında” Qanununu və Azərbaycan Respublikasının digər qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları, Nazirliyin qərar, əmr və sərəncamlarını, Agentliyin əmr və sərəncamlarını və öz Nizamnaməsini rəhbər tutur.
 1.6. Mərkəz öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən, dövlət və yerli özünüidarəetmə orqanları, beynəlxalq və qeyri-hökumət təşkilatları ilə digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.7. Mərkəzin müstəqil balansı, istifadəsində olan əmlakı, bank hesabları, üzərində Nazirliyin, Agentliyin adları və öz adı həkk olunmuş möhürü, müvafiq ştampları və blankları vardır.
-1.8. Mərkəz “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. Mərkəzin hüquq qabiliyyətinə onun fəaliyyətinin başa çatdığı an xitam verilir.
+1.8. Mərkəz “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. Mərkəzin hüquq qabiliyyətinə onun fəaliyyətinin başa çatdığı an xitam verilir.[^1]
 1.9. Mərkəz “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq öz Nizamnaməsində qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
 1.10. Mərkəzin qanuna uyğun olaraq, əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və ya həyata keçirmək hüququ, həmçinin vəzifələri vardır. Mərkəz məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
 1.11. Mərkəzin Nizamnaməsində onun yerləşdiyi ünvan göstərilir.
@@ -100,3 +100,8 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 7.2. Mərkəz “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib edir.
 8. Mərkəzin yenidən təşkili və ləğvi
 8.1. Mərkəzin yenidən təşkili və ləğvi Nazirlik tərəfindən həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2022-ci il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 182)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsi”nin 1.8-ci bəndinin birinci cümləsində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
