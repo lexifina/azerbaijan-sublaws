@@ -22,11 +22,11 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 1.5. Bələdiyyə tərəfindən ali təhsil müəssisəsini müvafiq bələdiyyə yaradır.
 1.6. Ali təhsil müəssisəsi öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının Mülki Məcəlləsini, Azərbaycan Respublikasının “Publik hüquqi şəxslər haqqında”, “Təhsil haqqında”, “Elm haqqında” qanunlarını və digər normativ hüquqi aktlarını, tabe olduğu dövlət orqanının (qurumunun) əmr və sərəncamlarını, yaxud bələdiyyənin qərarını və öz Nizamnaməsini rəhbər tutur.
 1.7. Ali təhsil müəssisəsinin müstəqil balansı, istifadəsində olan dövlət və ya bələdiyyə əmlakı, bank hesabı, üzərində tabe olduğu dövlət orqanının (qurumunun) və ya bələdiyyənin adı, həmçinin öz adı həkk olunmuş möhürü, müvafiq ştampları və blankları vardır.
-1.8. Ali təhsil müəssisəsi “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. Ali təhsil müəssisəsinin hüquq qabiliyyətinə onun ləğvinin başa çatdığı an xitam verilir.
+1.8. Ali təhsil müəssisəsi “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. Ali təhsil müəssisəsinin hüquq qabiliyyətinə onun ləğvinin başa çatdığı an xitam verilir. [^1]
 1.9. Dövlət ali təhsil müəssisəsinə Azərbaycan Respublikası Prezidentinin müəyyən etdiyi səlahiyyətlər çərçivəsində muxtariyyət hüququ (statusu) verilə bilər. Muxtariyyət hüququna malik ali təhsil müəssisəsi qanunvericiliyə və öz nizamnaməsinə uyğun olaraq, tədris, elmi tədqiqat, kadr, maliyyə-təsərrüfat və digər fəaliyyəti həyata keçirməkdə sərbəstdir.
 1.10. Ali təhsil müəssisəsi öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən, dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.11. Qanuna uyğun olaraq, ali təhsil müəssisəsinin əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək hüququ, həmçinin vəzifələri vardır. Ali təhsil müəssisəsi məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
-1.12. Ali təhsil müəssisəsinin fəaliyyətinə lisenziya (dövlət ali təhsili müəssisələri istisna olmaqla) Azərbaycan Respublikasının “Lisenziyalar və icazələr haqqında” və “Təhsil haqqında” qanunlarına uyğun olaraq verilir. [^1]
+1.12. Ali təhsil müəssisəsinin fəaliyyətinə lisenziya (dövlət ali təhsili müəssisələri istisna olmaqla) Azərbaycan Respublikasının “Lisenziyalar və icazələr haqqında” və “Təhsil haqqında” qanunlarına uyğun olaraq verilir. [^2]
 1.13. Ali təhsil müəssisəsi “Təhsil haqqında” Azərbaycan Respublikasının Qanununa, ali təhsil müəssisəsinin elmi qurumları isə “Elm haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq akkreditasiya edilir.
 1.14. Ali təhsil müəssisəsində siyasi partiyaların və dini qurumların strukturlarının yaradılmasına və fəaliyyətinə yol verilmir.
 1.15. Ali təhsil müəssisəsi öz fəaliyyəti barədə ictimaiyyəti “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada məlumatlandırır.
@@ -38,7 +38,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 2.2. Ali təhsil müəssisəsinin fəaliyyət istiqamətləri aşağıdakılardır:
 2.2.1. bakalavriat (əsas (baza ali) tibb təhsili) təhsil səviyyəsində tam orta təhsil və orta ixtisas təhsili bazasında ayrı-ayrı ixtisasların təhsil proqramları üzrə genişprofilli ali təhsilli mütəxəssislərin hazırlanması;
 2.2.2. magistratura (rezidentura) təhsil səviyyəsində ixtisaslaşmalar üzrə hər hansı ixtisas sahəsinin elmi tədqiqat və ya peşəkar məqsədlər üçün daha dərindən öyrənilməsi;
-2.2.3. doktorantura təhsil səviyyəsində yüksəkixtisaslı elmi və elmi-pedaqоji kadrların hazırlanması, iхtisas və elmi dərəcələrin yüksəldilməsi;[^2]
+2.2.3. doktorantura təhsil səviyyəsində yüksəkixtisaslı elmi və elmi-pedaqоji kadrların hazırlanması, iхtisas və elmi dərəcələrin yüksəldilməsi;[^3]
 2.2.4. orta ixtisas və əlavə təhsil proqramlarının həyata keçirilməsi;
 2.2.5. elmin müxtəlif sahələri və istiqamətləri üzrə tədqiqatlar aparılması.
 3. Ali təhsil müəssisəsinin vəzifələri və hüquqları
@@ -54,7 +54,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.1.9. elmi, ixtisaslaşdırılmış və dissertasiya şuralarının işini təşkil etmək və həyata keçirmək;
 3.1.10. ali təhsil müəssisəsinin müvafiq sahədə beynəlxalq fəaliyyətini və xarici əlaqələrini təmin etmək;
 3.1.11. qabaqcıl beynəlxalq təcrübəni nəzərə almaqla, müvafiq sahədə elmi-texniki nailiyyətlərin tətbiqini təmin etmək;
-3.1.12. “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, iaşə xidmətini, tibbi və psixoloji xidməti təşkil etmək və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək;[^3]
+3.1.12. “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, iaşə xidmətini, tibbi və psixoloji xidməti təşkil etmək və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək;[^4]
 3.1.13. hər bir təhsilalanın, valideynin və ya digər qanuni nümayəndənin ali təhsil müəssisəsinin nizamnaməsi, lisenziyası və dövlət akkreditasiyası haqqında sənədlə tanış olmasına şərait yaratmaq;
 3.1.14. ali təhsil müəssisəsinin əməkdaşlarının əlavə təhsili və peşəkarlığının yüksəldilməsi üçün tədbirlər görmək;
 3.1.15. müvafiq sahədə inzibati xəta və cinayət əlamətləri aşkar etdikdə, aidiyyəti üzrə məlumat vermək;
@@ -63,7 +63,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.1.18. ali təhsil müəssisəsinə ayrılan büdcə vəsaitindən, kredit, qrant və digər maliyyə vəsaitindən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
 3.1.19. dövlət və kommersiya sirrinin, habelə məxfilik rejiminin qorunması üçün tədbirlər görmək;
 3.1.20. ali təhsil müəssisəsinin informasiya təminatını təşkil etmək və onun təhlükəsizliyini təmin etmək;
-3.1.20-1. “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə və “Tələbəməzun” dövlət elektron məlumat sisteminə qoşulmaq;[^4]
+3.1.20-1. “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə və “Tələbəməzun” dövlət elektron məlumat sisteminə qoşulmaq;[^5]
 3.1.21. strukturunun və fəaliyyətinin təkmilləşdirilməsi üçün tədbirlər görmək;
 3.1.22. maddi-texniki və tədris bazasının möhkəmləndirilməsi və genişləndirilməsi istiqamətində işlər görmək;
 3.1.23. kargüzarlığı və vətəndaşların qəbulunu müvafiq normativ hüquqi aktların tələblərinə uyğun təşkil etmək;
@@ -170,9 +170,11 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 1. 8 aprel 2020-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 aprel 2020-ci il, № 67,Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 477)
 2. 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 489)
 3. 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2020-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1378)
+4. 26 fevral 2022-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 1.12-ci bəndinə “lisenziya” sözündən sonra “(dövlət ali təhsili müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
-[^2]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 2.2.3-cü yarımbənddən “və elmi-pedaqoji” sözləri çıxarılmışdır.
-[^3]: 8 aprel 2020-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.12-ci yarımbəndinə “təşkil etmək” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək” sözləri əlavə edilmişdir.
-[^4]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 3.1.20-1-ci yarımbənd əlavə edilmişdir.
+[^1]: 26 fevral 2022-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 1.8-ci bəndində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
+[^2]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 1.12-ci bəndinə “lisenziya” sözündən sonra “(dövlət ali təhsili müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
+[^3]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 2.2.3-cü yarımbənddən “və elmi-pedaqoji” sözləri çıxarılmışdır.
+[^4]: 8 aprel 2020-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.12-ci yarımbəndinə “təşkil etmək” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək” sözləri əlavə edilmişdir.
+[^5]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ali təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 3.1.20-1-ci yarımbənd əlavə edilmişdir.

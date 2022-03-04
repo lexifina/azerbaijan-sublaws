@@ -28,10 +28,10 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 1.6. Bələdiyyə tərəfindən peşə təhsili müəssisəsini müvafiq bələdiyyə yaradır.
 1.7. Peşə təhsili müəssisəsi öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının Mülki Məcəlləsini, Azərbaycan Respublikasının “Publik hüquqi şəxslər haqqında”, “Təhsil haqqında”, “Peşə təhsili haqqında” qanunlarını və digər normativ hüquqi aktlarını, tabe olduğu dövlət orqanının (qurumun) əmr və sərəncamlarını, yaxud bələdiyyənin qərarını və öz nizamnaməsini rəhbər tutur.
 1.8. Peşə təhsili müəssisəsinin müstəqil balansı, istifadəsində olan dövlət və ya bələdiyyə əmlakı, bank hesabı, üzərində tabe olduğu dövlət orqanının (qurumun) və ya bələdiyyənin adı, həmçinin öz adı həkk olunmuş möhürü, müvafiq ştampları və blankları vardır.
-1.9. Peşə təhsili müəssisəsi “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. Peşə təhsili müəssisəsinin hüquq qabiliyyətinə onun ləğvinin başa çatdığı an xitam verilir.
+1.9. Peşə təhsili müəssisəsi “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən dövlət qeydiyyatına alındıqdan sonra hüquqi şəxs statusu əldə edir. Peşə təhsili müəssisəsinin hüquq qabiliyyətinə onun ləğvinin başa çatdığı an xitam verilir. [^1]
 1.10. Peşə təhsili müəssisəsi öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən, dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.11. Qanuna uyğun olaraq, peşə təhsili müəssisəsinin əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək hüququ, həmçinin vəzifələri vardır. Peşə təhsili müəssisəsi məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
-1.12. Peşə təhsili müəssisəsinin fəaliyyətinə lisenziya (dövlət peşə təhsili müəssisələri istisna olmaqla) Azərbaycan Respublikasının “Lisenziyalar və icazələr haqqında”, “Təhsil haqqında” və “Peşə təhsili haqqında” qanunlarına uyğun olaraq verilir. [^1]
+1.12. Peşə təhsili müəssisəsinin fəaliyyətinə lisenziya (dövlət peşə təhsili müəssisələri istisna olmaqla) Azərbaycan Respublikasının “Lisenziyalar və icazələr haqqında”, “Təhsil haqqında” və “Peşə təhsili haqqında” qanunlarına uyğun olaraq verilir. [^2]
 1.13. Peşə təhsili müəssisəsi Azərbaycan Respublikasının “Təhsil haqqında” və “Peşə təhsili haqqında” qanunlarına uyğun olaraq akkreditasiya edilir.
 1.14. Peşə təhsili müəssisəsində siyasi partiyaların və dini qurumların strukturlarının yaradılmasına və fəaliyyətinə yol verilmir.
 1.15. Peşə təhsili müəssisəsi öz fəaliyyəti barədə ictimaiyyəti “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada məlumatlandırır.
@@ -39,7 +39,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 1.17. “Peşə təhsili haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, peşə təhsili müəssisəsinin növünü göstərən adı olur.
 1.18. Peşə təhsili müəssisəsinin nizamnaməsində onun yerləşdiyi ünvan göstərilir.
 2. Peşə təhsili müəssisəsinin fəaliyyətinin məqsədi və istiqamətləri
-2.1. Peşə təhsili müəssisəsinin fəaliyyətinin məqsədi əmək bazarının tələbatına uyğun olaraq, ümumi orta təhsil və tam orta təhsil bazasında müxtəlif sənətlər və kütləvi peşələr üzrə ixtisaslı işçi kadrların hazırlanmasını təmin etməkdir.[^2]
+2.1. Peşə təhsili müəssisəsinin fəaliyyətinin məqsədi əmək bazarının tələbatına uyğun olaraq, ümumi orta təhsil və tam orta təhsil bazasında müxtəlif sənətlər və kütləvi peşələr üzrə ixtisaslı işçi kadrların hazırlanmasını təmin etməkdir.[^3]
 2.2. Növündən asılı olaraq, peşə təhsili müəssisəsinin fəaliyyət istiqamətləri aşağıdakılardır:
 2.2.1. peşə məktəbləri üçün - ilk və texniki peşə təhsili səviyyələrində nəzəri, metodiki və praktiki hazırlığın təşkili, habelə əlavə təhsil proqramlarının həyata keçirilməsi;
 2.2.2. peşə liseyləri üçün - ilk və texniki peşə təhsili səviyyələrində nəzəri, metodiki və praktiki hazırlığın təşkili, habelə tam orta təhsil səviyyəsində təhsilin və əlavə təhsil proqramlarının həyata keçirilməsi;
@@ -50,7 +50,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.1.2. dövlət təhsil standartlarına uyğun olaraq, təhsilalanların zəruri biliyə və həyati bacarıqlara yiyələnməsini təmin etmək;
 3.1.3. əmək bazarının tələblərinə uyğun ixtisaslı kadrlar hazırlamaq, hər bir təhsilalanın intellektual, mədəni və mənəvi inkişafı, təhsilalma tələblərini ödəmək;
 3.1.4. təlim-tərbiyə prosesini yüksək səviyyədə təşkil etmək və onun monitorinqini həyata keçirmək;
-3.1.5. təlim-tərbiyə prosesində innovativ texnologiyalardan və yeni təlim üsullarından istifadə etmək, habelə təhsilalanları dərsliklərlə pulsuz təmin etmək;[^3]
+3.1.5. təlim-tərbiyə prosesində innovativ texnologiyalardan və yeni təlim üsullarından istifadə etmək, habelə təhsilalanları dərsliklərlə pulsuz təmin etmək;[^4]
 3.1.6. profilinə uyğun olaraq, nəzəri-metodoloji, pedaqoji-metodiki və tətbiqi elmi tədqiqatlar aparmaq və elmi-metodiki sənədlər hazırlamaq;
 3.1.7. maraqlı tərəflərin nümayəndələrinin (işəgötürənlər, mütəxəssislər, təhsilalanlar, təhsilverənlər) iştirakı ilə nümunəvi təhsil proqramları (kurikulumlar) əsasında işçi təhsil proqramları (kurikulumlar) hazırlamaq;
 3.1.8. sağlamlıq imkanları məhdud olan şəxslərin inklüziv təhsilini təşkil etmək;
@@ -59,10 +59,10 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.1.11. peşə təhsili müəssisəsində mühəndis-pedaqoji işçilərin və təhsilalanların təhlükəsizliyini təmin edən tədbirlərin yerinə yetirilməsinə nəzarət etmək;
 3.1.12. peşə təhsili üzrə məlumat bazasının formalaşdırılması üzrə Azərbaycan Respublikası Təhsil Nazirliyinin müəyyən etdiyi məlumatları təqdim etmək;
 3.1.13. peşə təhsili müəssisəsinin informasiya təminatını təşkil etmək və onun təhlükəsizliyini təmin etmək;
-3.1.14. “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə və “Şagird-məzun” dövlət elektron məlumat sisteminə qoşulmaq;[^4]
+3.1.14. “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə və “Şagird-məzun” dövlət elektron məlumat sisteminə qoşulmaq;[^5]
 3.1.15. peşə təhsili müəssisəsinin strukturunun təkmilləş-dirilməsi ilə bağlı təkliflər vermək və fəaliyyətinin təkmilləşdirilməsi üçün tədbirlər görmək;
 3.1.16. qanunvericilikdə nəzərdə tutulan hallarda və qaydada hüquqmüəyyənedici sənədlər vermək, müvafiq məsələlərə münasibət bildirmək;
-3.1.17. Azərbaycan Respublikasının “Təhsil haqqında” və “Peşə təhsili haqqında” qanunlarına uyğun olaraq, iaşə xidmətini, tibbi və psixoloji xidməti təşkil etmək və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək;[^5]
+3.1.17. Azərbaycan Respublikasının “Təhsil haqqında” və “Peşə təhsili haqqında” qanunlarına uyğun olaraq, iaşə xidmətini, tibbi və psixoloji xidməti təşkil etmək və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək;[^6]
 3.1.18. maddi-texniki və tədris bazasının möhkəmləndirilməsi və genişləndirilməsi istiqamətində işlər görmək;
 3.1.19. hər bir təhsilalanın, valideynin və ya digər qanuni nümayəndənin peşə təhsili müəssisəsinin nizamnaməsi, lisenziya və dövlət akkreditasiyası haqqında sənədlə tanış olmasına şərait yaratmaq;
 3.1.20. təhsilalanların sağlamlığının qorunmasında bilavasitə iştirak etmək, onları fiziki və psixi zorakılığın bütün formalarından qorumaq və zərərli vərdişlərdən çəkindirmək;
@@ -176,10 +176,12 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 2. 8 aprel 2020-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 aprel 2020-ci il, № 67,Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 478)
 3. 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 489)
 4. 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2020-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1378)
+5. 26 fevral 2022-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 184)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 1.12-ci bəndinə “lisenziya” sözündən sonra “(dövlət peşə təhsili müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
-[^2]: 28 dekabr 2019-cu il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 2.1-ci bəndindən “sənətlər və kütləvi” sözləri çıxarılmışdır.
-[^3]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.5-ci yarımbəndə “istifadə etmək” sözlərindən sonra “, habelə təhsilalanları dərsliklərlə pulsuz təmin etmək” sözləri əlavə edilmişdir.
-[^4]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.14-cü yarımbəndə “Şagird-məzun” sözlərindən əvvəl “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə və” sözləri əlavə edilmişdir.
-[^5]: 8 aprel 2020-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.17-ci yarımbəndinə “təşkil etmək” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək” sözləri əlavə edilmişdir.
+[^1]: 26 fevral 2022-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 1.9-cu bəndinin birinci cümləsində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
+[^2]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 1.12-ci bəndinə “lisenziya” sözündən sonra “(dövlət peşə təhsili müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
+[^3]: 28 dekabr 2019-cu il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 2.1-ci bəndindən “sənətlər və kütləvi” sözləri çıxarılmışdır.
+[^4]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.5-ci yarımbəndə “istifadə etmək” sözlərindən sonra “, habelə təhsilalanları dərsliklərlə pulsuz təmin etmək” sözləri əlavə edilmişdir.
+[^5]: 18 aprel 2020-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.14-cü yarımbəndə “Şagird-məzun” sözlərindən əvvəl “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə və” sözləri əlavə edilmişdir.
+[^6]: 8 aprel 2020-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin 3.1.17-ci yarımbəndinə “təşkil etmək” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirmək” sözləri əlavə edilmişdir.
