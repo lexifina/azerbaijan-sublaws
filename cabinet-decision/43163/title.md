@@ -138,14 +138,14 @@ NİZAMNAMƏSİ
 5.10. UNEC bilavasitə mənfəət əldə etmək məqsədi güdmür.
 5.11. UNEC Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi müvafiq sahibkarlıq fəaliyyəti növləri ilə məşğul ola bilər. Bunun üçün UNEC Azərbaycan Respublikası Təhsil Nazirliyinin razılığı ilə təsərrüfat cəmiyyətləri yarada və ya onlarda iştirak edə bilər.
 5.12. UNEC-in büdcədənkənar mənbələrdən daxil olan vəsait hesabına əldə etdiyi əmlak qanunvericiliyə uyğun olaraq onun mülkiyyətinə daxil edilir.
-5.13. UNEC-in büdcədənkənar mənbələrdən əldə etdiyi vəsait yalnız təhsilin inkişafına, müəssisənin maddi-texniki bazasının inkişafına, təhsilalanların və təhsilverənlərin sosial müdafiəsinə yönəldilir. UNEC-in büdcədənkənar mənbələrdən əldə etdiyi vəsaitin ən azı 40 faizi təhsilverənlərin sosial müdafiəsinə (əməkhaqqına əlavələrə və digər stimullaşdırıcı ödənişlərə) yönəldilir.
+5.13. UNEC-in büdcədənkənar mənbələrdən əldə etdiyi vəsait yalnız təhsilin inkişafına, müəssisənin maddi-texniki bazasının inkişafına, təhsilalanların və təhsilverənlərin sosial müdafiəsinə, habelə Təhsil Nazirliyinin müəyyən etdiyi məbləğdə Təhsilin İnkişafı Fonduna yönəldilir. UNEC-in büdcədənkənar mənbələrdən əldə etdiyi vəsaitin ən azı 40 faizi təhsilverənlərin sosial müdafiəsinə (əməkhaqqına əlavələrə və digər stimullaşdırıcı ödənişlərə) yönəldilir.[^4]
 5.14. UNEC büdcədənkənar mənbələrdən əldə etdiyi vəsaiti Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi dövlət orqanlarının strukturuna daxil olmayan tabeliyindəki qurumlar tərəfindən işlər görülməsindən və xidmətlər göstərilməsindən əldə edilən vəsaitdən istifadə qaydasına uyğun olaraq xərcləyir.
 5.15. UNEC-də dövlət hesabına göstərilən xidmətlərin dəyəri Azərbaycan Respublikası Nazirlər Kabinetinin təsdiq etdiyi maliyyə normativləri ilə müəyyən edilir. UNEC-in ödənişli təhsil xidmətlərinin və bu Nizamnamənin 5.11-ci bəndində nəzərdə tutulmuş fəaliyyətlə bağlı müvafiq məhsulların (malların, işlərin, xidmətlərin) qiymətləri dövlət tərəfindən tənzimlənməyən qiymətlərə aiddir.
 6. UNEC-in fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. UNEC-in fəaliyyətinə nəzarəti Azərbaycan Respublikasının Təhsil Nazirliyi, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada UNEC-in idarəetmə orqanları həyata keçirirlər.
 6.2. Azərbaycan Respublikasının Təhsil Nazirliyi UNEC-də plan üzrə və ya plandankənar yoxlamalar həyata keçirə bilər.
 6.3. UNEC-in fəaliyyətinə dair illik hesabat Azərbaycan Respublikasının Təhsil Nazirliyinə təqdim edilir.
-6.4. UNEC-in fəaliyyətinə nəzarətin digər formaları Azərbaycan Respublikasının “Təhsil haqqında və “Publik hüquqi şəxslər haqqında” qanunları ilə müəyyən edilir. [^4]
+6.4. UNEC-in fəaliyyətinə nəzarətin digər formaları Azərbaycan Respublikasının “Təhsil haqqında və “Publik hüquqi şəxslər haqqında” qanunları ilə müəyyən edilir. [^5]
 6.5. UNEC idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.
 6.6. UNEC-in fəaliyyətinin müstəqil surətdə yoxlanılması üçün Himayəçilər Şurası kənar auditor təyin edir və onun audit hesabatını qəbul edir.
 6.7. UNEC-də daxili audit bölməsi yaradıldığı halda, Himayəçilər Şurası həmin bölmənin fəaliyyətinə nəzarət edir və fəaliyyətinə dair hesabatlar alır, habelə onun üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi barədə qərar qəbul edir.
@@ -156,10 +156,12 @@ NİZAMNAMƏSİ
 8.1. UNEC-in yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2020-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1378)
-2. 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2022-ci il, № 47)
+2. 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2022-ci il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 182)
+3. 1 mart 2022-ci il tarixli 67 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 254)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 1.5-ci bəndinin birinci cümləsində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
 [^2]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 1.8-ci bəndi ləğv edilmişdir.
 [^3]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 3.1.13-cü yarımbəndindən “, lisenziyası” sözü çıxarılmışdır.
-[^4]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 6.4-cü bənddə “, “Publik hüquqi şəxslər haqqında” və “Lisenziyalar və icazələr haqqında” sözləri “və “Publik hüquqi şəxslər haqqında” sözləri ilə əvəz edilmişdir.
+[^4]: 1 mart 2022-ci il tarixli 67 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 5.13-cü bəndinin birinci cümləsinə “yönəldilir” sözündən əvvəl “, habelə Təhsil Nazirliyinin müəyyən etdiyi məbləğdə Təhsilin İnkişafı Fonduna” sözləri əlavə edilmişdir.
+[^5]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Dövlət İqtisad Universitetinin Nizamnaməsi”nin 6.4-cü bənddə “, “Publik hüquqi şəxslər haqqında” və “Lisenziyalar və icazələr haqqında” sözləri “və “Publik hüquqi şəxslər haqqında” sözləri ilə əvəz edilmişdir.

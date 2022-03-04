@@ -136,14 +136,14 @@ NİZAMNAMƏSİ
 5.10. Universitet bilavasitə mənfəət əldə etmək məqsədi güdmür.
 5.11. Universitet Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi müvafiq sahibkarlıq fəaliyyəti növləri ilə məşğul ola bilər. Bunun üçün Universitet Azərbaycan Respublikası Təhsil Nazirliyinin razılığı ilə təsərrüfat cəmiyyətləri yarada və ya onlarda iştirak edə bilər.
 5.12. Universitetin büdcədənkənar mənbələrdən daxil olan vəsait hesabına əldə etdiyi əmlak qanunvericiliyə uyğun olaraq onun mülkiyyətinə daxil edilir.
-5.13. Universitetin büdcədənkənar mənbələrdən əldə etdiyi vəsait yalnız təhsilin inkişafına, müəssisənin maddi-texniki bazasının inkişafına, təhsilalanların və təhsilverənlərin sosial müdafiəsinə yönəldilir. Universitetin büdcədənkənar mənbələrdən əldə etdiyi vəsaitin ən azı 40 faizi təhsilverənlərin sosial müdafiəsinə (əməkhaqqına əlavələrə və digər stimullaşdırıcı ödənişlərə) yönəldilir.
+5.13. Universitetin büdcədənkənar mənbələrdən əldə etdiyi vəsait yalnız təhsilin inkişafına, müəssisənin maddi-texniki bazasının inkişafına, təhsilalanların və təhsilverənlərin sosial müdafiəsinə, habelə Təhsil Nazirliyinin müəyyən etdiyi məbləğdə Təhsilin İnkişafı Fonduna yönəldilir. Universitetin büdcədənkənar mənbələrdən əldə etdiyi vəsaitin ən azı 40 faizi təhsilverənlərin sosial müdafiəsinə (əməkhaqqına əlavələrə və digər stimullaşdırıcı ödənişlərə) yönəldilir.[^4]
 5.14. Universitet büdcədənkənar mənbələrdən əldə etdiyi vəsaiti Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi dövlət orqanlarının strukturuna daxil olmayan tabeliyindəki qurumlar tərəfindən işlər görülməsindən və xidmətlər göstərilməsindən əldə edilən vəsaitdən istifadə qaydasına uyğun olaraq xərcləyir.
 5.15. Universitetdə dövlət hesabına göstərilən xidmətlərin dəyəri Azərbaycan Respublikası Nazirlər Kabinetinin təsdiq etdiyi maliyyə normativləri ilə müəyyən edilir. Universitetin ödənişli təhsil xidmətlərinin və bu Nizamnamənin 5.11-ci bəndində nəzərdə tutulmuş fəaliyyətlə bağlı müvafiq məhsulların (malların, işlərin, xidmətlərin) qiymətləri dövlət tərəfindən tənzimlənməyən qiymətlərə aiddir.
 6. Universitetin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Universitetin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Təhsil Nazirliyi, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada Universitetin idarəetmə orqanları həyata keçirirlər.
 6.2. Azərbaycan Respublikasının Təhsil Nazirliyi Universitetdə plan üzrə və ya plandankənar yoxlamalar həyata keçirə bilər.
 6.3. Universitetin fəaliyyətinə dair illik hesabat Azərbaycan Respublikasının Təhsil Nazirliyinə təqdim edilir.
-6.4. Universitetin fəaliyyətinə nəzarətin digər formaları Azərbaycan Respublikasının “Təhsil haqqında” və “Publik hüquqi şəxslər haqqında” qanunları ilə müəyyən edilir. [^4]
+6.4. Universitetin fəaliyyətinə nəzarətin digər formaları Azərbaycan Respublikasının “Təhsil haqqında” və “Publik hüquqi şəxslər haqqında” qanunları ilə müəyyən edilir. [^5]
 6.5. Universitet idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.
 6.6. Universitetin fəaliyyətinin müstəqil surətdə yoxlanılması üçün Himayəçilər Şurası kənar auditor təyin edir və onun audit hesabatını qəbul edir.
 6.7. Universitetdə daxili audit bölməsi yaradıldığı halda, Himayəçilər Şurası həmin bölmənin fəaliyyətinə nəzarət edir və fəaliyyətinə dair hesabatlar alır, habelə onun üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi barədə qərar qəbul edir.
@@ -154,10 +154,12 @@ NİZAMNAMƏSİ
 8.1. Universitetin yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2020-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1378)
-2. 26 fevral 2022-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49)
+2. 26 fevral 2022-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 184)
+3. 1 mart 2022-ci il tarixli 67 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 254)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Dövlət Universitetinin Nizamnaməsi”nin 1.5-ci bəndinin birinci cümləsində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
 [^2]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Dövlət Universitetinin Nizamnaməsi”nin 1.8-ci bəndi ləğv edilmişdir.
 [^3]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Dövlət Universitetinin Nizamnaməsi”nin 3.1.13-cü yarımbəndindən “, lisenziyası” sözü çıxarılmışdır.
-[^4]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Dövlət Universitetinin Nizamnaməsi”nin 6.4-cü bənddə “, “Publik hüquqi şəxslər haqqında” və “Lisenziyalar və icazələr haqqında” sözləri “və “Publik hüquqi şəxslər haqqında” sözləri ilə əvəz edilmişdir.
+[^4]: 1 mart 2022-ci il tarixli 67 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Dövlət Universitetinin Nizamnaməsi”nin 5.13-cü bəndinin birinci cümləsinə “yönəldilir” sözündən əvvəl “, habelə Təhsil Nazirliyinin müəyyən etdiyi məbləğdə Təhsilin İnkişafı Fonduna” sözləri əlavə edilmişdir.
+[^5]: 3 noyabr 2020-ci il tarixli 434 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Dövlət Universitetinin Nizamnaməsi”nin 6.4-cü bənddə “, “Publik hüquqi şəxslər haqqında” və “Lisenziyalar və icazələr haqqında” sözləri “və “Publik hüquqi şəxslər haqqında” sözləri ilə əvəz edilmişdir.
