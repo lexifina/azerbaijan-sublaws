@@ -3,6 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərxalça” Açıq Səhmdar Cəmiyyətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 5 may tarixli 2032 nömrəli Sərəncamının 6.1-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə).
 2. “Azərxalça” Açıq Səhmdar Cəmiyyətinin strukturu” təsdiq edilsin (2 nömrəli əlavə).
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 4 oktyabr 2016-cı il
 № 375
@@ -19,7 +20,7 @@ NİZAMNAMƏSİ
 1.5.2. qısaldılmış halda – “Azərxalça” ASC;
 1.5.3. ingilis dilində tam adı – “Azerkhalcha” Open Joint Stock Company;
 1.5.4. ingilis dilində qısaldılmış adı – “Azerkhalcha” OJSC.
-1.6. Cəmiyyətin hüquqi ünvanı: Sumqayıt şəhəri, Kimyaçılar küçəsi, ev 1, AZ 5002.[^1]
+1.6. Cəmiyyətin hüquqi ünvanı: Sumqayıt şəhəri, Kimyaçılar küçəsi, ev 1, AZ 5002.[^2]
 2. Cəmiyyətin hüquqi statusu
 2.1. Cəmiyyət hüquqi şəxsdir, müstəqil balansa, banklarda hesablaşma hesabına və digər hesablara malikdir.
 2.2. Cəmiyyətin ayrıca əmlakı vardır və öz öhdəlikləri üçün bu əmlakla cavabdehdir. Cəmiyyət qanunvericiliyə uyğun olaraq əqdlər, sazişlər, müqavilələr bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək, vəzifələr daşımaq, məhkəmələrdə iddiaçı və ya cavabdeh qismində çıxış etmək hüququna malikdir.
@@ -64,11 +65,11 @@ NİZAMNAMƏSİ
 5.2. Cəmiyyətin ümumi yığıncağının müstəsna səlahiyyətlərinə aid edilmiş məsələlər Sərəncama uyğun olaraq həll edilir.
 6. Cəmiyyətin müşahidə şurası
 6.1. Cəmiyyətin müşahidə şurası (bundan sonra – Müşahidə Şurası) Cəmiyyətin fəaliyyəti üzərində ümumi rəhbərliyi və nəzarəti həyata keçirən və icra səlahiyyətlərinə malik olmayan orqandır.
-6.2. Müşahidə Şurası Azərbaycan Respublikasının İqtisadiyyat Nazirliyi (bundan sonra – Nazirlik) tərəfindən vəzifəyə təyin və vəzifədən azad edilən 3 (üç) nəfər üzvdən ibarətdir. Müşahidə Şurasının tərkibi Nazirliyin (2 nəfər), Azərbaycan Respublikası Əmlak Məsələləri Dövlət Komitəsinin (1 nəfər) nümayəndələrindən ibarətdir. Nazirlik Müşahidə Şurasının üzvlərini vəzifəyə təyin və vəzifədən azad edir, habelə onların səlahiyyətlərinə vaxtından əvvəl xitam verir.
+6.2. Müşahidə Şurası Azərbaycan Respublikasının İqtisadiyyat Nazirliyinin (bundan sonra – Nazirlik) nümayəndəsi olan 3 (üç) üzvdən ibarətdir. Müşahidə Şurasının tərkibi Nazirliyin (2 nəfər), Azərbaycan Respublikası Əmlak Məsələləri Dövlət Komitəsinin (1 nəfər) nümayəndələrindən ibarətdir. Nazirlik Müşahidə Şurasının üzvlərini vəzifəyə təyin və vəzifədən azad edir, habelə onların səlahiyyətlərinə vaxtından əvvəl xitam verir. [^3]
 6.3. Cəmiyyətin icra orqanlarının üzvləri Müşahidə Şurasına üzv seçilə bilməzlər.
 6.4. Müşahidə Şurasının üzvlərinin səlahiyyət müddəti 3 (üç) il təşkil edir.
 6.5. Müşahidə Şurasının müstəsna səlahiyyətlərinə aşağıdakılar aiddir:
-6.5.1. Cəmiyyətin illik hesabatlarının, maliyyə hesabatlarının təsdiqi, mənfəətinin və zərərinin bölüşdürülməsi üçün sənədlərə baxıb Nazirliyə təqdim etmək; [^2]
+6.5.1. Cəmiyyətin illik hesabatlarının, maliyyə hesabatlarının təsdiqi, mənfəətinin və zərərinin bölüşdürülməsi üçün sənədlərə baxıb Nazirliyə təqdim etmək; [^4]
 6.5.2. Cəmiyyətin inkişaf strategiyasının formalaşdırılması barədə Nazirliyə təkliflər vermək;
 6.5.3. Cəmiyyətin Müşahidə Şurasının, icra strukturlarının və əməkdaşlarının fəaliyyəti zamanı maraqlar münaqişəsinin istisna olunmasının qayda və şərtlərini müəyyənləşdirmək və onların icrasına nəzarət etmək;
 6.5.4. Cəmiyyətin fəaliyyətinə dair daxili qaydaları, idarəetmə prosedurlarını, habelə onun aparatının struktur bölmələrinin, idarə, nümayəndəlik və filiallarının, həmçinin törəmə cəmiyyətlərinin əsasnamələrini və nizamnamələrini təsdiq etmək;
@@ -116,7 +117,7 @@ NİZAMNAMƏSİ
 7.5.9. Cəmiyyətin saxlanılması və ona həvalə olunmuş vəzifələrin yerinə yetirilməsi üçün qanunda nəzərdə tutulmuş mənbələrdən (kreditlər, qrantlar, texniki yardımlar, işlərin görülməsindən, xidmətlərin göstərilməsindən daxilolmalar və s.) Cəmiyyətin sərəncamına daxil olan məqsədli vəsaitlərin təyinatı üzrə xərclənməsini təmin edir;
 7.5.10. Cəmiyyətin iştirak etdiyi birgə layihələrə əmlak və (və ya) pul şəklində pay qoyur;
 7.5.11. Cəmiyyətin, onun törəmə cəmiyyətlərinin, idarə, filial və nümayəndəliklərinin istifadəsi üçün ayrılmış dövlət torpaqlarını təyinatı üzrə istifadə edir;
-7.5.12. Azərbaycan Respublikası Əmlak Məsələləri Dövlət Komitəsinin razılığı ilə Cəmiyyətin törəmə cəmiyyətlərinin, filial və nümayəndəliklərinin yaradılması, yenidən təşkili və ləğv edilməsi haqqında qərarlar qəbul edir;
+7.5.12. Nazirlik yanında Əmlak Məsələləri Dövlət Xidmətinin razılığı ilə Cəmiyyətin törəmə cəmiyyətlərinin, filial və nümayəndəliklərinin yaradılması, yenidən təşkili və ləğv edilməsi haqqında qərarlar qəbul edir; [^5]
 7.5.13. Cəmiyyətin idarə, filial və nümayəndəliklərinin büdcələrini təsdiq edir.
 7.6. İdarə Heyətinin iclası üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İclaslar müvafiq qaydada protokollaşdırılır və müzakirə edilmiş məsələlər üzrə qərarlar qəbul edilir. Həmin qərarlar Cəmiyyətin sədri tərəfindən imzalandıqdan sonra qüvvəyə minir.
 7.7. Cəmiyyətin İdarə Heyətinin qərarları sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər bölündükdə, iclasa sədrlik edənin səsi həlledici sayılır.
@@ -148,13 +149,13 @@ NİZAMNAMƏSİ
 8.2. Cəmiyyətin sədri vəzifələrini yerinə yetirərkən, vicdanla, peşəkar qaydada və məntiqlə hərəkət etməyə, dövlətin və Cəmiyyətin maraqlarına sadiq olmağa və bu maraqları öz maraqlarından üstün tutmağa və ehtiyatlı olmağa borcludur və bu vəzifələrin lazımi qaydada yerinə yetirilməsi üçün məsuliyyət daşıyır.
 8.3. Cəmiyyətin sədri öz vəzifələrini yerinə yetirə bilmədikdə, ezamiyyətdə və ya məzuniyyətdə olduqda, onun səlahiyyətlərinin icrası Cəmiyyətin sədri tərəfindən təsdiq edilmiş vəzifə bölgüsünə əsasən həyata keçirilir.
 8.4. Cəmiyyətin sədri ayrı-ayrı səlahiyyətlərinin icrasını müavinlərinə və Cəmiyyətin struktur bölmələrinin rəhbərlərinə həvalə edə bilər.
-9. Cəmiyyətdə uçot və hesabat [^3]
+9. Cəmiyyətdə uçot və hesabat [^6]
 9.1. Cəmiyyət “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, statistik uçotu aparır və statistik hesabatları tərtib edir.
 9.2. Cəmiyyət “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununa və Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 27 may tarixli 97 nömrəli qərarı ilə təsdiq edilmiş “Kommersiya təşkilatlarının illik maliyyə hesabatlarının və birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarının təqdim edilməsi və dərc edilməsi Qaydaları”na uyğun olaraq, mühasibat uçotunu aparır, maliyyə hesabatlarını tərtib, təqdim və dərc edir.
 9.3. Cəmiyyətin birinci maliyyə ili onun dövlət qeydiyyatına alındığı tarixdən başlayır və həmin il dekabrın 31-də başa çatır. Növbəti maliyyə ili isə yanvarın 1-dən başlayır və dekabrın 31-də başa çatır.
-9.4. Cəmiyyət nümayəndəlik və filiallarının seqment maliyyə hesabatları ilə birlikdə öz maliyyə hesabatlarını tərtib edir, həmçinin törəmə cəmiyyətlərinin rüblük və illik maliyyə hesabatlarına baxır. Cəmiyyət törəmə cəmiyyətlərə malik olduqda, birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını tərtib edir. Törəmə cəmiyyətlər illik maliyyə hesabatlarını hər il maliyyə ili bitdikdən sonra 4 (dörd) ay müddətində Cəmiyyətə təqdim edir. Cəmiyyət illik birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını hər il maliyyə ili bitdikdən sonra 6 (altı) aydan gec olmayan müddətdə auditor rəyi ilə birlikdə, həmçinin Cəmiyyətin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) bağlanılması barədə məlumatı mətbu orqanda dərc etdirməyə və ya Cəmiyyətin internet səhifəsində yerləşdirməyə borcludur. [^4]
+9.4. Cəmiyyət nümayəndəlik və filiallarının seqment maliyyə hesabatları ilə birlikdə öz maliyyə hesabatlarını tərtib edir, həmçinin törəmə cəmiyyətlərinin rüblük və illik maliyyə hesabatlarına baxır. Cəmiyyət törəmə cəmiyyətlərə malik olduqda, birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını tərtib edir. Törəmə cəmiyyətlər illik maliyyə hesabatlarını hər il maliyyə ili bitdikdən sonra 4 (dörd) ay müddətində Cəmiyyətə təqdim edir. Cəmiyyət illik birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını hər il maliyyə ili bitdikdən sonra 6 (altı) aydan gec olmayan müddətdə auditor rəyi ilə birlikdə, həmçinin Cəmiyyətin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) bağlanılması barədə məlumatı mətbu orqanda dərc etdirməyə və ya Cəmiyyətin internet səhifəsində yerləşdirməyə borcludur. [^7]
 9.5. Müşahidə Şurasının üzvləri, İdarə Heyətinin sədri və ya üzvləri, habelə Cəmiyyətin struktur bölmələrinin (filial, nümayəndəlik, idarə və s.) rəhbərləri özlərinin, Azərbaycan Respublikasının Mülki Məcəlləsinin 49-1.1.3-cü və 49-1.1.5-ci maddələrində göstərilən şəxslərin bağlanılan əqdə münasibətdə aidiyyəti şəxs qismində çıxış etmələri, həmçinin həmin əqdlə əlaqədar öz maraqlarının xüsusiyyətləri (onun yaranması, həcmi və s.) barədə məlumatı Azərbaycan Respublikasının Mülki Məcəlləsinin 49-1.5-ci, 49-1.6-cı və 49-1.7-ci maddələri ilə müəyyən edilmiş qaydada açıqlamalıdır.
-9.5-1. İdarə Heyətinin üzvlərinin şəxsi marağı ilə Cəmiyyətin maraqları arasında ziddiyyətlərə gətirib çıxara bilən hallarda İdarə Heyətinin sədri və ya digər üzvü bu barədə məlumatı Müşahidə Şurasına yazılı şəkildə təqdim etməlidir. Cəmiyyətin maraqlarına zidd olan əqdlərin bağlanması Azərbaycan Respublikasının Mülki Məcəlləsi ilə ayrı qayda nəzərdə tutulmamışdırsa, Müşahidə Şurasının qərarı əsasında həyata keçirilə bilər.[^5]
+9.5-1. İdarə Heyətinin üzvlərinin şəxsi marağı ilə Cəmiyyətin maraqları arasında ziddiyyətlərə gətirib çıxara bilən hallarda İdarə Heyətinin sədri və ya digər üzvü bu barədə məlumatı Müşahidə Şurasına yazılı şəkildə təqdim etməlidir. Cəmiyyətin maraqlarına zidd olan əqdlərin bağlanması Azərbaycan Respublikasının Mülki Məcəlləsi ilə ayrı qayda nəzərdə tutulmamışdırsa, Müşahidə Şurasının qərarı əsasında həyata keçirilə bilər.[^8]
 9.6. Cəmiyyət illik maliyyə hesabatlarını hər il maliyyə ili bitdikdən sonra auditor rəyi ilə birlikdə Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edir.
 9.7. Cəmiyyət törəmə cəmiyyətlərinin, idarə, filial və nümayəndəliklərinin maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.
 10. Cəmiyyətin təftiş komissiyası
@@ -187,26 +188,31 @@ NİZAMNAMƏSİ
 13.2.6. Cəmiyyətin törəmə cəmiyyətlərinin maliyyə-təsərrüfat fəaliyyətini təhlil və təftiş etmək.
 14. Cəmiyyətin yenidən təşkili və ləğvi
 14.1. Cəmiyyətin yenidən təşkili və ləğvi barədə qərarlar Azərbaycan Respublikasının Prezidenti tərəfindən qəbul edilir.
-Qeyd. Bu Nizamnamədə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+Qeyd. Bu Nizamnamədə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^9]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 4 oktyabr tarixli 375 nömrəli qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 “Azərxalça” Açıq Səhmdar Cəmiyyətinin
 STRUKTURU
 1. “Azərxalça” Açıq Səhmdar Cəmiyyətinin aparatı.
 2. Cəmiyyətin idarə, nümayəndəlik və filialları.
 3. Cəmiyyətin törəmə cəmiyyətləri.
-Qeyd. Bu strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+Qeyd. Bu strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^10]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 11 aprel 2019-cu il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2019-cu il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 4, maddə 756)
 2. 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 may 2020-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 653)
 3. 1 iyul 2020-ci il tarixli 234 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 iyul 2020-ci il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 964)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 1 iyul 2020-ci il tarixli 234 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 1.6-cı bəndi yeni redaksiyada verilmişdir.
+[^1]: 26 fevral 2022-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 3-cü hissə əlavə edilmişdir.
+[^2]: 1 iyul 2020-ci il tarixli 234 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 1.6-cı bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.6. Cəmiyyətin hüquqi ünvanı: Bakı şəhəri, Nərimanov rayonu, Şəmsi Rəhimov küçəsi 2, AZ1110.
-[^2]: 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.5.1-ci və 7.5.2-ci yarımbəndlərinə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilmişdir.
-[^3]: 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 9-cu hissənin adı yeni redaksiyada verilmişdir.
+[^3]: 26 fevral 2022-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.2-ci bəndin birinci cümlədə “Nazirliyi (bundan sonra – Nazirlik) tərəfindən vəzifəyə təyin və vəzifədən azad edilən 3 (üç) nəfər” sözləri “Nazirliyinin (bundan sonra – Nazirlik) nümayəndəsi olan 3 (üç)” sözləri ilə əvəz edilmişdir və ikinci cümlə çıxarılmışdır.
+[^4]: 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.5.1-ci və 7.5.2-ci yarımbəndlərinə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilmişdir.
+[^5]: 26 fevral 2022-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 7.5.12-ci yarımbəndində “Azərbaycan Respublikası Əmlak Məsələləri Dövlət Komitəsinin” sözləri “Nazirlik yanında Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^6]: 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 9-cu hissənin adı yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     9. Cəmiyyətdə mühasibat uçotunun və maliyyə hesabatının aparılması
-[^4]: 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 9.4-cü bəndin dördüncü cümləsində “və” sözü “və ya” sözləri ilə əvəz edilmişdir.
-[^5]: 11 aprel 2019-cu il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nə yeni məzmunda 9.5-1-ci bənd əlavə edilmişdir.
+[^7]: 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 9.4-cü bəndin dördüncü cümləsində “və” sözü “və ya” sözləri ilə əvəz edilmişdir.
+[^8]: 11 aprel 2019-cu il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nə yeni məzmunda 9.5-1-ci bənd əlavə edilmişdir.
+[^9]: 26 fevral 2022-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin “Qeyd” hissəsi ləğv edilmişdir.
+[^10]: 26 fevral 2022-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Strukturu”nun “Qeyd” hissəsi ləğv edilmişdir.
