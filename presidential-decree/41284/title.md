@@ -34,15 +34,16 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 3.2.2. müraciət tarixinə kirayəçinin vaxtı keçmiş öhdəlikləri (bank kreditləri və digər məcburi ödənişlər üzrə) olmamalıdır;
 3.2.3. yaşayış sahəsinin bazar qiymətini müstəqil qiymətləndirici müəyyən etməlidir;
 3.2.4. kirayə müqaviləsi 3 ildən 25 ilədək müddətə bağlanmalı və notariat qaydasında təsdiqlənməlidir;
-3.2.5. kirayə müqaviləsi bağlanıldıqdan sonra alış qiymətinin tam ödənişi 3 ildən tez həyata keçirilməməlidir;
-3.2.6. kirayə müqaviləsi bağlanıldıqdan sonra kirayəçi aylıq ödənişin ən azı 12 mislini qabaqcadan ödəməlidir;
+3.2.5. kirayə müqaviləsi bağlanıldıqdan sonra alış qiymətinin tam ödənişi 3 ildən tez həyata keçirilməməlidir; [^2]
+3.2.6. kirayə müqaviləsi bağlanıldıqdan sonra kirayəçi aylıq ödənişin ən azı 12 mislini qabaqcadan ödəməlidir; [^3]
 3.2.7. “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq yaşayış sahəsi üzərində kirayəçinin kirayə hüququ dövlət qeydiyyatına alınmalıdır;
 3.2.8. yaşayış sahəsi müstəqil qiymətləndiricinin müəyyən etdiyi bazar qiymətindən az olmamaq şərtilə sığortalanmalıdır.
+3.2-1. Kirayə müqaviləsi bağlanıldıqdan sonra kirayəçi tərəfindən alış qiymətinin vaxtından əvvəl tam və ya qismən ödənişi həyata keçirilə bilər.[^4]
 3.3. Kirayə müqaviləsində aşağıdakılar göstərilməlidir:
 3.3.1. müqavilənin tərəfləri, predmeti, məbləği (yaşayış sahəsinin bazar və alış qiyməti, aylıq ödənişin məbləği, ödənilmə qaydası, aylıq ödəniş dövrü üzrə yaşayış sahəsinin alış qiymətinin qalığı) və müddəti;
 3.3.2. tərəflərin hüquq və vəzifələri;
 3.3.3. yaşayış sahəsinin kirayəçinin istifadəsinə və mülkiyyətinə verilməsinin şərtləri (xüsusilə kirayəyə verənin yaşayış sahəsini sığortalaması, təhvil-təslim aktı ilə yaşayış sahəsini kirayəçiyə təqdim etməsi, yaşayış sahəsindən kirayəçinin istifadəsinə maneə törətməməsi və kirayəçinin müraciəti əsasında onun yaşayış yeri üzrə qeydiyyata alınmasına kömək göstərməsi, kirayəçinin isə yaşayış sahəsindən lazımi qaydada istifadə etməsi və öz vəsaiti hesabına onu saxlaması, kirayəyəverənin yazılı razılığı olmadan yaşayış sahəsində yenidənqurma və ya yenidənplanlaşdırma işləri, əsaslı təmir işləri görməməsi, yaşayış sahəsi üzərində kirayə hüquqlarını hər hansı formada yüklü etməməsi, yaşayış sahəsindən başqa təyinat üzrə istifadə etməməsi) və tarixi;
-3.3.4. kirayəyəverənin yazılı razılığı ilə kirayə müddətində (kirayə müqaviləsi bağlanan gündən 3 ildən tez olmayaraq) kirayəçinin kirayə müqaviləsi üzrə öz hüquq və vəzifələrini başqa şəxsə ötürə bilməsi;
+3.3.4. kirayəyəverənin yazılı razılığı ilə kirayə müddətində (kirayə müqaviləsi bağlanan gündən 3 ildən tez olmayaraq) kirayəçinin kirayə müqaviləsi üzrə öz hüquq və vəzifələrini başqa şəxsə ötürə bilməsi; [^5]
 3.3.5. yaşayış sahəsinə mülkiyyət hüququ kirayəyəverəndən başqa şəxsə keçdikdə, kirayənin qüvvədə qalması;
 3.3.6. kirayəçi vəfat etdikdə, kirayə müqaviləsi üzrə hüquq münasibətlərinin kirayəçinin vərəsələrinə keçməsi;
 3.3.7. kirayə müqaviləsinə vaxtından əvvəl xitam verilməsi şərtləri, habelə müqaviləyə vaxtından əvvəl xitam verildikdə tərəflər arasında hesablaşma qaydası, alış qiymətinin vaxtından əvvəl tam və ya qismən ödənişi zamanı Fondun güzəşt tətbiq etmək qaydası, xərclərin mübahisəsiz olaraq qabaqcadan ödənilmiş aylıq ödənişlərdən tutulması, yaşayış sahəsinin yaxşılaşdırmaları üzərində sərəncam vermə qaydası və yaşayış sahəsinin müqavilədə müəyyən edilmiş müddət ərzində boşaldılması;
@@ -50,7 +51,7 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 3.3.9. müqavilənin notariat qaydasında təsdiq edilməsi və kirayə hüququnun dövlət qeydiyyatına alınması, habelə kirayəçinin yaşayış yeri üzrə qeydiyyata alınması ilə bağlı dövlət rüsumunu və digər xərcləri kirayəçinin ödəməsi;
 3.3.10. bu Qaydanın 9.3.5-ci yarımbəndində göstərilmiş halda həyata keçirilmiş sığorta ödənişinin tərəflər arasında bölüşdürülməsi qaydası;
 3.3.11. kirayəçi kirayə müqaviləsi üzrə öhdəlikləri tam və lazımi qaydada yerinə yetirdiyi hallarda, yaşayış sahəsinin mülkiyyət hüququnun kirayəçiyə keçməsi qaydası.
-3.4. Satmaq öhdəliyi ilə kirayəyə, o cümlədən yaşayış sahəsinə (yerləşmə yeri, sahəsi, otaqların sayı və s.) və kirayəçiyə dair digər tələbləri, habelə kirayə müqaviləsinin nümunəvi formasını, aylıq ödənişin hesablanması və ödənilməsi qaydasını, yaşayış sahəsini Fondun satın alması qiymətinin maksimal məbləğini, alış qiymətinin vaxtından əvvəl tam və ya qismən ödənişi zamanı Fondun güzəşt tətbiq etməsi, bu Qaydanın 3.2.8-ci yarımbəndinə əsasən sığorta şirkətinin seçilməsi qaydasını Fondun İdarə Heyəti müəyyən edir.
+3.4. Satmaq öhdəliyi ilə kirayəyə, o cümlədən yaşayış sahəsinə (yerləşmə yeri, sahəsi, otaqların sayı və s.) və kirayəçiyə dair digər tələbləri, habelə kirayə müqaviləsinin nümunəvi formasını, aylıq ödənişin hesablanması və ödənilməsi qaydasını, yaşayış sahəsini Fondun satın alması qiymətinin maksimal məbləğini, alış qiymətinin vaxtından əvvəl tam və ya qismən ödənişi zamanı Fondun güzəşt tətbiq etməsi, kirayəçinin maliyyə öhdəliklərinin restrukturizasiyası, bu Qaydanın 3.2.8-ci yarımbəndinə əsasən sığorta şirkətinin seçilməsi qaydasını Fondun İdarə Heyəti müəyyən edir. [^6]
 4. Yaşayış sahəsinin seçilməsi
 4.1. Fond aşağıda qeyd olunan yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verir:
 4.1.1. Fondun satmaq öhdəliyi ilə kirayəyə vermək məqsədilə satın aldığı yaşayış sahələri;
@@ -73,7 +74,7 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 6.2.2. Fondun bu məqsədlər üçün cəlb etdiyi vəsaitin dəyəri;
 6.2.3. kirayə müqaviləsi üzrə mümkün ola biləcək zərərlərin qarşılanması məqsədilə yaradılan ehtiyatlar üzrə ayırmalar;
 6.2.4. yaşayış sahəsini Fondun saxlaması, sığortalaması və idarə etməsi ilə bağlı bütün xərclər.
-6.3. Fonda ödənilmiş aylıq ödənişlər Fondun gəliri hesab olunur və geri qaytarılmır.
+6.3. Kirayəçinin bu Qaydanın 8.1-ci bəndində nəzərdə tutulmuş qaydada yaşayış sahəsini təhvil almadığı hal istisna olmaqla, Fonda ödənilmiş aylıq ödənişləri geri qaytarılmır və Fondun gəliri hesab olunur.[^7]
 7. Yaşayış sahəsindən istifadə və Fondun onu idarə etməsi
 7.1. Bu Qaydanın 8.1-ci bəndinə uyğun olaraq kirayəçinin istifadəsinə verilən yaşayış sahəsi istifadə üçün yararlı vəziyyətdə olmalı və yaşayış sahəsində sanitariya-texniki normalara cavab verən şərait yaradılmalıdır.
 7.2. Kirayəçinin istifadəsinə verildikdən sonra yaşayış sahəsinin təmir səviyyəsinin yaxşılaşdırılması və əlavə təmirlə bağlı xərclər kirayəçinin vəsaiti hesabına həyata keçirilir. Yaşayış sahəsində yenidənqurma və ya yenidənplanlaşdırma, habelə əsaslı təmir işləri yalnız Fondun yazılı razılığı ilə həyata keçirilə bilər.
@@ -109,3 +110,11 @@ Elektron sistem fəaliyyətə başlayanadək, bu Qaydanın 5-ci hissəsi ilə n�
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsinə “Fondu” sözündən sonra “bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş Qaydaya uyğun olaraq yaşayış sahələrinin satmaq öhdəliyi ilə kirayəyə verilməsi üzrə vətəndaşlara göstərilən xidmətlərin “ASAN xidmət” mərkəzləri vasitəsilə həyata keçirilməsini təşkil etsin və” sözləri əlavə edilmişdir.
+[^2]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 3.2.5-ci yarımbəndi ləğv edilmişdir.
+[^3]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 3.2.6-cı yarımbəndindən “kirayə müqaviləsi bağlanıldıqdan sonra” sözləri çıxarılmışdır.
+[^4]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”na yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
+[^5]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 3.3.4-cü yarımbəndindən “(kirayə müqaviləsi bağlanan gündən 3 ildən tez olmayaraq)” sözləri çıxarılmışdır.
+[^6]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 3.4-cü bəndinə “etməsi,” sözündən sonra “kirayəçinin maliyyə öhdəliklərinin restrukturizasiyası,” sözləri əlavə edilmişdir.
+[^7]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 6.3-cü bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    6.3. Fonda ödənilmiş aylıq ödənişlər Fondun gəliri hesab olunur və geri qaytarılmır.
