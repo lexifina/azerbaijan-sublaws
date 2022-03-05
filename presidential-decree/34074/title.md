@@ -9,10 +9,15 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.2. 2.11.3-cü yarımbənddə “xüsusi razılığının (lisenziyasının)” sözləri “lisenziyasının” sözü ilə əvəz edilsin;
 4.3. 3.1.6-cı yarımbənddə “lisenziya fəaliyyətinin” sözləri “lisenziyanın” sözü ilə əvəz edilsin.
 5. Azərbaycan Respublikası Prezidentinin 2014-cü il 26 dekabr tarixli 432 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 12, maddə 1585; 2016, № 7, maddə 1250) ilə təsdiq edilmiş “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 1.5-ci bəndində “xüsusi razılığın (lisenziyanın)” sözləri “lisenziyanın” sözü ilə əvəz edilsin.
-6. Azərbaycan Respublikası Prezidentinin 2015-ci il 17 aprel tarixli 502 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 381) ilə təsdiq edilmiş “Azərbaycan Respublikası Silahlı Qüvvələrinin Hərbi Akademiyasının Nizamnaməsi”nin 1.5-ci bəndində “xüsusi razılıq (lisenziya)” sözləri “lisenziya” sözü ilə əvəz edilsin.
+6. Azərbaycan Respublikası Prezidentinin 2015-ci il 17 aprel tarixli 502 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 381) ilə təsdiq edilmiş “Azərbaycan Respublikası Silahlı Qüvvələrinin Hərbi Akademiyasının Nizamnaməsi”nin 1.5-ci bəndində “xüsusi razılıq (lisenziya)” sözləri “lisenziya” sözü ilə əvəz edilsin.[^1]
 7. Azərbaycan Respublikası Prezidentinin 2015-ci il 13 avqust tarixli 583 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 8, maddə 912) ilə təsdiq edilmiş “Azərbaycan Respublikası Silahlı Qüvvələrinin Təlim və Tədris Mərkəzinin Nizamnaməsi”nin 1.6-cı bəndində “xüsusi razılıq (lisenziya)” sözləri “lisenziya” sözü ilə əvəz edilsin.
 8. Azərbaycan Respublikası Prezidentinin 2015-ci il 21 dekabr tarixli 710 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1464) ilə təsdiq edilmiş “Azərbaycan Turizm və Menecment Universitetinin Nizamnaməsi”nin 1.5-ci bəndində “xüsusi razılıq (lisenziya)” sözləri “lisenziya” sözü ilə əvəz edilsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 noyabr 2016-cı il
 № 1096
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı maddə ləğv edilmişdir.

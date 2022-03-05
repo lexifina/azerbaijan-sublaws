@@ -12,7 +12,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3. Azərbaycan Respublikası Prezidentinin 2014-cü il 26 dekabr tarixli 432 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 12, maddə 1585; 2016, № 7, maddə 1250, № 11, maddə 1803; 2017, № 5, maddələr 789, 802, № 7, maddə 1366; 2018, № 4, maddə 697; 2019, № 3, maddə 402, № 5, maddə 856, № 7, maddə 1230; 2020, № 2, maddə 103) ilə təsdiq edilmiş “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 3.1. 1.5-ci bənddən “Akademiyanın fəaliyyətinə lisenziyanın verilməsi və” sözləri çıxarılsın;
 3.2. 6.19-cu bənddə “peşə təhsili” sözləri “təhsil” sözü ilə əvəz edilsin.
-4. Azərbaycan Respublikası Prezidentinin 2015-ci il 17 aprel tarixli 502 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 381; 2016, № 11, maddə 1803; 2017, № 5, maddələr 790, 802, № 7, maddə 1367; 2019, № 3, maddə 402) ilə təsdiq edilmiş “Azərbaycan Respublikası Silahlı Qüvvələrinin Hərbi Akademiyasının Nizamnaməsi”nin 1.5-ci bəndindən “Akademiyanın fəaliyyətinə lisenziya verilməsi və” sözləri çıxarılsın.
+4. Azərbaycan Respublikası Prezidentinin 2015-ci il 17 aprel tarixli 502 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 381; 2016, № 11, maddə 1803; 2017, № 5, maddələr 790, 802, № 7, maddə 1367; 2019, № 3, maddə 402) ilə təsdiq edilmiş “Azərbaycan Respublikası Silahlı Qüvvələrinin Hərbi Akademiyasının Nizamnaməsi”nin 1.5-ci bəndindən “Akademiyanın fəaliyyətinə lisenziya verilməsi və” sözləri çıxarılsın.[^1]
 5. Azərbaycan Respublikası Prezidentinin 2015-ci il 21 dekabr tarixli 710 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1464; 2016, № 11, maddə 1803; 2017, № 5, maddələr 791, 802, № 7, maddə 1369; 2018, № 4, maddə 699; 2019, № 3, maddə 402, № 5, maddə 856; 2020, № 2, maddə 103) ilə təsdiq edilmiş “Azərbaycan Turizm və Menecment Universitetinin Nizamnaməsi”nin 1.5-ci bəndindən “Universitetin fəaliyyətinə lisenziya verilməsi və” sözləri çıxarılsın.
 6. Azərbaycan Respublikası Prezidentinin 2012-ci il 9 iyul tarixli 680 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 7, maddə 689; 2013, № 6, maddə 633; 2016, № 11, maddə 1803; 2017, № 5, maddələr 786, 802, № 7, maddə 1362; 2019, № 3, maddə 401; 2020, № 2, maddə 106) ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi Daxili Qoşunlarının Ali Hərbi Məktəbinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 6.1. 1.7-ci bənddən “Məktəbin fəaliyyətinə lisenziya verilməsi və” sözləri çıxarılsın;
@@ -24,3 +24,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 iyun 2020-ci il
 № 1056
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü maddə ləğv edilmişdir

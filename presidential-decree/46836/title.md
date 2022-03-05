@@ -87,10 +87,15 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 10.5.6-2. həyat və sağlamlığı üçün təhlükəsiz, zərərsiz təhsil şəraiti ilə təmin olunmaq;
 10.5.6-3. biliyinin yenidən qiymətləndirilməsini tələb etmək;
 10.5.6-4. təhsillə bağlı inkişafyönlü tədbirlərdə (olimpiada, bilik yarışları, fənn müsabiqələri, konfrans, seminar, proqram və layihələrdə) iştirak etmək;
-10.5.6-5. “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada ödənişsiz psixoloji yardım almaq;”.
+10.5.6-5. “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada ödənişsiz psixoloji yardım almaq;”.[^1]
 4. Azərbaycan Respublikası Prezidentinin 2019-cu il 29 dekabr tarixli 907 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 12, maddə 1950; Azərbaycan Respublikası Prezidentinin 2020-ci il 8 dekabr tarixli 1207 nömrəli Fərmanı) ilə təsdiq edilmiş “Təhsildə Keyfiyyət Təminatı Agentliyinin Nizamnaməsi”nin 1.1-ci bəndində “dövlət təhsil” sözləri “təhsil haqqında dövlət” sözləri ilə əvəz edilsin.
 5. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 fevral 2021-ci il
 № 1284
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü maddə ləğv edilmişdir.
