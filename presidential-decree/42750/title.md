@@ -91,7 +91,7 @@ baza məbləği × məhsul əmsalı = məhsul subsidiyası
 3.7. Bu Qaydanın 3.6-cı bəndinə əsasən fermerə satılmış toxum və tinglərin toxum subsidiyasının hesablanmasında nəzərə alınan miqdarı istifadə olunan torpaq sahəsinə müvafiq olaraq hesablanan səpin və ya əkin ehtiyacına görə müəyyən edilir.
 3.8. Fermerlər bitkiçilik sahəsi üzrə subsidiyaları almaq üçün bu Qayda ilə müəyyənləşdirilən müddətlərdə aşağıdakı sənədləri və məlumatları SİS-ə daxil edirlər:
 3.8.1. proqnozlaşdırılan və aparılan əkin sahələri və çoxillik əkmələr barədə elektron bəyannaməni (müraciəti);
-3.8.2. “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinə əsasən EKTİS ilə inteqrasiya edilən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin Elektron Xidmətlər Portalı və Azərbaycan Respublikası Ədliyyə Nazirliyinin “Elektron notariat” informasiya sistemi vasitəsilə əldə etmək mümkün olmadıqda, torpaq sahəsinin xüsusiyyətlərini (torpağın məqsədli təyinatı, bonitirovkası) və fermerin istifadə hüququnu təsdiq edən sənədi;[^17]
+3.8.2. “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinə əsasən EKTİS ilə inteqrasiya edilən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin Elektron Xidmətlər Portalı və Azərbaycan Respublikası Ədliyyə Nazirliyinin “Elektron notariat” informasiya sistemi vasitəsilə əldə etmək mümkün olmadıqda, torpaq sahəsinin xüsusiyyətlərini (torpağın məqsədli təyinatı, bonitirovkası) və fermerin istifadə hüququnu təsdiq edən sənədi (2025-ci il yanvarın 1-dən etibarən torpaq sahəsi üzərində mülkiyyət, icarə və ya istifadə hüquqlarına dair daşınmaz əmlakın dövlət reyestrindən çıxarışı);[^17]
 3.8.2-1. kənd təsərrüfatı təyinatlı, habelə digər kateqoriya torpaqlarda məqsədli təyinatı əkin və çoxillik əkmələrin altında olan torpaqların aqrokimyəvi analizinin nəticələrinə dair sənədləri;[^18]
 3.8.3. əkin subsidiyası üçün istifadə edilən kənd təsərrüfatı istehsal vasitələrinin həcmi barədə məlumatı və satınalınmasına dair sənədləri, sığortalanmalı olan bitkilərə münasibətdə isə həmçinin sığorta müqaviləsinin nömrəsini;[^19]
 3.8.4. məhsul subsidiyası üçün kənd təsərrüfatı məhsullarının tədarükçülərə təhvil verilməsini, toxum subsidiyası üçün toxum və tingin satışını təsdiq edən sənədləri;
@@ -109,7 +109,7 @@ baza məbləği × məhsul əmsalı = məhsul subsidiyası
 4. Heyvandarlıq sahəsi üzrə subsidiyaların verilməsi
 4.1. Heyvan subsidiyası hər bir sağlam buzova görə 100 (yüz) manat məbləğində müəyyən edilir.
 4.2. Arı subsidiyası arıçılıqla məşğul olan fermerlərə saxladıqları hər arı ailəsinə görə hər təqvim ilində 10 (on) manat məbləğində müəyyən edilir və 2023-cü ilədək verilir.
-4.3. Barama subsidiyası barama istehsalçısı olan fermerlərə istehsal edilib tədarükçüyə təhvil verilən yaş baramanın (əyrilən və karapaçax barama istisna olmaqla) hər kiloqramına görə 5 (beş) manat məbləğində verilir.
+4.3. Barama subsidiyası barama istehsalçısı olan fermerlərə istehsal edilib tədarükçüyə təhvil verilən yaş baramanın (əyrilən və karapaçax barama istisna olmaqla) hər kiloqramına görə 6 (altı) manat məbləğində verilir. [^24]
 4.4. Heyvandarlıq sahəsi üzrə müəyyən edilən subsidiyanın alınması ilə bağlı aşağıdakı şərtlər müəyyən edilir:
 4.4.1. süni mayalanmanı bu istiqamətdə ixtisasartırma və ya kadrların yenidənhazırlanma təhsilini müvəffəqiyyətlə başa vurmuş, xüsusi sertifikat və diplom almış və SİS-də qeydiyyatdan keçmiş mütəxəssislərin həyata keçirməsi;
 4.4.2. bu məqsədlə yaradılmış süni mayalanma mərkəzlərində istehsal olunmuş, habelə SİS-də qeydiyyata alınan fiziki və ya hüquqi şəxslər tərəfindən ölkəyə idxal olunan heyvan toxumundan istifadə edilməsi;
@@ -118,7 +118,7 @@ baza məbləği × məhsul əmsalı = məhsul subsidiyası
 4.5. Süni mayalanma xidməti mütəxəssis ilə heyvan sahibi arasında qarşılıqlı razılaşma əsasında ödənişli qaydada həyata keçirilir.
 4.6. Heyvandarlıq sahəsi üzrə subsidiya ödənişi bu Qaydanın 4.4-cü bəndində müəyyən edilən şərtlərə uyğun məlumatlar Nazirliyin təsdiq etdiyi reqlamentlərə əsasən SİS-də təsdiqləndikdən sonra 15 (on beş) iş günündən gec olmayaraq həyata keçirilir.
 5. Monitorinq və qiymətləndirmə
-5.1. Subsidiya mexanizminin səmərəli fəaliyyətinin təmin edilməsi məqsədilə subsidiya alınması üçün müraciət daxil olduqda və ya əldə edilmə mənbəyi bəlli olan hər hansı məlumat əsasında fermerin bəyannaməsində göstəriləndən fərqli hallar aşkar edildikdə, Agentlik tərəfindən aşağıdakı ardıcıllıqla monitorinqlər aparılır:[^24]
+5.1. Subsidiya mexanizminin səmərəli fəaliyyətinin təmin edilməsi məqsədilə subsidiya alınması üçün müraciət daxil olduqda və ya əldə edilmə mənbəyi bəlli olan hər hansı məlumat əsasında fermerin bəyannaməsində göstəriləndən fərqli hallar aşkar edildikdə, Agentlik tərəfindən aşağıdakı ardıcıllıqla monitorinqlər aparılır:[^25]
 5.1.1. çarpaz – elektron bəyannamə məlumatlarının SİS-də olan digər məlumatlarla üzləşdirilməsi;
 5.1.2. yerüstü müşahidə – peyk ilə və digər texniki imkanlarla əkinlərin və çoxillik əkmələrin müəyyən edilərək, elektron bəyannamə məlumatları ilə üzləşdirilməsi;
 5.1.3. yerində müşahidə – seçmə üsulu ilə əkinlərin aparıldığı yerlərdə, yaxud heyvandarlıq təsərrüfatlarında DAİM mütəxəssislərinin nəzarət və qiymətləndirmə tədbirlərini həyata keçirməsi.
@@ -139,7 +139,7 @@ baza məbləği × məhsul əmsalı = məhsul subsidiyası
 6.1. Agentliyin vəzifəli şəxsləri subsidiyalar üçün ayrılmış dövlət büdcəsi vəsaitinin təyinatı üzrə istifadə edilməməsinə görə inzibati və ya cinayət məsuliyyəti daşıyırlar.
 6.1-1. Bu Qaydanın 5.1-ci bəndi ilə müəyyən edilmiş qaydada aparılan monitorinqlər nəticəsində fermerin EKTİS-ə bilərəkdən yanlış məlumatlar daxil etməklə subsidiya alması və ya hesablarına köçürülən subsidiya məbləğindən təyinatı üzrə istifadə etməməsi aşkar edildikdə, fermer qanunda nəzərdə tutulmuş qaydada inzibati məsuliyyətə cəlb olunur.
 6.1-2. EKTİS-ə bilərəkdən yanlış məlumatlar daxil etməklə subsidiya almış fermerin inzibati məsuliyyətə cəlb edilməsi bu Qaydanın 5.5-ci bəndinin tələblərinin ona tətbiq edilməsinə mane olmur.
-6.1-3. Hesablarına köçürülən subsidiya məbləğindən təyinatı üzrə istifadə etməməyə görə inzibati məsuliyyətə cəlb edilmiş fermerlərə növbəti 2 (iki) il müddətinə subsidiya ödənilmir.[^25]
+6.1-3. Hesablarına köçürülən subsidiya məbləğindən təyinatı üzrə istifadə etməməyə görə inzibati məsuliyyətə cəlb edilmiş fermerlərə növbəti 2 (iki) il müddətinə subsidiya ödənilmir.[^26]
 6.2. Bu Qaydanın həyata keçirilməsi ilə bağlı yaranan mübahisələr inzibati qaydada və məhkəmə qaydasında həll edilir.
 6.3. Subsidiya verilmiş fermerlərin rayon (şəhər) və kəndlər üzrə siyahısı hər il dekabr ayının 25-dən gec olmayaraq Agentliyin rəsmi internet saytında yerləşdirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
@@ -148,7 +148,8 @@ baza məbləği × məhsul əmsalı = məhsul subsidiyası
 3. 12 mart 2021-ci il tarixli 1300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 13 mart 2021-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 224)
 4. 12 iyun 2021-ci il tarixli 1361 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 13 iyun 2021-ci il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 576)
 5. 1 sentyabr 2021-ci il tarixli 1436 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 sentyabr 2021-ci il, № 185, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 976) (Bu Fərman 2025-ci il yanvarın 1-dək qüvvədədir.)
-6. 30 dekabr 2021-ci il tarixli 1570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 dekabr 2021-ci il, № 286)
+6. 30 dekabr 2021-ci il tarixli 1570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 dekabr 2021-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1435)
+7. 4 mart 2022-ci il tarixli 1622 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 mart 2022-ci il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 210)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 dekabr 2019-cu il tarixli 896 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndə “Subsidiya” sözü “Elektron kənd təsərrüfatı” sözləri ilə əvəz edilmişdir.
@@ -176,6 +177,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^17]: 30 dekabr 2021-ci il tarixli 1570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.8.2-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.8.2. torpaq sahəsi üzərində istifadə hüququnu təsdiq edən sənədi;
+    4 mart 2022-ci il tarixli 1622 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.8.2-ci yarımbəndə “sənədi” sözündən sonra “(2025-ci il yanvarın 1-dən etibarən torpaq sahəsi üzərində mülkiyyət, icarə və ya istifadə hüquqlarına dair daşınmaz əmlakın dövlət reyestrindən çıxarışı)” sözləri əlavə edilmişdir.
 [^18]: 30 dekabr 2021-ci il tarixli 1570 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”na yeni məzmunda 3.8.2-1-ci yarımbənd əlavə edilmişdir.
 [^19]: 1 sentyabr 2021-ci il tarixli 1436 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.8.3-cü yarımbəndinə “sənədləri” sözündən sonra “, sığortalanmalı olan bitkilərə münasibətdə isə həmçinin sığorta müqaviləsinin nömrəsini” sözləri əlavə edilmişdir. (Bu Fərman 2025-ci il yanvarın 1-dək qüvvədədir.)
 [^20]: 12 mart 2021-ci il tarixli 1300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.11-ci bəndin ikinci cümləsində “3.2-ci və 3.8-ci bəndlərində” sözləri “3.8-ci bəndində” sözləri ilə əvəz edilmişdir.
@@ -186,7 +188,8 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^23]: 12 mart 2021-ci il tarixli 1300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.17-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.17. Təqvim ili ərzində istifadə edilməyən subsidiya məbləği büdcəyə qaytarılır.
-[^24]: 12 mart 2021-ci il tarixli 1300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 5.1-ci bəndi yeni redaksiyada verilmişdir.
+[^24]: 4 mart 2022-ci il tarixli 1622 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 4.3-cü bəndində “5 (beş)” sözləri “6 (altı)” sözləri ilə əvəz edilmişdir.
+[^25]: 12 mart 2021-ci il tarixli 1300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 5.1-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5.1. Subsidiya mexanizminin səmərəli fəaliyyətinin təmin edilməsi məqsədilə Agentlik aşağıdakı formada monitorinqlər aparılmasını nəzərdə tutur:
-[^25]: 12 iyun 2021-ci il tarixli 1361 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”na yeni məzmunda 6.1-1 – 6.1-3-cü bəndlər əlavə edilmişdir.
+[^26]: 12 iyun 2021-ci il tarixli 1361 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”na yeni məzmunda 6.1-1 – 6.1-3-cü bəndlər əlavə edilmişdir.
