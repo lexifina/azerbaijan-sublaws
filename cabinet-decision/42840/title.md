@@ -97,7 +97,7 @@ NİZAMNAMƏSİ
 6.4.7. Cəmiyyətin fəaliyyətinə dair daxili qaydaları və idarəetmə prosedurlarını, o cümlədən Cəmiyyətə işə qəbul qaydalarını təsdiq etmək;
 6.4.8. Cəmiyyətin kənar auditorunu təyin etmək və audit hesabatını qəbul etmək;
 6.4.9. Cəmiyyətin idarə, filial və nümayəndəliklərinin, habelə törəmə cəmiyyətlərinin maliyyə-təsərrüfat fəaliyyətinin auditinin keçirilməsi ilə bağlı qərar qəbul etmək;
-6.4.10. Cəmiyyətin daxili audit xidmətinin fəaliyyətinə nəzarət etmək və onun fəaliyyətinə dair hesabatlar almaq, daxili audit xidmətinin əməkdaşlarını vəzifəyə təyin və vəzifədən azad etmək, daxili audit xidmətinin, eləcə də kənar auditorun yoxlamalarının nəticələrinə baxmaq və bu yoxlamaların yekunları ilə əlaqədar tədbirlər görmək;
+6.4.10. Cəmiyyətin daxili audit xidmətinin fəaliyyətinə nəzarət etmək və onun fəaliyyətinə dair hesabatlar almaq, Nazirliklə razılaşdırmaqla daxili audit xidmətinin əməkdaşlarını vəzifəyə təyin və vəzifədən azad etmək, daxili audit xidmətinin, eləcə də kənar auditorun yoxlamalarının nəticələrinə baxmaq və bu yoxlamaların yekunları ilə əlaqədar tədbirlər görmək;[^1]
 6.4.11. Cəmiyyətin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin 5 faiz və daha çox hissəsini təşkil edən əqdin (kənar auditorun rəyi əlavə olunmaqla) bağlanılması haqqında qərar qəbul edilməsi barədə Nazirliyə təkliflər vermək;
 6.4.12. aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin 5 faizədək hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul etmək;
 6.4.13. Cəmiyyətin Nizamnaməsində, o cümlədən nizamnamə kapitalının miqdarında dəyişiklik edilməsi ilə bağlı Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər vermək;
@@ -119,7 +119,7 @@ NİZAMNAMƏSİ
 6.9.2. bu Nizamnamə ilə müəyyən edilmiş vəzifələri yerinə yetirmək üçün İdarə Heyətinə təkliflər verir və sənədlər təqdim edir;
 6.9.3. Cəmiyyətin işçilərinə vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 6.9.4. Cəmiyyətin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan əmrlər, sərəncamlar və göstərişlər verir;
-6.9.5. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla Cəmiyyətin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;
+6.9.5. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla Cəmiyyətin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;[^2]
 6.9.6. Cəmiyyətin fəaliyyətinə dair hesabatları (illik və yarımillik) və mühasibat balansını hazırlayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə İdarə Heyətinə təqdim edir;
 6.9.7. etibarnamələr verir, banklarda hesablaşma hesabı və digər hesablar açır, hesabları və tədiyə tapşırıqlarını imzalayır;
 6.9.8. bu Nizamnamənin 6.4.11-ci və 6.4.12-ci yarımbəndlərinin tələbləri nəzərə alınmaqla əqdlər (o cümlədən xarici şirkətlərlə) bağlayır və onların yerinə yetirilməsini təmin edir;
@@ -181,3 +181,9 @@ NİZAMNAMƏSİ
 11.1.5. Cəmiyyət tərəfindən xüsusi əhəmiyyətli əqdin bağlanılması haqqında qəbul edilmiş qərarlar.
 12. Cəmiyyətin ləğvi və yenidən təşkili
 12.1. Cəmiyyətin ləğvi və yenidən təşkili Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.4.10-cu yarımbəndinə “hesabatlar almaq,” sözlərindən sonra “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
+[^2]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.5-ci yarımbəndinə “vəzifəyə təyin” sözlərindən əvvəl “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
