@@ -50,7 +50,7 @@ IV. Komİssİyanın fəalİyyətİnİn təşkİlİ
 4.6 Komissiyanın iclaslarına dövlət orqanlarının, müəssisə və təşkilatların, beynəlxalq və qeyri-hökumət ictimai təşkilatlarının, nümayəndələri və digər şəxslər dəvət edilə bilər.
 4.7. Komissiyanın iclasları onun üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətli hesab olunur və qərarlar açıq səsvermə yolu ilə səsvermədə iştirak edən üzvlərin sadə səs çoxluğu ilə qəbul olunur. Komissiyanın iclasları protokolla rəsmiləşdirilir.
 4.8. Komissiyanın katibi iclasların keçirilməsini, məsələlərin müzakirəyə hazırlanmasını təşkil edir, qəbul olunmuş qərarların həyata keçirilməsinə nəzarət edir, Komissiyanın sədri tərəfindən müəyyən edilən digər vəzifələri yerinə yetirir.
-4.9. Komissiya tərəfindən qəbul edilmiş qərarları yerinə yetirmək, əsir və itkin düşmüş, girov götürülmüş şəxslərlə əlaqədar tədbirlərin bilavasitə həyata keçirilməsini təmin etmək məqsədilə Komissiyanın 15 nəfərdən ibarət İşçi qrupu daimi fəaliyyət göstərir.
+4.9. Komissiya tərəfindən qəbul edilmiş qərarları yerinə yetirmək, əsir və itkin düşmüş, girov götürülmüş şəxslərlə əlaqədar tədbirlərin bilavasitə həyata keçirilməsini təmin etmək məqsədilə Komissiyanın 8 nəfərdən ibarət İşçi qrupu daimi fəaliyyət göstərir. [^2]
 İşçi qrupunun fəaliyyətinin maliyyələşdirilməsi bu Əsasnamənin 1.4-cü bəndində göstərilən vəsaitlər hesabına həyata keçirilir.
 4.10. Komissiyanın fəaliyyətinin təşkili və vəzifələrin yerinə yetirilməsi ilə əlaqədar Komissiyanın sədri aşağıdakı hüquqlara malikdir:
 Komissiyanın tədbirlər planını təsdiq edir;
@@ -66,7 +66,9 @@ işçi qrupunun fəaliyyətinə rəhbərlik edir, onun işçilərini vəzifəyə
 işçi qrupunun işçilərinin vəzifə səlahiyyətlərini müəyyən edir.
 4.11. Komissiyanın sədri vəzifələrini yerinə yetirmək üçün digər hüquqlardan istifadə edə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-28 sentyabr 2007-ci il tarixli 636 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 874)
+1. 28 sentyabr 2007-ci il tarixli 636 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 874)
+2. 11 mart 2022-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 mart 2022-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 218)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2007-ci il tarixli 636 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə "Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası haqqında Əsasnamə"nin 2.1-ci bəndinin doqquzuncu abzasında "Qırmızı Xaç" sözləri "Qızıl Xaç" sözləri ilə əvəz edilmişdir.
+[^2]: 11 mart 2022-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası haqqında Əsasnamə”nin 4.9-cu bəndinin birinci abzasında “15” rəqəmləri “8” rəqəmi ilə əvəz edilmişdir.
