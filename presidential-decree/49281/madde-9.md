@@ -1,0 +1,7 @@
+Maddə 9
+1. Bu Anlaşma Memorandumu onun qüvvəyə minməsi üçün zəruri olan Tərəflərin müvafiq dövlətdaxili prosedurlarının yerinə yetirilməsini təsdiq edən diplomatik kanallar vasitəsilə bir-birinə göndərdikləri sonuncu yazılı bildirişin alındığı tarixdən qüvvəyə minir.
+2. Bu Anlaşma Memorandumu 5 (beş) il müddətinə bağlanılır. Tərəflərdən biri bu Anlaşma Memorandumunun müddətinin bitməsinə ən azı 6 (altı) ay qalmış onu ləğv etmək niyyəti barədə yazılı şəkildə digər Tərəfə məlumat verməzsə, bu Anlaşma Memorandumu avtomatik olaraq növbəti 5 (beş) illik müddətlərə uzadılır.
+3. Bu Anlaşma Memorandumunun müddəaları Tərəflərin dövlətlərinin tərəf olduğu digər beynəlxalq müqavilələrdən irəli gələn hüquq və öhdəliklərə təsir etmir.
+4. Tərəflər başqa cür razılaşmadıqda, bu Anlaşma Memorandumunun ləğvi ona uyğun olaraq həyata keçirilən layihə və proqramlara dair onun müddəalarının etibarlılığına təsir göstərmir.
+Bu Anlaşma Memorandumu Bakı və Ər-Riyad şəhərlərində 13/07/2021-ci il tarixində, müvafiq olaraq hicri təqvimi ilə 3/12/1442-ci il tarixində Azərbaycan, ərəb və ingilis dillərində olmaqla, iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Bu Anlaşma Memorandumunun təfsiri zamanı fikir ayrılıqları yarandığı təqdirdə, ingilis dilində olan mətnə üstünlük verilir.
+Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi adından Sahil BABAYEV, nazir | Səudiyyə Ərəbistanı Krallığının İnsan Resursları və Sosial İnkişaf Nazirliyi adından Əhməd Əl RACİ, nazir
