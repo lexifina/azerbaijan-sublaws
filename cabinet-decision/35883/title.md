@@ -213,6 +213,8 @@ Cəmi
 2. | Əməkhaqqına əlavə
 002 001 | Dövlət Sosial Müdafiə Fonduna “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş ayırmalar - 22%[^1] | manat |  | 0,22
 002 002 | İcbari sığorta xərci | manat |  | 0,2
+002 003[^2] | “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş işsizlikdən sığorta haqları
+002 004 | “Tibbi sığorta haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş icbari tibbi sığorta haqları
 Cəmi
 3. | İdarənin saxlanılması
 003 001 | Dəftərxana xərcləri | ay
@@ -343,6 +345,8 @@ Qeydlər:
  | 3. Fəaliyyətin icra vaxtı hissəsində müvafiq xanalar rəngli verilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 iyul 2021-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 iyul 2021-ci il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 874)
+2. 16 mart 2022-ci il tarixli 94 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 271)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 iyul 2021-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsildə inkişaf və innovasiyalar üzrə qrantların məbləği və ayrılması şərtləri, o cümlədən vəsaitlərin verilmə prosedurları, monitorinqin aparılması, hesabat və qiymətləndirmə üzrə tələblər”ə 5 nömrəli əlavə - “Xərclər Smetası”nın ikinci cədvəlinin “002 001” sırasının “Xərclərin adı” sütununa “Fonduna” sözündən sonra “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş” sözləri əlavə edilmişdir.
+[^2]: 16 mart 2022-ci il tarixli 94 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsildə inkişaf və innovasiyalar üzrə qrantların məbləği və ayrılması şərtləri, o cümlədən vəsaitlərin verilmə prosedurları, monitorinqin aparılması, hesabat və qiymətləndirmə üzrə tələblər”ə 5 nömrəli əlavə - “Xərclər Smetası”nın “002 002” sətrindən sonra yeni məzmunda “002 003” və “002 004” sətirlər əlavə edilmişdir.

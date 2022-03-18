@@ -30,7 +30,7 @@ Bakı şəhəri, 8 avqust 2019-cu il
 2.5.6. hüquqi şəxsin Azərbaycan Respublikasının ərazisində və ya Azərbaycan Respublikasının hüdudlarından kənarda yaratdığı qurumların olduğu yer, təşkilati-hüquqi forması və qeydiyyatı haqqında məlumatlar;
 2.5.7. hüquqi şəxsin ləğvetmə prosesində olub-olmaması.
 2.6. işədüzəlmədə vasitəçilik fəaliyyəti ilə məşğul olan hüquqi şəxslər barədə məlumatlar Reyestrə bilavasitə hüquqi şəxsin rəhbəri və ya onun səlahiyyət verdiyi şəxslər tərəfindən daxil edilir.
-2.7. Nazirlik Azərbaycan Respublikasının Vergilər Nazirliyinin informasiya ehtiyatlarından və sistemlərindən istifadə edərək işədüzəlmədə vasitəçilik fəaliyyətini həyata keçirən hüquqi şəxsin vergilər, faizlər və maliyyə sanksiyaları, hüquqi şəxsin məcburi dövlət sosial sığorta və işsizlikdən sığorta haqları üzrə borcunun olmaması barədə məlumatları əldə edir.
+2.7. Nazirlik Azərbaycan Respublikasının Vergilər Nazirliyinin informasiya ehtiyatlarından və sistemlərindən istifadə edərək işədüzəlmədə vasitəçilik fəaliyyətini həyata keçirən hüquqi şəxsin vergilər, faizlər və maliyyə sanksiyaları, hüquqi şəxsin məcburi dövlət sosial sığorta, işsizlikdən sığorta və icbari tibbi sığorta haqları üzrə borcunun olmaması barədə məlumatları əldə edir. [^1]
 2.8. İşədüzəlmədə vasitəçilik fəaliyyəti ilə məşğul olan hüquqi şəxs mövcud informasiya ehtiyatlarında ona aid olan fərdi və kommersiya xarakterli məlumatların Nazirlik tərəfindən sorğu edilərək əldə olunmasına dair razılığını gücləndirilmiş elektron imzası ilə təsdiq etməlidir.
 3. İşədüzəlmədə vasitəçilik fəaliyyəti ilə məşğul olan hüquqi şəxslərə dair tələblər
 3.1. İşədüzəlmədə vasitəçilik fəaliyyəti ilə məşğul olan hüquqi şəxslərə dair tələblər aşağıdakılardır:
@@ -55,6 +55,12 @@ Hüquqi şəxsin hər bir qanuni təmsilçisinin adı, soyadı, atasının adı,
 Hüquqi şəxsin Azərbaycan Respublikasının ərazisində və ya Azərbaycan Respublikasının hüdudlarından kənarda yaratdığı qurumların olduğu yer, təşkilati-hüquqi forması və qeydiyyatı haqqında məlumatlar
 Müraciət tarixinə yerinə yetirilməmiş vergi və digər icbari ödənişlər üzrə vaxtı keçmiş öhdəliklərin olmaması barədə məlumat
 *Vergilər, faizlər və maliyyə sanksiyaları üzrə borcu varmı? | bəli/xeyr
-*Məcburi dövlət sosial sığorta və işsizlikdən sığorta haqları üzrə borcu varmı? | bəli/xeyr
+*Məcburi dövlət sosial sığorta, işsizlikdən sığorta və icbari tibbi sığorta haqları üzrə borcu varmı? [^2] | bəli/xeyr
 *“Məşğulluq haqqında” Azərbaycan Respublikası Qanununun, Əmək Məcəlləsinin pozulmasına görə hər hansı inzibati cəza tətbiq olunubmu? | bəli/xeyr
 *Sistem tərəfindən avtomatik müəyyən edilən, bu baş vermədikdə istifadəçi tərəfindən əl ilə daxil edilməsi mümkün olan məlumatlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+16 mart 2022-ci il tarixli 94 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 271)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 mart 2022-ci il tarixli 94 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşədüzəlmədə vasitəçilik fəaliyyəti ilə məşğul olan hüquqi şəxslərin reyestrinin aparılması qaydası və həmin hüquqi şəxslərə dair tələblər”in 2.7-ci bəndində “və işsizlikdən” sözləri “, işsizlikdən sığorta və icbari tibbi” sözləri ilə əvəz edilmişdir.
+[^2]: 16 mart 2022-ci il tarixli 94 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşədüzəlmədə vasitəçilik fəaliyyəti ilə məşğul olan hüquqi şəxslərin reyestrinin aparılması qaydası və həmin hüquqi şəxslərə dair tələblər”inə Əlavə - “İşədüzəlmədə vasitəçilik fəaliyyəti ilə məşğul olan hüquqi şəxslərin reyestrinə daxil edilmək üçün Müraciət - Ərizə”nin “Müraciət tarixinə yerinə yetirilməmiş vergi və digər icbari ödənişlər üzrə vaxtı keçmiş öhdəliklərin olmaması barədə məlumat” hissəsinin ikinci sətrində “və işsizlikdən” sözləri “, işsizlikdən sığorta və icbari tibbi” sözləri ilə əvəz edilmişdir.
