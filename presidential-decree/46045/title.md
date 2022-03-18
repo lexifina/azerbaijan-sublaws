@@ -42,15 +42,19 @@ SİYAHISI
 30. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyi
 31. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyi[^2]
 32. Şuşa Şəhəri Dövlət Qoruğu İdarəsi[^3]
-33. Azərbaycan Respublikasının Minatəmizləmə Agentliyi.[^4]
+33. Azərbaycan Respublikasının Minatəmizləmə Agentliyi[^4]
+34. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində Dövlət Ekoloji Ekspertiza Agentliyi[^5]
+35. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyi.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 9 may 2021-ci il, № 98, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 443)
 2. 21 iyun 2021-ci il tarixli 1369 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 iyun 2021-ci il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 584)
 3. 21 sentyabr 2021-ci il tarixli 1444 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 984)
-4. 11 yanvar 2022-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 yanvar 2022-ci il, № 6)
+4. 11 yanvar 2022-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 yanvar 2022-ci il, № 6, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 21)
+5. 17 mart 2022-ci il tarixli 1636 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 27-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 28-ci hissə əlavə edilmişdir.
 [^2]: 21 iyun 2021-ci il tarixli 1369 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 28-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 29 – 31-ci hissələr əlavə edilmişdir.
 [^3]: 21 sentyabr 2021-ci il tarixli 1444 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 31-ci hissəsinin sonundan nöqtə işarəsi çıxarılsın və yeni məzmunda 32-ci hissə əlavə edilmişdir.
 [^4]: 11 yanvar 2022-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 32-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 33-cü hissə əlavə edilmişdir.
+[^5]: 17 mart 2022-ci il tarixli 1636 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 33-cü hissəsinin sonundan nöqtə işarəsi çıxarılmışdır, yeni məzmunda 34-cü və 35-ci hissələr əlavə edilmişdir.
