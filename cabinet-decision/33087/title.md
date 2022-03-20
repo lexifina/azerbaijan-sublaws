@@ -11,21 +11,38 @@ Bakı şəhəri, 14 iyun 2016-cı il
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 14 iyun tarixli 229 nömrəli qərarı ilə təsdiq edilmişdir. 1 nömrəli əlavə
 Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının
 T Ə R K İ B İ
-Komissiyanın sədri
-Arzu Rəhimov | - | Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin rəisi
+Komissiyanın sədri[^1]
+Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin rəisi
 Komissiya sədrinin müavini
-Kərim Vəliyev | - | Azərbaycan Respublikası müdafiə nazirinin müavini
+Azərbaycan Respublikası müdafiə nazirinin müavini
 Komissiyanın üzvləri:
-Abbas Vəlibəyov | - | Azərbaycan Respublikası səhiyyə nazirinin müavini
-Oruc Zalov | - | Azərbaycan Respublikası daxili işlər nazirinin müavini
-Ragim Lətifov | - | Azərbaycan Respublikası fövqəladə hallar nazirinin müavini
-Toğrul Musayev | - | Azərbaycan Respublikası ədliyyə nazirinin müavini
-Ceyhun Bayramov | - | Azərbaycan Respublikası təhsil nazirinin müavini
-İntiqam Babayev | - | Azərbaycan Respublikası gənclər və idman nazirinin müavini[^1]
-Azad Ələkbərov | - | Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini
-Niyazi Hacıyev | - | Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidməti rəisinin müavini
+Azərbaycan Respublikası daxili işlər nazirinin müavini
+Azərbaycan Respublikası fövqəladə hallar nazirinin müavini
+Azərbaycan Respublikası ədliyyə nazirinin müavini
+Azərbaycan Respublikası səhiyyə nazirinin müavini
+Azərbaycan Respublikası təhsil nazirinin müavini
+Azərbaycan Respublikası gənclər və idman nazirinin müavini
+Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini
+Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti rəisinin müavini
+İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 fevral 2017-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 316)
+2. 18 mart 2022-ci il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 mart 2022-ci il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 278)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 fevral 2017-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi”nin “Komissiyanın üzvləri” hissəsinə “Toğrul Musayev - Azərbaycan Respublikası ədliyyə nazirinin müavini” sözlərindən sonra “Ceyhun Bayramov - Azərbaycan Respublikası təhsil nazirinin müavini” və “İntiqam Babayev - Azərbaycan Respublikası gənclər və idman nazirinin müavini” sözləri əlavə edilmişdir.
+    18 mart 2022-ci il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi” yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Komissiyanın sədri
+    Arzu Rəhimov | - | Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin rəisi
+    Komissiya sədrinin müavini
+    Kərim Vəliyev | - | Azərbaycan Respublikası müdafiə nazirinin müavini
+    Komissiyanın üzvləri:
+    Abbas Vəlibəyov | - | Azərbaycan Respublikası səhiyyə nazirinin müavini
+    Oruc Zalov | - | Azərbaycan Respublikası daxili işlər nazirinin müavini
+    Ragim Lətifov | - | Azərbaycan Respublikası fövqəladə hallar nazirinin müavini
+    Toğrul Musayev | - | Azərbaycan Respublikası ədliyyə nazirinin müavini
+    Ceyhun Bayramov | - | Azərbaycan Respublikası təhsil nazirinin müavini
+    İntiqam Babayev | - | Azərbaycan Respublikası gənclər və idman nazirinin müavini
+    Azad Ələkbərov | - | Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini
+    Niyazi Hacıyev | - | Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidməti rəisinin müavini
