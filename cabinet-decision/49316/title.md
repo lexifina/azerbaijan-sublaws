@@ -1,0 +1,25 @@
+“Rayon aqrar islahat komissiyalarının (yerli icra hakimiyyəti orqanlarının) qərarları ilə təsdiq edilmiş siyahılara əsasən ləğv edilmiş sovxoz və kolxozların özəlləşdirilən torpaqlarından pay almış, lakin bu torpaqlar üzərində mülkiyyət hüququ rəsmiləşdirilməmiş şəxslərin müraciəti əsasında onlara hüquqmüəyyənedici sənədlərin verilməsi ilə bağlı göstərilən xidmətlərə görə xərclərin maliyyələşdirilməsi mexanizmi”nin təsdiq edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Torpaq münasibətlərinin tənzimlənməsi ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 7 oktyabr tarixli 1455 nömrəli Fərmanının 4.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Rayon aqrar islahat komissiyalarının (yerli icra hakimiyyəti orqanlarının) qərarları ilə təsdiq edilmiş siyahılara əsasən ləğv edilmiş sovxoz və kolxozların özəlləşdirilən torpaqlarından pay almış, lakin bu torpaqlar üzərində mülkiyyət hüququ rəsmiləşdirilməmiş şəxslərin müraciəti əsasında onlara hüquqmüəyyənedici sənədlərin verilməsi ilə bağlı göstərilən xidmətlərə görə xərclərin maliyyələşdirilməsi mexanizmi” təsdiq edilsin (əlavə olunur).
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 28 mart 2022-ci il
+№ 110
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 28 mart tarixli 110 nömrəli Qərarı ilə təsdiq edilmişdir.
+Rayon aqrar islahat komissiyalarının (yerli icra hakimiyyəti orqanlarının) qərarları ilə təsdiq edilmiş siyahılara əsasən ləğv edilmiş sovxoz və kolxozların özəlləşdirilən torpaqlarından pay almış, lakin bu torpaqlar üzərində mülkiyyət hüququ rəsmiləşdirilməmiş şəxslərin müraciəti əsasında onlara hüquqmüəyyənedici sənədlərin verilməsi ilə bağlı göstərilən xidmətlərə görə xərclərin maliyyələşdirilməsi
+M E X A N İ Z M İ
+1. Ümumi müddəalar
+1.1. “Rayon aqrar islahat komissiyalarının (yerli icra hakimiyyəti orqanlarının) qərarları ilə təsdiq edilmiş siyahılara əsasən ləğv edilmiş sovxoz və kolxozların özəlləşdirilən torpaqlarından pay almış, lakin bu torpaqlar üzərində mülkiyyət hüququ rəsmiləşdirilməmiş şəxslərin müraciəti əsasında onlara hüquqmüəyyənedici sənədlərin verilməsi ilə bağlı göstərilən xidmətlərə görə xərclərin maliyyələşdirilməsi mexanizmi” (bundan sonra – Mexanizm) “Torpaq münasibətlərinin tənzimlənməsi ilə bağlı bəzi məsələlər haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 7 oktyabr tarixli 1455 nömrəli Fərmanının 4.1-ci bəndinin icrası məqsədilə hazırlanmışdır.
+1.2. Bu Mexanizm pay torpaq sahələri üzərində mülkiyyət hüququ rəsmiləşdirilməmiş şəxslərin müraciəti əsasında onlara hüquqmüəyyənedici sənədlərin (daşınmaz əmlakın dövlət reyestrindən çıxarış və torpaq sahələrinin plan və ölçülərinin) verilməsi ilə bağlı göstərilən xidmətlərə görə xərclərin maliyyələşdirilməsi qaydasını müəyyən edir.
+2. Hüquqmüəyyənedici sənədlərin uçotunun aparılması və xərclərin hesablanması
+2.1. Müvafiq torpaq sahələrinə dair hüquqmüəyyənedici sənədlərin verilməsi ilə bağlı xərclərin hesablanması qanunvericiliklə müəyyən edilmiş qaydada təmin edilir.
+2.2. Dövlət büdcəsində bu məqsədlər üçün proqnozlaşdırılmış illik vəsaitin bərabər hissələrlə müvafiq sifarişlər əsasında rübdə bir dəfə olmaqla, hər rübün ilk ayının 15-dək Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Xəzinədarlığı Agentliyi tərəfindən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin (bundan sonra - Xidmət) xəzinə hesabına köçürülməsi təmin edilir.
+2.3. Xidmət müvafiq bölgüyə uyğun ayrılmış vəsaitin tabeliyindəki “Daşınmaz Əmlakın Dövlət Kadastrı və Reyestri” publik hüquqi şəxsinin hesablaşma hesabına köçürülməsini təmin edir.
+2.4. Müvafiq il üzrə hüquqları dövlət qeydiyyatına alınmış şəxslər, onlara verilən hüquqmüəyyənedici sənədlər, habelə göstərilən xidmətlərə görə hesablanmış vəsait barədə illik icmallar Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən növbəti il fevralın 15-dək Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə və Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edilir.
+2.5. İllik icmalda aşağıdakı məlumatlar öz əksini tapır:
+2.5.1. hər bir rayon və yaşayış məntəqəsi üzrə pay torpaqları üzərində mülkiyyət hüquqları rəsmiləşdirilmiş mülkiyyətçilərin adı, soyadı, atasının adı;
+2.5.2. üzərində mülkiyyət hüquqları qeydiyyata alınmış pay torpaqlarının ölçüsü (hektarla);
+2.5.3. hüquqların dövlət qeydiyyatı haqqında daşınmaz əmlakın dövlət reyestrindən çıxarışların reyestr və qeydiyyat nömrələri, qeydiyyat tarixi, plan və ölçülərin nömrəsi və tarixi;
+2.5.4. xidmət haqqının miqdarı.
+2.6. Mülkiyyət hüquqlarının qeydiyyata alınması prosesinin maliyyələşdirilməsi üçün həmin il üzrə istifadə olunmayan vəsait növbəti ildə istifadə edilir. Azərbaycan Respublikası Prezidentinin 2021-ci il 7 oktyabr tarixli 1455 nömrəli Fərmanının 5-ci hissəsi ilə müəyyən edilmiş müddət başa çatdıqdan sonra istifadə olunmamış vəsaitin 2025-ci il yanvarın 15-dək dövlət büdcəsinə qaytarılması təmin edilməlidir.
