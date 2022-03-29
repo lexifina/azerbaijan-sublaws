@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Silahlı Qüvvələri haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. həmin Qanunun 1.0.3-cü maddəsində nəzərdə tutulan başqa silahlı birləşmələrə aid dövlət orqanlarının (dövlət orqanlarının strukturuna daxil olan qurumların) siyahısı ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.3. həmin Qanunun 9.6-cı maddəsinə uyğun olaraq, Azərbaycan Respublikası Silahlı Qüvvələrinin dinc dövrdə, real təhdid, səfərbərlik və müharibə (silahlı münaqişə) dövrlərində maddi-texniki vasitələrlə təmin edilməsi qaydasını və tələbat normasını üç ay müddətində müəyyən edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.3. həmin Qanunun 9.6-cı maddəsinə uyğun olaraq, Azərbaycan Respublikası Silahlı Qüvvələrinin dinc dövrdə, real təhdid, səfərbərlik və müharibə (silahlı münaqişə) dövrlərində maddi-texniki vasitələrlə təmin edilməsi qaydasını və tələbat normasını üç ay müddətində müəyyən edib Azərbaycan Respublikasının Prezidentinə məlumat versin;[^1]
 1.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.6. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -17,3 +17,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 yanvar 2018-ci il
 № 1794
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+28 mart 2022-ci il tarixli 1639 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 29 mart 2022-ci il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 227)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 mart 2022-ci il tarixli 1639 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bənd ləğv edilmişdir.
