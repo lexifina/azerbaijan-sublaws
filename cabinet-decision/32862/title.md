@@ -16,7 +16,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 10.1. II, III, IV hissələrdən, 1.2-ci (hər üç halda), 2.1-ci, 3.1-ci və 4.1-ci bəndlərdən, 3.1.1-ci yarımbənddən “və Sənaye” sözləri, 4.1-ci və 4.4-cü bəndlərdən isə “və sənaye” sözləri çıxarılsın;
 10.2. həmin Qaydaya 1 nömrəli əlavədən (hər üç halda) “və Sənaye” sözləri çıxarılsın;
 10.3. həmin Qaydaya 2 nömrəli əlavədən (hər üç halda) “və Sənaye” sözləri çıxarılsın.
-11. Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 17 iyun tarixli 97 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, N 6, maddə 381; 2004, N10, maddə 876; 2005, N 6, maddə 558; 2006, N 3, maddə 305; 2008, N 6, maddə 584; 2014, N 2, maddə 201) ilə təsdiq edilmiş “Azərbaycan Respublikasında sudan pullu istifadə qaydaları haqqında Əsasnamə”nin 2.4-cü və 2.6-cı bəndlərindən “və Sənaye” sözləri çıxarılsın.
+11. Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 17 iyun tarixli 97 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, N 6, maddə 381; 2004, N10, maddə 876; 2005, N 6, maddə 558; 2006, N 3, maddə 305; 2008, N 6, maddə 584; 2014, N 2, maddə 201) ilə təsdiq edilmiş “Azərbaycan Respublikasında sudan pullu istifadə qaydaları haqqında Əsasnamə”nin 2.4-cü və 2.6-cı bəndlərindən “və Sənaye” sözləri çıxarılsın. [^1]
 12. “Bəzi inzibati binaların səmərəli istifadəsini təmin etmək haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 16 avqust tarixli 135 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, N 8, maddə 546; 2014, N 2, maddə 201) 1-ci hissəsindən “və Sənaye” sözləri çıxarılsın.
 13. Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 22 noyabr tarixli 185 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, N 11, maddə 687; 2005, N 6, maddə 558; 2006, N 4, maddə 370; 2009, N 1, maddə 32; 2012, N 1, maddə 31; 2014, N 2, maddə 201) ilə təsdiq edilmiş “Tütünün və tütün məmulatının keyfiyyətinə və dövriyyəsinə dövlət nəzarətinin həyata keçirilməsi Qaydaları”nın I hissəsinin 2-ci bəndindən və II hissəsinin 2-ci bəndindən (hər iki halda) “və Sənaye” sözləri çıxarılsın.
 14. Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 26 noyabr tarixli 187 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, N 11, maddə 689; 2006, N 5, maddə 463; 2014, N 2, maddə 201) ilə təsdiq edilmiş “Gənclərin dövlət mülkiyyətində olan bədən tərbiyəsi və idman obyektlərindən istifadə Qaydaları”nın III hissəsinin üçüncü abzasının birinci cümləsindən “və Sənaye” sözləri çıxarılsın.
@@ -122,3 +122,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 13 may 2016-cı il
 № 195
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 29 mart 2022-ci il, № 62)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11-bənd ləğv edilmişdir.

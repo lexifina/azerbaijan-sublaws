@@ -14,6 +14,8 @@ Bakı şəhəri, 4 oktyabr 2013-cü il
 № 288
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 mart 2018-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 mart 2018-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №3, maddə 623)
+2. 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 29 mart 2022-ci il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 272)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 mart 2018-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndindən “Ceyranbatan, ” sözü çıxarılmışdır.
+    17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci və 3-cü hissələr ləğv edilmişdir.

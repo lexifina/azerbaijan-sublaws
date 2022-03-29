@@ -3,8 +3,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Respublikanın təbii ehtiyatlarından səmərəli və kompleks istifadəni stimullaşdırmaq məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Təbii ehtiyatlardan və obyektlərdən istifadəyə və çirkləndirici maddələrin təbii mühitə atılmasına görə 1992-ci il martın 1-dən Azərbaycan Respublikasında ödəmə tətbiq edilsin.
 2. Təbii ehtiyatlara görə ödəmələr, çirkləndirici maddələrin təbii mühitə atılmasına görə ödənişlər alınmasının və həmin ödənişlərdən əmələ gələn vəsaitdən istifadənin əlavə olunan qaydaları təsdiq edilsin.
-3. Su ehtiyatlarından istifadəyə və ətraf mühitin çirklənməsinə görə ödəmələrin normativləri və ərazilərin ekoloji vəziyyəti və ekoloji əhəmiyyəti əmsalları təsdiq edilsin (əlavələr 1-7).
-4. Müəyyən edilsin ki, təbii ehtiyatlardan istifadəyə görə ödəmələrin tətbiqi ilə bağlı yarana biləcək mənfi sosial nəticələrin qarşısını almaq məqsədilə aşağıdakılar ödəmələrdən azad olunurlar:
+3. Ətraf mühitin çirklənməsinə görə ödəmələrin normativləri və ərazilərin ekoloji vəziyyəti və ekoloji əhəmiyyəti əmsalları təsdiq edilsin (əlavələr 3-7).[^1]
+4. Müəyyən edilsin ki, təbii ehtiyatlardan istifadəyə görə ödəmələrin tətbiqi ilə bağlı yarana biləcək mənfi sosial nəticələrin qarşısını almaq məqsədilə aşağıdakılar ödəmələrdən azad olunurlar: [^2]
 - kommunal təsərrüfat təşkilatları - dövlət büdcəsindən maliyyələşdirilən yaşayış məntəqələrinin və sosial, mədəni, məişət obyektlərini təmin etmək üçün yerüstü və yeraltı su mənbələrindən su götürərkən;
 - aqrar-sənaye kompleksi obyektləri - suvarma üçün yerüstü təbii mənbələrindən su götürərkən.
 5. Azərbaycan Respublikası Dövlət Təbiəti Mühafizə Komitəsi və Azərbaycan Respublikası Maliyyə Nazirliyi əlaqədar təşkilatların iştirakı ilə bitki, balıq ehtiyatlarından və dikər ehtiyatlardan istifadəyə görə ödəmələr normativlərinin hazırlanmasını 1992-ci ilin sonunadək təmin etsinlər.
@@ -41,14 +41,14 @@ Təbii ehtiyatlardan istifadə hüququna görə ödəmələr vergi, icra haqqı 
 11. Çirkləndirici maddələrin atılmasına görə ödəniş çirkləndirmə nəticəsində ətraf mühitə vurulan ziyanın kompensasiyasıdır və təbiət istifadəçilərinin sərəncamında qalan qazancdan (gəlirdən) ödənilir.
 Təbii istifadəçilərin qazancı (gəliri) olmadıqda, habelə onlar zərərlə işlədikdə, təbii mühitin çirkləndirilməsinə görə ödəmələr təbiət istifadəçilərinin sərəncamında olan və üzərinə qüvvədə olan qanunvericiliyə əsasən tənbeh yönəldilə bilən bütün vəsait hesabına verir.
 12. Təbii ehtiyatlardan istifadəyə görə ödəmələr aşağıdakı büdcə və fondlara daxil olur:
-- yerli su mənbələrindən, yerli tikinti materiallardan istifadəyə görə ödəmələr - yerli büdcələrə;
+- yerli su mənbələrindən, yerli tikinti materiallardan istifadəyə görə ödəmələr - yerli büdcələrə; [^3]
 - yuxarıda qeyd olunmamış su mənbələrindən və meşə ehtiyatlarından istifadəyə görə ödəmələr - respublika büdcəsinə;
 - mineral ehtiyatlardan istifadəyə görə ödəmələr - respublika büdcəsinə;
-- meşə ehtiyatlarından istifadəyə görə ödəmələr - «Meşələrin qorunub saxlanılması və təkrar istehsalı» Respublika Fonduna.[^1]
+- meşə ehtiyatlarından istifadəyə görə ödəmələr - «Meşələrin qorunub saxlanılması və təkrar istehsalı» Respublika Fonduna.[^4]
 13. Təbii ehtiyatlardan istifadə hüququna görə alınan vəsaitdən ərazilərin sosial-iqtisadi inkişafı üçün istifadə edilir.
 14. Hüquqi və fiziki şəxslər gəlirin bir hissəsini dönərli valyuta aldıqda, təbii ehtiyatlara və ətraf mühitə atılan tullantılara görə ödənişlərin müvafiq hissəsi onlardan valyutada tutulur.
 15. Ayrı-ayrı təbiət istifadəçilərinin iqtisadi imkanları nəzərə alınaraq, ətraf mühitə çirkli maddələrin atılmasına (axıdılmasına, yerləşdirilməsinə) görə ödənişlər müvəqqəti olaraq güzəştli qaydada müəyyən oluna bilər.
-Həmin qayda təbiət istifadəçilərinin çirkləndirici maddələrin ətraf mühitə normadan yuxarı atılmasına (tullanmasına, yerləşdirilməsinə) görə ödəniş ödənilməsindən azad olunmasını, ödəmə miqdarının qismən azaldılmasını əhatə edir. Güzəştləri yerli xalq deputatları Soveti Dövləti Mühafizə Komitəsi orqanlarının və vergi müfəttişlərinin razılığı ilə, təbiət istifadəçiləri təbiəti mühafizə tələblərinə riayət etdikdə verirlər.[^2]
+Həmin qayda təbiət istifadəçilərinin çirkləndirici maddələrin ətraf mühitə normadan yuxarı atılmasına (tullanmasına, yerləşdirilməsinə) görə ödəniş ödənilməsindən azad olunmasını, ödəmə miqdarının qismən azaldılmasını əhatə edir. Güzəştləri yerli xalq deputatları Soveti Dövləti Mühafizə Komitəsi orqanlarının və vergi müfəttişlərinin razılığı ilə, təbiət istifadəçiləri təbiəti mühafizə tələblərinə riayət etdikdə verirlər.[^5]
 16. Təbiət istifadəçiləri yerli nəzarət orqanları ilə razılaşdırılmış təbiəti mühafizə tədbirlərini həyata keçirdikdə təbii mühitin məqbul səviyyədə çox çirklənməsinə görə ödəmə çirkləndirici maddələrin normativ üzrə tullanması (atılması, tullantıların yerləşdirilməsi) üçün tarif əsasında müəyyənləşdirilir.
 17. Təbii mühitə atılan (axıdılan, yerləşdirilən) normaya uyğun və normadan yuxarı çirkləndirici maddələrə görə ödəmələr təbiəti mühafizə ehtiyat fonduna yönəldilir və ondan fond haqqında əsasnaməyə uyğun surətdə istifadə edilir.
 Təbiət istifadəçiləri vəsaiti atılan çirkləndirici maddələrin gözlənilən və ya faktik kütləsi nəzərə alınmaqla yerli təbiəti mühafizə orqanlarının müəyyən etdiyi vaxtda ilin hər rübündə hesaba keçirirlər.
@@ -59,9 +59,9 @@ Təbiət istifadəçiləri ödəmələri verməkdən boyun qaçırdıqda, təbi�
 Azərbaycan Respublikası Nazirlər
 Kabinetinin 1992-ci il 3 mart
 tarixli 122 nömrəli qərarına
-1 nömrəli əlavə
+1 nömrəli əlavə[^6]
 Yerüstü su ehtiyatlarından istifadəyə görə ödəmə
-NORMATİVLƏRİ[^3]
+NORMATİVLƏRİ[^7]
 Suyun keyfiyyət dərəcəsi | Yerüstü su ehtiyatlarından istifadəyə görə ödəmə normativi, qəp/kub. m
 Kür çayı
 I | 34,3
@@ -159,12 +159,12 @@ Sıra №-si | Çirkləndirici maddələrin adları | 1 t çirkləndirici maddə
 50. | Qalay-xlorid (qalaya görə hesabla) | 1175,8
 51. | Propilen-oksid | 831,4
 52. | Ağac tozu | 157
-53. | Əhəng və gips istehsalatı tozu[^4] | 200
+53. | Əhəng və gips istehsalatı tozu[^8] | 200
 54. | Toz (kətan, pambıq), sulfanol tozu | 235,2
 55. | Tərkibində silisium 4-oksid olan qeyri-üzvi tozlar | 235,2
 56. | Şüşə liflərin tozu | 480
 57. | Şüşə plastiklərin tozu | 480
-58. | Sement istehsalatı tozu[^5] | 360
+58. | Sement istehsalatı tozu[^9] | 360
 59. | Civə birləşmələri (civəyə görə hesabla) | 179200
 60. | Civə | 214663,5
 61. | His | 332
@@ -189,15 +189,15 @@ Sıra №-si | Çirkləndirici maddələrin adları | 1 t çirkləndirici maddə
 80. | Etilbenzol | 525,8
 81. | Etilen oksidi | 429,3
 82. | Etilenqlikol | 105,2
-83. | Karbon-2 oksidi (dəm qazı)[^6] | 8
+83. | Karbon-2 oksidi (dəm qazı)[^10] | 8
 84. | Sulfat turşusu | 396
 85. | Fenol | 136
 86. | Akril turşusu | 277,1
 87. | Pridin | 235,2
 88. | Dibutilftlat | 1176
-89. | Karbohidrogenlər[^7] | 1,04
+89. | Karbohidrogenlər[^11] | 1,04
 Qeyd: Gələcəkdə zərərli maddələr siyahısı genişləndirilib dəqiqləşdiriləcəkdir.
-Qeyd: Əgər atmosferə atılan zərərli maddə cədvəldə göstərilməmişdirsə, onda belə maddə üçün cədvəldə verilən homoloji cəhətcə ən yaxın maddənin ödəmə normativi əsas götürülür. Bu məsələni yerli təbiəti mühafizə komitəsi ilə həll etmək lazımdır.[^8]
+Qeyd: Əgər atmosferə atılan zərərli maddə cədvəldə göstərilməmişdirsə, onda belə maddə üçün cədvəldə verilən homoloji cəhətcə ən yaxın maddənin ödəmə normativi əsas götürülür. Bu məsələni yerli təbiəti mühafizə komitəsi ilə həll etmək lazımdır.[^12]
 İşlər müdirinin müavini İ.Hacıyev
 Azərbaycan Respublikası Nazirlər
 Kabinetinin 1992-ci il 3 mart
@@ -228,18 +228,18 @@ Qeyd: Atmosferi və su mənbələrinin mühafizəsini təmin edən xüsusi qura�
 Azərbaycan Respublikası Nazirlər
 Kabinetinin 1992-ci il 3 mart
 tarixli 122 nömrəli qərarına
-7 nömrəli əlavə[^9]
-Azərbaycan Respublikasının ərazisində ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları[^10]
-Azərbaycan Respublikasının ərazisi üzrə:[^11] | Ekoloji vəziyyət əmsalı, K1 | Atmosfer havasının ekoloji əhəmiyyət əmsalı, K2
+7 nömrəli əlavə[^13]
+Azərbaycan Respublikasının ərazisində ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları[^14]
+Azərbaycan Respublikasının ərazisi üzrə:[^15] | Ekoloji vəziyyət əmsalı, K1 | Atmosfer havasının ekoloji əhəmiyyət əmsalı, K2
 1. Bakı şəhərinin rayonları:
-Xətai, Nizami, Nərimanov, Səbail, Nəsimi, Yasamal[^12] | 5 | 1
+Xətai, Nizami, Nərimanov, Səbail, Nəsimi, Yasamal[^16] | 5 | 1
 Xəzər, Pirallahı, Binəqədi, Sabunçu, Suraxanı, Qaradağ | 3 | 1
 2. Sumqayıt şəhəri | 5 | 1
 3. Gəncə şəhəri | 3 | 1
 4. Mingəçevir şəhəri | 3 | 1
-5. Şirvan şəhəri[^13] | 4 | 1
-6. Meşəlik və kurort zonasına aid rayonlar: Astara, Ağdərə, Balakən, Cəbrayıl, Daşkəsən, Zaqatala, Zəngilan, İsmayıllı, Gədəbəy, Kəlbəcər, Qaz, Qubadlı, Quba, Qusar, Qəbələ, Laçın, Lənkəran, Lerik, Masallı, Oğuz, Samux, Xaçmaz, Göygöl, Xocavənd, Xocalı, Şamaxı, Şuşa, Şəki, Yardımlı[^14] | 1 | 3
-7. Qalan bütün rayonlar və şəhərlər[^15] | 1 | 1
+5. Şirvan şəhəri[^17] | 4 | 1
+6. Meşəlik və kurort zonasına aid rayonlar: Astara, Ağdərə, Balakən, Cəbrayıl, Daşkəsən, Zaqatala, Zəngilan, İsmayıllı, Gədəbəy, Kəlbəcər, Qaz, Qubadlı, Quba, Qusar, Qəbələ, Laçın, Lənkəran, Lerik, Masallı, Oğuz, Samux, Xaçmaz, Göygöl, Xocavənd, Xocalı, Şamaxı, Şuşa, Şəki, Yardımlı[^18] | 1 | 3
+7. Qalan bütün rayonlar və şəhərlər[^19] | 1 | 1
 8. Xəzər dənizinin akvatoriyası | 1 | 3
 İşlər müdirinin müavini İ.Hacıyev
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
@@ -250,17 +250,22 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 5. 9 iyun 2008-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 584)
 6. 10 iyun 2008-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, №6, maddə 586)
 7. 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 19 oktyabr 2021-ci il, № 225, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1180)
+8. 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 29 mart 2022-ci il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 272)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
-[^1]: 3 fevral 1995-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12-ci bəndinin üçüncü yarımbəndindən «və meşə ehtiyatlarından» sözləri çıxarılmışdır və həmin bənd yeni yarımbəndlə tamamlanmışdır.
-[^2]: 7 mart 2002-ci il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii ehtiyatlara görə haqq və təbii mühitə atılan zərərli maddələrə görə ödəmələr alınması və bu ödəmələrdən istifadə Qaydaları"nın 15-ci bəndinin 2-ci abzasında “vergi" sözü “ödəniş" sözü ilə əvəz edilmişdir və həmin abzasdan “və vergi müfəttişliklərinin" sözləri çıxarılmışdır.
-[^3]: 1 may 1993-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 3 mart tarixli 122 saylı «Təbii ehtiyatlara görə ödəmələrin, çirkləndirici maddələrin təbii mühitə atılmasına görə ödəmələrin tətbiqi və həmin ödənişlərdən əmələ gələn vəsaitdən istifadə haqqında» Qərarı ilə təsdiq edilmiş normativlər on dəfə artırılmışdır.
-[^4]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 53-cü bənd «əhəng və gips tozu» əvəzinə «əhəng və gips istehsalatı tozu» kimi yazılmışdır.
-[^5]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 58-ci bənd «sement tozu» əvəzinə «sement istehsalatı tozu» kimi yazılmışdır.
-[^6]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 83-cü bənd «karbon oksidi» əvəzinə «karbon-2 oksidi (dəm qazı)» kimi yazılmışdır.
-[^7]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 89-cu bənd əlavə edilmişdir.
-[^8]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə yeni qeyd əlavə edilmişdir.
-[^9]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 №-li əlavə yeni redaksiyada verilmişdir.
+[^1]: 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissədə “Su ehtiyatlarından istifadəyə və ətraf” sözləri “Ətraf” sözü ilə və “1-7” rəqəmləri “3-7” rəqəmləri ilə əvəz edilmişdir.
+[^2]: 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissə ləğv edilmişdir.
+[^3]: 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii ehtiyatlara görə haqq və təbii mühitə atılan zərərli maddələrə görə ödəmələr alınması və bu ödəmələrdən istifadə Qaydaları”nın 12-ci bəndinin ikinci abzasından “yerli su mənbələrindən,” sözləri çıxarılmışdır və həmin bəndin üçüncü abzası ləğv edilmişdir.
+[^4]: 3 fevral 1995-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12-ci bəndinin üçüncü yarımbəndindən «və meşə ehtiyatlarından» sözləri çıxarılmışdır və həmin bənd yeni yarımbəndlə tamamlanmışdır.
+[^5]: 7 mart 2002-ci il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii ehtiyatlara görə haqq və təbii mühitə atılan zərərli maddələrə görə ödəmələr alınması və bu ödəmələrdən istifadə Qaydaları"nın 15-ci bəndinin 2-ci abzasında “vergi" sözü “ödəniş" sözü ilə əvəz edilmişdir və həmin abzasdan “və vergi müfəttişliklərinin" sözləri çıxarılmışdır.
+[^6]: 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 1 və 2 nömrəli əlavələri ləğv edilmişdir.
+[^7]: 1 may 1993-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 3 mart tarixli 122 saylı «Təbii ehtiyatlara görə ödəmələrin, çirkləndirici maddələrin təbii mühitə atılmasına görə ödəmələrin tətbiqi və həmin ödənişlərdən əmələ gələn vəsaitdən istifadə haqqında» Qərarı ilə təsdiq edilmiş normativlər on dəfə artırılmışdır.
+[^8]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 53-cü bənd «əhəng və gips tozu» əvəzinə «əhəng və gips istehsalatı tozu» kimi yazılmışdır.
+[^9]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 58-ci bənd «sement tozu» əvəzinə «sement istehsalatı tozu» kimi yazılmışdır.
+[^10]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 83-cü bənd «karbon oksidi» əvəzinə «karbon-2 oksidi (dəm qazı)» kimi yazılmışdır.
+[^11]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə 89-cu bənd əlavə edilmişdir.
+[^12]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 №-li əlavədə yeni qeyd əlavə edilmişdir.
+[^13]: 23 noyabr 1993-cü il tarixli 566 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 №-li əlavə yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Ərazilərin ekoloji vəziyyəti və ekoloji əhəmiyyəti
     ƏMSALI
@@ -283,9 +288,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Respublikanın qalan rayonları | 1
     Kurort və meşə zonalarının yerləşdiyi rayonlar (Astara, Balakən, Cəlilabad, Zaqatala, Zəngilan, İsmayıllı, Qusar, Qax, Quba, Qəbələ, Lənkəran, Lerik, Masallı, Oğuz, Xaçmaz, Xanlar, Şuşa, Şəki, Yardımlı) üçün ərazilərin ekoloji əhəmiyyəti əmsalı 3 götürülür.
     İşlər müdirinin müavini İ.Hacıyev
-[^10]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın adında “Azərbaycanın iqtisadi rayonlarında” sözləri “Azərbaycan Respublikasının ərazisində” sözləri ilə əvəz edilmişdir.
-[^11]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin “İqtisadi rayonlar” sütununda “İqtisadi rayonlar” sözləri “Azərbaycan Respublikasının ərazisi üzrə:” sözləri ilə əvəz edilmişdir.
-[^12]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin 1-ci bənddə “Səbayel” sözü “Səbail” sözü ilə, “Əzizbəyov” sözü “Xəzər, Pirallahı” sözləri ilə əvəz edilmişdir.
-[^13]: 10 iyun 2008-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları»ndakı cədvəlin 5-ci bəndinin «İqtisadi rayonlar» sütununda «Əli-Bayramlı» sözləri «Şirvan» sözü ilə əvəz edilmişdir.
-[^14]: 9 iyun 2008-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları» cədvəlinin 6-cı bəndinin «İqtisadi rayonlar» sütununda «Xanlar» sözü «Göygöl» sözü ilə əvəz edilmişdir.
-[^15]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin 17-ci bəndə “rayonlar” sözündən sonra “və şəhərlər” sözləri əlavə edilmişdir.
+[^14]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın adında “Azərbaycanın iqtisadi rayonlarında” sözləri “Azərbaycan Respublikasının ərazisində” sözləri ilə əvəz edilmişdir.
+[^15]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin “İqtisadi rayonlar” sütununda “İqtisadi rayonlar” sözləri “Azərbaycan Respublikasının ərazisi üzrə:” sözləri ilə əvəz edilmişdir.
+[^16]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin 1-ci bənddə “Səbayel” sözü “Səbail” sözü ilə, “Əzizbəyov” sözü “Xəzər, Pirallahı” sözləri ilə əvəz edilmişdir.
+[^17]: 10 iyun 2008-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları»ndakı cədvəlin 5-ci bəndinin «İqtisadi rayonlar» sütununda «Əli-Bayramlı» sözləri «Şirvan» sözü ilə əvəz edilmişdir.
+[^18]: 9 iyun 2008-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları» cədvəlinin 6-cı bəndinin «İqtisadi rayonlar» sütununda «Xanlar» sözü «Göygöl» sözü ilə əvəz edilmişdir.
+[^19]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7 nömrəli əlavə – “Azərbaycanın iqtisadi rayonlarında ekoloji vəziyyət və atmosfer havasının ekoloji əhəmiyyət əmsalları”nın cədvəlin 17-ci bəndə “rayonlar” sözündən sonra “və şəhərlər” sözləri əlavə edilmişdir.
