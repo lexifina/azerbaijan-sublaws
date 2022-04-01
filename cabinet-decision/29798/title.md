@@ -9,7 +9,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 5.1. 1 ay müddətində Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Təminat Xidmətinin nəzdində uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin Nizamnaməsinin layihəsini hazırlayıb Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsin;
 5.2. uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin valideyn himayəsindən məhrum olmuş məzunlarına “Məzun evi” Sosial Müəssisəsinin balansında olan binada yaşayış sahəsinin ayrılmasını təmin etsin.
 6. Azərbaycan Respublikasının Təhsil Nazirliyi uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları barədə siyahının hər tədris ilinin sonunda Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə təqdim olunmasını təmin etsin.
-7. Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Təhsil Nazirliyi, Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi, Azərbaycan Respublikası Ərazilərinin Bərpası və Yenidən Qurulması üzrə Agentlik və Abşeron Rayon İcra Hakimiyyəti bu qərardan irəli gələn məsələləri həll etsinlər.
+7. Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Təhsil Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti, Azərbaycan Respublikası Ərazilərinin Bərpası və Yenidən Qurulması üzrə Agentlik və Abşeron Rayon İcra Hakimiyyəti bu qərardan irəli gələn məsələləri həll etsinlər. [^3]
 8. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 30 mart 2015-ci il
@@ -30,7 +30,9 @@ Gözətçi | 200
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 9 aprel 2020-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 aprel 2020-ci il, № 68, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №4, maddə 482)
 2. 5 mart 2021-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2021-ci il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 281)
+3. 30 mart 2022-ci il tarixli 118 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 aprel 2022-ci il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 290)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 9 aprel 2020-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında, 1-ci, 2-ci, 6-cı hissələrində, 5.1-ci və 5.2-ci bəndlərində “dövlət uşaq müəssisələrinin” sözləri “uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin” sözləri ilə əvəz edilmişdir.
 [^2]: 5 mart 2021-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
+[^3]: 30 mart 2022-ci il tarixli 118 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci hissəsində “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
