@@ -1,0 +1,8 @@
+“Müharibə veteranı, silahlı qüvvələr veteranı və əmək veteranı adlarının verilməsi qaydası və şərtləri haqqında Əsasnamənin və müvafiq vəsiqələrin nümunəsinin, eskizinin və təsvirinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 22 sentyabr tarixli 216 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 22 sentyabr tarixli 216 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 20 may tarixli 53 nömrəli Qərarı; 1998, № 5, maddə 351; 1999, № 9, maddə 558; 2001, № 2, maddə 116; 2002, № 10, maddə 635; 2003, № 6, maddə 342; 2004, № 10, maddə 871; 2006, № 7, maddə 641, № 11, maddə 993; 2007, № 5, maddə 544; 2008, № 6, maddə 584; 2010, № 12, maddə 1116; 2015, № 5, maddə 668; 2016, № 9, maddə 1585, № 11, maddə 1926; 2017, № 4, maddə 620; 2018, № 9, maddə 1950; 2019, № 3, maddə 512; 2020, № 4, maddə 497; 2021, № 3, maddə 275, № 10, maddə 1164; Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 30 dekabr tarixli 420 nömrəli və 2022-ci il 20 yanvar tarixli 22 nömrəli qərarları) ilə təsdiq edilmiş “Müharibə veteranı, silahlı qüvvələr veteranı və əmək veteranı adlarının verilməsi qaydası və şərtləri haqqında Əsasnamə”nin “1. Müharibə veteranları” hissəsinin beşinci bəndinə “verildikdən sonra” sözlərindən sonra “5 (beş) iş günündən gec olmayaraq,” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 30 mart 2022-ci il
+№ 116
