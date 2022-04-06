@@ -115,7 +115,7 @@ Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi y
 3.1.13. Baş İdarənin strukturunun və fəaliyyətinin təkmilləşdirilməsi istiqamətində tədbirlər görmək;
 3.1.14. Baş İdarənin fəaliyyəti ilə bağlı ərizə və şikayətlərə baxmaq və qanunvericiliklə müəyyən edilmiş qaydada tədbirlər görmək;
 3.1.15. səyyar və əsaslı tikinti olmayan obyektlərin, o cümlədən əsaslı tikinti olmayan xırda pərakəndə ticarət obyektləri və komplekslərinin yerləşdirilməsi və quraşdırılmasına rəy vermək;
-3.1.16. tikinti obyektinin tikintisinə və istismarına icazə vermək, habelə bununla bağı Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinə uyğun olaraq hüquqi hərəkətləri yerinə yetirmək;
+3.1.16. Bakı şəhərinin inzibati ərazisində tikinti obyektinin tikintisinə və istismarına icazə vermək, habelə bununla bağı Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinə uyğun olaraq hüquqi hərəkətləri yerinə yetirmək;[^2]
 3.1.17. tikinti obyektlərinin sifarişçilərinin sorğuları əsasında tikintiyə icazə üçün müraciət etməzdən əvvəl tikinti aparmaq istədiyi ərazidə aparılacaq tikintinin icazə verilən parametrlərini (ərazinin tikinti əmsalı, ərazinin tikinti sıxlığı əmsalı, tikinti obyektlərinin hündürlüyü və s.) obyektin təyinatını göstərməklə təqdim etmək;
 3.1.18. fəaliyyət istiqamətlərinə uyğun olaraq, qanunvericilikdə nəzərdə tutulmuş digər vəzifələri yerinə yetirmək.
 4. Baş İdarənin hüquqları
@@ -266,7 +266,7 @@ NİZAMNAMƏSİ
 5.3. Mərkəz öz əmlakından yalnız Nizamnaməsində müəyyən olunmuş məqsədlərə uyğun istifadə edir. Mərkəz balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Mərkəz qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Mərkəzin, onun idarə, filial və nümayəndəliklərinin, təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. Mərkəz “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətləri göstərdiyi (hüquqi hərəkətləri həyata keçirdiyi) halda həmin Qanunla müəyyən edilmiş qaydada və məbləğdə dövlət rüsumu, habelə qanunla müəyyən edilən hallarda digər ödənişlər tutur.
-5.6. Mərkəzin tutduğu dövlət rüsumunun Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən hissəsi Mərkəzin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür.[^2]
+5.6. Mərkəzin tutduğu dövlət rüsumunun Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən hissəsi Mərkəzin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür.[^3]
 5.7. Mərkəzin göstərdiyi xidmətlərin qiymətləri tənzimlənən qiymətlərə aid deyildir. Həmin xidmətlərin qiymətini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Azərbaycan Respublikasının Nazirlər Kabineti (siyahısı Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən xidmətlərə münasibətdə) və Komitə (sifariş əsasında göstərilən və qanunla alınması məcburi xarakter daşımayan digər xidmətlərə münasibətdə) müəyyən edir.
 6. Mərkəzin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Mərkəzin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, həmçinin təsisçinin səlahiyyətləri çərçivəsində Komitə həyata keçirir.
@@ -304,4 +304,5 @@ SİYAHISI
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 oktyabr 2019-cu il tarixli 836 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Bakı Şəhər Memarlıq və Şəhərsalma Baş İdarəsi haqqında Əsasnamə”nin 1.1-ci bəndində “icra hakimiyyəti orqanıdır” sözləri “, Komitənin strukturuna daxil olan qurumdur” sözləri ilə əvəz edilmişdir.
-[^2]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ərazi Tikinti-Planlaşdırma Mərkəzinin Nizamnaməsi”nin 5.6-cı bəndi ləğv edilmişdir.
+[^2]: 5 aprel 2022-ci il tarixli 1645 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Bakı Şəhər Memarlıq və Şəhərsalma Baş İdarəsi haqqında Əsasnamə”nin 3.1.16-cı yarımbəndinə “tikinti obyektinin” sözlərindən əvvəl “Bakı şəhərinin inzibati ərazisində” sözləri əlavə edilmişdir.
+[^3]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ərazi Tikinti-Planlaşdırma Mərkəzinin Nizamnaməsi”nin 5.6-cı bəndi ləğv edilmişdir.
