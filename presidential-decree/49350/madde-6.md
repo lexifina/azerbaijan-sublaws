@@ -1,0 +1,12 @@
+Maddə 6
+Maliyyələşdirmə metodu, ödəmə, şərtlər və qaydalar
+6.1. Azərbaycan Respublikasının Şərqi Zəngəzur iqtisadi rayonunu İran İslam Respublikasının Xudafərin rayonu ilə birləşdirən avtomobil körpüsünün layihə sənədlərinin hazırlanması, layihə-axtarış işlərinin aparılması, tikintisi və tikintiyə nəzarət işləri üzrə bütün xərcləri Azərbaycan tərəfi həyata keçirir.
+6.2. İran İslam Respublikasının Siahrud rayonunu Naxçıvan Muxtar Respublikasının Ordubad rayonu ilə birləşdirən avtomobil körpüsünün layihə sənədlərinin hazırlanması, layihə-axtarış işlərinin aparılması, tikintisi və tikintiyə nəzarət işləri üzrə bütün xərcləri İran tərəfi həyata keçirir.
+6.3. Avtomobil yolu körpülərinin tikintisi başa çatana qədər Tərəflər öz dövlətinin ərazisində avtomobil yollarının zəruri tikinti, genişləndirmə və ya yenidənqurma işlərini təmin edir, eyni zamanda avtomobil körpüsünə giriş yollarının tikintisini həyata keçirirlər.
+6.4. Körpülərin tikintisi ilə bağlı bütün xərclər (giriş yollarının tikintisi xərcləri istisna olmaqla) layihə sənədləri ilə müəyyən edilir.
+6.5. Layihə sənədlərinin təsdiq olunmasını və Tərəflərin qanunvericiliyinə uyğun olaraq tikintiyə icazənin alınmasını Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi və İran İslam Respublikasının Yol və Şəhərsalma Nazirliyi - Nəqliyyat İnfrastrukturunun İnşaatı və İnkişafı Şirkəti (CDTIC) təmin edir.
+6.6. Tikintiyə nəzarətin aparılması qaydası Azərbaycan Avtomobil Yolları Dövlət Agentliyi və Yol və Şəhərsalma Nazirliyi (İran İslam Respublikası) tərəfindən avtomobil körpülərinin və piyada keçidinin tikintisi üzrə işlərə başlamadan əvvəl razılaşdırılır.
+6.7. Tərəflər arasında layihə və axtarış işlərinin həyata keçirilməsi, layihə sənədlərinin hazırlanması, avtomobil körpülərinin və piyada keçidlərinin tikintisi, tikintiyə nəzarətin aparılması işləri üzrə hesablaşma avro ilə aparılır.
+6.8. Tərəflər bu Anlaşma Memorandumu çərçivəsində nəzərdə tutulmuş işlərin həyata keçirilməsi məqsədilə zəruri maliyyə vəsaitinin ayrılmasını təmin edir. Zəruri maliyyə vəsaitinin ayrılmasında çətinliklər yaranacağı təqdirdə, Tərəflər ayrıca məsləhətləşmələr keçirirlər.
+6.9. Tikinti işləri başa çatdıqdan sonra körpülər bərabər paylarla Azərbaycan Respublikasının və İran İslam Respublikasının birgə mülkiyyəti olur.
+6.10. Hazırkı dövlət sərhəd xətti körpülərin tikilməsindən sonra razılaşdırılmış metodlar əsasında körpülərin üzərində müəyyən ediləcək, nişanlanacaq və hər iki ölkənin dövlət sərhədi olacaqdır.

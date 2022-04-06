@@ -1,0 +1,3 @@
+Maddə 1
+Məqsəd
+1.1. “Azərbaycan Respublikası Hökuməti ilə İran İslam Respublikası Hökuməti arasında İran İslam Respublikasının ərazisindən keçməklə Azərbaycan Respublikasının Şərqi Zəngəzur iqtisadi rayonu ilə Naxçıvan Muxtar Respublikası arasında yeni kommunikasiya bağlantılarının yaradılması haqqında” Anlaşma Memorandumu (bundan sonra “Anlaşma Memorandumu”) İran İslam Respublikasının ərazisindən keçməklə Azərbaycan Respublikasının Şərqi Zəngəzur iqtisadi rayonu ilə Naxçıvan Muxtar Respublikası arasında Araz çayı üzərində iki avtomobil körpüsünün (bundan sonra “körpülər”) tikintisi məqsədilə bağlanır.
