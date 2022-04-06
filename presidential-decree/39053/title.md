@@ -15,7 +15,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 10.2. həmin Fərmanla təsdiq edilmiş “İnsan Hüquqları üzrə Avropa Məhkəməsi yanında Azərbaycan Respublikasının Səlahiyyətli nümayəndəsi haqqında Əsasnamə” üzrə:
 10.2.1. 4-cü hissədə və 10.3-cü bəndin ikinci cümləsində “İcra Aparatının” sözləri “Administrasiyasının” sözü ilə əvəz edilsin;
 10.2.2. 5-ci hissədə “İcra Aparatının Hüquq mühafizə orqanları ilə iş şöbəsinin İnsan hüquqlarının müdafiəsi məsələləri üzrə” sözləri “Administrasiyasının Hüquq mühafizə orqanları ilə iş və hərbi məsələlər şöbəsinin İnsan hüquqlarının müdafiəsi məsələləri” sözləri ilə əvəz edilsin.
-11. Azərbaycan Respublikası Prezidentinin 2007-ci il 12 noyabr tarixli 648 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 11, maddə 1096; 2017, № 7, maddə 1356) ilə təsdiq edilmiş “Azərbaycan Respublikasının Prezidenti yanında Strateji Araşdırmalar Mərkəzinin Nizamnaməsi”nin 8.11-ci yarımbəndində, 11-ci bəndində və 12.3-cü yarımbəndində ismin müvafiq hallarında “İcra Aparatı” sözləri ismin müvafiq hallarında “Administrasiyası” sözü ilə əvəz edilsin.
+11. Azərbaycan Respublikası Prezidentinin 2007-ci il 12 noyabr tarixli 648 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 11, maddə 1096; 2017, № 7, maddə 1356) ilə təsdiq edilmiş “Azərbaycan Respublikasının Prezidenti yanında Strateji Araşdırmalar Mərkəzinin Nizamnaməsi”nin 8.11-ci yarımbəndində, 11-ci bəndində və 12.3-cü yarımbəndində ismin müvafiq hallarında “İcra Aparatı” sözləri ismin müvafiq hallarında “Administrasiyası” sözü ilə əvəz edilsin. [^1]
 12. “Azərbaycan Respublikasının Heydər Əliyev Mükafatı Komissiyasının yeni tərkibinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2015-ci il 8 aprel tarixli 499 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 378; 2017, № 4, maddə 561) “Komissiyanın üzvləri” hissəsində aşağıdakı dəyişikliklər edilsin:
 12.1. 2-ci sətirdə “Artur Rasi-zadə” sözləri “Novruz Məmmədov” sözləri ilə əvəz edilsin;
 12.2. 4-cü sətirdə “Elçin Əfəndiyev” sözləri “Əli Əhmədov” sözləri ilə əvəz edilsin;
@@ -29,3 +29,5 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 may 2018-ci il
 № 91
+
+[^1]: 5 aprel 2022-ci il tarixli 1644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 11-ci bənd ləğv edilmişdir.
