@@ -181,6 +181,8 @@ Bakı şəhəri, 1 noyabr 2012-ci il
 № 718
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 fevral 2018-ci il tarixli 1812 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 6 fevral 2018-ci il, № 27, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 2, maddə 176)
+2. 5 aprel 2022-ci il tarixli 1642 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 6 aprel 2022-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 303)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 fevral 2018-ci il tarixli 1812 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəyə “Katibliyi” sözündən sonra “, Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiyanın Katibliyi” sözləri əlavə edilmişdir.
+    5 aprel 2022-ci il tarixli 1642 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə ləğv edilmişdir.
