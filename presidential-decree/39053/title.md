@@ -24,10 +24,15 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 12.5. 10-cu sətirdə “Hüseynqulu Bağırov” sözləri “Muxtar Babayev” sözləri ilə əvəz edilsin;
 12.6. 12-ci sətirdə “Fatma Abdullazadə” sözləri “Fərəh Əliyeva” sözləri ilə əvəz edilsin;
 12.7. 11-ci sətir ləğv edilsin.
-13. “Azərbaycan Respublikasının Maliyyə Sabitliyi Şurasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 iyul tarixli 995 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik toplusu, 2016, № 7, maddə 1266) 1-ci hissəsində “Artur Rasi-zadə” sözləri “Novruz Məmmədov” sözləri ilə, “İqtisadi islahatlar üzrə köməkçisi” sözləri isə “iqtisadi siyasət və sənaye məsələləri üzrə köməkçisi - şöbə müdiri” sözləri ilə əvəz edilsin.
+13. “Azərbaycan Respublikasının Maliyyə Sabitliyi Şurasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 iyul tarixli 995 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik toplusu, 2016, № 7, maddə 1266) 1-ci hissəsində “Artur Rasi-zadə” sözləri “Novruz Məmmədov” sözləri ilə, “İqtisadi islahatlar üzrə köməkçisi” sözləri isə “iqtisadi siyasət və sənaye məsələləri üzrə köməkçisi - şöbə müdiri” sözləri ilə əvəz edilsin.[^2]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 may 2018-ci il
 № 91
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2020-ci il tarixli 1151 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 10 sentyabr 2020-ci il, № 182, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1141)
+2. 5 aprel 2022-ci il tarixli 1644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 6 aprel 2022-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 305)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 aprel 2022-ci il tarixli 1644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 11-ci bənd ləğv edilmişdir.
+[^2]: 9 sentyabr 2020-ci il tarixli 1151 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 13-cü bənd ləğv edilmişdir.
