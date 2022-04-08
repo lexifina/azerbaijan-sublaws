@@ -20,7 +20,7 @@ QAYDASI
 2.6. İmtahan komissiyası sədrinin vəzifələri aşağıdakılardır:
 2.6.1. komissiyanın işini təşkil edir, komissiyanın üzvləri arasında iş bölgüsü aparır, komissiyanın iclaslarını keçirir;
 2.6.2. imtahanların keçirilməsini təşkil edir, imtahanların keçirilməsi vaxtı və məsul katibin təyin olunması haqqında Xidmətin rəisinə təqdimat verir;
-2.6.3. gəmilərin idarə edilməsi vərdişlərinin öyrədilməsi üçün Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyi ilə razılaşdırmaqla, tədris proqramının hazırlanmasını təşkil edir;
+2.6.3. gəmilərin idarə edilməsi vərdişlərinin öyrədilməsi üçün Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyi ilə razılaşdırmaqla, tədris proqramının hazırlanmasını təşkil edir;[^1]
 2.6.4. test suallarının, imtahan biletlərinin, əyani vəsaitlərin, plakatların, maketlərin hazırlanmasını təşkil edir;
 2.6.5. imtahanlarda istifadə olunan texniki vasitələrin sazlığını təmin edir.
 2.7. Tədris proqramı özündə ilk tibbi yardım göstərilməsi mövzusunu ehtiva etməlidir.
@@ -91,3 +91,8 @@ Sıra №-si | Soyadı, adı, atasının adı | Anadan olduğu tarix | Qeydiyyat
 2-ci hissə
 Protokol | Gəminin tipi | Sürücülük vəsiqəsinin seriyası və nömrəsi | Verilmə tarixi | İmza
 Nömrəsi | Tarixi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+4 aprel 2022-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 377)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 aprel 2022-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi Qaydası”nın 2.6.3-cü yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə əvəz edilmişdir.

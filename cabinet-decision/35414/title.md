@@ -19,7 +19,7 @@ Q A Y D A L A R I
 2.1.2. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin balansında olan su təsərrüfatı obyektlərində balıqçılıq məqsədi ilə sudan istifadə üzrə;
 2.1.3. Azərbaycan Respublikasının Vergilər Nazirliyində balıq və digər su bioresurslarının fəaliyyəti üzrə vergi uçotuna alınmış vergi ödəyicilərinin adı (fiziki şəxs olduqda soyadı, adı, atasının adı), VÖEN-i;
 2.1.4. Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyində balıqçılıq subyektlərinin balansında olan su anbarlarından istifadə və ümumi tutumu 300 registr tondan və mühərrikinin gücü 250 kvt-dan az olan bütün növ balıqçı gəmiləri üzrə;
-2.1.5. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyində ümumi tutumu 300 registr tondan və mühərrikinin gücü 250 kvt-dan çox olan bütün növ balıqçı gəmiləri üzrə.[^2]
+2.1.5. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyində ümumi tutumu 300 registr tondan və mühərrikinin gücü 250 kvt-dan çox olan bütün növ balıqçı gəmiləri üzrə.[^2]
 2.2. Balıqçılıq subyektlərinin uçotu elektron və kağız formasında aparılır. Hər bir kağız formasında uçot məlumatı daxilolma ardıcıllığına və qeydiyyat nömrəsinə uyğun olaraq 5 (beş) gün müddətində elektron bazaya daxil edilir.
 2.3. Nazirlik balıqçılıq subyektlərinin uçot məlumatları əsasında balıqçılıq subyektlərinin vahid informasiya sistemini yaradır, fəaliyyətini təşkil edir və daxil olan məlumatların mütəmadi olaraq yenilənməsini təmin edir.
 “Balıqçılıq subyektlərinin uçotunun forması və aparılması Qaydaları”na əlavə
@@ -32,7 +32,9 @@ hüquqi şəxs (adı), o cümlədən hüquqi şəxs yaratmadan sahibkarlıq fəa
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1 dekabr 2018-ci il tarixli 519 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 dekabr 2018-ci il, № 275, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №12, II kitab, maddə 2722)
 21 yanvar 2019-cu il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 165)
+4 aprel 2022-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 377)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 dekabr 2018-ci il tarixli 519 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıqçılıq subyektlərinin uçotunun forması və aparılması Qaydaları”nın 2.1.1-ci yarımbəndində “Kənd Təsərrüfatı Nazirliyində” sözləri “Qida Təhlükəsizliyi Agentliyində” sözləri ilə əvəz edilmişdir.
 [^2]: 21 yanvar 2019-cu il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıqçılıq subyektlərinin uçotunun forması və aparılması Qaydaları”nın 2.1.5-ci yarımbəndində “Dövlət Dəniz Administrasiyasında” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyində” sözləri ilə əvəz edilmişdir.
+    4 aprel 2022-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıqçılıq subyektlərinin uçotunun forması və aparılması Qaydaları”nın 2.1.5-ci yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə əvəz edilmişdir.
