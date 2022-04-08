@@ -13,7 +13,7 @@ QAYDASI
 1.2. Aşağıdakı məlumat təchizatçıları məlumatları bu Qaydanın 2.2-ci bəndi ilə müəyyən edilmiş qaydada təqdim edirlər:
 1.2.1. mərkəzi və yerli icra hakimiyyəti orqanları, məhkəmələr (Azərbaycan Respublikasının İnzibati Prosessual Məcəlləsində nəzərdə tutulmuş hallarda məhkəmə qərarının icrası üzrə tədbirləri özləri keçirdikdə), notariuslar və məcburi icra orqanları;
 1.2.2. Azərbaycan Respublikasının Mərkəzi Bankı, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası və Azərbaycan Respublikasının Milli Televiziya və Radio Şurası (baxdıqları inzibati xətalar haqqında işlər üzrə bu Qaydanın 2.5.1-ci və 2.5.2-ci yarımbəndlərində nəzərdə tutulmuş məlumatlar barədə).
-1.3. Məlumatların bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş məlumat təchizatçıları tərəfindən Portalda yerləşdirilməsi, yenilənməsi və kredit büroları tərəfindən əldə edilməsi üçün zəruri olan texniki imkanları Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi Portal vasitəsilə təmin edir.
+1.3. Məlumatların bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş məlumat təchizatçıları tərəfindən Portalda yerləşdirilməsi, yenilənməsi və kredit büroları tərəfindən əldə edilməsi üçün zəruri olan texniki imkanları Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi Portal vasitəsilə təmin edir.[^1]
 1.4. Bu Qaydada “Kredit büroları haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulan anlayışlardan istifadə edilmişdir.
 2. Məlumat təchizatçıları tərəfindən məlumatların Portalda yerləşdirilməsi və onların yenilənməsi
 2.1. Bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş məlumat təchizatçıları kredit tarixçəsinin subyekti barədə neqativ məlumatları onun razılığını almadan Portalda yerləşdirirlər.
@@ -33,3 +33,8 @@ QAYDASI
 4. Yekun müddəalar
 4.1. Bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş məlumat təchizatçıları aidiyyəti məlumatı müvafiq qaydada Portalda yerləşdirmədikdə və ya vaxtında yeniləmədikdə, qanunla müəyyən edilmiş qaydada məsuliyyət daşıyırlar.
 4.2. Portalda yerləşdirilmiş məlumatların məzmununa, dəqiqliyinə, tamlığına və etibarlılığına görə Portalın operatoru məsuliyyət daşımır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 aprel 2022-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 382)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 aprel 2022-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kredit tarixçələrini təşkil edən neqativ məlumatların “Elektron hökumət” portalında yerləşdirilməsi, yenilənməsi və kredit büroları tərəfindən əldə edilməsi Qaydası”nın 1.3-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
