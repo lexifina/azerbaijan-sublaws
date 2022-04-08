@@ -13,7 +13,7 @@ QAYDASI
 1. ÜMUMİ MÜDDƏALAR
 1.1. Bu Qayda Azərbaycan Respublikası Prezidentinin 2012-ci il 24 aprel tarixli 613 nömrəli Fərmanı ilə təsdiq edilmiş “Aviasiya təhlükəsizliyinin təmin edilməsi Qaydaları”nın 7.1-3-cü bəndinə uyğun olaraq hazırlanmışdır və hava limanının nəzarət edilməyən zona kimi təsnifatlandırılmış hissəsinin təhlükəsizliyinin təmini üzrə tədbirlərə dair ümumi tələbləri müəyyən edir.
 1.2. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikasının Qanununa, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə, o cümlədən Beynəlxalq Mülki Aviasiya Təşkilatının (ICAO), Avropa Mülki Aviasiya Konfransının (ECAC) və digər beynəlxalq mülki aviasiya təşkilatlarının standartları və tövsiyə olunan təcrübəsi nəzərə alınmaqla hazırlanmışdır.
-1.3. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi tərəfindən həyata keçirilir.
+1.3. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi tərəfindən həyata keçirilir. [^1]
 1.4. Bu Qaydanın müddəaları Azərbaycan Respublikasının bütün mülki hava limanlarına şamil edilir.
 1.5. Bu Qaydanın məqsədi hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmininə cavabdeh olan subyektlərin fəaliyyəti üçün normativ hüquqi baza yaratmaq, təhlükəsizliyin təmin edilməsi məqsədilə zəruri texniki vasitələrin və insan resurslarının düzgün və səmərəli bölgüsünü təmin etmək, mümkün təhdidlərin müəyyən edilməsi və risklərin qiymətləndirilməsi əsasında hava limanının nəzarət edilməyən zonalarının ən optimal nəzarət tədbirlərini müəyyən etməkdir.
 2. ƏSAS ANLAYIŞLAR
@@ -61,3 +61,8 @@ ZONALARININ MÜƏYYƏN EDİLMƏSİ
 4.20. Bu Qaydanın 4.19-cu bəndində qeyd edilən xəbərdaredici lövhələr aerovağzal kompleksinin girişində, gözləmə zalında, qeydiyyat və baxış üçün nəzərdə tutulmuş yerlərdə, həmçinin aviabiletlərin satış yerlərində quraşdırılır.
 4.21. İşə yeni qəbul edilmiş işçilərə hava limanlarına buraxılış vərəqələrinin verilməsi zamanı keçirilən aviasiya təhlükəsizliyi üzrə təlimatlandırma prosesində hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmini üzrə tədbirlər və qanunsuz müdaxilə aktlarının qarşısının alınması üzrə işçilərin hərəkətləri barədə ümumi məlumat verilir.
 4.22. Hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmini məsələləri hava limanında fəaliyyət göstərən personalın aviasiya təhlükəsizliyi üzrə hazırlığı proqramına daxil edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 381)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmin edilməsi Qaydası”nın 1.3-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.

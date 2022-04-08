@@ -34,7 +34,7 @@ Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurası haqqında
 2.2.1. səlahiyyətləri daxilində Azərbaycan Respublikasının icra hakimiyyəti və yerli özünüidarəetmə orqanlarından, fiziki və hüquqi şəxslərdən razılaşdırılmış həcmdə informasiya, istinad və digər materialların əldə edilməsinə dair sorğu vermək;
 2.2.2. Şuranın fəaliyyətinin istiqamətləri üzrə komitələr, müvəqqəti işçi qruplar yaratmaq və onların vəzifələrini müəyyən etmək;
 2.2.3. Şuranın səlahiyyətinə aid edilən problemlərin və məsələlərin elmi-texniki, iqtisadi, ekoloji, sosial və digər ekspertizasının keçirilməsi üçün ekspertləri və məsləhətçiləri cəlb etmək;
-2.2.4. kosmik fəaliyyətin nəticələrindən istifadə sahəsində Azərbaycan Respublikasının Nazirlər Kabinetinə, Azərbaycan Respublikasının Kosmik Agentliyinə (Azərkosmosa), habelə müvafiq razılaşmalar əsasında dövlət və yerli özünüidarəetmə orqanlarına, təşkilatlara təkliflər vermək;[^1]
+2.2.4. kosmik fəaliyyətin nəticələrindən istifadə sahəsində Azərbaycan Respublikasının Nazirlər Kabinetinə, Azərbaycan Respublikasının Kosmik Agentliyinə (Azərkosmosa), habelə müvafiq razılaşmalar əsasında dövlət və yerli özünüidarəetmə orqanlarına, təşkilatlara təkliflər vermək; [^1]
 2.2.5. kosmik fəaliyyət, kosmik tədqiqatlar və onların tətbiqi sahələrində konfranslar, forumlar, simpoziumlar və seminarlar təşkil etmək, keçirmək və belə tədbirlərdə iştirak etmək.
 3. Şuranın tərkibi, strukturu və fəaliyyətinin təşkili
 3.1. Şuranın tərkibi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.
@@ -69,7 +69,7 @@ Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi
 3. Azərbaycan Respublikasının Maliyyə naziri
 4. Azərbaycan Respublikasının Kənd Təsərrüfatı naziri
 5. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər naziri
-5-1. Azərbaycan Respublikasının nəqliyyat, rabitə və yüksək texnologiyalar naziri[^2]
+5-1. Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat naziri[^2]
 6. Milli Aviasiya Akademiyasının rektoru
 7. Azərbaycan Milli Elmlər Akademiyasının Riyaziyyat və Mexanika İnstitutunun direktoru
 8. “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinin prezidenti
@@ -78,8 +78,10 @@ Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi
 11. Milli Aviasiya Akademiyasının aviakosmik məsələlər üzrə məsləhətçisi.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 avqust 2021-ci il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 966)
+2. 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 381)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurası haqqında Əsasnamə”nin 2.2.4-cü yarımbəndində və 3.7-ci bəndində ismin müvafiq hallarında “Azərkosmos” Açıq Səhmdar Cəmiyyəti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” sözləri ilə əvəz edilmişdir.
 [^2]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nə yeni məzmunda 5-1-ci hissə əlavə edilmişdir.
+    4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nin 5-1-ci hissəsində “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^3]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nin 9-cu hissəsində “Azərkosmos” Açıq Səhmdar Cəmiyyətinin sədri” sözləri “Azərbaycan Respublikası Kosmik Agentliyinin (Azərkosmos) İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.

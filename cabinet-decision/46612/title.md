@@ -40,7 +40,7 @@ QAYDASI
 3.1.2. milli və xarici valyutada olan pul vəsaitləri Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Xəzinədarlıq Agentliyinin Azərbaycan Respublikasının Mərkəzi Bankındakı hesabına mədaxil olunur;
 3.1.3. dini təyinatlı əşyalar (bu Qaydanın 3.1.1-ci yarımbəndində göstərilənlər, habelə xam və emal edilmiş vəziyyətdə olan hər cür qiymətli metallar, qiymətli və yarımqiymətli daşlar və onlardan hazırlanmış bütün növ məmulatlar istisna olmaqla) əvəzsiz olaraq Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsinə verilir;
 3.1.4. dərman vasitələri əvəzsiz olaraq Azərbaycan Respublikasının Səhiyyə Nazirliyinə verilir;
-3.1.5. mobil telefon nömrələri Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinə verilir;
+3.1.5. mobil telefon nömrələri Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə verilir;[^1]
 3.1.6. qanunvericiliklə dövriyyəsi qadağan edilən əmlak onun üzərində sərəncamvermə səlahiyyəti olan orqanlara təhvil verilir;
 3.1.7. qanunvericiliklə mülki dövriyyəsi məhdudlaşdırılmış əmlak, onun dövriyyəsinə icazə verən orqanlara təhvil verilir;
 3.1.8. bu Qaydanın 3.1.1-3.1.7-ci yarımbəndlərində əhatə olunmayan xüsusi müsadirə edilmiş əmlakın satışı Maliyyə Nazirliyinin sifarişi əsasında Əmlak Məsələləri Dövlət Xidməti tərəfindən hərrac yolu ilə həyata keçirilir. Bütün növ qiymətli kağızların satışı isə fond birjası vasitəsilə Əmlak Məsələləri Dövlət Xidməti tərəfindən həyata keçirilir.
@@ -57,3 +57,8 @@ QAYDASI
 3.8. Məhkəmənin qanuni qüvvəyə minmiş yekun qərarı əsasında xüsusi müsadirə edilməklə dövlət mülkiyyətinə keçirilmiş əmlakın, habelə həmin əmlakın satışından əldə edilmiş pul vəsaitinin bir hissəsinin cinayət işləri üzrə ibtidai istintaq aparmış hüquq mühafizə orqanlarının maddi-texniki bazasının yaxşılaşdırılmasına yönəldilməsi Azərbaycan Respublikası Prezidentinin 2006-cı il 16 oktyabr tarixli 469 nömrəli Fərmanı ilə təsdiq edilmiş “Müsadirə edilmiş əmlakın bir hissəsinin hüquq mühafizə və digər orqanların maddi-texniki bazasının yaxşılaşdırılmasına yönəldilməsi Qaydaları”nın tələblərinə uyğun olaraq həyata keçirilir.
 4. Keçid müddəa
 4.1. Bu Qaydanın 3.1.1-3.1.7-ci yarımbəndlərində əhatə olunmayan xüsusi müsadirə edilmiş əmlakın hərraca çıxarılması və hərracda satılması barədə təlimat müəyyən edilənədək həmin əmlakın hərraca çıxarılması və hərracda satılması müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın hərraca çıxarılması və hərracda satılması barədə təlimata uyğun həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 381)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi müsadirə edilmiş əmlakın dövlət nəfinə verilməsi Qaydası”nın 3.1.5-ci yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
