@@ -124,7 +124,7 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
-- Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); [^2]
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi - bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
@@ -196,7 +196,7 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
-- Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
@@ -313,6 +313,8 @@ Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyasının
 5.2. Komissiyanın fəaliyyəti ilə bağlı maddi-texniki təminat xərcləri “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada “İşsizlikdən sığorta haqqında” Azərbaycan Respublikası Qanununun 19-cu və 20-ci maddələrinə uyğun olaraq İşsizlikdən Sığorta Fondunun vəsaitləri və qanunvericiliklə qadağan edilməyən digər mənbələr hesabına həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 mart 2021-ci il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 277)
+2. 4 aprel 2022-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 380)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi”nin 1-14-cü bölmələrinin “Üzvlər” hissələrinin dördüncü abzaslarında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 4 aprel 2022-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi”nin 7-ci və 11-ci bölməsinin “Üzvlər” hissəsinin səkkizinci abzasında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
