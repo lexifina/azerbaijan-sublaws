@@ -1,0 +1,9 @@
+Azərbaycan Respublikası Prezidentinin 2015-ci il 26 oktyabr tarixli 660 nömrəli Fərmanı ilə təsdiq edilmiş “Sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması haqqında” Azərbaycan Respublikasının Qanununa əsasən insanların həyat və sağlamlığına, dövlətin təhlükəsizliyinə və iqtisadi maraqlarına mühüm təhlükə yaradan hallar üzrə aparılmasına yol verilən yoxlamaların Siyahısı”nda dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+Azərbaycan Respublikası Prezidentinin 2015-ci il 26 oktyabr tarixli 660 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1132; 2016, № 8, maddə 1384, № 10, maddə 1633; 2017, № 4, maddə 565, № 11, maddə 1997; 2019, № 2, maddələr 247, 249, № 3, maddə 415, № 4, maddə 621, № 6, maddə 1032; 2020, № 3, maddə 243, № 6, maddə 706; 2021, № 5, maddə 450) ilə təsdiq edilmiş “Sahibkarlıq sahəsində aparılan yoxlamaların dayandırılması haqqında” Azərbaycan Respublikasının Qanununa əsasən insanların həyat və sağlamlığına, dövlətin təhlükəsizliyinə və iqtisadi maraqlarına mühüm təhlükə yaradan hallar üzrə aparılmasına yol verilən yoxlamaların Siyahısı”nın 1.7-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda 1.8-ci bənd əlavə edilsin:
+“1.8. kənd təsərrüfatı bitkilərinin toxum və əkin materialları, habelə seleksiya nailiyyətləri ilə bağlı “Toxumçuluq haqqında”, “Çayçılıq haqqında”, “Seleksiya nailiyyətləri haqqında” Azərbaycan Respublikasının qanunları və bu sahədə münasibətləri tənzimləyən Azərbaycan Respublikasının digər qanunları ilə müəyyən edilmiş müvafiq tələblərə riayət olunmasının Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi tərəfindən yoxlanılması.”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 7 aprel 2022-ci il
+№ 1654
