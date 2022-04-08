@@ -32,6 +32,8 @@ Mülki və eksperimental aviasiyası hava gəmilərinin hərbi avadanlığın (l
 Beynəlxalq mülki aviasiya haqqında konvensiyanın 18-ci Əlavəsinin 4.3-cü maddəsinin şamil edildiyi istənilən yükün hava ilə daşınması (bütöv şəkildə və ya hər hansı avadanlıq, yaxud ləvazimatın tərkib hissəsi kimi) qadağandır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 yanvar 2019-cu il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 160)
+2. 8 may 2021-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 520)
+3. 4 aprel 2022-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 384)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2019-cu il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülki və eksperimental hava gəmilərində daşınmasına icazə verilə bilən hərbi avadanlığın (ləvazimatların) siyahısı”nın 2-ci hissəsində “Dövlət Mülki Aviasiya Administrasiyasının (bundan sonra – DMAA)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri ilə əvəz edilmişdir.
