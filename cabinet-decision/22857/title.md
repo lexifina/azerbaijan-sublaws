@@ -22,7 +22,7 @@ QAYDASI
 1.3. Qeydiyyata alınmamış mobil cihazlar vasitəsilə ümumistifadəli telekommunikasiya şəbəkəsində telekommunikasiya xidmətlərindən istifadə aidiyyəti operatorlar tərəfindən bu Qaydada nəzərdə tutulmuş tələblərə uyğun məhdudlaşdırılır.
 1.4. Bu Qayda Azərbaycan Respublikasının ərazisində beynəlxalq rouminq (xarici telekommunikasiya operatorunun abunəçisinin SİM kartı vasitəsilə Azərbaycan Respublikasında mobil operatorların şəbəkələrindən xidmət alması) xidmətindən istifadə edən abunəçilərə şamil olunmur.
 2. MCQS-nin qurulması, idarə edilməsi və mobil operatorların şəbəkələrinin MCQS-lə uzlaşdırılması
-2.1. MCQS Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra - Nazirlik) tərəfindən qurulur, Nazirliyin müəyyən etdiyi texniki şərtlərə uyğun fəaliyyət göstərir və göstərilən xidmətlər və qanunvericilikdə nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.[^2]
+2.1. MCQS Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra - Nazirlik) tərəfindən qurulur, Nazirliyin müəyyən etdiyi texniki şərtlərə uyğun fəaliyyət göstərir və göstərilən xidmətlər və qanunvericilikdə nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.[^2]
 2.2. MCQS-nin qanunvericiliyə və bu Qaydaya uyğun istismarını təmin etmək məqsədi ilə Nazirlik MCQS-nin qeydiyyat mərkəzinin (bundan sonra-qeydiyyat mərkəzi) fəaliyyətinə nəzarət edir və MCQS-nin idarə edilməsinin təkmilləşdirilməsinə dair müvafiq tədbirlər həyata keçirir.
 2.3. Mobil operatorlar öz telekommunikasiya şəbəkələrinin MCQS-yə qoşulmasını təmin edir və MCQS-yə uyğunlaşdırmaq (uzlaşdırmaq) məqsədi ilə şəbəkələrindəki bütün texniki məsələləri həll edirlər. Mobil operatorlar quraşdıracaqları avadanlıqlar, proqram təminatları, sistemlərinin təhlükəsizlik məsələləri ilə bağlı xərcləri özləri ödəyirlər.
 2.4. Qeydiyyatın aparılması üçün hər bir mobil operator öz müştəri xidmətlərini zəruri məlumatlarla təmin edir.
@@ -153,11 +153,13 @@ M.Y
 3. 6 oktyabr 2016-cı il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti 9 oktyabr 2016-cı il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 10, maddə 1717)
 4. 18 sentyabr 2018-ci il tarixli 402 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 sentyabr 2018-ci il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1930)
 5. 21 yanvar 2019-cu il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 163)
+6. 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 oktyabr 2016-cı il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mobil cihazların qeydiyyatının aparılması Qaydası”nın 1.2.1-ci yarımbəndində “xüsusi razılıq (lisenziya)” sözləri “lisenziya” sözü ilə əvəz edilmişdir.
 [^2]: 13 iyun 2014-cü il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mobil cihazların qeydiyyatının aparılması Qaydası”nın 2.1-ci bəndində “İnformasiya Texnologiyaları” sözləri “Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     21 yanvar 2019-cu il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mobil cihazların qeydiyyatının aparılması Qaydası”nın 2.1-ci bəndində “Rabitə və Yüksək Texnologiyalar” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
+    4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mobil cihazların qeydiyyatının aparılması Qaydası”nın 2.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^3]: 8 aprel 2014-cü il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.1.2-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.1.2. ərizəçi fiziki şəxs olduqda, onun şəxsiyyətini təsdiq edən sənədin surəti;

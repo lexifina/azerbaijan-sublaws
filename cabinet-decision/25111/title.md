@@ -13,10 +13,10 @@ Q A Y D A S I
 1.1. Bu Qayda “Aviasiya təhlükəsizliyi üzrə Dövlət Proqramı”nın və “Aviasiya təhlükəsizliyinin təmin edilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 24 aprel tarixli 613 nömrəli Fərmanının 3.1.18-ci yarımbəndinə uyğun hazırlanmışdır və mülki aviasiyanın təhlükəsizliyi sahəsində keyfiyyətə nəzarət üzrə yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi metodlarını, şərtlərini və tələblərini müəyyən edir.
 1.2. Bu Qayda aviasiya təhlükəsizliyi sisteminin gücləndirilməsini və təkmilləşdirilməsini təmin edən, müvafiq xidmət mədəniyyətinin formalaşmasına kömək edən, aviasiya təhlükəsizliyi sistemində keyfiyyətə nəzarət üzrə yoxlamaları aparmaq bacarığı olan namizədlərin işə cəlb edilməsi üzrə seçim və biliklərin yoxlanılması məsələlərini tənzimləyir.
 2. Yoxlamaların aparılmasına cəlb edilən şəxslərə dair ümumi tələblər
-2.1. Aviasiya təhlükəsizliyinin təmin edilməsi sahəsində keyfiyyətə nəzarət məqsədi ilə tədbirlərin həyata keçirilməsi üçün ayrılan personalın sayı, yerinə yetirilən vəzifələrin həcmindən və xarakterindən asılı olaraq, Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – NRYTN yanında DMAA) rəhbərliyi tərəfindən müəyyən edilir. [^1]
+2.1. Aviasiya təhlükəsizliyinin təmin edilməsi sahəsində keyfiyyətə nəzarət məqsədi ilə tədbirlərin həyata keçirilməsi üçün ayrılan personalın sayı, yerinə yetirilən vəzifələrin həcmindən və xarakterindən asılı olaraq, Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – RİNN yanında DMAA) rəhbərliyi tərəfindən müəyyən edilir.[^1]
 2.2. Fəaliyyət qabiliyyətinə malik olmaması və ya məhdud fəaliyyət qabiliyyətinə malik olması məhkəmənin qərarı ilə təsdiq edilmiş, məhkumluğu ödənilməmiş və ya götürülməmiş şəxslər keyfiyyətə nəzarət üzrə yoxlamaların aparılmasına cəlb olunmurlar.
 2.3. Seçim zamanı ali təhsili olan, Beynəlxalq Mülki Aviasiya Təşkilatının (bundan sonra - ICAO) rəsmi 6 (altı) dilindən birini bilən şəxslərə üstünlük verilir.
-2.4. Mülki aviasiyanın təhlükəsizliyi sahəsində keyfiyyətə nəzarət üzrə yoxlamaların aparılmasına cəlb edilən şəxslərin vəzifə təlimatlarını NRYTN yanında DMAA hazırlayır və təsdiq edir.
+2.4. Mülki aviasiyanın təhlükəsizliyi sahəsində keyfiyyətə nəzarət üzrə yoxlamaların aparılmasına cəlb edilən şəxslərin vəzifə təlimatlarını RİNN yanında DMAA hazırlayır və təsdiq edir.[^2]
 3. Yoxlamaların aparılmasına cəlb edilən şəxslərə (auditorlara) dair tələblər
 3.1. Aviasiya təhlükəsizliyinin təmin edilməsi sahəsində keyfiyyətə nəzarət etmək üçün təyin edilmiş bütün personal əvvəlcədən müəyyənləşdirilmiş və aşağıda göstərilmiş ixtisas meyarlarına və peşəkarlıq hazırlığına dair tələblərə uyğun olmalıdır:
 3.1.1. aviasiya təhlükəsizliyinin təmin edilməsi sahəsində keyfiyyətə nəzarət orqanının fəaliyyətini tənzimləyən normativ sənədlər üzrə biliklərə malik olmalıdır;
@@ -58,7 +58,7 @@ Q A Y D A S I
 5.3.3. anket məlumatlarının yoxlanılması və əmək fəaliyyəti barədə məlumatların təsdiqlənməsi;
 5.3.4. sənədləşmənin aparılması.
 6. Müsabiqə ilə bağlı tələblər
-6.1. Yoxlamaların aparılmasına yüksəkixtisaslı şəxsləri cəlb etmək məqsədi ilə NRYTN yanında DMAA-nın Müsabiqə Komissiyası tərəfindən müsabiqə (yazılı test imtahanı və müsahibə) keçirilir. Belə imtahan və müsahibənin nəticələrinə əsasən aşağıda göstərilənlərə əmin olunmalıdır:
+6.1. Yoxlamaların aparılmasına yüksəkixtisaslı şəxsləri cəlb etmək məqsədi ilə RİNN yanında DMAA-nın Müsabiqə Komissiyası tərəfindən müsabiqə (yazılı test imtahanı və müsahibə) keçirilir. Belə imtahan və müsahibənin nəticələrinə əsasən aşağıda göstərilənlərə əmin olunmalıdır:
 6.1.1. keyfiyyətə nəzarət üzrə tədbirləri həyata keçirmək üçün müvafiq biliklərin olmasına;
 6.1.2. namizədin əmək fəaliyyətinin hər hansı bir dövrü barədə açıqlama verə bilməyəcəyi halların olmamasına;
 6.1.3. namizədin aviasiya təhlükəsizliyi sahəsinə verdiyi qiymətin əhəmiyyətinə;
@@ -71,9 +71,9 @@ Q A Y D A S I
 6.4.1. informasiyanı təsdiqləyə bilən şəxs haqqında məlumat;
 6.4.2. növündən asılı olmayaraq, digər təsdiqləyici sənədlər.
 7. Müsabiqə Komissiyası
-7.1. Müsabiqənin keçirilməsi üçün müvafiq olaraq NRYTN yanında DMAA-da 5 (beş) nəfərdən ibarət Müsabiqə Komissiyası (bundan sonra - Komissiya) yaradılır. Komissiyanın tərkibi sədr, sədrin müavini və digər üzvlərdən ibarət olmaqla, NRYTN yanında DMAA-nın direktoru tərəfindən təsdiq edilir.
+7.1. Müsabiqənin keçirilməsi üçün müvafiq olaraq RİNN yanında DMAA-da 5 (beş) nəfərdən ibarət Müsabiqə Komissiyası (bundan sonra - Komissiya) yaradılır. Komissiyanın tərkibi sədr, sədrin müavini və digər üzvlərdən ibarət olmaqla, RİNN yanında DMAA-nın direktoru tərəfindən təsdiq edilir.
 7.2. Komissiya üzvlərinin səlahiyyət müddəti 3 ildir. Səlahiyyət müddəti bitmiş üzvlər yenidən bu Komissiyanın tərkibinə daxil edilə bilərlər.
-7.3. Komissiyanın işinə NRYTN yanında DMAA-nın məsul əməkdaşları, mülki aviasiya subyektlərinin mütəxəssisləri və digər şəxslər cəlb edilə bilərlər.
+7.3. Komissiyanın işinə RİNN yanında DMAA-nın məsul əməkdaşları, mülki aviasiya subyektlərinin mütəxəssisləri və digər şəxslər cəlb edilə bilərlər.
 7.4. Komissiya üzvlərinin aşağıdakı hüquqları vardır:
 7.4.1. Komissiyanın səlahiyyətlərinə aid məsələlərin həllində iştirak etmək və təkliflər vermək;
 7.4.2. Komissiyanın iclaslarında iştirak etmək, iclasın aparılmasına dair fikirlərini bildirmək, suallar vermək;
@@ -135,11 +135,11 @@ Q A Y D A S I
 9.9. Müsahibənin nəticələri üzrə namizəd mümkün balın 60 faizini və daha çox bal topladıqda müsahibədən müvəffəqiyyətlə keçmiş hesab olunur.
 10. Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanılması və yoxlanılması
 10.1. Aviasiya təhlükəsizliyinin keyfiyyətinə nəzarət tədbirlərini həyata keçirən personala hər hansı bir nəzarət tədbirinə dair hüququn verilməsi zamanı cinayət məsuliyyətinə cəlb edilmə halları da daxil olmaqla, həmin şəxsin şəxsiyyətinin və əmək fəaliyyətinin araşdırılması məqsədi ilə anket məlumatlarının toplanılması və yoxlanılması həyata keçirilir.
-10.2. Şəxsə dair məlumatların toplanılması və yoxlanılması NRYTN yanında DMAA-nın sorğusu əsasında həyata keçirilir.
+10.2. Şəxsə dair məlumatların toplanılması və yoxlanılması RİNN yanında DMAA-nın sorğusu əsasında həyata keçirilir.
 10.3. Anket məlumatlarının yoxlanılması üçün aşağıdakılar nəzərdə tutulur:
-10.3.1. müvafiq sənədlərin yoxlanılması yolu ilə namizədin şəxsiyyətinin müəyyən edilməsi;[^2]
+10.3.1. müvafiq sənədlərin yoxlanılması yolu ilə namizədin şəxsiyyətinin müəyyən edilməsi;[^3]
 10.3.2. cinayət məsuliyyətinə cəlb olunması barədə məlumatların yoxlanılması;
-10.3.3. ən azı son 5 (beş) il müddətində əvvəlki əmək fəaliyyəti, təhsili və yaxud digər fəaliyyəti barədə məlumatların yoxlanılması.[^3]
+10.3.3. ən azı son 5 (beş) il müddətində əvvəlki əmək fəaliyyəti, təhsili və yaxud digər fəaliyyəti barədə məlumatların yoxlanılması.[^4]
 10.4. Anket məlumatlarının yoxlanılması namizədin keyfiyyətə nəzarət tədbirlərinə cəlb olunmasına və Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən olunmuş qaydada məxfi məlumatlarla işləməyə buraxılış verilməsinə qədər başa çatdırılmalıdır.
 11. Yoxlamaların aparılmasına cəlb edilən şəxslərin (auditorların) iş prinsipi
 11.1. Yoxlamaların aparılmasına cəlb edilən şəxs aşağıdakılara diqqət yetirməlidir:
@@ -155,7 +155,7 @@ Q A Y D A S I
 11.1.10. yoxlamanı tam və hərtərəfli həyata keçirməlidir.
 12. Yoxlamanın funksiyalarına cəlbedilmədən imtina
 12.1. Şəxs aşağıdakı hallarda yoxlamaların aparılmasına cəlb edilə bilməz:
-12.1.1. NRYTN yanında DMAA-dan, aviasiya subyektlərindən, həmçinin digər müvafiq dövlət qurumlarından onun yoxlamadan azad edilməsi barədə yazılı qərar olduqda;
+12.1.1. RİNN yanında DMAA-dan, aviasiya subyektlərindən, həmçinin digər müvafiq dövlət qurumlarından onun yoxlamadan azad edilməsi barədə yazılı qərar olduqda;
 12.1.2. bu Qaydanın 3-cü hissəsi ilə müəyyən edilmiş tələblərə tam cavab vermədikdə;
 12.1.3. əvvəlki auditdə və yoxlamada iştirakı zamanı vəzifələrini mövcud qaydaya uyğun yerinə yetirmədikdə.
 13. Sənədləşmə
@@ -165,23 +165,26 @@ Q A Y D A S I
 13.1.3. yoxlamanın aparılmasının mümkün olmadığı haqqında məlumatlar (istənilən müddət üzrə rəylər də nəzərə alınmaqla);
 13.1.4. tələb edilən funksiyaları icraetmə qabiliyyətinin olduğuna əminlik yaradan fiziki sağlamlıq vəziyyətinin müsbət qiymətləndirilməsini təsdiqləyən sənədlər;
 13.1.5. namizədin işə qəbul edilməsi üzrə qərar.
-13.2. Keyfiyyətə nəzarət üzrə vəzifələrin icrası üçün işə cəlb edilməsinin mümkün olub-olmamasının qabaqcadan yoxlanılması NRYTN yanında DMAA tərəfindən həyata keçirilir.
+13.2. Keyfiyyətə nəzarət üzrə vəzifələrin icrası üçün işə cəlb edilməsinin mümkün olub-olmamasının qabaqcadan yoxlanılması RİNN yanında DMAA tərəfindən həyata keçirilir.
 13.3. Keyfiyyətə nəzarət üzrə vəzifələrin icra edilməsi məqsədi ilə işə qəbul bir və ya bir sıra yoxlamalar üçün nəzərdə tutulduqda, belə cəlbedilmə müqavilə əsasında rəsmiləşdirilir.
-13.4. Yoxlamaların aparılmasına cəlb edilmək məqsədi ilə müsabiqədə iştirak etmək istəyən şəxsin sənədləri qəbul olunduqdan sonra 3 (üç) iş günü müddətində NRYTN yanında DMAA aşağıdakı orqanlara şəxs barədə sorğular göndərir:
+13.4. Yoxlamaların aparılmasına cəlb edilmək məqsədi ilə müsabiqədə iştirak etmək istəyən şəxsin sənədləri qəbul olunduqdan sonra 3 (üç) iş günü müddətində RİNN yanında DMAA aşağıdakı orqanlara şəxs barədə sorğular göndərir:
 13.4.1. şəxsin fəaliyyət qabiliyyətinə malik olmaması, məhdud fəaliyyət qabiliyyətinə malik olması və ya tibbi xarakterli məcburi tədbirlərin tətbiqi barədə məhkəmənin qanuni qüvvəyə minmiş qərarının olub-olmamasını yoxlamaq üçün müvafiq məhkəməyə və Azərbaycan Respublikasının Səhiyyə Nazirliyinə;
 13.4.2. şəxsin ödənilməmiş və ya götürülməmiş məhkumluğunun olub-olmamasını yoxlamaq üçün Azərbaycan Respublikasının Daxili İşlər Nazirliyinə;
 13.4.3. şəxsin bilavasitə tabeliyində və ya nəzarəti altında işlədiyi vəzifəli şəxslə yaxın qohumluq (valideynlər və uşaqlar, baba-nənə və nəvələr, doğma və ögey (ümumi ata və anası olan) qardaş və bacılar) və ya qudalıq əlaqəsi olduğunu yoxlamaq üçün müvafiq dövlət orqanlarına;
 13.4.4. qanunla nəzərdə tutulmuş hallarda şəxsin əvvəllər məhkum olunduğunu, habelə bəraətverici əsaslar olmadan barəsində cinayət işinin icraatına xitam verilib-verilmədiyini yoxlamaq üçün Azərbaycan Respublikasının Daxili İşlər Nazirliyinə;
 13.4.5. şəxsin dini xadim olub-olmamasını yoxlamaq üçün Qafqaz Müsəlmanları İdarəsinə və Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsinə;
 13.4.6. qanunvericilikdə nəzərdə tutulmuş digər məlumatları yoxlamaq məqsədi ilə müvafiq orqanlara.
-13.5. NRYTN yanında DMAA-nın sorğularına yoxlamaların aparılmasına cəlb edilmək istəyən şəxs tərəfindən əllə doldurulmuş və imzalanmış kadrlar uçotunun şəxsi vərəqəsinin surəti əlavə edilir.
-13.6. Göndərilmiş sorğulara əsasən müvafiq orqanlar tərəfindən 5 (beş) iş günü müddətində araşdırma aparılır və NRYTN yanında DMAA-ya müvafiq qaydada rəsmi cavab verilir. Kadrlar uçotunun şəxsi vərəqəsində soyadı, adı, atasının adı, doğulduğu tarix, yaxın qohumlarının siyahısı, məhkəmə məsuliyyətinə cəlb olunub-olunmaması və s. məlumatlar əks etdirilməlidir.
+13.5. RİNN yanında DMAA-nın sorğularına yoxlamaların aparılmasına cəlb edilmək istəyən şəxs tərəfindən əllə doldurulmuş və imzalanmış kadrlar uçotunun şəxsi vərəqəsinin surəti əlavə edilir.
+13.6. Göndərilmiş sorğulara əsasən müvafiq orqanlar tərəfindən 5 (beş) iş günü müddətində araşdırma aparılır və RİNN yanında DMAA-ya müvafiq qaydada rəsmi cavab verilir. Kadrlar uçotunun şəxsi vərəqəsində soyadı, adı, atasının adı, doğulduğu tarix, yaxın qohumlarının siyahısı, məhkəmə məsuliyyətinə cəlb olunub-olunmaması və s. məlumatlar əks etdirilməlidir.
 13.7. Bu Qaydada nəzərdə tutulan müddəalar fərdi məlumatların və dövlət sirrinin mühafizəsi ilə bağlı Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə uyğun həyata keçirilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 yanvar 2019-cu il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 164)
 2. 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 396)
+3. 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 386)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2019-cu il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 2.1-ci bəndində “Dövlət Mülki Aviasiya Administrasiyası (bundan sonra – DMAA)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – NRYTN yanında DMAA)” sözləri ilə, 2.4-cü, 6.1-ci (birinci cümləsində), 7.1-ci (birinci və ikinci cümlələrində), 7.3-cü, 10.2-ci, 13.2-ci, 13.4-cü, 13.5-ci və 13.6-cı (birinci cümləsində) bəndlərində və 12.1.1-ci yarımbəndində ismin müvafiq hallarında “DMAA” abreviaturası ismin müvafiq hallarında “NRYTN yanında DMAA” sözləri ilə əvəz edil edilmişdir.
-[^2]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.1-ci yarımbəndində “şəxsiyyəti təsdiq edən” sözləri “müvafiq” sözü ilə əvəz edilmişdir.
-[^3]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.3-cü yarımbəndinə “əmək” sözündən əvvəl “əvvəlki” sözü əlavə edilmişdir.
+    4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 2.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – NRYTN yanında DMAA)” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – RİNN yanında DMAA)” sözləri ilə əvəz edilmişdir.
+[^2]: 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 2.4-cü, 6.1-ci bəndlərində (birinci cümlədə), 7.1-ci bəndində (birinci və ikinci cümlələrdə), 7.3-cü, 10.2-ci, 13.2-ci, 13.4-cü, 13.5-ci və 13.6-cı (birinci cümlədə) bəndlərində və 12.1.1-ci yarımbəndində “NRYTN” akronimi “RİNN” akronimi ilə əvəz edilmişdir.
+[^3]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.1-ci yarımbəndində “şəxsiyyəti təsdiq edən” sözləri “müvafiq” sözü ilə əvəz edilmişdir.
+[^4]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.3-cü yarımbəndinə “əmək” sözündən əvvəl “əvvəlki” sözü əlavə edilmişdir.
