@@ -47,9 +47,10 @@ kreditlər üzrə faizlərin ödənilməsi üzrə xərclər | 2.12
 əməkhaqqı xərcləri | 2.13
 ondan: qadınlara | 2.13.1
 əcnəbilərə və vətəndaşlığı olmayan şəxslərə | 2.13.2
-sosial sığorta ayırmaları | 2.14
-işsizlikdən sığorta ayırmaları | 2.15
-icbari tibbi sığorta ayırmaları | 2.16
+məcburi dövlət sosial sığorta haqları[^1] | 2.14
+işsizlikdən sığorta haqları | 2.15
+icbari tibbi sığorta haqları | 2.16
+istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqları | 2.16-1
 digər cari xərclər | 2.17
 Xalis gəlir və ya zərər (-) | 3
 Muzdla işləyənlərin orta siyahı sayı, nəfər | 4
@@ -93,3 +94,8 @@ GÖSTƏRİŞ
 3.2.4. 2-ci sütunda istehsal edilmiş məhsuldan sahibkarın daxili ehtiyacları üçün istifadə edilmiş məhsulun və itkilərin həcmi göstərilir.
 3.2.5. 3-cü sütunda satılmış (göndərilmiş) məhsulun natura ifadəsində həcmi göstərilir.
 3.2.6. 4-cü sütunda isə satılmış (göndərilmiş) məhsulun (ƏDV və aksizlər daxil olmadan) dəyər ifadəsində həcmi göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 aprel 2022-ci il tarixli 13/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204011308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 aprel 2022-ci il tarixli 13/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204011308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2022-ci il) ilə “Fərdi sahibkarların sənaye fəaliyyəti haqqında” 4-sənaye №-li rüblük rəsmi statistika hesabatı formasının “I Bölmə. Ümumi iqtisadi göstəricilər” cədvəlinin A sütununun 2.14-cü sətrində “sosial sığorta ayırmaları” sözləri “məcburi dövlət sosial sığorta haqları” sözləri ilə, 2.15-ci və 2.16-cı sətirlərində “ayırmaları” sözü “haqları” sözü ilə əvəz edilmişdir və həmin cədvələ 2.16-cı sətirdən sonra “istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqları” məzmununda 2.16-1-ci sətir əlavə edilmişdir.

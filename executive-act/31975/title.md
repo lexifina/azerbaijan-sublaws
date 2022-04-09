@@ -54,6 +54,7 @@ ondan:
 ondan:
 - fiziki şəxslərə (təşkilatın üzvləri də daxil olmaqla) | 22
 - əmək haqqı xərcləri | 23
+- məcburi dövlət sosial sığorta haqqı ödənişləri və əməkhaqqına görə digər ayırmalar[^2] | 23-1
 - amortizasiya xərcləri | 24
 - xammal və istifadə olunmuş materiallar | 25
 - yanacaq xərcləri | 26
@@ -136,7 +137,7 @@ Kod | Fəaliyyət sahələri
 04 | Təhsil
 04.1 | Məktəbəqədər təhsil
 04.2 | Ümumi təhsil
-04.3 | Peşə təhsili[^2]
+04.3 | Peşə təhsili[^3]
 04.4 | Orta ixtisas təhsili
 04.5 | Ali təhsil
 04.6 | Pillələrə bölünməyən təhsil
@@ -202,7 +203,7 @@ Hesabat formasının 16-cı sətrində kommersiya fəaliyyətindən, o cümləd�
 17-ci sətirdə təşkilatın hesabat dövrü ərzində həm kommersiya, həm də qeyri-kommersiya fəaliyyəti üzrə xərclərinin ümumi məbləği göstərilir. Bu məbləğ 18-ci, 21-ci və 23-dən 36-dək sətirlərdə göstərilən məbləğlərin cəminə bərabər olmalıdır.
 18-ci sətirdə təşkilatın təqdim etdiyi yardımlar, qrantlar və digər transferlərə dair məlumatlar əks etdirilir və 19-20-ci sətirlərdə iqtisadiyyatın subyektləri üzrə açıqlanır. 18-ci sətirdə göstərilmiş məbləğ 19-cu və 20-ci sətirlərdəki məbləğlərin cəmindən az ola bilməz.
 21-ci sətirdə hesabat təqdim edən təşkilatın natural formada təqdim etdiyi yardımlar və digər transferlərə dair məlumatlar göstərilir.
-23-cü sətirdə hesabat dövrü ərzində təşkilatın həm kommersiya, həm də qeyri-kommersiya fəaliyyəti üzrə işçilərə hesablanmış əmək haqqının, mükafatların, maddi yardımların və əmək haqqına bərabər tutulan sair ödənişlərin verilməsi və sosial müdafiə ayırmaları üzrə xərclərin məbləği əks etdirilir.
+23-cü sətirdə hesabat dövrü ərzində təşkilatın həm kommersiya, həm də qeyri-kommersiya fəaliyyəti üzrə işçilərə hesablanmış əmək haqqının, mükafatların, maddi yardımların və əmək haqqına bərabər tutulan sair ödənişlərin verilməsi və sosial müdafiə ayırmaları üzrə xərclərin məbləği əks etdirilir. 23-1-ci sətirdə əməkhaqqına görə ayırmaların (məcburi dövlət sosial sığorta haqqı, işsizlikdən sığorta haqqı, icbari tibbi sığorta haqqı, istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqı) ümumi məbləği göstərilir.[^4]
 24-cü sətirdə təşkilatın balansında olan bütün növ aktivlər üzrə hesabat dövrü ərzində amortizasiya xərcləri əks etdirilir.
 25-ci sətirdə xammal, əsas və yardımçı iş materiallarına, satın alınmış yarımfabrikatlar və komplektləşdirici məmulatlar, ehtiyat hissələri, taralar və təşkilat tərəfindən fəaliyyətinin həyata keçirilməsi üçün lazım olan sair materiallara hesabat dövrü ərzində çəkilən xərclərin məbləği göstərilir.
 26-cı sətirdə təşkilatın binasının (otaqlarının) qızdırılmasına sərf edilmiş, nəqliyyat vasitələri üçün və sair təsərrüfat ehtiyaclarına hesabat dövründə istifadə edilmiş yanacağın dəyəri göstərilir.
@@ -284,8 +285,11 @@ işlədiyi saatların sayı;
 n - təmənnasız çalışan işçinin hesabat dövrü ərzində işlədiyi həftələrin sayı.
 72-ci sətirdə hesabat formasının əlavəsində göstərilən fəaliyyət sahələrinə uyğun olaraq təşkilatın fəaliyyət sahəsinin üç rəqəmli kodu qeyd olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il)
+1. 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il)
+2. 1 aprel 2022-ci il tarixli 13/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204011308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Qeyri-kommersiya təşkilatlarının maliyyə nəticələri və maliyyə vəziyyəti haqqında” 1-QKT №-li (illik) rəsmi statistika hesabatı formasında “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən təşkilatın” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Təşkilatın identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə əvəz edilmişdir.
-[^2]: 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Qeyri-kommersiya təşkilatlarının maliyyə nəticələri və maliyyə vəziyyəti haqqında” 1-QKT №-li (illik) rəsmi statistika hesabatı formasında “Qeyri - kommersiya təşkilatlarının fəaliyyət sahələri” əlavəsinin cədvəlində “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
+[^2]: 1 aprel 2022-ci il tarixli 13/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204011308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2022-ci il) ilə “Qeyri-kommersiya təşkilatlarının maliyyə nəticələri və maliyyə vəziyyəti haqqında” 1-QKT №-li (illik) rəsmi statistika hesabatı formasının “I Bölmə. Maliyyə nəticələri (manatla)” cədvəlinə 23-cü sətirdən sonra “məcburi dövlət sosial sığorta haqqı ödənişləri və əməkhaqqına görə digər ayırmalar” məzmununda 23-1-ci sətir əlavə edilmişdir.
+[^3]: 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Qeyri-kommersiya təşkilatlarının maliyyə nəticələri və maliyyə vəziyyəti haqqında” 1-QKT №-li (illik) rəsmi statistika hesabatı formasında “Qeyri - kommersiya təşkilatlarının fəaliyyət sahələri” əlavəsinin cədvəlində “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
+[^4]: 1 aprel 2022-ci il tarixli 13/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204011308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2022-ci il) ilə “Qeyri-kommersiya təşkilatlarının maliyyə nəticələri və maliyyə vəziyyəti haqqında” 1-QKT №-li (illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “I Bölmə. Maliyyə nəticələri” bölməsinin on ikinci hissəsindən “verilməsi və sosial müdafiə ayırmaları üzrə xərclərin” sözləri çıxarılmışdır və həmin hissəyə yeni məzmunda ikinci cümlə əlavə edilmişdir.
