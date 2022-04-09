@@ -107,23 +107,23 @@ Gəncə bölməsinin:
 5.4. Elmi-Tədqiqat Meşəçilik İnstitutu.
 6. Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi üzrə:
 6.1. Milli Aerokosmik Agentliyi (MAKA).
-7. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə:
+7. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üzrə:[^5]
 7.1. Yüksək Texnologiyalar üzrə Tədqiqat Mərkəzi.
 8. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi üzrə:
-8.1. İqtisadi Elmi Tədqiqat İnstitutu.[^5]
+8.1. İqtisadi Elmi Tədqiqat İnstitutu.[^6]
 9. Azərbaycan Respublikasının Ədliyyə Nazirliyi üzrə:
 9.1. Məhkəmə Ekspertiza Mərkəzi.
 10. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi üzrə:
 10.1. Əmək və Sosial Problemlər üzrə Elmi-Tədqiqat və Tədris Mərkəzi;
 11. Azərbaycan Respublikasının Maliyyə Nazirliyi üzrə:
 11.1. Maliyyə Elm-Tədris Mərkəzi;
-12. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə: [^6]
+12. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə: [^7]
 12.1. Mədəniyyətşünaslıq üzrə Elmi-Metodiki Mərkəz;
 13. Azərbaycan Respublikasının Dövlət Statistika Komitəsi üzrə:
 13.1. Elmi-Tədqiqat və Statistik İnnovasiyalar Mərkəzi;
 14. “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə:
-14.1. Milli Hematologiya və Transfuziologiya Mərkəzi;[^7]
-14.2. Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu; [^8]
+14.1. Milli Hematologiya və Transfuziologiya Mərkəzi;[^8]
+14.2. Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu; [^9]
 14.3. M.A.Topçubaşov adına Elmi Cərrahiyyə Mərkəzi;
 14.4. K.Y.Fərəcova adına Elmi-Tədqiqat Pediatriya İnstitutu;
 14.5. Elmi-Tədqiqat Mamalıq və Ginekologiya İnstitutu;
@@ -138,15 +138,17 @@ Gəncə bölməsinin:
 4. 26 oktyabr 2020-ci il tarixli 421 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 29 oktyabr 2020-ci il, № 224, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1309)
 5. 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1409)
 6. 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 noyabr 2021-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1281)
+7. 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 3.3-3.9-cu və 3.11-ci bəndləri ləğv edilmişdir.
 [^2]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 3.10-cu bənd ləğv edilmişdir.
 [^3]: 7 avqust 2018-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 4.4-cü bəndində “Kənd Təsərrüfatının İqtisadiyyatı Elmi-Tədqiqat İnstitutu” sözləri “Aqrar Tədqiqatlar Mərkəzi” sözləri ilə əvəz edilmişdir.
 [^4]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 5-ci hissəsi ləğv edilmişdir.
-[^5]: 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 8.1-ci bəndi yeni redaksiyada verilmişdir.
+[^5]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 7-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^6]: 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 8.1-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8.1. İqtisadi İslahatlar Elmi-Tədqiqat İnstitutu.
-[^6]: 26 oktyabr 2020-ci il tarixli 421 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 12-ci hissəsinin adından “və Turizm” sözləri çıxarılmışdır.
-[^7]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”na 13.1-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 14-cü hissə əlavə edilmişdir.
-[^8]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 14.1-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 14.2-14.9-cu bəndlər əlavə edilmişdir.
+[^7]: 26 oktyabr 2020-ci il tarixli 421 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 12-ci hissəsinin adından “və Turizm” sözləri çıxarılmışdır.
+[^8]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”na 13.1-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 14-cü hissə əlavə edilmişdir.
+[^9]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 14.1-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 14.2-14.9-cu bəndlər əlavə edilmişdir.
