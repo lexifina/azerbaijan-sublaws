@@ -23,7 +23,7 @@ Xidmətlər:
 yük daşımaları | nəqliyyat və ekspeditor təşkilatları | Dövlətstatkom | 35 | Mərkəzi Bank
 sərnişin daşımaları | nəqliyyat və ekspeditor təşkilatları, gömrük orqanları | Dövlətstatkom, Dövlət Gömrük Komitəsi | 35 | Mərkəzi Bank
 turizm | turizm təşkilatları, gömrük orqanları | Dövlətstatkom, Xarici Turizm Şurası, Dövlət Gömrük Komitəsi | 35 | Mərkəzi Bank
-rabitə | Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi[^2] | Dövlətstatkom | 35 | Mərkəzi Bank
+rabitə | Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi[^2] | Dövlətstatkom | 35 | Mərkəzi Bank
 xarici səfirliklərə beynəlxalq təşkilatların nümayəndəliklərinə göstərilən xidmətlər (kredit) | Xarici İşlər Nazirliyi, Bakı şəhər və digər şəhər İcra Hakimiyyətləri | Dövlətstatkom, Mərkəzi Bank | 35 | Mərkəzi Bank
 xarici ölkələrdə səfirliklərin, nümayəndəliklərin saxlanılması xərcləri (debet) | Xarici İşlər Nazirliyi və müvafiq təşkilatlar | Dövlətstatkom, Mərkəzi Bank | 35 | Mərkəzi Bank
 tikinti, təhsil, emal və s. xidmətlər | müvafiq təşkilatlar | Dövlətstatkom | 35 | Mərkəzi Bank
@@ -44,9 +44,11 @@ Tədiyə balansı |  | Mərkəzi Bank | 75 (dövrü) 90 (illik) | Əlaqədar dö
 2. 30 iyul 2009-cu il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 07, maddə 610)
 3. 13 iyun 2014-cü il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 22 iyun 2014-cü il, № 131, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, №6, maddə 747)
 4. 21 yanvar 2019-cu il tarixli 9 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 yanvar 2019-cu il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 153)
+5. 4 aprel 2022-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 aprel 2022-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 390)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 iyul 2009-cu il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərar və sərəncamlarının mətnində ismin müvafiq hallarında “Milli Bank” sözləri ismin müvafiq hallarında “Mərkəzi Bank” sözləri ilə əvəz edilmişdir.
 [^2]: 21 sentyabr 2004-cü il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasının tədiyə balansının tərtib edilməsi üçün məlumatların hazırlanması və təqdim edilməsi üzrə Proqram"ın səkkizinci abzasında "Rabitə Nazirliyi" sözləri "Rabitə və İnformasiya Texnologiyaları Nazirliyi" sözləri ilə əvəz edilmişdir.
     13 iyun 2014-cü il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının tədiyə balansının tərtib edilməsi üçün məlumatların hazırlanması və təqdim edilməsi üzrə Proqram”ın səkkizinci abzasında “İnformasiya Texnologiyaları” sözləri “Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     21 yanvar 2019-cu il tarixli 9 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının tədiyə balansının tərtib edilməsi üçün məlumatların hazırlanması və təqdim edilməsi üzrə proqram”ın səkkizinci abzasında “Məlumatların mənbələri” sütununda “Rabitə və Yüksək Texnologiyalar” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
+    4 aprel 2022-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının tədiyə balansının tərtib edilməsi üçün məlumatların hazırlanması və təqdim edilməsi üzrə proqram”ın səkkizinci abzasında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
