@@ -174,7 +174,7 @@ Hazırda işlədiyi orqanda iş stajı ______________ il _______________________
 HƏRBİ QEYDİYYAT BARƏDƏ MƏLUMAT
 Qeydiyyat qrupu _________________________________ | Hərbi qeydiyyat üzrə Səfərbərlik və Hərbi
 Qeydiyyat kateqoriyası ___________________________ | Xidmətə Çağırış üzrə Dövlət Xidmətinin
-Hərbi rütbə _____________________________________ | yerli idarə, şöbə və ya bölməsinin adı_________________
+Hərbi rütbə _____________________________________ | yerli baş idarə, idarə, şöbə və ya bölməsinin adı_________________[^6]
 Heyət __________________________________________ | Hərbi qeydiyyata alındığı tarix ______________________
 Hərbi uçot ixtisası _______________________________ | Ümumi (komanda nömrəsi) _________________________
 Hərbi xidmətə yararlıq ___________________________ | Xüsusi ____________________________________________
@@ -212,6 +212,7 @@ Verildiyi tarix | Kimə | İmza | Telefon nömrəsi | Qaytarıldığı tarix
 1. 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 noyabr 2019-cu il, № 266, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1719)
 2. 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 30 dekabr 2020-ci il, № 276, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, I kitab, maddə 1480)
 3. 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 579)
+4. 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 323)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.3.8-ci yarımbəndinə “verilməsi” sözündən sonra “, aşağı salınması və onlardan məhrum edilməsi” sözləri əlavə edilmişdir.
@@ -219,3 +220,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 2 nömrəli əlavə – “Kadrlar uçotunun şəxsi vərəqəsi”nin “Təhsiliniz” hissəsindən “ilk” sözü çıxarılmışdır.
 [^4]: 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2 nömrəli əlavəyə “Fərdi identifikasiya nömrəniz (FİN)” sözlərindən sonra yeni məzmunda sətir əlavə edilmişdir.
 [^5]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Ümumi məlumat” hissəsinin 5-ci bəndindən “ilk” sözü çıxarılmışdır.
+[^6]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Hərbi qeydiyyat barədə məlumat” hissəsinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.

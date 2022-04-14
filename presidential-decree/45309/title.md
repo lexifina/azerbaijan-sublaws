@@ -379,7 +379,7 @@ Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi
 3.1.11. “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq sağlamlıq imkanları məhdud şəxslərin pedaqoji-psixoloji reabilitasiyasının təşkili üçün tədbirlər görmək;
 3.1.12. işləyən əlilliyi olan şəxslərin səhhətinin peşə vəzifələrini yerinə yetirməsinə mane olduğu, yaxud başqa şəxslərin səhhəti və əmək təhlükəsizliyi üçün təhlükə törətdiyi hallar barədə tibbi-sosial ekspert komissiyaları tərəfindən rəy verilməsini təmin etmək;
 3.1.13. əlilliyin qarşısının alınması və əlilliyi olan şəxslərin reabilitasiyasına dair Nazirliyə təkliflər vermək;
-3.1.14. əlilliyi müəyyən edilmiş çağırışyaşlı şəxslər haqqında Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli idarə, şöbə və bölmələrinə elektron qaydada məlumat verilməsini təmin etmək;
+3.1.14. əlilliyi müəyyən edilmiş çağırışyaşlı şəxslər haqqında Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli baş idarə, idarə, şöbə və bölmələrinə elektron qaydada məlumat verilməsini təmin etmək;[^12]
 3.1.15. Agentliyin tabeliyindəki qurumlar vasitəsilə əlilliyi olan şəxsləri reabilitasiya vasitələri ilə onların yaşayış yeri üzrə təmin etmək;
 3.1.16. reabilitasiya vasitələrinin texniki normativ-hüquqi aktlara uyğunluğuna nəzarət etmək, onların tibbi-texniki sınaqlarının keçirilməsini təşkil etmək və yaxud bu məqsədlə mütəxəssisləri cəlb etmək;
 3.1.17. tabeliyindəki qurumlar tərəfindən protez-ortopedik məmulatların ayrı-ayrı növlərinin, protez ayaqqabılarının və digər reabilitasiya vasitələrinin istehsal olunmasını, protez-ortopedik məhsulların istehsalında müasir texnologiyaların tətbiqini təmin etmək;
@@ -527,7 +527,7 @@ Sosial Xidmətlər Agentliyinin Nizamnaməsi
 3.1.14. baxımsız, kimsəsiz və sosial təhlükəli vəziyyətdə olan yetkinlik yaşına çatmayanların, müəyyən yaşayış yeri olmayan 18 yaşından yuxarı şəxslərin, habelə görmə qabiliyyəti məhdudluğu olan 5–29 yaşlı şəxslərin sosial reabilitasiyasını həyata keçirmək;
 3.1.15. “Əmək veteranı” adı və vəsiqəsinin verilməsini təmin etmək;
 3.1.16. dövlət proqramları əsasında Azərbaycan Respublikasının ərazi bütövlüyünün, müstəqilliyinin və konstitusiya quruluşunun müdafiəsi ilə əlaqədar əlilliyi müəyyən edilmiş şəxslərin və şəhid ailələrinin mənzillə və ya fərdi evlərlə təmin olunması üçün tədbirlər görmək;
-3.1.16-1. dövlət icbari şəxsi sığorta vəsaiti hesabına müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxslərin və şəhid ailələrinin sosial müdafiəsi və sosial təminatı ilə bağlı işlərin maliyyələşdirilməsi məqsədilə müvafiq tədbirlər görmək;[^12]
+3.1.16-1. dövlət icbari şəxsi sığorta vəsaiti hesabına müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxslərin və şəhid ailələrinin sosial müdafiəsi və sosial təminatı ilə bağlı işlərin maliyyələşdirilməsi məqsədilə müvafiq tədbirlər görmək;[^13]
 3.1.17. xüsusi avtonəqliyyat almaq üçün tibbi göstəriş əsasında əlilliyi olan şəxslərin avtomobillə təmin edilməsi məqsədilə tədbirlər görmək;
 3.1.18. fəaliyyət istiqamətinə uyğun olaraq, sosial xidmət sahəsində dövlət sifarişlərinin bələdiyyələrə, fiziki və hüquqi şəxslərə, o cümlədən qeyri-hökumət təşkilatlarına verilməsini təşkil etmək, bu məqsədlə müsabiqələr keçirmək, müqavilələr bağlamaq və müqavilə öhdəliklərinin yerinə yetirilməsinə nəzarət etmək;
 3.1.19. yetkinlik yaşına çatmayanların baxımsızlığının profilaktikası tədbirlərini həyata keçirmək, həmin şəxslərin tərbiyəsi, saxlanılması üzrə öz vəzifələrini yerinə yetirməyən, onların davranışına mənfi təsir göstərən, yaxud onlarla qəddar rəftar edən valideynlər və ya digər qanuni nümayəndələr barəsində fərdi profilaktik işi təşkil etmək;
@@ -641,7 +641,8 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 1. 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 may 2021-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 446)
 2. 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 13 iyun 2021-ci il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 572)
 3. 21 sentyabr 2021-ci il tarixli 1447 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 sentyabr 2021-ci il, № 202, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 987)
-4. 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285)
+4. 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1403)
+5. 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 1.1-ci bəndinə “könüllü (əlavə) sosial sığorta,” sözlərindən sonra “dövlət icbari şəxsi sığorta,” sözləri əlavə edilmişdir.
@@ -655,4 +656,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^9]: 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 5.3-cü bəndinə “məcburi dövlət sosial sığorta vəsaitindən,” sözlərindən sonra “dövlət icbari şəxsi sığorta sahəsində Azərbaycan Respublikasının müvafiq qanunlarına əsasən daxil olan dövlət icbari şəxsi sığorta vəsaitindən,” sözləri əlavə edilmişdir.
 [^10]: 18 may 2021-ci il tarixli 1339 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 5.7-ci bəndinə “saxlanma xərcləri” sözlərindən sonra “və dövlət icbari şəxsi sığortası vəsaitləri” sözləri əlavə edilmişdir.
 [^11]: 12 iyun 2021-ci il tarixli 1357 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi”nin 3.1.6-cı yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
-[^12]: 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial Xidmətlər Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.1.16-1-ci yarımbənd əlavə edilmişdir.
+[^12]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin Nizamnaməsi”nin 3.1.14-cü yarımbəndinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
+[^13]: 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sosial Xidmətlər Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.1.16-1-ci yarımbənd əlavə edilmişdir.
