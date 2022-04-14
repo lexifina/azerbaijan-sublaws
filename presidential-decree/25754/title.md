@@ -10,8 +10,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 3. Müəyyən edilsin ki:
 3.1. “Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi haqqında” Azərbaycan Respublikası Qanununun 4-cü maddəsinin birinci hissəsində (birinci halda) nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 3.2. həmin Qanunun 4-cü maddəsinin birinci hissəsində (ikinci halda), 6-cı maddəsinin birinci hissəsində (ikinci halda) və 7-ci maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir;
-3.3. həmin Qanunun 6-cı maddəsinin birinci hissəsində (birinci halda) nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli idarə, şöbə və bölmələri həyata keçirirlər.
+3.3. həmin Qanunun 6-cı maddəsinin birinci hissəsində (birinci halda) nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli baş idarə, idarə, şöbə və bölmələri həyata keçirirlər.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 may 2013-cü il
 № 896
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 aprel 2022-ci il tarixli 1664 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 325)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 aprel 2022-ci il tarixli 1664 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
