@@ -11,8 +11,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 3. Müəyyən edilsin ki:
 3.1. “Hərbi vəzifə və hərbi xidmət haqqında” Azərbaycan Respublikası Qanununun 2.0.5-ci maddəsinin ikinci cümləsində və 28.6-cı maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
 3.2. həmin Qanunun 2.0.5-ci maddəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli idarə, şöbə və bölmələri həyata keçirirlər;
-3.3. həmin Qanunun 2.0.9-cu maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti və Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti həyata keçirirlər.
+3.3. həmin Qanunun 2.0.9-cu maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti və Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti həyata keçirirlər.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 fevral 2015-ci il
 № 451
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 aprel 2022-ci il tarixli 1663 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 324)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 aprel 2022-ci il tarixli 1663 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsi ləğv edilmişdir.
