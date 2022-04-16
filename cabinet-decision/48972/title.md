@@ -117,6 +117,14 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 5. | Böyük məsləhətçi | 690
 6. | Aparıcı məsləhətçi - mühasib | 606
 7. | Məsləhətçi | 462
+Azərbaycan respublikası Nazirlər Kabinetinin 2022-ci il 14 aprel tarixli 153 nömrəli Qərarı ilə təsdiq edilmişdir. 8-1 nömrəli əlavə[^1]
+Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası İşçi qrupunun işçilərinin aylıq vəzifə maaşlarının
+CƏDVƏLİ
+Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
+1. | İşçi qrupunun rəhbəri | 1530
+2. | İşçi qrupunun rəhbərin müavini | 1068
+3. | Baş məsləhətçi | 774
+4. | Böyük məsləhətçi | 690
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 14 yanvar tarixli 10 nömrəli Qərarı ilə təsdiq edilmişdir. 9 nömrəli əlavə
 Azərbaycan Respublikası Mədəniyyət Nazirliyinin Dövlət Film Fondunun işçilərinin aylıq vəzifə maaşlarının
 CƏDVƏLİ
@@ -277,3 +285,5 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 9. | Xəzinədar, katibə, kompüter operatoru | 354
 10. | Gözətçi, xidməti otaqları yığışdıran və fəhlə kateqoriyasına aid edilən digər xidmətedici heyət | 325
 Qeyd. *Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.
+
+[^1]: 14 aprel 2022-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8-1 nömrəli əlavə - “Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası İşçi qrupunun işçilərinin aylıq vəzifə maaşlarının cədvəli” təsdiq edilmişdir.
