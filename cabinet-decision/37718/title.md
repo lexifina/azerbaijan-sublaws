@@ -2,12 +2,12 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məktəbəqədər təhsil haqqında” Azərbaycan Respublikasının 2017-ci il 14 aprel tarixli 585-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 19 iyun tarixli 1471 nömrəli Fərmanının 1.1.10-cu yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə normativləri” təsdiq edilsin (əlavə olunur).
-2. Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının Təhsil Nazirliyi, həmçinin müvafiq mərkəzi və yerli icra hakimiyyəti orqanları bu qərardan irəli gələn məsələləri həll etsinlər.
+2. Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının Təhsil Nazirliyi, həmçinin müvafiq mərkəzi və yerli icra hakimiyyəti orqanları bu qərardan irəli gələn məsələləri həll etsinlər. [^1]
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 12 yanvar 2018-ci il
 № 12
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 27 yanvar tarixli 17 nömrəli Qərarı ilə təsdiq edilmişdir.
-Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə[^1]
+Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə[^2]
 NORMATİVLƏRİ
 1. Ümumi müddəalar
 1.1. Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə Normativləri (bundan sonra – Normativlər) “Məktəbəqədər təhsil haqqında” Azərbaycan Respublikası Qanununun 22.2-ci maddəsinə uyğun olaraq dövlət məktəbəqədər təhsil müəssisələrinin büdcədən maliyyələşdirilməsi üçün saxlanma xərclərinin proqnozlaşdırılması məqsədilə hazırlanmışdır.
@@ -142,9 +142,11 @@ Bu istiqamət üzrə xərc normativinə əsas vəsaitlərin əsaslı təmiri il�
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 sentyabr 2020-ci il tarixli 329 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 sentyabr 2020-ci il, № 182, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1203)
 2. 27 yanvar 2021-ci il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 yanvar 2021-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 1, maddə 100)
+3. 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 404)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 8 sentyabr 2020-ci il tarixli 329 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə normativləri”nin 2.1.2-ci yarımbəndinin ikinci abzasının birinci cümləsində “İcbari tibbi” sözləri “Tibbi” sözü ilə əvəz edilmişdir və həmin cümlədən “(bu sığorta növü tətbiq edilən ərazilərdə)” sözləri çıxarılmışdır.
+[^1]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədən “və yerli” sözləri çıxarılmışdır.
+[^2]: 8 sentyabr 2020-ci il tarixli 329 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə normativləri”nin 2.1.2-ci yarımbəndinin ikinci abzasının birinci cümləsində “İcbari tibbi” sözləri “Tibbi” sözü ilə əvəz edilmişdir və həmin cümlədən “(bu sığorta növü tətbiq edilən ərazilərdə)” sözləri çıxarılmışdır.
     27 yanvar 2021-ci il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə normativləri” yeni redaksiyada təsdiq edilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Dövlət məktəbəqədər təhsil müəssisəsini maliyyələşdirmə normativləri
