@@ -21,7 +21,7 @@ NİZAMNAMƏSİ
 1.5. Cəmiyyətin aparatı, idarə, filial və nümayəndəlikləri, həmçinin törəmə cəmiyyətləri Cəmiyyətin strukturunu təşkil edir.
 1.6. Cəmiyyətin hüquqi ünvanı: Bakı şəhəri, Ü. Hacıbəyli küçəsi 80, Hökumət evi.
 2. Cəmiyyətin hüquqi statusu
-2.1. Cəmiyyət dövlət sifarişi ilə kənd təsərrüfatı və ərzaq məhsullarının istehsalçılardan və satıcılardan mərkəzləşdirilmiş qaydada satın alınmasını və ixracını, habelə tədarük edilərək satınalan təşkilatların müraciətləri əsasında onlara təqdim edilməsini həyata keçirən, eləcə də qeyd olunan istiqamətlərdə fəaliyyətin təşkili ilə bağlı digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsidir.
+2.1. Cəmiyyət ərzaq məhsullarının dövlət sifarişi ilə bağlı alqı-satqı əməliyyatlarının “Ərzaq məhsullarının dövlət sifarişi ilə satın alınması” elektron portalı (bundan sonra – elektron portal) vasitəsilə aparılmasını, eləcə də bu sahədə fəaliyyətin təşkili üçün digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsdir.[^1]
 2.2. Cəmiyyət müstəqil balansa, sərəncamında olan dövlət əmlakına, xəzinə və bank hesablarına, Nazirliyin və öz adı əks olunmuş möhürə, müvafiq ştamplara, blanklara və loqotipə (emblemə) malikdir.
 2.3. Cəmiyyət öz öhdəlikləri üçün sərəncamında olan əmlakla cavabdehdir, əqdlər, sazişlər, müqavilələr bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək, vəzifələr daşımaq, məhkəmədə iddiaçı və ya cavabdeh qismində çıxış etmək hüququna malikdir.
 2.4. Cəmiyyətin idarə, nümayəndəlik və filiallarının yaradılması və ya ləğv edilməsi, törəmə cəmiyyətlərinin yaradılması, yenidən təşkili və ya ləğv edilməsi Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq həyata keçirilir.
@@ -32,31 +32,32 @@ NİZAMNAMƏSİ
 2.9. Cəmiyyətin aparatının və onun struktur bölmələrinin rəhbərləri Azərbaycan Respublikasının Kənd Təsərrüfatı naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
 3. Cəmiyyətin vəzifələri və hüquqları
 3.1. Cəmiyyət aşağıdakı vəzifələri yerinə yetirir:
-3.1.1. dövlət müəssisə və təşkilatları (idarələri) tərəfindən kənd təsərrüfatı və ərzaq məhsullarının (dövlət taxıl fondu üçün alınan buğda istisna olmaqla) mərkəzləşdirilmiş qaydada dövlət büdcəsinin vəsaitləri hesabına satın alınmasını təşkil edir;
-3.1.2. büdcə təşkilatlarının verdiyi sifarişlər üzrə Cəmiyyətin elektron portalında göstərilən məhsul istehsalçılarından (satıcılarından) məhsulların birbaşa satın alınmasını həyata keçirir;
+3.1.1. dövlət müəssisə və təşkilatları (idarələri) tərəfindən kənd təsərrüfatı və ərzaq məhsullarının (dövlət taxıl fondu üçün alınan buğda istisna olmaqla) mərkəzləşdirilmiş qaydada dövlət büdcəsinin vəsaitləri hesabına elektron portal vasitəsilə satın alınmasını təşkil edir; [^2]
+3.1.1-1. elektron portalın operatoru funksiyasını həyata keçirir; [^3]
+3.1.2. satın alınması nəzərdə tutulan ərzaq məhsulları, həmin məhsulların qiyməti, növü, miqdarı və satınalma şərtləri (o cümlədən, satınalma dövriliyi) barədə elanı hər il avqustun 1-dək elektron portalda yerləşdirilir;[^4]
 3.1.3. kommersiya fəaliyyəti ilə məşğul olan hüquqi və fiziki şəxslərin verdiyi sifarişlər üzrə kənd təsərrüfatı və ərzaq məhsullarının məhsul istehsalçılarından birbaşa satın alınmasını və təchizatını həyata keçirir;
 3.1.4. yerli kənd təsərrüfatı və ərzaq məhsullarının istehsalını və ixracını artırmaq məqsədilə kənd təsərrüfatı və ərzaq məhsullarının xarici ölkələrə ixracını, habelə yerli bazarda satışının təşkili və həyata keçirilməsini təmin edir, o cümlədən bütün növ satış obyektlərini təşkil və idarə edir;
 3.1.5. ölkədə istehsal olunan kənd təsərrüfatı və ərzaq məhsullarının satışı və ixrac edilməsi üzrə vasitəçilik xidmətləri göstərir;
 3.1.6. kənd təsərrüfatı və ərzaq məhsullarının istehsalını təşviq etmək məqsədilə kənd təsərrüfatı və ərzaq məhsullarının istehsalçılarına avanslar verir;
 3.1.7. kənd təsərrüfatı və ərzaq məhsullarının istehsalı, emalı, təchizatı, ixracı üzrə maarifləndirmə, informasiya və məsləhət xidmətləri göstərir;
 3.1.8. fövqəladə vəziyyət şəraitində əhalinin ərzaq məhsullarının təmin edilməsi ilə bağlı tapşırıqları icra edir;
-3.1.9. satın alınması nəzərdə tutulan kənd təsərrüfatı və ərzaq məhsullarının hər növü üzrə yerli istehsalçıların fəaliyyətinin monitorinqini aparır, monitorinqin nəticələrinə uyğun olaraq Cəmiyyətin elektron portalında yerləşdirilmiş məlumatlarda dəqiqləşdirmələr aparır və bu barədə istehsalçıya məlumat verir;
+3.1.9. elektron portalda barəsində məlumat yerləşdirilən istehsalçıların, eləcə də satıcıların fəaliyyətinin monitorinqini “Elektron kənd təsərrüfatı” informasiya sistemi və (və ya) yerində baxış vasitəsilə hər il oktyabrın 1-dək aparır və həmin monitorinqin nəticələrini elektron portala daxil edir;[^5]
 3.1.10. kənd təsərrüfatı və ərzaq məhsullarının tədarük edilməsini, fiziki və hüquqi şəxslərlə bağlanılmış müqavilə şərtlərinə uyğun olaraq saxlanılmasını və çatdırılmasını həyata keçirir;
 3.1.11. kənd təsərrüfatı və ərzaq məhsullarının tədarükü və təchizatı sahəsində normativ hüquqi aktların layihələrinin hazırlanmasında iştirak edir, onların təkmilləşdirilməsinə dair təkliflər verir;
-3.1.12. kənd təsərrüfatı və ərzaq məhsullarının mərkəzləşdirilmiş qaydada dövlət büdcəsinin vəsaiti hesabına satın alınması prosedurlarında ortaya çıxan mübahisəli məsələləri araşdırır və qanunvericiliyin tələbləri pozulduğu hallarda tədbirlər görülməsi barədə aidiyyəti üzrə təkliflər verir;
+3.1.12. satınalan təşkilatların müraciəti və (və ya) monitorinqin nəticələri əsasında satınalma və müqavilə şərtlərinə əməl etməyən ərzaq məhsulları istehsalçılarının və ya satıcılarının təkliflərinin 1 (bir) il ərzində elektron portalda yerləşdirilməsini məhdudlaşdırır, eləcə də bu sahədə yaranan münasibətləri tənzimləyən normativ hüquqi aktların tələbləri pozulduğu hallarda tədbirlərin görülməsi barədə aidiyyəti üzrə məlumat verir;[^6]
 3.1.13. Cəmiyyətin idarə, filial və nümayəndəliklərinin, törəmə cəmiyyətlərinin iqtisadi və maliyyə vəziyyətinin təhlil edilməsi, onların fəaliyyətinin səmərəliliyinin yüksəldilməsi məqsədilə tədbirlər görür;
 3.1.14. Cəmiyyətin işçilərinin sosial müdafiəsinin və əmək şəraitinin yaxşılaşdırılması, əməyin mühafizəsi tədbirlərini həyata keçirir;
 3.1.15. fəaliyyət dairəsinə aid olan sahələrlə bağlı islahatların aparılmasına dair təkliflər hazırlayır və aidiyyəti üzrə təqdim edir;
 3.1.16. dövlət proqramlarında nəzərdə tutulmuş Cəmiyyətə aid vəzifələrin yerinə yetirilməsi ilə bağlı tədbirləri həyata keçirir;
-3.1.17. kənd təsərrüfatı və ərzaq məhsullarının alınmasına dair elanın şərtlərinə uyğun gələn təklif həmin məhsullara tələbatdan az olduqda, tələbatın təklifdən artıq olan hissəsinin müvafiq qiymətlər çərçivəsində digər şəxslərdən alınması, bu mümkün olmadıqda isə idxal edilməsini, o cümlədən büdcə təşkilatlarının ərzaq məhsullarına ehtiyacının ödənilməsi məqsədilə ərzaq məhsullarının idxal edilməsini həyata keçirir;
-3.1.18. tədarük olunan ərzaq məhsullarının korlanma və məhvolmadan sığortalanmasını həyata keçirir;
+3.1.17. elektron portaldan istifadəyə görə ödənilən vəsaitin məbləğini satınalma dövründə hər bir müqavilə üzrə bir dəfə müəyyən etməklə, elektron portaldan istifadəyə görə satınalan təşkilatlarla ərzaq məhsullarının istehsalçıları və ya satıcıları arasında bağlanılmış müqavilə üzrə satılmış ərzaq məhsullarının dəyərinin 10 faizə qədərini satınalan təşkilatdan alır;[^7]
+3.1.18. tədarük olunan ərzaq məhsullarının korlanma və məhvolmadan sığortalanmasını həyata keçirir;[^8]
 3.1.19. Cəmiyyətin fəaliyyəti haqqında əhalini məlumatlandırır və bu məqsədlə Cəmiyyətin internet saytını yaradır, Cəmiyyətin malik olduğu və siyahısı qanunla müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin internet saytında yerləşdirilməsini və bu informasiyanın daim yenilənməsini təmin edir.
 3.2. Cəmiyyətin aşağıdakı hüquqları vardır:
 3.2.1. kənd təsərrüfatı və ərzaq məhsullarının istehsalını, emalını, çeşidlənməsini, qablaşdırılmasını və digər lazımi tədbirləri təşkil etmək;
 3.2.2. kənd təsərrüfatı və ərzaq məhsullarının satış şəbəkələrini yaratmaq, saxlama və logistika mərkəzlərinin və anbarların yaradılmasını dəstəkləmək;
 3.2.3. kənd təsərrüfatı və ərzaq məhsullarının istehsalı və ixracı zamanı zəruri olan beynəlxalq və yerli sertifikatların təmin edilməsi üçün tədbirlər həyata keçirmək;
 3.2.4. kənd təsərrüfatı və ərzaq məhsullarının intervensiyası tədbirlərinin həyata keçirilməsi üçün müvafiq işlər görmək;
-3.2.5. Cəmiyyətin elektron portalında yerləşdirilən istehsalçıların fəaliyyətinin monitorinqi məqsədilə və ya yerində monitorinq zamanı onlardan istehsal imkanları barədə yazılı və şifahi məlumatlar almaq;
+3.2.5. elektron portalda barəsində məlumat yerləşdirilən istehsalçı və satıcıların fəaliyyətinin monitorinqi məqsədilə “Elektron kənd təsərrüfatı” informasiya sistemindən, yerində baxış zamanı isə onlardan zəruri məlumatları əldə etmək;[^9]
 3.2.6. Cəmiyyətin əqli mülkiyyətinin Azərbaycan Respublikasının qanunlarına uyğun olaraq idarə olunmasını təmin etmək və onun barəsində sərəncam vermək;
 3.2.7. kənd təsərrüfatı və ərzaq məhsullarının tədarükü və təchizatı sahəsində qabaqcıl təcrübəni öyrənmək, bu sahədə kadr hazırlığını və beynəlxalq əməkdaşlığı həyata keçirmək;
 3.2.8. xüsusi bülletenlər və digər nəşrlər buraxmaq;
@@ -97,7 +98,7 @@ NİZAMNAMƏSİ
 6.4.7. Cəmiyyətin fəaliyyətinə dair daxili qaydaları və idarəetmə prosedurlarını, o cümlədən Cəmiyyətə işə qəbul qaydalarını təsdiq etmək;
 6.4.8. Cəmiyyətin kənar auditorunu təyin etmək və audit hesabatını qəbul etmək;
 6.4.9. Cəmiyyətin idarə, filial və nümayəndəliklərinin, habelə törəmə cəmiyyətlərinin maliyyə-təsərrüfat fəaliyyətinin auditinin keçirilməsi ilə bağlı qərar qəbul etmək;
-6.4.10. Cəmiyyətin daxili audit xidmətinin fəaliyyətinə nəzarət etmək və onun fəaliyyətinə dair hesabatlar almaq, Nazirliklə razılaşdırmaqla daxili audit xidmətinin əməkdaşlarını vəzifəyə təyin və vəzifədən azad etmək, daxili audit xidmətinin, eləcə də kənar auditorun yoxlamalarının nəticələrinə baxmaq və bu yoxlamaların yekunları ilə əlaqədar tədbirlər görmək;[^1]
+6.4.10. Cəmiyyətin daxili audit xidmətinin fəaliyyətinə nəzarət etmək və onun fəaliyyətinə dair hesabatlar almaq, Nazirliklə razılaşdırmaqla daxili audit xidmətinin əməkdaşlarını vəzifəyə təyin və vəzifədən azad etmək, daxili audit xidmətinin, eləcə də kənar auditorun yoxlamalarının nəticələrinə baxmaq və bu yoxlamaların yekunları ilə əlaqədar tədbirlər görmək;[^10]
 6.4.11. Cəmiyyətin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin 5 faiz və daha çox hissəsini təşkil edən əqdin (kənar auditorun rəyi əlavə olunmaqla) bağlanılması haqqında qərar qəbul edilməsi barədə Nazirliyə təkliflər vermək;
 6.4.12. aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin 5 faizədək hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul etmək;
 6.4.13. Cəmiyyətin Nizamnaməsində, o cümlədən nizamnamə kapitalının miqdarında dəyişiklik edilməsi ilə bağlı Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər vermək;
@@ -119,7 +120,7 @@ NİZAMNAMƏSİ
 6.9.2. bu Nizamnamə ilə müəyyən edilmiş vəzifələri yerinə yetirmək üçün İdarə Heyətinə təkliflər verir və sənədlər təqdim edir;
 6.9.3. Cəmiyyətin işçilərinə vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 6.9.4. Cəmiyyətin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan əmrlər, sərəncamlar və göstərişlər verir;
-6.9.5. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla Cəmiyyətin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;[^2]
+6.9.5. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla Cəmiyyətin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;[^11]
 6.9.6. Cəmiyyətin fəaliyyətinə dair hesabatları (illik və yarımillik) və mühasibat balansını hazırlayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə İdarə Heyətinə təqdim edir;
 6.9.7. etibarnamələr verir, banklarda hesablaşma hesabı və digər hesablar açır, hesabları və tədiyə tapşırıqlarını imzalayır;
 6.9.8. bu Nizamnamənin 6.4.11-ci və 6.4.12-ci yarımbəndlərinin tələbləri nəzərə alınmaqla əqdlər (o cümlədən xarici şirkətlərlə) bağlayır və onların yerinə yetirilməsini təmin edir;
@@ -183,7 +184,29 @@ NİZAMNAMƏSİ
 12.1. Cəmiyyətin ləğvi və yenidən təşkili Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51)
+2. 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 aprel 2022-ci il, № 80)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.4.10-cu yarımbəndinə “hesabatlar almaq,” sözlərindən sonra “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
-[^2]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.5-ci yarımbəndinə “vəzifəyə təyin” sözlərindən əvvəl “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
+[^1]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 2.1-ci bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.1. Cəmiyyət dövlət sifarişi ilə kənd təsərrüfatı və ərzaq məhsullarının istehsalçılardan və satıcılardan mərkəzləşdirilmiş qaydada satın alınmasını və ixracını, habelə tədarük edilərək satınalan təşkilatların müraciətləri əsasında onlara təqdim edilməsini həyata keçirən, eləcə də qeyd olunan istiqamətlərdə fəaliyyətin təşkili ilə bağlı digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsidir.
+[^2]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.1-ci yarımbəndə “hesabına” sözündən sonra “elektron portal vasitəsilə” sözləri əlavə edilmişdir.
+[^3]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nə yeni məzmunda 3.1.1-1-ci yarımbənd əlavə edilmişdir.
+[^4]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.2-ci bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.1.2. büdcə təşkilatlarının verdiyi sifarişlər üzrə Cəmiyyətin elektron portalında göstərilən məhsul istehsalçılarından (satıcılarından) məhsulların birbaşa satın alınmasını həyata keçirir;
+[^5]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.9-cu bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.1.9. satın alınması nəzərdə tutulan kənd təsərrüfatı və ərzaq məhsullarının hər növü üzrə yerli istehsalçıların fəaliyyətinin monitorinqini aparır, monitorinqin nəticələrinə uyğun olaraq Cəmiyyətin elektron portalında yerləşdirilmiş məlumatlarda dəqiqləşdirmələr aparır və bu barədə istehsalçıya məlumat verir;
+[^6]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.12-ci bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.1.12. kənd təsərrüfatı və ərzaq məhsullarının mərkəzləşdirilmiş qaydada dövlət büdcəsinin vəsaiti hesabına satın alınması prosedurlarında ortaya çıxan mübahisəli məsələləri araşdırır və qanunvericiliyin tələbləri pozulduğu hallarda tədbirlər görülməsi barədə aidiyyəti üzrə təkliflər verir;
+[^7]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.17-ci bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.1.17. kənd təsərrüfatı və ərzaq məhsullarının alınmasına dair elanın şərtlərinə uyğun gələn təklif həmin məhsullara tələbatdan az olduqda, tələbatın təklifdən artıq olan hissəsinin müvafiq qiymətlər çərçivəsində digər şəxslərdən alınması, bu mümkün olmadıqda isə idxal edilməsini, o cümlədən büdcə təşkilatlarının ərzaq məhsullarına ehtiyacının ödənilməsi məqsədilə ərzaq məhsullarının idxal edilməsini həyata keçirir;
+[^8]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.18-ci yarımbənd ləğv edilmişdir.
+[^9]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.2.5-ci bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.2.5. Cəmiyyətin elektron portalında yerləşdirilən istehsalçıların fəaliyyətinin monitorinqi məqsədilə və ya yerində monitorinq zamanı onlardan istehsal imkanları barədə yazılı və şifahi məlumatlar almaq;
+[^10]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.4.10-cu yarımbəndinə “hesabatlar almaq,” sözlərindən sonra “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
+[^11]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.5-ci yarımbəndinə “vəzifəyə təyin” sözlərindən əvvəl “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
