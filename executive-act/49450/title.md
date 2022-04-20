@@ -1,0 +1,12 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 14/08
+Bakı şəhəri | 08 aprel 2022-ci il
+Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 18 mart tarixli 16/08 nömrəli qərarı ilə təsdiq edilmiş “Maliyyə-kredit təşkilatlarının maliyyə-iqtisadi fəaliyyətinin əsas göstəriciləri haqqında” 2-bank №-li rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”də dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 24 dekabr tarixli 440-VIQD nömrəli Qanununun tətbiqi, “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 31 oktyabr tarixli 809 nömrəli Fərmanında dəyişiklik edilməsi və “İcmal büdcənin qeyri-neft baza kəsirinin qeyri-neft ümumi daxili məhsula nisbət göstəricisinin və dövlət borcunun ümumi daxili məhsula nisbət göstəricisinin hesablanması Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 30 dekabr tarixli 1568 nömrəli Fərmanının icrası barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 14 yanvar tarixli 46s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 18 mart tarixli 16/08 nömrəli qərarı ilə təsdiq edilmiş “Maliyyə-kredit təşkilatlarının maliyyə-iqtisadi fəaliyyətinin əsas göstəriciləri haqqında” 2-bank №-li rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “Əsas anlayışlar” bölməsinin ikinci hissəsinə “qismində” sözündən sonra “və (və ya) hüquqi şəxs yaratmadan” sözləri, “müstəqil büdcəyə” sözlərindən sonra isə “və ya pul vəsaitlərinə” sözləri əlavə edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Aparatın Milli hesablar və makroiqtisadi göstəricilər statistikası şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+4. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə edilsin.
+Sədr | Tahir Budaqov
