@@ -1,7 +1,9 @@
+body lang=AZ-LATIN link=blue vlink=blue style='tab-interval:36.0pt'>
 “Azərbaycan Respublikasının Kino Agentliyi” publik hüquqi şəxsin yaradılması haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasında kinematoqrafiya sahəsində dövlət siyasətinin həyata keçirilməsinin təkmilləşdirilməsi, Azərbaycan kinematoqrafiyasının beynəlxalq rəqabətə davamlılığının təmin edilməsi, yerli istehsal və yayım infrastrukturunun müasirləşdirilməsi məqsədilə qərara alıram:
 1. Azərbaycan Respublikası Mədəniyyət Nazirliyinin (bundan sonra – Nazirlik) tabeliyində “Azərbaycan Respublikasının Kino Agentliyi” publik hüquqi şəxs (bundan sonra – Agentlik) yaradılsın.
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 2–4-cü hissələrinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 2. Müəyyən edilsin ki:
 2.1. Agentlik Azərbaycan Respublikasında kinematoqrafiyanın inkişafının, o cümlədən yerli və müştərək kino istehsalının dəstəklənməsi, kino mədəniyyətinin təbliğinin təşkili, kinematoqrafiya müəssisələrinin və kino sənayesi iştirakçılarının fəaliyyətinin, eləcə də kinematoqrafiya sahəsində yeni informasiya-kommunikasiya texnologiyalarının və innovasiyaların tətbiqinin stimullaşdırılması, Azərbaycan kinematoqrafiyasının dünya kinematoqrafiyasına inteqrasiyası sahələrində fəaliyyət göstərən, Nazirliyin tabeliyindəki kinematoqrafiya müəssisələrini idarə edən və onların fəaliyyətinə nəzarəti həyata keçirən publik hüquqi şəxsdir;
 2.2. Agentliyin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün sədr və onun iki müavini daxil olmaqla 3 (üç) üzvdən ibarət Müşahidə Şurası yaradılır;
@@ -26,3 +28,6 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 aprel 2022-ci il
 № 1667
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191) (Bu Fərman “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
