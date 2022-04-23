@@ -13,4 +13,9 @@ Sağlamlıq imkanları məhdud şəxslərin pulsuz xüsusi təhsil almaq QAYDASI
 3. Sağlamlıq imkanları məhdud şəxslər müvafiq təhsil müəssisəsinə cəlb olunduğu vaxtdan müəyyən olunmuş təhsil müddətində pulsuz təhsil alırlar.
 4. Sağlamlıq imkanları məhdud şəxslər təlim vasitələri ilə, yemək, geyim, ayaqqabı, zəruri avadanlıq və fərdi texniki vasitələrlə dövlət tərəfindən tam təmin edilir.
 Sağlamlıq imkanları məhdud şəxslərin təhsillə, təlim vasitələri ilə, yemək, geyim, ayaqqabı, zəruri avadanlıq və fərdi texniki vasitələrlə təmin olunması üçün tələb olunan xərclərin ödənilməsi dövlət büdcəsində "Təhsil xərcləri" üzrə nəzərdə tutulmuş vəsait hesabına həyata keçirilir.
-6. Sağlamlıq imkanları məhdud şəxslərin pulsuz xüsusi təhsil alması üçün çəkilən xərclər tabelik baxımından Təhsil Nazirliyi və ya rayon (şəhər) təhsil şöbələri (idarələri) tərəfindən ödənilir.
+6. Sağlamlıq imkanları məhdud şəxslərin pulsuz xüsusi təhsil alması üçün çəkilən xərclər tabelik baxımından Təhsil Nazirliyi və ya Bakı Şəhəri üzrə Təhsil İdarəsi, regional təhsil idarələri tərəfindən ödənilir.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 412)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud şəxslərin pulsuz xüsusi təhsil almaq Qaydası”nın 6-cı hissəsində “rayon (şəhər) təhsil şöbələri (idarələri)” sözləri “Bakı Şəhəri üzrə Təhsil İdarəsi, regional təhsil idarələri” sözləri ilə əvəz edilmişdir.

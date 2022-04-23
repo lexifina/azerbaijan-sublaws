@@ -38,7 +38,7 @@ QAYDASI
 3. Sertifikatlaşdırmanın keçirilməsi
 3.1. Sertifikatlaşdırma iki mərhələdən (test və müsahibə mərhələsi) ibarət olmaqla və videoçəkiliş təmin edilməklə keçirilir.
 3.2. Sertifikatlaşdırmanın keçirilməsi yerini, vaxtını və sertifikatlaşdırmanın keçiriləcəyi ixtisasları Nazirlik müəyyən edir və altsistemdə yerləşdirir.
-3.3. Nazirliyin müvafiq yerli bölmələri altsistemdə sertifikatlaşdırmada iştirak edəcək təhsilverənlərin qeydiyyatını aparır və həmin təhsilverənlərin müəyyənləşdirilmiş vaxtda sertifikatlaşdırmada iştirakını təmin edirlər.
+3.3. Nazirliyin Bakı Şəhəri üzrə Təhsil İdarəsi, regional təhsil idarələri altsistemdə sertifikatlaşdırmada iştirak edəcək təhsilverənlərin qeydiyyatını aparır və həmin təhsilverənlərin müəyyənləşdirilmiş vaxtda sertifikatlaşdırmada iştirakını təmin edirlər.[^1]
 3.4. Qeydiyyatdan keçmiş hər bir təhsilverən üçün altsistemdə “Şəxsi kabinet” açılır və kabinetin şifrəsi təhsilverənin əlaqə vasitələrinə (mobil telefonuna və ya elektron poçt ünvanına) göndərilir. Təhsilverənlər sertifikatlaşdırma ilə bağlı məlumatları (sertifikatlaşdırmanın keçirilmə vaxtı və yeri barədə, yaddaş kitabçası və s.) “Şəxsi kabinet” vasitəsilə əldə edirlər. Sertifikatlaşdırmanın keçirilməsinə ən azı 1 (bir) ay qalmış onun vaxtı və yeri barədə bildiriş “Şəxsi kabinet”ə göndərilir. I dərəcə gözdən əlilliyi olan təhsilverənlərə bu bənddə göstərilən məlumatlar təhsil müəssisələri tərəfindən şəxsən təqdim olunur. Təhsilverən sertifikatlaşdırmaya yalnız şəxsiyyət vəsiqəsi təqdim etdikdə buraxılır.
 3.5. Sertifikatlaşdırma zamanı qadağan olunan hərəkətlərin, habelə gətirilməsi qadağan edilən əşyaların siyahısı Sertifikatlaşdırma Şurası tərəfindən təsdiq olunur və yaddaş kitabçasına daxil edilir.
 3.6. Təhsilverən sertifikatlaşdırmanın keçirilməsi ilə bağlı bu Qayda ilə müəyyən edilmiş tələbləri pozduqda, bu barədə akt tərtib edilir və həmin şəxs sertifikatlaşdırmadan kənarlaşdırılır. Təhsilverən tərəfindən bu Qaydanın tələblərinin pozulması halları sertifikatlaşdırma başa çatdıqdan sonra videomüşahidə kameralarının məlumatları əsasında aşkar edilərsə, həmin təhsilverənin sertifikatlaşdırma nəticələri Sertifikatlaşdırma Şurası tərəfindən ləğv edilir.
@@ -67,7 +67,7 @@ QAYDASI
 3.21. Sertifikatlaşdırmanın test və müsahibə mərhələsində bu Qaydanın müvafiq olaraq 3.14-cü və 3.19-cu bəndlərində göstərilən minimal balları toplamış təhsilverənlər sertifikatlaşdırmadan keçmiş hesab olunurlar.
 3.22. Sertifikatlaşdırmanın nəticələri ilə razılaşmayan təhsilverənlər məhkəməyə və (və ya) nəticənin “Şəxsi kabinet”inə göndərildiyi tarixdən 30 (otuz) iş günü müddətində inzibati qaydada Nazirliyə şikayət verə bilərlər. Nazirlik təhsilverənin şikayətinə onun iştirakı ilə “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa uyğun baxır.
 4. Sertifikatlaşdırmanın nəticələri
-4.1. Sertifikatlaşdırma Şurasının təqdim etdiyi sertifikatlaşdırmanın nəticələri barədə məlumat əsasında Nazirlik sertifikatlaşdırmadan keçən və keçməyən təhsilverənlərin siyahısını hazırlayaraq, Nazirliyin müvafiq yerli bölmələrinə və təhsil müəssisələrinə göndərir.
+4.1. Sertifikatlaşdırma Şurasının təqdim etdiyi sertifikatlaşdırmanın nəticələri barədə məlumat əsasında Nazirlik sertifikatlaşdırmadan keçən və keçməyən təhsilverənlərin siyahısını hazırlayaraq, Nazirliyin Bakı Şəhəri üzrə Təhsil İdarəsinə və regional təhsil idarələrinə və təhsil müəssisələrinə göndərir.[^2]
 4.2. Sertifikatlaşdırmadan keçmiş təhsilverənlərə bu Qaydanın əlavəsində nəzərdə tutulmuş formaya uyğun sertifikat verilir.
 4.3. Sertifikatlaşdırmadan keçmiş təhsilverənlər 5 (beş) il müddətində təhsil müəssisələrində öz ixtisasları üzrə pedaqoji fəaliyyətlə məşğul olmaq hüququ əldə edirlər. Sertifikatlaşdırmadan üçüncü dəfə keçəndən sonra təhsilverənlər təhsil müəssisələrində öz ixtisasları üzrə pedaqoji fəaliyyətlə Azərbaycan Respublikasının Əmək Məcəlləsinin 10-1-ci maddəsi ilə müəyyən edilmiş çalışmanın yaş həddinə qədər məşğul olmaq hüququ əldə edirlər.
 5. Yekun müddəalar
@@ -86,3 +86,9 @@ Təhsilverənlərin Sertifikatlaşdırılması Şurasının sədri______________
 Təhsilverənlərin Sertifikatlaşdırılması Şurasının katibi _______________
 M.Y.
 “_____” _____________ 20___ il
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 412)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ümumi təhsil müəssisələrində (ümumi təhsil üzrə təhsilverənlərə münasibətdə digər dövlət təhsil müəssisələrində) işləyən təhsilverənlərin sertifikatlaşdırma Qaydası”nın 3.3-cü bənddə “müvafiq yerli bölmələri” sözləri “Bakı Şəhəri üzrə Təhsil İdarəsi, regional təhsil idarələri” sözləri ilə əvəz edilmişdir.
+[^2]: 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ümumi təhsil müəssisələrində (ümumi təhsil üzrə təhsilverənlərə münasibətdə digər dövlət təhsil müəssisələrində) işləyən təhsilverənlərin sertifikatlaşdırma Qaydası”nın 4.1-ci bənddə “müvafiq yerli bölmələrinə” sözləri “Bakı Şəhəri üzrə Təhsil İdarəsinə və regional təhsil idarələrinə” sözləri ilə əvəz edilmişdir.

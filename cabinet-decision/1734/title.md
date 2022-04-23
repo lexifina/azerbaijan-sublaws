@@ -24,13 +24,15 @@ QAYDALARI
 13. Sağlamlıq imkanları məhdud şəxslərin inteqrasiya təlimli təhsil müəssisələrinə qəbulu qanunvericiliklə müəyyən edilmiş qaydada psixoloji-tibbi-pedaqoji komissiyanın qərarına əsasən həyata keçirilir.
 14. İnteqrasiya təlimli təhsil müəssisələrinin maddi-texniki bazasına binalar, qurğular, yeməkxanalar, yardımçı binalar, tibbi, korreksiya və reabilitasiya kabinetləri, idman qurğuları, təlimin texniki vasitələri, kitabxana fondu daxildir. Maddi-texniki baza müvafiq olaraq dövlət, bələdiyyələr və digər təsisçi (təsisçilər) tərəfindən formalaşdırılır.
 15. Xüsusi təhsil siniflərində dərslik, dərs vəsaitləri və elmi-metodik vəsaitlərin hazırlanması Təhsil Nazirliyi tərəfindən həyata keçirilir.
-16. Xüsusi təhsil almaq hüququ olan sağlamlıq imkanları məhdud şəxslər dərslik, dərs vəsaitləri, fərdi texniki vasitələrlə rayon (şəhər) təhsil şöbələri (idarələri), bələdiyyələr və digər təsisçi (təsisçilər) tərəfindən təmin olunurlar.
+16. Xüsusi təhsil almaq hüququ olan sağlamlıq imkanları məhdud şəxslər dərslik, dərs vəsaitləri, fərdi texniki vasitələrlə Bakı Şəhəri üzrə Təhsil İdarəsi, regional təhsil idarələri, bələdiyyələr və digər təsisçi (təsisçilər) tərəfindən təmin olunurlar.[^2]
 17. Xüsusi təhsil siniflərində pedaqoji və tibbi fəaliyyətə qanunvericiliklə müəyyən edilmiş tələblərə cavab verən şəxslər buraxılır.
 18. Xüsusi təhsil üçün kadrların hazırlanması orta və ali peşə-ixtisas təhsili müəssisələrində, pedaqoji işçilərin ixtisasartırma və yenidən hazırlanması müəyyən edilmiş qaydalarla həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 iyun 2021-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyun 2021-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 677)
+2. 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 412)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 iyun 2021-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnteqrasiya təlimli təhsil müəssisələrində təhsilin təşkili Qaydaları”nın 9-cu hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9. İnteqrasiya təlimli təhsil müəssisələrində tədris proqramlarını uğurla mənimsəyən şəxslər psixoloji-tibbi-pedaqoji komissiyaların qərarı ilə adekvat təhsil müəssisələrinə köçürülə bilərlər.
+[^2]: 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnteqrasiya təlimli təhsil müəssisələrində təhsilin təşkili Qaydaları”nın 16-cı hissəsində “rayon (şəhər) təhsil şöbələri (idarələri)” sözləri “Bakı Şəhəri üzrə Təhsil İdarəsi, regional təhsil idarələri” sözləri ilə əvəz edilmişdir.

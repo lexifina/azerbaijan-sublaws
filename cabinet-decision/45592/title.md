@@ -160,7 +160,12 @@ Bakı şəhəri, 29 iyul 2020-ci il
 13.1.2. tədrisin dövlət standartları və proqramları əsasında təşkili;
 13.1.3. təhsilalanların valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqları əhatə etməsi;
 13.1.4. şagirdlərin məktəbə yaşadıqları rayonun (şəhərin) icra hakimiyyətinin qərarına əsasən qəbul olunması;
-13.1.5. zəruri hallarda şagirdlərin müvafiq rayon (şəhər) təhsil şöbəsinin, yaxud polis idarəsinin təqdimatı əsasında qəbul olunması;
+13.1.5. zəruri hallarda şagirdlərin Bakı Şəhəri üzrə Təhsil İdarəsinin, müvafiq regional təhsil idarəsinin, yaxud polis idarəsinin təqdimatı əsasında qəbul olunması;[^1]
 13.1.6. şagirdlərin tam dövlət təminatında saxlanılması;
 13.1.7. ştat sayının “İnternat məktəblərinin, internat tipli liseylərin və gimnaziyaların rəhbər işçilərinin, inzibati-təsərrüfat, tədris-köməkçi və xidmətedici heyətinin nümunəvi ştatları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 23 iyun tarixli 157 nömrəli Qərarı ilə müəyyənləşdirilməsi;
 13.1.8. məktəbin fəaliyyətinin Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 5 may tarixli 176 nömrəli Qərarı ilə təsdiq edilmiş “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsi”nin tələblərinə uyğun təşkili.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 412)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ümumi təhsil müəssisələrinin növlər üzrə Meyarları”nın 13.1.5-ci yarımbəndində “müvafiq rayon (şəhər) təhsil şöbəsinin” sözləri “Bakı Şəhəri üzrə Təhsil İdarəsinin, müvafiq regional təhsil idarəsinin” sözləri ilə əvəz edilmişdir.

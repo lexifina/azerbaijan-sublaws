@@ -235,7 +235,7 @@ Ali təhsil müəssisəsinin kitabxanasının Nümunəvi Əsasnaməsi
 6.2.9. müxtəlif yaş qrupuna daxil olan oxucular üçün uyğun ədəbiyyatı və informasiya resurslarını müəyyənləşdirmək;
 6.2.10. kitabxananın resurslarından və informasiya texnologiyalarından istifadə qaydalarını oxuculara izah etmək, oxucuların tələbi əsasında lazımi informasiyanı onların elektron ünvanına göndərmək;
 6.2.11. aşağıdakı hesabatları və sənədləri hazırlayaraq, təsdiq edilməsi üçün ümumi təhsil müəssisəsinin direktoruna təqdim etmək:
-6.2.11.1. mövcud forma əsasında (şəhər, rayon təhsil idarələri, şöbələri vasitəsilə) dərslik (dərslik komplekti) fondu haqqında Azərbaycan Respublikasının Təhsil Nazirliyinə, Respublika Elmi Pedaqoji Kitabxanasına və digər təşkilatlara göndərilən illik hesabatları;
+6.2.11.1. mövcud forma əsasında (Bakı Şəhəri üzrə Təhsil İdarəsi və ya regional təhsil idarələri vasitəsilə) dərslik (dərslik komplekti) fondu haqqında Azərbaycan Respublikasının Təhsil Nazirliyinə, Respublika Elmi Pedaqoji Kitabxanasına və digər təşkilatlara göndərilən illik hesabatları;[^1]
 6.2.11.2. kitabxana haqqında əsasnamənin və kitabxanadan istifadə qaydalarının layihələrini;
 6.2.11.3. kitabxananın strukturunun və ştat cədvəlinin layihələrini;
 6.2.11.4. plan-uçot sənədlərini;
@@ -279,3 +279,8 @@ Ali təhsil müəssisəsinin kitabxanasının Nümunəvi Əsasnaməsi
 9.2. Kitabxananın direktoru (və ya kitabxanaçı) vəzifəyə təyin və vəzifədən azad olunarkən, qanunla müəyyən edilmiş qaydada kitabxananın fondunu və əmlakını akt əsasında təhvil-təslim edir.
 9.3. Kitabxananın iş rejimi mövcud əmək qanunvericiliyi və ümumi təhsil müəssisəsinin nizamnaməsi ilə müəyyənləşdirilmiş daxili nizam-intizam qaydalarına müvafiq şəkildə təmin edilir.
 9.4. Kitabxanada kitabxana işi ilə əlaqəsi olmayan tədbirlərin keçirilməsinə icazə verilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 412)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Ümumi təhsil müəssisəsinin kitabxanasının Nümunəvi Əsasnaməsi”nin 6.2.11.1-ci yarımbəndində “şəhər, rayon təhsil idarələri, şöbələri” sözləri “Bakı Şəhəri üzrə Təhsil İdarəsi və ya regional təhsil idarələri” sözləri ilə əvəz edilmişdir.
