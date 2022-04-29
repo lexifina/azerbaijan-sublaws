@@ -2,7 +2,7 @@ Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi am
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Yeni növ koronavirus (COVID-19) infeksiyası ilə mübarizə tədbirlərində iştirak edən tibb işçilərinin sosial müdafiəsinin gücləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 18 mart tarixli 1947 nömrəli Sərəncamına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi ambulator tibb məntəqələrində yeni növ koronavirus (COVID-19) infeksiyasına yoluxmuş xəstələrə ambulator-poliklinik yardım göstərən tibb işçilərinin əməkhaqlarına aylıq vəzifə (tarif) maaşının 3 misli məbləğində müddətli əlavə müəyyən edilsin.
-2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2022-ci il martın 1-dək olan müddət üçün ödənilir.[^1]
+2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2022-ci il mayın 1-dək olan müddət üçün ödənilir.[^1]
 3. Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə birlikdə bu Qərardan irəli gələn digər məsələləri həll etsinlər.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
@@ -17,6 +17,7 @@ Bakı şəhəri, 23 iyul 2020-ci il
 6. 7 oktyabr 2021-ci il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 oktyabr 2021-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1168)
 7. 29 dekabr 2021-ci il tarixli 416 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 yanvar 2022-ci il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1540)
 8. 9 mart 2022-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 mart 2022-ci il, № 53)
+9. 26 aprel 2022-ci il tarixli 172 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2022-ci il, № 89)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 noyabr 2020-ci il tarixli 461 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “oktyabrın 1-dək” sözləri “2021-ci il yanvarın 1-dək” sözləri ilə əvəz edilmişdir.
@@ -27,3 +28,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7 oktyabr 2021-ci il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “sentyabrın 1-dək” sözləri “noyabrın 1-dək” sözləri ilə əvəz edilmişdir.
     29 dekabr 2021-ci il tarixli 416 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “2021-ci il noyabrın 1-dək” sözləri “2022-ci il yanvarın 1-dək” sözləri ilə əvəz edilmişdir.
     9 mart 2022-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “yanvarın 1-dək” sözləri “martın 1-dək” sözləri ilə əvəz edilmişdir.
+    26 aprel 2022-ci il tarixli 172 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “martın 1-dək” sözləri “mayın 1-dək” sözləri ilə əvəz edilmişdir.
