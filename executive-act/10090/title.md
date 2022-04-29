@@ -310,7 +310,7 @@ Azərbaycan Respublikasının, şəhər, rayon və yerli icraedici orqanların d
 Abunəçidən telefonçunun iş yerinə qədər rabitənin keçdiyi skelet sxemini, şəhər telefon şəbəkəsinin rayonlar üzrə sxemini, xüsusi xidmətlərin telefon nömrələrini (yaddaşda saxlanmalıdır); müəssisələrin qısaldılmış və mürəkkəb adlarını; iş yerlərində mürəkkəb olmayan zədələnmələrin səbəblərini və onların aradan qaldırılması qaydalarını; öz iş yerinin bütün elementlərinin təyinatını.
 56. ŞƏHƏR TELEFON ŞƏBƏKƏSİNİN MƏLUMAT XİDMƏTİNİN TELEFONÇUSU
 5-ci dərəcə
-İşin xüsusiyyəti: Daha mürəkkəb məlumatların verilməsi (tam olmayan məlumatlar üzrə arayışlar). Məlumat xidməti telefonçusunun işinə istehsalat nəzarətinin yerinə yetirilməsi. “Servis” tipli xidmətin göstərilməsi (digər şəhərlərin telefon nömrəsi, hava haqqında uzunmüddətli məlumat, lotereya və istiqraz biletlərinin yoxlanması, təşkilatın ünvanı, muzeylərin iş günləri, saatları və s.).
+İşin xüsusiyyəti: Daha mürəkkəb məlumatların verilməsi (tam olmayan məlumatlar üzrə arayışlar). Məlumat xidməti telefonçusunun işinə istehsalat nəzarətinin yerinə yetirilməsi. “Servis” tipli xidmətin göstərilməsi (digər şəhərlərin telefon nömrəsi, hava haqqında uzunmüddətli məlumat, lotereya və istiqraz biletlərinin yoxlanması, təşkilatın ünvanı, muzeylərin iş günləri, saatları və s.).[^1]
 Bilməlidir: abunəçilərə “Servis” tipli müxtəlif xidmətlərin göstərilməsi üçün xüsusi kartotekaların doldurulması prinsiplərini. Kartotekada düzgün dəyişiklik edilməsi qaydalarını. İş yerinin bütün elementlərinin təyinatını, briqadirin və istehsalat nəzarəti telefonçusunun istehsalat funksiyasını.
 POÇT RABİTƏSİ
 1. MƏTBUAT YAYIMININ EKSPEDİTORU
@@ -672,3 +672,8 @@ QƏRARA ALIR:
 1. Azərbaycan Respublikası Rabitə Nazirliyinin təqdim etdiyi “Rabitə sahəsinə aid olan fəhlə peşələrinin və işlərin Vahid Tarif İxtisas Sorğu Kitabçası” (hissə 58) təsdiq edilsin.
 2. SSRİ Dövlət Əmək və Sosial Məsələlər Komitəsinin və ÜHİMŞ-nin 27 aprel 1984-cü il tarixli 122/8-43 nömrəli qərarı ilə təsdiq edilmiş “Rabitə üzrə fəhlə peşələri və işlərin Vahid Tarif - İxtisas Sorğu Kitabçası”nın / hissə 58 / və 20 fevral 1984-cü il tarixli 58/3-102 nömrəli qərarı ilə təsdiq edilmiş “Aylıq vəzifə maaşı təyin edilən fəhlə peşələrinin İxtisas Sorğu Kitabçası”nın “Rabitə” bölməsi Azərbaycan Respublikası ərazisində öz qüvvəsini itirmiş hesab edilsin.
 Kollegiyanın sədri Ə.Nağıyev
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+18 aprel 2022-ci il tarixli 22050000188 nömrəli Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondu Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204180188, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 aprel 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 aprel 2022-ci il tarixli 22050000188 nömrəli Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondu Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204180188, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 aprel 2022-ci il) ilə “TELEKOMMUNİKASİYA RABİTƏSİ TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “56. ŞƏHƏR TELEFON ŞƏBƏKƏSİNİN MƏLUMAT XİDMƏTİNİN TELEFONÇUSU” hissəsinin birinci abzasının üçüncü cümləsindən “lotereya və” sözləri çıxarılmışdır.
