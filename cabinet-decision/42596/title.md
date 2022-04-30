@@ -150,8 +150,7 @@ Sıra №-si | Göstərici | SG-nin xüsusi çəkisi | SG-nin proqnoz (hədəf) 
 2.8 | İxrac parametrlərinin icra göstəricisi (pul həcminə nisbətən, faizlə)
 Yekun: Fəaliyyətin səmərəlilik əmsalı
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 4 iyun tarixli 257 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
-Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə
-QAYDALARI və STANDARTLARI
+Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları
 1. Ümumi müddəalar
 1.1. Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları (bundan sonra – Qaydalar və Standartlar) “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətində səmərəliliyin artırılması ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 5 sentyabr tarixli 2300 nömrəli Sərəncamının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə hazırlanmışdır. Bu Qaydalar və Standartlar səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərin (bundan sonra – səhmdar cəmiyyət) idarə edilməsi qaydalarını və standartlarını müəyyən edir.
 1.2. Bu Qaydalar və Standartlar səhmlərinin nəzarət zərfi dövlətə məxsus olan banklarda və digər kredit təşkilatlarında, habelə sığortaçı və təkrarsığortaçılarda, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslərdə, investisiya fondlarında (idarəçilərində) və lisenziyalaşdırılan ödəniş sistemlərinin fəaliyyətini təşkil edən hüquqi şəxslərdə müvafiq sahə üçün qəbul olunmuş normativ hüquqi aktlar və normativ xarakterli aktlar, habelə Azərbaycan Respublikası Prezidentinin səhmdar cəmiyyətlərin yaradılması ilə əlaqədar müəyyən etdiyi tələblər nəzərə alınmaqla tətbiq edilir.
@@ -362,7 +361,7 @@ QAYDALARI və STANDARTLARI
 9.2. Səhmdar cəmiyyət tərəfindən korporativ sosial məsuliyyət tədbirləri kimi aşağıdakılar həyata keçirilməlidir:
 9.2.1. əməyin mühafizəsi və təhlükəsizliyinin təmin edilməsi;
 9.2.2. stabil əməkhaqqı ödənişinin təmin edilməsi;
-9.2.3. işçilərin tibbi və sosial sığortasının təmin edilməsi;
+9.2.3. işçilərin məcburi dövlət sosial sığorta, işsizlikdən sığorta, icbari tibbi sığorta və istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığortasının təmin edilməsi;[^3]
 9.2.4. işçilərin tədris və ixtisasartırma proqramlarına cəlb edilməsi;
 9.2.5. sponsor və xeyriyyəçilik fəaliyyətinin həyata keçirilməsi;
 9.2.6. ekoloji proqramlarda iştirakın təmin edilməsi;
@@ -370,7 +369,7 @@ QAYDALARI və STANDARTLARI
 9.3. Sosial öhdəliklərin icrası ilə bağlı səhmdar cəmiyyətlərlə maraqlı tərəflər arasında müqavilələr və sazişlər imzalanır.
 10. Yekun müddəalar
 10.1. Bu Qaydalar və Standartların 3-9-cu hissələrində göstərilən standartların tətbiqi ilə bağlı aşağıdakı qurumlar tərəfindən zəruri tədbirlər həyata keçirilir:
-10.1.1. banklar və digər kredit təşkilatları, sığortaçı və təkrarsığortaçılar, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər, investisiya fondları və lisenziyalaşdırılan ödəniş sistemlərinə münasibətdə – Azərbaycan Respublikasının İqtisadi Şurası; [^3]
+10.1.1. banklar və digər kredit təşkilatları, sığortaçı və təkrarsığortaçılar, qiymətli kağızlar bazarında lisenziyalaşdırılan şəxslər, investisiya fondları və lisenziyalaşdırılan ödəniş sistemlərinə münasibətdə – Azərbaycan Respublikasının İqtisadi Şurası; [^4]
 10.1.2. səhmlərinin nəzarət zərfi dövlətə məxsus olan digər səhmdar cəmiyyətlərə münasibətdə – Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli Qərarı ilə yaradılmış Komissiya.
 10.2. Səhmdar cəmiyyətlər bu Qaydalar və Standartların 3-9-cu hissələrində nəzərdə tutulan standartların icrası barədə 10.1-ci bənddə göstərilən aidiyyəti qurumlara ildə bir dəfə hesabat təqdim etməlidirlər. Hesabat növbəti ilin aprel ayının 1-dək təqdim edilir.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 4 iyun tarixli 257 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
@@ -418,7 +417,7 @@ QAYDASI
 5.3. Hüquqi şəxslərin idarəetmə orqanlarına veriləcək bonus məbləği paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan iri, orta və kiçik hüquqi şəxslərin xalis mənfəətinin müvafiq olaraq 3 faizindən, 7 faizindən və 10 faizindən yüksək olmamalıdır.
 5.4. Kollegial icra orqanının rəhbərinə və üzvlərinə və ya cəmiyyətin təkbaşçı icra orqanının rəhbərinə hesabat ili üçün ödəniləcək ümumi bonus məbləği həmin şəxsin hesabat ilində aldığı əməkhaqqının 6 aylıq məbləğindən çox olmamalıdır.
 5.5. Müşahidə Şurasının (Direktorlar Şurası) üzvlərinə hesabat ilində kollegial icra orqanının rəhbərinin və ya cəmiyyətin təkbaşçı icra orqanının rəhbərinin əməkhaqqının 6 aylıq məbləğindən çox olmamaqla sabit bonus məbləği müəyyən edilir.
-5.6. Hesabat ilinin bonus məbləği Azərbaycan Respublikasının Vergi Məcəlləsinə və “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq ayırmalar həyata keçirilməklə növbəti ilin sonunadək birdəfəlik ödənilir.
+5.6. Hesabat ilinin bonus məbləği Azərbaycan Respublikasının Vergi Məcəlləsinə, “Sosial sığorta haqqında”, “İşsizlikdən sığorta haqqında” və “Tibbi sığorta haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq müvafiq ayırmalar həyata keçirilməklə növbəti ilin sonunadək birdəfəlik ödənilir.[^5]
 5.7. “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”na əsasən fəaliyyətinin səmərəliliyinin qiymətləndirilməsi keçirilməyən, fəaliyyətinin səmərəlilik əmsalının nəticəsi qeyri-kafi hesab olunan hüquqi şəxslərin idarəetmə orqanlarının üzvlərinə bonus ödənilmir.
 5.8. Bu Qaydaya əsasən idarəetmə orqanlarının üzvlərinə hesablanan bonus məbləği borc vəsaiti və kredit hesabına ödənilə bilməz.
 6. Hesabatlılıq
@@ -426,8 +425,11 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 avqust 2021-ci il, № 179, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 967)
 2. 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 noyabr 2021-ci il, № 250, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1276)
+3. 28 aprel 2022-ci il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”na yeni məzmunda 1.3-1-ci bənd əlavə edilmişdir.
 [^2]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”nın 4.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şura” sözləri ilə, 4.2.1-ci yarımbəndində “Maliyyə Sabitliyi Şurasına” sözləri “İqtisadi Şurasına” sözləri ilə əvəz edilmişdir.
-[^3]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları”nın 10.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şurası” sözləri ilə əvəz edilmişdir.
+[^3]: 28 aprel 2022-ci il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları”nın 9.2.3-cü yarımbəndində “tibbi və sosial” sözləri “məcburi dövlət sosial sığorta, işsizlikdən sığorta, icbari tibbi sığorta və istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari” sözləri ilə əvəz edilmişdir.
+[^4]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları”nın 10.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şurası” sözləri ilə əvəz edilmişdir.
+[^5]: 28 aprel 2022-ci il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin nəticələrinə əsaslanan ödəniş sistemi əsasında hüquqi şəxslərin idarəetmə orqanlarının üzvlərinə bonus ödənişinin verilməsi Qaydası”nın 5.6-cı bəndində “və “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanununa” sözləri “, “Sosial sığorta haqqında”, “İşsizlikdən sığorta haqqında” və “Tibbi sığorta haqqında” Azərbaycan Respublikasının qanunlarına” sözləri ilə əvəz edilmişdir.
