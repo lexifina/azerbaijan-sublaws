@@ -102,17 +102,14 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 4.8.5. döşəmələr xlor tərkibli məhlulla və ya digər vasitələrdə mütəmadi olaraq dezinfeksiya edilməlidir;
 4.8.6. tamaşa otaqlarının fəaliyyəti dayandırılır.
 4.9. Yeməkxanalara (bufetlərə) dair tələblər:
-4.9.1. internat tipli ümumi təhsil müəssisələri istisna olmaqla, digər təhsil müəssisələrində yeməkxanaların (bufetlərin) fəaliyyəti dayandırılır və təhsilalanların sinif otaqlarında qidalanması tövsiyə edilir;
-4.9.2. internat tipli ümumi təhsil müəssisələrində:
-4.9.2.1. yeməkxana girişlərinə spirt tərkibli əl üçün dezinfeksiya vasitəsi qoyulur;
-4.9.2.2. yeməkxanada masa və oturacaqlar aralarında məsafə ən az 1,5 metr olmaqla düzülür;
-4.9.2.3. təhsil alanların yeməkdən əvvəl və sonra əllərinin bol su və sabunla ən azı 20 saniyə yuması üçün vasitələrlə təmin edilir;
-4.9.2.4. ümumi olan əşyalar istifadə edildikdən sonra su və yuyucu vasitə ilə yuyulur və növbəti istifadəyə qədər təmiz şəraitdə saxlanılır;
-4.9.2.5. yeməkxana əməkdaşı şəxsi gigiyena qaydalarına əməl edir, əlcək və tibbi maska taxır;
-4.9.2.6. yeməkxanada növbə yerləri döşəmə işarələri ilə ayrılır;
-4.9.2.7. yemək hazırlanmasında istifadə edilən dəzgahlar başqa məqsədlər üçün istifadə edilmir;
-4.9.3. mətbəxlərində sosial məsafənin təmin edilməsi və sanitariya-gigiyena qaydalarına əməl edilməsi mümkün olmayan internat tipli təhsil müəssisələrinin yeməyin hazırlanması dayandırılır və həmin müəssisələrə hazır yeməyin gətirilməsi təmin olunur;
-4.9.4. peşə təhsili müəssisələrində fəaliyyət göstərən yeməkxana/bufetlərin tədris məqsədləri üçün istifadəsinə icazə verilir.
+4.9.1. yeməkxana (bufet) girişlərinə spirt tərkibli əl üçün dezinfeksiya vasitəsi qoyulur;
+4.9.2. təhsil alanların yeməkdən əvvəl və sonra əllərinin bol su və sabunla yuması üçün şərait yaradılır;
+4.9.3. ümumi istifadə üçün nəzərdə tutulan əşyalar istifadə edildikdən sonra su və yuyucu vasitə ilə yuyulur, növbəti istifadəyə qədər təmiz şəraitdə saxlanılır;
+4.9.4. yeməkxana əməkdaşı şəxsi gigiyena qaydalarına əməl etməlidir;[^9]
+4.9.5. yeməkxanada növbə yerləri döşəmənin üzərində işarələrlə ayrılır;
+4.9.6. yemək hazırlanmasında istifadə edilən avadanlıq və qurğular başqa məqsədlər üçün istifadə edilmir;
+4.9.7. yeməkxanada stollar arasındakı məsafə 2 metrdən az, oturacaqların ara məsafəsi isə 1 metrdən az olmamalıdır (internat tipli və uşaqların gecələdiyi digər təhsil müəssisələri istisna olmaqla);
+4.9.8. təhsil alanların yeməkxanadan (bufetdən) növbəli (qrafik üzrə) istifadəsi təmin edilir.
 4.10. Sanitariya qovşaqlarına olan tələblər:
 4.10.1. sanitariya qovşağının döşəməsi, çanaqlar, qapı tutacaqları və digər istifadə olunan səthlər xüsusi dezinfeksiyaedici vasitələrlə hər iki saatdan bir təmizlənməli və dezinfeksiya edilməlidir;
 4.10.2. sanitariya qovşaqlarının təmizlənməsi saatlarının qeydiyyatı aparılmalıdır;
@@ -136,10 +133,10 @@ Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət gö
 4.11.12. əllərlə tez-tez təmas edilən səthlər (qapılar, dolablar, elektrik düymələri və s.) gün ərzində 2 dəfədən az olmamaq şərtilə təmizlənməlidir;
 4.11.13. yataqxanada mətbəx, camaşırxana, paltarların qurudulması və ütülənməsi otaqları, tibbi xidmət və digər inzibati-təsərrüfat otaqları müvafiq təmizlik və dezinfeksiya tədbirlərinə uyğun olaraq, aidiyyəti bölmələrdə xidmət göstərən işçi heyət tərəfindən təmizlənməli və dezinfeksiya edilməlidir.
 4.12. İdman və akt zallarına, kitabxanaya və hovuza dair tələblər:
-Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman, akt zallarından, kitabxana və hovuzdan sanitariya və gigiyena qaydalarına riayət olunmaqla və sosial məsafə gözlənilməklə, habelə istifadəçi sayı məhdudlaşdırılmaqla istifadə edilə bilər.[^9]
+Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman, akt zallarından, kitabxana və hovuzdan sanitariya və gigiyena qaydalarına riayət olunmaqla və sosial məsafə gözlənilməklə, habelə istifadəçi sayı məhdudlaşdırılmaqla istifadə edilə bilər.[^10]
 5. Xəstəlik daşıyıcıları ilə bağlı nəzarət tədbirləri
 5.1. Təhsil müəssisəsində COVID-19 virusunun şübhə olduğu hallarda ünsiyyət üçün yetərli sayda müvafiq qoruyucu geyimlərin (üz üçün sipər, baxil, tibbi əlcək, tibbi maska) olması təmin edilməlidir.
-5.2. Xəstəlik şübhəsi olan şəxs dərhal yaşadığı yerə göndərilməli (təhsil alandırsa, valideyninə və ya digər qanuni nümayəndəsinə məlumat verilməli) və 103 Təcili Tibbi Yardıma müraciət edilərək həkimlər tərəfindən laboratoriya müayinəsindən, tələb olunduğu halda COVID-19 testindən keçməli və yaşadığı yerdə özünütəcrid rejimində olmalıdır. Xəstəlik şübhəsi olan təhsil alanın valideyni və ya digər qanuni nümayəndəsi olmadığı təqdirdə, təhsil müəssisəsi onun dərhal COVID-19 testindən keçirilməsi üçün 103 Təcili Tibbi Yardıma müraciət etməlidir.[^10]
+5.2. Xəstəlik şübhəsi olan şəxs dərhal yaşadığı yerə göndərilməli (təhsil alandırsa, valideyninə və ya digər qanuni nümayəndəsinə məlumat verilməli) və 103 Təcili Tibbi Yardıma müraciət edilərək həkimlər tərəfindən laboratoriya müayinəsindən, tələb olunduğu halda COVID-19 testindən keçməli və yaşadığı yerdə özünütəcrid rejimində olmalıdır. Xəstəlik şübhəsi olan təhsil alanın valideyni və ya digər qanuni nümayəndəsi olmadığı təqdirdə, təhsil müəssisəsi onun dərhal COVID-19 testindən keçirilməsi üçün 103 Təcili Tibbi Yardıma müraciət etməlidir.[^11]
 5.3. Təhsil müəssisəsi daxilində xüsusi karantin otağı (otaqları) ayrılmalıdır.
 5.4. Xəstəlik şübhəsi olan şəxs yaşadığı yerə gedənədək (təhsil alandırsa, valideyninə və ya digər qanuni nümayəndəsinə məlumat verilənədək), izolyasiya edilməsi məqsədilə xüsusi karantin otağında yerləşdirilir.
 5.5. Xəstəlik şübhəsi olan şəxsin təhsil müəssisəsində olan digər şəxslərlə təması minimuma endirilir və onunla təmasda olan şəxslərin fərdi mühafizə vasitələrindən (tibbi maska, əlcək, üz sipəri, baxil) istifadəsi təmin edilir.
@@ -207,7 +204,8 @@ Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman, akt zall
 [^8]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nın 4.7.8-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.7.8. müəllim otağında (kafedralarda) iş masalarının ara məsafəsinin 1,5 m olmasına nəzarət edilir. Müəllimlərin (professor-müəllim heyətinin) eyni zamanda otağa (kafedraya) toplaşması məhdudlaşdırılır;
-[^9]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nda 4.12-ci bəndin ikinci abzası yeni redaksiyada verilmişdir.
+[^9]: 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”ın 4.9.4-cü yarımbəndə “etməli, əlcək və tibbi maska taxmalıdır” sözləri “etməlidir” sözü ilə əvəz edilmişdir.
+[^10]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nda 4.12-ci bəndin ikinci abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Təhsil müəssisələrində xüsusi karantin rejimi dövründə idman və akt zallarından, kitabxana və hovuzdan istifadə dayandırılır.
-[^10]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nda 5.2-ci bəndin ikinci cümləsində “etməli və tibb müəssisəsi tərəfindən təhsil alanın xəstəxanaya yerləşdirilməsi təmin edilməlidir” sözləri “etməlidir” sözü ilə əvəz edilmişdir.
+[^11]: 21 sentyabr 2021-ci il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi karantin rejimi dövründə Azərbaycan Respublikasında fəaliyyət göstərən təhsil müəssisələrində tədris və təlim-tərbiyə prosesinin təşkilinin müvəqqəti Qaydaları”nda 5.2-ci bəndin ikinci cümləsində “etməli və tibb müəssisəsi tərəfindən təhsil alanın xəstəxanaya yerləşdirilməsi təmin edilməlidir” sözləri “etməlidir” sözü ilə əvəz edilmişdir.
