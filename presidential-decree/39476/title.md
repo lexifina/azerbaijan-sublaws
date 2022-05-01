@@ -71,7 +71,7 @@ QAYDASI
 3.1. Qaz təchizatı sahəsində nəzarətin həyata keçirilməsi ilə bağlı Agentliyin aşağıdakı səlahiyyətləri vardır:
 3.1.1. qaz təchizatı sahəsində fəaliyyət göstərən dövlət müəssisələrinin hər il üzrə gəlir və xərclər smetalarının razılaşdırılmasında və onların icrasına nəzarətin həyata keçirilməsində iştirak etmək;
 3.1.2. sənaye qaz qurğusunun istismarına icazə vermək;
-3.1.3. qazdan səmərəli istifadəni, məişət qaz qurğularının etibarlı istismarını təmin etmək məqsədi ilə həmin qurğulara və qazpaylayıcı şəbəkələrə texniki baxış keçirilməsində iştirak etmək;
+3.1.3. müayinə və texniki xidmət məlumatları üzrə reyestrə daxil edilmiş məlumatlar əsasında Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada monitorinq keçirmək;[^5]
 3.1.4. qaz təchizatı sahəsində fəaliyyət göstərən müəssisələrin enerji resurslarından səmərəli istifadəsinin təmin edilməsinə, habelə energetika sahəsində fəaliyyətin ətraf mühitə mənfi təsirinin qarşısının alınması və ya azaldılması üzrə müvafiq normalara uyğun tədbirlər görülməsinə nəzarət etmək;
 3.1.5. “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş hallarda və qaydada yoxlamalar aparmaq;
 3.1.6. istehlakçıya satılan qazın keyfiyyət göstəricilərini – tərkibini, sıxlığını, rütubətliliyini, istilik yaratmaq qabiliyyətini və digər göstəricilərini laboratoriya şəraitində və ya xüsusi texniki vasitələrlə yoxlamaq;
@@ -83,14 +83,14 @@ QAYDASI
 3.2.3. qazpaylayıcı şəbəkələrdə, habelə qaz verilməsində, qurğularda, avadanlıqlarda baş vermiş hadisələrin, yaxud istismar olunan avadanlığın sıradan çıxması hallarının qarşısının alınması üçün təşkilati-texniki tədbirlərin yerinə yetirilməsi;
 3.2.4. istehlak olunan təbii qaza görə hesablaşmaların müvafiq sayğaclar vasitəsilə aparılması;
 3.2.5. qazdan səmərəli və qənaətlə istifadə olunması məqsədi ilə təşkilati-texniki tədbirlərin həyata keçirilməsi.
-3.3. Agentlik tərəfindən bu Qaydanın 3.1.2-ci yarımbəndinə uyğun olaraq texniki baxış sifarişçilərin təqdim etdiyi ərizə və aşağıdakı sənədlər əsasında həyata keçirilir:[^5]
+3.3. Agentlik tərəfindən bu Qaydanın 3.1.2-ci yarımbəndinə uyğun olaraq texniki baxış sifarişçilərin təqdim etdiyi ərizə və aşağıdakı sənədlər əsasında həyata keçirilir:[^6]
 3.3.1. qaz paylayıcısının verdiyi texniki şərt;
 3.3.2. Agentlik və qaz paylayıcısı ilə razılaşdırılmış qaz təchizatı layihəsi;
 3.3.3. tikinti-quraşdırma işlərini aparmış şəxslə sifarişçi arasında təhvil-təslim aktı;
 3.3.4. buraxılış-sazlama və rejim-sazlama işlərinin yekununa dair akt;
 3.3.5. quraşdırılmış sənaye qaz qurğularının texniki pasportları;
 3.3.6. qaz sayğacının quraşdırılması aktı;
-3.3.7. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.2.1 – 18.2.4-cü maddələrində göstərilən sənədlər.[^6]
+3.3.7. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.2.1 – 18.2.4-cü maddələrində göstərilən sənədlər.[^7]
 3.4. Agentlik tərəfindən bu Qaydanın 3.1.2-ci yarımbəndində nəzərdə tutulmuş halda texniki baxış keçirilərkən aşağıdakılar müəyyən edilir:
 3.4.1. tikinti-quraşdırma işlərinin texniki şərtlərin və qaz təchizatı layihəsinin tələblərinə uyğunluğu;
 3.4.2. tikinti-quraşdırma işlərinin tikinti norma və qaydalarına uyğunluğu.
@@ -120,5 +120,8 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 2.5-ci bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.5. Bu Qaydanın 2.4.1-ci və 2.4.2-ci yarımbəndlərində nəzərdə tutulmuş uyğunluq halları müəyyən edildiyi təqdirdə, istismara buraxılış aktı Agentliyin rəhbəri və ya onun həvalə etdiyi vəzifəli şəxs tərəfindən imzalanır və möhürlə təsdiq edilərək sifarişçiyə təqdim edilir.
-[^5]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 3.3-cü bəndinə “təqdim etdiyi” sözlərindən sonra “ərizə və” sözləri əlavə edilmişdir.
-[^6]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 3.3.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.3.7-ci yarımbənd əlavə edilmişdir.
+[^5]: 8 aprel 2022-ci il tarixli 1660 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 3.1.3-cü yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.1.3. qazdan səmərəli istifadəni, məişət qaz qurğularının etibarlı istismarını təmin etmək məqsədi ilə həmin qurğulara və qazpaylayıcı şəbəkələrə texniki baxış keçirilməsində iştirak etmək;
+[^6]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 3.3-cü bəndinə “təqdim etdiyi” sözlərindən sonra “ərizə və” sözləri əlavə edilmişdir.
+[^7]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 3.3.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.3.7-ci yarımbənd əlavə edilmişdir.
