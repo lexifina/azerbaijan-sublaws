@@ -102,9 +102,11 @@ Fəaliyyətinə icazə verilən sahələr
 25. 28 avqust 2021-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 avqust 2021-ci il, № 182, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 974)
 26. 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 sentyabr 2021-ci il, № 207, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1079)
 27. 29 oktyabr 2021-ci il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 oktyabr 2021-ci il, № 235, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1191)
-28. 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 dekabr 2021-ci il, № 270)
-29. 22 dekabr 2021-ci il tarixli 400 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 dekabr 2021-ci il, № 279)
-30. 24 fevral 2022-ci il tarixli 52 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 fevral 2022-ci il, № 43)
+28. 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 dekabr 2021-ci il, № 270, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1514)
+29. 22 dekabr 2021-ci il tarixli 400 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 dekabr 2021-ci il, № 279, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1524)
+30. 24 fevral 2022-ci il tarixli 52 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 fevral 2022-ci il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 176)
+31. 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 258)
+32. 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin mətnində “30 sentyabr saat 00:00-dək” sözləri “2 noyabr saat 06:00-dək” sözləri ilə əvəz edilmişdir.
@@ -131,6 +133,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Şəki şəhərinə və Kiş kəndinə, Lənkəran şəhərinə, Lənkəran rayonunun Şağlaküçə və Şıxəkəran kəndlərinə, Quba şəhərinə, Quba rayonunun Rustov və Zərdabi kəndlərinə, Mingəçevir şəhərinə, Ağstafa, Biləsuvar, Xaçmaz, İsmayıllı, Qax, Zaqatala, Cəlilabad, Masallı rayonlarına giriş-çıxışın dayandırılması;
 [^4]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
+    5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci, 1.1.3 - 1.1.5-ci, 1.1.11-ci, 1.1.14-cü, 1.2.2-ci və 1.2.3-cü yarımbəndləri ləğv edilmişdir.
 [^5]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.5-ci yarımbənddə “mədəni-idman” sözləri “idman” sözü ilə əvəz edilmişdir.
 [^6]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.10-cu yarımbənddən “və ictimai iaşə məkanlarının” sözləri çıxarılmışdır.
 [^7]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.14-cü yarımbənddən “və hamam” sözləri çıxarılmışdır.
