@@ -17,8 +17,8 @@ SİYAHISI[^2]
 2. “Aztelekom” Məhdud Məsuliyyətli Cəmiyyəti.
 3. “AzInTelekom” Məhdud Məsuliyyətli Cəmiyyəti.
 4. “Azərmarka” Məhdud Məsuliyyətli Cəmiyyəti.
-5. “Avtomobil Nəqliyyatı ilə Daşımaların Təşkili” Məhdud Məsuliyyətli Cəmiyyəti.
-6. “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti.[^3]
+5. “Avtomobil Nəqliyyatı ilə Daşımaların Təşkili” Məhdud Məsuliyyətli Cəmiyyəti. [^3]
+6. “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti.[^4]
 7. “Bakı Taksi Xidməti” Məhdud Məsuliyyətli Cəmiyyəti.
 8. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti.
 9. “Hərbiləşdirilmiş Mühafizə İdarəsi” Məhdud Məsuliyyətli Cəmiyyəti.
@@ -32,23 +32,7 @@ SİYAHISI[^2]
 17. “Radio-Televiziya Yayımı və Peyk Rabitəsi” İstehsalat Birliyi.
 18. “Rabitəçi” İstirahət Bazası.
 19. Yardımçı Kənd Təsərrüfatı və Xidmət İdarəsi.
-20. Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin tabeliyindəki qurumlar:
-20.1. “Nəqliyyat-Servis” Məhdud Məsuliyyətli Cəmiyyəti;
-20.2. “1 saylı Gəncə Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.3. “2 saylı Quba Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.4. “3 saylı Şirvan Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.5. “4 saylı Lənkəran Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.6. “5 saylı Yevlax Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.7. “6 saylı Şəki Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.8. “7 saylı Göyçay Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.9. “8 saylı Sumqayıt Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.10. “9 saylı Ucar Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.11. “10 saylı Şəmkir Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.12. “11 saylı Tovuz Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.13. “12 saylı Beyləqan Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.14. “13 saylı Cəlilabad Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.15. “14 saylı Şamaxı Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
-20.16. “15 saylı Mingəçevir Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti.
+20. “Azərbaycan Yerüstü Nəqliyyat Agentliyi” publik hüquqi şəxs.[^5]
 21. Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin tabeliyindəki qurumlar:
 21.1. Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi;
 21.2. Nəqliyyat və Texniki-Təminat İdarəsi.
@@ -62,8 +46,29 @@ SİYAHISI[^2]
 Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 noyabr 2021-ci il, № 250, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1276)
+2. 30 aprel 2022-ci il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 may 2022-ci il, № 93)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri ilə əvəz edilmişdir.
 [^2]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı” üzrə adında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri ilə əvəz edilmişdir.
-[^3]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 6-cı hissəsi ləğv edilmişdir.
+[^3]: 30 aprel 2022-ci il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 5-ci və 15-ci hissələri ləğv edilmişdir.
+[^4]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 6-cı hissəsi ləğv edilmişdir.
+[^5]: 30 aprel 2022-ci il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 20-ci hissə yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    20. Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin tabeliyindəki qurumlar:
+    20.1. “Nəqliyyat-Servis” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.2. “1 saylı Gəncə Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.3. “2 saylı Quba Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.4. “3 saylı Şirvan Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.5. “4 saylı Lənkəran Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.6. “5 saylı Yevlax Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.7. “6 saylı Şəki Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.8. “7 saylı Göyçay Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.9. “8 saylı Sumqayıt Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.10. “9 saylı Ucar Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.11. “10 saylı Şəmkir Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.12. “11 saylı Tovuz Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.13. “12 saylı Beyləqan Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.14. “13 saylı Cəlilabad Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.15. “14 saylı Şamaxı Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
+    20.16. “15 saylı Mingəçevir Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti.
