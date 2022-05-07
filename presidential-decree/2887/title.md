@@ -25,9 +25,9 @@ Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının no
 2.1-15. həmin Qanunun 4.1-4-cü maddəsində (üçüncü halda) “orqan (qurum)” dedikdə Azərbaycan Respublikası Prezidentinin Administrasiyası və Azərbaycan Respublikasının Daxili İşlər Nazirliyi nəzərdə tutulur.[^15]
 2.1-16. həmin Qanunun 4.1-5-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ədliyyə Nazirliyi nəzərdə tutulur.[^16]
 2.2. həmin Qanunun 5.5-ci, 17.6-1-ci, 18.65.3-1-ci (ikinci halda), 25.2-ci, 25.2.1-ci və 25.2.2-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^17]
-2.2-1. həmin Qanunun 18.76-cı maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;[^18]
+2.2-1. həmin Qanunun 7.2-ci və 18.76-cı maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;[^18]
 2.3. həmin Qanunun 4.7-ci maddəsində və 7-ci maddəsində (2-ci maddə üzrə) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;[^19]
-2.3-1. həmin Qanunun 7-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirirlər;[^20]
+2.3-1. həmin Qanunun 7.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirirlər;[^20]
 2.4. həmin Qanunun 23.1-ci, 23.2-ci, 23.3-cü (birinci və üçüncü cümlələrdə) və 23.4-cü (birinci cümlədə) maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının prezidenti və Azərbaycan Respublikasının Nazirlər Kabineti öz səlahiyyətləri daxilində həyata keçirir;[^21]
 2.5. həmin Qanunun 23.3-cü maddəsində nəzərdə tutulmuş "xüsusi razılıq verən müvafiq icra hakimiyyəti orqanları"nın siyahısı Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilir.[^22]
 2.6. həmin Qanunun 4.1-ci maddəsinin ikinci abzasında “müvafiq icra hakimiyyəti orqanı” dedikdə Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi nəzərdə tutulur.[^23]
@@ -127,12 +127,14 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     31 iyul 2019-cu il tarixli 802 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndə “5.5-ci,” sözlərindən sonra “17.6-1-ci,” sözləri əlavə edilmişdir.
     29 dekabr 2021-ci il tarixli 1536 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddən “18.65.3-1-ci (ikinci halda)” sözləri çıxarılmışdır və həmin bənddə “, 25.2.2-ci və 33-5-ci” sözləri “və 25.2.2-ci” sözləri ilə əvəz edilmişdir.
 [^18]: 29 dekabr 2021-ci il tarixli 1536 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.2-1-ci bənd əlavə edilmişdir.
+    6 may 2022-ci il tarixli 1673 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-1-ci bənddə “18.76-cı maddəsində” sözləri “7.2-ci və 18.76-cı maddələrində” sözləri ilə əvəz edilmişdir.
 [^19]: 1 may 2017-ci il tarixli 1353 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.3. həmin Qanunun 7-ci maddəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini bu Qanunun 2.0.1 - 2.0.11 maddələri üzrə Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir;
     17 oktyabr 2017-ci il tarixli 1637 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndində “2.0.1 – 2.0.11-ci maddələr” sözləri “2-ci maddə” sözləri ilə əvəz edilmişdir.
     29 dekabr 2021-ci il tarixli 1536 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddən “və 7-ci maddəsində (2-ci maddə üzrə)” sözləri çıxarılmışdır və həmin bənddə “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz edilmişdir.
 [^20]: 29 dekabr 2021-ci il tarixli 1536 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.3-1-ci bənd əlavə edilmişdir.
+    6 may 2022-ci il tarixli 1673 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-1-ci bənddə “7-ci” sözləri “7.1-ci” sözləri ilə əvəz edilmişdir.
 [^21]: 12 sentyabr 2008-ci il tarixli 826 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2-ci bəndinin beşinci abzasından “və Azərbaycan Respublikasının Nazirlər Kabineti öz səlahiyyətləri daxilində” sözləri çıxarılmışdır.
     13 yanvar 2016-cı il tarixli 721 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bənddə “maddəsində” sözü “, 23.2-ci, 23.3-cü (birinci və üçüncü cümlələrdə) və 23.4-cü (birinci cümlədə) maddələrində” sözləri ilə əvəz edilmişdir.
     9 mart 2017-ci il tarixli 1292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bənd ləğv edilmişdir.
