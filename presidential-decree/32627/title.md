@@ -23,7 +23,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.3.2. həmin Qanunun 2 nömrəli əlavəsinin 1-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növü üzrə Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti (Azərbaycan Respublikasının ərazisində xarici hüquqi şəxslər, yaxud əcnəbi və ya vətəndaşlığı olmayan şəxslər tərəfindən təsis edilmiş hüquqi şəxslərin, o cümlədən birbaşa və ya dolayı yolla xarici kapitalın iştirakı ilə yaradılmış hüquqi şəxslərin öz mühafizəsini təmin etməsi ilə bağlı) və Azərbaycan Respublikasının Daxili İşlər Nazirliyi (digər hallarda);
 2.3.3. həmin Qanunun 2 nömrəli əlavəsinin 2-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti;
 2.3.4. həmin Qanunun 2 nömrəli əlavəsinin 3-cü, 4-cü və 4-1-ci maddələrində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi həyata keçirir; [^3]
-2.3.5. həmin Qanunun 2 nömrəli əlavəsinin 5-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Milli Televiziya və Radio Şurası həyata keçirir;[^4]
+2.3.5. həmin Qanunun 2 nömrəli əlavəsinin 5-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikası Audiovizual Şurası həyata keçirir;[^4]
 2.4. həmin Qanunun 1.0.12-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;
 2.5. həmin Qanunun 6.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Naxçıvan Muxtar Respublikasının ali vəzifəli şəxsi həyata keçirir;
 2.6. həmin Qanunun 6.3.3-cü maddəsində (ikinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi və ya müvafiq olaraq, Naxçıvan Muxtar Respublikasının Vergilər Nazirliyi həyata keçirir;
@@ -39,6 +39,7 @@ Bakı şəhəri, 20 aprel 2016-cı il
 1. 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 9 dekabr 2016-cı il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 12, maddə 2064)
 2. 5 aprel 2017-ci il tarixli 1318 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 7 aprel 2017-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 4, maddə 532)
 3. 29 noyabr 2019-cu il tarixli 866 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 1 dekabr 2019-cu il, № 266, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1714)
+4. 6 may 2022-ci il tarixli 1674 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 7 may 2022-ci il, № 94)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 noyabr 2019-cu il tarixli 866 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndə “6.3.3-cü maddəsində (birinci halda),” sözlərindən sonra “6.3.3-1-ci maddəsində (birinci halda),” sözləri əlavə edilmişdir.
@@ -46,5 +47,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.4-cü yarımbənddən “həyata keçirir” sözləri çıxarılmışdır.
     5 aprel 2017-ci il tarixli 1318 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.4-cü yarımbənddə “və 4-cü” sözləri “, 4-cü və 4-1-ci” sözləri ilə əvəz edilmişdir, “Respublikasının” sözündən sonra “Nəqliyyat,” sözü əlavə edilmişdir.
 [^4]: 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.3.5-ci yarımbənd əlavə edilmişdir.
+    6 may 2022-ci il tarixli 1674 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.5-ci yarımbənddə “Milli Televiziya və Radio” sözləri “Azərbaycan Respublikası Audiovizual” sözləri ilə əvəz edilmişdir.
 [^5]: 29 noyabr 2019-cu il tarixli 866 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.6-1-ci bənd əlavə edilmişdir.
 [^6]: 5 aprel 2017-ci il tarixli 1318 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.7-ci bənd əlavə edilmişdir.
