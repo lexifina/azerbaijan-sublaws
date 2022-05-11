@@ -200,7 +200,7 @@ Cəmi | o cümlədən əhali üçün
  | Sabit genişzolaqlı internet trafiki | EB
  | İstifadə olunan beynəlxalq internet tutumu (trafik) | Mbit/s
  | Beynəlxalq internet kanalının tutumu (tezlik diapazonu) | -//-
-III bölmə. Mobil telefon abunəçilərinin sayı, abunəçi (ildə bir dəfə, ilin yekunu üzrə doldurulur) [^2]
+III bölmə. Mobil telefon abunəçilərinin sayı, abunəçi (ildə bir dəfə, ilin yekunu üzrə doldurulur)[^2]
 Sətrin nömrəsi | İqtisadi rayonlar və inzibati ərazi vahidləri | Abunəçilərin sayı
 A | B | 1
 176 | Azərbaycan Respublikası - cəmi
@@ -237,7 +237,7 @@ A | B | 1
 195 | Şamaxı rayonu
 196 | Gəncə-Daşkəsən iqtisadi rayonu
 197 | Gəncə şəhəri
-197.1 | Kəpəz rayonu
+197.1[^3] | Kəpəz rayonu
 197.2 | Nizami rayonu
 198 | Naftalan şəhəri
 199 | Daşkəsən rayonu
@@ -397,18 +397,19 @@ Müvəqqəti genişzolaqlı qoşulma istifadəçiləri (məsələn, PWLAN qaynar
 173-cü sətirdə son istifadəçinin qoşulma məntəqəsində ölçülən və genişzolaqlı stasionar abunəçilər tərəfindən təşkil edilən trafikin həcmi göstərilir. Bu, həmçinin giriş və çıxış trafikin həcmi ümumiləşdirildiyi halda ölçülməlidir. Bura irimiqyaslı trafik, məhdud çərçivədə internetə qoşulma, IPTV və kabel TV trafiki daxil edilməməlidir.
 174-cü sətirdə İnternet trafiki daşıyan beynəlxalq fiber-optik kabellərin və radio rabitə xətlərinin orta hesabla götürülən trafik yükü qeyd olunur. Burada bütün beynəlxalq internet xətləri ilə ötürülən trafik nəzərə alınmalıdır. Əgər trafik qeyri-bərabər şəkildə ötürülərsə (yəni, çıxış trafikinə nisbətən giriş trafiki nisbətən çox olarsa), o zaman orta hesabla götürülən giriş trafikinin yükü təmin edilməlidir. Müxtəlif beynəlxalq internet xətlərinin orta hesabla götürülən ümumi trafik yükü hər bir xəttin orta hesabla götürülən trafik yükünə əlavə kimi qəbul edilə bilər.
 175-ci sətirdə internet trafiki daşıyan beynəlxalq fiber-optik kabellərin ümumi buraxılma imkanı göstərilir. Beynəlxalq xətlərə malik olan trans-milli operatorların beynəlxalq internet tezlik diapazonu, o cümlədən yerli internet xidməti provayderlərinə beynəlxalq internet xidmətini icarəyə verən irimiqyaslı şirkətlərin qoşulma imkanları bura aid edilməlidir. Əgər trafik tutumunda uyğunsuzluq olarsa (yəni, çıxış trafikinə nisbətən giriş trafik həcmi çox olarsa), giriş trafik həcmi təmin edilməlidir.
-“Mobil telefon abunəçilərinin sayı” adlı üçüncü bölmədə abunəçilərin sayı əks olunur (sətir 176-263). Bu bölmə ildə bir dəfə, dördüncü rübdə doldurulur. [^3]
+“Mobil telefon abunəçilərinin sayı” adlı üçüncü bölmədə abunəçilərin sayı əks olunur (sətir 176-263). Bu bölmə ildə bir dəfə, dördüncü rübdə doldurulur. [^4]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 dekabr 2017-ci il tarixli 32/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712273218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2018-ci il)
 2. 16 noyabr 2018-ci il tarixli 39/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811163918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 noyabr 2018-ci il)
 3. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
+4. 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 dekabr 2017-ci il tarixli 32/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712273218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2018-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının “I bölmə. Rabitə xidmətlərinin dəyər ifadəsində həcmi, manat” cədvəlinin A sütunu üzrə 3-cü sətrində “Feldyeger-poçt və xüsusi” sözləri “Xüsusi” sözü ilə əvəz edilmişdir.
     27 dekabr 2017-ci il tarixli 32/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201712273218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2018-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “I bölmə. Rabitə xidmətlərinin dəyər ifadəsində həcmi” bölməsinin dördüncü hissəsində “feldyeger-poçt və xüsusi rabitə” sözləri “xüsusi poçt rabitəsi” sözləri ilə əvəz edilmişdir.
     16 noyabr 2018-ci il tarixli 39/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811163918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 noyabr 2018-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı forması” və “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
-     | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 44/09 “6” may 2013-cü il Sədr ________________ Arif Vəliyev 65 №-li forma (rabitə) rüblük
+     | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 44/09 “ 6” may 2013-cü il Sədr ________________ Arif Vəliyev 65 №-li forma (rabitə) rüblük
     R Ə S M İ S T A T İ S T İ K A H E S A B A T I
     RABİTƏ XİDMƏTLƏRİ HAQQINDA
     Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
@@ -717,7 +718,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     ___________________________________________________ _______________________________
     İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı
     “______” ______________ 201 il
-     | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 44/09 “6” may 2013-cü il Sədr ________________ Arif Vəliyev
+     | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 44/09 “ 6” may 2013-cü il Sədr ________________ Arif Vəliyev
     “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının doldurulmasına dair
     G Ö S T Ə R İ Ş
     I bölmə. Rabitə xidmətlərinin dəyər ifadəsində həcmi
@@ -883,4 +884,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
      | Kəngərli rayonu
      | Şahbuz rayonu
      | Sədərək rayonu
-[^3]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahlar” bölməsinin “Mobil telefon abunəçilərinin sayı” hissəsinin birinci cümləsində “257” rəqəmləri “263” rəqəmləri ilə əvəz edilmişdir.
+[^3]: 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının “III bölmə. Mobil telefon abunəçilərinin sayı, abunəçi (ildə bir dəfə, ilin yekunu üzrə doldurulur)” cədvəlindən 197.1-ci və 197.2-ci sətirlər çıxarılmışdır.
+[^4]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Rabitə xidmətləri haqqında” 65 №-li (rabitə) rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahlar” bölməsinin “Mobil telefon abunəçilərinin sayı” hissəsinin birinci cümləsində “257” rəqəmləri “263” rəqəmləri ilə əvəz edilmişdir.

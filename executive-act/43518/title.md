@@ -314,7 +314,7 @@ Qobustan rayonu | 19
 Şamaxı rayonu | 20
 Gəncə-Daşkəsən iqtisadi rayonu | 21
 Gəncə şəhəri | 22
-Kəpəz rayonu | 22.1
+Kəpəz rayonu[^2] | 22.1
 Nizami rayonu | 22.2
 Naftalan şəhəri | 23
 Daşkəsən rayonu | 24
@@ -423,11 +423,12 @@ Bu bölmədə peşə təhsili müəssisələrinin maddi-texniki bazası və təl
 Əgər 10-cu, 11-ci, 14-cü, 15-ci, 17-ci, 18-ci və 19-cu sətirlərdəki göstəricilər mövcuddursa “1”, əks halda “0” rəqəmi qeyd olunur.
 XI bölmə. Yataqxana ilə təminat
 1-ci və 2-ci sütunlar üzrə sətirlərdə müvafiq olaraq yаtаqхаnаyа еhtiyаcı оlаn tələbələrin sаyı və onlardan yataqxanalarda yaşayanlar haqqında məlumat göstərilir. 1-ci sütunun hər bir sətri üzrə tələbələrin cəmi sayı, 2-ci sütunun hər bir sətri üzrə isə onlardan ailəli olanların sayı qeyd olunur.
-XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü[^2]
+XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü[^3]
 1-16-cı sütunlar üzrə sətirlərdə hesabat ilində peşə təhsili müəssisələrinə qəbul olunan tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü haqqında məlumatlar göstərilir. 1-ci sütunun hər bir sətri üzrə məlumatlar 3-cü, 7-ci, 11-ci, 13-cü və 15-ci sütunlar üzrə müvafiq sətirlərin məlumatlarının, 2-ci sütunun hər bir sətri üzrə məlumatlar isə 4-cü, 8-ci, 12-ci, 14-cü və 16-cı sütunlar üzrə müvafiq sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 17-ci və 18-ci sütunlar üzrə sətirlərdə hesabat ilinin sonuna peşə təhsili müəssisələrində təhsil alan tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü haqqında məlumatlar göstərilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
+2. 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının XII bölməsi yeni redaksiyada verilmişdir.
@@ -547,4 +548,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Kəngərli rayonu | 95
     Şahbuz rayonu | 96
     Sədərək rayonu | 97
-[^2]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü” bölməsinin adında, birinci hissəsinin birinci cümləsində və ikinci hissəsində “rayon və şəhərlər” sözləri “iqtisadi rayonlar və inzibati ərazi vahidləri” sözləri ilə əvəz edilmişdir.
+[^2]: 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının “XII bölmə. Tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü, nəfər” cədvəlindən 22.1-ci və 22.2-ci sətirlər çıxarılmışdır.
+[^3]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Peşə təhsili müəssisələrinin fəaliyyəti haqqında” 1-peşə təhsili №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “XII bölmə. Tələbələrin rayon və şəhərlər üzrə bölgüsü” bölməsinin adında, birinci hissəsinin birinci cümləsində və ikinci hissəsində “rayon və şəhərlər” sözləri “iqtisadi rayonlar və inzibati ərazi vahidləri” sözləri ilə əvəz edilmişdir.
