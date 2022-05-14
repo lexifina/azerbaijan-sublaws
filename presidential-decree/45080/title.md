@@ -16,7 +16,7 @@ Bakı şəhəri, 1 iyun 2020-ci il
 ƏSASNAMƏ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə “Elektron məhkəmə” informasiya sisteminin (bundan sonra – İnformasiya sistemi) formalaşdırılmasının, aparılmasının, digər qurumların informasiya sistemləri və ehtiyatları ilə Elektron Hökumət İnformasiya Sistemi (bundan sonra – EHİS) vasitəsilə inteqrasiyasının, habelə İnformasiya sistemi ilə bağlı mühafizə tədbirlərinin təmin edilməsinin hüquqi, təşkilati və texnoloji əsaslarını müəyyən edir.
-1.2. İnformasiya sistemi Azərbaycan Respublikasının Mülki Məcəlləsi, Azərbaycan Respublikasının Mülki Prosessual Məcəlləsi, “Fərdi məlumatlar haqqında”, “Məhkəmələr və hakimlər haqqında”, “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının qanunları, Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” (bundan sonra – Qaydalar) və digər normativ hüquqi aktlar əsasında fəaliyyət göstərir.
+1.2. İnformasiya sistemi Azərbaycan Respublikasının Mülki Məcəlləsi, Azərbaycan Respublikasının Mülki Prosessual Məcəlləsi, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsi, “Fərdi məlumatlar haqqında”, “Məhkəmələr və hakimlər haqqında”, “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının qanunları, Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” (bundan sonra – Qaydalar) və digər normativ hüquqi aktlar əsasında fəaliyyət göstərir.[^1]
 1.3. İnformasiya sisteminin tətbiqi insan və vətəndaşların hüquq və azadlıqlarının səmərəli müdafiəsinə, məhkəməyə müraciət imkanlarının genişlənməsinə, ədalət mühakiməsinin həyata keçirilməsinin səmərəliliyinin və şəffaflığının artırılmasına, süründürməçilik və sui-istifadə hallarının qarşısının alınmasına, aşkarlığın və operativliyin təmin edilməsinə, məhkəmə qərarlarının icrasına nəzarətin effektivliyinin artırılmasına, elektron kargüzarlığın və elektron sənəd dövriyyəsinin təmin olunmasına xidmət edir.
 1.4. İnformasiya sisteminin saxlanması, fəaliyyəti və inkişaf etdirilməsi üçün zəruri xərclər dövlət büdcəsindən ayrılan və Azərbaycan Respublikası Ədliyyə Nazirliyinin hesabına daxil olan vəsait, habelə qanunvericilikdə nəzərdə tutulmuş digər mənbələr hesabına maliyyələşdirilir.
 1.5. İnformasiya sisteminin istifadəçiləri iştirakçısı olduqları məhkəmə işləri barədə məlumatları, İnformasiya sisteminin iştirakçıları isə xidməti vəzifələrinin icrası ilə bağlı məlumatları İnformasiya sistemindən ödənişsiz əldə edirlər.
@@ -85,12 +85,12 @@ Bakı şəhəri, 1 iyun 2020-ci il
 6.1.9. məhkəmə prosesində iştirak edən şəxslərin zəruri məlumatlarının real vaxt rejimində yoxlanılması və İnformasiya sistemində olduqda, şəxsdən tələb edilməməsi;
 6.1.10. məhkəmə icraatı zamanı tələb olunan məlumatların bu Əsasnamənin 11-ci hissəsində göstərilən qaydada elektron əldə edilməsi;
 6.1.11. İnformasiya sisteminin iştirakçıları və istifadəçiləri tərəfindən ərizə, şikayət və digər sənədlərin elektron formada tərtib edilməsi, göndərilməsi, qəbulu, sənədlərin elektron qeydiyyatı və elektron dövriyyəsi;
-6.1.12. mülki işlər və kommersiya mübahisələrinə dair işlər üzrə icraatın elektron qaydada aparılması;
+6.1.12. mülki işlər və kommersiya mübahisələrinə dair işlər, habelə məhkəmələrin icraatında olan cinayət işləri və cinayət təqibi ilə bağlı digər materiallar üzrə icraatın elektron qaydada aparılması; [^2]
 6.1.13. məhkəməyə daxil olan işlərin hakimlər arasında təsadüfi və avtomatik şəkildə elektron qaydada bölüşdürülməsi;
 6.1.14. məhkəmədə işlərə baxılma vaxtlarına və tarixlərinə dair avtomatlaşdırılmış qaydada elektron cədvəlin tərtibi;
 6.1.15. məhkəmə prosesində iştirak edən şəxslərə məlumatların elektron qaydada (elektron kabinet, elektron poçt və SMS məlumatlandırma) çatdırılması;
 6.1.16. məhkəmə iclasının audio və video texniki vasitələrdən istifadə etməklə qeydə alınması və onları real vaxt rejimində müşahidə etmək imkanının yaradılması;
-6.1.17. mülki və kommersiya mübahisələrinə dair işlər üzrə proses iştirakçılarının iclasa gəlmədən texniki vasitələrdən istifadə yolu ilə iclasda iştirak etmələrinə imkan yaradılması;
+6.1.17. mülki və kommersiya mübahisələrinə dair işlər, habelə məhkəmələrin icraatında olan cinayət işləri və cinayət təqibi ilə bağlı digər materiallar üzrə proses iştirakçılarının iclasa gəlmədən texniki vasitələrdən istifadə yolu ilə iclasda iştirak etmələrinə imkan yaradılması;
 6.1.18. məhkəmə işləri üzrə prosessual müddətlərə riayət olunmasına nəzarət edilməsi və müddətlərin bitməsi ilə bağlı xəbərdaredici funksiyaların olması;
 6.1.19. qəbul edilən məhkəmə qərarlarının icraya yönəldilməsi və icra prosesinin izlənilməsi;
 6.1.20. İnformasiya sistemində proses iştirakçısının iştirak etdiyi iş üzrə prosesin gedişi, çıxarılan qərarlar, onlardan verilən şikayət və ya protestlər barədə məlumat almağa imkan yaradan elektron kabinetin təşkili;
@@ -167,7 +167,7 @@ Bakı şəhəri, 1 iyun 2020-ci il
 9.2.5. iş yerini dəyişdikdə və ya işdən çıxdıqda, İnformasiya sistemindən istifadənin dayandırılması barədə məhkəmə sədri və ya məhkəmə aparatının rəhbəri vasitəsilə sahibə məlumat vermək;
 9.2.6. məlumatların mühafizəsini təmin edən avadanlıq və proqram vasitələrinə müdaxilə etməmək;
 9.2.7. İnformasiya sisteminin fəaliyyətini ləngidən, ona zərər vuran və ya onun fəaliyyətinin dayanmasına səbəb ola bilən hərəkətlərə yol verməmək;
-9.2.8. İnformasiya sisteminin fəaliyyətinin texniki səbəblərdən dayandığı hallar istisna olmaqla, mülki işlər və kommersiya mübahisələri üzrə məhkəmə sənədlərini İnformasiya sistemi vasitəsilə tərtib etmək;
+9.2.8. İnformasiya sisteminin fəaliyyətinin texniki səbəblərdən dayandığı hallar istisna olmaqla, mülki işlər və kommersiya mübahisələri üzrə məhkəmə sənədlərini İnformasiya sistemi vasitəsilə tərtib etmək; [^3]
 9.2.9. İnformasiya sisteminə giriş imkanı verən avtomatlaşdırılmış işçi stansiyanı və İnformasiya sistemindən əldə olunan qanunla qorunan məlumatları özündə əks etdirən kağız daşıyıcıları nəzarətdən kənar qoymamaq;
 9.2.10. İnformasiya sistemindən istifadə zamanı kompüterin monitorunda əks olunan məlumatları kənar şəxslərin oxumasına imkan verməmək, eləcə də internet şəbəkəsi vasitəsilə yayımlamamaq;
 9.2.11. İnformasiya sisteminə daxil olmağa imkan verən elektron imza vasitələrinin konfidensiallığını (məxfiliyini) pozmamaq;
@@ -238,4 +238,12 @@ Bakı şəhəri, 1 iyun 2020-ci il
 13.5. Sahib istifadəçinin İnformasiya sistemindəki məlumatlarına (elektron kabinetə) giriş hüquqlarını aşağıdakı hallarda məhdudlaşdıra bilər:
 13.5.1. İnformasiya sisteminə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 13.5.2. bu Əsasnamədə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
-13.6. Məhkəmə və proses iştirakçıları tərəfindən ərizə, şikayət və digər sənədlərin elektron formada tərtib edilməsi, göndərilməsi, qəbulu, sənədlərin elektron qeydiyyatı və elektron dövriyyəsi Azərbaycan Respublikası Mülki Prosessual Məcəlləsinin 10-1.2-ci maddəsində nəzərdə tutulan “Elektron məhkəmə” informasiya sistemindən istifadə qaydalarına uyğun olaraq həyata keçirilir.
+13.6. Məhkəmə və proses iştirakçıları tərəfindən ərizə, şikayət və digər sənədlərin elektron formada tərtib edilməsi, göndərilməsi, qəbulu, sənədlərin elektron qeydiyyatı və elektron dövriyyəsi Azərbaycan Respublikası Mülki Prosessual Məcəlləsinin 10-1.2-ci və Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 51-1.2-ci maddələrində nəzərdə tutulan “Elektron məhkəmə” informasiya sistemindən istifadə qaydalarına uyğun olaraq həyata keçirilir. [^4]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 may 2022-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 444)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 1.2-ci bəndinə “Mülki Prosessual Məcəlləsi,” sözlərindən sonra “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsi,” sözləri əlavə edilmişdir.
+[^2]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 6.1.12-ci və 6.1.17-ci yarımbəndlərinə “mübahisələrinə dair işlər” sözlərindən sonra “, habelə məhkəmələrin icraatında olan cinayət işləri və cinayət təqibi ilə bağlı digər materiallar” sözləri əlavə edilmişdir.
+[^3]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 9.2.8-ci yarımbəndindən “mülki işlər və kommersiya mübahisələri üzrə” sözləri çıxarılmışdır.
+[^4]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 13.6-cı bəndində “10-1.2-ci maddəsində” sözləri “10-1.2-ci və Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 51-1.2-ci maddələrində” sözləri ilə əvəz edilmişdir.
