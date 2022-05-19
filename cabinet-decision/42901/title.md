@@ -15,7 +15,7 @@ NİZAMNAMƏSİ
 1.3. Mərkəz öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.4. Mərkəz öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları, beynəlxalq və qeyri-hökumət təşkilatları, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.5. Mərkəz ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. Mərkəz bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
-1.6. Mərkəzin müstəqil balansı, əmlakı, xəzinə və bank hesabları, öz adı həkk olunmuş möhürü, müvafiq ştampları , blankları və loqotipi (emblemi) vardır.
+1.6. Mərkəzin müstəqil balansı, əmlakı, xəzinə və bank hesabları, öz adı və “Azərbaycan Respublikasının Dövlət Gerbindən istifadə qaydaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, həmçinin Azərbaycan Respublikası Dövlət Gerbinin təsviri həkk olunmuş möhürü, müvafiq ştampları , blankları və loqotipi (emblemi) vardır.[^1]
 1.7. Qanuna uyğun olaraq Mərkəzin əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək hüququ, həmçinin vəzifələri vardır, o, məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
 1.8. Mərkəz Bakı şəhərində yerləşir.
 2. Mərkəzin fəaliyyətinin məqsədi və istiqamətləri
@@ -119,8 +119,8 @@ NİZAMNAMƏSİ
 5.6.16. İdarə Heyəti üzvlərinin müraciətlərinə baxmaq və qərar qəbul etmək;
 5.6.17. bu Nizamnamənin 3.0.1-ci yarımbəndində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görmək;
 5.6.18. İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən məsələlər barədə qərar vermək.
-5.7. İdarə Heyətinin iclası ayda bir dəfədən az olmayaraq çağırılır. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında, hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir.
-5.8. İdarə Heyətinin üzvlərinə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.
+5.7. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında, hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.[^2]
+5.8. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.[^3]
 5.9. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ çıxarıldıqda, həmin üzv bununla bağlı ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir.
 5.10. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.
 5.11. İdarə Heyətinin sədri:
@@ -130,7 +130,7 @@ NİZAMNAMƏSİ
 5.11.4. öz təşəbbüsü ilə, habelə İdarə Heyətinin hər hansı bir üzvünün xahişi əsasında digər şəxsləri İdarə Heyətinin iclasında iştirak etməyə dəvət edir;
 5.11.5. Mərkəzin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 5.11.6. Mərkəzin fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
-5.11.7. Mərkəzin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;
+5.11.7. Özünün və Mərkəzin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir; [^4]
 5.11.8. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 5.11.9. Mərkəzin işçilərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə qərarlar qəbul edir;
 5.11.10. qoruqların rəhbərlərinin vəzifəyə təyin və vəzifədən azad edilməsi ilə bağlı Agentliyə təqdimat verir;
@@ -164,3 +164,14 @@ NİZAMNAMƏSİ
 8.5. Agentlik Mərkəzin fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir, kənar auditorun yoxlamalarının və digər yoxlamaların nəticələrinə dair tədbirlər görür.
 9. Mərkəzin ləğvi və yenidən təşkili
 9.1. Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 1.6-cı bəndə “adı” sözündən sonra “və “Azərbaycan Respublikasının Dövlət Gerbindən istifadə qaydaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, həmçinin Azərbaycan Respublikası Dövlət Gerbinin təsviri” sözləri əlavə edilmişdir.
+[^2]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.7-ci bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    İdarə Heyətinin iclası ayda bir dəfədən az olmayaraq çağırılır.
+    Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir.
+[^3]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.8-ci bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
+[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.11.7-ci yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilmişdir.

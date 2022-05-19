@@ -97,8 +97,8 @@ NİZAMNAMƏSİ
 4.4.17. Fondun inkişaf istiqamətlərinin, strateji məqsəd və planlarının, habelə büdcəsinin icrasına nəzarət etmək;
 4.4.18. bu Nizamnamənin 3.1.10-cu yarımbəndində nəzərdə tutulan vəsaitdən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
 4.4.19. İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar vermək.
-4.5. İdarə Heyətinin iclasları ayda bir dəfədən az olmayaraq keçirilir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları İdarə Heyəti üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasları müvafiq qaydada protokollaşdırılır. İdarə Heyətinin iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən İdarə Heyətinin digər üzvünün) səsi həlledici hesab edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir.
-4.6. İdarə Heyətinin üzvlərinə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. İclasın gündəliyinə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.
+4.5. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları İdarə Heyəti üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasları müvafiq qaydada protokollaşdırılır. İdarə Heyətinin iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir.[^1]
+4.6. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. İclasın gündəliyinə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz. [^2]
 4.7. İdarə Heyətinin sədri:
 4.7.1. Fondun cari fəaliyyətinə rəhbərliyi həyata keçirir və onu təmsil edir;
 4.7.2. Fondun fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
@@ -106,7 +106,7 @@ NİZAMNAMƏSİ
 4.7.4. İdarə Heyətinin fəaliyyətini təşkil edir, iclaslarının gündəliyini müəyyənləşdirir və iclaslara sədrlik edir;
 4.7.5. öz təşəbbüsü ilə və ya İdarə Heyətinin digər üzvünün təşəbbüsü ilə İdarə Heyətinin iclaslarını çağırır;
 4.7.6. öz təşəbbüsü ilə, həmçinin İdarə Heyətinin hər hansı digər üzvünün təklifi əsasında digər şəxsləri İdarə Heyətinin iclasında iştirak etməyə dəvət edir;
-4.7.7. Fondun vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;
+4.7.7. Özünün və Fondun struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^3]
 4.7.8. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində Fondun Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;
 4.7.9. Fondun işçilərinin əməkhaqlarının, əməkhaqlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 4.7.10. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla, Fondun, o cümlədən onun idarə, filial və nümayəndəliklərinin, təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi barədə qərarlar qəbul edir;
@@ -117,7 +117,7 @@ NİZAMNAMƏSİ
 4.7.15. Fondda kargüzarlıq və arxiv işinin aparılmasını təmin edir;
 4.7.16. Fondda müraciətlərə baxılmanı və vətəndaşların qəbulunu təmin edir.
 4.8. İdarə Heyətinin sədri Fonda həvalə olunmuş vəzifələrin yerinə yetirilməsi və hüquqların həyata keçirilməsi üçün cavabdehdir.
-4.9. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi digər şəxs icra edir.
+4.9. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavini icra edir.[^4]
 4.10. İdarə Heyətinin üzvləri:
 4.10.1. İdarə Heyətinin səlahiyyətlərinə aid məsələlərin həllində iştirak edirlər;
 4.10.2. İdarə Heyətinin iclasının gündəliyi ilə və baxılması nəzərdə tutulan materiallarla əvvəlcədən tanış olurlar;
@@ -143,3 +143,14 @@ NİZAMNAMƏSİ
 7.4. Fond öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Fondun ləğvi və yenidən təşkili
 8.1. Fondun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.5-ci bəndin birinci və altıncı cümlələri yeni verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    İdarə Heyətinin iclasları ayda bir dəfədən az olmayaraq keçirilir.
+    Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən İdarə Heyətinin digər üzvünün) səsi həlledici hesab edilir.
+[^2]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.6-cı bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
+[^3]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.7.7-ci yarımbənddə “Fondun” sözü “Özünün və Fondun struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.9-cu bənddə “İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi digər şəxs” sözləri “İdarə Heyəti sədrinin müavini” sözləri ilə əvəz edilmişdir.

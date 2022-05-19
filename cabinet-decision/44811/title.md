@@ -90,9 +90,9 @@ NİZAMNAMƏSİ
 4.5.15. bu Nizamnamənin 3.1.1-ci və 3.2.1-ci yarımbəndlərində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görmək;
 4.5.16. Observatoriyanın Aparatının, idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin əməkhaqqı fondunun və işçilərin əməkhaqlarının (o cümlədən əməkhaqqına əlavələrin, mükafatların və digər ödənişlərin) təsdiq edilməsi üçün Nazirliyə təkliflər vermək;
 4.5.17. İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar vermək.
-4.6. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi şəxs icra edir.
-4.7. İdarə Heyətinin iclası ayda azı 1 (bir) dəfə çağırılır. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir.
-4.8. İdarə Heyətinin üzvlərinə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.
+4.6. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavinlərindən biri icra edir.[^1]
+4.7. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir. [^2]
+4.8. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. [^3]
 4.9. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ çıxarıldıqda, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir.
 4.10. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla qərar qəbul edilə bilməz.
 4.11. İdarə Heyətinin sədri:
@@ -104,7 +104,7 @@ NİZAMNAMƏSİ
 4.11.6. öz təşəbbüsü ilə, habelə İdarə Heyətinin hər hansı bir üzvünün xahişi əsasında digər şəxsləri İdarə Heyətinin iclasında iştirak etməyə dəvət edir;
 4.11.7. Observatoriyanın fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.11.8. Observatoriyanın fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
-4.11.9. Observatoriyanın vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;
+4.11.9. Özünün və Observatoriyanın struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^4]
 4.11.10. Observatoriyanın işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 4.11.11. Observatoriyanın, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə qərarlar qəbul edir;
 4.11.12. Observatoriyanın əmlakından bu Nizamnamədə nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
@@ -140,3 +140,14 @@ NİZAMNAMƏSİ
 Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın
 STRUKTURU
 1. “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriya”nın Aparatı.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.6-cı bənddə “İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi şəxs” sözləri “İdarə Heyəti sədrinin müavinlərindən biri” sözləri ilə əvəz edilmişdir.
+[^2]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.7-ci bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    İdarə Heyətinin iclası ayda azı 1 (bir) dəfə çağırılır.
+    Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir.
+[^3]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.8-ci bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
+[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.11.9-cu yarımbənddə “Observatoriyanın” sözü “Özünün və Observatoriyanın struktur bölmələrinin” sözləri ilə əvəz edilmişdir.

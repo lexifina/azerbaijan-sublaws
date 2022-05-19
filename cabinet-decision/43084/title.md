@@ -73,14 +73,14 @@ NİZAMNAMƏSİ
 4.8.13. Şura üzvləri və Mərkəzin direktoru tərəfindən qaldırılan məsələlərə baxır və qərar qəbul edir;
 4.8.14. Mərkəzin fəaliyyətinə dair illik hesabatı dinləyir;
 4.8.15. Azərbaycan Respublikası Nazirlər Kabinetinin razılığı ilə Mərkəzin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Mərkəzin aktivlərinin 5 (beş) faizini və daha çox hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul edir.
-4.9. Şuranın iclasları rübdə bir dəfədən az olmamaqla çağırılır. Şuranın iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya Mərkəzin direktoru çıxış edir. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasları müvafiq qaydada protokollaşdırılır. Şuranın iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslərin sayı bərabər olduqda, Şura sədrinin (və ya onu əvəz edən Şuranın digər üzvünün) səsi həlledici hesab edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Şuranın iclaslarında Mərkəzin direktoru, o, üzrlü səbəbdən olmadıqda, direktor müavini iştirak edir.
-4.10. Şuranın üzvlərinə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə Şuranın hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.
+4.9. Şuranın sədri rübdə bir dəfədən az olmayaraq Şuranın iclaslarını çağırır və iclaslara sədrlik edir. Şuranın iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya Mərkəzin direktoru çıxış edir. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasları müvafiq qaydada protokollaşdırılır. Şuranın iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Şuranın iclaslarında Mərkəzin direktoru, o, üzrlü səbəbdən olmadıqda, direktor müavini iştirak edir.[^1]
+4.10. Şuranın üzvlərinə, habelə Mərkəzin direktoruna və Şuranın iclaslarına dəvət olunan şəxslərə Şuranın iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə Şuranın hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.[^2]
 4.11. Şuranın sədri:
-4.11.1. Şuranın işini təşkil edir və onun fəaliyyətinə rəhbərlik edir;
+4.11.1. Şuranın işini təşkil edir və onun fəaliyyətinə rəhbərlik edir, habelə özünün və Mərkəzin direktorunun qanunvericiliyə zidd olan qərarlarını ləğv edir;[^3]
 4.11.2. Şuranın iclaslarının gündəliyini müəyyənləşdirir, iclasları çağırır və iclaslara sədrlik edir;
 4.11.3. öz təşəbbüsü ilə, həmçinin Şuranın hər hansı bir üzvünün və ya Mərkəzin direktorunun təklifi əsasında digər şəxsləri və ekspertləri Şuranın iclasında iştirak etməyə dəvət edir;
 4.11.4. Şuranın fəaliyyətinin təşkili ilə bağlı digər tədbirlər görür.
-4.12. Şuranın sədri müvəqqəti olmadıqda, onun səlahiyyətlərini Şuranın üzvləri arasından sədrin müəyyən etdiyi digər şəxs icra edir.
+4.12. Şuranın sədri müvəqqəti olmadıqda, onun səlahiyyətlərini müvafiq əmrlə Şuranın üzvləri arasından sədrin müəyyən etdiyi digər şəxs icra edir. [^4]
 4.13. Şuranın üzvləri:
 4.13.1. Şuranın səlahiyyətlərinə aid olan məsələlərin həllində iştirak edirlər;
 4.13.2. Şuranın iclasının gündəliyi və baxılması nəzərdə tutulmuş materiallarla əvvəlcədən tanış olurlar;
@@ -100,7 +100,7 @@ NİZAMNAMƏSİ
 4.17.7. bu Nizamnamənin 3.1.1-ci və 3.2.1-ci yarımbəndlərində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görür;
 4.17.8. Mərkəzin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.17.9. Mərkəzin fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və ona nəzarəti həyata keçirir;
-4.17.10. Mərkəzin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;
+4.17.10. Özünün və Mərkəzin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^5]
 4.17.11. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində Mərkəzin Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;
 4.17.12. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 4.17.13. Mərkəzin Nizamnaməsi ilə müəyyən edilmiş hallar istisna olmaqla Mərkəzin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi barədə qərarlar qəbul edir;
@@ -112,6 +112,7 @@ NİZAMNAMƏSİ
 4.17.19. Mərkəzdə kargüzarlıq və arxiv işinin aparılmasını təmin edir;
 4.17.20. Mərkəzdə müraciətlərə baxılmasını və vətəndaşların qəbulunu təmin edir;
 4.17.21. Şuranın səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar verir.
+4.17-1. Direktor müvəqqəti olmadıqda onun səlahiyyətlərini müvafiq əmrlə müavini icra edir.[^6]
 4.18. Şura üzvləri, habelə direktor və onun müavini adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməli, həmçinin Azərbaycan Respublikasının Mülki Məcəlləsinin 49-cu maddəsi ilə müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Mərkəzin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
 5.1. Mərkəzin nizamnamə fondunun məbləği 50.000 (əlli min) manatdır.
@@ -129,3 +130,16 @@ NİZAMNAMƏSİ
 7.4. Mərkəz öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Mərkəzin ləğvi və yenidən təşkili
 8.1. Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.9-cu bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Şuranın iclasları rübdə bir dəfədən az olmamaqla çağırılır.
+    Səslərin sayı bərabər olduqda, Şura sədrinin (və ya onu əvəz edən Şuranın digər üzvünün) səsi həlledici hesab edilir.
+[^2]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.10-cu bəndin birinci cümləsində “iclasın” sözü “, habelə Mərkəzin direktoruna və Şuranın iclaslarına dəvət olunan şəxslərə Şuranın iclaslarının” sözləri ilə əvəz edilmişdir.
+[^3]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.11.1-ci yarımbəndə “rəhbərlik edir” sözlərindən sonra “, habelə özünün və Mərkəzin direktorunun qanunvericiliyə zidd olan qərarlarını ləğv edir” sözləri əlavə edilmişdir.
+[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.12-ci bəndə “səlahiyyətlərini” sözündən sonra “müvafiq əmrlə” sözləri əlavə edilmişdir və həmin bənddən “digər” sözü çıxarılmışdır.
+[^5]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.17.10-cu yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^6]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nə yeni məzmunda 4.17-1-ci bənd əlavə edilmişdir.
