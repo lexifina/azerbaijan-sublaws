@@ -28,7 +28,7 @@ Bakı şəhəri, 9 avqust 2021-ci il
 1.6.3. istifadəçi – portalın xidmətlərindən istifadə edən mikro, kiçik və orta sahibkarlıq subyekti (bundan sonra – KOB subyekti).
 1.7. Bu Əsasnamədə istifadə olunan digər anlayışlar Qaydalarda nəzərdə tutulmuş mənaları ifadə edir.
 1.8. Portalın saxlanılması, fəaliyyəti və inkişafı ilə bağlı xərclər operatorun vəsaiti hesabına maliyyələşdirilir.
-1.9. Operator KOB evlərində göstərilən xidmətlərə (hüquqi hərəkətlərə və s.) görə ödənilən dövlət rüsumunun və qanunla müəyyən edilmiş digər ödənişlərin (haqların) qanunla və digər normativ hüquqi aktlarla müəyyən edilmiş hissəsinin portalın saxlanılması, fəaliyyəti və inkişafına, habelə öz işçilərinin sosial müdafiəsinin gücləndirilməsinə və kiçik və orta biznes evlərinin (bundan sonra – KOB evləri) maddi-texniki təminatının yaxşılaşdırılmasına yönəldilməsini təmin edir.
+1.9. Operator KOB evlərində göstərilən xidmətlərə (hüquqi hərəkətlərə və s.) görə ödənilən dövlət rüsumunun və qanunla müəyyən edilmiş digər ödənişlərin (haqların) qanunla və digər normativ hüquqi aktlarla müəyyən edilmiş hissəsinin portalın saxlanılması, fəaliyyəti və inkişafına, habelə öz işçilərinin sosial müdafiəsinin gücləndirilməsinə və kiçik və orta biznes evlərinin (bundan sonra – KOB evləri) maddi-texniki təminatının yaxşılaşdırılmasına yönəldilməsini təmin edir.[^1]
 2. Portalın fəaliyyət prinsipləri
 2.1. Portal Qaydaların 2.1-ci bəndində qeyd edilən prinsiplər nəzərə alınmaqla formalaşdırılır və aşağıdakı prinsiplər əsasında fəaliyyət göstərir:
 2.1.1. şəffaflıq – portalın fəaliyyətində aşkarlığın və hesabatlılığın təmin edilməsi, həyata keçirilən prosedurların və onların nəticələrinin izlənilməsi imkanının mövcudluğu;
@@ -133,3 +133,8 @@ Bakı şəhəri, 9 avqust 2021-ci il
 8.1.3. portaldan özü barədə məlumatlar əldə etmək, bu məlumatlarda səhv aşkar etdikdə, onların dəyişdirilməsini tələb etmək;
 8.1.4. portalın fəaliyyətinin təkmilləşdirilməsinə dair təkliflər vermək;
 8.1.5. bu Əsasnamədən irəli gələn digər hüquqları həyata keçirmək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+18 may 2022-ci il tarixli 1680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 may 2022-ci il tarixli 1680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “e-KOB evi” portalı haqqında Əsasnamə”nin 1.9-cu bəndindən “dövlət rüsumunun və qanunla müəyyən edilmiş digər” sözləri çıxarılmışdır.
