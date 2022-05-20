@@ -1,9 +1,9 @@
 “Dövlət və ictimai ekoloji ekspertizanın həyata keçirilməsi Qaydası”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİ QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Ətraf mühitin mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1176-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 iyul tarixli 163 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət və ictimai ekoloji ekspertizanın həyata keçirilməsi Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
-Əli Əsədov
+Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 21 may 2020-ci il
 № 184
@@ -78,7 +78,7 @@ QAYDASI
 2.22. Dövlət ekoloji ekspertizası işlərinin dəyəri ödənildiyi və vəsaitin köçürülməsi barədə maliyyə sənədlərinin surətləri Agentliyə təqdim edildiyi halda sənədlər (materiallar) dövlət ekoloji ekspertizasına qəbul olunmuş sayılır.
 2.23. Dövlət ekoloji ekspertizasının obyektləri üzrə layihənin hazırlanmasına sərf olunan maliyyə vəsaitinin məbləğinə və ya layihənin ümumi smeta dəyərinə dair sənəd (müqavilə) dövlət ekoloji ekspertizasının maliyyələşdirilməsi üçün əsasdır.
 2.24. Ekspertiza haqqı ödənilmiş və çatışmazlıqların aradan qaldırılması üçün geri qaytarılan dövlət ekoloji ekspertizası obyektləri üzrə sənədlərə münasibətdə təkrar müraciət olunduqda, yenidən ekspertiza haqqının ödənilməsi tələb olunmur.
-2.25. Agentlik ekoloji ekspertiza obyekti üzrə layihələrin həyata keçirilməsinin mümkünlüyü və ətraf mühitə təsirlərin yol verilə bilən həddi barədə əsaslı nəticələrdən ibarət dövlət ekoloji ekspertizası rəyi verir.
+2.25. Agentlik ekoloji ekspertiza obyekti üzrə layihələrin həyata keçirilməsinin mümkünlüyü və ətraf mühitə təsirlərin yol verilə bilən həddi barədə əsaslı nəticələrdən ibarət dövlət ekoloji ekspertizası rəyi verir. Dövlət ekoloji ekspertizası rəyinin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^1]
 2.26. Dövlət ekoloji ekspertizasının rəyində aşağıdakılar göstərilir:
 2.26.1. Agentliyin adı və ünvanı;
 2.26.2. dövlət ekoloji ekspertizası rəyinin verilməsi tarixi və qeydiyyat nömrəsi;
@@ -121,3 +121,8 @@ QAYDASI
 3.14. İctimai ekoloji ekspertizanın rəyi onun təşkilatçıları tərəfindən ən geci 3 (üç) iş günü müddətində Agentliyə, yerli icra hakimiyyəti orqanına, bələdiyyəyə, planlaşdırıcı orqana və sifarişçiyə təqdim edilir, habelə kütləvi informasiya vasitələri ilə ictimaiyyətə çatdırılır.
 3.15. İctimai ekoloji ekspertizanın rəyi tövsiyə xarakteri daşıyır və ictimai ekoloji ekspertizanın nəticələrinə dair sənəddir.
 3.16. Agentlik ictimai ekoloji ekspertizanın rəyinə “Vətəndaşların müraciətləri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq baxır və ətraf mühitə təsirlərin yol verilə bilən həddi barədə əsaslı nəticələrdən ibarət ictimai ekoloji ekspertiza rəyi dövlət ekoloji ekspertizası zamanı nəzərə alınır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 may 2022-ci il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və ictimai ekoloji ekspertizanın həyata keçirilməsi Qaydası”nın 2.25-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
