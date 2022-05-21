@@ -34,7 +34,7 @@ SİYAHISI
 2.3.4. maşın zallarında səs-küyün normaya uyğunluq aktı;
 2.4. aeroportlar (hava limanları) üzrə:
 2.4.1. uçuş-enmə zolağının yoxlanılması aktı;
-2.4.2. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyindən uçuşlara icazə sənədi; [^3]
+2.4.2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyindən uçuşlara icazə sənədi;[^3]
 2.4.3. uçuş-enmə zolağının işıqlandırılmasının normalara uyğunluq aktı;
 2.4.4. uçuş-enmə zolağından atmosfer sularının kənarlaşdırılmasının təmin edilməsi ilə əlaqədar yerinə yetirilmiş işlər haqqında akt;
 2.4.5. dispetçer avadanlıqlarının istismara yararlılıq aktı;
@@ -64,8 +64,10 @@ SİYAHISI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 may 2019-cu il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 948)
 2. 29 iyun 2020-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 iyul 2020-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 6, maddə 813)
+3. 18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 556)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ikinci abzas 1-ci hissə hesab edilmişdir və yeni məzmunda 2-ci hissə əlavə edilmişdir.
 [^2]: 29 iyun 2020-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintisinə icazə tələb edilən tikinti obyektlərinin istismarına icazə üçün müraciətə sifarişçi tərəfindən əlavə edilən tikinti sənədlərinin siyahısı”nın 1.5-ci bəndinə “yerli icra hakimiyyətinin” sözlərindən sonra “, Azərbaycan Respublikası Mənzil İnşaatı Dövlət Agentliyinin sərəncamına verilmiş torpaq sahəsində bu qurumun sərəncamında olduğu müddətdə həmin Agentliyin” sözləri əlavə edilmişdir.
 [^3]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Tikintisinə icazə tələb edilən tikinti obyektlərinin istismarına icazə üçün müraciətə sifarişçi tərəfindən əlavə edilən tikinti sənədlərinin Siyahısı”nın 2.4.2-ci yarımbəndində “Dövlət Mülki Aviasiya Administrasiyasından” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyindən” sözləri ilə əvəz edilmişdir.
+    18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintisinə icazə tələb edilən tikinti obyektlərinin istismarına icazə üçün müraciətə sifarişçi tərəfindən əlavə edilən tikinti sənədlərinin Siyahısı”nın 2.4.2-ci yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.

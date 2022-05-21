@@ -38,7 +38,7 @@ QAYDALARI
 2.2. İstifadəçilərin istifadəsi üçün “biz.az”, “co.az”, “com.az”, “info.az”, “int.az”, “edu.az”, “gov.az”, “mil.az” “name.az”, “net.az”, “org.az” və “pp.az” kimi ikinci səviyyəli (“generic” tipli) domen zonaları müəyyənləşdirilir.
 2.3. Bu Qaydalarda istifadə olunan digər anlayışlar “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş mənaları ifadə edir.
 3. Domen adlarının qeydiyyatı
-3.1. “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının inzibatçılığı domen adlarının milli inzibatçısı (bundan sonra – Milli inzibatçı), domen adlarının qeydiyyatı və onlara texniki xidmət isə yerli və ya xarici qeydiyyatçılar tərəfindən aparılır. “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının qeydiyyatı və onlara texniki xidmət üzrə ödənişin məbləği Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra – Nazirlik) ilə razılaşdırılmaqla, Milli inzibatçı tərəfindən müəyyən edilir. [^2]
+3.1. “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının inzibatçılığı domen adlarının milli inzibatçısı (bundan sonra – Milli inzibatçı), domen adlarının qeydiyyatı və onlara texniki xidmət isə yerli və ya xarici qeydiyyatçılar tərəfindən aparılır. “az” ölkə kodlu yüksək səviyyəli domen zonasında domen adlarının qeydiyyatı və onlara texniki xidmət üzrə ödənişin məbləği Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – Nazirlik) ilə razılaşdırılmaqla, Milli inzibatçı tərəfindən müəyyən edilir.[^2]
 3.2. “gov.az” domen zonasının inzibatçılığı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş müvafiq qaydalara uyğun tənzimlənir.
 3.3. Bu Qaydaların tələblərinə cavab verən domen adlarının qeydiyyatı aparılır.
 3.4. Qeydiyyatçılar domen adlarının qeydiyyatının sadələş-dirilməsi və sürətləndirilməsi məqsədi ilə bu Qaydaların tələbləri nəzərə alınmaqla, qeydiyyatın elektron formada aparılmasını təşkil edirlər.
@@ -252,9 +252,11 @@ Sıra №-si | Məlumatın adı
 5. | Qeydiyyat müddəti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 may 2021-ci il, № 107, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 526)
+2. 18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 556)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”na yeni məzmunda 2.1.11-1-ci yarımbənd əlavə edilmişdir.
 [^2]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”nın 3.1-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+    18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”nın 3.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^3]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”nın 4.2-ci bəndində “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ilə (bundan sonra – Nazirlik)” sözləri “Nazirliklə” sözü ilə əvəz edilmişdir.
 [^4]: 24 may 2021-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”nın “az” ölkə kodlu yüksək səviyyəli domen adlarının qeydiyyatı və istifadəsi Qaydaları”na əlavənin 3-cü hissəsinin adında “Təkliflərin” sözü “Tərəflərin” sözü ilə əvəz edilmişdir.
