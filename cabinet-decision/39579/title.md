@@ -33,10 +33,8 @@ SİYAHISI[^2]
 18. “Rabitəçi” İstirahət Bazası.
 19. Yardımçı Kənd Təsərrüfatı və Xidmət İdarəsi.
 20. “Azərbaycan Yerüstü Nəqliyyat Agentliyi” publik hüquqi şəxs.[^5]
-21. Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin tabeliyindəki qurumlar:
-21.1. Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi;
-21.2. Nəqliyyat və Texniki-Təminat İdarəsi.
-22. Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin tabeliyindəki qurumlar:
+21. “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Dəniz və Liman Agentliyi” publik hüquqi şəxs.[^6]
+22. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin tabeliyindəki qurumlar:[^7]
 22.1. Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi publik hüquqi şəxs.
 23. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyətinin tabeliyindəki qurumlar:
 23.1. “Az-Euro Tel” Məhdud Məsuliyyətli Cəmiyyəti;
@@ -46,7 +44,8 @@ SİYAHISI[^2]
 Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 noyabr 2021-ci il, № 250, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1276)
-2. 30 aprel 2022-ci il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 may 2022-ci il, № 93)
+2. 30 aprel 2022-ci il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 may 2022-ci il, № 93,Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 425)
+3. 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri ilə əvəz edilmişdir.
@@ -72,3 +71,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     20.14. “13 saylı Cəlilabad Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
     20.15. “14 saylı Şamaxı Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti;
     20.16. “15 saylı Mingəçevir Regional Nəqliyyat” Məhdud Məsuliyyətli Cəmiyyəti.
+[^6]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nda 21-ci hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    21. Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin tabeliyindəki qurumlar:
+    21.1. Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi;
+    21.2. Nəqliyyat və Texniki-Təminat İdarəsi.
+[^7]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nda 22-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.

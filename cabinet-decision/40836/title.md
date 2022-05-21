@@ -1,7 +1,7 @@
 Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin tabeliyində Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi və Nəqliyyat və Texniki-Təminat İdarəsi publik hüquqi şəxslərin nizamnamələrinin və strukturlarının təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasında nəqliyyat, rabitə və yüksək texnologiyalar sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanının 11.4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi publik hüquqi şəxsin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə).
+1. “Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi publik hüquqi şəxsin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə).[^1]
 2. “Nəqliyyat və Texniki-Təminat İdarəsi publik hüquqi şəxsin Nizamnaməsi” təsdiq edilsin (2 nömrəli əlavə).
 3. “Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi publik hüquqi şəxsin strukturu” təsdiq edilsin (3 nömrəli əlavə).
 4. “Nəqliyyat və Texniki-Təminat İdarəsi publik hüquqi şəxsin strukturu” təsdiq edilsin (4 nömrəli əlavə).
@@ -330,3 +330,8 @@ Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 Kapitan | 1 200
 Mexanik | 750
 Matros | 650
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 555)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-5-ci hissələr ləğv edilmişdir.
