@@ -37,4 +37,9 @@ Radiotezliklərin ayrılması, qeydiyyatı və istismar tarifləri
 6.3. | 500 Vt-dan 1,0 kVt-a qədər, 1,0 kVt daxil olmaqla | ədəd | 1800
 6.4. | 1,0 kVt-dan 5,0 kVt-a qədər, 5,0 kVt daxil olmaqla | ədəd | 2600
 6.5. | 5,0 kVt-dan yuxarı | ədəd | 3000
-Qeyd. Dövlət əhəmiyyətli tədbirləri həyata keçirən qurumlar, müəssisələr və təşkilatlar üçün Radiotezliklər üzrə Dövlət Komissiyasının qərarı ilə radiotezliklərdən istifadə ödənişsiz aparıla bilər.
+Qeyd. Dövlət əhəmiyyətli tədbirləri həyata keçirən qurumlar, müəssisələr və təşkilatlar üçün Azərbaycan Respublikasının Radiotezliklər üzrə Dövlət Komissiyasının qərarı ilə radiotezliklərdən istifadə ödənişsiz aparıla bilər.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 may 2022-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 558)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 may 2022-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Televiziya və radio yayımında radiotezliklərdən istifadə tarifləri”nin “Qeyd”inə “üçün” sözündən sonra “Azərbaycan Respublikasının” sözləri əlavə edilmişdir.
