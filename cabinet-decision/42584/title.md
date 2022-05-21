@@ -28,7 +28,7 @@ Sıra №-si | Xidmətin adı | Ödənilən haqqın məbləği (manatla)
 1.7. | Faydalı model patentinin qüvvədə saxlanılması üçün | 3 ildən 10 ilə kimi – fiziki şəxslər, dövlət büdcəsindən maliyyələşdirilən təşkilatlar və bələdiyyələr üçün 10 manat, hər artan il üçün 6 manat artırılmaqla, digər şəxslər üçün 50 manat, hər artan il üçün 30 manat artırılmaqla
 1.8. | Sənaye nümunəsi patentinin qüvvədə saxlanılması üçün
 1.8.1. | 3-cü ildən 10-cu ilə kimi | fiziki şəxslər, dövlət büdcəsindən maliyyələşdirilən təşkilatlar və bələdiyyələr üçün 10 manat, hər artan il üçün 6 manat artırılmaqla, digər şəxslər üçün 50 manat, hər artan il üçün 30 manat artırılmaqla
-1.8.2. | 11-ci ildən 15-ci ilə kimi | fiziki şəxslər, dövlət büdcəsindən maliyyələşdirilən təşkilatlar və bələdiyyələr üçün 60 manat, hər artan şəxslər üçün 300 manat, hər artan il üçün 40 manat artırılmaqla
+1.8.2. | 11-ci ildən 15-ci ilə kimi | fiziki şəxslər, dövlət büdcəsindən maliyyələşdirilən təşkilatlar və bələdiyyələr üçün 60 manat, hər artan il üçün 8 manat artırılmaqla, digər şəxslər üçün 300 manat, hər artan il üçün 40 manat artırılmaqla[^1]
 1.9. | Patentin qüvvədəolma ilində illik haqqın ödənilməsi ilə bağlı ötürülən müddətin verilməsinə görə hər ay üçün | fiziki şəxslər, dövlət büdcəsindən maliyyələşdirilən təşkilatlar və bələdiyyələr üçün 3 manat, digər şəxslər üçün 15 manat
 1.10. | İddia sənədinin ekspertizası üçün (ilkin ekspertiza da daxil olmaqla)
 1.10.1. | bir ixtira, bir faydalı model və bir sənaye nümunəsi üçün | 20 manat
@@ -55,33 +55,43 @@ Sıra №-si | Xidmətin adı | Ödənilən haqqın məbləği (manatla)
 1.20.2. | faydalı model və sənaye nümunəsi | 60 manat
 1.21. | İddia sənədinin beynəlxalq sistem vasitəsilə qeydiyyatı üçün qəbulu, hazırlanması və göndərilməsi | 30 manat
 1.22. | İddiaçının xahişi ilə bir ədəd milli iddia sənədinin və ya onun barəsində məlumatların (Patent Kooperasiyası haqqında müqavilənin təlimatının 17.1(v) qaydası, ilkin sənəd) təsdiqlənmiş surətinin Ümumdünya Əqli Mülkiyyət Təşkilatının Beynəlxalq Bürosuna göndərilməsi üçün | 10 manat
+1.23.[^2] | İxtiranın, faydalı modelin və sənaye nümunəsinin reyestr məlumatlarından çıxarışın verilməsi üçün | 15 manat
 2. Əmtəə nişanları və coğrafi göstəricilərin hüquqi mühafizəsi sahəsində göstərilən xidmətlər
-2.1. | Əmtəə nişanları və coğrafi göstəricilərin qeydə alınması ilə bağlı dövlət rüsumunun ödənilməsi müddətinə əlavə olaraq 4 (dörd) ay müddətində möhlət verilməsi üçün | 30 manat
-2.2. | Göstəricinin reyestr məlumatlarından çıxarışın verilməsi üçün | 10 manat
-2.3. | Qeydiyyata alınmış əmtəə nişanına dair müstəsna hüquqların müqavilə əsasında başqa şəxsə girov kimi verilməsi ilə bağlı girov müqaviləsinin qeydiyyatı üçün | 60 manat
+2.1. | Əmtəə nişanları və coğrafi göstəricilərin qeydə alınması ilə bağlı dövlət rüsumunun ödənilməsi müddətinə əlavə olaraq 4 (dörd) ay müddətində möhlət verilməsi üçün | 45 manat[^3]
+2.2. | Əmtəə nişanının və coğrafi göstəricinin reyestr məlumatlarından çıxarışın verilməsi üçün[^4] | 15 manat
+2.3. | Qeydiyyata alınmış əmtəə nişanına dair müstəsna hüquqların müqavilə əsasında başqa şəxsə girov kimi verilməsi ilə bağlı girov müqaviləsinin qeydiyyatı üçün | 90 manat
 2.4. | Lisenziya müqavilələrinin qeydə alınması üçün
-2.4.1. | bir ədəd əmtəə nişanı üçün | 80 manat
-2.4.2. | bir neçə əmtəə nişanı üçün (birdən artıq hər əmtəə nişanı üçün | 50 manat
-2.5. | Əmtəə nişanına dair hüquqların verilməsi barədə və qeydə alınmış lisenziya müqavilələrində dəyişikliklərin aparılması üçün | 11 manat
+2.4.1. | bir ədəd əmtəə nişanı üçün | 120 manat
+2.4.2. | bir neçə əmtəə nişanı üçün (birdən artıq hər əmtəə nişanı üçün | 75 manat
+2.5. | Əmtəə nişanına dair hüquqların verilməsi barədə və qeydə alınmış lisenziya müqavilələrində dəyişikliklərin aparılması üçün | 17 manat
 2.6. | Qeydiyyatın qüvvədəolma müddəti qurtardıqdan sonra onun müddətinin uzadılması üçün
-2.6.1. | əmtəə nişanı üçün | 95 manat
-2.6.2. | coğrafi göstərici üçün | 45 manat
-2.6.3. | kollektiv nişan üçün | 145 manat
+2.6.1. | əmtəə nişanı üçün | 143 manat
+2.6.2. | coğrafi göstərici üçün | 68 manat
+2.6.3. | kollektiv nişan üçün | 218 manat
 2.7. | Qeydiyyatın qüvvədəolma müddəti keçdikdən sonra müddətin uzadılması üçün verilən 6 (altı) ay müddətinə görə, hər ay üçün:
-2.7.1. | əmtəə nişanı üçün | 5 manat
-2.7.2. | coğrafi göstərici üçün | 5 manat
-2.7.3. | kollektiv nişan üçün | 5 manat
-2.8. | İddia sənədinə aid olan materialların təqdim edilməsi müddətinin iddiaçının vəsatəti əsasında 2 (iki) ay müddətinə uzadılması üçün | 30 manat
-2.9. | İddia sənədinin ilkin ekspertizası üçün | 40 manat
-2.10. | İddia sənədinin ekspertizası üçün | 135 manat
-2.11. | Əmtəə nişanına dair ilkinliyin istənilməsi üçün | 15 manat
-2.12. | İddia sənədinin ekspertizası üçün tələb olunan əlavə sənədin verilməsi müddətinin iddiaçının vəsatəti əsasında 2 (iki) ay müddətinə uzadılması | 25 manat
-2.13. | İddia sənədinin ekspertizasına başlanıldığı tarixdən 1 (bir) ay müddət keçdikdən sonra iddiaçının vəsatəti əsasında iddia sənədinin materiallarına düzəliş və əlavələrin edilməsi üçün | 30 manat
-2.14. | İddia sənədinin beynəlxalq sistem vasitəsilə qeydiyyatı üçün qəbulu, hazırlanması və göndərilməsi üçün | 40 manat
+2.7.1. | əmtəə nişanı üçün | 8 manat
+2.7.2. | coğrafi göstərici üçün | 8 manat
+2.7.3. | kollektiv nişan üçün | 8 manat
+2.8. | İddia sənədinə aid olan materialların təqdim edilməsi müddətinin iddiaçının vəsatəti əsasında 2 (iki) ay müddətinə uzadılması üçün | 45 manat
+2.9. | İddia sənədinin ilkin ekspertizası üçün | 60 manat
+2.10. | İddia sənədinin ekspertizası üçün | 203 manat
+2.11. | Əmtəə nişanına dair ilkinliyin istənilməsi üçün | 23 manat
+2.12. | İddia sənədinin ekspertizası üçün tələb olunan əlavə sənədin verilməsi müddətinin iddiaçının vəsatəti əsasında 2 (iki) ay müddətinə uzadılması | 38 manat
+2.13. | İddia sənədinin ekspertizasına başlanıldığı tarixdən 1 (bir) ay müddət keçdikdən sonra iddiaçının vəsatəti əsasında iddia sənədinin materiallarına düzəliş və əlavələrin edilməsi üçün | 45 manat
+2.14. | İddia sənədinin beynəlxalq sistem vasitəsilə qeydiyyatı üçün qəbulu, hazırlanması və göndərilməsi üçün | 60 manat
 3. Patent müvəkkillərinin attestasiyası ilə bağlı göstərilən xidmətlər
 3.1. | Patent müvəkkillərinə namizədin patent müvəkkili kimi attestasiya olunması üçün | 20 manat
 3.2. | Patent müvəkkillərinin qeydiyyata alınması üçün | 5 manat
 3.3. | Qeydiyyata alınmış patent müvəkkili barədə məlumatların dərc edilməsi üçün | 5 manat
-Qeydlər:
-1. Əmtəə və ya xidmətin birdən artıq hər sinfi üçün iddia sənədinin ekspertizası üzrə haqq bu cədvəlin 2.10-cu bəndində göstərilən haqqa 40 manat əlavə edilməklə müəyyənləşdirilir.
-2. İddiaçının vəsatəti əsasında iddia sənədinin ekspertizasının 1 (bir) ay müddətində aparılması üçün haqq bu cədvəlin 2.10-cu bəndində göstərilən haqqa 120 manat əlavə edilməklə müəyyənləşdirilir.
+Qeydlər:[^5]
+1. Əmtəə və ya xidmətin birdən artıq hər sinfi üçün iddia sənədinin ekspertizası üzrə haqq bu cədvəlin 2.10-cu bəndində göstərilən haqqa 60 manat əlavə edilməklə müəyyənləşdirilir.
+2. İddiaçının vəsatəti əsasında iddia sənədinin ekspertizasının 1 (bir) ay müddətində aparılması üçün haqq bu cədvəlin 2.10-cu bəndində göstərilən haqqa 180 manat əlavə edilməklə müəyyənləşdirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 may 2022-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 560)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 may 2022-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İxtira, faydalı model, sənaye nümunəsi, əmtəə nişanları və coğrafi göstəricilərin hüquqi mühafizəsi sahəsində göstərilən xidmətlərin siyahısı və həmin xidmətlərə görə Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyinə ödəniləcək haqların məbləğləri”ndə 1.8.2-ci yarımbəndə “hər artan” (birinci halda) sözlərindən sonra “il üçün 8 manat artırılmaqla, digər” sözləri əlavə edilmişdir.
+[^2]: 19 may 2022-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İxtira, faydalı model, sənaye nümunəsi, əmtəə nişanları və coğrafi göstəricilərin hüquqi mühafizəsi sahəsində göstərilən xidmətlərin siyahısı və həmin xidmətlərə görə Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyinə ödəniləcək haqların məbləğləri”nə yeni məzmunda 1.23-cü bənd əlavə edilmişdir.
+[^3]: 19 may 2022-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İxtira, faydalı model, sənaye nümunəsi, əmtəə nişanları və coğrafi göstəricilərin hüquqi mühafizəsi sahəsində göstərilən xidmətlərin siyahısı və həmin xidmətlərə görə Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyinə ödəniləcək haqların məbləğləri”ndə 2.1-ci, 2.8-ci və 2.13-cü bəndlərdə “30” rəqəmləri “45” rəqəmləri ilə, 2.2-ci bənddə “10” rəqəmləri “15” rəqəmləri ilə, 2.3-cü bənddə “60” rəqəmləri “90” rəqəmləri ilə, 2.4.1-ci yarımbənddə “80” rəqəmləri “120” rəqəmləri ilə, 2.4.2-ci yarımbənddə “50” rəqəmləri “75” rəqəmləri ilə, 2.5-ci bənddə “11” rəqəmləri “17” rəqəmləri ilə, 2.6.1-ci yarımbənddə “95” rəqəmləri “143” rəqəmləri ilə, 2.6.2-ci yarımbənddə “45” rəqəmləri “68” rəqəmləri ilə, 2.6.3-cü yarımbənddə “145” rəqəmləri “218” rəqəmləri ilə, 2.7.1-ci, 2.7.2-ci və 2.7.3-cü yarımbəndlərdə “5” rəqəmi “8” rəqəmi ilə, 2.9-cu və 2.14-cü bəndlərdə “40” rəqəmləri “60” rəqəmləri ilə, 2.10-cu bənddə “135” rəqəmləri “203” rəqəmləri ilə, 2.11-ci bənddə “15” rəqəmləri “23” rəqəmləri ilə və 2.12-ci bənddə “25” rəqəmləri “38” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 19 may 2022-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İxtira, faydalı model, sənaye nümunəsi, əmtəə nişanları və coğrafi göstəricilərin hüquqi mühafizəsi sahəsində göstərilən xidmətlərin siyahısı və həmin xidmətlərə görə Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyinə ödəniləcək haqların məbləğləri”nin 2.2-ci bəndində “Göstəricinin” sözü “Əmtəə nişanının və coğrafi göstəricinin” sözləri ilə əvəz edilmişdir.
+[^5]: 19 may 2022-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İxtira, faydalı model, sənaye nümunəsi, əmtəə nişanları və coğrafi göstəricilərin hüquqi mühafizəsi sahəsində göstərilən xidmətlərin siyahısı və həmin xidmətlərə görə Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyinə ödəniləcək haqların məbləğləri”ndə “Qeydlər”in 1-ci hissəsində “40” rəqəmləri “60” rəqəmləri ilə, 2-ci hissəsində isə “120” rəqəmləri “180” rəqəmləri ilə əvəz edilmişdir.
