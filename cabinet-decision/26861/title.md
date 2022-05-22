@@ -53,8 +53,9 @@ QAYDALARI
 5.1.1. gömrük orqanının daxildə emal xüsusi gömrük proseduruna nəzarəti həyata keçirmək imkanı olduqda;
 5.1.2. icazənin verilməsi yerli istehsalçıların mühüm maraqlarına mənfi təsir göstərmədikdə.
 5.2. Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsinə icazə aşağıdakı şəxslərə verilir:
-5.2.1. gömrük əməliyyatlarının qanunvericiliyin tələblərinə uyğun aparılacağına zəmanət təqdim edən və gömrük borcunun yarandığı və yarana biləcəyi hallarda onun ödənilməsinə təminat verən şəxslərə;
+5.2.1. gömrük əməliyyatlarının qanunvericiliyin tələblərinə uyğun aparılacağına zəmanət təqdim edən və bu Qaydaların 5.2-1-ci bəndi nəzərə alınmaqla gömrük borcunun yarandığı və yarana biləcəyi hallarda onun ödənilməsinə təminat verən şəxslərə; [^1]
 5.2.2. daxildə emal xüsusi gömrük proseduru altında yerləşdirilmiş mallardan emal əməliyyatları aparan şəxsə.
+5.2-1. Gömrük orqanları malların daxildə emal xüsusi proseduru altında yerləşdirilməsinə icazə verməzdən əvvəl yalnız Gömrük Məcəlləsinin 252-ci maddəsinə uyğun olaraq təminatın verilməsini tələb edə bilərlər.[^2]
 5.3. Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi üçün Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə kağız üzərində yazılı və ya elektron formada ərizə ilə müraciət edilir. Ərizədə “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.2-ci maddəsində təsbit edilən məlumatlarla yanaşı, aşağıdakılar da göstərilir:
 5.3.1. ərizəçi hüquqi şəxs və ya hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxs olduqda — vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN);
 5.3.2. xarici malların və emal məhsullarının adları, xarici iqtisadi fəaliyyətin mal nomenklaturası (XİFMN) üzrə kodları, XİFMN-də göstərilən ölçü vahidində miqdarı, ABŞ dolları ilə dəyəri;
@@ -69,9 +70,9 @@ QAYDALARI
 5.4.2. təmir məqsədi ilə daxildə emal xüsusi gömrük proseduru altında yerləşdirilən malların qüsurlu olmasını təsbit edən sənəd;
 5.4.3. fiziki şəxsin şəxsiyyət vəsiqəsinin və ya hüquqi şəxsin dövlət qeydiyyatı haqqında şəhadətnaməsinin (dövlət reyestrindən çıxarışın) və nizamnaməsinin notariat qaydasında təsdiq edilmiş surəti;
 5.4.4. ərizəçi qeyri-kommersiya hüquqi şəxs və ya hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxs olduqda — vergi ödəyicisinin eyniləşdirmə nömrəsinin (VÖEN-in) surəti;
-5.4.5. gömrük əməliyyatlarının qanunvericiliyin tələblərinə uyğun aparılacağına dair zəmanət;
-5.4.6. gömrük borcunun yarandığı və ya yarana biləcəyi hallarda onun ödənilməsinə dair təminat.
-5.5. Daxil olmuş ərizəyə gömrük orqanı tərəfindən 2 (iki) iş günü müddətində baxılır və bu Qaydaların 5.6-cı bəndində göstərilən hallar mövcud olmadıqda, malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsinə kağız üzərində yazılı və ya elektron formada icazə verilir. Təqdim edilmiş sənədlərdə çatışmazlıqlar aşkar edildikdə, bu barədə ərizəçiyə dərhal məlumat verilir. Çatışmazlıqlar aradan qaldırıldıqda, müraciətə 1 (bir) iş günü müddətində yenidən baxılır və müvafiq qərar qəbul edilir.[^1]
+5.4.5. gömrük əməliyyatlarının qanunvericiliyin tələblərinə uyğun aparılacağına dair zəmanət.
+5.4.6. gömrük borcunun yarandığı və ya yarana biləcəyi hallarda onun ödənilməsinə dair təminat. [^3]
+5.5. Daxil olmuş ərizəyə gömrük orqanı tərəfindən 2 (iki) iş günü müddətində baxılır və bu Qaydaların 5.6-cı bəndində göstərilən hallar mövcud olmadıqda, həmçinin bu Qaydaların 5.2-1-ci bəndinə əsasən təminat tələb edilmədikdə, malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsinə kağız üzərində yazılı və ya elektron formada icazə verilir. Təqdim edilmiş sənədlərdə çatışmazlıqlar aşkar edildikdə və (və ya) bu Qaydaların 5.2-1-ci bəndinə əsasən təminat tələb edildikdə, bu barədə ərizəçiyə dərhal məlumat verilir. Çatışmazlıqlar aradan qaldırıldıqda və (və ya) bu Qaydaların 5.2-1-ci bəndinə əsasən təminat təqdim edildikdə, müraciətə 1 (bir) iş günü müddətində yenidən baxılır və müvafiq qərar qəbul edilir.[^4]
 5.6. Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi üçün icazənin verilməsindən aşağıdakı hallarda imtina edilir:
 5.6.1. malların gömrük ərazisinə gətirilməsi Gömrük Məcəlləsinin 214-cü və 215-ci maddələrinə əsasən qadağan edildikdə və ya məhdudlaşdırıldıqda;
 5.6.2. icazənin verilməsi üçün təqdim edilmiş sənədlərdə yanlış məlumatlar olduqda;
@@ -109,11 +110,16 @@ QAYDALARI
 8.2. Gömrük orqanının verdiyi icazəyə uyğun olaraq daxildə emal xüsusi gömrük proseduru altında yerləşdirilmiş mallar, yaxud onların bir hissəsi, habelə emal edilmiş məhsullar emalı davam etdirmək məqsədi ilə xaricdə emal xüsusi gömrük prosedurunun şərtlərinə müvafiq olaraq gömrük ərazisindən kənara müvəqqəti təkrar ixrac edilə bilər.
 8.3. Daxildə emal xüsusi gömrük proseduru altında yerləşdirilmiş mallar onların qorunması, xarici görünüşünün və keyfiyyətinin yaxşılaşdırılması, satış və daşınma üçün hazırlanması məqsədi ilə adi işləmə formalarına məruz qala bilərlər.
 8.4. Şəxs tərəfindən xarici malların emalına dair qanunvericiliklə müəyyən edilmiş öhdəliklər yerinə yetirilmədikdə, idxal gömrük rüsumları tutulmalı olan mallar üzrə gömrük borcu yaranır.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^2]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^5]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 mart 2015-ci il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 5 aprel 2015-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 4, maddə 452)
 2. 1 may 2015-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 621)
+3. 20 may 2022-ci il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 may 2022-ci il, № 107, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 562)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 mart 2015-ci il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 5.5-ci bəndinin birinci cümləsində “3 (üç)” sözləri “2 (iki)” sözləri ilə əvəz edilmişdir.
-[^2]: 1 may 2015-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 20 may 2022-ci il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 5.2.1-ci yarımbəndinə “təqdim edən və” sözlərindən sonra “bu Qaydaların 5.2-1-ci bəndi nəzərə alınmaqla” sözləri əvəz edilmişdir.
+[^2]: 20 may 2022-ci il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”na yeni məzmunda 5.2-1-ci bənd əlavə edilmişdir.
+[^3]: 20 may 2022-ci il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 5.4.5-ci yarımbəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 5.4.6-cı yarımbənd ləğv edilmişdir.
+[^4]: 13 mart 2015-ci il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 5.5-ci bəndinin birinci cümləsində “3 (üç)” sözləri “2 (iki)” sözləri ilə əvəz edilmişdir.
+    20 may 2022-ci il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 5.5-ci bəndin birinci cümləyə “mövcud olmadıqda,” sözlərindən sonra “həmçinin bu Qaydaların 5.2-1-ci bəndinə əsasən təminat tələb edilmədikdə,” sözləri əlavə edilmişdir, ikinci cümləyə “aşkar edildikdə” sözlərindən sonra “və (və ya) bu Qaydaların 5.2-1-ci bəndinə əsasən təminat tələb edildikdə” sözləri əlavə edilmişdir və üçüncü cümləyə “aradan qaldırıldıqda” sözlərindən sonra “və (və ya) bu Qaydaların 5.2-1-ci bəndinə əsasən təminat təqdim edildikdə” sözləri əlavə edilmişdir .
+[^5]: 1 may 2015-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Malların daxildə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
