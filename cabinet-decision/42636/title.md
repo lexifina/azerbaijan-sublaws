@@ -17,7 +17,7 @@ QAYDASI
 2.1. Məsləhət xidmətinin istiqamətləri aşağıdakılardır:
 2.1.1. əmək bazarının cari vəziyyəti və əmək bazarında ən çox tələb olunan peşə və ixtisaslar barədə məlumatlandırma;
 2.1.2. mövcud peşə və ixtisas üzrə işlə təmin edilmə və ya peşə hazırlığına cəlb olunma imkanları barədə məlumatlandırma;
-2.1.3. işsiz şəxsin sosial-psixoloji xüsusiyyətləri, peşə, bilik, bacarıq və səriştələri, sağlamlıq vəziyyəti nəzərə alınaraq, əmək bazarının tələbatı əsasında ona iş yerinin və peşənin seçimində köməklik göstərilmə.
+2.1.3. işsiz şəxsin sosial-psixoloji xüsusiyyətləri, peşə, bilik, bacarıq və səriştələri, sağlamlıq vəziyyəti nəzərə alınaraq, əmək bazarının tələbatı əsasında ona iş yerinin və peşənin seçimində köməklik göstərilmə. [^4]
 3. Məsləhət xidmətinin göstərilməsi qaydası
 3.1. Məsləhət xidməti aşağıdakı qaydada göstərilir:
 3.1.1. işaxtaran və ya işsiz şəxslər üçün məsləhət xidməti Mərkəzin peşəyönümü kabinetlərində audio, video materiallardan, əyani vəsaitlərdən və psixometrik testlərdən istifadə olunmaqla, fərdi və ya qrup şəklində 20 dəqiqəlik söhbət və 45 dəqiqəlik interaktiv məlumatlandırma aparılmaqla həyata keçirilir;
@@ -36,9 +36,11 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 fevral 2021-ci il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 fevral 2021-ci il, № 46, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 209)
 2. 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 mart 2021-ci il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 277)
+3. 20 may 2022-ci il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 may 2022-ci il, № 107, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 564)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 fevral 2021-ci il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəyönümünə dair məsləhət xidmətlərinin göstərilməsi Qaydası”nın 1.2-ci bəndə, 3.1.2-ci yarımbəndə və 3.3-cü bəndə ismin müvafiq hallarında “tələbə və şagirdləri” sözlərindən sonra ismin müvafiq hallarında “, habelə onların valideynləri” sözləri əlavə edilmişdir.
 [^2]: 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəyönümünə dair məsləhət xidmətlərinin göstərilməsi Qaydası”nın 1.3-cü bəndində “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin (bundan sonra – Xidmət) şəhər, rayon məşğulluq orqanları” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin (bundan sonra – Agentlik) yerli qurumları” sözləri ilə əvəz edilmişdir.
 [^3]: 25 fevral 2021-ci il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəyönümünə dair məsləhət xidmətlərinin göstərilməsi Qaydası”nın 1.4-cü bəndinə “şagirdləri” sözündən sonra “, onların valideynləri” sözləri əlavə edilmişdir.
     5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəyönümünə dair məsləhət xidmətlərinin göstərilməsi Qaydası”nın 1.4-cü bəndində “Xidmətlə” sözü “Agentliklə” sözü ilə əvəz edilmişdir.
+[^4]: 20 may 2022-ci il tarixli 202 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəyönümünə dair məsləhət xidmətlərinin göstərilməsi Qaydası”nın 2.1.3-cü yarımbəndindən “işsiz” sözü çıxarılmışdır.
