@@ -10,8 +10,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.2. həmin Qərarla təsdiq edilmiş “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətlərə və hüquqi hərəkətlərə görə ödənilən dövlət rüsumunun həmin xidmətləri və hüquqi hərəkətləri həyata keçirən və ya təşkil edən dövlət orqanlarının Azərbaycan Respublikasının Prezidenti tərəfindən yaradılan publik hüquqi şəxslərin, habelə dövlət notariat ofislərinin xəzinə hesabına köçürülməsi, istifadə edilməsi, uçota alınması və hesabatın təqdim edilməsi Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 2.2.1. 1.1-ci bənddə və 3.5-ci bəndin birinci cümləsində “20” rəqəmləri “18” rəqəmləri ilə əvəz edilsin;
 2.2.2. “Qeyd” hissəsi ləğv edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 18 aprel tarixli 181 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 774) ilə təsdiq edilmiş “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 4.1-2-ci maddəsinə uyğun olaraq, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən göstərilən xidmətlərə (hüquqi hərəkətlərə) görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununa əsasən ödənilən dövlət rüsumlarından toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 1.2-ci bəndi ləğv edilsin.
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 18 aprel tarixli 181 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 774) ilə təsdiq edilmiş “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 4.1-2-ci maddəsinə uyğun olaraq, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən göstərilən xidmətlərə (hüquqi hərəkətlərə) görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununa əsasən ödənilən dövlət rüsumlarından toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə Qaydası”nın 1.2-ci bəndi ləğv edilsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 10 fevral 2021-ci il
 № 33
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 may 2022-ci il tarixli 205 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 may 2022-ci il, № 109, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 567)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 may 2022-ci il tarixli 205 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
