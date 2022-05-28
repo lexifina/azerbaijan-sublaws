@@ -3,13 +3,13 @@ AZƏRBAYCAN RESPUBLİKASI
 QƏRAR
 № 1
 Bakı şəhəri 28 aprel 2020-ci il
-“Bina tikintisi fəaliyyəti ilə məşğul olan şəxslər tərəfindən yaşayış və qeyri-yaşayış sahələrinin təqdim edilməsi ilə bağlı hər bina üzrə verilməli məlumatın forması”nın, “Transmilli şirkətlər qrupuna daxil olan Azərbaycan Respublikasının rezidenti olan müəssisənin hesabatının vergi orqanına təqdim edilməsi müddəti, forması və qaydası”nın, “Üzləşmə aktının forması”nın və “Banklar tərəfindən əlavə dəyər vergisi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması”nın təsdiq edilməsi haqqında
+“Bina tikintisi fəaliyyəti ilə məşğul olan şəxslər tərəfindən yaşayış və qeyri-yaşayış sahələrinin təqdim edilməsi ilə bağlı hər bina üzrə verilməli məlumatın forması”nın, “Transmilli şirkətlər qrupuna daxil olan Azərbaycan Respublikasının rezidenti olan müəssisənin hesabatının vergi orqanına təqdim edilməsi müddəti, forması və qaydası”nın, “Üzləşmə aktının forması”nın və “Bank əməliyyatları aparan şəxslər tərəfindən vergi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması”nın təsdiq edilməsi haqqında[^1]
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2019-cu il 29 noyabr tarixli 1704-VQD nömrəli Qanununun tətbiqi və həmin Qanunun tətbiqi ilə əlaqədar bir sıra məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 25 dekabr tarixli 902 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikası Prezidentinin 2019-cu il 30 dekabr tarixli 911 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi haqqında Əsasnamə”nin 5.11.2-ci yarımbəndini rəhbər tutaraq Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyası
 QƏRARA ALIR:
 1. “Bina tikintisi fəaliyyəti ilə məşğul olan şəxslər tərəfindən yaşayış və qeyri-yaşayış sahələrinin təqdim edilməsi ilə bağlı hər bina üzrə verilməli məlumatın forması” təsdiq edilsin (əlavə olunur).
 2. “Transmilli şirkətlər qrupuna daxil olan Azərbaycan Respublikasının rezidenti olan müəssisənin hesabatının vergi orqanına təqdim edilməsi müddəti, forması və qaydası” təsdiq edilsin (əlavə olunur).
 3. “Üzləşmə aktının forması” təsdiq edilsin (əlavə olunur).
-4. “Banklar tərəfindən əlavə dəyər vergisi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması” təsdiq edilsin (əlavə olunur).
+4. “Bank əməliyyatları aparan şəxslər tərəfindən vergi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması” təsdiq edilsin (əlavə olunur).
 5. Hüquq şöbəsinin müdiri Tural İsgəndərova tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi məqsədi ilə 3 gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilməsi üçün zəruri tədbirlər görülməsini təmin etsin.
 6. Kollegiyanın məsul katibi, Daxili nəzarət şöbəsinin müdir müavini Elnur Əliyevə tapşırılsın ki, bu Qərarın surətinin göndərilmə siyahısına uyğun çatdırılmasını təmin etsin.
 7. Bu Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
@@ -77,7 +77,7 @@ Q A Y D A S I
 · Misal: Tikintinin podratçısı “Podratçı” Məhdud Məsuliyyətli Cəmiyyətidirsə müvafiq xanalarda vergi ödəyicisinin adı və VÖEN-i qeyd edilir:
 7.3.3. 2.3-cü sətirdə binanın yerləşdiyi ünvan və layihə üzrə binanın nömrəsi;
 · Misal:
-7.3.4. 2.4-cü sətirdə tikintiyə icazə verən orqanın (qurumun) adı;[^1]
+7.3.4. 2.4-cü sətirdə tikintiyə icazə verən orqanın (qurumun) adı;[^2]
 · Misal:
 2.4. Tikintiyə icazə verən orqanın (qurumun) adı | Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi
 7.3.5. 2.5-ci sətirdə tikintiyə icazənin verilməsi barədə sənədin tarixi və nömrəsi;
@@ -266,39 +266,17 @@ Vergi orqanının rəhbəri _____________________________________ | Vergi ödəy
 imza adı, soyadı | imza adı, soyadı
 Şöbənin (bölmənin) rəisi _____________________________________
 imza adı, soyadı
-Azərbaycan Respublikası İqtisadiyyat
-Nazirliyinin Kollegiyasının
-22 dekabr 2020-ci il tarixli
-7 nömrəli qərarı ilə təsdiq edilmişdir.
-Məlumatı təqdim edən bankın adı[^2]
-Bankın VÖEN-i
-Dövr
-Banklar tərəfindən əlavə dəyər vergisi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması
-S/S | Əməliyyatın aparıldığı tarix | Daxili istinad nömrəsi | Xarici istinad nömrəsi | Əməliyyatın məbləği (manatla) | Kimdən | Kimə | Bank ödənişi | Əməliyyatın təyinatı
-Mədaxil | Məxaric | Ad | VÖEN | Vergi ödəyicisi olmadıqda FİN nömrəsi | Ödənişin aparıldığı və ya köçürüldüyü ölkənin adı | Bank hesabının nömrəsi | Bank hesabının valyutası | Bankın VÖEN-i (kodu) | Bank hesabının açıldığı ölkə | Ad | VÖEN | Vergi ödəyicisi olmadıqda FİN nömrəsi | Ödənişin aparıldığı və ya köçürüldüyü ölkənin adı | Bank hesabının nömrəsi | Bank hesabının valyutası | Bankın VÖEN-i (kodu) | Bank hesabının açıldığı ölkə | Vahid kod | Hesablar planı üzrə
- | DT | KT
-1
-2
-3
-4
-5
-6
-Məlumatı təqdim edən bankın adı Bankın VÖEN-i Dövr
-Banklar tərəfindən əlavə dəyər vergisi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat Formasına Əlavə
-S/S | Vergi ödəyicisinin | Bank hesabının | Dövrün əvvəlinə qalıq (manatla) | Dövrün sonuna qalıq (manatla)
-Adı | VÖEN-i | Nömrəsi | Valyutası
-1
-2
-3
-4
-5
+Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının 22 dekabr 2020-ci il tarixli 7 nömrəli qərarı ilə təsdiq edilmişdir. Məlumatı təqdim edən bankın adı[^3] Bankın VÖEN-i Dövr Bank əməliyyatları aparan şəxslər tərəfindən vergi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması[^4] / S/S Əməliyyatın aparıldığı tarix Daxili istinad nömrəsi Xarici istinad nömrəsi Əməliyyatın məbləği (manatla) Kimdən Kimə Bank ödənişi Əməliyyatın təyinatı / Mədaxil Məxaric Ad VÖEN Vergi ödəyicisi olmadıqda FİN nömrəsi Ödənişin aparıldığı və ya köçürüldüyü ölkənin adı Bank hesabının nömrəsi Bank hesabının valyutası Bankın VÖEN-i (kodu) Bank hesabının açıldığı ölkə Ad VÖEN Vergi ödəyicisi olmadıqda FİN nömrəsi Ödənişin aparıldığı və ya köçürüldüyü ölkənin adı Bank hesabının nömrəsi Bank hesabının valyutası Bankın VÖEN-i (kodu) Bank hesabının açıldığı ölkə Vahid kod Hesablar planı üzrə / DT KT / 1 / 2 / 3 / 4 / 5 / 6
+Məlumatı təqdim edən bankın adı Bankın VÖEN-i Dövr Bank əməliyyatları aparan şəxslər tərəfindən vergi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat Formasına Əlavə / S/S Vergi ödəyicisinin Bank hesabının Dövrün əvvəlinə qalıq (manatla) Dövrün sonuna qalıq (manatla) / Adı VÖEN-i Nömrəsi Valyutası / 1 / 2 / 3 / 4 / 5
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 dekabr 2020-ci il tarixli 7 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012220007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2021-ci il)
 2. 22 dekabr 2020-ci il tarixli 10 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012220001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2021-ci il)
+3. 10 may 2022-ci il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205100011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 may 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 22 dekabr 2020-ci il tarixli 10 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012220001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2021-ci il) ilə “Bina tikintisi fəaliyyəti ilə məşğul olan şəxslər tərəfindən yaşayış və qeyri-yaşayış sahələrinin təqdim edilməsi ilə bağlı hər bina üzrə verilməli məlumatın forması”nın tərtib edilməsi Qaydası”nın 7.3.4-cü yarımbəndində (hər iki halda) “orqanın” sözündən sonra “(qurumun)” sözü əlavə edilmişdir.
-[^2]: 22 dekabr 2020-ci il tarixli 7 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012220007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2021-ci il) ilə “Banklar tərəfindən əlavə dəyər vergisi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması” yeni redaksiyada təsdiq edilmişdir.
+[^1]: 10 may 2022-ci il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205100011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 may 2022-ci il) ilə qərarın adında və 4-cü hissəsində “Banklar tərəfindən əlavə dəyər vergisi” sözləri “Bank əməliyyatları aparan şəxslər tərəfindən vergi” sözləri ilə əvəz edilmişdir.
+[^2]: 22 dekabr 2020-ci il tarixli 10 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012220001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2021-ci il) ilə “Bina tikintisi fəaliyyəti ilə məşğul olan şəxslər tərəfindən yaşayış və qeyri-yaşayış sahələrinin təqdim edilməsi ilə bağlı hər bina üzrə verilməli məlumatın forması”nın tərtib edilməsi Qaydası”nın 7.3.4-cü yarımbəndində (hər iki halda) “orqanın” sözündən sonra “(qurumun)” sözü əlavə edilmişdir.
+[^3]: 22 dekabr 2020-ci il tarixli 7 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012220007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2021-ci il) ilə “Banklar tərəfindən əlavə dəyər vergisi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması” yeni redaksiyada təsdiq edilmişdir.
     əvvəlki redaksiyada deyilirdi:
      |  |  |  |  |  |  |  |  |  | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının 28 aprel 2020-ci il tarixli 1 nömrəli qərarı ilə təsdiq edilmişdir.
     Məlumatı təqdim edən bankın adı
@@ -317,3 +295,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4
     5
     ....
+[^4]: 10 may 2022-ci il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205100011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 may 2022-ci il) ilə “Banklar tərəfindən əlavə dəyər vergisi ödəyicilərinin hesabları üzrə aparılmış əməliyyatlar barədə elektron qaydada təqdim olunan məlumat forması”nda və həmin məlumat formasına Əlavədə “Banklar tərəfindən əlavə dəyər vergisi” sözləri “Bank əməliyyatları aparan şəxslər tərəfindən vergi” sözləri ilə əvəz edilmişdir.
