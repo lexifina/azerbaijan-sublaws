@@ -121,7 +121,7 @@ NİZAMNAMƏSİ
 6.9.3. Cəmiyyətin işçilərinə vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
 6.9.4. Cəmiyyətin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan əmrlər, sərəncamlar və göstərişlər verir;
 6.9.5. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla Cəmiyyətin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) Nazirliklə razılaşdırmaqla vəzifəyə təyin və vəzifədən azad edilməsinə, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;[^11]
-6.9.6. Cəmiyyətin fəaliyyətinə dair hesabatları (illik və yarımillik) və mühasibat balansını hazırlayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə İdarə Heyətinə təqdim edir;
+6.9.6. Cəmiyyətin fəaliyyətinə dair hesabatları (illik və yarımillik) və maliyyə hesabatlarını hazırlayır və qeyd olunan sənədləri kənar auditorun rəyi ilə birlikdə İdarə Heyətinə təqdim edir;[^12]
 6.9.7. etibarnamələr verir, banklarda hesablaşma hesabı və digər hesablar açır, hesabları və tədiyə tapşırıqlarını imzalayır;
 6.9.8. bu Nizamnamənin 6.4.11-ci və 6.4.12-ci yarımbəndlərinin tələbləri nəzərə alınmaqla əqdlər (o cümlədən xarici şirkətlərlə) bağlayır və onların yerinə yetirilməsini təmin edir;
 6.9.9. Cəmiyyətin, onun idarə, filial və nümayəndəliklərinin, habelə törəmə cəmiyyətlərinin istifadəsi üçün ayrılmış dövlət torpaqlarından təyinatı üzrə istifadə edilməsini təmin edir;
@@ -183,8 +183,9 @@ NİZAMNAMƏSİ
 12. Cəmiyyətin ləğvi və yenidən təşkili
 12.1. Cəmiyyətin ləğvi və yenidən təşkili Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51)
-2. 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 aprel 2022-ci il, № 80)
+1. 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 257)
+2. 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 aprel 2022-ci il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 409)
+3. 27 may 2022-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 574)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 2.1-ci bənd yeni redaksiyada verilmişdir.
@@ -210,3 +211,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.2.5. Cəmiyyətin elektron portalında yerləşdirilən istehsalçıların fəaliyyətinin monitorinqi məqsədilə və ya yerində monitorinq zamanı onlardan istehsal imkanları barədə yazılı və şifahi məlumatlar almaq;
 [^10]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.4.10-cu yarımbəndinə “hesabatlar almaq,” sözlərindən sonra “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
 [^11]: 5 mart 2022-ci il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.5-ci yarımbəndinə “vəzifəyə təyin” sözlərindən əvvəl “Nazirliklə razılaşdırmaqla” sözləri əlavə edilmişdir.
+[^12]: 27 may 2022-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 6.9.6-cı yarımbəndində “mühasibat balansını” sözləri “maliyyə hesabatlarını” sözləri ilə əvəz edilmişdir.
