@@ -209,7 +209,7 @@ SİYAHISI[^28]
 4.3. yeməklərin göndərilməsi və çatdırılma xidmətləri.
 5. Turizm sahəsi üzrə:
 5.1. mehmanxanalar və digər yerləşmə vasitələri xidmətləri göstərən müəssisələr;
-5.2. turagentliklərinin və turoperatorların fəaliyyəti
+5.2. turagentlərin və turoperatorların fəaliyyəti[^29]
 6. Maliyyə xidmətləri üzrə:
 6.1. maliyyə və sığorta fəaliyyəti (bank, bank olmayan kredit təşkilatları, lombardlar, sığorta təşkilatları, ödəniş xidmətləri).
 7. Digər sahələr üzrə:
@@ -235,8 +235,8 @@ SİYAHISI[^28]
 7.20. baytarlıq fəaliyyəti;
 7.21. heyvan sığınacaqları;
 7.22. istirahət və əyləncə məkanlarının, həmçinin uşaq əyləncə məkanlarının fəaliyyəti;
-7.23. mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və konfrans zallarının fəaliyyəti;[^29]
-7.24. hamam xidmətləri.[^30]
+7.23. mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və konfrans zallarının fəaliyyəti;[^30]
+7.24. hamam xidmətləri.[^31]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 iyun 2021-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 iyun 2021-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 668)
 2. 16 iyun 2021-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyun 2021-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 679)
@@ -254,10 +254,11 @@ SİYAHISI[^28]
 14. 26 yanvar 2022-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 yanvar 2022-ci il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 80)
 15. 30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 yanvar 2022-ci il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1543)
 16. 15 fevral 2022-ci il tarixli 40 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 fevral 2022-ci il, № 36, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 164)
-17. 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51)
+17. 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 258)
 18. 14 aprel 2022-ci il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 aprel 2022-ci il, № 78)
 19. 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84)
 20. 19 may 2022-ci il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106)
+21. 25 may 2022-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 iyun 2022-ci il, № 113)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “(COVID-19-a qarşı peyvənd sertifikatına malik olan) və ya COVID-19-a qarşı immunitet sertifikatı (COVID-19-dan sağalaraq immunitetə malik olan)” sözləri “(COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı)” sözləri ilə əvəz edilmişdir.
@@ -316,5 +317,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin SİYAHISI
     30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədinin olması, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olmasının tələb edildiyi iş və xidmət sahələrinin Siyahısı”nın adında “COVID-19-a qarşı peyvənd olunması” sözləri “etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının” sözləri ilə, “olmaları barədə təsdiqedici sənədinin” sözləri “olmanı təsdiq edən sənədinin” sözləri ilə əvəz edilmişdir.
-[^29]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin Siyahısı”nın 7.21-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.22-ci və 7.23-cü bəndlər əlavə edilmişdir.
-[^30]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7.23-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.24-cü bənd əlavə edilmişdir.
+[^29]: 25 may 2022-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədinin olması, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olmasının tələb edildiyi iş və xidmət sahələrinin Siyahısı”nın 5.2-ci bəndində “turagentliklərinin” sözü “turagentlərin” sözü ilə əvəz edilmişdir.
+[^30]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin Siyahısı”nın 7.21-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.22-ci və 7.23-cü bəndlər əlavə edilmişdir.
+[^31]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7.23-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.24-cü bənd əlavə edilmişdir.
