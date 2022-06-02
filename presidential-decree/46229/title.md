@@ -26,16 +26,16 @@ Ermənistan Respublikası silahlı qüvvələrinin 2020-ci il sentyabrın 27-də
 6.5-1. Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsinin müəyyən etdiyi giriş-çıxışın xüsusi rejiminin tətbiqinin təmin edilməsi.[^4]
 6.6. hərbi vəziyyət rejiminin təmin olunması üçün “Hərbi vəziyyət haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş digər tədbirlərin həyata keçirilməsi.[^5]
 7. Müvəqqəti komendantlıqlar aidiyyəti dövlət orqanları (qurumları) ilə birlikdə aşağıdakı vəzifələri yerinə yetirsinlər:
-7.1. Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik ilə birlikdə minalardan təmizləmə və zərərsizləşdirmə işlərinin aparılması üçün zəruri tədbirlər görülməsi;
+7.1. Azərbaycan Respublikasının Minatəmizləmə Agentliyi ilə birlikdə minalardan təmizləmə və zərərsizləşdirmə işlərinin aparılması üçün zəruri tədbirlər görülməsi;
 7.2. Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti ilə birlikdə terrorçuluq, casusluq, təxribat və Azərbaycan Respublikasına qarşı yönəldilmiş digər qanunazidd fəaliyyətin qarşısının alınması;
 7.3. Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi ilə birlikdə energetika qurğularının, o cümlədən hidrotexniki qurğuların vəziyyətinin ilkin qiymətləndirilməsi, yanğınların, təbii fəlakətlərin və texnogen qəzaların nəticələrinin aradan qaldırılması və zərurət yarandıqda, müvafiq mülki müdafiə tədbirlərinin yerinə yetirilməsi;
 7.4. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi ilə birlikdə infrastruktur obyektlərinin, torpaq sahələrinin və digər daşınmaz əmlak obyektlərinin ilkin inventarlaşdırılması və mühafizəsi;
 7.5. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi ilə birlikdə kənd təsərrüfatı üçün yararlı torpaqların müəyyənləşdirilməsi, kənd təsərrüfatı texnikası və istehsal vasitələrinin, kənd təsərrüfatı heyvanlarının uçotunun aparılması, saxlanılması və mühafizəsi, fitosanitar və epizootik vəziyyətin ilkin qiymətləndirilməsi;
-7.6. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ilə birlikdə zəruri rabitə şəbəkəsinin qurulması;
+7.6. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə zəruri rabitə şəbəkəsinin qurulması;
 7.7. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi ilə birlikdə ətraf mühitin qorunması, topoqrafiya və xəritəçəkmə işlərinin aparılması, təbii sərvətlərdən səmərəli istifadə məqsədilə onların ilkin qiymətləndirilməsi və mühafizəsi;
 7.8. Azərbaycan Respublikasının Mədəniyyət Nazirliyi ilə birlikdə tarix və mədəniyyət obyektlərinin (abidələrinin və müəssisələrinin) ilkin inventarlaşdırılması və mühafizəsi.
 8. Azərbaycan Respublikasının Müdafiə Nazirliyi və Azərbaycan Respublikasının Daxili İşlər Nazirliyi işğaldan azad olunmuş ərazilərdə giriş-çıxışın xüsusi rejiminin tətbiqini təmin etsinlər.
-9. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi və Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti işğaldan azad edilmiş ərazilərdə dövlət orqanlarının (qurumlarının) əməkdaşlarının rabitə ilə təmin olunmasını təşkil etsinlər.
+9. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi və Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti işğaldan azad edilmiş ərazilərdə dövlət orqanlarının (qurumlarının) əməkdaşlarının rabitə ilə təmin olunmasını təşkil etsinlər.
 10. Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının İcbari Tibbi Sığorta üzrə Dövlət Agentliyi işğaldan azad olunmuş ərazilərdə fəaliyyət göstərən dövlət orqanlarının (qurumlarının) əməkdaşlarına təxirəsalınmaz tibbi yardım göstərilməsinin və digər səhiyyə xidmətlərinin təşkili məqsədilə zəruri tədbirlər görsünlər.
 11. “Azərişıq” Açıq Səhmdar Cəmiyyəti, “Azərsu” Açıq Səhmdar Cəmiyyəti və Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi işğaldan azad olunmuş ərazilərdə dövlət orqanlarının (qurumlarının) normal fəaliyyəti üçün müvafiq binaların elektrik enerjisi, su və təbii qaz ilə təminatını həyata keçirsinlər.
 12. “Azərkosmos” Açıq Səhmdar Cəmiyyəti işğaldan azad olunmuş ərazilərin peyk təsvirlərini, digər geoinformasiya məlumatlarını və müxtəlif məzmunlu təhlilləri müvafiq dövlət orqanlarının (qurumlarının) sorğuları əsasında onlara təqdim etsin.
@@ -49,7 +49,9 @@ Bakı şəhəri, 29 oktyabr 2020-ci il
 № 1170
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 11 dekabr 2020-ci il tarixli 1210 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 dekabr 2020-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, I kitab, maddə 1472)
-4 fevral 2021-ci il tarixli 1278 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 fevral 2021-ci il, № 26, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 2 maddə 120)
+2. 4 fevral 2021-ci il tarixli 1278 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 fevral 2021-ci il, № 26, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2 maddə 120)
+3. 26 may 2021-ci il tarixli 1345 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 27 may 2021-ci il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 452)
+4. 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 463)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 dekabr 2020-ci il tarixli 1210 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Preambulanın ikinci abzasından “və “Hərbi vəziyyət elan edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 27 sentyabr tarixli 1166 nömrəli Fərmanından irəli gələn vəzifələrin icrasının təmin olunması” sözləri çıxarılmışdır.
