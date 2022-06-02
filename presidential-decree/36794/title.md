@@ -2,7 +2,7 @@ Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Na
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ilə Polşa Respublikasının infrastruktur və tikinti naziri və dəniz iqtisadiyyatı və daxili naviqasiya naziri arasında nəqliyyat və nəqliyyat infrastrukturu sahəsində əməkdaşlıq haqqında 2017-ci il iyunun 27-də Varşava şəhərində imzalanmış Anlaşma Memorandumu təsdiq edilsin.
-2. Bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumu qüvvəyə mindikdən sonra Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi onun müddəalarının həyata keçirilməsini təmin etsin.
+2. Bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumu qüvvəyə mindikdən sonra Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi onun müddəalarının həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi Anlaşma Memorandumunun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Polşa Respublikası Hökumətinə bildiriş göndərsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -23,3 +23,5 @@ Tərəflər arasında qarşılıq prinsipi əsasında qarşılıqlı faydalı ə
 nəqliyyat və nəqliyyat infrastrukturu sahələrində beynəlxalq təcrübə mübadiləsinin faydalarını və həmin sahələrin hər iki dövlətin iqtisadi və sosial inkişafı üçün əhəmiyyətini nəzərə alaraq;
 nəqliyyat dəhlizlərinin inkişafının faydalarını, xüsusilə Transxəzər Beynəlxalq Nəqliyyat Marşrutunun inkişaf etdirilməsinin perspektivlərini və intermodal daşımaların əhəmiyyətli inkişafını nəzərə alaraq;
 aşağıdakılar barədə razılığa gəldilər:
+
+[^1]: 31 may 2022-ci il tarixli 1697 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
