@@ -13,7 +13,7 @@ Azərbaycan Milli Elmlər Akademiyasının prezidenti
 Azərbaycan Respublikasının mədəniyyət naziri
 Azərbaycan Respublikasının təhsil naziri
 Azərbaycan Respublikasının səhiyyə naziri
-Azərbaycan Respublikasının nəqliyyat, rabitə və yüksək texnologiyalar naziri
+Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat naziri[^3]
 Azərbaycan Respublikasının ekologiya və təbii sərvətlər naziri
 Azərbaycan Yazıçılar Birliyinin sədri
 Azərbaycan Rəssamlar İttifaqının sədri
@@ -35,6 +35,7 @@ Bakı şəhəri, 8 aprel 2015-ci il
 1. 21 aprel 2017-ci il tarixli 1347 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 4, maddə 561)
 2. 23 may 2018-ci il tarixli 91 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №5, maddə 959)
 3. 19 aprel 2021-ci il tarixli 1319 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 20 aprel 2021-ci il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 324)
+4. 31 may 2022-ci il tarixli 1704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 472)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 aprel 2017-ci il tarixli 1347 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Komissiyanın üzvləri” hissəsində “Mehriban Əliyeva – Heydər Əliyev Fondunun prezidenti” sətri hissənin birinci sətri olmaqla, yeni redaksiyada verilmişdir.
@@ -83,3 +84,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Arif Məlikov –Xalq Artisti
     Ömər Eldarov – Xalq Rəssamı
     Eldar Quliyev – Azərbaycan Peşəkar Kinorejissorlar Gildiyasının prezidenti
+[^3]: 31 may 2022-ci il tarixli 1704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
