@@ -15,7 +15,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 3.3. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın və bu Fərmanın 2-ci hissəsi ilə təsdiq edilmiş “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın icrasını təmin etmək üçün zəruri tədbirlər görsün;
 3.4. bu Fərmandan irəli gələn digər məsələləri həll etsin.
-4. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi:
+4. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi:[^1]
 4.1. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın və bu Fərmanın 2-ci hissəsi ilə təsdiq edilmiş “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın icrasını təmin etmək üçün zəruri tədbirlər görsün;
 4.2. Dövlət Proqramının icrasının gedişi barədə ildə bir dəfə Azərbaycan Respublikasının Prezidentinə məlumat versin.
 5. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
@@ -27,7 +27,7 @@ Bakı şəhəri, 27 iyun 2019-cu il
 Uçuşların təhlükəsizliyinin təmin edilməsi
 QAYDASI
 1. ÜMUMİ MÜDDƏALAR
-1.1. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikasının Qanununa, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə, o cümlədən Beynəlxalq Mülki Aviasiya Təşkilatının (İCAO) standartlarına, tövsiyə olunan təcrübəsinə və Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin (bundan sonra - Nazirlik) normativ hüquqi aktlarına uyğun olaraq hazırlanmışdır və mülki aviasiya sahəsində uçuşların təhlükəsizliyinin təmin edilməsi qaydasını müəyyənləşdirir.
+1.1. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikasının Qanununa, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə, o cümlədən Beynəlxalq Mülki Aviasiya Təşkilatının (İCAO) standartlarına, tövsiyə olunan təcrübəsinə və Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra - Nazirlik) normativ hüquqi aktlarına uyğun olaraq hazırlanmışdır və mülki aviasiya sahəsində uçuşların təhlükəsizliyinin təmin edilməsi qaydasını müəyyənləşdirir. [^2]
 1.2. Bu Qayda mülki aviasiya sahəsində uçuşların təhlükəsizliyinin idarə edilməsinə, o cümlədən uçuşların təhlükəsizliyinin yüksək səviyyəsinin əldə olunmasına, aviasiya hadisələrinin və aviasiya insidentlərinin (bundan sonra - aviasiya hadisələri) sayının müntəzəm azaldılmasına, risklərin idarə olunmasına, habelə beynəlxalq standartlarına və tövsiyə olunan təcrübənin səmərəli tətbiqinə yönəldilmiş təşkilati tədbirlərin məcmusundan ibarətdir.
 1.3. Bu Qaydanın əsas məqsədi Azərbaycan Respublikasında mülki aviasiya sahəsində uçuşların təhlükəsizliyinin məqbul hesab edilən səviyyəsini əldə etmək, təhlükə mənbələrinin aşkarlanması və risklərə nəzarət yolu ilə uçuşların təhlükəsizliyinin daha yüksək səviyyəsinə nail olmaqdır.
 2. ƏSAS ANLAYIŞLAR
@@ -309,7 +309,7 @@ dövlətin vəzifələri
 3. uçuşların təhlükəsizliyi ilə bağlı məlumat və təcrübə mübadiləsi.
 8. Dövlət Proqramının maliyyə təminatı
 8.1. Uçuşların təhlükəsizliyinin təmin edilməsi xərclərinin Azərbaycan Respublikasının qanunlarına, beynəlxalq qayda və təcrübəyə uyğun olaraq aşağıdakı mənbələr hesabına maliyyələşdirilməsi nəzərdə tutulur:
-8.1.1. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üçün müvafiq il üzrə dövlət büdcəsində nəzərdə tutulmuş vəsait;
+8.1.1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üçün müvafiq il üzrə dövlət büdcəsində nəzərdə tutulmuş vəsait; [^3]
 8.1.2. yerli və xarici investisiyalar;
 8.1.3. beynəlxalq təşkilatların və xarici dövlətlərin maliyyə vəsaiti;
 8.1.4. büdcədənkənar fondlar;
@@ -338,17 +338,24 @@ Sıra №-si | Tədbirin adı | İcraçı orqanlar | İcra müddəti (illər üz
 10.1.3 | Uçuşların təhlükəsizliyi ilə bağlı məcburi və könüllü qaydada verilməli olan məlumatlara dair normativ hüquqi aktların hazırlanması | Dövlət Mülki Aviasiya Agentliyi | 2019-2021
 10.2. Uçuşların təhlükəsizliyinin təmin edilməsi sahəsində kadr siyasəti
 10.2.1. | İxtisaslaşmış texniki personalın hazırlanması və uçuşların təhlükəsizliyinə cəlb edilməsi | Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Dövlət Mülki Aviasiya Agentliyi | 2019-2020
-10.2.2. | Aviasiya personalı üçün təlimlərin təşkili | Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Dövlət Mülki Aviasiya Agentliyi | mütəmadi
+10.2.2. | Aviasiya personalı üçün təlimlərin təşkili | Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Dövlət Mülki Aviasiya Agentliyi | mütəmadi
 10.3. Uçuşların təhlükəsizliyi sahəsində nəzarət
-10.3.1. | Uçuşların təhlükəsizliyinin təmin edilməsinin davamlı monitoringi | Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Dövlət Mülki Aviasiya Agentliyi | mütəmadi
+10.3.1. | Uçuşların təhlükəsizliyinin təmin edilməsinin davamlı monitoringi | Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Dövlət Mülki Aviasiya Agentliyi | mütəmadi
 10.3.2. | Uçuşların təhlükəsizliyinin təmin edilməsi üçün müfəttiş yoxlamalarının həyata keçirilməsi | Dövlət Mülki Aviasiya Agentliyi | mütəmadi
 10.4. Uçuşların təhlükəsizliyi sahəsində risklərin idarə olunması
 10.4.1. | Şəhadətnamə, sertifikat və uçuşa icazələrin verilməsi mexanizminin təkmilləşdirilməsi | Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Dövlət Mülki Aviasiya Agentliyi | 2019-2021
 10.4.2. | Uçuşların təhlükəsizliyinin təmin edilməsi sisteminin təkmilləşdirilməsi üzrə öhdəliklərin icrası | Dövlət Mülki Aviasiya Agentliyi, xidmət təminatçıları | 2019-2022
 10.4.3. | Aviasiya hadisələri və insidentlərinin araşdırılması | Dövlət Mülki Aviasiya Agentliyi, Baş Prokurorluq | mütəmadi
 10.4.4. | Uçuşların təhlükəsizliyinin təmin edilməsi üçün təhlükəli amillərin aşkar edilməsi və risklərin qiymətləndirilməsi | Dövlət Mülki Aviasiya Agentliyi | mütəmadi
-10.4.5. | Uçuşların təhlükəsizliyi sahəsində nəzarətin təmin edilməsi və aşkar edilən nöqsanların aradan qaldırılması | Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi. Dövlət Mülki Aviasiya Agentliyi | mütəmadi
+10.4.5. | Uçuşların təhlükəsizliyi sahəsində nəzarətin təmin edilməsi və aşkar edilən nöqsanların aradan qaldırılması | Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi. Dövlət Mülki Aviasiya Agentliyi | mütəmadi
 10.4.6. | Uçuşların təhlükəsizliyinin sahəsində effektivliyin artırılması üçün tədbirlər görülməsi | Dövlət Mülki Aviasiya Agentliyi | mütəmadi
 10.5. Uçuşların təhlükəsizliyi sahəsində məlumatlandırma
 10.5.1. | Uçuşların təhlükəsizliyinə dair məlumatların toplanması, təhlili və mübadiləsi | Dövlət Mülki Aviasiya Agentliyi, xidmət təminatçıları | mütəmadi
 10.5.2. | Aviasiya hadisələri haqqında məcburi və könüllü verilməli olan məlumatların vahid sisteminin yaradılması | Dövlət Mülki Aviasiya Agentliyi | 2019-2020
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^2]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 1.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 8.1.1-ci, 10.2.2-ci, 10.3.1-ci və 10.4.5-ci yarımbəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.

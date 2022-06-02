@@ -4,9 +4,9 @@ Azərbaycan Respublikasında dövlət idarəçiliyində operativliyin və səmə
 Görülmüş işlərin davamı kimi, ölkədə “Elektron hökumət”in inkişafı, “rəqəmsal hökumət”ə keçidin təmin edilməsi, dövlət qurumlarının informasiya texnologiyalarına, elektron xidmətlərin yaradılmasına və göstərilməsinə tələb olunan dövlət xərclərinin optimallaşdırılması, informasiya sistemlərinin fəaliyyətinin daha müasir standartlar əsasında keyfiyyətli, dayanıqlı və təhlükəsiz infrastrukturda təşkilinin təmin edilməsi, vətəndaşların bu imkanlardan sərbəst istifadəsi məqsədilə “bulud” texnologiyasının tətbiqi məqsədəuyğundur. Dövlət informasiya sistemlərinin və ehtiyatlarının formalaşdırılması, saxlanılması, aparılması və inteqrasiyasının effektiv təşkili yolu ilə dövlət idarəçiliyində xərclərin azaldılması və dövlət qurumları arasında koordinasiyanın yüksəldilməsi “Hökumət buludu”nun (G-cloud) yaradılmasını zəruri edir.
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin 2016-cı il 6 dekabr tarixli 1138 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasında telekommunikasiya və informasiya texnologiyalarının inkişafına dair Strateji Yol Xəritəsi”nin Tədbirlər Planı”nın 2.4.5-ci yarımbəndinin icrası ilə əlaqədar qərara alıram:
 1. “Hökumət buludu” (G-cloud) Konsepsiyası” təsdiq edilsin (əlavə olunur).
-2. “Hökumət buludu” (G-cloud) Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Data Mərkəzinin (bundan sonra – Data Mərkəzi) infrastrukturunda yaradılsın.
-3. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi “Hökumət buludu”nun operatoru (bundan sonra – operator) təyin edilsin.
-4. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi:
+2. “Hökumət buludu” (G-cloud) Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Data Mərkəzinin (bundan sonra – Data Mərkəzi) infrastrukturunda yaradılsın. [^1]
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi “Hökumət buludu”nun operatoru (bundan sonra – operator) təyin edilsin.
+4. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi:
 4.1. Azərbaycan Respublikasında dövlət orqanlarının, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin, büdcə təşkilatlarının, publik hüquqi şəxslərin (bundan sonra – dövlət qurumları) dövlət informasiya sistemlərinin və ehtiyatlarının Data Mərkəzində saxlanılmasını, həmçinin “Hökumət buludu”ndan istifadəni təşkil etsin;
 4.2. Data Mərkəzində və “bulud” texnologiyasına əsaslanan “bulud” xidmət modellərində dövlət informasiya sistemlərinin və ehtiyatlarının formalaşdırılması və aparılması, elektron xidmətlərin təşkili üçün texnoloji mühiti təmin etsin;
 4.3. dövlət informasiya sistemlərinin və ehtiyatlarının Data Mərkəzində yerləşdirilməsi, habelə “Hökumət buludu”nun idarə edilməsi, saxlanılması və təkmilləşdirilməsi ilə bağlı tələb olunan vəsait barədə hər təqvim ili ərzində Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər versin;
@@ -14,7 +14,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi:
 5.1. informasiya ehtiyatları və sistemləri, habelə elektron xidmətlərlə bağlı dövlət qurumlarının təqdim etdikləri layihələrə texniki və səmərəlilik baxımından məqsədəuyğunluq barədə rəy verilməsi zamanı operatorun “Hökumət buludu”ndan istifadə ilə bağlı texniki tələblərini nəzərə alsın;
 5.2. dövlət qurumları tərəfindən dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”nda formalaşdırılması, aparılması və təkmilləşdirilməsi, o cümlədən elektron xidmətlərin təşkili və göstərilməsi ilə bağlı dəstək tədbirləri görsün;
-5.3. dövlət qurumlarının Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi Keçid Planına uyğun olaraq Data Mərkəzində yerləşdirilmiş dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”nda formalaşdırılmasına operatorla birgə nəzarət etsin.[^1]
+5.3. dövlət qurumlarının Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi Keçid Planına uyğun olaraq Data Mərkəzində yerləşdirilmiş dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”nda formalaşdırılmasına operatorla birgə nəzarət etsin.[^2]
 6. Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti:
 6.1. dövlət qurumlarının “Hökumət buludu”na qoşulması üçün onları zəruri telekommunikasiya kanalları ilə təmin etsin;
 6.2. “Hökumət buludu”nun təhlükəsizliyinin təmin edilməsi üçün operatorla birgə müvafiq tədbirlər görsün.
@@ -22,7 +22,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 7.1. dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”nda yerləşdirilməsini, aparılmasını və təkmilləşdirilməsini, o cümlədən elektron xidmətlərin təşkilini və göstərilməsini təmin etsinlər;
 7.2. “Hökumət buludu”nda dövlət informasiya sistemlərinin və ehtiyatlarının aparılması xərcləri ilə bağlı tələb olunan vəsait barədə hər təqvim ili ərzində Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər versinlər.
 8. Azərbaycan Respublikasının Nazirlər Kabineti:
-8.1. dövlət informasiya sistemlərinin və ehtiyatlarının mərhələli şəkildə “Hökumət buludu”na Keçid Planını Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin təklifləri əsasında üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;[^2]
+8.1. dövlət informasiya sistemlərinin və ehtiyatlarının mərhələli şəkildə “Hökumət buludu”na Keçid Planını Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin təklifləri əsasında üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;[^3]
 8.2. bu Fərmanın 4.3-cü və 7.2-ci bəndlərində qeyd edilən təkliflər əsasında tələb olunan vəsaitin cari ilin və növbəti illərin dövlət büdcəsində nəzərə alınması üçün müvafiq tədbirlər görsün;
 8.3. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 8.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -218,7 +218,9 @@ Məlumat sistemlərini, infrastrukturu, hesablama şəbəkələrini və ya fərd
 · Data Mərkəzinin ölkənin milli məlumat məkanına və “Hökumət buludu”nun ölkənin regional informasiya mərkəzinə çevrilməsi.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 avqust 2020-ci il tarixli 1140 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 avqust 2020-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-cü il, № 8, maddə 1043)
+2. 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 463)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 avqust 2020-ci il tarixli 1140 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bənddə “bu Fərmanın 8.1-ci bəndində qeyd edilən” sözləri “Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi” sözləri ilə əvəz edilmişdir.
-[^2]: 18 avqust 2020-ci il tarixli 1140 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8.1-ci bənd ləğv edilmişdir.
+[^1]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2–4-cü hissələrində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^2]: 18 avqust 2020-ci il tarixli 1140 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bənddə “bu Fərmanın 8.1-ci bəndində qeyd edilən” sözləri “Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi” sözləri ilə əvəz edilmişdir.
+[^3]: 18 avqust 2020-ci il tarixli 1140 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8.1-ci bənd ləğv edilmişdir.
