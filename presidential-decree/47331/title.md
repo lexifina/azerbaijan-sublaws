@@ -6,14 +6,19 @@ Hazırda genişzolaqlı internet şəbəkəsi ölkənin bütün ərazisində tə
 Təhlillər göstərir ki, hazırkı mərhələdə rəqəmsal xidmət sahələrinin profil üzrə idarə edilməsinin mühüm strateji əhəmiyyəti vardır. Sahəvi rabitə operatorları zəruri infrastruktur və məlumat təminatçısı funksiyasını yerinə yetirərək, rəqəmsal cəmiyyətin, o cümlədən innovasiya nəhənglərinin fəaliyyət göstərdiyi texnologiya bölgələrinin təşəkkülünə mühüm töhfə verir.
 Rəqəmsal transformasiya sahəsində həyata keçirilən dövlət siyasəti üzrə idarəetmə, əlaqələndirmə və nəzarət mexanizmlərinin təkmilləşdirilməsi, kommersiya fəaliyyəti ilə yanaşı, dövlət və ictimai əhəmiyyət daşıyan funksiyaların effektiv həyata keçirilməsi tələb olunur.
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, ölkədə müasir telekommunikasiya və rəqəmsal arxitektura quruculuğunun idarə olunması, eləcə də müxtəlif sahələrdə rəqəmsal xidmətlər və həllər üzrə platformanın inkişaf etdirilməsi sahəsində işlərin effektiv əlaqələndirilməsi məqsədilə qərara alıram:
-1. Rəqəmsal transformasiya sahəsində fəaliyyətin təşkili, əlaqələndirilməsi və həyata keçirilməsi Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinə həvalə edilsin.
+1. Rəqəmsal transformasiya sahəsində fəaliyyətin təşkili, əlaqələndirilməsi və həyata keçirilməsi Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə həvalə edilsin.[^1]
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. Azərbaycan Respublikasında rəqəmsal transformasiya konsepsiyasının layihəsini dörd ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
-3. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi:
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi:
 3.1. tabeliyindəki “Aztelekom” MMC-nin, “Bakı Telefon Rabitəsi” MMC-nin, “Azerbaijan International Telecom” (AzInTelecom)” MMC-nin və “Azərpoçt” MMC-nin fəaliyyətinin ölkənin rəqəmsal transformasiya siyasətinə uyğun olaraq təşkilinə, informasiya-telekommunikasiya şəbəkəsindən dayanıqlı və təhlükəsiz istifadənin təmin edilməsinə, habelə mütərəqqi korporativ idarəetmə prinsiplərinin tətbiqinə və dövlət-özəl sektor tərəfdaşlığının inkişafına dair təkliflərini dörd ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 3.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 aprel 2021-ci il
 № 1325
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 464)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci və 3-cü hissələrində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.

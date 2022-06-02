@@ -1,7 +1,7 @@
 “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxsin yaradılması haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasında kosmik fəaliyyət sahəsində əldə edilmiş uğurların və inkişafın davam etdirilməsi, dünyada gedən sürətli texnoloji tərəqqidən ölkəmizin daha çox faydalanması, kosmik fəaliyyət sahəsində idarəetmə, tənzimləmə, əlaqələndirmə və nəzarət mexanizmlərinin təkmilləşdirilməsi məqsədilə qərara alıram:
-1. “Azərkosmos” Açıq Səhmdar Cəmiyyətinin əsasında Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxs (bundan sonra – Agentlik) yaradılsın.
+1. “Azərkosmos” Açıq Səhmdar Cəmiyyətinin əsasında Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxs (bundan sonra – Agentlik) yaradılsın.[^1]
 2. Agentlik “Azərkosmos” Açıq Səhmdar Cəmiyyətinin hüquqi varisidir, Cəmiyyətin hüquq və öhdəlikləri, habelə əmlakı Agentliyə keçir.
 3. Müəyyən edilsin ki:
 3.1. Agentlik kosmik fəaliyyət sahəsində dövlət siyasətinin formalaşmasında və həyata keçirilməsində iştirak edən, bu sahədə tənzimləməni və nəzarəti, telekommunikasiya, Yer müşahidə və digər təyinatlı peyklərin orbitə çıxarılması, idarə edilməsi və istismarı sahəsində ümumdövlət və ictimai əhəmiyyət daşıyan funksiyaları həyata keçirən, beynəlxalq kosmik layihələrdə iştirak edən, müvafiq beynəlxalq təşkilatlarla və xarici dövlətlərin aidiyyəti dövlət qurumları ilə kosmosdan dinc məqsədlərlə istifadə sahəsində əməkdaşlıq edən publik hüquqi şəxsdir;
@@ -16,7 +16,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.2.1. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Agentliyin nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi, onların dəyişdirilməsi;
 4.2.2. Agentliyin strukturunun təsdiqi;
 4.2.3. “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 3.3-cü maddəsinə uyğun olaraq Agentliyin mənfəətinin dövlət büdcəsinə köçürülməsi barədə qərar qəbul edilməsi.
-4.3. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinə (bundan sonra – Nazirlik):
+4.3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə (bundan sonra – Nazirlik):
 4.3.1. Agentliyin İdarə Heyəti sədrinin müavinlərinin vəzifəyə təyin və vəzifədən azad edilməsi;
 4.3.2. Agentliyin inkişaf istiqamətlərinin müəyyən edilməsi, illik maliyyə hesabatlarının təsdiqi;
 4.3.3. Agentliyin təsərrüfat cəmiyyətlərinin yaradılmasına və ya onlarda iştirak etməyə, idarə, filial və nümayəndəliklərinin yaradılmasına razılıq verilməsi;
@@ -39,3 +39,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 aprel 2021-ci il
 № 1326
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 464)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsində və 4.3-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
