@@ -5,3 +5,6 @@ Qüvvəyəminmə, müddət və ləğvetmə
 3. Bu Sazişin qüvvədən düşməsi onun qüvvədə olduğu müddətdə başlanılmış proqramların və layihələrin tamamlanmasınadək yerinə yetirilməsinə təsir etmir.
 Bakı şəhərində 2019-cu il 14 mart tarixində, hər biri Azərbaycan və ingilis dillərində olmaqla, iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Təfsir zamanı fikir ayrılığı yarandığı təqdirdə, ingilis dilində olan mətnə üstünlük verilir.
 Azərbaycan Respublikası Hökuməti adından (imza) | Əfqanıstan İslam Respublikası Hökuməti adından (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+31 may 2022-ci il tarixli 1694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 462)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

@@ -98,17 +98,17 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 4.1.5. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi;
 4.1.6. Azərbaycan Respublikasının Təhsil Nazirliyi;
 4.1.7. Azərbaycan Respublikasının Səhiyyə Nazirliyi;
-4.1.8. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi;
+4.1.8. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi;[^10]
 4.1.9. Azərbaycan Respublikasının Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi;
 4.1.10. Azərbaycan Respublikasının Dövlət Statistika Komitəsi;
 4.1.11. Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi;
 4.1.12. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti;
 4.1.13. Azərbaycan Respublikasının Dövlət Sərhəd Xidməti;
 4.1.14. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti;
-4.1.14-1. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi;[^10]
+4.1.14-1. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi;[^11]
 4.1.15. Kredit büroları;
 4.1.16. Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi;
-4.1.16-1. İcbari Tibbi Sığorta üzrə Dövlət Agentliyi;[^11]
+4.1.16-1. İcbari Tibbi Sığorta üzrə Dövlət Agentliyi;[^12]
 4.1.17. “Azərişıq” Açıq Səhmdar Cəmiyyəti;
 4.1.18. “Azərsu” Açıq Səhmdar Cəmiyyəti;
 4.1.19. Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi;
@@ -274,5 +274,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^8]: 27 oktyabr 2021-ci il tarixli 1470 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 2.7-ci bəndində “tabeliyində” sözü “Tabeliyində” sözü ilə əvəz edilmişdir.
     29 dekabr 2021-ci il tarixli 1541 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 2.7-ci bəndinə “məlumatları” sözündən sonra “, o cümlədən həqiqi hərbi xidmətdə (toplanışda) olduğu zaman “Hərbi qulluqçuların dövlət icbari şəxsi sığortası haqqında” Azərbaycan Respublikası Qanununun 5-ci maddəsinin “a”, “b”, “c” və “ç” bəndlərində nəzərdə tutulmuş hallarla nəticələnməyən xəsarət (yaralanma, travma, kontuziya) barədə arayışı” sözləri əlavə edilmişdir.
 [^9]: 29 dekabr 2021-ci il tarixli 1541 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 2.9-cu və 2.10-cu bəndlər əlavə edilmişdir.
-[^10]: 18 may 2021-ci il tarixli 1338 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin yeni məzmunda 4.1.14-1-ci yarımbənd əlavə edilmişdir.
-[^11]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4-cü hissəsinə yeni məzmunda 4.1.16-1-ci yarımbənd əlavə edilmişdir.
+[^10]: 31 may 2022-ci il tarixli 1694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4.1.8-ci yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^11]: 18 may 2021-ci il tarixli 1338 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin yeni məzmunda 4.1.14-1-ci yarımbənd əlavə edilmişdir.
+[^12]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4-cü hissəsinə yeni məzmunda 4.1.16-1-ci yarımbənd əlavə edilmişdir.
