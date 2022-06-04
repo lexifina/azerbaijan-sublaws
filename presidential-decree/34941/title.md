@@ -2,7 +2,7 @@ Azərbaycan Respublikası, Gürcüstan, Moldova Respublikası, Türkiyə Respubl
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikası, Gürcüstan, Moldova Respublikası, Türkiyə Respublikası və Ukrayna mülki aviasiya hakimiyyəti orqanları arasında ICAO çərçivəsində əməkdaşlığa və ICAO orqanlarında təmsilçiliyə dair 2014-cü il dekabrın 1-də Kiyev şəhərində imzalanmış Anlaşma Memorandumu təsdiq edilsin.
-2. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.[^1]
+2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi Anlaşma Memorandumunun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Gürcüstan, Moldova Respublikası, Türkiyə Respublikası və Ukrayna tərəflərinə bildiriş göndərsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -58,6 +58,8 @@ Ukraynanın
 mülki aviasiya hakimiyyəti orqanları adından
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 sentyabr 2018-ci il tarixli 277 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 9, maddə 1840)
+2. 31 may 2022-ci il tarixli 1698 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 466)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 sentyabr 2018-ci il tarixli 277 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Dövlət Mülki Aviasiya Administrasiyası” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi” sözləri ilə əvəz edilmişdir.
+    31 may 2022-ci il tarixli 1698 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
