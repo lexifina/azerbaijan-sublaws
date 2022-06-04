@@ -11,7 +11,7 @@ Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müa
 Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti rəisinin birinci müavini
 İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini
 Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin İdarə Heyəti sədrinin birinci müavini
-Bakı Şəhər İcra Hakimiyyəti başçısının müavini
+yerli icra hakimiyyəti başçılarının birinci müavinləri və ya müavinləri. [^1]
 Bakı şəhəri Nərimanov Rayon İcra Hakimiyyəti başçısının birinci müavini
 Bakı şəhəri Pirallahı Rayon İcra Hakimiyyəti başçısının birinci müavini
 Bakı şəhəri Nizami Rayon İcra Hakimiyyəti başçısının müavini
@@ -29,3 +29,10 @@ Bakı şəhəri Yasamal Rayon İcra Hakimiyyəti başçısının müavini.
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 2 oktyabr 2021-ci il
 № 289
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 iyun 2022-ci il tarixli 220 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 661)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 iyun 2022-ci il tarixli 220 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “Komissiyanın üzvləri” bölməsinin səkkizinci abzası yeni redaksiyada verilmişdir və doqquzuncu-iyirminci abzasları ləğv edilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Bakı Şəhər İcra Hakimiyyəti başçısının müavini
