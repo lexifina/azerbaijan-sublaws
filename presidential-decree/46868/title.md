@@ -63,8 +63,8 @@ Azərbaycan Respublikasının İqtisadi Şurası haqqında
 4.5.5. Şuranın qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olmaq, onlara dair rəy və təkliflər vermək;
 4.5.6. təmsil etdikləri qurumun Şura üzrə koordinatorunu müəyyən etmək;
 4.5.7. Şuranın fəaliyyəti ilə bağlı digər hüquqları həyata keçirmək.
-4.6. Şuranın fəaliyyətinin təşkili ilə bağlı işləri Azərbaycan Respublikasının Mərkəzi Bankında fəaliyyət göstərən Şuranın Katibliyi həyata keçirir.
-4.7. Şuranın Katibliyinin tərkibini Azərbaycan Respublikasının Mərkəzi Bankı müəyyən edir.
+4.6. Şuranın fəaliyyətinin təşkili ilə bağlı işləri Azərbaycan Respublikasının Nazirlər Kabinetində fəaliyyət göstərən Şuranın Katibliyi həyata keçirir.[^1]
+4.7. Şuranın Katibliyinin tərkibini Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.[^2]
 4.8. Şuranın Katibliyi aşağıdakı vəzifələri yerinə yetirir:
 4.8.1. Şuranın fəaliyyəti ilə bağlı sədrin tapşırıqlarını icra edir və Şuranın fəaliyyətinin təşkilati təminatını həyata keçirir;
 4.8.2. Şura üzvlərinin təklifləri əsasında Şuranın iclaslarının gündəliyini hazırlayır və təsdiq olunması üçün Şuranın sədrinə təqdim edir;
@@ -81,3 +81,9 @@ Azərbaycan Respublikasının İqtisadi Şurası haqqında
 4.10. Şuranın iclasları onun üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasında, hər üzvün bir səsi olmaqla, qərarlar açıq səsvermə yolu ilə sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, Şura sədrinin səsi həlledici hesab olunur.
 4.11. Şuranın iclaslarında qəbul edilmiş qərarlar protokolla rəsmiləşdirilir, Şuranın sədri və üzvləri tərəfindən imzalanır.
 4.12. Şuranın yenidən təşkilini və ləğvini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 iyun 2022-ci il tarixli 1709 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 593)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 iyun 2022-ci il tarixli 1709 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.6-cı bənddə “Mərkəzi Bankında” sözləri “Nazirlər Kabinetində” sözləri ilə əvəz edilmişdir.
+[^2]: 3 iyun 2022-ci il tarixli 1709 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.7-ci bənddə “Mərkəzi Bankı” sözləri “Nazirlər Kabineti” sözləri ilə əvəz edilmişdir.

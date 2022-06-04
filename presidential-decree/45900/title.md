@@ -20,7 +20,7 @@ Azərbaycan Respublikasının Maliyyə naziri
 Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi naziri
 Azərbaycan Respublikası Mərkəzi Bankının sədri
 Azərbaycan Respublikası Dövlət Neft Fondunun İcraçı direktoru.
-3. Şuranın fəaliyyətinin təşkili məqsədilə Şuranın Katibliyi yaradılsın və Katibliyin funksiyasının həyata keçirilməsi Azərbaycan Respublikasının Mərkəzi Bankına tövsiyə edilsin.
+3. Şuranın fəaliyyətinin təşkili məqsədilə Şuranın Katibliyi yaradılsın və Katibliyin funksiyasının həyata keçirilməsi Azərbaycan Respublikasının Nazirlər Kabinetinə həvalə edilsin.[^1]
 4. Müəyyən edilsin ki, bu Fərmanın 5.1-ci və 5.2-ci bəndlərində nəzərdə tutulmuş tədbirlərin həyata keçirilməsi məqsədilə Şura yerli və xarici ekspertləri, mütəxəssisləri, beynəlxalq təşkilatları və elmi müəssisələri cəlb edə, aidiyyəti dövlət orqanlarının və maraqlı tərəflərin nümayəndələrindən ibarət ayrı-ayrı istiqamətlər üzrə işçi qruplar yarada bilər.
 5. Şuraya tapşırılsın ki:
 5.1. ölkədə makroiqtisadi sabitliyin qorunması və sosial-iqtisadi inkişafın sürətləndirilməsi məqsədilə qlobal və milli iqtisadiyyatda, o cümlədən fiskal və monetar sektorlarda, həmçinin maliyyə-bank sektorunda baş verən proseslər öyrənilməklə cari və ortamüddətli dövr üçün iqtisadi siyasətin formalaşmasına, habelə ölkə iqtisadiyyatında yarana biləcək daxili və xarici təsirlərin qarşısının alınmasına yönəlmiş qabaqlayıcı tədbirlərin görülməsi məqsədilə həyata keçiriləcək islahatların və iqtisadi siyasətin istiqamətinin müəyyən edilməsinə dair təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -31,3 +31,8 @@ Azərbaycan Respublikası Dövlət Neft Fondunun İcraçı direktoru.
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 9 sentyabr 2020-ci il
 №1151
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 iyun 2022-ci il tarixli 1709 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 593)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 iyun 2022-ci il tarixli 1709 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Mərkəzi Bankına tövsiyə” sözləri “Nazirlər Kabinetinə həvalə” sözləri ilə əvəz edilmişdir.
