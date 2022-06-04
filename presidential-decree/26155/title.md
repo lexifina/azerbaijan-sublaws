@@ -20,8 +20,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 3.3. həmin Qanunun 17.3-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dövlət Gömrük Komitəsi həyata keçirir;
 3.4. həmin Qanunun 20.0.11-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Gənclər və İdman Nazirliyi həyata keçirir;
 3.5. həmin Qanunun 20.0.17-ci (ikinci halda) və 20.0.20-ci (üçüncü halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir; [^2]
-3.6. həmin Qanunun 20.0.18-ci (ikinci halda) və 20.0.19-cu (ikinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini sənaye parklarına münasibətdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Bakı şəhərinin Pirallahı rayonunda yaradılmış Yüksək Texnologiyalar Parkına münasibətdə Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, digər texnologiyalar parklarına münasibətdə isə Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən səlahiyyətli orqan həyata keçirir;[^3]
-3.7. həmin Qanunun 20.0.20-ci maddəsində “sənaye parkı” dedikdə, Azərbaycan Respublikası Prezidentinin 2015-ci il 3 iyun tarixli 1255 nömrəli Sərəncamına əsasən yaradılmış Qaradağ Sənaye Parkı, “müəyyən etdiyi fəaliyyətlə məşğul olan sənaye parkının rezidenti” dedikdə, gəmiqayırma fəaliyyəti ilə məşğul olan sənaye parkının rezidenti nəzərdə tutulur.[^4]
+3.6. həmin Qanunun 20.0.18-ci (ikinci halda) və 20.0.19-cu (ikinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini sənaye parklarına münasibətdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Bakı şəhərinin Pirallahı rayonunda yaradılmış Yüksək Texnologiyalar Parkına münasibətdə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, digər texnologiyalar parklarına münasibətdə isə Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən səlahiyyətli orqan həyata keçirir;[^3]
+3.7. həmin Qanunun 20.0.20-ci maddəsində “sənaye parkı” dedikdə, Azərbaycan Respublikası Prezidentinin 2015-ci il 3 iyun tarixli 1255 nömrəli Sərəncamına əsasən yaradılmış Qaradağ Sənaye Parkı, “müəyyən etdiyi fəaliyyətlə məşğul olan sənaye parkının rezidenti” dedikdə, gəmiqayırma fəaliyyəti ilə məşğul olan sənaye parkının rezidenti nəzərdə tutulur;[^4]
+3.8. həmin Qanunun 20.0.21-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Minatəmizləmə Agentliyi nəzərdə tutulur.[^5]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 iyul 2013-cü il
@@ -30,6 +31,8 @@ Bakı şəhəri, 4 iyul 2013-cü il
 1. 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 20 fevral 2016-cı il, № 39; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 02, II kitab, maddə 260)
 2. 1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 7 iyun 2016-cı il, № 121, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 6, maddə 1022)
 3. 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 avqust 2017-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 8, maddə 1521)
+4. 11 yanvar 2022-ci il tarixli 1572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 12 yanvar 2022-ci il, № 6, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 19)
+5. 31 may 2022-ci il tarixli 1706 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 474)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.1-1-ci bənd əlavə edilmişdir.
@@ -38,4 +41,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 15 fevral 2016-cı il tarixli 796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.5-ci və 3.6-cı bəndlər əlavə edilmişdir.
     1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci bənddə “maddəsində” sözü “və 20.0.20-ci (üçüncü halda) maddələrində” sözləri ilə əvəz edilmişdir
 [^3]: 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bəndinə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
+    31 may 2022-ci il tarixli 1706 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^4]: 1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilməklə yeni məzmunda 3.7-ci bənd əlavə edilmişdir
+[^5]: 11 yanvar 2022-ci il tarixli 1572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.7-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.8-ci bənd əlavə edilmişdir.
