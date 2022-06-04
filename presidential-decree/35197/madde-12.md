@@ -8,3 +8,6 @@ Nəqliyyat, Rabitə və Yüksək | İqtisadiyyat və Maliyyə Nazirliyi
 Texnologiyalar Nazirliyi | adından
 adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 may 2022-ci il tarixli 1699 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 467)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

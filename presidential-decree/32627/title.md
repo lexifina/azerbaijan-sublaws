@@ -22,7 +22,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.3.1. həmin Qanunun 1 nömrəli əlavəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi;
 2.3.2. həmin Qanunun 2 nömrəli əlavəsinin 1-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növü üzrə Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti (Azərbaycan Respublikasının ərazisində xarici hüquqi şəxslər, yaxud əcnəbi və ya vətəndaşlığı olmayan şəxslər tərəfindən təsis edilmiş hüquqi şəxslərin, o cümlədən birbaşa və ya dolayı yolla xarici kapitalın iştirakı ilə yaradılmış hüquqi şəxslərin öz mühafizəsini təmin etməsi ilə bağlı) və Azərbaycan Respublikasının Daxili İşlər Nazirliyi (digər hallarda);
 2.3.3. həmin Qanunun 2 nömrəli əlavəsinin 2-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti;
-2.3.4. həmin Qanunun 2 nömrəli əlavəsinin 3-cü, 4-cü və 4-1-ci maddələrində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi həyata keçirir; [^3]
+2.3.4. həmin Qanunun 2 nömrəli əlavəsinin 3-cü, 4-cü və 4-1-ci maddələrində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi həyata keçirir; [^3]
 2.3.5. həmin Qanunun 2 nömrəli əlavəsinin 5-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikası Audiovizual Şurası həyata keçirir;[^4]
 2.4. həmin Qanunun 1.0.12-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;
 2.5. həmin Qanunun 6.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Naxçıvan Muxtar Respublikasının ali vəzifəli şəxsi həyata keçirir;
@@ -46,6 +46,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “müvafiq icra hakimiyyəti” sözləri “dövlət” sözü ilə əvəz edilmişdir.
 [^3]: 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.4-cü yarımbənddən “həyata keçirir” sözləri çıxarılmışdır.
     5 aprel 2017-ci il tarixli 1318 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.4-cü yarımbənddə “və 4-cü” sözləri “, 4-cü və 4-1-ci” sözləri ilə əvəz edilmişdir, “Respublikasının” sözündən sonra “Nəqliyyat,” sözü əlavə edilmişdir.
+    31 may 2022-ci il tarixli 1699 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.4-cü yarımbəndində və 2.7-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^4]: 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.3.5-ci yarımbənd əlavə edilmişdir.
     6 may 2022-ci il tarixli 1674 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.5-ci yarımbənddə “Milli Televiziya və Radio” sözləri “Azərbaycan Respublikası Audiovizual” sözləri ilə əvəz edilmişdir.
 [^5]: 29 noyabr 2019-cu il tarixli 866 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.6-1-ci bənd əlavə edilmişdir.
