@@ -21,7 +21,7 @@ II. Dövlət reyestrinin formalaşdırılmasının əsas prinsipləri
 5.2. informasiyanın aktuallığının və təhlükəsizliyinin təmin edilməsi;
 5.3. Dövlət reyestrinin proqram-texniki komponentlərinin inkişaf imkanlarının təmin edilməsi.
 III. Reyestrin operatoru
-6. Dövlət reyestri Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra – Reyestrin operatoru) tərəfindən aparılır.[^1]
+6. Dövlət reyestri Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – Reyestrin operatoru) tərəfindən aparılır.[^1]
 7. Reyestrin operatoru:
 7.1. İnformasiya sistemlərinin dövlət qeydiyyatına alınmasının və dövlət qeydiyyatının ləğv edilməsinin kağız daşıyıcı üzərində və elektron formada təşkili və idarə olunmasını təmin edir;
 7.2. Dövlət reyestrinə metodik, informasiya-linqvistik, proqram-texniki dəstəyi təmin edir;
@@ -47,7 +47,9 @@ V. İnformasiya sistemləri haqqında məlumat
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 sentyabr 2014-cü il tarixli 247 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 09, maddə 1027)
 2. 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 avqust 2017-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 8, maddə 1521)
+3. 31 may 2022-ci il tarixli 1702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 470)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 sentyabr 2014-cü il tarixli 247 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Fərdi məlumatların informasiya sistemlərinin dövlət reyestrinin aparılması Qaydaları”nın 6-cı hissəsində “İnformasiya Texnologiyaları” sözləri “Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Fərdi məlumatların informasiya sistemlərinin dövlət reyestrinin aparılması Qaydaları”nın 6-cı hissəsinə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
+    31 may 2022-ci il tarixli 1702 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Fərdi məlumatların informasiya sistemlərinin dövlət reyestrinin aparılması Qaydaları”nın 6-cı hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
