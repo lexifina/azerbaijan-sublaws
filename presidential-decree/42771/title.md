@@ -44,7 +44,7 @@ Gənclər üçün Prezident Mükafatının
 3.1.2. mədəniyyət, o cümlədən ədəbiyyat və incəsənət sahələri üzrə – Azərbaycan Respublikasının Mədəniyyət Nazirliyi;
 3.1.3. ictimai və sosialyönümlü fəaliyyət sahəsi üzrə – Azərbaycan Respublikasının Gənclər və İdman Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Gənclər Fondu;
 3.1.4. gənclər siyasəti və gənclərlə iş sahəsi üzrə – Azərbaycan Respublikasının Gənclər və İdman Nazirliyi, Azərbaycan Respublikasının Gənclər Fondu və qeyri-hökumət təşkilatları;
-3.1.5. innovasiya və sahibkarlıq fəaliyyəti sahəsi üzrə – Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Gənclər Fondu.
+3.1.5. innovasiya və sahibkarlıq fəaliyyəti sahəsi üzrə – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Gənclər Fondu.[^1]
 3.2. Bu Əsasnamənin 3.1.1–3.1.5-ci yarımbəndlərində nəzərdə tutulmuş qurumlar Mükafata irəli sürülən namizədlər haqqında məlumatı Azərbaycan Respublikasının Gənclər və İdman Nazirliyinə təqdim edirlər.
 3.3. Bu Əsasnamənin 3.1.1–3.1.5-ci yarımbəndlərində nəzərdə tutulmuş qurumlar tərəfindən növbəti il üzrə Mükafata namizədlərin irəli sürülməsi cari il oktyabrın 1-dən dekabrın 1-dək olan dövrdə həyata keçirilir.
 3.4. Bu Əsasnamənin 3.1.1–3.1.5-ci yarımbəndlərində nəzərdə tutulmuş qurumlar Mükafata namizədlərin irəli sürülməsində müstəqildirlər. Hər bir qurum Mükafata ən çoxu üç namizəd təqdim edir.
@@ -73,3 +73,8 @@ Gənclər üçün Prezident Mükafatının
 5.1. Mükafata layiq görülmüş şəxs Gənclər üçün Prezident Mükafatı laureatı hesab olunur.
 5.2. Mükafatın diplomunun, döş nişanının və həmin döş nişanının vəsiqəsinin təsvirini Azərbaycan Respublikasının Nazirlər Kabineti təsdiq edir.
 5.3. Gənclər üçün Prezident Mükafatı laureatı vəfat etdikdə, habelə Mükafat şəxsə ölümündən sonra verildikdə, Mükafat onun ailəsinə təqdim olunur. Bu halda təqdim olunan pul mükafatı Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq vərəsəlik üzrə keçir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1.31 may 2022-ci il tarixli 1708 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 476)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 may 2022-ci il tarixli 1708 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gənclər üçün Prezident Mükafatının Əsasnaməsi”nin 3.1.5-ci yarımbəndində və 4.2-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
