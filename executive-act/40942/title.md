@@ -2,7 +2,7 @@ AZƏRBAYCAN RESPUBLİKASI MALİYYƏ NAZİRLİYİNİN KOLLEGİYASI
 QƏRAR
 № Q-10
 Bakı şəhəri “30” noyabr 2018-ci il
-“Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın təsdiq edilməsi haqqında
+“Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın təsdiq edilməsi haqqında[^1]
 Azərbaycan Respublikası Prezidentinin 2017-ci il 21 noyabr tarixli 1686 nömrəli Fərmanı ilə “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 31 oktyabr tarixli 809 nömrəli Fərmanında dəyişiklik edilərək, 3-1-ci hissə əlavə edilmişdir.
 “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 31 oktyabr tarixli 809 nömrəli Fərmanının 3-1-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
 QƏRARA ALIR :
@@ -10,19 +10,19 @@ QƏRARA ALIR :
 2. Dövlət Xəzinədarlığı Agentliyinə tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin və bu qərardan irəli gələn digər məsələləri həll etsin.
 Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Samir Şərifov
  | Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 30 noyabr 2018-ci il tarixli Q-10 nömrəli Qərarı ilə təsdiq edilmişdir
-Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə
+Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə[^2]
 QAYDASI
 1. Bu Qayda “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun 18.3.1-ci maddəsinə uyğun olaraq hazırlanmışdır və büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün büdcə vəsaitlərindən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifat üzrə hesabat formalarını və onların təqdim edilmə qaydasını müəyyən edir.
 2. Bu Qayda büdcə təşkilatlarına və dövlət büdcəsindən maliyyə yardımı alan təşkilatlara şamil edilir.
 3. Bu Qaydada istifadə edilmiş anlayışlar “Büdcə sistemi haqqında” Azərbaycan Respublikasının Qanununda və Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli Qərarı ilə təsdiq edilmiş vahid büdcə təsnifatında nəzərdə tutulmuş mənaları ifadə edir.
 4. Dövlət büdcəsindən vəsait ayrılan baş kredit sərəncamçıları tərəfindən ayrılmış vəsaitlərdən istifadə barədə hesabatlar Azərbaycan Respublikasının Maliyyə Nazirliyinə, habelə Azərbaycan Respublikasının Hesablama Palatasına, Naxçıvan Muxtar Respublikasının büdcəsindən vəsait ayrılan baş kredit sərəncamçıları və baş kredit sərəncamçılarının Naxçıvan Muxtar Respublikası üzrə qurumları tərəfindən ayrılmış vəsaitlərdən istifadə barədə hesabatlar Naxçıvan Muxtar Respublikasının Maliyyə Nazirliyinə, habelə Azərbaycan Respublikası Hesablama Palatasının Naxçıvan Muxtar Respublikası üzrə qurumuna kağız və (və ya) elektron daşıyıcılarda təqdim edilir.
-5. Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün hesabatların tərkibi aşağıdakılardan ibarətdir (Aylıq, rüblük və ilin əvvəlindən artan yekunla):
+5. Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün hesabatların tərkibi aşağıdakılardan ibarətdir (Aylıq, rüblük və ilin əvvəlindən artan yekunla): [^3]
 5.1. Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün büdcə vəsaitlərindən istifadə barədə hesabat – Əlavə № 1;
 5.2 Büdcə təşkilatlarının büdcədənkənar vəsaitlərindən istifadə barədə hesabat – Əlavə № 2;
 5.3 Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün büdcə vəsaitlərindən istifadə üzrə debitor və kreditor borclar barədə hesabat – Əlavə № 3.
-6. Aylıq və rüblük hesabatlar hesabat dövründən sonrakı ayın 20-dək, illik hesabatlar növbəti ilin mart ayının 1-dək təqdim edilir.
- | “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”na
- | Əlavə № 1[^1]
+6. Rüblük hesabatlar hesabat dövründən sonrakı ayın 20-dək, illik hesabatlar növbəti ilin mart ayının 1-dək təqdim edilir. [^4]
+ | “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”na[^5]
+ | Əlavə № 1[^6]
 Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün büdcə vəsaitlərindən istifadə barədə hesabat
 Təşkilatın adı ______________________________________
 Dövrilik: ______ tarixdən ______ tarixədək
@@ -186,7 +186,7 @@ Digər müavinətlər | 272290
 Dövlət sosial yardımı | 272300
 Yaşa görə müavinət | 272310
 18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinət | 272320
-Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət | 272330
+18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə müavinət[^7] | 272330
 Ailə başçısını itirməyə görə müavinət | 272340
 Qəyyumluğa görə müavinət | 272350
 Müalicə xərci | 272360
@@ -197,7 +197,7 @@ Müharibə veteranlarına müavinət | 272420
 Digər müavinətlər | 272490
 Təqaüdlər | 272500
 Fəxri adlara görə təqaüd | 272510
-Milli Qəhrəman adını alanlara verilən təqaüd | 272520
+Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adını və “Azərbaycanın Milli Qəhrəmanı” adını alanlara verilən təqaüd[^8] | 272520
 20 yanvar şəhidlərinin ailələrinə verilən təqaüd | 272530
 Fərdi təqaüdlər | 272540
 Şəhid ailələrinə verilən təqaüdlər | 272550
@@ -531,7 +531,7 @@ Digər müavinətlər | 272290
 Dövlət sosial yardımı | 272300
 Yaşa görə müavinət | 272310
 18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinət | 272320
-Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət | 272330
+18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə müavinət | 272330
 Ailə başçısını itirməyə görə müavinət | 272340
 Qəyyumluğa görə müavinət | 272350
 Müalicə xərci | 272360
@@ -542,7 +542,7 @@ Müharibə veteranlarına müavinət | 272420
 Digər müavinətlər | 272490
 Təqaüdlər | 272500
 Fəxri adlara görə təqaüd | 272510
-Milli Qəhrəman adını alanlara verilən təqaüd | 272520
+Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adını və “Azərbaycanın Milli Qəhrəmanı” adını alanlara verilən təqaüd | 272520
 20 yanvar şəhidlərinin ailələrinə verilən təqaüd | 272530
 Fərdi təqaüdlər | 272540
 Şəhid ailələrinə verilən təqaüdlər | 272550
@@ -876,7 +876,7 @@ Digər müavinətlər | 272290
 Dövlət sosial yardımı | 272300
 Yaşa görə müavinət | 272310
 18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinət | 272320
-Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət | 272330
+18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə müavinət | 272330
 Ailə başçısını itirməyə görə müavinət | 272340
 Qəyyumluğa görə müavinət | 272350
 Müalicə xərci | 272360
@@ -887,7 +887,7 @@ Müharibə veteranlarına müavinət | 272420
 Digər müavinətlər | 272490
 Təqaüdlər | 272500
 Fəxri adlara görə təqaüd | 272510
-Milli Qəhrəman adını alanlara verilən təqaüd | 272520
+Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adını və “Azərbaycanın Milli Qəhrəmanı” adını alanlara verilən təqaüd | 272520
 20 yanvar şəhidlərinin ailələrinə verilən təqaüd | 272530
 Fərdi təqaüdlər | 272540
 Şəhid ailələrinə verilən təqaüdlər | 272550
@@ -1202,7 +1202,7 @@ Digər müavinətlər | 272290
 Dövlət sosial yardımı | 272300
 Yaşa görə müavinət | 272310
 18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinət | 272320
-Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət | 272330
+18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə müavinət | 272330
 Ailə başçısını itirməyə görə müavinət | 272340
 Qəyyumluğa görə müavinət | 272350
 Müalicə xərci | 272360
@@ -1213,7 +1213,7 @@ Müharibə veteranlarına müavinət | 272420
 Digər müavinətlər | 272490
 Təqaüdlər | 272500
 Fəxri adlara görə təqaüd | 272510
-Milli Qəhrəman adını alanlara verilən təqaüd | 272520
+Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adını və “Azərbaycanın Milli Qəhrəmanı” adını alanlara verilən təqaüd | 272520
 20 yanvar şəhidlərinin ailələrinə verilən təqaüd | 272530
 Fərdi təqaüdlər | 272540
 Şəhid ailələrinə verilən təqaüdlər | 272550
@@ -1380,9 +1380,15 @@ Tarix: “__”________________ 20 ___ il
 M.Y.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 may 2021-ci il tarixli Q-10 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202105050010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 may 2021-ci il)
+2. 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 may 2021-ci il tarixli Q-10 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202105050010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 may 2021-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”na 1-3 nömrəli əlavələr yeni redaksiyada təsdiq edilmişdir.
+[^1]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə qərarın adından və 1-ci hissəsindən “aylıq,” sözü çıxarılmışdır.
+[^2]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın adından və 1-ci hissəsindən “aylıq,” sözü çıxarılmışdır.
+[^3]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 5-ci hissəsindən “Aylıq,” sözü çıxarılmışdır.
+[^4]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 6-cı hissəsində “Aylıq və rüblük “sözləri “Rüblük” sözü ilə əvəz edilmişdir.
+[^5]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 1-3 nömrəli əlavələrin yuxarı sağ künclərindən hər üç halda “aylıq,” sözü çıxarılmışdır.
+[^6]: 5 may 2021-ci il tarixli Q-10 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202105050010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 may 2021-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”na 1-3 nömrəli əlavələr yeni redaksiyada təsdiq edilmişdir.
     Əvvəlki redaksiyalarda deyilirdi:
      | "Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası"na Əlavə №1
     Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün büdcə vəsaitlərindən istifadə barədə hesabat Təşkilatın adı ______________________________________ Dövrilik: ______ tarixdən ______ tarixədək hazırlanma tarixi "__"_______ 20 - ci il İnzibati təsnifat______ Funksional təsnifat_____ (manatla)
@@ -2517,3 +2523,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Cəmi büdcədənkənar vəsaitlər üzrə:
     Yekun:
     Qeyd: hesabat hər hesabat dövrü üzrə ilin əvvəlindən artan yekunla təqdim edilir Rəhbər Baş mühasib Tarix: "__"________________20___il M.Y.
+[^7]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 1-3 nömrəli əlavələrin “272330” xərclərin iqtisadi təsnifat kodu üzrə göstəricinin adında hər dörd halda “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
+[^8]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 1-3 nömrəli əlavələrin “272520” xərclərin iqtisadi təsnifat kodu üzrə göstəricinin adında hər dörd halda “Milli Qəhrəman” sözləri “Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adını və “Azərbaycanın Milli Qəhrəmanı” sözləri ilə əvəz edilmişdir.
