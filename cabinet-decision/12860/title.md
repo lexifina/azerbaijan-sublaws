@@ -27,7 +27,9 @@ QAYDALARI
 3.8. İlin yekunlarına görə xarici valyuta qalıqlarının yenidən qiymətləndirilməsindən yaranan qazanc və ya itkilər toplu maliyyə balansında əks etdirilir və büdcə icrasına dair hesabatlar toplusuna daxil edilərək, təsdiq olunmaq üçün Azərbaycan Respublikasının Milli Məclisinə təqdim olunur. [^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 aprel 2009-cu il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 04, maddə 282)
-2. 17 dekabr 2019-cu il tarixli 480 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 dekabr 2019-cu il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cı il, № 12, maddə 2064)
+2. 30 iyul 2009-cu il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 07, maddə 610)
+3. 17 dekabr 2019-cu il tarixli 480 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 dekabr 2019-cu il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cı il, № 12, maddə 2064)
+4. 4 iyun 2022-ci il tarixli 221 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 iyun 2022-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 662)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 aprel 2009-cu il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Dövlət büdcəsi gəlirlərinin xarici valyutada daxil olan hissəsinin xarici valyuta ilə ödəniləcək dövlət büdcəsindən maliyyələşdirilən xərclərinin konvertasiya edilmədən xarici valyutada icrası Qaydaları»nın 1.1-ci və 3.6-cı bəndlərində ismin müvafiq hallarında «Azərbaycan Respublikasının Maliyyə Nazirliyinin Baş Dövlət Xəzinədarlığı» sözləri ismin müvafiq hallarında «Azərbaycan Respublikası Maliyyə Nazirliyinin Dövlət Xəzinədarlığı Agentliyi» sözləri ilə əvəz edilmişdir.
