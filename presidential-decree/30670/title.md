@@ -9,6 +9,9 @@ Azərbaycan Respublikasında vətəndaşların əlilliyinin və sağlamlıq imka
 3. Azərbaycan Respublikasının Səhiyyə Nazirliyi iki ay müddətində:
 3.1. əlilliyin və sağlamlıq imkanlarının məhdudluğunun qiymətləndirilməsi üçün həkim-məsləhət və hərbi-həkim komissiyalarının rəsmiləşdirdikləri tibbi-sosial ekspertiza müayinəsinə göndərişlərin vahid mərkəzləşdirilmiş reyestrini yaratsın və Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin “Elektron hökumət” portalı vasitəsilə bu reyestrə real vaxt rejimində çıxışını təmin etsin;
 3.2. tibbi-sosial ekspertiza müayinəsinə göndəriş barədə məlumatların müayinəyə göndərilən şəxslər tərəfindən elektron formada əldə olunması imkanını yaratmaq məqsədilə “Elektron hökumət” portalına müvafiq informasiya-proqram resurslarını əlavə etsin.
+3-1. Tibbi Ərazi Bölmələrini İdarəetmə Birliyi:
+3-1.1. bu Fərmanın 3.1-ci bəndinə əsasən yaradılmış tibbi-sosial ekspertiza müayinəsinə göndərişlərin vahid mərkəzləşdirilmiş reyestrinin operatoru funksiyalarını həyata keçirsin və “Elektron hökumət” portalı vasitəsilə real vaxt rejimində aidiyyəti dövlət orqanlarının (qurumlarının) həmin reyestrə çıxışını təmin etsin;
+3-1.2. tibbi-sosial ekspertiza müayinəsinə göndərişlər barədə məlumatların real vaxt rejimində Azərbaycan Respublikası Səhiyyə Nazirliyinin “Vahid Səhiyyə İnformasiya Sistemi”nə ötürülməsini təmin etsin.[^1]
 4. Həkim-məsləhət və ya hərbi-həkim komissiyaları fəaliyyət göstərən dövlət orqanlarına tapşırılsın ki, tibbi-sosial ekspertiza müayinəsinə göndərişlərin rəsmiləşdirildiyi gün gücləndirilmiş elektron imza ilə imzalanmış elektron sənəd formasında göndərişlərin vahid mərkəzləşdirilmiş reyestrinə daxil olunmasını təmin etsinlər.
 5. Azərbaycan Respublikasının Rabitə və Yüksək Texnologiyalar Nazirliyi iki ay müddətində:
 5.1. bu Fərmanın 2-ci və 3-cü hissələrində nəzərdə tutulan informasiya-proqram resurslarının “Elektron hökumət” portalına inteqrasiyasını və həmin resurslardan müvafiq dövlət qurumlarının istifadə imkanını təmin etsin;
@@ -26,3 +29,8 @@ Azərbaycan Respublikasında vətəndaşların əlilliyinin və sağlamlıq imka
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 sentyabr 2015-ci il
 № 595
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 iyun 2022-ci il tarixli 1714 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 iyun 2022-ci il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 598)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 iyun 2022-ci il tarixli 1714 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3-1-ci hissə əlavə edilmişdir.
