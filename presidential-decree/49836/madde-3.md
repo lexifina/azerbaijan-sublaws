@@ -1,0 +1,4 @@
+Maddə 3
+Tərəflər səmərəli əməkdaşlıq etmək məqsədilə öz dövlətlərinin qanunvericiliklərinə uyğun olaraq:
+a) aşağıdakılar daxil olmaqla, Tərəflərin səlahiyyətlərinə aid olan təcrübə və məlumat məsələləri üzrə mübadilə edəcəklər: büdcə və fiskal siyasət üzrə milli qanunvericilik; dövlət büdcəsinin tərtibi və icrası; daxili audit və mühasibat uçotunun metodologiyası; qeyri-vergili gəlirlər siyasəti; dövlət investisiyaları siyasətinin həyata keçirilməsi; beynəlxalq maliyyə təşkilatları ilə əməkdaşlıq; dövlət maliyyəsinin səmərəli idarə edilməsi; xəzinədarlığın müasirləşdirilməsi.
+b) iki ölkə arasında ən yaxşı qarşılıqlı anlayışın inkişaf etdirilməsi, yardım tələbatının qiymətləndirilməsi və Tərəflərin əməkdaşları arasında qarşılıqlı sıx işçi münasibətlərinin təşviqi üçün yuxarıda qeyd olunan sahələr üzrə təlim səfərləri və seminarların təşkili yolu ilə Tərəflər arasında əməkdaşların mübadiləsini həyata keçirəcəklər.
