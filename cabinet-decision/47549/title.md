@@ -36,15 +36,15 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-3.3. 50 nəfərdən 150 nəfərə qədər şəxsin iştirakı ilə təşkil olunan şənlik mərasimlərində iştirak edən yaşı 18-dən yuxarı bütün qonaqların etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədi, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatı olmalıdır və şənlik mərasimlərində iştirak edən qonaqlar üçün tənəffüs yollarını qoruyan fərdi vasitələrdən məcburi istifadə tələb olunmur;[^11]
 2.5-3.4. şənlik mərasimlərinin təşkil olunduğu məkanlarda çalışan işçi heyət (müvəqqəti işə cəlb edilmiş işçilər daxil olmaqla) bu Qərarın 2.4-cü bəndinin tələblərinə cavab verməlidir;
 2.5-3.5. şənlik mərasimində xidmət göstərən heyətin (musiqiçilər istisna olmaqla) tibbi maskalardan, əlcəklərdən və digər fərdi qoruyucu vasitələrdən istifadəsi məcburidir;[^12]
-2.5-3.6. şənlik mərasimi keçirilən məkanın və ya müəssisənin sahibi həmin obyekt daxilində fəaliyyət göstərən tədbir zalları, onların tutumu və çalışan işçi heyət (müvəqqəti işə cəlb edilmiş işçilər daxil olmaqla) barədə, habelə şənlik mərasiminin keçirilməsi tarixinə ən azı 5 (beş) gün qalmış mərasimin keçirilmə tarixi, başlama və bitmə vaxtı (saat 00:00-dan gec olmamaqla), qonaq sayı haqqında məlumatları “icaze.e-gov.az” portalına daxil etməlidir;
+2.5-3.6. şənlik mərasimi keçirilən məkanın və ya müəssisənin sahibi həmin obyekt daxilində fəaliyyət göstərən tədbir zalları, onların tutumu və çalışan işçi heyət (müvəqqəti işə cəlb edilmiş işçilər daxil olmaqla) barədə, habelə şənlik mərasiminin keçirilməsi tarixinə ən azı 5 (beş) gün qalmış mərasimin keçirilmə tarixi, başlama və bitmə vaxtı (saat 00:00-dan gec olmamaqla), qonaq sayı haqqında məlumatları “icaze.e-gov.az” portalına daxil etməlidir; [^13]
 2.5-3.7. şənlik mərasimlərinin təşkili və keçirilməsi zamanı xüsusi karantin rejiminin tələblərinə əməl edilməsi ilə bağlı şənlik mərasiminin sahibi və şənlik mərasiminin keçirildiyi məkanın sahibi arasında müştərək məsuliyyət barədə bu Qərarın əlavəsində nəzərdə tutulan formada iltizamnamə imzalanmalı və şənlik mərasiminin keçirildiyi məkanın sahibi tərəfindən “icaze.e-gov.az” portalına daxil edilməlidir;
 2.5-3.8. bu Qərarın 2.5-3.1-2.5-3.7-ci bəndlərinin tələbləri pozulmaqla şənlik mərasimlərinin keçirilməsi qadağandır;
 2.5-3.9. ictimai iaşə obyektlərində monitorinqlər, habelə 50 nəfərdən 150 nəfərə qədər şəxsin iştirakı ilə təşkil olunan şənlik mərasimlərində koronavirus (COVID-19) infeksiyasının idarə olunması ilə bağlı nəzarət tədbirləri Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən həyata keçirilir;
 2.5-3.10. “icaze.e-gov.az” portalı ilə bağlı yaranan çətinliklərlə əlaqədar Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin (ASAN Xidmətin) 9108 Çağrı Mərkəzinə müraciət edilə bilər.
-2.5-4. 2021-ci il 17 iyul tarixindən etibarən İran İslam Respublikası ilə əldə olunmuş müvafiq razılaşmanın tələblərinə uyğun olaraq, Bakı-Naxçıvan-Bakı müntəzəm avtobus marşrutunun (bundan sonra – avtobus marşrutu) İran İslam Respublikasının ərazisindən keçməklə həyata keçirilməsinə aşağıdakı tələblərə riayət etməklə icazə verilir:[^13]
-2.5-4.1. avtobus marşrutu ilə hərəkət edən sərnişinlərdən COVID19-a dair PCR testin neqativ nəticəsini təsdiq edən sənəd tələb olunmur;[^14]
+2.5-4. 2021-ci il 17 iyul tarixindən etibarən İran İslam Respublikası ilə əldə olunmuş müvafiq razılaşmanın tələblərinə uyğun olaraq, Bakı-Naxçıvan-Bakı müntəzəm avtobus marşrutunun (bundan sonra – avtobus marşrutu) İran İslam Respublikasının ərazisindən keçməklə həyata keçirilməsinə aşağıdakı tələblərə riayət etməklə icazə verilir:[^14]
+2.5-4.1. avtobus marşrutu ilə hərəkət edən sərnişinlərdən COVID19-a dair PCR testin neqativ nəticəsini təsdiq edən sənəd tələb olunmur;[^15]
 2.5-4.2. səfər zamanı daşıyıcı, sərnişinlər və sərnişin avtonəqliyyat vasitəsinin işçi heyəti tərəfindən xüsusi karantin rejiminin tələblərinə və koronavirus (COVID-19) infeksiyasına qarşı mübarizə çərçivəsində qəbul edilmiş tələblərə əməl edilməsi məcburidir.
-2.5-4-1. 2021-ci il 5 avqust tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^15]
+2.5-4-1. 2021-ci il 5 avqust tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^16]
 2.5-4-1.1. Almaniya Federativ Respublikası;
 2.5-4-1.2. Avstriya Respublikası;
 2.5-4-1.3. Belçika Krallığı;
@@ -66,16 +66,16 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-4-1.19. Slovakiya Respublikası;
 2.5-4-1.20. Yunanıstan Respublikası.
 2.5-5. 2021-ci il 1 sentyabr tarixindən etibarən:
-2.5-5.1. 2022-ci il fevralın 15-dən etibarən dövlət orqanlarının (qurumlarının) əməkdaşlarının, habelə aşağıda qeyd olunan müəssisələrin işçilərindən (əmək və ya mülki müqavilələrlə işləməsindən asılı olmayaraq) etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədin, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olması tələb edilir.[^16]
+2.5-5.1. 2022-ci il fevralın 15-dən etibarən dövlət orqanlarının (qurumlarının) əməkdaşlarının, habelə aşağıda qeyd olunan müəssisələrin işçilərindən (əmək və ya mülki müqavilələrlə işləməsindən asılı olmayaraq) etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədin, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olması tələb edilir.[^17]
 1. mülkiyyət formasından asılı olmayaraq bütün tibb və əczaçılıq müəssisələri;
 2. mülkiyyət formasından asılı olmayaraq bütün elm və təhsil müəssisələri;
 3. bu Qərarın 2.4-cü bəndi nəzərə alınmaqla, bu Qərarın əlavəsində qeyd olunan iş və xidmət sahələrində fəaliyyət göstərən müəssisələr;
-2.5-5.2. ali və orta-ixtisas təhsili müəssisəsində təhsil alan yaşı 18-dən yuxarı olan bütün şəxslərin etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədi, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olması tələb edilir (təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələri istisna olmaqla);[^17]
+2.5-5.2. ali və orta-ixtisas təhsili müəssisəsində təhsil alan yaşı 18-dən yuxarı olan bütün şəxslərin etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədi, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olması tələb edilir (təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələri istisna olmaqla);[^18]
 2.5-5.3. yaşı 18-dən yuxarı olan şəxslər aşağıdakı yerlərdə qapalı məkanda göstərilən xidmətlərdən yalnız etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədi, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatı olduğu halda istifadə edə bilərlər:
 1. ictimai iaşə müəssisələrində;
 2. mehmanxanalarda;
-3. iri ticarət mərkəzlərində.[^18]
-2.5-6. 2021-ci il 6 sentyabr tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^19]
+3. iri ticarət mərkəzlərində.[^19]
+2.5-6. 2021-ci il 6 sentyabr tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^20]
 2.5-6.1. Çin Xalq Respublikası;
 2.5-6.2. Estoniya Respublikası;
 2.5-6.3. Finlandiya Respublikası;
@@ -114,14 +114,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-7.22. Uruqvay Şərq Respublikası;
 2.5-7.23. Yeni Zelandiya.
 2.5-8. 2021-ci il 13 dekabr tarixindən etibarən hamam xidmətləri göstərən obyektlərin fəaliyyəti bərpa edilir;
-2.5-9. 2022-ci il fevralın 15-dən etibarən bu Qərarın 2.5-8-ci bəndində nəzərdə tutulan xidmətlərdən yaşı 18-dən aşağı olan şəxslər istisna olmaqla, yalnız etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədi olan, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatı olan şəxslər istifadə edə bilərlər.[^20]
-2.5-10. Hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^21]
+2.5-9. 2022-ci il fevralın 15-dən etibarən bu Qərarın 2.5-8-ci bəndində nəzərdə tutulan xidmətlərdən yaşı 18-dən aşağı olan şəxslər istisna olmaqla, yalnız etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiqləyən sənədi olan, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatı olan şəxslər istifadə edə bilərlər.[^21]
+2.5-10. Hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^22]
 2.5-10.1. İordaniya Haşimilər Krallığı;
 2.5-10.2. Kipr Respublikası;
 2.5-10.3. Ukrayna;
-2.5-10.4. Belarus Respublikası; [^22]
+2.5-10.4. Belarus Respublikası; [^23]
 2.5-10.5. Rumıniya;
-2.5-10.6. Albaniya Respublikası; [^23]
+2.5-10.6. Albaniya Respublikası; [^24]
 2.5-10.7. Dominikan Respublikası;
 2.5-10.8. Filippin Respublikası;
 2.5-10.9. Gürcüstan;
@@ -138,7 +138,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-10.20. Tunis Respublikası;
 2.5-10.21. Türkmənistan Respublikası;
 2.5-10.22. Venesuela Bolivar Respublikası
-2.5-11. 2022-ci il 6 mart tarixindən etibarən:[^24]
+2.5-11. 2022-ci il 6 mart tarixindən etibarən:[^25]
 2.5-11.1. aşağıdakılara icazə verilir:
 1. dövlət orqanlarında (qurumlarında) vətəndaşların yerində qrup və fərdi qaydada qəbuluna;
 2. dini ritual xidmətlərinin, eləcə də mərasim zallarında, çadırlarda və digər qapalı məkanlarda yas mərasimlərinin təşkilinə və keçirilməsinə;
@@ -154,7 +154,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 5. 10 nəfərdən artıq şəxsin iştirakı ilə tədris və repetitor xidmətlərinin həyata keçirilməsi məhdudiyyəti;
 6. dini ibadət yerlərinə tətbiq edilən say və eyni vaxtda ibadət üçün nəzərdə tutulan yerlərlə bağlı faiz məhdudiyyəti.
 2.5-12. Bu Qərarın 2.5-11-ci bəndində nəzərdə tutulan xidmətlərdən (işlərdən) bu Qərarın 2.5-9-cu bəndinin tələblərinə cavab verən şəxslər istifadə edə bilərlər.
-2.5-13. 2022-ci il 20 may tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^25]
+2.5-13. 2022-ci il 20 may tarixindən hava nəqliyyatı vasitəsilə aşağıdakı ölkələrin vətəndaşlarının və həmin ölkələrdə daimi yaşayan digər ölkə vətəndaşlarının, habelə vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasına giriş-çıxışına bu Qərarın 2.5-1.1-ci və 2.5-1.3-cü bəndlərinin tələbləri nəzərə alınmaqla icazə verilir:[^26]
 2.5-13.1. Bolqarıstan Respublikası;
 2.5-13.2. Butan Krallığı;
 2.5-13.3. Cənubi Afrika Respublikası;
@@ -170,7 +170,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.5-13.13. Şri-Lanka Demokratik Sosialist Respublikası;
 2.5-13.14. Vyetnam Sosialist Respublikası.
 2.6. 2021-ci ildə futbol üzrə Avropa çempionatının Bakı şəhərində keçiriləcək 4 oyununda məhdud sayda tamaşaçının iştirakına icazə verilir;
-2.6-1. Bu Qərarda nəzərdə tutulan (2.4-cü, 2.5-2-ci, 2.5-6-cı, 2.5-7-ci, 2.5-1.1-ci, 2.5-4-1-ci və 2.5-5.1-ci bəndlər istisna olmaqla) COVID-19 pasportu tələbi müəyyən edilən hallarda COVID-19 infeksiyası əleyhinə peyvəndə əks-göstərişi müəyyən edilmiş şəxslərdən əks-göstəriş sertifikatının olması tələb olunur.[^26]
+2.6-1. Bu Qərarda nəzərdə tutulan (2.4-cü, 2.5-2-ci, 2.5-6-cı, 2.5-7-ci, 2.5-1.1-ci, 2.5-4-1-ci və 2.5-5.1-ci bəndlər istisna olmaqla) COVID-19 pasportu tələbi müəyyən edilən hallarda COVID-19 infeksiyası əleyhinə peyvəndə əks-göstərişi müəyyən edilmiş şəxslərdən əks-göstəriş sertifikatının olması tələb olunur.[^27]
 2.7. bu Qərarın tələblərinin pozulmasına görə fiziki, hüquqi və vəzifəli şəxslər Azərbaycan Respublikasının İnzibati Xətalar və Cinayət məcəllələrində nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
 3. “Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 12 sentyabr tarixli 336 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 9, maddələr 1209, 1231, № 10, maddələr 1274, 1275, 1278, 1283, 1298, 1314, 1315, № 11, maddələr 1387, 1394, № 12, maddələr 1588, 1592, 1612; 2021, № 1, maddələr 92, 106; Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 3 mart tarixli 48 nömrəli, 19 mart tarixli 71, 72 nömrəli və 19 aprel tarixli 100 nömrəli qərarları) aşağıdakı dəyişikliklər edilsin:
 3.1. 1.1-ci bənddə “1 iyun” sözləri “1 avqust” sözləri ilə əvəz edilsin;
@@ -178,7 +178,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “1.1.15. 2021-ci il 5 iyun saat 00:00- dan 7 iyun saat 06:00-dək, 13 iyun saat 00:00-dan 14 iyun saat 06:00-dək, 19 iyun saat 00:00-dan 20 iyun saat 06:00-dək, 26 iyun saat 00:00-dan 28 iyun saat 06:00-dək ictimai nəqliyyatda, həmçinin Bakı Metropolitenində sərnişindaşıma fəaliyyətinin dayandırılması.”.
 4. “Xüsusi karantin rejimində tənəffüs yollarını qoruyan fərdi vasitələrdən istifadə tələbləri barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 29 may tarixli 189 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 5, maddə 660) aşağıdakı dəyişikliklər edilsin:
 4.1. 1.2-ci bəndə “bazarlarda” sözündən əvvəl “qapalı” sözü əlavə edilsin;
-4.2. 1.7-ci və 1.8-ci bəndlər ləğv edilsin.[^27]
+4.2. 1.7-ci və 1.8-ci bəndlər ləğv edilsin.[^28]
 5. “Xüsusi karantin rejimində tənəffüs yollarını qoruyan fərdi vasitələrdən istifadə ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 19 noyabr tarixli 451 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 11, maddə 1395) ləğv edilsin.
 6. “Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 12 sentyabr tarixli 336 nömrəli Qərarında nəzərdə tutulan məhdudiyyətlər bu Qərara zidd olmayan hissədə öz qüvvəsini saxlayır.
 7. Bu Qərar 2021-ci il 31 may saat 06:00-dan qüvvəyə minir.
@@ -189,7 +189,7 @@ Bakı şəhəri, 26 may 2021-ci il
 Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 22 iyun tarixli 177 nömrəli Qərarına əlavə ŞƏNLİK MƏRASİMLƏRİNDƏ XÜSUSİ KARANTİN REJİMİNİN TƏLƏBLƏRİNƏ ƏMƏL EDİLMƏSİNƏ DAİR İLTİZAMNAMƏ / Biz, _________________________________________________________________ rəhbəri / (şənlik keçirilən müəssisənin adı) / ________________________________________________________________ və vətəndaş / (soyadı, adı, atasının adı, şəxsiyyət vəsiqəsinin seriyası, nömrəsi) / ___________________________________________________________________________ (soyadı, adı, atasının adı, şəxsiyyət vəsiqəsinin seriyası, nömrəsi) “_____”___________ 20_____ il tarixində ______________________________ünvanında keçiriləcək şənlik mərasimi zamanı “Şənlik mərasimlərində koronavirus (COVID-19) infeksiyasının idarə olunması ilə bağlı metodiki göstərişlər”də müəyyən edilmiş tələblərə əməl etməyi öhdəmizə götürürük və epidemiya əleyhinə rejimin, sanitariya-gigiyena və karantin rejimlərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq müştərək məsuliyyətə cəlb olunacağımız barədə məlumatlandırılmışıq. / ______________________________ (öhdəlik götürən şəxsin imzası) ________________________________ (öhdəlik götürən şəxsin imzası) / “ _____” __________ 20 ___ il “_____” ______________ 20 ___ il
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 26 iyul tarixli 229 nömrəli Qərarına əlavə
 İşçilərinin etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının və ya COVID-19-dan sağalaraq immunitetə malik olmanı təsdiq edən sənədinin olması, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olmasının tələb edildiyi iş və xidmət sahələrinin
-SİYAHISI[^28]
+SİYAHISI[^29]
 1. Kommunal sahə üzrə:
 1.1. elektrik enerjisi, qaz, istilik ilə təchizat;
 1.2. su təchizatı və meliorasiya, çirkli suların yığılması və təmizlənməsi;
@@ -209,7 +209,7 @@ SİYAHISI[^28]
 4.3. yeməklərin göndərilməsi və çatdırılma xidmətləri.
 5. Turizm sahəsi üzrə:
 5.1. mehmanxanalar və digər yerləşmə vasitələri xidmətləri göstərən müəssisələr;
-5.2. turagentlərin və turoperatorların fəaliyyəti[^29]
+5.2. turagentlərin və turoperatorların fəaliyyəti[^30]
 6. Maliyyə xidmətləri üzrə:
 6.1. maliyyə və sığorta fəaliyyəti (bank, bank olmayan kredit təşkilatları, lombardlar, sığorta təşkilatları, ödəniş xidmətləri).
 7. Digər sahələr üzrə:
@@ -235,8 +235,8 @@ SİYAHISI[^28]
 7.20. baytarlıq fəaliyyəti;
 7.21. heyvan sığınacaqları;
 7.22. istirahət və əyləncə məkanlarının, həmçinin uşaq əyləncə məkanlarının fəaliyyəti;
-7.23. mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və konfrans zallarının fəaliyyəti;[^30]
-7.24. hamam xidmətləri.[^31]
+7.23. mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və konfrans zallarının fəaliyyəti;[^31]
+7.24. hamam xidmətləri.[^32]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 iyun 2021-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 iyun 2021-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 668)
 2. 16 iyun 2021-ci il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyun 2021-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 679)
@@ -290,33 +290,34 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-3.3-cü yarımbənddə “COVID-19-a qarşı tam peyvənd olunmaları və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədi (bundan sonra – COVID-19 pasportu)” sözləri “COVID-19-a qarşı ən azı 2 doza peyvənd olunmaları və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədi, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatı” sözləri ilə əvəz edilmişdir.
     30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-3.3-cü, 2.5-5.2-ci və 2.5-5.3-cü yarımbəndlərdə “COVID-19-a qarşı ən azı 2 doza peyvənd olunmaları” sözləri “etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı” sözləri ilə və “olmaları barədə təsdiqedici” sözləri “olmanı təsdiqləyən” sözləri ilə əvəz edilmişdir.
 [^12]: 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-3.5-ci bəndi ləğv edilmişdir.
-[^13]: 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-cü bənd əlavə edilmişdir.
-[^14]: 14 aprel 2022-ci il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-4.1-ci yarımbənd yeni redaksiyada verilmişdir.
+[^13]: 20 iyun 2022-ci il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-3.6-cı, 2.5-3.7-ci və 2.5-3.10-cu yarımbəndləri ləğv edilmişdir.
+[^14]: 16 iyul 2021-ci il tarixli 210 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-cü bənd əlavə edilmişdir.
+[^15]: 14 aprel 2022-ci il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-4.1-ci yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.5-4.1. avtobus marşrutu ilə hərəkət edən sərnişinlərdən COVID-19-a dair PCR testi barədə arayış tələb olunmur, ölkə ərazisində Biləsuvar gömrük-sərhəd buraxılış məntəqəsinə gələn həmin sərnişinlərdən tibbi personal tərəfindən COVID-19-a dair PCR testinin keçirilməsi məqsədilə yaxma götürülür və Azərbaycan Respublikasının vətəndaşları üçün bu müayinələr ödənişsiz əsaslarla aparılır;
-[^15]: 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-1-ci bənd əlavə edilmişdir.
-[^16]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.1-ci yarımbənd yeni redaksiyada verilmişdir.
+[^16]: 2 avqust 2021-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-4-1-ci bənd əlavə edilmişdir.
+[^17]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.1-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.5-5.1. dövlət orqanlarının (qurumlarının) əməkdaşlarının, habelə aşağıda qeyd olunan müəssisələrin işçilərinin (əmək və ya mülki müqavilələrlə işləməsindən asılı olmayaraq) azı 80 faizinin COVID-19-a qarşı birinci doza, 1 oktyabr tarixindən etibarən isə ikinci doza peyvənd olunması və ya COVID-19-a qarşı immunitet sertifikatının olması tələb edilir.
     30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.1-ci yarımbənddə “fevralın 1-dən” sözləri “fevralın 15- dən” sözləri ilə, “işçilərinin (əmək və ya mülki müqavilələrlə işləməsindən asılı olmayaraq) COVID-19-a qarşı ən azı 2 doza peyvənd olunmaları” sözləri “işçilərindən (əmək və ya mülki müqavilələrlə işləməsindən asılı olmayaraq) etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının” sözləri ilə və “olmaları barədə təsdiqedici sənədi” sözləri “olmanı təsdiqləyən sənədin” sözləri ilə əvəz edilmişdir.
-[^17]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.2-ci bəndə “tələb edilir” sözlərindən sonra “(təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
+[^18]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.2-ci bəndə “tələb edilir” sözlərindən sonra “(təhsil alanların sayı 200 nəfərdən az olan təhsil müəssisələri istisna olmaqla)” sözləri əlavə edilmişdir.
     11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-5.2-ci və 2.5-5.3-cü yarımbəndlərdə ismin müvafiq hallarında “COVID-19 pasportu” sözləri ismin müvafiq hallarında “COVID-19-a qarşı ən azı 2 doza peyvənd olunmaları və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədi, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatı” sözləri ilə əvəz edilmişdir.
-[^18]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
-[^19]: 3 sentyabr 2021-ci il tarixli 251 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-6-cı bənd əlavə edilmişdir.
-[^20]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-8-ci və 2.5-9-cu bəndlər əlavə edilmişdir.
+[^19]: 26 iyul 2021-ci il tarixli 229 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-5-ci bənd əlavə edilmişdir.
+[^20]: 3 sentyabr 2021-ci il tarixli 251 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-6-cı bənd əlavə edilmişdir.
+[^21]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-8-ci və 2.5-9-cu bəndlər əlavə edilmişdir.
     30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-9-cu yarımbəndə “bu Qərarın” sözlərindən əvvəl “2022-ci il fevralın 15-dən etibarən” sözləri əlavə edilsin və həmin yarımbənddə “COVID-19-a qarşı ən azı 2 doza peyvənd olunmuş” sözləri “etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatı” sözləri ilə, “olmaları barədə təsdiqedici” sözləri “olmanı təsdiqləyən” sözləri ilə əvəz edilmişdir.
-[^21]: 13 yanvar 2022-ci il tarixli 9 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-10-cu bənd əlavə edilmişdir.
-[^22]: 26 yanvar 2022-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-10.3-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.5-10.4-cü və 2.5-10.5-ci yarımbəndlər əlavə edilmişdir.
-[^23]: 15 fevral 2022-ci il tarixli 40 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-10.5-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.5-10.6-cı və 2.5- 10.22-ci yarımbəndlər əlavə edilmişdir.
-[^24]: 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-11-ci və 2.5-12-ci bəndlər əlavə edilmişdir.
-[^25]: 19 may 2022-ci il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-13-cü bənd əlavə edilmişdir.
-[^26]: 15 oktyabr 2021-ci il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-7-ci və 2.6-1-ci bəndlər əlavə edilmişdir.
+[^22]: 13 yanvar 2022-ci il tarixli 9 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-10-cu bənd əlavə edilmişdir.
+[^23]: 26 yanvar 2022-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-10.3-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.5-10.4-cü və 2.5-10.5-ci yarımbəndlər əlavə edilmişdir.
+[^24]: 15 fevral 2022-ci il tarixli 40 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.5-10.5-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.5-10.6-cı və 2.5- 10.22-ci yarımbəndlər əlavə edilmişdir.
+[^25]: 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-11-ci və 2.5-12-ci bəndlər əlavə edilmişdir.
+[^26]: 19 may 2022-ci il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-13-cü bənd əlavə edilmişdir.
+[^27]: 15 oktyabr 2021-ci il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2.5-7-ci və 2.6-1-ci bəndlər əlavə edilmişdir.
     11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.6-1-ci bənd ləğv edilmişdir.
-[^27]: 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
-[^28]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb edildiyi iş və xidmət sahələrinin Siyahısı”nın adı yeni redaksiyada verilmişdir.
+[^28]: 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
+[^29]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb edildiyi iş və xidmət sahələrinin Siyahısı”nın adı yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin SİYAHISI
     30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədinin olması, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olmasının tələb edildiyi iş və xidmət sahələrinin Siyahısı”nın adında “COVID-19-a qarşı peyvənd olunması” sözləri “etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının” sözləri ilə, “olmaları barədə təsdiqedici sənədinin” sözləri “olmanı təsdiq edən sənədinin” sözləri ilə əvəz edilmişdir.
-[^29]: 25 may 2022-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədinin olması, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olmasının tələb edildiyi iş və xidmət sahələrinin Siyahısı”nın 5.2-ci bəndində “turagentliklərinin” sözü “turagentlərin” sözü ilə əvəz edilmişdir.
-[^30]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin Siyahısı”nın 7.21-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.22-ci və 7.23-cü bəndlər əlavə edilmişdir.
-[^31]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7.23-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.24-cü bənd əlavə edilmişdir.
+[^30]: 25 may 2022-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin etibarlı olan COVID-19-a qarşı peyvənd olunmanı təsdiqləyən peyvənd sertifikatının və ya COVID-19-dan sağalaraq immunitetə malik olmaları barədə təsdiqedici sənədinin olması, yaxud COVID-19-a qarşı peyvəndə əks-göstərişi müəyyən edən əks-göstəriş sertifikatının olmasının tələb edildiyi iş və xidmət sahələrinin Siyahısı”nın 5.2-ci bəndində “turagentliklərinin” sözü “turagentlərin” sözü ilə əvəz edilmişdir.
+[^31]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşçilərinin COVID-19-a qarşı peyvənd olunması və ya immunitet sertifikatının tələb olunduğu iş və xidmət sahələrinin Siyahısı”nın 7.21-ci bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.22-ci və 7.23-cü bəndlər əlavə edilmişdir.
+[^32]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7.23-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.24-cü bənd əlavə edilmişdir.
