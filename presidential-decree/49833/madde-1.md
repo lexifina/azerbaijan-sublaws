@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər hüquq bərabərliyi və qarşılıqlı fayda prinsipləri əsasında öz səlahiyyətləri çərçivəsində və Tərəflərin dövlətlərinin milli qanunvericiliyinə uyğun olaraq telekommunikasiya, poçt rabitəsi və informasiya-kommunikasiya texnologiyaları sahəsində uzunmüddətli əməkdaşlığı inkişaf etdirir, hər iki dövlətin maraqlı təşkilatları arasında əlaqələrin yaradılmasına, zəruri olduğu təqdirdə onlar arasında konkret əməkdaşlıq layihələrinin yerinə yetirilməsinə imkan yaradırlar.
