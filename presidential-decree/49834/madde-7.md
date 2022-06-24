@@ -1,0 +1,9 @@
+Maddə 7
+1. Tərəflər müvafiq olaraq Azərbaycan Respublikasının və Gürcüstanın ümumtəhsil müəssisələrində istifadə olunacaq “Ana dili” və “Ədəbiyyat” dərsliklərinin mübadiləsi məqsədilə əməkdaşlıq edirlər.
+2. Tərəflər Gürcüstan ərazisində yerləşən və tədris Azərbaycan dilində aparılan ümumtəhsil müəssisələrini, habelə Azərbaycan Respublikası ərazisində yerləşən və tədris gürcü dilində aparılan ümumtəhsil müəssisələrini “Ana dili” və “Ədəbiyyat” üzrə dərslik və müəllimlər üçün metodiki vəsait (bundan sonra- kitablar) ilə ödənişsiz əsaslarla təmin edirlər. Kitabların məzmunu qəbul edən ölkənin mədəni və milli maraqlarına zidd olan məlumatları ehtiva etməməlidir.
+Kitabların çatdırılması diplomatik kanallar vasitəsilə həyata keçirilir:
+2.1. Qəbul edən Tərəf Göndərən Tərəfi yeni dərs ilinin başlanmasına 6 (altı) ay qalmış ümumtəhsil məktəblərinin sayı, şagirdlərin sayı (siniflər üzrə), müəllimlərin sayı, həmçinin onların ümumi sayma dair statistik məlumatla təmin edir;
+2.2. təqdim olunan statistik məlumata əsasən Göndərən Tərəf yeni dərs ilinin başlanmasına 3 (üç) ay qalmış paylanma planını və kitablara humanitar yardım statusunun verilməsinə dair sorğunu Qəbul edən Tərəfə göndərir;
+2.3. Qəbul edən Tərəf öz qanunvericiliklərinə uyğun olaraq karqoya humanitar yardım statusu verir və yeni dərs ilinin başlanmasına 1 (bir) ay qalmış Göndərən Tərəflə işçi qaydada karqonun qəbul olunma tarixini razılaşdırır.
+3. Kitablar Qəbul edən Tərəfə təhvil verilir. Qəbul edən Tərəf müvafiq ölkənin diplomatik nümayəndəliyinin iştirakı ilə kitabların ümumtəhsil müəssisələrinə paylanılmasını həyata keçirir.
+4. Tərəflər qarşılıqlılıq prinsipi əsasında tədris ilinin başlanmasına 3 (üç) ay qalmış Azərbaycan Respublikasının və Gürcüstanın ümumtəhsil müəssisələri üçün ayrılmış kitabların tərcüməsi və redaktəsi zamanı peşəkar dəstəyi təmin edir və müvafiq ekspertiza rəyini təqdim edirlər.
