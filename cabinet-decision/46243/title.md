@@ -219,7 +219,7 @@ Dövlət qurumları gələcəkdə operator tərəfindən aidiyyəti qurumların 
 6. Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na mərhələli Keçid Planı
 Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na keçid dövrü
 1 | 2 | 3
-1. | İnformasiya sistemləri və ehtiyatları operatorun Data Mərkəzində yerləşdirilmiş Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi, Azərbaycan Respublikasının Gənclər və İdman Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Energetika Nazirliyi, Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi, Azərbaycan Respublikasının Dövlət Reklam Agentliyi, Azərbaycan Respublikasının Mənzil İnşaatı Dövlət Agentliyi, Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi, Azərbaycan Respublikasının İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, Azərbaycan Respublikasının Gənclər Fоndu, Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondu, “Azərbaycan Sənaye Korporasiyası” ASC | 12/2020-03/2021
+1. | İnformasiya sistemləri və ehtiyatları operatorun Data Mərkəzində yerləşdirilmiş Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının Gənclər və İdman Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Energetika Nazirliyi, Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi, Azərbaycan Respublikasının Dövlət Reklam Agentliyi, Azərbaycan Respublikasının Mənzil İnşaatı Dövlət Agentliyi, Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi, Azərbaycan Respublikasının İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, Azərbaycan Respublikasının Gənclər Fоndu, Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondu, “Azərbaycan Sənaye Korporasiyası” ASC | 12/2020-03/2021
 2. | Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi | 04/2021-05/2021
 3. | Azərbaycan Standartlaşdırma İnstitutu | 04/2021-05/2021
 4. | Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi | 04/2021-05/2021
@@ -281,7 +281,7 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 60. | Azərbaycan Respublikasının Medianın İnkişafı Agentliyi[^5] | 04/2023-05/2023
 61. | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi | 04/2023-05/2023
 62. | “Bakı Metropoliteni” QSC | 04/2023-05/2023
-63. | Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi | 06/2023-07/2023
+63. | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi | 06/2023-07/2023
 64. | “Mir” Dövlətlərаrаsı Tеlеrаdiо Şirkətinin Azərbaycan Milli Nümayəndəliyi | 06/2023-07/2023
 65. | Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi | 06/2023-07/2023
 66. | Dənizkənarı Bulvar İdarəsi | 06/2023-07/2023
@@ -316,7 +316,9 @@ Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və ap
 2. 26 aprel 2021-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 416)
 3. 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 418)
 4. 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 sentyabr 2021-ci il, № 196, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1064)
-5. 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 dekabr 2021-ci il, № 268)
+5. 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 dekabr 2021-ci il, № 268, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1510)
+6. 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71)
+7. 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 iyun 2022-ci il, № 136)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
