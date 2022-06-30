@@ -309,6 +309,7 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 88. | “Аqrаrkrеdit” QSC | 06/2024-07/2024
 89. | Qarabağ Dirçəliş Fondu[^8]
 90. | Şuşa Şəhəri Dövlət Qoruğu İdarəsi[^9]
+91. | Azərbaycan Respublikasının Baş Prokurorluğu[^10]
 Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və aparılması üçün informasiya sistemlərinin və ehtiyatlarının həcmini və zaman planlamalarını hər növbəti təqvim ili üçün operatorla birgə hazırlayacaqdır və bunun əsasında tələb olunan vəsait barədə operatordan alınmış təklifləri hər növbəti ilin dövlət büdcəsində nəzərə alınması üçün hökumətə təqdim edəcəkdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 fevral 2021-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 203)
@@ -327,3 +328,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^7]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 81-ci sətrinin “Dövlət qurumunun adı” sütununda “Aqrolizinq” sözü “Aqroservis” sözü ilə əvəz edilmişdir.
 [^8]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 89-cu sətir əlavə edilmişdir.
 [^9]: 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 90-cı sətir əlavə edilmişdir.
+[^10]: 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”na yeni məzmunda 91-ci sətir əlavəəlavə edilmişdir.

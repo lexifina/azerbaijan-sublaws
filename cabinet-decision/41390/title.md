@@ -19,8 +19,12 @@ Sıra №-si | İnformasiya sistemi və ehtiyatı
 3.1. | Mərkəzləşdirilmiş Elektron İnformasiya Sistemi
 4. | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi
 4.1. | Gömrük Xidmətinin Vahid Avtomatlaşdırılmış İdarəetmə Sistemi
+5. [^2] | Azərbaycan Respublikasının Baş Prokurorluğu
+5.1. | “Elektron prokurorluq” informasiya sistemi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 mart 2019-cu il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 mart 2019-cu il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 560)
+2. 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 iyun 2022-ci il, № 136, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 6, maddə 685)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 mart 2019-cu il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə yüklülüyü üzrə bildirişlərin daşınar əmlakın yüklülüyünün dövlət reyestrinə daxil edilməsi üçün reyestrə inteqrasiya edilməli olan informasiya sistemlərinin Siyahısı”na yeni məzmunda 2.2-ci bənd əlavə edilmişdir.
+[^2]: 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə yüklülüyü üzrə bildirişlərin daşınar əmlakın yüklülüyünün dövlət reyestrinə daxil edilməsi üçün reyestrə inteqrasiya edilməli olan informasiya sistemlərinin Siyahısı”na yeni məzmunda 5-ci hissə əlavə edilmişdir.
