@@ -252,13 +252,15 @@ SİYAHISI[^29]
 12. 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 dekabr 2021-ci il, № 270, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1514)
 13. 13 yanvar 2022-ci il tarixli 9 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 yanvar 2022-ci il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 61)
 14. 26 yanvar 2022-ci il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 yanvar 2022-ci il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 80)
-15. 30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 yanvar 2022-ci il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1543)
-16. 15 fevral 2022-ci il tarixli 40 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 fevral 2022-ci il, № 36, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 164)
-17. 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 258)
-18. 14 aprel 2022-ci il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 aprel 2022-ci il, № 78)
-19. 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84)
-20. 19 may 2022-ci il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106)
-21. 25 may 2022-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 iyun 2022-ci il, № 113)
+15. 23 dekabr 2021-ci il 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 dekabr 2021-ci il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1533) (2022-ci il iyulun 1-dən qüvvəyə minir)
+16. 30 dekabr 2021-ci il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 yanvar 2022-ci il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1543)
+17. 15 fevral 2022-ci il tarixli 40 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 fevral 2022-ci il, № 36, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 164)
+18. 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 258)
+19. 14 aprel 2022-ci il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 aprel 2022-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 399)
+20. 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 417)
+21. 19 may 2022-ci il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 561)
+22. 25 may 2022-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 iyun 2022-ci il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 573)
+23. 20 iyun 2022-ci il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 iyun 2022-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 6, maddə 673)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “(COVID-19-a qarşı peyvənd sertifikatına malik olan) və ya COVID-19-a qarşı immunitet sertifikatı (COVID-19-dan sağalaraq immunitetə malik olan)” sözləri “(COVID-19-a qarşı peyvənd sertifikatı və ya COVID-19-a qarşı immunitet sertifikatı)” sözləri ilə əvəz edilmişdir.
