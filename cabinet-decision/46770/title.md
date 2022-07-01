@@ -69,7 +69,7 @@ QAYDASI
 18. sürücülük vəsiqəsinin olması;
 19. sürücülük vəsiqəsinin kateqoriyası;
 5.1.2. əlilliyin müəyyən edildiyi tarix;
-5.1.3. əlilliyin dərəcəsi;
+5.1.3. orqanizmin funksiyalarının pozulması faizi;[^3]
 5.1.4. əlilliyin müddəti;
 5.1.5. əlilliyin ilkin/təkrar olması;
 5.1.6. əlilliyin səbəbi;
@@ -85,7 +85,7 @@ QAYDASI
 5.1.12. əmək müqaviləsi bildirişi üzrə:
 1. müqavilənin bağlanılma tarixi;
 2. müddətli (müddət göstərilməklə)/müddətsiz olması;
-3. işçinin aylıq əməkhaqqının məbləği (manatla); [^3]
+3. işçinin aylıq əməkhaqqının məbləği (manatla); [^4]
 4. işçinin vəzifəsinin (peşəsinin) adı;
 5. işəgötürənin adı;
 5.1.13. məşğulluq üzrə:
@@ -93,7 +93,7 @@ QAYDASI
 2. işsizlikdən sığorta ödənişinin aylıq məbləği;
 3. kvota üzrə işlə təmin olunma barədə məlumat;
 4. özünüməşğulluq proqramı üzrə məlumatlar;
-5.1.14. əmək pensiyası, sosial müavinət, təqaüd və ünvanlı dövlət sosial yardımı ödənişləri üzrə: [^4]
+5.1.14. əmək pensiyası, sosial müavinət, təqaüd və ünvanlı dövlət sosial yardımı ödənişləri üzrə: [^5]
 1. ödəniş və onun növü;
 2. təyinat tarixi;
 3. məbləği;
@@ -142,7 +142,7 @@ QAYDASI
 9. icbari tibbi sığorta çərçivəsində əlilliyi olan şəxslərə göstərilmiş tibbi xidmətlər və onların növləri;
 10. icbari tibbi sığorta çərçivəsində əlilliyi olan şəxslərə göstərilmiş tibbi xidmətlərin dəyəri;
 5.1.20. azadlıqdan məhrum edilmiş əlilliyi olan şəxslərin sayı və ümumi məhkum sayında çəkisi;
-5.1.21. ümumi və əlilliyi olan abituriyentlərin sayı; [^5]
+5.1.21. ümumi və əlilliyi olan abituriyentlərin sayı; [^6]
 5.1.22. dövlət qulluğuna qəbul olunmaq üçün imtahanlarda iştirak etmiş əlilliyi olan şəxslərin sayı;
 5.1.23. dövlət qulluğuna qəbul olunmaq üçün sertifikat almış əlilliyi olan şəxslərin sayı;
 5.1.24. ümumi və əlilliyi olan dövlət qulluqçularının sayı.
@@ -150,13 +150,15 @@ QAYDASI
 5.3. Bu Qaydanın 5.1-ci bəndində qeyd edilən məlumatlar Reyestr vasitəsilə verilmiş elektron sorğular əsasında və ya real vaxt rejimində inteqrasiya olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 671)
+2. 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1536)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 1.7-ci bəndində “Reyestrin formalaşdırılması, aparılması, digər dövlət qurumlarının informasiya sistemləri və ehtiyatları ilə inteqrasiyası, arxivləşdirilməsi və digər” sözləri “Reyestrlə bağlı bu Qayda ilə tənzimlənməyən” sözləri ilə əvəz edilmişdir.
 [^2]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5-ci hissənin adından “və onların dövriliyi” sözləri çıxarılmışdır.
-[^3]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.12-ci yarımbəndin 3-cü və 4-cü abzasları yeni redaksiyada verilmişdir.
+[^3]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.3-cü yarımbəndində “əlilliyin dərəcəsi” sözləri “orqanizmin funksiyalarının pozulması faizi” sözləri ilə əvəz edilmişdir.
+[^4]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.12-ci yarımbəndin 3-cü və 4-cü abzasları yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3. əməkhaqqının məbləği;
     4. vəzifəsi;
-[^4]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.14-cü yarımbəndində “pensiya, müavinət” sözləri “əmək pensiyası, sosial müavinət” sözləri ilə əvəz edilmişdir.
-[^5]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.21-ci və 5.1.24-cü yarımbəndlərindən “ümumi və” sözləri çıxarılmışdır.
+[^5]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.14-cü yarımbəndində “pensiya, müavinət” sözləri “əmək pensiyası, sosial müavinət” sözləri ilə əvəz edilmişdir.
+[^6]: 7 iyun 2021-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin reyestrinin aparılması Qaydası”nın 5.1.21-ci və 5.1.24-cü yarımbəndlərindən “ümumi və” sözləri çıxarılmışdır.
