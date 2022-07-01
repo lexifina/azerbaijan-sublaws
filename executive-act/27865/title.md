@@ -168,28 +168,7 @@ o cümlədən - peşə hazırlığı keçmiş işçilərin sayı | 116
 - xarici ölkədə | 123
 115-ci sətirdən qadınlar | 124
 Müəssisə (idarə, təşkilat) işçilərinin hazırlanması, ixtisaslarının artırılmasına xərclənən vəsaitin məbləği, manat | 125
-IX bölmə. İstehsalatda xəsarət alanlar barədə məlumat
-Göstəricinin adı | Sətrin kodu | Hesabat ilində
-A | B | 1
-İstehsalatda baş vermiş bədbəxt hadisə nəticəsində 1 və daha çox iş günü müddətinə əmək qabiliyyətini itirən və həlak olanların sayı, nəfər | 126
-onlardan: qadınlar | 127
- | yaşı 18-dən az olan işçilər | 128
- | sərxoş vəziyyətində olan işçilər | 129
- | narkotik sərxoşluq vəziyyətində olan işçilər | 130
-Həlak olanların sayı, nəfər (126-cı sətirdən) | 131
-onlardan: qadınlar | 132
- | yaşı 18-dən az olan işçilər | 133
- | sərxoş vəziyyətində olan işçilər | 134
- | narkotik sərxoşluq vəziyyətində olan işçilər | 135
-Hesabat ilində bədbəxt hadisə (o cümlədən ölümlə nəticələnən) zamanı əmək qabiliyyətini müvəqqəti itirən adam-günlərinin sayı | 136
-Əmək qabiliyyətinin qismən itirilməsi ilə əlaqədar 1 və daha çox iş günü müddətinə əsas iş yerindən başqa işə keçirilmiş xəsarət alanların sayı, nəfər | 137
-onlardan qadınlar | 138
-Həlak olma və əmək qabiliyyətinin itirilməsi ilə əlaqədar olaraq dəymiş maddi zərər, manatla (140-144-cü sətirlərin cəmi) | 139
-о cümlədən: əmək qabiliyyətinin itirilməsi vərəqəsinə görə ödəmələr | 140
-xəsarət nəticəsində əmək qabiliyyətini itirmiş işçiyə və ya həlak olmuş işçinin ailə üzvlərinə verilən aylıq müavinətlərin məbləği | 141
-başqa işə keçirilmə zamanı əvvəlki əmək haqqına uyğun əlavə ödəmələr | 142
-sıradan çıxmış avadanlığın, alətlərin, dağılmış istehsal binalarının və qurğuların dəyəri | 143
-başqa xərclər | 144
+IX bölmə. İstehsalatda xəsarət alanlar barədə məlumat / Göstəricinin adı Sətrin kodu Hesabat ilində / A B 1 / İstehsalatda baş vermiş bədbəxt hadisə nəticəsində 1 və daha çox iş günü müddətinə əmək qabiliyyətini itirən və həlak olanların sayı, nəfər 126 / onlardan: qadınlar 127 / yaşı 18-dən az olan işçilər 128 / sərxoş vəziyyətində olan işçilər 129 / narkotik sərxoşluq vəziyyətində olan işçilər 130 / Həlak olanların sayı, nəfər (126-cı sətirdən) 131 / onlardan: qadınlar 132 / yaşı 18-dən az olan işçilər 133 / sərxoş vəziyyətində olan işçilər 134 / narkotik sərxoşluq vəziyyətində olan işçilər 135 / Hesabat ilində bədbəxt hadisə (o cümlədən ölümlə nəticələnən) zamanı əmək qabiliyyətini müvəqqəti itirən adam-günlərinin sayı 136 / Əmək qabiliyyətinin qismən itirilməsi ilə əlaqədar 1 və daha çox iş günü müddətinə əsas iş yerindən başqa işə keçirilmiş xəsarət alanların sayı, nəfər 137 / onlardan qadınlar 138 / Həlak olma və əmək qabiliyyətinin itirilməsi ilə əlaqədar olaraq dəymiş maddi zərər, manatla (140-144-cü sətirlərin cəmi) 139 / о cümlədən: əmək qabiliyyətinin itirilməsi vərəqəsinə görə ödəmələr 140 / xəsarət nəticəsində əmək qabiliyyətini itirmiş işçiyə və ya həlak olmuş işçinin ailə üzvlərinə verilən aylıq müavinətlərin məbləği 141 / başqa işə keçirilmə zamanı əvvəlki əmək haqqına uyğun əlavə ödəmələr 142 / sıradan çıxmış avadanlığın, alətlərin, dağılmış istehsal binalarının və qurğuların dəyəri 143 / başqa xərclər 144
 X bölmə. Əməyin mühafizəsi üzrə tədbirlərə çəkilən xərclər
 Göstəricinin adı | Sətrin kodu | Hesabat ilində
 A | B | 1
@@ -377,6 +356,8 @@ Hesabatın tərtib olunmasına sərf edilən vaxt adam saatlarla müəyyənləş
 2. 5 mart 2019-cu il tarixli 11/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903051106, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 mart 2019-cu il)
 3. 6 iyul 2020-ci il tarixli 9/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007060915, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 iyul 2020-ci il)
 4. 25 dekabr 2020-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012253609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 yanvar 2021-ci il)
+5. 1 aprel 2022-ci il tarixli 13/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204011308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2022-ci il)
+6. 27 dekabr 2021-ci il tarixli 30/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112273009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 yanvar 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə “Əmək üzrə” 1-əmək №-li illik rəsmi statistika hesabatı forması”nda “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə, “fevralın 8-dək” sözləri “martın 15-dək” sözləri ilə əvəz edilmişdir.
