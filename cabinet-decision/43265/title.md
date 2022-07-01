@@ -21,9 +21,9 @@ QAYDASI
 4. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi istiqamətləri
 4.1. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi istiqamətləri aşağıdakılardır:
 4.1.1. müyəssərlik (iş, təhsil, səhiyyə və digər sosial mühitin, ictimai, nəqliyyat və kommersiya infrastrukturunun əlilliyi olan şəxslərin xüsusiyyətlərinə uyğunluğu);
-4.1.2. inklüzivlik (əlilliyinin növündən, formasından və dərəcəsindən asılı olmayaraq, yaşadığı yerdə layiqli həyat səviyyəsinin təminatı üçün əlilliyi olan şəxsə müyəssərliyin təmin edilməsi);
-4.1.3. əlilliyə görə ayrı-seçkilik (əlilliklə bağlı istənilən fərqqoyma, istisna və məhdudiyyət tətbiqetmə, o cümlədən müyəssərliyə nail olmaq üçün ağlabatan uyğunlaşmadan imtina);
-4.1.4. ağlabatan uyğunlaşma (əlilliyi olan şəxslər tərəfindən əsas insan hüquqlarının və azadlıqlarının digərləri ilə bərabər səviyyədə həyata keçirilməsinin təmin olunması məqsədilə zəruri və mümkün uyğunlaşma və düzəlişlər edilməsi).
+4.1.2. inklüzivlik (orqanizmin funksiyalarının pozulması faizindən, əlilliyin növündən və insanın həyat fəaliyyətinin məhdudlaşma dərəcəsindən asılı olmayaraq, yaşadığı yerdə layiqli həyat səviyyəsinin təminatı üçün əlilliyi olan şəxsə müyəssərliyin təmin edilməsi);[^2]
+4.1.3. əlilliyə görə ayrı-seçkilik (əlilliklə bağlı istənilən fərqqoyma, istisna və məhdudiyyət tətbiqetmə, o cümlədən müyəssərliyə nail olmaq üçün ağlabatan uyğunlaşmadan imtina);[^3]
+4.1.4. ağlabatan uyğunlaşma (əlilliyi olan şəxslər tərəfindən əsas insan hüquqlarının və azadlıqlarının digərləri ilə bərabər səviyyədə həyata keçirilməsinin təmin olunması məqsədilə hər bir konkret halda zəruri və mümkün uyğunlaşma və düzəlişlər edilməsi).[^4]
 5. Müyəssərliyin müşahidəsi
 5.1. İş yeri, təhsil, səhiyyə və digər sosial mühitin, ictimai nəqliyyat və kommersiya infrastrukturunun müyəssərliyinin müşahidəsi zamanı aşağıdakılar həyata keçirilir:
 5.1.1. müyəssərlik problemləri və onların həlli istiqamətlərinin müəyyənləşdirilməsi;
@@ -44,7 +44,7 @@ QAYDASI
 7.1.3. ağlabatan uyğunlaşdırma sahəsində məlumatlılığın müşahidəsi;
 7.1.4. ağlabatan uyğunlaşdırmanın təmin edilməsi sahəsində müşahidənin aparılması.
 8. Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi
-8.1. Agentlik tərəfindən DOST Agentliyi ilə birlikdə cari ilin sonuncu rübündə müşahidələrin aparılması barədə əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin növbəti il üçün tədbirlər planı hazırlanaraq, təsdiq olunmaq üçün Nazirliyə təqdim olunur.[^2]
+8.1. Agentlik tərəfindən DOST Agentliyi ilə birlikdə cari ilin sonuncu rübündə müşahidələrin aparılması barədə əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin növbəti il üçün tədbirlər planı hazırlanaraq, təsdiq olunmaq üçün Nazirliyə təqdim olunur.[^5]
 8.2. Bu Qaydanın 3.2-ci bəndinə və təsdiq edilmiş tədbirlər planına uyğun olaraq komissiya yaradılır.
 8.3. Tədbirlər planında aşağıdakı məlumatlar qeyd edilir:
 8.3.1. tədbirlər planını təsdiq edən dövlət orqanının adı;
@@ -80,7 +80,11 @@ QAYDASI
 12.3. Təqdim olunmuş hesabat əsasında hər hansı bir dəyişiklik aparılmasına ehtiyac olarsa, o zaman Nazirlik tərəfindən təkliflər hazırlanaraq ictimaiyyətin rəy və təklifləri nəzərə alınmaqla, həmçinin aidiyyəti dövlət orqanları ilə razılaşdırılmaqla, müvafiq qərar qəbul olunması üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 666)
+2. 15 mart 2022-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 269)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 3.1-ci bəndinin ikinci cümləsində “Nazirlik yanında Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Xidməti (bundan sonra – Xidmət)” sözləri “Nazirliyin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyi (bundan sonra – Agentlik)” sözləri ilə əvəz edilmişdir.
-[^2]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 8.1-ci bəndində “Xidmət” sözü “Agentlik” sözü ilə əvəz edilmişdir.
+[^2]: 15 mart 2022-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 4.1.2-ci yarımbəndində “əlilliyinin növündən, formasından və” sözləri “orqanizmin funksiyalarının pozulması faizindən, əlilliyin növündən və insanın həyat fəaliyyətinin məhdudlaşma” sözləri ilə əvəz edilmişdir.
+[^3]: 15 mart 2022-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 4.1.3-cü yarımbəndindən “müyəssərliyə nail olmaq üçün” sözləri çıxarılmışdır.
+[^4]: 15 mart 2022-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 4.1.4-cü yarımbəndinə “zəruri” sözündən əvvəl “hər bir konkret halda” sözləri əlavə edilmişdir.
+[^5]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin hüquqları sahəsində dövlət monitorinqinin həyata keçirilməsi Qaydası”nın 8.1-ci bəndində “Xidmət” sözü “Agentlik” sözü ilə əvəz edilmişdir.
