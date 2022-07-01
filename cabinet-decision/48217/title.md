@@ -37,7 +37,7 @@ Naxçıvan Muxtar Respublikası üzrə
 2. Culfa dövlət sərhədindən buraxılış məntəqəsi - Culfa rayonu (Culfa şəhəri), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.
 3. Culfa dəmiryol dövlət sərhədindən buraxılış məntəqəsi - Culfa rayonu (Culfa şəhəri), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.
 4. Şahtaxtı dövlət sərhədindən buraxılış məntəqəsi - Kəngərli rayonu (Şahtaxtı kəndi), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.
-5. Naxçıvan Beynəlxalq Aeroportunda dövlət sərhədindən buraxılış məntəqəsi (Naxçıvan şəhəri).
+5. Naxçıvan Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Naxçıvan şəhəri).
 6. Naxçıvan dəmiryol dövlət sərhədindən buraxılış məntəqəsi - (Naxçıvan şəhəri).
 Liman məntəqələri üzrə
 1. Bakı Beynəlxalq Dəniz Ticarət Limanında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Qaradağ rayonu, Ələt qəsəbəsi).
@@ -119,6 +119,10 @@ QAYDALARI
 8.4. Sərhəd mühafizə və gömrük orqanları xidməti vəzifələrinin yerinə yetirilməsi ilə əlaqədar qəbul etdikləri qərarların icra olunmasının təmin edilməsi, habelə qanunla müəyyən edilmiş vəzifələrinin yerinə yetirilməsi zamanı əməkdaşlarının həyat və sağlamlığına təhlükə yarandıqda, bu cür halların qarşısının alınması məqsədilə qarşılıqlı qaydada əməkdaşlıq edirlər.
 8.5. Sərhəd və gömrük nəzarətindən keçərkən nəqliyyat vasitələrini idarə edən şəxslər yalnız sərhəd mühafizə və gömrük orqanları əməkdaşlarının icazəsi ilə nəqliyyat vasitələrini tərk edə, işə sala, hərəkətə başlaya və ya dayanacaq yerini dəyişdirə bilərlər.
 8.6. Sərhəd mühafizə və gömrük orqanlarının DSBM-də xidmət edən müvafiq əməkdaşları xidməti ərazi üzrə əməliyyat şəraitinə nəzarəti gücləndirmək məqsədilə ayda bir dəfədən az olmamaq şərtilə görüşlər həyata keçirirlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 268)
+2. 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 may 2022-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 542)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 13-1-ci və 13-2-ci hissələr əlavə edilmişdir.
 [^2]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın 14-17-ci hissələrdə və “Naxçıvan Muxtar Respublikası üzrə” 5-ci hissədə “Aeroportunda” sözü “Hava Limanında” sözləri ilə əvəz edilmişdir.
