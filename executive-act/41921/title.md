@@ -31,7 +31,7 @@ Kollegiyanın sədri Sahil Babayev
 2.3.5.Nazirlik tərəfindən verilmiş göndərişlər (o cümlədən kvota) üzrə hesabat ayı ərzində işdən çıxarılanların sayı və işdən çıxarılma səbəbləri.
 Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının "05" "aprel" 2019-cu il tarixli 1905000014 nömrəli qərarı ilə təsdiq edilmişdir. Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin göndərişi ilə işə qəbul edilənlər, o cümlədən kvota üzrə işə qəbul edilənlər və işdən çıxarılanlar haqqında aylıq hesabatın forması Hesabatı təqdim edən işəgötürənin: Adı ______________________________________________________________________________________ Ünvanı ___________________________________________________________________________________ VÖEN-i___________________________________________________________________________________ Əsas fəaliyyət növü ___________________ ____________ 20 ____ il tarixə
 Göstəricinin adı | Cəmi | O cümlədən:
-yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çox-uşaqlı valideynlər | 20 yaşadək gənclər | əlilliyi olan şəxslər | məcburi köçkünlər | Sağlamlıq imkanları məhdud 18 yaşınadək uşaqları tərbiyə edən valideynlər | pensiya yaşına iki ildən az qalmış şəxslər | cəzaçəkmə yerlərindən azad edilmiş şəxslər
+yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çox-uşaqlı valideynlər | 20 yaşadək gənclər | əlilliyi olan şəxslər | məcburi köçkünlər | 18 yaşınadək əlilliyi müəyyən edilmiş şəxsləri tərbiyə edən valideynlər[^1] | pensiya yaşına iki ildən az qalmış şəxslər | cəzaçəkmə yerlərindən azad edilmiş şəxslər
 Göndərişlərin sayı
 Göndəriş üzrə işə qəbul edilənlərin sayı
 Kvota üzrə işə qəbul edilənlərin sayı
@@ -45,3 +45,8 @@ digər səbəblərdən
 kvota üzrə işə qəbul olunanlar
 Qeyd
 İzah
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 noyabr 2021-ci il tarixli 21050000358 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111290358, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 dekabr 2021-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 noyabr 2021-ci il tarixli 21050000358 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111290358, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 dekabr 2021-ci il) ilə “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin göndərişi ilə işə qəbul edilənlər, o cümlədən kvota üzrə işə qəbul edilənlər və işdən çıxarılanlar haqqında aylıq hesabatın forması”nın yeddinci sütununda “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqları” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxsləri” sözləri ilə əvəz edilmişdir.

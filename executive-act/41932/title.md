@@ -2,7 +2,7 @@ AZƏRBAYCAN RESPUBLİKASI
 ƏMƏK VƏ ƏHALİNİN SOSİAL MÜDAFİƏSİ NAZİRLİYİNİN KOLLEGİYASI
 Q Ə R A R
 № 1905000017
-Bakı şəhəri “ 05 “ aprel 2019-cu il
+Bakı şəhəri “05“ aprel 2019-cu il
 İşaxtaran kimi qeydiyyata alınmaq üçün elektron ərizənin formasının təsdiq edilməsi barədə
 “Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 3.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2011-ci il 16 fevral tarixli 386 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi haqqında Əsasnamə”nin 5.10-cu bəndini rəhbər tutaraq Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyası
 qərara alır:
@@ -27,7 +27,7 @@ Vətəndaşlığı: | AR vətəndaşı | ⃝ | Əcnəbi və vətəndaşlığı o
 Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxs
 Əlilliyi olan şəxs | ⃝ | Pensiya yaşına iki ildən az qalmış şəxs | ⃝ | Cəzaçəkmə yerlərindən azad edilmiş şəxs | ⃝
 Məcburi köçkün | ⃝ | Yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideyn | ⃝ | Şəhid ailəsinin üzvləri[^1] | ⃝
-20 yaşadək gənc | ⃝ | Sağlamlıq imkanları məhdud 18 yaşınadək uşaqları tərbiyə edən valideyn | ⃝
+20 yaşadək gənc | ⃝ | 18 yaşınadək əlilliyi müəyyən edilmiş şəxsləri tərbiyə edən valideyn[^2] | ⃝
  | DAXİL ET
 Ünvanlı dövlət sosial yardımı alan şəxs | ⃝
  | DAXİL ET
@@ -67,7 +67,9 @@ Qeyd: Məlumatlar ardıcıllıqla daxil edilir
  | QEYDİYYATDAN KEÇ!
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 aprel 2021-ci il tarixli 21050000172 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280172, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 may 2021-ci il)
+2. 29 noyabr 2021-ci il tarixli 21050000358 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111290358, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 dekabr 2021-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 aprel 2021-ci il tarixli 21050000172 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104280172, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 may 2021-ci il) ilə “İşaxtaran kimi qeydiyyata alınmaq üçün elektron ərizənin forması”nda “1. Fərdi məlumatlar” bölməsinin “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxs” hissəsinin üçüncü sətrində beşinci və altıncı sütunlar yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
+[^2]: 29 noyabr 2021-ci il tarixli 21050000358 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202111290358, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 dekabr 2021-ci il) ilə “İşaxtaran kimi qeydiyyata alınmaq üçün elektron ərizənin forması”nın “1. Fərdi məlumatlar” bölməsinin “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxs” hissəsinin üçüncü sətrində “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqları” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxsləri” sözləri ilə əvəz edilmişdir.
