@@ -813,7 +813,7 @@ Kartanı tərtib etdi __________________________________________
 Formulanı hesabladı, kartanın düzgün tərtib edilməsini yoxladı __________________________
 __________________________________________________________________________________
 (vəzifəsi, imzası və tarix)
-(Ölçüsü 205 x 290 mm)
+(Ölçüsü 205 x 290 mm )
  | Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2015-ci il 30 iyun tarixli 7-N nömrəli Qərarı ilə təsdiq edilmişdir.
  | Təlimata əlavə 20
 Qüsurlu şəxsi işlərin qeydiyyatı J U R N A L İ
