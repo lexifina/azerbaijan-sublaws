@@ -2,7 +2,8 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Dövlət sosial müdafiə fondunun 2022-ci il büdcəsi haqqında” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 402-VIQ nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
 1. Müəyyən edilsin ki:
-1.1. “Dövlət sosial müdafiə fondunun 2022-ci il büdcəsi haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin 3-cü və 4-cü hissələrində, 4-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+1.1. “Dövlət sosial müdafiə fondunun 2022-ci il büdcəsi haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin 1-ci hissəsinin 1.1-1-ci və 1.1-2-ci bəndlərində, 3-cü və 4-cü hissələrində, 4-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
+1.1-1. həmin Qanunun 3-cü maddəsinin 1-ci hissəsinin 1.1-1-ci və 1.1-2-ci bəndlərində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur.[^2]
 1.2. həmin Qanunun 3-cü maddəsinin 3-cü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dayanıqlı və Operativ Sosial Təminat Agentliyi nəzərdə tutulur;
 1.3. həmin Qanunun 3-cü maddəsinin 4-cü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu nəzərdə tutulur;
 1.4. həmin Qanunun 4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu və Dayanıqlı və Operativ Sosial Təminat Agentliyi nəzərdə tutulur.
@@ -25,3 +26,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 dekabr 2021-ci il
 № 1529
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 iyul 2022-ci il tarixli 1737 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 5 iyul 2022-ci il, № 140, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 726)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 iyul 2022-ci il tarixli 1737 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1-ci bəndə “3-cü maddəsinin” sözlərindən sonra “1-ci hissəsinin 1.1-1-ci və 1.1-2-ci bəndlərində,” sözləri əlavə edilmişdir.
+[^2]: 4 iyul 2022-ci il tarixli 1737 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.1-1-ci bənd əlavə edilmişdir.
