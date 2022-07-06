@@ -45,7 +45,7 @@ SİYAHISI
 32. Azərbaycan Respublikası Mərkəzi Bankının İdarə Heyətinin sədri;
 33. Dövlət Neft Fondunun İcraçı direktoru;
 34. Azərbaycan Respublikası Auditorlar Palatasının sədri;
-35. Azərbaycan Respublikası Milli Televiziya və Radio Şurasının sədri;
+35. Azərbaycan Respublikası Audiovizual Şuranın sədri;[^1]
 36. Azərbaycan Respublikası Milli Olimpiya Komitəsinin Prezidenti və vitse-prezidentləri;
 37. Azərbaycan Milli Elmlər Akademiyasının prezidenti və vitse-prezidentləri;
 38. Azərbaycan Respublikasının Prezidenti yanında komissiyaların sədrləri;
@@ -112,3 +112,8 @@ QAYDALARI
 4.6. VİP salonlarından istifadə etmək hüququna malik olan şəxslər barədə məlumatlar (soyadı, adı və vəzifəsi, reysin tarixi və nömrəsi, hərəkət marşrutu) VİP salonlarının elektron sistemində yerləşdirilir.
 4.7. VİP salonlarından istifadə etmək hüququna malik olan şəxslərin Azərbaycan Respublikasının aeroportlarına (hava limanlarına) gəlməsi barədə həmin şəxslər və ya onların tapşırığına əsasən digərləri tərəfindən telefon, poçt, e-mail və digər rabitə vasitələri ilə əvvəlcədən, hava gəmisinin kapitanı tərəfindən enişdən azı 30 dəqiqə əvvəl VİP salonlarına məlumat verilir. VİP salonları tərəfindən VİP salonlarından istifadə etmək hüququna malik olan şəxslərin qarşılanması, onlara xidmət göstərilməsi və nəzərdə tutulmuş marşrut üzrə səfəri davam etdirməsi üçün hava gəmisinə minməsi təmin edilir.
 4.8. Hava gəmisinin uçuşu yubandıqda və ya hərəkət marşrutu dəyişdirildikdə, VİP salonlarının əməkdaşları VİP salonlarından istifadə etmək hüququna malik olan şəxsləri yerləşdirir, onlara istirahət üçün şərait yaradır və onların yaxın reyslə yola salınmasına kömək göstərir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 iyul 2022-ci il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 6 iyul 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 811)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 iyul 2022-ci il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının aeroportlarında (hava limanlarında) xüsusilə mühüm şəxslər (VİP) və rəsmi nümayəndə heyətləri salonlarının xidmətlərindən istifadə hüququ olan Azərbaycan Respublikasının vəzifəli şəxslərinin Siyahısı”nın 35-ci hissəsində “Milli Televiziya və Radio Şurasının” sözləri “Audiovizual Şuranın” sözləri ilə əvəz edilmişdir.

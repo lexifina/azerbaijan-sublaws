@@ -125,15 +125,17 @@ Sıra №-si | Tədbirin adı | İcraçı orqanlar | İcra müddəti (illər üz
 11.5. | Respublika Narkoloji Mərkəzində reabilitasiya şöbəsinin yaradılması | Səhiyyə Nazirliyi | 2014-2015
 11.6. | Narkoloji tibb müəssisələrində müasir standartlara cavab verən laboratoriyaların yaradılması | Səhiyyə Nazirliyi | 2014-2018
 11.7. | Uşaq, yeniyetmə və gənclər arasında narkotik vasitələrdən asılılığa meyilli şəxslərin aşkar edilərək, onların reabilitasiya proqramlarına cəlb edilməsi | Səhiyyə Nazirliyi, Təhsil Nazirliyi, Gənclər və İdman Nazirliyi | mütəmadi
-11.8. | Narkomanlığa qarşı ilkin profilaktik yardım texnologiyaları barədə əhalinin məlumatlandırılması | Səhiyyə Nazirliyi, Milli Televiziya və Radio Şurası, Mətbuat Şurası | mütəmadi
-11.9. | “Zərərin azaldılması” proqramının təbliğ edilməsi | Səhiyyə Nazirliyi, Milli Televiziya və Radio Şurası, Mətbuat Şurası | mütəmadi
+11.8. | Narkomanlığa qarşı ilkin profilaktik yardım texnologiyaları barədə əhalinin məlumatlandırılması | Səhiyyə Nazirliyi, Audiovizual Şura, Mətbuat Şurası | mütəmadi
+11.9. | “Zərərin azaldılması” proqramının təbliğ edilməsi | Səhiyyə Nazirliyi, Audiovizual Şura, Mətbuat Şurası[^5] | mütəmadi
 11.10. | Narkoloji xəstələrə reabilitasiyadan sonrakı patronaj və resosializasiya xidmətinin təşkili | Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Səhiyyə Nazirliyi | mütəmadi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 27 fevral 2020-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 2, maddə 211)
 2. 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 sentyabr 2021-ci il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1069)
+3. 4 iyul 2022-ci il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 6 iyul 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 811)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”da 4.4-cü bəndin üçüncü cümləsində “sosial-psixoloji reabilitasiya” sözləri “psixoloji reabilitasiya və psixoloji korreksiya” sözləri ilə əvəz edilmişdir.
 [^2]: 22 fevral 2020-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”nın 4.5-ci bəndinə “psixoloq” sözündən əvvəl “klinik (tibbi)” sözləri əlavə edilmişdir və həmin bənddə “sosial-psixoloji reabilitasiya” sözləri “psixoloji reabilitasiya və psixoloji korreksiya” sözləri ilə əvəz edilmişdir.
 [^3]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”ın 7.3.1-ci yarımbəndində “səhiyyə təşkilatlarının” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
 [^4]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”ın 9.5-ci bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^5]: 4 iyul 2022-ci il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”ın “11. Proqramın həyata keçirilməsi üzrə tədbirlər planı”nın 11.8-ci və 11.9-cu bəndlərində “Milli Televiziya və Radio Şurası” sözləri “Audiovizual Şura” sözləri ilə əvəz edilmişdir.
