@@ -1,0 +1,6 @@
+Maddə 11
+Bu Saziş onun qüvvəyə minməsi üçün zəruri olan müvafiq dövlətdaxili prosedurların tamamlanması barədə Tərəflərin sonuncu yazılı bildirişinin diplomatik kanallar vasitəsilə alındığı tarixdən qüvvəyə minir.
+Bu Saziş 5 (beş) il müddətinə qüvvədə qalır və Tərəflərdən biri bu Sazişin müddətinin bitməsinə ən azı 6 (altı) ay qalmış onun ləğvi niyyəti barədə digər Tərəfə diplomatik kanallar vasitəsilə yazılı bildiriş göndərmədiyi təqdirdə, bu Saziş avtomatik olaraq növbəti 5 (beş) illik müddətlərə uzadılır.
+Tərəflər başqa cür razılaşdırmadığı təqdirdə, bu Sazişin bu cür ləğv edilməsi və ya müddətinin başa çatması həmin vaxt keçirilməkdə olan tədbirlərə, proqramlara və fəaliyyətlərə, onlar tamamlananadək təsir etmir.
+Bu Saziş Təl-Əviv şəhərində 30 mart 2022-ci il tarixində, müvafiq olaraq Yəhudi təqvimi ilə Adar II 5782-ci il tarixində iki əsl nüsxədə olmaqla, hər biri Azərbaycan, ivrit və ingilis dillərində imzalanmışdır, bütün mətnlər bərabər autentikdir. Təfsir zamanı fikir ayrılığı olduqda ingilis dilindəki məmə üstünlük verilir.
+Azərbaycan Respublikası Hökuməti adından Fuad NAĞIYEV, Azərbaycan Respublikasının Dövlət Turizm Agentliyinin sədri | İsrail Dövləti Hökuməti adından Yoel RAZVOZOV, İsrail Dövlətinin turizm naziri
