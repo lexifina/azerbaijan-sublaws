@@ -1,0 +1,11 @@
+AZƏRBAYCAN RESPUBLİKASI
+MALİYYƏ NAZİRLİYİNİN KOLLEGİYASININ
+QƏRARI
+№ Q-15
+Bakı şəhəri “28” iyun 2022-ci il
+Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 2020-ci il 10 mart tarixli Q-08 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vahid Büdcə Təsnifatına uyğun olaraq büdcə xərclərinin iqtisadi təsnifatı üzrə ayrılmış vəsaitlərin istifadəsinin İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən maliyyə hesabatlarını tərtib edən dövlət büdcəsindən maliyyələşən təşkilatlar üçün Hesablar Planının müvafiq hesablarında və subhesablarında əks etdirilməsi qaydası”nda dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Maliyyə Nazirliyi haqqında Əsasnamə"nin 7.11-ci bəndini və 21-ci hissəsini rəhbər tutaraq, “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 10 fevral tarixli 1594 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 25 fevral tarixli 121s nömrəli Sərəncamının 5-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 2020-ci il 10 mart tarixli Q-08 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Vahid Büdcə Təsnifatına uyğun olaraq büdcə xərclərinin iqtisadi təsnifatı üzrə ayrılmış vəsaitlərin istifadəsinin İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına əsasən maliyyə hesabatlarını tərtib edən dövlət büdcəsindən maliyyələşən təşkilatlar üçün Hesablar Planının müvafiq hesablarında və subhesablarında əks etdirilməsi qaydası”nın 2.8.7-ci yarımbəndinin birinci cümləsindən “səfərbərlik və” sözləri çıxarılsın və həmin cümlədə ”material” sözü “və səfərbərlik” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikasının Maliyyə Nazirliyinin aparatının Uçot siyasəti şöbəsinə tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
+Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Samir Şərifov
