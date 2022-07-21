@@ -18,7 +18,7 @@ QAYDALAR
 2.3. “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 10.2-ci maddəsinə əsasən uşaqların müəssisələrə qəbul edilməsi üçün onların valideynlərindən biri, qohumları, digər qanuni nümayəndəsi (qəyyumu, himayəçisi), bələdiyyələr, qeyri-hökumət təşkilatları, habelə onların razılığı ilə digər şəxslər uşağın yaşayış yeri üzrə müvafiq yerli icra hakimiyyəti orqanına və ya bələdiyyəyə ərizə ilə müraciət edirlər. “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci və 32.2-1-ci maddələrinin tələbləri nəzərə alınmaqla ərizəyə aşağıdakı sənədlər əlavə olunur:
 2.3.1. uşağın şəxsiyyətini təsdiq edən sənəd;
 2.3.2. valideynin (qəyyumun, himayəçinin) şəxsiyyətini təsdiq edən sənədin surəti;
-2.3.3. vəfat edən valideynin (valideynlərin) ölüm haqqında şəhadətnaməsinin surəti və ya bu barədə Azərbaycan Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbələrinin arayışı, valideynin (valideynlərin) xəbərsiz itkin düşmüş, fəaliyyət qabiliyyəti olmayan və ya fəaliyyət qabiliyyəti məhdudlaşdırılan hesab edilməsi, ölmüş elan olunması ilə bağlı məhkəmənin qanuni qüvvəyə minmiş qərarının surəti;
+2.3.3. vəfat edən valideynin (valideynlərin) ölüm haqqında şəhadətnaməsinin surəti və ya bu barədə Azərbaycan Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbələrinin arayışı, valideynin (valideynlərin) xəbərsiz itkin düşmüş, fəaliyyət qabiliyyəti olmayan və ya fəaliyyət qabiliyyəti məhdudlaşdırılan hesab edilməsi, ölmüş elan olunması ilə bağlı məhkəmənin qanuni qüvvəyə minmiş qərarının surəti; [^1]
 2.3.4. valideyn (valideynlər) valideynlik hüququndan məhrum edilmişdirsə və ya valideynlik hüquqları məhdudlaşdırılmışdırsa, bu barədə məhkəmənin qanuni qüvvəyə minmiş qərarının surəti;
 2.3.5. valideynlər boşanmışdırlarsa, nikahın pozulması haqqında şəhadətnamənin surəti;
 2.3.6. valideynlərdən birinin və ya hər ikisinin həbsdə olduğu təqdirdə məhkəmənin müvafiq qərarının surəti;
@@ -113,3 +113,8 @@ QAYDALAR
 5.2.1. müəssisənin daxili intizam qaydalarına riayət etmək;
 5.2.2. yaşayış sahəsinin yararlı vəziyyətdə saxlanılmasını təmin etmək;
 5.2.3. yanğın təhlükəsizliyi, sanitariya-gigiyena və əksepidemik rejimin norma və qaydalarına riayət etmək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 iyul 2022-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 iyul 2022-ci il, № 151)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 iyul 2022-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Uşaqların dövlət və bələdiyyə tərəfindən yaradılan uşaq evləri sosial xidmət müəssisələrinə qəbulu, həmin müəssisələri tərk etməsi, uşaq evlərində xidmətin təşkili, həmçinin uşaq evlərində uşaqların təminatı və yaşayış şəraitinə dair Qaydalar”ın 2.3.3-cü yarımbəndindən “rayon (şəhər)” sözləri çıxarılmışdır.
