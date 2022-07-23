@@ -6,7 +6,7 @@ Aparılan iqtisadi islahatların əhatə dairəsinin genişləndirilməsini və 
 1. “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi” publik hüquqi şəxs yaradılsın.
 2. “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
 3. Müəyyən edilsin ki:
-3.1. “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzində (bundan sonra – Mərkəz) 3 nəfər üzvdən ibarət Müşahidə Şurası yaradılır, Şuranın sədrinin və üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir;
+3.1. “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzində (bundan sonra – Mərkəz) 10 nəfər üzvdən ibarət Müşahidə Şurası yaradılır, Şuranın sədrinin və üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir; [^1]
 3.2. Mərkəzin icra orqanının funksiyalarını Mərkəzin Müşahidə Şurası tərəfindən vəzifəyə təyin və vəzifədən azad edilən İcraçı direktor həyata keçirir.
 4. Mərkəzdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakı dövlət orqanlarına həvalə edilsin:
 4.1. Azərbaycan Respublikasının Prezidentinə:
@@ -23,7 +23,7 @@ Aparılan iqtisadi islahatların əhatə dairəsinin genişləndirilməsini və 
 5.4. Mərkəzin nizamnamə fondunun formalaşdırılması və fəaliyyətinin təşkili ilə əlaqədar məsələləri həll etsin;
 5.5. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 6. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
-7. Azərbaycan Respublikasının Vergilər Nazirliyi bu Fərmandan irəli gələn məsələləri həll etsin.
+7. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Fərmandan irəli gələn məsələləri həll etsin. [^2]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 aprel 2016-cı il
@@ -48,7 +48,7 @@ NİZAMNAMƏSİ
 2.2.1-1. dövlət qurumlarının sifarişi əsasında iqtisadi yönümlü dövlət proqramlarının və strategiyaların, iqtisadi təşviq layihələrinin texniki-iqtisadi əsaslandırılmasını və risk təhlilini aparır, həmin layihələrlə bağlı maraqlı şəxslər arasında sorğular keçirir;
 2.2.1-2. dövlət qurumlarının sifarişi əsasında sənaye parkları, məhəllələri və aqroparklarda həyata keçirilən fəaliyyətin, habelə iqtisadi yönümlü dövlət proqramlarının monitorinqini və qiymətləndirilməsini aparır;
 2.2.1-3. dövlət qurumlarının sifarişi əsasında icra müddəti bitmiş dövlət proqramlarının və dövlət investisiya layihələrinin iqtisadi səmərəsini qiymətləndirir;
-2.2.1-4. iqtisadi islahatlara dair təkliflərin hazırlanması və həmin islahatların tətbiqi ilə əlaqədar sorğular keçirir və istehlakçı məmnunluq reytinqlərini nəşr edir;[^1]
+2.2.1-4. iqtisadi islahatlara dair təkliflərin hazırlanması və həmin islahatların tətbiqi ilə əlaqədar sorğular keçirir və istehlakçı məmnunluq reytinqlərini nəşr edir;[^3]
 2.2.2. mövcud maliyyə-iqtisadi vəziyyəti nəzərə almaqla, ölkə daxilində baş verən sosial-iqtisadi prosesləri təhlil edir, gözlənilən iqtisadi dəyişiklikləri proqnozlaşdırır;
 2.2.3. müxtəlif təşkilatların, o cümlədən yerli və beynəlxalq kredit təşkilatlarının ayrı-ayrı sahələr üzrə həyata keçirdikləri layihələr çərçivəsində nəzərdə tutulan islahat xarakterli tədbirlər görülməsində iştirak edir;
 2.2.4. ölkənin iqtisadi potensialının artırılması, qeyri-neft sektorunun inkişafı, əlverişli investisiya mühitinin yaradılması, habelə yerli və xarici investorların cəlb edilməsi məqsədi ilə beynəlxalq təcrübəni təhlil edir;
@@ -61,7 +61,7 @@ NİZAMNAMƏSİ
 2.2.11. dövlət və kommersiya sirrinin, habelə məxfilik rejiminin qorunması üçün tədbirlər görür;
 2.2.12. beynəlxalq əlaqələr yaradır və əməkdaşlıq edir;
 2.2.13. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet səhifəsinin yaradılmasını, malik olduğu və siyahısı “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin səhifədə yerləşdirilməsini və bu informasiyanın daim yenilənməsini təmin edir;
-2.2.13-1. Azərbaycan Respublikasında istehsal olunan mallar və həmin malların istehsalçıları barədə məlumatları əks etdirən, ən azı üç dildə (Azərbaycan, ingilis və rus dillərində) fəaliyyət göstərən internet portalının fəaliyyətini, malların istehsalçıları tərəfindən məlumatların həmin portalda yerləşdirilməsi üçün təbliğat-təşviqat tədbirlərinin həyata keçirilməsini və portal barədə məlumatın kütləvi informasiya vasitələri ilə yayılmasını təmin edir;[^2]
+2.2.13-1. Azərbaycan Respublikasında istehsal olunan mallar və həmin malların istehsalçıları barədə məlumatları əks etdirən, ən azı üç dildə (Azərbaycan, ingilis və rus dillərində) fəaliyyət göstərən internet portalının fəaliyyətini, malların istehsalçıları tərəfindən məlumatların həmin portalda yerləşdirilməsi üçün təbliğat-təşviqat tədbirlərinin həyata keçirilməsini və portal barədə məlumatın kütləvi informasiya vasitələri ilə yayılmasını təmin edir;[^4]
 2.2.14. strukturunun və fəaliyyətinin təkmilləşdirilməsi üçün tədbirlər görür;
 2.2.15. fəaliyyəti ilə bağlı daxil olan müraciətlərə baxır;
 2.2.16. qanunla və Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirir.
@@ -79,7 +79,7 @@ NİZAMNAMƏSİ
 4. Mərkəzin idarə olunması
 Mərkəz Müşahidə Şurası və İcraçı direktor tərəfindən idarə olunur.
 5. Müşahidə Şurası
-5.1. Mərkəzin fəaliyyətinə ümumi rəhbərliyi 3 nəfər üzvdən ibarət Müşahidə Şurası (bundan sonra – Şura) həyata keçirir. Şuranın sədrini və digər üzvlərini Azərbaycan Respublikasının Prezidenti vəzifəyə təyin və vəzifədən azad edir. Şura üzvlərinin səlahiyyət müddəti 5 ildir.
+5.1. Mərkəzin fəaliyyətinə ümumi rəhbərliyi 10 nəfər üzvdən ibarət Müşahidə Şurası (bundan sonra – Şura) həyata keçirir. Şuranın sədrini və digər üzvlərini Azərbaycan Respublikasının Prezidenti vəzifəyə təyin və vəzifədən azad edir. Şura üzvlərinin səlahiyyət müddəti 5 ildir. [^5]
 5.2. Şuranın sədri və üzvləri ödənişsiz qaydada ictimai əsaslarla fəaliyyət göstərirlər.
 5.3. Şura qərar qəbul etməkdə müstəqildir.
 5.4. Şura aşağıdakı vəzifələri yerinə yetirir:
@@ -153,8 +153,12 @@ Mərkəz Müşahidə Şurası və İcraçı direktor tərəfindən idarə olunur
 Mərkəzin ləğvi və yenidən təşkili barədə qərarları Azərbaycan Respublikasının Prezidenti qəbul edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 iyul 2016-cı il tarixli 990 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 14 iyul 2016-cı il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 7, maddə 1261)
-29 noyabr 2016-cı il tarixli 1129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 noyabr 2016-cı il, № 265, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 11, maddə 1836)
+2. 29 noyabr 2016-cı il tarixli 1129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 noyabr 2016-cı il, № 265, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 11, maddə 1836)
+3. 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 iyul 2022-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 7, maddə 747)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 iyul 2016-cı il tarixli 990 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nə yeni məzmunda 2.2.1-1 – 2.2.1-4-cü yarımbəndlər əlavə edilmişdir.
-[^2]: 29 noyabr 2016-cı il tarixli 1129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nə yeni məzmunda 2.2.13-1-ci yarımbənd əlavə edilmişdir.
+[^1]: 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bənddə “3” rəqəmi “10” rəqəmləri ilə əvəz edilmişdir.
+[^2]: 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissədə “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz edilmişdir.
+[^3]: 13 iyul 2016-cı il tarixli 990 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nə yeni məzmunda 2.2.1-1 – 2.2.1-4-cü yarımbəndlər əlavə edilmişdir.
+[^4]: 29 noyabr 2016-cı il tarixli 1129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nə yeni məzmunda 2.2.13-1-ci yarımbənd əlavə edilmişdir.
+[^5]: 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nin 5.1-ci bəndində “3” rəqəmi “10” rəqəmləri ilə əvəz edilmişdir.
