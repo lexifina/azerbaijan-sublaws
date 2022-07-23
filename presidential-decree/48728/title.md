@@ -1,22 +1,22 @@
 Azərbaycan Respublikası Dövlət Neft Fondunun 2022-ci il büdcəsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Dövlət Neft Fondunun 2022-ci il büdcəsini formalaşdırmaq və Fondun valyuta vəsaitinin səmərəli idarə edilməsini təmin etmək məqsədilə qərara alıram:
-1. Azərbaycan Respublikası Dövlət Neft Fondunun 2022-ci il büdcəsinin gəlirləri 10 589 701,9 min manat, xərcləri isə 12 789 674,6 min manat məbləğində təsdiq edilsin.
+1. Azərbaycan Respublikası Dövlət Neft Fondunun 2022-ci il büdcəsinin gəlirləri 15 789 147,9 min manat, xərcləri isə 11 597 136,5 min manat məbləğində təsdiq edilsin.[^1]
 2. Müəyyən edilsin ki, Azərbaycan Respublikası Dövlət Neft Fondunun 2022-ci il büdcəsinin gəlirləri aşağıdakı daxilolmalar hesabına formalaşır:
 Sıra №-si | Gəlir mənbələri | Gəlirlərin məbləği (min manat)
-2.1. | Azərbaycan Respublikasının payına düşən karbohidrogenlərin satışından əldə edilən xalis gəlir (karbohidrogenlərin nəqli üzrə məsrəflər, bank, gömrük rəsmiləşdirilməsi, müstəqil nəzarət (sörveyer), marketinq və sığorta xərcləri çıxılmaq şərtilə, habelə Azərbaycan Respublikası Dövlət Neft Şirkətinin sərmayəçisi, payçısı və ya tərəfdaşı olduğu layihələrdə onun sərmayəsinə və ya iştirak payına düşən gəlirlər istisna olmaqla) | 8 578 995,4
+2.1. | Azərbaycan Respublikasının payına düşən karbohidrogenlərin satışından əldə edilən xalis gəlir (karbohidrogenlərin nəqli üzrə məsrəflər, bank, gömrük rəsmiləşdirilməsi, müstəqil nəzarət (sörveyer), marketinq və sığorta xərcləri çıxılmaq şərtilə, habelə Azərbaycan Respublikası Dövlət Neft Şirkətinin sərmayəçisi, payçısı və ya tərəfdaşı olduğu layihələrdə onun sərmayəsinə və ya iştirak payına düşən gəlirlər istisna olmaqla) | 14 993 401,2[^2]
 2.2. | Karbohidrogen ehtiyatlarının işlənməsi ilə əlaqədar müqavilə sahəsindən istifadə üçün sərmayəçilərin akrhesabı ödənişləri | 5 283,6
-2.3. | Neftin və qazın Azərbaycan Respublikasının ərazisi ilə ötürülməsindən əldə edilən gəlir | 23 290,0
-2.4. | Dövlət Neft Fondunun valyuta aktivlərinin yerləşdirilməsindən və idarə olunmasından əldə edilən gəlir | 1 216 792,9
-2.5. | Neft-qaz sazişlərinin imzalanması və ya icrası ilə bağlı sərmayəçilər tərəfindən ödənilən bonuslar | 765 340,0
- | Cəmi | 10 589 701,9
+2.3. | Neftin və qazın Azərbaycan Respublikasının ərazisi ilə ötürülməsindən əldə edilən gəlir | 21 760,0[^3]
+2.4. | Dövlət Neft Fondunun valyuta aktivlərinin yerləşdirilməsindən və idarə olunmasından əldə edilən gəlir | 1 216 792,9[^4]
+2.5. | Neft-qaz sazişlərinin imzalanması və ya icrası ilə bağlı sərmayəçilər tərəfindən ödənilən bonuslar | 768 703,1[^5]
+ | Cəmi | 15 789 147,9[^6]
 3. Müəyyən edilsin ki, Azərbaycan Respublikası Dövlət Neft Fondunun 2022-ci il büdcəsinin xərcləri aşağıdakı məqsədlərə yönəldilir:
 Sıra №-si | Gəlir mənbələri | Gəlirlərin məbləği (min manat)
-3.1. | Azərbaycan Respublikasının 2022-ci il dövlət büdcəsinə transfertin yuxarı həddi | 12 710 000,0
-3.2. | “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın maliyyələşdirilməsi | 27 836,0
-3.3. | “Azərbaycan gənclərinin nüfuzlu xarici ali təhsil müəssisələrində təhsil imkanlarının genişləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 30 sentyabr tarixli 2931 nömrəli Sərəncamında nəzərdə tutulan Dövlət Proqramının maliyyələşdirilməsi | 17 850,0
+3.1. | Azərbaycan Respublikasının 2022-ci il dövlət büdcəsinə transfertin yuxarı həddi | 11 517 500,0[^7]
+3.2. | “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın maliyyələşdirilməsi | 27 797,9[^8]
+3.3. | Azərbaycan Respublikası Prezidentinin 2022-ci il 28 fevral tarixli 3163 nömrəli Sərəncamı ilə təsdiq edilmiş “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022–2026-cı illər üçün Dövlət Proqramı”nın maliyyələşdirilməsi[^9] | 17 850,0
 3.4. | Azərbaycan Respublikası Dövlət Neft Fondunun idarə edilməsi ilə bağlı xərclər | 33 988,6
- | Cəmi | 12 789 674,6
+ | Cəmi | 11 597 136,5[^10]
 4. “2022-ci ildə Azərbaycan Respublikası Dövlət Neft Fondunun vəsaitindən istifadənin əsas istiqamətləri (proqramı) və investisiya siyasəti” təsdiq edilsin (əlavə olunur).
 5. “Azərbaycan Respublikası Dövlət Neft Fondunun 2022-ci ildə idarə edilməsi ilə bağlı xərclər smetası” təsdiq edilsin (əlavə olunur).
 İlham ƏLİYEV,
@@ -76,3 +76,17 @@ Sıra №-si | Xərclər | Kod | Məbləğ (manat)
 3. | Sosial ödənişlər | 270000 | 60 750
 4. | Qeyri-maliyyə aktivləri | 310000 | 3 337 665
  | Cəmi |  | 33 988 600
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 iyul 2022-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 7, maddə 748)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “10589701,9” və “12789674,6” rəqəmləri müvafiq olaraq “15789147,9” və “11597136,5” rəqəmləri ilə əvəz edilmişdir.
+[^2]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “8578995,4” rəqəmləri “14993401,2” rəqəmləri ilə əvəz edilmişdir.
+[^3]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “23290,0” rəqəmləri “21760,0” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bənddən “1216792,9” rəqəmləri çıxarılmışdır.
+[^5]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bənddə “765340,0” rəqəmləri “768703,1” rəqəmləri ilə əvəz edilmişdir.
+[^6]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gəlirlərin məbləği” sütununun “Cəmi” sətrində “10589701,9” rəqəmləri “15789147,9” rəqəmləri ilə əvəz edilmişdir.
+[^7]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bənddə “12710000,0” rəqəmləri “11517500,0” rəqəmləri ilə əvəz edilmişdir.
+[^8]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “27836,0” rəqəmləri “27797,9” rəqəmləri ilə əvəz edilmişdir.
+[^9]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bənddə “Azərbaycan gənclərinin nüfuzlu xarici ali təhsil müəssisələrində təhsil imkanlarının genişləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 30 sentyabr tarixli 2931 nömrəli Sərəncamında nəzərdə tutulan Dövlət Proqramının” sözləri “Azərbaycan Respublikası Prezidentinin 2022-ci il 28 fevral tarixli 3163 nömrəli Sərəncamı ilə təsdiq edilmiş “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022–2026-cı illər üçün Dövlət Proqramı”nın” sözləri ilə əvəz edilmişdir.
+[^10]: 22 iyul 2022-ci il tarixli 1759 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xərclərin məbləği” sütununun “Cəmi” sətrində “12789674,6” rəqəmləri “11597136,5” rəqəmləri ilə əvəz edilmişdir.
