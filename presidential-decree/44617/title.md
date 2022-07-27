@@ -12,8 +12,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3. Azərbaycan Respublikası Prezidentinin 2015-ci il 21 dekabr tarixli 710 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1464; 2016, № 11, maddə 1803; 2017, № 5, maddələr 791, 802, № 7, maddə 1369; 2018, № 4, maddə 699; 2019, № 3, maddə 402, № 5, maddə 856) ilə təsdiq edilmiş “Azərbaycan Turizm və Menecment Universitetinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 3.1. 3.14.8-ci yarımbənddə “elmi-pedaqoji işçilərinə” sözləri “işçilərinə elmi və elmi-pedaqoji fəaliyyətə görə” sözləri ilə əvəz edilsin;
 3.2. 3.14.9-cu yarımbənddə “təsdiq” sözü “müəyyən” sözü ilə əvəz edilsin;
-3.3. 5.11-ci bəndin ikinci cümləsində “2003-cü il 21 fevral tarixli 857 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələrin və elmi adların verilməsi qaydaları haqqında Əsasnamə”yə” sözləri “2019-cu il 11 iyun tarixli 728 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələr verilməsi qaydası haqqında Əsasnamə”yə və “Elmi adlar verilməsi qaydası haqqında Əsasnamə”yə” sözləri ilə əvəz edilsin.
+3.3. 5.11-ci bəndin ikinci cümləsində “2003-cü il 21 fevral tarixli 857 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələrin və elmi adların verilməsi qaydaları haqqında Əsasnamə”yə” sözləri “2019-cu il 11 iyun tarixli 728 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələr verilməsi qaydası haqqında Əsasnamə”yə və “Elmi adlar verilməsi qaydası haqqında Əsasnamə”yə” sözləri ilə əvəz edilsin.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 fevral 2020-ci il
 № 945
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 iyul 2022-ci il tarixli 1767 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 27 iyul 2022-ci il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 7 maddə 755)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 iyul 2022-ci il tarixli 1767 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü maddə ləğv edilmişdir.

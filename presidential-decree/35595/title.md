@@ -23,7 +23,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 8.2. 4.2-ci bənddə “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Nazirlər Kabineti” sözləri ilə əvəz edilsin.
 9. Azərbaycan Respublikası Prezidentinin 2014-cü il 26 dekabr tarixli 432 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 12, maddə 1585; 2016, № 7, maddə 1250, № 11, maddə 1803) ilə təsdiq edilmiş “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.4-cü bəndində “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilsin.
 10. Azərbaycan Respublikası Prezidentinin 2015-ci il 17 aprel tarixli 502 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 4, maddə 381; 2016, № 11, maddə 1803) ilə təsdiq edilmiş “Azərbaycan Respublikası Silahlı Qüvvələrinin Hərbi Akademiyasının Nizamnaməsi”nin 5.4-cü bəndinin ikinci cümləsində “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilsin.[^1]
-11. Azərbaycan Respublikası Prezidentinin 2015-ci il 21 dekabr tarixli 710 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1464; 2016, № 11, maddə 1803) ilə təsdiq edilmiş “Azərbaycan Turizm və Menecment Universitetinin Nizamnaməsi”nin 4.2-ci bəndində “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilsin.
+11. Azərbaycan Respublikası Prezidentinin 2015-ci il 21 dekabr tarixli 710 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1464; 2016, № 11, maddə 1803) ilə təsdiq edilmiş “Azərbaycan Turizm və Menecment Universitetinin Nizamnaməsi”nin 4.2-ci bəndində “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilsin.[^2]
 12. Azərbaycan Respublikası Prezidentinin 2007-ci il 16 aprel tarixli 2090 nömrəli Sərəncamı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 4, maddə 346; 2009, № 6, maddə 424; 2012, № 2, maddə 96; 2014, № 5, maddə 477, № 9, maddə 247; 2016, № 8, maddə 1384) ilə təsdiq edilmiş “2007–2015-ci illərdə Azərbaycan gənclərinin xarici ölkələrdə təhsili üzrə Dövlət Proqramı”nda aşağıdakı dəyişikliklər edilsin:
 12.1. 8.3.1-ci və 8.3.2-ci yarımbəndlərin “İcraçılar” sütununda “Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilsin və həmin yarımbəndlərdən “Tələbə Qəbulu üzrə Dövlət Komissiyası, ” sözləri çıxarılsın;
 12.2. 8.3.3-cü və 8.7.2-ci yarımbəndlərin “İcraçılar” sütununda “Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilsin;
@@ -38,6 +38,8 @@ Bakı şəhəri, 16 may 2017-ci il
 № 1398
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı
+2. 26 iyul 2022-ci il tarixli 1767 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 27 iyul 2022-ci il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 7 maddə 755)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 10-cu maddə ləğv edilmişdir.
+[^2]: 26 iyul 2022-ci il tarixli 1767 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 11-ci maddə ləğv edilmişdir.
