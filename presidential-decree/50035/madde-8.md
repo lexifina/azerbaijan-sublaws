@@ -1,0 +1,6 @@
+Maddə 8
+Test sınaqları
+1. Mərkəzi səlahiyyətli orqanlar (təşkilatlar) və gömrük xidmətləri qarşılıqlı informasiya fəaliyyətinin Texniki şərtləri imzalandıqdan sonra məlumat mübadiləsinin texnologiyasının işlənilməsi üçün test sınaqları həyata keçirirlər. Həmin dövrdə gömrük xidmətləri Tərəflərin dövlətlərinin ərazilərindən olan mallara münasibətdə azad ticarət rejiminin təqdim edilməsi məqsədləri üçün Qaydaların müddəalarına müvafiq olaraq malların mənşəyinin sənədli təsdiqini tələb edirlər.
+Test sınaqlarının həyata keçirilmə dövrü 3 (üç) ay təşkil edir. Bu müddət zərurət yarandığı halda mərkəzi səlahiyyətli orqanlar (təşkilatlar) və gömrük xidmətləri arasında razılaşma əsasında uzadıla bilər.
+2. Test sınaqları yekunlaşdıqdan sonra mərkəzi səlahiyyətli orqanlar (təşkilatlar) və gömrük xidmətləri mütəmadi əsasda məlumat mübadiləsinə başlanılması tarixini razılaşdırırlar.
+Mütəmadi əsasda məlumat mübadiləsinə başlanıldığı tarixdən 15 (on beş) gün sonra malların idxal edildiyi ölkənin gömrük xidməti, bu Protokolun 6-cı və 7-ci maddələrinin 2-ci bəndlərində göstərilən hallar istisna olmaqla, sərbəst ticarət rejiminin təqdim edilməsi məqsədləri üçün Tərəflərin dövlətlərinin ərazilərinə aid malların mənşəyinin sənədli sübutunun təqdim edilməsini tələb etməməlidir.

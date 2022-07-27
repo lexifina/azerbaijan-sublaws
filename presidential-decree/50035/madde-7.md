@@ -1,0 +1,5 @@
+Maddə 7
+Yoxlama proseduru
+1. Malların gömrük bəyanetməsi zamanı səlahiyyətli orqan (təşkilat) tərəfindən verilmiş “CT-1” formalı malın mənşəyi barədə sertifikatlara dair təqdim olunmuş məlumatların sertifikatlaşdırmanın elektron sistemində olmadığı və ya malların gömrük bəyanedilməsi zamanı təqdim edilmiş məlumatların sertifikatlaşdırmanın elektron sistemindəkilərlə uyğun olmadığı müəyyən edildiyi təqdirdə, malların idxal olunduğu ölkənin gömrük orqanı tərəfindən Qaydalarda nəzərdə tutulmuş şəkildə yoxlama aparılır.
+2. Tərəflərin dövlətlərinin gömrük orqanlarının biri tərəfindən malların mənşə ölkəsi barədə təqdim edilmiş məlumatların həqiqi olmadığı və ya lazımi şəkildə təsdiq edilmədiyi barədə əlamətlər aşkar olunduğu halda, “CT-1” formalı malın mənşəyi barədə sertifikatın kağız daşıyıcı üzərində əsli malların idxal olunduğu ölkənin gömrük orqanının tələbi əsasında təqdim edilməlidir.
+3. “CT-1” formalı malın mənşəyi haqqında sertifikatın doldurulması zamanı bu sertifikatda olan məlumatların dəqiqliyinə təsir göstərməyən səhvlərin (mətbəə xətalarının) olması sərbəst ticarət rejiminin təqdim edilməsinə imtina üçün əsas olmamalıdır.
