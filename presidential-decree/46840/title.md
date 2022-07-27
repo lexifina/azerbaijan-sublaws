@@ -42,7 +42,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 “8.5.7-1. müəyyən edilmiş qaydada təhsil müəssisəsini və ixtisasını dəyişmək;
 8.5.7-2. həyat və sağlamlığı üçün təhlükəsiz, zərərsiz təhsil şəraiti ilə təmin olunmaq;
 8.5.7-3. biliyinin yenidən qiymətləndirilməsini tələb etmək;
-8.5.7-4. “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada ödənişsiz psixoloji yardım almaq;”.
+8.5.7-4. “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada ödənişsiz psixoloji yardım almaq;”.[^1]
 2. Azərbaycan Respublikası Prezidentinin 2015-ci il 13 avqust tarixli 583 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 8, maddə 912; 2016, № 11, maddə 1803; 2017, № 7, maddə 1368; 2019, № 5, maddə 847; 2020, № 5, maddə 698) ilə təsdiq edilmiş “Azərbaycan Respublikası Silahlı Qüvvələrinin Təlim və Tədris Mərkəzinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 2.1. 7.34-cü bənddə “dövlət sənədi” sözləri “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq sənəd” sözləri ilə əvəz edilsin;
 2.2. 8.1-ci bənd üzrə:
@@ -114,7 +114,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.7. 7.8.4-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda 7.8.5 – 7.8.7-ci yarımbəndlər əlavə edilsin:
 “7.8.5. üzrsüz səbəblərdən dərsdənyayınma hallarına yol verməmək, verilən tapşırıqları vaxtında və keyfiyyətlə yerinə yetirmək;
 7.8.6. sağlam həyat tərzi keçirmək;
-7.8.7. dövlət, cəmiyyət, ailə və özü qarşısında məsuliyyətini dərk etmək.”.
+7.8.7. dövlət, cəmiyyət, ailə və özü qarşısında məsuliyyətini dərk etmək.”.[^2]
 4. Azərbaycan Respublikası Prezidentinin 2016-cı il 11 aprel tarixli 860 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 4, maddə 665, № 8, maddə 1369; 2017, № 7, maddə 1332; 2019, № 3, maddələr 405, 411; 2020, № 4, maddə 397, №7, maddə 895) ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi publik hüquqi şəxsin Nizamnaməsi”nin 2.1.16-cı yarımbəndində “tədris vəsaitlərinin” sözləri “tədris-metodik vəsaitlərin” sözləri ilə əvəz edilsin.
 5. Azərbaycan Respublikası Prezidentinin 2016-cı il 20 aprel tarixli 869 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 4, maddə 674; 2019, № 5, maddə 848, № 11, maddə 1718) ilə təsdiq edilmiş “Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyinin Əsasnaməsi”nin 3.1.24-cü yarımbəndi ləğv edilsin.
 6. Azərbaycan Respublikası Prezidentinin 2016-cı il 24 iyun tarixli 978 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 6, maddə 1074; 2017, № 7, maddə 1371; 2020, № 2, maddə 107) ilə təsdiq edilmiş “Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin Akademiyasının Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
@@ -166,3 +166,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 fevral 2021-ci il
 № 1283
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı
+2. 26 iyul 2022-ci il tarixli 1767 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 27 iyul 2022-ci il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 7 maddə 755)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2022-ci il tarixli 1626 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci maddə ləğv edilmişdir.
+[^2]: 26 iyul 2022-ci il tarixli 1767 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü maddə ləğv edilmişdir.
