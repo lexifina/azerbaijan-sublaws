@@ -55,8 +55,10 @@ QAYDALARI
 3.3. Markalanmalı malları istehsal edən, idxal edən, satan və alan (fərdi istehlakının ödənilməsi məqsədi ilə alan fiziki şəxslər istisna olmaqla) şəxslər həmin malların əldə edilməsini təsdiq edən müvafiq sənədləri bu sahədə nəzarəti həyata keçirən Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin əməkdaşlarına onların tələbi ilə təqdim etməlidirlər.[^5]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 avqust 2016-cı il tarixli 1022 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 8, maddə 1383)
-2. 7 noyabr 2016-cı il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 16 noyabr 2016-cı il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 11, maddə 1802)
+7 noyabr 2016-cı il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 16 noyabr 2016-cı il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 11, maddə 1802)
 23 dekabr 2016-cı il tarixli 1172 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 30 dekabr 2016-cı il, № 291, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 12, maddə 2090)
+19 aprel 2021-ci il tarixli 1318 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 20 aprel 2021-ci il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 323)
+2 avqust 2022-ci il tarixli 1787 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 2 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 847)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 avqust 2022-ci il tarixli 1787 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.3-cü bənddə “Vergilər” sözü “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat” sözləri ilə əvəz edilmişdir.
