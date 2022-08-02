@@ -455,7 +455,7 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 9. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyinə, Azərbaycan Respublikasının Dövlət Torpaq və Xəritəçəkmə Komitəsinə, Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsinə və Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentliyə tapşırılsın ki, dövlət büdcəsinin vəsaiti hesabına maliyyələşdirilən geoloji-kəşfiyyat, torpaq islahatı, xəritəçəkmə, şəhərsalma və ərazilərin minalardan təmizlənməsi işlərinin dövlət sifarişi kimi təsdiq olunması üçün təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsinlər.
 10. Müəyyən edilsin ki:
 10.1. Azərbaycan Respublikasının 2013-cü il və növbəti illərin dövlət büdcəsində Azərbaycan Respublikasının keçmiş prezidentinin və onun ailə üzvlərinin təminatı üçün nəzərdə tutulan vəsaitin bölgüsünü və maliyyələşdirilməsini Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu və Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti ilə birgə həyata keçirir;[^1]
-10.2. “Azərbaycan Respublikasının 2013-cü il dövlət büdcəsi haqqında” Azərbaycan Respublikası Qanununun 5-ci maddəsində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi, 11-ci maddəsində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirir.
+10.2. “Azərbaycan Respublikasının 2013-cü il dövlət büdcəsi haqqında” Azərbaycan Respublikası Qanununun 5-ci maddəsində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, 11-ci maddəsində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Maliyyə Nazirliyi həyata keçirir.[^2]
 11. Bu Fərman 2013-cü il yanvarın 1-dən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -463,6 +463,8 @@ Bakı şəhəri, 13 dekabr 2012-ci il
 № 760
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 19 dekabr 2013-cü il tarixli 55 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 20 dekabr 2013-cü il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 12, maddə 1522)
+2 avqust 2022-ci il tarixli 1783 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 2 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 843)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 dekabr 2013-cü il tarixli 55 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 10.1.-ci bəndində “Maliyyə Nazirliyi,” sözlərindən sonra “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi,” sözləri əlavə edilmişdir.
+[^2]: 2 avqust 2022-ci il tarixli 1783 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 10.2-ci bəndində “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz edilmişdir.
