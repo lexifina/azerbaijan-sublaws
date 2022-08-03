@@ -10,7 +10,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 6.1. ikinci, üçüncü və beşinci abzaslarında "Dövlət Tikinti və Arxitektura Komitəsi" sözləri "Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi" sözləri ilə əvəz edilsin;
 6.2. altıncı abzasında "17-ci maddəsinin beşinci abzasında və" sözləri çıxarılsın;
 6.3. aşağıdakı məzmunda yeddinci abzas əlavə edilsin:
-"17-ci maddəsinin beşinci abzasında nəzərdə tutulmuş "müvafiq orqanlar"ın səlahiyyətlərini Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi, Azərbaycan Respublikasının Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi və yerli icra hakimiyyəti orqanları öz səlahiyyətləri daxilində həyata keçirirlər.".
+"17-ci maddəsinin beşinci abzasında nəzərdə tutulmuş "müvafiq orqanlar"ın səlahiyyətlərini Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi, Azərbaycan Respublikasının Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi və yerli icra hakimiyyəti orqanları öz səlahiyyətləri daxilində həyata keçirirlər.".[^1]
 7. "Azərbaycan Respublikasının 1999-cu il 25 iyun tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikasının Torpaq Məcəlləsinin icrasının təmin edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2000-ci il 6 mart tarixli 291 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №3, I kitab, maddə 158; 2001-ci il, №10, maddə 640, №12, maddə 755; 2003-cü il, №10, maddə 546; 2004-cü il, №2, maddə 69; 2006-cı il, №8, maddə 660; 2007-ci il, №11, maddə 1110; 2008-ci il, №3, maddə 174) 1-ci bəndinin onuncu abzasında "Dövlət Tikinti və Arxitektura Komitəsi" sözləri "Dövlət Şəhərsalma və Arxitektura Komitəsi" sözləri ilə əvəz edilsin.
 8. "Hidrotexniki qurğuların təhlükəsizliyi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2003-cü il 21 fevral tarixli 858 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, №2, maddə 90; 2007-ci il, №2, maddə 87, №8, maddə 769) 4-cü bəndində "Dövlət Tikinti və Arxitektura Komitəsi" sözləri "Fövqəladə Hallar Nazirliyi" sözləri ilə əvəz edilsin.
 9. Azərbaycan Respublikası Prezidentinin 2003-cü il 27 sentyabr tarixli 935 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, №9, maddə 486; 2007-ci il, №5, maddə 459) ilə təsdiq edilmiş "Dövlət hakimiyyəti orqanlarında, idarə, təşkilat və müəssisələrində kargüzarlığın aparılmasına dair Təlimat"ın 25-ci bəndinin altıncı abzasında "Dövlət Tikinti və Arxitektura Komitəsinin" sözləri "Dövlət Şəhərsalma və Arxitektura Komitəsinin" sözləri ilə əvəz edilsin.
@@ -28,3 +28,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 iyun 2008-ci il
 № 780
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 avqust 2022-ci il tarixli 1794 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 854)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 avqust 2022-ci il tarixli 1794 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-ci bənd ləğv edilmişdir.
