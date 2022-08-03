@@ -3,7 +3,7 @@ Yol hərəkətinin təhlükəsizliyi tədbirlərinin təbliğinə dair Dövlət 
 T Ə L İ M A T
 1. Ümumi müddəalar
 1.1. Bu Təlimat Dövlət Yol Polisi əməkdaşlarının hərəkətin təhlükəsizliyi tədbirlərinin təbliği sahəsində rolunu və funksiyasını, yol hərəkəti iştirakçılarının intizamın yüksəldilməsi məqsədilə təbliğat fəaliyyətinin əsas istiqamətlərini, yol hərəkəti ilə bağlı insanların həyat və sağlamlığının qorunması, xüsusilə uşaqlarla bağlı yol-nəqliyyat hadisələrinin qarşısının alınması üzrə profilaktiki tədbirləri müəyyən edir, habelə kütləvi informasiya vasitələri və ictimai qurumlarla qarşılıqlı əlaqələrin təşkili, yol hərəkəti təhlükəsizliyi problemlərinin monitorinqi, əyani təşviqat materiallarının çapı ilə əlaqədar fəaliyyəti tənzimləyir.
-1.2. Azərbaycan Respublikasının Konstitusiyası, “Polis haqqında”, “Yol hərəkəti haqqında”, “Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikasının Qanunları, Azərbaycan Respublkası Prezidentinin fərman və sərəncamları, Daxili İşlər Nazirliyinin “Mətbuat xidməti haqqında” və “Baş Dövlət Yol Polisi İdarəsi haqqında” Əsasnamələri, digər müvafiq əmr və göstərişləri, habelə bu Təlimat yol hərəkəti təhlükəsizliyinin təbliği üzrə xidməti fəaliyyətin normativ hüquqi əsasını təşkil edir.
+1.2. Azərbaycan Respublikasının Konstitusiyası, “Polis haqqında”, “Yol hərəkəti haqqında”, “Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikasının Qanunları, Azərbaycan Respublkası Prezidentinin fərman və sərəncamları, Daxili İşlər Nazirliyinin “Mətbuat xidməti haqqında” və “Baş Dövlət Yol Polisi İdarəsi haqqında” Əsasnamələri, digər müvafiq əmr və göstərişləri, habelə bu Təlimat yol hərəkəti təhlükəsizliyinin təbliği üzrə xidməti fəaliyyətin normativ hüquqi əsasını təşkil edir.[^1]
 1.3. Yol hərəkəti təhlükəsizliyinin təbliğat obyektlərini yol hərəkəti iştirakçıları təşkil edir.
 1.4. Yol hərəkəti təhlükəsizliyinin təbliğat subyektləri - Dövlət Yol Polisinin qurumları, təhsil və məktəbəqədər uşaq müəssisələri, təkmilləşdirmə təhsil müəssisələri, kütləvi informasiya vasitələri, hüquqi və fiziki şəxslər, habelə fəaliyyəti yol hərəkəti təhlükəsizliyinin təmin olunması ilə əlaqədar olan ictimai qurumlardır.
 2. Əsas anlayışlar.
@@ -153,3 +153,8 @@ Yol hərəkəti təhlükəsizliyinin təbliğinə və uşaqlarla bağlı yol-nə
 12.7. Kütləvi informasiya vasitələrində çıxışlar edir;
 12.8. İctimai qurumlarla qarşılıqlı əlaqələr yaradır.
 Baş Dövlət Yol Polisi İdarəsi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 iyul 2022-ci il tarixli Q14-001-22 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202207250014, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 avqust 2022-ci il)
+BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 iyul 2022-ci il tarixli Q14-001-22 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202207250014, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 avqust 2022-ci il) ilə “Yol hərəkətinin təhlükəsizliyi tədbirlərinin təbliğinə dair Dövlət Yol Polisinin fəaliyyəti haqqında Təlimat”ın 1.2-ci bəndindən “, “Kütləvi informasiya vasitələri haqqında” sözləri çıxarılmışdır.
