@@ -5,3 +5,6 @@ Bakı şəhərində 2017-ci il 8 avqust tarixində, hər biri Azərbaycan, türk
 Azərbaycan Respublikasının | Türkmənistanın
 Vergilər Nazirliyi adından | Maliyyə Nazirliyi adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 avqust 2022-ci il tarixli 1781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 avqust 2022-ci il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 841)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

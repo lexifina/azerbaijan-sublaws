@@ -6,3 +6,6 @@ Vilnüs şəhərində 2017-ci il 27 oktyabr tarixində, hər biri Azərbaycan, L
 Azərbaycan Respublikasının | Litva Respublikasının Maliyyə Nazirliyi
 Vergilər Nazirliyi adından | yanında Dövlət Vergi Müfəttişliyi adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 avqust 2022-ci il tarixli 1781 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 avqust 2022-ci il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 841)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
