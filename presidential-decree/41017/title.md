@@ -26,7 +26,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2. Müəyyən edilsin ki:
 2.1. “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Qanununun 2.2-ci (hər üç halda), 2.3-cü maddələrində, 2.6-cı maddəsinin birinci cümləsində və 2.9-cu maddəsinin üçüncü cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 2.2. həmin Qanunun 2.2-ci maddəsində (birinci və üçüncü hallarda) “orqan” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
-2.3. həmin Qanunun 2.2-ci (ikinci halda), 2.3-cü maddələrində, 2.6-cı maddəsinin birinci cümləsində və 2.9-cu maddəsinin üçüncü cümləsində “orqan” dedikdə Azərbaycan Respublikasının Vergilər Nazirliyi nəzərdə tutulur.
+2.3. həmin Qanunun 2.2-ci (ikinci halda), 2.3-cü maddələrində, 2.6-cı maddəsinin birinci cümləsində və 2.9-cu maddəsinin üçüncü cümləsində “orqan” dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur.[^2]
 3. Azərbaycan Respublikasının Vergilər Nazirliyi:
 3.1. aşağıdakı normativ hüquqi aktları üç ay müddətində qəbul etsin:
 3.1.1. Azərbaycan Respublikası Vergi Məcəlləsinin 13.2.72-ci maddəsinə uyğun olaraq, müqavilənin formasını;
@@ -81,6 +81,8 @@ Bakı şəhəri, 20 dekabr 2018-ci il
 № 414
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 dekabr 2021-ci il tarixli 1533 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 31 dekabr 2021-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1398)
+2. 2 avqust 2022-ci il tarixli 1782 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 avqust 2022-ci il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 842)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2021-ci il tarixli 1533 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.8-ci yarımbəndi ləğv edilmişdir.
+[^2]: 2 avqust 2022-ci il tarixli 1782 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “Vergilər” sözü “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat” sözləri ilə əvəz edilmişdir.

@@ -18,7 +18,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 4.2. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 5. İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının Qanununa əsasən hər il üçün təsdiq edilən işsizlikdən sığorta fondunun büdcəsində müəyyən olunan özünüməşğulluq tədbirlərinin təşkili ilə bağlı görülmüş işlərin monitorinqini və qiymətləndirilməsini həyata keçirsin və bu barədə ildə bir dəfə Azərbaycan Respublikasının Prezidentinə məlumat versin.[^1]
 6. Azərbaycan Respublikasının Maliyyə Nazirliyi, yerli icra hakimiyyəti orqanları və büdcədən maliyyələşən təşkilatlar büdcədənkənar vəsaitlər üzrə 2018-ci ildə yaranmış işsizlikdən sığorta haqları borclarını 2019-cu il üçün xüsusi vəsaitlərin smetalarında nəzərə alsınlar.
-7. Naxçıvan Muxtar Respublikasının Nazirlər Kabinetinə, şəhər və rayon icra hakimiyyətlərinə tapşırılsın ki, ərazilərindəki dövlət təşkilatlarının, o cümlədən büdcədən maliyyələşən təşkilatların işsizlikdən sığorta üzrə sığorta haqlarını vaxtında və tam ödəməsini təmin etmək üçün Azərbaycan Respublikası Vergilər Nazirliyinin tabeliyində olan vergi orqanları ilə birlikdə tədbirlər həyata keçirsinlər.
+7. Naxçıvan Muxtar Respublikasının Nazirlər Kabinetinə, şəhər və rayon icra hakimiyyətlərinə tapşırılsın ki, ərazilərindəki dövlət təşkilatlarının, o cümlədən büdcədən maliyyələşən təşkilatların işsizlikdən sığorta üzrə sığorta haqlarını vaxtında və tam ödəməsini təmin etmək üçün Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin tabeliyində olan vergi orqanları ilə birlikdə tədbirlər həyata keçirsinlər.[^2]
 8. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “İşsizlikdən sığorta fondunun 2019-cu il büdcəsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -26,6 +26,8 @@ Bakı şəhəri, 21 dekabr 2018-ci il
 № 425
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 21 mart 2020-ci il tarixli 971 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 3, maddə 247)
+2 avqust 2022-ci il tarixli 1782 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 avqust 2022-ci il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 842)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 21 mart 2020-ci il tarixli 971 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci hissəsi ləğv edilmişdir.
+[^1]: 21 mart 2020-ci il tarixli 971 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci hissə ləğv edilmişdir.
+[^2]: 2 avqust 2022-ci il tarixli 1782 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissədə “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.

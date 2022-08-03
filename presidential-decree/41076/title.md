@@ -16,9 +16,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 4.2. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 5. Azərbaycan Respublikasının Maliyyə Nazirliyi 2019-cu ildə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun büdcəsinin balanslaşdırılması məqsədilə dövlət büdcəsinin öhdəliklərinin maliyyələşdirilməsi üçün dövlət büdcəsindən ayrılan vəsaitin rüblük və aylıq bölgüsünü Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi ilə razılaşdırmaqla on beş gün müddətində təsdiq etsin.
 6. Azərbaycan Respublikasının Maliyyə Nazirliyi, yerli icra hakimiyyəti orqanları və büdcədən maliyyələşən təşkilatlar büdcədənkənar vəsaitlər üzrə əvvəlki illərdə yaranmış məcburi dövlət sosial sığorta haqları borclarını 2019-cu il üçün xüsusi vəsaitlərin smetalarında nəzərə alsınlar.
-7. Naxçıvan Muxtar Respublikasının Nazirlər Kabinetinə, şəhər və rayon icra hakimiyyətlərinə tapşırılsın ki, ərazilərindəki dövlət təşkilatlarının, o cümlədən büdcədən maliyyələşən təşkilatların məcburi dövlət sosial sığorta haqlarını vaxtında və tam ödəməsini təmin etmək üçün Azərbaycan Respublikasının Vergilər Nazirliyinin tabeliyində olan vergi orqanları ilə birlikdə tədbirlər həyata keçirsinlər.
+7. Naxçıvan Muxtar Respublikasının Nazirlər Kabinetinə, şəhər və rayon icra hakimiyyətlərinə tapşırılsın ki, ərazilərindəki dövlət təşkilatlarının, o cümlədən büdcədən maliyyələşən təşkilatların məcburi dövlət sosial sığorta haqlarını vaxtında və tam ödəməsini təmin etmək üçün Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin tabeliyində olan vergi orqanları ilə birlikdə tədbirlər həyata keçirsinlər.[^1]
 8. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Sosial təminatı və müdafiəni həyata keçirən müvafiq icra hakimiyyəti orqanının 2019-cu il büdcəsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 dekabr 2018-ci il
 № 424
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 avqust 2022-ci il tarixli 1782 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 avqust 2022-ci il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 842)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 avqust 2022-ci il tarixli 1782 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissədə “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
