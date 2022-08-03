@@ -7,9 +7,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
-2. Müəyyən edilsin ki, rayon, şəhər, şəhər rayonu icra hakimiyyəti başçısının nümayəndələri torpaq sahələrinin icarəyə və istifadəyə verilməsi barədə müqaviləni təsdiqlədikdən dərhal sonra onları elektron informasiya sistemi vasitəsilə, iki iş günü müddətində isə həmin müqavilənin bir nüsxəsini sifarişli poçt göndərişi vasitəsilə Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə göndərir.
+2. Müəyyən edilsin ki, rayon, şəhər, şəhər rayonu icra hakimiyyəti başçısının nümayəndələri torpaq sahələrinin icarəyə və istifadəyə verilməsi barədə müqaviləni təsdiqlədikdən dərhal sonra onları elektron informasiya sistemi vasitəsilə, iki iş günü müddətində isə həmin müqavilənin bir nüsxəsini sifarişli poçt göndərişi vasitəsilə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinə göndərir.[^1]
 3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Notariat haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 iyul 2016-cı il
 № 980
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 avqust 2022-ci il tarixli 1793 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 853)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 avqust 2022-ci il tarixli 1793 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsində “Əmlak Məsələləri Dövlət Komitəsinə” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinə” sözləri ilə əvəz edilmişdir.
