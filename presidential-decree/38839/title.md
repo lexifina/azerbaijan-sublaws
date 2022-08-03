@@ -34,8 +34,8 @@ Bu Qayda “Büdcə sistemi haqqında” Azərbaycan Respublikası Qanununun 20.
 2.0.3. dövlət büdcəsinin icrası barədə hesabat (gəlirlərin təsnifatı üzrə) – 3 nömrəli əlavə;
 2.0.4. dövlət büdcəsinin xərclərinin icrası barədə hesabat (xərclərin funksional təsnifatı üzrə) – 4 nömrəli əlavə;
 2.0.5. dövlət büdcəsinin xərclərinin icrası barədə hesabat (xərclərin iqtisadi təsnifatı üzrə) – 5 nömrəli əlavə;
-2.0.6. vahid xəzinə hesabının qalığı barədə məlumat – 6 nömrəli əlavə; [^1]
-2.0.7. dövlət büdcəsinin vahid xəzinə hesabının xarici valyuta qalıqları barədə məlumat – 7 nömrəli əlavə; [^2]
+2.0.6. vahid xəzinə hesabının qalığı barədə məlumat – 6 nömrəli əlavə;[^1]
+2.0.7. dövlət büdcəsinin vahid xəzinə hesabının xarici valyuta qalıqları barədə məlumat – 7 nömrəli əlavə;[^2]
 2.0.8. idarəetməyə verilmiş (yerləşdirilmiş) vahid xəzinə hesabının sərbəst qalığı barədə məlumat – 8 nömrəli əlavə; [^3]
 2.0.9. debitor borcları barədə məlumat (funksional, inzibati və iqtisadi təsnifatlar üzrə) – 9 nömrəli əlavə;
 2.0.10. bölüşdürülməmiş (bloklanmış) xərclər barədə məlumat (funksional, iqtisadi və inzibati təsnifatlar üzrə) – 10 nömrəli əlavə;
@@ -77,7 +77,7 @@ Büdcə daxilolmalarını təmin edən orqanlar | _______ il icra | _______ il |
 dövrün proqnozu | icra | fərq | faiz | fərq | faiz
 GƏLİRLƏRİN CƏMİ
  | o cümlədən:
-1. | Azərbaycan Respublikasının Vergilər Nazirliyi
+1. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi[^5]
 2. | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi
 3. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi
 4. | Azərbaycan Respublikasının Dövlət Neft Fondu
@@ -138,7 +138,7 @@ Azərbaycan Avtomobil Yolları Dövlət Agentliyi
 Dövlət borcu və zəmanəti üzrə öhdəliklərin Təminat Fondunun qalığı
 Mərkəzi Bankdakı sərbəst qalıq (AZN)
  |  | “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”na 7 nömrəli əlavə
-Vahid xəzinə hesabının xarici valyuta qalıqları barədə məlumat[^5]
+Vahid xəzinə hesabının xarici valyuta qalıqları barədə məlumat[^6]
  | (min şərti vahid)
  | Ay | Rüb
 Avro
@@ -280,7 +280,7 @@ valyuta | milyon manatla
 ondan:
 1.1. Azərbaycan manatı ilə cari hesabın qalığı
 1.2. ABŞ dolları ilə hesabın qalığı
-o cümlədən Dövlət borcu və zəmanəti üzrə öhdəliklərin Təminat Fondunun qalığı[^6]
+o cümlədən Dövlət borcu və zəmanəti üzrə öhdəliklərin Təminat Fondunun qalığı[^7]
 1.3. avro ilə hesabın qalığı
 1.4. İngiltərə funt sterlinqi ilə hesabın qalığı
 2. Maliyyə Nazirliyinin yerləşdirdiyi vəsaitlərin cəmi:
@@ -387,13 +387,15 @@ Dövlət qurumlarının dövlət xəzinədarlığı məlumatlarına real vaxt re
 4.3.2. məlumatlara çıxış imkanı verilmiş məsul şəxsləri müəyyən edir və bu barədə sistem operatoruna və rabitə təşkilatçısına məlumat verirlər;
 4.3.3. məlumatların əldə edilməsi üçün informasiya sistemi qovşaqlarını icazəsiz daxilolmalardan mühafizə edirlər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-10 dekabr 2018-ci il tarixli 399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 dekabr 2018-ci il, № 279, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 12, I kitab, maddə 2556)
-6 may 2019-cu il tarixli 682 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 7 may 2019-cu il, № 99, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 834)
+1. 10 dekabr 2018-ci il tarixli 399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 dekabr 2018-ci il, № 279, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 12, I kitab, maddə 2556)
+2. 6 may 2019-cu il tarixli 682 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 7 may 2019-cu il, № 99, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 834)
+3. 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti, 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 856)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 dekabr 2018-ci il tarixli 399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 2.0.6-cı yarımbənddə “dövlət büdcəsinin vahid xəzinə hesabında qalığı" sözləri “vahid xəzinə hesabının qalığı” sözləri ilə, həmin Qaydaya 6 nömrəli əlavənin adında “Dövlət büdcəsinin vahid xəzinə hesabında qalığı” sözləri isə “Vahid xəzinə hesabının qalığı” sözləri ilə əvəz edilmişdir.
 [^2]: 10 dekabr 2018-ci il tarixli 399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 2.0.7-ci yarımbəndindən və 14 nömrəli əlavənin 1.3-cü bəndindən “dövlət büdcəsinin” sözləri çıxarılmışdır.
 [^3]: 10 dekabr 2018-ci il tarixli 399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 2.0.8-ci yarımbəndində və həmin Qaydaya 8 nömrəli əlavənin adında “vahid xəzinə hesabında olan vəsaitin qalığı (sərbəst qalıq)” sözləri “vahid xəzinə hesabının sərbəst qalığı” sözləri ilə əvəz edilmişdir.
 [^4]: 6 may 2019-cu il tarixli 682 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 2.0.15-ci, 2.0.27-ci yarımbəndlərdə, həmin Qaydaya 6 nömrəli əlavənin cədvəlində, 15 və 27 nömrəli əlavələrin adlarında “Dövlət zəmanəti ilə alınan borcların” sözləri “Dövlət borcu və zəmanəti üzrə öhdəliklərin” sözləri ilə əvəz edilmişdir.
-[^5]: 10 dekabr 2018-ci il tarixli 399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 7 nömrəli əlavənin adında “Dövlət büdcəsinin vahid” sözləri “Vahid” sözü ilə əvəz edilmişdir.
-[^6]: 6 may 2019-cu il tarixli 682 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 22 nömrəli əlavənin 1.2-ci və 3.8-ci bəndlərində “Dövlət zəmanəti ilə alınmış borcların” sözləri “Dövlət borcu və zəmanəti üzrə öhdəliklərin” sözləri ilə əvəz edilmişdir.
+[^5]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”na 1 nömrəli əlavə – “Dövlət büdcəsinin gəlirlərinin icrası barədə məlumat (gəlir inzibatçıları üzrə əvvəlki dövrlə müqayisə)”ın “Büdcə daxilolmalarını təmin edən orqanlar” sütununun 1-ci hissəsində “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz olunmuşdur və 3-cü hissəsi ləğv edilmişdir.
+[^6]: 10 dekabr 2018-ci il tarixli 399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 7 nömrəli əlavənin adında “Dövlət büdcəsinin vahid” sözləri “Vahid” sözü ilə əvəz edilmişdir.
+[^7]: 6 may 2019-cu il tarixli 682 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Maliyyə Nazirliyinin dövlət qurumlarına təqdim etdiyi hesabatların formaları və onların təqdim edilməsi Qaydası”nın 22 nömrəli əlavənin 1.2-ci və 3.8-ci bəndlərində “Dövlət zəmanəti ilə alınmış borcların” sözləri “Dövlət borcu və zəmanəti üzrə öhdəliklərin” sözləri ilə əvəz edilmişdir.
