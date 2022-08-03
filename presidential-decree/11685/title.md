@@ -15,7 +15,7 @@ Azərbaycan Respublikasının vergi sisteminin təkmilləşdirilməsi sahəsind�
 3.5. 11.10-cu bənddən “və ya məqsədli dövlət fondlarına” sözləri çıxarılsın;
 3.6. 11.12-ci bənddən “və ya məqsədli dövlət fondlarına” sözləri çıxarılsın və bu bənddə “müvafiq olaraq” sözlərindən sonra “hesablanmış” sözü əlavə edilsin, “borcların, faizlərin və maliyyə sanksiyalarının” sözləri “borcların və faizlərin, tətbiq edilmiş maliyyə sanksiyalarının” sözləri ilə, “icra sənəd” sözləri “icra (ödəniş) sənədi” sözləri ilə əvəz edilsin;
 3.7. 11.13-cü bənddə “və qaydada vergi ödəyicilərinin hesablaşma, valyuta və ya digər hesabları üzrə əməliyyatlarının dayandırılması üçün banklara və ya digər kredit təşkilatlarına icra sənədi olan sərəncam vermək” sözləri “vergi ödəyicisinin hesablaşma, valyuta və digər hesablarına həbs qoyulması barədə məhkəmədə iddia qaldırmaq” sözləri ilə əvəz edilsin.
-4. Azərbaycan Respublikası Prezidentinin 2003-cü il 18 sentyabr tarixli 919 nömrəli Fərmanı ilə təsdiq edilmiş “Özəlləşdirilməsi qadağan olunan dövlət əmlakının, habelə özəlləşdirilməsi Azərbaycan Respublikası Prezidentinin və Azərbaycan Respublikası İqtisadi İnkişaf Nazirliyinin qərarları ilə həyata keçirilən müəssisə və obyektlərin əmlakının siyahıya alınması Qaydaları” nın (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 9, maddə 470; 2005-ci il, № 11, maddə 1017) 4-cü və 5-ci bəndlərində “icra” sözündən sonra “(ödəniş)” sözü əlavə edilsin.
+4. Azərbaycan Respublikası Prezidentinin 2003-cü il 18 sentyabr tarixli 919 nömrəli Fərmanı ilə təsdiq edilmiş “Özəlləşdirilməsi qadağan olunan dövlət əmlakının, habelə özəlləşdirilməsi Azərbaycan Respublikası Prezidentinin və Azərbaycan Respublikası İqtisadi İnkişaf Nazirliyinin qərarları ilə həyata keçirilən müəssisə və obyektlərin əmlakının siyahıya alınması Qaydaları” nın (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 9, maddə 470; 2005-ci il, № 11, maddə 1017) 4-cü və 5-ci bəndlərində “icra” sözündən sonra “(ödəniş)” sözü əlavə edilsin.[^3]
 5. “Azərbaycan Respublikasının Vergi Məcəlləsinə əlavə və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 12 fevral tarixli 30 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 2, maddə 68) 1.6-cı bəndində “90.3.17-ci, 102.1.14.8-ci və 102.1.14.12-ci maddələrində” sözləri “102.1.14.8-ci maddəsində” sözləri ilə əvəz edilsin.
 6. “Azərbaycan Respublikasının Vergi Məcəlləsinə əlavə və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiqi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 27 sentyabr tarixli 129 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 9, maddə 683) 1.1-ci və 1.3-cü bəndləri çıxarılsın.
 7. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
@@ -23,6 +23,12 @@ Azərbaycan Respublikasının vergi sisteminin təkmilləşdirilməsi sahəsind�
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 may 2006-cı il
 № 402
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 may 2017-ci il tarixli 1441 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 4 iyun 2017-ci il, № 119, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 5, maddə 845)
+2. 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 may 2020-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 542)
+3. 3 avqust 2022-ci il tarixli 1792 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 852)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2017-ci il tarixli 1441 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
 [^2]: 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə ləğv 3-cü bənd edilmişdir.
+[^3]: 3 avqust 2022-ci il tarixli 1792 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.
