@@ -6,3 +6,6 @@ Bu Saziş Bakı şəhərində 2011-ci il "29" noyabr tarixində iki əsl nüsxə
 Azərbaycan Respublikasının | Polşanın Standartlaşdırma üzrə
 Standartlaşdırma, Metrologiya və | Komitəsi adından
 Patent üzrə Dövlət Komitəsi adından
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 avqust 2022-ci il tarixli 1804 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 864)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

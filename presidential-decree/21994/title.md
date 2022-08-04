@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. 2011-ci il mayın 17-də Bakı şəhərində imzalanmış “Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi və Çexiya Respublikasının Texniki Standartlaşdırma, Metrologiya və Dövlət Sınaqları üzrə İdarəsi arasında standartlaşdırma, metrologiya və uyğunluğun qiymətləndirilməsi sahəsində əməkdaşlıq haqqında Anlaşma Memorandumu” təsdiq edilsin.
-2. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.
+2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi həmin Anlaşma Memorandumunun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Çexiya Respublikası tərəfini xəbərdar etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -47,3 +47,8 @@ Standartlaşdırma, Metrologiya | Standartlaşdırma, Metrologiya və
 və Patent üzrə Dövlət Komitəsi | Dövlət Sınaqları üzrə İdarəsi
 adından | adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 avqust 2022-ci il tarixli 1804 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 864)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 avqust 2022-ci il tarixli 1804 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
