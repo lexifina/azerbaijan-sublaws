@@ -7,3 +7,6 @@ Azərbaycan Respublikasının | İranın
 Standartlaşdırma, Metrologiya və | Standartlar və Sənaye
 Patent üzrə Dövlət Komitəsi adından | Tədqiqatları İnstitutu adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 avqust 2022-ci il tarixli 1805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 865)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

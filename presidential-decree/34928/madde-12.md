@@ -6,3 +6,6 @@ Bakı şəhərində 13 dekabr 2016-cı il tarixində, müvafiq olaraq İvrit tə
 Azərbaycan Respublikası | İsrail Dövləti
 Hökuməti adından | Hökuməti adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 avqust 2022-ci il tarixli 1805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 865)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

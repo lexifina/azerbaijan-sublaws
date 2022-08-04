@@ -2,7 +2,7 @@ Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə 
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi ilə İranın Standartlar və Sənaye Tədqiqatları İnstitutu arasında standartlaşdırma, metrologiya, uyğunluğun qiymətləndirilməsi və akkreditasiya sahələrində 2016-cı il avqustun 7-də Bakı şəhərində imzalanmış Anlaşma Memorandumu təsdiq edilsin.
-2. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.
+2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi Anlaşma Memorandumunun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə İran İslam Respublikası Hökumətinə bildiriş göndərsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -19,3 +19,5 @@ bərabərlik və qarşılıqlı fayda əsasında standartlaşdırma, metrologiya
 bu əməkdaşlığın Tərəflərin dövlətləri arasında iqtisadi əməkdaşlığı təşviq edəcəyini etiraf edərək,
 qarşılıqlı iqtisadi maraqlan nəzərə alaraq,
 aşağıdakılar barədə razılığa gəldilər:
+
+[^1]: 4 avqust 2022-ci il tarixli 1805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsində “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

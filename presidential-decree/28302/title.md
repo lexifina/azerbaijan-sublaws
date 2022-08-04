@@ -2,7 +2,7 @@ Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə 
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi ilə Koreya Respublikasının Koreya Əqli Mülkiyyət Ofisi arasında 2014-cü il iyunun 20-də Bakı şəhərində və 2014-cü il iyunun 27-də Deyjon şəhərində imzalanmış Anlaşma Memorandumu təsdiq edilsin.
-2. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.
+2. Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi həmin Anlaşma Memorandumunun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Koreya Respublikası Hökumətini xəbərdar etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -41,3 +41,8 @@ Bu Anlaşma Memorandumunun təfsiri və ya tətbiqi ilə bağlı yaranan istəni
 6.3. Bu Anlaşma Memorandumu 5 (beş) il müddətinə bağlanılır və Tərəflərin qarşılıqlı yazılı razılığı əsasında eyni müddətə uzadıla bilər. Tərəflərin hər biri istənilən vaxt digər Tərəfə 6 (altı) ay əvvəldən yazılı bildiriş göndərməklə bu Anlaşma Memorandumunu ləğv edə bilər. Belə ləğvetmə, Tərəflər arasında birgə razılığın olmadığı təqdirdə, bu Anlaşma Memorandumu çərçivəsində aparılan fəaliyyətə xələl gətirmədən həyata keçirilir.
 Bu Anlaşma Memorandumu Bakı şəhərində 2014-cü il 20 iyun tarixində və Deyjon şəhərində 2014-cü il 7 iyun tarixində, Azərbaycan, Koreya və ingilis dillərində olmaqla, iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Təfsirdə fikir ayrılığı yarandığı təqdirdə, ingilis dilindəki mətndən istifadə ediləcəkdir.
 Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi adından Ramiz HƏSƏNOV, Sədr | Koreya Respublikasının Koreya Əqli Mülkiyyət Ofisi adından Kim YANQ-MİN, Komissar
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 avqust 2022-ci il tarixli 1805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 865)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 avqust 2022-ci il tarixli 1805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsində “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri “Əqli Mülkiyyət Agentliyi” sözləri ilə əvəz edilmişdir.

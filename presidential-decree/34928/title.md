@@ -2,7 +2,7 @@ Azərbaycan Respublikası Hökuməti ilə İsrail Dövləti Hökuməti arasında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikası Hökuməti ilə İsrail Dövləti Hökuməti arasında standartlaşdırma, uyğunluğun qiymətləndirilməsi və metrologiya sahələrində əməkdaşlıq haqqında 2016-cı il dekabrın 13-də Bakı şəhərində imzalanmış Saziş təsdiq edilsin.
-2. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi bu Fərmanın 1-ci hissəsində göstərilən Sazişin müddəalarının həyata keçirilməsini təmin etsin.
+2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Fərmanın 1-ci hissəsində göstərilən Sazişin müddəalarının həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi Sazişin qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə İsrail Dövləti Hökumətinə bildiriş göndərsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -16,3 +16,5 @@ Azərbaycan Respublikası Hökuməti və İsrail Dövləti Hökuməti (bundan so
 Tərəflər arasında ticarətdə texniki maneələri azaltmaq arzusu ilə,
 Tərəflərin iqtisadi maraqlarına uyğun olaraq, standartlaşdırma, uyğunluğun qiymətləndirilməsi və metrologiya sahəsində əməkdaşlığı inkişaf etdirmək arzusu ilə,
 aşağıdakılar barədə razılığa gəldilər:
+
+[^1]: 4 avqust 2022-ci il tarixli 1805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsində “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
