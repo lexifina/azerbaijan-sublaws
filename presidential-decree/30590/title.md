@@ -26,7 +26,7 @@ Dövlət xidmətlərinin göstərilməsində yeni standartların tətbiq edilmə
 4.2. bu Fərmanın 1-ci hissəsində nəzərdə tutulmuş xidmətin “ASAN xidmət” mərkəzlərində və Nazirliyin qeydiyyat və şəxsiyyət vəsiqəsi qurumlarında həyata keçirilməsini təmin etsin.
 5. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti şəxsin Azərbaycan Respublikasının vətəndaşlığına mənsubiyyətinin müəyyənləşdirilməsi ilə bağlı sorğulara baxılması zamanı yaşayış yeri üzrə qeydiyyata dair məlumatların və digər zəruri informasiyanın elektron qaydada mübadiləsini Azərbaycan Respublikasının Daxili İşlər Nazirliyi ilə birlikdə təmin etsin.
 6. Azərbaycan Respublikasının Nəqliyyat Nazirliyi taksi minik avtomobilləri ilə sərnişin daşınmasına xüsusi razılıq (lisenziya) verilməsi və taksi minik avtomobillərinə “Fərqlənmə nişanı”nın verilməsi xidmətlərinin “ASAN xidmət” mərkəzlərində həyata keçirilməsini təmin etsin.
-7. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi taksi minik avtomobillərinin xarici tərtibatına və texniki göstəricilərinə dair tələblərin sadələşdirilməsi üçün müvafiq tədbirlər görsün.
+7. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi taksi minik avtomobillərinin xarici tərtibatına və texniki göstəricilərinə dair tələblərin sadələşdirilməsi üçün müvafiq tədbirlər görsün.[^2]
 8. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi:
 8.1. dövlət xidmətlərinin həyata keçirilməsi üçün zəruri olan informasiya sistemləri və ehtiyatlarının saxlanmasını və məlumatların şəxsin fərdi identifikasiya nömrəsi əsasında mübadiləsini həyata keçirən müvafiq infrastrukturun yaradılması ilə bağlı tədbirlər görsün;
 8.2. dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi qaydaları, elektron xidmətlərin təşkili və göstərilməsi üçün zəruri informasiya mənbələrinin müəyyənləşdirilməsi ilə bağlı təkliflərini iki ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin.
@@ -42,7 +42,9 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 avqust 2015-ci il
 № 588
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-16 avqust 2016-cı il tarixli 1023 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 17 avqust 2016-cı il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 8, maddə 1384)
+1. 16 avqust 2016-cı il tarixli 1023 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 17 avqust 2016-cı il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 8, maddə 1384)
+2. 4 avqust 2022-ci il tarixli 1801 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 861)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 avqust 2016-cı il tarixli 1023 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədən “və Sənaye” sözləri çıxarılmışdır.
+[^2]: 4 avqust 2022-ci il tarixli 1801 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissədə “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

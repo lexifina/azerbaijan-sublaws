@@ -16,7 +16,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2. Müəyyən edilsin ki:
 2.1. “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun 9.2-ci, 14.1-1.1-ci, 14.1-1.4-cü və 21-1.4-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
 2.2. həmin Qanunun 7-1.5-ci, 9.3-cü, 15-1.1-ci, 15-1.2-ci (birinci cümlədə birinci halda), 15-1.3-cü (ikinci cümlədə birinci halda), 15-1.4-cü və 15-1.5-ci (birinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nəqliyyat Nazirliyi həyata keçirir;
-2.3. həmin Qanunun 15-1.2-ci (birinci cümlədə ikinci halda), 15-1.3-cü (ikinci cümlədə ikinci halda) və 15-1.5-ci (ikinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir;
+2.3. həmin Qanunun 15-1.2-ci (birinci cümlədə ikinci halda), 15-1.3-cü (ikinci cümlədə ikinci halda) və 15-1.5-ci (ikinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;[^1]
 2.4. həmin Qanunun 7-1.6-cı maddəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi həyata keçirir.
 3. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi üç ay müddətində aşağıdakı standartları təkmilləşdirərək, Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilmək üçün təqdim etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin:
 3.1. Azərbaycan Respublikası Nəqliyyat Nazirliyinin və Azərbaycan Respublikası Daxili İşlər Nazirliyinin təklifləri əsasında “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun 7-1.6-cı maddəsinin birinci cümləsində nəzərdə tutulmuş sahə standartlarını;
@@ -28,3 +28,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 iyul 2015-ci il
 № 576
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+4 avqust 2022-ci il tarixli 1801 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 861)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 avqust 2022-ci il tarixli 1801 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
