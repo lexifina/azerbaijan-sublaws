@@ -10,7 +10,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.5. Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sisteminin təşkili və saxlanılması ilə bağlı maliyyə məsələlərini həll etsin;
 2.6. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
-4. Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sisteminin fəaliyyətinin təşkili və ondan səmərəli istifadənin təmin edilməsi üçün zəruri tədbirlər görsün.
+4. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sisteminin fəaliyyətinin təşkili və ondan səmərəli istifadənin təmin edilməsi üçün zəruri tədbirlər görsün.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 noyabr 2013-cü il
@@ -21,7 +21,7 @@ Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən info
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə "Azərbaycan Respublikası Prezidentinin 2008-ci il 27 noyabr tarixli 27 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasında Ünvan Reyestrinin aparılması və daşınmaz əmlak obyektlərinə ünvan verilməsi Qaydaları"nda dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 10 fevral tarixli 590 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və Ünvan Reyestri İnformasiya Sisteminin (bundan sonra — ÜRİS) fəaliyyətinin təşkilinin hüquqi, təşkilati və texnoloji əsaslarını müəyyən edir.
 1.2. ÜRİS Ünvan Reyestrinin məlumat bazasının elektron idarə edilməsini, həmçinin ünvan reyestri ilə inteqrasiya olunan digər dövlət orqanlarının informasiya sistemləri vasitəsilə qarşılıqlı məlumat mübadiləsini təmin edən informasiya sistemidir.
-1.3. ÜRİS-in operatoru Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsidir.
+1.3. ÜRİS-in operatoru Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətidir.[^2]
 1.4. ÜRİS-lə inteqrasiya olunacaq digər dövlət orqanlarının (bundan sonra — istifadəçilər) informasiya sistemlərinin dairəsi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.
 1.5. ÜRİS-in saxlanılma, fəaliyyət və inkişaf xərcləri dövlət büdcəsi və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşdirilir.
 1.6. Bu Əsasnamə dövlət sirri təşkil edən məlumatların inteqrasiyasına şamil edilmir.
@@ -64,3 +64,9 @@ Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən info
 4.3.7. ÜRİS-də informasiya təhlükəsizliyini təmin edir;
 4.3.8. ÜRİS üçün internet portalın yaradılmasını, portal vasitəsilə dövlət orqanlarına, bələdiyyələrə, fiziki və hüquqi şəxslərə elektron xidmətlərin göstərilməsini və bu portalda ünvanlaşdırma sahəsində yeniliklər haqqında məlumatların yerləşdirilməsini təmin edir.
 4.4. Toplanmış təcrübə, perspektiv istiqamətlər, prioritetlər, müasir standartlar, yeni texnologiyalar nəzərə alınaraq ÜRİS-in fəaliyyətinə və inkişafına dair perspektiv və illik tədbirlər planları Operator tərəfindən hazırlanır və Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 avqust 2022-ci il tarixli 1806 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 866)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 avqust 2022-ci il tarixli 1806 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 4 avqust 2022-ci il tarixli 1806 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sistemi haqqında Əsasnamə”nin 1.3-cü bəndində “Əmlak Məsələləri Dövlət Komitəsidir” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətidir” sözləri ilə əvəz edilmişdir.
