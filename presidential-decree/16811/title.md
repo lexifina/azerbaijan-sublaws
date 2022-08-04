@@ -13,9 +13,15 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.9. öz səlahiyyətləri daxilində “İxrac məqsədli neft-qaz fəaliyyətinə xüsusi iqtisadi rejimin tətbiqi haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
 2.1. “İxrac məqsədli neft-qaz fəaliyyətinə xüsusi iqtisadi rejimin tətbiqi haqqında” Azərbaycan Respublikası Qanununun 6.3-cü maddəsində, 7.2-ci maddəsinin ikinci və dördüncü cümlələrində və 7.14-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
-2.2. həmin Qanunun 3.10-cu, 3.14-cü və 3.15-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir;
+2.2. həmin Qanunun 3.10-cu, 3.14-cü və 3.15-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;[^1]
 2.3. həmin Qanunun 4.6-cı maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Dövlət Gömrük Komitəsi həyata keçirir.
 3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
-İlham Əliyev, Azərbaycan Respublikasının Prezidenti
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 aprel 2009-cu il
 № 83
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 avqust 2022-ci il tarixli 1807 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 867)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 avqust 2022-ci il tarixli 1807 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndində “Vergilər” sözü “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat” sözləri ilə əvəz edilmişdir.
