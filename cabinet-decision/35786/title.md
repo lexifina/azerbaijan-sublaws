@@ -8,7 +8,7 @@ Bakı şəhəri, 2 iyun 2017-ci il
 № 243
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 2 iyun tarixli 243 nömrəli qərarı ilə təsdiq edilmişdir.
 Balıq və digər su bioresursları ovunun
-Q A Y D A L A R I
+Q A Y D A L A R I[^1]
 1. Ümumi müddəalar
 1.1. Bu Qaydalar “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununun (bundan sonra - Qanun) 9-cu maddəsinə əsasən hazırlanmışdır və balıqçılıq su obyektlərində balıq və digər su bioresurslarının ovu və toplanması (bundan sonra - ovu) qaydalarını müəyyən edir.
 1.2. Azərbaycan Respublikasının Qırmızı Kitabına daxil edilmiş balıq və digər su bioresurslarının ovuna icazə verilməsi halları və qaydası, ovlanması nəzərdə tutulan balıq və digər su bioresurslarının növləri və onların ovunun yol verilən ümumi miqdarı (kvotası), balıq və digər su bioresurslarının ovu üçün kvotaların balıqçılıq subyektləri arasında bölünmə qaydası bu Qaydalarla müəyyən edilir.
@@ -63,12 +63,12 @@ Q A Y D A L A R I
 2.5.7. bu Qaydalarda və vətəgə sahələrinin ayrılması haqqında müqavilə ilə müəyyən edilən ölçülərə uyğun gəlməyən və ya nəzərdə tutulmayan ov alətlərinin tətbiq edilməsi;
 2.5.8. dənizə, su anbarlarına və göllərə axan çayların mənsəbində 500 metrlik radiusda balıqların ovu;
 2.5.9. nərə cinsli balıq növlərinin açıq dənizdə sənaye məqsədləri ilə ovu;
-2.5.10. Kür çayında törədici nərəkimilərin və qızıl balıqların ovu istisna olmaqla, çayın üçdə iki hissəsinin ov alətləri, balıq və digər su bioresurslarının ovu üçün ixtisaslaşdırılmış digər qurğularla əhatə edilməsi, həmçinin hər iki sahildən eyni vaxtda diktorbalı torların atılması;
+2.5.10. Kür çayında törədici nərəkimilərin və qızıl balıqların ovu istisna olmaqla, çayın üçdə iki hissəsinin ov alətləri, balıq və digər su bioresurslarının ovu üçün ixtisaslaşdırılmış digər qurğularla əhatə edilməsi, həmçinin hər iki sahildən eyni vaxtda nevodların atılması;
 2.5.11. uzunluğu 25 metrdən artıq olan qurma torlarla balıq və digər su bioresurslarının ovu;
 2.5.12. parazitlər və infeksiya nəticəsində xəstələnmiş balıqlar müşahidə olunan su hövzələrində ov alətlərinin əvvəlcədən dezinfeksiya olunmadan digər hövzələrə köçürülməsi;
 2.5.13. çayların məcrasında balıqların qışlama yerlərinə kimi 1 km məsafədə vətəgələrin açılması, bəndlərin salınması, üzən nəqliyyatın olması, habelə çayın məcrası və qolları nəzərə alınmaqla vətəgələrin arasında məsafənin 1 km-dən az olması, həmçinin qarşı-qarşıya duran yeni vətəgələrin yaradılması;
-2.5.14. dayanan torların və diktorbalı torların, habelə tələ quruluşlu digər ov alətlərinin şahmat qaydası üzrə qurulması, həmçinin diktorbalı torların arasında və onların ətrafında 1 km məsafədən yaxında hər hansı digər ov alətləri ilə ov edilməsi;
-2.5.15. qazanların sayından asılı olmayaraq, diktorbalı torun ümumi uzunluğunun 1 km-dən çox, onların arasındakı məsafənin isə 1 km-dən az olması;
+2.5.14. dayanan torların və nevodların, habelə tələ quruluşlu digər ov alətlərinin şahmat qaydası üzrə qurulması, həmçinin nevodların arasında və onların ətrafında 1 km məsafədən yaxında hər hansı digər ov alətləri ilə ov edilməsi;
+2.5.15. qazanların sayından asılı olmayaraq, nevodun ümumi uzunluğunun 1 km-dən çox, onların arasındakı məsafənin isə 1 km-dən az olması;
 2.5.16. venter və ya karavalarda qurğuların arasında düz xətt üzrə məsafənin 50 m-dən az, çəpərlərin uzunluğunun 10 m-dən çox, ov alətlərinin ümumi uzunluğunun 25 m-dən çox olması;
 2.5.17. çəpərləri bir-birinə bağlanmış 3 venterin qurulması;
 2.5.18. partlayıcı və zəhərləyici maddələrin, qarmaq və kustar üsulu ilə düzəldilmiş itiuclu digər alətlərin, odlu və pnevmatik silahların, həmçinin elektrik cərəyanının tətbiq edilməsi ilə balıq və digər su bioresurslarının ovu (kilkə ovunda istifadə edilən elektrik lampaları istisna olmaqla);
@@ -76,7 +76,7 @@ Q A Y D A L A R I
 2.5.20. bu Qaydalara 4 nömrəli əlavə ilə müəyyən edilən vətəgə əhəmiyyətli balıq növlərinin təbii kürüləmə yerlərindən, həmçinin balıq və digər su bioresurslarının ovu üçün əhəmiyyətli yerlərin sahillərindən qum, torpaq və çınqılın yığılması;
 2.5.21. kapron və kətan liflərdən hazırlanmış torlar istisna olmaqla, digər sintetik saplı və təksaplı torlarla balıq və digər su bioresurslarının ovu.
 2.6. Balıqların vətəgə ölçüsü ağzının bağlı vəziyyətində burnunun ucundan, pulcuqlu balıqlarda pulcuq örtüyünün qurtardığı yerə qədər, pulcuqsuz balıqlarda isə quyruq üzgəcinin ən dərin çuxuruna qədər olan məsafədir. Xərçəng isə gözündən quyruğunun sonuna qədər məsafə ilə ölçülür.
-2.7. Ov alətlərinə düşmüş vətəgə ölçülərinə uyğun gəlməyən balıq və digər su bioresurslarının bu Qaydalara 1 nömrəli əlavənin 4-cü və 5-ci hissələri ilə müəyyən edilmiş ölçülərdə və norma həddində ovuna və qəbuluna yol verilir. Venter, karava, atılan və dayanan diktorbalı tor, habelə digər ov alətlərinə düşən vətəgə ölçülərinə çatmamış nərə cinsli balıq növləri dərhal diri halda suya buraxılmalıdır. Vətəgə ölçülərinə çatmamış balıq və digər su bioresurslarının miqdarı təyin edilmiş normadan artıq olarsa, həmin yerdə ov dayandırılır və ya gözünün ölçüləri böyük olan digər ov alətləri ilə əvəz edilir.
+2.7. Ov alətlərinə düşmüş vətəgə ölçülərinə uyğun gəlməyən balıq və digər su bioresurslarının bu Qaydalara 1 nömrəli əlavənin 4-cü və 5-ci hissələri ilə müəyyən edilmiş ölçülərdə və norma həddində ovuna və qəbuluna yol verilir. Venter, karava, atılan və dayanan nevod, habelə digər ov alətlərinə düşən vətəgə ölçülərinə çatmamış nərə cinsli balıq növləri dərhal diri halda suya buraxılmalıdır. Vətəgə ölçülərinə çatmamış balıq və digər su bioresurslarının miqdarı təyin edilmiş normadan artıq olarsa, həmin yerdə ov dayandırılır və ya gözünün ölçüləri böyük olan digər ov alətləri ilə əvəz edilir.
 2.8. Ov alətlərində torun gözünün ölçüləri hörmə üzrə 11 düyünün arasındakı məsafənin ölçülüb həmin rəqəmin 10-a bölünməsi yolu ilə təyin edilir. Kətan iplikdən hazırlanmış yaş halda ov alətlərinin gözləri ölçülərkən müəyyən edilmiş ölçülərin 5 faiz azaldılmasına yol verilir.
 3. Balıq və digər su bioresurslarının akvakultura, elmi tədqiqat, təhsil, maarifləndirmə, nəzarət və iqlimləşdirilməsi üçün ovu
 3.1. Balıq və digər su bioresurslarının elmi tədqiqat və nəzarət üçün ovu balıq və digər su bioresurslarının və onların məskunlaşdığı mühitin öyrənilməsi, o cümlədən balıq və digər su bioresurslarının dövlət monitorinqinin keçirilməsi, balıq və digər su bioresurslarının əldə edilməsi üçün yeni sahələrin, balıqçılıq obyektləri siyahısına daxil edilməmiş yeni balıq və digər su bioresurslarının axtarışı, balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarının müəyyən edilməsi, ümumi yol verilə bilən ov miqdarı müəyyən edilməyən balıq və digər su bioresurslarının ehtiyatlarının qiymətləndirilməsi, habelə digər su bioresurslarının və onların məskunlaşdığı yerlərin (Azərbaycan Respublikasının Qırmızı Kitabına daxil edilmiş növlər istisna olmaqla) mühafizəsi üzrə tədbirlərin hazırlanması və ov alətlərinin sınağı məqsədi ilə həyata keçirilir.
@@ -93,19 +93,19 @@ Q A Y D A L A R I
 4.5. Azərbaycan Respublikasının Qırmızı Kitabına daxil edilmiş balıq və digər su bioresurslarının hər bir ovu faktı üzrə balıqovlama biletinin rekvizitləri, ovlanmış balıq və digər su bioresurslarının həcmi (miqdarı), ovun vaxtı, yeri, alətləri, ov həyata keçirən hüquqi (adı, yeri) və ya fiziki (soyadı, adı, atasının adı) şəxs göstərilməklə yerində bu Qaydalara 9 nömrəli əlavə ilə müəyyən olunmuş formada akt tərtib edilir. Akt ova cavabdeh olan şəxs, balıq və digər su bioresurslarının ovunu həyata keçirən şəxslər tərəfindən imza ilə, habelə balıqovlama biletini almış təşkilatın rəhbəri tərəfindən möhür və imza ilə təsdiq edilir.
 4.6. Ovun nəticələri barədə aktlar balıq və digər su bioresurslarının ovunun həyata keçirildiyi tarixdən 2 aydan gec olmayaraq Nazirliyə göndərilir.
 5. Balıqovlama biletinin forması və verilməsi qaydası
-5.1. Balıq və digər su bioresurslarının ovu məqsədi ilə hüquqi və fiziki şəxslər balıqovlama biletini almaq üçün Nazirliyə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.1-ci maddəsinə uyğun olaraq aşağıdakılar göstərilməklə ərizə təqdim etməlidirlər:
-5.1.1. balıq və digər su bioresurslarının sənaye üsulu ilə ovu nəzərdə tutulan su obyektinin adı, su bioresurslarının növləri, ov limitinin (növlər üzrə çəkisi) miqdarı, ovlama üsulu (ov alətlərinin növü və sayı);
-5.1.2. ovda iştirak edəcək balıqçıların soyadları, adları və atalarının adları.
-5.2. Ərizəyə aşağıdakı sənədlər əlavə edilir:
+5.1. Balıq və digər su bioresurslarının ovu məqsədilə hüquqi və fiziki şəxslər balıqovlama biletini almaq üçün Nazirliyə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.1-ci maddəsinə uyğun olaraq balıq və digər su bioresurslarının sənaye üsulu ilə ovu nəzərdə tutulan su obyektinin adı, su bioresurslarının növləri, ov limitinin (növlər üzrə çəkisi) miqdarı, ovlama üsulu (ov alətlərinin növü və sayı) göstərilməklə ərizə təqdim etməlidirlər.[^2]
+5.2. Ərizəyə aşağıdakı sənədlər (Nazirlik həmin sənədlər barədə məlumatları bu Qaydaların 5.2-1-ci bəndində göstərilən qaydada əldə edə bilmədikdə) əlavə edilir:[^3]
 5.2.1. ərizəçi hüquqi şəxs, xarici hüquqi şəxsin filialı, nümayəndəliyi olduqda, hüquqi şəxslərin dövlət reyestrindən çıxarışın surəti;
 5.2.2. ərizəçi fərdi sahibkar olduqda, şəxsiyyət vəsiqəsinin surəti;
 5.2.3. balıqovlayan gəmilərin və su nəqliyyatı vasitəsi kimi istifadə edilən qayıqların qeydiyyatına dair sənədlər;
 5.2.4. mülkiyyətində və icarəsində olan gəmilərə (qayıqlara) (əgər balıq və digər su bioresurslarının ovunun gəmidən (qayıqdan) istifadə etməklə həyata keçirilməsi nəzərdə tutulursa) ərizəçinin mülkiyyət və ya istifadə hüquqlarını təsdiq edən sənədin notariat qaydada təsdiq edilmiş surəti;
-5.2.5. bu Qaydaların 3-cü hissəsində nəzərdə tutulmuş hallarda müvafiq olaraq bioloji və texnoloji əsaslandırılmanın, maarifləndirmə layihəsinin və elmi-tematik planın surəti.
+5.2.5. bu Qaydaların 3-cü hissəsində nəzərdə tutulmuş hallarda müvafiq olaraq bioloji və texnoloji əsaslandırılmanın, maarifləndirmə layihəsinin və elmi-tematik planın surəti;
+5.2.6. ov ediləcək yerlər konkret göstərilməklə, sifariş verilən kvotanın (payın) növlər üzrə və ov alətlərinin briqadalar (manqalar) arasında təsdiq edilmiş bölgüsü.[^4]
+5.2-1. Nazirlik bu Qaydaların 5.2-ci bəndində göstərilən sənədlər barədə məlumat əldə etmək üçün dövlət orqanlarının və digər qurumların apardığı elektron informasiya ehtiyatlarından (məlumat bazaları, məlumat-axtarış sistemləri, reyestrlər və digər informasiya resursları) istifadə edir. Bunun mümkün olmadığı hallarda həmin sənədlərin təqdim edilməsi ərizəçidən tələb olunur.[^5]
 5.4. Akvakultura məqsədi ilə balıq və digər su bioresurslarının ovu üçün balıqovlama biletini almağa görə müraciət edən hüquqi və fiziki şəxs ərizəsində ovun məqsədi və müddəti, ov ediləcək ərazilər və onun sahələri, ov alətlərinin çeşidi, sayı, ölçüləri, ovu planlaşdırılmış törədicilərin növləri və sayı, habelə ovlanmış törədicilərin, balıq və digər su bioresurslarının akvakultura məqsədi ilə istifadə edildikdən sonra istifadə təyinatı barədə məlumatlar göstərilir.
-5.5. Balıqovlama biletinin verilməsi və ya verilməsindən imtina edilməsi “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun müvafiq olaraq 19-cu və 20-ci maddələrinə uyğun olaraq həyata keçirilir. Balıqovlama biletinin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^1]
+5.5. Balıqovlama biletinin verilməsi və ya verilməsindən imtina edilməsi “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun müvafiq olaraq 19-cu və 20-ci maddələrinə uyğun olaraq həyata keçirilir. Balıqovlama biletinin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^6]
 5.6. Balıqovlama bileti ciddi hesabat sənədidir. Balıqovlama bileti Nazirliyin sifarişinə müvafiq olaraq onun vəsaiti hesabına tipoqrafik üsulla çap etdirilir. Balıqovlama biletlərinin doldurulması elektron (lazer) texnikası vasitəsilə həyata keçirilir.
-5.7. Balıqovlama biletlərinin uçotu qaytanlanmış “Balıqovlama biletləri” kitabında aparılır.
+5.7. Balıqovlama biletlərinin vahid reyestri “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq aparılır.[^7]
 5.8. Balıqovlama biletlərindən istifadəyə nəzarət Nazirlik və Azərbaycan Respublikasının Maliyyə Nazirliyi tərəfindən həyata keçirilir.
 5.9. Balıqovlama biletinin forması bu Qaydalara 8 nömrəli əlavədə nəzərdə tutulmuşdur.
 5.10. Balıqovlama biletinin müddəti, dublikatının verilməsi, onun yenidən rəsmiləşdirilməsi, dayandırılması, bərpa edilməsi və ləğvi qaydaları “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanunu ilə tənzimlənir.
@@ -113,7 +113,7 @@ Q A Y D A L A R I
 6.1. Balıq və digər su bioresursları ovunun dayandırılması və ya ona xitam verilməsi bu Qaydaların 5.10-cu bəndinə uyğun olaraq həyata keçirilir.
 6.2. Siyahısı bu Qaydalara 3 nömrəli əlavə ilə müəyyən edilən qiymətli növ balıq və digər su bioresurslarının artırılması, bərpası və qorunması üçün mühüm balıqçılıq su obyektlərində və ya onların ayrı-ayrı hissələrində sudan istifadə edənlərin hüquqları balıqçılığın mənafeyi hesabına Qanunun 23-cü maddəsində nəzərdə tutulmuş qaydada məhdudlaşdırıla bilər.
 7. Balıq və digər su bioresursları ovunun yol verilən ümumi miqdarı (kvotası)
-7.1. Balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarı (kvotası) Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidməti tərəfindən Azərbaycan Milli Elmlər Akademiyasının Zoologiya İnstitutunun rəyi nəzərə alınmaqla (daxili sularda), bu Qaydalara 5 nömrəli əlavə ilə müəyyən edilmiş balıq və digər su bioresurslarının növlərinin məskunlaşdığı müvafiq balıqçılıq su obyektlərinin siyahısına daxil edilməklə hazırlanır və nəticəsi Nazirliyə təqdim edilir. [^2]
+7.1. Balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarı (kvotası) Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidməti tərəfindən Azərbaycan Milli Elmlər Akademiyasının Zoologiya İnstitutunun rəyi nəzərə alınmaqla (daxili sularda), bu Qaydalara 5 nömrəli əlavə ilə müəyyən edilmiş balıq və digər su bioresurslarının növlərinin məskunlaşdığı müvafiq balıqçılıq su obyektlərinin siyahısına daxil edilməklə hazırlanır və nəticəsi Nazirliyə təqdim edilir. [^8]
 7.2. Nazirlik növbəti il üçün təbii balıqçılıq su obyektlərində balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarının aşağıdakı kvotalar üzrə bölgüsünün hər il oktyabr ayının 5-dən gec olmayaraq, təsdiq edilməsi üçün bu Qaydalara 6 nömrəli əlavə ilə müəyyən olunan formada təkliflərini Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir:
 7.2.1. Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsində balıq və digər su bioresurslarının sənaye ovu üçün kvotalar;
 7.2.2 başqa balıqçılıq su obyektlərində balıq və digər su bioresurslarının sənaye ovu üçün kvotalar;
@@ -126,9 +126,9 @@ Q A Y D A L A R I
 7.3.2. akvakultura məqsədi ilə balıq və digər su bioresurslarının ovu üçün kvotalar;
 7.3.3. təhsil və maarifləndirmə məqsədi ilə balıq və digər su bioresurslarının ovu üçün kvotalar;
 7.3.4. sənaye ovu üçün kvotalar.
-7.4. Balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarı əvvəlki kvota növləri arasında bölündükdən sonra növbəti kvotalar arasında qalıq prinsipinə əsasən bölünür.
+7.4. Balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarı əvvəlki kvota növləri arasında bölündükdən sonra növbəti kvotalar arasında qalıq prinsipinə əsasən bölünür.[^9]
 7.5. Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsində balıq və digər su bioresurslarının sənaye ovu üçün kvotalar ilə əlaqədar balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarı aşağıdakılar nəzərə alınmaqla müəyyən edilir:
-7.5.1. Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidmətinin və Azərbaycan Milli Elmlər Akademiyasının Zoologiya İnstitutunun balıq və digər su bioresurslarının bölgüsü, sayı və bərpası üzərində apardığı mütəmadi müşahidələri; [^3]
+7.5.1. Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidmətinin və Azərbaycan Milli Elmlər Akademiyasının Zoologiya İnstitutunun balıq və digər su bioresurslarının bölgüsü, sayı və bərpası üzərində apardığı mütəmadi müşahidələri; [^10]
 7.5.2. Xəzər dənizi (gölü) sahillərində yerləşən digər dövlətlərin Xəzər dənizinin (gölünün) həmin ölkələrə mənsub olan bölmələrində əvvəlki ildə balıq və digər su bioresurslarının növləri üzrə ovu üçün kvotaların bölgüsü haqqında məlumatlar;
 7.5.3. həmsərhəd dövlətlərin əvvəlki ov ilində həmin kvotaları mənimsəməsinin faktiki miqdarı barədə məlumatlar.
 7.6. Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsi istisna olmaqla, balıqçılıq su obyektlərində balıq və digər su bioresurslarının sənaye ovu üçün kvotalar ilə əlaqədar balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarı aşağıdakılar nəzərə alınmaqla müəyyən edilir:
@@ -148,7 +148,7 @@ Q A Y D A L A R I
 8.3.2. bu Qaydalara 7 nömrəli əlavə ilə müəyyən edilən formada verilən ərizə.
 8.4. Kvotalar balıqçılıq subyektləri arasında balıq və digər su bioresurslarının ümumi yol verilən ov miqdarı daxilində ərizəçinin ov payı müəyyən edilməklə bölünür.
 8.5. Balıq və digər su bioresurslarının ovunun ümumi yol verilən miqdarı təsdiq edildikdən 5 gün müddətində Nazirlik kvotanın bölünməsi barədə elanı, balıq və digər su bioresurslarının ov növləri və balıqçılıq su obyektləri üzrə hər bir növ üzrə ov miqdarı barədə məlumatı internet səhifəsində yerləşdirir. Bu elanda balıq və digər su bioresurslarının ovuna kvota almaq üçün müraciət etmə qaydası, yeri və müddəti göstərilir.
-8.6. Balıq və digər su bioresurslarının ovu üçün kvota (pay) almaq istəyən balıqçılıq subyekti ərizəni və bu Qaydaların 8.7-ci bəndində göstərilən sənədləri kvota barədə elanda göstərilən ünvana poçtla və ya elektron qaydada 30 gün müddətində təqdim edir.
+8.6. Balıq və digər su bioresurslarının ovu üçün kvota (pay) almaq istəyən balıqçılıq subyekti ərizəni kvota barədə elanda göstərilən ünvana şəxsən, poçtla və ya elektron qaydada kvotanın təsdiq edildiyi gündən etibarən növbəti il aprel ayının 1-nə qədər təqdim edir.[^11]
 8.7. Ərizəyə aşağıdakı sənədlər əlavə edilir və siyahısı ərizədə qeyd edilir:
 8.7.1. müraciət edən balıqçılıq subyektinə verilmiş balıqovlama biletinin surəti;
 8.7.2. ov ediləcək yerlər konkret göstərilməklə, sifariş verilən kvotanın (payın) növlər üzrə və ov alətlərinin briqadalar (manqalar) arasında təsdiq edilmiş bölgüsü;
@@ -159,10 +159,11 @@ Q A Y D A L A R I
 8.9.2. ərizəçi tərəfindən balıq və digər su bioresurslarının ovu və mühafizəsi qaydalarının pozulması barədə;
 8.9.3. ərizəçinin iştirak etdiyi balıq təsərrüfatı meliorasiyası, balıq və digər su bioresurslarının mühafizəsi və artırılması tədbirləri barədə.
 8.10. Balıq və digər su bioresurslarının ovu üçün kvotaların verilməsindən imtinanın əsasları aşağıdakılardır:
-8.10.1. ərizənin bu Qaydaların 8.6-cı və 8.7-ci bəndlərinin tələblərinə uyğun olmaması;
+8.10.1. ərizənin bu Qaydaların 8.6-cı bəndinin tələblərinə uyğun olmaması;[^12]
 8.10.2. ərizədə və ona əlavə edilmiş sənədlərdə həqiqətə uyğun olmayan və dürüst olmayan məlumatların olması;
 8.10.3. ərizəçi tərəfindən balıq və digər su bioresurslarının ovu və mühafizəsi qaydalarının pozulması nəticəsində ona tətbiq edilən cərimələrin və vurduğu zərərin əvəzinin ərizə verilən tarixədək ödənilməməsi;
-8.10.4. ərizədə göstərilən balıq və digər su bioresurslarının kvota siyahısında olmaması.
+8.10.4. ərizədə göstərilən balıq və digər su bioresurslarının kvota siyahısında olmaması;
+8.10.5. bu Qaydaların 2.4.13-cü yarımbəndi ilə müəyyən edilmiş hesabatların (balıq və digər su bioresurslarının sənaye ovunu həyata keçirən şəxslərə münasibətdə) təqdim edilməməsi.[^13]
 8.11. Ərizəçilər arasında kvotanın bölünməsi aşağıdakı düstura uyğun həyata keçirilir:
 P = (A:B)х 100
 P – ərizəçinin faizlə ifadə olunan payı;
@@ -190,26 +191,33 @@ Balıq və digər su bioresurslarının sənaye ovunun Şərtləri
 1.2. dəniz ləpədöyənindən Kür çayından əsas qolun (Bala Kür) ayrıldığı ərazilərə kimi, Sabirabad rayonunun Bala Həşimxanlı kəndindən Varvara SES-in bəndinə qədər olan sahədə;
 1.3. Araz çayında su anbarı istisna olmaqla bütün çay boyu;
 1.4. su bəndləri, şlüzlər və körpülərdən 500 metr məsafəyədək ərazilərdə.
-2. Aşağıda göstərilən müddətlərdə və yerlərdə balıq və digər su bioresurslarının sənaye ovuna icazə verilir:
-Balıqçılıq və su obyektləri | Ov alətləri | Ova icazə verilən müddətlər
-1 | 2 | 3
+2. Aşağıda göstərilən müddətlərdə və yerlərdə balıq və digər su bioresurslarının sənaye ovuna icazə verilir:[^14]
+Sıra №-si | Balıqçılıq və su obyektləri | Ov alətləri | Ova icazə verilən müddətlər
+1 | 2 | 3 | 4
 Xəzər dənizində (gölündə)
-Axçalı və siyənək balıqlarının ovu | dayanan diktorbalı torlar və tələ quruluşlu digər ov alətləri | yanvarın 1-dən mayın 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
-Meliorativ kollektorların mənsəbində və məcrasında | bu Qaydalarla müəyyən edilmiş və istifadəsi mümkün olan bütün ov alətləri | il boyu
-Gəmilərlə kilkə ovu | konus tor və nasoslar | yanvarın 1-dən mayın 1-nə kimi və iyunun 1-dən dekabrın 31-nə kimi
-Siyənək və axçalı balıqların ovu | siyənək torları | fevralın 1-dən mayın 1-nə kimi
-Sahil kilkəsinin ovu | dayanan diktorbalı torlar | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 15-dən dekabrın 31-nə kimi
-Kefal və digər axçalı balıqların ovu | cibli kefal torları | yanvarın 1-dən mayın 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
-H.Z.Tağıyev adına qəsəbədən Rusiya Federasiyasının sərhədlərinə qədər olan sahilboyu ərazilərdə siyənək və axçalı balıqların ovu | atılan dəniz diktorbalı toru | martın 1-dən aprelin 15-nə kimi
-Xərçəng və krevet ovu | xərçəngtoplayan | mayın 1-dən noyabrın 1-nə kimi
+1. | Axçalı və siyənək balıqlarının ovu | dayanan nevodlar | yanvar ayının 1-dən may ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+2. | Axçalı və siyənək balıqlarının ovu | axçalı balıq torları | yanvar ayının 1-dən aprel ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+3. | Gəmilərlə kilkə ovu | konus tor, müxtəlif dərinlikli pelagik tral və nasoslar | yanvar ayının 1-dən may ayının 1-nə qədər və iyun ayının 1-dən dekabr ayının 31-nə qədər
+4. | Siyənək və axçalı balıqların ovu | siyənək torları | fevral ayının 1-dən may ayının 1-nə qədər
+5. | Sahil kilkəsinin ovu | dayanan nevodlar | yanvar ayının 1-dən aprel ayının 1-nə qədər və sentyabr ayının 15-dən dekabr ayının 31-nə qədər
+6. | Kefal və digər axçalı balıqların ovu | cibli kefal torları | yanvar ayının 1-dən may ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+7. | H.Z.Tağıyev adına qəsəbədən Rusiya Federasiyasının sərhədlərinə qədər olan sahilboyu ərazilərdə siyənək və axçalı balıqların ovu | atılan nevodlar | mart ayının 1-dən aprel ayının 15-nə qədər
+8. | Xərçəng və krevet ovu | venterlər | iyul ayının 1-dən noyabr ayının 1-nə qədər
 Kür çayında
-Nərə cinsli, axçalı və qızıl balıqların ovu | atılan diktorbalı torlar və üzən çay torları ilə | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
-Kür çayının əlavə sularında axçalı balıqların ovu | üzən çay torları ilə | yanvarın 1-dən martın 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
-Göllərdə
-Candargöl və Sarısu göllər sisteminə daxil olan su obyektlərində axçalı balıqların ovu | göl venterləri və axçalı balıq torları | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
-Su anbarlarında
-Mingəçevir, Şəmkir, Araz, Ağstafa və Varvara su anbarlarında axçalı balıqların ovu | göl venterləri və axçalı balıq torları | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
-Mingəçevir, Araz və Varvara su anbarlarında xərçəng ovu | ixtisaslaşdırılmış ov alətləri | mayın 1-dən noyabrın 1-nə kimi
+9. | Axçalı balıqların ovu | atılan nevodlar və üzən çay torları | yanvar ayının 1-dən aprel ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+10. | Kür çayının əlavə sularında axçalı balıqların ovu | üzən çay torları | yanvar ayının 1-dən mart ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+11. | İlanbalığının ovu | venterlər | yanvar ayının 1-dən mart ayının 1-nə qədər və oktyabr ayının 1-dən dekabr ayının 31-nə qədər
+ | Göllərdə
+12. | Candargöl və Sarısu göllər sisteminə daxil olan su obyektlərində axçalı balıqların ovu | axçalı balıq torları və venterlər | yanvar ayının 1-dən aprel ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+ | Su anbarlarında
+13. | Mingəçevir, Şəmkir, Araz, Yenikənd, Ağstafa və Varvara su anbarlarında axçalı balıqların ovu | axçalı balıq torları və venterlər | yanvar ayının 1-dən aprel ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+14. | Mingəçevir, Araz və Varvara su anbarlarında xərçəng və krevet ovu | venterlər | iyul ayının 1-dən noyabr ayının 1-nə qədər
+ | Meliorativ kollektorlarda
+15. | Axçalı balıqların ovu | dayanan nevodlar, karavalar, venterlər və axçalı balıq torları | yanvar ayının 1-dən may ayının 1-nə qədər və sentyabr ayının 1-dən dekabr ayının 31-nə qədər
+16. | İlanbalığının ovu | venterlər | yanvar ayının 1-dən mart ayının 1-nə qədər və oktyabr ayının 1-dən dekabr ayının 31-nə qədər
+17. | Krevetlərin ovu | venterlər | iyul ayının 1-dən noyabr ayının 1-nə qədər
+ | Digər su obyektlərində
+18. | Göl qurbağasının ovu | domca | may ayının 15-dən iyul ayının 30-na qədər və sentyabr ayının 1-dən noyabr ayının 1-nə qədər
 3. Aşağıdakı ərazilərdə və müddətlərdə balıq və digər su bioresurslarının sənaye balıq ovu qadağandır:
 3.1. Şabran limanını dəniz ilə birləşdirən mənsəbyanı sahədə hər iki tərəfə 1 km, dənizin içərisinə doğru 2 km-lik ərazidə yanvarın 1-dən avqustun 15-nə kimi;
 3.2. Kür çayının qadağan sahəsinin şimal sərhədindən Sabirabad rayonunun Bala Həşimxanlı kəndinə qədər olan sahədə aprelin 1-dən mayın 31-nə kimi;
@@ -237,33 +245,28 @@ Kür qızılbalığı |  | 76
 Adi kilkə | 6
 İrigöz və ançousabənzər kilkə | 7
 5. Vətəgə ölçülərinə çatmamış balıq növlərinin ovuna yol verilən norma həddi:
-5.1. atılan diktorbalı tor və üzən torlarla vətəgə ölçülərinə uyğun gəlməyən axçalı balıqların miqdarı, bir dəfə tor süzüldükdən sonra ümumi ovun 8 faizindən, qurma axçalı balıq torları ilə ov zamanı 15 faizindən, dayanan diktorbalı tor, venter, karava və tələ quruluşu digər ov alətləri ilə ov zamanı 40 faizindən, kilkə diktorbalı torları ilə ov zamanı 50 faizindən çox olmamaqla ovuna yol verilir;
-5.2. gəmilərlə kilkə ovunda ov alətlərinə düşən (konus tor və nasoslar) siyənək və digər axçalı balıqların miqdarının ovun 0,3 faizindən çox olmasına yol verilmir. Dayanan diktorbalı torlarla və gəmilərlə kilkə ovunda vətəgə ölçülərinə uyğun gəlməyən kilkələr ümumi ovun 20 faizindən çox olmamalıdır;
-5.3. ov alətlərinin gözünün yol verilən minimum ölçüləri (millimetrlə);
-5.3.1. Kür çayında:
- | ensiz hissə | enli hissə | ov alətinin uzunluğu
-Üzən torlar
-Yazda | 35 | - | 235 m
-Payızda və qışda | 55 | - | -
-Qızıl balıqların xüsusi ovu üçün torlar | 60 | 117 | -
-Atılan diktorbalı torlar | qazanda | qollarda | qollarda | ov alətinin uzunluğu
-Yayda və yazda | 35 | 50 | 44 | 400,5 m
-Payızda və qışda | 30 | 36 | 40 | 400,5 m
-5.3.2. Dənizdə:
- | ensiz hissə | enli hissə | ov alətinin uzunluğu
-Kefal ovu üçün cibli torlar | 32 | 300 | 351,5 m
- | gözünün ölçüləri | ov alətinin uzunluğu
-Axçalı balıq torları | 40 və 55 | 18-25 m
-Siyənək torları | 24-44 | 18-25 m
- | cibdə və ya köməkçi qollarda | qollarda | qazanda və ya dəhlizdə
-Dayanan diktorbalı torlar (axçalı və siyənək balıqları üçün) | 30 | 33 | 44
-Dayanan diktorbalı torlar (kilkə balıqları üçün) | 6,5x6,5 | 28 | 6,5x6,5
- | qazanda | qollarda
-Venterlər və karavalar | 30 | 40
-Kilkə torları (konus tor və dayanan diktorbalı torlarda) gözünün ölçüləri 6,5x6,5 mm
- | gözünün ölçüləri | ov alətinin uzunluğu
-Daxili su hövzələrində qurma torlar | 40-dan böyük | 18-25 m
-Qeyd. Atılan diktorbalı torların bütün növlərində hər bir köməkçi qolların, yaxud dəhlizin uzunluğu, həmin ov alətlərinin qollarının və ya çəpərinin uzunluğunun üçdə birindən çox olmamalıdır.
+5.1. atılan nevod və üzən torlarla vətəgə ölçülərinə uyğun gəlməyən axçalı balıqların miqdarı, bir dəfə tor süzüldükdən sonra ümumi ovun 8 faizindən, qurma axçalı balıq torları ilə ov zamanı 15 faizindən, dayanan nevod, venter, karava və tələ quruluşu digər ov alətləri ilə ov zamanı 40 faizindən, kilkə nevodları ilə ov zamanı 50 faizindən çox olmamaqla ovuna yol verilir;
+5.2. gəmilərlə kilkə ovunda ov alətlərinə düşən (konus tor və nasoslar) siyənək və digər axçalı balıqların miqdarının ovun 0,3 faizindən çox olmasına yol verilmir. Dayanan nevodlarla və gəmilərlə kilkə ovunda vətəgə ölçülərinə uyğun gəlməyən kilkələr ümumi ovun 20 faizindən çox olmamalıdır;
+5.3. ov alətlərinin gözünün yol verilən minimum ölçüləri (millimetrlə);[^15]
+Ov alətləri[^16] | Maksimum uzunluğu (m) | Tələquruluşlu ov alətlərində istifadə olunan torların gözünün ölçüləri (mm) | Axçalı və siyənək balıqlarının, habelə göl qurbağasının ovunda istifadə edilən ov alətlərinin (torların) gözünün ölçüləri (mm)
+çəpərdə | qazanda və qollarda | enli hissə | ensiz hissə
+1 | 2 | 3 | 4 | 5 | 6 | 7
+Axçalı balıq torları | 25 | - | - | - | - | 30x30 - 60x60
+Siyənək torları | 25 | - | - | - | - | 42x42 - 44x44
+Dayanan nevodlar (axçalı və siyənək balıqlarının ovu üçün) | 1000 | 40x40- 45x45 | 36x36- 44x44 | - | - | -
+Dayanan nevodlar (sahil kilkəsinin ovu üçün) | 1000 | 6,5x6,5 | 6,5x6,5 | - | - | -
+Karavalar | 25 | 40x40- 45x45 | 36x36- 44x44 | - | - | -
+Venterlər (axçalı balıqların ovu üçün) | 25 | 40x40- 45x45 | 32x32- 40x40 | - | - | -
+Venterlər (ilanbalığının ovu üçün) | 1 | - | 6,5x6,5 | - | - | -
+Venterlər (xərçəng ovu üçün) | 5 | 12x12 | 12x12 | - | - | -
+Venterlər (krevet ovu üçün) | 32,5 | 6,5x6,5 | 6,5x6,5 | - | - | -
+Konus tor (gəmilərlə kilkə ovu üçün) | 5 | - | 6,5x6,5 | - | - | -
+Müxtəlif dərinlikli pelagik tral (gəmilərlə kilkə ovu üçün) | 15 | - | 8x8- 10x10 | - | - | -
+Kefal ovu üçün cibli torlar | 350 | - | - | 300x 300 | 40x40- 50x50 | -
+Üzən torlar | 235 | - | - | - | yazda- 35x35, payızda və qışda- 55x55 | -
+Atılan nevodlar | 400,5 | yazda və yayda 50x50, payızda və qışda 40x40 | yazda və yayda- 35x35, payızda və qışda - 30x30 | - | - | -
+Domca (göl qurbağasının ovu üçün) | - | - | - | - | - | 25x25
+Qeyd. Atılan nevodların bütün növlərində hər bir köməkçi qolların, yaxud dəhlizin uzunluğu, həmin ov alətlərinin qollarının və ya çəpərinin uzunluğunun üçdə birindən çox olmamalıdır.
  | “Balıq və digər su bioresursları ovunun Qaydaları”na 2 nömrəli əlavə
 Balıq və digər su bioresurslarının idman və həvəskar ovuna Tələblər
 1. Azərbaycan Respublikasında balıq və digər su bioresurslarının idman və həvəskar ovuna bu Tələblərin 5-ci hissəsində göstərilən sahələr və müddətlər istisna olmaqla, Azərbaycan Respublikasının bütün su obyektlərində balıq və digər su bioresurslarının idman və həvəskar ovuna icazə verilir.
@@ -291,18 +294,12 @@ Qarabel siyənək | 20
 Xramulya | 24
 Xərçəng | 10
 Krevet | 5
-5. Aşağıdakı yerlərdə və müddətlərdə balıq və digər su bioresurslarının idman və həvəskar ovu qadağandır:
- | Qadağanın qüvvədə olduğu müddət intervalı
-Xəzər dənizi
-Şabran limanında | 1 yanvar -15 iyun
-Körpə balıqların buraxılışı zamanı Şirvan Nərəbalıqartırma Zavodunun nohurlarından Baş Şirvan Kollektorunun mənsəbinə kimi sahədə | 1 iyun - 20 iyul
-Kür çayı
-Mingəçevir şəhər körpüsündən Varvara su anbarının sahillərinə kimi 10 km-lik ərazidə | 1 - 30 aprel
-Çay ilə əlaqəsi olan su hövzələrində | 1 may - 30 iyun
-Xəzər dənizinə axan bütün çaylarda | 1 may - 30 iyun
-Krevetlərin kürüləmə müddətində | 1 iyun - 1 iyul
-Şabran limanının Xəzər dənizi ilə birləşdirən kanalın və onun mənsəbindəki hər iki tərəfə 1 km, dənizə doğru 2 km-lik ərazilərdə | 1 yanvar -15 avqust
-Xərçəng ovu | 1 aprel - 31 oktyabr
+5. Aşağıdakı yerlərdə və müddətlərdə balıq və digər su bioresurslarının idman və həvəskar ovu qadağandır:[^17]
+Su obyektləri | Qadağan müddətləri
+Xəzər dənizində (gölündə) və dənizə axan bütün çaylarda | 1 may - 30 iyun
+Şabran limanını Xəzər dənizi ilə birləşdirən kanalın və onun mənsəbindəki hər iki tərəfə 1 km, dənizə doğru 2 km-lik ərazilərdə | 1 yanvar -15 avqust
+Kür və Araz çayları ilə əlaqəsi olan bütün su hövzələrində | 1 may - 30 iyun
+Kür çayında Mingəçevir şəhər körpüsündən Varvara su anbarının sahillərinə qədər 10 km-lik ərazidə | 1 - 30 aprel
  | “Balıq və digər su bioresursları ovunun Qaydaları”na 3 nömrəli əlavə
 Balıqçılıq obyektlərinə aid edilmiş qiymətli balıq və digər su bioresurslarının Siyahısı
 Sıra №-si | Növün adı
@@ -438,7 +435,7 @@ Araz çayı üzrə
 _____________ su anbarı üzrə
 Hər bir balıqçılıq su obyektinin adı qeyd edilməklə
  | “Balıq və digər su bioresursları ovunun Qaydaları”na 7 nömrəli əlavə
-Kvota ayrılması barədə ərizə forması Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin _____________________________________________________________________________ (Nazirliyin müvafiq orqanının adı) _____________________________________________________________________________ (hüquqi şəxsin və fərdi sahibkarın _____________________________________________________________________________ adı, soyadı) Ə R İ Z Ə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti tərəfindən 20__ il üçün ayrılmış balıq və digər su bioresurslarının ovu üçün müəyyən edilmiş ümumi kvota daxilində aşağıda adları göstərilən növlərin müvafiq balıqçılıq su obyektlərində ovu üçün pay ayırmağınızı xahiş edirəm. [^4] Ərizəçi barədə məlumatlar: 1. Soyadı, adı və atasının adı (hüquqi şəxslər üçün tam adı): ____________________________________________________________________________________. 2. Qısaldılmış adı (əgər vardırsa): ______________________________________________________. 3. Hüquqi ünvanı : ___________________________________________________________________. Poçt ünvanı : ________________________________________________________________________. Telefon: ____________________________________________________________________________. Faks: _______________________________________________________________________________. E-mail: _____________________________________________________________________________. 4. Faktiki ünvan: _____________________________________________________________________. Poçt ünvanı: ________________________________________________________________________. Telefon: ____________________________________________________________________________. Faks: _____________________________________________________________________________. E-mail: ____________________________________________________________________________. 5. VOEN: ___________________________________________________________________________. 6. Bank rekvizitləri: _________________________________________________________________ ____________________________________________________________________________________. 7. Balıq və digər su bioresurslarının ovu üçün istifadə ediləcək gəmi (qayıq) tipləri: ____________________________________________________________________________________ ____________________________________________________________________________________ ____________________________________________________________________________________ ____________________________________________________________________________________ 8. Payın ayrılması barədə xahiş edilən balıq və digər su bioresurslarının miqdarı: / Sıra №-si Balıq və digər su bioresurslarının növləri Ovun həyata keçiriləcək balıqçılıq su obyekti və sahəsi Ov aləti, növü və sayı Miqdarı (tonla) / / / Cəmi: Ərizədə göstərilən məlumatların və əlavə edilmiş sənədlərdəki məlumatların tamlığını və dürüstlüyünü təsdiq edirəm. Qoşma: _____ vərəqədə. Əlavə edilən sənədlərin siyahısı Rəhbər _________________________ _______________________ (soyadı, adı və atasının adı) (imza) Ərizənin verildiyi tarix “__” ___________ 20__ il
+Kvota ayrılması barədə ərizə forması Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin _____________________________________________________________________________ (Nazirliyin müvafiq orqanının adı) _____________________________________________________________________________ (hüquqi şəxsin və fərdi sahibkarın _____________________________________________________________________________ adı, soyadı) Ə R İ Z Ə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti tərəfindən 20__ il üçün ayrılmış balıq və digər su bioresurslarının ovu üçün müəyyən edilmiş ümumi kvota daxilində aşağıda adları göstərilən növlərin müvafiq balıqçılıq su obyektlərində ovu üçün pay ayırmağınızı xahiş edirəm. [^18] Ərizəçi barədə məlumatlar: 1. Soyadı, adı və atasının adı (hüquqi şəxslər üçün tam adı): ____________________________________________________________________________________. 2. Qısaldılmış adı (əgər vardırsa): ______________________________________________________. 3. Hüquqi ünvanı : ___________________________________________________________________. Poçt ünvanı : ________________________________________________________________________. Telefon: ____________________________________________________________________________. Faks: _______________________________________________________________________________. E-mail: _____________________________________________________________________________. 4. Faktiki ünvan: _____________________________________________________________________. Poçt ünvanı: ________________________________________________________________________. Telefon: ____________________________________________________________________________. Faks: _____________________________________________________________________________. E-mail: ____________________________________________________________________________. 5. VOEN: ___________________________________________________________________________. 6. Bank rekvizitləri: _________________________________________________________________ ____________________________________________________________________________________. 7. Balıq və digər su bioresurslarının ovu üçün istifadə ediləcək gəmi (qayıq) tipləri: ____________________________________________________________________________________ ____________________________________________________________________________________ ____________________________________________________________________________________ ____________________________________________________________________________________ 8. Payın ayrılması barədə xahiş edilən balıq və digər su bioresurslarının miqdarı: / Sıra №-si Balıq və digər su bioresurslarının növləri Ovun həyata keçiriləcək balıqçılıq su obyekti və sahəsi Ov aləti, növü və sayı Miqdarı (tonla) / / / Cəmi: Ərizədə göstərilən məlumatların və əlavə edilmiş sənədlərdəki məlumatların tamlığını və dürüstlüyünü təsdiq edirəm. Qoşma: _____ vərəqədə. Əlavə edilən sənədlərin siyahısı Rəhbər _________________________ _______________________ (soyadı, adı və atasının adı) (imza) Ərizənin verildiyi tarix “__” ___________ 20__ il
  | “Balıq və digər su bioresursları ovunun Qaydaları”na 8 nömrəli əlavə
 BALIQOVLAMA BİLETİ
 Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi _______________________________________________ (Nazirliyin müvafiq orqanının adı) “____” __________________ 20__ il tarixli __ nömrəli balıqovlama biletinin kötüyü 1. Balıqovlama bileti verilib___________________________________________________ (hüquqi şəxslər üçün adı və hüquqi ünvanı, fiziki şəxslər üçün __________________________________________________________________________ soyadı, adı, atasının adı, şəxsiyyətini təsdiq edən sənəd haqqında məlumatlar və yaşayış yeri) 2. Briqada (manqa) üzvləri: ________________________________________________ __________________________________________________________________________ 3. Su obyektinin adı (sahə): ________________________________________________ _________________________________________________________________________ 4. Vətəgə obyektinin növü və limit: _________________________________________ _________________________________________________________________________ 5. Ov alətlərinin növü, miqdarı və istifadə müddətləri: _________________________ _________________________________________________________________________ 6. Ov gəmisinin tipi, adı və göyərtə nömrəsi: _________________________________ 7. Biletin qüvvədə olduğu müddət: __________________________________________ 8. Balıq ovunun şərtləri:___________________________________________________ _________________________________________________________________________ 9. Direktor _______________________________________________________________ (soyadı, adı və atasının adı ) M.Y. ____________________________ (imza) 10. Biletin hüquqi qüvvəsi “____”_____________201____-ci il tarixinədək uzadılır. M.Y. ___________________________ (imza) | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi _____________________________________________ (Nazirliyin müvafiq orqanının adı) “____” __________________ 20__ il tarixli __ nömrəli balıqovlama bileti 1. Balıqovlama bileti verilib____________________________________________________ (hüquqi şəxslər üçün adı və hüquqi ünvanı, fiziki şəxslər üçün ____________________________________________________________________________ soyadı, adı, atasının adı, şəxsiyyətini təsdiq edən sənəd haqqında məlumatlar və yaşayış yeri) 2. Briqada (manqa) üzvləri: ___________________________________________________ ___________________________________________________________________________ 3. Su obyektinin adı (sahə): ___________________________________________________ ___________________________________________________________________________ 4. Vətəgə obyektinin növü və limit: ___________________________________________ ___________________________________________________________________________ 5. Ov alətlərinin növü, miqdarı və istifadə müddətləri: __________________________ ____________________________________________________________________________ 6. Ov gəmisinin tipi, adı və göyərtə nömrəsi: ___________________________________ 7. Biletin qüvvədə olduğu müddət: ______________________________________________ 8. Balıq ovunun şərtləri:________________________________________________________ _____________________________________________________________________________ 9. Direktor ___________________________________________________________________ (soyadı, adı və atasının adı ) M.Y. ____________________________ (imza) 10. Biletin hüquqi qüvvəsi “____”_____________201____-ci il tarixinədək uzadılır. M.Y. ___________________________ (imza)
@@ -452,10 +449,89 @@ Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi ______
 Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi _____________________________________ (Nazirliyin müvafiq orqanının adı) Ovlanmış balıq və digər su bioresurslarının mənşəyi haqqında QAİMƏ Seriya AB №000001 “___” _______________ 20____ il saat:_______ Balıqçı ____________________________________________________________________________ (soyadı, adı və atasının adı, VÖEN) ____________________________________________________________________________________ (ünvanı, telefon nömrəsi, şəxsiyyət vəsiqəsinin seriya və nömrəsi) Balıqovlama bileti №_____________ “_____” ___________________________ 20______ il Vətəgə jurnalı №_____________________ Ov yeri ___________________________________ Ov tarixi ____________ Su obyektini adı ________________________________________ Balıq və digər su bioresurslarının sahilə çıxarıldığı yer ____________________ Ovlanmış balıq və digər su bioresursları: / Sıra №-si Növü Çəkisi (kq) Miqdarı (ədəd) Ölçüsü (sm) / 1. / 2. / 3. / 4. / 5. Vəzifəli şəxs ________________________________________________________________ (vəzifəsi, soyadı, adı və atasının adı, imza) M.Y. Qeydlər: 1. Qaimə tərtib edildikdən 24 (iyirmi dörd) saat ərzində qüvvədədir. 2. Qaimənin əsli satılan balıq və digər su bioresurslarını satış yerinə aparan şəxsdə olmalıdır. 3. Qaimənin bir nüsxəsi balıq və digər su bioresurslarını qeydə alan vəzifəli şəxsdə qalır.
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 7 iyun 2019-cu il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2019-cu il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №6, maddə 1148)
-2. 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 may 2022-ci il, № 105)
+2. 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 may 2022-ci il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 552)
+3. 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 5 avqust 2022-ci il, “Xalq” qəzeti, 7 avqust 2022-ci il, № 166, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 972)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
-[^1]: 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 5.5-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
-[^2]: 7 iyun 2019-cu il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 7.1-ci bəndində “Azərbaycan Elmi-Tədqiqat Balıqçılıq Təsərrüfatı İnstitutu” sözləri “Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidməti” sözləri ilə əvəz edilmişdir.
-[^3]: 7 iyun 2019-cu il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 7.5.1-ci və 7.6.1-ci yarımbəndlərində “Azərbaycan Elmi-Tədqiqat Balıqçılıq Təsərrüfatı İnstitutunun” sözləri “Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidmətinin” sözləri ilə əvəz edilmişdir.
-[^4]: 7 iyun 2019-cu il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 7 nömrəli əlavə - “Kvota ayrılması barədə ərizə forması”nda “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Su Hövzələrində Bioloji Resursların Artırılması və Mühafizəsi Departamenti” sözləri “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti” sözləri ilə əvəz edilmişdir.
+[^1]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nda mətn üzrə ismin müvafiq hallarında “diktorbalı tor” və “diktorbalı torlar” sözləri ismin müvafiq hallarında “nevod” sözü ilə əvəz edilmişdir.
+[^2]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nda 5.1-ci bənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    5.1. Balıq və digər su bioresurslarının ovu məqsədi ilə hüquqi və fiziki şəxslər balıqovlama biletini almaq üçün Nazirliyə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.1-ci maddəsinə uyğun olaraq aşağıdakılar göstərilməklə ərizə təqdim etməlidirlər:
+    5.1.1. balıq və digər su bioresurslarının sənaye üsulu ilə ovu nəzərdə tutulan su obyektinin adı, su bioresurslarının növləri, ov limitinin (növlər üzrə çəkisi) miqdarı, ovlama üsulu (ov alətlərinin növü və sayı);
+    5.1.2. ovda iştirak edəcək balıqçıların soyadları, adları və atalarının adları.
+[^3]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 5.2-ci bəndinə “sənədlər” sözündən sonra “(Nazirlik həmin sənədlər barədə məlumatları bu Qaydaların 5.2-1-ci bəndində göstərilən qaydada əldə edə bilmədikdə)” sözləri əlavə edilmişdir.
+[^4]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 5.2.5-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 5.2.6-cı yarımbənd əlavə edilmişdir.
+[^5]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”na yeni məzmunda 5.2-1-ci bənd əlavə edilmişdir.
+[^6]: 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 5.5-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^7]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 5.7-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    5.7. Balıqovlama biletlərinin uçotu qaytanlanmış “Balıqovlama biletləri” kitabında aparılır.
+[^8]: 7 iyun 2019-cu il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 7.1-ci bəndində “Azərbaycan Elmi-Tədqiqat Balıqçılıq Təsərrüfatı İnstitutu” sözləri “Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidməti” sözləri ilə əvəz edilmişdir.
+[^9]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 7.4-cü və 8.7-ci bəndləri ləğv edilmişdir.
+[^10]: 7 iyun 2019-cu il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 7.5.1-ci və 7.6.1-ci yarımbəndlərində “Azərbaycan Elmi-Tədqiqat Balıqçılıq Təsərrüfatı İnstitutunun” sözləri “Nazirlik yanında Bioloji Müxtəlifliyin Qorunması Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^11]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 8.6-cı bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    8.6. Balıq və digər su bioresurslarının ovu üçün kvota (pay) almaq istəyən balıqçılıq subyekti ərizəni və bu Qaydaların 8.7-ci bəndində göstərilən sənədləri kvota barədə elanda göstərilən ünvana poçtla və ya elektron qaydada 30 gün müddətində təqdim edir.
+[^12]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 8.10.1-ci yarımbəndində “və 8.7-ci bəndlərinin” sözləri “bəndinin” sözü ilə əvəz edilmişdir.
+[^13]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 8.10.4-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 8.10.5-ci yarımbənd əlavə edilmişdir.
+[^14]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresurslarının sənaye ovunun Şərtləri” üzrə 2-ci hissənin cədvəli yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Balıqçılıq və su obyektləri | Ov alətləri | Ova icazə verilən müddətlər
+    1 | 2 | 3
+    Xəzər dənizində (gölündə)
+    Axçalı və siyənək balıqlarının ovu | dayanan diktorbalı torlar və tələ quruluşlu digər ov alətləri | yanvarın 1-dən mayın 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
+    Meliorativ kollektorların mənsəbində və məcrasında | bu Qaydalarla müəyyən edilmiş və istifadəsi mümkün olan bütün ov alətləri | il boyu
+    Gəmilərlə kilkə ovu | konus tor və nasoslar | yanvarın 1-dən mayın 1-nə kimi və iyunun 1-dən dekabrın 31-nə kimi
+    Siyənək və axçalı balıqların ovu | siyənək torları | fevralın 1-dən mayın 1-nə kimi
+    Sahil kilkəsinin ovu | dayanan diktorbalı torlar | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 15-dən dekabrın 31-nə kimi
+    Kefal və digər axçalı balıqların ovu | cibli kefal torları | yanvarın 1-dən mayın 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
+    H.Z.Tağıyev adına qəsəbədən Rusiya Federasiyasının sərhədlərinə qədər olan sahilboyu ərazilərdə siyənək və axçalı balıqların ovu | atılan dəniz diktorbalı toru | martın 1-dən aprelin 15-nə kimi
+    Xərçəng və krevet ovu | xərçəngtoplayan | mayın 1-dən noyabrın 1-nə kimi
+    Kür çayında
+    Nərə cinsli, axçalı və qızıl balıqların ovu | atılan diktorbalı torlar və üzən çay torları ilə | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
+    Kür çayının əlavə sularında axçalı balıqların ovu | üzən çay torları ilə | yanvarın 1-dən martın 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
+    Göllərdə
+    Candargöl və Sarısu göllər sisteminə daxil olan su obyektlərində axçalı balıqların ovu | göl venterləri və axçalı balıq torları | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
+    Su anbarlarında
+    Mingəçevir, Şəmkir, Araz, Ağstafa və Varvara su anbarlarında axçalı balıqların ovu | göl venterləri və axçalı balıq torları | yanvarın 1-dən aprelin 1-nə kimi və sentyabrın 1-dən dekabrın 31-nə kimi
+    Mingəçevir, Araz və Varvara su anbarlarında xərçəng ovu | ixtisaslaşdırılmış ov alətləri | mayın 1-dən noyabrın 1-nə kimi
+[^15]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresurslarının sənaye ovunun Şərtləri” üzrə 5.3-cü bənddən “gözünün yol verilən minimum” sözləri çıxarılmışdır.
+[^16]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresurslarının sənaye ovunun Şərtləri” üzrə 5.3.1-ci və 5.3.2-ci yarımbəndlər yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    5.3.1. Kür çayında:
+     | ensiz hissə | enli hissə | ov alətinin uzunluğu
+    Üzən torlar
+    Yazda | 35 | - | 235 m
+    Payızda və qışda | 55 | - | -
+    Qızıl balıqların xüsusi ovu üçün torlar | 60 | 117 | -
+    Atılan diktorbalı torlar | qazanda | qollarda | qollarda | ov alətinin uzunluğu
+    Yayda və yazda | 35 | 50 | 44 | 400,5 m
+    Payızda və qışda | 30 | 36 | 40 | 400,5 m
+    5.3.2. Dənizdə:
+     | ensiz hissə | enli hissə | ov alətinin uzunluğu
+    Kefal ovu üçün cibli torlar | 32 | 300 | 351,5 m
+     | gözünün ölçüləri | ov alətinin uzunluğu
+    Axçalı balıq torları | 40 və 55 | 18-25 m
+    Siyənək torları | 24-44 | 18-25 m
+     | cibdə və ya köməkçi qollarda | qollarda | qazanda və ya dəhlizdə
+    Dayanan diktorbalı torlar (axçalı və siyənək balıqları üçün) | 30 | 33 | 44
+    Dayanan diktorbalı torlar (kilkə balıqları üçün) | 6,5x6,5 | 28 | 6,5x6,5
+     | qazanda | qollarda
+    Venterlər və karavalar | 30 | 40
+    Kilkə torları (konus tor və dayanan diktorbalı torlarda) gözünün ölçüləri 6,5x6,5 mm
+     | gözünün ölçüləri | ov alətinin uzunluğu
+    Daxili su hövzələrində qurma torlar | 40-dan böyük | 18-25 m
+[^17]: 5 avqust 2022-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresurslarının idman və həvəskar ovuna Tələblər”in 5-ci hissəsinin cədvəli yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+     | Qadağanın qüvvədə olduğu müddət intervalı
+    Xəzər dənizi
+    Şabran limanında | 1 yanvar -15 iyun
+    Körpə balıqların buraxılışı zamanı Şirvan Nərəbalıqartırma Zavodunun nohurlarından Baş Şirvan Kollektorunun mənsəbinə kimi sahədə | 1 iyun - 20 iyul
+    Kür çayı
+    Mingəçevir şəhər körpüsündən Varvara su anbarının sahillərinə kimi 10 km-lik ərazidə | 1 - 30 aprel
+    Çay ilə əlaqəsi olan su hövzələrində | 1 may - 30 iyun
+    Xəzər dənizinə axan bütün çaylarda | 1 may - 30 iyun
+    Krevetlərin kürüləmə müddətində | 1 iyun - 1 iyul
+    Şabran limanının Xəzər dənizi ilə birləşdirən kanalın və onun mənsəbindəki hər iki tərəfə 1 km, dənizə doğru 2 km-lik ərazilərdə | 1 yanvar -15 avqust
+    Xərçəng ovu | 1 aprel - 31 oktyabr
+[^18]: 7 iyun 2019-cu il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Balıq və digər su bioresursları ovunun Qaydaları”nın 7 nömrəli əlavə - “Kvota ayrılması barədə ərizə forması”nda “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Su Hövzələrində Bioloji Resursların Artırılması və Mühafizəsi Departamenti” sözləri “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti” sözləri ilə əvəz edilmişdir.
