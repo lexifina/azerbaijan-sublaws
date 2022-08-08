@@ -5,11 +5,11 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. "Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşmüş hesab edilən bəzi qərarlarının Siyahısı" təsdiq edilsin (əlavə olunur).
 3. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
-Bakı şəhəri, 1 aprel 2002-ci il № 55
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2002-ci il 1 aprel tarixli, 55 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikası Nazirlər Kabinetinin
-dəyişikliklər edilən bəzi qərarlarının SİYAHISI
+Bakı şəhəri, 1 aprel 2002-ci il
+№ 55
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 1 aprel tarixli, 55 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikası Nazirlər Kabinetinin dəyişikliklər edilən bəzi qərarlarının
+SİYAHISI
 1. “Avtomobil nəqliyyatı müəssisələrinin, sürücülərlə komplektləşdirilməsi sahəsində əlavə tədbirlər haqqında” Azərbaycan SSR Nazirlər Sovetinin 1969-cu il 24 iyun tarixli, 291 nömrəli qərarının 3-cü bəndi çıxarılsın.
 2. "Böyük Vətən müharibəsi iştirakçılarının maddi-məişət şəraitlərinin daha da yaxşılaşdırılması tədbirləri haqqında" Azərbaycan KP MK və Azərbaycan SSR Nazirlər Sovetinin 1978-ci il 12 dekabr tarixli, 433 nömrəli qərarının 1-ci bölməsinin birinci bəndinin a) yarımbəndi çıxarılsın.
 3. "Hərbi qulluqçular, hərbi vəzifəlilər, hərbi qulluqdan istefaya buraxılmış şəxslər və onların ailələri üçün güzəştlərə dair Əsasnamənin təsdiq edilməsi barəsində" SSRİ Nazirlər Sovetinin 1981-ci il 17 fevral tarixli, 193 nömrəli qərarı haqqında" Azərbaycan SSR Nazirlər Sovetinin 1981-ci il 6 mart tarixli, 115 nömrəli qərarı ilə qəbul edilmiş "SSRİ Nazirlər Sovetinin 1981-ci il 17 fevral tarixli, 193 nömrəli qərarı ilə təsdiq edilmiş "Hərbi qulluqçular, hərbi vəzifəlilər, hərbi qulluqdan istefaya buraxılmış şəxslər və onların ailələri üçün güzəştlərə dair Əsasnamə"nin 24, 25, 26, 31, 32, 33-cü bəndləri, 34-cü bəndinin üçüncü abzası, 36, 53, 56, 58-62-ci bəndləri çıxarılsın.
@@ -34,12 +34,11 @@ dəyişikliklər edilən bəzi qərarlarının SİYAHISI
 22. "Azərbaycan Respublikası hökumətinin qərarlarına əlavə və dəyişikliklər edilməsi və bəzi qərarlarının qüvvəsini itirmiş hesab edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 19 fevral tarixli, 70 nömrəli qərarının 3-cü bəndinin altıncı və yeddinci abzasları çıxarılsın.
 23. "Veteranlar haqqında" Azərbaycan Respublikası Qanununu icra edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 16 fevral tarixli, 32 nömrəli qərarının 3-cü bəndi, 4-cü bəndinin ikinci abzası, 5 və 7-ci bəndləri çıxarılsın.
 24. "Azərbaycan Respublikasında peşə təhsili sisteminin təkmilləşdirilməsi tədbirləri haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 23 avqust tarixli, 116 nömrəli qərarının 7-ci bəndində "Əmək və Əhalinin məşğulluğuna Kömək Fondu" sözləri "Dövlət Sosial Müdafiə Fonduna" sözləri "Dövlət Sosial Müdafiə Fonduna" sözləri ilə əvəz edilsin.
-25. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 5 may tarixli, 106 nömrəli qərarı ilə təsdiq edilmiş "Dövlət reabilitasiya müəssisəsi haqqında nümunəvi Əsasnamə"nin 7.4-cü bəndinin 2-ci abzasında "Əlillərin Sosial Müdafiəsi Fondundan" sözləri "Dövlət Sosial Müdafiə Fondundan" sözləri ilə əvəz edilsin.
+25. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 5 may tarixli, 106 nömrəli qərarı ilə təsdiq edilmiş "Dövlət reabilitasiya müəssisəsi haqqında nümunəvi Əsasnamə"nin 7.4-cü bəndinin 2-ci abzasında "Əlillərin Sosial Müdafiəsi Fondundan" sözləri "Dövlət Sosial Müdafiə Fondundan" sözləri ilə əvəz edilsin. [^1]
 26. "İşsizlik müavinətinin minimum məbləğinin təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 30 oktyabr tarixli, 173 nömrəli qərarının 2-ci bəndi çıxarılsın.
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2002-ci il 1 aprel tarixli, 55 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikası Nazirlər Kabinetinin
-qüvvədən düşmüş hesab edilən bəzi qərarlarının SİYAHISI
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 1 aprel tarixli, 55 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşmüş hesab edilən bəzi qərarlarının
+SİYAHISI
 1. "Əlil-korlara nəqliyyatdan istifadə etdikdə əlavə güzəştlər verilməsi haqqında" Azərbaycan SSR Nazirlər Sovetinin 1968-ci il 21 fevral tarixli, 82 nömrəli qərarı;
 2. "Müttəfiq, muxtar respublika Ali Sovetləri və yerli Zəhmətkeş Deputatları Sovetləri deputatlarının dəmiryol, avtomobil nəqliyyatından və nəqliyyatın başqa növlərindən pulsuz istifadə etməsi qaydası və şərtləri haqqında, bununla əlaqədar xərclərin nəqliyyat təşkilatlarına ödənilməsi qaydası barədə" Azərbaycan SSR Nazirlər Sovetinin 1973-cü il 6 fevral tarixli, 53 nömrəli qərarı;
 3. "Fərdi pensiyaçılar üçün pensiyaların maksimum miqdarı və əlavə güzəştlər haqqında" Azərbaycan SSR Nazirlər Sovetinin 1977-ci il 15 sentyabr tarixli, 339 nömrəli qərarı;
@@ -56,3 +55,8 @@ qüvvədən düşmüş hesab edilən bəzi qərarlarının SİYAHISI
 14. "Təhsil haqqının ödənilməsindən azad edilmə haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 10 mart tarixli, 17 nömrəli qərarına əlavələr və dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 18 avqust tarixli, 171 nömrəli qərarı;
 15. "Təhsil haqqının ödənilməsindən azad edilmə haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 10 mart tarixli, 17 nömrəli qərarına əlavələr edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 1 aprel tarixli, 58 nömrəli qərarı;
 16. "Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlərin tətbiqi qaydalarının" təsdiq olunması haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 15 yanvar tarixli, 10 nömrəli qərarında dəyişikliklər edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 29 iyun tarixli, 111 nömrəli qərarı.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 avqust 2022-ci il tarixli 287 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 8 avqust 2022-ci il, “Xalq” qəzeti, 10 avqust 2022-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 976)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 avqust 2022-ci il tarixli 287 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 25-ci bənd ləğv edilmişdir.
