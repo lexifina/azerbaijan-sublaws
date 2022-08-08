@@ -24,32 +24,39 @@ Hərbi-həkim komissiyası sədrinin müavini | mərkəzi hərbi-həkim komissiy
 Həkim-mütəxəssis | mərkəzi hərbi-həkim komissiyasının həkimi
 Zabit, qoşun xidməti zabiti, şöbənin zabiti | şöbənin zabiti, tibb şöbəsinin zabiti
 Yavər, rabitə qovşağının aparatxana rəisi, toplanış məntəqəsinin böyüyü | baş məsul icraçı
-3. Azərbaycan Respublikasının Hərbi Komissarlıqları (Naxçıvan Muxtar Respublikası istisna olmaqla) | 3. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti (Naxçıvan Muxtar Respublikası istisna olmaqla)
-3.1. Birinci dərəcəli hərbi komissarlıqlar | 3.1. Xidmətin yerli idarələri
+3. Azərbaycan Respublikasının hərbi komissarlıqları (Naxçıvan Muxtar Respublikası istisna olmaqla)[^2] | 3. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti (Naxçıvan Muxtar Respublikası istisna olmaqla)
+3.1. Birinci dərəcəli şəhər hərbi komissarlıqları | 3.1. Xidmətin yerli baş idarələri
+Hərbi komissar | baş idarə rəisi
+Bölmə rəisi — hərbi komissarın müavini | baş idarə rəisinin müavini - şöbə rəisi
+Bölmə rəisi | şöbə rəisi
+Bölmə rəisinin baş köməkçisi | şöbənin baş zabiti
+Bölmə rəisinin köməkçisi, təlimatçı | şöbənin zabiti
+Məsul icraçı, kargüzar, operator | baş məsul icraçı
+3.2. Birinci dərəcəli hərbi komissarlıqlar | 3.2. Xidmətin yerli idarələri
 Hərbi komissar | idarə rəisi
 Bölmə rəisi — hərbi komissarın müavini | idarə rəisinin müavini - şöbə rəisi
 Bölmə rəisi | şöbə rəisi
 Bölmə rəisinin baş köməkçisi | şöbənin baş zabiti
 Bölmə rəisinin köməkçisi, təlimatçı | şöbənin zabiti
 Məsul icraçı, kargüzar, operator | baş məsul icraçı
-3.2. İkinci dərəcəli hərbi komissarlıqlar | 3.2. Xidmətin yerli şöbələri
+3.3. İkinci dərəcəli hərbi komissarlıqlar | 3.3. Xidmətin yerli şöbələri
 Hərbi komissar | şöbə rəisi
 Bölmə rəisi-hərbi komissarın müavini | şöbə rəisinin müavini - bölmə rəisi
 Bölmə rəisi | bölmə rəisi
 Bölmə rəisinin baş köməkçisi | şöbənin zabiti
 Bölmə rəisinin köməkçisi, təlimatçı | bölmənin zabiti
 Məsul icraçı, kargüzar, operator | baş məsul icraçı
-3.3. Üçüncü dərəcəli hərbi komissarlıqlar | 3.3. Xidmətin yerli şöbələri
+3.4. Üçüncü dərəcəli hərbi komissarlıqlar | 3.4. Xidmətin yerli şöbələri
 Hərbi komissar | şöbə rəisi
 Bölmə rəisi — hərbi komissarın müavini | şöbə rəisinin müavini — bölmə rəisi
 Bölmə rəisi | bölmə rəisi
 Məsul icraçı, kargüzar, operator | baş məsul icraçı
-3.4. Dördüncü dərəcəli hərbi komissarlıqlar | 3.4. Xidmətin yerli şöbələri
+3.5. Dördüncü dərəcəli hərbi komissarlıqlar | 3.5. Xidmətin yerli şöbələri
 Hərbi komissar | şöbə rəisi
 Bölmə rəisi — hərbi komissarın müavini | şöbə rəisinin müavini — bölmə rəisi
 Bölmə rəisi | bölmə rəisi
 Məsul icraçı, kargüzar, operator | baş məsul icraçı
-3.5. Beşinci dərəcəli hərbi komissarlıqlar | 3.5. Xidmətin yerli bölmələri
+3.6. Beşinci dərəcəli hərbi komissarlıqlar | 3.6. Xidmətin yerli bölmələri
 Hərbi komissar | bölmə rəisi
 Hərbi komissarın müavini | bölmə rəisinin müavini
 Hərbi komissarın köməkçisi, təlimatçı | bölmənin zabiti
@@ -87,6 +94,39 @@ Hərbi komissarın köməkçisi, təlimatçı, zabit | bölmənin zabiti
 Məsul icraçı, kargüzar, operator | baş məsul icraçı
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 dekabr 2013-cü il tarixli 365 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 12, maddə 1651)
+2. 5 avqust 2022-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 8 avqust 2022-ci il, “Xalq” qəzeti, 10 avqust 2022-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 974)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 dekabr 2013-cü il tarixli 365 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanununa əsasən pensiya təyin edilməsi üçün hərbi qulluqçunun və ya vəfat etmiş hərbi qulluqçunun ailə üzvlərinin müraciət etdiyi vaxt təminat xərcliyinin hesablandığı hərbi xidmət vəzifəsi mövcud olmadıqda hərbi qulluqçuların vəzifələrinin mövcud hərbi xidmət vəzifələrinə uyğunlaşdırılması Siyahısı”na yeni məzmunda 2 — 4-cü hissələr əlavə edilmişdir.
+[^2]: 5 avqust 2022-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanununa əsasən pensiya təyin edilməsi üçün hərbi qulluqçunun və ya vəfat etmiş hərbi qulluqçunun ailə üzvlərinin müraciət etdiyi vaxt təminat xərcliyinin hesablandığı hərbi xidmət vəzifəsi mövcud olmadıqda hərbi qulluqçuların vəzifələrinin mövcud hərbi xidmət vəzifələrinə uyğunlaşdırılması Siyahısı”nın 3-cü hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3. Azərbaycan Respublikasının Hərbi Komissarlıqları (Naxçıvan Muxtar Respublikası istisna olmaqla) | 3. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti (Naxçıvan Muxtar Respublikası istisna olmaqla)
+    3.1. Birinci dərəcəli hərbi komissarlıqlar | 3.1. Xidmətin yerli idarələri
+    Hərbi komissar | idarə rəisi
+    Bölmə rəisi — hərbi komissarın müavini | idarə rəisinin müavini - şöbə rəisi
+    Bölmə rəisi | şöbə rəisi
+    Bölmə rəisinin baş köməkçisi | şöbənin baş zabiti
+    Bölmə rəisinin köməkçisi, təlimatçı | şöbənin zabiti
+    Məsul icraçı, kargüzar, operator | baş məsul icraçı
+    3.2. İkinci dərəcəli hərbi komissarlıqlar | 3.2. Xidmətin yerli şöbələri
+    Hərbi komissar | şöbə rəisi
+    Bölmə rəisi-hərbi komissarın müavini | şöbə rəisinin müavini - bölmə rəisi
+    Bölmə rəisi | bölmə rəisi
+    Bölmə rəisinin baş köməkçisi | şöbənin zabiti
+    Bölmə rəisinin köməkçisi, təlimatçı | bölmənin zabiti
+    Məsul icraçı, kargüzar, operator | baş məsul icraçı
+    3.3. Üçüncü dərəcəli hərbi komissarlıqlar | 3.3. Xidmətin yerli şöbələri
+    Hərbi komissar | şöbə rəisi
+    Bölmə rəisi — hərbi komissarın müavini | şöbə rəisinin müavini — bölmə rəisi
+    Bölmə rəisi | bölmə rəisi
+    Məsul icraçı, kargüzar, operator | baş məsul icraçı
+    3.4. Dördüncü dərəcəli hərbi komissarlıqlar | 3.4. Xidmətin yerli şöbələri
+    Hərbi komissar | şöbə rəisi
+    Bölmə rəisi — hərbi komissarın müavini | şöbə rəisinin müavini — bölmə rəisi
+    Bölmə rəisi | bölmə rəisi
+    Məsul icraçı, kargüzar, operator | baş məsul icraçı
+    3.5. Beşinci dərəcəli hərbi komissarlıqlar | 3.5. Xidmətin yerli bölmələri
+    Hərbi komissar | bölmə rəisi
+    Hərbi komissarın müavini | bölmə rəisinin müavini
+    Hərbi komissarın köməkçisi, təlimatçı | bölmənin zabiti
+    Məsul icraçı, kargüzar, operator | baş məsul icraçı
