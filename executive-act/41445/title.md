@@ -111,7 +111,7 @@ T Ə L İ M A T
 9.1. Aşağıda göstərilən şəxslər sorğuları imzalamaq hüququna malikdirlər:
 9.1.1. Azərbaycan Respublikası DİN-in Baş İdarə, idarə (şöbə) rəisləri, onların müavinləri, əməliyyat xidmətlərinin, kadr aparatlarının şöbə (bölmə) rəisləri, şəhər, rayon, nəqliyyatda polis orqanlarının rəisləri, onların müavinləri, istintaq və təhqiqat orqanlarının rəisləri, onların müavinləri, şöbə (bölmə) rəisləri, təhqiqatçılar və müstəntiqlər;
 9.1.2. Azərbaycan Respublikası Ədliyyə Nazirliyinin İstintaq idarəsinin rəisi və rəis müavini, İcra Baş İdarəsinin rəisi və rəis müavinləri, Probasiya xidmətinin rəisi və rəis müavini, yerli icra və probasiya qurumlarının rəisləri, Penitensiar xidmətin qeydiyyat şöbəsinin, əməliyyat və kadr aparatlarının, istintaq təcridxanalarının, cəzaçəkmə müəssisələrinin rəisləri və rəis müavinləri;
-9.1.3. Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin əməliyyat, istintaq (təhqiqat) orqanlarının rəisləri və onların müavinləri, kadr aparatlarının rəisləri və onların müavinləri, müstəntiqlər (təhqiqatçılar);[^2]
+9.1.3. Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin əməliyyat, istintaq (təhqiqat) orqanlarının rəisləri və onların müavinləri, kadr aparatlarının rəisləri və onların müavinləri, müstəntiqlər (təhqiqatçılar);[^1]
 9.1.4. Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin əməliyyat, istintaq (təhqiqat) orqanlarının rəisləri və onların müavinləri, kadr aparatlarının rəisləri və onların müavinləri, müstəntiqlər (təhqiqatçılar);
 9.1.5. Azərbaycan Respublikası Xarici İşlər Nazirliyinin Konsulluq İdarəsinin rəisi və müavinləri;
 9.1.6. Respublika Prokurorluğunun mərkəzi aparatının istintaq, təhqiqat və əməliyyat-axtarış fəaliyyətində qanunların icrasına nəzarət idarələrinin rəisləri, rəis müavinləri, həmçinin kadr aparatının rəhbəri, habelə ibtidai araşdırmaya prosessual rəhbərliyi həyata keçirən prokurorlar, onların müavinləri və müstəntiqlər;
@@ -123,7 +123,7 @@ T Ə L İ M A T
 9.1.12. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin əməliyyat, təhqiqat və kadr aparatlarının rəisləri və onların müavinləri,müstəntiqlər (təhqiqatçılar);
 9.1.13. Azərbaycan Respublikası Müdafiə Nazirliyinin Əməliyyat və Xüsusi Təhlükəsizlik Baş idarələrinin, Hüquq və Kadırlar idarələrinin rəisləri və onların müavinləri, təhqiqat xidməti və bölmələrinin rəisləri və onların müavinləri;
 9.1.14. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin əməliyyat və kadr aparatlarının rəisləri və onların müavinləri;
-9.1.15 Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin rəisi, onun müavinləri, Xidmətin yerli idarə, şöbə və bölmələrinin rəisləri, onların müavinləri;
+9.1.15 Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin rəisi, onun müavinləri, Xidmətin yerli baş idarə, idarə, şöbə və bölmələrinin rəisləri, onların müavinləri;[^2]
 9.1.16. Naxçıvan Muxtar Respublikası üzrə bu Təlimatın 9.1.1-9.1.15-ci yarımbəndlərində göstərilən vəzifəli şəxslər.
 10. Yoxlamaların nəticəsinə dair məlumatların verilməsi qaydaları
 10.1. Uçotlardan aşağıdakı şəxslər barədə məlumatlar verilir:
@@ -256,4 +256,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [2] 19 oktyabr 2020-ci il tarixli Q39-001-20 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010190039, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 oktyabr 2020-ci il) ilə “Cinayət törətməkdə şübhəli və ya təqsirləndirilən, məhkum olunmuş, habelə inzibati qaydada həbs edilmiş şəxslərin mərkəzləşdirilmiş fərdi uçotlarının təşkili və aparılmasına dair Təlimat”nın 9.1.3-cü yarımbənddə “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
 
 [^1]: (note text missing in the source)
-[^2]: (note text missing in the source)
+[^2]: 29 iyul 2022-ci il tarixli Q15-001-22 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202207290015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 avqust 2022-ci il) ilə “Cinayət törətməkdə şübhəli və ya təqsirləndirilən, məhkum olunmuş, habelə inzibati qaydada həbs edilmiş şəxslərin mərkəzləşdirilmiş fərdi uçotlarının təşkili və aparılmasına dair Təlimat”ın 9.1.15-ci yarımbəndinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
