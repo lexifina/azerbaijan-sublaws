@@ -1,14 +1,14 @@
 Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin kollegiyasının tərkibi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi haqqında Əsasnamə”nin 5.9-cu bəndinə uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin kollegiyasının 15 nəfərdən ibarət aşağıdakı yeni tərkibi təsdiq edilsin:[^2]
+Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi haqqında Əsasnamə”nin 5.9-cu bəndinə uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:[^2]
+1. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin kollegiyasının 15 nəfərdən ibarət aşağıdakı yeni tərkibi təsdiq edilsin:[^3]
 Kollegiyanın sədri
 Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat naziri
 Kollegiyanın üzvləri:
-Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin birinci müavini
+Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin birinci müavini[^4]
 Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin müavinləri
 Naxçıvan Muxtar Respublikasının rabitə və yeni texnologiyalar naziri
-İnnovasiya və Rəqəmsal İnkişaf Agentliyinin İdarə Heyətinin sədri[^3]
+İnnovasiya və Rəqəmsal İnkişaf Agentliyinin İdarə Heyətinin sədri[^5]
 Dövlət Dəniz və Liman Agentliyinin İdarə Heyətinin sədri
 Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin direktoru
 Azərbaycan Yerüstü Nəqliyyat Agentliyi İdarə Heyətinin sədri
@@ -23,9 +23,12 @@ Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 11 oktyabr 2018-ci il
 № 435
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72)
+1. 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 388)
+2. 12 avqust 2022-ci il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 15 avqust 2022-ci il, “Xalq” qəzeti, 16 avqust 2022-ci il, № 173)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^2]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədə, “Kollegiyanın sədri” və “Kollegiyanın üzvləri” bölmələrində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə, “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri isə “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^3]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Kollegiyanın üzvləri” bölməsində “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin “Milli Nüvə Tədqiqatları Mərkəzi” Qapalı Səhmdar Cəmiyyətinin sədri” sözləri “İnnovasiya və Rəqəmsal İnkişaf Agentliyinin İdarə Heyətinin sədri” sözləri ilə, “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin direktoru” sözləri “Dövlət Dəniz və Liman Agentliyinin İdarə Heyətinin sədri” sözləri ilə, “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin rəisi” sözləri isə “Azərbaycan Yerüstü Nəqliyyat Agentliyi İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.
+[^2]: 12 avqust 2022-ci il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə preambulada “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədə, “Kollegiyanın sədri” və “Kollegiyanın üzvləri” bölmələrində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə, “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri isə “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^4]: 12 avqust 2022-ci il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Kollegiyanın üzvləri” bölməsindən “Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin birinci müavini” sözləri çıxarılmışdır.
+[^5]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Kollegiyanın üzvləri” bölməsində “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin “Milli Nüvə Tədqiqatları Mərkəzi” Qapalı Səhmdar Cəmiyyətinin sədri” sözləri “İnnovasiya və Rəqəmsal İnkişaf Agentliyinin İdarə Heyətinin sədri” sözləri ilə, “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin direktoru” sözləri “Dövlət Dəniz və Liman Agentliyinin İdarə Heyətinin sədri” sözləri ilə, “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin rəisi” sözləri isə “Azərbaycan Yerüstü Nəqliyyat Agentliyi İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.
