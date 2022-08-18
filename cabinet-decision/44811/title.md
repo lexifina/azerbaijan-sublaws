@@ -60,7 +60,7 @@ NİZAMNAMƏSİ
 3.2.7. müstəqil ekspertləri və mütəxəssisləri qanunvericiliklə müəyyən edilmiş qaydada öz fəaliyyətinə cəlb etmək;
 3.2.8. fəaliyyət istiqamətlərinə uyğun olaraq konfranslar, müşavirələr, simpoziumlar və digər tədbirlər təşkil etmək, Azərbaycan Respublikasında və xaricdə keçirilən bu cür tədbirlərdə iştirak etmək;
 3.2.9. əməkdaşlarını dövlət təltiflərinə və digər mükafatlara təqdim etmək, onların həvəsləndirilməsi üçün tədbirlər görmək;
-3.2.10. müvafiq sahədə fəaliyyət istiqamətləri üzrə hüquqi və fiziki şəxslərə verilmiş sifarişlərin yerinə yetirilməsi üzrə müqavilə əsasında xidmətlər göstərmək, təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;
+3.2.10. sahibkarlıq fəaliyyəti ilə məşğul olmaq, o cümlədən müvafiq sahədə fəaliyyət istiqamətləri üzrə hüquqi və fiziki şəxslərə verilmiş sifarişlərin yerinə yetirilməsi üzrə müqavilə əsasında xidmətlər göstərmək, təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;[^1]
 3.2.11. vətəndaşların onlara göstərilən sosial xidmətlərdən məmnunluq səviyyəsini qiymətləndirmək;
 3.2.12. müvafiq sahə ilə bağlı yerli və beynəlxalq səviyyəli layihələri həyata keçirmək;
 3.2.13. fəaliyyət istiqamətlərinə uyğun olaraq Nazirliyin Mərkəzləşdirilmiş elektron informasiya sisteminə inteqrasiya olunmaq, avtomatlaşdırılmış məlumat-axtarış sistemlərindən istifadə etmək;
@@ -78,7 +78,7 @@ NİZAMNAMƏSİ
 4.5.3. Observatoriyanın inkişaf istiqamətlərini, strateji məqsədini və planlarını müəyyən etmək;
 4.5.4. Observatoriyanın fəaliyyətini təşkil etmək və ona nəzarət etmək;
 4.5.5. Nazirliyin razılığı ilə təsərrüfat cəmiyyətlərinin yaradılması və ya onlarda iştirak barədə, həmçinin Observatoriyanın idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
-4.5.6. Observatoriyanın fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), idarə, filial və nümayəndəliklərinin əsasnamələrini, habelə törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
+4.5.6. Observatoriyanın fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), idarə, filial və nümayəndəliklərinin əsasnamələrini, habelə törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;[^2]
 4.5.7. Observatoriyanın fəaliyyətinə dair illik hesabatı dinləmək;
 4.5.8. Observatoriyanın kənar auditorunu təyin etmək və audit hesabatını qəbul etmək;
 4.5.9. kənar auditorun yoxlamalarının, habelə digər yoxlamaların nəticələrinə dair tədbirlər görmək və bu barədə Nazirliyə məlumat vermək;
@@ -88,24 +88,24 @@ NİZAMNAMƏSİ
 4.5.13. Observatoriyanın strateji məqsədlərinin və planlarının, habelə büdcəsinin icrasına nəzarət etmək;
 4.5.14. aidiyyəti şəxslə dəyəri Observatoriyanın aktivlərinin 5 faizədək hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul etmək;
 4.5.15. bu Nizamnamənin 3.1.1-ci və 3.2.1-ci yarımbəndlərində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görmək;
-4.5.16. Observatoriyanın Aparatının, idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin əməkhaqqı fondunun və işçilərin əməkhaqlarının (o cümlədən əməkhaqqına əlavələrin, mükafatların və digər ödənişlərin) təsdiq edilməsi üçün Nazirliyə təkliflər vermək;
+4.5.16. Observatoriyanın Aparatının, idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin əməyin ödənişi fondunun və işçilərinin əməkhaqlarının məbləğinin (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) təsdiq edilməsi üçün Nazirliyə təkliflər vermək;[^3]
 4.5.17. İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar vermək.
-4.6. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavinlərindən biri icra edir.[^1]
-4.7. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir. [^2]
-4.8. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. [^3]
+4.6. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavinlərindən biri icra edir.[^4]
+4.7. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir. [^5]
+4.8. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. [^6]
 4.9. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ çıxarıldıqda, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir.
 4.10. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla qərar qəbul edilə bilməz.
 4.11. İdarə Heyətinin sədri:
 4.11.1. Observatoriyanın cari fəaliyyətinə rəhbərlik edir və onu təmsil edir;
-4.11.2. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində Observatoriyanın Aparatının onun idarə, filial və nümayəndəliklərinin və tabeliyindəki digər qurumların strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;
+4.11.2. müəyyən edilmiş struktur, əməyin ödənişi fondu və işçilərin say həddi daxilində Observatoriyanın Aparatının onun idarə, filial və nümayəndəliklərinin və tabeliyindəki digər qurumların strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;[^7]
 4.11.3. İdarə Heyətinin fəaliyyətini təşkil edir, iclaslarının gündəliyini müəyyənləşdirir və iclaslarına sədrlik edir;
 4.11.4. öz təşəbbüsü və ya İdarə Heyətinin digər üzvünün təşəbbüsü ilə İdarə Heyətinin iclaslarını çağırır;
 4.11.5. İdarə Heyəti üzvlərinin müraciətlərinə baxır və qərar qəbul edir;
 4.11.6. öz təşəbbüsü ilə, habelə İdarə Heyətinin hər hansı bir üzvünün xahişi əsasında digər şəxsləri İdarə Heyətinin iclasında iştirak etməyə dəvət edir;
 4.11.7. Observatoriyanın fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.11.8. Observatoriyanın fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
-4.11.9. Özünün və Observatoriyanın struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^4]
-4.11.10. Observatoriyanın işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
+4.11.9. Özünün və Observatoriyanın struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^8]
+4.11.10. Observatoriyanın işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;
 4.11.11. Observatoriyanın, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə qərarlar qəbul edir;
 4.11.12. Observatoriyanın əmlakından bu Nizamnamədə nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
 4.11.13. bu Nizamnamə ilə müəyyən edilmiş səlahiyyətlər çərçivəsində Observatoriyanın adından əməliyyatlar aparır, müqavilələr bağlayır və onların yerinə yetirilməsini təmin edir;
@@ -125,6 +125,7 @@ NİZAMNAMƏSİ
 5.2. Observatoriyanın əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, işsizlikdən sığorta vəsaitindən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Observatoriya öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Observatoriya balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Observatoriya qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Observatoriyanın, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
+5.4-1. Observatoriyanın mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə dövlət büdcəsinə köçürülə bilər.[^9]
 5.5. Observatoriyanın məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənən qiymətlərə aid deyildir.
 6. Observatoriyanın fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Observatoriyanın fəaliyyətinə nəzarəti Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -141,13 +142,19 @@ NİZAMNAMƏSİ
 STRUKTURU
 1. “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriya”nın Aparatı.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 548)
+2. 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 20 avqust 2022-ci il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 994)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.6-cı bənddə “İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi şəxs” sözləri “İdarə Heyəti sədrinin müavinlərindən biri” sözləri ilə əvəz edilmişdir.
-[^2]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.7-ci bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
+[^1]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 3.2.10-cu yarımbəndinə “müvafiq” sözündən əvvəl “sahibkarlıq fəaliyyəti ilə məşğul olmaq, o cümlədən” sözləri əlavə edilmişdir.
+[^2]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.5.6-cı yarımbəndindən “törəmə” sözü çıxarılmışdır.
+[^3]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.5.16-cı yarımbəndində “əməkhaqqı fondunun və işçilərin əməkhaqlarının (o cümlədən əməkhaqqına əlavələrin, mükafatların və digər ödənişlərin)” sözləri “əməyin ödənişi fondunun və işçilərinin əməkhaqlarının məbləğinin (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin)” sözləri ilə əvəz edilmişdir.
+[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.6-cı bənddə “İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi şəxs” sözləri “İdarə Heyəti sədrinin müavinlərindən biri” sözləri ilə əvəz edilmişdir.
+[^5]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.7-ci bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İdarə Heyətinin iclası ayda azı 1 (bir) dəfə çağırılır.
     Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir.
-[^3]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.8-ci bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
-[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.11.9-cu yarımbənddə “Observatoriyanın” sözü “Özünün və Observatoriyanın struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^6]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.8-ci bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
+[^7]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.11.2-ci və 4.11.10-cu yarımbəndlərində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
+[^8]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nin 4.11.9-cu yarımbənddə “Observatoriyanın” sözü “Özünün və Observatoriyanın struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^9]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək Bazarı və Sosial Müdafiə Məsələləri üzrə Milli Observatoriyanın Nizamnaməsi”nə yeni məzmunda 5.4-1-ci bənd əlavə edilmişdir.

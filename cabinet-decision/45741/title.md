@@ -70,7 +70,7 @@ NİZAMNAMƏSİ
 3.2.8. müqavilə əsasında öz fəaliyyətinə ekspert və mütəxəssisləri cəlb etmək;
 3.2.9. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı konfranslar, müşavirələr, seminarlar və digər tədbirlər keçirmək;
 3.2.10. əməkdaşlarının dövlət təltiflərinə və digər mükafatlara təqdim edilməsi ilə bağlı Nazirliyə təkliflər vermək, onların həvəsləndirilməsi üçün tədbirlər görmək;
-3.2.11. Nazirliyin razılığı ilə təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;
+3.2.11. sahibkarlıq fəaliyyəti ilə məşğul olmaq, Nazirliyin razılığı ilə təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;[^1]
 3.2.12. xüsusi bülletenlər və digər nəşrlər buraxmaq;
 3.2.13. bu Nizamnamə ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
 4. Fondun idarə olunması
@@ -81,14 +81,14 @@ NİZAMNAMƏSİ
 4.4.1. Fondun fəaliyyətini təşkil etmək;
 4.4.2. Fondun inkişaf istiqamətlərinin müəyyən edilməsi ilə bağlı Nazirliyə təkliflər vermək, strateji məqsəd və planları müəyyən etmək və bu barədə Nazirliyə məlumat vermək;
 4.4.3. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Nazirliyə təkliflər vermək və sənədlər (o cümlədən Fondun maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
-4.4.4. Fondun strukturunun, işçilərinin say həddinin və əməkhaqlarının (o cümlədən əməkhaqqına əlavələrin, mükafatların və digər ödənişlərin) Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi müvafiq qaydalar nəzərə alınmaqla müəyyən edilməsi ilə bağlı Nazirliyə təkliflər vermək;
+4.4.4. Fondun strukturunun, əməyin ödənişi fondunun, işçilərinin say həddinin və onların əməkhaqlarının məbləğinin (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin), o cümlədən fondun əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sisteminin müəyyən edilməsi ilə bağlı Nazirliyə təkliflər vermək;[^2]
 4.4.5. Fondun maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.4.6. peşə təhsili müəssisələrinin gəlir və xərclərinin şəffaf, səmərəli və mərkəzləşdirilmiş qaydada idarə olunmasını və onlar arasında ədalətli bölgünü təmin etmək üçün peşə təhsili müəssisələrinin əldə etdikləri büdcədənkənar vəsaitdən Nazirliyin müəyyən etdiyi məbləğdə Fonda edilən ayırmalardan səmərəli istifadəni təmin etmək;
 4.4.7. Fondun kənar auditorunu təyin etmək və audit hesabatını qəbul etmək;
 4.4.8. kənar auditorun yoxlamalarının, habelə digər yoxlamaların nəticələrinə dair tədbirlər görmək;
 4.4.9. Fondun daxili audit bölməsi yaradıldığı halda, həmin bölmənin fəaliyyətinə nəzarət etmək və fəaliyyətinə dair hesabatlar almaq, habelə onun üzvlərini vəzifəyə təyin və vəzifədən azad etmək;
 4.4.10. Nazirliyin razılığı ilə Fondun təsərrüfat cəmiyyətlərinin yaradılması və ya onlarda iştirak barədə, həmçinin Fondun idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
-4.4.11. Fondun fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
+4.4.11. Fondun fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;[^3]
 4.4.12. İdarə Heyətinin üzvlərinin müraciətlərinə baxmaq və qərar qəbul etmək;
 4.4.13. Fondun fəaliyyətinə dair illik hesabatı təqdim etmək;
 4.4.14. Nazirliyin razılığı ilə Fondun xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Fondun aktivlərinin 5 faizini və daha çox hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul etmək;
@@ -97,8 +97,8 @@ NİZAMNAMƏSİ
 4.4.17. Fondun inkişaf istiqamətlərinin, strateji məqsəd və planlarının, habelə büdcəsinin icrasına nəzarət etmək;
 4.4.18. bu Nizamnamənin 3.1.10-cu yarımbəndində nəzərdə tutulan vəsaitdən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
 4.4.19. İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar vermək.
-4.5. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları İdarə Heyəti üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasları müvafiq qaydada protokollaşdırılır. İdarə Heyətinin iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir.[^1]
-4.6. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. İclasın gündəliyinə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz. [^2]
+4.5. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları İdarə Heyəti üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasları müvafiq qaydada protokollaşdırılır. İdarə Heyətinin iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir.[^4]
+4.6. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. İclasın gündəliyinə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz. [^5]
 4.7. İdarə Heyətinin sədri:
 4.7.1. Fondun cari fəaliyyətinə rəhbərliyi həyata keçirir və onu təmsil edir;
 4.7.2. Fondun fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
@@ -106,9 +106,9 @@ NİZAMNAMƏSİ
 4.7.4. İdarə Heyətinin fəaliyyətini təşkil edir, iclaslarının gündəliyini müəyyənləşdirir və iclaslara sədrlik edir;
 4.7.5. öz təşəbbüsü ilə və ya İdarə Heyətinin digər üzvünün təşəbbüsü ilə İdarə Heyətinin iclaslarını çağırır;
 4.7.6. öz təşəbbüsü ilə, həmçinin İdarə Heyətinin hər hansı digər üzvünün təklifi əsasında digər şəxsləri İdarə Heyətinin iclasında iştirak etməyə dəvət edir;
-4.7.7. Özünün və Fondun struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^3]
-4.7.8. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində Fondun Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;
-4.7.9. Fondun işçilərinin əməkhaqlarının, əməkhaqlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
+4.7.7. Özünün və Fondun struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^6]
+4.7.8. müəyyən edilmiş struktur, əməyin ödənişi fondu və işçilərin say həddi daxilində Fondun Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;[^7]
+4.7.9. Fondun işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^8]
 4.7.10. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla, Fondun, o cümlədən onun idarə, filial və nümayəndəliklərinin, təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi barədə qərarlar qəbul edir;
 4.7.11. Fondun əmlakından onun Nizamnaməsində nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
 4.7.12. bu Nizamnamə ilə müəyyən edilmiş səlahiyyətlər çərçivəsində Fondun adından əməliyyatlar aparır, müqavilələr bağlayır və onların yerinə yetirilməsini təmin edir;
@@ -117,7 +117,7 @@ NİZAMNAMƏSİ
 4.7.15. Fondda kargüzarlıq və arxiv işinin aparılmasını təmin edir;
 4.7.16. Fondda müraciətlərə baxılmanı və vətəndaşların qəbulunu təmin edir.
 4.8. İdarə Heyətinin sədri Fonda həvalə olunmuş vəzifələrin yerinə yetirilməsi və hüquqların həyata keçirilməsi üçün cavabdehdir.
-4.9. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavini icra edir.[^4]
+4.9. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti sədrinin müavini icra edir.[^9]
 4.10. İdarə Heyətinin üzvləri:
 4.10.1. İdarə Heyətinin səlahiyyətlərinə aid məsələlərin həllində iştirak edirlər;
 4.10.2. İdarə Heyətinin iclasının gündəliyi ilə və baxılması nəzərdə tutulan materiallarla əvvəlcədən tanış olurlar;
@@ -131,7 +131,7 @@ NİZAMNAMƏSİ
 5.2. Fondun əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, peşə təhsili müəssisələrinin əldə etdiyi büdcədənkənar vəsaitdən ayırmalardan, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən yerli və xarici investisiyalardan və qanunla qadağan edilməyən digər mənbələrdən əldə edilən vəsaitdən formalaşır.
 5.3. Fond öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Fond balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Fond qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Fondun, onun idarə, filial və nümayəndəliklərinin, təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
-5.5. Fondun mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə müvafiq olaraq dövlət büdcəsinə və ya yerli büdcəyə köçürülə bilər.
+5.5. Fondun mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə müvafiq olaraq dövlət büdcəsinə və ya yerli büdcəyə köçürülə bilər.[^10]
 5.6. Fondun məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənən qiymətlərə (tariflərə) aid deyildir.
 6. Fondun fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Fondun fəaliyyətinə nəzarəti Azərbaycan Respublikasının qanunvericiliyi və bu Nizamnamə əsasında Azərbaycan Respublikasının Nazirlər Kabineti, Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -144,13 +144,20 @@ NİZAMNAMƏSİ
 8. Fondun ləğvi və yenidən təşkili
 8.1. Fondun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 548)
+2. 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 20 avqust 2022-ci il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 994)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.5-ci bəndin birinci və altıncı cümlələri yeni verilmişdir.
+[^1]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 3.2.11-ci yarımbəndinə “Nazirliyin” sözündən əvvəl “sahibkarlıq fəaliyyəti ilə məşğul olmaq,” sözləri əlavə edilmişdir.
+[^2]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.4.4-cü yarımbəndində “işçilərinin say həddinin və əməkhaqlarının (o cümlədən, əməkhaqqına əlavələrin, mükafatların və digər ödənişlərin) Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi müvafiq qaydalar nəzərə alınmaqla” sözləri “əməyin ödənişi fondunun, işçilərinin say həddinin və onların əməkhaqlarının məbləğinin (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin), o cümlədən fondun əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sisteminin” sözləri ilə əvəz edilmişdir.
+[^3]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.4.11-ci yarımbəndindən “törəmə” sözü çıxarılmışdır.
+[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.5-ci bəndin birinci və altıncı cümlələri yeni verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İdarə Heyətinin iclasları ayda bir dəfədən az olmayaraq keçirilir.
     Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən İdarə Heyətinin digər üzvünün) səsi həlledici hesab edilir.
-[^2]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.6-cı bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
-[^3]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.7.7-ci yarımbənddə “Fondun” sözü “Özünün və Fondun struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
-[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.9-cu bənddə “İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi digər şəxs” sözləri “İdarə Heyəti sədrinin müavini” sözləri ilə əvəz edilmişdir.
+[^5]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.6-cı bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
+[^6]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.7.7-ci yarımbənddə “Fondun” sözü “Özünün və Fondun struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^7]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.7.8-ci yarımbəndində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
+[^8]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.7.9-cu yarımbəndində “əməkhaqlarının, əməkhaqlarına” sözləri “vəzifə maaşlarının, vəzifə maaşlarına” sözləri ilə, “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
+[^9]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 4.9-cu bənddə “İdarə Heyətinin üzvləri arasından sədrin müəyyən etdiyi digər şəxs” sözləri “İdarə Heyəti sədrinin müavini” sözləri ilə əvəz edilmişdir.
+[^10]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə Təhsilinin İnkişafı Fondunun Nizamnaməsi”nin 5.5-ci bəndindən “və ya yerli büdcəyə” sözləri çıxarılmışdır.

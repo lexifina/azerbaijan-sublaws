@@ -102,7 +102,7 @@ NİZAMNAMƏSİ
 4.10.2. Universiteti dövlət orqanları (qurumları) ilə, yerli özünüidarəetmə orqanları ilə, beynəlxalq qurumlarla, digər hüquqi və fiziki şəxslərlə münasibətlərdə təmsil edir;
 4.10.3. Universitetin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.10.4. Universitetin təsisçisinin səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Təhsil Nazirliyinə təkliflər verir və sənədlər (o cümlədən Universitetin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim edir;
-4.10.5. müəyyən edilmiş struktur daxilində Universitetin əməyin ödənişi fondunu və işçilərin say həddini, ştat cədvəlini, habelə Azərbaycan Respublikasının Təhsil Nazirliyi ilə razılaşdırmaqla ştat cədvəlini təsdiq edir;
+4.10.5. müəyyən edilmiş struktur daxilində Universitetin əməyin ödənişi fondunu və işçilərin say həddini, ştat cədvəlini, habelə Azərbaycan Respublikasının Təhsil Nazirliyi ilə razılaşdırmaqla xərclər smetasını təsdiq edir;[^1]
 4.10.6. Universitetin intizam qaydalarını və işçilərin vəzifə təlimatlarını təsdiq edir;
 4.10.7. Universitetin işçilərinin (prorektor istisna olmaqla), o cümlədən Azərbaycan Respublikasının Təhsil Nazirliyi ilə razılaşdırmaqla onun idarə, filial, nümayəndəlik və tabeliyindəki digər qurumların rəhbərlərinin vəzifəyə təyin və vəzifədən azad edilməsinə (bu Nizamnamənin 6.7-ci bəndi nəzərə alınmaqla), habelə Universitetin işçiləri barəsində həvəsləndirməsinə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;
 4.10.8. Universitetin fəaliyyət istiqamətlərinə aid məsələlərlə bağlı qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
@@ -151,3 +151,8 @@ NİZAMNAMƏSİ
 7.2. Universitet “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
 8. Universitetin yenidən təşkili və ləğv edilməsi
 8.1. Universitetin yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 20 avqust 2022-ci il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 994)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Mühəndislik Universitetinin Nizamnaməsi”nin 4.10.5-ci yarımbəndində ikinci halda “ştat cədvəlini” sözləri “xərclər smetasını” sözləri ilə əvəz edilmişdir.
