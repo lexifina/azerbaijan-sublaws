@@ -83,7 +83,7 @@ Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Su Ehtiyatları Dövl
 8.52. Agentliyin fəaliyyət istiqamətlərinə uyğun Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq konvensiyaların və sazişlərin tələblərinə riayət olunması üçün tədbirlər görür;
 8.53. fəaliyyət istiqamətlərinə uyğun beynəlxalq tədbirlərdə iştirak edir, beynəlxalq təşkilatlarla əməkdaşlıq edir, xarici dövlətlər və təşkilatlarla əlaqələr yaradır;
 8.54. Agentliyin fəaliyyət dairəsinə aid məsələlər üzrə statistik uçotun aparılmasını təmin edir;
-8.55. Agentliyin fəaliyyəti nəticəsində yaranmış arxiv sənədlərinin müəyyən edilmiş qaydada komplektləşdirilməsini, mühafizəsini və qeydiyyatını təmin edir;
+8.55. Agentliyin fəaliyyəti nəticəsində yaranmış arxiv sənədlərinin müəyyən edilmiş qaydada komplektləşdirilməsini, mühafizəsini və qeydiyyatını təmin edir;[^1]
 8.56. Agentliyin fəaliyyət sahələri üzrə peşə və kadr hazırlığı, həmçinin mütəxəssislərin hazırlanması və əlavə təhsili üçün Nazirliyə təkliflər verir;
 8.57. Agentliyə ayrılan büdcə vəsaitlərindən, kreditlərdən, qrantlardan və qanunvericilikdə nəzərdə tutulan digər maliyyə vəsaitlərindən səmərəli istifadə olunmasını təmin edir;
 8.58. Agentliyin strukturunun təkmilləşdirilməsi ilə bağlı Nazirliyə təkliflər verir;
@@ -130,3 +130,8 @@ Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Su Ehtiyatları Dövl
 19.11. Agentliyin maliyyə-təsərrüfat fəaliyyətinə rəhbərlik edir;
 19.12. Agentliyin səlahiyyətlərinə aid məsələlərlə bağlı məhkəmədə Nazirlik tərəfindən verilən səlahiyyətlər daxilində Nazirliyi təmsil edir;
 19.13. Agentliyin səlahiyyətlərinə aid məsələlərin həlli üçün Agentlikdə ictimai əsaslarla fəaliyyət göstərən Texniki Şura yarada bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 avqust 2022-ci il tarixli 1814 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 19 avqust 2022-ci il, № 176, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 874)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 avqust 2022-ci il tarixli 1814 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Su Ehtiyatları Dövlət Agentliyi haqqında Əsasnamə”nin 8.55-ci bəndində “saxlanmasını və uçotunu” sözləri “mühafizəsini və qeydiyyatını” sözləri ilə əvəz edilmişdir.
