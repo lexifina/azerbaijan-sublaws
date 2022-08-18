@@ -15,11 +15,11 @@ NİZAMNAMƏSİ
 1.3. Mərkəz öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.4. Mərkəz öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları, beynəlxalq və qeyri-hökumət təşkilatları, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.5. Mərkəz ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. Mərkəz bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
-1.6. Mərkəzin müstəqil balansı, əmlakı, xəzinə və bank hesabları, öz adı və “Azərbaycan Respublikasının Dövlət Gerbindən istifadə qaydaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, həmçinin Azərbaycan Respublikası Dövlət Gerbinin təsviri həkk olunmuş möhürü, müvafiq ştampları , blankları və loqotipi (emblemi) vardır.[^1]
+1.6. Mərkəzin müstəqil balansı, əmlakı, xəzinə və bank hesabları, öz adı və “Azərbaycan Respublikasının Dövlət Gerbindən istifadə qaydaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, həmçinin Azərbaycan Respublikası Dövlət Gerbinin təsviri həkk olunmuş möhürü, müvafiq ştampları, blankları və loqotipi (emblemi) vardır.[^1]
 1.7. Qanuna uyğun olaraq Mərkəzin əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək hüququ, həmçinin vəzifələri vardır, o, məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
 1.8. Mərkəz Bakı şəhərində yerləşir.
-2. Mərkəzin fəaliyyətinin məqsədi və istiqamətləri
-2.1. Mərkəzin fəaliyyətinin məqsədləri aşağıdakılardır:
+2. Mərkəzin fəaliyyətinin məqsədi və istiqamətləri[^2]
+2.1. Mərkəzin fəaliyyətinin məqsədləri aşağıdakılardır: [^3]
 2.1.1. qoruqlarda tarix və mədəniyyət abidələrinin, mədəni irsin qorunması;
 2.1.2. qoruqların ərazisi üçün müəyyən olunmuş rejimi saxlamaqla abidələrin tarix və mədəni cəhətdən öyrənilməsi, toxunulmazlığının təmin edilməsi;
 2.1.3. qoruqların turizm yönümlü istifadəsinin təmin edilməsi;
@@ -33,7 +33,7 @@ NİZAMNAMƏSİ
 2.2.5. qoruqların ərazilərində turizm infrastrukturunun yaradılması və idarə olunması işini təşkil edir.
 3. Mərkəzin vəzifələri
 3.0. Mərkəzin bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq vəzifələri aşağıdakılardır:
-3.0.1. qoruqlar sahəsinə aid olan qanunvericilik aktlarının, inkişaf konsepsiyalarının və məqsədli proqramların hazırlanmasında və həyata keçirilməsində iştirak etmək;
+3.0.1. qoruqlar sahəsinə aid olan normativ hüquqi aktların, inkişaf konsepsiyalarının və məqsədli proqramların hazırlanmasında və həyata keçirilməsində iştirak etmək;[^4]
 3.0.2. dövlət orqanları və qurumlarının, yerli özünüidarəetmə orqanlarının, hüquqi və fiziki şəxslərin qoruqlar sahəsi ilə bağlı fəaliyyətini əlaqələndirmək;
 3.0.3. qoruqların ərazilərində yerləşən tarix və mədəniyyət abidələrinin qorunmasını və ərazi üçün müəyyən olunmuş mühafizə rejiminin saxlanmasını təmin etməklə qoruqlar sahəsində nəzarəti həyata keçirmək;
 3.0.4. qoruqların daimi mühafizəsini təşkil etmək, tarix və mədəniyyət abidələrinin funksional təyinatını, memarlıq-estetik görünüşünü və uzunömürlülüyünü təmin etmək;
@@ -91,7 +91,7 @@ NİZAMNAMƏSİ
 4.0.16. Mərkəzin fəaliyyət istiqamətlərinə uyğun təlim və inkişaf üzrə ödənişli kurs xidmətləri göstərmək;
 4.0.17. qoruqların ərazilərində yerli əhali və turistlər arasında sorğular keçirmək, sorğuların nəticələrini təhlil etmək və bunun əsasında qoruqların turizm potensialının inkişafı ilə bağlı təkliflər vermək;
 4.0.18. statistik məlumatların toplanılmasını, onların təhlilini və nəticələrin müvafiq orqanlara təqdim edilməsini həyata keçirmək;
-4.0.19. vəzifələrinin yerinə yetirilməsi məqsədilə muzeylər, təsərrüfat cəmiyyətləri, qeyri-hökumət təşkilatı qismində fondlar yaratmaq və ya onlarda iştirak etmək;
+4.0.19. vəzifələrinin yerinə yetirilməsi məqsədilə sahibkarlıq fəaliyyəti ilə məşğul olmaq, muzeylər, təsərrüfat cəmiyyətləri, qeyri-hökumət təşkilatı qismində fondlar yaratmaq və ya onlarda iştirak etmək;[^5]
 4.0.20. dövlət orqanları, beynəlxalq təşkilatlar, hüquqi və fiziki şəxslər tərəfindən maliyyələşdirilən məqsədli proqram və layihələri Agentliyin razılığı ilə həyata keçirmək;
 4.0.21. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
 5. Mərkəzin idarə olunması
@@ -105,7 +105,7 @@ NİZAMNAMƏSİ
 5.6.2. Mərkəzin strateji məqsəd və planlarını müəyyən etmək;
 5.6.3. Mərkəzin fəaliyyətinə nəzarət etmək;
 5.6.4. Agentliyin razılığı ilə Mərkəzin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
-5.6.5. Mərkəzin fəaliyyətinə dair daxili qaydaları, habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
+5.6.5. Mərkəzin fəaliyyətinə dair daxili qaydaları, habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;[^6]
 5.6. 6. Mərkəzin fəaliyyətinə dair illik hesabatı dinləmək;
 5.6.7. Mərkəzin kənar auditorunu təyin etmək və audit hesabatını qəbul etmək;
 5.6.8. kənar auditorun yoxlamalarının, habelə digər yoxlamaların nəticələrinə dair tədbirlər görmək;
@@ -116,11 +116,12 @@ NİZAMNAMƏSİ
 5.6.13. Mərkəzin strateji məqsədlərinin və planlarının, habelə büdcəsinin icrasına nəzarət etmək;
 5.6.14. Mərkəzə ayrılan büdcə vəsaitindən, kredit, qrant və digər maliyyə vəsaitindən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
 5.6.15. Agentliyin razılığı ilə Mərkəzin təsərrüfat cəmiyyətlərinin yaradılması və ya onlarda iştirak barədə qərar qəbul etmək;
+5.6.15-1. Mərkəzin strukturuna, əməyin ödənişi fonduna, işçilərin say həddinə və onların əməkhaqlarının məbləğinə (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin), o cümlədən Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sisteminin müəyyənləşdirilməsinə dair Agentliyə təkliflər verir;[^7]
 5.6.16. İdarə Heyəti üzvlərinin müraciətlərinə baxmaq və qərar qəbul etmək;
 5.6.17. bu Nizamnamənin 3.0.1-ci yarımbəndində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görmək;
 5.6.18. İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən məsələlər barədə qərar vermək.
-5.7. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında, hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.[^2]
-5.8. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.[^3]
+5.7. İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin üzvü çıxış edir. İdarə Heyətinin iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında, hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.[^8]
+5.8. İdarə Heyətinin üzvlərinə, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.[^9]
 5.9. İclasın gündəliyinə İdarə Heyətinin hər hansı üzvünün maraqlarına toxunan məsələ çıxarıldıqda, həmin üzv bununla bağlı ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir.
 5.10. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.
 5.11. İdarə Heyətinin sədri:
@@ -130,8 +131,8 @@ NİZAMNAMƏSİ
 5.11.4. öz təşəbbüsü ilə, habelə İdarə Heyətinin hər hansı bir üzvünün xahişi əsasında digər şəxsləri İdarə Heyətinin iclasında iştirak etməyə dəvət edir;
 5.11.5. Mərkəzin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 5.11.6. Mərkəzin fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
-5.11.7. Özünün və Mərkəzin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir; [^4]
-5.11.8. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməkhaqqı fondu çərçivəsində təşkil edir;
+5.11.7. Özünün və Mərkəzin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^10]
+5.11.8. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^11]
 5.11.9. Mərkəzin işçilərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə qərarlar qəbul edir;
 5.11.10. qoruqların rəhbərlərinin vəzifəyə təyin və vəzifədən azad edilməsi ilə bağlı Agentliyə təqdimat verir;
 5.11.11. Mərkəzin əmlakından bu Nizamnamədə nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
@@ -152,6 +153,7 @@ NİZAMNAMƏSİ
 6.2. Mərkəzin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 6.3. Mərkəz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Mərkəz balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
 6.4. Mərkəz qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Mərkəzin, qoruqların, təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş mənfəət üzərində müstəqil sərəncam vermək hüququna malikdir.
+6.4-1. Mərkəzin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə dövlət büdcəsinə köçürülə bilər.[^12]
 6.5. Mərkəzin məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənən qiymətlərə (tariflərə) aid deyildir.
 7. Mərkəzin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 7.1. Mərkəzin fəaliyyətinə nəzarət verilmiş təsisçi səlahiyyətləri çərçivəsində Agentlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti tərəfindən həyata keçirilir.
@@ -165,13 +167,22 @@ NİZAMNAMƏSİ
 9. Mərkəzin ləğvi və yenidən təşkili
 9.1. Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104)
+1. 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 may 2022-ci il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 548)
+2. 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 19 avqust 2022-ci il, № 176, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 993)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 1.6-cı bəndə “adı” sözündən sonra “və “Azərbaycan Respublikasının Dövlət Gerbindən istifadə qaydaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, həmçinin Azərbaycan Respublikası Dövlət Gerbinin təsviri” sözləri əlavə edilmişdir.
-[^2]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.7-ci bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
+[^2]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”ndə 2-ci hissənin adından “məqsədi və” sözləri çıxarılmışdır.
+[^3]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”ndə 2.1-ci bənd ləğv edilmişdir.
+[^4]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 3.0.1-ci yarımbəndində “qanunvericilik aktlarının” sözləri “normativ hüquqi aktların” sözləri ilə əvəz edilmişdir.
+[^5]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 4.0.19-cu yarımbəndinə “muzeylər” sözündən əvvəl “sahibkarlıq fəaliyyəti ilə məşğul olmaq,” sözləri əlavə edilmişdir.
+[^6]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.6.5-ci yarımbəndindən “törəmə” sözü çıxarılmışdır.
+[^7]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nə yeni məzmunda 5.6.15-1-ci yarımbənd əlavə edilmişdir.
+[^8]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.7-ci bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     İdarə Heyətinin iclası ayda bir dəfədən az olmayaraq çağırılır.
     Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir.
-[^3]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.8-ci bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
-[^4]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.11.7-ci yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^9]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.8-ci bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilmişdir.
+[^10]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.11.7-ci yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^11]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nin 5.11.8-ci yarımbəndində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
+[^12]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”nə yeni məzmunda 6.4-1-ci bənd əlavə edilmişdir.
