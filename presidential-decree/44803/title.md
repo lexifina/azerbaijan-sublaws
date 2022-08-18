@@ -269,7 +269,7 @@ Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanın
 3.0.30. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və açıqlanmalı informasiyanın həmin saytda davamlı yenilənməklə yerləşdirilməsini təmin etmək;
 3.0.31. fəaliyyət istiqamətləri üzrə kadr hazırlığı və əməkdaşların əlavə təhsili üçün Nazirliyə təkliflər vermək;
 3.0.32. fəaliyyəti ilə bağlı daxil olan müraciətlərə “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” və “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq baxmaq və müvafiq tədbirlər görmək;
-3.0.33. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, saxlanılmasını və uçotunu təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirləri görmək;
+3.0.33. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, mühafizəsini və qeydiyyatını təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirləri görmək;[^1]
 3.0.34. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 4. Xidmətin hüquqları
 4.0. Öz vəzifələrini yerinə yetirmək üçün Xidmətin aşağıdakı hüquqları vardır:
@@ -372,7 +372,7 @@ Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanın
 3.0.37. dövlət sirrinin və məxfilik rejiminin qorunmasını təmin etmək, habelə fəaliyyət istiqamətlərinə uyğun təhlükəsizlik tədbirləri görmək;
 3.0.38. fəaliyyət istiqamətləri üzrə kadr hazırlığı və əməkdaşların əlavə təhsili üçün Nazirliyə təkliflər vermək;
 3.0.39. fəaliyyəti ilə bağlı daxil olan müraciətlərə “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” və “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq baxmaq və müvafiq tədbirlər görmək;
-3.0.40. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, saxlanılmasını və uçotunu təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirləri görmək;
+3.0.40. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, mühafizəsini və qeydiyyatını təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirləri görmək;[^2]
 3.0.41. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 4. Xidmətin hüquqları
 4.0. Öz vəzifələrini yerinə yetirmək üçün Xidmətin aşağıdakı hüquqları vardır:
@@ -477,7 +477,7 @@ Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanın
 3.0.44. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və açıqlanmalı informasiyanın həmin saytda davamlı yenilənməklə yerləşdirilməsini təmin etmək;
 3.0.45. fəaliyyət istiqamətləri üzrə kadr hazırlığı və əməkdaşların əlavə təhsili üçün Nazirliyə təkliflər vermək;
 3.0.46. fəaliyyəti ilə bağlı daxil olan müraciətlərə “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” və “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq baxmaq və müvafiq tədbirlər görmək;
-3.0.47. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, saxlanılmasını və uçotunu təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirlər görmək;
+3.0.47. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, mühafizəsini və qeydiyyatını təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirlər görmək;[^3]
 3.0.48. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 4. Xidmətin hüquqları
 4.0. Öz vəzifələrini yerinə yetirmək üçün Xidmətin aşağıdakı hüquqları vardır:
@@ -617,7 +617,7 @@ Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanın
 3.0.71. müvafiq sahədə dövlət və yerli özünüidarəetmə orqanlarının, qeyri-hökumət təşkilatlarının fəaliyyətini əlaqələndirmək;
 3.0.72. fəaliyyət istiqamətləri üzrə kadr hazırlığı və əməkdaşların əlavə təhsili üçün Nazirliyə təkliflər vermək;
 3.0.73. fəaliyyəti ilə bağlı daxil olan müraciətlərə “Vətəndaşların müraciətləri haqqında”, “İnzibati icraat haqqında” və “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq baxmaq və müvafiq tədbirlər görmək;
-3.0.74. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, saxlanılmasını və uçotunu təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirlər görmək;
+3.0.74. fəaliyyəti ilə bağlı yaranan arxiv sənədlərinin komplektləşdirilməsini, mühafizəsini və qeydiyyatını təmin etmək, bu məqsədlə “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun digər tədbirlər görmək;[^4]
 3.0.75. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 4. Xidmətin hüquqları
 4.0. Öz vəzifələrini yerinə yetirmək üçün Xidmətin aşağıdakı hüquqları vardır:
@@ -796,3 +796,11 @@ NİZAMNAMƏSİ
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması məqsədilə kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 avqust 2022-ci il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 19 avqust 2022-ci il, № 176)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 avqust 2022-ci il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Dövlət Ekoloji Təhlükəsizlik Xidməti haqqında Əsasnamə”nin 3.0.33-cü yarımbəndində “saxlanılmasını və uçotunu” sözləri “mühafizəsini və qeydiyyatını” sözləri ilə əvəz edilmişdir.
+[^2]: 18 avqust 2022-ci il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Meşələrin İnkişafı Xidməti haqqında Əsasnamə”nin 3.0.40-cı yarımbəndində “saxlanılmasını və uçotunu” sözləri “mühafizəsini və qeydiyyatını” sözləri ilə əvəz edilmişdir.
+[^3]: 18 avqust 2022-ci il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Milli Hidrometeorologiya Xidməti haqqında Əsasnamə”nin 3.0.47-ci yarımbəndində “saxlanılmasını və uçotunu” sözləri “mühafizəsini və qeydiyyatını” sözləri ilə əvəz edilmişdir.
+[^4]: 18 avqust 2022-ci il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti haqqında Əsasnamə”nin 3.0.74-cü yarımbəndində “saxlanılmasını və uçotunu” sözləri “mühafizəsini və qeydiyyatını” sözləri ilə əvəz edilmişdir.
