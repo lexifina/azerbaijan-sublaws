@@ -10,7 +10,7 @@ Bakı şəhəri, 16 avqust 2019-cu il
 Mediasiya xərclərinin dövlət büdcəsi vəsaiti hesabına ödənilməsi
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Mediasiya haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1555-VQ nömrəli Qanununun 36.7-ci maddəsinə uyğun olaraq hazırlanmışdır və “Mediasiya haqqında” Azərbaycan Respublikası Qanununun 28-ci maddəsinə uyğun olaraq ilkin mediasiya sessiyası zamanı mediasiya xidmətinin göstərilməsinə görə ödənilən haqqın və digər xərclərin (bundan sonra – mediasiya xərcləri) dövlət büdcəsi vəsaiti hesabına ödənilməsi qaydasını müəyyən edir. [^2]
+1.1. Bu Qayda “Mediasiya haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1555-VQ nömrəli Qanununun 36.7-ci maddəsinə uyğun olaraq hazırlanmışdır və “Mediasiya haqqında” Azərbaycan Respublikası Qanununun 28-ci maddəsinə uyğun olaraq ilkin mediasiya sessiyası zamanı mediasiya xidmətinin göstərilməsinə görə ödənilən haqqın və digər xərclərin (bundan sonra – mediasiya xərcləri) dövlət büdcəsi vəsaiti hesabına ödənilməsi qaydasını müəyyən edir.[^2]
 1.2. Bu Qaydada istifadə olunan anlayışlar “Mediasiya haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyənləşdirilmiş mənaları ifadə edir.
 1.3. Bu Qayda tərəflərdən hər hansı biri ilkin mediasiya sessiyasında üzrsüz səbəbdən iştirak etmədiyi halda tətbiq edilmir.[^3]
 2. Mediasiya xərclərinin dövlət büdcəsinin vəsaitləri hesabına ödənilməsi
@@ -43,6 +43,7 @@ QAYDASI
 2. 21 sentyabr 2020-ci il tarixli 347 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 sentyabr 2020-ci il, № 194, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1220)
 3. 19 mart 2021-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 aprel 2021-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 292)
 4. 26 fevral 2022-ci il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2022-ci il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 177)
+5. 19 avqust 2022-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 20 avqust 2022-ci il, “Xalq” qəzeti, 21 avqust 2022-ci il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1003)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 dekabr 2019-cu il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ikinci abzas 1-ci hissə hesab edilmişdir və yeni məzmunda 2-ci hissə əlavə edilmişdir.
@@ -50,6 +51,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     19 mart 2021-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “yanvarın 1-dən” sözləri “iyulun 1-dən” sözləri ilə əvəz edilmişdir.
 [^2]: 17 dekabr 2019-cu il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya xərclərinin dövlət büdcəsi vəsaiti hesabına ödənilməsi Qaydası”nın 1.1-ci bəndində “mediasiya xərclərinin” sözləri “xərclərin” sözü ilə əvəz edilmişdir.
 [^3]: 17 dekabr 2019-cu il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya xərclərinin dövlət büdcəsi vəsaiti hesabına ödənilməsi Qaydası”na yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
+    19 avqust 2022-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya xərclərinin dövlət büdcəsi vəsaiti hesabına ödənilməsi Qaydası”nın 1.3-cü bəndi ləğv edilmişdir.
 [^4]: 17 dekabr 2019-cu il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya xərclərinin dövlət büdcəsi vəsaiti hesabına ödənilməsi Qaydası”nın 2.1-ci bəndinə “dövlət büdcəsində” sözlərindən əvvəl “(“Mediasiya haqqında” Azərbaycan Respublikası Qanununun 36.5-ci maddəsinin birinci cümləsinə əsasən mediasiya xərclərinin tərəflər arasında bərabər bölüşdürüldüyü nəzərə alınmaqla)” sözləri əlavə edilmişdir.
 [^5]: 17 dekabr 2019-cu il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya xərclərinin dövlət büdcəsi vəsaiti hesabına ödənilməsi Qaydası”nın 2.2-ci bəndi ləğv edilmişdir.
 [^6]: 17 dekabr 2019-cu il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya xərclərinin dövlət büdcəsi vəsaiti hesabına ödənilməsi Qaydası”nın 2.3-cü bəndindən “və ya mediasiya xidmətlərinin göstərilməsinə dair müqavilə bağlamış” sözləri çıxarılmışdır və həmin bənddə “təqdim etdiyi müvafiq təsdiqedici” sözləri “bu Qaydanın 2.4-cü bəndinə uyğun olaraq təqdim etdiyi” sözləri ilə əvəz edilmişdir.
