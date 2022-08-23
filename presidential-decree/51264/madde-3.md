@@ -1,0 +1,2 @@
+Maddə 3
+Tərəflər Azərbaycan Respublikası və Özbəkistan Respublikası tədqiqatçılarına dövlət arxivlərində saxlanılan sənəd irsinin öyrənilməsi işində yardım göstərirlər. Tərəflərdən hər biri öz dövlətinin milli qanunvericiliyinə uyğun olaraq digər Tərəfin dövlətinin tədqiqatçılarına arxiv fondları, elmi-məlumat aparatı, nəşr olunmuş və ya olunmamış məlumat materialları ilə işləməsinə imkan yaradır, bu halda istifadə edilən mənbələrə istinad zəruridir.
