@@ -284,7 +284,7 @@ SİYAHISI
 № | Xidmətin adı
 1. | Sifarişçinin sorğusu ilə Bakı şəhərinin ərazisində aparılacaq tikintinin icazə verilən parametrlərinin verilməsi
 2. | Dövlətə və bələdiyyəyə məxsus torpaq sahəsinin ayrılması ilə bağlı tikinti niyyətinə dair rəy verilməsi
-3. | Bakı şəhərinin inzibati ərazisində yol və mühəndis-kommunikasiya təminatı sistemi üçün trasların müəyyənləşdirilməsi
+3. | Bakı şəhərinin və Azərbaycan Respublikası Prezidentinin 2021-ci il 7 iyul tarixli 1386 nömrəli Fərmanının 1.6-cı və 1.13-cü bəndləri ilə müəyyən edilmiş Qarabağ və Şərqi Zəngəzur iqtisadi rayonlarının əhatə etdiyi şəhər və rayonların inzibati ərazilərində yol və mühəndis-kommunikasiya təminatı sistemi üçün trasların müəyyənləşdirilməsi[^4]
 4. | Təsdiq üçün təqdim edilən şəhərsalma əsaslandırılması layihələrinin yoxlanılması
 5. | Tikintisinə icazə tələb olunan tikinti layihələrinin şəhərsalma sənədlərinə uyğunluğunun yoxlanılması:
 5.1. | məlumatlandırma icraatının şamil edilmədiyi fərdi yaşayış evləri layihələrinin
@@ -306,3 +306,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^1]: 14 oktyabr 2019-cu il tarixli 836 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Bakı Şəhər Memarlıq və Şəhərsalma Baş İdarəsi haqqında Əsasnamə”nin 1.1-ci bəndində “icra hakimiyyəti orqanıdır” sözləri “, Komitənin strukturuna daxil olan qurumdur” sözləri ilə əvəz edilmişdir.
 [^2]: 5 aprel 2022-ci il tarixli 1645 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Bakı Şəhər Memarlıq və Şəhərsalma Baş İdarəsi haqqında Əsasnamə”nin 3.1.16-cı yarımbəndinə “tikinti obyektinin” sözlərindən əvvəl “Bakı şəhərinin inzibati ərazisində” sözləri əlavə edilmişdir.
 [^3]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ərazi Tikinti-Planlaşdırma Mərkəzinin Nizamnaməsi”nin 5.6-cı bəndi ləğv edilmişdir.
+[^4]: 23 avqust 2022-ci il tarixli 1823 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ərazi Tikinti-Planlaşdırma Mərkəzinin göstərdiyi ödənişli xidmətlərin Siyahısı”nın 3-cü və 9-cu hissələrində “inzibati ərazisində” sözləri “və Azərbaycan Respublikası Prezidentinin 2021-ci il 7 iyul tarixli 1386 nömrəli Fərmanının 1.6-cı və 1.13-cü bəndləri ilə müəyyən edilmiş Qarabağ və Şərqi Zəngəzur iqtisadi rayonlarının əhatə etdiyi şəhər və rayonların inzibati ərazilərində” sözləri ilə əvəz edilmişdir.
