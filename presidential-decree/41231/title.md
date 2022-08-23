@@ -9,8 +9,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 6. Dövlət Ekspertiza İdarəsinin əsasında Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin tabeliyində publik hüquqi şəxs statuslu Dövlət Ekoloji Ekspertiza Agentliyi (bundan sonra – Agentlik) yaradılsın.
 7. Agentlikdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 7.1. Azərbaycan Respublikasının Prezidentinə:
-7.1.1. Agentliyin nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi;
-7.1.2. Agentliyin yenidən təşkili və ləğv edilməsi;
+7.1.1. Agentliyin nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi, onların dəyişdirilməsi;[^1]
+7.1.2. Agentliyin idarəetmə orqanlarının yaradılması;[^2]
+7.1.3. Agentliyin yenidən təşkili və ləğv edilməsi; [^3]
 7.2. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyinə:
 7.2.1. bu Fərmanın 7.1-ci bəndində qeyd edilənlər istisna olmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 8. Müəyyən edilsin ki:
@@ -38,3 +39,12 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 yanvar 2019-cu il
 № 476
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 avqust 2022-ci il tarixli 1824 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 23 avqust 2022-ci il, “Xalq” qəzeti 24 avqust 2022-ci il № 180, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 884)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 avqust 2022-ci il tarixli 1824 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.1.1-ci yarımbəndə “müəyyən edilməsi” sözlərindən sonra “, onların dəyişdirilməsi” sözləri əlavə edilmişdir.
+[^2]: 23 avqust 2022-ci il tarixli 1824 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.1.2-ci yarımbənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    7.1.2. Agentliyin yenidən təşkili və ləğv edilməsi;
+[^3]: 23 avqust 2022-ci il tarixli 1824 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 7.1.3-cü yarımbənd əlavə edilmişdir.
