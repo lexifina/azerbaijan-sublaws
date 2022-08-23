@@ -1,0 +1,7 @@
+Maddə 8
+1. Sorğu edilən Tərəf Sorğu edən Tərəfin xahişi ilə sorğunun daxilolma faktının, onun məzmununun və ona əlavə olunmuş sənədlərin, habelə bu Saziş çərçivəsində kömək göstərilməsi faktının konfidensiallığının təmin edilməsi üçün lazımi tədbirlər görür.
+2. Sorğunu konfidensiallıq qorunmaqla icra etmək mümkün olmadığı təqdirdə, Sorğu edilən Tərəf bu barədə Sorğu edən Tərəfi məlumatlandırır və o, sorğunun bu şərtlərlə icra olunub-olunmamasına dair qərar qəbul edir.
+3. Sorğuların icrasının nəticələri, onları təqdim edən Tərəfin razılığı olmadan sorğunun edilməsi və təqdim olunması məqsədlərindən başqa digər məqsədlər üçün istifadə oluna bilməz.
+4. Bu Saziş əsasında bir Tərəfin əldə etdiyi məlumatların üçüncü tərəfə verilməsi üçün bu məlumatları təqdim edən Tərəfin əvvəlcədən razılığı tələb olunur.
+5. Bu Saziş əsasında Tərəflər sorğuların göndərilməsi və icrası çərçivəsində fiziki şəxs barəsində mübadilə etdikləri məlumatın qorunmasını Tərəflərin hər birinin dövlətinin qanunvericiliyinə və Tərəflərin dövlətlərinin iştirakçısı olduqları beynəlxalq müqavilələrə uyğun təmin edirlər. Tərəflər, həmçinin fiziki şəxs barəsində məlumatın təsadüfi itirilmədən, sanksiyalaşdırılmamış daxil olmadan, dəyişdirilmədən və ya yayılmaqdan qorunmasını təmin edirlər.
+5. Bu Sazişin qüvvəsinə xitam verildiyi təqdirdə, sorğunun daxilolma faktının, onun məzmununun və ona əlavə olunmuş sənədlərin, habelə kömək göstərilməsi faktının konfidensiallığının təmin edilməsi üçün lazımi tədbirlər görülməsinə dair bu maddənin müddəaları Tərəflər üçün qüvvədə qalır.
