@@ -1,0 +1,2 @@
+Maddə 1
+Tərəflər öz dövlətlərinin qanunvericiliyinə və dövlətlərinin iştirakçısı olduqları beynəlxalq müqavilələrə uyğun olaraq, bərabərlik və qarşılıqlı fayda əsasında ticarət-iqtisadi, mədəni-humanitar, kənd təsərrüfatı, səhiyyə, turizm, ətraf mühitin mühafizəsi və qarşılıqlı maraq doğuran digər istiqamətlərdə qarşılıqlı faydalı regionlararası əməkdaşlığın genişlənməsinə və inkişafına imkan yaradırlar.
