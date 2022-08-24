@@ -30,7 +30,7 @@ Bakı şəhəri, 1 may 2018-ci il
 2. Əsas anlayışlar
 2.1. Bu Əsasnamənin məqsədləri üçün istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. elektron sistemin iştirakçısı – informasiya sistemləri və ehtiyatları “Elektron hökumət” portalına qoşulmuş və elektron sistem vasitəsilə informasiya mübadiləsində iştirak edən dövlət və ya qeyri-dövlət qurumu;
-2.1.2. ərizəçi – Azərbaycan Respublikasının vətəndaşı olan, ipoteka krediti almaq istəyən və ya satmaq öhdəliyi ilə kirayə müqaviləsinin (bundan sonra – kirayə müqaviləsi) bağlanılması üçün müraciət edən şəxs və ya sahibkarlıq krediti almaq üçün müraciət edən rezident sahibkar;[^4]
+2.1.2. ərizəçi – Azərbaycan Respublikasının vətəndaşı olan, ipoteka krediti almaq istəyən və ya satmaq öhdəliyi ilə kirayə müqaviləsinin (bundan sonra – kirayə müqaviləsi) bağlanılması üçün müraciət edən şəxs və ya sahibkarlıq krediti, yaxud manatla emissiya etdiyi istiqrazlar üzrə öhdəliklərinə təminat almaq üçün müraciət edən rezident sahibkar;[^4]
 2.1.3. elektron sistemin istifadəçisi – ərizəçi, ipoteka və ya sahibkarlıq kreditlərinin verilməsində iştirak edən müvəkkil bank, sığortaçı və ya qiymətləndirici və bu Əsasnamənin 8.2-1-ci bəndinə münasibətdə Fond; [^5]
 2.1.4. elektron kabinet – elektron sistemin istifadəçisi tərəfindən müvafiq autentifikasiyadan keçməklə yaradılan, yalnız gücləndirilmiş elektron imza sertifikatı və (və ya) Fond tərəfindən verilən kod-parol ilə daxil olmağa imkan verən, istifadəçinin özü barədə olan məlumatlarla tanış olmasını və onları əldə etməsini, ödənişləri həyata keçirməsini, həmçinin onun sistemin iştirakçıları ilə qarşılıqlı əlaqəsini təmin edən xüsusi fərdi elektron səhifə;
 2.1.5. dosye – elektron sistem istifadəçilərinin yaratdığı və ərizəçinin bu Əsasnamə ilə tələb olunan məlumatlarını əks etdirən sənədlər toplusu.[^6]
@@ -204,6 +204,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron ipoteka və kredit zəmanət” sistemi haqqında Əsasnamə”nin 2.1.2-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.1.2. kredit almaq istəyən şəxs – Azərbaycan Respublikasının vətəndaşı olan ipoteka krediti almaq istəyən şəxs və ya sahibkarlıq krediti almaq üçün müraciət edən rezident sahibkar;
+    24 avqust 2022-ci il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron ipoteka və kredit zəmanət” sistemi haqqında Əsasnamə”nin 2.1.2-ci yarımbəndə “sahibkarlıq krediti” sözlərindən sonra “, yaxud manatla emissiya etdiyi istiqrazlar üzrə öhdəliklərinə təminat” sözləri əlavə edilmişdir.
 [^5]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron ipoteka və kredit zəmanət” sistemi haqqında Əsasnamə”nin 2.1.3-cü və 6.1.4-cü yarımbəndlərdə “kredit almaq istəyən şəxs” sözləri “ərizəçi” sözü ilə əvəz edilmişdir və 2.1.3-cü yarımbəndə “qiymətləndirici” sözündən sonra “və bu Əsasnamənin 8.2-1-ci bəndinə münasibətdə Fond” sözləri əlavə edilmişdir.
 [^6]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron ipoteka və kredit zəmanət” sistemi haqqında Əsasnamə”nin 2.1.5-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
