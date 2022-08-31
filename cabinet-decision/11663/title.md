@@ -31,7 +31,7 @@ QAYDASI
 3.6. Telekommunikasiya operatorları sülh dövründə əməliyyat şəraitinin mürəkkəbləşdiyi halda, habelə fövqəladə və hərbi vəziyyətdə xüsusi əhəmiyyətli tədbirlərin və əməliyyat-axtarış fəaliyyətinin həyata keçirilməsi məqsədilə dövlət hakimiyyəti orqanlarının müraciəti əsasında əlavə telekommunikasiya kanallarını və birbaşa xətləri müvəqqəti istifadə üçün müvafiq qaydada ayırırlar. [^4]
 3.7. Xüsusi təyinatlı telekommunikasiya şəbəkələrində qəza baş verdikdə, dövlət hakimiyyəti orqanlarının müraciəti əsasında, ümumistifadəli telekommunikasiya şəbəkəsinin operatorları qəzanın aradan qaldırılması üçün onları müvafiq qaydada xüsusi maşın-mexanizm, ehtiyat hissələri və mütəxəssislərlə təmin etməlidirlər.
 4. XÜSUSİ TƏYİNATLI TELEKOMMUNİKASİYA ŞƏBƏKƏLƏRİNİN TƏHLÜKƏSİZLİYİNİN TƏMİN EDİLMƏSİ
-Dövlət orqanları xüsusi təyinatlı telekommunikasiya ºəbəkələrinin təhlükəsizliyini təmin etmək məqsədilə öz səlahiyyətləri çərçivəsində aşağıdakı tədbirləri həyata keçirirlər:
+Dövlət orqanları xüsusi təyinatlı telekommunikasiya şəbəkələrinin təhlükəsizliyini təmin etmək məqsədilə öz səlahiyyətləri çərçivəsində aşağıdakı tədbirləri həyata keçirirlər:
 4.1. xüsusi təyinatlı telekommunikasiya şəbəkələrinin informasiya təhlükəsizliyinin, ayrılmış radiotezliklərdən istifadəyə nəzarətin və kateqoriyasından asılı olaraq bu şəbəkələrdən ötürülən məlumatların mühafizəsini həyata keçirirlər;
 4.2. dövlət hakimiyyəti orqanlarının binalarında və mülkiyyət formasından asılı olmayaraq digər təşkilatlarda xüsusi təyinatlı telekommunikasiya şəbəkələrinə aid olan vasitə və qurğularda informasiya təhlükəsizliyinin təminatı üzrə işləri təşkil edir və yerinə yetirirlər;
 4.3. mühafizə olunan informasiya-telekommunikasiya sistemlərinin yaradılması, istismarı və inkişafının əlaqələndirilməsində iştirak edirlər;
@@ -60,6 +60,8 @@ Bu Qaydanın tələblərinin pozulmasına görə məsuliyyət Azərbaycan Respub
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti 30 sentyabr 2016-cı il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 9, maddə 1585)
 2. 11 sentyabr 2018-ci il tarixli 385 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 sentyabr 2018-ci il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1913)
+3. 18 may 2022-ci il tarixli 196 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 558)
+4. 25 avqust 2022-ci il tarixli 328 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı 31 avqust 2022-ci il, “Xalq” qəzeti 2 sentyabr 2022-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1015)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət hakimiyyəti orqanlarının xüsusi təyinatlı telekommunikasiya şəbəkələrinin qurulması, istismarı, təhlükəsizliyinin təmin edilməsi, onlara sərəncam verilməsi Qaydası”nın 1.2-ci bəndindən “Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılmışdır və həmin bəndə “Müdafiə Nazirliyi,” sözlərindən sonra “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti,” sözləri əlavə edilmişdir.
