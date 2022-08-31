@@ -39,7 +39,7 @@ QAYDASI
 4. torpaqların, bitki və heyvanlar aləminin, biomüxtəlifliyin mühafizəsi və bərpası, xüsusi mühafizə olunan təbiət əraziləri və obyektlərinin statusunun qorunması;
 5. əhalinin və ətraf mühitin antropogen mənşəli fiziki, kimyəvi və bioloji faktorların zərərli təsirlərindən mühafizəsini təmin edən tədbirlərin hazırlanması;
 6. nəzərdə tutulan fəaliyyətin ətraf mühitə təsirinin intensivliyi, müddəti, hədləri və dövriliyi;
-7. əlverişli materiallardan (xammaldan) istifadə, enerjiyə qənaət, texnoloji itkiləri və enerji sərfini azaldan, həmçinin az tullantılı və tullantısız, ekoloji standartlara cavab verən səmərəli texnologiyaların tətbiqi;
+7. əlverişli materiallardan (xammaldan) istifadə, yüksək effektiv və enerjiyə qənaət edən, texnoloji itkiləri və enerji sərfini azaldan, həmçinin az tullantılı və tullantısız, ekoloji standartlara cavab verən səmərəli texnologiyaların tətbiqi;[^1]
 2.7.4. ƏMTQ və SEQ sənədlərinə dair dövlət ekoloji ekspertizası rəyinin yerinə yetirilməsini tələb etmək;
 2.7.5. ətraf mühitə təsirin qiymətləndirilməsi sahəsində normativ hüquqi aktların tələblərinin pozulması nəticəsində təbiətə vurulmuş zərərin həcmini müəyyən etmək (müəyyən edilməsində iştirak etmək) və bunun əsasında təqsirkar şəxslərə bu zərərin könüllü ödənilməsi barədə tələblər irəli sürmək və ya iddiaları məhkəməyə təqdim etmək.
 3. ƏMTQ və SEQ sahəsində dövlət nəzarətinin nəticələrinin rəsmiləşdirilməsi
@@ -59,3 +59,8 @@ QAYDASI
 4.3.2. ƏMTQ və SEQ-lə bağlı ictimai dinləmələrin keçirilməsini sifarişçidən və planlaşdırıcı orqandan tələb etmək;
 4.3.3. nəzərdə tutulan fəaliyyətə dair ekoloji ekspertiza rəyi ilə tanış olmaq və onun icrasını tələb etmək;
 4.3.4. nəzərdə tutulan fəaliyyət “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikası Qanununun tələbləri pozulmaqla həyata keçirildikdə, inzibati qaydada və (və ya) məhkəməyə şikayət vermək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 966)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə edilmiş “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 2.7.3-cü yarımbəndinin 7-ci abzasında “enerjiyə qənaət” sözləri “yüksək effektiv və enerjiyə qənaət edən” sözləri ilə əvəz edilmişdir.
