@@ -1,7 +1,7 @@
 Bədən tərbiyəsi və idmanla bağlı bəzi normativ hüquqi aktların təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "Bədən tərbiyəsi və idman haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli 147 nömrəli Fərmanının 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11, 1.14 və 1.15-ci bəndlərinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "İctimai birliklərə respublika idman federasiyası statusunun verilməsi üçün onların dövlət akkreditasiyası Qaydası", "Hüquqi şəxs statusu olmayan idman klubu haqqında Nümunəvi Əsasnamə", "Hərbi-tətbiqi və xidməti — tətbiqi idman növlərinin Siyahısı", "Milli yığma komandaların maddi-texniki, elmi-metodiki, tibbi-bioloji, tibbi və antidopinq təminatı Qaydası", "Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması Qaydaları", "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları", "İdman növlərinin dövlət reyestrinin aparılması Qaydaları", "Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri", "Dövlət bədən tərbiyəsi-idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin Siyahısı", "Dövlət bədən tərbiyəsi-idman təşkilatlarında göstərilən bədən tərbiyəsi və idman xidmətlərinə güzəştlərin siyahısı və onların həcmi" təsdiq edilsin (əlavə olunur).
+1. "İctimai birliklərə respublika idman federasiyası statusunun verilməsi üçün onların dövlət akkreditasiyası Qaydası", "Hüquqi şəxs statusu olmayan idman klubu haqqında Nümunəvi Əsasnamə", "Hərbi-tətbiqi və xidməti-tətbiqi idman növlərinin Siyahısı", "Milli yığma komandaların maddi-texniki, elmi-metodiki, tibbi-bioloji, tibbi və antidopinq təminatı Qaydası", "Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması Qaydaları", "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları", "İdman növlərinin dövlət reyestrinin aparılması Qaydaları", "Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri", "Dövlət bədən tərbiyəsi-idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin Siyahısı", "Dövlət bədən tərbiyəsi-idman təşkilatlarında göstərilən bədən tərbiyəsi və idman xidmətlərinə güzəştlərin siyahısı və onların həcmi" təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 24 dekabr 2009-cu il
@@ -136,10 +136,10 @@ klubun fəaliyyətinin yekunlarından asılı olaraq, işçilər barəsində hə
 Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 24 dekabr tarixli, 198 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Hərbi-tətbiqi və xidməti-tətbiqi idman növlərinin
 SİYAHISI
-Bu Siyahı "Bədən tərbiyəsi və idman haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.6-cı bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
+Bu Siyahı "Bədən tərbiyəsi və idman haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.6-cı bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
 Hərbi-tətbiqi və xidməti-tətbiqi idman növləri aşağıdakı cədvəldə göstərildiyi kimi müəyyən edilir:
 Sıra №-si | İdman növləri | İdman növlərinin inkişafına rəhbərlik edən mərkəzi icra hakimiyyəti orqanı (aidiyyəti üzrə)
- | I. Hərbi-tətbiqi idman növləri | Müdafiə Nazirliyi, Daxili İşlər Nazirliyi, Milli Təhlükəsizlik Nazirliyi, Fövqəladə Hallar Nazirliyi, Ədliyyə Nazirliyi, Dövlət Təhlükəsizliyi Xidməti, Xarici Kəşfiyyat Xidməti, Xüsusi Dövlət Mühafizə Xidməti, Dövlət Sərhəd Xidməti [^3]
+ | I. Hərbi-tətbiqi idman növləri | Müdafiə Nazirliyi, Daxili İşlər Nazirliyi, Milli Təhlükəsizlik Nazirliyi, Fövqəladə Hallar Nazirliyi, Ədliyyə Nazirliyi, Dövlət Təhlükəsizliyi Xidməti, Xarici Kəşfiyyat Xidməti, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi, Dövlət Sərhəd Xidməti[^3]
 1. | Ordu əlbəyaxa döyüşü
 2. | İdman çoxnövçülüyü
 3. | Beşnövçülük
@@ -154,7 +154,7 @@ Sıra №-si | İdman növləri | İdman növlərinin inkişafına rəhbərlik e
 12. | Tətbiqi üzgüçülük
 13. | Dağ alpinizmi
 14. | Süngüləşmə
- | II. Xidməti-tətbiqi idman növləri | Fövqəladə Hallar Nazirliyi, Daxili İşlər Nazirliyi, Ədliyyə Nazirliyi, Dövlət Gömrük Komitəsi, Xüsusi Dövlət Mühafizə Xidməti, Dövlət Miqrasiya Xidməti, Dövlət Feldyeger Xidməti[^4]
+ | II. Xidməti-tətbiqi idman növləri | Fövqəladə Hallar Nazirliyi, Daxili İşlər Nazirliyi, Ədliyyə Nazirliyi, Dövlət Gömrük Komitəsi, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi, Dövlət Miqrasiya Xidməti, Dövlət Feldyeger Xidməti[^4]
 1. | Suda xilasetmə idmanı
 2. | Xidməti motoçoxnövçülük idmanı
 3. | Səmti müəyyən etmə
@@ -334,7 +334,8 @@ idman növünün (fənninin) tanınması haqqında Nazirliyin qərarının təsd
 3.4. İNDR-də aparılan dəyişikliklər Nazirliyin qərarı ilə həyata keçirilir.
 3.5. İNDR-ə daxil edilmiş idman növlərinə müəyyən edilmiş kod — nömrələr verilir.
 Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 24 dekabr tarixli, 198 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri «Bədən tərbiyəsi və idman haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.11-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
+Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri
+Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri «Bədən tərbiyəsi və idman haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.11-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
 1. İDMAN ADLARI
 Azərbaycan Respublikasında idman adları aşağıdakılardır:
 Azərbaycan Respublikasının Əməkdar Bədən Tərbiyəsi və İdman Xadimi
@@ -400,11 +401,13 @@ Sıra №-si | Bədən tərbiyəsi və idman xidmətlərinə güzəştlər | Gü
 5. 19 aprel 2017-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 aprel 2017-ci il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 4, maddə 643)
 6. 21 oktyabr 2020-ci il tarixli 406 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 oktyabr 2020-ci il, № 219, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1294)
 7. 29 sentyabr 2021-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 oktyabr 2021-ci il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1087)
+8. 25 avqust 2022-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 31 avqust 2022-ci il, “Xalq” qəzeti, 2 sentyabr 2022-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1023)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 sentyabr 2014-cü il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İctimai birliklərə respublika idman federasiyası statusunun verilməsi üçün onların dövlət akkreditasiyası Qaydası”nın 1-ci hissəsində “respublika” sözü “ölkə” sözü ilə əvəz edilmişdir.
 [^2]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İctimai birliklərə respublika idman federasiyası statusunun verilməsi üçün onların dövlət akkreditasiyası Qaydası"nın 3.1-ci bəndinə on birinci və on ikinci abzaslar əlavə edilmişdir.
 [^3]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-tətbiqi və xidməti-tətbiqi idman növlərinin Siyahısı”nda “İdman növlərinin inkişafına rəhbərlik edən mərkəzi icra hakimiyyəti orqanı (aidiyyəti üzrə)” sütunundan “Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılmışdır və həmin sütunda “Ədliyyə Nazirliyi,” sözlərindən sonra “Dövlət Təhlükəsizliyi Xidməti, Xarici Kəşfiyyat Xidməti,” sözləri əlavə edilmişdir.
+    25 avqust 2022-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-tətbiqi və xidməti-tətbiqi idman növlərinin Siyahısı”nın “İdman növlərinin inkişafına rəhbərlik edən mərkəzi icra hakimiyyəti orqanı (aidiyyəti üzrə)” sütununda hər iki halda “Xüsusi Dövlət Mühafizə Xidməti” sözləri “Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
 [^4]: 19 aprel 2017-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İdman növlərinin inkişafına rəhbərlik edən mərkəzi icra hakimiyyəti orqanı (aidiyyəti üzrə)” sütunundan “, Dövlət Feldyeger Xidməti” sözləri çıxarılmışdır.
 [^5]: 29 sentyabr 2021-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli yığma komandaların maddi-texniki, elmi-metodiki, tibbi-bioloji, tibbi və antidopinq təminatı Qaydası”nın 4.6-cı bəndində “və Azərbaycan Respublikasının Səhiyyə Nazirliyi” sözləri “(elmi-metodiki təminata münasibətdə), Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi (tibbi təminata münasibətdə)” sözləri ilə əvəz edilmişdir.
 [^6]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.7-ci bənd yeni redaksiyada verilmişdir.

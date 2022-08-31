@@ -1,7 +1,7 @@
-«Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası»nın təsdiq edilməsi haqqında
+“Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-«Aviasiya haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 284 nömrəli Fərmanının 1.10-cu bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. «Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası» təsdiq edilsin (əlavə olunur).
+“Aviasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 284 nömrəli Fərmanının 1.10-cu bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 13 iyun 2007-ci il
@@ -10,9 +10,9 @@ Bakı şəhəri, 13 iyun 2007-ci il
 Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri
 Q A Y D A S I
 1. ÜMUMİ MÜDDƏALAR
-1.1. Bu Qayda «Aviasiya haqqında» Azərbaycan Respublikasının Qanununa və Beynəlxalq Mülki Aviasiya Təşkilatının (İCAO) tələblərinə uyğun olaraq hazırlanmışdır və hava gəmilərində milli və qeydiyyat tanınma nişanlarının, Azərbaycan Respublikasının dövlət rəmzlərinin, hava gəmilərinin xarici rənginin təsvirini müəyyən edir.
+1.1. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikasının Qanununa və Beynəlxalq Mülki Aviasiya Təşkilatının (İCAO) tələblərinə uyğun olaraq hazırlanmışdır və hava gəmilərində milli və qeydiyyat tanınma nişanlarının, Azərbaycan Respublikasının dövlət rəmzlərinin, hava gəmilərinin xarici rənginin təsvirini müəyyən edir.
 1.2. Bu Qayda aşağıdakılar istisna olmaqla, Azərbaycan Respublikasının hüquqi və fiziki şəxsləri tərəfindən istismar edilən bütün mülki hava gəmilərinə şamil edilir:
-- «Aviasiya haqqında» Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş dövlət hava gəmiləri (Azərbaycan Respublikasının Müdafiə Nazirliyinə, Milli Təhlükəsizlik Nazirliyinə, Daxili İşlər Nazirliyinə, Fövqəladə Hallar Nazirliyinə, Dövlət Təhlükəsizliyi Xidmətinə, Xarici Kəşfiyyat Xidmətinə, Dövlət Sərhəd Xidmətinə məxsus hava gəmiləri); [^1]
+- “Aviasiya haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş dövlət hava gəmiləri (Azərbaycan Respublikasının Müdafiə Nazirliyinə, Milli Təhlükəsizlik Nazirliyinə, Daxili İşlər Nazirliyinə, Fövqəladə Hallar Nazirliyinə, Dövlət Təhlükəsizliyi Xidmətinə, Xarici Kəşfiyyat Xidmətinə, Dövlət Sərhəd Xidmətinə, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinə məxsus hava gəmiləri);[^1]
 - aviasiya və digər texnika sahəsində təcrübi-konstruktor və elmi-tədqiqat işlərinin aparılması üçün nəzərdə tutulan hava gəmiləri;
 - meteoroloji məqsədlərlə istifadə edilən şar-pilotlar;
 - faydalı yükə malik olmayan pilotsuz, idarə olunmayan aerostatlar.
@@ -24,11 +24,11 @@ dirijabl – güc qurğusu vasitəsilə hərəkətə gətirilən, havadan yüng�
 hava gəmisi - yer və ya su səthindən əks olunan hava ilə qarşılıqlı təsir istisna olmaqla, hava ilə qarşılıqlı təsir hesabına atmosferdə qalan hər hansı aparat;
 hava gəmisinin sahibi - hava gəmisini operativ idarə edən idarə, müəssisə, təşkilat, aviaşirkət;
 mülki hava gəmisi – yalnız mülki aviasiya məqsədləri üçün istifadə edilən və müvafiq uçuş yararlığı sertifikatına (attestatına) malik olan hava gəmisi;
-mülki hava gəmilərinin dövlət reyestri – mülkiyyətçiləri, sahibləri və ya istismarçıları Azərbaycan Respublikasının hüquqi, yaxud fiziki şəxsləri olan bütün hava gəmilərinin qeydiyyatının aparıldığı, hava gəmisi barədə «Aviasiya haqqında» Azərbaycan Respublikasının Qanunu ilə nəzərdə tutulmuş zəruri məlumatların göstərildiyi xüsusi kitab;
-«Beynəlxalq mülki aviasiya haqqında» Konvensiya - beynəlxalq hava nəqliyyatının bütün cəhətlərini tənzimləyən sənəd, 7 dekabr 1944-cü ildə Çikaqoda 52 dövlətin nümayəndəsi tərəfindən imzalanmışdır (Çikaqo Konvensiyası);
+mülki hava gəmilərinin dövlət reyestri – mülkiyyətçiləri, sahibləri və ya istismarçıları Azərbaycan Respublikasının hüquqi, yaxud fiziki şəxsləri olan bütün hava gəmilərinin qeydiyyatının aparıldığı, hava gəmisi barədə “Aviasiya haqqında” Azərbaycan Respublikasının Qanunu ilə nəzərdə tutulmuş zəruri məlumatların göstərildiyi xüsusi kitab;
+“Beynəlxalq mülki aviasiya haqqında” Konvensiya - beynəlxalq hava nəqliyyatının bütün cəhətlərini tənzimləyən sənəd, 7 dekabr 1944-cü ildə Çikaqoda 52 dövlətin nümayəndəsi tərəfindən imzalanmışdır (Çikaqo Konvensiyası);
 havadan yüngül uçuş aparatı – əsasən özünün aerostatik qaldırıcı qüvvəsi hesabına havada qalan istənilən uçuş aparatı;
 Beynəlxalq Mülki Aviasiya Təşkilatı (İCAO) - Çikaqo Konvensiyasına müvafiq olaraq yaradılmış daimi orqan;
-Mülki hava gəmisinin dövlət qeydiyyatı haqqında Şəhadətnamə - hava gəmisinin «Aviasiya haqqında» Azərbaycan Respublikası Qanununun və bu Qaydanın tələblərinə uyğun olaraq, Azərbaycan Respublikası mülki hava gəmilərinin dövlət reyestrində qeydə alındığını təsdiqləyən rəsmi sənəd;
+Mülki hava gəmisinin dövlət qeydiyyatı haqqında Şəhadətnamə - hava gəmisinin “Aviasiya haqqında” Azərbaycan Respublikası Qanununun və bu Qaydanın tələblərinə uyğun olaraq, Azərbaycan Respublikası mülki hava gəmilərinin dövlət reyestrində qeydə alındığını təsdiqləyən rəsmi sənəd;
 istismarçı – hava gəmisini istismar edən, yaxud bu sahədə öz xidmətlərini təklif edən şəxs.
 2. Milli və qeydiyyat tanınma nişanlarının tərkibi, ölçüləri, verilmə və onların təsviri qaydası
 2.1. Azərbaycan Respublikası mülki hava gəmilərinin dövlət reyestrində qeydiyyata alınmış bütün hava gəmilərində milli və qeydiyyat tanınma nişanları (bundan sonra –tanınma nişanları) məcburi qaydada təsvir olunur.
@@ -86,7 +86,7 @@ Qeydlər: 1. Hava gəmilərinin xarici rənglənməsi zamanı istehsalçı zavod
 3.5.3. hava gəmisinin tipini göstərən yazılar, həmçinin tanınma nişanları;
 3.5.4. idarə (hava gəmisi sahibinin və ya istismarçı aviaşirkətin) loqotipinin (embleminin) təsviri;
 3.5.5. Azərbaycan Respublikası Dövlət bayrağının təsviri;
-3.5.6. xüsusi hava gəmilərində «Qızıl Aypara» işarəsinin təsviri.
+3.5.6. xüsusi hava gəmilərində “Qızıl Aypara” işarəsinin təsviri.
 3.6. Uçuş-istismar agentliyinə İCAO tərəfindən verilmiş hərf birləşməsindən ibarət olan üçhərfli şərti işarə füzelyajın quyruq hissəsindəki orta zolaqdan yuxarıda hər iki tərəfdə təsvir olunur.
 3.7. Hava gəmisinin istismarçısı olan aviaşirkətin loqotipi (emblemi) kilin orta hissəsində hər iki tərəfdə təsvir olunur.
 3.8. İstismarçı (mülkiyyətçi, sahib) aviaşirkətin adı onun dövlət qeydiyyatı haqqında şəhadətnaməsində göstərilmiş adına tam müvafiq şəkildə Azərbaycan və ya ingilis dilində hava gəmisinin bortuna yazılır.
@@ -94,13 +94,15 @@ Müxtəlif dövlətlərin tanınma nişanlarının və ya aviaşirkətlərin adl
 3.9. Hava gəmisinin xarici rəngi, loqotipi (emblemi), firma nişanları və yazıları dəyişərkən, hava gəmisinin sahibi və ya istismarçısı bu Qaydanın 3.2-ci bəndinə müvafiq olaraq, materialları Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinə təqdim edir.
 3.10. Öz hava gəmilərinin xarici rənginin təsdiq olunmuş formasına malik olan mülkiyyətçi və ya istismarçı istehsalçı zavoddan yeni hava gəmisini alanadək, istehsalçı zavodun nümayəndəsinə hava gəmisinin xarici rənginin elementləri barədə qabaqcadan məlumat verməyə borcludur.
 Əgər mülkiyyətçi və ya istismarçı istehsalçı zavoddan yeni hava gəmisini alarkən, hava gəmilərinin xarici rənginin təsdiq olunmuş formasına malik deyilsə, istehsalçı zavoda xəbər verənədək o, həmin hava gəmisinin xarici rənginin formasının təsdiq olunması məsələsini bu Qaydanın 3.2-ci bəndinə uyğun həll etməyə borcludur.
-«Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası»na ƏLAVƏ Hava gəmilərində təsvir olunan hərf, rəqəm, tanınma nişanları və Azərbaycan Respublikası rəmzlərinin formaları
+“Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası”na ƏLAVƏ Hava gəmilərində təsvir olunan hərf, rəqəm, tanınma nişanları və Azərbaycan Respublikası rəmzlərinin formaları
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti 30 sentyabr 2016-cı il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 9, maddə 1585)
 2. 21 yanvar 2019-cu il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 yanvar 2019-cu il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 158)
 3. 4 aprel 2022-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 384)
+4. 25 avqust 2022-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 31 avqust 2022-ci il, “Xalq” qəzeti, 2 sentyabr 2022-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1023)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası”nın 1.2-ci bəndinin ikinci abzasından “Milli Təhlükəsizlik Nazirliyinə” sözləri çıxarılmışdır və həmin abzasa “Fövqəladə Hallar Nazirliyinə,” sözlərindən sonra “Dövlət Təhlükəsizliyi Xidmətinə, Xarici Kəşfiyyat Xidmətinə,” sözləri əlavə edilmişdir.
+    25 avqust 2022-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası”nın 1.2-ci bəndinin ikinci abzasına “Dövlət Sərhəd Xidmətinə” sözlərindən sonra “, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinə” sözləri əlavə edilmişdir.
 [^2]: 21 yanvar 2019-cu il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası”nın 1.3-cü, 2.4-cü bəndlərində, 2.5-ci bəndinin “Qeydlər”inin 1-ci və 2-ci hissələrində, 3.1-ci bəndində, 3.2-ci bəndinin birinci və ikinci cümlələrində, 3.4-cü bəndinin “Qeydlər”inin 2-ci hissəsində, 3.9-cu bəndində ismin müvafiq hallarında “Dövlət Mülki Aviasiya Administrasiyası” sözləri ismin müvafiq hallarında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi” sözləri ilə əvəz edilmişdir.
     4 aprel 2022-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli nişanların və qeydiyyat nişanlarının hava gəmisində təsviri Qaydası”nın 1.3-cü, 2.4-cü bəndlərində, 2.5-ci bəndinin “Qeydlər”inin 1-ci və 2-ci hissələrində, 3.1-ci bəndində, 3.2-ci bəndinin birinci və ikinci cümlələrində, 3.4-cü bəndinin “Qeydlər”inin 2-ci hissəsində, 3.9-cu bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
