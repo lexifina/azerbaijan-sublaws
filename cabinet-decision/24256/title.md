@@ -166,7 +166,7 @@ TƏLƏBLƏR
 8.3.8. yetərli sayda əməkdaşın ayrılması və onlara lazımi şəraitin təmin edilməsi.
 8.4. Dövlət orqanının internet informasiya ehtiyatında dövlət dili normalarına riayət olunması təmin edilməlidir.[^2]
 9. İnternet informasiya ehtiyatının AZSTATENET şəbəkəsində yerləşdirilməsi
-9.1. Dövlət orqanları internet informasiya ehtiyatının AZSTATENET şəbəkəsində yerləşdirilməsi üçün onun haqqında məlumatın elektron daşıyıcıdakı nüsxəsini, bu Tələblərin 1 nömrəli əlavəsində göstərilən müraciət ərizəsini, 2 nömrəli əlavəsində göstərilən uçot kartını və saytın texniki sənədini Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidmətinə (bundan sonra -Xidmət) təqdim etməlidirlər.
+9.1. Dövlət orqanları internet informasiya ehtiyatının AZSTATENET şəbəkəsində yerləşdirilməsi üçün onun haqqında məlumatın elektron daşıyıcıdakı nüsxəsini, bu Tələblərin 1 nömrəli əlavəsində göstərilən müraciət ərizəsini, 2 nömrəli əlavəsində göstərilən uçot kartını və saytın texniki sənədini Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinə (bundan sonra -Xidmət) təqdim etməlidirlər.[^3]
 9.2. Sənədlərin təqdim olunma vaxtı onların Xidmətə daxil olduğu gündən hesablanır, 7 (yeddi) iş günü müddətində baxılır və nəticəsi haqqında məlumat verilir.
 9.3. Təqdim olunan müraciət ərizəsi, uçot kartı müraciət edən dövlət orqanının rəhbərliyi tərəfindən imzalanmalıdır.
 9.4. İnternet informasiya ehtiyatının idarə edilməsinə məsul şəxs(lər)ə Xidmət tərəfindən müvafiq autentifikasiya məlumatları (istifadəçi adı və parol) təqdim olunmalı və müvafiq təlimatlandırma aparılmalıdır.
@@ -190,7 +190,7 @@ TƏLƏBLƏR
 10.1.11. istifadəçilərin internet informasiya ehtiyatında yerləşdirilmiş informasiyaya müraciətini qeyri-mümkün edən texniki işlərin plan üzrə aparılması zəruri olduqda, işlərin başlanmasına ən azı 24 saat qalmış internet informasiya ehtiyatının əsas səhifəsində bu barədə xəbərdarlığın yerləşdirilməsi və belə hallarda internet informasiya ehtiyatının istismarı ilə əlaqəli qurumların da bir-birini məlumatlandırması;
 10.1.12. istifadəçilərin internet informasiya ehtiyatında yerləşdirilmiş məlumatlara və ya onun müəyyən hissələrinə çıxışını qeyri-mümkün edən texniki və ya proqram qüsurları və digər problemlər baş verdiyi hallarda, çıxış bərpa edildiyi andan 2 saatdan çox olmayan müddətdə çıxışın kəsilməsinin səbəbi, tarixi və zamanı, həmçinin çıxışın bərpa olunduğu tarixi və zamanı göstərməklə bildiriş yerləşdirilməsi;
 10.1.13. informasiya ehtiyatına hər hansı kənar müdaxilələr olduqda, “Fəaliyyətin fasiləsizliyinin təmin edilməsi planı”na uyğun olaraq tədbirlərin görülməsi.
-11. İnternet informasiya ehtiyatlarının əlilliyi olan şəxslər üçün müyəssərliyinə dair tələblər[^3]
+11. İnternet informasiya ehtiyatlarının əlilliyi olan şəxslər üçün müyəssərliyinə dair tələblər[^4]
 11.1. Əlilliyi olan şəxslərin informasiya ehtiyatlarından səmərəli şəkildə faydalanması və istifadəsi məqsədilə internet informasiya ehtiyatının müyəssərliyi “WCAG (Web Content Accessibility Guideline) 2.1” (Veb Məzmunun Müyəssərliyinə dair Təlimat) beynəlxalq standartına uyğun təmin edilməlidir.
 11.2. İnternet informasiya ehtiyatının müyəssərliyi aşağıdakı tələblərə uyğun olmalıdır:
 11.2.1. mətn olmayan kontent üçün mətn alternativləri, audio və videokontentlər üçün transkript, altyazılar, böyük şriftlərdən istifadə, şrift seçimi imkanları, rənglərin idarə olunması, simvollararası məsafə təmin edilməlidir;
@@ -223,8 +223,10 @@ UÇOT KARTI
 1. 20 sentyabr 2016-cı il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 24 sentyabr 2016-cı il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 9, maddə 1579)
 2. 7 yanvar 2020-ci il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 yanvar 2020-ci il, № 3, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 1, maddə 59)
 3. 16 sentyabr 2020-ci il tarixli 342 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 sentyabr 2020-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1215)
+4. 25 avqust 2022-ci il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 31 avqust 2022-ci il, “Xalq” qəzeti, 2 sentyabr 2022-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1025)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 sentyabr 2016-cı il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.2-ci bənddə “elektron xidmətlər” sözləri “dövlət xidmətləri” sözləri ilə əvəz edilmişdir.
 [^2]: 16 sentyabr 2020-ci il tarixli 342 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının internet informasiya ehtiyatlarının yaradılmasına və idarə edilməsinə dair Tələblər”ə yeni məzmunda 8.4-cü bənd əlavə edilmişdir.
-[^3]: 7 yanvar 2020-ci il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının internet informasiya ehtiyatlarının yaradılmasına və idarə edilməsinə dair Tələblər”ə yeni məzmunda 11-ci hissə əlavə edilmişdir.
+[^3]: 25 avqust 2022-ci il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının internet informasiya ehtiyatlarının yaradılmasına və idarə edilməsinə dair Tələblər”in 9.1-ci bəndində “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
+[^4]: 7 yanvar 2020-ci il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının internet informasiya ehtiyatlarının yaradılmasına və idarə edilməsinə dair Tələblər”ə yeni məzmunda 11-ci hissə əlavə edilmişdir.
