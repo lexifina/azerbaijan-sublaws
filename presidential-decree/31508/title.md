@@ -2,7 +2,7 @@ Sumqayıt şəhərində avtomobil nəqliyyatı ilə sərnişin daşınması sah�
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Sumqayıt şəhərində avtomobil nəqliyyatı ilə sərnişin daşınması sahəsində idarəetməni təkmilləşdirmək məqsədi ilə qərara alıram:
 1. Sumqayıt Şəhər İcra Hakimiyyətinin başçısı yanında Sumqayıt Avtomobil Nəqliyyatı ilə Sərnişindaşıma İdarəsi yaradılsın.
-2. Müəyyən edilsin ki, Sumqayıt şəhərinin inzibati ərazisində "Pilot layihə" çərçivəsində sərnişin daşınmasının inkişafı sahəsində tədbirlər görülməsi, sərnişin daşıyan avtomobil nəqliyyatı subyektləri tərəfindən Azərbaycan Respublikasının normativ hüquqi aktlarına riayət olunmasına nəzarət edilməsi, avtomobil nəqliyyatı ilə sərnişin daşınmasının təşkili və bu sahədə dövlət sifarişinin formalaşdırılması, avtomobil nəqliyyatı ilə sərnişindaşımanın vahid norma və qaydalar əsasında təhlükəsiz yerinə yetirilməsi üçün qanunvericilikdə nəzərdə tutulmuş qaydada tədbirlər görülməsi Sumqayıt Şəhər İcra Hakimiyyəti tərəfindən həyata keçirilir.
+2. Müəyyən edilsin ki, Sumqayıt şəhərinin inzibati ərazisində "Pilot layihə" çərçivəsində sərnişin daşınmasının inkişafı sahəsində tədbirlər görülməsi, sərnişin daşıyan avtomobil nəqliyyatı subyektləri tərəfindən Azərbaycan Respublikasının normativ hüquqi aktlarına riayət olunmasına nəzarət edilməsi, avtomobil nəqliyyatı ilə sərnişin daşınmasının təşkili və bu sahədə dövlət sifarişinin formalaşdırılması, avtomobil nəqliyyatı ilə sərnişindaşımanın vahid norma və qaydalar əsasında təhlükəsiz yerinə yetirilməsi üçün qanunvericilikdə nəzərdə tutulmuş qaydada tədbirlər görülməsi Sumqayıt Şəhər İcra Hakimiyyəti tərəfindən həyata keçirilir. [^1]
 3. Azərbaycan Respublikasının Nazirlər Kabineti:
 3.1. Sumqayıt Şəhər İcra Hakimiyyətinin başçısı yanında Sumqayıt Avtomobil Nəqliyyatı ilə Sərnişindaşıma İdarəsi işçilərinin say həddi barədə təkliflərini bir ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 3.2. bu Fərmanın 1-ci və 2-ci hissələri nəzərə alınmaqla, Azərbaycan Respublikası Nəqliyyat Nazirliyinin Dövlət Avtomobil Nəqliyyatı Xidməti işçilərinin say həddinə bir ay müddətində yenidən baxsın və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -17,3 +17,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 dekabr 2015-ci il
 № 704
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 sentyabr 2022-ci il tarixli 1842 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 8 sentyabr 2022-ci il, “Xalq” qəzeti, 9 sentyabr 2022-ci il, № 194, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1031)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 sentyabr 2022-ci il tarixli 1842 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
