@@ -1,0 +1,7 @@
+Maddə 5
+Əməkdaşlığın formaları və mexanizmləri
+1. Tərəflər bu Sazişlə nəzərdə tutulan əməkdaşlığın konkret istiqamətləri üzrə praktiki qarşılıqlı fəaliyyəti, bu Sazişin yerinə yetirilməsi üzrə məsul olan Tərəflərin dövlətlərinin səlahiyyətli orqanları xətti ilə həyata keçirə bilərlər. Bu Saziş qüvvəyə mindikdən sonra 60 gün ərzində Tərəflər bu Sazişin yerinə yetirilməsinə məsul olan səlahiyyətli orqanlar haqqında məlumatları diplomatik kanallar vasitəsilə mübadilə edəcəklər.
+2. Əməkdaşlığın konkret istiqamətlər üzrə hüquqi və təşkilati əsaslarının yaradılması məqsədilə Tərəflərin dövlətlərinin səlahiyyətli orqanları müvafiq müqavilələr imzalaya bilərlər.
+3. Tərəflər bu Sazişin həyata keçirilməsinin vəziyyətinə baxılması, məlumat mübadiləsi, beynəlxalq informasiya təhlükəsizliyinə qarşı yaranan təhdidlərin təhlili və birgə qiymətləndirilməsi, belə təhdidlərə reaksiya verilməsi üçün birgə tədbirlərin müəyyən edilməsi, razılaşdırılması və əlaqələndirilməsi məqsədilə Tərəflərin dövlətlərinin səlahiyyətli orqanlarının nümayəndələrinin iştirakı ilə qurumlararası məsləhətləşmələr, həmçinin Tərəflərin dövlətlərinin səlahiyyətli orqanlarının müntəzəm olaraq məsləhətləşmələrini keçirirlər.
+Qurumlararası məsləhətləşmələr Tərəflərin razılığı ilə ildə bir dəfədən az olmayaraq növbə ilə Azərbaycan Respublikasında və Rusiya Federasiyasında, səlahiyyətli orqanların məsləhətləşmələri isə həmin orqanların razılığı üzrə keçirilir.
+Hər bir Tərəf vaxt və keçirilmə yeri, həmçinin gündəlik təqdim etməklə əlavə məsləhətləşmələrin keçirilməsi təşəbbüsünü irəli sürə bilər.

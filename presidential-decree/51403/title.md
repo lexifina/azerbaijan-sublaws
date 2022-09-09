@@ -1,0 +1,26 @@
+“Azərbaycan Respublikası Hökuməti ilə Rusiya Federasiyası Hökuməti arasında beynəlxalq informasiya təhlükəsizliyinin təmin edilməsi sahəsində əməkdaşlıq haqqında Saziş”in təsdiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
+1. 2022-ci il iyunun 24-də Bakı şəhərində imzalanmış “Azərbaycan Respublikası Hökuməti ilə Rusiya Federasiyası Hökuməti arasında beynəlxalq informasiya təhlükəsizliyinin təmin edilməsi sahəsində əməkdaşlıq haqqında Saziş” təsdiq edilsin.
+2. Bu Fərmanın 1-ci hissəsində göstərilən Saziş qüvvəyə mindikdən sonra Azərbaycan Respublikasının Nazirlər Kabineti onun müddəalarının həyata keçirilməsini təmin etsin.
+3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi Sazişin qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Rusiya Federasiyası Hökumətinə bildiriş göndərsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 9 sentyabr 2022-ci il
+№ 1843
+(Azərbaycan Respublikası Nazirlər Kabinetindən 5 dekabr 2022-ci il tarixli 28793 nömrəli dərkənarla daxil olan Azərbaycan Respublikasının Xarici İşlər Nazirliyinin məktubuna əsasən 19 oktyabr 2022-ci il tarixində qüvvəyə minmişdir)
+Azərbaycan Respublikası Hökuməti ilə Rusiya Federasiyası Hökuməti arasında beynəlxalq informasiya təhlükəsizliyinin təmin edilməsi sahəsində əməkdaşlıq haqqında
+SAZİŞ
+Bundan sonra Tərəflər adlandırılacaq Azərbaycan Respublikası Hökuməti və Rusiya Federasiyası Hökuməti,
+beynəlxalq informasiya təhlükəsizliyinin təmin olunmasına əhəmiyyətli dərəcədə təsir göstərən informasiya-kommunikasiya texnologiyalarının inkişafında və tətbiqində mühüm irəliləyişi qeyd edərək,
+informasiya-kommunikasiya texnologiyalarının bəşəriyyətin rifahı naminə sosial-iqtisadi inkişaf üçün, həmçinin beynəlxalq sülhün, təhlükəsizliyin və sabitliyin qorunması üçün böyük əhəmiyyətini qeyd edərək,
+informasiya-kommunikasiya texnologiyalarının beynəlxalq sülhün, təhlükəsizliyin və sabitliyin təmin olunması məsələləri ilə bir araya sığmayan məqsədlər, həmçinin dövlətlərin suverenliyinin və təhlükəsizliyinin sarsıdılması və onların daxili işlərinə qarışması, vətəndaşların şəxsi həyatının toxunulmazlığının pozulması, daxili siyasi və sosial-iqtisadi vəziyyətin qeyri-sabitləşdirilməsi, millətlərarası və konfessiyalararası düşmənçiliyin qızışdırılması məqsədilə istifadə edilməsi mümkünlüyü ilə bağlı olan təhdidlərdən narahatlıqlarını ifadə edərək,
+beynəlxalq təhlükəsizlik sisteminin əsas elementlərindən biri kimi beynəlxalq informasiya təhlükəsizliyinə mühüm əhəmiyyət verərək,
+Birləşmiş Millətlər Təşkilatının himayəsi altında bütün ölkələr üçün bərabər təhlükəsizliyin təmin olunmasında yardım göstərilmə məqsədilə informasiya məkanında dövlətlərin məsuliyyətli davranış qaydalarının, normalarının və prinsiplərinin işlənib hazırlanmasını və qəbul edilməsini dəstəkləyərək,
+dövlət suverenliyinin və dövlət suverenliyindən irəli gələn beynəlxalq normaların və prinsiplərin dövlətlərin informasiya-kommunikasiya texnologiyalarından istifadəsi ilə bağlı fəaliyyətləri çərçivəsində davranışlarına və dövlətlərin onların ərazilərindəki informasiya infrastrukturu üzərində yurisdiksiyasına da şamil olduğunu, habelə dövlətlərin “İnternet” informasiya-telekommunkasiya şəbəkəsi, onun təhlükəsiz və stabil fəaliyyətinin təmin olunması da daxil olmaqla bağlı məsələləri üzrə dövlət siyasətinin müəyyən edilməsi və həyata keçirilməsi üzrə suveren hüquqlarına şamil edildiyini təsdiq edərək,
+Tərəflərin informasiya-kommunikasiya texnologiyalarından istifadə olunma sahəsindəki etimadın daha da dərinləşdirilməsinin və qarşılıqlı fəaliyyətlərinin inkişafının israrlı zərurət kəsb edildiyinə və onların maraqlarına cavab verdiyinə əmin olaraq,
+informasiya-kommunikasiya texnologiyalarından istifadə sahəsində təhlükəsizliyin təmin olunması və insan hüquqlarına riayət olunması arasındakı balansa mühüm əhəmiyyət verərək,
+sülh, təhlükəsizlik, şəffaflıq və əməkdaşlığa xas olan informasiya mühitinin təhlükəsizliyi məqsədilə, beynəlxalq informasiya təhlükəsizliyinə qarşı olan təhdidlərin aradan qaldırılmasına və Tərəflərin dövlətlərinin informasiya sahəsindəki milli maraqlarının təmin edilməsinə səy göstərərək,
+Azərbaycan Respublikası ilə Rusiya Federasiyası arasında dostluq, əməkdaşlıq və qarşılıqlı təhlükəsizlik haqqında 3 iyul 1997-ci il tarixli Müqavilənin, Azərbaycan Respublikası ilə Rusiya Federasiyası arasında dostluq və strateji tərəfdaşlıq haqqında 3 iyul 2008-ci il tarixli Bəyannamənin və Azərbaycan Respublikası ilə Rusiya Federasiyası arasında müttəfiqlik qarşılıqlı fəaliyyəti haqqında 22 fevral 2022-ci il tarixli Bəyannamənin müddəalarını rəhbər tutaraq,
+üçüncü tərəfin mənafelərinə xələl gətirilməsinə yönəlməyən, xüsusilə müstəqilliyə, suverenliyə, ərazi bütövlüyünə, dövlət sərhədlərinin toxunulmazlığına qarşılıqlı hörmət, mübahisələrin və münaqişələrin dinc yolla tənzimlənməsi, beynəlxalq qayda-qanunun saxlanılmasının və möhkəmlənməsinin əsası kimi güc və ya güclə təhdid tətbiq etməmə, daxili işlərə qarışmama prinsiplərinə əsaslanmaqla beynəlxalq informasiya təhlükəsizliyinin təmin olunması sahəsində Tərəflərin əməkdaşlığının hüquqi və təşkilati əsaslarının yaradılması istəyindən çıxış edərək,
+aşağıdakılar barədə razılığa gəldilər:
