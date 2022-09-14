@@ -17,10 +17,16 @@ SİYAHISI[^2]
 4. dağ-mədən işləri ilə əlaqədar istehsal tullantılarından istifadə edildikdə;
 5. yer təkinin geoloji öyrənilməsi hallarında;
 6. çətin keçilən relyefə malik olan və dayanıqsız mühəndis-geoloji, hidrogeoloji və litoloji quruluşlu dağ-mədən geoloji şəraitdə yerləşən, mineral xammal üçün təyin edilmiş kondisiyalara, standartlara və texniki şərtlərə uyğun gəlməyən, aşağı keyfiyyətə və səmərəyə malik faydalı qazıntı yataqları istismara verildikdə;
-7. mineraloji, paleontoloji və digər geoloji kolleksiya materialları toplandıqda.
+7. mineraloji, paleontoloji və digər geoloji kolleksiya materialları toplandıqda;
+8. işğaldan azad edilmiş ərazilərin yenidənqurma və bərpası ilə bağlı tikinti layihələrinin həyata keçirilməsi üçün həmin ərazilərdə yerləşən ümumi yayılmış faydalı qazıntı yataqları (tələb olunan faydalı qazıntı növləri və onların həcmi nəzərə alınmaqla) istifadəyə verildikdə;[^3]
+9. faydalı qazıntıların çıxarılması ilə əlaqədar olmayan yeraltı qurğuların tikilməsi və istismarı məqsədilə ayrılan yerin təki sahələri işğaldan azad edilmiş ərazilərdə yerləşdikdə.
+Qeyd.
+Bu Siyahının birinci hissəsinin 8-ci və 9-cu abzasları 2025-ci il yanvarın 1-dək qüvvədədir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 yanvar 2022-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 fevral 2022-ci il, № 23, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 86)
+2. 14 sentyabr 2022-ci il tarixli 346 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 14 sentyabr 2022-ci il, “Xalq” qəzeti, 16 sentyabr 2022-ci il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1080)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 yanvar 2022-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adına və 1-ci hissəyə “Yerin təkinin” sözlərindən sonra “(qiymətli və əlvan (o cümlədən nəcib) metallar, qiymətli daş yataqları və təzahürləri istisna olmaqla)” sözləri əlavə edilmişdir.
 [^2]: 29 yanvar 2022-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yerin təkinin istifadəyə birbaşa danışıqlar yolu ilə verilməsi hallarının Siyahısı”nın adında “Yerin təkinin” sözlərindən sonra “(qiymətli və əlvan (o cümlədən nəcib) metallar, qiymətli daş yataqları və təzahürləri istisna olmaqla)” sözləri əlavə edilişdir.
+[^3]: 14 sentyabr 2022-ci il tarixli 346 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yerin təkinin (qiymətli və əlvan (o cümlədən nəcib) metallar, qiymətli daş yataqları və təzahürləri istisna olmaqla) istifadəyə birbaşa danışıqlar yolu ilə verilməsi hallarının Siyahısı”nın birinci hissəsinin 7-ci abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 8-ci, 9-cu abzaslar və “Qeyd” hissəsi əlavə edilmişdir.
