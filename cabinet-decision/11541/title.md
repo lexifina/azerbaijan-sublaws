@@ -12,7 +12,9 @@ Bakı şəhəri, 9 mart 2006-cı il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 may 2015-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 673)
 2. 15 yanvar 2016-cı il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 01, maddə 178)
+3. 14 sentyabr 2022-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 15 sentyabr 2022-ci il, “Xalq” qəzeti, 18 sentyabr 2022-ci il, № 202, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1083)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 may 2015-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsində “25” rəqəmi “30” rəqəmi ilə əvəz edilmişdir.
     15 yanvar 2016-cı il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədə “30” rəqəmi “33” rəqəmi ilə əvəz edilmişdir.
+    14 sentyabr 2022-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci və 2-ci hissələr ləğv edilmişdir.
