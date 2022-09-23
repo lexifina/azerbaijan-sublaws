@@ -33,9 +33,9 @@ QAYDASI
 3.1.2. standart.
 3.2. Aşağıdakı tələbələr təhsillərinin birinci tədris ilinin ilk semestrindən (yarımildən) sosial TTK-dən istifadə etmək hüququna malikdirlər:
 3.2.1. ünvanlı dövlət sosial yardımı alan ailələrin üzvləri;
-3.2.2. 3-cü dərəcə əlilliyi olanlar;
+3.2.2. orqanizmin funksiyalarının 31-60 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər;[^1]
 3.2.3. hər iki valideyni (tək valideyni olduqda isə həmin şəxs) aşağıda qeyd olunan kateqoriyaların hər hansı birinə aid olanlar:
-1. 1-ci və ya 2-ci dərəcə əlilliyi olanlar;
+1. orqanizmin funksiyalarının 61-80 və ya 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər;[^2]
 2. işsiz kimi qeydiyyatda olanlar;
 3. yaşa görə əmək pensiyası alanlar;
 4. yaşa görə sosial müavinət alanlar.
@@ -126,7 +126,7 @@ QAYDASI
 7.6.2. həqiqi hərbi xidmət;
 7.6.3. məhkumluq (4 ildən çox olmayaraq azadlıqdan məhrumetmə və ya azadlığın məhdudlaşdırılması);
 7.6.4. işləyən borcalana münasibətdə hamiləliyə və doğuma görə və uşağının üç yaşı tamam olanadək ona qulluq etməkdən ötrü qismən ödənişli sosial məzuniyyətdə olduğu müddət;
-7.6.5. sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara və I dərəcə əlilliyi olan şəxslərə qulluq müddəti.
+7.6.5. orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə qulluq müddəti.[^3]
 7.7. Möhlət müddətində tələbənin əmək və ya sahibkarlıq fəaliyyəti ilə məşğul olması faktı aşkarlanarsa, möhlət müddəti bu fəaliyyətə başlama tarixindən ləğv edilir.
 7.8. TTK-yə görə möhlət bu Qaydanın 7.6-cı bəndində göstərilən halları təsdiq edən sənədlər müvəkkil banka təqdim edildikdə verilir. Bu sənədlərdəki məlumatlar müvəkkil bank tərəfindən elektron qaydada əldə edildiyi halda, qeyd edilən sənədlər kağız daşıyıcıda tələbədən tələb olunmur.
 7.9. TTK vaxtından əvvəl qaytarıla bilər.
@@ -145,3 +145,10 @@ QAYDASI
 8.4. TTK-nin sığortalanması zamanı faydalanan şəxs qismində müvəkkil bank müəyyən edilir.
 8.5. Sığorta müqaviləsinin bağlanılması anında sığorta məbləği kredit məbləğinə bərabər müəyyən edilir.
 8.6. Sığorta müqaviləsi üzrə işlərin aparılması xərcləri (vasitəçilərə verilən komisyon muzdlar da daxil olmaqla) müqavilə üzrə hesablanmış sığorta haqqının 15 faizindən çox ola bilməz.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 sentyabr 2022-ci il, “Xalq” qəzeti, 27 sentyabr 2022-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1101)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 3.2.2-ci yarımbəndində “3-cü dərəcə əlilliyi olanlar” sözləri “orqanizmin funksiyalarının 31-60 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər” sözləri ilə əvəz edilmişdir.
+[^2]: 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 3.2.3-cü yarımbəndinin 1-ci abzasında “1-ci və ya 2-ci dərəcə əlilliyi olanlar” sözləri “orqanizmin funksiyalarının 61-80 və ya 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər” sözləri ilə əvəz edilmişdir.
+[^3]: 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 7.6.5-ci yarımbəndində “sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara və I dərəcə əlilliyi olan” sözləri “orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və 18 yaşınadək əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
