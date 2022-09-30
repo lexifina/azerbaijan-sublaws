@@ -4,7 +4,7 @@ KOLLEGİYASININ QƏRARI
 № 009
 Bakı şəhəri 15 oktyabr 2019-cu il
 “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyətinin Sərnişin Daşımaları üzrə Avtomatlaşdırılmış İdarəetmə Sisteminin çıxarışlarının uçotu Qaydaları”nın təsdiq edilməsi haqqında
-Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 27 avqust tarixli 118 nömrəli qərarı ilə təsdiq edilmiş “Müəssisə və təşkilatların, habelə sahibkarlıqla məşğul olan fiziki şəxslərin iş xüsusiyyətlərinə uyğun olaraq ciddi hesabat blanklarının tərtibi və tətbiqi Qaydaları”nın 1.5-ci bəndinə uyğun olaraq, Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi haqqında Əsasnamə”nin 5.11-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Kollegiyası
+Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 27 avqust tarixli 118 nömrəli qərarı ilə təsdiq edilmiş “Müəssisə və təşkilatların, habelə sahibkarlıqla məşğul olan fiziki şəxslərin iş xüsusiyyətlərinə uyğun olaraq ciddi hesabat blanklarının tərtibi və tətbiqi Qaydaları”nın 1.5-ci bəndinə uyğun olaraq, Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi haqqında Əsasnamə”nin 5.11-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Kollegiyası[^1]
 qərara alır:
 1. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyətinin Sərnişin Daşımaları üzrə Avtomatlaşdırılmış İdarəetmə Sisteminin çıxarışlarının uçotu Qaydaları” təsdiq edilsin (əlavə olunur).
 2. Hüquq şöbəsinə tapşırılsın ki, bu qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 (üç) gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
@@ -57,3 +57,8 @@ Sədr, Nəqliyyat, Rabitə və Yüksək Texnologiyalar naziri | Ramin Quluzadə
 3.2. Sistemin çıxarışlarının nömrələrinin sistemdə fərdiləşdirilməsi mərkəzləşdirilmiş qaydada təmin olunur.
 3.3. Aparılan ödənişin təsdiqi barədə çıxarış dərhal və ya ödəyicinin müraciəti əsasında istənilən vaxt, o cümlədən təkrar əldə edilə bilər.
 3.4. Sistem vasitəsi ilə aparılan ödənişlər haqqında məlumatlar “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikası Qanununun 29.1.4-cü maddəsində nəzərdə tutulmuş müddətdə elektron imza ilə təmin olunmuş elektron sənəd şəklində saxlanılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 sentyabr 2022-ci il tarixli KQ-12/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209231222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 sentyabr 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 sentyabr 2022-ci il tarixli KQ-12/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209231222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 sentyabr 2022-ci il) ilə preambulada “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” (birinci halda) sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
