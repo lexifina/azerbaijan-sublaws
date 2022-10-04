@@ -1,0 +1,9 @@
+“Azərbaycan Respublikasının vahid büdcə təsnifatının təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 11 oktyabr tarixli 440 nömrəli Qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 11 oktyabr tarixli 440 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 10, maddə 2155; 2019, № 3, maddələr 528, 534, 544, 563, 566, 568, № 4, maddə 753, № 5, maddələr 935, 945, 971, № 7, maddə 1325, № 8, maddə 1475, № 10, maddə 1677, № 11, maddə 1878, № 12, maddələr 2091, 2095; 2020, № 3, maddə 344, № 4, maddə 479, № 5, maddə 643, № 6, maddə 784, № 8, maddə 1134, № 9, maddə 1222, № 10, maddə 1273, № 11, maddələr 1403, 1408, № 12 (V kitab), maddələr 1589, 1597; 2021, № 2, maddə 203, № 3, maddələr 278, 288, 293, 300, 302, № 4, maddələr 395, 399, 404, 416, 417, 418, № 6 (IV kitab), maddə 695, № 7, maddələr 871, 874, № 8, maddələr 966, 973, № 9, maddə 1064, № 10, maddələr 1181, 1187, 1192, № 11, maddələr 1256, 1274, 1280, 1283; 2022, № 1, maddələr 53, 70, № 4, maddələr 377, 388, 398, 415, № 5, maddə 577; Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 4 iyul tarixli 256 nömrəli, 25 avqust tarixli 339 nömrəli, 15 sentyabr tarixli 351 nömrəli və 21 sentyabr tarixli 368 nömrəli qərarları) ilə təsdiq edilmiş “Azərbaycan Respublikasının büdcə gəlirlərinin təsnifatı”na aşağıdakı məzmunda 1.4.2.1.9.0-cı yarımmaddə əlavə edilsin:
+1 | 4 | 2 | 1 | 9 | 0 | Dövlət əmlakının idarəetməyə verilməsindən daxilolmalar
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 1 oktyabr 2022-ci il
+№ 379
