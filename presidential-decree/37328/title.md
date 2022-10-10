@@ -42,7 +42,7 @@ NİZAMNAMƏSİ
 3.1.2. yol təsərrüfatında vahid texniki, maliyyə, kredit və məqsədli investisiya siyasətinin əsaslarının işlənilib hazırlanmasında iştirak edir;
 3.1.3. təsərrüfat fəaliyyətinin həyata keçirilməsi ilə əlaqədar malların (işlərin və xidmətlərin) satın alınması üçün satınalmalar haqqında qanunvericilikdə nəzərdə tutulmuş qaydada tenderlərin (müsabiqələrin) keçirilməsini təşkil və təmin edir;
 3.1.4. müvafiq sahənin inkişaf etdirilməsinə dair təkliflər hazırlayır və aidiyyəti dövlət orqanlarına təqdim edir;
-3.1.5. Agentliyin, onun idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin iqtisadi və maliyyə vəziyyətinin təhlili və onların fəaliyyətinin səmərəliliyinin yüksəldilməsi məqsədi ilə tədbirlər görür;
+3.1.5. Agentliyin, onun idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların iqtisadi və maliyyə vəziyyətinin təhlili və onların fəaliyyətinin səmərəliliyinin yüksəldilməsi məqsədi ilə tədbirlər görür;[^1]
 3.1.6. təsərrüfat fəaliyyətinin həyata keçirilməsi zamanı ekoloji təhlükəsizlik normalarının tələblərinə riayət edilməsini, habelə ekologiyanın və əhalinin sağlamlığının mühafizəsi tələblərinin yerinə yetirilməsini təmin edir;
 3.1.7. avtomobil yollarının torpaq sahəsində qoruyucu meşə zolaqlarının və digər yaşıllıq sahələrinin salınması, bərpası, mühafizəsi məqsədi ilə tədbirlər görür;
 3.1.8. avtomobil yollarının torpaq sahələrində inşa edilmiş qanunsuz tikili və qurğuların inşasının qarşısının alınması ilə bağlı şəhərsalma və tikinti qanunvericiliyinə uyğun tədbirlər görür;
@@ -59,7 +59,7 @@ NİZAMNAMƏSİ
 3.1.19. təbii fəlakət və fövqəladə hallar zamanı hərəkətin müvəqqəti məhdudlaşdırılması zərurəti yaranmış avtomobil yolları barədə aidiyyəti dövlət qurumları qarşısında məsələ qaldırır;
 3.1.20. təbii fəlakətin nəticələrinin aradan qaldırılması məqsədi ilə avtomobil yollarının və yol qurğularının bərpası üzrə işlər həyata keçirir;
 3.1.21. avtomobil yollarının, habelə körpülərin, tunellərin və digər yol qurğularının tikintisi, yenidən qurulması, təmiri və bərpası üzrə layihə və smeta sənədlərinin şəhərsalma və tikinti qanunvericiliyində nəzərdə tutulmuş qaydada ekspertizasının keçirilməsi üçün tədbirlər görür;
-3.1.22. avtomobil yollarının, habelə körpülərin, tunellərin və digər yol qurğularının layihələndirilməsi, tikilməsi, idarə olunması, saxlanılması, qorunması, cari, orta və əsaslı təmiri, yenidən qurulması işlərinin yerinə yetirilməsi üçün lisenziya tələb olunduqda, həmin işləri lisenziya alınmadan yerinə yetirir;[^1]
+3.1.22. avtomobil yollarının, habelə körpülərin, tunellərin və digər yol qurğularının layihələndirilməsi, tikilməsi, idarə olunması, saxlanılması, qorunması, cari, orta və əsaslı təmiri, yenidən qurulması işlərinin yerinə yetirilməsi üçün lisenziya tələb olunduqda, həmin işləri lisenziya alınmadan yerinə yetirir;[^2]
 3.1.23. avtomobil yollarının, habelə körpülərin, tunellərin və digər yol qurğularının istismara qəbul edilməsi məqsədi ilə tədbirlər görür;
 3.1.24. qorunma (mühafizə) zolaqlarının hüdudlarının işarələnməsini həyata keçirir;
 3.1.25. yolkənarı xidmət obyektlərinin avtomobil yollarına birləşmələrinin tikilməsi, yenidən qurulması və təmiri işlərinin görülməsi üçün texniki şərtlər verir və ona nəzarəti həyata keçirir;
@@ -167,8 +167,11 @@ Azərbaycan Avtomobil Yolları Dövlət Agentliyinin strukturu
 2. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin təsərrüfat cəmiyyətləri.
 3. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin tabeliyində olan hüquqi şəxs statusuna malik olmayan təşkilatlar (idarələr).
 4. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin filial və nümayəndəlikləri.
+5. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin tabeliyində olan publik hüquqi şəxslər.[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 9 iyul 2020-ci il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 10 iyul 2020-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 875)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 9 iyul 2020-ci il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.22-ci yarımbəndi ləğv edilmişdir.
+[^1]: 10 oktyabr 2022-ci il tarixli 1853 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.5-ci, 3.1.11-ci, 3.1.31-ci, 4.7.6-cı, 4.7.21-ci, 4.7.27-ci yarımbəndlərinə, 5.4-cü və 7.4-cü bəndlərinə “təsərrüfat cəmiyyətlərinin” sözlərindən sonra “və tabeliyindəki digər qurumların” sözləri əlavə edilmişdir.
+[^2]: 9 iyul 2020-ci il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.22-ci yarımbəndi ləğv edilmişdir.
+[^3]: 10 oktyabr 2022-ci il tarixli 1853 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin strukturu”na yeni məzmunda 5-ci hissə əlavə edilmişdir.
