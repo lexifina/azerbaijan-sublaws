@@ -1,7 +1,9 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 “Azərbaycan Elm Fondu” publik hüquqi şəxsin yaradılması və “Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondunun Nizamnaməsi”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2010-cu il 19 fevral tarixli 223 nömrəli Fərmanının ləğv edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, ölkədə elmi fəaliyyətin inkişafının, elmin müxtəlif sahələrində aparılan elmi araşdırmaların səmərəliliyinin artırılmasının, o cümlədən elmi tədqiqatların stimullaşdırılmasının təmin edilməsi, bu sahədə dövlət dəstəyinin və dövlət idarəetmə mexanizmlərinin təkmilləşdirilməsi məqsədilə qərara alıram:
 1. Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondunun əsasında “Azərbaycan Elm Fondu” publik hüquqi şəxs yaradılsın.
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 2-ci, 4–6-cı və 8-ci hissələrinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 2. “Azərbaycan Elm Fondunun Nizamnaməsi” təsdiq edilsin (əlavə olunur).
 3. Azərbaycan Elm Fondu (bundan sonra – Fond) Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondunun hüquqi varisidir, onun hüquq və öhdəlikləri, habelə əmlakı Fonda keçir.
 4. Fondun nizamnamə fondu 4157866,0 (dörd milyon yüz əlli yeddi min səkkiz yüz altmış altı) manatdır.
@@ -199,3 +201,6 @@ NİZAMNAMƏSİ
 7.4. Fond öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Fondun ləğvi və yenidən təşkili
 Fondun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191) (Bu Fərman “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
