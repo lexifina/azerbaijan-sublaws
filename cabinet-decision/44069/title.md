@@ -230,9 +230,11 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 dekabr 2020-ci il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 dekabr 2020-ci il, № 275, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, V kitab, maddə 1613)
 2. 10 sentyabr 2021-ci il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 sentyabr 2021-ci il, № 193, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1055)
+3. 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 oktyabr 2022-ci il, “Xalq” qəzeti, 19 oktyabr 2022-ci il, № 228, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1221)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 dekabr 2020-ci il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin farmakonəzarət Qaydası”nın 2.1.3-cü yarımbəndində “(sağlamlıq imkanları məhdudluğuna)” sözləri “, o cümlədən, sağlamlıq imkanları məhdudluğuna” sözləri ilə əvəz edilmişdir.
+    15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin farmakonəzarət Qaydası”nın 2.1.3-cü yarımbəndindən “, o cümlədən, sağlamlıq imkanları məhdudluğuna” sözləri çıxarılmışdır.
 [^2]: 10 sentyabr 2021-ci il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin farmakonəzarət Qaydası”nın 2.1.6-cı yarımbəndində “Məhdud Məsuliyyətli Cəmiyyəti” sözləri “publik hüquqi şəxsi” sözləri ilə əvəz edilmişdir.
 [^3]: 10 sentyabr 2021-ci il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin farmakonəzarət Qaydası”nın 7.2-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
