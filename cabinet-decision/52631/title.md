@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Nazirlər Kabinetinin Yol hərəkətinin təşkili, tənzimlənməsi və təhlükəsizliyi üzrə Komissiyası haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 3 mart tarixli 93 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 3 mart tarixli 93 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 8, maddə 524; 2012, № 2, maddə 187; 2016, № 2 (II kitab), maddə 372, № 6, maddə 1213; 2018, № 3, maddə 611, № 4, maddə 792, № 5, maddə 1116, № 10, maddə 2143; 2019, № 8, maddə 1479, № 12, maddə 2050; 2020, № 12 (V kitab), maddə 1586; 2022, № 4, maddələr 379, 390; Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 24 aprel tarixli 91 nömrəli, 2017-ci il 19 sentyabr tarixli 377 nömrəli və 2022-ci il 5 oktyabr tarixli 384 nömrəli qərarları) ilə təsdiq edilmiş “Azərbaycan Respublikası Nazirlər Kabinetinin Yol hərəkətinin təşkili, tənzimlənməsi və təhlükəsizliyi üzrə Komissiyasının tərkibi”nin “Komissiyanın üzvləri:” hissəsinə “Azərbaycan Respublikası maliyyə nazirinin müavini” sözlərindən sonra “Azərbaycan Respublikası səhiyyə nazirinin müavini”, “Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müavini” və “Azərbaycan Respublikası elm və təhsil nazirinin müavini” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 19 oktyabr 2022-ci il
+№ 397
