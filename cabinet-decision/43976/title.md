@@ -12,3 +12,9 @@ Azərbaycan Respublikasına səfər edən əcnəbilərə çoxdəfəlik giriş vi
 Siyahısı
 1. Amerika Birləşmiş Ştatları.
 2. Koreya Respublikası.
+3. Pakistan İslam Respublikası.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 oktyabr 2022-ci il tarixli 398 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 oktyabr 2022-ci il, “Xalq” qəzeti, 22 oktyabr 2022-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1224)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 oktyabr 2022-ci il tarixli 398 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasına səfər edən əcnəbilərə çoxdəfəlik giriş vizalarının rəsmiləşdirilməsi üçün tutulan dövlət rüsumunun dərəcəsinin həmin əcnəbilərin vətəndaşı olduğu ölkələrdə Azərbaycan Respublikasının vətəndaşlarına münasibətdə tutulan rüsum səviyyəsində müəyyən olunduğu ölkələrin Siyahısı”na yeni məzmunda 3-cü hissə əlavə edilmişdir.
