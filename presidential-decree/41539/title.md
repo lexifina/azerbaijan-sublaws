@@ -9,13 +9,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.4. “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar Agentliyinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 6 noyabr tarixli 325 nömrəli Fərmanının 6.4-cü bəndinə uyğun olaraq Agentliyin balansına verilən dövlət əmlakının qiymətləndirilərək Agentliyin nizamnamə fondunda nəzərə alınması üçün müvafiq təkliflərini üç ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-4.5. innovasiya fəaliyyətinə təsir edəcək normativ hüquqi aktlar hazırlanarkən bu Fərmanın 6-cı hissəsinin icrasını nəzarətdə saxlasın;
+4.5. rəqəmsal inkişafa və innovasiya fəaliyyətinə təsir edəcək normativ hüquqi aktlar hazırlanarkən bu Fərmanın 6-cı hissəsinin icrasını nəzarətdə saxlasın;[^2]
 4.6. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 5. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi:
-5.1. Azərbaycan Respublikasının ərazisində innovasiya fəaliyyətinin dəstəklənməsi məqsədilə xarici dövlətlərin və beynəlxalq təşkilatların maliyyələşdirdikləri proqramların (layihələrin) əlaqələndirilməsini həyata keçirsin;
+5.1. Azərbaycan Respublikasının ərazisində rəqəmsal inkişafın və innovasiya fəaliyyətinin dəstəklənməsi məqsədilə xarici dövlətlərin və beynəlxalq təşkilatların maliyyələşdirdikləri proqramların (layihələrin) əlaqələndirilməsini həyata keçirsin;[^3]
 5.2. bu Fərmanın 6-cı hissəsində göstərilən normativ hüquqi aktların razılaşdırılması ilə bağlı tədbirlər görsün;
 5.3. Agentliyin vəsaitindən istifadə qaydasının layihəsini bir ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin.
-6. Mərkəzi icra hakimiyyəti orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər hazırladıqları innovasiya fəaliyyətinə təsir edəcək normativ hüquqi aktların normayaratma orqanına təqdim edilməzdən əvvəl “Normativ hüquqi aktlar haqqında” Azərbaycan Respublikası Konstitusiya Qanununun 46-cı maddəsinə uyğun olaraq Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ilə razılaşdırılmasını təmin etsinlər.
+6. Mərkəzi icra hakimiyyəti orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər və dövlət adından yaradılan publik hüquqi şəxslər hazırladıqları rəqəmsal inkişafa və innovasiya fəaliyyətinə təsir edəcək normativ hüquqi aktların normayaratma orqanına təqdim edilməzdən əvvəl “Normativ hüquqi aktlar haqqında” Azərbaycan Respublikası Konstitusiya Qanununun 46-cı maddəsinə uyğun olaraq Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi ilə razılaşdırılmasını təmin etsinlər.
 7. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Fərmanın 3-cü hissəsində göstərilən məbləğdə maliyyələşməni təmin etsin.
 8. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
@@ -174,7 +174,7 @@ NİZAMNAMƏSİ
 4.8.5. İdarə Heyətinin qərarları, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.9. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Agentliyin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
-5.1. Agentliyin nizamnamə fondunun məbləği 954 008 (doqquz yüz əlli dörd min səkkiz) manatdır.[^2]
+5.1. Agentliyin nizamnamə fondunun məbləği 954 008 (doqquz yüz əlli dörd min səkkiz) manatdır.[^4]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız Nizamnaməsində müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində bu Nizamnamə ilə müəyyən edilmiş vəzifələrinin icrası məqsədləri üçün sərəncam vermək hüququna malikdir.
@@ -196,7 +196,11 @@ Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirl
 3. Yüksək Texnologiyalar Mərkəzi, İnnovasiya Mərkəzi, laboratoriyalar, inkubatorlar.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 aprel 2020-ci il tarixli 981 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 9 aprel 2020-ci il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 398)
+2. 21 oktyabr 2022-ci il tarixli 1862 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 21 oktyabr 2022-ci il, “Xalq” qəzeti 22 oktyabr 2022-ci il № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1139)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 aprel 2020-ci il tarixli 981 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “ilkin nizamnamə fondu 500 000 (beş yüz min)” sözləri “nizamnamə fondu 954 008 (doqquz yüz əlli dörd min səkkiz)” sözləri ilə əvəz edilmişdir.
-[^2]: 7 aprel 2020-ci il tarixli 981 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar Agentliyinin Nizamnaməsi”nin 5.1-ci bəndində “ilkin nizamnamə fondunun məbləği 500 000 (beş yüz min)” sözləri “nizamnamə fondunun məbləği 954 008 (doqquz yüz əlli dörd min səkkiz)” sözləri ilə əvəz edilmişdir.
+    2. 21 oktyabr 2022-ci il tarixli 1862 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1–3-cü hissələr ləğv edilmişdir.
+[^2]: 21 oktyabr 2022-ci il tarixli 1862 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.5-ci bəndə və 6-cı hissəyə “innovasiya fəaliyyətinə” sözlərindən əvvəl “rəqəmsal inkişafa və” sözləri əlavə edilmişdir.
+[^3]: 21 oktyabr 2022-ci il tarixli 1862 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bəndə “innovasiya fəaliyyətinin” sözlərindən əvvəl “rəqəmsal inkişafın və” sözləri əlavə edilmişdir.
+[^4]: 7 aprel 2020-ci il tarixli 981 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar Agentliyinin Nizamnaməsi”nin 5.1-ci bəndində “ilkin nizamnamə fondunun məbləği 500 000 (beş yüz min)” sözləri “nizamnamə fondunun məbləği 954 008 (doqquz yüz əlli dörd min səkkiz)” sözləri ilə əvəz edilmişdir.

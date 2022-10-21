@@ -10,7 +10,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.1.3. Agentliyin icra orqanının yaradılması, onun səlahiyyətlərinin müəyyənləşdirilməsi və səlahiyyətlərinə vaxtından əvvəl xitam verilməsi;
 3.1.4. Agentliyin yenidən təşkili və ləğv edilməsi;
 3.2. Nazirliyə:
-3.2.1. bu Fərmanın 3.1-ci bəndində qeyd edilənlər istisna olunmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
+3.2.1. bu Fərmanın 3.1-ci bəndində qeyd edilənlər istisna olunmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.[^1]
 4. Agentlik “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı günədək Nazirliyin tabeliyində olan İnformasiya Texnologiyalarının İnkişafı Dövlət Fondu və “Yüksək Texnologiyalar Parkı” Məhdud Məsuliyyətli Cəmiyyəti öz fəaliyyətlərini davam etdirsinlər.
 5. Nazirlik:
 5.1. Agentliyin nizamnaməsinin və strukturunun layihələrini, habelə nizamnamə fondunun miqdarı barədə təkliflərini bir ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -29,3 +29,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 noyabr 2018-ci il
 № 325
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 oktyabr 2022-ci il tarixli 1862 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 21 oktyabr 2022-ci il, “Xalq” qəzeti 22 oktyabr 2022-ci il № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1139)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 oktyabr 2022-ci il tarixli 1862 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci və 3-cü hissələri ləğv edilmişdir.
