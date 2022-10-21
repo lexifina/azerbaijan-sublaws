@@ -3,10 +3,10 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, iqtisadiyyatın davamlı inkişafını və rəqabət qabiliyyətinin artırılmasını, müasir elmi və texnoloji nailiyyətlərə əsaslanan informasiya və kommunikasiya texnologiyaları sahələrinin genişləndirilməsini, elmi tədqiqatlar aparılmasını və yeni informasiya texnologiyalarının işlənilməsi üzrə müasir komplekslər yaradılmasını təmin etmək məqsədi ilə qərara alıram:
 1. Bakı şəhəri, Pirallahı rayonunda Yüksək Texnologiyalar Parkı (bundan sonra - “YT Park”) yaradılsın.[^1]
 2. Müəyyən edilsin ki, “YT Park” informasiya və kommunikasiya texnologiyaları, telekommunikasiya və kosmos, enerji səmərəliliyi sahələrində tədqiqatlar aparılması, yeni və yüksək texnologiyaların hazırlanması üçün zəruri infrastrukturu, maddi-texniki bazası və idarəetmə qurumları olan ərazidir.
-3. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi:[^2]
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi:[^2]
 3.1. “YT Park”ın fəaliyyətinin təşkili üçün bu Fərmanın 7.1.1-ci yarımbəndinə müvafiq olaraq ayrılmış ərazidə zəruri infrastrukturun yaradılması, xidmətlər göstərilməsinin və parkın fəaliyyətinin səmərəli həyata keçirilməsi üçün tədbirlər görülməsini;
 3.2. “YT Park”ın fəaliyyət istiqamətləri üzrə elmi tədqiqat və təcrübə-konstruktor işlərinin həyata keçirilməsi məqsədi ilə yerli və xarici elmi tədqiqat və ali təhsil müəssisələrinin fəaliyyətinin əlaqələndirilməsi, elmi-texniki və innovasiya sahələrində əməkdaşlığın təşkili və genişləndirilməsi üçün Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyi, Azərbaycan Respublikasının Təhsil Nazirliyi və Azərbaycan Milli Elmlər Akademiyası ilə birlikdə tədbirlər görülməsini təmin etsin.[^3]
-4. “YT Park”ın fəaliyyətinin təşkilini, idarə olunmasını və inkişaf etdirilməsini Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar Agentliyi həyata keçirir.[^4]
+4. “YT Park”ın fəaliyyətinin təşkilini, idarə olunmasını və inkişaf etdirilməsini Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində İnnovasiya və Rəqəmsal İnkişaf Agentliyi həyata keçirir.[^4]
 5. “Yüksək Texnologiyalar Parkı – “YT Park” Məhdud Məsuliyyətli Cəmiyyətində (bundan sonra – Cəmiyyət) ümumi yığıncağın səlahiyyətlərinin həyata keçirilməsi aşağıdakı dövlət orqanlarına həvalə edilsin:
 5.1. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinə:
 5.1.1. Cəmiyyətin strukturunun, işçilərinin say həddinin, əməkhaqqı sisteminin müəyyən olunması və xərclər smetasının təsdiq edilməsi;
@@ -40,16 +40,19 @@ Bakı şəhəri, 5 noyabr 2012-ci il
 4. 16 avqust 2016-cı il tarixli 1023 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 17 avqust 2016-cı il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 8, maddə 1384)
 5. 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 avqust 2017-ci il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 8, maddə 1521)
 6. 12 iyun 2019-cu il tarixli 735 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №6, maddə 1027)
+7. 21 oktyabr 2022-ci il tarixli 1859 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 21 oktyabr 2022-ci il, “Xalq” qəzeti 22 oktyabr 2022-ci il № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1136)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 sentyabr 2013-cü il tarixli 984 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “Sumqayıt şəhərində” sözləri “Bakı şəhəri, Pirallahı rayonunda” sözləri ilə əvəz edilmişdir.
 [^2]: 2 sentyabr 2014-cü il tarixli 247 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü və 4-cü hissələrdə, 5.1-ci və 5.2-ci bəndlərdə, 7.1.2-ci və 7.1.3-cü yarımbəndlərdə “İnformasiya Texnologiyaları” sözləri “Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü və 4-cü hissələrə, 5.1-ci və 5.2-ci bəndlərə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
+    21 oktyabr 2022-ci il tarixli 1859 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^3]: 14 may 2014-cü il tarixli 164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
     16 avqust 2016-cı il tarixli 1023 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddən “və Sənaye” sözləri çıxarılmışdır.
 [^4]: 12 iyun 2019-cu il tarixli 735 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4. “YT Park”ın fəaliyyətinin təşkili və idarə olunması məqsədi ilə Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində “Yüksək Texnologiyalar Parkı – “YT Park” Məhdud Məsuliyyətli Cəmiyyəti yaradılsın.
+    21 oktyabr 2022-ci il tarixli 1859 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində İnnovasiya və Rəqəmsal İnkişaf” sözləri ilə əvəz edilmişdir.
 [^5]: 12 iyun 2019-cu il tarixli 735 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci, 6-cı və 8-ci hissələr ləğv edilmişdir.
 [^6]: 16 sentyabr 2013-cü il tarixli 984 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.1.1-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
