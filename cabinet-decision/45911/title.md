@@ -2,7 +2,7 @@ Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 25-ci maddəsinə və Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 28 fevral tarixli 73-1 nömrəli Qərarı ilə təsdiq edilmiş “Yoluxucu, parazitar və kütləvi qeyri-yoluxucu xəstəliklərin əmələ gəlməsi, yaxud yayılması təhlükəsi yarandıqda karantin-təşkilat, profilaktika və digər zəruri tədbirlərin görülməsi Qaydaları”na əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Müəyyən edilsin ki:
-1.1. 2022-ci il 1 noyabr saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
+1.1. 2023-cü il 1 yanvar saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
 1.1.1. yük daşımaları istisna olmaqla, ölkə ərazisinə yerüstü və hava nəqliyyatı ilə giriş-çıxışın dayandırılması;
 1.1.2. ölkənin şəhər və rayonlarından yerustü və hava nəqliyyatı ilə sərnişin daşımalarının dayandırılması; [^2]
 1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Mingəçevir, Şəki, Lənkəran şəhərlərinin, Ağstafa, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba və Xaçmaz rayonlarının inzibati ərazisinə giriş-çıxışın dayandırılması;[^3]
@@ -108,7 +108,8 @@ Fəaliyyətinə icazə verilən sahələr
 31. 5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 mart 2022-ci il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 258)
 32. 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 417)
 33. 20 iyun 2022-ci il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 iyun 2022-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 6, maddə 673)
-34. 23 avqust 2022-ci il tarixli 325 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı 23 avqust 2022-ci il, “Xalq” qəzeti 24 avqust 2022-ci il, № 180)
+34. 23 avqust 2022-ci il tarixli 325 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı 23 avqust 2022-ci il, “Xalq” qəzeti 24 avqust 2022-ci il, № 180, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1012)
+35. 27 oktyabr 2022-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 27 oktyabr 2022-ci il, “Xalq” qəzeti, 28 oktyabr 2022-ci il, № 236)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin mətnində “30 sentyabr saat 00:00-dək” sözləri “2 noyabr saat 06:00-dək” sözləri ilə əvəz edilmişdir.
@@ -128,6 +129,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə1.1-ci bəndində “may” sözü “iyul” sözü ilə əvəz edilmişdir.
     20 iyun 2022-ci il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “iyul” sözü “sentyabr” sözü ilə əvəz edilmişdir.
     23 avqust 2022-ci il tarixli 325 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndində “sentyabr” sözü “noyabr” sözü ilə əvəz edilmişdir.
+    27 oktyabr 2022-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “2022-ci il 1 noyabr” sözləri “2023-cü il 1 yanvar” sözləri ilə əvəz edilmişdir.
 [^2]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-ci, 1.1.2-1-ci, 1.1.6-cı, 1.1.13-cü, 1.2.1-ci, 1.2.4-cü, 1.2.6-cı yarımbəndlər və 1.3-cü bənd ləğv edilmişdir.
 [^3]: 13 oktyabr 2020-ci il tarixli 386 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
     14 oktyabr 2020-ci il tarixli 390 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci yarımbəndə “Kiş kəndinə,” sözlərindən sonra “Lənkəran rayonunun Şağlaküçə və Şıxəkəran kəndlərinə, Quba şəhərinə, Quba rayonunun Rustov və Zərdabi kəndlərinə” sözləri əlavə edilmişdir.
