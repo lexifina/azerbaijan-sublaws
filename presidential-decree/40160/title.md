@@ -2,7 +2,7 @@ Azərbaycan Respublikasının “Azərkosmos” Açıq Səhmdar Cəmiyyəti ilə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 17-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikasının “Azərkosmos” Açıq Səhmdar Cəmiyyəti ilə Fransa Respublikasının Milli Kosmik Tədqiqatlar Mərkəzi arasında kosmos sahəsində birgə fəaliyyətlərə dair 2018-ci il iyulun 20-də Paris şəhərində imzalanmış Çərçivə Sazişi təsdiq edilsin.
-2. Bu Fərmanın 1-ci hissəsində göstərilən Çərçivə Sazişi qüvvəyə mindikdən sonra “Azərkosmos” Açıq Səhmdar Cəmiyyəti onun müddəalarının həyata keçirilməsini təmin etsin.
+2. Bu Fərmanın 1-ci hissəsində göstərilən Çərçivə Sazişi qüvvəyə mindikdən sonra Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos) onun müddəalarının həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi Çərçivə Sazişinin qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Fransa Respublikasının Milli Kosmik Tədqiqatlar Mərkəzinə bildiriş göndərsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -24,3 +24,5 @@ kosmik məkandan dinc məqsədlərlə istifadə sahəsində birgə fəaliyyətl�
 Tərəflər arasında onların qarşılıqlı mənfəəti üçün kosmos sahəsində əməkdaşlıq fəaliyyətlərinin həyata keçirilməsini asanlaşdıracaq çərçivənin müəyyən olunmasını və yaradılmasını istəyərək;
 gələcək belə əməkdaşlıq fəaliyyətlərinin hər bir Tərəfə fayda verə biləcəyindən əmin olaraq;
 bununla, hər iki Tərəf aşağıdakılar barədə razılığa gəldilər:
+
+[^1]: 29 oktyabr 2022-ci il tarixli 1870 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Azərkosmos” Açıq Səhmdar Cəmiyyəti” sözləri “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” sözləri ilə əvəz edilmişdir.

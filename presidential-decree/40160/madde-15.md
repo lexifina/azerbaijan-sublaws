@@ -8,3 +8,6 @@ Azərbaycan Respublikasının | Fransa Respublikasının
 Cəmiyyəti adından | Tədqiqatlar Mərkəzi adından
 Rəşad NƏBİYEV, | Jean-Yves LE GALL,
 sədr | prezident
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 oktyabr 2022-ci il tarixli 1870 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 29 oktyabr 2022-ci il, “Xalq” qəzeti, 30 oktyabr 2022-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1147)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
