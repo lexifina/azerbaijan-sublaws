@@ -1,0 +1,2 @@
+Maddə 4
+Göstərilən xidmətlərin və göndərilmiş malların həcmi, nomenklaturası, qiymətləri, habelə qarşılıqlı hesablaşma qaydaları və şərtləri təsərrüfat subyektləri arasında bağlanan müvafiq müqavilələrdə öz əksini tapır. Tərəflər, əgər Tərəflərin dövlətlərinin qanunvericiliklərində başqa hal nəzərdə tutulmayıbsa, təsərrüfat subyektləri arasında bağlanmış müqavilələrdən irəli gələn öhdəliklərə görə məsuliyyət daşımırlar.
