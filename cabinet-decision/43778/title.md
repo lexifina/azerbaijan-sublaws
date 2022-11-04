@@ -35,7 +35,7 @@ QAYDASI
 3.2. Məzuniyyət vaxtı üçün orta əmək haqqının hesablanması zamanı aşağıdakı ödənişlər nəzərə alınmır:
 3.2.1. birdəfəlik xarakter daşıyan mükafatların bütün növləri, yubiley və bayram günləri, anadan olan günlərlə bağlı və digər analoji hallarda verilən həvəsləndirici ödənişlər;
 3.2.2. ilk dəfə hakim vəzifəsinə təyin olunan şəxslərə hakimlik fəaliyyətinin birinci ilində və sonrakı 4 (dörd) il ərzində ildə bir dəfə ödənilən birdəfəlik yardım;
-3.2.3. müalicə olunması üçün verilən iki aylıq əmək haqqı məbləğində pul təminatı;
+3.2.3. müalicə olunması üçün verilən iki aylıq əmək haqqı məbləğində pul təminatı;[^1]
 3.2.4. məzuniyyətə çıxdıqda verilən iki aylıq əmək haqqı məbləğində müavinət;
 3.2.5. ezamiyyə xərcləri;
 3.2.6. birinci instansiya məhkəmələrinin hakimlərinə verilən dəftərxana ləvazimatlarının dəyəri;
@@ -51,3 +51,8 @@ Burada:
 Ə1, Ə2...- son kütləvi artımdan sonra vəzifə maaşının əvvəlki kütləvi artım dövrlərində vəzifə maaşlarına olan nisbətindən alınan təshih əmsalları;
 N - məzuniyyət haqqı hesablanarkən nəzərə alınan ayların sayı.
 4.2. Məzuniyyət vaxtı üçün orta əmək haqqı əmsallaşdırılarkən, vəzifə maaşına faizlə (əmsalla) müəyyən edilməyən əlavələr əmsallaşdırılmır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 noyabr 2022-ci il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 3 noyabr 2022-ci il, “Xalq” qəzeti, 11 noyabr 2022-ci il, № 245, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1341)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 noyabr 2022-ci il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hakimlərə məzuniyyət haqqının hesablanması Qaydası”nın 3.2.3-cü və 3.2.4-cü yarımbəndləri ləğv edilmişdir.
