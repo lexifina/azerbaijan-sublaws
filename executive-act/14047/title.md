@@ -207,12 +207,12 @@ Bilməlidir: Azərbaycan Respublikasının kütləvi informasiya sahəsinə dair
 Bilməlidir: Azərbaycan Respublikasının kütləvi informasiya sahəsinə dair qanunvericilik aktlarını; televiziya verilişlərinin bədii səviyyəsinə qoyulan tələbləri əks etdirən qərar, sərəncam, əmr və digər rəhbər sənədləri; ictimai-siyasi hadisələri; respublikada və xarici ölkələrdə iqtisadi, elmi və mədəni həyatda baş verən dəyişiklik və perspektivləri, texniki vasitələri və televiziya proqramlarının yaradılması texnologiyasını; ədəbi redaktəni, danışıq texnikasını, müasir ədəbi ifadəni, kadrda iş metodunu, müəllif hüquqlarının və iqtisadiyyatın və əmək qanunvericiliyinin əsaslarını, müəllif müqavilələrinin bağlanılması qaydalarını; yaradıcı işçilərin əməyinin təşkili və ödənilməsi üzrə normativ aktları və tövsiyələri; əməyin mühafizəsi, təhlükəsizlik texnikası və yanğından mühafizə norma və qaydalarını.
 Ödəniş dərəcələrinə ixtisas tələbləri: ali ixtisas təhsili.
 10-cu dərəcə: jurnalist vəzifəsində 1 ildən az olmayaraq əmək stajı olduqda;
-11 -ci dərəcə: şərhçi vəzifəsində 2 ildən az olmayaraq əmək stajı olduqda;
+11-ci dərəcə: şərhçi vəzifəsində 2 ildən az olmayaraq əmək stajı olduqda;
 12-ci dərəcə: şərhçi vəzifəsində 4 ildən az olmayaraq əmək stajı olduqda;
 13-cü dərəcə: şərhçi vəzifəsində 5 ildən az olmayaraq əmək stajı olmaqla yanaşı yüksək peşəkarlıqla materialların yaradıcı fərdi hazırlığını, açıqlanan amillərin dərin təhlilini aparmaq bacarığı olduqda.
 Televiziyanın tərcüməçi surdoloqu
-Əmək funksiyası. Diktor və ya aparıcıdan aldığı məlumatın düzgün lüğəti mənasını aydın, dəqiq və səlist sürətdə kar dinləyicilərə jest və mimika ilə çatdırır. Mətndə rast gəldiyi əcnəbi sözlərin dəqiq mimiki tərcüməsi olmadıqda onu daktil əlifbası ilə (əl əlifbası) ilə tərcümə edir. Mimiki tərcüməsi olmayan bəzi mürəkkəb sözləri lüğəti mənaca başqa oxşar sözlərlə əvəz edərək kar dinləyicilərə tərcümə edir.
-Bilməlidir: jest, mimika və əl hərəkətləri ilə kar tamaşaçılara məlumatı cəld tərcümə etməyi; günün yeniliklərini; respublikada və xarici ölkələrdə baş verən ictimai-siyasi hadisələri və yenilikləri.
+Əmək funksiyası. Diktor və ya aparıcıdan aldığı məlumatın düzgün lüğəti mənasını aydın, dəqiq və səlist sürətdə eşitmə qabiliyyəti tam məhdud olan dinləyicilərə jest və mimika ilə çatdırır. Mətndə rast gəldiyi əcnəbi sözlərin dəqiq mimiki tərcüməsi olmadıqda onu daktil əlifbası ilə (əl əlifbası) ilə tərcümə edir. Mimiki tərcüməsi olmayan bəzi mürəkkəb sözləri lüğəti mənaca başqa oxşar sözlərlə əvəz edərək eşitmə qabiliyyəti tam məhdud olan dinləyicilərə tərcümə edir.
+Bilməlidir: jest, mimika və əl hərəkətləri ilə eşitmə qabiliyyəti tam məhdud olan tamaşaçılara məlumatı cəld tərcümə etməyi; günün yeniliklərini; respublikada və xarici ölkələrdə baş verən ictimai-siyasi hadisələri və yenilikləri.[^1]
 Ödəniş dərəcələrinə ixtisas tələbləri: ali ixtisas təhsili və xüsusi təhsil.
 11-ci dərəcə: tərcüməçi vəzifəsində 1 ildən az olmayaraq əmək stajı olduqda;
 12-ci dərəcə: televiziyanın tərcüməçi surdoloqu vəzifəsində 2 ildən az olmayaraq əmək stajı olduqda;
@@ -384,3 +384,8 @@ Bilməlidir: televiziya verilişlərinin bədii səviyyəsinin yüksəldilməsin
 6-cı dərəcə: referent vəzifəsində 2 ildən az olmayaraq əmək stajı, orta ixtisas təhsili və ya ümumi orta təhsili olmaqla yanaşı xüsusi hazırlığı olduqda;
 7-ci dərəcə: iş stajına tələb qoyulmadan ali təhsili olduqda;
 8-ci dərəcə: ali təhsil və referent vəzifəsində 3 ildən az olmayaraq əmək stajı.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 oktyabr 2022-ci il tarixli 22050000319 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210310319, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 oktyabr 2022-ci il tarixli 22050000319 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210310319, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2022-ci il) ilə “Televiziya və radio verilişləri sahəsinə aid olan qulluqçu vəzifələrinin Vahid Tarif - İxtisas Sorğu Kitabçası”nın (hissə 62) “Tarif-ixtisas xüsusiyyətləri”nin “II.Mütəxəssislər” bölməsinin “Televiziyanın tərcüməçi surdoloqu” hissəsinin birinci abzasının birinci, üçüncü cümlələrində və ikinci abzasında “kar” sözü “eşitmə qabiliyyəti tam məhdud olan” sözləri ilə əvəz edilmişdir.
