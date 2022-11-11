@@ -26,4 +26,9 @@ Reklama dair texniki şərtlər pasportu mülkiyyətçiyə təqdim edildikdən s
 10.1. operativ və xüsusi təyinatlı nəqliyyat vasitələri;
 10.2. təhlükəli yüklərin daşınması təyinatlı nəqliyyat vasitələri.
 11. Operativ və xüsusi təyinatlı nəqliyyat vasitələrinin rəng qrafikasına, təsvirinə oxşar reklamların nəqliyyat vasitələrində yayımına, nəqliyyat vasitələrində reklam yerləşdirilməsi üçün işıq əks etdirən və gözqamaşdırıcı lak-rəng materiallarından istifadə olunmasına, yol hərəkəti iştirakçılarının yol şəraitini qiymətləndirilməsinə maneə törədən, habelə xarici görünüşü və təsviri ilə yol hərəkətinin təşkilində istifadə edilən texniki vasitələrə oxşar olan reklamların nəqliyyat vasitələrinin üzərində və salonunda yayımlanmasına icazə verilmir.
-12. Nəqliyyat vasitələrində yerləşdirilən reklam “Reklam haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş reklama dair ümumi tələblərə uyğun olmalıdır.
+12. Nəqliyyat vasitələrində yerləşdirilən reklam “Reklam haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş reklama dair ümumi tələblərə, Şuşa şəhərinin ərazisində, həmçinin “Azərbaycanın mədəniyyət paytaxtı – Şuşa şəhəri haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olmalıdır.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 noyabr 2022-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 noyabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1347)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 noyabr 2022-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrində reklamın yerləşdirilməsi Normaları”nın 12-ci hissəsinə “tələblərə” sözündən sonra “, Şuşa şəhərinin ərazisində, həmçinin “Azərbaycanın mədəniyyət paytaxtı – Şuşa şəhəri haqqında” Azərbaycan Respublikası Qanununun tələblərinə” sözləri əlavə edilmişdir.

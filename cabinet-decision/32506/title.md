@@ -13,7 +13,7 @@ QAYDASI
 1.2. Bu Qayda televiziya proqramlarında (verilişlərində), açıq məkanda, teatr tamaşası, kino, konsert və digər kütləvi tədbirlər xidməti göstərilərkən qaçan sətirlə yayımlanan reklamın təqdim olunmasına qoyulan tələbləri müəyyən edir.
 1.3. Qaçan sətir reklamın elektron vasitələrlə mətnlə və (və ya) qrafiklə, hərəkət edən şəkildə verilməsidir.
 1.4. Nəqliyyat vasitələrində qaçan sətirlə reklam yayımlayan elektron tabloların yerləşdirilməsinə yol verilmir.
-1.5. Qaçan sətirlə yayımlanan reklam “Reklam haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş reklama dair ümumi tələblərə uyğun olmalıdır.
+1.5. Qaçan sətirlə yayımlanan reklam “Reklam haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş reklama dair ümumi tələblərə, Şuşa şəhərinin ərazisində, həmçinin “Azərbaycanın mədəniyyət paytaxtı – Şuşa şəhəri haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olmalıdır.[^1]
 2. Televiziya proqramlarında (verilişlərində) qaçan sətirlə yayımlanan reklam
 2.1. Televiziya proqramlarında (verilişlərində) qaçan sətirlə reklamın yayımı xüsusi reklam bildirişi, yaxud “R” işarəsi ilə müşayiət olunmalıdır.
 2.2. Yayımlanan televiziya proqramının (verilişinin) kadrına qaçan sətirlə yerləşdirilən reklam kadrın aktiv hissəsinin 7 faizindən çox sahəsini tutmamalıdır.
@@ -23,10 +23,10 @@ QAYDASI
 2.6. Qaçan sətirlə verilən reklamın (sosial reklam istisna olmaqla) vaxtı televiziyada yayımlanan reklamın ümumi vaxtına daxildir.
 2.7. Azərbaycan Respublikasının Milli Məclisi sessiyalarının, rəsmi dövlət tədbirlərinin, Azərbaycan Respublikası Prezidentinin, Azərbaycan Respublikası Baş nazirinin, Azərbaycan Respublikası Milli Məclisi sədrinin və Azərbaycan Respublikasının Konstitusiya Məhkəməsi sədrinin çıxışlarının yayımı zamanı qaçan sətirlə reklam verilə bilməz.
 2.8. Siyasi verilişlərdə və xəbər proqramlarında qaçan sətirlə reklamın yayımlanmasına yol verilmir.
-2.9. Uşaq verilişlərində alkoqollu və energetik içkilərin və dini proqramlarda (verilişlərdə) alkoqollu içkilərin qaçan sətirlə reklamı verilə bilməz.[^1]
+2.9. Uşaq verilişlərində alkoqollu və energetik içkilərin və dini proqramlarda (verilişlərdə) alkoqollu içkilərin qaçan sətirlə reklamı verilə bilməz.[^2]
 2.10. Azərbaycan Respublikası Prezidenti tərəfindən elan edilmiş matəm günlərində televiziya proqramlarında (verilişlərində) qaçan sətirlə reklamın yayımlanması qadağandır.
 3. Açıq məkanda qaçan sətirlə yayımlanan reklam
-3.1. “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.8-ci maddəsində nəzərdə tutulmuş lövhələr (yazılar) reklam qurğuları və yerləşdirilməsinə icazə alınması tələb olunan reklam hesab edilmir.[^2]
+3.1. “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.8-ci maddəsində nəzərdə tutulmuş lövhələr (yazılar) reklam qurğuları və yerləşdirilməsinə icazə alınması tələb olunan reklam hesab edilmir.[^3]
 3.2. Avtomobil yollarının torpaq sahəsində qaçan sətirlə reklam yayımlayan qurğuların yerləşdirilməsi qadağandır.
 3.3. Açıq məkanda qaçan sətirlə reklam yayımlayan qurğular yerləşdirildiyi ərazinin estetik görünüşünə xələl gətirməməli, mühəndis qurğuları üzərində yerləşdirildikdə isə estetik və konstruksiya baxımından həmin qurğunun ümumi görkəmini pozmamalıdır.
 3.4. Reklam, o cümlədən sosial reklamla bağlı sifariş olmadığı halda, reklam qurğusunun reklam mətni olmadan və yaxud təsvirsiz qalmasına yol verilmir.
@@ -40,8 +40,9 @@ QAYDASI
 3. 8 oktyabr 2020-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 oktyabr 2020-ci il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1270)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 8 oktyabr 2020-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 2.9-cu bəndinə “Uşaq verilişlərində” sözlərindən sonra “alkoqollu və energetik içkilərin” sözləri əlavə edilmişdir.
-[^2]: 13 iyul 2018-ci il tarixli 295 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 3.1-ci bəndi yeni redaksiyada verilmişdir.
+[^1]: 5 noyabr 2022-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 1.5-ci bəndinə “ümumi tələblərə” sözlərindən sonra “, Şuşa şəhərinin ərazisində, həmçinin “Azərbaycanın mədəniyyət paytaxtı – Şuşa şəhəri haqqında” Azərbaycan Respublikası Qanununun tələblərinə” sözləri əlavə edilmişdir.
+[^2]: 8 oktyabr 2020-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 2.9-cu bəndinə “Uşaq verilişlərində” sözlərindən sonra “alkoqollu və energetik içkilərin” sözləri əlavə edilmişdir.
+[^3]: 13 iyul 2018-ci il tarixli 295 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 3.1-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.1. Birbaşa aid olduğu xidmət, ticarət və digər obyektlərin giriş hissəsində, divarında yerləşdirilən və həmin obyektlərin adını, mənsubiyyətini, fəaliyyət növünü, ünvanını və iş rejimini istehlakçıya çatdıran, habelə ölçüsündən asılı olmayaraq, şəhər informasiya stendlərində qeyri-kommersiya məqsədi ilə qaçan sətirlə yerləşdirilən elanlar, həmçinin dövlət orqanlarına aid lövhələr reklam daşıyıcıları hesab edilmir.
     10 iyul 2019-cu il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 3.1-ci bəndində “daşıyıcıları” sözü “qurğuları” sözü ilə əvəz edilmişdir.
