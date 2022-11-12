@@ -13,7 +13,7 @@ həmin Əsasnamənin 33-cü maddəsinin ikinci hissəsində nəzərdə tutulmuş
 3. Müəyyən edilsin ki,
 3.1. “Dövlət vergi orqanlarında xidmət haqqında” Əsasnamənin 5-ci maddəsində (geyim formasının və fərqlənmə nişanlarının nümunəsinin müəyyənləşdirilməsinə dair), 16-cı maddəsinin ikinci hissəsində, 17-ci maddəsində, 19-cu maddəsinin birinci cümləsində, 20-ci maddəsində, 30-cu maddəsində, 33-cü maddəsinin birinci hissəsinin axırıncı abzasında, 74-cü maddəsinin birinci cümləsində və 78-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^2]
 3.2. həmin Əsasnamənin 5-ci maddəsində (geyim formasının və fərqlənmə nişanlarının təchizat normasını və istifadə müddətlərinin müəyyənləşdirilməsinə dair), 6-cı, 33-cü maddəsinin ikinci hissəsində və 55-ci maddəsinin birinci hissəsində (birinci halda) nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^3]
-3.3. həmin Əsasnamənin 5-1-ci maddəsində, 8-ci maddəsinin ikinci hissəsində, 14-cü maddəsində, 19-cu maddəsinin ikinci cümləsində, 31-ci maddəsində, 38-ci maddəsində, 43-cü maddəsində, 44-cü maddəsində, 45-ci maddəsinin 3-cü bəndində, 52-ci maddəsində, 53-cü maddəsinin birinci və ikinci hissələrində, 55-ci maddəsinin birinci hissəsində (ikinci halda), 57-ci maddəsində, 71-ci maddəsində, 75-ci maddəsinin ikinci hissəsində, 76-cı maddəsində, 79-cu maddəsində, 80-ci maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir;[^4]
+3.3. həmin Əsasnamənin 5-1-ci maddəsində, 8-ci maddəsinin ikinci hissəsində, 14-cü maddəsində, 19-cu maddəsinin ikinci cümləsində, 31-ci maddəsində, 38-ci maddəsində, 43-cü maddəsində, 44-cü maddəsində, 45-ci maddəsinin 3-cü bəndində, 52-ci maddəsində, 53-cü maddəsinin birinci və ikinci hissələrində, 55-ci maddəsinin birinci hissəsində (ikinci halda), 57-ci maddəsində, 71-ci maddəsində, 75-ci maddəsinin ikinci hissəsində, 76-cı maddəsində, 79-cu maddəsində, 80-ci maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;[^4]
 3.4. həmin Əsasnamənin 17-ci maddəsində “məhkəmə və” sözlərindən sonra “müvafiq icra hakimiyyəti orqanları” dedikdə Azərbaycan Respublikasının Daxili işlər Nazirliyi, Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi, Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti və Azərbaycan Respublikasının Dövlət Gömrük Komitəsi başa düşülür.[^5]
 4. Dövlət vergi orqanlarında xidmət haqqında" Əsasnamənin 20-ci maddəsinə əsasən vergi orqanlarının vəzifəli şəxslərinin mövcud fərdi rütbələri həmin Əsasnamə ilə nəzərdə tutulmuş xüsusi rütbələrə aşağıdakı qaydada bərabər tutulsun:[^6]
 Ali dövlət vergi xidməti müşaviri | Azərbaycan Respublikasının Həqiqi dövlət vergi xidməti müşaviri
@@ -24,44 +24,43 @@ Ali dövlət vergi xidməti müşaviri | Azərbaycan Respublikasının Həqiqi d
 2-ci dərəcəli dövlət vergi xidməti müşaviri | 2-ci dərəcəli müfəttiş
 3-cü dərəcəli dövlət vergi xidməti müşaviri | 3-cü dərəcəli müfəttiş
 5. “Dövlət vergi orqanlarında xidmət haqqında” Əsasnamənin 30-cu maddəsinə əsasən vergi orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələrin və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı təsdiq edilsin (əlavə olunur).[^7]
-6. “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin geyim forması və fərqləndirmə nişanları haqqında” Əsasnamə təsdiq edilsin (əlavə olunur).[^8]
+[^8]6. “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında” Əsasnamə təsdiq edilsin (əlavə olunur). [^9]
 Azərbaycan Respublikasının Prezidenti HEYDƏR ƏLİYEV
 Bakı şəhəri, 19 iyul 2001-ci il
 № 539
 Əlavə 1 Azərbaycan Respublikası Prezidentinin 2005-ci il 9 fevral tarixli 195 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin
+[^10]Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələrin və bu vəzifələrə uyğun xüsusi rütbələrin[^11]
 SİYAHISI
 Vəzifənin adı | Xüsusi rütbənin adı
-Azərbaycan Respublikası Vergilər Nazirliyinin aparatı[^9]
-Azərbaycan Respublikasının vergilər naziri | Azərbaycan Respublikasının Həqiqi dövlət vergi xidməti müşaviri
-Azərbaycan Respublikası vergilər nazirinin birinci müavini | 1-ci dərəcəli dövlət vergi xidməti müşaviri
-Azərbaycan Respublikası vergilər nazirinin müavini | 2-ci dərəcəli dövlət vergi xidməti müşaviri
-Azərbaycan Respublikası vergilər nazirinin müşaviri | 3-cü dərəcəli dövlət vergi xidməti müşaviri
-Azərbaycan Respublikası Vergilər Nazirliyinin aparatında departamentin baş direktoru[^10] | 3-cü dərəcəli dövlət vergi xidməti müşaviri
-Azərbaycan Respublikası vergilər nazirinin vergi cinayətlərinin ibtidai araşdırılması məsələləri üzrə müşaviri | 3-cü dərəcəli dövlət ədliyyə müşaviri
-Vergilər Nazirliyinin sisteminə daxil olan vergi orqanları və təşkilatları
-Naxçıvan MR-ın vergilər naziri | 2-ci dərəcəli dövlət vergi xidməti müşaviri
-Departamentin baş direktoru[^11] | 3-cü dərəcəli dövlət vergi xidməti müşaviri
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Aparatı
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin rəisi | Azərbaycan Respublikasının Həqiqi dövlət vergi xidməti müşaviri, 1-ci dərəcəli dövlət vergi xidməti müşaviri
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti rəisinin müavini | 2-ci dərəcəli dövlət vergi xidməti müşaviri
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Aparatının rəhbəri | 3-cü dərəcəli dövlət vergi xidməti müşaviri
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Aparatında baş idarənin rəisi | 3-cü dərəcəli dövlət vergi xidməti müşaviri
+Digər vergi qurumları
+Naxçıvan Muxtar Respublikasının Dövlət Vergi Xidmətinin rəisi | 2-ci dərəcəli dövlət vergi xidməti müşaviri
+Vergi Cinayətlərinin İbtidai Araşdırılması Baş İdarəsinin rəisi | 3-cü dərəcəli dövlət ədliyyə müşaviri
+Digər baş idarənin rəisi | 3-cü dərəcəli dövlət vergi xidməti müşaviri
 Tədris Mərkəzinin rəisi | 3-cü dərəcəli dövlət vergi xidməti müşaviri
  | Əlavə 2 Azərbaycan Respublikası Prezidentinin 2008-ci il 8 may tarixli, 761 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında[^12]
 ƏSASNAMƏ
 Birinci bölmə.
 ƏSAS MÜDDƏALAR
-1. Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxslərinin xüsusi geyim forması—geyim predmetləri və fərqləndirmə nişanlarının komplektidir.
-2. Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxslərinin xüsusi geyim formasının predmetlərinə aiddir:
+1. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin (bundan sonra – Dövlət Vergi Xidməti) vəzifəli şəxslərinin xüsusi geyim forması—geyim predmetləri və fərqləndirmə nişanlarının komplektidir. [^13]
+2. Dövlət Vergi Xidmətinin vəzifəli şəxslərinin xüsusi geyim formasının predmetlərinə aiddir: [^14]
 Üst geyimləri—palto, yarımpalto, plaş, yarımplaş, kurtka, gödəkcə, ikitərəfli kurtka, kamuflyaj, pencək, şalvar, yubka.
 Baş geyimləri—furajka, yay furajkası, şlyapa, beysbolka, qış papağı.
 Digər geyim növləri və aksessuarları—köynəklər, puloverlər, şərflər, qalstuklar, qalstuk üçün sıxaclar, ayaqqabılar, kəmərlər, çantalar, corablar.
-Xüsusi geyim formasını Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxsləri daşıya bilər.
-Xüsusi geyim formasını daşıma hüququ olmayan vətəndaşların Vergilər Nazirliyinin vəzifəli şəxslərinin fərqləndirmə nişanı olan xüsusi geyim formasını daşıması qadağandır.
-Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxsləri xüsusi geyim formasını Azərbaycan Respublikası vergilər nazirinin təsdiq etdiyi əmrində göstərilən qaydada daşıyır.
-Xüsusi geyim forması ilə təminetmə və daşıma qaydaları Azərbaycan Respublikasının vergilər naziri tərəfindən müəyyən edilir.
+Xüsusi geyim formasını Dövlət Vergi Xidmətinin vəzifəli şəxsləri daşıya bilər.
+Xüsusi geyim formasını daşıma hüququ olmayan vətəndaşların Dövlət Vergi Xidmətinin vəzifəli şəxslərinin fərqləndirmə nişanı olan xüsusi geyim formasını daşıması qadağandır. [^15]
+Dövlət Vergi Xidmətinin vəzifəli şəxsləri xüsusi geyim formasını Dövlət Vergi Xidməti rəisinin təsdiq etdiyi əmrində göstərilən qaydada daşıyır. [^16]
+Xüsusi geyim forması ilə təminetmə və daşıma qaydaları Azərbaycan Respublikasının vergilər naziri tərəfindən müəyyən edilir. [^17]
 İkinci bölmə.
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN GEYİM FORMALARININ DAŞINMASI
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN GEYİM FORMALARININ DAŞINMASI[^18]
 Fəsil. I
 MƏRASİM GEYİM FORMALARININ TƏRKİBİ VƏ DAŞINMA QAYDALARI
-Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxslərinin mərasim geyim formalarının tərkibinə aşağıdakı geyim növləri aiddir:
+Dövlət Vergi Xidmətinin vəzifəli şəxslərinin mərasim geyim formalarının tərkibinə aşağıdakı geyim növləri aiddir: [^19]
 · Yay geyimləri və geyim aksessuarları:
 · Kişilər üçün furajka—göy rəngli,
 · Qadınlar üçün şlyapa—göy rəngli
@@ -99,7 +98,7 @@ Kişi və qadınlar üçün
 · Qış çəkməsi (qadınlarda uzunboğaz çəkmə)—qara rəngli dəridən
 Fəsil II
 GÜNDƏLİK GEYİM FORMALARININ TƏRKİBİ VƏ DAŞINMA QAYDALARI
-Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxslərinin xüsusi geyim formasının tərkibinə aşağıdakı xüsusi geyim növləri aiddir:
+Dövlət Vergi Xidmətinin vəzifəli şəxslərinin xüsusi geyim formasının tərkibinə aşağıdakı xüsusi geyim növləri aiddir: [^20]
 Yay geyimləri və geyim aksessuarları:
 · Kişilər üçün furajka, şlyapa və beysbolka papaq—göy rəngli
 · Qadınlar üçün şlyapalar və beysbolka—göy rəngli
@@ -113,7 +112,7 @@ Kişi və qadınlar üçün
 · Uzunqol köynək—mavi rəngli
 · Qısaqol köynək—mavi rəngli
 · Üçdüymə köynək—mavi rəngli
-· Qalstuk— mavi və göy rəngli
+· Qalstuk— mavi və göy rəngli [^21]
 · Yay çəkməsi—qara rəngli dəridən
 Qış geyimləri və geyim aksessuarları:
 Kişi və qadınlar üçün
@@ -143,51 +142,51 @@ Xüsusi təyinatlı geyimlərə aşağıdakılar aiddir:
 - İkitərəfli kurtka
 - Kamuflyaj (yay və qış üçün)
 Üçüncü bölmə
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN FƏRQLƏNDİRMƏ NİŞANLARI
-Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxslərinin fərqləndirmə nişanları xüsusi geyim formasında rəmzi şərti təsvir olub, müəyyən anlayışı əks etdirir və dövlət məsuliyyəti göstərir.
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN FƏRQLƏNDİRMƏ NİŞANLARI[^22]
+Dövlət Vergi Xidmətinin vəzifəli şəxslərinin fərqləndirmə nişanları xüsusi geyim formasında rəmzi şərti təsvir olub, müəyyən anlayışı əks etdirir və dövlət məsuliyyəti göstərir. [^23]
 Vəzifəli şəxslərin fərqləndirmə nişanları və onların təsvirləri bu Əsasnamə ilə müəyyən edilir.
 Fərqləndirmə nişanlarına aiddir:
-· Azərbaycan Respublikası Vergilər Nazirliyinin tanınma nişanı;
+· Dövlət Vergi Xidmətinin tanınma nişanı;
 · poqon, yaxa nişanları, qol nişanları (medal və nişan tikmələr), baş geyimlərindəki nişanlar (kokardalar, emblemlər, aypara və ulduzlar) kantlar və lampaslar.
 Bundan əlavə, xüsusi geyim formasındakı rəng, biçim, geyimin komplektliyi, düymələr və geyimin başqa hissələri digər xarici fərqləndirmə əlamətlərində də həmin məqsədlərlə istifadə edilir.
 Fəsil IV
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN TANINMA NİŞANI
-Azərbaycan Respublikası Vergilər Nazirliyinin tanınma nişanı onun rəmzidir (Şəkil 1).
-Tanınma nişanı Azərbaycan Respublikası Vergilər Nazirliyinin hər bir əməkdaşına Azərbaycan Respublikasının iqtisadi suverenliyini və təhlükəsizliyini müdafiə etmək, öz xidməti vəzifələrini vicdanla yerinə yetirmək borcunu xatırladır.
-Azərbaycan Respublikası Vergilər Nazirliyinin tanınma nişanı yarımkürə formasındadır. Sarı (qızılı) xətlərlə haşiyələnmiş, üzərində xüsusi kompozisiya təsvir olunmuşdur.
-Tanınma nişanının yuxarı yarım hissəsində Azərbaycan Respublikasının Dövlət Bayrağı göstərilmiş, bayrağın qırmızı rəngli hissəsində «Azərbaycan» sözü yazılmışdır.
-Tanınma nişanının mərkəz hissəsində küp formasını təsvir edən çərçivə içərisində yuxarıda Azərbaycan Respublikasının səkkizguşəli ulduzu və aypara təsvir olunmuş, aşağıda isə «Vergilər Nazirliyi» sözləri sarı (qızılı) rəngdə, tünd göy rəngli fonda yazılmışdır.
-Tanınma nişanının aşağı yarımkürəsinin aşağı hissəsində özünəməxsus üçbucaq şəklində sarı (qızılı) xətlərlə haşiyələnmiş formanın içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN) xüsusi formada sarı fonda sarı (qızılı) rəngdə həkk olunmuşdur. Üçbucaq formanın hər iki yan tərəfi sarı (qızılı) rəngdə sünbül və dəfnə yarpaqları ilə haşiyələnmişdir.
-Azərbaycan Respublikası Vergilər Nazirliyinin tanınma nişanı nazirliyin vəzifəli şəxslərinin xüsusi geyim formasında daşınır, hər növ blanklarında, inzibati binalarının girəcəklərində, avtonəqliyyat vasitələrində və digər sahələrində istifadə olunur.
+DÖVLƏT VERGİ XİDMƏTİNİN TANINMA NİŞANI[^24]
+Dövlət Vergi Xidmətinin tanınma nişanı onun rəmzidir (Şəkil 1). [^25]
+Tanınma nişanı Dövlət Vergi Xidmətinin hər bir əməkdaşına Azərbaycan Respublikasının iqtisadi suverenliyini və təhlükəsizliyini müdafiə etmək, öz xidməti vəzifələrini vicdanla yerinə yetirmək borcunu xatırladır.
+Dövlət Vergi Xidmətinin tanınma nişanı dairəvi formadadır. Qızılı xətlə haşiyələnmiş və üzərində xüsusi kompozisiya təsvir olunmuşdur. [^26]
+Tanınma nişanının yuxarı hissəsində ağ fon üzərində qızılı rəngdə yarımdairə formasında “Azərbaycan Respublikası” və onun aşağısında “İqtisadiyyat Nazirliyi” sözləri yazılmışdır.
+Tanınma nişanının mərkəzində Azərbaycan Respublikasının Dövlət Gerbinin təsviri əks olunmuşdur. Ağ fon üzərində qızılı rənglə təsvir edilmiş üçbucaq formalı elementlər Dövlət Gerbinin ətrafında dairə yaratmış və həmin dairənin aşağı hissəsində ağ fon üzərində qızılı rəngdə “Dövlət Vergi Xidməti” sözləri yazılmışdır.
+Tanınma nişanının aşağı hissəsində “Dövlət Vergi Xidməti” sözlərinin hər iki yan tərəfi qızılı rəngli qövsvari sünbüllə haşiyələnmişdir.
+Dövlət Vergi Xidmətinin tanınma nişanı xidmətin vəzifəli şəxslərinin xüsusi geyim formasında daşınır, hər növ blanklarında, inzibati binalarının girəcəklərində, avtonəqliyyat vasitələrində və digər sahələrində istifadə olunur. [^27]
 Fəsil V
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN XÜSUSİ RÜTBƏLƏRİNƏ GÖRƏ POQONLARIN TƏSVİRİ
-Ali rəis heyəti—Azərbaycan Respublikasının həqiqi dövlət vergi xidməti müşaviri və 1-ci, 2-ci, 3-cü dərəcəli dövlət vergi xidməti müşavirləri üçün poqonlar 50x100 mm ölçüdədir, toxunmadır, taxılıb-çıxarılandır, səkkizguşəli ulduzların sayı rütbələrə görə fərqlənir. Gerb və ulduzların ölçüsü 20 mm-dir. Aypara 28x24 mm ölçüdədir (Şəkil 117, 118, 119, 120).
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN XÜSUSİ RÜTBƏLƏRİNƏ GÖRƏ POQONLARIN TƏSVİRİ[^28]
+Ali rəis heyəti—Azərbaycan Respublikasının həqiqi dövlət vergi xidməti müşaviri və 1-ci, 2-ci, 3-cü dərəcəli dövlət vergi xidməti müşavirləri və 3-cü dərəcəli dövlət ədliyyə müşaviri üçün poqonlar 50x100 mm ölçüdədir, toxunmadır, taxılıb-çıxarılandır, səkkizguşəli ulduzların sayı rütbələrə görə fərqlənir. Gerb və ulduzların ölçüsü 20 mm-dir. Aypara 28x24 mm ölçüdədir (Şəkil 117, 118, 119, 120). [^29]
 İçərisində kənarı boyunca sarı (qızılı) sapdan toxunma sünbül və dəfnə yarpaqları arasında aypara və səkkizguşəli ulduzlar təsvir olunmuşdur. Poqonun hər iki tərəfindən qırmızı və ya sarı (qızılı) sapla kant toxunmuşdur.
 Azərbaycan Respublikasının həqiqi dövlət vergi xidməti müşaviri—yanlarda iki böyük ulduz, mərkəzdə Azərbaycan Respublikasının dövlət gerbi;
 1-ci dərəcəli dövlət vergi xidməti müşaviri—3 böyük ulduz;
 2-ci dərəcəli dövlət vergi xidməti müşaviri—2 böyük ulduz;
-3-cü dərəcəli dövlət vergi xidməti müşaviri—1 böyük ulduzla bir-birindən fərqlənir;
-Baş rəis heyəti—baş vergi xidməti müşaviri, vergi xidməti müşaviri, kiçik vergi xidməti müşavirləri üçün poqonlar 50x100 mm ölçüdədir, toxunmadır, taxılıb-çıxarılandır, səkkizguşəli ulduzların sayı rütbələrə görə fərqlənir. Ulduzların ölçüsü 18 mm-dir. Aypara isə 28x24 mm ölçüdədir (Şəkil 121, 122, 123).
+3-cü dərəcəli dövlət vergi xidməti müşaviri (3-cü dərəcəli dövlət ədliyyə müşaviri) —1 böyük ulduzla bir-birindən fərqlənir; [^30]
+Baş rəis heyəti—baş vergi xidməti müşaviri (baş ədliyyə müşaviri), vergi xidməti müşaviri (ədliyyə müşaviri), kiçik vergi xidməti müşaviri (kiçik ədliyyə müşaviri) üçün poqonlar 50x100 mm ölçüdədir, toxunmadır, taxılıb-çıxarılandır, səkkizguşəli ulduzların sayı rütbələrə görə fərqlənir. Ulduzların ölçüsü 18 mm-dir. Aypara isə 28x24 mm ölçüdədir (Şəkil 121, 122, 123). [^31]
 İçərisində ayparanın arxa tərəfindən qövsvari sarı (qızılı) sapdan toxunma sünbül və dəfnə yarpaqları, ayparanın ön tərəfindən (içəri hissəsindən) səkkizguşəli ulduzlar təsvir olunmuşdur.
-Baş vergi xidməti müşaviri—3 böyük ulduz;
-Vergi xidməti müşaviri—2 böyük ulduz;
-Kiçik vergi xidməti müşaviri—1 böyük ulduzla bir-birindən fərqlənir.
-Kiçik rəis heyəti—1-ci dərəcəli müfəttiş, 2-ci dərəcəli müfəttiş, 3-cü dərəcəli müfəttiş, müfəttişlər üçün poqonlar 50 x 100 mm ölçüdədir, toxunmadır, taxılıb-çıxarılandır, səkkizguşəli ulduzların sayı rütbələrə görə fərqlənir. Ulduzların ölçüsü 15 mm-dir. Aypara isə 28x24 mm ölçüdədir (Şəkil 124, 125, 126, 127).
-1-ci dərəcəli müfəttiş—4 ulduz;
-2-ci dərəcəli müfəttiş—3 ulduz;
-3-cü dərəcəli müfəttiş—2 ulduz;
+Baş vergi xidməti müşaviri (baş ədliyyə müşaviri)—3 böyük ulduz; [^32]
+Vergi xidməti müşaviri (ədliyyə müşaviri) —2 böyük ulduz; [^33]
+Kiçik vergi xidməti müşaviri (kiçik ədliyyə müşaviri) —1 böyük ulduzla bir-birindən fərqlənir. [^34]
+Kiçik rəis heyəti—1-ci dərəcəli müfəttiş (1-ci dərəcəli hüquqşünas), 2-ci dərəcəli müfəttiş (2-ci dərəcəli hüquqşünas), 3-cü dərəcəli müfəttiş (3-cü dərəcəli hüquqşünas), müfəttişlər üçün poqonlar 50 x 100 mm ölçüdədir, toxunmadır, taxılıb-çıxarılandır, səkkizguşəli ulduzların sayı rütbələrə görə fərqlənir. Ulduzların ölçüsü 15 mm-dir. Aypara isə 28x24 mm ölçüdədir (Şəkil 124, 125, 126, 127). [^35]
+1-ci dərəcəli müfəttiş (1-ci dərəcəli hüquqşünas)—4 ulduz; [^36]
+2-ci dərəcəli müfəttiş (2-ci dərəcəli hüquqşünas)—3 ulduz; [^37]
+3-cü dərəcəli müfəttiş (3-cü dərəcəli hüquqşünas)—2 ulduz; [^38]
 Müfəttiş—1 ulduzla bir-birindən fərqlənir.
 Fəsil VI
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN TANINMA QOL VƏ DÖŞ NİŞANLARI
-Tanınma qol və döş nişanları—toxunmadır, göy rəngdədir, 65x65 mm ölçüdədir, formanın öz materialından toxunmuşdur. Yarımkürə formasındadır, sarı (qızılı) xətlərlə haşiyələnmişdir, üzərində xüsusi kompozisiya təsvir olunmuşdur (Şəkil 130).
-Nişanın mərkəz hissəsində küp formasını təsvir edən çərçivə içərisində yuxarıda Azərbaycan Respublikasının səkkizguşəli ulduzu və aypara təsvir olunmuş, aşağıda isə «Vergilər Nazirliyi» sözləri sarı (qızılı) rəngli sapla, göy rəngli fonda yazılmışdır (toxunmuşdur). Nişanın yuxarı hissəsində sarı (qızılı) rəngli sapla «Azərbaycan» sözü yazılmışdır (toxunmuşdur).
-Nişanın aşağı yarımkürəsinin aşağı hissəsində özünəməxsus üçbucaq şəklində sarı (qızılı) xətlərlə haşiyələnmiş formanın içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN) xüsusi formada Sarı (qızılı) fonda göy və sarı rəngdə həkk olunmuşdur. Üçbucaq formanın hər iki yan tərəfi Sarı (qızılı) rəngli sapla sünbül və dəfnə yarpaqları ilə haşiyələnmişdir (toxunmuşdur).
-Vergilər Nazirliyinin vəzifəli şəxsləri üçün tanınma qol nişanı bütün geyim formalarının sol qolunun xarici səthində çiyinlə qolu birləşdirən tikiş xəttindən 120 mm aşağıda, tanınma döş nişanı isə geyim formasının sol qabaq bortunun boyunluğunun aşağı qurtaracaq hissəsində tikilir.
-Azərbaycan Respublikası Vergilər Nazirliyinin qol və döş tanınma nişanı nazirliyin vəzifəli şəxslərinin xüsusi geyim formalarında daşınır.
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN TANINMA QOL VƏ DÖŞ NİŞANLARI[^39]
+Tanınma qol nişanı göy rəngdədir, pambıq parça üzərində polivinilxlorid (PVX) materialdan istifadə edilməklə preslənmə yolu ilə hazırlanır. Tanınma döş nişanı ağ rəngdədir və vəzifəli şəxslərin üçdüymə köynəyinin üzərinə toxunmuşdur (Şəkil 98, 99). Tanınma qol və döş nişanları dairəvi formadadır, qızılı xətlə haşiyələnmişdir, üzərində xüsusi kompozisiya təsvir olunmuşdur. Dairənin ümumi diametri 80 mm, üçbucaq formalı elementlərin Dövlət Gerbinin ətrafında yaratdığı dairənin diametri isə 48 mm-dir (Şəkil 130). [^40]
+Tanınma qol və döş nişanlarının yuxarı hissəsində qızılı rəngdə yarımdairə formasında “Azərbaycan Respublikası” və onun aşağısında “İqtisadiyyat Nazirliyi” sözləri yazılmışdır.
+Tanınma qol və döş nişanlarının mərkəzində Azərbaycan Respublikasının Dövlət Gerbinin təsviri göstərilmişdir. Qızılı rənglə təsvir edilmiş üçbucaq formalı elementlər Dövlət Gerbinin ətrafında dairə yaratmış və həmin dairənin aşağı hissəsində qızılı rəngdə “Dövlət Vergi Xidməti” sözləri yazılmışdır.
+Tanınma qol və döş nişanlarının aşağı hissəsində “Dövlət Vergi Xidməti” sözlərinin hər iki yan tərəfi qızılı rəngli qövsvari sünbüllə haşiyələnmişdir.
+Dövlət Vergi Xidmətinin qol və döş tanınma nişanı xidmətin vəzifəli şəxslərinin xüsusi geyim formalarında daşınır. [^41]
 Dördüncü bölmə
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN GEYİM FORMALARININ PREDMETLƏRİNİN DAŞINMA XÜSUSİYYƏTLƏRİ
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN GEYİM FORMALARININ PREDMETLƏRİNİN DAŞINMA XÜSUSİYYƏTLƏRİ[^42]
 Fəsil VII
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN BAŞ GEYİMLƏRİ
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN BAŞ GEYİMLƏRİ[^43]
 Furajka—ali rəis heyəti üçün—göy rənglidir (mərasimlər üçün ağ rəngdə, günlüyü qara və ağ rənglərdə), oval formalı, təpə dövrəlidir, günlük hissəsindən, qızılı rəngdə çənəaltı qayışcıqdan və kiçik forma düymələrindən ibarətdir. Kostyumun hazırlandığı parçadan hazırlanır. Dövrənin üstündən (furajkanın rənginə uyğun olaraq) ağ və göy rəngli atlas parçadan bəzək lenti keçir. Furajkanın dövrəsinin qabaq tərəfində hündürlüyü 80 mm, eni 150 mm olan, Azərbaycan Respublikasının dövlət gerbi və sarı (qızılı) rəngli sapla qövsvari sünbül və dəfnə yarpaqları toxunmuş kokarda tikilmişdir (Şəkil 105).
 Günlüyün üz səthi hər iki tərəfdən uzunluğu 94 mm, eni 79 mm olan sarı (qızılı) rəngli sapla sünbül və dəfnə yarpaqları ilə bəzədilmişdir (toxunmuşdur).
 Furajkanın təpə dairəsinin kənarlarında və oturacaq hissəsindəki dairə boyunca eni 3 mm olan qırmızı rəngli mahud parçadan kant tikilir.
@@ -207,12 +206,12 @@ Günlüyün kənarı boyunca eni 3 mm olan mavi rəngli mahud parçadan kant tik
 Şlyapa (KİŞİLƏR VƏ QADINLAR ÜÇÜN)—tünd göy rənglidir, günlüyü dairəvidir. Günlüyün eni 80 mm-dir. Kənarı dairə boyunca tikişlə tamamlanır. Ali rəis heyəti üçün nəzərdə tutulmuş şlyapanın dövrəsinin qabaq tərəfində hündürlüyü 80 mm, eni 150 mm olan, Azərbaycan Respublikasının dövlət gerbi və sarı(qızılı) rəngli sapla qövsvari sünbül və dəfnə yarpaqları ilə bəzədilmiş(toxunmuş) kokarda tikilmişdir.
 Baş rəis heyəti üçün nəzərdə tutulmuş şlyapanın dövrəsinin qabaq tərəfində hündürlüyü 75 mm, eni 130 mm olan, Azərbaycan Respublikasının dövlət gerbi və sarı (qızılı) rəngli sapla qövsvari sünbül və dəfnə yarpaqları ilə bəzədilmiş (toxunmuş), kiçik rəis heyəti üçün nəzərdə tutulmuş şlyapada isə hündürlüyü 60 mm, eni 54 mm olan və yalnız dövlət gerbindən ibarət olan kokarda tikilmişdir (Şəkil 113,114).
 Fəsil VIII
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN ÜST GEYİMLƏRİ
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN ÜST GEYİMLƏRİ[^44]
 Kişilərdə palto (yarımpalto), plaş (yarımplaş), kurtkalar, gödəkcələr, köynəklər, şalvarlar soldan sağa, qadınlarda isə sağdan sola bağlanır.
 Palto (yarımpalto), plaş (yarımplaş)—tünd göy rənglidirlər, birbortludurlar, qatlanan boyunluqludur. Döşəmədən paltonun və plaşın ətəyinədək olan məsafə 45 sm, yarımpalto və yarımplaşlarda isə 65 sm-dir. Palto (yarımpalto) və plaş (yarımplaş) ali rəis heyətində üç ədəd 25 mm ölçülü, baş və kiçik rəis heyətində isə üç ədəd 20 mm ölçülü qızılı rəngli düymə ilə düymələnir.
-Ali rəis heyəti üçün paltonun (yarımpaltonun), plaşın (yarımplaşın) boyunluğunun kənarı boyu və qol köbəsinin üstündən qırmızı rəngli mahuddan eni 3 mm ölçüdə kant vardır. Paltonun (yarımpaltonun), plaşın (yarımplaşın) yaxalıqlarının küncləri sarı (qızılı) rəngli sapla üstündə aypara və ulduz olan sünbül və dəfnə yarpağı ilə bəzədilmişdir (toxunmuşdur) (Şəkil 128,129). Qolların köbələri üzərində mərkəzində aypara və ulduz, həmçinin kənarlarında ulduz olan sarı (qızılı) rəngli sapla sünbül və dəfnə yarpağı şəklində toxunma təsvir olunmuşdur (Şəkil 6, 8, 23, 25).
+Ali rəis heyəti üçün paltonun (yarımpaltonun), plaşın (yarımplaşın) boyunluğunun kənarı boyu və qol köbəsinin üstündən qırmızı rəngli mahuddan eni 3 mm ölçüdə kant vardır (Şəkil 6–9, 14–17, 22–25, 30–33). Paltonun (yarımpaltonun), plaşın (yarımplaşın) yaxalıqlarının küncləri sarı (qızılı) rəngli sapla üstündə aypara və ulduz olan sünbül və dəfnə yarpağı ilə bəzədilmişdir (toxunmuşdur) (Şəkil 128). Qolların köbələri üzərində mərkəzində aypara və ulduz, həmçinin kənarlarında ulduz olan sarı (qızılı) rəngli sapla sünbül və dəfnə yarpağı şəklində toxunma təsvir olunmuşdur (Şəkil 129). [^45]
 Ali rəis heyəti üçün paltonun (yarımpaltonun) boyunluğunda əlavə qaragül dəridən qara rəngli düymələrlə bərkidilən geyinilib çıxarılan yaxalıq vardır. Bu yaxalığın künclərində sarı (qızılı) rəngli sapla üstündə aypara və ulduz olan sünbül və dəfnə yarpağı şəklində toxunma təsvir olunmuşdur.
-Baş və kiçik rəis heyəti üçün kant mavi rəngdədir. Lakin kiçik rəis heyətinin paltosunun (yarımpaltosunun), plaşının (yarımplaşının) yaxasında mavi kant nəzərdə tutulmamışdır. Baş və kiçik rəis heyəti üçün boyunluq və qollarda sünbül və dəfnə yarpağı şəklində toxunma nəzərdə tutulmamışdır (Şəkil 38, 40, 69, 71).
+Baş və kiçik rəis heyəti üçün kant mavi rəngdədir. Lakin kiçik rəis heyətinin paltosunun (yarımpaltosunun), plaşının (yarımplaşının) yaxasında mavi kant nəzərdə tutulmamışdır. Baş və kiçik rəis heyəti üçün boyunluq və qollarda sünbül və dəfnə yarpağı şəklində toxunma nəzərdə tutulmamışdır (Şəkil 38–41, 48–51, 54–59, 62–65, 69–72, 75, 76, 78–81, 83–86). [^46]
 Qol köbəsinin hündürlüyü 130 mm-dir. Qol köbələrində 15 mm ölçülü qızılı rəngdə üç düymə tikilmişdir.
 Layları yan kəsmə ciblidir. Ciblərin hündürlüyü kişilərdə 180 mm, qadınlarda isə 170 mm-dir.
 Paltonun (yarımpaltonun), plaşın (yarımplaşın) çiyinlərində 140 x 45 mm ölçülü poqon yerləri tikilir. Poqon yerləri yaxa tərəfdən 15 mm ölçülü qızılı rəngli düymə ilə bərkidilir.
@@ -225,15 +224,15 @@ Kurtkanın çiyinlərində 140 x 45 mm ölçülü poqon yerləri tikilir. Poqon 
 Kurtkanın sol qolunun xarici səthində çiyinlə qolu birləşdirən tikiş xəttindən 120 mm aşağıda tanınma qol nişanı tikilir.
 Kurtkanın belində tənzimləyici gizli rezin ip var.
 Kurtkanın kürəyi koketkalıdır, astarlıdır. Hər iki bortunda zəncirbənd ilə bağlanan qoltuq cibləri, bortun aşağı sağ tərəfində isə xüsusi parça yapışqanla bağlanan mobil telefon üçün cib vardır. Qısa qatlama boyunluqludur. Qolları tək tikişlidir, manjetlidir, manjetlərin hündürlüyü 60 mm-dir, onlar tənzimlənən basma düymələrlə bağlanırlar.
-Kurtka, gödəkcə, ikiüzlü kurtka, uzunqol köynək, qısaqol köynək, üçdüymə köynək, uzunqol pulover və qolsuz puloverlərdə vəzifəli şəxslər yalnız rütbələrinə görə (poqonların təsvirinə əsasən) fərqlənirlər.
-Yay (qış) pencəyi—göy rənglidir (ali rəis heyəti üçün mərasimlərdə ağ rəngli), birbortludur, qatlanan boyunluqludur, qızılı rəngli düymə ilə düymələnir (Şəkil 2,3).
-Ali rəis heyəti üçün yay (qış) pencəyinin boyunluğunun kənarı boyu və qol köbəsinin üstündən qırmızı rəngli mahuddan eni 3 mm ölçüdə kant vardır. Yay (qış) pencəyinin yaxalığının künclərində sarı (qızılı) rəngli sapla üstündə aypara və ulduz olan sünbül və dəfnə yarpağı şəklində toxunma təsvir olunmuşdur. Qolların köbələri üzərində mərkəzində aypara və ulduz, həmçinin kənarlarında ulduz olan sarı (qızılı) rəngli sapla sünbül və dəfnə yarpağı şəklində toxunma təsvir olunmuşdur.
+Kurtka, gödəkcə, ikitərəfli kurtka, uzunqol köynək, qısaqol köynək, üçdüymə köynək, uzunqol pulover və qolsuz puloverlərdə vəzifəli şəxslər yalnız rütbələrinə görə (poqonların təsvirinə əsasən) fərqlənirlər. [^47]
+Yay (qış) pencəyi—göy rənglidir (ali rəis heyəti üçün mərasimlərdə ağ rəngli), birbortludur, qatlanan boyunluqludur, qızılı rəngli düymə ilə düymələnir (Şəkil 2,3). [^48]
+Ali rəis heyəti üçün yay (qış) pencəyinin boyunluğunun kənarı boyu və qol köbəsinin üstündən qırmızı rəngli mahuddan eni 3 mm ölçüdə kant vardır (Şəkil 2, 3, 10, 11, 18, 19, 26, 27. Yay (qış) pencəyinin yaxalığının künclərində sarı (qızılı) rəngli sapla üstündə aypara və ulduz olan sünbül və dəfnə yarpağı şəklində toxunma təsvir olunmuşdur (Şəkil 128). Qolların köbələri üzərində mərkəzində aypara və ulduz, həmçinin kənarlarında ulduz olan sarı (qızılı) rəngli sapla sünbül və dəfnə yarpağı şəklində toxunma təsvir olunmuşdur (Şəkil 129). [^49]
 Bortdakı düymələrin ölçüsü ali rəis heyətində 25 mm, baş və kiçik rəis heyətində isə 20 mm-dir.
-Baş rəis heyəti üçün kant mavi rəngdədir. Lakin kiçik rəis heyətinin yay (qış) pencəyinin yaxasında mavi kant nəzərdə tutulmamışdır. Baş və kiçik rəis heyəti üçün boyunluq və qollarda sünbül və dəfnə yarpağı şəklində toxunma nəzərdə tutulmamışdır (Şəkil 34, 35, 66, 67).
+Baş rəis heyəti üçün kant mavi rəngdədir (Şəkil 34, 35, 42–44, 52, 60). Lakin kiçik rəis heyətinin yay (qış) pencəyinin yaxasında mavi kant nəzərdə tutulmamışdır (Şəkil 66, 67, 73, 74, 77, 82). Baş və kiçik rəis heyəti üçün boyunluq və qollarda sünbül və dəfnə yarpağı şəklində toxunma nəzərdə tutulmamışdır (Şəkil 34, 35, 66, 67). [^50]
 Qol köbəsinin hündürlüyü kişilərdə 110 mm, qadınlarda isə 105 mm-dir. Qol köbələrində 15 mm ölçülü qızılı rəngli üç düymə tikilmişdir.
 Sinə hissələrində və laylarında 15 mm ölçülü qızılı rəngli düymə ilə düymələnən ciblər vardır.
-Kişilər üçün yay (qış) pencəyinin sinədəki cibləri bortların üstünə tikiliblər, ortalarında yarıq var, yarıqdan hər iki tərəfə 5 mm məsafədən tikişlər keçir. Ciblərin və qapaqların qırağında tikiş var. Sinədəki ciblərin ümumi hündürlüyü 140 mm, eni 130 mm, qapağın hündürlüyü 55 mm-dir. Laylarında yerləşən ciblər gizlidirlər, qapağın hündürlüyü 70 mm-dir.
-Qadınlar üçün yay (qış) pencəyinin sinədəki və laylarındakı ciblər gizlidirlər, qapağın hündürlüyü sinədə 50 mm, laylarında isə 60 mm-dir.
+Kişilər üçün yay (qış) pencəyinin sinədəki cibləri bortların üstünə tikiliblər, ortalarında yarıq var, yarıqdan hər iki tərəfə 5 mm məsafədən tikişlər keçir. Ciblərin və qapaqların qırağında tikiş var. Sinədəki ciblərin ümumi hündürlüyü 140 mm, eni 130 mm, qapağın hündürlüyü 55 mm-dir. Laylarında yerləşən ciblər gizlidirlər, qapağın hündürlüyü 70 mm-dir (Şəkil 3, 19, 35, 67). [^51]
+Qadınlar üçün yay (qış) pencəyinin sinədəki və laylarındakı ciblər gizlidirlər, qapağın hündürlüyü sinədə 50 mm, laylarında isə 60 mm-dir (Şəkil 11, 27, 43, 74). [^52]
 Yay (qış) pencəyinin çiyinlərində 140 x 45 mm ölçülü poqon yerləri tikilib. Poqon yerləri yaxa tərəfdən 15 mm ölçülü qızılı rəngli düymə ilə bərkidilir.
 Yay (qış) pencəyinin sol qolunun xarici səthində çiyinlə qolu birləşdirən tikiş xəttindən 120 mm aşağıda tanınma qol nişanı tikilir.
 Yay (qış) pencəyinin astarında zəncirbənd ilə bağlanan iki böyük və sol tərəfdə bir kiçik kəsmə qoltuq cibi vardır.
@@ -255,14 +254,14 @@ Baş və kiçik rəis heyəti üçün nəzərdə tutulmuş yubkanın yan tikişi
 Yubkanın miyançası adi kiçik düymə və zəncirbəndlə bağlanır.
 Qurşaqda kəmər üçün 4 ensiz halqa (körpü) tikilir. Kəmər yerinin eni 35 mm-dir. Qurşağın hər iki tərəfində (yanlarda) tənzimləyici rezin var.
 İkitərəfli kurtka—üz tərəfi tünd göy rənglidir. Bortları zəncirbənd ilə bağlanır. Hər iki üzünün laylarında hündürlüyü 180 mm, kəsməsinin eni 20 mm olan yan kəsmə fiqurlu cibləri vardır (Şəkil 91, 92, 93).
-İkitərəfli kurtkanın əsas üzünün kürəyində tünd boz rəngli koketka var. Koketkanın üzərində qızılı hərflərlə «VERGİLƏR NAZİRLİYİ» sözləri yazılmışdır. Koketkanın hündürlüyü poqon yerlərinə qədər davam edir və mavi rəngli kantla bitir.
+İkitərəfli kurtkanın əsas üzünün kürəyində tünd boz rəngli koketka var. Koketkanın üzərində qızılı hərflərlə «DÖVLƏT VERGİ XİDMƏTİ» sözləri yazılmışdır. Koketkanın hündürlüyü poqon yerlərinə qədər davam edir və mavi rəngli kantla bitir. [^53]
 İkitərəfli kurtka qısa qatlama boyunluqludur. Boyunluğun kənarlarının rəngi göy, mərkəz hissələri isə mavi rəngdədir. Qolları tək tikişli, qollarının qurşağı yığma rezinlidir.
 İkitərəfli kurtkanın çiyinlərində 140 x 45 mm ölçülü poqon yerləri tikilib. Poqon yerləri yaxa tərəfdən basma düymə ilə bərkidilir.
 İkitərəfli kurtkanın sol qolunun xarici səthində çiyinlə qolu birləşdirən tikiş xəttindən 120 mm aşağıda tanınma qol nişanı tikilmişdir.
 İkitərəfli kurtkanın iç tərəfi göy rəngli adi geyim formasıdır (heç bir atribut nəzərdə tutulmamışdır).
-Xüsusi geyim forması (kamuflyaj—yay və qış üçün)—Vergilər Nazirliyinin xüsusi təyinatlı vəzifəli şəxsləri üçün nəzərdə tutulmuşdur. Yağışa davamlı, ləkə götürməyən xüsusi parçadan tikilmişdir. Qarışıq—tünd göy, qara və mavi rənglərdədir (Şəkil 103).
+Xüsusi geyim forması (kamuflyaj—yay və qış üçün)— Dövlət Vergi Xidmətinin xüsusi təyinatlı vəzifəli şəxsləri üçün nəzərdə tutulmuşdur. Yağışa davamlı, ləkə götürməyən xüsusi parçadan tikilmişdir. Qarışıq—tünd göy, qara və mavi rənglərdədir (Şəkil 104). [^54]
 Kurtkanın materialından tikilmiş, ön hissəsində Azərbaycan Respublikasının dövlət gerbi olan, günlüklü qış və yay furajkası vardır.
-Qatlanan boyunluqludur, kürəyi koketkalıdır. Koketkanın cibliyində öz materialından olan gizlədilib çıxarılan parça üzərində «VERGİLƏR NAZİRLİYİ» sözləri yazılmışdır. Ciblik yapışqan parça ilə açılıb bağlanandır.
+Qatlanan boyunluqludur, kürəyi koketkalıdır. Koketkanın cibliyində öz materialından olan gizlədilib çıxarılan parça üzərində «DÖVLƏT VERGİ XİDMƏTİ» sözləri yazılmışdır. Ciblik yapışqan parça ilə açılıb bağlanandır.
 Qış kurtkasının içərisində taxılıb çıxarılan içliyi vardır. İçlik isti süni vatin tipli parçadan hazırlanmışdır.
 Kurtkanın bortları orta hissədən zəncirbənd və yapışqan parça ilə bağlanır.
 Qolları tək tikişlidir, tənzimlənən zəncirbənd və basma düymə ilə bağlanır. Qoltuq hissəsində hava dəlikləri yerləşdirilmişdir.
@@ -271,7 +270,7 @@ Sol qolunun xarici səthində çiyinlə qolu birləşdirən tikiş xəttindən 1
 Sinəsində gizli, laylarında yan kəsmə fiqurlu və zəncirbənd ilə bağlanan cibləri vardır.
 Qış kurtkasının boyunluğunun arxa tərəfindən salınıb çıxarılan yağışdan qorunmaq üçün xüsusi örtük (kapişon) bərkidilmişdir. Hər qolunun üstündə bir kiçik cib tikilmişdir. Sol qolundakı cib basma düymə ilə, sağ qolundakı cib isə zəncirbənd ilə bağlanır.
 Kamuflyajın dəstinə eyni parçadan hazırlanmış qolsuz gödəkcə daxildir.
-Kürəyi koketkalıdır. Koketkanın cibliyində öz materialından olan gizlədilib çıxarılan parça üzərində «VERGİLƏR NAZİRLİYİ» sözləri yazılmışdır. Ciblik yapışqan parça ilə açılıb bağlanandır.
+Kürəyi koketkalıdır. Koketkanın cibliyində öz materialından olan gizlədilib çıxarılan parça üzərində «DÖVLƏT VERGİ XİDMƏTİ» sözləri yazılmışdır. Ciblik yapışqan parça ilə açılıb bağlanandır.
 Bortları orta hissədən zəncirbənd ilə bağlanır.
 Sinəsində kiçik qapaqlı (sol cibi mobil telefon üçün nəzərdə tutulmuşdur), laylarında qapaqlı və basma düymə ilə bağlanan cibləri vardır.
 Sol bortunda zəncirbənd ilə bağlanan gizli qoltuq cibləri vardır.
@@ -282,7 +281,7 @@ Qurşaqda yan hissələr tənzimlənən basma düymə ilə düymələnirlər.
 Diz qatlarında şlis ilə tamamlanan tikiş vardır. Şalvarın miyançası qarmaq, adi kiçik düymə və zəncirbəndlə bağlanır. Qurşağında kəmər üçün ensiz halqa (körpü) tikilmişdir.
 Kamuflyaj qara rəngli uzunboğaz çəkmə ilə geyilir.
 Fəsil IX
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN DİGƏR GEYİMLƏRİ
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN DİGƏR GEYİMLƏRİ[^55]
 Uzunqol köynək (mərasim)— ağ rənglidir, uzun qolludur, qatlama boyunluqludur, bortlar ortadan yeddi adi kiçik düymə ilə düymələnir (Şəkil 4,5).
 Köynəyin hər iki bortunun döş hissəsində üstdən tikilmiş adi kiçik düymə ilə ortadan düymələnən qapaqlı cibləri vardır. Cibin hündürlüyü 160 mm, eni 135 mm, qapağın hündürlüyü isə 60 mm-dir. Sol cibində qələm üçün xüsusi yer vardır.
 Köynəyin çiyinlərində 140 x 45 mm ölçülü poqon yerləri tikilib. Poqon yerləri yaxa tərəfdən adi kiçik düymə ilə bərkidilir.
@@ -316,19 +315,20 @@ Pulover qolsuz—göy rənglidir, qolsuzdur, yundan toxunmuşdur. Yaxası üçbu
 Puloverin döş hissəsinin sol tərəfində üstdən tikilmiş hündürlüyü 145 mm, eni 125 mm olan açıq cib var. Cibdə qələm üçün xüsusi yer vardır.
 Puloverin çiyinlərində 140 x 45 mm ölçülü poqon yerləri tikilir. Poqon yerləri yaxa tərəfdən adi düymə ilə bərkidilir.
 Puloverin yaxası (eni 25 mm), qolları (eni 25 mm) və qurşağı (eni 70 mm) toxunmuş rezin manjetlidir.
-Yay və qış çəkməsi—qara rəngdədir, qara rəngli xromdan hazırlanır, zəncirbəndlidir, yaxud tənzimlənən manjetlə bağlanır. Altlığı qəliblənmişdir. Burun və arxa hissələri möhkəmləndirilmişdir. Qış çəkmələrinin içərisi mexlidir.
-Uzunboğaz çəkmə (qadınlar üçün)—qara rəngdədir, qara rəngli xromdan hazırlanır, dabanı orta hündür ölçüdədir, burnu ensizdir, zəncirbəndlidir, yaxud tənzimlənən manjetlə bağlanır. Altlığı qəliblənmişdir. Burun və arxa hissələri möhkəmləndirilmişdir. Uzunboğaz çəkmələrin içərisi mexlidir.
+Yay və qış çəkməsi—qara rəngdədir, qara rəngli xromdan hazırlanır, zəncirbəndlidir, yaxud tənzimlənən manjetlə bağlanır. Altlığı qəliblənmişdir. Burun və arxa hissələri möhkəmləndirilmişdir. Qış çəkmələrinin içərisi xəzlidir (Şəkil 138, 139, 140, 141). Qadınlar üçün yay çəkməsinin dabanının hündürlüyü 5 sm, kişilər üçün yay və qış çəkməsinin dabanının hündürlüyü isə 2,5 sm-dir.[^56]
+Uzunboğaz çəkmə (qadınlar üçün)—qara rəngdədir, qara rəngli xromdan hazırlanır, dabanının hündürlüyü 5 sm-dir, burnu ensizdir, zəncirbəndlidir, yaxud tənzimlənən manjetlə bağlanır. Altlığı qəliblənmişdir. Burun və arxa hissələri möhkəmləndirilmişdir. Uzunboğaz çəkmələrin içərisi xəzlidir (Şəkil 140, 141). [^57]
 Fəsil X
-AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN GEYİM AKSESSUARLARI
-Qalstuk—göy, mavi və qırmızı rəngdədir. Gündəlik geyimlə göy, mavi, mərasim geyimlərilə isə qırmızı rəngli qalstuk bağlanır (Şəkil 132).
-Qalstuk üçün sıxaclar—ali rəis heyəti üçün nəzərdə tutulmuşdur. 14 x 60 mm ölçüdədir, qızılı rəngli metaldan hazırlanmışdır. Üzərində hər iki tərəfdə sünbül, dəfnə yarpaqları və səkkizguşəli ulduz ilə bəzədilmişdir. Mərkəzdə Azərbaycan Respublikasının dövlət gerbi və ya Vergilər Nazirliyi sözlərinin baş hərfləri (VN) həkk olunmuşdur (Şəkil 133).
+DÖVLƏT VERGİ XİDMƏTİNİN VƏZİFƏLİ ŞƏXSLƏRİNİN GEYİM AKSESSUARLARI[^58]
+Qalstuk—göy, mavi və qırmızı rəngdədir. Gündəlik geyimlə göy, mavi, mərasim geyimlərilə isə qırmızı rəngli qalstuk bağlanır (Şəkil 132). [^59]
+Qalstuk üçün sıxaclar—ali rəis heyəti üçün nəzərdə tutulmuşdur. 14 x 60 mm ölçüdədir, qızılı rəngli metaldan hazırlanmışdır. Üzərində hər iki tərəfdə sünbül, dəfnə yarpaqları və səkkizguşəli ulduz ilə bəzədilmişdir. Mərkəzdə Azərbaycan Respublikasının dövlət gerbi və ya Dövlət Vergi Xidməti sözlərinin baş hərfləri (DVX) həkk olunmuşdur (Şəkil 133). [^60]
 Kəmər—qara rəngli dəridən hazırlanır. Kişilər üçün nəzərdə tutulmuş kəmərin eni 35 mm, qadınlar üçün nəzərdə tutulmuş kəmərin eni isə 25 mm-dir (Şəkil 135).
 Əlcək—qara rənglidir, beş barmaqlıdır. Su keçirməyən xüsusi parçadan və dəridən tikilir (Şəkil 137).
 Şərf—göy, mavi rəngli kəşmir parçadan hazırlanır. Ölçüsü 30x165 sm-dir (Şəkil 134).
 Corab—qara rənglidir, kişilər üçün yun və pambıqdan, qadınlar üçün isə neylondan tikilir.
 Yol çantası—qara rənglidir, hündürlüyü 560 mm, eni 620 mm-dir. Su keçirməyən xüsusi möhkəm parçadan hazırlanır (Şəkil 136).
 Düymələr—ali rəis heyəti üçün—üzərində Azərbaycan Respublikasının dövlət gerbi olan 25 mm-lik qızılı rəngli düymələr palto, yarımpalto, plaş, yarımplaşın sağ bortuna (qadınlarda sol bortuna) 3 ədəd, pencəkdə isə 4 ədəd tikilir. Üzərində Azərbaycan Respublikasının dövlət gerbi olan 15 mm-lik qızılı rəngli düymələr isə furajkanın çənəaltı qayışına 2 ədəd, paqon yerlərinin uclarına 1 ədəd, palto, yarımpalto, plaş, yarımplaş, pencəyin hər qolunun üstünə isə 3 ədəd tikilir (Şəkil 131).
-Düymələr—baş və kiçik rəis heyəti üçün—üzərində üçbucaq formasının içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN), aşağıdan sağ və sol tərəfdən sünbüllərlə, yuxarıda isə dəfnə yarpağı ilə bəzədilmiş 20 mm-lik qızılı rəngli düymələr palto, yarımpalto, plaş, yarımplaşın sağ bortuna (qadınlarda sol bortuna) 3 ədəd, pencəkdə isə 4 ədəd tikilir. Üzərində üçbucaq formasının içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN), aşağıdan sağ və sol tərəfdən sünbüllərlə, yuxarıda isə dəfnə yarpağı bəzədilmiş 15 mm-lik qızılı rəngli düymələr isə furajkanın çənəaltı qayışına 2 ədəd, paqon yerlərinin uclarına 1 ədəd, palto, yarımpalto, plaş, yarımplaş, pencəyin hər qolunun üstünə isə 3 ədəd tikilir (Şəkil 131).
+Düymələr—baş və kiçik rəis heyəti üçün—üzərində Azərbaycan Respublikasının Dövlət Gerbinin təsviri olan 20 mm-lik qızılı rəngli düymələr palto, yarımpalto, plaş, yarımplaşın sağ bortuna (qadınlarda sol bortuna) 3 ədəd, pencəkdə isə 4 ədəd tikilir. Üzərində Azərbaycan Respublikasının Dövlət Gerbinin təsviri olan 15 mm-lik qızılı rəngli düymələr isə furajkanın çənəaltı qayışına 2 ədəd, paqon yerlərinin uclarına 1 ədəd, palto, yarımpalto, plaş, yarımplaş, pencəyin hər qolunun üstünə isə 3 ədəd tikilir (Şəkil 131). [^61]
+[^62]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 9 fevral 2005-ci il tarixli 195 nömrəli Azərbaycan Respublikası Prezidentinin Fərman (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 2, maddə 71)
 2. 11 aprel 2007-ci il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərman (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, №4, maddə 323)
@@ -341,6 +341,7 @@ Düymələr—baş və kiçik rəis heyəti üçün—üzərində üçbucaq form
 9. 10 dekabr 2018-ci il tarixli 382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 13 dekabr 2018-ci il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 12, I kitab, maddə 2539)
 10. 20 fevral 2019-cu il tarixli 532 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 21 fevral 2019-cu il, № 42, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 2, maddə 231)
 11. 29 dekabr 2021-ci il tarixli 1547 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 31 dekabr 2021-ci il, №286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1412)
+12. 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 12 noyabr 2022-ci il, “Xalq” qəzeti, 13 noyabr 2022-ci il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1252)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 oktyabr 2014-cü il tarixli 289 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsindən “, 33-cü maddəsinin birinci hissəsinin axırıncı abzasında” sözləri çıxarılmışdır.
@@ -351,7 +352,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 11 aprel 2007-ci il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərman ilə Fərmanın 3-cü bəndinin dördüncü abzasından "və 82-ci maddəsində" sözləri çıxarılmışdır.
     12 iyul 2017-ci il tarixli 1521 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsinin dördüncü abzasda “55-ci maddəsində” sözləri “55-ci maddəsinin birinci hissəsində (ikinci halda)” sözləri ilə əvəz edilmişdir.
     10 dekabr 2018-ci il tarixli 382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndə “Əsasnamənin” sözündən sonra “5-1-ci maddəsində,” sözləri əlavə edilmişdir.
+    12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bənddə “Vergilər” sözü “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat” sözləri ilə əvəz edilmişdir.
 [^5]: 20 fevral 2019-cu il tarixli 532 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bənddən “Azərbaycan Respublikasının Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılmışdır və həmin bəndə “Müdafiə Nazirliyi” sözlərindən sonra “, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti” sözləri əlavə edilmişdir.
+    12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bənddən “məhkəmə və” sözlərindən sonra” sözləri çıxarılmışdır.
 [^6]: 9 fevral 2005-ci il tarixli 195 nömrəli Azərbaycan Respublikası Prezidentinin Fərman ilə 4-cü bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4. "Dövlət vergi orqanlarında xidmət haqqında" Əsasnamənin 20-ci maddəsinə əsasən vergi orqanlarının vəzifəli şəxslərinin mövcud fərdi rütbələri həmin Əsasnamə ilə nəzərdə tutulmuş xüsusi rütbələrə aşağıdakı qaydada bərabər tutulsun:
@@ -464,10 +467,27 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2-ci dərəcəli müfəttişin (2-ci dərəcəli hüquqşünasın) paqonu üzərində diametri 18 mm olan qızılı rəngli metaldan hazırlanmış üç ədəd səkkizguşəli ulduz bərkidilir. Paqonun aşağı kənarından birinci ulduzun mərkəzinə qədər məsafə 18 mm, ulduzların mərkəzləri arasındakı məsafə 25 mm-dir (şəkil 46,47).
     3-cü dərəcəli müfəttişin (3-cü dərəcəli hüquqşünasın) paqonu üzərində diametri 18 mm olan qızılı rəngli metaldan hazırlanmış iki ədəd səkkizguşəli ulduz bərkidilir. Paqonun aşağı kənarından birinci ulduzun mərkəzinə qədər məsafə 18 mm, ulduzların mərkəzləri arasındakı məsafə 25 mm-dir (şəkil 48,49).
     3-cü dərəcəli dövlət ədliyyə müşavirinin, baş ədliyyə müşavirinin, ədliyyə müşavirinin, kiçik ədliyyə müşavirinin, 1-ci, 2-ci və 3-cü dərəcəli hüquqşünasların paqonu üzərindəki düymədən aşağıya doğru 10 mm məsafədə aralı, diametri 18 mm olan qızılı rəngli metaldan hazırlanmış qabarıq şəkilli qalxanın üzərində səkkiz güşəli ulduz və aypara və arxasında iki çarpaz qılınc təsvirindən ibarət olan emblem bərkidilir (şəkil 50-64).
-[^9]: 12 dekabr 2009-cu il tarixli 195 nömrəli Azərbaycan Respublikası Prezidentinin Fərman ilə «Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı»nın «Azərbaycan Respublikası Vergilər Nazirliyinin mərkəzi aparatı» bölməsinin adından və beşinci qrafasından «mərkəzi» sözü çıxarılmışdır.
+[^9]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissəyə “şəxslərinin” sözündən sonra “xüsusi” sözü əlavə edilmişdir.
+[^10]: 12 dekabr 2009-cu il tarixli 195 nömrəli Azərbaycan Respublikası Prezidentinin Fərman ilə «Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı»nın «Azərbaycan Respublikası Vergilər Nazirliyinin mərkəzi aparatı» bölməsinin adından və beşinci qrafasından «mərkəzi» sözü çıxarılmışdır.
     11 iyul 2014-cü il tarixli 224 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı”nın “Azərbaycan Respublikası Vergilər Nazirliyinin mərkəzi aparatı” hissəsinə yeni məzmunda altıncı abzas əlavə edilmişdir.
-[^10]: 1 fevral 2017-ci il tarixli 1220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı”nın “Azərbaycan Respublikası Vergilər Nazirliyinin aparatı” hissəsinin beşinci bəndində “aparatının Baş idarə rəisi” sözləri “aparatında departamentin baş direktoru” sözləri ilə əvəz edilmişdir.
-[^11]: 1 fevral 2017-ci il tarixli 1220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı”nın “Vergilər Nazirliyinin sisteminə daxil olan vergi orqanları və təşkilatları” hissəsinin ikinci bəndində “Departament rəisi” sözləri “Departamentin baş direktoru” sözləri ilə əvəz edilmişdir.
+    1 fevral 2017-ci il tarixli 1220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı”nın “Azərbaycan Respublikası Vergilər Nazirliyinin aparatı” hissəsinin beşinci bəndində “aparatının Baş idarə rəisi” sözləri “aparatında departamentin baş direktoru” sözləri ilə əvəz edilmişdir.
+    1 fevral 2017-ci il tarixli 1220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı”nın “Vergilər Nazirliyinin sisteminə daxil olan vergi orqanları və təşkilatları” hissəsinin ikinci bəndində “Departament rəisi” sözləri “Departamentin baş direktoru” sözləri ilə əvəz edilmişdir.
+[^11]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 1 – “Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin Siyahısı” yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Azərbaycan Respublikasının vergi xidməti orqanlarının ali rəis heyəti üçün nəzərdə tutulan vəzifələr və bu vəzifələrə uyğun xüsusi rütbələrin
+    SİYAHISI
+    Vəzifənin adı | Xüsusi rütbənin adı
+    Azərbaycan Respublikası Vergilər Nazirliyinin aparatı
+    Azərbaycan Respublikasının vergilər naziri | Azərbaycan Respublikasının Həqiqi dövlət vergi xidməti müşaviri
+    Azərbaycan Respublikası vergilər nazirinin birinci müavini | 1-ci dərəcəli dövlət vergi xidməti müşaviri
+    Azərbaycan Respublikası vergilər nazirinin müavini | 2-ci dərəcəli dövlət vergi xidməti müşaviri
+    Azərbaycan Respublikası vergilər nazirinin müşaviri | 3-cü dərəcəli dövlət vergi xidməti müşaviri
+    Azərbaycan Respublikası Vergilər Nazirliyinin aparatında departamentin baş direktoru | 3-cü dərəcəli dövlət vergi xidməti müşaviri
+    Azərbaycan Respublikası vergilər nazirinin vergi cinayətlərinin ibtidai araşdırılması məsələləri üzrə müşaviri | 3-cü dərəcəli dövlət ədliyyə müşaviri
+    Vergilər Nazirliyinin sisteminə daxil olan vergi orqanları və təşkilatları
+    Naxçıvan MR-ın vergilər naziri | 2-ci dərəcəli dövlət vergi xidməti müşaviri
+    Departamentin baş direktoru | 3-cü dərəcəli dövlət vergi xidməti müşaviri
+    Tədris Mərkəzinin rəisi | 3-cü dərəcəli dövlət vergi xidməti müşaviri
 [^12]: 08 may 2008-ci il tarixli 761 nömrəli Fərman ilə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Azərbaycan Respublikası Prezidentinin
@@ -593,3 +613,64 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3-cü dərəcəli müfəttiş - 2 ulduz;
     Müfəttiş 1 ulduz (şəkil 17).
     Fərqləndirmə qol nişanı - Azərbaycan Respublikası Vergilər Nazirliyinin vəzifəli şəxsləri üçün fərqləndirmə qol nişanı bütün geyim formalarının hamısında sol qolun xarici səthində çiyinlə qolu birləşdirən tikiş xəttindən 140 mm aşağıda tikilir (şəkil 18).
+[^13]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin birinci bölmənin 1-ci hissədə “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin (bundan sonra – Dövlət Vergi Xidməti)” sözləri ilə əvəz edilmişdir.
+[^14]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin birinci bölmənin 2-ci hissənin birinci və beşinci abzaslarında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^15]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin birinci bölmənin 2-ci hissənin altıncı abzasında “Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^16]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin birinci bölmənin 2-ci hissənin yeddinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə, “Azərbaycan Respublikası vergilər nazirinin” sözləri “Dövlət Vergi Xidməti rəisinin” sözləri ilə əvəz edilmişdir.
+[^17]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin birinci bölmənin 2-ci hissənin səkkizinci abzası ləğv edilmişdir.
+[^18]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin ikinci bölmənin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^19]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin ikinci bölmənin I fəslin birinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^20]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin ikinci bölmənin II fəslin birinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^21]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin ikinci bölmənin II fəslin on beşinci və otuz üçüncü abzaslarından “və göy” sözləri çıxarılmışdır.
+[^22]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^23]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin birinci və dördüncü abzaslarında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^24]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin IV fəslin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^25]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin IV fəslin birinci və ikinci abzaslarında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^26]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin IV fəslin üçüncü – altıncı abzasları yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Azərbaycan Respublikası Vergilər Nazirliyinin tanınma nişanı yarımkürə formasındadır. Sarı (qızılı) xətlərlə haşiyələnmiş, üzərində xüsusi kompozisiya təsvir olunmuşdur.
+    Tanınma nişanının yuxarı yarım hissəsində Azərbaycan Respublikasının Dövlət Bayrağı göstərilmiş, bayrağın qırmızı rəngli hissəsində «Azərbaycan» sözü yazılmışdır.
+    Tanınma nişanının mərkəz hissəsində küp formasını təsvir edən çərçivə içərisində yuxarıda Azərbaycan Respublikasının səkkizguşəli ulduzu və aypara təsvir olunmuş, aşağıda isə «Vergilər Nazirliyi» sözləri sarı (qızılı) rəngdə, tünd göy rəngli fonda yazılmışdır.
+    Tanınma nişanının aşağı yarımkürəsinin aşağı hissəsində özünəməxsus üçbucaq şəklində sarı (qızılı) xətlərlə haşiyələnmiş formanın içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN) xüsusi formada sarı fonda sarı (qızılı) rəngdə həkk olunmuşdur. Üçbucaq formanın hər iki yan tərəfi sarı (qızılı) rəngdə sünbül və dəfnə yarpaqları ilə haşiyələnmişdir.
+[^27]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin IV fəslin yeddinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə, “nazirliyin” sözü “xidmətin” sözü ilə əvəz edilmişdir və həmin abzasdan “hər növ blanklarında,” sözləri çıxarılmışdır.
+[^28]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^29]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin birinci abzasın birinci cümləsinə “müşavirləri” sözündən sonra “və 3-cü dərəcəli dövlət ədliyyə müşaviri” sözləri əlavə edilmişdir.
+[^30]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin altıncı abzasına “müşaviri” sözündən sonra “(3-cü dərəcəli dövlət ədliyyə müşaviri)” sözləri əlavə edilmişdir.
+[^31]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin yeddinci abzasın birinci cümləsində “, vergi xidməti müşaviri, kiçik vergi xidməti müşavirləri” sözləri “(baş ədliyyə müşaviri), vergi xidməti müşaviri (ədliyyə müşaviri), kiçik vergi xidməti müşaviri (kiçik ədliyyə müşaviri)” sözləri ilə əvəz edilmişdir.
+[^32]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin doqquzuncu abzasına “müşaviri” sözündən sonra “(baş ədliyyə müşaviri)” sözləri əlavə edilmişdir.
+[^33]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin onuncu abzasına “müşaviri” sözündən sonra “(ədliyyə müşaviri)” sözləri əlavə edilmişdir.
+[^34]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin on birinci abzasına “müşaviri” sözündən sonra “(kiçik ədliyyə müşaviri)” sözləri əlavə edilmişdir.
+[^35]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin on ikinci abzasın birinci cümləsində “, 2-ci dərəcəli müfəttiş, 3-cü dərəcəli müfəttiş” sözləri “(1-ci dərəcəli hüquqşünas), 2-ci dərəcəli müfəttiş (2-ci dərəcəli hüquqşünas), 3-cü dərəcəli müfəttiş (3-cü dərəcəli hüquqşünas)” sözləri ilə əvəz edilmişdir.
+[^36]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin on üçüncü abzasa “müfəttiş” sözündən sonra “(1-ci dərəcəli hüquqşünas)” sözləri əlavə edilmişdir.
+[^37]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin on dördüncü abzasa “müfəttiş” sözündən sonra “(2-ci dərəcəli hüquqşünas)” sözləri əlavə edilmişdir.
+[^38]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin V fəslin on beşinci abzasa “müfəttiş” sözündən sonra “(3-cü dərəcəli hüquqşünas)” sözləri əlavə edilmişdir.
+[^39]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin VI fəslin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^40]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin VI fəslin birinci – dördüncü abzasları yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Tanınma qol və döş nişanları—toxunmadır, göy rəngdədir, 65x65 mm ölçüdədir, formanın öz materialından toxunmuşdur. Yarımkürə formasındadır, sarı (qızılı) xətlərlə haşiyələnmişdir, üzərində xüsusi kompozisiya təsvir olunmuşdur (Şəkil 130).
+    Nişanın mərkəz hissəsində küp formasını təsvir edən çərçivə içərisində yuxarıda Azərbaycan Respublikasının səkkizguşəli ulduzu və aypara təsvir olunmuş, aşağıda isə «Vergilər Nazirliyi» sözləri sarı (qızılı) rəngli sapla, göy rəngli fonda yazılmışdır (toxunmuşdur). Nişanın yuxarı hissəsində sarı (qızılı) rəngli sapla «Azərbaycan» sözü yazılmışdır (toxunmuşdur).
+    Nişanın aşağı yarımkürəsinin aşağı hissəsində özünəməxsus üçbucaq şəklində sarı (qızılı) xətlərlə haşiyələnmiş formanın içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN) xüsusi formada Sarı (qızılı) fonda göy və sarı rəngdə həkk olunmuşdur. Üçbucaq formanın hər iki yan tərəfi Sarı (qızılı) rəngli sapla sünbül və dəfnə yarpaqları ilə haşiyələnmişdir (toxunmuşdur).
+    Vergilər Nazirliyinin vəzifəli şəxsləri üçün tanınma qol nişanı bütün geyim formalarının sol qolunun xarici səthində çiyinlə qolu birləşdirən tikiş xəttindən 120 mm aşağıda, tanınma döş nişanı isə geyim formasının sol qabaq bortunun boyunluğunun aşağı qurtaracaq hissəsində tikilir.
+[^41]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin üçüncü bölmənin VI fəslin beşinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə, “nazirliyin” sözü “xidmətin” sözü ilə əvəz edilmişdir.
+[^42]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^43]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VII fəslin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^44]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^45]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin üçüncü abzasın birinci cümləsinə “vardır” sözündən sonra “(Şəkil 6–9, 14–17, 22–25, 30–33)” sözləri əlavə edilmişdir, ikinci cümləsində “(Şəkil 128, 129)” sözləri “(Şəkil 128)” sözləri ilə əvəz edilmişdir, üçüncü cümləsində “(Şəkil 6, 8, 23, 25)” sözləri “(Şəkil 129)” sözləri ilə əvəz edilmişdir.
+[^46]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin beşinci abzasın üçüncü cümləsində “(Şəkil 38, 40, 69, 71)” sözləri “(Şəkil 38–41, 48–51, 54–59, 62–65, 69–72, 75, 76, 78–81, 83–86)” sözləri ilə əvəz edilmişdir.
+[^47]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin on səkkizinci absazında “ikiüzlü” sözü “ikitərəfli” sözü ilə əvəz edilmişdir.
+[^48]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin on doqquzuncu abzasından “(Şəkil 2, 3)” sözləri çıxarılmışdır.
+[^49]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin iyirminci abzasın birinci cümləsinə “vardır” sözündən sonra “(Şəkil 2, 3, 10, 11, 18, 19, 26, 27)” sözləri, ikinci cümləsinə “olunmuşdur” sözündən sonra “(Şəkil 128)” sözləri, üçüncü cümləsinə “olunmuşdur” sözündən sonra “(Şəkil 129)” sözləri əlavə edilmişdir.
+[^50]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin iyirmi ikinci abzasın birinci cümləsinə “rəngdədir” sözündən sonra “(Şəkil 34, 35, 42–44, 52, 60)” sözləri, ikinci cümləsinə “tutulmamışdır” sözündən sonra “(Şəkil 66, 67, 73, 74, 77, 82)” sözləri əlavə edilmişdir.
+[^51]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin iyirmi beşinci abzasın dördüncü cümləsinə “70 mm-dir” sözlərindən sonra “(Şəkil 3, 19, 35, 67)” sözləri əlavə edilmişdir.
+[^52]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin iyirmi altıncı abzasa “60 mm-dir” sözlərindən sonra “(Şəkil 11, 27, 43, 74)” sözləri əlavə edilmişdir.
+[^53]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin qırx səkkizinci abzasın ikinci cümləsində, əlli beşinci abzasın ikinci cümləsində və altmış dördüncü abzasın ikinci cümləsində “VERGİLƏR NAZİRLİYİ” sözləri “DÖVLƏT VERGİ XİDMƏTİ” sözləri ilə əvəz edilmişdir.
+[^54]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin VIII fəslin əlli üçüncü abzasın birinci cümləsində “Vergilər Nazirliyinin” sözləri “Dövlət Vergi Xidmətinin” sözləri ilə, üçüncü cümləsində isə “103” rəqəmləri “104” rəqəmləri ilə əvəz edilmişdir.
+[^55]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin IX fəslin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^56]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin IX fəslin otuz dördüncü abzasın sonuncu cümləsində “mexlidir” sözü “xəzlidir (Şəkil 138, 139, 140, 141)” sözləri ilə əvəz edilmişdir və həmin abzasa yeni redaksiyada üçüncü cümlə əlavə edilmişdir.
+[^57]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin IX fəslin otuz beşinci abzasın birinci cümləsində “dabanı orta hündür ölçüdədir” sözləri “dabanının hündürlüyü 5 sm-dir” sözləri ilə, dördüncü cümləsində “mexlidir” sözü “xəzlidir (Şəkil 140, 141)” sözləri ilə əvəz edilmişdir.
+[^58]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin X fəslin adında “AZƏRBAYCAN RESPUBLİKASI VERGİLƏR NAZİRLİYİNİN” sözləri “DÖVLƏT VERGİ XİDMƏTİNİN” sözləri ilə əvəz edilmişdir.
+[^59]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin X fəslin birinci abzasın birinci və ikinci cümlələrindən “göy,” sözü çıxarılmışdır.
+[^60]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin X fəslin ikinci abzasın dördüncü cümləsində “Vergilər Nazirliyi“ sözləri “Dövlət Vergi Xidməti” sözləri ilə, “VN” abreviaturası “DVX” abreviaturası ilə əvəz edilmişdir.
+[^61]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin dördüncü bölmənin X fəslin doqquzuncu abzasın birinci cümləsində “üçbucaq formasının içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN), aşağıdan sağ və sol tərəfdən sünbüllərlə, yuxarıda isə dəfnə yarpağı ilə bəzədilmiş” sözləri “Azərbaycan Respublikasının Dövlət Gerbinin təsviri olan” sözləri ilə, ikinci cümləsində “üçbucaq formasının içərisində Vergilər Nazirliyi sözlərinin baş hərfləri (VN), aşağıdan sağ və sol tərəfdən sünbüllərlə, yuxarıda isə dəfnə yarpağı bəzədilmiş” sözləri “Azərbaycan Respublikasının Dövlət Gerbinin təsviri olan” sözləri ilə əvəz edilmişdir.
+[^62]: 12 noyabr 2022-ci il tarixli 1875 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Azərbaycan Respublikası dövlət vergi orqanlarının tanınma nişanı, vəzifəli şəxslərinin xüsusi geyim forması və fərqləndirmə nişanları haqqında Əsasnamə”nin 1 – 137 nömrəli şəkillər yeni təsvirdə verilmişdir və 138 – 141 nömrəli şəkillər əlavə ediledilmişdir.
+    əvvəlki formaların şəkilləri:
