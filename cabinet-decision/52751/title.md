@@ -1,0 +1,11 @@
+“Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlərin tətbiqi qaydalarının” təsdiq olunması haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 15 yanvar tarixli 10 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikası Prezidentinin 2019-cu il 15 aprel tarixli 634 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 30 iyul tarixli 1773 nömrəli Fərmanının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 15 yanvar tarixli 10 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 3, maddə 191, № 6, maddə 388, № 8, maddə 534; 2002, № 3, maddə 148, № 4 (II kitab), maddə 199; 2003, № 6, maddə 342; 2006, № 5, maddə 474, № 9, maddələr 819, 830; 2008, № 2, maddə 130; 2009, № 7, maddə 604; 2010, № 3, maddə 264; 2012, № 12, maddə 1356; 2016, № 4, maddə 824, № 7, maddə 1343, № 9, maddə 1585, № 11, maddə 1976; 2017, № 2, maddə 306, № 4, maddə 610, № 5, maddə 994; 2019, № 9, maddə 1552; 2020, № 10, maddə 1295, № 11, maddə 1397; 2021, № 3, maddə 275, № 4, maddə 404, № 7, maddələr 871, 875, № 10, maddə 1164, № 12, maddələr 1518, 1535; 2022, № 1, maddə 74; Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 5 avqust tarixli 285 nömrəli Qərarı) ilə təsdiq edilmiş “Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlərin tətbiqi qaydaları”nın 4.1-ci bəndində aşağıdakı dəyişikliklər edilsin:
+1. Üçüncü abzasa “Daxili İşlər Nazirliyinin,” sözlərindən sonra “Fövqəladə Hallar Nazirliyinin,” sözləri əlavə edilsin.
+2. Dördüncü abzasa “Daxili İşlər Nazirliyi,” sözlərindən sonra “Fövqəladə Hallar Nazirliyi,” sözləri əlavə edilsin.
+3. Altıncı abzasa “Azərbaycan Respublikasının Ədliyyə Nazirliyi,” sözlərindən sonra “Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi,” sözləri əlavə edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 15 noyabr 2022-ci il
+№ 412
