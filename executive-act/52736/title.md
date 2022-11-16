@@ -1,0 +1,12 @@
+AZƏRBAYCAN RESPUBLİKASININ FÖVQƏLADƏ HALLAR NAZİRLİYİ
+QƏRAR
+№ 20/01-037
+Bakı şəhəri 03 noyabr 2022-ci il
+Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin 2015-ci il 1 aprel tarixli 20/01-001 nömrəli Qərarı ilə təsdiq edilmiş AzDTN 1.6-2* “Tikintinin təşkili” Azərbaycan Respublikasının Dövlət Tikinti Normaları”nda dəyişiklik edilməsi barədə
+“Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində, “Sahibkarlıq fəaliyyəti haqqında”, “Tarix və mədəniyyət abidələrinin qorunması haqqında”, “Bədən tərbiyəsi və idman haqqında”, “Mədəniyyət haqqında” və “Reklam haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 13 may tarixli 528-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Prezidentinin “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1998-ci il 13 iyun tarixli 725 nömrəli, “Mədəniyyət haqqında” Azərbaycan Respublikasının 2012-ci il 21 dekabr tarixli 506-IVQ nömrəli Qanununun tətbiqi barədə” 2013-cü il 15 fevral tarixli 828 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 1 iyul tarixli 1734 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 16 iyul tarixli 425s nömrəli Sərəncamının 4-cü hissəsinin icrası məqsədi ilə Azərbaycan Respublikası Prezidentinin 2006-cı il 19 aprel tarixli 394 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi haqqında Əsasnamə”nin 8.2.1-ci və 10.10.4-cü yarımbəndlərini rəhbər tutaraq
+qərara alıram:
+1. Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin 2015-ci il 1 aprel tarixli 20/01-001 nömrəli Qərarı ilə təsdiq edilmiş AzDTN 1.6-2* “Tikintinin təşkili” Azərbaycan Respublikasının Dövlət Tikinti Normaları”nın 6.1.16-cı yarımbəndi aşağıdakı redaksiyada verilsin:
+“6.1.16. Tikinti işlərinin yerinə yetirilməsi zamanı mədəni irs obyektlərinin əlamətləri aşkar edildikdə, podratçı (baş podratçı) tərəfindən Məcəllənin 93-cü maddəsində nəzərdə tutulmuş tədbirlər görülməlidir.”.
+2. Hüquq idarəsi (İlhamə Turabova) qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. Sənədlərlə və vətəndaşların müraciətləri ilə iş idarəsi (Nailə Mürsəliyeva) qərarın surətinin Hüquq idarəsinə və Tikintidə Təhlükəsizliyə Nəzarət Dövlət Agentliyinə çatdırılmasını təmin etsin.
+Nazir Kəmaləddin Heydərov
