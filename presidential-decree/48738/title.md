@@ -396,7 +396,8 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 1.11.6.13 | İqtisadi dəstək üzrə tədbirlərin maliyyə təminatı | 140,000,000.0 | 140,000,000.0
 1.11.6.14 | Publik hüquqi şəxslərə dövlət büdcəsindən vəsait ayrılması | 66,898,248.0 | 66,898,248.0
 1.11.6.15 | Dövlət zəmanəti verilmiş kreditlər üzrə faizlərin subsidiyalaşdırılması və problemli kreditlərin həlli ilə bağlı maliyyə təminatı | 8,820,000.0 | 8,820,000.0
-1.11.6.16 | “Azərbaycan Biznesinin İnkişafı Fondu” publik hüquqi şəxs | 163,000,000.0 | 163,000,000.0
+1.11.6.16[^6] | “Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu” publik hüquqi şəxs | 120,000,000.0 | 120,000,000.0
+1.11.6.17[^7] | “Azərbaycan İnvestisiya Şirkəti” Açıq Səhmdar Cəmiyyətinin nizamnamə kapitalının artırılması | 43,000,000.0 | 43,000,000.0
 1.12 | Əsas bölmələrə aid edilməyən xərclər | 1,964,128,777.0 | 1,939,347,108.0 | 24,781,669.0
 1.12.1 | Ehtiyat fondları | 628,000,000.0 | 628,000,000.0
 1.12.1.1 | Azərbaycan Respublikası Prezidentinin ehtiyat fondu | 518,000,000.0 | 518,000,000.0
@@ -438,7 +439,7 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 3.2.2. bu Fərmanın 1.1.4.14-cü, 1.3.6.7-ci, 1.4.8.14-cü, 1.5.2.7-ci, 1.6.4.10-cu, 1.7.4.18-ci, 1.8.4.3-cü, 1.11.1.8-ci və 1.11.6.14-cü yarımbəndlərində nəzərdə tutulan vəsaitin (Publik hüquqi şəxslərə dövlət büdcəsindən vəsait ayrılması) bölgüsünü və həmin bölgüdə ediləcək dəyişiklikləri həyata keçirsin;
 3.3. bu Fərmanın 1.1.2.1-ci (Beynəlxalq və regional təşkilatlara üzvlük haqqı və maliyyə institutlarının səhm kapitalında iştirak), 1.1.2.3-cü (Beynəlxalq fəaliyyət və bu qəbildən olan digər tədbirlər), 1.1.2.4.2-ci (Beynəlxalq, ölkə səviyyəli və bu qəbildən olan digər tədbirlər), 1.1.3-cü (Xarici yardımlar), 1.1.6.1-ci (Yerli büdcələrə (bələdiyyələrə) verilən dotasiya) və 1.1.6.2-ci (Yerli büdcələrə (bələdiyyələrə) verilən subvensiya) yarımbəndlərində nəzərdə tutulan vəsaitin xərc istiqamətləri və tədbirlər üzrə bölgüsünü həyata keçirsin;
 3.4. bu Fərmanın 1.1.2.2-ci (Azərbaycan Respublikasının xaricdəki diplomatik nümayəndəlikləri və konsulluqları) yarımbəndində nəzərdə tutulan vəsaitin Azərbaycan Respublikasının xaricdəki diplomatik nümayəndəlikləri və konsulluqları üzrə manat və müvafiq xarici valyutalarda bölgüsünü və həmin bölgüdə ediləcək dəyişiklikləri həyata keçirsin;
-3.5. bu Fərmanın 1.1.1.52-ci, 1.1.1.53-cü, 1.2.1.3-cü, 1.3.6.2-ci, 1.3.6.6-cı, 1.4.8.10-cu, 1.5.4.10-cu, 1.6.4.5-ci, 1.6.4.6-cı, 1.6.4.9-cu, 1.8.3.2-ci, 1.11.3.5-ci, 1.11.6.4-cü, 1.12.1.2-ci, 1.12.4.1-ci və 1.12.4.4.3-cü yarımbəndlərində nəzərdə tutulan vəsaitin bölgüsünü həyata keçirsin; [^6]
+3.5. bu Fərmanın 1.1.1.52-ci, 1.1.1.53-cü, 1.2.1.3-cü, 1.3.6.2-ci, 1.3.6.6-cı, 1.4.8.10-cu, 1.5.4.10-cu, 1.6.4.5-ci, 1.6.4.6-cı, 1.6.4.9-cu, 1.8.3.2-ci, 1.11.3.5-ci, 1.11.6.4-cü, 1.12.1.2-ci, 1.12.4.1-ci və 1.12.4.4.3-cü yarımbəndlərində nəzərdə tutulan vəsaitin bölgüsünü həyata keçirsin; [^8]
 3.6. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin, Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırılmış təklifləri əsasında, dövlət büdcəsinin vəsaiti hesabına maliyyələşən nərə balıq növünün süni artırılması, təbii populyasiyasının bərpası və qorunması, laboratoriyaların fəaliyyətinin təmin edilməsi, geoloji-kəşfiyyat, xəritəçəkmə, şəhərsalma işlərini dövlət sifarişi kimi iki ay müddətində təsdiq etsin;
 3.7. “Azərbaycan Respublikasının 2022-ci il dövlət büdcəsi haqqında” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 401-VIQ nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
 4. Azərbaycan Respublikasının Maliyyə Nazirliyi:
@@ -475,12 +476,12 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 14. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi bu Fərmanın 4.9-cu bəndində nəzərdə tutulan informasiya sisteminin “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılmas ı, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq Elektron Hökumət İnformasiya Sisteminə inteqrasiyasını təmin etsin.
 15. “Azərbaycan Respublikasının 2022-ci il dövlət büdcəsi haqqında” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 401-VIQ nömrəli Qanununun 9-cu maddəsində şəhər və rayonlar üzrə nəzərdə tutulmuş xərcləri bu Fərmanın 1.1.1.32-ci yarımbəndində şəhər və rayon təhsil şöbələrinin saxlanılmasına, 1.4.1.1-ci və 1.4.8.9-cu yarımbəndləri ilə yerli xərclərdə dövlət məktəbəqədər təhsil müəssisələrinə (uşaq evləri istisna olmaqla) aid olan hissədə Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi bölgü əsasında Azərbaycan Respublikasının Təhsil Nazirliyi həyata keçirsin.
 16. Müəyyən edilsin ki:
-16.1. “Azərbaycan Respublikasının 2022-ci il dövlət büdcəsi haqqında” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 401-VIQ nömrəli Qanununun 2.14-cü, 2.20-ci, 3-cü, 3.1-ci, 3.1.8-ci, 5.1-ci, 5.2-ci (hər iki halda), 7.12.2.1-ci, 9-cu (hər iki halda), 10-cu və 16-cı maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir; [^7]
+16.1. “Azərbaycan Respublikasının 2022-ci il dövlət büdcəsi haqqında” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 401-VIQ nömrəli Qanununun 2.14-cü, 2.20-ci, 3-cü, 3.1-ci, 3.1.8-ci, 5.1-ci, 5.2-ci (hər iki halda), 7.12.2.1-ci, 9-cu (hər iki halda), 10-cu və 16-cı maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir; [^9]
 16.2. həmin Qanunun 2.14-cü, 5.2-ci (birinci halda) və 16-cı maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Neft Fondu nəzərdə tutulur;
 16.3. həmin Qanunun 10-cu maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Maliyyə Nazirliyi nəzərdə tutulur;
 16.4. həmin Qanunun 3-cü, 3.1-ci və 7.12.2.1-ci maddələrində “məqsədli büdcə fondları” dedikdə “Avtomobil yolları” Məqsədli Büdcə Fondu, Meşələrin qorunub saxlanması və təkrar istehsalı fondu, Ətraf mühitin mühafizəsi üzrə dövlət fondu, Mineral-xammal Bazasının Bərpası üzrə Dövlət Fondu, Xüsusi mühafizə olunan təbiət ərazilərinin idarə edilməsi və mühafizəsi üçün yaradılan müvafiq idarələrin xüsusi fondları, Su bioresurslarının artırılması, bərpası və mühafizəsi fondu nəzərdə tutulur;
 16.5. həmin Qanunun 5.1-ci, 5.2-ci və 9-cu (hər iki halda) maddələrində “məqsədli büdcə fondu” dedikdə “Avtomobil yolları” Məqsədli Büdcə Fondu nəzərdə tutulur;
-həmin Qanunun 2.20-ci və 3.1.8-ci maddələrində “məqsədli büdcə fondu” dedikdə “Avtomobil yolları” Məqsədli Büdcə Fondu və Ətraf mühitin mühafizəsi üzrə dövlət fondu nəzərdə tutulur.[^8]
+həmin Qanunun 2.20-ci və 3.1.8-ci maddələrində “məqsədli büdcə fondu” dedikdə “Avtomobil yolları” Məqsədli Büdcə Fondu və Ətraf mühitin mühafizəsi üzrə dövlət fondu nəzərdə tutulur.[^10]
 17. Bu Fərmanın 1-ci hissəsi 2022-ci il yanvarın 1-dən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -488,7 +489,8 @@ Bakı şəhəri, 23 dekabr 2021-ci il
 № 1526
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 5 iyul 2022-ci il, № 140, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 725)
-2. 27 oktyabr 2022-ci il tarixli 1867 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 27 oktyabr 2022-ci il, “Xalq” qəzeti, 28 oktyabr 2022-ci il, № 236)
+2. 27 oktyabr 2022-ci il tarixli 1867 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 27 oktyabr 2022-ci il, “Xalq” qəzeti, 28 oktyabr 2022-ci il, № 236, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1144)
+3. 16 noyabr 2022-ci il tarixli 1881 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 17 noyabr 2022-ci il, “Xalq” qəzeti, 18 noyabr 2022-ci il, № 251, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1258)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Prezidentinin Fərmanı ilə 1-ci hissədəki cədvəl yeni redaksiyada verilmişdir.
@@ -920,6 +922,10 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 27 oktyabr 2022-ci il tarixli 1867 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.6.1.2-ci yarımbəndində “Xərclərin istiqaməti” sütununda “Yeni nəsil şəxsiyyət vəsiqələrinin, biometrik pasportların və lisenziya” sözləri “Lisenziya” sözü ilə əvəz edilmişdir.
 [^4]: 27 oktyabr 2022-ci il tarixli 1867 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.6.1.2-ci yarımbəndində “Xərclərin məbləği” və “Mərkəzləşdirilmiş xərclər” sütunlarında müvafiq olaraq “48,291,668.0” rəqəmləri müvafiq olaraq “10,010.0” rəqəmləri ilə əvəz edilmişdir.
 [^5]: 27 oktyabr 2022-ci il tarixli 1867 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.11.6.1-1-ci yarımbənd əlavə edilmişdir.
-[^6]: 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci bəndə “1.8.3.2-ci,” sözlərindən sonra “1.11.3.5-ci,” sözləri əlavə edilmişdir.
-[^7]: 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16.1-ci bəndə “2.14-cü,” sözlərindən sonra “2.20-ci,” sözləri, “3.1-ci,” sözlərindən sonra “3.1.8-ci,” sözləri əlavə edilmişdir.
-[^8]: 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16.5-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 16.6-cı bənd əlavə edilmişdir.
+[^6]: 16 noyabr 2022-ci il tarixli 1881 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.6.16-cı yarımbənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1.11.6.16 | “Azərbaycan Biznesinin İnkişafı Fondu” publik hüquqi şəxs | 163,000,000.0 | 163,000,000.0
+[^7]: 16 noyabr 2022-ci il tarixli 1881 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.11.6.17-ci yarımbənd əlavə edilmişdir.
+[^8]: 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci bəndə “1.8.3.2-ci,” sözlərindən sonra “1.11.3.5-ci,” sözləri əlavə edilmişdir.
+[^9]: 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16.1-ci bəndə “2.14-cü,” sözlərindən sonra “2.20-ci,” sözləri, “3.1-ci,” sözlərindən sonra “3.1.8-ci,” sözləri əlavə edilmişdir.
+[^10]: 4 iyul 2022-ci il tarixli 1736 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16.5-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 16.6-cı bənd əlavə edilmişdir.
