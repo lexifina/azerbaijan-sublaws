@@ -66,7 +66,7 @@ Hesabat ilində 2 yaşadək uşaqların sayı | 1
 o cümlədən: ancaq ana südü ilə qidalanan | 2 |  |  |  | X | X | X
 2500 | Uşaqların profilaktik müayinəsi və onun nəticələri
 Adı | Sıra sayı | Müayinə olunmalıdırlar | Müayinə edilmişlər | Müayinədə aşkar edilmişdir
-duyğu orqanlarının funksiyasının zəifləməsi | danışıqda qüsur | skolioz | qamətin əyilməsi
+duyğu orqanlarının funksiyasının zəifləməsi | nitq pozuntusu[^2] | skolioz | qamətin əyilməsi
 eşitmənin | görmənin
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7
 Cəmi uşaqlar 0-17 yaşlarda | 1
@@ -79,19 +79,19 @@ təhsilə başlamış: 6 yaşında | 6
 məktəblilər (2-11-ci siniflər) | 8
 digərləri | 9
 Onlardan başqa böyüklər üçün poliklinikanın nəzarətinə keçirilmişlərin sayı | 10
-2600 | Hesabat ilinin axırına qeydiyyatda olan əqli və ya fiziki cəhətdən pozuntusu olan uşaqların yaş tərkibi (nəfər)[^2]
+2600 | Hesabat ilinin axırına qeydiyyatda olan əqli və ya fiziki cəhətdən pozuntusu olan uşaqların yaş tərkibi (nəfər)[^3]
 Adı | XBT-101 üzrə kodlar | Sıra sayı | Şəhər yerləri | Kənd yerləri | Yekun (sütun 1+9)
 Cəmi | o cümlədən yaş üzrə | Cəmi | o cümlədən yaş üzrə
 1,5 yaşa qədər | 1,5-3 yaş | 4-6 yaş | 7 yaş | 8-10 yaş | 11-13 yaş | 14-17 yaş | 1,5 yaşa qədər | 1,5-3 yaş | 4-6 yaş | 7 yaş | 8-10 yaş | 11-13 yaş | 14-17 yaş
 A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17
-Kar uşaqlar | H90.-H91.- | 1
-onlardan: anadangəlmə kar uşaqlar | H90.- H95.- | 2
-Zəif eşidən uşaqlar | H83.3,H91.0,H90.6-H90.8,H93.2 | 3
-Kor uşaqlar | H54.0,H54.1,H54.3-7 | 4
-onlardan: anadangəlmə kor uşaqlar | H54.0,H54.1,H54.3-7 | 5
-Zəif görən uşaqlar | H53.0-H53.9,H54.1-H54.3 | 6
-Əqli cəhətdən zəif inkişaf etmiş uşaqlar | F70-F79,F81.0-F81.9,F83-F89 | 7
-Nitq qüsuru olan uşaqlar | F80.0-F80.9,F98.5-F98.6 | 8
+Eşitmə qabiliyyəti tam məhdud olan uşaqlar | H90.-H91.- | 1
+onlardan: anadangəlmə eşitmə qabiliyyəti tam məhdud olan uşaqlar | H90.- H95.- | 2
+Eşitmə qabiliyyəti qismən məhdud olan uşaqlar | H83.3,H91.0,H90.6-H90.8,H93.2 | 3
+Görmə qabiliyyəti tam məhdud olan uşaqlar | H54.0,H54.1,H54.3-7 | 4
+onlardan: anadangəlmə görmə qabiliyyəti tam məhdud olan uşaqlar | H54.0,H54.1,H54.3-7 | 5
+Görmə qabiliyyəti qismən məhdud olan uşaqlar | H53.0-H53.9,H54.1-H54.3 | 6
+Əqli geriliyi olan uşaqlar | F70-F79,F81.0-F81.9,F83-F89 | 7
+Nitq pozuntusu olan uşaqlar | F80.0-F80.9,F98.5-F98.6 | 8
 Poliomielit və serebral iflic qalığı olan uşaqlar | A80.0-A80.3,B91 | 9
 Skolioz (onurğa sütununun əyilməsi) xəstəliyi olan uşaqlar | Q67.5-Q67.8,Q76.3,M41.0-M41.4 | 10
 Qeyd: Müalicə-profilaktika müəssisəsinin xidmət sahəsində yaşayan uşaqlar (17 yaş da daxil olmaqla) barədə məlumat hesabata daxil edilir. Hesabatın tərtib olunmasına sərf edilən vaxt ________ (adam-saat) _______________________________________ ___________________________ İcraçının vəzifəsi, soyadı, tel. nömrəsi Rəhbərin soyadı, imzası “___” ____________ 20_____ il
@@ -143,7 +143,7 @@ Cədvəl 2500 – uşaqların profilaktik müayinəsi və onun nəticəsi
 Bu cədvəldə uşaqların profilaktik müayinəsi və onların nəticəsi haqqında məlumat göstərilir. Nəzərə almaq lazımdır ki, ali təhsil müəssisələrində, texniki-peşə məktəblərində təhsil alan, həmçinin sənaye, kənd təsərrüfatı və digər sahələrdə işləyən 14-17 yaşlı uşaqlar haqqında məlumat buraya daxil edilmir.
 Sütun 1-də profilaktik müayinədən keçməli uşaqların sayı göstərilir.
 Sütun 2-də profilaktik müayinədən keçən uşaqların sayı qeyd edilir.
-Sütun 3-7-də müayinələr zamanı uşaqlarda aşkar edilmiş – eşitmə və görmə orqanlarının funksiyasının zəifləməsi, danışıqda qüsur, skolioz və qamətin əyilməsi halları qeyd edilir.
+Sütun 3-7-də müayinələr zamanı uşaqlarda aşkar edilmiş – eşitmə və görmə orqanlarının funksiyasının zəifləməsi, nitq pozuntusu, skolioz və qamətin əyilməsi halları qeyd edilir. [^4]
 Sətir 1-də 0-17 yaşdakı uşaqların ümumi sayı göstərilir.
 Sətir 2-də 0-13 yaşındakı uşaqların sayı qeyd edilir.
 Sətir 3-də 14-17 yaşındakı uşaqların sayı göstərilir.
@@ -155,7 +155,7 @@ Sətir 8-də 2–11-ci sinif şagirdlərinin sayı qeyd edilir.
 Sətir 9 – digərləri – sətir 4-8-ə aid olmayan, lakin tibb müəssisəsinin nəzarətində olub müvafiq xidmətlər alan uşaqlar göstərilir.
 Sətir 4, 6-9-da qeyd edilmiş ədədlərin cəmi sütun 1-7 üzrə sətir 1-dəki saya bərabər olmalıdır.
 Sətir 10-da artıq böyüklər üçün poliklinikanın nəzarətinə keçmişlərə il ərzində göstərilmiş xidmətlər haqqında məlumat göstərilir. Bu məlumatlar sətir 1-ə daxil edilmir.
-Cədvəl 2600 - hesabat ilinin axırına qeydiyyatda olan əqli və ya fiziki cəhətdən pozuntusu olan uşaqların yaş tərkibi[^3]
+Cədvəl 2600 - hesabat ilinin axırına qeydiyyatda olan əqli və ya fiziki cəhətdən pozuntusu olan uşaqların yaş tərkibi[^5]
 Bu cədvəldə əqli və ya fiziki cəhətdən pozuntusu olan uşaqlar haqqında məlumat göstərilir.
 Sütun 1-8-də şəhər yerlərində, sütun 9-16-da isə kənd yerlərində yaşayan uşaqlar qeyd edilir.
 Sütun 1 və 9-da uşaqların ümumi sayı göstərilir, sütun 2-8 və 10-16-da isə yaş qrupları üzrə bölgüsü verilir: 1,5 yaşa qədər, 1,5-3 yaş, 4-6 yaş, 7 yaş, 8-10 yaş, 11-13 yaş və 14-17 yaş.
@@ -163,8 +163,11 @@ Sütun 17-də yekun sayı bütün sətirlər üzrə sütun 1 və 9-dakı ədədl
 Sətir 1-10-da əqli və fiziki pozuntuların növləri üzrə bölgü verilmişdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 dekabr 2020-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012253609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 yanvar 2021-ci il)
+2. 10 noyabr 2022-ci il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211102909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 noyabr 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 dekabr 2020-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012253609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 yanvar 2021-ci il) ilə “Uşaqlara tibbi xidmətin göstərilməsi haqqında” 31 №-li illik rəsmi statistika hesabatı formasında “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə əvəz edilmişdir, “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu” və “kəndin (küçənin) adı və kodu” sözləri çıxarılmışdır.
-[^2]: 25 dekabr 2020-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012253609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 yanvar 2021-ci il) ilə “Uşaqlara tibbi xidmətin göstərilməsi haqqında” 31 №-li illik rəsmi statistika hesabatı formasının Cədvəl 2600-ün adında “qüsurlu” sözü “pozuntusu olan” sözləri ilə əvəz edilmişdir.
-[^3]: 25 dekabr 2020-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012253609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 yanvar 2021-ci il) ilə “Uşaqlara tibbi xidmətin göstərilməsi haqqında” 31 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “Cədvəl 2600 - hesabat ilinin axırına qeydiyyatda olan əqli və ya fiziki cəhətdən qüsurlu uşaqların yaş tərkibi” bölməsinin adında “qüsurlu” sözü “pozuntusu olan” sözləri ilə, birinci hissəsində “əlil uşaqlar və fiziki inkişaf qüsurları” sözləri “əqli və ya fiziki cəhətdən pozuntusu” sözləri ilə, 5-ci hissəsində “əlillik və fiziki inkişaf qüsurlarının” sözləri “əqli və fiziki pozuntuların” sözləri ilə əvəz edilmişdir.
+[^2]: 10 noyabr 2022-ci il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211102909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 noyabr 2022-ci il) ilə “Uşaqlara tibbi xidmətin göstərilməsi haqqında” 31 №-li illik rəsmi statistika hesabatı formasının “2500 Uşaqların profilaktik müayinəsi və onun nəticələri” cədvəlinin 5-ci sütununun adında “danışıqda qüsur” sözləri “nitq pozuntusu” sözləri ilə, “2600 Hesabat ilinin axırına qeydiyyatda olan əqli və ya fiziki cəhətdən pozuntusu olan uşaqların yaş tərkibi (nəfər)” cədvəlinin A sütununun 1-ci sətrində “Kar” sözü “Eşitmə qabiliyyəti tam məhdud olan” sözləri ilə, 2-ci sətrində “kar” sözü “eşitmə qabiliyyəti tam məhdud olan” sözləri ilə, 3-cü sətrində “Zəif eşidən” sözləri “Eşitmə qabiliyyəti qismən məhdud olan” sözləri ilə, 4-cü sətrində “Kor” sözü “Görmə qabiliyyəti tam məhdud olan” sözləri ilə, 5-ci sətrində “kor” sözü “görmə qabiliyyəti tam məhdud olan” sözləri ilə, 6-cı sətrində “Zəif görən” sözləri “Görmə qabiliyyəti qismən məhdud olan” sözləri ilə, 7-ci sətrində “Əqli cəhətdən zəif inkişaf etmiş” sözləri “Əqli geriliyi olan” sözləri ilə, 8-ci sətrində “qüsuru” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
+[^3]: 25 dekabr 2020-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012253609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 yanvar 2021-ci il) ilə “Uşaqlara tibbi xidmətin göstərilməsi haqqında” 31 №-li illik rəsmi statistika hesabatı formasının Cədvəl 2600-ün adında “qüsurlu” sözü “pozuntusu olan” sözləri ilə əvəz edilmişdir.
+[^4]: 10 noyabr 2022-ci il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211102909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 noyabr 2022-ci il) ilə “Uşaqlara tibbi xidmətin göstərilməsi haqqında” 31 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “Cədvəl 2500 – uşaqların profilaktik müayinəsi və onun nəticəsi” bölməsinin dördüncü hissəsində “danışıqda qüsur” sözləri “nitq pozuntusu” sözləri ilə əvəz edilmişdir.
+[^5]: 25 dekabr 2020-ci il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202012253609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 yanvar 2021-ci il) ilə “Uşaqlara tibbi xidmətin göstərilməsi haqqında” 31 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “Cədvəl 2600 - hesabat ilinin axırına qeydiyyatda olan əqli və ya fiziki cəhətdən qüsurlu uşaqların yaş tərkibi” bölməsinin adında “qüsurlu” sözü “pozuntusu olan” sözləri ilə, birinci hissəsində “əlil uşaqlar və fiziki inkişaf qüsurları” sözləri “əqli və ya fiziki cəhətdən pozuntusu” sözləri ilə, 5-ci hissəsində “əlillik və fiziki inkişaf qüsurlarının” sözləri “əqli və fiziki pozuntuların” sözləri ilə əvəz edilmişdir.
