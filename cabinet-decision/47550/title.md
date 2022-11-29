@@ -21,28 +21,34 @@ Tikintidə üstəlik xərclərin normativləri
 1.1. Dövlət vəsaitləri hesabına maliyyələşdirilən tikinti obyektləri üzrə müvafiq smeta sənədlərinin (investor smetaları da daxil olmaqla) tərtibində, layihələrin texniki-iqtisadi əsaslandırılmasının tərkibində, tenderlərin keçirilməsi üçün tikinti məhsulunun ehtimal olunan qiymətinin təyin edilməsi zamanı və həmçinin, yerinə yetirilmiş işlərə görə sifarişçi ilə podratçı təşkilat arasında hesablaşmalar aparılarkən üstəlik xərclərin aşağıdakı normativləri tətbiq edilir:
 1.1.1. tikinti-quraşdırma işlərinin smeta dəyəri təyin edilərkən tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün üstəlik xərclərin normativi;
 1.1.2. təmir-tikinti işlərinin smeta dəyəri təyin edilərkən tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün üstəlik xərclərin normativi;
-1.1.3. buraxılış-sazlama işlərinin smeta dəyəri təyin edilərkən buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün üstəlik xərclərin normativi.
+1.1.3. buraxılış-sazlama işlərinin smeta dəyəri təyin edilərkən buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün üstəlik xərclərin normativi;
+1.1.4. mədəni irs obyektləri (daşınmaz tarix və mədəniyyət abidələri) üzrə təmir-bərpa işlərinin smeta dəyəri təyin edilərkən bərpaçı-fəhlələrin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün üstəlik xərclərin normativi.[^1]
 2. Smeta normativləri
 2.1. Tikinti-quraşdırma, təmir-tikinti və buraxılış-sazlama işlərinin smeta dəyəri təyin edilərkən tətbiq olunan üstəlik xərclərin normativləri aşağıdakı cədvəldə verilmişdir:
- |  |  | Cədvəl
-Sıra №-si | İş növlərinin adı | Üstəlik xərclər üzrə normativlər (tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə) | Buraxılış-sazlama işlərinin üstəlik xərclər üzrə normativi (buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə)
-1. | Tikinti-quraşdırma işləri üzrə (təmir-tikinti işləri istisna olmaqla) | 90 | -
-2. | Təmir-tikinti işləri üzrə | 80 | -
-3. | Buraxılış-sazlama işləri üzrə | - | 55
+ |  | Cədvəl[^2]
+Sıra №-si | İş növlərinin adı | Üstəlik xərclər üzrə normativlər
+tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün (faizlə) | buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün (faizlə) | bərpaçı-fəhlələrin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün (faizlə)
+1. | Tikinti-quraşdırma işləri üzrə (təmir-tikinti işləri istisna olmaqla) | 90 | - | -
+2. | Təmir-tikinti işləri üzrə | 80 | - | -
+3. | Buraxılış-sazlama işləri üzrə | - | 55 | -
+4. | Mədəni irs obyektlərində (daşınmaz tarix və mədəniyyət abidələrində) təmir-bərpa işləri üzrə | - | - | 90
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 25 may tarixli 150 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 Tikintidə smeta gəlirinin normativləri
 1. Ümumi müddəalar
 1.1. Dövlət vəsaitləri hesabına maliyyələşdirilən tikinti obyektləri üzrə müvafiq smeta sənədlərinin (investor smetaları da daxil olmaqla) tərtibində, layihələrin texniki-iqtisadi əsaslandırılmasının tərkibində, tenderlərin keçirilməsi üçün tikinti məhsulunun ehtimal olunan qiymətinin təyin edilməsi zamanı və həmçinin, yerinə yetirilmiş işlərə görə sifarişçi ilə podratçı təşkilat arasında hesablaşmalar aparılarkən smeta gəliri aşağıdakı normativləri tətbiq etməklə təyin olunur:
 1.1.1. tikinti-quraşdırma işlərinin smeta dəyəri təyin edilərkən tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün smeta gəlirinin normativi;
 1.1.2. təmir-tikinti işlərinin smeta dəyəri təyin edilərkən tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün smeta gəlirinin normativi;
-1.1.3. buraxılış-sazlama işlərinin smeta dəyəri təyin edilərkən buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün smeta gəlirinin normativi.
+1.1.3. buraxılış-sazlama işlərinin smeta dəyəri təyin edilərkən buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün smeta gəlirinin normativi;
+1.1.4. mədəni irs obyektləri (daşınmaz tarix və mədəniyyət abidələri) üzrə təmir-bərpa işlərinin smeta dəyəri təyin edilərkən bərpaçı-fəhlələrin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna (vəsaitinə) tətbiq edilməsi üçün smeta gəlirinin normativi.[^3]
 2. Smeta normativləri
 2.1. Tikinti-quraşdırma, təmir-tikinti və buraxılış-sazlama işlərinin smeta dəyəri təyin edilərkən tətbiq olunan smeta gəlirinin normativləri aşağıdakı cədvəldə verilmişdir:
- |  |  | Cədvəl
-Sıra №-si | İş növlərinin adı | Smeta gəliri üzrə normativlər (tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə) | Buraxılış-sazlama işlərinin smeta gəliri üzrə normativi (buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə)
-1. | Tikinti-quraşdırma işləri üzrə (təmir-tikinti işləri istisna olmaqla) | 52 | -
-2. | Təmir-tikinti işləri üzrə | 40 | -
-3. | Buraxılış-sazlama işləri üzrə | - | 32
+ |  | Cədvəl[^4]
+Sıra №-si | İş növlərinin adı | Smeta gəliri üzrə normativlər
+tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün (faizlə) | buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün (faizlə) | bərpaçı-fəhlələrin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün (faizlə)
+1. | Tikinti-quraşdırma işləri üzrə (təmir-tikinti işləri istisna olmaqla) | 52 | - | -
+2. | Təmir-tikinti işləri üzrə | 40 | - | -
+3. | Buraxılış-sazlama işləri üzrə | - | 32 | -
+4. | Mədəni irs obyektlərində (daşınmaz tarix və mədəniyyət abidələrində) təmir-bərpa işləri üzrə | - | - | 52
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 25 may tarixli 150 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
 Tikilməkdə olan müəssisələrin və digər obyektlərin müdiriyyətinin (texniki nəzarətin) saxlanılması xərclərinin smeta normativləri
 1. Ümumi müddəalar
@@ -864,7 +870,7 @@ Sıra №-si | Respublikanın, bölgələrin adları | Təyin olunmuş qış vax
 başlanğıc | son
 1 | 2 | 3 | 4 | 5
 1. | Naxçıvan Muxtar Respublikası | 20.XII | 25.II | 0,8
-2. | Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları[^1] | 20.XII | 25.II | 0,8
+2. | Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları[^5] | 20.XII | 25.II | 0,8
 3. | Daşkəsən və Kəlbəcər rayonları | 1.XII | 20.III | 1,3
 4. | Gədəbəy və Quba rayonları | 15.XII | 10.III | 1
 5. | Qusar rayonu | 25.XII | 1.III | 0,8
@@ -874,4 +880,20 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 19 oktyabr 2021-ci il, № 225, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1180)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
-[^1]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti-quraşdırma işlərinin qış vaxtında yerinə yetirilməsi ilə əlaqədar olan əlavə xərclərin smeta normaları toplusu”nun 4 nömrəli cədvəlinin 2-ci hissəsinin “Respublikanın, bölgələrin adları” sütununda “Yuxarı Qarabağ” sözləri “Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları” sözləri ilə əvəz edilmişdir.
+[^1]: 28 noyabr 2022-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintidə üstəlik xərclərin normativləri”ndə 1.1.3-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.1.4-cü yarımbənd əlavə edilmişdir.
+[^2]: 28 noyabr 2022-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintidə üstəlik xərclərin normativləri”ndə 2.1-ci bəndin cədvəli yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+     |  |  | Cədvəl
+    Sıra №-si | İş növlərinin adı | Üstəlik xərclər üzrə normativlər (tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə) | Buraxılış-sazlama işlərinin üstəlik xərclər üzrə normativi (buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə)
+    1. | Tikinti-quraşdırma işləri üzrə (təmir-tikinti işləri istisna olmaqla) | 90 | -
+    2. | Təmir-tikinti işləri üzrə | 80 | -
+    3. | Buraxılış-sazlama işləri üzrə | - | 55
+[^3]: 28 noyabr 2022-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintidə smeta gəlirinin normativləri”ndə 1.1.3-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.1.4-cü yarımbənd əlavə edilmişdir.
+[^4]: 28 noyabr 2022-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintidə smeta gəlirinin normativləri”ndə 2.1-ci bəndin cədvəli yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+     |  |  | Cədvəl
+    Sıra №-si | İş növlərinin adı | Smeta gəliri üzrə normativlər (tikinti fəhlələrinin və mexanizatorların cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə) | Buraxılış-sazlama işlərinin smeta gəliri üzrə normativi (buraxılış-sazlama işlərini yerinə yetirən heyətin cari qiymətlər səviyyəsində əməkhaqqı fonduna tətbiqi üçün, faizlə)
+    1. | Tikinti-quraşdırma işləri üzrə (təmir-tikinti işləri istisna olmaqla) | 52 | -
+    2. | Təmir-tikinti işləri üzrə | 40 | -
+    3. | Buraxılış-sazlama işləri üzrə | - | 32
+[^5]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti-quraşdırma işlərinin qış vaxtında yerinə yetirilməsi ilə əlaqədar olan əlavə xərclərin smeta normaları toplusu”nun 4 nömrəli cədvəlinin 2-ci hissəsinin “Respublikanın, bölgələrin adları” sütununda “Yuxarı Qarabağ” sözləri “Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları” sözləri ilə əvəz edilmişdir.
