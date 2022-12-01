@@ -101,7 +101,7 @@ Q A Y D A S I
 5.4. Raporta aşağıdakı sənədlər əlavə edilir:
 5.4.1. şəxsiyyət vəsiqəsinin surəti;
 5.4.2. ali təhsil haqqında sənədi və ona əlavəni;
-5.4.3. xarici ölkələrdə ali təhsil almış şəxslərə Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən verilən xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınmasını təsdiq edən sənədləri.
+5.4.3. xarici ölkələrdə ali təhsil almış şəxslərə Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən verilən xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınmasını təsdiq edən sənədləri.[^1]
 5.5. Xarici ölkələrdə təhsil almış şəxslər bu Qaydanın 5.4-cü bəndində qeyd olunan sənədlərlə yanaşı, həmin sənədlərin notarial qaydada təsdiq edilmiş Azərbaycan dilinə tərcüməsini də təqdim edirlər.
 5.6. Əməkdaşın xidmət keçdiyi daxili işlər orqanında onun raportu və əlavə edilən sənədlər əsasında tədris işi tərtib edilir. Tədris işinə əməkdaşın xidməti xasiyyətnaməsi, kadrların uçotunun şəxsi vərəqəsi, əməliyyat-sorğu uçotları üzrə yenilənmiş yoxlama tələbnamələri üzrə məlumat əlavə edilir və Daxili İşlər Nazirliyinin Baş Kadrlar İdarəsinə göndərilir.
 5.7. Daxili İşlər Nazirliyinin Baş Kadrlar İdarəsi daxil olmuş tədris işlərini bu Qaydanın 2.3-cü və 5.1-ci bəndlərinin tələbləri baxımından öyrənərək müsabiqədə iştirak üçün seçilən namizədlərin siyahısını müəyyən edir və Azərbaycan Respublikasının daxili işlər naziri ilə razılaşdıraraq Akademiyanın Müsabiqə komissiyasına təqdim edir.
@@ -159,3 +159,8 @@ Q A Y D A S I
 7.5. Akademiyada təhsil alan əməkdaşlar Akademiya rəisinin səlahiyyətləri çərçivəsində mükafatlandırıla və ya intizam məsuliyyətinə cəlb edilə bilərlər.
 7.6. Akademiyada təhsili müvəffəqiyyətlə başa vurmuş əməkdaşlar barədə məlumat ehtiyat kadrlar siyahısına daxil edilməsi üçün Daxili İşlər Nazirliyinin Baş Kadrlar İdarəsinə göndərilir, əməkdaşlar isə əvvəlki iş yerinə ezam edilirlər.
 7.7. Daxili işlər orqanları əməkdaşlarının Akademiyaya qəbulu ilə bağlı bu Qayda ilə tənzimlənməyən məsələlər təhsil qanunvericiliyinə, Akademiyanın Nizamnaməsinə, Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnaməyə və Azərbaycan Respublikasının digər qanunvericilik aktlarına müvafiq tənzimlənir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 noyabr 2022-ci il tarixli Q24-001-22 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211210024, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 noyabr 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 noyabr 2022-ci il tarixli Q24-001-22 nömrəli Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211210024, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 noyabr 2022-ci il) ilə “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Polis Akademiyasına daxili işlər orqanları əməkdaşlarının qəbulu Qaydası”nın 5.4.3-cü yarımbəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
