@@ -15,8 +15,8 @@ QAYDASI
 1.2. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarəti səlahiyyətli nəzarət qurumu həyata keçirir.
 2. Əsas anlayışlar
 2.1. Bu Qaydada istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
-2.1.1. payız-qış mövsümünə hazırlıq obyektləri – elektrik və istilik enerjisinin istehsalını, ötürülməsini, paylanılmasını və satışını, həmçinin təbii qazın nəqlini, paylanılmasını təmin edən obyektlər;
-2.1.2. təchizatçı – təbii qazın nəqlini, paylanılmasını, satışını, habelə elektrik və istilik enerjisinin istehsalını, ötürülməsini, paylanılmasını və satışını həyata keçirən müəssisələr;
+2.1.1. payız-qış mövsümünə hazırlıq obyektləri – elektrik və istilik enerjisinin istehsalını, saxlanılmasını, ötürülməsini, paylanılmasını və satışını, həmçinin təbii qazın nəqlini, paylanılmasını təmin edən obyektlər;
+2.1.2. təchizatçı – təbii qazın nəqlini, paylanılmasını, satışını, habelə elektrik və istilik enerjisinin istehsalını, saxlanılmasını, ötürülməsini, paylanılmasını və satışını həyata keçirən müəssisələr;[^1]
 2.1.3. məsul subyekt – təchizatçının tabeliyində olan və payız-qış mövsümünə hazırlıq obyektlərinin idarə edilməsini həyata keçirən qurumlar;
 2.1.4. səlahiyyətli nəzarət qurumu – Azərbaycan Respublikası Energetika Nazirliyinin tabeliyində Enerji Məsələlərini Tənzimləmə Agentliyi;
 2.1.5. mövsümi hazırlıq – payız-qış mövsümünə hazırlıq obyektlərinin mövsümə hazırlanması üzrə tədbirlər kompleksi;
@@ -187,7 +187,7 @@ QAYDASI
 12.6.4. istehlakçının enerji təchizatının kütləvi pozuntuları şəraitində təchizatçının qəza-bərpa işlərinin aparılmasına hazır olması;
 12.6.5. təchizatçı tərəfindən operativ (növbətçi) işçilərin qəza əleyhinə məşqlərinin keçirilməsi qrafikinin, o cümlədən qaz, elektrik və istilik enerjisinin istehlak rejiminin qəza məhdudlaşdırılması qrafiklərinin daxil edilməsi üzrə operativ-dispetçer idarəetməsi subyektlərinin iştirakı ilə keçirilən məşqlərin yerinə yetirilməsi və məşqlərin nəticələri üzrə işlənilib hazırlanmış tədbirlərin yerinə yetirilməsi.
 12.7. “Təmir fəaliyyəti” hazırlıq şərtləri qrupuna aşağıdakılar aiddir:
-12.7.1. payız-qış mövsümündə işləmək üçün təchizatçı tərəfindən planın hazırlanması, özünəməxsus əsas və yardımçı avadanlığın, binaların və tikililərin təmirinin operativ-dispetçer idarəetməsi subyektləri ilə razılaşdırılmış ümumi illik təmir qrafiklərinə uyğun olaraq aparılması, elektrik və istilik enerjisinin istehsalına və ötürülməsinə hazırlığa təsir edən avadanlığın sınaqlarını ehtiva edən planın yerinə yetirilməsi;
+12.7.1. payız-qış mövsümündə işləmək üçün təchizatçı tərəfindən planın hazırlanması, özünəməxsus əsas və yardımçı avadanlığın, binaların və tikililərin təmirinin operativ-dispetçer idarəetməsi subyektləri ilə razılaşdırılmış ümumi illik təmir qrafiklərinə uyğun olaraq aparılması, elektrik və istilik enerjisinin istehsalına, saxlanılmasına, paylanmasına və ötürülməsinə hazırlığa təsir edən avadanlığın sınaqlarını ehtiva edən planın yerinə yetirilməsi;[^2]
 12.7.2. təchizatçı tərəfindən operativ-dispetçer idarəetməsi subyektləri ilə razılaşdırılmış avadanlıqların ümumi illik təmir və sınaq qrafiklərinə uyğun olaraq, enerjinin ötürülməsinə hazırlığa təsir edən əsas avadanlıqların təmirinin illik planının yerinə yetirilməsi;
 12.7.3. payız-qış mövsümü üçün enerjinin ötürülməsini təmin edən əsas avadanlıqların uzunmüddətli (30 gündən artıq) qəza təmirinin olmaması.
 12.8. “Yanacaqla təminat” hazırlıq şərtləri qrupuna aşağıdakılar aiddir:
@@ -202,3 +202,9 @@ QAYDASI
 12.10.1. enerji təchizatı sistemlərində (qaz, istilik və elektrik enerjisi) operativ-dispetçer idarəetmə qaydasını müəyyənləşdirən sənədlərin, normal rejimin pozuntularının qarşısının alınması və aradan qaldırılması üzrə təlimatların qüvvədə olan qaydaların tələblərinə uyğunluğu;
 12.10.2. operativ-məlumat kompleksinin normal və qəza şəraitlərində fəaliyyətinə dair tələblərə əməl edilməsi;
 12.10.3. dispetçer mərkəzinin idarəetmə vasitələrinə aid olan mühafizə qurğularının parametrlərinin hesablanması və işləmə hədlərinin tənzimlənməsi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 5 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1533)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində payız-qış mövsümünə hazırlıq işlərinin aparılması Qaydası”nda 2.1.1-ci və 2.1.2-ci yarımbəndlərə “istehsalını,” sözündən sonra “saxlanılmasını,” sözü əlavə edilmişdir.
+[^2]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində payız-qış mövsümünə hazırlıq işlərinin aparılması Qaydası”nda 12.7.1-ci yarımbəndə “istehsalına” sözündən sonra “, saxlanılmasına, paylanmasına” sözləri əlavə edilmişdir.

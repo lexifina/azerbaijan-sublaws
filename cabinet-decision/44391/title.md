@@ -9604,8 +9604,8 @@ Elektrik şəbəkəsi (bina və tikinti obyektləri) | Konstruktiv tikinti eleme
 Elektrik qaynaq qurğusu | Zəruri texnoloji prosesləri yerinə yetirməyi təmin edən, müvafiq elektrik qaynağı və ümumi təyinatlı elektromexaniki, həmçinin mexaniki və digər avadanlıqların, avtomatika və nəzarət-ölçü cihazlarının (NÖC) funksional əlaqəli elementləri kompleksi.
 Elektrik təchizatı | İstehlakçıların elektrik enerjisi ilə təmin olunması.
 Elektrik stansiyası | İnşaat hissəsindən, müxtəlif növ enerjiləri elektrik və ya elektrik və istilik enerjisinə çevirən avadanlıqlardan, köməkçi avadanlıqlardan və elektrik paylayıcı qurğulardan ibarət, elektrik və elektrik və istilik enerjisini istehsal etmək üçün nəzərdə tutulmuş, elektrik qurğusu.
-Elektrik qurğusu | Elektrik enerjisinin istehsalı, çevrilməsi, transformasiyası, ötürülməsi, paylanması və onun digər növ enerjiyə çevrilməsi üçün nəzərdə tutulmuş, maşınlar, aparatlar, xətlər və köməkçi avadanlıqlar (onların qurulduğu qurğular və otaqlarla birlikdə) toplumu.
-Elektroenergetika sistem | Enerjisistemin elektrik hissəsi və ondan qidalanan elektrik enerjisinin istehsalı, ötürülməsi, paylanması və istehlakı proseslərinin, birliyi ilə birləşdirilmiş, elektrik enerjisi qəbuledicilər.
+Elektrik qurğusu | Elektrik enerjisinin istehsalı, saxlanılması, ötürülməsi və paylanması üçün lazım olan avadanlıq və onlara aid tikililər.[^5]
+Elektroenergetika sistem | elektrik və istilik enerjisinin istehsalı, saxlanılması, ötürülməsi və paylanmasının vahid texnoloji prosesi ilə əlaqələndirilmiş elektrik stansiyaları, yarımstansiyaları, elektrik verilişi xətləri və onların idarəetmə müəssisələrinin (sistemlərin) birliyi.[^6]
 APQ | Bütün və ya əsas avadanlıqları açıq havada yerləşən paylayıcı qurğu
 QPQ | Avadanlıqları otaqlarda yerləşən paylayıcı qurğu
  | “Elektrik qurğularının quraşdırılması Qaydası”na 4 nömrəli əlavə
@@ -9615,9 +9615,16 @@ Azərbaycan Respublikasının hava hövzəsinin çirklənməsi xəritəsi
 1. 9 aprel 2020-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 aprel 2020-ci il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 479)
 2. 18 sentyabr 2020-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 sentyabr 2020-ci il, № 190, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1217)
 3. 4 aprel 2022-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 380)
+4. 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 5 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1533)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 sentyabr 2020-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik qurğularının quraşdırılması Qaydası”nın 1.1.9-cu yarımbəndində “İnzibati-iqtisadi” sözləri “inzibati” sözü ilə əvəz edilmişdir.
 [^2]: 4 aprel 2022-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik qurğularının quraşdırılması Qaydası”nın 2.3.8.13-cü yarımbəndinin birinci abzasında və 2.4.7.1-ci yarımbəndin ikinci abzasında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^3]: 9 aprel 2020-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik qurğularının quraşdırılması Qaydası”nın 2.4.9.5-ci və 2.5.14.8-ci yarımbəndlərdə “uşaq müəssisələrinin” sözləri “təhsil müəssisələrinin” sözləri ilə əvəz edilmişdir.
 [^4]: 9 aprel 2020-ci il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik qurğularının quraşdırılması Qaydası”nın 7.1.4.3-cü və 7.1.4.5-ci yarımbəndlərin ikinci abzaslarında “Uşaq müəssisələrindəki (bağçalarda, körpələr evlərində, məktəblərdə və s.) uşaq otaqlarında” sözləri “Təhsil müəssisələrindəki otaqlarda” sözləri ilə əvəz edilmişdir.
+[^5]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik qurğularının quraşdırılması Qaydası”na 3 nömrəli əlavənin “Terminlər və anlayışlar” cədvəlində “Elektrik qurğusu” anlayışına aid ikinci sütun yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Elektrik enerjisinin istehsalı, çevrilməsi, transformasiyası, ötürülməsi, paylanması və onun digər növ enerjiyə çevrilməsi üçün nəzərdə tutulmuş, maşınlar, aparatlar, xətlər və köməkçi avadanlıqlar (onların qurulduğu qurğular və otaqlarla birlikdə) toplumu.
+[^6]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik qurğularının quraşdırılması Qaydası”na 3 nömrəli əlavənin “Elektroenergetika sistem” anlayışına aid ikinci sütun yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Enerjisistemin elektrik hissəsi və ondan qidalanan elektrik enerjisinin istehsalı, ötürülməsi, paylanması və istehlakı proseslərinin, birliyi ilə birləşdirilmiş, elektrik enerjisi qəbuledicilər.

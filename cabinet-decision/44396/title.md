@@ -2397,7 +2397,7 @@ Rütubətli otaqlar | Havasının nisbi rütubətliyi 75%-dən yuxarı olan otaq
 Özüalışma temperaturu | Ekzotermik reaksiyaların kəskin artması və alovlu yanmanın baş verməsi ilə nəticələnən, maddələrin (materialların, qarışığın) ən kiçik temperaturu
 Közərmə temperaturu | Ekzotermik reaksiyaların kəskin artması və közərmənin baş verməsi ilə nəticələnən, maddələrin (materialların, qarışığın) ən kiçik temperaturu
 İstilik şəbəkəsi | İstilik daşıyıcılarını və istilik enerjisini ötürmək və paylamaq üçün nəzərdə tutulmuş qurğular toplusu.
-İstilik enerji qurğusu | İstilik enerjisinin və istilik daşıyıcılarının istehsalı və ya çevrilməsi, ötürülməsi, toplanması, paylanması və ya istehlakı üçün nəzərdə tutulmuş qurğu.
+İstilik enerji qurğusu | İstilik enerjisinin və istilik daşıyıcılarının istehsalı, saxlanması və ya çevrilməsi, ötürülməsi, toplanması, paylanması və ya istehlakı üçün nəzərdə tutulmuş qurğu.[^1]
 İstilik nasosu | İsitmə məqsədləri üçün istiliyi aşağı səviyyəli temperaturdan (havadan, qruntdan, sudan) daha yüksək temperatur səviyyəsinə daşımasını yerinə yetirən qurğu
 Texniki xidmət | Təyinatı üzrə istifadə olunduqda, saxlanıldıqda və daşındıqda məmulatın iş qabiliyyətini və sazlığını saxlamaq üçün kompleks əməliyyatlar və ya əməliyyat.
 Cərəyan daşıyıcı hissə | İş prosesində işçi gərginlik altında olan, elektrik qurğusunun elektrik hissəsi.
@@ -2411,4 +2411,12 @@ Elektrik təchizatı | İstehlakçıların elektrik enerjisi ilə təmin olunmas
 Elektrik stansiyası | İnşaat hissəsindən, müxtəlif növ enerjiləri elektrik və ya elektrik və istilik enerjisinə çevirən avadanlıqlardan, köməkçi avadanlıqlardan və elektrik paylayıcı qurğulardan ibarət, elektrik və elektrik və istilik enerjisini istehsal etmək üçün nəzərdə tutulmuş elektrik qurğusu.
 Elektrotexniki heyət | Elektrik qurğularına texniki xidməti, elektrik qurğularında əməliyyat çevirmələri, montajı, sazlamanı, ölçmələri və diaqnozu yerinə yetirən, elektrik təhlükəsizliyi üzrə II və daha yüksək qrupa malik müəssisə heyəti.
 Elektrotexnoloji heyət | Elektrotexnoloji qurğuların (elektrik qaynağı, elektroliz, elektrotermiya və sair), həmçinin işləyərkən, daim elektrik aparatlarının, elektrik naqillərinin, əldə işlənən elektromexaniki alətlərin, əldə daşınan və səyyar elektrik qəbuledicilərin, texniki xidməti və tənzimlənməsi tələb olunan, mürəkkəb enerjidoyumlu istehsal-texnoloji avadanlıqların istismarını yerinə yetirən, elektrik təhlükəsizliyi üzrə II və daha yüksək qrupa malik, müəssisə heyəti. Öz hüquq və vəzifələrinə görə elektrotexnoloji heyət elektrotexnoloji qurğuları istismar edərkən, elektrotexniki heyətə bərabər qəbul olunur.
-Elektrik qurğusu | Elektrik enerjisinin istehsalı, çevrilməsi, transformasiyası, ötürülməsi, paylanması və onun digər növ enerjiyə çevrilməsi üçün nəzərdə tutulmuş, maşınlar, aparatlar, xətlər və köməkçi avadanlıqlar (onların qurulduğu qurğular və otaqlarla birlikdə) toplumu.
+Elektrik qurğusu | Elektrik enerjisinin istehsalı, saxlanılması, ötürülməsi və paylanması üçün lazım olan avadanlıq və onlara aid tikililər.[^2]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 5 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1533)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”na 4 nömrəli əlavənin “Terminlər və anlayışlar” cədvəlində “İstilik enerji qurğusu” anlayışına aid ikinci sütuna “istehsalı” sözündən sonra “, saxlanması” sözü əlavə edilmişdir.
+[^2]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”na 4 nömrəli əlavənin “Terminlər və anlayışlar” cədvəlində “Elektrik qurğusu” anlayışına aid ikinci sütun yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Elektrik enerjisinin istehsalı, çevrilməsi, transformasiyası, ötürülməsi, paylanması və onun digər növ enerjiyə çevrilməsi üçün nəzərdə tutulmuş, maşınlar, aparatlar, xətlər və köməkçi avadanlıqlar (onların qurulduğu qurğular və otaqlarla birlikdə) toplumu.
