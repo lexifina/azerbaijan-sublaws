@@ -36,7 +36,8 @@ Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının no
 2.9. həmin Qanunun 27.4-cü maddəsində “qeydiyyat orqanı” dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;[^26]
 2.10. həmin Qanunun 4.1-1-ci maddəsində “müvafiq icra hakimiyyəti orqanının tabeliyində olan müvafiq qurumlar” dedikdə, Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” mərkəzləri, ikinci və üçüncü hallarda “müvafiq icra hakimiyyəti orqanı” dedikdə, Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi nəzərdə tutulur.[^27]
 2.10. həmin Qanunun 33-3-cü və 33-4-cü maddələrinin adlarında, 33-4-cü maddəsinin mətnində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Milli Arxiv İdarəsi həyata keçirir;[^28]
-2.11. həmin Qanunun 18.65.3-1-ci maddəsində (birinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir.[^29]
+2.11. həmin Qanunun 18.65.3-1-ci maddəsində (birinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir;[^29]
+2.12. həmin Qanunun 20-4.2-ci maddəsinin birinci cümləsində (hər iki halda) və ikinci cümləsində “orqan (qurum)” dedikdə Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur.[^30]
 3. Azərbaycan Respublikasının Vergilər Nazirliyinə tapşırılsın ki, bir ay müddətində “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 4.7-ci maddəsində nəzərdə tutulmuş hesabat formasını təsdiq etsin.
 Azərbaycan Respublikasının Prezidenti HEYDƏR ƏLİYEV
 Bakı şəhəri, 26 dekabr 2001-ci il
@@ -151,3 +152,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^28]: 14 dekabr 2017-ci il tarixli 1725 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
 [^29]: 26 iyun 2018-ci il tarixli 149 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.10-cu bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və aşağıdakı məzmunda 2.11-ci bənd əlavə edilmişdir.
     29 dekabr 2021-ci il tarixli 1536 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.11-ci bənddən “(birinci halda)” sözləri çıxarılmışdır.
+[^30]: 5 dekabr 2022-ci il tarixli 1894 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.11-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.12-ci bənd əlavə edilmişdir.
