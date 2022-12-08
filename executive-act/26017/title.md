@@ -7,7 +7,7 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1. “Ailə kəndli təsərrüfatlarının bələdiyyələrdə uçota (qeydiyyata) alınması haqqında” 2-kt (bələdiyyə) №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Ailə kəndli təsərrüfatlarının bələdiyyələrdə uçota (qeydiyyata) alınması haqqında” 2-kt (bələdiyyə) №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.2. “Ailə kəndli təsərrüfatlarının bələdiyyələrdə uçota (qeydiyyata) alınması haqqında” 2-kt (bələdiyyə) №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).[^1]
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Dövlət Statistika Komitəsinin 6 iyul 2011-ci il tarixli, 23/11 №-li sərəncamı ilə təsdiq edilmiş “Ailə kəndli təsərrüfatlarının bələdiyyələrdə uçota (qeydiyyata) alınması haqqında” 2-kt (bələdiyyə) №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair metodoloji izahlar ləğv edilsin.
 4. Kənd təsərrüfatı və ekologiya statistikası şöbəsi (R.Bayramov):
@@ -57,3 +57,8 @@ Kənd təsərrüfatı istehsalı ilə məşğul olan hüquqi şəxslər, sahibka
 Ailə kəndli təsərrüfatı ləğv edildikdə əmlak münasibətləri ailə, mülki və torpaq qanunvericiliyinə uyğun həyata keçirilir.
 06-cı sətirdə vəsiqə verən bələdiyyələrin sayı göstərilir.
 Rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 noyabr 2022-ci il tarixli 32/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211303211, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 dekabr 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 noyabr 2022-ci il tarixli 32/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211303211, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 dekabr 2022-ci il) ilə 1-ci hissəsi ləğv edilmişdir.
