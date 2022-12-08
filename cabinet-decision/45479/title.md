@@ -2,7 +2,7 @@ Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi am
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Yeni növ koronavirus (COVID-19) infeksiyası ilə mübarizə tədbirlərində iştirak edən tibb işçilərinin sosial müdafiəsinin gücləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 18 mart tarixli 1947 nömrəli Sərəncamına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi ambulator tibb məntəqələrində yeni növ koronavirus (COVID-19) infeksiyasına yoluxmuş xəstələrə ambulator-poliklinik yardım göstərən tibb işçilərinin əməkhaqlarına aylıq vəzifə (tarif) maaşının 3 misli məbləğində müddətli əlavə müəyyən edilsin.
-2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2022-ci il noyabrın 1-dək olan müddət üçün ödənilir.[^1]
+2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2023-cü il yanvarın 1-dək olan müddət üçün ödənilir.[^1]
 3. Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə birlikdə bu Qərardan irəli gələn digər məsələləri həll etsinlər.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
@@ -20,7 +20,8 @@ Bakı şəhəri, 23 iyul 2020-ci il
 9. 26 aprel 2022-ci il tarixli 172 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2022-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 418)
 10. 9 iyun 2022-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 iyun 2022-ci il, № 121, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 667)
 11. 3 avqust 2022-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 963)
-12. 21 sentyabr 2022-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 sentyabr 2022-ci il)
+12. 21 sentyabr 2022-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 sentyabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1094)
+13. 7 dekabr 2022-ci il tarixli 433 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 8 dekabr 2022-ci il, “Xalq” qəzeti, 9 dekabr 2022-ci il, № 269)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 noyabr 2020-ci il tarixli 461 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “oktyabrın 1-dək” sözləri “2021-ci il yanvarın 1-dək” sözləri ilə əvəz edilmişdir.
@@ -35,3 +36,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     9 iyun 2022-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “mayın 1-dək” sözləri “iyulun 1-dək” sözləri ilə əvəz edilmişdir.
     3 avqust 2022-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “iyulun 1-dək” sözləri “sentyabrın 1-dək” sözləri ilə əvəz edilmişdir.
     21 sentyabr 2022-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “sentyabrın 1-dək” sözləri “noyabrın 1-dək” sözləri ilə əvəz edilmişdir.
+    7 dekabr 2022-ci il tarixli 433 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “2022-ci il noyabrın 1-dək” sözləri “2023-cü il yanvarın 1-dək” sözləri ilə əvəz edilmişdir.
