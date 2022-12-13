@@ -16,9 +16,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 4.3.4. 2.16-cı, 2.19-cu bəndlərdə və 2.29-cu bəndin birinci cümləsində “tezlik” sözü “radiotezlik” sözü ilə əvəz edilsin;
 4.3.5. 2.20-ci bəndin birinci abzasında “Tezlik” sözü “Radiotezliyin” sözü ilə, yeddinci abzasında isə “tezliklərin” sözü “radiotezliklərin” sözü ilə əvəz edilsin;
 4.3.6. 2.23-cü bənddə (birinci halda) “tezlik” sözü “radiotezlik” sözü ilə, “tezliklərdən” sözü isə “radiotezliklərdən” sözü ilə əvəz edilsin.
-5. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 190 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 950) ilə təsdiq edilmiş “Televiziya və radio yayımında radiotezliklərdən istifadə tarifləri”nin “Qeyd”inə “üçün” sözündən sonra “Azərbaycan Respublikasının” sözləri əlavə edilsin.
+5. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 190 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 950) ilə təsdiq edilmiş “Televiziya və radio yayımında radiotezliklərdən istifadə tarifləri”nin “Qeyd”inə “üçün” sözündən sonra “Azərbaycan Respublikasının” sözləri əlavə edilsin.[^1]
 6. “Azərbaycan Respublikasının Radiotezliklər üzrə Dövlət Komissiyasının Əsasnaməsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 3 oktyabr tarixli 136 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997, № 4, maddə 339; 2003, № 6, maddə 342; 2004, № 9, maddə 750; 2009, № 2, maddə 144; 2014, № 6, maddə 747; 2016, № 9, maddə 1585; 2019, № 1, maddə 153) ləğv edilsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 18 may 2022-ci il
 № 196
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 dekabr 2022-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 13 dekabr 2022-ci il, “Xalq” qəzeti, 15 dekabr 2022-ci il, № 274, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1544)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 dekabr 2022-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.
