@@ -38,7 +38,9 @@ QAYDASI
 1. orqanizmin funksiyalarının 61-80 və ya 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər;[^2]
 2. işsiz kimi qeydiyyatda olanlar;
 3. yaşa görə əmək pensiyası alanlar;
-4. yaşa görə sosial müavinət alanlar.
+4. yaşa görə sosial müavinət alanlar;
+3.2.4. ailə başçısını itirməyə görə əmək pensiyası alanlar;
+3.2.5. Azərbaycan Respublikasının ərazi bütövlüyü uğrunda döyüş əməliyyatlarında iştirak edərək “Müharibə veteranı” adı almış şəxslər.[^3]
 3.3. Tədris semestri (yarımili) müddətində TTK-nin verilməsi barədə müraciət edildiyi gün tələbə bu Qaydanın 3.2-ci bəndində göstərilən kateqoriyalardan birinə aid olduğu halda həmin semestr (yarımil) üçün sosial TTK almaq hüququna malikdir.
 3.4. Sosial TTK almaq hüququ olmayan aşağıdakı tələbələr təhsillərinin birinci tədris ilinin ilk semestrindən (yarımildən) etibarən standart TTK almaq hüququna malikdirlər:
 3.4.1. birinci tədris ilinin ilk semestri (yarımili) üçün tələbə qəbulu imtahanında toplanan ümumi balın Fondun Himayəçilik Şurası tərəfindən müəyyən edilən minimal həddindən yuxarı olanlar, digər semestrlər (yarımillər) üçün isə ÜOMG-si 71 bal və yuxarı olanlar (peşə təhsili müəssisələrində təhsilalanlara münasibətdə aralıq qiymətləndirmə balı 71 bal və yuxarı olanlar);
@@ -126,7 +128,7 @@ QAYDASI
 7.6.2. həqiqi hərbi xidmət;
 7.6.3. məhkumluq (4 ildən çox olmayaraq azadlıqdan məhrumetmə və ya azadlığın məhdudlaşdırılması);
 7.6.4. işləyən borcalana münasibətdə hamiləliyə və doğuma görə və uşağının üç yaşı tamam olanadək ona qulluq etməkdən ötrü qismən ödənişli sosial məzuniyyətdə olduğu müddət;
-7.6.5. orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə qulluq müddəti.[^3]
+7.6.5. orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə qulluq müddəti.[^4]
 7.7. Möhlət müddətində tələbənin əmək və ya sahibkarlıq fəaliyyəti ilə məşğul olması faktı aşkarlanarsa, möhlət müddəti bu fəaliyyətə başlama tarixindən ləğv edilir.
 7.8. TTK-yə görə möhlət bu Qaydanın 7.6-cı bəndində göstərilən halları təsdiq edən sənədlər müvəkkil banka təqdim edildikdə verilir. Bu sənədlərdəki məlumatlar müvəkkil bank tərəfindən elektron qaydada əldə edildiyi halda, qeyd edilən sənədlər kağız daşıyıcıda tələbədən tələb olunmur.
 7.9. TTK vaxtından əvvəl qaytarıla bilər.
@@ -151,4 +153,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 3.2.2-ci yarımbəndində “3-cü dərəcə əlilliyi olanlar” sözləri “orqanizmin funksiyalarının 31-60 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər” sözləri ilə əvəz edilmişdir.
 [^2]: 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 3.2.3-cü yarımbəndinin 1-ci abzasında “1-ci və ya 2-ci dərəcə əlilliyi olanlar” sözləri “orqanizmin funksiyalarının 61-80 və ya 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər” sözləri ilə əvəz edilmişdir.
-[^3]: 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 7.6.5-ci yarımbəndində “sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara və I dərəcə əlilliyi olan” sözləri “orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və 18 yaşınadək əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
+[^3]: 19 dekabr 2022-ci il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 3.2.3-cü yarımbəndin 4-cü abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.2.4-cü, 3.2.5-ci yarımbəndlər əlavə edilmişdir.
+[^4]: 21 sentyabr 2022-ci il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil Tələbə Krediti Fondunun vəsaiti hesabına təhsil tələbə kreditlərinin verilməsi Qaydası”nın 7.6.5-ci yarımbəndində “sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara və I dərəcə əlilliyi olan” sözləri “orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və 18 yaşınadək əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
