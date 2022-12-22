@@ -84,8 +84,8 @@ NİZAMNAMƏSİ
 4. Agentliyin idarə olunması
 4.1. Agentlik öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. Agentliyin idarəetmə orqanı onun İdarə Heyətidir.
-4.3. İdarə Heyəti Agentliyə rəhbərliyi və nəzarəti həyata keçirir. İdarə Heyətinin tərkibi 3 (üç) üzvdən – Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi İdarə Heyətinin sədrindən və onun 2 (iki) müavinindən ibarətdir.
-4.4. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərinin icrasını İdarə Heyəti sədrinin müəyyən etdiyi müavinlərindən biri həyata keçirir.
+4.3. İdarə Heyəti Agentliyə rəhbərliyi və nəzarəti həyata keçirir. İdarə Heyətinin tərkibi 4 (dörd) üzvdən – Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi İdarə Heyətinin sədrindən, onun birinci müavinindən və 2 (iki) müavinindən ibarətdir.[^1]
+4.4. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərinin icrasını birinci müavini, birinci müavini müvəqqəti olmadıqda isə İdarə Heyəti sədrinin müəyyən etdiyi müavinlərindən biri həyata keçirir.[^2]
 4.5. İdarə Heyətinin vəzifələri aşağıdakılardır:
 4.5.1. təsisçinin səlahiyyətlərini həyata keçirmək üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və sənədlər (o cümlədən Agentliyin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.5.2. Agentliyin inkişaf istiqamətlərini, strateji məqsəd və planlarını müəyyən etmək;
@@ -151,3 +151,9 @@ NİZAMNAMƏSİ
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin yenidən təşkili və ləğvi
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 22 dekabr 2022-ci il, “Xalq” qəzeti, 23 dekabr 2022-ci il, № 281)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Minatəmizləmə Agentliyinin Nizamnaməsi”ndə 4.3-cü bəndin ikinci cümləsində “3 (üç)” sözləri “4 (dörd)” sözləri ilə, “və onun” sözləri “, onun birinci müavinindən və” sözləri ilə əvəz edilmişdir.
+[^2]: 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Minatəmizləmə Agentliyinin Nizamnaməsi”ndə 4.4-cü bəndə “icrasını” sözündən sonra “birinci müavini, birinci müavini müvəqqəti olmadıqda isə” sözləri əlavə edilmişdir.
