@@ -141,4 +141,20 @@ Karbohidratlar, qr | 172
 Vitaminli preparatlar:
 C vitamini (askorbin turşusu) - 150 mq
 B1 vitamini (tiamin) - 4 mq
+1.7. Qara metallurgiya istehsalı sahəsində vitaminli preparatların tərkibi:
+A vitamini – 2 mq
+B1 vitamini (tiamin) – 3 mq
+B2 vitamini (riboflavin) – 3 mq
+1.8. Yeyinti sənayesi istehsalı sahəsində vitaminli preparatların tərkibi:
+1.8.1. çörək bişirmə istehsalı sahəsi üzrə:
+C vitamini (askorbin turşusu) – 150 mq
+PP vitamini (niasin turşusu) – 20 mq
+1.8.2. tütün-maxorka istehsalı və tütün-maxorka tozundan nikotin istehsalı sahələri üzrə:
+B1 vitamini (tiamin) – 2 mq
+C vitamini (askorbin turşusu) – 150 mq[^1]
 2. Rasionlarda nəzərdə tutulmuş müalicə-profilaktik yeməklər bişirilmiş və buxara verilmiş, həmçinin pörtlədilmiş (ilkin qovurulmamış) halda hazırlanmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2022-ci il tarixli 30 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212140030, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 dekabr 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2022-ci il tarixli 30 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212140030, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 dekabr 2022-ci il) ilə “Pulsuz müalicə-profilaktik yeməklərin rasionu və vitaminli preparatların tərkibi”nə yeni məzmunda 1.7-ci və 1.8-ci bəndlər əlavə edilmişdir.
