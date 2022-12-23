@@ -11,11 +11,11 @@ Bakı şəhəri, 20 noyabr 2019-cu il
 “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın İdarəetmə Qrupunun
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
-1.1. “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın İdarəetmə Qrupu (bundan sonra – İdarəetmə Qrupu) Azərbaycan Respublikası Prezidentinin 2018-ci il 16 noyabr tarixli 711 nömrəli Sərəncamı ilə təsdiq edilmiş “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın (bundan sonra – Dövlət Proqramı) icrasını təmin etmək məqsədilə Azərbaycan Respublikası Təhsil Nazirliyinin (bundan sonra – Nazirlik) nəzdində yaradılır.
+1.1. “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın İdarəetmə Qrupu (bundan sonra – İdarəetmə Qrupu) Azərbaycan Respublikası Prezidentinin 2018-ci il 16 noyabr tarixli 711 nömrəli Sərəncamı ilə təsdiq edilmiş “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın (bundan sonra – Dövlət Proqramı) icrasını təmin etmək məqsədilə Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (bundan sonra – Nazirlik) nəzdində yaradılır. [^1]
 1.2. İdarəetmə Qrupu müstəqil balansa, xəzinə və bank hesablarına, VÖEN-ə, üzərində Nazirliyin və öz adı həkk olunmuş möhürə, müvafiq ştamplara və blanklara malikdir.
 1.3. İdarəetmə Qrupunun fəaliyyəti ilə bağlı xərclər Azərbaycan Respublikası Dövlət Neft Fondunun (bundan sonra – ARDNF) vəsaiti hesabına maliyyələşdirilir.
 2. İdarəetmə Qrupunun fəaliyyətinin təşkili
-2.1. İdarəetmə Qrupuna təyinatlar İdarəetmə Qrupunun ştat cədvəlinə uyğun olaraq Azərbaycan Respublikasının Təhsil naziri tərəfindən aparılır.
+2.1. İdarəetmə Qrupuna təyinatlar İdarəetmə Qrupunun ştat cədvəlinə uyğun olaraq Azərbaycan Respublikasının elm və təhsil naziri tərəfindən aparılır.
 2.2. İdarəetmə Qrupunun ştat cədvəli və Azərbaycan Respublikasının büdcə təsnifatına uyğun tərtib edilən illik xərclər smetası Nazirlik tərəfindən ARDNF ilə razılaşdırılmaqla təsdiq edilir.
 3. İdarəetmə Qrupunun vəzifələri
 3.1. İdarəetmə Qrupunun aşağıdakı vəzifələri vardır:
@@ -58,3 +58,8 @@ Bakı şəhəri, 20 noyabr 2019-cu il
 4.1.6. beynəlxalq ikili diplom proqramlarının həyata keçiriləcəyi yerli ali təhsil müəssisələrində əcnəbi professor-müəllim heyətinin kurikulumların yenilənməsinə cəlb edilməsi işinin monitorinqini təşkil etmək;
 4.1.7. beynəlxalq ikili diplom proqramlarının həyata keçiriləcəyi yerli ali təhsil müəssisələrinin inkişaf göstəricilərinin beynəlxalq reytinqin tələblərinə uyğunlaşdırılması üzrə əlavə tədbirlər görmək;
 4.1.8. qanunvericiliyə zidd olmayan və Dövlət Proqramında nəzərdə tutulan digər hüquqları həyata keçirmək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın İdarəetmə Qrupunun Əsasnaməsi”nin 1.1-ci və 2.1-ci bəndlərində “Təhsil” sözü müvafiq olaraq “Elm və Təhsil” və “elm və təhsil” sözləri ilə əvəz edilmişdir.

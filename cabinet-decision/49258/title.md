@@ -50,7 +50,7 @@ QAYDASI
 3. Tədris prosesi
 3.1. Tədris-metodiki təminat
 3.1.1. Peşə təhsili müəssisələrində yüksək texniki peşə təhsili səviyyəsində tələbələrin təhsili ixtisas üzrə təhsil proqramı (kurikulum) əsasında həyata keçirilir. Ayrı-ayrı ixtisaslar üzrə tədrisin təşkili və təhsil prosesinin tədris-metodiki təminatı “Təhsil haqqında” və “Peşə təhsili haqqında” Azərbaycan Respublikası qanunlarının, Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 mart tarixli 85 nömrəli Qərarı ilə təsdiq edilmiş “Peşə təhsilinin dövlət standartları”nın və 2019-cu il 26 fevral tarixli 65 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət və bələdiyyə tərəfindən yaradılan peşə təhsili müəssisəsinin Nümunəvi Nizamnaməsi”nin tələblərinə əsasən həyata keçirilir.
-3.1.2. Kredit sistemində Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən müəyyən olunmuş formalar üzrə aşağıdakı tədris sənədlərindən istifadə edilir:
+3.1.2. Kredit sistemində Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən müəyyən olunmuş formalar üzrə aşağıdakı tədris sənədlərindən istifadə edilir: [^1]
 3.1.2.1. ixtisasın təhsil proqramı (kurikulum), tədris planı;
 3.1.2.2. ixtisasın tədris qrafiki;
 3.1.2.3. ixtisas üzrə illik işçi tədris planı;
@@ -61,7 +61,7 @@ QAYDASI
 3.2.2. Tətil müddətində 6 (altı) həftədən çox olmayaraq yay məktəbi də təşkil oluna bilər.
 3.2.3. Yüksək texniki peşə təhsili səviyyəsində əyani təhsilalma forması üzrə tədris ili 40 həftədir. Hər yarımil 20 həftədən ibarətdir. Bir yarımilə 30 kredit müəyyənləşdirilir. Bir kredit tələbənin auditoriya və auditoriyadankənar 30 saatlıq işinə bərabərdir. Tələbənin 5 (beş) günlük iş rejimində həftəlik auditoriya və auditoriyadankənar yükünün ümumi həcmi 45 saatdır. Tələbənin həftəlik işinin həcmi 1,5 kreditdir (yay məktəbi istisna olmaqla).
 3.2.4. Aralıq və yekun qiymətləndirməyə hazırlığa, imtahanın verilməsinə və təcrübələrin keçirilməsinə ayrılmış hər bir həftə 1,5 kreditə bərabərdir.
-3.2.5. Yüksək texniki peşə təhsili proqramlarının mənimsənilməsi üçün Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən hər bir təhsil proqramı üzrə müəyyən edilən minimum 120, maksimum 180 kredit tələb olunur. Müəyyən olunmuş kreditin tələbə tərəfindən yığılması məcburidir.
+3.2.5. Yüksək texniki peşə təhsili proqramlarının mənimsənilməsi üçün Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən hər bir təhsil proqramı üzrə müəyyən edilən minimum 120, maksimum 180 kredit tələb olunur. Müəyyən olunmuş kreditin tələbə tərəfindən yığılması məcburidir.
 3.2.6. Tələbəyə əlavə modullar (fənlər) seçməyə icazə verilir. Müvəffəqiyyətlə təhsil alan və bütün təhsil müddətində ayrı-ayrı modullardan (fənlərdən) göstəricisi 81-100 bal arasında olan tələbələr əlavə ödəniş etmədən, akademik borcu olanlar üçün isə ödənişli əsaslarla bu Qaydanın 3.2.12-ci yarımbəndinin tələbləri gözlənilməklə, təhsil aldığı ixtisas üzrə əlavə modullar (fənlər) götürə bilərlər. Akademik borcu olan tələbə əlavə modullar (fənlər) götürdükdə, təhsil haqqının ödənilməsi bu Qaydanın 4.3-cü bəndinin tələblərinə uyğun həyata keçirilir. Bütün hallarda bir yarımildə tələbənin götürdüyü kreditlərin sayı 40-dan çox olmamalıdır.
 3.2.7. Akademik borcu olmayan tələbəyə gələcək peşə fəaliyyətində istifadə etmək və ya oxşar ixtisas üzrə (təhsil proqramında tədrisi nəzərdə tutulan modulların (fənlərin) və onlara ayrılan kreditlərin ən azı 70 faizi eyni olduğu halda) əlavə təhsil almaq məqsədilə bu Qaydanın 3.2.6-cı yarımbəndinin tələblərinə uyğun ödənişli əsaslarla müvafiq ixtisasların modullarını (fənlərini) seçmək hüququ verilir. Bu Qayda ilə əlavə təhsil alanlara həmin ixtisas üzrə subbakalavr peşə-ixtisas dərəcəsi və müvafiq diplom verilir.
 3.2.8. Tədris planında tədris işinin həcmi kredit vahidləri ilə müəyyən edilir. Kreditlər tələbənin aşağıdakı fəaliyyəti üzrə müəyyənləşdirilir:
@@ -138,9 +138,14 @@ QAYDASI
 5.4.6. yay məktəbinin təşkilində iştirak edirlər.
 6. Tələbə və müəllim mobilliyi
 6.1. Kredit sistemi ilə tədrisin təşkilində Bolonya bəyannaməsinin müddəalarına əsasən, tələbələrin akademik mobilliyi onların digər peşə təhsili müəssisələrində, o cümlədən xarici ölkələrin uyğun səviyyədə təhsil verən müvafiq təhsil müəssisələrində ayrı-ayrı modullar (fənlər) üzrə kreditləri qazanmaları ilə təmin edilir. Tələbənin digər təhsil müəssisələrində kreditləri qazanması təhsil aldığı peşə təhsili müəssisəsinin razılığı ilə həyata keçirilir. Bu zaman təhsil haqqının ödəniş şərtləri tələbə ilə göndərən və qəbul edən təhsil müəssisələri arasında razılaşdırılır. Qazanılmış kreditlər tələbənin təhsil aldığı peşə təhsili müəssisəsi tərəfindən tanınmalıdır. Digər peşə təhsili müəssisələrində yüksək texniki peşə təhsili səviyyəsi üzrə qazanılacaq kreditlərin sayı ixtisas üzrə nəzərdə tutulmuş kreditlərin 30 faizindən çox olmamalıdır.
-6.2. Tələbənin akademik mobilliyinin peşə təhsili müəssisələri, o cümlədən xarici ölkələrin uyğun səviyyədə təhsil verən müvafiq təhsil müəssisələri arasında təmin edilməsi üçün forması və nümunələri Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən müəyyənləşdirilən aşağıdakı sənədlər olmalıdır:
+6.2. Tələbənin akademik mobilliyinin peşə təhsili müəssisələri, o cümlədən xarici ölkələrin uyğun səviyyədə təhsil verən müvafiq təhsil müəssisələri arasında təmin edilməsi üçün forması və nümunələri Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən müəyyənləşdirilən aşağıdakı sənədlər olmalıdır:
 6.2.1. akademik transkript;
 6.2.2. tələbənin ərizəsi (təhsil alacağı dildə doldurulur);
 6.2.3. tədris razılığı;
 6.2.4. məlumat paketi.
 6.3. Müəllim heyətinin mobilliyi (nəzəri dərslərin keçilməsi, seminarların və praktik məşğələlərin aparılması) təhsil müəssisələri arasında xüsusi razılıq əsasında həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili müəssisələrində yüksək texniki peşə təhsili səviyyəsi üzrə tədrisin kredit sistemi ilə təşkili Qaydası”nın 3.1.2-ci, 3.2.5-ci yarımbəndlərində və 6.2-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

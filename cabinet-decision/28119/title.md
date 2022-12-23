@@ -11,7 +11,7 @@ Xüsusi hərbi ixtisaslar üzrə vətəndaşların hazırlığını keçirən t�
 SİYAHISI
 Sıra №-si | Təhsil müəssisələri | Xüsusi hərbi ixtisas
 1 | 2 | 3
-1. Azərbaycan Respublikasının Təhsil Nazirliyi üzrə:
+1. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi üzrə: [^1]
 1.1. | 6 nömrəli Bakı Peşə Liseyi | matros
 1.2. | 6 nömrəli Bakı Peşə Məktəbi | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü
 1.3. | 12 nömrəli Bakı Peşə Liseyi | aşpaz
@@ -22,7 +22,7 @@ Sıra №-si | Təhsil müəssisələri | Xüsusi hərbi ixtisas
 1.8. | Cəlilabad Peşə Liseyi | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü
 1.9. | Salyan Peşə Liseyi | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü
 1.10. | Şəmkir Peşə Liseyi | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü
-2. Azərbaycan Yerüstü Nəqliyyat Agentliyi üzrə:[^1]
+2. Azərbaycan Yerüstü Nəqliyyat Agentliyi üzrə:[^2]
 2.1. | Tədris-Kurs Kombinatı | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü, avtomobillərin təmiri üzrə çilingər
 2.2. | Tədris-Kurs Kombinatının Biləsuvar filialı | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü
 2.3. | Tədris-Kurs Kombinatının Gəncə tədris-kurs məntəqəsi | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü
@@ -86,6 +86,8 @@ Sıra №-si | Təhsil müəssisələri | Xüsusi hərbi ixtisas
 4.1. | Naxçıvan texniki-peşə və sürücülük məktəbi | “B” və “C” kateqoriyalı nəqliyyat vasitələrinin sürücüsü
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 4 aprel 2022-ci il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 379)
+21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 4 aprel 2022-ci il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi hərbi ixtisaslar üzrə vətəndaşların hazırlığını keçirən təhsil müəssisələrinin Siyahısı”nın 2-ci hissəsində “Azərbaycan Respublikası Nəqliyyat Nazirliyinin Dövlət Avtomobil Nəqliyyatı Xidməti” sözləri “Azərbaycan Yerüstü Nəqliyyat Agentliyi” sözləri ilə əvəz edilmişdir.
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi hərbi ixtisaslar üzrə vətəndaşların hazırlığını keçirən təhsil müəssisələrinin Siyahısı”nın 1-ci hissəsində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^2]: 4 aprel 2022-ci il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi hərbi ixtisaslar üzrə vətəndaşların hazırlığını keçirən təhsil müəssisələrinin Siyahısı”nın 2-ci hissəsində “Azərbaycan Respublikası Nəqliyyat Nazirliyinin Dövlət Avtomobil Nəqliyyatı Xidməti” sözləri “Azərbaycan Yerüstü Nəqliyyat Agentliyi” sözləri ilə əvəz edilmişdir.

@@ -17,11 +17,11 @@ II. Dövlət proqramlarına daİr əsas tələblər
 2.2. Dövlət proqramlarında hər kəsin təbiətə qayğı və məsuliyyətli münasibət bəsləməsi ruhunda tərbiyə olunması üçün müvafiq müddəalar öz əksini tapmalıdır.
 2.3. Dövlət proqramlarının layihələri ictimaiyyətlə müzakirə edilməli və bu müzakirələrdə əhalinin geniş iştirakına şərait yaradılmalıdır.
 III. Dövlət proqramlarının hazırlanması
-3.1. Dövlət proqramları Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi və Azərbaycan Respublikasının təhsil nazirliyi tərəfindən hazırlanır.
+3.1. Dövlət proqramları Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi və Azərbaycan Respublikasının Elm və Təhsil nazirliyi tərəfindən hazırlanır.[^1]
 3.2. Dövlət proqramlarının hazırlanmasında digər dövlət hakimiyyəti və yerli özünüidarəetmə orqanları, qeyri-hökumət təşkilatları və vətəndaşlar iştirak edə bilərlər.
 3.3. Dövlət proqramları hazırlanarkən ətraf mühitin mühafizəsi, təbii sərvətlərdən, o cümlədən qeyri-ənənəvi enerji mənbələrindən səmərəli istifadə, biotexnologiya, ekoloji proseslərin və biosistemlərin riyazi modelləşdirilməsi, ekoloji idarəetmə və s. sahələr üzrə elmi-texniki nailiyyətlərə dair, habelə əhalinin ekoloji təhsili və maarifləndirilməsi istiqamətində estetik zövq və vətəndaş mövqeyinin formalaşmasına, bu sahədə emosional və intellektual həssaslığın tərbiyə olunmasına dair təkliflər nəzərə alınır.
 3.4. Dövlət proqramları hazırlanarkən beynəlxalq təcrübədən istifadə olunur.
-3.5. Dövlət proqramları "Əhalinin ekoloji təhsili və maarifləndirilməsi haqqında" Azərbaycan Respublikasının Qanunu ilə nəzərdə tutulan Ekoloji Təhsil və Maarifləndirmə üzrə Sahələrarası Komissiyanın rəyi nəzərə alınmaqla Ekologiya və Təbii Sərvətlər Nazirliyi və Təhsil nazirliyi ilə razılaşdırılmaqla Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir.
+3.5. Dövlət proqramları "Əhalinin ekoloji təhsili və maarifləndirilməsi haqqında" Azərbaycan Respublikasının Qanunu ilə nəzərdə tutulan Ekoloji Təhsil və Maarifləndirmə üzrə Sahələrarası Komissiyanın rəyi nəzərə alınmaqla Ekologiya və Təbii Sərvətlər Nazirliyi və Elm və Təhsil nazirliyi ilə razılaşdırılmaqla Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir.
 IV. Dövlət proqramlarının dərc edİlməsİ
 4.1. Dövlət proqramlarının layihələri ictimaiyyətin müzakirəsinə kütləvi informasiya vasitələrində dərc edilməklə və ya elektron informasiya şəklində verilə bilər.
 4.2. Təsdiq olunmuş dövlət proqramları kütləvi informasiya vasitələrində dərc olunur.
@@ -49,3 +49,8 @@ IV. Məsləhət şurasının İşİnİn təşkİlİ
 4.3. Məsləhət şurasının iclaslarında və onun cari işində ayrı-ayrı nazirliklərin və dövlət komitələrinin, müəssisə, idarə və təşkilatların mütəxəssisləri aidiyyəti üzrə iştirak edə bilərlər.
 4.4. Məsləhət şurasının qərarları onun iclaslarında, məsləhət şurası üzvlərinin yarısından çoxunun səsvermədə iştirak etməsi şərtilə üçdə iki səs çoxluğu ilə qəbul edilir.
 4.5. Məsləhət şurasının iclasları məsləhət şurası sədrinin və katibinin imzaladığı protokolla rəsmiləşdirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təhsil və maarifləndirmə üzrə dövlət proqramlarının tərtib edilməsi Qaydaları”nın 3.1-ci və 3.5-ci bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

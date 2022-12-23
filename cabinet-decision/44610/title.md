@@ -18,7 +18,7 @@ QAYDASI
 1.2.4. kağız dərslik – kağız daşıyıcıda olan dərslik;
 1.2.5. rəqəmsal dərslik – rəqəmli, mətnli, qrafik, audio, video və digər materialların məcmusundan ibarət elektron daşıyıcıda olan dərslik;
 1.2.6. dərs vəsaiti – təhsil proqramına (kurikuluma) daxil olan fənnin (inkişaf sahəsinin) tədrisi müddətində müəyyənləşdirilmiş məzmun standartlarının təhsilalanlar tərəfindən mənimsənilməsinə yardım edən tədris-metodik vasitə;
-1.2.7. qrif – ümumi təhsil müəssisələrində dərsliyin istifadəsi üçün Azərbaycan Respublikasının Təhsil Nazirliyi (bundan sonra – Nazirlik) tərəfindən verilən eyniləşdirmə nömrəsi.
+1.2.7. qrif – ümumi təhsil müəssisələrində dərsliyin istifadəsi üçün Azərbaycan Respublikasının Elm və Təhsil Nazirliyi (bundan sonra – Nazirlik) tərəfindən verilən eyniləşdirmə nömrəsi. [^1]
 2. Ümumi təhsil müəssisələri üçün dərsliklərin, dərs vəsaitlərinin və digər tədris-metodik vasitələrin tərtibi
 2.1. Ümumi təhsil müəssisələri üçün dərsliklərin, dərs vəsaitlərinin və digər tədris-metodik vasitələrin tərtibi fiziki və (və ya) hüquqi şəxsin təşəbbüsü ilə həyata keçirilə bilər.
 2.2. Ümumi təhsil müəssisələri üçün dərsliklərin, dərs vəsaitlərinin və digər tədris-metodik vasitələrin tərtibi zamanı aşağıdakı ümumi tələblər nəzərə alınmalıdır:
@@ -71,3 +71,8 @@ QAYDASI
 4.9. Dövlət və bələdiyyə ümumi təhsil müəssisələri hər bir istifadəçini tədris ili başlananadək kağız dərsliklər, dərs vəsaitləri və digər tədris-metodik vasitələr ilə təmin edirlər.
 4.10. Dövlət və bələdiyyə ümumi təhsil müəssisələri kağız dərslikləri, dərs vəsaitlərini və digər tədris-metodik vasitələri kitabxana fonduna daxil edirlər.
 4.11. Dövlət və bələdiyyə ümumi təhsil müəssisələrində qrifi qüvvədən düşmüş kağız dərsliklər və ya bu Qaydanın 4.5-ci bəndi ilə müəyyən edilən istifadəyə yararlılıq müddəti bitmiş kağız dərsliklər, dərs vəsaitləri və digər tədris-metodik vasitələr köhnəlmiş hesab olunur və kitabxana fondundan qanunvericilikdə nəzərdə tutulmuş qaydada çıxarılırlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ümumi təhsil müəssisələri üçün dərsliklərin, dərs vəsaitlərinin və digər tədris-metodik vasitələrin hazırlanması Qaydası”nın 1.2.7-ci yarımbəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

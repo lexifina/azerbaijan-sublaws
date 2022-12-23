@@ -25,7 +25,7 @@ QAYDASI
 2.6. Peşə təhsili müəssisələrinin məzunları peşə təhsilini başa vurduğu ildən etibarən 2 (iki) il müddətində peşə təhsili pilləsində keçid edə bilərlər.
 2.7. Peşə təhsili müəssisələrinin məzunlarının peşə təhsili pilləsində keçidi yalnız peşə təhsili müəssisəsində vakant (boş) yerlər olduqda mümkündür.
 3. Peşə təhsili pilləsində keçid üçün müraciət və ixtisas seçimi
-3.1. Peşə təhsili müəssisələrinin məzunları peşə təhsili pilləsində keçid üçün Azərbaycan Respublikası Təhsil Nazirliyinin “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nin Elektron sənəd qəbulu altsistemində (bundan sonra – elektron sistem) “Elektron ərizə”ni dolduraraq təsdiq etməlidirlər.[^1]
+3.1. Peşə təhsili müəssisələrinin məzunları peşə təhsili pilləsində keçid üçün Azərbaycan Respublikası Elm və Təhsil Nazirliyinin “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nin Elektron sənəd qəbulu altsistemində (bundan sonra – elektron sistem) “Elektron ərizə”ni dolduraraq təsdiq etməlidirlər.[^1]
 3.2. Peşə təhsili pilləsində keçid üçün ixtisas seçimi elektron ərizə doldurulan zaman həyata keçirilir.
 3.3. Ərizəçilər sərbəst seçim əsasında müvafiq peşə təhsili səviyyəsini, peşə təhsili müəssisələrini və ixtisaslar üzrə vakant yerləri müəyyənləşdirir və istədikləri ardıcıllıqla ixtisas seçimini edirlər.
 3.4. Peşə təhsili pilləsində keçid üçün müraciət etmiş şəxslər maksimum 5 (beş) ixtisas seçmək hüququna malikdirlər.
@@ -46,9 +46,11 @@ QAYDASI
 4.6.5. hərbi bilet və ya çağırışçı şəhadətnaməsi.
 4.7. Bu Qaydanın 4.6-cı bəndində göstərilən müddətdə sənədlərin peşə təhsili müəssisəsinə təqdim edilməməsi onun həmin ixtisas üzrə təhsil almaqdan imtina etməsi kimi qiymətləndirilir.
 4.8. Tələbənin şəxsi işi alındıqdan sonra onun keçdiyi peşə təhsili müəssisəsində tələbələr sırasına daxil olması barədə müvafiq tədbirlər həyata keçirilir.
-4.9. Müsabiqənin nəticələri ilə bağlı ərizəçilər Azərbaycan Respublikasının Təhsil Nazirliyinə şəxsiyyəti təsdiq edən sənədin əslini təqdim etməklə, şəxsən müraciət edə bilərlər və ya bununla bağlı inzibati qaydada və ya məhkəməyə şikayət verə bilərlər.
+4.9. Müsabiqənin nəticələri ilə bağlı ərizəçilər Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə şəxsiyyəti təsdiq edən sənədin əslini təqdim etməklə, şəxsən müraciət edə bilərlər və ya bununla bağlı inzibati qaydada və ya məhkəməyə şikayət verə bilərlər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 dekabr 2019-cu il tarixli 519 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 dekabr 2019-cu il, № 293, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 12, maddə 2099)
+2. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 dekabr 2019-cu il tarixli 519 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili pilləsinin bir səviyyəsindən növbəti səviyyəsinə keçid Qaydası”nın 3.1-ci bəndində “Milli Təhsil Məlumat Bazasının” sözləri “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nin sözləri ilə, “sistemində” sözü isə “altsistemində” sözü ilə əvəz edilmişdir.
+    21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili pilləsinin bir səviyyəsindən növbəti səviyyəsinə keçid Qaydası”nın 3.1-ci (birinci halda) və 4.9-cu bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

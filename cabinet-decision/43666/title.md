@@ -14,7 +14,7 @@ QAYDALARI
 1.2. Dövlət Proqramı çərçivəsində beynəlxalq ikili diplom proqramlarının həyata keçiriləcəyi xarici tərəfdaş ali təhsil müəssisələri, ixtisas proqramları və təhsil səviyyələri bu Qaydalarla müəyyən edilmiş seçim meyarlarına uyğunluğun qiymətlən-dirilməsinin nəticələrinə görə seçilir.
 1.3. Bu Qaydalarda istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 1.3.1. tərəflər – beynəlxalq ikili diplom proqramını həyata keçirən yerli və tərəfdaş xarici ali təhsil müəssisələri;
-1.3.2. müqavilə – Azərbaycan Respublikasının Təhsil Nazirliyi (bundan sonra – Nazirlik) ilə razılaşdırmaqla, beynəlxalq ikili diplom proqramının həyata keçirilməsi ilə bağlı tərəflər arasında qarşılıqlı hüquq və öhdəlikləri özündə ehtiva edən razılaşma;
+1.3.2. müqavilə – Azərbaycan Respublikasının Elm və Təhsil Nazirliyi (bundan sonra – Nazirlik) ilə razılaşdırmaqla, beynəlxalq ikili diplom proqramının həyata keçirilməsi ilə bağlı tərəflər arasında qarşılıqlı hüquq və öhdəlikləri özündə ehtiva edən razılaşma; [^1]
 1.3.3. beynəlxalq ikili diplom proqramı – tərəflərin birgə həyata keçirdiyi və məzunlara yerli və tərəfdaş xarici ali təhsil müəssisəsi tərəfindən ali ixtisas dərəcəsinin verilməsini nəzərdə tutan ali təhsil proqramı;
 1.3.4. tələbə – beynəlxalq ikili diplom proqramı üzrə təhsil alan şəxs.
 2. Tərəflərin, ixtisasların və təhsil səviyyələrinin seçimi
@@ -50,3 +50,8 @@ QAYDALARI
 4.3. Beynəlxalq ikili diplom proqramlarına tələbə seçimi zamanı tərəfdaş xarici ali təhsil müəssisəsinin müqavilə ilə müəyyən edilmiş seçim şərtləri təmin olunur.
 4.4. Əcnəbilərin və vətəndaşlığı olmayan şəxslərin beynəlxalq ikili diplom proqramlarına seçimi Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 1 may tarixli 125 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası vətəndaşlarının xarici ölkələrdə, əcnəbilərin və vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasında təhsil alması Qaydaları”nın tələbləri nəzərə alınmaqla aparılır.
 4.5. Beynəlxalq ikili diplom proqramlarına tələbə seçimi şərtləri yerli ali təhsil müəssisəsinin internet səhifəsində yerləşdirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı” çərçivəsində beynəlxalq ikili diplom proqramlarının həyata keçiriləcəyi xarici tərəfdaş ali təhsil müəssisələrinin, ixtisas proqramlarının və təhsil səviyyələrinin seçim Qaydaları”nın 1.3.2-ci yarımbəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

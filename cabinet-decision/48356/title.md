@@ -21,10 +21,15 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 18. Bu Qərarın 1-17-ci hissələrində nəzərdə tutulmuş publik hüquqi şəxslərin təsisçisinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 18.1. Azərbaycan Respublikasının Nazirlər Kabinetinə:
 18.1.1. publik hüquqi şəxsin yenidən təşkili və ləğv edilməsi;
-18.2. Azərbaycan Respublikasının Təhsil Nazirliyinə:
+18.2. Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə: [^1]
 18.2.1. bu Qərarın 18.1-ci bəndində qeyd edilənlər istisna olunmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsi ilə publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 19. Bu Qərarın 1-17-ci hissələrində nəzərdə tutulmuş publik hüquqi şəxslər “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı günədək, Ağcabədi Pedaqoji Kolleci, Ağdam Dövlət Sosial-İqtisadi Kolleci, Ağdam Musiqi Kolleci, Ağdaş Dövlət Humanitar Kolleci, Astara Pedaqoji Kolleci, Bərdə Dövlət İdarəetmə və Texnologiya Kolleci, Göyçay Dövlət İdarəetmə və Texnologiya Kolleci, İsmayıllı Dövlət Humanitar və Texnologiya Kolleci, Qazax Dövlət Sosial-İqtisadi Kolleci, Quba Dövlət Sosial-İqtisadi Kolleci, Masallı Dövlət Regional Kolleci, Sabirabad Dövlət Sosial-İqtisadi Kolleci, Şamaxı Dövlət Regional Kolleci, Şirvan Dövlət İqtisadiyyat və Humanitar Kolleci, Şuşa Humanitar Kolleci, Tovuz Dövlət Sosial-İqtisadi Kolleci və Zaqatala Dövlət İdarəetmə və Texnologiya Kolleci öz fəaliyyətlərini davam etdirsinlər.
 Əli ƏSƏDOV,
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 7 oktyabr 2021-ci il
 № 297
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 18.2-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

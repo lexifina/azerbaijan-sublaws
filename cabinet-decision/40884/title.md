@@ -10,7 +10,7 @@ Bakı şəhəri, 26 noyabr 2018-ci il
 Ali təhsil müəssisələrinin hazırlıq qruplarında tədrisin təşkili
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Təhsil haqqında” Azərbaycan Respublikası Qanununun 26.5-1-ci maddəsinə uyğun olaraq hazırlanmışdır və Azərbaycan Respublikası Təhsil Nazirliyinin (bundan sonra – Nazirlik) müəyyən etdiyi ali təhsil müəssisələri və ixtisaslar üzrə bakalavriat səviyyəsində hazırlıq qruplarında tədrisin təşkili məsələlərini tənzimləyir.
+1.1. Bu Qayda “Təhsil haqqında” Azərbaycan Respublikası Qanununun 26.5-1-ci maddəsinə uyğun olaraq hazırlanmışdır və Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (bundan sonra – Nazirlik) müəyyən etdiyi ali təhsil müəssisələri və ixtisaslar üzrə bakalavriat səviyyəsində hazırlıq qruplarında tədrisin təşkili məsələlərini tənzimləyir.[^1]
 1.2. “Təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 13 iyun tarixli 741-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi publik hüquqi şəxsin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 11 aprel tarixli 860 nömrəli Fərmanında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 13 iyul tarixli 1522 nömrəli Fərmanının 2.3-cü bəndinə uyğun olaraq, Nazirlik bakalavriat səviyyəsində hazırlıq qrupları təşkil olunan ali təhsil müəssisələrini və ixtisasları tabeliyində ali təhsil müəssisələri olan icra hakimiyyəti orqanlarının və özəl ali təhsil müəssisələrinin təklifləri əsasında müəyyən edir.
 2. Ali təhsil müəssisələrinin hazırlıq qruplarında tədrisin təşkili
 2.1. “Təhsil haqqında” Azərbaycan Respublikası Qanununun 22.3-1-ci maddəsinə uyğun olaraq, Nazirliyin müəyyən etdiyi ali təhsil müəssisələri və ixtisaslar üzrə bakalavriat səviyyəsində birillik ödənişli hazırlıq qrupları təşkil olunur. Hazırlıq qruplarında təhsil əyani formada aparılır. Tədris ili 2 semestrdən ibarətdir və oktyabr ayının 1-də başlayır. Hər semestrdə 15 həftə nəzəri tədris üçün, birinci semestrin sonunda 2 həftə tələbələrin biliyinin aralıq qiymətləndirilməsi üçün, ikinci semestrin sonunda isə 2 həftə buraxılış imtahanları üçün nəzərdə tutulur. Hazırlıq qruplarında təhsilalanlar üçün 2 həftəlik qış tətili müddəti müəyyənləşdirilir.
@@ -29,3 +29,8 @@ QAYDASI
 3.4.3. 3x4 sm ölçüdə 6 ədəd fotoşəkil.
 3.5. Qaydaların 5.10-cu bəndinə əsasən, hazırlıq qruplarında tədrisin sonunda Mərkəz tərəfindən Qaydalarda nəzərdə tutulmuş qəbul imtahanlarına uyğun olaraq buraxılış imtahanları keçirilir və buraxılış imtahanları nəticəsində müvəffəqiyyət qazanan tələbələr ali təhsil müəssisələrinin birinci kursuna qəbul olunurlar.
 3.6. Ali təhsil müəssisələrinin bakalavriat səviyyəsində hazırlıq qruplarında tədris bitdikdən sonra ali təhsil müəssisələrinin birinci kursuna qəbul olunmayan tələbələr barədə “Tələbə-Məzun” dövlət elektron məlumat sistemində müvafiq qeyd aparılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsil müəssisələrinin hazırlıq qruplarında tədrisin təşkili Qaydası”nın 1.1-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

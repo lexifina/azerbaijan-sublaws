@@ -14,7 +14,7 @@ Tağıyev Çingiz Həsən oğlu – Azərbaycan Həmkarlar İttifaqları Konfede
 Hümbətov Fuad Dursun oğlu – Azərbaycan Respublikası Sahibkarlar (İşəgötürənlər) Təşkilatları Milli Konfederasiyasının Baş katibinin müavini
 İsaxanlı Hamlet Abdulla oğlu – “Xəzər” Universitetinin Direktorlar və Qəyyumlar Şurasının sədri
 Yaqubov Sakit Məmədi oğlu – Azərbaycan Dövlət İqtisad Universitetinin Elm üzrə prorektoru
-Muradov Allahyar Niyaz oğlu – Azərbaycan Milli Elmlər Akademiyası İqtisadiyyat İnstitutunun elmi işlər üzrə direktor müavini
+Muradov Allahyar Niyaz oğlu – Azərbaycan Respublikası Elm və Təhsil Nazirliyinin İqtisadiyyat İnstitutunun elmi işlər üzrə direktor müavini[^1]
 İsmayılov Dağbəyi Mirzəxan oğlu – Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC) İdarə Heyəti sədrinin müavini
 Qaraşov Fərhad Arif oğlu – “Azərbaycan Nar İstehsalçıları və İxracatçıları Assosiasiyası” İctimai Birliyinin İdarə Heyətinin sədri
 Quliyev Aydın Alqulu oğlu – “Bakı-Xəbər” qəzetinin baş redaktoru
@@ -25,3 +25,8 @@ Quliyev Aydın Alqulu oğlu – “Bakı-Xəbər” qəzetinin baş redaktoru
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 19 noyabr 2021-ci il
 № 356
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsində “Azərbaycan Milli Elmlər Akademiyası” sözləri “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin” sözləri ilə əvəz edilmişdir.

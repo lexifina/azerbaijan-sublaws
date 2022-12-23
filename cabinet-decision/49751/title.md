@@ -16,7 +16,7 @@ QAYDA
 2.1. Proqram iştirakçılarının bakalavriat səviyyəsi üzrə seçimi aşağıdakı meyarlar üzrə aparılır:
 2.1.1. namizədin cari tədris ilində ümumtəhsil müəssisələrinin buraxılış sinfində (XI sinif və ya xaricdə təhsil aldıqda müvafiq buraxılış sinfi) təhsil alması və ya tam orta təhsilə malik olması;
 2.1.2. namizədin xarici ali təhsil müəssisəsinə qəbul olunması;
-2.1.3. namizədin xarici ali təhsil müəssisəsində bakalavriat səviyyəsi üzrə təhsil almaq istədiyi və ya təhsil aldığı ixtisasın Azərbaycan Respublikasının Təhsil Nazirliyi (bundan sonra – Nazirlik) tərəfindən müəyyən olunan prioritet ixtisas sahələri və nüfuzlu xarici ali təhsil müəssisələri üzrə təhsil proqramlarının siyahısında göstərilən ixtisasa uyğun olması;
+2.1.3. namizədin xarici ali təhsil müəssisəsində bakalavriat səviyyəsi üzrə təhsil almaq istədiyi və ya təhsil aldığı ixtisasın Azərbaycan Respublikasının Elm və Təhsil Nazirliyi (bundan sonra – Nazirlik) tərəfindən müəyyən olunan prioritet ixtisas sahələri və nüfuzlu xarici ali təhsil müəssisələri üzrə təhsil proqramlarının siyahısında göstərilən ixtisasa uyğun olması; [^1]
 2.1.4. namizədin təhsil alacağı xarici ali təhsil müəssisəsinin tədris dilini dillər üzrə ümumavropa çərçivə sənədinə (The Common European Framework of Reference for Languages – CEFR) uyğun olaraq ən azı C1 səviyyəsində bilməsinə dair beynəlxalq səviyyəli dil sertifikatına (ALPT, DUOLINGO, CILS, DELE, DELF, HSK, IELTS, JLPT, TestDAF, TOEFL, TOPIK, TÖMER) malik olması;
 2.1.5. namizədin ölkənin ali təhsil müəssisələrinin bakalavriat səviyyəsinə tələbə qəbulu üzrə aparılan qəbul imtahanları çərçivəsində müraciət etdiyi sahəyə uyğun olaraq texniki və texnoloji, təbiət, kənd təsərrüfatı, səhiyyə, rifah və xidmət, əsas (baza ali) tibb təhsili və xüsusi təyinatlı ixtisas qrupları üzrə yekun olaraq ən azı 400, digər sahələr üzrə ən azı 550 bal toplaması;
 2.1.6. təhsil almaq istədiyi ixtisas sahəsi üzrə namizədin bilik və bacarıqları;
@@ -121,3 +121,8 @@ n – müsahibədə iştirak edən müsahibə komissiyası üzvlərinin sayı.
 4.22. Namizədin bu Qaydanın 4.5.4-cü yarımbəndinə uyğun olaraq təqdim etdiyi sənədlər müsahibə başa çatdıqdan dərhal sonra namizədə qaytarılır.
 4.23. Namizəd qəbul edilmiş qərardan inzibati və ya məhkəmə qaydasında şikayət verə bilər.
 4.24. Proqram iştirakçısı seçilmiş namizədlərin siyahısı Nazirliyin əmri ilə təsdiq edilir və onlarla Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş qaydada xarici ali təhsil müəssisəsində təhsilin maliyyələşdirilməsini tənzimləyən müqavilə bağlanılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022-2026-cı illər üçün Dövlət Proqramı” çərçivəsində xaricdə təhsil alacaq gənclərin seçilməsi meyarları və prosedurları üzrə Qayda”nın 2.1.3-cü yarımbəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

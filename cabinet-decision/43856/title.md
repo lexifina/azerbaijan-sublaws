@@ -16,8 +16,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər; [^1]
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu); [^2]
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Xidmətlər Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi – bir nəfər (səsvermə hüquqlu);
@@ -35,8 +35,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Energetika Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Neft Şirkəti (SOCAR) – bir nəfər (səsvermə hüquqlu);
@@ -54,8 +54,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Texnologiya Universiteti – bir nəfər (səsvermə hüquqlu);
@@ -70,8 +70,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Energetika Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi - bir nəfər (səsvermə hüquqlu);
@@ -89,8 +89,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
@@ -106,8 +106,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
@@ -122,9 +122,9 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
-- Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); [^2]
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi – bir nəfər (səsvermə hüquqlu); [^3]
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi - bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
@@ -140,8 +140,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Dövlət Turizm Agentliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Mədəniyyət Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
@@ -159,8 +159,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Səhiyyə Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
@@ -178,8 +178,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Dövlət İqtisad Universiteti – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Turizm və Menecment Universiteti – bir nəfər (səsvermə hüquqlu);
@@ -194,8 +194,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Texniki Universiteti – bir nəfər (səsvermə hüquqlu);
@@ -211,8 +211,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Maliyyə Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti – bir nəfər;
@@ -230,8 +230,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Mədəniyyət Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Milli Elmlər Akademiyası – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
@@ -247,8 +247,8 @@ Sədr: Komissiyanın iclasında səsvermə hüququ olan üzvlər arasından bir 
 - Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Əmək Müfəttişliyi Xidməti – bir nəfər;
 - Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
-- Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi – bir nəfər (səsvermə hüquqlu);
+- Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyi – bir nəfər;
 - Azərbaycan Respublikasının Səhiyyə Nazirliyi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Dövlət Statistika Komitəsi – bir nəfər (səsvermə hüquqlu);
 - Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi – bir nəfər (səsvermə hüquqlu);
@@ -314,7 +314,9 @@ Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyasının
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 mart 2021-ci il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 277)
 2. 4 aprel 2022-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 380)
+3. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2021-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi”nin 1-14-cü bölmələrinin “Üzvlər” hissələrinin dördüncü abzaslarında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidməti” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyi” sözləri ilə əvəz edilmişdir.
-[^2]: 4 aprel 2022-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi”nin 7-ci və 11-ci bölməsinin “Üzvlər” hissəsinin səkkizinci abzasında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^2]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi”nin 1-14-cü bölmələrinin “Üzvlər” hissələrinin altıncı və yeddinci abzaslarında “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^3]: 4 aprel 2022-ci il tarixli 130 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bacarıqların inkişaf etdirilməsi üzrə sahə komissiyalarının tərkibi”nin 7-ci və 11-ci bölməsinin “Üzvlər” hissəsinin səkkizinci abzasında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.

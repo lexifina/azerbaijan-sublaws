@@ -71,17 +71,19 @@ Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi
 5. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər naziri
 5-1. Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat naziri[^2]
 6. Milli Aviasiya Akademiyasının rektoru
-7. Azərbaycan Milli Elmlər Akademiyasının Riyaziyyat və Mexanika İnstitutunun direktoru
+7. Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Riyaziyyat və Mexanika İnstitutunun direktoru[^3]
 8. “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinin prezidenti
-9. Azərbaycan Respublikası Kosmik Agentliyinin (Azərkosmos) İdarə Heyətinin sədri[^3]
+9. Azərbaycan Respublikası Kosmik Agentliyinin (Azərkosmos) İdarə Heyətinin sədri[^4]
 10. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin Milli Aerokosmik Agentliyinin baş direktoru
 11. Milli Aviasiya Akademiyasının aviakosmik məsələlər üzrə məsləhətçisi.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 avqust 2021-ci il, № 178, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 966)
 2. 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 381)
+3. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurası haqqında Əsasnamə”nin 2.2.4-cü yarımbəndində və 3.7-ci bəndində ismin müvafiq hallarında “Azərkosmos” Açıq Səhmdar Cəmiyyəti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” sözləri ilə əvəz edilmişdir.
 [^2]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nə yeni məzmunda 5-1-ci hissə əlavə edilmişdir.
     4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nin 5-1-ci hissəsində “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^3]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nin 9-cu hissəsində “Azərkosmos” Açıq Səhmdar Cəmiyyətinin sədri” sözləri “Azərbaycan Respublikası Kosmik Agentliyinin (Azərkosmos) İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.
+[^3]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nin 7-ci hissəsində “Azərbaycan Milli Elmlər Akademiyasının” sözləri “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin” sözləri ilə əvəz edilmişdir.
+[^4]: 24 avqust 2021-ci il tarixli 240 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Məsələlər üzrə Şurasının tərkibi”nin 9-cu hissəsində “Azərkosmos” Açıq Səhmdar Cəmiyyətinin sədri” sözləri “Azərbaycan Respublikası Kosmik Agentliyinin (Azərkosmos) İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.

@@ -60,8 +60,8 @@ Peşə təhsilinin dövlət standartları
 2.2.8.2. dünya incəsənət nümunələrini və məşhur mədəniyyət və incəsənət xadimlərinin əsərlərini öyrənmək;
 2.2.8.3. kreativlik və estetika anlayışlarını təhlil edərək onlardan istifadə etmək;
 2.2.8.4. etiket və nəzakət qaydalarını təhlil edərək onlardan istifadə etmək.
-2.3. Peşə təhsilinin məzmunu müvafiq peşə standartları və Milli Kvalifikasiyalar Çərçivəsinə uyğun olaraq ixtisasın kvalifikasiya standartları əsasında formalaşdırılır və Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən təsdiq edilən modul strukturlu nümunəvi kurikulum vasitəsilə tədris edilir.
-2.4. Peşə təhsili müəssisələrində ixtisasartırma, kadrların yenidən hazırlanması, stajkeçmə və kadrların təkmilləşdirilməsi, dərəcələrin yüksəldilməsi və yaşlıların təhsili istiqamətlərini əhatə edən müvafiq kursların təşkili Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən təsdiq edilən modul strukturlu kurikulumlar vasitəsilə həyata keçirilir.
+2.3. Peşə təhsilinin məzmunu müvafiq peşə standartları və Milli Kvalifikasiyalar Çərçivəsinə uyğun olaraq ixtisasın kvalifikasiya standartları əsasında formalaşdırılır və Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən təsdiq edilən modul strukturlu nümunəvi kurikulum vasitəsilə tədris edilir. [^2]
+2.4. Peşə təhsili müəssisələrində ixtisasartırma, kadrların yenidən hazırlanması, stajkeçmə və kadrların təkmilləşdirilməsi, dərəcələrin yüksəldilməsi və yaşlıların təhsili istiqamətlərini əhatə edən müvafiq kursların təşkili Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən təsdiq edilən modul strukturlu kurikulumlar vasitəsilə həyata keçirilir.
 2.5. Peşə təhsilinin məzmunu təhsilalanların peşəkar inkişafına xidmət etməli, tətbiqi və tərbiyəvi xarakter daşımalı, məzmunun təhsilalanlar tərəfindən rahat mənimsənilməsini təmin etməlidir.
 2.6. Peşə liseylərində və peşə təhsil mərkəzlərində ümumi orta təhsil bazasından qəbul olunanlara qanunvericiliyin tələblərinə uyğun olaraq tam orta təhsil səviyyəsi üzrə ümumtəhsil fənləri tədris edilir.
 2.7. Peşə təhsili müəssisələrində tədris ili iki yarımildən ibarətdir. Hər tədris ilində təlim müddəti 15 sentyabr tarixindən başlanır və nümunəvi tədris planına müvafiq olaraq yekunlaşır. Dərs ili ərzində qış tətili 8 gündür. İxtisasdan asılı olaraq modulların tədrisi yay aylarında da keçirilə bilər.
@@ -112,3 +112,4 @@ Peşə təhsilinin dövlət standartları
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 avqust 2019-cu il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsilinin dövlət standartları”nın 1.2.6-cı yarımbəndində “peşə təhsilində” sözləri “peşə təhsilinin hər bir səviyyəsində” sözləri ilə əvəz edilmişdir.
+[^2]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsilinin dövlət standartları”nın 2.3-cü, 2.4-cü, 3.2-ci, 3.7-ci (ikinci halda), 3.9-cu, 3.10-cu, 6.4-cü və 6.5-ci bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

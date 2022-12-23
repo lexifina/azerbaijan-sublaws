@@ -744,11 +744,12 @@ Yol maşın və mexanizmlərinin təmiri çilingəri
 Yol montyoru
 Yolun və süni qurğuların cari təmiri və saxlanması üzrə briqadir
 Qeydlər:
-1. Tabeliyindən asılı olmayaraq, peşə təhsili sahəsi üzrə kadr hazırlığı Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən təsdiq edilmiş peşə və ixtisaslar üzrə nümunəvi təhsil proqramları (kurikulumlar) əsasında həyata keçirilir.[^8]
-2. Adları bu Təsnifata daxil olmayan peşə və ixtisaslar üzrə kadr hazırlanması müəssisə və təşkilatların (işəgötürənlərin) sifarişi əsasında Azərbaycan Respublikası Təhsil Nazirliyinin razılığı ilə müvafiq qaydada həyata keçirilə bilər.
+1. Tabeliyindən asılı olmayaraq, peşə təhsili sahəsi üzrə kadr hazırlığı Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən təsdiq edilmiş peşə və ixtisaslar üzrə nümunəvi təhsil proqramları (kurikulumlar) əsasında həyata keçirilir.[^8]
+2. Adları bu Təsnifata daxil olmayan peşə və ixtisaslar üzrə kadr hazırlanması müəssisə və təşkilatların (işəgötürənlərin) sifarişi əsasında Azərbaycan Respublikası Elm və Təhsil Nazirliyinin razılığı ilə müvafiq qaydada həyata keçirilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 dekabr 2018-ci il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №12, II kitab, maddə 2740)
 2. 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 oktyabr 2021-ci il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1179)
+3. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın adında və 1-ci hissəsində “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
@@ -759,3 +760,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “VIII. “İlkin tələbat və ərzaq mallarının texnologiyası” peşə istiqaməti üzrə” hissəsinin “030812 Yeyinti məhsulları istehsalı avadanlıqları” ixtisas qrupuna “Tomat və tərəvəz konservləri hazırlayan usta” ixtisasından sonra “Üzümçülük və şərab ustası” ixtisası əlavə edilmişdir.
 [^7]: 14 oktyabr 2021-ci il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nın “IX. “İnşaat və arxitektura” peşə istiqaməti üzrə” hissəsinin “030913 İnşaatda sanitar-texniki sistemlərin hissə və qovşaqları” ixtisas qrupuna “Texnoloji boru kəmərlərinin hissə və qovşaqlarının hazırlanması üzrə çilingər” ixtisasından sonra “İsitmə-soyutma, havalandırma sistemləri və avadanlıqları üzrə montajçı” ixtisası əlavə edilmişdir.
 [^8]: 19 dekabr 2018-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İlk peşə-ixtisas təhsili üzrə ixtisasların Təsnifatı”nda “Qeydlər”in 1-ci hissəsində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+    21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşə təhsili üzrə ixtisasların Təsnifatı”nda “Qeydlər”in 1-ci və 2-ci hissələrində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

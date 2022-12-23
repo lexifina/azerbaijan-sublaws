@@ -22,10 +22,10 @@ Rəfail Mirzəyev – Azərbaycan Respublikası Fövqəladə Hallar nazirinin bi
 Rahim Əliyev – Azərbaycan Respublikası Səhiyyə nazirinin müavini
 Rauf Hacıyev – Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər nazirinin müavini, biologiya elmləri doktoru
 Sevinc Həsənova – Azərbaycan Respublikası İqtisadiyyat nazirinin müavini
-Firudin Qurbanov – Azərbaycan Respublikası Təhsil nazirinin müavini, iqtisadiyyat üzrə fəlsəfə doktoru
+Firudin Qurbanov – Azərbaycan Respublikası elm və təhsil nazirinin müavini, iqtisadiyyat üzrə fəlsəfə doktoru[^5]
 Sevda Məmmədəliyeva – Azərbaycan Respublikası Mədəniyyət nazirinin müavini, Azərbaycan Milli Elmlər Akademiyasının müxbir üzvü
 Elçin Zeynalov – Azərbaycan Respublikası Kənd Təsərrüfatı nazirinin müavini, texnika elmləri doktoru
-Rövşən Rüstəmov – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat nazirinin müavini[^5]
+Rövşən Rüstəmov – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat nazirinin müavini[^6]
 Rövşən Əhmədov – Azərbaycan Respublikası Müdafiə Sənayesi nazirinin müşaviri
 İqbal Babayev – Azərbaycan Respublikası Dövlət Gömrük Komitəsinin sədrinin müavini, general-mayor, texnika elmləri doktoru
 Heydər Piriyev – Azərbaycan Respublikası Silahlı Qüvvələrinin Hərbi Akademiyasının rəisi, general-leytenant
@@ -39,6 +39,7 @@ Bakı şəhəri, 20 fevral 2018-ci il
 1. 30 yanvar 2020-ci il tarixli 24 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 fevral 2020-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 1, maddə 80)
 2. 1 aprel 2021-ci il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 aprel 2021-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 388)
 3. 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 388)
+4. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 yanvar 2020-ci il tarixli 24 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Elmi Tədqiqatların Əlaqələndirilməsi Şurasının tərkibi yeni redaksiyada verilmişdir.
@@ -64,4 +65,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 1 aprel 2021-ci il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şuranın sədrinin müavini” hissəsində “vitse-prezidenti” sözü “birinci vitse-prezidenti” sözləri ilə əvəz edilmişdir.
 [^3]: 1 aprel 2021-ci il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şuranın məsul katibi” hissəsində “Əminağa Sadıqov – Azərbaycan Milli Elmlər Akademiyasının akademik-katibi, Azərbaycan Milli Elmlər Akademiyasının müxbir üzvü” sözləri “Adi Qəribov - Azərbaycan Milli Elmlər Akademiyasının akademik-katibi, akademik” sözləri ilə əvəz edilmişdir.
 [^4]: 1 aprel 2021-ci il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şuranın üzvləri” hissəsində hər iki halda “birinci vitse-prezidenti” sözləri “vitse-prezidenti” sözü ilə əvəz edilmişdir.
-[^5]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şuranın üzvləri” hissəsində “Elmir Vəlizadə – Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar nazirinin müavini” sözləri “Rövşən Rüstəmov – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat nazirinin müavini” sözləri ilə əvəz edilmişdir, habelə həmin hissədən “Rövşən Rüstəmov – “Azərkosmos” Açıq Səhmdar Cəmiyyətinin sədrinin müavini” sözləri çıxarılmışdır.
+[^5]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şuranın üzvləri:” hissəsində “Təhsil” sözü “elm və təhsil” sözləri ilə əvəz edilmişdir.
+[^6]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şuranın üzvləri” hissəsində “Elmir Vəlizadə – Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar nazirinin müavini” sözləri “Rövşən Rüstəmov – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat nazirinin müavini” sözləri ilə əvəz edilmişdir, habelə həmin hissədən “Rövşən Rüstəmov – “Azərkosmos” Açıq Səhmdar Cəmiyyətinin sədrinin müavini” sözləri çıxarılmışdır.

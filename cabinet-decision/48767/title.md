@@ -12,7 +12,7 @@ Bakı şəhəri, 24 dekabr 2021-ci il
 Sağlamlıq imkanları məhdud şəxslərin stasionar müəssisələrdə olduqları dövrdə təhsilinin təşkili
 Q A Y D A S I
 1. Bu Qayda “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsinə uyğun olaraq hazırlanmışdır və sağlamlıq imkanları məhdud şəxslərin stasionar müalicə-profilaktika və ya reabilitasiya müəssisələrində (bundan sonra – stasionar müəssisələrdə) olduqları dövrdə təhsilinin təşkili ilə əlaqədar məsələləri tənzimləyir.
-2. Sağlamlıq imkanları məhdud şəxslər stasionar müəssisələrdə uzunmüddətli (21 gündən artıq) stasionar müalicədə olarkən, həmin şəxslərin Azərbaycan Respublikası Təhsil Nazirliyinin (bundan sonra – Nazirlik) ərazi üzrə psixoloji-tibbi-pedaqoji komissiyalarının qərarı əsasında müvafiq tədris proqramlarına uyğun təhsil almaları təşkil edilir.
+2. Sağlamlıq imkanları məhdud şəxslər stasionar müəssisələrdə uzunmüddətli (21 gündən artıq) stasionar müalicədə olarkən, həmin şəxslərin Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (bundan sonra – Nazirlik) ərazi üzrə psixoloji-tibbi-pedaqoji komissiyalarının qərarı əsasında müvafiq tədris proqramlarına uyğun təhsil almaları təşkil edilir. [^1]
 3. Stasionar müəssisələrdə təhsilin təşkilinə ümumi metodik rəhbərlik və keçirilən dərslərə nəzarət müvafiq olaraq Nazirliyin Bakı şəhəri üzrə Təhsil İdarəsi, regional təhsil idarələri (bundan sonra – yerli idarəetmə orqanları) tərəfindən həyata keçirilir.
 4. Stasionar müəssisələrdə 21 gündən artıq qalması nəzərdə tutulan sağlamlıq imkanları məhdud şəxslər barədə məlumatlar müəssisənin rəhbərliyi tərəfindən ərazi üzrə Nazirliyin yerli idarəetmə orqanlarına təqdim olunur.
 5. Stasionar müəssisələrdə təhsilin təşkili və ona rəhbərlik stasionar müəssisələrin yaxınlığında yerləşən ümumi təhsil müəssisələri (bundan sonra – məktəb) tərəfindən həyata keçirilir.
@@ -37,3 +37,8 @@ X-XI | 6 | 21
 16. Sağlamlıq imkanları məhdud şəxslərlə aparılan dərslərin qeydiyyatı üçün sinif jurnalı ayrılır. Bu jurnalda dərsi aparan müəllim stasionar müəssisəyə daxil olmuş sağlamlıq imkanları məhdud şəxslər haqqında məlumatları (soyadı, adı, atasının adı, doğulduğu il, məktəbin nömrəsi, sinfi, stasionar müəssisəyə daxil olduğu tarix, dərslərin başlanması və bitməsi vaxtı, keçirilən dərs saatlarının miqdarı, keçilmiş mövzular və şagirdlərin biliyinin qiymətləndirilməsinin nəticələri) qeyd edir.
 17. Stasionar müəssisələrdən evə yazılandan sonra sağlamlıq imkanları məhdud şəxslər haqqında bu Qaydanın 16-cı hissəsində qeyd olunan məlumatlar həmin uşağın təhsil aldığı məktəbə göndərilir.
 18. Stasionar müəssisələrdə tədrisin təşkili ilə bağlı tələb edilən dərs ləvazimatları dövlət tərəfindən təmin olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud şəxslərin stasionar müəssisələrdə olduqları dövrdə təhsilinin təşkili Qaydası”nın 2-ci hissəsində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.

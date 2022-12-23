@@ -38,7 +38,7 @@ QAYDASI
 4.1. Ailə tipli təlim qrupları həmin qrupların yaradılacağı ev haqqında rayon (şəhər) gigiyena və epidemiologiya mərkəzlərinin müsbət rəyi olduğu halda təşkil edilir.
 4.2. Ailə tipli təlim qrupları sanitariya-gigiyena, əks-epidemik və yanğından mühafizə tələblərinə cavab verməlidir.
 4.3. Ailə tipli təlim qruplarında təlim-tərbiyə prosesinin təşkili üçün oyuncaqlar, kitablar, təlim vəsaitləri, stol, stul, uşaqların istirahəti üçün otaq ayrılmalıdır.
-4.4. Ailə tipli təlim qruplarının yaradılması üçün himayəsində üç və daha çox uşaq olan valideyn (digər qanuni nümayəndə) Azərbaycan Respublikasının Təhsil Nazirliyinə (bundan sonra – Nazirlik) aşağıdakı sənədləri təqdim edir:[^1]
+4.4. Ailə tipli təlim qruplarının yaradılması üçün himayəsində üç və daha çox uşaq olan valideyn (digər qanuni nümayəndə) Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə (bundan sonra – Nazirlik) aşağıdakı sənədləri təqdim edir:[^1]
 4.4.1. ailə tipli təlim qrupunun yaradılması ilə bağlı ərizə;
 4.4.2. ailə tipli təlim qrupunun təşkil olunacağı evin texniki pasportu;
 4.4.3. övladının (himayəsində olan uşağın) ailə tipli təlim qrupuna qəbul edilməsi ilə bağlı valideynlərin (digər qanuni nümayəndələrin) ərizəsi;
@@ -136,9 +136,11 @@ QAYDASI
 1. 8 noyabr 2018-ci il tarixli 483 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 noyabr 2018-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2433)
 2. 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1409)
 3. 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 404)
+4. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.4-cü bəndində “yerli icra hakimiyyəti orqanına” sözləri “Azərbaycan Respublikasının Təhsil Nazirliyinə (bundan sonra – Nazirlik)” sözləri ilə əvəz edilmişdir.
+    21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.4-cü bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^2]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.6-cı, 6.8-ci, 11.3-cü və 11.8-ci bəndlərində ismin müvafiq hallarında “yerli icra hakimiyyəti orqanı” sözləri ismin müvafiq hallarında “Nazirlik” sözü ilə əvəz edilmişdir.
 [^3]: 8 noyabr 2018-ci il tarixli 483 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 6.4.3-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
