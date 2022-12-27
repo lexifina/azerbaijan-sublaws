@@ -8,8 +8,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.2. aşağıdakı məzmunda 2.2-1-ci bənd əlavə edilsin:
 “2.2-1. həmin Qanunun 18.4-cü maddəsində nəzərdə tutulmuş siyahını Azərbaycan Respublikası Nazirlər Kabinetinin təsdiq etdiyi meyar göstəricilərinə uyğun olaraq, hər il sentyabr ayının 1-dək Azərbaycan Respublikası Vergilər Nazirliyinin təklifləri əsasında Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.”.
 3. “Nizamnamə kapitalında dövlətə məxsus səhmlər olan bankların və bank olmayan kredit təşkilatlarının idarə edilməsində dövlətin iştirakı qaydası haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 7 avqust tarixli 144 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 8, maddə 620; 2016, № 2, maddə 269) 1.1.3-cü yarımbəndində “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin.
-4. Azərbaycan Respublikası Prezidentinin 2016-cı il 7 dekabr tarixli 1149 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 12, maddə 2067) ilə təsdiq edilmiş “Tikinti və infrastruktur obyektləri ilə əlaqədar investisiya layihələrinin investorlar tərəfindən “Tik–idarə et–təhvil ver” modeli çərçivəsində həyata keçirilməsinin şərtləri, tikinti və infrastruktur obyektlərinin növlərinə uyğun olaraq investorlar qarşısında qoyulan tələblər, bağlanılan müqavilələrin xüsusiyyətləri və şərtləri, investisiya qoyuluşu nəticəsində əldə olunacaq mal və xidmətlərin dəyərinin müəyyənləşdirilməsi Qaydası”nın 4.1.1-ci yarımbəndinin ikinci cümləsindən “milli və ya” sözləri çıxarılsın.
+4. Azərbaycan Respublikası Prezidentinin 2016-cı il 7 dekabr tarixli 1149 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 12, maddə 2067) ilə təsdiq edilmiş “Tikinti və infrastruktur obyektləri ilə əlaqədar investisiya layihələrinin investorlar tərəfindən “Tik–idarə et–təhvil ver” modeli çərçivəsində həyata keçirilməsinin şərtləri, tikinti və infrastruktur obyektlərinin növlərinə uyğun olaraq investorlar qarşısında qoyulan tələblər, bağlanılan müqavilələrin xüsusiyyətləri və şərtləri, investisiya qoyuluşu nəticəsində əldə olunacaq mal və xidmətlərin dəyərinin müəyyənləşdirilməsi Qaydası”nın 4.1.1-ci yarımbəndinin ikinci cümləsindən “milli və ya” sözləri çıxarılsın.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 mart 2019-cu il
 № 572
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 dekabr 2022-ci il tarixli 1919 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2022-ci il, “Azərbaycan” qəzeti, 28 dekabr 2022-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1429)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 dekabr 2022-ci il tarixli 1919 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.
