@@ -27,9 +27,11 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 avqust 2009-cu il
 № 144
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 26 fevral 2016-cı il tarixli 805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 5 mart 2016-cı il, № 51; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 02, II kitab, maddə 269)
-2. 1 mart 2019-cu il tarixli 572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 mart 2019-cu il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №3, maddə 413)
-3. 15 aprel 2019-cu il tarixli 635 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 16 aprel 2019-cu il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №4, maddə 635)
+1. 26 fevral 2016-cı il tarixli 805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Respublika” qəzeti, 5 mart 2016-cı il, № 51; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 2, II kitab, maddə 269)
+2. 1 mart 2019-cu il tarixli 572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 mart 2019-cu il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 413)
+3. 15 aprel 2019-cu il tarixli 635 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 16 aprel 2019-cu il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 4, maddə 635)
+4. 22 sentyabr 2021-ci il tarixli 1448 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 sentyabr 2021-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 988)
+5. 28 dekabr 2022-ci il tarixli 1924 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2022-ci il, “Azərbaycan” qəzeti, 29 dekabr 2022-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1434)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2019-cu il tarixli 635 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.1-ci yarımbəndindən “və Audit Komitəsinin (Təftiş Komissiyasının)” sözləri çıxarılmışdır.
