@@ -13,7 +13,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 2.3. həmin Məcəllənin 139-1.1.5-ci maddəsində “müvafiq icra hakimiyyəti orqanları” dedikdə, Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi, Dövlət Torpaq və Xəritəçəkmə Komitəsi, Dövlət Şəhərsalma və Arxitektura Komitəsi, Bakı Şəhər İcra Hakimiyyəti və digər müvafiq yerli icra hakimiyyəti orqanları, habelə daşınmaz əmlaka hüquqların qeydiyyatını aparmış başqa dövlət orqanları nəzərdə tutulur;
 2.4. həmin Məcəllənin 139-1.1.7-ci maddəsində “müvafiq icra hakimiyyəti orqanları” dedikdə, şəhər (rayon) icra hakimiyyəti orqanları nəzərdə tutulur;
 2.5. həmin Məcəllənin 144.2-1-ci maddəsində “müvafiq icra hakimiyyəti orqanı” dedikdə, Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi nəzərdə tutulur.
-3. Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə tapşırılsın ki, haqqında məlumatlar daşınmaz əmlakın dövlət reyestrinə daxil edilmiş və barəsində sərəncam verildikdən sonra üzərində hüquqların dövlət qeydiyyatına alınması üçün ərizə verilmiş daşınmaz əmlaka dair daşınmaz əmlakın dövlət reyestrinə daxil edilmiş texniki göstəricilərlə faktiki göstəricilər arasında uyğunsuzluqlar aşkar edildikdə təqsirli şəxslərin qanunla müəyyən edilmiş məsuliyyətə cəlb olunması barədə müvafiq dövlət orqanlarına müraciət etsin.
+3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi haqqında məlumatlar daşınmaz əmlakın dövlət reyestrinə daxil edilmiş və barəsində sərəncam verildikdən sonra üzərində hüquqların dövlət qeydiyyatına alınması üçün ərizə verilmiş daşınmaz əmlaka dair daşınmaz əmlakın dövlət reyestrinə daxil edilmiş texniki göstəricilərlə faktiki göstəricilər arasında uyğunsuzluqlar aşkar edildikdə təqsirli şəxslərin qanunla müəyyən edilmiş məsuliyyətə cəlb olunması barədə müvafiq dövlət orqanlarına müraciət etsin. [^2]
 4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının Mülki Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -21,6 +21,8 @@ Bakı şəhəri, 26 dekabr 2011-ci il
 № 566
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 iyun 2017-ci il tarixli 1491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 30 iyun 2017-ci il, № 137, “Xalq” qəzeti, 4 iyul 2017-ci il, № 140, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 6, maddə 1107)
+2. 28 dekabr 2022-ci il tarixli 1931 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2022-ci il, “Xalq” qəzeti, 29 dekabr 2022-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1441)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 iyun 2017-ci il tarixli 1491 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 28 dekabr 2022-ci il tarixli 1931 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Əmlak Məsələləri Dövlət Komitəsinə tapşırılsın ki,” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

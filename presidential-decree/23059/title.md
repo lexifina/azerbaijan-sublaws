@@ -34,7 +34,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.4. üç ay müddətində Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini hazırlasın və Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.5. üç ay müddətində Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.6. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin.
-3. Mərkəzi və yerli icra hakimiyyəti orqanları nəqliyyat infrastrukturu obyektləri və onlarda baş vermiş dəyişikliklərə dair məlumatların nəqliyyat infrastrukturu obyektlərinin kodlaşdırılması və ünvan reyestrinə daxil edilməsi məqsədi ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə mütəmadi olaraq təqdim olunmasını təmin etsinlər.
+3. Mərkəzi və yerli icra hakimiyyəti orqanları nəqliyyat infrastrukturu obyektləri və onlarda baş vermiş dəyişikliklərə dair məlumatların nəqliyyat infrastrukturu obyektlərinin kodlaşdırılması və ünvan reyestrinə daxil edilməsi məqsədi ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə mütəmadi olaraq təqdim olunmasını təmin etsinlər.[^1]
 4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 5. Bu Fərman qüvvəyə mindiyi günədək verilmiş daşınmaz əmlak obyektlərinə dair sənədlərdə qeyd edilən ünvanlar dəyişdirildikdə, həmin sənədlərdən ünvan reyestrinə daxil edilmiş yeni ünvan göstərilməklə istifadə olunur.
 6. Bu Fərmanın 1-ci bəndi 2013-cü il yanvarın 1-dən qüvvəyə minir.
@@ -42,3 +42,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 10 fevral 2012-ci il
 № 590
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 dekabr 2022-ci il tarixli 1931 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2022-ci il, “Xalq” qəzeti, 29 dekabr 2022-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1441)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 dekabr 2022-ci il tarixli 1931 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “Əmlak Məsələləri Dövlət Komitəsinə” sözləri “İqtisadiyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
