@@ -6,7 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.1. inzibati cərimə növündə inzibati tənbeh tətbiq edilməsi barədə qərarların və xüsusi texniki vasitələrin köməyi ilə aşkar olunan yol hərəkəti qaydaları əleyhinə olan inzibati xətaların törədilməsinin foto və ya video görüntülərinin vətəndaşların elektron ünvanlarına, mobil telefon nömrələrinə elektron qaydada göndərilməsini;
 2.2. inzibati cərimə növündə inzibati tənbeh tətbiq etmə haqqında qərarın icra müddətinə nəzarət edilməsini və müddətlərin bitməsi barədə məlumatlandırılmasını;
 2.3. inzibati cərimələrin mobil telefon aparatları vasitəsilə elektron qaydada ödənilməsini.
-3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi Azərbaycan Respublikasının Vergilər Nazirliyi ilə birlikdə “ASAN ödəniş” sisteminin təşkilini və fəaliyyətini təmin etsin, aşağıdakı ödənişlərin həmin sistem vasitəsilə həyata keçirilməsini aidiyyəti mərkəzi icra hakimiyyəti orqanları ilə birlikdə təşkil etsin:
+3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi Azərbaycan Respublikasının İqtisadiyyat Nazirliyi ilə birlikdə “ASAN ödəniş” informasiya sisteminin təşkilini və fəaliyyətini təmin etsin, aşağıdakı ödənişlərin həmin sistem vasitəsilə həyata keçirilməsini aidiyyəti mərkəzi icra hakimiyyəti orqanları ilə birlikdə təşkil etsin: [^1]
 3.1. inzibati cərimələrin yanacaqdoldurma məntəqələrində, avtomobil dayanacaqlarında, ticarət mərkəzlərində və əhalinin intensiv istifadə etdiyi digər ictimai yerlərdə xüsusi ödəmə terminalları ilə ödənilməsini;
 3.2. yol hərəkəti qaydaları əleyhinə olan inzibati xətaların törədilməsinə görə tətbiq edilən inzibati cərimələrin mobil telefon aparatları ilə ödənilməsini;
 3.3. məhkəmə qərarlarının icrası ilə əlaqədar ödənilməli olan vəsaitlərin xüsusi ödəmə terminalları ilə ödənilməsini.
@@ -33,3 +33,5 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 fevral 2014-cü il
 № 110
+
+[^1]: 28 dekabr 2022-ci il tarixli 1932 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz edilmişdir.

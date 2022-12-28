@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. 2012-ci il fevralın 15-də Şamaxı şəhərində imzalanmış “Azərbaycan Respublikasının Vergilər Nazirliyi və Beynəlxalq Antikorrupsiya Akademiyası arasında Anlaşma Memorandumu” təsdiq edilsin.
-2. Azərbaycan Respublikasının Vergilər Nazirliyi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin.
+2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Fərmanın 1-ci hissəsində göstərilən Anlaşma Memorandumunun müddəalarının həyata keçirilməsini təmin etsin. [^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi həmin Anlaşma Memorandumunun qüvvəyə minməsi üçün zəruri olan dövlətdaxili prosedurların yerinə yetirildiyi barədə Beynəlxalq Antikorrupsiya Akademiyasını xəbərdar etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -22,3 +22,5 @@ BMT-nin Narkotiklər və Cinayətkarlığa qarşı Mübarizə Ofisi (UNODC), Avs
 bu sahədə bacarıqların artırılması məqsədi ilə texniki yardımların göstərilməsinin korrupsiyaya qarşı mübarizə sahəsində əsas elementlərdən sayılması və BMT-nin Korrupsiya əleyhinə Konvensiyasının əsas komponenti olması kimi ümumi məqsədləri BÖLÜŞƏRƏK,
 korrupsiya əleyhinə araşdırmaların və təlimlərin belə yardımlar və bu sahədə bacarıqların artırılmasında önəmli komponentlərdən olduğunu qeyd edərək,
 Tərəflər qarşılıqlı hörmət və qarşılıqlı fayda əsasında, müvafiq qaydada könüllülük əsasında, öz səlahiyyətləri daxilində müvafiq qanunvericilik və resurslara əsasən sıx əməkdaşlıq etmək niyyətindədirlər və beləliklə aşağıdakılar barədə razılığa gəlirlər:
+
+[^1]: 28 dekabr 2022-ci il tarixli 1932 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz edilmişdir.

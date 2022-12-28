@@ -7,3 +7,6 @@ Azərbaycan Respublikasının | Beynəlxalq Antikorrupsiya
 Vergilər Nazirliyi adından | Akademiyası adından
 Fazil Məmmədov | Martin Kreutner
 vergilər naziri | Beynəlxalq Keçid Heyətinin sədri
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+28 dekabr 2022-ci il tarixli 1932 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2022-ci il, “Xalq” qəzeti, 29 dekabr 2022-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1442)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
