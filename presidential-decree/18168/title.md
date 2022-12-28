@@ -16,12 +16,12 @@ Nizamnamə kapitalında dövlətə məxsus səhmlər olan bankların və bank ol
 1.1.11. kredit təşkilatı inzibatçılarının kommersiya maraqlarının açıqlaması haqqında qaydaların və həmin qaydalara dəyişiklik və əlavələrin qəbul edilməsi;
 1.1.12. kredit təşkilatının səhmlərinin buraxılması müddətlərinin və şərtlərinin müəyyənləşdirilməsi, habelə mühüm iştirak payının əldə edilməsinə razılıq verilməsi;
 1.1.13. kredit təşkilatının kənar auditor tərəfindən təsdiqlənmiş və Audit Komitəsi tərəfindən tövsiyə edilmiş illik maliyyə hesabatlarının təsdiq edilməsi, habelə xalis mənfəət hesabına ehtiyatların yaradılması və dividendlərin ödənilməsi barədə qərarın qəbul edilməsi.
-1.2. Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə:
+1.2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə:[^4]
 1.2.1. Azərbaycan Respublikası Maliyyə Nazirliyinin təklifi əsasında kredit təşkilatının Nizamnaməsinin təsdiq edilməsi, nizamnamə kapitalının miqdarının müəyyən edilməsi;
 1.2.2. Azərbaycan Respublikası Maliyyə Nazirliyinin təklifi əsasında kredit təşkilatının nümayəndəlik və filiallarının yaradılması və ya ləğv edilməsi, tabeliyində olan hüquqi şəxs statuslu qurumların yaradılması, yenidən təşkili və ya ləğv edilməsi;
 1.2.3. bu Fərmanla müəyyən edilmiş səlahiyyətlər istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsi ilə ümumi yığıncağın səlahiyyətlərinə aid edilmiş digər məsələlərin Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırmaqla həll edilməsi.
 2. Azərbaycan Respublikasının Maliyyə Nazirliyinə tapşırılsın ki, bu Fərmanın 1.1-ci bəndində göstərilən məsələlərin həllində iştirak edərək, nizamnamə kapitalında dövlətə məxsus səhmlər olan kredit təşkilatlarının səmərəli idarə edilməsi ilə bağlı müvafiq tədbirlər görsün və bu barədə ildə bir dəfə Azərbaycan Respublikası Prezidentinə məlumat versin.
-3. Bu Fərmanın 1-ci hissəsinin müddəaları Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş kredit təşkilatlarına şamil olunmur.[^4]
+3. Bu Fərmanın 1-ci hissəsinin müddəaları Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş kredit təşkilatlarına şamil olunmur.[^5]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 avqust 2009-cu il
@@ -36,4 +36,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 1 mart 2019-cu il tarixli 572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.3-cü yarımbəndində “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilmişdir.
 [^3]: 26 fevral 2016-cı il tarixli 805 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.4-cü yarımbəndində “bağlanmasına razılıq verilməsi” sözləri “, eləcə də müstəqil auditorun rəyi ilə aidiyyəti şəxslə dəyəri kredit təşkilatının aktivlərinin beş faizini və daha çox hissəsini təşkil edən əqdin bağlanması haqqında qərar qəbul edilməsi” sözləri ilə əvəz olunmuşdur.
     22 sentyabr 2021-ci il tarixli 1448 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.4-cü yarımbəndə birinci halda “kredit təşkilatının” sözlərindən əvvəl “Azərbaycan Respublikası Mülki Məcəlləsinin tələbləri nəzərə alınmaqla,” sözləri əlavə edilmişdir.
-[^4]: 22 sentyabr 2021-ci il tarixli 1448 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3-cü hissə əlavə edilmişdir.
+[^4]: 28 dekabr 2022-ci il tarixli 1924 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndində “Əmlak Məsələləri Dövlət Komitəsinə” sözləri “İqtisadiyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
+[^5]: 22 sentyabr 2021-ci il tarixli 1448 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3-cü hissə əlavə edilmişdir.
