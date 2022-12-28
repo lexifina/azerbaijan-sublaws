@@ -1,0 +1,24 @@
+"Azərbaycan Respublikasında 1995-1998-ci illərdə dövlət mülkiyyətinin özəlləşdirilməsinin Dövlət Proqramı"na uyğun olaraq özəlləşdirməyə açıq elan edilmiş, lakin özəlləşdirilməsi başa çatmamış müəssisə və obyektlərin "Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı" çərçivəsində özəlləşdirilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+"Azərbaycan Respublikasında 1995-1998-ci illərdə dövlət mülkiyyətinin özəlləşdirilməsinin Dövlət Proqramı"na uyğun olaraq özəlləşdirməyə açıq elan edilmiş, lakin özəlləşdirilməsi başa çatmamış müəssisə və obyektlərin Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı" çərçivəsində özəlləşdirilməsini təmin etmək məqsədi ilə qərara alıram:
+1. Müəyyən edilsin ki:
+"Azərbaycan Respublikasında 1995-1998-ci illərdə dövlət mülkiyyətinin özəlləşdirilməsinin Dövlət Proqramı"na uyğun olaraq, dövlət müəssisələrinin çevrilməsi nəticəsində yaranmış səhmdar cəmiyyətlərinin səhmlərinin 15%-nin əmək kollektivinə güzəştli satışı üzrə qapalı abunə yazılışı Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı" qüvvəyə minənədək keçirilməmişdirsə, həmin səhm zərfinin satışı Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı"nın 4.2.-ci bölməsinə uyğun olaraq həyata keçirilir;
+"Azərbaycan Respublikasında 1995-1998-ci illərdə dövlət mülkiyyətinin özəlləşdirilməsinin Dövlət Proqramı"na uyğun olaraq özəlləşdirilən kiçik müəssisə və obyektlərin nizamnamə kapitalının dövlət özəlləşdirmə çekləri ilə ödənilməli olan 15%-i "Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı" qüvvəyə minənədək ödənilməmişdirsə, özəlləşdirmə çeklərinin təqdim edilməsi "Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı"nın 4.2.-ci bölməsinə uyğun olaraq həyata keçirilir.
+2. "Azərbaycan Respublikasında 1995-1998-ci illərdə dövlət mülkiyyətinin özəlləşdirilməsinin Dövlət Proqramı»na uyğun olaraq dövlət müəssisələrinin çevrilməsi nəticəsində yaranmış səhmdar cəmiyyətlərinin pullu hərraclarda satılmamış səhmlərinin satışı qaydası aşağıdakı kimi müəyyən edilsin:
+satılmamış səhmlər "Azərbaycan Respublikasında dövlət əmlakının özəlləşdirilməsinin II Dövlət Proqramı"nın 4.4.2.-ci bəndinə uyğun olaraq hərraclara və ya investisiya müsabiqələrinə yönəldilir və həmin hərraclarda müəyyən edilmiş minimum start qiyməti ilə satılmamış səhmlər ixtisaslaşdırılmış pul hərraclarına çıxarılır.[^1]
+3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Fərmanın icrası ilə bağlı tədbirlərin həyata keçirilməsini təmin etsin.[^2]
+4. Bu Fərman dərc olunduğu gündən qüvvəyə minir.
+Azərbaycan Respublikasının Prezidenti HEYDƏR ƏLİYEV
+Bakı şəhəri, 22 mart 2001-ci il № 449
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+11 oktyabr 2001-ci il tarixli 587 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 10, maddə 640)
+6 iyul 2006-cı il tarixli 426 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 7, maddə 590)
+2 iyul 2010-cu il tarixli 291 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti 4 iyul 2010-cu il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 7, maddə 610)
+28 dekabr 2022-ci il tarixli 1933 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2022-ci il, “Xalq” qəzeti, 29 dekabr 2022-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1443)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 iyul 2006-cı il tarixli 426 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bəndin ikinci abzasında “çıxarılır” sözü “və ya investisiya müsabiqələrinə yönəldilir” sözləri ilə əvəz edilmişdir.
+[^2]: 11 oktyabr 2001-ci il tarixli 587 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bəndində "Dövlət Əmlakı Nazirliyi" sözləri "İqtisadi İnkişaf Nazirliyi" sözləri ilə əvəz edilmişdir.
+    6 iyul 2006-cı il tarixli 426 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənddə “İqtisadi İnkişaf Nazirliyi” sözləri “Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi” sözləri ilə əvəz edilmişdir.
+    2 iyul 2010-cu il tarixli 291 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bəndində "Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri "Əmlak Məsələləri Dövlət Komitəsi" sözləri ilə əvəz edilmişdir.
+    28 dekabr 2022-ci il tarixli 1933 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
