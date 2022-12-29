@@ -119,3 +119,10 @@ Sıra №-si | Qurumun adı
 8. | “Azərenerji” Açıq Səhmdar Cəmiyyəti
 9. | “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyəti
 10. | Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi
+11. | Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti
+12. | Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 29 dekabr 2022-ci il, “Xalq” qəzeti, 30 dekabr 2022-ci il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1557)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə - “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 11-ci və 12-ci sətirlər əlavə edilmişdir.
