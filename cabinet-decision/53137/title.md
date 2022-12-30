@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 noyabr tarixli 500 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 17 noyabr tarixli 500 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 11, maddə 2164; 2018, № 3, maddə 586, № 9, maddə 1904, № 10, maddə 2169, № 11, maddə 2427; 2019, № 1, maddə 148, № 2, maddə 332, № 4, maddələr 747, 748, 759, № 5, maddə 939, № 7, maddələr 1314, 1323, № 8, maddə 1473, № 12, maddələr 2047, 2055, 2061; 2020, № 1, maddə 84, № 2, maddələr 185, 195, 219, № 3, maddələr 345, 375, № 4, maddə 488, № 8, maddə 1130, № 10, maddə 1267; 2021, № 1, maddə 94, № 2, maddə 201, № 3, maddə 271, № 4, maddələr 392, 422, № 9, maddə 1053, № 10, maddə 1172, № 12, maddələr 1516, 1519, 1536, 1541; 2022, № 1, maddə 83, № 3, maddələr 266, 280, № 4, maddə 396, № 5, maddə 545, № 6, maddələr 669, 681, № 8, maddə 1011, № 9, maddə 1105; Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 5 noyabr tarixli 408 nömrəli, 10 noyabr tarixli 411 nömrəli və 22 noyabr tarixli 418 nömrəli qərarları) ilə təsdiq edilmiş “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “2710 19 210 1” və “2710 19 210 9” alt yarımmövqelərinə aid sətirlər aşağıdakı redaksiyada verilsin:
+2710 19 210 1 | – – – – – – – reaktiv mühərriklər üçün TC-1 markalı yanacaq | – | 15 (31.12.2023-cü il tarixinədək – 0%)
+2710 19 210 9 | – – – – – – – digərləri | – | 15 (31.12.2023-cü il tarixinədək – 0%)
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 30 dekabr 2022-ci il
+№ 458
