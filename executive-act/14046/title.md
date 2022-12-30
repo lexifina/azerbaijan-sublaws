@@ -219,6 +219,8 @@ Xüsusi notariusların qeydiyyat vəsiqələrinin qeydiyyat kitabı / Sıra №-
 5. 30 iyun 2015-ci il tarixli 8-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı
 6. 13 fevral 2019-cu il tarixli 7-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı
 7. 30 aprel 2021-ci il tarixli 2-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104300002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 aprel 2021-ci il)
+8. 10 avqust 2022-ci il tarixli 8-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202208100008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 avqust 2022-ci il)
+9. 29 dekabr 2022-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212290010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 dekabr 2022-ci il)
 BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 fevral 2019-cu il tarixli 7-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı ilə “Notariat fəaliyyəti ilə məşğul olmaq məqsədi ilə şəhadətnamə almaq üçün imtahanın və müsahibələrin keçirilməsi Qaydası”nın adına “almaq” sözündən sonra “və xüsusi notariusun köməkçisi təyin olunmaq” sözləri əlavə edilmişdir.
