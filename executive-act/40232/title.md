@@ -20,7 +20,7 @@ T Ə L İ M A T
 1.3. Xüsusi vasitələrin tətbiq olunmasının hüquqi əsaslarını Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsi və “Həbs yerlərində saxlanılan şəxslərin hüquq və azadlıqlarının təmin edilməsi haqqında” Qanunu təşkil edir.
 1.4. Xüsusi vasitələr tətbiq edilərkən aşağıdakı şərtlərə riayət edilməlidir:
 1.4.1. insana qarşı xüsusi vasitələr yalnız son zərurət və ya zəruri müdafiə vəziyyətində, bütün digər təsir imkanlarından istifadə lazımi nəticə vermədikdə, hüquq pozuntusunun ağırlıq dərəcəsindən və ya onu törədənin şəxsiyyətindən asılı olaraq tətbiq edilməlidir;
-1.4.2. qrup halında və ya odlu silah işlətməklə basqın etmə, o cümlədən silahlı müqavimət göstərmə halları istisna olmaqla, xüsusi vasitələr qadınlara, azyaşlılara, yanında azyaşlı uşaqlar olanlara, əlilliyi, yaxud digər fiziki və ya psixi qüsurları aşkar bilinən şəxslərə qarşı, habelə insanların toplaşdığı və ya kənar şəxslərin zərər çəkə biləcəyi yerlərdə tətbiq edilməməlidir;
+1.4.2. qrup halında və ya odlu silah işlətməklə basqın etmə, o cümlədən silahlı müqavimət göstərmə halları istisna olmaqla, xüsusi vasitələr qadınlara, azyaşlılara, yanında azyaşlı uşaqlar olanlara, əlilliyi, yaxud digər fiziki və ya psixi pozuntuları aşkar bilinən şəxslərə qarşı, habelə insanların toplaşdığı və ya kənar şəxslərin zərər çəkə biləcəyi yerlərdə tətbiq edilməməlidir;[^1]
 1.4.3. xüsusi vasitələr yalnız real təhlükənin qarşısı alınarkən tətbiq edilə bilər;
 1.4.4. xüsusi vasitələrin tətbiqi yaranmış təhlükəyə mütənasib olmalıdır;
 1.4.5. hüquq pozuntusunun xarakterindən və təhlükəlilik dərəcəsindən, eləcə də göstərilən müqavimətin gücündən asılı olaraq, vurulan zərərin minimal olmasına cəhd edilməlidir;
@@ -69,7 +69,7 @@ T Ə L İ M A T
 4.6. Uzaq məsafədən və ya böyük qrup şəklində olan şəxslərə müraciət səs gücləndirici qurğular vasitəsi ilə edilir. Bütün hallarda xəbərdarlıq iki dəfədən az olmayaraq təkrarlanmalı və xəbərdarlığa cavab reaksiyası verilməsi üçün kifayət qədər vaxt verilməlidir.
 4.7. Hüquqazidd hərəkətlərə yol verən şəxslər tərəfindən açıq şəkildə hücum edildikdə xüsusi vasitələr xəbərdarlıq edilmədən tətbiq oluna bilər.
 4.8. Xüsusi vasitələrin tətbiq edilməsi aşağıdakı hallarda qadağandır:
-4.8.1. Hamilə və azyaşlı uşağı olan qadınlara, yetkinlik yaşına çatmayanlara və əlilliyi (şikəstliyi) aşkar görünən şəxslərə - vətəndaşların, əməkdaşların həyat və sağlamlığına onlar tərəfindən hücum və təhlükə yaradan hərəkətlər istisna olmaqla;
+4.8.1. Hamilə və azyaşlı uşağı olan qadınlara, yetkinlik yaşına çatmayanlara və əlilliyi (şikəstliyi) aşkar görünən şəxslərə - vətəndaşların, əməkdaşların həyat və sağlamlığına onlar tərəfindən hücum və təhlükə yaradan hərəkətlər istisna olmaqla;[^2]
 4.8.2. Tez alışan və ya partlayıcı maddələrin hazırlanması, saxlanılması, yaxud istehsalı ilə bağlı olan binalarda.
 4.9. Əl qandalı tətbiq edildikdə hər iki saatdan bir kilidlərin fiksasiya vəziyyəti yoxlanılmalıdır.
 4.10. Əl qandalları onların tətbiq edilməsinə göstəriş vermiş şəxsin və ya yuxarı rəisin göstərişi ilə çıxarılır.
@@ -136,3 +136,9 @@ Sıra № | Xüsusi vasitə tətbiq edilmiş şəxsin soyadı, adı, atasının 
  |  |  | Qurtarıb ___________________________
  |  |  | əlavənin davamı
 Sıra № | Xüsusi vasitənin adı | Qeydiyyatda olan xüsusi vasitələrin sayı | Xüsusi vasitəni verən şəxsin vəzifəsi S.A.A | Xüsusi vasitəni qəbul etmiş şəxsin vəzifəsi S.A.A. | Xüsusi vasitənin sayı, qəbul etmiş şəxsin imzası | Xüsusi vasitənin verilməsi tarixi | Qaytarılan xüsusi vasitəni qəbul edən şəxsin imzası | Qeyd
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 dekabr 2022-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212290010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 dekabr 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2022-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212290010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 dekabr 2022-ci il) ilə “Azərbaycan Respublikasının penitensiar sistemində təhlükəsizlik tədbirləri və onların tətbiq edilmə qaydaları haqqında Təlimat”ın 1.4.2-ci yarımbənddə “qüsurları” sözü “pozuntuları” sözü ilə əvəz edilmişdir.
+[^2]: 29 dekabr 2022-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212290010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 dekabr 2022-ci il) ilə “Azərbaycan Respublikasının penitensiar sistemində təhlükəsizlik tədbirləri və onların tətbiq edilmə qaydaları haqqında Təlimat”ın 4.8.1-ci yarımbənddən “(şikəstliyi)” sözü çıxarılmışdır.

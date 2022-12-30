@@ -800,12 +800,12 @@ ________________________________________________________________________________
 __________________________________________________________________________________
 __________________________________________________________________________________
 Əlamətlər
-Fiziki qüsurlar:_____________________________________________________________________
-(şikəstlik, zədə, xal,
+Fiziki pozuntular: [^7]_____________________________________________________________________
+(əlillik, zədə, xal,
 __________________________________________________________________________________
 ləkə, yara yeri, çapıqlar, sifət quruluşunda qeyri-simmetrikliklər,
 __________________________________________________________________________________
-tənginəfəslik, kəkələmək və s.)
+tənginəfəslik, qeyri-iradi pozuntusuna malik olmaq və s.)
 __________________________________________________________________________________
 __________________________________________________________________________________
 Kartanı tərtib etdi __________________________________________
@@ -813,7 +813,7 @@ Kartanı tərtib etdi __________________________________________
 Formulanı hesabladı, kartanın düzgün tərtib edilməsini yoxladı __________________________
 __________________________________________________________________________________
 (vəzifəsi, imzası və tarix)
-(Ölçüsü 205 x 290 mm )
+(Ölçüsü 205 x 290 mm)
  | Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2015-ci il 30 iyun tarixli 7-N nömrəli Qərarı ilə təsdiq edilmişdir.
  | Təlimata əlavə 20
 Qüsurlu şəxsi işlərin qeydiyyatı J U R N A L İ
@@ -1078,3 +1078,4 @@ Azərbaycan Respublikasının Cinayət Məcəlləsindən Ç I X A R I Ş
 [^4]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”ın 11.38-ci bəndinə “cəza çəkməkdən azad edilmiş,” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilmiş,” sözləri əlavə edilmişdir.
 [^5]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”a əlavə 1 – Həbs edilmiş şəxslərin və məhkumların şəxsi işlərinin formasının 1-ci qoşma I hissənin ikinci abzasına “xəstəliyə görə cəza çəkməkdən azad edilməsinə” sözlərindən sonra “, zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad edilməsinə)” sözləri əlavə edilmişdir.
 [^6]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”a əlavə 1 – Həbs edilmiş şəxslərin və məhkumların şəxsi işlərinin formasının 2-ci qoşma II hissənin ikinci abzasına “təqdimatının surəti;” sözlərindən sonra “zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı cəza çəkməkdən azad etmə barədə cəzaçəkmə müəssisəsinin təqdimatının surəti;” sözləri əlavə edilmişdir.
+[^7]: 29 dekabr 2022-ci il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212290010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 dekabr 2022-ci il) ilə “Penitensiar müəssisələrdə həbs edilmiş şəxslərin və məhkumların qeydiyyatı işinin təşkilinə dair Təlimat”a 19 nömrəli əlavədə “qüsurlar” sözü “pozuntular” sözü ilə, “şikəstlik” sözü “əlillik” sözü ilə, “kəkələmək” sözü “qeyri-iradi pozuntusuna malik olmaq” sözləri ilə əvəz edilmişdir.
