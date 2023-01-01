@@ -6,16 +6,21 @@ qüvvədə olan qanunvericilik aktlarının “Prokurorluq orqanlarında xidmət
 Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikası Prezidentinə məlumat versin;
 öz səlahiyyətləri daxilində “Prokurorluq orqanlarında xidmət keçmə haqqında” Azərbaycan Respublikası Qanunundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
-“Prokurorluq orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun 20.1-ci maddəsinin ikinci hissəsində və 20.2-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
-həmin Qanunun 20.1-ci maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini yerli icra hakimiyyəti orqanları həyata keçirirlər.[^1]
+“Prokurorluq orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun 21.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+həmin Qanunun 21.1-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Baş prokuroruna münasibətdə Azərbaycan Respublikasının Prezidenti, digər prokurorluq işçilərinə münasibətdə isə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;[^1]
+həmin Qanunun 20.1-ci maddəsinin ikinci hissəsində və 20.2-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^2]
+həmin Qanunun 20.1-ci maddəsinin birinci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini yerli icra hakimiyyəti orqanları həyata keçirirlər.[^3]
 3. Bu Fərman imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Prezidenti HEYDƏR ƏLİYEV
 Bakı şəhəri, 18 iyul 2001-ci il
 № 534
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 noyabr 2009-cu il tarixli 184 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 19 noyabr 2009-cu il, № 259, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 11, maddə 887)
+2. 8 dekabr 2022-ci il tarixli 1898 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 dekabr 2022-ci il, “Azərbaycan” qəzeti, 9 dekabr 2022-ci il, № 269, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1408)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 noyabr 2009-cu il tarixli 184 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Prokurorluq orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Fərmanının 2-ci bəndi yeni redaksiyada verilmişdir.
+[^1]: 8 dekabr 2022-ci il tarixli 1898 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin ikinci və üçüncü abzasları müvafiq olaraq dördüncü və beşinci abzaslar hesab olunmuşdur və yeni məzmunda ikinci və üçüncü abzaslar əlavə edilmişdir.
+[^2]: 8 dekabr 2022-ci il tarixli 1898 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin ikinci abzasında “Prokurorluq orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun” sözləri “həmin Qanunun” sözləri ilə əvəz edilmişdir.
+[^3]: 18 noyabr 2009-cu il tarixli 184 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Prokurorluq orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Fərmanının 2-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2. Müəyyən edilsin ki, "Prokurorluq orqanlarında xidmət keçmə haqqında" Azərbaycan Respublikası Qanununun 20.1-ci maddəsində "müvafiq icra hakimiyyəti orqanları" dedikdə Azərbaycan Respublikasının yerli icra hakimiyyəti orqanları başa düşülür.
