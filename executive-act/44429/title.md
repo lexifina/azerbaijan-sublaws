@@ -44,7 +44,7 @@ TƏLİMAT
 221100 | Dəftərxana və təsərrüfat xərcləri
 221200 | Mətbəə məhsulları üzrə xərclər
 221500 | Yumşaq inventar, yataq ləvazimatları və xüsusi geyimlərin alınması
-221600 | Ərzaq məhsullarının alınması və təminatı
+221600 | Qida məhsullarının alınması və təminatı[^1]
 221900 | Digər malların alınması
 222110 | Tikili və avadanlıqların cari təmir xərcləri
 222120 | Nəqliyyat vasitələrinin cari təmir xərcləri
@@ -248,3 +248,8 @@ Qeydlər:
 3. 3-cü sütunda növbəti ilin xərclərinin sifarişi qeyd edilir.
 4. 4-cü sütunda növbəti ilin xərclərinin sifarişi ilə cari ilin təsdiq olunmuş məbləğinin fərqi qeyd edilir.
 5. 5-ci sütunda sonrakı üç ilin proqnoz məbləğləri qeyd edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 dekabr 2022-ci il tarixli Q-22 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212200022, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2022-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 dekabr 2022-ci il tarixli Q-22 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212200022, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2022-ci il) ilə “Büdcə təşkilatlarının ortamüddətli dövr üçün baza proqnozlarının və yeni siyasət təşəbbüsləri üzrə sifarişlərinin hazırlanmasına dair Təlimat”ın 3.5-ci bəndindəki cədvəlin dördüncü sətrində “Ərzaq” sözü “Qida” sözü ilə əvəz edilmişdir.

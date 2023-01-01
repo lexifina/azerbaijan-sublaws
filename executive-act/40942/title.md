@@ -48,7 +48,7 @@ Mətbəə məhsulları üzrə xərclər | 221200
 Yanacaq və sürtkü materiallarının alınması | 221300
 Dərman, sarğı ləvazimatlarının və materiallarının alınması | 221400
 Yumşaq inventar, yataq ləvazimatları və xüsusi geyimlərin alınması | 221500
-Ərzaq məhsullarının alınması və təminatı | 221600
+Qida məhsullarının alınması və təminatı | 221600
 Digər malların alınması | 221900
 İş və xidmətlərin alınması | 222000
 Cari təmir | 222100
@@ -393,7 +393,7 @@ Mətbəə məhsulları üzrə xərclər | 221200
 Yanacaq və sürtkü materiallarının alınması | 221300
 Dərman, sarğı ləvazimatlarının və materiallarının alınması | 221400
 Yumşaq inventar, yataq ləvazimatları və xüsusi geyimlərin alınması | 221500
-Ərzaq məhsullarının alınması və təminatı | 221600
+Qida məhsullarının alınması və təminatı | 221600
 Digər malların alınması | 221900
 İş və xidmətlərin alınması | 222000
 Cari təmir | 222100
@@ -738,7 +738,7 @@ Mətbəə məhsulları üzrə xərclər | 221200
 Yanacaq və sürtkü materiallarının alınması | 221300
 Dərman, sarğı ləvazimatlarının və materiallarının alınması | 221400
 Yumşaq inventar, yataq ləvazimatları və xüsusi geyimlərin alınması | 221500
-Ərzaq məhsullarının alınması və təminatı | 221600
+Qida məhsullarının alınması və təminatı | 221600
 Digər malların alınması | 221900
 İş və xidmətlərin alınması | 222000
 Cari təmir | 222100
@@ -1064,7 +1064,7 @@ Mətbəə məhsulları üzrə xərclər | 221200
 Yanacaq və sürtkü materiallarının alınması | 221300
 Dərman, sarğı ləvazimatlarının və materiallarının alınması | 221400
 Yumşaq inventar, yataq ləvazimatları və xüsusi geyimlərin alınması | 221500
-Ərzaq məhsullarının alınması və təminatı | 221600
+Qida məhsullarının alınması və təminatı[^9] | 221600
 Digər malların alınması | 221900
 İş və xidmətlərin alınması | 222000
 Cari təmir | 222100
@@ -1381,6 +1381,7 @@ M.Y.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 may 2021-ci il tarixli Q-10 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202105050010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 may 2021-ci il)
 2. 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il)
+3. 20 dekabr 2022-ci il tarixli Q-22 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212200022, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2022-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə qərarın adından və 1-ci hissəsindən “aylıq,” sözü çıxarılmışdır.
@@ -2525,3 +2526,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Qeyd: hesabat hər hesabat dövrü üzrə ilin əvvəlindən artan yekunla təqdim edilir Rəhbər Baş mühasib Tarix: "__"________________20___il M.Y.
 [^7]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 1-3 nömrəli əlavələrin “272330” xərclərin iqtisadi təsnifat kodu üzrə göstəricinin adında hər dörd halda “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
 [^8]: 27 may 2022-ci il tarixli Q-11 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202205270011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 iyun 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə aylıq, rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 1-3 nömrəli əlavələrin “272520” xərclərin iqtisadi təsnifat kodu üzrə göstəricinin adında hər dörd halda “Milli Qəhrəman” sözləri “Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” adını və “Azərbaycanın Milli Qəhrəmanı” sözləri ilə əvəz edilmişdir.
+[^9]: 20 dekabr 2022-ci il tarixli Q-22 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212200022, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2022-ci il) ilə “Büdcə təşkilatları və dövlət büdcəsindən maliyyə yardımı alan təşkilatlar üçün həmin vəsaitlərdən istifadə barədə rüblük və ilin əvvəlindən artan yekunla funksional, iqtisadi və inzibati təsnifatlar üzrə hesabat formaları və onların təqdim edilmə Qaydası”nın 1-3 nömrəli əlavələrində “221600” xərclərin iqtisadi təsnifat kodu üzrə göstəricinin adında hər dörd halda “Ərzaq” sözü “Qida” sözü ilə əvəz edilmişdir.
