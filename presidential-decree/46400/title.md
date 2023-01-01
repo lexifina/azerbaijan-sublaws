@@ -36,7 +36,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1.5. həmin Qanunun 20-ci maddəsinin birinci hissəsində (birinci halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;
 1.6. həmin Qanunun 6-cı maddəsinin birinci, ikinci hissələrində, üçüncü hissəsinin birinci cümləsində, 7.2-ci maddəsində, 8-ci maddəsinin birinci hissəsində, 11-ci maddəsinin ikinci hissəsinin birinci cümləsində, 16-cı maddəsinin üçüncü hissəsində və 21-ci maddəsinin onuncu abzasında nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi həyata keçirir;
 1.7. həmin Qanunun 5-ci maddəsinin ikinci və üçüncü hissələrində və 8-ci maddəsinin beşinci hissəsinin birinci cümləsində (ikinci və üçüncü hallarda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi nəzərdə tutulur;
-1.8. həmin Qanunun 8-ci maddəsinin beşinci hissəsinin birinci cümləsində “qida təhlükəsizliyi sahəsində fəaliyyət göstərən “orqan (qurum)” dedikdə Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi nəzərdə tutulur.”.
+1.8. həmin Qanunun 8-ci maddəsinin beşinci hissəsinin birinci cümləsində “qida təhlükəsizliyi sahəsində fəaliyyət göstərən “orqan (qurum)” dedikdə Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi nəzərdə tutulur.”.[^1]
 6. “Taxıl haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 15 iyul tarixli 370 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2008-ci il 22 aprel tarixli 745 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 4, maddə 259) 1-ci hissəsi ləğv edilsin.
 7. “Yeyinti məhsulları haqqında” Azərbaycan Respublikasının qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2008-ci il 30 dekabr tarixli 756-IIIQD nömrəli qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 49 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 2, maddə 62) 2-ci hissəsi ləğv edilsin.
 8. Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 11, maddə 2020; 2018, № 5, maddə 896; 2020, № 4, maddə 405; Azərbaycan Respublikası Prezidentinin 2020-ci il 24 sentyabr tarixli 1162 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”nin 3.0.33-21-ci yarımbəndindən “texniki reqlamentlərdə və” sözləri çıxarılsın.
@@ -44,3 +44,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 dekabr 2020-ci il
 №1198
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+24 iyun 2022-ci il tarixli 1723 nömrəli Azərbaycan Respublikası Prezidentinin Fərman (“Azərbaycan” qəzeti, 30 iyun 2022-ci il, № 136, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 607)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyun 2022-ci il tarixli 1723 nömrəli Azərbaycan Respublikası Prezidentinin Fərman ilə 5-ci hissə ləğv edilmişdir.
