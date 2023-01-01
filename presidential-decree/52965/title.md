@@ -6,8 +6,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.1. investisiya təşviqi sənədi aşağıdakı layihələri təqdim edən hüquqi şəxslərə və fərdi sahibkarlara 2023-cü il yanvarın 1-dən 3 il ərzində verilir:
 2.1.1. sənaye məhəllələrində və aqroparklarda həyata keçiriləcək layihələr;
 2.1.2. turizm və rekreasiya zonalarında həyata keçiriləcək layihələr;
-2.1.3. Bakı, Sumqayıt, Gəncə şəhərləri, Abşeron rayonu və işğaldan azad edilmiş ərazilər istisna olmaqla, digər şəhər və rayonlarda həyata keçiriləcək layihələr;
-2.1.4. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi istiqamətlər üzrə həyata keçiriləcək strateji investisiya layihələri;
+2.1.3. Bakı, Sumqayıt, Gəncə şəhərləri, Abşeron rayonu və işğaldan azad edilmiş ərazilər istisna olmaqla, digər şəhər və rayonlarda həyata keçiriləcək layihələr.[^1]
+2.1.4. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi istiqamətlər üzrə həyata keçiriləcək strateji investisiya layihələri; [^2]
+2.1-1. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi istiqamətlər üzrə həyata keçirilən strateji investisiya layihələrini təqdim edən hüquqi şəxslərə və fərdi sahibkarlara investisiya təşviqi sənədi 2023-cü il yanvarın 1-dən 6 il ərzində verilir.[^3]
 2.2. paylarının (səhmlərinin) 30 (otuz) faizi və daha artıq hissəsi birbaşa və ya dolayısı ilə dövlətə məxsus olan hüquqi şəxslərə və dövlətin yaratdığı publik hüquqi şəxslərə bu Fərmanın 2.1.1–2.1.3-cü yarımbəndlərində qeyd olunan layihələr üzrə investisiya təşviqi sənədi verilmir.
 3. Azərbaycan Respublikasının Nazirlər Kabineti:
 3.1. investisiya təşviqi sənədini almış hüquqi şəxslərə və fərdi sahibkarlara texnikanın, texnoloji avadanlıq və qurğuların idxalı üçün təsdiqedici sənədin verilməsi nəzərdə tutulan mal mövqelərinin siyahısını üç ay müddətində təsdiq etsin;
@@ -77,3 +78,10 @@ sənaye məhəllələri | aqroparklar | turizm və rekreasiya zonaları | müvaf
 Qeydlər:
 1. Sənaye məhəllələri, aqroparklar, turizm və rekreasiya zonaları müvafiq ərazilərdə yaradıldıqda investisiya layihəsinin həcmi ilə bağlı minimal məbləğ müvafiq olaraq sənaye məhəllələri, aqroparklar, turizm və rekreasiya zonalarına münasibətdə tətbiq edilən minimal məbləğ qədər hesablanır.
 2. İki və daha artıq iqtisadi fəaliyyət bir layihə çərçivəsində həyata keçirildikdə müvafiq iqtisadi fəaliyyət sahələri üzrə investisiya layihəsinin həcmi ilə bağlı minimal məbləğlər cəmlənir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 fevral 2026-cı tarixli 595 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 fevral 2026-cı il, “Xalq” qəzeti, 7 fevral 2026-cı il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 114)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 fevral 2026-cı tarixli 595 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1.3-cü yarımbəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir.
+[^2]: 6 fevral 2026-cı tarixli 595 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1.4-cü yarımbənd ləğv edilmişdir.
+[^3]: 6 fevral 2026-cı tarixli 595 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.1-1-ci bənd əlavə edilmişdir.
