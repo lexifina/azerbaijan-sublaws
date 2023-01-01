@@ -1,0 +1,13 @@
+“Sosial müavinətlər haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 9 dekabr tarixli 683-VIQD nömrəli Qanununun tətbiqi, Azərbaycan Respublikası Prezidentinin “Sosial müavinətlərin məbləğinin artırılması haqqında” 2013-cü il 29 avqust tarixli 973 nömrəli və “Dayanıqlı və Operativ Sosial Təminat Agentliyinin fəaliyyətinin təmin edilməsi haqqında” 2018-ci il 10 dekabr tarixli 387 nömrəli fərmanlarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Sosial müavinətlər haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 9 dekabr tarixli 683-VIQD nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
+“Sosial müavinətlərin məbləğinin artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 29 avqust tarixli 973 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 8, maddə 916; 2014, № 3, maddə 251; 2016, № 1, maddə 69; 2018, № 7 (I kitab), maddə 1454; 2019, № 4, maddə 640; 2020, № 11, maddə 1361; 2021, № 8, maddə 922, № 12, maddə 1361) 1.2.3-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda 1.2.4-cü yarımbənd əlavə edilsin:
+“1.2.4. Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində işləyən mütəxəssisə ilkin maddi-məişət şəraitinin dəstəklənməsi üçün müavinət – 600 manat.”.
+2. Azərbaycan Respublikası Prezidentinin 2018-ci il 10 dekabr tarixli 387 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 12 (I kitab), maddə 2544; 2019, № 7, maddələr 1213, 1233, № 12, maddə 1935; 2020, № 8, maddə 1039; 2021, № 5, maddə 435, № 6 (I kitab), maddələr 579, 583, № 8, maddə 922, № 9, maddələr 983, 987, № 11, maddə 1212, № 12, maddə 1403) ilə təsdiq edilmiş “DOST” mərkəzlərində göstərilən xidmətlərin siyahısı”nın 5.2.1-ci yarımbəndinə aşağıdakı məzmunda 5-ci abzas əlavə edilsin:
+“5. Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində işləyən mütəxəssisə ilkin maddi-məişət şəraitinin dəstəklənməsi üçün”.
+3. Azərbaycan Respublikasının Nazirlər Kabineti “Sosial müavinətlər haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 9 dekabr tarixli 683-VIQD nömrəli Qanunundan irəli gələn məsələləri həll etsin.
+4. Bu Fərman 2023-cü il yanvarın 1-dən 2028-ci il yanvarın 1-dək qüvvədədir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 28 dekabr 2022-ci il
+№ 1938
