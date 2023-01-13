@@ -1,0 +1,10 @@
+Ümumi səbəblərdən orqanizmin funksiyalarının 81–100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə (gözdən əlilliyi olan şəxslər istisna olmaqla) verilən Azərbaycan Respublikası Prezidentinin təqaüdünün məbləğinin artırılması və “Ümumi səbəblərdən orqanizmin funksiyalarının 81–100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə (gözdən əlilliyi olan şəxslər istisna olmaqla) Azərbaycan Respublikası Prezidentinin təqaüdü”nün təsis edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 17 mart tarixli 128 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Əhalinin sosial rifahının yaxşılaşdırılması sahəsində əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 5 yanvar tarixli 3708 nömrəli Sərəncamının 2.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə qərara alıram:
+1. Ümumi səbəblərdən orqanizmin funksiyalarının 81–100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə (gözdən əlilliyi olan şəxslər istisna olmaqla) verilən Azərbaycan Respublikası Prezidentinin təqaüdünün aylıq məbləği 2023-cü il yanvarın 1-dən 200 (iki yüz) manat müəyyən edilsin.
+2. “Ümumi səbəblərdən orqanizmin funksiyalarının 81–100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə (gözdən əlilliyi olan şəxslər istisna olmaqla) Azərbaycan Respublikası Prezidentinin təqaüdü”nün təsis edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 17 mart tarixli 128 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 3, maddə 249; 2016, № 1, maddə 70; 2018, № 4, maddə 669; 2019, № 4, maddə 642; 2020, № 8, maddə 1039, № 12 (I kitab), maddə 1490; 2021, № 8, maddə 919) 1-ci hissəsində “130” rəqəmləri “200 (iki yüz)” sözləri ilə əvəz edilsin.
+3. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 13 yanvar 2023-cü il
+№ 1974
