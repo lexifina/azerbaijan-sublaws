@@ -1,4 +1,4 @@
-Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında
+Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin əməkhaqlarının artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 17 dekabr tarixli 3052 nömrəli Sərəncamının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşlarının sxemi bu Qərarın 1-18 nömrəli əlavələrinə uyğun olaraq təsdiq edilsin.
@@ -117,7 +117,7 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 5. | Böyük məsləhətçi | 690
 6. | Aparıcı məsləhətçi - mühasib | 606
 7. | Məsləhətçi | 462
-Azərbaycan respublikası Nazirlər Kabinetinin 2022-ci il 14 aprel tarixli 153 nömrəli Qərarı ilə təsdiq edilmişdir. 8-1 nömrəli əlavə[^1]
+Azərbaycan respublikası Nazirlər Kabinetinin 2022-ci il 14 aprel tarixli 153 nömrəli Qərarı ilə təsdiq edilmişdir. 8-1 nömrəli əlavə[^2]
 Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası İşçi qrupunun işçilərinin aylıq vəzifə maaşlarının
 CƏDVƏLİ
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
@@ -285,5 +285,10 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 9. | Xəzinədar, katibə, kompüter operatoru | 354
 10. | Gözətçi, xidməti otaqları yığışdıran və fəhlə kateqoriyasına aid edilən digər xidmətedici heyət | 325
 Qeyd. *Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 aprel 2022-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 16 aprel 2022-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 400)
+2. 16 yanvar 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 yanvar 2023-cü il, № 11, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 132)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 14 aprel 2022-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8-1 nömrəli əlavə - “Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası İşçi qrupunun işçilərinin aylıq vəzifə maaşlarının cədvəli” təsdiq edilmişdir.
+[^1]: 16 yanvar 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv edilmişdir (3-cü hissə istisna olmaqla).
+[^2]: 14 aprel 2022-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8-1 nömrəli əlavə - “Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası İşçi qrupunun işçilərinin aylıq vəzifə maaşlarının cədvəli” təsdiq edilmişdir.
