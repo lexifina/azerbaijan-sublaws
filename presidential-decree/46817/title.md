@@ -135,7 +135,7 @@ NİZAMNAMƏSİ
 4.11.5. İdarə Heyətinin qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.12. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Agentliyin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
-5.1. Agentliyin ilkin nizamnamə fondu 100 000 (yüz min) manatdır.
+5.1. Agentliyin nizamnamə fondu 2 209 512,9 (iki milyon iki yüz doqquz min beş yüz on iki manat doxsan qəpik) manatdır. [^3]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir, balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
@@ -152,8 +152,10 @@ NİZAMNAMƏSİ
 8. Agentliyin yenidən təşkili və ləğvi
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 22 dekabr 2022-ci il, “Xalq” qəzeti, 23 dekabr 2022-ci il, № 281)
+1. 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 dekabr 2022-ci il, “Xalq” qəzeti, 23 dekabr 2022-ci il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1424)
+2. 21 yanvar 2023-cü il tarixli 1988 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 yanvar 2023-cü il, “Xalq” qəzeti, 22 yanvar 2023-cü il, № 14, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 76)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Minatəmizləmə Agentliyinin Nizamnaməsi”ndə 4.3-cü bəndin ikinci cümləsində “3 (üç)” sözləri “4 (dörd)” sözləri ilə, “və onun” sözləri “, onun birinci müavinindən və” sözləri ilə əvəz edilmişdir.
 [^2]: 21 dekabr 2022-ci il tarixli 1914 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Minatəmizləmə Agentliyinin Nizamnaməsi”ndə 4.4-cü bəndə “icrasını” sözündən sonra “birinci müavini, birinci müavini müvəqqəti olmadıqda isə” sözləri əlavə edilmişdir.
+[^3]: 21 yanvar 2023-cü il tarixli 1988 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Minatəmizləmə Agentliyinin Nizamnaməsi”nin 5.1-ci bəndində “ilkin nizamnamə fondu 100 000 (yüz min)” sözləri “nizamnamə fondu 2 209 512,9 (iki milyon iki yüz doqquz min beş yüz on iki manat doxsan qəpik)” sözləri ilə əvəz edilmişdir.
