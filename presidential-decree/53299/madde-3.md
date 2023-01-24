@@ -1,0 +1,2 @@
+Maddə 3
+Təmənnasız maddi-texniki yardımın həcmi və göstərilmə qaydası və göstərilən yardımın istifadəsinə nəzarət mexanizmi Rospotrebnadzor və ya Rospotrebnadzorun tabeliyində olan səlahiyyət verilmiş müəssisə ilə Azərbaycan Respublikasının Səhiyyə Nazirliyi və ya Azərbaycan Respublikası Səhiyyə Nazirliyinin tabeliyində olan səlahiyyət verilmiş müəssisə arasında ayrıca bağlanılan müqavilə əsasında müəyyən edilir.
