@@ -1,0 +1,6 @@
+Maddə 4
+1. Bu Sazişə əsasən əldə edilən məlumat yalnız bu Sazişdə göstərilən məqsədlər üçün istifadə olunur.
+2. Bu Sazişə əsasən əldə edilən məlumat konfidensial xarakter daşıyır. Bu Sazişə əsasən məlumat alan Tərəf dövlətin səlahiyyətli orqanı öz dövlətinin konfidensial məlumatlarının mühafizəsi haqqında qanunvericiliyinə uyğun olaraq həmin məlumatın lazımi mühafizəsini təmin edir.
+3. Bu Sazişə əsasən əldə edilmiş məlumat yalnız belə məlumatı təqdim edən Tərəf dövlətin səlahiyyətli orqanının yazılı razılığı olduğu təqdirdə ötürülə və ya digər məqsədlər üçün istifadə edilə bilər.
+4. Tərəf dövlətlərin səlahiyyətli orqanları bu Sazişə əsasən əldə edilən məlumatları cinayət yolu ilə əldə edilmiş gəlirlərin leqallaşdırılması (yuyulması) və terrorçuluğun maliyyələşdirilməsi və bununla əlaqəli cinayət fəaliyyəti ilə bağlı işlər üzrə sübut qismində (məhkəməyə qədər, məhkəmə və inzibati icraatda) istifadə edə bilərlər. Belə məlumatların cinayət və inzibati məhkəmə icraatında sübut qismində istifadə edilməsinin mümkünlüyü və sübutedici qüvvəsi həmin məlumatlardan istifadə edən Tərəf dövlətin qanunvericiliyinə uyğun olaraq müəyyən edilir.
+5. Bu Sazişin icrası ilə bağlı əldə edilmiş məlumatların konfidensiallığının təmin edilməsinə dair bu Sazişin müddəaları onun ləğv edilməsindən sonra da hüquqi qüvvəsini saxlayır.
