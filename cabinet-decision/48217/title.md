@@ -31,6 +31,7 @@ Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələ
 17. Lənkəran Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Lənkəran şəhəri).
 17-1. Füzuli Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Füzuli rayonu, Mirzəcamallı kəndi). [^3]
 17-2. Zaqatala Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Zaqatala rayonu, Muxax kəndi).
+17-3. Zəngilan Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Zəngilan şəhəri).[^4]
 18. Hacı Zeynalabdin Tağıyev Aerodromunda dövlət sərhədindən buraxılış məntəqəsi (Sumqayıt şəhəri, Hacı Zeynalabdin Tağıyev qəsəbəsi).
 Naxçıvan Muxtar Respublikası üzrə
 1. Sədərək dövlət sərhədindən buraxılış məntəqəsi - Sədərək rayonu (Sədərək kəndi), Azərbaycan Respublikası ilə Türkiyə Respublikası arasında.
@@ -41,7 +42,7 @@ Naxçıvan Muxtar Respublikası üzrə
 6. Naxçıvan dəmiryol dövlət sərhədindən buraxılış məntəqəsi - (Naxçıvan şəhəri).
 Liman məntəqələri üzrə
 1. Bakı Beynəlxalq Dəniz Ticarət Limanında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Qaradağ rayonu, Ələt qəsəbəsi).
-2. Azpetrol Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Xətai rayonu, 8 Noyabr prospekti). [^4]
+2. Azpetrol Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Xətai rayonu, 8 Noyabr prospekti). [^5]
 3. Heydər Əliyev adına Dərin Dəniz Özülləri Zavodunda dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Qaradağ rayonu, Sahil qəsəbəsi).
 4. Səngəçal Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Qaradağ rayonu, Səngəçal qəsəbəsi).
 5. Dübəndi Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Xəzər rayonu, Dübəndi kəndi).
@@ -111,7 +112,7 @@ QAYDALARI
 7.2.1. ziyan dəymiş şəxslərin, malların və nəqliyyat vasitələrinin mühafizəsinin təşkil edilməsi;
 7.2.2. hadisə yerinə gələn xilasedici, yanğınsöndürən və digər xüsusi texnika və şəxslərin maneəsiz DSBM-ə daxil olmaları üçün şərait yaradılması.
 7.3. Müharibə, təbii fəlakətlər və digər fövqəladə hallar, habelə epidemiyalar, epizootiyalar zamanı sərhəd mühafizə və gömrük orqanlarının fəaliyyəti Azərbaycan Respublikasının bu sahədə qüvvədə olan qanunvericiliyi ilə tənzimlənir.
-7.4. Xəstə və ya əlilliyi olan şəxslərin, hamilə qadınların, ölmüş şəxslərin tabutdakı meyitlərinin və ya urnadakı küllərinin dövlət sərhədindən keçirilməsi sərhəd mühafizə və gömrük orqanları tərəfindən qarşılıqlı surətdə əlaqələndirilməklə, növbədənkənar qaydada təmin edilir. [^5]
+7.4. Xəstə və ya əlilliyi olan şəxslərin, hamilə qadınların, ölmüş şəxslərin tabutdakı meyitlərinin və ya urnadakı küllərinin dövlət sərhədindən keçirilməsi sərhəd mühafizə və gömrük orqanları tərəfindən qarşılıqlı surətdə əlaqələndirilməklə, növbədənkənar qaydada təmin edilir. [^6]
 8. Yekun müddəalar
 8.1. DSBM-ə daxil olan şəxslərin, avtobusların, malların, minik və yük nəqliyyat vasitələrinin keçidinin təmin edilməsi, habelə onlar üzərində sərhəd və gömrük nəzarətinin həyata keçirilməsi məqsədilə müvafiq olaraq sərhəd mühafizə və gömrük orqanları tərəfindən xüsusi yerlər müəyyən edilir və həmin yerlər onların təsvirini əks etdirən məlumat lövhələri ilə işarələnir.
 8.2. DSBM-də infrastrukturun yenilənməsi, avadanlıqların, həmçinin şəxslərin, avtobusların, minik və yük nəqliyyat vasitələrinin və malların keçid qaydalarını əks etdirən məlumat lövhələrinin və digər istiqamətverici işarələrin yerinin müəyyən edilməsi və ya quraşdırılması sərhəd mühafizə və gömrük orqanları arasında razılaşdırılmaqla, sərhəd mühafizə və gömrük orqanlarının istifadəsində və ya sərəncamında olan mövcud infrastrukturun və avadanlıqların təmiri və bərpası isə qurumlararası qarşılıqlı məlumatlandırma işi aparılmaqla həyata keçirilir.
@@ -122,10 +123,12 @@ QAYDALARI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 268)
 2. 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 may 2022-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 542)
+3. 25 yanvar 2023-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 25 yanvar 2023-cü il, “Xalq” qəzeti, 26 yanvar 2023-cü il, № 17)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 13-1-ci və 13-2-ci hissələr əlavə edilmişdir.
 [^2]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın 14-17-ci hissələrdə və “Naxçıvan Muxtar Respublikası üzrə” 5-ci hissədə “Aeroportunda” sözü “Hava Limanında” sözləri ilə əvəz edilmişdir.
 [^3]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 17-1-ci və 17-2-ci hissələr əlavə edilmişdir.
-[^4]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın “Liman məntəqələri üzrə” 2-ci hissədə “Nobel” sözü “8 Noyabr” sözləri ilə əvəz edilmişdir.
-[^5]: 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində işin təşkili və əlaqələndirilməsi Qaydaları”nın 7.4-cü bəndində “sağlamlıq imkanları məhdud” sözləri “əlilliyi” sözü ilə əvəz edilmişdir.
+[^4]: 25 yanvar 2023-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 17-3-cü hissə əlavə edilmişdir.
+[^5]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın “Liman məntəqələri üzrə” 2-ci hissədə “Nobel” sözü “8 Noyabr” sözləri ilə əvəz edilmişdir.
+[^6]: 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində işin təşkili və əlaqələndirilməsi Qaydaları”nın 7.4-cü bəndində “sağlamlıq imkanları məhdud” sözləri “əlilliyi” sözü ilə əvəz edilmişdir.
