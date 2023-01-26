@@ -29,6 +29,10 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 28 dekabr 2007-ci il
 № 696
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 may 2020-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 542)
+2. 26 yanvar 2023-cü il tarixli 2001 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 yanvar 2023-cü il, “Azərbaycan” qəzeti 27 yanvar 2023-cü il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 89)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 yanvar 2023-cü il tarixli 2001 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
 [^2]: 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı bənd ləğv edilmişdir.
