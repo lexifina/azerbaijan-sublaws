@@ -1,0 +1,12 @@
+“Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 771-VIQD nömrəli Qanununun tətbiqi və “Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 277 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 771-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki, “Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun 25-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+2. Azərbaycan Respublikasının Nazirlər Kabineti:
+2.1. “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 33-5-ci maddəsinə uyğun olaraq fiziki şəxs tərəfindən şəxsi istehlakı üçün ölkəyə gətirilən mobil cihazların qeydiyyata alınmasına görə tutulan dövlət rüsumunun məbləğlərinin azaldılması barədə təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.2. “Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 771-VIQD nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
+3. “Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 avqust tarixli 277 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 8, maddə 709; 2006, № 5, maddə 404, № 11, maddə 947; 2007, № 6, maddə 601; 2009, № 4, maddə 226; 2014, № 5, maddə 477, № 9, maddə 1027; 2016, № 8, maddə 1384; 2017, № 3, maddələr 374, 382, № 6, maddələr 1066, 1095, № 8, maddə 1521, № 12 (I kitab), maddə 2322; 2018, № 6, maddə 1237; 2019, № 7, maddə 1215; 2020, № 8, maddə 1033; 2022, № 5, maddə 471, № 8, maddələr 840, 894) 2.2-ci bəndinə “21.2-ci” sözlərindən sonra “maddəsində, 25-ci maddəsinin ikinci cümləsində” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 28 yanvar 2023-cü il
+№ 2005
