@@ -7,8 +7,13 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.3. "Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında" Azərbaycan Respublikası Qanununun 7.2.5-ci və 7.3-cü maddələrində nəzərdə tutulmuş qaydaları Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
 1.4. Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 348-3-cü maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə monitorinq iştirakçılarına münasibətdə baxmağa səlahiyyəti olan dövlət orqanları barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.5. öz səlahiyyətləri daxilində "Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizənin gücləndirilməsi məqsədilə Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
-2. "Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 23 fevral tarixli 66 nömrəli fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, ¹ 2, maddə 79; Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli 216 nömrəli fərmanı) 4.2-ci bəndində "8.3-cü maddəsində" sözləri "7.2.5-ci, 7.3-cü və 8.3-cü maddələrində" sözləri ilə əvəz edilsin.
+2. "Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 23 fevral tarixli 66 nömrəli fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, ¹ 2, maddə 79; Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli 216 nömrəli fərmanı) 4.2-ci bəndində "8.3-cü maddəsində" sözləri "7.2.5-ci, 7.3-cü və 8.3-cü maddələrində" sözləri ilə əvəz edilsin. [^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 17 mart 2010-cu il
 № 241
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 yanvar 2023-cü il tarixli 2006 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 yanvar 2023-cü il, “ Xalq ” qəzeti 1 fevral 2023-cü il, № 22, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 94)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 yanvar 2023-cü il tarixli 2006 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.

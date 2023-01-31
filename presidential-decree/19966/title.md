@@ -12,7 +12,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 3.3. aşağıdakı məzmunda 16‑cı bənd əlavə edilsin:
 “16. Azərbaycan Respublikasının Mərkəzi Bankı yanında Maliyyə Monitorinqi Xidməti adından:
 16.1. Məcəllənin 348-3-cü maddəsində (lombardlara və daşınmaz əmlakın alqı-satqısı üzrə vasitəçilik xidmətləri göstərən fiziki və ya hüquqi şəxslərə münasibətdə) nəzərdə tutulmuş inzibati xətalar haqqında işlərə – Azərbaycan Respublikasının Mərkəzi Bankı yanında Maliyyə Monitorinqi Xidmətinin direktoru, onun müavini.”.
-4. “Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 23 fevral tarixli 66 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 2, maddə 79; 2010-cu il, № 2, maddə 80, № 3, maddə 192) 4.7-ci bəndi aşağıdakı redaksiyada verilsin:
+4. “Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 23 fevral tarixli 66 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 2, maddə 79; 2010-cu il, № 2, maddə 80, № 3, maddə 192) 4.7-ci bəndi aşağıdakı redaksiyada verilsin: [^3]
 “4.7. həmin Qanunun 6.1.6-cı maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini notariuslara münasibətdə Azərbaycan Respublikasının Ədliyyə Nazirliyi, hüquqi xidmət göstərən digər şəxslərə münasibətdə Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir;”.
 5. Azərbaycan Respublikası Prezidentinin 2009-cu il 16 iyul tarixli 122 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, № 7, maddə 525) ilə təsdiq edilmiş “Azərbaycan Respublikasının Mərkəzi Bankı yanında Maliyyə Monitorinqi Xidməti haqqında Əsasnamə”yə aşağıdakı əlavələr və dəyişikliklər edilsin:
 5.1. aşağıdakı məzmunda 10.1–1-ci, 10.4–1-ci, 10.4–2-ci, 10.4–3-cü, 10.6–1-ci və 10.10–1-ci bəndlər əlavə edilsin:
@@ -30,9 +30,11 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 avqust 2010-cu il.
 № 320
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1 iyul 2011-ci il tarixli 463 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti 3 iyul 2011-ci il, № 142, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011-ci il, № 07, maddə 626)
-23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 25 fevral 2017-ci il, № 43; “Xalq” qəzeti, 3 mart 2017-ci il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 200)
+1. 1 iyul 2011-ci il tarixli 463 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti 3 iyul 2011-ci il, № 142, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011-ci il, № 07, maddə 626)
+2. 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 25 fevral 2017-ci il, № 43; “Xalq” qəzeti, 3 mart 2017-ci il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 200)
+3. 31 yanvar 2023-cü il tarixli 2006 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 yanvar 2023-cü il, “ Xalq ” qəzeti 1 fevral 2023-cü il, № 22, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 94)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 iyul 2011-ci il tarixli 463 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
 [^2]: 23 fevral 2017-ci il tarixli 1256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
+[^3]: 31 yanvar 2023-cü il tarixli 2006 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.
