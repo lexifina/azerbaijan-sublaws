@@ -6,7 +6,7 @@ Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli
 QƏRARA ALIR:
 1. Xidmət statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
 1.1. “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1 №-li ND (nəqliyyat dəhlizi) aylıq rəsmi statistika hesabatı forması (əlavə olunur);
-1.2. “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1 №-li ND (nəqliyyat dəhlizi) aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1.2. “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1 №-li ND (nəqliyyat dəhlizi) aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).[^1]
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Dövlət Statistika Komitəsinin 31 may 2007-ci il tarixli, 18/14 saylı sərəncamı ilə təsdiq edilmiş “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1-ND (nəqliyyat dəhlizi) №-li aylıq rəsmi statistika hesabatı forması ləğv edilsin.
 4. Xidmət statistikası şöbəsi (Elçin Hacı):
@@ -14,7 +14,7 @@ QƏRARA ALIR:
 - rəsmi statistika hesabatının müəyyənləşdirilmiş qaydada və vaxtda toplanıb işlənməsinə nəzarəti həyata keçirsin.
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə edilsin.
 Sədr Arif Vəliyev
- |  | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 21.02.2018-ci il tarixli 6/18 nömrəli qərarı ilə təsdiq edilmişdir.[^1]
+ |  | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 21.02.2018-ci il tarixli 6/18 nömrəli qərarı ilə təsdiq edilmişdir.[^2]
  |  | 1 №-li forma ND (nəqliyyat dəhlizi)
  |  | Aylıq
 R Ə S M İ S T A T İ S T İ K A H E S A B A T I Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında
@@ -90,9 +90,11 @@ II bölmənin 13-33-cü sətirlərinin 1-ci sütununda növlər üzrə daşınm�
 I bölmənin 2-ci sütunu, II bölmənin 2-ci və 4-cü sütunları üzrə məlumatlar yalnız “Azərbaycan Dəmir Yolları” QSC tərəfindən təqdim olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 fevral 2018-ci il tarixli 6/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201802210618, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 mart 2018-ci il)
+2. 20 dekabr 2022-ci il tarixli 41/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212204118, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 dekabr 2022-ci il) (Bu Qərar 2023-cü il fevralın 1-dən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 21 fevral 2018-ci il tarixli 6/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201802210618, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 mart 2018-ci il) ilə “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1 №-li ND (nəqliyyat dəhlizi) aylıq rəsmi statistika hesabatı forması” və “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1 №-li ND (nəqliyyat dəhlizi) aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
+[^1]: 20 dekabr 2022-ci il tarixli 41/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212204118, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 dekabr 2022-ci il) ilə 1-ci hissəsi ləğv edilmişdir.
+[^2]: 21 fevral 2018-ci il tarixli 6/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201802210618, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 mart 2018-ci il) ilə “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1 №-li ND (nəqliyyat dəhlizi) aylıq rəsmi statistika hesabatı forması” və “Avropa-Qafqaz-Asiya nəqliyyat dəhlizinin fəaliyyəti haqqında” 1 №-li ND (nəqliyyat dəhlizi) aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     / “Təsdiq edilmişdir” / Azərbaycan Respublikasının / Dövlət Statistika Komitəsi / Qərar № 61/09 / 21 may 2013-cü il / Sədr / ________________ / Arif Vəliyev / 1 №-li forma ND (nəqliyyat dəhlizi) aylıq
     RƏSMİ STATİSTİKA HESABATI AVROPA-QAFQAZ-ASİYA NƏQLİYYAT DƏHLİZİNİN FƏALİYYƏTİ HAQQINDA
