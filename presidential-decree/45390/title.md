@@ -7,9 +7,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 “5.33-1. həmin Məcəllənin 346, 346-1.2 – 346-1.4-cü maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Bakı şəhərinin inzibati ərazisində isə həmin işlər üzrə inzibati icraata başlamış Azərbaycan Respublikasının Daxili İşlər Nazirliyi və ya Bakı Nəqliyyat Agentliyi baxır;”;
 1.3. aşağıdakı məzmunda 5.33-2-ci bənd əlavə edilsin:
 “5.33-2. həmin Məcəllənin 346-1.1-ci və 346-1.5-ci maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Bakı şəhərinin inzibati ərazisində isə Bakı Nəqliyyat Agentliyi baxır;”.
-2. Azərbaycan Respublikasının Daxili İşlər Nazirliyi və Bakı Nəqliyyat Agentliyi şəxsin dayanma-durma qaydalarının pozulması ilə əlaqədar törətdiyi eyni inzibati xətaya görə təkrar inzibati məsuliyyətə cəlb edilməməsi üçün tədbirlər görsün.
+2. Azərbaycan Respublikasının Daxili İşlər Nazirliyi və Bakı Nəqliyyat Agentliyi şəxsin dayanma-durma qaydalarının pozulması ilə əlaqədar törətdiyi eyni inzibati xətaya görə təkrar inzibati məsuliyyətə cəlb edilməməsi üçün tədbirlər görsün.[^1]
 3. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 10 iyul 2020-ci il
 № 1104
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 fevral 2023-cü il tarixli 2018 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2023-cü il, “Azərbaycan” qəzeti, 2 fevral 2023-cü il, № 23, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 226)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 fevral 2023-cü il tarixli 2018 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsi ləğv edilmişdir.
