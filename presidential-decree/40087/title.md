@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Dövlət Turizm Agentliyinin fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
 1. “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. “Azərbaycan Respublikası Dövlət Turizm Agentliyinin strukturu” təsdiq edilsin (əlavə olunur).
-3. Azərbaycan Respublikası Dövlət Turizm Agentliyi Aparatının işçilərinin say həddi 63 ştat vahidi müəyyən edilsin.[^1]
+3. Azərbaycan Respublikası Dövlət Turizm Agentliyinin işçilərinin say həddi cəmi 151 ştat vahidi olmaqla, Agentliyin Aparatı üzrə 63 ştat vahidi, regional turizm idarələri üzrə 88 ştat vahidi müəyyən edilsin.[^1]
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -166,6 +166,9 @@ STRUKTURU
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 oktyabr 2019-cu il tarixli 841 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “55” rəqəmi “63” rəqəmi ilə əvəz edilmişdir.
+    8 fevral 2023-cü il tarixli 2035 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3. Azərbaycan Respublikası Dövlət Turizm Agentliyi Aparatının işçilərinin say həddi 63 ştat vahidi müəyyən edilsin.
 [^2]: 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.13-cü yarımbəndində “, Qoruqların” sözü “və Qoruqların” sözləri ilə əvəz edilmişdir və həmin yarımbənddən “və xarici turistlər üçün Azərbaycan Respublikası ərazisində turizm marşrutlarını” sözləri çıxarılmışdır.
 [^3]: 24 sentyabr 2020-ci il tarixli 1164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.30-1-ci yarımbənd əlavə edilmişdir.
 [^4]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.31-ci yarımbəndində “dövlət nəzarətini” sözlərindən sonra “və dövlət monitorinqini” sözləri əlavə edilmişdir.
