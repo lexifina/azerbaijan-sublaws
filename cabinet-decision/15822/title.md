@@ -50,12 +50,12 @@ Qış forması
 31. | Göy rəngli qollu pulover | 1 ədəd | 3 il
 32. | Göy rəngli qolsuz pulover | 1 ədəd | 3 il
 33. | Uzunqol mavi rəngli köynək | 2 ədəd | 2 il
-34. | Göy və mavi rəngli qalstuk | 2 ədəd | lil
+34. | Mavi rəngli qalstuk[^3] | 2 ədəd | 1 il
 35. | Qara rəngli kəmər | 1 ədəd | 6 il
 36. | Qara rəngli corab-kişilər üçün, neylon corab-qadınlar üçün | 2 cüt | 1 il
 37. | Qara rəngli əlcək | 1 cüt | 5 il
 38. | Tünd göy rəngli şərf | 1 ədəd | 2 il
-39. | Qara rəngli dəridən içərisi mexli çəkmə (qadınlar üçün uzunboğaz çəkmə) | 1 cüt | 2 il
+39. | Qara rəngli dəridən içərisi xəzli çəkmə (qadınlar üçün uzunboğaz çəkmə)[^4] | 1 cüt | 2 il
 II. Baş və kiçik rəis heyəti üçün
 Yay forması
 1. | Göy rəngli furajka (beysbolka) | 1 ədəd | 1,5 il
@@ -88,8 +88,8 @@ Qış forması
 27. | Uzunqol ağ rəngli köynək (mərasim üçün) | 1 ədəd | 1 il
 28. | Göy rəngli qollu pulover | 1 ədəd | 3 il
 29. | Göy rəngli qolsuz pulover | 1 ədəd | 3 il
-30. | Qara rəngli dəridən içərisi mexli çəkmə (qadınlar üçün uzunboğaz çəkmə) | 1 cüt | 2 il
-31. | Göy və mavi rəngli qalstuk | 1 ədəd | 1 il
+30. | Qara rəngli dəridən içərisi xəzli çəkmə (qadınlar üçün uzunboğaz çəkmə)[^5] | 1 cüt | 2 il
+31. | Mavi rəngli qalstuk[^6] | 1 ədəd | 1 il
 32. | Qırmızı rəngli qalstuk(mərasim üçün) | 1 ədəd | 5 il
 33. | Qara rəngli kəmər | 1 ədəd | 6 il
 34. | Qara rəngli corab-kişilər üçün, neylon corab-qadınlar üçün | 2 cüt | 1 il
@@ -101,9 +101,14 @@ Fərqlənmə nişanları ali, baş və kiçik rəis heyətinə hər geyim formas
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 15 yanvar 2010-cu il tarixli 9 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 01, maddə 55)
 2. 17 oktyabr 2017-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 oktyabr 2017-ci il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №10 , maddə 1902)
+3. 8 fevral 2023-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 9 fevral 2023-cü il, “Xalq” qəzeti, 11 fevral 2023-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 304)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 17 oktyabr 2017-ci il tarixli 440 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2. Müəyyən edilsin ki, dövlət vergi orqanlarının işçilərinə geyim formalarının və fərqləndirmə nişanlarının alınması Azərbaycan Respublikası Vergilər Nazirliyinin saxlanılması üçün büdcədə və vergi orqanlarının büdcədənkənar fondunda müvafiq xərc yarımmaddəsində nəzərdə tutulmuş vəsaitlər hesabına həyata keçirilir.
 [^2]: 15 yanvar 2010-cu il tarixli 9 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 3-cü bənd əlavə edilmişdir və 3-4-cü bəndlər müvafiq olaraq 4-5-ci bəndlər hesab edilmişdir.
+[^3]: 8 fevral 2023-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası dövlət vergi orqanlarının vəzifəli şəxsləri üçün xüsusi geyim formasının və fərqləndirmə nişanlarının təchizat norması və istifadə müddətləri”ndə I bölmənin 34-cü hissəsində “Göy və mavi” sözləri “Mavi” sözü ilə əvəz edilmişdir.
+[^4]: 8 fevral 2023-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası dövlət vergi orqanlarının vəzifəli şəxsləri üçün xüsusi geyim formasının və fərqləndirmə nişanlarının təchizat norması və istifadə müddətləri”ndə I bölmənin 39-cu hissəsində “mexli” sözü “xəzli” sözü ilə əvəz edilmişdir.
+[^5]: 8 fevral 2023-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası dövlət vergi orqanlarının vəzifəli şəxsləri üçün xüsusi geyim formasının və fərqləndirmə nişanlarının təchizat norması və istifadə müddətləri”ndə II bölmənin 30-cu hissəsində “mexli” sözü “xəzli” sözü ilə əvəz edilmişdir.
+[^6]: 8 fevral 2023-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası dövlət vergi orqanlarının vəzifəli şəxsləri üçün xüsusi geyim formasının və fərqləndirmə nişanlarının təchizat norması və istifadə müddətləri”ndə II bölmənin 31-ci hissəsində “Göy və mavi” sözləri “Mavi” sözü ilə əvəz edilmişdir.
