@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişikliklər edilməsi barədə
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsinin yaradılması haqqında" Azərbaycan Respublikası Prezidentinin 2008-ci il 19 noyabr tarixli 52 nömrəli Sərəncamının 2.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 8 yanvar tarixli 10 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 1, maddə 59; 2003-cü il, № 6, maddə 351; 2007-ci il, № 11, maddə 1186) ilə təsdiq edilmiş "Aksiz tutulan mallara, o cümlədən idxal mallarına aksiz markalarının tətbiqi Qaydaları"nın 6-cı bölməsindən "Prezidenti yanında" sözləri çıxarılsın.
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 8 yanvar tarixli 10 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 1, maddə 59; 2003-cü il, № 6, maddə 351; 2007-ci il, № 11, maddə 1186) ilə təsdiq edilmiş "Aksiz tutulan mallara, o cümlədən idxal mallarına aksiz markalarının tətbiqi Qaydaları"nın 6-cı bölməsindən "Prezidenti yanında" sözləri çıxarılsın.[^1]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 7 noyabr tarixli 174 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 11, maddə 676; 2004-cü il, № 2, maddə 115; 2005-ci il, № 9, maddə 860, № 12, maddə 1234; 2006-cı il, № 2, maddələr 204, 205, № 9, maddə 822, № 12, maddə 1159; 2007-ci il, № 8, maddələr 849, 857, № 10, maddə 1025; 2008-ci il, № 1, maddə 37, № 10, maddə 928; Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 5 dekabr tarixli 271 nömrəli qərarı) ilə təsdiq edilmiş "Fəaliyyət növlərinin xüsusiyyətindən asılı olaraq xüsusi razılıq (lisenziya) verilməsi üçün tələb olunan əlavə Şərtlər"in 20.2-ci bəndindən "Prezidenti yanında" sözləri çıxarılsın.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 6 oktyabr tarixli 149 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 10, maddə 866; 2006-cı il, № 3, maddə 303, № 5 maddələr 463, 468, № 8, maddə 731, № 9, maddə 822, № 11, maddə 994; 2007-ci il, № 1, maddə 50, № 10, maddə 1021, № 12, maddələr 1343, 1352; 2008-ci il, № 2, maddə 130, № 4, maddə 308, № 10, maddə 936) ilə təsdiq edilmiş 4 nömrəli əlavə - "Büdcə xərclərinin inzibati təsnifatı"nda "Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi" sözləri "Azərbaycan Respublikasının Qiymətli Kağızlar üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 18 iyun tarixli 106 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 6, maddə 542; 2006-cı il, № 11, maddə 1003) ilə təsdiq edilmiş "Azərbaycan Televiziya və Radio Verilişləri" Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi"nin 5.11-ci və 9.13-cü bəndlərindən "Prezidenti yanında" sözləri çıxarılsın.
@@ -13,3 +13,8 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 6 yanvar 2009-cu il
 № 1
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 fevral 2023-cü il tarixli 49 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 16 fevral 2023-cü il, “Xalq” qəzeti, 22 fevral 2023-cü il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 312)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 fevral 2023-cü il tarixli 49 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
