@@ -161,16 +161,16 @@ QAYDASI
 4.2.1. Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən:[^5]
 1. ixrac edilən heyvanlara, heyvan mənşəli məhsullara və xammala baytarlıq sertifikatının verilməsi;
 2. bitki və bitkiçilik məhsullarının ixracına (təkrar ixracına) fitosanitar (təkrar ixrac fitosanitar) sertifikatının verilməsi;
-3. xarici ölkələrə ixrac edilən qida məhsullarına qida təhlükəsizliyi sertifikatının verilməsi;
+3. xarici ölkələrə ixrac edilən qida və yem məhsullarına sağlamlıq sertifikatının verilməsi;[^6]
 4.2.2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən:
-1. Avropa İttifaqı ölkələrinə yeyinti məhsullarının ixracı üçün keyfiyyət sertifikatının verilməsi;[^6]
+1. Avropa İttifaqı ölkələrinə yeyinti məhsullarının ixracı üçün keyfiyyət sertifikatının verilməsi;[^7]
 2. malın mənşə ölkəsini təsdiq edən sertifikatın verilməsi;
 3. ixrac əməliyyatlarının həyata keçirilməsini təmin edəcək hüdudlarda “Lisenziya və icazələr” portalı;
 4. fiziki və hüquqi şəxslərin vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN) barədə məlumatlar;
-5. “ASAN imza” sertifikatının verilməsi;[^7]
+5. “ASAN imza” sertifikatının verilməsi;[^8]
 4.2.3. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən:
 1. kökünün kəsilməsi təhlükəsi olan vəhşi fauna və yabanı flora növlərinin ixracı üçün icazənin (sertifikatın) verilməsi;
-4.2.4. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi tərəfindən:[^8]
+4.2.4. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi tərəfindən:[^9]
 1. mədəni sərvətlərin ixracı üçün mədəni sərvətin mühafizə şəhadətnaməsinin verilməsi;
 4.2.5. Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi tərəfindən:
 1. dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarda), audio və videomaterialların, malların (məmulatların) və dini məzmunlu başqa məlumat materiallarının ixracına razılıq verilməsi;
@@ -180,7 +180,7 @@ QAYDASI
 1. elektron imza sertifikatının verilməsi, habelə ixrac əməliyyatlarının aparılması ilə bağlı müraciətlərin portal vasitəsilə qəbulunu, cavablandırılmasını və bu məqsədlə Azərbaycan Respublikası Prezidentinin bu Əsasnamənin təsdiq edilməsi haqqında Fərmanının 7-ci hissəsində nəzərdə tutulan dövlət orqanları arasında məlumat mübadiləsinin aparılmasını təmin edəcək hüdudlarda “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemi;
 4.2.8. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi tərəfindən:
 1. portal vasitəsilə dövlət rüsumunun və digər ödənişlərin həyata keçirilməsi məqsədilə “ASAN ödəniş” sistemi;
-4.2.9. Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən:[^9]
+4.2.9. Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən:[^10]
 1. fiziki və hüquqi şəxslərin vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN) barədə məlumatlar;
 2. “ASAN imza” sertifikatının verilməsi;
 4.2.10. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi tərəfindən:
@@ -286,7 +286,8 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4.2.1. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi tərəfindən:
     1. ixrac edilən heyvanlara, heyvan mənşəli məhsullara və xammala beynəlxalq baytarlıq sertifikatının verilməsi;
     2. bitki və bitkiçilik məhsullarının ixracına (təkrar ixracına) fitosanitar (təkrar ixrac fitosanitar) sertifikatının verilməsi;
-[^6]: 13 iyun 2019-cu il tarixli 739 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinin birinci abzası ləğv edilmişdir.
-[^7]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinə yeni məzmunda 4-cü və 5-ci abzaslar əlavə edilmişdir.
-[^8]: 29 yanvar 2021-ci il tarixli 1274 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.4-cü yarımbəndindən “və Turizm” sözləri çıxarılmışdır.
-[^9]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”də 4.2.9-cu yarımbənd ləğv edilmişdir.
+[^6]: 20 fevral 2023-cü il tarixli 2037 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.1-ci yarımbəndinin 3-cü abzasında “qida məhsullarına qida təhlükəsizliyi” sözləri “ qida və yem məhsullarına sağlamlıq” sözləri ilə əvəz edilmişdir.
+[^7]: 13 iyun 2019-cu il tarixli 739 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinin birinci abzası ləğv edilmişdir.
+[^8]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinə yeni məzmunda 4-cü və 5-ci abzaslar əlavə edilmişdir.
+[^9]: 29 yanvar 2021-ci il tarixli 1274 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.4-cü yarımbəndindən “və Turizm” sözləri çıxarılmışdır.
+[^10]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”də 4.2.9-cu yarımbənd ləğv edilmişdir.
