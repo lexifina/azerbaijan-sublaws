@@ -14,7 +14,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.1.1. Fondun nizamnaməsinin təsdiqi və nizamnamə kapitalının miqdarının müəyyən edilməsi, onların dəyişdirilməsi;
 4.1.2. Fondun idarəetmə orqanlarının yaradılması;
 4.1.3. Fondun yenidən təşkili və ləğvi barədə qərar qəbul edilməsi;
-4.2. Azərbaycan Respublikasının Təhsil Nazirliyinə:
+4.2. Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə:[^1]
 4.2.1. bu Fərmanın 4.1-ci bəndi nəzərə alınmaqla, Azərbaycan Respublikasının Mülki Məcəlləsi ilə hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 5. Azərbaycan Respublikasının Nazirlər Kabineti:
 5.1. Azərbaycan Respublikasının 2021-ci il dövlət büdcəsində nəzərdə tutulmuş vəsait hesabına Fondun ilkin nizamnamə kapitalının formalaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -37,7 +37,7 @@ Təhsil Tələbə Krediti Fondunun
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
 1.1. Təhsil Tələbə Krediti Fondu (bundan sonra – Fond) təhsil tələbə kreditlərinin verilməsini təşkil edən qeyri-kommersiya hüquqi şəxsidir.
-1.2. Fond Azərbaycan Respublikası Təhsil Nazirliyinin (bundan sonra – Nazirlik) tabeliyində fəaliyyət göstərir.
+1.2. Fond Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (bundan sonra – Nazirlik) tabeliyində fəaliyyət göstərir.[^2]
 1.3. Fond öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.4. Fond öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən, dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.5. Fond ictimai faydalı məqsədlərə xidmət edən fəaliyyətlə məşğul olur. Fond bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
@@ -78,12 +78,12 @@ NİZAMNAMƏSİ
 3.1. Fond öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 3.2. Fondun idarəetmə orqanları Himayəçilik Şurası və İdarə Heyətidir.
 3.3. Fondun fəaliyyətinə ümumi rəhbərliyi və nəzarəti Himayəçilik Şurası (bundan sonra - Şura) həyata keçirir.
-3.4. Şuranın Azərbaycan Respublikası Təhsil Nazirliyinin (2 nəfər), Azərbaycan Respublikası Maliyyə Nazirliyinin (1 nəfər), Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (1 nəfər), Azərbaycan Respublikası İqtisadiyyat Nazirliyinin (1 nəfər), Azərbaycan Respublikası Mərkəzi Bankının (1 nəfər) və Azərbaycan Həmkarlar İttifaqları Konfederasiyasının Təhsil İşçiləri Azad Həmkarlar İttifaqı Respublika Komitəsinin (1 nəfər tələbə) nümayəndələrindən ibarət 7 (yeddi) üzvü vardır.
+3.4. Şuranın Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (2 nəfər), Azərbaycan Respublikası Maliyyə Nazirliyinin (1 nəfər), Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (1 nəfər), Azərbaycan Respublikası İqtisadiyyat Nazirliyinin (1 nəfər), Azərbaycan Respublikası Mərkəzi Bankının (1 nəfər) və Azərbaycan Həmkarlar İttifaqları Konfederasiyasının Təhsil İşçiləri Azad Həmkarlar İttifaqı Respublika Komitəsinin (1 nəfər tələbə) nümayəndələrindən ibarət 7 (yeddi) üzvü vardır.
 3.5. Şuranın üzvləri 3 (üç) il müddətinə təyin edilir və ictimai əsaslarla fəaliyyət göstərirlər. Şuranın üzvləri növbəti müddətə yenidən təyin edilə bilərlər.
 3.6. Şuranın üzvlərini təmsil etdikləri orqanın (qurumun) rəhbəri təyin və azad edir.
-3.7. Şuranın sədrini Nazirliyin Şurada təmsil edilən üzvləri arasından Azərbaycan Respublikasının təhsil naziri təyin edir.
+3.7. Şuranın sədrini Nazirliyin Şurada təmsil edilən üzvləri arasından Azərbaycan Respublikasının elm və təhsil naziri təyin edir.
 3.8. Şuranın üzvləri Fondun digər orqanlarında təmsil oluna bilməzlər.
-3.9. Bu Nizamnamə ilə Azərbaycan Respublikası Prezidentinin və Azərbaycan Respublikası təhsil nazirinin səlahiyyətlərinə aid edilmiş məsələlər istisna olmaqla, Fondun fəaliyyəti ilə bağlı məsələlərə dair Şura qərar qəbul etməkdə müstəqildir.
+3.9. Bu Nizamnamə ilə Azərbaycan Respublikası Prezidentinin və Azərbaycan Respublikası elm və təhsil nazirinin səlahiyyətlərinə aid edilmiş məsələlər istisna olmaqla, Fondun fəaliyyəti ilə bağlı məsələlərə dair Şura qərar qəbul etməkdə müstəqildir.
 3.10. Şura aşağıdakı vəzifələri yerinə yetirir:
 3.10.1. Fondun strateji məqsəd və planlarını, inkişaf istiqamətlərini müəyyən edir;
 3.10.2. Azərbaycan Respublikasının Nazirlər Kabineti ilə razılaşdırmaqla, standart və sosial təhsil tələbə krediti üzrə illik faiz dərəcələrini, habelə hər tədris ili üçün təsdiq edilən tələbə qəbulunda nəzərdə tutulmuş ayrı-ayrı ixtisaslar üzrə ödənişli əsaslarla təhsilalana düşən illik təhsil haqlarının məbləği nəzərə alınmaqla, təhsil tələbə kreditinin məbləğinin yuxarı həddini təsdiq edir;
@@ -118,7 +118,7 @@ NİZAMNAMƏSİ
 3.16.5. Şuranın qərarları, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 3.17. Şuranın üzvləri Şuranın iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, Şuranın üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 3.18. Fondun fəaliyyətinə cari rəhbərliyi İdarə Heyəti həyata keçirir.
-3.19. İdarə Heyəti 3 üzvdən – Azərbaycan Respublikasının təhsil naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyətinin sədrindən və onun iki müavinindən ibarətdir.
+3.19. İdarə Heyəti 3 üzvdən – Azərbaycan Respublikasının elm və təhsil naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyətinin sədrindən və onun iki müavinindən ibarətdir.
 3.20. Şuranın üzvləri İdarə Heyətinə təyin edilə bilməzlər.
 3.21. İdarə Heyəti aşağıdakı vəzifələri yerinə yetirir:
 3.21.1. Fondun cari fəaliyyətini təşkil edir;
@@ -139,7 +139,7 @@ NİZAMNAMƏSİ
 3.23.4. Fondun səmərəli fəaliyyət göstərməsini təmin edir;
 3.23.5. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində Fondun ştat cədvəlini təsdiq edir;
 3.23.6. öz təşəbbüsü ilə, İdarə Heyətinin digər üzvünün və ya Şuranın təşəbbüsü ilə İdarə Heyətinin iclaslarını çağırır;
-3.23.7. bu Nizamnamədə Azərbaycan Respublikası təhsil nazirinin səlahiyyətlərinə aid edilmiş hallar istisna olmaqla, Fondun digər işçilərini vəzifəyə təyin və vəzifədən azad edir, qanunda nəzərdə tutulmuş qaydada həvəsləndirmə və intizam tənbehi tədbirləri tətbiq edir;
+3.23.7. bu Nizamnamədə Azərbaycan Respublikası elm və təhsil nazirinin səlahiyyətlərinə aid edilmiş hallar istisna olmaqla, Fondun digər işçilərini vəzifəyə təyin və vəzifədən azad edir, qanunda nəzərdə tutulmuş qaydada həvəsləndirmə və intizam tənbehi tədbirləri tətbiq edir;
 3.23.8. Fondun işçilərinin sosial müdafiəsinin və əmək şəraitinin yaxşılaşdırılması, əməyinin mühafizəsi ilə bağlı tədbirlər görür;
 3.23.9. Fondun fəaliyyətinin məqsədinə aid məsələlərlə bağlı qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
 3.23.10. Fondun fəaliyyətinin təşkili ilə bağlı icrası məcburi olan daxili sərəncam və əmrlər verir;
@@ -181,3 +181,9 @@ NİZAMNAMƏSİ
 6.4. Fondun fəaliyyətinə dair illik hesabat Nazirliyə təqdim edilir.
 7. Fondun yenidən təşkili və ya ləğv edilməsi
 Fondun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 349)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.2-ci bənddə “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^2]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Təhsil Tələbə Krediti Fondunun Nizamnaməsi”nin 1.2-ci bəndində və 3.4-cü bəndində (birinci halda) “Təhsil” sözü “Elm və Təhsil” sözləri ilə, 3.7-ci, 3.9-cu, 3.19-cu bəndlərində və 3.23.7-ci yarımbəndində “təhsil” sözü “elm və təhsil” sözləri ilə əvəz edilmişdir.

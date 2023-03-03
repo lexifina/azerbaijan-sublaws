@@ -5,3 +5,6 @@ Bu Saziş Tbilisi şəhərində 21 fevral 2022-ci il tarixində, hər biri Azər
 Azərbaycan Respublikasının | Gürcüstanın
 Təhsil Nazirliyi adından | Təhsil və Elm Nazirliyi adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 349)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

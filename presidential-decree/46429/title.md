@@ -23,7 +23,7 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 3.3. | “Elektron məhkəmə” informasiya sistemi
  | Səhiyyə Nazirliyi üzrə
 4.1. | Vətəndaşın Elektron Sağlamlıq Kartı Sistemi
- | Təhsil Nazirliyi üzrə
+ | Elm və Təhsil Nazirliyi üzrə[^1]
 5.1. | Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi
  | İqtisadiyyat Nazirliyi üzrə
 6.1. | Daşınmaz Əmlakın Qeydiyyatı, Kadastrı və İdarə Edilməsi Sistemi
@@ -37,3 +37,5 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 9.1. | İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin icbari tibbi sığorta sahəsində vahid elektron informasiya sistemi
  | Kredit Büroları üzrə
 10.1. | Kredit tarixçələrinin məlumat bazası
+
+[^1]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın “İnformasiya sisteminin və ehtiyatının adı” sütununda “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
