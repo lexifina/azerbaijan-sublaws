@@ -32,7 +32,7 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 5.1. | Mərkəzləşdirilmiş Elektron İnformasiya Sistemi
 6. | Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi üzrə
 6.1. | İcazələrin verilməsi üçün müraciətin və sənədlərin qəbulu üzrə elektron informasiya sistemi
-7. | Azərbaycan Respublikasının Təhsil Nazirliyi üzrə
+7. | Azərbaycan Respublikasının Elm və Təhsil Nazirliyi üzrə[^1]
 7.1. | Milli Təhsil Məlumat Bazası
 8. | Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə
 8.1. | Tibb kadrlarının vahid reyestri
@@ -59,3 +59,8 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 17.1. | “Azərişıq” ASC-nin abunəçiləri üzrə “Əhali” abunə informasiya bazası
 18. | Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi üzrə
 18.1. | Qaz abunəçiləri üzrə informasiya ehtiyatı
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 mart 2023-cü il tarixli 2058 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 353)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 03 mart 2023-cü il tarixli 2058 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qeyri-formal məşğulluğa nəzarət” vahid elektron informasiya ehtiyatına inteqrasiyası tələb olunan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 7-ci hissəsində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
