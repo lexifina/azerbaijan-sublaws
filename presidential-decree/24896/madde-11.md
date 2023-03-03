@@ -4,3 +4,6 @@ Bu Saziş 5 (beş) il müddətinə bağlanılır və Tərəflərdən biri bu Saz
 Bu Saziş Bakı şəhərində 2012-ci il “18” oktyabr tarixində, hər biri Azərbaycan, bosniya/xorvat/serb və ingilis dillərində olmaqla iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Bu Sazişin təfsirində fikir ayrılığı yarandıqda, ingilis dilindəki mətndən istifadə edilir.
 Azərbaycan Respublikasının | Bosniya Herseqovinanın
 Təhsil Nazirliyi adından | Mülki İşlər Nazirliyi adından
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 mart 2023-cü il tarixli 2056 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 351)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
