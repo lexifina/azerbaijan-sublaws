@@ -6,3 +6,6 @@ Azərbaycan Respublikasının | Bolqarıstan Respublikasının
 Təhsil Nazirliyi | Təhsil və Elm Nazirliyi
 adından | adından
 (imza) | (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 mart 2023-cü il tarixli 2052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 347)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

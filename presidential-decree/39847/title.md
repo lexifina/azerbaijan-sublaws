@@ -33,7 +33,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.6. həmin Qanunun 1.1.12-ci və 31.3-cü maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi nəzərdə tutulur;[^6]
 2.7. həmin Qanunun 4.4.1.2-ci (ikinci halda), 4.4.2-ci (birinci halda), 4.4.3-cü (birinci halda), 4.4.4-cü (birinci halda) və 24.6-cı (ikinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;
 2.8. həmin Qanunun 4.4.3-cü (üçüncü halda) və 4.4.4-cü (ikinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi nəzərdə tutulur;[^7]
-2.9. həmin Qanunun 4.4.8-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Təhsil Nazirliyi və Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi nəzərdə tutulur;[^8]
+2.9. həmin Qanunun 4.4.8-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Elm və Təhsil Nazirliyi və Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi nəzərdə tutulur;[^8]
 2.10. həmin Qanunun 4.4.10-cu və 4.7-ci (birinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti nəzərdə tutulur;[^9]
 2.11. həmin Qanunun 4.5-ci və 4.7-ci (ikinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi və yerli icra hakimiyyəti orqanları nəzərdə tutulur;[^10]
 2.12. həmin Qanunun 6.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi və Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi nəzərdə tutulur;[^11]
@@ -87,6 +87,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2.7. həmin Qanunun 4.4.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Vergilər Nazirliyi nəzərdə tutulur;
     2.8. həmin Qanunun 4.4.4-cü (birinci halda) maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi və yerli icra hakimiyyəti orqanları nəzərdə tutulur;
 [^8]: 21 sentyabr 2020-ci il tarixli 1152 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.9-cu bəndə “Nazirliyi” sözündən sonra “və Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi” sözləri əlavə edilmişdir.
+    03 mart 2023-cü il tarixli 2052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.9-cu və 2.16-cı bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^9]: 21 sentyabr 2020-ci il tarixli 1152 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.10-cu bənddə “4.4.9-cu və 4.4.10 (birinci halda)” sözləri “4.4.10-cu və 4.7-ci (birinci halda)” sözləri ilə əvəz edilmişdir.
 [^10]: 21 sentyabr 2020-ci il tarixli 1152 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.11-ci və 2.18-ci bəndlər ləğv edilmişdir.
 [^11]: 31 may 2022-ci il tarixli 1694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.12-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
