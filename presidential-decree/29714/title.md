@@ -11,9 +11,9 @@ Azərbaycan Respublikası Baş nazirinin müavini
 Azərbaycan Respublikası Prezidenti Administrasiyasının Humanitar siyasət, diaspor, multikulturalizm və dini məsələlər şöbəsinin müdiri
 Azərbaycan Milli Elmlər Akademiyasının prezidenti
 Azərbaycan Respublikasının mədəniyyət naziri
-Azərbaycan Respublikasının təhsil naziri
+Azərbaycan Respublikasının elm və təhsil naziri[^3]
 Azərbaycan Respublikasının səhiyyə naziri
-Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat naziri[^3]
+Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat naziri[^4]
 Azərbaycan Respublikasının ekologiya və təbii sərvətlər naziri
 Azərbaycan Yazıçılar Birliyinin sədri
 Azərbaycan Rəssamlar İttifaqının sədri
@@ -84,4 +84,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Arif Məlikov –Xalq Artisti
     Ömər Eldarov – Xalq Rəssamı
     Eldar Quliyev – Azərbaycan Peşəkar Kinorejissorlar Gildiyasının prezidenti
-[^3]: 31 may 2022-ci il tarixli 1704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 3 mart 2023-cü il tarixli 2048 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsində “təhsil” sözü “elm və təhsil” sözləri ilə əvəz edilmişdir.
+[^4]: 31 may 2022-ci il tarixli 1704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
