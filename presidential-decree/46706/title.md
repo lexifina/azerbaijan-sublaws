@@ -15,9 +15,9 @@ Bakı şəhəri, 19 yanvar 2021-ci il
 № 1253
  | Azərbaycan Respublikası Prezidentinin 2021-ci il 19 yanvar tarixli 1253 nömrəli Fərmanı ilə təsdiq edilmişdir
 Qarabağ Dirçəliş Fondunun
-Nizamnaməsi
+NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Qarabağ Dirçəliş Fondu (bundan sonra – Fond) Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinin bərpası və yenidən qurulması, habelə dayanıqlı iqtisadiyyata və yüksək rifaha malik regiona çevrilməsi istiqamətində həyata keçirilən tədbirlərə maliyyə dəstəyinin göstərilməsini və sərmayələrin cəlb edilməsini, bu sahədə dövlət-özəl tərəfdaşlığının inkişaf etdirilməsini, habelə ölkə daxilində və ölkə xaricində zəruri təşviqat işlərini (bundan sonra – müvafiq sahə) həyata keçirən publik hüquqi şəxsdir.
+1.1. Qarabağ Dirçəliş Fondu (bundan sonra – Fond) Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərinin bərpası və yenidən qurulması, habelə dayanıqlı iqtisadiyyata və yüksək rifaha malik regiona çevrilməsi istiqamətində həyata keçirilən tədbirlərə maliyyə dəstəyinin göstərilməsini və sərmayələrin cəlb edilməsini, bu sahədə dövlət-özəl tərəfdaşlığının inkişaf etdirilməsini, habelə görülən işlərlə bağlı ölkə daxilində və ölkə xaricində informasiya təminatını, maarifləndirmə və zəruri təşviqat işlərini (bundan sonra – müvafiq sahə) həyata keçirən publik hüquqi şəxsdir.[^1]
 1.2. Fond öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.3. Fond öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Fond ümumdövlət və ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. Fond bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
@@ -72,7 +72,8 @@ Nizamnaməsi
 3.2.8. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı konfranslar, müşavirələr, seminarlar keçirmək və digər tədbirlər, o cümlədən vəsait toplanması məqsədilə marafonlar təşkil etmək;
 3.2.9. əməkdaşlarını dövlət təltiflərinə və digər mükafatlara təqdim etmək, onların həvəsləndirilməsi üçün tədbirlər görmək;
 3.2.10. sahibkarlıq fəaliyyəti ilə məşğul olmaq, təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;
-3.2.11. xüsusi bülletenlər və digər nəşrlər buraxmaq;
+3.2.10-1. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı Azərbaycan Respublikası Prezidentinin razılığı ilə publik hüquqi şəxs yaratmaq;[^2]
+3.2.11. xüsusi bülletenlər və digər nəşrlər buraxmaq, habelə Azərbaycan Respublikası Prezidentinin razılığı ilə media subyekti təsis etmək;[^3]
 3.2.12. bu Nizamnamə ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
 4. Fondun idarə olunması
 4.1. Fond öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
@@ -182,3 +183,10 @@ Fondun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Preziden
 Qarabağ Dirçəliş Fondunun strukturu
 1. Qarabağ Dirçəliş Fondunun Aparatı.
 2. Qarabağ Dirçəliş Fondunun filialları və nümayəndəlikləri.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+7 mart 2023-cü il tarixli 2060 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 mart 2023-cü il, “Xalq” qəzeti, 8 mart 2023-cü il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 355)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2023-cü il tarixli 2060 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qarabağ Dirçəliş Fondunun Nizamnaməsi”nin 1.1-ci bəndində “ölkə daxilində və ölkə xaricində” sözləri “görülən işlərlə bağlı ölkə daxilində və ölkə xaricində informasiya təminatını, maarifləndirmə və” sözləri ilə əvəz edilmişdir.
+[^2]: 7 mart 2023-cü il tarixli 2060 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qarabağ Dirçəliş Fondunun Nizamnaməsi”nə yeni məzmunda 3.2.10-1-ci yarımbənd əlavə edilmişdir.
+[^3]: 7 mart 2023-cü il tarixli 2060 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qarabağ Dirçəliş Fondunun Nizamnaməsi”ndə 3.2.11-ci yarımbəndə “nəşrlər buraxmaq” sözlərindən sonra “, habelə Azərbaycan Respublikası Prezidentinin razılığı ilə media subyekti təsis etmək” sözləri əlavə edilmişdir.
