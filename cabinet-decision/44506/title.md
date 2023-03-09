@@ -39,8 +39,8 @@ QAYDASI
 3.1. Büdcə itkiləri tədiyə növləri, iqtisadiyyatın sahələri və güzəştdən istifadə edən şəxslər nəzərə alınmaqla aşağıdakı kimi hesablanır:
 3.1.1. Muzdlu işlə əlaqədar fiziki şəxslərin gəlir vergisi üzrə:
 neft-qaz sahəsində fəaliyyəti olan və dövlət sektoruna aid edilən vergi ödəyicilərində işləyən fiziki şəxslər üzrə:
-əvvəlki il üzrə büdcə itkisi () aşağıdakı düsturla hesablanır:
-növbəti il və sonrakı üç il üzrə büdcə itkisi () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkisi ( ) aşağıdakı düsturla hesablanır:
+növbəti il və sonrakı üç il üzrə büdcə itkisi ( ) aşağıdakı düsturla hesablanır:
 burada:
 - əvvəlki ildə 2500 manatadək vergidən azad olunan gəlirin məbləği;
 - əvvəlki ildə 2500 manatdan yuxarı vergidən azad olunan gəlirin məbləği;
@@ -49,8 +49,8 @@ burada:
 Ə - proqnoz ili üçün əməkhaqqının artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 Neft-qaz sahəsində fəaliyyəti olmayan və qeyri-dövlət sektoruna aid edilən vergi ödəyicilərində işləyən fiziki şəxslər üzrə:
-əvvəlki il üzrə büdcə itkisi () aşağıdakı düsturla hesablanır:
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkisi ( ) aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - sektor üzrə 2500 manatadək əməkhaqqı fondu;
 - 2500 manatadək hissə üzrə verginin dərəcəsi;
@@ -61,9 +61,9 @@ burada:
 Ə - proqnoz ili üçün əməkhaqqının artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.2. Hüquqi şəxslərin mənfəət vergisi və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxslərin gəlir vergisi üzrə:
-əvvəlki il üzrə büdcə itkisi () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkisi ( ) aşağıdakı düsturla hesablanır:
 = (Gazad - Xazad + MGazad - İzərər) Vdər + Vazad
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 Gazad - gəlirlər üzrə güzəştin məbləği;
 Xazad - güzəşt tətbiq olunan gəlirlər üzrə çəkilən xərcin məbləği (xərcin müəyyən edilməsi mümkün olmadıqda, güzəşt olunan gəlirin ümumi gəlirdə xüsusi çəkisi əsas götürülür);
@@ -74,11 +74,11 @@ Vazad - hesablanmış mənfəət və ya gəlir vergisi üzrə güzəştin məbl�
 XM - proqnoz ili üçün xalis mənfəətin və ya gəlirin artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.3. Azərbaycan Respublikasının ərazisində malların təqdim edilməsinə (işlərin görülməsinə və xidmətlərin göstərilməsinə) görə əlavə dəyər vergisi:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
 orta
 ƏDV üzrə orta dərəcə (ƏDVorta) aşağıdakı düsturla hesablanır:
 orta ƏDVhes / ƏDVbaza * 100%
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - əvvəlki ildə güzəşt tətbiq edilən dövriyyənin məbləği;
 ƏDVorta - əvvəlki ildə ƏDV üzrə orta dərəcə;
@@ -87,18 +87,18 @@ burada:
 ƏDVhes - hesabat dövrü üzrə hesablanmış ƏDV;
 ƏDVbaza - hesabat dövrü ərzində ƏDV üzrə vergi tutulan dövriyyə.
 3.1.4. Azərbaycan Respublikasına idxal olunan mallara görə əlavə dəyər vergisi üzrə:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
 = dər
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - əvvəlki ildə güzəşt tətbiq edilən idxalın dəyəri;
 ƏDVdər - əvvəlki ildə ƏDV üzrə dərəcə;
 İD - proqnoz ili üçün idxalın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi və gömrük siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.5. Azərbaycan Respublikasının ərazisində istehsal olunan mallara görə aksiz vergisi üzrə:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
 = *
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - aksiz vergisindən azad olunan mal növləri;
 - əvvəlki ildə advolor aksiz dərəcələri üzrə istehsalın dəyəri, spesifik aksiz dərəcələri üzrə istehsalın miqdarı (həcmi);
@@ -106,9 +106,9 @@ burada:
 İ - proqnoz ili üçün istehsalın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.6. Azərbaycan Respublikasına idxal olunan mallara görə aksiz vergisi üzrə:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
 = *
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - aksiz vergisindən azad olunan mal növləri;
 - əvvəlki ildə advolor aksiz dərəcələri üzrə idxalın dəyəri, spesifik aksiz dərəcələri üzrə idxalın miqdarı (həcmi);
@@ -116,53 +116,53 @@ burada:
 - proqnoz ili üçün idxalın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi və gömrük siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.7. Hüquqi şəxslərin torpaq vergisi üzrə:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - əvvəlki ildə vergi güzəşti tətbiq olunan torpaq sahəsi;
 və - torpaq sahəsi 10000 m²-dək və 10000 m²-dən yuxarı olduqda, yaşayış məntəqələri üzrə hər 100 m² üçün torpaq vergisinin dərəcəsi;
 TS - proqnoz ili üçün torpaq vergisinə cəlb olunan torpaq sahəsinin artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
-3.1.8. Hüquqi şəxslərin əmlak vergisi üzrə:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+3.1.8. Hüquqi şəxslərin və Azərbaycan Respublikası Vergi Məcəlləsinin 198.1-ci maddəsində nəzərdə tutulan hal istisna olmaqla, fiziki şəxslərin əmlak vergisi üzrə: [^1]
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - əvvəlki ildə vergi güzəşti tətbiq olunan əmlakın ortaillik dəyəri;
 Vdər - mövcud vergi dərəcəsi;
 İNV - proqnoz ili üçün əsas kapitala yönəldilən investisiyanın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.9. Sadələşdirilmiş vergi üzrə:
-3.1.9.1. ümumi hasilatın həcmi nəzərə alınmaqla, əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+3.1.9.1. ümumi hasilatın həcmi nəzərə alınmaqla, əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
 = dər
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - əvvəlki ildə vergi güzəşti tətbiq olunan mallara (işlərə, xidmətlərə) və əmlaka görə əldə edilmiş ümumi hasilatın, habelə satışdankənar gəlirlərin (ödəmə mənbəyində vergi tutulmuş gəlirlər istisna edilməklə) həcmi;
 Vdər - mövcud vergi dərəcəsi;
 İ - proqnoz ili üçün istehlakın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər;
-3.1.9.2. fiziki şəxslər tərəfindən yaşayış, qeyri-yaşayış və torpaq sahələrinin təqdim edilməsi nəzərə alınmaqla, əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:[^1]
+3.1.9.2. fiziki şəxslər tərəfindən yaşayış, qeyri-yaşayış və torpaq sahələrinin təqdim edilməsi nəzərə alınmaqla, əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:[^2]
 * * *
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
-- vergi güzəşti tətbiq olunan fiziki şəxslərə məxsus yaşayış, qeyri-yaşayış və torpaq sahəsi;[^2]
+- vergi güzəşti tətbiq olunan fiziki şəxslərə məxsus yaşayış, qeyri-yaşayış və torpaq sahəsi;[^3]
 - vergitutma obyektinin hər kvadratmetri üçün nəzərdə tutulan vergi məbləği;
 - tətbiq olunan zona əmsalı;
 - tətbiq olunan yüksəldici əmsal;
 S - proqnoz ili üçün yaşayış, qeyri-yaşayış və torpaq sahələrinin təqdim edilməsinə görə satışın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.10. Mədən vergisi üzrə:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
 Mdər
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - əvvəlki ildə filiz faydalı qazıntılar üzrə hasilatın dəyəri, qeyri-filiz faydalı qazıntılar üzrə hasilatın miqdarı (həcmi);
 Mdər - əvvəlki ildə mədən vergisinin dərəcəsi;
 - proqnoz ili üçün hasilatın artma (azalma) faizi;
 - növbəti il və sonrakı üç il üçün vergi siyasətində güzəştlərlə bağlı nəzərdə tutulan dəyişikliklər.
 3.1.11. Gömrük rüsumları üzrə:
-əvvəlki il üzrə büdcə itkiləri () aşağıdakı düsturla hesablanır:
+əvvəlki il üzrə büdcə itkiləri ( ) aşağıdakı düsturla hesablanır:
 = *
-növbəti və sonrakı üç il üzrə büdcə itkisinin () proqnozu aşağıdakı düsturla hesablanır:
+növbəti və sonrakı üç il üzrə büdcə itkisinin ( ) proqnozu aşağıdakı düsturla hesablanır:
 burada:
 - gömrük rüsumundan azad olunan mal növləri;
 - əvvəlki ildə advolor gömrük rüsumu üzrə idxalın dəyəri, spesifik gömrük rüsumu üzrə idxalın miqdarı (həcmi);
@@ -228,7 +228,9 @@ Vergi və gömrük güzəştləri üzrə müraciət forması
 11. | Dövlət büdcəsinə itkinin və ya əlavə gəlirin proqnozu
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2021-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 410)
+2. 7 mart 2023-cü il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 9 mart 2023-cü il, “Xalq” qəzeti, 11 mart 2023-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 421)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nın 3.1.9.2-ci yarımbəndinin birinci abzasına “yaşayış,” sözündən əvvəl “fiziki şəxslər tərəfindən” sözləri əlavə edilmişdir.
-[^2]: 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nın 3.1.9.2-ci yarımbəndinin altıncı abzasına “yaşayış,” sözündən əvvəl “fiziki şəxslərə məxsus” sözləri əlavə edilmişdir.
+[^1]: 7 mart 2023-cü il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nın 3.1.8-ci yarımbəndinə “Hüquqi şəxslərin” sözlərindən sonra “və Azərbaycan Respublikası Vergi Məcəlləsinin 198.1-ci maddəsində nəzərdə tutulan hal istisna olmaqla, fiziki şəxslərin” sözləri əlavə edilmişdir.
+[^2]: 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nın 3.1.9.2-ci yarımbəndinin birinci abzasına “yaşayış,” sözündən əvvəl “fiziki şəxslər tərəfindən” sözləri əlavə edilmişdir.
+[^3]: 22 aprel 2021-ci il tarixli 107 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi və gömrük sahəsində verilmiş güzəşt və azadolmaların dövlət büdcəsinin gəlirlərinə təsirinin qiymətləndirilməsi metodologiyası və həmin güzəşt və azadolmaların reyestrinin aparılması Qaydası”nın 3.1.9.2-ci yarımbəndinin altıncı abzasına “yaşayış,” sözündən əvvəl “fiziki şəxslərə məxsus” sözləri əlavə edilmişdir.
