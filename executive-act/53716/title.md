@@ -1,0 +1,15 @@
+AZƏRBAYCAN RESPUBLİKASI
+KƏND TƏSƏRRÜFATI NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-22/3-3-1/2023
+Bakı şəhəri 23 fevral 2023-cü il
+Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyi Kollegiyasının 2018-ci il 1 mart tarixli Q-02-18 nömrəli Qərarı ilə təsdiq edilmiş “Traktorlara, həmçinin meşə və kənd təsərrüfatında istifadə edilən, siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən mexaniki nəqliyyat vasitələrinə dövlət texniki baxışının keçirilməsi, dövlət texniki baxışının nəticələrinin sənədləşdirilməsi və hesabatının aparılmasına dair Təlimat”da dəyişiklik edilməsi haqqında
+“İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 18 oktyabr tarixli 610-VIQD nömrəli Qanununun tətbiqi və “İcbari sığortalar haqqında” Azərbaycan Respublikasının 2011-ci il 24 iyun tarixli 165-IVQ nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 500 nömrəli Fərmanında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 12 noyabr tarixli 1877 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 29 noyabr tarixli 710s nömrəli Sərəncamının 3-cü hissəsinin icrasının təmin edilməsi məqsədilə Azərbaycan Respublikası Prezidentinin 2005-ci il 20 aprel tarixli 226 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi haqqında Əsasnamə”nin 12.2-ci bəndini rəhbər tutaraq Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Kollegiyası
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyi Kollegiyasının 2018-ci il 1 mart tarixli Q-02-18 nömrəli Qərarı ilə təsdiq edilmiş “Traktorlara, həmçinin meşə və kənd təsərrüfatında istifadə edilən, siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən mexaniki nəqliyyat vasitələrinə dövlət texniki baxışının keçirilməsi, dövlət texniki baxışının nəticələrinin sənədləşdirilməsi və hesabatının aparılmasına dair Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. 2.4.4-cü yarımbəndin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilsin və 2.4.5-ci yarımbənd ləğv edilsin;
+1.2. aşağıdakı məzmunda 2.4-1-ci bənd əlavə edilsin:
+“2.4-1. Nəqliyyat vasitələri “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq sahiblərinin mülki məsuliyyəti icbari qaydada sığortalandıqda texniki baxışa buraxılır. Bu halda müvafiq icbari sığorta müqaviləsinin mövcudluğu “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulan elektron informasiya sistemi vasitəsi ilə yoxlanılır.”.
+2. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Hüquq və icra intizamı şöbəsi bu Qərarın Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. Bu Qərarın icrasına nəzarət Azərbaycan Respublikası kənd təsərrüfatı nazirinin müavini İlhamə Qədimovaya tapşırılsın.
+Kollegiyanın sədri, Nazir | İnam Kərimov
