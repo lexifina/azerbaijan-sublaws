@@ -109,53 +109,53 @@ Gəncə bölməsinin:
 2.35. Bioresurslar İnstitutu;
 2.36. Aqrar Problemlər İnstitutu;
 2.37. Nəbatat Bağı.
-3. Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə:
+3. Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə: [^4]
 3.1. Milli Onkologiya Mərkəzi;
 3.2. Akademik Z.Əliyeva adına Milli Oftalmologiya Mərkəzi;
-3.3. C.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu; [^4]
-3.4. M.Topçubaşov adına Cərrahiyyə Mərkəzi;
-3.5. K.Fərəcova adına Elmi-Tədqiqat Pediatriya İnstitutu;
-3.6. Elmi-Tədqiqat Mamalıq-Ginekologiya İnstitutu;
-3.7. Elmi-Tədqiqat Tibbi Bərpa İnstitutu;
-3.8. Elmi-Tədqiqat Travmatologiya və Ortopediya İnstitutu;
-3.9. V.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutu;
-3.10. B.Eyvazov adına Elmi-Tədqiqat Hematologiya və Transfuziologiya İnstitutu;[^5]
-3.11. Elmi-Tədqiqat Ağ Ciyər Xəstəlikləri İnstitutu;
+3.3. Milli Hematologiya və Transfuziologiya Mərkəzi;
+3.4. Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu;
+3.5. Akademik M.A.Topçubaşov adına Elmi Cərrahiyyə Mərkəzi;
+3.6. K.Y.Fərəcova adına Elmi-Tədqiqat Pediatriya İnstitutu;
+3.7. Elmi-Tədqiqat Mamalıq və Ginekologiya İnstitutu;
+3.8. Azərbaycan Elmi-Tədqiqat Tibbi Bərpa İnstitutu;
+3.9. Azərbaycan Elmi-Tədqiqat Travmatologiya və Ortopediya İnstitutu;
+3.10. V.Y.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutu;
+3.11. Elmi-Tədqiqat Ağciyər Xəstəlikləri İnstitutu;
 3.12. Ə.Əliyev adına Dövlət Həkimləri Təkmilləşdirmə İnstitutu.
 4. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə:
 4.1. Əkinçilik Elmi-Tədqiqat İnstitutu;
 4.2. Baytarlıq Elmi-Tədqiqat İnstitutu;
 4.3. Tərəvəzçilik Elmi-Tədqiqat İnstitutu;
-4.4. Aqrar Tədqiqatlar Mərkəzi;[^6]
+4.4. Aqrar Tədqiqatlar Mərkəzi;[^5]
 4.5. Bitki Mühafizə və Texniki Bitkilər Elmi-Tədqiqat İnstitutu;
 4.6. Üzümçülük və Şərabçılıq Elmi-Tədqiqat İnstitutu;
 4.7. Heyvandarlıq Elmi-Tədqiqat İnstitutu;
 4.8. Meyvəçilik və Çayçılıq Elmi-Tədqiqat İnstitutu.
-5. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi üzrə:[^7]
+5. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi üzrə:[^6]
 5.1. Mineral Xammal Elmi-Tədqiqat İnstitutu;
 5.2. Hidrometeorologiya Elmi-Tədqiqat İnstitutu;
 5.3. Elmi-Tədqiqat Balıqçılıq Təsərrüfatı İnstitutu;
 5.4. Elmi-Tədqiqat Meşəçilik İnstitutu.
 6. Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi üzrə:
 6.1. Milli Aerokosmik Agentliyi (MAKA).
-7. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üzrə:[^8]
+7. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üzrə:[^7]
 7.1. Yüksək Texnologiyalar üzrə Tədqiqat Mərkəzi.
 8. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi üzrə:
-8.1. İqtisadi Elmi Tədqiqat İnstitutu.[^9]
+8.1. İqtisadi Elmi Tədqiqat İnstitutu.[^8]
 9. Azərbaycan Respublikasının Ədliyyə Nazirliyi üzrə:
 9.1. Məhkəmə Ekspertiza Mərkəzi.
 10. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi üzrə:
 10.1. Əmək və Sosial Problemlər üzrə Elmi-Tədqiqat və Tədris Mərkəzi;
 11. Azərbaycan Respublikasının Maliyyə Nazirliyi üzrə:
 11.1. Maliyyə Elm-Tədris Mərkəzi;
-12. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə: [^10]
+12. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə: [^9]
 12.1. Mədəniyyətşünaslıq üzrə Elmi-Metodiki Mərkəz;
-12.2. Milli Azərbaycan Tarixi Muzeyi; [^11]
+12.2. Milli Azərbaycan Tarixi Muzeyi; [^10]
 12.3. Nizami Gəncəvi adına Milli Azərbaycan Ədəbiyyatı Muzeyi;
 12.4. Hüseyn Cavidin Ev Muzeyi
 13. Azərbaycan Respublikasının Dövlət Statistika Komitəsi üzrə:
 13.1. Elmi-Tədqiqat və Statistik İnnovasiyalar Mərkəzi;
-14. “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə:
+14. “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə: [^11]
 14.1. Milli Hematologiya və Transfuziologiya Mərkəzi;[^12]
 14.2. Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu; [^13]
 14.3. M.A.Topçubaşov adına Elmi Cərrahiyyə Mərkəzi;
@@ -174,20 +174,37 @@ Gəncə bölməsinin:
 6. 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 noyabr 2021-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1281)
 7. 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 388)
 8. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il)
+9. 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 15 mart 2023-cü il, № 57)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 1.1-1.25-ci, 1.35-ci, 1.37-ci, 1.38-ci, 1.41-ci, 1.49- 1.51-ci və 1.56-1.59-cu bəndlər ləğv edilmişdir.
 [^2]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 2-ci hissənin adında “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^3]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 2.6-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.7-2.37-ci bəndlər əlavə edilmişdir.
 [^4]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 3.3-3.9-cu və 3.11-ci bəndləri ləğv edilmişdir.
-[^5]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 3.10-cu bənd ləğv edilmişdir.
-[^6]: 7 avqust 2018-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 4.4-cü bəndində “Kənd Təsərrüfatının İqtisadiyyatı Elmi-Tədqiqat İnstitutu” sözləri “Aqrar Tədqiqatlar Mərkəzi” sözləri ilə əvəz edilmişdir.
-[^7]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 5-ci hissəsi ləğv edilmişdir.
-[^8]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 7-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^9]: 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 8.1-ci bəndi yeni redaksiyada verilmişdir.
+    9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 3.10-cu bənd ləğv edilmişdir.
+    9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 3-cü hissə yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3. Azərbaycan Respublikasının Səhiyyə Nazirliyi üzrə:
+    3.1. Milli Onkologiya Mərkəzi;
+    3.2.Akademik Z.Əliyeva adına Milli Oftalmologiya Mərkəzi;
+    3.3.C.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu;
+    3.4.M.Topçubaşov adına Cərrahiyyə Mərkəzi;
+    3.5.K.Fərəcova adına Elmi-Tədqiqat Pediatriya İnstitutu;
+    3.6.Elmi-Tədqiqat Mamalıq-Ginekologiya İnstitutu;
+    3.7.Elmi-Tədqiqat Tibbi Bərpa İnstitutu;
+    3.8.Elmi-Tədqiqat Travmatologiya və Ortopediya İnstitutu;
+    3.9.V.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutu;
+    3.10. B.Eyvazov adına Elmi-Tədqiqat Hematologiya və Transfuziologiya İnstitutu;
+    3.11.Elmi-Tədqiqat Ağ Ciyər Xəstəlikləri İnstitutu;
+    3.12. Ə.Əliyev adına Dövlət Həkimləri Təkmilləşdirmə İnstitutu.
+[^5]: 7 avqust 2018-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 4.4-cü bəndində “Kənd Təsərrüfatının İqtisadiyyatı Elmi-Tədqiqat İnstitutu” sözləri “Aqrar Tədqiqatlar Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^6]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 5-ci hissəsi ləğv edilmişdir.
+[^7]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 7-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^8]: 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 8.1-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8.1. İqtisadi İslahatlar Elmi-Tədqiqat İnstitutu.
-[^10]: 26 oktyabr 2020-ci il tarixli 421 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 12-ci hissəsinin adından “və Turizm” sözləri çıxarılmışdır.
-[^11]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 12-ci hissəyə yeni məzmunda 12.2-12.4-cü bəndlər əlavə edilmişdir.
+[^9]: 26 oktyabr 2020-ci il tarixli 421 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 12-ci hissəsinin adından “və Turizm” sözləri çıxarılmışdır.
+[^10]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 12-ci hissəyə yeni məzmunda 12.2-12.4-cü bəndlər əlavə edilmişdir.
+[^11]: 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 14-cü hissə ləğv edilmişdir.
 [^12]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”na 13.1-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 14-cü hissə əlavə edilmişdir.
 [^13]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 14.1-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 14.2-14.9-cu bəndlər əlavə edilmişdir.
