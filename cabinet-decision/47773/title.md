@@ -36,7 +36,7 @@ qaydaları
 4. YNH nəticəsində dəyən sosial-iqtisadi və ekoloji zərərin qiymətləndirilməsi və hesablanması
 4.1. YNH nəticəsində dəyən sosial-iqtisadi və ekoloji zərərin qiymətləndirilməsi və hesablanması Nazirlik tərəfindən aparılır.
 4.2. YNH nəticəsində dəyən sosial-iqtisadi və ekoloji zərərlərin qiymətləndirilməsi və hesablanması bu Qaydalara 1 nömrəli əlavədə göstərilmiş metodologiyaya əsasən həyata keçirilir.
-4.3. YNH nəticəsində dəymiş zərərin Nazirlik tərəfindən qiymətləndirilməsi və hesablanması üçün məlumatların təqdim edilməsi ilə bağlı verilən sorğuya əsasən Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Dövlət Statistika Komitəsi, Azərbaycan Avtomobil Yolları Dövlət Agentliyi, İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, yerli icra hakimiyyəti və bələdiyyə orqanları, İcbari Sığorta Bürosu tələb olunan göstəriciləri bu Qaydalara 2 nömrəli əlavədə qeyd olunmuş aidiyyəti üzrə müvafiq formaya uyğun olaraq hər ilin noyabr ayı ərzində Nazirliyə təqdim etməlidirlər.
+4.3. YNH nəticəsində dəymiş zərərin Nazirlik tərəfindən qiymətləndirilməsi və hesablanması üçün məlumatların təqdim edilməsi ilə bağlı verilən sorğuya əsasən Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Azərbaycan Respublikasının Dövlət Statistika Komitəsi, Azərbaycan Avtomobil Yolları Dövlət Agentliyi, Tibbi Ərazi Bölmələrini İdarəetmə Birliyi, yerli icra hakimiyyəti və bələdiyyə orqanları, İcbari Sığorta Bürosu tələb olunan göstəriciləri bu Qaydalara 2 nömrəli əlavədə qeyd olunmuş aidiyyəti üzrə müvafiq formaya uyğun olaraq hər ilin noyabr ayı ərzində Nazirliyə təqdim etməlidirlər.[^1]
 4.4. Nazirlik tərəfindən lazımi məlumatlar toplanıldıqdan sonra 30 gün müddətində aparılan qiymətləndirmə nəticələrinə əsasən hesabat hazırlanaraq Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilməlidir.
  | “Yol-nəqliyyat hadisələri nəticəsində dəyən sosial-iqtisadi və ekoloji zərərin qiymətləndirilməsi və hesablanması Qaydaları”na 1 nömrəli əlavə
 Yol-nəqliyyat hadisələri nəticəsində dəyən sosial-iqtisadi və ekoloji zərərin qiymətləndirilməsi və hesablanması
@@ -500,8 +500,8 @@ Sıra №-si | Göstəricinin adı | 20_____il üzrə
 15.3. | canlı çəpərlər (metr)
 15.4. | gül-çiçəklər (kvadratmetr)
 15.5. | ot bitkiləri (kvadratmetr)
-İcbari Tibbi Sığorta üzrə Dövlət Agentliyi tərəfindən YNH nəticəsində dəyən sosial-iqtisadi zərərin qiymətləndirilməsinə dair göstəriciləri təqdimetmə
-FORMASI
+Tibbi Ərazi Bölmələrini İdarəetmə Birliyi tərəfindən YNH nəticəsində dəyən sosial-iqtisadi zərərin qiymətləndirilməsinə dair göstəriciləri təqdimetmə
+FORMASI[^2]
 Sıra №-si | Göstəricinin adı | 20_____il üzrə
 1. | Stasionar müalicə xərcləri (manat)
 2. | Xəstəxanada müalicə xərcləri (20 gün) (manat)
@@ -630,3 +630,9 @@ Sıra №-si | Göstəricinin adı | 20_____il üzrə
 1.12. | körpülərin və ya yolötürücülərin dayaqları və aşırım tirləri
 2. | Yol örtüyünün təmiri
 3. | Yaşıllıq sahələri (qazon otu, ağac və kol bitkiləri, qül-çiçəklər, şitilliklər) və onların suvarma sistemləri
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 mart 2023-cü il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 14 mart 2023-cü il, № 56, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 432)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 mart 2023-cü il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yol-nəqliyyat hadisələri nəticəsində dəyən sosial-iqtisadi və ekoloji zərərin qiymətləndirilməsi və hesablanması Qaydaları”nın 4.3-cü bəndində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 9 mart 2023-cü il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi tərəfindən YNH nəticəsində dəyən sosial-iqtisadi zərərin qiymətləndirilməsinə dair göstəriciləri təqdimetmə forması”nın adında “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.

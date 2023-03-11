@@ -52,7 +52,8 @@ Bakı şəhəri, 13 oktyabr 2021-ci il
 3.1.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi;
 3.1.4. Azərbaycan Respublikasının Səhiyyə Nazirliyi;
 3.1.5. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi;
-3.1.6. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti.
+3.1.6. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti;
+3.1.7. Tibbi Ərazi Bölmələrini İdarəetmə Birliyi;[^1]
 4. Məlumat mübadiləsinin təşkili
 4.1. Aşağıda qeyd olunan məlumatlar Elektron Hökumət İnformasiya Sistemi vasitəsilə Məlumat bazasına, habelə Məlumat bazasından digər dövlət informasiya sistemlərinə və resurslarına ötürülür:
 4.1.1. tibbi xidmətlərin təşkili və hesabatların təqdim edilməsi ilə bağlı statistik məlumatlar;
@@ -68,3 +69,8 @@ Bakı şəhəri, 13 oktyabr 2021-ci il
 5.3. Dövlət orqanlarının (qurumlarının) Məlumat bazasının məlumatlarına giriş hüquqları aşağıdakı hallarda məhdudlaşdırılır:
 5.3.1. Məlumat bazasına qeyri-qanuni daxilolma və ya müdaxilə Azərbaycan Respublikasının normativ hüquqi aktları ilə müəyyən edilmiş qaydada təsdiq olunduqda;
 5.3.2. Məlumat bazasına daxil edilmiş məlumatlardan istifadə ilə bağlı hüquqi əsasları olmadıqda.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 mart 2023-cü il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 14 mart 2023-cü il, № 56)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 mart 2023-cü il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə məlumat bazasının (elektron informasiya ehtiyatının) formalaşdırılması və istifadə Qaydası, o cümlədən həmin məlumat bazasına (elektron informasiya ehtiyatına) inteqrasiya edilməli olan informasiya sistemlərinin və resurslarının siyahısı, həmin məlumatlara buraxılış dərəcəsi”nin 3.1.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.1.7-ci yarımbənd əlavə edilmişdir.
