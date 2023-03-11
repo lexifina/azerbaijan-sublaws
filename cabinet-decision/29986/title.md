@@ -26,7 +26,7 @@ QAYDASI
 1.2. Nikaha daxil olmaq istəyən şəxslərin tibbi müayinəsi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilmiş xəstəliklərin siyahısı üzrə aparılan klinik və laborator müayinələrdən, habelə tibbi-genetik, tibbi-psixoloji və ailənin planlaşdırılması məsələləri üzrə məsləhətlərin verilməsindən ibarətdir.
 1.3. Bu Qayda nikaha daxil olmaq istəyən Azərbaycan Respublikasında daimi yaşayan vətəndaşlığı olmayan şəxslərə və əcnəbilərə də şamil edilir.
 2. Tibbi müayinələrin təşkili
-2.1. Tibbi müayinə və məsləhətlər nikaha daxil olmaq istəyən şəxslərin və ya onlardan birinin yaşayış yeri üzrə İcbari Tibbi Sığorta üzrə Dövlət Agentliyi tərəfindən müəyyən edilmiş dövlət və (və ya) bələdiyyə tibb müəssisəsində, tərəflərdən biri azadlıqdan məhrum edilmiş şəxs olduqda isə həmin şəxsin olduğu cəzaçəkmə müəssisəsinin tibb xidməti tərəfindən həyata keçirilir. [^1]
+2.1. Tibbi müayinə və məsləhətlər nikaha daxil olmaq istəyən şəxslərin və ya onlardan birinin yaşayış yeri üzrə Tibbi Ərazi Bölmələrini İdarəetmə Birliyi tərəfindən müəyyən edilmiş dövlət və (və ya) bələdiyyə tibb müəssisəsində, tərəflərdən biri azadlıqdan məhrum edilmiş şəxs olduqda isə həmin şəxsin olduğu cəzaçəkmə müəssisəsinin tibb xidməti tərəfindən həyata keçirilir.[^1]
 2.2. Tibbi müayinənin keçirilməsi və məsləhətlərin verilməsi pulsuz aparılır.
 2.3. Tibbi müayinənin keçirilməsinə, habelə məsləhətlərin verilməsinə və qeydiyyatın aparılmasına nəzarət tibb müəssisəsinin rəhbəri tərəfindən həyata keçirilir.
 3. Tibbi müayinələrin keçirilməsi və məsləhətlərin verilməsi
@@ -45,7 +45,9 @@ Nikaha daxil olmaq istəyən şəxsin tibbi müayinədən keçdiyi barədə A R 
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 noyabr 2020-ci il tarixli 468 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1411)
 2. 15 iyul 2022-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 iyul 2022-ci il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 819)
+3. 9 mart 2023-cü il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 15 mart 2023-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 433)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 noyabr 2020-ci il tarixli 468 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Nikaha daxil olmaq istəyən şəxslərin tibbi müayinədən keçmə Qaydası”nın 2.1-ci bəndində “Azərbaycan Respublikasının Səhiyyə Nazirliyi” sözləri “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+    9 mart 2023-cü il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nikaha daxil olmaq istəyən şəxslərin tibbi müayinədən keçmə Qaydası”nın 2.1-ci bəndində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
 [^2]: 15 iyul 2022-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Nikaha daxil olmaq istəyən şəxslərin tibbi müayinədən keçmə Qaydası”nın 3.4-cü bəndinin birinci cümləsindən “rayon (şəhər)” sözləri çıxarılmışdır.
