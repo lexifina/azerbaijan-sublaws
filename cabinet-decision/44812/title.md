@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 1.1.11-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Qeyri-formal məşğulluğun leqallaşdırılması sahəsində nəzarət tədbirlərinin keçirilməsi və əlaqələndirilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 17 mart 2020-ci il
@@ -69,3 +69,8 @@ QAYDASI
 5.1.2. “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq sosial reklamlar sifariş edir, xüsusi bülletenlər və digər nəşrlər buraxırlar;
 5.1.3. peşə, orta ixtisas və ali təhsil müəssisələrində maarifləndirmə tədbirləri həyata keçirirlər;
 5.1.4. qeyri-formal məşğulluğun mənfi təsirləri ilə bağlı əhali arasında broşürlər və məlumat vərəqələri paylayır, Nazirlik yanında Dövlət Əmək Müfəttişliyi Xidməti orqanlarının yanında fəaliyyət göstərən hüquqi yardım mərkəzləri vasitəsilə məsləhət və digər hüquqi yardım xidmətləri göstərirlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 mart 2023-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 mart 2023-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
