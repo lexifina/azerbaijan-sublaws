@@ -1,0 +1,21 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 8/09
+Bakı şəhəri | 09 mart 2023-cü il
+“Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, Azərbaycan Respublikası Nazirlər Kabinetinin “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2022-ci il 2 dekabr tarixli 667-VIQD nömrəli Qanununun tətbiqi, Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” 2016-cı il 15 fevral tarixli 795 nömrəli və “Rayon (şəhər) məhkəmələrinin baxdığı inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nın təsdiq edilməsi barədə” 2017-ci il 3 may tarixli 1361 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 14 yanvar tarixli 1978 nömrəli Fərmanının icrasının təmin edilməsi barədə” 2023-cü il 23 yanvar tarixli 81s nömrəli, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 772-VIQD nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 28 yanvar tarixli 3726 nömrəli Sərəncamının icrasının təmin edilməsi haqqında” 2023-cü il 07 fevral tarixli 137s nömrəli və “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 769-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 4 fevral tarixli 2023 nömrəli Fərmanının icrasının təmin edilməsi barədə” 2023-cü il 20 fevral tarixli 213s nömrəli sərəncamlarının 3-cü hissələrinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında aşağıdakı dəyişikliklər edilsin:
+1.1. 99-cu sətirdən sonra (hər iki halda) aşağıdakı məzmunda 99-1-ci sətir əlavə edilsin:
+99-1 | Müvafiq icazə olmadan radioelektron vasitələrin layihələndirilməsi, quraşdırılması və istismar edilməsi | 362-3
+1.2. 100-cü sətir (hər iki halda) aşağıdakı redaksiyada verilsin:
+100 | Telekommunikasiya vasitələrindən və qurğularından qanunsuz istifadə edilməsi və onların qanunsuz dövriyyəsi | 363
+1.3. 101-ci sətirdən sonra (hər iki halda) aşağıdakı məzmunda 101-1-ci sətir əlavə edilsin:
+101-1 | Mobil cihazın İMEİ nömrəsinin dəyişdirilməsi və ya surətinin köçürülməsi | 368-1
+1.4. 205-ci sətirdən sonra (hər iki halda) aşağıdakı məzmunda 205-1-ci sətir əlavə edilsin:
+205-1 | Ölümün qeydə alınması qaydasının pozulması | 562-1
+2. Bu Qərarın 1.3-cü bəndi 2023-cü il aprelin 1-dən qüvvəyə minir.
+3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+4. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədr | Tahir Budaqov
