@@ -26,4 +26,9 @@ Bakı şəhəri, 24 fevral 2020-ci il
 2.5.2. qış tətili: 27-31 yanvar (5 gün);
 2.5.3. məktəbəhazırlıq qrupları və ibtidai siniflər üçün əlavə tətil: 1-5 may (5 gün).
 2.6. Beynəlxalq səviyyədə akkreditasiya olunan təhsil proqramlarının (kurikulumlar) tədrisi üçün ümumi təhsil müəssisəsi tərəfindən bu Sənədlə müəyyən olunmuş tədris ili müddətindən fərqli müddətlər müəyyən edilə bilər.
-2.7. Fövqəladə hadisələrlə bağlı (hərbi vəziyyət, zəlzələ, daşqın, kütləvi xəstəlik və s.) respublikanın bütün ərazisində tədris ilinin müddətində və tətil günlərində dəyişikliklər Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı, bu və ya digər səbəbdən ayrı-ayrı ümumi təhsil müəssisələrində isə Azərbaycan Respublikası Təhsil Nazirliyinin əmri əsasında həyata keçirilir.
+2.7. Fövqəladə hadisələrlə bağlı (hərbi vəziyyət, zəlzələ, daşqın, kütləvi xəstəlik və s.) respublikanın bütün ərazisində tədris ilinin müddətində və tətil günlərində dəyişikliklər Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı, bu və ya digər səbəbdən ayrı-ayrı ümumi təhsil müəssisələrində isə Azərbaycan Respublikası Elm və Təhsil Nazirliyinin əmri əsasında həyata keçirilir.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, “Xalq” qəzeti, 19 mart 2023-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 435)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ümumi təhsil müəssisələrində tədris ilinin müddəti”nin 2.7-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
