@@ -173,8 +173,9 @@ Gəncə bölməsinin:
 5. 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1409)
 6. 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 noyabr 2021-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1281)
 7. 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 388)
-8. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il)
-9. 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 15 mart 2023-cü il, № 57)
+8. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+9. 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 15 mart 2023-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 434)
+10. 17 mart 2023-cü il tarixli 88 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 438)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 1.1-1.25-ci, 1.35-ci, 1.37-ci, 1.38-ci, 1.41-ci, 1.49- 1.51-ci və 1.56-1.59-cu bəndlər ləğv edilmişdir.
@@ -200,6 +201,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 7 avqust 2018-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 4.4-cü bəndində “Kənd Təsərrüfatının İqtisadiyyatı Elmi-Tədqiqat İnstitutu” sözləri “Aqrar Tədqiqatlar Mərkəzi” sözləri ilə əvəz edilmişdir.
 [^6]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 5-ci hissəsi ləğv edilmişdir.
 [^7]: 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 7-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+    17 mart 2023-cü il tarixli 88 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 7-ci hissəsi ləğv edilmişdir.
 [^8]: 19 noyabr 2021-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 8.1-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8.1. İqtisadi İslahatlar Elmi-Tədqiqat İnstitutu.
