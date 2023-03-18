@@ -13,46 +13,57 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 iyul 2017-ci il
 № 1505
  | Azərbaycan Respublikası Prezidentinin 2019-cu il 11 iyun tarixli 724 nömrəli Fərmanı ilə təsdiq edilmişdir[^1]
-Güzəştli vergi tutulan ölkələrin və ərazilərin siyahısı
+Güzəştli vergi tutulan ölkələrin və ərazilərin siyahısı[^2]
 1. Andorra
 2. Anqila
 3. Antiqua və Barbuda
 4. Aruba
 5. Baham adaları
 6. Barbados
-7. Beliz
-8. Bermud
-9. Britaniya Vircin adaları
-10. Cersi
-11. Cəbəlüttariq
-12. Dominika
-13. Fici
-14. Honq-Konq (ÇXR)
-15. Kabo Verde
-16. Kayman adaları
-17. Kuk adaları
-18. Qrenada
-19. Liberiya
-20. Lixtenşteyn
-21. Maldiv adaları
-22. Marşal adaları
-23. Monako
-24. Montserrat
-25. Niue
-26. Palau
-27. Panama
-28. Samoa
-29. Sent Lusiya
-30. Sent Vinsent və Qrenadin
-31. Sent-Kits və Nevis
-32. Tailand
-33. Tayvan (ÇXR)
-34. Törks və Kaykos adaları
-35. Trinidad və Tobaqo
-36. Vanuatu
-37. Vircin adaları (ABŞ).
+7. Bəhreyn Krallığı
+8. Beliz
+9. Bermud
+10. Britaniya Vircin adaları
+11. Bruney-Darüssalam
+12. Cersi
+13. Cəbəlüttariq
+14. Dominika
+15. Fici
+16. Honq-Konq (ÇXR)
+17. Kabo Verde
+18. Kayman adaları
+19. Qəmər Adaları İttifaqı
+20. Kuk adaları
+21. Labuan (Malayziya)
+22. Qernsi
+23. Qrenada
+24. Liberiya
+25. Lixtenşteyn
+26. Makao (ÇXR)
+27. Maldiv adaları
+28. Marşal adaları
+29. Mavriki
+30. Men adası
+31. Monako
+32. Montserrat
+33. Nauru
+34. Niue
+35. Palau
+36. Panama
+37. Samoa
+38. Sent Lusiya
+39. Sent Vinsent və Qrenadin
+40. Seyşel Adaları
+41. Sent-Kits və Nevis
+42. Tailand
+43. Tayvan (ÇXR)
+44. Törks və Kaykos adaları
+45. Trinidad və Tobaqo
+46. Vanuatu
+47. Vircin adaları (ABŞ).
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 11 iyun 2019-cu il tarixli 724 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 iyun 2019-cu il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 6, maddə 1016)
+2. 18 mart 2023-cü il tarixli 2070 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2023-cü il, “Xalq” qəzeti, 19 mart 2023-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 365)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 iyun 2019-cu il tarixli 724 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Güzəştli vergi tutulan ölkələrin və ərazilərin siyahısı” yeni redaksiyada təsdiq edilmişdir.
@@ -100,3 +111,43 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     38. Törks və Kaykos Adaları
     39. Vanuatu
     40. Vircin Adaları (ABŞ)
+[^2]: 18 mart 2023-cü il tarixli 2070 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Güzəştli vergi tutulan ölkələrin və ərazilərin siyahısı” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Güzəştli vergi tutulan ölkələrin və ərazilərin siyahısı
+    1. Andorra
+    2. Anqila
+    3. Antiqua və Barbuda
+    4. Aruba
+    5. Baham adaları
+    6. Barbados
+    7. Beliz
+    8. Bermud
+    9. Britaniya Vircin adaları
+    10. Cersi
+    11. Cəbəlüttariq
+    12. Dominika
+    13. Fici
+    14. Honq-Konq (ÇXR)
+    15. Kabo Verde
+    16. Kayman adaları
+    17. Kuk adaları
+    18. Qrenada
+    19. Liberiya
+    20. Lixtenşteyn
+    21. Maldiv adaları
+    22. Marşal adaları
+    23. Monako
+    24. Montserrat
+    25. Niue
+    26. Palau
+    27. Panama
+    28. Samoa
+    29. Sent Lusiya
+    30. Sent Vinsent və Qrenadin
+    31. Sent-Kits və Nevis
+    32. Tailand
+    33. Tayvan (ÇXR)
+    34. Törks və Kaykos adaları
+    35. Trinidad və Tobaqo
+    36. Vanuatu
+    37. Vircin adaları (ABŞ).
