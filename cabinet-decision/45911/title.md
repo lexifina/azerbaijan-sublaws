@@ -3,32 +3,32 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 25-ci maddəsinə və Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 28 fevral tarixli 73-1 nömrəli Qərarı ilə təsdiq edilmiş “Yoluxucu, parazitar və kütləvi qeyri-yoluxucu xəstəliklərin əmələ gəlməsi, yaxud yayılması təhlükəsi yarandıqda karantin-təşkilat, profilaktika və digər zəruri tədbirlərin görülməsi Qaydaları”na əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Müəyyən edilsin ki:
 1.1. 2023-cü il 1 may saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
-1.1.1. yük daşımaları istisna olmaqla, ölkə ərazisinə yerüstü və hava nəqliyyatı ilə giriş-çıxışın dayandırılması;
-1.1.2. ölkənin şəhər və rayonlarından yerustü və hava nəqliyyatı ilə sərnişin daşımalarının dayandırılması;[^2]
-1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Mingəçevir, Şəki, Lənkəran şəhərlərinin, Ağstafa, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba və Xaçmaz rayonlarının inzibati ərazisinə giriş-çıxışın dayandırılması;[^3]
-1.1.2-1. mədəniyyət obyektləri, eləcə də kinoteatrlar, teatrlar və konfrans zalları, istirahət və əyləncə məkanları, həmçinin uşaq əyləncə məkanları (bulvar və parkların ərazisində olanlar daxil olmaqla), habelə iri ticarət mərkəzlərinin nəzdindəki uşaq və digər əyləncə mərkəzləri, kinoteatrlar saat 00:00-dək fəaliyyət göstərir;[^4]
+1.1.1. yük daşımaları istisna olmaqla, ölkə ərazisinə yerüstü nəqliyyatla giriş-çıxışın dayandırılması; [^2]
+1.1.2. ölkənin şəhər və rayonlarından yerustü və hava nəqliyyatı ilə sərnişin daşımalarının dayandırılması;[^3]
+1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Mingəçevir, Şəki, Lənkəran şəhərlərinin, Ağstafa, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba və Xaçmaz rayonlarının inzibati ərazisinə giriş-çıxışın dayandırılması;[^4]
+1.1.2-1. mədəniyyət obyektləri, eləcə də kinoteatrlar, teatrlar və konfrans zalları, istirahət və əyləncə məkanları, həmçinin uşaq əyləncə məkanları (bulvar və parkların ərazisində olanlar daxil olmaqla), habelə iri ticarət mərkəzlərinin nəzdindəki uşaq və digər əyləncə mərkəzləri, kinoteatrlar saat 00:00-dək fəaliyyət göstərir;[^5]
 1.1.3. “ASAN xidmət” və “DOST” mərkəzləri istisna olmaqla, digər dövlət orqanlarında (qurumlarında) vətəndaşların yerində qrup və fərdi qaydada qəbulunun dayandırılması;
 1.1.4. dəfn mərasimləri istisna olmaqla, dini ritual xidmətləri, eləcə də mərasim zallarında, çadırlarda və digər qapalı məkanlarda yas mərasimlərinin təşkili və keçirilməsinin qadağan olunması;
-1.1.5. bütün kütləvi tədbirlərin, o cümlədən idman tədbirlərinin keçirilməsinin dayandırılması (tamaşaçıların iştirakı olmadan açıq havada idman yarışlarının oyunlarının keçirilməsi istisna olmaqla);[^5]
+1.1.5. bütün kütləvi tədbirlərin, o cümlədən idman tədbirlərinin keçirilməsinin dayandırılması (tamaşaçıların iştirakı olmadan açıq havada idman yarışlarının oyunlarının keçirilməsi istisna olmaqla);[^6]
 1.1.6. tədbirlərin təşkili üzrə xidmətlərin, o cümlədən bu sahədə müştərinin evində və ya digər məkanlarda ad günləri, toy, nişan və bu kimi mərasimlərin təşkilinin qadağan olunması;
 1.1.7. ictimai yerlərdə, o cümlədən küçələrdə, bulvarlarda, parklarda və digər yerlərdə şəxslərin (yaxın qohumlar, yəni ata-ana, nənə-baba, uşaqlar və bacı-qardaşlar istisna olmaqla) 10 nəfərdən artıq qruplarda cəmləşməsinin qadağan olunması;
 1.1.8. istirahət və əyləncə məkanlarının, həmçinin uşaq əyləncə məkanlarının (bulvar və parkların ərazisindəki daxil olmaqla) fəaliyyətinin dayandırılması;
 1.1.9. muzey və sərgi zalları istisna olmaqla, digər mədəniyyət obyektlərinin, eləcə də kinoteatrların, teatrların və idman zallarının fəaliyyətinin dayandırılması;
-1.1.10. iri ticarət mərkəzlərinin nəzdindəki uşaq və digər əyləncə mərkəzlərinin, kinoteatrların və ictimai iaşə məkanlarının fəaliyyətinin dayandırılması; [^6]
+1.1.10. iri ticarət mərkəzlərinin nəzdindəki uşaq və digər əyləncə mərkəzlərinin, kinoteatrların və ictimai iaşə məkanlarının fəaliyyətinin dayandırılması; [^7]
 1.1.11. ictimai iaşə obyektlərində qəlyan avadanlıqlarından istifadənin qadağan olunması;
 1.1.12. tibb müəssisələrində müalicə alan şəxslərin xəstə yaxınları tərəfindən ziyarətinin qadağan edilməsi;
 1.1.13. idman, sağlamlıq-bərpa üzrə xidmətlərin dayandırılması (bu sahədə tibbi xidmətlər istisna olmaqla);
-1.1.14. masaj və hamam xidmətlərinin göstərilməsinin dayandırılması;[^7]
-1.1.15. 2021-ci il 4 sentyabr saat 00:00-dan 6 sentyabr saat 06:00-dək, 11 sentyabr saat 00:00-dan 13 sentyabr saat 06:00-dək, 18 sentyabr saat 00:00-dan 20 sentyabr saat 06:00-dək, 25 sentyabr saat 00:00-dan 27 sentyabr saat 06:00-dək, 2 oktyabr saat 00:00-dan 4 oktyabr saat 06:00-dək, 9 oktyabr saat 00:00-dan 11 oktyabr saat 06:00-dək, 16 oktyabr saat 00:00-dan 18 oktyabr saat 06:00-dək, 23 oktyabr saat 00:00-dan 25 oktyabr saat 06:00-dək, 30 oktyabr saat 00:00-dan 1 noyabr saat 06:00-dək ictimai nəqliyyatda, həmçinin Bakı Metropolitenində sərnişindaşıma fəaliyyətinin dayandırılması.[^8]
-1.1.16. 2020-ci il 21 noyabr saat 00:00-dan 23 noyabr saat 06:00-dək, 28 noyabr saat 00:00-dan 30 noyabr saat 06:00-dək, 5 dekabr saat 00:00-dan 7 dekabr saat 06:00-dək, 12 dekabr saat 00:00-dan 14 dekabr saat 06:00-dək, 19 dekabr saat 00:00-dan 21 dekabr saat 06:00-dək, 26 dekabr saat 00:00-dan 28 dekabr saat 06:00-dək bu Qərarın 1 nömrəli əlavəsində nəzərdə tutulan sahələr istisna olmaqla, digər sahələrdə və istiqamətlərdə fəaliyyətin dayandırılması.[^9]
-1.2. Bu Qərarın 1.1-ci bəndində göstərilənlərlə yanaşı, sərtləşdirilmiş xüsusi karantin rejimində Bakı, Sumqayıt şəhərlərinin və Abşeron rayonunun ərazisində həmçinin aşağıdakı məhdudiyyətlər tətbiq edilir: [^10]
+1.1.14. masaj və hamam xidmətlərinin göstərilməsinin dayandırılması;[^8]
+1.1.15. 2021-ci il 4 sentyabr saat 00:00-dan 6 sentyabr saat 06:00-dək, 11 sentyabr saat 00:00-dan 13 sentyabr saat 06:00-dək, 18 sentyabr saat 00:00-dan 20 sentyabr saat 06:00-dək, 25 sentyabr saat 00:00-dan 27 sentyabr saat 06:00-dək, 2 oktyabr saat 00:00-dan 4 oktyabr saat 06:00-dək, 9 oktyabr saat 00:00-dan 11 oktyabr saat 06:00-dək, 16 oktyabr saat 00:00-dan 18 oktyabr saat 06:00-dək, 23 oktyabr saat 00:00-dan 25 oktyabr saat 06:00-dək, 30 oktyabr saat 00:00-dan 1 noyabr saat 06:00-dək ictimai nəqliyyatda, həmçinin Bakı Metropolitenində sərnişindaşıma fəaliyyətinin dayandırılması.[^9]
+1.1.16. 2020-ci il 21 noyabr saat 00:00-dan 23 noyabr saat 06:00-dək, 28 noyabr saat 00:00-dan 30 noyabr saat 06:00-dək, 5 dekabr saat 00:00-dan 7 dekabr saat 06:00-dək, 12 dekabr saat 00:00-dan 14 dekabr saat 06:00-dək, 19 dekabr saat 00:00-dan 21 dekabr saat 06:00-dək, 26 dekabr saat 00:00-dan 28 dekabr saat 06:00-dək bu Qərarın 1 nömrəli əlavəsində nəzərdə tutulan sahələr istisna olmaqla, digər sahələrdə və istiqamətlərdə fəaliyyətin dayandırılması.[^10]
+1.2. Bu Qərarın 1.1-ci bəndində göstərilənlərlə yanaşı, sərtləşdirilmiş xüsusi karantin rejimində Bakı, Sumqayıt şəhərlərinin və Abşeron rayonunun ərazisində həmçinin aşağıdakı məhdudiyyətlər tətbiq edilir: [^11]
 1.2.1. nəzdindəki ərzaq mağazaları və apteklər istisna olmaqla, iri ticarət mərkəzlərinin fəaliyyətinin dayandırılması;
 1.2.2. ictimai iaşə obyektlərində, eləcə də restoran, kafe, çay evləri və bu kimi digər məkanlarda müştərilərə saat 00:00-dan 09:00-dək yerində xidmətin dayandırılması, qəlyan avadanlıqlarından istifadənin və hər bir masa arxasında 6 nəfərdən artıq toplaşmağın qadağan edilməsi;
 1.2.3. 10 nəfərdən artıq şəxsin iştirakı ilə keçirilən tədris və repetitor xidmətlərinin həyata keçirilməsi;
 1.2.4. çimərliklərin ərazisində hovuzların, su attraksionlarının və idman oyunu yerlərinin fəaliyyəti;
-1.2.5. 7 noyabr saat 00:00-dan 9 noyabr saat 06:00-dək, 14 noyabr saat 00:00-dan 16 noyabr saat 06:00-dək, 21 noyabr saat 00:00-dan 23 noyabr saat 06:00-dək və 28 noyabr saat 00:00-dan 30 noyabr saat 06:00-dək ictimai nəqliyyatın hərəkətinin dayandırılması;[^11]
-1.2.6. Bakı Metropolitenində sərnişindaşıma fəaliyyətinin dayandırılması.[^12]
-1.3. Bu Qərarın 1.1-ci bəndində göstərilənlərlə yanaşı, sərtləşdirilmiş xüsusi karantin rejimi dövründə Şəki, Lənkəran şəhərlərinin, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba, Xaçmaz rayonlarının inzibati ərazisində 2020-ci il 14 dekabr saat 06:00-dək bu Qərarın 2 nömrəli əlavəsində nəzərdə tutulan sahələr istisna olmaqla, digər sahələrdə və istiqamətlərdə fəaliyyət dayandırılır.[^13]
+1.2.5. 7 noyabr saat 00:00-dan 9 noyabr saat 06:00-dək, 14 noyabr saat 00:00-dan 16 noyabr saat 06:00-dək, 21 noyabr saat 00:00-dan 23 noyabr saat 06:00-dək və 28 noyabr saat 00:00-dan 30 noyabr saat 06:00-dək ictimai nəqliyyatın hərəkətinin dayandırılması;[^12]
+1.2.6. Bakı Metropolitenində sərnişindaşıma fəaliyyətinin dayandırılması.[^13]
+1.3. Bu Qərarın 1.1-ci bəndində göstərilənlərlə yanaşı, sərtləşdirilmiş xüsusi karantin rejimi dövründə Şəki, Lənkəran şəhərlərinin, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba, Xaçmaz rayonlarının inzibati ərazisində 2020-ci il 14 dekabr saat 06:00-dək bu Qərarın 2 nömrəli əlavəsində nəzərdə tutulan sahələr istisna olmaqla, digər sahələrdə və istiqamətlərdə fəaliyyət dayandırılır.[^14]
 2. Bu Qərarla müəyyən edilmiş tələblərin pozulmasına görə fiziki, hüquqi və vəzifəli şəxslər Azərbaycan Respublikasının İnzibati Xətalar və Cinayət məcəllələrində nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
 3. Bu Qərarla müəyyən edilmiş tələblərə riayət olunmasına nəzarət Azərbaycan Respublikasının Daxili İşlər Nazirliyi tərəfindən həyata keçirilir.
 4. “Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 16 may tarixli 178 nömrəli Qərarının 1-ci hissəsi ləğv edilsin.
@@ -61,7 +61,7 @@ Fəaliyyətinə icazə verilən sahələr
 6. apteklərin, ərzaq mağazalarının (bazarlar və yarmarkalar istisna olmaqla), yanacaqdoldurma məntəqələrinin fəaliyyəti;
 7. kütləvi informasiya vasitələrinin fəaliyyəti;
 8. mühafizə xidmətləri.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 6 noyabr tarixli 443 nömrəli Qərarına 2 nömrəli əlavə[^14]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 6 noyabr tarixli 443 nömrəli Qərarına 2 nömrəli əlavə[^15]
 Fəaliyyətinə icazə verilən sahələr
 1. hüquq mühafizə, məhkəmə orqanlarının, hərbi xidmət nəzərdə tutulmuş orqanların və vəkillərin fəaliyyəti;
 2. digər dövlət orqanlarının (qurumlarının) fəaliyyəti (Nazirlər Kabineti tərəfindən müəyyən edilən say həddi nəzərə alınmaqla);
@@ -112,6 +112,7 @@ Fəaliyyətinə icazə verilən sahələr
 35. 27 oktyabr 2022-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 27 oktyabr 2022-ci il, “Xalq” qəzeti, 28 oktyabr 2022-ci il, № 236, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1225)
 36. 22 dekabr 2022-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 22 dekabr 2022-ci il)
 37. 21 fevral 2023-cü il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 fevral 2023-cü il, “Xalq” qəzeti, 23 fevral 2023-cü il, № 41)
+38. 27 mart 2023-cü il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 27 mart 2023-cü il, “Xalq” qəzeti, 29 mart 2023-cü il, № 63)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin mətnində “30 sentyabr saat 00:00-dək” sözləri “2 noyabr saat 06:00-dək” sözləri ilə əvəz edilmişdir.
@@ -134,20 +135,21 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     27 oktyabr 2022-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “2022-ci il 1 noyabr” sözləri “2023-cü il 1 yanvar” sözləri ilə əvəz edilmişdir.
     22 dekabr 2022-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “1 yanvar” sözləri “1 mart” sözləri ilə əvəz edilmişdir.
     21 fevral 2023-cü il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndində “1 mart” sözləri “1 may” sözləri ilə əvəz edilmişdir.
-[^2]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-ci, 1.1.2-1-ci, 1.1.6-cı, 1.1.13-cü, 1.2.1-ci, 1.2.4-cü, 1.2.6-cı yarımbəndlər və 1.3-cü bənd ləğv edilmişdir.
-[^3]: 13 oktyabr 2020-ci il tarixli 386 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
+[^2]: 27 mart 2023-cü il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.1-ci yarımbəndində “və hava nəqliyyatı ilə” sözləri “nəqliyyatla” sözü ilə əvəz edilmişdir.
+[^3]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-ci, 1.1.2-1-ci, 1.1.6-cı, 1.1.13-cü, 1.2.1-ci, 1.2.4-cü, 1.2.6-cı yarımbəndlər və 1.3-cü bənd ləğv edilmişdir.
+[^4]: 13 oktyabr 2020-ci il tarixli 386 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
     14 oktyabr 2020-ci il tarixli 390 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci yarımbəndə “Kiş kəndinə,” sözlərindən sonra “Lənkəran rayonunun Şağlaküçə və Şıxəkəran kəndlərinə, Quba şəhərinə, Quba rayonunun Rustov və Zərdabi kəndlərinə” sözləri əlavə edilmişdir.
     23 oktyabr 2020-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci yarımbəndə “və Zərdabi kəndlərinə” sözlərindən sonra “, Mingəçevir şəhərinə, Ağstafa, Biləsuvar, Xaçmaz, İsmayıllı, Qax, Zaqatala rayonlarına” sözləri əlavə edilmişdir.
     28 oktyabr 2020-ci il tarixli 426 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci yarımbəndə “Lənkəran rayonunun” sözlərindən əvvəl “Lənkəran şəhərinə,” sözləri, “Zaqatala” sözündən sonra “, Cəlilabad, Masallı” sözləri əlavə edilmişdir.
     6 noyabr 2020-ci il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Şəki şəhərinə və Kiş kəndinə, Lənkəran şəhərinə, Lənkəran rayonunun Şağlaküçə və Şıxəkəran kəndlərinə, Quba şəhərinə, Quba rayonunun Rustov və Zərdabi kəndlərinə, Mingəçevir şəhərinə, Ağstafa, Biləsuvar, Xaçmaz, İsmayıllı, Qax, Zaqatala, Cəlilabad, Masallı rayonlarına giriş-çıxışın dayandırılması;
-[^4]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
+[^5]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
     5 mart 2022-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-1-ci, 1.1.3 - 1.1.5-ci, 1.1.11-ci, 1.1.14-cü, 1.2.2-ci və 1.2.3-cü yarımbəndləri ləğv edilmişdir.
-[^5]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.5-ci yarımbənddə “mədəni-idman” sözləri “idman” sözü ilə əvəz edilmişdir.
-[^6]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.10-cu yarımbənddən “və ictimai iaşə məkanlarının” sözləri çıxarılmışdır.
-[^7]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.14-cü yarımbənddən “və hamam” sözləri çıxarılmışdır.
-[^8]: 14 oktyabr 2020-ci il tarixli 387 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.14-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.1.15-ci yarımbənd əlavə edilmişdir.
+[^6]: 24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.5-ci yarımbənddə “mədəni-idman” sözləri “idman” sözü ilə əvəz edilmişdir.
+[^7]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.10-cu yarımbənddən “və ictimai iaşə məkanlarının” sözləri çıxarılmışdır.
+[^8]: 11 dekabr 2021-ci il tarixli 389 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.14-cü yarımbənddən “və hamam” sözləri çıxarılmışdır.
+[^9]: 14 oktyabr 2020-ci il tarixli 387 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.14-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.1.15-ci yarımbənd əlavə edilmişdir.
     23 oktyabr 2020-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbəndə “Quba” sözündən sonra “, Ağstafa, Biləsuvar, Xaçmaz, İsmayıllı, Qax, Zaqatala” sözləri əlavə edilmişdir.
     28 oktyabr 2020-ci il tarixli 426 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbəndə “Zaqatala” sözündən sonra “, Cəlilabad, Masallı” sözləri əlavə edilmişdir.
     28 oktyabr 2020-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbənd yeni redaksiyada verilmişdir.
@@ -185,18 +187,18 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     1.1.15. 2021-ci il 31 iyul saat 00:00-dan 2 avqust saat 06:00-dək, 7 avqust saat 00:00-dan 9 avqust saat 06:00-dək, 14 avqust saat 00:00-dan 16 avqust saat 06:00-dək, 21 avqust saat 00:00-dan 23 avqust saat 06:00-dək, 28 avqust saat 00:00-dan 30 avqust saat 06:00-dək ictimai nəqliyyatda, həmçinin Bakı Metropolitenində sərnişindaşıma fəaliyyətinin dayandırılması.
     24 sentyabr 2021-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.8-1.1.10-cu və 1.1.15-ci yarımbəndlər ləğv edilmişdir.
-[^9]: 19 noyabr 2020-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.1.16-cı yarımbənd əlavə edilmişdir.
+[^10]: 19 noyabr 2020-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.15-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.1.16-cı yarımbənd əlavə edilmişdir.
     8 dekabr 2020-ci il tarixli 488 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.16-cı yarımbənd ləğv edilmişdir.
-[^10]: 20 iyun 2022-ci il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2-ci bənd və 1.1.7-ci yarımbənd ləğv edilmişdir.
-[^11]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2.5-ci yarımbənd yeni redaksiyada verilmişdir.
+[^11]: 20 iyun 2022-ci il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2-ci bənd və 1.1.7-ci yarımbənd ləğv edilmişdir.
+[^12]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2.5-ci yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.2.5. 2020-ci il 19 sentyabr saat 00:00-dan 21 sentyabr saat 06:00-dək, 26 sentyabr saat 00:00-dan 28 sentyabr saat 06:00-dək ictimai nəqliyyatın hərəkətinin və Bakı Metropolitenində sərnişindaşıma fəaliyyətinin dayandırılması.
     28 oktyabr 2020-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2.5-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     1.2.5. 2020-ci il 3 oktyabr saat 00:00-dan 5 oktyabr saat 06:00-dək, 10 oktyabr saat 00:00-dan 12 oktyabr saat 06:00-dək, 17 oktyabr saat 00:00-dan 19 oktyabr saat 06:00-dək, 24 oktyabr saat 00:00-dan 26 oktyabr saat 06:00-dək və 31 oktyabr saat 00:00-dan 2 noyabr saat 06:00-dək ictimai nəqliyyatın hərəkətinin dayandırılması;
     19 noyabr 2020-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2.5-ci yarımbənd ləğv edilmişdir.
-[^12]: 16 oktyabr 2020-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2.5-ci yarımbəndindən “və Bakı Metropolitenində sərnişindaşıma fəaliyyətinin” sözləri çıxarılmışdır, həmin yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.2.6-cı yarımbənd əlavə edilmişdir.
-[^13]: 6 noyabr 2020-ci il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
+[^13]: 16 oktyabr 2020-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2.5-ci yarımbəndindən “və Bakı Metropolitenində sərnişindaşıma fəaliyyətinin” sözləri çıxarılmışdır, həmin yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.2.6-cı yarımbənd əlavə edilmişdir.
+[^14]: 6 noyabr 2020-ci il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
     19 noyabr 2020-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.3-cü bənddə “23 noyabr” sözləri “7 dekabr” sözləri ilə əvəz edilmişdir və həmin bəndə “bu Qərarın” sözlərindən sonra “2 nömrəli” sözləri əlavə edilmişdir.
     5 dekabr 2020-ci il tarixli 484 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.3-cü bənddə “7 dekabr” sözləri “14 dekabr” sözləri ilə əvəz edilmişdir.
-[^14]: 19 noyabr 2020-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın əlavəsində “əlavə” sözü “2 nömrəli əlavə” sözləri ilə əvəz edilmişdir.
+[^15]: 19 noyabr 2020-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın əlavəsində “əlavə” sözü “2 nömrəli əlavə” sözləri ilə əvəz edilmişdir.
