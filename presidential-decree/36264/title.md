@@ -85,20 +85,20 @@ Qeyd: Agentlik 2017-ci il avqustun 1-dək açıq məkanda reklam yerləşdirmək
 2.3.1. müvafiq sahədə normativ hüquqi aktın layihəsinin qəbul olunması, aktda dəyişikliklər edilməsi, aktın şərh edilməsi, qüvvəsinin dayandırılması və ya ləğvi haqqında aidiyyəti üzrə təklif vermək;[^19]
 2.3.1-1. müvafiq sahədə beynəlxalq müqavilələrə Azərbaycan Respublikasının tərəfdar çıxması barədə təkliflər vermək; [^20]
 2.3.1-2. açıq məkanda yerləşdirilmiş reklam qurğularının və yayımlanan reklamların qanunvericiliyin tələblərinə uyğunluğunu yoxlamaq, onların həmin tələblərə uyğunlaşdırılması üçün göstərişlər vermək, bunun nəticəsi olmadıqda, belə reklam qurğularının sökülməsi barədə qərar qəbul etmək, reklamın yerləşdirilməsinə verilmiş icazəyə münasibətdə isə “Lisenziyalar və icazələr haqqında”, habelə “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikasının qanunlarında nəzərdə tutulmuş tədbirlər görmək;
-2.3.2. açıq məkanda reklam yerləşdirməyə icazə verilməsinə görə tutulan dövlət rüsumunun Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hissəsini əldə etmək;
-2.3.2-1. açıq məkanda reklam yerləşdirməyə icazə verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə və qaydada dövlət rüsumu, habelə “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, açıq məkanda reklam yayımına görə müvafiq məbləğdə haqq tutmaq;[^21]
+2.3.2. açıq məkanda reklam yerləşdirməyə icazə verilməsinə görə tutulan dövlət rüsumunun Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hissəsini əldə etmək;[^21]
+2.3.2-1. açıq məkanda reklam yerləşdirməyə icazə verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə və qaydada dövlət rüsumu, habelə “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, açıq məkanda reklam yayımına görə müvafiq məbləğdə haqq tutmaq;[^22]
 2.3.3. müqavilə əsasında ekspertləri və mütəxəssisləri öz fəaliyyətinə cəlb etmək;
 2.3.4. beynəlxalq təcrübənin tətbiqi imkanlarının araşdırılması məqsədilə beynəlxalq təşkilatlarla, xarici dövlətlərin aidiyyəti dövlət orqanları (qurumları) və reklam yayıcıları ilə əməkdaşlıq etmək, xarici dövlətlərin müvafiq təcrübəsini öyrənmək;
-2.3.5. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı araşdırmalar aparmaq, işçi qruplar və komissiyalar yaratmaq;[^22]
+2.3.5. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı araşdırmalar aparmaq, işçi qruplar və komissiyalar yaratmaq;[^23]
 2.3.6. dövlət orqan və qurumlarına, yerli özünüidarəetmə orqanlarına, hüquqi və fiziki şəxslərə zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
-2.3.7. fəaliyyət istiqamətləri üzrə rəy və təkliflər vermək, təhlillər və ümumiləşdirmələr aparmaq, analitik materiallar hazırlamaq;[^23]
+2.3.7. fəaliyyət istiqamətləri üzrə rəy və təkliflər vermək, təhlillər və ümumiləşdirmələr aparmaq, analitik materiallar hazırlamaq;[^24]
 2.3.8. fəaliyyət istiqamətlərinə uyğun olaraq konfranslar, müşavirələr, seminarlar keçirmək və digər tədbirlər təşkil etmək;
-2.3.8-1. əməkdaşlarını dövlət təltiflərinə və digər mükafatlara təqdim etmək, onların həvəsləndirilməsi üçün tədbirlər görmək; [^24]
+2.3.8-1. əməkdaşlarını dövlət təltiflərinə və digər mükafatlara təqdim etmək, onların həvəsləndirilməsi üçün tədbirlər görmək; [^25]
 2.3.8-2. xüsusi bülletenlər və digər nəşrlər buraxmaq;
 2.3.9. vəzifələrinin yerinə yetirilməsi məqsədilə təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;
 2.3.10. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
 3. Agentliyin idarə olunması
-3.1. Agentlik öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir. [^25]
+3.1. Agentlik öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir. [^26]
 3.2. Agentliyin idarəetmə orqanı İdarə Heyətidir.
 3.3. İdarə Heyəti Agentliyə ümumi rəhbərliyi və nəzarəti həyata keçirir. İdarə Heyətinin tərkibi üç üzvdən – Azərbaycan Respublikası Prezidentinin vəzifəyə təyin və vəzifədən azad etdiyi İdarə Heyəti sədrindən və sədrin iki müavinindən ibarətdir.
 3.4. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti üzvləri arasından sədrin müəyyən etdiyi şəxs icra edir.
@@ -152,16 +152,16 @@ Qeyd: Agentlik 2017-ci il avqustun 1-dək açıq məkanda reklam yerləşdirmək
 4.1. Agentliyin nizamnamə fondu 10 000 (on min) manatdır.
 4.2. Agentliyin əmlakı təsisçi tərəfindən ödənilən nizamnamə fondundan, təsisçinin ona verdiyi digər əmlakdan, ilkin mərhələdə saxlanma xərclərinin maliyyələşdirilməsi üçün dövlət büdcəsindən ayrılan vəsaitdən, habelə fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitlərdən formalaşır.
 4.3. Agentlik əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
-4.4. Agentlik açıq məkanda reklam yerləşdirməyə icazə verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə və qaydada dövlət rüsumu tutur. Həmin dövlət rüsumunun Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən hissəsi Agentliyin fəaliyyətinin, o cümlədən işçilərinin əməkhaqqı fondunun maliyyələşdirilməsi məqsədi ilə Agentliyin hesabına köçürülür.
-4.4-1. Agentlik “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.2-3-cü maddəsinə uyğun olaraq açıq məkanda reklam yayımına görə müvafiq məbləğdə haqq tutur.[^26]
-4.5. Agentliyin məhsullarının (mallarının, işlərinin, xidmətlərinin) qiymətləri (açıq məkanda reklam yayımına görə haqqın məbləği istisna olmaqla) dövlət tərəfindən tənzimlənmir.[^27]
-4.6. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun təsərrüfat cəmiyyətlərinin, idarə, filial və nümayəndəliklərinin fəaliyyətindən əldə edilmiş mənfəəti üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin mənfəəti yalnız Azərbaycan Respublikası Prezidentinin qərarı ilə dövlət büdcəsinə köçürülə bilər. [^28]
+4.4. Agentlik açıq məkanda reklam yerləşdirməyə icazə verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə və qaydada dövlət rüsumu tutur. Həmin dövlət rüsumunun Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən hissəsi Agentliyin fəaliyyətinin, o cümlədən işçilərinin əməkhaqqı fondunun maliyyələşdirilməsi məqsədi ilə Agentliyin hesabına köçürülür.[^27]
+4.4-1. Agentlik “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.2-3-cü maddəsinə uyğun olaraq açıq məkanda reklam yayımına görə müvafiq məbləğdə haqq tutur.[^28]
+4.5. Agentliyin məhsullarının (mallarının, işlərinin, xidmətlərinin) qiymətləri (açıq məkanda reklam yayımına görə haqqın məbləği istisna olmaqla) dövlət tərəfindən tənzimlənmir.[^29]
+4.6. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun təsərrüfat cəmiyyətlərinin, idarə, filial və nümayəndəliklərinin fəaliyyətindən əldə edilmiş mənfəəti üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin mənfəəti yalnız Azərbaycan Respublikası Prezidentinin qərarı ilə dövlət büdcəsinə köçürülə bilər. [^30]
 5. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
-5.1. Agentliyin fəaliyyətinə nəzarət Azərbaycan Respublikasının Prezidenti, həmçinin illik maliyyə hesabatlarının təsdiqi çərçivəsində Azərbaycan Respublikasının Nazirlər Kabineti, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti tərəfindən həyata keçirilir. [^29]
+5.1. Agentliyin fəaliyyətinə nəzarət Azərbaycan Respublikasının Prezidenti, həmçinin illik maliyyə hesabatlarının təsdiqi çərçivəsində Azərbaycan Respublikasının Nazirlər Kabineti, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti tərəfindən həyata keçirilir. [^31]
 5.2. Agentliyin fəaliyyətinə dair illik hesabat Azərbaycan Respublikasının Prezidentinə təqdim edilir.
 6. Agentlikdə uçot və hesabat
 6.1. Agentlik “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanunu ilə publik hüquqi şəxslər üçün müəyyən edilmiş qaydada mühasibat uçotunu aparır, maliyyə hesabatlarını tərtib, təqdim və dərc edir.
-6.2. Agentlik “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir. [^30]
+6.2. Agentlik “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir. [^32]
 6.3. Agentlik idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.
 6.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 7. Agentliyin ləğvi və yenidən təşkili
@@ -170,6 +170,8 @@ Agentliyin ləğvi və yenidən təşkili Azərbaycan Respublikasının Preziden
 1. 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 20 dekabr 2017-ci il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 12, I kitab, maddə 2309)
 2. 27 noyabr 2018-ci il tarixli 376 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2289)
 3. 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 oktyabr 2019-cu il, № 232, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 10, maddə 1588)
+4. 29 dekabr 2021-ci il tarixli 1539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1404)
+5. 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 374)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1.1-ci yarımbəndə “edilməsi” sözündən sonra “, onların dəyişdirilməsi” sözləri əlavə edilmişdir.
@@ -213,18 +215,19 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     2.3.1. müvafiq sahəyə aid hüquqi aktların layihələrini hazırlamaq və aidiyyəti üzrə təqdim etmək, həmçinin onların hazırlanmasında iştirak etmək;
 [^20]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 2.3.1-1-ci və 2.3.1-2-ci yarımbəndlər əlavə edilmişdir.
-[^21]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 2.3.2-1-ci yarımbənd əlavə edilmişdir.
+[^21]: 29 dekabr 2021-ci il tarixli 1539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 2.3.2-ci yarımbənd ləğv edilmişdir.
+[^22]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 2.3.2-1-ci yarımbənd əlavə edilmişdir.
     17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 2.3.2-1-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.3.2-1. açıq məkanda reklam yayımına görə haqq tutmaq;
-[^22]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 2.3.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^23]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 2.3.5-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.3.5. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı araşdırmaların və texniki ekspertizaların aparılması, məsləhət xidmətləri göstərilməsi üçün elmi tədqiqat və təhsil müəssisələri ilə əməkdaşlıq etmək, işçi qruplar, komissiyalar və elmi-texniki şura yaratmaq;
-[^23]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 2.3.7-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^24]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 2.3.7-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.3.7. müvafiq sahə üzrə analitik materiallar hazırlamaq, tədqiqatlar aparmaq, təkliflər vermək;
-[^24]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 2.3.8-1-ci və 2.3.8-2-ci yarımbəndlər əlavə edilmişdir.
-[^25]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.6.3-1-ci yarımbənd əlavə edilmişdir.
+[^25]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 2.3.8-1-ci və 2.3.8-2-ci yarımbəndlər əlavə edilmişdir.
+[^26]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 3.6.3-1-ci yarımbənd əlavə edilmişdir.
     17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 3-cü hissənin mətni yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.1. Agentliyi Müşahidə Şurası və direktor idarə edirlər.
@@ -270,9 +273,10 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.13.13. Agentliyin fəaliyyət istiqamətləri üzrə məşvərətçi komitələr və işçi qruplar yaradır;
     3.13.14. Şuranın səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar verir.
     3.14. Agentlik öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
-[^26]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 4.4-1-ci bənd əlavə edilmişdir.
+[^27]: 29 dekabr 2021-ci il tarixli 1539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 4.4-cü bəndin ikinci cümləsi ləğv edilmişdir.
+[^28]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nə yeni məzmunda 4.4-1-ci bənd əlavə edilmişdir.
     17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 4.4-1-ci bəndə “Agentlik” sözündən sonra “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.2-3-cü maddəsinə uyğun olaraq” sözləri əlavə edilmişdir.
-[^27]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 4.5-ci bəndinə “qiymətləri” sözündən sonra “(açıq məkanda reklam yayımına görə haqqın məbləği istisna olmaqla)” sözləri əlavə edilmişdir.
-[^28]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 4.6-сı bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.
-[^29]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 5.1-ci bəndinə “Kabineti” sözündən sonra “, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti” sözləri əlavə edilmişdir.
-[^30]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 6.2-ci bəndində “, statistik uçot aparır və statistik hesabatlar tərtib” sözləri “statistik hesabatları tərtib və təqdim” sözləri ilə əvəz edilmişdir.
+[^29]: 19 dekabr 2017-ci il tarixli 1741 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 4.5-ci bəndinə “qiymətləri” sözündən sonra “(açıq məkanda reklam yayımına görə haqqın məbləği istisna olmaqla)” sözləri əlavə edilmişdir.
+[^30]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 4.6-сı bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^31]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 5.1-ci bəndinə “Kabineti” sözündən sonra “, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti” sözləri əlavə edilmişdir.
+[^32]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Reklam Agentliyinin Nizamnaməsi”nin 6.2-ci bəndində “, statistik uçot aparır və statistik hesabatlar tərtib” sözləri “statistik hesabatları tərtib və təqdim” sözləri ilə əvəz edilmişdir.
