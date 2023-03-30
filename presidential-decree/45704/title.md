@@ -35,6 +35,7 @@ Bakı şəhəri, 18 avqust 2020-ci il
 2.1.6. daşınmaz əmlakın mülkiyyət növü;
 2.1.7. daşınmaz əmlak üzərində hüququn növü;
 2.1.8. daşınmaz əmlakın ümumi sahəsi (kvadratmetrlə);
+2.1.8-1. daşınmaz əmlakın dünya, ölkə və yerli əhəmiyyətli tarix və mədəniyyət abidəsi olub-olmaması barədə qeyd;[^1]
 2.1.9. torpaq sahəsinin mülkiyyət növü;
 2.1.10. torpaq sahəsi üzərində hüququn növü;
 2.1.11. torpaq sahəsinin kateqoriyası (Azərbaycan Respublikasının Torpaq Məcəlləsi ilə müəyyən edilmiş kateqoriyalardan biri);
@@ -56,3 +57,8 @@ Bakı şəhəri, 18 avqust 2020-ci il
 2.2.6. daşınmaz əmlak üzərində qüvvədə olan digər hüquqlar (olduqda).
 2.3. İpoteka saxlayanın hüquqları ipoteka kağızı ilə rəsmiləşdirildikdə, ipotekanın dövlət qeydiyyatı zamanı dövlət reyestrindən elektron çıxarışda bu barədə məlumat göstərilir.
 2.4. Daşınmaz əmlak ümumi mülkiyyətdə olduğu halda elektron çıxarış hər bir mülkiyyətçiyə təqdim edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 374)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqların dövlət qeydiyyatı haqqında daşınmaz əmlakın dövlət reyestrindən elektron çıxarış”ın məzmunu”na yeni məzmunda 2.1.8-1-ci yarımbənd əlavə edilmişdir.

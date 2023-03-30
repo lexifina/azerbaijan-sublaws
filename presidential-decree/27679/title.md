@@ -35,7 +35,7 @@ Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi
 2.2.3. Azərbaycan Respublikasında mədəni, dini müxtəlifliyin tolerant əsaslarının elmi təhlilini aparmaq və qorunub saxlanması yollarını müəyyənləşdirmək;
 2.2.4. müxtəlif bölgələrə aid mədəni irsi öyrənmək, onların müasir dövrdə ahəngdar inkişafının təmin edilməsinə, vətəndaş cəmiyyətinin potensialından istifadə edərək tarix, mədəniyyət və dini abidələrin qorunub saxlanması prosesinə dəstək vermək;
 2.2.5. multikultural həyatda müxtəlif bölgələrə aid mədəniyyətlərin bir-birinə təmas dərəcəsini öyrənmək və təşviq etmək;
-2.2.6. aidiyyəti elmi qurumlarla əlaqəli şəkildə Azərbaycan Respublikasının müxtəlif bölgələrində qədim mədəniyyət izlərini axtarmaq (arxeoloji tədqiqatları “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq təşkil etmək), mədəni, etnoqrafik irsin toplanıb elmi şəkildə öyrənilməsini və qorunmasını həyata keçirmək;
+2.2.6. aidiyyəti elmi qurumlarla əlaqəli şəkildə Azərbaycan Respublikasının müxtəlif bölgələrində qədim mədəniyyət izlərini axtarmaq (arxeoloji tədqiqatları “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa, Şuşa şəhərinin ərazisində həmçinin “Azərbaycanın mədəniyyət paytaxtı - Şuşa şəhəri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq təşkil etmək), mədəni, etnoqrafik irsin toplanıb elmi şəkildə öyrənilməsini və qorunmasını həyata keçirmək;[^1]
 2.2.7. təhsil, mədəniyyət, elm və digər sosial sahələrdə özünü göstərən, şəxsiyyətin mənəvi bütövlüyünün həmahəng inkişafına mane olan müəyyən çatışmazlıqların sistemli şəkildə aradan qaldırılması istiqamətində layihələr gerçəkləşdirmək;
 2.2.8. müxtəlif dinlərə mənsub gənc din xadimlərinin peşəkar dini, dünyəvi biliklərinin artırılması istiqamətində tədbirlər həyata keçirmək;
 2.2.9. Azərbaycan Respublikasının multikultural nailiyyətlərinin beynəlxalq mütəxəssislər tərəfindən öyrənilərək xarici ölkələrdə təbliğini təmin etmək;
@@ -130,3 +130,8 @@ Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi
 7. Mərkəzin yenidən təşkili və ləğvi
 7.1. Mərkəzin yenidən təşkili və ləğvi Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir.
 7.2. Mərkəz ləğv edildikdə onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 374)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi”nin 2.2.6-cı yarımbəndinə “Qanununa” sözündən sonra “, Şuşa şəhərinin ərazisində həmçinin “Azərbaycanın mədəniyyət paytaxtı - Şuşa şəhəri haqqında” Azərbaycan Respublikasının Qanununa” sözləri əlavə edilmişdir.
