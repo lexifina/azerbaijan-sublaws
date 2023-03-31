@@ -24,12 +24,10 @@ QƏRARA ALIR:
 15. Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 27 aprel 2019-cu il tarixli 05 nömrəli Qərarının 3-cü bəndi ləğv edilsin.
 16. Kollegiyanın məsul katibi Asif Əbdüləzimov bu Qərarın surətinin aidiyyəti üzrə göndərilməsini təmin etsin.
 17. Bu Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
-Əsas: Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust
-2020-ci il tarixli iclasının protokolu.
+Əsas: Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli iclasının protokolu.
 Kollegiyanın sədri | Qoşqar Təhməzli
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Qida təhlükəsizliyi şöbəsinin
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Qida təhlükəsizliyi şöbəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Qida təhlükəsizliyi şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -103,8 +101,7 @@ Qida təhlükəsizliyi şöbəsinin
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Qida zəncirinə nəzarət və regional bölmələrlə iş şöbəsinin
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Qida zəncirinə nəzarət və regional bölmələrlə iş şöbəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Qida zəncirinə nəzarət və regional bölmələrlə iş şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -266,8 +263,7 @@ Qeydiyyat və sahibkarlarla iş şöbəsinin
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Maliyyə və təminat şöbəsinin
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Maliyyə və təminat şöbəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Maliyyə və təminat şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -342,8 +338,7 @@ Maliyyə və təminat şöbəsinin
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin
-Beynəlxalq əlaqələr və protokol şöbəsi haqqında
+Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Beynəlxalq əlaqələr və protokol şöbəsi haqqında
 ƏSASNAMƏ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Beynəlxalq əlaqələr və protokol şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -419,8 +414,7 @@ Beynəlxalq əlaqələr və protokol şöbəsi haqqında
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Hüquq, kadr və icraya nəzarət şöbəsinin
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Hüquq, kadr və icraya nəzarət şöbəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Hüquq, kadr və icraya nəzarət şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -451,7 +445,7 @@ Hüquq, kadr və icraya nəzarət şöbəsinin
 3.0.10. qida təhlükəsizliyi üzrə qanunvericiliyin təkmilləşdirilməsi ilə bağlı Agentlik Aparatının struktur bölmələri və strukturuna daxil olan qurumlardan daxil olmuş təklifləri ümumiləşdirib rəhbərliyə təqdim etmək;
 3.0.11. Agentliyin hüquqi aktlarının Azərbaycan Respublikasının Hüquqi Aktlarının Dövlət Reyestrinə daxil edilməsi üçün qanunvericilikdə nəzərdə tutulmuş qaydada Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim etmək;
 3.0.12. Agentliyin rəhbərliyinə imzalanmaq üçün təqdim edilmiş əmr, sərəncam və digər aktların layihələrinin qanunvericilik aktlarına uyğunluğu barədə rəy vermək;
-3.0.13. Agentliyin işçilərinin şəxsi işlərinin qanunvericiliklə müəyyən olunmuş qaydada hazırlanması, kadr təminatının proqnozlaşdırılması, ehtiyat kadrların formalaşdırılması, insan resurslarının idarə edilməsi üzrə işlərin təşkili, həyata keçirilməsi, arxivinin yaradılmasını və uçotunun aparılmasını təmin etmək;
+3.0.13. Agentliyin işçilərinin şəxsi işlərinin qanunvericiliklə müəyyən olunmuş qaydada hazırlanması, kadr təminatının proqnozlaşdırılması, ehtiyat kadrların formalaşdırılması, insan resurslarının idarə edilməsi üzrə işlərin təşkili, həyata keçirilməsi, arxivinin yaradılmasını və qeydiyyatının aparılmasını təmin etmək; [^12]
 3.0.14. Agentlik Aparatının struktur bölmələri və strukturuna daxil olan qurumlarda çalışan işçilərin peşə hazırlığı, təkrar hazırlığı və ixtisasının artırılması üzrə Agentliyin struktur bölmələri arasında fəaliyyətin əlaqələndirməsini təmin etmək, işlərin vəziyyətini təhlil edərək təkliflər hazırlamaq;
 3.0.15. aidiyyəti qurumlarla birlikdə əməkdaşların təlim ehtiyaclarını müəyyən etmək, peşəkarlığının artırılması, etik davranış və korrupsiyaya qarşı mübarizə məsələləri üzrə tədbirlər (görüş, seminar, təlim, treninq və s.) təşkil etmək və bununla bağlı rəhbərliyə təkliflər vermək;
 3.0.16. daimi dövlət qulluğuna qəbul edilmiş dövlət qulluqçularının qanunverciliyə uyğun təntənəli surətdə and içməsini təmin etmək;
@@ -464,10 +458,10 @@ Hüquq, kadr və icraya nəzarət şöbəsinin
 3.0.23. Agentliyin dövlət qulluqçularının xidməti fəaliyyətinin qiymətləndirilməsi prosesinə ümumi nəzarəti həyata keçirmək;
 3.0.24. effektiv və davamlı kadr siyasətinin həyata keçirilməsini, kadrların işinin idarə edilməsində obyektivliyi, bərabərliyi, qərəzsizliyi və şəffaflığı təmin etmək;
 3.0.25. Agentliyə yuxarı təşkilatlardan daxil olmuş nəzarət xarakterli sənədlərin icrasının təmin edilməsi ilə bağlı tədbirlər görmək;
-3.0.26. Agentliyin Aparatında sənədlərlə işin təşkili, sistemləşdirilməsi, uçotu, onların saxlanma müddətlərinin müəyyən edilməsi, kargüzarlıq qaydalarına riayət edilməsinə və sənəd dövriyyəsinin aparılmasında mövcud qaydaların tələblərinə riayət edilməsinə fəaliyyət istiqamətləri üzrə cari nəzarəti həyata keçirmək, habelə arxiv işini təşkil etmək, sənədlərin arxivə lazımi səviyyədə təhvil verilməsi məqsədi ilə Agentliyin fəaliyyəti nəticəsində yaranan və kənardan alınan bütün sənədlər daxil edilməklə işlərin ümumi nomenklatur-siyahısını tərtib etmək, sənədlərin vaxtında icrasına fəaliyyət istiqamətlərinə uyğun olaraq cari nəzarəti həyata keçirmək;
+3.0.26. Agentliyin Aparatında sənədlərlə işin təşkili, sistemləşdirilməsi, uçotu, onların saxlanılma müddətlərinin müəyyən edilməsi, kargüzarlıq qaydalarına riayət edilməsinə və sənəd dövriyyəsinin aparılmasında mövcud qaydaların tələblərinə riayət edilməsinə fəaliyyət istiqamətləri üzrə cari nəzarəti həyata keçirmək, habelə arxiv işini təşkil etmək, sənədlərin arxivə lazımi səviyyədə təhvil verilməsi məqsədi ilə Agentliyin fəaliyyəti nəticəsində yaranan və kənardan alınan bütün sənədlər daxil edilməklə işlərin ümumi nomenklatur-siyahısını tərtib etmək, sənədlərin vaxtında icrasına fəaliyyət istiqamətlərinə uyğun olaraq cari nəzarəti həyata keçirmək; [^13]
 3.0.27. elektron sənəd dövriyyəsinə nəzarət etmək;
 3.0.28. sənəd qovluqlarının düzgün formalaşdırılmasını, sənədləşmə işlərinin sistemləşdirilməsini, uçotunu və qanunvericiliyin tələblərinə uyğun şəkildə arxivə təhvil verilməsini təmin etmək;
-3.0.29. Agentliyin Aparatının struktur bölmələrindən və strukturuna daxil olan qurumlardan sənədləri arxivə qəbul etmək, onların saxlanılmasını, saxlanılma müddəti bitdikdən sonra qanunvericiliyə uyğun olaraq dövlət arxivinə verilməsinə, saxlanma müddəti bitmiş və arxivə verilməyən sənədlərin aktlaşdırılaraq məhv edilməsinə nəzarət etmək;
+3.0.29. Agentliyin Aparatının struktur bölmələrindən və strukturuna daxil olan qurumlardan sənədləri arxivə qəbul etmək, arxiv fondu sənədlərinin “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununda müəyyən edilmiş müvəqqəti mühafizə müddəti başa çatdıqdan sonra Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydaya uyğun olaraq daimi dövlət mühafizəsinə təhvil verilməsinə, saxlanılma müddəti bitmiş və arxivə verilməyən sənədlərin aktlaşdırılaraq məhv edilməsinə nəzarət etmək; [^14]
 3.0.30. fəaliyyət istiqamətləri üzrə vətəndaşlardan, dövlət orqanlarından, idarə, müəssisə və təşkilatlardan daxil olan müraciətlərə və sorğulara qanunvericiliyə uyğun olaraq baxılmasını təmin etmək, habelə vətəndaşların qəbulu, onların müraciətlərinə baxılması ilə bağlı Agentliyin struktur bölmələrinin fəaliyyətini əlaqələndirmək, həmin struktur bölmələrinin kargüzarlıq üçün məsul olan əməkdaşları ilə fəaliyyət istiqamətlərinə uyğun olaraq təlim və məlumatlandırma işləri aparmaq;
 3.0.31. Agentlikdən göndərilən sənədlərin aidiyyəti üzrə göndərilməsini, təsnifləşdirilməsini və statistik hesabatların aparılmasını təmin etmək;
 3.0.32. Agentlikdən göndərilən sənədlərin tələb olunan formada, qaydada tərtib olunmasını, ünvanların düzgünlüyünü yoxlamaq, səhvlər aşkar edildikdə səbəbləri göstərilməklə sənədi Agentliyin Aparatının aidiyyəti struktur bölmələrinə geri qaytarmaq;
@@ -515,8 +509,7 @@ Hüquq, kadr və icraya nəzarət şöbəsinin
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-İnformasiya təminatı və innovativ həllər şöbəsinin
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin İnformasiya təminatı və innovativ həllər şöbəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının İnformasiya təminatı və innovativ həllər şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -606,8 +599,7 @@ Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Heyvan sağlamlığı şöbəsinin
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Heyvan sağlamlığı şöbəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Heyvan sağlamlığı şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -617,7 +609,7 @@ Heyvan sağlamlığı şöbəsinin
 2.0. Şöbə aşağıdakı istiqamətlərdə fəaliyyət göstərir:
 2.0.1. baytarlıq nəzarətinə dair dövlət siyasətinin və tənzimlənməsinin həyata keçirilməsində iştirak edir;
 2.0.2. heyvan sağlamlığı və baytarlıq nəzarəti sahəsində normayaratma fəaliyyətindən irəli gələn vəzifələri yerinə yetirir;
-2.0.3. baytarlıq preparatlarının aprobasiyasını, ekspertizasını, sınaqdan keçirilməsini təşkil edir;[^12]
+2.0.3. baytarlıq preparatlarının aprobasiyasını, ekspertizasını, sınaqdan keçirilməsini təşkil edir;[^15]
 2.0.4. heyvan sağlamlığı sahəsində risklərin və böhran vəziyyətinin idarə edilməsini təşkil edir;
 2.0.5. fəaliyyət istiqamətləri çərçivəsində heyvan sağlamlığı sahəsində maarifləndirmə və təbliğat işləri həyata keçirir;
 2.0.6. heyvanların identifikasiyası və qeydiyyatı sisteminin yaradılması və heyvan sağlamlığının izlənilməsi ilə bağlı tədbirləri həyata keçirir;
@@ -643,8 +635,8 @@ Heyvan sağlamlığı şöbəsinin
 3.0.15. risk təhlili çərçivəsində mövcud və yarana biləcək təhlükələr və risklər barədə dövlət baytarlıq nəzarətində olan yüklər sahəsində fəaliyyət göstərən subyektlər, istehlakçılar, elmi cəmiyyətlər, dövlət orqanları, beynəlxalq və qeyri hökümət təşkilatları, habelə digər maraqlı tərəflər arasında məlumat mübadiləsini həyata keçirtmək;
 3.0.16. xüsusi təhlükəli heyvan xəstəlikləri baş verdikdə qoruyucu karantin, xüsusi baytarlıq tədbirlərinin və digər tədbirlərin həyata keçirilməsi qaydalarını müəyyənləşdirmək, baş vermiş xəstəliyin yayılma təhlükəsi olan zonalarda qanunla müəyyən edilmiş hallarda və qaydada məhdudiyyət və xəbərdarlıq təyinatlı tədbirlər görmək və ya belə tədbirlərin görülməsi ilə bağlı aidiyyəti üzrə təkliflər vermək;
 3.0.17. ayrı-ayrı ölkələrdə mövcud olan epiziotik vəziyyəti izləmək, xüsusi təhlükəli heyvan xəstəliklərinin yayıldığı ölkələrdən və ərazilərdən heyvan və heyvan mənşəli məhsulların idxalının məhdudlaşdırılması və ya qadağan edilməsi ilə bağlı icrası məcburi olan qərarların qəbul edilməsi ilə bağlı təkliflər vermək və verilmiş qərarların icrasına nəzarət etməkdə iştirak etmək;
-3.0.17-1. dövlət baytarlıq nəzarətində olan yüklərin ixracı zamanı aşkarlanmış uyğunsuzluqlara dair idxalçı ölkələrdən daxil olan bildirişlərdə (notifikasiya sənədlərində) göstərilmiş məlumatları təhlil etmək, qanuna uyğun tədbirlər görmək və bununla bağlı arayışlar hazırlayaraq aidiyyəti struktur bölməyə göndərmək;[^13]
-3.0.18. baytarlıq preparatlarının aprobasiyasının, ekspertizasının, sınaqdan keçirilməsini təşkil etmək və aidiyyəti üzrə rəy vermək;[^14]
+3.0.17-1. dövlət baytarlıq nəzarətində olan yüklərin ixracı zamanı aşkarlanmış uyğunsuzluqlara dair idxalçı ölkələrdən daxil olan bildirişlərdə (notifikasiya sənədlərində) göstərilmiş məlumatları təhlil etmək, qanuna uyğun tədbirlər görmək və bununla bağlı arayışlar hazırlayaraq aidiyyəti struktur bölməyə göndərmək;[^16]
+3.0.18. baytarlıq preparatlarının aprobasiyasının, ekspertizasının, sınaqdan keçirilməsini təşkil etmək və aidiyyəti üzrə rəy vermək;[^17]
 3.0.19. baytarlıq preparatlarının, o cümlədən dövlət büdcəsi və qanunla qadağan edilməyən digər mənbələr hesabına alınmış baytarlıq preparatlarının saxlanmasına, daşınmasına, dövriyyəsinə, istifadəsinə və keyfiyyətinə nəzarətin təşkil edilməsi ilə əlaqədar təkliflər vermək;
 3.0.20. heyvandarlıq təsərrüfatlarında baytarlıq preparatlarından düzgün istifadəni təşviq etmək və antimikrob rezistentliyinin qorunması ilə bağlı tədbirlər görmək;
 3.0.21. Azərbaycan Respublikasının ərazisini xarici ölkələrdən keçə biləcək yoluxucu xəstəliklərdən qorumaq üçün görüləcək tədbirlərdə iştirak etmək;
@@ -688,8 +680,7 @@ Heyvan sağlamlığı şöbəsinin
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Bitki sağlamlığı şöbəsinin
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Bitki sağlamlığı şöbəsinin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Bitki sağlamlığı şöbəsinin (bundan sonra ismin müvafiq hallarında – Şöbə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -699,7 +690,7 @@ Bitki sağlamlığı şöbəsinin
 2.0. Şöbə aşağıdakı istiqamətlərdə fəaliyyət göstərir:
 2.0.1. bitki sağlamlığı və fitosanitar nəzarətinə dair dövlət siyasətinin hazırlanmasında və bu siyasətin, normativ tənzimləmənin və əlaqələndirmənin həyata keçirilməsində iştirak edir;
 2.0.2. bitki sağlamlığı və fitosanitar nəzarəti sahəsində normayaratma fəaliyyətindən irəli gələn vəzifələri yerinə yetirir;
-2.0.3. pestisidlərin, bioloji preparatların və aqrokimyəvi maddələrin dövlət sınağının həyata keçirilməsini təşkil edir;[^15]
+2.0.3. pestisidlərin, bioloji preparatların və aqrokimyəvi maddələrin dövlət sınağının həyata keçirilməsini təşkil edir;[^18]
 2.0.4. pestisidlərin, bioloji preparatların və aqrokimyəvi maddələrin istehsalı, idxalı, ixracı, saxlanması, satışı və tətbiqinin izlənilməsində iştirak edir;
 2.0.5. bitki sağlamlığı sahəsində risklərin və böhran vəziyyətinin idarə edilməsini təşkil edir;
 2.0.6. bitki sağlamlığı sahəsində maarifləndirmə və təbliğat işləri həyata keçirir;
@@ -728,8 +719,8 @@ Bitki sağlamlığı şöbəsinin
 3.0.15. risk təhlili çərçivəsində mövcud və yarana biləcək təhlükələr və risklər barədə fitosanitar nəzarətində olan yüklər sahəsində fəaliyyət göstərən subyektlər, istehlakçılar, elmi cəmiyyətlər, dövlət orqanları, beynəlxalq və qeyri hökümət təşkilatları, habelə digər maraqlı tərəflər arasında məlumat mübadiləsini həyata keçirmək;
 3.0.16. Azərbaycan Respublikasının ərazisini xarici ölkələrdən keçə biləcək karantin tətbiq edilən zərərli orqanizmlərdən qorumaq üçün görüləcək tədbirlərdə iştirak etmək;
 3.0.17. ölkə ərazisində karantin tətbiq edilən zərərli orqanizmlərin mövcudluğu təsdiq edildikdə zərərli orqanizmlərə qarşı tətbiq ediləcək bitki mühafizəsi tədbirlərini müəyyən etmək, zərərli orqanizmin yayılma təhlükəsi olan zonalarda qanunla müəyyən edilmiş hallarda və qaydada məhdudiyyət, xəbərdarlıq və profilaktik təyinatlı tədbirlər görülməsi ilə bağlı təkliflər vermək;
-3.0.17-1. fitosanitar nəzarətində olan məhsulların ixracı zamanı aşkarlanmış uyğunsuzluqlara dair idxalçı ölkələrdən daxil olan bildirişlərdə (notifikasiya sənədlərində) göstərilmiş məlumatları təhlil etmək, qanuna uyğun tədbirlər görmək və bununla bağlı arayışlar hazırlayaraq aidiyyəti struktur bölməyə göndərmək;[^16]
-3.0.18. pestisidlərin, bioloji preparatların və aqrokimyəvi maddələrin dövriyyəsinin izlənilməsində iştirak etmək, onların ekspertizasını, sınaqdan keçirilməsini təşkil etmək və aidiyyəti üzrə rəy vermək;[^17]
+3.0.17-1. fitosanitar nəzarətində olan məhsulların ixracı zamanı aşkarlanmış uyğunsuzluqlara dair idxalçı ölkələrdən daxil olan bildirişlərdə (notifikasiya sənədlərində) göstərilmiş məlumatları təhlil etmək, qanuna uyğun tədbirlər görmək və bununla bağlı arayışlar hazırlayaraq aidiyyəti struktur bölməyə göndərmək;[^19]
+3.0.18. pestisidlərin, bioloji preparatların və aqrokimyəvi maddələrin dövriyyəsinin izlənilməsində iştirak etmək, onların ekspertizasını, sınaqdan keçirilməsini təşkil etmək və aidiyyəti üzrə rəy vermək;[^20]
 3.0.19. istifadəsinə icazə verilmiş və istifadəsi qadağan edilmiş, o cümlədən yüksək toksiki-ekoloji preparatların siyahısını hazırlamaq və aidiyyəti üzrə təqdim etmək;
 3.0.20. dövlət büdcəsi və qanunla qadağan edilməyən digər mənbələr hesabına alınmış fitosanitariya preparatlarının saxlanmasına, daşınmasına, dövriyyəsinə, istifadəsinə və keyfiyyətinə nəzarətin təşkil edilməsi ilə əlaqədar təkliflər vermək;
 3.0.21. mülkiyyət formasından asılı olmayaraq, hüquqi və fiziki şəxslərə fitosanitar xidmətlərin göstərilməsinə nəzarətin təşkil edilməsi ilə əlaqədar təkliflər vermək;
@@ -769,8 +760,7 @@ Bitki sağlamlığı şöbəsinin
 5.5.9. Şöbəni təmsil edir.
 5.6. Şöbənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Daxili nəzarət sektorunun
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Daxili nəzarət sektorunun
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun olaraq hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra – Agentlik) Aparatının Daxili nəzarət sektorunun (bundan sonra – Sektor) əsas vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -842,8 +832,7 @@ Daxili nəzarət sektorunun
 5.5.9. Sektoru təmsil edir.
 5.6. Sektorun əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Strateji təhlil və planlaşdırma sektorunun
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Strateji təhlil və planlaşdırma sektorunun
 Ə S A S N A M Ə S İ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Strateji təhlil və planlaşdırma sektorunun (bundan sonra ismin müvafiq hallarında – Sektor) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -915,8 +904,7 @@ Strateji təhlil və planlaşdırma sektorunun
 5.5.10. Sektoru təmsil edir.
 5.6. Sektorun əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-Satınalmalar sektorunun
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Satınalmalar sektorunun
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) Aparatının Satınalmalar sektoru (bundan sonra ismin müvafiq hallarında – Sektor) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -976,8 +964,7 @@ Satınalmalar sektorunun
 5.5.9. Sektoru təmsil edir.
 5.6. Sektorun əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikası qanunvericiliyi ilə nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 6 avqust 2020-ci il tarixli 18 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin
-regional bölmələrinin nümunəvi
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə uyğun hazırlanmışdır və Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin (bundan sonra ismin müvafiq hallarında – Agentlik) regional bölmələrinin (bundan sonra ismin müvafiq hallarında – Bölmə) əsas fəaliyyət istiqamətlərini, vəzifə və funksiyalarını, hüquqlarını, fəaliyyətinin təşkili qaydalarını müəyyən edir.
@@ -989,7 +976,7 @@ regional bölmələrinin nümunəvi
 2.0.2. fitosanitar nəzarətində olan yüklərin idxalı zamanı həmin yüklərə idxal karantin icazəsinin verilməsini və qida məhsullarının, dövlət baytarlıq və fitosanitar nəzarətində olan yüklərin idxalına nəzarəti həyata keçirir;
 2.0.3. qida məhsullarının, dövlət baytarlıq və fitosanitar nəzarətində olan yüklərin istehlakçılarının hüquqlarının müdafiəsi haqqında qanunvericiliyə riayət edilməsinə dövlət nəzarətini həyata keçirir;
 2.0.4. qida təhlükəsizliyi, baytarlıq və fitosanitar sertifikatlarının verilməsini həyata keçirir;
-2.0.4-1. bitkilərin mühafizəsi üçün istifadə edilən kimyəvi vasitələrin və baytarlıq xidmətində tətbiq edilən dərman, bioloji preparatlar və baytarlıq ləvazimatlarının idxalı ilə bağlı rəy verilməsini həyata keçirir;[^18]
+2.0.4-1. bitkilərin mühafizəsi üçün istifadə edilən kimyəvi vasitələrin və baytarlıq xidmətində tətbiq edilən dərman, bioloji preparatlar və baytarlıq ləvazimatlarının idxalı ilə bağlı rəy verilməsini həyata keçirir;[^21]
 2.0.5. inzibati ərazi vahidində qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi baxımından qeydiyyata alınması və ya qeydiyyata alınmasından imtina edilməsi barədə qərar qəbul edir;
 2.0.6. inzibati ərazi vahidində qida təhlükəsizliyi sahəsində vahid dövlət siyasətinin formalaşdırılmasında iştirak edir;
 2.0.7. qanunvericiliklə müəyyən edilmiş digər istiqamətlərdə fəaliyyət göstərir.
@@ -1000,7 +987,7 @@ regional bölmələrinin nümunəvi
 3.0.3. Qanunla müəyyən edilmiş hallarda və qaydada qida təhlükəsizliyi, baytarlıq və fitosanitar nəzarəti obyektlərində illik planlara uyğun olaraq planlı və ya plandankənar yoxlamalar və digər dövlət nəzarəti tədbirləri həyata keçirmək;
 3.0.4. yoxlama tədbirləri zamanı qanunla müəyyən olunmuş hallarda və qaydada məhsulun tədqiqi (sınağı) və təhlükəsizlik göstəricilərinin qiymətləndirilməsi üçün məhsul nümunələrinin götürülməsini və akkreditasiya olunmuş laboratoriyalarda həmin nümunələrin vahid metodika əsasında qiymətləndirilməsini təmin etmək, aşkarlanmış pozuntuların aradan qaldırılması üçün göstərişlər vermək və qanunla nəzərdə tutulmuş digər tədbirləri həyata keçirmək;
 3.0.5. aparılmış yoxlamalar zamanı aşkar olunmuş qanun pozuntularının aradan qaldırılması və (və ya) məhdudlaşdırıcı tədbirlərin tətbiqi barədə qərarlar hazırlamaq, rəhbərliyə təqdim etmək və qəbul olunmuş qərarların icrası ilə bağlı tədbirləri həyata keçirmək;
-3.0.5-1. Agentliyin fəaliyyəti üzrə qəbul edilmiş inzibati tənbeh vermə haqqında qərarların icrası ilə bağlı zəruri tədbirlər həyata keçirmək və icra vəziyyəti barədə hesabatı aidiyyəti struktur bölmələrə təqdim etmək; [^19]
+3.0.5-1. Agentliyin fəaliyyəti üzrə qəbul edilmiş inzibati tənbeh vermə haqqında qərarların icrası ilə bağlı zəruri tədbirlər həyata keçirmək və icra vəziyyəti barədə hesabatı aidiyyəti struktur bölmələrə təqdim etmək; [^22]
 3.0.6. heyvanların və əhalinin sağlamlığı üçün təhlükəli olan xəstəliklərə tutulmuş heyvanların, onlardan alınan məhsulların və xammalın təhlükəlilik dərəcəsindən asılı olaraq götürülməsi, məhvedilməsi və ya götürülmədən məcburi zərərsizləşdirilməsi, emalı və ya təkrar emalı ilə bağlı qərarlar vermək;
 3.0.7. xüsusi təhlükəli heyvan xəstəlikləri baş verdikdə xəstəliyin yayılma təhlükəsi olan zonalarda qanunla müəyyən edilmiş hallarda və qaydada məhdudiyyət və xəbərdarlıq təyinatlı tədbirlər görülməsini, heyvanların kəsilməsi və ya məhv edilməsi, heyvan mənşəli xammalın, baytarlıq preparatlarının, yem və yem əlavələrinin zərərsizləşdirilməsi və ya utilizasiya edilməsi haqqında icrası məcburi olan göstərişlərin icrasını həyata keçirmək;
 3.0.8. fitosanitar nəzarətində olan karantin obyektlərində və bitki karantini nəzarətində olan materiallarda zərərli orqanizmlərin vaxtında aşkarlanaraq materialların təcrid edilməsi, məhsulun tədqiqi nəticəsində təhlükəliliyi sübut edilmiş bitki, bitkiçilik məhsulları, pestisidlər, bioloji preparatlar, aqrokimyəvi maddələr və digər bitki mühafizə vasitələrinin götürülməsi, saxlanması, zərərsizləşdirilməsi, təkrar emal və ya məhv edilməsi üçün icrası məcburi olan göstərişlərin icrasını həyata keçirmək;
@@ -1010,9 +997,9 @@ regional bölmələrinin nümunəvi
 3.0.12. təhlükəli və kütləvi zəhərlənməyə (xəstəliklərə) səbəb olmuş, habelə bu cür hallara səbəb ola biləcəyinə əsaslı sübutlar olan, ölkədə istehsal edilən və ya ölkəyə idxal edilmiş qida məhsullarının dövriyyədən çıxarılması və qida təhlükəsizliyi baxımından yaranmış fövqəladə vəziyyətin aradan qaldırılması ilə bağlı aidiyyəti dövlət orqanları ilə birlikdə tədbirləri həyata keçirmək;
 3.0.13. gömrük orqanları ilə birlikdə dövlət sərhədinin buraxılış məntəqələrindən keçirilmiş yüklər (mallar, məhsullar) üzərində baytarlıq, fitosanitar və qida təhlükəsizliyi nəzarəti ilə bağlı tədbirləri həyata keçirmək və idxal olunan yüklərə idxal karantin icazəsi, qida təhlükəsizliyi sertifikatı vermək və ya verilməsindən imtina etmək;
 3.0.13-1. qida məhsullarının, dövlət baytarlıq və fitosanitar nəzarətində olan yüklərin ixracı zamanı aşkarlanmış uyğunsuzluqlara dair idxalçı ölkələrdən daxil olan bildirişlər (notifikasiyalar) ilə bağlı qanuna uyğun tədbirlər görmək;
-3.0.13-2. bitkilərin mühafizəsi üçün istifadə edilən kimyəvi vasitələrin və baytarlıq xidmətində tətbiq edilən dərman, bioloji preparatlar və baytarlıq ləvazimatlarının idxalı ilə bağlı rəy verilməsini həyata keçirmək;[^20]
+3.0.13-2. bitkilərin mühafizəsi üçün istifadə edilən kimyəvi vasitələrin və baytarlıq xidmətində tətbiq edilən dərman, bioloji preparatlar və baytarlıq ləvazimatlarının idxalı ilə bağlı rəy verilməsini həyata keçirmək;[^23]
 3.0.14. ixrac olunan qida məhsullarına, baytarlıq və fitosanitar nəzarətdə olan yüklərə müvafiq olaraq qida təhlükəsizliyi, baytarlıq və fitosanitar sertifikatların verilməsini həyata keçirmək;
-3.0.14-1. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq qida məhsullarına, baytarlıq və fitosanitar nəzarətində olan yüklərə müvafiq olaraq qida təhlükəsizliyi, baytarlıq və fitosanitar sertifikatlarının dublikatlarının verilməsini, həmin sənədlərin yenidən rəsmiləşdirilməsini, qüvvəsinin dayandırılmasını, bərpa və ləğv edilməsini həyata keçirmək. [^21]
+3.0.14-1. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq qida məhsullarına, baytarlıq və fitosanitar nəzarətində olan yüklərə müvafiq olaraq qida təhlükəsizliyi, baytarlıq və fitosanitar sertifikatlarının dublikatlarının verilməsini, həmin sənədlərin yenidən rəsmiləşdirilməsini, qüvvəsinin dayandırılmasını, bərpa və ləğv edilməsini həyata keçirmək. [^24]
 3.0.15. baytarlıq və fitosanitar nəzarətində olan yüklərin ölkə daxilində hərəkəti üçün qanunvericiliklə nəzərdə tutulmuş sənədlərin verilməsini həyata keçirmək;
 3.0.16. istifadəyə yararsız yeyinti məhsullarının, bitki və heyvan mənşəli məhsulların, qablaşdırma materiallarının, köməkçi emal maddələrinin zərərsizləşdirilməsi və utilizasiyası (təkrar emalı, təyinatının dəyişdirilməsi və ya məhv edilməsi) barədə qanunvericiliklə müəyyən edilmiş hallarda və qaydada qərar qəbul etmək və icrasına nəzarəti həyata keçirmək;
 3.0.17. inzibati ərazi vahidində qida məhsulları sahəsində fəaliyyət göstərən subyektlərə məxsus binalarda, qurğularda, sahələrdə, ərazilərdə, qida məhsulları daşınan nəqliyyat vasitələrində dezinfeksiya, dezinseksiya, deratizasiya, fumiqasiya işlərinə, həmçinin baytarlıq, fitosanitar və qida təhlükəsizliyi ilə bağlı digər tədbirlərin həyata keçirilməsinə nəzarət etmək;
@@ -1056,7 +1043,7 @@ regional bölmələrinin nümunəvi
 5.1. Bölmənin strukturu bölmənin vahid sistemini təşkil edir.
 5.2. Bölmənin strukturu və əməkdaşlarının sayı sədr tərəfindən müəyyən və təsdiq edilir. Bölmə bilavasitə sədrə tabedir və onun qarşısında hesabat verir. Sədr tərəfindən səlahiyyət verilmiş şəxs istisna olmaqla, heç kəs bölmənin fəaliyyətinə müdaxilə edə bilməz.
 5.3. Bölmənin fəaliyyətinə Sədr tərəfindən vəzifəyə təyin və vəzifədən azad edilən şəxs (bundan sonra ismin müvafiq hallarında – rəis) rəhbərlik edir. rəis bölməyə həvalə olunmuş vəzifələrin yerinə yetirilməsi və hüquqların həyata keçirilməsi üçün şəxsən məsuliyyət daşıyır.
-5.4. rəisin sədr tərəfindən vəzifəyə təyin və vəzifədən azad edilən müavini (müavinləri) ola bilər. rəis müavini rəis tərəfindən ona həvalə edilmiş vəzifələrin yerinə yetirilməsi və hüquqların həyata keçirilməsi üçün şəxsən məsuliyyət daşıyır. Rəis olmadıqda onun səlahiyyətlərini müəyyən edilmiş qaydada rəis müavini və ya Agentlik sədri tərəfindən təyin olunmuş digər şəxs həyata keçirir.[^22]
+5.4. rəisin sədr tərəfindən vəzifəyə təyin və vəzifədən azad edilən müavini (müavinləri) ola bilər. rəis müavini rəis tərəfindən ona həvalə edilmiş vəzifələrin yerinə yetirilməsi və hüquqların həyata keçirilməsi üçün şəxsən məsuliyyət daşıyır. Rəis olmadıqda onun səlahiyyətlərini müəyyən edilmiş qaydada rəis müavini və ya Agentlik sədri tərəfindən təyin olunmuş digər şəxs həyata keçirir.[^25]
 5.5. Bölmənin digər əməkdaşları sədr tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
 5.6. Rəis:
 5.6.1. Bölmənin fəaliyyətini təşkil edir və ona rəhbərlik edir;
@@ -1071,6 +1058,7 @@ regional bölmələrinin nümunəvi
 5.7. Bölmənin əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il)
+2. 14 mart 2023-cü il tarixli 32 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303140032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 mart 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Qida təhlükəsizliyi şöbəsinin Əsasnaməsi”nə yeni məzmunda 3.0.21-1-ci yarımbənd əlavə olunmuşdur.
@@ -1086,16 +1074,19 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^9]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Qeydiyyat və sahibkarlarla iş şöbəsinin Əsasnaməsi”nə yeni məzmunda 2.0.2-1-ci yarımbənd əlavə olunmuşdur.
 [^10]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Qeydiyyat və sahibkarlarla iş şöbəsinin Əsasnaməsi”nə yeni məzmunda 3.0.7-1-ci və 3.0.7-2-ci yarımbəndlər əlavə olunmuşdur.
 [^11]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Beynəlxalq əlaqələr və protokol şöbəsinin Əsasnaməsi”nə yeni məzmunda 3.0.9-1-ci yarımbənd əlavə olunmuşdur.
-[^12]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Heyvan sağlamlığı şöbəsinin Əsasnaməsi”nin 2.0.3-cü yarımbənd yeni redaksiyada verilmişdir.
+[^12]: 14 mart 2023-cü il tarixli 32 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303140032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 mart 2023-cü il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Hüquq, kadr və icraya nəzarət şöbəsinin Əsasnaməsi”nin 3.0.13-cü yarımbəndində “uçotunun” sözü “qeydiyyatının” sözü ilə əvəz edilmişdir.
+[^13]: 14 mart 2023-cü il tarixli 32 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303140032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 mart 2023-cü il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Hüquq, kadr və icraya nəzarət şöbəsinin Əsasnaməsi”nin 3.0.26-cı yarımbəndində “saxlanma” sözü “saxlanılma” sözü ilə əvəz edilmişdir.
+[^14]: 14 mart 2023-cü il tarixli 32 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303140032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 mart 2023-cü il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Hüquq, kadr və icraya nəzarət şöbəsinin Əsasnaməsi”nin 3.0.29-cu yarımbəndində “onların saxlanılmasını saxlanılma müddəti bitdikdən sonra qanunvericiliyə uyğun olaraq dövlət arxivinə verilməsinə, saxlanma” sözləri “arxiv fondu sənədlərinin “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununda müəyyən edilmiş müvəqqəti mühafizə müddəti başa çatdıqdan sonra Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydaya uyğun olaraq daimi dövlət mühafizəsinə təhvil verilməsinə, saxlanılma” sözləri ilə əvəz edilmişdir.
+[^15]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Heyvan sağlamlığı şöbəsinin Əsasnaməsi”nin 2.0.3-cü yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.0.3. baytarlıq preparatlarının dövlət qeydiyyatının həyata keçirilməsini təşkil edir;
-[^13]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Heyvan sağlamlığı şöbəsinin Əsasnaməsi”nə yeni 3.0.17-1-ci yarımbənd əlavə olunmuşdur.
-[^14]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Heyvan sağlamlığı şöbəsinin Əsasnaməsi”in 3.0.18-ci yarımbənddə “preparatı dövlət qeydiyyatına alaraq qeydiyyat şəhadətnaməsi vermək, Azərbaycan Respublikasında dövlət qeydiyyatına alınmış baytarlıq preparatlarının dövlət reyestrini aparmaq” sözləri “aidiyyəti üzrə rəy vermək” sözləri ilə əvəz olunmuşdur.
-[^15]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Bitki sağlamlığı şöbəsinin Əsasnaməsi”nin 2.0.3-cü bənddə “sınağı və qeydiyyatının” sözləri “sınağının” sözü ilə əvəz edilmişdir.
-[^16]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Bitki sağlamlığı şöbəsinin Əsasnaməsi”nə yeni məzmunda 3.0.17-1-ci yarımbənd əlavə olunmuşdur.
-[^17]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Bitki sağlamlığı şöbəsinin Əsasnaməsi”nin 3.0.18-ci yarımbənddə “, pestisidləri, bioloji preparatları və aqrokimyəvi maddələri dövlət qeydiyyatına almaq, Azərbaycan Respublikasında istifadəsinə icazə verilmiş preparatların siyahısına daxil etmək və qeydiyyat şəhadətnaməsi vermək” sözləri “və aidiyyəti üzrə rəy vermək” sözləri ilə əvəz edilmişdir.
-[^18]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 2.0.4-1-ci yarımbənd əlavə olunmuşdur.
-[^19]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 3.0.5-1-ci yarımbənd əlavə olunmuşdur.
-[^20]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 3.0.13-1-ci və 3.0.13-2-ci yarımbəndlər əlavə edilmişdir.
-[^21]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 3.0.14-1-ci yarımbənd əlavə edilmişdir.
-[^22]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nin 5.4-cü bəndin birinci cümləsində “vardır” sözü “ola bilər” sözləri ilə, üçüncü cümləsində “rəis” sözü (üçüncü halda) “Agentlik sədri” sözləri ilə əvəz edilmişdir.
+[^16]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Heyvan sağlamlığı şöbəsinin Əsasnaməsi”nə yeni 3.0.17-1-ci yarımbənd əlavə olunmuşdur.
+[^17]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Heyvan sağlamlığı şöbəsinin Əsasnaməsi”in 3.0.18-ci yarımbənddə “preparatı dövlət qeydiyyatına alaraq qeydiyyat şəhadətnaməsi vermək, Azərbaycan Respublikasında dövlət qeydiyyatına alınmış baytarlıq preparatlarının dövlət reyestrini aparmaq” sözləri “aidiyyəti üzrə rəy vermək” sözləri ilə əvəz olunmuşdur.
+[^18]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Bitki sağlamlığı şöbəsinin Əsasnaməsi”nin 2.0.3-cü bənddə “sınağı və qeydiyyatının” sözləri “sınağının” sözü ilə əvəz edilmişdir.
+[^19]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Bitki sağlamlığı şöbəsinin Əsasnaməsi”nə yeni məzmunda 3.0.17-1-ci yarımbənd əlavə olunmuşdur.
+[^20]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Bitki sağlamlığı şöbəsinin Əsasnaməsi”nin 3.0.18-ci yarımbənddə “, pestisidləri, bioloji preparatları və aqrokimyəvi maddələri dövlət qeydiyyatına almaq, Azərbaycan Respublikasında istifadəsinə icazə verilmiş preparatların siyahısına daxil etmək və qeydiyyat şəhadətnaməsi vermək” sözləri “və aidiyyəti üzrə rəy vermək” sözləri ilə əvəz edilmişdir.
+[^21]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 2.0.4-1-ci yarımbənd əlavə olunmuşdur.
+[^22]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 3.0.5-1-ci yarımbənd əlavə olunmuşdur.
+[^23]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 3.0.13-1-ci və 3.0.13-2-ci yarımbəndlər əlavə edilmişdir.
+[^24]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nə yeni məzmunda 3.0.14-1-ci yarımbənd əlavə edilmişdir.
+[^25]: 31 avqust 2021-ci il tarixli 23 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 sentyabr 2021-ci il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin regional bölmələrinin nümunəvi Əsasnaməsi”nin 5.4-cü bəndin birinci cümləsində “vardır” sözü “ola bilər” sözləri ilə, üçüncü cümləsində “rəis” sözü (üçüncü halda) “Agentlik sədri” sözləri ilə əvəz edilmişdir.

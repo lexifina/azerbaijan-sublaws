@@ -11,7 +11,8 @@ QƏRARA ALIR:
 4. Agentliyin Aparatının Hüquq, kadr və icraya nəzarət şöbəsinə tapşırılsın ki, bu Qərarın qəbul edildiyi gündən 3 (üç) gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
 5. Kollegiyanın məsul katibi Asif Əbdüləzimov bu Qərarın surətinin aidiyyəti üzrə göndərilməsini təmin etsin.
 6. Bu Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
-Əsas: Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 2021-ci il 31 avqust tarixli 23 nömrəli iclas protokolu.
+Əsas: Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 2021-ci il
+31 avqust tarixli 23 nömrəli iclas protokolu.
 Kollegiyanın sədri, Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin sədri | Qoşqar Təhməzli
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının “31” avqust 2021-ci il tarixli 23 nömrəli Qərarı ilə təsdiq edilib.
 Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının İdxal və ixraca nəzarət şöbəsinin
@@ -107,7 +108,7 @@ Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Məxf
 3.0.7. Agentliyin strukturuna daxil olan qurumlarda məxfiləşdirilməli məlumatların siyahılarının işlənib hazırlanmasında iştirak etmək, dövlət sirri təşkil edən məlumat daşıyıcılarının məxfilik dərəcələrinin vaxtında və düzgün təyin olunmasına nəzarət etmək;
 3.0.8. dövlət sirri təşkil edən məlumatların işlənib hazırlanması, layihələndirilməsi, qeydiyyatı, saxlanılması, daşınması və məhv edilməsi proseslərində məxfilik rejiminin təmin olunması üzrə tədbirlərin həyata keçirilməsini təşkil etmək və ona nəzarət etmək;
 3.0.9. dövlət sirri təşkil edən məlumatların mərkəzləşdirilmiş qeydiyyatını və onların mövcudluğunun yoxlanılmasını, digər struktur bölmələrdə məxfilik rejiminə riayət edilməsinə nəzarəti təşkil etmək;
-3.0.10. məxfi sənədlərin saxlanma müddəti bitdikdən sonra arxivləşdirilməsi işlərini təşkil etmək və həyata keçirmək;
+3.0.10. məxfi sənədlərin saxlanılma müddəti bitdikdən sonra arxivləşdirilməsi işlərini təşkil etmək və həyata keçirmək; [^1]
 3.0.11. dövlət sirri təşkil edən məlumatlardan istifadə ilə bağlı işlər görülərkən məxfilik rejiminin təmin olunması üzrə fəaliyyəti tənzimləyən təlimat və digər təşkilati-metodik sənədlərin işlənib hazırlanmasını, təsdiq olunmasını və tətbiq edilməsini təşkil etmək;
 3.0.12. dövlət sirri təşkil edən məlumatlardan istifadə edilməsi ilə bağlı işlərin görülməsi, məlumatların yaradılması proseslərində onların şifrələnməsi və digər tədbirlərin aidiyyəti struktur bölmələrlə birlikdə işlənib hazırlanmasını təşkil etmək və onların həyata keçirilməsinə nəzarət etmək, aşkaredici əlamətlərin müəyyən edilməsində və aradan qaldırılmasında iştirak etmək;
 3.0.13. digər dövlət orqanları ilə dövlət sirri təşkil edən məlumatlardan istifadə ilə bağlı birgə iş görülməsi, dövlət sirri təşkil edən məlumatın və məlumat daşıyıcılarının digər dövlətlərə və beynəlxalq təşkilatlara verilməsi, mətbuatda dərc olunmaq, televiziya və radioda verilmək, açıq müşavirə və konfranslarda istifadə olunmaq, açıq sərgilərdə nümayiş etdirilmək üçün nəzərdə tutulmuş materialların rəsmiləşdirilməsi və açıq yazışmaların aparılması proseslərində dövlət sirrinin yayılmasının və axınının qarşısının alınması üzrə tədbirlərin işlənib hazırlanmasını və həyata keçirilməsini təşkil etmək;
@@ -161,7 +162,10 @@ Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Məxf
 5.5.12. Sektoru təmsil edir.
 5.6. Sektorun əməkdaşları bu Əsasnamənin tələblərinin pozulmasına görə Azərbaycan Respublikasının qanunvericiliyinə əsasən məsuliyyət daşıyırlar.
  | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının “31” avqust 2021-ci il tarixli 23 nömrəli Qərarı ilə təsdiq edilib.
-Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının struktur bölmələrinin əsasnamələrinin və strukturuna daxil olan regional bölmələrinin Nümunəvi Əsasnaməsinin təsdiq edilmasi barədə” 2020-ci il 6 avqust tarixli 18 nömrəli Qərarında dəyişikliklər:
+Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının
+“Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının struktur bölmələrinin əsasnamələrinin və strukturuna daxil olan regional bölmələrinin
+Nümunəvi Əsasnaməsinin təsdiq edilmasi barədə”
+2020-ci il 6 avqust tarixli 18 nömrəli Qərarında dəyişikliklər:
 1. “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının 2020-ci il 6 avqust tarixli 18 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Qida təhlükəsizliyi şöbəsinin Əsasnaməsi”nə aşağıdakı məzmunda 3.0.21-1-ci yarımbənd əlavə olunsun:
 “3.0.21-1. Qida məhsullarının ixracı zamanı aşkarlanmış uyğunsuzluqlara dair idxalçı ölkələrdən daxil olan bildirişlərdə (notifikasiya sənədlərində) göstərilmiş məlumatları təhlil etmək, qanuna uyğun tədbirlər görmək və bununla bağlı arayışlar hazırlayaraq aidiyyəti struktur bölməyə göndərmək;”.
 2. “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Qida zəncirinə nəzarət və regional bölmələrlə iş şöbəsinin Əsasnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
@@ -204,3 +208,8 @@ Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının �
 7.4. aşağıdakı məzmunda 3.0.14-1-ci yarımbənd əlavə edilsin:
 “3.0.14-1. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq qida məhsullarına, baytarlıq və fitosanitar nəzarətində olan yüklərə müvafiq olaraq qida təhlükəsizliyi, baytarlıq və fitosanitar sertifikatlarının dublikatlarının verilməsini, həmin sənədlərin yenidən rəsmiləşdirilməsini, qüvvəsinin dayandırılmasını, bərpa və ləğv edilməsini həyata keçirmək.”;
 7.5. 5.4-cü bəndin birinci cümləsində “vardır” sözü “ola bilər” sözləri ilə, üçüncü cümləsində “rəis” sözü (üçüncü halda) “Agentlik sədri” sözləri ilə əvəz edilsin.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 mart 2023-cü il tarixli 32 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303140032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 mart 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 mart 2023-cü il tarixli 32 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303140032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 mart 2023-cü il) ilə “Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Aparatının Məxfi sənədlərlə iş sektorunun Əsasnaməsi”nin 3.0.10-cu yarımbəndində “saxlanma” sözü “saxlanılma” sözü ilə əvəz edilmişdir.
