@@ -456,6 +456,7 @@ Sıra №-si | Qəbul edilmiş şəxsin soyadı, adı və atasının adı | Kim 
 13. 21 fevral 2022-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 fevral 2022-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 172)
 14. 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 188)
 15. 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 268)
+16. 4 aprel 2023-cü il tarixli 96 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 4 aprel 2023-cü il, “Xalq” qəzeti, 6 aprel 2023-cü il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 567)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 iyul 2014-cü il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müvəqqəti saxlama yerlərinin daxili intizam Qaydaları”nın 1.3-cü bəndə “seçilməsi” sözündən sonra “və ya tutulma müddətinin uzadılması” sözləri əlavə edilmişdir.
