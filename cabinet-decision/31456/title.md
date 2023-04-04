@@ -19,6 +19,7 @@ QAYDASI
 2.1.6. müqavilə qanuni təmsilçi olmayan şəxs tərəfindən imzalandıqda, onun müvafiq səlahiyyətə malik olması barədə sənədin surəti;
 2.1.7. müqavilənin digər icraçıları olduqda, onlar barədə məlumat.
 2.2. Bu Qaydanın 2.1.3-cü, 2.1.4-cü və 2.1.6-cı yarımbəndlərində təqdim edilməsi nəzərdə tutulmuş sənədlərin surəti notariat qaydasında təsdiq edilir. Xarici dildə olan müqavilənin və digər sənədlərin notariat qaydasında təsdiq edilmiş tərcüməsi də əlavə edilməlidir. Xarici ölkədə tərtib edilmiş sənədlər həmçinin leqallaşdırılmalı və ya onlara apostil verilməlidir.
+2.3. Müqavilənin qeydiyyata alınması üçün tələb olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
 3. Ədliyyə Nazirliyi tərəfindən araşdırılan məsələlər
 3.1. Ədliyyə Nazirliyi tərəfindən müqavilənin qeydiyyata alınması üçün aşağıdakılar araşdırılır:
 3.1.1. bu Qaydanın 2.1-ci bəndində nəzərdə tutulmuş sənədlərin təqdim edilməsi və həmin sənədlərdə göstərilmiş məlumatların düzgünlüyü;
@@ -106,6 +107,8 @@ Xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilə
  |  |  | Səhifə ______________
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 may 2021-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 516)
+2. 4 aprel 2023-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 4 aprel 2023-cü il, “Xalq” qəzeti, 6 aprel 2023-cü il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 568)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 may 2021-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri tərəfindən xarici maliyyə mənbələri hesabına xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilələrin qeydiyyata alınması Qaydası”na yeni məzmunda 1.3-1-ci və 1.6-cı bəndlər əlavə edilmişdir.
+[^2]: 4 aprel 2023-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri tərəfindən xarici maliyyə mənbələri hesabına xidmətlərin göstərilməsi və ya işlərin görülməsi haqqında müqavilələrin qeydiyyata alınması Qaydası”na yeni məzmunda 2.3-cü bənd əlavə edilmişdir.
