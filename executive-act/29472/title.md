@@ -18,7 +18,7 @@ R Ə S M İ S T A T İ S T İ K A H E S A B A T I
 Yetkinlik yaşına çatmayanların baxımsızlığı, hüquq pozuntuları və hüquqlarının müdafiəsi ilə bağlı daxili işlər orqanlarının fəaliyyəti haqqında
 Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir[^1]
 Hesabat təqdim edən müəssisənin: adı__________________________________________ ünvanı ______________________________________ rayonun (şəhərin) adı və kodu / Hesabat formasının kodu Statistik vahidin identifikasiya (statistik) kodu VÖEN / 03114241 |  | Azərbaycan Respublikasının Daxili İşlər Nazirliyi tərəfindən Azərbaycan Respublikasının Dövlət Statistika Komitəsinə yanvarın və iyulun 14-dək illik və yarımillik dövrilikdə təqdim edilir.
-Hesabat forması və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin rəsmi internet səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifə: www.stat.gov.az
+Hesabat forması və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin rəsmi internet səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@stat.gov.az[^2] Veb səhifə: www.stat.gov.az
 20 - il üçün
 I Bölmə: Daxili işlər orqanlarına gətirilən və haqqında tədbir görülən yetkinlik yaşına çatmayanlar barədə
 GÖSTƏRİCİLƏRİN ADI | Sətrin №-si | Respublika üzrə, cəmi
@@ -30,7 +30,7 @@ onlardan | qızlar | 4
 oğlanlar | 5
 Məşğulluğu olmayanlar | 6
 Təhsildən yayınanlar | 7
-Fahişəliyə və digər əxlaqsız əməllərə cəlb edilmişlər | 8
+Fahişəliyə , pornoqrafiya tamaşalarında iştirak etməyə və ya digər əxlaqsız əməllərə cəlb edilmişlər | 8
 Məktəblilər | 9
 Digər təhsil müəssisələrində oxuyanlar | 10
 Spirtli içki və başdumanlandırıcı maddələr qəbul edənlər | 11
@@ -130,7 +130,7 @@ o cümlədən:
 2-3-cü sətirlərin cəmi = 1-ci sətrə.
 2-3-cü sətirlərdən cins bölgüsünə görə 4-5-ci sətirlərdə qızlar və oğlanların sayı qeyd edilir.
 4-5-ci sətirlərin cəmi = 2-3-cü sətirlərin cəminə.
-6-cı sətirdə məşğulluğu olmayanların, 7-ci sətirdə təhsildən yayınanların, 8-ci sətirdə fahişəliyə və digər əxlaqsız əməllərə cəlb edilmişlərin, 9-cu sətirdə məktəblilərin, 10-cu sətirdə digər təhsil müəssisələrində oxuyanların, 11-ci sətirdə spirtli içki və başdumanlandırıcı maddələr qəbul edənlərin sayı göstərilir.
+6-cı sətirdə məşğulluğu olmayanların, 7-ci sətirdə təhsildən yayınanların, 8-ci sətirdə fahişəliyə, pornoqrafiya tamaşalarında iştirak etməyə və ya digər əxlaqsız əməllərə cəlb edilmişlərin, 9-cu sətirdə məktəblilərin, 10-cu sətirdə digər təhsil müəssisələrində oxuyanların, 11-ci sətirdə spirtli içki və başdumanlandırıcı maddələr qəbul edənlərin sayı göstərilir.[^3]
 12-ci sətirdə narkotik vasitələr və psixotrop maddələr qəbul edənlər;
 13-cü sətirdə valideyn himayəsindən məhrum olanlar;
 14-cü sətirdə atılmışlar və imtina edilmişlər;
@@ -155,7 +155,7 @@ onlardan məhkəmənin hökmü ilə (26-27-ci sətirlərdə):
 Ø 29-cu sətirdə rəddetmə materialları əsasında;
 Ø 30-cu sətirdə azadlıqdan məhrumetmə yerlərindən buraxılanlar, yaxud şərti olaraq vaxtından əvvəl cəzadan və cinayət məsuliyyətindən azad olunanlar;
 Ø 31-ci sətirdə tibbi göstəriş və həkim təyinatı olmadan narkotik vasitələr və psixotrop maddələr qəbul edənlər;
-Ø 32-ci sətirdə 16 yaşınadək özbaşına və qərəzli şəkildə evdən, təlim-tərbiyə uşaqlar üçün sosial xidmət müəssisələrindən gedənlərin sayı göstərilir.[^2]
+Ø 32-ci sətirdə 16 yaşınadək özbaşına və qərəzli şəkildə evdən, təlim-tərbiyə uşaqlar üçün sosial xidmət müəssisələrindən gedənlərin sayı göstərilir.[^4]
 33-cü sətirdə hesabat dövründə profilaktiki qeydiyyatdan çıxarılanlar;
 34-sətirdə hesabat dövrünün əvvəlində profilaktiki qeydiyyatda olanlar;
 35-ci sətirdə hesabat dövrünün sonunda profilaktiki qeydiyyatda olanlar;
@@ -216,7 +216,10 @@ o cümlədən:
 Hesabatın tərtib olunmasına sərf edilən vaxt (adam-saat) - Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatlarla müəyyənləşdirilir və dövr ərzində hər hansı hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il)
+27 mart 2023-cü il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303271409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 aprel 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Yetkinlik yaşına çatmayanların baxımsızlığı, hüquq pozuntuları və hüquqlarının müdafiəsi ilə bağlı daxili işlər orqanlarının fəaliyyəti haqqında” 11 №-li (illik, yarımillik) rəsmi statistika hesabatı formasında “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir”, “Hesabat təqdim edən müəssisənin:”, “adı____”, “ünvanı____”, və “rayonun (şəhərin) adı və kodu” sözləri çıxarılmışdır, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə, “I Bölmə: Daxili işlər orqanlarına gətirilən və haqqında tədbir görülən yetkinlik yaşına çatmayanlar barədə” cədvəlinin 32-ci sətrində “digər uşaq” sözləri “uşaqlar üçün sosial xidmət” sözləri ilə əvəz edilmişdir.
-[^2]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Yetkinlik yaşına çatmayanların baxımsızlığı, hüquq pozuntuları və hüquqlarının müdafiəsi ilə bağlı daxili işlər orqanlarının fəaliyyəti haqqında” 11 №-li (illik, yarımillik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “I bölmə. Daxili işlər orqanlarına gətirilən və haqqında tədbir görülən yetkinlik yaşına çatmayanlar barədə” bölməsinin 32-ci sətrə aid abzasında “digər uşaq” sözləri “uşaqlar üçün sosial xidmət” sözləri ilə əvəz edilmişdir.
+[^2]: 27 mart 2023-cü il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303271409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 aprel 2023-cü il) ilə “Yetkinlik yaşına çatmayanların baxımsızlığı, hüquq pozuntuları və hüquqlarının müdafiəsi ilə bağlı daxili işlər orqanlarının fəaliyyəti haqqında” 11 №-li (illik, yarımillik) rəsmi statistika hesabatı formasının elektron poçt ünvanını əks etdirən hissəsində “hesabat@azstat.org” sözləri “hesabat@stat.gov.az” sözləri ilə, “I Bölmə: Daxili işlər orqanlarına gətirilən və haqqında tədbir görülən yetkinlik yaşına çatmayanlar barədə” cədvəlinin 8-ci sətrində “və digər” sözləri “, pornoqrafiya tamaşalarında iştirak etməyə və ya digər” sözləri ilə əvəz edilmişdir.
+[^3]: 27 mart 2023-cü il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303271409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 aprel 2023-cü il) ilə “Yetkinlik yaşına çatmayanların baxımsızlığı, hüquq pozuntuları və hüquqlarının müdafiəsi ilə bağlı daxili işlər orqanlarının fəaliyyəti haqqında” 11 №-li (illik, yarımillik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “I bölmə. Daxili işlər orqanlarına gətirilən və haqqında tədbir görülən yetkinlik yaşına çatmayanlar barədə” bölməsinin yeddinci hissəsində “və digər” sözləri “, pornoqrafiya tamaşalarında iştirak etməyə və ya digər” sözləri ilə əvəz edilmişdir.
+[^4]: 13 iyul 2020-ci il tarixli 10/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 iyul 2020-ci il) ilə “Yetkinlik yaşına çatmayanların baxımsızlığı, hüquq pozuntuları və hüquqlarının müdafiəsi ilə bağlı daxili işlər orqanlarının fəaliyyəti haqqında” 11 №-li (illik, yarımillik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “I bölmə. Daxili işlər orqanlarına gətirilən və haqqında tədbir görülən yetkinlik yaşına çatmayanlar barədə” bölməsinin 32-ci sətrə aid abzasında “digər uşaq” sözləri “uşaqlar üçün sosial xidmət” sözləri ilə əvəz edilmişdir.
