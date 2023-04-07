@@ -156,7 +156,7 @@ Hündürlükdə iş zamanı texniki təhlükəsizlik Qaydaları
 4.18. Naryad-buraxılış sənədində və icra planında nəzərdə tutulmuş, hündürlükdə işlərin təhlükəsizliyini təmin edən kompleks tədbirlərin dəyişdirilməsinə yol verilmir.
 4.19. Naryad-buraxılış sənədi hündürlükdə iş başlayandan etibarən 15 təqvim günündən çox olmayan müddətə verilir. Naryad-buraxılış sənədini yalnız bir dəfə 15 təqvim günündən çox olmayan müddətə uzatmaq olar. İşdə fasilələr olduğu zaman naryad-buraxılış həmin müddət üçün artırılır. İş prosesində naryad-buraxılışda nəzərdə tutulmayan təhlükəli istehsal faktorları və zərərli əmək şəraiti yarandığı halda məsul iş rəhbərinin qərarı ilə işlər dayandırılır, naryad-buraxılış sənədi ləğv edilir, yalnız yeni naryad-buraxılış sənədi verildikdən sonra işlər bərpa olunur.
 4.20. Naryad-buraxılış sənədinin vaxtını onu verən işçi və ya naryad-buraxılış sənədini vermə hüququna malik başqa işçi uzada bilər.
-4.21. Başa çatmış işlərin naryad-buraxılış sənədi bir ay saxlandıqdan sonra məhv edilir. Naryad-buraxılış üzrə işlər yerinə yetirilərkən istehsalatda bədbəxt hadisə baş verərsə, o zaman bu naryad-buraxılış sənədləri istehsalatda bədbəxt hadisənin təhqiqat materialları ilə birgə müəssisənin arxivində saxlanılmalıdır.
+4.21. Başa çatmış işlərin naryad-buraxılış sənədi bir ay saxlandıqdan sonra məhv edilir. Naryad-buraxılış üzrə işlər yerinə yetirilərkən istehsalatda bədbəxt hadisə baş verərsə, o zaman bu naryad-buraxılış sənədləri istehsalatda bədbəxt hadisənin təhqiqat materialları ilə birgə müəssisənin arxivində mühafizə edilməlidir. [^1]
 4.22. Naryad-buraxılış sənədi üzrə görülmüş işlərin qeydiyyatı naryad-buraxılış üzrə işlərin uçotu jurnalında aparılır.
 4.23. Naryad-buraxılış sənədində və icra planında nəzərdə tutulan işlərin təhlükəsizliyini təmin edən tədbirlər pozulduqda və ya işçilərin həyat və sağlamlığı üçün təhlükəli vəziyyət aşkar olunduqda məsul iş icraçısı tərəfindən briqada üzvləri istehsal sahəsindən çıxarılmalıdırlar. Yalnız aşkar olunan pozuntular aradan qaldırıldıqdan sonra briqada üzvləri yenidən işə buraxılır.
 4.24. Naryad-buraxılış sənədini verən və ya bu sənədi vermək hüququna malik olan işçiyə briqadanın tərkibini dəyişdirməyə icazə verilir. Briqadanın tərkibinin dəyişdirilməsi barədə göstərişlər naryad-buraxılış sənədində öz imzası ilə göstəriş verən işçinin soyadı, adı, atasının adını yazan məsul iş rəhbərinə və ya məsul iş icraçısına telefon, radiorabitə vasitəsilə və ya birbaşa ötürülür.
@@ -1104,3 +1104,8 @@ kqQ - kiloqram qüvvə
 kqQ/m² - kvadrat metrdə kiloqram qüvvə
 MPa - meqa paskal
 …° - dərəcə
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 mart 2023-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303291017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 aprel 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 mart 2023-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303291017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 aprel 2023-cü il) ilə “Hündürlükdə iş zamanı texniki təhlükəsizlik Qaydaları”nın 4.21-ci bəndinin ikinci cümləsində “saxlanılmalıdır” sözü “mühafizə edilməlidir” sözləri ilə əvəz edilmişdir.
