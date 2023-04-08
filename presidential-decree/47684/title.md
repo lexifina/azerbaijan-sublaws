@@ -78,7 +78,7 @@ NİZAMNAMƏSİ
 3.1.17. “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, açıq məkanda reklam fəaliyyətinə nəzarəti həyata keçirmək, o cümlədən reklam yerləşdirilməsinə icazə vermək, Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinə əsasən açıq məkanda reklam qurğularının tikintisinə, quraşdırılmasına, onlara konstruktiv dəyişikliklər edilməsinə, istismarına icazə vermək, habelə tikintisinə icazə tələb olunmayan reklam qurğularının quraşdırılması və sökülməsi qaydasına uyğun olaraq müvafiq tədbirlər görmək;
 3.1.18. Şuşa Şəhəri Dövlət Qoruğunun mühafizə zonasında reklam yerləşdirilməsinə razılıq vermək;
 3.1.19. abidələrə xələl gətirmədən turizm (rekreasiya) infrastrukturunun yaradılmasının təmin edilməsi üçün tədbirlər görmək, habelə maddi və qeyri-maddi mədəni irsin qorunmasına və təbliğinə dair məlumat mərkəzləri təşkil etmək;
-3.1.20. yerli, ölkə və ya beynəlxalq səviyyəli tədbirlərin, o cümlədən idman yarışlarının, konsert və musiqi festivallarının, sərgi və ekskursiyaların keçirilməsinə, sənədli və bədii filmlərin, televiziya verilişlərinin və reklam çarxlarının çəkilişinə razılıq vermək;
+3.1.20. yerli, ölkə və ya beynəlxalq səviyyəli tədbirlərin, o cümlədən idman yarışlarının, konsert və musiqi festivallarının, sərgi və ekskursiyaların keçirilməsinə, sənədli və bədii filmlərin, televiziya proqramlarının və reklam çarxlarının çəkilişinə razılıq vermək;[^11]
 3.1.21. nəqliyyat infrastrukturunun, o cümlədən şəhərin hissələrinə giriş-çıxışın təşkilini həyata keçirmək;
 3.1.22. mövcud yollarda və ya şəhərin mühafizə zonasından keçən yol sahələrində nəqliyyat vasitələrinin hərəkəti abidələrin qorunması üçün təhlükə yaradarsa, həmin yollarda nəqliyyat vasitələrindən istifadəyə məhdudiyyət tətbiq etmək və ya bu cür istifadəni qadağan etmək;
 3.1.23. Şuşa şəhərinin beynəlxalq mədəni əlaqələrinin inkişafı, habelə şəhərin dünya tarixi-mədəni irsinin incilərindən biri kimi nüfuzunun möhkəmləndirilməsi istiqamətində tədbirlər görmək;
@@ -116,10 +116,10 @@ NİZAMNAMƏSİ
 3.2.15. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı konfranslar, müşavirələr, seminarlar keçirmək və digər tədbirlər təşkil etmək;
 3.2.16. əməkdaşlarını dövlət təltiflərinə və digər mükafatlara təqdim etmək, onların həvəsləndirilməsi üçün tədbirlər görmək;
 3.2.17. işçilərinin peşəkarlıq səviyyəsinin artırılması məqsədilə ixtisasartırma və digər istiqamətlərdə təlimlər təşkil etmək və İdarənin fəaliyyət istiqamətlərinə uyğun təlim və inkişaf üzrə ödənişli kurs xidmətləri göstərmək;
-3.2.18. sahibkarlıq fəaliyyəti ilə məşğul olmaq, Azərbaycan Respublikası Prezidentinin razılığı ilə təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək; [^11]
+3.2.18. sahibkarlıq fəaliyyəti ilə məşğul olmaq, Azərbaycan Respublikası Prezidentinin razılığı ilə təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək; [^12]
 3.2.19. xüsusi bülletenlər və digər nəşrlər buraxmaq;
 3.2.20. bu Nizamnamə ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
-4. İdarənin idarə olunması[^12]
+4. İdarənin idarə olunması[^13]
 4.1. İdarə öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. İdarənin idarəetmə orqanları Müşahidə Şurası və İcraçı direktordur.
 4.3. Müşahidə Şurası (bundan sonra – Şura) İdarənin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirir.
@@ -201,10 +201,10 @@ NİZAMNAMƏSİ
 5.4. İdarə qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra İdarənin, onun nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. İdarənin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Prezidentinin qərarı ilə dövlət büdcəsinə köçürülür.
 5.6. İdarə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətləri göstərdiyinə (hüquqi hərəkətləri həyata keçirdiyinə) görə həmin Qanunla müəyyən edilmiş qaydada və məbləğdə dövlət rüsumu, habelə qanunla müəyyən edildiyi hallarda digər ödənişlər tutur.
-5.7. İdarənin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi İdarənin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür. [^13]
+5.7. İdarənin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi İdarənin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür. [^14]
 5.8. “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.2-3-cü maddəsinə müvafiq olaraq İdarənin açıq məkanda reklam yayımına görə tutduğu haqqın məbləği dövlət tərəfindən tənzimlənən qiymətlərə (tariflərə) aiddir.
 6. İdarənin fəaliyyətinə nəzarətin forması və əhatə dairəsi
-6.1. İdarənin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, həmçinin bu Nizamnamə ilə müəyyən olunmuş qaydada İdarənin idarəetmə orqanları həyata keçirirlər.[^14]
+6.1. İdarənin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, həmçinin bu Nizamnamə ilə müəyyən olunmuş qaydada İdarənin idarəetmə orqanları həyata keçirirlər.[^15]
 6.2. İdarənin fəaliyyətinə dair illik hesabat Azərbaycan Respublikasının Prezidentinə təqdim edilir.
 7. İdarədə uçot və hesabat
 7.1. İdarə “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanunu ilə publik hüquqi şəxslər üçün müəyyən edilmiş qaydada mühasibat uçotu aparır, maliyyə hesabatlarını tərtib, təqdim və dərc edir.
@@ -215,8 +215,9 @@ NİZAMNAMƏSİ
 İdarənin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1405)
-2. 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 21 oktyabr 2022-ci il, “Xalq” qəzeti, 22 oktyabr 2022-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1135)
-3. 30 mart 2023-cü il tarixli 2075 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65)
+2. 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 oktyabr 2022-ci il, “Xalq” qəzeti, 22 oktyabr 2022-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1135)
+3. 30 mart 2023-cü il tarixli 2075 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 371)
+4. 8 aprel 2023-cü il tarixli 2090 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2023-cü il, “Azərbaycan” qəzeti, 9 aprel 2023-cü il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 475)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 4.2-1-ci bənd əlavə edilmişdir.
@@ -235,8 +236,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^8]: 30 mart 2023-cü il tarixli 2075 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.1.3-cü yarımbəndindən “məhəllədaxili” sözü çıxarılmışdır.
 [^9]: 30 mart 2023-cü il tarixli 2075 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.1.13-cü yarımbəndindən “arxeoloji” sözü çıxarılmışdır.
 [^10]: 30 mart 2023-cü il tarixli 2075 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.1.14-cü yarımbəndində “qorunma” sözü “mühafizə” sözü ilə əvəz edilmişdir.
-[^11]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.2.18-ci yarımbəndindən “Azərbaycan Respublikası Prezidentinin razılığı ilə” sözləri çıxarılmışdır.
-[^12]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 4-cü hissə yeni redaksiyada verilmişdir.
+[^11]: 8 aprel 2023-cü il tarixli 2090 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.1.20-ci yarımbəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
+[^12]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.2.18-ci yarımbəndindən “Azərbaycan Respublikası Prezidentinin razılığı ilə” sözləri çıxarılmışdır.
+[^13]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 4-cü hissə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4. İdarənin idarə olunması
     4.1. İdarə öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
@@ -290,7 +292,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4.11.4. İdarə Heyətinin səlahiyyətlərinə aid məsələlərə İdarə Heyətinin iclaslarında baxmaq barədə təkliflər verirlər;
     4.11.5. İdarə Heyətinin qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
     4.12. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
-[^13]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.2.10-cu yarımbəndi və 5.7-ci bəndi ləğv edilmişdir.
-[^14]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 6.1-ci bəndi yeni redaksiyada verilmişdir.
+[^14]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.2.10-cu yarımbəndi və 5.7-ci bəndi ləğv edilmişdir.
+[^15]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 6.1-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     6.1. İdarənin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, Azərbaycan Respublikası Prezidentinin Şuşa rayonunda xüsusi nümayəndəsi, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
