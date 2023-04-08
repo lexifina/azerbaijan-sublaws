@@ -7,9 +7,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. “Prokurorluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 24 dekabr tarixli 232 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999, № 12, maddə 712; 2014, № 7, maddə 817; 2016, № 10, maddə 1639) 4-cü hissəsinin dördüncü abzasında “Milli Təhlükəsizlik Nazirliyi” sözləri “Dövlət Təhlükəsizliyi Xidməti, Xarici Kəşfiyyat Xidməti” sözləri ilə əvəz edilsin.
 3. “Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 8 fevral tarixli 277 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 2, maddə 92; 2003, № 10, maddə 585; 2004, № 1, maddə 24; 2008, № 5, maddə 359; 2009, № 8, maddə 627; 2014, № 5, maddə 477, № 9, maddə 1027; 2015, № 11, maddə 1312; 2016, № 4, maddə 675, № 8, maddə 1384; 2017, № 8, maddə 1521) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
 3.1. ikinci abzasdan “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin,” sözləri çıxarılsın və həmin abzasa “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözlərindən sonra “, Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin” sözləri əlavə edilsin;
-3.2. dördüncü abzasda “onuncu” sözü “üçüncü” sözü ilə, “Milli Təhlükəsizlik Nazirliyi” sözləri “Dövlət Təhlükəsizliyi Xidməti” sözləri ilə əvəz edilsin.
+3.2. dördüncü abzasda “onuncu” sözü “üçüncü” sözü ilə, “Milli Təhlükəsizlik Nazirliyi” sözləri “Dövlət Təhlükəsizliyi Xidməti” sözləri ilə əvəz edilsin.[^1]
 4. “Yoluxucu xəstəliklərin immunoprofilaktikası haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 17 iyun tarixli 353 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 6, maddə 432; 2002, № 8, maddə 478; 2003, № 10, maddə 585; 2004, № 1, maddə 19; 2005, № 4, maddə 299; 2008, № 8, maddə 719) 2-ci hissəsinin dördüncü abzasından “Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılsın və həmin abzasda “və Ali Dövlət Hakimiyyəti və İdarəetmə Orqanlarını Baş Mühafizə İdarəsi” sözləri “, Dövlət Təhlükəsizliyi Xidməti, Xarici Kəşfiyyat Xidməti, Xüsusi Dövlət Mühafizə Xidməti” sözləri ilə əvəz edilsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 fevral 2019-cu il
 № 531
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 aprel 2023-cü il tarixli 2092 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2023-cü il, “Xalq” qəzeti, 9 aprel 2023-cü il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 477)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 aprel 2023-cü il tarixli 2092 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.

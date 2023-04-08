@@ -12,8 +12,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3.2. 2.1-ci bənd aşağıdakı redaksiyada verilsin:
 “2.1. “Kütləvi informasiya vasitələri haqqında” Azərbaycan Respublikası Qanununun 29-cu maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;”;
 3.3. 2.7-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda 2.8-ci bənd əlavə edilsin:
-“2.8. həmin Qanunun 29-cu maddəsində “qurum” dedikdə Azərbaycan Mətbuat Şurası nəzərdə tutulur.”.
+“2.8. həmin Qanunun 29-cu maddəsində “qurum” dedikdə Azərbaycan Mətbuat Şurası nəzərdə tutulur.”.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 mart 2019-cu il
 № 552
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 aprel 2023-cü il tarixli 2092 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2023-cü il, “Xalq” qəzeti, 9 aprel 2023-cü il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 477)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 aprel 2023-cü il tarixli 2092 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.

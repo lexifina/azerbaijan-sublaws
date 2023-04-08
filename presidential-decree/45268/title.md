@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında”, “Kütləvi informasiya vasitələri haqqında”, “Televiziya və radio yayımı haqqında”, “Azərbaycan Respublikasında dövlət dili haqqında” və “İctimai televiziya və radio yayımı haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2020-ci il 8 may tarixli 93-VIQD nömrəli Qanununun tətbiqi ilə əlaqədar qərara alıram:
 1. “Televiziya və radio yayımı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2002-ci il 5 oktyabr tarixli 794 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 10, maddə 590; 2005, № 2, maddə 69; 2006, № 11, maddə 947; 2008, № 9, maddə 798; 2014, № 5, maddə 477, № 9, maddə 1027; 2015, № 9, maddə 995; 2016, № 8, maddə 1384; 2017, № 8, maddə 1521; 2018, № 12 (I kitab), maddə 2542; Azərbaycan Respublikası Prezidentinin 2020-ci il 1 may tarixli 1014 nömrəli Fərmanı) 6-cı hissəsinin 4-cü abzasına “30.3-cü,” sözlərindən sonra “32-1-ci,” sözləri əlavə edilsin.
 2. Azərbaycan Respublikası Prezidentinin 2002-ci il 5 oktyabr tarixli 795 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 10, maddə 591; 2005, № 3, maddə 173, № 4, maddə 295; 2008, № 10, maddə 888; 2009, № 2, maddə 78; 2010, № 3, maddə 189; 2011, № 2, maddə 79; 2015, № 2, maddə 118, № 9, maddə 993; 2018, № 5, maddə 949; Azərbaycan Respublikası Prezidentinin 2020-ci il 1 may tarixli 1014 nömrəli Fərmanı) ilə təsdiq edilmiş “Milli Televiziya və Radio Şurası haqqında Əsasnamə”yə aşağıdakı məzmunda 8.14-1-ci bənd əlavə edilsin:
-“8.14-1. teleradio yayımı sahəsində dövlət dilindən istifadənin və dövlət dili normalarına riayət edilmənin təmin olunması ilə bağlı qaydalar müəyyən edir;”.
+“8.14-1. teleradio yayımı sahəsində dövlət dilindən istifadənin və dövlət dili normalarına riayət edilmənin təmin olunması ilə bağlı qaydalar müəyyən edir;”.[^1]
 3. “Azərbaycan Respublikasında dövlət dili haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2003-cü il 2 yanvar tarixli 835 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 1, maddə 27; 2004, № 5, maddə 344; 2017, № 1, maddə 55, № 4, maddə 556; 2019, № 4, maddə 611) aşağıdakı dəyişikliklər edilsin:
 3.1. 2.1-ci bənddən “, 13.1-ci” sözləri çıxarılsın;
 3.2. 2.2-ci bəndə “cümləsində” sözündən sonra “və 13.1-ci maddəsinin ikinci cümləsində” sözləri əlavə edilsin;
@@ -14,3 +14,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 iyun 2020-ci il
 № 1074
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 aprel 2023-cü il tarixli 2092 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2023-cü il, “Xalq” qəzeti, 9 aprel 2023-cü il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 477)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 aprel 2023-cü il tarixli 2092 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
