@@ -27,7 +27,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3.9. həmin Qanunun 5.2.2-ci (psixoloji yardım sahəsində dövlət siyasətinin həyata keçirilməsi üzrə) və 5.2.4-cü maddələrində nəzərdə tutulmuş vəzifələri tabeliyində tibb, təhsil və sosial xidmət müəssisələri olan dövlət orqanları (qurumları) həyata keçirirlər;
 3.10. həmin Qanunun 5.2.5-ci (klinik (tibbi) psixoloji yardım göstərən mütəxəssislərin hazırlanması və ixtisas səviyyəsinin yüksəldilməsi üzrə), 5.2.6-cı, 5.2.7-ci (sosial reklam çarxlarının hazırlanması üzrə), 5.2.8-ci və 5.2.9-cu maddələrində nəzərdə tutulmuş vəzifələri Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
 3.11. həmin Qanunun 5.2.5-ci (klinik (tibbi) psixoloqlar istisna olmaqla psixoloji yardım göstərən digər mütəxəssislərin hazırlanması və ixtisas səviyyəsinin yüksəldilməsi üzrə) maddəsində nəzərdə tutulmuş vəzifələri Azərbaycan Respublikasının Elm və Təhsil Nazirliyi həyata keçirir;[^3]
-3.12. həmin Qanunun 5.2.7-ci maddəsində nəzərdə tutulmuş sosial reklam çarxlarının yayımlanması vəzifəsini “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, televiziya və radio yayımına münasibətdə Azərbaycan Respublikasının Milli Televiziya və Radio Şurası, açıq məkanda yayımına münasibətdə isə Azərbaycan Respublikasının Dövlət Reklam Agentliyi, “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi, Dənizkənarı Bulvar İdarəsi həyata keçirirlər.[^4]
+3.12. həmin Qanunun 5.2.7-ci maddəsində nəzərdə tutulmuş sosial reklam çarxlarının yayımlanması vəzifəsini “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, televiziya və radio yayımına münasibətdə Azərbaycan Respublikasının Audiovizual Şurası, açıq məkanda yayımına münasibətdə isə Azərbaycan Respublikasının Dövlət Reklam Agentliyi, Şuşa Şəhəri Dövlət Qoruğu İdarəsi, “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi, Dənizkənarı Bulvar İdarəsi həyata keçirirlər.[^4]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 yanvar 2019-cu il
@@ -35,10 +35,14 @@ Bakı şəhəri, 21 yanvar 2019-cu il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 mart 2020-ci il tarixli 966 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 20 mart 2020-ci il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 3, maddə 242)
 2. 12 iyun 2021-ci il tarixli 1358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 573)
-3. 03 mart 2023-cü il tarixli 2052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49)
+3. 03 mart 2023-cü il tarixli 2052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 347)
+4. 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 374)
+5. 8 aprel 2023-cü il tarixli 2094 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2023-cü il, “Xalq” qəzeti, 9 aprel 2023-cü il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 479)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 mart 2020-ci il tarixli 966 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
 [^2]: 12 iyun 2021-ci il tarixli 1358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci, 3.6-cı, 3.8-ci və 3.9-cu bəndlərində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
 [^3]: 03 mart 2023-cü il tarixli 2052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.11-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^4]: 19 mart 2020-ci il tarixli 966 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.5–3.12-ci bəndlər əlavə edilmişdir.
+    30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.12-ci bəndə “Agentliyi,” sözündən sonra “Şuşa Şəhəri Dövlət Qoruğu İdarəsi,” sözləri əlavə edilmişdir.
+    8 aprel 2023-cü il tarixli 2094 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.12-ci bəndində “Milli Televiziya və Radio” sözləri “Audiovizual” sözü ilə əvəz edilmişdir.
