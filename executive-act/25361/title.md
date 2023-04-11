@@ -30,6 +30,8 @@ Ali-3-cü təsnifatlar üzrə inzibati vəzifələr - cəmi | 01
 o cümlədən: yerli icra hakimiyyəti başçısının müavini* | 03
 regional mərkəzin rəhbəri | 04
 daimi nümayəndəliyin və regional mərkəzin rəhbərlərinin müavinləri, dövlət orqanı rəhbərinin müşaviri və köməkçisi | 05
+aparat rəhbəri | 05-1
+aparat rəhbərinin müavini | 05-2[^3]
 şöbə müdiri | 06
 şöbə müdirinin müavini | 07
 sektor müdiri | 08
@@ -42,6 +44,7 @@ məsləhətçi | 13
 o cümlədən:
 idarə rəhbəri, aparat rəhbəri, yerli bölmənin rəhbəri, mərkəzi icra hakimiyyəti orqanı yanında, tabeliyində olan orqanın rəhbəri | 15
 idarə rəhbərinin müavini və dövlət orqanı rəhbərinin köməkçisi | 16
+dövlət orqanı rəhbərinin müşaviri və köməkçisi | 16-1
 şöbə müdiri | 17
 şöbə müdirinin müavini | 18
 sektor müdiri | 19
@@ -92,6 +95,8 @@ Ali-3-cü təsnifatlar üzrə inzibati vəzifələr - cəmi | 55
 o cümlədən: yerli icra hakimiyyəti başçısının müavini* | 57
 regional mərkəzin rəhbəri | 58
 daimi nümayəndəliyin və regional mərkəzin rəhbərlərinin müavinləri, dövlət orqanı rəhbərinin müşaviri və köməkçisi | 59
+aparat rəhbəri | 59-1
+aparat rəhbərinin müavini | 59-2[^4]
 şöbə müdiri | 60
 şöbə müdirinin müavini | 61
 sektor müdiri | 62
@@ -104,6 +109,7 @@ məsləhətçi | 67
 o cümlədən:
 idarə rəhbəri, aparat rəhbəri, yerli bölmənin rəhbəri, mərkəzi icra hakimiyyəti orqanı yanında, tabeliyində olan orqanın rəhbəri | 69
 idarə rəhbərinin müavini və dövlət orqanı rəhbərinin köməkçisi | 70
+dövlət orqanı rəhbərinin müşaviri və köməkçisi | 70-1
 şöbə müdiri | 71
 şöbə müdirinin müavini | 72
 sektor müdiri | 73
@@ -145,7 +151,7 @@ o cümlədən: baş mütəxəssis | 105
 böyük mütəxəssis | 106
 aparıcı mütəxəssis | 107
 mütəxəssis | 108
-CƏMİ (sətir (102+103)) | 109
+CƏMİ (sətir (102+104)) | 109
 III bölmə. Dövlət qulluqçularının sayı və hesablanmış əməkhaqqı
 Dövlət qulluğunun vəzifələri | Sətrin kodu | Faktiki işləmiş işçilərin orta illik siyahı sayı, nəfər | Hesablanmış əməkhaqqı, manat
 Cəmi | onlardan, qadınlar | Cəmi | onlardan, qadınlar
@@ -155,6 +161,8 @@ Ali-3-cü təsnifatlar üzrə inzibati vəzifələr - cəmi | 110
 o cümlədən: yerli icra hakimiyyəti başçısının müavini* | 112
 regional mərkəzin rəhbəri | 113
 daimi nümayəndəliyin və regional mərkəzin rəhbərlərinin müavinləri, dövlət orqanı rəhbərinin müşaviri və köməkçisi | 114
+aparat rəhbəri | 114-1
+aparat rəhbərinin müavini | 114-2[^5]
 şöbə müdiri | 115
 şöbə müdirinin müavini | 116
 sektor müdiri | 117
@@ -167,6 +175,7 @@ məsləhətçi | 122
 o cümlədən:
 idarə rəhbəri, aparat rəhbəri, yerli bölmənin rəhbəri, mərkəzi icra hakimiyyəti orqanı yanında, tabeliyində olan orqanın rəhbəri | 124
 idarə rəhbərinin müavini və dövlət orqanı rəhbərinin köməkçisi | 125
+dövlət orqanı rəhbərinin müşaviri və köməkçisi | 125-1
 şöbə müdiri | 126
 şöbə müdirinin müavini | 127
 sektor müdiri | 128
@@ -201,17 +210,17 @@ böyük məsləhətçi | 153
 aparıcı məsləhətçi | 154
 məsləhətçi | 155
 məhkəmə iclasının katibi və hakimin köməkçisi | 156
-Dövlət qulluğunun inzibati vəzifələri - cəmi (sətir (109+110+122+134+146)) | 157
+Dövlət qulluğunun inzibati vəzifələri - cəmi (sətir (110+111+123+135+147)) | 157
 onlardan rəhbər işçilər | 158
 Dövlət qulluğunun yardımçı vəzifələri - cəmi | 159
 o cümlədən: baş mütəxəssis | 160
 böyük mütəxəssis | 161
 aparıcı mütəxəssis | 162
 mütəxəssis | 163
-CƏMİ (sətir (156+158)) | 164
+CƏMİ (sətir (157+159)) | 164
 *) Bakı Şəhər İcra Hakimiyyəti istisna olmaqla
 IV bölmə. Xidməti fəaliyyəti qiymətləndirilmiş dövlət qulluqçularının sayı
- | Sətrin kodu | 5 (vəzifəsini gözlənildiyindən yüksək səviyyədə icra edib) | 4 (vəzifəsini gözlənilən səviyyədə icra edib) | 3 (qənaətbəxşdir, vəzifəsini əsasən icra edib, inkişafa ehtiyacı var) | 2 (vəzifəsini qismən icra edib və ya icra etməyib)
+ | Sətrin kodu | əla (5)[^6] | yaxşı (4) | kafi (3) | qeyri-kafi (2)
 A | B | 1 | 2 | 3 | 4
 Xidməti fəaliyyəti qiymətləndirilmiş dövlət qulluqçularının sayı, cəmi | 165
 onlardan: rəhbər işçilər | 166
@@ -236,11 +245,11 @@ I bölmə. Dövlət qulluqçularının cins və yaş qruplarına görə bölgüs
 02-ci sətirdə 4-cü təsnifat üzrə inzibati vəzifələr tutan dövlət qulluqçularının cəmi sayı, 03-13-cü sətirlərdə isə həmin təsnifat üzrə inzibati vəzifələrdə qulluq keçən dövlət qulluqçularının sayı qeyd edilir.
 03-cü sətirdə yerli icra hakimiyyəti (Bakı Şəhər İcra Hakimiyyəti istisna olmaqla) başçısının birinci müavini və müavini vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir.
 04-cü sətirdə Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkilinin (Ombudsmanın) regional mərkəzinin rəhbəri vəzifələrində çalışan dövlət qulluqçusunun sayı qeyd edilir.
-05-ci sətirdə daimi nümayəndəliyin rəhbərinin müavini, regional mərkəzin rəhbərinin müavini, Azərbaycan Respublikası mərkəzi icra hakimiyyəti orqanlarının və onlara bərabər tutulan orqanların rəhbərlərinin, həmçinin Naxçıvan MR Baş nazirinin, Bakı Şəhər İcra Hakimiyyəti başçısının müşavirləri, köməkçiləri və Milli Televiziya və Radio Şurası sədrinin köməkçisi vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir.
+05-ci sətirdə daimi nümayəndəliyin rəhbərinin müavini, regional mərkəzin rəhbərinin müavini, Azərbaycan Respublikası mərkəzi icra hakimiyyəti orqanlarının və onlara bərabər tutulan orqanların rəhbərlərinin, həmçinin Naxçıvan MR Baş nazirinin, Bakı Şəhər İcra Hakimiyyəti başçısının müşavirləri, köməkçiləri və Azərbaycan Respublikası Audiovizual Şurası sədrinin köməkçisi vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir. 05-1-ci sətirdə Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları yanında yaradılan rəhbəri və rəhbərinin müavinləri Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən dövlət xidmətləri və dövlət agentliklərinin aparat rəhbərləri, 05-2-ci sətirdə onların müavinləri vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir.[^7]
 Şöbə müdiri, şöbə müdirinin müavini, sektor müdiri, baş mühasib, baş məsləhətçi, böyük məsləhətçi, aparıcı məsləhətçi və məsləhətçi vəzifələrində çalışan dövlət qulluqçularının sayı 4-7-ci təsnifatlar üzrə müvafiq olaraq 06-13-cü, 17-24-cü, 29-36-cı və 41-46-cı sətirlərdə qeyd edilir.
 14-cü sətirdə 5-ci təsnifat üzrə inzibati vəzifələr tutan dövlət qulluqçularının cəmi sayı, 15-25-ci sətirlərdə isə həmin təsnifat üzrə inzibati vəzifələrdə qulluq keçən dövlət qulluqçularının sayı qeyd edilir.
 15-ci sətirdə Azərbaycan Respublikası mərkəzi icra hakimiyyəti orqanlarının Naxçıvan MR üzrə idarələrinin rəhbərləri, Naxçıvan MR mərkəzi icra hakimiyyəti orqanları aparatlarının rəhbərləri, mərkəzi icra hakimiyyəti orqanlarının yerli bölmələrinin, mərkəzi icra hakimiyyəti orqanları yanında, tabeliyində olan orqanların və Naxçıvan MR-in mərkəzi icra hakimiyyəti orqanları yanında yaradılan dövlət agentliklərinin və dövlət xidmətlərinin, Bakı Şəhər İcra Hakimiyyəti başçısının yanında olan orqanların rəhbərləri vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir.
-16-cı sətirdə Azərbaycan Respublikası mərkəzi icra hakimiyyəti orqanlarının Naxçıvan MR üzrə idarələrinin rəhbərlərinin müavinləri, Naxçıvan MR mərkəzi icra hakimiyyəti orqanlarının rəhbərlərinin köməkçiləri, Naxçıvan MR Ali Məhkəməsi sədrinin və Naxçıvan MR-in İnsan hüquqları üzrə müvəkkilinin (Ombudsmanın) köməkçiləri vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir.
+16-cı sətirdə Azərbaycan Respublikası mərkəzi icra hakimiyyəti orqanlarının Naxçıvan MR üzrə idarələrinin rəhbərlərinin müavinləri, 16-1-ci sətirdə Naxçıvan MR mərkəzi icra hakimiyyəti orqanlarının rəhbərlərinin köməkçiləri, Naxçıvan MR Ali Məhkəməsi sədrinin və Naxçıvan MR-in İnsan hüquqları üzrə müvəkkilinin (Ombudsmanın) köməkçiləri, Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları yanında yaradılan rəhbəri və rəhbərinin müavinləri Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən dövlət xidmətləri və dövlət agentliklərinin rəhbərlərinin müşavirləri, köməkçiləri vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir.[^8]
 Azərbaycan Respublikası apelyasiya, ixtisaslaşdırılmış (ağır cinayətlər, hərbi, inzibati və kommersiya) və rayon (şəhər) məhkəmələrinin aparatlarında məhkəmə iclasının katibi və hakimin köməkçisi inzibati vəzifələrində çalışan dövlət qulluqçularının cəmi sayı 5-7-ci təsnifatlar üzrə müvafiq olaraq 25-ci, 37-ci və 47-ci sətirlərdə qeyd edilir.
 26-cı sətirdə 6-cı təsnifat üzrə inzibati vəzifələr tutan dövlət qulluqçularının cəmi sayı, 27-37-ci sətirlərdə isə həmin təsnifat üzrə inzibati vəzifələrdə qulluq keçən dövlət qulluqçularının sayı qeyd edilir.
 27-ci sətirdə mərkəzi icra hakimiyyəti orqanları yanında yaradılan dövlət agentliklərinin və dövlət xidmətlərinin yerli bölmələrinin, müvafiq icra hakimiyyəti orqanları yanında, tabeliyində olan orqanların yerli bölmələrinin rəhbərləri inzibati vəzifələrində çalışan dövlət qulluqçularının sayı qeyd edilir.
@@ -257,16 +266,17 @@ II bölmə. Dövlət qulluqçularının qulluq stajına görə bölgüsü
 Dövlət qulluğunun inzibati və yardımçı vəzifələri üzrə qulluq stajı bölgüsünə uyğun dövlət qulluqçularının hesabat ilinin sonuna siyahı sayı (I bölmənin 1-ci sütunundan) qeyd edilir.
 103-cü sətirdə Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 19 mart tarixli 44 nömrəli qərarı ilə təsdiq edilmiş “Dövlət qulluqçusunun əlavə təhsilinin növü, forması, müddəti və maliyyə təminatı Qaydaları” ilə müəyyənləşdirilmiş əlavə təhsilin bütün növləri üzrə təhsil almış dövlət qulluqçularının sayı qeyd edilir.
 III bölmə. Dövlət qulluqçularının sayı və hesablanmış əməkhaqqı
-1-4-cü sütunlar üzrə 109-164-cü sətirlərdə dövlət qulluğunun inzibati və yardımçı vəzifələrində faktiki işləmiş dövlət qulluqçularının və onlardan qadınların orta illik siyahı sayı və onlara hesablanmış əməkhaqqının məbləği qeyd edilir.
+1-4-cü sütunlar üzrə 110-164-cü sətirlərdə dövlət qulluğunun inzibati və yardımçı vəzifələrində faktiki işləmiş dövlət qulluqçularının və onlardan qadınların orta illik siyahı sayı və onlara hesablanmış əməkhaqqının məbləği qeyd edilir.[^9]
 158-ci sətirdə Azərbaycan Respublikası Prezidentinin 2008-ci il 20 iyun tarixli 776 nömrəli Fərmanı ilə təsdiq edilmiş “Hakimiyyət səlahiyyəti verilən dövlət qulluqçularının siyahısı” əsasında müəyyən olunmuş inzibati vəzifə tutan və hakimiyyət səlahiyyətləri alan dövlət vəzifəli şəxslərin (onlardan qadınların) orta illik siyahı sayı və onlara hesablanmış əməkhaqqının məbləği qeyd edilir.
 Hesablanmış əməkhaqqının məbləğinə dövlət qulluqçusunun vəzifə maaşı, mükafatlar və vəzifə maaşına əlavələr (dövlət qulluqçusunun ixtisas dərəcəsinə, qulluq stajına və s. görə verilən əlavələr) daxildir.
 Hesabat ilində bütün aylar üzrə faktiki işləmiş işçilərin orta siyahı sayını cəmləyib, alınan nəticəni 12-yə bölməklə faktiki işləmiş işçilərin orta illik siyahı sayı hesablanır.
 Faktiki işləmiş işçilərin orta siyahı sayı - sosial və ödənişsiz məzuniyyətdə olan şəxslər istisna olmaqla işçilərin hesabat ayının qeyri-iş günləri də daxil hər bir təqvim günü üçün siyahı sayının cəminin hesabat ayındakı təqvim günlərinin sayına bölünməsindən alınan nisbətdir.
 IV bölmə. Xidməti fəaliyyəti qiymətləndirilmiş dövlət qulluqçularının sayı
-1-4-cü sütunlar üzrə 165-166-cı sətirlərdə Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiyanın 2014-cü il 10 fevral tarixli 021-Q nömrəli qərarı ilə təsdiq edilmiş “Dövlət qulluqçusunun xidməti fəaliyyətinin qiymətləndirilməsi Qaydaları”na uyğun olaraq xidməti fəaliyyəti qiymətləndirilmiş dövlət qulluqçularının aldığı ümumi qiymətlər üzrə sayı qeyd edilir.
+1-4-cü sütunlar üzrə 165-166-cı sətirlərdə Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 6 aprel tarixli 89 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət qulluqçusunun xidməti fəaliyyətinin qiymətləndirilməsi qaydası”na uyğun olaraq xidməti fəaliyyəti qiymətləndirilmiş dövlət qulluqçularının aldığı ümumi qiymətlər üzrə sayı qeyd edilir.[^10]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 fevral 2019-cu il tarixli 9/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201902080906, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 fevral 2019-cu il)
 2. 30 noyabr 2020-ci il tarixli 29/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202011302906, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 dekabr 2020-ci il)
+3. 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 noyabr 2020-ci il tarixli 29/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202011302906, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 dekabr 2020-ci il) ilə adında, 1.1 və 1.2-ci bəndlərində “3 №-li (əmək)” sözləri “3-əmək №-li” sözləri ilə əvəz edilmişdir.
@@ -361,3 +371,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     III bölmədəki arayışın 37-ci sətrində müvafiq işin yerinə yetirilməsi üçün digər müəssisə və təşkilatlardan cəlb edilmiş mütəxəssislərin sayı göstərilir.
     38-ci sətrin 1-ci sütununda hesabat verən dövlət orqanının ştat sayında olub, həmin orqanın inzibati binasına xidmət göstərən və onu mühafizə edən dövlət qulluqçusu olmayan işçi heyəti göstərilir.
     Ölkə (region) üzrə hesabatın tərtib olunmasına statistik vahidlər tərəfindən sərf olunan orta vaxtın və vəsaitin tapılması onların ölkə (region) üzrə qiymətlərinin cəminin bu hesabatı təqdim edənlərin ümumi sayına bölünməsi yolu ilə həyata keçirilir.
+[^3]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə “Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı forması”nın “I bölmə. Dövlət qulluqçularının cins və yaş qruplarına görə bölgüsü” cədvəlinin 05-ci sətrindən sonra “aparat rəhbəri” məzmununda 05-1-ci, “aparat rəhbərinin müavini” məzmununda 05-2-ci sətirlər əlavə edilmişdir, 16-cı sətrindən “və dövlət orqanı rəhbərinin köməkçisi” sözləri çıxarılmışdır və həmin sətirdən sonra “dövlət orqanı rəhbərinin müşaviri və köməkçisi” məzmununda 16-1-ci sətir əlavə edilmişdir.
+[^4]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə “Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı forması”nın “II bölmə. Dövlət qulluqçularının qulluq stajına görə bölgüsü” cədvəlinin 59-cu sətrindən sonra “aparat rəhbəri” məzmununda 59-1-ci, “aparat rəhbərinin müavini” məzmununda 59-2-ci sətirlər əlavə edilmişdir, 70-ci sətrindən “və dövlət orqanı rəhbərinin köməkçisi” sözləri çıxarılmışdır və həmin sətirdən sonra “dövlət orqanı rəhbərinin müşaviri və köməkçisi” məzmununda 70-1-ci sətir əlavə edilmişdir, 109-cu sətrində “103” rəqəmləri “104” rəqəmləri ilə əvəz edilmişdir.
+[^5]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə “Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı forması”nın “III bölmə. Dövlət qulluqçularının sayı və hesablanmış əməkhaqqı” cədvəlinin 114-cü sətrindən sonra “aparat rəhbəri” məzmununda 114-1-ci, “aparat rəhbərinin müavini” məzmununda 114-2-ci sətirlər əlavə edilmişdir, 125-ci sətrindən “və dövlət orqanı rəhbərinin köməkçisi” sözləri çıxarılmışdır və həmin sətirdən sonra “dövlət orqanı rəhbərinin müşaviri və köməkçisi” məzmununda 125-1-ci sətir əlavə edilmişdir, 157-ci sətrində “109+110+122+134+146” rəqəmləri “110+111+123+135+147” rəqəmləri ilə, 164-cü sətrində “156+158” rəqəmləri “157+159” rəqəmləri ilə əvəz edilmişdir.
+[^6]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə “Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı forması”nın “IV bölmə. Xidməti fəaliyyəti qiymətləndirilmiş dövlət qulluqçularının sayı” cədvəlinin 1-ci sütununun adında “5 (vəzifəsini gözlənildiyindən yüksək səviyyədə icra edib)” sözləri “əla (5)” sözləri ilə, 2-ci sütununun adında “4 (vəzifəsini gözlənilən səviyyədə icra edib)” sözləri “yaxşı (4)” sözləri ilə, 3-cü sütununun adında “3 (qənaətbəxşdir, vəzifəsini əsasən icra edib, inkişafa ehtiyacı var)” sözləri “kafi (3)” sözləri ilə, 4-cü sütununun adında “2 (vəzifəsini qismən icra edib və ya icra etməyib)” sözləri “qeyri-kafi (2)” sözləri ilə əvəz edilmişdir.
+[^7]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə ““Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” üzrə “I bölmə. Dövlət qulluqçularının cins və yaş qruplarına görə bölgüsü” bölməsinin yeddinci hissəsində “Milli Televiziya və Radio” sözləri “Azərbaycan Respublikası Audiovizual” sözləri ilə əvəz edilmişdir. və həmin hissəyə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^8]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə ““Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” üzrə “I bölmə. Dövlət qulluqçularının cins və yaş qruplarına görə bölgüsü” bölməsinin on birinci hissəyə “müavinləri,” sözündən sonra “16-1-ci sətirdə” sözləri, “köməkçiləri” sözündən (ikinci halda) sonra “, Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları yanında yaradılan rəhbəri və rəhbərinin müavinləri Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən dövlət xidmətləri və dövlət agentliklərinin rəhbərlərinin müşavirləri, köməkçiləri” sözləri əlavə edilmişdir.
+[^9]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə ““Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” üzrə “III bölmə. Dövlət qulluqçularının sayı və hesablanmış əməkhaqqı” bölməsinin birinci hissəsində “109” rəqəmləri “110” rəqəmləri ilə əvəz edilmişdir.
+[^10]: 31 mart 2023-cü il tarixli 15/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311506, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 aprel 2023-cü il) ilə ““Dövlət qulluqçularının sayı və tərkibi haqqında” 3-əmək №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” üzrə “IV bölmə. Xidməti fəaliyyəti qiymətləndirilmiş dövlət qulluqçularının sayı” bölməsində “Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiyanın 2014-cü il 10 fevral tarixli 021-Q nömrəli qərarı ilə təsdiq edilmiş “Dövlət qulluqçusunun xidməti fəaliyyətinin qiymətləndirilməsi Qaydaları”na” sözləri “Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 6 aprel tarixli 89 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət qulluqçusunun xidməti fəaliyyətinin qiymətləndirilməsi qaydası”na” sözləri ilə əvəz edilmişdir.
