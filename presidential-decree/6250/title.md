@@ -1,6 +1,6 @@
-“Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə
+“Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə[^1]
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
-“Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədilə qərara alıram:
+“Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiq edilməsini təmin etmək məqsədilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
 1.1. qüvvədə olan qanunvericilik aktlarının “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. Azərbaycan Respublikası Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -13,11 +13,20 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.9. həmin Qanunun pozulmasına görə məsuliyyət növlərini müəyyən edən normativ hüquqi aktın layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.10. öz səlahiyyətləri daxilində ”Fövqəladə vəziyyət haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
-2.1. “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun 4.1-ci, 5.1-ci, 7-ci, 8.0-cı, 12.1-ci, 13.1-ci, 13.2.7-ci maddələrində, 13.4-cü maddəsinin ikinci cümləsində, 14.1-ci, 16.0-cı, 17.1-ci maddələrində, 17.3-cü maddəsinin birinci cümləsində, 18.2-ci maddəsinin birinci və ikinci cümlələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
-2.2. həmin Qanunun 15.2-ci, 20.1-ci, 22.1-ci, 22.2-ci və 22.3-cü maddələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+2.1. “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun 4.1-ci, 5.1-ci, 7-ci, 8.0-cı, 12.1-ci, 13.1-ci, 13.2.7-ci maddələrində, 13.4-cü maddəsinin ikinci cümləsində, 14.1-ci, 16.0-cı, 17.1-ci maddələrində, 17.3-cü maddəsinin birinci cümləsində, 18.2-ci maddəsinin birinci və ikinci cümlələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+2.1-1. həmin Qanunun 2-3.3-cü maddəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini sosial xarakterli fövqəladə mühit rejimi Azərbaycan Respublikasının bütün ərazisində tətbiq edildiyi halda Azərbaycan Respublikasının Prezidenti, ayrı-ayrı yerlərdə tətbiq edildiyi halda isə Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+2.1-2. həmin Qanunun 2-3.3-cü maddəsinin ikinci cümləsində və 2-3.6-cı maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həyata keçirir;[^2]
+2.2. həmin Qanunun 2-2.3-cü maddəsinin birinci cümləsində, 15.2-ci, 20.1-ci, 22.1-ci, 22.2-ci və 22.3-cü maddələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^3]
 2.3. həmin Qanunun 30.1-ci, 30.2-ci və 31-ci maddələrində nəzərdə tutulan “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Xarici İşlər Nazirliyi həyata keçirir.
 3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 iyul 2004-cü il
 № 90
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+11 aprel 2023-cü il tarixli 2096 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 aprel 2023-cü il, “Azərbaycan” qəzeti, 12 aprel 2023-cü il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 481)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 aprel 2023-cü il tarixli 2096 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın adına, preambulaya və 2.1-ci bəndə “vəziyyət” sözündən sonra “və sosial xarakterli fövqəladə mühit” sözləri əlavə edilmişdir.
+[^2]: 11 aprel 2023-cü il tarixli 2096 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.1-1-ci və 2.1-2-ci bəndlər əlavə edilmişdir.
+[^3]: 11 aprel 2023-cü il tarixli 2096 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndə “Qanunun” sözündən sonra “2-2.3-cü maddəsinin birinci cümləsində,” sözləri əlavə edilmişdir.
