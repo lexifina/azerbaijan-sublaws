@@ -84,7 +84,7 @@ nikah müqaviləsinin dəyişdirilməsi, pozulması və etibarsız hesab edilmə
 64 | Məişət zorakılığından zərər çəkmiş şəxsə uzunmüddətli mühafizə orderinin verilməsi haqqında | 355-1 - 355-4
 65 | Vergi ödəyicisi və ya sığortaedən olan fiziki şəxslərin və ya hüquqi şəxslərin icra orqanının rəhbərinin ölkədən getmək hüququnun müvəqqəti məhdudlaşdırılması haqqında | 355-5 - 355-7
 66 | Şəxsin Azərbaycan Respublikası vətəndaşlığını itirməsi haqqında | 355-8 - 355-10
-67 | Terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə çərçivəsində aktivlərin dondurulması haqqında | 355-11 - 355-14
+67 | Terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə çərçivəsində aktivlərin dondurulması haqqında[^1] | 355-11 - 355-14
 68 | Bankın öhdəliklərinin könüllü restrukturizasiyası haqqında | 355-15 - 355-19
 69 | Yayılması qanunla qadağan edilən informasiyanın internet informasiya ehtiyatından götürülməsi və ya internet informasiya ehtiyatına müraciətin məhdudlaşdırılması haqqında | 355-20 - 355-22
 70 | Mediasiya prosesi nəticəsində bağlanılmış barışıq sazişinin təsdiq edilməsinə dair işlər üzrə icraat haqqında | 355-23 – 355-26
@@ -207,3 +207,8 @@ GÖSTƏRİŞ
 3. Hesabat formasının sütunları doldurularkən aşağıdakılara əməl edilməlidir:
 · 1 və 2-ci sütunların cəmi 11-ci və 13-cü sütunların cəminə bərabər olmalıdır;
 · 11-ci sütun 3-cü, 5-ci, 7-9-cu sütunların cəminə bərabər olmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 mart 2023-cü il tarixli 16/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 mart 2023-cü il tarixli 16/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2023-cü il) ilə “Birinci instansiya məhkəmələrində mülki işlərə baxılması haqqında” 2 №-li (yarımillik, illik) rəsmi statistika hesabatı formasından 67-ci sətir (hər iki halda) çıxarılmışdır.
