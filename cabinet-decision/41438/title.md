@@ -163,6 +163,9 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 134. | 050808 | Tibb bacısı işi
 135. | 050809 | Turizm bələdçiliyi
 136. | 050810 | Turizm işinin təşkili
+136-1. | 050811 | Ümumi fiziki hazırlıq
+136-2. | 050812 | Kütləvi-sağlamlaşdırıcı idman
+136-3. | 050813 | Adaptiv bədən tərbiyəsi[^3]
 9. Əsas (baza ali) tibb təhsili üzrə ixtisaslar qrupu
 137. | 050901 | Hərbi tibb
 138. | 050902 | İctimai səhiyyə
@@ -180,7 +183,9 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 noyabr 2019-cu il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1858)
 2. 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 aprel 2021-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 298)
+3. 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 13 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 36-1-ci hissə əlavə edilmişdir.
 [^2]: 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nın 86-cı hissəsində “Geofizika mühəndisliyi” sözləri “Geologiya və geofizika mühəndisliyi” sözləri ilə əvəz edilmişdir.
+[^3]: 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 136-1-ci, 136-2-ci və 136-3-cü hissələr əlavə edilmişdir.
