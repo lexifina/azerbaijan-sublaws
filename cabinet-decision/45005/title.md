@@ -10,9 +10,10 @@ Bakı şəhəri, 6 may 2020-ci il
 Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə məlumat göndərilməli olan lisenziyaların və icazələrin
 SİYAHISI
 1. Lisenziyalar:
-1.1. prekursorların idxalı, ixracı və tranzit nəql edilməsi;
-1.2. təhlükəli yüklərin nəqliyyat vasitəsilə daşınması;
-1.3. bitki mühafizə vasitələrinin və aqrokimyəvi maddələrin idxalı.
+1.1. toksiki istehsalat tullantılarının utilizasiyası;[^1]
+1.2. prekursorların idxalı, ixracı və tranzit nəql edilməsi;
+1.3. təhlükəli yüklərin nəqliyyat vasitəsilə daşınması;
+1.4. bitki mühafizə vasitələrinin və aqrokimyəvi maddələrin idxalı.
 2. İcazələr:
 2.1. təhlükəli yüklərin nəqliyyat vasitəsilə daşınmasına, o cümlədən ölkə ərazisindən tranzit keçirilməsinə icazə;
 2.2. dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarında), audio və videomaterialların, mal (məmulatların) və dini məzmunlu başqa məlumat materiallarının istehsalına, idxalına, ixracına və yayılmasına razılıq;
@@ -44,3 +45,8 @@ SİYAHISI
 2.28. malın mənşə ölkəsini təsdiq edən sertifikat;
 2.29. mədəni sərvətlərin ixracına mədəni sərvətin mühafizə şəhadətnaməsi;
 2.30. sərgi, qastrol səfərləri, bərpa işləri, təqdimat, beynəlxalq mədəniyyət tədbirlərinin keçirilməsi ilə əlaqədar Azərbaycan Respublikasının milli mədəniyyət əmlakının Dövlət Siyahısına daxil edilmiş mədəni sərvətlərin müvəqqəti ixracına mədəni sərvətin mühafizə şəhadətnaməsi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 aprel 2023-cü il tarixli 104 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 13 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 575)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 aprel 2023-cü il tarixli 104 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə məlumat göndərilməli olan lisenziyaların və icazələrin Siyahısı”nın 1.1-1.3-cü bəndləri müvafiq olaraq 1.2-1.4-cü bəndlər hesab edilmişdir və həmin Siyahıya yeni məzmunda 1.1-ci bənd əlavə edilmişdir.
