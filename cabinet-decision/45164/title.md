@@ -21,7 +21,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 6. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 18 dekabr tarixli 391 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 12, maddə 1588; 2017, № 9, maddə 1760, № 10, maddə 1932; 2019, № 4, maddə 756) ilə təsdiq edilmiş 1 nömrəli əlavə - “Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin tabeliyində “Şahdağ Turizm Mərkəzi” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 6.1. 6.5.5-ci yarımbənddə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 6.2. 8.5-ci bənddə “hesabatını” sözü “hesabatlarını” sözü ilə əvəz edilsin və həmin bəndə “mətbu orqanda” sözlərindən əvvəl “internet səhifəsində və ya” sözləri əlavə edilsin.
-7. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 187 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 947; 2019, № 4, maddə 756, № 5, maddə 965; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 16 dekabr tarixli 476 nömrəli Qərarı) ilə təsdiq edilmiş 1 nömrəli əlavə - “AzerGold” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
+7. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 11 may tarixli 187 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 5, maddə 947; 2019, № 4, maddə 756, № 5, maddə 965; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 16 dekabr tarixli 476 nömrəli Qərarı) ilə təsdiq edilmiş 1 nömrəli əlavə - “AzerGold” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin: [^2]
 7.1. 6.6.1-ci və 7.5.1-ci yarımbəndlərdə “mühasibat balanslarının, mənfəət və zərər hesablarının” sözləri “maliyyə hesabatlarının” sözləri ilə əvəz edilsin;
 7.2. 9.4-cü bəndin dördüncü cümləsində “və” sözü “və ya” sözləri ilə əvəz edilsin.
 8. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 4 oktyabr tarixli 375 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 10, maddə 1694; 2019, № 4, maddə 756) ilə təsdiq edilmiş 1 nömrəli əlavə - “Azərxalça” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
@@ -35,3 +35,4 @@ Bakı şəhəri, 19 may 2020-ci il
 № 182
 
 [^1]: 14 aprel 2023-cü il tarixli 108 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
+[^2]: 14 aprel 2023-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd əğv edilmişdir.
