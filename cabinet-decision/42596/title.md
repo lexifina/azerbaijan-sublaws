@@ -144,7 +144,7 @@ Sıra №-si | Göstərici | SG-nin xüsusi çəkisi | SG-nin proqnoz (hədəf) 
 2.1. | Debitor borclarının dövriyyə vəsaitinin ümumi həcmində payı
 2.2. | İnvestisiya fəaliyyətinin səmərəliliyi göstəricisi (ROİ)
 2.3. | Torpaq, tikili və avadanlıqların dövretmə qabiliyyəti
-2.4. | Enerji səmərəliliyi (məhsulun maya dəyərində enerji xərcinin payı)
+2.4. | Enerji effektivliyi
 2.5. | Müəssisənin ümumi xərclərində innovasiya fəaliyyətinə çəkilən xərclərin payı
 2.6. | İşçi heyətin təhsili üçün hər işçiyə çəkilən orta xərc
 2.7. | Kadrların axarlılığı (dəyişkənliyi) əmsalı
@@ -426,11 +426,15 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 avqust 2021-ci il, № 179, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 967)
 2. 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 noyabr 2021-ci il, № 250, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1276)
-3. 28 aprel 2022-ci il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+3. 28 aprel 2022-ci il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 422)
+4. 27 may 2022-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 574)
+5. 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 966)
+6. 14 aprel 2023-cü il tarixli 111 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 14 aprel 2023-cü il, “Xalq” qəzeti, 20 aprel 2023-cü il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 582)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 aprel 2023-cü il tarixli 111 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 3-1-ci hissə əlavə edilmişdir.
 [^2]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”na yeni məzmunda 1.3-1-ci bənd əlavə edilmişdir.
+    14 aprel 2023-cü il tarixli 111 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”nın 1.3-1-ci bəndi ləğv edilmişdir.
 [^3]: 25 avqust 2021-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”nın 4.1.1-ci yarımbəndində “Maliyyə Sabitliyi Şurası” sözləri “İqtisadi Şura” sözləri ilə, 4.2.1-ci yarımbəndində “Maliyyə Sabitliyi Şurasına” sözləri “İqtisadi Şurasına” sözləri ilə əvəz edilmişdir.
 [^4]: 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”na 1 nömrəli əlavənin 2.4-cü bəndinin “Göstərici” sütununda “Eneıji səmərəliliyi (məhsulun maya dəyərində enerji xərcinin payı)” sözləri “Eneıji effektivliyi” sözləri ilə əvəz olunmuşdur və həmin bəndin “Hesablanma qaydası” sütununa “məhsulların” sözündən sonra”, görülən işlərin, göstərilən xidmətlərin” sözləri əlavə edilmişdir.
 [^5]: 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası”na 2 və 3 nömrəli əlavələrin 2.4-cü bəndlərinin “Göstərici” sütununda “Enerji səmərəliliyi (məhsulun maya dəyərində enerji xərcinin payı)” sözləri “Enerji effektivliyi” sözləri ilə əvəz edilmişdir.
