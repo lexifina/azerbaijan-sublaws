@@ -14,7 +14,7 @@ Azərbaycan Respublikasının ədliyyə naziri I dərəcəli dövlət ədliyyə 
 Xüsusi notarius tərəfindən notariat hərəkətlərinin iş vaxtından sonra, istirahət və ya bayram günlərində aparılması Qaydası
 1. Ümumi müddəalar
 1.1. Bu Qayda “Notariat haqqında” Azərbaycan Respublikası Qanununun (bundan sonra - Qanun) 25-ci maddəsinin on birinci hissəsinə əsasən hazırlanmışdır və xüsusi notarius tərəfindən Qanunun 17-ci maddəsində nəzərdə tutulmuş notariat hərəkətlərinin iş vaxtından sonra, istirahət və ya bayram günlərində aparılması qaydasını tənzimləyir.
-1.2. Notariat hərəkətlərinin bu Qaydaya uyğun təşkilinə və aparılmasına nəzarəti Azərbaycan Respublikasının Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsi (bundan sonra – İdarə) həyata keçirir.
+1.2. Notariat hərəkətlərinin bu Qaydaya uyğun təşkilinə və aparılmasına nəzarəti Azərbaycan Respublikasının Ədliyyə Nazirliyinin Ədliyyə sahəsində xidmətlər baş idarəsi (bundan sonra – İdarə) həyata keçirir. [^1]
 1.3. Bu Qaydanın müddəaları xüsusi notariusu əvəz edən köməkçisinə də şamil edilir.
 1.4. Notariat hərəkətlərinin real vaxt rejimində videoyazı vasitəsilə aparılması qaydası Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 11 sentyabr tarixli 167 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında notariat hərəkətlərinin aparılması qaydaları haqqında Təlimat”la tənzimlənir.
 2. Əsas anlayışlar
@@ -78,3 +78,8 @@ Notariat ofisindən kənarda, habelə iş vaxtından sonra, istirahət və ya ba
 2.4. notariat hərəkətinin aparılması üçün zəruri olan sənədlərin əldə edilməsinə görə sifarişçi şəxsin xahişi ilə idarə, müəssisə və təşkilatlara sorğuların verilməsi;
 2.5. notariat hərəkətinin aparılması zamanı köməkçi xidmətlərin göstərilməsi (icbari sığorta xidmətinin təşkili, tərcümənin təşkili, kserosurət və s.);
 2.6. Notariat hərəkəti elektron ədliyyə köşkündən istifadə edilməklə kənarda olan şəxslə videoyazı vasitəsilə aparıldıqda – köşkün istismar, mühafizə, inkasassiya, texniki dəstək xərcləri.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 2023-cü il) ilə “Xüsusi notarius tərəfindən notariat hərəkətlərinin iş vaxtından sonra, istirahət və ya bayram günlərində aparılması Qaydası”nın 1.2-ci bəndində “Qeydiyyat və notariat” sözləri “Ədliyyə sahəsində xidmətlər” sözləri ilə əvəz edilmişdir.

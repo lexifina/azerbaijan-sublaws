@@ -33,7 +33,7 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri 
 2.0.4. Nazirliyin səlahiyyətlərinə aid edilmiş cinayətlər üzrə ibtidai istintaqı aparır;
 2.0.5. mülki, ailə və cinayət işləri üzrə qarşılıqlı hüquqi yardımın göstərilməsində iştirak edir;
 2.0.6. Bu Əsasnamə ilə müəyyən edilmiş hallarda müvafiq məhkəmələrlə iş aparır;
-2.0.7. yerli ədliyyə qurumlarının və müvafiq məhkəmələrin informasiya texnologiyaları üzrə məsələlərinin həllində iştirak edir və bu sahədə işi Nazirliyin İnformasiya-kommunikasiya texnologiyaları idarəsi ilə əlaqələndirir;
+2.0.7. yerli ədliyyə qurumlarının və müvafiq məhkəmələrin informasiya texnologiyaları üzrə məsələlərinin həllində iştirak edir və bu sahədə işi Nazirliyin İnformasiya texnologiyaları və innovasiyalar idarəsi ilə əlaqələndirir;[^1]
 2.0.8. kommunikasiya strategiyasının həyata keçirilməsində iştirak edir;
 2.0.9. qanunvericiliklə müəyyən edilmiş digər istiqamətlərdə fəaliyyət göstərir.
 3. Regional idarənin vəzifələri
@@ -74,20 +74,20 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri 
 3.0.34. əfv və amnistiya aktlarının icra olunmasında iştirak etmək;
 3.0.35. Nazirliyin səlahiyyətlərinə aid edilmiş cinayət işlərinin ibtidai istintaqını aparmaq;
 3.0.36. siyasi partiyaların, qeyri-hökumət təşkilatlarının, xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəliklərinin fəaliyyətinin onların nizamnamələrinə (əsasnamələrinə) və Azərbaycan Respublikasının qanunvericiliyinə uyğunluğunu öyrənmək, bu sahədə mütəmadi ümumiləşdirmələr aparmaq;
-3.0.37. “Siyasi partiyalar haqqında” Azərbaycan Respublikası Qanununun 4-cü maddəsinin dördüncü hissəsi istisna olmaqla (məqsədi və ya fəaliyyəti Azərbaycan Respublikasının Konstitusiya quruluşunu və dünyəvi xarakterini zorakılıqla dəyişdirməyə, ərazi bütövlüyünü pozmağa, müharibəni, zorakılığı və qəddarlığı təbliğ etməyə, irqi, milli və dini ədavəti qızışdırmağa yönəlmiş siyasi partiyaların yaradılmasına və fəaliyyətinə yol verilmir), siyasi partiya tərəfindən Azərbaycan Respublikasının qanunlarının tələbləri pozulduqda, həmin Qanunla müəyyən edilmiş tədbirlərin görülməsi üçün Nazirliyin Qeydiyyat və notariat baş idarəsinə müraciət etmək;
-3.0.38. qanunla nəzərdə tutulmuş qaydada qeyri-hökumət təşkilatlarına və xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəliyinə yazılı xəbərdarlıq edilməsi, onlara pozuntuları aradan qaldırmaq haqqında göstəriş verilməsi barədə Nazirliyin Qeydiyyat və notariat baş idarəsinə müraciət etmək;
-3.0.39. qanunla nəzərdə tutulmuş hallarda siyasi partiyaların, qeyri-hökumət təşkilatlarının, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəliyinin ləğv edilməsi barədə müvafiq qanunla müəyyən edilmiş tədbirlərin görülməsi üçün Nazirliyin Qeydiyyat və notariat baş idarəsinə müraciət etmək;
-3.0.40. Nazirliyin Təşkilat-nəzarət baş idarəsinin tapşırığına əsasən müvafiq məhkəmələrdə icra və əmək intizamına riayət edilməsi, məhkəmə statistikasının aparılması, kargüzarlığın təşkil edilməsi üçün tədbirlər görmək;
+3.0.37. “Siyasi partiyalar haqqında” Azərbaycan Respublikası Qanununun 4-cü maddəsinin dördüncü hissəsi istisna olmaqla (məqsədi və ya fəaliyyəti Azərbaycan Respublikasının Konstitusiya quruluşunu və dünyəvi xarakterini zorakılıqla dəyişdirməyə, ərazi bütövlüyünü pozmağa, müharibəni, zorakılığı və qəddarlığı təbliğ etməyə, irqi, milli və dini ədavəti qızışdırmağa yönəlmiş siyasi partiyaların yaradılmasına və fəaliyyətinə yol verilmir), siyasi partiya tərəfindən Azərbaycan Respublikasının qanunlarının tələbləri pozulduqda, həmin Qanunla müəyyən edilmiş tədbirlərin görülməsi üçün Nazirliyin Ədliyyə sahəsində xidmətlər baş idarəsinə müraciət etmək;[^2]
+3.0.38. qanunla nəzərdə tutulmuş qaydada qeyri-hökumət təşkilatlarına və xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəliyinə yazılı xəbərdarlıq edilməsi, onlara pozuntuları aradan qaldırmaq haqqında göstəriş verilməsi barədə Nazirliyin Ədliyyə sahəsində xidmətlər baş idarəsinə müraciət etmək;
+3.0.39. qanunla nəzərdə tutulmuş hallarda siyasi partiyaların, qeyri-hökumət təşkilatlarının, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəliyinin ləğv edilməsi barədə müvafiq qanunla müəyyən edilmiş tədbirlərin görülməsi üçün Nazirliyin Ədliyyə sahəsində xidmətlər baş idarəsinə müraciət etmək;
+3.0.40. Nazirliyin Strateji planlaşdırma və monitorinq baş idarəsinin tapşırığına əsasən müvafiq məhkəmələrdə icra və əmək intizamına riayət edilməsi, məhkəmə statistikasının aparılması, kargüzarlığın təşkil edilməsi üçün tədbirlər görmək;[^3]
 3.0.41. vətəndaşların müraciətlərinə baxmaq, onların, o cümlədən məhkum və həbsdə saxlanılan şəxslərin qəbulunun təşkilində iştirak etmək, birbaşa və Nazirliyin Çağrı Mərkəzindən daxil olmuş müraciətlərə vaxtında, habelə elektron qaydada cavab vermək;
 3.0.42. kommunikasiya strategiyasını həyata keçirmək, öz fəaliyyəti haqqında ictimai maraq kəsb edən məlumatları mediada və sosial şəbəkə səhifələrində yaymaqla hüquqi maarifləndirmə işi aparmaq, Nazirliyin və regional idarənin internet səhifələrində olan aidiyyəti məlumatların mütəmadi yenilənməsi üzrə tədbirlər görmək;
-3.0.43. insan və vətəndaş hüquqları və azadlıqlarının həyata keçirilməsini təmin etmək və onların pozulmasının qarşısını almaq, bu sahədə Nazirliyin İnsan hüquqları və ictimaiyyətlə əlaqələr idarəsi ilə koordinasiya şəklində yerli qeyri-hökumət təşkilatları ilə əlaqələr yaratmaq;
+3.0.43. insan və vətəndaş hüquqları və azadlıqlarının həyata keçirilməsini təmin etmək və onların pozulmasının qarşısını almaq, bu sahədə İnsan hüquqları və kommunikasiya idarəsi ilə koordinasiya şəklində yerli qeyri-hökumət təşkilatları ilə əlaqələr yaratmaq;[^4]
 3.0.44. fəaliyyət istiqamətləri üzrə dövlət proqramlarının və inkişaf konsepsiyalarının həyata keçirilməsini təmin etmək;
 3.0.45. yerli ədliyyə qurumları və müvafiq məhkəmələr tərəfindən göstərilən elektron xidmətlərin istifadəsini təşviq etmək;
 3.0.46. yerli ədliyyə qurumlarında və müvafiq məhkəmələrdə informasiya sistemlərinin istifadə edilməsi və onlara mütəmadi dəstəyin göstərilməsində iştirak etmək;
 3.0.47. Nazirliyin informasiya sistemlərindən istifadə ilə bağlı yerli ədliyyə qurumlarında və məhkəmələrdə fəaliyyət göstərən əməkdaşlara təlimlərin keçirilməsinə köməklik göstərmək;
 3.0.48. yerli ədliyyə qurumlarında və müvafiq məhkəmələrdə informasiya-kommunikasiya texnologiyaları (bundan sonra – İKT) infrastrukturunun işlək vəziyyətdə saxlanılması üçün aidiyyəti köməklik göstərmək;
 3.0.49. elektron nəzarət vasitələrinin düzgün tətbiqinə əməli və metodiki köməklik göstərmək və bu məsələyə nəzarət etmək;
-3.0.50. yerli ədliyyə qurumları və müvafiq məhkəmələr tərəfindən aidiyyəti informasiya resurslarının istifadəsinə nəzarət etmək və nəticəsi barədə Nazirliyin İnformasiya-kommunikasiya texnologiyaları idarəsinə məlumat vermək;
+3.0.50. yerli ədliyyə qurumları və müvafiq məhkəmələr tərəfindən aidiyyəti informasiya resurslarının istifadəsinə nəzarət etmək və nəticəsi barədə Nazirliyin İnformasiya texnologiyaları və innovasiyalar idarəsinə məlumat vermək;
 3.0.51. regional idarədə maddi vəsaitlərin uçotunu təşkil etmək, onların istifadəsinə nəzarət etmək;
 3.0.52. İdarənin istifadəsində olan bina və tikililərdə mülki müdafiə və yanğın təhlükəsizliyi tədbirlərini təşkil etmək;
 3.0.53. regional idarədə kargüzarlıq və arxiv işini təşkil etmək, dövlət sirrinin qorunmasına və məxfilik rejiminə əməl edilməsi üçün tədbirlər görmək;
@@ -110,7 +110,7 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri 
 4.0.8. yerli icra hakimiyyəti orqanlarının nümayəndəliklərinə notariat hərəkətlərinin qanunvericiliyə uyğun aparılması sahəsində metodiki köməklik göstərmək;
 4.0.9. yerli ədliyyə qurumlarında icra və əmək intizamına riayət olunması vəziyyətini yoxlamaq;
 4.0.10. yerli icra hakimiyyəti orqanlarının nümayəndəliklərinin vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı sahəsində fəaliyyətinin yoxlanılmasında iştirak etmək;
-4.0.11. Nazirliyin Təşkilat-nəzarət baş idarəsinin tapşırıqlarına əsasən müvafiq məhkəmələrdə əmək və icra intizamına riayət olunması sahəsində monitorinqlər keçirmək;
+4.0.11. Nazirliyin Strateji planlaşdırma və monitorinq baş idarəsinin tapşırıqlarına əsasən müvafiq məhkəmələrdə əmək və icra intizamına riayət olunması sahəsində monitorinqlər keçirmək;
 4.0.12. yerli ədliyyə qurumlarının qərarlarından və hərəkətlərindən (hərəkətsizliyindən) verilən şikayətləri aidiyyəti üzrə təqdim etmək;
 4.0.13. yerli ədliyyə qurumlarında və müvafiq məhkəmələrdə İKT infrastrukturunun inkişafına dair təkliflər vermək;
 4.0.14. Nazirliyin, həmçinin Penitensiar xidmətin rəhbərliyinin tapşırığına əsasən cəzaları icra edən müəssisə və orqanların işçilərindən, cəzaçəkmə müəssisələrinin və istintaq təcridxanalarının mühafizəsini, həbs edilmiş şəxslərin və məhkumların müşayiətini həyata keçirən ədliyyə orqanları işçilərindən və hərbi qulluqçulardan, habelə məhkumlardan izahat almaq;
@@ -128,7 +128,7 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri 
 5.4. İdarə rəisinin Azərbaycan Respublikasının ədliyyə naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən müavini vardır. İdarənin rəis müavini ona həvalə edilmiş vəzifələri yerinə yetirir və bunun üçün şəxsən məsuliyyət daşıyır.
 5.5. Regional idarənin rəis müavini və işçiləri öz funksiyalarını vəzifə və iş bölgüsünə əsasən yerinə yetirirlər.
 5.6. Regional idarənin işi fəaliyyət istiqamətləri, habelə Nazirliyin və Regional idarənin iş planları əsasında həyata keçirilir.
-5.7. Regional idarələrin işinin təşkili məsələlərinin həlli, onların fəaliyyətinin əlaqələndirilməsi və təhlili, habelə regional idarələrdə icra intizamına, o cümlədən yuxarı dövlət orqanları və Nazirliyin rəhbərliyi tərəfindən nəzarətə götürülmüş sənədlərin vaxtında və düzgün icrasına nəzarət Nazirliyin Təşkilat-nəzarət baş idarəsi tərəfindən həyata keçirilir.
+5.7. Regional idarələrin işinin təşkili məsələlərinin həlli, onların fəaliyyətinin əlaqələndirilməsi və təhlili, habelə regional idarələrdə icra intizamına, o cümlədən yuxarı dövlət orqanları və Nazirliyin rəhbərliyi tərəfindən nəzarətə götürülmüş sənədlərin vaxtında və düzgün icrasına nəzarət Nazirliyin Strateji planlaşdırma və monitorinq baş idarəsi tərəfindən həyata keçirilir.
 5.8. Bu Əsasnaməyə uyğun olaraq regional idarə müvafiq yoxlamaları nazirliyin aidiyyəti struktur qurumlarını 3 iş günü əvvəl məlumatlandırmaqla həyata keçirir. Bu zaman aşkar edilmiş nöqsan və qanun pozuntuları ilə bağlı toplanmış materiallar müvafiq tədbirlərin görülməsi üçün aidiyyəti struktur qurumlarına təqdim edilir.
 5.9. Nazirliyin aidiyyəti struktur qurumları öz fəaliyyət istiqamətləri üzrə regional idarənin fəaliyyətinə metodik köməklik göstərir.
 5.10. Bələdiyyələrin fəaliyyətinin təşkilinə kömək və onlara metodoloji yardım, bələdiyyələrin fəaliyyətinə inzibati nəzarətin həyata keçirilməsi üzrə regional ədliyyə idarələrinə metodiki rəhbərlik, bu istiqamətdə işin aparılmasına nəzarət Nazirliyin Bələdiyyələrlə iş mərkəzi tərəfindən, o cümlədən müvafiq elektron informasiya resurslarının imkanlarından istifadə edilməklə həyata keçirilir.
@@ -152,12 +152,12 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri 
 5.12.16. regionlarda digər icra hakimiyyəti orqanlarının ədliyyə sahəsi ilə bağlı fəaliyyətini əlaqələndirir;
 5.12.17. regional idarənin işçiləri arasında vəzifə və iş bölgüsü aparır;
 5.12.18. regional idarənin işçiləri tərəfindən vəzifələrinin yerinə yetirilməsinə, icra və əmək intizamına, etik davranış qaydalarına riayət edilməsinə nəzarət edir;
-5.12.19. regional idarənin müvafiq hesabatlarını, habelə Nazirliyin Təşkilat-nəzarət baş idarəsi ilə razılaşdırmaqla iş planını təsdiq edir, iş planının vaxtında və keyfiyyətlə icrasının təşkil olunmasına nəzarət edir;
+5.12.19. regional idarənin müvafiq hesabatlarını, habelə Nazirliyin Strateji planlaşdırma və monitorinq baş idarəsi ilə razılaşdırmaqla iş planını təsdiq edir, iş planının vaxtında və keyfiyyətlə icrasının təşkil olunmasına nəzarət edir;
 5.12.20. regional idarənin işçiləri üçün icrası məcburi olan əmr, sərəncam və yazılı göstərişlər verir, onların icrasını təşkil edir və icrasına nəzarəti həyata keçirir;
 5.12.21. regional idarənin fəaliyyətini müvafiq dövlət orqanları (qurumları) və Nazirliyin sisteminə daxil olan qurumlarla əlaqələndirir;
 5.12.22. regional idarənin fəaliyyəti ilə bağlı məsələlərin Nazirliyin kollegiyasının müzakirəsinə çıxarılması üçün təşəbbüs göstərir, bu məsələlərin kollegiyanın müzakirəsinə hazırlanmasını təmin edir;
 5.12.23. Nazirliyin kollegiyasının qərarlarında, Nazirlik üzrə əmr və sərəncamlarda, habelə iş planlarında nəzərdə tutulmuş aidiyyəti tədbirlərin yerinə yetirilməsinə nəzarət edir;
-5.12.24. insan və vətəndaş hüquqları və azadlıqlarının həyata keçirilməsinin təmin edilməsi və onların pozulmasının qarşısının alınması məqsədilə Nazirliyin İnsan hüquqları və ictimaiyyətlə əlaqələr idarəsi ilə koordinasiyada yerli qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyətin həyata keçirilməsində iştirak edir;
+5.12.24. insan və vətəndaş hüquqları və azadlıqlarının həyata keçirilməsinin təmin edilməsi və onların pozulmasının qarşısının alınması məqsədilə Nazirliyin İnsan hüquqları və kommunikasiya idarəsi ilə koordinasiyada yerli qeyri-hökumət təşkilatları ilə qarşılıqlı fəaliyyətin həyata keçirilməsində iştirak edir;
 5.12.25. Nazirliyin kommunikasiya strategiyasına uyğun tədbirlər görür;
 5.12.26. fəaliyyət istiqamətləri üzrə dövlət proqramlarının və inkişaf konsepsiyalarının həyata keçirilməsinin təmin edilməsi üzrə tədbirlər görür;
 5.12.27. qrant alınması (verilməsi) haqqında qanunvericiliyin pozulmasına görə Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq tədbirlər görür;
@@ -231,7 +231,7 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri 
 5.17.4. yerli ədliyyə qurumlarında və müvafiq məhkəmələrdə videokonfrans formatında tədbirlərin təşkil edilməsini və onlara nəzarət edilməsini təmin edir;
 5.17.5. Nazirliyin informasiya sistemlərinin funksiyaları barədə aidiyyəti əməkdaşları məlumatlandırır, onlara metodiki köməklik göstərir;
 5.17.6. yerli ədliyyə qurumlarının və müvafiq məhkəmələrin əməkdaşlarının informasiya sistemlərindən istifadə ilə bağlı sualları cavablandırır, yaranmış çətinlikləri aradan qaldırır;
-5.17.7. işini Nazirliyin İnformasiya-kommunikasiya texnologiyaları idarəsi ilə əlaqələndirir;
+5.17.7. işini Nazirliyin İnformasiya texnologiyaları və innovasiyalar idarəsi ilə əlaqələndirir;
 5.17.8. peşə hazırlığının yüksəldilməsi məqsədilə müvafiq qanunvericiliyi daim öyrənir, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına, etik davranış qaydalarına əməl edir, vəzifələrinin düzgün və vaxtında icra edilməsinə görə məsuliyyət daşıyır;
 5.17.9. xidməti fəaliyyətlə bağlı regional idarənin rəisinin tapşırıqlarını yerinə yetirir.
 5.18. Baş mütəxəssis (böyük inspektor), böyük mütəxəssis (inspektor):
@@ -262,3 +262,11 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri 
 5.21.4.xidməti fəaliyyəti ilə bağlı regional idarənin rəhbərliyinin digər tapşırıqlarını yerinə yetirir.
 5.22. Xadimə.
 5.22.1. regional idarənin inzibati binasında xidməti otaqların, dəhlizlərin, sanitar qovşaqlarının və həyətyanı sahənin səliqə və sahmanlı saxlanmasını, sanitar və gigiyena qaydalarına uyğun olmasını təmin edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 2023-cü il)
+BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 2023-cü il) ilə “Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri haqqında Əsasnamə”nin 2.0.7-ci, 3.0.50-ci və 5.17.7-ci yarımbəndlərdə “İnformasiya-kommunikasiya texnologiyaları” sözləri “İnformasiya texnologiyaları və innovasiyalar” sözləri ilə əvəz edilmişdir.
+[^2]: 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 2023-cü il) ilə “Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri haqqında Əsasnamə”nin 3.0.37-3.0.39-cu yarımbəndlərdə “Qeydiyyat və notariat” sözləri “Ədliyyə sahəsində xidmətlər” sözləri ilə əvəz edilmişdir.
+[^3]: 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 202) ilə “Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri haqqında Əsasnamə”nin 3.0.40-cı, 4.0.11-ci, 5.12.19-cu yarımbəndlərdə və 5.7-ci bənddə “Təşkilat-nəzarət” sözləri “Strateji planlaşdırma və monitorinq” sözləri ilə əvəz edilmişdir.
+[^4]: 13 aprel 2023-cü il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304130001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 aprel 202) ilə “Azərbaycan Respublikası Ədliyyə Nazirliyinin Regional ədliyyə idarələri haqqında Əsasnamə”nin 3.0.43-cü və 5.12.24-cü yarımbəndlərdə “İnsan hüquqları və ictimaiyyətlə əlaqələr” sözləri “İnsan hüquqları və kommunikasiya” sözləri ilə əvəz edilmişdir.
