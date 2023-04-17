@@ -45,7 +45,7 @@ SİYAHISI
 32. Azərbaycan Respublikası Mərkəzi Bankının İdarə Heyətinin sədri;
 33. Dövlət Neft Fondunun İcraçı direktoru;
 34. Azərbaycan Respublikası Auditorlar Palatasının sədri;
-35. Azərbaycan Respublikası Audiovizual Şuranın sədri;[^1]
+35. Azərbaycan Respublikası Audiovizual Şuranın sədri; [^1]
 36. Azərbaycan Respublikası Milli Olimpiya Komitəsinin Prezidenti və vitse-prezidentləri;
 37. Azərbaycan Milli Elmlər Akademiyasının prezidenti və vitse-prezidentləri;
 38. Azərbaycan Respublikasının Prezidenti yanında komissiyaların sədrləri;
@@ -73,9 +73,9 @@ QAYDALARI
 1.1. Azərbaycan Respublikası aeroportlarının (hava limanlarının) xüsusilə mühüm şəxslər (VİP) və rəsmi nümayəndə heyətləri salonlarında (bundan sonra - VIP salonları) VİP salonlarından istifadə etmək hüququna malik olan şəxslərin qarşılanması və yola salınması üçün yüksək səviyyədə xidmətin göstərilməsi təmin edilir.
 1.2. Beynəlxalq aeroport statusuna malik olan Azərbaycan Respublikasının aeroportlarında (hava limanlarında) VİP salonları həmin aeroportlarda dövlət sərhədindən buraxılış məntəqələrinin xüsusiləşdirilmiş hissəsi hesab olunur.
 1.3. VİP salonlarından istifadə etmək hüququna malik olan şəxslərin bu salonlarda qarşılanması və yola salınması üzrə yüksək səviyyədə xüsusi xidmətin göstərilməsinə dair işlərin təşkili və fasiləsiz fəaliyyəti “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyəti tərəfindən Azərbaycan Respublikasının Dövlət Gömrük Komitəsi, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti və xidmət prosesinə cəlb olunan mülki aviasiya subyektləri ilə birlikdə təmin edilir.
-1.4. Naxçıvan Beynəlxalq Hava Limanının VİP salonunda bu Qaydanın 1.1-ci bəndində qeyd olunmuş xidmətlər Naxçıvan Muxtar Respublikasının Nazirlər Kabineti tərəfindən Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi və xidmət prosesinə cəlb olunan mülki aviasiya subyektləri ilə birlikdə təmin edilir.
+1.4. Naxçıvan Beynəlxalq Hava Limanının VİP salonunda bu Qaydanın 1.1-ci bəndində qeyd olunmuş xidmətlər Naxçıvan Muxtar Respublikasının Nazirlər Kabineti tərəfindən Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi və xidmət prosesinə cəlb olunan mülki aviasiya subyektləri ilə birlikdə təmin edilir. [^2]
 1.5. VİP salonlarında təhlükəsizliyin təmin edilməsi “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyəti, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti tərəfindən həyata keçirilir.
-1.6. “Naxçıvan” Beynəlxalq Hava Limanının VİP salonunda təhlükəsizliyin təmin edilməsi “Naxçıvan” Beynəlxalq Hava Limanı, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti tərəfindən həyata keçirilir.
+1.6. “Naxçıvan” Beynəlxalq Hava Limanının VİP salonunda təhlükəsizliyin təmin edilməsi “Naxçıvan” Beynəlxalq Hava Limanı, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti tərəfindən həyata keçirilir.
 1.7. VİP salonlarında göstərilən xidmətlərin keyfiyyətinə və VİP salonlarından istifadə qaydalarına riayət olunmasına nəzarət Azərbaycan Respublikası Prezidentinin İşlər İdarəsi tərəfindən həyata keçirilir.
 1.8. VİP salonlarında ödənişsiz əsaslarla xidmətlərin göstərilməsi ilə bağlı çəkilən xərclər Azərbaycan Respublikasının dövlət büdcəsindən Azərbaycan Respublikası Prezidentinin İşlər İdarəsinə ayrılmış vəsait hesabına həyata keçirilir.
 2. VİP salonlarının fəaliyyəti
@@ -114,6 +114,8 @@ QAYDALARI
 4.8. Hava gəmisinin uçuşu yubandıqda və ya hərəkət marşrutu dəyişdirildikdə, VİP salonlarının əməkdaşları VİP salonlarından istifadə etmək hüququna malik olan şəxsləri yerləşdirir, onlara istirahət üçün şərait yaradır və onların yaxın reyslə yola salınmasına kömək göstərir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 iyul 2022-ci il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 6 iyul 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 811)
+2. 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 aprel 2023-cü il, “Xalq” qəzeti, 19 aprel 2023-cü il, № 81)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 iyul 2022-ci il tarixli 256 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının aeroportlarında (hava limanlarında) xüsusilə mühüm şəxslər (VİP) və rəsmi nümayəndə heyətləri salonlarının xidmətlərindən istifadə hüququ olan Azərbaycan Respublikasının vəzifəli şəxslərinin Siyahısı”nın 35-ci hissəsində “Milli Televiziya və Radio Şurasının” sözləri “Audiovizual Şuranın” sözləri ilə əvəz edilmişdir.
+[^2]: 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının aeroportlarında (hava limanlarında) xüsusilə mühüm şəxslər (VİP) və rəsmi nümayəndə heyətləri salonlarından istifadə Qaydaları”nın 1.4-cü və 1.6-cı bəndlərində “Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi” sözləri “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi” sözləri ilə əvəz edilmişdir.
