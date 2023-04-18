@@ -17,22 +17,27 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 1.3. Birlik öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən Komitənin tabeliyində olan gömrük orqanları və digər qurumları ilə, habelə digər dövlət orqanları, hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Birlik öz fəaliyyətini qanunun aliliyi, insan hüquqlarının və azadlıqlarının qorunması, şəxslərin qanun qarşısında hüquq bərabərliyi, aşkarlıq, peşəkarlıq və xidmətdə nizam-intizam prinsipləri əsasında qurur.
 1.5. Birlik müstəqil balansa, qanunvericiliyə uyğun olaraq istifadəsində olan dövlət əmlakına, xəzinə və bank hesablarına, üzərində Azərbaycan Respublikası Dövlət gerbinin təsviri və öz adı həkk olunmuş möhürə, müvafiq ştamplara və blanklara malikdir.
-1.6. Birliyin fəaliyyəti özünümaliyyələşdirmə prinsipi əsasında qurulur və saxlanma xərcləri həmin mənbələr hesabına maliyyələşdirilir.
-1.7. Qanunvericiliklə nəzərdə tutulmuş vergilər ödəndikdən sonra yerdə qalan mənfəətin bölüşdürülməsi Komitə sədri tərəfindən müəyyən olunmuş qaydada həyata keçirilir. Bu vəsaitin sərbəst qalığının Komitənin strukturuna daxil olan qurumların işçilərinin sosial müdafiəsinin gücləndirilməsinə (kollektiv və fərdi qaydada mükafatlandırılmasına, vəzifə maaşlarına əlavənin verilməsinə) yönəldilməsi Komitə sədrinin əmrinə (sərəncamına) əsasən istifadə olunur.[^1]
+1.6. Birliyin fəaliyyəti qanunvericiliklə müəyyən edilmiş mənbələrdən və göstərdiyi xidmətlərdən əldə olunan gəlirlər hesabına maliyyələşdirilir.[^1]
+1.7. Qanunvericiliklə nəzərdə tutulmuş vergilər ödəndikdən sonra yerdə qalan mənfəətin bölüşdürülməsi Komitə sədri tərəfindən müəyyən olunmuş qaydada həyata keçirilir. Bu vəsaitin sərbəst qalığının Komitənin strukturuna daxil olan qurumların işçilərinin sosial müdafiəsinin gücləndirilməsinə (kollektiv və fərdi qaydada mükafatlandırılmasına, vəzifə maaşlarına əlavənin verilməsinə) yönəldilməsi Komitə sədrinin əmrinə (sərəncamına) əsasən istifadə olunur.[^2]
 2. Birliyin fəaliyyət istiqamətləri
 2.1. Birliyin fəaliyyət istiqamətləri aşağıdakılardır:
-2.1.1. Müqavilə əsasında xarici ticarət fəaliyyətinin iştirakçılarına gömrük məsələləri üzrə xidmətlər göstərir;
-2.1.2. Dövlət mülkiyyətinə keçirilmiş, habelə şəxsin dövlətin xeyrinə imtina etdiyi malların və nəqliyyat vasitələrinin qanunvericiliyə uyğun olaraq gömrük hərraclarında satışını təşkil edir;
-2.1.3. qanunvericiliklə müəyyən edilmiş digər istiqamətlərdə fəaliyyət göstərir.
+2.1.1. Komitə tərəfindən verilmiş səlahiyyət əsasında xarici ticarət iştirakçılarına gömrük xidmətinin vahid avtomatlaşdırılmış idarəetmə sistemi vasitəsilə xidmətlər göstərir;[^3]
+2.1.2. Məhkəmənin qanuni qüvvəyə minmiş qərarına əsasən müsadirə edilmiş, habelə şəxsin dövlətin xeyrinə imtina etdiyi, dövlət mülkiyyətinə keçirilmiş malların və nəqliyyat vasitələrinin qanunvericiliyə uyğun olaraq gömrük hərraclarında satışını təşkil edir;[^4]
+2.1.3. qanunvericiliklə müəyyən edilmiş digər istiqamətlərdə fəaliyyət göstərir.[^5]
 3. Birliyin əsas vəzifələri
 3.1. Birlik bu Əsasnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq aşağıdakı vəzifələri yerinə yetirir:
 3.1.1. bəyannaməçiyə, mallar barədə səlahiyyəti olan digər şəxslərə gömrük bəyannaməsinin və qanunvericiliklə tələb olunan digər sənədlərin tərtib edilməsində və malların gömrük rəsmiləşdirilməsi üzrə digər əməliyyatların həyata keçirilməsində xidmətlər (o cümlədən elektron formada) göstərmək;
 3.1.2. gömrük sərhədindən keçirilən yüklənmiş nəqliyyat vasitələri üzərində gömrük nəzarətinin həyata keçirilməsi məqsədilə onların gömrük sərhəd-buraxılış məntəqələrində yerləşdirilmiş yoxlama tərəzilərində çəkilməsini təmin etmək;
 3.1.3. dövlət mülkiyyətinə keçirilmiş malların və nəqliyyat vasitələrinin gömrük hərraclarında satışını təşkil etmək və əldə olunmuş vəsaitlərin aidiyyəti üzrə köçürülməsini təmin etmək;
+3.1.3-1. malların və nəqliyyat vasitələrinin gömrük rəsmiləşdirilməsinin təkmilləşdirilməsi ilə bağlı təkliflər vermək;
+3.1.3-2. gömrük işinin təşkil edilməsi və təkmilləşdirilməsi ilə əlaqədar hüquqi aktların layihələrinin, dövlət proqramlarının və inkişaf konsepsiyalarının hazırlanmasında iştirak etmək;
+3.1.3-3. qabaqcıl beynəlxalq təcrübə nəzərə alınmaqla, gömrük işi sahəsində elmi-texniki nailiyyətlərin tətbiqi ilə bağlı təkliflər vermək;[^6]
 3.1.4. hüquqi və fiziki şəxslərin müraciətlərinə baxmaq;
 3.1.5. Qanunla nəzərdə tutulmuş qaydada icazə almaqla müstəqil surətdə və ya digər müəssisə və təşkilatlarla birlikdə gömrük nəzarəti zonasında tikinti-quraşdırma işlərini həyata keçirtmək;
+3.1.5-1. qanunvericiliklə müəyyən edilmiş qaydada, həmçinin “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq səlahiyyətləri daxilində dövlət satınalmalarını həyata keçirmək;
+3.1.5-2. Komitə aparatının, onun strukturuna daxil olan gömrük orqanlarının və tabeliyində olan qurumların maddi-texniki vəziyyətinin yaxşılaşdırılması məqsədilə müasir texnologiyaların və avadanlıqların alınmasını, onların istismara verilməsini və təmirini həyata keçirmək;[^7]
 3.1.6. Komitənin razılığı ilə nəşriyyat və poliqrafiya fəaliyyətini həyata keçirmək, o cümlədən həmin fəaliyyət nəticəsində əldə edilmiş məhsulların satışını təşkil etmək;
-3.1.7. Azərbaycan Respublikasının gömrük ərazisində yerləşən anbarlarda, terminallarda və digər yerlərdə müsadirə edilmiş malların və nəqliyyat vasitələrinin saxlanılmasını və mühafizəsini təmin etmək;
+3.1.7. Azərbaycan Respublikasının gömrük ərazisində yerləşən anbarlarda, ticarətin asanlaşdırılması mərkəzlərində, terminallarda və digər yerlərdə müsadirə edilmiş malların və nəqliyyat vasitələrinin saxlanılmasını və mühafizəsini təmin etmək;[^8]
 3.1.8. dünya əmtəə və xidmətlər bazarının konyunkturasını öyrənmək və əldə edilmiş məlumatlardan istifadə etməklə məlumatlandırma və məsləhət xarakterli xidmətlər göstərmək;
 3.1.9. gömrük bəyannamələrinin elektron formada təqdim olunmasının ümumiləşdirilmiş məlumat bazasını yaratmaq, uçotunu aparmaq və bununla bağlı nəzarəti həyata keçirmək;
 3.1.10. qanunvericiliyə uyğun olaraq dövlət, kommersiya sirlərinin və konfidensiallığın qorunması üçün zəruri tədbirlər, habelə fəaliyyət istiqamətlərinə uyğun təhlükəsizlik tədbirləri görmək;
@@ -85,6 +90,15 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 5.10.8. xidməti vəzifələrinin yerinə yetirilməsi ilə bağlı Komitənin rəhbərliyinin və Birliyin direktorunun digər tapşırıqlarını yerinə yetirir.
 5.11. Birliyin şöbə rəisi:
 5.11.1. şöbəyə rəhbərlik edərək onun fasiləsiz işini təşkil edir;
+5.11-1. İnspektorlar:
+5.11-1.1. Birliyin direktoru tərəfindən verilən əmr və tapşırıqları yerinə yetirir;
+5.11-1.2. sifariş ərizələri əsasında sifarişçilərə gömrük məsələləri ilə bağlı xidmətlər göstərir və onları məlumatlandırır;
+5.11-1.3. saxlanca qəbul edilmiş malların və nəqliyyat vasitələrinin saxlanılmasını və mühafizəsini təmin edir;
+5.11-1.4. səlahiyyətlərinə aid məsələlər üzrə fiziki və hüquqi şəxslərin müraciətlərinə qanunvericilikdə nəzərdə tutulmuş qaydada və müddətdə baxır;
+5.11-1.5. Birlikdə müəyyən edilən daxili intizam və xidməti informasiya ilə rəftar qaydalarını gözləyir;
+5.11-1.6. dövlət və kommersiya sirlərini, habelə qanunla qorunan digər konfidensial məlumatları qoruyur və onlardan yalnız xidməti vəzifələrinin yerinə yetirilməsi zamanı istifadə edir;
+5.11-1.7. rəhbərlik tərəfindən təsdiq olunmuş planlara uyğun olaraq keçirilən təlimlərdə, toplanışlarda, yarışlarda və digər tədbirlərdə iştirak edir;
+5.11-1.8. qanunvericilikdə nəzərdə tutulmuş digər vəzifələri yerinə yetirir və hüquqları həyata keçirir.[^9]
 5.11.2. şöbə üzrə tədbirlər planının işlənib hazırlanmasını təmin edir və onun yerinə yetirilməsinə nəzarəti həyata keçirir;
 5.11.3. şöbə işçiləri arasında iş bölgüsünü aparır;
 5.11.4. Birliyin səlahiyyəti daxilində hüquqi aktların hazırlanmasında iştirak edir və bununla əlaqədar təkliflər verir;
@@ -98,7 +112,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 5.12. mütəxəssislər:
 5.12.1. səlahiyyətləri daxilində, peşəsinə uyğun fiziki və hüquqi şəxslərin müraciətlərinə qanunvericilikdə nəzərdə tutulmuş qaydada baxır;
 5.12.2. sifariş ərizələri əsasında sifarişçilərə gömrük məsələləri ilə bağlı xidmətlər göstərir və onları məlumatlandırır;
-5.12.3. Birliyin rəisi tərəfindən verilən əmr və tapşırıqları yerinə yetirir;
+5.12.3. Birliyin direktoru tərəfindən verilən əmr və tapşırıqları yerinə yetirir;[^10]
 5.12.4. Birlikdə müəyyən edilən daxili intizam və xidməti informasiya ilə rəftar qaydalarını gözləyir;
 5.12.5. dövlət sirrini və qanunla qorunan digər sirləri qoruyur;
 5.12.6. xidməti vəzifələrini yerinə yetirərkən ona məlum olan məlumatların konfidensiallığını təmin edir.
@@ -113,6 +127,21 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 5.13.8. xidməti vəzifələrini yerinə yetirərkən ona məlum olan məlumatların konfidensiallığını təmin edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 may 2019-cu il tarixli 1000/03/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905203001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 may 2019-cu il)
+2. 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 20 may 2019-cu il tarixli 1000/03/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905203001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 may 2019-cu il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 1.7-ci bəndində yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^1]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 1.6-cı bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    1.6. Birliyin fəaliyyəti özünümaliyyələşdirmə prinsipi əsasında qurulur və saxlanma xərcləri həmin mənbələr hesabına maliyyələşdirilir.
+[^2]: 20 may 2019-cu il tarixli 1000/03/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905203001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 may 2019-cu il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 1.7-ci bəndində yeni məzmunda ikinci cümlə əlavə edilmişdir.
+    07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 1.7-ci bəndin ikinci cümləsi ləğv edilmişdir.
+[^3]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 2.1.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.1.1. Müqavilə əsasında xarici ticarət fəaliyyətinin iştirakçılarına gömrük məsələləri üzrə xidmətlər göstərir;
+[^4]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 2.1.2-ci yarımbənddə “Dövlət mülkiyyətinə keçirilmiş, habelə şəxsin dövlətin xeyrinə imtina etdiyi” sözləri “Məhkəmənin qanuni qüvvəyə minmiş qərarına əsasən müsadirə edilmiş, habelə şəxsin dövlətin xeyrinə imtina etdiyi, dövlət mülkiyyətinə keçirilmiş” sözləri ilə əvəz edilmişdir.
+[^5]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 2.1.3-cü yarımbənd ləğv edilmişdir.
+[^6]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 3.1.3-1 – 3.1.3-3-cü yarımbəndlər əlavə edilmişdir.
+[^7]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 3.1.5-1-ci və 3.1.5-2-ci yarımbəndlər əlavə edilmişdir.
+[^8]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 3.1.7-ci yarımbənddə “anbarlarda” sözündən sonra “ticarətin asanlaşdırılması mərkəzlərində,” sözləri əlavə edilmişdir.
+[^9]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 5.11-1-ci bənd əlavə edilmişdir.
+[^10]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 5.12.3-cü yarımbənddə “rəisi” sözü “direktoru” sözü ilə əvəz edilmişdir.
