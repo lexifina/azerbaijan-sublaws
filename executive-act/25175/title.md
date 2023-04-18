@@ -36,14 +36,14 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 3.1.6. Xidmətin struktur bölmələrində və sisteminə daxil olan müvafiq qurumlarda maddi və maliyyə vəsaitlərinin uçotunu təşkil etmək və onların istifadəsinə nəzarət etmək;
 3.1.7. Xidmətin struktur bölmələrinin və sisteminə daxil olan müvafiq qurumların işçilərinin əmək şəraitinin, maddi təminatının və sosial-məişət xidmətinin yaxşılaşdırılması üzrə tədbirlərin həyata keçirilməsini təmin etmək;
 3.1.8. Xidmətin struktur bölmələrinin və sisteminə daxil olan müvafiq qurumların işçilərinin, habelə onların ailə üzvlərinin sosial müdafiəsi üzrə keçirilən tədbirlərin maliyyə təminatını həyata keçirmək;
-3.1.9. Xidmətin struktur bölmələrinin və sisteminə daxil olan müvafiq qurumların işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, o cümlədən qulluq illərinə, xüsusi rütbələrə və ixtisas dərəcələrinə görə əlavələrin, maddi yardım, müavinət və mükafatların verilməsini təmin etmək;
+3.1.9. Xidmətin struktur bölmələrinin və sisteminə daxil olan müvafiq qurumların işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, o cümlədən qulluq illərinə, xüsusi rütbələrə və ixtisas dərəcələrinə görə əlavələrin, maddi yardım, müavinət və mükafatların verilməsini təmin etmək; [^1]
 3.1.10. müvafiq qurumların işçilərinin ezamiyyə xərclərinin ödənilməsini təmin etmək;
 3.1.11. Xidmətin struktur bölmələrinin və sisteminə daxil olan müvafiq qurumların işçilərinin məcburi sığortasını təmin etmək;
 3.1.12. Xidmətin struktur bölmələrinin və sisteminə daxil olan müvafiq qurumların ehtiyacları üçün əsaslı tikinti və təmir işlərini aparmaq, bununla bağlı layihə və smeta sənədlərinin hazırlanmasını təşkil etmək;
 3.1.13. müvafiq işçilərin xüsusi vasitələr təmin edilməsi ilə bağlı işləri aparmaq;
 3.1.14. Xidmətin struktur bölmələrinin və sisteminə daxil olan müvafiq qurumların istifadəsində olan inzibati binaların, avadanlığın və digər maddi qiymətlilərin istismarını və mühafizəsini təşkil etmək;
 3.1.15. Xidmətin struktur bölmələrində və sisteminə daxil olan müvafiq qurumlarda mülki müdafiə və yanğın təhlükəsizliyi, nəqliyyat səfərbərliyi tədbirlərinin həyata keçirilməsini təşkil etmək və bu işə nəzarət etmək;
-3.1.15-1. Xidməti avtomobillərin texniki baxışını, sığortasını, təmirini təşkil etmək, həmçinin istismarından irəli gələn digər məsələləri həll etmək;[^1]
+3.1.15-1. Xidməti avtomobillərin texniki baxışını, sığortasını, təmirini təşkil etmək, həmçinin istismarından irəli gələn digər məsələləri həll etmək;[^2]
 3.1.16. Xidmətin struktur bölmələrində və sisteminə daxil olan müvafiq qurumlarda yeni informasiya və kommunikasiya texnologiyalarının tətbiq edilməsi ilə bağlı maddi-texniki məsələləri həll etmək;
 3.1.17. Xidmətin struktur bölmələri və sisteminə daxil olan müvafiq qurumlar tərəfindən təşkil edilən seminarların, konfransların, kursların, treninqlərin və digər tədbirlərin maddi-texniki təminatını həyata keçirmək;
 3.1.18. İdarənin fəaliyyəti ilə bağlı müvafiq maliyyə, statistik və digər hesabatları aparmaq;
@@ -81,7 +81,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 4.1.26. vəzifələrinin icrası ilə əlaqədar qanunvericiliklə nəzərdə tutulmuş digər hüquqları həyata keçirmək.
 5. İdarənin fəaliyyətinin təşkili
 5.1. İdarənin strukturu və ştat vahidlərinin sayı Xidmət rəisi tərəfindən təsdiq edilir.
-5.2. İdarənin strukturuna 2 şöbə (Planlaşdırma, mühasibatlıq və audit şöbəsi, Təminat və təchizat şöbəsi), 1 bölmə (Tibb bölməsi, Əmək haqqı və sosial təminat bölməsi) daxildir. [^2]
+5.2. İdarənin strukturuna 2 şöbə (Planlaşdırma, mühasibatlıq və audit şöbəsi, Təminat və təchizat şöbəsi), 1 bölmə (Tibb bölməsi, Əmək haqqı və sosial təminat bölməsi) daxildir. [^3]
 5.3. İdarəyə Xidmət rəisi tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə rəisi rəhbərlik edir. İdarə rəisi idarənin işinin düzgün təşkili, həvalə olunmuş vəzifələrin yerinə yetirilməsi və hüquqların həyata keçirilməsi üçün şəxsən məsuliyyət daşıyır.
 5.4. İdarənin digər işçiləri Xidmət rəisi tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
 5.5. İdarə rəisi olmadıqda onun səlahiyyətlərini İdarə rəisinin müavini həyata keçirir.
@@ -90,7 +90,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 5.8. İdarə rəisi:
 5.8.1. İdarənin işini təşkil edir, onun fəaliyyətinə rəhbərliyi və nəzarəti həyata keçirir;
 5.8.2. İdarənin işçiləri arasında vəzifə və iş bölgüsünü aparır, onların fəaliyyətini əlaqələndirir;
-5.8.3. İdarənin işçilərinin üzərinə düşən vəzifələrin, habelə etik davranış qaydalarının tələblərinin yerinə yetirilməsinə, icra və əmək intizamına nəzarət edir; [^2]
+5.8.3. İdarənin işçilərinin üzərinə düşən vəzifələrin, habelə etik davranış qaydalarının tələblərinin yerinə yetirilməsinə, icra və əmək intizamına nəzarət edir; [^3]
 5.8.4. İdarənin fəaliyyətini Xidmətin struktur bölmələri və sisteminə daxil olan qurumlarla əlaqələndirir;
 5.8.5. İdarənin fəaliyyəti ilə bağlı Xidmətin kollegiyasında müzakirə edilməli məsələlərə dair təkliflərini Xidmət rəhbərliyinə təqdim edir;
 5.8.6. İş planlarında nəzərdə tutulmuş tədbirlərin vaxtında icra olunmasına nəzarəti həyata keçirir;
@@ -108,18 +108,18 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 5.8.18. İdarənin fəaliyyət istiqamətlərinə uyğun olaraq digər məsələləri həll edir.
 5.9. İdarə rəisinin müavini:
 5.9.1. İş planlarında nəzərdə tutulmuş tədbirlərin vaxtında və keyfiyyətli icrasını təşkil edir;
-5.9.2. İdarənin işçiləri arasında iş bölgüsü aparır, əmək və icra intizamına, etik davranış qaydalarına riayət edilmələrini təşkil edir; [^2]
-5.9.3. İdarənin fəaliyyəti ilə bağlı Xidmətin kollegiyasında müzakirə edilməli məsələləri müəyyən edir və bu barədə təkliflərini İdarə rəisinə təqdim edir;[^2]
-5.9.4. İdarəyə daxil olmuş sənədlərin, o cümlədən Xidmət rəhbərliyinin və İdarə rəisinin göstərişlərinin vaxtında, tam və düzgün icrasının təmin edilməsi, icraya mane olan amillərin müəyyən edilib aradan qaldırılması üçün zəruri tədbirlər görür; [^2]
-5.9.4-1. xüsusi əhəmiyyətli və mürəkkəb sənədlərin icrasını bir neçə işçiyə tapşırır və ya onları bir işçinin icraatından digər işçinin icraatına verir;[^2]
-5.9.5. İdarənin işçilərini cəlb etməklə ümumiləşdirmələr aparır və fəaliyyətinin təkmilləşdirilməsi üzrə İdarə rəisinə təkliflər verir; [^2]
+5.9.2. İdarənin işçiləri arasında iş bölgüsü aparır, əmək və icra intizamına, etik davranış qaydalarına riayət edilmələrini təşkil edir; [^3]
+5.9.3. İdarənin fəaliyyəti ilə bağlı Xidmətin kollegiyasında müzakirə edilməli məsələləri müəyyən edir və bu barədə təkliflərini İdarə rəisinə təqdim edir;[^3]
+5.9.4. İdarəyə daxil olmuş sənədlərin, o cümlədən Xidmət rəhbərliyinin və İdarə rəisinin göstərişlərinin vaxtında, tam və düzgün icrasının təmin edilməsi, icraya mane olan amillərin müəyyən edilib aradan qaldırılması üçün zəruri tədbirlər görür; [^3]
+5.9.4-1. xüsusi əhəmiyyətli və mürəkkəb sənədlərin icrasını bir neçə işçiyə tapşırır və ya onları bir işçinin icraatından digər işçinin icraatına verir;[^3]
+5.9.5. İdarənin işçilərini cəlb etməklə ümumiləşdirmələr aparır və fəaliyyətinin təkmilləşdirilməsi üzrə İdarə rəisinə təkliflər verir; [^3]
 5.9.6. ona tapşırılmış sahədə işin düzgün təşkili və icra olunmasını təmin edir;
 5.9.7. İdarədə işçilərin vəzifəyə təyin və vəzifədən azad edilməsi, həvəsləndirilməsi, onlara növbədənkənar xüsusi rütbə və ixtisas dərəcələrinin verilməsi, intizam tənbeh tədbirlərinin tətbiq olunması, habelə işçilərin vəzifədən kənarlaşdırılması ilə bağlı İdarə rəisinə təkliflər verir;
 5.9.8. fiziki və hüquqi şəxslərin müraciətlərinə baxır;
 5.9.9. İdarədə kargüzarlıq işini təşkilini təmin edir;
-5.9.10. mərkəzi və yerli icra hakimiyyəti orqanlarına, habelə məhkəmələrə, hüquqi və fiziki şəxslərə göndərilən məktubları imzalayır; [^2]
+5.9.10. mərkəzi və yerli icra hakimiyyəti orqanlarına, habelə məhkəmələrə, hüquqi və fiziki şəxslərə göndərilən məktubları imzalayır; [^3]
 5.9.11. peşə hazırlığının yüksəldilməsi məqsədilə qanunvericiliyi daim öyrənir, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır;
-5.9.12. İdarənin statistik və digər hesabatlarını ümumiləşdirir və İdarə rəisinə təqdim edir; [^2]
+5.9.12. İdarənin statistik və digər hesabatlarını ümumiləşdirir və İdarə rəisinə təqdim edir; [^3]
 5.9.13. xidməti fəaliyyətlə bağlı Xidmət rəhbərliyinin və İdarə rəisinin tapşırıqlarını yerinə yetirir;
 5.10. Şöbə (Bölmə) rəisi:
 5.10.1. Şöbənin (bölmənin) işini təşkil edir, onun fəaliyyətinə rəhbərliyi və nəzarəti həyata keçirir;
@@ -129,7 +129,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 5.10.5. Şöbəyə (bölməyə) yeni təyin edilmiş işçiləri təcrübəli işçilərə təhkim edir və onların işinə bilavasitə nəzarət edir;
 5.10.6. Şöbədə (bölmədə) işçilərin həvəsləndirilməsi, onlara növbədənkənar xüsusi rütbələrin verilməsi, intizam tənbeh tədbirlərinin tətbiq olunması, habelə işçilərin vəzifədən kənarlaşdırılması ilə bağlı İdarə rəisinin müavininə təkliflər verir;
 5.10.7. Şöbənin (bölmənin) fəaliyyətinin təkmilləşdirilməsi barədə İdarə rəisinin müavininə təkliflər verir;
-5.10.7-1. hüquqi və fiziki şəxslərə göndərilən məktubları imzalayır;[^2]
+5.10.7-1. hüquqi və fiziki şəxslərə göndərilən məktubları imzalayır;[^3]
 5.10.8. fiziki və hüquqi şəxslərin müraciətlərinə qanunvericilikdə nəzərdə tutulmuş müddətdə baxır və onları həll edir;
 5.10.9. peşə hazırlığının yüksəldilməsi məqsədilə qüvvədə olan qanunvericiliyi daim öyrənir, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir;
 5.10.10. Şöbənin (bölmənin) müvafiq hesabatını İdarə rəisinin müavininə təqdim edir;
@@ -147,7 +147,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 5.10-1.10. rəhbərlik etdiyi şöbəyə münasibətdə bu Əsasnamənin 5.10-cu bəndində nəzərdə tutulan vəzifələri yerinə yetirir;
 5.10-1.11. Xidmətdə mühasibatlıq sahəsində işin təşkilinə nəzarəti həyata keçirir;
 5.10-1.12. təhtəlhesab şəxslərlə hesablaşmalar aparır;
-5.10-1.13. xidməti fəaliyyətlə bağlı Xidmət rəhbərliyinin, İdarə rəisi və İdarə rəisinin müavininin tapşırıqlarını yerinə yetirir.[^3]
+5.10-1.13. xidməti fəaliyyətlə bağlı Xidmət rəhbərliyinin, İdarə rəisi və İdarə rəisinin müavininin tapşırıqlarını yerinə yetirir.[^4]
 5.11. Baş inspektor və inspektor:
 5.11.1. şöbənin (bölmənin) səlahiyyətlərinə aid məsələlər üzrə müraciətlərə baxır və müvafiq tədbirlər görülməsi üçün təkliflər verir;
 5.11.2. şöbənin (bölmənin) fəaliyyət istiqamətlərinə uyğun beynəlxalq təcrübəni öyrənir, onun tətbiqi ilə bağlı müvafiq təkliflər hazırlayır;
@@ -155,7 +155,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 5.11.4. müəyyən edilmiş müddətdə vəzifələrin icrasına dair hesabatı hazırlayır və Şöbə (Bölmə) rəisinə təqdim edir;
 5.11.5. qüvvədə olan qanunvericiliyi daim öyrənir, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir;
 5.11.6. xidməti fəaliyyətlə bağlı Xidmət rəhbərliyinin, İdarə rəisinin, İdarə rəisinin müavininin və Şöbə (Bölmə) rəisinin digər tapşırıqlarını yerinə yetirir.
-5.12. Kiçik inspektor-kargüzar: [^2]
+5.12. Kiçik inspektor-kargüzar: [^3]
 5.12.1. daxil olan müraciətlər və sənədlər, habelə xidməti fəaliyyətlə bağlı digər informasiyalar üzrə məlumat bazaları yaradır və bu bazaları aktual saxlayır;
 5.12.2. məlumat bazalarının fəaliyyətini və mühafizəsini təmin edir, mütəmadi olaraq məlumat bazalarının sığorta nüsxələrini yaradır;
 5.12.3. daxil olan sənədləri və müraciətləri, o cümlədən icraatda olan sənədlərlə əlaqədar digər sənədləri Xidmətin Katibliyindən götürür və onların qeydiyyatını aparır;
@@ -167,23 +167,23 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 5.12.9. İdarə rəisinin göstərişlərinin qeydiyyatını aparır, onların müvafiq qurumlara çatdırılmasını təmin edir;
 5.12.10. işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir, vəzifələrinin vaxtında və düzgün icra edilməsinə görə məsuliyyət daşıyır;
 5.12.11. xidməti fəaliyyətlə bağlı İdarə rəisinin, İdarə rəisinin müavininin və Şöbə (Bölmə) rəisinin tapşırıqlarını yerinə yetirir.
-5.13. Kiçik inspektor – sürücü: [^2]
+5.13. Kiçik inspektor – sürücü: [^3]
 5.13.1. İdarə rəisinin və onun tapşırığına əsasən digər işçilərin xidməti daşınmalarını həyata keçirir;
 5.13.2. xidməti avtomobillərin hərəkət təhlükəsizliyinə riayət etməklə texniki cəhətdən saz vəziyyətdə saxlanılmasını təmin edir;
 5.13.3. işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir, vəzifələrinin vaxtında və düzgün icra edilməsinə görə məsuliyyət daşıyır;
 5.13.4. xidməti fəaliyyətlə bağlı İdarə rəisinin, İdarə rəisinin müavininin və Şöbə (Bölmə) rəisinin digər tapşırıqlarını yerinə yetirir.
-5.14. Kiçik inspektor-anbardar:[^4]
+5.14. Kiçik inspektor-anbardar:[^5]
 5.14.1. Xidmətdə olan inventar və avadanlığın qorunub saxlanmasına nəzarəti həyata keçirir;
 5.14.2. anbarda mal və materialların müvafiq sənədlər əsasında qəbulu və buraxılması işini həyata keçirir, onların saxlanması və qorunmasını təmin edir;
 5.14.3. işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir, vəzifələrinin vaxtında və düzgün icra edilməsinə görə məsuliyyət daşıyır;
 5.14.4. xidməti fəaliyyətlə bağlı İdarə rəisinin, İdarə rəisinin müavininin və Şöbə (Bölmə) rəisinin digər tapşırıqlarını yerinə yetirir.
-5.15. Kiçik inspektor-texnik: [^5]
+5.15. Kiçik inspektor-texnik: [^6]
 5.15.1. Xidmətin aparatının inzibati binasında və həyətyanı sahəsində sanitar-gigiyena normalarına riayət edilməsini təmin edir, xadimələrin və fəhlələrin işinə nəzarəti həyata keçirir;
 5.15.2. Xidmətdə olan mühəndis-texniki avadanlığın fasiləsiz işləməsinə nəzarət edir və texniki xidməti həyata keçirir;
 5.15.3. Xidmətin aparatının inzibati binasında və anbarlarda yardımçı işləri aparır, avadanlığın və yüklərin boşaldılmasını, yerləşdirilməsini və yüklənməsini təmin edir;
 5.15.4. ona verilmiş tapşırıqların yerinə yetirilməsinə görə məsuliyyət daşıyır;
 5.15.5. xidməti fəaliyyətlə bağlı İdarə rəisinin, İdarə rəisinin müavininin və Şöbə (Bölmə) rəisinin digər tapşırıqlarını yerinə yetirir.
-5.16. İnspektor -xəzinədar: [^6]
+5.16. İnspektor -xəzinədar: [^7]
 5.16.1. pul vəsaitlərinin və qiymətli kağızların qorunub saxlanılmasını təmin edən qaydalara riayət etməklə onların qəbulu, hesabı, verilməsi, uçotu və mühafizəsi üzrə əməliyyatları yerinə yetirir;
 5.16.2. əmək haqqının, mükafatların, ezamiyyət ödənişlərinin və digər xərclərin verilməsi üçün dövlət bankı idarələrindən rəsmiləşdirilmiş sənədləri, pul vəsaitlərini və qiymətli kağızları alır;
 5.16.3. mədaxil-məxaric sənədlər əsasında kassa kitabçasını aparır, pulun və qiymətli kağızların faktiki məbləğini kitabçadakı qalıqla yoxlayır, kassa hesabatını tərtib edir;
@@ -216,7 +216,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və 
 6.3.1. miqrasiya orqanları işçilərinin əmək haqqı ilə vaxtında təmin olunması üçün tədbirlər görmək;
 6.3.2. miqrasiya orqanları işçilərinin sosial təminatını müvafiq qanunvericiliyin tələblərinə uyğun olaraq həll etmək;
 6.3.3. İdarənin fəaliyyət istiqamətləri üzrə bölməyə həvalə edilmiş digər vəzifələri yerinə yetirmək.
-6.4. Tibb bölməsinin vəzifələri aşağıdakılardır: [^2]
+6.4. Tibb bölməsinin vəzifələri aşağıdakılardır: [^3]
 6.4.1. Xidmətin struktur bölmələrin və sisteminə daxil olan müvafiq qurumların sanitar-epidemioloji salamatlığının təmin edilməsinə dair müvafiq tədbirlər görmək;
 6.4.2. fəaliyyət istiqamətləri üzrə işin təmin edilməsi və təkmilləşdirilməsi məqsədilə Səhiyyə Nazirliyi və onun qurumları ilə əməkdaşlıq etmək;
 6.4.3. fəaliyyət istiqamətlərinə uyğun rəylər vermək, təhlillər və ümumiləşdirmələr aparmaq, müsbət təcrübəni yaymaq, müvafiq təkliflər vermək;
@@ -241,9 +241,10 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [12] 12 iyul 2017-ci il tarixli 15 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707120015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2017-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”yə yeni məzmunda 5.13-5.16-cı bəndlər əlavə olunmuşdur.
 [13] 12 iyul 2017-ci il tarixli 15 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707120015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2017-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 6.4-cü bənd ləğv edilmişdir.
 
-[^1]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”yə yeni məzmunda 3.1.15-1-ci yarımbənd əlavə edilmişdir.
-[^2]: (note text missing in the source)
-[^3]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”yə yeni məzmunda 5.10-1-ci və 5.11-1-ci bəndlər əlavə edilmişdir.
-[^4]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 5.14-cü bənddə “Kiçik inspektor təsərrüfat üzrə” sözləri “Kiçik inspektor-anbardar” sözləri ilə əvəz edilmişdir.
-[^5]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 5.15-ci bənddə “Böyük mütəxəssis-texnik” sözləri “Kiçik inspektor-texnik” sözləri ilə əvəz edilmişdir.
-[^6]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 5.16-cı bənddə “Böyük mütəxəssis” sözləri “İnspektor” sözü ilə əvəz edilmişdir.
+[^1]: 11 aprel 2023-cü il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304110001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 3.1.9-cu və 5.10-1.3-cü yarımbəndlərindən “, maddi yardım” sözləri çıxarılmışdır.
+[^2]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”yə yeni məzmunda 3.1.15-1-ci yarımbənd əlavə edilmişdir.
+[^3]: (note text missing in the source)
+[^4]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”yə yeni məzmunda 5.10-1-ci və 5.11-1-ci bəndlər əlavə edilmişdir.
+[^5]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 5.14-cü bənddə “Kiçik inspektor təsərrüfat üzrə” sözləri “Kiçik inspektor-anbardar” sözləri ilə əvəz edilmişdir.
+[^6]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 5.15-ci bənddə “Böyük mütəxəssis-texnik” sözləri “Kiçik inspektor-texnik” sözləri ilə əvəz edilmişdir.
+[^7]: 11 oktyabr 2021-ci il tarixli 05 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110110005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 oktyabr 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Maliyyə, təminat və təchizat idarəsi haqqında Əsasnamə”nin 5.16-cı bənddə “Böyük mütəxəssis” sözləri “İnspektor” sözü ilə əvəz edilmişdir.
