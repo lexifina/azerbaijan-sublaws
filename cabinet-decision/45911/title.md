@@ -2,7 +2,7 @@ Xüsusi karantin rejimi ilə bağlı əlavə tədbirlər barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Sanitariya-epidemioloji salamatlıq haqqında” Azərbaycan Respublikası Qanununun 25-ci maddəsinə və Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 28 fevral tarixli 73-1 nömrəli Qərarı ilə təsdiq edilmiş “Yoluxucu, parazitar və kütləvi qeyri-yoluxucu xəstəliklərin əmələ gəlməsi, yaxud yayılması təhlükəsi yarandıqda karantin-təşkilat, profilaktika və digər zəruri tədbirlərin görülməsi Qaydaları”na əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Müəyyən edilsin ki:
-1.1. 2023-cü il 1 may saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
+1.1. 2023-cü il 1 iyul saat 06:00-dək Azərbaycan Respublikasının ərazisində (bu Qərarın 1.2-ci bəndi nəzərə alınmaqla) tətbiq edilən xüsusi karantin rejimi dövründə aşağıdakı məhdudiyyətlər istisna olmaqla digər iş, xidmət sahələrində və istiqamətlərdə fəaliyyətə icazə verilir:[^1]
 1.1.1. yük daşımaları istisna olmaqla, ölkə ərazisinə yerüstü nəqliyyatla giriş-çıxışın dayandırılması; [^2]
 1.1.2. ölkənin şəhər və rayonlarından yerustü və hava nəqliyyatı ilə sərnişin daşımalarının dayandırılması;[^3]
 1.1.2-1. operativ və xüsusi təyinatlı nəqliyyat vasitələrinin, habelə yükdaşıyan avtomobillərin hərəkəti istisna olmaqla, Sabirabad şəhərinə, Sabirabad rayonunun Cavad, Türkədi, Qalağayın və Kürkəndi kəndlərinə, Mingəçevir, Şəki, Lənkəran şəhərlərinin, Ağstafa, Qax, Zaqatala, Biləsuvar, Cəlilabad, Masallı, İsmayıllı, Quba və Xaçmaz rayonlarının inzibati ərazisinə giriş-çıxışın dayandırılması;[^4]
@@ -110,9 +110,10 @@ Fəaliyyətinə icazə verilən sahələr
 33. 20 iyun 2022-ci il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 iyun 2022-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 6, maddə 673)
 34. 23 avqust 2022-ci il tarixli 325 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı 23 avqust 2022-ci il, “Xalq” qəzeti 24 avqust 2022-ci il, № 180, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1012)
 35. 27 oktyabr 2022-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 27 oktyabr 2022-ci il, “Xalq” qəzeti, 28 oktyabr 2022-ci il, № 236, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1225)
-36. 22 dekabr 2022-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 22 dekabr 2022-ci il)
-37. 21 fevral 2023-cü il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 fevral 2023-cü il, “Xalq” qəzeti, 23 fevral 2023-cü il, № 41)
+36. 22 dekabr 2022-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 22 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1554)
+37. 21 fevral 2023-cü il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 fevral 2023-cü il, “Xalq” qəzeti, 23 fevral 2023-cü il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 328)
 38. 27 mart 2023-cü il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 27 mart 2023-cü il, “Xalq” qəzeti, 29 mart 2023-cü il, № 63)
+39. 19 aprel 2023-cü il tarixli 124 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2020-ci il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin mətnində “30 sentyabr saat 00:00-dək” sözləri “2 noyabr saat 06:00-dək” sözləri ilə əvəz edilmişdir.
@@ -135,6 +136,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     27 oktyabr 2022-ci il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “2022-ci il 1 noyabr” sözləri “2023-cü il 1 yanvar” sözləri ilə əvəz edilmişdir.
     22 dekabr 2022-ci il tarixli 450 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “1 yanvar” sözləri “1 mart” sözləri ilə əvəz edilmişdir.
     21 fevral 2023-cü il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndində “1 mart” sözləri “1 may” sözləri ilə əvəz edilmişdir.
+    19 aprel 2023-cü il tarixli 124 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bənddə “1 may” sözləri “1 iyul” sözləri ilə əvəz edilmişdir.
 [^2]: 27 mart 2023-cü il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.1-ci yarımbəndində “və hava nəqliyyatı ilə” sözləri “nəqliyyatla” sözü ilə əvəz edilmişdir.
 [^3]: 22 iyun 2021-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1.2-ci, 1.1.2-1-ci, 1.1.6-cı, 1.1.13-cü, 1.2.1-ci, 1.2.4-cü, 1.2.6-cı yarımbəndlər və 1.3-cü bənd ləğv edilmişdir.
 [^4]: 13 oktyabr 2020-ci il tarixli 386 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1.1.2-1-ci yarımbənd əlavə edilmişdir.
