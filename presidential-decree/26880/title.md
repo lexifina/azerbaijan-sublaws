@@ -35,7 +35,7 @@ Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən info
 2.5.2. Unikallıq — eyni bir inzibati ərazi vahidində iki müxtəlif daşınmaz əmlak obyektinin eyni ünvana malik olmaması;
 2.5.3. Səhihlik — daşınmaz əmlak obyektlərinə ünvanların verilməsi, dəyişdirilməsi, qorunub saxlanılması və ləğv edilməsi ilə bağlı rəsmi qaydalara əməl edilməsi.
 2.6. ÜRİS-ə məlumatların daxil edilməsi və həmin məlumatlardan istifadə mexanizmi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən texniki reqlamentə uyğun olaraq yerinə yetirilir.
-2.7. Ünvanlar təyin edildikdən sonra ÜRİS-in operatoru tərəfindən yoxlanılır, doğru olduğu halda təsdiqlənir və mətn məlumat bazasında saxlanılır, əks halda müvafiq düzəlişin edilməsi üçün ünvanı təyin edən istifadəçiyə qaytarılır. Təsdiqlənmiş ünvanlar ÜRİS-də açıq elan olunur.
+2.7. Ünvan məlumatları daxil edildikdən sonra ÜRİS-in operatoru tərəfindən yoxlanılır, doğru olduğu halda təsdiqlənir və mətn məlumat bazasında saxlanılır, əks halda müvafiq düzəlişin edilməsi üçün ünvan məlumatlarını daxil edən istifadəçiyə qaytarılır. Təsdiqlənmiş ünvanlar ÜRİS-də açıq elan olunur.[^3]
 2.8. Hər bir giriş ünvanı malik olduğu koordinatlarla birlikdə ÜRİS-in mətn məlumat bazasında saxlanılır.
 2.9. ÜRİS ilə istifadəçilər arasında informasiya mübadiləsi "İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi" haqqında Azərbaycan Respublikasının qanunu əsasında aparılır.
 3. ÜRİS-in funksiyaları
@@ -50,7 +50,7 @@ Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən info
 3.2.3. daşınmaz əmlak obyektinin əvvəlki ünvan məlumatlarını daxil etməklə yeni ünvan məlumatlarının əldə edilməsi.
 3.3. ÜRİS ünvan reyestri və qrafik komponentlər əsasında aşağıdakı qaydada təşkil edilmişdir:
 3.3.1. ÜRİS-in ünvan reyestri komponenti mətn məlumatlarının məlumat bazasına daxil edilməsini, ünvan məlumatının funksionallığının yenilənməsini və ünvan məlumatının paylanmasını təmin edir;
-3.3.2. Qrafik komponent ünvan reyestrini dəstəkləyir, coğrafi informasiyalardan və ortofoto xəritələrdən istifadə funksionallığını təmin edir, ünvan reyestrinin mətn məlumat bazasından seçilən məlumatları xəritə üzərində təyin edir.
+3.3.2. Qrafik komponent ünvan reyestrini dəstəkləyir, coğrafi informasiyalardan və ortofoto xəritələrdən istifadə funksionallığını təmin edir, ünvan reyestrinin mətn məlumat bazasından seçilən məlumatları rəqəmsal xəritə üzərində təyin edir.[^4]
 4. ÜRİS-in fəaliyyətinin təşkili
 4.1. ÜRİS-in istismarının, inkişafının və təhlükəsizliyinin təşkili, göstərilən sahələrdə nəzarət və idarələrarası qarşılıqlı fəaliyyətin əlaqələndirilməsi ÜRİS-in operatoru tərəfindən həyata keçirilir.
 4.2. Dövlət orqanlarının informasiya sistemlərinin ÜRİS-lə inteqrasiyası üçün həmin informasiya sistemləri aidiyyəti dövlət orqanları tərəfindən Operatorun müəyyən etdiyi texniki tələblərə uyğunlaşdırılır.
@@ -66,7 +66,10 @@ Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən info
 4.4. Toplanmış təcrübə, perspektiv istiqamətlər, prioritetlər, müasir standartlar, yeni texnologiyalar nəzərə alınaraq ÜRİS-in fəaliyyətinə və inkişafına dair perspektiv və illik tədbirlər planları Operator tərəfindən hazırlanır və Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 avqust 2022-ci il tarixli 1806 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 866)
+2. 19 aprel 2023-cü il tarixli 2111 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 19 aprel 2023-cü il, “Xalq” qəzeti, 20 aprel 2023-cü il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 496)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2022-ci il tarixli 1806 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^2]: 4 avqust 2022-ci il tarixli 1806 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sistemi haqqında Əsasnamə”nin 1.3-cü bəndində “Əmlak Məsələləri Dövlət Komitəsidir” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətidir” sözləri ilə əvəz edilmişdir.
+[^3]: 19 aprel 2023-cü il tarixli 2111 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sistemi haqqında Əsasnamə”də 2.7-ci bəndin birinci cümləsində “Ünvanlar təyin” sözləri “Ünvan məlumatları daxil” sözləri ilə, “ünvanı təyin” sözləri “ünvan məlumatlarını daxil” sözləri ilə əvəz edilmişdir.
+[^4]: 19 aprel 2023-cü il tarixli 2111 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sistemi haqqında Əsasnamə”nin 3.3.2-ci yarımbəndinə “məlumatları” sözündən sonra “rəqəmsal” sözü əlavə edilmişdir.
