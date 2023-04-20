@@ -1,0 +1,11 @@
+AZƏRBAYCAN RESPUBLİKASI DAXİLİ İŞLƏR NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-13/Q16/2023
+Bakı şəhəri 10 aprel 2023-cü il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2012-ci il 4 oktyabr tarixli Q52-001-12 nömrəli qərarı ilə təsdiq edilmiş “Axtarışda olanların, naməlum meyitlərin, səhhətinə və ya yaşına görə özləri haqqında məlumat verə bilməyən şəxslərin vahid uçotunun təşkili və aparılması qaydaları barədə Təlimat”da dəyişiklik edilməsi haqqında
+“Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 29 iyun tarixli 574-VIQD nömrəli Qanununun tətbiqi və “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 27 iyul tarixli 168 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 18 avqust tarixli 1812 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 24 avqust tarixli 544s nömrəli Sərəncamının 5-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.6-cı bəndini rəhbər tutaraq, Kollegiya
+Q Ə R A R A A L I R:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2012-ci il 4 oktyabr tarixli Q52-001-12 nömrəli qərarı (2016-cı il 1 iyun tarixli Q29-001-16 nömrəli, 2019-cu il 14 may tarixli Q28-001-19 nömrəli, 2020-ci il 19 oktyabr tarixli Q36-001-20 nömrəli və 2022-ci il 30 noyabr tarixli Q28-001-22 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Axtarışda olanların, naməlum meyitlərin, səhhətinə və ya yaşına görə özləri haqqında məlumat verə bilməyən şəxslərin vahid uçotunun təşkili və aparılması qaydaları barədə Təlimat”ın 7.4-cü bəndində “saxlanıldıqdan” sözü “mühafizə edildikdən” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Qərar respublika daxili işlər orqanlarında elan edilsin.
+Kollegiyanın sədri general-polkovnik | Vilayət Eyvazov
