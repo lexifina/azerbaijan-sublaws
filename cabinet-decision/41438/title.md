@@ -180,12 +180,15 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 146. | XTB050106 | Silah və silah sistemləri mühəndisliyi
 147. | XTB050107 | Sistemlər mühəndisliyi
 148. | XTB050108 | İctimai təhlükəsizlik və idarəetmə
+149.[^4] | XTB050109 | Dövlət təhlükəsizliyi və idarəetmə
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 noyabr 2019-cu il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1858)
 2. 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 aprel 2021-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 298)
-3. 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 13 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78)
+3. 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 13 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 576)
+4. 19 aprel 2023-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 596)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 36-1-ci hissə əlavə edilmişdir.
 [^2]: 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nın 86-cı hissəsində “Geofizika mühəndisliyi” sözləri “Geologiya və geofizika mühəndisliyi” sözləri ilə əvəz edilmişdir.
 [^3]: 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 136-1-ci, 136-2-ci və 136-3-cü hissələr əlavə edilmişdir.
+[^4]: 19 aprel 2023-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 149-cu hissə əlavə edilmişdir.
