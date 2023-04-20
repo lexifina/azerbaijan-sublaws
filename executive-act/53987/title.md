@@ -1,0 +1,15 @@
+AZƏRBAYCAN RESPUBLİKASININ
+DAXİLİ İŞLƏR NAZİRLİYİ
+QƏRAR
+№ 3-13/Q15/2023
+Bakı şəhəri | 10 aprel 2023-cü il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin 2012-ci il 4 avqust tarixli Q16-001-12 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat vasitələri sürücülərinin hazırlanması, sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi, sürücülük vəsiqələrinin verilməsi, dəyişdirilməsi və qaytarılması qaydaları haqqında Təlimat”da dəyişiklik edilməsi barədə
+“Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 29 iyun tarixli 574-VIQD nömrəli Qanununun tətbiqi və “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 27 iyul tarixli 168 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 18 avqust tarixli 1812 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 24 avqust tarixli 544s nömrəli Sərəncamının 5-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.3.6-cı yarımbəndini rəhbər tutaraq,
+QƏRARA ALIRAM:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin 2012-ci il 4 avqust tarixli Q16-001-12 nömrəli qərarı (2013-cü il 3 aprel tarixli Q6-001-13 nömrəli, 2013-cü il 30 iyul tarixli Q23-001-13 nömrəli, 2013-cü il 29 avqust tarixli Q29-001-13 nömrəli, 2013-cü il 24 sentyabr tarixli Q40-001-13 nömrəli, 2014-cü il 30 yanvar tarixli Q1-001-14 nömrəli, 2016-cı il 22 fevral tarixli Q7-001-16 nömrəli, 2016-cı il 20 iyun tarixli Q36-001-16 nömrəli, 2017-ci il 1 mart tarixli Q12-001-17 nömrəli, 2017-ci il 19 iyul tarixli Q30-001-17 nömrəli, 2018-ci il 5 iyun tarixli Q28-001-18 nömrəli, 2018-ci il 24 noyabr tarixli Q71-001-18 nömrəli, 2018-ci il 19 dekabr tarixli Q77-001-18 nömrəli, 2020-ci il 19 oktyabr tarixli Q35-001-20 nömrəli, 2020-ci il 3 noyabr tarixli Q42-001-20 nömrəli, 2021-ci il 16 iyul tarixli Q14-001-21 nömrəli, 2022-ci il 21 noyabr tarixli Q25-001-22 nömrəli, 2023-cü il 31 yanvar tarixli 3-13/Q4/2023 nömrəli və 2023-cü il 17 mart tarixli 3-13/Q11/2023 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Nəqliyyat vasitələri sürücülərinin hazırlanması, sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi, sürücülük vəsiqələrinin verilməsi, dəyişdirilməsi və qaytarılması qaydaları haqqında Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. 7.1-ci bənddə “saxlanılır” sözü “mühafizə edilir” sözləri ilə əvəz edilsin;
+1.2. 7.2-ci bənddə “saxlama” sözü “saxlanılma” sözü ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Qərar respublika daxili işlər orqanlarında elan edilsin.
+Nazir
+general-polkovnik | Vilayət Eyvazov
