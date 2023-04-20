@@ -48,6 +48,8 @@ Bakı şəhəri, 28 sentyabr 1998-ci il
 8. 4 aprel 2018-ci il tarixli 1903 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 6 aprel 2018-ci il № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 4, maddə 654)
 9. 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 728)
 10. 8 aprel 2022-ci il tarixli 1658 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 13 aprel 2022-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 319)
+11. 3 fevral 2023-cü il tarixli 2020 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2023-cü il, “Azərbaycan” qəzeti, 4 fevral 2023-cü il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 228)
+12. 20 aprel 2023-cü il tarixli 2112 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2023-cü il, “Azərbaycan” qəzeti, 21 aprel 2023-cü il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 497)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 oktyabr 2003-cü il tarixli 980 nömrəli Fərman ilə 1-ci bəndin dördüncü abzası çıxarılmışdır.
