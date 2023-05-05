@@ -14,7 +14,7 @@ QAYDALARI
 1.1. “İnnovativ layihələrin ictimaiyyət üçün açıq reyestrinin aparılması və “Startap” pasportunun verilməsi Qaydaları” (bundan sonra – Qaydalar) innovativ layihələrin, yəni iqtisadi və ya sosial səmərə əldə etmək məqsədilə elmi tədqiqat və təcrübə-konstruktor işlərinin və onların nəticələrinin tətbiqi əsasında yeni və ya təkmilləşdirilmiş mal (iş, xidmət), texnoloji proses yaradılmasına və yerinə yetirilməsinə istiqamətlənmiş fəaliyyətlə bağlı olan layihələrlə əlaqədar (bundan sonra – layihə) ictimaiyyət üçün açıq məlumatların əks olunduğu reyestrinin (bundan sonra – Reyestr) aparılması qaydasını müəyyən edir.
 1.2. Reyestrin aparılmasının məqsədi ölkədə mövcud olan innovativ layihələrin mərkəzləşdirilmiş açıq məlumat bazasını yaratmaqla, ictimaiyyətin həmin məlumat bazasından şəffaf, çevik və səmərəli istifadəsinin təmin edilməsidir.
 2. Reyestrin idarə edilməsi
-2.1. Reyestrin formalaşdırılması və aparılması Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar Agentliyi (bundan sonra – Reyestrin operatoru) tərəfindən həyata keçirilir.
+2.1. Reyestrin formalaşdırılması və aparılması Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində İnnovasiya və Rəqəmsal İnkişaf Agentliyi (bundan sonra – Reyestrin operatoru) tərəfindən həyata keçirilir.[^1]
 2.2. Reyestrin operatoru:
 2.2.1. Reyestrə daxil edilmiş məlumatların elektron informasiya ehtiyatında ümumi istifadə üçün açıq şəkildə yerləşdirilməsini təmin edir;
 2.2.2. layihələrin qeydiyyata alınması və qeydiyyatının ləğv edilməsinin elektron formada təşkili və idarə olunmasını həyata keçirir;
@@ -59,3 +59,8 @@ QAYDALARI
 4.3.2. layihənin təmsilçisi haqqında məlumat;
 4.3.3. layihənin adı və növü.
 4.4. Reyestr qeydi ləğv edildikdə “Startap” pasportu qüvvədən düşür.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 may 2023-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2023-cü il, “Xalq” qəzeti, 6 may 2023-cü il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 714)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 may 2023-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnnovativ layihələrin ictimaiyyət üçün açıq reyestrinin aparılması və “Startap” pasportunun verilməsi Qaydaları”nın 2.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində İnnovasiya və Rəqəmsal İnkişaf” sözləri ilə əvəz edilmişdir.
