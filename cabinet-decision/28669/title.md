@@ -28,7 +28,7 @@ TEXNİKİ REQLAMENT
 3.3. ÜRİS-nin informasiya resurslarının (məlumat bazaları istisna olmaqla) strukturunun inkişafına aid texniki tapşırıqlar, texniki işçi layihələr Əsasnaməyə və bu Texniki Reqlamentə uyğun hazırlanır, operator tərəfindən təsdiqlənir və tətbiq edilir.
 3.4. Operator tərəfindən təyin edilən daxili səlahiyyət bölgüsünə uyğun olaraq, ÜRİS-nin informasiya resurslarında daşınmaz əmlak obyektlərinin ünvanları barədə toplanılan məlumatlar ÜRİS-nin ünvan təyin edən istifadəçisi tərəfindən avtomatlaşdırılmış iş yerlərində sistemə daxil edilir.
 3.5. Operatorun ünvan təyin edən istifadəçisi ÜRİS-yə məlumatları daxil etmək, təsdiq etmək və ya yeniləmək üçün elektron imza ilə identifikasiya olunur.
-3.6. Nəqliyyat infrastrukturu obyektlərinin (bundan sonra - NİO) adları yerli icra hakimiyyəti orqanlarının müvafiq məlumatları əsasında operator tərəfindən ÜRİS-yə daxil edilir.
+3.6. Nəqliyyat infrastrukturu obyektlərinin (bundan sonra - NİO) adları yerli icra hakimiyyəti orqanlarının (şəhər rayonu icra hakimiyyəti orqanları istisna olmaqla) müvafiq məlumatları əsasında operator tərəfindən ÜRİS-yə daxil edilir.[^1]
 3.7. ÜRİS-yə NİO-nun adlarının daxil edilməsi və dəyişdirilməsi qaydası:
 3.7.1. NİO-nun adını daxil etmək üçün Ünvan Reyestrini dəstəkləyən qrafiki verilənlər bazasından xəritə üzərində onu əks etdirən coğrafi obyekt (yolun mərkəzi xətti) seçilir, açılmış dialoq pəncərəsinə NİO-ya dair mətn məlumatları daxil edilir və yaddaşda saxlanılır;
 3.7.2. NİO-nun adının dəyişdirilməsi üçün onun yerləşdiyi inzibati ərazi vahidinin adı və bu ərazi vahidinə aid olan NİO-ların siyahısından həmin NİO-nun adı seçilir, müvafiq düzəliş aparılır və dəyişiklik yaddaşda saxlanılır;
@@ -84,3 +84,8 @@ TEXNİKİ REQLAMENT
 7.4.4. ÜRİS üçün informasiyanın mühafizə vasitələrinin seçilməsi və sertifikatlaşdırılması;
 7.4.5. ÜRİS-də müvafiq proseslərin və təhlükəsizliyin monitorinqinin aparılması;
 7.4.6. ÜRİS-nin inkişafına dair layihələrin hazırlanması.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 may 2023-cü il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2023-cü il, “Xalq” qəzeti, 6 may 2023-cü il, № 93)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 may 2023-cü il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında Ünvan Reyestrinin fəaliyyətini təmin edən informasiya sisteminə məlumatların daxil edilməsi və həmin məlumatlardan istifadə mexanizmi barədə Texniki Reqlament”in 3.6-cı bəndinə “orqanlarının” sözündən sonra “(şəhər rayonu icra hakimiyyəti orqanları istisna olmaqla)” sözləri əlavə edilmişdir.
