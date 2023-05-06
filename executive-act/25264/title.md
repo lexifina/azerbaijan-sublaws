@@ -51,6 +51,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 4.1.2. Birliyin fəaliyyətində çatışmazlıqlar aşkar edildikdə öz səlahiyyətləri daxilində onların aradan qaldırılması üçün müvafiq tədbirlər görmək;
 4.1.3. müvafiq qurumlara sorğular vermək və onlardan məlumat almaq;
 4.1.4. Birliyin fəaliyyət istiqamətlərinə uyğun olaraq həyata keçirilən işin təkmilləşdirilməsinə dair təkliflər vermək;
+4.1.5. Qanunla müəyyən edilmiş hallarda qeyri-hökumət təşkilatlarına nağdsız qaydada maliyyə yardımları ayırmaq;[^9]
 4.1.6. qanunvericiliklə müəyyən edilmiş digər hüquqları həyata keçirmək.
 5. Birliyin fəaliyyətinin təşkili
 5.1. Birliyin strukturu və ştat cədvəli Komitə sədrinin razılığı ilə onun direktoru tərəfindən təsdiq olunur.
@@ -98,7 +99,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 5.11-1.5. Birlikdə müəyyən edilən daxili intizam və xidməti informasiya ilə rəftar qaydalarını gözləyir;
 5.11-1.6. dövlət və kommersiya sirlərini, habelə qanunla qorunan digər konfidensial məlumatları qoruyur və onlardan yalnız xidməti vəzifələrinin yerinə yetirilməsi zamanı istifadə edir;
 5.11-1.7. rəhbərlik tərəfindən təsdiq olunmuş planlara uyğun olaraq keçirilən təlimlərdə, toplanışlarda, yarışlarda və digər tədbirlərdə iştirak edir;
-5.11-1.8. qanunvericilikdə nəzərdə tutulmuş digər vəzifələri yerinə yetirir və hüquqları həyata keçirir.[^9]
+5.11-1.8. qanunvericilikdə nəzərdə tutulmuş digər vəzifələri yerinə yetirir və hüquqları həyata keçirir.[^10]
 5.11.2. şöbə üzrə tədbirlər planının işlənib hazırlanmasını təmin edir və onun yerinə yetirilməsinə nəzarəti həyata keçirir;
 5.11.3. şöbə işçiləri arasında iş bölgüsünü aparır;
 5.11.4. Birliyin səlahiyyəti daxilində hüquqi aktların hazırlanmasında iştirak edir və bununla əlaqədar təkliflər verir;
@@ -112,7 +113,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 5.12. mütəxəssislər:
 5.12.1. səlahiyyətləri daxilində, peşəsinə uyğun fiziki və hüquqi şəxslərin müraciətlərinə qanunvericilikdə nəzərdə tutulmuş qaydada baxır;
 5.12.2. sifariş ərizələri əsasında sifarişçilərə gömrük məsələləri ilə bağlı xidmətlər göstərir və onları məlumatlandırır;
-5.12.3. Birliyin direktoru tərəfindən verilən əmr və tapşırıqları yerinə yetirir;[^10]
+5.12.3. Birliyin direktoru tərəfindən verilən əmr və tapşırıqları yerinə yetirir;[^11]
 5.12.4. Birlikdə müəyyən edilən daxili intizam və xidməti informasiya ilə rəftar qaydalarını gözləyir;
 5.12.5. dövlət sirrini və qanunla qorunan digər sirləri qoruyur;
 5.12.6. xidməti vəzifələrini yerinə yetirərkən ona məlum olan məlumatların konfidensiallığını təmin edir.
@@ -128,6 +129,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkomplek
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 may 2019-cu il tarixli 1000/03/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905203001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 may 2019-cu il)
 2. 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il)
+3. 03 may 2023-cü il tarixli 1000/02/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305032001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 may 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 1.6-cı bənd yeni redaksiyada verilmişdir.
@@ -143,5 +145,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 3.1.3-1 – 3.1.3-3-cü yarımbəndlər əlavə edilmişdir.
 [^7]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 3.1.5-1-ci və 3.1.5-2-ci yarımbəndlər əlavə edilmişdir.
 [^8]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 3.1.7-ci yarımbənddə “anbarlarda” sözündən sonra “ticarətin asanlaşdırılması mərkəzlərində,” sözləri əlavə edilmişdir.
-[^9]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 5.11-1-ci bənd əlavə edilmişdir.
-[^10]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 5.12.3-cü yarımbənddə “rəisi” sözü “direktoru” sözü ilə əvəz edilmişdir.
+[^9]: 03 may 2023-cü il tarixli 1000/02/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305032001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 may 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 4.1.5-ci yarımbənd əlavə edilmişdir.
+[^10]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”yə yeni məzmunda 5.11-1-ci bənd əlavə edilmişdir.
+[^11]: 07 aprel 2023-cü il tarixli 1000/01/001 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202304071001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 aprel 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin “Azərterminalkompleks” Birliyi haqqında Əsasnamə”nin 5.12.3-cü yarımbənddə “rəisi” sözü “direktoru” sözü ilə əvəz edilmişdir.
