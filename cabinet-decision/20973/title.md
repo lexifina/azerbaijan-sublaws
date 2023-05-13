@@ -10,7 +10,8 @@ Bakı şəhəri, 30 noyabr 2010-cu il
 Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların[^3]
 SİYAHISI
 1. “Azərbaycan Biznesinin İnkişafı Fondu” publik hüquqi şəxs.
-2. “İqtisadi Zonaların İnkişafı Agentliyi” publik hüquqi şəxs.
+2. “İqtisadi Zonaların İnkişafı Agentliyi” publik hüquqi şəxs;
+2.1. “İqtisadi Zonaların İnkişafı Agentliyi” publik hüquqi şəxsin nəzdində “Peşə Təhsil Mərkəzi” publik hüquqi şəxs.[^4]
 3. “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi” publik hüquqi şəxs.
 4. “Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentliyi - AZPROMO” publik hüquqi şəxs.
 5. “İqtisadi Elmi Tədqiqat İnstitutu” publik hüquqi şəxs;
@@ -45,6 +46,7 @@ SİYAHISI
 10. 27 aprel 2021-ci il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 aprel 2021-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 419)
 11. 1 noyabr 2021-ci il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1257)
 12. 12 yanvar 2022-ci il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 yanvar 2022-ci il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 58)
+13. 12 may 2023-cü il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2023-cü il, “Xalq” qəzeti, 14 may 2023-cü il, № 100)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyun 2014-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və 1-ci hissəsində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
@@ -79,3 +81,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu publik hüquqi şəxs
     Azərbaycan Respublikasının İxracın və İnvestisiyaların Təşviqi Agentliyi – AZPROMO
     Dördüncü Sənaye İnqilabının Təhlili və Koordinasiya Mərkəzi
+[^4]: 12 may 2023-cü il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 2-ci hissəsinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
