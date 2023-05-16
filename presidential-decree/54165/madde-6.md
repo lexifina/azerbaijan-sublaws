@@ -1,0 +1,4 @@
+Maddə 6
+Tərəflərin və ya onların dövlət orqanlarının və subyektlərinin imzaladığı mülki-hüquqi müqavilələr əsasında, bu Saziş çərçivəsində işlərin həyata keçirilməsi zamanı maliyyələşdirmə şərtləri, hesablaşmaların aparılması qaydası, öhdəliklərin yerinə yetirilməməsi və ya lazımi qaydada yerinə yetirilməməsinə görə məsuliyyət, eləcə də mütəxəssislərin ezamiyyə qaydaları bu müqavilələrlə müəyyən edilir.
+Tərəflər dövlətlərinin milli qanunvericiliyinə uyğun olaraq fəaliyyətləri yerquruluşu, torpaq münasibətləri, kadastr, geodeziya, kartoqrafiya, Yerin məsafədən zondlanması və coğrafi informasiya sistemləri ilə əlaqəli olan hər iki dövlətin hüquqi şəxsləri arasında qarşılıqlı əlaqələrin qurulmasına və inkişafına yardım edəcəklər.
+Tərəflər bu Saziş əsasında imzalanan mülki-hüquqi müqavilələr çərçivəsində dövlət orqanlarının və subyektlərinin öhdəliklərinə görə məsuliyyət daşımırlar.
