@@ -6,7 +6,7 @@ Normativ hüquqi aktlarda dəyişikliklər edilməsi barədə
 “Azərbaycan Respublikasında nəqliyyat, rabitə və yüksək texnologiyalar sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanının 11.6-cı bəndinin icrası məqsədilə, həmin Fərman ilə təsdiq edilmiş “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi haqqında Əsasnamə”nin 5.10-cu bəndini rəhbər tutaraq, Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Kollegiyası
 qərara alır:
 1. Aşağıdakı qərarlarda müvafiq dəyişikliklər edilsin:
-1.1. “Dövlət Avtomobil Nəqliyyatı Xidmətinin nəzarət funksiyalarını yerinə yetirən müfəttişlərinin xüsusi geyim formasının, fərqləndirmə nişanlarının təsviri və onların daşınması Qaydası”nın təsdiq edilməsi barədə Azərbaycan Respublikasının Nəqliyyat Nazirliyinin 2 dekabr 2011-ci il tarixli 01/Q nömrəli Qərarı üzrə:
+1.1. “Dövlət Avtomobil Nəqliyyatı Xidmətinin nəzarət funksiyalarını yerinə yetirən müfəttişlərinin xüsusi geyim formasının, fərqləndirmə nişanlarının təsviri və onların daşınması Qaydası”nın təsdiq edilməsi barədə Azərbaycan Respublikasının Nəqliyyat Nazirliyinin 2 dekabr 2011-ci il tarixli 01/Q nömrəli Qərarı üzrə: [^1]
 1.1.1. 1-ci hissədən “Azərbaycan Respublikası Prezidentinin 2003-cü il 10 iyun tarixli 880 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Nəqliyyat Nazirliyi haqqında Əsasnamə”nin 14.10-cu bəndinə uyğun olaraq” sözləri çıxarılsın;
 1.1.2. həmin Qərarla təsdiqlənmiş qaydanın 1.1-ci, 3.1-ci və 3.2-ci bəndlərində “Nəqliyyat” sözündən sonra “, Rabitə və Yüksək Texnologiyalar” sözləri əlavə edilsin;
 1.2. Azərbaycan Respublikasının Nəqliyyat Nazirliyinin 8 oktyabr 2013-cü il tarixli 08/Q nömrəli qərarı ilə təsdiq edilmiş “Avtomobillərin karxana avtomobillərinə aid edilməsinə dair tələblər”in 1.2-ci bəndində “Nəqliyyat” sözündən sonra “, Rabitə və Yüksək Texnologiyalar” sözləri əlavə edilsin;
@@ -49,3 +49,8 @@ qərara alır:
 2. Hüquq şöbəsinə tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 (üç) gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilməsini təmin etsin.
 3. Bu qərar Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinin elektron variantında dərc edildiyi gündən qüvvəyə minir.
 Kollegiyanın sədri, nəqliyyat, rabitə və yüksək texnologiyalar naziri | Ramin Quluzadə
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 11 may 2023-cü il tarixli 3-27/3-7-1/2023 nömrəli Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305117371, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 may 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 may 2023-cü il tarixli 3-27/3-7-1/2023 nömrəli Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305117371, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 may 2023-cü il) ilə 1.1-ci bənd ləğv edilmişdir.
