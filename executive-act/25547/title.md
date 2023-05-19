@@ -14,7 +14,7 @@ QƏRARA ALIR:
 5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi şöbəsinə (A.Mansurov) həvalə edilsin.
 Sədr Arif Vəliyev
  | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2017-ci il 20 iyul tarixli 16/08 nömrəli qərarı ilə təsdiq edilmişdir[^2]
- | 1 - sığorta №-li forma Rüblük
+ | 1-sığorta №-li forma Rüblük
 R Ə S M İ S T A T İ S T İ K A H E S A B A T I
 Sığortaçıların (təkrarsığortaçıların) və hüquqi şəxs sığorta brokerlərinin fəaliyyəti haqqında
 Alınmış ilkin məlumatların məxfi saxlanılmasına zəmanət verilir
@@ -278,7 +278,7 @@ sair ehtiyatların məbləğini.
 140-cı “Ödənilmiş nominal (nizamnamə) kapitalı” sətrində təsisedici sənədlərə müvafiq olaraq təşkilatların mülkiyyətçilərinin (iştirakçılarının, təsisçilərinin) qoyuluşları hesabına yaradılmış nizamnamə fondu (yığım kapitalı) göstərilir. Bu məbləğ 141-143-cü sətirlərdə təşkilatın payçılarının (səhmdarlarının) aid olduqları iqtisadi sektorlar üzrə bölüşdürülür.
 150-ci “Emissiya gəliri” sətrində səhmdar cəmiyyətin emissiya gəlirləri, yəni satışı ilə əlaqədar xərclər çıxılmaqla cəmiyyətlərin səhmlərinin nominal qiymətlərindən artıq alınmış məbləğlər əks olunur.
 160-cı “Kapital ehtiyatları” sətrində müvafiq qanunvericiliyə uyğun olaraq təşkilatda yaradılmış ehtiyat fondunun qalığı əks etdirilir.
-170-ci “Geri alınmış kapital (səhmlər)” sətrində təşkilatın geri aldığı öz səhmlərinin dəyəri göstərilir. Təşkilat səhmləri sonrakı dövrdə yenidən buraxmaq və ya ləğv etmək məqsədi ilə geri aldıqda bu səhmlər ödənilmiş nizamnamə kapitalı və emissiya gəlirinin cəminin azalması kimi göstərilir və bu cür uçota alınır.
+170-ci “Geri alınmış kapital (səhmlər)” sətrində təşkilatın geri aldığı öz səhmlərinin dəyəri göstərilir. Təşkilat səhmləri sonrakı dövrdə yenidən buraxmaq və ya dövriyyədən çıxarmaq məqsədi ilə geri aldıqda bu səhmlər ödənilmiş nizamnamə kapitalı və emissiya gəlirinin cəminin azalması kimi göstərilir və bu cür uçota alınır.[^3]
 180-ci “Bölüşdürülməmiş mənfəət (ödənilməmiş zərər)” sətrində bölüşdürülməmiş mənfəətin və ya zərərin hesabat rübünün əvvəli və sonu vəziyyətinə məbləği əks olunur.
 190-cı “Sığorta ehtiyatları” sətrində təşkilatın öz fəaliyyətinin sabitliyini təmin etmək üçün “Sığorta fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununun 81-ci maddəsinə uyğun olaraq yaratdığı sığorta ehtiyatlarının məbləği göstərilir.
 195-ci “Qarşısıalınma tədbirləri fondu” sətrində baş verə biləcək sığorta hadisələri hesab edilə bilən halların baş verməsinin qarşısını almaq məqsədi ilə həyata keçirilən tədbirlərin, o cümlədən bununla bağlı təbliğat-təşviqat işlərinin maliyyələşdirilməsi, habelə belə hallar baş verdikdə zərərin qarşısının alınmasına və azaldılmasına yönələn lazımi xərclərin ödənilməsi üçün formalaşdırılan qarşısıalınma tədbirləri fondunun qalığı göstərilir.
@@ -369,6 +369,7 @@ Bu bölmədə təşkilatın hesabat rübündə əsas fəaliyyəti ilə bağlı x
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 9 mart 2017-ci il tarixli 3/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201703090308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 mart 2017-ci il)
 2. 20 iyul 2017-ci il tarixli 16/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707201608, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 avqust 2017-ci il)
+3. 12 may 2023-cü il tarixli 18/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305121808, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 may 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 iyul 2017-ci il tarixli 16/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707201608, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 avqust 2017-ci il) ilə “Sığortaçıların (təkrarsığortaçıların) və hüquqi şəxs sığorta brokerlərinin fəaliyyəti haqqında” 1-sığorta №-li rüblük və illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 18 mart tarixli 15/08 nömrəli qərarının adında, 1.1 və 1.2-ci bəndlərində “və illik” sözləri çıxarılmışdır.
@@ -752,3 +753,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     870-ci sətirdə xidmətlərin göstərilməsi və işlərin yerinə yetirilməsi ilə bağlı, lakin bundan əvvəlki sətirlərdə əks etdirilmiş məlumatlarda öz əksinin tapmamış xərclərin ümumi məbləği əks etdirilir;
     880-ci sətirdə hesabat dövrü ərzində xidmətlərin istehsalı və satışı ilə bağlı cari xərclərin ümumi məbləği əks etdirilir. Bu sətirdə əks etdirilən məbləğ 700-870-ci sətirlərdəki məbləğlərin cəminə bərabər olmalıdır.
     881-ci sətirdə hesabat dövründə həyata keçirilmiş, lakin gələcək dövrlərə aid edilən xərclərin (məsələn, qarşıdan gələn hesabat dövrlərində ödənilməli olan icarə haqqının, bank faizlərinin, görüləcək işlərin və göstərilmiş xidmətlərin cari hesabat dövründə ödənilməsi üzrə xərclər) məbləği əks etdirilir.
+[^3]: 12 may 2023-cü il tarixli 18/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305121808, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 may 2023-cü il) ilə “Sığortaçıların (təkrarsığortaçıların) və hüquqi şəxs sığorta brokerlərinin fəaliyyəti haqqında” 1-sığorta №-li rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “A.Bölməsi. Əmlak, kapital və onların mənbələri” bölməsinin 170-ci sətrə dair hissəsinin ikinci cümləsində “ləğv etmək” sözləri “dövriyyədən çıxarmaq” sözləri ilə əvəz edilmişdir.
