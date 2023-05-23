@@ -260,8 +260,8 @@ a) bir-biri ilə birbaşa investisiya əlaqələrində olan banklar və digər m
 b) törəmə maliyyə alətləri (derivativlər) ilə aparılan əməliyyatlar.
 Birbaşa investisiya müəssisəsi – birbaşa investorun nəzarətində və ya əhəmiyyətli dərəcədə onun təsiri altında olan müəssisədir. Eyni birbaşa investorun nəzarəti altında olan və eyni ölkədə yerləşməyən müəssisələr bir-birləri ilə münasibətdə birbaşa investisiya müəssisələri hesab edilirlər.
 Reinvestisiya - mənfəətin birbaşa investorun kapitalda iştirakı payına mütənasib olan hissəsinin müəssisədə saxlanması və təkrar investisiya şəklində istifadə edilməsidir.
-Adi səhm - sahibinə emitentin mənfəətinin bir hissəsini dividendlər şəklində almaq, emitentin fəaliyyətinin idarə olunmasında iştirak etmək və emitentin ləğvindən sonra qalan əmlakının bir hissəsini əldə etmək hüququnu verən səhm növüdür.
-İmtiyazlı səhm - emitentin təsərrüfat fəaliyyətinin nəticəsindən asılı olmayaraq, sahibinə, bir qayda olaraq, səhmin nominal dəyərinin sabit faizi şəklində dividend almasına təminat verən, emitentin ləğvindən sonra qalan əmlakının bir hissəsini almaqda digər səhmdarlara nisbətən üstünlük hüququnu, habelə səhmlərin buraxılış şərtlərində və emitentin nizamnaməsində nəzərdə tutulan digər hüquqlar verən səhm növüdür.
+Adi səhm - mülkiyyətçisinə emitentin mənfəətinin bir hissəsini dividendlər şəklində almaq, emitentin fəaliyyətinin idarə olunmasında iştirak etmək və emitentin ləğvindən sonra qalan əmlakının bir hissəsini əldə etmək hüququnu verən səhm növüdür.[^1]
+İmtiyazlı səhm - emitentin təsərrüfat fəaliyyətinin nəticəsindən asılı olmayaraq, mülkiyyətçisinə səhmin nominal dəyərinin sabit faizi şəklində dividend almasına təminat verən, emitentin ləğvindən sonra qalan əmlakının bir hissəsini almaqda digər səhmdarlara nisbətən üstünlük hüququnu, habelə səhmlərin buraxılış şərtlərində və emitentin nizamnaməsində nəzərdə tutulan digər hüquqlar verən səhm növüdür.
 Səs hüququ verməyən imtiyazlı səhm – emitentin mənfəətinin və onun ləğvindən sonra qalan əmlakının bölüşdürülməsində iştirak hüququnu verməyən imtiyazlı səhm növüdür.
 Qısamüddətli kredit və borclar - ilkin ödənilmə müddətləri bir ilədək olan aktivlərdir.
 Uzunmüddətli kredit və borclar - ilkin ödənilmə müddətləri bir ildən artıq olan aktivlərdir.
@@ -285,7 +285,7 @@ Bölmənin 4-cü və 9-cu sütunlarında müvafiq olaraq hesabat dövrünün (r�
 8-ci sütunda kapital və öhdəliklərin dəyərində aşağıda göstərilən dəyişikliklər göstərilir:
 - qaytarılma ehtimalı olmayan borcların kreditor tərəfindən zərər maddəsinə daxil edilməklə silinməsi;
 - kapital və öhdəliklərin strukturunun yenidən təşkil olunması nəticəsində baş vermiş dəyişikliklər;
-- kapital və öhdəliklərin təsnifləşdirilməsində dəyişikliklər (misal üçün, kreditor və ya payçı birbaşa investor statusunu aldıqda və ya itirdikdə, istiqraz vərəqələri səhmlərə çevrildikdə, kreditlər borc qiymətli kağızlar kateqoriyasına keçirildikdə və s.)
+- kapital və öhdəliklərin təsnifləşdirilməsində dəyişikliklər (misal üçün, kreditor və ya payçı birbaşa investor statusunu aldıqda və ya itirdikdə, istiqrazlar səhmlərə çevrildikdə, kreditlər borc qiymətli kağızlar kateqoriyasına keçirildikdə və s.)
 7-ci və 8-ci sütunlarda azalma ilə nəticələnən dəyişikliklər “-“ işarəsi ilə göstərilir.
 Bu və bundan sonrakı bölmələrdə “x” ilə işarə edilmiş xanalar doldurulmur.
 4-9-cu sütunlardakı bütün rəqəmlər 3-cü sütunda qeyd olunmuş valyutanın min vahidi ilə göstərilir.
@@ -368,7 +368,7 @@ Dəyişən faiz dərəcəsi – öhdəlik (kredit, borc) qüvvədə olduğu müd
 Öhdəliyin (kreditin, borcun) yenidən strukturlaşdırılması – borca xidmət şərtlərinin dəyişdirilməsinə dair əldə edilən ikitərəfli (həm kreditorun həm də debitorun iştirakı ilə) razılıq əsasında öhdəliyin cari məbləğinin dəyişməsi.
 Annuitet – borcun eyni dövriliklə və bərabər məbləğlərlə hissə-hissə ödənilməsi üsuludur.
 Borcun konversiyası – borcun (bir qayda olaraq diskontla) qeyri-borc tələblərilə (misal üçün, kapitalda iştirak alətlərinə) və ya müəyyən lahiyələrin maliyyələşdirilməsinə yönəldilə bilən milli valyutada ekvivalent vəsaitlərlə əvəz edilməsidir. Bununla əlaqədar olaraq mahiyyətcə xarici borcun ödənməsi baş verir və yeni qeyri-borc öhdəliyi yaranır.
-İstiqrazlar –borc qiymətli kağızlarının bir növü olmaqla, sahibinin müəyyən olunmuş müddətdə emitentdən həmin kağızın nominal dəyərini (əmlak ekvivalentini) və nominaldan faiz və ya diskont şəklində təsbit olunmuş gəlir əldə etmək hüququna təminat verən sənəddir (müqavilədir). Faiz ödənişlərini nəzərdə tutmayan istiqraz faizsiz istiqraz hesab olunur.
+İstiqraz - emitentin istiqraz mülkiyyətçisinə borclu olduğunu təsdiqləyən və şərtlərindən asılı olaraq, müəyyən edilmiş tarixdə faiz (kupon) və ya diskont və əsas məbləği ödənilən borc investisiya qiymətli kağızıdır.[^2]
 3. Hesabat formasının doldurulmasına dair izahlar
 Hesabat forması üzrə məlumatlar yalnız yeni borc öhdəliyi yarandıqda və ya qüvvədə olan borcun yenidən təşkil olunması (restrukturizasiyası) baş verdikdə (hər borc üzrə bir dəfə) təqdim edilir.
 Müəssisənin (təşkilatın) qeyri-rezidentlərə qarşı yaranmış hər borc öhdəliyi üzrə ayrıca hesabat tərtib edilir.
@@ -450,3 +450,11 @@ Hesabat formasının üçüncü bölməsində hesabat dövrü ərzində borc üz
 35-ci sətirdə borc üzrə cərimələrin yenidən strukturlaşdırılması ilə əlaqədar cərimələr üzrə qalıqlarda hesabat dövrü ərzində baş vermiş dəyişikliklər (-) işarəsi ilə əks etdirilir.
 36-cı sətirdə borc üzrə cərimələrin qalığının hesabat dövründə kapitallaşdırılmış, yəni kreditorla razılaşdırılmış müqavilə əsasında, müəssisənin nizamnamə/səhmdar kapitalında paylarla, daşınmaz əmlakı ilə əvəz edilmiş hissəsi göstərilir.
 37-ci sətirdə borc üzrə cərimələrin qalığının hesabat dövründə kreditor tərəfindən borcalanla razılaşma əsasında silinmiş hissəsi göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2023-cü il tarixli 17/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305121708, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 may 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2023-cü il tarixli 17/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305121708, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 may 2023-cü il) ilə “Xarici investisiyalar və xidmətlər üzrə əməliyyatlar haqqında” 1-invest №-li (rüblük) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2. Hesabat formasında istifadə edilən əsas anlayışlar” bölməsinin yeddinci hissəsində “sahibinə” sözü “mülkiyyətçisinə” sözü ilə əvəz edilmişdir, səkkizinci hissəsindən “təsərrüfat” sözü çıxarılmışdır və həmin hissədə “sahibinə, bir qayda olaraq,” sözləri “mülkiyyətçisinə” sözü ilə əvəz edilsin, “3. Hesabat formasının doldurulmasına dair izahlar” bölməsinin on birinci hissəsinin dördüncü abzasında “istiqraz vərəqələri” sözləri “istiqrazlar” sözü ilə əvəz edilmişdir.
+[^2]: 12 may 2023-cü il tarixli 17/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305121708, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 may 2023-cü il) ilə “Xarici borc haqqında” 1-xarici borc №-li (rüblük) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2.Hesabat formasında istifadə edilən əsas anlayışlar” bölməsinin on birinci hissəsi yeni redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    İstiqrazlar –borc qiymətli kağızlarının bir növü olmaqla, sahibinin müəyyən olunmuş müddətdə emitentdən həmin kağızın nominal dəyərini (əmlak ekvivalentini) və nominaldan faiz və ya diskont şəklində təsbit olunmuş gəlir əldə etmək hüququna təminat verən sənəddir (müqavilədir). Faiz ödənişlərini nəzərdə tutmayan istiqraz faizsiz istiqraz hesab olunur.
