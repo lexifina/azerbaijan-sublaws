@@ -3,10 +3,10 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 may tarixli 539-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti üç ay müddətində:
 1.1. “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikası Qanununun 20-1.3-cü maddəsinə uyğun olaraq, Azərbaycan Respublikasında kritik informasiya infrastrukturunun təhlükəsizliyinin təmin edilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
-1.2. həmin Qanunun 20-2.2-ci maddəsinə uyğun olaraq, kritik informasiya infrastrukturu obyektlərinin meyarlarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.2. həmin Qanunun 20-2.2-ci maddəsinə uyğun olaraq, kritik informasiya infrastrukturu obyektlərinin meyarlarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin; [^1]
 1.3. həmin Qanunun 20-2.3-cü maddəsinin ikinci cümləsinə uyğun olaraq, kritik informasiya infrastrukturu obyektlərinin reyestrinin strukturu, yaradılması və aparılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
-2. “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikası Qanununun 2-ci maddəsinin iyirmi doqquzuncu abzasında və 20-4.1-ci maddəsində nəzərdə tutulmuş məsələlərin tənzimlənməsi məqsədilə bu Fərmanın 1.1-ci bəndində göstərilən qaydalarda kibertəhlükəsizlik xidməti provayderinin işçi heyəti, texnoloji resursları və proseslərinə dair tələblər və kritik informasiya infrastrukturunun təhlükəsizliyinə dair ümumi tələblər də müəyyən olunsun.
+2. “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikası Qanununun 2-ci maddəsinin iyirmi doqquzuncu abzasında və 20-4.1-ci maddəsində nəzərdə tutulmuş məsələlərin tənzimlənməsi məqsədilə bu Fərmanın 1.1-ci bəndində göstərilən qaydalarda kibertəhlükəsizlik xidməti provayderinə, onun işçi heyətinə, texnoloji resurslarına və fəaliyyət proseslərinə dair tələblər və kritik informasiya infrastrukturunun təhlükəsizliyinə dair ümumi tələblər də müəyyən olunsun. [^2]
 3. Müəyyən edilsin ki:
 3.1. “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikası Qanununun 2-ci maddəsinin iyirmi səkkizinci və iyirmi doqquzuncu abzaslarında, 20-1.3-cü, 20-2.2-ci maddələrində, 20-2.3-cü maddəsinin birinci və ikinci cümlələrində, 20-4.1-ci, 20-6.5-ci və 20-6.8-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 3.2. həmin Qanunun 2-ci maddəsinin iyirmi doqquzuncu abzasında, 20-1.3-cü, 20-2.2-ci maddələrində, 20-2.3-cü maddəsinin ikinci cümləsində, 20-4.1-ci maddəsində nəzərdə tutulmuş orqanın (qurumun) səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həyata keçirir;
@@ -24,3 +24,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 iyul 2022-ci il
 № 1738
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 may 2023-cü il tarixli 2145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı 23 may 2023-cü il, “Azərbaycan” qəzeti, 24 may 2023-cü il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 649)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 may 2023-cü il tarixli 2145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bənd və 3-cü hissə ləğv edilmişdir.
+[^2]: 23 may 2023-cü il tarixli 2145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “provayderinin işçi heyəti, texnoloji resursları və” sözləri “provayderinə, onun işçi heyətinə, texnoloji resurslarına və fəaliyyət” sözləri ilə əvəz edilmişdir.
