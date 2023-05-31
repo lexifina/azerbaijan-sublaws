@@ -1,0 +1,13 @@
+AZƏRBAYCAN RESPUBLİKASI DAXİLİ İŞLƏR NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-13/Q20/2023
+Bakı şəhəri 23 may 2023-cü il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2017-ci il 16 fevral tarixli Q8-001-17 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında cinayətlərin vahid uçotunun aparılması qaydaları haqqında Təlimat”da dəyişiklik edilməsi barədə
+“Valyuta tənzimi haqqında”, “Terrorçuluğa qarşı mübarizə haqqında”, “Notariat haqqında”, “Dövlət rüsumu haqqında”, “Banklar haqqında”, “Daşınmaz əmlakın dövlət reyestri haqqında”, “İpoteka haqqında” və “İnvestisiya fondları haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 2 dekabr tarixli 671-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 17 yanvar tarixli 37s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.6-cı bəndini rəhbər tutub, Kollegiya
+Q Ə R A R A A L I R:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2017-ci il 16 fevral tarixli Q8-001-17 nömrəli Qərarı (2018-ci il 28 fevral tarixli Q10-001-18 nömrəli, 2018-ci il 4 aprel tarixli Q19-001-18 nömrəli, 2019-cu il 8 yanvar tarixli Q7-001-19 nömrəli, 2019-cu il 2 dekabr tarixli Q45-001-19 nömrəli, 2020-ci il 19 oktyabr tarixli Q37-001-20 nömrəli və 2022-ci il 21 noyabr tarixli Q26-001-22 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Azərbaycan Respublikasında cinayətlərin vahid uçotunun aparılması qaydaları haqqında Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. 3 nömrəli əlavənin 19-cu hissəsində “istiqraz, digər qiymətli kağızlar” sözləri “habelə səhm, istiqraz və digər sənədli qiymətli kağızlar” sözləri ilə əvəz edilsin;
+1.2. 8 nömrəli əlavənin 16-cı sütununda “Götürülmüşdür: pul, istiqraz, əmanət kitabçaları, akkreditiv, valyuta, qiymətli metal və daşlar, qəlp pul, qiymətli kağızlar, narkotik maddələr.” sözləri “Götürülmüşdür: milli və ya xarici valyuta ilə nağd pullar, saxta pullar, əmanət kitabçaları, akkreditivlər, sənədli qiymətli kağızlar, qiymətli metallar və daşlar, narkotik maddələr.” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Qərar respublika daxili işlər orqanlarında elan edilsin.
+Kollegiyanın sədri general-polkovnik | Vilayət Eyvazov
