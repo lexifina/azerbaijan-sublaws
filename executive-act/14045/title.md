@@ -92,9 +92,9 @@ Mirasın qəbulu, mirasın qəbulundan imtina barədə ərizələr notariat qayd
 3.5.2. Sağ qalmış ərə-arvada birgə nikah dövründə əldə edilmiş əmlakdakı paya mülkiyyət hüququ haqqında şəhadətnamənin ərizə əsasında verilməsi;[^32]
 3.5.3. Şəhadətnamənin ər-arvadın hər birinə həm nikahda olarkən, həm də nikah pozulduqdan sonra verilməsi.[^33]
 3.6. Öhdəliyin icra predmetinin saxlanmağa, pul məbləğinin, qiymətli kağızların və vəsiyyətnamələrin rəsmən depozitə qəbul edilməsi üzrə:
-3.6.1. Depozitə qəbul edilən pul məbləğləri və qiymətli kağızlar barədə ödəniş qəbzlərinin olması;
-3.6.2. Notarius tərəfindən pul məbləğlərinin və qiymətli kağızların daxil olması haqqında kreditorun məlumatlandırılması;
-3.6.3. Daşınmaz əmlaka və daşınar əmlakın rəsmi reyestrlərində qeydə alınan əmlaka sərəncam verilməsi, habelə pul bağışlanması, beh və borc verilməsi, eləcə də ilkin müqavilə üzrə ödənilən məbləğlə bağlı müqavilələr notariat qaydasında təsdiq edilərkən, pul vəsaitinin tərəflərdən birinin digərinə verməsinin və qaytarılmasının notariusun bankda açdığı depozit hesabı vasitəsi ilə həyata keçirilməsi (pul məbləğinin notariusun depozit hesabına qoyulması ilə bağlı müvafiq sənədlərin notariat işində olmasının yoxlanılması).[^34]
+3.6.1. Depozitə qəbul edilən pul məbləğləri və sənədli qiymətli kağızlar barədə ödəniş qəbzlərinin olması;
+3.6.2. Notarius tərəfindən pul məbləğlərinin və sənədli qiymətli kağızların daxil olması haqqında kreditorun məlumatlandırılması;[^34]
+3.6.3. Daşınmaz əmlaka və daşınar əmlakın rəsmi reyestrlərində qeydə alınan əmlaka sərəncam verilməsi, habelə pul bağışlanması, beh və borc verilməsi, eləcə də ilkin müqavilə üzrə ödənilən məbləğlə bağlı müqavilələr notariat qaydasında təsdiq edilərkən, pul vəsaitinin tərəflərdən birinin digərinə verməsinin və qaytarılmasının notariusun bankda açdığı depozit hesabı vasitəsi ilə həyata keçirilməsi (pul məbləğinin notariusun depozit hesabına qoyulması ilə bağlı müvafiq sənədlərin notariat işində olmasının yoxlanılması).[^35]
 3.7. İcra qeydləri üzrə:
 3.7.1. Borcların icra qeydləri əsasında mübahisəsiz qaydada alınmasına əsas olan sənədlərin siyahısı;
 3.7.2. İcra qeydinin müddətinin müəyyənləşdirilməsi və qanunvericilikdə nəzərdə tutulmuş digər hallar.
@@ -109,7 +109,7 @@ Mirasın qəbulu, mirasın qəbulundan imtina barədə ərizələr notariat qayd
 3.9.3. Gəmi jurnalının çıxarışım sənədlərə əlavə edilməsi;
 3.9.4. Dəniz protestinin notariusa təqdim edilmə müddətinin gözlənilməsi;
 3.9.5. Notarius tərəfindən dəniz protesti haqqında aktın tərtib edilməsi.
-3.10. “Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun (bundan sonra - PL/TMM qanunu) tələblərinə nəzarətin həyata keçirilməsi üzrə aşağıdakılar müəyyən edilməlidir:[^35]
+3.10. “Cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizə haqqında” Azərbaycan Respublikası Qanununun (bundan sonra - PL/TMM qanunu) tələblərinə nəzarətin həyata keçirilməsi üzrə aşağıdakılar müəyyən edilməlidir:[^36]
 3.10.1. Daşınmaz əmlakın alqı-satqısı, müştərinin pul vəsaitlərinin, qiymətli kağızlarının və ya digər əmlakının idarə olunması, müştərinin bank və ya qiymətli kağız hesablarının idarə olunması ilə əlaqədar, hüquqi şəxslərin yaradılması, onların fəaliyyətinin təmin və idarə edilməsi, bu məqsədlə pul vəsaitlərinin toplanmasının təşkil olunması, habelə hüquqi şəxslərin alqı-satqısı ilə əlaqədar notariat hərəkətləri aparılarkən, cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasına və terrorçuluğun maliyyələşdirilməsinə qarşı mübarizənin həyata keçirilməsi ilə bağlı görülən işlərlə əlaqədar:
 3.10.1.1. müştərinin və benefisiar mülkiyyətçinin eyniləşdirilməsi, verifikasiyası:
 - təqdim edilmiş fiziki şəxsin şəxsiyyətini, hüquqi şəxsin hüquq qabiliyyətini və nümayəndənin səlahiyyətini təsdiq edən sənəd və məlumatların araşdırılması və həqiqiliyinin müəyyən edilməsi;
@@ -134,7 +134,7 @@ Mirasın qəbulu, mirasın qəbulundan imtina barədə ərizələr notariat qayd
 4.1. Yoxlama zamanı aşağıdakılar araşdırılmalıdır:
 4.1.1. Notariat işlərinin notariat ofisində qanunvericilikdə nəzərdə tutulmuş qaydada nomenklaturaya uyğun olaraq tərtib edilməsi.
 4.1.2. Kargüzarlığın dövlət dilində və latın qrafikası ilə aparılması, həmçinin bu zaman texniki vasitələrdən istifadə edilməsi.
-4.1.3. Nomenklatura uyğun olaraq notariat ofisində aşağıda qeyd edilən işlərin (arayışlar, sənədlər və sair) olması, o cümlədən:[^36]
+4.1.3. Nomenklatura uyğun olaraq notariat ofisində aşağıda qeyd edilən işlərin (arayışlar, sənədlər və sair) olması, o cümlədən:[^37]
 - statistik hesabatlar;
 - notariusun fəaliyyətinin yoxlanılması nəticələri barədə arayışlar və aktlar;
 - notariat ofisinin işçilərinə dair əmrlər və digər sənədlər;
@@ -158,7 +158,7 @@ Mirasın qəbulu, mirasın qəbulundan imtina barədə ərizələr notariat qayd
 5.2.1. Yoxlamanın aparılması üçün əsas;
 5.2.2. Yoxlama aparan heyət üzvlərinin vəzifəsi, soyadı, adı, atasının adı;
 5.2.3. Yoxlamanın əhatə etdiyi dövr;
-5.2.4. Fəaliyyəti yoxlanılan notariat ofisi barədə məlumat:[^37]
+5.2.4. Fəaliyyəti yoxlanılan notariat ofisi barədə məlumat:[^38]
 - notariat ofisinin adı və ünvanı;
 - notariusun soyadı, adı, atasının adı, şəhadətnaməsinin nömrəsi;
 - notariat ofisində işləyən işçilərin soyadı, adı, atasının adı, təhsili, iş stajı, notariusla işçi arasında əmək münasibətlərinin qanunvericiliyə uyğun rəsmiləşdirilməsi (əmək müqaviləsinin bağlanması);
@@ -166,12 +166,12 @@ Mirasın qəbulu, mirasın qəbulundan imtina barədə ərizələr notariat qayd
 5.2.6. Sonuncu yoxlama ilə aşkar edilmiş nöqsanlar və görülmüş tədbirlər barədə qısa məlumat;
 5.2.7. Yoxlama ilə aşkar edilmiş nöqsanların aradan qaldırılması üçün yerində görülmüş tədbirlər;
 5.2.8. Yoxlama aparan şəxsin notariat ofisinin fəaliyyətinə dair rəyi.
-5.2-1. Notariusun şəhadətnaməsinin müddətinin uzadılması ilə əlaqədar keçirilən yoxlamanın nəticələri üzrə tərtib edilmiş aktda onun beş il ərzindəki fəaliyyəti əhatə edilir.[^38]
+5.2-1. Notariusun şəhadətnaməsinin müddətinin uzadılması ilə əlaqədar keçirilən yoxlamanın nəticələri üzrə tərtib edilmiş aktda onun beş il ərzindəki fəaliyyəti əhatə edilir.[^39]
 5.3. Notarius aktla tanış olmalı və onu imzalamalı, aktda göstərilənlərə münasibətini bildirməli, yol verilmiş qüsurlara dair yazılı izahat etməlidir. Notarius tərəfindən aktı imzalamaqdan imtina edildikdə bu barədə aktda müvafiq qeyd olmalıdır.
 5.4. Notariat ofisinin fəaliyyətinin yoxlanılmasına dair aktın birinci nüsxəsi Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsinə, Naxçıvan Muxtar Respublikasında isə Naxçıvan Muxtar Respublikasının Ədliyyə Nazirliyinə təqdim edilir, ikinci nüsxəsi isə yoxlanılan notariat ofisində saxlanılır.
-5.5. Yoxlamanın nəticələri Qeydiyyat və notariat baş idarəsinin rəisinə (müavininə) məruzə edilir, yoxlama aparan şəxsin və fəaliyyəti yoxlanılan notariusun iştirakı ilə Qeydiyyat və notariat baş idarəsi rəisinin və ya onun müavininin yanında müzakirə olunur. Zəruri hallarda yoxlamanın nəticələri Ədliyyə Nazirliyinin rəhbərliyinə məruzə edilir, notariusun intizam məsuliyyətinə cəlb olunması və ya notariat hərəkətlərinin aparılması zamanı qanunvericiliyin tələblərinin pozulmasına görə notariusa yazılı və ya şifahi xəbərdarlıq edilməsi məsələlərinə baxılır.[^39]
+5.5. Yoxlamanın nəticələri Qeydiyyat və notariat baş idarəsinin rəisinə (müavininə) məruzə edilir, yoxlama aparan şəxsin və fəaliyyəti yoxlanılan notariusun iştirakı ilə Qeydiyyat və notariat baş idarəsi rəisinin və ya onun müavininin yanında müzakirə olunur. Zəruri hallarda yoxlamanın nəticələri Ədliyyə Nazirliyinin rəhbərliyinə məruzə edilir, notariusun intizam məsuliyyətinə cəlb olunması və ya notariat hərəkətlərinin aparılması zamanı qanunvericiliyin tələblərinin pozulmasına görə notariusa yazılı və ya şifahi xəbərdarlıq edilməsi məsələlərinə baxılır.[^40]
 - Naxçıvan Muxtar Respublikasında yoxlamanın nəticələri Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinin rəhbərliyinə məruzə edilir və Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinin müəyyən etdiyi qaydada müzakirə olunur.
-Notariusun şəhadətnaməsinin müddətinin uzadılması ilə əlaqədar keçirilən yoxlamanın nəticələri onun fəaliyyəti qiymətləndirilərkən nəzərə alınır.[^40]
+Notariusun şəhadətnaməsinin müddətinin uzadılması ilə əlaqədar keçirilən yoxlamanın nəticələri onun fəaliyyəti qiymətləndirilərkən nəzərə alınır.[^41]
 5.6. Müzakirədən sonra yoxlama materialları saxlanılması üçün Qeydiyyat və notariat baş idarəsinin, Naxçıvan Muxtar Respublikasında isə Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsinə təhvil verilir və Ədliyyə Nazirliyinin arxivinə təhvil verilənədək orada saxlanılır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 iyun 2007-ci il tarixli 3331 nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Orqanı (Azərbaycan Respublikasının Normativ Aktlarının Bülleteni, 2007-ci il, № 5-6)
@@ -246,11 +246,12 @@ BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.5.1. Əmlakın ər-arvada məxsusluğu barədə müvafiq sənədlərin olması;
     3.5.2. Ərə-arvada və sağ qalmış ərə-arvada birgə nikah dövründə əldə edilmiş əmlakdakı paya mülkiyyət hüququ haqqında şəhadətnamənin verilməsi və qanunvericilikdə nəzərdə tutulmuş digər hallar.
 [^33]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”na yeni məzmunda 3.5.3-cü yarımbənd əlavə edilmişdir.
-[^34]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 3.6.3-cü yarımbəndi yeni redaksiyada verilmişdir.
+[^34]: 30 may 2023-cü il tarixli 5-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305300005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 31 may 2023-cü il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 3.6-cı bəndinə, 3.6.1-ci və 3.6.2-ci yarımbəndlərinə “qiymətli” sözündən əvvəl “sənədli” sözü əlavə edilmişdir.
+[^35]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 3.6.3-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.6.3. Depozit məbləğlərinin uçotunun aparılması.
-[^35]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”na yeni məzmunda 3.10-cu bənd əlavə edilmişdir.
-[^36]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 4.1.3-cü yarımbəndi yeni redaksiyada verilmişdir.
+[^36]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”na yeni məzmunda 3.10-cu bənd əlavə edilmişdir.
+[^37]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 4.1.3-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.1.3. Nomenklaturaya uyğun olaraq notariat kontorunda aşağıda qeyd edilən işlərin (arayışlar, sənədlər və sair) olması, o cümlədən:
     - Statistik hesabatlar;
@@ -268,9 +269,9 @@ BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     - Vərəsəlik işlərinin əlifba kitabları;
     - Vəsiyyətnamələrin əlifba kitabları;
     - Miras əmlakın qorunması üçün tədbirlər görülməsinə dair məlumatların uçotu kitabları və sair;
-[^37]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 5.2.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+[^38]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 5.2.4-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5.2.4. Fəaliyyəti yoxlanılan notariat kontoru barədə məlumat (adı, ünvanı, əməkdaşları və sair);
-[^38]: 28 dekabr 2010-cu il tarixli 23-T (Qeydiyyat № 4095) nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Əmri ilə 5.2-1-ci bənd əlavə edilmişdir.
-[^39]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 5.5-ci bəndinin birinci abzasının ikinci cümləsində “dövlət notariusunun” sözləri “notariusun” sözü ilə, “xüsusi notariusa” sözləri “notariusa” sözü ilə, “məsələsinə” sözü “məsələlərinə” sözü ilə əvəz edilmişdir.
-[^40]: 28 dekabr 2010-cu il tarixli 23-T (Qeydiyyat № 4095) nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Əmri ilə 5.5-ci bəndə ikinci hissə əlavə edilmişdir.
+[^39]: 28 dekabr 2010-cu il tarixli 23-T (Qeydiyyat № 4095) nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Əmri ilə 5.2-1-ci bənd əlavə edilmişdir.
+[^40]: 28 iyun 2019-cu il tarixli 15-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201906280015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 iyun 2019-cu il) ilə “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 5.5-ci bəndinin birinci abzasının ikinci cümləsində “dövlət notariusunun” sözləri “notariusun” sözü ilə, “xüsusi notariusa” sözləri “notariusa” sözü ilə, “məsələsinə” sözü “məsələlərinə” sözü ilə əvəz edilmişdir.
+[^41]: 28 dekabr 2010-cu il tarixli 23-T (Qeydiyyat № 4095) nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Əmri ilə 5.5-ci bəndə ikinci hissə əlavə edilmişdir.

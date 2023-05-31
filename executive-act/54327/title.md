@@ -1,0 +1,15 @@
+AZƏRBAYCAN RESPUBLİKASININ ƏDLİYYƏ NAZİRLİYİ
+KOLLEGİYA QƏRARI
+№ 5-N
+Bakı şəhəri | 30 may 2023-cü il
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 28 oktyabr tarixli 21-T nömrəli əmri ilə təsdiq edilmiş “Notariat fəaliyyətinin yoxlanılması Qaydaları”nda və Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2016-cı il 12 fevral tarixli 4-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında notariat fəaliyyəti üzrə kargüzarlığın aparılması haqqında Təlimat”da dəyişiklik edilməsi barədə
+“Valyuta tənzimi haqqında”, “Terrorçuluğa qarşı mübarizə haqqında”, “Notariat haqqında”, “Dövlət rüsumu haqqında”, “Banklar haqqında”, “Daşınmaz əmlakın dövlət reyestri haqqında”, “İpoteka haqqında” və “İnvestisiya fondları haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 2 dekabr tarixli 671-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 17 yanvar tarixli 37s nömrəli Sərəncamının 4-cü hissəsinin icrasının təmin edilməsi məqsədilə Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 391 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Ədliyyə Nazirliyi haqqında Əsasnamə”nin 19-cu bəndini rəhbər tutaraq Kollegiya
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 28 oktyabr tarixli 21-T nömrəli əmri ilə təsdiq edilmiş “Notariat fəaliyyətinin yoxlanılması Qaydaları”nda və Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2016-cı il 12 fevral tarixli 4-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında notariat fəaliyyəti üzrə kargüzarlığın aparılması haqqında Təlimat”da dəyişiklik təsdiq edilsin (əlavə olunur).
+2. Bu qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A.Əliyev).
+3. Qərar aidiyyəti ədliyyə orqanlarına göndərilsin (E.Qasımov).
+Azərbaycan Respublikasının ədliyyə naziri I dərəcəli dövlət ədliyyə müşaviri | Fikrət Məmmədov
+ | Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının “30” may 2023-cü il tarixli “5-N” nömrəli qərarı ilə təsdiq edilmişdir
+Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 28 oktyabr tarixli 21-T nömrəli əmri ilə təsdiq edilmiş “Notariat fəaliyyətinin yoxlanılması Qaydaları”nda və Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2016-cı il 12 fevral tarixli 4-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında notariat fəaliyyəti üzrə kargüzarlığın aparılması haqqında Təlimat”da edilmiş dəyişikliklər:
+1. Azərbaycan Respublikası Ədliyyə Nazirliyinin 2005-ci il 28 oktyabr tarixli 21-T nömrəli əmri ilə təsdiq edilmiş “Notariat fəaliyyətinin yoxlanılması Qaydaları”nın 3.6-cı bəndinə, 3.6.1-ci və 3.6.2-ci yarımbəndlərinə “qiymətli” sözündən əvvəl “sənədli” sözü əlavə edilsin.
+2. Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının 2016-cı il 12 fevral tarixli 4-N nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında notariat fəaliyyəti üzrə kargüzarlığın aparılması haqqında Təlimat”ın 1.8-ci bəndinə “qiymətli” sözündən əvvəl “sənədli” sözü əlavə edilsin.
