@@ -1,0 +1,10 @@
+“Notariat haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 2 may tarixli 866-VIQD nömrəli Qanununun tətbiqi və “Notariat haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 18 yanvar tarixli 261 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Notariat haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 2 may tarixli 866-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki, “Notariat haqqında” Azərbaycan Respublikası Qanununun 90-cı maddəsinin birinci hissəsinin 1-ci bəndində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının Xarici İşlər Nazirliyi, habelə Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqları həyata keçirirlər.
+2. Azərbaycan Respublikasının Nazirlər Kabineti “Notariat haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 2 may tarixli 866-VIQD nömrəli Qanunundan irəli gələn məsələləri həll etsin.
+3. “Notariat haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 18 yanvar tarixli 261 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 1, maddə 40; 2001, № 10, maddə 640; 2002, № 8, maddə 478; 2003, № 6, maddə 290; 2005, № 8, maddə 717; 2006, № 1, maddə 9, № 7, maddə 590; 2007, № 6, maddə 606; 2008, № 3, maddə 174; 2009, № 1, maddə 9, № 2, maddə 71; 2010, № 7, maddə 610; 2011, № 9, maddə 795, № 12, maddə 1128; 2019, № 2, maddə 208, № 6, maddələr 1013, 1045; 2022, № 8, maddə 863; 2023, № 1, maddə 78) 3.13-cü bəndində “hissəsində” sözü “hissəsinin 1-ci bəndində” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 31 may 2023-cü il
+№ 2159
