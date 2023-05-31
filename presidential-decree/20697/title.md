@@ -23,13 +23,14 @@ QAYDASI
 - tərcümeyi-hal;
 - ata (ana), ər (arvad), oğul (qız), doğma qardaş (doğma bacı), yaxud himayəsində olduğu şəxslərin anadan olduğu, iş (təhsil) və yaşayış yeri haqqında məlumatlar;
 - hərbi bilet və ya digər hərbi uçot sənədi.
+1.5-1. Gömrük orqanlarına xidmətə qəbul ilə əlaqədar zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar müsabiqədə iştirak etmək istəyən namizəddən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi müsabiqədə iştirak etmək istəyən namizədin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya həmin namizəd tərəfindən təmin edilir. [^1]
 1.6. Namizədlərin təqdim etdiyi sənədlər (məlumatlar) qanunvericiliklə müəyyən olunmuş qaydada yoxlanılır.
 1.7. Kiçik heyət, orta və baş rəis heyəti üçün nəzərdə tutulan vəzifələrə şəxslər müsabiqə əsasında qəbul edilirlər.
 1.8. Aşağıda göstərilən namizədlər test imtahanından azad edilirlər və onlarla yalnız müsahibə keçirilir:
 1.8.1. kiçik heyət və baş rəis heyəti (gömrük xidməti mayoru və tibb xidməti mayoru xüsusi rütbələri nəzərdə tutan vəzifələr istisna olmaqla) üçün nəzərdə tutulan vəzifələrə qəbul olunmaq üçün müraciət edən namizədlərlə;
 1.8.2. prokurorluqda və digər hüquq mühafizə orqanlarında xüsusi və ya hərbi rütbə nəzərdə tutulan vəzifələrdə işləyən şəxslərlə;
 1.8.3. digər dövlət orqanlarında inzibati vəzifə tutan dövlət qulluqçularla;
-1.8.4. hüquq sahəsində elmlər doktoru elmi dərəcəsi olan şəxslərlə;[^1]
+1.8.4. hüquq sahəsində elmlər doktoru elmi dərəcəsi olan şəxslərlə; [^2]
 1.8.5. gömrük xidmətində istifadə olunan texnika və ya informasiya texnologiyaları sahəsi üzrə yüksək biliyə və təcrübəyə malik mütəxəssislərlə.
 2. Müsabiqə komissiyası
 2.1. Müsabiqənin keçirilməsi üçün müsabiqə komissiyası (bundan sonra - komissiya) yaradılır. Komissiyanın tərkibi Azərbaycan Respublikası Dövlət Gömrük Komitəsinin sədri tərəfindən təsdiq olunur.
@@ -41,6 +42,8 @@ QAYDASI
 3.2. Müsabiqənin müəyyən edilmiş qaydada keçirilməsini təmin etmək məqsədi ilə digər müvafiq dövlət qurumları cəlb oluna bilərlər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 dekabr 2021-ci il tarixli 1490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 dekabr 2021-ci il, № 276, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1355)
+2. 31 may 2023-cü il tarixli 2157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 may 2023-cü il, “Xalq” qəzeti, 1 iyun 2023-cü il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 661)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 dekabr 2021-ci il tarixli 1490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gömrük orqanlarına xidmətə qəbul ilə əlaqədar müsabiqənin keçirilməsi Qaydası”nın 1.8.4-cü yarımbəndinə “sahəsində” sözündən sonra “elmlər doktoru” sözləri əlavə edilmişdir.
+[^1]: 31 may 2023-cü il tarixli 2157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gömrük orqanlarına xidmətə qəbul ilə əlaqədar müsabiqənin keçirilməsi Qaydası”na yeni məzmunda 1.5-1-ci bənd əlavə edilmişdir.
+[^2]: 18 dekabr 2021-ci il tarixli 1490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gömrük orqanlarına xidmətə qəbul ilə əlaqədar müsabiqənin keçirilməsi Qaydası”nın 1.8.4-cü yarımbəndinə “sahəsində” sözündən sonra “elmlər doktoru” sözləri əlavə edilmişdir.
