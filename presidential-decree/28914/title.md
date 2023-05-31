@@ -12,8 +12,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların "Azərbaycan Respublikasının Ailə Məcəlləsində dəyişikliklər edilməsi haqqında" Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 3. Müəyyən edilsin ki:
 3.1. Azərbaycan Respublikası Ailə Məcəlləsinin 13.1-ci və 13.5-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
-3.2. həmin Məcəllənin 13.4-cü maddəsinin birinci və ikinci cümlələrində müvafiq icra hakimiyyəti orqanları dedikdə, Azərbaycan Respublikası Ədliyyə Nazirliyinin və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbələri, Azərbaycan Respublikası Xarici İşlər Nazirliyinin xaricdəki konsulluq idarələri, rayon tabeli şəhərlərdə, qəsəbələrdə və kəndlərdə rayon, şəhər, şəhər rayonu icra hakimiyyətlərinin nümayəndəlikləri nəzərdə tutulur.
+3.2. həmin Məcəllənin 13.4-cü maddəsinin birinci və ikinci cümlələrində müvafiq icra hakimiyyəti orqanları dedikdə, Azərbaycan Respublikası Ədliyyə Nazirliyinin və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinin rayon (şəhər) qeydiyyat şöbələri, Azərbaycan Respublikası Xarici İşlər Nazirliyinin xaricdəki konsulluq idarələri, rayon tabeli şəhərlərdə, qəsəbələrdə və kəndlərdə rayon, şəhər, şəhər rayonu icra hakimiyyətlərinin nümayəndəlikləri nəzərdə tutulur.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 15 dekabr 2014-cü il
 № 389
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 may 2023-cü il tarixli 2160 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 may 2023-cü il, “Azərbaycan” qəzeti, 1 iyun 2023-cü il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 664)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 may 2023-cü il tarixli 2160 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsi ləğv edilmişdir.
