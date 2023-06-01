@@ -305,7 +305,7 @@ Sıra №-si | Zərərli istehsalat amilləri
 2. | Kimyəvi amillər
 2.1. | anestezoloji qazlar
 2.2. | mərgümüş
-2.3. | asbest
+2.3. | asbest * (2.3-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
 2.4. | asfalt buğu
 2.5. | benomil
 2.6. | benzol
@@ -382,3 +382,6 @@ QAYDALARI
 2.2. 2 nömrəli Siyahı ilə müəyyən edilmiş zərərli istehsalat amillərinin səviyyəsi iş yerlərinin attestasiyasının nəticələrinə əsasən buraxıla bilən həddi keçdikdə və yaxud əmək prosesi amilləri hamilə və ya bir yaşına çatmamış uşağı olan qadınların sağlamlığına təhlükə yaratdıqda Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 6 mart tarixli 38 nömrəli Qərarı ilə təsdiq edilmiş “İş yerlərinin attestasiyasının keçirilməsi Qaydaları”nın 2.5-ci bəndi ilə müəyyən edilmiş “Əmək şəraiti üzrə iş yerinin attestasiya xəritəsi”ndə bu iş yerlərində hamilə və ya bir yaşına çatmamış uşağı olan qadınların əməyinin tətbiqinin qadağan edilməsi barədə attestasiya komissiyası tərəfindən müvafiq qeyd aparılır.
 2.3. Bu Qaydalar hamilə və ya bir yaşına çatmamış uşağı olan qadınların əmək hüquqlarının və bu hüquqların həyata keçirilməsini təmin edən qaydaların minimum səviyyəsini müəyyən edir və onların pisləşdirilməsinə yol verilmir.
 2.4. Kollektiv müqavilələrlə, kollektiv müqavilənin bağlanılmadığı hallarında isə əmək müqaviləsi ilə və ya işəgötürənlə həmkarlar ittifaqları arasında razılaşmalarla bu Qaydalar ilə müəyyən edilmiş təminatlardan daha yüksək təminatlar müəyyən edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 sentyabr 2026-cı il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166) (Bu Qərar 2027-ci il iyulun 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
