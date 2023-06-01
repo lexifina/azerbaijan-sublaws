@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət əmlakının özəlləşdirilməsinin sürətləndirilməsi və idarə edilməsinin səmərəliliyinin artırılması ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 19 iyul tarixli 1003 nömrəli Fərmanının 1.2-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İri dövlət şirkətlərinə dair vahid məlumat bazasının formalaşdırılması və ondan istifadə Qaydaları” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi Azərbaycan Respublikasının Maliyyə Nazirliyi və digər aidiyyəti olanlarla razılaşdırmaqla, “İri dövlət şirkətlərinə dair vahid məlumat bazası” informasiya sisteminin fasiləsiz, dayanıqlı və təhlükəsiz fəaliyyətini təmin etmək məqsədilə tələb olunan maliyyə vəsaiti ilə bağlı təkliflərini bir ay müddətində Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsin.
-3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi “İri dövlət şirkətlərinə dair vahid məlumat bazası” informasiya sisteminin “Elektron Hökumət” İnformasiya Sisteminə inteqrasiyası ilə bağlı zəruri tədbirlər görsün.
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi “İri dövlət şirkətlərinə dair vahid məlumat bazası” informasiya sisteminin “Elektron Hökumət” İnformasiya Sisteminə inteqrasiyası ilə bağlı zəruri tədbirlər görsün.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 4 sentyabr 2019-cu il
 № 381
@@ -18,8 +18,8 @@ QAYDALARI
 1.3.2. iri dövlət şirkətlərinə dair maliyyə, kadr uçotu və daşınmaz əmlak üzrə məlumatların vahid bazada birləşdirilməsini;
 1.3.3. iri dövlət şirkətlərinin maliyyə-təsərrüfat fəaliyyətinin müqayisəli təhlil edilməsini;
 1.3.4. informasiya sisteminin istifadəçiləri tərəfindən iri dövlət şirkətlərinə dair müvafiq məlumatların real vaxt rejimində əldə edilməsini.
-1.4. İnformasiya sisteminin operatoru Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsidir.
-1.5. İnformasiya sistemi üzrə xidmətlər Azərbaycan Respublikası Əmlak Məsələləri Dövlət Komitəsinin rəsmi internet səhifəsində dövlət xidmətləri bölməsi, eləcə də “Elektron hökumət” portalı vasitəsilə göstərilir.
+1.4. İnformasiya sisteminin operatoru Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətidir.[^2]
+1.5. İnformasiya sistemi üzrə xidmətlər Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin rəsmi internet səhifəsində dövlət xidmətləri bölməsi, eləcə də “Elektron hökumət” portalı vasitəsilə göstərilir.
 1.6. İnformasiya sistemi Azərbaycan Respublikasının mülkiyyətidir.
 1.7. İnformasiya sisteminin iştirakçıları (bundan sonra - iştirakçılar) aşağıdakılardır:
 1.7.1. bu Qaydaların 3-cü hissəsinə uyğun olaraq informasiya sisteminə öz informasiya sistemi və ehtiyatlarından müvafiq məlumatları ötürən dövlət qurumları;
@@ -61,3 +61,6 @@ QAYDALARI
 5.3. İştirakçılar tərəfindən bu Qaydaların 3.1.3-cü yarımbəndinə uyğun olaraq, daşınmaz əmlaka dair altsistemində göstərilən məlumatlar yarımillik olmaqla hesabat dövrü başa çatdıqdan sonra növbəti ayın 20-dən gec olmayaraq informasiya sisteminə daxil edilməlidir.
 5.4. İştirakçılar və istifadəçilər onların adından informasiya sistemində aparılan bütün əməliyyatlara görə qanuna müvafiq olaraq məsuliyyət daşıyırlar.
 5.5. İştirakçının və istifadəçinin, habelə onları təmsil edən səlahiyyətli şəxslərin məlumatlarında hər hansı dəyişiklik olduqda (iş yeri, əlaqə vasitələri barədə məlumatlar, vəzifə və funksiyası dəyişdikdə, əmək müqaviləsinə xitam verildikdə və s.) bu barədə operatora dərhal məlumat verilməlidir.
+
+[^1]: 31 may 2023-cü il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 31 may 2023-cü il tarixli 173 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İri dövlət şirkətlərinə dair vahid məlumat bazasının formalaşdırılması və ondan istifadə Qaydaları”nın 1.4-cü bənddə “Əmlak Məsələləri Dövlət Komitəsidir” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətidir” sözləri ilə, 1.5-ci bənddə “Əmlak Məsələləri Dövlət Komitəsinin” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
