@@ -125,7 +125,7 @@ autentifikasiya:
 dövlət qurumlarının virtual xüsusi şəbəkəyə (VPN) daxil olmasını təmin etmək üçün çoxfaktorlu identifikasiyanı təmin edən proqram dəsti tətbiq edilir. Dövlət qurumlarının istəyi ilə üçüncü tərəflərə qoşulacaq virtual xüsusi şəbəkə tunelləri operator tərəfindən idarə ediləcəkdir.
 4. “Hökumət buludu”nun platforması
 Virtualizasiya, yüklənmənin paylanmasının idarəedilməsi, paralel əməliyyatlılıq, məlumatların təkrarlanan mövcudluğu, çevik məlumat saxlama sistemi, yüksək şəbəkə ötürücülüyü imkanı, ümumi idarəetmə sistemi, resurs bölgüsünün optimallaşdırılması, xəta anında monitorinq və bildiriş sistemi “Hökumət buludu”nun fəaliyyətinə aid olan əsas elementlərə daxildir.
-Operator “Hökumət buludu”nun platforması üçün multivendor yanaşması tətbiq edəcəkdir. Operator mövcud Data Mərkəzində Avropada, ümumilikdə dünya üzrə həyata keçirilmiş “Hökumət buludu” layihələrində uğurla sınaqdan çıxmış “bulud” əməliyyat sistemini istifadə edir. Operator həmçinin başqa “bulud” əməliyyat sistemini keyfiyyət, alternativlik və ümumi səmərəlilik baxımından əlverişli hesab etdikdə, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə razılaşdıraraq bu əməliyyat sistemini test edəcək və istifadəsinə başlayacaqdır.
+Operator “Hökumət buludu”nun platforması üçün multivendor yanaşması tətbiq edəcəkdir. Operator mövcud Data Mərkəzində Avropada, ümumilikdə dünya üzrə həyata keçirilmiş “Hökumət buludu” layihələrində uğurla sınaqdan çıxmış “bulud” əməliyyat sistemini istifadə edir. Operator həmçinin başqa “bulud” əməliyyat sistemini keyfiyyət, alternativlik və ümumi səmərəlilik baxımından əlverişli hesab etdikdə, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə razılaşdıraraq bu əməliyyat sistemini test edəcək və istifadəsinə başlayacaqdır.[^3]
 “Hökumət buludu”nun platformasında olan xidmətlər bir-biri ilə sistemli əlaqədə olan bir neçə elementlərdən ibarətdir. Bura “Monitorinq xidməti”, “Orkestr xidməti”, “İdentifikasiya xidməti”, “Şəbəkə xidməti”, “Hesablama xidməti”, “Birin-birə surət faylının saxlanması” xidməti, “Obyekt faylının saxlanması” xidməti və “Telemetriya xidməti” daxildir:
 1) “Monitorinq xidməti”ndə veb əsaslı idarəetmə paneli vasitəsilə “bulud” xidmətlərinə nəzarət olunur, eləcə də sazlanma tədbirləri həyata keçirilir;
 2) “İdentifikasiya xidməti”ndə tanıma və avtorizasiya, istifadəçilərin və rolların idarə olunması üçün mərkəzləşdirilmiş imkanlar təqdim olunur;
@@ -156,7 +156,7 @@ Operator “Hökumət buludu”nun platforması üçün multivendor yanaşması 
 5. “Hökumət buludu”na keçidin təşkili
 Operator dövlət qurumlarının miqrasiya müddətlərinə və büdcə vəsaitlərinin planlaşdırılmasına uyğun “Hökumət buludu”na keçidini mərhələli qaydada “Hökumət buludu”nun arxitekturası və platforması nəzərə alınmaqla, Milli Data Mərkəzində həyata keçirəcəkdir. “Hökumət buludu”na əlavə server, prosessor, yaddaş, məlumat saxlama sistemi, enerji və digər tələbatlar mərkəzləşdirilmiş satınalma qaydasında ödəniləcəkdir.
 “Hökumət buludu”nun aktiv-ehtiyat fəaliyyətini, dövlət qurumlarının informasiya sistemlərinə olan ehtiyaclarını və proqram təminatlarının xüsusiyyətlərini nəzərə alaraq, “Hökumət buludu”na miqrasiyanın strategiyasında infrastruktur xidmət (IaaS) modeli birinci dərəcəli, platforma (PaaS) və tətbiqi proqram (SaaS) modellərində xidmətlər ikinci dərəcəlidir. İnformasiya sistemləri üçün miqrasiya mexanizmi sistemlərin xüsusiyyətlərinə görə seçilir.
-“Hökumət buludu”na keçidin təşkilinə koordinasiyanın təmin edilməsi məqsədilə operator tərəfindən 2019-cu il 5 sentyabr tarixində “Hökumət buludu”nun İcra qrupu yaradılmışdır. İcra prosesinə operatorun rəhbərliyində Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti (XRİTDX) və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi (VXSİDA) cəlb edilmişdir.
+“Hökumət buludu”na keçidin təşkilinə koordinasiyanın təmin edilməsi məqsədilə operator tərəfindən 2019-cu il 5 sentyabr tarixində “Hökumət buludu”nun İcra qrupu yaradılmışdır. İcra prosesinə operatorun rəhbərliyində Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti (XRİTDX) və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi (VXSİDA) cəlb edilmişdir.[^4]
 Hər bir dövlət qurumuna məxsus informasiya sistemlərinin miqrasiyası üçün həmin İcra qrupuna miqrasiya ediləcək dövlət qurumunun müvafiq biliklərə malik İT əməkdaşları (o cümlədən dövlət qurumuna İT xidməti təqdim edən şirkətin əməkdaşları), XRİTDX-nın və VXSİDA-nın nümayəndələri cəlb ediləcəkdir. İcra qrupu aşağıdakı layihə idarəetmə metodologiyasını tətbiq edəcəkdir:
 Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na keçidi mərhələli şəkildə mövcud Data Mərkəzinin imkanlarından istifadə ilə təşkil ediləcəkdir və “Hökumət buludu”nun test sahəsində, bu sahənin XRİTDX tərəfindən aparılacaq Keçid Planında qeyd edilmiş təhlükəsizlik tədbirlərinin yoxlamalarından müsbət rəyin alınmasından dərhal sonra həyata keçirilməyə başlayacaqdır.
 “Hökumət buludu”nun inkişafı (miqyaslanma) və miqrasiyanın yüksək səviyyəli planına əsasən “Hökumət buludu”nun test sahəsi 2020-ci ildə, aktiv mərkəz 2022-ci ildə, ehtiyat mərkəzi 2022-ci ildə, arxiv mərkəzi 2023-cü ildə tamamlanacaqdır. Qeyd edilən müddətlərdə operator test, aktiv, ehtiyat və arxiv mərkəzlərində yerləşmə üzrə “Hökumət buludu”nu layihələndirəcək, beləliklə “Hökumət buludu”nun arxitekturasını tam hazır vəziyyətə gətirəcəkdir. “Hökumət buludu”nun operatoru tərəfindən 2020-ci ildə test sahəsi üçün daşınabilən xarakterli və fövqəladə hallar zamanı məlumatların saxlanan konteynerlərindən ibarət ehtiyat mərkəzi istismara verilmişdir.
@@ -223,7 +223,7 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 2. | Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi | 04/2021-05/2021
 3. | Azərbaycan Standartlaşdırma İnstitutu | 04/2021-05/2021
 4. | Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi | 04/2021-05/2021
-5. | “Azərsığorta” Açıq Səhmdar Cəmiyyəti[^3] | 04/2021-05/2021
+5. | “Azərsığorta” Açıq Səhmdar Cəmiyyəti[^5] | 04/2021-05/2021
 6. | Azərbaycan Respublikasının Məcburi Köçkünlərin Sosial İnkişaf Fondu | 04/2021-05/2021
 7. | Аzərbаycаn Rеspublikаsının Аuditоrlаr Pаlаtаsı | 06/2021-07/2021
 8. | “Təmiz Şəhər” ASC | 06/2021-07/2021
@@ -241,12 +241,12 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 20. | Azərbaycan Respublikasının Gənclər və İdman Nazirliyi | 10/2021-11/2021
 21. | Azərbaycan Respublikasının Dövlət Turizm Agentliyi | 10/2021-11/2021
 22. | Sаlyаn Rаyоn İcrа Hаkimiyyəti | 12/2021-01/2022
-23. | Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi[^4] | 12/2021-01/2022
+23. | Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi[^6] | 12/2021-01/2022
 24. | Hаcıqаbul Rаyоn İcrа Hаkimiyyəti | 12/2021-01/2022
 25. | Azərbaycan Respublikasının Mədəniyyət Nazirliyi | 12/2021-01/2022
 26. | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi | 12/2021-01/2022
 27. | Şəmkir Rаyоn İcrа Hаkimiyyəti | 02/2022-03/2022
-28. | Azərbaycan Respublikasının Minatəmizləmə Agentliyi[^5] | 02/2022-03/2022
+28. | Azərbaycan Respublikasının Minatəmizləmə Agentliyi[^7] | 02/2022-03/2022
 29. | “Ərzaq Məhsullarının Tədarükü və Təchizatı” ASC | 02/2022-03/2022
 30. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti | 02/2022-03/2022
 31. | Sumqayıt Şəhər İcra Hakimiyyəti | 02/2022-03/2022
@@ -274,11 +274,11 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 53. | Tərtər Rаyоn İcrа Hаkimiyyəti | 12/2022-01/2023
 54. | “Azərbaycan Hava Yolları” QSC | 12/2022-01/2023
 55. | “Аzərbаycаn Tеlеviziyа və Rаdiо Vеrilişləri” QSC | 02/2023-03/2023
-56. | Azərbaycan Respublikasının Elm və Təhsil Nazirliyi[^6] | 02/2023-03/2023
+56. | Azərbaycan Respublikasının Elm və Təhsil Nazirliyi[^8] | 02/2023-03/2023
 57. | Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti | 02/2023-03/2023
 58. | Bakı Şəhər İcra Hakimiyyəti | 02/2023-03/2023
 59. | Azərbaycan Respublikasının Ədliyyə Nazirliyi | 04/2023-05/2023
-60. | Azərbaycan Respublikasının Medianın İnkişafı Agentliyi[^7] | 04/2023-05/2023
+60. | Azərbaycan Respublikasının Medianın İnkişafı Agentliyi[^9] | 04/2023-05/2023
 61. | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi | 04/2023-05/2023
 62. | “Bakı Metropoliteni” QSC | 04/2023-05/2023
 63. | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi | 06/2023-07/2023
@@ -292,14 +292,14 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 71. | Bərdə Rаyоn İcrа Hаkimiyyəti | 08/2023-09/2023
 72. | Azərbaycan Akkreditasiya Mərkəzi | 08/2023-09/2023
 73. | Patent və Əmtəə Nişanlarının Ekspertizası Mərkəzi | 10/2023-11/2023
-74. | Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi[^8] | 10/2023-11/2023
-75. | “Azərbaycan Elm Fondu” publik hüquqi şəxs[^9] | 10/2023-11/2023
+74. | Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi[^10] | 10/2023-11/2023
+75. | “Azərbaycan Elm Fondu” publik hüquqi şəxs[^11] | 10/2023-11/2023
 76. | “Azərbaycan Dəmir Yolları” QSC | 10/2023-11/2023
 77. | Azərbaycan Respublikasının Prezidenti yanında Dövlət İdarəçilik Akademiyası | 10/2023-11/2023
 78. | Bakı Dövlət Universiteti | 12/2023-01/2024
 79. | Azərbaycan Dövlət İqtisad Universiteti | 12/2023-01/2024
 80. | Azərbaycan Dillər Universiteti | 12/2023-01/2024
-81. | “Aqroservis” ASC[^10] | 12/2023-01/2024
+81. | “Aqroservis” ASC[^12] | 12/2023-01/2024
 82. | “Azəristiliktəchizat” ASC | 02/2024-03/2024
 83. | Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondu | 02/2024-03/2024
 84. | “Azərişıq” ASC | 02/2024-03/2024
@@ -307,10 +307,10 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 86. | “Аzərbаycаn Bеynəlхаlq Bаnkı” ASC | 04/2024-05/2024
 87. | “Аzər-Türk Bаnk” ASC | 04/2024-05/2024
 88. | “Аqrаrkrеdit” QSC | 06/2024-07/2024
-89. | Qarabağ Dirçəliş Fondu[^11]
-90. | Şuşa Şəhəri Dövlət Qoruğu İdarəsi[^12]
-91. | Azərbaycan Respublikasının Baş Prokurorluğu[^13]
-92. | Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^14]
+89. | Qarabağ Dirçəliş Fondu[^13]
+90. | Şuşa Şəhəri Dövlət Qoruğu İdarəsi[^14]
+91. | Azərbaycan Respublikasının Baş Prokurorluğu[^15]
+92. | Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^16]
 93. | Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti
 Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və aparılması üçün informasiya sistemlərinin və ehtiyatlarının həcmini və zaman planlamalarını hər növbəti təqvim ili üçün operatorla birgə hazırlayacaqdır və bunun əsasında tələb olunan vəsait barədə operatordan alınmış təklifləri hər növbəti ilin dövlət büdcəsində nəzərə alınması üçün hökumətə təqdim edəcəkdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
@@ -324,20 +324,23 @@ Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və ap
 8. 15 noyabr 2022-ci il tarixli 414 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 noyabr 2022-ci il, “Xalq” qəzeti, 19 noyabr 2022-ci il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1351)
 9. 20 dekabr 2022-ci il tarixli 446 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 dekabr 2022-ci il, “Xalq” qəzeti, 23 dekabr 2022-ci il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1550)
 10. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
-11. 7 mart 2023-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 9 mart 2023-cü il, “Xalq” qəzeti, 11 mart 2023-cü il, № 54)
+11. 7 mart 2023-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 9 mart 2023-cü il, “Xalq” qəzeti, 11 mart 2023-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 420)
+12. 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 01 iyun 2023-cü il, “Xalq” qəzeti, 03 iyun 2023-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 741)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^2]: 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 3-cü hissəsinin birinci abzasında (hər iki halda) və 6-cı hissəsinin “Dövlət qurumunun adı” sütununun 1-ci və 63-cü sətrlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^3]: 20 dekabr 2022-ci il tarixli 446 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin beşinci sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti” sözləri “Azərsığorta” Açıq Səhmdar Cəmiyyəti” sözləri ilə əvəz edilmişdir.
-[^4]: 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 23-cü sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında QeyriHökumət Təşkilatlarına Dövlət Dəstəyi Şurası” sözləri “Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi” sözləri ilə əvəz edilmişdir.
-[^5]: 26 aprel 2021-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 28-ci sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik” sözləri “Azərbaycan Respublikasının Minatəmizləmə Agentliyi” sözləri ilə əvəz edilmişdir.
-[^6]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 56-cı sətrində “Təhsil” sözü “Elm və Təhsil” sözləri ilə edilmişdir.
-[^7]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 60-cı sətrində “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondu” sözləri “Azərbaycan Respublikasının Medianın İnkişafı Agentliyi” sözləri ilə əvəz edilmişdir.
-[^8]: 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 74-cü sətrinin “Dövlət qurumunun adı” sütununda “Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi” sözləri “Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
-[^9]: 7 mart 2023-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 75-ci sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondu” sözləri “Azərbaycan Elm Fondu” publik hüquqi şəxs” sözləri ilə əvəz edilmişdir.
-[^10]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 81-ci sətrinin “Dövlət qurumunun adı” sütununda “Aqrolizinq” sözü “Aqroservis” sözü ilə əvəz edilmişdir.
-[^11]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 89-cu sətir əlavə edilmişdir.
-[^12]: 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 90-cı sətir əlavə edilmişdir.
-[^13]: 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”na yeni məzmunda 91-ci sətir əlavə edilmişdir.
-[^14]: 15 noyabr 2022-ci il tarixli 414 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 92-ci və 93-cü sətirlər əlavə edilmişdir.
+[^3]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 4-cü hissənin ikinci abzasının üçüncü cümləsindən “və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri çıxarılmışdır.
+[^4]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 5-ci hissənin üçüncü abzasının ikinci cümləsindən “(VXSİDA)” akronimi, dördüncü abzasının birinci cümləsindən “və VXSİDA-nın” sözləri və on birinci abzasından “, VXSİDA” akronimi çıxarılmışdır.
+[^5]: 20 dekabr 2022-ci il tarixli 446 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin beşinci sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti” sözləri “Azərsığorta” Açıq Səhmdar Cəmiyyəti” sözləri ilə əvəz edilmişdir.
+[^6]: 13 sentyabr 2021-ci il tarixli 264 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 23-cü sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında QeyriHökumət Təşkilatlarına Dövlət Dəstəyi Şurası” sözləri “Azərbaycan Respublikasının Qeyri-Hökumət Təşkilatlarına Dövlət Dəstəyi Agentliyi” sözləri ilə əvəz edilmişdir.
+[^7]: 26 aprel 2021-ci il tarixli 113 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 28-ci sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikası Ərazilərinin Minalardan Təmizlənməsi üzrə Milli Agentlik” sözləri “Azərbaycan Respublikasının Minatəmizləmə Agentliyi” sözləri ilə əvəz edilmişdir.
+[^8]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 56-cı sətrində “Təhsil” sözü “Elm və Təhsil” sözləri ilə edilmişdir.
+[^9]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 60-cı sətrində “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında Kütləvi İnformasiya Vasitələrinin İnkişafına Dövlət Dəstəyi Fondu” sözləri “Azərbaycan Respublikasının Medianın İnkişafı Agentliyi” sözləri ilə əvəz edilmişdir.
+[^10]: 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 74-cü sətrinin “Dövlət qurumunun adı” sütununda “Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi” sözləri “Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^11]: 7 mart 2023-cü il tarixli 70 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 75-ci sətrinin “Dövlət qurumunun adı” sütununda “Azərbaycan Respublikasının Prezidenti yanında Elmin İnkişafı Fondu” sözləri “Azərbaycan Elm Fondu” publik hüquqi şəxs” sözləri ilə əvəz edilmişdir.
+[^12]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinin 81-ci sətrinin “Dövlət qurumunun adı” sütununda “Aqrolizinq” sözü “Aqroservis” sözü ilə əvəz edilmişdir.
+[^13]: 27 aprel 2021-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 89-cu sətir əlavə edilmişdir.
+[^14]: 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 90-cı sətir əlavə edilmişdir.
+[^15]: 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”na yeni məzmunda 91-ci sətir əlavə edilmişdir.
+[^16]: 15 noyabr 2022-ci il tarixli 414 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 92-ci və 93-cü sətirlər əlavə edilmişdir.

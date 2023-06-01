@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Aqrar sığorta haqqında” Azərbaycan Respublikasının 2019-cu il 27 iyun tarixli 1617-VQ nömrəli Qanununun tətbiqi və Aqrar Sığorta Fondunun yaradılması barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 19 avqust tarixli 809 nömrəli Fərmanının 2.3.4-cü və 2.3.5-ci yarımbəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Aqrar sığorta” informasiya sisteminin Əsasnaməsi” təsdiq edilsin (1 nömrəli əlavə).
 2. “Aqrar sığorta” informasiya sisteminə inteqrasiya ediləcək informasiya sistemlərinin və onlardan əldə olunması nəzərdə tutulan məlumatların Siyahısı” təsdiq edilsin (2 nömrəli əlavə).
-3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq, “Aqrar sığorta” informasiya sisteminin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin.
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq, “Aqrar sığorta” informasiya sisteminin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 6 iyul 2020-ci il
@@ -91,8 +91,8 @@ Bakı şəhəri, 6 iyul 2020-ci il
 6.1.6. tələb edilən sənədlər barədə məlumat dövlət informasiya ehtiyatında və sistemində olduqda, həmin məlumatın ilkin mənbədən əldə edilməsi üçün operatorla birlikdə tədbirlər görür;
 6.1.7. ASİS-in dayanıqlı və fasiləsiz fəaliyyətinin təmin edilməsinə nəzarət edir;
 6.1.8. ASİS-dən istifadə və onun funksiyaları ilə bağlı maarifləndirmə və məlumatlandırma işləri aparır;
-6.1.9. öz fəaliyyətinə nəzarət məqsədilə ASİS-ə giriş üçün Himayəçilik Şurasının üzvləri olan qurumlara, habelə ASİS-in təşkili və fəaliyyəti üzrə qiymətləndirmələrin aparılması məqsədilə Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə zəruri şərait yaradır;
-6.1.10. ASİS-in formalaşdırılması, aparılması, inteqrasiyası və ya arxivləşdirilməsi ilə bağlı rəsmi sənədləri və texniki məlumatları Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə təqdim edir;
+6.1.9. öz fəaliyyətinə nəzarət məqsədilə ASİS-ə giriş üçün Himayəçilik Şurasının üzvləri olan qurumlara, habelə ASİS-in təşkili və fəaliyyəti üzrə qiymətləndirmələrin aparılması məqsədilə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə zəruri şərait yaradır;
+6.1.10. ASİS-in formalaşdırılması, aparılması, inteqrasiyası və ya arxivləşdirilməsi ilə bağlı rəsmi sənədləri və texniki məlumatları Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə təqdim edir;[^2]
 6.1.11. ASİS-də dəyişikliklər təkmilləşdirmələr aparılması üçün operatora təkliflər verir və onların həyata keçirilməsinə nəzarət edir;
 6.1.12. aqrar sığortaya dair qanunvericiliklə müəyyən edilmiş digər funksiyaları həyata keçirir.
 7. Operatorun funksiyaları
@@ -198,3 +198,9 @@ SİYAHISI
 2.10.5. nasos stansiyaları haqqında məlumatlar;
 2.10.6. subartezian quyuları haqqında məlumatlar;
 2.10.7. şoranlaşma və şorakətləşmə vəziyyəti haqqında məlumatlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 01 iyun 2023-cü il, “Xalq” qəzeti, 03 iyun 2023-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 741)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin 6.1.9-cu və 6.1.10-cu yarımbəndlərində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
