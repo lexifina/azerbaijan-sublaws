@@ -8,9 +8,11 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.3. 2.4-cü, 2.5-ci və 2.6-cı bəndlərdə ismin müvafiq hallarında “Müşahidə Şurası” sözləri “Himayəçilik Şurası” sözləri ilə əvəz edilsin;
 2.4. 2.6-cı bənddən sonra aşağıdakı məzmunda “Qeyd” hissəsi əlavə edilsin:
 “Qeyd. Bu Qaydada dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 11 oktyabr tarixli 422 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 10, maddə 1887) ilə təsdiq edilmiş “Nəzarət zərfi dövlətə məxsus banklar tərəfindən öz vəsaitləri hesabına ipoteka kreditlərinin verilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 11 oktyabr tarixli 422 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 10, maddə 1887) ilə təsdiq edilmiş “Nəzarət zərfi dövlətə məxsus banklar tərəfindən öz vəsaitləri hesabına ipoteka kreditlərinin verilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin: [^1]
 3.1. 1.1-ci, 1.2-ci, 2.1-ci və 2.3-cü bəndlərdə “Azərbaycan İpoteka Fondu” Açıq Səhmdar Cəmiyyətinin” sözləri “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun” sözləri ilə əvəz edilsin;
 3.2. 2.2-ci bənddə “Azərbaycan İpoteka Fondu” Açıq Səhmdar Cəmiyyətinin Müşahidə Şurasının” sözləri “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun Himayəçilik Şurasının” sözləri ilə əvəz edilsin.
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 8 may 2018-ci il
 № 209
+
+[^1]: 1 iyun 2023-cü il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü ləğv edilmişdir.
