@@ -4,8 +4,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1. “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Aparatının işçilərinin aylıq vəzifə maaşları” təsdiq edilsin (1 nömrəli əlavə)*.
 2. “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin strukturuna daxil olan qurumların (yerli bölmələr istisna olmaqla) işçilərinin aylıq vəzifə maaşları” təsdiq edilsin (2 nömrəli əlavə)*.
 3. “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin strukturuna daxil olan yerli bölmələrin işçilərinin aylıq vəzifə maaşları” təsdiq edilsin (3 nömrəli əlavə)*.
-4. “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Tədris Mərkəzinin işçilərinin aylıq vəzifə maaşları” təsdiq edilsin (4 nömrəli əlavə)*.
-5. “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Aparatı, strukturuna daxil olan qurumlar və strukturuna daxil olmayan tabeliyindəki qurumlar üzrə xidmət heyətinin aylıq vəzifə maaşları” təsdiq edilsin (5 nömrəli əlavə)*.
+4. “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Tədris Mərkəzinin işçilərinin aylıq vəzifə maaşları” təsdiq edilsin (4 nömrəli əlavə)*. [^1]
+5. “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Aparatı, strukturuna daxil olan qurumlar və strukturuna daxil olmayan tabeliyindəki qurumlar üzrə xidmət heyətinin aylıq vəzifə maaşları” təsdiq edilsin (5 nömrəli əlavə)*. [^2]
 6. Azərbaycan Respublikasının Maliyyə Nazirliyi vergi orqanları işçilərinin vəzifə maaşları ilə bağlı tələb olunan xərclərin maliyyələşdirilməsi üçün müvafiq tədbirlər görsün.
 7. “Azərbaycan Respublikasının vergi orqanları işçilərinin aylıq vəzifə maaşlarının təsdiq edilməsi və “Azərbaycan Respublikasının vergi orqanları işçilərinin aylıq vəzifə maaşları və “Azərbaycan Respublikasının vergi orqanları işçilərinin aylıq vəzifə maaşları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 4 fevral tarixli 32 nömrəli qərarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 30 mart tarixli 124 nömrəli Qərarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 26 sentyabr tarixli 421 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 9, maddə 1575) 1-3-cü hissələri ləğv edilsin.
 8. Bu Qərar 2021-ci il oktyabrın 1-dən tətbiq edilir.
@@ -14,3 +14,6 @@ Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 28 oktyabr 2021-ci il
 № 319
 *Əlavə dərc olunmur.
+
+[^1]: 2 iyun 2023-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 nömrəli əlavə - “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Tədris Mərkəzinin işçilərinin aylıq vəzifə maaşları”nın 9-cu sətri ləğv edilmişdir.
+[^2]: 2 iyun 2023-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5 nömrəli əlavə - “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Aparatı, strukturuna daxil olan qurumlar və strukturuna daxil olmayan tabeliyindəki qurumlar üzrə xidmət heyətinin aylıq vəzifə maaşları” yeni redaksiyada təsdiq edilmişdir (əlavə olunur, dərc edilmir).
