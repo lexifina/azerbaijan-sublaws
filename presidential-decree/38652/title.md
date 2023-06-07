@@ -6,7 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun 7.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanları ilə və onların tabeliyində olan baytarlıq (baytarlıq-sanitariya) fəaliyyətini həyata keçirən təşkilatlarla bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.4. həmin Qanunun 13.2-ci maddəsinə uyğun olaraq, Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin baytarlıq nəzarəti sahəsində icrası məcburi olan qərarlarının formasını, onların tərtib edilməsi və verilməsi qaydasını bir ay müddətində müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.5. həmin Qanunun 26.2-ci maddəsinə uyğun olaraq, dövlət baytarlıq nəzarətində olan məhsulların istehsal, tədarük (kəsim), emal, saxlanma və satış obyektlərinin, bazarların və digər baytarlıq nəzarəti obyektlərinin qeydiyyatı qaydasını bir ay müddətində müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
+1.5. həmin Qanunun 26.2-ci maddəsinə uyğun olaraq, dövlət baytarlıq nəzarətində olan məhsulların istehsal, tədarük (kəsim), emal, saxlanma və satış obyektlərinin, bazarların və digər baytarlıq nəzarəti obyektlərinin qeydiyyatı qaydasını bir ay müddətində müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;[^1]
 1.6. həmin Qanunun 39.2.4-cü maddəsinə uyğun olaraq, xüsusi təhlükəli heyvan xəstəliklərinin siyahısını iki ay müddətində müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.7. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının “Baytarlıq haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.8. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -27,4 +27,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 aprel 2018-ci il
-№1921
+№ 1921
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 iyun 2023-cü il tarixli 2173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 iyun 2023-cü il, “Xalq” qəzeti, 8 iyun 2023-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 778)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 iyun 2023-cü il tarixli 2173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.5-ci bənd ləğv edilmişdir.
