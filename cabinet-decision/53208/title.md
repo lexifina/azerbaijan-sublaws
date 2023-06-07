@@ -16,6 +16,7 @@ SİYAHISI
 3.1. idman sahəsi üzrə:
 3.1.1. olimpiya komplekslərinin, idman qurğularının rəhbərləri və onların müavinləri;
 3.1.2. idman məktəblərinin rəhbərləri;
+3.1.3. idman sahəsində seleksiya üzrə baş mütəxəssis; [^1]
 3.2. qida təhlükəsizliyi sahəsi üzrə:
 3.2.1. mühəndis-texnoloq;
 3.2.2. sanitar həkim, həkim-epidemioloq, həkim-bakterioloq, həkim-gigiyenist;
@@ -61,3 +62,8 @@ SİYAHISI
 3.8.8. elmi müəssisədə (təşkilatda) fizik-tədqiqatçı;
 3.8.9. elmi müəssisədə (təşkilatda) kimyaçı-tədqiqatçı.
 Qeyd. “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 28.12-ci maddəsinin üçüncü hissəsinin və 29.3-cü maddəsinin birinci hissəsinin üçüncü cümləsinin tələbləri bu Siyahıda nəzərdə tutulan vəzifələrdə aidiyyəti sahə üzrə üst-üstə 10 il stajı olan şəxslərə şamil edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 iyun 2023-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 iyun 2023-cü il, “Xalq” qəzeti, 9 iyun 2023-cü il, № 121, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 849)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 iyun 2023-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati vəzifə üzrə dövlət qulluğuna qəbul olunarkən şəxslərə müsabiqənin yalnız müsahibə mərhələsində və ya ümumi müsahibədə iştirak etmək hüququ verən dövlət orqanlarında (qurumlarında) vəzifələrin Siyahısı”na yeni məzmunda 3.1.3-cü yarımbənd əlavə edilmişdir.
