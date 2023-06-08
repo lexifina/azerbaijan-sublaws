@@ -104,7 +104,7 @@ Bu zaman mühafizə olunan ərazilərdə ayrı-ayrı subasma mənbələrinin və
 - yeraltı qurğulara sızma səbəbiylə mühəndislik kommunikasiya avadanlığı qurğusunun istismarının etibarlılığını;
 - suffoziya və eroziyanın təzahürünü;
 - ərazinin sanitar-gigiyenik vəziyyətini;
-- zirzəmi və yeraltı anbar yerlərində ərzaq və qeyri-ərzaq məhsulların saxlanma şəraitini.
+- zirzəmi və yeraltı anbar yerlərində qida və qeyri-qida məhsulların saxlanma şəraitini.[^1]
 4.15. Kənd təsərrüfatı təyinatlı torpaqlarında və təbii landşaftda qrunt sularının qalxması nəticəsində subasmanın aşağıdakı təsirləri nəzərə alınmalıdır:
 - torpaqların duzluluq qaydasının dəyişməsini;
 - ərazilərin bataqlaşması üçün yaranan şərtləri;
@@ -290,7 +290,7 @@ Su hövzələrinin və su axınlarının mühafizə zonalarında yerli xammal is
 - ərazinin funksional zonalaşdırılmasına dair tövsiyələrin tərtib edilməsi.
 7.3. Mühəndis tədqiqatlarının nəticələri daşqın və subasma ilə müşahidə edilən təhlükəli geoloji prosesləri: torpaq sürüşmələri, sahillərin yuyulması, karst, lyos süxurlarının çökməsi, suffoziya və s. əks etdirməlidir.
 Mühəndis tədqiqat materiallarına səthi və yeraltı su rejiminin və ekzogen geoloji proseslərin çoxillik müşahidələrinin nəticələri, habelə proqnozlaşdırılan hidroloji və hidrogeoloji hesablamalar əlavə edilməlidir. Tədqiq olunan hidroloji xüsusiyyətlərin hesablanmış dəyərinin nisbi orta xətası illik və mövsümi axınlar üçün 10%-dən çox olmadığı halda müşahidə dövrünün müddəti kafi hesab olunur.
-7.4. Hesablanmış hidroloji xüsusiyyətlərin təyin edilməsi hidrometeoroloji müşahidələrə (yerli sakinlərin sorğu məlumatları daxil olmaqla, rəsmi sənədlərdə dərc edilən, tədqiqat, layihə və digər təşkilatların arxivlərində mühafizə edilən sənədlər) əsaslanmalıdır.[^1]
+7.4. Hesablanmış hidroloji xüsusiyyətlərin təyin edilməsi hidrometeoroloji müşahidələrə (yerli sakinlərin sorğu məlumatları daxil olmaqla, rəsmi sənədlərdə dərc edilən, tədqiqat, layihə və digər təşkilatların arxivlərində mühafizə edilən sənədlər) əsaslanmalıdır.[^2]
 Layihələndirmə üzrə hidrometeoroloji müşahidələrə dair məlumat olmadıqda hidrometeoroloji tədqiqatlar aparılmalıdır.
 Bundan əlavə, müntəzəm müşahidələrə başlamazdan əvvəlki dövrə aid arxiv, ədəbi və digər materiallardan götürülmüş və hidroloji xüsusiyyətləri əks etdirən müşahidə məlumatlarından istifadə edilməlidir.
 7.5. Layihələndirmə mərhələsi nəzərə alınmaqla qrafik sənədlərin miqyası cədvəl 2 üzrə qəbul edilir.
@@ -622,7 +622,7 @@ CSt3s5 (ВСт3сп5), 10Mn2 (10Г2), 09Mn2Si (09Г2С) – poladın markaları;
 4.2. Binadaxili, bitişik və dam qazanxanalarının istilik gücü, istilik təchizatı üçün nəzərdə tutulduğu binanın istilik tələbatından artıq olmamalıdır.
 Müvafiq texniki-iqtisadi əsaslandırmaya uyğun olaraq əgər əlavə istilik yükü əsas binanın istilik yükünün 100 %-indən çox olmazsa binadaxili, bitişik, və ya dam avtonom qazanxanadan bəzi hallarda bir neçə binanın istilik təchizatı üçün istifadəsinə yol verilir. Ancaq bu halda qazanxanaların ümumi istilik gücü bu Qaydaların 4.3-4.5-ci bəndlərində göstərilən qiymətdən artıq olmamalıdır.
 4.3. Sənaye müəssisələrinin istehsalat binaları üçün binadaxili, bitişik və dam qazanxanalarının layihələndirilməsinə yol verilir. Bu binalara bitişik yerləşdirilən qazanların ümumi istilik gücü, hər bir qazanın vahid məhsuldarlığı və istilikdaşıyıcının parametrləri normalaşdırılmır. Bu halda qazanxanalar binanın divarına bitişik elə yerləşdirilməlidir ki, qazanxananın divarından üfüqi istiqamətdə ən yaxın boşluğa qədər məsafə 2 m-dən, qazanxananın dam örtüyündən şaquli istiqamətdə ən yaxın boşluğa qədər məsafə isə 8 m-dən az olmasın.
-Sənaye müəssisələrinin istehsalat binalarının daxilində yerləşdirilmiş qazanxanalar üçün buxarın təzyiqi 0,07 MPa[^2]-ya (0,7 bar) qədər və suyun temperaturu 115 °С-yə qədər olan qazanların istilik gücü normalaşdırılmır. Buxarın təzyiqi 0,07 MPa-dan (0,7 bar) çox, suyun temperaturu isə 115 °С-dən yuxarı olan qazanların istilik gücü “Buxar və suqızdırıcı qazanların qurulması və təhlükəsiz istismarı qaydaları” ilə təyin edilmiş göstəricidən artıq olmamalıdır.
+Sənaye müəssisələrinin istehsalat binalarının daxilində yerləşdirilmiş qazanxanalar üçün buxarın təzyiqi 0,07 MPa[^3]-ya (0,7 bar) qədər və suyun temperaturu 115 °С-yə qədər olan qazanların istilik gücü normalaşdırılmır. Buxarın təzyiqi 0,07 MPa-dan (0,7 bar) çox, suyun temperaturu isə 115 °С-dən yuxarı olan qazanların istilik gücü “Buxar və suqızdırıcı qazanların qurulması və təhlükəsiz istismarı qaydaları” ilə təyin edilmiş göstəricidən artıq olmamalıdır.
 Sənaye müəssisələrinin istehsalat binalarında dam qazanxanaları üçün buxarın təzyiqi 0,07 MPa-ya (0,7 bar) qədər, suyun temperaturu isə 115°С-yə qədər olan qazanların layihələndirilməsinə yol verilir. Bu halda qazanxananın istilik gücü, nəzərdə tutulan binanın istilik təchizatı tələbatından artıq olmamaqla 5 MVt-dan çox olmamalıdır.
 A və B kateqoriyalı partlayış-yanğın və yanğın təhlükəli istehsalat sahələri və anbarların üstündə və altında, binadaxili və dam qazanxanalarının yerləşdirilməsinə yol verilmir.
 4.4. Çoxmənzilli yaşayış binalarının daxilində qazanxanaların yerləşdirilməsinə yol verilmir.
@@ -1150,7 +1150,9 @@ MÜNDƏRİCAT
 Əlavə 1........................................................................................................................ | 32
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 fevral 2023-cü il tarixli 3-35/3-2-2/2023 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202302230322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 mart 2023-cü il)
+2. 24 may 2023-cü il tarixli 3-35/3-2-4/2023 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305245324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 23 fevral 2023-cü il tarixli 3-35/3-2-2/2023 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202302230322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 mart 2023-cü il) ilə “Ərazilərin subasmadan və daşqından mühəndis mühafizəsi. Layihələndirmə normaları”nın 7.4-cü bəndinin birinci abzasında “saxlanılan” sözü “mühafizə edilən” sözləri ilə əvəz edilmişdir.
-[^2]: Bu Qaydalarda təzyiqin izafi qiyməti göstərilir
+[^1]: 24 may 2023-cü il tarixli 3-35/3-2-4/2023 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305245324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2023-cü il) ilə “Ərazilərin subasmadan və daşqından mühəndis mühafizəsi. Layihələndirmə normaları”nın 4.14-cü bəndin səkkizinci abzasında “ərzaq və qeyri-ərzaq” sözləri “qida və qeyri-qida” sözləri ilə əvəz edilmişdir.
+[^2]: 23 fevral 2023-cü il tarixli 3-35/3-2-2/2023 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202302230322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 mart 2023-cü il) ilə “Ərazilərin subasmadan və daşqından mühəndis mühafizəsi. Layihələndirmə normaları”nın 7.4-cü bəndinin birinci abzasında “saxlanılan” sözü “mühafizə edilən” sözləri ilə əvəz edilmişdir.
+[^3]: Bu Qaydalarda təzyiqin izafi qiyməti göstərilir

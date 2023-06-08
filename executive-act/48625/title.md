@@ -383,7 +383,7 @@ Ventilyasiya aşağıdakı üsullarla aparıla bilər:
 9.6. Mənzillərin birbaşa və ya küncdən havalandırılması təmin edilməlidir. Mənzillərin AzDTN 2.12-2-nin tələblərinə uyğun olaraq aerasiya şaxtaları vasitəsilə şaquli havalandırılmasına yol verilir. Yaşayış otaqlarında və mətbəxdə hava axını tənzimlənən pəncərə layları, framuqalar (pəncərə və ya qapıların üst hissələri), nəfəsliklər və digər qurğularla, o cümlədən açılması idarə olunan, ayrıca (avtonom) divar hava qapaqları (klapanları) vasitəsi ilə təmin olunur.
 9.7. Mətbəxlərdən, sanitar qovşaqlarından və layihə həllərində nəzərdə tutulduğu hallarda mənzilin digər otaqlarından hava kənarlaşdırılmaqla təmizlənməlidir və bu məqsədlə sorma kanallarında və hava kəmərlərində tənzimlənən ventilyasiya şəbəkələrinin (barmaqlıqlarının) və qapaqların qurulması nəzərdə tutulmalıdır.
 Zərərli maddələr və ya xoşagəlməz iylər ayrılan sahələrdən hava birbaşa xaricə çıxarılmalı və binanın digər otaqlarına (o cümlədən ventilyasiya kanalı vasitəsi ilə) keçməməlidir.
-Mətbəxlər, sanitar qovşaqları və ərzaq saxlanılan köməkçi otaqların ventilyasiya kanallarının binadaxili avtomobil duracaqları və qaz avadanlığı yerləşən sahələrin ventilyasiya kanalları ilə birləşdirilməsi yolverilməzdir.
+Mətbəxlər, sanitar qovşaqları və qida saxlanılan köməkçi otaqların ventilyasiya kanallarının binadaxili avtomobil duracaqları və qaz avadanlığı yerləşən sahələrin ventilyasiya kanalları ilə birləşdirilməsi yolverilməzdir.[^1]
 9.8. Normaların 4.14-cü bəndində göstərilənlər istisna olmaqla binanın hüdudlarında yerləşən ictimai təyinatlı obyektlərin ventilyasiyası ayrıca (avtonom) olmalıdır.
 9.9. İsidilən çardağı olan binalarda çardağın havasının təmizlənməsi binanın hər seksiyası üçün, hündürlüyü axırıncı mərtəbənin dam örtüyündən ən azı 4,5 m hündürlükdə olan bir sorucu şaxta vasitəsi ilə nəzərdə tutulmalıdır.
 9.10. Havasorma ventilyasiyası olmayan zirzəmilərin, yeraltı texniki sahələrin və isidilməyən çardağın xarici divarlarında, ümumi sahəsi zirzəmilərin və ya yeraltı texniki sahənin 1/400-dən az olmayan, xarici divarların perimetri boyunca açılmış havaçəkən dəliklər nəzərdə tutulmalıdır. Bir havaçəkənin sahəsi ən azı 0,05 m² olmalıdır.
@@ -475,3 +475,8 @@ MÜNDƏRİCAT
 10. Enerji səmərəliliyinin (enerji effektivliyinin) təmin edilməsi tədbirləri..................................... | 24
 11. Uzunömürlülük və təmirəyararlılıq.......................................................................................... | 25
 Əlavə 1......................................................................................................................................... | 27
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 may 2023-cü il tarixli 3-35/3-2-4/2023 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305245324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 may 2023-cü il tarixli 3-35/3-2-4/2023 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305245324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2023-cü il) ilə “Yaşayış binaları. Layihələndirmə normaları”nın 9.7-ci bəndinin üçüncü abzasında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
