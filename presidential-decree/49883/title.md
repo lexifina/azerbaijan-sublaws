@@ -76,9 +76,12 @@ Sıra №-si | Kod | Xarici iqtisadi fəaliyyətin mal nomenklaturası üzrə xa
 58 | 7204 49 900 0 | Qara metalların tullantıları və qırıntıları, təkrar əritmə üçün qara metalların külçələri (şixta külçələri), digərləri
 59 | 8545 11 008 0 | Sobalarda istifadə olunan elektrodlar, digərləri
 60 | 8545 19 000 1 | Elektroliz qurğuları üçün elektrodlar
+61[^3] | 8523 52 900 0 | Xaricdə çap olunmuş pasport və yeni nəsil şəxsiyyət vəsiqəsi blankları
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 fevral 2023-cü il tarixli 2044 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2023-cü il, “Azərbaycan” qəzeti, 28 fevral 2023-cü il, № 45, “Xalq” qəzeti, 1 mart 2023-cü il, № 46, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 252)
+2. 8 iyun 2023-cü il tarixli 2177 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 iyun 2023-cü il, “Azərbaycan” qəzeti, 9 iyun 2023-cü il, № 121)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 fevral 2023-cü il tarixli 2044 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “2022-ci” sözləri “2023-cü” sözləri ilə əvəz edilmişdir.
 [^2]: 27 fevral 2023-cü il tarixli 2044 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı”na yeni məzmunda 44-1-ci və 46-1-ci hissələr əlavə edilmişdir.
+[^3]: 8 iyun 2023-cü il tarixli 2177 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı”na yeni məzmunda 61-ci hissə əlavə edilmişdir.
