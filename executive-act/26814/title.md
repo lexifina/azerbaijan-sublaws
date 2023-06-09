@@ -57,7 +57,7 @@ GÖSTƏRİŞ
 3. Hesabat formasında müəssisə və təşkilatlar dedikdə maliyyə və qeyri-maliyyə xidmətlərinin bazar istehsalı ilə məşğul olan hüquqi şəxslər başa düşülür.
 4. Fiziki şəxslər - hüquq münasibətlərində öz adından iştirak edən insan fərdiləridir. Hesabat formasının göstəricilərində fiziki şəxs dedikdə yalnız Azərbaycan Respublikasının rezidenti olan fiziki şəxslər başa düşülür.
 5. Maliyyə təşkilatlarına haqqı ödənilməklə maliyyə vasitəçiliyi və digər köməkçi maliyyə xidmətlərinin göstərilməsi ilə məşğul olan və ehtiyatları qəbul edilən öhdəliklər, alınan faizlər, sığorta və komisyon mükafatları hesabına formalaşan bank, sığorta, bank olmayan kredit və digər maliyyə-kredit təşkilatları aid edilir.
-6. Kredit - bağlanmış müqaviləyə uyğun olaraq qaytarılmaq, müəyyən müddətə (müddətin uzadılması hüququ ilə) və faizlər (komisyon haqlar) ödənilmək şərti ilə, təminatla və ya təminatsız müəyyən məbləğdə borc verilən pul vəsaitidir.
+6. Kredit - bağlanmış müqaviləyə uyğun olaraq qaytarılmaq, müəyyən müddətə (müddətin uzadılması hüququ ilə) və faizlər və (və ya) müqavilədə göstərilən digər ödənişlər ödənilmək şərti ilə, təminatla və ya təminatsız müəyyən məbləğdə borc verilən pul vəsaitidir.[^1]
 Həmin şərtlərlə pul vəsaitinin verilməsi haqqında götürülmüş hər hansı öhdəlik, qarantiya, zəmanət, borc qiymətli kağızlarının diskontla və ya faizlər alınmaqla satın alınması və müqaviləyə əsasən hər hansı formada verilmiş vəsaitin qaytarılmasını tələb etməklə bağlı digər hüquq da kredit anlayışına aiddir.
 7. Qısamüddətli kreditlərə ilkin ödənilmə müddətləri bir il və ondan az olan Uzunmüddətli kreditlərə isə ilkin ödənilmə müddətləri bir ildən artıq olan aktivlər aiddir.
 8. Formanın məlumatları doldurularkən aşağıdakı şərtlərə riayət edilməlidir:
@@ -65,3 +65,8 @@ Sət.1 = sət.2 + sət.3;
 Sət.1 > sət.4 + sət.5 + sət.6;
 Sət.1 ≥ sət.10 + sət.11;
 Sət.7 = sət.8 + sət.9.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 may 2023-cü il tarixli 23/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305302308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyun 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 may 2023-cü il tarixli 23/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305302308, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyun 2023-cü il) ilə “Kredit qoyuluşları haqqında” 3-MB №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 6-cı hissəsinin birinci abzasından “(müddətin uzadılması hüququ ilə)” sözləri çıxarılmışdır və həmin abzasda “(komisyon haqlar)” sözləri “və (və ya) müqavilədə göstərilən digər ödənişlər” sözləri ilə əvəz edilmişdir.
