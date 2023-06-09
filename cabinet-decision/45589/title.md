@@ -18,7 +18,7 @@ QAYDALARI
 1.4.1. informasiya məhsulunun mövzusu, janrı, məzmunu və bədii tərtibatı;
 1.4.2. informasiyanın müəyyən yaş kateqoriyasına aid uşaqlar tərəfindən mənimsənilməsinin xüsusiyyətləri;
 1.4.3. informasiyanın uşaqların sağlamlığına və fiziki, psixi, əxlaqi inkişafına zərərvurma ehtimalı.
-1.5. Azərbaycan Respublikasının Milli Televiziya və Radio Şurası, Azərbaycan Respublikasının Mədəniyyət Nazirliyi, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi informasiya məhsulunun işarələnmədiyi və yaxud Qanunun tələblərini pozmaqla işarələndiyi barədə məlumat əldə etdikdə, müstəqil şəkildə həmin informasiya məhsulunun ekspertizasını təşkil edir.[^1]
+1.5. Azərbaycan Respublikasının Audiovizual Şurası, Azərbaycan Respublikasının Mədəniyyət Nazirliyi, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi informasiya məhsulunun işarələnmədiyi və yaxud Qanunun tələblərini pozmaqla işarələndiyi barədə məlumat əldə etdikdə, müstəqil şəkildə həmin informasiya məhsulunun ekspertizasını təşkil edir.[^1]
 1.6. İnformasiya məhsulu yalnız bir yaş kateqoriyasına aid edilir.
 2. İnformasiya məhsullarının yaş kateqoriyalarına aid edilməsinə dair tələblər
 2.1. “Universal” yaş kateqoriyasına aid informasiya məhsullarına uşaqların sağlamlığına və inkişafına ziyan vurmayan ümumi istifadə üçün nəzərdə tutulmuş informasiya məhsulları aid edilir.
@@ -53,6 +53,8 @@ QAYDALARI
 3.5. İnformasiya məhsulunun yaş təsnifatının aparılması üzrə Ekspert Şurası müraciət əsasında, informasiya məhsulunun istehsalçısı və ya yayıcısına, həmçinin ekspert təşkilatına informasiya məhsulunun yaş kateqoriyasına aid edilməsi ilə bağlı tövsiyələr verir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 556)
+2. 7 iyun 2023-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2023-cü il, “Xalq” qəzeti, 10 iyun 2023-cü il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 852)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş kateqoriyalarına aid edilməsi Qaydaları”nın 1.5-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+    7 iyun 2023-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş kateqoriyalarına aid edilməsi Qaydaları”nın 1.5-ci bəndində “Milli Televiziya və Radio” sözləri “Audiovizual” sözü ilə əvəz edilmişdir.
