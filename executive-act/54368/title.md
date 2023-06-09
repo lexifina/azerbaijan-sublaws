@@ -1,0 +1,12 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 22/04
+Bakı şəhəri 30 may 2023-cü il
+“Əhaliyə göstərilən ödənişli xidmətlərin qiymətləri haqqında” 12 №-li (İQİ-xidmət) aylıq rəsmi statistika müşahidə forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2015-ci il 6 yanvar tarixli 4/04 nömrəli qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Mənzil Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2022-ci il 23 dekabr tarixli 760-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Mənzil Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli 153 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 1 fevral tarixli 2013 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 17 fevral tarixli 165s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2015-ci il 6 yanvar tarixli 4/04 nömrəli qərarı ilə təsdiq edilmiş “Əhaliyə göstərilən ödənişli xidmətlərin qiymətləri haqqında” 12 №-li (İQİ-xidmət) aylıq rəsmi statistika müşahidə formasının 8-1-ci sətrinə “mülkiyyətçiləri” sözündən sonra “, Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun satmaq öhdəliyi ilə kirayəyə verdiyi yaşayış sahəsi kirayəçinin istifadəsinə verildiyi tarixdən kirayə hüquq münasibətlərinə xitam verilənədək kirayəçiləri” sözləri əlavə edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Aparatın Qiymət statistikası şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+4. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə edilsin.
+Sədrin səlahiyyətlərini müvəqqəti icra edən, sədrin birinci müavini | Vahab Məmmədov
