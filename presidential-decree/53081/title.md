@@ -1,22 +1,22 @@
 Azərbaycan Respublikası Dövlət Neft Fondunun 2023-cü il büdcəsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Dövlət Neft Fondunun 2023-cü il büdcəsini formalaşdırmaq və Fondun valyuta vəsaitinin səmərəli idarə edilməsini təmin etmək məqsədilə qərara alıram:
-1. Azərbaycan Respublikası Dövlət Neft Fondunun 2023-cü il büdcəsinin gəlirləri 8 990 947,2 min manat, xərcləri isə 11 392 336,5 min manat məbləğində təsdiq edilsin.
+1. Azərbaycan Respublikası Dövlət Neft Fondunun 2023-cü il büdcəsinin gəlirləri 16 337 500,0 min manat, xərcləri isə 11 850 036,5 min manat məbləğində təsdiq edilsin.[^1]
 2. Müəyyən edilsin ki, Azərbaycan Respublikası Dövlət Neft Fondunun 2023-cü il büdcəsinin gəlirləri aşağıdakı daxilolmalar hesabına formalaşır:
 Sıra №- si | Gəlir mənbələri | Gəlirlərin məbləği (min manat)
-2.1. | Azərbaycan Respublikasının payına düşən karbohidrogenlərin satışından əldə edilən xalis gəlir (karbohidrogenlərin nəqli üzrə məsrəflər, bank, gömrük rəsmiləşdirilməsi, müstəqil nəzarət (sörveyer), marketinq və sığorta xərcləri çıxılmaq şərtilə, habelə Azərbaycan Respublikası Dövlət Neft Şirkətinin sərmayəçisi, payçısı və ya tərəfdaşı olduğu layihələrdə onun sərmayəsinə və ya iştirak payına düşən gəlirlər istisna olmaqla) | 6 571 387,3
-2.2. | Karbohidrogen ehtiyatlarının işlənməsi ilə əlaqədar müqavilə sahəsindən istifadə üçün sərmayəçilərin akrhesabı ödənişləri | 4 307,8
-2.3. | Neftin və qazın Azərbaycan Respublikasının ərazisi ilə ötürülməsindən əldə edilən gəlir | 23 590,0
-2.4. | Dövlət Neft Fondunun valyuta aktivlərinin yerləşdirilməsindən və idarə olunmasından əldə edilən gəlir | 1 590 905,4
+2.1. | Azərbaycan Respublikasının payına düşən karbohidrogenlərin satışından əldə edilən xalis gəlir (karbohidrogenlərin nəqli üzrə məsrəflər, bank, gömrük rəsmiləşdirilməsi, müstəqil nəzarət (sörveyer), marketinq və sığorta xərcləri çıxılmaq şərtilə, habelə Azərbaycan Respublikası Dövlət Neft Şirkətinin sərmayəçisi, payçısı və ya tərəfdaşı olduğu layihələrdə onun sərmayəsinə və ya iştirak payına düşən gəlirlər istisna olmaqla) | 11 765 793,3[^2]
+2.2. | Karbohidrogen ehtiyatlarının işlənməsi ilə əlaqədar müqavilə sahəsindən istifadə üçün sərmayəçilərin akrhesabı ödənişləri | 3 600,6[^3]
+2.3. | Neftin və qazın Azərbaycan Respublikasının ərazisi ilə ötürülməsindən əldə edilən gəlir | 15 323,3[^4]
+2.4. | Dövlət Neft Fondunun valyuta aktivlərinin yerləşdirilməsindən və idarə olunmasından əldə edilən gəlir | 3 752 026,1[^5]
 2.5. | Neft-qaz sazişlərinin imzalanması və ya icrası ilə bağlı sərmayəçilər tərəfindən ödənilən bonuslar | 800 756,7
- | Cəmi | 8 990 947,2
+ | Cəmi | 16 337 500,0[^6]
 3. Müəyyən edilsin ki, Azərbaycan Respublikası Dövlət Neft Fondunun 2023-cü il büdcəsinin xərcləri aşağıdakı məqsədlərə yönəldilir:
 Sıra №-si | Xərc istiqamətləri | Xərclərin məbləği (min manat)
-3.1. | Azərbaycan Respublikasının 2023-cü il dövlət büdcəsinə transfertin yuxarı həddi | 11 280 000,0
+3.1. | Azərbaycan Respublikasının 2023-cü il dövlət büdcəsinə transfertin yuxarı həddi | 11 737 700,0[^7]
 3.2. | Azərbaycan Respublikası Prezidentinin 2018-ci il 16 noyabr tarixli 711 nömrəli Sərəncamı ilə təsdiq edilmiş “2019–2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın maliyyələşdirilməsi | 38 515,0
 3.3. | Azərbaycan Respublikası Prezidentinin 2022-ci il 28 fevral tarixli 3163 nömrəli Sərəncamı ilə təsdiq edilmiş “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022–2026-cı illər üçün Dövlət Proqramı”nın maliyyələşdirilməsi | 36 720,0
 3.4. | Azərbaycan Respublikası Dövlət Neft Fondunun idarə edilməsi ilə bağlı xərclər | 37 101,5
- | Cəmi | 11 392 336,5
+ | Cəmi | 11 850 036,5[^8]
 4. “2023-cü ildə Azərbaycan Respublikası Dövlət Neft Fondunun vəsaitindən istifadənin əsas istiqamətləri (proqramı) və investisiya siyasəti” təsdiq edilsin (əlavə olunur).
 5. “Azərbaycan Respublikası Dövlət Neft Fondunun 2023-cü ildə idarə edilməsi ilə bağlı xərclər smetası” təsdiq edilsin (əlavə olunur).
 İlham ƏLİYEV,
@@ -76,3 +76,15 @@ Sıra №-si | Xərclər | Kod | Məbləğ (manat)
 3. | Sosial ödənişlər | 270000 | 100 000
 4. | Qeyri-maliyyə aktivləri | 310000 | 5 635 580
  | Cəmi |  | 37 101 500
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2023-cü il, “Azərbaycan” qəzeti, 20 iyun 2023-cü il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 801)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “8 990 947,2” və “11 392 336,5” rəqəmləri müvafiq olaraq “16 337 500,0” və “11 850 036,5” rəqəmləri ilə əvəz edilmişdir.
+[^2]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “Gəlirlərin məbləği (min manat)” sütununda “6 571 387,3” rəqəmləri “11 765 793,3” rəqəmləri ilə əvəz edilmişdir.
+[^3]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “Gəlirlərin məbləği (min manat)” sütununda “4 307,8” rəqəmləri “3 600,6” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “Gəlirlərin məbləği (min manat)” sütununda “23 590,0” rəqəmləri “15 323,3” rəqəmləri ilə əvəz edilmişdir.
+[^5]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bənddə “Gəlirlərin məbləği (min manat)” sütununda “1 590 905,4” rəqəmləri “3 752 026,1” rəqəmləri ilə əvəz edilmişdir.
+[^6]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gəlirlərin məbləği (min manat)” sütununun “Cəmi” sətrində “8 990 947,2” rəqəmləri “16 337 500,0” rəqəmləri ilə əvəz edilmişdir.
+[^7]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndin “Xərclərin məbləği (min manat)” sütununda “11 280 000,0” rəqəmləri “11 737 700,0” rəqəmləri ilə əvəz edilmişdir.
+[^8]: 9 iyun 2023-cü il tarixli 2196 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xərclərin məbləği (min manat)” sütununun “Cəmi” sətrində “11 392 336,5” rəqəmləri “11 850 036,5” rəqəmləri ilə əvəz edilmişdir.
