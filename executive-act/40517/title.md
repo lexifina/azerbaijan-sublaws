@@ -43,12 +43,12 @@ A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 1
 18 | Siyasi partiyalarla bağlı mübahisələrə dair işlər üzrə icraat onlardan:
 19 | siyasi partiyaların dövlət qeydiyyatı ilə bağlı işlər üzrə
 20 | siyasi partiyaların ləğv edilməsi ilə bağlı işlər üzrə
-21 | Kütləvi informasiya vasitələri ilə bağlı mübahisələrə dair işlər üzrə icraat onlardan:
-22 | teleradio yayımına xüsusi razılığın (lisenziyanın) verilməsi ilə bağlı mübahisələrə dair işlər üzrə
-23 | kütləvi informasiya vasitələrinin istehsalına və yayımına xitam verilməsi və ya fəaliyyətinin dayandırılması ilə bağlı mübahisələrə dair işlər üzrə
+21 | Media ilə bağlı mübahisələrə dair işlər üzrə icraat onlardan:[^1]
+22 | audiovizual media subyektlərinə lisenziyanın verilməsi ilə bağlı mübahisələrə dair işlər üzrə
+23 | çap mediası və onlayn media subyektlərinin fəaliyyətinin və media məhsullarının yayımlanmasının dayandırılması, həmin subyektlərin fəaliyyətinə xitam verilməsi, xarici çap mediası məhsullarının Azərbaycan Respublikasının ərazisinə gətirilməsinə və yayımına qadağa qoyulması, həmçinin audiovizual yayımçının lisenziyasının ləğv edilməsi ilə bağlı mübahisələrə dair işlər üzrə
 24 | Seçki (referendumda iştirak) hüquqlarının müdafiəsi ilə bağlı işlər üzrə icraat
 25 | Azərbaycan Respublikası Milli Məclisi deputatının mandatdan məhrum edilməsi haqqında Mərkəzi Seçki Komissiyasının qərarının mübahisələndirilməsinə dair iddia üzrə icraat
-25-1 | “Azərbaycan Respublikası vətəndaşlarının qanunvericilik təşəbbüsü hüququndan istifadə etməsi qaydası haqqında” Azərbaycan Respublikasının Qanununa müvafiq olaraq qəbul edilmiş Mərkəzi Seçki Komissiyasının qərarlarının mübahisələndirilməsinə dair iddia üzrə icraat[^1]
+25-1 | “Azərbaycan Respublikası vətəndaşlarının qanunvericilik təşəbbüsü hüququndan istifadə etməsi qaydası haqqında” Azərbaycan Respublikasının Qanununa müvafiq olaraq qəbul edilmiş Mərkəzi Seçki Komissiyasının qərarlarının mübahisələndirilməsinə dair iddia üzrə icraat[^2]
 26 | Maliyyə bazarlarına nəzarət orqanına qarşı müvafiq iddialar və maliyyə bazarlarına nəzarət orqanının müvafiq ərizələri üzrə icraat onlardan:
 27 | maliyyə bazarlarına nəzarət orqanına qarşı müvafiq iddialar üzrə
 28 | maliyyə bazarlarına nəzarət orqanının müvafiq ərizələri üzrə
@@ -70,6 +70,8 @@ GÖSTƏRİŞ
 · 14-cü sütun üzrə məlumatlar 5 – 13-cü sütunların məlumatlarının cəminə bərabər olmalıdır
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 10 noyabr 2022-ci il tarixli 28/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211102809, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 noyabr 2022-ci il)
+2. 30 may 2023-cü il tarixli 24/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305302409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 iyun 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 10 noyabr 2022-ci il tarixli 28/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211102809, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 noyabr 2022-ci il) ilə “Azərbaycan Respublikasının Ali Məhkəməsində kassasiya qaydasında inzibati mübahisələrə baxılması haqqında” 2-2a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 25-ci sətrindən sonra yeni məzmunda 25-1-ci sətir əlavə edilmişdir.
+[^1]: 30 may 2023-cü il tarixli 24/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305302409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 iyun 2023-cü il) ilə “Azərbaycan Respublikasının Ali Məhkəməsində kassasiya qaydasında inzibati mübahisələrə baxılması haqqında” 2-2a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 21-ci sətrində “Kütləvi informasiya vasitələri” sözləri “Media” sözü ilə, 22-ci sətrində “teleradio yayımına xüsusi razılığın (lisenziyanın)” sözləri “audiovizual media subyektlərinə lisenziyanın” sözləri ilə, 23-cü sətrində “kütləvi informasiya vasitələrinin istehsalına və yayımına xitam verilməsi və ya fəaliyyətinin dayandırılması” sözləri “çap mediası və onlayn media subyektlərinin fəaliyyətinin və media məhsullarının yayımlanmasının dayandırılması, həmin subyektlərin fəaliyyətinə xitam verilməsi, xarici çap mediası məhsullarının Azərbaycan Respublikasının ərazisinə gətirilməsinə və yayımına qadağa qoyulması, həmçinin audiovizual yayımçının lisenziyasının ləğv edilməsi” sözləri ilə əvəz edilmişdir.
+[^2]: 10 noyabr 2022-ci il tarixli 28/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211102809, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 noyabr 2022-ci il) ilə “Azərbaycan Respublikasının Ali Məhkəməsində kassasiya qaydasında inzibati mübahisələrə baxılması haqqında” 2-2a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 25-ci sətrindən sonra yeni məzmunda 25-1-ci sətir əlavə edilmişdir.
