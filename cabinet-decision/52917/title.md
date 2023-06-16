@@ -28,9 +28,12 @@ XİF MN üzrə kod | Malların təsviri
 8424499100 | kənd təsərrüfatı və bağçılıq üçün püskürdücülər: digərləri: traktorlara qoşulmaq və ya traktorlara yedəklənmək üçün nəzərdə tutulmuş
 8424499900 | kənd təsərrüfatı və bağçılıq üçün püskürdücülər: digərləri: digərləri
 8424821000 | digər qurğular: kənd təsərrüfatı və ya bağçılıq üçün: suvarma üçün
+8424823000[^1] | digər qurğular: kənd təsərrüfatı və ya bağçılıq üçün: digərləri: daşınan qurğular
 8424829100 | digər qurğular: kənd təsərrüfatı və ya bağçılıq üçün: traktorlara qoşulmaq və ya traktorlara yedəklənmək üçün nəzərdə tutulmuş tozpaylayan qurğular
 8424829900 | mayelərin və ya tozların atılması, çilənməsi və ya püskürdülməsi üçün mexaniki qurğular (o cümlədən əllə idarəetmə ilə və ya onsuz); doldurulmuş və ya doldurulmamış yanğınsöndürənlər; pulverizatorlar və analoji qurğular; buxarşırnaqlı və ya qumatıcı və analoji atma qurğuları: kənd təsərrüfatı və ya bağçılıq üçün: digərləri
 8424900000 | mayelərin və ya tozların atılması, çilənməsi və ya püskürdülməsi üçün mexaniki qurğular (o cümlədən əllə idarəetmə ilə və ya onsuz); doldurulmuş və ya doldurulmamış yanğınsöndürənlər; pulverizatorlar və analoji qurğular; buxarşırnaqlı və ya qumatıcı və analoji atma qurğularının hissələri
+8428202000[^2] | kənd təsərrüfatında istifadə üçün nəzərdə tutulmuş pnevmatik qaldırıcılar və konveyerlər: səpələnən materiallar üçün
+8428208000 | kənd təsərrüfatında istifadə üçün nəzərdə tutulmuş pnevmatik qaldırıcılar və konveyerlər: digərləri
 8428907100 | xüsusi olaraq kənd təsərrüfatında istifadə üçün işlənmiş yükləyici qurğular: kənd təsərrüfatı traktorlarına taxılmaq üçün işlənmiş
 8428907800 | xüsusi olaraq kənd təsərrüfatında istifadə üçün işlənmiş yükləyici qurğular: digərləri
 8428908000 | digər qaldırılma, yerdəyişmə, yüklənmə və ya boşaldılma üçün maşınlar və qurğular (məsələn, liftlər, eskalatorlar, konveyerlər, kanat yolları): digər avadanlıq: digər
@@ -55,7 +58,10 @@ XİF MN üzrə kod | Malların təsviri
 8433201000 | traktorlara quraşdırılan daxil olmaqla digər otbiçənlər: mühərrikli
 8433205000 | traktorlara quraşdırılan daxil olmaqla digər otbiçənlər: digərləri: traktor üçün, asma və ya qoşulan
 8433209000 | traktorlara quraşdırılan daxil olmaqla digər otbiçənlər: digərləri: digərləri
+8433300000[^3] | samanın tədarükü üçün digər maşınlar
 8433400000 | pres toplayıcılar daxil olmaqla saman və ya quru ot üçün tay bağlayan preslər
+8433510000[^4] | taxılyığan kombaynlar
+8433520000 | digər taxıl döyümü maşınları və ya mexanizmləri
 8433531000 | kartof çıxaran və kartofyığan maşınlar
 8433533000 | çuğundur tağını kəsən maşınlar və çuğundur yığan maşınlar
 8433539000 | kök yumrularının və ya meyvəköklülərin yığılması üçün maşınlar: digərləri
@@ -114,3 +120,11 @@ XİF MN üzrə kod | Malların təsviri
 9025804000 | qeydedici qurğulu və ya qeydedici qurğusuz areometrlər və mayeyə batırıldıqda işləyən analoji cihazlar, termometrlər, pirometrlər, barometrlər, hiqrometrlər və psixrometrlər və bu cihazların istənilən konbinasiyaları: digər cihazlar: digərləri: elektron
 9031809100 | digər optik cihazlar və qurğular: elektron: həndəsi kəmiyyətlərin ölçülməsi və ya nəzarəti üçün
 9032890009 | avtomatik tənzimlənmə və ya idarəetmə üçün cihazlar və qurğular: digərləri
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 iyun 2023-cü il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 iyun 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 858)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 iyun 2023-cü il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlavə dəyər vergisindən azad olunan bilavasitə kənd təsərrüfatı təyinatlı suvarma və digər qurğuların, maşınların, avadanlıqların və texnikaların, habelə onların ehtiyat hissələrinin Siyahısı”nın 8424821000 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^2]: 15 iyun 2023-cü il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlavə dəyər vergisindən azad olunan bilavasitə kənd təsərrüfatı təyinatlı suvarma və digər qurğuların, maşınların, avadanlıqların və texnikaların, habelə onların ehtiyat hissələrinin Siyahısı”nın 8424900000 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
+[^3]: 15 iyun 2023-cü il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlavə dəyər vergisindən azad olunan bilavasitə kənd təsərrüfatı təyinatlı suvarma və digər qurğuların, maşınların, avadanlıqların və texnikaların, habelə onların ehtiyat hissələrinin Siyahısı”nın 8433209000 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^4]: 15 iyun 2023-cü il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlavə dəyər vergisindən azad olunan bilavasitə kənd təsərrüfatı təyinatlı suvarma və digər qurğuların, maşınların, avadanlıqların və texnikaların, habelə onların ehtiyat hissələrinin Siyahısı”nın 8433400000 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
