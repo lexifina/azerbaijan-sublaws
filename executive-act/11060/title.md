@@ -2,8 +2,8 @@
 Razılaşdırılmışdır: Azərbaycan Respublikasının Təhsil Nazirliyi “07” dekabr 2004-cü il Nazir_____________M.C.Mərdanov
 TƏHSİL MÜƏSSİSƏLƏRİNİN BİNA VƏ QURĞULARININ İSTİSMARI ZAMANI YANĞIN TƏHLÜKƏSİZLİYİ QAYDALARI
 1. ÜMUMİ MÜDDƏALAR
-1.1. Bu Qaydalar təşkilati hüquqi və mülkiyyət formasından asılı olmayaraq təhsil müəssisələrində, o cümlədən ali, orta, xüsusi ixtisas internat məktəbləri, litsey, kollec, uşaq bağçalarında (sonradan təhsil müəssisələri) yanğın təhlükəsizliyi qaydalarını müəyyən edir.
-1.2. Təhsil nazirliyinə aid obyektlər və təhsil obyektlərinin binalarında yerləşən ictimai-iaşə, məişət xidməti və digər müəssisələr üçün yanğın təhlükəsizliyi tələbləri müvafiq təlimatlarla və qaydalarla müəyyən edilir.
+1.1. Bu Qaydalar təşkilati hüquqi və mülkiyyət formasından asılı olmayaraq təhsil müəssisələrində, o cümlədən ali, internat tipli ümumi təhsil müəssisələri, litsey, kollec, uşaq bağçalarında (sonradan təhsil müəssisələri) yanğın təhlükəsizliyi qaydalarını müəyyən edir. [^1]
+1.2. Elm və Təhsil nazirliyinə aid obyektlər və təhsil obyektlərinin binalarında yerləşən ictimai-iaşə, məişət xidməti və digər müəssisələr üçün yanğın təhlükəsizliyi tələbləri müvafiq təlimatlarla və qaydalarla müəyyən edilir. [^2]
 1.3. Qüvvədə olan qanunvericiliyə uyğun olaraq təhsil müəssisələrinin yanğın təhlükəsizliyinin təmin edilməsində cavabdehlik onların rəhbərlərinin üzərinə düşür. Onların borcudur:
 1.3.1. Məktəblilər, tələbələr, professor və müəllim heyəti, elmi işçilər (sonradan əməkdaşlar, tələbələr və məktəblilər) tərəfindən bu qaydaların öyrənilməsini və ona riayət edilməsini təşkil etmək;
 1.3.2. Könüllü yanğın drujinasını təşkil etmək və onların fəaliyyətini qanunvericiliyin tələblərinə uyğun olaraq təmin etmək;
@@ -320,3 +320,9 @@ Köpüklü | Karbon qazlı
 10 | Kinoaparat kompleksi | /------/ | 1
 11 | Kənd yerlərində olan bina və tikililərdə. | /------/ | 1 | - | Su ilə dolu çən, vedrə, və nərdivan
 Qeyd: Təhsil müəssisələrində ilkin yanğınsöndürmə vasitələri və odsöndürənlər görünən yerlərdə quraşdırılmış xüsusi lövhələrdə yerləşdirilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 iyun 2023-cü il tarixli 20/01-028 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306141028, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 iyun 2023-cü il)
+ƏMRƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 iyun 2023-cü il tarixli 20/01-028 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306141028, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 iyun 2023-cü il) ilə “Təhsil müəssisələrinin bina və qurğularının istismarı zamanı yanğın təhlükəsizliyi Qaydaları”nın 1.1-ci bəndində “orta, xüsusi ixtisas internat məktəbləri” sözləri “internat tipli ümumi təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^2]: 14 iyun 2023-cü il tarixli 20/01-028 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306141028, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 iyun 2023-cü il) ilə “Təhsil müəssisələrinin bina və qurğularının istismarı zamanı yanğın təhlükəsizliyi Qaydaları”nın 1.2-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
