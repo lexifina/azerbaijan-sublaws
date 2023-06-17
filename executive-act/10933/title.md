@@ -55,7 +55,7 @@ YANĞIN TƏHLÜKƏSİZLİYİ QAYDALARI.
 - yanğın təhlükəsizliyi əsaslarına dair dərslərin və yanğına qarşı təlimatın keçirilmə vaxtı və bu tədbirin keçirilməsi qaydaları üçün cavabdeh şəxslərin ayrılması göstərilməlidir.
 2.5. Bina və qurğuların (yaşayış evlərindən başqa) bir mərtəbəsində birdəfəlik 10 nəfərdən çox adam olarsa, yanğın zamanı insanların köçürülməsi üçün “köçürmə” planları işlənib hazırlanmalı və görünən yerlərdən asılmalıdır. Binada, onun mərtəbələrində olan insanları yanğın hadisəsi haqqında xəbərdar etmək üçün xəbərverici qurğular quraşdırılmalıdır.
 Kütləvi insan (50 və ya çox) toplaşan obyektlərdə həmin obyekt rəhbəri tərəfindən köçürmə planına əlavə olaraq xidməti heyət üçün İnsanların yanğın yerindən köçürmə tədbirləri hazırlanmalıdır. Bu tədbirlər əsasında hər 6 ayda bir dəfədən az olmayaraq, bütün xidməti heyəti cəlb etməklə təcrübə məşğələ-təlimləri keçirilməlidir.
-Gecə vaxtı insanlar olan obyektlər (uşaq bağçaları, internat-məktəblər, xəstəxanalar və sair) üçün köçürülmə təlimatı iki variantda hazırlanmalıdır: “gündüz” və “gecə” vaxtı.
+Gecə vaxtı insanlar olan obyektlər (uşaq bağçaları, internat tipli ümumi təhsil müəssisələri, xəstəxanalar və sair) üçün köçürülmə təlimatı iki variantda hazırlanmalıdır: “gündüz” və “gecə” vaxtı. [^1]
 2.6. İdarə, müəssisə, təşkilatın bütün əməkdaşları tutduğu vəzifədən asılı olmayaraq yanğına qarşı rejimin bütün tələblərinə ciddi riayət etməlidirlər.
 3. Ərazinin saxlanılmasına dair yanğın təhlükəsizliyi tələbləri.
 3.1. Yaşayış məntəqələrinin və müəssisələrin əraziləri, bina, tikililər və açıq anbarların aralarındakı yanğına qarşı ara məsafələri, həmçinin yaşayış evlərinə bitişik bağ, eləcə də digər tikililərin əraziləri vaxtında yanar tullantılardan, zibildən, quru otlardan, tökülmüş yarpaqlardan və digər yanar materiallardan təmizlənməlidir. Yanar tullantıları, zibilləri və. s. xüsusi ayrılmış, yanmayan yeşiklərə (konteyner) yığıb, sonra isə atmaq lazımdır.
@@ -239,7 +239,7 @@ Hər bir idarəetmə qovşağında mühafizə olunan otaqların adı, qurğu sek
 - qazla yanğın söndürmə - san rəng;
 - su ilə yanğın söndürmə - yaşıl rəng;
 - köpüklə yanğın söndürmə - qəhvəyi rəngli xəbərdaredici halqalar çəkməklə yaşıl rəng.
-Müalicə və uşaq məktəbəqədər təşkilatlarında, həmçinin məktəb-internatların yataq korpuslarında, yalnız xidmətçi heyət xəbərdar edilməlidir.
+Müalicə və uşaq məktəbəqədər təşkilatlarında, həmçinin internat tipli ümumi təhsil müəssisələrinin yataq korpuslarında, yalnız xidmətçi heyət xəbərdar edilməlidir. [^2]
 Xəbərvermə sistemlərinin istifadə qaydaları, onların istismarı üzrə təlimatda və köçürmə planlarında, sistemləri işə salma hüququ olan şəxslərin adları qeyd olunmaqla müəyyən edilməlidir.
 9.11. İnsanların yanğın barədə xəbərdar edilməsi üçün texniki vasitələrin tələb olunmadığı hallarda, obyekt rəhbərləri onların xəbərdar edilməsi ardıcıllığını müəyyən etməli və buna cavabdeh şəxslər təyin etməlidir.
 9.12. Xəbərvericilər (səsucaldanlar) səs tənzimləyicisiz olmalı və bilavasitə şəbəkəyə qoşulmalıdır.
@@ -270,3 +270,9 @@ Müvafiq sertifikatları olmayan yanğınsöndürmə vəsaitlərinin istifadəsi
 - yanğından mühafizə bölməsinin qarşılanmasını təşkil etmək və yanğın mənbəyinə giriş üçün qısa yolun seçilməsində köməklik etmək;
 - yanğınların söndürülməsi və bununla bağlı ilk növbəli qəza-xilasedici işlərin keçirilməsi üçün cəlb edilən yanğından mühafizə bölmələrinə, obyektdə olan və ya emal (edilən təhlükəli (partlayış-təhlükəli) partlayıcı, zəhərli maddələr haqqında, şəxsi heyətinin təhlükəsizliyinin təmin edilməsi üçün lazım olan məlumatları bildirmək.
 11.3. Yanğın bölməsi gəldikdə müəssisənin rəhbəri (və ya onu əvəz edən şəxs) yanğın söndürmə rəhbərini, obyektin, bitişik tikililər və qurğuların konstruktiv və texnoloji xüsusiyyətlərindən, saxlanılan və işlədilən maddələrin, məmulatların sayı və yanğın təhlükəli xüsusiyyətlərindən və yanğının müvəffəqiyyətlə ləğv edilməsi üçün lazımı olan digər məsələlərlə məlumatlandırmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 iyun 2023-cü il tarixli 20/01-029 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306141029, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 iyun 2023-cü il)
+ƏMRƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 iyun 2023-cü il tarixli 20/01-029 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306141029, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 iyun 2023-cü il) ilə “Azərbaycan Respublikasında yanğın təhlükəsizliyi Qaydaları”nın 2.5-ci bəndin üçüncü abzasında “internat-məktəblər” sözləri “internat tipli ümumi təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^2]: 14 iyun 2023-cü il tarixli 20/01-029 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306141029, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 iyun 2023-cü il) ilə “Azərbaycan Respublikasında yanğın təhlükəsizliyi Qaydaları”nın 9.10-cu bəndin beşinci abzasında “məktəb-internatların” sözləri “internat tipli ümumi təhsil müəssisələrinin” sözləri ilə əvəz edilmişdir.
