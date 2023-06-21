@@ -1,7 +1,7 @@
 “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2001-ci il 18 sentyabr tarixli 583 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi haqqında Əsasnamə”nin 13-1-ci hissəsinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı” təsdiq edilsin (əlavə olunur).
+1. “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı” təsdiq edilsin (əlavə olunur). [^1]
 2. “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 26 may tarixli 167 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 5, maddə 591, № 10, maddə 1294; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 11 oktyabr tarixli 439 nömrəli Qərarı) ləğv edilsin.
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 19 dekabr 2018-ci il
@@ -28,7 +28,7 @@ SİYAHISI
 1.16. Qaragöl Dövlət Təbiət Qoruğu;
 1.17. Türyançay Dövlət Təbiət Qoruğu;
 1.18. Bakı və Abşeron yarımadasının palçıq vulkanları qrupu Dövlət Təbiət Qoruğu;
-1.19. Ovçuluq Təsərrüfatlarının İdarə Edilməsi və Ovçuluq Fəaliyyətinə Dövlət Nəzarəti Xidməti;[^1]
+1.19. Ovçuluq Təsərrüfatlarının İdarə Edilməsi və Ovçuluq Fəaliyyətinə Dövlət Nəzarəti Xidməti;[^2]
 1.20. Samux Dövlət Ovçuluq Təsərrüfatı;
 1.21. İnnovasiyaların Tətbiqi və Texniki Təminat Mərkəzi;
 1.22. Zooloji Park;
@@ -59,7 +59,7 @@ SİYAHISI
 1.47. Tovuz Regional Meşə Təsərrüfatı Mərkəzi;
 1.48. Zaqatala Regional Meşə Təsərrüfatı Mərkəzi;
 1.49. Abşeron Regional Meşə Tingliyi və Toxumçuluğu Mərkəzi;
-1.49-1. Qarabağ Regional Meşə Təsərrüfatı Mərkəzi;[^2]
+1.49-1. Qarabağ Regional Meşə Təsərrüfatı Mərkəzi;[^3]
 1.50. Şuşa İriləşdirilmiş Meşəbəyiliyi;
 1.51. Ağdərə Meşə Təsərrüfatı;
 1.52. Kəlbəcər Meşə Təsərrüfatı;
@@ -81,7 +81,7 @@ SİYAHISI
 1.68. Kompleks Hidrometeoroloji və Ekoloji Tədqiqat Elm Mərkəzi;
 1.69. Ətraf Mühit üzrə Monitorinq Mərkəzi;
 1.70. Ətraf Mühit üzrə Laboratoriya Mərkəzi;
-1.71. Milli Geoloji Kəşfiyyat Xidməti;[^3]
+1.71. Milli Geoloji Kəşfiyyat Xidməti;[^4]
 1.72. Operativ Monitorinq və Ekspedisiyalar Mərkəzi;
 1.73. Geofiziki Ekspedisiya;
 1.74. Şərq Geoloji Axtarış Ekspedisiyası;
@@ -101,22 +101,24 @@ SİYAHISI
 2.1. “Təhlükəli Tullantılar” Məhdud Məsuliyyətli Cəmiyyəti;
 2.2. Layihələrin İcra Qrupu;
 2.3. Layihələndirmə Mərkəzi.
-2.4. “Geodeziya və Kartoqrafiya” Məhdud Məsuliyyətli Cəmiyyəti.[^4]
+2.4. “Geodeziya və Kartoqrafiya” Məhdud Məsuliyyətli Cəmiyyəti.[^5]
 3. Publik hüquqi şəxslər
 3.1. Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyi.
-3.2. Dövlət Ekoloji Ekspertiza Agentliyi.[^5]
+3.2. Dövlət Ekoloji Ekspertiza Agentliyi.[^6]
 3.3. Geodeziya və Kartoqrafiya Agentliyi.
-3.4. Geoloji Kəşfiyyat Agentliyi.[^6]
+3.4. Geoloji Kəşfiyyat Agentliyi.[^7]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 may 2019-cu il, № 99, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 944)
 2. 19 avqust 2019-cu il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 avqust 2019-cu il, № 181, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 8, maddə 1467)
 3. 3 avqust 2021-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 968)
+4. 20 iyun 2023-cü il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 iyun 2023-cü il, “Xalq” qəzeti, 22 iyun 2023-cü il, № 131, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 862)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “1. Büdcədən maliyyələşdirilən qurumlar” hissəsindən 1.19-cu, 1.20-ci, 1.22-ci, 1.32-ci, 1.33-cü, 1.50-1.55-ci, 1.59-cu, 1.60-cı, 1.67-ci, 1.68-ci, 1.70-ci, 1.72-1.78-ci, 1.81-1.84-cü bəndlər və “2. Təsərrüfathesablı təşkilatlar.” hissəsində 2.2-ci bənd ləğv edilmişdir.
-[^2]: 19 avqust 2019-cu il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “1. Büdcədən maliyyələşdirilən qurumlar” hissəsinə yeni məzmunda 1.49-1-ci bənd əlavə edilmişdir.
-[^3]: 3 avqust 2021-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “1. Büdcədən maliyyələşdirilən qurumlar” hissəsinin 1.71-ci bənd ləğv edilmişdir.
-[^4]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “2. Təsərrüfathesablı təşkilatlar” hissəsinə yeni məzmunda 2.4-cü bənd əlavə edilmişdir.
+[^1]: 20 iyun 2023-cü il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissə ləğv edilmişdir.
+[^2]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “1. Büdcədən maliyyələşdirilən qurumlar” hissəsindən 1.19-cu, 1.20-ci, 1.22-ci, 1.32-ci, 1.33-cü, 1.50-1.55-ci, 1.59-cu, 1.60-cı, 1.67-ci, 1.68-ci, 1.70-ci, 1.72-1.78-ci, 1.81-1.84-cü bəndlər və “2. Təsərrüfathesablı təşkilatlar.” hissəsində 2.2-ci bənd ləğv edilmişdir.
+[^3]: 19 avqust 2019-cu il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “1. Büdcədən maliyyələşdirilən qurumlar” hissəsinə yeni məzmunda 1.49-1-ci bənd əlavə edilmişdir.
+[^4]: 3 avqust 2021-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “1. Büdcədən maliyyələşdirilən qurumlar” hissəsinin 1.71-ci bənd ləğv edilmişdir.
+[^5]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “2. Təsərrüfathesablı təşkilatlar” hissəsinə yeni məzmunda 2.4-cü bənd əlavə edilmişdir.
     3 avqust 2021-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “2. Təsərrüfathesablı təşkilatlar” hissəsində 2.4-cü bənd ləğv edilmişdir.
-[^5]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “3. Publik hüquqi şəxslər” hissəsinə yeni məzmunda 3.2-ci bənd əlavə edilmişdir.
-[^6]: 3 avqust 2021-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “3. Publik hüquqi şəxslər” hissəsinə yeni məzmunda 3.3-cü və 3.4-cü bəndlər əlavə edilmişdir.
+[^6]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “3. Publik hüquqi şəxslər” hissəsinə yeni məzmunda 3.2-ci bənd əlavə edilmişdir.
+[^7]: 3 avqust 2021-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın “3. Publik hüquqi şəxslər” hissəsinə yeni məzmunda 3.3-cü və 3.4-cü bəndlər əlavə edilmişdir.
