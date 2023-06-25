@@ -15,7 +15,8 @@ Bakı şəhəri, 10 dekabr 2019-cu il
 №470
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 fevral 2022-ci il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 fevral 2022-ci il, № 37, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 165)
-2. 14 aprel 2023-cü il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 aprel 2023-cü il, “Xalq” qəzeti, 19 aprel 2023-cü il, № 81)
+2. 14 aprel 2023-cü il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 aprel 2023-cü il, “Xalq” qəzeti, 19 aprel 2023-cü il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 585)
+3. 25 iyun 2023-cü il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2023-cü il, “Xalq” qəzeti, 26 iyun 2023-cü il, № 135, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 872)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: [*] Əlavələr dərc edilmir
