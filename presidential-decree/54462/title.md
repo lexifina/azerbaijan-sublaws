@@ -11,6 +11,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 26 iyul 2022-ci il
 № 1764
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 iyun 2026-cı il tarixli 677 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2026-cı il, “Xalq” qəzeti, 4 iyun 2026-cı il, № 96, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 498)
 
 [^1]: [*] Dəyişiklik Fərmanın əslinə əlavə olunmuşdur.
 [^2]: * Qayda Fərmanın əslinə əlavə olunmuşdur.
