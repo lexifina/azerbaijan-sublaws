@@ -1,0 +1,2 @@
+Maddə 4
+Hər bir Tərəf bu Saziş əsasında, birgə tədqiqatın nəticələri də daxil olmaqla, mübadilə edilmiş hər hansı məlumat və ya informasiyanı, nəzərdə tutulduğu məqsədlər istisna olmaqla, istifadə etməməyi və ya çatdırmamağı və ya açıqlamamağı və bunu təmin edən Tərəfin əvvəlcədən yazılı razılığı olmadan, üçüncü tərəfə ötürməməyi öhdəsinə götürür. Bu maddənin müddəası bu Sazişin müddəti bitdikdən sonra da qüvvədə qalır.
