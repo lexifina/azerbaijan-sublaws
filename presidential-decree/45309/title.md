@@ -654,6 +654,8 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 5. 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1403)
 6. 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 323)
 7. 23 aprel 2022-ci il tarixli 1668 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 24 aprel 2022-ci il, № 85, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 329)
+8. 17 aprel 2023-cü il tarixli 2108 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 17 aprel 2023-cü il, “Azərbaycan” qəzeti, 18 aprel 2023-cü il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 493)
+9. 12 iyul 2023-cü il tarixli 2211 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 iyul 2023-cü il, “Xalq” qəzeti, 13 iyul 2023-cü il, № 144, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 936)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2021-ci il tarixli 1538 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Sosial Müdafiə Fondunun Nizamnaməsi”nin 1.1-ci bəndinə “könüllü (əlavə) sosial sığorta,” sözlərindən sonra “dövlət icbari şəxsi sığorta,” sözləri əlavə edilmişdir.
