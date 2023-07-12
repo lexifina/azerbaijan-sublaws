@@ -39,7 +39,7 @@ Qlükoronolakton | 250
 Kreatin | 1
 2.1.2. Enerji içkilərinin istehsalında hər hansı növ etil spirtinin istifadəsinə yol verilmir.
 2.1.3. Enerji içkilərinin tərkibində karbohidratların kütlə payı 11%-dən artıq olmamalıdır.
-2.1.4. Enerji içkilərinin tərkibində bu sanitariya normaları və qaydalarının 4-cü hissəsində sadalanan maddələrdən kənar digər maddələr istifadə olunduğu halda, onun mərkəzi sinir sistemini stimullaşdırmaq xüsusiyyəti və / və ya antisedativ təsiri Azərbaycan Qida Təhlükəsizliyi İnstitutu tərəfindən elmi araşdırmalar əsasında qiymətləndirilir və həmin qiymətləndirmə əsasında məhsulun enerji içkisi olub-olmaması müəyyən edilir.
+2.1.4. Enerji içkilərinin tərkibində bu sanitariya normaları və qaydalarının 1.4-cü bəndində sadalanan maddələrdən kənar digər maddələr istifadə olunduğu halda, onun mərkəzi sinir sistemini stimullaşdırmaq xüsusiyyəti və / və ya antisedativ təsiri Azərbaycan Qida Təhlükəsizliyi İnstitutu tərəfindən elmi araşdırmalar əsasında qiymətləndirilir və həmin qiymətləndirmə əsasında məhsulun enerji içkisi olub-olmaması müəyyən edilir.[^1]
 2.2. Qablaşdırma normaları:
 2.2.1. Enerji içkilərinin qablaşdırma vahidində məhsulun həcmində yol verilən mənfi kənaraçıxmalar 3%-dən çox olmamalıdır.
 2.3. Daşınma və saxlanma normaları:
@@ -65,7 +65,15 @@ Kreatin | 1
 Etiketin üzərində əlavə olaraq aşağıdakılar göstərilə bilər:
 - “Soyuq halda için” yazısı;
 - informasiya və reklam xarakterli yazılar.
-3.2.2. Azərbaycan Respublikasının ərazisində istehsal edilən, habelə Azərbaycan Respublikasına idxal edilən enerji içkilərinin üzərindəki etiketlər və adlar, onlardan istifadə qaydaları barədə izahat vərəqələri başqa dillərlə yanaşı, Azərbaycan dilinə tərcüməsi ilə müşayiət olunmalıdır. Reklam xarakterli əlavə məlumatlar “Yeyinti məhsulları haqqında” Azərbaycan Respublikasının Qanununa müvafiq olaraq göstərilməlidir.
+3.2.2. Enerji içkilərinin qablaşdırılması və etiketlənməsi “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olmalıdır.[^2]
 3.3. Daşınma və saxlanma qaydaları:
 3.3.1. Enerji içkilərinin yararlılıq müddəti istehsalçı tərəfindən, müvafiq qaydada akkreditasiya olunmuş laboratoriyanın apardığı sanitar-bioloji tədqiqatlara əsaslanaraq müəyyən olunur.
 3.3.2. Yararlılıq müddəti daşınma və saxlanma şəraitinə əməl olunduqda qüvvədədir və bu müddət ərzində məhsulun orqanoleptik, fiziki-kimyəvi və təhlükəsizlik göstəricilərinin sabit qalmasına görə məsuliyyəti istehsalçı daşıyır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyun 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306240035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyun 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306240035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2023-cü il) ilə “Enerji içkilərinə dair müvəqqəti sanitariya normaları və qaydaları”nın 2.1.4-cü yarımbənddə “4-cü hissəsində” sözləri “1.4-cü bəndində” sözləri ilə əvəz edilmişdir.
+[^2]: 24 iyun 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306240035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2023-cü il) ilə “Enerji içkilərinə dair müvəqqəti sanitariya normaları və qaydaları”nın 3.2.2-ci yarımbənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3.2.2. Azərbaycan Respublikasının ərazisində istehsal edilən, habelə Azərbaycan Respublikasına idxal edilən enerji içkilərinin üzərindəki etiketlər və adlar, onlardan istifadə qaydaları barədə izahat vərəqələri başqa dillərlə yanaşı, Azərbaycan dilinə tərcüməsi ilə müşayiət olunmalıdır. Reklam xarakterli əlavə məlumatlar “Yeyinti məhsulları haqqında” Azərbaycan Respublikasının Qanununa müvafiq olaraq göstərilməlidir.
