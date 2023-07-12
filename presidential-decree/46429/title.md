@@ -1,4 +1,4 @@
-“Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın təsdiq edilməsi haqqında
+“Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Övladlığagötürmə sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 10 dekabr tarixli 393 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
 1. “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı” təsdiq edilsin (əlavə olunur).
@@ -9,7 +9,7 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 8 dekabr 2020-ci il
 №1206
  | Azərbaycan Respublikası Prezidentinin 2020-ci il 8 dekabr tarixli 1206 nömrəli Fərmanı ilə təsdiq edilmişdir
-“Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının
+“Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının[^2]
 Siyahısı
 Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 1 | 2
@@ -23,7 +23,7 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 3.3. | “Elektron məhkəmə” informasiya sistemi
  | Səhiyyə Nazirliyi üzrə
 4.1. | Vətəndaşın Elektron Sağlamlıq Kartı Sistemi
- | Elm və Təhsil Nazirliyi üzrə[^1]
+ | Elm və Təhsil Nazirliyi üzrə[^3]
 5.1. | Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi
  | İqtisadiyyat Nazirliyi üzrə
 6.1. | Daşınmaz Əmlakın Qeydiyyatı, Kadastrı və İdarə Edilməsi Sistemi
@@ -38,4 +38,6 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
  | Kredit Büroları üzrə
 10.1. | Kredit tarixçələrinin məlumat bazası
 
-[^1]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın “İnformasiya sisteminin və ehtiyatının adı” sütununda “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^1]: 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adına və 1 – 3-cü hissələrə “uşaqlar” sözündən sonra “, himayədar ailə” sözləri əlavə edilmişdir.
+[^2]: 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın adına “uşaqlar” sözündən sonra “, himayədar ailə” sözləri əlavə edilmişdir.
+[^3]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın “İnformasiya sisteminin və ehtiyatının adı” sütununda “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
