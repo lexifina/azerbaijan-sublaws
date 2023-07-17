@@ -21,7 +21,7 @@ Bakı şəhəri, 9 aprel 2019-cu il
 Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin
 NİZAMNAMƏSİ
 1. ÜMUMİ MÜDDƏALAR
-1.1. Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyi (bundan sonra - Agentlik) “Yerin təki haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş yerin təkindən istifadə növləri üzrə fəaliyyətin tənzimlənməsini, habelə yer təkinin istifadəsində və mühafizəsində qanunvericiliyə, müəyyən edilmiş standartlara və tələblərə əməl olunmasına nəzarəti həyata keçirən, yerin təkindən istifadə ilə bağlı müsabiqə və hərracların keçirilməsini təşkil edən, bu sahədə (bundan sonra - müvafiq sahə) xidmətlər göstərən publik hüquqi şəxsdir. Agentlik müvafiq sahədə dövlət siyasətinin formalaşmasında iştirak edir və bu siyasətin həyata keçirilməsini təmin edir, tənzimləməni və nəzarəti həyata keçirir.
+1.1. Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyi (bundan sonra - Agentlik) “Yerin təki haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş yerin təkindən istifadə növləri üzrə fəaliyyətin tənzimlənməsini, habelə yer təkinin istifadəsində və mühafizəsində qanunvericiliyə, müəyyən edilmiş standartlara və tələblərə əməl olunmasına nəzarəti həyata keçirən, yerin təkindən istifadə ilə bağlı hərracların (auksion və ya müsabiqənin) keçirilməsini təşkil edən, bu sahədə (bundan sonra - müvafiq sahə) xidmətlər göstərən publik hüquqi şəxsdir. Agentlik müvafiq sahədə dövlət siyasətinin formalaşmasında iştirak edir və bu siyasətin həyata keçirilməsini təmin edir, tənzimləməni və nəzarəti həyata keçirir.[^1]
 1.2. Agentlik Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin (bundan sonra - Nazirlik) tabeliyində fəaliyyət göstərir.
 1.3. Agentlik öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.4. Agentlik öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
@@ -154,7 +154,7 @@ NİZAMNAMƏSİ
 4.9.5. İdarə Heyətinin qərarları, iclas protokolları və digər sənədlərlə tanış olurlar.
 4.10. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adma xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməli, həmçinin Azərbaycan Respublikasının Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. AGENTLİYİN NİZAMNAMƏ FONDU, ƏMLAKI VƏ MALİYYƏ FƏALİYYƏTİNİN ƏSASLARI
-5.1. Agentliyin ilkin nizamnamə fondu 100.000 (yüz min) manatdır.[^1]
+5.1. Agentliyin ilkin nizamnamə fondu 100.000 (yüz min) manatdır.[^2]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi digər əmlakdan, Mineral Xammal Bazasının Bərpası üzrə Dövlət Fondunun vəsaitindən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
@@ -173,4 +173,5 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 1. 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 898)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 5.1-ci bəndindən “ilkin” sözü çıxarılmışdır.
+[^1]: 17 iyul 2023-cü il tarixli 2220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 1.1-ci bəndin birinci cümləsində “müsabiqə və hərracların” sözləri “hərracların (auksion və ya müsabiqənin)” sözləri ilə əvəz edilmişdir.
+[^2]: 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 5.1-ci bəndindən “ilkin” sözü çıxarılmışdır.
