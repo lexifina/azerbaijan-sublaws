@@ -43,11 +43,11 @@ NİZAMNAMƏSİ
 3.1.3. yer təki sahəsinə faydalı qazıntıların çıxarılması, faydalı qazıntıların çıxarılması ilə əlaqədar olmayan yeraltı qurğuları tikmək və istismar etmək məqsədilə “dağ-mədən ayırması” statusunu vermək;
 3.1.4. yerin təkindən səmərəli istifadəyə, onun mühafizəsinə və geoloji öyrənilməsinə nəzarəti həyata keçirmək;
 3.1.5. yerin təkindən səmərəli, kompleks istifadənin təmin edilməsi, mineral xammal bazasının genişləndirilməsi və möhkəmləndirilməsi istiqamətində tədbirlər görmək;
-3.1.6. yerin təki “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən olunmuş qaydada istifadəyə verilərkən, dağ-mədən ayırmasının ilkin hüdudlarını müəyyənləşdirmək;
+3.1.6. yerin təki “Lisenziyalar və icazələr haqqında” və “Yerin təki haqqında” Azərbaycan Respublikasının qanunları ilə müəyyən olunmuş qaydada istifadəyə verilərkən, dağ-mədən ayırmasının ilkin hüdudlarını müəyyənləşdirmək;
 3.1.7. faydalı qazıntı növlərinin istehsal həcmini müəyyənləşdirmək;
 3.1.8. ehtiyatları təsdiq edilmiş faydalı qazıntı yataqlarının yerləşdiyi dövlət torpaqlarının icarəyə verilməsinə rəy vermək;
-3.1.9. hər il müsabiqə və hərraca çıxarılması nəzərdə tutulan yer təki sahələrinin siyahısını hazırlamaq, Nazirliyin rəsmi internet saytında yerləşdirmək, müsabiqə və hərracları keçirmək, “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən olunmuş qaydada yer təkinin istifadəyə verilməsində azad rəqabət mühitini təmin etmək;
-3.1.10. yer təki sahələrini birbaşa danışıqlar əsasında “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən olunmuş qaydada istifadəyə vermək;
+3.1.9. hər il hərraca (auksiona və ya müsabiqəyə) çıxarılması nəzərdə tutulan yer təki sahələrinin siyahısını hazırlamaq, Nazirliyin rəsmi internet saytında yerləşdirmək, hərracları (auksion və ya müsabiqəni) keçirmək, “Lisenziyalar və icazələr haqqında” və “Yerin təki haqqında” Azərbaycan Respublikasının qanunları ilə müəyyən olunmuş qaydada yer təkinin istifadəyə verilməsində azad rəqabət mühitini təmin etmək;[^2]
+3.1.10. yer təki sahələrini birbaşa danışıqlar əsasında “Lisenziyalar və icazələr haqqında” və “Yerin təki haqqında” Azərbaycan Respublikasının qanunları ilə müəyyən olunmuş qaydada istifadəyə vermək;[^3]
 3.1.11. yer təkinin istifadəsinə və yerin təkindən özbaşına istifadəyə yol verilməməsinə nəzarət etmək;
 3.1.12. faydalı qazıntı ehtiyatlarının qiymətləndirilməsi işlərinin və ya faydalı qazıntıların çıxarılması ilə əlaqədar olmayan məqsədlər üçün istifadəyə verilən yer təki sahəsinin xüsusiyyətlərini təyin edəcək qabaqlayıcı geoloji və geo-ekoloji işlər aparılmasına nəzarət etmək;
 3.1.13. fəaliyyət istiqamətlərinə uyğun olaraq, ölkədə faydalı qazıntıların çıxarılması ilə məşğul olan, bu sahədə fəaliyyət göstərən və fəaliyyəti dayandırılmış fiziki və hüquqi şəxslərin, faydalı qazıntıların çıxarılması üçün istifadə edilən yer təki sahələrinin dəqiq uçotunu, görülən işlərin qanunvericiliyin tələblərinə uyğunluğunu müəyyən etmək;
@@ -154,7 +154,7 @@ NİZAMNAMƏSİ
 4.9.5. İdarə Heyətinin qərarları, iclas protokolları və digər sənədlərlə tanış olurlar.
 4.10. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adma xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməli, həmçinin Azərbaycan Respublikasının Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. AGENTLİYİN NİZAMNAMƏ FONDU, ƏMLAKI VƏ MALİYYƏ FƏALİYYƏTİNİN ƏSASLARI
-5.1. Agentliyin ilkin nizamnamə fondu 100.000 (yüz min) manatdır.[^2]
+5.1. Agentliyin ilkin nizamnamə fondu 100.000 (yüz min) manatdır.[^4]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi digər əmlakdan, Mineral Xammal Bazasının Bərpası üzrə Dövlət Fondunun vəsaitindən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
@@ -171,7 +171,11 @@ NİZAMNAMƏSİ
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 898)
+2. 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 iyul 2021-ci il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 729)
+3. 17 iyul 2023-cü il tarixli 2220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 iyul 2023-cü il, “Azərbaycan” qəzeti, 18 iyul 2023-cü il, № 148, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 945)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 iyul 2023-cü il tarixli 2220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 1.1-ci bəndin birinci cümləsində “müsabiqə və hərracların” sözləri “hərracların (auksion və ya müsabiqənin)” sözləri ilə əvəz edilmişdir.
-[^2]: 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 5.1-ci bəndindən “ilkin” sözü çıxarılmışdır.
+[^2]: 17 iyul 2023-cü il tarixli 2220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 3.1.9-cu yarımbənddə “müsabiqə və hərraca” sözləri “hərraca (auksiona və ya müsabiqəyə)” sözləri ilə, “müsabiqə və hərracları” sözləri “hərracları (auksion və ya müsabiqəni)” sözləri ilə əvəz edilmişdir.
+[^3]: 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 3.1.6-cı, 3.1.9-cu və 3.1.10-cu yarımbəndlərində “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanunu” sözləri “Lisenziyalar və icazələr haqqında” və “Yerin təki haqqında” Azərbaycan Respublikasının qanunları” sözləri ilə əvəz edilmişdir.
+[^4]: 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 5.1-ci bəndindən “ilkin” sözü çıxarılmışdır.
