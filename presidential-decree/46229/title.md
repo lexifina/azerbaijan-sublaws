@@ -52,6 +52,8 @@ Bakı şəhəri, 29 oktyabr 2020-ci il
 2. 4 fevral 2021-ci il tarixli 1278 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 fevral 2021-ci il, № 26, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2 maddə 120)
 3. 26 may 2021-ci il tarixli 1345 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 27 may 2021-ci il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 452)
 4. 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 463)
+5. 29 oktyabr 2022-ci il tarixli 1870 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 29 oktyabr 2022-ci il, “Xalq” qəzeti, 30 oktyabr 2022-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1147)
+6. 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 954)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 dekabr 2020-ci il tarixli 1210 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Preambulanın ikinci abzasından “və “Hərbi vəziyyət elan edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 27 sentyabr tarixli 1166 nömrəli Fərmanından irəli gələn vəzifələrin icrasının təmin olunması” sözləri çıxarılmışdır.
