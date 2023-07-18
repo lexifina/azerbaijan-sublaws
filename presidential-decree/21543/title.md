@@ -6,13 +6,15 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1.1-1. həmin Qanunun 8.3-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir; [^2]
 1.2. həmin Qanunun 11.5-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini yetkinlik yaşına çatmayan şəxsin yaşayış yeri üzrə yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanları həyata keçirirlər;
 1.3. həmin Qanunun 12.0.2-ci maddəsində “müvafiq icra hakimiyyəti orqanı” dedikdə yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanları nəzərdə tutulur;
-1.4. həmin Qanunun 21.1-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Təhsil Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, İcbari Tibbi Sığorta üzrə Dövlət Agentliyi və yerli icra hakimiyyəti orqanları nəzərdə tutulur.[^3]
+1.4. həmin Qanunun 21.1-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Elm və Təhsil Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, Tibbi Ərazi Bölmələrini İdarəetmə Birliyi və yerli icra hakimiyyəti orqanları nəzərdə tutulur.[^3]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 aprel 2011-ci il
 № 414
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 571)
+2. 3 mart 2023-cü il tarixli 2049 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2023-cü il, “Xalq” qəzeti, 5 mart 2023-cü il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 344)
+3. 18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 952)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1-ci bənd 1.1-1-ci bənd hesab edilmişdir və yeni məzmunda 1.1-ci bənd əlavə edilmişdir.
@@ -20,3 +22,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.4-cü bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.4. həmin Qanunun 21.1-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanları”nın səlahiyyətlərini Azərbaycan Respublikasının Təhsil Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi və yerli icra hakimiyyəti orqanları həyata keçirirlər.
+    3 mart 2023-cü il tarixli 2049 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.4-cü bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+    18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.4-cü bəndinə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözlərindən sonra “, Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri əlavə edilmişdir.
