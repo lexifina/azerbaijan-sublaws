@@ -11,9 +11,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 3. Müəyyən edilsin ki:
 3.1. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 56-cı maddəsinin altıncı hissəsinin ikinci cümləsində və həmin maddənin “Qeyd” hissəsinin 2-ci bəndində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
-3.2. həmin Qanunun 56-cı maddəsinin altıncı hissəsinin birinci cümləsində (hər iki halda) və həmin maddənin “Qeyd” hissəsinin 1-ci bəndində (hər iki halda) nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir.
+3.2. həmin Qanunun 56-cı maddəsinin altıncı hissəsinin birinci cümləsində (hər iki halda) və həmin maddənin “Qeyd” hissəsinin 1-ci bəndində (hər iki halda) nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir. [^1]
 4. Bu Fərmanın 1.4-cü bəndinə əsasən Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq edilən normativ hüquqi aktda dəyişikliklər yalnız Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 25 noyabr 2013-cü il
 № 38
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 iyul 2023-cü il tarixli 2224 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Azərbaycan” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 949)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 iyul 2023-cü il tarixli 2224 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsi ləğv edilmişdir.

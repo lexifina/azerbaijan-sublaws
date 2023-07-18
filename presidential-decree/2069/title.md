@@ -6,8 +6,13 @@ normativ hüquqi aktların "Gənclər siyasəti haqqında" Azərbaycan Respublik
 Nazirlər Kabinetinin və mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin qanunun tələblərinə uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının prezidentinə məlumat versin;
 bu fərmandan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
-"Əhalinin sağlamlığının qorunması haqqında" Azərbaycan Respublikası Qanununun 12-ci maddəsinin səkkizinci hissəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanları"nın səlahiyyətlərini Azərbaycan Respublikasının Təhsil Nazirliyi və Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirirlər.
+"Əhalinin sağlamlığının qorunması haqqında" Azərbaycan Respublikası Qanununun 12-ci maddəsinin səkkizinci hissəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanları"nın səlahiyyətlərini Azərbaycan Respublikasının Təhsil Nazirliyi və Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirirlər. [^1]
 3. Bu fərman dərc olunduğu gündən qüvvəyə minir.
 Heydər ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 iyun 2003-cü il № 878
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 iyul 2023-cü il tarixli 2224 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Azərbaycan” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 949)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 iyul 2023-cü il tarixli 2224 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsi ləğv edilmişdir.
