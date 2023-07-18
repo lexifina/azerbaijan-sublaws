@@ -111,6 +111,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 4.1.15. Kredit büroları;
 4.1.16. Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi;
 4.1.16-1. İcbari Tibbi Sığorta üzrə Dövlət Agentliyi;[^18]
+4.1.16-2. Tibbi Ərazi Bölmələrini İdarəetmə Birliyi;[^19]
 4.1.17. “Azərişıq” Açıq Səhmdar Cəmiyyəti;
 4.1.18. “Azərsu” Açıq Səhmdar Cəmiyyəti;
 4.1.19. Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi;
@@ -292,3 +293,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^16]: 31 may 2022-ci il tarixli 1694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4.1.8-ci yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^17]: 18 may 2021-ci il tarixli 1338 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin yeni məzmunda 4.1.14-1-ci yarımbənd əlavə edilmişdir.
 [^18]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4-cü hissəsinə yeni məzmunda 4.1.16-1-ci yarımbənd əlavə edilmişdir.
+[^19]: 18 iyul 2023-cü il tarixli 2225 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 4.1.16-2-ci yarımbənd əlavə edilmişdir.
