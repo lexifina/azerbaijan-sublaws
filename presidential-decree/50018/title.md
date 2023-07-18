@@ -4,7 +4,7 @@ Azərbaycan Respublikasının ərazisinə müşayiətsiz gələn və ya gəldikd
 1. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin vahid miqrasiya məlumat sistemində “18 yaşına çatmamış müşayiətsiz əcnəbilər və vətəndaşlığı olmayan şəxslər barədə məlumatlar” altsistemi (bundan sonra – altsistem) yaradılsın.
 2. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti:
 2.1. altsistemin formalaşdırılmasını 2022-ci il oktyabrın 1-dək təmin etsin, altsistemin aparılması, həmçinin fəaliyyətinin təşkili və inkişaf etdirilməsi üçün zəruri tədbirlər görsün;
-2.2. Azərbaycan Respublikası Daxili İşlər Nazirliyinin, Azərbaycan Respublikası Səhiyyə Nazirliyinin, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Azərbaycan Respublikası Təhsil Nazirliyinin, Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin, Azərbaycan Respublikası Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsinin, İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin və yerli icra hakimiyyəti orqanlarının həmin altsistemə çıxışını təmin etsin;
+2.2. Azərbaycan Respublikası Daxili İşlər Nazirliyinin, Azərbaycan Respublikası Səhiyyə Nazirliyinin, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Azərbaycan Respublikası Təhsil Nazirliyinin, Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin, Azərbaycan Respublikası Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsinin, Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin və yerli icra hakimiyyəti orqanlarının həmin altsistemə çıxışını təmin etsin;[^1]
 2.3. altsistemə daxil ediləcək məlumatların, habelə qanunla qorunan digər məlumatların mühafizəsinin təmin olunması üçün Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti ilə birlikdə zəruri tədbirlər görsün.
 3. Bu Fərmanın 2.2-ci bəndində nəzərdə tutulmuş dövlət orqanları (qurumları) Azərbaycan Respublikasının ərazisinə müşayiətsiz gələn və ya gəldikdən sonra müşayiətsiz qalan 18 yaşına çatmamış əcnəbilər və vətəndaşlığı olmayan şəxslər barədə məlumatları aşkar etdikdə, həmin məlumatların aşkar edildiyi tarixdən 1 (bir) iş günü müddətində altsistemə daxil olunmasını təmin etsinlər.
 4. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq altsistemin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin.
@@ -23,3 +23,8 @@ Azərbaycan Respublikasının ərazisinə müşayiətsiz gələn və ya gəldikd
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 iyul 2022-ci il
 № 1760
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 954)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin” sözləri ilə əvəz edilmişdir.

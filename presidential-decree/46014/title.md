@@ -32,8 +32,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5.3. bu Fərmanın icrası məqsədilə aidiyyəti dövlət informasiya ehtiyatlarının və sistemlərinin mütəmadi qiymətləndirilməsini həyata keçirsin;
 5.4. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 6. Azərbaycan Respublikasının Xarici İşlər Nazirliyi xaricdəki konsulluq idarələri tərəfindən doğumun və ölümün dövlət qeydiyyatı ilə bağlı sənədlərin elektron sənəd formasında tərtib edilməsini və həmin sənədlər üzrə məlumatların həmin gün Azərbaycan Respublikası Əhalisinin Dövlət Reyestri İnformasiya Sisteminə daxil olunmasını təmin etsin.
-7. Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının İcbari Tibbi Sığorta üzrə Dövlət Agentliyi:
-7.1. tibb müəssisələri tərəfindən doğum və ölüm faktını təsdiq edən sənədlərin elektron sənəd formasında tərtib edilməsini və həmin sənədlər üzrə məlumatların real vaxt rejimində EHİS vasitəsilə Azərbaycan Respublikası Əhalisinin Dövlət Reyestri İnformasiya Sisteminə ötürülməsini təmin etsinlər;
+7. Azərbaycan Respublikasının Səhiyyə Nazirliyi və Tibbi Ərazi Bölmələrini İdarəetmə Birliyi:[^1]
+7.1. tibb müəssisələri tərəfindən doğum və ölüm faktını təsdiq edən sənədlərin elektron sənəd formasında tərtib edilməsini və həmin sənədlər üzrə məlumatların real vaxt rejimində EHİS vasitəsilə Azərbaycan Respublikası Əhalisinin Dövlət Reyestri İnformasiya Sisteminə ötürülməsini təmin etsinlər;[^2]
+7-1. Azərbaycan Respublikasının Səhiyyə Nazirliyi bu Fərmanın 7.1-ci bəndində qeyd olunan sənədlər üzrə məlumatların real vaxt rejimində EHİS vasitəsilə Azərbaycan Respublikası Əhalisinin Dövlət Reyestri İnformasiya Sisteminə ötürülməsini təmin etsin.[^3]
 7.2. aidiyyəti üzrə tibb müəssisələrini və təcili yardım briqadalarını zəruri avadanlıqla və internetə çıxışla təmin etsinlər.
 8. Yerli icra hakimiyyəti orqanları yerli icra hakimiyyəti başçılarının inzibati ərazi dairələri və sahə inzibati ərazi dairələri üzrə nümayəndəlikləri (bundan sonra – yerli nümayəndəliklər) tərəfindən doğumun və ölümün dövlət qeydiyyatı ilə bağlı sənədlərin elektron sənəd formasında tərtib edilməsini, həmin sənədlər üzrə məlumatların, eləcə də bələdiyyələrlə birlikdə vətəndaşların dəfni barədə məlumatların həmin gün Azərbaycan Respublikası Əhalisinin Dövlət Reyestri İnformasiya Sisteminə və Dəfnlərin vahid dövlət reyestrinə daxil edilməsini, habelə yerli nümayəndəlikləri zəruri avadanlıqla və internetə çıxışla təmin etsinlər.
 9. Bu Fərmanın 4-cü və 6–8-ci hissələrində nəzərdə tutulan dövlət orqanları (qurumları):
@@ -43,3 +44,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 sentyabr 2020-ci il
 № 1160
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 954)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissənin birinci abzasında “Azərbaycan Respublikasının İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.1-ci bənddən “və həmin sənədlər üzrə məlumatların real vaxt rejimində EHİS vasitəsilə Azərbaycan Respublikası Əhalisinin Dövlət Reyestri İnformasiya Sisteminə ötürülməsini” sözləri çıxarılmışdır.
+[^3]: 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 7-1-ci hissə əlavə edilmişdir.
