@@ -18,9 +18,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 2.2. həmin Qanunun 7.5-ci maddəsinə uyğun olaraq, dispanserizasiyadan keçiriləcək və dispanserizasiyadan keçmiş uşaqların uçotu qaydasını müəyyən etsin.
 3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Uşaqların icbari dispanserizasiyası haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 4. Müəyyən edilsin ki:
-4.1. “Uşaqların icbari dispanserizasiyası haqqında” Azərbaycan Respublikası Qanununun 7.1-ci, 7.2-ci, 7.6-cı və 10.1-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
-4.2. həmin Qanunun 7.3-cü, 7.4-cü, 7.5-ci (hər iki halda), 7.8-ci, 8.1-ci və 9.1-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir.
+4.1. “Uşaqların icbari dispanserizasiyası haqqında” Azərbaycan Respublikası Qanununun 7.3-cü, 7.4-cü maddələrində, 7.5-ci maddəsinin birinci və ikinci cümlələrində, 7.8-ci maddəsinin birinci cümləsində, 8.1-ci maddəsində və 9.1-ci maddəsinin birinci cümləsində (hər iki halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+4.2. həmin Qanunun 7.1-ci maddəsinin birinci cümləsində, 7.2-ci, 7.6-cı maddələrində və 10.1-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+4.3. həmin Qanunun 7.5-ci maddəsinin ikinci cümləsində və 7.8-ci maddəsinin birinci cümləsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Səhiyyə Nazirliyi nəzərdə tutulur;
+4.4. həmin Qanunun 9.1-ci maddəsinin birinci cümləsində “orqan (qurum)” dedikdə birinci halda Tibbi Ərazi Bölmələrini İdarəetmə Birliyi, ikinci halda Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur;
+4.5. həmin Qanunun 7.3-cü, 7.4-cü maddələrində, 7.5-ci maddəsinin birinci cümləsində və 8.1-ci maddəsində “orqan (qurum)” dedikdə Tibbi Ərazi Bölmələrini İdarəetmə Birliyi nəzərdə tutulur.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 10 aprel 2013-cü il
 № 861
+
+[^1]: 18 iyul 2023-cü il tarixli 2228 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.4-cü və 4.5-ci bəndlərində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
