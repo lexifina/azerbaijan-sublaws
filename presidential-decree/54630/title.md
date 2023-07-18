@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=blue style='tab-interval:36.0pt'>
 “Təhlükə potensiallı obyektlərin təhlükəsiz istismarının təmin edilməsi sahəsində dövlət orqanlarının (qurumlarının) fəaliyyətinin əlaqələndirilməsi üzrə Koordinasiya Komissiyası haqqında Əsasnamə”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
