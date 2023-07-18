@@ -13,13 +13,24 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 2.1. “Şəkərli diabet xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun 5.1-ci maddəsində (hər iki halda) nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
 2.1-1. həmin Qanunun 4.1-ci, 6.1-ci, 7.1-ci, 7.2-ci və 7.3-cü maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir; [^2]
 2.2. həmin qanunun 4.2-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikası Prezidentinin İcra Aparatı həyata keçirir;
-2.3. həmin qanunun 5.1-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
-2.4. həmin qanunun 7.4-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Təhsil Nazirliyi öz səlahiyyətləri daxilində həyata keçirirlər.
+2.3. həmin Qanunun 5.1-ci maddəsində “orqan (qurum)” dedikdə birinci halda Tibbi Ərazi Bölmələrini İdarəetmə Birliyi, ikinci halda Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi və Azərbaycan Respublikasının Elm və Təhsil Nazirliyi nəzərdə tutulur.[^3]
+2.4. həmin qanunun 7.4-cü maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Təhsil Nazirliyi öz səlahiyyətləri daxilində həyata keçirirlər. [^4]
 3. Azərbaycan Respublikasının Nazirlər Kabineti müvafiq mərkəzi icra hakimiyyəti orqanlarının iştirakı ilə “Şəkərli diabet üzrə Dövlət Proqramı”nın üç ay müddətində hazırlanmasını və təsdiq edilməsini təmin etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 fevral 2004-cü il
 № 32
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 571)
+03 mart 2023-cü il tarixli 2050 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 345)
+18 iyul 2023-cü il tarixli 2226 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 951)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd 2.1-1-ci bənd hesab edilmişdir və yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
 [^2]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-1-ci bənddə “Şəkərli diabet xəstəliyinə tutulmuş şəxslərə dövlət qayğısı haqqında” Azərbaycan Respublikası Qanununun” sözləri “həmin Qanunun” sözləri ilə əvəz edilmişdir.
+[^3]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.3. həmin qanunun 5.1-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir;
+    03 mart 2023-cü il tarixli 2050 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+    18 iyul 2023-cü il tarixli 2226 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
+[^4]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bənd ləğv edilmişdir.
