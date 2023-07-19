@@ -19,8 +19,8 @@ I. Azərbaycan Respublikası Prezidentinin bəzi fərmanlarına və sərəncamla
 7.4. 3.19-cu bənddə "müvafiq nazirliyi yaradılanadək Azərbaycan Dövlət Dəmir Yolu" sözləri "Nəqliyyat Nazirliyi" sözləri ilə əvəz edilsin;
 7.5. 3.20-ci bənddə "müvafiq nazirliyi yaradılanadək Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi" sözləri "Nəqliyyat Nazirliyi" sözləri ilə əvəz edilsin;
 7.6. 3.21-ci bənddə "Nazirlər Kabineti yanında Mənzil-Kommunal Təsərrüfatı Komitəsi" sözləri "Nəqliyyat Nazirliyi" sözləri ilə əvəz edilsin.
-8. Azərbaycan Respublikası Prezidentinin 2001-ci il 18 sentyabr tarixli 583 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi haqqında Əsasnamə"nin (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 9, maddə 598; Azərbaycan Respublikası Prezidentinin 2004-cü il 12 fevral tarixli 33 nömrəli Fərmanı) 10.53-cü bəndi çıxarılsın.
-9. Azərbaycan Respublikası Prezidentinin 2001-ci il 3 noyabr tarixli 596 nömrəli Fərmanı ilə təsdiq edilmiş "Reklam yayımına icazə (razılıq) verilməsi Qaydalan"nın (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 11, maddə 704; 2003-cü il, № 10, maddə 563) 3.1-ci və 3.5-ci bəndlərində "Azəravtoyol" Dövlət Şirkəti" sözləri "Nəqliyyat Nazirliyi" sözləri ilə əvəz edilsin.
+8. Azərbaycan Respublikası Prezidentinin 2001-ci il 18 sentyabr tarixli 583 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi haqqında Əsasnamə"nin (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 9, maddə 598; Azərbaycan Respublikası Prezidentinin 2004-cü il 12 fevral tarixli 33 nömrəli Fərmanı) 10.53-cü bəndi çıxarılsın. [^1]
+9. Azərbaycan Respublikası Prezidentinin 2001-ci il 3 noyabr tarixli 596 nömrəli Fərmanı ilə təsdiq edilmiş "Reklam yayımına icazə (razılıq) verilməsi Qaydalan"nın (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 11, maddə 704; 2003-cü il, № 10, maddə 563) 3.1-ci və 3.5-ci bəndlərində "Azəravtoyol" Dövlət Şirkəti" sözləri "Nəqliyyat Nazirliyi" sözləri ilə əvəz edilsin. [^2]
 10. Azərbaycan Respublikası Prezidentinin 2002-ci il 17 avqust tarixli 753 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasında kiçik və orta sahibkarlığın inkişafının Dövlət Proqramı (2002-2005-ci illər)"nın (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 8, maddə 473) "Azərbaycan Respublikasında kiçik və orta sahibkarlığın inkişafının Dövlət Proqramı (2002-2005-ci illər) üzrə həyata keçiriləcək, əsas tədbirlər"inin 5.9-cu bəndinə aşağıdakı əlavə və dəyişiklik edilsin:
 10.1. "Gənclər, İdman və Turizm Nazirliyi" sözlərindən sonra "Nəqliyyat Nazirliyi" sözləri əlavə edilsin;
 10.2. "Azəravtoyol" DK" sözləri çıxarılsın.
@@ -40,3 +40,10 @@ II. Bu Fərman dərc olunduğu gündən qüvvəyə minir.
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 10 dekabr 2004-cü il
 № 159
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 mart 2020-ci il tarixli 975 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 aprel 2020-ci il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №3, maddə 251)
+2. 19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyul 2023-cü il, “Xalq” qəzeti, 20 iyul 2023-cü il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 957)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 mart 2020-ci il tarixli 975 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8-ci bənd ləğv edilmişdir.
+[^2]: 19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 9-cu bənd ləğv edilmişdir.
