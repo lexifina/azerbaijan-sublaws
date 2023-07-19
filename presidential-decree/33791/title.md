@@ -60,7 +60,7 @@ NİZAMNAMƏSİ
 3.2.20. xüsusi bülletenlərin və digər nəşrlərin buraxılması;
 3.2.21. Cəmiyyətin fəaliyyəti haqqında əhalinin məlumatlandırılması və bu məqsədlə Cəmiyyətin internet saytının yaradılması.
 3.3. Cəmiyyət məqsəd və fəaliyyət istiqamətləri ilə əlaqədar qanunvericiliklə qadağan olunmayan digər fəaliyyət sahələri ilə məşğul ola bilər.
-3.4. Cəmiyyət bu Nizamnamə ilə müəyyən edilmiş məqsədlər üçün lisenziya tələb olunan fəaliyyət növü ilə yalnız belə lisenziya aldıqdan sonra məşğul ola bilər.
+3.4. Cəmiyyət bu Nizamnamə ilə müəyyən edilmiş məqsədlər üçün lisenziya və ya icazə tələb olunan fəaliyyət növü ilə yalnız belə lisenziya və ya icazə aldıqdan sonra məşğul ola bilər.[^1]
 4. Cəmiyyətin nizamnamə kapitalı və əmlakı
 4.1. Cəmiyyətin nizamnamə kapitalı bu Nizamnaməyə uyğun olaraq, təsisçinin qərarı ilə Cəmiyyətin mülkiyyətinə verilmiş və qanunla müəyyən edilmiş qaydada qiymətləndirilmiş aktivlərin balans dəyərindən təşkil olunur.
 4.2. Cəmiyyətin əmlakı əsas fondlardan, dövriyyə vəsaitlərindən və digər maddi və qeyri-maddi aktivlərdən ibarətdir. Cəmiyyətin əmlakı onun müstəqil balansında əks olunur. Cəmiyyət öz əmlakı üzərində sahiblik, istifadə və sərəncam vermək hüquqlarını həyata keçirir.
@@ -176,3 +176,8 @@ Cəmiyyətin maliyyə-təsərrüfat fəaliyyətinin müstəqil (kənar) auditi A
 12.1.5. Cəmiyyətin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Cəmiyyətin aktivlərinin 5 faizini və daha çox hissəsini təşkil edən əqdin bağlanması haqqında qəbul edilmiş qərarlar.
 13. Cəmiyyətin ləğvi və yenidən təşkili
 Cəmiyyətin ləğvi və yenidən təşkili Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 iyul 2023-cü il tarixli 2233 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyul 2023-cü il, “Xalq” qəzeti, 20 iyul 2023-cü il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 958)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 iyul 2023-cü il tarixli 2233 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Ərzaq məhsullarının tədarükü və təchizatı” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.4-cü bəndinə (hər iki halda) “lisenziya” sözündən sonra “və ya icazə” sözləri əlavə edilmişdir.
