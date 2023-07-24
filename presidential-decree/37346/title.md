@@ -9,8 +9,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Yanğın təhlükəsizliyi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 3. Müəyyən edilsin ki:
 3.1. “Yanğın təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun 14-cü maddəsinin dördüncü hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
-3.2. “Yanğın təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun 14-cü maddəsinin dördüncü hissəsində nəzərdə tutulmuş elmi təşkilat Azərbaycan Milli Elmlər Akademiyasıdır.
+3.2. “Yanğın təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun 14-cü maddəsinin dördüncü hissəsində nəzərdə tutulmuş elmi təşkilat Azərbaycan Milli Elmlər Akademiyasıdır.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 dekabr 2017-ci il
 № 1720
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyul 2023-cü il tarixli 2240 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2023-cü il, “Xalq” qəzeti, 25 iyul 2023-cü il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 965)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyul 2023-cü il tarixli 2240 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsi ləğv edilmişdir.
