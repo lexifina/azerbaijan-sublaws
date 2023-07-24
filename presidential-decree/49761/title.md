@@ -1,7 +1,7 @@
 “Ümumi təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 13 may tarixli 535-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamənin təsdiq edilməsi barədə” 2005-ci il 1 mart tarixli 203 nömrəli, “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin təsdiq edilməsi barədə” 2012-ci il 6 iyun tarixli 648 nömrəli fərmanlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Ümumi təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 13 may tarixli 535-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
-1. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 mart tarixli 203 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 3, maddə 161, № 12, maddə 1102; 2007, № 10, maddə 947; 2008, № 11, maddə 970; 2009, № 12, maddə 983; 2010, № 2, maddə 83; 2011, № 2, maddə 85; 2012, № 4, maddə 291, № 6, maddə 531, № 9, maddə 854; 2016, № 11, maddə 1805; 2017, № 7, maddə 1355, № 12 (I kitab), maddə 2312; 2019, № 3, maddə 403, № 5, maddə 848, № 11, maddə 1718; 2020, № 7, maddələr 868, 895, № 9, maddə 1139, № 12 (I kitab), maddə 1469; 2021, № 2, maddə 124; № 12, maddə 1365; 2022, № 2, maddə 103) ilə təsdiq edilmiş “Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
+1. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 mart tarixli 203 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 3, maddə 161, № 12, maddə 1102; 2007, № 10, maddə 947; 2008, № 11, maddə 970; 2009, № 12, maddə 983; 2010, № 2, maddə 83; 2011, № 2, maddə 85; 2012, № 4, maddə 291, № 6, maddə 531, № 9, maddə 854; 2016, № 11, maddə 1805; 2017, № 7, maddə 1355, № 12 (I kitab), maddə 2312; 2019, № 3, maddə 403, № 5, maddə 848, № 11, maddə 1718; 2020, № 7, maddələr 868, 895, № 9, maddə 1139, № 12 (I kitab), maddə 1469; 2021, № 2, maddə 124; № 12, maddə 1365; 2022, № 2, maddə 103) ilə təsdiq edilmiş “Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:[^1]
 1.1. 8.16-cı bənddə “ümumtəhsil internat məktəbləri” sözləri “ümumi təyinatlı internat tipli ümumtəhsil məktəbi” sözləri ilə və “inteqrasiya təlimli internat tipli təhsil müəssisələri” sözləri “inteqrasiya təlimli internat tipli ümumtəhsil məktəbi” sözləri ilə əvəz edilsin;
 1.2. aşağıdakı məzmunda 8.36-1-ci və 8.36-2-ci bəndlər əlavə edilsin:
 “8.36-1. təhsilverənlərin etik davranış qaydalarını təsdiq edir;
@@ -12,3 +12,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 8 iyun 2022-ci il
 № 1710
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2023-cü il, “Xalq” qəzeti, 25 iyul 2023-cü il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 966)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.

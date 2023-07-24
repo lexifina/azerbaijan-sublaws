@@ -10,7 +10,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 "3.45. yetkinlik yaşına çatmayanlara və onların ailələrinə sosial xidmətlər göstərən müəssisə və xidmətlərin fəaliyyətinə sosial reabilitasiyanın müasir metodikalarını və texnologiyalarını tətbiq edir.".
 3. Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə"nin (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 6, maddə 416; 2004-cü il, № 6, maddə 440, №9, maddə 674; 2005-ci il, №6, maddə 491) 3.1.12-ci bəndi aşağıdakı redaksiyada verilsin:
 "3.1.12. yetkinlik yaşına çatmayanların baxımsızlığının və hüquq pozuntularının profilaktikası haqqında Azərbaycan Respublikasının qanunvericiliyi ilə daxili işlər orqanlarına həvalə edilən məsələləri həll edir, o cümlədən yetkinlik yaşına çatmayanların baxımsızlığının qarşısının alınmasında digər dövlət orqanları və qeyri-hökumət təşkilatları ilə birlikdə iştirak edir;".
-4. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 mart tarixli 203 nömrəli fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamə"yə (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 3, maddə 161) aşağıdakı əlavə və dəyişiklik edilsin:
+4. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 mart tarixli 203 nömrəli fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamə"yə (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 3, maddə 161) aşağıdakı əlavə və dəyişiklik edilsin: [^1]
 4.1. 8.10-cu bəndə "təsdiq edir," sözlərindən sonra "yetkinlik yaşına çatmayanlarda cəmiyyətə və qanunlara hörmət ruhunda davranışın formalaşdırılmasına yönəldilmiş proqram və metodikalar işləyib hazırlayır və onları təhsil müəssisələrinin işində tətbiq edir," sözləri əlavə edilsin;
 4.2. 8.16-cı bənd aşağıdakı redaksiyada verilsin:
 "8.16.açıq və qapalı tipli xüsusi təlim-tərbiyə müəssisələri, təhsil müəssisələri, uşaq evləri və internat məktəbləri şəbəkəsinin yaradılması, habelə inkişafında və ya davranışında qüsur olan yetkinlik yaşına çatmayanlara pedaqoji və digər yardım göstərən müəssisələrin inkişafı üçün tədbirlər görür, aidiyyəti icra hakimiyyəti orqanlarının iştirakı ilə ciddi tərbiyə şəraitinə ehtiyacı olan, sağlamlıq imkanları məhdud" (xüsusi qayğıya ehtiyacı olan) uşaq və yeniyetmələrin təhsilini təşkil edir, inkişafında qüsurlar olan yetkinlik yaşına çatmayanları aşkar edən psixoloji-tibbi-pedaqoji komissiyalar yaradır, habelə Azərbaycan Respublikasının qanunvericiliyi ilə yetkinlik yaşına çatmayanların baxımsızlığının və hüquq pozuntularının profilaktikası sahəsində təhsil orqanlarına həvalə edilən digər məsələləri həll edir;".
@@ -22,3 +22,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 dekabr 2005-ci il
 № 333
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2023-cü il, “Xalq” qəzeti, 25 iyul 2023-cü il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 966)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.

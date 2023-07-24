@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamənin təsdiq edilməsi barədə” 2005-ci il 1 mart tarixli 203 nömrəli, “Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2009-cu il 5 sentyabr tarixli 156 nömrəli, “Yerli icra hakimiyyətləri haqqında Əsasnamə”nin təsdiq edilməsi barədə” 2012-ci il 6 iyun tarixli 648 nömrəli, “Lisenziyalaşdırma sahəsində bəzi tədbirlər haqqında” 2015-ci il 21 dekabr tarixli 713 nömrəli, “Azərbaycan Respublikasının Təhsil Nazirliyi yanında Peşə Təhsili üzrə Dövlət Agentliyinin yaradılması və fəaliyyətinin təmin edilməsi haqqında” 2016-cı il 20 aprel tarixli 869 nömrəli və “Milli iqtisadiyyat və iqtisadiyyatın əsas sektorları üzrə strateji yol xəritələrinin təsdiq edilməsi haqqında” 2016-cı il 6 dekabr tarixli 1138 nömrəli fərmanlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Prezidentinin aşağıdakı fərmanlarını “Peşə təhsili haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırmaq məqsədi ilə qərara alıram:
-1. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 mart tarixli 203 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 3, maddə 161, № 12, maddə 1102; 2007, № 10, maddə 947; 2008, № 11, maddə 970; 2009, № 12, maddə 983; 2010, № 2, maddə 83; 2011, № 2, maddə 85; 2012, № 4, maddə 291, № 6, maddə 531, № 9, maddə 854; 2016, № 11, maddə 1805; 2017, № 7, maddə 1355, № 12 (I kitab), maddə 2312; Azərbaycan Respublikası Prezidentinin 2019-cu il 1 mart tarixli 562 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
+1. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 mart tarixli 203 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 3, maddə 161, № 12, maddə 1102; 2007, № 10, maddə 947; 2008, № 11, maddə 970; 2009, № 12, maddə 983; 2010, № 2, maddə 83; 2011, № 2, maddə 85; 2012, № 4, maddə 291, № 6, maddə 531, № 9, maddə 854; 2016, № 11, maddə 1805; 2017, № 7, maddə 1355, № 12 (I kitab), maddə 2312; Azərbaycan Respublikası Prezidentinin 2019-cu il 1 mart tarixli 562 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikasının Təhsil Nazirliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin: [^1]
 1.1. 8.22-ci bənddə “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilsin;
 1.2. 8.31-ci bənddə “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilsin və həmin bənddən “və şagird” sözləri çıxarılsın;
 1.3. 8.37-ci bənd üzrə:
@@ -27,3 +27,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 may 2019-cu il
 № 696
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2023-cü il, “Xalq” qəzeti, 25 iyul 2023-cü il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 966)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
