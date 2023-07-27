@@ -1,0 +1,10 @@
+“Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 930-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 930-VIQD nömrəli Qanununun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki, Azərbaycan Respublikası Gömrük Məcəlləsinin 233-1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həyata keçirir.
+2. Azərbaycan Respublikasının Nazirlər Kabineti “Azərbaycan Respublikasının Gömrük Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 930-VIQD nömrəli Qanunundan irəli gələn məsələləri həll etsin.
+3. “Azərbaycan Respublikası Gömrük Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2011-ci il 15 sentyabr tarixli 499 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 9, maddə 793; 2014, № 5, maddə 477, № 9, maddə 1027, № 10, maddə 1194; 2016, № 8, maddə 1384; 2017, № 3, maddə 384, № 5, maddə 761, № 7, maddələr 1322, 1335, № 8, maddə 1521; 2018, № 5, maddə 906, № 9, maddə 1844, № 12 (I kitab), maddə 2609; 2020, № 5, maddə 560; 2021, № 6 (I kitab), maddə 596; 2022, № 5, maddə 470, № 8, maddə 844, № 12, maddə 1447) 28.4-cü bəndinə “224.4-cü,” sözlərindən sonra “233-1-ci,” sözləri əlavə edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 27 iyul 2023-cü il
+№2252
