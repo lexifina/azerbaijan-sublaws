@@ -631,6 +631,8 @@ QAYDALARI
 23. 2 fevral 2021-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 fevral 2021-ci il, № 27, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 193)
 24. 30 oktyabr 2021-ci il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1197)
 25. 4 aprel 2022-ci il tarixli 123 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 aprel 2022-ci il, № 68, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 374)
+26. 5 noyabr 2022-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 noyabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1346)
+27. 28 iyul 2023-cü il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2023-cü il, “Xalq” qəzeti, 30 iyul 2023-cü il, № 159, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1086)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə preambuladan “və Sənaye” sözləri çıxarılmışdır.
