@@ -23,7 +23,7 @@ Azərbaycan Teatr Xadimləri İttifaqının sədri
 Azərbaycan Memarlar İttifaqının sədri
 İsa Həbibbəyli – Azərbaycan Milli Elmlər Akademiyasının vitse-prezidenti
 Xoşbəxt Yusifzadə –Azərbaycan Respublikası Dövlət Neft Şirkətinin birinci vitse-prezidenti
-Tahir Salahov – Xalq rəssamı
+Tahir Salahov – Xalq rəssamı[^5]
 Ömər Eldarov – Xalq rəssamı.
 2. “Azərbaycan Respublikasının Heydər Əliyev Mükafatı Komissiyasının tərkibinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 14 noyabr tarixli 651 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik toplusu, 2007, №11, maddə 1099; 2014, №9, maddə 1027) ləğv edilsin.
 3. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
@@ -36,6 +36,8 @@ Bakı şəhəri, 8 aprel 2015-ci il
 2. 23 may 2018-ci il tarixli 91 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №5, maddə 959)
 3. 19 aprel 2021-ci il tarixli 1319 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 20 aprel 2021-ci il, № 81, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 324)
 4. 31 may 2022-ci il tarixli 1704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 472)
+5. 3 mart 2023-cü il tarixli 2048 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 mart 2023-cü il, “Xalq” qəzeti, 5 mart 2023-cü il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 343)
+6. 28 iyul 2023-cü il tarixli 2256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2023-cü il, “Xalq” qəzeti, 29 iyul 2023-cü il, № 158, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 981)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 aprel 2017-ci il tarixli 1347 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Komissiyanın üzvləri” hissəsində “Mehriban Əliyeva – Heydər Əliyev Fondunun prezidenti” sətri hissənin birinci sətri olmaqla, yeni redaksiyada verilmişdir.
@@ -86,3 +88,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Eldar Quliyev – Azərbaycan Peşəkar Kinorejissorlar Gildiyasının prezidenti
 [^3]: 3 mart 2023-cü il tarixli 2048 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsində “təhsil” sözü “elm və təhsil” sözləri ilə əvəz edilmişdir.
 [^4]: 31 may 2022-ci il tarixli 1704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^5]: 28 iyul 2023-cü il tarixli 2256 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinin “İsa Həbibbəyli – Azərbaycan Milli Elmlər Akademiyasının vitse-prezidenti” və “Tahir Salahov – Xalq rəssamı” abzasları ləğv edilmişdir.
