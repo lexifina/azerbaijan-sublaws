@@ -20,6 +20,8 @@ Bakı şəhəri, 14 oktyabr 1996-cı il
 1. 23 iyul 1998-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 7, maddə 476)
 2. 23 mart 2002-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 3, maddə 148)
 3. 2 iyun 2003-cü il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 6, maddə 342)
+4. 11 avqust 2003-cü il tarixli 104 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 8, maddə 460).
+5. 28 iyul 2023-cü il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2023-cü il, “Xalq” qəzeti, 30 iyul 2023-cü il, № 159, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1084)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 iyul 2023-cü il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.1-ci bəndində “Azəravtonəqliyyat” Dövlət Konserni” sözləri “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
