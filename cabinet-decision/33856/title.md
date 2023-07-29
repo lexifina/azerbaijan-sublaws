@@ -200,6 +200,8 @@ Qeyd. Bu strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 200
 1. 11 aprel 2019-cu il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2019-cu il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 4, maddə 756)
 2. 19 may 2020-ci il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 may 2020-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 653)
 3. 1 iyul 2020-ci il tarixli 234 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 iyul 2020-ci il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 964)
+4. 26 fevral 2022-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 187)
+5. 28 iyul 2023-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2023-cü il, “Xalq” qəzeti, 30 iyul 2023-cü il, № 159)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 3-cü hissə əlavə edilmişdir.
