@@ -173,7 +173,7 @@ Bakı şəhəri, 21 oktyabr 2022-ci il
 4.12.5. İdarə Heyətinin qərarları, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.13. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsi ilə müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Agentliyin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
-5.1. Agentliyin nizamnamə fondunun məbləği 6 778 392 (altı milyon yeddi yüz yetmiş səkkiz min üç yüz doxsan iki) manatdır.
+5.1. Agentliyin nizamnamə fondunun məbləği 6 783 392 (altı milyon yeddi yüz səksən üç min üç yüz doxsan iki) manatdır.[^1]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi digər əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, kreditlərdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
@@ -189,3 +189,8 @@ Bakı şəhəri, 21 oktyabr 2022-ci il
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 iyul 2023-cü il tarixli 2259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2023-cü il, “Xalq” qəzeti, 30 iyul 2023-cü il, № 159, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 984)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyul 2023-cü il tarixli 2259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnnovasiya və Rəqəmsal İnkişaf Agentliyinin Nizamnaməsi”nin 5.1-ci bəndində “6 778 392 (altı milyon yeddi yüz yetmiş səkkiz min üç yüz doxsan iki)” sözləri “6 783 392 (altı milyon yeddi yüz səksən üç min üç yüz doxsan iki)” sözləri ilə əvəz edilmişdir.
