@@ -8,10 +8,10 @@ Komissiyanın üzvləri:
 Azərbaycan Respublikası müdafiə nazirinin müavini
 Azərbaycan Respublikası səhiyyə nazirinin müavini
 Azərbaycan Respublikası əmək və əhalinin sosial müdafiəsi nazirinin müavini
-Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti rəisinin birinci müavini
+Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti rəisinin birinci müavini[^1]
 İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini
-Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin İdarə Heyəti sədrinin birinci müavini[^1]
-yerli icra hakimiyyəti başçılarının birinci müavinləri və ya müavinləri. [^2]
+Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin İdarə Heyəti sədrinin birinci müavini[^2]
+yerli icra hakimiyyəti başçılarının birinci müavinləri və ya müavinləri. [^3]
 Bakı şəhəri Nərimanov Rayon İcra Hakimiyyəti başçısının birinci müavini
 Bakı şəhəri Pirallahı Rayon İcra Hakimiyyəti başçısının birinci müavini
 Bakı şəhəri Nizami Rayon İcra Hakimiyyəti başçısının müavini
@@ -32,9 +32,11 @@ Bakı şəhəri, 2 oktyabr 2021-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 iyun 2022-ci il tarixli 220 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 iyun 2022-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 661)
 2. 20 dekabr 2022-ci il tarixli 446 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 21 dekabr 2022-ci il, “Xalq” qəzeti, 23 dekabr 2022-ci il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1550)
+3. 21 iyul 2023-cü il tarixli 236 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1075)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 20 dekabr 2022-ci il tarixli 446 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsindən “Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin İdarə Heyəti sədrinin birinci müavini” sözləri çıxarılmışdır.
-[^2]: 2 iyun 2022-ci il tarixli 220 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “Komissiyanın üzvləri” bölməsinin səkkizinci abzası yeni redaksiyada verilmişdir və doqquzuncu-iyirminci abzasları ləğv edilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+[^1]: 21 iyul 2023-cü il tarixli 236 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Komissiyanın üzvləri:” bölməsinin beşinci abzasından “birinci” sözü çıxarılmışdır.
+[^2]: 20 dekabr 2022-ci il tarixli 446 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsindən “Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin İdarə Heyəti sədrinin birinci müavini” sözləri çıxarılmışdır.
+[^3]: 2 iyun 2022-ci il tarixli 220 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “Komissiyanın üzvləri” bölməsinin səkkizinci abzası yeni redaksiyada verilmişdir və doqquzuncu-iyirminci abzasları ləğv edilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
     Bakı Şəhər İcra Hakimiyyəti başçısının müavini
