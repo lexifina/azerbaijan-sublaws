@@ -22,15 +22,15 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.6. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 3. Müəyyən edilsin ki:
 3.1. “Aqrar sığorta haqqında” Azərbaycan Respublikası Qanununun:
-3.1.1. 4.2-ci, 5.3-cü, 6.1-ci, 7.2-ci, 8.1-ci, 8.5-ci maddələrində, 10.1-ci maddəsinin birinci (hər iki halda) və ikinci cümlələrində, 10.2-ci maddəsinin birinci cümləsində (hər iki halda), 10.4-cü maddəsində, 13.2-ci maddəsinin ikinci cümləsində, 13.3-cü, 15.3-cü (hər iki halda) və 15.4-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+3.1.1. 4.2-ci, 5.3-cü, 6.1-ci, 7.2-ci, 8.1-ci, 8.5-ci maddələrində, 10.1-ci maddəsinin birinci (hər iki halda) və ikinci cümlələrində, 10.2-ci maddəsinin birinci cümləsində (hər iki halda), 10.4-cü maddəsində, 13.2-ci maddəsinin ikinci cümləsində, 13.3-cü, 15.3-cü (hər iki halda) və 15.4-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
 3.1.2. 8.1-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
 3.1.3. 4.2-ci, 5.3-cü, 6.1-ci, 7.2-ci maddələrində, 10.1-ci maddəsinin ikinci cümləsində, 13.2-ci maddəsinin ikinci cümləsində, 13.3-cü və 15.3-cü (ikinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
 3.1.4. 8.5-ci, 15.3-cü (birinci halda) və 15.4-cü maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Maliyyə Nazirliyi nəzərdə tutulur;
-3.1.5. 10.1-ci maddəsinin birinci cümləsində (birinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi nəzərdə tutulur;
-3.1.6. 10.1-ci maddəsinin birinci cümləsində (ikinci halda), 10.2-ci maddəsinin birinci cümləsində (birinci halda) və 10.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur;
-3.1.7. 10.2-ci maddəsinin birinci cümləsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi nəzərdə tutulur;
+3.1.5. 10.1-ci maddəsinin birinci cümləsində (birinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi nəzərdə tutulur;[^2]
+3.1.6. 10.1-ci maddəsinin birinci cümləsində (ikinci halda), 10.2-ci maddəsinin birinci cümləsində (birinci halda) və 10.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur;[^3]
+3.1.7. 10.2-ci maddəsinin birinci cümləsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi nəzərdə tutulur;[^4]
 3.2. Fondun ilkin nizamnamə kapitalı 1 000 000 (bir milyon) manatdır və dövlət büdcəsinin vəsaiti hesabına formalaşır;
-3.3. Fondda ictimai əsaslarla fəaliyyət göstərən və 5 üzvdən – Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin (2 nəfər), Azərbaycan Respublikası Maliyyə Nazirliyinin (1 nəfər), Azərbaycan Respublikası Maliyyə Bazarlarına Nəzarət Palatasının (1 nəfər) və fermerlər assosiasiyasının (1 nəfər) nümayəndələrindən ibarət Himayəçilik Şurası yaradılır. Fondun Himayəçilik Şurasının sədri Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin nümayəndəsidir;
+3.3. Fondda ictimai əsaslarla fəaliyyət göstərən və 5 üzvdən – Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin (2 nəfər), Azərbaycan Respublikası Maliyyə Nazirliyinin (1 nəfər), Azərbaycan Respublikası Mərkəzi Bankının (1 nəfər) və fermerlər assosiasiyasının (1 nəfər) nümayəndələrindən ibarət Himayəçilik Şurası yaradılır. Fondun Himayəçilik Şurasının sədri Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin nümayəndəsidir;[^5]
 3.4. Fondun fəaliyyətinin idarə edilməsi qaydası ilə bağlı digər məsələlər Azərbaycan Respublikası Mülki Məcəlləsinin 115.6-cı maddəsinə uyğun olaraq onun nizamnaməsi ilə tənzimlənir.
 4. Fondda təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 4.1. Azərbaycan Respublikasının Prezidentinə:
@@ -58,3 +58,12 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 avqust 2019-cu il
 № 809
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+31 iyul 2023-cü il tarixli 2269 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 iyul 2023-cü il, “Azərbaycan” qəzeti, 2 avqust 2023-cü il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 994)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 iyul 2023-cü il tarixli 2269 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.1-ci yarımbənddən birinci və ikinci hallarda “(hər iki halda)” və “10.4-cü maddəsində” sözləri çıxarılmışdır.
+[^2]: 31 iyul 2023-cü il tarixli 2269 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.5-ci yarımbənddən “(birinci halda)” sözləri çıxarılmışdır.
+[^3]: 31 iyul 2023-cü il tarixli 2269 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.6-cı yarımbənd ləğv edilmişdir.
+[^4]: 31 iyul 2023-cü il tarixli 2269 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.7-ci yarımbənddən “(ikinci halda)” sözləri çıxarılmışdır.
+[^5]: 31 iyul 2023-cü il tarixli 2269 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndin birinci cümləsində “Maliyyə Bazarlarına Nəzarət Palatasının” sözləri “Mərkəzi Bankının” sözləri ilə əvəz edilmişdir.
