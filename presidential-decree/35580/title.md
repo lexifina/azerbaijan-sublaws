@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
 2.1. “Valyuta tənzimi haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin 5-ci hissəsində və 13-10.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
-2.2. həmin Qanunun 3-cü maddəsinin 9-cu hissəsində və 13-1.2.6-cı maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Vergilər Nazirliyi həyata keçirir; [^2]
+2.2. “Valyuta tənzimi haqqında” Azərbaycan Respublikası Qanununun 9-cu maddəsinin 3-cü, 11-ci maddəsinin 4-cü hissələrində və 13-1.2.6-cı maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;[^2]
 2.3. həmin Qanunun 13-1.2.7-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir;
 2.4. həmin Qanunun 13-11.1-ci maddəsində “rəsmi dövri mətbu nəşr” dedikdə “Azərbaycan” və “Xalq qəzeti” qəzetləri nəzərdə tutulur;
 2.5. həmin Qanunun 13-10.1-ci maddəsində nəzərdə tutulmuş girov vəsaitinin məbləği:
@@ -31,10 +31,15 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 18 may 2017-ci il
 № 1415
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1 mart 2019-cu il tarixli 567 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 3 mart 2019-cu il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №3, maddə 408)
-21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 22 dekabr 2021-ci il, № 278, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1373)
+1. 1 mart 2019-cu il tarixli 567 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 3 mart 2019-cu il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №3, maddə 408)
+2. 21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (“Azərbaycan” qəzeti 22 dekabr 2021-ci il, № 278, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1373)
+3. 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti, 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 856)
+4. 1 avqust 2023-cü il tarixli 2275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2023-cü il, “Azərbaycan” qəzeti, 3 avqust 2023-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1142)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 mart 2019-cu il tarixli 567 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “, 13-2.5-ci və 13-10.1-ci maddələrində” sözləri “və 13-10.1-ci maddəsində” sözləri ilə əvəz edilmişdir.
+    1 avqust 2023-cü il tarixli 2275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci, 2.3-cü və 2.5-ci bəndlər ləğv edilmişdir.
 [^2]: 21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2.2-ci bənddən “3-cü maddəsinin 9-cu hissəsində və” sözləri çıxarılmışdır.
+    3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “Qanunun” sözündən sonra “9-cu maddəsinin 3-cü, 11-ci maddəsinin 4-cü hissələrində və” sözləri əlavə edilmişdir və həmin bənddə “Vergilər” sözü “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat” sözləri ilə əvəz edilmişdir.
+    1 avqust 2023-cü il tarixli 2275 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “həmin Qanunun” sözləri “Valyuta tənzimi haqqında” Azərbaycan Respublikası Qanununun” sözləri ilə əvəz edilmişdir.
 [^3]: 21 dekabr 2021-ci il tarixli 1508 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 3.1.2-ci yarımbənd ləğv edilmişdir.
