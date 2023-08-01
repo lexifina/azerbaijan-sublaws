@@ -1,0 +1,10 @@
+“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 16 dekabr tarixli 695-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin 2007-ci il 11 aprel tarixli 564 nömrəli Fərmanı ilə təsdiq edilmiş “Daşınar əmlakın rəsmi reyestrlərində qeydiyyata alınan əmlak növlərinin və onların qeydiyyatını aparan inzibati orqanların Siyahısı”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 16 dekabr tarixli 695-VIQD nömrəli Qanununun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Azərbaycan Respublikası Prezidentinin 2007-ci il 11 aprel tarixli 564 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 4, maddə 326; 2008, № 6, maddə 495, № 11, maddələr 969, 980; 2013, № 6, maddə 656; 2014, № 10, maddə 1176; 2016, № 2 (II kitab), maddə 243, № 3, maddə 457, № 8, maddə 1376; 2017, № 8, maddə 1521; 2018, № 2, maddə 208, № 9, maddə 1840; 2020, № 9, maddə 1140; 2021, № 1, maddə 38; 2022, № 5, maddə 469, № 8, maddə 845) ilə təsdiq edilmiş “Daşınar əmlakın rəsmi reyestrlərində qeydiyyata alınan əmlak növlərinin və onların qeydiyyatını aparan inzibati orqanların Siyahısı”nın 2-ci hissəsinə “və daha çox,” sözlərindən sonra “yaxud” sözü əlavə edilsin.
+2. Azərbaycan Respublikasının Nazirlər Kabineti “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 16 dekabr tarixli 695-VIQD nömrəli Qanunundan irəli gələn məsələləri həll etsin.
+3. Bu Fərmanın 1-ci hissəsi “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 16 dekabr tarixli 695-VIQD nömrəli Qanunu ilə eyni gündə qüvvəyə minir.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 1 fevral 2023-cü il
+№ 2019
