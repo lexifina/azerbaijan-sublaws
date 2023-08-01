@@ -9,8 +9,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Poçt haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 3. Müəyyən edilsin ki:
 3.1. “Poçt haqqında” Azərbaycan Respublikası Qanununun 1.0.21-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
-3.2. həmin Qanunun 1.0.21-ci maddəsində “qurum” dedikdə, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur.
+3.2. həmin Qanunun 1.0.21-ci maddəsində “qurum” dedikdə, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 10 mart 2016-cı il
 № 831
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 avqust 2023-cü il tarixli 2273 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2023-cü il, “Azərbaycan” qəzeti, 3 avqust 2023-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1140)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 avqust 2023-cü il tarixli 2273 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsi ləğv edilmişdir.
