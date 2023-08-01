@@ -177,7 +177,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 5.44-2. həmin Məcəllənin 428-1-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Dövlət Turizm Agentliyi baxır;[^109]
 5.45. həmin Məcəllənin 430.1-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə həmin işlər üzrə inzibati icraata başlamış Azərbaycan Respublikasının Daxili İşlər Nazirliyi və ya Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi baxır;
 5.46. həmin Məcəllənin 430.2, 449-1, 460, 461, 467 və 545-ci maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi baxır;[^110]
-5.47. həmin Məcəllənin 433.0.1, 434, 439-1 və 440-cı maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Mərkəzi Bankı baxır;[^111]
+5.47. həmin Məcəllənin 414–427, 428.8, 430.3, 430.4, 433, 435, 436, 438.1, 439, 439-1, 440.1, 440.2, 463, 468, 470, 472–476, 478 və 548-ci maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Mərkəzi Bankı baxır;[^111]
 5.48. həmin Məcəllənin 432.1-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə fiziki şəxslərə və dini qurumlar istisna olmaqla digər qeyri-kommersiya qurumlarına münasibətdə Azərbaycan Respublikasının Ədliyyə Nazirliyi, kommersiya hüquqi şəxslərinə və publik hüquqi şəxslərə münasibətdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi baxır; [^112]
 5.49. həmin Məcəllənin 432.2-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi baxır;
 5.50. həmin Məcəllənin 432.4-cü maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə qeyri-hökumət təşkilatlarına, xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəliklərinə münasibətdə Azərbaycan Respublikasının Ədliyyə Nazirliyi, banklara münasibətdə Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası baxır;[^113]
@@ -591,6 +591,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^111]: 17 mart 2016-cı il tarixli 839 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.47-ci bənddə “430.3, 430.4, 433–440 və 463-cü” sözləri “433.0.1 və 434-cü” sözləri ilə əvəz edilmişdir.
     13 iyul 2021-ci il tarixli 1390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.47-ci bənddə “və 434-cü” sözləri “, 434 və 440-cı” sözləri ilə əvəz edilmişdir.
     30 dekabr 2022-ci il tarixli 1952 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.47-ci bəndə “434” rəqəmlərindən sonra “, 439-1” rəqəmləri əlavə edilmişdir.
+    1 avqust 2023-cü il tarixli 2272 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.47-ci bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5.47. həmin Məcəllənin 433.0.1, 434, 439-1 və 440-cı maddələrində nəzərdə tutulmuş inzibati xətalar haqqında işlərə Azərbaycan Respublikasının Mərkəzi Bankı baxır;
 [^112]: 17 mart 2016-cı il tarixli 839 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.50-ci bənddə “Mərkəzi Bankı” sözləri “Maliyyə Bazarlarına Nəzarət Palatası” sözləri ilə əvəz edilmişdir.
     19 iyul 2017-ci il tarixli 1536 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.48-ci bəndinə “şəxslərinə” sözündən sonra “və publik hüquqi şəxslərə” sözləri əlavə edilmişdir.
 [^113]: 17 mart 2016-cı il tarixli 839 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.50-ci bənddə “Mərkəzi Bankı” sözləri “Maliyyə Bazarlarına Nəzarət Palatası” sözləri ilə əvəz edilmişdir.
