@@ -1,0 +1,13 @@
+AZƏRBAYCAN RESPUBLİKASI DAXİLİ İŞLƏR NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-13/Q31/2023
+Bakı şəhəri 28 iyul 2023-cü il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2017-ci il 16 fevral tarixli Q8-001-17 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında cinayətlərin vahid uçotunun aparılması qaydaları haqqında Təlimat”da dəyişiklik edilməsi barədə
+“Azərbaycan Respublikasının Əmək Məcəlləsində, Azərbaycan Respublikasının Ailə Məcəlləsində, Azərbaycan Respublikasının Cinayət Məcəlləsində, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində, “Uşaq hüquqları haqqında”, “Vəkillər və vəkillik fəaliyyəti haqqında”, “Təhsil haqqında”, “Sosial xidmət haqqında”, “Azərbaycan Respublikasında dövlət daktiloskopik və genom qeydiyyatı haqqında” və “Ümumi təhsil haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 776-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 17 fevral tarixli 164s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.6-cı bəndini rəhbər tutub, Kollegiya
+Q Ə R A R A A L I R:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2017-ci il 16 fevral tarixli Q8-001-17 nömrəli Qərarı (2018-ci il 28 fevral tarixli Q10-001-18 nömrəli, 2018-ci il 4 aprel tarixli Q19-001-18 nömrəli, 2019-cu il 8 yanvar tarixli Q7-001-19 nömrəli, 2019-cu il 2 dekabr tarixli Q45-001-19 nömrəli, 2020-ci il 19 oktyabr tarixli Q37-001-20 nömrəli, 2022-ci il 21 noyabr tarixli Q26-001-22 nömrəli, 2023-cü il 23 may tarixli 3-13/Q20/2023 nömrəli və 2023-cü il 5 iyun tarixli 3-13/Q25/2023 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Azərbaycan Respublikasında cinayətlərin vahid uçotunun aparılması qaydaları haqqında Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. 4.1.12-ci yarımbəndin ikinci abzasında “əxlaqsız” sözü “on altı yaşına çatmayan şəxsə qarşı əxlaqsız” sözləri ilə əvəz edilsin;
+1.2. Təlimata 1 nömrəli əlavənin “18. Tövsifə əlavə qeydlər” hissəsində və Təlimata 5 nömrəli əlavənin “25. Tövsifə əlavə qeydlər” hissəsində “fahişəliyə” sözündən sonra “, pornoqrafiya tamaşalarında iştirak etməyə” sözləri əlavə edilsin.
+2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Qərar respublika daxili işlər orqanlarında elan edilsin.
+Kollegiyanın sədri general-polkovnik | Vilayət Eyvazov
