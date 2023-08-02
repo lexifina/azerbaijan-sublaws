@@ -73,7 +73,7 @@ Bu Qayda “Dövlət borcu haqqında” Azərbaycan Respublikası Qanununun 3.1-
 5.1.1. müvəkkil kredit təşkilatı ilə sahibkarlıq subyekti arasında bağlanılmış kredit müqaviləsi əsasında verilmiş zəmanət bu Qaydanın 10.4.1–10.4.4-cü yarımbəndlərində nəzərdə tutulan hallarda ləğv ediləcəyi təqdirdə, faiz subsidiyası həcmində kredit faizlərini aşağı salmaq öhdəliyinin təsbit olunması;
 5.1.2. zəmanət verilmiş kredit üzrə öhdəliyin icra edilməsi üçün sahibkarlıq subyektinə qarşı tələb hüquqlarının Fonda güzəşt edilməsi.
 5.2. Hər bir müvəkkil kredit təşkilatı üçün onun müraciəti əsasında Fond limit müəyyən edir. Müvəkkil kredit təşkilatının müraciəti əsasında 30 (otuz) təqvim günü ərzində Fondun qərarı ilə ona əlavə limit müəyyən edilə bilər. Müvəkkil kredit təşkilatı tərəfindən istifadə edilməmiş limit Fondun qərarı ilə azaldıla və ya ləğv edilə bilər.
-5.3. Fond müvəkkil kredit təşkilatlarına limitlərin ayrılması məqsədilə onların prudensial və bank statistikası hesabatlarından zəruri olan göstəricilər (maliyyə statistik göstəriciləri) barədə məlumat almaq üçün Azərbaycan Respublikasının Mərkəzi Bankına müraciət edir.
+5.3. Fond müvəkkil kredit təşkilatlarına limitlərin ayrılması məqsədilə onların prudensial və bank statistikası hesabatlarından zəruri olan göstəricilər (maliyyə statistik göstəriciləri) barədə məlumat almaq üçün Azərbaycan Respublikasının Mərkəzi Bankına müraciət edir.[^1]
 6. Zəmanətin və faiz subsidiyasının verilməsi qaydası
 6.1. Zəmanət və faiz subsidiyası aşağıdakı qaydada verilir:
 6.1.1. sahibkarlıq subyekti zəmanətlə kredit almaq üçün müvəkkil kredit təşkilatını seçməklə, informasiya sistemi vasitəsilə Fonda müraciət edir;
@@ -209,3 +209,8 @@ Nazirliyi | İqtisadiyyat Nazirliyinin tabeliyində
 maliyyə naziri | Müşahidə Şurasının sədri
 _____________________________ | _____________________________
 M.Y. | M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 avqust 2023-cü il tarixli 2281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2023-cü il, “Xalq” qəzeti, 3 avqust 2023-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1148)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 avqust 2023-cü il tarixli 2281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İşğaldan azad edilmiş ərazilərdə fəaliyyət göstərən sahibkarlıq subyektlərinə verilən kreditlərin dövlət zəmanəti ilə təmin edilməsi və kredit faizlərinin subsidiyalaşdırılması Qaydası”nın 5.3-cü bəndi ləğv edilmişdir.
