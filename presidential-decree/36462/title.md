@@ -186,7 +186,7 @@ QAYDASI
 4.2.10. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi tərəfindən:
 1. “E-imza” sertifikatının verilməsi;
 2. “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa əsasən Azərbaycan Respublikasında tanınmış elektron imza sertifikatları;
-4.2.11. Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası tərəfindən:
+4.2.11. Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən:[^11]
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin müraciəti əsasında ixrac təşviqinin ixracatçının Azərbaycan Respublikasındakı bank hesabına köçürülməsini təsdiq edən sənədlər barədə məlumatlar.
 5. Portal vasitəsilə göstərilən digər xidmətlər
 5.1. İstifadəçilər icazələrlə və ya investisiya təşviqi sənədi ilə bağlı qəbul edilmiş inzibati aktlardan portal vasitəsilə inzibati qaydada şikayət verə bilərlər. Həmin şikayətlərə inzibati orqan qanunla nəzərdə tutulmuş qaydada və müddətdə baxır, nəticə barədə qəbul edilmiş inzibati aktı istifadəçinin portaldakı elektron kabinetinə göndərir və portal vasitəsilə bu barədə onun elektron poçt ünvanına məlumat ötürülür.
@@ -291,3 +291,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^8]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinə yeni məzmunda 4-cü və 5-ci abzaslar əlavə edilmişdir.
 [^9]: 29 yanvar 2021-ci il tarixli 1274 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.4-cü yarımbəndindən “və Turizm” sözləri çıxarılmışdır.
 [^10]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”də 4.2.9-cu yarımbənd ləğv edilmişdir.
+[^11]: 2 avqust 2023-cü il tarixli 2280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.11-ci yarımbəndində “Maliyyə Bazarlarına Nəzarət Palatası” sözləri “Mərkəzi Bankı” sözləri ilə əvəz edilmişdi.

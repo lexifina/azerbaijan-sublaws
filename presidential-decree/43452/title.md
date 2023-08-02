@@ -106,7 +106,7 @@ Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Borcunun və 
 4.0.14. müvafiq sahədə ixtisaslı kadrların, mütəxəssislərin hazırlanması və ixtisaslarının artırılması fəaliyyətində iştirak etmək;
 4.0.15. ölkənin maliyyə-bank və ödəniş sistemində mühüm rol oynayan maliyyə və bank təşkilatlarına, habelə strateji əhəmiyyətli qeyri-maliyyə təsərrüfat subyektlərinə müddətli likvidlik (onlarda müddətli depozitlər yerləşdirmək və ya buraxdığı müddətli borc kağızları almaq) təqdim etmək məqsədilə həmin təşkilatlardan zəruri sənədləri və məlumatları tələb etmək;
 4.0.16. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı araşdırmalar aparmaq, işçi qruplar və komissiyalar yaratmaq;
-4.0.17. dövlət borcalmasının yuxarı hədləri çərçivəsində daxili və xarici maliyyə bazarlarında dövlət qiymətli kağızlarının emissiyasını həyata keçirmək, onların buraxılışlarını dövlət qeydiyyatına alınması üçün Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatasına təqdim etmək, habelə qiymətli kağızlar bazarlarından dövlət qiymətli kağızların geri alınmasını həyata keçirmək;
+4.0.17. dövlət borcalmasının yuxarı hədləri çərçivəsində daxili və xarici maliyyə bazarlarında dövlət qiymətli kağızlarının emissiyasını həyata keçirmək, onların buraxılışlarını dövlət qeydiyyatına alınması üçün Azərbaycan Respublikasının Mərkəzi Bankına təqdim etmək, habelə qiymətli kağızlar bazarlarından dövlət qiymətli kağızların geri alınmasını həyata keçirmək;[^1]
 4.0.18. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı konfranslar, müşavirələr, seminarlar keçirmək və digər tədbirlər təşkil etmək;
 4.0.19. xüsusi bülletenlər və digər nəşrlər buraxmaq;
 4.0.20. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
@@ -129,3 +129,5 @@ Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Borcunun və 
 5.5.11. Agentliyin fəaliyyəti barədə Nazirliyə mütəmadi olaraq hesabat verir;
 5.5.12. dövlət büdcəsindən ayrılan vəsaitin, büdcədənkənar xüsusi vəsaitin təyinatı üzrə xərclənməsini təmin edir, vəsait həddi nəzərə alınmaqla, Agentlik işçilərinin vəzifə maaşlarına müəyyən edilmiş əlavələrin, maddi yardım və mükafatların verilməsini təmin edir;
 5.5.13. Agentlik fəaliyyət istiqamətlərinə uyğun olaraq, elmi-texniki nailiyyətlərin və qabaqcıl təcrübənin öyrənilməsi, habelə həyata keçirilməsi üçün ictimai əsaslarla fəaliyyət göstərən elmi-texniki şuranın yaradılması barədə Nazirliyə təkliflər verir.
+
+[^1]: 2 avqust 2023-cü il tarixli 2280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Maliyyə Nazirliyi yanında Dövlət Borcunun və Maliyyə Öhdəliklərinin İdarə Edilməsi Agentliyi haqqında Əsasnamə”nin 4.0.17-ci yarımbəndində “Maliyyə Bazarlarına Nəzarət Palatasına” sözləri “Mərkəzi Bankına” sözləri ilə əvəz edilmişdir.
