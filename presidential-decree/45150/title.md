@@ -2,6 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, ölkə iqtisadiyyatında qeyri-neft sektoruna investisiya qoyuluşlarının və özəl sektorda fəaliyyət göstərən sahibkarlıq subyektlərinin maliyyə resurslarına çıxış imkanlarının artırılması ilə əlaqədar sahibkarlığın inkişafına dəstək mexanizminin təkmilləşdirilməsi, eləcə də Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun maliyyələşdirmə alətlərinin genişləndirilməsi məqsədilə qərara alıram:
 1. “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaiti hesabına güzəştli kreditlərin verilməsi Qaydası” təsdiq edilsin (əlavə olunur).
+* (Bu fərmanın 1-ci hissəsi Azərbaycan Respublikası Prezidentinin 2024-cü il 23 dekabr tarixli 258 nömrəli Fərmanına uyğun olaraq sahibkarlıq subyektlərinin güzəştli kreditlərlə maliyyələşdirilməsi qaydasının təsdiq edilməsi ilə eyni tarixdə ləğv olunacaqdır.)
 2. “Azərbaycan Respublikasında sahibkarlığın inkişafına dövlət dəstəyi mexanizminin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 31 iyul tarixli 224 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (I kitab), maddə 1510; 2019, № 4, maddə 614, № 6, maddə 1049) aşağıdakı dəyişikliklər edilsin:
 2.1. 4-cü hissə ləğv edilsin;
 2.2. 5.3.1 – 5.3.4-cü yarımbəndlər aşağıdakı redaksiyada verilsin:
@@ -127,6 +128,7 @@ Kreditlərdən istifadə üzrə güzəşt müddəti (bu Qaydanın 8.1.4-cü yar�
 Bu Qaydanın 1.3-cü, 3.7-ci, 3.8-ci, 3.9-cu və 9.4-cü bəndləri bu Qayda təsdiq olunduğu günədək müvəkkil kredit təşkilatları ilə yaranmış münasibətlərə də şamil edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 avqust 2023-cü il tarixli 2281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2023-cü il, “Xalq” qəzeti, 3 avqust 2023-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1148)
+2. 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 dekabr 2024-cü il, “Xalq” qəzeti, 24 dekabr 2024-cü il, № 284, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1364)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 avqust 2023-cü il tarixli 2281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaiti hesabına güzəştli kreditlərin verilməsi Qaydası”nın 1.5-ci və 1.6-cı bəndləri ləğv edilmişdi.
