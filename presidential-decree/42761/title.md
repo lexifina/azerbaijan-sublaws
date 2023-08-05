@@ -264,8 +264,8 @@ Dövlət Proqramının müddəaları Azərbaycan Respublikasında mülki aviasiy
 4.2. Milli qanunvericilik aktları:
 4.2.1. Azərbaycan Respublikasının Konstitusiyası;
 4.2.2. “Aviasiya haqqında” Azərbaycan Respublikasının Qanunu;
-4.2.3. “Azərbaycan Respublikasında nəqliyyat, rabitə və yüksək texnologiyalar sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı;
-4.2.4. “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyi və Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında əsasnamələrin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 22 may tarixli 90 nömrəli Fərmanı;
+4.2.3. “Azərbaycan Respublikasında rəqəmsal inkişaf və nəqliyyat sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı; [^3]
+4.2.4. “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 22 may tarixli 90 nömrəli Fərmanı;[^4]
 4.2.5. “Azərbaycan Respublikasının “Mülki aviasiya haqqında” Beynəlxalq Konvensiyaya qoşulması haqqında” Azərbaycan Respublikası Milli Məclisinin qərarı;
 4.2.6. Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 22 mart tarixli 87 nömrəli qərarı ilə təsdiq edilmiş “Aviasiya qəzasının və insidentinin araşdırılması üzrə işlərin maliyyələşdirilməsi Qaydası”;
 4.2.7. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 sentyabr tarixli 219 nömrəli qərarı ilə təsdiq edilmiş “Aviasiya qəzası və ya insidenti barədə məlumatın verilməsi Qaydası”;
@@ -309,7 +309,7 @@ dövlətin vəzifələri
 3. uçuşların təhlükəsizliyi ilə bağlı məlumat və təcrübə mübadiləsi.
 8. Dövlət Proqramının maliyyə təminatı
 8.1. Uçuşların təhlükəsizliyinin təmin edilməsi xərclərinin Azərbaycan Respublikasının qanunlarına, beynəlxalq qayda və təcrübəyə uyğun olaraq aşağıdakı mənbələr hesabına maliyyələşdirilməsi nəzərdə tutulur:
-8.1.1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üçün müvafiq il üzrə dövlət büdcəsində nəzərdə tutulmuş vəsait; [^3]
+8.1.1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üçün müvafiq il üzrə dövlət büdcəsində nəzərdə tutulmuş vəsait; [^5]
 8.1.2. yerli və xarici investisiyalar;
 8.1.3. beynəlxalq təşkilatların və xarici dövlətlərin maliyyə vəsaiti;
 8.1.4. büdcədənkənar fondlar;
@@ -353,9 +353,13 @@ Sıra №-si | Tədbirin adı | İcraçı orqanlar | İcra müddəti (illər üz
 10.5.1. | Uçuşların təhlükəsizliyinə dair məlumatların toplanması, təhlili və mübadiləsi | Dövlət Mülki Aviasiya Agentliyi, xidmət təminatçıları | mütəmadi
 10.5.2. | Aviasiya hadisələri haqqında məcburi və könüllü verilməli olan məlumatların vahid sisteminin yaradılması | Dövlət Mülki Aviasiya Agentliyi | 2019-2020
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114)
+1. 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 463)
+2. 3 sentyabr 2022-ci il tarixli 1839 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 sentyabr 2022-ci il, “Xalq” qəzeti, 4 sentyabr 2022-ci il, № 190, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1028)
+3. 5 avqust 2023-cü il tarixli 2292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2023-cü il, “Xalq” qəzeti, 6 avqust 2023-cü il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1159)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^2]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 1.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^3]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 8.1.1-ci, 10.2.2-ci, 10.3.1-ci və 10.4.5-ci yarımbəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 3 sentyabr 2022-ci il tarixli 1839 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 4.2.3-cü yarımbəndində “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^4]: 5 avqust 2023-cü il tarixli 2292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 4.2.4-cü yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyi və Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında əsasnamələrin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında Əsasnamə”nin” sözləri ilə əvəz edilmişdir.
+[^5]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 8.1.1-ci, 10.2.2-ci, 10.3.1-ci və 10.4.5-ci yarımbəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
