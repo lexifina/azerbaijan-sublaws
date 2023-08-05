@@ -1,0 +1,8 @@
+“Azərbaycan Respublikası Energetika Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında və “Azərbaycan Respublikası Energetika Nazirliyinin fəaliyyətinin təmin edilməsi və “Azərbaycan Respublikasının Sənaye və Energetika Nazirliyi haqqında Əsasnamənin, nazirliyin strukturunun və aparatın işçilərinin say həddinin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 15 may tarixli 404 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 11 aprel tarixli 149 nömrəli Fərmanında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2020-ci il 22 sentyabr tarixli 1159 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
+“Azərbaycan Respublikası Energetika Nazirliyinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında və “Azərbaycan Respublikası Energetika Nazirliyinin fəaliyyətinin təmin edilməsi və “Azərbaycan Respublikasının Sənaye və Energetika Nazirliyi haqqında Əsasnamənin, nazirliyin strukturunun və aparatın işçilərinin say həddinin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 15 may tarixli 404 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 11 aprel tarixli 149 nömrəli Fərmanında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2020-ci il 22 sentyabr tarixli 1159 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 9, maddə 1149) 5-ci və 6-cı hissələri ləğv edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 5 avqust 2023-cü il
+№2293

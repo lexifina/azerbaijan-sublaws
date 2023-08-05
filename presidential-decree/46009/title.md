@@ -17,7 +17,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5.2.1. Cəmiyyətin Nizamnaməsinin, nizamnamə kapitalının həcminin və onlarda ediləcək dəyişikliklərin təsdiqi;
 5.2.2. Cəmiyyətin nümayəndəlik və filiallarının yaradılmasına və ya ləğvinə, tabeliyindəki hüquqi şəxs statuslu qurumların yaradılmasına, yenidən təşkilinə və ya ləğvinə razılıq verilməsi;
 5.2.3. bu Fərmanda qeyd edilənlər istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsi ilə ümumi yığıncağın səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
-6. Cəmiyyətin yenidən təşkil və (və ya) ləğv edilməsini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+6. Cəmiyyətin yenidən təşkil və (və ya) ləğv edilməsini Azərbaycan Respublikasının Prezidenti həyata keçirir.[^1]
 7. Azərbaycan Respublikasının Nazirlər Kabineti:
 7.1. “Azərbaycan Respublikasında dövlət idarəçiliyinin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 14 yanvar tarixli 464 nömrəli Fərmanı ilə ləğv edilmiş Azərbaycan Respublikasının Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyinin balansında olan dövlət əmlakının bu Fərmanın 1-ci hissəsi ilə yaradılmış Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyinin balansına verilməsini təmin etsin;
 7.2. bu Fərmanın 1-ci hissəsi ilə yaradılmış Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji Mənbələri Dövlət Agentliyinin inzibati bina ilə təmin edilməsi üçün tədbirlər görsün;
@@ -116,3 +116,8 @@ Azərbaycan Respublikasının Energetika Nazirliyi yanında Bərpa Olunan Enerji
 5.5.12. Agentliyin fəaliyyəti barədə Nazirliyə mütəmadi olaraq hesabat verir;
 5.5.13. dövlət büdcəsindən ayrılan vəsaitin, büdcədənkənar xüsusi vəsaitin təyinatı üzrə xərclənməsini təmin edir, vəsait həddi nəzərə alınmaqla, Agentlik işçilərinin vəzifə maaşlarına müəyyən edilmiş əlavələrin, maddi yardımların və mükafatların verilməsini təmin edir;
 5.5.14. Agentlik fəaliyyət istiqamətlərinə uyğun olaraq elmi-texniki nailiyyətlərin və qabaqcıl təcrübənin öyrənilməsi, habelə həyata keçirilməsi üçün ictimai əsaslarla fəaliyyət göstərən elmi-texniki şuranın yaradılması barədə Nazirliyə təkliflər verir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 avqust 2023-cü il tarixli 2293 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2023-cü il, “Xalq” qəzeti, 6 avqust 2023-cü il, № 165)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 avqust 2023-cü il tarixli 2293 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci və 6-cı hissələri ləğv edilmişdir.
