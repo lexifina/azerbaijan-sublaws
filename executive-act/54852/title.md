@@ -1,0 +1,13 @@
+AZƏRBAYCAN RESPUBLİKASI DAXİLİ İŞLƏR NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-13/Q36/2023
+Bakı şəhəri 02 avqust 2023-cü il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2019-cu il 8 yanvar tarixli Q5-001-19 nömrəli Qərarı ilə təsdiq edilmiş “Mərkəzləşdirilmiş kriminal və axtarış uçotlarının təşkili və aparılması qaydaları barədə Təlimat”da dəyişiklik edilməsi haqqında
+“Azərbaycan Respublikasının Torpaq Məcəlləsində, Azərbaycan Respublikasının Mülki Məcəlləsində, Azərbaycan Respublikasının Cinayət Məcəlləsində, Azərbaycan Respublikasının Vergi Məcəlləsində, Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində, Azərbaycan Respublikasının İnzibati Prosessual Məcəlləsində, Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində və Azərbaycan Respublikasının Miqrasiya Məcəlləsində dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 17 fevral tarixli 807-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 19 aprel tarixli 344s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.6-cı bəndini rəhbər tutaraq, Kollegiya
+Q Ə R A R A A L I R:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin Kollegiyasının 2019-cu il 8 yanvar tarixli Q5-001-19 nömrəli Qərarı (2020-ci il 19 oktyabr tarixli Q38-001-20 nömrəli, 3 noyabr tarixli Q44-001-20 nömrəli, 2022-ci il 18 yanvar tarixli Q3-001-22 nömrəli, 2022-ci il 21 noyabr tarixli Q27-001-22 nömrəli, 2022-ci il 30 noyabr tarixli Q29-001-22 nömrəli, 2023-cü il 23 may tarixli 3-13/Q21/2023 nömrəli və 2023-cü il 28 iyul tarixli 3-13/Q32/2023 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Mərkəzləşdirilmiş kriminal və axtarış uçotlarının təşkili və aparılması qaydaları barədə Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. Təlimata 1 nömrəli əlavənin “Kimə qarşı” hissəsində “KİV-45” sözləri “media subyekti-45” sözləri ilə əvəz edilsin;
+1.2. Təlimata 2 nömrəli əlavənin “Sosial vəziyyəti” hissəsində “KİV işçisi-11” sözləri “media subyektinin nümayəndəsi-11” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Qərar respublika daxili işlər orqanlarında elan olunsun.
+Kollegiyanın sədri general-polkovnik | Vilayət Eyvazov
