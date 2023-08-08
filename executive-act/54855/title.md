@@ -1,0 +1,13 @@
+AZƏRBAYCAN RESPUBLİKASININ DAXİLİ İŞLƏR NAZİRLİYİ
+QƏRAR
+№ 3-13/Q37/2023
+Bakı şəhəri 02 avqust 2023-cü il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin 2011-ci il 3 noyabr tarixli 680 nömrəli Qərarı ilə təsdiq edilmiş “Törədilmiş və ya hazırlanan cinayətlər və hadisələr barədə məlumatların qəbulu, qeydiyyatı və baxılması qaydaları haqqında Təlimat”da dəyişiklik edilməsi barədə
+“Azərbaycan Respublikasının Torpaq Məcəlləsində, Azərbaycan Respublikasının Mülki Məcəlləsində, Azərbaycan Respublikasının Cinayət Məcəlləsində, Azərbaycan Respublikasının Vergi Məcəlləsində, Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində, Azərbaycan Respublikasının İnzibati Prosessual Məcəlləsində, Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində və Azərbaycan Respublikasının Miqrasiya Məcəlləsində dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 17 fevral tarixli 807-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 19 aprel tarixli 344s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.3.6-cı yarımbəndini rəhbər tutaraq,
+Q Ə R A R A A L I R A M:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin 2011-ci il 3 noyabr tarixli 680 nömrəli Qərarı (2012-ci il 10 iyul tarixli Q11-001-12 nömrəli, 2015-ci il 3 dekabr tarixli Q62-001-15 nömrəli, 2016-cı il 27 may tarixli Q27-001-16 nömrəli 2019-cu il 30 oktyabr tarixli Q42-001-19 nömrəli, 2020-ci il 17 iyul tarixli Q18-001-20 nömrəli və 2020-ci il 19 oktyabr tarixli Q34-001-20 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Törədilmiş və ya hazırlanan cinayətlər və hadisələr barədə məlumatların qəbulu, qeydiyyatı və baxılması qaydaları haqqında Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. 1.4.1.3-cü yarımbənddə “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin” sözləri ilə əvəz edilsin;
+1.2. Təlimata 1 nömrəli əlavə - “Törədilmiş və ya hazırlanan cinayətlər barədə məlumatların qeydiyyatı Kitabı”nda “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+3. Qərar respublika daxili işlər orqanlarında elan edilsin.
+N a z i r general-polkovnik | Vilayət Eyvazov
