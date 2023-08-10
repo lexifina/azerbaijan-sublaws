@@ -8,16 +8,14 @@ Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 23 dekabr 2021-ci il
 № 406
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 23 dekabr tarixli 406 nömrəli Qərarı ilə təsdiq edilmişdir.
-Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət
-və ölkə hüdudları daxilində sanatoriya-kurort
-müalicəsi ilə təmin olunması
+Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikası Qanununun 29-cu maddəsinə əsasən hazırlanmışdır və əlilliyi olan şəxslərin, o cümlədən 18 yaşınadək sağlamlıq imkanları məhdud uşaqların (bundan sonra – əlilliyi olan şəxslər) dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması qaydasını tənzimləyir.
 1.2. Bu Qayda əlilliyi olan Azərbaycan Respublikasının vətəndaşlarına və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrdə başqa hal nəzərdə tutulmamışdırsa, Azərbaycan Respublikasının ərazisində daimi yaşayan əcnəbilərə və vətəndaşlığı olmayan şəxslərə şamil edilir.
 2. Əlilliyi olan şəxslərin dərman preparatları ilə təmin olunması
-2.1. Əlilliyi olan şəxslər bu Qaydaya 2 nömrəli əlavədə müəyyən edilmiş “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nda nəzərdə tutulmuş dərman preparatları (bundan sonra – dərman preparatları) ilə Azərbaycan Respublikası Səhiyyə Nazirliyinin və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin birgə müəyyən etdikləri siyahıda nəzərdə tutulan dövlət müalicə-profilaktika müəssisələrində (bundan sonra – tibb müəssisələri) təşkil edilmiş aptek məntəqələri vasitəsilə təmin olunurlar.
-2.2. Bu Qaydanın 2.1-ci bəndində nəzərdə tutulmuş tibb müəssisələrinin siyahısı onların maddi-texniki bazası, kadr potensialı, ixtisaslaşması və göstərdikləri xidmətin əhaliyə əlçatanlığı nəzərə alınmaqla müəyyən edilir və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Azərbaycan Respublikasının Səhiyyə Nazirliyinin və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin rəsmi internet saytında yerləşdirilir.
+2.1. Əlilliyi olan şəxslər bu Qaydaya 2 nömrəli əlavədə müəyyən edilmiş “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nda nəzərdə tutulmuş dərman preparatları (bundan sonra – dərman preparatları) ilə Azərbaycan Respublikası Səhiyyə Nazirliyinin və Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin birgə müəyyən etdikləri siyahıda nəzərdə tutulan dövlət müalicə-profilaktika müəssisələrində (bundan sonra – tibb müəssisələri) təşkil edilmiş aptek məntəqələri vasitəsilə təmin olunurlar.[^1]
+2.2. Bu Qaydanın 2.1-ci bəndində nəzərdə tutulmuş tibb müəssisələrinin siyahısı onların maddi-texniki bazası, kadr potensialı, ixtisaslaşması və göstərdikləri xidmətin əhaliyə əlçatanlığı nəzərə alınmaqla müəyyən edilir və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin, Azərbaycan Respublikasının Səhiyyə Nazirliyinin və Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin rəsmi internet saytında yerləşdirilir.
 2.3. Əlilliyi olan şəxslərə dərman preparatları bu Qaydaya 1 nömrəli əlavə ilə müəyyən edilmiş “Pulsuz dərman resepti blankının forması” (bundan sonra – resept) əsasında verilir.
 2.4. Tibb müəssisələrini dərman resepti blankı ilə Azərbaycan Respublikasının Səhiyyə Nazirliyi təmin edir.
 2.5. Əlilliyi olan şəxslər və ya onların qanuni nümayəndəsi şəxsiyyəti təsdiq edən sənədlə tibb müəssisəsinə müraciət etdikləri gün reseptlə təmin edilirlər.
@@ -25,9 +23,9 @@ QAYDASI
 2.7. Ambulator müalicə ilə əlaqədar verilən dərman preparatlarının dəyəri əlilliyi olan şəxslərin yaşadığı ərazi üzrə bu Qaydanın 2.1-ci bəndində nəzərdə tutulan dövlət tibb müəssisələrinin xərclərində bu məqsədlə nəzərdə tutulmuş vəsait hesabına ödənilir.
 3. Əlilliyi olan şəxslərin tibbi xidmətlə təmin olunması
 3.1. Dövlət tibb müəssisələri və reabilitasiya müəssisələrində Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 10 yanvar tarixli 5 nömrəli Qərarı ilə təsdiq edilmiş “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”ndə nəzərdə tutulan tibbi xidmətlər əlilliyi olan şəxslərə icbari tibbi sığorta vəsaitləri hesabına göstərilir.
-3.2. Dövlət tibb müəssisələrində əlilliyi olan şəxslərə bu Qaydanın 3.1-ci bəndində və Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 24 iyul tarixli 321 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət tibb müəssisələrində əlilliyi olan şəxslər üçün dövlət büdcəsi hesabına həyata keçirilməyən tibbi xidmətlərin növləri”ndə nəzərdə tutulmuş tibbi xidmətlərdən əlavə digər tibbi xidmətlər müvafiq olaraq Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra – Nazirlik), Azərbaycan Respublikasının Səhiyyə Nazirliyinin və İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin göndərişləri əsasında dövlət büdcəsinin vəsaiti hesabına həyata keçirilir.
+3.2. Dövlət tibb müəssisələrində əlilliyi olan şəxslərə bu Qaydanın 3.1-ci bəndində və Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 24 iyul tarixli 321 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət tibb müəssisələrində əlilliyi olan şəxslər üçün dövlət büdcəsi hesabına həyata keçirilməyən tibbi xidmətlərin növləri”ndə nəzərdə tutulmuş tibbi xidmətlərdən əlavə digər tibbi xidmətlər müvafiq olaraq Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra – Nazirlik), Azərbaycan Respublikasının Səhiyyə Nazirliyinin və Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin göndərişləri əsasında dövlət büdcəsinin vəsaiti hesabına həyata keçirilir.
 4. Əlilliyi olan şəxslərin sanatoriya-kurort müalicəsi ilə təmin olunması
-4.1. Əlilliyi olan şəxslər (bu Qaydanın 4.2-ci bəndində nəzərdə tutulan işləməyən əlilliyi olan şəxslər və 4.3-cü bəndində nəzərdə tutulan əlilliyi olan şəxslər istisna olmaqla) Nazirliyin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin tibbi-sosial ekspert komissiyası tərəfindən tərtib edilmiş Fərdi Reabilitasiya Proqramında nəzərdə tutulduğu halda Nazirliyin tabeliyində Sosial Xidmətlər Agentliyi (bundan sonra – Xidmətlər Agentliyi) və Dayanıqlı və Operativ Sosial Təminat Agentliyi (bundan sonra – Təminat Agentliyi) tərəfindən ölkə hüdudları daxilində müalicə üçün sanatoriya-kurort putyovkası (yollayışı) ilə pulsuz təmin olunurlar.
+4.1. Əlilliyi olan şəxslər (bu Qaydanın 4.2-ci bəndində nəzərdə tutulan işləyən əlilliyi olan şəxslər və 4.3-cü bəndində nəzərdə tutulan əlilliyi olan şəxslər istisna olmaqla) Nazirliyin tabeliyində Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin tibbi-sosial ekspert komissiyası tərəfindən tərtib edilmiş Fərdi Reabilitasiya Proqramında nəzərdə tutulduğu halda Nazirliyin tabeliyində Sosial Xidmətlər Agentliyi (bundan sonra – Xidmətlər Agentliyi) və Dayanıqlı və Operativ Sosial Təminat Agentliyi (bundan sonra – Təminat Agentliyi) tərəfindən ölkə hüdudları daxilində müalicə üçün sanatoriya-kurort putyovkası (yollayışı) ilə pulsuz təmin olunurlar.[^2]
 4.2. İşləməyən əlilliyi olan şəxslər dövlət büdcəsində bu məqsəd üçün nəzərdə tutulmuş vəsait hesabına, dövlət orqanlarında (qurumlarında), mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq idarə, müəssisə və təşkilatlarda (bundan sonra – təşkilat) işləyən əlilliyi olan şəxslər Nazirliyin tabeliyində Dövlət Sosial Müdafiə Fondunun vəsaiti hesabına və istehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində əlilliyi olan şəxslər isə təqsirkar işəgötürənin vəsaiti hesabına işəgötürən tərəfindən sanatoriya-kurort putyovkası (yollayışı) ilə təmin olunurlar.
 4.3. “Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, pensiya almaq hüququ olan hərbi qulluqçuların sanatoriya-kurort putyovkası (yollayışı) ilə təmin olunması Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 12 avqust tarixli 128 nömrəli Qərarı ilə təsdiq edilmiş “Hərbi qulluqçuların və onların ailə üzvlərinin (müddətli həqiqi hərbi xidmət hərbi qulluqçularının ailələrindən başqa) sanatoriyalarda və istirahət evlərində sanatoriya-kurort müalicəsi, pansionatlarda və turist bazalarında istirahət üçün putyovkalarla (yollayışlarla) təmin olunması Qaydası” ilə tənzimlənir.
 4.4. Sanatoriya-kurort putyovkası (yollayışı) ildə bir dəfədən çox olmamaqla növbəlilik qaydasında verilir.
@@ -62,8 +60,7 @@ Rp.:
 Həkim: ____________________
 (imza və möhür)
  | Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə
-Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan
-ən vacib dərman preparatlarının siyahısı
+Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı
 Sıra №-si | Dərman preparatlarının adı (beynəlxalq patentləşdirilməmiş adı və qrup adı) | Buraxılış forması
 Ağrıkəsicilər və qeyri-steroid iltihabəleyhinə dərman vasitələri
 1. | Diklofenak | tablet, məlhəm
@@ -122,16 +119,16 @@ Tənəffüs sisteminə təsir edən dərman vasitələri
 47. | İpratropium bromid+fenoterol | inhalyasiya üçün
 48. | Salmeterol+flutikazon | inhalyasiya üçün
 Sinir-əzələ sisteminə təsir edən dərman vasitələri
- | 49. Piridostiqmin bromid tablet
- | 50. İpidakrin tablet
+49. | Piridostiqmin bromid | tablet
+50. | İpidakrin | tablet
 Vitamin və minerallar
- | 51. Piridoksin hidroxlorid | inyeksiya üçün məhlul
- | 52. Tiamin xlorid | inyeksiya üçün məhlul
- | 53. Sianokobalamin | inyeksiya üçün məhlul
- | 54. Nikotin turşusu | inyeksiya üçün məhlul
- | 55. Polivitaminlər | tablet, inyeksiya üçün məhlul
- | 56. Kalsium duzları | tablet
- | 57. Xolekalsiferol | damcı, tablet
+51. | Piridoksin hidroxlorid | inyeksiya üçün məhlul
+52. | Tiamin xlorid | inyeksiya üçün məhlul
+53. | Sianokobalamin | inyeksiya üçün məhlul
+54. | Nikotin turşusu | inyeksiya üçün məhlul
+55. | Polivitaminlər | tablet, inyeksiya üçün məhlul
+56. | Kalsium duzları | tablet
+57. | Xolekalsiferol | damcı, tablet
 Antimikrob dərman vasitələri
 58. | Amoksisillin +klavulon turşusu | tablet, suspenziya
 59. | Sulfosalazin | tablet
@@ -192,7 +189,7 @@ Antipsixotik dərman vasitələri
 106. | Aripiprazol | tablet
 107. | Xlorpromazin | tablet, draje
 Trankvilizəedici dərman vasitələri
-108. | Alprazolam tablet
+108. | Alprazolam | tablet
 109. | Diazepam | tablet, inyeksiya üçün məhlul
 110. | Fenazepam | tablet
 111. | Klonazepam | tablet
@@ -204,3 +201,9 @@ Opioid analgetiklər
 116. | Omnopon | ampul
 117. | Tramadol | kapsul, ampul
 118. | Trimeperidin | ampul
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 11 avqust 2023-cü il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1258)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”nın 2.1-ci, 2.2-ci və 3.2-ci bəndlərdə ismin müvafiq hallarında “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri ismin müvafiq hallarında “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”nın 4.1-ci bənddə “işləməyən” sözü “işləyən” sözü ilə əvəz edilmişdir.
