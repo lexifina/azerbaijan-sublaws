@@ -62,7 +62,7 @@ QAYDASI
 5.1.1. internet telekommunikasiya xidmətləri bazarını təhlil edir, operatorların və provayderlərin uçota alınması istiqamətində tədbirlər görür;[^16]
 5.1.2. operatorlar və provayderlər ilə bağlı aidiyyəti dövlət orqanlarına və qurumlarına sorğular verir;
 5.1.3. uçot məlumatlarının aktuallığını təmin edir.
-5.2. Azərbaycan Respublikasının Vergilər Nazirliyi vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN), habelə bu Qaydanın 4.4.3-cü və 4.4.5-ci yarımbəndləri ilə əlaqədar operatorlar və provayderlər barədə məlumatların “Elektron hökumət” portalı vasitəsilə Nazirlik tərəfindən əldə edilməsi üçün şərait yaradır.[^17]
+5.2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN), habelə bu Qaydanın 4.4.3-cü və 4.4.5-ci yarımbəndləri ilə əlaqədar operatorlar və provayderlər barədə məlumatların “Elektron hökumət” portalı vasitəsilə Nazirlik tərəfindən əldə edilməsi üçün şərait yaradır.[^17]
 6. Digər müddəalar[^18]
 6.1. Operatorlar və provayderlər tərəfindən rabitə şəbəkələrinin əlavə (xüsusi) texniki vasitələrlə təchiz edilməsi əməliyyat-axtarış, kəşfiyyat və əks-kəşfiyyat tədbirlərinin keçirilməsi üçün rabitə şəbəkələrinin telekommunikasiya operatorları və provayderləri tərəfindən əlavə texniki vasitələrlə təchiz edilməsi qaydaları ilə tənzimlənir.
 6.2. Uçota alınmış operatorlar və provayderlər fərdi məlumatlar sahəsində Azərbaycan Respublikasının qanunvericiliyinə uyğun tədbirlər görməli və onun tələblərinə əməl etməlidirlər.
@@ -93,6 +93,7 @@ _________________________ | _________________________________
 2. 14 sentyabr 2018-ci il tarixli 388 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 sentyabr 2018-ci il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1916)
 3. 9 iyun 2021-ci il tarixli 166 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 iyun 2021-ci il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 672)
 4. 4 aprel 2022-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 388)
+5. 5 avqust 2023-cü il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 11 avqust 2023-cü il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1261)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 aprel 2018-ci il tarixli 191 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
@@ -130,6 +131,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     5.2. Azərbaycan Respublikasının Vergilər Nazirliyi operatorların və provayderlərin vergi uçotuna alınması barədə məlumatların “Elektron hökumət” portalı vasitəsilə Nazirlik tərəfindən əldə edilməsi üçün şərait yaradır.
     14 sentyabr 2018-ci il tarixli 388 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnternet telekommunikasiya xidməti göstərən operatorların və provayderlərin uçotunun aparılması Qaydası”nın 5.2-ci bənddə “bu Qaydanın 3.3.1-ci, 4.3.3-cü və 4.3.5-ci” sözləri “vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN), habelə bu Qaydanın 4.4.3-cü və 4.4.5-ci” sözləri ilə əvəz edilmişdir.
+    5 avqust 2023-cü il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnternet telekommunikasiya xidməti göstərən operatorların və provayderlərin uçotunun aparılması Qaydası”nın 5.2-ci bəndində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
 [^18]: 30 aprel 2018-ci il tarixli 191 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnternet telekommunikasiya xidməti göstərən operatorların və provayderlərin uçotunun aparılması Qaydası”nın 6-cı hissəsi ləğv edilmişdir.
 [^19]: 30 aprel 2018-ci il tarixli 191 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnternet telekommunikasiya xidməti göstərən operatorların və provayderlərin uçotunun aparılması Qaydası”nın 7.1-ci bəndindən “7.1.” rəqəmləri çıxarılmışdır.
 [^20]: 9 iyun 2021-ci il tarixli 166 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 1 nömrəli əlavə - “Uçota alınma üçün Ərizə”də “Hüquqi şəxsin adı: _____________________” sətrindən sonra yeni məzmunda sətir əlavə edilmişdir.

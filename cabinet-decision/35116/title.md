@@ -3,8 +3,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 454-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş “Azərbaycan Respublikasının Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 23 dekabr tarixli 1171 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Elektron qaimə-fakturanın forması” təsdiq edilsin (1 nömrəli əlavə). [^1]
 2. “Elektron qaimə-fakturanın tətbiqi, uçotu və istifadəsi Qaydaları” təsdiq edilsin (2 nömrəli əlavə).
-3. Müəyyən edilsin ki, Azərbaycan Respublikasında elektron qaimə-fakturanın təsdiq edilmiş forma və rekvizitlərə uyğun olaraq mərkəzləşdirilmiş qaydada uçotunun aparılması və tətbiqi Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən həyata keçirilir.
-4. Azərbaycan Respublikasının Vergilər Nazirliyinə tapşırılsın ki, elektron qaimə-fakturanın tətbiqi ilə əlaqədar müvafiq texniki imkanların yaradılmasını təmin edən tədbirlər görsün.
+3. Müəyyən edilsin ki, Azərbaycan Respublikasında elektron qaimə-fakturanın təsdiq edilmiş forma və rekvizitlərə uyğun olaraq mərkəzləşdirilmiş qaydada uçotunun aparılması və tətbiqi Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti tərəfindən həyata keçirilir.[^2]
+4. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinə tapşırılsın ki, elektron qaimə-fakturanın tətbiqi ilə əlaqədar müvafiq texniki imkanların yaradılmasını təmin edən tədbirlər görsün.
 5. ƏDV-nin məqsədləri üçün qeydiyyata alınmış və Azərbaycan Respublikasının Vergi Məcəlləsinin 218.1.2-ci maddəsində göstərilən şəxslər tərəfindən sahibkarlıq fəaliyyəti ilə əlaqədar təqdim edilmiş (yola salınmış) mallara, görülmüş işlərə və göstərilmiş xidmətlərə görə 2017-ci il 1 aprel tarixindən, bütün digər vergi ödəyiciləri tərəfindən 2018-ci il 1 yanvar tarixindən malların (işlərin, xidmətlərin) alıcısı olan hüquqi şəxslərə və fərdi sahibkarlara (malların, işlərin, xidmətlərin sifarişçisinə) elektron qaimə-faktura təqdim edilir.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 14 mart 2017-ci il
@@ -83,6 +83,8 @@ Qeyd. Bu Qaydaların 3.4-cü və 3.8-ci bəndlərində nəzərdə tutulan hallar
 4.2. Elektron qaimə-fakturanın seriyası və nömrəsi AVIS vasitəsilə verilir. Elektron qaimə-fakturanın eyni seriyada və eyni nömrədə təkrarlanmasına yol verilmir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 fevral 2021-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 fevral 2021-ci il, № 27, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 191)
+2. 5 avqust 2023-cü il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 11 avqust 2023-cü il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1261)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 fevral 2021-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 1-ci və 2-ci hissələri ləğv edilmişdir.
+[^2]: 5 avqust 2023-cü il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü və 4-cü hissələrində ismin müvafiq hallarında “Vergilər Nazirliyi” sözləri ismin müvafiq hallarında “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
