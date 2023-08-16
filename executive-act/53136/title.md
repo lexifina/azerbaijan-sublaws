@@ -160,7 +160,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 16.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 16.5
 Uran və torium filizləri | 03.6 | 16.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 17
+Qida məhsulları və tütün məmulatları[^1] | 04 | 17
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 17.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 17.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 17.3
@@ -298,3 +298,8 @@ Türkiyə | 12.3 |  | 1500 | X | X | X | X | X
 ... | 12.4
 3.3. III bölmə. Növlər üzrə yük daşınması
 Bu bölmə (13-33-cü sətirlər) daşınmış yüklərin Dövlət Statistika Komitəsi kollegiyasının 2019-cu il 30 avqust tarixli 7/2 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat statistikası üçün yük təsnifatı, 2007” üzrə növləri göstərilməklə ildə bir dəfə, ilin yekunu üzrə doldurulur. Cədvəlin 1-ci sütununda avtomobil nəqliyyatı ilə növlər üzrə daşınmış yüklərin ümumi həcmi, 2-ci sütunda ölkə daxilində daşınmış yüklərin, 3-cü sütunda idxal yüklərinin, 4-cü sütunda ixrac yüklərinin, 5-ci sütunda tranzit yüklərin, 6-cı sütunda isə 3-cü ölkə yüklərinin həcminə dair məlumatlar göstərilir. 1-ci sütun üzrə məlumatlar 2, 3, 4, 5 və 6-cı sütunlardakı məlumatların cəminə bərabər olmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Avtomobil nəqliyyatının işi haqqında” 4-avtomobil №-li rüblük rəsmi statistika hesabatı formasının “III bölmə. Növlər üzrə yük daşınması” cədvəlinin 17-ci sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.

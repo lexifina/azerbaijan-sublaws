@@ -156,7 +156,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 52.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 52.5
 Uran və torium filizləri | 03.6 | 52.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 53
+Qida məhsulları və tütün məmulatları[^1] | 04 | 53
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 53.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 53.2
 Emal edilmiş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 53.3
@@ -277,3 +277,8 @@ GÖSTƏRİŞ
 3.3.4. “D. İşlənmiş tranzit yüklərin təyinat ölkələri üzrə bölgüsü” cədvəlində ildə bir dəfə, ilin yekunu üzrə işlənmiş tranzit yüklərin həcmi təyinat ölkələri üzrə qeyd olunur.
 3.4. IV bölmə. İşlənmiş yüklərin növlər üzrə bölgüsü
 Bu bölmə (50-70-ci sətirlər) daşınmış yüklərin Dövlət Statistika Komitəsi kollegiyasının 2019-cu il 30 avqust tarixli 7/2 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat statistikası üçün yük təsnifatı” üzrə növləri göstərilməklə ildə bir dəfə, ilin yekunu üzrə fevralın 1-dək doldurulur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Dəniz limanlarının işi haqqında” 12-liman №-li aylıq rəsmi statistika hesabatı formasının “IV bölmə. İşlənmiş yüklərin növlər üzrə bölgüsü” cədvəlinin 53-cü sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.

@@ -73,7 +73,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 12.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 12.5
 Uran və torium filizləri | 03.6 | 12.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 13
+Qida məhsulları və tütün məmulatları[^1] | 04 | 13
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 13.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 13.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 13.3
@@ -172,7 +172,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 33.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 33.5
 Uran və torium filizləri | 03.6 | 33.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 34
+Qida məhsulları və tütün məmulatları | 04 | 34
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 34.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 34.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 34.3
@@ -271,7 +271,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 54.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 54.5
 Uran və torium filizləri | 03.6 | 54.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 55
+Qida məhsulları və tütün məmulatları | 04 | 55
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 55.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 55.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 55.3
@@ -370,7 +370,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 75.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 75.5
 Uran və torium filizləri | 03.6 | 75.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 76
+Qida məhsulları və tütün məmulatları | 04 | 76
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 76.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 76.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 76.3
@@ -497,7 +497,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 102.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 102.5
 Uran və torium filizləri | 03.6 | 102.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 103
+Qida məhsulları və tütün məmulatları | 04 | 103
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 103.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 103.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 103.3
@@ -613,3 +613,8 @@ GÖSTƏRİŞ
 3.4. IV bölmə. Bakı-Tbilisi-Qars dəmir yolu xətti ilə daşınmış yüklərin
 növlər üzrə bölgüsü
 99-119-cu sətirlər üzrə 1-ci sütunda Bakı-Tbilisi-Qars dəmir yolu xətti ilə növlər üzrə daşınmış bütün yüklərin, 2-ci sütunda növlər üzrə daşınmış idxal yüklərinin, 3-cü sütunda ixrac yüklərinin, 4-cü sütunda isə tranzit yüklərin həcminə dair məlumatlar göstərilir. Bu bölmədəki cədvəl ildə bir dəfə, dekabr ayı üçün hesabat təqdim edilərkən ilin yekunu üzrə yalnız “Azərbaycan Dəmir Yolları” QSC tərəfindən doldurulur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Nəqliyyat dəhlizlərinin fəaliyyəti haqqında” 12-ND (nəqliyyat dəhlizləri) №-li aylıq rəsmi statistika hesabatı formasının “II bölmə. Nəqliyyat dəhlizlərində daşınmış yüklərin növlər üzrə bölgüsü” cədvəlinin 13-cü, 34-cü, 55-ci və 76-cı sətirlərində və “IV bölmə. Bakı-Tbilisi-Qars dəmir yolu xətti ilə daşınmış yüklərin növlər üzrə bölgüsü” cədvəlinin 103-cü sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
