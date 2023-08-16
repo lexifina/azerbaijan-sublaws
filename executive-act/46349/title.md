@@ -35,7 +35,7 @@ Q A Y D A L A R I
 2.5. İctimai etimad prinsipi:
 2.5.1. İşçi Azərbaycan Respublikasının, miqrasiya orqanlarının və bu orqanlarda qulluğun nüfuzunu möhkəmləndirməyə, öz adını, şərəf və ləyaqətini uca tutmağa borcludur;
 2.5.2. İşçi etik davranış qaydalarının onun tərəfindən pozulması nəticələrini aradan qaldırmalı və ictimai etimadın bərpası üçün tədbirlər görməlidir;
-2.5.3. İşçi miqrasiya orqanlarının və onların vəzifəli şəxslərinin fəaliyyəti barədə ictimaiyyəti məlumatlandıran kütləvi informasiya vasitələri nümayəndələrinin qanunvericiliklə müəyyən edilmiş hallarda və qaydada doğru (dürüst) məlumatlar almasına köməklik göstərməlidir.
+2.5.3. İşçi miqrasiya orqanlarının və onların vəzifəli şəxslərinin fəaliyyəti barədə ictimaiyyəti məlumatlandıran media subyektləri nümayəndələrinin qanunvericiliklə müəyyən edilmiş hallarda və qaydada doğru (dürüst) məlumatlar almasına köməklik göstərməlidir.[^1]
 2.6. İnsanların hüquq, azadlıq və qanuni maraqlarına, şərəf və ləyaqətinə və işgüzar nüfuzuna hörmət prinsipi:
 2.6.1. İşçinin fəaliyyəti insanların hüquq, azadlıq və qanuni maraqlarının təmin olunmasına (qorunmasına və müdafiəsinə) xidmət etməlidir;
 2.6.2. İşçi insanların hüquq və azadlıqlarını, qanuni maraqlarını pozan, onların şərəf və ləyaqətini, həmçinin işgüzar nüfuzunu ləkələyə biləcək qərarlar qəbul etməməli və hərəkətlərə (və ya hərəkətsizliyə) yol verməməlidir;
@@ -105,6 +105,12 @@ Q A Y D A L A R I
 7.3.9. etik davranış qaydalarına əməl olunması ilə bağlı qanunvericiliklə nəzərdə tutulmuş digər vəzifələr həyata keçirilməlidir.
 7.4. Etik davranış qaydalarının pozulması işçinin intizam məsuliyyətinə cəlb edilməsi üçün əsasdır.
 7.5. İşçinin intizam məsuliyyətinə cəlb edilməsi qanunla nəzərdə tutulmuş qaydada və müddətdə həyata keçirilir.
-7.6. Bu Qaydaların müddəalarının işçi tərəfindən pozulması və ya maraqların toqquşmasına yol verilməsi barədə şikayət və ya digər məlumat daxil olduqda (və ya əldə edildikdə) və yaxud bu barədə məlumat kütləvi informasiya vasitələrində dərc edildikdə xidməti yoxlama (intizam icraatı) başlanıla bilər.
+7.6. Bu Qaydaların müddəalarının işçi tərəfindən pozulması və ya maraqların toqquşmasına yol verilməsi barədə şikayət və ya digər məlumat daxil olduqda (və ya əldə edildikdə) və yaxud bu barədə məlumat mediada dərc edildikdə (yayımlandıqda) xidməti yoxlama (intizam icraatı) başlanıla bilər.[^2]
 7.7. Xidməti yoxlama (intizam icraatı) zamanı işçi tərəfindən yol verilən hüquq pozuntusunda cinayət tərkibinin əlamətləri aşkar edildikdə, həmin əlamətləri aşkar etmiş miqrasiya orqanının rəhbəri bu barədə cinayət təqibi orqanına məlumat verməlidir.
 7.8. İşçilərin etik davranışı ilə bağlı bu Qaydalarla nəzərdə tutulmayan məsələlər "Dövlət qulluqçularının etik davranış qaydaları haqqında" Azərbaycan Respublikasının Qanunu ilə tənzimlənir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 avqust 2023-cü il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308100004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 avqust 2023-cü il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308100004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Azərbaycan Respublikasının miqrasiya orqanlarında qulluq keçən işçilərin etik davranış Qaydaları”nın 2.5.3-cü yarımbəndində “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
+[^2]: 10 avqust 2023-cü il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308100004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Azərbaycan Respublikasının miqrasiya orqanlarında qulluq keçən işçilərin etik davranış Qaydaları”nın 7.6-cı bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir, “dərc edildikdə” sözlərindən sonra “(yayımlandıqda)” sözü əlavə edilmişdir.
