@@ -1,0 +1,18 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 36/09
+Bakı şəhəri 08 avqust 2023-cü il
+“Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 30 may tarixli 890-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” 2016-cı il 15 fevral tarixli 795 nömrəli, “Rayon (şəhər) məhkəmələrinin baxdığı inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslərin Siyahısı”nın təsdiq edilməsi barədə” 2017-ci il 3 may tarixli 1361 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 14 iyun tarixli 2190 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 24 iyun tarixli 525s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarı ilə təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasında aşağıdakı dəyişikliklər edilsin:
+1.1. həmin qərarla təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı forması üzrə:
+1.1.1. 118-7-ci sətirdən sonra (hər iki halda) aşağıdakı məzmunda 118-8-ci sətir əlavə edilsin:
+118-8 | Ərazi planlaşdırılması sənədlərinin tələblərinə əməl olunması ilə bağlı müvafiq icra hakimiyyəti orqanının müəyyən etdiyi orqan (qurum) tərəfindən verilmiş yazılı göstərişin icra edilməməsi | 394.0.8
+1.1.2. 119-3-cü sətir (hər iki halda) 119-4-cü sətir hesab edilsin və aşağıdakı məzmunda 119-3-cü sətir (hər iki halda) əlavə edilsin:
+119-3 | Barəsində məlumatlandırma icraatı tətbiq edilən, lakin tikinti işlərinin başlanmasına Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 80.4-cü maddəsində nəzərdə tutulmuş əsas olmadan tikinti obyektlərinin tikintisinə görə | 395.1-2
+1.2. həmin qərarla təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on dördüncü abzasında “119-3-cü” sözləri “119-4-cü” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+4. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə edilsin.
+Sədrin səlahiyyətlərini müvəqqəti icra edən, sədrin müavini | Rauf Səlimov
