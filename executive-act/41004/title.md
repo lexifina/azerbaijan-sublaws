@@ -25,7 +25,7 @@ A | B | 1 | 2
 Yerli əlaqə Kənd təsərrüfatı yükləri, meşə təsərrüfatı və ov məhsulları, balıq və balıq məhsulları, diri heyvan və quşlar | 01
 Daş və qonur kömür, torf, xam neft və təbii qaz | 02
 Qara metal xammalı və mədənçıxarma sənayesinin digər məhsulları və karxana istehsalı yükləri | 03
-Yeyinti məhsulları, gön və dəri, içki və tütün yükləri | 04
+Qida məhsulları, gön və dəri, içki və tütün yükləri[^1] | 04
 Toxuculuq sənayesi məhsulları, dəri və dəridən hazırlanmış məmulatlar | 05
 Ağac və ağacdan hazırlanmış məmulatlar (mebeldən başqa), sellüloz və kağız yüklər, çap məhsulları və informasiya daşıyıcıları | 06
 Koks və neftayırma məhsulları | 07
@@ -45,7 +45,7 @@ Digər yüklər | 20
 İxrac Kənd təsərrüfatı yükləri, meşə təsərrüfatı və ov məhsulları, balıq və balıq məhsulları, diri heyvan və quşlar | 01
 Daş və qonur kömür, torf, xam neft və təbii qaz | 02
 Qara metal xammalı və mədənçıxarma sənayesinin digər məhsulları və karxana istehsalı yükləri | 03
-Yeyinti məhsulları, gön və dəri, içki və tütün yükləri | 04
+Qida məhsulları, gön və dəri, içki və tütün yükləri | 04
 Toxuculuq sənayesi məhsulları, dəri və dəridən hazırlanmış məmulatlar | 05
 Ağaç və ağaçdan hazırlanmış məmulatlar (mebeldən başqa), sellüloz və kağız yüklər, çap məhsulları və informasiya daşıyıcıları | 06
 Koks və neftayırma məhsulları | 07
@@ -67,7 +67,7 @@ Digər yüklər | 20
 İdxal Kənd təsərrüfatı yükləri, meşə təsərrüfatı və ov məhsulları, balıq və balıq məhsulları, diri heyvan və quşlar | 01
 Daş və qonur kömür, torf, xam neft və təbii qaz | 02
 Qara metal xammalı və mədənçıxarma sənayesinin digər məhsulları və karxana istehsalı yükləri | 03
-Yeyinti məhsulları, gön və dəri, içki və tütün yükləri | 04
+Qida məhsulları, gön və dəri, içki və tütün yükləri | 04
 Toxuculuq sənayesi məhsulları, dəri və dəridən hazırlanmış məmulatlar | 05
 Ağaç və ağaçdan hazırlanmış məmulatlar (mebeldən başqa), sellüloz və kağız yüklər, çap məhsulları və informasiya daşıyıcıları | 06
 Koks və neftayırma məhsulları | 07
@@ -82,12 +82,12 @@ Poçt göndərişləri | 15
 Yüklərin nəqlində istifadə olunmuş avadanlıq və materiallar | 16
 Ev və sərnişinlərin şəxsi əşyaları, təmir üçün aparılan nəqliyyat vasitələri, başqa qruplara daxil edilməyən digər qeyri-kommersiya yükləri | 17
 Müxtəlif yığma (qarışıq) yüklər | 18
-Konteynerlərdə və açılan banlarda daşınan diğər identifikasiya olunmuş yüklər | 19
+Konteynerlərdə və açılan banlarda daşınan digər identifikasiya olunmuş yüklər | 19
 Digər yüklər | 20
 Tranzit Kənd təsərrüfatı yükləri, meşə təsərrüfatı və ov məhsulları, balıq və balıq məhsulları, diri heyvan və quşlar | 01
 Daş və qonur kömür, torf, xam neft və təbii qaz | 02
 Qara metal xammalı və mədənçıxarma sənayesinin digər məhsulları və karxana istehsalı yükləri | 03
-Yeyinti məhsulları, gön və dəri, içki və tütün yükləti | 04
+Qida məhsulları, gön və dəri, içki və tütün yükləri | 04
 Toxuculuq sənayesi məhsulları, dəri və dəridən hazırlanmış məmulatlar | 05
 Əlaqə növləri üzrə yüklərin daşınması | Yükün kodu | Əvvəlki ildə yük daşımalarından əldə edilmiş gəlir, manatla | 1 ton yükün 1 km məsafəyə daşınmasının orta qiyməti, manatla
 A | B | 1 | 2
@@ -116,3 +116,8 @@ Azərbaycan Respublikasının Dövlət Statistika Komitəsi hesabat forması üz
 Hesabat formasının “A” sütununda yerli, ixrac, idxal və tranzit əlaqə növləri üzrə daşınan yüklərin adları, “B” sütununda isə “Nəqliyyat statistikası üçün yük təsnifatı (siyahısı)”na uyğun olaraq daşınan yükün kodu göstərilmişdir.
 1-ci sütunda əvvəlki ildə yüklərin hər bir qrupu üzrə daşımalardan əldə edilmiş illik gəlir (manatla, yüzdəbir dəqiqliklə) göstərilir. Bu sütun üzrə məlumat ildə bir dəfə, hesabat təqdim edilən ilin yalnız yanvar ayında doldurulur.
 2-ci sütunda 1 ton yükün 1 km məsafəyə daşınmasının orta qiyməti (manatla, yüzdəbir dəqiqliklə) göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Dəmir yolu nəqliyyatı ilə yükdaşıma qiymətləri haqqında” 12-qiymət (dəmir yolu) №-li aylıq rəsmi statistika hesabatı formasının cədvəlinin “Yerli əlaqə”, “İxrac”, “İdxal” və “Tranzit” hissələrinin 04-cü sətirlərində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir və həmin sətirlərdən “içki və” sözləri çıxarılmışdır.

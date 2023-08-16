@@ -113,7 +113,7 @@ I. Qeyri-əhali qrupu – cəmi (sət. 74+75+76+101+102+103+104+105+110+111+ +11
 A | Kənd təsərrüfatı, meşə təsərrüfatı və balıqçılıq | 74
 B | Mədənçıxarma sənayesi | 75
 C | Emal sənayesi | 76
-o cümlədən: | Qida məhsullarının istehsalı | 77
+o cümlədən: | Qida məhsullarının istehsalı (içki istisna olmaqla)[^1] | 77
 İçki istehsalı | 78
 Tütün məmulatlarının istehsalı | 79
 Toxuculuq sənayesi | 80
@@ -260,8 +260,7 @@ _________________________________ | ____________________________
 İcraçının vəzifəsi, soyadı, tel. nömrəsi | Rəhbərin soyadı, imzası
  | “_____” ______________ 20___ il
  | Əlavə 2 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2021-ci il 27 oktyabr tarixli 24/12 №-li qərarı ilə təsdiq edilmişdir.
-“Elektrik və istilik enerjisinin istehsalı, ötürülməsi və paylanması haqqında”
-2-energetika №-li yarımillik, illik rəsmi statistika hesabatı formasının doldurulmasına dair
+“Elektrik və istilik enerjisinin istehsalı, ötürülməsi və paylanması haqqında” 2-energetika №-li yarımillik, illik rəsmi statistika hesabatı formasının doldurulmasına dair
 GÖSTƏRİŞ
 1. Ümumi müddəalar
 “Elektrik və istilik enerjisinin istehsalı, ötürülməsi və paylanması haqqında” 2-energetika №-li yarımillik, illik rəsmi statistika hesabatı (bundan sonra – hesabat forması) əsas fəaliyyəti elektrik və istilik enerjisinin istehsalı, ötürülməsi və paylanması olan hüquqi şəxslər (onların nümayəndəlik və filialları) tərəfindən elektron formada hesabat dövründən sonrakı ayın 30-dək Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim olunur.
@@ -302,8 +301,7 @@ sətir 49 = sətir 50 + sətir 52 + sətir 53 + sətir 54
 3.5.1. V bölmədə paylayıcı elektrik şəbəkəsi vasitəsilə elektrik enerjisinin paylanmasına dair məlumatlar verilir. 65-ci sətirdə PEŞ-ə ötürücü elektrik şəbəkələrindən, digər paylayıcı elektrik şəbəkələrindən və elektrik enerjisi istehsal edən müəssisələrdən daxil olan elektrik enerjisinin cəmi göstərilir. Bu halda 65-ci sətrin məlumatları 66-68-ci sətrin məlumatlarının cəminə bərabər olmalıdır. 69-cu sətirdə digər paylayıcı elektrik şəbəkələrinə ötürülən elektrik enerjisinə, 70-ci sətirdə PEŞ-in təsərrüfat fəaliyyətinə aid edilən itkilərə, 71-ci sətirdə isə ondan texnoloji itkilərə dair məlumatlar qeyd edilir.
 3.5.2. 72-ci sətirdə PEŞ-in faydalı buraxılışı ilə bağlı məlumatlar aşağıdakı bərabərlik təmin edilməklə əks etdirilir:
 sətir 72 = sətir 65 - (sətir 69 + sətir 70)
-3.6. VI bölmə. Elektrik və istilik enerjisinin iqtisadi fəaliyyət növləri
-üzrə bölüşdürülməsi
+3.6. VI bölmə. Elektrik və istilik enerjisinin iqtisadi fəaliyyət növləri üzrə bölüşdürülməsi
 3.6.1. VI bölmədə elektrik və istilik enerjisinin iqtisadi fəaliyyət növləri üzrə bölüşdürülməsi ilə bağlı məlumatlar göstərilir. Dövlət Statistika Komitəsinin 2008-ci il 14 noyabr tarixli 28/1 nömrəli kollegiya qərarı ilə təsdiq edilmiş “İqtisadi fəaliyyət növləri təsnifatı” (İFNT) üzrə istehlakçı qruplar arasında elektrik və istilik enerjisinin bölüşdürülməsinə dair məlumatlar müvafiq olaraq 1-ci və 2-ci sütunlarda göstərilir.
 3.6.2. 73-cü sətirdə qeyri-əhali qrupu tərəfindən İqtisadi fəaliyyət növləri təsnifatı üzrə elektrik və istilik enerjisinin istehlakının cəminə dair məlumatlar əks etdirilir. Bu halda aşağıdakı bərabərlik təmin edilməlidir:
 sətir 73 = sətir 74 + sətir 75+ sətir 76 + sətir 101 + sətir 102 + sətir 103 + sətir 104 +
@@ -312,6 +310,10 @@ sətir 73 = sətir 74 + sətir 75+ sətir 76 + sətir 101 + sətir 102 + sətir 
 3.6.3. 74-121-ci sətirlər (İFNT üzrə) mövcud məlumatların müvafiq sütunlara uyğun daxil edilməsilə doldurulur. 76-cı sətrin məlumatları 77-100-cü sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 3.6.4. 122-ci sətirdə əhaliyə ötürülmüş elektrik və istilik enerjisinin istehlakının cəminə dair məlumatlar əks etdirilir. 123-cü sətirdə qeyri-əhali və əhali qrupuna verilmiş elektrik və istilik enerjisinin ümumi miqdarı qeyd edilir. Bu halda aşağıdakı bərabərlik təmin olunmalıdır:
 sətir 123 = sətir 73 + sətir 122
-3.6. VII bölmə. Elektrik və istilik enerjisinin iqtisadi rayonlar və inzibati ərazi
-vahidləri üzrə bölüşdürülməsi
+3.6. VII bölmə. Elektrik və istilik enerjisinin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölüşdürülməsi
 VII bölmədə elektrik və istilik enerjisinin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölüşdürülməsinə dair məlumatlar göstərilir. 1-ci sütunda iqtisadi rayonlar və inzibati ərazi vahidləri üzrə elektrik və istilik enerjisinin daxili tələbat üçün istifadəsinə, itkilərinə və istehlakçılara (o cümlədən əhali və qeyri-əhali qrupuna) verilməsinə dair məlumatların cəmi əks etdirilir. Bu halda 1-ci sütunun məlumatları 2-4-cü sütunların, 4-cü sütunun məlumatları isə 5-6-cı sütunların cəminə bərabər olmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Elektrik və istilik enerjisinin istehsalı, ötürülməsi və paylanması haqqında” 2-energetika №-li yarımillik, illik rəsmi statistika hesabatı formasının “VI bölmə. Elektrik və istilik enerjisinin iqtisadi fəaliyyət növləri üzrə bölüşdürülməsi” cədvəlinin 77-ci sətrinə “istehsalı” sözündən sonra “(içki istisna olmaqla)” sözləri əlavə edilmişdir.
