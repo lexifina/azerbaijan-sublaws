@@ -642,7 +642,7 @@ Qeyd: MNK-i çay və kanallarla kəsişdikdə, sahillərdə quraşdırılan xəb
 6.3.1.16. İdarəetmə qovşaqlarına, bağlayıcı armaturun sürgüsünün vəziyyət göstəricilərinə xidməti heyətin maneəsiz yaxınlaşması təmin olunmalıdır.
 6.3.1.17. Giriş yolları, neft kəməri üzərindən keçidlər, neft kəməri xətti boyu yollar (neft kəmərindən 10 metrdən az olmayan məsafədə olan) və helikopter meydançaları saz vəziyyətdə saxlanılmalı və texnoloji sxemlərdə qeyd olunmalıdırlar.
 6.3.1.18. Neft kəmərinin xəttinə baxış keçirən xətti hissənin xidməti heyəti qəza təhlükəli sahələrin yerlərdə işarələnməsi üçün daşınan xəbərdaredici nişanlarla, neftin çıxdığı zonanın çəpərlənməsi üçün siqnal lenti ilə, daşınan qazanalizatorla və əleyhqazlarla, partlayışdan mühafizəli daşınma fənərlərlə və rabitə vasitələri ilə təmin edilməlidir. Süzgəcli əleyhqazların xarakteristikası Əlavə 9-da verilmişdir.
-6.3.1.19. MNK idarəsinin obyektləri müntəzəm olaraq neft kəmərinin keçdiyi yerlər və təhlükəsizlik qaydaları haqqında kütləvi informasiya vasitələri ilə əhalini xəbərdar etməli və neft kəmərinin keçdiyi meşə və torpaqların istifadəçilərinə yazılı xəbərdarlıq etməlidir.
+6.3.1.19. MNK idarəsinin obyektləri müntəzəm olaraq neft kəmərinin keçdiyi yerlər və təhlükəsizlik qaydaları haqqında media ilə əhalini xəbərdar etməli və neft kəmərinin keçdiyi meşə və torpaqların istifadəçilərinə yazılı xəbərdarlıq etməlidir.[^1]
 6.3.2. Yerüstü və yeraltı kommunikasiyalarla eyni texniki dəhlizdən keçən və onlarla
 kəsişən yerlərdə neft kəmərlərinin istismar xüsusiyyətləri
 6.3.2.1. Eyni texniki dəhlizdən keçən kommunikasiyaların fiziki şəxslərə mənsub olan müəssisələrində texniki dəhlizdən keçən kommunikasiyalara olan tələblərə və onlara birgə nəzarətin həyata keçirilməsinə dair təlimat olmalı, eləcə də kommunikasiyaların zədələnməsi və yaxud mühafizə zonalarına şamil olunmuş tələblərin pozulması halları aşkar edildikdə həmin müəssisələr bir-birini bu barədə məlumatlandırmalıdırlar.
@@ -2610,3 +2610,8 @@ XIII. | Qış şəraitində işlərin görülməsi zamanı əlavə təhlükəsiz
  | Əlavə 17…………………………………………………………………………….. | 132
  | Əlavə 18…………………………………………………………………………….. | 133
  | Əlavə 19…………………………………………………………………………….. | 134
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 avqust 2023-cü il tarixli 20/01-030 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308091030, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 avqust 2023-cü il tarixli 20/01-030 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308091030, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Magistral neft kəmərlərinin istismarında texniki təhlükəsizlik Qaydaları”nın 6.3.1.19-cu yarımbəndində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.
