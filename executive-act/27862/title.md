@@ -277,6 +277,8 @@ Xidmətlərin sair növləri
 3. 7 mart 2019-cu il tarixli 13/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903071314, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 mart 2019-cu il)
 4. 31 yanvar 2020-ci il tarixli 1/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202001310114, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 fevral 2020-ci il)
 5. 22 iyul 2020-ci il tarixli 16/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007221614, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2020-ci il)
+6. 17 may 2023-cü il tarixli 20/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305172014, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 may 2023-cü il)
+7. 02 avqust 2023-cü il tarixli 32/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 mart 2019-cu il tarixli 13/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903071314, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 mart 2019-cu il) ilə qərarın adında, 1.1 və 1.2-ci bəndlərində “1-istehsal” sözləri “12-istehsal” sözləri ilə əvəz edilmişdir.
