@@ -154,6 +154,8 @@ D sütununda seçilmiş xidmətin ölçü vahidi göstərilir;
 1. 4 iyul 2017-ci il tarixli 14/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041404, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il)
 2. 10 aprel 2019-cu il tarixli 18/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201904101804, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 aprel 2019-cu il)
 3. 29 dekabr 2021-ci il tarixli 35/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202112293504, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2022-ci il)
+4. 30 may 2023-cü il tarixli 22/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305302204, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyun 2023-cü il)
+5. 02 avqust 2023-cü il tarixli 32/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 iyul 2017-ci il tarixli 14/04 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201707041404, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2017-ci il) ilə qərarın adında, 1.1 və 1.2-ci bəndlərində “pullu” sözü “ödənişli” sözü ilə, “qiymət və tarifləri” sözləri “qiymətləri” sözü ilə əvəz edilmişdir.
