@@ -1,0 +1,12 @@
+AZƏRBAYCAN RESPUBLİKASI KƏND TƏSƏRRÜFATI NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-22/3-3-13/2023
+Bakı şəhəri | 7 avqust 2023-cü il
+Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyi Kollegiyasının 2018-ci il 1 mart tarixli Q-02-18 nömrəli Qərarı ilə təsdiq edilmiş “Traktorlara, həmçinin meşə və kənd təsərrüfatında istifadə edilən, siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən mexaniki nəqliyyat vasitələrinə dövlət texniki baxışının keçirilməsi, dövlət texniki baxışının nəticələrinin sənədləşdirilməsi və hesabatının aparılmasına dair Təlimat”da dəyişiklik edilməsi haqqında
+“Yol hərəkəti haqqında”, “Azərbaycan Respublikası Milli Məclisinin komitələri haqqında”, “Torpaq bazarı haqqında”, “Ətraf mühitin mühafizəsi haqqında”, “Terrorçuluğa qarşı mübarizə haqqında”, “Milli arxiv fondu haqqında”, “Bələdiyyələrin statusu haqqında”, “Əməliyyat-axtarış fəaliyyəti haqqında”, “Su təchizatı və tullantı suları haqqında” və “Taxıl haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 17 fevral tarixli 816-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 17 aprel tarixli 330s nömrəli Sərəncamının 3-cü hissəsinin icrasının təmin edilməsi məqsədilə Azərbaycan Respublikası Prezidentinin 2005-ci il 20 aprel tarixli 226 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi haqqında Əsasnamə”nin 12.2-ci bəndini rəhbər tutaraq Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Kollegiyası
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyi Kollegiyasının 2018-ci il 1 mart tarixli Q-02-18 nömrəli Qərarı ilə təsdiq edilmiş “Traktorlara, həmçinin meşə və kənd təsərrüfatında istifadə edilən, siyahısı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən mexaniki nəqliyyat vasitələrinə dövlət texniki baxışının keçirilməsi, dövlət texniki baxışının nəticələrinin sənədləşdirilməsi və hesabatının aparılmasına dair Təlimat”ın 2.1-ci bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilsin.
+2. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin Hüquq və icra intizamı şöbəsi bu Qərarın Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. Bu Qərarın icrasına nəzarət Azərbaycan Respublikası kənd təsərrüfatı nazirinin müavini İlhamə Qədimovaya tapşırılsın.
+Kollegiyanın sədri,
+Nazir | Məcnun Məmmədov
