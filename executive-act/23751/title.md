@@ -253,7 +253,7 @@ VII bölmə. Növlər üzrə yük daşınması ildə bir dəfə, ilin yekunu üz
  | Duz | 03.4 | 27.4
  | Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 27.5
  | Uran və torium filizləri | 03.6 | 27.6
- | Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 28
+ | Qida məhsulları və tütün məmulatları[^3] | 04 | 28
  | Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 28.1
  | Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 28.2
  | Emal edilmiş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 28.3
@@ -331,7 +331,7 @@ VII bölmə. Növlər üzrə yük daşınması ildə bir dəfə, ilin yekunu üz
  | Təsnifləşdirilməyən sair yüklər | 20 | 44
  | Daşınmış yüklərin həcmi, cəmi | X | 45
 Hesabatın tərtib olunmasına sərf edilən vaxt* ______________ (adam-saat) * Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurulmaqla müəyyənləşdirilir. _______________________________________________ __________________________________ İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı “_____” _____________ 20__ il
- | Əlavə 2 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 13 yanvar tarixli 3/18 nömrəli qərarı ilə təsdiq edilmişdir. [^3]
+ | Əlavə 2 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 13 yanvar tarixli 3/18 nömrəli qərarı ilə təsdiq edilmişdir. [^4]
 Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş
 1. Ümumi müddəalar
 Hava daşımaları ilə məşğul olan müəssisələr tərəfindən “Aviasiya nəqliyyatının işinin əsas göstəriciləri haqqında” 5-aviasiya №-li aylıq rəsmi statistika hesabatı (bundan sonra – 5-aviasiya №-li aylıq rəsmi statistika hesabatı forması) hesabat dövründən sonrakı ayın 4-cü iş gününədək, “Aviasiya nəqliyyatının işi haqqında” 4-aviasiya №-li rüblük rəsmi statistika hesabatı (bundan sonra – 4-aviasiya №-li rüblük rəsmi statistika hesabatı forması) hesabat rübündən sonrakı ayın 30-dək (IV rüb üzrə martın 30-dək), “Hava gəmilərinin parkı və onlardan istifadənin təqvim vaxtı haqqında” 34-aviasiya nömrəli illik rəsmi statistika hesabatı (bundan sonra – 34-aviasiya №-li illik rəsmi statistika hesabatı forması) hesabat dövründən sonrakı ayın 12-dək elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir.
@@ -409,6 +409,7 @@ Bu bölmə (25-45-ci sətirlər) daşınmış yüklərin Dövlət Statistika Kom
 5.4.2. 46-cı sətirdə aviasiya hadisələri zamanı baş vermiş qəzaların sayı, o cümlədən həlak olan (47-ci sətir) və yaralananların sayı (48-ci sətir) əks olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il)
+2. 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə 1.2-ci bənddə “65-aviasiya nömrəli” sözləri “4-aviasiya №-li” sözləri ilə əvəz edilmişdir.
@@ -504,7 +505,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     ______________________________________ _________________________
     İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı
     “ ___” ____________ 201 il
-[^3]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
+[^3]: 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Aviasiya nəqliyyatının işi haqqında” 4-aviasiya №-li rüblük rəsmi statistika hesabatı formasının “VII bölmə. Növlər üzrə yük daşınması” cədvəlinin 28-ci sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
+[^4]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
      | “Təsdiq edilmişdir”
      | Azərbaycan Respublikası

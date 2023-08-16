@@ -58,9 +58,9 @@ kodu | adı | ölçü vahidi | kodu | adı | ölçü vahidi
 040699 | Pendir və kəsmik | ton | 110399 | Dənli yarmalar | ton
 040799 | Qabıqlı quş yumurtaları | ton | 110899 | Nişasta | ton
 040900 | Təbii bal | ton | 119900 | Sair unüyütmə və yarma məhsulları | ton
-049900 | Heyvan mənşəli sair yeyinti məhsulları | ton | 120720 | Pambıq bitkisinin toxumu | ton
+049900 | Heyvan mənşəli sair qida məhsulları[^2] | ton | 120720 | Pambıq bitkisinin toxumu | ton
 051000 | İlan və digər heyvan zəhəri | kq | 120999 | Əkin üçün toxum və meyvələr | ton
-059900 | Heyvan mənşəli sair ərzaqlar | ton | 121199 | Biyan və jenşen kökü | ton
+059900 | Heyvan mənşəli sair məhsullar | ton | 121199 | Biyan və jenşen kökü | ton
  | Bitki mənşəli məhsullar |  | 121291 | Şəkər çuğunduru | ton
 060399 | Güllər və qönçələr | ədəd | 129900 | Sair meyvə və toxumlar | ton
 069900 | Sair bitkilər | ədəd | 139900 | Bitki qarışıqları və ekstraktları | ton
@@ -81,7 +81,7 @@ kodu | adı | ölçü vahidi | kodu | adı | ölçü vahidi
 1 | 2 | 3 | 1 | 2 | 3
 152099 | Qliserin | ton | 250499 | Təbii qrafit | ton
 159900 | Sair yağlar və piylər | ton | 250599 | Qəlibləmə və kvars qumu | ton
- | Yeyinti məhsulları, içkilər, tütün |  | 250699 | Kvars | ton
+ | Qida məhsulları, tütün |  | 250699 | Kvars | ton
 160199 | Ət kolbasası | ton | 250810 | Betonit gili | ton
 160299 | Ət konservləri | ton | 250830 | Odadavamlı gil | ton
 160430 | Nərə kürüsü | ton | 250900 | Təbaşir | ton
@@ -105,7 +105,7 @@ kodu | adı | ölçü vahidi | kodu | adı | ölçü vahidi
 200999 | Meyvə və tərəvəz şirələri | ton | 270999 | Xam neft | ton
 209900 | Sair tərəvəz və meyvə emalı məhsulları | ton | 271031 | Aviasiya benzini | ton
 210599 | Dondurma | ton | 271033 | Avtomobil benzini | ton
-219900 | Sair müxtəlif yeyinti məhsulları | ton | 271051 | Bütün növ ağ neft | ton
+219900 | Sair müxtəlif qida məhsulları | ton | 271051 | Bütün növ ağ neft | ton
 220199 | Mineral və qazlaşdırılmış sular | dkl | 271061 | Dizel yanacağı | ton
 220399 | Pivə | dkl | 271071 | Mazut yanacağı | ton
 220410 | Şampan şərabı | ədəd | 271091 | Yağlar və sürtgülər | ton
@@ -441,13 +441,15 @@ GÖSTƏRİŞ
 “2” sütununda paylanan malın dəyər ifadəsində məbləği göstərilir;
 “G” sütununda yardımın paylandığı ünvan göstərilir:
 01- qaçqınlara; 02 - məcburi köçkünlərə; 03 - aztəminatlı ailələrə; 04 - uşaq bağçalarına; 05 - şəhid ailələrinə;
-06 - müharibə və əmək veteranlarına; 07 - ahıllar və əlilliyi olan şəxslər üçün internat evlərinə; 08 - xəstəxana və poliklinikalara; [^2]
+06 - müharibə və əmək veteranlarına; 07 - ahıllar və əlilliyi olan şəxslər üçün internat evlərinə; 08 - xəstəxana və poliklinikalara; [^3]
 09 - digərlərinə;
 “100” sətrində humanitar yardımın həcminə dair yekun məlumat göstərilir;
 “101” sətrində rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) hesabatın tərtib olunmasına sərf etdikləri ümumi vaxtla ölçülür.
 STİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 6 mart 2019-cu il tarixli 12/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903061218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 mart 2019-cu il)
+2. 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 mart 2019-cu il tarixli 12/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903061218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 mart 2019-cu il) ilə “Humanitar yardımın paylanması haqqında” 1-HY nömrəli rüblük rəsmi statistika hesabatı formasında “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “Hesabat təqdim edən müəssisənin” sözləri “Hesabat təqdim edən statistik vahidin” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə əvəz edilmişdir, birinci halda “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu” sözləri çıxarılmışdır.
-[^2]: 6 mart 2019-cu il tarixli 12/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903061218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 mart 2019-cu il) ilə "Humanitar yardımın paylanması haqqında” 1-HY nömrəli rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in ikinci hissəsinin on üçüncü abzasında “internatlara və əlil” sözləri “ahıllar və əlilliyi olan şəxslər üçün internat” sözləri ilə əvəz edilmişdir.
+[^2]: 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Humanitar yardımın paylanması haqqında” 1-HY nömrəli rüblük rəsmi statistika hesabatı formasının “Malların Beynəlxalq Həmahəng sistemdə təsnifatı” cədvəlinin “Diri heyvanlar və heyvandarlıq məhsulları” hissəsinin “049900” kodu üzrə malların adında “yeyinti” sözü “qida” sözü ilə, “059900” kodu üzrə malların adında “ərzaqlar” sözü “məhsullar” sözü ilə, “Yeyinti məhsulları, içkilər, tütün” hissəsinin adında “Yeyinti məhsulları, içkilər” sözləri “Qida məhsulları” sözləri ilə, həmin hissənin “219900” kodu üzrə malların adında “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^3]: 6 mart 2019-cu il tarixli 12/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903061218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 mart 2019-cu il) ilə "Humanitar yardımın paylanması haqqında” 1-HY nömrəli rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in ikinci hissəsinin on üçüncü abzasında “internatlara və əlil” sözləri “ahıllar və əlilliyi olan şəxslər üçün internat” sözləri ilə əvəz edilmişdir.
