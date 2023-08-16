@@ -116,7 +116,7 @@ Mündəricatda təhlükəsizlik bəyannaməsinin elementlərinin başlanğıc s�
 4.8. İctimaiyyətin məlumatlandırılması.
 4.8.1. hidrotexniki qurğularda proqnozlaşdırılan və qurğularda yaranmış qəza hallarının vəziyyəti haqqında qurğuların yerləşdiyi ərazinin əhalisinin və yerli özünüidarəetmə təşkilatlarının məlumatlandırılması qaydası;
 4.8.2. hidrotexniki qurğuların təhlükəsizlik bəyannaməsində olan məlumatın əhaliyə təqdim olunma qaydası;
-4.8.3. kütləvi informasiya vasitələrinin cəlb olunması.
+4.8.3. medianın cəlb olunması.[^1]
 4.9. Nəticələr.
 . Hidrotexniki qurğuların layihələndirilməsi üçün təhlükəsizlik bəyannaməsinə olan tələblər.
 4.10.1.Hidrotexniki qurğuların layihələndirilməsi haqqında ümumi məlumatların təsvir edilməsi zamanı:
@@ -193,3 +193,8 @@ Fövqəladə hallar və baş verəcək təbii fəlakətin qarşısının alınma
 5.5. Hidrotexniki qurğuların təsdiq olunmuş təhlükəsizlik bəyannaməsinin qüvvədə olma müddəti beş ildən artıq ola bilməz.
 Hidrotexniki qurğuların təhlükəsizliyini təmin edən tədbirlərin yerinə yetirilməsi və onların təhlükəsizlik bəyannaməsinin qüvvədə olma müddəti Azərbaycan Respublikası Yanacaq və Energetika Nazirliyi, Meliorasiya və Su Təsərrüfatı və Dövlətdağmədəntexnəzarət Komitələri tərəfindən müəyyən edilir.
 5.6. Hidrotexniki qurğuların təsdiq olunmuş təhlükəsizlik bəyannaməsi hidrotexniki qurğuların mülkiyyətçisində və ya istismarçı təşkilatda saxlanılır. Nəzarət üçün onların surətləri Azərbaycan Respublikası Yanacaq və Energetika Nazirliyinə, Dövlətdağmədəntexnəzarət, Meliorasiya və Su Təsərrüfatı Komitələrinə, hidrotexniki qurğuların yerləşdiyi ərazinin yerli İcra orqanın subyekti kimi icra hakimiyyəti orqanlarına və Azərbaycan Respublikası Fövqəladə hallar Komissiyasının ərazi orqanlarına təqdim olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 avqust 2023-cü il tarixli 20/01-031 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308091032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+ƏMRƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 avqust 2023-cü il tarixli 20/01-031 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308091032, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Azərbaycan Respublikası Yanacaq və Energetika Nazirliyinin, Dövlətdağtexnəzarət Komitəsinin, Meliorasiya və Su Təsərrüfatı Komitəsinin nəzarəti altında olan təşkilatlarda, İstehsalatlarda və obyektlərdəki hidrotexniki qurğuların təyinatından asılı olaraq təhlükəsizlik bəyannaməsinə olan tələblər və onların tərtib edilmə metodikası”nın 4.8.3-cü yarımbəndində “kütləvi informasiya vasitələrinin” sözləri “medianın” sözü ilə əvəz edilmişdir.
