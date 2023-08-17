@@ -133,7 +133,7 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 18.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 18.5
 Uran və torium filizləri | 03.6 | 18.6
-Qida (yeyinti) məhsulları, içki və tütün məmulatları | 04 | 19
+Qida məhsulları və tütün məmulatları[^3] | 04 | 19
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 19.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 19.2
 Emal edilmiş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 19.3
@@ -250,6 +250,7 @@ Bu bölmədə beynəlxalq xidmətlər üzrə əməliyyatlara edilmiş ödənişl
 Bu bölmə (16-36-cı sətirlər) daşınmış yüklərin Dövlət Statistika Komitəsi kollegiyasının 2019-cu il 30 avqust tarixli 7/2 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat statistikası üçün yük təsnifatı” üzrə növləri göstərilməklə ildə bir dəfə, ilin yekunu üzrə doldurulur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 yanvar 2022-ci il tarixli 4/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130418, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il)
+2. 02 avqust 2023-cü il tarixli 31/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 yanvar 2022-ci il tarixli 4/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130418, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə adında, 1.1-ci və 1.2-ci bəndlərdə “65 №-li (dəmir yolu)” sözləri “4-dəmir yolu №-li” sözləri ilə əvəz edilmişdir.
@@ -300,3 +301,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Yüklərin adı A sütununda, nəqliyyat statistikası üçün yük təsnifatına uyğun kodu B sütununda, sətrin kodu C sütununda, daşınmış yüklərin həcmi 1-ci sütunda, 2-ci sütunda isə tranzit yük daşımalarının həcmi göstərilir.
     Bu bölmənin sətirlərində (sətir 28-48) növlər üzrə yük daşınmasının həcmi ildə bir dəfə olaraq, ilin yekunu üzrə doldurulur.
     49-cu sətirdə hesabatın tərtib olunmasına sərf edilən vaxt göstərilir.
+[^3]: 02 avqust 2023-cü il tarixli 31/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Dəmir yolu nəqliyyatının işi haqqında” 4-dəmir yolu №-li rüblük rəsmi statistika hesabatı formasının “V bölmə. Növlər üzrə yük daşınması” cədvəlinin 19-cu sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.

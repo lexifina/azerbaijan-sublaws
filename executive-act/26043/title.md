@@ -1,13 +1,8 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü: | MƏRKƏZİ İCRA HAKİMİYYƏTİ ORQANLARININ QƏRARLARI
-Qəbul edildiyi tarix: | 10.06.2013
-Qeydiyyat nömrəsi: | 70/11
-Adı: | “Kənd təsərrüfatı məhsullarının satışı barədə” 21-satış №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
-Rəsmi dərc edildiyi mənbə:
-Qüvvəyə minmə tarixi: | 20.06.2013
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu: | 100.060.020
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi: | 15201306107011
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix: | 19.06.2013
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 70/11
+Bakı şəhəri “ 10 ” iyun 2013-cü il
+“Kənd təsərrüfatı məhsullarının satışı barədə” 21-satış №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 QƏRARA ALIR:
 1. Kənd təsərrüfatı və ekologiya statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
@@ -119,7 +114,7 @@ Məhsulların adı | Sətrin №-si | MNT kodu | Satılmışdır-cəmi | o cüml
 emal müəssisələri və tədarük təşkilatlarına | bazar və xüsusi mağazalarda | sair kanallar üzrə
 miqdarı | dəyəri | miqdarı | dəyəri | miqdarı | dəyəri | miqdarı | dəyəri
 A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
-Heyvandarlıq məhsulları. Ərzaq məqsədilə mal-qara və quş (diri çəkidə) - cəmi (78-82 sətirlərin cəmi) | 77
+Heyvandarlıq məhsulları. Qida məqsədilə mal-qara və quş (diri çəkidə) - cəmi (78-82 sətirlərin cəmi)[^1] | 77
 o cümlədən: iri buynuzlu mal-qara | 78 | 10.11.11.40
 qoyun və keçilər | 79 | 10.11.13.00; 10.11.14.00
 donuzlar | 80 | 10.11.12.30
@@ -132,7 +127,7 @@ quşlar | 86 | 10.12.10.10
 donuzlar | 87 | 10.11.12.30
 Süd və süd məhsulları (südə hesablamaqla) | 88 | 01.41.20.10-12; 01.41.20.21
 Yumurta-cəmi,min ədəd (sətir 90 + sətir 91) | 89 | 01.47.21.10; 01.47.23.00
-o cümlədən: ərzaq üçün | 90 | 01.47.21.10
+o cümlədən: qida üçün | 90 | 01.47.21.10
 inqubasiya üçün | 91 | 01.47.23.00
 Yun (fiziki çəkidə) | 92 | 01.45.30.10-15
 Barama, sentner | 93 | 01.49.25.20
@@ -173,3 +168,8 @@ Hesabatın məlumatlarının düzgünlüyü aşağıdakı qaydada yoxlanılır:
 · sətir 96 = 77, 83, 88, 89, 92, 93, 94 və 95-ci sətirlərin cəminə;
 · sətir 97 = 76 və 96-cı sətirlərin məlumatlarının cəminə.
 Rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 02 avqust 2023-cü il tarixli 31/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 02 avqust 2023-cü il tarixli 31/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Kənd təsərrüfatı məhsullarının satışı barədə” 21-satış №-li illik rəsmi statistika hesabatı formasının 77-ci sətrində “Ərzaq” sözü “Qida” sözü ilə, 90-cı sətrində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.

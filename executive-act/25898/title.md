@@ -1,13 +1,8 @@
-AZƏRBAYCAN RESPUBLİKASININ HÜQUQİ AKTLARIN DÖVLƏT REYESTRİ
-Aktın növü: | MƏRKƏZİ İCRA HAKİMİYYƏTİ ORQANLARININ QƏRARLARI
-Qəbul edildiyi tarix: | 21.05.2013
-Qeydiyyat nömrəsi: | 62/09
-Adı: | “Dəmir yolu nəqliyyatının işinin əsas göstəriciləri haqqında” 1 №-li (dəmir yolu) aylıq rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
-Rəsmi dərc edildiyi mənbə:
-Qüvvəyə minmə tarixi: | 04.06.2013
-Azərbaycan Respublikasının Vahid hüquqi təsnifatı üzrə indeks kodu: | 100.060.020
-Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi: | 15201305216209
-Hüquqi aktın Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix: | 03.06.2013
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 62/09
+Bakı şəhəri “ 21 ” may 2013-cü il
+“Dəmir yolu nəqliyyatının işinin əsas göstəriciləri haqqında” 1 №-li (dəmir yolu) aylıq rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 QƏRARA ALIR:
 1. Xidmət statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
@@ -39,7 +34,7 @@ o cümlədən:
 Kənd təsərrüfatı yükləri, meşə təsərrüfatı və ov məhsulları, balıq və balıq məhsulları, diri heyvanlar (quşlar) | 11
 Daş və qonur kömür, torf, xam neft və təbii qaz, uran filizləri | 12
 Qara metal xammalı və mədənçıxarma sənayesinin digər məhsulları və karxana istehsalı yükləri | 13
-Qida məhsulları, içki və tütün yükləri | 14
+Qida məhsulları, içki və tütün yükləri[^1] | 14
 Toxuculuq sənayesi məhsulları, dəri və dəridən hazırlanmış məmulatlar | 15
 Ağac və ağacdan hazırlanmış məmulatlar (mebeldən başqa), sellüloz və kağız yüklər, çap məhsulları və informasiya daşıyıcıları | 16
 Koks və neftayırma məhsulları və nüvə yanacağı yükləri | 17
@@ -84,7 +79,7 @@ o cümlədən: elektrovoz dartqı qüvvəsi ilə | 48.1
 teplovoz dartqı qüvvəsi ilə | 48.2
 Hesabatın tərtib olunmasına sərf edilən vaxt* (49)_________________ (adam-saat)
 *Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatlarla müəyyənləşdirilir və dövr ərzində hər hansı hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
-____________________________________________________________________ _________________________________________
+__________________________________________________________________ __________________________________________
 İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı
 “ ___” ____________ 201 il
  | “Təsdiq edilmişdir”
@@ -121,3 +116,8 @@ Lokomotivin orta sutkalıq yürüşü (sətir 45) istismar parkının hesabat d�
 Sətir 46-da lokomotivin məhsuldarlığı, yük qatarlarının orta çəkisi isə sətir 47-də qeyd olunur.
 İstismar yük dövriyyəsi sətir 48-də , o cümlədən sətir 48.1-də elektrovoz dartqı qüvvəsi ilə, sətir 48.2-də isə teplovoz dartqı qüvvəsi ilə yük dövriyyəsi daxil olunur.
 Sətir 49-da hesabatın tərtib olunmasına sərf edilən vaxt qeyd olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 02 avqust 2023-cü il tarixli 31/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 02 avqust 2023-cü il tarixli 31/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Dəmir yolu nəqliyyatının işinin əsas göstəriciləri haqqında” 1 №-li (dəmir yolu) aylıq rəsmi statistika hesabatı formasının “I bölmə. Yük daşınması üzrə əsas göstəricilər” cədvəlinin 14-cü sətrindən “, içki” sözü çıxarılmışdır.
