@@ -11,9 +11,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 11, maddə 666; 2001, № 7, maddə 459; 2003, № 10, maddələr 546, 571; 2004, № 8, maddə 617, № 12, maddə 1005; 2006, № 9, maddə 743; 2008, № 8, maddə 719; 2009, № 4, maddə 226, № 8, maddə 630; 2010, № 7, maddə 606; 2011, № 6, maddə 510; 2012, № 5, maddə 423, № 11, maddə 1079; 2014, № 9, maddə 1043; 2015, № 2, maddələr 110, 140, № 6, maddə 707, № 10, maddə 1116; 2016, № 3, maddə 456, № 4, maddələr 662, 666, № 6, maddə 1062, № 11, maddə 1839; 2017, № 5, maddə 758, № 8, maddə 1521; Azərbaycan Respublikasının 2018-ci il 20 fevral tarixli 1833 nömrəli Fərmanı) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
 2.1. ikinci-otuz dördüncü abzaslar, müvafiq olaraq, 2.1–2.33-cü bəndlər hesab edilsin;
 2.2. 2.5-ci bənddə “9-cu” sözlərindən əvvəl “6-1-ci maddəsinin II hissəsində,” sözləri əlavə edilsin.
-3. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi beynəlxalq və ölkədaxili (şəhərlərarası və rayonlararası) sərnişin və yük daşımalarını həyata keçirən yük avtomobillərinin və ümumi istifadədə olan nəqliyyat vasitələrinin taxoqraflarla, habelə taksi minik avtomobillərinin taksometrlərlə təchiz edilməsinə müvafiq şərait yaratmaq məqsədi ilə zəruri tədbirlər görülməsini təşkil etsin.
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi beynəlxalq və ölkədaxili (şəhərlərarası və rayonlararası) sərnişin və yük daşımalarını həyata keçirən yük avtomobillərinin və ümumi istifadədə olan nəqliyyat vasitələrinin taxoqraflarla, habelə taksi minik avtomobillərinin taksometrlərlə təchiz edilməsinə müvafiq şərait yaratmaq məqsədi ilə zəruri tədbirlər görülməsini təşkil etsin.[^1]
 4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 17 aprel 2018-ci il
 №1926
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 18 avqust 2023-cü il tarixli 2300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 avqust 2023-cü il, “Azərbaycan” qəzeti, 20 avqust 2023-cü il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1167)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 18 avqust 2023-cü il tarixli 2300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir və həmin hissədən “və ölkədaxili (şəhərlərarası və rayonlararası)” sözləri çıxarılmışdır.
