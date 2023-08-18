@@ -1,0 +1,25 @@
+AZƏRBAYCAN RESPUBLİKASININ PREZİDENTİ YANINDA VƏTƏNDAŞLARA XİDMƏT VƏ SOSİAL İNNOVASİYALAR ÜZRƏ DÖVLƏT AGENTLİYİNİN QƏRARI
+№ 3-45/3-2-26/2023 | 09 avqust 2023-cü il
+“Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi və tabeliyində olan “ASAN xidmət” mərkəzlərində qulluq keçən dövlət qulluqçularının etik davranış Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin 2012-ci il 21 dekabr tarixli 04-AS nömrəli qərarında dəyişiklik edilməsi barədə
+“Dövlət qulluqçularının etik davranış qaydaları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 30 dekabr tarixli 788-VIDQ nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikasının Nazirlər Kabinetinin 2023-cü il 11 fevral tarixli 147s nömrəli Sərəncamının 4-cü hissəsinin və “Media haqqında” Azərbaycan Respublikasının 2021-ci il 30 dekabr tarixli 471-VIQ nömrəli Qanununun tətbiqi və bundan irəli gələn bir sıra məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 fevral tarixli 1589 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikasının Nazirlər Kabinetinin 2022-ci il 24 fevral tarixli 120s nömrəli Sərəncamının 7-ci hissəsinin icrasının təmin edilməsi məqsədilə Azərbaycan Respublikası Prezidentinin 2012-ci il 5 sentyabr tarixli 706 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi haqqında Əsasnamə”nin 4.1.9-cu və 5.5.3-cü yarımbəndlərinə əsasən Dövlət Agentliyi
+qərara alır:
+1. “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi və tabeliyində olan “ASAN xidmət” mərkəzlərində qulluq keçən dövlət qulluqçularının etik davranış Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin 2012-ci il 21 dekabr tarixli 04-AS nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+1.1. Qərarın 2-ci hissəsi ləğv edilsin;
+1.2. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin 2012-ci il 21 dekabr tarixli 04-AS nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi və tabeliyində olan “ASAN xidmət” mərkəzlərində qulluq keçən dövlət qulluqçularının etik davranış Qaydaları” üzrə:
+1.2.1. 3.2-ci bəndin ikinci cümləsi aşağıdakı redaksiyada verilsin:
+“Dövlət Agentliyinin rəhbəri tərəfindən etik davranış qaydalarının tətbiqi, bu sahədə maarifləndirmə və mübahisələrin həlli məsələlərinə məsul olan etik davranış üzrə müvəkkil təyin edilir.”;
+1.2.2. Aşağıdakı məzmunda 3.3-cü və 3.4-cü bəndlər əlavə edilsin:
+“3.3. Rəhbər vəzifələr üzrə 3 (üç) ildən az olmamaqla, 5 (beş) ildən çox dövlət qulluğunda inzibati vəzifələrdə qulluq keçən və yüksək mənəvi keyfiyyətlərə malik şəxslər etik davranış üzrə müvəkkil ola bilərlər.
+3.4. Etik müvəkkil:
+3.4.1. bu Qaydalarla müəyyən edilmiş etik davranış qaydalarına əməl olunması vəziyyətini öyrənir, etik davranış qaydalarının pozulmasına şərait yaradan halları təhlil edir və onların aradan qaldırılması ilə bağlı dövlət orqanının rəhbərinə təkliflər və tövsiyələr verir;
+3.4.2. dövlət qulluqçularından və digər şəxslərdən etik davranış qaydalarının pozulması ilə bağlı daxil olan müraciətlərə baxır;
+3.4.3. daxil olan müraciətlərdən irəli gələn məsələlərin həlli üzrə dövlət orqanının rəhbərinə təkliflər, tövsiyələr və təqdimatlar verir;
+3.4.4. dövlət qulluqçularının etik davranış qaydaları ilə bağlı maarifləndirilməsi üçün tədbirlər görür, o cümlədən etik davranış qaydalarının tətbiqi ilə bağlı təlim proqramlarını hazırlayır və təlimlərin təşkilində iştirak edir;
+3.4.5. etik davranış qaydalarının pozulmasının qarşısının alınması istiqamətində profilaktik tədbirlər görür, etik davranış qaydalarının pozulması faktları üzrə dövlət orqanının rəhbərinə məlumat verir;
+3.4.6. dövlət qulluqçularının etik davranış qaydaları ilə bağlı normativ hüquqi bazanın təkmilləşdirilməsinə dair təkliflər verir.”;
+1.2.3. 5.2.2-ci yarımbənddə “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilsin;
+1.2.4. 5.2.2-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilsin və aşağıdakı məzmunda 5.2.3-cü yarımbənd əlavə edilsin:
+“5.2.3. etik davranış üzrə müvəkkil tərəfindən bu Qaydaların pozulması faktları barədə məlumatın verilməsi.”.
+2. Hüquqi təminat şöbəsi bu qərarın qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. İctimaiyyətlə əlaqələr şöbəsi bu qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrində dərc edildikdən sonra Dövlət Agentliyinin rəsmi internet informasiya ehtiyatında yerləşdirilməsini təmin etsin.
+Sədr | Ülvi Mehdiyev
