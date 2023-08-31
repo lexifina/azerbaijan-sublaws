@@ -5,9 +5,9 @@ Bakı şəhəri | “ 01 ” aprel 2013-cü il
 “Tikinti maşınlarının mövcudluğu haqqında” 12-tikinti №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Sənaye və tikinti statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
-1.1 “Tikinti maşınlarının mövcudluğu haqqında” 12-tikinti №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
-1.2 “Tikinti maşınlarının mövcudluğu haqqında” 12-tikinti №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
+1. Sənaye və tikinti statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:[^1]
+1.1. “Tikinti maşınlarının mövcudluğu haqqında” 12-tikinti №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
+1.2. “Tikinti maşınlarının mövcudluğu haqqında” 12-tikinti №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən 3 gün müddətində Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə göndərilsin.
 3. Göstərilən rəsmi statistika hesabatı formasının təsdiqi ilə əlaqədar olaraq Azərbaycan Respublikası Dövlət Statistika Komitəsinin 3 iyun 2008-ci il tarixli 18/12 №-li sərancamı ilə təsdiq edilmiş “Tikinti maşınlarının mövcudluğu haqqında” 12-tikinti №-li illik rəsmi statistika hesabatı və onun tərtib edilməsinə dair 25 iyul 2011-ci il tarixli 29/12 №-li sərancamla təsdiq edilmiş metodoloji izah ləğv edilsin.
 4. Sənaye və tikinti statistikası şöbəsi (A.Abbasəliyev):
@@ -120,3 +120,8 @@ Göstərilən traktorlar üzərində buldozerlər əsasən yol-tikinti və melio
 32-ci sətirdə pnevmatik əl maşınlarının sayı haqqında məlumatlar göstərilir.
 33-cü sətirdə texniki xidmət və təmir emalatxanalarının sayı (avtomobillər də) haqqında məlumatlar göstərilir.
 5. 12-tikinti illik nömrəli rəsmi statistika hesabatı formasının tərtib olunmasına sərf edilən vaxt adam-saatla müəyyən edilir. Bunun üçün dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 avqust 2023-cü il tarixli 38/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308183814, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 avqust 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 avqust 2023-cü il tarixli 38/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308183814, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 avqust 2023-cü il) ilə qərarın 1-ci hissəsi ləğv edilmişdir.
