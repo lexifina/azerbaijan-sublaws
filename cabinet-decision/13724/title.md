@@ -45,7 +45,7 @@ teatra statusun verilməsi üçün təqdimat məktubu;
 Nazirliyin kollegiyasının bu barədə müvafiq qərarının surəti;
 maliyyələşmə mənbəyi barədə Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırılmış məlumat;
 teatrın yaradıcılıq xasiyyətnaməsi;
-teatrın son 10 il ərzində yaradıcılığını kütləvi informasiya vasitələrində əks etdirən materiallardan nümunələr;
+teatrın son 10 il ərzində yaradıcılığını mediada əks etdirən materiallardan nümunələr; [^2]
 teatrın son 10 ildə yaradıcılıq, istehsalat və maliyyə göstəricilərini əks etdirən arayış.
 4.2. Teatra “akademik” və “milli statusunun verilməsi üçün Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi teatrın yaradıcılıq fəaliyyətini öyrənmək məqsədi ilə tərkibi mütəxəssis, teatrşünas, sənətşünas-alimlərdən ibarət komissiya yaradır. Komissiyanın müvafiq təqdimatın verilməsi barədə rəyi nazirliyin kollegiyasında müzakirə olunur.
 4.3. “Akademik” və “milli” statusu verilmiş teatrların bədii-yaradıcı heyətinin ştat sayı Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi tərəfindən təsdiq edilir. Bu kollektivlərdə bədii-yaradıcı heyət ştat cədvəllərində fərdi qaydada müəyyənləşdirilə bilər.
@@ -54,6 +54,8 @@ teatrın son 10 ildə yaradıcılıq, istehsalat və maliyyə göstəricilərini
 “Akademik” və “milli” statusu verilmiş teatrların maliyyələşdirilməsi qanunvericilikdə nəzərdə tutulmuş qaydada həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 oktyabr 2020-ci il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №10, maddə 1311)
+2. 30 avqust 2023-cü il tarixli 298 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 sentyabr 2023-cü il, “Xalq” qəzeti, 2 sentyabr 2023-cü il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1281)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 oktyabr 2020-ci il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Teatrlara “akademik” və “milli” statusunun verilməsi Qaydası”nın 1-ci hissəsinin üçüncü abzasından, 4.1-ci bəndinin birinci abzasından, 4.2-ci və 4.3-cü bəndlərinin birinci cümlələrindən, 4.4-cü bəndindən “və Turizm” sözləri çıxarılmışdır.
+[^2]: 30 avqust 2023-cü il tarixli 298 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Teatrlara “akademik” və “milli” statusunun verilməsi Qaydası”nın 4.1-ci bəndinin altıncı abzasında “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
