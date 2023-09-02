@@ -35,8 +35,8 @@ Azərbaycan Respublikasının Radiotezliklər üzrə Dövlət Komissiyası haqq�
 3.1.6. sərhədyanı və koordinasiya tələb olunan digər ölkələrlə radiotezliklərin koordinasiyası işlərinin aparılmasında iştirak etmək;
 3.1.7. radiotezliklərdən istifadə qaydalarına əməl edilməsi ilə əlaqədar metodiki tövsiyələr hazırlamaq;
 3.1.8. efir məkanının təhlükəsizliyi üzrə əlaqələndirilmədə iştirak etmək;
-3.1.9. radioelektron vasitələrdən və yüksəktezlikli qurğulardan səmərəli istifadə olunmasını təmin etmək üçün zəruri tədbirlər görmək;
-3.1.10. radiotezliklərdən istifadə üzrə tariflərin müəyyən olunmasında iştirak etmək.
+3.1.9. radioelektron vasitələrdən və yüksəktezlikli qurğulardan səmərəli istifadə olunmasını təmin etmək üçün zəruri tədbirlər görmək.
+3.1.10. radiotezliklərdən istifadə üzrə tariflərin müəyyən olunmasında iştirak etmək.[^1]
 4. Dövlət Komissiyasının hüquqları
 4.1. Öz vəzifələrini yerinə yetirmək üçün Dövlət Komissiyasının aşağıdakı hüquqları vardır:
 4.1.1. bu Əsasnamə ilə həvalə edilmiş vəzifələrin icrası, habelə daxil olmuş müraciətlərin hərtərəfli və obyektiv araşdırılması üçün aidiyyəti məlumatların, materialların və sənədlərin alınması ilə bağlı dövlət və yerli özünüidarəetmə orqanlarına, hüquqi və fiziki şəxslərə, eləcə də xarici ölkələrin Azərbaycan Respublikasındakı diplomatik nümayəndəliklərinə və konsulluqlarına, beynəlxalq təşkilatların nümayəndəliklərinə sorğular göndərmək, görülən işlər barədə arayışlar və hesabatlar almaq;
@@ -60,3 +60,8 @@ Azərbaycan Respublikasının Radiotezliklər üzrə Dövlət Komissiyası haqq�
 5.11. Dövlət Komissiyasının nəzdində daimi fəaliyyət göstərən Katiblik yaradılır. Katibliyin funksiyalarını Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi həyata keçirir. Katiblik Dövlət Komissiyasının iclaslarının keçirilməsi ilə bağlı təşkilati məsələlərin həlli, mülki məqsədlər üçün radiotezliklərin ayrılmasına dair müraciətlər üzrə araşdırma aparılması, müzakirəyə çıxarılacaq məsələlərə aid sənədlərin hazırlanması, iclasların təşkili, nəticələrinin protokollaşdırılması və kargüzarlıq işlərini icra edir.
 5.12. Dövlət Komissiyasının iclasının nəticəsi Dövlət Komissiyasının sədri və iclasda iştirak edən üzvləri tərəfindən imzalanmış iclas protokolunda əks olunmaqla rəsmiləşdirilir.
 5.13. Komissiyanın qəbul etdiyi qərarlar və verdiyi icazələr haqqında Komissiya üzvlərinə Katiblikdən yazılı məlumat bildirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 sentyabr 2023-cü il, “Xalq” qəzeti, 3 sentyabr 2023-cü il, № 189, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1285)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Radiotezliklər üzrə Dövlət Komissiyası haqqında Əsasnamə”nin 3.1.9-cu yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur və 3.1.10-cu yarımbəndi ləğv edilmişdir.

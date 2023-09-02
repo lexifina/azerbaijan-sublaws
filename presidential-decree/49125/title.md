@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.2. üç ay müddətində:
 1.2.1. həmin Qanunun 30.1-ci və 59.2-ci maddələrində nəzərdə tutulmuş siyahıya dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2.2. həmin Qanunun 73.6-cı maddəsinə uyğun olaraq, Media Reyestrinin aparılması qaydalarının layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2.3. həmin Qanunun 29.4-cü və 33.5-ci maddələrində nəzərdə tutulmuş xidmət haqlarının məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.2.3. həmin Qanunun 29.4-cü və 33.5-ci maddələrində nəzərdə tutulmuş xidmət haqlarının məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.2.4. həmin Qanunun 70.1-ci maddəsinin ikinci cümləsinə uyğun olaraq, jurnalist vəsiqəsinin formasını, onun verilməsinə və ya dəyişdirilməsinə görə ödənişin məbləğini və həmin vəsaitdən istifadə qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.2.5. həmin Qanunun 73.8-ci maddəsinə uyğun olaraq, Media Reyestri şəhadətnaməsinin formasını təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. Şuranın inzibati bina ilə təmin edilməsi və maddi-texniki təminatı məsələlərini bir ay müddətində həll etsin;
@@ -16,9 +16,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2. Müəyyən edilsin ki:
 2.1. “Media haqqında” Azərbaycan Respublikası Qanununun 1.1.18-ci, 1.1.19-cu, 5.6-cı, 10.1-ci, 10.2-ci, 11.3-cü, 12.2-ci maddələrində, 12.5-ci maddəsinin ikinci cümləsində, 12.6-cı maddəsində, 16.3-cü maddəsinin ikinci cümləsində, 17.5-ci, 26.7-ci, 29.4-cü, 30.1-ci, 33.5-ci maddələrində, 35.1-ci və 35.2-ci maddələrinin birinci cümlələrində, 38.4-cü, 41.4-cü maddələrində, 42.1-ci maddəsinin ikinci cümləsində, 45.2-ci, 47.1.8-ci, 47.1.9-cu, 48.2-ci maddələrində, 54.5-ci və 54.6-cı maddələrinin birinci və ikinci cümlələrində, 54.7-ci, 55.8-ci, 57.6-cı, 57.7-ci, 58.3-cü, 58.6-cı, 59.2-ci, 62.2-ci, 62.4-cü, 65.2-ci, 65.2.3-cü, 65.4-cü, 65.4.4-cü maddələrində, 70.1-ci maddəsinin birinci və ikinci cümlələrində, 70.2-ci maddəsinin ikinci və üçüncü cümlələrində, 70.3-cü maddəsinin ikinci cümləsində, 70.5-ci, 70.6-cı, 73.2-ci, 73.4-cü, 73.5-ci, 73.6-cı, 73.8-ci, 74.3-cü, 75.1.7-ci, 75.2-ci, 75.4-cü, 76.1.2-ci, 76.1.3-cü və 78.3-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 2.2. həmin Qanunun 30.1-ci maddəsində, 42.1-ci maddəsinin ikinci cümləsində, 45.2-ci, 48.2-ci, 59.2-ci və 73.6-cı maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
-2.3. həmin Qanunun 29.4-cü, 33.5-ci maddələrində, 70.1-ci maddəsinin ikinci cümləsində və 73.8-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
+2.3. həmin Qanunun 29.4-cü, 33.5-ci maddələrində, 70.1-ci maddəsinin ikinci cümləsində və 73.8-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;[^2]
 2.4. həmin Qanunun 11.3-cü maddəsində və 70.2-ci maddəsinin ikinci və üçüncü cümlələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Xarici İşlər Nazirliyi nəzərdə tutulur;
 2.5. həmin Qanunun 5.6-cı, 10.1-ci, 10.2-ci, 12.2-ci maddələrində, 12.5-ci maddəsinin ikinci cümləsində, 12.6-cı maddəsində, 16.3-cü maddəsinin ikinci cümləsində, 17.5-ci, 26.7-ci, 54.7-ci, 55.8-ci, 57.6-cı, 58.3-cü, 62.2-ci, 65.2-ci, 65.2.3-cü, 65.4-cü, 65.4.4-cü maddələrində, 70.1-ci maddəsinin birinci cümləsində, 70.3-cü maddəsinin ikinci cümləsində, 70.5-ci, 70.6-cı, 73.2-ci, 73.4-cü, 73.5-ci, 74.3-cü, 75.1.7-ci, 75.2-ci, 75.4-cü, 76.1.2-ci, 76.1.3-cü və 78.3-cü maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Medianın İnkişafı Agentliyi nəzərdə tutulur;
+2.5-1. həmin Qanunun 29.4-cü və 33.5-ci maddələrində nəzərdə tutulmuş orqanın (qurumun) səlahiyyətlərini, Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi həyata keçirir;[^3]
 2.6. həmin Qanunun 41.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Medianın İnkişafı Agentliyi və Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos) qismində Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi nəzərdə tutulur;
 2.7. həmin Qanunun 1.1.18-ci, 38.4-cü, 47.1.9-cu maddələrində, 54.5-ci maddəsinin birinci və ikinci cümlələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos) qismində Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi nəzərdə tutulur;
 2.8. həmin Qanunun 1.1.19-cu maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin “Radio Televiziya Yayımı və Peyk Rabitəsi” İstehsalat Birliyi qismində Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi nəzərdə tutulur;
@@ -38,3 +39,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 8 fevral 2022-ci il
 № 1589
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 sentyabr 2023-cü il, “Xalq” qəzeti, 3 sentyabr 2023-cü il, № 189, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1285)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2.3-cü yarımbənd ləğv edilmişdir.
+[^2]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddən “29.4-cü, 33.5-ci maddələrində,” sözləri çıxarılmışdır.
+[^3]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.5-1-ci bənd əlavə edilmişdir.
