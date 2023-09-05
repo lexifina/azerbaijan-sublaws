@@ -6,9 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 21 aprel 2011-ci il
 № 55
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2011-ci il 21 aprel tarixli 55 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 21 aprel tarixli 55 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Köçürülmə planı və ya köçürülmə təlimatını hazırlayan şəxs və ya təşkilatın seçilməsi üzrə müsabiqənin keçirilməsi
 QAYDASI
 1. Ümumi müddəalar
@@ -18,7 +16,7 @@ QAYDASI
 1.4. Müsabiqənin keçirilməsi ilə bağlı xərclər, o cümlədən müsabiqənin qalibi ilə bağlanılacaq müqaviləyə əsasən planlaşdırıcıya ödənilməli olan xidmət haqqı alan orqan tərəfindən torpağın alınmasını zəruri edən layihənin hesabına ödənilir.
 1.5. Müsabiqənin elan edilməsi ilə başlayan və qaliblə alan orqan arasında müqavilənin bağlanması ilə başa çatan müsabiqə prosesi 50 gündən artıq davam etməməlidir.
 2. Müsabiqənin təşkili
-2.1. Müsabiqənin keçirilməsinə ən azı 30 gün qalmış alan orqan öz rəsmi internet saytında və kütləvi informasiya vasitələrində müsabiqə təkliflərinin və şəxs haqqında məlumatın təqdim edilməsi üçün müəyyən olunmuş müddəti (20 gündən az olmayaraq), müsabiqənin keçirilməsi vaxtını və yerini, müsabiqədə iştirak etmək istəyənlər tərəfindən müsabiqə sənədləri toplusunun alınması qaydasını, vaxtını və yerini, təkliflərin qiymətləndirilmə meyarlarını, habelə müsabiqənin əsas şərtlərini, o cümlədən müsabiqənin qalibi ilə bağlanılacaq müqavilənin şərtlərini (xidmət haqqı göstərilməklə) elan edir. Müsabiqənin şərtləri komissiya tərəfindən hazırlanır və elan olunduqdan sonra həmin şərtlərdə dəyişiklik edilə bilməz.
+2.1. Müsabiqənin keçirilməsinə ən azı 30 gün qalmış alan orqan öz rəsmi internet saytında və mediada müsabiqə təkliflərinin və şəxs haqqında məlumatın təqdim edilməsi üçün müəyyən olunmuş müddəti (20 gündən az olmayaraq), müsabiqənin keçirilməsi vaxtını və yerini, müsabiqədə iştirak etmək istəyənlər tərəfindən müsabiqə sənədləri toplusunun alınması qaydasını, vaxtını və yerini, təkliflərin qiymətləndirilmə meyarlarını, habelə müsabiqənin əsas şərtlərini, o cümlədən müsabiqənin qalibi ilə bağlanılacaq müqavilənin şərtlərini (xidmət haqqı göstərilməklə) elan edir. Müsabiqənin şərtləri komissiya tərəfindən hazırlanır və elan olunduqdan sonra həmin şərtlərdə dəyişiklik edilə bilməz.[^1]
 2.2. Müsabiqədə iştirak etmək istəyən şəxs müvafiq sosial və texniki bilik və bacarıqlara və bu sahədə ən azı beş il təcrübəyə malik olmalıdır.
 2.3. Müsabiqədə iştirak etmək istəyən şəxs komissiya tərəfindən təsdiq edilən müsabiqə sənədləri toplusunun əldə edilməsi üçün alan orqana ərizə ilə müraciət edir.
 2.4. Müsabiqə sənədləri toplusuna aşağıdakılar daxildir:
@@ -51,5 +49,10 @@ QAYDASI
 3.13. İki və daha artıq şəxs eyni ən çox yekun bal topladıqda, müsabiqənin qalibi həmin şəxslər arasında püşkatma yolu ilə müəyyən edilir.
 3.14. Müsabiqənin qalibinin müəyyən olunması üzrə komissiyanın iclasının nəticələri protokolla rəsmiləşdirilir. Protokol komissiya üzvləri tərəfindən imzalanır və sədr tərəfindən təsdiq edilir.
 3.15. Komissiyanın protokolu əsasında alan orqan və müsabiqənin qalibi arasında protokolun təsdiq edildiyi gündən 5 iş günü müddətində müqavilə bağlanılır.
-3.16. Müqavilə bağlandıqdan sonra 5 gün müddətində alan orqan müsabiqənin nəticələrini öz rəsmi internet saytında və kütləvi informasiya vasitələrində elan edir.
+3.16. Müqavilə bağlandıqdan sonra 5 gün müddətində alan orqan müsabiqənin nəticələrini öz rəsmi internet saytında və mediada elan edir.
 3.17. Müsabiqədə iştirak edən şəxsin təqdim etdiyi müsabiqə təklifinə baxılması və onun təklifinin qiymətləndirilməsinin nəticəsi barədə yazılı cavab almaq hüququ vardır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 sentyabr 2023-cü il tarixli 302 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 sentyabr 2023-cü il, “Xalq” qəzeti, 6 sentyabr 2023-cü il, № 191, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1323)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 sentyabr 2023-cü il tarixli 302 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Köçürülmə planı və ya köçürülmə təlimatını hazırlayan şəxs və ya təşkilatın seçilməsi üzrə müsabiqənin keçirilməsi Qaydası”nın 2.1-ci bəndinin birinci cümləsində və 3.16-cı bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.

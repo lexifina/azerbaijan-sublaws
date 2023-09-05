@@ -286,7 +286,7 @@ idman növünün (fənninin) təlimi üzrə metodiki təlimatlar və tövsiyəl�
 4. XÜSUSİ QEYDLƏR
 4.1. Ölkə ərazisində yayılan idman növünün (fənninin) tanınması haqqında təqdim olunmuş rəsmi müraciətə Nazirlikdə yaradılmış xüsusi komissiyada 2 (iki) həftə ərzində baxılır. Komissiyanın rəyi müsbət olduğu halda, məsələ Nazirliyin kollegiyasının müzakirəsinə təqdim edilir. İdman növünün (fənninin) tanınması haqqında qərar Nazirlik tərəfindən qəbul edilir və 2 (iki) həftə ərzində bu barədə müraciət edənə rəsmi olaraq yazılı formada məlumat göndərilir.
 4.2. Xüsusi komissiya ölkə ərazisində yayılan idman növünün (fənninin) tanınması ilə bağlı qeyri-müsbət qərar qəbul edərsə, bu barədə 2 (iki) həftə ərzində müraciət edənə idman növünün (fənninin) tanınmaması səbəbləri haqqında rəsmi yazılı məlumat verilməlidir. Müraciət edən həmin səbəbləri aradan qaldırmaqla, 6 (altı) aydan sonra ölkə ərazisində yayılan idman növünün (fənninin) tanınması ilə bağlı yenidən müraciət edə bilər.
-4.3. Nazirlik rəsmi qaydada tanınmış idman növü (fənni) haqqında kütləvi informasiya vasitələrində və özünün xüsusi bülletenində məlumat dərc etdirir.
+4.3. Nazirlik rəsmi qaydada tanınmış idman növü (fənni) haqqında mediada və özünün xüsusi bülletenində məlumat dərc etdirir.[^10]
 Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 24 dekabr tarixli, 198 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Respublika idman federasiyalarının dövlət reyestrinin aparılması
 QAYDALARI
@@ -294,7 +294,7 @@ QAYDALARI
 Bu Qaydalar "Bədən tərbiyəsi və idman haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.9-cu bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
 2. RESPUBLİKA İDMAN FEDERASİYALARININ (ASSOSİASİYALARININ) DÖVLƏT REYESTRİNƏ DAXİL EDİLMƏSİ QAYDALARI VƏ TƏLƏBLƏRİ
 2.1. Respublika idman federasiyalarının dövlət reyestri (bundan sonra — RİFDR) Azərbaycan Respublikasının Gənclər və İdman Nazirliyi (bundan sonra — Nazirlik) tərəfindən aparılır.
-2.2. İctimai birlik dövlət akkreditasiyasından keçdikdən sonra respublika idman federasiyası statusunu alır və respublika idman federasiyalarının dövlət reyestrinə daxil edilir.[^10]
+2.2. İctimai birlik dövlət akkreditasiyasından keçdikdən sonra respublika idman federasiyası statusunu alır və respublika idman federasiyalarının dövlət reyestrinə daxil edilir.[^11]
 2.3. RİFDR aşağıdakılardan ibarətdir:
 qeydiyyatın sıra nömrəsi;
 respublika idman federasiyasının (assosiasiyasının) adı və kod nömrəsi;
@@ -304,7 +304,7 @@ beynəlxalq və digər idman qurumlarına üzvlük haqqında məlumat;
 fəaliyyəti dayandırılmış, ləğv edilmiş və ya yenidən təşkil olunmuş respublika idman federasiyaları (assosiasiyaları) haqqında məlumatlar.
 2.4. RİFDR-ə daxil olma haqqında Nazirliyə təqdim edilmiş sənədlər bu Qaydaların tələblərinə uyğun gəlmədiyi halda, məsələyə baxılmır və həmin sənədlər 2 (iki) həftə ərzində müraciət edənə qaytarılır.
 2.5. Nazirlik təqdim olunmuş sənədlərdəki məlumatların həqiqətə uyğun olmadığı, qeyri-dəqiq və səhv olduğu hallarda, müvafiq respublika idman federasiyasının (assosiasiyasının) RİFDR-ə daxil edilməməsi haqqında qərar qəbul edir və bu barədə 10 (on) gün ərzində həmin təşkilatı rəsmi qaydada məlumatlandırır.
-2.4. Nazirlik təqdim edilmiş sənədlər əsasında respublika idman federasiyasının (assosiasiyasının) RİFDR-ə daxil edilməsi haqqında qərarın surətini və reyestr qeydiyyatı haqqında şəhadətnaməni 1 (bir) ay ərzində müvafiq respublika idman federasiyasına (assosiasiyasına) təqdim edir.[^11]
+2.4. Nazirlik təqdim edilmiş sənədlər əsasında respublika idman federasiyasının (assosiasiyasının) RİFDR-ə daxil edilməsi haqqında qərarın surətini və reyestr qeydiyyatı haqqında şəhadətnaməni 1 (bir) ay ərzində müvafiq respublika idman federasiyasına (assosiasiyasına) təqdim edir.[^12]
 3. RİFDR-də dəyİşİklİk edİlməsİ
 3.1. RİFDR-də dəyişikliklər edilməsi Nazirlik tərəfindən aşağıdakı hallarda həyata keçirilir:
 təqdim edilmiş sənəd və məlumatlara əlavələr və dəyişikliklər edildikdə;
@@ -325,8 +325,8 @@ QAYDALARI
 2.2. Azərbaycan Respublikasının Gənclər və İdman Nazirliyi (bundan sonra-Nazirlik) tərəfindən tanınmış idman növlərinin (fənlərinin) İNDR-ə daxil edilməsi müvafiq idman növləri üzrə respublika idman federasiyaları (assosiasiyaları), bədən tərbiyəsi və idman təşkilatları, icra hakimiyyəti və yerli özünüidarəetmə orqanlarının rəsmi müraciətləri əsasında Nazirlik tərəfindən həyata keçirilir.
 2.3. İNDR-ə daxil edilməsi üçün aşağıdakı sənədlər tələb olunur:
 idman növünün (fənninin) İNDR-ə daxil edilməsi haqqında rəsmi müraciət;
-idman növünün (fənninin) tanınması haqqında Nazirliyin qərarının təsdiq edilmiş surəti.[^12]
-2.2. Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü (fənni) İNDR-ə Nazirliyin qərarı əsasında daxil edilir.[^13]
+idman növünün (fənninin) tanınması haqqında Nazirliyin qərarının təsdiq edilmiş surəti.[^13]
+2.2. Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü (fənni) İNDR-ə Nazirliyin qərarı əsasında daxil edilir.[^14]
 3. XÜSUSİ QEYDLƏR
 3.1. Müvafiq idman növü üzrə ictimai birliyə respublika idman federasiyası statusunun verilməsi üçün onun dövlət akkreditasiyası məsələsinə yalnız həmin idman növünün İNDR-ə daxil edilməsindən sonra baxıla bilər.
 3.2. Hər ilin yekunlarına görə Nazirlik İNDR-ə daxil edilmiş bütün idman növlərinin (fənlərinin) siyahısını öz bülletenində və rəsmi sənədlər toplusunda nəşr etdirir.
@@ -342,7 +342,7 @@ Azərbaycan Respublikasının Əməkdar Bədən Tərbiyəsi və İdman Xadimi
 Azərbaycan Respublikasının Əməkdar Məşqçisi
 Azərbaycan Respublikasının Əməkdar İdman Ustası
 Azərbaycan Respublikasının Fəxri Bədən Tərbiyəsi və İdman İşçisi
-İlk ad Azərbaycan Respublikası Gənclər və İdman Nazirliyinin (bundan sonra — Nazirlik) təqdimatı əsasında Azərbaycan Respublikasının Prezidenti tərəfindən, sonrakı üç ad isə respublika miqyaslı bədən tərbiyəsi və idman təşkilatlarının, idman növləri üzrə respublika federasiyalarının təqdimatları əsasında Nazirliyin kollegiyasının qərarı ilə verilir.[^14]
+İlk ad Azərbaycan Respublikası Gənclər və İdman Nazirliyinin (bundan sonra — Nazirlik) təqdimatı əsasında Azərbaycan Respublikasının Prezidenti tərəfindən, sonrakı üç ad isə respublika miqyaslı bədən tərbiyəsi və idman təşkilatlarının, idman növləri üzrə respublika federasiyalarının təqdimatları əsasında Nazirliyin kollegiyasının qərarı ilə verilir.[^15]
 2. İDMAN DƏRƏCƏLƏRİ
 Azərbaycan Respublikasının idmançılarına aşağıdakı dərəcələr verilir:
 Beynəlxalq İdman Ustası
@@ -382,7 +382,7 @@ S İ Y A H I S I
 Bu Siyahı “Bədən tərbiyəsi və idman haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.14-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
 Dövlət bədən tərbiyəsi - idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin siyahısı aşağıda göstərildiyi kimi müəyyən edilir:
 şəhid ailələrindən olan uşaqlar;
-müharibə ilə əlaqədar və Çernobıl AES-də qəza nəticəsində əlilliyi müəyyən edilmiş şəxslər;[^15]
+müharibə ilə əlaqədar və Çernobıl AES-də qəza nəticəsində əlilliyi müəyyən edilmiş şəxslər;[^16]
 bədən tərbiyəsi və idman sahəsində yüksək dövlət təltiflərinə və fəxri adlara malik olan şəxslər;
 Olimpiya Oyunlarının, Dünya və Avropa yarışlarının mükafatçıları;
 “Bədən tərbiyəsi və idman haqqında” Azərbaycan Respublikası Qanununun 58.4-cü maddəsində nəzərdə tutulmuş şəxslər.
@@ -418,7 +418,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     dopinqin müəyyən edilməsi məqsədi ilə keçirilən "A" nümunəsinin analizi xoşagəlməz nəticə verdiyi təqdirdə, idmançıya onun hüquqlarının bildirilməsi;
 [^9]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.8-ci bəndin yeddinci abzası ləğv edilmişdir.
-[^10]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci bəndi yeni redaksiyada verilmişdir.
+[^10]: 4 sentyabr 2023-cü il tarixli 302 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması Qaydaları”nın 4.3-cü bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^11]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2. RİFDR-ə daxil edilməsi üçün Nazirlik tərəfindən respublika idman federasiyalarından (assosiasiyalarından) aşağıdakı sənədlər tələb olunur:
     akkreditasiya barədə qərarın təsdiq edilmiş surəti;
@@ -426,10 +427,10 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     təşkilati strukturu;
     beynəlxalq və digər idman qurumlarına üzvlüyü haqqında məlumat;
     rəhbərliyi və rəhbər orqanlarının tərkibi haqqında məlumat.
-[^11]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü və 2.5-ci bəndləri çıxarılmışdır və 2.6-cı bəndi 2.4-cü bənd hesab edilmişdir.
-[^12]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci və 2.3-cü bəndləri çıxarılmışdır və 2.4-cü bəndi 2.2-ci bənd hesab edilmişdir.
-[^13]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü bəndində "İdman növü" sözləri "Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü" sözləri ilə əvəz edilmişdir.
-[^14]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri"nin 1-ci bəndinin altıncı abzasında "İlk iki ad" sözləri "İlk ad" sözləri ilə, "sonrakı iki ad" sözləri isə "sonrakı üç ad" sözləri ilə əvəz edilmişdir.
-[^15]: 21 oktyabr 2020-ci il tarixli 406 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət bədən tərbiyəsi - idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin Siyahısı”nın ikinci hissəsinin üçüncü abzası yeni redaksiyada verilmişdir.
+[^12]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü və 2.5-ci bəndləri çıxarılmışdır və 2.6-cı bəndi 2.4-cü bənd hesab edilmişdir.
+[^13]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci və 2.3-cü bəndləri çıxarılmışdır və 2.4-cü bəndi 2.2-ci bənd hesab edilmişdir.
+[^14]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü bəndində "İdman növü" sözləri "Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü" sözləri ilə əvəz edilmişdir.
+[^15]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri"nin 1-ci bəndinin altıncı abzasında "İlk iki ad" sözləri "İlk ad" sözləri ilə, "sonrakı iki ad" sözləri isə "sonrakı üç ad" sözləri ilə əvəz edilmişdir.
+[^16]: 21 oktyabr 2020-ci il tarixli 406 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət bədən tərbiyəsi - idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin Siyahısı”nın ikinci hissəsinin üçüncü abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     müharibə və Çernobıl əlilləri;
