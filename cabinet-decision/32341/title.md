@@ -67,4 +67,9 @@ Sıra №-si | Tədbirin adı | İcraçılar | İcra müddəti (illər üzrə)
 6.5. İİV-lə mübarizəyə dair maarifləndirmə
 6.5.1. | Təhsil müəssisələrində İİV infeksiyasının profilaktikası və bu sahədə bilik səviyyəsinin artırılması məqsədi ilə müvafiq tədbirlərin keçirilməsi | Səhiyyə Nazirliyi, Təhsil Nazirliyi | mütəmadi
 6.5.2. | İİV-lə mübarizəyə dair maarifləndirmə işinin aparılması, çap materiallarının hazırlanması və yayılması | Səhiyyə Nazirliyi, Təhsil Nazirliyi, Ədliyyə Nazirliyi, Gənclər və İdman Nazirliyi, Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi | mütəmadi
-6.5.3. | Kütləvi informasiya vasitələri ilə İİV-nin profilaktikasına dair ictimai maarifləndirmə işinin həyata keçirilməsi | Səhiyyə Nazirliyi, kütləvi informasiya vasitələri | mütəmadi
+6.5.3.[^1] | Media ilə İİV-nin profilaktikasına dair ictimai maarifləndirmə işinin həyata keçirilməsi | Səhiyyə Nazirliyi, media subyektləri | mütəmadi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 sentyabr 2023-cü il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 sentyabr 2023-cü il, “Xalq” qəzeti, 6 sentyabr 2023-cü il, № 191, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1327)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 sentyabr 2023-cü il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2016-2020-ci illər üçün İİV/QİÇS-lə mübarizə üzrə Tədbirlər Proqramı”nın həyata keçirilməsi üzrə Fəaliyyət Planı”nın 6.5.3-cü yarımbəndinin “Tədbirin adı” sütununda “Kütləvi informasiya vasitələri” sözləri “Media” sözü ilə, “İcraçılar” sütununda “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
