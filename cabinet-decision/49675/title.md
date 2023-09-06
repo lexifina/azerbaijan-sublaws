@@ -1,13 +1,13 @@
-“İdxalı və satışı əlavə dəyər vergisindən azad edilən kütləvi informasiya vasitələri məhsullarının və kitabların (elektron kitablar istisna olmaqla), habelə dərslik komplektlərinin və həmin malların (məhsulların) istehsalı (nəşri) ilə bağlı rulon və ya vərəqə şəklində kağızın Siyahısı”nın təsdiq edilməsi barədə
+“İdxalı və satışı əlavə dəyər vergisindən azad edilən media məhsullarının və kitabların (elektron kitablar istisna olmaqla), habelə dərslik komplektlərinin və həmin malların (məhsulların) istehsalı (nəşri) ilə bağlı rulon və ya vərəqə şəklində kağızın Siyahısı”nın təsdiq edilməsi barədə[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 406-VIQD nömrəli Qanununun tətbiqi və həmin Qanunun tətbiqi ilə əlaqədar bir sıra məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Prezidentinin 2021-ci il 29 dekabr tarixli 1533 nömrəli Fərmanının 2.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-“İdxalı və satışı əlavə dəyər vergisindən azad edilən kütləvi informasiya vasitələri məhsullarının və kitabların (elektron kitablar istisna olmaqla), habelə dərslik komplektlərinin və həmin malların (məhsulların) istehsalı (nəşri) ilə bağlı rulon və ya vərəqə şəklində kağızın Siyahısı” təsdiq edilsin (əlavə olunur).
+“İdxalı və satışı əlavə dəyər vergisindən azad edilən media məhsullarının və kitabların (elektron kitablar istisna olmaqla), habelə dərslik komplektlərinin və həmin malların (məhsulların) istehsalı (nəşri) ilə bağlı rulon və ya vərəqə şəklində kağızın Siyahısı” təsdiq edilsin (əlavə olunur).
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 13 may 2022-ci il
 № 184
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 13 may tarixli 184 nömrəli Qərarı ilə təsdiq edilmişdir.
-İdxalı və satışı əlavə dəyər vergisindən azad edilən kütləvi informasiya vasitələri məhsullarının və kitabların (elektron kitablar istisna olmaqla), habelə dərslik komplektlərinin və həmin malların (məhsulların) istehsalı (nəşri) ilə bağlı rulon və ya vərəqə şəklində kağızın
+İdxalı və satışı əlavə dəyər vergisindən azad edilən media məhsullarının və kitabların (elektron kitablar istisna olmaqla), habelə dərslik komplektlərinin və həmin malların (məhsulların) istehsalı (nəşri) ilə bağlı rulon və ya vərəqə şəklində kağızın[^2]
 SİYAHISI
 XİF MN üzrə kod | Malların təsviri
 1 | 2
@@ -26,3 +26,9 @@ XİF MN üzrə kod | Malların təsviri
 4903 00 000 0 | Kitab-şəkillər, rəsm üçün və ya rəngləmə üçün uşaq kitabları
 4904 00 000 0 | Cildlənmiş və ya cildlənməmiş, illüstrasiyalı və ya illüstrasiyasız çap olunmuş və ya əlyazma notlar
 4905 20 000 0 | Kitablar şəklində çap edilmiş atlaslar, divar xəritələri, topoqrafik planlar da daxil olmaqla, coğrafi və hidroqrafik xəritələr və ya bütün növ analoji xəritələr
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 sentyabr 2023-cü il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2023-cü il, “Xalq” qəzeti, 7 sentyabr 2023-cü il, № 192, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1331)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 sentyabr 2023-cü il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və mətnində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.
+[^2]: 6 sentyabr 2023-cü il tarixli 310 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İdxalı və satışı əlavə dəyər vergisindən azad edilən kütləvi informasiya vasitələri məhsullarının və kitabların (elektron kitablar istisna olmaqla), habelə dərslik komplektlərinin və həmin malların (məhsulların) istehsalı (nəşri) ilə bağlı rulon və ya vərəqə şəklində kağızın Siyahısı”nın adında “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.
