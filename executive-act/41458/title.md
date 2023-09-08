@@ -54,7 +54,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdar�
 4.1.1. fəaliyyətinə dair aidiyyəti dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə, o cümlədən Komitənin aparatının müvafiq struktur bölmələrinə, onun sisteminə daxil olan gömrük orqanlarına və qurumlarına zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
 4.1.2. müstəqil ekspertləri və mütəxəssisləri öz fəaliyyətinə cəlb etmək;
 4.1.3. gömrük işinin inkişaf proseslərini nəzərə almaqla Komitə rəhbərliyi qarşısında gömrük qanunvericiliyinin təkmilləşdirilməsi təşəbbüsü ilə çıxış etmək;
-4.1.4. Komitənin aparatının, onun strukturuna daxil olan gömrük orqanlarının və tabeliyində olan digər qurumların, həmçinin Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin fəaliyyətində qanunçuluğun möhkəmləndirilməsi məqsədi ilə təkliflər hazırlamaq;
+4.1.4. Komitənin aparatının, onun strukturuna daxil olan gömrük orqanlarının və tabeliyində olan digər qurumların, həmçinin Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin fəaliyyətində qanunçuluğun möhkəmləndirilməsi məqsədi ilə təkliflər hazırlamaq;[^1]
 4.1.5. İdarənin fəaliyyət istiqamətlərinə uyğun olaraq həyata keçirilmiş işin təkmilləşdirilməsinə dair təkliflər vermək;
 4.1.6. müvafiq sahədə Komitənin vəzifəli şəxslərinin və tabeliliyində olan qurumların işçilərinin peşə hazırlığının və ixtisaslarının artırılması üçün təkliflər vermək;
 4.1.7. vəzifələrinin icrası ilə əlaqədar Komitənin Əsasnaməsində nəzərdə tutulmuş digər hüquqları həyata keçirmək.
@@ -128,3 +128,8 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdar�
 5.13.4. müəyyən edilmiş müddətdə vəzifələrin icrasına dair hesabatı hazırlayır və bölmə rəisinə təqdim edir;
 5.13.5. qüvvədə olan qanunvericiliyi daim öyrənir, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir;
 5.13.6. xidməti fəaliyyətlə bağlı Komitə rəhbərliyinin və bölmə rəisinin digər tapşırıqlarını yerinə yetirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 avqust 2023-cü il tarixli 3-33/3-2-000001/2023 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308280001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 avqust 2023-cü il tarixli 3-33/3-2-000001/2023 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308280001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdarəsi haqqında Əsasnamə”nin 4.1.4-cü yarımbəndindən “, həmçinin Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin” sözləri çıxarılmışdır.
