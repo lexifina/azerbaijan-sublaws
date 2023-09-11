@@ -6,7 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 1 dekabr 2015-ci il
 № 370
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 1 dekabr tarixli 370 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 1 dekabr tarixli 370 nömrəli qərarı ilə təsdiq edilmişdir.
 2016-2020-ci illər üçün uşaqlar arasında yoluxucu xəstəliklərin immunoprofilaktikasına dair
 TƏDBİRLƏR PROQRAMI
 1. Giriş
@@ -20,7 +20,7 @@ Azərbaycan Respublikası Prezidentinin 2012-ci il 29 dekabr tarixli 800 nömrə
 2016-2020-ci illər üçün uşaqlar arasında yoluxucu xəstəliklərin immunoprofilaktikasına dair Tədbirlər Proqramı (bundan sonra-Tədbirlər Proqramı) 2014-cü ilin sentyabr ayında Avropa Regional Komitəsində Avropanın 53 ölkəsi, o cümlədən Azərbaycan Respublikasının qoşulduğu “2015-2020-ci illərdə Vaksinlərə dair Avropa Tədbirlər Planı”na əsasən hazırlanmışdır.
 2. Azərbaycan Respublikası üzrə profilaktik peyvənd
 TƏQVİMİ
-Sıra№-si | Peyvəndlərin adı | Peyvəndlərin edilməsi vaxtı
+Sıra №-si | Peyvəndlərin adı | Peyvəndlərin edilməsi vaxtı
 1. | Hepatit B | doğulduqdan 12 saat ərzində
 2. | BCJ, OPV | 4-7-ci gün
 3. | GDTHibHepB, OPV, Pk | 2 aylıqda
@@ -72,7 +72,7 @@ Sıra №-si | Tədbirlərin adı | İcraçılar | İcra müddəti (illər üzr�
 6.4. | İmmunoprofilaktika sahəsində əhali arasında maarifləndirmə işinin aparılması
 6.4.1. | Səhiyyə Nazirliyinin veb-saytı vasitəsilə immunoprofilaktika sahəsində əhaliyə müxtəlif məlumatların çatdırılması | Səhiyyə Nazirliyi | mütəmadi
 6.4.2. | İmmunlaşdırmaya dair bukletlərin, vərəqələrin, plakatların çap edilməsi | Səhiyyə Nazirliyi | 2016-2020
-6.4.3. | Kütləvi informasiya vasitələri ilə məqsədli qruplar arasında immunlaşdırma proqramının təbliğinə dair məlumatların verilməsi | Səhiyyə Nazirliyi, kütləvi informasiya vasitələri | mütəmadi
+6.4.3. | Media subyektləri ilə məqsədli qruplar arasında immunlaşdırma proqramının təbliğinə dair məlumatların verilməsi[^1] | Səhiyyə Nazirliyi, media subyektləri[^2] | mütəmadi
 7. Tədbirlər Proqramının həyata keçirilməsindən gözlənilən nəticələr
 7.1. Tədbirlər Proqramının həyata keçirilməsindən gözlənilən nəticələr aşağıdakılardır:
 7.1.1. profilaktik peyvənd təqviminə uyğun immunlaşdırma proqramının maliyyə stabilliyinin təmin edilməsi;
@@ -80,3 +80,9 @@ Sıra №-si | Tədbirlərin adı | İcraçılar | İcra müddəti (illər üzr�
 7.1.3. qızılca və məxmərəyin eliminasiyası;
 7.1.4. poliomielitdən azad ərazi statusunun saxlanılması;
 7.1.5. hepatit B infeksiyası üzərində nəzarətin gücləndirilməsi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2023-cü il, “Xalq” qəzeti, 13 sentyabr 2023-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1340)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2016-2020-ci illər üçün uşaqlar arasında yoluxucu xəstəliklərin immunoprofilaktikasına dair Tədbirlər Proqramı”nın həyata keçirilməsi üzrə Tədbirlər Planının 6.4.3-cü yarımbəndində “Tədbirlərin adı” sütununda “Kütləvi informasiya vasitələri” sözləri “Media subyektləri” sözləri ilə əvəz edilmişdir.
+[^2]: 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2016-2020-ci illər üçün uşaqlar arasında yoluxucu xəstəliklərin immunoprofilaktikasına dair Tədbirlər Proqramı”nın həyata keçirilməsi üzrə Tədbirlər Planının 6.4.3-cü yarımbəndində “İcraçılar” sütununda “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
