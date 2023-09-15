@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsi işçilərinin say həddinin müəyyən olunması və Azərbaycan Respublikası Prezidentinin 2001-ci il 20 iyul tarixli 544 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi haqqında Əsasnamə”də dəyişikliklər edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsinin fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
-1. Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi aparatının işçilərinin say həddi 88 ştat vahidi, Komitənin regional orqanlarının işçilərinin say həddi 91 ştat vahidi müəyyən edilsin.[^1]
+1. Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi aparatının işçilərinin say həddi 98 ştat vahidi, Komitənin regional orqanlarının işçilərinin say həddi 91 ştat vahidi müəyyən edilsin.[^1]
 2. Azərbaycan Respublikası Prezidentinin 2001-ci il 20 iyul tarixli 544 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001, № 7, maddə 481; 2005, № 5, maddə 403; 2008, № 3, maddə 175, № 11, maddə 970; 2009, № 7, maddə 533, № 11, maddə 881, № 12, maddə 983; 2011, № 2, maddə 85, № 12, maddə 1138; 2012, № 11, maddə 1110; 2013, № 2, maddə 113; 2014, № 4, maddə 367) ilə təsdiq edilmiş “Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
 2.1. Aşağıdakı məzmunda 6-1.3-1 -ci yarımbənd əlavə edilsin:
 “6-1.3-1. dini etiqad sahəsində maarifləndirmə işi aparır; ”;
@@ -47,6 +47,8 @@ Bakı şəhəri, 25 noyabr 2014-cü il
 № 376
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 iyul 2020-ci il tarixli 1110 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 18 iyul 2020-ci il, № 139, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 890)
+2. 15 sentyabr 2023-cü il tarixli 2320 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1290)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 iyul 2020-ci il tarixli 1110 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “85” rəqəmləri “88” rəqəmləri ilə, “89” rəqəmləri “91” rəqəmləri ilə əvəz edilmişdir.
+    15 sentyabr 2023-cü il tarixli 2320 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “88” rəqəmləri “98” rəqəmləri ilə əvəz edilmişdir.
