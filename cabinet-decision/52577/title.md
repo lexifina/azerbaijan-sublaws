@@ -57,7 +57,7 @@ QAYDALARI
 4.6. Tədarük və təchizat agenti istehsalçı və satıcıların müqavilə və satınalma şərtlərinə əməl etmələrinə dair fəaliyyətinin növbədənkənar monitorinqini aşağıdakı əsaslar olduqda aparır:
 4.6.1. satınalan təşkilat tərəfindən müraciət daxil olduqda;
 4.6.2. istehsalçı və satıcıların müqavilə şərtlərini pozmaları elektron portal vasitəsilə aşkar edildikdə;
-4.6.3. istehsalçı və satıcıların satınalma və müqavilə şərt və tələblərini pozmalarına dair konkret faktlara əsaslanan rəsmi müraciətlər (məlumatlar) daxil olduqda, habelə kütləvi informasiya vasitələrində məlumatlar yayıldıqda.
+4.6.3. istehsalçı və satıcıların satınalma və müqavilə şərt və tələblərini pozmalarına dair konkret faktlara əsaslanan rəsmi müraciətlər (məlumatlar) daxil olduqda, habelə mediada məlumatlar yayıldıqda.[^1]
 4.7. Bu Qaydaların 4.6-cı bəndində qeyd olunan əsaslardan başqa digər hallarda tədarük və təchizat agenti tərəfindən növbədənkənar monitorinq aparıla bilməz.
 4.8. Növbədənkənar monitorinqin aparılması ilə bağlı bu Qaydaların 4.6-cı bəndi ilə müəyyən edilən əsaslar olduqda 3 (üç) iş günü müddətində tədarük və təchizat agenti tərəfindən monitorinqin aparılması ilə bağlı qərar qəbul edilir. Qərarda növbədənkənar monitorinqin aparılma əsası və üsulu qeyd edilir və bu barədə aidiyyəti üzrə satınalan təşkilata, istehsalçı və satıcıya 1 (bir) iş günü müddətində elektron portal vasitəsilə bildiriş göndərilir.
 4.9. Növbədənkənar monitorinq aşağıdakı üsullarla aparılır:
@@ -100,3 +100,8 @@ QAYDALARI
 7.2.2. qərarın dəyişdirilməsi haqqında;
 7.2.3. qərarın ləğv edilməsi haqqında.
 7.3. Qərar qəbul olunduğu tarixdən 3 (üç) iş günü müddətində istehsalçı və satıcıya təqdim edilir və ya poçt vasitəsilə göndərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 sentyabr 2023-cü il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1345)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 sentyabr 2023-cü il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərzaq məhsullarının dövlət sifarişi ilə satın alınması” elektron portalında barəsində məlumatlar yerləşdirilən istehsalçıların, eləcə də satıcıların fəaliyyətinin monitorinqinin aparılması Qaydaları”nın 4.6.3-cü yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.

@@ -66,5 +66,10 @@ Dövlət satınalmalarına cəlb olunan vəzifəli şəxslərin Davranış Kodek
 8.3. İntizam məsuliyyəti yol verilmiş pozuntu faktı üzrə keçirilən xidməti araşdırmanın nəticələrinə əsasən müəyyən edilir.
 8.4. Aşağıdakı hallarda intizam icraatına başlanıla bilər:
 8.4.1. Davranış Kodeksinin müddəalarının dövlət satınalmalarına cəlb olunan vəzifəli şəxs tərəfindən pozulması barədə hüquqi və ya fiziki şəxslərdən şikayət və ya digər məlumat daxil olduqda;
-8.4.2. kütləvi informasiya vasitələrində dövlət satınalmalarına cəlb olunan vəzifəli şəxs tərəfindən bu Davranış Kodeksinin tələblərinin pozulması və maraqların toqquşmasına yol verilməsi barədə məlumat dərc edildikdə.
+8.4.2. mediada dövlət satınalmalarına cəlb olunan vəzifəli şəxs tərəfindən bu Davranış Kodeksinin tələblərinin pozulması və maraqların toqquşmasına yol verilməsi barədə məlumat dərc edildikdə.[^1]
 8.5. İntizam icraatı zamanı dövlət satınalmalarına cəlb olunan vəzifəli şəxs tərəfindən yol verilən hüquq pozuntusunda cinayət tərkibinin əlamətləri aşkar edildikdə, həmin əlamətləri aşkar etmiş dövlət orqanının rəhbəri bu barədə hüquq-mühafizə orqanına məlumat verməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 sentyabr 2023-cü il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1345)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 sentyabr 2023-cü il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət satınalmalarına cəlb olunan vəzifəli şəxslərin Davranış Kodeksi”nin 8.4.2-ci yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
