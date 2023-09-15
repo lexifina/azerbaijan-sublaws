@@ -7,9 +7,7 @@ Azərbaycan Respublikası Səhiyyə Nazirliyinin təklifini nəzərə alaraq, an
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 15 sentyabr 2006-cı il
 № 211
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2006-cı il 15 sentyabr tarixli 211 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 15 sentyabr tarixli 211 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Ana və uşaqların sağlamlığının qorunması üzrə
 TƏDBİRLƏR PROQRAMI
 Giriş
@@ -23,7 +21,7 @@ Yeni doğulan uşaqların sağlamlığı ananın sağlamlıq durumu ilə sıx ə
 Azərbaycanda hamilə qadınlara və uşaqlara perinatal, neonatal, eləcə də postneonatal dövrlərdə göstərilən xidmətin kökündən yaxşılaşdırılmasına, onun müasir standartlara uyğun yenidən qurulmasına böyük ehtiyac vardır.
 Ümumdünya Səhiyyə Təşkilatının “Uşaqların xilası - 2015” Proqramında da bu xidmətin yaradılmasının və inkişaf etdirilməsinin vacibliyi vurğulanır.
 2006 - 2010-cu illəri əhatə edən “Ana və uşaqların sağlamlığının qorunması üzrə Tədbirlər Proqramı” da məhz bu məqsədlə hazırlanmışdır.
-Proqramın həyata keçirilməsinə yerli və xarici beynəlxalq təşkilatlar, ictimai birliklər, qeyri-hökumət təşkilatları və kütləvi informasiya vasitələri cəlb edilə bilər.
+Proqramın həyata keçirilməsinə yerli və xarici beynəlxalq təşkilatlar, ictimai birliklər, qeyri-hökumət təşkilatları və media subyektləri cəlb edilə bilər.[^1]
 Tədbirlər Proqramının məqsədi və əsas vəzifələri
 Tədbirlər Proqramının məqsədi ana və uşaqların sağlamlığının möhkəmləndirilməsi, əhalinin reproduktiv sağlamlığının qorunması, sağlam və arzuolunan uşaqların doğulması üçün zəruri şəraitin yaradılması, ana və uşaqlar arasında xəstələnmə və ölüm hallarının azaldılmasıdır.
 Proqramın əsas vəzifələri aşağıdakılardan ibarətdir:
@@ -70,10 +68,13 @@ Sıra №-si | Tədbirlərin adı | İcraçı orqanlar | İcra müddəti (illər
 17. | İrsi və anadangəlmə xəstəliklərin perinatal diaqnostikasının aparılması məqsədi ilə tibbi genetik kabinetlər şəbəkəsinin genişləndirilməsi | Səhiyyə Nazirliyi | 2006 — 2008
 18. | Doğuşayardım xidməti göstərən bütün tibb müəssisələrinin müasir rabitə vasitələri (telefon, faks, internet) ilə təmin edilməsi | Səhiyyə Nazirliyi, yerli icra hakimiyyətləri | 2007 — 2010
 19. | 5-ci bənddə göstərilən doğum evlərinin müasir tibbi avadanlıqlarla təchiz olunan xüsusiləşdirilmiş avtonəqliyyatla təmin edilməsi | Səhiyyə Nazirliyi, Maliyyə Nazirliyi | 2006 — 2007
-20. | Əhali arasında sanitar-maarifçilik işinin genişləndirilməsi, reproduktiv sağlamlıq və ailə planlaşdırılması mövzusunda radio və televiziyada xüsusi verilişlərin təşkili | Səhiyyə Nazirliyi, Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi, “Azərbaycan Televiziya və Radio Verilişləri” QSC | mütəmadi
-21. | Bakı şəhəri, Qaradağ rayonu, Lökbatan qəsəbəsindəki 4 nömrəli Doğum Evinin yenidən qurulması, təmiri və müvafiq tibbi avadanlıqlarla təchiz edilməsi | Səhiyyə Nazirliyi, Maliyyə Nazirliyi, yerli icra hakimiyyəti | 2010[^1]
+20. | Əhali arasında sanitar-maarifçilik işinin genişləndirilməsi, reproduktiv sağlamlıq və ailə planlaşdırılması mövzusunda radio və televiziyada xüsusi proqramların təşkili[^2] | Səhiyyə Nazirliyi, Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi, “Azərbaycan Televiziya və Radio Verilişləri” QSC | mütəmadi
+21. | Bakı şəhəri, Qaradağ rayonu, Lökbatan qəsəbəsindəki 4 nömrəli Doğum Evinin yenidən qurulması, təmiri və müvafiq tibbi avadanlıqlarla təchiz edilməsi | Səhiyyə Nazirliyi, Maliyyə Nazirliyi, yerli icra hakimiyyəti | 2010[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 15 oktyabr 2010-cu il tarixli 178 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 10, maddə 909)
+2. 13 sentyabr 2023-cü il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1344)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 15 oktyabr 2010-cu il tarixli 178 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Ana və uşaqların sağlamlığının qorunması üzrə Tədbirlər Proqramı”nın “Ana və uşaqların qorunması üzrə Tədbirlər Proqramının həyata keçirilməsi planı”na 21-ci bənd əlavə edilmişdir.
+[^1]: 13 sentyabr 2023-cü il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ana və uşaqların sağlamlığının qorunması üzrə Tədbirlər Proqramı”nda “Giriş” hissəsinin on birinci abzasında “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
+[^2]: 13 sentyabr 2023-cü il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ana və uşaqların sağlamlığının qorunması üzrə Tədbirlər Proqramı”nda “Ana və uşaqların qorunması üzrə Tədbirlər Proqramının həyata keçirilməsi planı”nın 20-ci sətrinin “Tədbirlərin adı” sütununda “verilişlərin” sözü “proqramların” sözü ilə əvəz edilmişdir.
+[^3]: 15 oktyabr 2010-cu il tarixli 178 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Ana və uşaqların sağlamlığının qorunması üzrə Tədbirlər Proqramı”nın “Ana və uşaqların qorunması üzrə Tədbirlər Proqramının həyata keçirilməsi planı”na 21-ci bənd əlavə edilmişdir.

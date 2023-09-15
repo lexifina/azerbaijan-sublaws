@@ -94,7 +94,7 @@ Qeyd. Şəxsin sosial xidmət müəssisəsinə yerləşdirilməsindən imtina ed
 3.1.5. sosial xidmət göstərən subyektlər tərəfindən şərəf və ləyaqətinə hörmət olunmasını və humanist münasibət bəslənməsini tələb etmək, habelə onların hərəkətlərindən (hərəkətsizliyindən) inzibati qaydada və (və ya) məhkəmə qaydasında şikayət etmək;
 3.1.6. sosial xidmət müəssisələrində sanitariya-gigiyena tələblərinə cavab verən şəraitlə təmin olunmaq;
 3.1.7. sosial xidmət müəssisələrində daxili intizam qaydalarını pozmamaq şərtilə dini ayinlərin icrası üçün ayrıca yerlə təmin olunmaq;
-3.1.8. kütləvi informasiya vasitələri ilə təmin olunmaq;
+3.1.8. media məhsulları ilə təmin olunmaq;[^16]
 3.1.9. şəxsi xarakterli məlumatların konfidensiallığının təmin olunmasını tələb etmək.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 dekabr 2015-ci il tarixli 387 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 20 dekabr 2015-ci il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, №12, maddə 1584)
@@ -107,6 +107,7 @@ Qeyd. Şəxsin sosial xidmət müəssisəsinə yerləşdirilməsindən imtina ed
 8. 15 iyul 2022-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 iyul 2022-ci il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №7, maddə 819)
 9. 21 sentyabr 2022-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 sentyabr 2022-ci il, “Xalq” qəzeti, 27 sentyabr 2022-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1100)
 10. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+11. 13 sentyabr 2023-cü il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 sentyabr 2022-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərin (ailələrin) dövlət sosial xidmət müəssisələrinə yerləşdirilməsi Qaydası”nın 1.3-cü bəndində “sağlamlıq imkanları məhdud uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
@@ -129,3 +130,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^13]: 28 noyabr 2016-cı il tarixli 488 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.1.2-ci, 2.2.1.3-cü, 2.3.1-ci, 2.4.3-cü və 2.4.4-cü yarımbəndlərdə ismin müvafiq hallarında “Dövlət Sosial Təminat Xidməti” sözləri ismin müvafiq hallarında “Dövlət Sosial Müdafiə Fondu” sözləri ilə əvəz edilmişdir.
 [^14]: 30 noyabr 2020-ci il tarixli 467 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərin (ailələrin) dövlət sosial xidmət müəssisələrinə yerləşdirilməsi Qaydası”nın 2.5.1-ci yarımbəndin birinci cümləsində “yerli səhiyyə idarə və” sözləri “ərazi üzrə dövlət tibb” sözləri ilə əvəz edilmişdir.
 [^15]: 30 noyabr 2020-ci il tarixli 467 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərin (ailələrin) dövlət sosial xidmət müəssisələrinə yerləşdirilməsi Qaydası”nın 2.5.2-ci yarımbəndində “ərazi üzrə səhiyyə” sözləri “ərazi üzrə dövlət tibb” sözləri ilə əvəz edilmişdir.
+[^16]: 13 sentyabr 2023-cü il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərin (ailələrin) dövlət sosial xidmət müəssisələrinə yerləşdirilməsi Qaydası”nın 3.1.8-ci yarımbəndində “kütləvi informasiya vasitələri” sözləri “media məhsulları” sözləri ilə əvəz edilmişdir.

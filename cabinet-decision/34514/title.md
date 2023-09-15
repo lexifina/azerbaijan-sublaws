@@ -61,11 +61,13 @@ QAYDASI
 4.3.3. yaşıllıq ərazilərinə təsiri ola bilən yeni obyektlərin və qurğuların yerləşdirilməsi layihələrinin ictimai ekoloji ekspertizasını “Ətraf mühitin mühafizəsi haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq təşkil etmək və keçirmək;[^1]
 4.3.4. yaşıllıqların mühafizəsinə və inkişafına dair qərarların hazırlanmasında və müzakirəsində iştirak etmək, habelə bu sahədə maraqlı olan əhali ilə məsləhətləşmələrin aparılması təşəbbüsü ilə çıxış etmək;
 4.3.5. yaşıllıq ərazilərinə baxış keçirmək;
-4.3.6. yaşıllıqların mühafizəsinə ictimai nəzarətin nəticələrini kütləvi informasiya vasitələri ilə ictimaiyyətə çatdırmaq və bu sahədə ictimai müzakirələr keçirmək;
+4.3.6. yaşıllıqların mühafizəsinə ictimai nəzarətin nəticələrini media ilə ictimaiyyətə çatdırmaq və bu sahədə ictimai müzakirələr keçirmək;[^2]
 4.3.7. şəhərlərdə və digər yaşayış məntəqələrində yaşıllıqların zədələnməsinin, məhv edilməsinin, yaşıllıq ərazilərində qanunazidd digər hərəkətlərin qarşısının alınması məqsədi ilə yerli icra hakimiyyəti orqanları və bələdiyyələr qarşısında vəsatət qaldırmaq;
 4.3.8. xəstəlik və zərərvericilərin təsiri nəticəsində, habelə kimyəvi maddələr və digər tullantılar ilə ciddi zədələnmiş, qurumuş, ətrafdakılar üçün təhlükəli (o cümlədən aşma təhlükəsi) olan ağac və kollar kəsildikdən sonra həmin ərazinin mülkiyyətçilərindən və istifadəçilərindən mövcud vəziyyət nəzərə alınmaqla, yaşıllıqların bərpasını tələb etmək.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 noyabr 2019-cu il tarixli 441 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 noyabr 2019-cu il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1861)
+2. 13 sentyabr 2023-cü il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1344)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 noyabr 2019-cu il tarixli 441 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların mühafizəsinə nəzarətin həyata keçirilməsi Qaydası”nın 4.3.3-cü yarımbəndinə “ekspertizasını” sözündən sonra “Ətraf mühitin mühafizəsi haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq” sözləri əlavə edilmişdir.
+[^2]: 13 sentyabr 2023-cü il tarixli 323 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların mühafizəsinə nəzarətin həyata keçirilməsi Qaydası”nın 4.3.6-cı yarımbəndində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.
