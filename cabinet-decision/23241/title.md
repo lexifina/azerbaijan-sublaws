@@ -21,13 +21,13 @@ QAYDASI
 2. Məişət zorakılığı üzrə araşdırmanın aparılmasının səbəbləri
 2.1. Qanunun 6.1-ci maddəsinə əsasən məişət zorakılığı üzrə araşdırmanın aparılmasına aşağıdakılar səbəb ola bilər:
 2.1.1. zərər çəkmiş şəxsin özünün və ya onun ailə üzvlərinin şikayəti;
-2.1.2. fiziki və ya hüquqi şəxslərdən, dövlət və yerli özünüidarə orqanlarından, o cümlədən təhsil və ya tibb müəssisələrindən, qeyri-hökumət təşkilatlarından, kütləvi informasiya vasitələrindən daxil olmuş müraciətlər.
+2.1.2. fiziki və ya hüquqi şəxslərdən, dövlət və yerli özünüidarə orqanlarından, o cümlədən təhsil və ya tibb müəssisələrindən, qeyri-hökumət təşkilatlarından, media subyektlərindən daxil olmuş müraciətlər.[^3]
 3. Məişət zorakılığı ilə bağlı şikayətə baxılma qaydası
 3.1. Məişət zorakılığı ilə bağlı şikayətə 5 (beş) gün müddətində baxılır və müvafiq qərar qəbul edilir. Həmin müddətdə Qanunun 8-ci maddəsinə uyğun olaraq ilkin araşdırma aparılmalı, məişət zorakılığı faktının mövcudluğu aşkar edildikdə, zərər çəkmiş şəxsin təhlükəsizliyinin təmin edilməsi üçün zəruri tədbirlər görülməli və məişət zorakılığı halının aradan qaldırılması ilə bağlı gələcək fəaliyyət müəyyən edilməlidir.
 3.2. Araşdırma aparmaq üçün əlavə materiallar tələb etmək və ya əlavə xüsusatları öyrənmək lazım gəldiyi hallarda, bu Qaydanın 3.1-ci bəndi ilə müəyyən edilmiş müddət 5 (beş) gündən çox olmayaraq uzadıla bilər.
 3.3. Məişət zorakılığı ilə bağlı daxil olmuş məlumatda göstərilən halların müəyyən edilməsi məqsədi ilə tərəflər ayrılıqda dinlənilir və müvafiq hallarda dərhal hadisə yerində araşdırma aparılır.
 3.4. Zərər çəkmiş şəxsin tələbi ilə dinləmədə vəkil və psixoloqun iştirakı təmin edilir. Dinlənilən şəxs Azərbaycan dilini bilmədikdə, tərcüməçidən istifadə olunur.
-3.5. Məişət zorakılığından zərər çəkmiş şəxslərdən biri 16 yaşınadək və ya əlilliyi olan şəxs olduqda, aparılan araşdırma və dinləmələrdə pedaqoqun və ya psixoloqun iştirakı təmin edilməlidir. [^3]
+3.5. Məişət zorakılığından zərər çəkmiş şəxslərdən biri 16 yaşınadək və ya əlilliyi olan şəxs olduqda, aparılan araşdırma və dinləmələrdə pedaqoqun və ya psixoloqun iştirakı təmin edilməlidir. [^4]
 3.6. Araşdırma zamanı müraciət etmiş şəxsə onun hüquqları, zorakılığı törədən şəxsin məsuliyyətə cəlb edilməsi, habelə bu məsələ ilə bağlı məhkəməyə müraciət qaydası izah edilir, zərər çəkmiş şəxsə hüquqi yardım göstərilir, yardım mərkəzində müvəqqəti sığınacaqla, mövsümi geyim və qida məhsulları ilə, tibbi və psixoloji yardımla təmin edilir.
 3.7. Araşdırmanı aparan orqan tərəfindən tərəflərin münasibətlərinin normallaşmasına və ailə münasibətlərinin bərpa olunmasına kömək göstərilməli, habelə məişət zorakılığından əziyyət çəkən yetkinlik yaşına çatmamış şəxslərin hüquqlarının və qanuni mənafelərinin müdafiəsi ilə bağlı tədbirlər həyata keçirilməlidir.
 4. Şikayətə baxılmasının nəticələrinə dair qərar
@@ -56,8 +56,10 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2019-cu il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 518)
 2. 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1412)
+3. 23 sentyabr 2023-cü il tarixli 339 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 sentyabr 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1360)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
 [^2]: 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 1.5-ci bəndində və 2.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
-[^3]: 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 3.5-ci bəndində “sağlamlıq imkanları məhdud” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.
+[^3]: 23 sentyabr 2023-cü il tarixli 339 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 2.1.2-ci yarımbəndində “kütləvi informasiya vasitələrindən” sözləri “media subyektlərindən” sözləri ilə əvəz edilmişdir.
+[^4]: 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 3.5-ci bəndində “sağlamlıq imkanları məhdud” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.
