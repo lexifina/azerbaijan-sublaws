@@ -1,0 +1,20 @@
+Maddə 334-1. Nəqliyyat vasitəsini idarə etmək hüququ olmayan şəxs tərəfindən nəqliyyat vasitəsinin narkotik vasitələrdən, psixotrop maddələrdən və ya güclü təsir edən digər maddələrdən istifadə olunması nəticəsində sərxoş vəziyyətdə idarə edilməsi | 51-1
+334-1.1. Nəqliyyat vasitəsini idarə etmək hüququ olmayan şəxs tərəfindən nəqliyyat vasitəsinin narkotik vasitələrdən, psixotrop maddələrdən və ya güclü təsir edən digər maddələrdən istifadə olunması nəticəsində sərxoş vəziyyətdə idarə edilməsi | 51-2
+334-1.2. İnzibati Xətalar Məcəlləsinin 334-1.1-ci maddəsində nəzərdə tutulmuş xətanın inzibati tənbeh almış şəxs tərəfindən inzibati tənbeh vermə haqqında qərar qüvvəyə mindiyi gündən bir il ərzində təkrar törədilməsi | 51-3
+334-1.3. İnzibati Xətalar Məcəlləsinin 334-1.1-ci maddəsində nəzərdə tutulmuş xətanın törədilməsi və yol hərəkəti qaydalarının pozulması nəticəsində zərər çəkmiş şəxsin sağlamlığına yüngül bədən xəsarətinin yetirilməsi və ya zərər çəkmiş şəxsə maddi zərər vurulması | 51-4
+334-1.4. Ümumi istifadədə olan nəqliyyat vasitəsini idarə etmək hüququ olmayan şəxs tərəfindən belə nəqliyyat vasitəsinin narkotik vasitələrdən, psixotrop maddələrdən və ya güclü təsir edən digər maddələrdən istifadə olunması nəticəsində sərxoş vəziyyətdə sərnişin daşımaqla idarə edilməsi | 51-5
+334-1.5. İnzibati Xətalar Məcəlləsinin 334-1.4-cü maddəsində nəzərdə tutulmuş xətanın inzibati tənbeh almış şəxs tərəfindən inzibati tənbeh vermə haqqında qərar qüvvəyə mindiyi gündən bir il ərzində təkrar törədilməsi, yaxud həmin xəta nəticəsində zərər çəkmiş şəxsin sağlamlığına yüngül bədən xəsarətinin yetirilməsi və ya zərər çəkmiş şəxsə maddi zərər vurulması | 51-6
+1.9. 94-cü sətir ləğv edilsin;
+1.10. 95-ci sətirdə “338.4 – 338.6-cı” sözləri “338.4 və 338.5-ci” sözləri ilə əvəz edilsin;
+1.11. 95-ci sətirdən sonra aşağıdakı məzmunda 95-1 – 95-3-cü sətirlər əlavə edilsin:
+338.8. İnzibati Xətalar Məcəlləsinin 338.4 və 338.5-ci maddələrində nəzərdə tutulmuş xətaların yol hərəkəti iştirakçıları tərəfindən alkoqoldan istifadə olunması nəticəsində sərxoş vəziyyətdə törədilməsi | 95-1
+338.9. İnzibati Xətalar Məcəlləsinin 338.4 və 338.5-ci maddələrində nəzərdə tutulmuş xətaların yol hərəkəti iştirakçıları tərəfindən narkotik vasitələr, psixotrop maddələr və ya güclü təsir edən digər maddələrdən istifadə olunması nəticəsində sərxoş vəziyyətdə törədilməsi | 95-2
+338.10. İnzibati Xətalar Məcəlləsinin 338.8 və 338.9-cu maddələrində nəzərdə tutulmuş xətalar nəticəsində zərər çəkmiş şəxsin sağlamlığına yüngül bədən xəsarətinin yetirilməsi və ya zərər çəkmiş şəxsə maddi zərər vurulması | 95-3
+1.12. 101-ci sətrə “olmaması” sözündən sonra “və ya mövcud standartlara uyğun olmayan dövlət qeydiyyat nişanları ilə nəqliyyat vasitəsinin idarə edilməsi” sözləri əlavə edilsin;
+1.13. 118-ci sətirdən “və ya mövcud standartlara uyğun olmayan” sözləri çıxarılsın;
+1.14. 121-ci sətirdə “Sərxoşluq” sözü “Alkoqoldan istifadə olunması nəticəsində yaranmış sərxoşluq” sözləri ilə əvəz edilsin;
+1.15. 122-ci, 125-ci və 128-ci sətirlərdən sonra müvafiq olaraq aşağıdakı məzmunda 122-1-ci, 125-1-ci və 128-1 – 128-14-cü sətirlər əlavə edilsin:
+343.1-1. İnzibati Xətalar Məcəlləsinin 343.1-ci maddəsində nəzərdə tutulmuş xətanın inzibati tənbeh almış şəxs tərəfindən inzibati tənbeh vermə haqqında qərar qüvvəyə mindiyi gündən bir il ərzində təkrar törədilməsi | 122-1
+343.4-1. İnzibati Xətalar Məcəlləsinin 343.4-cü maddəsində nəzərdə tutulmuş xətanın inzibati tənbeh almış şəxs tərəfindən inzibati tənbeh vermə haqqında qərar qüvvəyə mindiyi gündən bir il ərzində təkrar törədilməsi | 125-1
+343.8. İnzibati Xətalar Məcəlləsinin 338.8-ci maddəsində nəzərdə tutulmuş hallarda sərxoşluq vəziyyətinin müəyyən edilməsi üçün tibbi müayinəyə aparılmış yol hərəkəti iştirakçısının tibbi müayinədən imtina etməsi | 128-1
+343.9 İnzibati Xətalar Məcəlləsinin 338.10-cu maddəsində nəzərdə tutulmuş hallarda alkoqoldan istifadə olunması nəticəsində yaranmış sərxoşluq vəziyyətinin müəyyən edilməsi üçün tibbi müayinəyə aparılmış yol hərəkəti iştirakçısının tibbi müayinədən imtina etməsi | 128-2
