@@ -99,7 +99,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 7.24. “314000. “Qeyri-maddi aktivlər” köməkçi bölməsinə “habelə qeyri-maddi aktivlərin” sözlərindən sonra “, o cümlədən rəsmi internet səhifələrinin” sözləri əlavə edilsin.
 8. Həmin Qərarla təsdiq edilmiş “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı” yeni redaksiyada verilsin (əlavə olunur).
 9. Həmin Qərarla təsdiq edilmiş “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”ndan sonra “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” əlavə edilsin (əlavə olunur).
-10. Bu Qərar 2023-cü il yanvarın 1-dən tətbiq edilir.
+10. Bu Qərarın 8-ci hissəsi 2023-cü il yanvarın 1-dən tətbiq edilir, digər hissələri isə 2024-cü il yanvarın 1-dən qüvvəyə minir.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 15 aprel 2023-cü il
@@ -642,3 +642,10 @@ Sıra№-si | Adları | Proqramın təsnifat kodu | Subproqramın təsnifat kodu
 164. | Qaçqın və məcburi köçkünlərin yaşayış məntəqələrində sanitar təmizlik | 025 | 3 | 164
  | Proqram. “Ətraf mühitin mühafizəsi” bölməsində nəzərdə tutulmuş ehtiyat vəsait | 026 | 0 | 000
 Qeyd. “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” Ortamüddətli Xərclər Çərçivəsinin və nəticəəsaslı büdcə mexanizminin pilot əsasda tətbiq edildiyi büdcə xərclərinin funksional təsnifatının “Təhsil”, “Kənd Təsərrüfatı” və “Ətraf mühitin mühafizəsi” bölmələrini əhatə edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 sentyabr 2023-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2023-cü il, “Xalq” qəzeti, 28 sentyabr 2023-cü il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1364)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 sentyabr 2023-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10-cu hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    10. Bu Qərar 2023-cü il yanvarın 1-dən tətbiq edilir.
