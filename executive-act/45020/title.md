@@ -24,10 +24,15 @@ Miqrasiya orqanları işçiləri tərəfindən Azərbaycan Respublikasının Dö
 3. Miqrasiya orqanlarında Azərbaycan Respublikasının Dövlət Himninin ifa edilməsinə, ifa edilən zaman əsgəri salam verilməsinə, dinlənilməsinə və oxunmasına dair tələblər
 3.1. Miqrasiya orqanlarında Azərbaycan Respublikasının Dövlət Himni səsyazma vasitəsindən istifadə etməklə tam səsləndirilir.
 3.2. Azərbaycan Respublikasının Dövlət Himni ifa edildikdə işçilər onu ayaq üstə, farağat vəziyyətdə sona qədər dinləməli və ya mətninə uyğun oxumalıdırlar.
-3.3. Azərbaycan Respublikasının Dövlət Himni ifa edildikdə sıradakı işçilər komanda verilməmiş farağat vəziyyətini alır, Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətinin aparatının struktur bölmələrinin və sisteminə daxil olan qurumlarının rəisləri əsgəri salam verir.
+3.3. Azərbaycan Respublikasının Dövlət Himni ifa edildikdə sıradakı işçilər komanda verilməmiş farağat vəziyyətini alır, Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətinin aparatının struktur bölmələrinin və onun strukturuna daxil olan qurumların rəisləri əsgəri salam verir.[^1]
 3.4. Sırada olmayan işçilər Azərbaycan Respublikasının Dövlət Himni ifa edildikdə farağat vəziyyətini alır və əsgəri salam verir.
 3.5. İşçilər tərəfindən Azərbaycan Respublikasının Dövlət Himninin təhrifinə və başqa dildə oxunmasına yol verilmir.
 3.6. Azərbaycan Respublikasının Dövlət Himni qapalı və ya açıq məkanda səsləndirilərkən səsin təzyiqi (səviyyəsi) Azərbaycan Respublikası Prezidentinin 2008-ci il 8 iyul tarixli 796 nömrəli Fərmanı ilə təsdiq edilmiş “Ətraf mühitə və insan sağlamlığına mənfi təsir göstərən vibrasiya və səs-küy çirklənmələri Normaları”na uyğun tənzimlənir.
 4. Qaydaların icrasına nəzarət
 4.1. Bu Qaydaların tələblərinə riayət olunmasına nəzarət Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin rəisinin daxili nizam-intizam üzrə kurator müavini tərəfindən müvafiq qaydada həyata keçirilir.
 4.2. İşçilər bu Qaydaların tələblərini pozmasına görə qanunla nəzərdə tutulmuş qaydada məsuliyyət daşıyırlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 oktyabr 2023-cü il tarixli 07 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310020007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 oktyabr 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 oktyabr 2023-cü il tarixli 07 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310020007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 oktyabr 2023-cü il) ilə “Miqrasiya orqanları işçiləri tərəfindən Azərbaycan Respublikasının Dövlət Himninin ifa edilməsi, ifa edilən zaman əsgəri salam verilməsi, dinlənilməsi və oxunması Qaydaları”nın 3.3-cü bəndində “sisteminə daxil olan qurumlarının” sözləri “onun strukturuna daxil olan qurumların” sözləri ilə əvəz edilmişdir.

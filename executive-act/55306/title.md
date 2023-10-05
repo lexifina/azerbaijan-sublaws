@@ -1,0 +1,11 @@
+AZƏRBAYCAN RESPUBLİKASI DÖVLƏT MİQRASİYA XİDMƏTİNİN
+QƏRARI
+2 oktyabr 2023-cü il | 07
+Azərbaycan Respublikası Prezidentinin 2023-cü il 23 may tarixli 3896 nömrəli Sərəncamının qəbul edilməsi ilə əlaqədar normativ hüquqi aktların kolliziyasının aradan qaldırılması məqsədilə Azərbaycan Respublikası Dövlət Miqrasiya Xidməti Kollegiyasının bəzi qərarlarında dəyişiklik edilməsi barədə
+“Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin strukturunun və işçilərinin say həddinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 14 may tarixli 2163 nömrəli Sərəncamında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 23 may tarixli 3896 nömrəli Sərəncamının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 5 iyun tarixli 459s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikası Prezidentinin 2007-ci il 19 mart tarixli 560 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti haqqında Əsasnamə”nin 18-ci hissəsini rəhbər tutaraq Azərbaycan Respublikası Dövlət Miqrasiya Xidməti Kollegiyası
+QƏRARA ALIR:
+1. Azərbaycan Respublikası Dövlət Miqrasiya Xidməti Kollegiyasının 2020-ci il 12 noyabr tarixli 05 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının miqrasiya orqanlarında qulluq keçən işçilərin etik davranış Qaydaları”nın 5.5-ci bəndində “sisteminə” sözü “Xidmətin strukturuna” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Dövlət Miqrasiya Xidməti Kollegiyasının 2020-ci il 4 may tarixli 03 nömrəli qərarı ilə təsdiq edilmiş “Miqrasiya orqanları işçiləri tərəfindən Azərbaycan Respublikasının Dövlət Himninin ifa edilməsi, ifa edilən zaman əsgəri salam verilməsi, dinlənilməsi və oxunması Qaydaları”nın 3.3-cü bəndində “sisteminə daxil olan qurumlarının” sözləri “onun strukturuna daxil olan qurumların” sözləri ilə əvəz edilsin.
+3. Qərar qəbul edildiyi gündən üç gün keçənədək Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunsun.
+Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin rəisi
+II dərəcəli dövlət miqrasiya xidməti müşaviri | Vüsal Hüseynov
