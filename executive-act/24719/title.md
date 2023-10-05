@@ -14,7 +14,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun mü
 1. Ümumi müddəalar
 1.1. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun müəyyənləşdirilməsi idarəsi (bundan sonra — İdarə) Azərbaycan Respublikası Dövlət Miqrasiya Xidməti (bundan sonra - Xidmət) aparatının müstəqil struktur bölməsidir.
 1.2. İdarə öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, “Miqrasiya orqanlarında qulluq keçmə haqqında Əsasnamə”ni, “Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti haqqında Əsasnamə”ni, Xidmətin kollegiya qərarlarını, Azərbaycan Respublikası Dövlət Miqrasiya Xidməti rəisinin (bundan sonra - Xidmət rəisi) qərar, əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
-1.3. İdarə fəaliyyətini Xidmətin aparatının struktur bölmələri, sisteminə daxil olan qurumlar, aidiyyəti dövlət orqanları, yerli və beynəlxalq qeyri-hökumət təşkilatları ilə əlaqəli şəkildə həyata keçirir.[^1]
+1.3. İdarə fəaliyyətini Xidmətin aparatının struktur bölmələri, Xidmətin strukturuna daxil olan qurumlar, aidiyyəti dövlət orqanları, yerli və beynəlxalq qeyri-hökumət təşkilatları ilə əlaqəli şəkildə həyata keçirir.[^1]
 1.4. İdarə müvafiq ştamplara malikdir.
 2. İdarənin fəaliyyət istiqamətləri
 2.1. İdarənin fəaliyyət istiqamətləri aşağıdakılardır:
@@ -43,7 +43,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun mü
 3.1.14. İdarənin fəaliyyət istiqamətinə uyğun olaraq Xidmətin rəhbərliyinin tapşırıqları əsasında digər vəzifələri yerinə yetirmək.
 4. İdarənin hüquqları
 4.1. İdarə öz vəzifələrini yerinə yetirmək üçün aşağıdakı hüquqlara malikdir:
-4.1.1. fəaliyyətinə dair aidiyyəti dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə, o cümlədən Xidmətin aparatının struktur bölmələrinə və sisteminə daxil olan qurumlara zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
+4.1.1. fəaliyyətinə dair aidiyyəti dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə, o cümlədən Xidmətin aparatının struktur bölmələrinə və Xidmətin strukturuna daxil olan qurumlara zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
 4.1.2. İdarənin fəaliyyət istiqamətinə uyğun olaraq digər dövlətlərin müvafiq təcrübəsini, o cümlədən müasir elmi-texniki nailiyyətləri öyrənmək və bu sahədə əldə olunmuş biliklərin və təcrübənin tətbiq edilməsi üçün Xidmət rəhbərliyinə təkliflər vermək;
 4.1.3. müstəqil ekspertləri, mütəxəssisləri öz fəaliyyətinə cəlb etmək;
 4.1.4. İdarənin fəaliyyətini tənzimləyən hüquqi aktların layihələrinin hazırlanmasında iştirak etmək;
@@ -64,7 +64,7 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun mü
 5.8.1. İdarənin işini təşkil edir, onun fəaliyyətinə rəhbərliyi və nəzarəti həyata keçirir;
 5.8.2. İdarənin işçiləri arasında vəzifə və iş bölgüsünü aparır, onların fəaliyyətini əlaqələndirir;
 5.8.3. İdarənin işçilərinin üzərinə düşən vəzifələrin və etik davranış qaydalarının tələblərinin yerinə yetirilməsinə, icra və əmək intizamına nəzarət edir; [^14]
-5.8.4. İdarənin fəaliyyətini Xidmətin aparatının struktur bölmələri və sisteminə daxil olan qurumlarla əlaqələndirir;
+5.8.4. İdarənin fəaliyyətini Xidmətin aparatının struktur bölmələri və Xidmətin strukturuna daxil olan qurumlarla əlaqələndirir;
 5.8.5. İdarənin fəaliyyəti ilə bağlı Xidmətin kollegiyasında müzakirə edilməli məsələlərə dair təkliflərini Xidmət rəhbərliyinə təqdim edir;
 5.8.6. İş planlarında nəzərdə tutulmuş tədbirlərin vaxtında icra olunmasına nəzarəti həyata keçirir;
 5.8.7. icrası məcburi olan göstərişlər verir, onların icrasını təşkil edir və icrasına nəzarəti həyata keçirir;
@@ -138,9 +138,11 @@ Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun mü
 4. 12 may 2017-ci il tarixli 03 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201705120003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 may 2017-ci il)
 5. 14 dekabr 2019-cu il tarixli 10 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201912140010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2019-cu il)
 6. 14 iyun 2021-cu il tarixli 03 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202106140003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 iyun 2021-ci il)
+7. 2 oktyabr 2023-cü il tarixli 08 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310020008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 oktyabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2019-cu il tarixli 10 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201912140010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2019-cu il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun müəyyənləşdirilməsi idarəsi haqqında Əsasnamə”nin 1.3-cü bəndində, 4.1.1, 4.1.6 və 5.8.4-cü yarımbəndlərində “Xidmətin” sözündən sonra “aparatının” sözü əlavə edilmişdir.
+    2 oktyabr 2023-cü il tarixli 08 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310020008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 oktyabr 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun müəyyənləşdirilməsi idarəsi haqqında Əsasnamə”nin 1.3-cü bəndində, 4.1.1-ci və 5.8.4-cü yarımbəndlərində “sisteminə“ sözü “Xidmətin strukturuna” sözləri ilə əvəz edilmişdir.
 [^2]: 14 iyun 2021-cu il tarixli 03 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202106140003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 iyun 2021-ci il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun müəyyənləşdirilməsi idarəsi haqqında Əsasnamə”nin 2.1.1-ci yarımbənddə “sığınacaq axtaranlar” sözlərindən sonra “, Birləşmiş Millətlər Təşkilatının Qaçqınlar üzrə Ali komissarının Azərbaycan Respublikasındakı Nümayəndəliyinin (bundan sonra-BMT QAK-ın Azərbaycan Respublikasındakı Nümayəndəliyi) himayəyə götürdüyü əcnəbilər və vətəndaşlığı olmayan şəxslər” sözləri əlavə edilmişdir.
 [^3]: 14 dekabr 2019-cu il tarixli 10 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201912140010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2019-cu il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun müəyyənləşdirilməsi idarəsi haqqında Əsasnamə”nin 3.1.1-ci yarımbəndində “vermək” sözündən sonra “və vəsatətinə baxılması haqqında qərar qəbul edildikdə həmin şəxsləri müvafiq sənədlə təmin etmək” sözləri əlavə edilmişdir.
 [^4]: 14 dekabr 2019-cu il tarixli 10 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201912140010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 dekabr 2019-cu il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qaçqın statusunun müəyyənləşdirilməsi idarəsi haqqında Əsasnamə”yə yeni məzmunda 3.1.1-1 yarımbənd əlavə edilmişdir.

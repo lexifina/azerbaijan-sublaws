@@ -1,6 +1,6 @@
 AZƏRBAYCAN RESPUBLİKASI DÖVLƏT MİQRASİYA XİDMƏTİNİN
 QƏRARI
-15 mart 2016-cı il | 02
+9 mart 2016-cı il | № 02
 “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Readmissiya məsələləri idarəsi haqqında Əsasnamə”nin təsdiq edilməsi barədə
 Azərbaycan Respublikası Prezidentinin 2007-ci il 19 mart tarixli 560 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti haqqında Əsasnamə”nin 16.3-1-ci və 16.7-ci bəndlərini rəhbər tutaraq Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti
 QƏRARA ALIR:
@@ -8,14 +8,13 @@ QƏRARA ALIR:
 2. Qərar qəbul edildiyi gündən üç gün keçənədək Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunsun.
 Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin rəisi
 II dərəcəli dövlət miqrasiya xidməti müşaviri | Firudin Nəbiyev
- | Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin 2016-cı il 09 mart tarixli02 nömrəli qərarı ilə təsdiq edilmişdir.
-Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin
-Readmissiya məsələləri idarəsi haqqında
+ | Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin 2016-cı il 9 mart tarixli 02 nömrəli qərarı ilə təsdiq edilmişdir.
+Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Readmissiya məsələləri idarəsi haqqında
 Ə S A S N A M Ə
 1. Ümumi müddəalar
-1.1. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Readmissiya məsələləri idarəsi (bundan sonra - İdarə) Azərbaycan Respublikası Dövlət Miqrasiya Xidməti (bundan sonra - Xidmət) aparatının müstəqil struktur bölməsidir.
+1.1. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Readmissiya məsələləri idarəsi (bundan sonra - İdarə) Azərbaycan Respublikası Dövlət Miqrasiya Xidməti (bundan sonra – Xidmət) aparatının müstəqil struktur bölməsidir.
 1.2. İdarə öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, “Miqrasiya orqanlarında qulluq keçmə haqqında Əsasnamə”ni, “Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti haqqında Əsasnamə”ni, Xidmətin kollegiya qərarlarını, Azərbaycan Respublikası Dövlət Miqrasiya Xidməti rəisinin (bundan sonra - Xidmət rəisi) qərar, əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
-1.3. İdarə fəaliyyətini Xidmətin struktur bölmələri, sisteminə daxil olan qurumlar, ölkəmizin müvafiq dövlət orqanları, xarici ölkələrin Azərbaycan Respublikasında fəaliyyət göstərən diplomatik nümayəndəlik və konsulluqları, beynəlxalq təşkilatların nümayəndəlikləri, habelə xarici dövlətlərin aidiyyəti orqanları ilə əlaqəli şəkildə həyata keçirir.
+1.3. İdarə fəaliyyətini Xidmətin aparatının struktur bölmələri, Xidmətin strukturuna daxil olan qurumlar, ölkəmizin müvafiq dövlət orqanları, xarici ölkələrin Azərbaycan Respublikasında fəaliyyət göstərən diplomatik nümayəndəlik və konsulluqları, beynəlxalq təşkilatların nümayəndəlikləri, habelə xarici dövlətlərin aidiyyəti orqanları ilə əlaqəli şəkildə həyata keçirir.[^1]
 1.4. İdarə müvafiq ştamplara malikdir.
 2. İdarənin fəaliyyət istiqamətləri
 2.1. İdarənin fəaliyyət istiqamətləri aşağıdakılardır:
@@ -38,7 +37,7 @@ Readmissiya məsələləri idarəsi haqqında
 3.1.12. İdarənin fəaliyyət istiqamətinə uyğun olaraq Xidmətin rəhbərliyinin tapşırıqları əsasında digər vəzifələri yerinə yetirmək.
 4. İdarənin hüquqları
 4.1. İdarə öz vəzifələrini yerinə yetirmək üçün aşağıdakı hüquqlara malikdir:
-4.1.1. İdarənin fəaliyyətinə dair aidiyyəti dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə, o cümlədən Xidmətin struktur bölmələrinə və sisteminə daxil olan qurumlarına zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
+4.1.1. İdarənin fəaliyyətinə dair aidiyyəti dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə, o cümlədən Xidmətin aparatının struktur bölmələrinə və Xidmətin strukturuna daxil olan qurumlara zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;[^2]
 4.1.2. İdarənin fəaliyyət istiqamətlərinə uyğun olaraq analitik materiallar hazırlamaq və həyata keçirilmiş işin təkmilləşdirilməsinə dair təkliflər vermək;
 4.1.3. müstəqil ekspertləri, mütəxəssisləri öz fəaliyyətinə cəlb etmək;
 4.1.4. İdarənin fəaliyyət istiqamətinə uyğun olaraq digər dövlətlərin müvafiq təcrübəsini, o cümlədən müasir elmi-texniki nailiyyətləri öyrənmək və bu sahədə əldə olunmuş biliklərin və təcrübənin tətbiq edilməsi üçün Xidmət rəhbərliyinə təkliflər vermək;
@@ -58,7 +57,7 @@ Readmissiya məsələləri idarəsi haqqında
 5.7.1. İdarənin işini təşkil edir, onun fəaliyyətinə rəhbərliyi və nəzarəti həyata keçirir;
 5.7.2. İdarənin işçiləri arasında vəzifə və iş bölgüsünü aparır, onların fəaliyyətini əlaqələndirir;
 5.7.3. İdarənin işçilərinin üzərinə düşən vəzifələrin yerinə yetirilməsinə, icra və əmək intizamına nəzarət edir;
-5.7.4. İdarənin fəaliyyətini Xidmətin struktur bölmələri və sisteminə daxil olan qurumlarla əlaqələndirir;
+5.7.4. İdarənin fəaliyyətini Xidmətin aparatının struktur bölmələri və Xidmətin strukturuna daxil olan qurumlarla əlaqələndirir;
 5.7.5. İdarənin fəaliyyəti ilə bağlı Xidmətin kollegiyasında müzakirə edilməli məsələlərə dair təkliflərini Xidmət rəhbərliyinə təqdim edir;
 5.7.6. iş planlarında nəzərdə tutulmuş tədbirlərin vaxtında icra olunmasına nəzarəti həyata keçirir;
 5.7.7. icrası məcburi olan göstərişlər verir, onların icrasını təşkil edir və icrasına nəzarəti həyata keçirir;
@@ -107,3 +106,9 @@ Readmissiya məsələləri idarəsi haqqında
 5.10.9. İdarə rəisinin göstərişlərinin qeydiyyatını aparır, onların müvafiq qurumlara çatdırılmasını təmin edir;
 5.10.10. işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir, vəzifələrinin vaxtında və düzgün icra edilməsinə görə məsuliyyət daşıyır;
 5.10.11. xidməti fəaliyyətlə bağlı idarə rəisinin və idarə rəisinin müavininin tapşırıqlarını yerinə yetirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 oktyabr 2023-cü il tarixli 08 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310020008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 oktyabr 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 oktyabr 2023-cü il tarixli 08 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310020008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 oktyabr 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Readmissiya məsələləri idarəsi haqqında Əsasnamə”nin 1.3-cü bənddə və 5.7.4-cü yarımbənddə “Xidmətin” sözündən sonra “aparatının” sözü əlavə edilmişdir və “sisteminə” sözü “Xidmətin strukturuna” sözləri ilə əvəz edilmişdir.
+[^2]: 2 oktyabr 2023-cü il tarixli 08 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310020008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 oktyabr 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Readmissiya məsələləri idarəsi haqqında Əsasnamə”nin 4.1.1-ci yarımbənddə “Xidmətin” sözündən sonra “aparatının” sözü əlavə edilmişdir və “sisteminə daxil olan qurumlarına” sözləri “Xidmətin strukturuna daxil olan qurumlara” sözləri ilə əvəz edilmişdir.
