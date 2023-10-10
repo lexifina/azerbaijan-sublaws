@@ -106,6 +106,8 @@ QAYDALARI[^2]
 5.17. | Miras qoyanla qohumluq dərəcəsi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 may 2019-cu il tarixli 190500019 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905030019, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il)
+2. 28 sentyabr 2023-cü il tarixli 3-17/3-5-26/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309283526, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 oktyabr 2023-cü il)
+3. 28 sentyabr 2023-cü il tarixli 3-17/3-5-29/2023 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309283529, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 oktyabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 may 2019-cu il tarixli 190500019 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905030019, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə adında və 1-ci hissədə “qulluqçuların” sözündən sonra “və daxili işlər orqanları əməkdaşlarının” sözləri əlavə edilmişdir.
