@@ -1,0 +1,11 @@
+AZƏRBAYCAN RESPUBLİKASININ FÖVQƏLADƏ HALLAR NAZİRLİYİNİN
+QƏRARI
+№ 20/01-035
+Bakı şəhəri 29 sentyabr 2023-cü il
+Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin 2015-ci il 1 aprel tarixli 20/01-001 nömrəli Qərarı ilə təsdiq edilmiş AzDTN 1.6-2* “Tikintinin təşkili” Azərbaycan Respublikasının Dövlət Tikinti Normaları”nda dəyişiklik edilməsi barədə
+“Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 30 may tarixli 889-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 14 iyun tarixli 2189 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 8 iyul tarixli 553s nömrəli Sərəncamının 4-cü hissəsinin icrası məqsədilə Azərbaycan Respublikası Prezidentinin 2006-cı il 19 aprel tarixli 394 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi haqqında Əsasnamə”nin 8.2.1-ci və 10.10.4-cü yarımbəndlərini rəhbər tutaraq
+qərara alıram:
+1. Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin 2015-ci il 1 aprel tarixli 20/01-001 nömrəli Qərarı ilə təsdiq edilmiş AzDTN 1.6-2 “Tikintinin təşkili” Azərbaycan Respublikasının Dövlət Tikinti Normaları”nın 5.4-cü bəndinin birinci cümləsindən “(məsul şəxsin imzası və hər vərəqəsində ştampla rəsmiləşdirdiyi)”, “iki nüsxədə, elektron və kağız daşıyıcılarında” sözləri çıxarılsın və ikinci cümləsində “layihəsinin” sözü “layihəsi elektron formada hazırlanmalı və onun” sözləri ilə əvəz edilsin.
+2. Hüquq idarəsi (İlhamə Turabova) qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. Sənədlərlə və vətəndaşların müraciətləri ilə iş idarəsi (Nailə Mürsəliyeva) qərarın surətinin Hüquq idarəsinə və Tikintidə Təhlükəsizliyə Nəzarət Dövlət Agentliyinə çatdırılmasını təmin etsin.
+Nazir Kəmaləddin Heydərov
