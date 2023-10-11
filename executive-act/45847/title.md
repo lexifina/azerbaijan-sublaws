@@ -20,13 +20,13 @@ Sədr | Arif Vəliyev
 Aylıq
 R Ə S M İ S T A T İ S T İ K A H E S A B A T I
 Heyvandarlığın vəziyyəti haqqında
-Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir
-Hesabat təqdim edən müəssisənin: adı _______________________________________ ünvanı ____________________________________ rayonun (şəhərin) adı və kodu ___________________________________________________ kəndin (küçənin) adı və kodu | Mal-qarası (quşları) olan təsərrüfat, müəssisə və təşkilatlar (onların filial və nümayəndəlikləri) hesabatı hesabat ayından sonrakı ayın 2-nə qədər elektron formada www.stat.gov.az internet səhifəsində real-vaxt rejimində təqdim etməlidir. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz. Elektron poçt ünvanı: hesabat@azstat.org Veb səhifəmiz: www.stat.gov.az
-İdarə sənədlərinin təsnifatı üzrə formanın kodu | Müəssisənin identifikasiya (statistik) kodu | VÖEN
+“Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir.[^1]
+Hesabat təqdim edən statistik vahidin: adı _______________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı ____________________________________ rayonun (şəhərin) adı və kodu ___________________________________________________ kəndin (küçənin) adı və kodu | Hesabat mal-qara və (və ya) quşları olan kənd təsərrüfatı müəssisələri (onların filial və nümayəndəlikləri) tərəfindən hesabat ayından sonrakı ayın 5-ci iş günü saat 13:00-dək elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə bilərsiniz. Elektron poçt ünvanı: hesabat@stat.gov.az
+Hesabat formasının kodu | Statistik vahidin identifikasiya (statistik) kodu | VÖEN
 03105191
-“_____”__________201___ ilə
-I bölmə. 201___ il yanvarın 1-dən hesabat vaxtına kimi heyvandarlıq məhsulları
-istehsal edilmişdir (artan yekunla)
+“_____”__________20___ ilə
+I bölmə. 20___ il yanvarın 1-dən hesabat ayının sonunadək heyvandarlıq məhsulları
+istehsal edilmişdir (artan yekunla) [^2]
 Sətrin №-si | Göstəricilərin adı | Ölçü vahidi | MNT kodu | Miqdarı
 A | B | C | Ç | 1
 01 | Öz təsərrüfatında kəsiləni də daxil etməklə, kəsilmək üçün əsas növ mal-qara və quşlar satılmışdır: diri çəkidə | sent | 01.4
@@ -41,32 +41,22 @@ II bölmə. Mal-qaranın və quşların hərəkəti, baş
 Sət-rin №-si | Göstəricilərin adı | İnək naxırı | o cümlədən inəklər (yemləməyə və kökəlməyə qoyulan-lardan başqa) | Camış naxırı | o cümlədən camışlar (yemləməyə və kökəlmə-yə qoyulan-lardan başqa) | Donuzlar | Qoyunlar | Keçilər | Quşlar
 MNT kodu | 01.41.1 01.42.12 | 01.41.10.11 01.41.10.31 01.42.12.11-12 | 01.42.1 01.42.12 | 01.42.11.20 01.42.12.13 | 01.46.1 01.46.10-21 | 01.45.11 01.45.11.21 | 01.45.12 01.45.12.23 01.45.12.24 | 01.47.1
 A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
-09 | 1 yanvar 201___ ildə olmuşdur
-10 | 201___ il yanvarın 1-dən hesabat dövrünə qədər cəmi bala alınıb
+09 | 1 yanvar 20___ ildə olmuşdur[^3]
+10 | 20___ il yanvarın 1-dən hesabat dövrünə qədər cəmi bala alınıb
 11 | o cümlədən ana heyvanlardan |  | x |  | x |  | x | x
 12 | Satın alınmış, dəyişdirmə hesabına alınmış və sair hallar üzrə daxil olmuşdur (ailə kəndli və ev təsərrüfatla-rından, sahibkarlardan satın alınanları da daxil etməklə)
 13 | Kəsim üçün satılmış və öz təsərrüfatında kəsilmişdir, baş
 14 | onun diri çəkisi, sentner
 15 | Bazarda satılmış cavanları da daxil etməklə satılmış, dəyişdirilmiş və s. çıxdaşlar
 16 | Ölən və tələf olanlar – cəmi
-17 | 1 ___________ 201___ ilə cəmi mal-qara və quşlar mövcuddur (sətir 09+10+12-13-15-16)
-Sətrin №-si | Göstəricilərin adı | Ölçü vahidi | MNT kodu | Miqdarı
-A | B | C | Ç | 1
-18 | Mövcud mal-qaranın ümumi sayından 2 yaşdan yuxarı inək və 3 yaşdan yuxarı camış düyələri | baş | 01.41.10.21; .27; 45; 01.42.11.24
-19 | ondan boğaz düyələr | baş | 01.41.10.21;.27;45; 01.42.11.24
-20 | Ana qoyunlar və keçilər (1 yaşda və böyük şişəklər və küərlər daxil olmaqla) | baş | 01.45.11.11; 22; 42; 62; 01.45.11.82; 01.45.12.11
-21 | Yumurtlayan toyuqlar | baş | 01.47.11.10-13;.20; 22-23; 01.47.11.30; 32-33
-22 | Yumurtlayan toyuqların orta sayı | baş
-23 | Arı ailələri |  | 01.49.19.11; 01.49.19.12
-Qeyd: 10-cu sətrin 2-ci və 4-cü sütunlarında balalamış düyələrdən ana qrupuna keçirilənlər yazılır.
-Hesabatın tərtib olunmasına sərf edilən vaxt _________ (adam-saat)
-Rəhbər __________________________________ | Baş mühasib _______________________
-__________________________________ (icraçının soyadı və telefon №-si) | “______”__________________201___ il
+17 | 1 ___________ 20___ ilə cəmi mal-qara və quşlar mövcuddur (sətir 09+10+12-13-15-16)
+/ Sətrin №-si Göstəricilərin adı Ölçü vahidi MNT kodu Miqdarı / A B C Ç 1 / 18 Mövcud mal-qaranın ümumi sayından 2 yaşdan yuxarı inək və 3 yaşdan yuxarı camış düyələri baş 01.41.10.21; .27; 45; 01.42.11.24 / 19 ondan boğaz düyələr baş 01.41.10.21;.27;45; 01.42.11.24 / 20 Ana qoyunlar və keçilər (1 yaşda və böyük şişəklər və küərlər daxil olmaqla) baş 01.45.11.11; 22; 42; 62; 01.45.11.82; 01.45.12.11 / 21 Yumurtlayan toyuqlar baş 01.47.11.10-13;.20; 22-23; 01.47.11.30; 32-33 / 22 Yumurtlayan toyuqların orta sayı baş / 23 Arı ailələri 01.49.19.11; 01.49.19.12
+Qeyd: 10-cu sətrin 2-ci və 4-cü sütunlarında balalamış düyələrdən ana qrupuna keçirilənlər yazılır. Hesabatın tərtib edilməsinə sərf edilən vaxt* _____ adam-saat [^4] *Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurulmaqla müəyyənləşdirilir. / Rəhbər __________________________________ Baş mühasib _______________________ / __________________________________ (icraçının soyadı və telefon №-si) “______”__________________201___ il
  | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 131/11 “02” dekabr 2013-cü il Sədr ______________ Arif Vəliyev
 “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi
 statistika hesabatı formasının doldurulmasına dair
 GÖSTƏRİŞ
-“Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı forması (bundan sonra-hesabat forması) mal-qarası (quşları) olan təsərrüfat, müəssisə və təşkilatlar (onların filial və nümayəndəlikləri) tərəfindən tərtib olunur.
+Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı forması (bundan sonra-hesabat forması) ayda bir dəfə, mal-qara və (və ya) quşları olan kənd təsərrüfatı müəssisələri (onların filial və nümayəndəlikləri) tərəfindən hesabat ayından sonrakı ayın 5-ci iş günü saat 13:00-dək elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir.[^5]
 Hesabatı doldurarkən müvafiq sətir və sütunların doldurulmasına dair göstərişlərə istinad etmək lazımdır.
 I bölmə. Heyvandarlıq məhsullarının istehsalı
 01-cı sətir “Öz təsərrüfatlarında kəsiləni də daxil etməklə, kəsilmək üçün əsas növ mal-qara və quşlar satılmışdır: diri çəkidə” göstəricisi nəzarət üçün 13-ci sətrin (kəsim üçün satılmış və öz təsərrüfatında kəsilmiş mal-qaranın diri çəkisi) məlumatlarının rəqəminə bərabər olmalıdır.
@@ -88,7 +78,7 @@ Bu bölmədə 1-8-ci sütunlar üzrə inək və camış naxırının, donuzları
 İnəklərin (camışların) sayına əsas naxırın südlük və ətlik istiqamətli inəkləri, sağmal və qısır inəklər, dayə inəklər daxil edilir. İnəklərin sayına yemləməyə və kökəltməyə qoyulmuş inəklər daxil edilmir.
 Sürü dövriyyəsinin bütün sətirlərində məlumatlar ilin əvvəlindən (yanvarın 1-dən) artan yekunla göstərilir.
 09-cu sətirdə harada olmasından (icarədə, ailə podratında, müqavilə üzrə əhalidə) asılı olmayaraq hesabat ili yanvarın 1-i vəziyyətinə təsərrüfata məxsus olan mal-qaranın sayı göstərilir.
-10-cu “201__il yanvarın 1-dən hesabat dövrünə qədər cəmi bala alınıb” sətrində müvafiq sütunlarda təsərrüfata məxsus heyvanlardan alınmış balaların sayı göstərilir.
+10-cu “20__il yanvarın 1-dən hesabat dövrünə qədər cəmi bala alınıb” sətrində müvafiq sütunlarda təsərrüfata məxsus heyvanlardan alınmış balaların sayı göstərilir. [^6]
 11-ci o cümlədən təsərrüfata məxsus olan ana heyvanlardan diri doğulmuş buzovlar, balaqlar, çoşqalar, quzular, çəpişlər və dayçalar, öz təsərrüfatlarında çıxarılmış cücələr (kürt düşmüş toyuqlar çıxarmış və eləcə də təsərrüfata məxsus inkubatorlarda alınmış) sətrin müvafiq sütunlarında sonralar satılmış, kəsilmiş və ya doğulan günü ölmüş balalar belə daxil olmaqla təsərrüfata məxsus ana heyvanlardan diri doğulmuş buzovlar, balaqlar, quzular, çəpişlər, çoşqalar və dayçalar yazılır. Ölü doğulmuş balalar bu saya daxil edilmir.
 Alınmış balaların sayına təsərrüfatın kənardan satın aldığı cari ildə doğulmuş cavan heyvanlar daxil edilmir.
 12-ci “Satın alınmış, dəyişdirmə hesabına alınmış və sair hallar üzrə daxil olmuşdur” başqa mal-qara ilə dəyişdirmə və sair yollarla daxil olmuş mal-qaranın hamısının sayı, damazlıq-heyvandarlıq təsərrüfatlarından satın alınmış, habelə təsərrüfatın bölüşdürülməsi və sair səbəblə əlaqədar başqa təsərrüfatdan qəbul edilmiş mal-qara da bu sətirdə göstərilir. Həmçinin fərdi sahibkar təsərrüfatlarını da daxil etməklə ailə kəndli və ev təsərrüfatlarından satın alınan mal-qaranın sayı, təsərrüfatda mal-qaranın ölməsinə, tələf olmasına və itməsinə müqəssir olan işçilərdən ödəmə qaydası ilə daxil olmuş mal-qaranın baş sayı, kontraktasiya üzrə faktiki daxil olub mədaxil edilmiş mal-qaranın baş sayı da göstərilir. Təsərrüfat tərəfindən kontrakt bağlanmış, lakin hələ təsərrüfata gətirilməmiş mal-qaranın baş sayı bu sətrə daxil edilmir.
@@ -108,3 +98,22 @@ b) ətlik və ətlik-yumurtalıq cinsindən olan cavan toyuqlar üçün 180 gün
 22-ci sətirdə “Yumurtlayan toyuqların orta sayı” göstərilir.
 23-cı sətirdə arı ailələrinin sayı göstərilir.
 Rəsmi statistika hesabatının tərtib olunmasına sərf olunan vaxt adam-saatla müəyyənləşdirilir və dövr ərzində hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 sentyabr 2023-cü il tarixli 47/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309274711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 oktyabr 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 sentyabr 2023-cü il tarixli 47/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309274711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 oktyabr 2023-cü il) ilə “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı formasının “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir.” sözləri ilə, “Hesabat təqdim edən müəssisənin:” sözləri “Hesabat təqdim edən statistik vahidin:” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə, hesabatın dövriliyini və tərtib edildiyi tarixi əks etdirən hissələrdə “201” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir, birinci halda “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilmişdir, “rayonun (şəhərin) adı və kodu” və “kəndin (küçənin) adı və kodu” sözləri çıxarılmışdır və təqdimetmə qaydalarını əks etdirən hissə aşağıdakı redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Mal-qarası (quşları) olan təsərrüfat, müəssisə və təşkilatlar (onların filial və nümayəndəlikləri) hesabatı hesabat ayından sonrakı ayın 2-nə qədər elektron formada www.stat.gov.az internet səhifəsində real-vaxt rejimində təqdim etməlidir.
+    Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə və ölkə üzrə bu sahədə yekun məlumatları Komitənin veb səhifəsindən əldə edə bilərsiniz.
+    Elektron poçt ünvanı: hesabat@azstat.org
+    Veb səhifəmiz: www.stat.gov.az
+[^2]: 27 sentyabr 2023-cü il tarixli 47/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309274711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 oktyabr 2023-cü il) ilə “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı formasının “I bölmə. 201___ il yanvarın 1-dən hesabat vaxtına kimi heyvandarlıq məhsulları istehsal edilmişdir (artan yekunla)” cədvəlinin adında “201” rəqəmləri “20” rəqəmləri ilə, “vaxtına kimi” sözləri “ayının sonunadək” sözləri ilə əvəz edilmişdir.
+[^3]: 27 sentyabr 2023-cü il tarixli 47/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309274711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 oktyabr 2023-cü il) ilə “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı formasının “II bölmə. Mal-qaranın və quşların hərəkəti, baş” bölməsi üzrə cədvəlin 9-cu, 10-cu və 17-ci sətirlərində “201” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 27 sentyabr 2023-cü il tarixli 47/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309274711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 oktyabr 2023-cü il) ilə “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı forması “Hesabatın tərtib olunmasına sərf edilən vaxt _________ (adam-saat)” hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Hesabatın tərtib olunmasına sərf edilən vaxt _________ (adam-saat)
+[^5]: 27 sentyabr 2023-cü il tarixli 47/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309274711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 oktyabr 2023-cü il) ilə “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in preambulasının birinci hissəsi “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı forması (bundan sonra-hesabat forması) ayda bir dəfə, mal-qara və (və ya) quşları olan kənd təsərrüfatı müəssisələri (onların filial və nümayəndəlikləri) tərəfindən hesabat ayından sonrakı ayın 5-ci iş günü saat 13:00-dək elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir.” redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı forması (bundan sonra-hesabat forması) mal-qarası (quşları) olan təsərrüfat, müəssisə və təşkilatlar (onların filial və nümayəndəlikləri) tərəfindən tərtib olunur.
+[^6]: 27 sentyabr 2023-cü il tarixli 47/11 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309274711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 oktyabr 2023-cü il) ilə “Heyvandarlığın vəziyyəti haqqında” 24-kt №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “II bölmə. Mal-qara və quşların hərəkəti” bölməsinin beşinci hissəsində “201” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir və iyirmi ikinci hissə çıxarılmışdır.
