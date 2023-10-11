@@ -63,7 +63,7 @@ QAYDASI
 71.6. dərman vasitəsinin geri çağırılması üsulu;
 7.1.7. dərman vasitəsinin geri çağırılması ilə bağlı kompensasiyanın ödənilməsi forması.
 7.2. Məsul şəxs tərəfindən göndərilən dərman vasitəsinin geri çağırılması barədə məlumatda reklam xarakterli məlumatın yerləşdirilməsinə yol verilmir.
-7.3. Dərman vasitəsinin geri çağırılması ilə bağlı Qurum KİV-dən və özünün rəsmi internet səhifəsindən istifadə edərək, yararsız dərman vasitəsi haqqında əhalini məlumatlandırır.
+7.3. Dərman vasitəsinin geri çağırılması ilə bağlı Qurum mediadan və özünün rəsmi internet səhifəsindən istifadə edərək, yararsız dərman vasitəsi haqqında əhalini məlumatlandırır. [^1]
 7.4. Dərman vasitəsinin geri çağırılması ilə bağlı məsul şəxs geri çağırılma səviyyəsinə görə yararsız dərman vasitəsinin mövcud olduğu təşkilatlara və bu Qaydanın 1.3-cü bəndində nəzərdə tutulmuş tibb vasitələrinin mövcud olduğu fiziki şəxslərə yazılı məlumat göndərir.
 7.5. Dərman vasitəsinin geri çağırılması dərəcəsi nəzərə alınmaqla, bu Qaydanın 7.1-ci bəndində nəzərdə tutulan məlumat göndərildikdən sonra məsul şəxs dövriyyədə olan yararsız dərman vasitəsinin geri çağırılması üçün aşağıdakı müddətlərdə həmin dərman vasitəsini nəzarətə götürür və Etibarlı Distribüter Təcrübəsində nəzərdə tutulan tədbirləri görür:
 7.5.1. birinci dərəcəli geri çağırılma zamanı - 24 saat ərzində;
@@ -147,3 +147,8 @@ Dərman vasitəsinin geri çağırılması barədə bildiriş №___
 1.13. Bildirişi verən vəzifəli şəxsin vəzifəsi, soyadı, adı, atasının adı və imzası.
 M.Y.
 “____” ____________ 20 ___ il
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 oktyabr 2023-cü il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 oktyabr 2023-cü il, “Xalq” qəzeti, 13 oktyabr 2023-cü il, № 223)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 oktyabr 2023-cü il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 7.3-cü bəndində “KİV-dən” sözləri “mediadan” sözü ilə əvəz edilmişdir.
