@@ -1,0 +1,27 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 51/09
+Bakı şəhəri 29 sentyabr 2023-cü il
+“Narkoloji pozuntular və narkoloji xəstəliklərin kontingenti haqqında” 11 №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2012-ci il 20 noyabr tarixli 87/9 nömrəli qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. “Narkoloji pozuntular və narkoloji xəstəliklərin kontingenti haqqında” 11 №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2012-ci il 20 noyabr tarixli 87/9 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+1.1. həmin qərarla təsdiq edilmiş “Narkoloji pozuntular və narkoloji xəstəliklərin kontingenti haqqında” 11 №-li illik rəsmi statistika hesabatı forması üzrə:
+1.1.1. “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir” sözləri ilə, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, “Müəssisənin identifikasiya (statistik) kodu” sözləri “Statistik vahidin identifikasiya (statistik) kodu” sözləri ilə əvəz edilsin, “ünvanı” sözündən əvvəl “inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq” sözləri əlavə edilsin, “rayonun (şəhərin) adı və kodu” və “kəndin (küçənin) adı və kodu” sözləri çıxarılsın;
+1.1.2. 1000 və 2130 cədvəllərinin “Narkomaniya, narkotik maddələrin qəbulundan yaranan psixi və davranış pozuntuları” sətrində “F11, F12, F14” sözləri “F11.2-F11.9, F12.2-F12.9, F14.2-F14.9, F19.2-F19.9” sözləri ilə, “o cümlədən: opioidlərin qəbulundan yaranan psixi və davranış pozuntuları” sətrində “F11” sözləri “F11.2-F11.9” sözləri ilə, “kannabioidlərin qəbulundan yaranan psixi və davranış pozuntuları” sətrində “F12” sözləri “F12.2-F12.9” sözləri ilə, “kokainin qəbulundan yaranan psixi və davranış pozuntuları” sətrində “F14” sözləri “F14.2-F14.9” sözləri ilə əvəz edilsin, “onlardan (sətir 13-18): narkotiklərin epizodik qəbulu” və “Eyni zamanda bir neçə narkotik maddənin qəbul edilməsi və digər psixoaktiv maddələrdən istifadə nəticəsində yaranan psixi və davranış pozuntuları” sətirləri aşağıdakı redaksiyada verilsin:
+eyni zamanda bir neçə narkotik maddənin qəbul edilməsi və digər psixoaktiv maddələrdən istifadə nəticəsində yaranan psixi və davranış pozuntuları | F19.2-F19.9 | k | 19
+q | 20
+Narkotiklərin epizodik qəbulu | F11.1, F12.1, F14.1, F19.1 | k | 25
+q | 26
+1.1.3. 2100 cədvəlinin 6-cı sətrində “F11, F12, F14” sözləri “F11.2-F11.9, F12.2-F12.9, F14.2-F14.9, F19.2-F19.9” sözləri ilə, 7-ci sətrində “F11” sözləri “F11.2-F11.9” sözləri ilə, 8-ci sətrində “F12” sözləri “F12.2-F12.9” sözləri ilə, 9-cu sətrində “F14” sözləri “F14.2-F14.9” sözləri ilə əvəz edilsin, 10-cu və 13-cü sətirləri aşağıdakı redaksiyada verilsin:
+10 | eyni zamanda bir neçə narkotik maddənin qəbul edilməsi və digər psixoaktiv maddələrdən istifadə nəticəsində yaranan psixi və davranış pozuntuları | F19.2-F19.9
+13 | Narkotiklərin epizodik qəbulu | F11.1, F12.1, F14.1, F19.1
+1.1.4. 2300 cədvəlinin 5-ci sətrində “F11, F12, F14” sözləri “F11.2-F11.9, F12.2-F12.9, F14.2-F14.9, F19.2-F19.9” sözləri ilə, 6-cı sətrində “F11” sözləri “F11.2-F11.9” sözləri ilə, 7-ci sətrində “F12” sözləri “F12.2-F12.9” sözləri ilə, 8-ci sətrində “F14” sözləri “F14.2-F14.9” sözləri ilə, 11-ci sətrində “ruhi sağlam sayılan” sözləri “müayinə zamanı narkoloji xəstəlik əlaməti aşkar edilməyənlər” sözləri ilə əvəz edilsin və aşağıdakı məzmunda 8-1-ci sətir əlavə edilsin:
+8-1 | eyni zamanda bir neçə narkotik maddənin qəbul edilməsi və digər psixoaktiv maddələrdən istifadə nəticəsində yaranan psixi və davranış pozuntuları | F19.2-F19.9
+1.1.5. 2500 cədvəlinin 2-ci sətrində “sərxoşluğun” sözü “alkoqol sərxoşluğunun” sözləri ilə, 5-ci sətrində “93.1.4-cü” sözləri “93.1.2-ci” sözləri ilə əvəz edilsin.
+1.2. həmin qərarla təsdiq edilmiş “Narkoloji pozuntular və narkoloji xəstəliklərin kontingenti haqqında” 11 №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “Cədvəl 2300 – narkoloji stasionarda olan xəstələrin tərkibi” bölməsinin səkkizinci hissəsinin birinci cümləsində “ruhi sağlam sayılan” sözləri “müayinə zamanı narkoloji xəstəlik əlaməti aşkar edilməyən” sözləri ilə, “Cədvəl 2500 – məhkəmə tibbi ekspertizası və tibbi şəhadətləndirməsi” bölməsinin ikinci hissəsinin ikinci cümləsində “93.1.4-cü” sözləri “93.1.2-ci” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+4. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədrin səlahiyyətlərini müvəqqəti
+icra edən, sədrin birinci müavini | Vahab Məmmədov
