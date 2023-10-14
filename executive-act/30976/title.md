@@ -78,7 +78,7 @@ QAYDALARI
 5.1.3. Nazirliyin fəaliyyət istiqamətləri üzrə ictimai əhəmiyyət kəsb edən normativ hüquqi aktların layihələrinin ictimai müzakirəsinin təşkil edilməsi, o cümlədən onların elektron hökumət portalında yerləşdirilməsinin təşkil edilməsi;
 5.1.4. Nazirliyin rəhbərliyi tərəfindən vətəndaşların qəbulu cədvəlinə uyğun olaraq vətəndaşların birbaşa, o cümlədən səyyar və virtual qəbulunun təşkili;
 5.1.5. maarifləndirici materialların nəşri və əhali arasında paylanması;
-5.1.6. Nazirliyin fəaliyyət istiqamətləri üzrə kütləvi informasiya vasitələrində çıxışların edilməsi;
+5.1.6. Nazirliyin fəaliyyət istiqamətləri üzrə mediada çıxışların edilməsi;[^3]
 5.1.7. informasiya sorğularının cavablandırılması;
 5.2. Nazirlik tərəfindən ictimai informasiyaları açıqlamaq məqsədi ilə rəsmi internet səhifəsində aşağıdakı məlumatlar yerləşdirilir:
 5.2.1. çağrı mərkəzinin telefon nömrəsi;
@@ -178,7 +178,9 @@ Sorğuçu sorğunun icrasından imtina edilməsi, yaxud lazımınca icra olunmam
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 fevral 2016-cı il tarixli 5-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201602120005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 fevral 2016-cı il)
 2. 31 yanvar 2017-ci il tarixli 1-N nömrəli Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201701310001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 fevral 2017-ci il)
+3. 13 oktyabr 2023-cü il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310130010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 oktyabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 yanvar 2017-ci il tarixli 1-N nömrəli Azərbaycan Respublikasının Ədliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201701310001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 fevral 2017-ci il) ilə 1.2-ci bənddə “Vətəndaşların müraciətlərinə baxılması qaydası haqqında” sözləri “Vətəndaşların müraciətləri haqqında” sözləri ilə əvəz edilmişdir.
 [^2]: 12 fevral 2016-cı il tarixli 5-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201602120005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 fevral 2016-cı il) ilə “Azərbaycan Respublikasının Ədliyyə Nazirliyində informasiya azadlığı ilə bağlı daxili icraat Qaydaları”nın 1.3-cü bəndində “qərəzsizliyinin” sözündən sonra “, cinayət işləri üzrə ibtidai araşdırmanın normal gedişinin” sözləri əlavə edilmişdir.
+[^3]: 13 oktyabr 2023-cü il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310130010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 oktyabr 2023-cü il) ilə “Azərbaycan Respublikasının Ədliyyə Nazirliyində informasiya azadlığı ilə bağlı daxili icraat Qaydaları”nın 5.1.6-cı yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
