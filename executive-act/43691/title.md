@@ -115,7 +115,7 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında
 4.1.19. Penitensiar xidmətin fəaliyyətini tənzimləyən normativ hüquqi aktların yeni qəbul olunmuş qanunvericiliyə uyğunlaşdırılması barədə təkliflərin hazırlanmasında iştirak etmək;
 4.1.20. cinayət prosessual və cəzaların icrası qanunvericiliyinə uyğun olaraq həbs edilmiş şəxslərin və məhkumların ölkədən getmək hüququnun müvəqqəti məhdudlaşdırılması və həmin məhdudlaşdırmanın götürülməsi ilə bağlı tədbirlər görmək;
 4.1.21. müstəqil ekspertləri və mütəxəssisləri qanunvericiliklə müəyyən edilmiş qaydada öz fəaliyyətinə cəlb etmək;
-4.1.22. Penitensiar xidmətə həvalə edilmiş vəzifələrin yerinə yetirilməsi və ictimaiyyətə bu barədə məlumat verilməsi məqsədilə kütləvi informasiya vasitələri ilə əməkdaşlıq etmək;
+4.1.22. Penitensiar xidmətə həvalə edilmiş vəzifələrin yerinə yetirilməsi və ictimaiyyətə bu barədə məlumat verilməsi məqsədilə media subyektləri ilə əməkdaşlıq etmək; [^2]
 4.1.23. qanunvericiliklə müəyyən edilmiş qaydada penitensiar sahənin fəaliyyətini işıqlandırmaq məqsədilə mətbu orqanı təsis etmək;
 4.1.24. müəyyən edilmiş qaydada işçiləri ezamiyyətə göndərmək;
 4.1.25. verilmiş səlahiyyət daxilində kadr işini həyata keçirmək;
@@ -169,6 +169,8 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında
 5.12. Penitensiar xidmətin baş idarəsinin struktur qurumlarının funksiyaları, onların rəhbərlərinin və işçilərinin hüquq və vəzifələri Penitensiar xidmətin rəisi tərəfindən təsdiq edilən vəzifə təlimatları ilə müəyyən edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il)
+2. 13 oktyabr 2023-cü il tarixli 11-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310130011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 oktyabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 oktyabr 2020-ci il tarixli 13-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında Əsasnamə”nin 3.1.9-cu yarımbəndində “və xəstəliyə görə” sözləri “, xəstəliyə görə, habelə zərərçəkmiş şəxslə barışmaqla, cinayət nəticəsində vurulmuş ziyanı və ya əldə edilmiş gəliri tamamilə ödəməklə bağlı” sözləri ilə əvəz edilmişdir.
+[^2]: 13 oktyabr 2023-cü il tarixli 11-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310130011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 oktyabr 2023-cü il) ilə “Azərbaycan Respublikası Ədliyyə Nazirliyinin Penitensiar xidməti haqqında Əsasnamə”nin 4.1.22-ci yarımbəndində “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
