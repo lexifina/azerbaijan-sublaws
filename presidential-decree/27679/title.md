@@ -67,7 +67,7 @@ Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi
 4.4. Mərkəzin vəsaitindən istifadə haqqında məlumat hər maliyyə ilinin sonunda kütləvi informasiya vasitələrində dərc edilir.
 5. Mərkəzin idarə edilməsi
 5.1. Mərkəzin fəaliyyətinin istiqamətləndirilməsini, onun fəaliyyətinə ümumi nəzarəti Mərkəzin Himayəçilik Şurası (bundan sonra - Şura) həyata keçirir.
-5.2. Şura sədr (eyni səlahiyyətli həmsədr), sədr müavini və digər Şura üzvlərindən ibarət olmaqla, on bir nəfərlik tərkibdə təşkil edilir.
+5.2. Şura sədr (eyni səlahiyyətli həmsədr), sədr müavini və digər Şura üzvlərindən ibarət olmaqla, on iki nəfərlik tərkibdə təşkil edilir. [^2]
 5.3. Mərkəzin icraçı direktoru vəzifəsinə görə Şura sədrinin müavinidir. Şuranın digər üzvləri Azərbaycan Respublikasının Prezidenti tərəfindən təyin olunur.
 5.4. Şuranın sədri və eyni səlahiyyətli həmsədri Şuranın iclasında Şuranın üzvləri sırasından seçilir.
 5.5. Şuranın sədr müavini istisna olmaqla, Şura üzvlərinin səlahiyyət müddəti 4 ildir.
@@ -132,6 +132,8 @@ Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi
 7.2. Mərkəz ləğv edildikdə onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 374)
+2. 17 oktyabr 2023-cü il tarixli 2330 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2023-cü il, “Xalq” qəzeti, 18 oktyabr 2023-cü il, № 227)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi”nin 2.2.6-cı yarımbəndinə “Qanununa” sözündən sonra “, Şuşa şəhərinin ərazisində həmçinin “Azərbaycanın mədəniyyət paytaxtı - Şuşa şəhəri haqqında” Azərbaycan Respublikasının Qanununa” sözləri əlavə edilmişdir.
+[^2]: 17 oktyabr 2023-cü il tarixli 2330 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi”nin 5.2-ci bəndində “bir” sözü “iki” sözü ilə əvəz edilmişdir.
