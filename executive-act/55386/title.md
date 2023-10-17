@@ -1,0 +1,20 @@
+AZƏRBAYCAN RESPUBLİKASININ
+RƏQƏMSAL İNKİŞAF VƏ NƏQLİYYAT NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3-27/3-7-12/2023
+Bakı şəhəri | “4” oktyabr 2023-cü il
+“Azərbaycan Respublikasında filialı və ya nümayəndəliyi olmayan xarici kosmik operatorun (onun səlahiyyətləndirdiyi xarici hüquqi şəxsin) istismar etdiyi xarici kosmik obyektdən Azərbaycan Respublikasında birbaşa yer stansiyası vasitəsilə qəbulu milli kosmik operator tərəfindən həyata keçirilən ilkin informasiyaların göstəriciləri”nin təsdiq edilməsi haqqında
+“Kosmik fəaliyyət haqqında” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 927-VIQ nömrəli Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 4 avqust tarixli 2291 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi haqqında Əsasnamə”nin 5.11-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyası
+qərara alır:
+1. “Azərbaycan Respublikasında filialı və ya nümayəndəliyi olmayan xarici kosmik operatorun (onun səlahiyyətləndirdiyi xarici hüquqi şəxsin) istismar etdiyi xarici kosmik obyektdən Azərbaycan Respublikasında birbaşa yer stansiyası vasitəsilə qəbulu milli kosmik operator tərəfindən həyata keçirilən ilkin informasiyaların göstəriciləri” təsdiq edilsin (əlavə olunur).
+2. Hüquq şöbəsinə tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 (üç) gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
+Kollegiyanın sədri, rəqəmsal inkişaf və nəqliyyat naziri | Rəşad Nəbiyev
+ | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2023-cü il 4 oktyabr tarixli 3-27/3-7-12/2023 nömrəli Qərarı ilə təsdiq edilmişdir.
+Azərbaycan Respublikasında filialı və ya nümayəndəliyi olmayan xarici kosmik operatorun (onun səlahiyyətləndirdiyi xarici hüquqi şəxsin) istismar etdiyi xarici kosmik obyektdən Azərbaycan Respublikasında birbaşa yer stansiyası vasitəsilə qəbulu milli kosmik operator tərəfindən həyata keçirilən ilkin informasiyaların göstəriciləri
+1. “Azərbaycan Respublikasında filialı və ya nümayəndəliyi olmayan xarici kosmik operatorun (onun səlahiyyətləndirdiyi xarici hüquqi şəxsin) istismar etdiyi xarici kosmik obyektdən Azərbaycan Respublikasında birbaşa yer stansiyası vasitəsilə qəbulu milli kosmik operator tərəfindən həyata keçirilən ilkin informasiyaların göstəriciləri” “Kosmik fəaliyyət haqqında” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 927-VIQ nömrəli Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 4 avqust tarixli 2291 nömrəli Fərmanının 3.1-ci bəndinə əsasən hazırlanmışdır.
+2. Azərbaycan Respublikasında filialı və ya nümayəndəliyi olmayan xarici kosmik operatorun (onun səlahiyyətləndirdiyi xarici hüquqi şəxsin) istismar etdiyi xarici kosmik obyektdən Azərbaycan Respublikasında birbaşa yer stansiyası vasitəsilə aşağıda göstərilən ayırdetmə göstəriciləri ilə mülki təyinatlı ilkin informasiyaların qəbulu milli kosmik operator (“Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” qismində Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi) tərəfindən həyata keçirilir:
+2.1. sintez olunmuş aperturalı (SAR) radar müşahidə cihazı olan kosmik obyektdən 0,5 metr və daha yüksək ayırdetməli ilkin informasiya;
+2.2. digər növ radar müşahidə cihazı olan kosmik obyektdən 0,5 metr və daha yüksək ayırdetməli ilkin informasiya;
+2.3. optik müşahidə cihazı olan kosmik obyektdən multispektral (MS) 2,0 metr və daha yüksək ayırdetməli ilkin informasiya;
+2.4. optik müşahidə cihazı olan kosmik obyektdən panxromatik (PAN) spektrdə 0,5 metr və daha yüksək ayırdetməli ilkin informasiya;
+2.5. müşahidə cihazı olan kosmik obyektdən spektrin digər növlərində 0,5 metr və daha yüksək ayırdetməli ilkin informasiya.
