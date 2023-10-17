@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Şəhərdaxili hərəkət (mobillik) planının hazırlanması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2018-ci il 27 dekabr tarixli 852 nömrəli Sərəncamı ilə təsdiq edilmiş “Azərbaycan Respublikasında yol hərəkətinin təhlükəsizliyinə dair 2019-2023-cü illər üçün Dövlət Proqramı”nın həyata keçirilməsi üzrə Tədbirlər Planı”nın 7.4.6.1-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -15,7 +16,7 @@ QAYDASI
 1.2. Bu Qayda şəhərdaxili hərəkət (mobillik) planının hazırlanması üçün əsas prinsipləri, istiqamətləri, mobillik planının tərkibini və məzmununu, onun hazırlanması üçün zəruri olan minimum tələbləri və əsasları müəyyən edir.
 1.3. Şəhərdaxili hərəkət (mobillik) planı (bundan sonra – mobillik planı) - əhalinin və ərazinin perspektiv inkişafı nəzərə alınmaqla yol hərəkətinin bütün iştirakçılarının təhlükəsiz hərəkətinin təmin edilməsi, ümumi istifadədə olan nəqliyyat xidmətlərinin keyfiyyətinin, dayanıqlılığının və əlçatanlığının artırılması, habelə nəqliyyat vasitələrindən (o cümlədən, velosiped nəqliyyatından), nəqliyyat və piyada infrastrukturundan istifadənin müasir tələblərə cavab verən səviyyədə təmin edilməsi üçün hazırlanmış plandır.
 1.4. Mobillik planı hər bir şəhərin qüvvədə olan Baş planı əsasında hazırlanır. Mobillik planının qüvvədəolma müddəti Baş planın qüvvədəolma müddəti ilə müəyyən edilir. Baş plan olmadığı halda və ya Baş planın qüvvədəolma müddəti bitdikdə, şəhərlərin bütün ərazisi üçün mobillik planının hazırlanmasına yol verilir.
-1.5. Mobillik planı yerli icra hakimiyyəti orqanlarının, bələdiyyələrin və Bakı şəhərinin inzibati ərazisində Bakı Nəqliyyat Agentliyinin sifarişi ilə hazırlanır və Azərbaycan Respublikasının Kabineti tərəfindən təsdiq edilir. Hər bir şəhər üçün yalnız bir mobillik planı olmalıdır.
+1.5. Mobillik planı yerli icra hakimiyyəti orqanlarının, bələdiyyələrin və Bakı şəhərinin inzibati ərazisində Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyindəki Azərbaycan Yerüstü Nəqliyyat Agentliyinin sifarişi ilə hazırlanır və Azərbaycan Respublikasının Kabineti tərəfindən təsdiq edilir. Hər bir şəhər üçün yalnız bir mobillik planı olmalıdır.[^1]
 1.6. Mobillik planı sifarişçi ilə layihələndirmə fəaliyyəti ilə məşğul olan hüquqi və ya fiziki şəxslər (layihəçi) arasında bağlanılmış müqavilə əsasında qarşılıqlı razılaşdırılmış müddətdə hazırlanır.
 1.7. Sifarişçi ilə layihəçi arasındakı müqavilə “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa və mülki qanunvericiliyə uyğun bağlanılır.
 1.8. Layihəçi sifarişçi ilə bağladığı müqaviləyə və sifarişçinin layihə tapşırığına uyğun fəaliyyət göstərir. Layihəçi müqavilə şərtlərinə riayət edilməsinə, layihə keyfiyyətinə, əsaslandırılmasına və razılaşdırılmasına, həmçinin layihənin şəhərsalma və tikintiyə dair normativ sənədlərin tələblərinə uyğun hazırlanmasını təmin edir və buna görə cavabdehlik daşıyır.
@@ -97,3 +98,8 @@ QAYDASI
 6.1.6. Bakı Şəhər İcra Hakimiyyəti (Bakı şəhərinin inzibati ərazisi daxilində);
 6.1.7. “Bakı Metropoliteni” Qapalı Səhmdar Cəmiyyəti (Bakı şəhərinin inzibati ərazisi daxilində);
 6.1.8. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti (aidiyyəti üzrə).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 oktyabr 2023-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2023-cü il, “Xalq” qəzeti, 18 oktyabr 2023-cü il, № 227, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1448)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 oktyabr 2023-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhərdaxili hərəkət (mobillik) planının hazırlanması Qaydası”nın 1.5-ci bəndinin birinci cümləsində “Bakı Nəqliyyat Agentliyinin” sözləri “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyindəki Azərbaycan Yerüstü Nəqliyyat Agentliyinin” sözləri ilə əvəz edilmişdir.
