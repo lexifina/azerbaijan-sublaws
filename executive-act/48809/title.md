@@ -264,7 +264,6 @@ Sətrin nömrəsi | Əşyaların adı | Sayı | Buraxılış ili: Son 5 ildən �
 25. | Böyüklər üçün velosiped
 26.
 27.
-NÜMUNƏ
 Əlavə 2
 RƏSMİ STATİSTİKA MÜŞAHİDƏSİ ÜZRƏ MÜAYİNƏ FORMASI
 Azərbaycan Respublikası
@@ -278,7 +277,6 @@ EV TƏSƏRRÜFATININ GÜNDƏLİK XƏRCLƏRİNİN UÇOTU
 / Hörmətli respondent! Azərbaycan Respublikasının Dövlət Statistika Komitəsi ev təsərrüfatları büdcələrinin tədqiqatının sosial və iqtisadi əhəmiyyətini, ölkə əhalisinin həyat səviyyəsində baş verən dəyişikliklərin təhlilində, makroiqtisadi göstəricilərin, o cümlədən istehlak qiymətləri indeksinin hesablanmasında xüsusi rolunu nəzərə alaraq təsadüfi qaydada seçilmiş ev təsərrüfatlarında statistik müayinə aparır. “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik müayinə forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir. Əməkdaşlığınıza görə əvvəlcədən Sizə öz təşəkkürümüzü bildiririk.
 Müayinə formasının kodu
 03103404
-Müayinə forması seçmə müşahidəyə cəlb olunan ev təsərrüfatının başçısı və ya təsərrüfatın mülki-hüquq və fəaliyyət qabiliyyəti olan digər üzvü tərəfindən xüsusi qrafik üzrə hər rübün 2 ardıcıl həftəsi ərzində doldurulur. Növbəti 3 gün ərzində yerli statistika orqanının işçisi doldurulmuş formanı ev təsərrüfatından götürür və 7 gün ərzində elektron formada www.stat.gov.az internet səhifəsində real vaxt rejimində təqdim edir.
 İnzibati ərazi vahidinin adı ____________________________________________________________________
 İnzibati ərazi dairəsinin adı ____________________________________________________________________
 Yaşayış məntəqəsinin adı _____________________________________________________________________
@@ -294,9 +292,9 @@ bitmə tarixi "_______"____________________
 (yerli statistika orqanının işçisi tərəfindən doldurulur)
 Yuxarıda göstərilən tarix üzrə (14 gün ərzində) hər gün üçün xərcləriniz və istehlak etdiyiniz məhsullar barədə məlumatları bu müayinə formasında qeyd etməyiniz xahiş olunur. Qeydlərə başlamazdan əvvəl göstərişi diqqətlə oxuyun.
 I BÖLMƏ. EV TƏSƏRRÜFATI ÜZVLƏRİNİN SAYI
-Həftənin günləri | Həmin gün evdə olan şəxslərin sayı |  | “1. EV TƏSƏRRÜFATI ÜZVLƏRİNİN SAYI” cədvəlində həmin gün evdə olanların faktiki sayını yazmaq lazımdır. / NÜMUNƏ Məsələn: Ev təsərrüfatı 5 nəfər üzvdən ibarətdir - ər, arvad və 3 uşaq. Həftənin bazar ertəsi rayonda yaşayan qohumunuz Sizə qonaq gələrək bir gün ərzində evinizdə qalmış və sizinlə bərabər qidalanmışdır. Şənbə günü isə ata oğlu ilə birlikdə digər rayona, valideynlərinə baş çəkməyə gedib və onlar bazar günü günorta öz evlərinə qayıdıblar. Belə olan halda cədvəli nümunədəki kimi doldurmaq lazımdır.
+Həftənin günləri | Həmin gün evdə olan şəxslərin sayı |  | “1. EV TƏSƏRRÜFATI ÜZVLƏRİNİN SAYI” cədvəlində həmin gün evdə olanların faktiki sayını yazmaq lazımdır. Məsələn: Ev təsərrüfatı 5 nəfər üzvdən ibarətdir - ər, arvad və 3 uşaq. Həftənin bazar ertəsi rayonda yaşayan qohumunuz Sizə qonaq gələrək bir gün ərzində evinizdə qalmış və sizinlə bərabər qidalanmışdır. Şənbə günü isə ata oğlu ilə birlikdə digər rayona, valideynlərinə baş çəkməyə gedib və onlar bazar günü günorta öz evlərinə qayıdıblar. Belə olan halda cədvəli nümunədəki kimi doldurmaq lazımdır.
 1 | 6
-/ NÜMUNƏ 2 | 5
+2 | 5
 3 | 5
 4 | 5
 5 | 5
@@ -334,7 +332,7 @@ A | 1 | 2 | 3 | 4 | 5 | 6 | 7
 2 | - ² - |  | Kartof | 3 | kq q l ə | 1.80 | 1 2 3
 3 | - ² - |  | Qoyun əti | 1 | kq q l ə | 10.00 | 1 2 3
 4 | - ² - |  | Hisə verilmiş kolbasa | 1 | kq q l ə | 5.60 | 1 2 3
-/ NÜMUNƏ 5 | - ² - |  | Kəndli pendiri | 1 | kq q l ə | 6.00 | 1 2 3
+5 | - ² - |  | Kəndli pendiri | 1 | kq q l ə | 6.00 | 1 2 3
 6 | - ² - |  | Kərə yağı | 0.5 | kq q l ə | 7.00 | 1 2 3
 7 | - ² - |  | Günəbaxan yağı | 1 | kq q l ə | 5.00 | 1 2 3
 8 | - ² - |  | Yumurta | 10 | kq q l ə | 2.00 | 1 2 3
@@ -460,7 +458,7 @@ A | 1 | 2 | 3 | 4 | 5 | 6 | 7
 12 | 07.01 |  | Çöl quşu | 1 2 3 | 0.9 | kq q l ə | 6.00
 13 | - ² - |  | Ovlanmış balıq | 1 2 3 | 1.0 | kq q l ə | 7.50
 14 | - ² - |  | Yumurta | 1 2 3 | 10 | kq q l ə | 2.50
-15 | - ² - | / NÜMUNƏ | Alma | 1 2 3 | 0.5 | kq q l ə | 0.60
+15 | - ² - |  | Alma | 1 2 3 | 0.5 | kq q l ə | 0.60
 16 | - ² - |  | Armud | 1 2 3 | 1 | kq q l ə | 3.00
 17 | - ² - |  | Banan | 1 2 3 | 1 | kq q l ə | 2.00
 18 | - ² - |  | Üzüm | 1 2 3 | 1 | kq q l ə | 2.00
@@ -543,8 +541,6 @@ A | 1 | 2 | 3 | 4 | 5 | 6 | 7
 62 |  |  |  | 1 2 3 |  | kq q l ə
 63 |  |  |  | 1 2 3 |  | kq q l ə
 64 |  |  |  | 1 2 3 |  | kq q l ə
-NÜMUNƏ
-Bu bölmədə ev təsərrüfatı üzvlərinin ictimai iaşə obyektlərinin (restoran, yeməkxana, kafe və s.) göstərdiyi xidmətlərə görə çəkdikləri xərcləri yazın. Məsələn: · Yanvarın 10-da Siz 9 nəfərin iştirakı ilə restoranda ad gününüzü keçirmisiniz və buna görə 300 manat ödəmisiniz. Bu halda 2-ci sütunda “1” kodunu dairəyə alın və 3-cü sütunda “300” qeyd edin. · Yanvarın 12-də iş yerindəki yeməkxanada nahar üçün 7 manat ödəmisiniz. Bu halda 2-ci sütunda “2” kodunu dairəyə alın və 3-cü sütunda “7” qeyd edin. · Yanvarın 13-də oğlunuz kafedə çay və qoğal üçün 2 manat ödəmişdir. Bu halda 2-ci sütunda “2” kodunu dairəyə alın və 3-cü sütunda “2” qeyd edin. · Yanvarın 15-də internet, telefon vasitəsi ilə kafedən qida sifariş etmisiniz və bu xidmət üçün 6 manat ödəmisiniz. Bu halda 2-ci sütunda “2” kodunu dairəyə alın və 3-cü sütunda “6” qeyd edin. / Sətrin nömrəsi Tarix Xidmət harada göstərilmişdir ? (dairəyə alın) Restoran .................1 Yeməkxana, kafe və s. ....2 Xidmət üçün ödənilmiş məbləğ, manat / A 1 2 3 / 1 10.01.2022 1 2 300.0 / 2 12.01.2022 1 2 7.0 / 3 13.01.2022 1 2 2.0 / 4 15.01.2022 1 2 6.0
 IV BÖLMƏ. İCTİMAİ İAŞƏ OBYEKTLƏRİNDƏ GÖSTƏRİLMİŞ XİDMƏTLƏRƏ ÇƏKİLƏN XƏRCLƏR
 Sətrin nömrəsi | Tarix | Xidmət harada göstərilmişdir ? (dairəyə alın) Restoran .................1 Yeməkxana, kafe və s. ....2 | Xidmət üçün ödənilmiş məbləğ, manat
 A | 1 | 2 | 3
@@ -1014,6 +1010,8 @@ Dövlət sosial müavinətləri
 9. | Müddətli həqiqi hərbi xidmət hərbi qulluqçularının uşaqlarına müavinət
 10. | 1 yaşınadək uşağı olan aztəminatlı ailələrə müavinət
 11. | Övladlığa götürülən uşağa, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa görə müavinət
+11-1. | Himayədar ailəyə verilmiş uşağın, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə müavinət
+11-2. | Himayədar ailəyə verilmiş uşaqlara mövsümi geyim alınması üçün birdəfəlik müavinət[^7]
 12. | Yaşa görə müavinət
 13. | Digər müavinətlər
 Digər gəlirlər
@@ -1035,7 +1033,7 @@ A | 1 | 2 | 3
 8. | Daşınmaz əmlakın satışından gəlirlər (ev, mənzil, bağ evi, qaraj, torpaq sahəsi və s.)
 9. | Şəxsi və ev əşyalarının icarəyə verilməsindən gəlirlər (məişət texnikası, paltar, zərgərlik məmulatları, nəqliyyat vasitələri və s.)
 14.4 Qənaətlər və ondan istifadə (15 VƏ YUXARI YAŞLI ŞƏXSLƏR ÜÇÜN)
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | ______
 14.4.1. Ev təsərrüfatı üzvü cari rüb ərzində pul formasında qənaət etmişdirmi?1) Bəli ..... 1 Xeyr..... 2 Keçid è14.4.3.
 14.4.2. Ev təsərrüfatı üzvü cari rüb ərzində hansı məbləğdə qənaət etmişdir? (məbləği manatla göstərin)
@@ -1047,7 +1045,7 @@ ______ | ______ | ______ | ______ | ______ | ______
 Qane etmir............................................................................................................................................................ 1
 Qismən qane edir.............................................................................................................................................. 2
 Tam qane edir..................................................................................................................................................... 3
-14.6. Sizcə qiymətlərin bugünkü səviyyəsində əsas ehtiyacları qarşılamaq (qida, qeyri-qida, xidmət) üçün ev təsərrüfatınıza ayda nə qədər pul vəsaiti lazımdır?[^7]
+14.6. Sizcə qiymətlərin bugünkü səviyyəsində əsas ehtiyacları qarşılamaq (qida, qeyri-qida, xidmət) üçün ev təsərrüfatınıza ayda nə qədər pul vəsaiti lazımdır?[^8]
 _________________ manat
 14.7. Sizcə yalnız qida məhsullarının satın alınması üçün ev təsərrüfatınıza ayda nə qədər pul vəsaiti lazımdır?
 _________________ manat
@@ -1064,17 +1062,17 @@ Müəyyən qədər yükdür............................... 2
 Heç bir yük deyil.......................................... 3
 Bilmirəm....................................................... 9
 XV BÖLMƏ. Cari məşğulluq (15 VƏ YUXARI YAŞLI ŞƏXSLƏR ÜÇÜN)
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | ______
 15.1. Son 7 gün ərzində heç olmasa bir saat pul və ya natura ilə haqqı ödənilən işlə və ya qazanc (gəlir) gətirən hər hansı bir fəaliyyətlə məşğul olmusunuzmu? Bəli ….….1 èKeçid 15.4 Xeyr ….…2 èKeçid 15.2
 15.2. Son 7 gün ərzində işləməməyiniz iş yerinizin olmaması ilə bağlı deyil, müxtəlif səbəblər ilə əlaqədar müvəqqətimi olmuşdur? Bəli ….….1 èKeçid 15.3 Xeyr .……2 èKeçid 15.5
 15.3. İş yerinizdə olmamağınızın əsas səbəbi? 1 əmək qabiliyyətinin müvəqqəti itirilməsi 2 məzuniyyət 3 əlavə təhsil 4 tətil 5 istehsalatın dayanması 6 karantin rejiminin tətbiq olunması (pandemiya və s. ilə əlaqədar) 7 hamiləliyə və doğuşa görə məzuniyyət 8 uşaqlara (1.5 yaşadək, 1.5-3 yaşadək) qulluq üçün sosial məzuniyyət 9 digər
-15.4. Məşğulluq statusunuz? 1 muzdla işləyən (əmək müqaviləsi, yaxud / èKeçid - bölmə 16 şifahi razılaşma əsasında) 2 sahibkar (işəgötürən) 3 fərdi əmək fəaliyyəti ilə məşğul olan 4 ailə kəndli təsərrüfatında və ya ailə biznesində haqqı ödənilmədən çalışan 5 istehsal kooperativinin üzvü
+15.4. Məşğulluq statusunuz? 1 muzdla işləyən (əmək müqaviləsi, yaxud / / èKeçid - bölmə 16 şifahi razılaşma əsasında) 2 sahibkar (işəgötürən) 3 fərdi əmək fəaliyyəti ilə məşğul olan 4 ailə kəndli təsərrüfatında və ya ailə biznesində haqqı ödənilmədən çalışan 5 istehsal kooperativinin üzvü
 15.5. Son 4 həftə ərzində Siz haqqı ödənilən və ya gəlir gətirən iş axtarmısınızmı, yaxud şəxsi biznesinizi təşkil etməyə çalışmısınızmı? Bəli ….…………….1 Xeyr …………….…2
 15.6. Əgər Sizə münasib iş təklif olunarsa, yaxın iki həftə ərzində işə başlamağa hazırsınızmı? Bəli ….….1 èKeçid - bölmə 16 Xeyr ….…2 èKeçid - 15.7
 15.7. İş axtarmamağınızın (işə başlamağa hazır olmamağınızın) əsas səbəbi nədir? 1 mövsümün başlanmasını gözləyirəm 2 harada və necə iş axtarmağı bilmirəm 3 səhhətimlə əlaqədar 4 əyani təhsil alıram 5 iş tapmışam (öz şəxsi biznesimi təşkil etmişəm) və yaxın iki həftə ərzində işə başlayacağam 6 iş tapmışam, cavab gözləyirəm 7 pensiyaya çıxmışam, ehtiyatdayam 8 ev işlərini yerinə yetirirəm, uşaqlara və ailənin digər üzvlərinə qulluq edirəm 9 işləməyə ehtiyacım və ya istəyim yoxdur 10 digər
 XVI BÖLMƏ. Fərdi gəlirlər, manat (15 VƏ YUXARI YAŞLI ŞƏXSLƏR ÜÇÜN)
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | ______
 1. Əsas işdə muzdlu işlə əlaqədar gəlirlər (əməkhaqqı) | I ay
 II ay
@@ -1117,7 +1115,7 @@ III ay
 II ay
 III ay
 XVI BÖLMƏ. Fərdi gəlirlər, manat (15 VƏ YUXARI YAŞLI ŞƏXSLƏR ÜÇÜN) ...davamı
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | _____
 14. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdü | I ay
 II ay
@@ -1193,7 +1191,7 @@ Təsərrüfat üzvlərinizin bütün növ gəlirlərinin (əməkhaqları, pensiy
 Təsərrüfat üzvlərinizin məcmu aylıq xərclərinin hər birini 9-cu səhifədə aylar üzrə ayrıca qeyd edin. 9-cu səhifədə kommunal və digər xərclərin təxmini siyahısı verilmişdir. Əgər fərqli xərcləriniz olmuşdursa, onları boş sətirlərdə qeyd edin.
 Məlumat üçün qeyri-qida məhsulları və xidmətlərin təxmini siyahısı aşağıda verilir:
 - yataq mebeli, mətbəx mebeli, çarpayı, parçalar, dəri məmulatı, papaq, divar kağızı, yastıq, ədyal, yorğan, döşək, yataq ağı dəsti, saatlar, əl çantası, çamadan, uşaq arabası, çətir, xörək dəsti, xalça, ev üçün toxuculuq məmulatları, məişət cihazları, kiçik elektrik cihazları, minik avtomobilləri, velosipedlər, minik avtomobilləri üçün ehtiyat hissələri, yanacaq məhsulları, telefon aparatları, foto - kino avadanlıqları və optik cihazlar, kişi və qadınlar üçün gödəkçə, palto, kostyum, idman dəsti, ayaqqabı, yarımçəkmə, şalvar, сins şalvar, sviter, pullover, uzunqol köynək, qısaqol köynək, mayka, futbolka, dublyonka, xalat, fərdi kompüter, noutbuk, planşet tipli kompüter, elektrik feni, üzqırxan dəzgah;
-- ayaqqabı təmiri, tibbi xidmətlər, stomatoloji xidmətlər, tibbi laboratoriya xidmətləri, avtomobillərin təmiri, nəqliyyat vasitələri ilə bağlı digər xidmətlər, dəmir yolu nəqliyyatı ilə sərnişin daşınması xidmətləri, avtomobil nəqliyyatı ilə sərnişin daşınması xidmətləri, hava nəqliyyatı ilə sərnişin daşınması xidmətləri, poçt xidmətləri, telefon rabitəsi xidmətləri, istirahət və idman tədbirlərinin təşkili üzrə xidmətlər, mədəni tədbirlərin təşkili üzrə xidmətlər, ödənişli ali təhsil haqqı, restoran və kafelər tərəfindən yeməklə təmin edilmə xidmətləri, mehmanxana xidmətləri, nəqliyyat vasitələrinin sığortası haqqı, terapevt xidməti, göz həkimi xidməti, kardioloq xidməti, dişin çəkilməsi xidməti, dişin müalicəsi xidməti, diş protezinin hazırlanması xidməti, ultrasəs müayinəsi xidməti, qanın ümumi analizi xidməti, kompüter tomoqrafiyası xidməti, maqnit rezonans tomoqrafiyası, fizioterapevt xidməti, mühərrik yağının dəyişdirilməsi xidməti, avtomobilin texniki baxış xidməti və s.[^8]
+- ayaqqabı təmiri, tibbi xidmətlər, stomatoloji xidmətlər, tibbi laboratoriya xidmətləri, avtomobillərin təmiri, nəqliyyat vasitələri ilə bağlı digər xidmətlər, dəmir yolu nəqliyyatı ilə sərnişin daşınması xidmətləri, avtomobil nəqliyyatı ilə sərnişin daşınması xidmətləri, hava nəqliyyatı ilə sərnişin daşınması xidmətləri, poçt xidmətləri, telefon rabitəsi xidmətləri, istirahət və idman tədbirlərinin təşkili üzrə xidmətlər, mədəni tədbirlərin təşkili üzrə xidmətlər, ödənişli ali təhsil haqqı, restoran və kafelər tərəfindən yeməklə təmin edilmə xidmətləri, mehmanxana xidmətləri, nəqliyyat vasitələrinin sığortası haqqı, terapevt xidməti, göz həkimi xidməti, kardioloq xidməti, dişin çəkilməsi xidməti, dişin müalicəsi xidməti, diş protezinin hazırlanması xidməti, ultrasəs müayinəsi xidməti, qanın ümumi analizi xidməti, kompüter tomoqrafiyası xidməti, maqnit rezonans tomoqrafiyası, fizioterapevt xidməti, mühərrik yağının dəyişdirilməsi xidməti, avtomobilin texniki baxış xidməti və s.[^9]
 Satın alınmış qeyri-qida məhsullarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – I RÜB
 Sətrin nömrəsi | Tarix (gün və ayı göstərin) | Qeyri-qida məhsulları və xidmətlərin adı (ətraflı yazın) | Alınmış malların həcmi (miqdarı) və xidmət-lərin sayı | Ölçü vahidi kq - kiloqram q - qram l - litr ə - ədəd (dairəyə alın) | Ödənil-miş vəsait (manat, qəpik) | Geyim və ayaqqabı alındığı halda qeyd etməli: | Hansı məqsəd üçün alınmışdır? öz ev təsərrüfatı üçün -1 başqa ev təsərrüfatı üçün - 2 ev heyvanları üçün (it, pişik və s.) - 3 (dairəyə alın)
 həmin şəxsin cinsi kişi -1 qadın -2 | həmin şəxsin yaşı 0-2 …..1 3-13 …2 14 + ….3
@@ -1310,8 +1308,6 @@ A | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 23 |  |  |  | kq q l ə |  | 1 2 | 1 2 3 | 1 2 3
 24 |  |  |  | kq q l ə |  | 1 2 | 1 2 3 | 1 2 3
 25 |  |  |  | kq q l ə |  | 1 2 | 1 2 3 | 1 2 3
-NÜMUNƏ
-Bu bölmədə ev təsərrüfatı üzvlərinin ictimai iaşə obyektlərinin (restoran, yeməkxana, kafe və s.) göstərdiyi xidmətlərə görə çəkdikləri xərcləri yazın. Məsələn: yanvarın 10-da siz 9 nəfərin iştirakı ilə restoranda ad gününüzü keçirmisiniz və buna görə 300 manat ödəmisiniz. bu halda 2-ci sütunda “1” kodunu dairəyə alın və 3-cü sütunda “300” qeyd edin. yanvarın 12-də iş yerindəki yeməkxanada nahar üçün 7 manat ödəmisiniz. bu halda 2-ci sütunda “2” kodunu dairəyə alın və 3-cü sütunda “7” qeyd edin. yanvarın 13-də oğlunuz kafedə çay və qoğal üçün 2 manat ödəmişdir. bu halda 2-ci sütunda “2” kodunu dairəyə alın və 3-cü sütunda “2” qeyd edin. yanvarın 15-də internet, telefon vasitəsi ilə kafedən qida sifariş etmisiniz və bu xidmət üçün 6 manat ödəmisiniz. bu halda 2-ci sütunda “2” kodunu dairəyə alın və 3-cü sütunda “6” qeyd edin. / Sətrin nömrəsi Tarix Xidmət harada göstərilmişdir ? (dairəyə alın) Restoran .................1 Yeməkxana, kafe və s. ....2 Xidmət üçün ödənilmiş məbləğ, manat / A 1 2 3 / 1 10.01.2022 1 2 300.0 / 2 12.01.2022 1 2 7.0 / 3 13.01.2022 1 2 2.0 / 4 15.01.2022 1 2 6.0
 İCTİMAİ İAŞƏ OBYEKTLƏRİ TƏRƏFİNDƏN GÖSTƏRİLMİŞ XİDMƏTLƏRƏ ÇƏKİLƏN XƏRCLƏR
 İCTİMAİ İAŞƏ OBYEKTLƏRİ TƏRƏFİNDƏN GÖSTƏRİLMİŞ XİDMƏTLƏRƏ ÇƏKİLƏN XƏRCLƏR – I RÜB
 Sətrin nömrəsi | Tarix | Xidmət harada göstərilmişdir ? (dairəyə alın) Restoran .................1 Yeməkxana, kafe və s. ....2 | Xidmət üçün ödənilmiş məbləğ, manat
@@ -1404,7 +1400,7 @@ Mobil telefon
 Məktəbəqədər təhsil müəssisəsinə ödənişlər
 Digər (göstərin)
 Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat– I RÜB
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | ______
 1. Əsas işdə muzdlu işlə əlaqədar gəlirlər (əməkhaqqı) | I ay
 II ay
@@ -1447,7 +1443,7 @@ III ay
 II ay
 III ay
 ... davamı
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | _____
 14. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdü | I ay
 II ay
@@ -1470,7 +1466,7 @@ III ay
 20. Əfqanıstanda sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olan, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilən hərbi qulluqçuların ailələri üçün AR Prezidentinin təqaüdü | I ay
 II ay
 III ay
-21. Ümumi səbəblərdən orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə (gözdən əlilliyi olan şəxslər istisna olmaqla) AR Prezidentinin təqaüdü[^9] | I ay
+21. Ümumi səbəblərdən orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə (gözdən əlilliyi olan şəxslər istisna olmaqla) AR Prezidentinin təqaüdü[^10] | I ay
 II ay
 III ay
 22. Azərbaycan Respublikası Prezidentinin fərdi təqaüdü | I ay
@@ -1490,7 +1486,7 @@ III ay
 II ay
 III ay
 Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat- II RÜB
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | ______
 1. Əsas işdə muzdlu işlə əlaqədar gəlirlər (əməkhaqqı) | I ay
 II ay
@@ -1533,7 +1529,7 @@ III ay
 II ay
 III ay
 ... davamı
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | _____
 14. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdü | I ay
 II ay
@@ -1576,7 +1572,7 @@ III ay
 II ay
 III ay
 Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat– III RÜB
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | ______
 1. Əsas işdə muzdlu işlə əlaqədar gəlirlər (əməkhaqqı) | I ay
 II ay
@@ -1619,7 +1615,7 @@ III ay
 II ay
 III ay
 ... davamı
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | _____
 14. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdü | I ay
 II ay
@@ -1662,7 +1658,7 @@ III ay
 II ay
 III ay
 Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat– IV RÜB
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | ______
 1. Əsas işdə muzdlu işlə əlaqədar gəlirlər (əməkhaqqı) | I ay
 II ay
@@ -1705,7 +1701,7 @@ III ay
 II ay
 III ay
 ... davamı
-/ 1-büdcə №-li formanın I bölməsindən sətir nömrəsini yazın | Ev təsərrüfatı üzvünün adı
+ | Ev təsərrüfatı üzvünün adı
 ______ | ______ | ______ | ______ | ______ | _____
 14. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdü | I ay
 II ay
@@ -1768,7 +1764,7 @@ Ev təsərrüfatlarının tədqiqatı üzrə müayinə formalarının doldurulma
 2.6. ailə – nikah, qohumluq, övladlığa götürmə və qanunvericiliklə müəyyən olunmuş digər münasibətlərdən irəli gələn hüquq və vəzifələrə, qarşılıqlı mənəvi və maddi öhdəliklərə görə bağlılığı olan və birgə yaşayan şəxslər qrupudur;
 2.7. yaşayış yeri – təyinatından və növündən asılı olmayaraq daimi və ya müvəqqəti yaşayış üçün istifadə edilən sahədir;
 2.8. daimi yaşayan şəxs – yaşayış yerində 12 ay və daha çox müddətdə yaşayan və ya ən azı həmin müddətə yaşamaq niyyəti olduğunu bildirən şəxsdir;
-2.9. müvəqqəti qaib olan şəxs – yaşayış yerindən 12 ay və daha az müddətdə kənarda yaşayan şəxsdir. Müvəqqəti qaiblər kateqoriyasına ali, orta ixtisas, peşə, ümumi təhsil müəssisələrində, o cümlədən internat məktəblərində təhsil aldığı müddətdə kənarda yaşayan şəxslər, xarici ölkələrdə işləyən və işlədiyi yerdə müvəqqəti yaşayan şəxslər, müddətli həqiqi hərbi xidmətə çağırılan şəxslər, azadlıqdan məhrumetmə müəssisələrində cəza çəkən şəxslər, ahıllar, əlilliyi olan şəxslər və sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün internat evlərində və uşaq evlərində müvəqqəti yaşayan şəxslər daxildirlər; [^10]
+2.9. müvəqqəti qaib olan şəxs – yaşayış yerindən 12 ay və daha az müddətdə kənarda yaşayan şəxsdir. Müvəqqəti qaiblər kateqoriyasına ali, orta ixtisas, peşə, ümumi təhsil müəssisələrində, o cümlədən internat məktəblərində təhsil aldığı müddətdə kənarda yaşayan şəxslər, xarici ölkələrdə işləyən və işlədiyi yerdə müvəqqəti yaşayan şəxslər, müddətli həqiqi hərbi xidmətə çağırılan şəxslər, azadlıqdan məhrumetmə müəssisələrində cəza çəkən şəxslər, ahıllar, əlilliyi olan şəxslər və sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün internat evlərində və uşaq evlərində müvəqqəti yaşayan şəxslər daxildirlər; [^11]
 2.10. müvəqqəti yaşayan şəxs – yaşayış yerində 12 ay və daha az müddətdə daimi yaşadığı yerdən kənarda olan və faktiki yaşadığı yerdə müvəqqəti yaşayan şəxsdir;
 2.11. əlillik (sağlamlıq imkanlarının məhdudluğu) – müxtəlif maneələrlə qarşılaşdığı zaman şəxsin digər şəxslərlə bərabər səviyyədə cəmiyyət həyatında tam və səmərəli iştirakına mane olan sabit fiziki, psixi, əqli və ya hissiyyat pozuntularının olması.
 3. Tədqiqatda istifadə olunan müayinə formaları
@@ -2018,12 +2014,12 @@ Bu bölmədə daşınmaz əmlak vergisi, müxtəlif təşkilatlara üzvlüklə b
 13.10.3. Cədvəlin “Uşağın anadan olmasına görə birdəfəlik müavinət” 1-ci və “3 yaşınadək uşağa qulluğa görə müavinət” 2-ci sualını cavablandırarkən nəzərə alınmalıdır ki, bu müavinətlər yalnız işləyərək analıq məzuniyyətinə çıxmış qadınlar üçün təyin olunur. Bu səbəbdən qeydlər də yalnız bu kateqoriyaya aid qadınlar üzrə aparılmalıdır.
 13.10.4. 3-cü sualda beşdən çox uşağı olan qadınlara müavinətin məbləği manatla qeyd edilir.
 13.10.5. 4-cü sualda “Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqların qəyyumlarına (himayəçilərinə) müavinət”in məbləği manatla qeyd edilir.
-13.10.6. 5-ci sualda “Dəfn üçün müavinət”, 6-cı sualda “Əlilliyə görə müavinət”, 7-ci sualda “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət”, 8-ci sualda “Ailə başçısını itirməyə görə müavinət”, 9-cu sualda “Müddətli həqiqi hərbi xidmət hərbi qulluqçularının uşaqlarına müavinət”, 10-cu sualda “1 yaşınadək uşağı olan aztəminatlı ailələrə müavinət”, 11-ci sualda “Övladlığa götürülən uşağa, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa görə müavinət”, 12-ci sualda “Yaşa görə müavinət”in məbləği manatla qeyd edilir. Sadalanan müavinətlərdən fərqli müavinət növü olarsa onları “Digər müavinətlər” (dövlət qulluqçularına ömürlük müavinət, Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilmiş bəzi kateqoriya şəxslərə kommunal, nəqliyyat və digər xidmətlərə görə müavinət, övladlığa götürülən uşağa, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşağa görə müavinət və s.) kimi 13-cü sətirdə qeyd etmək lazımdır.
+13.10.6. 5-ci sualda “Dəfn üçün müavinət”, 6-cı sualda “Əlilliyə görə müavinət”, 7-ci sualda “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət”, 8-ci sualda “Ailə başçısını itirməyə görə müavinət”, 9-cu sualda “Müddətli həqiqi hərbi xidmət hərbi qulluqçularının uşaqlarına müavinət”, 10-cu sualda “1 yaşınadək uşağı olan aztəminatlı ailələrə müavinət”, 11-ci sualda “Övladlığa götürülən uşağa, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa görə müavinət”, 11-1-ci sualda “Himayədar ailəyə verilmiş uşağın, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə müavinət”, 11-2-ci sualda “Himayədar ailəyə verilmiş uşaqlara mövsümi geyim alınması üçün müavinət”, 12-ci sualda “Yaşa görə müavinət”in məbləği manatla qeyd edilir. Sadalanan müavinətlərdən fərqli müavinət növü olarsa onları “Digər müavinətlər” (dövlət qulluqçularına ömürlük müavinət, Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilmiş bəzi kateqoriya şəxslərə kommunal, nəqliyyat və digər xidmətlərə görə müavinət, övladlığa götürülən uşağa, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşağa görə müavinət və s.) kimi 13-cü sətirdə qeyd etmək lazımdır.[^12]
 13.10.7. 14,15,16,17,18-ci suallarda “Qohumlar, dostlar və s. tərəfindən edilmiş pul yardımı”, “Ölkə xaricindən daxil olan vəsait”, “Ünvanlı dövlət sosial yardımı”, “Büdcələri müşahidə olunan ev təsərrüfatlarına öz gəlir və xərclərinin uçotunu apardıqlarına görə verilən pul vəsaiti” və “digər gəlirlər” manatla qeyd edilir.
 13.10.8. 14.3-cü sualda daşınmaz əmlak obyektinin tikintisi və ya satın alınması üçün kredit, kredit təşkilatlarından alınmış digər kreditlər (məsələn, avtomobil, soyuducu, televizor, kondisioner, eləcə də təmir üçün və s.), borc alınmış vəsaitlər, kənd təsərrüfatı məqsədləri üçün subsidiya, əmlakın (ev, mənzil, bağ evi, qaraj, torpaq sahəsi və s.) icarəyə verilməsindən gəlirlər, qiymətli kağızlardan dividentlər və pul qoyuluşundan gəlirlər, şəxsi və ev əşyalarının (məişət texnikası, paltar, zərgərlik məmulatları, nəqliyyat vasitələri və s.) satışından gəlirlər, daşınmaz əmlakın (ev, mənzil, bağ evi, qaraj, torpaq sahəsi və s.) satışından gəlirlər, şəxsi və ev əşyalarının (məişət texnikası, paltar, zərgərlik məmulatları, nəqliyyat vasitələri və s.) icarəyə verilməsindən gəlirlər rübün hər bir ayı üçün gəlir növləri üzrə ayrılıqda manatla qeyd edilir.
 13.10.9. 14.4.1-14.4.5.-ci suallar ev təsərrüfatı üzvlərinin etdikləri qənaətlərə (qənaət dedikdə, ev təsərrüfatı üzvünün pul formasında banka qoyduğu əmanətlər, eləcə də evdə saxladığı nağd pul şəklində olan yığımlar nəzərdə tutulur) aiddir. Hesabat rübü ərzində ev təsərrüfatı üzvləri pula qənaət edə bilmişdilərsə, 14.4.1-ci sualda “1” kodu müvafiq xanaya yazılır və sorğunu aparan şəxs həmin qənaətin məbləğini soruşaraq 14.4.2-ci sualda manatla uyğun xanalarda qeyd etməlidir. Hesabat rübü ərzində ev təsərrüfatı üzvləri pula qənaət edə bilməyərək bütün gəlirlərini xərcləmişdilərsə, sorğunu aparan şəxs 14.4.3-cü sualı verməklə onların hesabat rübünün əvvəlinə mövcud olan hər hansı qənaətinin olub-olmamasını öyrənməlidir. Əgər ev təsərrüfatı üzvlərinin rübün əvvəlinə qənaəti olmuşdursa, “1” kodu müvafiq xanaya yazılır və sorğunu aparan şəxs həmin qənaətin məbləğini soruşaraq 14.4.4-cü sualda manatla uyğun xanalarda qeyd etməlidir. 14.4.1-ci və 14.4.3-cü sualların hər ikisinə “Xeyr” cavabı verildikdə, həmin ev təsərrüfatı üzvünə 14.4.5-ci sual verilmir, əgər bu sualların hər hansı birinə “Bəli” cavabı verilərsə, o zaman 14.4.5-ci sual verilərək qənaət olunmuş məbləğdən istifadə olunmuş hissə manatla uyğun xanada qeyd edilməlidir.
 13.10.10. 14.5-ci sualda son üç ay ərzində ev təsərrüfatının pul gəlirlərinin nə dərəcədə qaneedici olub-olmaması soruşulur və cavab variantlarından müvafiq gələni seçilərək qeyd edilir.
-13.10.11. 14.6-cı sualda ev təsərrüfatı başçısının fikrinə görə hesabat rübündə olan qiymətlərin səviyyəsi nəzərə alınaraq əsas ehtiyacları (qida, qeyri-qida, xidmət) qarşılamaq üçün ev təsərrüfatına ayda tələb olunan pul vəsaitinin məbləği manatla qeyd edilir. Buna oxşar 14.7-ci sualda ev təsərrüfatı başçısının fikrinə görə yalnız qida məhsullarının satın alınması üçün ev təsərrüfatına ayda tələb olunan pul vəsaitinin məbləği qeyd edilir. [^11]
+13.10.11. 14.6-cı sualda ev təsərrüfatı başçısının fikrinə görə hesabat rübündə olan qiymətlərin səviyyəsi nəzərə alınaraq əsas ehtiyacları (qida, qeyri-qida, xidmət) qarşılamaq üçün ev təsərrüfatına ayda tələb olunan pul vəsaitinin məbləği manatla qeyd edilir. Buna oxşar 14.7-ci sualda ev təsərrüfatı başçısının fikrinə görə yalnız qida məhsullarının satın alınması üçün ev təsərrüfatına ayda tələb olunan pul vəsaitinin məbləği qeyd edilir. [^13]
 13.10.12. 14.8-ci sualda ev təsərrüfatının orta gəlirləri onların cari xərclərini nə dərəcədə ödədiyi soruşularaq göstərilmiş cavab variantlarından biri seçilərək qeyd edilir.
 Cavabların dəqiq müəyyənləşdirilməsi üçün sorğunu aparan şəxs aşağıdakıları nəzərə almalı və respondentlərə bunları izah etməlidir. Əgər ev təsərrüfatının gəlirləri onların gündəlik zəruri xərclərinin böyük (75%-dən çox) hissəsini qarşılamırsa “Böyük çətinliklərlə” cavab variantı üzrə “1” rəqəmi dairəyə alınır. Misal üçün, gəlirlər 500 manat olduğu halda, xərclər 900 manat olmuşdur. Əgər ev təsərrüfatının gəlirləri onların gündəlik zəruri xərclərinin yalnız dörddə üç hissəsinə (75%-dək) qədərini qarşılayırsa, “Çətinliklərlə” cavab variantı üzrə “2” rəqəmi qeyd olunur. Misal üçün, gəlirlər 500 manat olduğu halda, xərclər 850 manat olmuşdur. Əgər ev təsərrüfatının xərcləri onların gəlirlərini 50% üstələyirsə, “Bəzi çətinliklərlə” cavab variantı üzrə “3” rəqəmi dairəyə alınır. Ev təsərrüfatının gəlirləri onların gündəlik zəruri xərclərini tam ödədikdə “Asan” cavab variantı üzrə “4” rəqəmi qeyd olunur. Əgər ev təsərrüfatının gəlirləri onların gündəlik zəruri xərclərini tam ödəyir və ondan artıqdırsa, “Çox asan” cavab variantı üzrə “5” rəqəmi dairəyə alınmalıdır. Ev təsərrüfatı 14.8-ci suala cavab verməkdə çətinlik çəkirsə “Bilmirəm” cavab variantı üzrə “9” rəqəmi qeyd edilir.
 13.10.13. 14.9-cu sualda uzun müddət istifadə olunan ev əşyaları, avtomobil, mənzil (fərdi ev), bağ evinin alınması xərclərinin qarşılanması ev təsərrüfatı üçün maliyyə cəhətdən nə dərəcədə çətin olduğu öyrənilir. Əvvəlki sualda olduğu kimi, sorğunu aparan şəxs aşağıdakılarla tanış olmalı və respondentlərə zəruri izahlar verməlidir. Əgər yuxarıda sadalanan xərclərin ödənilməsi ev təsərrüfatı üçün çox çətindirsə “Böyük yükdür” cavab variantı üzrə “1” rəqəmi qeyd olunur. Əgər ev təsərrüfatı bu xərcləri çətinliklə də olsa qarşılaya bilirsə “Müəyyən qədər yükdür” cavab variantı üzrə “2” rəqəmi qeyd olunur. Əgər bu xərclərin ödənilməsi ev təsərrüfatı üçün heç bir çətinlik yaratmırsa, “Heç bir yük deyil” cavab variantı üzrə “3” rəqəmi, ev təsərrüfatı suala cavab verməkdə çətinlik çəkirsə “Bilmirəm” cavab variantı üzrə “9” rəqəmi dairəyə alınır.
@@ -2072,6 +2068,7 @@ Bu forma ev təsərrüfatının başçısı və ya təsərrüfatın mülki-hüqu
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 15 sentyabr 2022-ci il tarixli 23/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209152306, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 sentyabr 2022-ci il)
 2. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+3. 23 oktyabr 2023-cü il tarixli 53/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310235309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 oktyabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 sentyabr 2022-ci il tarixli 23/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209152306, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 sentyabr 2022-ci il) ilə “Ev təsərrüfatı üzrə ümumi məlumat” 1-büdcə №-li illik müayinə formasının “I BÖLMƏ. EV TƏSƏRRÜFATI ÜZRƏ ÜMUMİ MƏLUMAT” bölməsinin 25-ci sütununa dair “11) cavab variantının kodları” cədvəlinin səkkizinci sətrində “18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə və sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “əlilliyə görə” sözləri ilə əvəz edilmişdir.
@@ -2080,8 +2077,10 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatının gündəlik xərclərinin uçotu” 2-büdcə №-li rüblük müayinə formasının “III BÖLMƏ. EV TƏSƏRRÜFATINA PULSUZ DAXİL OLMUŞ ƏRZAQ MƏHSULLARI, QEYRİ-ƏRZAQ MALLARI VƏ PULSUZ GÖSTƏRİLMİŞ XİDMƏTLƏRİN QEYD OLUNMASI ÜÇÜN GÖSTƏRİŞ” bölməsinin adında “ƏRZAQ MƏHSULLARI, QEYRİ-ƏRZAQ MALLARI” sözləri “QİDA VƏ QEYRİ-QİDA MƏHSULLARI” sözləri ilə, həmin bölmənin “Qeyd” hissəsinin üçüncü abzasının birinci cümləsində “qeyri-ərzaq mallarını” sözləri “qeyri-qida məhsullarını” sözləri ilə əvəz edilmişdir.
 [^5]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatının gündəlik xərclərinin uçotu” 2-büdcə №-li rüblük müayinə formasının “III BÖLMƏ. EV TƏSƏRRÜFATINA PULSUZ DAXİL OLMUŞ ƏRZAQ MƏHSULLARI, QEYRİ-ƏRZAQ MALLARI VƏ PULSUZ GÖSTƏRİLMİŞ XİDMƏTLƏR” cədvəllərinin adlarında (hər üç halda) “ƏRZAQ MƏHSULLARI, QEYRİ-ƏRZAQ MALLARI” sözləri “QİDA VƏ QEYRİ-QİDA MƏHSULLARI” sözləri ilə və həmin cədvəllərin 3-cü sütunlarının adlarında (hər üç halda) “Ərzaq məhsulları, qeyri-ərzaq malları” sözləri “Qida və qeyri-qida məhsulları” sözləri ilə əvəz edilmişdir.
 [^6]: 15 sentyabr 2022-ci il tarixli 23/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209152306, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 sentyabr 2022-ci il) ilə “Ev təsərrüfatının rüblük xərcləri və gəlirlərinin uçotu” 3-büdcə №-li rüblük müayinə formasının “XIV BÖLMƏ. GƏLİRLƏR VƏ QƏNAƏTLƏR” bölməsinin “14.1. Ev təsərrüfatı üzvlərindən güzəşt kateqoriyasına aid olan şəxs varmı?” sualının 1-ci cavab variantında “I, II və III dərəcə əlilliyi olan şəxs, sağlamlıq imkanları məhdud 18 yaşınadək uşaq” sözləri “əlilliyi olan şəxs” sözləri ilə, 7-ci cavab variantında “əlilliyi olan” sözləri “əlilliyi müəyyən edilmiş” sözləri ilə, “14.1.1. Həmin güzəştlərin məbləğini göstərin (və ya pul ifadəsində qiymətləndirib yazın), manat” cədvəlinin 7-ci sətrində “əlillərinə” sözü “ilə əlaqədar əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə, “motorlu araba” sözləri “mühərrikli təkərli oturacaq” sözləri ilə, “14.2. Ev təsərrüfatının gəlirləri, manat” cədvəlinin 6-cı sətrində “18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə (I, II, III dərəcə)” sözləri “Əlilliyə görə” sözləri ilə əvəz edilsin, 7-ci sətri çıxarılsın, 11-ci sətrində “uşağa” sözündən sonra “, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa” sözləri əlavə edilmişdir, “XVI bölmə. Fərdi gəlirlər, manat (15 və yuxarı yaşlı şəxslər üçün)” cədvəlinin 21-ci sətrində “I dərəcə əlilliyi olan” sözləri “orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
-[^7]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatının gündəlik xərclərinin uçotu” 2-büdcə №-li rüblük müayinə formasının “Ev təsərrüfatının rüblük xərcləri və gəlirlərinin uçotu” 3-büdcə №-li rüblük müayinə formasının “XIV BÖLMƏ. GƏLİRLƏR VƏ QƏNAƏTLƏR” bölməsinin 14.6-cı sualında “ərzaq, qeyri-ərzaq” sözləri “qida, qeyri-qida” sözləri ilə, “14.7-ci sualında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
-[^8]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatının xərcləri və gəlirlərinin qeyd olunması üçün yaddaş kitabçası” 4-büdcə №-li rüblük müayinə formasının “4 büdcə nömrəli formanın doldurulma qaydası:” bölməsinin mətn hissəsi üzrə ismin müvafiq hallarında “qeyri-ərzaq malları” sözləri (bütün hallarda) ismin müvafiq hallarında “qeyri-qida məhsulları” sözləri ilə, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – I RÜB”, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – II RÜB”, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – III RÜB”, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – IV RÜB” cədvəllərinin adlarında (hər dörd halda) “qeyri-ərzaq mallarının” sözləri “qeyri-qida məhsullarının” sözləri ilə, həmin cədvəllərin 2-ci sütunlarının adlarında (hər dörd halda) “Qeyri-ərzaq malları” sözləri “Qeyri-qida məhsulları” sözləri ilə əvəz edilmişdir.
-[^9]: 15 sentyabr 2022-ci il tarixli 23/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209152306, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 sentyabr 2022-ci il) ilə “Ev təsərrüfatının xərcləri və gəlirlərinin qeyd olunması üçün yaddaş kitabçası” 4-büdcə №-li rüblük müayinə formasının “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – I RÜB”, “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – II RÜB”, “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – III RÜB”, “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – IV RÜB” cədvəllərinin 21-ci sətirlərində “I dərəcə əlilliyi olan” sözləri “orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
-[^10]: 15 sentyabr 2022-ci il tarixli 23/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209152306, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 sentyabr 2022-ci il) ilə “Ev təsərrüfatlarının tədqiqatı üzrə müayinə formalarının doldurulmasına dair göstəriş”in 2.9-cu bəndindən “və sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar” sözləri, 2.11-ci bəndindən “(sağlamlıq imkanlarının məhdudluğu)” sözləri çıxarılmışdır, 11.1.2.15-ci yarımbəndinin doqquzuncu abzasında “18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə və sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri (hər iki halda) “əlilliyə görə” sözləri ilə əvəz edilmişdir, onuncu abzasından “və sağlamlıq imkanlarının məhdudluğuna” sözləri çıxarılmışdır, 13.10.6-cı yarımbəndinin birinci cümləsində “18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinət (I, II, III dərəcə)” sözləri “Əlilliyə görə müavinət” sözləri ilə əvəz edilmişdir, “7-ci sualda “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət”,” sözləri çıxarılmışdır, həmin cümləyə “uşağa” sözündən sonra “, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa” sözləri əlavə edilsin, ikinci cümləsində “müvafiq icra hakimiyyəti orqanı” sözləri “Azərbaycan Respublikasının Prezidenti” sözləri ilə əvəz edilmişdir, həmin cümlədən “, övladlığa götürülən uşağa, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşağa görə müavinət” sözləri çıxarılmışdır.
-[^11]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatlarının tədqiqatı üzrə müayinə formalarının doldurulmasına dair göstəriş”in “2. Əsas anlayışlar” bölməsinin 2.5-ci bəndinin ikinci cümləsində “ərzaq” sözü “qida” sözü ilə, “13.10. Bölmə 14. Gəlirlər və qənaətlər” bölməsinin 13.10.11-ci yarımbəndinin birinci cümləsində “ərzaq, qeyri-ərzaq” sözləri “qida, qeyri-qida” sözləri ilə, ikinci cümləsində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^7]: 23 oktyabr 2023-cü il tarixli 53/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310235309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 oktyabr 2023-cü il) ilə “Ev təsərrüfatının rüblük xərcləri və gəlirlərinin uçotu” 3-büdcə №-li rüblük müayinə formasının “XIV BÖLMƏ. GƏLİRLƏR VƏ QƏNAƏTLƏR” bölməsinin “14.2. Ev təsərrüfatının gəlirləri, manat” cədvəlinə 11-ci sətirdən sonra yeni məzmunda 11-1-ci və 11-2-ci sətirlər əlavə edilmişdir.
+[^8]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatının gündəlik xərclərinin uçotu” 2-büdcə №-li rüblük müayinə formasının “Ev təsərrüfatının rüblük xərcləri və gəlirlərinin uçotu” 3-büdcə №-li rüblük müayinə formasının “XIV BÖLMƏ. GƏLİRLƏR VƏ QƏNAƏTLƏR” bölməsinin 14.6-cı sualında “ərzaq, qeyri-ərzaq” sözləri “qida, qeyri-qida” sözləri ilə, “14.7-ci sualında “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^9]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatının xərcləri və gəlirlərinin qeyd olunması üçün yaddaş kitabçası” 4-büdcə №-li rüblük müayinə formasının “4 büdcə nömrəli formanın doldurulma qaydası:” bölməsinin mətn hissəsi üzrə ismin müvafiq hallarında “qeyri-ərzaq malları” sözləri (bütün hallarda) ismin müvafiq hallarında “qeyri-qida məhsulları” sözləri ilə, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – I RÜB”, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – II RÜB”, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – III RÜB”, “Satın alınmış qeyri-ərzaq mallarının və xidmətlərin dəyərinin ödənilməsinə çəkilən xərclər – IV RÜB” cədvəllərinin adlarında (hər dörd halda) “qeyri-ərzaq mallarının” sözləri “qeyri-qida məhsullarının” sözləri ilə, həmin cədvəllərin 2-ci sütunlarının adlarında (hər dörd halda) “Qeyri-ərzaq malları” sözləri “Qeyri-qida məhsulları” sözləri ilə əvəz edilmişdir.
+[^10]: 15 sentyabr 2022-ci il tarixli 23/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209152306, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 sentyabr 2022-ci il) ilə “Ev təsərrüfatının xərcləri və gəlirlərinin qeyd olunması üçün yaddaş kitabçası” 4-büdcə №-li rüblük müayinə formasının “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – I RÜB”, “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – II RÜB”, “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – III RÜB”, “Ev təsərrüfatının aylıq gəlirləri, kreditlər, subsidiyalar və s., manat – IV RÜB” cədvəllərinin 21-ci sətirlərində “I dərəcə əlilliyi olan” sözləri “orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
+[^11]: 15 sentyabr 2022-ci il tarixli 23/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202209152306, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 sentyabr 2022-ci il) ilə “Ev təsərrüfatlarının tədqiqatı üzrə müayinə formalarının doldurulmasına dair göstəriş”in 2.9-cu bəndindən “və sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar” sözləri, 2.11-ci bəndindən “(sağlamlıq imkanlarının məhdudluğu)” sözləri çıxarılmışdır, 11.1.2.15-ci yarımbəndinin doqquzuncu abzasında “18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə və sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri (hər iki halda) “əlilliyə görə” sözləri ilə əvəz edilmişdir, onuncu abzasından “və sağlamlıq imkanlarının məhdudluğuna” sözləri çıxarılmışdır, 13.10.6-cı yarımbəndinin birinci cümləsində “18 yaşından yuxarı əlilliyi olan şəxslərə əlilliyə görə müavinət (I, II, III dərəcə)” sözləri “Əlilliyə görə müavinət” sözləri ilə əvəz edilmişdir, “7-ci sualda “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara müavinət”,” sözləri çıxarılmışdır, həmin cümləyə “uşağa” sözündən sonra “, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa” sözləri əlavə edilsin, ikinci cümləsində “müvafiq icra hakimiyyəti orqanı” sözləri “Azərbaycan Respublikasının Prezidenti” sözləri ilə əvəz edilmişdir, həmin cümlədən “, övladlığa götürülən uşağa, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşağa görə müavinət” sözləri çıxarılmışdır.
+[^12]: 23 oktyabr 2023-cü il tarixli 53/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310235309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 oktyabr 2023-cü il) ilə “Ev təsərrüfatlarının tədqiqatı üzrə müayinə formalarının doldurulmasına dair göstəriş”in 13.10.6-cı yarımbəndinin birinci cümləsində “12-ci sualda” sözlərindən əvvəl “11-1-ci sualda “Himayədar ailəyə verilmiş uşağın, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə müavinət”, 11-2-ci sualda “Himayədar ailəyə verilmiş uşaqlara mövsümi geyim alınması üçün müavinət”,” sözləri əlavə edilmişdir.
+[^13]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Ev təsərrüfatlarının tədqiqatı üzrə müayinə formalarının doldurulmasına dair göstəriş”in “2. Əsas anlayışlar” bölməsinin 2.5-ci bəndinin ikinci cümləsində “ərzaq” sözü “qida” sözü ilə, “13.10. Bölmə 14. Gəlirlər və qənaətlər” bölməsinin 13.10.11-ci yarımbəndinin birinci cümləsində “ərzaq, qeyri-ərzaq” sözləri “qida, qeyri-qida” sözləri ilə, ikinci cümləsində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
