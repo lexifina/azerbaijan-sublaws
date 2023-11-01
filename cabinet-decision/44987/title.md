@@ -30,46 +30,74 @@ QAYDASI
 4.1. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 3 iyun tarixli 103 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında ümumi təhsilin dövlət standartları”nın 6.2-ci bəndinə əsasən, kənd rayonlarında yerləşən dövlət ümumi təhsil müəssisələrində kadr çatışmazlığı olduqda, məzmun və mahiyyət etibarilə uyğun fənlərin (kimya-biologiya, biologiya-kimya, fizika-riyaziyyat, riyaziyyat-fizika, riyaziyyat-informatika, informatikariyaziyyat, tarix-coğrafiya, coğrafiya-tarix) müvafiq fənn müəllimi tərəfindən tədrisinə Nazirliyi məlumatlandırmaqla, təhsil müəssisələri tərəfindən yol verilir.[^4]
 4.2. Pedaqoji fəaliyyətlə məşğul olmaq hüququ olan şəxslərin dövlət ümumi təhsil müəssisələrinə qəbulu Nazirlik tərəfindən keçirilən müəllimlərin işə qəbulu müsabiqəsinin nəticələrinə əsasən aparılır. Müsabiqəyə buraxılan ali təhsilin bakalavriat səviyyəsi üzrə ixtisasların siyahısı hər il müsabiqədən əvvəl Nazirliyin rəsmi internet səhifəsində yerləşdirilir.[^5]
  | “Pedaqoji fəaliyyətlə məşğul olma Qaydası”na əlavə
-Ali təhsilin bakalavriat səviyyəsi ixtisaslarının (proqramlarının) ümumi təhsil pilləsində tədris olunan fənlərə uyğunluğu
-Sıra №-si | Təsnifat üzrə ixtisasların (proqramların) şifri və adı | İxtisasın uyğun gəldiyi ümumtəhsil fənni
+Ali təhsilin bakalavriat səviyyəsi ixtisaslarının (proqramlarının) ümumi təhsil pilləsində tədris olunan fənlərə uyğunluğu[^6]
+Sıra №-si | İxtisasların (proqramların) adı | İxtisasın uyğun gəldiyi ümumtəhsil fənni
 1 | 2 | 3
-Humanitar və sosial ixtisaslar qrupu
-1. | 050201 | Filologiya (dil və ədəbiyyat göstərilməklə) | dil və ədəbiyyat
-2. | 050206 | Tarix | tarix
-Mədəniyyət və incəsənət ixtisaslar qrupu
-3. | 050303 | İnstrumental ifaçılıq | musiqi
-4. | 050304 | Solo oxuma | musiqi
-5. | 050305 | Dirijorluq | musiqi
-6. | 050306 | Bəstəkarlıq | musiqi
-7. | 050307 | Musiqişünaslıq | musiqi
-8. | 050309 | Estrada sənəti | musiqi
-9. | 050310 | Xalq çalğı alətləri ifaçılığı | musiqi
-10. | 050312 | Dekorativ sənət | təsviri incəsənət
-11. | 050318 | Rəngkarlıq | təsviri incəsənət
-12. | 050319 | Qrafika | təsviri incəsənət
-13. | 050321 | Dizayn | təsviri incəsənət
-Təbiət ixtisasları qrupu
-14. | 050501 | Riyaziyyat | riyaziyyat
-15. | 050502 | Mexanika | fizika, riyaziyyat
-16. | 050503 | Fizika | fizika
-17. | 050504 | Kimya | kimya
-18. | 050505 | Biologiya | biologiya
-19. | 050506 | Coğrafiya | coğrafiya
-20. | 050509 | Kompüter elmləri | informatika
-Texniki və texnoloji ixtisaslar qrupu
-21. | 050627 | Elektronika, telekommunikasiya və radiotexnika mühəndisliyi | informatika
-22. | 050631 | Kompüter mühəndisliyi | informatika
-23. | 050633 | Memarlıq | təsviri incəsənət
-24. | 050641 | Kimya mühəndisliyi | kimya
-25. | 050655 | İnformasiya texnologiyaları | informatika
-26. | 050656 | Sistem mühəndisliyi | informatika
-Səhiyyə, rifah və xidmət ixtisasları qrupu
-27. | 050809 | Bədən tərbiyəsi və idman | fiziki tərbiyə
-28. | 050814 | Məşqçi (idman növü üzrə) | fiziki tərbiyə
-29. | 050815 | Bədən tərbiyəsi və idmanda reabilitasiya | fiziki tərbiyə
+1. | Filologiya (dil və ədəbiyyat göstərilməklə)* | dil və ədəbiyyat
+2. | Tarix* | tarix
+3. | Coğrafiya* | coğrafiya
+4. | Riyaziyyat* | riyaziyyat
+5. | Kimya mühəndisliyi | kimya
+6. | Biologiya* | biologiya
+7. | Tətbiqi biologiya** | biologiya
+8. | Kimya* | kimya
+9. | Tətbiqi kimya** | kimya
+10. | Mexanika | fizika
+11. | Fizika* | fizika
+12. | Tətbiqi fizika** | fizika
+13. | Tətbiqi riyaziyyat** | informatika
+14. | İnformatika** | informatika
+15. | Kompüter elmləri | informatika
+16. | Elektronika, telekommunikasiya və radiotexnika mühəndisliyi** | informatika
+17. | Kompüter mühəndisliyi | informatika
+18. | İnformasiya təhlükəsizliyi | informatika
+19. | Texniki sistemlərdə idarəetmə və informatika** | informatika
+20. | Avtomatlaşdırılmış sistemlərin və hesablama texnikasının proqram təminatı** | informatika
+21. | İnformasiya texnologiyaları və sistemləri mühəndisliyi** | informatika
+22. | Hesablama maşınları kompleksləri, sistemləri və şəbəkələri** | informatika
+23. | İnformasiya emalının və idarəetmənin avtomatlaşdırılmış sistemləri** | informatika
+24. | Avtomatlaşdırılmış layihə sistemləri** | informatika
+25. | Hesablama texnikasının və avtomatik sistemlərin proqram təminatı** | informatika
+26. | İnformasiya texnologiyaları | informatika
+27. | Sistem mühəndisliyi** | informatika
+28. | Bədən tərbiyəsi və idmanda reabilitasiya | fiziki tərbiyə
+29. | Bədən tərbiyəsi və idman** | fiziki tərbiyə
+30. | Məşqçi (idman növü üzrə)** | fiziki tərbiyə
+31. | İnstrumental ifaçılıq** | musiqi
+32. | İnstrumental ifaçılıq (sahələr üzrə) | musiqi
+33. | Solo oxuma** | musiqi
+34. | Dirijorluq** | musiqi
+35. | Dirijorluq (sahələr üzrə) | musiqi
+36. | Bəstəkarlıq | musiqi
+37. | Musiqişünaslıq | musiqi
+38. | Estrada sənəti** | musiqi
+39. | Xalq çalğı alətləri ifaçılığı** | musiqi
+40. | Xalq çalğı alətləri orkestrinin bədii rəhbəri** | musiqi
+41. | Vokal sənəti (sahələr üzrə) | musiqi
+42. | Populyar musiqi və caz ifaçılığı (sahələr üzrə) | musiqi
+43. | Xor dirijoru** | musiqi
+44. | İnstrumental ifaçılığı, orkestr alətləri, Azərbaycan xalq çalğı alətləri** | musiqi
+45. | Dekorativ sənət** | təsviri incəsənət
+46. | Dekorativ-tətbiqi sənət (sahələr üzrə) | təsviri incəsənət
+47. | Dekorativ-tətbiqi incəsənət və xalq sənəti (sahələr üzrə)** | təsviri incəsənət
+48. | Rəngkarlıq | təsviri incəsənət
+49. | Qrafika | təsviri incəsənət
+50. | Monumental-dekorativ sənət** | təsviri incəsənət
+51. | Kompozisiya** | təsviri incəsənət
+52. | Rəssamlıq** | təsviri incəsənət
+53. | Dizayn** | təsviri incəsənət
+54. | Dizayn (sahələr üzrə) | təsviri incəsənət
+55. | Dizayner-rəssam** | təsviri incəsənət
+56. | Heykəltəraşlıq | təsviri incəsənət
+57. | Xalçaçı-rəssam** | təsviri incəsənət
+58. | Modelyer-rəssam** | təsviri incəsənət
+59. | Memarlıq | təsviri incəsənət
+* 2010/2011-ci tədris ilinədək bu ixtisaslar üzrə ali təhsilin bakalavriat səviyyəsinə qəbul olunanlar pedaqoji təhsilə malik olan şəxslər hesab edilirlər.
+** Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 fevral tarixli 45 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı” qüvvəyə minənədək mütəxəssis hazırlığı aparılmış ixtisaslar (proqramlar) nəzərdə tutulur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 iyun 2022-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 iyun 2022-ci il, № 131, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 6, maddə 674)
 2. 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, “Xalq” qəzeti, 19 mart 2023-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 435)
+3. 31 oktyabr 2023-cü il tarixli 391 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 noyabr 2023-cü il, “Xalq” qəzeti, 5 noyabr 2023-cü il, № 243)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 iyun 2022-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olma Qaydası”nın 2.2-ci bənddə “və 3.3-cü bəndlərinin tələbləri” sözləri “bəndi” sözü ilə əvəz edilmişdir.
@@ -77,3 +105,42 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 21 iyun 2022-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olma Qaydası”nın 3.3-cü bənddə “3.2-ci bəndində göstərilən halda” sözləri “4.2-ci bəndinin birinci cümləsinə uyğun olaraq müəllimlərin işə qəbulu müsabiqəsinin nəticəsinə əsasən işə qəbul olunmuş” sözləri ilə əvəz edilmişdir.
 [^4]: 21 iyun 2022-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olma Qaydası”nın 4.1-ci bənddə “Ümumi təhsil pilləsinin dövlət standartı və proqramları (kurikulumları)”nın 6.3-cü” sözləri “Azərbaycan Respublikasında ümumi təhsilin dövlət standartları”nın 6.2-ci” sözləri ilə əvəz edilmişdir.
 [^5]: 21 iyun 2022-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olma Qaydası”nın 4.2-ci bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^6]: 31 oktyabr 2023-cü il tarixli 391 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olma Qaydası”na əlavə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Ali təhsilin bakalavriat səviyyəsi ixtisaslarının (proqramlarının) ümumi təhsil pilləsində tədris olunan fənlərə uyğunluğu
+    Sıra №-si | Təsnifat üzrə ixtisasların (proqramların) şifri və adı | İxtisasın uyğun gəldiyi ümumtəhsil fənni
+    1 | 2 | 3
+    Humanitar və sosial ixtisaslar qrupu
+    1. | 050201 | Filologiya (dil və ədəbiyyat göstərilməklə) | dil və ədəbiyyat
+    2. | 050206 | Tarix | tarix
+    Mədəniyyət və incəsənət ixtisaslar qrupu
+    3. | 050303 | İnstrumental ifaçılıq | musiqi
+    4. | 050304 | Solo oxuma | musiqi
+    5. | 050305 | Dirijorluq | musiqi
+    6. | 050306 | Bəstəkarlıq | musiqi
+    7. | 050307 | Musiqişünaslıq | musiqi
+    8. | 050309 | Estrada sənəti | musiqi
+    9. | 050310 | Xalq çalğı alətləri ifaçılığı | musiqi
+    10. | 050312 | Dekorativ sənət | təsviri incəsənət
+    11. | 050318 | Rəngkarlıq | təsviri incəsənət
+    12. | 050319 | Qrafika | təsviri incəsənət
+    13. | 050321 | Dizayn | təsviri incəsənət
+    Təbiət ixtisasları qrupu
+    14. | 050501 | Riyaziyyat | riyaziyyat
+    15. | 050502 | Mexanika | fizika, riyaziyyat
+    16. | 050503 | Fizika | fizika
+    17. | 050504 | Kimya | kimya
+    18. | 050505 | Biologiya | biologiya
+    19. | 050506 | Coğrafiya | coğrafiya
+    20. | 050509 | Kompüter elmləri | informatika
+    Texniki və texnoloji ixtisaslar qrupu
+    21. | 050627 | Elektronika, telekommunikasiya və radiotexnika mühəndisliyi | informatika
+    22. | 050631 | Kompüter mühəndisliyi | informatika
+    23. | 050633 | Memarlıq | təsviri incəsənət
+    24. | 050641 | Kimya mühəndisliyi | kimya
+    25. | 050655 | İnformasiya texnologiyaları | informatika
+    26. | 050656 | Sistem mühəndisliyi | informatika
+    Səhiyyə, rifah və xidmət ixtisasları qrupu
+    27. | 050809 | Bədən tərbiyəsi və idman | fiziki tərbiyə
+    28. | 050814 | Məşqçi (idman növü üzrə) | fiziki tərbiyə
+    29. | 050815 | Bədən tərbiyəsi və idmanda reabilitasiya | fiziki tərbiyə
