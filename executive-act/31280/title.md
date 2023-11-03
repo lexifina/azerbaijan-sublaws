@@ -9,7 +9,7 @@ Dövlət standartlarının və təsnifatın təsdiq edilməsi haqqında
 1.3. AZS 848-2015 (ISO 22000-2005) “Qida təhlükəsizliyi idarəetmə sistemləri - Qida zəncirində iştirak edən təşkilatlar üçün tələblər.” (3 nömrəli əlavə);
 1.4. AZS 853-2015 (QOST R 50838-95) “Qaz kəmərləri üçün polietilen borular.Texniki şərtlər” (4 nömrəli əlavə);
 1.5. AZS 854-2015 (EN 13476-3+A1) “Təzyiqsiz yeraltı drenaj və çirkab suları üçün plastik boru sistemləri. Daxili səthləri hamar və xarici səthləri profilli B tipli borular, birləşdirici hissələr və sistem üçün xüsusiyyətlər (5 nömrəli əlavə);
-1.6. AZT 049-2015 “Bələdiyyələrin statistik ərazi təsnifatı” (6 nömrəli əlavə).
+1.6. AZT 049-2015 “Bələdiyyələrin statistik ərazi təsnifatı” (6 nömrəli əlavə).[^1]
 2. “AZS 425-2010“ Sərnişin stansiya qurğuları və avtomobilləri” dövlət standartının təsdiq edilməsi barədə” Komitənin 06 dekabr 2010-cu il tarixli 163 nömrəli əmri və “AZS 559-2011“ Nəqliyyat vasitələri və onların qoşqularının dövlət qeydiyyat nişanları. Tipləri və əsas ölçüləri. Texniki tələblər” dövlət standartının təsdiq edilməsi barədə” Komitənin 04 iyul 2011-ci il tarixli 106 nömrəli əmri ləğv olunsun.
 3. Qanunvericilik və hüquq ekspertizası şöbəsinə (R.Vəliyev) tapşırılsın ki, bu Qərarın 1-ci bəndi ilə təsdiq edilmiş dövlət standartlarının və təsnifatın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 gündən gec olmayaraq Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilməsini təmin etsin.
 4. Texniki tənzimləmə və standartlaşdırma şöbəsinə (N. Tağıyev) tapşırılsın ki, bu Qərarın 1-ci bəndi ilə təsdiq edilmiş dövlət standartlarının və təsnifatın qeydiyyata alınmasını təmin etsin.
@@ -221,7 +221,7 @@ AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STANDARTI
 NƏQLİYYAT VASİTƏLƏRİ VƏ ONLARIN QOŞQULARININ DÖVLƏT QEYDİYYAT NİŞANLARI. TİPLƏRİ VƏ ƏSAS ÖLÇÜLƏRİ. TEXNİKİ TƏLƏBLƏR. LİCENCE PLATE FOR MOTOR VEHİCLES AND TRAİLERS | AZS 599-2015
 GİRİŞ
 Bu standart avtomobil, avtobus, motosikl, motoroller, motoaraba, traktor və avtomobil traktor qoşqularının, eləcə də onlara bərabər tutulan nəqliyyat vasitələrinin tanınması üçün istifadə olunan dövlət qeydiyyat nişanlarına şamil olunur.
-Standart Azərbaycan Respublikasının Müdafiə Nazirliyinin, Milli Təhlükəsizlik və Daxili İşlər Nazirliyinin qoşunlarının nəqliyyat vasitələrinə aid deyildir. [^1]
+Standart Azərbaycan Respublikasının Müdafiə Nazirliyinin, Milli Təhlükəsizlik və Daxili İşlər Nazirliyinin qoşunlarının nəqliyyat vasitələrinə aid deyildir. [^2]
 Bu standartın tələbləri məcburidir.
 1. DÖVLƏT QEYDİYYAT NİŞANLARININ TİPLƏRİ VƏ ƏSAS ÖLÇÜLƏRİ
 1.1. Dövlət qeydiyyat nişanlarının tipləri və əsas ölçüləri aşağıdakı cədvəldə verilir:
@@ -3943,6 +3943,8 @@ ZÜVÜC | 80325007 | LERİK | 108
 8 №-Lİ QAYIDIŞ | 60644007 | FÜZULİ | 58
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 sentyabr 2016-cı il tarixli 160111500021 nömrəli Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin Kollegiyası qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201609300021, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 oktyabr 2016-cı il)
+2. 24 oktyabr 2023-cü il tarixli 24 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310240024, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 noyabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 sentyabr 2016-cı il tarixli 160111500021 nömrəli Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin Kollegiyası qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201609300021, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 oktyabr 2016-cı il) ilə AZS 599-2015 “Nəqliyyat vasitələri və onların qoşqularının dövlət qeydiyyat nişanları. Tipləri və əsas ölçüləri. Texniki tələblər” dövlət standartının giriş hissəsinin ikinci abzasında “,Milli Təhlükəsizlik” sözləri çıxarılmışdır.
+[^1]: 24 oktyabr 2023-cü il tarixli 24 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310240024, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 noyabr 2023-cü il) ilə Qərarın 1.6-cı bəndi və həmin Qərarla təsdiq edilmiş AZT 049-2015 “Bələdiyyələrin statistik ərazi təsnifatı” ləğv edilmişdir.
+[^2]: 30 sentyabr 2016-cı il tarixli 160111500021 nömrəli Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin Kollegiyası qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201609300021, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 oktyabr 2016-cı il) ilə AZS 599-2015 “Nəqliyyat vasitələri və onların qoşqularının dövlət qeydiyyat nişanları. Tipləri və əsas ölçüləri. Texniki tələblər” dövlət standartının giriş hissəsinin ikinci abzasında “,Milli Təhlükəsizlik” sözləri çıxarılmışdır.
