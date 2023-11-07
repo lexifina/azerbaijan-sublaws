@@ -248,6 +248,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 2.22. | Polşa Respublikası
 2.23. | Rumıniya
 2.24. | Serbiya Respublikası
+2.24-1.[^25] | Slovakiya Respublikası
 2.25. | Türkiyə Respublikası
 2.26. | Yunanıstan Respublikası
 3. | Böyük Britaniya funt sterlinqi
@@ -333,6 +334,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 71. | Rumıniya, Buxarest şəhəri | 2,775
 72. | Serbiya Respublikası, Belqrad şəhəri | 3,015
 73. | Səudiyyə Ərəbistanı Krallığı, Ər-Riad şəhəri | 3,410
+73-1. [^26] | Slovakiya Respublikası, Bratislava şəhəri | 2,829
 74. | Suriya Ərəb Respublikası, Dəməşq şəhəri | 2,893
 75. | Tailand Krallığı, Banqkok şəhəri | 3,308
 76. | Tacikistan Respublikası, Düşənbə şəhəri | 2,992
@@ -353,6 +355,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 4. | Suriya Ərəb Respublikası
 5. | Ukrayna
 6. | Fələstin Dövləti
+7. [^27] | İsrail Dövləti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 2. 26 dekabr 2012-ci il tarixli 322 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 12, maddə 1385)
@@ -427,3 +430,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Qeydlər: 1. Nəqliyyat vasitələrinin 1 ədədi üçün 100 km yürüşə görə yanacaq sərfi norması həmin nəqliyyat vasitəsinin texniki göstəricilərinə əsasən hər 100 km məsafəyə görə istifadə olunan yanacağın miqdarına uyğun olaraq müəyyən edilir.
     2. İşin xüsusiyyəti ilə əlaqədar olaraq, nəqliyyat vasitələri ilə xidməti ezamiyyətə gedilməsi zəruri olan hallarda nəqliyyat vasitələri üçün müəyyən edilmiş aylıq yürüş həddindən artıq yol qət edildiyi təqdirdə, sərf edilən yanacağın dəyəri təsdiqedici sənədlər əsasında ezamiyyə xərcləri üçün nəzərdə tutulmuş vəsaitlər hesabına nəqliyyat xərci kimi ödənilir.
     3. Zərurət yarandığı təqdirdə, diplomatik nümayəndəliklərin rəhbərlərinin xidməti minik avtomobilləri üçün müəyyən edilən norma 40 faizə qədər artırıla bilər.
+[^25]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 4 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri”nin cədvəlinə yeni məzmunda 2.24-1-ci bənd əlavə edilmişdir.
+[^26]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
+[^27]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
