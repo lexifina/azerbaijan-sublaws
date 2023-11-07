@@ -13,8 +13,8 @@ QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 7-1-ci maddəsinə uyğun olaraq hazırlanmışdır və mülkiyyətindən, təşkilati-hüquqi formasından və tabeliyindən asılı olmayaraq Azərbaycan Respublikasının ərazisində fəaliyyət göstərən tibb müəssisələrinin akkreditasiyasının keçirilməsi qaydasını müəyyən edir.
 1.2. Tibb müəssisələrinin akkreditasiyası əhaliyə göstərilən tibbi xidmətin keyfiyyətinin, tibb müəssisələrinin fəaliyyətinin normativ hüquqi aktların tələblərinə uyğunluğunun müəyyən edilməsi və əhalinin yüksəkkeyfiyyətli tibbi xidmət göstərən tibb müəssisəsi tərəfindən müayinə və müalicə olunması üçün seçim hüququnun təmin edilməsi məqsədilə aparılır.
-1.3. Akkreditasiya Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, digər tibb müəssisələrinə münasibətdə isə Azərbaycan Respublikası Səhiyyə Nazirliyinin yaratdığı Tibb Müəssisələrinin Akkreditasiyası Komissiyası (bundan sonra – Komissiya) tərəfindən həyata keçirilir.
-1.4. Komissiyanın tərkibi Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin, digər tibb müəssisələrinə münasibətdə isə Azərbaycan Respublikası Səhiyyə Nazirliyinin rəhbəri tərəfindən təsdiq edilir.
+1.3. Akkreditasiya Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, digər tibb müəssisələrinə münasibətdə isə Azərbaycan Respublikası Səhiyyə Nazirliyinin yaratdığı Tibb Müəssisələrinin Akkreditasiyası Komissiyası (bundan sonra – Komissiya) tərəfindən həyata keçirilir.[^1]
+1.4. Komissiyanın tərkibi Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin, digər tibb müəssisələrinə münasibətdə isə Azərbaycan Respublikası Səhiyyə Nazirliyinin rəhbəri tərəfindən təsdiq edilir.[^2]
 1.5. Komissiyanın qərarları onun üzvlərinin sadə səs çoxluğu ilə qəbul edilir. Səsvermədə hər bir Komissiya üzvü bir səsə malikdir. Komissiyanın üzvlərinin azı üçdə ikisi iclasda iştirak edərsə, Komissiya öz səlahiyyətinə aid olan məsələləri həll etmək hüququna malikdir. Səsvermə zamanı Komissiyanın üzvləri bitərəf qala bilməzlər. Qərar qəbul edilərkən səslər bərabər olarsa, Komissiyanın sədrinin səsi həlledici hesab edilir.
 2.Akkreditasiyanın keçirilməsi
 2.1. Tibb müəssisələrinin akkreditasiyası hər 5 (beş) ildən bir həyata keçirilir.
@@ -82,11 +82,17 @@ SİYAHISI
 TİBB MÜƏSSİSƏLƏRİNİN AKKREDİTASİYASI KOMİSSİYASI Tibb müəssisəsinin akkreditasiyası haqqında ŞƏHADƏTNAMƏ
 Seriya №_______
 Bakı şəhəri “___” _________ 20___ il
-Bu Şəhadətnamə ilə təsdiq edilir ki,_________________________________________________
+Bu Şəhadətnamə ilə təsdiq edilir ki,_______________________________________________
 (tibb müəssisəsinin tam adı və hüquqi ünvanı)
-________________________________________________________________________________
+______________________________________________________________________________
 Tibb Müəssisələrinin Akkreditasiyası Komissiyasında akkreditasiyadan keçmişdir.
 Əsas: Tibb Müəssisələrinin Akkreditasiyası Komissiyasının “___” __________ 20__ il tarixli ____ nömrəli qərarı.
 Tibb Müəssisələrinin Akkreditasiyası Komissiyasının sədri
-___________________________________ ________________ (soyadı, adı, atasının adı) (imza)
+___________________________________ (soyadı, adı, atasının adı) |  | ________________ (imza)
 M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 noyabr 2023-cü il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1572)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 noyabr 2023-cü il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb müəssisələrinin akkreditasiyası Qaydası”nın 1.3-cü bəndindən “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, digər tibb müəssisələrinə münasibətdə isə” sözləri çıxarılmışdır.
+[^2]: 7 noyabr 2023-cü il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb müəssisələrinin akkreditasiyası Qaydası”nın 1.4-cü bəndindən “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin, digər tibb müəssisələrinə münasibətdə isə” sözləri çıxarılmışdır.
