@@ -215,6 +215,7 @@ Bakı şəhəri, 1 iyun 2020-ci il
 11.2.19. qiymətli kağızlar və onların yüklülüyü barədə məlumatlar;
 11.2.20. icbari sığorta müqavilələrinə dair məlumatlar;
 11.2.21. şəxsin təhsili və təhsil sənədləri barədə məlumatlar;
+11.2.21-1. icra sənədinin tərtib edilməsi üçün tələbkar və borclu şəxslər barədə “İcra haqqında” Azərbaycan Respublikası Qanununun 7.1.4-cü maddəsində nəzərdə tutulmuş məlumatlar;[^5]
 11.2.22. Azərbaycan Respublikası Əhalisinin Dövlət Reyestrindən – vətəndaşlar və Azərbaycan Respublikasında daimi yaşayan, yaxud qaçqın statusu almış əcnəbilər və vətəndaşlığı olmayan şəxslər, habelə vətəndaşlıq vəziyyəti aktları barədə məlumatlar;
 11.2.23. “Elektron icra” informasiya sistemindən – məhkəmə qərarlarının icrası vəziyyəti barədə məlumatlar;
 11.2.24. “Cəza çəkən məhkumlar və həbs edilmiş şəxslər” informasiya sistemindən – barəsində həbs qətimkan tədbiri seçilmiş şəxslər, məhkumlar, habelə həbs qətimkan tədbirinin və cəzaların icrası vəziyyəti barədə məlumatlar;
@@ -238,10 +239,11 @@ Bakı şəhəri, 1 iyun 2020-ci il
 13.5. Sahib istifadəçinin İnformasiya sistemindəki məlumatlarına (elektron kabinetə) giriş hüquqlarını aşağıdakı hallarda məhdudlaşdıra bilər:
 13.5.1. İnformasiya sisteminə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 13.5.2. bu Əsasnamədə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
-13.6. Məhkəmə və proses iştirakçıları tərəfindən ərizə, şikayət və digər sənədlərin elektron formada tərtib edilməsi, göndərilməsi, qəbulu, sənədlərin elektron qeydiyyatı və elektron dövriyyəsi Azərbaycan Respublikası Mülki Prosessual Məcəlləsinin 10-1.2-ci, Azərbaycan Respublikası İnzibati Prosessual Məcəlləsinin 9-1.2-ci və Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 51-1.2-ci maddələrində nəzərdə tutulan “Elektron məhkəmə” informasiya sistemindən istifadə qaydalarına uyğun olaraq həyata keçirilir. [^5]
+13.6. Məhkəmə və proses iştirakçıları tərəfindən ərizə, şikayət və digər sənədlərin elektron formada tərtib edilməsi, göndərilməsi, qəbulu, sənədlərin elektron qeydiyyatı və elektron dövriyyəsi Azərbaycan Respublikası Mülki Prosessual Məcəlləsinin 10-1.2-ci, Azərbaycan Respublikası İnzibati Prosessual Məcəlləsinin 9-1.2-ci və Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 51-1.2-ci maddələrində nəzərdə tutulan “Elektron məhkəmə” informasiya sistemindən istifadə qaydalarına uyğun olaraq həyata keçirilir. [^6]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 may 2022-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 444)
 2. 7 fevral 2023-cü il tarixli 2033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 fevral 2023-cü il, “Xalq” qəzeti, 9 fevral 2023-cü il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 241)
+3. 11 noyabr 2023-cü il tarixli 2346 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 noyabr 2023-cü il, “Xalq” qəzeti, 14 noyabr 2023-cü il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1500)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 1.2-ci bəndinə “Mülki Prosessual Məcəlləsi,” sözlərindən sonra “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsi,” sözləri əlavə edilmişdir.
@@ -250,5 +252,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7 fevral 2023-cü il tarixli 2033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə” 6.1.12-ci yarımbəndinə “icraatın” sözündən sonra “, inzibati hüquq münasibətləri ilə bağlı mübahisələrə dair işlər üzrə məhkəmə icraatının” sözləri əlavə edilmişdir.
 [^3]: 7 fevral 2023-cü il tarixli 2033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə” 6.1.17-ci yarımbəndinə “mübahisələrinə” sözündən sonra “, inzibati hüquq münasibətləri ilə bağlı mübahisələrə” sözləri əlavə edilmişdir.
 [^4]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 9.2.8-ci yarımbəndindən “mülki işlər və kommersiya mübahisələri üzrə” sözləri çıxarılmışdır.
-[^5]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 13.6-cı bəndində “10-1.2-ci maddəsində” sözləri “10-1.2-ci və Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 51-1.2-ci maddələrində” sözləri ilə əvəz edilmişdir.
+[^5]: 11 noyabr 2023-cü il tarixli 2346 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 11.2.21-1-ci yarımbənd əlavə edilmişdir.
+[^6]: 13 may 2022-ci il tarixli 1676 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə”nin 13.6-cı bəndində “10-1.2-ci maddəsində” sözləri “10-1.2-ci və Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 51-1.2-ci maddələrində” sözləri ilə əvəz edilmişdir.
     7 fevral 2023-cü il tarixli 2033 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron məhkəmə” informasiya sistemi haqqında Əsasnamə” 13.6-cı bəndinə “10-1.2-ci” sözlərindən sonra “, Azərbaycan Respublikası İnzibati Prosessual Məcəlləsinin 9-1.2-ci” sözləri əlavə edilmişdir.
