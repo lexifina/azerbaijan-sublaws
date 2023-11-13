@@ -73,6 +73,7 @@ Bakı şəhəri, 26 dekabr 2001-ci il
 28. 6 may 2022-ci il tarixli 1673 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 7 may 2022-ci il, № 94, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 441)
 29. 5 dekabr 2022-ci il tarixli 1894 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 dekabr 2022-ci il, “Azərbaycan” qəzeti, 6 dekabr 2022-ci il, № 266, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1404)
 30. 18 avqust 2023-cü il tarixli 2302 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 avqust 2023-cü il, “Azərbaycan” qəzeti, 19 avqust 2023-cü il, № 176, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1169)
+13 noyabr 2023-cü il tarixli 2349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 noyabr 2023-cü il, “Xalq” qəzeti, 14 noyabr 2023-cü il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1503)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2006-cı il tarixli 510 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bəndinin 5-ci abzası çıxarılmışdır.
@@ -156,6 +157,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^27]: 07 noyabr 2016-cı il tarixli 1100 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.9-cu bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
     1 may 2017-ci il tarixli 1353 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.10-cu bənd ləğv edilmişdir.
 [^28]: 14 dekabr 2017-ci il tarixli 1725 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
+    13 noyabr 2023-cü il tarixli 2349 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.10-cu bənd ləğv edilmişdir.
 [^29]: 26 iyun 2018-ci il tarixli 149 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.10-cu bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və aşağıdakı məzmunda 2.11-ci bənd əlavə edilmişdir.
     29 dekabr 2021-ci il tarixli 1536 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.11-ci bənddən “(birinci halda)” sözləri çıxarılmışdır.
 [^30]: 5 dekabr 2022-ci il tarixli 1894 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.11-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.12-ci bənd əlavə edilmişdir.
