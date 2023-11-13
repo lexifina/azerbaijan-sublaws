@@ -12,7 +12,9 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 may 2007-ci il
 № 583
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 sentyabr 2023-cü il, “Xalq” qəzeti, 3 sentyabr 2023-cü il, № 189)
+2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 sentyabr 2023-cü il, “Xalq” qəzeti, 3 sentyabr 2023-cü il, № 189, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1285)
+13 noyabr 2023-cü il tarixli 2350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 noyabr 2023-cü il, “Xalq” qəzeti, 14 noyabr 2023-cü il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1504)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədən “və “Telekommunikasiya haqqında” Azərbaycan Respublikası Qanununun 10.1-ci maddəsində” sözləri çıxarılmışdır.
+    13 noyabr 2023-cü il tarixli 2350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsindən “Poçt rabitəsi haqqında” Azərbaycan Respublikası Qanununun 11.2-ci maddəsində,” sözləri çıxarılmışdır.
