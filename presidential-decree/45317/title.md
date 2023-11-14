@@ -8,18 +8,16 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 iyul 2020-ci il
 № 1079
- | Azərbaycan Respublikası Prezidentinin 2020-ci il “1” iyul tarixli 1079 nömrəli Fərmanı ilə təsdiq edilmişdir
-Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri
-üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan
-lisenziyaların siyahısı
+ | Azərbaycan Respublikası Prezidentinin 2020-ci il 1 iyul tarixli 1079 nömrəli Fərmanı ilə təsdiq edilmişdir
+Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı
 Sıra nömrəsi | Fəaliyyət növünün adı
-1. | Rabitə xidmətləri:
+1. | Telekommunikasiya xidmətləri:[^1]
 1.1. | İP-telefoniya (internet telefoniya)
 1.2. | ölkədaxili telekommunikasiya kanallarının təşkili
 2. | Maye və təbii qaz təsərrüfatı obyektlərinin:
 2.1. | quraşdırılması
 2.2. | istismarı
-3. | Dağ-mədən işləri, dağ və buruq qazmalarının aparılması[^1]
+3. | Dağ-mədən işləri, dağ və buruq qazmalarının aparılması[^2]
 4. | Qaldırıcı qurğuların, metallurgiya avadanlığının, təzyiq altında işləyən qazanların, tutumların quraşdırılması və təmiri
 5. | Təhlükə potensiallı obyektlərdə istismar olunan avadanlığın və texniki qurğuların diaqnostikası və digər texniki yoxlamaların keçirilməsi
 6. | Tikintisinə icazə tələb olunan bina və qurğuların mühəndis-axtarış işləri:
@@ -52,7 +50,7 @@ Sıra nömrəsi | Fəaliyyət növünün adı
 7.11.3. | hündürlüyü 65 metrədək
 7.11.4. | tutumu 5 min nəfərədək
 8. | Tikintisinə icazə tələb olunan və barəsində məlumatlandırma icraatı tətbiq olunan bina və qurğuların layihələndirilməsi
- | Azərbaycan Respublikası Prezidentinin 2020-ci il “1” iyul tarixli 1079 nömrəli Fərmanı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Prezidentinin 2020-ci il 1 iyul tarixli 1079 nömrəli Fərmanı ilə təsdiq edilmişdir
 Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan icazələrin siyahısı
 Sıra nömrəsi | İcazənin adı
 1. | İxrac məqsədli neft-qaz fəaliyyətinə xüsusi iqtisadi rejimin tətbiqi haqqında şəhadətnamə
@@ -96,6 +94,8 @@ Sıra nömrəsi | İcazənin adı
 15.12. | dövlət və beynəlxalq əhəmiyyətli neft, qaz boru kəmərləri, tutumu 10 min kubmetr və daha artıq olan neft, neft və kimya məhsullarının saxlandığı qurğular
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 728)
+2. 14 noyabr 2023-cü il tarixli 2351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 noyabr 2023-cü il, “Azərbaycan” qəzeti, 15 noyabr 2023-cü il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1505)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı”nın 3-cü hissəsi ləğv edilmişdir.
+[^1]: 14 noyabr 2023-cü il tarixli 2351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı”nın 1-ci hissəsində “Rabitə” sözü “Telekommunikasiya” sözü ilə əvəz edilmişdir.
+[^2]: 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı”nın 3-cü hissəsi ləğv edilmişdir.
