@@ -130,7 +130,7 @@ Hərbi xidmətə münasibətiniz, hərbi rütbəniz və verildiyi tarix (gün, a
 Cinayət məsuliyyətinə cəlb edilmisinizsə, nə vaxt və hansı əmələ görə
 Əlavə etmək istədiyiniz məlumat
 Şəxsiyyət vəsiqənizin seriyası, nömrəsi__________________________________________________
-Fərdi identifikasiya nömrəniz (FİN)_____________________________________________________ Dövlət sosial sığorta sistemində sosial sığorta nömrəniz (SSN)__________________________[^4]
+Fərdi identifikasiya nömrəniz (FİN)_____________________________________________________ Sosial sığorta nömrəniz (SSN)__________________________[^4]
 Qeydiyyatda olduğunuz ünvan və ev telefonu ___________________________________________
 Faktiki yaşadığınız ünvan və ev telefonu _______________________________________________
 İş tel.: _______________________________ Mob.tel.: _____________________________
@@ -213,11 +213,13 @@ Verildiyi tarix | Kimə | İmza | Telefon nömrəsi | Qaytarıldığı tarix
 2. 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 30 dekabr 2020-ci il, № 276, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, I kitab, maddə 1480)
 3. 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 579)
 4. 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 323)
+5. 18 noyabr 2023-cü il tarixli 2360 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2023-cü il, “Xalq” qəzeti, 19 noyabr 2023-cü il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1514)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.3.8-ci yarımbəndinə “verilməsi” sözündən sonra “, aşağı salınması və onlardan məhrum edilməsi” sözləri əlavə edilmişdir.
 [^2]: 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.4.6-cı yarımbənd ləğv edilmişdir.
 [^3]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 2 nömrəli əlavə – “Kadrlar uçotunun şəxsi vərəqəsi”nin “Təhsiliniz” hissəsindən “ilk” sözü çıxarılmışdır.
 [^4]: 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2 nömrəli əlavəyə “Fərdi identifikasiya nömrəniz (FİN)” sözlərindən sonra yeni məzmunda sətir əlavə edilmişdir.
+    18 noyabr 2023-cü il tarixli 2360 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 2 nömrəli əlavə – “Kadrlar uçotunun şəxsi vərəqəsi”nin “Dövlət sosial sığorta sistemində sosial sığorta nömrəniz (SSN)” sətrində “Dövlət sosial sığorta sistemində sosial” sözləri “Sosial” sözü ilə əvəz edilmişdir.
 [^5]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Ümumi məlumat” hissəsinin 5-ci bəndindən “ilk” sözü çıxarılmışdır.
 [^6]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Hərbi qeydiyyat barədə məlumat” hissəsinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
