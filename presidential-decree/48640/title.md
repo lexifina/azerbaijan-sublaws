@@ -13,7 +13,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.2.3. bu Fərmanın 3.2.2-ci yarımbəndində nəzərdə tutulan, 2020-ci və 2021-ci illər ərzində yaşayış sahəsinə ehtiyacı olan qismində uçota alınmış şəxslər;
 3.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 4. Müəyyən edilsin ki, bu Fərmanın 1-ci hissəsində nəzərdə tutulan mənzillərin satışına aşağıdakı hallarda yol verilir:
-4.1. həmin mənzillərin sayı yaşayış sahəsinə ehtiyacı olan qismində uçota alınmış bu Fərmanın 3.2.1 – 3.2.3-cü yarımbəndlərində nəzərdə tutulan şəxslərin, eləcə də bu Fərman qüvvəyə mindiyi günədək yaşayış sahəsinə ehtiyacı olan qismində uçotda olan gözdən əlilliyi müəyyən edilmiş şəxslərin, habelə uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş məzunlarının sayından artıq olduqda;
+4.1. həmin mənzillərin sayı yaşayış sahəsinə ehtiyacı olan qismində uçota alınmış bu Fərmanın 3.2.1 – 3.2.3-cü yarımbəndlərində nəzərdə tutulan şəxslərin, eləcə də bu Fərman qüvvəyə mindiyi günədək yaşayış sahəsinə ehtiyacı olan qismində uçotda olan gözdən əlilliyi müəyyən edilmiş şəxslərin, habelə uşaqlar üçün sosial xidmət müəssisələrinin, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərinin valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş məzunlarının sayından artıq olduqda;[^1]
 4.2. həmin mənzillərin Azərbaycan Respublikasının Mənzil Məcəlləsinə uyğun olaraq müəyyən edilmiş yaşayış sahəsinin ayrılma norması nəzərə alınmaqla bu Fərmanın 3.2.1 – 3.2.3-cü yarımbəndlərində nəzərdə tutulan şəxslərə verilməsi mümkün olmadıqda.
 5. Yerli icra hakimiyyəti orqanları bu Fərmanın 3.2.3-cü yarımbəndində göstərilən şəxslər barədə məlumatları Nazirliyə təqdim etsinlər.
 6. Bu Fərmanın 1-ci hissəsi və 3.1-ci bəndi bu Fərmanın 2.1-ci bəndində nəzərdə tutulan qayda ilə eyni gündə qüvvəyə minir.
@@ -21,3 +21,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 dekabr 2021-ci il
 № 1487
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+18 noyabr 2023-cü il tarixli 2358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2023-cü il, “Azərbaycan” qəzeti, 19 noyabr 2023-cü il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1512)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 noyabr 2023-cü il tarixli 2358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-ci bənddə “və təhsil müəssisələrinin valideynlərini itirmiş və” sözləri “, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərinin valideynlərini itirmiş və ya” sözləri ilə əvəz edilmişdir.
