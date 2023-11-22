@@ -1208,7 +1208,7 @@ e) metal çənlərin və qazanların içərisində daşınma transformator və t
 8.7.3. Maye məişət tullantıları neftvurma stansiyalarının təmizləyici qurğularında utilizasiya olunmalıdır, təmizləyici qurğular olmadığı halda ixtisaslaşdırılmış təşkilatlara təhvil verilməlidir.
 8.7.4. Ətraf mühitin mühafizəsi üzrə səlahiyyətli orqanların razılığı olmadan hər hansı növ tullantıların özbaşına utilizə olunması, boşaldılması, yerləşdirilməsi və basdırılması qadağandır.
 8.7.5. Bütün növ tullantıların xüsusi ayrılmış yerlərdən kənarda yandırılma üsulu ilə utilizasiya edilməsi qadağandır.
-8.7.6. Magistral neft kəmərlərinin obyektlərinin istismarı prosesində əmələ gələn istehsalat və məişət tullantılarına aiddir:
+8.7.6. Magistral neft kəmərlərinin obyektlərinin istismarı prosesində əmələ gələn tullantılara aiddir:[^2]
 - istehsalat prosesi zamanı əmələ gəlmiş və öz istehlak xassələrini bütöv və ya qismən itirmiş xammal qalıqları, materiallar, yarımfabrikatlar;
 - su, mexaniki qarışıqlar və üzvi kamponentlərlə çirklənmiş işlənmiş motor yağları;
 - motor yağları və benzin fraksiyalarının saxlanıldığı çənlərin təmizlənməsi nəticəsində əmələ gəlmiş şlam;
@@ -1220,8 +1220,8 @@ e) metal çənlərin və qazanların içərisində daşınma transformator və t
 8.7.9. MNK obyektinin ətraf mühitin mühafizəsi xidməti bilavasitə aşağıdakı tədbirlərin həyata keçirilməsində iştirak edir:
 - tullantıların azaldılmasına yönəldilmiş işlər;
 - az və tam tullantısız texnologiyaların tətbiq edilməsi.
-8.7.10. Müəssisənin məişət və istehsalat tullantıları ləğv olunmalıdır, yəni utilizasiya olunmalı, zərərsizləşdirilməli, müvafiq yerlərə uyğun yığılmalı və ya basdırılmalıdır.
-8.7.11. Tullantıların ləğv olunması normativ sənədlərə, istehsalat və məişət tullantılarının müasir utilizasiya texnologiyaları və üsullarına uyğun, onların sənaye meydançalarında yığılmasına və atmosfer havasının, yeraltı suların və yerin təkinin çirklənməsinə yol verməmək şərti ilə aparılmalıdır. Yerin relyefinə hər hansı növ tullantıları axıtmaq, tullantılardan zibillik, komalamaq yaratmaq qadağandır.
+8.7.10. Müəssisənin tullantıları ləğv olunmalıdır, yəni utilizasiya olunmalı, zərərsizləşdirilməli, müvafiq yerlərə uyğun yığılmalı və ya basdırılmalıdır.
+8.7.11. Tullantıların ləğv olunması normativ sənədlərə, tullantıların müasir utilizasiya texnologiyaları və üsullarına uyğun, onların sənaye meydançalarında yığılmasına və atmosfer havasının, yeraltı suların və yerin təkinin çirklənməsinə yol verməmək şərti ilə aparılmalıdır. Yerin relyefinə hər hansı növ tullantıları axıtmaq, tullantılardan zibillik, komalamaq yaratmaq qadağandır.
 8.7.12. MNK obyektinin ətraf mühitin mühafizəsi xidməti tullantıların növündən və həcmindən asılı olaraq, onların ləğv edilməsi üçün optimal üsullar müəyyən etməlidir:
 - yığılmış və gələcəkdə nəql üçün və digər müəssisələrdə emala yararlı olan tullantıların səmərəli istifadəsi;
 - anbarlarda və şlamyığıcı qurğularda tullantıların saxlanılması üçün elə şərait yaradılmalıdır ki, ekstremal hallarda belə çirkləndirici maddələrin su hövzələrinə və litosferə düşməsi istisna olunsun;
@@ -2612,6 +2612,8 @@ XIII. | Qış şəraitində işlərin görülməsi zamanı əlavə təhlükəsiz
  | Əlavə 19…………………………………………………………………………….. | 134
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 9 avqust 2023-cü il tarixli 20/01-030 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308091030, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+2. 13 noyabr 2023-cü il tarixli 20/01-036 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202311131036, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 9 avqust 2023-cü il tarixli 20/01-030 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308091030, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Magistral neft kəmərlərinin istismarında texniki təhlükəsizlik Qaydaları”nın 6.3.1.19-cu yarımbəndində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.
+[^2]: 13 noyabr 2023-cü il tarixli 20/01-036 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202311131036, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2023-cü il) ilə “Magistral neft kəmərlərinin istismarında texniki təhlükəsizlik Qaydaları”nın 8.7.6-cı yarımbəndində “istehsalat və məişət tullantılarına” sözləri “tullantılara”, 8.7.10-cu yarımbəndində “məişət və istehsalat tullantıları” sözləri “tullantıları”, 8.7.11-ci yarımbəndində “istehsalat və məişət tullantılarının” sözləri “tullantıların” sözləri ilə əvəz edilmişdir.

@@ -1,0 +1,11 @@
+AZƏRBAYCAN RESPUBLİKASININ FÖVQƏLADƏ HALLAR NAZİRLİYİNİN
+QƏRARI
+№ 20/01-036
+Bakı şəhəri | 13 noyabr 2023-cü il
+Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin 2023-cü il 13 aprel tarixli 20/01-020 nömrəli Qərarı ilə təsdiq edilmiş “Magistral neft kəmərlərinin istismarında texniki təhlükəsizlik Qaydaları”nda dəyişiklik edilməsi barədə
+“İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 928-VIQD nömrəli Qanununun tətbiqi və “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 26 oktyabr tarixli 3 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 27 iyul tarixli 2253 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 22 avqust tarixli 679s nömrəli Sərəncamının 5-ci hissəsinin icrası məqsədilə Azərbaycan Respublikası Prezidentinin 2006-cı il 19 aprel tarixli 394 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi haqqında Əsasnamə”nin 8.2.1-ci və 10.10.4-cü yarımbəndlərini rəhbər tutaraq
+qərara alıram:
+1. Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin 2023-cü il 13 aprel tarixli 20/01-020 nömrəli Qərarı ilə təsdiq edilmiş “Magistral neft kəmərlərinin istismarında texniki təhlükəsizlik Qaydaları”nın 8.7.6-cı yarımbəndində “istehsalat və məişət tullantılarına” sözləri “tullantılara”, 8.7.10-cu yarımbəndində “məişət və istehsalat tullantıları” sözləri “tullantıları”, 8.7.11-ci yarımbəndində “istehsalat və məişət tullantılarının” sözləri “tullantıların” sözləri ilə əvəz edilsin.
+2. Hüquq idarəsi (İlhamə Turabova) qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. Sənədlərlə və vətəndaşların müraciətləri ilə iş idarəsi (Nailə Mürsəliyeva) qərarın surətinin Hüquq idarəsinə və Sənayedə İşlərin Təhlükəsiz Görülməsi və Dağ-Mədən Nəzarəti Dövlət Agentliyinə çatdırılmasını təmin etsin.
+Nazir | Kəmaləddin Heydərov
