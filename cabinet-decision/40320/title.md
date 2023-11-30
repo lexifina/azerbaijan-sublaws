@@ -9,9 +9,9 @@ Bakı şəhəri, 16 oktyabr 2018-ci il
 Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi
 QAYDASI
 1. Ümumi müddəalar
-1.1. “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası” (bundan sonra – Qayda) “Azərbaycan Respublikasında gənclər siyasəti sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 7 mart tarixli 1871 nömrəli Fərmanının 7.2-ci bəndinin icrası məqsədi ilə hazırlanmışdır və gənclər siyasəti ilə bağlı proqram və layihələrin (bundan sonra – layihə) qrant maliyyələşdirilməsi üzrə müsabiqələrin (bundan sonra - müsabiqə) keçirilməsi qaydasını müəyyən edir.
-1.2. Müsabiqənin keçirilməsi barədə elan və onların nəticələri haqqında məlumatlar Azərbaycan Respublikası Gənclər Fondunun (bundan sonra - Fond) rəsmi internet saytında yerləşdirilir və bu barədə kütləvi informasiya vasitələri ilə ictimaiyyətə məlumat verilir.
-1.3. Müsabiqənin keçirilməsi müddəti (başlama və bitmə tarixi) Fondun Müşahidə Şurası (bundan sonra - Şura) tərəfindən müəyyən edilir.
+1.1. “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası” (bundan sonra – Qayda) “Azərbaycan Respublikasında gənclər siyasəti sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 7 mart tarixli 1871 nömrəli Fərmanının 7.2-ci bəndinin icrası məqsədi ilə hazırlanmışdır və gənclər siyasəti ilə bağlı proqram və layihələrin (bundan sonra – layihə) qrant maliyyələşdirilməsi üzrə müsabiqələrin (bundan sonra – müsabiqə) keçirilməsi qaydasını müəyyən edir.
+1.2. Müsabiqənin keçirilməsi barədə elan və onların nəticələri haqqında məlumatlar Azərbaycan Respublikası Gənclər Fondunun (bundan sonra – Fond) rəsmi internet saytında yerləşdirilir və bu barədə mediada ictimaiyyətə məlumat verilir.[^1]
+1.3. Müsabiqənin keçirilməsi müddəti (başlama və bitmə tarixi) Fondun Müşahidə Şurası (bundan sonra – Şura) tərəfindən müəyyən edilir.
 2. Əsas anlayışlar
 2.1. Bu Qaydanın məqsədləri üçün aşağıdakı əsas anlayışlardan istifadə edilir:
 2.1.1. yerli layihələr – Azərbaycan Respublikasında dövlət qeydiyyatına alınmış gənclər təşkilatlarının Azərbaycan Respublikasının ərazisində həyata keçirdiyi layihələr (bundan sonra - “A” kateqoriyası);
@@ -52,7 +52,7 @@ QAYDASI
 4.11. Siyasi, xeyriyyə, kommersiya və dini fəaliyyəti nəzərdə tutan layihələr Fond tərəfindən maliyyələşdirilmir.
 5. Layihələrin ekspertizası və qiymətləndirilməsi
 5.1. Müsabiqəyə təqdim olunan bütün layihələr ekspertizadan keçirilir. Ekspertizanın əsas məqsədi təqdim olunmuş layihələrin məzmununun və onların yerinə yetirilməsi imkanlarının qiymətləndirilməsindən və maliyyələşdirilməsinin məqsədəuyğunluğunun müəyyən edilməsindən ibarətdir.
-5.2. Müsabiqəyə təqdim olunan layihələr 30 (otuz) iş günü müddətində ekspertizadan keçirilir və müsabiqənin nəticələri barədə Fondun rəsmi internet saytı və digər kütləvi informasiya vasitələri ilə ictimaiyyətə məlumat verilir.
+5.2. Müsabiqəyə təqdim olunan layihələr 30 (otuz) iş günü müddətində ekspertizadan keçirilir və müsabiqənin nəticələri barədə Fondun rəsmi internet saytı və mediada ictimaiyyətə məlumat verilir. [^2]
 5.3. Layihələrin qiymətləndirmə meyarları və hər qrant müsabiqəsi üzrə mövzuların siyahısı Şura tərəfindən təsdiq edilir.
 5.4. Müsabiqəyə təqdim olunmuş layihələrin ekspertizası iki mərhələdə həyata keçirilir:
 5.4.1. layihələrin ilkin ekspertizası;
@@ -98,3 +98,6 @@ QAYDASI
 7.8. Fond hesabatların yoxlanılması zamanı layihənin icrası və nəticələri barədə daha ətraflı təsəvvür əldə etmək üçün qrant alandan Şuranın müəyyən etdiyi siyahıda göstərilən sənədlərlə yanaşı, əlavə məlumat və (və ya) sənədlər tələb etmək hüququna malikdir.
 7.9. Fond hesabatları yoxladıqdan sonra onları təsdiq edir və bu barədə qrant alanı elektron məktub və digər vasitələrlə məlumatlandırır.
 Qeyd. Bu Qaydada dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+
+[^1]: 3 noyabr 2023-cü il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 1.2-ci bəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^2]: 3 noyabr 2023-cü il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 5.2-ci bəndində “digər kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
