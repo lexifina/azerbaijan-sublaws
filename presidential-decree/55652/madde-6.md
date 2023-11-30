@@ -1,0 +1,2 @@
+Maddə 6
+Gözlənilməz halların yaranmasına gətirib çıxara biləcək şərait: buraxılış məntəqələrində nəqliyyat vasitələrinin növbələrinin yaranması; fors-major hallar (yanğın, sel, zəlzələ və digər təbii fəlakətlər); buraxılış məntəqəsinin ərazisində olan mallar və nəqliyyat vasitələrindən həyat üçün təhlükəli olan bioloji, kimyəvi və ya radioaktiv maddələrin ətraf mühitə yayılması; qəza və ya buraxılış məntəqələrində sistemlərin işinin dayanması.
