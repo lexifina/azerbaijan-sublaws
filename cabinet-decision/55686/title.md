@@ -1,0 +1,12 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 17 iyul tarixli 229 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında kritik informasiya infrastrukturunun təhlükəsizliyinin təmin edilməsi qaydaları”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 11 aprel tarixli 861-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1998-ci il 19 iyun tarixli 729 nömrəli, “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 may tarixli 539-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1998-ci il 19 iyun tarixli 729 nömrəli və “Kritik informasiya infrastrukturunun təhlükəsizliyinin təmin edilməsi sahəsində bəzi tədbirlər haqqında” 2021-ci il 17 aprel tarixli 1315 nömrəli fərmanlarında dəyişiklik edilməsi barədə” 2022-ci il 5 iyul tarixli 1738 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 23 may tarixli 2145 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 17 iyul tarixli 229 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023, № 7, maddə 1068) ilə təsdiq edilmiş “Azərbaycan Respublikasında kritik informasiya infrastrukturunun təhlükəsizliyinin təmin edilməsi qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+1. 5.1-ci bənddə “yerləşdirilir” sözü “yerləşdirilməsi təmin edilir” sözləri ilə əvəz edilsin.
+2. 7.5-ci bənddə “yerləşdirilməsi təmin olunur” sözləri “yerləşdirilməsini təmin edir” sözləri ilə əvəz edilsin.
+3. Aşağıdakı məzmunda 8.4.3-1-ci yarımbənd əlavə edilsin:
+“8.4.3-1. kritik informasiya infrastrukturunun təhlükəsizliyi üzrə tələblərə riayət olunmasını kritik informasiya infrastrukturu subyektindən tələb etmək;”.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 2 dekabr 2023-cü il
+№ 431
