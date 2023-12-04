@@ -121,10 +121,13 @@ Sıra №-si | Qurumun adı
 10. | Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi
 11. | Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti
 12. | Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti[^2]
+13. [^3] | Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 29 dekabr 2022-ci il, “Xalq” qəzeti, 30 dekabr 2022-ci il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1557)
 2. 1 iyun 2023-cü il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2023-cü il, “Xalq” qəzeti, 4 iyun 2023-cü il, № 117, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 839)
+3. 2 dekabr 2023-cü il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 dekabr 2023-cü il, “Xalq” qəzeti, 5 dekabr 2023-cü il, № 265, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1765)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 iyun 2023-cü il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”nin 1.3-cü bəndində “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxsdir” sözləri “İnnovasiyalar Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətdir” sözləri ilə əvəz edilmişdir.
 [^2]: 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə - “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 11-ci və 12-ci sətirlər əlavə edilmişdir.
+[^3]: 2 dekabr 2023-cü il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 13-cü sətir əlavə edilmişdir.
