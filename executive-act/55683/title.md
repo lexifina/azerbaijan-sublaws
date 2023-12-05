@@ -1,0 +1,14 @@
+AZƏRBAYCAN RESPUBLİKASI EKOLOGİYA VƏ TƏBİİ SƏRVƏTLƏR NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ 3/01
+Bakı şəhəri | 22 noyabr 2023-cü il
+Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin 2003-cü il 01 iyul tarixli 419/ü nömrəli Əmri ilə təsdiq edilmiş “İstehsal prosesində və xidmət sahələrində əmələ gələn tullantıların inventarlaşdırılması qaydası və təsnifat (klassifikasiya) sistemi haqqında Təlimat” da dəyişiklik edilməsi barədə
+“İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 928-VIQD nömrəli Qanununun tətbiqi və “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 26 oktyabr tarixli 3 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 27 iyul tarixli 2253 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 22 avqust tarixli 679s nömrəli Sərəncamının 5-ci hissəsinin icrasının təmin edilməsi məqsədilə Azərbaycan Respublikası Prezidentinin 2020-ci il 27 mart tarixli 975 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi haqqında Əsasnamə”nin 5.11.6-cı yarımbəndini rəhbər tutaraq, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyinin Kollegiyası
+QƏRARA ALIR:
+1. Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən 2003-cü il 14 iyul tarixli 2986 nömrəli şəhadətnamə verilməklə dövlət qeydiyyatına alınmış Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin 2003-cü il 01 iyul tarixli 419/ü nömrəli Əmri ilə təsdiq edilmiş “İstehsal prosesində və xidmət sahələrində əmələ gələn tullantıların inventarlaşdırılması qaydası və təsnifat (klassifikasiya) sistemi haqqında Təlimat”da dəyişiklik təsdiq edilsin (əlavə olunur).
+2. Hüquq və insan resursları şöbəsi (Aynurə Kərimova) bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 (üç) gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
+3. bu Qərarın surətinin aidiyyəti üzrə çatdırılması təmin edilsin.
+Kollegiyanın sədri | Muxtar Babayev
+ | Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Kollegiyasının “22” “noyabr” 2023-cü il tarixli “3/01” nömrəli qərarı ilə təsdiq edilmişdir.
+Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin 2003-cü il 01 iyul tarixli 419/ü nömrəli Əmri ilə təsdiq edilmiş “İstehsal prosesində və xidmət sahələrində əmələ gələn tullantıların inventarlaşdırılması qaydası və təsnifat (klassifikasiya) sistemi haqqında Təlimat”da dəyişiklik:
+1. 1.1-ci bənddə “İstehsalat və məişət tullantıları” sözləri “Tullantılar” sözü ilə əvəz edilsin.
