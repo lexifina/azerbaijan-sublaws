@@ -50,7 +50,7 @@ Siyahısı
 4. Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi.
 5. “Şəki Su Elektrik Stansiyası” Açıq Səhmdar Cəmiyyəti.
 6. “Çiçəkli SES” Açıq Səhmdar Cəmiyyəti.
-7. “Azalternativenerji” Məhdud Məsuliyyətli Cəmiyyəti.
+7. “Azalternativenerji” Məhdud Məsuliyyətli Cəmiyyəti. [^1]
 8. “Təmiz Şəhər” ASC-nin Bakı Bərk Məişət Tullantılarının Yandırılması Zavodu.
 9. "Muğan SES" ASC (elektrik enerjisinin topdan və pərakəndə satışından əldə olunan gəlirdən).
 10. “Alten Qrup” Məhdud Məsuliyyətli Cəmiyyəti (elektrik enerjisinin topdan və pərakəndə satışından əldə olunan gəlirdən).
@@ -84,3 +84,8 @@ artıq ödəmə | borc
  | Baş mühasib
  |  |  | (adı, soyadı) |  | (imza)
  |  |  |  |  |  |  | M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 noyabr 2023-cü il tarixli 3-15/3-378/2023 nömrəli Azərbaycan Respublikası Energetika Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202311233378, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 dekabr 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 noyabr 2023-cü il tarixli 3-15/3-378/2023 nömrəli Azərbaycan Respublikası Energetika Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202311233378, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 dekabr 2023-cü il) ilə “Elektrik, istilik enerjisi və qaz təchizatı sahələrində fəaliyyət göstərən müəssisələrin Enerji Məsələlərini Tənzimləmə Agentliyinə ödədikləri haqqın məbləğinin hesablanması və ödənilməsi Qaydası”na 1 nömrəli əlavə - “Enerji Məsələlərini Tənzimləmə Agentliyinə haqq ödəməli olan müəssisələrin Siyahısı”nın 7-ci hissəsi ləğv edilmişdir.
