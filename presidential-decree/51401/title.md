@@ -15,7 +15,8 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 8 sentyabr 2022-ci il
 № 1842
  | Azərbaycan Respublikası Prezidentinin 2022-ci il 8 sentyabr tarixli 1842 nömrəli Fərmanı ilə təsdiq edilmişdir
-Azərbaycan Yerüstü Nəqliyyat Agentliyinin NİZAMNAMƏSİ
+Azərbaycan Yerüstü Nəqliyyat Agentliyinin
+NİZAMNAMƏSİ
 1. Ümumi müddəalar
 1.1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra – Nazirlik) tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi (bundan sonra – Agentlik) avtomobil nəqliyyatı sahəsində (bundan sonra – müvafiq sahə) tənzimləməni, Azərbaycan Respublikasında avtomobil nəqliyyatı ilə daşımalara və digər avtomobil nəqliyyatı xidmətlərinə ehtiyacın təmin edilməsini, beynəlxalq və ölkədaxili sərnişin və yük daşımalarına dair qayda və tələblərə, habelə bu sahədə Azərbaycan Respublikasının normativ hüquqi aktlarının və tərəfdar çıxdığı beynəlxalq müqavilələrin müddəalarına riayət edilməsinə nəzarəti (Bakı şəhərinin inzibati ərazisində ümumi istifadədə olan nəqliyyat vasitələri ilə müntəzəm sərnişindaşıma və taksi minik avtomobilləri ilə sərnişindaşıma sahəsində tənzimləmə və nəzarət istisna olmaqla) həyata keçirən publik hüquqi şəxsdir.
 1.2. Agentlik öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
@@ -162,7 +163,7 @@ Azərbaycan Yerüstü Nəqliyyat Agentliyinin NİZAMNAMƏSİ
 4.12.5. İdarə Heyətinin qərarları, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.13. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Agentliyin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
-5.1. Agentliyin nizamnamə fondunun məbləği 5 642 390 (beş milyon altı yüz qırx iki min üç yüz doxsan) manatdır.
+5.1. Agentliyin nizamnamə fondunun məbləği 245 157 852,36 (iki yüz qırx beş milyon yüz əlli yeddi min səkkiz yüz əlli iki manat otuz altı qəpik) manatdır.[^4]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, kreditlərdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə olunmuş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
@@ -180,10 +181,12 @@ Azərbaycan Yerüstü Nəqliyyat Agentliyinin NİZAMNAMƏSİ
 Agentliyin yenidən təşkilini və ləğvini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 avqust 2023-cü il tarixli 2300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 avqust 2023-cü il, “Azərbaycan” qəzeti, 20 avqust 2023-cü il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1167)
+2. 7 dekabr 2023-cü il tarixli 2376 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 dekabr 2023-cü il, “Xalq” qəzeti, 8 dekabr 2023-cü il, № 268, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1637)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 avqust 2023-cü il tarixli 2300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nin 3.1.6-cı yarımbənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     3.1.6. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının 2016-cı il 15 mart tarixli 176-VQ nömrəli Qanununa 3 nömrəli əlavə – “Sahibkarlıq fəaliyyətinə verilən icazələrin siyahısı”nın 31-ci, 32-ci (xarici dövlətlərdə qeydiyyatda olan avtonəqliyyat vasitələrinə “İcazə” blanklarının dövlət sərhədinin buraxılış məntəqələrində verildiyi hallar istisna olmaqla), 33-cü, 35-ci, 36-cı, Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilmiş hallar istisna olmaqla 34-cü və 37-ci maddələrində nəzərdə tutulmuş icazələri vermək, icazə şərtlərinə əməl olunmasına nəzarət etmək;
 [^2]: 18 avqust 2023-cü il tarixli 2300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nin 3.1.22-ci yarımbəndə “məntəqələrinin,” sözündən sonra “avtomobil nəqliyyatı parklarının,” sözləri əlavə edilmişdir.
 [^3]: 18 avqust 2023-cü il tarixli 2300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nin 3.1.25-ci yarımbənddən “və ölkədaxili (şəhərlərarası və rayonlararası)” sözləri çıxarılmışdır.
+[^4]: 7 dekabr 2023-cü il tarixli 2376 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Yerüstü Nəqliyyat Agentliyinin Nizamnaməsi”nin 5.1-ci bəndində “5 642 390 (beş milyon altı yüz qırx iki min üç yüz doxsan)” sözləri “245 157 852,36 (iki yüz qırx beş milyon yüz əlli yeddi min səkkiz yüz əlli iki manat otuz altı qəpik)” sözləri ilə əvəz edilmişdir.
