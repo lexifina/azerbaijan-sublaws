@@ -1,0 +1,12 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 54/11
+Bakı şəhəri 27 noyabr 2023-cü il
+“Ovçuluq təsərrüfatları haqqında” 2-(ovçuluq) №-li illik rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 1 oktyabr tarixli 113/11 nömrəli qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Sığorta fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 6 iyul tarixli 948-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Sığorta fəaliyyəti haqqında” Azərbaycan Respublikasının 2007-ci il 25 dekabr tarixli 519-IIIQ nömrəli Qanununun tətbiq edilməsi barədə” 2008-ci il 13 mart tarixli 735 nömrəli, “Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi publik hüquqi şəxsin yaradılması haqqında” 2016-cı il 11 aprel tarixli 860 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 31 iyul tarixli 2266 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 22 avqust tarixli 701s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 1 oktyabr tarixli 113/11 nömrəli qərarı ilə təsdiq edilmiş “Ovçuluq təsərrüfatları haqqında” 2-(ovçuluq) №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “I bölmə. Vəhşi heyvanların və quşların yetişdirilməsinə və qorunmasına, ovçuluq təsərrüfatının uçotunun aparılmasına çəkilən xərclər, ovçuluq ərazisinin sahəsi və işçilərin sayı” bölməsinin 05-ci sətrə dair hissəsinin üçüncü abzasından “(Dövlət Sığorta Nəzarəti Agentliyi tərəfindən bu məqsədlər üçün ayrılmış vəsaitdən başqa)” sözləri çıxarılsın.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Aparatın Kənd təsərrüfatı statistikası şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+4. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədr | Tahir Budaqov
