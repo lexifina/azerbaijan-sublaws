@@ -60,7 +60,7 @@ QAYDALARI
 6.7.1. gömrük prosedurları əsasında gömrük qanunvericiliyinə riayət olunmasını təmin etmək məqsədi ilə nəzarət tədbirlərinin həyata keçirilməsi;
 6.7.2. gömrük sərhəd buraxılış məntəqələrindən keçirilən malların və nəqliyyat vasitələrinin sənədlərinin, o cümlədən malların baytarlıq, fitosanitar və sanitariya nəzarəti məqsədi ilə sənədlərin, həmçinin Azərbaycan Respublikasının üzv olduğu beynəlxalq konvensiyalarla və müqavilələrlə müəyyən olunmuş sənədlərin yoxlanılmasının həyata keçirilməsi;
 6.7.3. gömrük orqanlarına təqdim edilmiş malların və nəqliyyat vasitələrinin sənədlərdə göstərilən məlumatlarla uyğunluğunun müəyyən edilməsi;
-6.7.4. yol vergilərinin hesablanması, icazə blanklarının verilməsi və onlara nəzarət;
+6.7.4. yol vergilərinin hesablanması, icazə blanklarının verilməsi və onlara nəzarət;[^3]
 6.7.5. ödənilməli olan gömrük ödənişlərinin alınmasının təmin edilməsi;
 6.7.6. əqli mülkiyyət hüquqlarının qorunması üzrə bu Qaydaların 8.7-ci və 9.3-cü bəndləri ilə müəyyən edilmiş tədbirlərin həyata keçirilməsi;
 6.7.7. gömrük nəzarətinin həyata keçirilməsi məqsədi ilə qanunvericiliklə müəyyən olunmuş digər tədbirlərin görülməsi.
@@ -91,7 +91,7 @@ QAYDALARI
 8.7.4. qanunvericilikdə nəzərdə tutulmuş hallarda malların gömrük sərhədindən keçirilməsi üçün icazə sənədlərinin və ya məlumatların mövcudluğunun yoxlanılması;
 8.7.5. qanunvericilikdə nəzərdə tutulmuş hallarda sənədli nəzarəti həyata keçirən gömrük orqanının vəzifəli şəxsi tərəfindən malların və nəqliyyat vasitələrinin gömrük yoxlanılması (gömrük yoxlanılması sənədli nəzarəti həyata keçirən gömrük orqanının vəzifəli şəxsinin tapşırığına əsasən, sənədli nəzarət mərhələsində gömrük hərəkətlərini aparan gömrük orqanının digər vəzifəli şəxsi və ya məlumatlandırma və qeydiyyat mərhələsində gömrük hərəkətlərini aparan gömrük orqanının vəzifəli şəxsi tərəfindən həyata keçirilə bilər);
 8.7.6. mallar beynəlxalq yük daşınması kitabçası istifadə edilməklə daşındıqda, onların "Beynəlxalq yük daşınması kitabçası tətbiq etməklə beynəlxalq yük daşımaları haqqında 1975-ci il tarixli Konvensiya"nın tələblərinə uyğunluğu əsasında beynəlxalq yük daşınması kitabçasının rəsmiləşdirilməsi.
-8.8. Gömrük orqanlarına həvalə edilmiş beynəlxalq avtomobil daşımalarını tənzimləyən "icazə" blanklarının verilməsinə nəzarəti və bu sahədə qanunvericiliyin tələblərinə riayət olunmasını təmin etmək məqsədi ilə aşağıdakılar həyata keçirilir:
+8.8. Beynəlxalq avtomobil daşımaları sahəsində qanunvericiliyin tələblərinə riayət olunmasını təmin etmək məqsədi ilə aşağıdakılar həyata keçirilir:[^4]
 8.8.1. "icazə" blanklarının verilməsi və buna görə "Dövlət rüsumu haqqında" Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumunun alınması;
 8.8.2. yol vergilərinin hesablanması;
 8.8.3. beynəlxalq avtomobil daşımalarına aid Azərbaycan Respublikası ilə hökumətlərarası sazişi olan xarici dövlətlərin yük və sərnişin avtomobil daşıyıcıları üçün giriş-çıxış və tranzit keçid hüququnu müəyyənləşdirən kvotaların və beynəlxalq icazələrin, həmçinin müntəzəm sərnişin daşımalarında qabaqcadan müəyyən edilmiş marşrut və hərəkət cədvəlinin yoxlanılaraq qeydə alınması.
@@ -129,13 +129,17 @@ QAYDALARI
 11.1.5. gömrük ödənişlərinə nəzarət;
 11.1.6. gömrük baxışı;
 11.1.7. gömrük bəyannamələrinin Gömrük Məcəlləsinin 151-ci maddəsi ilə müəyyən edilmiş şərtlərə uyğunluğunun yoxlanılması və təsdiqi.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^3]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^5]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 637)
 2. 11 oktyabr 2016-cı il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 19 oktyabr 2016-cı il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 10, maddə 1726)
 3. 17 may 2018-ci il tarixli 221 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2018-ci il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 4, maddə 1128)
+4. 15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 dekabr 2023-cü il, “Xalq” qəzeti, 17 dekabr 2023-cü il, № 276, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1789)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 oktyabr 2016-cı il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”na yeni məzmunda 5.3-cü bənd əlavə edilmişdir.
 [^2]: 17 may 2018-ci il tarixli 221 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın 6.6-cı bəndində “Gömrük Məcəlləsində nəzərdə tutulmuş qaydada mallara və nəqliyyat vasitələrinə dair ilkin məlumatlar təqdim oluna bilər” sözləri “Gömrük Məcəlləsinin 131.1-ci maddəsində nəzərdə tutulmuş məlumatlar təqdim edilməlidir” sözləri ilə əvəz edilmişdir.
-[^3]: 01 may 2015-ci il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarıilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^3]: 15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın 6.7.4-cü yarımbəndindən “, icazə blanklarının verilməsi” sözləri çıxarılmışdır.
+[^4]: 15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın 8.8-ci bəndində “Gömrük orqanlarına həvalə edilmiş beynəlxalq avtomobil daşımalarını tənzimləyən “icazə” blanklarının verilməsinə nəzarəti və bu sahədə” sözləri “Beynəlxalq avtomobil daşımaları sahəsində” sözləri ilə əvəz edilmişdir.
+[^5]: 01 may 2015-ci il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarıilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+    15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük nəzarətinin həyata keçirilməsi Qaydaları”nın 8.8.1-ci yarımbəndi və “Qeyd” hissəsi ləğv edilmişdir.

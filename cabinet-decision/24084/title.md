@@ -108,9 +108,11 @@ Q A Y D A L A R I
 5.7. Gömrük orqanı həddən artıq sorğu aldıqda və bu səbəbdən məlumatı hazırlamaq üçün əlavə vaxt tələb olunduqda və ya sorğunun mahiyyətini dəqiqləşdirmək, yaxud məlumatın aydınlaşdırılması üçün çoxsaylı sənədləri araşdırmaq lazım gəldikdə, nəzərdə tutulmuş icra müddətini əlavə olaraq 7 (yeddi) iş günü də uzada bilər.
 5.8. Gömrük orqanı şəxsə səbəblərini göstərməklə, müddətin uzadılması barədə 5 (beş) iş günü ərzində məlumat verir.
 5.9. Sorğu ilə bağlı məlumatlar şəxslərə ödənişsiz verilir.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər. [^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^1]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 647)
+2. 15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 dekabr 2023-cü il, “Xalq” qəzeti, 17 dekabr 2023-cü il, № 276)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 01 may 2015-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarına, hüquqi və fiziki şəxslərə gömrük məsələləri üzrə məlumatların verilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+    15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarına, hüquqi və fiziki şəxslərə gömrük məsələləri üzrə məlumatların verilməsi Qaydaları”nın 2.6.1.7-ci yarımbəndi və “Qeyd” hissəsi ləğv edilmişdir.
