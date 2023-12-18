@@ -1,0 +1,2 @@
+Maddə 3
+Bu Anlaşma Memorandumu çərçivəsində məsləhətləşmələr, növbə ilə Bakı və Bağdad şəhərlərində və xarici işlər nazirləri səviyyəsində və ya hər iki xarici işlər nazirliklərinin yüksək səviyyəli rəsmiləri arasında ehtiyac yarandığı təqdirdə keçirilə bilər. Məsləhətləşmələrin gündəliyi, tarixləri və yeri və nümayəndə heyətlərinin tərkibi Tərəflərdən birinin təşəbbüsü ilə diplomatik kanallar vasitəsilə müəyyən edilir.
