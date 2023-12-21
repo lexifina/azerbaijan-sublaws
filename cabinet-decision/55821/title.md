@@ -1,0 +1,8 @@
+“Xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınması Qaydaları”nın təsdiq edilməsi və “Xarici dövlətlərin ali təhsil sahəsində ixtisaslarının tanınması və ekvivalentliyinin müəyyən edilməsi (nostrifikasiyası) Qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 13 may tarixli 64 nömrəli Qərarının ləğv edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 3 fevral tarixli 34 nömrəli Qərarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınması Qaydaları”nın təsdiqi və “Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli 156 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 18 avqust tarixli 2306 nömrəli Fərmanının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınması Qaydaları”nın təsdiq edilməsi və “Xarici dövlətlərin ali təhsil sahəsində ixtisaslarının tanınması və ekvivalentliyinin müəyyən edilməsi (nostrifikasiyası) Qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 13 may tarixli 64 nömrəli Qərarının ləğv edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 3 fevral tarixli 34 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023, № 2, maddə 297) 1-3-cü hissələri ləğv edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 20 dekabr 2023-cü il
+№ 458

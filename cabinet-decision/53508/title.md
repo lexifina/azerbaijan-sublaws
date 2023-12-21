@@ -13,7 +13,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.8. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti;
 2.9. Azərbaycan Respublikasının Dövlət Sərhəd Xidməti;
 2.10. Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi.
-3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi EHİS vasitəsilə bu Qərarın 2-ci hissəsində nəzərdə tutulmuş dövlət orqanlarının (qurumlarının) informasiya sistemlərinin və ehtiyatlarının Azərbaycan Respublikası Elm və Təhsil Nazirliyinin “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə inteqrasiyasını bir ay müddətində təmin etsin.
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi EHİS vasitəsilə bu Qərarın 2-ci hissəsində nəzərdə tutulmuş dövlət orqanlarının (qurumlarının) informasiya sistemlərinin və ehtiyatlarının Azərbaycan Respublikası Elm və Təhsil Nazirliyinin “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”nə inteqrasiyasını bir ay müddətində təmin etsin. [^1]
 4. “Xarici dövlətlərin ali təhsil sahəsində ixtisaslarının tanınması və ekvivalentliyinin müəyyən edilməsi (nostrifikasiyası) Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 13 may tarixli 64 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 5, maddə 249; 2009, № 6, maddə 491; 2020, № 9, maddə 1219) ləğv edilsin.
 5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
 6. Bu Qərar 2023-cü il martın 1-dən qüvvəyə minir.
@@ -234,3 +234,8 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 65. | 060650 | Yanğın təhlükəsizliyi mühəndisliyi
 66. | 060651 | Fövqəladə hallar və həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi
 67. | 060652 | Kosmik texnika və texnologiyalar mühəndisliyi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 dekabr 2023-cü il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 dekabr 2023-cü il, “Azərbaycan” qəzeti, 22 dekabr 2023-cü il, № 280, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1793)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 dekabr 2023-cü il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-3-cü hissələri ləğv edilmişdir.
