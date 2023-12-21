@@ -1,0 +1,15 @@
+AZƏRBAYCAN RESPUBLİKASI DAXİLİ İŞLƏR NAZİRLİYİ
+QƏRAR
+№ 3-13/Q58/2023
+Bakı şəhəri | 12 dekabr 2023-cü il
+Azərbaycan Respublikası Daxili İşlər Nazirliyinin 2012-ci il 16 may tarixli Q6-001-12 nömrəli Qərarı ilə təsdiq edilmiş “Nəqliyyat vasitələrinin texniki vəziyyətinə və onların təhlükəsiz hərəkətinin təmin edilməsinə Dövlət Yol Polisinin nəzarəti qaydaları barədə Təlimat”da dəyişiklik edilməsi haqqında
+“Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 24 iyun tarixli 931-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 4 avqust tarixli 652s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2001-ci il 30 iyun tarixli 518 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Daxili İşlər Nazirliyi haqqında Əsasnamə”nin 5.3.6-cı yarımbəndini rəhbər tutaraq,
+QƏRARA ALIRAM:
+1. Azərbaycan Respublikası Daxili İşlər Nazirliyinin 2012-ci il 16 may tarixli Q6-001-12 nömrəli Qərarı (2012-ci il 10 iyul tarixli Q15-001-12 nömrəli, 5 oktyabr tarixli Q53-001-12 nömrəli, 2013-cü il 29 avqust tarixli Q28-001-13 nömrəli, 2014-cü il 12 fevral tarixli Q3-001-14 nömrəli, 2015-ci il 18 mart tarixli Q6-001-15 nömrəli, 1 iyul tarixli Q15-001-15 nömrəli, 2016-cı il 1 iyun tarixli Q30-001-16 nömrəli, 2017-ci il 6 sentyabr tarixli Q35-001-17 nömrəli, 2018-ci il 5 iyun tarixli Q33-001-18 nömrəli, 2 noyabr tarixli Q62-001-18 nömrəli, 2019-cu il 8 yanvar tarixli Q9-001-19 nömrəli, 2020-ci il 7 oktyabr tarixli Q31-001-20 nömrəli, 2021-ci il 16 iyul tarixli Q13-001-21 nömrəli, 2023-cü il 31 yanvar tarixli 3-13/Q3/2023 nömrəli, 9 mart tarixli 3-13/Q9/2023 nömrəli, 17 mart tarixli 3-13/Q10/2023 nömrəli və 26 may tarixli 3-13/Q24/2023 nömrəli qərarlarla edilmiş dəyişikliklərlə) ilə təsdiq edilmiş “Nəqliyyat vasitələrinin texniki vəziyyətinə və onların təhlükəsiz hərəkətinin təmin edilməsinə Dövlət Yol Polisinin nəzarəti qaydaları barədə Təlimat”da aşağıdakı dəyişikliklər edilsin:
+1.1. 2.4-cü, 3.6-cı bəndlərə və 4.2.4-cü yarımbəndə “dövlət rüsumunun” sözlərindən sonra “və “Tullantılar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müəyyən edilən utilizasiya haqqının” sözləri əlavə edilsin;
+1.2. 3.2.4-cü yarımbəndə “dövlət rüsumunun,” sözlərindən sonra “Tullantılar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müəyyən edilən utilizasiya haqqının,” sözləri əlavə edilsin.
+2. Bu Qərarın 1-ci hissəsi 2024-cü il fevralın 1-dən qüvvəyə minir.
+3. Qərar qəbul edildiyi gündən 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
+4. Daxili İşlər Nazirliyinin Mətbuat Xidmətinə tapşırılsın ki, bu Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edildikdən sonra 72 saat müddətində rəsmi dərc edilməsi üçün zəruri tədbirlər görülsün.
+5. Qərar respublika daxili işlər orqanlarında elan edilsin.
+Nazir general-polkovnik | Vilayət Eyvazov
