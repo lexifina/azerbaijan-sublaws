@@ -1,20 +1,17 @@
-«İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası»nın təsdiq edilməsi haqqında
+“İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-«İstehsalat və məişət tullantıları haqqında» Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavələr edilməsi barədə» Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında» Azərbaycan Respublikası Prezidentinin 2007-ci il 31 iyul tarixli 609 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. «İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası» təsdiq edilsin (əlavə olunur).
+“İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 31 iyul tarixli 609 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 25 yanvar 2008-ci il
 № 13
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2008-ci il 25 yanvar
-tarixli 13 nömrəli qərarı ilə
-təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 25 yanvar tarixli 13 nömrəli qərarı ilə təsdiq edilmişdir
 İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması
 Q A Y D A S I
 1. Ümumi müddəalar
-1.1. Bu Qayda «İstehsalat və məişət tullantıları haqqında» Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavələr edilməsi barədə» Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında» Azərbaycan Respublikası Prezidentinin 2007-ci il 31 iyul tarixli 609 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və istehsal prosesində əmələ gələn tullantıların inventarlaşdırılması qaydasını müəyyən edir.
-1.2. Tullantıların inventarlaşdırılması «İstehsalat və məişət tullantıları haqqında» Azərbaycan Respublikası Qanununun müddəalarına və «Təhlükəli tullantıların sərhədlərarası daşınmasına və kənarlaşdırılmasına nəzarət haqqında» Bazel Konvensiyasının (bundan sonra - Bazel Konvensiyası) prinsiplərinə əsaslanmaqla, təhlükəli tullantıların idarə olunması sahəsində beynəlxalq standartlara uyğun yeni təsnifat sisteminin tətbiqi və tullantının əmələ gəlməsi üzərində monitorinqə ətraflı nəzarət mexanizminin təmin edilməsi məqsədi ilə aparılır.
+1.1. Bu Qayda “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununa dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 31 iyul tarixli 609 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və istehsal prosesində əmələ gələn tullantıların inventarlaşdırılması qaydasını müəyyən edir.
+1.2. Tullantıların inventarlaşdırılması “Tullantılar haqqında” Azərbaycan Respublikası Qanununun müddəalarına və “Təhlükəli tullantıların sərhədlərarası daşınmasına və kənarlaşdırılmasına nəzarət haqqında” Bazel Konvensiyasının (bundan sonra - Bazel Konvensiyası) prinsiplərinə əsaslanmaqla, təhlükəli tullantıların idarə olunması sahəsində beynəlxalq standartlara uyğun yeni təsnifat sisteminin tətbiqi və tullantının əmələ gəlməsi üzərində monitorinqə ətraflı nəzarət mexanizminin təmin edilməsi məqsədi ilə aparılır.[^1]
 1.3. Bu Qayda inventarlaşdırılma prosesinin həyata keçirilməsinin aşağıdakı ardıcıllığını müəyyən edir:
 - tullantının müəyyən edilməsi;
 - tullantının təhlükəliliyinin təyin edilməsi;
@@ -73,7 +70,7 @@ Bu düzülüşə görə təhlükəlilik xüsusiyyətləri ilə sağlamlığa və
 - təklif olunan emal üsulu və əsas ekoloji əhəmiyyətli komponentə müvafiq bölünmə;
 - təhlükəli tullantılarla çirklənmiş materiallar.
 4.5. Təsnifat sistemində təsvir olunan birləşmələrin aid edildiyi kodlar aşağıdakı qaydada tərtib edilir:
-- kodun tiredən əvvəlki hissəsi (məsələn: H 4.1-) təhlükəlilik xüsusiyyətlərinin kodlaşdırılmasını – yəni «təhlükəli tullantı qrupu»nu müəyyən edir;
+- kodun tiredən əvvəlki hissəsi (məsələn: H 4.1-) təhlükəlilik xüsusiyyətlərinin kodlaşdırılmasını – yəni “təhlükəli tullantı qrupu”nu müəyyən edir;
 - tiredən sonra birinci rəqəm (məsələn:-1) təhlükəli tullantının yarımqrupunu, sonuncu iki rəqəm isə (məsələn:-1.02) təhlükəli tullantının spesifik növünü müəyyən edir.
 4.6. Təhlükəli tullantının qrupu əsas təhlükəliliyi H kodundan istifadə edilməklə təyin olunur.
 4.7. Təhlükəli tullantıların fiziki-kimyəvi xassələrinə görə yarımqrupu təyin edilir. Yarımqruplara ayrılmış birləşmələr aşağıdakı ardıcıllıqla tərtib edilir:
@@ -82,11 +79,8 @@ Bu düzülüşə görə təhlükəlilik xüsusiyyətləri ilə sağlamlığa və
 - bu birləşmələrlə çirklənmiş materiallar.
 4.8. Təhlükəli tullantıların hər yarımqrupuna bir neçə növə aid tullantı daxil olarsa, tullantı növünün təyini zamanı prioritet qaydaya uyğun düzülüş gözlənilməlidir.
 4.9. Təhlükəli tullantıların identifikasiyası və təsnifat sistemi bu Qaydaya uyğun olaraq aparıldıqdan sonra, əldə edilmiş məlumatlar təhlükəli tullantının pasportuna və inventarlaşdırılması üzrə blanka (illik hesabat da daxil olmaqla) daxil edilir.
-tullantıların inventarlaşdırılması
-Qaydası»na
-1 nömrəli əlavə
-Bazel Konvensiyasının
-3-cü əlavəsinə uyğun təhlükəli tullantıların növlərinin siyahısı
+ | “İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası”na 1 nömrəli əlavə
+Bazel Konvensiyasının 3-cü əlavəsinə uyğun təhlükəli tullantıların növlərinin siyahısı
 Sıra №-si | Bazel Konvensi-yasının kodu | Təhlükəli tullantıların növü
 1. | H1 | Partlayıcı maddələr
 2. | H3 | Tezalışan mayelər
@@ -102,10 +96,7 @@ Sıra №-si | Bazel Konvensi-yasının kodu | Təhlükəli tullantıların növ
 12. | H11 | Toksik maddələr (uzunsürən və ya xroniki xəstəliklər əmələ gətirən)
 13. | H12 | Ekotoksik maddələr
 14. | H13 | Kənarlaşdırıldıqdan sonra yuxarıda göstərilən xüsusiyyətlərin birinə malik olan başqa materiallar əmələ gətirə bilmə qabiliyyəti olan maddələr
-«İstehsal prosesində əmələ gələn
-tullantıların inventarlaşdırılması
-Qaydası»na
-2 nömrəli əlavə
+ | “İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası”na 2 nömrəli əlavə
 İstehsal prosesində əmələ gələn tullantıların inventarlaşdırma blankı
 Blank №-si | Doldurulma tarixi
 Tullantının adı
@@ -122,12 +113,9 @@ T - toplanılma yerində;
 D - daşınma zamanı;
 X - xidmət sahəsində;
 B - basdırılma yerində.
-«İstehsal prosesində əmələ gələn
-tullantıların inventarlaşdırılması
-Qaydası»na
-3 nömrəli əlavə
+ |  | “İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası”na 3 nömrəli əlavə
 TƏHLÜKƏLİ TULLANTILARIN TƏSNİFAT SİSTEMİ
-Bazel Konvensiyasının kodu | Təhlükəli tullantıların kodu | Təhlükəli tullantıların xassələri | Təklif olunan (nəzərdə tutulan) zərərsizləşdirilmə üsulu
+Bazel Konvensiyasının kodu | Təhlükəli Tullantıların kodu | Təhlükəli tullantıların xassələri | Təklif olunan (nəzərdə tutulan) zərərsizləşdirilmə üsulu
 1 | 2 | 3 | 4
 H 1 | H 1.0-0.00 | Partlayıcı maddələr:
  | H 1.0-1.00 | partlayıcılar
@@ -151,7 +139,6 @@ H 4.1 | H 4.1-0.00 | Tez alışan bərk maddələr:
  | H 4.1-1.05 | qırmızı fosfor və fosforun bəzi birləşmələri | sement sobalarında yandırma
  | H 4.1-2.00 | Tərkibində tez alışan mayelər olan bərk maddələr:
  | H 4.1-2.01 | çirklənmiş torpaqlar | təhlükəli tullantılar poliqonu və ya sement sobalarında yandırma
-1 | 2 | 3 | 4
  | H 4.1-2.02 | tikinti və söküntü vaxtı əmələ gələn tullantılar | təhlükəli tullantılar poliqonu və ya sement sobalarında yandırma
  | H 4.1-2.03 | adsorbentlər, qablaşdırma və süzgəc materialları | təhlükəli tullantılar poliqonu və ya sement sobalarında yandırma
 H 4.2 | H 4.2-0.00 | Öz-özünə alışma qabiliyyətli maddələr:
@@ -183,7 +170,6 @@ H 6.1 | H 6.1-0.00 | Çox zəhərli (toksiki) maddələr:
  | H 6.1-1.01 | halogen tərkibli üzvi maddələr | təhlükəli tullantıların yandırılması
  | H 6.1-1.02 | azot tərkibli üzvi maddələr | sement sobalarında yandırma
  | H 6.1-1.03 | digər üzvi maddələr | sement sobalarında yandırma
-1 | 2 | 3 | 4
  | H 6.1-2.00 | Yüksək toksikli qeyri-üzvi maddələr:
  | H 6.1-2.01 | sərbəst sianidlər | fiziki-kimyəvi emal
  | H 6.1-2.02 | talliumun, berilliumun və civənin birləşmələri | fiziki-kimyəvi emal
@@ -220,7 +206,6 @@ H 8 | H 8.0-0.00 | Korroziv maddələr:
  | H 8.0-2.00 | Qeyri-üzvi maddələr:
  | H 8.0-2.01 | turşular | fiziki-kimyəvi emal
  | H 8.0-2.02 | hidroksidlər | fiziki-kimyəvi emal
-1 | 2 | 3 | 4
  | H 8.0-2.03 | turş qudronlar və yağlar | neytrallaşdırma və ya imkan daxilində sement sobalarında yandırma
  | H 8.0-2.04 | halogenlər və onların birləşmələri | fiziki-kimyəvi emal
  | H 8.0-2.05 | fosfor birləşmələri | fiziki-kimyəvi emal
@@ -252,9 +237,8 @@ H 11 | H 11.0-0.00 | Toksik maddələr ( uzunsürən və ya xroniki xəstəlikl�
  | H 11.0-1.10 | digər üzvi maddələr | sement sobalarında yandırma
  | H 11.0-2.00 | Qeyri-üzvi mənşəli konserogen maddələr:
  | H 11.0-2.01 | ağır metalların qeyri-üzvi birləşmələri | fiziki-kimyəvi emal
-1 | 2 | 3 | 4
- | H 11.0-2.02 | asbest | poliqon
- | H 11.0-2.03 | bərkidilmiş (möhkəmləndirilmiş) asbest | poliqon
+ | H 11.0-2.02 | asbest * (1.57-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | poliqon
+ | H 11.0-2.03 | bərkidilmiş (möhkəmləndirilmiş) asbest * (1.57-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | poliqon
  | H 11.0-2.04 | digər qeyri-üzvi mənşəli konserogen maddələr | fiziki-kimyəvi emal
  | H 11.0-3.00 | Teratogenlər:
  | H 11.0-3.01 | halogen tərkibli üzvi maddələr | təhlükəli tullantıların yandırılması
@@ -284,7 +268,6 @@ H 12 | H 12.0-0.00 | Ekotoksik maddələr
  | H 12.0-1.02 | xlorftorkarbohidrogenlər | təhlükəli tullantıların yandırılması
  | H 12.0-1.03 | halogen tərkibli üzvi maddələr | təhlükəli tullantıların yandırılması
  | H 12.0-1.04 | azot tərkibli üzvi maddələr | sement sobalarında yandırma
-1 | 2 | 3 | 4
  | H 12.0-1.05 | kükürd tərkibli üzvi maddələr | sement sobalarında yandırma
  | H 12.0-1.06 | digər üzvi maddələr | sement sobalarında yandırma
  | H 12.0-2.00 | Qeyri-üzvi maddələr:
@@ -301,4 +284,10 @@ H 13 | H 13.0-0.00 | Kənarlaşdırıldıqdan sonra yuxarıda göstərilən xüs
  | H 13.0-1.01 | yuxarıda göstərilən istənilən xassəyə malik olan, basdırıldıqdan sonra başqa materiallar əmələ gətirə bilən (məsələn: yuyulma, yuyulub çıxardılma) üzvi tullantılar | təhlükəli tullantıların yandırılması və ya sement sobalarında yandırma
  | H 13.0-2.00 | Yuxarıda göstərilən istənilən xassəyə malik olan, basdırıldıqdan sonra başqa materiallar əmələ gətirə bilən (məsələn: yuyulma, yuyulub çıxardılma) qeyri-üzvi maddələr
  | H 13.0-2.01 | yuxarıda göstərilən istənilən xassəyə malik olan, basdırıldıqdan sonra başqa materiallar əmələ gətirə bilən (məsələn: yuyulma, yuyulub çıxardılma) qeyri-üzvi maddələr | fiziki-kimyəvi emal
-Təhlükəli tullantıların təsnifat sistemi Dünya Bankının dəstəyi ilə JacobsGİBB Ltd (İngiltərə), İntegrated Skills Ltd (İngiltərə və Azərbaycan) və AzSpetsProminvest (Azərbaycan) kompaniyaları tərəfindən hazırlanmış «Təhlükəli tullantıların idarə olunması sistemi» layihəsinin (2002-ci il) 1-ci cildinə əsasən tərtib olunmuşdur.
+Təhlükəli tullantıların təsnifat sistemi Dünya Bankının dəstəyi ilə JacobsGİBB Ltd (İngiltərə), İntegrated Skills Ltd (İngiltərə və Azərbaycan) və AzSpetsProminvest (Azərbaycan) kompaniyaları tərəfindən hazırlanmış “Təhlükəli tullantıların idarə olunması sistemi” layihəsinin (2002-ci il) 1-ci cildinə əsasən tərtib olunmuşdur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 dekabr 2023-cü il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 dekabr 2023-cü il, “Azərbaycan” qəzeti, 23 dekabr 2023-cü il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1795)
+2. 8 sentyabr 2026-cı il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166) (Bu Qərar 2027-ci il iyulun 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 dekabr 2023-cü il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İstehsal prosesində əmələ gələn tullantıların inventarlaşdırılması Qaydası”nın 1.2-ci bəndində “İstehsalat və məişət tullantıları” sözləri “Tullantılar” sözü ilə əvəz edilmişdir.
