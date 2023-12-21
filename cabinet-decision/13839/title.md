@@ -152,7 +152,7 @@ II. | Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları:
 22. | Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi
 22.1. | Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin yanında Bakı Şəhər Memarlıq və Şəhərsalma Baş İdarəsi[^61]
 22.2. | Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsi[^62]
-23. | Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Dini Qurumlarla İş üzrə İdarəsi[^63]
+23. | Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Dini Qurumlarla İş üzrə Dövlət Agentliyi [^63]
 24. | Azərbaycan Respublikasının Dövlət Statistika Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Statistika Komitəsi
 24.1. | Azərbaycan Respublikası Dövlət Statistika Komitəsinin rayon (şəhər) statistika idarələri (şöbələri)
 25. | Azərbaycan Respublikasının Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi
@@ -530,6 +530,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^61]: 18 dekabr 2019-cu il tarixli 484 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın II bölməsinə yeni məzmunda 22.1-ci bənd əlavə edilmişdir.
 [^62]: 19 noyabr 2021-ci il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 22.2-ci bənd əlavə edilmişdir.
 [^63]: 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 23-cü bəndə ikinci abzas əlavə edilmişdir.
+    20 dekabr 2023-cü il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 23-cü hissəsinin ikinci abzasında “İdarəsi” sözü “Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
 [^64]: 5 dekabr 2007-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 26-cı bəndinə ikinci abzas əlavə edilmişdir.
 [^65]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 27-ci hissə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:

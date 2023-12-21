@@ -6,7 +6,7 @@ Kollegiyanın sədri
 Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsinin sədri
 Kollegiyanın üzvləri:
 Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsinin sədrinin müavinləri
-Naxçıvan Muxtar Respublikası Dini Qurumlarla İş üzrə İdarəsinin rəisi
+Naxçıvan Muxtar Respublikası Dini Qurumlarla İş üzrə Dövlət Agentliyinin direktoru[^2]
 Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsi Aparatının rəhbəri
 Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsi Aparatının Hüquq və qeydiyyat şöbəsinin müdiri
 Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsi Aparatının Maliyyə-təsərrüfat şöbəsinin müdiri.
@@ -18,6 +18,7 @@ Bakı şəhəri, 13 mart 2015-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 06 mart 2017-ci il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 3, maddə 476)
 2. 15 mart 2021-ci il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 mart 2021-ci il, № 58, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 284)
+3. 20 dekabr 2023-cü il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 dekabr 2023-cü il, “Azərbaycan” qəzeti, 23 dekabr 2023-cü il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1797)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 06 mart 2017-ci il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “Kollegiyanın üzvləri:” bölməsində “Hüseynov Oqtay Nəsir oğlu” sözləri “Süleymanov Alim Əli oğlu” sözləri ilə və “Süleymanov Alim Əli oğlu - Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsinin ümumi şöbəsinin müdiri” sözləri “Hüseynov Oqtay Nəsir oğlu – Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsinin Aparatının maliyyə-təsərrüfat şöbəsinin müdiri” sözləri ilə əvəz edilmişdir.
@@ -33,3 +34,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Babayev Vüqar Səyyad oğlu | - | Naxçıvan Muxtar Respublikası Dini Qurumlarla İş üzrə İdarəsinin rəisi
     Süleymanov Alim Əli oğlu | - | Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsi Aparatının rəhbəri
     Hüseynov Oqtay Nəsir oğlu | - | Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsinin Aparatının maliyyə-təsərrüfat şöbəsinin müdiri
+[^2]: 20 dekabr 2023-cü il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “Kollegiyanın üzvləri:” bölməsində “İdarəsinin rəisi” sözləri “Dövlət Agentliyinin direktoru” sözləri ilə əvəz edilmişdir.
