@@ -1,0 +1,10 @@
+AZƏRBAYCAN RESPUBLİKASI MALİYYƏ NAZİRLİYİNİN KOLLEGİYASI
+QƏRAR
+№ Q-20
+Bakı şəhəri | 15 dekabr 2023-cü il
+“Maliyyə Hesabatlarının Beynəlxalq Standartlarına, Kiçik və Orta Sahibkarlıq Subyektləri üçün Maliyyə Hesabatlarının Beynəlxalq Standartlarına və İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına uyğun olaraq memorial order forması əsasında sintetik uçotun aparılması Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 18 yanvar 2016-cı il tarixli Q-02 nömrəli Qərarında dəyişiklik edilməsi barədə
+Azərbaycan Respublikası Prezidentinin 2009-cu il 9 fevral tarixli 48 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Maliyyə Nazirliyi haqqında Əsasnamə”nin 7.11-ci bəndini və 21-ci hissəsini rəhbər tutaraq, “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 6 iyul tarixli 955-VIQD nömrəli Qanununun icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 22 avqust tarixli 691s nömrəli Sərəncamının 3-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyası
+qərara alır:
+1. Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının 2016-cı il 18 yanvar tarixli Q-02 nömrəli Qərarı ilə təsdiq edilmiş “Maliyyə Hesabatlarının Beynəlxalq Standartlarına, Kiçik və Orta Sahibkarlıq Subyektləri üçün Maliyyə Hesabatlarının Beynəlxalq Standartlarına və İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartlarına uyğun olaraq memorial order forması əsasında sintetik uçotun aparılması Qaydası”nın 1.2-ci bəndində “kredit təşkilatları” sözlərindən sonra “və Azərbaycan Respublikasının Mərkəzi Bankı” sözləri əlavə edilsin.
+2. Azərbaycan Respublikası Maliyyə Nazirliyinin Aparatının Uçot siyasəti şöbəsinə tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
+Kollegiyanın sədri, Azərbaycan Respublikasının maliyyə naziri | Samir Şərifov
