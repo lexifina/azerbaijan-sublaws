@@ -28,37 +28,38 @@ QAYDALARI
 2.2. Ödəniş vasitəsi - abonentin apardığı ödəmələr zamanı nağd pul, bank və xəzinə hesabları, ödəniş kartları kimi istifadə edilən ödəniş alətləridir.
 2.3. Abonent - korporativ müəssisələr üzrə istifadəçisi olduğu xidmətlərə uyğun müəssisələr tərəfindən qeydə alınmış və ona verilmiş abonent hesabına (koduna) malik istifadəçi.
 2.4. Səlahiyyətli orqan (vəzifəli şəxs) - istismar nəzarətini həyata keçirən, yaxud auditor yoxlanışını aparan, bağlanmış müqavilələrə uyğun olaraq qəbz barədə məlumat əldə etmək hüququna malik səlahiyyətli orqan (vəzifəli şəxs), həmçinin yuxarı instansiyaların araşdırma məqsədilə təşkil etdiyi komissiyalar.
-2.5. Tranzaksiya nömrəsi - köçürmənin nömrəsi (yalnız ödəniş kartları vasitəsilə aparılan ödənişlər zamanı).
+2.5. Ödəniş əməliyyatını eyniləşdirməyə imkan verən istinad nömrəsi - köçürmənin nömrəsi (yalnız ödəniş kartları vasitəsilə aparılan ödənişlər zamanı).[^3]
 3. PMX AKİS-in çıxarışlarının əsas rekvizitləri
 3.1. PMX AKİS-in çıxarışları abonentin hansı ödəniş alətindən istifadə etməsindən asılı olmayaraq eyni formata malikdir və aşağıdakı rekvizitləri özündə əks etdirir:
 3.1.1. “Azərpoçt” MMC-nin adı;
 3.1.2. “Azərpoçt” MMC-nin VÖEN-i;
 3.1.3. Poçt şöbəsinin indeksi;
-3.1.4. Mədaxil qəbzinin unikal nömrəsi və tarixi;
+3.1.4. Mədaxil qəbzinin unikal nömrəsi və tarixi;[^4]
 3.1.5. Ödəyənin və ya göndərənin tam adı;
 3.1.6. Ödəyənin və ya göndərənin VÖEN-i;
 3.1.7. Alanın adı;
 3.1.8. Alanın VÖEN-i;
 3.1.9. Əməliyyatın növü;
-3.1.10. Tranzaksiya nömrəsi və ya göndərişin nömrəsi;
-3.1.11. Tranzaksiyanın məbləği;
+3.1.10. Ödəniş əməliyyatını eyniləşdirməyə imkan verən istinad nömrəsi və ya göndərişin nömrəsi;
+3.1.11. Əməliyyatın məbləği;[^5]
 3.1.12. Ödəniş vasitəsi;
 3.1.13. Xidmət haqqı məbləği;
 3.1.14. Digər məlumatlar (abunəçi kodu, telefon nömrəsi, məktub və bağlamanın çəkisi, teleqramda söz miqdarı, şəxsiyyət vəsiqəsinin seriya və nömrəsi);
 3.1.15. İcraçının soyadı, adı, atasının adı və imzası.
 4. PMX AKİS-in çıxarışlarının nömrələnməsi
 4.1. PMX AKİS-in çıxarışlarının sıra nömrəsi sistem tərəfindən avtomatik rejimdə generasiya olunur.
-4.2. PMX AKİS-in çıxarışlarının sıra nömrələrinin sistemdə unikallığı mərkəzləşdirilmiş qaydada təmin olunur.
+4.2. PMX AKİS-in çıxarışlarının sıra nömrələrinin sistemdə unikallığı mərkəzləşdirilmiş qaydada təmin olunur.[^6]
 5. PMX AKİS-in çıxarışlarının uçotunun aparılması
 5.1. Abonentlərin PMX AKİS vasitəsilə apardığı ödənişlər üzrə çıxarışların uçotu sistemdə avtomatlaşdırılmış qaydada aparılır.
 5.2. PMX AKİS-də çıxarışlar haqqında məlumatlar 5 il müddətində elektron imza ilə təmin olunmuş elektron sənəd şəklində saxlanılır.
-5.3. PMX AKİS vasitəsilə ödəniş apardıqdan sonra abonent ödənişin təsdiqi kimi çıxarışları dərhal və ya istənilən vaxt əldə edə bilər.
+5.3. PMX AKİS vasitəsilə ödəniş apardıqdan sonra abonent ödənişin təsdiqi kimi çıxarışları dərhal və ya 5 il ərzində əldə edə bilər.[^7]
 5.4. PMX AKİS-in çıxarışları çap olunaraq abonentə təqdim olunur.
 5.5. Abonentin və ya səlahiyyətli orqanın rəsmi müraciəti əsasında aparılan ödəniş əməliyyatını təsdiq edən çıxarış dublikat qeydi edilməklə təkrar çap olunur, abonentə və ya səlahiyyətli orqana təqdim edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 6 noyabr 2014-cü il tarixli 02 nömrəli Azərbaycan Respublikası Rabitə və Yüksək Texnologiyalar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201411060002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 noyabr 2014-cü il)
 2. 11 iyul 2018-ci il tarixli 002 nömrəli Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201807110002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 iyul 2018-ci il)
 3. 14 fevral 2022-ci il tarixli KQ-3/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202202140322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 fevral 2022-ci il)
+4. 14 dekabr 2023-cü il tarixli 3-27/3-7-17/2023 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312143717, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 dekabr 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 fevral 2022-ci il tarixli KQ-3/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202202140322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 fevral 2022-ci il) ilə qərarın 4-cü hissəsi yeni redaksiyada verilmişdir.
@@ -67,3 +68,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 6 noyabr 2014-cü il tarixli 02 nömrəli Azərbaycan Respublikası Rabitə və Yüksək Texnologiyalar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201411060002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 noyabr 2014-cü il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 1.1-ci bəndində “İnformasiya Texnologiyaları” sözləri “Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     11 iyul 2018-ci il tarixli 002 nömrəli Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201807110002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 iyul 2018-ci il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 1.1-ci bəndində “Rabitə və Yüksək Texnologiyalar” sözlərinin əvvəlinə “Nəqliyyat,” sözü əlavə edilmişdir.
     14 fevral 2022-ci il tarixli KQ-3/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202202140322, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 fevral 2022-ci il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 1.1-ci bəndinin ikinci cümləsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 14 dekabr 2023-cü il tarixli 3-27/3-7-17/2023 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312143717, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 dekabr 2023-cü il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 2.5-ci bəndində və 3.1.10-cu yarımbəndində “Tranzaksiya” sözü “Ödəniş əməliyyatını eyniləşdirməyə imkan verən istinad” sözləri ilə əvəz edilmişdir.
+[^4]: 14 dekabr 2023-cü il tarixli 3-27/3-7-17/2023 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312143717, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 dekabr 2023-cü il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 3.1.4-cü yarımbəndindən “unikal” sözü çıxarılmışdır.
+[^5]: 14 dekabr 2023-cü il tarixli 3-27/3-7-17/2023 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312143717, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 dekabr 2023-cü il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 3.1.11-ci yarımbəndində “Tranzaksiyanın” sözü “Əməliyyatın” sözü ilə əvəz edilmişdir.
+[^6]: 14 dekabr 2023-cü il tarixli 3-27/3-7-17/2023 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312143717, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 dekabr 2023-cü il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 4.2-ci bəndi ləğv edilmişdir.
+[^7]: 14 dekabr 2023-cü il tarixli 3-27/3-7-17/2023 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312143717, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 dekabr 2023-cü il) ilə “Poçt-maliyyə xidmətləri” Avtomatlaşdırılmış Korporativ İnformasiya Sisteminin çıxarışlarının uçotu Qaydaları”nın 5.3-cü bəndində “istənilən vaxt” sözləri “5 il ərzində” sözləri ilə əvəz edilmişdir.
