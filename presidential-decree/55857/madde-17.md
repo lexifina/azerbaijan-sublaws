@@ -1,0 +1,2 @@
+Maddə 17
+Tərəflər müştərək elmi tədqiqatların (tarix, incəsənət tarixi, arxeologiya, memarlıq tarixi, mədəni irslərin və arxeoloji obyektlərin mühafizəsi və bərpası və s.) təşkili, bu sahələr üzrə beynəlxalq proqram və layihələrdə iştirakın və müştərək elmi əsərlərin nəşrinin təşviqi, arxiv, kitabxana, muzey və sərgi materiallarından qarşılıqlı istifadə və yüksəkixtisaslı elmi kadrların hazırlanması üzrə əməkdaşlıq edirlər.

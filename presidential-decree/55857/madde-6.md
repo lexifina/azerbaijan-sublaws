@@ -1,0 +1,2 @@
+Maddə 6
+Tərəflər mədəni sərvətlərin qeyri-qanuni ötürülməsi və qeyri-qanuni dövriyyəsinə qarşı hər iki ölkənin iştirakçısı olduğu “Mədəniyyət sərvətlərinin qanunsuz olaraq gətirilməsinin, çıxarılmasının və onların üzərində mülkiyyət hüququnun başqasına verilməsinin qadağan edilməsinə və qarşısının alınmasına yönəldilmiş tədbirlər barədə” UNESCO-nun 1970-ci il Konvensiyasına uyğun olaraq əməkdaşlıq edirlər.
