@@ -567,6 +567,7 @@ OCDD | 0,0003
 (35) - Melamin səviyyəsinin 2,5 mq/kq-dan çox olmasının səbəbi insektisid kimi siromazinin istifadəsinin nəticəsi olması sübut edildiyi zaman bu YMM həmin qida məhsullarına tətbiq olunmur: Melaminin səviyyəsi siromazinin səviyyəsini keçməməlidir;
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 iyun 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306240035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2023-cü il)
+3. 23 aprel 2026-cı il tarixli 68 nömrəli Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202604230068, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 avqust 2026-cı il) (Bu Qərar 2027-ci il yanvarın 1-dən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 iyun 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306240035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyul 2023-cü il) ilə adında və 1.3-cü bəndində “çirkləndiricilərin” sözü “çirkləndirici maddələrin” sözləri ilə əvəz edilmişdir.
