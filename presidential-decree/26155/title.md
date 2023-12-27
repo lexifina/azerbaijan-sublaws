@@ -26,7 +26,11 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 3.6. həmin Qanunun 20.0.18-ci (ikinci halda) və 20.0.19-cu (ikinci halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini sənaye parklarına münasibətdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Bakı şəhərinin Pirallahı rayonunda yaradılmış Yüksək Texnologiyalar Parkına münasibətdə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, digər texnologiyalar parklarına münasibətdə isə Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilən səlahiyyətli orqan həyata keçirir;[^5]
 3.7. həmin Qanunun 20.0.20-ci maddəsində “sənaye parkı” dedikdə, Azərbaycan Respublikası Prezidentinin 2015-ci il 3 iyun tarixli 1255 nömrəli Sərəncamına əsasən yaradılmış Qaradağ Sənaye Parkı, “müəyyən etdiyi fəaliyyətlə məşğul olan sənaye parkının rezidenti” dedikdə, gəmiqayırma fəaliyyəti ilə məşğul olan sənaye parkının rezidenti nəzərdə tutulur;[^6]
 3.8. həmin Qanunun 20.0.21-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Minatəmizləmə Agentliyi nəzərdə tutulur;[^7]
-3.9. həmin Qanunun 20.0.23-cü (ikinci halda) maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Elm və Təhsil Nazirliyi nəzərdə tutulur.[^8]
+3.9. həmin Qanunun 20.0.23-cü (ikinci halda) maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Elm və Təhsil Nazirliyi nəzərdə tutulur;[^8]
+3.10. həmin Qanunun 20.0.24-cü və 20.0.26-cı maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Neft Fondu nəzərdə tutulur; [^9]
+3.11. həmin Qanunun 20.0.25-ci maddəsində “orqan (qurum)” dedikdə Beynəlxalq Humanitar Yardım üzrə Dövlət Komissiyası nəzərdə tutulur;
+3.12. həmin Qanunun 20.0.27-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Neft Şirkəti nəzərdə tutulur;
+3.13. həmin Qanunun 20.0.28-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi nəzərdə tutulur.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 iyul 2013-cü il
@@ -55,3 +59,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 1 iyun 2016-cı il tarixli 926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.6-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilməklə yeni məzmunda 3.7-ci bənd əlavə edilmişdir
 [^7]: 11 yanvar 2022-ci il tarixli 1572 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.7-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.8-ci bənd əlavə edilmişdir.
 [^8]: 26 yanvar 2023-cü il tarixli 2000 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.8-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 3.9-cu bənd əlavə edilmişdir.
+[^9]: 27 dekabr 2023-cü il tarixli 2429 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.9-cu bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.10 – 3.13-cü bəndlər əlavə edilmişdir.
