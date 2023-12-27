@@ -16,10 +16,10 @@ SİYAHISI
 6. İxrac məqsədli neft-qaz fəaliyyətinə xüsusi iqtisadi rejimin tətbiqi haqqında şəhadətnamə.
 7. İxrac məqsədli neft-qaz fəaliyyətinə görə güzəştləri əldə etmək üçün Azərbaycan Respublikasına idxal ediləcək avadanlıq və materialların siyahısının (idxal siyahısının) qeydə alınması.
 8. Avtovağzalın (avtostansiyanın) fəaliyyət göstərməsi üçün verilən pasport.
-9. Beynəlxalq avtomobil daşımalarını həyata keçirən xarici dövlətlərdə qeydiyyatda olan nəqliyyat vasitələrinin Azərbaycan Respublikasının ərazisinə giriş-çıxış, yüklənmə və tranzit keçid hüququnu müəyyənləşdirən “İcazə” blankı.[^1]
-10. Azərbaycan Respublikası ilə beynəlxalq avtomobil daşımaları haqqında beynəlxalq müqavilə bağlamış xarici ölkələrin ərazisində beynəlxalq avtomobil daşımalarını yerinə yetirmək üçün avtodaşıyıcılara verilən xarici ölkələrin “İcazə” blankı.
-11. Azərbaycan Respublikası ərazisində avtomobil nəqliyyatı vasitələri ilə sərnişin və yük daşımalarını həyata keçirən vergi ödəyicilərinin hər bir avtomobil nəqliyyatı vasitəsi üçün verilən “Fərqlənmə nişanı”.
-12. Vergi ödəyicilərinin öz istehsal fəaliyyətini təmin etmək üçün işçilərinin və özünəməxsus yüklərin daşınmasında istifadə olunan avtomobil nəqliyyatı vasitələri üçün verilən “Xüsusi fərqlənmə nişanı”.
+9. Azərbaycan Respublikası ilə xarici ölkələr arasında avtomobil nəqliyyatı ilə daşımaları yerinə yetirmək üçün operatorlara verilən beynəlxalq yük və qeyri-müntəzəm sərnişin daşımalarına buraxılış vəsiqəsi.
+10. Ölkədaxili sifarişli daşımalara buraxılış vəsiqəsi.
+11. Taksi minik avtomobilləri ilə sərnişin daşımalarına buraxılış vəsiqəsi.
+12. Taksi sifarişi operatoru fəaliyyətinə icazə.[^1]
 13. Avtomobil nəqliyyatı ilə müntəzəm şəhərdaxili (rayondaxili), şəhərlərarası (rayonlararası) və beynəlxalq marşrut üzrə sərnişin daşınması (sərnişin daşınmasının təşkili) haqqında müqavilə.
 14. Təsisçisi və ya redaksiyasının daimi yeri Azərbaycan Respublikasının hüdudlarından kənarda olan xarici dövri mətbu nəşrlərin Azərbaycan Respublikasında yayılmasına razılıq.
 15. Qida təhlükəsizliyi sertifikatı, qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınmasına dair reyestrdən çıxarış.[^2]
@@ -58,9 +58,16 @@ SİYAHISI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 noyabr 2018-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2439)
 2. 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 iyun 2021-ci il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 533)
+3. 25 dekabr 2023-cü il tarixli 472 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2023-cü il, “Xalq” qəzeti, 28 dekabr 2023-cü il, № 285)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 9-cu hissəsində “dövlətlərin” sözü “dövlətlərdə qeydiyyatda olan” sözləri ilə əvəz edilmişdir.
+    25 dekabr 2023-cü il tarixli 472 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 9-12-ci hissələri yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    9. Beynəlxalq avtomobil daşımalarını həyata keçirən xarici dövlətlərdə qeydiyyatda olan nəqliyyat vasitələrinin Azərbaycan Respublikasının ərazisinə giriş-çıxış, yüklənmə və tranzit keçid hüququnu müəyyənləşdirən “İcazə” blankı.
+    10. Azərbaycan Respublikası ilə beynəlxalq avtomobil daşımaları haqqında beynəlxalq müqavilə bağlamış xarici ölkələrin ərazisində beynəlxalq avtomobil daşımalarını yerinə yetirmək üçün avtodaşıyıcılara verilən xarici ölkələrin “İcazə” blankı.
+    11. Azərbaycan Respublikası ərazisində avtomobil nəqliyyatı vasitələri ilə sərnişin və yük daşımalarını həyata keçirən vergi ödəyicilərinin hər bir avtomobil nəqliyyatı vasitəsi üçün verilən “Fərqlənmə nişanı”.
+    12. Vergi ödəyicilərinin öz istehsal fəaliyyətini təmin etmək üçün işçilərinin və özünəməxsus yüklərin daşınmasında istifadə olunan avtomobil nəqliyyatı vasitələri üçün verilən “Xüsusi fərqlənmə nişanı”.
 [^2]: 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 15-ci hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     15. Yeyinti məhsullarının gigiyenik sertifikatı.
