@@ -38,7 +38,7 @@ təbiətdə yaşadığı biotopa uyğun şərait yaratmaq;
 təbii qida çeşidinə uyğun qida məhsulları ilə təmin etmək;
 yaşına və cinsinə uyğun istifadə dərəcəsini tənzimləmək;
 baytarlıq və zootexniki xidmətlə təmin etmək;
-vəhşi heyvanlar xəstəliyə yoluxduqda, onların məhv olmaq təhlükəsi yarandıqda və tərəf olması hallarında dərhal müvafiq icra hakimiyyəti orqanlarına məlumat vermək, xəstəliklərin profilaktikası və ləğv üzrə kompleks tədbirləri həyata keçirmək;
+vəhşi heyvanlar xəstəliyə yoluxduqda, onların məhv olmaq təhlükəsi yarandıqda və tərəf olması hallarında dərhal Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyinə, Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinə məlumat vermək, xəstəliklərin profilaktikası və ləğv üzrə kompleks tədbirləri həyata keçirmək;[^1]
 cinsi oyanma dövrlərində bioloji xüsusiyyətlərini nəzərə almaq;
 il ərzində təbiətdə olan fəallıq və yuxu dövrlərini gözləmək;
 təbiətdə olan cinsiyyət nisbətini, artım sürətini nəzərə almaq;
@@ -59,3 +59,8 @@ heyvanlar aləminin mühafizəsi və istifadəsi üzrə Azərbaycan Respublikas�
 3.3. Fiziki və hüquqi şəxslər tərəfindən qeyri-sərbəst və ya yarımsərbəst şəraitdə saxlanılan, təbii mühitdən götürülməsinə və başqa yollarla qanuni əldə edilməsinə dair sənədləri olmayan vəhşi heyvanlar qanunsuz əldə edilmiş hesab olunur.
 3.4. Təbii mühitdən götürülməsi və ya digər qanuni yollarla əldə edilməsi barədə sənədləri olmayan fiziki və hüquqi şəxslərdən vəhşi heyvanların alınması qadağandır.
 3.5. Nadir və nəsli kəsilmək təhlükəsi qarşısında olan heyvan növlərinin təbii şəraitdə qorunub saxlanılması və törəyib artması mümkün olmadıqda, bu məqsədlər üçün, habelə elmi-tədqiqat məqsədləri üçün onların qeyri-sərbəst şəraitdə süni çoxaldılmasına yol verilə bilər. Onların xüsusi yaradılmış şəraitdə artırılması, habelə elmi-tədqiqat və digər məqsədlər üçün tutulması müvafiq qaydalarla tənzimlənir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 dekabr 2023-cü il tarixli 483 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2023-cü il, “Azərbaycan” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1818)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 dekabr 2023-cü il tarixli 483 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fiziki və hüquqi şəxslərə qeyri-sərbəst və ya yarımsərbəst şəraitdə saxlanılmasına və yetişdirilməsinə icazə verilən vəhşi heyvanların Siyahısı, habelə onların saxlanılmasına, mühafizəsinə və istifadəsinə dair Tələblər”in 3.1-ci bəndinin altıncı abzasında “müvafiq icra hakimiyyəti orqanlarına” sözləri “Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyinə, Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinə” sözləri ilə əvəz edilmişdir.
