@@ -6,8 +6,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3. Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi:
 3.1. portalın formalaşdırılması və aparılması ilə bağlı zəruri tədbirlər görsün;
 3.2. dövlət orqanları (qurumları) tərəfindən kiçik və orta biznes evlərində göstərilən və Dövlət Xidmətlərinin Elektron Reyestrinə daxil edilmiş, habelə EHİS-ə inteqrasiya olunmuş elektron xidmətlərin, EHİS vasitəsilə portal üzərindən elektron formada göstərilməsini təmin etsin;
-3.3. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Xidməti ilə birlikdə portalın təhlükəsizliyinin təmin edilməsi üçün zəruri tədbirlər görsün;
-3.4. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə portalın “Hökumət buludu”na keçidinin təşkili ilə bağlı tədbirlər görsün.[^1]
+3.3. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti ilə birlikdə portalın təhlükəsizliyinin təmin edilməsi üçün zəruri tədbirlər görsün;[^1]
+3.4. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə portalın “Hökumət buludu”na keçidinin təşkili ilə bağlı tədbirlər görsün.[^2]
 4. Dövlət orqanları (qurumları) bu Fərmanın 1-ci hissəsi ilə təsdiq edilən Əsasnamənin 1.2-ci bəndinə uyğun olaraq məlumatların mərkəzləşdirilmiş qaydada əldə edilməsini və həmin Əsasnamənin 3.3-cü və 3.4-cü bəndlərində nəzərdə tutulan xidmətlərin bu Fərmanın 3.2-ci bəndinə uyğun olaraq göstərilməsini təmin etmək məqsədilə aidiyyəti dövlət informasiya ehtiyatlarının və sistemlərinin EHİS-ə inteqrasiyası üçün zəruri tədbirlər görsünlər.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -28,7 +28,7 @@ Bakı şəhəri, 9 avqust 2021-ci il
 1.6.3. istifadəçi – portalın xidmətlərindən istifadə edən mikro, kiçik və orta sahibkarlıq subyekti (bundan sonra – KOB subyekti).
 1.7. Bu Əsasnamədə istifadə olunan digər anlayışlar Qaydalarda nəzərdə tutulmuş mənaları ifadə edir.
 1.8. Portalın saxlanılması, fəaliyyəti və inkişafı ilə bağlı xərclər operatorun vəsaiti hesabına maliyyələşdirilir.
-1.9. Operator KOB evlərində göstərilən xidmətlərə (hüquqi hərəkətlərə və s.) görə ödənilən dövlət rüsumunun və qanunla müəyyən edilmiş digər ödənişlərin (haqların) qanunla və digər normativ hüquqi aktlarla müəyyən edilmiş hissəsinin portalın saxlanılması, fəaliyyəti və inkişafına, habelə öz işçilərinin sosial müdafiəsinin gücləndirilməsinə və kiçik və orta biznes evlərinin (bundan sonra – KOB evləri) maddi-texniki təminatının yaxşılaşdırılmasına yönəldilməsini təmin edir.[^2]
+1.9. Operator KOB evlərində göstərilən xidmətlərə (hüquqi hərəkətlərə və s.) görə ödənilən dövlət rüsumunun və qanunla müəyyən edilmiş digər ödənişlərin (haqların) qanunla və digər normativ hüquqi aktlarla müəyyən edilmiş hissəsinin portalın saxlanılması, fəaliyyəti və inkişafına, habelə öz işçilərinin sosial müdafiəsinin gücləndirilməsinə və kiçik və orta biznes evlərinin (bundan sonra – KOB evləri) maddi-texniki təminatının yaxşılaşdırılmasına yönəldilməsini təmin edir.[^3]
 2. Portalın fəaliyyət prinsipləri
 2.1. Portal Qaydaların 2.1-ci bəndində qeyd edilən prinsiplər nəzərə alınmaqla formalaşdırılır və aşağıdakı prinsiplər əsasında fəaliyyət göstərir:
 2.1.1. şəffaflıq – portalın fəaliyyətində aşkarlığın və hesabatlılığın təmin edilməsi, həyata keçirilən prosedurların və onların nəticələrinin izlənilməsi imkanının mövcudluğu;
@@ -136,7 +136,9 @@ Bakı şəhəri, 9 avqust 2021-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 18 may 2022-ci il tarixli 1680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 may 2022-ci il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 448)
 31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 464)
+29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^2]: 18 may 2022-ci il tarixli 1680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “e-KOB evi” portalı haqqında Əsasnamə”nin 1.9-cu bəndindən “dövlət rüsumunun və qanunla müəyyən edilmiş digər” sözləri çıxarılmışdır.
+[^1]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndə “Təhlükəsizliyi” sözündən sonra “Dövlət” sözü əlavə edilmişdir.
+[^2]: 31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.4-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 18 may 2022-ci il tarixli 1680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “e-KOB evi” portalı haqqında Əsasnamə”nin 1.9-cu bəndindən “dövlət rüsumunun və qanunla müəyyən edilmiş digər” sözləri çıxarılmışdır.

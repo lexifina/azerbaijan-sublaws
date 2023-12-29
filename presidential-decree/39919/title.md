@@ -7,7 +7,7 @@ Göstərilən sahələrdə idarəetmə sisteminin təkmilləşdirilməsini, habe
 2. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi:
 2.1. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin fəaliyyət istiqamətləri üzrə əhaliyə göstərilən xidmətlərin vahid platforma üzərindən elektron formada təqdim edilməsi məqsədi ilə “e-sosial” internet portalının (bundan sonra – Portal) üç ay müddətində yaradılmasını təmin etsin;
 2.2. məşğulluq tədbirləri ilə bağlı xidmətlərin elektron şəkildə həyata keçirilməsi məqsədi ilə MEİS-də məşğulluq altsisteminin altı ay müddətində yaradılmasını təmin etsin;
-2.3. Portal vasitəsilə aparılan əməliyyatların və fərdi məlumatların təhlükəsizliyini təmin etmək məqsədilə Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti ilə birlikdə tədbirlər görsün;
+2.3. Portal vasitəsilə aparılan əməliyyatların və fərdi məlumatların təhlükəsizliyini təmin etmək məqsədilə Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti ilə birlikdə tədbirlər görsün;[^1]
 2.4. Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə razılaşdırmaqla üç ay müddətində:
 2.4.1. MEİS haqqında əsasnamənin layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.4.2. Portal haqqında əsasnamənin layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -26,3 +26,8 @@ Göstərilən sahələrdə idarəetmə sisteminin təkmilləşdirilməsini, habe
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 sentyabr 2018-ci il
 № 258
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.

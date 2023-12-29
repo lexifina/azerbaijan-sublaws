@@ -14,7 +14,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5. İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzi:
 5.1. Portalın fəaliyyətinin təşkili, saxlanması və ondan səmərəli istifadənin təmin edilməsi üçün zəruri tədbirlər görsün;
 5.2. Portalın saxlanma xərclərinin maliyyələşdirilməsi ilə əlaqədar təkliflərini iki ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-5.3. Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti ilə birlikdə Portalın təhlükəsizliyinin təmin edilməsi üçün zəruri tədbirlər görsün.
+5.3. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti ilə birlikdə Portalın təhlükəsizliyinin təmin edilməsi üçün zəruri tədbirlər görsün.[^1]
 6. Müəyyən edilsin ki:
 6.1. bu Fərmanın 2-ci hissəsi ilə təsdiq edilmiş Əsasnamənin 10.3.5-ci yarımbəndində nəzərdə tutulan sərbəst satış sertifikatı ixracatçıların müraciəti əsasında yalnız Azərbaycan Respublikasında istehsal olunan mallara verilir;
 6.2. ixracatçılar tərəfindən sərbəst satış sertifikatının əldə olunması könüllü xarakter daşıyır;
@@ -34,8 +34,8 @@ QAYDASI
 1.2. Bu Qaydanın məqsədləri üçün istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 1.2.1. qeyri-rezident – xarici ölkədə yaşayan əcnəbilər və vətəndaşlığı olmayan şəxslər, xarici ölkədə daimi yaşayan Azərbaycan Respublikasının vətəndaşları, xarici ölkədə fəaliyyət göstərən hüquqi şəxslər;
 1.2.2. elektron imza – gücləndirilmiş elektron imza olan “E-imza” və ya “ASAN imza”;
-1.2.3. “E-imza” – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyində qeydiyyatdan keçmiş və akkreditə edilmiş sertifikat xidmətləri mərkəzi tərəfindən “token” tipli məlumat daşıyıcısında verilən gücləndirilmiş elektron imza vasitəsi;[^1]
-1.2.4. “ASAN imza” (mobil elektron imza) – Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Asan Sertifikat Xidmətləri Mərkəzi tərəfindən verilən və elektron imza vasitəsi kimi mobil telefon və xüsusi SIM kart tələb edən gücləndirilmiş elektron imza vasitəsi;[^2]
+1.2.3. “E-imza” – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyində qeydiyyatdan keçmiş və akkreditə edilmiş sertifikat xidmətləri mərkəzi tərəfindən “token” tipli məlumat daşıyıcısında verilən gücləndirilmiş elektron imza vasitəsi;[^2]
+1.2.4. “ASAN imza” (mobil elektron imza) – Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Asan Sertifikat Xidmətləri Mərkəzi tərəfindən verilən və elektron imza vasitəsi kimi mobil telefon və xüsusi SIM kart tələb edən gücləndirilmiş elektron imza vasitəsi;[^3]
 1.2.5. portal – “Azərbaycan Respublikasında istehsal olunan malların vahid məlumat bazasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 21 sentyabr tarixli 2349 nömrəli Sərəncamının 1-ci hissəsinin icrası ilə bağlı yaradılmış www.azexport.az internet portalı;
 1.2.6. “virtual FİN” – elektron imza verilməsi üçün portal vasitəsilə daxil olmuş müraciətlərlə bağlı müsbət qərar qəbul edilmiş qeyri-rezidentlərə “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemi ilə verilən, hərflərdən və rəqəmlərdən ibarət unikal fərdi identifikasiya nömrəsi;
 1.2.7. “e-qeyri-rezident” altsistemi – “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemində yaradılan, qeyri-rezidentlərin elektron imza verilməsi barədə müraciətlərini qəbul və təhlil edən, onlara “virtual FİN” verən, habelə “virtual FİN” verilmiş qeyri-rezidentlərin reyestrini aparan altsistem;
@@ -116,8 +116,8 @@ QAYDASI
 1.3.5. “virtual FİN” – elektron imza verilməsi məqsədilə portal vasitəsilə daxil olmuş müraciətlərlə bağlı müsbət qərar qəbul edilmiş qeyri-rezidentlərə “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemi ilə verilən, hərflərdən və rəqəmlərdən ibarət unikal fərdi identifikasiya nömrəsi;
 1.3.6. “e-qeyri-rezident” altsistemi – “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemində yaradılan və qeyri-rezidentlərin elektron imza verilməsi barədə müraciətlərini qəbul və təhlil edən, onlara “virtual FİN” verən, habelə “virtual FİN” verilmiş qeyri-rezidentlərin reyestrini aparan altsistem;
 1.3.7. elektron imza – gücləndirilmiş elektron imza olan “E-imza” və ya “ASAN imza”;
-1.3.8. “E-imza” – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyində qeydiyyatdan keçmiş və akkreditə edilmiş sertifikat xidmətləri mərkəzi tərəfindən “token” tipli məlumat daşıyıcısında verilən gücləndirilmiş elektron imza vasitəsi;[^3]
-1.3.9. “ASAN imza” (mobil elektron imza) – Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Asan Sertifikat Xidmətləri Mərkəzi tərəfindən verilən və elektron imza vasitəsi kimi mobil telefon və xüsusi SİM kart tələb edən gücləndirilmiş elektron imza vasitəsi;[^4]
+1.3.8. “E-imza” – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyində qeydiyyatdan keçmiş və akkreditə edilmiş sertifikat xidmətləri mərkəzi tərəfindən “token” tipli məlumat daşıyıcısında verilən gücləndirilmiş elektron imza vasitəsi;[^4]
+1.3.9. “ASAN imza” (mobil elektron imza) – Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin Asan Sertifikat Xidmətləri Mərkəzi tərəfindən verilən və elektron imza vasitəsi kimi mobil telefon və xüsusi SİM kart tələb edən gücləndirilmiş elektron imza vasitəsi;[^5]
 1.3.10. sərbəst satış sertifikatı – ixrac olunan malın Azərbaycan Respublikasında sərbəst dövriyyədə olduğunu, aidiyyəti dövlət orqanları və qurumları tərəfindən sertifikatlaşdırıldığını və standartlara cavab verdiyini təsdiq edən, ixracatçılar tərəfindən könüllü olaraq əldə edilən və hüquqmüəyyənedici hesab olunmayan sənəd.
 1.4. Bu Əsasnamədə istifadə olunan digər anlayışlar Azərbaycan Respublikasının qanunlarında nəzərdə tutulmuş mənaları ifadə edir.
 1.5. Portalın fəaliyyətinin təşkili, təkmilləşdirilməsi və saxlanma xərcləri dövlət büdcəsi və qanunla qadağan edilməyən digər mənbələr hesabına maliyyələşdirilir.
@@ -158,19 +158,19 @@ QAYDASI
 4.1.6. portal vasitəsilə təqdim olunan malların dəyərinin real vaxt rejimində ödənilməsi imkanının yaradılması və elektron pul kisəsinin olması;
 4.1.7. elektron imza sertifikatlarının, habelə xarici ölkələrdə verilmiş və “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa əsasən Azərbaycan Respublikasında tanınmış elektron imza sertifikatlarının inteqrasiyasının təmin olunması.
 4.2. Portalın fəaliyyəti ilə əlaqədar aşağıdakı sahələrdə müvafiq informasiya resursları portala inteqrasiya edilir:
-4.2.1. Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən:[^5]
+4.2.1. Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən:[^6]
 1. ixrac edilən heyvanlara, heyvan mənşəli məhsullara və xammala baytarlıq sertifikatının verilməsi;
 2. bitki və bitkiçilik məhsullarının ixracına (təkrar ixracına) fitosanitar (təkrar ixrac fitosanitar) sertifikatının verilməsi;
-3. xarici ölkələrə ixrac edilən qida və yem məhsullarına sağlamlıq sertifikatının verilməsi;[^6]
+3. xarici ölkələrə ixrac edilən qida və yem məhsullarına sağlamlıq sertifikatının verilməsi;[^7]
 4.2.2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən:
-1. Avropa İttifaqı ölkələrinə yeyinti məhsullarının ixracı üçün keyfiyyət sertifikatının verilməsi;[^7]
+1. Avropa İttifaqı ölkələrinə yeyinti məhsullarının ixracı üçün keyfiyyət sertifikatının verilməsi;[^8]
 2. malın mənşə ölkəsini təsdiq edən sertifikatın verilməsi;
 3. ixrac əməliyyatlarının həyata keçirilməsini təmin edəcək hüdudlarda “Lisenziya və icazələr” portalı;
 4. fiziki və hüquqi şəxslərin vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN) barədə məlumatlar;
-5. “ASAN imza” sertifikatının verilməsi;[^8]
+5. “ASAN imza” sertifikatının verilməsi;[^9]
 4.2.3. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən:
 1. kökünün kəsilməsi təhlükəsi olan vəhşi fauna və yabanı flora növlərinin ixracı üçün icazənin (sertifikatın) verilməsi;
-4.2.4. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi tərəfindən:[^9]
+4.2.4. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi tərəfindən:[^10]
 1. mədəni sərvətlərin ixracı üçün mədəni sərvətin mühafizə şəhadətnaməsinin verilməsi;
 4.2.5. Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi tərəfindən:
 1. dini təyinatlı ədəbiyyatın (kağız və elektron daşıyıcılarda), audio və videomaterialların, malların (məmulatların) və dini məzmunlu başqa məlumat materiallarının ixracına razılıq verilməsi;
@@ -180,13 +180,13 @@ QAYDASI
 1. elektron imza sertifikatının verilməsi, habelə ixrac əməliyyatlarının aparılması ilə bağlı müraciətlərin portal vasitəsilə qəbulunu, cavablandırılmasını və bu məqsədlə Azərbaycan Respublikası Prezidentinin bu Əsasnamənin təsdiq edilməsi haqqında Fərmanının 7-ci hissəsində nəzərdə tutulan dövlət orqanları arasında məlumat mübadiləsinin aparılmasını təmin edəcək hüdudlarda “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemi;
 4.2.8. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi tərəfindən:
 1. portal vasitəsilə dövlət rüsumunun və digər ödənişlərin həyata keçirilməsi məqsədilə “ASAN ödəniş” sistemi;
-4.2.9. Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən:[^10]
+4.2.9. Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən:[^11]
 1. fiziki və hüquqi şəxslərin vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN) barədə məlumatlar;
 2. “ASAN imza” sertifikatının verilməsi;
 4.2.10. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi tərəfindən:
 1. “E-imza” sertifikatının verilməsi;
 2. “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa əsasən Azərbaycan Respublikasında tanınmış elektron imza sertifikatları;
-4.2.11. Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən:[^11]
+4.2.11. Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən:[^12]
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin müraciəti əsasında ixrac təşviqinin ixracatçının Azərbaycan Respublikasındakı bank hesabına köçürülməsini təsdiq edən sənədlər barədə məlumatlar.
 5. Portal vasitəsilə göstərilən digər xidmətlər
 5.1. İstifadəçilər icazələrlə və ya investisiya təşviqi sənədi ilə bağlı qəbul edilmiş inzibati aktlardan portal vasitəsilə inzibati qaydada şikayət verə bilərlər. Həmin şikayətlərə inzibati orqan qanunla nəzərdə tutulmuş qaydada və müddətdə baxır, nəticə barədə qəbul edilmiş inzibati aktı istifadəçinin portaldakı elektron kabinetinə göndərir və portal vasitəsilə bu barədə onun elektron poçt ünvanına məlumat ötürülür.
@@ -279,18 +279,19 @@ QAYDASI
 6. 2 avqust 2023-cü il tarixli 2280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2023-cü il, “Xalq” qəzeti, 3 avqust 2023-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1147)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 31 may 2022-ci il tarixli 1699 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqları vasitəsilə qeyri-rezidentlərə elektron imza sertifikatının verilməsi Qaydası”nın 1.2.3-cü, 1.2.8-ci yarımbəndlərində, 2.10-cu, 2.17-ci və 2.18-ci bəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^2]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqları vasitəsilə qeyri-rezidentlərə elektron imza sertifikatının verilməsi Qaydası”nın 1.2.4-cü, 1.2.8-ci yarımbəndlərində və 2.10-cu bəndində “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
-[^3]: 31 may 2022-ci il tarixli 1699 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 1.3.8-ci və 4.2.10-cu yarımbəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz əvəz edilmişdir.
-[^4]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 1.3.9-cu yarımbəndində “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
-[^5]: 13 iyun 2019-cu il tarixli 739 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^1]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bənddə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
+[^2]: 31 may 2022-ci il tarixli 1699 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqları vasitəsilə qeyri-rezidentlərə elektron imza sertifikatının verilməsi Qaydası”nın 1.2.3-cü, 1.2.8-ci yarımbəndlərində, 2.10-cu, 2.17-ci və 2.18-ci bəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqları vasitəsilə qeyri-rezidentlərə elektron imza sertifikatının verilməsi Qaydası”nın 1.2.4-cü, 1.2.8-ci yarımbəndlərində və 2.10-cu bəndində “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^4]: 31 may 2022-ci il tarixli 1699 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 1.3.8-ci və 4.2.10-cu yarımbəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz əvəz edilmişdir.
+[^5]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 1.3.9-cu yarımbəndində “Vergilər Nazirliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^6]: 13 iyun 2019-cu il tarixli 739 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.1-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.2.1. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi tərəfindən:
     1. ixrac edilən heyvanlara, heyvan mənşəli məhsullara və xammala beynəlxalq baytarlıq sertifikatının verilməsi;
     2. bitki və bitkiçilik məhsullarının ixracına (təkrar ixracına) fitosanitar (təkrar ixrac fitosanitar) sertifikatının verilməsi;
-[^6]: 20 fevral 2023-cü il tarixli 2037 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.1-ci yarımbəndinin 3-cü abzasında “qida məhsullarına qida təhlükəsizliyi” sözləri “ qida və yem məhsullarına sağlamlıq” sözləri ilə əvəz edilmişdir.
-[^7]: 13 iyun 2019-cu il tarixli 739 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinin birinci abzası ləğv edilmişdir.
-[^8]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinə yeni məzmunda 4-cü və 5-ci abzaslar əlavə edilmişdir.
-[^9]: 29 yanvar 2021-ci il tarixli 1274 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.4-cü yarımbəndindən “və Turizm” sözləri çıxarılmışdır.
-[^10]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”də 4.2.9-cu yarımbənd ləğv edilmişdir.
-[^11]: 2 avqust 2023-cü il tarixli 2280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.11-ci yarımbəndində “Maliyyə Bazarlarına Nəzarət Palatası” sözləri “Mərkəzi Bankı” sözləri ilə əvəz edilmişdi.
+[^7]: 20 fevral 2023-cü il tarixli 2037 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.1-ci yarımbəndinin 3-cü abzasında “qida məhsullarına qida təhlükəsizliyi” sözləri “ qida və yem məhsullarına sağlamlıq” sözləri ilə əvəz edilmişdir.
+[^8]: 13 iyun 2019-cu il tarixli 739 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinin birinci abzası ləğv edilmişdir.
+[^9]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinə yeni məzmunda 4-cü və 5-ci abzaslar əlavə edilmişdir.
+[^10]: 29 yanvar 2021-ci il tarixli 1274 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.4-cü yarımbəndindən “və Turizm” sözləri çıxarılmışdır.
+[^11]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”də 4.2.9-cu yarımbənd ləğv edilmişdir.
+[^12]: 2 avqust 2023-cü il tarixli 2280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.11-ci yarımbəndində “Maliyyə Bazarlarına Nəzarət Palatası” sözləri “Mərkəzi Bankı” sözləri ilə əvəz edilmişdi.

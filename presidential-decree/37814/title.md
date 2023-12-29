@@ -22,7 +22,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3. Azərbaycan Respublikası Prezidentinin Administrasiyasında “İşçilərin Şəxsi İşlərinin Elektron Məlumat Sistemi” (bundan sonra – Sistem) yaradılsın.
 4. Müəyyən edilsin ki:
 4.1. Sistem proqram təminatı vasitəsilə Azərbaycan Respublikası Prezidentinin Administrasiyasının hər bir işçisi üçün elektron şəxsi iş qovluğunun yaradılmasını, şəxsi iş qovluğunda olan sənədlərin və məlumatların elektron qaydada tərtib olunmasını və aparılmasını, habelə Sistemdə olan məlumatların daim yenilənməsini təmin edir;
-4.2. Sistemin administratoru funksiyasını Azərbaycan Respublikası Prezidentinin Administrasiyası həyata keçirir, texniki təminatını və işlək vəziyyətdə olmasını Azərbaycan Respublikası Prezidentinin İşlər İdarəsi, təhlükəsizliyini Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti təmin edir.
+4.2. Sistemin administratoru funksiyasını Azərbaycan Respublikası Prezidentinin Administrasiyası həyata keçirir, texniki təminatını və işlək vəziyyətdə olmasını Azərbaycan Respublikası Prezidentinin İşlər İdarəsi, təhlükəsizliyini Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti təmin edir.[^1]
 5. Azərbaycan Respublikası Prezidentinin Administrasiyası:
 5.1. Sistemin proqram təminatının hazırlanmasını və tətbiqini təmin etsin;
 5.2. “İşçilərin Şəxsi İşlərinin Elektron Məlumat Sistemi”ndən istifadə qaydalarını iki ay müddətində müəyyən etsin;
@@ -36,3 +36,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 fevral 2018-ci il
 № 1806
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.2-ci bənddə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.

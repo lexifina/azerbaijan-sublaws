@@ -26,3 +26,6 @@ Sazişin bütün mətni boyu "bu Sazişin iştirakçısı olan dövlətlərin qa
 Bu Sazişin həyata keçirilməsi zamanı Azərbaycan Respublikası milli qanunvericiliyi rəhbər tutacaq və dövlət büdcəsində bu məqsədlər üçün hər il nəzərdə tutulan vəsaitlər çərçivəsində iştirak edəcəkdir.
 Azərbaycan Respublikasının Ermənistan Respublikası tərəfindən işğal edilmiş bütün əraziləri azad edilməyənədək və təcavüzün nəticələri tam aradan qaldırılmayanadək bu Sazişdə ifadə edilmiş hüquqlardan, öhdəliklərdən və müddəalardan heç biri Azərbaycan Respublikası tərəfindən Ermənistan Respublikasına münasibətdə tətbiq edilməyəcəkdir.
 Azərbaycan Respublikası Baş nazirinin birinci müavini Y.EYYUBOV
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

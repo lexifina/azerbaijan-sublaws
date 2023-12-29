@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Dövlət orqanlarında (qurumlarında) qabaqcıl informasiya və kommunikasiya texnologiyalarından istifadə olunması və rəqəmsal idarəçiliyin tətbiq edilməsi dövlət siyasətinin prioritetlərindən biridir və bu sahədə mühüm nailiyyətlər əldə edilmişdir. Bununla belə, həyata keçirilən tədbirlərin daha yüksək səviyyədə davam etdirilməsi və rəqəmsal hökumətə keçid prosesinin sürətləndirilməsi zəruridir.
 Dövlət orqanlarında (qurumlarında) rəqəmsal idarəçiliyin inkişafı, daxili idarəetmə proseslərinin (kargüzarlığın aparılması, sənədlərin icrasına nəzarət, arxiv, kadrların idarə olunması, maliyyə-uçot və mühasibat, təchizat və təminat) optimallaşdırılması və elektronlaşdırılması, bu sahədə çevik və effektiv idarəetmənin təmin edilməsi məqsədilə Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikası Prezidentinin Administrasiyasında və Azərbaycan Respublikası Nazirlər Kabinetinin Aparatında kargüzarlığın aparılması işinin səmərəli təşkili üçün “Elektron sənəd dövriyyəsi sistemi” yaradılsın.[^1]
-2. Müəyyən edilsin ki, bu Fərmanın 1-ci hissəsi əsasında yaradılan “Elektron sənəd dövriyyəsi sistemi”nin sahibi funksiyasını müvafiq olaraq Azərbaycan Respublikası Prezidentinin Administrasiyası və Azərbaycan Respublikası Nazirlər Kabinetinin Aparatı, maddi-texniki təminatını, işlək vəziyyətdə olmasını (operator funksiyasını) və təhlükəsizliyinin təmin edilməsini Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti həyata keçirir.[^2]
+2. Müəyyən edilsin ki, bu Fərmanın 1-ci hissəsi əsasında yaradılan “Elektron sənəd dövriyyəsi sistemi”nin sahibi funksiyasını müvafiq olaraq Azərbaycan Respublikası Prezidentinin Administrasiyası və Azərbaycan Respublikası Nazirlər Kabinetinin Aparatı, maddi-texniki təminatını, işlək vəziyyətdə olmasını (operator funksiyasını) və təhlükəsizliyinin təmin edilməsini Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti həyata keçirir.[^2]
 3. Azərbaycan Respublikası Prezidentinin Administrasiyası:
 3.1. Azərbaycan Respublikası Prezidentinin Administrasiyasında 2019-cu il aprelin 1-dək “Elektron sənəd dövriyyəsi sistemi”nin proqram təminatının hazırlanmasını və tətbiqini təmin etsin;
 3.2. idarələrarası elektron sənəd dövriyyəsi sisteminin səmərəli fəaliyyəti üçün zəruri tədbirlər görülməsini təmin etsin;
@@ -22,7 +22,7 @@ Dövlət orqanlarında (qurumlarında) rəqəmsal idarəçiliyin inkişafı, dax
 8. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi:
 8.1. bu Fərmanın 5-ci və 6-cı hissələrinə əsasən yaradılan daxili idarəetmə proseslərinin elektron sistemlərinin istifadəçiləri üçün elektron imza və Data Mərkəzindən istifadə ilə bağlı tariflərin, Azərbaycan Respublikası Prezidentinin Administrasiyası ilə razılaşdırmaqla təsdiq olunmasını təmin etsin;[^4]
 8.2. bu Fərmanın 5-ci və 6-cı hissələrində göstərilən daxili idarəetmə proseslərinin elektron sistemlərinin Data Mərkəzində saxlanılmasının təşkili üçün tədbirlər görsün.
-9. Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti bu Fərmanda göstərilən elektron sistemlərin mühafizə olunan rabitə kanallarına çıxışını təmin etsin.
+9. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti bu Fərmanda göstərilən elektron sistemlərin mühafizə olunan rabitə kanallarına çıxışını təmin etsin.
 10. Azərbaycan Respublikasının Nazirlər Kabineti:
 10.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 10.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -41,10 +41,12 @@ Bakı şəhəri, 27 oktyabr 2018-ci il
 1. 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 399)
 2. 2 sentyabr 2021-ci il tarixli 1437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 sentyabr 2021-ci il, № 186, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 977)
 3. 31 may 2022-ci il tarixli 1694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 462)
+4. 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəyə “Administrasiyasında” sözündən sonra “və Azərbaycan Respublikası Nazirlər Kabinetinin Aparatında” sözləri əlavə edilmişdir.
 [^2]: 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəyə “sahibi funksiyasını” sözlərindən sonra “müvafiq olaraq” sözləri əlavə edilsin və həmin hissədə “Administrasiyası,” sözü “Administrasiyası və Azərbaycan Respublikası Nazirlər Kabinetinin Aparatı,” sözləri ilə əvəz edilmişdir.
+    29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci və 9-cu hissələrdə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
 [^3]: 31 may 2022-ci il tarixli 1694 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci və 8-ci hissələrində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^4]: 2 sentyabr 2021-ci il tarixli 1437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8.1-ci bənd ləğv edilmişdir.
 [^5]: 7 aprel 2020-ci il tarixli 982 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 10.3-1-ci bənd əlavə edilmişdir.
