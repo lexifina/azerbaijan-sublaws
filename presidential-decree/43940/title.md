@@ -42,15 +42,17 @@ Bakı şəhəri, 23 dekabr 2019-cu il
 3.1.2. “subsidiyalar” altsistemi;
 3.1.3. “heyvandarlıq və süni mayalanma” altsistemi;
 3.1.3-1. “ərzaq məhsullarının dövlət sifarişi ilə satın alınması” elektron portalı” altsistemi;[^2]
+3.1.3-2. “baytarlıq xidmətləri monitorinqi” altsistemi;[^3]
+3.1.3-3. “kənd təsərrüfatı təyinatlı torpaqların istifadəsi” altsistemi;[^4]
 3.1.4. “iş axınının idarə olunması” altsistemi;
 3.1.5. “məlumatlandırma” altsistemi;
 3.1.6. “təhlil və hesabat” altsistemi.
 3.2. EKTİS-in strukturuna daxil olan altsistemlər vasitəsilə aşağıdakılar təmin edilir:
-3.2.1. “kənd təsərrüfatı subyektlərinin qeydiyyatı” altsistemi vasitəsilə fermerlərin, təchizatçıların və tədarükçülərin, habelə kənd təsərrüfatı sahəsində fəaliyyət göstərən digər subyektlərin qeydiyyatının aparılması, onların fəaliyyəti üzrə tələb olunan məlumatların və sənədlərin daxil edilməsi, ailə kəndli təsərrüfatı üzvlərinə vəsiqələrin təqdim edilməsi, torpaq sahələrinin xəritələşdirilməsi;[^3]
+3.2.1. “kənd təsərrüfatı subyektlərinin qeydiyyatı” altsistemi vasitəsilə fermerlərin, təchizatçıların və tədarükçülərin, habelə kənd təsərrüfatı sahəsində fəaliyyət göstərən digər subyektlərin qeydiyyatının aparılması, onların fəaliyyəti üzrə tələb olunan məlumatların və sənədlərin daxil edilməsi, ailə kəndli təsərrüfatı üzvlərinə vəsiqələrin təqdim edilməsi, torpaq sahələrinin xəritələşdirilməsi;[^5]
 3.2.2. “subsidiyalar” altsistemi vasitəsilə fermerlərə subsidiyaların verilməsinə dair müraciətlərin elektron qaydada qəbulu, emalı və cavablandırılması;
-3.2.3. “heyvandarlıq və süni mayalanma” altsistemi vasitəsilə heyvanların və heyvan qruplarının qeydiyyatının aparılması, onların hərəkətlərinin izlənilməsi, mənşəyinin, təsərrüfat əhəmiyyətinin və istifadə təyinatının müəyyənləşdirilməsi, heyvanların xəstəlik tarixçəsinin, vaksinasiyasının və digər məlumatların qeydiyyatının aparılması, habelə heyvanların süni mayalandırılması işinin təşkili;
+3.2.3. “heyvandarlıq və süni mayalanma” altsistemi vasitəsilə heyvandarlıq təsərrüfatlarının, heyvanların və heyvan qruplarının qeydiyyatının aparılması, onların hərəkətlərinin izlənilməsi, mənşəyinin, təsərrüfat əhəmiyyətinin və istifadə təyinatının müəyyənləşdirilməsi, heyvanların xəstəlik tarixçəsinin (vaksinasiya daxil olmaqla) və onlara dair digər məlumatların (o cümlədən yaşı, cinsi, sağlamlıq vəziyyətinə dair məlumat, idxal edildiyi halda idxal nömrəsi və s.) qeydiyyatının aparılması, karantin rejiminin tətbiqi və ya zərərli orqanizmlərin ləğvi, xüsusi təhlükəli heyvan xəstəliklərinin profilaktikası, diaqnostikası, müalicəsi və ləğvi ilə əlaqədar hüquqi və fiziki şəxslərə dəymiş maddi ziyanın əvəzinin ödənilməsi, habelə bu Əsasnamənin 3.2.3-2-ci yarımbəndi nəzərə alınmaqla, heyvandarlıq təsərrüfatları üzrə fəaliyyət göstərən baytarlıq mütəxəssislərinin fəaliyyətinin əlaqələndirilməsi, heyvanların süni mayalandırılması işinin təşkili;[^6]
 3.2.3-1. “ərzaq məhsullarının dövlət sifarişi ilə satın alınması” elektron portalı” altsistemi vasitəsilə satınalan təşkilatlar tərəfindən ərzaq məhsullarının dövlət büdcəsinin vəsaiti hesabına satın alınmasına dair tələb və təkliflərin yerləşdirilməsi, istehsalçıların və ya satıcıların satınalan təşkilat tərəfindən seçilməsi, habelə satınalan təşkilatlarla istehsalçılar və ya satıcılar arasında ərzaq məhsullarının dövlət sifarişi ilə bağlı alqı-satqı əməliyyatlarının və bununla əlaqədar digər tədbirlərin həyata keçirilməsi;
-3.2.3-2. “baytarlıq xidmətləri monitorinqi” altsistemi vasitəsilə xüsusi təhlükəli heyvan xəstəliklərinə qarşı dövlət büdcəsindən maliyyələşdirilən baytarlıq xidmətlərini həyata keçirən hüquqi şəxslərin və fərdi baytarlıq xidməti praktikası ilə məşğul olan fiziki şəxslərin (bundan sonra − baytarlıq subyektləri) qeydiyyatı və müqavilə üzrə öhdəliklərinin yerinə yetirilməsinin elektron qaydada izlənilməsi, habelə onların fəaliyyətinin əlaqələndirilməsi;[^4]
+3.2.3-2. “baytarlıq xidmətləri monitorinqi” altsistemi vasitəsilə xüsusi təhlükəli heyvan xəstəliklərinə qarşı dövlət büdcəsindən maliyyələşdirilən baytarlıq xidmətlərini həyata keçirən hüquqi şəxslərin və fərdi baytarlıq xidməti praktikası ilə məşğul olan fiziki şəxslərin (bundan sonra − baytarlıq subyektləri) qeydiyyatı və müqavilə üzrə öhdəliklərinin yerinə yetirilməsinin elektron qaydada izlənilməsi, habelə onların fəaliyyətinin əlaqələndirilməsi;[^7]
 3.2.3-3. “kənd təsərrüfatı təyinatlı torpaqların istifadəsi” altsistemi vasitəsilə kənd təsərrüfatı təyinatlı torpaqların icarəyə (istifadəyə) verilməsi ilə əlaqədar müraciətlərin qəbulu, baxılması və cavablandırılması;
 3.2.4. “iş axınının idarə olunması” altsistemi vasitəsilə məlumatların toplanılması, emalı, saxlanılması və qiymətləndirilməsi, müraciətlərə baxılması və cavablandırılması, daxil edilmiş sənədlərin surətlərinin avtomatik oxunması;
 3.2.5. “məlumatlandırma” altsistemi vasitəsilə istifadəçilərə məlumat xarakterli elektron bildirişlərin göndərilməsi və göndərilən bildirişlərin qeydiyyatının aparılması;
@@ -104,15 +106,20 @@ EKTİS-in informasiya ehtiyatında saxlanılır.
 5.1.21. yeniliyə görə ekspertiza, habelə fərqliliyə, oxşarlığa və sabitliyə görə sınaq nəticələri əsasında qeydiyyata alınmış bitki sortları barədə məlumatlar;
 5.1.22. seleksiya nailiyyətlərindən istifadə üçün bağlanmış lisenziya müqavilələri barədə məlumatlar;
 5.1.23. Azərbaycan Respublikası Prezidentinin 2019-cu il 27 iyun tarixli 759 nömrəli Fərmanı ilə təsdiq edilmiş “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.8-ci, 3.14-cü, 3.15-ci, 5.4-cü bəndlərində və 4.4.1-ci (sertifikat və diplomlara münasibətdə), 4.4.3-cü və 4.4.4-cü yarımbəndlərində qeyd edilən digər sənədlər (məlumatlar);
-5.1.24. kənd təsərrüfatı məhsullarının yetişdirildiyi istixanalar, saxlanıldığı soyuducu anbarlar və taxıl elevatorları barədə məlumatlar;[^5]
-5.1.25. uçota alınmış ailə kəndli təsərrüfatı üzvlərinə vəsiqələrin təqdim edilməsi barədə məlumatlar;[^6]
-5.1.26. ərzaq məhsulları istehsalçılarının, satıcılarının və satınalan təşkilatların aşağıdakı məlumatları:[^7]
+5.1.24. kənd təsərrüfatı məhsullarının yetişdirildiyi istixanalar, saxlanıldığı soyuducu anbarlar və taxıl elevatorları barədə məlumatlar;[^8]
+5.1.25. uçota alınmış ailə kəndli təsərrüfatı üzvlərinə vəsiqələrin təqdim edilməsi barədə məlumatlar;[^9]
+5.1.26. ərzaq məhsulları istehsalçılarının, satıcılarının və satınalan təşkilatların aşağıdakı məlumatları:[^10]
 1. fiziki şəxs olduqda – soyadı, adı, atasının adı, qeydiyyat ünvanı və fərdi identifikasiya nömrəsi;
 2. hüquqi şəxs olduqda – tam adı, qanuni təmsilçisinin soyadı, adı və atasının adı, hüquqi ünvanı;
 3. VÖEN-i və vergi ödəyicisi kimi uçota alınması haqqında digər məlumatlar;
 4. əlaqə nömrələri;
 5. elektron poçt ünvanı;
-6. bank rekvizitləri (bankın adı, müxbir hesabı, kodu, VÖEN-i, SWIFT kodu və digər müvafiq məlumatlar).
+6. bank rekvizitləri (bankın adı, müxbir hesabı, kodu, VÖEN-i, SWIFT kodu və digər müvafiq məlumatlar);
+5.1.27. xüsusi təhlükəli heyvan xəstəliklərinə qarşı dövlət büdcəsindən maliyyələşdirilən baytarlıq xidmətlərinin göstərilməsi ilə bağlı bağlanılmış müqavilələrin icrası barədə məlumatlar;
+5.1.28. heyvanların qırxım məntəqələri və qaramalın çimizdirilmə qurğularında həyata keçirilən xidmətlər barədə məlumatlar;[^11]
+5.1.29. karantin rejiminin tətbiqi və ya zərərli orqanizmlərin ləğvi, xüsusi təhlükəli heyvan xəstəliklərinin profilaktikası, diaqnostikası, müalicəsi və ləğvi ilə əlaqədar heyvanların, heyvan mənşəli məhsulların və xammalın məhv edilməsi, emalı və ya təkrar emalı məqsədilə götürülməsi və ya götürülmədən məcburi zərərsizləşdirilməsi, habelə həmin xəstəliklər nəticəsində hüquqi və fiziki şəxslərə dəymiş maddi ziyanın əvəzinin ödənilməsi barədə məlumatlar.[^12]
+5.1.29-1. kənd təsərrüfatı təyinatlı torpaqların icarəyə (istifadəyə) verilməsi ilə əlaqədar daxil olmuş müraciətlər və həmin müraciətlərə baxılması üzrə sənədlər;
+5.1.30. icarəyə götürülmüş dövlət mülkiyyətində olan kənd təsərrüfatı təyinatlı torpaq sahələrinin istifadəsi, keyfiyyətinin yaxşılaşdırılması, qorunması və mühafizəsi barədə görülən işlərə dair icarəçilər tərəfindən təqdim edilmiş məlumatlar.[^13]
 5.2. EKTİS-in digər dövlət informasiya ehtiyatları və sistemləri ilə inteqrasiyası, habelə məlumat mübadiləsinin təşkili Qaydalara uyğun olaraq həyata keçirilir.
 5.3. EKTİS ilə digər dövlət informasiya sistemləri və ehtiyatları arasında məlumat mübadiləsini real vaxt rejimində həyata keçirmək mümkün olmadıqda, sənədlərin (məlumatların) EKTİS-ə daxil edilməsi əllə həyata keçirilir.
 6. Operatorun funksiyaları
@@ -143,11 +150,17 @@ EKTİS-in informasiya ehtiyatında saxlanılır.
 6. daxil edilmiş məlumatlar üzrə EKTİS-in avtomatik formalaşdırdığı bəyannamə əsasında subsidiya almaq üçün müraciət etmək;
 7. bəyannamədə olan məlumatlarla razılaşmadıqda və ya hər hansı kənd təsərrüfatı fəaliyyət sahəsi üzrə şikayət etmək;
 8. qayda və təlimatlarla bağlı məlumatlar əldə etmək;
-9. EKTİS-də qeydiyyatdan keçən süni mayalanma və baytarlıq mütəxəssisləri, onların göstərdiyi xidmətlər haqqında məlumatları əldə etmək, habelə onlara müraciət etmək;[^8]
+9. EKTİS-də qeydiyyatdan keçən süni mayalanma və baytarlıq mütəxəssisləri, onların göstərdiyi xidmətlər haqqında məlumatları əldə etmək, habelə onlara müraciət etmək;[^14]
 10. kənd təsərrüfatı istehsal vasitələrinin alınması üçün təchizatçıya elektron qaydada müraciət etmək;
 11. müxtəlif assosiasiyalara və kooperativlərə üzv olmaq;
 12. müraciətlərinin icrasını izləmək;
-13. kənd təsərrüfatı məhsullarını yetişdirdiyi istixanalar barədə məlumatları EKTİS-də müəyyən edilmiş hesabat forması üzrə daxil etmək;[^9]
+13. kənd təsərrüfatı məhsullarını yetişdirdiyi istixanalar barədə məlumatları EKTİS-də müəyyən edilmiş hesabat forması üzrə daxil etmək;[^15]
+14. baytarlıq subyektləri tərəfindən yerinə yetirilən baytarlıq xidmətlərini izləmək;
+15. baytarlıq subyektləri tərəfindən yerinə yetirilən baytarlıq xidmətlərini qiymətləndirmək;
+16. əməyin təhlükəsizliyi tədbirləri ilə tanış olmaq və təsdiqləmək;
+17. heyvanların qırxım məntəqələrində və qaramalın çimizdirilmə qurğularında həyata keçirilən xidmətin yerinə yetirilməsini təsdiqləmək və ya imtina etmək;[^16]
+18. dövlət mülkiyyətində olan torpaqları icarəyə (istifadəyə) götürmək məqsədilə müraciət etmək;
+19. icarəyə götürdüyü dövlət mülkiyyətində olan kənd təsərrüfatı təyinatlı torpaq sahələrinin istifadəsi, keyfiyyətinin yaxşılaşdırılması, qorunması və mühafizəsi barədə görülən işlərə dair məlumat təqdim etmək;[^17]
 7.1.2. təchizatçı:
 1. qeydiyyatdan keçmək;
 2. elektron kabinetdən istifadə etmək;
@@ -173,20 +186,25 @@ EKTİS-in informasiya ehtiyatında saxlanılır.
 7. fermerin şikayətinə əsasən daxil etdiyi məlumatlarda düzəliş və ya həmin düzəlişdən imtina (əsas göstərilməklə) etmək;
 8. apardığı əməliyyatlar, habelə daxil etdiyi sənədlər (məlumatlar) üzrə müxtəlif parametrlərə görə hesabatlar almaq;
 9. müraciətlərinin icrasını izləmək;
-10. fermerdən tədarük etdiyi məhsulları saxlamaq üçün istifadə etdiyi soyuducu anbarlar və taxıl elevatorları barədə məlumatları EKTİS-də müəyyən edilmiş hesabat formasına uyğun olaraq daxil etmək;[^10]
-7.1.4. heyvandarlıq təsərrüfatlarında fəaliyyət göstərən, habelə xüsusi təhlükəli heyvan xəstəliklərinə qarşı dövlət büdcəsindən maliyyələşdirilən baytarlıq xidmətlərini həyata keçirən müvafiq baytarlıq mütəxəssisləri:[^11]
+10. fermerdən tədarük etdiyi məhsulları saxlamaq üçün istifadə etdiyi soyuducu anbarlar və taxıl elevatorları barədə məlumatları EKTİS-də müəyyən edilmiş hesabat formasına uyğun olaraq daxil etmək;[^18]
+7.1.4. heyvandarlıq təsərrüfatlarında fəaliyyət göstərən, habelə xüsusi təhlükəli heyvan xəstəliklərinə qarşı dövlət büdcəsindən maliyyələşdirilən baytarlıq xidmətlərini həyata keçirən müvafiq baytarlıq mütəxəssisləri:[^19]
 1. qeydiyyatdan keçmək;
 2. elektron kabinetdən istifadə etmək;
 3. doğulmuş heyvanın sağlamlığı haqqında sənədləri (məlumatları) daxil etmək;
+4. heyvandarlıq təsərrüfatları üzrə baytarlıq xidmətlərinin göstərilməsi və nəticəsi barədə məlumatları daxil etmək;
+5. əməyin təhlükəsizliyi tədbirləri ilə tanış olmaq və təsdiqləmək;
+6. baytarlıq xidmətləri göstərilən heyvanlar barədə məlumatları daxil etmək;
+7. baytarlıq xidmətləri üzrə monitorinqin nəticəsi ilə tanış olmaq və qeydlərini daxil etmək;
+8. müraciətləri izləmək və müraciət əsasında yerinə yetirdiyi baytarlıq xidmətləri barədə məlumatları daxil etmək;
 7.1.5. süni mayalanma mütəxəssisi:
 1. qeydiyyatdan keçmək;
 2. elektron kabinetdən istifadə etmək;
 3. mayalandırılan heyvan haqqında sənədləri (məlumatları) daxil etmək;
-7.1.6. yerli özünüidarəetmə orqanı: [^12]
+7.1.6. yerli özünüidarəetmə orqanı: [^20]
 1. qeydiyyatdan keçmək;
 2. elektron kabinetdən istifadə etmək;
 3. uçota alınmış ailə kəndli təsərrüfatı üzvlərinin statusu, əmək fəaliyyəti və əmək stajı barədə məlumatları daxil etmək;
-7.1.7. ərzaq məhsullarının istehsalçıları və ya satıcıları:[^13]
+7.1.7. ərzaq məhsullarının istehsalçıları və ya satıcıları:[^21]
 1. qeydiyyatdan keçmək;
 2. elektron kabinetdən istifadə etmək;
 3. satınalan təşkilatların ərzaq məhsullarına tələbatlarına uyğun təkliflərini (məlumat və (və ya) sənədləri) daxil etmək;
@@ -198,6 +216,18 @@ EKTİS-in informasiya ehtiyatında saxlanılır.
 3. ərzaq məhsullarına tələbatları barədə məlumatları daxil etmək;
 4. ərzaq məhsullarının istehsalçıları və ya satıcıları ilə ərzaq məhsullarının dövlət sifarişi ilə bağlı alqı-satqı müqaviləsini elektron sənəd formasında bağlamaq, həmin müqavilədə dəyişiklik edilməsi üçün müqavilənin digər tərəfinə müraciət etmək;
 5. ərzaq məhsullarının dövlət sifarişi ilə bağlı alqı-satqı müqaviləsinə uyğun olaraq məhsulların təhvil-təslim aktlarını təsdiqləmək.
+7.1.9. heyvanların qırxım məntəqələri:[^22]
+1. qeydiyyatdan keçmək;
+2. elektron kabinetdən istifadə etmək;
+3. müraciətləri izləmək və müraciət əsasında yerinə yetirdiyi xidmətlər üzrə məlumatları daxil etmək;
+7.1.10. rayon (şəhər) icra hakimiyyəti orqanları:
+1. qeydiyyatdan keçmək;
+2. elektron kabinetdən istifadə etmək;
+3. kənd təsərrüfatı təyinatlı torpaqların icarəyə (istifadəyə) verilməsi ilə əlaqədar daxil olmuş müraciətlərə baxmaq;
+7.1.11. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti:
+1. qeydiyyatdan keçmək;
+2. elektron kabinetdən istifadə etmək;
+3. kənd təsərrüfatı təyinatlı torpaqların icarəyə (istifadəyə) verilməsi ilə əlaqədar daxil olmuş müraciətlər üzrə rəy vermək.[^23]
 7.2. EKTİS-dən istifadə internet informasiya ehtiyatı üzərindən elektron kabinetlər vasitəsilə həyata keçirilir. Vahid Giriş Sistemi (“ASAN Login”) vasitəsilə identikləşdirildikdən sonra istifadəçilər tərəfindən EKTİS-də yaradılan elektron kabinetlərdən istifadə edilir.
 7.3. İstifadəçilər identikləşdirildikdən sonra elektron kabinetlərində açıq sənədlərlə (məlumatlarla), habelə özlərinə aid sənədlərlə (məlumatlarla) tanış ola və onları çap edə bilərlər, habelə həmin sənədlərin (məlumatların) gücləndirilmiş elektron imza ilə imzalanmış elektron variantlarını əldə edə, elektron xidmətlərdən istifadə edə, ödənişlər və digər əməliyyatlar həyata keçirə bilərlər.
 7.4. İstifadəçilər, həmçinin EKTİS-də yaradılan elektron kabinetləri vasitəsilə özləri haqqında toplanan məlumatlarda dəyişiklik olunmasını təklif edə, habelə həmin məlumatlardan istifadə olunması barədə məlumatları (Azərbaycan Respublikasının normativ hüquqi aktları ilə müəyyən edilmiş hallar istisna olmaqla) əldə edə (onlarla tanış ola) bilərlər.
@@ -213,25 +243,42 @@ EKTİS-in informasiya ehtiyatında saxlanılır.
 1. 30 iyul 2020-ci il tarixli 1117 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 iyul 2020-ci il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №7, maddə 897)
 2. 21 sentyabr 2020-ci il tarixli 1157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 sentyabr 2020-ci il, № 192, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №9, maddə 1147)
 3. 29 mart 2022-ci il tarixli 1640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 mart 2022-ci il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 228)
+4. 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 29 sentyabr 2022-ci il, “Xalq” qəzeti, 30 sentyabr 2022-ci il, № 212, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1036)
+5. 14 aprel 2023-cü il tarixli 2101 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 486)
+6. 14 fevral 2023-cü il tarixli 2104 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 489)
+7. 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
 [^2]: 29 mart 2022-ci il tarixli 1640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 3.1.3-1-ci və 3.2.3-1-ci yarımbəndlər əlavə edilmişdir.
-[^3]: 21 sentyabr 2020-ci il tarixli 1157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”nin 3.2.1-ci yarımbəndinə “daxil edilməsi,” sözlərindən sonra “ailə kəndli təsərrüfatı üzvlərinə vəsiqələrin təqdim edilməsi,” sözləri əlavə edilmişdir.
-[^4]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 3.2.3-2-ci yarımbənd əlavə edilmişdir.
-[^5]: 30 iyul 2020-ci il tarixli 1117 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 5.1.23-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 5.1.24-cü yarımbənd əlavə edilmişdir.
-[^6]: 21 sentyabr 2020-ci il tarixli 1157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”nin 5.1.24-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 5.1.25-ci yarımbənd əlavə edilmişdir.
-[^7]: 29 mart 2022-ci il tarixli 1640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 5.1.25-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 5.1.26-cı yarımbənd əlavə edilmişdir.
-[^8]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.1-ci yarımbənd üzrə 9-cu abzas yeni redaksiyada verilmişdir.
+[^3]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 3.1.3-2-ci yarımbənd əlavə edilmişdir.
+[^4]: 14 fevral 2023-cü il tarixli 2104 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 3.1.3-3-cü və 3.2.3-3-cü yarımbəndlər əlavə edilmişdir.
+[^5]: 21 sentyabr 2020-ci il tarixli 1157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”nin 3.2.1-ci yarımbəndinə “daxil edilməsi,” sözlərindən sonra “ailə kəndli təsərrüfatı üzvlərinə vəsiqələrin təqdim edilməsi,” sözləri əlavə edilmişdir.
+[^6]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 3.2.3-cü yarımbənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.2.3. “heyvandarlıq və süni mayalanma” altsistemi vasitəsilə heyvanların və heyvan qruplarının qeydiyyatının aparılması, onların hərəkətlərinin izlənilməsi, mənşəyinin, təsərrüfat əhəmiyyətinin və istifadə təyinatının müəyyənləşdirilməsi, heyvanların xəstəlik tarixçəsinin, vaksinasiyasının və digər məlumatların qeydiyyatının aparılması, habelə heyvanların süni mayalandırılması işinin təşkili;
+    14 aprel 2023-cü il tarixli 2101 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2.3-cü yarımbəndə ikinci halda “qeydiyyatının aparılması,” sözlərindən sonra “karantin rejiminin tətbiqi və ya zərərli orqanizmlərin ləğvi, xüsusi təhlükəli heyvan xəstəliklərinin profilaktikası, diaqnostikası, müalicəsi və ləğvi ilə əlaqədar hüquqi və fiziki şəxslərə dəymiş maddi ziyanın əvəzinin ödənilməsi,” sözləri əlavə edilmişdir.
+[^7]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 3.2.3-2-ci yarımbənd əlavə edilmişdir.
+[^8]: 30 iyul 2020-ci il tarixli 1117 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 5.1.23-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 5.1.24-cü yarımbənd əlavə edilmişdir.
+[^9]: 21 sentyabr 2020-ci il tarixli 1157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”nin 5.1.24-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 5.1.25-ci yarımbənd əlavə edilmişdir.
+[^10]: 29 mart 2022-ci il tarixli 1640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 5.1.25-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 5.1.26-cı yarımbənd əlavə edilmişdir.
+[^11]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 5.1.26-cı yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 5.1.27-ci və 5.1.28-ci yarımbəndlər əlavə edilmişdir.
+[^12]: 14 aprel 2023-cü il tarixli 2101 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1.28-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 5.1.29-cu yarımbənd əlavə edilmişdir.
+[^13]: 14 fevral 2023-cü il tarixli 2104 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1.28-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda 5.1.29-1-cu və 5.1.30-cu yarımbəndlər əlavə edilmişdir.
+[^14]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.1-ci yarımbənd üzrə 9-cu abzas yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9. EKTİS-də qeydiyyatdan keçən süni mayalanma mütəxəssisi və baytar həkimi haqqında məlumatları əldə etmək, habelə onlara müraciət etmək;
-[^9]: 30 iyul 2020-ci il tarixli 1117 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.1-ci yarımbəndə yeni məzmunda 13-cü abzas əlavə edilmişdir.
-[^10]: 30 iyul 2020-ci il tarixli 1117 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.3-cü yarımbəndə yeni məzmunda 10-cu abzas əlavə edilmişdir.
-[^11]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.4-cü yarımbənd yeni redaksiyada verilmişdir.
+[^15]: 30 iyul 2020-ci il tarixli 1117 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.1-ci yarımbəndə yeni məzmunda 13-cü abzas əlavə edilmişdir.
+[^16]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.1-ci yarımbənd üzrə yeni məzmunda 14–17-ci abzaslar əlavə edilmişdir.
+[^17]: 14 fevral 2023-cü il tarixli 2104 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.1.1-ci yarımbəndə yeni məzmunda 18-ci və 19-cu abzaslar əlavə edilmişdir.
+[^18]: 30 iyul 2020-ci il tarixli 1117 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.3-cü yarımbəndə yeni məzmunda 10-cu abzas əlavə edilmişdir.
+[^19]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.4-cü yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     7.1.4. baytar həkimi:
     1. qeydiyyatdan keçmək;
     2. elektron kabinetdən istifadə etmək;
     3. doğulmuş heyvanın sağlamlığı haqqında sənədləri (məlumatları) daxil etmək;
-[^12]: 21 sentyabr 2020-ci il tarixli 1157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”nin 7.1.5-ci yarımbəndin 3-cü abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.1.6-cı yarımbənd əlavə edilmişdir.
-[^13]: 29 mart 2022-ci il tarixli 1640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.6-cı yarımbəndin 3-cü abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 7.1.7-ci və 7.1.8-ci yarımbəndlər əlavə edilmişdir.
+[^20]: 21 sentyabr 2020-ci il tarixli 1157 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”nin 7.1.5-ci yarımbəndin 3-cü abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.1.6-cı yarımbənd əlavə edilmişdir.
+[^21]: 29 mart 2022-ci il tarixli 1640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”də 7.1.6-cı yarımbəndin 3-cü abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 7.1.7-ci və 7.1.8-ci yarımbəndlər əlavə edilmişdir.
+[^22]: 29 sentyabr 2022-ci il tarixli 1847 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron kənd təsərrüfatı” informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 7.1.9-cu yarımbənd əlavə edilmişdir.
+[^23]: 14 fevral 2023-cü il tarixli 2104 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.1.9-cu yarımbəndin 3-cü abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmusdur və yeni məzmunda 7.1.10-cu və 7.1.11-ci yarımbəndlər əlavə edilmişdir.
