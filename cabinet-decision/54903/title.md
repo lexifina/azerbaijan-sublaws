@@ -210,7 +210,7 @@ Sıra №-si | XİF MN üzrə kod | Mal mövqelərinin adları
 22. | 2519 | Təbii maqnezium karbonat (maqnezit); əridilmiş maqneziya; bişməyə qədər yandırılmış (aqlomerasiya edilmiş), tərkibində az miqdarda aqlomerasiyadan əvvəl əlavə edilən digər oksidlər olan və ya olmayan maqnezium oksid; qatışıqlı və ya qatışıqsız digər maqnezium oksidləri
 23. | 2520 | Gips; anhidrit; tərkibində az miqdarda sürətləndiricilər və ya ləngidicilər olan və ya olmayan, boyanmış və ya boyanmamış gipsli bağlayıcılar (susuzlaşdırılmış gipsdən və ya kalsium sulfatdan ibarət olan)
 24. | 2521 | Əhəng flüsu; əhəngin və ya sementin hazırlanması üçün istifadə edilən əhəngdaşı və digər əhəngli daş
-25. | 2523 | Boyanmış və ya boyanmamış, hazır və ya klinker formasında portlandsement, giltorpaqlı sement, şlaklı sement; supersulfat sementi və analoji hidravlik sementlər
+25. | 2523 | Boyanmış və ya boyanmamış, hazır və ya klinker formasında portlandsement, giltorpaqlı sement, şlaklı sement; supersulfat sementi və analoji hidravlik sementlər[^1]
 26. | 2525 | Qarğadüzü (slyuda), o cümlədən laylara ayrılmış qarğadüzü (slyuda); qarğadüzü (slyuda) tullantıları
 27. | 2526 | Qaba parçalanmış və parçalanmamış, mişarlanmış və ya mişarlanmamış, yaxud digər üsulla bloklara və ya düzbucaq (kvadrat da daxil olmaqla) formasında lövhələrə bölünmüş təbii steatit; talk
 28. | 2528 | Təbii şor sulardan ayrılmış boratlar istisna olmaqla, təbii boratlar və onların konsentratları (susuzlaşdırılmış və ya susuzlaşdırılmamış); tərkibində quru məhsula hesablanmış H3BO3 miqdarı 85 kütlə %-dən çox olmayan təbii bor turşusu
@@ -557,3 +557,8 @@ Sıra №-si | XİF MN üzrə kod | Mal mövqelərinin adları
 369. | 9606 | Düymələr, başma düymələr (knopkalar), bağlama bəndləri, düymələr üçün formalar və bu məmulatların digər hissələri; düymələr üçün biçmələr
 370. | 9607 | Zəncirbəndlər və onların hissələri
 371. | 9611 | Tarix qoymaq, möhürləmək üçün ştempellər və ya numeratorlar, əl işləri üçün nəzərdə tutulmuş analoji qurğular (etiketlərin çapı və ya basma naxışlanması üçün qurğular daxil olmaqla); əl komposterləri; yığma üçün əl verstatkaları və tərkibində belə verstatkalar olan əl çapı üçün dəstlər
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 dekabr 2023-cü il tarixli 506 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 dekabr 2023-cü il, “Xalq” qəzeti, 31 dekabr 2023-cü il, № 288, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1841)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 dekabr 2023-cü il tarixli 506 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşğaldan azad edilmiş ərazilər üzrə idxalı əlavə dəyər vergisindən və gömrük rüsumundan azad edilən iqtisadi fəaliyyət sahələri və mal nomenklaturaları üzrə texnikanın, texnoloji avadanlıqların və qurğuların, habelə xammal və materialların siyahısı”nın 3-cü hissəsinin 25-ci sətri çıxarılmışdır.
