@@ -16,7 +16,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. Azərbaycan Respublikası Vergi Məcəlləsinin 106.1.18-ci, 144.1.4-cü və 160.4-cü maddələrinə uyğun olaraq, ictimai və sosial məqsədlər üçün yaradılmış fondların siyahısı ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.2. üç ay müddətində:
-2.2.1. Azərbaycan Respublikası Vergi Məcəlləsinin 33.8-1-ci maddəsinə uyğun olaraq, internet informasiya ehtiyatı vasitəsilə elektron ticarəti həyata keçirən qeyri-rezidentin (bu Məcəllənin 19-cu maddəsi ilə nəzərdə tutulan daimi nümayəndəliklər istisna olmaqla) elektron qaydada vergi uçotuna alınması, yenidən uçota alınması və uçotdan çıxarılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+2.2.1. Azərbaycan Respublikası Vergi Məcəlləsinin 33.8-1-ci maddəsinə uyğun olaraq, internet informasiya ehtiyatı vasitəsilə elektron ticarəti həyata keçirən qeyri-rezidentin (bu Məcəllənin 19-cu maddəsi ilə nəzərdə tutulan daimi nümayəndəliklər istisna olmaqla) elektron qaydada vergi uçotuna alınması, yenidən uçota alınması və uçotdan çıxarılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 2.2.2. həmin Məcəllənin 102.1.37-ci, 106.1.31-ci, 199.17-ci, 207.10-cu maddələrinə uyğun olaraq, idxal mallarını yerli istehsal (emal) malları ilə əvəz edəcək qida (ərzaq) məhsullarının siyahısını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.2.3. həmin Məcəllənin 164.1.60-cı maddəsinə uyğun olaraq, idxalı ƏDV-dən azad edilən əsas vəsaitlərin siyahısını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.2.4. həmin Məcəllənin 227.2-ci maddəsinə uyğun olaraq, işğaldan azad edilmiş ərazilər üzrə idxalı ƏDV-dən azad edilən iqtisadi fəaliyyət sahələri və mal nomenklaturaları üzrə texnikanın, texnoloji avadanlıqların və qurğuların, habelə xammal və materialların siyahısını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -62,3 +62,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 30 dekabr 2022-ci il
 № 1946
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 dekabr 2023-cü il tarixli 2409 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1670)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 dekabr 2023-cü il tarixli 2409 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2.1-ci yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
