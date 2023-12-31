@@ -5,14 +5,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. “Sosial sığorta haqqında” Azərbaycan Respublikası Qanununun 9-1.2-ci maddəsinə uyğun olaraq, artıq ödənilmiş və ya düzgün tutulmamış məcburi dövlət sosial sığorta haqlarının geri qaytarılması qaydasını üç ay müddətində təsdiq etsin;
-1.4. həmin Qanunun 14.7-ci maddəsinə uyğun olaraq, Azərbaycan Respublikası Vergilər Nazirliyinin və Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin təklifləri əsasında, neft-qaz sahəsində fəaliyyətin və qeyri-dövlət sektorunun meyarlarını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;
+1.4. həmin Qanunun 14.7-ci maddəsinə uyğun olaraq, Azərbaycan Respublikası Vergilər Nazirliyinin və Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin təklifləri əsasında, neft-qaz sahəsində fəaliyyətin və qeyri-dövlət sektorunun meyarlarını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;[^1]
 1.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının “Sosial sığorta haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.6. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Vergilər Nazirliyi:
 2.1. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi ilə razılaşdırmaqla bir ay müddətində:
 2.1.1. “Sosial sığorta haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsinin ikinci hissəsinin dördüncü abzasına uyğun olaraq, hesabatın formasını müəyyən etsin;
 2.1.2. həmin Qanunun 13.2-ci maddəsinin ikinci cümləsinə uyğun olaraq, ərizənin formasını müəyyən etsin;
-2.2. həmin Qanunun 13.4-cü maddəsinə uyğun olaraq, məcburi dövlət sosial sığortası məqsədilə sığortaedənlərin və sığortaolunanların uçotu qaydasını müəyyən etsin;[^1]
+2.2. həmin Qanunun 13.4-cü maddəsinə uyğun olaraq, məcburi dövlət sosial sığortası məqsədilə sığortaedənlərin və sığortaolunanların uçotu qaydasını müəyyən etsin;[^2]
 2.3. “Sosial sığorta haqqında” Azərbaycan Respublikası Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn məsələləri həll etsin.
 3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi “Sosial sığorta haqqında” Azərbaycan Respublikası Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn məsələləri həll etsin.
 4. “Sosial sığorta haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 7 aprel tarixli 568 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997, № 5, maddə 349; 2006, № 7, maddə 587; 2007, № 12, maddə 1226; 2009, № 8, maddə 630; 2016, № 6, maddə 1021, № 9, maddə 1464) aşağıdakı dəyişikliklər edilsin:
@@ -43,6 +43,8 @@ Bakı şəhəri, 21 dekabr 2018-ci il
 № 421
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 iyun 2020-ci il tarixli 1046 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 3 iyun 2020-ci il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 6, maddə 688)
+2. 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1647)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 iyun 2020-ci il tarixli 1046 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənd ləğv edilmişdir.
+[^1]: 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.4-cü bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
+[^2]: 2 iyun 2020-ci il tarixli 1046 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənd ləğv edilmişdir.

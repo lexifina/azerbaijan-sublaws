@@ -14,7 +14,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.1. üç ay müddətində:
 3.1.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 3.1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
-3.1.3. “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikası Qanununun 17-ci maddəsinə uyğun olaraq, infrastruktur obyektlərinin və yaşayış binalarının layihələndirilməsi və tikintisi zamanı əlilliyi olan şəxslərin tələbatının nəzərə alınmasına, istismarda olan infrastruktur obyektlərinin və yaşayış binalarının əlilliyi olan şəxslərin istifadəsi üçün ağlabatan uyğunlaşdırılmasına nəzarət qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+3.1.3. “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikası Qanununun 17-ci maddəsinə uyğun olaraq, infrastruktur obyektlərinin və yaşayış binalarının layihələndirilməsi və tikintisi zamanı əlilliyi olan şəxslərin tələbatının nəzərə alınmasına, istismarda olan infrastruktur obyektlərinin və yaşayış binalarının əlilliyi olan şəxslərin istifadəsi üçün ağlabatan uyğunlaşdırılmasına nəzarət qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 3.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 3.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
@@ -22,3 +22,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 noyabr 2018-ci il
 № 326
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1647)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.3-cü yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

@@ -6,7 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Sosial xidmət haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlasın və Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.1.3. həmin Qanunun 7.1.4-cü maddəsində nəzərdə tutulmuş xəstəlik, əlillik və ya ahıllıqla əlaqədar özünəqulluq qabiliyyəti olmayan şəxslərə qulluq və kömək göstərə biləcək qohumların olmamasının müəyyən edilməsi qaydasını təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.1.4. həmin Qanunun 7.2-ci maddəsində nəzərdə tutulmuş çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+1.1.4. həmin Qanunun 7.2-ci maddəsində nəzərdə tutulmuş çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;[^1]
 1.1.5. həmin Qanunun 12.5-ci maddəsində nəzərdə tutulmuş çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmini müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.1.6. həmin Qanunun 13.2-ci maddəsində nəzərdə tutulmuş çətin həyat şəraitində olan şəxslərin (ailələrin) dövlət sosial xidmət müəssisələrinə yerləşdirilməsi qaydasını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.1.7. həmin Qanunun 15.1.3-cü maddəsində nəzərdə tutulmuş sosial xidmət göstərilməsi ilə əlaqədar nəqliyyat xərcləri üçün sosial işçiyə və sosial xidmətçiyə verilən pul kompensasiyasının məbləğini müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -24,3 +24,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 mart 2012-ci il
 № 600
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1647)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.4-cü yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
