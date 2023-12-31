@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 15 dekabr tarixli 947-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2. Azərbaycan Respublikası Torpaq Məcəlləsinin 45-ci maddəsinin 4-cü bəndinə uyğun olaraq, müvafiq pozuntulara görə Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi tərəfindən Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən tətbiq edilən cərimələrdən (o cümlədən onun tərəfindən inzibati xəta haqqında protokol tərtib edilərək baxılmaq üçün məhkəməyə göndərilən inzibati xətalar haqqında işlər üzrə tətbiq edilən cərimələrdən) toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə qaydasını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, üç ay müddətində müəyyən etsin;
+1.2. Azərbaycan Respublikası Torpaq Məcəlləsinin 45-ci maddəsinin 4-cü bəndinə uyğun olaraq, müvafiq pozuntulara görə Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi tərəfindən Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən tətbiq edilən cərimələrdən (o cümlədən onun tərəfindən inzibati xəta haqqında protokol tərtib edilərək baxılmaq üçün məhkəməyə göndərilən inzibati xətalar haqqında işlər üzrə tətbiq edilən cərimələrdən) toplanan və həmin orqanın hesabına köçürülən vəsaitdən istifadə qaydasını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, üç ay müddətində müəyyən etsin;[^1]
 1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Azərbaycan Respublikasının Torpaq Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -19,3 +19,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 dekabr 2017-ci il
 № 1775
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2398 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1659)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2398 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndindən “, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri çıxarılmışdır.
