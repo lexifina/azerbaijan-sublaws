@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. üç ay müddətində:
 1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Su Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.1.2. Azərbaycan Respublikası Su Məcəlləsinin 21-ci maddəsinin üçüncü hissəsinə uyğun olaraq, su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+1.1.2. Azərbaycan Respublikası Su Məcəlləsinin 21-ci maddəsinin üçüncü hissəsinə uyğun olaraq, su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;[^1]
 1.1.3. həmin Məcəllənin 21-ci maddəsinin dördüncü hissəsinə uyğun olaraq, tərtib edilən respublika üzrə illik su təsərrüfatı balansının təsdiq edilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
 1.1.4. həmin Məcəllənin 97-ci maddəsinin üçüncü hissəsinə uyğun olaraq, Azərbaycan Respublikasında sudan ödənişli istifadə qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
 1.1.5. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Azərbaycan Respublikasının Su Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -24,3 +24,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 5 sentyabr 2017-ci il
 № 1587
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 dekabr 2023-cü il tarixli 2404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1665)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 dekabr 2023-cü il tarixli 2404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.2-1.1.4-cü yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
