@@ -72,7 +72,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını iki ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
-2.3. dövlət orqanlarının strukturuna daxil olmayan tabeliyindəki qurumlar tərəfindən işlərin görülməsindən və xidmətlərin göstərilməsindən əldə edilən vəsaitdən (o cümlədən tutulan xidmət haqlarından) istifadə qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;
+2.3. dövlət orqanlarının strukturuna daxil olmayan tabeliyindəki qurumlar tərəfindən işlərin görülməsindən və xidmətlərin göstərilməsindən əldə edilən vəsaitdən (o cümlədən tutulan xidmət haqlarından) istifadə qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;[^1]
 2.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə üç ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.5. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 3. Bu Fərmanın 2.3-cü bəndində nəzərdə tutulmuş qaydanın layihəsində, o cümlədən qurumun, habelə zəruri hesab edildiyi halda qurumun tabe olduğu dövlət orqanının əməkdaşlarının aylıq vəzifə maaşlarına əlavənin verilməsi üçün yuxarıda qeyd edilən vəsaitin istifadə olunacaq hissəsi (faiz göstərilməklə) müəyyən edilsin.
@@ -81,3 +81,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 avqust 2018-ci il
 № 252
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 dekabr 2023-cü il tarixli 2411 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1672)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 dekabr 2023-cü il tarixli 2411 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
