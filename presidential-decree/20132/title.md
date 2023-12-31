@@ -4,7 +4,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, dörd ay müddətində:
 1.1. qüvvədə olan qanunvericilik aktlarının “Məişət zorakılığının qarşısının alınması haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. Azərbaycan Respublikası Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.3. həmin Qanunun 5.2-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda şikayətlərə baxılma qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+1.3. həmin Qanunun 5.2-ci maddəsinin ikinci cümləsində nəzərdə tutulmuş məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda şikayətlərə baxılma qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;[^1]
 1.4. həmin Qanunun 16.3-cü maddəsində nəzərdə tutulmuş məişət zorakılığı törətmiş şəxslərin profilaktik qeydiyyata götürülməsi və həmin şəxslərlə tərbiyəvi-qabaqlayıcı işin aparılması qaydasını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanunun 18.3-cü maddəsində nəzərdə tutulmuş məişət zorakılığı ilə bağlı məlumat bankının təşkili və aparılması qaydalarını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.6. həmin Qanunun 19.6-cı maddəsində nəzərdə tutulmuş məişət zorakılığından zərər çəkmiş şəxslərə yardım mərkəzlərinin fəaliyyəti qaydasını və qeyri-dövlət yardım mərkəzlərinin akkreditasiyası qaydalarını müəyyən etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -18,3 +18,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 oktyabr 2010-cu il
 № 331
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1646)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

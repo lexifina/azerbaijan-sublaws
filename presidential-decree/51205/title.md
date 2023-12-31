@@ -7,7 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.3. həmin Qanunun 7-ci maddəsinin ikinci hissəsinin birinci və ikinci cümlələrində, 9-cu maddəsinin beşinci hissəsinin ikinci cümləsində, 10-cu maddəsinin beşinci hissəsinin ikinci cümləsində (ikinci halda), 13-cü maddəsinin ikinci hissəsində, 15-ci maddəsinin ikinci hissəsinin birinci cümləsində, 18-ci maddəsinin ikinci hissəsinin birinci cümləsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Milli Arxiv İdarəsi nəzərdə tutulur.
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. üç ay müddətində:
-2.1.1. “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsinin üçüncü hissəsinə uyğun olaraq arxiv fondu sənədlərinin daimi dövlət mühafizəsinə təhvil verilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+2.1.1. “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsinin üçüncü hissəsinə uyğun olaraq arxiv fondu sənədlərinin daimi dövlət mühafizəsinə təhvil verilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 2.1.2. həmin Qanunun 15-ci maddəsinin ikinci hissəsinin üçüncü cümləsinə uyğun olaraq ödənişli arxiv xidmətlərinin siyahısını və onların göstərilməsinə görə xidmət haqlarının məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 2.1.3. həmin Qanunun 18-ci maddəsinin ikinci hissəsinin ikinci cümləsinə uyğun olaraq dövlət arxiv xidməti işçilərinin sosial müdafiəsinin gücləndirilməsi və dövlət arxiv xidmətinin maddi-texniki bazasının yaxşılaşdırılması məqsədilə Azərbaycan Respublikası Milli Arxiv İdarəsinin hesabına köçürülən vəsaitdən istifadə qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 2.1.4. həmin Qanunun 10-cu maddəsinin beşinci hissəsinin ikinci cümləsinə uyğun olaraq arxiv fondlarının tərkibi və həcmi barədə məlumatların verilməsi formasını təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -27,3 +27,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 18 avqust 2022-ci il
 №1812
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1646)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1.1-2.1.3-cü yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
