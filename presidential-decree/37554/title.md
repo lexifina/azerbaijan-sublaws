@@ -79,7 +79,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılmasına dair təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
-4.3. Azərbaycan Respublikası Prezidentinin 2016-cı il 5 oktyabr tarixli 1063 nömrəli Fərmanı ilə təsdiq edilmiş “Xarici ölkələrə ixrac missiyalarının və Azərbaycan ərazisinə alıcı missiyalarının təşkilinə, xarici bazarların araşdırılması və marketinq fəaliyyətinə, “Made in Azerbaijan” brendinin xarici bazarlarda təşviqinə, yerli şirkətlərin ixracla bağlı beynəlxalq sertifikat almasına, ixracla əlaqəli tədqiqat-inkişaf proqram və layihələrinə çəkilən xərclərin dövlət büdcəsi hesabına ödənilən hissəsinin müəyyənləşdirilməsi və ödənilmə mexanizminin tənzimlənməsi Qaydası”nın 1.5-ci və 2-1.5-ci bəndlərinə uyğun olaraq, müsabiqənin təşkili və keçirilmə qaydasını, habelə alıcı missiyasında iştirak edəcək xarici şəxslərin müəyyən edilməsi meyarlarını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, üç ay müddətində təsdiq etsin;
+4.3. Azərbaycan Respublikası Prezidentinin 2016-cı il 5 oktyabr tarixli 1063 nömrəli Fərmanı ilə təsdiq edilmiş “Xarici ölkələrə ixrac missiyalarının və Azərbaycan ərazisinə alıcı missiyalarının təşkilinə, xarici bazarların araşdırılması və marketinq fəaliyyətinə, “Made in Azerbaijan” brendinin xarici bazarlarda təşviqinə, yerli şirkətlərin ixracla bağlı beynəlxalq sertifikat almasına, ixracla əlaqəli tədqiqat-inkişaf proqram və layihələrinə çəkilən xərclərin dövlət büdcəsi hesabına ödənilən hissəsinin müəyyənləşdirilməsi və ödənilmə mexanizminin tənzimlənməsi Qaydası”nın 1.5-ci və 2-1.5-ci bəndlərinə uyğun olaraq, müsabiqənin təşkili və keçirilmə qaydasını, habelə alıcı missiyasında iştirak edəcək xarici şəxslərin müəyyən edilməsi meyarlarını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, üç ay müddətində təsdiq etsin;[^1]
 4.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.5. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 5. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
@@ -87,3 +87,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 yanvar 2018-ci il
 № 1784
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 dekabr 2023-cü il tarixli 2407 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1668)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 dekabr 2023-cü il tarixli 2407 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.3-cü bəndindən “, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri çıxarılmışdır.
