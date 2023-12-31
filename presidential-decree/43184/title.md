@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 12 iyul tarixli 1657-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasına dair təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2. “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun 50.6-cı maddəsinə uyğun olaraq, operatorun işgüzar nüfuz, maliyyə vəziyyəti və peşəkarlıq səriştəsi ilə bağlı meyarları, sürücülərin hazırlıq səviyyəsinə dair tələbləri, habelə operatorların uçotunun aparılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla bir ay müddətində təsdiq etsin;
+1.2. “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun 50.6-cı maddəsinə uyğun olaraq, operatorun işgüzar nüfuz, maliyyə vəziyyəti və peşəkarlıq səriştəsi ilə bağlı meyarları, sürücülərin hazırlıq səviyyəsinə dair tələbləri, habelə operatorların uçotunun aparılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla bir ay müddətində təsdiq etsin;[^1]
 1.3. həmin Qanunun 50.5-ci maddəsinin birinci və ikinci cümlələrinə uyğun olaraq, beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair proqramı, həmçinin həmin sürücülər üçün hazırlığın keçirilməsi qaydasını və müddətini üç ay müddətində təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. həmin Qanunun 50.5-ci maddəsinin dördüncü cümləsinə uyğun olaraq, tədrisin nəticələrinə əsasən operatorun məsul şəxsinə və ya sürücüyə veriləcək sənədin formasını üç ay müddətində təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -20,3 +20,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 28 avqust 2019-cu il
 № 826
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1658)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndi ləğv edilmişdir.
