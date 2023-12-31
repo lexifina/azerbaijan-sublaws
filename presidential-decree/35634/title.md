@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 25 aprel tarixli 641-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2. “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikası Qanununun 9.3-cü maddəsində nəzərdə tutulan hüquqların dövlət qeydiyyatı ilə bağlı ərizənin sürətləndirilməklə icra edilməsi qaydası və müddətini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla 15 gün müddətində müəyyən etsin;
+1.2. “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikası Qanununun 9.3-cü maddəsində nəzərdə tutulan hüquqların dövlət qeydiyyatı ilə bağlı ərizənin sürətləndirilməklə icra edilməsi qaydası və müddətini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla 15 gün müddətində müəyyən etsin;[^1]
 1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -16,3 +16,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 24 may 2017-ci il
 № 1419
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1662)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
