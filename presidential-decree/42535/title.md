@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.1. üç ay müddətində:
 1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Fitosanitar nəzarəti haqqında” Azərbaycan Respublikasının Qanununda və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.1.3. “Fitosanitar nəzarəti haqqında” Azərbaycan Respublikası Qanununun 34.6-cı maddəsinə uyğun olaraq xidmət haqqının məbləğlərini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.1.3. “Fitosanitar nəzarəti haqqında” Azərbaycan Respublikası Qanununun 34.6-cı maddəsinə uyğun olaraq xidmət haqqının məbləğlərini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının “Fitosanitar nəzarəti haqqında” Azərbaycan Respublikasının Qanununda və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Fitosanitar nəzarəti haqqında” Azərbaycan Respublikasının Qanununda və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
@@ -21,3 +21,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 may 2019-cu il
 № 712
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1651)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.3-cü yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

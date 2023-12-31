@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. dörd ay müddətində:
 1.1.1. “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun 20.5-ci, 24.1-ci, 24.5-ci və 24.16-cı maddələrinə uyğun olaraq, qida obyektlərinin və qida subyektlərinin, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalını və emalını həyata keçirən obyektlərin qeydiyyatı, qida obyektlərinin təsdiqi, xarici ölkələrin təsdiq sisteminin ekvivalentliyinin tanınması və Qida Təhlükəsizliyi Reyestrinin aparılması qaydasına, həmçinin qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu qiymətləndirilməklə təsdiq olunan qida obyektlərinin siyahısına dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.1.2. həmin Qanunun 6.2-ci maddəsinə uyğun olaraq, risklərin təhlili qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.1.2. həmin Qanunun 6.2-ci maddəsinə uyğun olaraq, risklərin təhlili qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.1.3. həmin Qanunun 7.4-cü maddəsinə uyğun olaraq, həyat və sağlamlığın qorunması məqsədilə risklərin idarə edilməsi üzrə qeyri-müəyyən subyektlər dairəsinə münasibətdə həyata keçirilən müvəqqəti tədbirlərin tətbiqi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.1.4. həmin Qanunun 9.11-ci maddəsinə uyğun olaraq, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrdə nəzərdə tutulduğu halda, Azərbaycan Respublikasının xarici ticarət tərəfdaşı olan ölkənin qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktlarının Azərbaycan Respublikasında tətbiq edilən eyni texniki normativ hüquqi aktlara ekvivalentliyinin tanınması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.1.5. həmin Qanunun 10.4-cü maddəsinə uyğun olaraq, qida məhsullarının təhlükəli hesab edilməsinə əsas verən halların (həmin Qanunun 10.2.2-ci maddəsində nəzərdə tutulmuş qida məhsullarında aşkar korlanma, dağılma, çürümə əlamətlərinin olması halları istisna olmaqla) açıq reyestrinin aparılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
@@ -36,3 +36,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 24 iyun 2022-ci il
 №1723
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1651)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.2-ci, 1.1.3-cü, 1.1.5-1.1.14-cü yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

@@ -10,9 +10,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. Azərbaycan Respublikası Prezidentinin 2017-ci il 13 noyabr tarixli 1681 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 11, maddə 2020; 2018, № 5, maddə 896) ilə təsdiq edilmiş “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi haqqında Əsasnamə”yə aşağıdakı məzmunda 3.0.33-22-ci yarımbənd əlavə edilsin:
 “3.0.33-22. mikroorqanizm və parazitar xəstəliklər törədiciləri ştammlarının Milli Kolleksiyada saxlanılmasına razılıq vermək;”.
 3. Azərbaycan Respublikasının Nazirlər Kabineti:
-3.1. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun 39.5-ci maddəsinə uyğun olaraq, xidmət haqqının məbləğini üç ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+3.1. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun 39.5-ci maddəsinə uyğun olaraq, xidmət haqqının məbləğini üç ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 3.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 15 aprel 2020-ci il
 №988
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1651)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2390 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
