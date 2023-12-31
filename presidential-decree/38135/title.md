@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 1 fevral tarixli 982-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2. Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 101.4-cü maddəsinə uyğun olaraq, reklam qurğularının istismarına icazənin formasını bir ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.2. Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 101.4-cü maddəsinə uyğun olaraq, reklam qurğularının istismarına icazənin formasını bir ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -29,3 +29,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 mart 2018-ci il
 №1867
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2388 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1649)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2388 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

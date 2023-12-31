@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini rəhbər tutaraq, “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 13 fevral tarixli 999-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2. “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikası Qanununun 5.1-1-ci maddəsinin ikinci cümləsinə uyğun olaraq, bələdiyyələrin yazılı və ya elektron sorğuları əsasında daşınmaz əmlakın dövlət reyestrinin məlumatlarının verilməsi qaydasını və bununla bağlı ödənişin miqdarını iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdıraraq müəyyən etsin;
+1.2. “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikası Qanununun 5.1-1-ci maddəsinin ikinci cümləsinə uyğun olaraq, bələdiyyələrin yazılı və ya elektron sorğuları əsasında daşınmaz əmlakın dövlət reyestrinin məlumatlarının verilməsi qaydasını və bununla bağlı ödənişin miqdarını iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdıraraq müəyyən etsin;[^1]
 1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -13,3 +13,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 fevral 2018-ci il
 № 1838
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2388 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1649)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2388 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdıraraq” sözləri çıxarılmışdır.
