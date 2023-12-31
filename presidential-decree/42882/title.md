@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.1. beş ay müddətində:
 1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Standartlaşdırma haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.1.3. həmin Qanunun 5.4-cü maddəsinə uyğun olaraq, standartlaşdırma sahəsində normativ sənədlərin hazırlanması, razılaşdırılması, ekspertizası, qəbul edilməsi, dövlət reyestrinə və fonduna daxil edilməsi, dəyişiklik edilməsi və nəşri qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.1.3. həmin Qanunun 5.4-cü maddəsinə uyğun olaraq, standartlaşdırma sahəsində normativ sənədlərin hazırlanması, razılaşdırılması, ekspertizası, qəbul edilməsi, dövlət reyestrinə və fonduna daxil edilməsi, dəyişiklik edilməsi və nəşri qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.1.4. həmin Qanunun 6.6-cı maddəsinə uyğun olaraq, milli standartlaşdırma proqramının formalaşdırılması və onda dəyişiklik edilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.1.5. həmin Qanunun 11.4-cü maddəsinə uyğun olaraq, standartlaşdırma sahəsində normativ sənədlərin yoxlanılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.1.6. həmin Qanunun 13.3-cü maddəsinə uyğun olaraq, uyğunluq sertifikatının formasını, uyğunluq nişanından istifadə və verilməsi qaydalarını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -27,3 +27,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 iyul 2019-cu il
 № 780
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 dekabr 2023-cü il tarixli 2408 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1669)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 dekabr 2023-cü il tarixli 2408 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.3-1.1.5-ci və 1.1,8-ci yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
