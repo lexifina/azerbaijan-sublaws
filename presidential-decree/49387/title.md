@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən mənzillərin satışı və satışdan əldə olunan vəsaitdən istifadə Qaydası” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
-2.1. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş Qaydanın 2.16-cı bəndinə uyğun olaraq, mənzillərin hərrac vasitəsilə satışı qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində təsdiq etsin;
+2.1. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş Qaydanın 2.16-cı bəndinə uyğun olaraq, mənzillərin hərrac vasitəsilə satışı qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində təsdiq etsin;[^1]
 2.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi:
 3.1. “Şəhid ailəsi statusu almış şəxslərin və müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxslərin sosial-məişət şəraitinin yaxşılaşdırılması haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 16 dekabr tarixli 1487 nömrəli Fərmanının 1-ci hissəsinin və 3.1-ci bəndinin icrası ilə bağlı görülmüş işlər barədə illik hesabatı hər il yanvarın 15-dən gec olmayaraq Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etsin;
@@ -49,3 +49,8 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi 
 3.2. Mənzillərin satışından əldə olunan vəsaitdən Fərmanın 3.2.1–3.2.3-cü yarımbəndlərində nəzərdə tutulan şəxslər üçün mənzillərin alınması, fərdi evlərin tikintisi, o cümlədən layihə-smeta sənədlərinin hazırlanması və ekspertizasının aparılması, xarici kommunikasiyalara qoşulması, satışa çıxarılan mənzillərin qiymətləndirilməsi, satışın rəsmiləşdirilməsi ilə bağlı xərclərin ödənilməsi məqsədilə bu Qaydanın 3.3-cü bəndinə uyğun təsdiq edilən gəlir və xərclər smetası əsasında istifadə edilir.
 3.3. Mənzillərin satışından əldə olunan vəsait üzrə gəlir və xərclər smetası, bu Qaydanın 3.4-cü bəndi nəzərə alınmaqla, Azərbaycan Respublikası Nazirlər Kabinetinin təsdiq etdiyi Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşən idarə və təşkilatların büdcədənkənar vəsaitləri haqqında Əsasnaməyə uyğun olaraq təsdiq olunur.
 3.4. İlin sonuna Nazirliyin xüsusi hesabında qalan xərclənməmiş vəsaitdən növbəti ildə bu Qaydanın 3.2-ci bəndində göstərilən xərclərinin maliyyələşdirilməsi üçün bu Qaydaya uyğun olaraq istifadə edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1656)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
