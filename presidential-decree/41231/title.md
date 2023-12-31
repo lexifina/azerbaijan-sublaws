@@ -27,7 +27,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 9.4.3. Ətraf Mühit və Təbii Sərvətlər üzrə İnformasiya – Arxiv Fondunun və Milli Geoloji Kəşfiyyat Xidmətinin əsasında vahid qurumun yaradılmasını;
 9.4.4. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin, habelə bu Fərmanın 1–3-cü hissələri ilə yaradılan dövlət orqanlarının əsasnamələrinin layihələrini və işçilərinin say həddi barədə təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 9.4.5. Agentlik “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq dövlət qeydiyyatına alındığı gündən bir ay müddətində bu Fərmanın 8.2-ci bəndinə əsasən Ətraf Mühitin Mühafizəsi üzrə Dövlət Fondunun vəsaitinin müvafiq hissəsinin və Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin balansındakı müvafiq əmlakın Agentliyin balansına verilməsini təmin etsin;
-9.4.6. dövlət ekoloji ekspertizasının maliyyələşdirilməsinin yeni qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;
+9.4.6. dövlət ekoloji ekspertizasının maliyyələşdirilməsinin yeni qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;[^4]
 9.5. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 10. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi:
 10.1. Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi ilə birlikdə strukturuna daxil olan və bu Fərmana əsasən ləğv edilən dövlət orqanlarında işləyən dövlət qulluqçularına münasibətdə Azərbaycan Respublikası Prezidentinin 2011-ci il 1 iyul tarixli 464 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət orqanları ləğv edilərsə və ya ştatlar ixtisara düşərsə, vəzifə maaşına və ixtisasa uyğun işə düzəlməkdə və ya dövlət orqanlarında tutduğu vəzifəyə uyğun vəzifə tutmaqda dövlət qulluqçusunun “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 21.1.6-cı maddəsində nəzərdə tutulmuş üstünlüyünün həyata keçirilməsi Qaydası”na uyğun olaraq tədbirlər görsün;
@@ -41,6 +41,7 @@ Bakı şəhəri, 16 yanvar 2019-cu il
 № 476
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 avqust 2022-ci il tarixli 1824 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 23 avqust 2022-ci il, “Xalq” qəzeti 24 avqust 2022-ci il № 180, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 884)
+2. 14 dekabr 2023-cü il tarixli 2383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1644)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 avqust 2022-ci il tarixli 1824 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.1.1-ci yarımbəndə “müəyyən edilməsi” sözlərindən sonra “, onların dəyişdirilməsi” sözləri əlavə edilmişdir.
@@ -48,3 +49,4 @@ FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     7.1.2. Agentliyin yenidən təşkili və ləğv edilməsi;
 [^3]: 23 avqust 2022-ci il tarixli 1824 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 7.1.3-cü yarımbənd əlavə edilmişdir.
+[^4]: 14 dekabr 2023-cü il tarixli 2383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 9.4.6-cı yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

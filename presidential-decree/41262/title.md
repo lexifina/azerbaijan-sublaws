@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.3. “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikası Qanununun 12-2-ci maddəsinin ikinci hissəsinin ikinci cümləsinə uyğun olaraq, əlvan və qara metal tullantılarının qəbulu, uçotu, radiasiya və partlayış təhlükəsizliyi baxımından müayinədən keçirilməsi qaydalarını və onların əldə edilmə mənbəyinə dair tələbləri Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;
+1.3. “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikası Qanununun 12-2-ci maddəsinin ikinci hissəsinin ikinci cümləsinə uyğun olaraq, əlvan və qara metal tullantılarının qəbulu, uçotu, radiasiya və partlayış təhlükəsizliyi baxımından müayinədən keçirilməsi qaydalarını və onların əldə edilmə mənbəyinə dair tələbləri Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;[^1]
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
@@ -15,3 +15,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 16 yanvar 2019-cu il
 № 477
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1644)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
