@@ -111,6 +111,7 @@ Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi
 5.16. Səlahiyyətlərinə vaxtından əvvəl xitam verilmiş Şura üzvünün (Şuranın sədr müavini istisna olmaqla) yerinə yeni üzv onun səlahiyyət müddətinin qalmış hissəsinə bu Nizamnamədə nəzərdə tutulmuş qaydada təyin edilir.
 6. Mərkəzin fəaliyyətinin təşkili
 6.1. Mərkəzin icraçı direktoru Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
+6.1-1. Mərkəzin icraçı direktorunun vəzifəyə təyin və vəzifədən azad etdiyi bir müavini vardır. İcraçı direktorun müavini icraçı direktor tərəfindən ona həvalə edilmiş vəzifələri yerinə yetirir və bunun üçün şəxsən məsuliyyət daşıyır. İcraçı direktor müvəqqəti olmadıqda onun səlahiyyətlərini müvafiq əmrlə onun müavini icra edir.[^3]
 6.2. Mərkəzin icraçı direktoru:
 6.2.1. Mərkəzin cari fəaliyyətinə rəhbərlik edir və Mərkəzi təmsil edir;
 6.2.2. Mərkəzin strukturunu Şura ilə razılaşdırmaqla təsdiq edir;
@@ -126,14 +127,17 @@ Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi
 6.2.12. Şuranın iclaslarında qəbul olunmuş qərarlar haqqında ictimaiyyəti məlumatlandırır;
 6.2.13. Mərkəzin illik fəaliyyətini əks etdirən materialların mətbuatda dərc olunmasını təmin edir;
 6.2.14. bu Nizamnaməyə müvafiq olaraq digər səlahiyyətləri həyata keçirir.
-6.3. Mərkəzin xərclər smetasını və ştat cədvəlini, işçilərinin say həddini, icraçı direktorunun və işçilərinin aylıq vəzifə maaşlarını Azərbaycan Respublikasının Nazirlər Kabineti təsdiq edir.
+6.3. Mərkəzin xərclər smetasını və ştat cədvəlini, işçilərinin say həddini, icraçı direktorunun, onun müavininin və digər işçilərinin aylıq vəzifə maaşlarını Azərbaycan Respublikasının Nazirlər Kabineti təsdiq edir.[^4]
 7. Mərkəzin yenidən təşkili və ləğvi
 7.1. Mərkəzin yenidən təşkili və ləğvi Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir.
 7.2. Mərkəz ləğv edildikdə onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 374)
+1. 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 374)
 2. 17 oktyabr 2023-cü il tarixli 2330 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2023-cü il, “Xalq” qəzeti, 18 oktyabr 2023-cü il, № 227)
+3. 25 dekabr 2023-cü il tarixli 2415 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1676)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 mart 2023-cü il tarixli 2078 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi”nin 2.2.6-cı yarımbəndinə “Qanununa” sözündən sonra “, Şuşa şəhərinin ərazisində həmçinin “Azərbaycanın mədəniyyət paytaxtı - Şuşa şəhəri haqqında” Azərbaycan Respublikasının Qanununa” sözləri əlavə edilmişdir.
 [^2]: 17 oktyabr 2023-cü il tarixli 2330 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi”nin 5.2-ci bəndində “bir” sözü “iki” sözü ilə əvəz edilmişdir.
+[^3]: 25 dekabr 2023-cü il tarixli 2415 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi”nə yeni məzmunda 6.1-1-ci bənd əlavə edilmişdir.
+[^4]: 25 dekabr 2023-cü il tarixli 2415 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Beynəlxalq Multikulturalizm Mərkəzinin Nizamnaməsi”nin 6.3-cü bəndində “və işçilərinin” sözləri “, onun müavininin və digər işçilərinin” sözləri ilə əvəz edilmişdir.
