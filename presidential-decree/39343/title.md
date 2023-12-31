@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.1. üç ay müddətində:
 1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Dərman vasitələri haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.1.2. “Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun 6.1-2-ci maddəsinə uyğun olaraq, dərman vasitələrinin ekspertizasının aparılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
-1.1.3. həmin Qanunun 8.6-cı maddəsinə uyğun olaraq, dərman vasitələrinin farmakonəzarət qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.1.3. həmin Qanunun 8.6-cı maddəsinə uyğun olaraq, dərman vasitələrinin farmakonəzarət qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.1.4. həmin Qanunun 12.3-cü maddəsinə uyğun olaraq, dərman vasitələrinin geri çağırılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.1.5. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -18,3 +18,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 iyun 2018-ci il
 № 157
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2393 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1654)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2393 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.3-cü və 1.1.4-cü yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

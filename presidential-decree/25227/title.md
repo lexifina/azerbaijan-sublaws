@@ -7,10 +7,15 @@ Azərbaycan Respublikası Prezidentinin 2006-cı il 25 may tarixli 413 nömrəli
 2. Aşağıdakı məzmunda 9.11-1-ci yarımbənd əlavə edilsin:
 “9.11-1. tibb fəaliyyəti ilə məşğul olan müəssisə və təşkilatlar tərəfindən göstərilən tibbi xidmətin keyfiyyətinə nəzarəti təmin etmək məqsədi ilə insanların həyat və (və ya) sağlamlığına əhəmiyyətli zərərin vurulması və ya belə təhlükənin olması barədə hüquqi və fiziki şəxslərdən, dövlət və yerli özünüidarə orqanlarından konkret faktlara əsaslanan rəsmi müraciətlər (məlumatlar) daxil olduqda, habelə kütləvi informasiya vasitələrində məlumatlar yayıldıqda, həmin müəssisə və təşkilatlarda yoxlama aparmaq;”.
 3. Azərbaycan Respublikasının Nazirlər Kabineti iki ay müddətində:
-3.1. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının 1997-ci il 26 iyun tarixli 360-İQ nömrəli Qanununun 10-cu maddəsində nəzərdə tutulmuş pullu ixtisaslaşdırılmış tibbi yardımın növlərini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+3.1. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının 1997-ci il 26 iyun tarixli 360-İQ nömrəli Qanununun 10-cu maddəsində nəzərdə tutulmuş pullu ixtisaslaşdırılmış tibbi yardımın növlərini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;[^1]
 3.2. dərman vasitələrinin qiymətləri və onların ekspertizasının tarifləri ilə bağlı yeni tənzimləmə mexanizminə dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 3.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 fevral 2013-cü il
 № 820
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2393 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1654)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2393 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
