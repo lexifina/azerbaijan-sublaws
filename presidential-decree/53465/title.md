@@ -6,7 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.2. həmin Qanunun 3-cü maddəsinin üçüncü hissəsinin ikinci cümləsində, 8-1-ci maddəsinin ikinci hissəsində və 10-cu maddəsinin altıncı hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
 1.3. həmin Qanunun 1-ci maddəsinin birinci hissəsinin doqquzuncu abzasında və 8-ci maddəsinin üçüncü hissəsinin ikinci abzasında “orqan (qurum)” dedikdə Azərbaycan Respublikasının Tarif (qiymət) Şurası nəzərdə tutulur.
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
-2.1. “Elektroenergetika haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin üçüncü hissəsinin ikinci cümləsinə uyğun olaraq, tikinti obyektlərinin elektrik şəbəkəsinə qoşulması və ya əlavə enerji (güc) alması qaydasını dörd ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+2.1. “Elektroenergetika haqqında” Azərbaycan Respublikası Qanununun 3-cü maddəsinin üçüncü hissəsinin ikinci cümləsinə uyğun olaraq, tikinti obyektlərinin elektrik şəbəkəsinə qoşulması və ya əlavə enerji (güc) alması qaydasını dörd ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 2.2. həmin Qanunun 8-1-ci maddəsinin ikinci hissəsinə uyğun olaraq, tikinti obyektlərinə tələb olunan gücün hesablanması qaydasını dörd ay müddətində təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.3. həmin Qanunun 10-cu maddəsinin altıncı hissəsinə uyğun olaraq, Azərbaycan Respublikası Energetika Nazirliyinin və Azərbaycan Respublikası İqtisadiyyat Nazirliyinin təklifləri əsasında, tikinti obyektlərinin elektrik şəbəkəsinə qoşulma xidmətinə görə ödənişin hesablanmasına dair metodologiyanı dörd ay müddətində təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.4. “Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 773-VIQD nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
@@ -21,3 +21,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 8 fevral 2023-cü il
 № 2034
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2389 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1650)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2389 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
