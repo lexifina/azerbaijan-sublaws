@@ -6,10 +6,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun pozulmasına görə məsuliyyət müəyyən edən qanun layihəsini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.5. həmin Qanunun 4.3.8-ci maddəsinə uyğun olaraq, peşəkar mühasib təşkilatının akkreditasiya olunması qaydasını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, üç ay müddətində təsdiq etsin;
+1.5. həmin Qanunun 4.3.8-ci maddəsinə uyğun olaraq, peşəkar mühasib təşkilatının akkreditasiya olunması qaydasını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, üç ay müddətində təsdiq etsin;[^1]
 1.6. 2018-ci il dekabrın 30-dək:
 1.6.1. həmin Qanunun 14.4-1-ci maddəsinə uyğun olaraq, qeyri-hökumət təşkilatları tərəfindən mühasibat uçotunun aparılması üçün uçot qaydalarını təsdiq edib bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.6.2. həmin Qanunun 14-1.2-ci maddəsinə uyğun olaraq, peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması qaydalarını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.6.2. həmin Qanunun 14-1.2-ci maddəsinə uyğun olaraq, peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması qaydalarını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^2]
 1.7. həmin Qanunun 18.5-ci maddəsində nəzərdə tutulmuş müddətləri və ardıcıllığı üç ay müddətində müəyyən edib bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.8. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Maliyyə Nazirliyi:
@@ -30,3 +30,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 iyun 2018-ci il
 № 105
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 dekabr 2023-cü il tarixli 2405 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1666)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 dekabr 2023-cü il tarixli 2405 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.5-ci bənddən “, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri çıxarılmışdır.
+[^2]: 16 dekabr 2023-cü il tarixli 2405 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.6.2-ci yarımbənddən “, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
