@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.1. üç ay müddətində:
 1.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.1.2. həmin Qanunun pozulmasına görə məsuliyyət növlərini müəyyən edən qanun layihələrini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.1.3. həmin Qanunun 4.2-ci maddəsinə uyğun olaraq, ətraf mühitə təsirin, o cümlədən transsərhəd təsirin qiymətləndirilməsinin aparılması qaydasını və müddətini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+1.1.3. həmin Qanunun 4.2-ci maddəsinə uyğun olaraq, ətraf mühitə təsirin, o cümlədən transsərhəd təsirin qiymətləndirilməsinin aparılması qaydasını və müddətini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;[^1]
 1.1.4. həmin Qanunun 4.15-ci maddəsinə uyğun olaraq, ətraf mühitə təsirin qiymətləndirilməsi üzrə qiymətləndiricilərin ixtisas attestatının formasını və attestatın verilməsi, qüvvədəolma müddətinin dayandırılması və ya onun ləğv edilməsi qaydasını, eləcə də ətraf mühitə təsirin qiymətləndirilməsi üzrə qiymətləndiricilərin və ətraf mühitə təsirin qiymətləndirilməsi üzrə təşkilatların reyestrinin aparılması və onların fəaliyyətinə nəzarətin həyata keçirilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.1.5. həmin Qanunun 8.2-ci maddəsinə uyğun olaraq, strateji ekoloji qiymətləndirmənin aparılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 1.1.6. həmin Qanunun 17.1-ci maddəsinə uyğun olaraq, ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
@@ -23,3 +23,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 iyul 2018-ci il
 №193
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1657)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.3-1.1.6-cı yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
