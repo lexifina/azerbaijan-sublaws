@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Gənclər siyasəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 5 mart tarixli 1524-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Gənclər siyasəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasına dair təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2. həmin Qanunun 9.3-cü maddəsinə uyğun olaraq, gənclər arasında ailənin və nikahın əhəmiyyəti, onun qorunması və möhkəmləndirilməsi məqsədi ilə erkən nikahın və qohumlar arasında nikahın mənfi nəticələrinə dair maarifləndirmə qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla iki ay müddətində təsdiq etsin;
+1.2. həmin Qanunun 9.3-cü maddəsinə uyğun olaraq, gənclər arasında ailənin və nikahın əhəmiyyəti, onun qorunması və möhkəmləndirilməsi məqsədi ilə erkən nikahın və qohumlar arasında nikahın mənfi nəticələrinə dair maarifləndirmə qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla iki ay müddətində təsdiq etsin;[^1]
 1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -41,3 +41,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 15 aprel 2019-cu il
 № 629
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2400 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1661)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2400 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
