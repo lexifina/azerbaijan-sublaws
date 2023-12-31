@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Turizm haqqında” Azərbaycan Respublikasının 2021-ci il 27 dekabr tarixli 448-VIQ nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti üç ay müddətində:
 1.1. “Turizm haqqında” Azərbaycan Respublikası Qanununun 19.1-ci maddəsinin ikinci cümləsinə uyğun olaraq, turizm və rekreasiya zonalarının nümunəvi əsasnaməsinin layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.2. həmin Qanunun 20.3-cü maddəsinə uyğun olaraq, turizm sahəsində layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.2. həmin Qanunun 20.3-cü maddəsinə uyğun olaraq, turizm sahəsində layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.3. həmin Qanunun 9.2-ci maddəsinin ikinci cümləsinə uyğun olaraq, yerləşmə vasitələrində yerləşmə xidmətindən istifadə edən şəxslərin elektron qeydiyyatının aparılması qaydasını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Dövlət Turizm Agentliyi üç ay müddətində:
@@ -21,3 +21,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 18 fevral 2022-ci il
 № 1601
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1660)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2399 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
