@@ -7,7 +7,7 @@ Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyində olan dövlə
 2. Müəyyən edilsin ki, Mərkəz Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyində olan dövlət qoruqlarının ərazilərində yerləşən tarixi, maddi və qeyri-maddi mədəni irsə aid elementlərin, abidələrin elmi, tarixi və mədəni cəhətdən öyrənilməsinin, təbliğinin, qorunub saxlanmasının, inkişafının və onlardan məqsədyönlü istifadənin təmin edilməsi, qoruqların turizm potensialının artırılması sahəsində fəaliyyətlə məşğul olan publik hüquqi şəxsdir.
 3. Mərkəzdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 3.1. Azərbaycan Respublikasının Nazirlər Kabinetinə:
-3.1.1. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Mərkəzin nizamnaməsinin təsdiqi və Mərkəzin nizamnamə fondunun miqdarının müəyyən edilməsi;
+3.1.1. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Mərkəzin nizamnaməsinin təsdiqi və Mərkəzin nizamnamə fondunun miqdarının müəyyən edilməsi;[^1]
 3.2. Azərbaycan Respublikasının Dövlət Turizm Agentliyinə:
 3.2.1. bu Fərmanın 3.1-ci bəndində qeyd edilənlər istisna olmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -22,3 +22,8 @@ Azərbaycan Respublikası Dövlət Turizm Agentliyinin tabeliyində olan dövlə
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 dekabr 2018-ci il
 № 417
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1653)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.1-ci yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri və 4.3-cü bəndindən “Azərbaycan Respublikası Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

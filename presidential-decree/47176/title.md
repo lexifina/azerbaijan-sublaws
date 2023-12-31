@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. Müəyyən edilsin ki, Mərkəz elm və sənaye arasında bağlantı, qarşılıqlı sifariş və təklif münasibətlərinin yaradılmasını, ixtiraçılıq fəaliyyətinin keyfiyyətcə artması və tətbiqi xarakter daşıması üçün texnologiyaların transferini və əqli fəaliyyət nəticələrinin kommersiyalaşdırılmasını həyata keçirən, innovativ inkişafın, o cümlədən startap layihələrin dəstəklənməsinə xidmət edən, elmi tədqiqatların nəticələrinin kommersiya və qeyri-kommersiya məqsədilə istifadəsi üçün transferinə, həmçinin bu nəticələrdən gəlir əldə etməyə yönəldilən, müştərilərə texnologiyaların və layihələrin hədəf bazarlarına çıxarılması xidmətlərinin göstərilməsində, bu sahədə fəaliyyətin əlaqələndirilməsində iştirak edən publik hüquqi şəxsdir.
 3. Mərkəzin təsisçisinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 3.1. Azərbaycan Respublikasının Nazirlər Kabinetinə:
-3.1.1. Mərkəzin nizamnaməsinin və nizamnamə fondunun miqdarının Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla təsdiq edilməsi, onların dəyişdirilməsi;
+3.1.1. Mərkəzin nizamnaməsinin və nizamnamə fondunun miqdarının Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla təsdiq edilməsi, onların dəyişdirilməsi;[^1]
 3.1.2. Mərkəzin idarəetmə orqanlarının yaradılması;
 3.1.3. Mərkəzin strukturunun təsdiq edilməsi;
 3.1.4. Mərkəzin Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla yenidən təşkili və ləğv edilməsi;
@@ -20,3 +20,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 6 aprel 2021-ci il
 № 1308
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1653)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1.1-ci yarımbəndindən və 4.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla” sözləri çıxarılmışdır.

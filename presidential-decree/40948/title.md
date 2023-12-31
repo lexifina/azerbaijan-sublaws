@@ -14,7 +14,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.1.1. Cəmiyyətin yenidən təşkili və ləğvi;
 4.1.2. Cəmiyyətin icra orqanının yaradılması;
 4.2. Azərbaycan Respublikasının Nazirlər Kabinetinə:
-4.2.1. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Cəmiyyətin nizamnaməsinin təsdiqi və nizamnamə kapitalının miqdarının müəyyən edilməsi;
+4.2.1. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Cəmiyyətin nizamnaməsinin təsdiqi və nizamnamə kapitalının miqdarının müəyyən edilməsi;[^2]
 4.3. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyinə:
 4.3.1. bu Fərmanın 4.1-ci və 4.2-ci bəndlərində qeyd edilənlər istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsi ilə ümumi yığıncağın səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 5. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -33,8 +33,10 @@ Bakı şəhəri, 14 dekabr 2018-ci il
 № 400
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 03 sentyabr 2021-ci il tarixli 1438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 04 sentyabr 2021-ci il, № 187, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 978)
+2. 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1653)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 03 sentyabr 2021-ci il tarixli 1438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.3. Cəmiyyət dövlət sifarişi ilə kənd təsərrüfatı və ərzaq məhsullarının istehsalçılardan və satıcılardan mərkəzləşdirilmiş qaydada satın alınmasını və ixracını, habelə tədarük edilərək satınalan təşkilatların müraciətləri əsasında onlara təqdim edilməsini həyata keçirən, eləcə də qeyd olunan istiqamətlərdə fəaliyyətin təşkili ilə bağlı digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsidir;
+[^2]: 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.2.1-ci yarımbəndindən və 5.5-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri çıxarılmışdır.

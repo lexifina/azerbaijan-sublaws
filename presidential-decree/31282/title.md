@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.1.3. həmin Qanunun 7.2-ci maddəsinə uyğun olaraq, dövlət orqanlarında, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərdə və büdcə təşkilatlarında vətəndaşların müraciətləri ilə bağlı kargüzarlığın aparılması qaydasını hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.1.4. həmin Qanunun 13.2-ci maddəsinə uyğun olaraq, dövlət orqanlarında, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərdə və büdcə təşkilatlarında kargüzarlığın aparılmasına nəzarətin həyata keçirilməsi qaydasını hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.1.5. həmin Qanunun 5.8-ci maddəsinə uyğun olaraq, ictimai əhəmiyyətli funksiyaları yerinə yetirən hüquqi şəxslərin siyahısını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
-1.1.6. həmin Qanunun 15.3-cü maddəsinə uyğun olaraq telefon müraciət xidməti vasitəsilə şifahi müraciətlərin edilməsi, qəbulu, qeydiyyatı və cavablandırılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+1.1.6. həmin Qanunun 15.3-cü maddəsinə uyğun olaraq telefon müraciət xidməti vasitəsilə şifahi müraciətlərin edilməsi, qəbulu, qeydiyyatı və cavablandırılması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 1.1.7. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin:
 1.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -22,3 +22,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 noyabr 2015-ci il
 № 672
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1653)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 dekabr 2023-cü il tarixli 2392 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.5-ci və 1.1.6-cı yarımbəndlərindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
