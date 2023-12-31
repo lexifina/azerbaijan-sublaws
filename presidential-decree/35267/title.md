@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. üç ay müddətində:
 2.1.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-2.1.2. kiçikhəcmli gəmilərin dayanacaq bazalarının (qurğularının), çimərliklərin, yanalma körpülərinin, su keçidlərinin texniki baxışdan keçirilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+2.1.2. kiçikhəcmli gəmilərin dayanacaq bazalarının (qurğularının), çimərliklərin, yanalma körpülərinin, su keçidlərinin texniki baxışdan keçirilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 2.1.3. kiçikhəcmli gəmilərin, yanalma körpülərinin və dənizkənarı kütləvi istirahət yerlərinin, o cümlədən çimərliklərin təsnifatı, qeydiyyatı və uçotu qaydalarını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.1.4. kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi qaydasını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.1.5. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -122,3 +122,8 @@ Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Kiçikhəcmli Gəmil�
 5.12.16. mövsümi işlərə cəlb olunan işçilərlə əmək müqaviləsi bağlayır;
 5.12.17. bu Əsasnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq digər vəzifələri yerinə yetirir.
 5.13. Xidmətin xüsusi rütbəsi olan əməkdaşları “Fövqəladə hallar orqanlarında xidmətkeçmə haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq xidməti silah gəzdirmək hüququna malikdirlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1643)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1.2-ci yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.

@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Avtomobil yolları haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. “Avtomobil yolları haqqında” Azərbaycan Respublikası Qanununun 19-2-ci maddəsinin altıncı hissəsinə uyğun olaraq, məlumatın formasını iki ay müddətində təsdiq etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
-1.3. həmin Qanunun 19-3-cü maddəsinin altıncı hissəsinə uyğun olaraq, avtomagistraldan ödənişli yol kimi istifadə qaydasını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, iki ay müddətində müəyyən etsin;
+1.3. həmin Qanunun 19-3-cü maddəsinin altıncı hissəsinə uyğun olaraq, avtomagistraldan ödənişli yol kimi istifadə qaydasını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, iki ay müddətində müəyyən etsin;[^1]
 1.4. həmin Qanunun 19-4-cü maddəsinin üçüncü hissəsinə uyğun olaraq, avtomagistraldan ödənişli əsaslarla istifadənin dayandırılması və belə istifadəyə xitam verilməsi hallarını və qaydasını, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, iki ay müddətində müəyyən etsin;
 1.5. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.6. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -20,3 +20,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 dekabr 2017-ci il
 № 1719
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 dekabr 2023-cü il tarixli 2382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1643)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 dekabr 2023-cü il tarixli 2382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü və 1.4-cü bəndlərindən “, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri çıxarılmışdır.
