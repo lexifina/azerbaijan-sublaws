@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
 1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Mənzil Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. Azərbaycan Respublikası Mənzil Məcəlləsinin, xüsusilə də 109.5-ci və 141-1.3-cü maddələrinin tələblərinin pozulmasına görə inzibati məsuliyyət müəyyən edən qanun layihəsini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-1.3. Azərbaycan Respublikası Mənzil Məcəlləsinin 141-1.1-ci maddəsinə uyğun olaraq, çoxmənzilli binanın idarə edilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;
+1.3. Azərbaycan Respublikası Mənzil Məcəlləsinin 141-1.1-ci maddəsinə uyğun olaraq, çoxmənzilli binanın idarə edilməsi qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində müəyyən etsin;[^1]
 1.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Azərbaycan Respublikasının Mənzil Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.6. həmin Qanundan irəli gələn digər məsələləri həll etsin.
@@ -27,3 +27,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 iyul 2017-ci il
 №1531
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 dekabr 2023-cü il tarixli 2410 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1671)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 dekabr 2023-cü il tarixli 2410 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
