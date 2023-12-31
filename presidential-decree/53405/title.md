@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1. Müəyyən edilsin ki:
 1.1. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 1-ci maddəsinin on səkkizinci abzasında, 13-cü maddəsinin 3-cü hissəsinin ikinci cümləsində, 4-cü hissəsinin birinci abzasında, 12-ci hissəsinin ikinci cümləsində, 12-1-ci və 12-3-cü (hər iki halda) hissələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 1.2. həmin Qanunun 13-cü maddəsinin 3-cü hissəsinin ikinci cümləsində nəzərdə tutulmuş orqanın (qurumun) səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həyata keçirir;
-1.3. həmin Qanunun 13-cü maddəsinin 12-3-cü hissəsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
+1.3. həmin Qanunun 13-cü maddəsinin 3-cü hissəsinin ikinci cümləsində və 12-3-cü hissəsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;[^1]
 1.4. həmin Qanunun 1-ci maddəsinin on səkkizinci abzasında, 13-cü maddəsinin 4-cü hissəsinin birinci abzasında, 12-ci hissəsinin ikinci cümləsində,12-1-ci hissəsində və 12-3-cü hissəsində (birinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Tarif (qiymət) Şurası nəzərdə tutulur.
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 3-cü hissəsinin ikinci cümləsinə uyğun olaraq, tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması və ya əlavə qaz həcmi alması qaydasını iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
@@ -27,3 +27,5 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 3 fevral 2023-cü il
 № 2020
+
+[^1]: 14 dekabr 2023-cü il tarixli 2391 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bəndə “maddəsinin” sözündən sonra “3-cü hissəsinin ikinci cümləsində və” sözləri əlavə edilmişdir.
