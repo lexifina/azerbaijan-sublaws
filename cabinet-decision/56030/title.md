@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin əməkdaşlarının sağlamlığının mühafizəsi ilə əlaqədar bəzi məsələlərin tənzimlənməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Xüsusi dövlət mühafizəsi sahəsində idarəetmənin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 16 mart tarixli 957 nömrəli Fərmanının 5.2-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin əməkdaşlarının (Xidmətdən pensiyaya çıxmış əməkdaşlar da daxil olmaqla) və onların ailə üzvlərinin sanitar-epidemioloji, ambulator-poliklinik və stasionar yardım üzrə tibb xidmətləri ilə təmin olunması “Hərbi qulluqçuların statusu haqqında”, “Kəşfiyyat və əks-kəşfiyyat fəaliyyəti haqqında” Azərbaycan Respublikası qanunlarının və “Kəşfiyyat və əks-kəşfiyyat fəaliyyəti subyektlərinin səlahiyyət dairəsinin, vəzifə və hüquqlarının bölgüsünün, kəşfiyyat və əks-kəşfiyyat tədbirlərinin həyata keçirilməsi səlahiyyətlərinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2005-ci il 28 yanvar tarixli 186 nömrəli Fərmanının tələbləri nəzərə alınmaqla Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti tərəfindən həyata keçirilsin.
+2. Azərbaycan Respublikasının Maliyyə Nazirliyinə tapşırılsın ki, bu Qərarın icrası ilə əlaqədar müvafiq vəsaitin hər il növbəti ilin dövlət büdcəsi layihəsinin tərtibi zamanı Azərbaycan Respublilkası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti ilə razılaşdırılmış təklifləri əsasında Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin saxlanılması xərclərinin tərkibində nəzərdə tutulmasını təmin etsin.
+3. Bu Qərar 2024-cü il yanvarın 1-dən qüvvəyə minir.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 30 dekabr 2023-cü il
+№ 507
