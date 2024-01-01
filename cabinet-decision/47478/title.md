@@ -6,7 +6,7 @@ Azərbaycan Respublikası Prezidentinin “Standartlaşdırma haqqında” Azər
 2.1. 7-ci hissə üzrə:
 2.1.1. adında “Standartlar” sözü “Mallara və xidmətlərə dair tələblər” sözləri ilə əvəz edilsin;
 2.1.2. birinci cümlədə “standartlara, bu cür standartlar” sözləri “keyfiyyət xüsusiyyətlərinə, bu cür xüsusiyyətlər” sözləri ilə, “qüvvədə olan standartlara” sözləri “qüvvədə olan texniki reqlamentlərə və (və ya) standartlara” sözləri ilə, ikinci cümlədə “standartlara” sözü “keyfiyyət xüsusiyyətlərinə” sözləri ilə əvəz edilsin;
-2.2. 9.2-ci bəndin birinci abzasının ikinci cümləsində “standartlara” sözü “texniki normativ hüquqi aktlara” sözləri ilə əvəz edilsin.
+2.2. 9.2-ci bəndin birinci abzasının ikinci cümləsində “standartlara” sözü “texniki normativ hüquqi aktlara” sözləri ilə əvəz edilsin. [^1]
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 9 noyabr tarixli 206 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 11, maddə 1066; 2006, № 9, maddə 814; 2014, № 11, maddə 1512; 2019, № 12, maddə 2101) ilə təsdiq edilmiş “Nərə cinsli balıq ehtiyatlarının istifadəsi və dövriyyəsinin tənzimlənməsi Qaydaları”nın 5.1-ci bəndinin dördüncü abzasında “dövlət standartlarının, norma və qaydalarının” sözləri “qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 6 fevral tarixli 34 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 2, maddə 183) ilə təsdiq edilmiş “Qanın, qan komponentlərinin və onlardan hazırlanan preparatların təhlükəsizlik və keyfiyyət göstəricilərinə əməl olunmasına nəzarətin həyata keçirilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:
 4.1. 1.3-cü bəndin ikinci abzasında “tələblər və ya standartlardan” sözləri “tələblərdən” sözü ilə əvəz edilsin.
@@ -17,3 +17,8 @@ Azərbaycan Respublikası Prezidentinin “Standartlaşdırma haqqında” Azər
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 8 may 2021-ci il
 № 141
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2024-cü il, “Xalq” qəzeti, 10 yanvar 2024-ci il, № 3)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

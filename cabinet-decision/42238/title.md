@@ -18,7 +18,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.5. 14.1-ci bəndə aşağıdakı məzmunda üçüncü cümlə əlavə edilsin:
 “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun 40.9-3-cü maddəsi nəzərə alınmaqla, satınalma müqaviləsinin yerinə yetirilməsinin təminatının məbləği müqavilənin ümumi məbləğinin 2-5 faizi həcmində müəyyən olunur.”;
 3.6. 16-cı hissənin birinci cümləsinə “halda” sözündən sonra “tender təklifində göstərilən subpodratçı ilə” sözləri əlavə edilsin və həmin hissəyə aşağıdakı məzmunda yeddinci cümlə əlavə edilsin:
-“Satınalma müqaviləsinin icrasına subpodratçılar cəlb olunduğu halda, submüqavilələrin ümumi dəyərinin 20 faizdən az olmayan hissəsinin icrası Azərbaycan Respublikasında qeydiyyatdan keçmiş mikro, kiçik və orta sahibkarlıq subyektlərinə həvalə olunmalıdır.”.
+“Satınalma müqaviləsinin icrasına subpodratçılar cəlb olunduğu halda, submüqavilələrin ümumi dəyərinin 20 faizdən az olmayan hissəsinin icrası Azərbaycan Respublikasında qeydiyyatdan keçmiş mikro, kiçik və orta sahibkarlıq subyektlərinə həvalə olunmalıdır.”.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 4 aprel 2019-cu il
 № 149
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2024-cü il, “Xalq” qəzeti, 10 yanvar 2024-ci il, № 3)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
