@@ -18,7 +18,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 dekabr 2017-ci il
-№1748
+№ 1748
  | Azərbaycan Respublikası Prezidentinin 2017-ci il 19 dekabr tarixli 1748 nömrəli Fərmanı ilə təsdiq edilmişdir
 Azərbaycan Avtomobil Yolları Dövlət Agentliyinin
 NİZAMNAMƏSİ
@@ -48,7 +48,7 @@ NİZAMNAMƏSİ
 3.1.8. avtomobil yollarının torpaq sahələrində inşa edilmiş qanunsuz tikili və qurğuların inşasının qarşısının alınması ilə bağlı şəhərsalma və tikinti qanunvericiliyinə uyğun tədbirlər görür;
 3.1.9. avtomobil yollarının reyestrinin yaradılmasını və aparılmasını təmin edir;
 3.1.10. avtomobil yollarının qorunma (mühafizə) zolaqlarında xüsusi istifadə rejimini təmin edir;
-3.1.11. Agentliyin, onun idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin səfərbərlik və mülki müdafiə hazırlığını təmin edir;
+3.1.11. Agentliyin, onun idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların səfərbərlik və mülki müdafiə hazırlığını təmin edir;
 3.1.12. Agentliyə ayrılan büdcə vəsaitindən, kreditlərdən, qrantlardan və digər maliyyə vəsaitlərindən təyinatı üzrə səmərəli istifadə olunmasını təmin edir;
 3.1.13. yol təsərrüfatının maddi-texniki bazasının gücləndirilməsi üzrə tədbirlər görür, ondan səmərəli istifadə olunmasını təmin edir;
 3.1.14. fəaliyyət istiqamətlərinə uyğun, yol təsərrüfatı üçün zəruri olan xammalın və materialların istehsalını və satışını həyata keçirir;
@@ -68,7 +68,7 @@ NİZAMNAMƏSİ
 3.1.28. körpülərin və digər yol qurğularının texniki sınağını keçirir, habelə texniki sınağın keçirilməsi məqsədi ilə ixtisaslaşdırılmış müəssisələrin cəlb olunması üçün tədbirlər görür;
 3.1.29. avtomobil yollarının, körpülərin, tunellərin və digər yol qurğularının texniki pasportunu tərtib edir;
 3.1.30. avtomobil yollarında istifadə olunan materialların, cihazların və avadanlıqların uyğunluğunu qiymətləndirən qurumlardan sənədlərin alınmasını təşkil edir;
-3.1.31. Agentliyin, onun idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin balansında olan əmlakın müstəqil qaydada (struktur daxilində) balansdan balansa verilməsini həyata keçirir və bu barədə məlumat verir;
+3.1.31. Agentliyin, onun idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların balansında olan əmlakın müstəqil qaydada (struktur daxilində) balansdan balansa verilməsini həyata keçirir və bu barədə məlumat verir;
 3.1.32. Agentliyin işçilərinin sosial müdafiəsini, əmək şəraitinin yaxşılaşdırılması və əməyin mühafizəsi tədbirlərini həyata keçirir;
 3.1.33. Agentliyin fəaliyyəti ilə bağlı daxil olan müraciətlərə baxır;
 3.1.34. Agentliyin informasiya təminatını və onun təhlükəsizliyini təşkil edir;
@@ -111,7 +111,7 @@ NİZAMNAMƏSİ
 4.7.3. sədrin müavinlərinin vəzifəyə təyin olunması və vəzifədən azad edilməsi barədə Azərbaycan Respublikasının Prezidentinə təqdimat verir;
 4.7.4. sədr müavinləri arasında vəzifə bölgüsünü müəyyənləşdirir;
 4.7.5. Agentliyin elmi-texniki şurasının əsasnaməsini təsdiq edir;
-4.7.6. Agentliyin təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq edir, onlarda müvafiq dəyişikliklər edilməsi haqqında qərarlar qəbul edir;
+4.7.6. Agentliyin təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların nizamnamələrini təsdiq edir, onlarda müvafiq dəyişikliklər edilməsi haqqında qərarlar qəbul edir;
 4.7.7. əmək fəaliyyətində fərqlənən işçilərə fəxri adların və digər təltiflərin verilməsi barədə aidiyyəti qurumlara təqdimat verir;
 4.7.8. Agentliyin qərarlarının yerinə yetirilməsinə nəzarəti təşkil edir;
 4.7.9. verilmiş səlahiyyətlər daxilində müvafiq beynəlxalq sənədləri imzalayır;
@@ -126,13 +126,13 @@ NİZAMNAMƏSİ
 4.7.18. Agentliyin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.7.19. Agentlikdə vətəndaşların qəbulunu və müraciətlərə baxılmasını təmin edir;
 4.7.20. Agentlikdə kargüzarlıq və arxiv işinin aparılmasını təmin edir;
-4.7.21. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla, Agentliyin, o cümlədən onun idarə, filial və nümayəndəliklərinin işçilərinin, həmçinin təsərrüfat cəmiyyətlərinin rəhbərlərinin, onların müavinlərinin, baş mühəndislərinin və baş mühasiblərin vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi barədə qərarlar qəbul edir;
+4.7.21. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla, Agentliyin, o cümlədən onun idarə, filial və nümayəndəliklərinin işçilərinin, həmçinin təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların rəhbərlərinin, onların müavinlərinin, baş mühəndislərinin və baş mühasiblərin vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi barədə qərarlar qəbul edir;
 4.7.22. Agentliyin əmlakından bu Nizamnamədə nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
 4.7.23. Agentliyin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;
 4.7.24. bu Nizamnamə ilə müəyyən olunmuş səlahiyyətlər çərçivəsində Agentliyin adından əməliyyatlar aparır, müqavilələr bağlayır və onların yerinə yetirilməsini təmin edir;
 4.7.25. Agentliyin fəaliyyət istiqamətləri üzrə dövlət sirrinin və məxfilik rejiminin qorunması üçün zəruri tədbirlər görür;
 4.7.26. Agentliyin fəaliyyət istiqamətləri üzrə məşvərətçi komitələr və işçi qruplar yaradır;
-4.7.27. Agentliyin idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin maliyyə-təsərrüfat fəaliyyətinin auditinin keçirilməsi ilə bağlı qərarlar qəbul edir;
+4.7.27. Agentliyin idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların maliyyə-təsərrüfat fəaliyyətinin auditinin keçirilməsi ilə bağlı qərarlar qəbul edir;
 4.7.28. İdarə Heyətinin fəaliyyətinin təşkili ilə bağlı digər tədbirlər görür.
 4.8. İdarə Heyətinin üzvləri:
 4.8.1. İdarə Heyətinin səlahiyyətlərinə aid olan məsələlərin həllində iştirak edirlər;
@@ -145,7 +145,7 @@ NİZAMNAMƏSİ
 5.1. Agentliyin nizamnamə fondu 644987156 (altı yüz qırx dörd milyon doqquz yüz səksən yeddi min yüz əlli altı) manatdır.
 5.2. Agentliyin əmlakı təsisçi tərəfindən ödənilən nizamnamə fondundan, təsisçi tərəfindən ona verilmiş digər əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitlərdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitlərdən formalaşır.
 5.3. Agentlik əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini bu Nizamnaməyə və müvafiq qanunvericiliyə uyğun həyata keçirir.
-5.4. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun təsərrüfat cəmiyyətlərinin, idarə, filial və nümayəndəliklərinin fəaliyyətindən əldə edilmiş mənfəəti üzərində müstəqil sərəncam vermək hüququna malikdir.
+5.4. Agentlik qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra Agentliyin, onun təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların, idarə, filial və nümayəndəliklərinin fəaliyyətindən əldə edilmiş mənfəəti üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. Agentlik “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətlər göstərdiyi və hüquqi hərəkətləri həyata keçirdiyi hallarda həmin Qanunla müəyyən edilmiş qaydada və məbləğdə dövlət rüsumu tutur.
 5.6. Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) siyahısında nəzərdə tutulmuş Agentliyin məhsullarının (mallarının, işlərinin, xidmətlərinin) qiymətləri tənzimlənən qiymətlərə aiddir.
 6. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
@@ -155,7 +155,7 @@ NİZAMNAMƏSİ
 7.1. Agentlik “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanunu ilə publik hüquqi şəxslər üçün müəyyən edilmiş qaydada mühasibat uçotu aparır, maliyyə hesabatlarını tərtib, təqdim və dərc edir.
 7.2. Agentlik “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, statistik uçot aparır və statistik hesabatları tərtib edir.
 7.3. Agentliyin birinci maliyyə ili onun dövlət qeydiyyatına alındığı tarixdən başlayır və həmin il dekabrın 31-də başa çatır. Növbəti maliyyə ili isə yanvarın 1-dən başlayır və dekabrın 31-də başa çatır.
-7.4. Agentlik idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.
+7.4. Agentlik idarə, filial və nümayəndəliklərinin, habelə təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.
 8. Audit
 8.1. Agentlik daxili audit xidmətini təsis edir. Daxili audit xidməti “Daxili audit haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş vəzifələri yerinə yetirir.
 8.2. Agentliyin maliyyə-təsərrüfat fəaliyyətinin müstəqil (kənar) auditi Azərbaycan Respublikasının Mülki Məcəlləsinə və “Auditor xidməti haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.
@@ -169,7 +169,9 @@ Azərbaycan Avtomobil Yolları Dövlət Agentliyinin strukturu
 4. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin filial və nümayəndəlikləri.
 5. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin tabeliyində olan publik hüquqi şəxslər.[^5]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-9 iyul 2020-ci il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 10 iyul 2020-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 875)
+1. 9 iyul 2020-ci il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 10 iyul 2020-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 875)
+2. 10 oktyabr 2022-ci il tarixli 1853 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 10 oktyabr 2022-ci il, “Xalq” qəzeti, 11 oktyabr 2022-ci il, № 221, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1130)
+3. 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2023-cü il, “Xalq” qəzeti, 20 avqust 2023-cü il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1176)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.3-cü yarımbənddə “satınalmalar haqqında qanunvericilikdə nəzərdə tutulmuş qaydada tenderlərin (müsabiqələrin)” sözləri “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalmaların” sözləri ilə əvəz edilmişdir.
