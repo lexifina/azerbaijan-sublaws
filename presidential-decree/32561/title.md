@@ -61,6 +61,8 @@ Azərbaycan Respublikasının Maliyyə Nazirliyi bu Qaydadan irəli gələn mali
 2. 2 noyabr 2018-ci il tarixli 324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 noyabr 2018-ci il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2237)
 3. 10 aprel 2019-cu il tarixli 619 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 aprel 2019-cu il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №4, maddə 619)
 4. 03 sentyabr 2021-ci il tarixli 1439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 04 sentyabr 2021-ci il, № 187, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 979)
+5. 29 mart 2022-ci il tarixli 1640 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 mart 2022-ci il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 228)
+6. 19 avqust 2023-cü il tarixli 2308 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2023-cü il, “Xalq” qəzeti, 20 avqust 2023-cü il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1175)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 avqust 2023-cü il tarixli 2308 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsi ləğv edilmişdir.
