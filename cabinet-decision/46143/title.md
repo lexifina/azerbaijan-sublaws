@@ -19,4 +19,9 @@ QAYDASI
 2.3. Sığortaolunan tərəfindən ödənilməli olan sığorta haqqının hesablanmasına nəzarət sığorta haqqını ödəmək öhdəliyi yarandığı andan etibarən Agentliyin məlumat bazası vasitəsilə sığortaolunanın FİN-i üzrə elektron şəkildə aparılır.
 3. Sığorta haqqının ödənilməsinə nəzarət
 3.1. Sığortaolunanlar tərəfindən sığorta haqqının ödənilməsinə nəzarət Agentliyin məlumat bazası vasitəsilə aparılır və sığorta haqqını ödəməmiş sığortaolunanlara dair hesabat real vaxt rejimində generasiya olunur.
-3.2. Qanunun 15-12.2-ci maddəsinə əsasən ilkin səhiyyə xidməti, habelə təcili və təxirəsalınmaz tibbi yardım istisna olmaqla, sığorta haqları ödənilmədiyi hallarda xidmətlər zərfi çərçivəsində sığortaolunanlara tibbi xidmətlər onların öz vəsaiti hesabına göstərilir.
+3.2. Qanunun 15-12.2-ci maddəsinə əsasən ilkin tibbi-sanitariya yardımı, habelə təcili və təxirəsalınmaz tibbi yardım istisna olmaqla, sığorta haqları ödənilmədiyi hallarda xidmətlər zərfi çərçivəsində sığortaolunanlara tibbi xidmətlər onların öz vəsaiti hesabına göstərilir.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 aprel 2021-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 395)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 aprel 2021-ci il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə sığorta haqqının hesablanmasına və ödənilməsinə nəzarət Qaydası”nın 3.2-ci bəndində “səhiyyə xidməti” sözləri “tibbi-sanitariya yardımı” sözləri ilə əvəz edilmişdir.
