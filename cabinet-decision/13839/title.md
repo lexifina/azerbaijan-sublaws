@@ -114,22 +114,24 @@ II. | Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları:
 17.2.1. | Xəzər Kompleks Ekoloji Monitorinq İdarəsi
 17.2.2. | regional ekologiya və təbii sərvətlər idarələri
 18. | Azərbaycan Respublikasının Gənclər və İdman Nazirliyi Naxçıvan Muxtar Respublikasının Gənclər və İdman Nazirliyi
-18.1. | Azərbaycan Respublikası Gənclər və İdman Nazirliyinin rayon (şəhər) gənclər və idman baş idarələri (idarələri)
+18.1. | Azərbaycan Respublikası Gənclər və İdman Nazirliyinin: [^51]
+18.1.1. | Bakı Şəhər Gənclər və İdman İdarəsi
+18.1.2. | Regional idarələri
 19. | Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi Naxçıvan Muxtar Respublikasının Fövqəladə Hallar Nazirliyi
 19.1. | Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin:
 19.1.1. | Dövlət Yanğın Nəzarəti Xidməti
 19.1.2. | Tikintidə Təhlükəsizliyə Nəzarət Dövlət Agentliyi
 19.1.3. | Kiçik Həcmli Gəmilər üzrə Dövlət Müfəttişliyi
-19.1.4. | Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidməti [^51]
+19.1.4. | Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidməti [^52]
 19.1.5. | Böhran Vəziyyətlərində İdarəetmə mərkəzi
 19.1.6. | Sənayedə İşlərin Təhlükəsiz Görülməsi və Dağ-mədən Nəzarəti Dövlət Agentliyi
 19.1.7. | Xəzər Hövzə Qəza-xilasetmə Xidməti
-19.1.8. | Xüsusi Riskli Xilasetmə Xidməti [^52]
-19.1.9. | Nüvə və Radioloji Fəaliyyətin Tənzimlənməsi üzrə Dövlət Agentliyi[^53]
-19.1.9-1. | Su Ehtiyatları Dövlət Agentliyi[^54]
+19.1.8. | Xüsusi Riskli Xilasetmə Xidməti [^53]
+19.1.9. | Nüvə və Radioloji Fəaliyyətin Tənzimlənməsi üzrə Dövlət Agentliyi[^54]
+19.1.9-1. | Su Ehtiyatları Dövlət Agentliyi[^55]
 19.1.10. | Regional mərkəzlər
 20. | Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi
-21.[^55] | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi[^56]
+21.[^56] | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi[^57]
 21.1. | Azərbaycan Respublikası Dövlət Gömrük Komitəsinin:
 21.1.1. | ərazi gömrük idarələri:
 21.1.1.1. | Bakı Baş Gömrük İdarəsi
@@ -141,54 +143,54 @@ II. | Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları:
 21.1.1.7. | Xaçmaz Gömrük İdarəsi
 21.1.1.8. | Sumqayıt Gömrük İdarəsi
 21.1.1.9. | Şərqi Zəngəzur Gömrük İdarəsi
-21.1.1.10 | Tovuz Gömrük İdarəsi[^57]
+21.1.1.10 | Tovuz Gömrük İdarəsi[^58]
 21.1.2. | ixtisaslaşdırılmış gömrük idarələri:
 21.1.2.1. | Hava Nəqliyyatında Baş Gömrük İdarəsi
-21.1.2.2. | Dəniz Nəqliyyatı və Enerji Resursları Baş Gömrük İdarəsi[^58]
+21.1.2.2. | Dəniz Nəqliyyatı və Enerji Resursları Baş Gömrük İdarəsi[^59]
 21.1.2.3. | Aksizli Mallar üzrə Baş Gömrük İdarəsi
-21.1.2.4. | Azad və Xüsusi İqtisadi Zonalar üzrə Gömrük İdarəsi[^59]
+21.1.2.4. | Azad və Xüsusi İqtisadi Zonalar üzrə Gömrük İdarəsi[^60]
 21.1.3. | gömrük postları
-21.2. [^60] | Naxçıvan Muxtar Respublikası Dövlət Gömrük Komitəsinin ərazi və ixtisaslaşdırılmış gömrük idarələri
+21.2. [^61] | Naxçıvan Muxtar Respublikası Dövlət Gömrük Komitəsinin ərazi və ixtisaslaşdırılmış gömrük idarələri
 22. | Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi
-22.1. | Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin yanında Bakı Şəhər Memarlıq və Şəhərsalma Baş İdarəsi[^61]
-22.2. | Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsi[^62]
-23. | Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Dini Qurumlarla İş üzrə Dövlət Agentliyi [^63]
+22.1. | Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin yanında Bakı Şəhər Memarlıq və Şəhərsalma Baş İdarəsi[^62]
+22.2. | Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsi[^63]
+23. | Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Dini Qurumlarla İş üzrə Dövlət Agentliyi [^64]
 24. | Azərbaycan Respublikasının Dövlət Statistika Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Statistika Komitəsi
 24.1. | Azərbaycan Respublikası Dövlət Statistika Komitəsinin rayon (şəhər) statistika idarələri (şöbələri)
 25. | Azərbaycan Respublikasının Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi
 25.1. | Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin:
 25.1.1. | Mənzil İstismar Departamenti
 25.1.3. | rayon (şəhər) şöbələri, nümayəndəlikləri
-26. | Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi[^64]
-27. [^65] | Naxçıvan Muxtar Respublikasının Daşınmaz Əmlak və Torpaq Məsələləri üzrə Dövlət Komitəsi
-27.1. [^66] | Azərbaycan Respublikası Dövlət Torpaq və Xəritəçəkmə Komitəsinin rayon və şəhər şöbələri
-28.[^67] | Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsinin Naxçıvan Muxtar Respublikası üzrə İdarəsi[^68]
-29. | Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu məsələləri üzrə Komissiya[^69]
-29-1.[^70] | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi
+26. | Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi[^65]
+27. [^66] | Naxçıvan Muxtar Respublikasının Daşınmaz Əmlak və Torpaq Məsələləri üzrə Dövlət Komitəsi
+27.1. [^67] | Azərbaycan Respublikası Dövlət Torpaq və Xəritəçəkmə Komitəsinin rayon və şəhər şöbələri
+28.[^68] | Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsi Azərbaycan Respublikasının Prezidenti yanında Qiymətli Kağızlar üzrə Dövlət Komitəsinin Naxçıvan Muxtar Respublikası üzrə İdarəsi[^69]
+29. | Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu məsələləri üzrə Komissiya[^70]
+29-1.[^71] | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi
 29-1.1. | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “ASAN xidmət” mərkəzləri
-30. | Azərbaycan Respublikasının Diasporla İş üzrə Dövlət Komitəsi [^71]
-31. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi[^72]
+30. | Azərbaycan Respublikasının Diasporla İş üzrə Dövlət Komitəsi [^72]
+31. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi[^73]
 31.1. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin:
-31.1.1. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Hərracların Təşkili üzrə Auksion Mərkəzi[^73]
-31.1.2. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Daşınmaz Əmlakın Dövlət Reyestri Xidməti [^74]
-31.1.2-1.[^75] | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi yanında Daşınmaz Əmlakın Kadastrı və Ünvan Reyestri Xidməti
+31.1.1. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Hərracların Təşkili üzrə Auksion Mərkəzi[^74]
+31.1.2. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Daşınmaz Əmlakın Dövlət Reyestri Xidməti [^75]
+31.1.2-1.[^76] | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi yanında Daşınmaz Əmlakın Kadastrı və Ünvan Reyestri Xidməti
 31.1.2-2. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi yanında Torpaqların Dövlət İdarəetməsinin Təşkili üzrə Dövlət Agentliyi
-31.1.3. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin ərazi bölmələri; [^76]
-31.1.4. [^77] | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin ərazi idarələri (ixtisaslaşdırılmış hüquqi şəxslər);
-32. | Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi[^78]
-32-1 | Azərbaycan Respublikasının Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi[^79]
-33. | Azərbaycan Respublikasının Milli Arxiv İdarəsi Milli Arxiv İdarəsinin tabeliyində olan Naxçıvan Muxtar Respublikasının Arxiv İdarəsi[^80]
+31.1.3. | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin ərazi bölmələri; [^77]
+31.1.4. [^78] | Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin ərazi idarələri (ixtisaslaşdırılmış hüquqi şəxslər);
+32. | Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi[^79]
+32-1 | Azərbaycan Respublikasının Alternativ və Bərpa Olunan Enerji Mənbələri üzrə Dövlət Agentliyi[^80]
+33. | Azərbaycan Respublikasının Milli Arxiv İdarəsi Milli Arxiv İdarəsinin tabeliyində olan Naxçıvan Muxtar Respublikasının Arxiv İdarəsi[^81]
 33.1. | Azərbaycan Respublikası Milli Arxiv İdarəsinin:
 33.1.1. | Azərbaycan Respublikası dövlət arxivləri
 33.1.2. | Azərbaycan Respublikası dövlət arxivlərinin filialları
 33.1.3. | Azərbaycan Respublikasının rayon (şəhər) dövlət arxivləri
-34. | Azərbaycan Respublikasının Satınalmalar üzrə Dövlət Agentliyi Naxçıvan Muxtar Respublikasının Satınalmalar üzrə Dövlət Agentliyi[^81]
-34.1. | Azərbaycan Respublikası Satınalmalar üzrə Dövlət Agentliyinin ərazi şöbələri [^82]
-35. | Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi [^83]
-35.1. | Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi yanında Texniki Tənzimləmə və Standartlaşdırma üzrə Dövlət Nəzarəti Xidməti[^84]
+34. | Azərbaycan Respublikasının Satınalmalar üzrə Dövlət Agentliyi Naxçıvan Muxtar Respublikasının Satınalmalar üzrə Dövlət Agentliyi[^82]
+34.1. | Azərbaycan Respublikası Satınalmalar üzrə Dövlət Agentliyinin ərazi şöbələri [^83]
+35. | Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi Naxçıvan Muxtar Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi [^84]
+35.1. | Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi yanında Texniki Tənzimləmə və Standartlaşdırma üzrə Dövlət Nəzarəti Xidməti[^85]
 35.2. | Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi yanında Dövlət Metrologiya Xidməti
 35.3. | Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi yanında Dövlət Akkreditasiya Xidməti
-36. | Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu Naxçıvan Muxtar Respublikasının Dövlət Sosial Müdafiə Fondu[^85]
+36. | Azərbaycan Respublikasının Dövlət Sosial Müdafiə Fondu Naxçıvan Muxtar Respublikasının Dövlət Sosial Müdafiə Fondu[^86]
 36.1. | Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun:
 36.1.1. | İri sığortaedənlərlə iş üzrə departamenti
 36.1.2. | Bakı şəhər hüquqi şəxslərlə iş departamenti
@@ -199,43 +201,43 @@ II. | Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları:
 37.1.1. | Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələri
 38. | Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti
 38.1. | Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin:
-38.1.1. | Bakı Şəhər Regional Miqrasiya Baş İdarəsi[^86]
+38.1.1. | Bakı Şəhər Regional Miqrasiya Baş İdarəsi[^87]
 38.1.1-1. | Naxçıvan regional miqrasiya baş idarəsi
-38.1.1-2. | Regional miqrasiya idarələri[^87]
+38.1.1-2. | Regional miqrasiya idarələri[^88]
 38.1.2. | Qanunsuz miqrantların saxlanılması mərkəzləri
 39. | Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası
-40. | Azərbaycan Respublikasının Nazirlər Kabineti yanında Dövlət Dəniz Administrasiyası [^88]
+40. | Azərbaycan Respublikasının Nazirlər Kabineti yanında Dövlət Dəniz Administrasiyası [^89]
 41. | Azərbaycan Respublikasının Nazirlər Kabineti yanında “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi
-41-1.[^89] | Azərbaycan Respublikasının Nazirlər Kabineti yanında Bakı Nəqliyyat Agentliyi
-41-2.[^90] | Azərbaycan Respublikasının Nazirlər Kabineti yanında İcbari Tibbi Sığorta üzrə Dövlət Agentliyi
+41-1.[^90] | Azərbaycan Respublikasının Nazirlər Kabineti yanında Bakı Nəqliyyat Agentliyi
+41-2.[^91] | Azərbaycan Respublikasının Nazirlər Kabineti yanında İcbari Tibbi Sığorta üzrə Dövlət Agentliyi
 41-2.1. | Azərbaycan Respublikasının Nazirlər Kabineti yanında İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin:
 41-2.1.1. | aparatı
 41-2.1.2. | regional bölmələri
-42. | Azərbaycan Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidməti Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin tabeliyində olan Naxçıvan Muxtar Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidməti[^91]
-42.1. | Azərbaycan Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin şəhər (rayon) şöbələri (idarələri)[^92]
-43. | Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi[^93]
+42. | Azərbaycan Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidməti Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin tabeliyində olan Naxçıvan Muxtar Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidməti[^92]
+42.1. | Azərbaycan Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin şəhər (rayon) şöbələri (idarələri)[^93]
+43. | Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi[^94]
 43.1. | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin:
 43.1.1. | regional bölmələri
-44. | Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti[^94]
+44. | Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti[^95]
 45. | Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti
 46. | Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi
-II-I. | Qanuna əsasən inzibati akt qəbul etmək səlahiyyəti olan digər dövlət orqanları[^95]
+II-I. | Qanuna əsasən inzibati akt qəbul etmək səlahiyyəti olan digər dövlət orqanları[^96]
 III. | Azərbaycan Respublikasının yerli icra hakimiyyəti orqanları
 1. | Azərbaycan Respublikası rayon və şəhər icra hakimiyyəti orqanları
-1-1.[^96] | Yerli icra hakimiyyəti başçılarının yanında olan dövlət büdcəsindən maliyyələşən orqanlar:[^97]
+1-1.[^97] | Yerli icra hakimiyyəti başçılarının yanında olan dövlət büdcəsindən maliyyələşən orqanlar:[^98]
 1-1.1. | Sumqayıt Avtomobil Nəqliyyatı ilə Sərnişindaşıma İdarəsi
 1-1.2. | Gəncə Avtomobil Nəqliyyatı ilə Sərnişindaşıma İdarəsi
 2. | Azərbaycan Respublikası rayon və şəhər icra hakimiyyəti orqanlarının rayon tabeliyində olan şəhərlərdə, qəsəbələrdə və kəndlərdə nümayəndəlikləri
-3. | Azərbaycan Respublikası Bakı Şəhər İcra Hakimiyyəti başçısının yanında olan dövlət büdcəsindən maliyyələşən orqanlar:[^98]
+3. | Azərbaycan Respublikası Bakı Şəhər İcra Hakimiyyəti başçısının yanında olan dövlət büdcəsindən maliyyələşən orqanlar:[^99]
 3.1. | Bakı şəhər İqtisadiyyat Komitəsi
-3.2. | Memarlıq və Şəhərsalma Baş İdarəsi[^99]
+3.2. | Memarlıq və Şəhərsalma Baş İdarəsi[^100]
 3.3. | Xarici Əlaqələr və İnvestisiya Proqramları Departamenti
 3.4. | Kino Xidməti İdarəsi
 3.5. | Mənzil-Kooperativ Təsərrüfatı İdarəsi
-3.6. | Bakı Şəhər Ticarət və Xidmət Departamenti [^100]
-3.7. | Bakı Şəhər Ekspertiza Mərkəzi[^101]
+3.6. | Bakı Şəhər Ticarət və Xidmət Departamenti [^101]
+3.7. | Bakı Şəhər Ekspertiza Mərkəzi[^102]
 IV. | Azərbaycan Respublikasının bələdiyyələri
-V. | Qanuna əsasən inzibati akt qəbul etmək səlahiyyəti verilmiş hər hansı fiziki və ya hüquqi şəxslər.[^102]
+V. | Qanuna əsasən inzibati akt qəbul etmək səlahiyyəti verilmiş hər hansı fiziki və ya hüquqi şəxslər.[^103]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 923)
 2. 08 oktyabr 2007-ci il tarixli 161 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 10, maddə 1021)
@@ -478,13 +480,16 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     17.1.7. | Rayon regional ekologiya və təbii sərvətlər departamenti
     17.1.8. | Ərazi ekologiya və təbii sərvətlər şöbələri
 [^50]: 3 may 2019-cu il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda 17.2-ci bənd əlavə edilmişdir.
-[^51]: 11 may 2017-ci il tarixli 201 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II hissəsinin 19.1.3-cü yarımbəndi ləğv edilmişdir və 19.1.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+[^51]: 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın “II. Azərbaycan Respublikasının mərkəzi icra hakimiyyəti orqanları:” bölməsinin 18.1-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    18.1. | Azərbaycan Respublikası Gənclər və İdman Nazirliyinin rayon (şəhər) gənclər və idman baş idarələri (idarələri)
+[^52]: 11 may 2017-ci il tarixli 201 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II hissəsinin 19.1.3-cü yarımbəndi ləğv edilmişdir və 19.1.4-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     19.1.4. Dövlət Sularda Xilasetmə Xidməti
-[^52]: 30 aprel 2009-cu il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda 19.1.8-ci bənd əlavə edilsin və 19.1.8-ci bənd müvafiq olaraq 19.1.9-cu bənd hesab edilmişdir.
-[^53]: 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"na 19.1.9-cu bənd əlavə edilmişdir və 19.1.9-cu bənd 19.1.10-cu bənd hesab edilmişdir.
-[^54]: 10 may 2012-ci il tarixli 101 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 19.1.9-1-ci yarımbənd əlavə edilmişdir.
-[^55]: 28 dekabr 2012-ci il tarixli 325 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 21-ci hissəsi yeni redaksiyada verilmişdir.
+[^53]: 30 aprel 2009-cu il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda 19.1.8-ci bənd əlavə edilsin və 19.1.8-ci bənd müvafiq olaraq 19.1.9-cu bənd hesab edilmişdir.
+[^54]: 7 avqust 2009-cu il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"na 19.1.9-cu bənd əlavə edilmişdir və 19.1.9-cu bənd 19.1.10-cu bənd hesab edilmişdir.
+[^55]: 10 may 2012-ci il tarixli 101 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 19.1.9-1-ci yarımbənd əlavə edilmişdir.
+[^56]: 28 dekabr 2012-ci il tarixli 325 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 21-ci hissəsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     21. | Azərbaycan Respublikasının Dövlət Gömrük Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi
     21.1. | Azərbaycan Respublikası Dövlət Gömrük Komitəsinin:
@@ -512,8 +517,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     21.1.2.4. | Aksiz Gömrük İdarəsi;
     21.1.2.5. | Avtonəqliyyat Gömrük İdarəsi;
     21.1.3. | gömrük postları.
-[^56]: 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin birinci abzasından “Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi” sözləri çıxarılmışdır.
-[^57]: 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 21.1.1.1-1-ci yarımbənd əlavə edilmişdir.
+[^57]: 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin birinci abzasından “Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsi” sözləri çıxarılmışdır.
+[^58]: 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 21.1.1.1-1-ci yarımbənd əlavə edilmişdir.
     4 oktyabr 2023-cü il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 21.1.1-ci yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     21.1.1. | ərazi gömrük idarələri:
@@ -524,65 +529,65 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     21.1.1.4. | Cənub Ərazi Baş Gömrük İdarəsi
     21.1.1.5. | Şimal Ərazi Baş Gömrük İdarəsi
     21.1.1.6. | digər ərazi gömrük idarələri
-[^58]: 4 oktyabr 2023-cü il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 21.1.2.2-ci yarımbənddə “Enerji Resursları və Dəniz Nəqliyyatında Baş Gömrük İdarəsi” sözləri “Dəniz Nəqliyyatı və Enerji Resursları Baş Gömrük İdarəsi” sözləri ilə əvəz edilmişdir.
-[^59]: 4 oktyabr 2023-cü il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin yeni məzmunda 21.1.2.4-cü yarımbənd əlavə edilmişdir.
-[^60]: 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 21.2-ci bəndi ləğv edilmişdir.
-[^61]: 18 dekabr 2019-cu il tarixli 484 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın II bölməsinə yeni məzmunda 22.1-ci bənd əlavə edilmişdir.
-[^62]: 19 noyabr 2021-ci il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 22.2-ci bənd əlavə edilmişdir.
-[^63]: 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 23-cü bəndə ikinci abzas əlavə edilmişdir.
+[^59]: 4 oktyabr 2023-cü il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 21.1.2.2-ci yarımbənddə “Enerji Resursları və Dəniz Nəqliyyatında Baş Gömrük İdarəsi” sözləri “Dəniz Nəqliyyatı və Enerji Resursları Baş Gömrük İdarəsi” sözləri ilə əvəz edilmişdir.
+[^60]: 4 oktyabr 2023-cü il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin yeni məzmunda 21.1.2.4-cü yarımbənd əlavə edilmişdir.
+[^61]: 14 aprel 2023-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 21.2-ci bəndi ləğv edilmişdir.
+[^62]: 18 dekabr 2019-cu il tarixli 484 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın II bölməsinə yeni məzmunda 22.1-ci bənd əlavə edilmişdir.
+[^63]: 19 noyabr 2021-ci il tarixli 357 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 22.2-ci bənd əlavə edilmişdir.
+[^64]: 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 23-cü bəndə ikinci abzas əlavə edilmişdir.
     20 dekabr 2023-cü il tarixli 462 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 23-cü hissəsinin ikinci abzasında “İdarəsi” sözü “Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
-[^64]: 5 dekabr 2007-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 26-cı bəndinə ikinci abzas əlavə edilmişdir.
-[^65]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 27-ci hissə yeni redaksiyada verilmişdir.
+[^65]: 5 dekabr 2007-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 26-cı bəndinə ikinci abzas əlavə edilmişdir.
+[^66]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 27-ci hissə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     27. | Azərbaycan Respublikasının Dövlət Torpaq və Xəritəçəkmə Komitəsi Naxçıvan Muxtar Respublikasının Dövlət Torpaq və Xəritəçəkmə Komitəsi
-[^66]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 27.1-ci bənd ləğv edilmişdir.
-[^67]: 23 avqust 2016-cı il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 28-ci hissəsi ləğv edilmişdir.
-[^68]: 6 yanvar 2009-cu il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş "İnzibati orqanların Təsnifatı"nın "İnzibati orqanların adı" sütununun 28-ci bəndindən (hər iki halda) "Prezidenti yanında" sözləri çıxarılmışdır.
-[^69]: 26 dekabr 2016-cı il tarixli 525 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 29-cu hissəsi ləğv edilmişdir.
-[^70]: 16 noyabr 2012-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə 29-1-ci hissə və 29-1.1-ci bənd əlavə edilmişdir.
-[^71]: 16 fevral 2009-cu il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 30-cu bəndində “Xarici Ölkələrdə Yaşayan Azərbaycanlılarla İş üzrə Dövlət Komitəsi” sözləri “Diasporla İş üzrə Dövlət Komitəsi” sözləri ilə əvəz edilmişdir.
-[^72]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31-ci və 31.1-ci bəndlərdə ismin müvafiq hallarında "Azərbaycan Respublikasının Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri ismin müvafiq hallarında "Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi" sözləri ilə əvəz edilmişdir.
-[^73]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31.1.1-ci yarımbənddə "Respublika Auksion Mərkəzi" sözləri "Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Hərracların Təşkili üzrə Auksion Mərkəzi" sözləri ilə əvəz edilmişdir.
-[^74]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31.1.2-ci yarımbənd yeni redaksiyada verilmişdir.
+[^67]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 27.1-ci bənd ləğv edilmişdir.
+[^68]: 23 avqust 2016-cı il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 28-ci hissəsi ləğv edilmişdir.
+[^69]: 6 yanvar 2009-cu il tarixli 1 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş "İnzibati orqanların Təsnifatı"nın "İnzibati orqanların adı" sütununun 28-ci bəndindən (hər iki halda) "Prezidenti yanında" sözləri çıxarılmışdır.
+[^70]: 26 dekabr 2016-cı il tarixli 525 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 29-cu hissəsi ləğv edilmişdir.
+[^71]: 16 noyabr 2012-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə 29-1-ci hissə və 29-1.1-ci bənd əlavə edilmişdir.
+[^72]: 16 fevral 2009-cu il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 30-cu bəndində “Xarici Ölkələrdə Yaşayan Azərbaycanlılarla İş üzrə Dövlət Komitəsi” sözləri “Diasporla İş üzrə Dövlət Komitəsi” sözləri ilə əvəz edilmişdir.
+[^73]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31-ci və 31.1-ci bəndlərdə ismin müvafiq hallarında "Azərbaycan Respublikasının Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri ismin müvafiq hallarında "Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi" sözləri ilə əvəz edilmişdir.
+[^74]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31.1.1-ci yarımbənddə "Respublika Auksion Mərkəzi" sözləri "Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinin yanında Hərracların Təşkili üzrə Auksion Mərkəzi" sözləri ilə əvəz edilmişdir.
+[^75]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31.1.2-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     rayon, şəhər şöbələri
-[^75]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda 31.1.2-1-ci və 31.1.2-2-ci yarımbəndlər əlavə edilmişdir.
-[^76]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31.1.3-cü və 31.1.4-cü bəndlər əlavə edilmişdir.
-[^77]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 31.1.4-cü yarımbəndə “ərazi idarələri” sözlərindən sonra “(ixtisaslaşdırılmış hüquqi şəxslər)” sözləri əlavə edilmişdir.
-[^78]: 20 fevral 2017-ci il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın II bölməsində 32-ci, 32-1-ci, 41-ci, 41-1-ci və 41-2-ci hissələr ləğv edilmişdir.
-[^79]: 16 avqust 2013-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə 32-1-ci hissə əlavə edilmişdir.
-[^80]: 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 33-cü bənddən "Milli Arxiv İdarəsinin tabeliyində olan" sözləri çıxarılmışdır.
-[^81]: 29 aprel 2016-cı il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 34-cü hissəsi ləğv edilmişdir.
-[^82]: 24 avqust 2009-cu il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 34.1-ci bəndi çıxarılmışdır.
-[^83]: 21 yanvar 2009-cu il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 35-ci bəndində (hər iki halda) "Agentliyi" sözü "Komitəsi" sözü ilə, 35.1-ci bəndində isə "Agentliyinin" sözü "Komitəsinin" sözü ilə əvəz edilmişdir.
-[^84]: 3 avqust 2012-ci il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 35.1-35.3-cü bəndləri yeni redaksiyada verilmişdir.
+[^76]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda 31.1.2-1-ci və 31.1.2-2-ci yarımbəndlər əlavə edilmişdir.
+[^77]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 31.1.3-cü və 31.1.4-cü bəndlər əlavə edilmişdir.
+[^78]: 4 noyabr 2015-ci il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 31.1.4-cü yarımbəndə “ərazi idarələri” sözlərindən sonra “(ixtisaslaşdırılmış hüquqi şəxslər)” sözləri əlavə edilmişdir.
+[^79]: 20 fevral 2017-ci il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın II bölməsində 32-ci, 32-1-ci, 41-ci, 41-1-ci və 41-2-ci hissələr ləğv edilmişdir.
+[^80]: 16 avqust 2013-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə 32-1-ci hissə əlavə edilmişdir.
+[^81]: 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 33-cü bənddən "Milli Arxiv İdarəsinin tabeliyində olan" sözləri çıxarılmışdır.
+[^82]: 29 aprel 2016-cı il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 34-cü hissəsi ləğv edilmişdir.
+[^83]: 24 avqust 2009-cu il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 34.1-ci bəndi çıxarılmışdır.
+[^84]: 21 yanvar 2009-cu il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 35-ci bəndində (hər iki halda) "Agentliyi" sözü "Komitəsi" sözü ilə, 35.1-ci bəndində isə "Agentliyinin" sözü "Komitəsinin" sözü ilə əvəz edilmişdir.
+[^85]: 3 avqust 2012-ci il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 35.1-35.3-cü bəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     35.1. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi yanında Milli Metrologiya Mərkəzi
     35.2. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin ərazi dövlət nəzarəti idarələri
     35.3. Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin ərazi sınaq və sertifikatlaşdırma idarələri
     18 oktyabr 2017-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 35.1-ci, 35.2-ci və 35.3-cü bəndləri ləğv edilmişdir.
-[^85]: 1 iyul 2016-cı il tarixli 262 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 36-cı hissəsi ləğv edilmişdir.
-[^86]: 25 iyun 2022-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 38.1.1-ci yarımbəndində “Regional idarələri” sözləri “Bakı Şəhər Regional Miqrasiya Baş İdarəsi” sözləri ilə əvəz edilmişdir və yeni məzmunda 38.1.1-1-ci yarımbənd əlavə edilmişdir.
-[^87]: 6 oktyabr 2023-cü il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 38.1.1-1-ci yarımbəndində “Regional idarələri” sözləri “Naxçıvan regional miqrasiya baş idarəsi” sözləri ilə əvəz edilmişdir və yeni məzmunda 38.1.1-2-ci yarımbənd əlavə edilmişdir.
-[^88]: 08 oktyabr 2007-ci il tarixli 161 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 40-cı bəndindən "Nazirlər Kabineti yanında" sözləri çıxarılmışdır.
-[^89]: 4 mart 2016-cı il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 41-1-ci hissə əlavə edilmişdir.
-[^90]: 11 avqust 2016-cı il tarixli 301 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 41-2-ci hissə əlavə edilmişdir.
-[^91]: 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 42-ci bənddən "Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin tabeliyində olan" sözləri çıxarılmışdır.
+[^86]: 1 iyul 2016-cı il tarixli 262 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinin 36-cı hissəsi ləğv edilmişdir.
+[^87]: 25 iyun 2022-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 38.1.1-ci yarımbəndində “Regional idarələri” sözləri “Bakı Şəhər Regional Miqrasiya Baş İdarəsi” sözləri ilə əvəz edilmişdir və yeni məzmunda 38.1.1-1-ci yarımbənd əlavə edilmişdir.
+[^88]: 6 oktyabr 2023-cü il tarixli 359 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın 38.1.1-1-ci yarımbəndində “Regional idarələri” sözləri “Naxçıvan regional miqrasiya baş idarəsi” sözləri ilə əvəz edilmişdir və yeni məzmunda 38.1.1-2-ci yarımbənd əlavə edilmişdir.
+[^89]: 08 oktyabr 2007-ci il tarixli 161 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 40-cı bəndindən "Nazirlər Kabineti yanında" sözləri çıxarılmışdır.
+[^90]: 4 mart 2016-cı il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 41-1-ci hissə əlavə edilmişdir.
+[^91]: 11 avqust 2016-cı il tarixli 301 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 41-2-ci hissə əlavə edilmişdir.
+[^92]: 26 sentyabr 2007-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 42-ci bənddən "Daşınmaz Əmlakın Dövlət Reyestri Xidmətinin tabeliyində olan" sözləri çıxarılmışdır.
     30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 42-ci bəndindən "Azərbaycan Respublikasının Daşınmaz Əmlakın Dövlət Reyestri Xidməti" sözləri çıxarılmışdır.
-[^92]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 42.1-ci bəndi çıxarılmışdır.
-[^93]: 5 fevral 2018-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 43-cü hissə əlavə edilmişdir.
-[^94]: 25 avqust 2022-ci il tarixli 337 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 44-cü, 45-ci və 46-cı hissələr əlavə edilmişdir.
-[^95]: 4 iyul 2022-ci il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda II-I bölmə əlavə edilmişdir.
-[^96]: 8 fevral 2017-ci il tarixli 42 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsinə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
+[^93]: 30 sentyabr 2009-cu il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın 42.1-ci bəndi çıxarılmışdır.
+[^94]: 5 fevral 2018-ci il tarixli 31 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 43-cü hissə əlavə edilmişdir.
+[^95]: 25 avqust 2022-ci il tarixli 337 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın II bölməsinə yeni məzmunda 44-cü, 45-ci və 46-cı hissələr əlavə edilmişdir.
+[^96]: 4 iyul 2022-ci il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”na yeni məzmunda II-I bölmə əlavə edilmişdir.
+[^97]: 8 fevral 2017-ci il tarixli 42 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsinə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
     4 aprel 2022-ci il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın “İnzibati orqanların Təsnifatı”nın III bölməsinin 1-1-ci hissəsi ləğv edilmişdir.
-[^97]: 14 mart 2019-cu il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsində 1-1-ci hissəyə “yanında olan” sözlərindən sonra “dövlət büdcəsindən maliyyələşən orqanlar” sözləri əlavə edilmişdi.
+[^98]: 14 mart 2019-cu il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsində 1-1-ci hissəyə “yanında olan” sözlərindən sonra “dövlət büdcəsindən maliyyələşən orqanlar” sözləri əlavə edilmişdi.
     19 may 2020-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsinin 1-1-ci və 3-cü hissələrindən “dövlət büdcəsindən maliyyələşən” sözləri çıxarılmışdır.
-[^98]: 22 oktyabr 2012-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsinin 3-cü hissəsində “Bakı Şəhər İcra Hakimiyyətinin” sözləri “Bakı Şəhər İcra Hakimiyyəti başçısının Aparatının birbaşa tabeliyində olan” sözləri ilə əvəz edilmişdir.
+[^99]: 22 oktyabr 2012-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsinin 3-cü hissəsində “Bakı Şəhər İcra Hakimiyyətinin” sözləri “Bakı Şəhər İcra Hakimiyyəti başçısının Aparatının birbaşa tabeliyində olan” sözləri ilə əvəz edilmişdir.
     14 mart 2019-cu il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsində 3-cü hissədə “Aparatının birbaşa tabeliyində olan” sözləri “yanında olan dövlət büdcəsindən maliyyələşən orqanlar” sözləri ilə əvəz edilmişdir.
-[^99]: 18 dekabr 2019-cu il tarixli 484 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın III bölməsinin 3.2-ci bəndi ləğv edilmişdir.
-[^100]: 1 fevral 2010-cu il tarixli 24 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı"nın III bölməsinə yeni məzmunda 3.6-cı və 3.7-ci bəndlər əlavə edilmişdir.
-[^101]: 14 mart 2019-cu il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsində 3.1-ci, 3.3-cü, 3.4-cü və 3.7-ci bəndlər ləğv edilmişdir.
-[^102]: 20 fevral 2017-ci il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın V bölməyə “uyğun olaraq,” sözlərindən sonra “Azərbaycan Respublikasının Prezidenti tərəfindən yaradılan publik hüquqi şəxslər və” sözləri əlavə edilmişdir.
+[^100]: 18 dekabr 2019-cu il tarixli 484 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın III bölməsinin 3.2-ci bəndi ləğv edilmişdir.
+[^101]: 1 fevral 2010-cu il tarixli 24 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı"nın III bölməsinə yeni məzmunda 3.6-cı və 3.7-ci bəndlər əlavə edilmişdir.
+[^102]: 14 mart 2019-cu il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın III bölməsində 3.1-ci, 3.3-cü, 3.4-cü və 3.7-ci bəndlər ləğv edilmişdir.
+[^103]: 20 fevral 2017-ci il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İnzibati orqanların Təsnifatı"nın V bölməyə “uyğun olaraq,” sözlərindən sonra “Azərbaycan Respublikasının Prezidenti tərəfindən yaradılan publik hüquqi şəxslər və” sözləri əlavə edilmişdir.
     18 oktyabr 2017-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnzibati orqanların Təsnifatı”nın V bölmə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     V. | QANUNVERİCİLİYƏ UYĞUN OLARAQ, AZƏRBAYCAN RESPUBLİKASININ PREZİDENTİ TƏRƏFİNDƏN YARADILAN PUBLİK HÜQUQİ ŞƏXSLƏR VƏ İNZİBATI AKT QƏBUL ETMƏK SƏLAHİYYƏTİ VERİLMİŞ DİGƏR İNZİBATI ORQANLAR
