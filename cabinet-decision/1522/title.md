@@ -151,6 +151,8 @@ IV təhlükəlilik kateqoriyasına bəzi yüngül və qida sənayesi və nəqliy
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 iyul 2014-cü il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 22 iyul 2014-cü il, № 155; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 07, maddə 926)
 2. 28 sentyabr 2017-ci il tarixli 388 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 sentyabr 2017-ci il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 9, maddə 1743)
+3. 28 dekabr 2022-ci il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 29 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1558)
+4. 12 yanvar 2024-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 dekabr 2022-ci il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Atmosfer havasının mühafizəsi sahəsində dövlət nəzarətinin həyata keçirilməsi Qaydası”nda 1-ci hissəyə “dövlət nəzarətini” sözlərindən sonra “(sahibkarlara münasibətdə “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
