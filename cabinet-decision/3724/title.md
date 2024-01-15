@@ -20,5 +20,10 @@ Sİyahısı
 8. Şəxsi gigiyena əşyaları (diş fırçaları, daraqlar, biqudilər və s.).
 9. Uşaq oyuncaqları.
 10. İstehsal qüsurları istisna olmaqla istifadədə olmuş, üzərində yarlıklar olmayan kişi, qadın və uşaq corabları, alt paltarları.
-11. Ərzaq üçün plastmasdan hazırlanmış məmulatlar.
-12. Dəyəri ödənilmiş və mağazadan çıxarılmış (yararlılıq müddəti ərzində) ərzaq malları.
+11. Qida üçün plastmasdan hazırlanmış məmulatlar.[^1]
+12. Dəyəri ödənilmiş və mağazadan çıxarılmış (yararlılıq müddəti ərzində) qida məhsulları.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 79)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası ərazisində pərakəndə ticarət obyektlərində dəyişdirilməli olmayan malların siyahısı”nın 11-ci hissəsində “Ərzaq” sözü “Qida” sözü ilə, 12-ci hissəsində “ərzaq malları” sözləri “qida məhsulları” sözləri ilə əvəz edilmişdir.

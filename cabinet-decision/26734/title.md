@@ -51,7 +51,7 @@ Bütün bunlar müvafiq səlahiyyətli təşkilatlar tərəfindən yerinə yetir
 4. Fövqəladə hallarda əhalinin mühafizəsini təmin edən mülki müdafiə tədbirləri
 4.1. Sülh və müharibə dövrlərindəki fövqəladə hallarında əhalinin mühafizəsini təmin etmək üçün görülən mülki müdafiə tədbirləri kompleksinə aşağıdakılar daxildir:
 fövqəladə hallar barədə əhalinin xəbərdar edilməsi və yaranmış vəziyyət barədə ona müntəzəm məlumat verilməsi;
-ətraf mühitin, ərzaq məhsullarının, suyun radioaktiv kimyəvi və bakterioloji (bioloji) zəhərlənməsinə nəzarət edilməsi;
+ətraf mühitin, qida məhsullarının, suyun radioaktiv kimyəvi və bakterioloji (bioloji) zəhərlənməsinə nəzarət edilməsi;[^6]
 əhalinin təhlükəsiz rayonlara və ya sahələrə köçürülməsi (çıxarılması);
 müvafiq tibbi mühafizə tədbirlərinin görülməsi;
 əhalinin radiasiyadan və kimyəvi zəhərlənmədən mühafizəsi;
@@ -65,7 +65,7 @@ ehtimal olunan fəlakətli daşqın zonalarında, radiasiya və kimyəvi zəhər
 ümumdövlət və sahə rabitə sistemlərindən, radio, televiziya verilişləri və yerli radio şəbəkəsindən, digər texniki informasiya vasitələrindən mərkəzləşdirilmiş surətdə xəbərdarlıq üçün istifadə etməklə.
 4.3. Ətraf mühitə, ərzaq məhsullarına, suya müşahidə və nəzarət aşağıdakı yollarla edilir:
 sanitariya-epidemioloji stansiyaları, baytarlıq, aqrokimyəvi və obyekt laboratoriyalarını, Dövlət Hidrometeorologiya Komitəsi müəssisələrini, radiasiya və kimya müşahidəsi postlarını cəlb etməklə əvvəlcədən ümumdövlət və sahə müşahidə və laboratoriya nəzarəti şəbəkəsi yaratmaq və daim hazır vəziyyətdə saxlamaqla;
-ətraf mühitin vəziyyəti barədə, eləcə də yeyinti məhsullarının və ərzaq xammalının, əlafın, suyun radioaktiv, kimyəvi və bakterioloji (bioloji) maddələrlə çirklənməsi haqqında məlumatları toplamaq, təhlil etmək və yaymaqla.
+ətraf mühitin vəziyyəti barədə, eləcə də qida məhsullarının, əlafın, suyun radioaktiv, kimyəvi və bakterioloji (bioloji) maddələrlə çirklənməsi haqqında məlumatları toplamaq, təhlil etmək və yaymaqla.[^7]
 4.4. Mülki müdafiənin mühafizə qurğuları (sığınacaqlar, radiasiya daldalanacaqları, sadə daldalanacaqlar - zirzəmilər və başqa yeraltı tikililəri) respublikanın bütün əhalisinin qorunmasını təmin etməlidir.
 Mühafizə qurğuları fondu aşağıdakı qayda üzrə yaradılır:
 şəhərlərdə və yaşayış məntəqələrində olan yeraltı qurğulardan kompleks halında istifadə etmək hesabına; burada sosial-məişət, istehsal və təsərrüfat təyinatlı otaqlar, binalar, yerləşdirmək, sülh və müharibə dövrlərindəki fövqəladə hallarda onların bir qisminin əhalinin mühafizəsi üçün uyğunlaşdırılması və istifadə edilməsini nəzərdə tutmaqla;
@@ -79,7 +79,7 @@ bütün mülki müdafiə mühafizə qurğularını əhalinin dərhal daldalanmas
 Mülkiyyət formasından asılı olmayaraq, bütün mövcud mülki müdafiə mühafizə qurğuları fondundan (sığınacaqlar və daldalanacaqlar) mülki müdafiə orqanlarının müəyyən etdiyi qaydalar üzrə təsərrüfat, məişət və mədəni məqsədlər üçün istifadə edilir, onların yenidən quraşdırılmasına icazə verilmir.
 4.5. Təhlükəli rayonlardan və zonalardan (karantin zonasından başqa) əhali onun həyatı və sağlamlığı üçün qorxu yaranan hallarda köçürülür (çıxarılır).
 Təhlükəli rayonlardan bütün əhali və ya əhalinin ayrı-ayrı qrupları (yaşına, məşğuliyyətinə görə) köçürülür.
-Müharibə dövrü üçün səfərbərlik vərəqəsi olan şəxslər köçürülmür, onlar Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin sərəncamına gedirlər. [^6]
+Müharibə dövrü üçün səfərbərlik vərəqəsi olan şəxslər köçürülmür, onlar Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin sərəncamına gedirlər. [^8]
 Əhali hər növ nəqliyyat vasitələrindən istifadə edilməklə qısa müddətdə kütləvi şəkildə, ya da yaranmış vəziyyətdən asılı olaraq mərhələ-mərhələ, həm bütün nəqliyyat vasitələrindən istifadə edilməklə, həm də piyada surətdə köçürülə bilər.
 Köçürmənin səmərəliliyi üçün:
 köçürülmə planlarını əvvəlcədən tərtib etmək;
@@ -91,7 +91,7 @@ köçürmə dövrü üçün lazımi idarəetmə strukturları və köçürmə or
 Köçürmə tədbirlərinin təşkili və yerinə yetirilməsi qaydaları fövqəladə hallarda əhalini mühafizə haqqında Azərbaycan Respublikası Nazirlər Kabinetinin sərəncamı ilə müəyyən edilir.
 4.6. Əhalinin mühafizəsi üzrə təbii tədbirlər - adamların zədələnməsinin qarşısını almaq, yaxud zədələnməni zəiflətmək, zərərçəkənlərə vaxtında yardım göstərmək və onları müalicə etmək, fövqəladə hallar yaranmış rayonlarda epidemioloji təhlükəsizliyi təmin etmək işlərindən ibarətdir.
 Bunun üçün:
-sahə tabeliyindən asılı olmayaraq bütün mövcud tibb müəssisələrinin qüvvələrinin və vasitələrinin fəaliyyətini planlaşdırmaq və onlardan istifadə etmək;[^7]
+sahə tabeliyindən asılı olmayaraq bütün mövcud tibb müəssisələrinin qüvvələrinin və vasitələrinin fəaliyyətini planlaşdırmaq və onlardan istifadə etmək;[^9]
 fövqəladə vəziyyət yaranarkən kifayət qədər tibb müəssisələri açmaq;
 tibbi profilaktika vasitələrindən vaxtında istifadə etmək;
 ərzaq mallarına və suya nəzarət etmək;
@@ -132,12 +132,12 @@ sahə tabeliyindən asılı olmayaraq digər qüvvələri, müəssisələri, hab
 əvvəlcədən əldə edilmiş razılaşmalar əsasında xarici ölkə mütəxəssislərini və xilasedicilərini işə cəlb etmək;
 əvvəlcədən idarəetmə orqanlarını işə hazırlamaq, xüsusi fəaliyyət planlarını tərtib etmək;
 xilasetmə işləri və digər təxirəsalınmaz işlər aparmaq üçün xüsusi texniki avadanlıq hazırlamaq və istehsal etmək;
-zərərçəkənlərin ərzaqla, digər gündəlik tələbat əşyaları ilə təchizatını, həyati təminatını təşkil etmək;
+zərərçəkənlərin qida və digər gündəlik tələbat əşyaları ilə təchizatını, həyati təminatını təşkil etmək;[^10]
 xilasetmə işlərində iştirak edən adamların təhlükəsizliyi üzrə tədbirlərə ciddi riayət etmək, fəlakət zonasında əhalinin davranış rejimini müəyyənləşdirmək;
 fövqəladə halların xarakterini və miqyasını nəzərə almaqla xilasediçi qüvvə və vasitələri tədricən artırmaq;
 xilasetmə işlərində iştirak edən qüvvələrin mühəndis, kimyəvi, tibbi, nəqliyyatla təminatını, maddi və texniki təminatını müntəzəm təşkil etmək.
 4.10. Mühafizə üsulları və vasitələrindən istifadə etmək, yaralılara ilk yardım göstərmək, xilasetmə və digər təxirəsalınmaz işlərdə fəal iştirak etmək bacarığı əhaliyə müəssisələrdə, idarə və təşkilatlarda, habelə yaşayış yerlərində yarana biləcək real təhlükənin xarakterinə uyğun olaraq öyrədilir. Bu zaman əhalinin lazımi məsləhət və tövsiyələr alması üçün hər cür şərait yaradılır.
-Yerlərdə ehtimal olunan fövqəladə hallar zamanı fəaliyyət və davranış qaydaları qabaqcadan media ilə, yaxud xüsusi yaddaş kitabçaları paylamaqla bütün əhalinin nəzər-diqqətinə çatdırılır.[^8]
+Yerlərdə ehtimal olunan fövqəladə hallar zamanı fəaliyyət və davranış qaydaları qabaqcadan media ilə, yaxud xüsusi yaddaş kitabçaları paylamaqla bütün əhalinin nəzər-diqqətinə çatdırılır.[^11]
 5. Sülh dövründəki fövqəladə hallarda əhalinin mühafizəsini təşkil etməyin xüsusiyyətləri
 5.1. Sülh dövründə əhalinin mühafizəsinin əsasını fövqəladə halların qarşısını alan, yaxud azaldan təşkilati, mühəndis-texniki və digər tədbirlərin yerinə yetirilməsi; əhalinin vaxtında xəbərdar edilməsi və adamların təhlükəli zonadan çıxarılması; əldə olan mühafizə vasitələrindən istifadə olunması; fövqəladə hallar yaranan rayonlarda xilasetmə və digər təxirəsalınmaz işlər aparmaq üçün qüvvə və vasitələrin hazırlanması təşkil edir.
 Bu məqsədlə:
@@ -172,6 +172,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     Mühafizə Azərbaycan Respublikasının bütün ərazisində ərazi-istehsalat prinsipi üzrə təşkil edilir. Respublikanın bütün əhalisi mühafizə edilməlidir, mülki mühafizənin mühafizə tədbirləri respublikanın ərazisində digər ölkə vətəndaşlarını da əhatə edə bilər; bu tədbirlər fasiləsiz xarakter daşıyır, həm sülh, həm də müharibə dövrlərində yerinə yetirilir.
 [^5]: 22 iyun 1998-ci il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2-ci bəndin ikinci abzasının birinci cümləsində “respublikanın ərazisi zonalara ayrılır” sözləri “Azərbaycan Respublikasının ərazisi zonalara, şəhərləri qruplara, təsərrüfat obyektləri isə dərəcələrə bölünür” sözləri ilə əvəz edilmişdir.
-[^6]: 2 oktyabr 2013-cü il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.5-ci bəndinin üçüncü abzasında “hərbi komissarlığın” sözləri “Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
-[^7]: 21 sentyabr 2021-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.6-cı bəndinin üçüncü abzasında “səhiyyə orqanları” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
-[^8]: 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.2-ci bəndinin beşinci abzasında “verilişləri” sözü “proqramları” sözü ilə, 4.10-cu bəndinin ikinci abzasında “kütləvi informasiya vasitələrilə” sözləri “media ilə” sözləri ilə əvəz edilmişdir.
+[^6]: 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”ndə 4.1-ci bəndin üçüncü abzasında, 4.3-cü bəndin birinci abzasında “ərzaq” sözü “qida” sözü ilə, 4.6-cı bəndin altıncı abzasında “ərzaq mallarına” sözləri “qida məhsullarına” sözləri ilə əvəz edilmişdir.
+[^7]: 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”ndə 4.3-cü bəndin üçüncü abzasında “yeyinti məhsullarının və ərzaq xammalının” sözləri “qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^8]: 2 oktyabr 2013-cü il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.5-ci bəndinin üçüncü abzasında “hərbi komissarlığın” sözləri “Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^9]: 21 sentyabr 2021-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.6-cı bəndinin üçüncü abzasında “səhiyyə orqanları” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^10]: 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”ndə 4.9-cu bəndin on səkkizinci abzasında “ərzaqla,” sözü “qida və” sözləri ilə əvəz edilmişdir.
+[^11]: 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri”nin 4.2-ci bəndinin beşinci abzasında “verilişləri” sözü “proqramları” sözü ilə, 4.10-cu bəndinin ikinci abzasında “kütləvi informasiya vasitələrilə” sözləri “media ilə” sözləri ilə əvəz edilmişdir.
