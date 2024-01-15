@@ -68,7 +68,7 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 3.6. | spirtin və spirtli içkilərin xromatoqrafik ekspertizası | 80
 3.7. | yağların xromatoqrafik ekspertizası | 100
 3.8. | mikotoksinlərin ekspertizası | 110
-3.9. | yeyinti məhsullarında və suda pestisidlərin ekspertizası | 125
+3.9.[^8] | qida məhsullarında və suda pestisidlərin ekspertizası | 125
 3.10. | ekspress-rentgenspektral ekspertiza | 30
 3.11. | rentgenspektral ekspertiza | 70
 3.12. | rentgendifraktometrik analiz | 50
@@ -106,7 +106,7 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 5. Gömrük müşayiətinə görə gömrük yığımlarının məbləği
 5.1. Gömrük müşayiətinə görə aşağıdakı məbləğdə gömrük yığımları alınır:
 5.1.1. gömrük orqanlarının vəzifəli şəxsləri tərəfindən hər avtonəqliyyat vasitəsinin və ya vahid qatarın və ya dəniz, çay gəmisinin və ya hava gəmisinin fiziki olaraq gömrük müşayiətinin aparılmasına görə - 100 manat;
-5.1.2. stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə (hər 24 saat üçün) - 10 manat.[^8]
+5.1.2. stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə (hər 24 saat üçün) - 10 manat.[^9]
 5.2. Gömrük müşayiətinə görə gömrük yığımlarının hesablanması müşayiətin başlandığı gün qüvvədə olan gömrük yığımlarının məbləğləri əsasında həyata keçirilir.
 5.3. Bu Sənədin 5.1.1-ci yarımbəndi ilə müəyyən edilmiş gömrük müşayiətinə görə gömrük yığımları müşayiətə başlanılmazdan əvvəl ödənilir.
 5.4. Stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə gömrük yığımları hesablanarkən, 24 saatdan az olan müddət tam 24 saata bərabər tutulur.
@@ -148,4 +148,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.6.2-ci yarımbəndində “15” rəqəmi “25” rəqəmi ilə əvəz edilmişdir.
 [^6]: 4 fevral 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.4-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.7.5-ci və 2.7.6-cı yarımbəndlər əlavə edilmişdir.
 [^7]: 25 dekabr 2023-cü il tarixli 473 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.7.7-ci yarımbənd əlavə edilmişdir.
-[^8]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 5.1.2-ci yarımbəndində “5” rəqəmi “10” rəqəmi ilə əvəz edilmişdir.
+[^8]: 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.9-cu, 3.15-ci, 3.17-3.20-ci sütunlarda “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^9]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 5.1.2-ci yarımbəndində “5” rəqəmi “10” rəqəmi ilə əvəz edilmişdir.

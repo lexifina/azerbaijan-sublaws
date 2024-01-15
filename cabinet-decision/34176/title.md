@@ -22,7 +22,7 @@ SİYAHISI
 12. Taksi sifarişi operatoru fəaliyyətinə icazə.[^1]
 13. Avtomobil nəqliyyatı ilə müntəzəm şəhərdaxili (rayondaxili), şəhərlərarası (rayonlararası) və beynəlxalq marşrut üzrə sərnişin daşınması (sərnişin daşınmasının təşkili) haqqında müqavilə.
 14. Təsisçisi və ya redaksiyasının daimi yeri Azərbaycan Respublikasının hüdudlarından kənarda olan xarici dövri mətbu nəşrlərin Azərbaycan Respublikasında yayılmasına razılıq.
-15. Qida təhlükəsizliyi sertifikatı, qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınmasına dair reyestrdən çıxarış.[^2]
+15. Qida zənciri obyektinin (subyektinin) qeydiyyata alınmasına və ya təsdiq olunmasına, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalı və emalını həyata keçirən obyektlərin qeydiyyata alınmasına dair Qida Təhlükəsizliyi Reyestrindən çıxarış, idxal olunmuş qida və yem məhsullarına, habelə qida məhsulları ilə təmasda olan material və məmulatlara verilən idxal sağlamlıq aktı, ixrac olunan qida və yem məhsullarına verilən sağlamlıq sertifikatı.[^2]
 16. Dərman vasitəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsi.
 17. Dərman vasitələrinin Azərbaycan Respublikasının ərazisinə idxalına icazə.
 18. Səlahiyyətli iqtisadi operator statusunun verilməsi haqqında qərar.
@@ -59,6 +59,7 @@ SİYAHISI
 1. 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 noyabr 2018-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2439)
 2. 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 iyun 2021-ci il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 533)
 3. 25 dekabr 2023-cü il tarixli 472 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2023-cü il, “Xalq” qəzeti, 28 dekabr 2023-cü il, № 285)
+4. 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 9-cu hissəsində “dövlətlərin” sözü “dövlətlərdə qeydiyyatda olan” sözləri ilə əvəz edilmişdir.
@@ -71,3 +72,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 15-ci hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     15. Yeyinti məhsullarının gigiyenik sertifikatı.
+    12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 15-ci hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    15. Qida təhlükəsizliyi sertifikatı, qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınmasına dair reyestrdən çıxarış.
