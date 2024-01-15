@@ -63,7 +63,7 @@ Azərbaycan Respublikasında məktəbəqədər təhsilin dövlət standartı
 5. Məktəbəqədər təhsilin infrastrukturu, maddi-texniki və tədris bazası
 5.1. Məktəbəqədər təhsil üzrə dövlət təhsil proqramlarının (kurikulumların) yerinə yetirilməsini təmin etmək məqsədilə məktəbəqədər təhsil müəssisələrində əlverişli infrastruktur və zəruri maddi-texniki və tədris bazası yaradılır.
 5.2. Məktəbəqədər təhsilin infrastrukturuna təhlükəsiz təhsil şəraiti, pedaqoji kadrlarla təminat, Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş müvafiq normativlərə cavab verən binalar (yardımçı bina), həyətyanı sahə, sadə idman qurğuları, rabitə, su, istilik, elektrik sistemləri, bərpa olunan enerji mənbələri, internet xidməti, sağlamlıq imkanları məhdud olan uşaqlar üçün müvafiq şərait daxildir.[^1]
-5.3. Məktəbəqədər təhsil müəssisəsinin maddi-texniki bazasına qrup, yataq və oyun otaqları, uşaq mebelləri, musiqi və idman zalları, metodiki kabinet, tibb otağı, izolyator, yeməkxana, mətbəx, mətbəx avadanlıqları, ərzaq anbarı, yumşaq inventar anbarı, camaşırxana daxildir.
+5.3. Məktəbəqədər təhsil müəssisəsinin maddi-texniki bazasına qrup, yataq və oyun otaqları, uşaq mebelləri, musiqi və idman zalları, metodiki kabinet, tibb otağı, izolyator, yeməkxana, mətbəx, mətbəx avadanlıqları, qida anbarı, yumşaq inventar anbarı, camaşırxana daxildir.[^2]
 5.4. Məktəbəqədər təhsilin tədris bazasına proqram (kurikulum), məşğələ cədvəli, metodik ədəbiyyat, əyani vəsaitlər, masaüstü oyunlar, didaktik, nümayişetdirici və paylayıcı materiallar, ekoloji cəhətdən təhlükəsiz oyuncaqlar, texniki təlim vasitələri, uşaq bədii ədəbiyyatı daxildir.
 6. Məktəbəqədər təhsil pilləsində təhsilverənlərin peşəkarlıq keyfiyyətlərinə dair tələblər
 6.1. Məktəbəqədər təhsil müəssisələrində pedaqoji işə mövcud qanunvericiliklə müəyyən edilmiş ixtisas tələblərinə uyğun ali və ya orta-ixtisas təhsilli kadrlar qəbul edilirlər.
@@ -177,6 +177,8 @@ Azərbaycan Respublikasında məktəbəqədər təhsilin dövlət standartı
 9.1. Dövlət məktəbəqədər təhsil müəssisəsinin maliyyələşdirilməsi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş müvafiq normativlərə uyğun həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 noyabr 2021-ci il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1256)
+2. 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 80)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 noyabr 2021-ci il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında məktəbəqədər təhsilin dövlət standartı”nın 5.2-ci bəndində “alternativ” sözü “bərpa olunan” sözləri ilə əvəz edilmişdir.
+[^2]: 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında məktəbəqədər təhsilin dövlət standartı”nın 5.3-cü bəndində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
