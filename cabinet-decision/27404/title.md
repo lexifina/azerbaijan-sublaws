@@ -70,7 +70,7 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.8.2. traktor və kənd təsərrüfatı maşınlarının istehsalı üzrə;
 1.8.3. kommunal təsərrüfatı üçün maşınların, inşaat və yol maşınlarının istehsalı üzrə;
 1.8.4. avtomobil blokları və qovşaqlarının istehsalı üzrə.
-1.9. Yüngül, yeyinti sənayesi və məişət cihazları sənayesi üzrə maşınqayırma müəssisələri:
+1.9. Yüngül, qida sənayesi və məişət cihazları sənayesi üzrə maşınqayırma müəssisələri:[^1]
 1.9.1. toxuculuq sənayesi üçün avadanlıqların istehsalı üzrə;
 1.9.2. pambıqtəmizləmə sənayesi üçün avadanlıqların istehsalı üzrə;
 1.9.3. dəri sənayesi üçün avadanlıqların istehsalı üzrə;
@@ -78,7 +78,7 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.9.5. tikiş sənayesi üçün avadanlıqların istehsalı üzrə;
 1.9.6. xəz-dəri sənayesi üçün avadanlıqların istehsalı üzrə;
 1.9.7. trikotaj sənayesi üçün avadanlıqların istehsalı üzrə;
-1.9.8. ət, süd və yeyinti sənayesi üçün avadanlıqların istehsalı üzrə;
+1.9.8. ət, süd və qida sənayesi üçün avadanlıqların istehsalı üzrə;
 1.9.9. məişət cihazlarının təmiri üzrə.
 1.10. Elektrotexnika, cihazquraşdırma və radiotexnika sənayesi müəssisələri:
 1.10.1. güc transformatorları, kondensatorlar, düzləndiricilər, elektrik mühərrikləri, yüksəkgərginlikli və aşağıgərginlikli aparatura kabelləri, işıq-texnika aparaturaları kimi elektrotexnika avadanlıqlarının istehsalı üzrə;
@@ -146,7 +146,7 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.19.10. musiqi alətlərinin istehsalı üzrə;
 1.19.11. oyuncaqlar istehsalı üzrə;
 1.19.12. paltar və dəyişəklərin kimyəvi təmizlənməsi, boyanması və yuyulması üzrə müəssisələr.
-1.20. Yeyinti sənayesi müəssisələri:
+1.20. Qida sənayesi müəssisələri:
 1.20.1. şəkər zavodları;
 1.20.2. şərabçılıq zavodları;
 1.20.3. pivəçəkmə, maya, spirtsiz içkilər zavodları;
@@ -299,3 +299,8 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.43.11. hərbi şəhərciklər;
 1.43.12. istehsalat müəssisələri;
 1.43.13. ictimai bina və qurğular.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.9-cu bəndində və 1.9.8-ci yarımbəndində “yeyinti” sözü “qida” sözü ilə, 1.20-ci bəndində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.

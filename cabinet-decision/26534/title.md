@@ -22,7 +22,7 @@ QAYDALARI
 2.2.2. bu Qaydaların 1.3-cü və 1.4-cü bəndlərində göstərilənlər istisna olmaqla, malların hər hansı başqa dəyişikliyə məruz qalması nəzərdə tutulmadıqda;
 2.2.3. müvəqqəti ixrac gömrük proseduru altında yerləşdirilmiş mallar təkrar idxal edildiyi zaman, onların eyniləşdirilməsini təmin etmək mümkün olduqda.
 2.3. Aşağıdakı malların müvəqqəti ixrac gömrük proseduru altında yerləşdirilməsinə icazə verilmir:
-2.3.1. nümayiş, reklam və sərgi məqsədləri üçün vahid nüsxədə aparılma halları istisna olmaqla, yeyinti məhsullarının, spirtli və spirtsiz içkilərin, tütün və tütün məmulatlarının, xammal və yarımfabrikatların, sərf olunan material və nümunələrin;
+2.3.1. nümayiş, reklam və sərgi məqsədləri üçün vahid nüsxədə aparılma halları istisna olmaqla, qida məhsullarının, tütün və tütün məmulatlarının, xammal və yarımfabrikatların, sərf olunan material və nümunələrin;[^1]
 2.3.2. gömrük ərazisindən aparılması qadağan edilmiş və ya məhdudlaşdırılmış malların;
 2.3.3. sənaye və digər tullantıların.
 3. Malların müvəqqəti ixrac gömrük proseduru altında qalma müddəti
@@ -44,9 +44,11 @@ QAYDALARI
 4.8. Müvəqqəti ixrac gömrük proseduru altında yerləşdirilmiş daxili mallar təkrar idxal olunarkən və ya digər gömrük proseduru altında yerləşdirilərkən ödənilmiş aylıq ödənişlər geri qaytarılmır.
 4.9. Gömrük rüsumlarının və vergilərin ödənilməsindən qismən azad edilməklə, müvəqqəti ixrac gömrük proseduru altında yerləşdirilmiş daxili malların ixrac gömrük proseduru altında yerləşdirilməsi zamanı hesablanmış gömrük rüsumlarının və vergilərin məbləğindən həmin mallara görə ödənilmiş aylıq ödənişlərin məbləği çıxılmalıdır.
 4.10. Gömrük rüsumlarından, vergilərdən qismən azad edilməklə, müvəqqəti ixrac gömrük proseduru altında yerləşdirilmiş mallara görə alınan aylıq gömrük rüsumlarının və vergilərin ümumi məbləği onların müvəqqəti ixrac gömrük proseduru altında yerləşdirildiyi tarixdə ixrac üçün ödənilməli olan gömrük rüsumlarının və vergilərin məbləğinə bərabər olduqda, həmin mallar ixrac gömrük proseduru altında yerləşdirilmiş mallar hesab olunur.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^2]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 01 may 2015-ci il tarixli 142 nömrəli Azərbaycan Respublkası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 628)
+1. 01 may 2015-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 628)
+2. 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 01 may 2015-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti ixrac gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti ixrac gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 2.3.1-ci yarımbəndində “yeyinti məhsullarının, spirtli və spirtsiz içkilərin” sözləri “qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^2]: 01 may 2015-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti ixrac gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.

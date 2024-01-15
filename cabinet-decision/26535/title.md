@@ -21,7 +21,7 @@ QAYDALARI
 2.1.2. müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilmiş mallar təkrar ixrac edildiyi zaman, onların eyniləşdirilməsini təmin etmək mümkün olduqda;
 2.1.3. bu Qaydaların 2.3-cü bəndində qeyd edilən hallar istisna olmaqla, prosedur sahibi gömrük ərazisindən kənarda təsis edildikdə.
 2.2. Aşağıdakı malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsinə yol verilmir:
-2.2.1. nümayiş, reklam və sərgi məqsədləri üçün vahid nüsxədə gətirilmə halları istisna olmaqla, yeyinti məhsullarının, spirtli və spirtsiz içkilərin, tütün və tütün məmulatlarının, xammal və yarımfabrikatların, sərf olunan material və nümunələrin;
+2.2.1. nümayiş, reklam və sərgi məqsədləri üçün vahid nüsxədə gətirilmə halları istisna olmaqla, qida məhsullarının, tütün və tütün məmulatlarının, xammal və yarımfabrikatların, sərf olunan material və nümunələrin;[^1]
 2.2.2. gömrük ərazisinə gətirilməsi qadağan edilmiş və ya məhdudlaşdırılmış malların;
 2.2.3. sənaye və digər tullantıların.
 2.3. Aşağıdakı şərtlər daxilində gömrük ərazisində təsis edilən prosedur sahibi müvəqqəti idxal xüsusi gömrük prosedurundan istifadə edir:
@@ -38,7 +38,7 @@ QAYDALARI
 3.2.2. ərizəçi kommersiya hüquqi şəxs və ya hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxs olduqda, vergi ödəyicisinin eyniləşdirmə nömrəsi – VÖEN;
 3.2.3. gömrük əməliyyatlarının qanunvericiliyin tələblərinə uyğun aparılacağına dair zəmanət;
 3.2.4. gömrük borcunun yarandığı və ya yarana biləcəyi hallarda onun ödənilməsinə dair təminat.
-3.3. Daxil olmuş ərizəyə gömrük orqanı tərəfindən 2 (iki) iş günü müddətində baxılır və bu Qaydaların 3.4-cü bəndində göstərilən hallar mövcud olmadıqda, malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsinə kağız üzərində yazılı və ya elektron formada icazə verilir. Təqdim edilmiş sənədlərdə çatışmazlıqlar aşkar edildikdə, bu barədə ərizəçiyə dərhal məlumat verilir. Çatışmazlıqlar aradan qaldırıldıqda, ərizəyə 1 (bir) iş günü müddətində yenidən baxılır və müvafiq qərar qəbul edilir.[^1]
+3.3. Daxil olmuş ərizəyə gömrük orqanı tərəfindən 2 (iki) iş günü müddətində baxılır və bu Qaydaların 3.4-cü bəndində göstərilən hallar mövcud olmadıqda, malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsinə kağız üzərində yazılı və ya elektron formada icazə verilir. Təqdim edilmiş sənədlərdə çatışmazlıqlar aşkar edildikdə, bu barədə ərizəçiyə dərhal məlumat verilir. Çatışmazlıqlar aradan qaldırıldıqda, ərizəyə 1 (bir) iş günü müddətində yenidən baxılır və müvafiq qərar qəbul edilir.[^2]
 3.4. Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi üçün icazənin verilməsindən aşağıdakı hallarda imtina edilir:
 3.4.1. malların gömrük ərazisinə gətirilməsi qadağan edildikdə və ya məhdudlaşdırıldıqda;
 3.4.2. icazənin verilməsi üçün təqdim edilmiş sənədlərdə yanlış məlumatlar olduqda;
@@ -94,11 +94,13 @@ QAYDALARI
 7.8. Müvəqqəti idxal edilmiş mallar təkrar ixrac olunarkən, yaxud digər gömrük proseduru altında yerləşdirilərkən ödənilmiş aylıq ödənişlər geri qaytarılmır.
 7.9. Gömrük rüsumlarının və vergilərin ödənilməsindən qismən azad edilməklə, müvəqqəti idxal edilmiş malların sərbəst dövriyyə üçün buraxılış gömrük proseduru altında yerləşdirilməsi zamanı hesablanmış gömrük rüsumlarının və vergilərin məbləğindən həmin mallara görə ödənilmiş aylıq ödənişlərin məbləği çıxılmalıdır.
 7.10. Gömrük rüsumlarından, vergilərdən qismən azad edilməklə müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilmiş mallara görə alınan aylıq ödənişlərin ümumi məbləği onların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirildiyi tarixdə sərbəst dövriyyəyə buraxılışı üçün ödənilməli olan gömrük rüsumlarının və vergilərin məbləğinə bərabər olduqda, həmin mallar Gömrük Məcəlləsinin 164.2.2-ci maddəsinin tələblərinə riayət edilməsi şərtilə sərbəst dövriyyə üçün buraxılmış mallar hesab olunur.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^2]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 mart 2015-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 5 aprel 2015-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 4, maddə 449)
 2. 01 may 2015-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 627)
+3. 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 mart 2015-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 3.3-cü bəndinin birinci cümləsində və 6.4-cü bəndində “3 (üç)” sözləri “2 (iki)” sözləri ilə əvəz edilmişdir.
-[^2]: 01 may 2015-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda "Qeyd" əlavə edilmişdir.
+[^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 2.2.1-ci yarımbəndində “yeyinti məhsullarının, spirtli və spirtsiz içkilərin” sözləri “qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^2]: 13 mart 2015-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 3.3-cü bəndinin birinci cümləsində və 6.4-cü bəndində “3 (üç)” sözləri “2 (iki)” sözləri ilə əvəz edilmişdir.
+[^3]: 01 may 2015-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda "Qeyd" əlavə edilmişdir.

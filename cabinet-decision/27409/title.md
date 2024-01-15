@@ -50,7 +50,7 @@ Estetik dəyəri olan, təbiiliyi yüksək səviyyədə qorunub saxlanılmış l
 Təbii müalicə faktorları üstünlük təşkil edən, mikroiqlim, landşaft və sanitariya-gigiyena şəraiti daha əlverişli və cəlbedici olan ərazilər ixtisaslaşdırılmış turizm mərkəzlərinin, turist bazalarının, kurort və sanatoriyaların inkişafı üçün zonalaşdırılır.
 4.4. İstehsalat (sənaye, elmi-istehsalat, kommunal-anbar) zonaları - ətraf mühitə təsiri və normaları müxtəlif olan istehsal təyinatlı sənaye müəssisələrinin və komplekslərinin yerləşdirilməsi üçün nəzərdə tutulur. Ətraf mühitə mənfi təsiri olan elmi-istehsalat obyektləri bu zonada yerləşdirilir.
 Sənaye zonaları əsasən istehsalatın xüsusiyyətindən, istehsal prosesində ətraf mühitə və atmosferə zərərli tullantıları buraxmasından və digər amillərindən asılı olaraq küləkli günlərin sayı və küləyin üstünlük təşkil etdiyi istiqaməti nəzərə alınmaqla müəyyənləşdirilir.
-Sanitar-mühafizə zonaları müxtəlif olan sənaye müəssisələrinin (xüsusilə yeyinti və yüngül sənaye) eyni ərazidə yerləşdirilməsinə yol verilmir.
+Sanitar-mühafizə zonaları müxtəlif olan sənaye müəssisələrinin (xüsusilə qida və yüngül sənaye) eyni ərazidə yerləşdirilməsinə yol verilmir.[^1]
 İstehsalat zonalarının yaşayış zonaları ilə qarşılıqlı əlaqələri elə qurulmalıdır ki, əhalinin iş yerlərinə çatma vaxtı şərti minimuma ensin. Bu zonalarda, həmçinin müxtəlif növ kommunal və anbar, mənzil-kommunal təsərrüfatı obyektlərinin, topdansatış ticarət bazalarının, su təchizatı və kanalizasiya qurğularının yerləşdirilməsi nəzərdə tutulur. Əhaliyə nəqliyyat xidməti göstərən şəhərdaxili tramvay və avtobus parkları, ictimai nəqliyyatın digər avtomaşın qarajları bu zonalarda yerləşdirilir.
 İri şəhərlərdə, xüsusilə qədim, tikinti sıxlığı yüksək olan yaşayış məntəqələrinin məskunlaşma ərazilərində yeraltı məkanlardan şəhərdaxili nəqliyyat, avtoqaraj və duracaqların, kommunal təsərrüfatı, tamaşa və idman qurğuları, yardımçı sahələr, anbarlar və mühəndis təminatı obyektlərinin yerləşdirilməsində istifadə edilir.
 4.5. Nəqliyyat infrastrukturu zonası - şəhərlərarası və beynəlxalq avtomobil, dəmiryol, hava, dəniz və çay nəqliyyatı obyektləri və komplekslərinin yerləşdiyi zonalardır. Təyinatından asılı olaraq, bir neçə infrastruktur növü üçün birgə zona yaradıla bilər. Əhaliyə xidmət üçün nəzərdə tutulan vağzallar, stansiyalar, limanlar və aeroportlar yerləşdirilərkən sərnişinlərin rahat istifadəsi və təhlükəsizliyi, müxtəlif növ nəqliyyat vasitələrinin hərəkət intensivliyi və istiqaməti nəzərə alınmalıdır.
@@ -62,7 +62,7 @@ Sanitar-mühafizə zonaları müxtəlif olan sənaye müəssisələrinin (xüsus
 Hər bir konkret qoruq ərazisi (tarixi şəhər və digər yaşayış məntəqələri, mərkəzlər, məhəllələr, meydanlar, küçələr, tarixi yerlər, arxeoloji və memarlıq dəyəri olan obyektlərin yerləşdiyi ərazilər) üçün mühafizə zonaları, tikintini tənzimləmə rejimi və digər məhdudiyyətlər müəyyən edilir.
 4.11. Xüsusi şərtlərlə istifadə olunan ərazi zonaları - istehsalat və sənaye, nəqliyyat və mühəndis infrastrukturu, içməli su təchizatı mənbələri, mühafizə edilən obyektlər və təyinatından asılı olaraq digər sənaye və kommunal obyektlərini məskunlaşma ərazisindən ayıran mühafizə, sanitar və sanitar-mühafizə zonalarıdır.
 4.12. Ehtiyat zonası - şəhərsalma ehtiyatı olan və yaşayış məntəqəsinin inkişafı üçün nəzərdə tutulan zonadır. Təsdiq edilmiş baş və müfəssəl planda nəzərdə tutulmayan, lakin istifadə forması və rejimi yaşayış məntəqəsinin və ya onun hissəsinin planlaşdırılmış perspektiv inkişafına mane olmayan ərazi zonasıdır.
-4.13. Ərazi zonalarında tikinti sıxlığı göstəricilərinin yolverilən hədləri aşağıdakı cədvəl üzrə müəyyən edilir: [^1]
+4.13. Ərazi zonalarında tikinti sıxlığı göstəricilərinin yolverilən hədləri aşağıdakı cədvəl üzrə müəyyən edilir: [^2]
 Ərazi zonaları | Ərazinin tikinti əmsalı | Ərazinin tikinti sıxlığı əmsalı
 Yaşayış zonaları
 çoxmərtəbəli, çoxmənzilli yaşayış binaları | 0,5 | 2,0
@@ -88,7 +88,7 @@ Qeydlər:
 4. Məhəllələrin sərhədləri qırmızı xətlə tənzimlənir.
 5. Yaşayış və ictimai-işgüzar zonaların formalaşmış mövcud məhəllələrinin yenidən qurulması zamanı (mansardaların, mərtəbələrin artırılması da daxil olmaqla), bu məhəllələrin əhalisi üçün tələb olunan xidməti idarə və müəssisələr nəzərdə tutulmalıdır. Xidmət radiuslarına riayət edilməklə, qonşu məhəllələrdəki xidməti müəssisələr (məktəbəqədər təhsil müəssisələri istisna olmaqla) nəzərə alına bilər.
 6. Mövcud yaşayış zonalarında ərazilərin yenidən qurulması zamanı yaşayış məntəqələrində yanaşı sahələrdə tikinti aparılmasının əsas şərtləri, tikintinin yanğın təhlükəsizliyi, sağlam sanitar-epidemioloji, insolyasiya və təbii işıqlandırma şəraiti təmin edilməklə, ərazinin tikinti əmsalı 0,6-dan artıq olmamaq şərtilə, tikinti və tikinti sıxlığı əmsalının 30 faizdən çox olmayaraq artırılmasına yol verilir.
-7. Sumqayıt, Gəncə, Xırdalan və Mingəçevir şəhərlərində inşa edilən çoxmənzilli binalarda nəqliyyat vasitələrinin saxlanılması üçün həmin binaların tikinti layihəsində göstərilən tikinti ərazisinin 70 və daha çox faizini təşkil edən hissəsində yeraltı qarajın tikintisi nəzərdə tutulduğu halda, bu Qaydaların 4.13-cü bəndinə uyğun ərazinin tikinti sıxlığı əmsalı hesablanarkən birinci yerüstü mərtəbənin sahəsi nəzərə alınmır.[^2]
+7. Sumqayıt, Gəncə, Xırdalan və Mingəçevir şəhərlərində inşa edilən çoxmənzilli binalarda nəqliyyat vasitələrinin saxlanılması üçün həmin binaların tikinti layihəsində göstərilən tikinti ərazisinin 70 və daha çox faizini təşkil edən hissəsində yeraltı qarajın tikintisi nəzərdə tutulduğu halda, bu Qaydaların 4.13-cü bəndinə uyğun ərazinin tikinti sıxlığı əmsalı hesablanarkən birinci yerüstü mərtəbənin sahəsi nəzərə alınmır.[^3]
 *Ayrıca yerüstü qaraj binasının ümumi sahəsinin 25%-ə qədərinin digər sahibkarlıq məqsədləri üçün istifadəsinə yol verilir.
 5. Ərazi zonalarının müəyyən edilməsinin prinsipləri və qaydaları
 5.1 Ərazilərin zonalaşdırılması baş və müfəssəl planların tərkibində aparılır və şəhər və digər yaşayış məntəqələrinin ərazisini və ya ərazi hissələrini əhatə edir.
@@ -119,9 +119,11 @@ Qeydlər:
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 sentyabr 2020-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 sentyabr 2020-ci il, № 196, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1225)
 2. 23 oktyabr 2020-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 oktyabr 2020-ci il, № 220, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1297)
+3. 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 74)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 24 sentyabr 2020-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərazilərin zonalaşdırılması, tikintinin növü və miqyası ilə bağlı müfəssəl Qaydalar”ın 4.13-cü bəndi yeni redaksiyada verilmişdir.
+[^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərazilərin zonalaşdırılması, tikintinin növü və miqyası ilə bağlı müfəssəl Qaydaları”nın 4.4-cü bəndinin üçüncü abzasında “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^2]: 24 sentyabr 2020-ci il tarixli 352 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərazilərin zonalaşdırılması, tikintinin növü və miqyası ilə bağlı müfəssəl Qaydalar”ın 4.13-cü bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.13. Ərazi zonalarında yolverilən tikintinin miqyası aşağıdakı cədvəl üzrə müəyyən edilir:
     Ərazi zonaları | Ərazinin tikinti əmsalı | Ərazinin tikinti sıxlığı əmsalı
@@ -135,4 +137,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4. Məhəllələrin sərhədləri qırmızı xətlə tənzimlənir.
     5. Məhəllələrin yaşayış, ictimai işçi zonalarında yenidənqurma (mərtəbəüstü artırmalar, mansarda) işləri, məhəllə əhalisinə xidmət göstərən idarə və müəssisələrin xidmət həcmi hesabı ilə aparılır. Qonşu məhəllələrdəki xidmət müəssisələri onların normativ xidmət radiuslarını (məktəbəqədər müəssisə və ibtidai məktəblər istisna olmaqla) nəzərə alınmağa yol verir.
     6. Mövcud binaların yenidən qurulması zamanı tikinti sıxlığının sanitariya-gigiyena və yanğın əleyhinə normalara əməl etməklə, 30 faizdən çox olmamaq şərtilə artırılmasına yol verilir.
-[^2]: 23 oktyabr 2020-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərazilərin zonalaşdırılması, tikintinin növü və miqyası ilə bağlı müfəssəl Qaydalar”ın 4.13-cü bəndinin “Qeydlər”inə yeni məzmunda 7-ci hissə əlavə edilmişdir.
+[^3]: 23 oktyabr 2020-ci il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərazilərin zonalaşdırılması, tikintinin növü və miqyası ilə bağlı müfəssəl Qaydalar”ın 4.13-cü bəndinin “Qeydlər”inə yeni məzmunda 7-ci hissə əlavə edilmişdir.
