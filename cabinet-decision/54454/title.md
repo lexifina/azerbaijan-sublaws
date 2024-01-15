@@ -27,7 +27,7 @@ Sıra №-si | İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərcl
 13. | Mühasibat uçotu | 1 340
 14. | Sığorta işçisi | 1 570
 15. | Dayə | 1 090
-16. | Ərzaq və qeyri-ərzaq malları satıcısı, nəzarətçi-xəzinədar | 1 250
+16. | Qida və qeyri-qida malları satıcısı, nəzarətçi-xəzinədar[^1] | 1 250
 17. | Kənd təsərrüfatı məhsullarının saxlanılması və anbarlanması üzrə logistika mütəxəssisi | 2 330
 18. | Logistika operatoru | 1 280
 19. | Tədbirlərin təşkilatçısı | 1 590
@@ -333,3 +333,8 @@ Bir tərəfdən peşə təhsili müəssisəsi və digər tərəfdən dövlət si
 9.3. Bu Müqavilə Azərbaycan dilində eyni hüquqi qüvvəyə malik olan 2 (iki) nüsxədə tərtib olunmuşdur və 1 (bir) nüsxəsi təhsilalana verilir, digər nüsxəsi isə peşə təhsili müəssisəsində saxlanılır.
 10. Tərəflərin rekvizitləri və imzaları
 Təhsil müəssisəsi ___________________________________ (səlahiyyətli şəxsin vəzifəsi, soyadı, adı və atasının adı) ___________________________________ İmza ________________________________ | Təhsilalan ____________________________________ (soyadı, adı, atasının adı) Yaşadığı yer: Azərbaycan Respublikası _____________________________________ ünvan: ____________ küçəsi, ev № ______ mənzil № __________, tel: _____________ pasport (şəxsiyyət vəsiqəsi) _____________ seriya ________________________________ İmza _________________________________
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 75)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ayrı-ayrı ixtisaslar üzrə peşə təhsili müəssisələrində dövlət sifarişi ilə hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı”nın cədvəlinin 16-cı hissəsinin “İxtisaslar” sütununda “Ərzaq” sözü “Qida” sözü ilə və “qeyri-ərzaq” sözü “qeyri-qida” sözü ilə əvəz edilmişdir.

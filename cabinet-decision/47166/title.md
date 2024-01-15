@@ -12,11 +12,11 @@ Bakı şəhəri, 30 mart 2021-ci il
 Ərzaq balansının tərtib olunması
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun 20-ci maddəsinin 1-ci hissəsinə uyğun olaraq hazırlanmışdır və ərzaq balansının tərtib olunması prosedurunu tənzimləyir.
+1.1. Bu Qayda “İstehlakçıların hüquqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 31.1-ci maddəsinə uyğun olaraq hazırlanmışdır və ərzaq balansının tərtib olunması prosedurunu tənzimləyir.[^1]
 1.2. Bu Qaydada istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
-1.2.1. ərzaq balansı - ərzaq və xammal kimi istifadə edilən yeyinti məhsullarının istehsalını, istehlakını və dövriyyəsini özündə əks etdirən məlumat toplusudur. Ərzaq balansı hesabat ilinin, cari ilin gözlənilən və növbəti ilin proqnoz göstəricilərindən ibarət cədvəl formasında tərtib olunur;
-1.2.2. ərzaq balansının hesabat ili göstəriciləri - son bitmiş təqvim ili üzrə ərzaq və xammal kimi istifadə edilən yeyinti məhsullarının istehsalını, istehlakını və dövriyyəsini əks etdirən statistik məlumatlardır;
-1.2.3. ərzaq balansının cari ilin gözlənilən və növbəti ilin proqnoz göstəriciləri - cari və növbəti təqvim illəri üzrə ərzaq və xammal kimi istifadə edilən yeyinti məhsullarının istehsalını, istehlakını və dövriyyəsini əks etdirən proqnoz məlumatlardır.
+1.2.1. ərzaq balansı - qida məhsullarının istehsalını, istehlakını və dövriyyəsini özündə əks etdirən məlumat toplusudur. Ərzaq balansı hesabat ilinin, cari ilin gözlənilən və növbəti ilin proqnoz göstəricilərindən ibarət cədvəl formasında tərtib olunur;[^2]
+1.2.2. ərzaq balansının hesabat ili göstəriciləri - son bitmiş təqvim ili üzrə qida məhsullarının istehsalını, istehlakını və dövriyyəsini əks etdirən statistik məlumatlardır;
+1.2.3. ərzaq balansının cari ilin gözlənilən və növbəti ilin proqnoz göstəriciləri - cari və növbəti təqvim illəri üzrə qida məhsullarının istehsalını, istehlakını və dövriyyəsini əks etdirən proqnoz məlumatlardır.
 1.3. Ərzaq balansının hesabat ili üzrə göstəricilərinin hesablanması Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi və Azərbaycan Respublikasının Dövlət Gömrük Komitəsi ilə razılaşdırılmış metodologiya əsasında həyata keçirilir.
 1.4. Ərzaq balansının cari il üzrə gözlənilən və növbəti il üçün proqnoz göstəriciləri Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən hazırlanır.
 2. Ərzaq balansının tərkibinə daxil olan məhsullar
@@ -62,16 +62,16 @@ QAYDASI
 3.1. Aidiyyəti orqanlar ərzaq balansının hesabat ili üzrə göstəricilərinin tərtibi üçün müvafiq illik məlumatları aşağıdakı müddətlərdən gec olmayaraq Azərbaycan Respublikasının Dövlət Statistika Komitəsinə təqdim edirlər:
 3.1.1. Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi - dövlət ərzaq ehtiyatlarına dair məlumatları yanvarın 15-dək;
 3.1.2. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi - “Elektron Kənd Təsərrüfatı” İnformasiya Sistemi”ndə qeydiyyatdan keçmiş təsərrüfat subyektlərinin buğda istehsalı barədə, habelə istixana, taxıl elevatorları və soyuducu anbarlar üzrə məhsul satışı, qalıqları və itkiləri barədə mövcud məlumatları yanvarın 30-dək;
-3.1.3. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi - müvafiq ərzaq məhsullarının (o cümlədən buğdanın siniflər üzrə) idxal-ixracı barədə məlumatları yanvarın 15-dək;
+3.1.3. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi - müvafiq qida məhsullarının (o cümlədən buğdanın siniflər üzrə) idxal-ixracı barədə məlumatları yanvarın 15-dək;[^3]
 3.1.4. yerli icra hakimiyyəti orqanları - bələdiyyələrin məlumatlarını nəzərə almaqla, kənd təsərrüfatı məhsullarının istehsalına dair məlumatları yanvarın 20-dək.
 3.2. Azərbaycan Respublikasının Dövlət Statistika Komitəsi rəsmi statistika hesabatları ilə əhatə olunması mümkün olmayan göstəricilərin əldə edilməsi məqsədilə xüsusi sorğular vasitəsilə əldə edilmiş məlumatları martın 15-dək ümumiləşdirir.
 3.3. Azərbaycan Respublikasının Dövlət Statistika Komitəsi ərzaq balansının hesabat ili üçün tərtib olunmuş ilkin göstəricilərini fevralın 10-dək, yekun göstəriciləri isə iyulun 15-dək Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə təqdim edir.
 3.4. Aidiyyəti orqanlar bu Qaydanın 2.3-cü bəndinə uyğun olaraq ərzaq balansının cari il üzrə gözlənilən və növbəti il üçün proqnoz göstəricilərinin tərtibi üçün aşağıdakı məlumatları sentyabr ayının 20-dən gec olmayaraq Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə təqdim edirlər:
 3.4.1. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi - kənd təsərrüfatı məhsullarının istehsalına dair cari ilin gözlənilən və növbəti il üçün proqnoz göstəriciləri və “Elektron Kənd Təsərrüfatı” İnformasiya Sistemi”ndə qeydiyyatdan keçmiş taxıl elevatorları və soyuducu anbarlarda cari ilin 6 ayının yekunları üzrə məhsul qalıqları və itkiləri barədə mövcud məlumatları;
 3.4.2. Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi - dövlət ərzaq ehtiyatlarına dair cari ilin 8 ayının yekunları üzrə məlumatları və cari ilin sonuna gözlənilən və növbəti il üçün proqnoz göstəriciləri;
-3.4.3. Azərbaycan Respublikasının Dövlət Statistika Komitəsi - ərzaq məhsullarının istehsalına dair cari ilin 8 ayının yekunları üzrə məlumatları;
-3.4.4. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi - ərzaq məhsullarının (o cümlədən buğdanın siniflər üzrə) idxal-ixracı barədə cari ilin 8 ayının yekunları üzrə məlumatları;
-3.4.5. ərzaq məhsullarının istehsalı, emalı, saxlanılması, idxalı, ixracı və satışı sahəsində fəaliyyət göstərən subyektlər və əlaqəli dövlət qurumları – Azərbaycan Respublikası İqtisadiyyat Nazirliyinin sorğu məktubuna uyğun olaraq müvafiq məlumatlarını.
+3.4.3. Azərbaycan Respublikasının Dövlət Statistika Komitəsi - qida məhsullarının istehsalına dair cari ilin 8 ayının yekunları üzrə məlumatları;
+3.4.4. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi - qida məhsullarının (o cümlədən buğdanın siniflər üzrə) idxal-ixracı barədə cari ilin 8 ayının yekunları üzrə məlumatları;
+3.4.5. qida məhsullarının istehsalı, emalı, saxlanılması, idxalı, ixracı və satışı sahəsində fəaliyyət göstərən subyektlər və əlaqəli dövlət qurumları – Azərbaycan Respublikası İqtisadiyyat Nazirliyinin sorğu məktubuna uyğun olaraq müvafiq məlumatlarını.
 3.5. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Qaydanın 3.3-cü və 3.4-cü bəndlərinə uyğun olaraq təqdim olunmuş məlumatlar əsasında hazırlanan və hesabat ili, cari il üzrə gözlənilən və növbəti il üçün proqnoz göstəricilərini özündə əks etdirən ərzaq balansını oktyabr ayının 15-dək Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir.
 3.6. Ərzaq balanslarının tərtibi zamanı dövlət sirri təşkil edən məlumatların mühafizəsi, məxfiləşdirilməsi, istifadə edilməsi və digər məsələlər qanunvericiliklə müəyyən olunmuş qaydada həyata keçirilir.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 30 mart tarixli 80 nömrəli Qərarı ilə təsdiq edilmişdir.
@@ -82,3 +82,10 @@ Sıra №-si | Tədbirin adı | İcraçılar | İcra müddəti
 2. | İstehsal, idxal və ixrac olunan buğdanın təyinatı və (və ya) siniflər üzrə bölgüsü barədə məlumatları əldə etmək məqsədilə mövcud təsnifat sistemlərinin təkmilləşdirilməsi | Dövlət Statistika Komitəsi, Dövlət Gömrük Komitəsi | 2021
 3. | Buğdanın istehsalı və anbar qalıqları barədə “Elektron Kənd Təsərrüfatı İnformasiya Sistemi”ndə mövcud olan məlumatların İqtisadiyyat Nazirliyinə, Fövqəladə Hallar Nazirliyinə, Dövlət Statistika Komitəsinə, Qida Təhlükəsizliyi Agentliyinə təqdim edilməsi | Kənd Təsərrüfatı Nazirliyi | hər il yanvar ayının 30-dək
 4. | Kənd inzibati ərazi dairələri üçün təsərrüfatbaşına uçot kitablarında ailə kəndli və ev təsərrüfatları üzrə məlumatların vaxtında və keyfiyyətlə doldurulmasının təmin olunması üçün nəzarət tədbirlərinin görülməsi | Yerli icra hakimiyyəti orqanları, Dövlət Statistika Komitəsi | 2021-ci ildən başlayaraq
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 75)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərzaq balansının tərtib olunması Qaydası”nın 1.1-ci bəndində “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun 20-ci maddəsinin 1-ci hissəsinə” sözləri “İstehlakçıların hüquqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 31.1-ci maddəsinə” sözləri ilə əvəz edilmişdir.
+[^2]: 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərzaq balansının tərtib olunması Qaydası”nın 1.2.1-1.2.3-cü yarımbəndlərində “ərzaq və xammal kimi istifadə edilən yeyinti” sözləri “qida” sözü ilə əvəz edilmişdir.
+[^3]: 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərzaq balansının tərtib olunması Qaydası”nın 3.1.3-cü, 3.4.3-3.4.5-ci yarımbəndlərində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
