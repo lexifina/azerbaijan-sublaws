@@ -146,8 +146,8 @@ Bu Siyahı "Atmosfer havasının mühafizəsi haqqında" Azərbaycan Respublikas
 2. Atılmanın texniki normativlərinin və atılmanın yol verilən həddinin tətbiq edildiyi obyektlər atmosfer havasına atılan zərərli maddələrin miqdarına, sayına və qatılıq hədlərinə əsasən 4 təhlükəlilik kateqoriyasına bölünür:
 I təhlükəlilik kateqoriyasına neftqazçıxarma, neft və qaz emalı, tikinti materialları istehsalı, metallurgiya, filizçıxarma, energetika, neftkimya sənayelərinin iri müəssisələri aiddir;
 II təhlükəlilik kateqoriyasına neftqazçıxarma, neft və qaz emalı, tikinti materialları istehsalı, metallurgiya, filizçıxarma, energetika, neftkimya sənayelərinin bəzi müəssisələri, iri maşınqayırma, avtomobil istehsalı, gəmiqayırma, gəmi təmiri, pambıqtəmizləmə və nəqliyyat müəssisələri aiddir;
-III təhlükəlilik kateqoriyasına bəzi maşınqayırma, avtomobil istehsalı, gəmiqayırma, gəmi təmiri və nəqliyyat müəssisələri, həmçinin iri yüngül və yeyinti sənayesi müəssisələri aiddir;
-IV təhlükəlilik kateqoriyasına bəzi yüngül və yeyinti sənayesi və nəqliyyat müəssisələri, həmçinin xidmət sahəsi müəssisələri aiddir.
+III təhlükəlilik kateqoriyasına bəzi maşınqayırma, avtomobil istehsalı, gəmiqayırma, gəmi təmiri və nəqliyyat müəssisələri, həmçinin iri yüngül və qida sənayesi müəssisələri aiddir;
+IV təhlükəlilik kateqoriyasına bəzi yüngül və qida sənayesi və nəqliyyat müəssisələri, həmçinin xidmət sahəsi müəssisələri aiddir.[^7]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 iyul 2014-cü il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 22 iyul 2014-cü il, № 155; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 07, maddə 926)
 2. 28 sentyabr 2017-ci il tarixli 388 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 sentyabr 2017-ci il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 9, maddə 1743)
@@ -161,3 +161,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     3.4. atmosfer havasının istehsalat məqsədləri üçün istifadəsini, habelə atmosfer havasına zərərli maddələrin atılması və ona zərərli fiziki təsirin norma və qaydalarını, xüsusi icazə şərtlərini pozan obyektlərin fəaliyyətini məhdudlaşdırmaq və müvəqqəti dayandırmaq;
 [^6]: 16 iyul 2014-cü il tarixli 238 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.10-cu bəndə “xidməti vəsiqələri” sözlərindən sonra “, sahibkarlıq fəaliyyəti ilə məşğul olan hüquqi və fiziki şəxslərin obyektlərinə daxil olarkən, həmçinin nəzarətin həyata keçirilməsi haqqında qərarın surətini və nəzarətin Sahibkarlıq sahəsində aparılan yoxlamaların vahid məlumat reyestrində qeydiyyata alınması barədə çıxarışı” sözləri əlavə edilmişdir.
+[^7]: 12 yanvar 2024-cü il tarixli 11 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Atılmanın texniki normativlərinin və atılmanın yol verilən həddinin tətbiq edildiyi obyektlərin Siyahısı”nın 2-ci hissəsinin üçüncü və dördüncü abzaslarında “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
