@@ -371,7 +371,7 @@ Sıra №-si | Tikintinin növləri | 4 nömrəli cədvəldə qeyd olunan bölg�
 1.20.1. | yığma dəmir-beton və beton konstruksiyalar və məmulatlar zavodları və poliqonları | 0,9
 1.20.2. | doğrayıcı-çeşidləyici zavodlar, gil və qum materialları karxanaları | 0,6
 1.20.3. | divar, dam örtüyü və hidroizolyasiya materialları zavodları | 0,8
-1.20.4. | sement zavodları, asbestsement və sanitar-texniki sənaye müəssisələri | 0,7
+1.20.4. | sement zavodları, asbestsement və sanitar-texniki sənaye müəssisələri * (1.20.4-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 0,7
 1.20.5. | şüşə sənayesi müəssisələri | 0,6
 1.20.6. | tikinti keramikası müəssisələri | 0,5
 1.20.7. | polimer tikinti materialları müəssisələri | 0,6
@@ -611,7 +611,7 @@ Sıra №-si | İşlərin adı | 4 nömrəli cədvəldə qeyd olunan bölgələr
 12.1. | Əridilən rulon materiallardan üçqat damörtüyü | 4,37
 12.2. | Rulon materiallardan mastika əsaslı üçqat damörtüyü | 4,45
 12.3. | Rulon materiallardan mastika əsaslı dördqat dam örtüyü | 3,40
-12.4. | Dalğalı asbest-sement vərəqlərdən damörtüyü və fasadların işlənilməsi | 1,18
+12.4. | Dalğalı asbest-sement vərəqlərdən damörtüyü və fasadların işlənilməsi * (12.4-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 1,18
 12.5. | Sinklənmiş polad vərəqdən kiçik örtük | 1,10
 12.6. | Damörtüyünün mastika ilə yapışdırılan tavalarla isidilməsi | 1,63
 12.7. | Asfalt-beton düzləndirici qat | 0,32
@@ -640,7 +640,7 @@ Sıra №-si | İşlərin adı | 4 nömrəli cədvəldə qeyd olunan bölgələr
 20. | Hava ventilyasiyası və kondisiyalaşdırılması
 20.1. | Ventilyasiya, isidilməyən yerlərdə icra olunan | 0,75
 21. | Su kəməri - xarici xətlər
-21.1. | Asbest-sement borulardan boru kəmərləri | 1,52
+21.1. | Asbest-sement borulardan boru kəmərləri * (21.1-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 1,52
 21.2. | Çuqun borulardan boru kəmərləri | 0,55
 21.3. | Polad borulardan boru kəmərləri, diametri:
 21.3.1. | 500 mm-dək | 0,63
@@ -654,7 +654,7 @@ Sıra №-si | İşlərin adı | 4 nömrəli cədvəldə qeyd olunan bölgələr
 21.9. | Polietilen borulardan boru kəmərləri | 0,50
 22. | Kanalizasiya - xarici şəbəkələr
 22.1. | Borulardan boru kəmərləri:
-22.1.1. | asbest-sement borulardan boru kəmərləri | 1,37
+22.1.1. | asbest-sement borulardan boru kəmərləri * (22.1.1-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 1,37
 22.1.2. | keramik borulardan boru kəmərləri | 0,94
 22.1.3. | beton və dəmir-beton borulardan boru kəmərləri | 0,57
 22.2. | Boru kəmərləri üçün əsaslar:
@@ -763,7 +763,7 @@ Sıra №-si | İşlərin adı | 4 nömrəli cədvəldə qeyd olunan bölgələr
 33.1. | Rabitə kabelləri üçün boru kəmərləri | 2,98
 33.2. | Baxış quyuları | 1,10
 33.3. | Rabitə xətlərinin dayaqları və naqillərin asılması | 2,06
-33.4. | Asbest-sement borulardan və ağacdan radio dirəkləri | 2,86
+33.4. | Asbest-sement borulardan və ağacdan radio dirəkləri * (33.4-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 2,86
 33.5. | Fider xətləri | 1,04
 33.6. | Metal radio qüllələri və radio dirəkləri | 1,98
 33.7. | Binaların damında quraşdırılan anten dayaqları | 3,50
@@ -877,7 +877,10 @@ başlanğıc | son
 6. | Laçın, Qəbələ və Şamaxı rayonları | 1.I | 10.II | 0,5
 7. | Qazax, Oğuz və Şəmkir rayonları | 5.I | 25.I | 0,2
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
-1. 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 19 oktyabr 2021-ci il, № 225, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1180)
+1. 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 oktyabr 2021-ci il, № 225, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1180)
+2. 28 noyabr 2022-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 29 noyabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1358)
+3. 12 yanvar 2024-cü il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16yanvar 2024-cü il, “Azərbaycan” qəzeti, 18 yanvar 2024-ci il, № 10, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 84)
+4. 8 sentyabr 2026-cı il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166) (Bu Qərar 2027-ci il iyulun 1-dən qüvvəyə minir.)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 28 noyabr 2022-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintidə üstəlik xərclərin normativləri”ndə 1.1.3-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.1.4-cü yarımbənd əlavə edilmişdir.
