@@ -118,7 +118,7 @@ Azərbaycan Respublikası dövlət sərhədinin buraxılış məntəqələrində
 10. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 22 may tarixli 80 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 5, maddə 550; 2008-ci il, № 7, maddə 673) ilə təsdiq edilmiş "Dövlət nümunəvi baytarlıq uçot və hesabat sənədləri blanklarının Forması"nda aşagıdakı dəyişikliklər edilsin:
 10.1. 2-ci bənddə "Sərhəd baytarlıq nəzarəti məntəqələrində idxal, ixrac və tranzit heyvanların qəbulu və baxışının uçotu jurnalı Forma № 28-vet'-də və "Sərhəd baytarlıq nəzarəti məntəqələrində idxal və ixrac edilən heyvan mənşəli məhsulların və xammalın, yem və yem əlavələrinin baxışının uçotu jurnalı Forma № 29-vet"-də "Sərhəd baytarlıq nəzarəti məntəqələrində" sözləri "Dövlət sərhədinin buraxılış məntəqələrində" sözləri ilə əvəz edilsin;
 10.2. 3-cü bənddə "Forma № vet-6"-da "nəqliyyat və sərhəd baytarlıq nəzarəti məntəqələri" sözləri "nəqliyyat baytarlıq nəzarəti və dövlət sərhədinin buraxılış məntəqələri" sözləri ilə əvəz edilsin.
-11. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918) ilə təsdiq edilmiş "Yeyinti məhsullarına baytarlıq şəhadətnaməsinin verilməsi Qaydası"nın 2.11-ci bəndi çıxarılsın.
+11. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918) ilə təsdiq edilmiş "Yeyinti məhsullarına baytarlıq şəhadətnaməsinin verilməsi Qaydası"nın 2.11-ci bəndi çıxarılsın. [^1]
 12. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 5 oktyabr tarixli 156 nömrəli qərarına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 10, maddə 1016) aşağıdakı əlavə və dəyişikliklər edilsin;
 12.1. həmin qərarla təsdiq edilmiş "Heyvan, heyvan mənşəli məhsullar və xammal istehsalı, tədarükü, saxlanması, emalı və satışına, habelə yem və yem əlavələrinin dövriyyəsinə dövlət baytarlıq nəzarətinin həyata keçirilməsi Qaydaları"nın 1-ci bəndində "dövriyyəsinə" sözündən sonra "(dövlət sərhədinin buraxılış məntəqələrində istisna olmaqla)" sözləri əlavə edilsin.
 12.2. həmin qərarla təsdiq edilmiş "Dövlət baytarlıq nəzarətində olan yüklərin baytarlıq normalarının tələblərinə uyğunluğunun yoxlanılması və onlara baxış keçirilməsi Qaydaları"nda aşağıdakı dəyişikliklər edilsin:
@@ -131,3 +131,8 @@ Azərbaycan Respublikası dövlət sərhədinin buraxılış məntəqələrində
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 28 yanvar 2009-cu il
 № 14
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 82)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11-ci bənd ləğv edilmişdir.

@@ -40,7 +40,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 12.1. II bölmənin 8.1-ci bəndində “Dövlət Baytarlıq Xidməti” sözləri “Dövlət Baytarlıq Nəzarəti Xidməti” sözləri ilə, 8.3-cü bəndində “Kənd Təsərrüfatı Kreditləri üzrə Dövlət Agentliyi” sözləri “Kənd Təsərrüfatı Layihələri və Kreditlərinin İdarə Edilməsi üzrə Dövlət Xidməti” sözləri ilə əvəz edilsin;
 12.2. aşağıdakı məzmunda 8.3-1-ci bənd əlavə edilsin:
 “8.3-1. Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin yanında Bitki Sortlarının Qeydiyyatı və Toxum Nəzarəti üzrə Dövlət Xidməti”.
-13. “Yeyinti məhsullarına verilən uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin formasının və uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin verilməsi qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, №9, maddə 918; 2009, №1, maddələr 32, 34, №6, maddə 491; 2010, №12, maddə 1122; 2013, №5, maddə 583) aşağıdakı dəyişikliklər edilsin:
+13. “Yeyinti məhsullarına verilən uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin formasının və uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin verilməsi qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, №9, maddə 918; 2009, №1, maddələr 32, 34, №6, maddə 491; 2010, №12, maddə 1122; 2013, №5, maddə 583) aşağıdakı dəyişikliklər edilsin: [^1]
 13.1. həmin qərarla təsdiq edilmiş “Baytarlıq şəhadətnaməsinin forması”nda “Dövlət Baytarlıq Xidmətinin” sözləri “Dövlət Baytarlıq Nəzarəti Xidmətinin” sözləri ilə əvəz edilsin;
 13.2. həmin qərarla təsdiq edilmiş “Yeyinti məhsullarına baytarlıq şəhadətnaməsinin verilməsi Qaydası”nın 1.2-ci bəndində “Dövlət Baytarlıq Xidməti” sözləri “Dövlət Baytarlıq Nəzarəti Xidməti” sözləri ilə əvəz edilsin.
 14. “Azərbaycan Respublikasında baytarlıqla bağlı bəzi normativ-hüquqi aktların təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 5 oktyabr tarixli 156 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, №10, maddə 1016; 2009, №1, maddə 34; 2014, №7, maddə 941) aşağıdakı dəyişikliklər edilsin:
@@ -73,3 +73,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 13 fevral 2015-ci il
 № 38
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 82)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13-cü bənd ləğv edilmişdir.

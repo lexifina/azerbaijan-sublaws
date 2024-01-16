@@ -4,7 +4,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 13 iyul tarixli 135 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 7, maddə 668; 2006-cı il, № 9, maddə 817, № 12, maddə 1153; 2008-ci il, № 1, maddə 39) ilə təsdiq edilmiş "Avropa İttifaqı ölkələrinə yeyinti məhsullarının ixracı zamanı keyfiyyət sertifikatlarının verilməsi Qaydası"na aşağıdakı məzmunda 2.3.7-ci yarımbənd əlavə edilsin:
 "2.3.7. dövlət rüsumunun ödənilməsi haqqında qəbz.".
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 9, maddə 869; 2007-ci il, № 1, maddə 45, № 3, maddə 312, № 10, maddə 1021; 2008-ci il, № 2, maddə 116; 2009-cu il, № 6, maddə 491, № 10, maddə 846, № 12, maddə 1061; 2010-cu il, № 3, maddə 264, № 4, maddə 359, № 7, maddə 702) ilə təsdiq edilmiş "Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı"nın 22-ci bəndində "mənşə sertifikatlarının verilməsi" sözləri "malın mənşə ölkəsinin müəyyən edilməsi üzrə ekspertiza və Avropa İttifaqı ölkələrinə ixrac olunan yeyinti məhsullarının keyfiyyətinin və təhlükəsizliyinin qiymətləndirilməsi üzrə laboratoriya və ekspertiza xidmətləri" sözləri ilə əvəz edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918; 2009-cu il, № 1, maddələr 32, 34, № 6, maddə 491) ilə təsdiq edilmiş "Yeyinti məhsullarına gigiyenik sertifikatın verilməsi Qaydası"nın 2.2-ci bəndinə aşağıdakı məzmunda yeddinci abzas əlavə edilsin:
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918; 2009-cu il, № 1, maddələr 32, 34, № 6, maddə 491) ilə təsdiq edilmiş "Yeyinti məhsullarına gigiyenik sertifikatın verilməsi Qaydası"nın 2.2-ci bəndinə aşağıdakı məzmunda yeddinci abzas əlavə edilsin: [^1]
 "dövlət rüsumunun ödənilməsi haqqında qəbz.".
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 29 noyabr tarixli 190 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 11, maddə 1188) ilə təsdiq edilmiş "Malın mənşə ölkəsinin təyin edilməsi Qaydası"na aşağıdakı məzmunda 11.10-cu bənd əlavə edilsin:
 "11.10. Malın mənşə ölkəsini təsdiq edən sertifikatın verilməsinə görə dövlət rüsumu ödənilir.".
@@ -14,3 +14,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 23 dekabr 2010-cu il
 № 241
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 82)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

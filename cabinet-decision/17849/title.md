@@ -21,7 +21,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 5.7. 36-cı bənddən “yerləşdirilməsi, ” sözü çıxarılsın;
 5.8. 37-ci bəndin sonuna “(“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətlər istisna olmaqla)” sözləri əlavə edilsin;
 5.9. 39-cu bəndin sonuna “(“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətlər istisna olmaqla)” sözləri əlavə edilsin;
-6. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918; 2009-cu il, № 1, maddələr 32, 34) ilə təsdiq edilmiş “Yeyinti məhsullarına uyğunluq sertifikatının verilməsi Qaydası”na aşağıdakı əlavə və dəyişiklik edilsin:
+6. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918; 2009-cu il, № 1, maddələr 32, 34) ilə təsdiq edilmiş “Yeyinti məhsullarına uyğunluq sertifikatının verilməsi Qaydası”na aşağıdakı əlavə və dəyişiklik edilsin: [^1]
 6.1. 2.1-ci bəndin “a” və “b” yarımbəndlərinə müvafiq olaraq aşağıdakı məzmunda doqquzuncu və səkkizinci abzaslar əlavə edilsin:
 “dövlət rüsumunun ödənilməsi barədə qəbz”;
 6.2. 2.18-ci bənddə “xidmətlərin xərci, nəticəsindən asılı olmayaraq, Azərbaycan Respublikası Tarif (qiymət) Şurasının müəyyən etdiyi məbləğdə sifarişçi tərəfindən” sözləri “xidmətlərə görə dövlət rüsumu” sözləri ilə əvəz edilsin.
@@ -35,3 +35,5 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 10 iyun 2009-cu il
 № 90
+
+[^1]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-ci bənd ləğv edilmişdir.

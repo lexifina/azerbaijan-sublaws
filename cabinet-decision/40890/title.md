@@ -22,7 +22,7 @@ Yeyinti məhsullarının minimum keyfiyyətinin və təhlükəsizliyinin təmin 
 “18. Qida (yeyinti) məhsulları sahəsində fəaliyyət göstərən subyektlər yeyinti məhsullarının minimum keyfiyyətinə və təhlükəsizliyinə dövlət nəzarətini həyata keçirən dövlət orqanı tərəfindən bu Qaydalara uyğun verilmiş qərar və tələbləri icra etmədikdə, mövcud qanunvericiliyə uyğun olaraq məsuliyyət daşıyırlar.
 Yeyinti məhsullarının minimum keyfiyyətinə və təhlükəsizliyinə dövlət nəzarətini həyata keçirən dövlət orqanının vəzifəli şəxsləri hərəkətlərinə, dövlət nəzarətini həyata keçirən orqan isə qəbul etdiyi qərarlara görə mövcud qanunvericiliyə uyğun olaraq məsuliyyət daşıyırlar.
 Yeyinti məhsullarının minimum keyfiyyətinə və təhlükəsizliyinə dövlət nəzarətini həyata keçirən dövlət orqanının qəbul etdiyi qərarlardan və vəzifəli şəxslərin hərəkətlərindən inzibati qaydada və ya məhkəməyə şikayət edilə bilər.”.
-3. “Yeyinti məhsullarına verilən uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin formasının və uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin verilməsi qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 9, maddə 918; 2009, № 1, maddələr 32, 34, № 6, maddə 491; 2010, № 12, maddə 1122; 2013, № 5, maddə 583; 2015, № 2, maddələr 227, 237, № 5, maddə 664; 2016, № 6, maddə 1194; 2017, № 10, maddə 1878) aşağıdakı dəyişikliklər edilsin:
+3. “Yeyinti məhsullarına verilən uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin formasının və uyğunluq, gigiyenik sertifikatlarının və baytarlıq şəhadətnaməsinin verilməsi qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 9, maddə 918; 2009, № 1, maddələr 32, 34, № 6, maddə 491; 2010, № 12, maddə 1122; 2013, № 5, maddə 583; 2015, № 2, maddələr 227, 237, № 5, maddə 664; 2016, № 6, maddə 1194; 2017, № 10, maddə 1878) aşağıdakı dəyişikliklər edilsin: [^1]
 3.1. adında (hər iki halda) “, gigiyenik sertifikatlarının” sözləri “sertifkatının” sözü ilə əvəz edilsin;
 3.2. 1-ci hissəsi aşağıdakı redaksiyada verilsin:
 “1. “Uyğunluq sertifikatının forması” və “Yeyinti məhsullarına uyğunluq sertifikatının verilməsi Qaydası” təsdiq edilsin (əlavə olunur).”;
@@ -43,3 +43,5 @@ Yeyinti məhsullarının minimum keyfiyyətinə və təhlükəsizliyinə dövlə
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 16 noyabr 2018-ci il
 № 488
+
+[^1]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
