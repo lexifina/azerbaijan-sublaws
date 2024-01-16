@@ -10,7 +10,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.2. həmin qərarla təsdiq edilmiş “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 3.10-cu bəndinin altıncı abzasından “və haqqın” sözləri çıxarılsın.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 27 sentyabr tarixli 158 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 9, maddə 566; 2001-ci il, № 7, maddə 512; 2003-cü il, № 6, maddə 342; 2005-ci il, № 2, maddə 129; 2007-ci il, № 10, maddə 1013; 2008-ci il, № 2, maddə 125) ilə təsdiq edilmiş “Azərbaycan Respublikası ərazisində hüquqi və fiziki şəxslərə məxsus traktor, özüyeriyən maşın və mexanizmlərin texniki vəziyyəti və istismarı üzərində dövlət nəzarəti haqqında Əsasnamə”nin 2.7-ci bəndindən “və ya haqların” sözləri çıxarılsın.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 13 may tarixli 64 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 5, maddə 249) ilə təsdiq edilmiş “Xarici dövlətlərin ali təhsil sahəsində ixtisaslarının tanınması və ekvivalentliyinin müəyyən edilməsi (nostrifikasiyası) Qaydaları”nın 2.1-ci bəndinə aşağıdakı məzmunda üçüncü abzas əlavə edilsin:
-“dövlət rüsumunun ödənilməsi barədə qəbz”.
+“dövlət rüsumunun ödənilməsi barədə qəbz”.[^1]
 5. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 9, maddə 869; 2007-ci il, № 1, maddə 45, № 3, maddə 312, №10, maddə 1021; 2008-ci il, № 2, maddə 116) ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”na aşağıdakı əlavələr və dəyişikliklər edilsin:
 5.1. 6-cı bənddə “kadastrı xidmətləri” sözlərindən sonra “(“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətlər istisna olmaqla)” sözləri əlavə edilsin;
 5.2. 15-ci bənddən “, xarici ölkələrin ali təhsil müəssisələrinin diplomlarının tanınması” sözləri çıxarılsın;
@@ -21,7 +21,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 5.7. 36-cı bənddən “yerləşdirilməsi, ” sözü çıxarılsın;
 5.8. 37-ci bəndin sonuna “(“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətlər istisna olmaqla)” sözləri əlavə edilsin;
 5.9. 39-cu bəndin sonuna “(“Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətlər istisna olmaqla)” sözləri əlavə edilsin;
-6. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918; 2009-cu il, № 1, maddələr 32, 34) ilə təsdiq edilmiş “Yeyinti məhsullarına uyğunluq sertifikatının verilməsi Qaydası”na aşağıdakı əlavə və dəyişiklik edilsin: [^1]
+6. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 sentyabr tarixli 142 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 918; 2009-cu il, № 1, maddələr 32, 34) ilə təsdiq edilmiş “Yeyinti məhsullarına uyğunluq sertifikatının verilməsi Qaydası”na aşağıdakı əlavə və dəyişiklik edilsin: [^2]
 6.1. 2.1-ci bəndin “a” və “b” yarımbəndlərinə müvafiq olaraq aşağıdakı məzmunda doqquzuncu və səkkizinci abzaslar əlavə edilsin:
 “dövlət rüsumunun ödənilməsi barədə qəbz”;
 6.2. 2.18-ci bənddə “xidmətlərin xərci, nəticəsindən asılı olmayaraq, Azərbaycan Respublikası Tarif (qiymət) Şurasının müəyyən etdiyi məbləğdə sifarişçi tərəfindən” sözləri “xidmətlərə görə dövlət rüsumu” sözləri ilə əvəz edilsin.
@@ -35,5 +35,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 10 iyun 2009-cu il
 № 90
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 fevral 2023-cü il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 6 fevral 2023-cü il, “Xalq” qəzeti, 8 fevral 2023-cü il, № 28, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 297)
+2. 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 82)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-ci bənd ləğv edilmişdir.
+[^1]: 3 fevral 2023-cü il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
+[^2]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-ci bənd ləğv edilmişdir.
