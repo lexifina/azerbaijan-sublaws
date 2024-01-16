@@ -10,17 +10,17 @@ Bakı şəhəri, 25 noyabr 2010-cu il
 Təhsil müəssisələrində iaşə və tibbi xidmətinin təşkili Qaydası və Normaları
 1. Ümumi müddəalar
 1.1. “Təhsil müəssisələrində iaşənin və tibbi xidmətin təşkili Qaydası və Normaları” (bundan sonra - Qaydalar) “Təhsil haqqında” Azərbaycan Respublikasının Qanununa əsasən hazırlanmışdır və mülkiyyət formasından və tabeliyindən asılı olmayaraq, bütün təhsil müəssisələrində iaşənin və tibbi xidmətin təşkili məsələlərini tənzimləyir.
-1.2. Bütün təhsil müəssisələrində iaşə və tibb xidməti sanitariya norma və qaydalarına uyğun təşkil olunmalıdır. Təhsil müəssisələrinin rəhbərləri bu Qaydaların tələblərinə əməl edilməsinə görə məsuliyyət daşıyırlar.
+1.2. Bütün təhsil müəssisələrində iaşə və tibb xidməti sanitariya norma və qaydalarına, qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğun təşkil olunmalıdır. Təhsil müəssisələrinin rəhbərləri bu Qaydaların tələblərinə əməl edilməsinə görə məsuliyyət daşıyırlar.[^1]
 2. İaşənin təşkili
 2.1. Təhsil müəssisəsinin tipindən, növündən və tədris müddətindən asılı olaraq, iaşə obyektləri bufet və (və ya) yeməkxana formasında təşkil edilir.
 2.2. Təhsil müəssisəsində iaşə xidməti təhsil müəssisəsi ilə hüquqi və fiziki şəxslər arasında bağlanan müqavilə əsasında qanunvericiyə müvafiq olaraq təşkil olunur.
 2.3. Təhsil müəssisələrində fəaliyyət göstərən iaşə obyektləri aşağıdakılardır:
-- ərzaq xammalı əsasında işləyən yeməkxanalar;
+- qida xammalı əsasında işləyən yeməkxanalar; [^2]
 - yarımfabrikat əsasında işləyən yeməkxanalar;
 - bufet-paylayıcı kimi fəaliyyət göstərən iaşə obyektləri.
 2.4. Bufet və yeməkxanalar üçün qida qəbulu zalları ayrılır. Onların sahəsi qüvvədə olan tikinti və sanitariya normalarına uyğun olmalıdır.
-2.5. Təhsil müəssisələrində fəaliyyət göstərən iaşə obyektlərinin sanitariya-texniki vəziyyəti, xammal və məhsulların saxlanma şəraiti, istehsalat rejimi, istehsalat sahələri, avadanlıqlar və s. sanitariya norma və qaydalarına uyğun olmalıdır.
-2.6. Qida blokunun (mətbəx, ərzaq məhsulları anbarı, qida qəbulu zalı, bufet, yeməkxana) işçiləri işə qəbul edilərkən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən müəyyən edilmiş qaydada ilkin və sonradan dövri tibbi müayinələrdən keçməlidirlər.
+2.5. Təhsil müəssisələrində fəaliyyət göstərən iaşə obyektlərinin sanitariya-texniki vəziyyəti, xammal və məhsulların saxlanma şəraiti, istehsalat rejimi, istehsalat sahələri, avadanlıqlar və s. sanitariya norma və qaydalarına, qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğun olmalıdır.
+2.6. Qida blokunun (mətbəx, qida məhsulları anbarı, qida qəbulu zalı, bufet, yeməkxana) işçiləri işə qəbul edilərkən Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən müəyyən edilmiş qaydada ilkin və sonradan dövri tibbi müayinələrdən keçirilməli, habelə gigiyenik təlimlərə cəlb olunmalıdırlar. İlkin və dövri tibbi müayinələrdən keçməmiş, habelə müxtəlif yoluxucu xəstəliklərin daşıyıcıları olan və ya infeksion xəstəliklərə yoluxmuş əməkdaşların qida blokuna buraxılması qadağandır. [^3]
 Aşağıdakı xəstəlikləri olan şəxslər işə qəbul olunmurlar, işləyənlər isə tam sağalanadək işdən kənarlaşdırılırlar:
 - qarın yatalağı, paratiflər, salmonellyoz, dizenteriya ilə xəstələnmə və basil gəzdirmə;
 - himenolipidoz, enterobioz;
@@ -46,3 +46,10 @@ Təhsil müəssisəsinə xidmət edən tibb işçilərinin əsas vəzifələri a
 - təhsil müəssisəsinin, o cümlədən qida blokunun sanitariya-gigiyena və əksepidemik rejiminə, işçilərin vaxtlı-vaxtında tibbi müayinədən keçməsinə, risk qrupundan olan uşaqların fərdi qidalanmasının təşkilinə gündəlik nəzarət etmək;
 - menyunun təşkilində iştirak etmək;
 - dərs cədvəlinin təşkili zamanı tövsiyələr vermək.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 81)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil müəssisələrində iaşə və tibb xidmətinin təşkili Qaydası və Normaları”nın 1.2-ci bəndin birinci cümləsinə və 2.5-ci bəndə “qaydalarına” sözündən sonra “, qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə” sözləri əlavə edilmişdir.
+[^2]: 12 yanvar 2024-cü il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil müəssisələrində iaşə və tibb xidmətinin təşkili Qaydası və Normaları”nın 2.3-cü bəndin ikinci abzasında və 2.6-cı bəndində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^3]: 12 yanvar 2024-cü il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil müəssisələrində iaşə və tibb xidmətinin təşkili Qaydası və Normaları”nın 2.6-cı bəndin birinci abzasına yeni məzmunda ikinci cümlə əlavə edilmişdir.
