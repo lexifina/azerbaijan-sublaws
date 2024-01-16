@@ -190,7 +190,7 @@ Sıra №-si | Müəssisələrin, bina və qurğuların, tikintinin növlərinin
 1.10. | Tikinti sənayesi və tikinti materiallarının sənayesi müəssisələri | 2,4
 1.11. | Sellüloz-kağız sənayesi müəssisələri | 3,6
 1.12. | Yüngül sənaye müəssisələri | 2,2
-1.13. | Yeyinti sənayesi müəssisələri | 3,0
+1.13. | Qida sənayesi müəssisələri[^5] | 3,0
 1.14. | Tibb sənayesi müəssisələri | 2,2
 1.15. | Mikrobioloji sənaye müəssisələri | 3,0
 2. | Energetika tikintisi
@@ -376,7 +376,7 @@ Sıra №-si | Tikintinin növləri | 4 nömrəli cədvəldə qeyd olunan bölg�
 1.20.6. | tikinti keramikası müəssisələri | 0,5
 1.20.7. | polimer tikinti materialları müəssisələri | 0,6
 1.21. | Yüngül sənaye müəssisələri | 0,7
-1.22. | Yeyinti sənayesi müəssisələri | 0,8
+1.22. | Qida sənayesi müəssisələri[^6] | 0,8
 1.23. | Ət sənayesi müəssisələri, kənd təsərrüfatı məhsullarının ilkin emalı müəssisələri | 0,6
 1.24. | Süd sənayesi müəssisələri, şəkər və konserv zavodları | 0,6
 1.25. | Balıq təsərrüfatı müəssisələri | 0,8
@@ -870,7 +870,7 @@ Sıra №-si | Respublikanın, bölgələrin adları | Təyin olunmuş qış vax
 başlanğıc | son
 1 | 2 | 3 | 4 | 5
 1. | Naxçıvan Muxtar Respublikası | 20.XII | 25.II | 0,8
-2. | Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları[^5] | 20.XII | 25.II | 0,8
+2. | Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları[^7] | 20.XII | 25.II | 0,8
 3. | Daşkəsən və Kəlbəcər rayonları | 1.XII | 20.III | 1,3
 4. | Gədəbəy və Quba rayonları | 15.XII | 10.III | 1
 5. | Qusar rayonu | 25.XII | 1.III | 0,8
@@ -896,4 +896,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     1. | Tikinti-quraşdırma işləri üzrə (təmir-tikinti işləri istisna olmaqla) | 52 | -
     2. | Təmir-tikinti işləri üzrə | 40 | -
     3. | Buraxılış-sazlama işləri üzrə | - | 32
-[^5]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti-quraşdırma işlərinin qış vaxtında yerinə yetirilməsi ilə əlaqədar olan əlavə xərclərin smeta normaları toplusu”nun 4 nömrəli cədvəlinin 2-ci hissəsinin “Respublikanın, bölgələrin adları” sütununda “Yuxarı Qarabağ” sözləri “Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları” sözləri ilə əvəz edilmişdir.
+[^5]: 12 yanvar 2024-cü il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müvəqqəti bina və qurğuların tikintisi üzrə sərflərin smeta normaları toplusu”na 1 nömrəli əlavə “Titul müvəqqəti bina və qurğuların tikintisi üzrə xərclərin smeta normaları”nın 1.13-cü bəndində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^6]: 12 yanvar 2024-cü il tarixli 17 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti-quraşdırma işlərinin qış vaxtında yerinə yetirilməsi ilə əlaqədar olan əlavə xərclərin smeta normaları toplusu”nun 1 nömrəli cədvəlinin 1.22-ci bəndində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^7]: 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti-quraşdırma işlərinin qış vaxtında yerinə yetirilməsi ilə əlaqədar olan əlavə xərclərin smeta normaları toplusu”nun 4 nömrəli cədvəlinin 2-ci hissəsinin “Respublikanın, bölgələrin adları” sütununda “Yuxarı Qarabağ” sözləri “Xankəndi şəhəri, Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Şuşa və Tərtər rayonları” sözləri ilə əvəz edilmişdir.
