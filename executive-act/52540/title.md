@@ -16,7 +16,7 @@ Qaydası
 1.1. Bu Qayda “Poçt haqqında” Azərbaycan Respublikası Qanununun 4.1.3-cü maddəsinə uyğun olaraq dövlət poçt ödənişi nişanlarının hazırlanması, nominal dəyərinin və tirajının təsdiq edilməsi, onların nəşri, dövriyyəyə buraxılması və dövriyyədən çıxarılması qaydalarını müəyyən edir.
 1.2. Bu Qaydada aşağıdakı anlayışlardan istifadə olunmuşdur:
 1.2.1. dövlət poçt ödənişi nişanları (bundan sonra - DPÖN) - poçt markaları, zərflərin və poçt kartlarının üzərində mətbəə üsulu ilə həkk edilmiş poçt markaları, dövlət poçt ödənişi nişanlarına bərabər tutulan markalayıcı maşının həkki;
-1.2.2. DPÖN-ün nominal dəyəri – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra - Nazirlik) strukturuna daxil olmayan tabeliyindəki “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti (bundan sonra - milli poçt operatoru) tərəfindən Azərbaycan Respublikası Tarif (qiymət) Şurasının qərarı ilə müəyyən edilmiş tariflərə uyğun olaraq, ərəb rəqəmləri və latın hərfləri ilə milli valyutada DPÖN-ün üzərində qeyd edilən dəyər;
+1.2.2. DPÖN-ün nominal dəyəri – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra - Nazirlik) strukturuna daxil olmayan tabeliyindəki “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti (bundan sonra - milli poçt operatoru) tərəfindən Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Nazirlik tərəfindən müəyyən edilmiş tariflərə uyğun olaraq, ərəb rəqəmləri və latın hərfləri ilə milli valyutada DPÖN-ün üzərində qeyd edilən dəyər;[^1]
 1.2.3. DPÖN-lərin dövriyyəyə buraxılması – bu Qaydaya uyğun olaraq hazırlanmış DPÖN-lərin istifadəyə verilməsi;
 1.2.4. DPÖN-lərin dövriyyədən çıxarılması – “Poçt haqqında” Azərbaycan Respublikasının Qanununa və bu Qaydaya uyğun olaraq DPÖN-lərin istifadədən çıxarılması;
 1.2.5. Milli poçt operatoru – Nazirlik tərəfindən universal poçt və poçt-maliyyə xidmətləri göstərilməsi üçün təyin olunmuş poçt operatoru.
@@ -69,7 +69,7 @@ Qaydası
 5.5. Milli poçt operatoru DPÖN-ləri bu Qaydanın 2.3.1-ci yarımbəndində nəzərdə tutulan halda aidiyyəti dövlət orqanı ilə razılaşdırmaqla, bu Qaydanın 2.3.2-ci yarımbəndində nəzərdə tutulan halda isə aidiyyəti beynəlxalq təşkilatların təklifləri (tövsiyələri) nəzərə alınmaqla hazırlayır.
 5.6. Milli poçt operatoru DPÖN-ləri bu Qaydanın 2.3.3-cü və 2.3.4-cü yarımbəndlərində nəzərdə tutulan hüquq subyektləri ilə müqavilə bağladıqdan və həmin subyektlər tərəfindən müqavilə üzrə ödənişlər həyata keçirildikdən sonra hazırlayır.
 6. DPÖN-lərin nominal dəyəri
-6.1. DPÖN-lərin nominal dəyəri Azərbaycan Respublikası Tarif (qiymət) Şurasının qərarı ilə müəyyən edilmiş tariflərə uyğun olaraq müəyyən edilir.
+6.1. DPÖN-lərin nominal dəyəri Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Nazirlik tərəfindən müəyyən edilmiş tariflərə uyğun olaraq müəyyən edilir.
 6.2. Bu Qaydanın 6.1-ci bəndinə uyğun olaraq, milli poçt operatoru DPÖN-lərin nominal dəyəri barədə bu Qaydanın 2.3.1-ci yarımbəndində nəzərdə tutulan halda aidiyyəti dövlət orqanını, bu Qaydanın 2.3.2-ci-2.3.4-cü yarımbəndlərində nəzərdə tutulan hallarda isə, müvafiq olaraq, müraciət edən subyektləri məlumatlandırır.
 6.3. DPÖN-lərin nominal dəyəri, bu Qaydanın 3-cü hissəsinə müvafiq olaraq, Planın təsdiq edilməsi ilə təsdiq edilir.
 7. DPÖN-lərin tirajı
@@ -90,7 +90,7 @@ Qaydası
 10. DPÖN-lərin dövriyyədən çıxarılması
 10.1. DPÖN-lər milli poçt operatorunun müraciəti ilə bu Qaydanın 3-cü hissəsinə uyğun olaraq, təsdiq edilən Plan əsasında dövriyyədən çıxarılır.
 10.2. Milli poçt operatoru DPÖN-lərin dövriyyədən çıxarılması məqsədi ilə aşağıdakı hallarda Nazirliyə müraciət edir:
-10.2.1. Azərbaycan Respublikası Tarif (qiymət) Şurasının qərarı ilə müəyyən edilmiş tariflərə uyğun olaraq, DPÖN-ün nominal dəyərinin yenidən qiymətləndirilməsi aparıldıqda;
+10.2.1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Nazirlik tərəfindən müəyyən edilmiş tariflərə uyğun olaraq, DPÖN-ün nominal dəyərinin yenidən qiymətləndirilməsi aparıldıqda;
 10.2.2. DPÖN-lər yararsız vəziyyətə düşdükdə.
 10.3. DPÖN-lərin dövriyyədən çıxarılması milli poçt operatorunun təklifləri ilə Azərbaycan Respublikasının rəqəmsal inkişaf və nəqliyyat nazirinin müvafiq əmri əsasında “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununun 7-ci maddəsinə uyğun olaraq həyata keçirilir.
 11. Yekun müddəalar
@@ -211,3 +211,8 @@ YEKUN
 3. Sifarişçi bu Aktı imzalamaqla təhvil aldığı məhsulların yararlı, qüsursuz və razılaşdırılmış keyfiyyətdə olduğunu bəyan edir.
 “İcraçı” “Azərpoçt” MMC | “Sifarişçi” “_______”
 İdarə Heyətinin sədri ________________________ (imza, möhür) | _______________ _______________ ________________________ (imza, möhür)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 yanvar 2024-cü il tarixli 3-27/3-7-2/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401127372, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 yanvar 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 yanvar 2024-cü il tarixli 3-27/3-7-2/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401127372, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 yanvar 2024-cü il) ilə “Dövlət poçt ödənişi nişanlarının hazırlanması, nominal dəyərinin və tirajının təsdiq edilməsi, onların nəşri, dövriyyəyə buraxılması və dövriyyədən çıxarılması Qaydası”nın 1.2.2-ci yarımbəndində, 6.1-ci bəndində və 10.2.1-ci yarımbəndində “Azərbaycan Respublikası Tarif (qiymət) Şurasının qərarı ilə” sözləri “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Nazirlik tərəfindən” sözü ilə əvəz edilmişdir.
