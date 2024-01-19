@@ -28,7 +28,7 @@ QAYDASI
 1.2.7. Kommunal Xidmətlər Vahid İnformasiya Sistemi (bundan sonra -Sistem) – kommunal sahədə idarəetmənin təmin edilməsi üçün zəruri olan məlumatların toplanıldığı və emal edildiyi informasiya sistemlərinin və ehtiyatlarının inteqrasiyasını, monitorinqlərin və analitik təhlillərin aparılmasını, proqnozların hazırlanmasını və qeyd olunan sahədə elektron xidmətlərin mərkəzləşdirilmiş qaydada göstərilməsini təmin edən informasiya sistemi;
 1.2.8. qaz təchizatı layihəsi – tikinti obyektindən qazpaylayıcı şəbəkənin qoşulma nöqtəsinədək qaz xətlərinin tikintisinə (çəkilməsinə) və ya əlavə qaz həcmi alınmasına dair layihə sənədləri.
 1.3. Bu Qaydanın məqsədləri üçün istifadə olunan digər anlayışlar “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulan mənaları ifadə edir.
-1.4. Hər bir sifarişçinin bu Qaydanın tələblərinə uyğun olaraq qazpaylayıcı şəbəkəyə qoşulma hüququ vardır.
+1.4. Hər bir sifarişçinin (“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 10-1-ci hissəsi nəzərə alınmaqla) bu Qaydanın tələblərinə uyğun olaraq qazpaylayıcı şəbəkəyə qoşulma hüququ vardır. [^1]
 1.5. Bu Qaydanın 1.1.1-ci yarımbəndində nəzərdə tutulan tikinti obyektlərinin mövcud qazpaylayıcı şəbəkəyə texnoloji qoşulmasına görə qaz qurğusunun istifadəçiləri qaz paylayıcısına Azərbaycan Respublikası Tarif (qiymət) Şurasının müəyyən etdiyi məbləğdə qoşulma xidmətinə görə ödəniş etməlidirlər.
 1.6. Bu Qaydanın 1.1.3-cü yarımbəndində nəzərdə tutulan tikinti obyektlərinin qaz təchizatı üçün layihələndirmə və tikinti obyektlərindən qazpaylayıcı şəbəkənin qoşulma nöqtəsinədək tikinti-quraşdırma işləri istehlakçının seçdiyi podratçı və ya qaz paylayıcısı tərəfindən istehlakçının vəsaiti, dövlət sifarişi olduğu halda isə dövlətin vəsaiti hesabına həyata keçirilir. Ərazi planlaşdırılması sənədləri təsdiq edilməyən ərazilərdə tikinti obyektlərinin qazpaylayıcı şəbəkəyə fiziki qoşulmasına görə qaz qurğusunun istifadəçiləri qaz paylayıcısına Azərbaycan Respublikası Tarif (qiymət) Şurasının müəyyən etdiyi məbləğdə qoşulma xidmətinə görə ödəniş etməlidirlər.
 1.7. Bu Qaydanın 1.1.2-ci yarımbəndində nəzərdə tutulan tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması bu Qaydanın 1.6-cı bəndinə uyğun olaraq həyata keçirilir.
@@ -127,3 +127,8 @@ SİYAHISI
 17. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti.
 18. Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi.
 19. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+18 yanvar 2024-cü il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 yanvar 2024-cü il, “Xalq” qəzeti, 20 yanvar 2024-cü il, № 12)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 yanvar 2024-cü il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması və ya əlavə qaz həcmi alması Qaydası”nın 1.4-cü bəndinə “sifarişçinin” sözündən sonra “(“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 10-1-ci hissəsi nəzərə alınmaqla)” sözləri əlavə edilmişdir.
