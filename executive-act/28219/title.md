@@ -61,7 +61,7 @@ Q A Y D A L A R I
 4.1.11. insan alverçilərinin, habelə insan alveri qurbanlarının gömrük sərhədindən keçməsinin qarşısını qanunvericilikdə nəzərdə tutulmuş qaydada almaq;
 4.1.12. gömrük ərazisinə gətirilən mallara münasibətdə istehlakçılarının hüquqlarının müdafiəsi üzrə tədbirlərin həyata keçirilməsində müvafiq dövlət orqanlarına yardım göstərmək;
 4.1.13. gömrük işini həyata keçirərkən şəxslərin hüquqlarının və maraqlarının qorunması üzrə tədbirlər görmək;
-4.1.14. milli və xarici valyutanın, digər valyuta sərvətlərinin gömrük sərhədindən müvafiq qanunvericiliyə uyğun olaraq keçirilməsinə nəzarət etmək, habelə Məcəllə ilə müəyyənləşdirilmiş hallarda valyuta nəzarətini həyata keçirmək;
+4.1.14. milli valyuta və valyuta sərvətlərinin gömrük sərhədindən müvafiq qanunvericiliyə uyğun olaraq keçirilməsinə nəzarət etmək, habelə Məcəllə ilə müəyyənləşdirilmiş hallarda valyuta nəzarətini həyata keçirmək;[^1]
 4.1.15. müasir texnologiyalardan və avadanlıqdan istifadə etməklə, gömrük işi sahəsində riskləri idarəetmə sistemi əsasında gömrük nəzarətini təkmilləşdirmək;
 4.1.16. qanunvericiliklə müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 5. Keşik çəkməni (patrulluğu) və gömrük müşahidəsini aparan gömrük orqanının vəzifəli şəxsinin hüquqları
@@ -77,3 +77,8 @@ Q A Y D A L A R I
 5.1.9. gömrük qanunvericiliyində nəzərdə tutulmuş başqa hüquqlardan istifadə etmək.
 6. Yekun müddəalar
 Gömrük qanunvericiliyində müəyyən edilmiş hallar istisna olmaqla, gömrük orqanlarının vəzifəli şəxslərinin keşik çəkmə (patrulluq) və gömrük müşahidəsini aparmaq hüququ məhdudlaşdırıla bilməz.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 dekabr 2023-cü il tarixli 3-33/3-2-000001/2023 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312300001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 dekabr 2023-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 dekabr 2023-cü il tarixli 3-33/3-2-000001/2023 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312300001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 dekabr 2023-cü il) ilə “Gömrük orqanlarının vəzifəli şəxsləri tərəfindən keşik çəkmənin (patrulluğun) və gömrük müşahidəsinin aparılması Qaydaları”nın 4.1.14-cü yarımbəndində “və xarici valyutanın, digər” sözləri “valyuta və” sözləri ilə əvəz olunmuşdur.
