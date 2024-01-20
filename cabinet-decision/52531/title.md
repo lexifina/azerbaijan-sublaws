@@ -14,8 +14,8 @@ S T R U K T U R U
 1. Azərbaycan Milli Elmlər Akademiyası Rəyasət Heyətinin Aparatı.
 2. Azərbaycan Milli Elmlər Akademiyasının elmi müəssisələri:
 2.1. Respublika Seysmoloji Xidmət Mərkəzi;
-2.2. Abbasqulu Ağa Bakıxanov adına Tarix İnstitutu;
-2.3. Arxeologiya, Etnoqrafiya və Antropologiya İnstitutu;
+2.2. Abbasqulu Ağa Bakıxanov adına Tarix və Etnologiya İnstitutu;
+2.3. Arxeologiya və Antropologiya İnstitutu;[^1]
 2.4. Akademik Ziya Bünyadov adına Şərqşünaslıq İnstitutu;
 2.5. Fəlsəfə və Sosiologiya İnstitutu;
 2.6. Nizami Gəncəvi adına Ədəbiyyat İnstitutu;
@@ -39,3 +39,11 @@ S T R U K T U R U
 6.1. Humanitar Tədqiqatlar İnstitutu;
 6.2. Diyarşünaslıq İnstitutu;
 6.3. Nizami Gəncəvi Mərkəzi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 yanvar 2024-cü il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 yanvar 2024-cü il, “Xalq” qəzeti, 23 yanvar 2024-cü il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 97)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 yanvar 2024-cü il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının strukturu”nun 2.2-ci və 2.3-cü bəndləri yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.2. Abbasqulu Ağa Bakıxanov adına Tarix İnstitutu;
+    2.3. Arxeologiya, Etnoqrafiya və Antropologiya İnstitutu;
