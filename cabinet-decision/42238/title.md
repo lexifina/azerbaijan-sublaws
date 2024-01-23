@@ -6,7 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.2. 9-cu hissənin cədvəlinə “Tender təklifinin təqdim olunduğu tarixi və vaxtı” sütunundan sonra “Malgöndərənlərin (podratçıların) mikro, kiçik, orta və iri sahibkarlıq subyektlərinə aid olması ilə bağlı məlumat” sütunu əlavə edilsin.
 2. “Güzəştlərin tətbiqi Qaydasının, Malların (işlərin və xidmətlərin) qiymətlərində dəyişikliklərin satınalma müqaviləsinə təsirinin hesablanması üsulunun təsdiq edilməsi və bölünən hissələrin məbləğinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 28 oktyabr tarixli 165 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 10, maddə 648; 2016, № 7, maddə 1364) aşağıdakı dəyişikliklər edilsin:
 2.1. adından “, Malların (işlərin və xidmətlərin) qiymətlərində dəyişikliklərin satınalma müqaviləsinə təsirinin hesablanması üsulunun təsdiq edilməsi” sözləri çıxarılsın;
-2.2. 2-ci hissə ləğv edilsin.
+2.2. 2-ci hissə ləğv edilsin.[^1]
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 28 fevral tarixli 34 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 2, maddə 149) ilə təsdiq edilmiş “Mallar (işlər və xidmətlər) üzrə satınalma müqaviləsinin nümunəsi”ndə aşağıdakı dəyişikliklər edilsin:
 3.1. preambulaya “malların (işlərin və xidmətlərin)” sözlərindən sonra “dövlət vəsaiti hesabına” sözləri əlavə edilsin;
 3.2. 13.1-ci bənddə “30” rəqəmi “15” rəqəmi ilə əvəz edilsin;
@@ -18,12 +18,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.5. 14.1-ci bəndə aşağıdakı məzmunda üçüncü cümlə əlavə edilsin:
 “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun 40.9-3-cü maddəsi nəzərə alınmaqla, satınalma müqaviləsinin yerinə yetirilməsinin təminatının məbləği müqavilənin ümumi məbləğinin 2-5 faizi həcmində müəyyən olunur.”;
 3.6. 16-cı hissənin birinci cümləsinə “halda” sözündən sonra “tender təklifində göstərilən subpodratçı ilə” sözləri əlavə edilsin və həmin hissəyə aşağıdakı məzmunda yeddinci cümlə əlavə edilsin:
-“Satınalma müqaviləsinin icrasına subpodratçılar cəlb olunduğu halda, submüqavilələrin ümumi dəyərinin 20 faizdən az olmayan hissəsinin icrası Azərbaycan Respublikasında qeydiyyatdan keçmiş mikro, kiçik və orta sahibkarlıq subyektlərinə həvalə olunmalıdır.”.[^1]
+“Satınalma müqaviləsinin icrasına subpodratçılar cəlb olunduğu halda, submüqavilələrin ümumi dəyərinin 20 faizdən az olmayan hissəsinin icrası Azərbaycan Respublikasında qeydiyyatdan keçmiş mikro, kiçik və orta sahibkarlıq subyektlərinə həvalə olunmalıdır.”.[^2]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 4 aprel 2019-cu il
 № 149
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2024-cü il, “Xalq” qəzeti, 10 yanvar 2024-ci il, № 3)
+2. 23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2024-cü il, “Xalq” qəzeti, 24 yanvar 2024-ci il, № 14, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 105)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
+[^1]: 23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.

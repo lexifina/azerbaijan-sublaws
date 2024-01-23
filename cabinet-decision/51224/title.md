@@ -70,7 +70,7 @@ Enerji menecment sisteminə dair Tələblər
 3.7.4. təsərrüfat subyekti enerji siyasəti, məqsəd və hədəflərlə, habelə tədbirlər planı ilə uyğunluğun təmin edilməsi məqsədilə enerji istehlakında xüsusi payı olan sahələr üzrə müvafiq tədbirləri həyata keçirir;
 3.7.5. təsərrüfat subyektinin enerji istehlakı göstəricilərinə təsir edə biləcək bina, qurğu, avadanlıq, sistem, o cümlədən texnoloji proseslərin modifikasiya, rekonstruksiya və ya tikintisi məqsədilə aparılan layihələndirmələr zamanı enerji effektivliyinin artırılması imkanları nəzərə alınır;
 3.7.6. təsərrüfat subyektinin enerji effektivliyi, enerjidən istifadə və enerji istehlakı göstəricilərinə təsir edə biləcək enerji istehlak edən malların (işlərin və xidmətlərin) satın alınması məqsədilə təsərrüfat subyekti, həmin malların (işlərin və xidmətlərin) enerji istehlakı göstəricilərinin qiymətləndirilməsi meyarlarını müəyyən və tətbiq edir;
-3.7.7. satınalma prosedurunda enerji istehlakı göstəricilərinin təkliflərin qiymətləndirməsi meyarlarından biri olması barədə malgöndərənlərə (podratçılara) məlumat verilir;
+3.7.7. satınalma prosedurunda enerji istehlakı göstəricilərinin təkliflərin qiymətləndirməsi meyarlarından biri olması barədə təchizatçılara məlumat verilir;[^1]
 3.7.8. tətbiq olunan EMS və onun nəticəsində əldə edilən nailiyyətlərin izlənməsi, EMS-in işlək vəziyyətdə saxlanması və daim təkmilləşdirilməsi məqsədilə təsərrüfat subyekti tərəfindən daim sənədləşdirmə aparılır, dövri və illik hesabatlar hazırlanır;
 3.7.9. təsərrüfat subyektində tətbiq olunan EMS və bu sahədə əldə edilmiş nəticələrə dair illik hesabatlar sorğu edildiyi təqdirdə hər hesabat ilindən sonra gələn növbəti ilin yanvar ayının sonuna qədər Azərbaycan Respublikasının Energetika Nazirliyinə təqdim edilir.
 3.8. EMS-in tətbiqi ilə bağlı fəaliyyətin qiymətləndirilməsinə dair aşağıdakılar həyata keçirilir:
@@ -87,3 +87,8 @@ Enerji menecment sisteminə dair Tələblər
 3.8.7. təsərrüfat subyektinin rəhbərliyi tərəfindən təsərrüfat subyektində tətbiq olunan EMS-in təhlili aparılır və təhlilin nəticəsində EMS-in təkmilləşdirilməsi imkanlarını və müvafiq dəyişikliklərin edilməsini nəzərdə tutan qərarlar verilir.
 3.9. Fəaliyyətin qiymətləndirilməsi nəticəsində uyğunsuzluqlar müəyyən edildiyi zaman təsərrüfat subyekti onların səbəblərini müəyyən etməklə nəticələrin aradan qaldırılması və bu uyğunsuzluqların təkrar olunmaması məqsədilə müvafiq tədbirlər görür.
 3.10. Təsərrüfat subyekti EMS-in uyğunluğunu təmin edir, səmərəliliyini daim artırır və enerji effektivliyi, enerjidən istifadə və enerji istehlakı göstəricilərinin daim yaxşılaşdığını nümayiş etdirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2024-cü il, “Xalq” qəzeti, 24 yanvar 2024-ci il, № 14, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 105)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji menecment sisteminə dair Tələblər”in 3.7.7-ci yarımbəndində “malgöndərənlərə (podratçılara)” sözləri “təchizatçılara” sözü ilə əvəz edilmişdir.
