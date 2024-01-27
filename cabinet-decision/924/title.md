@@ -21,7 +21,7 @@ SİYAHISI
 8. Hərbiləşdirilmiş mühafizə xidmətlərində bütün növ peşə və vəzifələr.
 9. Silah və sursatın daşınmasına, tətbiq edilməsinə və saxlanmasına icazəsi olan bütün növ peşə və vəzifələr.
 10. Müdafiə, təhlükəsizlik, məhkəmə və hüquq mühafizə orqanlarında bütün növ peşə və vəzifələr.
-11. Bütün müəssisələrdə və bank sistemində xəzinə müdirləri, xəzinədarlar və nağd pul əməliyyatları ilə məşğul olan mühasib və nəzarətçilər.
+11. Bütün müəssisələrdə və banklarda xəzinə müdirləri, xəzinədarlar və nağd pul əməliyyatları ilə məşğul olan mühasib və nəzarətçilər.[^3]
 12. İnkassatorlar.
 13. Qazxilasetmə xidmətinin, açıq qaz və neft fəvvarələrinin qarşısının alınması və aradan qaldırılması üzrə dağxilasetmə komandalarının, yanğından mühafizə xidmətinin bütün növ peşə və vəzifələri.
 14. Neft-qaz sənayesi müəssisələrində bilavasitə istehsalat prosesi ilə bağlı bütün növ peşə vəzifələr üzrə işçilər.
@@ -35,7 +35,9 @@ Göstərilən müddət başa çatdıqdan sonra bu xəstələr, 9 və 10-cu bənd
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 fevral 2008-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 2, maddə 123)
 2. 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 oktyabr 2018-ci il, № 235, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 10, maddə 2164)
+3. 25 yanvar 2024-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 yanvar 2024-cü il, “Azərbaycan” qəzeti, 28 yanvar 2024-cü il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 113)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 fevral 2008-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkoloji xəstələr üçün fəaliyyət məhdudiyyəti nəzərdə tutulmuş peşə növlərinin və vəzifələrin Siyahısı və məhdudiyyətin müddəti”nin 2-ci bəndində “narkotik” sözündən sonra “vasitələrin və psixotrop” sözləri əlavə edilmişdir.
 [^2]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkoloji xəstələr üçün fəaliyyət məhdudiyyəti nəzərdə tutulmuş peşə növlərinin və vəzifələrin Siyahısı və məhdudiyyətin müddəti”nin 5-ci hissəsində “uşaq” sözü “təhsil” sözü ilə əvəz edilmişdir.
+[^3]: 25 yanvar 2024-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Narkoloji xəstələr üçün fəaliyyət məhdudiyyəti nəzərdə tutulmuş peşə növlərinin və vəzifələrin Siyahısı və məhdudiyyətin müddəti”nin 1-ci hissəsinin 11-ci bəndində “bank sistemində” sözləri “banklarda” sözü ilə əvəz edilmişdir.
