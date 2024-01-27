@@ -142,8 +142,8 @@ Göstəricinin adı | İlin əvvəlinə qalıq | Aktiv və passivlərin dəyişm
 1. kapitalda iştirakı təmin edən qiymətli kağızlar
 - banklar
 - digər sektorlar
-2. qiymətli borc kağızları
-- istiqrazlar və digər qiymətli borc kağızları
+2. borc qiymətli kağızları[^5]
+- istiqrazlar və digər borc qiymətli kağızları
 - pul-kredit tənzimləmə orqanları
 - dövlət idarəetmə orqanları sektoru
 - banklar
@@ -207,7 +207,7 @@ Göstəricinin adı | İlin əvvəlinə qalıq | Aktiv və passivlərin dəyişm
 - banklarda
 - qiymətli kağızlar
 - nizamnamə kapitalı
-- istiqrazlar və digər qiymətli borc kağızı
+- istiqrazlar və digər borc qiymətli kağızı
 - pul bazarının alətləri
 - törəmə maliyyə alətləri (netto)
 5. digər tələblər
@@ -219,8 +219,8 @@ Göstəricinin adı | İlin əvvəlinə qalıq | Aktiv və passivlərin dəyişm
 1. kapitalda iştirakı təmin edən qiymətli kağızlar
 - banklar
 - digər sektorlar
-2. qiymətli borc kağızları
-- istiqrazlar və digər qiymətli borc kağızları
+2. borc qiymətli kağızları
+- istiqrazlar və digər borc qiymətli kağızları
 - pul-kredit tənzimləmə orqanları
 - dövlət idarəetmə orqanları sektoru
 - banklar
@@ -277,10 +277,14 @@ Göstəricinin adı | İlin əvvəlinə qalıq | Aktiv və passivlərin dəyişm
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 avqust 2016-cı il tarixli 312 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 27 avqust 2016-cı il, № 187, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, №8, maddə 1449)
 2. 21 dekabr 2017-ci il tarixli 583 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 dekabr 2017-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №12, II kitab, maddə 2530)
+3. 25 yanvar 2024-cü il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 yanvar 2024-cü il, “Azərbaycan” qəzeti, 28 yanvar 2024-ci il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 112)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 avqust 2016-cı il tarixli 312 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəyə “Bankı,” sözündən sonra “Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası,” sözləri əlavə edilmişdir, “Beynəlxalq metodologiyaya uyğun olaraq ölkənin icmal xarici borcu və beynəlxalq investisiyalar statistikasının təşkili, ümumiləşdirilməsi və yayılması mexanizmlərinin təkmilləşdirilməsi ilə bağlı Azərbaycan Respublikasının Mərkəzi Bankı, Azərbaycan Respublikasının Dövlət Neft Fondu və mərkəzi icra hakimiyyəti orqanları arasında vəzifə bölgüsü”nün “İcraçılar” sütununun 4.3-cü, 4.6-cı və 10.5-ci bəndlərində “Qiymətli Kağızlar üzrə Dövlət Komitəsi” sözləri “Maliyyə Bazarlarına Nəzarət Palatası” sözləri ilə əvəz edilmişdir və “İcmal xarici borc və beynəlxalq investisiyalar statistikasının təşkili, ümumiləşdirilməsi və yayılması üzrə məlumatların təşkilatlararası mübadiləsi cədvəli”nin “Məlumatları göndərən” sütununun 9-cu və 10-cu hissələrində “Qiymətli Kağızlar üzrə Dövlət Komitəsi” sözləri “Maliyyə Bazarlarına Nəzarət Palatası” sözləri ilə əvəz edilmişdir.
     21 dekabr 2017-ci il tarixli 583 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 1-ci hissəsi ilə təsdiq edilmiş “Beynəlxalq metodologiyaya uyğun olaraq ölkənin icmal xarici borcu və beynəlxalq investisiyalar statistikasının təşkili, ümumiləşdirilməsi və yayılması mexanizmlərinin təkmilləşdirilməsi ilə bağlı Azərbaycan Respublikasının Mərkəzi Bankı, Azərbaycan Respublikasının Dövlət Neft Fondu və mərkəzi icra hakimiyyəti orqanları arasında vəzifə bölgüsü”ndə “1.1.1.1.” rəqəmləri “1.” rəqəmi ilə əvəz edilmişdir.
+    25 yanvar 2024-cü il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədən “Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası,” sözləri çıxarılmışdır.
+    25 yanvar 2024-cü il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Beynəlxalq metodologiyaya uyğun olaraq ölkənin icmal xarici borcu və beynəlxalq investisiyalar statistikasının təşkili, ümumiləşdirilməsi və yayılması mexanizmlərinin təkmilləşdirilməsi ilə bağlı Azərbaycan Respublikasının Mərkəzi Bankı, Azərbaycan Respublikasının Dövlət Neft Fondu və mərkəzi icra hakimiyyəti orqanları arasında vəzifə bölgüsü”nün “İcraçılar” sütununun 4.3-cü və 4.6-cı bəndlərindən “, Maliyyə Bazarlarına Nəzarət Palatası” sözləri, 10.5-ci bəndindən “Maliyyə Bazarlarına Nəzarət Palatası,” sözləri çıxarılmışdır.
 [^2]: [*] 1-3 nömrəli əlavələr dərc edilmir.
 [^3]: 21 dekabr 2017-ci il tarixli 583 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-cı hissə ləğv edilmişdir.
 [^4]: 21 dekabr 2017-ci il tarixli 583 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 2-ci hissəsi ilə təsdiq edilmiş “Beynəlxalq standartlara uyğun xarici borc statistikası və beynəlxalq investisiyalar balansına daxil olan göstəricilərin siyahısı və strukturu” yeni redaksiyada təsdiq edilmişdir.
+[^5]: 25 yanvar 2024-cü il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Beynəlxalq standartlara uyğun xarici borc statistikası və beynəlxalq investisiyalar balansına daxil olan göstəricilərin siyahısı və strukturu”nun “2. Beynəlxalq investisiyalar balansına daxil olan göstəricilərin strukturu və siyahısı” cədvəlinin “Göstəricinin adı” sütununda hər beş halda “qiymətli borc” sözləri “borc qiymətli” sözləri ilə əvəz edilmişdir.
