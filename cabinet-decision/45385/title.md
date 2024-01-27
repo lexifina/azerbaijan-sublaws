@@ -40,7 +40,7 @@ QAYDASI
 3.6.2. şəhadətnamədə yazılan məlumatlarda yanlışlıq və ya səhv aşkar edildikdə;
 3.6.3. şəhadətnamə yararsız hala düşdükdə.
 3.7. Şəhadətnamə itirildikdə onun dublikatı verilir.
-3.8. Xidmət Bu Qaydanın 2.1-ci bəndində qeyd olunan qurumlar tərəfindən hazırlığın və ya yenidən hazırlığın keçirilməsinə dair verilmiş şəhadətnamələr haqqında məlumatlar əsasında həmin şəhadətnamələrin ölkə üzrə vahid uçotunu aparır.
+3.8. Hazırlıq və yenidən hazırlıq keçmiş operatorun məsul şəxsi (məsul şəxsləri), həmçinin beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülər və onlara verilmiş şəhadətnamələr barədə məlumatlar Azərbaycan Respublikası Prezidentinin 2022-ci il 30 dekabr tarixli 1956 nömrəli Fərmanı ilə təsdiq edilmiş “AYNA” informasiya sistemi haqqında Əsasnamə”yə uyğun olaraq “AYNA” informasiya sisteminə daxil edilir. Hazırlıq və yenidən hazırlıq keçmiş operatorun məsul şəxsinin (məsul şəxslərinin), həmçinin beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin və onlara verilmiş şəhadətnamələrin uçotu “AYNA” informasiya sistemi vasitəsilə təmin edilir.[^1]
  | “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin (şəxslərinin), habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının keçirilməsi Qaydası”na 1 nömrəli əlavə
 Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin (şəxslərinin) peşəkarlıq səriştəsinə dair
 PROQRAM
@@ -129,9 +129,9 @@ cəmi (saat) | nəzəri hissə (mühazirələr) (saat) | praktiki hissə (saat)
 11. Hüquq, vəzifə və məsuliyyət
 11.1. | - daşıyıcıların və sürücülərin hüquq, vəzifələri və məsuliyyəti | 2 | 2 | -
 12. Yük avtonəqliyyat vasitəsində və ya yük avtonəqliyyat vasitəsinin simulyatorunda (avtotrenajorunda) sürmə təlimi
-12.1.[^1] | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət; - ekoloji səmərəliliyin təmin edilməsi, yanacaq sərfiyyatının azaldılması və yanacağa qənaət məqsədilə yük avtonəqliyyat vasitələrinin “ekosürmə” üsulu ilə idarə edilməsi | 7 | 2 | 5
+12.1.[^2] | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət; - ekoloji səmərəliliyin təmin edilməsi, yanacaq sərfiyyatının azaldılması və yanacağa qənaət məqsədilə yük avtonəqliyyat vasitələrinin “ekosürmə” üsulu ilə idarə edilməsi | 7 | 2 | 5
  | İmtahan | 2 | - | -
- | Cəmi[^2] | 81 | 63 | 16
+ | Cəmi[^3] | 81 | 63 | 16
  | “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin (şəxslərinin), habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının keçirilməsi Qaydası”na 3 nömrəli əlavə
 Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair
 PROQRAM
@@ -169,18 +169,22 @@ cəmi (saat) | nəzəri hissə (mühazirələr) (saat) | praktiki hissə (saat)
 12. Hüquq, vəzifə və məsuliyyət
 12.1. | - daşıyıcıların, sürücülərin, sərnişinlərin hüquq, vəzifələri və məsuliyyəti | 2,5 | 2,5 | -
 13. Sərnişin avtonəqliyyat vasitəsində və ya avtobus simulyatorunda (avtotrenajorunda) sürmə təlimi
-13.1.[^3] | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət; - ekoloji səmərəliliyin təmin edilməsi, yanacaq sərfiyyatının azaldılması və yanacağa qənaət məqsədilə avtobusların “ekosürmə” üsulu ilə idarə edilməsi | 7 | 2 | 5
+13.1.[^4] | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət; - ekoloji səmərəliliyin təmin edilməsi, yanacaq sərfiyyatının azaldılması və yanacağa qənaət məqsədilə avtobusların “ekosürmə” üsulu ilə idarə edilməsi | 7 | 2 | 5
  | İmtahan | 2 | - | -
- | Cəmi[^4] | 68 | 52 | 14
+ | Cəmi[^5] | 68 | 52 | 14
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 noyabr 2021-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1285)
+2. 25 yanvar 2024-cü il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 yanvar 2024-cü il, “Azərbaycan” qəzeti, 28 yanvar 2024-ci il, № 18)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 2 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə 12.1-ci bənd yeni redaksiyada verilmişdir.
+[^1]: 25 yanvar 2024-cü il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin (şəxslərinin), habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının keçirilməsi Qaydası”nın 3.8-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.8. Xidmət Bu Qaydanın 2.1-ci bəndində qeyd olunan qurumlar tərəfindən hazırlığın və ya yenidən hazırlığın keçirilməsinə dair verilmiş şəhadətnamələr haqqında məlumatlar əsasında həmin şəhadətnamələrin ölkə üzrə vahid uçotunu aparır.
+[^2]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 2 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə 12.1-ci bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     12.1. | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət | 5 | - | 5
-[^2]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 2 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə “Cəmi” sətrində “79” rəqəmləri “81” rəqəmləri ilə, “61” rəqəmləri “63” rəqəmləri ilə əvəz edilmişdir.
-[^3]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 3 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə 13.1-ci bənd yeni redaksiyada verilmişdir.
+[^3]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 2 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə “Cəmi” sətrində “79” rəqəmləri “81” rəqəmləri ilə, “61” rəqəmləri “63” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 3 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə 13.1-ci bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     13.1. | - mürəkkəb yol şəraitində və dar keçidlərdə manevretmə; - hərəkət intensivliyi çox olan yollarda və sutkanın qaranlıq vaxtında hərəkət | 5 | - | 5
-[^4]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 3 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə “Cəmi” sətrində “66” rəqəmləri “68” rəqəmləri ilə, “50” rəqəmləri “52” rəqəmləri ilə əvəz edilmişdir.
+[^5]: 20 noyabr 2021-ci il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 3 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair Proqram” üzrə “Cəmi” sətrində “66” rəqəmləri “68” rəqəmləri ilə, “50” rəqəmləri “52” rəqəmləri ilə əvəz edilmişdir.
