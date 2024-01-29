@@ -66,7 +66,7 @@ Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsil
 3.1.26. Azərbaycan Respublikasının “Təhsil haqqında” və “Peşə təhsili haqqında” qanunlarından irəli gələn, habelə peşə təhsili müəssisəsinin nizamnaməsi ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 3.2. Peşə təhsili müəssisələrinin hüquqları aşağıdakılardır:
 3.2.1. peşə təhsilinə dair normativ hüquqi aktların, bu sahənin inkişafı üzrə səriştələrə əsaslanan, nəticəyönlü dövlət təhsil standartlarının və kvalifikasiyalara uyğun təhsil proqramlarının (kurikulumların) hazırlanmasına dair təkliflər vermək;
-3.2.2. peşə və ixtisaslara uyğun dərsliklərin, dərs vəsaiti, tədris və tədris-metodik ədəbiyyat hazırlamaq və nəşr etmək;
+3.2.2. Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada peşə və ixtisaslara uyğun dərsliklərin, dərs vəsaitlərinin və digər tədris-metodik vasitələrin hazırlanmasında iştirak etmək;[^4]
 3.2.3. əlavə gəlir əldə etmək məqsədilə öz nizamnaməsi çərçivəsində cəzaçəkmə müəssisəsinin rəhbərliyinin razılığı ilə profilinə və fəaliyyət istiqamətlərinə uyğun olaraq, təhsilin prioritetliyini əsas götürməklə, Azərbaycan Respublikasının “Peşə təhsili haqqında” və “Publik hüquqi şəxslər haqqında” qanunları ilə müəyyən edilmiş qaydada sahibkarlıq fəaliyyəti ilə məşğul olmaq;
 3.2.4. dövlət orqanlarına və qurumlarına, yerli özünüidarəetmə orqanlarına, hüquqi və fiziki şəxslərə zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
 3.2.5. fəaliyyət istiqamətləri üzrə rəy və təkliflər vermək, təhlillər və ümumiləşdirmələr aparmaq, analitik materiallar hazırlamaq;
@@ -78,9 +78,9 @@ Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsil
 4.1. Peşə təhsili müəssisəsi aşkarlıq, şəffaflıq və demokratiklik prinsipləri əsas tutulmaqla, Azərbaycan Respublikasının “Təhsil haqqında”, “Peşə təhsili haqqında” və “Publik hüquqi şəxslər haqqında” qanunlarına və öz nizamnaməsinə uyğun olaraq idarə edilir.
 4.2. Peşə təhsili müəssisəsinin təsisçisi Nazirlikdir.
 4.3. Nazirliyin aşağıdakı səlahiyyətləri vardır:
-4.3.1. peşə təhsili müəssisəsinin nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi, onların dəyişdirilməsi;[^4]
+4.3.1. peşə təhsili müəssisəsinin nizamnaməsinin təsdiq olunması və nizamnamə fondunun miqdarının müəyyən edilməsi, onların dəyişdirilməsi;[^5]
 4.3.2. idarəetmə orqanlarının yaradılması;
-4.3.2-1. idarəetmə orqanlarının rəhbərlərinin (üzvlərinin) vəzifəyə təyin və vəzifədən azad edilməsi (peşə təhsili müəssisəsinin direktoru və direktor müavinlərinin təyin edilməsi istisna olmaqla);[^5]
+4.3.2-1. idarəetmə orqanlarının rəhbərlərinin (üzvlərinin) vəzifəyə təyin və vəzifədən azad edilməsi (peşə təhsili müəssisəsinin direktoru və direktor müavinlərinin təyin edilməsi istisna olmaqla);[^6]
 4.3.3. inkişaf istiqamətlərinin müəyyən edilməsi, illik maliyyə hesabatlarının təsdiqi;
 4.3.4. peşə təhsili müəssisəsinin strukturunun, işçilərinin say həddinin və əməkhaqlarının (o cümlədən, əməkhaqqına əlavələrin, mükafatların və digər ödənişlərin) təsdiqi;
 4.3.5. peşə təhsili müəssisəsi tərəfindən təsərrüfat cəmiyyətlərinin yaradılmasına və ya onlarda iştirak etməyə razılıq verilməsi;
@@ -99,11 +99,12 @@ Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsil
 4.10.3. peşətəhsili müəssisəsinin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.10.4. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Nazirliyə təkliflər verir və sənədlər (o cümlədən, peşə təhsili müəssisəsinin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim edir;
 4.10.5. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində ştat cədvəlini, xərclər smetasını Nazirliklə razılaşdırmaqla, həmçinin daxili intizam qaydalarını və işçilərin vəzifə təlimatlarını təsdiq edir;
-4.10.6. peşə təhsili müəssisəsinin işçilərinin (direktor müavinləri istisna olmaqla) vəzifəyə təyin və vəzifədən azad edilməsinə, peşə təhsili müəssisəsinin işçilərinin həvəslən-dirilməsinə və intizam tənbehi tədbirlərinin görülməsinə dair qərarlar qəbul edir;
+4.10.6. peşə təhsili müəssisəsinin işçilərinin (direktor müavinləri istisna olmaqla) vəzifəyə təyin və vəzifədən azad edilməsinə (bu Nümunəvi Nizamnamənin 4.10.6-1-ci yarımbəndi nəzərə alınmaqla), peşə təhsili müəssisəsinin işçilərinin həvəsləndirilməsinə və intizam tənbehi tədbirlərinin görülməsinə dair qərarlar qəbul edir;[^7]
+4.10.6-1. dövlət peşə təhsili müəssisələrinə müəllimlərin və istehsalat təlimi ustalarının işə qəbul və yerdəyişməsi ilə bağlı qanunvericiliklə müəyyən edilmiş qaydalara uyğun olaraq qərarlar qəbul edir;[^8]
 4.10.7. peşə təhsili müəssisəsinin fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
 4.10.8. Pedaqoji Şuranın qərarlarını təsdiq edir, onun və digər idarəetmə orqanlarının qərarlarını həyata keçirir;
 4.10.9. Pedaqoji Şuranın qarşısında tədris məsələlərinə dair, Nazirlik qarşısındapeşə təhsili müəssisəsinin cari fəaliyyətinə dair hesabatlar verir;
-4.10.10. peşə təhsili müəssisəsinin işçilərinin əməkhaqlarının, əməkhaqlarına əlavələrin, mükafatların və digər ödənişlərin əməkhaqqı fondu çərçivəsində və müəyyən edilmiş qaydada verilməsini təşkil edir;[^6]
+4.10.10. peşə təhsili müəssisəsinin işçilərinin əməkhaqlarının, əməkhaqlarına əlavələrin, mükafatların və digər ödənişlərin əməkhaqqı fondu çərçivəsində və müəyyən edilmiş qaydada verilməsini təşkil edir;[^9]
 4.10.11. peşə təhsili müəssisəsinin əmlakından bu Nümunəvi Nizamnamə ilə müəyyən edilmiş məqsədlərə uyğun istifadə olunmasına nəzarət edir, bu Nümunəvi Nizamnamənin 3.1.11-ci yarımbəndində nəzərdə tutulan vəsaitdən təyinatı üzrə səmərəli istifadə olunmasını təmin edir;
 4.10.12. bu Nümunəvi Nizamnamə ilə müəyyən edilmiş səlahiyyətlər çərçivəsində peşə təhsili müəssisəsinin adından əməliyyatlar aparır, müqavilələr (o cümlədən, Nazirliyin razılığı ilə peşə təhsili müəssisəsinin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri peşə təhsili müəssisəsinin aktivlərinin 5 faizini və daha çox hissəsini, həmçinin 5 faizədək hissəsini təşkil edən əqdi) bağlayır və onların yerinə yetirilməsini təmin edir;
 4.10.13. fəaliyyət istiqamətləri ilə bağlı komissiyalar və işçi qruplar yaradır;
@@ -154,15 +155,21 @@ Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsil
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 8, maddə 1099)
 2. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+3. 26 yanvar 2024-cü il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 yanvar 2024-cü il, “Xalq” qəzeti, 31 yanvar 2024-cü il, № 20, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 115)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 1.4-cü bəndində və 3.1.18-ci yarımbəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
 [^2]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 2-ci hissənin adında “fəaliyyətinin məqsədi və” sözləri “fəaliyyət” sözü ilə əvəz edilmişdir.
 [^3]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 2.1-ci bənd ləğv edilmişdir.
-[^4]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 4.3.1-ci, 4.3.2-ci və 4.3.4-cü yarımbəndlər yeni redaksiyada verilmişdir.
+[^4]: 26 yanvar 2024-cü il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”ndə 3.2.2-ci yarımbənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.2.2. peşə və ixtisaslara uyğun dərsliklərin, dərs vəsaiti, tədris və tədris-metodik ədəbiyyat hazırlamaq və nəşr etmək;
+[^5]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 4.3.1-ci, 4.3.2-ci və 4.3.4-cü yarımbəndlər yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.3.1. peşə təhsili müəssisəsinin nizamnaməsinin və strukturunun təsdiqi;
     4.3.2. peşə təhsili müəssisəsinin nizamnamə fondunun miqdarının müəyyən edilməsi;
     4.3.4. icra orqanlarının yaradılması, onların səlahiyyətlərinin müəyyənləşdirilməsi və səlahiyyətlərinə vaxtından əvvəl xitam verilməsi;
-[^5]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 4.3.2-1-ci və 4.3.6-1-ci yarımbəndlər əlavə edilmişdir.
-[^6]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 4.10.10-cu yarımbənddə “vəzifə maaşlarının, vəzifə maaşlarına” sözləri “əməkhaqlarının, əməkhaqlarına” sözləri ilə əvəz edilmişdir.
+[^6]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 4.3.2-1-ci və 4.3.6-1-ci yarımbəndlər əlavə edilmişdir.
+[^7]: 26 yanvar 2024-cü il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 4.10.6-cı yarımbəndinə “edilməsinə” sözündən sonra “(bu Nümunəvi Nizamnamənin 4.10.6-1-ci yarımbəndi nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^8]: 26 yanvar 2024-cü il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 4.10.6-1-ci yarımbənd əlavə edilmişdir.
+[^9]: 6 avqust 2020-ci il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cəzaçəkmə müəssisələri nəzdində fəaliyyət göstərən peşə təhsili müəssisələrinin Nümunəvi Nizamnaməsi”nin 4.10.10-cu yarımbənddə “vəzifə maaşlarının, vəzifə maaşlarına” sözləri “əməkhaqlarının, əməkhaqlarına” sözləri ilə əvəz edilmişdir.
