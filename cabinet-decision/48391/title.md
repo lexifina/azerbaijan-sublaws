@@ -159,7 +159,7 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 12.3.7. daşınmaz əmlak üzərində hüquqların dövlət qeydiyyatına alınması barədə çıxarışlar;[^4]
 12.3.8. daşınmaz əmlakın kadastr məlumatları, yerləşdiyi zonalar və kənd təsərrüfatı təyinatlı torpaqların keyfiyyət qruplarına dair məlumatlar;
 12.3.9. hüquqi və fiziki şəxslərin vergi ödəyicisi kimi uçotda olmasına dair məlumatlar;
-12.3.10. kommersiya hüquqi şəxslərinin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı paylarına dair məlumatlar;
+12.3.10. kommersiya hüquqi şəxslərinin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı paylarına, habelə kommersiya hüquqi şəxslərinin nizamnamələri və dövlət qeydiyyatı haqqında şəhadətnamələrinə dair məlumatlar;[^5]
 12.3.11. icbari sığorta müqavilələrinə dair məlumatlar;
 12.3.12. qiymətli kağızlar və onların yüklülüyünə dair məlumatlar;
 12.3.13. Azərbaycan Respublikası Əhalisinin Dövlət Reyestrindən vətəndaşlar və vətəndaşlıq vəziyyəti aktlarına dair məlumatlar;
@@ -179,15 +179,18 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 14. İnformasiya sistemindən istifadə qaydası
 14.1. İnformasiya sistemindən istifadə elektron kabinet vasitəsilə həyata keçirilir.
 14.2. İstifadəçilər və iştirakçılar Vahid Giriş Sistemi (“ASAN login”) ilə eyniləşdirildikdən sonra avtomatik qaydada yaradılmış elektron kabinetləri vasitəsilə özlərinə aid sənədləri (məlumatları) əldə edə, habelə onların gücləndirilmiş elektron imza ilə təsdiq edilmiş elektron variantlarını çap edə, ödənişlər və digər əməliyyatlar həyata keçirə bilərlər.
-14.3. İstifadəçilər informasiya sistemində yaradılan elektron kabinetləri vasitəsilə özləri haqqında toplanılan məlumatlarda dəyişiklik edilməsi barədə müraciət edə, habelə həmin məlumatlardan istifadə olunması barədə informasiyanı əldə edə (onlarla tanış ola) bilərlər. 14.4. Sahib istifadəçinin informasiya sistemindəki məlumatlarına (elektron kabinetə) giriş hüquqlarını aşağıdakı hallarda məhdudlaşdıra bilər:
+14.3. İstifadəçilər informasiya sistemində yaradılan elektron kabinetləri vasitəsilə özləri haqqında toplanılan məlumatlarda dəyişiklik edilməsi barədə müraciət edə, habelə həmin məlumatlardan istifadə olunması barədə informasiyanı əldə edə (onlarla tanış ola) bilərlər.
+14.4. Sahib istifadəçinin informasiya sistemindəki məlumatlarına (elektron kabinetə) giriş hüquqlarını aşağıdakı hallarda məhdudlaşdıra bilər:
 14.4.1. informasiya sisteminə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 14.4.2. bu Əsasnamə ilə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2023-cü il, “Xalq” qəzeti, 13 iyul 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1064)
 2. 13 sentyabr 2023-cü il tarixli 321 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1342)
+3. 29 yanvar 2024-cü il tarixli 52 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 yanvar 2024-cü il, “Xalq” qəzeti, 31 yanvar 2024-cü il, № 20)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^2]: 13 sentyabr 2023-cü il tarixli 321 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.5-ci yarımbəndində “şəxslər haqqında arayış” sözləri “şəxslərin soyadı, adı və ata adı haqqında elektron sənəd” sözləri ilə əvəz edilmişdir.
 [^3]: 13 sentyabr 2023-cü il tarixli 321 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.6-cı yarımbəndinə “arayışlar” sözündən sonra “(məlumatlar)” sözü əlavə edilmişdir.
 [^4]: 13 sentyabr 2023-cü il tarixli 321 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.7-ci yarımbəndində “mülkiyyət hüquqlarının” sözləri “hüquqların” sözü ilə əvəz edilmişdir.
+[^5]: 29 yanvar 2024-cü il tarixli 52 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.10-cu yarımbəndinə “paylarına” sözündən sonra “, habelə kommersiya hüquqi şəxslərinin nizamnamələri və dövlət qeydiyyatı haqqında şəhadətnamələrinə” sözləri əlavə edilmişdir.
