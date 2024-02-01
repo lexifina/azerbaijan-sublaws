@@ -1,3 +1,5 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
+* (Bu qərar Azərbaycan Respublikasının Nazirlər Kabinetinin 2026-cı il 17 sentyabr tarixli 301 nömrəli qərarı ilə ləğv edilməsi 2027-ci il yanvarın 1-dən qüvvəyə minir.)
 Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin əməkdaşlarının sağlamlığının mühafizəsi ilə əlaqədar bir sıra məsələlərin tənzimlənməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Xüsusi dövlət mühafizəsi sahəsində idarəetmənin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 16 mart tarixli 957 nömrəli Fərmanının 5.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Ədliyyə Nazirliyi ilə razılaşdırılmış təklifini nəzərə alaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -8,3 +10,6 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 29 yanvar 2024-cü il
 № 54
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+17 sentyabr 2026-cı il tarixli 301 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2026-cı il, “Xalq” qəzeti, 30 sentyabr 2026-cı il, № 178) (Bu Qərar 2027-ci il yanvarın 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
