@@ -18,7 +18,7 @@ Bakı şəhəri, 10 fevral 2022-ci il
 Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Azərbaycan Respublikasının Dövlət Ehtiyatları Agentliyi (bundan sonra – Agentlik) dövlət və səfərbərlik ehtiyatlarının yaradılması və idarə olunması sahəsində dövlət siyasətinin hazırlanmasında və həyata keçirilməsində iştirak edən, bu sahədə tənzimləməni və nəzarəti həyata keçirən, habelə ölkənin strateji əhəmiyyətli mallarla təchizatının dayanıqlılığını təmin etmək və daxili bazarda həmin mallar üzrə qısamüddətli kəskin qiymət dəyişmələrinin qarşısını almaq istiqamətində (bundan sonra – müvafiq sahə) tədbirlər görən, habelə Dövlət Taxıl Fondunun sərəncamçısı olan publik hüquqi şəxsdir.
+1.1. Azərbaycan Respublikasının Dövlət Ehtiyatları Agentliyi (bundan sonra – Agentlik) dövlət və səfərbərlik ehtiyatlarının yaradılması və idarə olunması sahəsində dövlət siyasətinin hazırlanmasında və həyata keçirilməsində iştirak edən, bu sahədə tənzimləməni və nəzarəti həyata keçirən, habelə ölkənin strateji əhəmiyyətli mallarla təchizatının dayanıqlılığını təmin etmək və daxili bazarda həmin mallar üzrə qısamüddətli kəskin qiymət dəyişmələrinin qarşısını almaq istiqamətində (bundan sonra – müvafiq sahə) tədbirlər görən, habelə Dövlət Taxıl Fondunun sərəncamçısı olan publik hüquqi şəxsdir.[^1]
 1.2. Agentlik öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.3. Agentlik öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları, beynəlxalq və qeyri-hökumət təşkilatları, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Agentlik ümumdövlət əhəmiyyəti daşıyan fəaliyyətlə məşğul olur. Agentlik bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
@@ -29,30 +29,30 @@ NİZAMNAMƏSİ
 2.1. Agentliyin fəaliyyət istiqamətləri aşağıdakılardır:
 2.1.1. müvafiq sahədə dövlət siyasətinin formalaşmasında və həyata keçirilməsində iştirak etmək;
 2.1.2. müvafiq sahənin inkişafını təmin etmək;
-2.1.3. dövlət və səfərbərlik ehtiyatlarının yaradılmasını, yerləşdirilməsini, saxlanılmasını, yenilənməsini (əvəzlənməsini), idarə olunmasını və mühafizəsini təmin etmək;
-2.1.4. Dövlət Taxıl Fonduna taxılın tədarük edilməsini, saxlanılmasını və yenilənməsini (əvəzlənməsini) həyata keçirmək;
-2.1.5. dövlət və səfərbərlik ehtiyatlarının yaradılması üzrə dövlət sifarişinin hazırlanması ilə bağlı tədbirlər görmək;
+2.1.3. strateji ehtiyatların və mülki müdafiə tədbirləri çərçivəsində fövqəladə ehtiyatların yaradılmasını və idarə edilməsini, habelə dövlət ehtiyatları üzrə nəzarəti həyata keçirmək;[^2]
+2.1.4. Dövlət Taxıl Fonduna taxılın tədarük edilməsini, saxlanılmasını və yenilənməsini (əvəzlənməsini) həyata keçirmək;[^3]
+2.1.5. yaratdığı strateji və fövqəladə ehtiyatlar üçün malların tədarükü üzrə sifarişçi qismində müvafiq tədbirlər görmək;[^4]
 2.1.6. ölkənin strateji əhəmiyyətli mallarla təchizatının dayanıqlılığının təmin edilməsi və daxili bazarda həmin mallar üzrə qısamüddətli kəskin qiymət dəyişmələrinin qarşısının alınması istiqamətində tədbirlər görmək;
 2.1.7. müvafiq sahə üzrə qüvvədə olan normativ hüquqi aktlara əməl edilməsinə nəzarəti həyata keçirmək;
-2.1.8. müvafiq sahədə monitorinqlər aparılmasını təşkil etmək və proqnozlaşdırmada iştirak etmək;
+2.1.8. strateji əhəmiyyətli malların (o cümlədən bazar iştirakçıları tərəfindən təmin edilən malların) monitorinqini aparmaq, bu məqsədlə müstəqil ekspertləri və mütəxəssisləri cəlb etmək, habelə proqnozlaşdırmada iştirak etmək;[^5]
 2.1.9. müvafiq sahədə fəaliyyəti əlaqələndirmək.
 3. Agentliyin vəzifələri və hüquqları
 3.1. Bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq, Agentliyin vəzifələri aşağıdakılardır:
 3.1.1. müvafiq sahədə normativ hüquqi aktların, inkişaf konsepsiyalarının və məqsədli proqramların hazırlanmasında və həyata keçirilməsində iştirak etmək;
-3.1.2. aidiyyəti dövlət orqanları (qurumları) ilə birlikdə dövlət və səfərbərlik ehtiyatlarının çeşidi və həcmi barədə tələbatı öyrənmək və həmin ehtiyatların yaradılması məqsədilə dövlət sifarişinin hazırlanması üçün tədbirlər görmək, o cümlədən müqavilələr bağlamaq;
-3.1.3. dövlət və səfərbərlik ehtiyatları ilə təminatın yuxarı və ya aşağı həddinə dair, eləcə də onların idarə olunması ilə bağlı təkliflər vermək;
-3.1.4. dövlət və səfərbərlik ehtiyatlarının növü nəzərə alınmaqla saxlanılmasını və mühafizəsini təmin etmək;
-3.1.5. dövlət orqanları (qurumları), habelə müqavilə əsasında sahibkarlıq subyektləri tərəfindən dövlət və səfərbərlik ehtiyatlarının yaradılması, saxlanılması, vaxtında yenilənməsi (əvəzlənməsi) və istifadəsi ilə bağlı dövlət sifarişlərinin icrasını təmin etmək;
-3.1.6. dövlət və səfərbərlik ehtiyatlarının uçotunu təşkil etmək, həmçinin onların zəmanət və yararlılıq müddətlərinin nəzarətdə saxlanılmasını təmin etmək və bu məqsədlə müntəzəm olaraq həmin ehtiyatların yenilənməsi (əvəzlənməsi) ilə bağlı tədbirlər görmək;
-3.1.7. dövlət və səfərbərlik ehtiyatlarına münasibətdə kəmiyyət və keyfiyyət nəzarətini həyata keçirmək, habelə mülkiyyət formasından asılı olmayaraq dövlət və səfərbərlik ehtiyatlarının saxlanılma yerlərində həmin ehtiyatların yaradılması, saxlanılması, yenilənməsi (əvəzlənməsi) və istifadəsi zamanı normativ hüquqi aktların tələblərinə əməl edilməsinə nəzarət etmək;
+3.1.2. aidiyyəti dövlət orqanları (qurumları) ilə birlikdə dövlət ehtiyatlarının çeşidi və həcmi barədə tələbatı öyrənmək, strateji ehtiyatların və mülki müdafiə tədbirləri çərçivəsində fövqəladə ehtiyatların yaradılması məqsədilə sifarişçi qismində tədbirlər görmək, o cümlədən müqavilələr bağlamaq;
+3.1.3. strateji əhəmiyyətli malların siyahısı, dövlət ehtiyatlarının və bazar iştirakçıları tərəfindən təmin edilən malların nomenklaturaları ilə bağlı təkliflər vermək, həmin nomenklaturalar üzrə strateji ehtiyatların, habelə saxlanılmasını həyata keçirdiyi fövqəladə ehtiyatlarda və səfərbərlik ehtiyatlarında olan malların nomenklaturaları üzrə minimal həcmləri təmin etmək, istehlak bazarının strateji əhəmiyyətli mallarla təmin edilməsi məqsədilə daxili və xarici bazarları mütəmadi təhlil etmək, qiymətlərin kəskin artması və azalması risklərini müəyyən etmək və bununla bağlı təkliflər vermək;
+3.1.4. strateji ehtiyatların və mülki müdafiə tədbirləri çərçivəsində fövqəladə ehtiyatların yaradılmasını, idarə edilməsini, strateji ehtiyatların yerləşdirilməsini və dövlət ehtiyatlarına nəzarəti həyata keçirmək;
+3.1.5. bazar iştirakçıları tərəfindən təmin edilən strateji əhəmiyyətli malların nomenklaturasındakı minimal həcmin azalma ehtimalı yarandıqda və ya həmin malların azalması müşahidə olunduqda, bu halların qarşısının alınması istiqamətində Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər vermək;
+3.1.6. dövlət ehtiyatlarına aid malların uçotunu aparmaq, həmçinin saxlanılmasını təmin etdiyi strateji və fövqəladə ehtiyatların yeniləşdirilməsi və əvəzləşdirilməsi ilə bağlı tədbirlər görmək;
+3.1.7. dövlət ehtiyatlarının keyfiyyətinə və saxlanılma şəraitinə nəzarəti həyata keçirmək, habelə dövlət ehtiyatlarının tədarükü, yerləşdirilməsi, saxlanılması, buraxılması və istifadəsi zamanı Azərbaycan Respublikasının normativ hüquqi aktlarının tələblərinə riayət olunmasına nəzarət etmək;[^6]
 3.1.8. dövlət və səfərbərlik ehtiyatlarının yenilənməsi (əvəzlənməsi) zamanı yenilənən (əvəzlənən) malların dövlət orqanlarının (qurumlarının) ehtiyaclarının ödənilməsi üçün satışını təşkil etmək;
-3.1.9. dövlət və səfərbərlik ehtiyatlarının satınalınması ilə bağlı “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq tədbirlər görmək;
+3.1.9. strateji ehtiyatların və mülki müdafiə tədbirləri çərçivəsində fövqəladə ehtiyatların satınalınması ilə bağlı “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq tədbirlər görmək;[^7]
 3.1.10. strateji əhəmiyyətli malların siyahısı ilə bağlı təkliflər vermək, istehlak bazarının həmin mallarla təmin edilməsi vəziyyəti baxımından daxili və xarici bazarları mütəmadi monitorinq etmək və qiymətlərin kəskin dəyişməsi risklərini müəyyən etmək;
 3.1.11. ölkənin strateji əhəmiyyətli mallarla təchizatının dayanıqlılığının təmin edilməsi və daxili bazarda həmin mallar üzrə qısamüddətli kəskin qiymət dəyişmələrinin qarşısının alınması məqsədilə tədbirlər görmək;
 3.1.12. fövqəladə hadisələrin və onların nəticələrinin aradan qaldırılması, habelə humanitar yardım məqsədilə dövlət ehtiyatlarından istifadə edilməsi ilə bağlı təkliflər vermək;
-3.1.13. aidiyyəti dövlət orqanları (qurumları) ilə razılaşdırmaqla, dövlət və səfərbərlik ehtiyatlarının saxlanılma yerlərinin siyahısını təsdiq etmək və buna uyğun olaraq tədbirlər görmək;
+3.1.13. aidiyyəti dövlət orqanları (qurumları) ilə razılaşdırmaqla, dövlət və səfərbərlik ehtiyatlarının saxlanılma yerlərinin siyahısını təsdiq etmək və buna uyğun olaraq tədbirlər görmək;[^8]
 3.1.14. mülkiyyət formasından asılı olmayaraq dövlət və səfərbərlik ehtiyatlarının saxlanılma yerlərinin ölkə ərazisi üzrə optimal bölüşdürülməsinin təmin edilməsi məqsədilə saxlanılma yerlərinin genişləndirilməsi və yenilərinin yaradılması ilə bağlı təkliflər vermək;
-3.1.15. dövlət və səfərbərlik ehtiyatlarının mövcud vəziyyəti və yenilənməsi (əvəzlənməsi) ilə bağlı hesabat formasını hazırlamaq və Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etmək;
+3.1.15. “Dövlət ehtiyatları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, dövlət ehtiyatlarına aid olan malların hərəkəti və mövcudluğu ilə bağlı illik hesabatı Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etmək;[^9]
 3.1.16. qanuna uyğun olaraq, Dövlət Taxıl Fonduna sərəncam vermək;
 3.1.17. dövlət orqanlarının (qurumlarının), yerli özünüidarəetmə orqanlarının, hüquqi və fiziki şəxslərin müvafiq sahə üzrə fəaliyyətini əlaqələndirmək;
 3.1.18. fəaliyyət istiqamətləri üzrə elektron xidmətləri “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq təşkil etmək;
@@ -152,3 +152,31 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin strukturu
 1. Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Aparatı.
 2. Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin idarə, filial və nümayəndəlikləri
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 fevral 2024-cü il, “Azərbaycan” qəzeti, 4 fevral 2024-cü il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 145)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”ndə 1.1-ci bənddən “və səfərbərlik” və “, habelə Dövlət Taxıl Fondunun sərəncamçısı olan” sözləri çıxarılmışdır.
+[^2]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”ndə 2.1.3-cü yarımbənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.1.3. dövlət və səfərbərlik ehtiyatlarının yaradılmasını, yerləşdirilməsini, saxlanılmasını, yenilənməsini (əvəzlənməsini), idarə olunmasını və mühafizəsini təmin etmək;
+[^3]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”nin 2.1.4-cü, 3.1.8-ci, 3.1.10-cu və 3.1.16-cı yarımbəndləri ləğv edilmişdir.
+[^4]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”nin 2.1.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.1.5. dövlət və səfərbərlik ehtiyatlarının yaradılması üzrə dövlət sifarişinin hazırlanması ilə bağlı tədbirlər görmək;
+[^5]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”nin 2.1.8-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.1.8. müvafiq sahədə monitorinqlər aparılmasını təşkil etmək və proqnozlaşdırmada iştirak etmək;
+[^6]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”nin 3.1.2–3.1.7-ci yarımbəndləri yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.1.2. aidiyyəti dövlət orqanları (qurumları) ilə birlikdə dövlət və səfərbərlik ehtiyatlarının çeşidi və həcmi barədə tələbatı öyrənmək və həmin ehtiyatların yaradılması məqsədilə dövlət sifarişinin hazırlanması üçün tədbirlər görmək, o cümlədən müqavilələr bağlamaq;
+    3.1.3. dövlət və səfərbərlik ehtiyatları ilə təminatın yuxarı və ya aşağı həddinə dair, eləcə də onların idarə olunması ilə bağlı təkliflər vermək;
+    3.1.4. dövlət və səfərbərlik ehtiyatlarının növü nəzərə alınmaqla saxlanılmasını və mühafizəsini təmin etmək;
+    3.1.5. dövlət orqanları (qurumları), habelə müqavilə əsasında sahibkarlıq subyektləri tərəfindən dövlət və səfərbərlik ehtiyatlarının yaradılması, saxlanılması, vaxtında yenilənməsi (əvəzlənməsi) və istifadəsi ilə bağlı dövlət sifarişlərinin icrasını təmin etmək;
+    3.1.6. dövlət və səfərbərlik ehtiyatlarının uçotunu təşkil etmək, həmçinin onların zəmanət və yararlılıq müddətlərinin nəzarətdə saxlanılmasını təmin etmək və bu məqsədlə müntəzəm olaraq həmin ehtiyatların yenilənməsi (əvəzlənməsi) ilə bağlı tədbirlər görmək;
+    3.1.7. dövlət və səfərbərlik ehtiyatlarına münasibətdə kəmiyyət və keyfiyyət nəzarətini həyata keçirmək, habelə mülkiyyət formasından asılı olmayaraq dövlət və səfərbərlik ehtiyatlarının saxlanılma yerlərində həmin ehtiyatların yaradılması, saxlanılması, yenilənməsi (əvəzlənməsi) və istifadəsi zamanı normativ hüquqi aktların tələblərinə əməl edilməsinə nəzarət etmək;
+[^7]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”nin 3.1.9-cu yarımbəndində “dövlət və səfərbərlik ehtiyatlarının” sözləri “strateji ehtiyatların və mülki müdafiə tədbirləri çərçivəsində fövqəladə ehtiyatların” sözləri ilə əvəz edilmişdir.
+[^8]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”nin 3.1.13-cü və 3.1.14-cü yarımbəndlərindən “və səfərbərlik” sözləri çıxarılmışdır.
+[^9]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Ehtiyatları Agentliyinin Nizamnaməsi”nin 3.1.15-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.1.15. dövlət və səfərbərlik ehtiyatlarının mövcud vəziyyəti və yenilənməsi (əvəzlənməsi) ilə bağlı hesabat formasını hazırlamaq və Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etmək;

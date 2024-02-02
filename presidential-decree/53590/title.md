@@ -1,10 +1,11 @@
+body lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 “Azərbaycan Respublikasının Gömrük Məcəlləsində, “İstehlakçıların hüquqlarının müdafiəsi haqqında”, “Dövlət rüsumu haqqında”, “Mülki dövriyyədə olmasına yol verilməyən (mülki dövriyyədən çıxarılmış) əşyaların siyahısı haqqında”, “Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların siyahısı haqqında”, “Baytarlıq haqqında”, “Mədəni bitkilərin genetik ehtiyatlarının mühafizəsi və səmərəli istifadəsi haqqında” və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 30 dekabr tarixli 789-VIQD nömrəli Qanununun tətbiqi və “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 22 noyabr tarixli 316 nömrəli Fərmanında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Gömrük Məcəlləsində, “İstehlakçıların hüquqlarının müdafiəsi haqqında”, “Dövlət rüsumu haqqında”, “Mülki dövriyyədə olmasına yol verilməyən (mülki dövriyyədən çıxarılmış) əşyaların siyahısı haqqında”, “Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların siyahısı haqqında”, “Baytarlıq haqqında”, “Mədəni bitkilərin genetik ehtiyatlarının mühafizəsi və səmərəli istifadəsi haqqında” və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 30 dekabr tarixli 789-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
 1. Müəyyən edilsin ki:
-1.1. “İstehlakçıların hüquqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 28.2-ci, 30.5-ci, 30.6-cı, 30.7-ci, 31.1-ci (hər iki halda), 31.2-ci və 31.3-cü (hər iki halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
-1.2. həmin Qanunun 28.2-ci, 30.6-cı, 30.7-ci, 31.1-ci (ikinci halda) və 31.3-cü (birinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
-1.3. həmin Qanunun 30.5-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Ehtiyatları Agentliyi nəzərdə tutulur;
+1.1. “İstehlakçıların hüquqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun 28.2-ci, 30.5-ci, 30.6-cı, 30.7-ci, 31.1-ci (hər iki halda), 31.2-ci və 31.3-cü (hər iki halda) maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^1]
+1.2. həmin Qanunun 28.2-ci, 30.6-cı, 30.7-ci, 31.1-ci (ikinci halda) və 31.3-cü (birinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;[^2]
+1.3. həmin Qanunun 30.5-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Ehtiyatları Agentliyi nəzərdə tutulur;[^3]
 1.4. həmin Qanunun 31.1-ci (birinci halda) və 31.3-cü (ikinci halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;
 1.5. həmin Qanunun 31.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi nəzərdə tutulur;
 1.6. həmin Qanunun 31.2-ci maddəsində “informasiya sistemi” dedikdə “Elektron kənd təsərrüfatı” informasiya sistemi nəzərdə tutulur;
@@ -21,3 +22,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 fevral 2023-cü il
 № 2038
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 fevral 2024-cü il, “Azərbaycan” qəzeti, 4 fevral 2024-cü il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 145)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1-ci bənddən “30.5-ci, 30.6-cı, 30.7-ci” sözləri çıxarılmışdır.
+[^2]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2-ci bənddən “30.6-cı, 30.7-ci” sözləri çıxarılmışdır.
+[^3]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3-cü bənd ləğv edilmişdir.

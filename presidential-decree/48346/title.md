@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Dövlət Material Ehtiyatları Agentliyinin əsasında “Azərbaycan Respublikasının Dövlət Ehtiyatları Agentliyi” publik hüquqi şəxs (bundan sonra – Agentlik) yaradılsın.
 2. Dövlət Taxıl Fondu Agentliyin sərəncamına verilsin.
 3. Müəyyən edilsin ki:
-3.1. Agentlik dövlət və səfərbərlik ehtiyatlarının yaradılması sahəsində dövlət siyasətinin hazırlanmasında və həyata keçirilməsində iştirak edən, bu sahədə tənzimləməni və nəzarəti həyata keçirən, habelə ölkənin strateji əhəmiyyətli mallarla təchizatının dayanıqlığını təmin etmək və daxili bazarda həmin mallar üzrə qısamüddətli kəskin qiymət dəyişmələrinin qarşısını almaq istiqamətində tədbirlər görən publik hüquqi şəxsdir;
+3.1. Agentlik dövlət və səfərbərlik ehtiyatlarının yaradılması sahəsində dövlət siyasətinin hazırlanmasında və həyata keçirilməsində iştirak edən, bu sahədə tənzimləməni və nəzarəti həyata keçirən, habelə ölkənin strateji əhəmiyyətli mallarla təchizatının dayanıqlığını təmin etmək və daxili bazarda həmin mallar üzrə qısamüddətli kəskin qiymət dəyişmələrinin qarşısını almaq istiqamətində tədbirlər görən publik hüquqi şəxsdir;[^1]
 3.2. Agentliyin fəaliyyətinin təşkili və təmin edilməsi xərcləri dövlət büdcəsinin vəsaiti və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşdirilir;
 3.3. Agentliyin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün sədr və onun 2 (iki) müavinindən ibarət İdarə Heyəti yaradılır;
 3.4. Agentliyin İdarə Heyətinin sədrini və onun müavinlərini Azərbaycan Respublikasının Prezidenti vəzifəyə təyin və vəzifədən azad edir.
@@ -34,4 +34,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 oktyabr 2021-ci il
-№1456
+№ 1456
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 fevral 2024-cü il, “Azərbaycan” qəzeti, 4 fevral 2024-cü il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 145)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 fevral 2024-cü il tarixli 2464 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bənddən “və səfərbərlik” sözləri çıxarılmışdır.
