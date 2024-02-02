@@ -40,9 +40,9 @@ avtomobil yollarının texniki pasportlarının və yolların faktiki vəziyyət
 2.8. Bu Qaydanın 2.6.-cı və 2.7.-ci bəndlərində göstərilən sənədləri təqdim edən şəxslər həmin sənədlərin tam və dəqiq olması üçün qanunvericiliklə müəyyən edilmiş qaydada məsuliyyət daşıyırlar.
 2.9. Yol təsərrüfatının əmlakı üzərində mülkiyyət və digər əşya hüquqlarının qeydiyyatı “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə nəzərdə tutulmuş qaydada və müddətlərdə həyata keçirilir.[^10]
 2.10. Yol təsərrüfatının əmlakı üzərində hüquqlar qeydə alınmadan və bunu təsdiq edən rəsmi sənəd olmadan yol təsərrüfatının əmlakını idarə edən orqan və onların tabeliyində olan müəssisə, idarə və təşkilatlar həmin əmlak barədə (balansdan silinməsi, balansdan balansa verilməsi, əqdlər bağlanması, o cümlədən icarəyə verilməsi, digər öhdəliklərlə yüklənməsi və s.) heç bir qərar qəbul edə bilməz.[^11]
-2.11. Qeydə alınmış yol təsərrüfatının əmlakına münasibətdə hər bir dəyişikliyin qeydə alınması üçün yol təsərrüfatının əmlakını idarə edən orqan müəyyən edilmiş qaydada zəruri tədbirlər görməli və qeydiyyatı aparan orqana 5 gün müddətində həmin dəyişikliyin qeydə alınması məqsədi ilə sənədlər təqdim etməlidir.
-2.12. Yol təsərrüfatının əmlakını idarə edən orqan və onların tabeliyində olan müəssisə, idarə və təşkilatlar hər il dekabr ayının 31-nə qədər qeydiyyata alınmış yol təsərrüfatı əmlakının hərəkətinə dair balanslarının surətlərini Azərbaycan Respublikasının Nəqliyyat Nazirliyinə təqdim etməlidir.[^12]
-2.13. Yol təsərrüfatının əmlakına dair məlumatların əldə edilməsi qanunvericiliklə müəyyən edilmiş qaydada və hallarda həyata keçirilir.[^13]
+2.11. Qeydə alınmış yol təsərrüfatının əmlakına münasibətdə hər bir dəyişikliyin qeydə alınması üçün yol təsərrüfatının əmlakını idarə edən orqan müəyyən edilmiş qaydada zəruri tədbirlər görməli və qeydiyyat orqanına 5 gün müddətində həmin dəyişikliyin qeydə alınması məqsədi ilə sənədlər təqdim etməlidir. [^12]
+2.12. Yol təsərrüfatının əmlakını idarə edən orqan və onların tabeliyində olan müəssisə, idarə və təşkilatlar hər il dekabr ayının 31-nə qədər qeydiyyata alınmış yol təsərrüfatı əmlakının hərəkətinə dair balanslarının surətlərini qeydiyyat orqanına təqdim etməlidir.[^13]
+2.13. Yol təsərrüfatının əmlakına dair məlumatların əldə edilməsi qanunvericiliklə müəyyən edilmiş qaydada və hallarda həyata keçirilir.[^14]
 Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 13 dekabr tarixli, 195 nömrəli qərarı ilə təsdiq edilmiş “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”na əlavə
 Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının (bundan sonra—yol təsərrüfatının əmlakı)
 QEYDİYYATI VӘRӘQӘSİ
@@ -88,11 +88,14 @@ digər qeydlər
 əmlak barədə özəlləşdirmə imkanı
 4.2.Yol təsərrüfatı əmlakının özəlləşdirilməsi barədə qərar (qərarı qəbul edən orqanın adı, qərarın tarixi və nömrəsi)
 4.3.Özəlləşdirilmənin üsulu (qərarı qəbul edən orqanın adı, qərarın tarixi və nömrəsi)
-4.4. Özəlləşdirmə planının təsdiqi (planı təsdiq edən orqanın adı, qərarın tarixi və nömrəsi)[^14]
+4.4. Özəlləşdirmə planının təsdiqi (planı təsdiq edən orqanın adı, qərarın tarixi və nömrəsi)[^15]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 31 oktyabr 2003-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
 2. 14 dekabr 2005-ci il tarixli 228 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, №12, maddə 1228)
 3. 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 11, maddə 1177)
+4. 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 sentyabr 2021-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1065)
+5. 19 noyabr 2021-ci il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 noyabr 2021-cu il, № 258, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1284)
+6. 2 fevral 2024-cü il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 fevral 2024-cü il, “Azərbaycan” qəzeti, 4 fevral 2024-ci il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 197)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 1.4-cü bəndində “dövlət qeydiyyatına” sözləri “daşınmaz əmlakın dövlət reyestrində qeydiyyata” sözləri ilə əvəz edilmişdir.
@@ -117,14 +120,16 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     yol təsərrüfatının əmlakı üzərində hüquqların keçməsi barədə və (və ya) onun barəsində əqdlərə dair digər sənədlər;
     yol təsərrüfatı əmlakının göstəricilərini əks edən qeydiyyat vərəqəsi (bu Qaydaya əlavə).
 [^9]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.7-ci bəndinin doqquzuncu abzasında “rəsmi xəritəsinin” sözlərindən sonra “(planının, cizgisinin, ölçüsünün)” sözləri əlavə edilmişdir.
-[^10]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.9-cu bənd yeni redaksiyada verilmişdir.
+[^10]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.9-cu bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.9. Yol təsərrüfatının əmlakı haqqında sənədlər qeydiyyatı aparan orqan tərəfindən qəbul olunduqdan sonra 15 gün müddətində qeydiyyata alınmalıdır.
     Qeydiyyata alınmaq üçün təqdim olunmuş sənədlər bu Qaydanın tələblərinə uyğun şəkildə tərtib edilmədikdə, qeydiyyatı aparan orqan həmin sənədləri 3 gün müddətində müvafiq təşkilatlara yenidən tərtib edib təqdim etmək üçün qaytara bilər.
     Zərurət yarandıqda, yol əmlakı barədə məlumatın təqdim olunmuş sənədlərə uyğun gəlməsini yoxlamaq məqsədi ilə qeydiyyatı aparan orqan öz təşəbbüsü ilə təqdim olunan məlumatların və sənədlərin dəqiqliyini yoxlaya bilər.
 [^11]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.10-cu bəndində “Yol təsərrüfatının əmlakı” sözlərindən sonra “üzərində hüquqlar” sözləri əlavə edilmişdir.
-[^12]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.12-ci bəndində “qeydiyyatı aparan orqana” sözləri “Azərbaycan Respublikasının Nəqliyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
-[^13]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.13-cü bəndi aşağıdakı redaksiyada verilmişdir.
+[^12]: 19 noyabr 2021-ci il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.11-ci bəndində “qeydiyyatı aparan orqana” sözləri “qeydiyyat orqanına” sözləri ilə əvəz edilmişdir.
+[^13]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.12-ci bəndində “qeydiyyatı aparan orqana” sözləri “Azərbaycan Respublikasının Nəqliyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
+    13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.12-ci bəndində “Azərbaycan Respublikasının Nəqliyyat Nazirliyinə” sözləri “qeydiyyat orqanına” sözləri ilə əvəz edilmişdir.
+[^14]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”nın 2.13-cü bəndi aşağıdakı redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.13. Yol təsərrüfatı əmlakının qeydiyyatı açıq xarakter daşıyır və həmin əmlak barədə məlumat almaq üçün qeydiyyatı aparan orqana yazılı surətdə müraciət edilməlidir.
-[^14]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”na Əlavə qüvvədən düşmüş hesab edilmişdir.
+[^15]: 7 noyabr 2007-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının və yol təsərrüfatının digər daşınmaz əmlakının qeydiyyatı Qaydası”na Əlavə qüvvədən düşmüş hesab edilmişdir.
