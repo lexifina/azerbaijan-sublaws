@@ -236,7 +236,7 @@ A | B | 1 | 2
 206 | Baytarlıq qaydalarını və bitki xəstəliklərinə və ziyanvericilərinə qarşı müəyyən edilmiş mübarizə qaydalarını pozma | 249
 207 | Suyu (su mənbələrini) çirkləndirmə | 250
 208 | Atmosferi (havanı) çirkləndirmə | 251
-209 | Dəniz mühitini çirkləndirmə | 252
+209 | Dəniz ətraf mühitini çirkləndirmə[^19] | 252
 210 | Sahilyanı şelf haqqında Azərbaycan Respublikasının qanunvericiliyini pozma | 253
 211 | Torpaqları korlama | 254
 212 | Yerin təkinin qorunması və istifadəsi qaydalarını pozma | 255
@@ -246,7 +246,7 @@ A | B | 1 | 2
 216 | Qanunsuz ağac kəsmə | 259
 217 | Meşələri və digər yaşıllıqları məhv etmə və ya zədələmə | 260
 218 | Xüsusi mühafizə olunan təbiət ərazilərinin və təbiət obyektlərinin mühafizə rejimini pozma | 261
-219 | Hərəkət təhlükəsizliyi və nəqliyyat vasitələrinin istismari qaydaları əleyhinə olan cinayətlər (Fəsil 29) | 262–270-1[^19]
+219 | Hərəkət təhlükəsizliyi və nəqliyyat vasitələrinin istismari qaydaları əleyhinə olan cinayətlər (Fəsil 29) | 262–270-1[^20]
 220 | Dəmir yolu, su və ya hava nəqliyyatının hərəkət təhlükəsizliyi və istismarı qaydalarını pozma | 262
 221 | Yol hərəkəti və nəqliyyat vasitələrinin istismarı qaydalarını pozma | 263
 222 | Yol hərəkəti və ya nəqliyyat vasitələrinin istismarı qaydalarını sərxoş halda və ya nəqliyyat vasitələrini idarə etmək hüququ olmayan şəxs tərəfindən pozma | 263-1
@@ -317,7 +317,7 @@ A | B | 1 | 2
 285 | Dövlətin müstəsna mülkiyyətində olan torpaq sahələrinə dair qanunsuz qərar qəbul etmə | 314-1
 286 | Qanunla müəyyən olunmuş qaydaları pozmaqla torpaq sahələri ayırma, yaxud tikinti və ya quraşdırma işlərinin aparılmasına icazə vermə | 314-2
 287 | Qanunvericiliklə müəyyən olunmuş qaydaları pozmaqla aparılan tikinti işlərinin qarşısının alınmaması | 314-3
-287-1[^20] | Qanunvericiliklə müəyyən olunmuş qaydaları pozmaqla mühəndis-kommunikasiya təminatı sistemlərinə qoşulma | 314-4
+287-1[^21] | Qanunvericiliklə müəyyən olunmuş qaydaları pozmaqla mühəndis-kommunikasiya təminatı sistemlərinə qoşulma | 314-4
 288 | İdarəetmə qaydası əleyhinə olan cinayətlər (Fəsil 34) | 315-326
 289 | Hakimiyyət nümayəndəsinə qarşı müqavimət göstərmə və ya zor tətbiq etmə | 315
 290 | Cinayət prosesində iştirak edən şəxslər barəsində tətbiq edilən təhlükəsizlik tədbirləri haqqında məlumatları yayma | 316
@@ -328,7 +328,7 @@ A | B | 1 | 2
 295 | Cəzaçəkmə müəssisələrində və ya istintaq təcridxanalarında saxlanılan şəxs tərəfindən qadağan olunmuş əşyaların hazırlanması, saxlanılması, gəzdirilməsi, daşınması və ya istifadəsi | 317-2
 296 | Azərbaycan Respublikasının dövlət sərhədini qanunsuz olaraq keçmə | 318
 297 | Qanunsuz miqrasiyanın təşkili | 318-1
-298[^21] | Xarici dövlətin vətəndaşlığını qəbul etmiş Azərbaycan Respublikasının vətəndaşı tərəfindən bu barədə məlumatın verilməməsi | 318-2
+298[^22] | Xarici dövlətin vətəndaşlığını qəbul etmiş Azərbaycan Respublikasının vətəndaşı tərəfindən bu barədə məlumatın verilməməsi | 318-2
 299 | Azərbaycan Respublikasının dövlət sərhədini qanunsuz olaraq dəyişmə | 319
 300 | Rəsmi sənədləri, dövlət təltiflərini, möhürləri, ştampları, blankları saxtalaşdırma, qanunsuz hazırlama, satma və ya saxta sənədlərdən istifadə etmə | 320
 301 | Hərbi xidmət keçməkdən boyun qaçırma | 321
@@ -336,22 +336,22 @@ A | B | 1 | 2
 303 | Azərbaycan dövlətinin başçısının - Azərbaycan Respublikası Prezidentinin şərəf və lәyaqәtini ləkələmə və ya alçaltma | 323
 304 | Azərbaycan Respublikasının Dövlət bayrağı və ya Azərbaycan Respublikasının Dövlət gerbi barədə təhqiredici hərəkətlər | 324
 305 | Dövlət təltiflərini və rəsmi sənədi əldə etmə və ya satma | 325
-306 | Rəsmi sənədləri, ştampları, möhürləri talama və ya məhv etmə[^22] | 326
+306 | Rəsmi sənədləri, ştampları, möhürləri talama və ya məhv etmə[^23] | 326
 307 | Hərbi xidmət əleyhinə olan cinayətlər (Fəsil 35) | 327-353
 308 | Əmri icra etməmə | 328
-309[^23] | Tabelikdə olan hərbi qulluqçuya qarşı zorakı hərəkətlər | 329
-310 | Rəisə qarşı zorakı hərəkətlər etmə[^24] | 330
+309[^24] | Tabelikdə olan hərbi qulluqçuya qarşı zorakı hərəkətlər | 329
+310 | Rəisə qarşı zorakı hərəkətlər etmə[^25] | 330
 311 | Hərbi qulluqçunu təhqir etmə, döymə və ya işgəncə vermə | 331
 312 | Tabelik münasibətlərində olmayan hərbi qulluqçular arasında qarşılıqlı münasibətlərin nizamnamə qaydalarını pozma | 332
 313 | Hərbi hissəni və ya xidmət yerini özbaşına tərk etmə | 333
 314 | Fərarilik | 334
-315[^25] | Hərbi xidmət vəzifələrinin icrasından boyun qaçırma | 335
+315[^26] | Hərbi xidmət vəzifələrinin icrasından boyun qaçırma | 335
 316 | Qarovul xidmətinin nizamnamə qaydalarını pozma | 336
 317 | Daxili xidmətin və ya patrul xidmətinin nizamnamə qaydalarını pozma | 337
 318 | Döyüş növbəsi çəkmə qaydalarını pozma | 338
 319 | Sərhəd xidməti qaydalarını pozma | 339
 320 | İctimai qaydanın mühafizəsi və ictimai təhlükəsizliyin təmin edilməsi üzrə xidmət qaydalarını pozma | 340
-321[^26] | Vəzifə səlahiyyətlərindən sui-istifadə və ya vəzifə səlahiyyətlərini aşma | 341
+321[^27] | Vəzifə səlahiyyətlərindən sui-istifadə və ya vəzifə səlahiyyətlərini aşma | 341
 322 | Qulluğa səhlənkar yanaşma | 342
 323 | Müharibə aparma vasitələrini düşmən üçün qoyub getmə | 343
 324 | Batmaqda olan hərbi gəmini tərk etmə | 344
@@ -381,15 +381,15 @@ GÖSTƏRİŞ
 · 92-ci sətir üzrə məlumatlar 93-99-cu sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 100-cü sətir üzrə məlumatlar 101-114-cü sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 115-ci sətir üzrə məlumatlar 116-154-cü sətirlərin məlumatlarının cəminə bərabər olmalıdır;
-· 155-ci sətir üzrə məlumatlar 156-187–1-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır; [^27]
+· 155-ci sətir üzrə məlumatlar 156-187–1-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır; [^28]
 · 188-ci sətir üzrə məlumatlar 189-195-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 196-cı sətir üzrə məlumatlar 197-202-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 203-cü sətir üzrə məlumatlar 204-218-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
-· 219-cu sətir üzrə məlumatlar 220-230-1-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;[^28]
+· 219-cu sətir üzrə məlumatlar 220-230-1-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;[^29]
 · 231-ci sətir üzrə məlumatlar 232-236-cı sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 237-ci sətir üzrə məlumatlar 238-251-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 252-ci sətir üzrə məlumatlar 253-273-cü sətirlərin məlumatlarının cəminə bərabər olmalıdır;
-· 274-cü sətir üzrə məlumatlar 275-287-1-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;[^29]
+· 274-cü sətir üzrə məlumatlar 275-287-1-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;[^30]
 · 288-ci sətir üzrə məlumatlar 289-306-cı sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 307-ci sətir üzrə məlumatlar 308-333-cü sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 · 334-cü sətir üzrə məlumatlar 1, 17, 24, 49, 59, 65, 92, 100, 115, 155, 188, 196, 203, 219, 231, 237, 252, 274, 288 və 307-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır.
@@ -410,6 +410,7 @@ GÖSTƏRİŞ
 14. 9 mart 2023-cü il tarixli 9/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303090909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 mart 2023-cü il)
 15. 27 mart 2023-cü il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303271409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 aprel 2023-cü il)
 16. 1 avqust 2023-cü il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308012909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2023-cü il)
+17. 29 yanvar 2024-cü il tarixli 1/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401290109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 fevral 2023-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 may 2019-cu il tarixli 21/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905012109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsından “Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir” sözləri çıxarılmışdır.
@@ -435,20 +436,21 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^18]: 11 mart 2022-ci il tarixli 11/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202203111109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 mart 2022-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 119-cu sətri çıxarılmışdır, B sütununun 200-cü sətri “Qumar oyunlarının təşkili və ya keçirilməsi” redaksiyasında verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Qumarxana təşkil etmə və ya saxlama
-[^19]: 6 noyabr 2018-ci il tarixli 37/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811063709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 noyabr 2018-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 219-cu sətrində “262-270” rəqəmləri “262–270-1” rəqəmləri ilə əvəz edilmişdir.
-[^20]: 1 avqust 2023-cü il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308012909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2023-cü il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 287-ci sətrindən sonra yeni məzmunda 287-1-ci sətir əlavə edilmişdir.
-[^21]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsından 298-ci və 311-ci sətirlər ləğv edilmişdir.
-[^22]: 23 noyabr 2017-ci il tarixli 27/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201700232709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 05 dekabr 2017-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 306-cı sətirdə “oğurlama” sözü “talama” sözü ilə əvəz edilmişdir.
-[^23]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 309-cu sətir yeni redaksiyada verilmişdir.
+[^19]: 29 yanvar 2024-cü il tarixli 1/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401290109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 fevral 2023-cü il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 209-cu sətrinə “mühitini” sözündən əvvəl “ətraf” sözü əlavə edilmişdir.
+[^20]: 6 noyabr 2018-ci il tarixli 37/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811063709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 noyabr 2018-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 219-cu sətrində “262-270” rəqəmləri “262–270-1” rəqəmləri ilə əvəz edilmişdir.
+[^21]: 1 avqust 2023-cü il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308012909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2023-cü il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 287-ci sətrindən sonra yeni məzmunda 287-1-ci sətir əlavə edilmişdir.
+[^22]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsından 298-ci və 311-ci sətirlər ləğv edilmişdir.
+[^23]: 23 noyabr 2017-ci il tarixli 27/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201700232709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 05 dekabr 2017-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 306-cı sətirdə “oğurlama” sözü “talama” sözü ilə əvəz edilmişdir.
+[^24]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 309-cu sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     309 | Rəisə müqavimət göstərmə və ya onu qulluq vəzifəsini pozmağa məcbur etmə | 329
-[^24]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 310-cu sətirdən “etmə” sözü, 328-ci sətirdən “, xarab etmə” sözləri çıxarılmışdır.
-[^25]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 315-ci sətir yeni redaksiyada verilmişdir.
+[^25]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 310-cu sətirdən “etmə” sözü, 328-ci sətirdən “, xarab etmə” sözləri çıxarılmışdır.
+[^26]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 315-ci sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     315 | Öz sağlamlığına zərər vurmaqla və ya sair üsulla hərbi xidmətdən boyun qaçırma | 335
-[^26]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 321-ci sətir yeni redaksiyada verilmişdir.
+[^27]: 13 iyul 2020-ci il tarixli 14/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007131409, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 24 iyul 2020-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsında 321-ci sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     321 | Hakimiyyətdən sui-istifadə etmə, hakimiyyət həddini aşma və ya hakimiyyətdən istifadə etməmə | 341
-[^27]: 1 may 2019-cu il tarixli 21/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905012109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on birinci abzasında “187-ci” sözləri “187–1-ci” sözləri ilə əvəz edilmişdir.
-[^28]: 6 noyabr 2018-ci il tarixli 37/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811063709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 noyabr 2018-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on beşinci abzasında “230-cu” sözləri “230-1-ci” sözləri ilə əvəz edilmişdir.
-[^29]: 1 avqust 2023-cü il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308012909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2023-cü il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on doqquzuncu abzasında “287-ci” sözləri “287-1-ci” sözləri ilə əvəz edilmişdir.
+[^28]: 1 may 2019-cu il tarixli 21/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905012109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on birinci abzasında “187-ci” sözləri “187–1-ci” sözləri ilə əvəz edilmişdir.
+[^29]: 6 noyabr 2018-ci il tarixli 37/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201811063709, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 noyabr 2018-ci il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on beşinci abzasında “230-cu” sözləri “230-1-ci” sözləri ilə əvəz edilmişdir.
+[^30]: 1 avqust 2023-cü il tarixli 29/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308012909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2023-cü il) ilə “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on doqquzuncu abzasında “287-ci” sözləri “287-1-ci” sözləri ilə əvəz edilmişdir.
