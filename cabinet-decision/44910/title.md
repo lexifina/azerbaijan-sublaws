@@ -162,8 +162,11 @@ Sıra №-si | İxtisasların şifri və adı
 7.15. | 040715 | Tibbi profilaktika
 7.16. | 040716 | Turizm bələdçiliyi
 7.17. | 040717 | Turizm işinin təşkili
+7.18. [^2] | 040718 | Optometriya
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 avqust 2020-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 avqust 2020-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 8, maddə 1117)
+2. 3 fevral 2024-cü il tarixli 66 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2024-cü il, “Azərbaycan” qəzeti, 4 fevral 2024-ci il, № 24)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 avqust 2020-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinə yeni məzmunda 2.5-ci bənd əlavə edilmişdir.
+[^2]: 3 fevral 2024-cü il tarixli 66 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın “7. Səhiyyə, rifah və xidmət ixtisasları qrupu” hissəsinə yeni məzmunda 7.18-ci bənd əlavə edilmişdir.
