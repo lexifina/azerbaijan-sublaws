@@ -44,15 +44,15 @@ Bakı şəhəri, 10 iyun 2013-cü il
 8.1.5. məişət zorakılığı ilə bağlı məlumat bankının məlumatı.
 9. Müəyyən yaşayış yeri olmayan şəxslər üzrə
 9.1. Müəyyən yaşayış yeri olmayan şəxslərin çətin həyat şəraitində olması Azərbaycan Respublikası Daxili İşlər Nazirliyinin şəxsin olduğu yer üzrə şəhər, rayon polis orqanları tərəfindən verilmiş şəxsin yaşayış yerinin olmaması barədə arayış əsasında təsdiq edilir.
-10. Valideynlərini itirmələrinə və ya valideyn himayəsindən məhrum olmalarına görə sosial xidmət müəssisələrində yaşamış və həmin müəssisələri tərk etdikdən sonra yaşayış yeri olmayan şəxslər üzrə
-10.1. Valideynlərini itirməsinə və ya valideyn himayəsindən məhrum olmasına görə sosial xidmət müəssisələrində yaşamış və bu müəssisələri tərk etdikdən sonra yaşayış yeri olmayan şəxsin çətin həyat şəraitində olmasını təsdiq edən sənədlər aşağıdakılardır:
-10.1.1. şəxsin sosial xidmət müəssisələrini tərk etməsi ilə bağlı sosial xidmət müəssisəsinin arayışı;
+10. Valideynlərini itirmələrinə və ya valideyn himayəsindən məhrum olmalarına görə sosial xidmət müəssisələrində, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərində yaşamış və həmin müəssisələri tərk etdikdən sonra yaşayış yeri olmayan şəxslər üzrə[^10]
+10.1. Valideynlərini itirməsinə və ya valideyn himayəsindən məhrum olmasına görə sosial xidmət müəssisələrində, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərində yaşamış və bu müəssisələri tərk etdikdən sonra yaşayış yeri olmayan şəxsin çətin həyat şəraitində olmasını təsdiq edən sənədlər aşağıdakılardır:
+10.1.1. şəxsin sosial xidmət müəssisələrini, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərini tərk etməsi ilə bağlı həmin müəssisələrin arayışı;[^11]
 10.1.2. şəxsin yaşayış yerinin olmaması barədə Azərbaycan Respublikası Daxili İşlər Nazirliyinin şəxsin olduğu yer üzrə şəhər, rayon polis orqanlarının arayışı.
 11. Sosial yadırğama (dezadaptasiya) və sosial məhrumiyyət (deprivasiya) vəziyyətində olan şəxslər üzrə
 11.1. Sosial yadırğama (dezadaptasiya) və sosial məhrumiyyət (deprivasiya) vəziyyətində olan şəxsin çətin həyat şəraitində olmasını təsdiq edən sənədlər aşağıdakılardır:
 11.1.1. şəxsin sosial yadırğama (dezadaptasiya) vəziyyətində olması barədə tibb müəssisələri (həkim - psixoloq) tərəfindən verilən arayış;
 11.1.2. şəxsin sosial məhrumiyyət (deprivasiya) vəziyyətində olması barədə tibb müəssisələri tərəfindən verilən arayış.
-Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^10]
+Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^12]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 fevral 2017-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2017-ci il, № 47Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 325)
 2. 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2019-cu il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 518)
@@ -61,6 +61,7 @@ Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002
 5. 5 noyabr 2021-ci il tarixli 341 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 noyabr 2021-ci il, № 244, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1264)
 6. 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 oktyabr 2022-ci il, “Xalq” qəzeti, 19 oktyabr 2022-ci il, № 228, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1221)
 7. 7 mart 2023-cü il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 10 mart 2023-cü il, “Xalq” qəzeti, 11 mart 2023-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 423)
+8. 5 fevral 2024-cü il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 fevral 2024-cü il, “Xalq” qəzeti, 7 fevral 2024-cü il, № 26)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qərarın ikinci abzası 1-ci hissə hesab edilmişdir və yeni məzmunda 2-ci hissə əlavə edilmişdir.
@@ -75,5 +76,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^8]: 7 mart 2019-cu il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısı”nın 5.1.2-ci yarımbəndində “təsdiq edən TSEK-nın müayinə aktından çıxarış” sözləri “müəyyən edən TSEK-in qərarı” sözləri ilə əvəz edilmişdir.
 [^9]: 28 fevral 2017-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.1.3-cü yarımbənddə “Dövlət Sosial Təminat Xidmətinin şəhər, rayon əhalisinin sosial müdafiəsi mərkəzlərinin” sözləri “Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələrinin” sözləri ilə əvəz edilmişdir.
     5 iyun 2021-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısı”nın 5.1.3-cü yarımbəndində “Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələrinin” sözləri “Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin müvafiq yerli qurumlarının” sözləri ilə əvəz edilmişdir.
-[^10]: 28 fevral 2017-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11-ci hissənin mətnindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^10]: 5 fevral 2024-cü il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin Siyahısı”nda 10-cu hissənin adına və 10.1-ci bəndə “müəssisələrində” sözündən sonra “, habelə ümumi təyinatlı internat tipli və internat tipli xüsusi ümumtəhsil məktəblərində” sözləri əlavə edilmişdir.
+[^11]: 5 fevral 2024-cü il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin Siyahısı”nın 10.1.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    10.1.1. şəxsin sosial xidmət müəssisələrini tərk etməsi ilə bağlı sosial xidmət müəssisəsinin arayışı;
+[^12]: 28 fevral 2017-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11-ci hissənin mətnindən sonra yeni məzmunda “Qeyd” əlavə edilmişdir.
     15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində hesab edilmənin əsasları üzrə şəxsin (ailənin) çətin həyat şəraitində olmasını təsdiq edən sənədlərin siyahısı”nın Qeyd hissəsi ləğv edilmişdir.
