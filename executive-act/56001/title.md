@@ -48,7 +48,7 @@ Rabitə və yüksək texnologiyalar sahəsi üzrə xidmətlərin, o cümlədən 
 4.1.9. məsuliyyətlilik – xidmət keyfiyyəti göstəricilərinə riayət olunması, eləcə də xidmətlərin keyfiyyət gostəricilərinin dəyərinin tələblərə uyğun və ya ondan yuxarı səviyyədə olmasının təmin edilməsi;
 4.1.10. konfidensiallıq – xidmət keyfiyyəti barədə proseslərdə yalnız müqavilə tərəfi olan istifadəçilərin məlumatlılığının təmin edilməsi;
 4.1.11. təhlükəsizlik – informasiyanın tamlığının, əlçatanlığının, konfidensiallığının və mötəbərliliyinin mühafizə edilməsi.
-5. Telefon (məftilli) rabitə xidmətləri üzrə xidmət keyfiyyət göstəriciləri
+5. Telefon (məftilli) telekommunikasiya xidmətləri üzrə xidmət keyfiyyət göstəriciləri[^1]
 № | Xidmət keyfiyyət göstəricisi | Ölçmə metodologiyası (formulası) | Ölçmə mənbəyi | Qeyd | Ölçü vahidi | Hədəf
 5.1. | Xidmətə qoşulma müddəti (Mean service provisioning time) - potensial istifadəçinin xidmətə qoşulmaq üçün müraciət anı ilə xidmət təqdim edən sahibkarlıq subyektinin xidmət üçün lazım olan vasitələri təmin etməsi anı arasındakı müddət. | Xidmətə qoşulma müddətlərinin riyazi ortası | Fakturalama sistemi (billing) | - | gün | ≤ 6
 5.2. | Zəngin tamamlanma dərəcəsi (Call Completion Rate) - zənglərin müvəffəqiyyətlə sonlandırılma nisbəti. | ((məqsədyönlü şəkildə sonlandırılmış zənglərin sayı) / (uğurlu şəkildə baş tutmuş zəng cəhdləri))*100 | OSS | Ölkədaxili | % | ≥ 99
@@ -62,7 +62,7 @@ Optik kabel | ≤ 24
 5.7. | Bərpa səviyyəsi (Restoration rate) - müəyyən vaxt ərzində zədəli vəziyyətdən işlək vəziyyətə keçidlərin orta sayının nisbəti. | Abunəçi zədələrinin həmin gün aradan qaldırılması | OSS | - | % | ≥ 90
 Abunəçi zədələrinin növbəti gün aradan qaldırılması | ≥ 95
 Abunəçi zədələrinin 3 gün ərzində aradan qaldırılması | ≥ 99
-6. Sellülar (mobil) rabitə xidmətləri üzrə xidmət keyfiyyət göstəriciləri
+6. Sellülar (mobil) telekommunikasiya xidmətləri üzrə xidmət keyfiyyət göstəriciləri
 № | Xidmət keyfiyyət göstəricisi | Ölçmə metodologiyası (formulası) | Ölçmə mənbəyi | Qeyd | Ölçü vahidi | Hədəf
 6.1. | Xidmətə qoşulma müddəti (Mean service provisioning time) - potensial istifadəçinin xidmətə qoşulmaq üçün müraciət anı ilə xidmət təqdim edən sahibkarlıq subyektinin xidmət üçün lazım olan vasitələri təmin etməsi anı arasındakı müddət. | Xidmətə qoşulma müddətlərinin riyazi ortası | Fakturalama sistemi (billing) | Əvvəlcədən ödəniş (PrePaid) | dəqiqə | ≤10
 Sonradan ödəniş (PostPaid) | ≤60
@@ -115,7 +115,7 @@ Optik kabel | ≤ 24
 7.9. | Bərpa səviyyəsi (Restoration rate) - müəyyən vaxt ərzində zədəli vəziyyətdən işlək vəziyyətə keçidlərin orta sayının nisbəti | Abunəçi zədələrinin həmin gün aradan qaldırılması | OSS | - | % | ≥ 90
 Abunəçi zədələrinin növbəti gün aradan qaldırılması | ≥ 95
 Abunəçi zədələrinin 3 gün ərzində aradan qaldırılması | ≥ 99
-8. Telefon (məftilli), sellülar (mobil) rabitə, eləcə də internet xidmətləri üzrə müştəri xidmətlərinə dair xidmət keyfiyyət göstəriciləri
+8. Telefon (məftilli), sellülar (mobil) telekommunikasiya, eləcə də internet xidmətləri üzrə müştəri xidmətlərinə dair xidmət keyfiyyət göstəriciləri
 № | Xidmət keyfiyyət göstəricisi | Ölçmə metodologiyası (formulası) | Ölçmə mənbəyi | Qeyd | Ölçü vahidi | Hədəf
 8.1. | Çağrı mərkəzinin cavab müddəti (Response time of the commercial desk) | 20 saniyə ərzində cavablandırılan zənglərin ümumi zənglərin sayına olan nisbəti | Çağrı mərkəzinin sistemi | - | % | ≥ 95
 8.2. | Şikayətlərin aradan qaldırılma müddəti (Customer complaints resolution time) - şikayətin qəbul edildiyi andan problemin aradan qaldırıldığı ana qədər olan müddət | Xidmət təqdim edən sahibkarlıq subyektinin hədəf müddəti çərçivəsində həll olunan şikayətlərin faiz nisbəti | Çağrı mərkəzinin sistemi | - | % | ≥ 99
@@ -158,3 +158,8 @@ UL - (Upload) - Yükləmə
 UMTS - (Universal Mobile Telecommunications Service) - Universal mobil telekommunikasiya xidmətləri
 UTRAN - (UMTS terrestrial radio access network) - UMTS yerüstü radio giriş şəbəkəsi
 VoLTE - (Voice over LTE) - LTE şəbəkəsi üzərində səsli zəng xidməti
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 fevral 2024-cü il tarixli 3-27/3-7-7/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402087373, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 fevral 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 3-27/3-7-7/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402087373, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 fevral 2024-cü il) ilə “Rabitə və yüksək texnologiyalar sahəsi üzrə xidmətlərin, o cümlədən internet xidmətlərinin keyfiyyət göstəriciləri”nin 5-ci, 6-cı və 8-ci hissələrinin adlarında “rabitə” sözü “telekommunikasiya” sözü ilə əvəz edilmişdir.
