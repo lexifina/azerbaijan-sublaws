@@ -110,7 +110,7 @@ Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi 
 7.4.8. parklanmaya görə ödəniş zamanı parkomatlarda baş vermiş texniki nasazlıq səbəbindən ödəniş edilməsinin mümkünsüzlüyü barədə məlumatlar;
 7.4.9. Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin iriqabaritli və ya ağırçəkili nəqliyyat vasitələrinə münasibətdə elektron tərəzilər və foto və ya video qeydiyyat funksiyalarına malik texniki vasitələrin köməyi ilə aşkar edilmiş inzibati xətalar üzrə icraatın aparılması qaydasını tənzimləyən 127-1.4-cü və 127-1.6-cı maddələrində qeyd olunan məlumatlar;
 7.4.10. yol hərəkəti qaydaları, yol hərəkəti təhlükəsizliyinin təmin edilməsi və avtomobil yollarından istifadə qaydaları əleyhinə olan inzibati xəta törətmiş şəxslər tərəfindən ödənilmiş cərimələrə dair məlumatlar;
-7.4.11. hüquqi və fiziki şəxslər tərəfindən nəqliyyat vasitələrinin qanunla müəyyən edilmiş hallarda dövlət texniki baxışından keçirilməsi, nəqliyyat vasitələrinin dövlət qeydiyyatı, sürücülük vəsiqəsinin verilməsi üçün imtahanların qəbuluna görə, sürücülük vəsiqəsinin verilməsi və ya sürücülük vəsiqəsinin dəyişdirilməsi, dövlət qeydiyyat nişanlarının və qeydiyyat şəhadətnaməsinin verilməsi, avtomobil yollarının ayırma zolağında inşa edilən obyektlərdə təhlükəsiz hərəkət sxemlərinin hazırlanması və razılaşdırılması üçün ödənilmiş dövlət rüsumları barədə məlumatlar;
+7.4.11. hüquqi və fiziki şəxslər tərəfindən nəqliyyat vasitələrinin qanunla müəyyən edilmiş hallarda dövlət texniki baxışından keçirilməsi, nəqliyyat vasitələrinin dövlət qeydiyyatı, sürücülük vəsiqəsinin verilməsi üçün imtahanların qəbuluna görə, sürücülük vəsiqəsinin verilməsi və ya sürücülük vəsiqəsinin dəyişdirilməsi, dövlət qeydiyyat nişanlarının və qeydiyyat şəhadətnaməsinin verilməsi, avtomobil yollarının ayırma zolağında inşa edilən obyektlərdə təhlükəsiz hərəkət sxemlərinin hazırlanması və razılaşdırılması üçün ödənilmiş dövlət rüsumları, habelə utilizasiya haqları barədə məlumatlar;[^1]
 7.4.12. məhkəmələr tərəfindən nəqliyyat vasitəsi üzərinə qoyulmuş qadağa və məhdudiyyətlər barədə məlumatlar;
 7.4.13. yol hərəkəti və nəqliyyat vasitələrinin istismarı qaydalarını pozma cinayətləri və bu cinayətləri törətmiş şəxslər barədə çıxarılmış hökmlərlə bağlı məlumatlar;
 7.4.14. avtonəqliyyat vasitəsi sahiblərinin mülki məsuliyyətinin icbari sığortasına münasibətdə standart sığorta müqaviləsi üzrə “İcbari sığortalar haqqında” Azərbaycan Respublikası Qanununun 34-4.0.4-cü maddəsində nəzərdə tutulmuş məlumatlar;
@@ -162,3 +162,8 @@ Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi 
 8. Azərbaycan Respublikasının Mərkəzi Bankı
 9. İcbari Sığorta Bürosu
 10. Azərbaycan Respublikasının məhkəmələri
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 fevral 2024-cü il, “Xalq” qəzeti, 9 fevral 2024-cü il, № 28)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin mərkəzi informasiya sistemi haqqında Əsasnamə”nin 7.4.11-ci yarımbəndinə “dövlət rüsumları” sözlərindən sonra “, habelə utilizasiya haqları” sözləri əlavə edilmişdir.
