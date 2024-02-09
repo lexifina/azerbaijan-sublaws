@@ -38,6 +38,8 @@ QAYDASI
 1. 13 iyul 2018-ci il tarixli 295 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 iyul 2018-ci il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №7, II kitab, maddə 1629)
 2. 10 iyul 2019-cu il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 iyul 2019-cu il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 7, maddə 1322)
 3. 8 oktyabr 2020-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 oktyabr 2020-ci il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1270)
+4. 5 noyabr 2022-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 noyabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1347)
+5. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaçan sətirlə yayımlanan reklamın təqdimolunma Qaydası”nın 1.2-ci bəndindən, 2-ci hissənin adından, 2.1-ci və 2.10-cu bəndlərindən “(verilişlərində)” sözü çıxarılmışdır.
