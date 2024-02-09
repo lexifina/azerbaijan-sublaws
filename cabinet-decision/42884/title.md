@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Məşğulluğa kömək göstərən əlaqələndirmə komitələrinin Əsasnaməsi”nin təsdiq edilməsi və “Məşğulluğa kömək göstərən əlaqələndirmə komitələrinin səlahiyyəti və vəzifələrinin müəyyən edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 5 mart tarixli 40 nömrəli Qərarının ləğv edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 1.2.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -35,7 +36,7 @@ Məşğulluğa kömək göstərən əlaqələndirmə komitələrinin
 3.1.6. məşğulluq sahəsində mövcud qanunvericiliyin təkmilləşdirilməsinə dair təkliflər hazırlayır;
 3.1.7. yerli icra hakimiyyəti orqanının başçısının inzibati ərazi dairələri üzrə nümayəndəliklərinin və sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin, yerli özünüidarəetmə orqanlarının və Azərbaycan Respublikası Daxili İşlər Nazirliyinin inzibati sahədə xidmət aparan polis əməkdaşlarının birgə fəaliyyəti əsasında müvafiq inzibati ərazi vahidində yaşayan əhalinin qeydiyyat statusunun, onların məşğulluq statusunun müəyyən edilməsi məqsədilə tədbirlər görür;
 3.1.8. məşğulluq sahəsində proqramların icrası ilə bağlı təkliflər verir, seminarlar və digər tədbirlər keçirir, sərgilər təşkil edir;
-3.1.9. əlaqələndirmə komitəsinin öz fəaliyyəti haqqında ictimai maraq kəsb edən məlumatları kütləvi informasiya vasitələrində yayır.
+3.1.9. əlaqələndirmə komitəsinin öz fəaliyyəti haqqında ictimai maraq kəsb edən məlumatları mediada yayır.[^1]
 4. Əlaqələndirmə komitələrinin tərkibi
 4.1. Əlaqələndirmə komitələrinin tərkibi bərabər sayda olmaqla, aşağıdakı kimi formalaşdırılır:
 4.1.1. həmkarlar ittifaqlarının nümayəndələri;
@@ -69,3 +70,8 @@ Məşğulluğa kömək göstərən əlaqələndirmə komitələrinin
 5.10. Əlaqələndirmə komitələrinin qərarları onun üzvlərinin sadə səs çoxluğu ilə qəbul edilir. Əlaqələndirmə komitəsinin üzvlərinin azı üçdə ikisi iclasda iştirak edərsə, əlaqələndirmə komitəsi öz səlahiyyətinə aid olan məsələləri həll etmək hüququna malikdir. Əlaqələndirmə komitəsinin üzvləri səsvermə zamanı bitərəf qala bilməz. Bütün qəbul edilmiş qərarlar əlaqələndirmə komitəsinin sədri tərəfindən imzalanan protokolla rəsmiləşdirilir. Səslər bərabər bölündükdə, əlaqələndirmə komitəsinin sədrinin səsi həlledici hesab edilir.
 5.11. Əlaqələndirmə komitələrinin qərarları tövsiyə xarakteri daşıyır.
 5.12. Dövlət və yerli özünüidarəetmə orqanları, eləcə də həmkarlar ittifaqı və işəgötürənlər birlikləri, beynəlxalq və qeyri-hökumət təşkilatları tərəfindən zəruri olan məsələlər barədə müraciət olunduqda, əlaqələndirmə komitələri tərəfindən qəbul olunmuş qərarlar müvafiq qaydada Komissiyaya və ya rayon (şəhər) icra hakimiyyətinin başçısına təqdim edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məşğulluğa kömək göstərən əlaqələndirmə komitələrinin Əsasnaməsi”nin 3.1.9-cu yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.

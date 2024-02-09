@@ -19,7 +19,7 @@ QAYDASI
 1.4.2. elm layihələri;
 1.4.3. tədqiqat layihələri;
 1.4.4. dəstək layihələri.
-1.5. Müsabiqənin keçirilməsi barədə elan və onun nəticələri haqqında məlumatlar Agentliyin rəsmi internet saytında yerləşdirilir və bu barədə kütləvi informasiya vasitələri ilə ictimaiyyətə məlumat verilir.
+1.5. Müsabiqənin keçirilməsi barədə elan və onun nəticələri haqqında məlumatlar Agentliyin rəsmi internet saytında yerləşdirilir və bu barədə mediada ictimaiyyətə məlumat verilir. [^1]
 2. Layihələrin maliyyələşdirilməsi ilə bağlı ümumi məsələlər
 2.1. Bu Qaydanın 1.1-ci bəndi ilə müəyyən olunmuş məqsədlər üçün mikro, kiçik və orta sahibkarlıq subyektlərinə (bundan sonra – KOB subyektləri) aid olan istənilən hüquqi şəxs və ya hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxs müsabiqədə iştirak etmək hüququna malikdir.
 2.2. Hər bir şəxs hər müsabiqə çərçivəsində yalnız 1 (bir) layihə təqdim etmək hüququna malikdir.
@@ -166,3 +166,8 @@ QAYDASI
 12. Yekun müddəalar
 12.1. Layihələrin hazırlanması, ərizə və digər sənədlərin düzgün doldurulması məqsədilə Agentlik tərəfindən təlim, məsləhət və seminar xarakterli tədbirlər təşkil edilir.
 12.2. Müsabiqələrlə bağlı məlumatlar daima yenilənməklə, Agentliyin rəsmi internet səhifəsində yerləşdirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mikro, kiçik və orta sahibkarlığın inkişafı ilə əlaqədar təhsil, elm, tədqiqat və dəstək layihələrinin maliyyələşdirilməsi Qaydası”nın 1.5-ci bəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.

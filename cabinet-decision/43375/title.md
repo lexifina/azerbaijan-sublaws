@@ -53,7 +53,7 @@ QAYDASI
 4.1. ƏMTQ və SEQ sahəsində ictimai nəzarəti həyata keçirmək istəyən şəxslər nəzarətin aparılmasından 7 (yeddi) iş günü əvvəl yazılı şəkildə Nazirliyə müraciət edərək, ictimai dinləmələrin və ya ictimai müzakirələrin keçirilməsi barədə dəqiq yer və vaxt göstərilməklə məlumat verməlidirlər.
 4.2. ƏMTQ və SEQ sahəsində ictimai nəzarəti həyata keçirən fiziki şəxslərin və vətəndaş cəmiyyəti institutlarının vəzifələri aşağıdakılara riayət etməkdir:
 4.2.1. ƏMTQ və SEQ üzrə ictimai nəzarətin aparılması, bu sahədə ictimai dinləmələrin və müzakirələrin keçirilməsində iştirak zamanı “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” və “İctimai iştirakçılıq haqqında” Azərbaycan Respublikasının qanunlarının, bu Qaydanın və digər normativ hüquqi aktların tələblərini yerinə yetirmək;
-4.2.2. ictimai nəzarətin nəticələri barədə Nazirliyi, yerli icra hakimiyyəti orqanını, bələdiyyəni, sifarişçini, planlaşdırıcı orqanı və kütləvi informasiya vasitələri ilə ictimaiyyəti məlumatlandırmaq.
+4.2.2. ictimai nəzarətin nəticələri barədə Nazirliyi, yerli icra hakimiyyəti orqanını, bələdiyyəni, sifarişçini, planlaşdırıcı orqanı və media ilə ictimaiyyəti məlumatlandırmaq. [^2]
 4.3. ƏMTQ və SEQ sahəsində ictimai nəzarəti həyata keçirən fiziki şəxslər və vətəndaş cəmiyyəti institutları aşağıdakı hüquqlara malikdirlər:
 4.3.1. nəzərdə tutulan fəaliyyətin həyata keçirilməsi ilə bağlı Nazirlikdən və bələdiyyələrdən məlumat əldə etmək;
 4.3.2. ƏMTQ və SEQ-lə bağlı ictimai dinləmələrin keçirilməsini sifarişçidən və planlaşdırıcı orqandan tələb etmək;
@@ -61,6 +61,8 @@ QAYDASI
 4.3.4. nəzərdə tutulan fəaliyyət “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikası Qanununun tələbləri pozulmaqla həyata keçirildikdə, inzibati qaydada və (və ya) məhkəməyə şikayət vermək.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 966)
+2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə edilmiş “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 2.7.3-cü yarımbəndinin 7-ci abzasında “enerjiyə qənaət” sözləri “yüksək effektiv və enerjiyə qənaət edən” sözləri ilə əvəz edilmişdir.
+[^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 4.2.2-ci yarımbəndində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.

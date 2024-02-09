@@ -46,12 +46,16 @@ II. Qanın və qan komponentlərinin keyfiyyətinin yaxşılaşdırılması təd
 6. | Qan və onun komponentlərinin vahid keyfiyyət göstəriciləri standartlarının hazırlanması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2006
 III. Qanın və qan komponentlərinin donorluğunun təbliği
 7. | Mülkiyyət formasından asılı olmayaraq, bütün idarə və təşkilatlarda ildə bir dəfə donor günü keçirilməsi məqsədi ilə tədbirlər planının hazırlanması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2006 — 2007
-8. | Əhalinin maarifləndirilməsi üçün kütləvi informasiya vasitələrində, televiziya və radio kanallarında verilişlərin təşkili, reklamların göstərilməsi. Qanın, qan komponentlərinin donorluğu haqqında video-kliplərin çəkilməsi və televiziya ilə nümayiş etdirilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi, «Azərbaycan Televiziya və Radio Verilişləri» QSC | mütəmadi
+8. | Əhalinin maarifləndirilməsi üçün mediada, televiziya və radio kanallarında proqramların təşkili, reklamların göstərilməsi. Qanın, qan komponentlərinin donorluğu haqqında video-kliplərin çəkilməsi və televiziya ilə nümayiş etdirilməsi[^2] | Azərbaycan Respublikasının Səhiyyə Nazirliyi, «Azərbaycan Televiziya və Radio Verilişləri» QSC | mütəmadi
 9. | Qanın, qan komponentlərinin donorluğu haqqında elmi-kütləvi ədəbiyyatın və digər çap məmulatlarının buraxılması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | mütəmadi
 IV. Təbii fəlakət, qəza və digər fövqəladə vəziyyətlər zamanı zərərçəkənlərin təminatı
 10. | Təbii fəlakət, qəza və digər fövqəladə hallar üçün lazımi ehtiyatların yaradılması (qan torbaları, reaktivlər, avadanlıq, qanəvəzediciləri, qanköçürmə sistemləri, nəqliyyat vasitələri və s.) | Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi | mütəmadi
 V. Kadr hazırlığı
 11. | Həkimlər üçün transfuziologiya üzrə metodiki vəsaitlərin hazırlanması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2006 — 2010
 12. | Respublikada transfuzion ağırlaşmalar üzrə komissiyanın yaradılması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | mütəmadi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: [*] Növbəti illər üçün vəsait əvvəlki ildə ayrılan vəsaitin 15% artımı ilə hesablanmalıdır.
+[^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qanın, qan komponentlərinin donorluğu və qan xidmətinin inkişafına dair Dövlət Proqramı”nın “Dövlət Proqramı çərçivəsində həyata keçirilməsi nəzərdə tutulan Tədbirlər” bölməsinin “III. Qanın və qan komponentlərinin donorluğunun təbliği” hissəsinin 8-ci sətrinin “Tədbirin adı” sütununda “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə, “verilişlərin” sözü “proqramların” sözü ilə əvəz edilmişdir.

@@ -203,7 +203,7 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.29.1. rabitə xətləri;
 1.29.2. kommutasiya və idarəetmə qovşaqları;
 1.29.3. telefon stansiyaları;
-1.29.4. televiziya və radio verilişlərinin qəbul-ötürücü mərkəzləri;
+1.29.4. televiziya və radio proqramlarının qəbul-ötürücü mərkəzləri; [^2]
 1.29.5. kosmik rabitəsi qurğuları;
 1.29.6. retranslyatorlar;
 1.29.7. teleqraflar, poçtamtlar və rayon rabitə qovşaqları.
@@ -304,3 +304,4 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.9-cu bəndində və 1.9.8-ci yarımbəndində “yeyinti” sözü “qida” sözü ilə, 1.20-ci bəndində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.29.4-cü yarımbəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.

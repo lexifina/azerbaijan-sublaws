@@ -49,9 +49,11 @@ Sıra №-si | Tədbirin adı | İcraçı təşkilatlar | İcra müddəti (illə
 4.3.3. | Şəkərli diabetlə mübarizə üzrə mütəxəssislərin beynəlxalq konqres, konfrans və simpoziumlarda iştirakının təmin edilməsi | Səhiyyə Nazirliyi | 2016-2020
 4.3.4. | İlkin səhiyyə xidməti müəssisələrində çalışan tibb işçiləri üçün şəkərli diabetin aşkarlanması və müalicəsi üzrə treninqlərin təşkili | Səhiyyə Nazirliyi | 2016-2020
 4.4. Şəkərli diabetlə mübarizəyə dair maarifləndirmə
-4.4.1. | Əhali arasında şəkərli diabet xəstəliyinin risk amillərinə həsr olunmuş müvafiq mövzular üzrə maarifləndirmə tədbirlərinin həyata keçirilməsi | Səhiyyə Nazirliyi, kütləvi informasiya vasitələri | mütəmadi
+4.4.1. | Əhali arasında şəkərli diabet xəstəliyinin risk amillərinə həsr olunmuş müvafiq mövzular üzrə maarifləndirmə tədbirlərinin həyata keçirilməsi | Səhiyyə Nazirliyi, media subyektləri[^2] | mütəmadi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 noyabr 2018-ci il tarixli 482 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 noyabr 2018-ci il, № 256, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2432)
+2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 noyabr 2018-ci il tarixli 482 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2016-2020-ci illər üçün şəkərli diabet xəstəliyi üzrə Dövlət Proqramı”nın 4.3.1-ci yarımbəndində “baza ali” sözləri “əsas (baza ali)” sözləri ilə əvəz edilmişdir.
+[^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2016-2020-ci illər üçün şəkərli diabet xəstəliyi üzrə Dövlət Proqramı”nın “4. Dövlət Proqramının həyata keçirilməsi üzrə Tədbirlər Planı” bölməsinin 4.4.1-ci yarımbəndinin “İcraçı təşkilatlar” sütununda “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.

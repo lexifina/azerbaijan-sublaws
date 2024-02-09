@@ -46,7 +46,7 @@ Sıra №-si | Tədbirin adı | İcraçı təşkilatlar | İcra müddəti (illə
 3.5. | Talassemiyanın profilaktikası üzrə klinik protokolların, metodik vəsaitlərin və elmi ədəbiyyatın hazırlanması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011 — 2012
 4. Talassemiyaya dair maarifləndirmə
 4.1. | Talassemiyaya dair populyar ədəbiyyatın, bukletlərin, vərəqələrin, plakatların çap edilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011 — 2015
-4.2[^1]. | Kütləvi informasiya vasitələri ilə talassemiyanın profilaktikasına dair məlumatların verilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi “Azərbaycan Televiziya və Radio Verilişləri” QSC, Azərbaycan Dövlət İnformasiya Agentliyi (AzərTac) | mütəmadi
+4.2[^1] | Mediada talassemiyanın profilaktikasına dair məlumatların verilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi “Azərbaycan Televiziya və Radio Verilişləri” QSC, Azərbaycan Dövlət İnformasiya Agentliyi (AzərTac) | mütəmadi
 4.3. | Orta məktəblərin biologiya üzrə tədris proqramına talassemiya haqqında qısa məlumatın daxil edilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Təhsil Nazirliyi | 2012
 5. Kadr hazırlığı
 5.1. | Talassemiyanın profilaktikası, diaqnostikası və müalicəsi üzrə mütəxəssislərin hazırlanması (o cümlədən xarici ölkələrdə) | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011 — 2015
@@ -58,6 +58,8 @@ Tədbirlər Proqramının həyata keçirilməsindən aşağıdakı nəticələr 
 - talassemiyalı xəstələrin ömürlərinin uzadılması, həyat keyfiyyətinin yaxşılaşdırılması, bu xəstəlik nəticəsində baş verən əlillik və ölüm hallarının azaldılması.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 may 2015-ci il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 7 iyun 2015-ci il, № 121, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 06, maddə 775)
+2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 may 2015-ci il tarixli 199 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2011-2015-ci illər üçün talassemiyanın müalicə və profilaktikası üzrə Tədbirlər Proqramı”nın “Proqram çərçivəsində həyata keçirilməsi nəzərdə tutulan tədbirlər”inin 4.2-ci bəndinin “İcraçı təşkilatlar” sütununda “Teleqraf” sözü “İnformasiya” sözü ilə əvəz edilmişdir.
+    8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2011-2015-ci illər üçün talassemiyanın müalicə və profilaktikası üzrə Tədbirlər Proqramı”nın “4. Proqram çərçivəsində həyata keçirilməsi nəzərdə tutulan tədbirlər”in 4.2-ci bəndinin “Tədbirin adı” sütununda “Kütləvi informasiya vasitələri ilə” sözləri “Mediada” sözü ilə əvəz edilmişdir.

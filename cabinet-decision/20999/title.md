@@ -63,4 +63,9 @@ Sıra №-si | Tədbirlərin adı | İcraçılar | İcra müddəti (illər üzr�
 5. Əhali arasında sosial səfərbərliyin aparılması
 5.1. | Azərbaycan Respublikası Səhiyyə Nazirliyinin saytında immunoprofilaktika üzrə veb-resursun yaradılması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011
 5.2. | İmmunlaşdırmaya dair populyar ədəbiyyatın, bukletlərin, vərəqələrin, plakatların çap edilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011 — 2015
-5.3. | Kütləvi informasiya vasitələri ilə məqsədli qruplar arasında immunlaşdırma proqramının təbliğinə dair məlumatların verilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi, kütləvi informasiya vasitələri | mütəmadi
+5.3. | Mediada məqsədli qruplar arasında immunlaşdırma proqramının təbliğinə dair məlumatların verilməsi[^1] | Azərbaycan Respublikasının Səhiyyə Nazirliyi, media subyektləri | mütəmadi
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2011-2015-ci illər üçün yoluxucu xəstəliklərin immunoprofilaktikasına dair Tədbirlər Proqramı”nın “4. Proqram çərçivəsində həyata keçirilməsi nəzərdə tutulan tədbirlər”in 5.3-cü bəndinin “Tədbirlərin adı” sütununda “Kütləvi informasiya vasitələri ilə” sözləri “Mediada” sözü ilə, “İcraçılar” sütununda “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.

@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Məhkəmə ekspertinin etik davranış kodeksi”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət məhkəmə ekspertizası fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 29 noyabr tarixli 1709-VQD nömrəli Qanununun tətbiqi və “Dövlət məhkəmə ekspertizası fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 15 yanvar tarixli 252 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 18 dekabr tarixli 883 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -60,7 +61,7 @@ Məhkəmə ekspertinin etik davranış kodeksi
 2.12.1. məhkəmə ekspertizası idarələrinin ekspertləri istifadəsində olan dövlət əmlakından, maliyyə vəsaitlərindən, avadanlıqlardan, cihazlardan və informasiya təminatı vasitələrindən qənaətlə və səmərəli istifadə etməli, habelə onlardan vəzifələrinin icrası ilə əlaqədar olmayan digər məqsədlər üçün istifadə etməməlidir;
 2.12.2. məhkəmə eksperti təqdim edilmiş tədqiqat obyektlərinin və iş üzrə materialların qorunub saxlanılmasını təmin etməli, habelə məhkəmə ekspertizasını təyin (sifariş) etmiş orqanın və ya şəxsin razılığı olmadan tədqiqat obyektini məhv etməməli və ya onun xassəsini əhəmiyyətli dərəcədə dəyişdirməməlidir.
 2.13. Fərdi reklama yol verilməməsi:
-2.13.1. məhkəmə eksperti üstünlük əldə etmək üçün fərdi reklamla məşğul olmamalı, habelə kütləvi informasiya vasitələrində, o cümlədən internet informasiya ehtiyatlarında özünü, işini və birbaşa məhkəmə ekspertizası fəaliyyətinə aid olmayan xüsusiyyətlərini reklam etməməlidir (məhkəmə ekspertizası idarəsinin və özəl məhkəmə ekspertinin iş rejiminin və olduğu yerin göstərilməsi reklam hesab olunmur).
+2.13.1. məhkəmə eksperti üstünlük əldə etmək üçün fərdi reklamla məşğul olmamalı, habelə mediada, internet informasiya ehtiyatlarında özünü, işini və birbaşa məhkəmə ekspertizası fəaliyyətinə aid olmayan xüsusiyyətlərini reklam etməməlidir (məhkəmə ekspertizası idarəsinin və özəl məhkəmə ekspertinin iş rejiminin və olduğu yerin göstərilməsi reklam hesab olunmur). [^1]
 3. Məhkəmə ekspertinin etik davranış qaydalarının həyata keçirilməsinin təmin olunması
 3.1. Etik davranış qaydalarına əməl olunması üçün məhkəmə ekspertinin davranışının həmin qaydalara uyğunluğu tabeliyində olan məhkəmə ekspertizası idarələrinin ekspertlərinə münasibətdə Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Daxili İşlər Nazirliyi tərəfindən, özəl məhkəmə ekspertlərinə münasibətdə isə onların özləri və Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən müntəzəm təhlil edilir və müvafiq olaraq bu kodeksin 3.2-ci bəndində nəzərdə tutulmuş tədbirlər görülür.
 3.2. Etik davranış qaydalarına əməl edilməsi ilə bağlı aşağıdakılar həyata keçirilir:
@@ -71,3 +72,8 @@ Məhkəmə ekspertinin etik davranış kodeksi
 3.2.5. məhkəmə ekspertizası idarələrinin ekspertləri tərəfindən etik davranış qaydaları pozulduqda, onlar barəsində müvafiq olaraq Azərbaycan Respublikasının “Dövlət qulluğu haqqında”, “Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnamə”nin təsdiq edilməsi barədə” və “Ədliyyə orqanlarında qulluq keçmə haqqında” qanunlarında nəzərdə tutulmuş tədbirlər görülməlidir;
 3.2.6. özəl məhkəmə ekspertləri tərəfindən etik davranış qaydalarının pozulduğu hallarda, onlara Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən yazılı qaydada xəbərdarlıq edilməlidir;
 3.2.7. etik davranış qaydalarına əməl olunması ilə bağlı digər tədbirlər görülməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məhkəmə ekspertinin etik davranış kodeksi”nin 2.13.1-ci yarımbəndində “kütləvi informasiya vasitələrində, o cümlədən” sözləri “mediada,” sözü ilə əvəz edilmişdir.

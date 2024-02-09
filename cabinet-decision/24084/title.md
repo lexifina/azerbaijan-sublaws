@@ -42,7 +42,7 @@ Q A Y D A L A R I
 2.2.20. açıqlanması xüsusi qanunvericiliklə, beynəlxalq müqavilələrlə və ya onların əsasında qəbul edilən normativ aktlarla müəyyənləşdirilən informasiyalar;
 2.2.21. gömrük işi və gömrük orqanlarının fəaliyyəti ilə bağlı yeniliklər.
 2.3. Bu Qaydaların 2.2-ci bəndində qeyd olunan məlumatlarda baş verən dəyişikliklər barədə Komitənin mətbu nəşrində məlumat dərc edilir.
-2.4. Gömrük işi sahəsində qanunvericilik aktlarında baş verən dəyişikliklər, həmçinin digər kütləvi informasiya vasitələrinin köməyi ilə ictimaiyyətə çatdırılır.
+2.4. Gömrük işi sahəsində qanunvericilik aktlarında baş verən dəyişikliklər, həmçinin media ilə ictimaiyyətə çatdırılır. [^1]
 2.5. Telefon vasitəsilə məlumatlandırma Komitənin “qaynar xətt”i və gömrük orqanının vəzifəli şəxsinin birbaşa iş telefonu vasitəsilə həyata keçirilir.
 2.6. Şəxslər Komitənin “qaynar xətt”i vasitəsilə gömrük işinin aşağıdakı sahələri üzrə məlumat ala bilərlər:
 2.6.1. maliyyə məsələləri və gömrük ödənişləri üzrə:
@@ -108,11 +108,13 @@ Q A Y D A L A R I
 5.7. Gömrük orqanı həddən artıq sorğu aldıqda və bu səbəbdən məlumatı hazırlamaq üçün əlavə vaxt tələb olunduqda və ya sorğunun mahiyyətini dəqiqləşdirmək, yaxud məlumatın aydınlaşdırılması üçün çoxsaylı sənədləri araşdırmaq lazım gəldikdə, nəzərdə tutulmuş icra müddətini əlavə olaraq 7 (yeddi) iş günü də uzada bilər.
 5.8. Gömrük orqanı şəxsə səbəblərini göstərməklə, müddətin uzadılması barədə 5 (beş) iş günü ərzində məlumat verir.
 5.9. Sorğu ilə bağlı məlumatlar şəxslərə ödənişsiz verilir.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^2]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 647)
-2. 15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 dekabr 2023-cü il, “Xalq” qəzeti, 17 dekabr 2023-cü il, № 276)
+2. 15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 dekabr 2023-cü il, “Xalq” qəzeti, 17 dekabr 2023-cü il, № 276, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1789)
+3. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 01 may 2015-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarına, hüquqi və fiziki şəxslərə gömrük məsələləri üzrə məlumatların verilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarına, hüquqi və fiziki şəxslərə gömrük məsələləri üzrə məlumatların verilməsi Qaydaları”nın 2.4-cü bəndində “digər kütləvi informasiya vasitələrinin köməyi ilə” sözləri “media ilə” sözləri ilə əvəz edilmişdir.
+[^2]: 01 may 2015-ci il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarına, hüquqi və fiziki şəxslərə gömrük məsələləri üzrə məlumatların verilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
     15 dekabr 2023-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarına, hüquqi və fiziki şəxslərə gömrük məsələləri üzrə məlumatların verilməsi Qaydaları”nın 2.6.1.7-ci yarımbəndi və “Qeyd” hissəsi ləğv edilmişdir.

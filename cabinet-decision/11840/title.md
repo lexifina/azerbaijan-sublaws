@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 "İnsan alveri qurbanlarına kömək Fondu haqqında Əsasnamə"nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "İnsan alverinə qarşı mübarizə haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2005-ci il 4 avqust tarixli 272 nömrəli Fərmanının 1.6-cı bəndinin icrası ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -21,7 +22,7 @@ I. ÜMUMİ MÜDDƏALAR
 II. FONDUN ƏSAS VƏZİFƏSİ
 2.1. Fondun əsas vəzifəsi Azərbaycan Respublikasında insan alveri qurbanlarının xərclərinin ödənilməsi, onlara yardım göstərilməsi və insan alveri qurbanlarının sosial reabilitasiyası ilə bağlı digər işlərin öz səlahiyyətləri çərçivəsində maliyyələşdirilməsini təmin etməkdir.
 2.2. Fond insan alveri qurbanlarının sosial müdafiəsinə dair normativ hüquqi aktlardan irəli gələn vəzifələrin həyata keçirilməsində və insan alveri qurbanlarının sosial müdafiəsi sisteminin təkmilləşdirilməsi tədbirlərində öz səlahiyyətləri çərçivəsində iştirak edə bilər.
-2.3. Fond könüllülük əsasında vəsait cəlb edilməsi üçün kütləvi informasiya vasitələrində təbliğat aparılmasını, daxil olmuş vəsaitin təyinatı üzrə bölüşdürülməsini həyata keçirir.
+2.3. Fond könüllülük əsasında vəsait cəlb edilməsi üçün mediada təbliğat aparılmasını, daxil olmuş vəsaitin təyinatı üzrə bölüşdürülməsini həyata keçirir. [^1]
 2.4. Fond ona həvalə olunmuş vəzifələri həyata keçirərkən dövlət orqanları və qeyri-hökumət təşkilatları ilə qarşılıqlı əməkdaşlıq edir və fəaliyyətinin məqsədi haqqında müvafiq məlumatlar verir.
 III. FONDUN HÜQUQLARI
 3.1. Fond hüquqi şəxs kimi öz məqsədi və vəzifəsinə müvafiq surətdə və qüvvədə olan qanunvericiliklə müəyyən edilmiş qaydada aşağıdakı hüquqlara malikdir:
@@ -39,19 +40,19 @@ V. FONDUN VƏSAİTİNİN YÖNƏLDİLMƏSİ
 5.1.2. insan alveri qurbanlarının sosial reabilitasiyasına;
 5.1.3. insan alveri qurbanlarına tibbi və digər zəruri xərclərin ödənilməsinə;
 5.1.4. məhkəmənin qərarına əsasən insan alveri qurbanlarına dəymiş maddi və mənəvi ziyanın ödənilməsinə.
-5.2. Fondun vəsaitlərinin idarə edilməsində və xərclənməsində şəffaflıq təmin edilir. Bu sahədə görülən tədbirlər və onların nəticəsi barədə məlumatlar dərc edilməsi üçün kütləvi informasiya vasitələrinə verilir.
+5.2. Fondun vəsaitlərinin idarə edilməsində və xərclənməsində şəffaflıq təmin edilir. Bu sahədə görülən tədbirlər və onların nəticəsi barədə məlumatlar dərc edilməsi üçün media subyektlərinə verilir. [^2]
 5.3. Hər bir insan alveri qurbanının müvafiq xərclərinin ödənilməsinə dair Fondun hesabından xərclənmiş vəsaitin qeydiyyatı aparılır.
 5.4. Qeydiyyatın düzgün, dolğun və obyektiv aparılması üçün Fondun sədrinin əmri ilə məsul şəxs təyin edilir və xüsusi qeydiyyat kitabı açılır. Qeydiyyat kitabı Azərbaycan Respublikasının qanunvericiliyi ilə nəzərdə tutulmuş kargüzarlıq qaydalarına uyğun aparılmalıdır.
 5.5. Qeydiyyat kitabında Fondun hesabından vəsait xərclənmiş hər bir insan alverinin qurbanı barəsində aşağıdakı məlumatlar öz əksini tapmalıdır:
 5.5.1. adı, soyadı və atasının adı;
 5.5.2. doğulduğu il və yer;
 5.5.3. yaşadığı ünvan;
-5.5.4. xərclənmiş vəsaitin məbləği və təyinatı;[^1]
-5.5.5. müraciətin tarixi.[^2]
+5.5.4. xərclənmiş vəsaitin məbləği və təyinatı;[^3]
+5.5.5. müraciətin tarixi.[^4]
 5.6. İnsan alveri qurbanlarına Fondun hesabından vəsaitin ödənilməsi barədə xüsusi blank tərtib edilir. Blankda aşağıdakılar göstərilir:
 5.6.1. Fondun adı və ünvanı;
 5.6.2. vəsait alan insan alveri qurbanının adı, soyadı və atasının adı;
-5.6.3. ödənilməli olan vəsaitin məbləği və təyinatı;[^3]
+5.6.3. ödənilməli olan vəsaitin məbləği və təyinatı;[^5]
 5.6.4. vəsaiti ödəməli olan bankın (onun filialı və ya şöbəsinin) adı və ünvanı;
 5.6.5. blankın verilmə tarixi.
 5.7. Blank Fondun sədri və mühasibi tərəfindən imzalanır və möhürlə təsdiq edilir.
@@ -73,7 +74,7 @@ VI. FONDUN STRUKTURU VƏ İDARƏ EDİLMƏSİ
 6.3.8. Fondun fəaliyyəti ilə bağlı zəruri analitik sənədlər, habelə daxil olmuş vəsaitin təyinatı üzrə düzgün və səmərəli istifadə olunması barədə arayışlar hazırlayır və Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edir;
 6.3.9. Azərbaycan Respublikasının qanunvericiliyinə və bu Əsasnaməyə müvafiq olaraq digər səlahiyyətləri həyata keçirir.
 6.4. Fondda müəyyən edilmiş qaydada uçot və hesabat aparılmasına və onun dürüstlüyü üçün Fondun sədri məsuliyyət daşıyır.
-6.5. Fondun sədri bu Əsasnamənin 3.1.1-ci və 6.3.6-cı yarımbəndlərində nəzərdə tutulan işlər üzrə hüquqi yardım göstərilməsi haqqında müqavilə bağlayır və ona xitam verir.[^4]
+6.5. Fondun sədri bu Əsasnamənin 3.1.1-ci və 6.3.6-cı yarımbəndlərində nəzərdə tutulan işlər üzrə hüquqi yardım göstərilməsi haqqında müqavilə bağlayır və ona xitam verir.[^6]
 VII. FONDUN MƏSULİYYƏTİ
 7.1. Dövlət Fondun, öz növbəsində Fond da dövlətin üzərinə götürdüyü öhdəliklərə görə cavabdehlik daşımır.
 7.2. Dövlət Fondun qanuni mənafelərinin qorunmasını təmin edir və onun fəaliyyətinin həyata keçirilməsi üçün şərait yaradılmasına təminat verir.
@@ -82,13 +83,16 @@ VIII. FONDUN YENİDƏN TƏŞKİLİ VƏ LƏĞV EDİLMƏSİ
 8.2. Fond ləğv edildikdə, onun qalan əmlakı dövlətin sərəncamına keçir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 7 iyul 2015-ci il, № 144; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 07, maddə 877)
+2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.5.4-cü yarımbənd yeni redaksiyada verilmişdir.
+[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnsan alveri qurbanlarına kömək Fondu haqqında Əsasnamə”nin 2.3-cü bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnsan alveri qurbanlarına kömək Fondu haqqında Əsasnamə”nin 5.2-ci bəndin ikinci cümləsində “kütləvi informasiya vasitələrinə” sözləri “media subyektlərinə” sözləri ilə əvəz edilmişdir.
+[^3]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.5.4-cü yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5.5.4. xərclənmiş vəsaitin məbləği.
-[^2]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 5.5.5-ci yarımbənd əlavə edilmişdir.
-[^3]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.6.3-cü yarımbənd yeni redaksiyada verilmişdir.
+[^4]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 5.5.5-ci yarımbənd əlavə edilmişdir.
+[^5]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.6.3-cü yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5.6.3. ödənilməli olan vəsaitin məbləği;
-[^4]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 6.5-ci bənd əlavə edilmişdir.
+[^6]: 25 iyun 2015-ci il tarixli 243 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 6.5-ci bənd əlavə edilmişdir.

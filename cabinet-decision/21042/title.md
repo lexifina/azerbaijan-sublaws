@@ -31,7 +31,7 @@ Sıra №- si | Tədbirin adı | İcraçı təşkilatlar | İcra müddəti (ill�
 1. Qanın və qan komponentlərinin donorluğunun təbliği
 1.1. | İdarə və təşkilatlarda donorluq aksiyalarının təşkil edilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi | mütəmadi
 1.2. | Qan və qan komponentləri donorluğuna dair populyar kitabçaların, bukletlərin, vərəqələrin, plakatların çap edilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011-2015
-1.3. | Kütləvi informasiya vasitələri ilə qan donorluğuna dair məlumatların verilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi "Azərbaycan Televiziya və Radio Verilişləri" QSC | mütəmadi
+1.3. | Mediada ilə qan donorluğuna dair məlumatların verilməsi[^1] | Azərbaycan Respublikasının Səhiyyə Nazirliyi "Azərbaycan Televiziya və Radio Verilişləri" QSC | mütəmadi
 1.4. | Qan və qan komponentlərinin tədarükünə, təhlükəsizliyinə və köçürülməsinə dair təlimatların və elmi ədəbiyyatın hazırlanması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011-2015
 2. Qan xidməti müəssisələrinin fəaliyyətinin təkmilləşdirilməsi
 2.1. | Qan xidməti müəssisələrinin maddi-texniki bazasının möhkəmləndirilməsi, müasir avadanlıq və ləvazimatlarla təmin edilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011-2015
@@ -46,3 +46,8 @@ Sıra №- si | Tədbirin adı | İcraçı təşkilatlar | İcra müddəti (ill�
 5.1. | Qan xidməti və transfuziologiya üzrə mütəxəssislərin hazırlanması (o cümlədən, xarici ölkələrdə) | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011-2015
 5.2. | Qan xidməti və transfuziologiya üzrə mütəxəssislərin beynəlxalq konqres, konfrans və simpoziumlarda iştirakının təmin edilməsi | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011-2015
 5.3. | Qan və qan komponentləri donorluğuna, tədarükünə, təhlükəsizliyinə və köçürülməsinə dair təlimatların və elmi ədəbiyyatın hazırlanması | Azərbaycan Respublikasının Səhiyyə Nazirliyi | 2011-2015
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “2011-2015-ci illər üçün qanın, qan komponentlərinin donorluğu və qan xidmətinin inkişafına dair Tədbirlər Proqramı”nın “4. Proqram çərçivəsində həyata keçirilməsi nəzərdə tutulan tədbirlər”in 1.3-cü bəndinin “Tədbirin adı” sütununda “Kütləvi informasiya vasitələri ilə” sözləri “Mediada” sözü ilə əvəz edilmişdir.

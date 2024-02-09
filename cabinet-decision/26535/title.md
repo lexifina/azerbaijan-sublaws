@@ -75,7 +75,7 @@ QAYDALARI
 7.2. 1 (bir) il müddətində təkrar ixrac olunması şərtilə müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilmiş aşağıdakı xarici mallardan gömrük rüsumlarından və vergilərdən tamamilə azad olunmaqla istifadə olunur:
 7.2.1. tədbirin keçirildiyi yerdən kənara aparılmaması, icarəyə verilməməsi və ya mükafat müqabilində başqa cür istifadə olunmaması şərtilə sərgilərdə, yarmarkalarda, konfranslarda, təqdimatlarda, müsabiqələrdə və iclaslarda nümayiş və ya istifadə üçün nəzərdə tutulan mallar;
 7.2.2. rezidentlə bağlanılmış müqavilə əsasında birgə filmlərin, televiziya proqramlarının və ya audiovizual materialların istehsalı halları istisna olmaqla, kirayə obyekti olmaması şərtilə aşağıdakı peşə avadanlığı və həmin avadanlıq üçün ləvazimatlar:
-7.2.2.1. reportajların hazırlanması, müəyyən proqramlar üçün verilişlərin və yazmaların həyata keçirilməsi məqsədi ilə mətbuat, radio və ya televiziya yayımı avadanlığı;
+7.2.2.1. reportajların hazırlanması, müəyyən proqramların və yazmaların həyata keçirilməsi məqsədi ilə mətbuat, radio və ya televiziya yayımı avadanlığı;[^3]
 7.2.2.2. film çəkmək məqsədi ilə kinematoqrafiya avadanlığı;
 7.2.2.3. peşə avadanlığının təmiri üçün nəzərdə tutulmuş ehtiyat hissələri;
 7.2.2.4. peşə avadanlığının daşınması üçün nəzərdə tutulmuş xüsusi nəqliyyat vasitələri;
@@ -94,7 +94,7 @@ QAYDALARI
 7.8. Müvəqqəti idxal edilmiş mallar təkrar ixrac olunarkən, yaxud digər gömrük proseduru altında yerləşdirilərkən ödənilmiş aylıq ödənişlər geri qaytarılmır.
 7.9. Gömrük rüsumlarının və vergilərin ödənilməsindən qismən azad edilməklə, müvəqqəti idxal edilmiş malların sərbəst dövriyyə üçün buraxılış gömrük proseduru altında yerləşdirilməsi zamanı hesablanmış gömrük rüsumlarının və vergilərin məbləğindən həmin mallara görə ödənilmiş aylıq ödənişlərin məbləği çıxılmalıdır.
 7.10. Gömrük rüsumlarından, vergilərdən qismən azad edilməklə müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilmiş mallara görə alınan aylıq ödənişlərin ümumi məbləği onların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirildiyi tarixdə sərbəst dövriyyəyə buraxılışı üçün ödənilməli olan gömrük rüsumlarının və vergilərin məbləğinə bərabər olduqda, həmin mallar Gömrük Məcəlləsinin 164.2.2-ci maddəsinin tələblərinə riayət edilməsi şərtilə sərbəst dövriyyə üçün buraxılmış mallar hesab olunur.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^3]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^4]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 mart 2015-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 5 aprel 2015-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 4, maddə 449)
 2. 01 may 2015-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 627)
@@ -103,4 +103,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 2.2.1-ci yarımbəndində “yeyinti məhsullarının, spirtli və spirtsiz içkilərin” sözləri “qida məhsullarının” sözləri ilə əvəz edilmişdir.
 [^2]: 13 mart 2015-ci il tarixli 72 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 3.3-cü bəndinin birinci cümləsində və 6.4-cü bəndində “3 (üç)” sözləri “2 (iki)” sözləri ilə əvəz edilmişdir.
-[^3]: 01 may 2015-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda "Qeyd" əlavə edilmişdir.
+[^3]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 7.2.2.1-ci yarımbəndində “proqramlar üçün verilişlərin” sözləri “proqramların” sözü ilə əvəz edilmişdir.
+[^4]: 01 may 2015-ci il tarixli 141 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların müvəqqəti idxal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda "Qeyd" əlavə edilmişdir.
