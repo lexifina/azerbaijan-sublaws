@@ -55,9 +55,10 @@ MEYARLARI
 3.9. Agentlik ərizədə və ona əlavə edilmiş sənədlərdə (məlumatlarda) çatışmazlıqlar aşkar etmədikdə, təqdim olunan sənədləri (məlumatları) qiymətləndirmək məqsədilə Agentlikdə yaradılmış Ekspertlər Şurasına təqdim edir. Ekspertlər Şurası aşağıdakı tərkibdə formalaşdırılır:
 3.9.1. Azərbaycan Respublikasının İqtisadiyyat Nazirliyindən – 3 nəfər;
 3.9.2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyindən – 2 nəfər;[^3]
+3.9.2-1. Azərbaycan Respublikasının Elm və Təhsil Nazirliyindən – 2 nəfər;[^4]
 3.9.3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyindən – 1 nəfər;
 3.9.4. Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyindən – 1 nəfər;
-3.9.5. Azərbaycan Milli Elmlər Akademiyasından – 1 nəfər;
+3.9.5. Azərbaycan Milli Elmlər Akademiyasından – 1 nəfər;[^5]
 3.9.6. müstəqil ekspertlərdən – 3 nəfər.
 3.10. Ekspertlər Şurasının sadə səs çoxluğu ilə qəbul edilmiş müvafiq rəyi Agentliyə təqdim edilir.
 3.11. Agentlik tərəfindən “Startap” şəhadətnaməsinin verilməsi və ya verilməsindən imtina haqqında əsaslandırılmış qərar qəbul edilir. “Startap” şəhadətnaməsi (2 nömrəli əlavə) 3 (üç) il müddətinə verilir.
@@ -87,6 +88,7 @@ Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 29 yanvar tarixli 20 
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 may 2022-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 557)
 2. 30 yanvar 2024-cü il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2024-cü il, “Xalq” qəzeti, 4 fevral 2024-cü il, № 24)
+3. 8 fevral 2024-cü il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 11 fevral 2024-cü il, № 30)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 yanvar 2024-cü il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Startapın müəyyən olunması meyarları”nın 3.3-cü bəndi yeni redaksiyada verilmişdir.
@@ -94,3 +96,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.3. Bu sənədin 3.2-ci bəndində göstərilənləri, o cümlədən elektron sənədləri əldə etmək üçün dövlət orqanlarının (qurumlarının) elektron informasiya ehtiyatlarından (məlumat bazaları, məlumat-axtarış sistemləri, reyestrlər və digər informasiya resursları) müəyyən olunmuş hədlərdə istifadə edilir. Bu mümkün olmadığı hallarda, həmin sənədlərin təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında aidiyyəti orqandan (qurumdan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.
 [^2]: 30 yanvar 2024-cü il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Startapın müəyyən olunması meyarları”nın 3.5-ci bəndinin birinci cümləsinə ikinci halda “aradan qaldırılması” sözlərindən sonra “(bu sənədin 3.3-cü bəndinin tələbi nəzərə alınmaqla)” sözləri əlavə edilmişdir.
 [^3]: 18 may 2022-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Startapın müəyyən olunması meyarları”nın 3.9.2-ci yarımbəndində və 3.14-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^4]: 8 fevral 2024-cü il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Startapın müəyyən olunması meyarları”na yeni məzmunda 3.9.2-1-ci yarımbənd əlavə edilmişdir.
+[^5]: 8 fevral 2024-cü il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Startapın müəyyən olunması meyarları”nın 3.9.5-ci yarımbəndi ləğv edilmişdir.

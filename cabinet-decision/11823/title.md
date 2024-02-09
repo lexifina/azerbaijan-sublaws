@@ -7,16 +7,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 12 iyul 2006-cı il
 № 169
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2006-cı il 12 iyul 169 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 12 iyul 169 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Təbiət abidələrinin və onların yerləşdiyi ərazilərin təşkili
 QA Y D A L A R I
 1. Bu Qaydalar “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikası Qanununun 30-cu maddəsinə uyğun olaraq hazırlanmışdır və təbiət abidələrinin və onların yerləşdiyi ərazilərin təşkilini tənzimləyir.
 2. Təbiət abidələri xüsusi ekoloji, elmi, mədəni və estetik əhəmiyyəti olan təbiət obyektləridir.
 3. Təbiət abidəsi obyektlərinə konkret coğrafi zona üçün səciyyəvi olan nadir landşaftlar və yaxud ayrı-ayrı ünsürlər, yerli ağac qruplarının etalonunu təşkil edən və nadir növ tərkibinə görə seçilən qiymətli meşə sahələri, endemik və ya məhv olmaq təhlükəsinə məruz qalan bitkilərin yayıldığı yerlər, çoxyaşlı ayrı-ayrı ağaclar, həmçinin geoloji açılışlar, palçıq vulkanları, mağaralar, paleontoloji və paleonəbatat qalıqlarının çöküntüləri, bulaqlar, nadir göllər və digər yerlər aid edilir.
 4. Təbiət abidələri yerləşən ərazilərdə xüsusi mühafizənin hüquqi rejimi tətbiq edilir və onların təbii vəziyyəti qorunub saxlanılır.
-5. Təbiət abidələri respublika və ya bölgə əhəmiyyətli ola bilər. Azərbaycan Milli Elmlər Akademiyasının rəyi nəzərə alınmaqla respublika əhəmiyyətli təbiət abidələri Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin təqdimatı əsasında Azərbaycan Respublikasının Nazirlər Kabineti, bölgə əhəmiyyətli təbiət abidələri isə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən təşkil edilir.
+5. Təbiət abidələri respublika və ya bölgə əhəmiyyətli ola bilər. Azərbaycan Respublikası Elm və Təhsil Nazirliyinin və Azərbaycan Milli Elmlər Akademiyasının rəyləri nəzərə alınmaqla respublika əhəmiyyətli təbiət abidələri Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin təqdimatı əsasında Azərbaycan Respublikasının Nazirlər Kabineti, bölgə əhəmiyyətli təbiət abidələri isə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən təşkil edilir.[^1]
 6. Təbiət abidələrinin kateqoriyalara aid edilməsi və bir kateqoriyadan digərinə keçirilməsi qanunvericiliklə nəzərdə tutulmuş qaydada Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən həyata keçirilir.
 7. Təbiət abidələri torpaq mülkiyyətçilərindən, istifadəçilərindən və icarəçilərindən torpaq sahələri geri alınmadan bu Qaydaların 5-ci bəndinə uyğun olaraq onların torpaq sahələrində təşkil edilə bilər.
 8. Təbiət abidələri yerləşən torpaq sahələrindən torpaq mülkiyyətçilərinin, istifadəçilərinin və icarəçilərinin razılığı və ya məhkəmənin qərarı ilə servitut hüququ (özgə torpaq sahəsindən məhdud istifadə hüquq) əsasında istifadə olunur.
@@ -36,3 +34,8 @@ Zədələnmiş təbiət abidəsi Azərbaycan Respublikasının Ekologiya və Tə
 19. Təbiət abidələrinin və onların yerləşdiyi ərazilərin təşkili dövlət büdcəsindən, yerli büdcələrdən, büdcədənkənar vəsaitlərdən, ətraf mühitin mühafizəsi üzrə fondların vəsaiti hesabına və qanunvericiliklə qadağan edilməyən digər maliyyə mənbələrindən maliyyələşdirilir.
 20. Təbiət abidələri yerləşən ərazilərdə xüsusi mühafizənin hüquqi rejiminin pozulmasında təqsirkar olan şəxslər Azərbaycan Respublikasının qanunvericiliyi ilə nəzərdə tutulmuş qaydada mülki, maddi, inzibati və cinayət məsuliyyəti daşıyırlar.
 21. Qanun pozuntusu nəticəsində təbiət abidələrinə vurulmuş zərər Azərbaycan Respublikasının Mülki Məcəlləsində və təbiətin mühafizəsi ilə bağlı digər qanunvericilik aktlarında nəzərdə tutulmuş qaydada ödənilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 fevral 2024-cü il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 11 fevral 2024-cü il, № 30, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 208)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 fevral 2024-cü il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbiət abidələrinin və onların yerləşdiyi ərazilərin təşkili Qaydaları”nın 5-ci hissəsinin ikinci cümləsinə “Azərbaycan Milli Elmlər Akademiyasının” sözlərindən əvvəl “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin və” sözləri əlavə edilmişdir və həmin cümlədə “rəyi” sözü “rəyləri” sözü ilə əvəz edilmişdir.
