@@ -4,7 +4,7 @@ KOLLEGİYA Q Ə R A R I
 Bakı şəhəri “30” iyun 2015-ci il
 “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Fəaliyyətin Qiymətləndirilməsi və İnkişaf Proqramları Baş İdarəsi haqqında Əsasnamə”nin təsdiq edilməsi haqqında
 Azərbaycan Respublikası Prezidentinin 2012-ci il 4 iyun tarixli, 646 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə”nin 5.6.3-cü yarımbəndinə əsasən qərara alıram:
-1. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Fəaliyyətin Qiymətləndirilməsi və İnkişaf Proqramları Baş İdarəsi haqqında Əsasnamə” təsdiq edilsin.(əlavə olunur)
+1. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Fəaliyyətin Qiymətləndirilməsi və İnkişaf Proqramları Baş İdarəsi haqqında Əsasnamə” təsdiq edilsin.(əlavə olunur)[^1]
 2. Hüquq şöbəsinin rəisi Sənan Muxtarov təsdiq edilmiş əsasnamənin 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilməsini təmin etsin.
 3. Dövlət Gömrük Komitəsinin 9 mart 2010-cu il tarixli, 031 nömrəli əmri ilə təsdiq edilmiş “Dövlət Gömrük Komitəsinin Statistika və İnformasiya Texnologiyaları Baş İdarəsi haqqında Əsasnamə” ləğv edilsin.
 Kollegiyanın sədri | Aydın Əliyev
@@ -233,3 +233,8 @@ təkmilləşdirilməsini təmin edir;
 34.2. bölmədə müəyyən səbəbdən buraxılmış zənglər üzrə əks əlaqə yaradaraq müvafiq xidmət göstərir;
 34.3. daxil olmuş sorğular əsasında sual-cavab bazasının hazırlanmasında və təkmilləşdirilməsində iştirak edir;
 34.4. xidməti fəaliyyətlə bağlı Baş İdarə rəhbərliyinin digər tapşırıqlarını yerinə yetirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 yanvar 2024-cü il tarixli 3-33/3-2-000002/2024 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401220002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 yanvar 2024-cü il tarixli 3-33/3-2-000002/2024 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401220002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2024-cü il) ilə 1-ci hissəsi ləğv edilmişdir.
