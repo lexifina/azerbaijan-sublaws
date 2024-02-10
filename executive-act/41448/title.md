@@ -5,7 +5,7 @@ Bakı şəhəri | "30" yanvar 2019-cu il
 “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Gömrük Risklərinin İdarəolunması və Audit Baş İdarəsi haqqında Əsasnamə”nin təsdiq edilməsi barədə
 Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyası Azərbaycan Respublikası Prezidentinin 2012-ci il 4 iyun tarixli 646 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə”nin 5.6.3-cü və 5.11.5-ci yarımbəndlərinə əsasən
 QƏRARA ALIR:
-1. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Gömrük Risklərinin İdarəolunması və Audit Baş İdarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
+1. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Gömrük Risklərinin İdarəolunması və Audit Baş İdarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).[^1]
 2. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Gömrük Risklərinin Təhlili və Audit İdarəsi haqqında Əsasnamə”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının 2017-ci il 23 yanvar tarixli 100/01/004 nömrəli qərarının 1-ci hissəsi ləğv edilsin.
 3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 4. Qərar aidiyyəti üzrə göndərilsin.
@@ -365,3 +365,8 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Gömrük Risklərinin �
 5.31.10. xidməti fəaliyyətlə bağlı digər tapşırıqları yerinə yetirir;
 5.31.11. bu Əsasnamə ilə həvalə edilmiş vəzifələrin yerinə yetirilməsinə şəxsən məsuliyyət daşıyır;
 5.31.12. “Azərbaycan Respublikası gömrük orqanlarının vəzifəli şəxslərinin Etik Davranış Kodeksi”nin müddəalarının yerinə yetirilməsinə şəxsən cavabdehlik daşıyır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 yanvar 2024-cü il tarixli 3-33/3-2-000001/2024 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401220001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 yanvar 2024-cü il tarixli 3-33/3-2-000001/2024 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401220001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2024-cü il) ilə 1-ci hissəsi ləğv edilmişdir.
