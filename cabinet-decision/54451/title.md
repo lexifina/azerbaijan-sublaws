@@ -65,7 +65,7 @@ QAYDASI
 3.8. Qida və yem məhsullarının məhv edilməsi onların Agentliyin müvafiq qərarına əsasən və nümayəndələrinin iştirakı ilə qida subyektləri və ya onların səlahiyyətli nümayəndələri tərəfindən bu məqsədlər üçün ayrılmış xüsusi yerlərə atılması, basdırılması, yandırılması və ya ixtisaslaşmış müəssisələrə təhvil verilməsi yolu ilə həyata keçirilir.
 3.9. Qida subyektləri və ya onların səlahiyyətli nümayəndələri məhsulların məhv edilməsini təmin etmədikdə, məhsullar Agentliyin nümayəndələri tərəfindən ixtisaslaşmış müəssisələrə təhvil verilməklə həmin nümayəndələrin iştirakı ilə məhv edilir və Agentlik tərəfindən 2 (iki) nüsxədən ibarət akt (məhvetmə aktı) tərtib olunaraq müvafiq qaydada rəsmiləşdirilir. Məhvetmə aktının 1 (bir) nüsxəsi ixtisaslaşmış müəssisələrdə, 1 (bir) nüsxəsi Agentlikdə saxlanılır.
 3.10. Sanitar-epidemioloji salamatlıq baxımından təhlükə törədən qida və yem məhsulları zərərsizləşdirilərək məhv edilir.
-3.11. Bu Qayda ilə tənzimlənməyən qida və yem məhsullarının məhv edilməsi ilə bağlı digər məsələlər “İstehsalat və məişət tullantıları haqqında” və “Atmosfer havasının mühafizəsi haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq həyata keçirilir.
+3.11. Bu Qayda ilə tənzimlənməyən qida və yem məhsullarının məhv edilməsi ilə bağlı digər məsələlər “Tullantılar haqqında” və “Atmosfer havasının mühafizəsi haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq həyata keçirilir.[^1]
 3.12. Qida və yem məhsullarının utilizasiyası və məhv edilməsi haqqında qərarların icrası barədə sənədlərin (Agentlik tərəfindən müəyyən edilmiş nümunəyə uyğun utilizasiya aktı, məhvetmə aktı, təhvil-təslim aktı) 1 (bir) nüsxəsi qida subyektləri tərəfindən dərhal Agentliyə təqdim edilir.
 4. Qanunun tələblərinə uyğun olmayan və (və ya) təhlükəli qida və yem məhsullarının geri çağırılması, yığışdırılması, tədqiqi (sınağı), saxlanması, daşınması, utilizasiyası və ya məhv edilməsi ilə bağlı xərclərin ödənilməsi
 4.1. Qanuna uyğun olaraq müəyyən edilmiş tələblərə uyğun olmayan və (və ya) təhlükəli qida və yem məhsullarının geri çağırılması, yığışdırılması, tədqiqi (sınağı), saxlanması, daşınması, utilizasiyası və ya məhv edilməsi ilə bağlı xərclər həmin məhsullara cavabdeh olan qida subyektləri tərəfindən ödənilməlidir.
@@ -77,3 +77,8 @@ QAYDASI
 5. Agentliyin qərarlarından və hərəkətlərindən (hərəkətsizliyindən) şikayət verilməsi qaydası
 5.1. Agentliyin qərarlarından və hərəkətlərindən (hərəkətsizliyindən) şikayət inzibati və məhkəmə qaydasında verilə bilər.
 5.2. Agentliyin qərarının icrasının dayandırılması barədə qərar qəbul edildiyi hallar istisna olmaqla, inzibati şikayətin verilməsi şikayət olunan qərarın icrasını dayandırmır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 fevral 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 fevral 2024-cü il, “Azərbaycan” qəzeti, 14 fevral 2024-cü il, № 33)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 fevral 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olmayan və (və ya) təhlükəli qida və yem məhsullarının geri çağırılması, yığışdırılması, utilizasiyası və məhv edilməsi Qaydası”nın 3.11-ci bəndində “İstehsalat və məişət tullantıları” sözləri “Tullantılar” sözü ilə əvəz edilmişdir.
