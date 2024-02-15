@@ -45,6 +45,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 sentyabr 2018-ci il
 №277
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 avqust 2021-ci il tarixli 1417 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 10 avqust 2021-ci il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 909)
+2. 15 fevral 2024-cü il tarixli 1 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 fevral 2024-cü il, “Azərbaycan” qəzeti, 16 fevral 2024-cü il, № 35, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №2, maddə 149)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 9 avqust 2021-ci il tarixli 1417 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.
 [^2]: 15 fevral 2024-cü il tarixli 1 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı bənd ləğv edilmişdir.
