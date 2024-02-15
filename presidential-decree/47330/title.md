@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. “Azərkosmos” Açıq Səhmdar Cəmiyyətinin əsasında Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxs (bundan sonra – Agentlik) yaradılsın.[^1]
 2. Agentlik “Azərkosmos” Açıq Səhmdar Cəmiyyətinin hüquqi varisidir, Cəmiyyətin hüquq və öhdəlikləri, habelə əmlakı Agentliyə keçir.
 3. Müəyyən edilsin ki:
-3.1. Agentlik kosmik fəaliyyət sahəsində dövlət siyasətinin formalaşmasında və həyata keçirilməsində iştirak edən, bu sahədə tənzimləməni və nəzarəti, telekommunikasiya, Yer müşahidə və digər təyinatlı peyklərin orbitə çıxarılması, idarə edilməsi və istismarı sahəsində ümumdövlət və ictimai əhəmiyyət daşıyan funksiyaları həyata keçirən, beynəlxalq kosmik layihələrdə iştirak edən, müvafiq beynəlxalq təşkilatlarla və xarici dövlətlərin aidiyyəti dövlət qurumları ilə kosmosdan dinc məqsədlərlə istifadə sahəsində əməkdaşlıq edən publik hüquqi şəxsdir;
+3.1. Agentlik kosmik fəaliyyət sahəsində dövlət siyasətinin formalaşmasında və həyata keçirilməsində iştirak edən, bu sahədə tənzimləməni və nəzarəti, telekommunikasiya, Yer müşahidə və digər təyinatlı peyklərin orbitə çıxarılması, idarə edilməsi və istismarı sahəsində ümumdövlət və ictimai əhəmiyyət daşıyan funksiyaları və ”Kosmik fəaliyyət haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq milli kosmik operator funksiyalarını həyata keçirən, habelə beynəlxalq kosmik layihələrdə iştirak edən, müvafiq beynəlxalq təşkilatlarla və xarici dövlətlərin aidiyyəti dövlət qurumları ilə kosmosdan dinc məqsədlərlə istifadə sahəsində əməkdaşlıq edən publik hüquqi şəxsdir;[^2]
 3.2. Agentliyin fəaliyyətinin təşkili və təmin edilməsi xərcləri peyk xidmətlərindən əldə olunan vəsait və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşdirilir;
 3.3. Agentliyin fəaliyyətinə rəhbərliyi həyata keçirmək üçün 3 (üç) üzvdən – sədr və onun 2 (iki) müavinindən ibarət İdarə Heyəti yaradılır.
 4. Agentliyin təsisçisinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
@@ -40,7 +40,9 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 aprel 2021-ci il
 № 1326
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 464)
+1. 31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 2 iyun 2022-ci il, № 114, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 464)
+15 fevral 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 fevral 2024-cü il, “Xalq” qəzeti, 16 fevral 2024-cü il, № 35, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 155)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2022-ci il tarixli 1696 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsində və 4.3-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^2]: 15 fevral 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndində “həyata keçirən,” sözləri “və ”Kosmik fəaliyyət haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq milli kosmik operator funksiyalarını həyata keçirən, habelə” sözləri ilə əvəz edilmişdir.
