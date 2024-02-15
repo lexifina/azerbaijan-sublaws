@@ -38,6 +38,7 @@ rayonlar üzrə: Abşeron | 09
 Ağcabədi | 10
 Ağdam | 11
 Ağdaş | 12
+Ağdərə[^1] | 12-1
 Ağstafa | 13
 Ağsu | 14
 Astara | 15
@@ -109,3 +110,8 @@ G Ö S T Ə R İ Ş
 Hesabat formasında ölkə və regionlar üzrə avtomobil nəqliyyatından atmosferə atılan çirkləndirici maddələr barədə məlumatlar əks olunur. Atmosfer havasına atılan çirkləndirici maddələrin miqdarı tonla verilməlidir.
 1-ci sütunda ölkə və regionlar üzrə avtomobil nəqliyyatından atmosferə atılmış çirkləndirici maddələrin ümumi miqdarı göstərilir.
 2-ci sütunda avtomobil nəqliyyatından atmosferə atılmış karbon oksidlərinin, 3-cü sütunda azot oksidlərinin, 4-cü sütunda karbohidrogenlərin, 5-ci sütunda isə his və qurumun miqdarı qeyd olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) “Avtomobil nəqliyyatından atmosfer havasına zərərli maddələrin atılmasına dair” 2-TG (hava-nəqliyyat) №-li illik rəsmi statistika hesabatı formasına 12-ci sətirdən sonra “Ağdərə” məzmununda 12-1-ci sətir əlavə edilmişdir.

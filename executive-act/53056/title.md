@@ -170,6 +170,7 @@ Qarabağ iqtisadi rayonu - cəmi | 40
 o cümlədən: Xankəndi şəhəri | 41
 Ağcabədi rayonu | 42
 Ağdam rayonu | 43
+Ağdərə rayonu[^1] | 43-1
 Bərdə rayonu | 44
 Füzuli rayonu | 45
 Xocalı rayonu | 46
@@ -257,3 +258,8 @@ Bu bölmədə əcnəbi və vətəndaşlığı olmayan tələbələr haqqında m�
 Bu bölmədə tələbələrin yаtаqхаnа ilə təminatına dair məlumatlar göstərilir. 1-ci sütun üzrə 01-ci sətirdə yataqxanaya ehtiyacı olan tələbələrin cəmi sayı, 02-ci sətirdə onlardan yataqxanalarda yaşayanların sayı, 2-ci sütun üzrə sətirlərdə isə müvafiq olaraq yataqxanaya ehtiyacı olan tələbələrin və yataqxanalarda yaşayanların arasından ailəli olanların sayı qeyd olunur.
 2.10. X bölmə. Cari ilin 1 oktyabr vəziyyətinə tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü
 Bu bölmənin 1-ci və 2-ci sütunları üzrə 01-ci sətrin məlumatları 1-ci bölmənin müvafiq olaraq 2-ci və 3-cü sütunları üzrə 01-ci sətrin məlumatlarına, 03-cü və 04-cü sütunları üzrə 01-ci sətrin məlumatları 1-ci bölmənin müvafiq olaraq 14-cü və 15-ci sütunları üzrə 01-ci sətrin məlumatlarına, 05-ci və 06-cı sütunları üzrə 01-ci sətrin məlumatları isə 1-ci bölmənin müvafiq olaraq 17-ci və 19-cu sütunları üzrə 01-ci sətrin məlumatlarına bərаbər оlmаlıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə “Ali təhsilin magistratura (rezidentura) səviyyəsi haqqında” 1-ali təhsil (magistratura) №-li illik rəsmi statistika hesabatı formasının “X bölmə. Cari ilin 1 oktyabr vəziyyətinə tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü” bölməsi üzrə cədvələ 43-cü sətirdən sonra “Ağdərə rayonu” məzmununda 43-1-ci sətir əlavə edilmişdir.

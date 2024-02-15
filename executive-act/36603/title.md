@@ -70,6 +70,7 @@ A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 29 | Xankəndi şəhəri
 30 | Ağcabədi rayonu
 31 | Ağdam rayonu
+31-1[^3] | Ağdərə rayonu
 32 | Bərdə rayonu
 33 | Füzuli rayonu
 34 | Xocalı rayonu
@@ -178,6 +179,7 @@ A | B | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12
 29 | Xankəndi şəhəri
 30 | Ağcabədi rayonu
 31 | Ağdam rayonu
+31-1 | Ağdərə rayonu
 32 | Bərdə rayonu
 33 | Füzuli rayonu
 34 | Xocalı rayonu
@@ -248,7 +250,7 @@ GÖSTƏRİŞ
 2.4. 12-ci sətir üzrə məlumatlar 13-15-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 2.5. 16-cı sətir üzrə məlumatlar 17-20-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 2.6. 21-ci sətir üzrə məlumatlar 22 və 23-27-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
-2.7. 22-ci sətir üzrə məlumatlar 22.1 və 22.2-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;[^3]
+2.7. 22-ci sətir üzrə məlumatlar 22.1 və 22.2-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;[^4]
 2.8. 28-ci sətir üzrə məlumatlar 29-37-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 2.9. 38-ci sətir üzrə məlumatlar 39-43-cü sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 2.10. 44-cü sətir üzrə məlumatlar 45-49-cu sətirlərin məlumatlarının cəminə bərabər olmalıdır;
@@ -261,6 +263,7 @@ GÖSTƏRİŞ
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il)
 2. 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il)
+3. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 oktyabr 2021-ci il tarixli 22/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110082209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 oktyabr 2021-ci il) ilə “Qeydə alınmış cinayətlər və zərərçəkmiş şəxslər haqqında” 9 №-li (yarımillik, illik) rəsmi statistika hesabatı forması və “Qeydə alınmış cinayətlər və zərərçəkmiş şəxslər haqqında” 9 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
@@ -493,4 +496,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     · 84-cü sətir üzrə məlumatlar 85-88-ci sətirlərin məlumatlarının cəminə bərabər olmalıdır;
     · Naxçıvan Muxtar Respublikası üzrə yekuna Naxçıvan Muxtar Respublikasının nəqliyyatda polis orqanlarının müvafiq göstəricilərə dair məlumatları da daxil edilməlidir. Buna görə də 89-cu sətir üzrə məlumatlar 90-97-ci sətirlər üzrə məlumatların cəmindən böyük ola bilər.
 [^2]: 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il) ilə “Qeydə alınmış cinayətlər və zərərçəkmiş şəxslər haqqında” 9 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının “BÖLMƏ 1. QEYDƏ ALINMIŞ CİNAYƏTLƏR” və “BÖLMƏ 2. ZƏRƏRÇƏKMİŞ ŞƏXSLƏR” cədvəllərindən 22.1-ci və 22.2-ci sətirlər çıxarılmışdır.
-[^3]: 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il) ilə “Qeydə alınmış cinayətlər və zərərçəkmiş şəxslər haqqında” 9 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2.7-ci bəndi ləğv edilmişdir.
+[^3]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə “Qeydə alınmış cinayətlər və zərərçəkmiş şəxslər haqqında” 9 №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının “BÖLMƏ 1. QEYDƏ ALINMIŞ CİNAYƏTLƏR” və “BÖLMƏ 2. ZƏRƏRÇƏKMİŞ ŞƏXSLƏR” bölmələri üzrə cədvəllərə 31-ci sətirlərdən sonra “Ağdərə rayonu” məzmununda 31-1-ci sətirlər əlavə edilmişdir.
+[^4]: 26 aprel 2022-ci il tarixli 15/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202204261509, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 may 2022-ci il) ilə “Qeydə alınmış cinayətlər və zərərçəkmiş şəxslər haqqında” 9 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2.7-ci bəndi ləğv edilmişdir.

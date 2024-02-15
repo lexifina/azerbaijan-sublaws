@@ -197,6 +197,7 @@ Qarabağ iqtisadi rayonu - cəmi | 151
 Xankəndi şəhəri | 152
 Ağcabədi rayonu | 153
 Ağdam rayonu | 154
+Ağdərə rayonu[^2] | 154-1
 Bərdə rayonu | 155
 Füzuli rayonu | 156
 Xocalı rayonu | 157
@@ -314,6 +315,8 @@ sətir 123 = sətir 73 + sətir 122
 VII bölmədə elektrik və istilik enerjisinin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölüşdürülməsinə dair məlumatlar göstərilir. 1-ci sütunda iqtisadi rayonlar və inzibati ərazi vahidləri üzrə elektrik və istilik enerjisinin daxili tələbat üçün istifadəsinə, itkilərinə və istehlakçılara (o cümlədən əhali və qeyri-əhali qrupuna) verilməsinə dair məlumatların cəmi əks etdirilir. Bu halda 1-ci sütunun məlumatları 2-4-cü sütunların, 4-cü sütunun məlumatları isə 5-6-cı sütunların cəminə bərabər olmalıdır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+2. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Elektrik və istilik enerjisinin istehsalı, ötürülməsi və paylanması haqqında” 2-energetika №-li yarımillik, illik rəsmi statistika hesabatı formasının “VI bölmə. Elektrik və istilik enerjisinin iqtisadi fəaliyyət növləri üzrə bölüşdürülməsi” cədvəlinin 77-ci sətrinə “istehsalı” sözündən sonra “(içki istisna olmaqla)” sözləri əlavə edilmişdir.
+[^2]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə “Elektrik və istilik enerjisinin istehsalı, ötürülməsi və paylanması haqqında” 2-energetika №-li yarımillik, illik rəsmi statistika hesabatı formasının “VII bölmə. Elektrik və istilik enerjisinin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölüşdürülməsi” bölməsi üzrə cədvələ 154-cü sətirdən sonra “Ağdərə rayonu” məzmununda 154-1-ci sətir əlavə edilmişdir.

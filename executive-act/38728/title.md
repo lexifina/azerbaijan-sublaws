@@ -44,7 +44,7 @@ Qiyabi və axşam məktəblərini bitirənlər, habelə müstəqil hazırlaşıb
 5-ci “İqtisadi fəallıq statusu” sualı respondentin iqtisadi fəallıq statusunun müəyyən edilməsi məqsədi ilə verilir. İşəgötürənlə fərdi qaydada yazılı əmək müqaviləsinin (kontraktın) bağlanıb-bağlanılmamasından asılı olmayaraq o, hər hansı muzdlu, yəni haqqı pul və ya natura formasında ödənilən işlə məşğuldursa, “muzdla işləyir” cavabı üzrə müvafiq xanada “X” işarəsi qeyd edilir.
 Özünüməşğullara, yəni müstəqil surətdə və yaxud dövlətin dəstəyi ilə özünü işlə təmin edən əmək qabiliyyətli respondentlərə (1 yanvar 2018-ci ilə yaşı 62,5-ə çatmayan 15 və yuxarı yaşda kişilər, yaşı 59,5-ə çatmayan 15 və yuxarı yaşda qadınlar) dair qeyd “özünüməşğuldur” cavabı üzrə müvafiq xanaya “X” işarəsi yazılmaqla aparılır. [^7]
 İşsiz respondentlərə, yəni Dövlət Məşğulluq Agentliyinin yerli qurumlarında işsiz kimi qeydiyyata alınıb-alınmamasından asılı olmayaraq işi və qazancı olmayan, əmək qabiliyyətli yaşda və işə başlamağa hazır olan əmək qabiliyyətli şəxslərə dair qeydlər “işsiz şəxsdir” cavabı üzrə aparılır. [^8]
-İqtisadi qeyri-fəal respondentlərə müayinə dövründə 15 və yuxarı yaşda olan ev təsərrüfatı üzvlərindən məşğul və işsiz kateqoriyalarına daxil olmayan təhsil müəssisələrində oxuyanlar, ev təsərrüfatının aparılması ilə məşğul olanlar, ahıllar və ya pensiyaçılar, ağır xəstə olanlar və ya əlilliyi olan şəxslər və digər bu kimi şəxslər aid edilir. Bu respondentlərə dair qeyd “iqtisadi qeyri-fəaldır” cavabı üzrə müvafiq xanaya “X” işarəsi yazılmaqla aparılır. [^9]
+İqtisadi qeyri-fəal respondentlərə müayinə dövründə 15 və yuxarı yaşda olan ev təsərrüfatı üzvlərindən məşğul və işsiz kateqoriyalarına daxil olmayan təhsil müəssisələrində oxuyanlar, ev təsərrüfatının aparılması ilə məşğul olanlar, ahıllar və ya pensiyaçılar, ağır xəstə olanlar və ya əlilliyi olan şəxslər və digər bu kimi şəxslər aid edilir. Bu respondentlərə dair qeyd “iqtisadi qeyri-fəaldır” cavabı üzrə müvafiq xanaya “X” işarəsi yazılmaqla aparılır.[^9]
 6-cı “Müayinə rübündə Siz ölkə daxilində səfər etmisinizmi?” sualına cavab “Hə” olduqda, müvafiq xanada “X” işarəsi qeyd edilir və müayinə 8-ci suala keçməklə davam etdirilir.
 Respondent səfər etmədikdə, yəni cavab “yox” olduqda, müayinəni aparan şəxs 7-ci “Səfər etməməyinizin əsas səbəbi nə olmuşdur?” sualını verərək 10 mümkün cavab variantından yalnız biri - əsası üzrə müvafiq xanada “X” işarəsini qeyd edir və bununla həmin respondent üzrə müayinəni başa çatdırır. Nəzərə alınmalıdır ki, ölkə daxilində səfər dedikdə, eyni inzibati ərazi vahidi (rayon, şəhər) daxilində edilən səfərlər nəzərdə tutulmur.
 8-ci sual və onun altsualları üzrə cavablar hər bir respondentin səfərlərinin sayına görə ardıcıl sıralanır. Məsələn, birinci respondent müayinə dövründə 3 səfər etmişdirsə, onun birinci səfərinə dair cavablar cədvəlin başlığında ilk sütunda “R” hərfi qarşısındakı xanada “1”, “R” hərfinin altında olan “S” hərfi qarşısındakı xanada da “1” rəqəmi, ikinci səfərinə dair cavablar növbəti “R” hərfi qarşısındakı xanada “1”, onun altında olan “S” hərfi qarşısındakı xanada isə “2” rəqəmi, üçüncü səfərinə dair cavablar növbəti “R” hərfi qarşısındakı xanada “1”, onun altında olan “S” hərfi qarşısındakı xanada “3” rəqəmi yazılmaqla səfərə uyğun gələn cavab variantları seçilərək qeydlər edilir. Ev təsərrüfatının müayinə dövründə səfər etmiş növbəti üzvü üçün R2S1, R2S2, R2S3 və s. yazılmaqla müayinə davam etdirilir.
@@ -63,46 +63,53 @@ Digər məqsədlə edilən səfərlərə könüllü qismində işləmək, işə 
 8.3-cü “Səfər müddətində Siz harada qalmısınız və neçə gecələmə keçirmisiniz?” sualına cavablar rəqəmlə yazılır və səfər edənin mehmanxanalarda (hotellərdə), mehmanxana tipli obyektlərdə, kirayəyə götürülmüş evlərdə, qohumların və ya dostların evində, özünə və ya ev təsərrüfatı üzvlərinə məxsus bağ evində və ya şəhərkənarı evdə (mənzildə) gecələmələrinin sayı hər bir yerləşmə vasitəsi üzrə ayrı-ayrılıqda göstərilir. Məsələn, respondent bir səfər zamanı 3 gecə mehmanxanada, 2 gecə gohumlarının evində qalmışdırsa, “(hotellərdə), mehmanxana tipli obyektlərdə” cavabı qarşısındakı müvafiq xanada “3”, “qohumların və ya dostların evində” cavabı qarşısındakı müvafiq xanada “2” rəqəmi yazılır. Bağ evində, şəhərkənarı evdə (mənzildə) keçirilən gecələmələrə respondentin daimi yaşadığı ərazidən (rayon və ya şəhərdən) kənarda yerləşən evdə keçirdiyi gecələmələr aid edilir. “Səfər müddətində Siz harada qalmısınız və neçə gecələmə keçirmisiniz?” sualı birgünlük ziyarətçilərə verilmir.
 8.4-cü “Sizinlə birlikdə səfərdə neçə nəfər olmuşdur?” sualına cavab statistik müayinə formasına yazılarkən nəzərə alınmalıdır ki, seçməyə düşmüş ev təsərrüfatı üzvləri ilə birlikdə səfər etmiş qohumların, dostların ailə üzvləri burada nəzərə alınmır və yalnız seçməyə düşmüş ev təsərrüfatı üzvlərinin sayı rəqəmlə göstərilir. Ümumi saydan 15 yaşadək olan uşaqların sayı ayrıca göstərilir.
 8.5-ci “Səfəriniz hansı ayda həyata keçirilmişdir?” sualına cavablar səfərin həyata keçirildiyi aya uyğun rəqəmlə yazılır. Məsələn, səfər yanvar ayında olmuşdursa, müvafiq xanada “01”, fevral ayında - “02”, avqust ayında - “08” yazılır və s.
-8.6-cı “Azərbaycanın hansı rayonuna (şəhərinə) səfər etmişdiniz?” sualına cavablar əsas təyinat yeri üzrə, aşağıdakı cədvəldən istifadə olunmaqla, kodla göstərilir.
-Rayonun (şəhərin) |  | Rayonun (şəhərin)
-adı | ərazi kodu |  | adı | ərazi kodu
-Abşeron rayonu | 308 |  | Qəbələ rayonu | 406
-Ağcabədi rayonu | 608 |  | Qobustan rayonu | 307
-Ağdam rayonu | 609 |  | Quba rayonu | 303
-Ağdaş rayonu | 903 |  | Qusar rayonu | 301
-Ağstafa rayonu | 502 |  | Laçın rayonu | 602
-Ağsu rayonu | 409 |  | Lerik rayonu | 803
-Astara rayonu | 801 |  | Lənkəran şəhəri | 802
-Bakı şəhəri | 000 |  | Masallı rayonu | 805
-Balakən rayonu | 401 |  | Mingəçevir şəhəri | 902
-Beyləqan rayonu | 607 |  | Naxçıvan şəhəri | 104
-Babək rayonu | 103 |  | Naftalan şəhəri | 510
-Bərdə rayonu | 601 |  | Neftçala rayonu | 807
-Biləsuvar rayonu | 808 |  | Oğuz rayonu | 405
-Cəlilabad rayonu | 806 |  | Ordubad rayonu | 107
-Cəbrayıl rayonu | 605 |  | Saatlı rayonu | 908
-Culfa rayonu | 106 |  | Sabirabad rayonu | 909
-Daşkəsən rayonu | 506 |  | Salyan rayonu | 809
-Füzuli rayonu | 606 |  | Samux rayonu | 507
-Gəncə şəhəri | 200 |  | Sumqayıt şəhəri | 309
-Gədəbəy rayonu | 505 |  | Siyəzən rayonu | 305
-Goranboy rayonu | 509 |  | Sədərək rayonu | 101
-Göyçay rayonu | 408 |  | Şabran rayonu | 304
-Göygöl rayonu | 508 |  | Şamaxı rayonu | 410
-Hacıqabul rayonu | 910 |  | Şahbuz rayonu | 105
-Xaçmaz rayonu | 302 |  | Şirvan şəhəri | 911
-Xızı rayonu | 306 |  | Şəki şəhəri | 404
-Xocalı rayonu | 701 |  | Şəmkir rayonu | 504
-Xocavənd rayonu | 703 |  | Şərur rayonu | 102
-Xankəndi şəhəri | 704 |  | Şuşa şəhəri | 702
-İmişli rayonu | 907 |  | Tərtər rayonu | 611
-İsmayıllı rayonu | 407 |  | Tovuz rayonu | 503
-Kürdəmir rayonu | 906 |  | Ucar rayonu | 904
-Kəlbəcər rayonu | 601 |  | Yardımlı rayonu | 804
-Kəngərli rayonu | 108 |  | Yevlax şəhəri | 901
-Qax rayonu | 403 |  | Zaqatala rayonu | 402
-Qazax rayonu | 501 |  | Zərdab rayonu | 905
-Qubadlı rayonu | 603 |  | Zəngilan rayonu | 604
+8.6-cı “Azərbaycanın hansı rayonuna (şəhərinə) səfər etmişdiniz?” sualına cavablar əsas təyinat yeri üzrə, aşağıdakı cədvəldən istifadə olunmaqla, kodla göstərilir. [^12]
+Sətrin kodu | İqtisadi rayonlar və inzibati ərazi vahidləri | Ərazi kodu | Sətrin kodu | İqtisadi rayonlar və inzibati ərazi vahidləri | Ərazi kodu
+01 | Bakı iqtisadi rayonu |  | 40 | Quba-Xaçmaz iqtisadi rayonu
+02 | Naxçıvan iqtisadi rayonu |  | 41 | Xaçmaz rayonu | 302
+03 | Naxçıvan şəhəri | 104 | 42 | Quba rayonu | 303
+04 | Babək rayonu | 103 | 43 | Qusar rayonu | 301
+05 | Culfa rayonu | 106 | 44 | Siyəzən rayonu | 305
+06 | Kəngərli rayonu | 108 | 45 | Şabran rayonu | 304
+07 | Ordubad rayonu | 107 | 46 | Lənkəran-Astara iqtisadi rayonu
+08 | Sədərək rayonu | 101 | 47 | Astara rayonu | 801
+09 | Şahbuz rayonu | 105 | 48 | Cəlilabad rayonu | 806
+10 | Şərur rayonu | 102 | 49 | Lerik rayonu | 803
+11 | Abşeron-Xızı iqtisadi rayonu |  | 50 | Lənkəran rayonu | 802
+12 | Sumqayıt şəhəri | 309 | 51 | Masallı rayonu | 805
+13 | Abşeron rayonu | 308 | 52 | Yardımlı rayonu | 804
+14 | Xızı rayonu | 306 | 53 | Mərkəzi Aran iqtisadi rayonu
+15 | Dağlıq Şirvan iqtisadi rayonu |  | 54 | Mingəçevir şəhəri | 902
+16 | Ağsu rayonu | 409 | 55 | Ağdaş rayonu | 903
+17 | İsmayıllı rayonu | 407 | 56 | Göyçay rayonu | 408
+18 | Qobustan rayonu | 307 | 57 | Kürdəmir rayonu | 906
+19 | Şamaxı rayonu | 410 | 58 | Ucar rayonu | 904
+20 | Gəncə-Daşkəsən iqtisadi rayonu |  | 59 | Yevlax rayonu | 901
+21 | Gəncə şəhəri | 200 | 60 | Zərdab rayonu | 905
+22 | Naftalan şəhəri | 510 | 61 | Mil-Muğan iqtisadi rayonu
+23 | Daşkəsən rayonu | 506 | 62 | Beyləqan rayonu | 607
+24 | Goranboy rayonu | 509 | 64 | İmişli rayonu | 907
+25 | Göygöl rayonu | 508 | 65 | Saatlı rayonu | 908
+22 | Samux rayonu | 507 | 66 | Sabirabad rayonu | 909
+23 | Qarabağ iqtisadi rayonu |  | 67 | Şəki-Zaqatala iqtisadi rayonu
+24 | Xankəndi şəhəri | 704 | 68 | Balakən rayonu | 401
+25 | Ağcabədi rayonu | 608 | 69 | Qax rayonu | 403
+26 | Ağdam rayonu | 609 | 70 | Qəbələ rayonu | 406
+27 | Ağdərə rayonu | 612 | 71 | Oğuz rayonu | 405
+28 | Bərdə rayonu | 610 | 72 | Şəki rayonu | 404
+29 | Füzuli rayonu | 606 | 73 | Zaqatala rayonu | 402
+30 | Xocalı rayonu | 701 | 74 | Şərqi Zəngəzur iqtisadi rayonu
+31 | Xocavənd rayonu | 703 | 75 | Cəbrayıl rayonu | 605
+32 | Şuşa rayonu | 702 | 76 | Kəlbəcər rayonu | 601
+33 | Tərtər rayonu | 611 | 77 | Qubadlı rayonu | 603
+34 | Qazax-Tovuz iqtisadi rayonu |  | 78 | Laçın rayonu | 602
+35 | Ağstafa rayonu | 502 | 79 | Zəngilan rayonu | 604
+36 | Gədəbəy rayonu | 505 | 80 | Şirvan-Salyan iqtisadi rayonu
+37 | Qazax rayonu | 501 | 81 | Şirvan şəhəri | 911
+38 | Şəmkir rayonu | 504 | 82 | Biləsuvar rayonu | 808
+39 | Tovuz rayonu | 503 | 83 | Hacıqabul rayonu | 910
+ |  |  | 84 | Neftçala rayonu | 807
+ |  |  | 85 | Salyan rayonu | 809
 Məsələn, müayinəyə cəlb olunmuş şəxs Bakı şəhərinə səfər etmişdirsə, müvafiq xanada “000” rəqəmi, Quba rayonuna getmişdirsə, “303” rəqəmi yazılır. Respondent bir səfər zamanı daimi yaşadığı yerə qayıtmadan bir rayondan (şəhərdən) digərinə gedərsə, yəni bir neçə rayonda (şəhərdə) gecələmə keçirərsə, daha çox gecələmə keçirilmiş rayonun (şəhərin) ərazi kodu qeyd olunur.
 8.7-ci “Səfər müddətində istifadə etdiyiniz əsas nəqliyyat növü (vasitəsi) hansı olmuşdur?” sualına mümkün cavablardan yalnız biri - əsası qeyd edilməlidir. Səfər zamanı (əsas təyinat nöqtəsinə çatmaq və ya geri dönərkən) çəkilmiş nəqliyyat xərclərinin ümumi məbləğində daha çox xüsusi çəkiyə malik nəqliyyat növü (vasitəsi) əsas kimi müəyyən edilir.
 8.8-ci “İstifadə etdiyiniz yerləşmə vasitəsi haqqında məlumatı hansı mənbədən əldə etmisiniz?” sualı 8.3-cü sualın 1-ci və (və ya) 2-ci sətirlərini qeyd edən respondentlərə verilir və mümkün cavablardan biri və ya bir neçəsi “X” işarəsi qeyd edilməklə seçilə bilər.
@@ -121,6 +128,7 @@ Cavab variantları üzrə qeyd olunmuş xərclərin cəmi səfər üçün çəki
 5. 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il)
 6. 30 iyun 2022-ci il tarixli 18/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202206301818, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyul 2022-ci il)
 7. 7 avqust 2023-cü il tarixli 35/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308073518, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+8. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 yanvar 2019-cu il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901140415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 28 yanvar 2019-cu il) ilə“Daxili turizmə dair” 4-daxili turizm nömrəli statistik müayinə formasının “4. Təhsili” sualı üzrə “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
@@ -139,3 +147,44 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^9]: 6 mart 2019-cu il tarixli 12/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903061218, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 mart 2019-cu il) ilə “Daxili turizmə dair” 4-daxili turizm nömrəli statistik müayinə formasının doldurulmasına dair göstəriş”in “Statistik müayinə formasının doldurulmasına dair izahlar” bölməsinin “5-ci “İqtisadi fəallıq statusu” hissəsinin dördüncü abzasının birinci cümləsində “əlillər” sözü “əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.
 [^10]: 25 oktyabr 2021-ci il tarixli 23/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202110252309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 noyabr 2021-ci il) ilə “Daxili turizmə dair” 4-daxili turizm nömrəli statistik müayinə formasının doldurulmasına dair göstəriş”in “Statistik müayinə formasının doldurulmasına dair izahlar” bölməsinin “8.1-ci “Səfərinizin əsas məqsədi nə olmuşdur?” hissəsinin altıncı abzasının birinci cümləsində “səhiyyə və” sözləri “tibb müəssisələrinin,” sözləri ilə əvəz edilmişdir.
 [^11]: 30 iyun 2022-ci il tarixli 18/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202206301818, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyul 2022-ci il) ilə “Daxili turizmə dair” 4-daxili turizm nömrəli statistik müayinə formasının doldurulmasına dair göstəriş” “Statistik müayinə formasının doldurulmasına dair izahlar” bölməsinin “8.2-ci “Səfər müddətində Siz gecələmisinizmi?” hissəsinin birinci cümləsində “mehmanxanalarda” sözündən sonra “(hotellərdə), mehmanxana tipli obyektlərdə” sözləri, “8.3-cü “Səfər müddətində Siz harada qalmısınız və neçə gecələmə keçirmisiniz?” hissəsinin birinci və ikinci cümlələrində “mehmanxanalarda” sözündən sonra “(hotellərdə), mehmanxana tipli obyektlərdə” sözləri əlavə edilmişdir, dördüncü cümləsində “səfər edənlərə” sözləri “ziyarətçilərə” sözü ilə əvəz edilmişdir, “8.8-ci “İstifadə etdiyiniz yerləşmə obyekti haqqında məlumatı hansı mənbədən əldə etmisiniz?” hissəsində “obyekti” sözü “vasitəsi” sözü ilə, “8.9-cu “Səfər üçün çəkdiyiniz xərclərin ümumi məbləği” hissəsinin birinci abzasının ikinci cümləsində “yollayışının” sözü “zərfinin” sözü ilə, “qidalanma” sözü “ictimai iaşə (qidalanma)” sözləri ilə, ikinci abzasında “qidalanma” sözü “ictimai iaşə (qidalanma)” sözləri ilə əvəz edilsin, “mehmanxanalar” sözündən sonra “(hotellər) və mehmanxana tipli obyektlər” sözləri əlavə edilmişdir.
+[^12]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə “Daxili turizmə dair” 4-daxili turizm nömrəli statistik müayinə formasının doldurulmasına dair göstəriş”in “Statistik müayinə formasının doldurulmasına dair izahlar” bölməsinin “8.6-cı “Azərbaycanın hansı rayonuna (şəhərinə) səfər etmişdiniz?” sualına aid olan cədvəl yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Rayonun (şəhərin) |  | Rayonun (şəhərin)
+    adı | ərazi kodu |  | adı | ərazi kodu
+    Abşeron rayonu | 308 |  | Qəbələ rayonu | 406
+    Ağcabədi rayonu | 608 |  | Qobustan rayonu | 307
+    Ağdam rayonu | 609 |  | Quba rayonu | 303
+    Ağdaş rayonu | 903 |  | Qusar rayonu | 301
+    Ağstafa rayonu | 502 |  | Laçın rayonu | 602
+    Ağsu rayonu | 409 |  | Lerik rayonu | 803
+    Astara rayonu | 801 |  | Lənkəran şəhəri | 802
+    Bakı şəhəri | 000 |  | Masallı rayonu | 805
+    Balakən rayonu | 401 |  | Mingəçevir şəhəri | 902
+    Beyləqan rayonu | 607 |  | Naxçıvan şəhəri | 104
+    Babək rayonu | 103 |  | Naftalan şəhəri | 510
+    Bərdə rayonu | 601 |  | Neftçala rayonu | 807
+    Biləsuvar rayonu | 808 |  | Oğuz rayonu | 405
+    Cəlilabad rayonu | 806 |  | Ordubad rayonu | 107
+    Cəbrayıl rayonu | 605 |  | Saatlı rayonu | 908
+    Culfa rayonu | 106 |  | Sabirabad rayonu | 909
+    Daşkəsən rayonu | 506 |  | Salyan rayonu | 809
+    Füzuli rayonu | 606 |  | Samux rayonu | 507
+    Gəncə şəhəri | 200 |  | Sumqayıt şəhəri | 309
+    Gədəbəy rayonu | 505 |  | Siyəzən rayonu | 305
+    Goranboy rayonu | 509 |  | Sədərək rayonu | 101
+    Göyçay rayonu | 408 |  | Şabran rayonu | 304
+    Göygöl rayonu | 508 |  | Şamaxı rayonu | 410
+    Hacıqabul rayonu | 910 |  | Şahbuz rayonu | 105
+    Xaçmaz rayonu | 302 |  | Şirvan şəhəri | 911
+    Xızı rayonu | 306 |  | Şəki şəhəri | 404
+    Xocalı rayonu | 701 |  | Şəmkir rayonu | 504
+    Xocavənd rayonu | 703 |  | Şərur rayonu | 102
+    Xankəndi şəhəri | 704 |  | Şuşa şəhəri | 702
+    İmişli rayonu | 907 |  | Tərtər rayonu | 611
+    İsmayıllı rayonu | 407 |  | Tovuz rayonu | 503
+    Kürdəmir rayonu | 906 |  | Ucar rayonu | 904
+    Kəlbəcər rayonu | 601 |  | Yardımlı rayonu | 804
+    Kəngərli rayonu | 108 |  | Yevlax şəhəri | 901
+    Qax rayonu | 403 |  | Zaqatala rayonu | 402
+    Qazax rayonu | 501 |  | Zərdab rayonu | 905
+    Qubadlı rayonu | 603 |  | Zəngilan rayonu | 604

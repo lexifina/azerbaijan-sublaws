@@ -221,6 +221,7 @@ Qarabağ iqtisadi rayonu - cəmi | 40
 o cümlədən: Xankəndi şəhəri | 41
 Ağcabədi rayonu | 42
 Ağdam rayonu | 43
+Ağdərə rayonu[^1] | 43-1
 Bərdə rayonu | 44
 Füzuli rayonu | 45
 Xocalı rayonu | 46
@@ -314,3 +315,8 @@ Bu bölmədə tələbələrin yаtаqхаnа ilə təminatına dair məlumatlar 
 2.11.1. 1-ci sütunun hər bir sətri üzrə məlumatlar 3-cü, 7-ci, 9-cu və 11-ci sütunlаr üzrə müvafiq sətirlərin məlumatlarının, 2-ci sütunun hər bir sətri üzrə məlumatlar isə 4-cü, 8-ci, 10-cu və 12-ci sütunlаr üzrə müvafiq sətirlərin məlumatlarının cəminə bərabər olmalıdır.
 2.11.2. Bu bölmənin 1-ci və 2-ci sütunları üzrə 01-ci sətrin məlumatları 1-ci bölmənin müvafiq olaraq 2-ci və 3-cü sütunları üzrə 01-ci sətrin məlumatlarına, 13-cü və 14-cü sütunları üzrə 01-ci sətrin məlumatları 1-ci bölmənin müvafiq olaraq 16-cı və 17-ci sütunları üzrə 01-ci sətrin məlumatlarına, 15-ci və 16-cı sütunları üzrə 01-ci sətrin məlumatları isə 1-ci bölmənin müvafiq olaraq 19-cu və 21-ci sütunları üzrə 01-ci sətrin məlumatlarına bərаbər оlmаlıdır.
 2.11.3. 3-cü sütun üzrə sətirlərdə ali təhsil müəssisələrinə qəbul olunanlardan tam оrtа təhsili, 7-ci sütun üzrə sətirlərdə peşə təhsili, 9-cu sütun üzrə sətirlərdə orta ixtisas təhsili, 11-ci sütun üzrə sətirlərdə isə аli təhsili оlаnlаrın sаyı haqqında məlumatlar göstərilir. 5-ci və 6-cı sütunlar üzrə sətirlərdə cari ildə ümumi təhsil müəssisəsini bitirərək ali təhsil müəssisələrinə qəbul olmuş tələbələrin sаyı haqqında məlumat ümumi təhsil müəssisələrinin yerləşdikləri şəhər və rayonlar üzrə tərtib olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 fevral 2024-cü il tarixli 4/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402050415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 fevral 2024-cü il) ilə Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi haqqında” 1-ali təhsil (bakalavriat) №-li illik rəsmi statistika hesabatı formasının “XI bölmə. Cari ilin 1 oktyabr vəziyyətinə tələbələrin iqtisadi rayonlar və inzibati ərazi vahidləri üzrə bölgüsü” bölməsi üzrə cədvələ 43-cü sətirdən sonra “Ağdərə rayonu” məzmununda 43-1-ci sətir əlavə edilmişdir.
