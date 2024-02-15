@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Aviasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 3. Müəyyən edilsin ki, “Aviasiya haqqında” Azərbaycan Respublikası Qanununun 8.6-cı maddəsinin ikinci hissəsində, 19.3, 25.5 və 26.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini mülki hava gəmilərinə münasibətdə Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası, dövlət hava gəmilərinə münasibətdə Azərbaycan Respublikasının Müdafiə Nazirliyi həyata keçirir.
-4. “Aviasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 284 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 8, maddə 716; 2009, № 2, maddə 67) aşağıdakı dəyişikliklər edilsin:
+4. “Aviasiya haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 284 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 8, maddə 716; 2009, № 2, maddə 67) aşağıdakı dəyişikliklər edilsin: [^1]
 4.1. 1.5-ci, 1.11 - 1.13-cü bəndlər ləğv edilsin;
 4.2. 2.2-ci bənd üzrə:
 4.2.1. “8.6-cı və 9.8-ci maddələrinin” sözləri “9.8-ci maddəsinin” sözləri ilə əvəz edilsin;
@@ -21,3 +21,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 fevral 2015-ci il
 № 467
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 fevral 2024-cü il tarixli 1 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 fevral 2024-cü il, “Azərbaycan” qəzeti, 16 fevral 2024-cü il, № 35, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №2, maddə 149)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 fevral 2024-cü il tarixli 1 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.
