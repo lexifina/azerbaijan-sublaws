@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan İnvestisiya Holdinqinin yaradılması haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycanda həyata keçirilən davamlı struktur islahatları iqtisadiyyatın səmərəliliyinin daha da artırılması məqsədlərinə xidmət edir. Bu istiqamətdə ölkədə institusional və tənzimləyici çərçivə təkmilləşdirilmiş, milli iqtisadiyyatın özəyi olan təsərrüfat strukturlarında idarəetmənin sağlam prinsiplər əsasında inkişafı və tam şəffaflaşması üçün möhkəm zəmin yaradılmışdır.
@@ -142,6 +143,7 @@ NİZAMNAMƏSİ
 4.7.17. AİH-in fəaliyyətinə dair illik hesabatı dinləmək;
 4.7.18. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla, Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq dövlət müəssisələrinin ali idarəetmə orqanının müstəsna səlahiyyətinə aid edilmiş məsələləri Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla həll etmək; [^3]
 4.7.19. dövlət müəssisələrinin Müşahidə Şurası üzvlərinin fəaliyyətinin qiymətləndirilməsi sistemini təsdiq etmək;
+4.7.19-1. Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallarda, dövlət müəssisələrinin icra orqanının üzvlərini, o cümlədən rəhbərlərini vəzifəyə təyin və vəzifədən azad etmək;[^4]
 4.7.20. bu Nizamnamə ilə müəyyən edilmiş digər vəzifələri həyata keçirmək.
 4.8. Şuranın sədri ildə azı bir dəfə Şuranın iclasını çağırır. Şura iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya İdarə Heyətinin sədri çıxış edir. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasında qərarlar hər üzvün bir səsi olmaqla sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.
 4.9. Şura üzvlərinə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.
@@ -231,8 +233,10 @@ AİH-in ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezide
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 noyabr 2020-ci il tarixli 1173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 6 noyabr 2020-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1342)
 2. 2 noyabr 2021-ci il tarixli 1473 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 3 noyabr 2021-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1211)
+3. 15 fevral 2024-cü il tarixli 6 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 fevral 2024-cü il, “Xalq” qəzeti, 16 fevral 2024-cü il, № 35, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 154)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 noyabr 2020-ci il tarixli 1173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndinə “idarəetməsinə” sözündən əvvəl “Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla,” sözləri əlavə edilmişdir.
 [^2]: 2 noyabr 2021-ci il tarixli 1473 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin Nizamnaməsi”nə yeni məzmunda 3.1.12-1-ci yarımbənd əlavə edilmişdir.
 [^3]: 5 noyabr 2020-ci il tarixli 1173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin Nizamnaməsi”nin 4.7.18-ci yarımbəndinə birinci halda “Azərbaycan Respublikasının” sözlərindən əvvəl “Azərbaycan Respublikası Prezidentinin müəyyən etdiyi hallar istisna olmaqla,” sözləri əlavə edilmişdir.
+[^4]: 15 fevral 2024-cü il tarixli 6 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin Nizamnaməsi”nə yeni məzmunda 4.7.19-1-ci yarımbənd əlavə edilmişdir.
