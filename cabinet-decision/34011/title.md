@@ -18,16 +18,16 @@ QAYDALARI
 1.2.5. ortamüddətli istiqraz – tədavül müddəti bir ildən beş ilədək olan istiqraz;
 1.2.6. uzunmüddətli istiqraz – tədavül müddəti beş ildən artıq olan istiqraz;
 1.2.7. istiqraz buraxılışlarının məcmusu – bir il ərzində buraxılması nəzərdə tutulan və yerləşdirilməsi hissələrlə aparılan istiqraz buraxılışlarının məcmu nominal dəyəri;
-1.2.8. ticarət iştirakçısı – fond birjasının üzvləri və Azərbaycan Respublikasının Mərkəzi Bankı;
+1.2.8. ticarət iştirakçısı – fond birjasının üzvləri və Azərbaycan Respublikasının Mərkəzi Bankı (bundan sonra - Mərkəzi Bank);[^1]
 1.2.9. rəqabətli sifariş – alınacaq istiqrazların qiymətini və miqdarını özündə əks etdirən emitentə ünvanlanmış sifariş;
 1.2.10. qeyri-rəqabətli sifariş – alınacaq istiqrazların məbləğini özündə əks etdirən emitentə ünvanlanmış sifariş;
 1.2.11. buraxılış şərtləri – emitent və emissiya edilən investisiya qiymətli kağızları ilə təsbit edilmiş hüquqlar barədə məlumatı əks etdirən sənəd;
 1.2.12. buraxılışın beynəlxalq eyniləşdirmə kodu – Milli Nömrələyici Agentliklər Assosiasiyasının üzvü olan Milli Depozit Mərkəzi (bundan sonra - Mərkəzi Depozitar) tərəfindən qiymətli kağızların buraxılışına verilən onikiişarəli hərf-rəqəmli kod.
 1.3. Dövlət və bələdiyyə istiqrazları Azərbaycan Respublikasının rezidentləri və qeyri-rezidentləri tərəfindən əldə olunur.
 2. Dövlət və bələdiyyə istiqrazlarının buraxılışı
-2.1. Bir təqvim ili ərzində buraxılacaq dövlət istiqrazlarının buraxılışlarının məcmusu və bələdiyyə istiqrazlarının hər bir buraxılışı Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası (bundan sonra - Palata) tərəfindən qeydiyyata alınır.
+2.1. Bir təqvim ili ərzində buraxılacaq dövlət istiqrazlarının buraxılışlarının məcmusu və bələdiyyə istiqrazlarının hər bir buraxılışı Mərkəzi Bank tərəfindən qeydiyyata alınır.[^2]
 2.2. Dövlət və ya bələdiyyə istiqrazlarının buraxılışları buraxılış şərtləri ilə müşayiət olunur.
-2.3. Emitent dövlət və ya bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınması üçün ərizə ilə Palataya müraciət edir. Ərizə poçt və ya Palatanın rəsmi internet informasiya ehtiyatında xüsusi elektron xidmət bölməsi vasitəsilə göndərilə bilər.
+2.3. Emitent dövlət və ya bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınması üçün ərizə ilə Mərkəzi Banka müraciət edir. Ərizə poçt və ya Mərkəzi Bankın rəsmi internet informasiya ehtiyatında xüsusi elektron xidmət bölməsi vasitəsilə göndərilə bilər.[^3]
 2.4. Ərizəyə aşağıdakı sənədlər əlavə olunur:
 2.4.1. dövlət və bələdiyyə istiqrazlarının buraxılışı haqqında qərar;
 2.4.2. dövlət və bələdiyyə istiqrazlarının buraxılış şərtləri;
@@ -93,11 +93,11 @@ QAYDALARI
 2.7.5. bələdiyyənin maliyyə vəziyyətinə və ya fəaliyyətinə təsir edən son bir il ərzində hüquqi proseslər barədə məlumat (həllini gözləyən proseslər də daxil olmaqla);
 2.7.6. emissiyada iştirak edən şəxslərin maraqları, o cümlədən maraqların münaqişəsi barədə ətraflı məlumat.
 2.8. Bələdiyyə istiqrazlarının buraxılış şərtlərinə yarımillik və rüblük maliyyə hesabatları əlavə edildikdə, onlar buraxılış şərtləri qüvvədə olduğu müddət ərzində yenilənməlidir.
-2.9. Dövlət və bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınması üçün təqdim edilən sənədlərə onların təqdim edilməsi tarixindən etibarən 20 (iyirmi) iş günü müddətində baxılır və imtina üçün əsas olmadıqda, həmin dövlət və bələdiyyə istiqrazlarının buraxılışları Palata tərəfindən dövlət qeydiyyatına alınır və bu barədə emitentə onların buraxılışının (buraxılışlarının) dövlət qeydiyyatına alınması barədə qiymətli kağızların dövlət reyestrindən çıxarış verilir.
-2.10. Palata dövlət və bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınmasından aşağıdakı hallarda imtina edir:
+2.9. Dövlət və bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınması üçün təqdim edilən sənədlərə onların təqdim edilməsi tarixindən etibarən 10 (on) iş günü müddətində baxılır və imtina üçün əsas olmadıqda, həmin dövlət və bələdiyyə istiqrazlarının buraxılışları Mərkəzi Bank tərəfindən dövlət qeydiyyatına alınır və bu barədə emitentə onların buraxılışının (buraxılışlarının) dövlət qeydiyyatına alınması barədə qiymətli kağızların dövlət reyestrindən çıxarış verilir.[^4]
+2.10. Mərkəzi Bank dövlət və bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınmasından aşağıdakı hallarda imtina edir:
 2.10.1. dövlət və bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatı üçün təqdim olunmuş sənədlər bu Qaydaların tələblərinə cavab vermədikdə;
 2.10.2. dövlət və bələdiyyə istiqrazlarının buraxılış şərtlərinə və ya onların buraxılışı haqqında qərara qeyri-dürüst, yaxud təhrif edilmiş məlumatların daxil edildiyi müəyyən olunduqda.
-2.11. Bu Qaydaların 2.10-cu bəndində göstərilən hallar müəyyən edildikdə, Palata dövlət və bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınmasından imtina barədə əsaslandırılmış qərar qəbul edir və bu barədə iki iş günü ərzində emitentə məlumat göndərir.
+2.11. Bu Qaydaların 2.10-cu bəndində göstərilən hallar müəyyən edildikdə, Mərkəzi Bank dövlət və bələdiyyə istiqrazlarının buraxılışlarının dövlət qeydiyyatına alınmasından imtina barədə əsaslandırılmış qərar qəbul edir və bu barədə iki iş günü ərzində emitentə məlumat göndərir.
 2.12. Dövlət və bələdiyyə istiqrazları dövlət qeydiyyatına alındığı tarixdən bir il müddətində investisiya qiymətli kağızları tənzimlənən bazarda ticarətə buraxılmadıqda və ya onların kütləvi təklifi həyata keçirilmədikdə, buraxılış şərtləri qüvvədən düşmüş hesab edilir.
 2.13. Kütləvi təklif olunan dövlət və bələdiyyə istiqrazlarının buraxılışı dövlət qeydiyyatına alındıqdan sonra buraxılan qiymətli kağızların emitenti, qiymətli kağızların nominal dəyəri, miqdarı və yerləşdirilmə üsulu haqqında məlumat “Qiymətli kağızlar bazarı haqqında” Azərbaycan Respublikası Qanununun 1.0.26-cı maddəsi ilə müəyyən edilmiş vahid məlumat resursunda, fond birjasının və emitentin internet səhifəsində (olduqda) açıqlanmalıdır.
 2.14. Kütləvi təklif olunan dövlət və bələdiyyə istiqrazlarının buraxılış şərtləri emitentin ünvanında, qiymətli kağızlarının satış yerlərində olmalıdır və yerləşdirməni həyata keçirən investisiya şirkəti tərəfindən heç bir ödəniş tələb edilmədən təqdim edilməlidir.
@@ -119,7 +119,7 @@ QAYDALARI
 3.15. Hərrac bitdikdən sonra hərrac iştirakçıları ilə istiqrazlar üzrə bağlanılmış əqdlərin reyestri fond birjası tərəfindən emitentə və Mərkəzi Depozitara, əqdlər reyestrindən çıxarışlar isə hərrac iştirakçılarına təqdim olunur. Emitentin birjanın ticarət sisteminə çıxışı olduqda, emitent təqdim olunmuş əqdlərin reyestrini elektron şəkildə birbaşa olaraq ticarət sistemindən əldə edir.
 3.16. Fond birjasında bağlanılmış əqdlər reyestrindən çıxarış hərrac iştirakçısı və emitent arasında dövlət və bələdiyyə istiqrazları üzrə alqı-satqı müqaviləsinin bağlanmasının təsdiqidir.
 3.17. Dövlət və bələdiyyə istiqrazlarının qapalı yerləşdirilməsi investisiya şirkəti vasitəsilə həyata keçirilir.
-3.18. Emitent bələdiyyə istiqrazlarının yerləşdirilməsi başa çatdığı tarixdən 10 (on) gün müddətində Palataya onların emissiyasının yekunları haqqında hesabat təqdim etməlidir.
+3.18. Emitent bələdiyyə istiqrazlarının yerləşdirilməsi başa çatdığı tarixdən 10 (on) gün müddətində Mərkəzi Banka onların emissiyasının yekunları haqqında hesabat təqdim etməlidir.
 3.19. Bələdiyyə istiqrazlarının emissiyasının yekunları haqqında hesabatda aşağıdakılar əks olunmalıdır:
 3.19.1. istiqrazların yerləşdirilməsinin başlandığı və başa çatdığı tarixlər;
 3.19.2. istiqrazların yerləşdirilməsi qiyməti;
@@ -136,3 +136,11 @@ QAYDALARI
 5. Dövlət və bələdiyyə istiqrazlarının ödənilməsi
 5.1. Dövlət və bələdiyyə istiqrazlarının və onlar üzrə faizlərin (faizli istiqrazlar üçün) ödənilməsi emitent tərəfindən klirinq təşkilatı vasitəsilə həyata keçirilir.
 5.2. Dövlət və bələdiyyə istiqrazlarının dəyəri və onlar üzrə ödənilməli olan faizlər (faizli istiqrazlar üçün) emitent tərəfindən ödənildikdən sonra istiqrazlar Mərkəzi Depozitar tərəfindən dövriyyədən çıxarılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 fevral 2024-cü il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2024-cü il, “Xalq” qəzeti, 25 fevral 2024-cü il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 224)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 fevral 2024-cü il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə qiymətli kağızlarının emissiyası və tədavülü Qaydaları”nın 1.2.8-ci yarımbəndinə “Mərkəzi Bankı” sözlərindən sonra “(bundan sonra - Mərkəzi Bank)” sözləri əlavə edilmişdir.
+[^2]: 20 fevral 2024-cü il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə qiymətli kağızlarının emissiyası və tədavülü Qaydaları”nın 2.1-ci bəndində “Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası (bundan sonra - Palata)” sözləri “Mərkəzi Bank” sözləri ilə əvəz edilmişdir.
+[^3]: 20 fevral 2024-cü il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə qiymətli kağızlarının emissiyası və tədavülü Qaydaları”nın 2.3-cü (hər iki halda), 2.9-cu, 2.10-cu, 2.11-ci və 3.18-ci bəndlərində ismin müvafiq hallarında “Palata” sözü ismin müvafiq hallarında “Mərkəzi Bank” sözləri ilə əvəz edilmişdir.
+[^4]: 20 fevral 2024-cü il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə qiymətli kağızlarının emissiyası və tədavülü Qaydaları”nın 2.9-cu bəndində “20 (iyirmi)” sözləri “10 (on)” sözləri ilə əvəz edilmişdir.

@@ -183,7 +183,7 @@ d) sığorta məhsullarının işlənilib hazırlanması;
 5.7.6. öz təşəbbüsü ilə, İdarə Heyətinin digər üzvünün və ya Şuranın təşəbbüsü ilə İdarə Heyətinin iclaslarını çağırır;
 5.7.7. Fondun illik hesabatını Şuraya təqdim edir;
 5.7.8. bu Nizamnamədə Şuranın səlahiyyətlərinə aid edilmiş hallar istisna olmaqla, Fondun digər işçilərini vəzifəyə təyin və vəzifədən azad edir, habelə işçilərlə əmək müqavilələri bağlayır və onların fəaliyyətinə rəhbərlik edir, qanunda nəzərdə tutulmuş qaydada həvəsləndirmə və intizam tənbehi tədbirləri tətbiq edir;
-5.7.9. Fondun istiqrazlarının buraxılması üçün emissiya prospektini təsdiq edir;
+5.7.9. Fondun istiqrazlarının buraxılması üçün emissiya prospektini təsdiq edir;[^1]
 5.7.10. Fondun işçilərinin sosial müdafiəsinin və əmək şəraitinin yaxşılaşdırılması, əməyin mühafizəsi ilə bağlı tədbirlər görür;
 5.7.11. Fondun fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
 5.7.12. Fondun idarə edilməsi, cari fəaliyyətinin tənzimlənməsi üçün ona verilmiş səlahiyyətlər daxilində icrası məcburi olan əmrlər, sərəncamlar və göstərişlər verir;
@@ -210,7 +210,7 @@ d) sığorta məhsullarının işlənilib hazırlanması;
 7.4. Apellyasiya Şurasının tərkibi Şuranın üzvlərindən formalaşdırılır.
 7.5. Apellyasiya Şurasının əsasnaməsi Şura tərəfindən təsdiq edilir.
 8. Fondun nizamnamə kapitalı, əmlakı və maliyyə fəaliyyətinin əsasları
-8.1. Fondun nizamnamə kapitalı 9000000 (doqquz milyon) manatdır.[^1]
+8.1. Fondun nizamnamə kapitalı 9000000 (doqquz milyon) manatdır.[^2]
 8.2. Fondun əmlakı nizamnamə kapitalından, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş vəsaitlərdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər mənbələrdən formalaşır.
 8.3. Fondun fəaliyyəti nəticəsində formalaşan müştərək sığorta fondunun qalığı ilkin olaraq Fondun müəyyən etdiyi həddə gözlənilən irihəcmli zərərlərin tənzimlənməsi üçün ehtiyatların formalaşdırılmasına və növbəti müddətə ödənilən sığorta haqlarında sığorta qaydalarına uyğun olaraq nəzərə alınmasına yönəldilir. İrihəcmli zərərlərin tənzimlənməsi üçün ehtiyatların formalaşdırılması qaydası Fond tərəfindən müəyyən olunur.
 8.4. Fondun aktivləri və təkrarsığorta təminatı onun öhdəliklərinin yerinə yetirilməsi üçün kifayət etmədikdə, öhdəliklərin təmin edilməsi üzrə əlavə maliyyə vəsaitinin cəlb edilməsi üçün Fond Azərbaycan Respublikasının Maliyyə Nazirliyinə müraciət edir.
@@ -230,6 +230,8 @@ d) sığorta məhsullarının işlənilib hazırlanması;
 11.1. Fondun yenidən təşkili və ya ləğvi Azərbaycan Respublikasının Prezidenti tərəfindən həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 oktyabr 2020-ci il tarixli 370 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 oktyabr 2020-ci il, № 202, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1259)
+2. 20 fevral 2024-cü il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2024-cü il, “Xalq” qəzeti, 25 fevral 2024-cü il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 224)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 1 oktyabr 2020-ci il tarixli 370 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar Sığorta Fondunun Nizamnaməsi”nin 8.1-ci bəndində “1000000 (bir milyon)” sözləri “9000000 (doqquz milyon)” sözləri ilə əvəz edilmişdir.
+[^1]: 20 fevral 2024-cü il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar Sığorta Fondunun Nizamnaməsi”nin 5.7.9-cu yarımbəndi ləğv edilmişdir.
+[^2]: 1 oktyabr 2020-ci il tarixli 370 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar Sığorta Fondunun Nizamnaməsi”nin 8.1-ci bəndində “1000000 (bir milyon)” sözləri “9000000 (doqquz milyon)” sözləri ilə əvəz edilmişdir.
