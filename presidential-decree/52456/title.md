@@ -114,7 +114,8 @@ Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi 
 7.4.12. məhkəmələr tərəfindən nəqliyyat vasitəsi üzərinə qoyulmuş qadağa və məhdudiyyətlər barədə məlumatlar;
 7.4.13. yol hərəkəti və nəqliyyat vasitələrinin istismarı qaydalarını pozma cinayətləri və bu cinayətləri törətmiş şəxslər barədə çıxarılmış hökmlərlə bağlı məlumatlar;
 7.4.14. avtonəqliyyat vasitəsi sahiblərinin mülki məsuliyyətinin icbari sığortasına münasibətdə standart sığorta müqaviləsi üzrə “İcbari sığortalar haqqında” Azərbaycan Respublikası Qanununun 34-4.0.4-cü maddəsində nəzərdə tutulmuş məlumatlar;
-7.4.15. hüquqi şəxsin tam adı, VÖEN-i, hüquqi ünvanı, qanuni təmsilçisi barədə məlumatlar.
+7.4.15. hüquqi şəxsin tam adı, VÖEN-i, hüquqi ünvanı, qanuni təmsilçisi barədə məlumatlar;
+7.4.16. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının 2016-cı il 15 mart tarixli 176-VQ nömrəli Qanununa 3 nömrəli əlavə − “Sahibkarlıq fəaliyyətinə verilən icazələrin siyahısı”nın 33-cü və 34-cü maddələrində nəzərdə tutulmuş icazələrin əlavələri olan buraxılış kartları üzrə məlumatlar.[^2]
 7.5. Yol hərəkəti qaydaları, yol hərəkəti təhlükəsizliyinin təmin edilməsi və avtomobil yollarından istifadə qaydaları əleyhinə olan inzibati xətaların aşkarlanmasında istifadə olunan, foto və ya video qeydiyyat funksiyalarına malik xüsusi texniki vasitələr, elektron tərəzilər və parkomatlar Sistemə inteqrasiya olunur.
 8. Sahibin funksiyaları
 8.0. Sistemin fəaliyyətinin təmin edilməsi ilə bağlı sahib aşağıdakı funksiyaları həyata keçirir:
@@ -164,6 +165,8 @@ Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi 
 10. Azərbaycan Respublikasının məhkəmələri
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 fevral 2024-cü il, “Xalq” qəzeti, 9 fevral 2024-cü il, № 28)
+21 fevral 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 fevral 2024-cü il, “Xalq” qəzeti, 22 fevral 2024-cü il, № 40)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin mərkəzi informasiya sistemi haqqında Əsasnamə”nin 7.4.11-ci yarımbəndinə “dövlət rüsumları” sözlərindən sonra “, habelə utilizasiya haqları” sözləri əlavə edilmişdir.
+[^2]: 21 fevral 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Daxili İşlər Nazirliyinin Baş Dövlət Yol Polisi İdarəsinin mərkəzi informasiya sistemi haqqında Əsasnamə”nin 7.4.15-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 7.4.16-cı yarımbənd əlavə edilmişdir.
