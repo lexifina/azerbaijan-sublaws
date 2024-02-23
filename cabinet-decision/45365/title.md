@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin və “Aqrar sığorta” informasiya sisteminə inteqrasiya ediləcək informasiya sistemlərinin və onlardan əldə olunması nəzərdə tutulan məlumatların Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Aqrar sığorta haqqında” Azərbaycan Respublikasının 2019-cu il 27 iyun tarixli 1617-VQ nömrəli Qanununun tətbiqi və Aqrar Sığorta Fondunun yaradılması barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 19 avqust tarixli 809 nömrəli Fərmanının 2.3.4-cü və 2.3.5-ci yarımbəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -190,7 +191,7 @@ SİYAHISI
 2.8.2. aqrar sığorta üzrə təminat verilən risklərin baş verməsi səbəbindən aqrar sığorta predmetinə zərər dəyməsi ilə nəticələnən digər fövqəladə hallar haqqında məlumatlar;
 2.9. Azərbaycan Milli Elmlər Akademiyası:
 2.9.1. seysmoloji məlumatlar;
-2.10. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti:
+2.10. Azərbaycan Dövlət Su Ehtiyatları Agentliyi: [^3]
 2.10.1. su kadastrı məlumatları;
 2.10.2. suvarılan torpaq sahələri haqqında məlumatlar;
 2.10.3. meliorasiya və irriqasiya şəbəkələri haqqında məlumatlar;
@@ -200,7 +201,9 @@ SİYAHISI
 2.10.7. şoranlaşma və şorakətləşmə vəziyyəti haqqında məlumatlar.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 01 iyun 2023-cü il, “Xalq” qəzeti, 03 iyun 2023-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 741)
+2. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 229)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^2]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin 6.1.9-cu və 6.1.10-cu yarımbəndlərində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
+[^3]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta” informasiya sisteminə inteqrasiya ediləcək informasiya sistemlərinin və onlardan əldə olunması nəzərdə tutulan məlumatların Siyahısı”nın 2.10-cu bəndində “Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti” sözləri “Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilmişdir.

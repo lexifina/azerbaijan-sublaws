@@ -122,6 +122,7 @@ Sıra №-si | Qurumun adı
 11. | Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti
 12. | Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti[^3]
 13. [^4] | Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti
+14. [^5] | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan Regional Su Meliorasiya Xidməti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 29 dekabr 2022-ci il, “Xalq” qəzeti, 30 dekabr 2022-ci il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1557)
 2. 1 iyun 2023-cü il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2023-cü il, “Xalq” qəzeti, 4 iyun 2023-cü il, № 117, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 839)
@@ -132,3 +133,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 20 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nın 7-ci hissədə “Azərsu” Açıq Səhmdar Cəmiyyəti” sözləri “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” sözləri ilə əvəz edilmişdir.
 [^3]: 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə - “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 11-ci və 12-ci sətirlər əlavə edilmişdir.
 [^4]: 2 dekabr 2023-cü il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 13-cü sətir əlavə edilmişdir.
+[^5]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 14-cü sətir əlavə edilmişdir.

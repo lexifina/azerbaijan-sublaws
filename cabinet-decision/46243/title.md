@@ -137,22 +137,22 @@ Operator “Hökumət buludu”nun platforması üçün multivendor yanaşması 
 8) “bulud”da resursların ölçülərinə aid məlumatların toplanmasını “Telemetriya xidməti” mümkün edir. “Bulud”da sistemlərin keyfiyyətinin ölçülməsi və tətbiqi proqramların fəaliyyət göstəricilərinin izlənilməsi bu xidmət vasitəsilə təmin olunur;
 9) “Orkestr xidməti” “bulud”da resursların avtomatik yaradılmasına dəstək göstərən şablon əsaslı koordinasiya mühərrikidir. Bu xidmətdə resursların paylanması əlaqələndirilir və optimallaşdırılır, habelə ani xəta halında müdaxilə olmadan sistemin funksiyaları avtomatlaşdırılır.
 “Hökumət buludu”nun platformasında qeyd edilən xidmətlər aşağıdakı sxemdə təsvir edilmişdir:
-/ İstifadəçi interfeyslərinin qrafiki
-/ Monitorinq xidməti
-/ Resurs cərgələrin yaradılması
-/ Orkestra xidməti
-/ Obyekt faylının saxlanması xidməti
-/ Görüntü faylının saxlanması xidməti
-/ Hesablama xidməti
-/ İdentifikasiya xidməti
-/ Bloklar şəklində saxlama xidməti
-/ Əməliyyat sistemində şəbəkə xidməti
-/ Şəkillərin saxlanması
-/ Obyektlərin saxlanması
-/ Davamlı saxlama
-/ Virtual maşınlarda obyektlərin saxlanması
-/ Şəbəkə əlaqəsi
-/ İstifadə statistikasının toplanılması
+İstifadəçi interfeyslərinin qrafiki
+Monitorinq xidməti
+Resurs cərgələrin yaradılması
+Orkestra xidməti
+Obyekt faylının saxlanması xidməti
+Görüntü faylının saxlanması xidməti
+Hesablama xidməti
+İdentifikasiya xidməti
+Bloklar şəklində saxlama xidməti
+Əməliyyat sistemində şəbəkə xidməti
+Şəkillərin saxlanması
+Obyektlərin saxlanması
+Davamlı saxlama
+Virtual maşınlarda obyektlərin saxlanması
+Şəbəkə əlaqəsi
+İstifadə statistikasının toplanılması
 5. “Hökumət buludu”na keçidin təşkili
 Operator dövlət qurumlarının miqrasiya müddətlərinə və büdcə vəsaitlərinin planlaşdırılmasına uyğun “Hökumət buludu”na keçidini mərhələli qaydada “Hökumət buludu”nun arxitekturası və platforması nəzərə alınmaqla, Milli Data Mərkəzində həyata keçirəcəkdir. “Hökumət buludu”na əlavə server, prosessor, yaddaş, məlumat saxlama sistemi, enerji və digər tələbatlar mərkəzləşdirilmiş satınalma qaydasında ödəniləcəkdir.
 “Hökumət buludu”nun aktiv-ehtiyat fəaliyyətini, dövlət qurumlarının informasiya sistemlərinə olan ehtiyaclarını və proqram təminatlarının xüsusiyyətlərini nəzərə alaraq, “Hökumət buludu”na miqrasiyanın strategiyasında infrastruktur xidmət (IaaS) modeli birinci dərəcəli, platforma (PaaS) və tətbiqi proqram (SaaS) modellərində xidmətlər ikinci dərəcəlidir. İnformasiya sistemləri üçün miqrasiya mexanizmi sistemlərin xüsusiyyətlərinə görə seçilir.
@@ -314,6 +314,7 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 93. | Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti
 94. [^18] | Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti
 95.[^19] | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi
+96. [^20] | Azərbaycan Dövlət Su Ehtiyatları Agentliyi
 Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və aparılması üçün informasiya sistemlərinin və ehtiyatlarının həcmini və zaman planlamalarını hər növbəti təqvim ili üçün operatorla birgə hazırlayacaqdır və bunun əsasında tələb olunan vəsait barədə operatordan alınmış təklifləri hər növbəti ilin dövlət büdcəsində nəzərə alınması üçün hökumətə təqdim edəcəkdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 fevral 2021-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 203)
@@ -330,7 +331,8 @@ Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və ap
 12. 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 01 iyun 2023-cü il, “Xalq” qəzeti, 03 iyun 2023-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 741)
 13. 16 oktyabr 2023-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2023-cü il, “Xalq” qəzeti, 18 oktyabr 2023-cü il, № 227)
 14. 3 noyabr 2023-cü il tarixli 398 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1561)
-15. 25 yanvar 2024-cü il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 yanvar 2024-cü il, “Azərbaycan” qəzeti, 28 yanvar 2024-ci il, № 18)
+15. 25 yanvar 2024-cü il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 yanvar 2024-cü il, “Azərbaycan” qəzeti, 28 yanvar 2024-ci il, № 18, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 111)
+16. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
@@ -352,3 +354,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^17]: 15 noyabr 2022-ci il tarixli 414 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 92-ci və 93-cü sətirlər əlavə edilmişdir.
 [^18]: 3 noyabr 2023-cü il tarixli 398 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 94-cü sətir əlavə edilmişdir.
 [^19]: 25 yanvar 2024-cü il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 95-ci sətir əlavə edilmişdir.
+[^20]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 96-cı sətir əlavə edilmişdir.

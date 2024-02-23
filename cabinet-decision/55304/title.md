@@ -6,7 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə “Bərpa olunan enerji mənbələri üzrə informasiya sistemi”nin (bundan sonra – BOEMİS) fəaliyyətinin təşkili, saxlanılması və ondan səmərəli istifadənin təmin edilməsi üçün zəruri tədbirlər görsün;
 2.2. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti ilə birlikdə BOEMİS-in təhlükəsizliyinin təmin edilməsi üçün zəruri tədbirlər görsün;
 2.3. Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na uyğun olaraq, BOEMİS-in Elektron Hökumət İnformasiya Sisteminə inteqrasiyası üçün Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə zəruri tədbirlər görsün.
-3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti, “Azərenerji” Açıq Səhmdar Cəmiyyəti və “Azərişıq” Açıq Səhmdar Cəmiyyəti bu Qərarın 1-ci hissəsi ilə təsdiq edilmiş Əsasnamənin 6.1-ci bəndində nəzərdə tutulmuş məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə olunmasını təmin etmək məqsədilə həmin məlumatların BOEMİS-ə daxil edilməsini (ötürülməsini) mütəmadi təmin etsinlər və bu barədə ildə bir dəfə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versinlər.
+3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində Regional Su Meliorasiya Xidməti, “Azərenerji” Açıq Səhmdar Cəmiyyəti və “Azərişıq” Açıq Səhmdar Cəmiyyəti bu Qərarın 1-ci hissəsi ilə təsdiq edilmiş Əsasnamənin 6.1-ci bəndində nəzərdə tutulmuş məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə olunmasını təmin etmək məqsədilə həmin məlumatların BOEMİS-ə daxil edilməsini (ötürülməsini) mütəmadi təmin etsinlər və bu barədə ildə bir dəfə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versinlər. [^1]
 4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6- 1-ci bəndinə uyğun edilə bilər.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
@@ -141,3 +141,8 @@ Bərpa olunan enerji mənbələri üzrə informasiya sisteminin
 10.4. Sahib istifadəçinin BOEMİS-in məlumatlarına giriş hüquqlarını aşağıdakı hallarda məhdudlaşdırır:
 10.4.1. BOEMİS-ə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 10.4.2. bu Əsasnamə ilə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissəsində “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti” sözləri “Regional Su Meliorasiya Xidməti” sözləri ilə əvəz edilmişdir.
