@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Tibbi sığorta haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1441-VQD nömrəli Qanununun tətbiqi və “Tibbi sığorta haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 30 dekabr tarixli 241 nömrəli Fərmanının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 31 yanvar tarixli 502 nömrəli Fərmanının 1.2.1-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin işçilərinin sosial müdafiəsinin gücləndirilməsi və maddi-texniki bazasının yaxşılaşdırılması məqsədilə həmin Agentliyin hesabına köçürülən vəsaitdən istifadə Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 13 oktyabr 2021-ci il
@@ -89,3 +89,8 @@ Qeydlər: 1. Smeta büdcə xərclərinin iqtisadi təsnifatının paraqraf, madd
 ___________________________________________________ | ________
 (smetanı tərtib edən şəxsin vəzifəsi, soyadı, adı və atasının adı) | (imza)
 “______” ____________ 20 ___ il
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 fevral 2024-cü il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 fevral 2024-cü il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
