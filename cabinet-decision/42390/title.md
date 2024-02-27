@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “DOST” mərkəzlərinin Nümunəvi Nizamnaməsi”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dayanıqlı və Operativ Sosial Təminat Agentliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 10 dekabr tarixli 387 nömrəli Fərmanının 7.4-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -36,7 +37,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.1.6. kargüzarlığı və vətəndaşların qəbulunu müvafiq normativ hüquqi aktların tələblərinə uyğun həyata keçirmək;
 3.1.7. əməkdaşların əlavə təhsili və peşəkarlığının yüksəldilməsi, o cümlədən, Mərkəzdə vətəndaşlara xidmət göstərən əməkdaşlar üçün etik qaydalarla bağlı kursların təşkili, vətəndaş axınının idarə olunması, vətəndaşları qarşılama, dinləmə, izahetmə və digər bacarıqlarının inkişaf etdirilməsi ilə bağlı Agentliyə təkliflər vermək;
 3.1.8. Mərkəzdə göstərilən xidmətlərin təkmilləşdirilməsi və müvafiq sahədə vətəndaşlara dəstək məqsədilə layihə və proqramların hazırlanmasına dair Agentliyə təkliflər vermək;
-3.1.9. Mərkəzdə göstərilən xidmətlərlə əlaqədar aidiyyəti normativ hüquqi aktlar barədə izahedici və məlumatlandırıcı yenilikləri Agentliyin razılığı ilə kütləvi informasiya vasitələri ilə mütəmadi olaraq operativ şəkildə əhaliyə təqdim etmək;
+3.1.9. Mərkəzdə göstərilən xidmətlərlə əlaqədar aidiyyəti normativ hüquqi aktlar barədə izahedici və məlumatlandırıcı yenilikləri Agentliyin razılığı ilə mediada mütəmadi olaraq operativ şəkildə əhaliyə təqdim etmək;[^4]
 3.1.10. dövlət və kommersiya sirrinin, habelə məxfilik rejiminin qorunmasını təmin etmək;
 3.1.11. Mərkəzin fəaliyyətinin təkmilləşdirilməsi üçün müvafiq tədbirlər görmək;
 3.1.12. Mərkəzə ayrılan büdcə vəsaitləri, kreditlər, qrantlar və digər maliyyə vəsaitlərindən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
@@ -56,7 +57,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.2.10. müstəqil ekspertləri və mütəxəssisləri qanunvericiliklə müəyyən edilmiş qaydada öz fəaliyyətinə cəlb etmək barədə Agentliyə təkliflər vermək;
 3.2.11. fəaliyyət istiqamətlərinə aid məsələlərlə bağlı araşdırmalar aparmaq, işçi qruplar, komissiyalar yaratmaq;
 3.2.12. əməkdaşlarının dövlət təltiflərinə və digər mükafatlara təqdim edilməsi, onların həvəsləndirilməsi üçün Agentliyə təkliflər vermək;
-3.2.12-1. sahibkarlıq fəaliyyəti ilə məşğul olmaq, təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;[^4]
+3.2.12-1. sahibkarlıq fəaliyyəti ilə məşğul olmaq, təsərrüfat cəmiyyətləri yaratmaq və ya onlarda iştirak etmək;[^5]
 3.2.13. Mərkəzin Nizamnaməsi ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
 4. Mərkəzin idarə olunması
 4.1. Mərkəz öz fəaliyyətində mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
@@ -71,7 +72,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 4.6.4. xalis aktivlərinin 25 faizindən artıq olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Mərkəzin aktivlərinin 5 faizini və daha çox hissəsini təşkil edən əqdin bağlanılması haqqında Agentliyin razılığı ilə, 5 faizinədək hissəsini təşkil edən əqdin bağlanılması haqqında isə müstəqil qərar qəbul edir;
 4.6.5. cari və operativ məsələlər barədə Agentliyi məlumatlandırır;
 4.6.6. Mərkəzə ayrılan büdcə vəsaitindən, kredit, qrant və digər maliyyə vəsaitindən təyinatı üzrə səmərəli istifadə olunmasını təmin edir;
-4.6.7. Mərkəzin strukturuna, əməyin ödənişi fonduna, işçilərin say həddinə və onların əməkhaqlarının məbləğinə (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin), o cümlədən Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sisteminin müəyyənləşdirilməsinə dair Agentliyə təkliflər verir;[^5]
+4.6.7. Mərkəzin strukturuna, əməyin ödənişi fonduna, işçilərin say həddinə və onların əməkhaqlarının məbləğinə (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin), o cümlədən Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sisteminin müəyyənləşdirilməsinə dair Agentliyə təkliflər verir;[^6]
 4.6.8. Mərkəzin cari fəaliyyətinə rəhbərlik edir və onu təmsil edir;
 4.6.9. Mərkəzin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.6.10. Mərkəzin fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
@@ -79,8 +80,8 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 4.6.12. Mərkəzin işçiləri barədə həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi barədə Agentliyə təkliflər verir;
 4.6.13. Mərkəzin əmlakından Mərkəzin Nizamnaməsində nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
 4.6.14. Mərkəzin Nizamnaməsi ilə müəyyən edilmiş səlahiyyətləri çərçivəsində Mərkəzin adından əməliyyatlar aparır, müqavilələr bağlayır və onların yerinə yetirilməsini təmin edir;
-4.6.14-1. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində Mərkəzin Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;[^6]
-4.6.15. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^7]
+4.6.14-1. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində Mərkəzin Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;[^7]
+4.6.15. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^8]
 4.6.16. fəaliyyət istiqamətləri üzrə dövlət sirrinin və məxfilik rejiminin, həmçinin qanunla qorunan digər məlumatların mühafizəsi üçün zəruri tədbirlər görür;
 4.6.17. Mərkəzdə kargüzarlıq və arxiv işinin aparılmasını təmin edir;
 4.6.18. Mərkəzdə vətəndaşların qəbulunu və müraciətlərinə baxılmasını təmin edir.
@@ -91,7 +92,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 5.3. Mərkəz öz əmlakından yalnız Mərkəzin Nizamnaməsi ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir.
 5.4. Mərkəz balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.5. Bu Nümunəvi Nizamnamənin 5.4-cü bəndi nəzərə alınmaqla, Mərkəz əmlakı üzərində sahiblik və istifadə hüquqlarını məqsədlərinə uyğun olaraq sərbəst, sərəncam vermək hüququnu isə Agentliklə razılaşdırmaqla həyata keçirir.
-5.5-1. Mərkəzin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin qərarı ilə dövlət büdcəsinə köçürülə bilər.[^8]
+5.5-1. Mərkəzin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin qərarı ilə dövlət büdcəsinə köçürülə bilər.[^9]
 5.6. Mərkəz mülkiyyətində və istifadəsində olan əmlakın saxlanılması, qorunması və ondan səmərəli istifadə edilməsi üçün məsuliyyət daşıyır. Mərkəzin əmlakının idarə olunması ilə bağlı fəaliyyətinə nəzarəti Agentlik həyata keçirir.
 6. Mərkəzin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Mərkəzin fəaliyyətinə nəzarəti Nazirlik, həmçinin Nizamnaməsi ilə müəyyən edilmiş qaydada Agentlik həyata keçirir.
@@ -106,15 +107,17 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2022-ci il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 182)
 2. 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 19 avqust 2022-ci il, № 176, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 993)
+3. 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 237)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 58 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsi”nin 1.8-ci bəndinin birinci cümləsində “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti” sözləri ilə əvəz edilmişdir.
 [^2]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsində 2-ci hissənin adından “məqsədi və” sözləri çıxarılmışdır.
 [^3]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinin 2.1-ci bəndi ləğv edilmişdir.
-[^4]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinə yeni məzmunda 3.2.12-1-ci yarımbənd əlavə edilmişdir.
-[^5]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinin 4.6.7-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^4]: 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsi”nin 3.1.9-cu yarımbəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^5]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinə yeni məzmunda 3.2.12-1-ci yarımbənd əlavə edilmişdir.
+[^6]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinin 4.6.7-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.6.7. Mərkəzin strukturu, ştat cədvəli və işçilərin say həddi, xərçlər smetası ilə bağlı Agentliyə təkliflər verir;
-[^6]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinə yeni məzmunda 4.6.14-1-ci yarımbənd əlavə edilmişdir.
-[^7]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinin 4.6.15-ci yarımbəndində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
-[^8]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinə yeni məzmunda 5.5-1-ci bənd əlavə edilmişdir.
+[^7]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinə yeni məzmunda 4.6.14-1-ci yarımbənd əlavə edilmişdir.
+[^8]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinin 4.6.15-ci yarımbəndində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
+[^9]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “DOST” mərkəzlərinin Nümunəvi Nizamnaməsinə yeni məzmunda 5.5-1-ci bənd əlavə edilmişdir.

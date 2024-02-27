@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Dövlət mülkiyyətində olan və ya dövlət vəsaiti hesabına yaradılan tədqiqat infrastrukturundan tədqiqatçıların istifadəsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasında innovativ inkişaf sahəsində koordinasiyanın təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 10 yanvar tarixli 881 nömrəli Sərəncamının 3.4-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -43,21 +44,21 @@ NÜMUNƏVİ FORMASI
 № _______
 ________________________________ ________________________
 (müqavilənin bağlanıldığı yer) (gün, ay, il)
-Bundan sonra “İcraçı” adlandırılacaq _______________________________________________
+Bundan sonra “İcraçı” adlandırılacaq ____________________________________________
 (tədqiqat infrastrukturunun adı)
-onun rəhbəri _______________________________________ şəxsində bir tərəfdən və bundan
+onun rəhbəri ____________________________________ şəxsində bir tərəfdən və bundan
 (vəzifəsi, adı, atasının adı və soyadı)
-sonra “Sifarişçi” adlandırılacaq tədqiqatçı ___________________________________________
+sonra “Sifarişçi” adlandırılacaq tədqiqatçı _______________________________________
 (Sifarişçinin adı, atasının adı və soyadı)
-___________________________________ digər tərəfdən (bundan sonra – Tərəflər), aşağıdakı şərtlərlə bu müqaviləni (bundan sonra – Müqavilə) bağladılar:
+_______________________________ digər tərəfdən (bundan sonra – Tərəflər), aşağıdakı şərtlərlə bu müqaviləni (bundan sonra – Müqavilə) bağladılar:
 1. Müqavilənin predmeti
-1.1. Müqaviləyə əsasən İcraçı _________________________________________________
+1.1. Müqaviləyə əsasən İcraçı _______________________________________________
 (İcraçının avadanlığının
-________________________________________________________________________________
+______________________________________________________________________________
 yerləşdiyi şöbənin, laboratoriyanın adı)
-____________________________________________ avadanlığın (bundan sonra – avadanlıq)
+_________________________________________ avadanlığın (bundan sonra – avadanlıq)
 (avadanlığın adı)
-“______________________________________________________________________________”
+“_____________________________________________________________________________”
 (elmi tədqiqat layihəsinin adı)
 mövzusunda elmi tədqiqat layihəsinin aparılması məqsədilə həmin avadanlıqdan Sifarişçinin müddətli istifadəsinin təmin edilməsi üzrə xidmətlər göstərməyi, Sifarişçi isə həmin xidmətlərə görə Müqavilə ilə müəyyən edilmiş məbləğdə və qaydada İcraçıya xidmət haqqı ödəməyi öhdəsinə götürür.
 1.2. Avadanlıqdan istifadə üzrə göstərilən bütün xidmətlər İcraçının mütəxəssisləri tərəfindən həyata keçirilir.
@@ -90,7 +91,7 @@ Avadanlıqdan Sifarişçi tərəfindən istifadə olunması
 3.4.2. Müqavilədə nəzərdə tutulmuş miqdarda, müddətdə və qaydada xidmət haqqını ödəmək;
 3.4.3. avadanlığa münasibətdə istehsalçı tərəfindən tələb olunan istismar qaydalarına əməl etmək;
 3.4.4. avadanlığın yerləşdiyi otaqda əməyin mühafizəsi, texniki təhlükəsizlik, yanğın və elektrik təhlükəsizliyi qaydalarına riayət etmək;
-3.4.5. İcraçının avadanlığından istifadə etməklə əldə olunan elmi nəticələri elmi nəşrlərdə, kütləvi informasiya vasitələrində, reklam və digər çap materiallarında dərc etdirərkən həmin elmi nəticələrin İcraçının avadanlığından istifadə etməklə əldə edilməsini göstərmək.
+3.4.5. İcraçının avadanlığından istifadə etməklə əldə olunan elmi nəticələri elmi nəşrlərdə, mediada, reklam və digər çap materiallarında dərc etdirərkən həmin elmi nəticələrin İcraçının avadanlığından istifadə etməklə əldə edilməsini göstərmək.[^1]
 4. Tərəflərin məsuliyyəti
 4.1. Tərəflər Müqavilə üzrə öhdəliklərinin icra edilməməsi və ya lazımi qaydada icra edilməməsinə görə məsuliyyət daşıyırlar.
 4.2. İcraçı Müqavilə üzrə öhdəliklərini tam həcmdə icra etmədikdə, öhdəliklərinin icra edilməmiş hissəsinə görə xidmət haqqını Sifarişçiyə qaytarır.
@@ -115,3 +116,8 @@ Avadanlıqdan Sifarişçi tərəfindən istifadə olunması
 9.1. Müqavilə eyni hüquqi qüvvəyə malik olan iki nüsxədə tərtib edilməklə, bir nüsxəsi Sifarişçidə, digər nüsxəsi isə İcraçıda saxlanılır.
 10. Tərəflərin məlumatları və bank rekvizitləri
 İcraçı __________________________________ (səlahiyyətli şəxsin vəzifəsi, adı, atasının adı və soyadı; tədqiqat infrastrukturunun bank rekvizitləri) | Sifarişçi __________________________________ (adı, atasının adı, soyadı və əlaqə məlumatları)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 237)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət mülkiyyətində olan və ya dövlət vəsaiti hesabına yaradılan tədqiqat infrastrukturundan tədqiqatçıların istifadəsi Qaydası”na əlavə - “Tədqiqat infrastrukturunun avadanlığından tədqiqatçıların istifadəsi üzrə xidmətlərin göstərilməsi haqqında müqavilənin Nümunəvi Forması”nın 3.4.5-ci yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
