@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin əməkhaqlarının artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 13 yanvar tarixli 3715 nömrəli Sərəncamının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -43,17 +44,18 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 12. | Xadimə | 1007
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 16 yanvar tarixli 11 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
 Bakı Beynəlxalq Multikulturalizm Mərkəzinin işçilərinin aylıq vəzifə maaşlarının
-CƏDVƏLİ
+CƏDVƏLİ[^1]
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 1. | İcraçı direktor | 2732
-2. | Müşavir | 2125
-3. | Baş mühasib | 2001
-4. | Şöbə müdiri | 1946
-5. | Baş məsləhətçi | 1732
-6. | Aparıcı məsləhətçi | 1421
-7. | Məsləhətçi | 1283
-8. | Hüquqşünas, informasiya texnologiyaları üzrə mütəxəssis | 1104
-9. | Avtomobil sürücüsü | 495
+2. | İcraçı direktorun müavini | 2458
+3. | Müşavir | 2125
+4. | Baş mühasib | 2001
+5. | Şöbə müdiri | 1946
+6. | Baş məsləhətçi | 1732
+7. | Aparıcı məsləhətçi | 1421
+8. | Məsləhətçi | 1283
+9. | Hüquqşünas, informasiya texnologiyaları üzrə mütəxəssis | 1104
+10. | Avtomobil sürücüsü | 495
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 16 yanvar tarixli 11 nömrəli Qərarı ilə təsdiq edilmişdir. 4 nömrəli əlavə
 Azərbaycan Respublikası Dini Qurumlarla İş üzrə Dövlət Komitəsinin tabeliyində Mənəvi Dəyərlərin Təbliği Fondunun işçilərinin aylıq vəzifə maaşlarının
 CƏDVƏLİ
@@ -235,3 +237,19 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 9. | Xəzinədar, katibə, kompüter operatoru | 407
 10. | Gözətçi, xidməti otaqları yığışdıran və fəhlə kateqoriyasına aid edilən digər xidmətedici heyət | 374
 Qeyd. *Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 fevral 2024-cü il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 234)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 fevral 2024-cü il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Bakı Beynəlxalq Multikulturalizm Mərkəzinin işçilərinin aylıq vəzifə maaşlarının cədvəli” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
+    1. | İcraçı direktor | 2732
+    2. | Müşavir | 2125
+    3. | Baş mühasib | 2001
+    4. | Şöbə müdiri | 1946
+    5. | Baş məsləhətçi | 1732
+    6. | Aparıcı məsləhətçi | 1421
+    7. | Məsləhətçi | 1283
+    8. | Hüquqşünas, informasiya texnologiyaları üzrə mütəxəssis | 1104
+    9. | Avtomobil sürücüsü | 495
