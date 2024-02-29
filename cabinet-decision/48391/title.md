@@ -165,7 +165,8 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 12.3.13. Azərbaycan Respublikası Əhalisinin Dövlət Reyestrindən vətəndaşlar və vətəndaşlıq vəziyyəti aktlarına dair məlumatlar;
 12.3.14. Azərbaycan Respublikasında müvəqqəti və ya daimi yaşamaq üçün icazə almış, habelə müvəqqəti olma müddəti uzadılmış və ya qaçqın statusu almış əcnəbi və vətəndaşlığı olmayan şəxslərə dair məlumatlar;
 12.3.15. “Elektron məhkəmə” informasiya sistemindən - notariat hərəkətləri ilə bağlı çıxarılmış məhkəmə qərarlarına dair məlumatlar;
-12.3.16. “Elektron icra” informasiya sistemindən - icra qeydlərinə dair məlumatlar.
+12.3.16. “Elektron icra” informasiya sistemindən - icra qeydlərinə dair məlumatlar;
+12.3.17. müştəri vəfat etdikdə onun hesabları və əmanətləri, habelə bank saxlancında olan əmlakı barədə məlumatlar (icraatında olan vərəsəlik işləri üzrə – notariuslara, habelə müvafiq notariat hərəkətlərini icra edən konsulluq idarələrinə münasibətdə).[^6]
 13. İnformasiya sisteminin fəaliyyətinin təşkili
 13.1. İnformasiya sisteminin fəaliyyətinin və təhlükəsizliyinin təşkili, aidiyyəti qurumlarla qarşılıqlı fəaliyyətinin təmini sahib tərəfindən həyata keçirilir.
 13.2. İnformasiya sistemi daxilində informasiya ehtiyatlarından istifadəyə buraxılış həddi sahib tərəfindən müəyyən edilir.
@@ -186,7 +187,8 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2023-cü il, “Xalq” qəzeti, 13 iyul 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1064)
 2. 13 sentyabr 2023-cü il tarixli 321 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 sentyabr 2023-cü il, “Xalq” qəzeti, 16 sentyabr 2023-cü il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1342)
-3. 29 yanvar 2024-cü il tarixli 52 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 yanvar 2024-cü il, “Xalq” qəzeti, 31 yanvar 2024-cü il, № 20)
+3. 29 yanvar 2024-cü il tarixli 52 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 yanvar 2024-cü il, “Xalq” qəzeti, 31 yanvar 2024-cü il, № 20, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 119)
+4. 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 fevral 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 241)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
@@ -194,3 +196,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 13 sentyabr 2023-cü il tarixli 321 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.6-cı yarımbəndinə “arayışlar” sözündən sonra “(məlumatlar)” sözü əlavə edilmişdir.
 [^4]: 13 sentyabr 2023-cü il tarixli 321 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.7-ci yarımbəndində “mülkiyyət hüquqlarının” sözləri “hüquqların” sözü ilə əvəz edilmişdir.
 [^5]: 29 yanvar 2024-cü il tarixli 52 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.10-cu yarımbəndinə “paylarına” sözündən sonra “, habelə kommersiya hüquqi şəxslərinin nizamnamələri və dövlət qeydiyyatı haqqında şəhadətnamələrinə” sözləri əlavə edilmişdir.
+[^6]: 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron notariat” informasiya sistemi haqqında Əsasnamə”nin 12.3.16-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 12.3.17-ci yarımbənd əlavə edilmişdir.

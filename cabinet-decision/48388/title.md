@@ -157,11 +157,11 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 11.3.8. borclu şəxslərin dövlət torpaq kadastrı üzrə torpaq sahələrinin hüquqi statusuna dair məlumatlar;
 11.3.9. borclu hüquqi və fiziki şəxslərin vergi ödəyicisi kimi uçotda olmasına, fəaliyyət sahəsinə, ünvanlarına, hüquqi şəxsin rəhbərinə dair məlumatlar;
 11.3.10. vergi orqanları tərəfindən qaldırılmış iddialar (ərizələr) əsasında qəbul edilmiş məhkəmə qərarları üzrə hüquqi və fiziki şəxslərin borclarına, həmin borclardan ödənilmiş məbləğə dair məlumatlar;
-11.3.11. icra sənədlərinin məcburi icraya yönəldilməsi ilə əlaqədar borcluların bütün növ bank hesablarının qalıqları barədə məlumatlar (hesabın nömrəsi, hesabın növü, hesabdakı vəsaitin miqdarı);
+11.3.11. icra sənədlərinin məcburi icraya yönəldilməsi ilə əlaqədar borcluların banklarda və digər kredit təşkilatlarında saxlancda əmlakının və hesabının mövcudluğu, habelə hesab üzrə qalıqlar barədə məlumatlar (hesabın nömrəsi, hesabın növü, hesabdakı vəsaitin miqdarı); [^2]
 11.3.12. borclu kommersiya hüquqi şəxslərinin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı paylarına dair məlumatlar;
-11.3.13. borclu fiziki şəxslərin dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına dair məlumatlar; [^2]
+11.3.13. borclu fiziki şəxslərin dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına dair məlumatlar; [^3]
 11.3.14. borclu fiziki şəxslərin pensiya, sosial müavinət və ünvanlı dövlət sosial yardım alıb-almamasına dair məlumatlar;
-11.3.15. borclu şəxslər üzrə məcburi dövlət sosial sığorta haqları hesabına alınan müavinətlərə dair məlumatlar; [^3]
+11.3.15. borclu şəxslər üzrə məcburi dövlət sosial sığorta haqları hesabına alınan müavinətlərə dair məlumatlar; [^4]
 11.3.16. borclu şəxslərin əmək müqavilələrinə dair məlumatlar;
 11.3.17. şəxslərin telefon nömrələrinə dair məlumatlar;
 11.3.18. icbari sığorta müqavilələrinə dair məlumatlar;
@@ -197,8 +197,10 @@ Bakı şəhəri, 12 oktyabr 2021-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2023-cü il, “Xalq” qəzeti, 13 iyul 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1064)
 2. 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 10 sentyabr 2023-cü il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1339)
+3. 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 fevral 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 241)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 iyul 2023-cü il tarixli 224 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^2]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.13-cü yarımbəndində “məcburi dövlət sosial sığortası üzrə fərdi uçot sistemində sığortaolunan kimi qeydiyyatda olmasına” sözləri “dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına” sözləri ilə əvəz edilmişdir.
-[^3]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.15-ci yarımbəndinə “sığorta” sözündən sonra “haqları” sözü əlavə edilmişdir.
+[^2]: 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.11-ci yarımbəndində “bütün növ bank hesablarının qalıqları” sözləri “banklarda və digər kredit təşkilatlarında saxlancda əmlakının və hesabının mövcudluğu, habelə hesab üzrə qalıqlar” sözləri ilə əvəz edilmişdir.
+[^3]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.13-cü yarımbəndində “məcburi dövlət sosial sığortası üzrə fərdi uçot sistemində sığortaolunan kimi qeydiyyatda olmasına” sözləri “dövlət sosial sığorta sistemində fərdi uçotunun olub-olmamasına” sözləri ilə əvəz edilmişdir.
+[^4]: 8 sentyabr 2023-cü il tarixli 318 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektron icra” informasiya sistemi haqqında Əsasnamə”nin 11.3.15-ci yarımbəndinə “sığorta” sözündən sonra “haqları” sözü əlavə edilmişdir.

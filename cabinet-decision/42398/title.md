@@ -93,7 +93,7 @@ QAYDALARI
 3.3.2. iri və orta sahibkarlıq subyektlərində;[^2]
 3.3.3. illik maliyyə hesabatlarını və ya birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını dərc edən “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1.2.1-ci maddəsində göstərilən publik hüquqi şəxslərdə.
 3.4. Bu Qaydaların 3.2.2-ci yarımbəndində göstərilən sertifikatı əldə etmiş peşəkar mühasiblər aşağıdakı təşkilatlarda baş mühasib vəzifəsini tuta bilərlər:
-3.4.1. ictimai əhəmiyyətli qurumlarda;
+3.4.1. ictimai əhəmiyyətli qurumlarda (maliyyə bazarlarını tənzimləyən qanunlarda müəyyən edilən tələblər nəzərə alınmaqla); [^3]
 3.4.2. illik maliyyə hesabatlarını və ya birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını dərc edən “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1.1-ci maddəsində göstərilən publik hüquqi şəxslərdə;
 3.4.3. bu Qaydaların 3.3-cü bəndində göstərilən mühasibat uçotu subyektlərində.
 3.5. Bu Qaydaların 3.2.3-cü yarımbəndində göstərilən sertifikatı əldə etmiş peşəkar mühasiblər yerli xərclərdən maliyyələşdirilən büdcə təşkilatlarında baş mühasib vəzifəsini tuta bilərlər.
@@ -164,3 +164,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.1-ci yarımbəndində “, kiçik və orta” sözləri “və kiçik” sözləri ilə əvəz edilmişdir.
 [^2]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.2-ci yarımbəndinə “iri” sözündən sonra “və orta” sözləri əlavə edilmişdir.
+[^3]: 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.4.1-ci yarımbəndinə “qurumlarda” sözündən sonra “(maliyyə bazarlarını tənzimləyən qanunlarda müəyyən edilən tələblər nəzərə alınmaqla)” sözləri əlavə edilmişdir.
