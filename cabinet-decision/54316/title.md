@@ -1,8 +1,9 @@
+lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Azərbaycan Yerüstü Nəqliyyat Agentliyinin nəzarət funksiyasını yerinə yetirən əməkdaşlarının xidməti geyim formasının, fərqləndirmə nişanlarının təsviri və onların daşınması qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Yerüstü Nəqliyyat Agentliyinin fəaliyyətinin təmin edilməsi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin fəaliyyətinin təmin edilməsi haqqında” 2011-ci il 20 iyul tarixli 472 nömrəli, “Sumqayıt şəhərində avtomobil nəqliyyatı ilə sərnişin daşınması sahəsində idarəetmənin təkmilləşdirilməsi haqqında” 2015-ci il 7 dekabr tarixli 704 nömrəli və “Gəncə şəhərində avtomobil nəqliyyatı ilə sərnişin daşınması sahəsində idarəetmənin təkmilləşdirilməsi haqqında” 2016-cı il 25 yanvar tarixli 750 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 sentyabr tarixli 1842 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Azərbaycan Yerüstü Nəqliyyat Agentliyinin nəzarət funksiyasını yerinə yetirən əməkdaşlarının xidməti geyim formasının, fərqləndirmə nişanlarının təsviri və onların daşınması qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 27 may 2023-cü il
@@ -80,3 +81,8 @@ Jilet
 Şəkil 17. Kişi əməkdaşlar üçün ayaqqabı | Şəkil 18. Kişi əməkdaşlar üçün çəkmə
 Şəkil 19. Qadın əməkdaşlar üçün ayaqqabı | Şəkil 20. Qadın əməkdaşlar üçün uzunboğaz qış çəkməsi
 Şəkil 21. Kişi corabı | Şəkil 22. Qadın əməkdaşlar üçün dəri rəngli neylon corab və qara rəngli yarımyun corab
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 fevral 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 231)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 fevral 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
