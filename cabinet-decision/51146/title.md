@@ -17,7 +17,7 @@ QAYDASI
 2. Əsas anlayışlar
 2.1. Bu Qaydada istifadə edilən əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. Reyestr – Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemində şəhid və şəhid ailəsi statusu almış şəxslər barəsində formalaşdırılan elektron sənədlərdən və ya sənədlər toplusundan (sənədləşdirilmiş informasiyadan) ibarət informasiya ehtiyatı;
-2.1.2. iştirakçı – Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi və yerli icra hakimiyyəti orqanları;
+2.1.2. iştirakçı – Azərbaycan Respublikasının Müdafiə Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti, Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi və yerli icra hakimiyyəti orqanları;[^1]
 2.1.3. istifadəçi – normativ hüquqi aktlarla müəyyən edilmiş qaydada Reyestrdən informasiya əldəetmə və ya informasiyadan istifadə hüququ verilmiş dövlət orqanları (qurumları), yerli özünüidarəetmə orqanları, hüquqi və ya fiziki şəxslər;
 2.1.4. sahib – normativ hüquqi aktlarla müəyyən edilmiş qaydada Reyestr üzərində sahiblik və istifadə hüququnu həyata keçirən, habelə sistemin aparılmasını təmin edən Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi.
 2.2. Bu Qaydada istifadə olunan digər anlayışlar Azərbaycan Respublikasının normativ hüquqi aktlarında müəyyən edilmiş mənaları ifadə edir.
@@ -65,10 +65,16 @@ QAYDASI
 2. fərdi identifikasiya nömrəsi (FİN-i);
 3. şəhid statusu almış şəxslə qohumluq əlaqəsi;
 4. şəhid ailəsi statusunu təsdiq edən vəsiqənin nömrəsi və verilməsi tarixi.
-6.2. Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti və Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti bu Qaydanın 6.1-ci bəndində nəzərdə tutulan məlumatların kağız və elektron daşıyıcılarda Reyestrin sahibinə təqdim olunmasını təmin etməlidirlər.
+6.2. Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti, Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti bu Qaydanın 6.1-ci bəndində nəzərdə tutulan məlumatların kağız və elektron daşıyıcılarda Reyestrin sahibinə təqdim olunmasını təmin etməlidirlər.[^2]
 7. Reyestrdən istifadə
 7.1. Reyestrin istifadəçilərinin Reyestrdən istifadəsi onların informasiya ehtiyatları və sistemləri Qaydaların 4-cü hissəsinə uyğun olaraq Reyestrə inteqrasiya edildikdən sonra məlumat mübadiləsinin həyata keçirilməsi yolu ilə təmin edilir.
 7.2. Hüquqi və fiziki şəxslər Reyestrdə olan açıq məlumatlarla tanış ola bilərlər.
 7.3. Reyestrin sahibi Reyestrin istifadəçilərinin Reyestrə girişini aşağıdakı hallarda məhdudlaşdırır:
 7.3.1. reyestrə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 7.3.2. bu Qayda ilə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 fevral 2024-cü il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 mart 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 fevral 2024-cü il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhid və şəhid ailəsi statusu almış şəxslərin reyestrinin aparılması Qaydası”nın 2.1.2-ci yarımbəndindən “Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti,” sözləri çıxarılmışdır.
+[^2]: 28 fevral 2024-cü il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhid və şəhid ailəsi statusu almış şəxslərin reyestrinin aparılması Qaydası”nın 6.2-ci bəndində (birinci halda) “və” sözü vergül işarəsi ilə əvəz olunmuşdur və həmin bəndə “Kəşfiyyat Xidməti” sözlərindən sonra “və Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti” sözləri əlavə edilmişdir.
