@@ -29,7 +29,7 @@ Bakı şəhəri, 13 fevral 2021-ci il
 2.1.1. istifadəçi – normativ hüquqi aktlarla müəyyən edilmiş qaydada ESTİS-dən informasiya əldə etmək və ya istifadə etmək hüququ verilmiş dövlət orqanları (qurumları), yerli özünüidarəetmə orqanları, hüquqi və fiziki şəxslər;
 2.1.2. iştirakçı – ESTİS-in informasiya proseslərində iştirak edən dövlət orqanları (qurumları);
 2.1.3. sahib – normativ hüquqi aktlarla müəyyən edilmiş qaydada ESTİS üzərində sahiblik və istifadə hüququnu həyata keçirən, habelə sistemin aparılmasını təmin edən Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi;
-2.1.4. operator – sahibin normativ hüquqi aktlarla müəyyən edilən həcmdə və şərtlərlə ESTİS-in fəaliyyətinin həyata keçirilməsi sahəsində hüquq və vəzifələrini həvalə etdiyi Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxs;
+2.1.4. operator – sahibin normativ hüquqi aktlarla müəyyən edilən həcmdə və şərtlərlə ESTİS-in fəaliyyətinin həyata keçirilməsi sahəsində hüquq və vəzifələrini həvalə etdiyi Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin tabeliyində olan “İnnovasiyalar Mərkəzi” Məhdud Məsuliyyətli Cəmiyyət;[^1]
 2.1.5. elektron kabinet – istifadəçilərin (fiziki və hüquqi şəxslər istisna olmaqla) bu Əsasnamə ilə müəyyən edilmiş funksiyalar çərçivəsində, Vahid Giriş Sistemi (“ASAN Login”) ilə eyniləşdirilməklə, ESTİS-ə daxil olmasına və istifadəsinə imkan verən, həmçinin sahib və operator ilə qarşılıqlı əlaqəsini təmin edən fərdi elektron səhifə.
 2.2. Bu Əsasnamədə istifadə olunan digər anlayışlar Azərbaycan Respublikasının Su Məcəlləsində, “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda, Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nda (bundan sonra – Qaydalar), eləcə də Azərbaycan Respublikasının digər normativ hüquqi aktlarında nəzərdə tutulmuş mənaları ifadə edir.
 3. ESTİS-in fəaliyyətinin prinsipləri
@@ -128,3 +128,8 @@ Bakı şəhəri, 13 fevral 2021-ci il
 10.4. Sahib istifadəçinin ESTİS-in məlumatlarına giriş hüquqlarını aşağıdakı hallarda məhdudlaşdırır:
 10.4.1. ESTİS-ə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 10.4.2. bu Əsasnamə ilə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1 mart 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 mart 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 mart 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron su təsərrüfatı” informasiya sistemi haqqında Əsasnamə”nin 2.1.4-cü yarımbəndində “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxs” sözləri “İnnovasiyalar Mərkəzi” Məhdud Məsuliyyətli Cəmiyyət” sözləri ilə əvəz edilmişdir.
