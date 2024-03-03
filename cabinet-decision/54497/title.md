@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2016-cı il 16 dekabr tarixli 467-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 23 fevral tarixli 1268 nömrəli Fərmanının 1.2.5-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Nəqliyyat vasitələrinin parklanmasına görə ödənişin məbləği” təsdiq edilsin (əlavə olunur).
 2. Bu Qərar dövlət avtomobil yollarında təşkil edilmiş parklanma yerlərinə şamil edilir.
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 4. Bu Qərar dərc edildiyi tarixdən 30 (otuz) gün sonra qüvvəyə minir.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
@@ -54,3 +54,8 @@ Bu zona Pərviz Səmədov küçəsi istiqamətində həmin küçənin Təbriz k�
 Bu zona Şah İsmayıl Xətai prospekti ilə Nizami Gəncəvi prospektinin kəsişməsindən Şah İsmayıl Xətai prospekti istiqamətində Məhsəti Gəncəvi prospekti ilə kəsişməyədək, Məhsəti Gəncəvi prospekti istiqamətində Nizami Gəncəvi prospekti ilə kəsişməyədək, Nizami Gəncəvi prospekti istiqamətində 28 May küçəsi ilə kəsişməyədək, 28 May küçəsi istiqamətində Təbriz küçəsi ilə kəsişməyədək, Təbriz küçəsi ilə Bağmanlar küçəsinin kəsişməsindən həmin küçənin İsmət Qayıbov küçəsi ilə kəsişməsinədək, İsmət Qayıbov küçəsi istiqamətində Fətulla Həsənov küçəsi ilə kəsişməyədək, Fətulla Həsənov küçəsi istiqamətində Bəxtiyar Əliyev küçəsi ilə kəsişməyədək, Bəxtiyar Əliyev küçəsi istiqamətində Əziz Əliyev prospekti ilə kəsişməyədək, Əziz Əliyev prospekti istiqamətində Nizami Gəncəvi prospekti ilə kəsişməyədək olan ərazini əhatə edir.
 3.3. II zona
 Bu zona digər zonaların sərhədləri ilə əhatə olunmayan əraziləri əhatə edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 328)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.

@@ -1,3 +1,4 @@
+lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 “Limanlarda qanunsuz müdaxilə aktı zamanı təhlükəsizliyin təmin edilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dəniz limanları haqqında” Azərbaycan Respublikasının 2014-cü il 18 aprel tarixli 945-IVQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli 395 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə”də dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 14 may tarixli 161 nömrəli Fərmanının 1.1.9-cu yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -85,12 +86,14 @@ QAYDASI
 4.11.1. müvafiq tədbirlərin görülməsi üçün liman idarəsini limanda qanunsuz müdaxilə aktları haqqında vaxtında məlumatlandırmaq;
 4.11.2. Agentliyin, hüquq-mühafizə orqanlarının və liman idarəsinin qanunsuz müdaxilə aktlarından müdafiə sahəsində göstərişlərini yerinə yetirmək;
 4.11.3. limanda asayişə riayət etmək.
-5. Yekun müddəa
+5. Yekun müddəa[^2]
 5.1. Bu Qaydada dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ-hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 avqust 2019-cu il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 avqust 2019-cu il, № 180, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 8, maddə 1466)
 2. 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 555)
+3. 3 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 328)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 avqust 2019-cu il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Limanlarda qanunsuz müdaxilə aktı zamanı təhlükəsizliyin təmin edilməsi Qaydası”nın 2.1-ci bəndinin birinci cümləsində “Dövlət Dəniz Administrasiyasına (bundan sonra – Administrasiya)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinə (bundan sonra – Agentlik)” sözləri ilə, ikinci cümləsində, 2.2-ci bəndinin birinci və ikinci cümlələrində, 2.3-cü, 2.4-cü, 4.2-ci bəndlərində, 4.3-cü bəndinin birinci cümləsində, 4.7-ci, 4.9-cu bəndlərində və 4.8.3-cü, 4.8.4-cü, 4.10.6-cı, 4.10.7-ci, 4.11.2-ci yarımbəndlərində ismin müvafiq hallarında “Administrasiya” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
     18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Limanlarda qanunsuz müdaxilə aktı zamanı təhlükəsizliyin təmin edilməsi Qaydası”nın 2.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə əvəz edilmişdir.
+[^2]: 3 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Limanlarda qanunsuz müdaxilə aktı zamanı təhlükəsizliyin təmin edilməsi Qaydası”nın 5-ci hissəsi ləğv edilmişdir.

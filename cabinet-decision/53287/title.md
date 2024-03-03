@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Nəqliyyat vasitələrinin şüşələrinə örtüklərin çəkilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 23 fevral tarixli 269-VIQD nömrəli Qanununun tətbiqi və “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 12 aprel tarixli 1311 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Nəqliyyat vasitələrinin şüşələrinə örtüklərin çəkilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 3. Bu Qərar dərc edildiyi tarixdən 30 (otuz) gün sonra qüvvəyə minir.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
@@ -32,3 +33,8 @@ Bu Qayda “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununa 
 3.7. Örtüklərin çəkilməsi (quraşdırılması) zamanı yol hərəkəti iştirakçılarına xəsarət yetirə və hərəkət üçün təhlükə yarada bilən amillərə yol verilməməlidir.
 4. Nəqliyyat vasitələrinin şüşələrinə örtüklərin çəkilməsi qaydasına əməl edilməsinə nəzarət
 Nəqliyyat vasitələrinin şüşələrinə örtüklərin çəkilməsi qaydasının pozulması Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsi ilə müəyyən edilmiş qaydada məsuliyyətə səbəb olur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 328)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
