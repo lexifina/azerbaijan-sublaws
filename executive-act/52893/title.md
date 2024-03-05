@@ -1,5 +1,4 @@
-AZƏRBAYCAN RESPUBLİKASI
-ELM VƏ TƏHSİL NAZİRLİYİNİN
+AZƏRBAYCAN RESPUBLİKASI ELM VƏ TƏHSİL NAZİRLİYİNİN
 KOLLEGİYASININ QƏRARI
 № KQ-08
 Bakı şəhəri | “30” noyabr 2022-ci il
@@ -28,6 +27,11 @@ Azərbaycan Respublikası Təhsil Nazirliyinin Azərbaycan Respublikasının Elm
 1.7. 5.8-ci bənddə “Azərbaycan Respublikası təhsil nazirliyinə” sözləri “Nazirliyə” sözü ilə əvəz edilsin;
 1.8. 6.3-cü bənddə “Təhsil Nazirinin” sözləri “elm və təhsil nazirinin” sözləri ilə əvəz edilsin;
 1.9. 6.6-cı bənddə “Azərbaycan Respublikası Təhsil Nazirliyinə” sözləri “Nazirliyə” sözü ilə əvəz edilsin.
-2. Azərbaycan Respublikası Təhsil Nazirliyinin Kollegiyasının 2017-ci il 15 noyabr tarixli 5/2 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsil müəssisələrinin bakalavriat və magistratura səviyyələrində, əsas (baza ali) tibb təhsilində təhsilalanların köçürülməsi, xaric edilməsi, bərpa olunması və akademik məzuniyyət götürülməsinə dair Qaydalar”ın 1.8-ci (hər iki halda), 2.9-cu, 2.10-cu, 2.11-ci (hər iki halda), 2.12-ci, 2.13-cü, 4.2-ci, 4.3-cü, 5.2-ci (hər iki halda) bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Təhsil Nazirliyinin Kollegiyasının 2017-ci il 15 noyabr tarixli 5/2 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsil müəssisələrinin bakalavriat və magistratura səviyyələrində, əsas (baza ali) tibb təhsilində təhsilalanların köçürülməsi, xaric edilməsi, bərpa olunması və akademik məzuniyyət götürülməsinə dair Qaydalar”ın 1.8-ci (hər iki halda), 2.9-cu, 2.10-cu, 2.11-ci (hər iki halda), 2.12-ci, 2.13-cü, 4.2-ci, 4.3-cü, 5.2-ci (hər iki halda) bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilsin.[^1]
 3. Azərbaycan Respublikası Təhsil Nazirliyinin Kollegiyasının 2018-ci il 28 dekabr tarixli 8/1 nömrəli Qərarı ilə təsdiq edilmiş “Ümumi təhsil pilləsində təhsilalanların attestasiyasının (məktəbdaxili qiymətləndirmənin) aparılması Qaydası”nın 5.5-ci və 6.5-ci bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Təhsil Nazirliyinin Kollegiyasının 2019-cu il 13 mart tarixli KQ-06 nömrəli Qərarı ilə təsdiq edilmiş “Peşə təhsili pilləsində təhsilalanların attestasiyasının aparılması Qaydası”nın 4.3.2.4-cü yarımbəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilsin.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 fevral 2024-cü il tarixli KQ-02 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402210002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 fevral 2024-cü il tarixli KQ-02 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202402210002, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 mart 2024-cü il) ilə 2-ci bənd ləğv edilmişdir.
