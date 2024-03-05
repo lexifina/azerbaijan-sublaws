@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin yaradılması və fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, beynəlxalq təcrübə nəzərə alınmaqla hüququn müxtəlif sahələri üzrə islahatların həyata keçirilməsi, normayaratma fəaliyyətinin keyfiyyətinin yüksəldilməsi məqsədilə qərara alıram:
@@ -5,7 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
 3. Azərbaycan Milli Elmlər Akademiyasının strukturuna daxil olan Hüquq və İnsan Haqları İnstitutu “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzi” publik hüquqi şəxsin (bundan sonra – Mərkəz) tabeliyində “Hüquq və İnsan Haqları İnstitutu” publik hüquqi şəxsə (bundan sonra – İnstitut) çevrilməklə yenidən təşkil edilsin.
 4. Müəyyən edilsin ki:
-4.1. Mərkəz normayaratma fəaliyyətinin keyfiyyətinin yüksəldilməsi, dövlət orqanları (qurumları) əməkdaşlarının hüquq normalarının tətbiqi sahəsində bilik, bacarıq və səriştələrinin inkişaf etdirilməsi, hüquqi maarifləndirmə, hüquqi ekspertizasının keçirilməsi və hüquqi tənzimləmənin təsirinin qiymətləndirilməsi, habelə qabaqcıl beynəlxalq təcrübə nəzərə alınmaqla Azərbaycan Respublikasında hüquqi islahatların həyata keçirilməsinə dair təkliflər hazırlanması və bunlarla bağlı işlərin səmərəli əlaqələndirilməsi sahəsində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir;
+4.1. Mərkəz normativ hüquqi aktların keyfiyyətinin artırılması, dövlət orqanları (qurumları) əməkdaşlarının hüquq normalarının tətbiqi sahəsində bilik, bacarıq və səriştələrinin inkişaf etdirilməsi, hüquqi maarifləndirmə, hüquqi ekspertizasının keçirilməsi və hüquqi tənzimləmənin təsirinin qiymətləndirilməsi, habelə qabaqcıl beynəlxalq təcrübə nəzərə alınmaqla Azərbaycan Respublikasında hüquqi islahatların həyata keçirilməsinə dair təkliflər hazırlanması və bunlarla bağlı işlərin səmərəli əlaqələndirilməsi sahəsində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir;[^1]
 4.2. Mərkəzin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün sədr də daxil olmaqla 5 (beş) üzvdən ibarət Müşahidə Şurası yaradılır;
 4.3. Mərkəzin fəaliyyətinə cari rəhbərliyi Mərkəzin Müşahidə Şurasının vəzifəyə təyin və vəzifədən azad etdiyi İcraçı direktor həyata keçirir;
 4.4. Mərkəzin Nizamnamə Fondu 100,0 (yüz) min manatdır və dövlət büdcəsinin vəsaiti hesabına formalaşır;
@@ -45,7 +46,7 @@ Bakı şəhəri, 19 may 2022-ci il
  | Azərbaycan Respublikası Prezidentinin 2022-ci il 19 may tarixli 1685 nömrəli Fərmanı ilə təsdiq edilmişdir
 Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi
 1. Ümumi müddəalar
-1.1. Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzi (bundan sonra — Mərkəz) normayaratma fəaliyyətinin keyfiyyətinin yüksəldilməsi, dövlət orqanları (qurumları) əməkdaşlarının hüquq normalarının tətbiqi sahəsində bilik, bacarıq və səriştələrinin inkişaf etdirilməsi, hüquqi maarifləndirmə, hüquqi ekspertizanın aparılması və hüquqi tənzimləmənin təsirinin qiymətləndirilməsi, habelə qabaqcıl beynəlxalq təcrübə nəzərə alınmaqla Azərbaycan Respublikasında hüquqi islahatların həyata keçirilməsinə dair təkliflər hazırlanması və bunlarla bağlı işlərin səmərəli əlaqələndirilməsi sahəsində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir.
+1.1. Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzi (bundan sonra — Mərkəz) normativ hüquqi aktların keyfiyyətinin artırılması, dövlət orqanları (qurumları) əməkdaşlarının hüquq normalarının tətbiqi sahəsində bilik, bacarıq və səriştələrinin inkişaf etdirilməsi, hüquqi maarifləndirmə, hüquqi ekspertizanın aparılması və hüquqi tənzimləmənin təsirinin qiymətləndirilməsi, habelə qabaqcıl beynəlxalq təcrübə nəzərə alınmaqla Azərbaycan Respublikasında hüquqi islahatların həyata keçirilməsinə dair təkliflər hazırlanması və bunlarla bağlı işlərin səmərəli əlaqələndirilməsi sahəsində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir. [^2]
 1.2. Mərkəz öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikasının Qanununu, Azərbaycan Respublikasının digər qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.3. Mərkəz öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Mərkəz ümumdövlət və ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. Mərkəz bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
@@ -55,10 +56,11 @@ Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməs
 2. Mərkəzin fəaliyyətinin istiqamətləri
 2.1. Mərkəzin fəaliyyət istiqamətləri aşağıdakılardır:
 2.1.1. normativ hüquqi aktların, inkişaf konsepsiyalarının və məqsədli dövlət proqramlarının layihələrinin hazırlanması və hüquqi ekspertizasının aparılmasında iştirak etmək;
-2.1.2. hüquqi boşluqların və qanunvericilikdə kolliziyaların aşkar edilməsi və aradan qaldırılması üçün qanunvericiliyin inkişafında və təkmilləşdirilməsində iştirak etmək;
+2.1.2. qanunvericiliyin inkişafında və təkmilləşdirilməsində iştirak etmək, o cümlədən hüquqi boşluqların və qanunvericilikdə kolliziyaların aşkar edilməsi və aradan qaldırılması üçün təkliflər vermək;[^3]
 2.1.3. normayaratma fəaliyyətinin effektivliyinin artırılması məqsədilə mövcud normativ hüquqi bazanın monitorinqinin aparılmasında iştirak etmək;
 2.1.4. normativ hüquqi tənzimləmənin təsirinin qiymətləndirilməsinin aparılmasında iştirak etmək;
-2.1.5. Azərbaycan Respublikası Prezidentinin tapşırığı ilə və ya dövlət orqanlarının (qurumlarının) sifarişi əsasında hüquqi islahatlar aparılmasına dair təkliflər vermək;
+2.1.4-1. normativ hüquqi aktların keyfiyyətinin artırılmasında iştirak etmək;[^4]
+2.1.5. Azərbaycan Respublikası Prezidentinin tapşırığı ilə və ya dövlət orqanlarının (qurumlarının) sifarişi əsasında, habelə öz təşəbbüsü ilə hüquqi islahatlar aparılmasına dair təkliflər vermək; [^5]
 2.1.6. hüquqi maarifləndirmə sahəsində tədbirlər görmək;
 2.1.7. bu Nizamnamə ilə müəyyən edilmiş digər istiqamətlərdə fəaliyyət göstərmək.
 3. Mərkəzin vəzifələri və hüquqları
@@ -66,13 +68,15 @@ Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməs
 3.1.1. normativ hüquqi aktların, inkişaf konsepsiyalarının və məqsədli dövlət proqramlarının layihələrinin hazırlanması və hüquqi ekspertizasının aparılmasında iştirak etmək, bu sahədə dövlət orqanlarına (qurumlarına) müqavilə əsasında xidmətlər göstərmək;
 3.1.2. hüquqi aktların hazırlanmasında dövlət orqanlarına (qurumlarına) müqavilə əsasında məsləhət xidmətləri göstərmək;
 3.1.3. hazırlanan hüquqi akt layihələrinin və qüvvədə olan hüquqi aktların qanunvericiliyin təsirinin qiymətləndirilməsinin aparılmasında iştirak etmək;
-3.1.4. Azərbaycan Respublikası Prezidentinin tapşırığı ilə və ya dövlət orqanlarının (qurumlarının) sifarişi əsasında hüquqi islahatlar aparılmasına dair təkliflər hazırlamaq və aidiyyəti üzrə təqdim etmək;
+3.1.3-1. mövcud normativ hüquqi bazanın monitorinqinin aparılması nəticəsində normayaratma fəaliyyətinin effektivliyinin artırılması istiqamətində təkliflər vermək; [^6]
+3.1.3-2. normativ hüquqi aktların keyfiyyətinin artırılması ilə bağlı təkliflər vermək;
+3.1.4. Azərbaycan Respublikası Prezidentinin tapşırığı ilə və ya dövlət orqanlarının (qurumlarının) sifarişi əsasında, habelə öz təşəbbüsü ilə hüquqi islahatlar aparılmasına dair təkliflər hazırlamaq və aidiyyəti üzrə təqdim etmək;
 3.1.5. hüququn müxtəlif sahələri üzrə qabaqcıl beynəlxalq təcrübəni ətraflı araşdırmaq və nəticəsi nəzərə alınmaqla, mövcud normativ hüquqi bazanın təkmilləşdirilməsinə dair təkliflər vermək;
 3.1.6. Azərbaycan Respublikasının və xarici dövlətlərin qanunvericiliyinin müqayisəli hüquqi tədqiqatını aparmaq və nəticəsi nəzərə alınmaqla, hüququn ayrı-ayrı sahələri üzrə inkişaf konsepsiyaları hazırlamaq və aidiyyəti üzrə təqdim etmək;
 3.1.7. məcəllələrin və digər normativ hüquqi aktların elmi-praktiki kommentariyasının hazırlanmasını təşkil etmək;
 3.1.8. məhkəmə-hüquq islahatları sahəsində dövlət siyasətinin formalaşdırılmasına və həyata keçirilməsinə dair təkliflər vermək;
 3.1.9. normativ xarakterli aktlar və mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının “Normativ hüquqi aktlar haqqında” Azərbaycan Respublikası Konstitusiya Qanununun tələbləri gözlənilməklə qəbul edilməsinə nəzarətin həyata keçirilməsində iştirak etmək;
-3.1.10. dövlət orqanlarının (qurumlarının) sifarişi əsasında həmin dövlət orqanlarının (qurumlarının) hüquq sahəsində fəaliyyət göstərən əməkdaşlarının hüquqi biliklərinin və təcrübələrinin artırılması üçün normayaratma fəaliyyəti və hüquq normalarının tətbiqi sahəsində təlimlər keçirmək;
+3.1.10. dövlət orqanlarının (qurumlarının) sifarişi ilə həmin dövlət orqanlarının (qurumlarının) hüquq sahəsində fəaliyyət göstərən əməkdaşlarının hüquqi biliklərinin və təcrübələrinin artırılması üçün normayaratma fəaliyyəti və hüquq normalarının tətbiqi sahəsində müqavilə əsasında təlimlər keçirmək; [^7]
 3.1.11. İnsan Hüquqları üzrə Avropa Məhkəməsinin presedentlərini təhlil etmək və nəticəsindən asılı olaraq təkliflər vermək, habelə aidiyyəti dövlət orqanlarının (qurumlarının) əməkdaşları üçün bu sahədə müqavilə əsasında təlimlər keçirmək;
 3.1.12. hüquqi maarifləndirmə işinin aparılmasında, o cümlədən hüquqi islahatların məzmunu və mahiyyəti barədə ictimaiyyətin məlumatlandırılmasında iştirak etmək;
 3.1.13. hüquqi aktların Azərbaycan dilindən xarici dillərə və xarici dillərdən Azərbaycan dilinə tərcümə edilməsi üzrə xidmətlər göstərmək;
@@ -115,10 +119,10 @@ Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməs
 4.7.1. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və müvafiq sənədlər (o cümlədən Mərkəzin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.7.2. Mərkəzin inkişaf istiqamətlərini, strateji məqsədlərini və planlarını müəyyən etmək;
 4.7.3. Mərkəzin fəaliyyətinə nəzarət etmək;
-4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Mərkəzin strukturunu, əməyin ödənişi fondunu, işçilərinin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
+4.7.4. Mərkəzin strukturunu, əməyin ödənişi fondunu, işçilərinin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, habelə Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^8]
 4.7.5. Azərbaycan Respublikası Prezidentinin razılığı ilə Mərkəzin təsərrüfat cəmiyyətlərinin yaradılması və ya onlarda iştirak barədə, həmçinin Mərkəzin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. Mərkəzin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
-4.7.7. Mərkəzin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
+4.7.7. Mərkəzin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin və tabeliyindəki digər qurumların nizamnamələrini təsdiq etmək; [^9]
 4.7.8. İcraçı direktorun fəaliyyətinə nəzarət etmək və onun fəaliyyətini yoxlamaq;
 4.7.9. Şura üzvlərinin və İcraçı direktorun müraciətlərinə baxmaq və qərar qəbul etmək;
 4.7.10. Mərkəzin fəaliyyətinə dair illik hesabatı dinləmək;
@@ -169,7 +173,7 @@ Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməs
 4.22.12. özünün və Mərkəzin struktur bölmələrinin qanunvericiliyə zidd olan qərarlarını ləğv etmək;
 4.22.13. müəyyən edilmiş struktur, əməyin ödənişi fondu və işçilərin say həddi daxilində Mərkəzin Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq etmək;
 4.22.14. Mərkəz işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil etmək;
-4.22.15. bu Nizamnamədə müəyyən edilmiş hallar istisna olmaqla, Mərkəzin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə Şura ilə razılaşdırmaqla qərarlar qəbul etmək;
+4.22.15. bu Nizamnamədə müəyyən edilmiş hallar istisna olmaqla, Mərkəzin işçilərinin, o cümlədən onun idarə, filial və nümayəndəliklərinin rəhbərlərinin, habelə tabeliyindəki digər qurumların və təsərrüfat cəmiyyətlərinin idarəetmə orqanlarının üzvlərinin vəzifəyə təyin və vəzifədən azad edilməsi, həmçinin onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə Şura ilə razılaşdırmaqla qərarlar qəbul etmək;[^10]
 4.22.16. Mərkəzin əmlakından bu Nizamnamədə nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət etmək;
 4.22.17. bu Nizamnamə ilə müəyyən edilmiş səlahiyyətlər çərçivəsində Mərkəzin adından əməliyyatlar aparmaq, müqavilələr bağlamaq və onların yerinə yetirilməsini təmin etmək;
 4.22.18. Mərkəzin fəaliyyət istiqamətləri ilə bağlı məşvərətçi komitələr və işçi qruplar yaratmaq;
@@ -177,7 +181,7 @@ Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməs
 4.22.20. Mərkəzdə kargüzarlıq və arxiv işinin aparılmasını təmin etmək;
 4.22.21. Mərkəzdə müraciətlərə baxılmanı və vətəndaşların qəbulunu təmin etmək;
 4.22.22. Şuranın səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar vermək.
-5. Mərkəzin nizamnamə fondu, əmlakı və mənfəəti
+5. Mərkəzin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları[^11]
 5.1. Mərkəzin nizamnamə fondu 100,0 (yüz) min manatdır.
 5.2. Mərkəzin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Mərkəz öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir, balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
@@ -194,3 +198,24 @@ Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməs
 7.4. Mərkəz öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Mərkəzin ləğvi və yenidən təşkili
 Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 mart 2024-cü il, “Xalq” qəzeti, 6 mart 2024-cü il, № 51, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 255)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-ci bənddə “normayaratma fəaliyyətinin” sözləri “normativ hüquqi aktların” sözləri ilə, “yüksəldilməsi” sözü “artırılması” sözü ilə əvəz edilmişdir.
+[^2]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 1.1-ci bəndində “normayaratma fəaliyyətinin” sözləri “normativ hüquqi aktların” sözləri ilə, “yüksəldilməsi” sözü “artırılması” sözü ilə əvəz edilmişdir.
+[^3]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 2.1.2-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.1.2. hüquqi boşluqların və qanunvericilikdə kolliziyaların aşkar edilməsi və aradan qaldırılması üçün qanunvericiliyin inkişafında və təkmilləşdirilməsində iştirak etmək;
+[^4]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”na yeni məzmunda 2.1.4-1-ci yarımbəndi əlavə edilmişdir.
+[^5]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 2.1.5-ci və 3.1.4-cü yarımbəndlərinə “sifarişi əsasında” sözlərindən sonra “, habelə öz təşəbbüsü ilə” sözləri əlavə edilmişdir.
+[^6]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”na yeni məzmunda 3.1.3-1-ci və 3.1.3-2-ci yarımbəndləri əlavə edilmişdir.
+[^7]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 3.1.10-cu yarımbənddə “əsasında” sözü “ilə” sözü ilə əvəz edilmişdir və həmin yarımbəndə “tətbiqi sahəsində” sözlərindən sonra “müqavilə əsasında” sözləri əlavə edilmişdir.
+[^8]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 4.7.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Mərkəzin strukturunu, əməyin ödənişi fondunu, işçilərinin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
+[^9]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 4.7.7-ci yarımbəndinə “cəmiyyətlərinin” sözündən sonra “və tabeliyindəki digər qurumların” sözləri əlavə edilmişdir.
+[^10]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 4.22.15-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.22.15. bu Nizamnamədə müəyyən edilmiş hallar istisna olmaqla, Mərkəzin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə Şura ilə razılaşdırmaqla qərarlar qəbul etmək;
+[^11]: 5 mart 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Hüquqi Ekspertiza və Qanunvericilik Təşəbbüsləri Mərkəzinin Nizamnaməsi”nin 5-ci hissənin adında “mənfəəti” sözü “maliyyə fəaliyyətinin əsasları” sözləri ilə əvəz edilmişdir.
