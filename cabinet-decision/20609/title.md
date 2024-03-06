@@ -62,6 +62,7 @@ Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 200
 6. 19 may 2017-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 may 2017-ci il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 5, maddə 985)
 7. 2 avqust 2018-ci il tarixli 338 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 avqust 2018-ci il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №8, maddə 1791)
 8. 26 fevral 2022-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 186)
+9. 6 mart 2024-cü il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 10 mart 2024-cü il, № 53, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 300)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
@@ -69,6 +70,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədən “və Sənaye” sözləri çıxarılmışdır.
     23 avqust 2016-cı il tarixli 312 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “Qiymətli Kağızlar üzrə Dövlət Komitəsinə” sözləri “Maliyyə Bazarlarına Nəzarət Palatasına” sözləri ilə əvəz edilmişdir.
     26 fevral 2022-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin birinci abzasından “, Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə” sözləri çıxarılmışdır.
+    6 mart 2024-cü il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsinin birinci abzasından “və Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatasına” sözləri çıxarılmışdır.
 [^3]: 2 noyabr 2016-cı il tarixli 433 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin dördüncü abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     müvafiq fəaliyyətin həyata keçirilməsi üçün xüsusi razılıq (lisenziya) almış qiymətli kağızlar bazarının peşəkar iştirakçılarını;
