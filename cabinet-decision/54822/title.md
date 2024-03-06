@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Dövlət arxiv xidməti işçilərinin sosial müdafiəsinin gücləndirilməsi və dövlət arxiv xidmətinin maddi-texniki bazasının yaxşılaşdırılması məqsədilə Azərbaycan Respublikası Milli Arxiv İdarəsinin hesabına köçürülən vəsaitdən istifadə Qaydası”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 29 iyun tarixli 574-VIQD nömrəli Qanununun tətbiqi və “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 27 iyul tarixli 168 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 18 avqust tarixli 1812 nömrəli Fərmanının 2.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət arxiv xidməti işçilərinin sosial müdafiəsinin gücləndirilməsi və dövlət arxiv xidmətinin maddi-texniki bazasının yaxşılaşdırılması məqsədilə Azərbaycan Respublikası Milli Arxiv İdarəsinin hesabına köçürülən vəsaitdən istifadə Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 31 iyul 2023-cü il
@@ -75,3 +76,8 @@ AVM – işçinin aylıq vəzifə maaşı;
 7.1. Bu Qaydaya əsasən işçilərə ödənilən vəsaitdən gəlir vergisi, məcburi dövlət sosial sığorta haqqı, işsizlikdən sığorta haqqı və icbari tibbi sığorta haqqı Azərbaycan Respublikasının Vergi Məcəlləsinə, “Sosial sığorta haqqında”, “İşsizlikdən sığorta haqqında” və “Tibbi sığorta haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq tutulur.
 7.2. Vəsaitdən istifadə olunması ilə bağlı digər məsələlər Əsasnaməyə uyğun olaraq həyata keçirilir.
 7.3. Vəsaitdən təyinatı üzrə istifadə edilməməsinə görə vəzifəli şəxslər Azərbaycan Respublikasının Cinayət Məcəlləsinə və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq məsuliyyət daşıyırlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 7 mart 2024-cü il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 294)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

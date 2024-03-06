@@ -1,8 +1,9 @@
+lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Ödənişli arxiv xidmətlərinin siyahısının və onların göstərilməsinə görə xidmət haqlarının məbləği”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 29 iyun tarixli 574-VIQD nömrəli Qanununun tətbiqi və “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 27 iyul tarixli 168 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 18 avqust tarixli 1812 nömrəli Fərmanının 2.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Ödənişli arxiv xidmətlərinin siyahısı və onların göstərilməsinə görə xidmət haqlarının məbləği” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 31 iyul 2023-cü il
@@ -153,7 +154,7 @@ Sıra №-si | Xidmətin adı | Ölçü vahidi | Qiymət (manatla)
 2.3.10. | Sifariş üzrə arxiv sənədləri əsasında sərgilərin təşkili: | sənəd
 1. | 1920-ci ilə qədərki dövr; |  | 27,5
 2. | 1920-ci ildən sonrakı dövr |  | 8,0
-2.3.11. [^1] | Televiziya və radio proqramları üçün aktual mövzular üzrə arxiv materiallarının seçilməsi və sifarişçiyə təqdim edilməsi: | efir vaxtı
+2.3.11. [^2] | Televiziya və radio proqramları üçün aktual mövzular üzrə arxiv materiallarının seçilməsi və sifarişçiyə təqdim edilməsi: | efir vaxtı
 1. | radio; | dəqiqə | 56,0
 2. | televiziya | 85,0
 2.3.12. | Arxiv işi və arxiv sənədləri ilə tanışlıq üçün ekskursiyaların təşkili | saat | 55,0
@@ -197,7 +198,9 @@ Sıra №-si | Xidmətin adı | Ölçü vahidi | Qiymət (manatla)
 3.11. Müraciət edənin təşəbbüsü əsasında sürətləndirilmiş arxiv məlumatının verilməsi, 1-3 iş günü üçün müvafiq xidmət üzrə müəyyən olunmuş xidmət haqqının üç misli, 4-7 iş günü üçün iki misli olmaqla müəyyən edilir.
 3.12.Tərəflər arasında imzalanmış müqaviləyə uyğun olaraq göstərilən xidmətlərin icra müddəti müqavilə əsasında müəyyən edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31)
+1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+2. 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 7 mart 2024-cü il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 294)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ödənişli arxiv xidmətlərinin siyahısı və onların göstərilməsinə görə xidmət haqlarının məbləği”nin 2.3.11-ci yarımbəndinin “Xidmətin adı” sütununda “verilişləri” sözü “proqramları” sözü ilə əvəz edilmişdir.
+[^1]: 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ödənişli arxiv xidmətlərinin siyahısı və onların göstərilməsinə görə xidmət haqlarının məbləği”nin 2.3.11-ci yarımbəndinin “Xidmətin adı” sütununda “verilişləri” sözü “proqramları” sözü ilə əvəz edilmişdir.
