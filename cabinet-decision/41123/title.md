@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Mülki Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 15 dekabr tarixli 918-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 386 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 fevral tarixli 1807 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Tikintisi başa çatmayan binanın yerləşdiyi torpaq sahəsində müvafiq tərkib hissələrin bağlı olduğu payların nisbətini müəyyənləşdirən bölünmə planının razılaşdırılması Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 27 dekabr 2018-ci il
 № 568
@@ -87,3 +87,5 @@ QAYDASI
 5.4. Mülkiyyətçi tərəfindən tərtib edilən bölünmə planı bu Qaydaya uyğun təsdiq edildikdən sonra mülkiyyətçinin bölünmə nəticəsində yaranan paylarının hər birinə mülkiyyət hüququ daşınmaz əmlakın dövlət reyestrində qeydə alınır.
 5.5. Daşınmaz əmlakın dövlət reyestri daşınmaz əmlakın dövlət reyestrində bölünmə nəticəsində yaranan payların hər birinə mülkiyyət hüququnun dövlət qeydiyyatına alınması barədə məlumatı qeydiyyatın aparıldığı gündən 3 (üç) iş günü müddətində Tikintilərin Dövlət Reyestrinə və bölünmə planını təsdiq etmiş müvafiq notariusa təqdim edir.
 5.6. Tikintilərin Dövlət Reyestrinə bu Qaydanın 5.2-ci bəndinə uyğun olaraq təqdim olunan bölünmə planı və 5.5-ci bəndinə uyğun olaraq təqdim olunan məlumat 3 (üç) iş günü müddətində Reyestrin internet səhifəsində yerləşdirilməlidir.
+
+[^1]: 5 mart 2024-cü il tarixli 120 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
