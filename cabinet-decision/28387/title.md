@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Tikinti obyektlərinin istismarına icazənin formaları”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.24-cü yarımbəndinin və “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 1 fevral tarixli 982-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 6 mart tarixli 1867 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:[^2]
@@ -26,6 +27,7 @@ Reklam qurğusunun əsas texniki göstəriciləri: / Göstəricilərin adı Öl�
 1. 21 noyabr 2018-ci il tarixli 495 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 noyabr 2018-ci il, № 264, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2445)
 2. 2 dekabr 2022-ci il tarixli 429 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
 3. 5 sentyabr 2023-cü il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2023-cü il, “Xalq” qəzeti, 7 sentyabr 2023-cü il, № 192, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1329)
+4. 5 mart 2024-cü il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 10 mart 2024-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 299)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 noyabr 2018-ci il tarixli 495 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında “Tikinti obyektinin istismarına icazənin vahid forması”nın” sözləri “Tikinti obyektlərinin istismarına icazənin formaları”nın” sözləri ilə əvəz edilmişdir.
@@ -34,6 +36,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     “Tikinti obyektinin istismarına icazənin vahid forması” təsdiq edilsin (əlavə olunur).
 [^4]: 21 noyabr 2018-ci il tarixli 495 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2-ci, 3-cü və 4-cü hissələr əlavə edilmişdir.
+    5 mart 2024-cü il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissə ləğv edilmişdir.
 [^5]: 21 noyabr 2018-ci il tarixli 495 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektinin istismarına icazə”nin yuxarı sağ küncünə “təsdiq edilmişdir” sözlərindən sonra “1 nömrəli əlavə” sözləri əlavə edilmişdir.
 [^6]: 21 noyabr 2018-ci il tarixli 495 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektinin istismarına icazə”də “İCAZƏ № ___” sözləri “İCAZƏ” sözü ilə əvəz edilmişdir.
 [^7]: 21 noyabr 2018-ci il tarixli 495 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektinin istismarına icazə”də “Tarix” sözü “№___ Tarix _______” sözləri ilə əvəz edilmişdir.
