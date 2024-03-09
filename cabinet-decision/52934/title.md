@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İxtiraçılıq fəaliyyətinin stimullaşdırılması haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 15 iyun tarixli 1716 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İxtiraların və faydalı modellərin Patent Əməkdaşlıq Sazişi (PCT) beynəlxalq sistemi vasitəsilə xarici dövlətlərdə patentləşdirilməsi və onların ilk üç il müddətində qüvvədə saxlanılması üçün Azərbaycan Respublikasının vətəndaşı olan hüquq sahiblərinin ödədikləri xərclərin 50 (əlli) faizinin dövlət tərəfindən maliyyələşdirilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 9 dekabr 2022-ci il
@@ -45,3 +45,8 @@ Müraciət edən şəxs və ya onun səlahiyyətli nümayəndəsi | ____________
  | (adı, soyadı, atasının adı)
 Tarix _____________ 20___ il | İmza _______________
 M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Azərbaycan” qəzeti, 10 mart 2024-cü il, № 54)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

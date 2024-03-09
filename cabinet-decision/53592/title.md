@@ -7,7 +7,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.1. tütün məmulatlarına Qaydalar qüvvəyə minənədək tətbiq edilən aksiz markası ilə yanaşı, Qaydaların tələblərinə uyğun olaraq məcburi nişanlama da tətbiq edilir;
 3.2. Dövlət Vergi Xidməti tərəfindən bu Qərarın 4-cü hissəsinin tələbləri nəzərə alınmaqla, bu Qərarın 3-cü hissəsinin birinci abzasında nəzərdə tutulmuş müddətin başa çatması barədə Sistem vasitəsilə bildiriş göndərildikdən sonra tütün məmulatlarına markalar yalnız Qaydaların 7.4-cü, 7.5-сi və 7.8-ci bəndlərinə uyğun olaraq tətbiq edilir və qeyd olunan müddət ərzində sifarişçilər tütün məmulatlarına tətbiq edilmək üçün alınmış məcburi nişanlamaya görə “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 20-4.2-ci maddəsinə uyğun olaraq dövlət rüsumundan azad olunurlar.
 4. Bu Qərarın 3-cü hissəsində nəzərdə tutulmuş müddət ərzində yarana biləcək qüsurların aradan qaldırılması məqsədilə Dövlət Vergi Xidməti həmin müddəti hər dəfə 1 (bir) aydan çox olmamaq şərtilə 5 (beş) dəfə uzada bilər.
-5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun olaraq edilə bilər.
+5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun olaraq edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 14 fevral 2023-cü il
@@ -24,10 +24,10 @@ QAYDALARI
 1.2.4. DataMatrix kodu – informasiyanı qrafik şəkildə təsvir edən düzbucaqlı və ya kvadrat şəklində yaradılmış qara və ağ xanalardan ibarət olan ikiölçülü (2D) matriks ştrixkodu;
 1.2.5. əmtəənin qlobal identifikasiya nömrəsi (GTIN) – Qlobal standart (GS1) tərəfindən yaradılan, üzərində ştrix kodları və rəqəmləri əks etdirən, hər bir məhsul vahidini identifikasiya edən və məhsulun növündən asılı olaraq dəyişən unikal məhsul nömrəsi;
 1.2.6. Vahid Dövlət Avtomatlaşdırılmış Məlumat “Track and Trace” (“Təqib və İzləmə”) Sistemi (bundan sonra – Sistem) - istehsal və idxal olunan markalanmalı malların dövriyyəsinə, topdan və pərakəndə satışına (o cümlədən ictimai iaşə obyektlərində) nəzarəti həyata keçirən və bununla bağlı məlumatları (o cümlədən malların növünə və çeşidinə dair məlumat) qeydə alan informasiya ehtiyatı;
-1.2.7. operator - markaları hazırlayan, Sistemi formalaşdıraraq onun fəaliyyətini təşkil və təmin edən qurum;
-1.2.8. sifarişçi - markalanmalı malların istehsalçısı, idxalçısı və ya malların dövlət nəfinə müsadirə olunması haqqında məhkəmə qərarına əsasən icra sənədini almış müvafiq dövlət orqanı (qurumu);
-1.2.9. aktivləşdirmə - markaların bu Qaydaların 8.2-ci bəndində nəzərdə tutulmuş məlumatlar vasitəsilə mallar ilə Sistemdə əlaqələndirilməsi;
-1.2.10. toplu bağlama - markalanmış malların saxlanılması və daşınmasının asanlaşdırılması məqsədilə kiçikhəcmli qablaşdırmaların cəmlənərək komplektləşdiyi qrup.
+1.2.7. operator – markaları hazırlayan, Sistemi formalaşdıraraq onun fəaliyyətini təşkil və təmin edən qurum;
+1.2.8. sifarişçi – markalanmalı malların istehsalçısı, idxalçısı və ya malların dövlət nəfinə müsadirə olunması haqqında məhkəmə qərarına əsasən icra sənədini almış müvafiq dövlət orqanı (qurumu);
+1.2.9. aktivləşdirmə – markaların bu Qaydaların 8.2-ci bəndində nəzərdə tutulmuş məlumatlar vasitəsilə mallar ilə Sistemdə əlaqələndirilməsi;
+1.2.10. toplu bağlama – markalanmış malların saxlanılması və daşınmasının asanlaşdırılması məqsədilə kiçikhəcmli qablaşdırmaların cəmlənərək komplektləşdiyi qrup.
 1.3. Bu Qaydalarda istifadə olunan digər anlayışlar Azərbaycan Respublikasının normativ hüquqi aktları ilə müəyyən edilmiş mənaları ifadə edir.
 2. Markalanmalı mallar
 2.1. Azərbaycan Respublikası Vergi Məcəlləsinin 190-cı maddəsində nəzərdə tutulmuş aşağıdakı mallar (qablaşdırılmamış halda olan mallar istisna olmaqla) forması bu Qaydalara Əlavə ilə müəyyən olunmuş müvafiq marka ilə markalanır:
@@ -277,3 +277,8 @@ SİYAHISI
 2.4. qızdırılma nəticəsində istehlak edilən (buxar) tütün və tütün məhsulları;
 2.5. birdəfəlik istifadə üçün elektron siqaret, qəlyan və onların əvəzediciləri.
 Qeyd. Bu Siyahının 2-ci hissəsində təsbit edilən mallar məhkəmənin qanuni qüvvəyə minmiş qərarı ilə müsadirə edilərək satıldığı təqdirdə həmin mallara aksiz markası tətbiq edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Azərbaycan” qəzeti, 10 mart 2024-cü il, № 54)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci hissə ləğv edilmişdir.

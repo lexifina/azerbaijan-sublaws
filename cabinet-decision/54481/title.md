@@ -1,8 +1,9 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Dövlət rüsumunun düzgün hesablanmasına və vaxtında dövlət büdcəsinə köçürülməsinə nəzarətin həyata keçirilməsi qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 15 aprel tarixli 508-VIQD nömrəli Qanununun tətbiqi və “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 26 dekabr tarixli 621 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 6 may tarixli 1673 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət rüsumunun düzgün hesablanmasına və vaxtında dövlət büdcəsinə köçürülməsinə nəzarətin həyata keçirilməsi qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 19 iyun 2023-cü il
@@ -50,3 +51,8 @@ Q A Y D A S I
 5.6. Bu Qaydanın 5.5-ci bəndində nəzərdə tutulan baxılmanın nəticələri üzrə nəzarəti həyata keçirən subyekt tərəfindən dövlət rüsumu tutan qurumların müvafiq əsaslandırması və izahatları əsasında aktın qüvvədə saxlanılması və ya aktın ləğv edilməsi barədə qərar qəbul edilir. Dövlət rüsumu tutan qurumlar həmin qərarla bağlı inzibati qaydada və (və ya) məhkəməyə şikayət verə bilər.
 5.7. Maliyyə Nazirliyi tərəfindən bu Qaydanın 3.2-ci bəndinə əsasən təqdim edilmiş məlumatlar əsasında, habelə dövlət rüsumu yoxlanması zamanı dövlət rüsumu tutan qurumlarda inzibati xətanın törədilməsi faktı aşkar edildikdə, həmin faktları təsdiq edən məlumatlar Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq müvafiq tədbirlərin görülməsi məqsədilə dərhal İqtisadiyyat Nazirliyinə göndərilir.
 “Dövlət rüsumunun düzgün hesablanmasına və vaxtında dövlət büdcəsinə köçürülməsinə nəzarətin həyata keçirilməsi qaydası”na əlavə __________ ərzində dövlət büdcəsinə hesablanmış və köçürülmüş dövlət rüsumunun məbləğlərinə dair rüblük məlumat / Sıra №-si Dövlət rüsumu tutulan xidmətlərin və hüquqi hərəkətlərin adı Dövlət rüsumu tutulan xidmətlərin və hüquqi hərəkətlərin sayı Azadolma tətbiq olunan xidmətlərin və hüquqi hərəkətlərin sayı Dövlət rüsumu tutan qurum Dövlət rüsumunun məbləği (min manatla) / adı VÖEN-i yerli struktur bölmənin adı yerli struktur bölmənin VÖEN-i hesablanmış azad olmuş / 1 2 3 4 5 6 7 8 9 10 / / / / / Cəmi Qeyd. Dövlət rüsumu tutan qurumlar tərəfindən məlumatlar mərkəzləşdirilmiş qaydada təqdim edildikdə yerli struktur bölmə barədə məlumat tələb olunmur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Azərbaycan” qəzeti, 10 mart 2024-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 302)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
