@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Dövlət ekoloji ekspertizasının maliyyələşdirilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturunun və idarə edilməsinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 16 yanvar tarixli 476 nömrəli Fərmanının 9.4.6-cı yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət ekoloji ekspertizasının maliyyələşdirilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 10 yanvar 2023-cü il
@@ -61,3 +62,8 @@ Ekoloji fəlakət və fövqəladə ekoloji vəziyyət elan olunmuş zonaların d
 ƏMTQ üzrə qiymətləndirici cəlb edilməklə, “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikası Qanununun 4.8-ci, 4.9-cu və 5.3-cü maddələrinin tələblərinə uyğun mövcud ədəbiyyat və fond materialları, o cümlədən texniki normativ sənədlər əsasında xüsusi tədqiqatlar aparılmadan, lakin kəmiyyət və keyfiyyət göstəriciləri müəyyənləşdirilməklə yerinə yetirilmişdir | 1,5
 ƏMTQ “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikası Qanununun 4.8-ci, 4.9-cu və 5.3-cü maddələrinin tələbləri nəzərə alınmaqla, təsviri məlumatlarla məhdudlaşan səviyyədə yerinə yetirilmişdir | 1,8
 ƏMTQ qismən yerinə yetirilmişdir, aid olduğu obyektin ətraf mühitə və insan sağlamlığına təsirin qiymətləndirilməsinin nəticələrini tam ehtiva etmir | 2
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

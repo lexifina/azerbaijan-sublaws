@@ -9,7 +9,7 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRAR
 5.1. Koordinasiya Mərkəzinin nizamnamə fondu 300 000 (üç yüz min) manat təşkil edir və Koordinasiya Mərkəzinin əsas vəsaiti hesabına formalaşır;
 5.2. Koordinasiya Mərkəzi “İnsan orqan və toxumalarının donorluğu və transplantasiyası haqqında” Azərbaycan Respublikası Qanununun 9.3-cü maddəsinə əsasən orqan donorluğu və transplantasiya fəaliyyətini həyata keçirə bilməz.
 6. Azərbaycan Respublikasının Səhiyyə Nazirliyi Koordinasiya Mərkəzinin dövlət qeydiyyatına alınması üçün bu Qərarın qüvvəyə mindiyi tarixdən 3 (üç) gün müddətində “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının İqtisadiyyat Nazirliyinə müraciət etsin.
-7. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+7. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 6 avqust 2022-ci il
@@ -150,3 +150,8 @@ NİZAMNAMƏSİ
 Orqan Donorluğu və Transplantasiyası üzrə
 Koordinasiya Mərkəzinin Strukturu
 Orqan Donorluğu və Transplantasiyası üzrə Koordinasiya Mərkəzinin aparatı.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci hissə ləğv edilmişdir.

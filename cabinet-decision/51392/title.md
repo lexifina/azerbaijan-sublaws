@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İnsan orqan və toxumalarının donorluğu və transplantasiyası haqqında” Azərbaycan Respublikasının 2020-ci il 20 oktyabr tarixli 189-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2020-ci il 8 dekabr tarixli 1208 nömrəli Fərmanının 1.1.3-cü və 1.1.6-cı yarımbəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Donor orqanların transplantasiyası metodu ilə müalicə zərurətinin təcililik statusuna dair Meyarlar” təsdiq edilsin (əlavə olunur).
 2. “Resipiyentin sağlamlığı üçün təhlükə törədən xəstəliklərin Siyahısı” təsdiq edilsin (əlavə olunur).
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 3 sentyabr 2022-ci il
@@ -115,3 +115,8 @@ Sıra №-si | Xəstəliklərin adı
 2.8.3. | Limfoma
 2.8.4. | Çoxsaylı miyeloma
 2.9. | Kəskin bakteriya, virus, göbələk, parazit mənşəli meningit və ya ensefalit
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.

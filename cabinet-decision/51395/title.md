@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İnsan orqan və toxumalarının donorluğu və transplantasiyası haqqında” Azərbaycan Respublikasının 2020-ci il 20 oktyabr tarixli 189-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2020-ci il 8 dekabr tarixli 1208 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Donorlar, resipiyentlər və donor orqanların vahid dövlət informasiya bazasının Əsasnaməsi” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi fəaliyyət istiqamətlərinə uyğun olaraq bu Qərarın 1-ci hissəsi ilə təsdiq edilən Əsasnamənin 6-cı hissəsində nəzərdə tutulmuş müvafiq məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə olunmasını təmin etmək məqsədilə həmin məlumatların “Donorlar, resipiyentlər və donor orqanların vahid dövlət informasiya bazası”na daxil edilməsini (ötürülməsini) mütəmadi olaraq təmin etsinlər.
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 3 sentyabr 2022-ci il
@@ -147,3 +147,8 @@ Donorlar, resipiyentlər və donor orqanların vahid dövlət informasiya bazas�
 10.5. Vahid dövlət informasiya bazasında fiziki şəxslər barədə məlumatların anonimliyi xüsusi kodlar vasitəsilə təmin edilir.
 10.6. İcbari Tibbi Sığorta üzrə Dövlət Agentliyi istisna olmaqla, bu Əsasnamənin 6.10-cu bəndində nəzərdə tutulan dövlət orqanları (qurumları) Vahid dövlət informasiya bazasına məlumat daxil edə və götürə bilməzlər.
 10.7. Operator tərəfindən Vahid dövlət informasiya bazasından istifadə və giriş hüquqları qeyri-qanuni daxilolma və ya müdaxilə, o cümlədən bu Əsasnamə ilə müəyyən edilmiş tələbləri yerinə yetirmədikdə məhdudlaşdırılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.

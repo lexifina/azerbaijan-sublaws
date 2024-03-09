@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında” və “Təhsil haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 13 may tarixli 536-VIQD nömrəli Qanununun tətbiqi və “Sağlamlıq imkanları məhdud şəxslərin təhsili (xüsusi təhsil) haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 19 iyul tarixli 540 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 iyun tarixli 1711 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İnklüziv təhsilin təşkili Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 11 fevral 2023-cü il
@@ -36,3 +36,8 @@ QAYDASI
 3.9. Əqli geriliyi olan sağlamlıq imkanları məhdud uşaqların təhsili ümumi orta təhsil səviyyəsində təhsil proqramının sadələşdirilməsi vasitəsilə həyata keçirilir.
 3.10. İnklüziv təhsil sinfində təhsilə cəlb olunmuş sağlamlıq imkanları məhdud uşaqda emosional-iradi sahədə və davranışında nəzərəçarpan pozuntular yarandığı halda, psixoloji-tibbi-pedaqoji komissiya Qanuna və Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 29 aprel tarixli 74 nömrəli Qərarı ilə təsdiq edilmiş “Psixoloji-tibbi-pedaqoji komissiya barədə Əsasnamə”nin tələblərinə uyğun olaraq onun xüsusi təhsilə cəlb olunması barədə qərar qəbul edir.
 3.11. İnklüziv təhsilə cəlb edilən ümumi təhsil pilləsinin ümumi orta və ya tam orta təhsil səviyyələrini başa vuran sağlamlıq imkanları məhdud uşaqlar Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 12 dekabr tarixli 498 nömrəli Qərarı ilə təsdiq edilmiş “Ümumi təhsil pilləsində təhsilalanların yekun attestasiyasının aparılması Qaydaları”na uyğun olaraq yekun attestasiyadan keçirilir və onlara müvafiq dövlət sənədi olan attestat verilir. Müxtəlif səbəblərdən ümumi təhsil pilləsini başa vurmayan şəxslərə isə Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 21 yanvar tarixli 12 nömrəli Qərarı ilə təsdiq edilmiş “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”na uyğun olaraq arayış verilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

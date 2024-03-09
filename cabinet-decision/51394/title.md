@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. Azərbaycan Respublikasının Səhiyyə Nazirliyi:
 2.1. beynəlxalq təcrübə nəzərə alınmaqla, donor orqanların götürülməsi, hazırlanması, saxlanması, daşınması prosesinin təşkilinə və transplantasiya metodu ilə tibbi yardım göstərilməsinə dair tələbləri iki ay müddətində təsdiq etsin və Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin;
 2.2. bu Qərardan irəli gələn digər məsələləri həll etsin.
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 3 sentyabr 2022-ci il
@@ -41,3 +41,8 @@ QAYDASI
 5. Yekun müddəalar
 5.1. Donor orqanların hər biri üzrə onların xüsusiyyətləri nəzərə alınmaqla transplantasiya üçün götürülməsi, hazırlanması, saxlanması, daşınması prosesinin təşkilinə və transplantasiya metodu ilə tibbi yardım göstərilməsinə dair tələblər Nazirlik tərəfindən müəyyən edilir.
 5.2. Donor orqanları götürülməsindən, hazırlanmasından, saxlanmasından və daşınmasından sonra transplantasiya üçün yararsız hesab edildikdə, utilizasiya olunmaq üçün Nazirliyin Məhkəmə-Tibbi Ekspertiza və Patoloji Anatomiya Birliyinə göndərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.

@@ -1,9 +1,10 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Azərbaycan Respublikasında yayılmış faydalı qazıntı yataqlarının qanunsuz işlənməsi nəticəsində dəymiş ziyana görə normativlər”in təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Yerin təkindən istifadə olunmasının, onun mühafizəsi və idarə edilməsi mexanizmlərinin təkmilləşdirilməsi, bu sahəyə dövlət nəzarətinin gücləndirilməsi tədbirləri haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 16 iyul tarixli 205 nömrəli Fərmanının 4.13-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Azərbaycan Respublikasında yayılmış faydalı qazıntı yataqlarının qanunsuz işlənməsi nəticəsində dəymiş ziyana görə normativlər” təsdiq edilsin (əlavə olunur).
 2. “Azərbaycan Respublikasında yayılmış bəzi faydalı qazıntı yataqlarının qanunsuz işlənməsi nəticəsində təbiətə dəymiş ziyana görə yeni ödəmə normativlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 28 dekabr tarixli 239 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 12, maddə 806; 2003, № 9, maddə 527; 2008, № 2, maddə 132) 1-ci hissəsi ləğv edilsin.
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 29 mart 2020-ci il
@@ -47,3 +48,8 @@ Qeydlər:
 1. Torpağın üst münbit qatının qanunsuz götürülməsi zamanı hər 1 m3 üçün təbiətə dəymiş ziyanın məbləği 290 (iki yüz doxsan) manat məbləğində hesablanır.
 2. Xüsusi mühafizə olunan təbiət ərazilərində, turizm və rekreasiya zonalarında yer təkinin qanunsuz istismarı zamanı təbiətə dəymiş ziyanın məbləği 3 qat qiyməti ilə hesablanır.
 3. Bu Qərarla təsdiq edilmiş normativlərə əsasən dəymiş ziyan hesablanarkən, birinci dəfə cərimələnən subyektlər üçün 0.7 əmsalı, ikinci dəfə cərimələnən subyektlər üçün 1 əmsalı, 3-cü dəfə cərimələnən subyektlər üçün 1.3 əmsalı, 3 dəfədən çox cərimələnən subyektlər üçün 1.5 əmsalı tətbiq edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.

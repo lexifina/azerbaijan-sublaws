@@ -1,9 +1,10 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Əlvan və qara metal tullantılarının qəbulu, uçotu, radiasiya və partlayış təhlükəsizliyi baxımından müayinədən keçirilməsi Qaydaları”nın və “Əlvan və qara metal tullantılarının əldə edilmə mənbəyinə dair Tələblər”in təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1426-VQD nömrəli Qanununun tətbiqi və “İstehsalat və məişət tullantıları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 26 oktyabr tarixli 3 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 16 yanvar tarixli 477 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Əlvan və qara metal tullantılarının qəbulu, uçotu, radiasiya və partlayış təhlükəsizliyi baxımından müayinədən keçirilməsi Qaydaları” təsdiq edilsin (1 nömrəli əlavə).
 2. “Əlvan və qara metal tullantılarının əldə edilmə mənbəyinə dair Tələblər” təsdiq edilsin (2 nömrəli əlavə).
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 17 fevral 2021-ci il
@@ -22,7 +23,7 @@ QAYDALARI
 1.8. Səthi yaxınlığında qamma-şüalanmanın MEDG (təbii fon çıxılmaqla) 0,2 mkZv/st aşmayan, tərkibində lokal mənbələr və alfa və beta-aktiv radionuklidlərlə səthi radioaktiv çirklənmə olmayan metal tullantıları partiyasının radiasiya təhlükəsizliyi üzrə heç bir məhdudiyyət qoyulmadan Azərbaycan Respublikasının ərazisində istifadə olunmasına yol verilir.
 2. Əsas anlayışlar
 2.1. Bu Qaydalarda istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
-2.1.1. metal tullantıları — yararsız hala düşmüş və ya istehlak xassələrini itirmiş istehsalat və məişət təyinatlı məmulatlar, onların hissələri, avadanlıqlar, mexanizmlər, konstruksiyalar, nəqliyyat vasitələri, hərbi texnika və digər əşyalardan olan, yalnız emal üçün yararlı olan əlvan və (və ya) qara metal tərkibli tullantılar;[^1]
+2.1.1. metal tullantıları — yararsız hala düşmüş və ya istehlak xassələrini itirmiş istehsalat və məişət təyinatlı məmulatlar, onların hissələri, avadanlıqlar, mexanizmlər, konstruksiyalar, nəqliyyat vasitələri, hərbi texnika və digər əşyalardan olan, yalnız emal üçün yararlı olan əlvan və (və ya) qara metal tərkibli tullantılar;[^2]
 2.1.2. metal tullantılarının qəbulu — metal tullantılarını qəbul edən sahibkarlıq subyektləri tərəfindən metal tullantılarının yığılması, təhvil alınması, satın alınması və müvəqqəti saxlanılma məntəqəsinə, metallurgiya sənayesində emal və (və ya) son istifadə yerinə köçürülməsi üzrə fəaliyyət;
 2.1.3. metal tullantılarının dövriyyəsi — metal tullantılarını qəbul edən sahibkarlıq subyektləri tərəfindən qəbul və ya emal edilmiş metal tullantılarının üçüncü şəxslərə satılması və ya təmənnasız ötürülməsi;
 2.1.4. qamma-şüalanmanın EDG — metal tullantıları partiyasının (fraqmentinin) səthi yaxınlığında (10 sm çox olmayan məsafədə) metal tullantılarının tərkibindəki radionuklidlərin qamma-şüalanmasının ekvivalent doza gücü (təbii fon çıxılmaqla);
@@ -178,7 +179,9 @@ TƏLƏBLƏR
 2. Hərbi məhsulların qalıqları və hissələri olan metal tullantılarının yalnız hərbi qurumlardan qəbuluna yol verilir.
 3. Hüquqi şəxslərdən və hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxslərdən hər hansı avadanlığın, maşın və mexanizmlərin metal tullantı kimi qəbuluna yalnız onların istismardan çıxarılması (çıxdaş edilməsi) barədə sənədlər təqdim edildikdə yol verilir. Daşınar əmlakın rəsmi reyestrlərində qeydiyyatda olan daşınar əşyalara münasibətdə onların qeydiyyatının ləğv edilməsi barədə sənədlər təqdim edilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 13 fevral 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 fevral 2024-cü il, “Azərbaycan” qəzeti, 14 fevral 2024-cü il, № 33)
+1. 13 fevral 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 fevral 2024-cü il, “Azərbaycan” qəzeti, 14 fevral 2024-cü il, № 33, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 218)
+2. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 fevral 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlvan və qara metal tullantılarının qəbulu, uçotu, radiasiya və partlayış təhlükəsizliyi baxımından müayinədən keçirilməsi Qaydaları”nın 1.1-ci bəndində “İstehsalat və məişət tullantıları” sözləri “Tullantılar” sözü ilə, 2.1.1-ci yarımbəndində “istehsalat və məişət tullantıları” sözləri “tullantılar” sözü ilə əvəz edilmişdir.
+[^1]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
+[^2]: 13 fevral 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlvan və qara metal tullantılarının qəbulu, uçotu, radiasiya və partlayış təhlükəsizliyi baxımından müayinədən keçirilməsi Qaydaları”nın 1.1-ci bəndində “İstehsalat və məişət tullantıları” sözləri “Tullantılar” sözü ilə, 2.1.1-ci yarımbəndində “istehsalat və məişət tullantıları” sözləri “tullantılar” sözü ilə əvəz edilmişdir.
