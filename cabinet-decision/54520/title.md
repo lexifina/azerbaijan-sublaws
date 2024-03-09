@@ -1,8 +1,8 @@
 “Qaz paylayıcısı tərəfindən qaz qurğularında, qaz xətlərində və tüstü bacalarında, habelə havalandırma və havadəyişmə xətlərində müayinənin keçirilməsi qaydası”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 25 fevral tarixli 486-VIQD nömrəli Qanununun tətbiqi və “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 aprel tarixli 1658 nömrəli Fərmanının 2.2.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Qaz paylayıcısı tərəfindən qaz qurğularında, qaz xətlərində və tüstü bacalarında, habelə havalandırma və havadəyişmə xətlərində müayinənin keçirilməsi qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 25 iyun 2023-cü il
@@ -70,30 +70,30 @@ Tüstü bacasında sorulmanın vəziyyəti | Sorulma indikatorları və ya digə
 Havalandırma və havadəyişmə xətlərində sorulmanın vəziyyəti | Havalandırma və havadəyişmə xətlərində hava sərfinin ölçülməsi
  | “Qaz paylayıcısı tərəfindən qaz qurğularında, qaz xətlərində və tüstü bacalarında, habelə havalandırma və havadəyişmə xətlərində müayinənin keçirilməsi qaydası”na 2 nömrəli əlavə
 Müayinənin nəticəsinə dair AKT № _______
-“____”_____________20__ il | _____________________
+“____”_____________20__ il | ________________________
  | (aktın tərtib edildiyi yer)
-1. __________________________________________________________________________________
+1. _________________________________________________________________________________
 (aktı tərtib edən qaz paylayıcısının işçisinin (işçilərinin) vəzifəsi, soyadı, adı, atasının adı)
-2. İstehlakçı fiziki şəxs olduqda - soyadı, adı, atasının adı, fərdi identifikasiya nömrəsi (bundan sonra – FİN), ünvanı, telefon nömrələri _________________________________________________ ____________________________________________________________________________________
+2. İstehlakçı fiziki şəxs olduqda - soyadı, adı, atasının adı, fərdi identifikasiya nömrəsi (bundan sonra – FİN), ünvanı, telefon nömrələri ________________________________________________ ___________________________________________________________________________________
 (akt istehlakçı fiziki şəxsin səlahiyyətli nümayəndəsi olan fiziki şəxsin iştirakı ilə tərtib edildikdə, onun soyadı, adı, atasının adı, FİN-i və səlahiyyətini təsdiq edən sənəd haqqında məlumat, yaxud müayinə aktı fiziki şəxsin yetkinlik yaşına çatmış ailə üzvlərindən birinin iştirakı ilə tərtib edildikdə, həmçinin onun soyadı, adı, atasının adı və FİN-i)
-3. İstehlakçı sahibkarlıq fəaliyyətini hüquqi şəxs yaratmadan həyata keçirən fiziki şəxs (bundan sonra – fərdi sahibkar) olduqda - soyadı, adı, atasının adı, FİN-i, ünvanı, telefon nömrələri, vergi ödəyicisinin eyniləşdirmə nömrəsi (bundan sonra – VÖEN), sahibkarlıq sahəsində aparılan yoxlamaların vahid məlumat reyestrindən çıxarışın tarixi və yoxlamanın kodu __________________________________________________________________________________________________________________________________________________________________________
+3. İstehlakçı sahibkarlıq fəaliyyətini hüquqi şəxs yaratmadan həyata keçirən fiziki şəxs (bundan sonra – fərdi sahibkar) olduqda - soyadı, adı, atasının adı, FİN-i, ünvanı, telefon nömrələri, vergi ödəyicisinin eyniləşdirmə nömrəsi (bundan sonra – VÖEN), sahibkarlıq sahəsində aparılan yoxlamaların vahid məlumat reyestrindən çıxarışın tarixi və yoxlamanın kodu ____________________________________________________________________________________ ____________________________________________________________________________________
 (akt fərdi sahibkarın səlahiyyətli nümayəndəsi olan fiziki şəxsin iştirakı ilə tərtib edildikdə, həmçinin onun soyadı, adı, atasının adı, FİN-i və səlahiyyətini təsdiq edən sənəd haqqında məlumat)
-4. İstehlakçı hüquqi şəxsin tam adı, VÖEN-i, hüquqi ünvanı, faktiki fəaliyyət ünvanı (hüquqi ünvandan fərqli olduqda), telefon nömrələri, qanuni təmsilçisinin soyadı, adı, atasının adı, sahibkarlıq sahəsində aparılan yoxlamaların vahid məlumat reyestrindən çıxarışın tarixi və yoxlamanın kodu ____________________________________________________________________ ____________________________________________________________________________________
+4. İstehlakçı hüquqi şəxsin tam adı, VÖEN-i, hüquqi ünvanı, faktiki fəaliyyət ünvanı (hüquqi ünvandan fərqli olduqda), telefon nömrələri, qanuni təmsilçisinin soyadı, adı, atasının adı, sahibkarlıq sahəsində aparılan yoxlamaların vahid məlumat reyestrindən çıxarışın tarixi və yoxlamanın kodu ___________________________________________________________________ ___________________________________________________________________________________
 (akt istehlakçının qanuni təmsilçisindən başqa səlahiyyətli nümayəndəsi olan fiziki şəxsin iştirakı ilə tərtib edildikdə, həmçinin onun soyadı, adı, atasının adı, FİN-i və səlahiyyətini təsdiq edən sənəd haqqında məlumat)
-5. İstehlakçı dövlət orqanının (qurumunun) tam adı, VÖEN-i, hüquqi ünvanı, faktiki fəaliyyət ünvanı, telefon nömrələri _____________________________________________________________ ____________________________________________________________________________________
+5. İstehlakçı dövlət orqanının (qurumunun) tam adı, VÖEN-i, hüquqi ünvanı, faktiki fəaliyyət ünvanı, telefon nömrələri ____________________________________________________________ ___________________________________________________________________________________
 (daimi fəaliyyət göstərən orqanın yerləşdiyi yerə dair məlumat), səlahiyyətli vəzifəli şəxsin vəzifəsi, soyadı, adı, atasının adı, FİN-i və səlahiyyətini təsdiq edən sənəd haqqında məlumat)
 6. Müayinənin əhatə etdiyi təqvim ili ______________________
-7. Təqvim ili ərzində keçirilmiş müayinənin sayı (istehlakçının müraciəti əsasında keçirilmiş təkrar müayinə nəzərə alınmaqla) ______________________________________________________
-8. Müayinə zamanı istehlakçının qaz qurğuları, qaz xətləri və tüstü bacalarında, habelə havalandırma və havadəyişmə xətlərində aşkar edilmiş nöqsan və (və ya) pozuntuların mahiyyəti və onların aradan qaldırılması üçün verilmiş vaxt (bir aydan çox olmayan müddət) __________________________________________________________________________________________________________________________________________________________________________
-9. Müayinə zamanı nöqsan və (və ya) pozuntular aşkar edildikdə texniki xidmətin qaz paylayıcısı, ixtisaslaşmış podratçı və ya məişət abonenti olmayan istehlakçının ixtisaslı işçi heyəti tərəfindən həyata keçirilməsi ilə bağlı istehlakçının seçimi barədə məlumat _________________________________________________________________________________________________________________________________________________________________________
+7. Təqvim ili ərzində keçirilmiş müayinənin sayı (istehlakçının müraciəti əsasında keçirilmiş təkrar müayinə nəzərə alınmaqla) _____________________________________________________
+8. Müayinə zamanı istehlakçının qaz qurğuları, qaz xətləri və tüstü bacalarında, habelə havalandırma və havadəyişmə xətlərində aşkar edilmiş nöqsan və (və ya) pozuntuların mahiyyəti və onların aradan qaldırılması üçün verilmiş vaxt (bir aydan çox olmayan müddət) ____________________________________________________________________________________ ____________________________________________________________________________________
+9. Müayinə zamanı nöqsan və (və ya) pozuntular aşkar edildikdə texniki xidmətin qaz paylayıcısı, ixtisaslaşmış podratçı və ya məişət abonenti olmayan istehlakçının ixtisaslı işçi heyəti tərəfindən həyata keçirilməsi ilə bağlı istehlakçının seçimi barədə məlumat ___________________________________________________________________________________ ___________________________________________________________________________________
 10. İstehlakçının qaz qurğularının adı, tipi və markası ________
 11. İstehlakçının qaz sayğacının tipi, markası və nömrəsi _____
 12. İstehlakçı ilə qaz paylayıcısı arasında bağlanılmış qazın alqı-satqı müqaviləsinin tarixi və nömrəsi ____________________________________________________________________________
 13. Fərdi hesabı _____________________________________
-14. Müayinə zamanı sayğaca müdaxilə, habelə qanunsuz qoşulma halları aşkar edildikdə Qanunun 13-cü maddəsinin 8-1-ci hissəsində nəzərdə tutulmuş tədbirlər barədə məlumatlar, o cümlədən pozuntunun mahiyyəti, vurulmuş zərərin miqdarı, görülmüş tədbirin qısa təsviri _____________________________________________________________________________________ _____________________________________________________________________________________
-15. Müayinə keçirilməsi üçün istehlakçının mülkiyyətində və ya istifadəsində olan tikinti obyektinə daxil olmağa maneə törədilməsi və ya müayinənin keçirilməsinə şərait yaradılmaması və qazın verilişinin dayandırılmasına dair qeydlər (olduğu halda) _____________________________________________________________________________________ _____________________________________________________________________________________
-16. Müayinənin keçirilməsi müddəti (işlərin başlanılması və bitməsi vaxtı) _________________________________________
-17. İstehlakçının müayinə ilə bağlı qeydləri (olduğu halda) ______________________________________________________
+14. Müayinə zamanı sayğaca müdaxilə, habelə qanunsuz qoşulma halları aşkar edildikdə Qanunun 13-cü maddəsinin 8-1-ci hissəsində nəzərdə tutulmuş tədbirlər barədə məlumatlar, o cümlədən pozuntunun mahiyyəti, vurulmuş zərərin miqdarı, görülmüş tədbirin qısa təsviri ___________________________________________________________________________________ ___________________________________________________________________________________
+15. Müayinə keçirilməsi üçün istehlakçının mülkiyyətində və ya istifadəsində olan tikinti obyektinə daxil olmağa maneə törədilməsi və ya müayinənin keçirilməsinə şərait yaradılmaması və qazın verilişinin dayandırılmasına dair qeydlər (olduğu halda) ___________________________________________________________________________________ ___________________________________________________________________________________
+16. Müayinənin keçirilməsi müddəti (işlərin başlanılması və bitməsi vaxtı) _________________
+17. İstehlakçının müayinə ilə bağlı qeydləri (olduğu halda) _______________________________
 18. Tərtib edilmiş aktın nüsxələrinin sayı _________________
 19. İstehlakçıya təqdim edilmiş aktın nüsxələrinin sayı ______
 20. İstehlakçı “Qazdan istifadə Qaydaları”nın tələblərinə uyğun olaraq təlimatlandırıldı.
@@ -102,3 +102,8 @@ Müayinənin nəticəsinə dair AKT № _______
 (aktı tərtib etmiş işçinin (işçilərin) vəzifəsi, soyadı, adı, atasının adı)
 2. _________________________________________________
 (istehlakçının və ya aktda qeyd edilmiş şəxsin soyadı, adı, atasının adı)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

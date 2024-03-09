@@ -2,14 +2,13 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 25 fevral tarixli 486-VIQD nömrəli Qanununun tətbiqi və “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 aprel tarixli 1658 nömrəli Fərmanının 2.2.1-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Müayinə və texniki xidmət məlumatları üzrə reyestrin aparılması və ondan istifadə qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 25 iyun 2023-cü il
 № 216
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 25 iyun tarixli 216 nömrəli Qərarı ilə təsdiq edilmişdir.
-Müayinə və texniki xidmət məlumatları üzrə
-reyestrin aparılması və ondan istifadə
+Müayinə və texniki xidmət məlumatları üzrə reyestrin aparılması və ondan istifadə
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 6-1-ci maddəsinin 1-ci hissəsinin üçüncü cümləsinə əsasən hazırlanmışdır və müayinə və texniki xidmət məlumatları üzrə reyestrin (bundan sonra – Reyestr) aparılmasının və ondan istifadə edilməsinin təşkilati və hüquqi əsaslarını tənzimləyir.
@@ -127,3 +126,8 @@ QAYDASI
 9.4. Reyestrin məlumatlarından “İnformasiya əldə etmək haqqında”, “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında”, “Dövlət sirri haqqında” və “Fərdi məlumatlar haqqında” Azərbaycan Respublikası qanunlarının tələbləri nəzərə alınmaqla istifadə olunur.
 9.5. Reyestrə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə Reyestrə giriş sahib tərəfindən məhdudlaşdırılır.
 9.6. Reyestrdən istifadə və Reyestrdən məlumatların sorğu əsasında alınması ödənişsizdir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

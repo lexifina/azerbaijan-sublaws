@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 25 fevral tarixli 486-VIQD nömrəli Qanununun tətbiqi və “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 aprel tarixli 1658 nömrəli Fərmanının 2.2.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Müayinənin və texniki xidmətin həyata keçirilməsinə monitorinqin keçirilməsi qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 25 iyun 2023-cü il
@@ -67,3 +67,8 @@ QAYDASI
 6.5. Nəzarət orqanları monitorinqin keçirilməsi nəticəsində Qanunun 6-2-ci və 6-3-cü maddələrinin tələblərinə riayət olunmadığını müəyyən etdikdə, qanun pozuntularının aradan qaldırılması üçün pozuntu hallarına yol vermiş monitorinq subyektinə “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun tələbləri nəzərə alınmaqla icrası məcburi olan göstərişlər verir və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə uyğun olaraq tədbirlər görür.
 6.6. Monitorinqin keçirilməsinin nəticələrinə dair əldə edilmiş məlumatlar nəzarət orqanları tərəfindən 1 (bir) iş günü müddətində həmin orqanların rəsmi internet səhifəsində yerləşdirilir, habelə “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş digər mənbələrdə açıqlanır.
 6.7. Monitorinqin keçirilməsi sahəsində nəzarət orqanlarının qərarlarının icrası bu Qaydanın 2.2-ci bəndində nəzərdə tutulmuş subyektlər üçün məcburidir. Həmin qərarlardan inzibati qaydada və məhkəməyə şikayət verə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

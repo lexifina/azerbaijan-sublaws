@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması və ya əlavə qaz həcmi alması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 23 dekabr tarixli 756-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1998-ci il 28 sentyabr tarixli 773 nömrəli, “Mikro, kiçik və orta sahibkarlıq subyektlərinin kommunal xidmətlərə qoşulma proseslərinin daha da sadələşdirilməsi haqqında” 2018-ci il 25 dekabr tarixli 434 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 3 fevral tarixli 2020 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -5,7 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. Müəyyən edilsin ki:
 2.1. tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması və ya əlavə qaz həcmi alması məqsədilə texniki şərtlərin və qaz təchizatı layihəsinin hazırlanması “ASAN Kommunal” mərkəzləri yaradılmadığı regionlarda bu mərkəzlər yaradılanadək “ASAN xidmət” mərkəzləri vasitəsilə həyata keçirilir.
 2.2. Kommunal Xidmətlər Vahid İnformasiya Sistemi fəaliyyətə başlayanadək “Tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması və ya əlavə qaz həcmi alması Qaydası”nda həmin sistem vasitəsilə həyata keçirilməsi nəzərdə tutulan prosedurlar birbaşa, poçt və ya elektron poçt vasitəsilə həyata keçirilir.
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 avqust 2023-cü il
@@ -28,7 +29,7 @@ QAYDASI
 1.2.7. Kommunal Xidmətlər Vahid İnformasiya Sistemi (bundan sonra -Sistem) – kommunal sahədə idarəetmənin təmin edilməsi üçün zəruri olan məlumatların toplanıldığı və emal edildiyi informasiya sistemlərinin və ehtiyatlarının inteqrasiyasını, monitorinqlərin və analitik təhlillərin aparılmasını, proqnozların hazırlanmasını və qeyd olunan sahədə elektron xidmətlərin mərkəzləşdirilmiş qaydada göstərilməsini təmin edən informasiya sistemi;
 1.2.8. qaz təchizatı layihəsi – tikinti obyektindən qazpaylayıcı şəbəkənin qoşulma nöqtəsinədək qaz xətlərinin tikintisinə (çəkilməsinə) və ya əlavə qaz həcmi alınmasına dair layihə sənədləri.
 1.3. Bu Qaydanın məqsədləri üçün istifadə olunan digər anlayışlar “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulan mənaları ifadə edir.
-1.4. Hər bir sifarişçinin (“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 10-1-ci hissəsi nəzərə alınmaqla) bu Qaydanın tələblərinə uyğun olaraq qazpaylayıcı şəbəkəyə qoşulma hüququ vardır. [^1]
+1.4. Hər bir sifarişçinin (“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 10-1-ci hissəsi nəzərə alınmaqla) bu Qaydanın tələblərinə uyğun olaraq qazpaylayıcı şəbəkəyə qoşulma hüququ vardır. [^2]
 1.5. Bu Qaydanın 1.1.1-ci yarımbəndində nəzərdə tutulan tikinti obyektlərinin mövcud qazpaylayıcı şəbəkəyə texnoloji qoşulmasına görə qaz qurğusunun istifadəçiləri qaz paylayıcısına Azərbaycan Respublikası Tarif (qiymət) Şurasının müəyyən etdiyi məbləğdə qoşulma xidmətinə görə ödəniş etməlidirlər.
 1.6. Bu Qaydanın 1.1.3-cü yarımbəndində nəzərdə tutulan tikinti obyektlərinin qaz təchizatı üçün layihələndirmə və tikinti obyektlərindən qazpaylayıcı şəbəkənin qoşulma nöqtəsinədək tikinti-quraşdırma işləri istehlakçının seçdiyi podratçı və ya qaz paylayıcısı tərəfindən istehlakçının vəsaiti, dövlət sifarişi olduğu halda isə dövlətin vəsaiti hesabına həyata keçirilir. Ərazi planlaşdırılması sənədləri təsdiq edilməyən ərazilərdə tikinti obyektlərinin qazpaylayıcı şəbəkəyə fiziki qoşulmasına görə qaz qurğusunun istifadəçiləri qaz paylayıcısına Azərbaycan Respublikası Tarif (qiymət) Şurasının müəyyən etdiyi məbləğdə qoşulma xidmətinə görə ödəniş etməlidirlər.
 1.7. Bu Qaydanın 1.1.2-ci yarımbəndində nəzərdə tutulan tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması bu Qaydanın 1.6-cı bəndinə uyğun olaraq həyata keçirilir.
@@ -128,7 +129,9 @@ SİYAHISI
 18. Azərbaycan Respublikasının Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi.
 19. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-18 yanvar 2024-cü il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 yanvar 2024-cü il, “Xalq” qəzeti, 20 yanvar 2024-cü il, № 12)
+1. 18 yanvar 2024-cü il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 yanvar 2024-cü il, “Xalq” qəzeti, 20 yanvar 2024-cü il, № 12, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 95)
+2. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 yanvar 2024-cü il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması və ya əlavə qaz həcmi alması Qaydası”nın 1.4-cü bəndinə “sifarişçinin” sözündən sonra “(“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 10-1-ci hissəsi nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^1]: 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
+[^2]: 18 yanvar 2024-cü il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin qazpaylayıcı şəbəkəyə qoşulması və ya əlavə qaz həcmi alması Qaydası”nın 1.4-cü bəndinə “sifarişçinin” sözündən sonra “(“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 10-1-ci hissəsi nəzərə alınmaqla)” sözləri əlavə edilmişdir.

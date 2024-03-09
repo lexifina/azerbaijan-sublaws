@@ -1,8 +1,8 @@
 “İxtisaslaşmış podratçılara verilən ixtisas attestatının forması, onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi, eləcə də ixtisaslaşmış podratçıların reyestrinin aparılması və onların fəaliyyətinə nəzarətin həyata keçirilməsi qaydası”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 25 fevral tarixli 486-VIQD nömrəli Qanununun tətbiqi və “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 aprel tarixli 1658 nömrəli Fərmanının 2.2.4-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İxtisaslaşmış podratçılara verilən ixtisas attestatının forması, onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi, eləcə də ixtisaslaşmış podratçıların reyestrinin aparılması və onların fəaliyyətinə nəzarətin həyata keçirilməsi qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 25 iyun 2023-cü il
@@ -109,13 +109,18 @@ QAYDASI
 İxtisas attestatının verilməsindən, qüvvədəolma müddətinin dayandırılması və ləğv edilməsi, eləcə də ixtisaslaşmış podratçıların reyestrinin aparılması və onların fəaliyyətinə nəzarətin həyata keçirilməsi ilə bağlı qəbul edilmiş qərarlardan inzibati qaydada və məhkəməyə şikayət verilə bilər.
  | “İxtisaslaşmış podratçılara verilən ixtisas attestatının formasını, onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi, eləcə də ixtisaslaşmış podratçıların reyestrinin aparılması və onların fəaliyyətinə nəzarətin həyata keçirilməsi qaydası”na əlavə
 İXTİSAS ATTESTATI № __________ “_____”____________ 20 ____il
-____________________________________________________________________________
+_____________________________________________________________________
 (ixtisas attestatını verən qurumun adı)
-İxtisas attestatı verilmişdir____________________________________________________________ _____________________________________________________________________________
+İxtisas attestatı verilmişdir____________________________________________________ ______________________________________________________________________
 (fiziki şəxsin soyadı, adı, atasının adı)
-İxtisaslaşmış podratçı hüquqi şəxs olduqda adı və hüquqi ünvanı, hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxs olduqda soyadı, adı, atasının adı, fəaliyyət ünvanı ____________________________________________________________________________
-İxtisas attestatının qüvvədəolma müddəti ______________________________________________ İxtisas attestatını təsdiq edən şəxs _____________________________________________________ _____________________________________________________________________________
+İxtisaslaşmış podratçı hüquqi şəxs olduqda adı və hüquqi ünvanı, hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxs olduqda soyadı, adı, atasının adı, fəaliyyət ünvanı _____________________________________________________________________
+İxtisas attestatının qüvvədəolma müddəti ______________________________________ İxtisas attestatını təsdiq edən şəxs _____________________________________________ ______________________________________________________________________
 (soyadı, adı)
 Vəzifəsi | ____________________________________________________
 İmza | ________________
 M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 305)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 mart 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
