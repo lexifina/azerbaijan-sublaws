@@ -432,6 +432,7 @@ Sıra №-si | Yuyucu və gigiyena məhsullarının adları və ölçü vahidlə
 7. 21 fevral 2022-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 fevral 2022-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 172)
 8. 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 268)
 9. 21 oktyabr 2023-cü il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 oktyabr 2023-cü il, “Xalq” qəzeti, 25 oktyabr 2023-cü il, № 233)
+10. 7 mart 2024-cü il tarixli 126 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 noyabr 2020-ci il tarixli 437 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qanunsuz miqrantların saxlanılması mərkəzlərinin daxili intizam Qaydaları”nın 21 nömrəli əlavəsində - “Qanunsuz miqrantların saxlanılması mərkəzində saxlanılan əcnəbilərin və vətəndaşlığı olmayan şəxslərin daktiloskopik qeydiyyat vərəqi”nin “Fərqli əlamətləri və ya fiziki qüsurları” hissəsində “qüsurları” sözü “pozuntuları” sözü ilə əvəz edilmişdir.
