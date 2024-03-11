@@ -1,0 +1,15 @@
+body lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
+“Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 23 fevral tarixli 1102-VIQD nömrəli Qanununun tətbiqi və “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 26 yanvar tarixli 267 nömrəli, “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə bağlı əlavə tədbirlər barədə” 2003-cü il 23 oktyabr tarixli 969 nömrəli fərmanlarının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 24 iyun tarixli 1723 nömrəli Fərmanında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 23 fevral tarixli 1102-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki:
+1.1. “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun 24.9-cu maddəsinin ikinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+1.2. həmin Qanunun 24.9-cu maddəsinin ikinci cümləsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi nəzərdə tutulur.
+2. Azərbaycan Respublikasının Nazirlər Kabineti “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 23 fevral tarixli 1102-VIQD nömrəli Qanunundan irəli gələn məsələləri həll etsin.
+3. “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 26 yanvar tarixli 267 nömrəli, “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə bağlı əlavə tədbirlər barədə” 2003-cü il 23 oktyabr tarixli 969 nömrəli fərmanlarının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 24 iyun tarixli 1723 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022, № 6, maddə 607 (Cild I) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+3.1. 2.1-ci bənddə “24.7–24.9-cu” sözləri “24.7-ci, 24.8-ci maddələrində, 24.9-cu maddəsinin birinci və ikinci cümlələrində” sözləri ilə əvəz edilsin;
+3.2. 2.4-cü bənddə “, 24.9-cu” sözləri “maddələrində, 24.9-cu maddəsinin birinci və ikinci cümlələrində” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 11 mart 2024-cü il
+№ 18
