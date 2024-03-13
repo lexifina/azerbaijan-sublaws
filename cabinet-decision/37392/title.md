@@ -29,4 +29,9 @@ Sıra №-si | Yerləşmə vasitələrinin növləri
 17. | Hostellər
 18. | Dağ sığınacaqları
 19. | Uşaq sağlamlıq düşərgələri
-Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 mart 2024-cü il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 14 mart 2024-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 312)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 mart 2024-cü il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yerləşmə vasitələri hesab edilən mehmanxana tipli obyektlərin və müvəqqəti yaşayış üçün nəzərdə tutulmuş digər tikinti obyektlərinin Siyahısı”nın “Qeyd” hissəsi ləğv edilmişdir.
