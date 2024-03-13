@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Yerin təkindən istifadə olunmasının, onun mühafizəsi və idarə edilməsi mexanizmlərinin təkmilləşdirilməsi, bu sahəyə dövlət nəzarətinin gücləndirilməsi tədbirləri haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 16 iyul tarixli 205 nömrəli Fərmanına uyğun olaraq qərara alıram:
@@ -157,7 +158,7 @@ NİZAMNAMƏSİ
 5.1. Agentliyin ilkin nizamnamə fondu 100.000 (yüz min) manatdır.[^6]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi digər əmlakdan, Mineral Xammal Bazasının Bərpası üzrə Dövlət Fondunun vəsaitindən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini müvafiq qanunvericiliklə müəyyən edilmiş qaydada həyata keçirir.
-5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
+5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin sərəncamında qalan vəsaitdən Nazirlik əməkdaşlarının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^7]
 5.5. Agentliyin məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənən qiymətlərə (tariflərə) aid deyildir.
 6. AGENTLİYİN FƏALİYYƏTİNƏ NƏZARƏTİN FORMASI VƏ ƏHATƏ DAİRƏSİ
 6.1. Agentliyin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, təsisçinin səlahiyyətləri çərçivəsində Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -173,7 +174,8 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 1. 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 898)
 2. 13 iyul 2021-ci il tarixli 1395 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 iyul 2021-ci il, № 145, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 729)
 3. 17 iyul 2023-cü il tarixli 2220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 iyul 2023-cü il, “Azərbaycan” qəzeti, 18 iyul 2023-cü il, № 148, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 945)
-4. 8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 fevral 2024-cü il, “Xalq” qəzeti, 9 fevral 2024-cü il, № 28)
+4. 8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 fevral 2024-cü il, “Xalq” qəzeti, 9 fevral 2024-cü il, № 28, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №2, maddə 147)
+5. 13 mart 2024-cü il tarixli 19 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 14 mart 2024-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 259)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 iyul 2023-cü il tarixli 2220 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 1.1-ci bəndin birinci cümləsində “müsabiqə və hərracların” sözləri “hərracların (auksion və ya müsabiqənin)” sözləri ilə əvəz edilmişdir.
@@ -182,3 +184,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 3.1.17-ci yarımbəndində “sənaye və məişət tullantılarının” sözləri “tullantıların” sözü ilə əvəz edilmişdir.
 [^5]: 8 fevral 2024-cü il tarixli 2466 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 3.2.8-ci yarımbəndində “istehsalat və məişət tullantılarının” sözləri “tullantıların” sözü ilə əvəz edilmişdir.
 [^6]: 30 iyul 2020-ci il tarixli 1118 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 5.1-ci bəndindən “ilkin” sözü çıxarılmışdır.
+[^7]: 13 mart 2024-cü il tarixli 19 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyinin Nizamnaməsi”nin 5.4-cü bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
