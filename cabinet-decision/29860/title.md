@@ -25,7 +25,7 @@ Zonalar | Əmsallar
 11 | 0,75
 12 | 0,70
 2. Bakı şəhərində yerləşən binaların sahəsinin hər kvadratmetrinə görə ödənilməli olan əmlak vergisinin hesablanması üçün Bakı şəhəri üzrə zonalar və onların sərhədləri bu əmsalların əlavəsindəki bölgüyə uyğun olaraq müəyyən edilir.
-3. Bu əmsallarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu əmsallarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
  | “Azərbaycan Respublikası Vergi Məcəlləsinin 198.1.1-ci maddəsində nəzərdə tutulmuş fiziki şəxslərin əmlak vergisi məqsədləri üçün Bakı şəhərində yerləşən binalara tətbiq edilən əmsallar”a əlavə
 Bakı şəhəri üzrə müəyyən edilən zonalar və onların sərhədləri
 Zona 1.
@@ -88,3 +88,8 @@ Zığ, Sahil, Ramana, Zabrat qəsəbələri.
 Zona 12.
 Sərhədləri:
 Qaradağ, Xəzər və Sabunçu rayonlarının digər zonalarla əhatə olunmayan əraziləri.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 mart 2024-cü il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 14 mart 2024-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 313)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 mart 2024-cü il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Vergi Məcəlləsinin 198.1.1-ci maddəsində nəzərdə tutulmuş fiziki şəxslərin əmlak vergisi məqsədləri üçün Bakı şəhərində yerləşən binalara tətbiq edilən əmsallar”ın 3-cü hissəsi ləğv edilmişdir.
