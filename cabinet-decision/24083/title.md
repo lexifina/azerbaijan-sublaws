@@ -88,6 +88,8 @@ Q A Y D A L A R I
 Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər. [^1]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 648)
+2. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 01 may 2015-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük işində informasiya sistemlərindən, informasiya texnologiyalarından və onların təminat vasitələrindən istifadə Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+    12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük işində informasiya sistemlərindən, informasiya texnologiyalarından və onların təminat vasitələrindən istifadə Qaydaları”nın “Qeyd” hissəsi ləğv edilmişdir.

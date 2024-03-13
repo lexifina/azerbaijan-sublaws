@@ -30,9 +30,11 @@ Sıra №-si | Təşkilatın adı və hüquqi ünvanı | Əlaqə vasitələri (t
 1. 01 may 2015-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 643)
 2. 28 oktyabr 2016-cı il tarixli 425 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 noyabr 2016-cı il, № 241, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 10, maddə 1742)
 3. 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 188)
+4. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 2-ci hissə əlavə edilmişdir.
+    12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
 [^2]: 28 oktyabr 2016-cı il tarixli 425 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.3-cü bənddə “fəaliyyəti üçün lisenziya almış” sözləri “fəaliyyətini həyata keçirən” sözləri ilə əvəz edilmişdir.
 [^3]: 28 oktyabr 2016-cı il tarixli 425 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissənin mətni yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:

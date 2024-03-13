@@ -1,8 +1,9 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Dövlət reabilitasiya müəssisələrinin təşkili və fəaliyyəti Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikasının 2018-ci il 31 may tarixli 1153-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 18 iyul tarixli 213 nömrəli Fərmanının 1.1.8-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət reabilitasiya müəssisələrinin təşkili və fəaliyyəti Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 25 may 2021-ci il
@@ -76,3 +77,8 @@ QAYDASI
 5.8. Bu Qaydanın 5.6-cı və 5.7-ci bəndlərində göstərilən hallarda əlilliyi olan şəxs reabilitasiya müəssisəsi tərəfindən müvafiq tibb müəssisəsinə göndərilir.
 5.9. Fərdi Reabilitasiya Proqramında müəyyənləşdirilmiş tədbirlər üzrə görülmüş işlərə dair məlumat reabilitasiya müəssisəsi tərəfindən rübdə bir dəfədən az olmayaraq elektron qaydada, texniki səbəblərə görə bu mümkün olmadıqda kağız daşıyıcıda Nazirliyin tabeliyindəki Dövlət Tibbi-Sosial Ekspertiza və Reabilitasiya Agentliyinin müvafiq tibbi-sosial ekspert komissiyasına təqdim edilir.
 5.10. Əlilliyi olan şəxslərin reabilitasiya müəssisəsində yerləşdirilməsi ilə bağlı digər məsələlər “Çətin həyat şəraitində olan şəxslərin (ailələrin) dövlət sosial xidmət müəssisəsinə yerləşdirilməsi Qaydası”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 5 noyabr tarixli 320 nömrəli Qərarı və reabilitasiya müəssisəsinin nizamnaməsi ilə tənzimlənir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

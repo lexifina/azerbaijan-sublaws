@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 1.1.10-cu yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 17 mart 2020-ci il
@@ -24,11 +24,11 @@ STANDARTLARI
 3. Sosial müəssisələrin standartları
 3.1. Sosial müəssisələr öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin aktlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını və digər normativ hüquqi aktları, həmçinin bu Standartları rəhbər tuturlar.
 3.2. Sosial müəssisələrin standartları aşağıdakılardır:
-3.2.1. işçilərin orta illik sayının azı 80 faizini Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumları və ya “DOST” mərkəzlərinin göndərişi ilə işə qəbul olunmuş sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər - əlilliyi olan şəxslər, şəhid ailəsinin üzvləri, 20 yaşadək gənclər, yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideynlər, 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları tərbiyə edən valideynlər, pensiya yaşına iki ildən az qalmış şəxslər, cəzaçəkmə yerlərindən azad edilmiş şəxslər, məcburi köçkünlər (bundan sonra – Şəxslər) təşkil edirlər;[^1]
+3.2.1. işçilərin orta illik sayının azı 80 faizini Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumları və ya “DOST” mərkəzlərinin göndərişi ilə işə qəbul olunmuş sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər - əlilliyi olan şəxslər, şəhid ailəsinin üzvləri, 20 yaşadək gənclər, yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideynlər, 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları tərbiyə edən valideynlər, pensiya yaşına iki ildən az qalmış şəxslər, cəzaçəkmə yerlərindən azad edilmiş şəxslər, məcburi köçkünlər (bundan sonra – Şəxslər) təşkil edirlər;[^2]
 3.2.2. Şəxslərə məşğulluq imkanlarının artırılması üçün iş yerində təlim, o cümlədən peşəyönümü və peşəhazırlığı istiqamətində məsləhət xidmətləri göstərir;
 3.2.3. Şəxslərin peşə-əmək reabilitasiyası ilə bağlı tədbirləri həyata keçirir.
 3.3. Bu Standartların 3.2.2-ci və 3.2.3-cü yarımbəndlərində nəzərdə tutulmuş tədbirlər işəgötürənin və ya işsizlikdən sığorta vəsaiti hesabına həyata keçirilə bilər.
-3.4. Sosial müəssisələrdə Şəxslər üçün nəzərdə tutulan iş yerlərinə Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumları və ya “DOST” mərkəzləri tərəfindən göndəriş verilmədiyi halda, sosial müəssisə tərəfindən həmin iş yerlərinə bu kateqoriyadan olan digər şəxslər işə qəbul edilə bilərlər. [^2]
+3.4. Sosial müəssisələrdə Şəxslər üçün nəzərdə tutulan iş yerlərinə Nazirliyin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumları və ya “DOST” mərkəzləri tərəfindən göndəriş verilmədiyi halda, sosial müəssisə tərəfindən həmin iş yerlərinə bu kateqoriyadan olan digər şəxslər işə qəbul edilə bilərlər. [^3]
 4. Kvotadan əlavə iş yerlərinə dair standartlar
 4.1. Kvotadan əlavə iş yerləri:
 4.1.1. işəgötürənin vəsaiti, yaxud qanunla qadağan edilməyən digər mənbələr hesabına yaradıla bilər;
@@ -40,9 +40,11 @@ STANDARTLARI
 2. 12 iyul 2021-ci il tarixli 201 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 iyul 2021-ci il, № 144, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 864)
 3. 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 iyul 2021-ci il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 873)
 4. 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 oktyabr 2022-ci il, “Xalq” qəzeti, 19 oktyabr 2022-ci il, № 228, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1221)
+5. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.2.1-ci yarımbəndində və 3.4-cü bəndində “yerli məşğulluq” sözləri “müvafiq yerli” sözləri ilə əvəz edilmişdir.
+[^1]: 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.2.1-ci yarımbəndində və 3.4-cü bəndində “yerli məşğulluq” sözləri “müvafiq yerli” sözləri ilə əvəz edilmişdir.
     12 iyul 2021-ci il tarixli 201 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.2.1-ci yarımbəndinə “əlilliyi olan şəxslər,” sözlərindən sonra “şəhid ailəsinin üzvləri,” sözləri əlavə edilmişdir.
     15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.2.1-ci yarımbəndində “sağlamlıq imkanları məhdud 18 yaşınadək” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
-[^2]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.4-cü bəndində “işçi göndərilmədiyi” sözləri “göndəriş verilmədiyi” sözləri ilə əvəz edilmişdir.
+[^3]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müəssisələrin və kvotadan əlavə iş yerlərinin Standartları”nın 3.4-cü bəndində “işçi göndərilmədiyi” sözləri “göndəriş verilmədiyi” sözləri ilə əvəz edilmişdir.

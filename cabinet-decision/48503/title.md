@@ -1,8 +1,9 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “İnfrastruktur obyektlərinin əlilliyi olan şəxslərin istifadəsi üçün ağlabatan uyğunlaşdırılması Qaydası”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikasının 2018-ci il 31 may tarixli 1153-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 18 iyul tarixli 213 nömrəli Fərmanının 1.1.12-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İnfrastruktur obyektlərinin əlilliyi olan şəxslərin istifadəsi üçün ağlabatan uyğunlaşdırılması Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 noyabr 2021-ci il
@@ -43,3 +44,8 @@ QAYDASI
 6. Yekun müddəalar
 6.1. Obyektlərin layihələndirilməsi və tikintisi zamanı əlilliyi olan şəxslərin tələbatının nəzərə alınmasına, istismarda olan infrastruktur obyektlərinin əlilliyi olan şəxslərin istifadəsi üçün ağlabatan uyğunlaşdırılmasına dövlət nəzarəti həmin obyektlərin layihələndirilməsi və tikintisi zamanı əlilliyi olan şəxslərin tələbatının nəzərə alınmasına münasibətdə Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, istismarda olan obyektlərin əlilliyi olan şəxslərin istifadəsi üçün ağlabatan uyğunlaşdırılmasına münasibətdə isə yerli icra hakimiyyəti orqanları tərəfindən həyata keçirilir.
 6.2. Bu Qaydanın 3.1.1-ci və 3.1.2-ci yarımbəndlərində göstərilən şəxslər (təşkilatlar) ağlabatan uyğunlaşdırılmanın aparılmasından imtina edilməsinə dair Təşkilatın qərarı ilə razılaşmadıqda, “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq inzibati qaydada və məhkəməyə şikayət verə bilərlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

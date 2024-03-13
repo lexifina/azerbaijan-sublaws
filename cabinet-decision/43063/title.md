@@ -1,9 +1,10 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın təsdiq edilməsi və “İşsizlərin qeydiyyata alınması Qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 22 yanvar tarixli 14 nömrəli Qərarının ləğv edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası” təsdiq edilsin (əlavə olunur).
 2. “İşsizlərin qeydiyyata alınması Qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 22 yanvar tarixli 14 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 1, maddə 92; 2006, № 9, maddə 830; 2011, № 5, maddə 449; 2017, № 4, maddə 620) ləğv edilsin.
-3. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 25 iyul 2019-cu il
 № 327
@@ -11,7 +12,7 @@ Bakı şəhəri, 25 iyul 2019-cu il
 İşaxtaran və işsiz şəxslərin qeydiyyata alınması
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 5.1-ci maddəsinə əsasən hazırlanmışdır və işaxtaran və işsiz şəxslərin Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumlarında və “DOST” mərkəzlərində (bundan sonra – Mərkəz) qeydiyyata alınması qaydasını müəyyən edir.[^1]
+1.1. Bu Qayda “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 5.1-ci maddəsinə əsasən hazırlanmışdır və işaxtaran və işsiz şəxslərin Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumlarında və “DOST” mərkəzlərində (bundan sonra – Mərkəz) qeydiyyata alınması qaydasını müəyyən edir.[^2]
 1.2. Bu Qaydada istifadə olunan anlayışlar Azərbaycan Respublikasının Əmək Məcəlləsi, “Məşğulluq haqqında” və “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının qanunları ilə müəyyənləşdirilmiş mənaları ifadə edir.
 2. İşaxtaran və işsiz şəxslərin qeydiyyata alınması
 2.1. 15 yaşı tamam olmuş hər bir şəxs işaxtaran kimi qeydiyyata alınmaq üçün “Elektron hökumət” və ya “e-sosial” portallarının mövcud autentifikasiya vasitələrindən istifadə etməklə, Mərkəzləşdirilmiş Elektron İnformasiya Sisteminin (bundan sonra – MEİS) “Məşğulluq” altsistemində (bundan sonra – MAS) forması Qanunun 5.3-cü maddəsinə uyğun olaraq müəyyən edilmiş “Müraciət-Ərizə”ni dolduraraq təsdiq etməlidir.
@@ -20,7 +21,7 @@ QAYDASI
 2.4. İşsiz kimi qeydiyyata alınmazdan əvvəl işaxtaranın Qanunun 4-cü maddəsinə uyğun olaraq məşğul şəxslərin dairəsinə aid olmaması məşğul şəxslərin reyestrində MAS tərəfindən yoxlanılır. İşaxtaranın məşğul şəxs olduğu müəyyən edildikdə, onun işsiz şəxs kimi qeydiyyata alınmasına yol verilmir və bu barədə məlumat səbəbi göstərilməklə, onun şəxsi kabinetində yerləşdirilir.
 2.5. İşsiz kimi qeydiyyata alınan şəxsə münasib iş təklifi bu Qaydanın 4-cü hissəsinə uyğun olaraq həyata keçirilir.
 3. Fərdi məşğulluq vərəqinin məzmunu və ondan istifadə edilməsi
-3.1. Qanunun 5.4-cü maddəsinə əsasən şəxs işaxtaran kimi qeydiyyata alındığı zaman MAS-a daxil etdiyi və MEİS-dən əldə edilən məlumatlar əsasında avtomatlaşdırılmış qaydada fərdi məşğulluq vərəqi tərtib edilir. [^2]
+3.1. Qanunun 5.4-cü maddəsinə əsasən şəxs işaxtaran kimi qeydiyyata alındığı zaman MAS-a daxil etdiyi və MEİS-dən əldə edilən məlumatlar əsasında avtomatlaşdırılmış qaydada fərdi məşğulluq vərəqi tərtib edilir. [^3]
 3.2. Şəxsin bu Qaydaya uyğun olaraq işaxtaran və işsiz şəxs kimi qeydiyyata alınması zamanı elektron informasiya resurslarından əldə edilməsi mümkün olmayan fərdi məlumatları daxil etməsi üçün imkan yaradılır.
 3.3. Fərdi məşğulluq vərəqində işaxtaran və işsiz şəxslə bağlı aşağıdakı məlumatlar yerləşdirilir:
 3.3.1. fərdi məlumatlar, o cümlədən:
@@ -28,8 +29,8 @@ QAYDASI
 3.3.1.2. məşğulluq tarixçəsi (olduğu təqdirdə);
 3.3.2. təklif olunan münasib iş və aktiv məşğulluq tədbirləri, onların icra vəziyyəti.
 3.4. Qanunun 5.6-cı maddəsinə uyğun olaraq işaxtaran və işsiz şəxslərin MAS-da real vaxt rejimində fərdi məşğulluq vərəqindən çıxarış əldə etmək hüququ vardır.
-3.5. Qanunun 5.7-ci maddəsinə uyğun olaraq işaxtaran və işsiz kimi qeydiyyata alınmış şəxslərin ixtisası, peşəsi, əlilliyi və yaşayış ünvanı üzrə məlumatlar dəyişdiyi halda, onlar şəxsi kabinetlərindən istifadə etməklə, MEİS-də həmin məlumatları yeniləməlidirlər.[^3]
-3.6. İşaxtaran və işsiz kimi qeydiyyata alınmış şəxslər Qanunda nəzərdə tutulmuş aktiv məşğulluq tədbirinə cəlb edildiyi zaman bu barədə məlumatlar Mərkəz tərəfindən fərdi məşğulluq vərəqinə daxil edilir və MEİS tərəfindən avtomatik yoxlanılaraq yenilənir.[^4]
+3.5. Qanunun 5.7-ci maddəsinə uyğun olaraq işaxtaran və işsiz kimi qeydiyyata alınmış şəxslərin ixtisası, peşəsi, əlilliyi və yaşayış ünvanı üzrə məlumatlar dəyişdiyi halda, onlar şəxsi kabinetlərindən istifadə etməklə, MEİS-də həmin məlumatları yeniləməlidirlər.[^4]
+3.6. İşaxtaran və işsiz kimi qeydiyyata alınmış şəxslər Qanunda nəzərdə tutulmuş aktiv məşğulluq tədbirinə cəlb edildiyi zaman bu barədə məlumatlar Mərkəz tərəfindən fərdi məşğulluq vərəqinə daxil edilir və MEİS tərəfindən avtomatik yoxlanılaraq yenilənir.[^5]
 3.7. İşaxtaran və işsiz şəxsin qeydiyyatı ləğv edildikdə, fərdi məşğulluq vərəqi MAS-da deaktiv edilir və təkrar qeydiyyat zamanı aktivləşdirilərək, müvafiq qeydlərin aparılması davam etdirilir.
 4. Münasib iş təklifi
 4.1. Qanunun 5.5-ci maddəsinə uyğun olaraq şəxs işaxtaran kimi qeydiyyata alındığı gündən 5 (beş) iş günü müddətində Mərkəz vakansiya bankından münasib iş təklifini seçərək, işaxtaranın şəxsi kabinetində yerləşdirir.
@@ -42,15 +43,17 @@ QAYDASI
 5.1. Qanunun 5.8-5.12-ci maddələri ilə müəyyən edilmiş hallar MEİS tərəfindən aşkar edildiyi halda, işaxtaran və işsiz kimi qeydiyyata alınmış şəxslərin müvafiq olaraq qeydiyyatdan müvəqqəti çıxarılması, qeydiyyatının ləğv edilməsi və qeydiyyata alınmasından imtina edilməsi barədə Mərkəz tərəfindən qərar qəbul olunur.
 5.2. İşsiz kimi qeydiyyata alınmayan və ya Qanunun 5.11.4-cü maddəsinə əsasən işsiz kimi qeydiyyatı ləğv olunan şəxs işaxtaran kimi qeydiyyatda saxlanılır və işsiz kimi qeydiyyata alınmaq üçün 1 (bir) aydan sonra təkrar müraciət etmək hüququna malikdir.
 5.3. Qanunun 5.14-cü maddəsinə əsasən işaxtaran kimi qeydiyyatı ləğv edilmiş şəxs həmin hal aradan qaldırıldıqdan sonra işaxtaran kimi qeydiyyata alınmaq üçün təkrar müraciət etmək hüququna malikdir.
-5.4. Qanunun 5.8-ci və 5.10-cu maddələrinə əsasən işaxtaran və ya işsiz kimi qeydiyyatdan müvəqqəti çıxarılmış şəxslərin təkrar qeydiyyatı onların elektron müraciəti əsasında həmin maddələrdə nəzərdə tutulan müddətlər bitdiyi halda, müraciət edildiyi gündən sonrakı ayın 1-dən bərpa edilir.[^5]
+5.4. Qanunun 5.8-ci və 5.10-cu maddələrinə əsasən işaxtaran və ya işsiz kimi qeydiyyatdan müvəqqəti çıxarılmış şəxslərin təkrar qeydiyyatı onların elektron müraciəti əsasında həmin maddələrdə nəzərdə tutulan müddətlər bitdiyi halda, müraciət edildiyi gündən sonrakı ayın 1-dən bərpa edilir.[^6]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 666)
 2. 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 iyul 2021-ci il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 873)
 3. 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 17 oktyabr 2022-ci il, “Xalq” qəzeti, 19 oktyabr 2022-ci il, № 228, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1221)
+4. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 1.1-ci bəndində “Nazirliyi yanında Dövlət Məşğulluq Xidmətinin şəhər, rayon məşğulluq orqanlarında” sözləri “Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumlarında” sözləri ilə əvəz edilmişdir.
-[^2]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 3.1-ci bənddə “elektron” sözü “avtomatlaşdırılmış” sözü ilə əvəz edilmişdir.
-[^3]: 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 3.5-ci bəndində “sağlamlıq imkanlarının məhdudluğu” sözləri “əlilliyi” sözü ilə əvəz edilmişdir.
-[^4]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 3.6-cı bənddən “Mərkəz tərəfindən fərdi məşğulluq vərəqinə daxil edilir və” sözləri çıxarılmışdır.
-[^5]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”na yeni məzmunda 5.4-cü bənd əlavə edilmişdir.
+[^1]: 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
+[^2]: 5 iyun 2021-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 1.1-ci bəndində “Nazirliyi yanında Dövlət Məşğulluq Xidmətinin şəhər, rayon məşğulluq orqanlarında” sözləri “Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin müvafiq yerli qurumlarında” sözləri ilə əvəz edilmişdir.
+[^3]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 3.1-ci bənddə “elektron” sözü “avtomatlaşdırılmış” sözü ilə əvəz edilmişdir.
+[^4]: 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 3.5-ci bəndində “sağlamlıq imkanlarının məhdudluğu” sözləri “əlilliyi” sözü ilə əvəz edilmişdir.
+[^5]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”nın 3.6-cı bənddən “Mərkəz tərəfindən fərdi məşğulluq vərəqinə daxil edilir və” sözləri çıxarılmışdır.
+[^6]: 17 iyul 2021-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İşaxtaran və işsiz şəxslərin qeydiyyata alınması Qaydası”na yeni məzmunda 5.4-cü bənd əlavə edilmişdir.

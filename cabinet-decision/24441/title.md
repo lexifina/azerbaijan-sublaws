@@ -31,7 +31,9 @@ Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 mart 2015-ci il tarixli 67 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 5 aprel 2015-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 4, maddə 444)
 2. 01 may 2015-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 645)
+3. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 mart 2015-ci il tarixli 67 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ayrı-ayrı gömrük əməliyyatı və ya gömrük proseduru ilə bağlı gömrük orqanının icazəsinin verilməsi Qaydaları”nın 3.3-cü bəndində “3 (üç)” sözləri “2 (iki)” sözləri ilə əvəz edilmişdir.
 [^2]: 01 may 2015-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ayrı-ayrı gömrük əməliyyatı və ya gömrük proseduru ilə bağlı gömrük orqanının icazəsinin verilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+    12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ayrı-ayrı gömrük əməliyyatı və ya gömrük proseduru ilə bağlı gömrük orqanının icazəsinin verilməsi Qaydaları”nın “Qeyd” hissəsi ləğv edilmişdir.
