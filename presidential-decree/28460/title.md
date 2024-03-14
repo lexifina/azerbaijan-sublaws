@@ -6,7 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 3. Azərbaycan Respublikasının Nazirlər Kabineti:
 3.1. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş Konsepsiyanı nəzərə almaqla, Azərbaycan Milli Elmlər Akademiyası nəzdində Təbiət Tarixi Muzeyinin nizamnaməsini və strukturunu Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla üç ay müddətində təsdiq etsin;
 3.2. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş Konsepsiyaya uyğun olaraq Azərbaycan Milli Elmlər Akademiyası nəzdində Təbiət Tarixi Muzeyinin fəaliyyətə başlaması üçün Azərbaycan Respublikasının Prezidentinə məlumat verməklə Azərbaycan Milli Elmlər Akademiyası ilə birlikdə zəruri tədbirlər görsün;
-3.3. 2015-ci il və sonrakı illər üzrə Azərbaycan Milli Elmlər Akademiyası nəzdində Təbiət Tarixi Muzeyinin Azərbaycan Respublikası dövlət büdcəsinin vəsaiti hesabına maliyyələşdirilməsi üçün zəruri tədbirlər görsün;
+3.3. 2015-ci il və sonrakı illər üzrə Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində Təbiət Tarixi Muzeyinin Azərbaycan Respublikası dövlət büdcəsinin vəsaiti hesabına maliyyələşdirilməsi üçün zəruri tədbirlər görsün;[^1]
 3.4. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 4. Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi Bakı Şəhər İcra Hakimiyyəti ilə birlikdə Azərbaycan Milli Elmlər Akademiyası nəzdində Təbiət Tarixi Muzeyi üçün zəruri yer ayrılmasını dörd ay müddətində təmin etsin.
 5. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi Azərbaycan Milli Elmlər Akademiyası ilə birlikdə bu Fərmanın 3.2-ci bəndində göstərilən müddətdə Azərbaycan Milli Elmlər Akademiyası nəzdində Təbiət Tarixi Muzeyinin zəruri eksponatlarla təchiz edilməsini təmin etsin.
@@ -54,4 +54,10 @@ Konsepsiyada Azərbaycanın milli təbii dəyərlərinin beynəlxalq normalara �
 6.3. Muzeyin maliyyə mənbələrinin diversifikasiyası üçün aşağıdakı əsas tədbirlər müəyyən edilir:
 6.3.1. dövlət büdcəsindən muzeyə ayrılan vəsaitin inventarlaşdırılması, təhlili, qiymətləndirilməsi və səmərəliliyinin artırılması nəticəsində optimal maliyyələşmə həddinin müəyyənləşdirilməsi, habelə xərclərin ünvanlı istifadəsi məqsədi ilə dövlət sifarişlərinin daha geniş tətbiq olunması və ayrılan vəsaitlərə nəzarətin gücləndirilməsi;
 6.3.2. alternativ maliyyə mənbələrinin (büdcədənkənar vəsaitlər və qanunla qadağan olunmayan digər maliyyə mənbələri) cəlb edilməsi.
-6.4. Konsepsiyanın icrasını Azərbaycan Milli Elmlər Akademiyası və Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi həyata keçirirlər. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi muzeyin eksponatlarla zənginləşdirilməsi məqsədi ilə onların Azərbaycan Respublikasına gətirilməsinə və təbiətdən götürülməsinə icazə verir və nəzarət edir.
+6.4. Konsepsiyanın icrasını Azərbaycan Respublikasının Elm və Təhsil Nazirliyi və Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi həyata keçirirlər. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi muzeyin eksponatlarla zənginləşdirilməsi məqsədi ilə onların Azərbaycan Respublikasına gətirilməsinə və təbiətdən götürülməsinə icazə verir və nəzarət edir. [^2]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 mart 2024-cü il, “Xalq” qəzeti, 15 mart 2024-cü il, № 58, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 262)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bənddə “Milli Elmlər Akademiyası nəzdində” sözləri “Respublikası Elm və Təhsil Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.
+[^2]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasında geologiya, paleontologiya, mineralogiya və fauna üzrə Təbiət Tarixi Muzeyinin yaradılması Konsepsiyası”nın 6.4-cü bəndinin birinci cümləsində “Milli Elmlər Akademiyası” sözləri “Respublikasının Elm və Təhsil Nazirliyi” sözləri ilə əvəz edilmişdir.
