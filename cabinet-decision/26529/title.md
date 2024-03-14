@@ -25,7 +25,7 @@ QAYDALARI
 2.1.11. mümkün xalis satış dəyəri – adi fəaliyyət zamanı nəzərdə tutulmuş satış qiymətindən işin tamamlanmasına çəkilməsi ehtimal edilən xərclər və satışın, mübadilənin və ya bölüşdürmənin həyata keçirilməsi üçün ehtimal edilən xərclər çıxıldıqdan sonra qalan məbləğdir;
 2.1.12. likvidlik-təşkilatın aktivinin nominal dəyərinin dəyişilməz saxlanılmaqla, onların qısa müddətdə nağd pul vəsaitlərinə çevrilməsi yolu ilə yaranmış öhdəliklərinin yerinə yetirilməsi qabiliyyətidir.
 3. Maliyyə hesabatlarının tərkib hissələri
-3.1. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 16 noyabr tarixli 263 nömrəli qərarı ilə təsdiq edilmiş “Siyasi partiyaların illik maliyyə hesabatının forması, məzmunu və təqdim edilmə Qaydası”na uyğun olaraq maliyyə hesabatlarının tərkib hissələri “Maliyyə vəziyyəti haqqında hesabat”dan, “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”dan, “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”dən ibarətdir.
+3.1. Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 3 avqust tarixli 262 nömrəli Qərarı ilə təsdiq edilmiş “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na uyğun olaraq maliyyə hesabatlarının tərkib hissələri “Maliyyə vəziyyəti haqqında hesabat”dan, “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”dan və “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”dən ibarətdir.[^4]
 4. Maliyyə hesabatlarının əsaslandığı ehtimallar (prinsiplər)
 4.1. Mühasibat uçotunun aparılması və maliyyə hesabatlarının hazırlanması zamanı konseptual əsaslarla iki əsas prinsipin mövcudluğu gözlənilir:
 4.1.1. hesablama metodu;
@@ -40,7 +40,7 @@ QAYDALARI
 4.9. Təşkilatın iki ildən sonra fəaliyyətinin dayandırılacağı halda, aktivlər qısamüddətli aktivlər kimi maliyyə vəziyyəti haqqında hesabatda xalis satış dəyəri ilə əks etdirilir. Həmin aktivlərin xaric olmasından əldə edilən vəsait ilk növbədə kreditorlarla bağlı öhdəliklərin ödənilməsinə yönəldilir.
 4.10. Ləğvetmə konsepsiyasına uyğun olaraq, maliyyə hesabatlarının istifadəçiləri öhdəliklərin mövcudluğu və ödənilməsinin mümkünlüyü barədə etibarlı məlumatın alınmasında maraqlı olduqlarından, bu öhdəliklərin uzunmüddətli və qısamüddətli öhdəliklər kimi deyil, daha çox kreditor borclarının prioriteti üzrə qruplaşdırılmasına üstünlük verirlər.
 5. Maliyyə hesabatlarının elementləri
-5.1. Maliyyə hesabatlarının elementləri maliyyə vəziyyəti haqqında hesabatda aktiv, öhdəlik və kapitaldan, maliyyə fəaliyyətinin nəticələri haqqında hesabatda isə gəlir və xərclərdən ibarətdir.
+5.1. Maliyyə hesabatlarının elementləri maliyyə vəziyyəti haqqında hesabatda aktiv, öhdəlik və kapitaldan, maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabatda isə gəlir və xərclərdən ibarətdir.
 6. Maliyyə hesabatlarının elementlərinin tanınması
 6.1. Aktivin tanınması
 6.1.1. aktiv yalnız təşkilata gələcək iqtisadi səmərənin axını ehtimal olunduğu və onun dəyərinin və ya qiymətinin etibarlı səviyyədə qiymətləndirilməsi imkanının mövcud olduğu hallarda, maliyyə vəziyyəti haqqında hesabatda tanınır;
@@ -50,14 +50,14 @@ QAYDALARI
 6.2.2. öhdəlik tanınma meyarına uyğun olaraq tanındıqdan və qiymətləndirildikdən sonra uçota alınmaqla təşkilatın maliyyə vəziyyəti haqqında hesabatlarda əks etdirilir.
 6.3. Gəlirin tanınması:
 6.3.1. gəlir aktivlərin artması və öhdəliklərin azalması ilə bağlı iqtisadi səmərənin artımının baş verdiyi və bu artımın etibarlı səviyyədə qiymətləndirilməsi mümkün olduğu hallarda tanınır;
-6.3.2. gəlir tanınma meyarına uyğun olaraq tanındıqdan və qiymətləndirildikdən sonra uçota alınmaqla, təşkilatın maliyyə fəaliyyətinin nəticələri haqqında hesabatda əks etdirilir.
+6.3.2. gəlir tanınma meyarına uyğun olaraq tanındıqdan və qiymətləndirildikdən sonra uçota alınmaqla, təşkilatın maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabatda əks etdirilir.
 6.4. Xərcin tanınması:
-6.4.1. xərc aktivlərin azalması və öhdəliklərin artması ilə bağlı iqtisadi səmərənin azalmasının baş verdiyi və bu azalmanın etibarlı səviyyədə qiymətləndirilməsi mümkün olduğu hallarda tanınır. Məsrəflər gəlirlərin ayrı-ayrı maddələri ilə birbaşa əlaqəli olduğu təqdirdə, xərc kimi gəlirlərlə eyni vaxtda tanınmalıdır. Məsrəflər gəlirlərlə birbaşa əlaqəli olmadıqda, hesabat dövründə sistematik və ardıcıl olaraq bölüşdürülməklə maliyyə fəaliyyətinin nəticələri haqqında hesabatda xərc kimi dərhal tanınır. Məsrəflər maliyyə vəziyyəti haqqında hesabatda aktivin tanınma meyarlarına uyğun gəldikdə, maliyyə fəaliyyətinin nəticələri haqqında hesabatda xərc kimi tanınmır;
-6.4.2. xərc tanınma meyarına uyğun olaraq tanındıqdan və qiymətləndirildikdən sonra uçota alınmaqla, təşkilatın maliyyə fəaliyyətinin nəticələri haqqında hesabatda əks etdirilir.
+6.4.1. xərc aktivlərin azalması və öhdəliklərin artması ilə bağlı iqtisadi səmərənin azalmasının baş verdiyi və bu azalmanın etibarlı səviyyədə qiymətləndirilməsi mümkün olduğu hallarda tanınır. Məsrəflər gəlirlərin ayrı-ayrı maddələri ilə birbaşa əlaqəli olduğu təqdirdə, xərc kimi gəlirlərlə eyni vaxtda tanınmalıdır. Məsrəflər gəlirlərlə birbaşa əlaqəli olmadıqda, hesabat dövründə sistematik və ardıcıl olaraq bölüşdürülməklə maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabatda xərc kimi dərhal tanınır. Məsrəflər maliyyə vəziyyəti haqqında hesabatda aktivin tanınma meyarlarına uyğun gəldikdə, maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabatda xərc kimi tanınmır;
+6.4.2. xərc tanınma meyarına uyğun olaraq tanındıqdan və qiymətləndirildikdən sonra uçota alınmaqla, təşkilatın maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabatda əks etdirilir.
 7. Təşkilatlarda maliyyə hesabatlarına uyğun olaraq mühasibat uçotunun Hesablar Planının konseptual əsasları
-7.1. Hesablar Planı təşkilat tərəfindən təqdim edilən “Maliyyə vəziyyəti haqqında hesabat”dan və “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”dan fərqli olaraq özündə maliyyə informasiyasını daha dolğun təcəssüm etdirir. Hesablar Planı maliyyə hesabatı elementlərinin qruplaşdırılması və dəyər ifadəsində cari vəziyyətinin əks etdirilməsi üçün nəzərdə tutulmuşdur. Hesablar Planı üzrə hesablar azalan likvidlik dərəcəsi qaydasında düzülür. Hesablar Planında maliyyə hesabatının bölməsinin nömrəsi bir, maddəsinin nömrəsi iki, mühasibat uçotunun hesablarının nömrəsi isə üç rəqəmdən ibarət olmaqla müəyyən edilir. Təşkilatlar tərəfindən Hesablar Planında təhlilin, nəzarətin aparılması və maliyyə hesabatlarının tərtib olunması tələblərindən asılı olaraq müvafiq subhesablar açılır.
+7.1. Hesablar Planı təşkilat tərəfindən təqdim edilən “Maliyyə vəziyyəti haqqında hesabat”dan və “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”dan fərqli olaraq özündə maliyyə informasiyasını daha dolğun təcəssüm etdirir. Hesablar Planı maliyyə hesabatı elementlərinin qruplaşdırılması və dəyər ifadəsində cari vəziyyətinin əks etdirilməsi üçün nəzərdə tutulmuşdur. Hesablar Planı üzrə hesablar azalan likvidlik dərəcəsi qaydasında düzülür. Hesablar Planında maliyyə hesabatının bölməsinin nömrəsi bir, maddəsinin nömrəsi iki, mühasibat uçotunun hesablarının nömrəsi isə üç rəqəmdən ibarət olmaqla müəyyən edilir. Təşkilatlar tərəfindən Hesablar Planında təhlilin, nəzarətin aparılması və maliyyə hesabatlarının tərtib olunması tələblərindən asılı olaraq müvafiq subhesablar açılır.
 7.2. “Maliyyə vəziyyəti haqqında hesabat”ın müvafiq maddələrində təşkilat tərəfindən hesabat dövrünün sonuna və əvvəlinə mühasibat uçotu (sintetik) hesablarının yekunlaşdırılmış qalıqları əks etdirilir.
-7.3. “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın müvafiq maddələrində isə təşkilat tərəfindən hesabat dövrünün sonuna və əvvəlinə mühasibat uçotu (sintetik) hesablarının yekunlaşdırılmış dövriyyələri əks etdirilir.
+7.3. “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın müvafiq maddələrində isə təşkilat tərəfindən hesabat dövrünün sonuna və əvvəlinə mühasibat uçotu (sintetik) hesablarının yekunlaşdırılmış dövriyyələri əks etdirilir.
 7.4. Sintetik hesablar maliyyə hesabatlarının elementlərinin (aktivlərin, öhdəliklərin və kapitalın, habelə gəlir və xərclərin) müəyyən edilmiş növlər və əlamətlər üzrə ümumiləşdirilmiş informasiyasının qruplaşdırılmasını təmin edir. Sintetik hesabın bir hissəsini təşkil edən subhesab isə özündə qruplaşdırılmış analitik uçot məlumatlarını əks etdirməklə, göstərilən sintetik hesabda maliyyə hesabatlarının elementləri barədə ümumiləşdirilmiş informasiyanı açıqlayır.
 7.5. Bu Qaydalarla müəyyən edilən Hesablar Planı aşağıdakı bölmələrdən ibarətdir:
 7.5.1. Bölmə 1. Uzunmüddətli aktivlər
@@ -107,9 +107,9 @@ Maliyyə hesabatının bölməsi / maddəsi | Hesabın nömrəsi | Tövsiyə edi
  | 222 |  | Bank hesablaşma hesabları
  | 223 |  | Pul vəsaitlərinin ekvivalentlərı
 23 |  |  | Sair qısamüddətli aktivlər
- | 241 |  | Təhtəlhesab məbləğlər
- | 242 |  | Verilmiş qısamüddətli avanslar
- | 243 |  | Digər qısamüddətli aktivlər
+ | 231[^5] |  | Təhtəlhesab məbləğlər
+ | 232 |  | Verilmiş qısamüddətli avanslar
+ | 233 |  | Digər qısamüddətli aktivlər
 3 |  |  | Xalis aktivlər (kapital)
 30 |  |  | Ehtiyat fondu
  | 311 |  | Yenidənqiymətləndirmə üzrə ehtiyat fondu
@@ -157,14 +157,14 @@ Maliyyə hesabatının bölməsi / maddəsi | Hesabın nömrəsi | Tövsiyə edi
  | 542 |  | Digər qısamüddətli öhdəliklər
 6 |  |  | Gəlirlər
 60 |  |  | Gəlirlər
- | 601 |  | Üzvlük haqları
- | 602 |  | Əmlakdan götürülən gəlir
- | 603 |  | Tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan başqa fəaliyyətdən götürülən gəlir
- | 604 |  | İanələr şəklində götürülən gəlir
- | 605 |  | Seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait
- | 606 |  | Aşağı təşkilatların ödənişləri
- | 607 |  | Dövlət büdcəsindən ayrılan vəsait
- | 608 |  | Hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak
+ | 601 |  | Üzvlük haqqı[^6]
+ | 602 |  | İanə
+ | 603 |  | Dövlət maliyyə yardımı
+ | 604 |  | Çap mediasının təsis edilməsindən, o cümlədən çap mediasının iştirakçısı olmaqdan əldə edilən gəlir
+ | 605 |  | İctimai-siyasi nəşrlərin, digər təbliğat və təşviqat materiallarının hazırlanması və satışından gəlir
+ | 606 |  | Mülki hüquq müqavilələri üzrə, o cümlədən əmlakından istifadə və onun satılmasından əldə edilən gəlir
+ | 607 |  | Hüquq varisliyi və ya vərəsəlik (miras aktivi) yolu ilə əldə edilmiş əmlak
+ | 608 |  | Qanunla qadağan olunmayan digər gəlirlər
  | 609 |  | Digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ)
  | 610 |  | Cəmi gəlirlər
 7 |  |  | Xərclər
@@ -172,7 +172,7 @@ Maliyyə hesabatının bölməsi / maddəsi | Hesabın nömrəsi | Tövsiyə edi
  | 701 |  | Cari işlərə sərf olunan vəsait
  | 702 |  | Siyasi partiyanın saxlanılmasına və informasiya təminatına çəkilən xərclər
  | 703 |  | İctimaiyyətlə əlaqələrə və seçkilərin keçirilməsinə çəkilən xərclər
- | 704 |  | Aşağı təşkilatlara ödənişlər
+ | 704 |  | Yerli (aşağı) təşkilatlara ödənişlər
  | 705 |  | Kreditlər üzrə faizlər
  | 706 |  | Fərdi xərclər
  | 707 |  | Sair xərclər
@@ -258,55 +258,51 @@ Maliyyə hesabatının bölməsi / maddəsi | Hesabın nömrəsi | Tövsiyə edi
 11.5.7. “Cəmi qısamüddətli öhdəliklər” sətri üzrə yekun məbləğlər müvafiq olaraq “Maliyyə vəziyyəti haqqında hesabat”ın 4-cü və 6-cı sütunlarında əks etdirilir.
 11.5.8. “Cəmi öhdəliklər” sətri üzrə yekun məbləğlər müvafiq olaraq “Maliyyə vəziyyəti haqqında hesabat”ın 4-cü və 6-cı sütunlarında əks etdirilir.
 11.5.9. ”Cəmi xalis aktivlər (kapital) və öhdəliklər” sətri üzrə yekun məbləğlər müvafiq olaraq “Maliyyə vəziyyəti haqqında hesabat”ın 4-cü və 6-cı sütunlarında əks etdirilir.
-12. “Maliyyə fəaliyyətinin nəticələri haqqında hesabat” üzrə maliyyə informasiyasının qruplaşdırılması
-12.1. Təşkilat tərəfindən hesabat dövründə tanınmış bütün gəlir, xərc və mənfəət (zərər) haqqında maliyyə informasiyası “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”da əks olunmaqla, aşağıdakı maliyyə elementləri üzrə qruplaşdırılır:
+12. “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat” üzrə maliyyə informasiyasının qruplaşdırılması
+12.1. Təşkilat tərəfindən hesabat dövründə tanınmış bütün gəlir, xərc və mənfəət (zərər) haqqında maliyyə informasiyası “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”da əks olunmaqla, aşağıdakı maliyyə elementləri üzrə qruplaşdırılır:
 12.1.1. gəlirlər;
 12.1.2. xərclər;
 12.1.3. ümumi mənfəət (zərər).
-13. “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın Hesablar Planına uyğun hazırlanması və tərtib edilməsi
-13.1. Gəlirlər
-13.1.1. “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”da gəlirlər aşağıdakı maddələr üzrə ümumiləşdirilir:
-13.1.1.1. üzvlük haqları;
-13.1.1.2. əmlakdan götürülən gəlir;
-13.1.1.3. tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan buna bənzər başqa fəaliyyətdən götürülən gəlir;
-13.1.1.4. ianələr şəklində götürülən gəlir;
-13.1.1.5. seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait;
-13.1.1.6. aşağı təşkilatların ödənişləri;
-13.1.1.7. dövlət büdcəsindən ayrılan vəsait;
-13.1.1.8. hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak;
-13.1.1.9. digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ);
-13.1.1.10. cəmi gəlirlər.
-13.1.2. “Üzvlük haqları” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Üzvlük haqları” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında əks etdirilir.
-13.1.3. “Əmlakdan götürülən gəlir” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Əmlakdan götürülən gəlir” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.4. “Tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan buna bənzər başqa fəaliyyətdən götürülən gəlir” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan buna bənzər başqa fəaliyyətdən götürülən gəlir” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.5. “İanələr şəklində götürülən gəlir” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “İanələr şəklində götürülən gəlir” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.6. “Seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.7. “Aşağı təşkilatların ödənişləri” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Aşağı təşkilatların ödənişləri” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.8. “Dövlət büdcəsindən ayrılan vəsait” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Dövlət büdcəsindən ayrılan vəsait” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.9. “Hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.10. “Digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ)” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ)” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.1.11. “Cəmi gəlirlər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Cəmi gəlirlər” hesabında uçota alınmış yuxarıda göstərilən gəlirlərin məbləğlərinin cəmi əks etdirilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın gəlirlər sətrinin 4-cü və 6-cı sütunlarında əks etdirilir.
-13.2. Xərclər
-13.2.1. “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”da xərclər aşağıdakı maddələr üzrə ümumiləşdirilir:
+13. “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın Hesablar Planına uyğun hazırlanması və tərtib edilməsi
+13.1. Təşkilatın gəlirləri aşağıdakı kimi formalaşır:[^7]
+13.1.1. “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”da gəlirlər aşağıdakı hesablar üzrə yığılır və maliyyə hesabatının 60-cı maddəsində ümumiləşdirilir:
+13.1.1.1. üzvlük haqqı;
+13.1.1.2. ianə;
+13.1.1.3. dövlət maliyyə yardımı;
+13.1.1.4. çap mediasının təsis edilməsindən, o cümlədən çap mediasının iştirakçısı olmaqdan əldə edilən gəlir;
+13.1.1.5. ictimai-siyasi nəşrlərin, digər təbliğat və təşviqat materiallarının hazırlanması və satışından gəlir;
+13.1.1.6. mülki hüquq müqavilələri üzrə, o cümlədən əmlakından istifadə və onun satılmasından əldə edilən gəlir;
+13.1.1.7. hüquq varisliyi və ya vərəsəlik (miras aktivi) yolu ilə əldə edilmiş əmlak;
+13.1.1.8. qanunla qadağan olmayan digər gəlirlər.
+13.1.2. “Üzvlük haqqı” hesabında təşkilatın üzvlük haqqı kimi əldə etdiyi gəlirlərin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.1.3. “İanə” hesabında təşkilatın ianə kimi əldə etdiyi gəlirlərin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.1.4. “Dövlət maliyyə yardımı” hesabında təşkilatın dövlət maliyyə yardımı hesabına əldə etdiyi gəlirlərin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.1.5. “Çap mediasının təsis edilməsindən, o cümlədən çap mediasının iştirakçısı olmaqdan əldə edilən gəlir” hesabında təşkilatın çap mediasının təsis edilməsindən, o cümlədən çap mediasının iştirakçısı olmaqdan əldə etdiyi gəlirlərin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.1.6. “İctimai-siyasi nəşrlərin, digər təbliğat və təşviqat materiallarının hazırlanması və satışından gəlir” hesabında təşkilatın ictimai-siyasi nəşrlərin, digər təbliğat və təşviqat materiallarının hazırlanması və satışından əldə etdiyi gəlirlərin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.1.7. “Mülki hüquq müqavilələri üzrə, o cümlədən əmlakından istifadə və onun satılmasından əldə edilən gəlir” hesabında təşkilatın mülki hüquq müqavilələri üzrə, o cümlədən əmlakından istifadə və onun satılmasından əldə etdiyi gəlirlərin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.1.8. “Hüquq varisliyi və ya vərəsəlik (miras aktivi) yolu ilə əldə edilmiş əmlak” hesabında təşkilatın hüquq varisliyi və ya vərəsəlik (miras aktivi) yolu ilə əldə etdiyi əmlak üzrə gəlirlərinin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.1.9. “Qanunla qadağan olunmayan digər gəlirlər” hesabında təşkilatın qanunla qadağan olunmayan digər gəlirlərinin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.2. Təşkilatın xərcləri aşağıdakı kimi formalaşır:[^8]
+13.2.1. “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”da xərclər aşağıdakı hesablar üzrə yığılır və maliyyə hesabatının 70-ci maddəsində ümumiləşdirilir.
 13.2.1.1. cari işlərə sərf olunan vəsait;
 13.2.1.2. siyasi partiyanın saxlanılmasına və informasiya təminatına çəkilən xərclər;
 13.2.1.3. ictimaiyyətlə əlaqələrə və seçkilərin keçirilməsinə çəkilən xərclər;
-13.2.1.4. aşağı təşkilatlara ödənclər;
+13.2.1.4. yerli (aşağı) təşkilatlara ödənişlər;[^9]
 13.2.1.5. kreditlər üzrə faizlər;
 13.2.1.6. fərdi xərclər;
 13.2.1.7. sair xərclər.
-13.2.2. “Cari işlərə sərf olunan vəsait” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri üzrə xərc kimi hesablanmış məsrəflər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.2.3. ”Siyasi partiyanın saxlanmasına və informasiya təminatına çəkilən xərclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri üzrə xərc kimi tanınmış hesablanmış məsrəflər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.2.4. “İctimaiyyətlə əlaqələrə və seçkilərin keçirilməsinə çəkilən xərclər” maddəsində təşkilatınhesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait üzrə xərclər uçota alınır. Bu məbləğlər “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.2.5. “Aşağı təşkilatlara ödənclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə aşağı təşkilatların (filialların, nümayəndəliklərin və digər struktur bölmələrinin) saxlanılması ilə bağlı əldə edilmiş gəlirləri üzrə xərc kimi tanınmış məsrəflər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.2.6. “Kreditlər üzrə faizlər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri ilə bağlı olmayan tanınmış xərcləri uçota alınır. Bu məbləğlər “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın kreditlər üzrə faizlər maddəsinin 3-cü və 5-ci sütunlarında göstərilir.
-13.2.7. “Fərdi xərclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri ilə bağlı olmayan ezamiyyə və nümayəndəlik xərcləri uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
-13.2.8. “Sair xərclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirlərlə bağlı olmayan xərc kimi tanınmış məbləğlər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın sair xərclər maddəsinin 3-cü və 5-ci sütunlarında göstərilir.
+13.2.2. “Cari işlərə sərf olunan vəsait” hesabında təşkilatın əldə etdiyi gəlirləri üzrə xərc kimi tanınmış məsrəflərinin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.2.3. “Siyasi partiyanın saxlanmasına və informasiya təminatına çəkilən xərclər” hesabında təşkilatın əldə etdiyi gəlirləri üzrə xərc kimi tanınmış məsrəflərinin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.2.4. “İctimaiyyətlə əlaqələrə və seçkilərin keçirilməsinə çəkilən xərclər” hesabında təşkilatın seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait üzrə xərc kimi tanınmış məsrəflərinin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.2.5. “Yerli (aşağı) təşkilatlara ödənişlər” hesabında təşkilatın yerli (aşağı) təşkilatların (filialların, nümayəndəliklərin və digər struktur bölmələrinin) saxlanılması ilə bağlı əldə etdiyi gəlirləri üzrə xərc kimi tanınmış məsrəflərinin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.2.6. “Kreditlər üzrə faizlər” hesabında təşkilatın gəlirləri ilə bağlı olmayan xərc kimi tanınmış məsrəflərinin uçotu aparılır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.2.7. “Fərdi xərclər” hesabında təşkilatın əldə etdiyi gəlirləri ilə bağlı olmayan ezamiyyə və nümayəndəlik xərcləri uçota alınır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
+13.2.8. “Sair xərclər” hesabında təşkilatın əldə etdiyi gəlirləri ilə bağlı olmayan xərc kimi tanınmış məbləğlər uçota alınır. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə bu hesabın məbləğləri “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın həmin hesab sətri üzrə müvafiq olaraq 3-cü və 5-ci sütunlarında əks etdirilir.
 13.3. Ümumi mənfəət (zərər)
-13.3.1. “Ümumi mənfəət (zərər)” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş cəmi gəlirlərindən cəmi xərcləri çıxılmaqla, ümumi mənfəətin (zərərin) məbləği eyniadlı maddə üzrə “Maliyyə fəaliyyətinin nəticələri haqqında” hesabatda ümumiləşdirilir.
-13.3.2. “Ümumi mənfəət (zərər)” sətri üzrə məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 4-cü və 6-cı sütunlarında əks etdirilir.
+13.3.1. “Ümumi mənfəət (zərər)” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə maliyyə hesabatının 60-cı maddəsi üzrə əldə edilmiş gəlirlərindən maliyyə hesabatının 70-ci maddəsi üzrə xərcləri çıxılmaqla, ümumi mənfəətin (zərərin) məbləği eyniadlı maddə üzrə “Maliyyə fəaliyyətinin nəticələri haqqında” hesabatda ümumiləşdirilir.[^10]
+13.3.2. Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə “Ümumi mənfəət (zərər)” sətri üzrə məbləğlər müvafiq olaraq “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın 4-cü və 6-cı sütunlarında əks etdirilir.[^11]
 14. Təşkilatın “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”inin məzmunu
-14.1. Təşkilatın maliyyə hesabatlarına əlavə edilən “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”də “Maliyyə vəziyyəti haqqında hesabat” və “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”da təqdim edilən maliyyə informasiyaları açıqlanır.
+14.1. Təşkilatın maliyyə hesabatlarına əlavə edilən “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”də “Maliyyə vəziyyəti haqqında hesabat” və “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”da təqdim edilən maliyyə informasiyaları açıqlanır.
 14.2. “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”də aşağıdakılar göstərilir:
 14.2.1. təşkilatın hüquqi ünvanı və hüquqi forması;
 14.2.2. təşkilatın əməliyyatlarının və fəaliyyətinin əsas növlərinin təsviri;
@@ -317,16 +313,61 @@ Maliyyə hesabatının bölməsi / maddəsi | Hesabın nömrəsi | Tövsiyə edi
 15.1. Maliyyə hesabatlarının hazırlanması zamanı uçot siyasətinin konkret aspektləri haqqında məlumat maliyyə hesabatlarının ayrıca komponenti kimi təqdim edilir. Təşkilatın təqdim etdiyi “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”də aşağıdakılar əks etdirilməlidir:
 15.1.1. maliyyə hesabatlarının hazırlanmasında istifadə olunmuş qiymətləndirmənin əsasları (maliyyə hesabatlarında bir neçə qiymətləndirmə əsası istifadə edildikdə, qiymətləndirmə əsasına müvafiq olaraq aktivlərin və öhdəliklərin kateqoriyası göstərilir);
 15.1.2. maliyyə hesabatlarına görə məsul şəxslərin qəbul etdiyi və maliyyə hesabatlarında tanınmış məbləğlərə əhəmiyyətli dərəcədə təsir göstərən qərarlar;
-15.1.3. “Maliyyə vəziyyəti haqqında hesabat” və “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın hər bir maddəsinin təqdim edilməsinə əhəmiyyətli təsir göstərən əlavə informasiyalar.
+15.1.3. “Maliyyə vəziyyəti haqqında hesabat” və “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat”ın hər bir maddəsinin təqdim edilməsinə əhəmiyyətli təsir göstərən əlavə informasiyalar.
 15.2. Maliyyə hesabatlarındakı məlumatların təfərrüatı ilə açıqlanması göstərilən bu hesabatlarda maddələrin xarakterindən, funksiyasından və məbləğlərinin həcmindən asılıdır.
 15.3. “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”də maliyyə vəziyyəti haqqında hesabatla bağlı təqdim edilməli olan informasiyada aktivlər, xalis aktivlər (kapital) və öhdəliklər çərçivəsində onların xüsusiyyətləri və məqsədi təsvir edilməklə açıqlanmalıdır.
-15.4. “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”də maliyyə fəaliyyətinin nəticələri haqqında hesabatla bağlı təqdim edilməli olan informasiyada gəlir və xərc maddələrinin xüsusiyyətləri və məbləğləri təsvir edilməklə açıqlanmalıdır.
+15.4. “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”də maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabatla bağlı təqdim edilməli olan informasiyada gəlir və xərc maddələrinin xüsusiyyətləri və məbləğləri təsvir edilməklə açıqlanmalıdır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 sentyabr 2018-ci il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1938)
+1. 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 sentyabr 2018-ci il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1938)
+2. 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 mart 2024-cü il, “Xalq” qəzeti, 17 mart 2024-cü il, № 60, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 323)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adından və ikinci abzasından “sadələşdirilmiş” sözü çıxarılmışdır.
 [^2]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda sadələşdirilmiş mühasibat uçotunun aparılması Qaydaları”nın adından və 1.1-ci bəndindən “sadələşdirilmiş” sözü çıxarılmışdır.
+    13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nda mətn üzrə ismin müvafiq hallarında “maliyyə fəaliyyətinin nəticələri haqqında hesabat” sözləri ismin müvafiq hallarında “maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat” sözləri ilə, ismin müvafiq hallarında “Maliyyə fəaliyyətinin nəticələri haqqında hesabat” sözləri ismin müvafiq hallarında “Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat” sözləri ilə əvəz edilmişdir.
 [^3]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda sadələşdirilmiş mühasibat uçotunun aparılması Qaydaları”nın 2.1.1-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.1.1. maliyyə hesabatları - istifadəçinin konkret məlumat ehtiyaclarına cavab verən hesabat tələb etmək hüququ olmadıqda, onun bu tələbatını ödəmək məqsədi ilə təşkilatın maliyyə vəziyyəti və maliyyə fəaliyyətinin nəticələri barədə sistemləşdirilmiş məlumatların təqdimatıdır;
+[^4]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın 3.1-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.1. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 16 noyabr tarixli 263 nömrəli qərarı ilə təsdiq edilmiş “Siyasi partiyaların illik maliyyə hesabatının forması, məzmunu və təqdim edilmə Qaydası”na uyğun olaraq maliyyə hesabatlarının tərkib hissələri “Maliyyə vəziyyəti haqqında hesabat”dan, “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”dan, “Əhəmiyyətli uçot siyasəti və izahlı qeydlər”dən ibarətdir.
+[^5]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın “Hesabın nömrəsi” sütununda “241”, “242”, “243” rəqəmləri müvafiq olaraq “231”, “232”, “233” rəqəmləri ilə əvəz edilmişdir və həmin sütundan “609”, “610”, “708” rəqəmləri çıxarılmışdır.
+[^6]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın “Bölmə, maddə və hesabların adı” sütununda “Üzvlük haqları” sözləri “Üzvlük haqqı” sözləri ilə, “Əmlakdan götürülən gəlir” sözləri “İanə” sözü ilə, “Tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan başqa fəaliyyətdən götürülən gəlir” sözləri “Dövlət maliyyə yardımı” sözləri ilə, “İanələr şəklində götürülən gəlir” sözləri “Çap mediasının təsis edilməsindən, o cümlədən çap mediasının iştirakçısı olmaqdan əldə edilən gəlir” sözləri ilə, “Seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait” sözləri “İctimai-siyasi nəşrlərin, digər təbliğat və təşviqat materiallarının hazırlanması və satışından gəlir” sözləri ilə, “Aşağı təşkilatların ödənişləri” sözləri “Mülki hüquq müqavilələri üzrə, o cümlədən əmlakından istifadə və onun satılmasından əldə edilən gəlir” sözləri ilə, “Dövlət büdcəsindən ayrılan vəsait” sözləri “Hüquq varisliyi və ya vərəsəlik (miras aktivi) yolu ilə əldə edilmiş əmlak” sözləri ilə, “Hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak” sözləri “Qanunla qadağan olunmayan digər gəlirlər” sözləri ilə, “Aşağı təşkilatlara ödənişlər” sözləri “Yerli (aşağı) təşkilatlara ödənişlər” sözləri ilə əvəz edilmişdir və həmin sütundan “Digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ)”, “Cəmi gəlirlər” və “Cəmi xərclər” sözləri çıxarılmışdır.
+[^7]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın 13.1-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    13.1. Gəlirlər
+    13.1.1. “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”da gəlirlər aşağıdakı maddələr üzrə ümumiləşdirilir:
+    13.1.1.1. üzvlük haqları;
+    13.1.1.2. əmlakdan götürülən gəlir;
+    13.1.1.3. tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan buna bənzər başqa fəaliyyətdən götürülən gəlir;
+    13.1.1.4. ianələr şəklində götürülən gəlir;
+    13.1.1.5. seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait;
+    13.1.1.6. aşağı təşkilatların ödənişləri;
+    13.1.1.7. dövlət büdcəsindən ayrılan vəsait;
+    13.1.1.8. hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak;
+    13.1.1.9. digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ);
+    13.1.1.10. cəmi gəlirlər.
+    13.1.2. “Üzvlük haqları” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Üzvlük haqları” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında əks etdirilir.
+    13.1.3. “Əmlakdan götürülən gəlir” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Əmlakdan götürülən gəlir” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.4. “Tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan buna bənzər başqa fəaliyyətdən götürülən gəlir” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Tədbirlərdən, mətbu nəşrlərin və məqalələrin yayılmasından, gəlirlə bağlı olan buna bənzər başqa fəaliyyətdən götürülən gəlir” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.5. “İanələr şəklində götürülən gəlir” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “İanələr şəklində götürülən gəlir” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.6. “Seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.7. “Aşağı təşkilatların ödənişləri” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Aşağı təşkilatların ödənişləri” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.8. “Dövlət büdcəsindən ayrılan vəsait” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Dövlət büdcəsindən ayrılan vəsait” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.9. “Hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Hüquq varisliyi və ya vərəsəlik yolu ilə əldə edilmiş əmlak” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.10. “Digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ)” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Digər gəlirlər (o cümlədən borcun və ya kreditin alınmasından əldə edilmiş məbləğ)” hesabında uçota alınmış məbləğlərin cəmi göstərilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.1.11. “Cəmi gəlirlər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə “Cəmi gəlirlər” hesabında uçota alınmış yuxarıda göstərilən gəlirlərin məbləğlərinin cəmi əks etdirilir. Həmin məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın gəlirlər sətrinin 4-cü və 6-cı sütunlarında əks etdirilir.
+[^8]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın 13.2-ci bənd, 13.2.1-ci (13.2.1.1-13.2.1.7-ci abzaslar istisna olmaqla) və 13.2.2-13.2.8-ci yarımbəndlər yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    13.2. Xərclər
+    13.2.1. “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”da xərclər aşağıdakı maddələr üzrə ümumiləşdirilir:
+    13.2.2. “Cari işlərə sərf olunan vəsait” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri üzrə xərc kimi hesablanmış məsrəflər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.2.3. ”Siyasi partiyanın saxlanmasına və informasiya təminatına çəkilən xərclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri üzrə xərc kimi tanınmış hesablanmış məsrəflər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.2.4. “İctimaiyyətlə əlaqələrə və seçkilərin keçirilməsinə çəkilən xərclər” maddəsində təşkilatınhesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş seçki kampaniyası üçün xərclərin ödənilməsi şəklində daxil olan vəsait üzrə xərclər uçota alınır. Bu məbləğlər “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.2.5. “Aşağı təşkilatlara ödənclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə aşağı təşkilatların (filialların, nümayəndəliklərin və digər struktur bölmələrinin) saxlanılması ilə bağlı əldə edilmiş gəlirləri üzrə xərc kimi tanınmış məsrəflər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.2.6. “Kreditlər üzrə faizlər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri ilə bağlı olmayan tanınmış xərcləri uçota alınır. Bu məbləğlər “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın kreditlər üzrə faizlər maddəsinin 3-cü və 5-ci sütunlarında göstərilir.
+    13.2.7. “Fərdi xərclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirləri ilə bağlı olmayan ezamiyyə və nümayəndəlik xərcləri uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın 3-cü və 5-ci sütunlarında göstərilir.
+    13.2.8. “Sair xərclər” maddəsində təşkilatın hesabat dövründə və əvvəlki hesabat dövründə əldə edilmiş gəlirlərlə bağlı olmayan xərc kimi tanınmış məbləğlər uçota alınır. Bu məbləğlər müvafiq olaraq “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın sair xərclər maddəsinin 3-cü və 5-ci sütunlarında göstərilir.
+[^9]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın 13.2.1.4-cü abzasında “aşağı təşkilatlara ödənclər” sözləri “yerli (aşağı) təşkilatlara ödənişlər” sözləri ilə əvəz edilmişdir.
+[^10]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın 13.3.1-ci yarımbəndində “əldə edilmiş cəmi gəlirlərindən cəmi xərcləri” sözləri “maliyyə hesabatının 60-cı maddəsi üzrə əldə edilmiş gəlirlərindən maliyyə hesabatının 70-ci maddəsi üzrə xərcləri” sözləri ilə əvəz edilmişdir.
+[^11]: 13 mart 2024-cü il tarixli 146 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyalarda mühasibat uçotunun aparılması Qaydaları”nın 13.3.2-ci yarımbəndə “Ümumi mənfəət (zərər)” sözlərindən əvvəl “Hesabat dövrü üzrə və əvvəlki hesabat dövrü üzrə” sözləri əlavə edilmişdir.
