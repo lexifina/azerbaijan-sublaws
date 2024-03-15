@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1189-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 iyul tarixli 164 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin qiymətləndirilməsi və tanınması məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 5 avqust 2020-ci il
@@ -11,7 +11,7 @@ Bakı şəhəri, 5 avqust 2020-ci il
 Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin qiymətləndirilməsi və tanınması məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi Qaydası
 1. Ümumi müddəalar
 1.1. Bu Qayda “Təhsil haqqında” Azərbaycan Respublikası Qanununun 17.4-cü maddəsinə əsasən hazırlanmışdır və vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin müvafiq ixtisas üzrə kvalifikasiya standartlarına uyğunluğunun müəyyənləşdirilməsi (bundan sonra – qiymətləndirilmə və tanınma) məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi qaydasını müəyyən edir.
-1.2. Qiymətləndirilmə və tanınma Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində Təhsildə Keyfiyyət Təminatı Agentliyi (bundan sonra – Agentlik) tərəfindən bu Qaydaya əsasən həyata keçirilir.[^1]
+1.2. Qiymətləndirilmə və tanınma Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində Təhsildə Keyfiyyət Təminatı Agentliyi (bundan sonra – Agentlik) tərəfindən bu Qaydaya əsasən həyata keçirilir.[^2]
 1.3. Qiymətləndirilmə və tanınmanın həyata keçirilməsi ödənişlidir. Bu Qaydaya uyğun olaraq Apelyasiya Komissiyasının qərarı ilə keçirilən təkrar qiymətləndirilmədə iştirak ödənişsizdir.
 1.4. Qiymətləndirilmə və tanınma həyata keçirilən bilik, bacarıq, səriştə və təcrübə üzrə ixtisaslar əmək bazarının tələbləri nəzərə alınmaqla, Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 31 oktyabr tarixli 178 nömrəli Qərarı ilə təsdiq edilmiş “Peşə təhsili üzrə ixtisasların Təsnifatı”na uyğun müəyyən edilir və bu barədə məlumat Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (bundan sonra – Nazirlik) rəsmi internet səhifəsində yerləşdirilir.
 1.5. Bu Qaydada istifadə olunan anlayışlar “Təhsil haqqında” Azərbaycan Respublikasının Qanununda və Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 18 iyul tarixli 311 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının ömürboyu təhsil üzrə Milli Kvalifikasiyalar Çərçivəsi”ndə nəzərdə tutulmuş mənaları ifadə edir.
@@ -37,7 +37,7 @@ Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil forma
 4.4.5. nümunələr (olduğu halda);
 4.4.6. əmək kitabçası (olduğu halda);
 4.4.7. iş təcrübəsi haqqında arayış və müvafiq sertifikatlar (olduğu halda).
-4.4.8. məcburi dövlət sosial sığorta şəhadətnaməsi (olduğu halda).[^2]
+4.4.8. məcburi dövlət sosial sığorta şəhadətnaməsi (olduğu halda).[^3]
 4.5. İlkin baxış sənəd qəbulu yekunlaşdıqdan sonra 30 (otuz) gündən gec olmayaraq başlayır.
 4.6. İlkin baxış ərizəçilərlə müsahibə və təqdim edilmiş sənədlərin (materialların) qiymətləndirilməsi mərhələlərindən ibarətdir. Müsahibə mərhələsində aşağıdakı məlumatlar əldə edilir:
 4.6.1. müvafiq səriştə üzrə nəzəri və praktiki biliklərə dair məlumat;
@@ -88,7 +88,9 @@ Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil forma
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 dekabr 2021-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1296)
 2. 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, “Xalq” qəzeti, 19 mart 2023-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 435)
+3. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin qiymətləndirilməsi və tanınması məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi Qaydası”nın 1.2-ci və 1.4-cü bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^2]: 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin qiymətləndirilməsi və tanınması məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi Qaydası”nın 4.4.7-ci yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 4.4.8-ci yarımbəndi ləğv edilmişdir.
+[^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin qiymətləndirilməsi və tanınması məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi Qaydası”nın 1.2-ci və 1.4-cü bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^3]: 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vətəndaşların peşə təhsili üzrə qeyri-formal və informal təhsil formaları vasitəsilə əldə etdikləri bilik, bacarıq, səriştə və təcrübənin qiymətləndirilməsi və tanınması məqsədilə imtahanın keçirilməsi və onlara peşə ixtisasını təsdiq edən sənədin verilməsi Qaydası”nın 4.4.7-ci yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 4.4.8-ci yarımbəndi ləğv edilmişdir.

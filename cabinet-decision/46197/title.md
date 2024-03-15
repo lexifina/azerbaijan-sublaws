@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Psixoloji yardım göstərmək hüququ olan şəxslərə dair Tələblər”in təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Psixoloji yardım haqqında” Azərbaycan Respublikasının 2018-ci il 7 dekabr tarixli 1385-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 21 yanvar tarixli 482 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Psixoloji yardım göstərmək hüququ olan şəxslərə dair Tələblər” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 16 oktyabr 2020-ci il
@@ -41,3 +42,8 @@ TƏLƏBLƏR
 2.7.8. psixoloji yardım alan şəxslərə öz təhsili, peşəkar fəaliyyəti barədə təhrif edilmiş və həqiqətə uyğun olmayan məlumatlar verməməli;
 2.7.9. psixoloji yardım göstərdiyi və ya psixoloji təsir altında qala biləcək şəxslərdən onun barəsində reklam xarakterli açıqlamalar edilməsini istəməməli;
 2.7.10. psixoloji yardımın göstərilməsi formasından asılı olmayaraq, psixoloji yardım alan şəxsi psixoloji yardımın müddəti, faydaları və mümkün riskləri, risklərə münasibətdə profilaktik tədbirlər və psixoloji yardımlar və onlardan irəli gələn digər məsələlər barədə məlumatlandırmalı.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 330)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

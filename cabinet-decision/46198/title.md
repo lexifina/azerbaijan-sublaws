@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Psixoloji yardım haqqında” Azərbaycan Respublikasının 2018-ci il 7 dekabr tarixli 1385-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 21 yanvar tarixli 482 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 16 oktyabr 2020-ci il
@@ -11,7 +11,7 @@ Bakı şəhəri, 16 oktyabr 2020-ci il
 Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi
 QAYDASI
 1. Ümumi müddəa
-1.1. Bu Qayda “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 18.3-cü maddəsinə uyğun olaraq hazırlanmışdır və tibb müəssisəsində psixoloji yardım göstərmək üçün klinik (tibbi) psixoloqlara (bundan sonra – psixoloq) Azərbaycan Respublikasının Səhiyyə Nazirliyi (bundan sonra – Nazirlik) tərəfindən verilən ixtisas attestatının formasını və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi qaydasını müəyyən edir.[^1]
+1.1. Bu Qayda “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 18.3-cü maddəsinə uyğun olaraq hazırlanmışdır və tibb müəssisəsində psixoloji yardım göstərmək üçün klinik (tibbi) psixoloqlara (bundan sonra – psixoloq) Azərbaycan Respublikasının Səhiyyə Nazirliyi (bundan sonra – Nazirlik) tərəfindən verilən ixtisas attestatının formasını və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi qaydasını müəyyən edir.[^2]
 2. Psixoloqa ixtisas attestatının verilməsinə dair ümumi tələblər
 2.1. Psixoloqa ixtisas attestatının verilməsi məqsədilə onun bu Qaydanın 3.11-ci bəndində göstərilən sahələrdə biliyə malik olubolmaması Nazirlik tərəfindən müasir texnologiyalardan istifadə edilməklə test üsulu ilə və müsahibə vasitəsilə müəyyən edilir.
 2.2. İxtisas attestatı almaq üçün şəxs Nazirliyin rəsmi internet səhifəsində müvafiq elektron xidmət bölməsi vasitəsilə elektron qaydada müraciət edir. Şəxsin ərizəsinə aşağıdakı sənədlər əlavə olunmalıdır:
@@ -103,6 +103,8 @@ QAYDASI
 / Azərbaycan Respublikasının Səhiyyə Nazirliyi KLİNİK (TİBBİ) PSİXOLOQUN İxtisas attestatı № _____ / / (soyadı, adı və atasının adı) / / İxtisas attestatının verilməsi tarixi / / İxtisas attestatının qüvvədəolma müddəti / / / Azərbaycan Respublikasının / Səhiyyə naziri ______________________________________ ____________ / (soyadı, adı və atasının adı) (imza) / / M.Y. /
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1259)
+2. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi Qaydası”nın 1.1-ci bəndində, 4.2-ci bəndinin birinci cümləsində və 4.7-ci bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Klinik (tibbi) psixoloqlara verilən ixtisas attestatının forması və onun verilməsi, qüvvədəolma müddətinin dayandırılması və ya ləğv edilməsi Qaydası”nın 1.1-ci bəndində, 4.2-ci bəndinin birinci cümləsində və 4.7-ci bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.

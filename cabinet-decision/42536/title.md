@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1189-VQ nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 iyul tarixli 164 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası” təsdiq edilsin (əlavə olunur).
 2. “Müvafiq ixtisaslar üzrə ali təhsil müəssisələrinə müsabiqədənkənar qəbul olunmağa əsas verən dünya fənn olimpiadalarının, yüksək səviyyəli beynəlxalq müsabiqələrin və yarışların siyahısı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 25 iyun tarixli 119 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 6, maddə 563; 2012, № 7, maddə 785) ləğv edilsin.
-3. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 20 may 2019-cu il
 № 229
@@ -24,7 +24,7 @@ QAYDASI
 2. Müsabiqədənkənar qəbulun aparıldığı ixtisaslar
 2.1. Bu Qaydanın əlavəsində göstərilən beynəlxalq fənn olimpiadalarının qaliblərinin Azərbaycan Respublikasının ali təhsil müəssisələrinə müsabiqədənkənar qəbulu “Təhsil haqqında” Azərbaycan Respublikası Qanununun 29.0.25-ci maddəsinə uyğun olaraq, ali təhsil pilləsinin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə müəyyən edilmiş bütün ixtisaslar üzrə aparılır.
 2.2. Bu Qaydanın əlavəsində göstərilən respublika fənn olimpiadalarının qaliblərinin Azərbaycan Respublikasının ali təhsil müəssisələrinə müsabiqədənkənar qəbulu aşağıdakı ixtisaslar üzrə həyata keçirilir:
-2.2.1. Azərbaycan dili və ədəbiyyatı fənni üzrə:[^1]
+2.2.1. Azərbaycan dili və ədəbiyyatı fənni üzrə:[^2]
 1. Azərbaycan dili və ədəbiyyatı müəllimliyi;
 2. məktəbəqədər təhsil;
 3. ibtidai sinif müəllimliyi;
@@ -49,7 +49,7 @@ QAYDASI
 4. regionşünaslıq (regionlar üzrə);
 5. ekologiya;
 6. hidrometeorologiya;
-2.2.4. riyaziyyat fənni üzrə:[^2]
+2.2.4. riyaziyyat fənni üzrə:[^3]
 1. riyaziyyat;
 2. riyaziyyat müəllimliyi;
 3. riyaziyyat və informatika müəllimliyi;
@@ -125,7 +125,7 @@ QAYDASI
 7. informasiya təhlükəsizliyi;
 8. mexatronika və robototexnika mühəndisliyi.
 2.3. Bu Qaydanın əlavəsində göstərilən beynəlxalq müsabiqələrin və yarışların qaliblərinin Azərbaycan Respublikasının ali təhsil müəssisələrinə müsabiqədənkənar qəbulu aşağıdakı ixtisaslar üzrə həyata keçirilir:
-2.3.1. Olimpiya oyunları üzrə qaliblərin:[^3]
+2.3.1. Olimpiya oyunları üzrə qaliblərin:[^4]
 1. fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi;
 2. məşqçilik;
 2.3.2. Olimpiya idman növləri üzrə dünya çempionatı və birinciliklər üzrə qaliblərin:
@@ -156,24 +156,24 @@ QAYDASI
 2. populyar musiqi və caz ifaçılığı (sahələr üzrə);
 2.3.12. Qəmər Almaszadə adına beynəlxalq rəqs müsabiqəsi üzrə (Bakı, Azərbaycan) qaliblərin:
 1. xoreoqrafiya sənəti (sahələr üzrə);
-2. rəqs müəllimliyi;[^4]
+2. rəqs müəllimliyi;[^5]
 2.3.13. “Grumiaux” beynəlxalq gənc skripkaçılar müsabiqəsi üzrə (Namür, Belçika) qaliblərin – instrumental ifaçılıq (simli);
 2.3.14. Gənc pianoçuların “Stupen k masterstvu” beynəlxalq müsabiqəsi üzrə (Sankt-Peterburq, Rusiya) qaliblərin – instrumental ifaçılıq (fortepiano);
 2.3.15. Gənc trubaçıların beynəlxalq müsabiqəsinin (Stara Zaqora, Bolqarıstan) qalibləri – instrumental ifaçılıq (nəfəs alətləri);
 2.3.16. Gənc violonçelçilərin Antonio Janiqro adına müsabiqəsi üzrə (Xorvatiya) qaliblərin – instrumental ifaçılıq (simli);
-2.3.17. Gənc musiqiçilərin P.İ.Çaykovski adına beynəlxalq müsabiqəsinin (Moskva, Rusiya) qalibləri:[^5]
+2.3.17. Gənc musiqiçilərin P.İ.Çaykovski adına beynəlxalq müsabiqəsinin (Moskva, Rusiya) qalibləri:[^6]
 1. vokal sənəti (akademik vokal);
 2. instrumental ifaçılıq (sahələr üzrə);
-2.3.18. Gənc vokalçıların Yelena Obraztsova adına beynəlxalq müsabiqəsi üzrə (Sankt-Peterburq, Rusiya) qaliblərin – vokal sənəti (akademik vokal);[^6]
+2.3.18. Gənc vokalçıların Yelena Obraztsova adına beynəlxalq müsabiqəsi üzrə (Sankt-Peterburq, Rusiya) qaliblərin – vokal sənəti (akademik vokal);[^7]
 2.3.19. Caz musiqi festivalının (Montre, İsveçrə) qalibləri – estrada sənəti;
-2.3.20. “Şabıt” Yaradıcı gənclərin beynəlxalq müsabiqəsi üzrə (Nur-Sultan, Qazaxıstan) qaliblərin:[^7]
+2.3.20. “Şabıt” Yaradıcı gənclərin beynəlxalq müsabiqəsi üzrə (Nur-Sultan, Qazaxıstan) qaliblərin:[^8]
 1. estrada sənəti;
 2. xalq çalğı alətləri ifaçılığı;
 3. instrumental ifaçılıq (simli və nəfəs alətləri);
 2.3.21. Balet artistləri və xoreoqrafların beynəlxalq müsabiqəsi üzrə (Moskva, Rusiya) qaliblərin:
 1. xoreoqrafiya sənəti (sahələr üzrə);
-2. rəqs müəllimliyi;[^8]
-2.3.22. “Eurovision” estrada mahnı müsabiqəsi üzrə qaliblərin – populyar musiqi və caz ifaçılığı (sahələr üzrə);[^9]
+2. rəqs müəllimliyi;[^9]
+2.3.22. “Eurovision” estrada mahnı müsabiqəsi üzrə qaliblərin – populyar musiqi və caz ifaçılığı (sahələr üzrə);[^10]
 2.3.23. Skripkaçıların A.İ.Yampolski adına beynəlxalq müsabiqəsi üzrə (Moskva, Rusiya) qalibləri – instrumental ifaçılıq (simli);
 2.3.24. Pianoçuların Ferens List adına beynəlxalq müsabiqəsi üzrə (Budapeşt, Macarıstan) qaliblərin – instrumental ifaçılıq (fortepiano);
 2.3.25. Pianoçuların Friderik Şopen adına beynəlxalq müsabiqəsi üzrə (Varşava, Polşa) qaliblərin – instrumental ifaçılıq (fortepiano);
@@ -187,8 +187,8 @@ QAYDASI
 2. instrumental ifaçılıq (fortepiano, simli);
 2.3.32. Pianoçuların Van Klibern adına beynəlxalq müsabiqəsi üzrə (Klivlend, ABŞ) qaliblərin – instrumental ifaçılıq (fortepiano);
 2.3.33. “Şərq təranələri” beynəlxalq musiqi festivalı üzrə (Səmərqənd, Özbəkistan) qaliblərin:
-1. vokal sənəti (xanəndə);[^10]
-2. instrumental ifaçılıq (xalq çalğı alətləri ifaçılığı).[^11]
+1. vokal sənəti (xanəndə);[^11]
+2. instrumental ifaçılıq (xalq çalğı alətləri ifaçılığı).[^12]
 3. Sənədlərin qəbulu
 3.1. Beynəlxalq və ya respublika fənn olimpiadasının, beynəlxalq müsabiqənin və yarışın qalibləri müsabiqədənkənar qəbul olunmaq üçün ali təhsil müəssisələrinə ərizə qəbulu aparıldığı müddətdə Mərkəzin rəsmi internet səhifəsində “Abituriyentin elektron ərizəsi”ni doldurduqdan sonra aşağıdakı sənədləri Mərkəzdə yaradılmış Sənəd Qəbulu Komissiyasına təqdim edirlər:
 3.1.1. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 8 fevral tarixli 39 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın(bundan sonra – Tələbə Qəbulu Qaydaları) 2.1.1-2.1.4-cü yarımbəndləri ilə müəyyən edilmiş sənədlər;
@@ -265,9 +265,11 @@ QAYDASI
 3.33. “Şərq təranələri” beynəlxalq musiqi festivalı (Səmərqənd, Özbəkistan).
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 iyul 2020-ci il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 1002)
+2. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.2.1-ci və 2.2.2-ci yarımbəndləri yeni redaksiyada verilmişdir.
+[^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
+[^2]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.2.1-ci və 2.2.2-ci yarımbəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2.1. Azərbaycan dili və ədəbiyyat fənni üzrə:
     1. Azərbaycan dili və ədəbiyyatı müəllimliyi;
@@ -287,7 +289,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7. kitabşünaslıq;
     8. sosiologiya;
     9. muzeyşünaslıq, arxiv işi və abidələrin qorunması;
-[^2]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.2.4-2.2.8-ci yarımbəndləri yeni redaksiyada verilmişdir.
+[^3]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.2.4-2.2.8-ci yarımbəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2.4. riyaziyyat fənni üzrə:
     1. riyaziyyat;
@@ -356,7 +358,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     6. informasiya texnologiyaları;
     7. sistem mühəndisliyi;
     8. mexatronika və robototexnika mühəndisliyi.
-[^3]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.1-2.3.11-ci yarımbəndləri yeni redaksiyada verilmişdir.
+[^4]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.1-2.3.11-ci yarımbəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.3.1. Olimpiya oyunları üzrə qaliblərin:
     1. fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi (qızlar üçün fiziki tərbiyə);
@@ -395,15 +397,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2.3.11. M.Maqomayev adına vokalçıların beynəlxalq müsabiqəsi üzrə (Moskva, Rusiya) qaliblərin:
     1. solo oxuma (akademik vokal);
     2. estrada sənəti;
-[^4]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nda 2.3.12-ci yarımbəndin 2-ci abzası çıxarılmışdır.
-[^5]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.17-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^5]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nda 2.3.12-ci yarımbəndin 2-ci abzası çıxarılmışdır.
+[^6]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.17-ci yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.3.17. Gənc musiqiçilərin P.İ.Çaykovski adına beynəlxalq müsabiqəsinin (Moskva, Rusiya) qalibləri:
     1. solo oxuma (akademik vokal);
     2. instrumental ifaçılıq;
-[^6]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.18-ci yarımbəndində və 2.3.31-ci yarımbəndin 1-ci abzasında “solo oxuma” sözləri “vokal sənəti” sözləri ilə əvəz edilmişdir.
-[^7]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.20-ci yarımbəndi ləğv edilmişdir.
-[^8]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.21-ci yarımbəndinin 2-ci abzası çıxarılmışdır.
-[^9]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.22-ci yarımbəndində “estrada sənəti” sözləri “populyar musiqi və caz ifaçılığı (sahələr üzrə)” sözləri ilə əvəz edilmişdir.
-[^10]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nda 2.3.33-cü yarımbəndin birinci abzasında “solo oxuma” sözləri “vokal sənəti” sözləri ilə əvəz edilmişdir.
-[^11]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nda 2.3.33-cü yarımbəndin ikinci abzasında “xalq çalğı alətləri ifaçılığı” sözləri “instrumental ifaçılıq (xalq çalğı alətləri ifaçılığı)” sözləri ilə əvəz edilmişdir.
+[^7]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.18-ci yarımbəndində və 2.3.31-ci yarımbəndin 1-ci abzasında “solo oxuma” sözləri “vokal sənəti” sözləri ilə əvəz edilmişdir.
+[^8]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.20-ci yarımbəndi ləğv edilmişdir.
+[^9]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.21-ci yarımbəndinin 2-ci abzası çıxarılmışdır.
+[^10]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nın 2.3.22-ci yarımbəndində “estrada sənəti” sözləri “populyar musiqi və caz ifaçılığı (sahələr üzrə)” sözləri ilə əvəz edilmişdir.
+[^11]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nda 2.3.33-cü yarımbəndin birinci abzasında “solo oxuma” sözləri “vokal sənəti” sözləri ilə əvəz edilmişdir.
+[^12]: 29 iyul 2020-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Beynəlxalq və respublika fənn olimpiadalarının, beynəlxalq müsabiqələrin və yarışların siyahısı və onların qaliblərinin ali təhsil müəssisələrinə müsabiqədənkənar qəbulu Qaydası”nda 2.3.33-cü yarımbəndin ikinci abzasında “xalq çalğı alətləri ifaçılığı” sözləri “instrumental ifaçılıq (xalq çalğı alətləri ifaçılığı)” sözləri ilə əvəz edilmişdir.

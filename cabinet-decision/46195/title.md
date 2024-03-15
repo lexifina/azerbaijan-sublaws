@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Psixoloji yardımın növünə, formasına, müddətinə və keyfiyyətinə dair minimum Tələblər”in təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Psixoloji yardım haqqında” Azərbaycan Respublikasının 2018-ci il 7 dekabr tarixli 1385-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 21 yanvar tarixli 482 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Psixoloji yardımın növünə, formasına, müddətinə və keyfiyyətinə dair minimum Tələblər” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 16 oktyabr 2020-ci il
@@ -79,9 +80,11 @@ TƏLƏBLƏR
 5.1.4. psixoloji yardımın zəruri avadanlıq və əyani vəsaitlərlə təchiz olunmuş yerlərdə göstərilməsi.
 6. Yekun müddəalar
 6.1. Psixoloji yardım göstərilən müəssisədə psixoloji yardımın bu sənədlə müəyyən edilmiş minimum tələblərə uyğun olaraq göstərilməsinə həmin müəssisənin rəhbəri və ya onun müəyyən etdiyi məsul şəxs tərəfindən nəzarət edilir.
-6.2. Tibb müəssisəsinin rəhbəri növbəti ilin ilk 10 (on) iş günü müddətində Tibb müəssisəsində göstərilən psixoloji yardımla bağlı illik hesabatı Azərbaycan Respublikasının Səhiyyə Nazirliyinə təqdim etməlidir.[^1]
+6.2. Tibb müəssisəsinin rəhbəri növbəti ilin ilk 10 (on) iş günü müddətində Tibb müəssisəsində göstərilən psixoloji yardımla bağlı illik hesabatı Azərbaycan Respublikasının Səhiyyə Nazirliyinə təqdim etməlidir.[^2]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1259)
+2. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 330)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixoloji yardımın növünə, formasına, müddətinə və keyfiyyətinə dair minimum Tələblər”in 6.2-ci bəndində birinci halda “Səhiyyə” sözü “Tibb” sözü ilə və “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 2 noyabr 2021-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixoloji yardımın növünə, formasına, müddətinə və keyfiyyətinə dair minimum Tələblər”in 6.2-ci bəndində birinci halda “Səhiyyə” sözü “Tibb” sözü ilə və “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.

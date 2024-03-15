@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Pedaqoji fəaliyyətlə məşğul olmağa yol verməyən xəstəliklərin Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1189-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 iyul tarixli 164 nömrəli Fərmanının 1.1.9-cu yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Pedaqoji fəaliyyətlə məşğul olmağa yol verməyən xəstəliklərin Siyahısı” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 18 fevral 2019-cu il
 № 57
@@ -43,10 +44,12 @@ Sıra №-si | Xəstəliklərin Beynəlxalq Təsnifatı üzrə (XBT-10) kodu | X
 30. | F98.5 | Kəkələmə (xüsusi təhsil müəssisələri istisna olmaqla)
 31. | H90.5 | Eşitmənin dəqiqləşdirilməmiş neyrosensor tipli itirilməsi (xüsusi təhsil müəssisələri istisna olmaqla)
 32. | J38.0 | Səs büküşlərinin və qırtlağın iflici
-33. | H54.0 | Binokulyar korluq (xüsusi təhsil müəssisələri, uşaq musiqi və incəsənət məktəbləri istisna olmaqla)[^1]
+33. | H54.0 | Binokulyar korluq (xüsusi təhsil müəssisələri, uşaq musiqi və incəsənət məktəbləri istisna olmaqla)[^2]
 34. | H54.1 | Binokulyar ağır görmə pozuntusu (xüsusi təhsil müəssisələri, uşaq musiqi və incəsənət məktəbləri istisna olmaqla)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 yanvar 2022-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 yanvar 2022-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 75)
+2. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 330)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 20 yanvar 2022-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olmağa yol verməyən xəstəliklərin Siyahısı”nın 33-cü və 34-cü hissələrinin “Xəstəliklərin adı” sütununa “müəssisələri” sözündən sonra “, uşaq musiqi və incəsənət məktəbləri” sözləri əlavə edilmişdir.
+[^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 20 yanvar 2022-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olmağa yol verməyən xəstəliklərin Siyahısı”nın 33-cü və 34-cü hissələrinin “Xəstəliklərin adı” sütununa “müəssisələri” sözündən sonra “, uşaq musiqi və incəsənət məktəbləri” sözləri əlavə edilmişdir.
