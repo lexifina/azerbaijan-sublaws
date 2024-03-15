@@ -1,10 +1,11 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Azərbaycan Respublikasının gömrük ərazisinə qida və yem məhsullarının, habelə qida məhsulları ilə təmasda olan material və məmulatların idxalı qaydası, həmin məhsul, material və məmulatlar gömrük ərazisinə gətirilməzdən əvvəl göndərilən elektron bildirişin forması və təqdim edilmə müddətləri, qida və yem məhsullarının tranzit daşıması Qaydası”nın, “Azərbaycan Respublikasının gömrük ərazisinə idxal olunması üçün təhlükəsizliyini təsdiq edən müvafiq sənədlə müşayiət edilməli olan qida və yem məhsullarının Siyahısı”nın təsdiq edilməsi və “Yeyinti məhsullarına verilən qida təhlükəsizliyi sertifikatının forması və verilmə Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 16 iyul tarixli 302 nömrəli Qərarının ləğv edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 26 yanvar tarixli 267 nömrəli, “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə bağlı əlavə tədbirlər barədə” 2003-cü il 23 oktyabr tarixli 969 nömrəli fərmanlarının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 24 iyun tarixli 1723 nömrəli Fərmanının 1.1.8-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Azərbaycan Respublikasının gömrük ərazisinə qida və yem məhsullarının, habelə qida məhsulları ilə təmasda olan material və məmulatların idxalı qaydası, həmin məhsul, material və məmulatlar gömrük ərazisinə gətirilməzdən əvvəl göndərilən elektron bildirişin forması və təqdim edilmə müddətləri, qida və yem məhsullarının tranzit daşıması Qaydası” təsdiq edilsin (əlavə olunur).
 2. “Azərbaycan Respublikasının gömrük ərazisinə idxal olunması üçün təhlükəsizliyini təsdiq edən müvafiq sənədlə müşayiət edilməli olan qida və yem məhsullarının Siyahısı” təsdiq edilsin (əlavə olunur).
 3. “Yeyinti məhsullarına verilən qida təhlükəsizliyi sertifikatının forması və verilmə Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 16 iyul tarixli 302 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7, maddə 1636; 2019, № 12, maddə 1201) ləğv edilsin.
-4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.
+4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 7 dekabr 2023-cü il
@@ -1507,3 +1508,8 @@ Sıra №-si | Malların adları və ya kateqoriyaları | XİF MN üzrə kod
 369. | Körpə uşaqlar üçün homogenləşdirilmiş hazır mürəkkəb (qarışıq) qida məhsulları | 2104 20-dən
 370. | Şəkər əlavələri və ya digər şirinləşdirici və ya dad-aromatik maddələr əlavə edilmiş enerji içkiləri | 2202 10-dan
 371. | Şəkər əlavələri və ya digər şirinləşdirici və ya dad-aromatik maddələr əlavə edilmiş meyvə və tərəvəz şirəsi əsaslı enerji içkiləri | 2202 99-dan
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 329)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissə ləğv edilmişdir.

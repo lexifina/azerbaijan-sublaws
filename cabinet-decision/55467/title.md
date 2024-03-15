@@ -2,14 +2,13 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 26 yanvar tarixli 267 nömrəli, “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə bağlı əlavə tədbirlər barədə” 2003-cü il 23 oktyabr tarixli 969 nömrəli fərmanlarının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 24 iyun tarixli 1723 nömrəli Fərmanının 1.1.11-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Qida və yem məhsullarına sağlamlıq sertifikatlarının verilməsi Qaydası və forması” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 26 oktyabr 2023-cü il
 № 383
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 26 oktyabr tarixli 383 nömrəli Qərarı ilə təsdiq edilmişdir.
-Qida və yem məhsullarına sağlamlıq sertifikatlarının verilməsi
-Qaydası və forması
+Qida və yem məhsullarına sağlamlıq sertifikatlarının verilməsi Qaydası və forması
 1. Ümumi müddəalar
 1.1. Bu Qayda “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun 26.6-cı maddəsinə əsasən hazırlanmışdır və Azərbaycan Respublikasının ərazisindən xarici ölkələrə ixrac və ya təkrar ixrac edilən qida və yem məhsullarına (bundan sonra - məhsul) idxalçı ölkələr tələb etdiyi hallarda, Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi (bundan sonra - Agentlik) tərəfindən sağlamlıq sertifikatlarının verilməsi qaydasını və formasını müəyyən edir.
 1.2. Bu Qaydada istifadə olunan anlayışlar “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının Qanununda və Azərbaycan Respublikasının digər normativ hüquqi aktlarında nəzərdə tutulan mənaları ifadə edir.
@@ -37,8 +36,7 @@ Qaydası və forması
 2.6. “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinin tələbləri nəzərə alınmaqla ərizəyə aşağıdakı sənədlər əlavə edilməlidir:
 2.6.1. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 18.2.1–18.2.3-cü maddələrində nəzərdə tutulmuş sənədlər;
 2.6.2. ixrac üçün alqı-satqı müqaviləsi.
-2.7. İxrac edilən məhsullara sertifikat verilərkən təhlükəsizlik və minimum keyfiyyət göstəricilərinin müəyyən edilməsi məqsədilə Agentliyin mütəxəssisləri tərəfindən qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktlarda nəzərdə tutulmuş qaydada və miqdarda ixrac edilən məhsul partiyasından nümunələr götürülərək, “Uyğunluğun qiymətləndirilməsi sahəsində akkreditasiya haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada
-akkreditasiyadan keçmiş laboratoriyalarda onların tədqiqi (sınağı) aparılır.
+2.7. İxrac edilən məhsullara sertifikat verilərkən təhlükəsizlik və minimum keyfiyyət göstəricilərinin müəyyən edilməsi məqsədilə Agentliyin mütəxəssisləri tərəfindən qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktlarda nəzərdə tutulmuş qaydada və miqdarda ixrac edilən məhsul partiyasından nümunələr götürülərək, “Uyğunluğun qiymətləndirilməsi sahəsində akkreditasiya haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada akkreditasiyadan keçmiş laboratoriyalarda onların tədqiqi (sınağı) aparılır.
 2.8. Nümunələrin götürülməsi üçün qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktlarda nəzərdə tutulmuş metodlardan istifadə edilir.
 2.9. Bu Qaydanın 2.8-ci bəndində göstərilən metodların tətbiqi mümkün olmadıqda və ya belə texniki normativ hüquqi aktlar mövcud olmadıqda, Azərbaycan Respublikasının digər sahələrə aid texniki normativ hüquqi aktlarında nəzərdə tutulmuş məhsul nümunələrinin götürülməsi metodları tətbiq edilir. Əgər bu metodların da tətbiqi mümkün olmazsa və ya belə texniki normativ hüquqi aktlar mövcud olmazsa, Azərbaycan Respublikasının üzv olduğu müvafiq beynəlxalq təşkilatlar tərəfindən müəyyən edilmiş metodlardan istifadə olunur.
 2.10. Nümunələrin laboratoriya tərəfindən tədqiqi (sınağı) ilə bağlı xərclər ərizəçinin vəsaiti hesabına ödənilir.
@@ -78,3 +76,8 @@ Məhsul haqqında məlumat / Information about product
 13. Məhsulun adı / Name of the Product: | 14. İstehsalçı müəssisənin adı və ünvanı / Name and Address of the Producer: | 15. Partiyanın nömrəsi / Lot Number: | 16. Qablaşdırma növü / Type of Packaging: | 17. Qablaşdırma sayı / The Number of Packaging: | 18. Xalis çəki / Net Weight: | 19. Qablaşdırma çəkisi / Brutto Weight: | 20. İstehsal tarixi / Production Date: | 21. Son istifadə tarixi / Expiration Date: | 22. Yararlılıq müddəti / Shelf life (month):
 Bu Sertifikatın qüvvədə olma müddəti bir aydır (məhsulun yararlılıq müddətindən çox olmamaqla) və bu müddət ərzində məhsullar ixrac edilməzsə, Sertifikat qüvvədən düşmüş sayılır. / The validity period of the certificate is one month, not exceeding the shelf life of the product, and if the products are not exported within this period, the certificate is considered invalid. Bu Sertifikat təsdiq edir ki, yuxarıda göstərilən məhsul təhlükəsizlik və minimum keyfiyyət tələblərinə uyğundur. / This is to certify that the product lot described above complies with the minimum quality and safety requirements.
 Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin səlahiyyətli nümayəndəsi. / Authorised Representative of the Food Safety Agency of the Republic of Azerbaijan. | İmza / Signature | Möhür / Stamp
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 329)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

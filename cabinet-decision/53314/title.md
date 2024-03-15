@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun tələblərinin pozulmasına görə Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin Agentliyin hesabına köçürülən vəsaitin bölgüsü və ondan istifadə Qaydası”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2000-ci il 26 yanvar tarixli 267 nömrəli, “Yeyinti məhsulları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə bağlı əlavə tədbirlər barədə” 2003-cü il 23 oktyabr tarixli 969 nömrəli fərmanlarının ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 24 iyun tarixli 1723 nömrəli Fərmanının 1.1.14-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Qida təhlükəsizliyi haqqında” Azərbaycan Respublikası Qanununun tələblərinin pozulmasına görə Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin Agentliyin hesabına köçürülən vəsaitin bölgüsü və ondan istifadə Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 3. Bu Qərar 2023-cü il yanvarın 1-dən tətbiq edilir.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
@@ -46,3 +47,8 @@ QAYDASI
 6. Yekun müddəalar
 6.1. Bu Qaydaya əsasən işçilərə ödənilən vəsaitdən gəlir vergisi, məcburi dövlət sosial sığorta haqqı, işsizlikdən sığorta haqqı və icbari tibbi sığorta haqqı Azərbaycan Respublikasının Vergi Məcəlləsinə, “Sosial sığorta haqqında”, “İşsizlikdən sığorta haqqında” və “Tibbi sığorta haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq tutulur.
 6.2. Vəsaitin istifadə olunması ilə bağlı digər məsələlər Əsasnaməyə uyğun olaraq həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 329)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

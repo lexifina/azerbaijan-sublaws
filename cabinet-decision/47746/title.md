@@ -1,8 +1,9 @@
+lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Baytarlıq xidməti və nəzarəti tədbirlərinə görə alınan xidmət haqqının məbləği”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Prezidentinin “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2005-ci il 22 noyabr tarixli 316 nömrəli və “Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyinin fəaliyyətinin təmin edilməsi haqqında” 2017-ci il 13 noyabr tarixli 1681 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2020-ci il 15 aprel tarixli 988 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Baytarlıq xidməti və nəzarəti tədbirlərinə görə alınan xidmət haqqının məbləği” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 22 iyun 2021-ci il
@@ -342,3 +343,8 @@ Sıra №-si | Baytarlıq xidməti və nəzarəti tədbirlərinin adı | Ölçü
 ** 1 baxış – 10 kq.
 *** 1 nümunə – laborator müayinə üçün nümunələr Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 4 dekabr tarixli 255 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət baytarlıq nəzarəti obyektlərinin baytarlıq (baytarlıq-sanitariya) ekspertizasının aparılması Qaydaları”na uyğun olaraq götürülür.
 **** Həssas heyvan - patogen xəstəlik törədicisi tərəfindən təbii və ya eksperimental yoluxmaya məruz qalması ilə infeksiyanın (invaziyanın) müşahidə olunduğu heyvan növü.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 329)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 mart 2024-cü il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
