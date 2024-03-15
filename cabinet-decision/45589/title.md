@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “İnformasiya məhsulunun yaş kateqoriyalarına aid edilməsi Qaydaları”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Uşaqların zərərli informasiyadan qorunması haqqında” Azərbaycan Respublikasının 2018-ci il 30 oktyabr tarixli 1310-VQ nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 20 noyabr tarixli 354 nömrəli Fərmanının 1.1.4-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İnformasiya məhsulunun yaş kateqoriyalarına aid edilməsi Qaydaları” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 29 iyul 2020-ci il
@@ -18,7 +19,7 @@ QAYDALARI
 1.4.1. informasiya məhsulunun mövzusu, janrı, məzmunu və bədii tərtibatı;
 1.4.2. informasiyanın müəyyən yaş kateqoriyasına aid uşaqlar tərəfindən mənimsənilməsinin xüsusiyyətləri;
 1.4.3. informasiyanın uşaqların sağlamlığına və fiziki, psixi, əxlaqi inkişafına zərərvurma ehtimalı.
-1.5. Azərbaycan Respublikasının Audiovizual Şurası, Azərbaycan Respublikasının Mədəniyyət Nazirliyi, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi informasiya məhsulunun işarələnmədiyi və yaxud Qanunun tələblərini pozmaqla işarələndiyi barədə məlumat əldə etdikdə, müstəqil şəkildə həmin informasiya məhsulunun ekspertizasını təşkil edir.[^1]
+1.5. Azərbaycan Respublikasının Audiovizual Şurası, Azərbaycan Respublikasının Mədəniyyət Nazirliyi, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi, Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi informasiya məhsulunun işarələnmədiyi və yaxud Qanunun tələblərini pozmaqla işarələndiyi barədə məlumat əldə etdikdə, müstəqil şəkildə həmin informasiya məhsulunun ekspertizasını təşkil edir.[^2]
 1.6. İnformasiya məhsulu yalnız bir yaş kateqoriyasına aid edilir.
 2. İnformasiya məhsullarının yaş kateqoriyalarına aid edilməsinə dair tələblər
 2.1. “Universal” yaş kateqoriyasına aid informasiya məhsullarına uşaqların sağlamlığına və inkişafına ziyan vurmayan ümumi istifadə üçün nəzərdə tutulmuş informasiya məhsulları aid edilir.
@@ -54,7 +55,9 @@ QAYDALARI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 556)
 2. 7 iyun 2023-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2023-cü il, “Xalq” qəzeti, 10 iyun 2023-cü il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 852)
+3. 13 mart 2024-cü il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 331)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş kateqoriyalarına aid edilməsi Qaydaları”nın 1.5-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^1]: 13 mart 2024-cü il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş kateqoriyalarına aid edilməsi Qaydaları”nın 1.5-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
     7 iyun 2023-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş kateqoriyalarına aid edilməsi Qaydaları”nın 1.5-ci bəndində “Milli Televiziya və Radio” sözləri “Audiovizual” sözü ilə əvəz edilmişdir.

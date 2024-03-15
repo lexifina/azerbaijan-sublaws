@@ -1,8 +1,9 @@
+lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “İnformasiya məhsulunun yaş təsnifatının aparılması üzrə Ekspert Şurasının Əsasnaməsi”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Uşaqların zərərli informasiyadan qorunması haqqında” Azərbaycan Respublikasının 2018-ci il 30 oktyabr tarixli 1310-VQ nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 20 noyabr tarixli 354 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “İnformasiya məhsulunun yaş təsnifatının aparılması üzrə Ekspert Şurasının Əsasnaməsi” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 29 iyul 2020-ci il
@@ -13,7 +14,7 @@ Bakı şəhəri, 29 iyul 2020-ci il
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə “Uşaqların zərərli informasiyadan qorunması haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 15.3-cü maddəsinə əsasən hazırlanmışdır və informasiya məhsulunun yaş təsnifatının aparılması üzrə Ekspert Şurasının (bundan sonra – Ekspert Şurası) fəaliyyətini tənzimləyir.
 1.2. Qanunun 15.3-cü maddəsinə əsasən Ekspert Şurası informasiya məhsulunun yaş təsnifatının aparılması üzrə ekspert rəyindən razı olmayan hüquqi və ya fiziki şəxslərin (ekspertizanı sifariş edən şəxslərin) şikayətlərinə baxır və bu sahədə qabaqcıl təcrübənin öyrənilməsi və həyata keçirilməsi üçün tədbirlər görür.
-1.3. Ekspert Şurası Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi (bundan sonra – Komitə) tərəfindən yaradılır, tərkibinə 3 (üç) müstəqil ekspert və Azərbaycan Respublikası Audiovizual Şuranın, Azərbaycan Respublikası Mədəniyyət Nazirliyinin, Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin və Komitənin nümayəndələri daxildir.[^1]
+1.3. Ekspert Şurası Azərbaycan Respublikasının Ailə, Qadın və Uşaq Problemləri üzrə Dövlət Komitəsi (bundan sonra – Komitə) tərəfindən yaradılır, tərkibinə 3 (üç) müstəqil ekspert və Azərbaycan Respublikası Audiovizual Şuranın, Azərbaycan Respublikası Mədəniyyət Nazirliyinin, Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin və Komitənin nümayəndələri daxildir.[^2]
 1.4. Ekspert Şurasının tərkibinə müstəqil ekspert qismində Qanunun 1.0.19-cu maddəsinə əsasən pedaqogika, psixologiya və ya uşaq psixiatriyası sahəsində ali təhsilə malik olan şəxslər daxil edilirlər. Qanunun 13.3-cü maddəsinə əsasən həyat və sağlamlıq əleyhinə ağır və xüsusilə ağır cinayətlər, yaxud şəxsiyyətin cinsi toxunulmazlığı və cinsi azadlığı, yetkinlik yaşına çatmayanlar və ailə münasibətləri və ya ictimai mənəviyyat əleyhinə cinayətlər törətməyə görə məhkum edilmiş şəxslər Ekspert Şurasının tərkibinə müstəqil ekspert qismində daxil edilə bilməzlər.
 1.5. Ekspert Şurası öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Uşaqların zərərli informasiyadan qorunması haqqında” Azərbaycan Respublikasının Qanununu, digər qanunları, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
 1.6. Ekspert Şurası öz fəaliyyətini qanunçuluq, kollegiallıq və qərəzsizlik prinsipləri əsasında qurur.
@@ -112,7 +113,9 @@ Bakı şəhəri, 29 iyul 2020-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 may 2022-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 557)
 2. 7 iyun 2023-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2023-cü il, “Xalq” qəzeti, 10 iyun 2023-cü il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 852)
+3. 13 mart 2024-cü il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 331)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 may 2022-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş təsnifatının aparılması üzrə Ekspert Şurasının Əsasnaməsi”nin 1.3-cü bəndində və 3.1.2-ci yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^1]: 13 mart 2024-cü il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 18 may 2022-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş təsnifatının aparılması üzrə Ekspert Şurasının Əsasnaməsi”nin 1.3-cü bəndində və 3.1.2-ci yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
     7 iyun 2023-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnformasiya məhsulunun yaş təsnifatının aparılması üzrə Ekspert Şurasının Əsasnaməsi”nin 1.3-cü bəndində və 3.1.2-ci yarımbəndində “Milli Televiziya və Radio Şurasının” sözləri “Audiovizual Şuranın” sözləri ilə əvəz edilmişdir.

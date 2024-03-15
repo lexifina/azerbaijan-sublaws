@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 “Dövlət orqanlarının və bələdiyyələrin İnternet informasiya ehtiyatlarının yaradılması Formaları və Qaydaları”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İnformasiya əldə etmək haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 9 dekabr tarixli 326 nömrəli Fərmanının 1.7-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -58,7 +59,9 @@ Dövlət orqanlarının və bələdiyyələrin İnternet informasiya ehtiyatlar�
 15. İnformasiya resursunun təhlükəsizliyinin təmin edilməsi məqsədilə vaxtaşırı həmin resursun ehtiyat nüsxəsi (Back Up) informasiya daşıyıcılarına köçürülməli və ya digər üsullardan istifadə olunmalıdır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 sentyabr 2023-cü il tarixli 340 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 sentyabr 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1361)
+2. 13 mart 2024-cü il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 331)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 sentyabr 2023-cü il tarixli 340 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə 3-cü hissə hesab edilmişdir və yeni məzmunda 2-ci hissə əlavə edilmişdir.
+    13 mart 2024-cü il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
 [^2]: 23 sentyabr 2023-cü il tarixli 340 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət orqanlarının və bələdiyyələrin İnternet informasiya ehtiyatlarının yaradılması Formaları və Qaydaları”nın 4.1-ci bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
