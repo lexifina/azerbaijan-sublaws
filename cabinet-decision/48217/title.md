@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın və “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində işin təşkili və əlaqələndirilməsi Qaydaları”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının dövlət sərhədi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1181-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 18 iyul tarixli 212 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -12,7 +13,7 @@ Bakı şəhəri, 10 sentyabr 2021-ci il
 Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı
 1. Biləsuvar dövlət sərhədindən buraxılış məntəqəsi - Biləsuvar rayonu (Biləsuvar şəhəri), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.
 2. Astara dövlət sərhədindən buraxılış məntəqəsi - Astara rayonu (Astara şəhəri), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.
-3. Astara dəmiryol dövlət sərhədindən buraxılış məntəqəsi - Astara rayonu (Astara şəhəri), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.
+3. Cənub – Astara dövlət sərhədindən buraxılış məntəqəsi – Astara rayonu (Astara şəhəri), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.[^1]
 4. Samur dövlət sərhədindən buraxılış məntəqəsi - Qusar rayonu (Samur qəsəbəsi), Azərbaycan Respublikası ilə Rusiya Federasiyası arasında.
 5. Şirvanlı dövlət sərhədindən buraxılış məntəqəsi - Qusar rayonu (Şirvanlı kəndi), Azərbaycan Respublikası ilə Rusiya Federasiyası arasında.
 6. Zuxul dövlət sərhədindən buraxılış məntəqəsi - Qusar rayonu (Zuxul kəndi), Azərbaycan Respublikası ilə Rusiya Federasiyası arasında.
@@ -23,16 +24,16 @@ Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələ
 11. Böyük Kəsik dəmiryol dövlət sərhədindən buraxılış məntəqəsi - Ağstafa rayonu (Böyük Kəsik qəsəbəsi), Azərbaycan Respublikası ilə Gürcüstan arasında.
 12. Sadıxlı dövlət sərhədindən buraxılış məntəqəsi - Ağstafa rayonu (Sadıxlı kəndi), Azərbaycan Respublikası ilə Gürcüstan arasında.
 13. “Qırmızı Körpü” dövlət sərhədindən buraxılış məntəqəsi - Qazax rayonu (İkinci Şıxlı kəndi), Azərbaycan Respublikası ilə Gürcüstan arasında.
-13-1. Eyvazlı dövlət sərhədindən buraxılış məntəqəsi - Qubadlı rayonu (Eyvazlı kəndi), Azərbaycan Respublikası ilə Ermənistan Respublikası arasında. [^1]
+13-1. Eyvazlı dövlət sərhədindən buraxılış məntəqəsi - Qubadlı rayonu (Eyvazlı kəndi), Azərbaycan Respublikası ilə Ermənistan Respublikası arasında. [^2]
 13-2. Qazançı dövlət sərhədindən buraxılış məntəqəsi - Zəngilan rayonu (Qazançı kəndi), Azərbaycan Respublikası ilə Ermənistan Respublikası arasında.
-13-3. Laçın dövlət sərhədindən buraxılış məntəqəsi – Laçın rayonu (Malxələf kəndinin yaxınlığı), Azərbaycan Respublikası ilə Ermənistan Respublikası arasında.[^2]
-14. Heydər Əliyev Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Bakı şəhəri, Xəzər rayonu, Binə qəsəbəsi). [^3]
+13-3. Laçın dövlət sərhədindən buraxılış məntəqəsi – Laçın rayonu (Malxələf kəndinin yaxınlığı), Azərbaycan Respublikası ilə Ermənistan Respublikası arasında.[^3]
+14. Heydər Əliyev Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Bakı şəhəri, Xəzər rayonu, Binə qəsəbəsi). [^4]
 15. Gəncə Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Gəncə şəhəri).
 16. Qəbələ Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Qəbələ rayonu, Hacalı kəndi).
 17. Lənkəran Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Lənkəran şəhəri).
-17-1. Füzuli Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Füzuli rayonu, Mirzəcamallı kəndi). [^4]
+17-1. Füzuli Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Füzuli rayonu, Mirzəcamallı kəndi). [^5]
 17-2. Zaqatala Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Zaqatala rayonu, Muxax kəndi).
-17-3. Zəngilan Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Zəngilan şəhəri).[^5]
+17-3. Zəngilan Beynəlxalq Hava Limanında dövlət sərhədindən buraxılış məntəqəsi (Zəngilan şəhəri).[^6]
 18. Hacı Zeynalabdin Tağıyev Aerodromunda dövlət sərhədindən buraxılış məntəqəsi (Sumqayıt şəhəri, Hacı Zeynalabdin Tağıyev qəsəbəsi).
 Naxçıvan Muxtar Respublikası üzrə
 1. Sədərək dövlət sərhədindən buraxılış məntəqəsi - Sədərək rayonu (Sədərək kəndi), Azərbaycan Respublikası ilə Türkiyə Respublikası arasında.
@@ -43,7 +44,7 @@ Naxçıvan Muxtar Respublikası üzrə
 6. Naxçıvan dəmiryol dövlət sərhədindən buraxılış məntəqəsi - (Naxçıvan şəhəri).
 Liman məntəqələri üzrə
 1. Bakı Beynəlxalq Dəniz Ticarət Limanında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Qaradağ rayonu, Ələt qəsəbəsi).
-2. Azpetrol Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Xətai rayonu, 8 Noyabr prospekti). [^6]
+2. Azpetrol Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Xətai rayonu, 8 Noyabr prospekti). [^7]
 3. Heydər Əliyev adına Dərin Dəniz Özülləri Zavodunda dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Qaradağ rayonu, Sahil qəsəbəsi).
 4. Səngəçal Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Qaradağ rayonu, Səngəçal qəsəbəsi).
 5. Dübəndi Terminalında dövlət sərhədindən buraxılış məntəqəsi - dəniz yolu (Bakı şəhəri, Xəzər rayonu, Dübəndi kəndi).
@@ -113,7 +114,7 @@ QAYDALARI
 7.2.1. ziyan dəymiş şəxslərin, malların və nəqliyyat vasitələrinin mühafizəsinin təşkil edilməsi;
 7.2.2. hadisə yerinə gələn xilasedici, yanğınsöndürən və digər xüsusi texnika və şəxslərin maneəsiz DSBM-ə daxil olmaları üçün şərait yaradılması.
 7.3. Müharibə, təbii fəlakətlər və digər fövqəladə hallar, habelə epidemiyalar, epizootiyalar zamanı sərhəd mühafizə və gömrük orqanlarının fəaliyyəti Azərbaycan Respublikasının bu sahədə qüvvədə olan qanunvericiliyi ilə tənzimlənir.
-7.4. Xəstə və ya əlilliyi olan şəxslərin, hamilə qadınların, ölmüş şəxslərin tabutdakı meyitlərinin və ya urnadakı küllərinin dövlət sərhədindən keçirilməsi sərhəd mühafizə və gömrük orqanları tərəfindən qarşılıqlı surətdə əlaqələndirilməklə, növbədənkənar qaydada təmin edilir. [^7]
+7.4. Xəstə və ya əlilliyi olan şəxslərin, hamilə qadınların, ölmüş şəxslərin tabutdakı meyitlərinin və ya urnadakı küllərinin dövlət sərhədindən keçirilməsi sərhəd mühafizə və gömrük orqanları tərəfindən qarşılıqlı surətdə əlaqələndirilməklə, növbədənkənar qaydada təmin edilir. [^8]
 8. Yekun müddəalar
 8.1. DSBM-ə daxil olan şəxslərin, avtobusların, malların, minik və yük nəqliyyat vasitələrinin keçidinin təmin edilməsi, habelə onlar üzərində sərhəd və gömrük nəzarətinin həyata keçirilməsi məqsədilə müvafiq olaraq sərhəd mühafizə və gömrük orqanları tərəfindən xüsusi yerlər müəyyən edilir və həmin yerlər onların təsvirini əks etdirən məlumat lövhələri ilə işarələnir.
 8.2. DSBM-də infrastrukturun yenilənməsi, avadanlıqların, həmçinin şəxslərin, avtobusların, minik və yük nəqliyyat vasitələrinin və malların keçid qaydalarını əks etdirən məlumat lövhələrinin və digər istiqamətverici işarələrin yerinin müəyyən edilməsi və ya quraşdırılması sərhəd mühafizə və gömrük orqanları arasında razılaşdırılmaqla, sərhəd mühafizə və gömrük orqanlarının istifadəsində və ya sərəncamında olan mövcud infrastrukturun və avadanlıqların təmiri və bərpası isə qurumlararası qarşılıqlı məlumatlandırma işi aparılmaqla həyata keçirilir.
@@ -126,12 +127,16 @@ QAYDALARI
 2. 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 may 2022-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 542)
 3. 25 yanvar 2023-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 25 yanvar 2023-cü il, “Xalq” qəzeti, 26 yanvar 2023-cü il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 140)
 4. 3 may 2023-cü il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 may 2023-cü il, “Xalq” qəzeti, 5 may 2023-cü il, № 92, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 709)
+5. 16 mart 2024-cü il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 337)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 13-1-ci və 13-2-ci hissələr əlavə edilmişdir.
-[^2]: 3 may 2023-cü il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 13-3-cü hissə əlavə edilmişdir.
-[^3]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın 14-17-ci hissələrdə və “Naxçıvan Muxtar Respublikası üzrə” 5-ci hissədə “Aeroportunda” sözü “Hava Limanında” sözləri ilə əvəz edilmişdir.
-[^4]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 17-1-ci və 17-2-ci hissələr əlavə edilmişdir.
-[^5]: 25 yanvar 2023-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 17-3-cü hissə əlavə edilmişdir.
-[^6]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın “Liman məntəqələri üzrə” 2-ci hissədə “Nobel” sözü “8 Noyabr” sözləri ilə əvəz edilmişdir.
-[^7]: 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində işin təşkili və əlaqələndirilməsi Qaydaları”nın 7.4-cü bəndində “sağlamlıq imkanları məhdud” sözləri “əlilliyi” sözü ilə əvəz edilmişdir.
+[^1]: 16 mart 2024-cü il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın 3-cü hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    3. Astara dəmiryol dövlət sərhədindən buraxılış məntəqəsi - Astara rayonu (Astara şəhəri), Azərbaycan Respublikası ilə İran İslam Respublikası arasında.
+[^2]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 13-1-ci və 13-2-ci hissələr əlavə edilmişdir.
+[^3]: 3 may 2023-cü il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 13-3-cü hissə əlavə edilmişdir.
+[^4]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın 14-17-ci hissələrdə və “Naxçıvan Muxtar Respublikası üzrə” 5-ci hissədə “Aeroportunda” sözü “Hava Limanında” sözləri ilə əvəz edilmişdir.
+[^5]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 17-1-ci və 17-2-ci hissələr əlavə edilmişdir.
+[^6]: 25 yanvar 2023-cü il tarixli 21 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”na yeni məzmunda 17-3-cü hissə əlavə edilmişdir.
+[^7]: 5 may 2022-ci il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrinin sayı və yerləşdiyi ərazilərin siyahısı”nın “Liman məntəqələri üzrə” 2-ci hissədə “Nobel” sözü “8 Noyabr” sözləri ilə əvəz edilmişdir.
+[^8]: 15 mart 2022-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində işin təşkili və əlaqələndirilməsi Qaydaları”nın 7.4-cü bəndində “sağlamlıq imkanları məhdud” sözləri “əlilliyi” sözü ilə əvəz edilmişdir.
