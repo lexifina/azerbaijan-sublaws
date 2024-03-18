@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 4 may tarixli 1140-VQD nömrəli Qanununun tətbiqi və “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 7 fevral tarixli 192 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 1 iyun tarixli 105 nömrəli Fərmanının 1.6.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 22 may 2019-cu il
 № 237
@@ -89,11 +89,11 @@ QAYDALARI
 3.2.3. İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartları üzrə – I səviyyə peşəkar mühasib sertifikatı;
 3.2.4. İctimai Sektor üçün Mühasibat Uçotunun Beynəlxalq Standartları üzrə – II səviyyə peşəkar mühasib sertifikatı.
 3.3. Bu Qaydaların 3.2.1-ci yarımbəndində göstərilən sertifikatı əldə etmiş peşəkar mühasiblər aşağıdakı təşkilatlarda baş mühasib vəzifəsini tuta bilərlər:
-3.3.1. mikro və kiçik sahibkarlıq subyektinə aid edilən paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərdə;[^1]
-3.3.2. iri və orta sahibkarlıq subyektlərində;[^2]
+3.3.1. mikro və kiçik sahibkarlıq subyektinə aid edilən paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərdə;[^2]
+3.3.2. iri və orta sahibkarlıq subyektlərində;[^3]
 3.3.3. illik maliyyə hesabatlarını və ya birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını dərc edən “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1.2.1-ci maddəsində göstərilən publik hüquqi şəxslərdə.
 3.4. Bu Qaydaların 3.2.2-ci yarımbəndində göstərilən sertifikatı əldə etmiş peşəkar mühasiblər aşağıdakı təşkilatlarda baş mühasib vəzifəsini tuta bilərlər:
-3.4.1. ictimai əhəmiyyətli qurumlarda (maliyyə bazarlarını tənzimləyən qanunlarda müəyyən edilən tələblər nəzərə alınmaqla); [^3]
+3.4.1. ictimai əhəmiyyətli qurumlarda (maliyyə bazarlarını tənzimləyən qanunlarda müəyyən edilən tələblər nəzərə alınmaqla); [^4]
 3.4.2. illik maliyyə hesabatlarını və ya birləşdirilmiş (konsolidə edilmiş) maliyyə hesabatlarını dərc edən “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1.1-ci maddəsində göstərilən publik hüquqi şəxslərdə;
 3.4.3. bu Qaydaların 3.3-cü bəndində göstərilən mühasibat uçotu subyektlərində.
 3.5. Bu Qaydaların 3.2.3-cü yarımbəndində göstərilən sertifikatı əldə etmiş peşəkar mühasiblər yerli xərclərdən maliyyələşdirilən büdcə təşkilatlarında baş mühasib vəzifəsini tuta bilərlər.
@@ -160,8 +160,11 @@ Rəhbər __________________________________________ | __________________________
  | (icraçının soyadı və telefonu)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 15 iyun 2021-ci il, № 123, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 675)
+2. 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 fevral 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48)
+3. 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 28 mart 2024-ci il, № 63)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.1-ci yarımbəndində “, kiçik və orta” sözləri “və kiçik” sözləri ilə əvəz edilmişdir.
-[^2]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.2-ci yarımbəndinə “iri” sözündən sonra “və orta” sözləri əlavə edilmişdir.
-[^3]: 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.4.1-ci yarımbəndinə “qurumlarda” sözündən sonra “(maliyyə bazarlarını tənzimləyən qanunlarda müəyyən edilən tələblər nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^1]: 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsi ləğv edilmişdir.
+[^2]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.1-ci yarımbəndində “, kiçik və orta” sözləri “və kiçik” sözləri ilə əvəz edilmişdir.
+[^3]: 11 iyun 2021-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.3.2-ci yarımbəndinə “iri” sözündən sonra “və orta” sözləri əlavə edilmişdir.
+[^4]: 28 fevral 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib sertifikatının verilməsi prosesinin təşkili, imtahanların keçirilməsi və peşəkar mühasib sertifikatı almış şəxslərin dövlət reyestrinin aparılması Qaydaları”nın 3.4.1-ci yarımbəndinə “qurumlarda” sözündən sonra “(maliyyə bazarlarını tənzimləyən qanunlarda müəyyən edilən tələblər nəzərə alınmaqla)” sözləri əlavə edilmişdir.
