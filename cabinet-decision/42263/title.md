@@ -1,8 +1,9 @@
+lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 “Su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Su Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 30 iyun tarixli 759-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının 1997-ci il 26 dekabr tarixli Qanunu ilə təsdiq edilmiş Azərbaycan Respublikası Su Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 mart tarixli 685 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 5 sentyabr tarixli 1587 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 3 may 2019-cu il
 № 207
@@ -21,7 +22,7 @@ QAYDASI
 2.4. İnzibati ərazi vahidləri üzrə su təsərrüfatı balansı Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti və “Azərsu” Açıq Səhmdar Cəmiyyəti, həmçinin Naxçıvan Muxtar Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi ilə birlikdə hər il may ayının sonunadək bu Qaydanın 3 nömrəli əlavəsinə uyğun tərtib edilir.
 2.5. Su hövzələri və inzibati ərazi vahidləri üzrə su təsərrüfatı balanslarından respublika üzrə illik su təsərrüfatı balansının tərtib edilməsində istifadə edilir.
 2.6. Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi su ehtiyatları və ondan istifadə barədə məlumatlar əsasında respublika üzrə illik su təsərrüfatı balansını və ona əlavə olunan su hövzələri və inzibati ərazi vahidləri üzrə su təsərrüfatı balanslarının layihələrini tərtib edərək hər il avqust ayının 15-dək Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 15 sentyabr tarixli 341 nömrəli Qərarı ilə təsdiq edilmişdir. “Su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi Qaydası”na 1 nömrəli əlavə[^1]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 15 sentyabr tarixli 341 nömrəli Qərarı ilə təsdiq edilmişdir. “Su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi Qaydası”na 1 nömrəli əlavə[^2]
 Azərbaycan Respublikasının illik su təsərrüfatı balansı
 Sıra №-si | Göstəricilər | Əvvəlki 3 il üzrə faktiki | Cari il üzrə gözlən | Növbəti il üzrə proqnoz
 ____ il | ____ il | ____ il | rüblük | illik
@@ -277,9 +278,11 @@ Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti
 Naxçıvan Muxtar Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi (aidiyyəti üzrə)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 15 sentyabr 2020-ci il tarixli 341 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 sentyabr 2020-ci il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1214)
+2. 14 mart 2024-cü il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 336)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 15 sentyabr 2020-ci il tarixli 341 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi Qaydası”na 1 nömrəli əlavə - “Azərbaycan Respublikasının illik su təsərrüfatı balansı” yeni redaksiyada təsdiq edilmişdir.
+[^1]: 14 mart 2024-cü il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 15 sentyabr 2020-ci il tarixli 341 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi Qaydası”na 1 nömrəli əlavə - “Azərbaycan Respublikasının illik su təsərrüfatı balansı” yeni redaksiyada təsdiq edilmişdir.
     əvvəlki redaksiyada deyilirdi:
      | “Su təsərrüfatı balanslarının respublika, su hövzələri və inzibati ərazi vahidləri üzrə tərtib edilməsi Qaydası”na 1 nömrəli əlavə
     Azərbaycan Respublikasının illik su təsərrüfatı balansı
