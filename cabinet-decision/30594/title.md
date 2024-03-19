@@ -1,20 +1,21 @@
-Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsinin və strukturunun təsdiq edilməsi haqqında
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
+Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki Təbiət Tarixi Muzeyinin Nizamnaməsinin və strukturunun təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasında geologiya, paleontologiya, minerologiya və fauna üzrə Təbiət Tarixi Muzeyinin yaradılması Konsepsiyası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 20 oktyabr tarixli 294 nömrəli Fərmanının 3.1-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə).
-2. “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin strukturu” təsdiq edilsin (2 nömrəli əlavə).
+1. “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki Təbiət Tarixi Muzeyinin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə).
+2. “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki Təbiət Tarixi Muzeyinin strukturu” təsdiq edilsin (2 nömrəli əlavə).
 3. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 10 iyul 2015-ci il
 № 265
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 10 iyul tarixli 265 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 1 nömrəli əlavə
-Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin
+Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki Təbiət Tarixi Muzeyinin[^2]
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyi (bundan sonra - Muzey) “Azərbaycan Respublikasında geologiya, paleontologiya, mineralogiya və fauna üzrə Təbiət Tarixi Muzeyinin yaradılması Konsepsiyası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 20 oktyabr tarixli 294 nömrəli Fərmanına uyğun olaraq yaradılmışdır.
+1.1. Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki Təbiət Tarixi Muzeyi (bundan sonra - Muzey) “Azərbaycan Respublikasında geologiya, paleontologiya, mineralogiya və fauna üzrə Təbiət Tarixi Muzeyinin yaradılması Konsepsiyası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 20 oktyabr tarixli 294 nömrəli Fərmanına uyğun olaraq yaradılmışdır.
 1.2. Muzey paleontoloji eksponatlar kimi maddi-mədəniyyət abidələrinin komplektləşdirilməsini, mühafizəsini, öyrənilməsini, kütləvi nümayişini və təbliğini həyata keçirən mədəniyyət və elmi-tədqiqat müəssisəsi olmaqla, elmin inkişafına xidmət edən qeyri-kommersiya hüquqi şəxsdir.
-1.3. Muzey öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, Azərbaycan Milli Elmlər Akademiyasının (bundan sonra - AMEA) müvafiq normativ sənədlərini, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri və bu Nizamnaməni rəhbər tutur.
-1.4. Muzey bu Nizamnamədə nəzərdə tutulmuş vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən AMEA-nın elmi müəssisələri, dövlət və yerli özünüidarəetmə orqanları, qeyri-hökumət təşkilatları, media subyektləri ilə, habelə beynəlxalq təşkilatlarla və digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.[^1]
+1.3. Muzey öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (bundan sonra - Nazirlik) müvafiq normativ sənədlərini, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri və bu Nizamnaməni rəhbər tutur.[^3]
+1.4. Muzey bu Nizamnamədə nəzərdə tutulmuş vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən Nazirliyin elmi müəssisələri, dövlət və yerli özünüidarəetmə orqanları, qeyri-hökumət təşkilatları, media subyektləri ilə, habelə beynəlxalq təşkilatlarla və digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.[^4]
 1.5. Muzey müstəqil balansa, xəzinə və bank hesablarına, istifadəsində olan dövlət əmlakına, üzərində Azərbaycan Respublikasının Dövlət gerbinin təsviri və öz adı olan möhürə, müvafiq ştampa, blanklara və loqotipə malikdir. Muzeyin fond materialları şöbəsinin isə şırımlı ştampı və fondun, anbarın, ekspozisiyanın qapılarını möhürləmək üçün plombları vardır.
 1.6. Muzeyin fəaliyyəti və saxlanma xərcləri Azərbaycan Respublikasının dövlət büdcəsi və bu Nizamnamənin 5.1-ci bəndində nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.
 1.7. Muzey Bakı şəhərində yerləşir.
@@ -29,7 +30,7 @@ NİZAMNAMƏSİ
 2.2.6. dünyadakı analoji muzeylərlə əməkdaşlıq və kolleksiya mübadiləsi, elmi-kütləvi əsərlərin və broşürlərin nəşri istiqamətində iş aparılmasını təşkil edir.
 3. Muzeyin əsas vəzifələri
 3.1. Muzey bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq aşağıdakı vəzifələri yerinə yetirir:
-3.1.1. AMEA-nın Rəyasət Heyəti tərəfindən təsdiq edilmiş plan əsasında digər elmi - tədqiqat müəssisələri ilə əlaqəli elmi - tədqiqat və elmi-kütləvi işlər görür;
+3.1.1. Nazirlik tərəfindən təsdiq edilmiş plan əsasında digər elmi - tədqiqat müəssisələri ilə əlaqəli elmi - tədqiqat və elmi-kütləvi işlər görür;[^5]
 3.1.2. “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq fiziki və hüquqi şəxslərdən kolleksiyalar və ayrı-ayrı eksponatlar almaqla Muzeyin fondunu zənginləşdirir;
 3.1.3. əldə olunmuş kolleksiyaları elmi-texniki əsaslar üzrə işləyir (hesaba alır, elmi təsvirini verir, inventarlaşdırır və s.), onların qorunmasını (mühafizə, pasportlaşdırılma, konservasiya, bərpa və s.) təmin edir, muzey fonduna dair məlumatları rəqəmsal daşıyıcılara köçürür və elektron kataloqlaşdırma vasitəsilə milli muzey-informasiya bazasını yaradır;
 3.1.4. Muzeyin kolleksiyalarının komplektləşdirilməsi işinin təkmilləşdirilməsini həyata keçirir;
@@ -57,7 +58,7 @@ NİZAMNAMƏSİ
 4.1.11. Muzeyin fəaliyyətini və əhəmiyyətini ölkə daxilində və xaricdə təbliğ etmək;
 4.1.12. Muzeyin vəsaitləri hesabına maliyyələşdiriləcək layihələrin ekspertizası üçün müstəqil mütəxəssisləri (ekspertləri) cəlb etmək;
 4.1.13. Azərbaycan Respublikasında və xarici ölkələrdə Muzeyin fəaliyyətini təbliğ edən elmi müəssisələrə və muzeylərə köməklik göstərmək, beynəlxalq elmi-mədəni əməkdaşlığı həyata keçirmək, o cümlədən qanunvericiliyə uyğun olaraq beynəlxalq assosiasiya və cəmiyyətlərə qoşulmaq, xarici təşkilatlarla müqavilə və sazişlər imzalamaq.
-4.2. Muzeyin saxlanclarında yerləşən muzey əşyalarının və kolleksiyalarının nümayişi qaydaları və şərtləri AMEA-nın Rəyasət Heyətinin təklifi əsasında Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.
+4.2. Muzeyin saxlanclarında yerləşən muzey əşyalarının və kolleksiyalarının nümayişi qaydaları və şərtləri Nazirliyin təklifi əsasında Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.[^6]
 5. Muzeyin vəsaitinin formalaşdırılması və istifadəsi
 5.1. Muzeyin vəsaiti aşağıdakı mənbələr hesabına formalaşdırılır:
 5.1.1. dövlət büdcəsindən ayrılan vəsaitlər;
@@ -72,8 +73,8 @@ NİZAMNAMƏSİ
 6. Muzeyin idarə edilməsi və fəaliyyətinin təşkili
 6.1. Muzeyin fəaliyyətinə ümumi nəzarəti Muzeyin Elmi Şurası (bundan sonra - Şura) həyata keçirir.
 6.2. Şura 5 (beş) üzvdən ibarət tərkibdə formalaşdırılır.
-6.3. Şura Muzeyin aparıcı elmi işçiləri, mütəxəssisləri və Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin, Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin, Bakı Dövlət Universitetinin nümayəndələrindən ibarət tərkibdə formalaşdırılır. Şuranın üzvləri AMEA-nın Rəyasət Heyəti tərəfindən təsdiq edilir.[^2]
-6.4. Şura üzvlərinin səlahiyyət müddəti 5 (beş) ildir. Şura üzvü vəfat etdikdə, Şuranın fəaliyyətində üzrsüz səbəbdən iştirak etmədikdə və ya öz ərizəsi əsasında üzvlükdən çıxdıqda onun üzvlüyünə Şuranın qərarı əsasında vaxtından əvvəl xitam verilir. Səlahiyyətinə vaxtından əvvəl xitam verilmiş Şura üzvünün boş qalan yerinə bu Nizamnamənin 6.3-cü bəndində göstərilən təmsil etdiyi qurumun təqdimatı əsasında AMEA-nın Rəyasət Heyəti tərəfindən Şuranın qalan səlahiyyət müddətinə yeni üzv təyin edilir. Şuranın səlahiyyət müddətinə 6 (altı) ay qaldıqda boş qalan Şura üzvünün yerinə yeni üzv təyin edilmir.
+6.3. Şura Muzeyin aparıcı elmi işçiləri, mütəxəssisləri və Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin, Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin, Bakı Dövlət Universitetinin nümayəndələrindən ibarət tərkibdə formalaşdırılır. Şuranın üzvləri Nazirlik tərəfindən təsdiq edilir.[^7]
+6.4. Şura üzvlərinin səlahiyyət müddəti 5 (beş) ildir. Şura üzvü vəfat etdikdə, Şuranın fəaliyyətində üzrsüz səbəbdən iştirak etmədikdə və ya öz ərizəsi əsasında üzvlükdən çıxdıqda onun üzvlüyünə Şuranın qərarı əsasında vaxtından əvvəl xitam verilir. Səlahiyyətinə vaxtından əvvəl xitam verilmiş Şura üzvünün boş qalan yerinə bu Nizamnamənin 6.3-cü bəndində göstərilən təmsil etdiyi qurumun təqdimatı əsasında Nazirlik tərəfindən Şuranın qalan səlahiyyət müddətinə yeni üzv təyin edilir. Şuranın səlahiyyət müddətinə 6 (altı) ay qaldıqda boş qalan Şura üzvünün yerinə yeni üzv təyin edilmir.
 6.5. Şuranın iclasları ildə iki dəfədən az olmayaraq keçirilir. Şuranın növbədənkənar iclasları Şura üzvlərinin yarıdan çoxunun və ya Muzeyin direktorunun təşəbbüsü ilə keçirilə bilər. Şuranın iclasları üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətli sayılır. Şuranın qərarları iclasda iştirak edən Şura üzvlərinin sadə səs çoxluğu və açıq səsvermə yolu ilə qəbul edilir. Səslər bərabər bölündükdə, Şura sədrinin səsi həlledici hesab edilir.
 6.6. Şuranın sədri və sədr müavini Şuranın iclasında Şuranın üzvləri sırasından seçilir.
 6.7. Şura:
@@ -85,15 +86,15 @@ NİZAMNAMƏSİ
 6.7.6. aparılan işlər barədə Muzeyin direktorunun və struktur bölmələrinin rəhbərlərinin hesabatlarını dinləyir və təsdiq edir;
 6.7.7. nəşr olunacaq kitab və məcmuələrin müzakirəsini keçirir.
 6.8. Muzeyin fəaliyyətinə cari rəhbərlik Muzeyin direktoru (bundan sonra - direktor) tərəfindən həyata keçirilir.
-6.9. Direktor AMEA-nın Rəyasət Heyəti tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
+6.9. Direktor Nazirlik tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
 6.10. Direktor:
 6.10.1. Muzeyin cari fəaliyyətinə rəhbərlik edir və Muzeyi təmsil edir;
 6.10.2. Muzeyin strukturuna dair təklif verir;
 6.10.3. Şuranın tövsiyələri əsasında Muzeyin illik fəaliyyət və elmi - tədqiqat planını təsdiq edir;
 6.10.4. Muzeyin qanunvericiliklə müəyyən olunmuş qaydada əmlakından istifadə edir və maliyyə vəsaitləri barədə sərəncam verir, müqavilələr bağlayır;
-6.10.5. Muzeyin səmərəli fəaliyyətini təmin etmək məqsədi ilə cari və perspektiv maddi-texniki təminat məsələlərinin həlli ilə bağlı AMEA-nın Rəyasət Heyəti qarşısında vəsatət qaldırır;
-6.10.6. Muzeyin fəaliyyəti və idarə edilməsinin təkmilləşdirilməsi, yeni struktur bölmələrinin yaradılması üçün təkliflər hazırlayır və AMEA-nın Rəyasət Heyətinə təqdim edir;
-6.10.7. Muzeyin illik fəaliyyəti haqqında AMEA-nın Rəyasət Heyəti qarşısında hesabat verir.
+6.10.5. Muzeyin səmərəli fəaliyyətini təmin etmək məqsədi ilə cari və perspektiv maddi-texniki təminat məsələlərinin həlli ilə bağlı Nazirlik qarşısında vəsatət qaldırır;
+6.10.6. Muzeyin fəaliyyəti və idarə edilməsinin təkmilləşdirilməsi, yeni struktur bölmələrinin yaradılması üçün təkliflər hazırlayır və Nazirliyə təqdim edir;[^8]
+6.10.7. Muzeyin illik fəaliyyəti haqqında Nazirlik qarşısında hesabat verir.
 7. Mühasibat uçotu və hesabat
 7.1. Muzey “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq mühasibat uçotu aparır, illik maliyyə hesabatlarını Azərbaycan Respublikasının Vergi Məcəlləsinə uyğun olaraq vergi hesabatlarını və “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
 8. Muzeyin yenidən təşkili və ləğv olunması
@@ -101,7 +102,7 @@ NİZAMNAMƏSİ
 8.2. Muzey ləğv edildikdə, onun əmlakı ilə bağlı məsələlər Azərbaycan Respublikasının Mülki Məcəlləsi ilə müəyyən olunmuş qaydada həll edilir.
 Qeyd. Bu Nizamnamədə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 10 iyul tarixli 265 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 2 nömrəli əlavə
-Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin
+Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki Təbiət Tarixi Muzeyinin[^9]
 STRUKTURU
 1. Aparat
 2. Elmi-tədqiqat bölməsi
@@ -121,8 +122,17 @@ STRUKTURU
 Qeyd. Bu Strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 fevral 2021-ci il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 fevral 2021-ci il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 195)
-2. 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47)
+2. 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 237)
+3. 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2024-cü il, “Xalq” qəzeti, 28 mart 2024-cü il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 345)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 1.4-cü bəndində “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
-[^2]: 5 fevral 2021-ci il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 6.3-cü bəndinin birinci cümləsindən “və Turizm” sözləri çıxarılmışdır.
+[^1]: 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında, 1-ci və 2-ci hissələrdə “Azərbaycan Milli Elmlər Akademiyasının nəzdində” sözləri “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki” sözləri ilə əvəz edilmişdir.
+[^2]: 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin adında və 1.1-ci bənddə “Azərbaycan Milli Elmlər Akademiyasının nəzdində” sözləri “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki” sözləri ilə əvəz edilmişdir.
+[^3]: 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 1.3-cü bənddə “Azərbaycan Milli Elmlər Akademiyasının (bundan sonra - AMEA)” sözləri “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin (bundan sonra - Nazirlik)” sözləri ilə əvəz edilmişdir.
+[^4]: 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 1.4-cü bəndində “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
+    19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 1.4-cü bənddə “AMEA-nın” sözləri “Nazirliyin” sözü ilə əvəz edilmişdir.
+[^5]: 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 3.1.1-ci yarımbənddə, 6.3-cü bəndin ikinci cümləsində, 6.4-cü bəndin üçüncü cümləsində, 6.9-cu bənddə, 6.10.5-ci və 6.10.7-ci yarımbəndlərdə “AMEA-nın Rəyasət Heyəti” sözləri “Nazirlik” sözü ilə əvəz edilmişdir.
+[^6]: 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 4.2-ci bənddə “AMEA-nın Rəyasət Heyətinin” sözləri “Nazirliyin” sözü ilə əvəz edilmişdir.
+[^7]: 5 fevral 2021-ci il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 6.3-cü bəndinin birinci cümləsindən “və Turizm” sözləri çıxarılmışdır.
+[^8]: 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin Nizamnaməsi”nin 6.10.6-cı yarımbənddə “AMEA-nın Rəyasət Heyətinə” sözləri “Nazirliyə” sözü ilə əvəz edilmişdir.
+[^9]: 19 mart 2024-cü il tarixli 168 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının nəzdində Təbiət Tarixi Muzeyinin strukturu”nun adında “Azərbaycan Milli Elmlər Akademiyasının nəzdində” sözləri “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyindəki” sözləri ilə əvəz edilmişdir.
