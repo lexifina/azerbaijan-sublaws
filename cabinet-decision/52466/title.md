@@ -13,7 +13,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 4.3.1. bu Qərarın 4.1-ci və 4.2-ci bəndlərində qeyd edilənlər istisna olunmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsi ilə publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlərin həlli.
 5. Bu Qərarın 1-ci və 2-ci hissələri ilə yaradılan publik hüquqi şəxslər “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındıqları günədək, Azərbaycan Dövlət Dəniz Akademiyası və Azərbaycan Dövlət Dəniz Akademiyasının nəzdində Azərbaycan Dənizçilik Kolleci öz fəaliyyətlərini davam etdirsinlər.
 6. “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti bu Qərardan irəli gələn məsələləri həll etsin.
-7. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+7. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 21 sentyabr 2022-ci il
@@ -165,3 +165,8 @@ NİZAMNAMƏSİ
 7.2. Akademiya “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
 8. Akademiyanın yenidən təşkili və ləğv edilməsi
 Akademiyanın yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 mart 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2024-cü il, “Xalq” qəzeti, 29 mart 2024-ci il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 351)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 mart 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci hissəsi ləğv edilmişdir.

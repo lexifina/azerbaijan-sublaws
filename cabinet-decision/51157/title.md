@@ -4,7 +4,7 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 1. Mingəçevir Dövlət Universiteti Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində publik hüquqi şəxs statusuna malik olan Mingəçevir Dövlət Universitetinə çevrilmə yolu ilə yenidən təşkil edilsin.
 2. “Mingəçevir Dövlət Universitetinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
 3. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi bu Qərar qüvvəyə mindiyi tarixdən 3 (üç) gün müddətində Mingəçevir Dövlət Universitetinin “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq qeydiyyata alınması üçün zəruri tədbirlərin görülməsini təmin etsin.
-4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 9 avqust 2022-ci il
@@ -153,3 +153,8 @@ NİZAMNAMƏSİ
 7.2. Universitet “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
 8. Universitetin yenidən təşkili və ləğv edilməsi
 8.1. Universitetin yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 mart 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2024-cü il, “Xalq” qəzeti, 29 mart 2024-ci il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 351)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 mart 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissəsi ləğv edilmişdir.

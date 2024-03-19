@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 97-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 3 fevral tarixli 759 nömrəli Fərmanının 2.6.1-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Bakı Mühəndislik Universitetinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi bu Qərardan irəli gələn məsələləri həll etsin.[^1]
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^2]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 6 iyun 2022-ci il
@@ -12,7 +12,7 @@ Bakı şəhəri, 6 iyun 2022-ci il
 Bakı Mühəndislik Universitetinin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. “Bakı Mühəndislik Universiteti” (bundan sonra - Universitet) publik hüquqi şəxs Azərbaycan Respublikası Prezidentinin 2016-cı il 8 noyabr tarixli 2429 nömrəli Sərəncamı ilə Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində yaradılmışdır.[^2]
+1.1. “Bakı Mühəndislik Universiteti” (bundan sonra - Universitet) publik hüquqi şəxs Azərbaycan Respublikası Prezidentinin 2016-cı il 8 noyabr tarixli 2429 nömrəli Sərəncamı ilə Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tabeliyində yaradılmışdır.[^3]
 1.2. Universitet ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olub, “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müvafiq səviyyələr üzrə ali təhsil, habelə orta ixtisas və əlavə təhsil proqramlarını həyata keçirən, “Elm haqqında” Azərbaycan Respublikasının Qanununa əsasən fundamental, nəzəri- metodoloji, pedaqoji-metodiki və tətbiqi elmi tədqiqatlar aparan publik hüquqi şəxsdir.
 1.3. Universitet öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının Mülki Məcəlləsini, “Publik hüquqi şəxslər haqqında”, “Təhsil haqqında”, “Elm haqqında” Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, bu Nizamnaməni, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarlarını və sərəncamlarını, habelə Azərbaycan Respublikasının digər normativ hüquqi aktlarını və Azərbaycan Respublikası Elm və Təhsil Nazirliyinin əmr və sərəncamlarını rəhbər tutur.
 1.4. Universitetin müstəqil balansı, istifadəsində olan dövlət əmlakı, bank hesabı, üzərində Azərbaycan Respublikası Elm və Təhsil Nazirliyinin və öz adı həkk olunmuş möhürü, müvafiq ştampları və blankları vardır.
@@ -102,7 +102,7 @@ NİZAMNAMƏSİ
 4.10.2. Universiteti dövlət orqanları (qurumları) ilə, yerli özünüidarəetmə orqanları ilə, beynəlxalq qurumlarla, digər hüquqi və fiziki şəxslərlə münasibətlərdə təmsil edir;
 4.10.3. Universitetin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.10.4. Universitetin təsisçisinin səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə təkliflər verir və sənədlər (o cümlədən Universitetin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim edir;
-4.10.5. müəyyən edilmiş struktur daxilində Universitetin əməyin ödənişi fondunu və işçilərin say həddini, ştat cədvəlini, habelə Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə razılaşdırmaqla xərclər smetasını təsdiq edir;[^3]
+4.10.5. müəyyən edilmiş struktur daxilində Universitetin əməyin ödənişi fondunu və işçilərin say həddini, ştat cədvəlini, habelə Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə razılaşdırmaqla xərclər smetasını təsdiq edir;[^4]
 4.10.6. Universitetin intizam qaydalarını və işçilərin vəzifə təlimatlarını təsdiq edir;
 4.10.7. Universitetin işçilərinin (prorektor istisna olmaqla), o cümlədən Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə razılaşdırmaqla onun idarə, filial, nümayəndəlik və tabeliyindəki digər qurumların rəhbərlərinin vəzifəyə təyin və vəzifədən azad edilməsinə (bu Nizamnamənin 6.7-ci bəndi nəzərə alınmaqla), habelə Universitetin işçiləri barəsində həvəsləndirməsinə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;
 4.10.8. Universitetin fəaliyyət istiqamətlərinə aid məsələlərlə bağlı qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və buna nəzarəti həyata keçirir;
@@ -154,8 +154,10 @@ NİZAMNAMƏSİ
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 avqust 2022-ci il, “Xalq” qəzeti, 20 avqust 2022-ci il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 994)
 2. 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, “Xalq” qəzeti, 19 mart 2023-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 435)
+3. 19 mart 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2024-cü il, “Xalq” qəzeti, 29 mart 2024-ci il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 351)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^2]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Mühəndislik Universitetinin Nizamnaməsi”nin 1.1-ci, 1.3-cü (ikinci halda), 1.4-cü, 3.5-ci, 3.6-cı (ikinci halda), 4.4-cü, 4.5-ci, 4.6-cı (hər iki halda), 4.9-cu, 4.11-ci (hər üç halda), 5.5-ci, 5.6-cı, 5.11-ci, 6.1-6.3-cü bəndlərində, 3.2.1-ci, 4.10.4-cü, 4.10.5-ci, 4.10.7-ci və 4.10.14-cü yarımbəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^3]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Mühəndislik Universitetinin Nizamnaməsi”nin 4.10.5-ci yarımbəndində ikinci halda “ştat cədvəlini” sözləri “xərclər smetasını” sözləri ilə əvəz edilmişdir.
+[^2]: 19 mart 2024-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissəsi ləğv edilmişdir.
+[^3]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Mühəndislik Universitetinin Nizamnaməsi”nin 1.1-ci, 1.3-cü (ikinci halda), 1.4-cü, 3.5-ci, 3.6-cı (ikinci halda), 4.4-cü, 4.5-ci, 4.6-cı (hər iki halda), 4.9-cu, 4.11-ci (hər üç halda), 5.5-ci, 5.6-cı, 5.11-ci, 6.1-6.3-cü bəndlərində, 3.2.1-ci, 4.10.4-cü, 4.10.5-ci, 4.10.7-ci və 4.10.14-cü yarımbəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^4]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Bakı Mühəndislik Universitetinin Nizamnaməsi”nin 4.10.5-ci yarımbəndində ikinci halda “ştat cədvəlini” sözləri “xərclər smetasını” sözləri ilə əvəz edilmişdir.
