@@ -698,7 +698,7 @@ HAMİLƏ QADINLARIN DOĞUŞAQƏDƏR (ANTENATAL) AMBULATOR MAMA-GİNEKOLOJİ NƏZ
 2.1.543. | Tətbiq edilmir | BERA Test | *A daxildir | 50
 2.1.544. | Tətbiq edilmir | Arayış almaq məqsədilə 18 yaşa qədər uşaqların sağlamlıq vəziyyətinin cari müayinəsi |  | 25
 2.1.545. | Tətbiq edilmir | Arayış almaq məqsədilə hərbi xidmətə çağrılanların tibbi müayinəsi |  | 40
-2.1.546. | Tətbiq edilmir | İnzibati məqsədlərlə digər müayinələr (övladlığa götürmə zamanı tələb olunan müayinə) |  | 90
+2.1.546. | Tətbiq edilmir | İnzibati məqsədlərlə digər müayinələr (övladlığa götürmə və himayədar ailə (himayədar valideyn) olma zamanı tələb olunan müayinə)[^22] |  | 90
 2.1.547. | Tətbiq edilmir | Xüsusi müəssisələrdə yaşayan şəxslərin sağlamlığının cari ümumi yoxlanışı (məntəqə tipli cəzaçəkmə müəssisələrində yaşayan şəxslərin müayinəsi) |  | 30
 2.1.548. | 18.29. | Xarici qulağın digər zədələnməsinin kəsiyi və ya destruksiyası | *A,*TS, *Dr daxildir | 100
 2.1.549. | 18.4. | Xarici qulağın kəsiyinin tikilməsi | *A,*TS, *Dr daxildir | 100
@@ -11304,3 +11304,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     12* | *Dr | Ambulator tibbi xidmətin göstərilməsi zamanı istifadə edilən dərman
     ** Təcili və təxirəsalınmaz tibbi xidmət (ambulans) üzrə göstərilən xidmətin ümumi həcmi və sığorta ödənişinin ümumi məbləği "Tibbi sığorta haqqqında" Azərbaycan Respublikasının 15-19-cu maddəsinə uyğun olaraq bağlanılan müqavilənin şərtlərinə əsasən müəyyənləşdirilir.
     * "Özəl tibb fəaliyyəti haqqında"Qanuna uyğun olaraq özəl tibb müəssisələri tərəfindən daha aşağı tariflərin tətbiq edilməsi barədə razılıq əldə edilə bilər.
+[^22]: 27 mart 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta üzrə Xidmətlər Zərfi”nə əlavə - “Xidmətlər Zərfinə daxil olan tibbi xidmətlərin siyahısı və tarifləri”nin 2.1.546-cı yarımbəndinin “Tibbi xidmətin adı” sütununa “övladlığa götürmə” sözlərindən sonra “və himayədar ailə (himayədar valideyn) olma” sözləri əlavə edilmişdir.
