@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Respublikası Əqli Mülkiyyət Agentliyinin tabeliyindəki “Texnologiyaların Kommersiyalaşdırılması və Transferi Mərkəzi”nin fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyinin tabeliyində “Texnologiyaların Kommersiyalaşdırılması və Transferi Mərkəzi”nin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 6 aprel tarixli 1308 nömrəli Fərmanının 4.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -12,7 +13,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 4. Müəyyən edilsin ki:
 4.1. Mərkəzin Nizamnamə fondu 100.000 (yüz min) manat təşkil edir və Agentlik tərəfindən ayrılan vəsait (dövlət büdcəsinin vəsaiti istisna olmaqla) hesabına təmin olunur;
 4.2. Mərkəzin saxlanması xərcləri və fəaliyyəti Agentlik tərəfindən ayrılan vəsait (dövlət büdcəsinin vəsaiti istisna olmaqla), eləcə də Mərkəzin fəaliyyətindən əldə edilmiş vəsait hesabına maliyyələşdirilir.
-5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 18 mart 2022-ci il
@@ -177,3 +178,8 @@ NİZAMNAMƏSİ
 “Azərbaycan Respublikası Əqli Mülkiyyət Agentliyinin tabeliyindəki Texnologiyaların Kommersiyalaşdırılması və Transferi Mərkəzi”nin
 STRUKTURU
 Azərbaycan Respublikası Əqli Mülkiyyət Agentliyinin tabeliyindəki Texnologiyaların Kommersiyalaşdırılması və Transferi Mərkəzinin Aparatı (şöbələr və sektorlar).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 mart 2024-cü il, “Xalq” qəzeti, 31 mart 2024-cü il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 356)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci hissə ləğv edilmişdir.

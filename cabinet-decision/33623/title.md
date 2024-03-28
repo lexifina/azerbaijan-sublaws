@@ -49,4 +49,9 @@ QAYDASI
 3.2. Subyektin kargüzarlıq xidməti telefon müraciət xidməti vasitəsilə daxil olan şifahi müraciətlər barədə, 6 (altı) ayın və ilin yekunları üzrə arayış hazırlayır və subyektin rəhbərinə təqdim edir.
 3.3. Telefon müraciət xidməti vasitəsilə müraciət edən şəxs barədə əldə edilmiş fərdi, ailə və şəxsi həyatına aid sirr olan, habelə peşə və ya kommersiya sirri ilə bağlı məlumatların istifadəsinə və yayılmasına yol verilmir.
 3.4. Telefon müraciət xidməti vasitəsilə edilən müraciətlərin qeydiyyatına dair elektron daşıyıcılar subyektlərin kargüzarlıq xidmətində 2 (iki) il saxlanıldıqdan sonra “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada məhv edilir. Fəaliyyətlərinin xüsusiyyətlərinə uyğun olaraq, subyektlərin həmin materialları daha uzun müddət saxlamaq hüququ vardır.
-Qeyd. Bu Qaydada dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+Qeyd. Bu Qaydada dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 mart 2024-cü il, “Xalq” qəzeti, 31 mart 2024-cü il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 356)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İctimai əhəmiyyətli funksiyaları yerinə yetirən hüquqi şəxslərin Siyahısı”nın “Qeyd” hissəsi ləğv edilmişdir.
