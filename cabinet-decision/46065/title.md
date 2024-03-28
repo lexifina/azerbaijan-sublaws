@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1356-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 20 dekabr tarixli 414 nömrəli Fərmanının 1.1.11-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Vergi ödəyicilərində nağd pul vəsaitinin uçotu və kassa əməliyyatlarının aparılması Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 30 sentyabr 2020-ci il
@@ -12,7 +12,7 @@ Vergi ödəyicilərində nağd pul vəsaitinin uçotu və kassa əməliyyatları
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1356-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 20 dekabr tarixli 414 nömrəli Fərmanının 1.1.11-ci yarımbəndinin icrasını təmin etmək məqsədilə hazırlanmışdır və vergi ödəyicilərində nağd pul vəsaitinin uçotu və kassa əməliyyatlarının aparılması qaydasını tənzimləyir.
-1.2. Bu Qayda Azərbaycan Respublikasının Mərkəzi Bankına, dövlət büdcəsindən maliyyələşdirilən təşkilatlara, kredit təşkilatlarına və qanuna müvafiq olaraq ödəniş xidmətlərini həyata keçirən şəxslərə şamil edilmir.[^1]
+1.2. Bu Qayda Azərbaycan Respublikasının Mərkəzi Bankına, dövlət büdcəsindən maliyyələşdirilən təşkilatlara, kredit təşkilatlarına və qanuna müvafiq olaraq ödəniş xidmətlərini həyata keçirən şəxslərə şamil edilmir.[^2]
 1.3. Bu Qaydada istifadə olunan anlayışlar Azərbaycan Respublikasının qüvvədə olan normativ hüquqi aktları ilə müəyyən edilən mənaları ifadə edir.
 2. Nağd pul vəsaitlərinin bank hesablarından çıxarılması, digər şəxslərdən qəbulu, kassaya mədaxili və təyinatı üzrə istifadəsi
 2.1. Bank hesabından çıxarılan pul vəsaitinin təyinatı nağd pulun alınmasında istifadə edilən çek kitabçasında, habelə bankın məxaric orderində göstərilən təyinatlar (mal və xidmətlərin alınması üçün, əməkhaqqı və ona bərabər tutulan ödənişlər üçün və digər) üzrə müəyyən edilir.
@@ -119,4 +119,5 @@ Köçürmə
 1. 6 mart 2024-cü il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 10 mart 2024-cü il, № 53)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 6 mart 2024-cü il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi ödəyicilərində nağd pul vəsaitinin uçotu və kassa əməliyyatlarının aparılması Qaydası”nın 1.2-ci bəndində “və kredit təşkilatlarına” sözləri “, kredit təşkilatlarına və qanuna müvafiq olaraq ödəniş xidmətlərini həyata keçirən şəxslərə” sözləri ilə əvəz edilmişdir.
+[^1]: 27 mart 2024-cü il tarixli 180 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 6 mart 2024-cü il tarixli 122 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Vergi ödəyicilərində nağd pul vəsaitinin uçotu və kassa əməliyyatlarının aparılması Qaydası”nın 1.2-ci bəndində “və kredit təşkilatlarına” sözləri “, kredit təşkilatlarına və qanuna müvafiq olaraq ödəniş xidmətlərini həyata keçirən şəxslərə” sözləri ilə əvəz edilmişdir.
