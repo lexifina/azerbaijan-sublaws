@@ -79,7 +79,9 @@ QAYDALARI
 3.1. Azərbaycan Respublikası Vergilər Nazirliyinin elektron informasiya sistemi vasitəsilə vergi orqanları ilə Saziş bağlamış vergi ödəyicilərinin uçotu aparılır.
 3.2. Saziş üzrə öhdəliklərin icrası zamanı yaranan və tənzimlənməsi Sazişdə nəzərdə tutulmayan bütün ziddiyyətli məqamlar qarşılıqlı razılıq əsasında Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq həll edilmədikdə, məhkəmə qaydasında həll edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 12 sentyabr 2017-ci il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 sentyabr 2017-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №9 , maddə 1726)
+1. 12 sentyabr 2017-ci il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 sentyabr 2017-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 9 , maddə 1726)
+2. 30 yanvar 2024-cü il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2024-cü il, “Xalq” qəzeti, 4 fevral 2024-cü il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 122)
+3. 27 mart 2024-cü il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 mart 2024-cü il, “Xalq” qəzeti, 31 mart 2024-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 359)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 yanvar 2024-cü il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Vergi partnyorluğu Sazişinin forması”na yeni məzmunda 2.1.1-1-ci yarımbənd əlavə edilmişdir.
