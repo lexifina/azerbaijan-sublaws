@@ -50,7 +50,7 @@ ______________(şəhəri, rayonu) "__" _______ 20__ il Vergi partnyorluğu Sazi�
 6. Yekun müddəa
 6.1. Bu Saziş iki əsl nüsxədən ibarət olmaqla tərtib edilir, 1 nüsxəsi vergi orqanında, digər nüsxəsi isə vergi ödəyicisində saxlanılmaqla, doğruluğu tərəflərin imzaları və möhürləri ilə təsdiq edilir.
 _____________________________________ | ______________________________________
-(vergi orqanının adı, vəzifəli şəxsinin (onun səlahiyyətlərini icra edən şəxsin) vəzifəsi, rütbəsi soyadı, adı, atasının adı) | (vergi ödəyicisinin hüquqi ünvanı və ya qeydiyyat ünvanı, bank rekvizitləri, əlaqə telefonu, vergi ödəyicisinin vəzifəli şəxsinin imzası, soyadı, adı və atasının adı)
+(vergi orqanının adı, vəzifəli şəxsinin (onun səlahiyyətlərini icra edən şəxsin) vəzifəsi, rütbəsi soyadı, adı, atasının adı) | (vergi ödəyicisinin hüquqi ünvanı və ya qeydiyyat ünvanı, ödəniş hesabının rekvizitləri, əlaqə telefonu, vergi ödəyicisinin vəzifəli şəxsinin imzası, soyadı, adı və atasının adı)[^3]
 M.Y. M.Y.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 19 iyul tarixli 190 nömrəli qərarı ilə təsdiq edilmişdir 2 nömrəli əlavə
 Vergi partnyorluğu Sazişinin bağlanması
@@ -84,3 +84,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 yanvar 2024-cü il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Vergi partnyorluğu Sazişinin forması”na yeni məzmunda 2.1.1-1-ci yarımbənd əlavə edilmişdir.
 [^2]: 12 sentyabr 2017-ci il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Vergi partnyorluğu Sazişinin forması”nın 3.2.1-ci yarımbəndinə “səyyar vergi yoxlamaları,” sözlərindən sonra “o cümlədən elektron audit,” sözləri əlavə edilmişdir.
+[^3]: 27 mart 2024-cü il tarixli 182 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Vergi partnyorluğu Sazişinin forması”nın 6-ci hissəsində “bank” sözü “ödəniş hesabının” sözləri ilə əvəz edilmişdir.
