@@ -130,7 +130,7 @@ NİZAMNAMƏSİ
 4.7.1. təsisçi səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və müvafiq sənədlər (o cümlədən İdarənin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.7.2. İdarənin inkişaf istiqamətlərini, strateji məqsədlərini və planlarını müəyyən etmək;
 4.7.3. İdarənin fəaliyyətinə nəzarət etmək;
-4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla İdarənin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən İdarənin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
+4.7.4. İdarənin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən İdarənin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^14]
 4.7.5. İdarənin təsərrüfat cəmiyyətlərinin yaradılması və onlarda iştirak barədə, həmçinin İdarənin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. İdarənin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.7.7. İdarənin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə İdarənin idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
@@ -201,10 +201,10 @@ NİZAMNAMƏSİ
 5.4. İdarə qanunla nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri müəyyən edilmiş qaydada ödədikdən sonra İdarənin, onun nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
 5.5. İdarənin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Prezidentinin qərarı ilə dövlət büdcəsinə köçürülür.
 5.6. İdarə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş xidmətləri göstərdiyinə (hüquqi hərəkətləri həyata keçirdiyinə) görə həmin Qanunla müəyyən edilmiş qaydada və məbləğdə dövlət rüsumu, habelə qanunla müəyyən edildiyi hallarda digər ödənişlər tutur.
-5.7. İdarənin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi İdarənin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür. [^14]
+5.7. İdarənin tutduğu dövlət rüsumunun “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilən hissəsi İdarənin fəaliyyətinin maliyyələşdirilməsi məqsədilə onun hesabına köçürülür. [^15]
 5.8. “Reklam haqqında” Azərbaycan Respublikası Qanununun 26.2-3-cü maddəsinə müvafiq olaraq İdarənin açıq məkanda reklam yayımına görə tutduğu haqqın məbləği dövlət tərəfindən tənzimlənən qiymətlərə (tariflərə) aiddir.
 6. İdarənin fəaliyyətinə nəzarətin forması və əhatə dairəsi
-6.1. İdarənin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, həmçinin bu Nizamnamə ilə müəyyən olunmuş qaydada İdarənin idarəetmə orqanları həyata keçirirlər.[^15]
+6.1. İdarənin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, həmçinin bu Nizamnamə ilə müəyyən olunmuş qaydada İdarənin idarəetmə orqanları həyata keçirirlər.[^16]
 6.2. İdarənin fəaliyyətinə dair illik hesabat Azərbaycan Respublikasının Prezidentinə təqdim edilir.
 7. İdarədə uçot və hesabat
 7.1. İdarə “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanunu ilə publik hüquqi şəxslər üçün müəyyən edilmiş qaydada mühasibat uçotu aparır, maliyyə hesabatlarını tərtib, təqdim və dərc edir.
@@ -292,7 +292,10 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4.11.4. İdarə Heyətinin səlahiyyətlərinə aid məsələlərə İdarə Heyətinin iclaslarında baxmaq barədə təkliflər verirlər;
     4.11.5. İdarə Heyətinin qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
     4.12. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
-[^14]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.2.10-cu yarımbəndi və 5.7-ci bəndi ləğv edilmişdir.
-[^15]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 6.1-ci bəndi yeni redaksiyada verilmişdir.
+[^14]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 4.7.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla İdarənin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən İdarənin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
+[^15]: 29 dekabr 2021-ci il tarixli 1540 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 3.2.10-cu yarımbəndi və 5.7-ci bəndi ləğv edilmişdir.
+[^16]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şuşa Şəhəri Dövlət Qoruğu İdarəsinin Nizamnaməsi”nin 6.1-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     6.1. İdarənin fəaliyyətinə nəzarəti Azərbaycan Respublikasının Prezidenti, Azərbaycan Respublikası Prezidentinin Şuşa rayonunda xüsusi nümayəndəsi, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.

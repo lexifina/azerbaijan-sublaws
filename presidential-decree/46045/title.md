@@ -65,9 +65,9 @@ SİYAHISI
 42. Azərbaycan Elm Fondu
 43. Bakı Şəhər İcra Hakimiyyəti başçısının tabeliyində “Mərkəzi Nəbatat Bağı”
 44. Bakı Şəhər İcra Hakimiyyəti başçısının tabeliyində “Dendrologiya Bağı”
-45. Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti
-46. Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti
-47. Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti.[^13]
+45. Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^13]
+46. Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^14]
+47. Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti.[^15]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 9 may 2021-ci il, № 98, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 443)
 2. 21 iyun 2021-ci il tarixli 1369 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 iyun 2021-ci il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 584)
@@ -78,6 +78,7 @@ SİYAHISI
 7. 23 avqust 2022-ci il tarixli 1822 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 avqust 2022-ci il, “Xalq” qəzeti 24 avqust 2022-ci il № 180, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 882)
 8. 03 mart 2023-cü il tarixli 2058 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 353)
 9. 25 iyun 2023-cü il tarixli 2197 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2023-cü il, “Xalq” qəzeti, 26 iyun 2023-cü il, № 135, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 802)
+10. 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 aprel 2024-cü il, “Xalq” qəzeti, 2 aprel 2024-cü il, № 67)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2022-ci il tarixli 1700 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin Siyahısı”nın 15-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin tabeliyində Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyi” sözləri ilə əvəz edilmişdir.
@@ -92,4 +93,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^10]: 11 yanvar 2022-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 32-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 33-cü hissə əlavə edilmişdir.
 [^11]: 17 mart 2022-ci il tarixli 1636 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 33-cü hissəsinin sonundan nöqtə işarəsi çıxarılmışdır, yeni məzmunda 34-cü və 35-ci hissələr əlavə edilmişdir.
 [^12]: 23 avqust 2022-ci il tarixli 1822 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 35-ci hissənin sonundan nöqtə işarəsi çıxarılmışdır və həmin siyahıya yeni məzmunda 36–39-cu hissələr əlavə edilmişdir.
-[^13]: 25 iyun 2023-cü il tarixli 2197 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 39-cu hissənin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 40 – 47-ci hissələr əlavə edilmişdir.
+[^13]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 45-ci hissədə “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
+[^14]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 46-cı hissədə “Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı” sözləri “Cəbrayıl, Qubadlı və Zəngilan rayonlarında” sözləri ilə əvəz edilmişdir.
+[^15]: 25 iyun 2023-cü il tarixli 2197 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 39-cu hissənin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 40 – 47-ci hissələr əlavə edilmişdir.
+    1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 47-ci hissədə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.

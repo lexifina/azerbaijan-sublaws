@@ -1,10 +1,10 @@
-“Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxsin yaradılması və fəaliyyətinin təmin edilməsi haqqında
+“Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxsin yaradılması və fəaliyyətinin təmin edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
-1. “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs yaradılsın.
-2. “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+1. “Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs yaradılsın.
+2. “Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
 3. Müəyyən edilsin ki:
-3.1. Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti (bundan sonra – Xidmət) Laçın və Kəlbəcər rayonlarına əhalinin qayıdışı ilə əlaqədar çoxmənzilli binaların və fərdi yaşayış evlərinin tikintisinin təşkili, bu qaydada tikilmiş çoxmənzilli binaların idarə edilməsi, habelə müvafiq ərazidə abadlaşdırma, yaşıllaşdırma və mənzil-kommunal təsərrüfatı sahələrində fəaliyyət göstərən publik hüquqi şəxsdir;
+3.1. Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti (bundan sonra – Xidmət) Laçın və Kəlbəcər rayonlarına əhalinin qayıdışı ilə əlaqədar çoxmənzilli binaların və fərdi yaşayış evlərinin tikintisinin təşkili, bu qaydada tikilmiş çoxmənzilli binaların idarə edilməsi, habelə müvafiq ərazidə abadlaşdırma, yaşıllaşdırma və mənzil-kommunal təsərrüfatı sahələrində fəaliyyət göstərən publik hüquqi şəxsdir;
 3.2. Xidmətin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün sədr də daxil olmaqla 5 (beş) üzvdən ibarət Müşahidə Şurası yaradılır;
 3.3. Xidmətin fəaliyyətinə cari rəhbərliyi Xidmətin Müşahidə Şurasının vəzifəyə təyin və vəzifədən azad etdiyi İcraçı direktor həyata keçirir;
 3.4. Xidmətin nizamnamə fondu 500 000 (beş yüz min) manatdır və dövlət büdcəsinin vəsaiti hesabına formalaşır;
@@ -34,10 +34,10 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 26 may 2023-cü il
 № 2151
  | Azərbaycan Respublikası Prezidentinin 2023-cü il 26 may tarixli 2151 nömrəli Fərmanı ilə təsdiq edilmişdir
-Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidmətinin
+Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin [^2]
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti (bundan sonra – Xidmət) Laçın və Kəlbəcər rayonlarına (bundan sonra – müvafiq ərazi) əhalinin qayıdışı ilə əlaqədar çoxmənzilli binaların və fərdi yaşayış evlərinin tikintisinin təşkili, bu qaydada tikilmiş çoxmənzilli binaların idarə edilməsi, habelə müvafiq ərazidə abadlaşdırma, yaşıllaşdırma və mənzil-kommunal təsərrüfatı sahələrində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir.
+1.1. Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti (bundan sonra – Xidmət) Laçın və Kəlbəcər rayonlarına (bundan sonra – müvafiq ərazi) əhalinin qayıdışı ilə əlaqədar çoxmənzilli binaların və fərdi yaşayış evlərinin tikintisinin təşkili, bu qaydada tikilmiş çoxmənzilli binaların idarə edilməsi, habelə müvafiq ərazidə abadlaşdırma, yaşıllaşdırma və mənzil-kommunal təsərrüfatı sahələrində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir.
 1.2. Xidmət öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.3. Xidmət öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Xidmət ümumdövlət və ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. Xidmət bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
@@ -106,7 +106,7 @@ NİZAMNAMƏSİ
 4.7.1. təsisçi səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və müvafiq sənədlər (o cümlədən Xidmətin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.7.2. Xidmətin inkişaf istiqamətlərini, strateji məqsədlərini və planlarını müəyyən etmək;
 4.7.3. Xidmətin fəaliyyətinə nəzarət etmək;
-4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
+4.7.4. Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^3]
 4.7.5. Xidmətin təsərrüfat cəmiyyətlərinin yaradılması və onlarda iştirak barədə, həmçinin Xidmətin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. Xidmətin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.7.7. Xidmətin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə Xidmətin idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
@@ -187,3 +187,12 @@ NİZAMNAMƏSİ
 7.4. Xidmət öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Xidmətin ləğvi və yenidən təşkili
 Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 aprel 2024-cü il, “Xalq” qəzeti, 2 aprel 2024-cü il, № 67)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında, 1-ci, 2-ci hissələrdə və 3.1-ci bənddə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
+[^2]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin adında və 1.1-ci bənddə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
+[^3]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.7.4-cü yarımbənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
