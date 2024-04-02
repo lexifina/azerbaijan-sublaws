@@ -102,11 +102,14 @@ Qanunvericilikdə nəzərdə tutulmuş normadan hündür hasarların inşasına 
 - təhlükə potensiallı və dövlət əhəmiyyətli obyektlərin ərazilərinin sərhədlərində;
 - penitensiar müəssisələrin və məhkəmə binasının ərazilərinin sərhədində;
 - səsdən mühafizə məqsədi ilə yaşayış məntəqələrinin ərazilərindən keçən dövlət əhəmiyyətli avtomobil yollarının təhkim zolağının sərhədində;
-- yaşayış məntəqəsi ərazisində inşa olunan yanğın əleyhinə funksiyalı hasarlara.
+- yaşayış məntəqəsi ərazisində inşa olunan yanğın əleyhinə funksiyalı hasarlara;
+- xarici ölkələrin diplomatik nümayəndəliklərinin obyektlərinin ərazilərinin sərhədində.[^2]
 5. Bu sənədin 4-cü hissəsində qeyd olunan dövlət orqanlarının obyektlərinə həmin dövlət orqanlarının aparatlarının inzibati binalara aid edilmir.
 6. Bu sənədin 4-cü hissəsində qeyd olunmayan obyektlərinin ərazisinin hündürlüyü 2 metr 20 santimetrdən yüksək olan divarla hasarlanması məqsədi ilə layihələndirilməsinə və inşasına həmin obyektlərin bu siyahıya daxil edilməsindən sonra yol verilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 03 oktyabr 2016-cı il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610030004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 oktyabr 2016-cı il)
+18 mart 2024-cü il tarixli 3-35/3-2-1/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202403185321, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 01 aprel 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 03 oktyabr 2016-cı il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201610030004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 oktyabr 2016-cı il) ilə “Qanunvericilikdə nəzərdə tutulmuş normadan hündür hasarların inşasına yol verilən hallar”nın 4-cü bəndinin 3-cü abzasında “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin” sözləri “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin və Azərbaycan Respublikasının Xarici Kəşfiyyat Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^2]: 18 mart 2024-cü il tarixli 3-35/3-2-1/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202403185321, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 01 aprel 2024-cü il) ilə “Qanunvericilikdə nəzərdə tutulmuş normadan hündür hasarların inşasına yol verilən hallar”ın 4-cü hissəsinin onuncu abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda on birinci abzas əlavə edilmişdir.
