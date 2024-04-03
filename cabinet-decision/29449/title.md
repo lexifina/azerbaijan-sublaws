@@ -43,4 +43,9 @@ QAYDALARI
 4.2. Hündürlüyü 10 mərtəbədən çox olan yaşayış binalarının qaz kəməri boruları qüvvədə olan qaz təchizatı üzrə layihələndirmə normalarına uyğun olaraq, binanın fasadı ilə çəkilməlidir.
 4.3. Damda yerləşən qazanxanaların yaşayış sahələrinin bilavasitə örtüklərinin üstündə (yaşayış sahəsinin örtüyü qazanxananın döşəməsi üçün əsas ola bilməz) və ya yaşayış sahələri ilə yanaşı (hündürlüyü fərqli olan binalarda) yerləşdirilməsinə yol verilmir.
 4.4. Binanın damından yağış sularının kənarlaşdırılması şəhərsalma və tikintiyə dair normativ sənədlərin tələblərinə uyğun olaraq həll olunmalıdır.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1.2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-cü il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 440)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti obyektlərinin mühəndis-kommunikasiya təminatı Qaydaları”nın “Qeyd” hissəsi ləğv edilmişdir.

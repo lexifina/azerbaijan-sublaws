@@ -55,8 +55,10 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 noyabr 2020-ci il tarixli 437 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 noyabr 2020-ci il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1381)
 2. 26 fevral 2022-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 186)
+3. 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-cü il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 440)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
+    2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-1-ci hissə ləğv edilmişdir.
 [^2]: 26 fevral 2022-ci il tarixli 62 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşayış sahəsinin xüsusi təyinatlı mənzil fonduna aid edilməsi Qaydası”nın 1.8-ci bəndində, 3.1-ci və 3.2-ci bəndlərinin birinci cümlələrində, 3.3-cü, 3.4-cü və 3.8-ci bəndlərində ismin müvafiq hallarında “Əmlak Məsələləri Dövlət Komitəsi” sözləri ismin müvafiq hallarında “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
 [^3]: 3 noyabr 2020-ci il tarixli 437 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşayış sahəsinin xüsusi təyinatlı mənzil fonduna aid edilməsi Qaydası”nın 2.1.4-cü yarımbəndinin birinci cümləsində “dövlət sosial (qocalar, əlillər üçün müəssisələrin, müalicə, tərbiyə və s.)” sözləri “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 17-ci maddəsində nəzərdə tutulmuş dövlət sosial” sözləri ilə əvəz edilmişdir.

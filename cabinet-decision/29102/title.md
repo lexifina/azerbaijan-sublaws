@@ -71,7 +71,7 @@ burada : 30900002- Sumqayıt inzibati-ərazi bölgüsü təsnifatına əsasən i
 4-1.2. Bu Qaydaların 4-1.1-ci bəndində qeyd olunan sənəd və məlumatlar 3 (üç) iş günü müddətində elektron bazaya daxil edilir və Komitənin internet səhifəsində yerləşdirilir.
 4-1.3. Reyestrdə uçota alınan tikinti obyektinə kod verilmir.
 5. Yekun müddəa
-5.1. Bu Qaydalara Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla dəyişiklik edilə bilər.
+5.1. Bu Qaydalara Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla dəyişiklik edilə bilər.[^17]
  | “Tikintilərin Dövlət reyestrinə daxil edilən məlumatların tərkibi, həmin məlumatların təqdim edilməsi və reyestrin aparılması Qaydaları”na Əlavə
 Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Tikintilərin Dövlət Reyestri Tikinti obyektlərinə verilən koda dair Şəhadətnamə
  | Seriya AZE №_________
@@ -83,6 +83,7 @@ Verilir_________________________________________________________________________
 4. 29 iyun 2020-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 iyul 2020-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 6, maddə 813)
 5. 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 may 2022-ci il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 552)
 6. 15 noyabr 2023-cü il tarixli 416 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 noyabr 2023-cü il, “Xalq” qəzeti, 17 noyabr 2023-cü il, № 250, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1579)
+7. 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-ci il, № 71)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 noyabr 2023-cü il tarixli 416 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintilərin Dövlət reyestrinə daxil edilən məlumatların tərkibi, həmin məlumatların təqdim edilməsi və reyestrin aparılması Qaydaları”nın 1.2-ci bəndi ləğv edilmişdir.
@@ -107,3 +108,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintilərin Dövlət reyestrinə daxil edilən məlumatların tərkibi, həmin məlumatların təqdim edilməsi və reyestrin aparılması Qaydaları”nın 4.7-ci bəndində “verilməsinə dair qərar qəbul edildiyi” sözləri “verildiyi” sözü ilə əvəz edilmişdir.
 [^15]: 29 iyun 2020-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintilərin Dövlət reyestrinə daxil edilən məlumatların tərkibi, həmin məlumatların təqdim edilməsi və reyestrin aparılması Qaydaları”nın 4.8-ci bəndin birinci cümləsinə “yerli icra hakimiyyəti orqanları” sözlərindən sonra “və Azərbaycan Respublikasının Mənzil İnşaatı Dövlət Agentliyi (sərəncamına verilmiş torpaq sahəsində bu qurumun sərəncamında olduğu müddətdə mövcud tikinti obyektlərinə münasibətdə)” sözləri əlavə edilmişdir.
 [^16]: 15 noyabr 2023-cü il tarixli 416 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintilərin Dövlət reyestrinə daxil edilən məlumatların tərkibi, həmin məlumatların təqdim edilməsi və reyestrin aparılması Qaydaları”na yeni məzmunda 4-1-ci hissə əlavə edilmişdir.
+[^17]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintilərin Dövlət reyestrinə daxil edilən məlumatların tərkibi, həmin məlumatların təqdim edilməsi və reyestrin aparılması Qaydaları”nın 5-ci hissəsi ləğv edilmişdir.

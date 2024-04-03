@@ -49,4 +49,9 @@ Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin ti
 3.14. yerüstü peyk idarəetmə mərkəzlərində mühafizə zonalarının saxlanılması və idarəetmə siqnallarının peykə ötürülməsinə və peykdən qəbul edilməsinə maneə törədə bilən vasitələrin qarşısının alınması;
 3.15. dövlət və beynəlxalq əhəmiyyətli neft, qaz boru kəmərlərində, 110 kilovat və ondan artıq gərginlikli elektrikötürücü xətlərdə, tutumu 10 min kubmetr və daha artıq olan neft, neft və kimya məhsullarının saxlandığı qurğularda qəzaların qarşısının alınması vasitələrinin nəzərdə tutulması və mühafizə zonalarının təminatı;
 3.16. məhsuldarlığı 10 min kubmetr/gün və daha artıq olan su və həcmi 20 min kubmetr və daha artıq olan çirkab sutəmizləmə qurğularında, əhalisinin sayı 5000 nəfərdən artıq olan yaşayış məntəqələrinin suqəbuledici qurğularında baş verə biləcək qəzaların qarşısının alınması vasitələrinin nəzərdə tutulması və mühafizə zonalarının təminatı.
-Qeyd. Bu normativ-hüquqi aktda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.
+Qeyd. Bu normativ-hüquqi aktda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər. [^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-cü il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 440)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər”in “Qeyd” hissəsi ləğv edilmişdir.
