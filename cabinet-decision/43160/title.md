@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasında innovativ inkişaf sahəsində koordinasiyanın təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 10 yanvar tarixli 881 nömrəli Sərəncamının 3.3-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Ölkədə mövcud olan qabaqcıl texnoloji avadanlıqla təchiz edilmiş elmi tədqiqat mərkəzlərinin və laboratoriyaların (tədqiqat infrastrukturunun) reyestrinin tərtib olunması və aparılması Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 1 avqust 2019-cu il
 № 340
@@ -54,3 +54,8 @@ QAYDASI
 4.3. Reyestrə daxil edilmiş tədqiqat infrastrukturu bu Qaydanın 3-cü bəndində göstərilən məlumatlarda dəyişikliklər baş verdiyi halda, 5 (beş) iş günü müddətində həmin dəyişikliklər barədə məlumatları “Ərizəçinin elektron şəxsi kabineti”ndən istifadə etməklə elektron portal vasitəsilə AMEA-ya təqdim edir. AMEA dəyişikliklər barədə məlumatlar təqdim edildiyi tarixdən 3 (üç) iş günü müddətində Reyestrdə müvafiq dəyişikliklər aparılmasını təmin edir.
 5. Reyestrdən istifadə
 5.1. Reyestrdən dövlət və bələdiyyə orqanları və qurumları, idarə, müəssisə və təşkilatlar, qeyri-hökumət təşkilatları, elmi müəssisə və təşkilatlar, alim və tədqiqatçılar və digər hüquqi və fiziki şəxslər istifadə edə bilərlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 4 aprel 2024-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 439)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.

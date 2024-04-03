@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında” Azərbaycan Respublikası Qanununun 17-ci maddəsinə əsasən və “Azərbaycan Respublikasının Bəsitçay Dövlət Təbiət Qoruğunun fəaliyyətinin təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 20 oktyabr tarixli 2971 nömrəli Sərəncamının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Azərbaycan Respublikasının Bəsitçay Dövlət Təbiət Qoruğunun Əsasnaməsi” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Bəsitçay Dövlət Təbiət Qoruğunun sanitariya-mühafizə zonası əlavə olunmuş xəritədə göstərilən 317,26 hektarlıq sahədə təsdiq edilsin.
-3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 29 noyabr 2022-ci il
@@ -97,3 +97,8 @@ Qoruğun vəziyyətinə, mühafizəsi, qorunması və bərpası üzrə tədbirl�
 7.9. Qoruğun hüquqi və fiziki şəxslərin idarəçiliyinə, istifadəsinə və icarəsinə verilməsi qadağandır.
 7.10. Qoruq rejiminin pozulmasında təqsirkar olan şəxslər Azərbaycan Respublikasının qanunlarında nəzərdə tutulmuş qaydada mülki, maddi, inzibati və cinayət məsuliyyəti daşıyırlar.
 7.11. Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında normativ hüquqi aktların tələblərinin pozulması nəticəsində Qoruğa vurulmuş zərər Azərbaycan Respublikasının Mülki Məcəlləsində və təbiətin mühafizəsi ilə bağlı digər normativ hüquqi aktlarda nəzərdə tutulmuş qaydada ödənilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1.2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 4 aprel 2024-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 439)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
