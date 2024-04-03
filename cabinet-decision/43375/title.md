@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1175-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 13 iyul tarixli 193 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 2 oktyabr 2019-cu il
 № 425
@@ -39,7 +39,7 @@ QAYDASI
 4. torpaqların, bitki və heyvanlar aləminin, biomüxtəlifliyin mühafizəsi və bərpası, xüsusi mühafizə olunan təbiət əraziləri və obyektlərinin statusunun qorunması;
 5. əhalinin və ətraf mühitin antropogen mənşəli fiziki, kimyəvi və bioloji faktorların zərərli təsirlərindən mühafizəsini təmin edən tədbirlərin hazırlanması;
 6. nəzərdə tutulan fəaliyyətin ətraf mühitə təsirinin intensivliyi, müddəti, hədləri və dövriliyi;
-7. əlverişli materiallardan (xammaldan) istifadə, yüksək effektiv və enerjiyə qənaət edən, texnoloji itkiləri və enerji sərfini azaldan, həmçinin az tullantılı və tullantısız, ekoloji standartlara cavab verən səmərəli texnologiyaların tətbiqi;[^1]
+7. əlverişli materiallardan (xammaldan) istifadə, yüksək effektiv və enerjiyə qənaət edən, texnoloji itkiləri və enerji sərfini azaldan, həmçinin az tullantılı və tullantısız, ekoloji standartlara cavab verən səmərəli texnologiyaların tətbiqi;[^2]
 2.7.4. ƏMTQ və SEQ sənədlərinə dair dövlət ekoloji ekspertizası rəyinin yerinə yetirilməsini tələb etmək;
 2.7.5. ətraf mühitə təsirin qiymətləndirilməsi sahəsində normativ hüquqi aktların tələblərinin pozulması nəticəsində təbiətə vurulmuş zərərin həcmini müəyyən etmək (müəyyən edilməsində iştirak etmək) və bunun əsasında təqsirkar şəxslərə bu zərərin könüllü ödənilməsi barədə tələblər irəli sürmək və ya iddiaları məhkəməyə təqdim etmək.
 3. ƏMTQ və SEQ sahəsində dövlət nəzarətinin nəticələrinin rəsmiləşdirilməsi
@@ -53,7 +53,7 @@ QAYDASI
 4.1. ƏMTQ və SEQ sahəsində ictimai nəzarəti həyata keçirmək istəyən şəxslər nəzarətin aparılmasından 7 (yeddi) iş günü əvvəl yazılı şəkildə Nazirliyə müraciət edərək, ictimai dinləmələrin və ya ictimai müzakirələrin keçirilməsi barədə dəqiq yer və vaxt göstərilməklə məlumat verməlidirlər.
 4.2. ƏMTQ və SEQ sahəsində ictimai nəzarəti həyata keçirən fiziki şəxslərin və vətəndaş cəmiyyəti institutlarının vəzifələri aşağıdakılara riayət etməkdir:
 4.2.1. ƏMTQ və SEQ üzrə ictimai nəzarətin aparılması, bu sahədə ictimai dinləmələrin və müzakirələrin keçirilməsində iştirak zamanı “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” və “İctimai iştirakçılıq haqqında” Azərbaycan Respublikasının qanunlarının, bu Qaydanın və digər normativ hüquqi aktların tələblərini yerinə yetirmək;
-4.2.2. ictimai nəzarətin nəticələri barədə Nazirliyi, yerli icra hakimiyyəti orqanını, bələdiyyəni, sifarişçini, planlaşdırıcı orqanı və media ilə ictimaiyyəti məlumatlandırmaq. [^2]
+4.2.2. ictimai nəzarətin nəticələri barədə Nazirliyi, yerli icra hakimiyyəti orqanını, bələdiyyəni, sifarişçini, planlaşdırıcı orqanı və media ilə ictimaiyyəti məlumatlandırmaq. [^3]
 4.3. ƏMTQ və SEQ sahəsində ictimai nəzarəti həyata keçirən fiziki şəxslər və vətəndaş cəmiyyəti institutları aşağıdakı hüquqlara malikdirlər:
 4.3.1. nəzərdə tutulan fəaliyyətin həyata keçirilməsi ilə bağlı Nazirlikdən və bələdiyyələrdən məlumat əldə etmək;
 4.3.2. ƏMTQ və SEQ-lə bağlı ictimai dinləmələrin keçirilməsini sifarişçidən və planlaşdırıcı orqandan tələb etmək;
@@ -61,8 +61,10 @@ QAYDASI
 4.3.4. nəzərdə tutulan fəaliyyət “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikası Qanununun tələbləri pozulmaqla həyata keçirildikdə, inzibati qaydada və (və ya) məhkəməyə şikayət vermək.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 966)
-2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31)
+2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+3. 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 441)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə edilmiş “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 2.7.3-cü yarımbəndinin 7-ci abzasında “enerjiyə qənaət” sözləri “yüksək effektiv və enerjiyə qənaət edən” sözləri ilə əvəz edilmişdir.
-[^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 4.2.2-ci yarımbəndində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.
+[^1]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə edilmiş “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 2.7.3-cü yarımbəndinin 7-ci abzasında “enerjiyə qənaət” sözləri “yüksək effektiv və enerjiyə qənaət edən” sözləri ilə əvəz edilmişdir.
+[^3]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitə təsirin qiymətləndirilməsi və strateji ekoloji qiymətləndirmə sahəsində nəzarətin həyata keçirilməsi Qaydası”nın 4.2.2-ci yarımbəndində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.

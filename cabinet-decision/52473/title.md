@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Ətraf mühitə təsirin qiymətləndirilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1175-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 13 iyul tarixli 193 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Ətraf mühitə təsirin, o cümlədən transsərhəd təsirin qiymətləndirilməsinin aparılması Qaydası və müddəti” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 21 sentyabr 2022-ci il
@@ -67,7 +67,7 @@ Bakı şəhəri, 21 sentyabr 2022-ci il
 4.7. ƏMTQ sənədi dövlət ekoloji ekspertizası rəyinin alınması məqsədilə sifarişçi tərəfindən Agentliyə təqdim edilir.
 4.8. ƏMTQ sənədində alternativ variantlar ekoloji baxımdan əsaslandırılır və Agentliklə ilkin məsləhətləşmə aparılır (SEQ proseduru aparmaqla planlaşdırma mərhələsində seçimlər müəyyən edilməmişdirsə).
 4.9. ƏMTQ sənədinə Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 21 may tarixli 184 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət və ictimai ekoloji ekspertizanın həyata keçirilməsi Qaydası”na uyğun olaraq Agentlik tərəfindən baxılır, ictimai dinləmələrin nəticələri, transsərhəd təsir olduqda, transsərhəd prosedurun nəticələri nəzərə alınmaqla dövlət ekoloji ekspertizasının rəyi verilir və Agentliyin rəsmi internet səhifəsində yerləşdirilir.
-4.10. Nəzərdə tutulan fəaliyyətlə bağlı tikintiyə icazə alınması üçün dövlət ekoloji ekspertizası rəyi Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 75.3-1-ci maddəsinə uyğun olaraq tikintiyə icazə verən orqan (qurum) tərəfindən əldə edilir.[^1]
+4.10. Nəzərdə tutulan fəaliyyətlə bağlı tikintiyə icazə alınması üçün dövlət ekoloji ekspertizası rəyi Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 75.3-1-ci maddəsinə uyğun olaraq tikintiyə icazə verən orqan (qurum) tərəfindən əldə edilir.[^2]
 5. ƏMTQ üzrə ictimai dinləmələr
 5.1. Sifarişçi ƏMTQ-ni həyata keçirərkən nəzərdə tutulan fəaliyyətin həyata keçirildiyi ərazidə yaşayan fiziki və həmin ərazidə fəaliyyət göstərən hüquqi şəxslərlə, həmçinin təsirə məruz qalan və ya təsirə məruz qalma ehtimalı olan ərazidə yerləşən daşınmaz əmlak mülkiyyətçiləri, istifadəçiləri və icarəçiləri, vətəndaş cəmiyyəti institutları və digər maraqlı tərəflərlə (bundan sonra – ictimaiyyət) “İctimai iştirakçılıq haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq ictimai dinləmələr keçirir, rəy və təkliflərin bildirilməsinə şərait yaradır.
 5.2. ƏMTQ “Dövlət sirri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq dövlət sirri təşkil edən məlumatlarla və ya qanunla qorunan digər məlumatlarla bağlı olduqda ictimai dinləmələrin keçirilməsinə yol verilmir və bu barədə fiziki və hüquqi şəxslərə, vətəndaş cəmiyyəti institutlarına və digər maraqlı tərəflərə media vasitəsilə məlumat verilir.
@@ -123,8 +123,10 @@ Bakı şəhəri, 21 sentyabr 2022-ci il
 Ətraf mühitə təsirin, o cümlədən transsərhəd təsirin qiymətləndirilməsi ilə bağlı mübahisələr Azərbaycan Respublikasının qanunları və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun həll edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 sentyabr 2023-cü il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2023-cü il, “Xalq” qəzeti, 7 sentyabr 2023-cü il, № 192, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1329)
+2. 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 441)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 5 sentyabr 2023-cü il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitə təsirin, o cümlədən transsərhəd təsirin qiymətləndirilməsinin aparılması Qaydası və müddəti”nin 4.10-cu bəndi yeni redaksiyada verilmişdir.
+[^1]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 5 sentyabr 2023-cü il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitə təsirin, o cümlədən transsərhəd təsirin qiymətləndirilməsinin aparılması Qaydası və müddəti”nin 4.10-cu bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.10. Sifarişçi nəzərdə tutulan fəaliyyətlə bağlı tikintiyə icazə alınması üçün dövlət ekoloji ekspertizası rəyini tikintiyə və istismara icazə verən aidiyyəti üzrə Azərbaycan Respublikasının Nazirlər Kabinetinə, Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsinə və ya müvafiq yerli icra hakimiyyəti orqanına təqdim edir.

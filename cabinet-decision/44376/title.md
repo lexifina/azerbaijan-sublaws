@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Ətraf mühitin mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 12 iyun tarixli 1176-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 iyul tarixli 163 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dövlət ekoloji ekspertizasını həyata keçirən Ekspert Komissiyası haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
-2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV,
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 5 fevral 2020-ci il
@@ -33,13 +33,13 @@ Dövlət ekoloji ekspertizasını həyata keçirən Ekspert Komissiyası haqqın
 3.3.4. zərurətlə əlaqədar olaraq Ekspert Komissiyası üzvlərinin ekoloji ekspertiza obyektlərinə yerində baxış keçirmələrini təşkil edir;
 3.3.5. Ekspert Komissiyasının fəaliyyətinin təşkili ilə bağlı icrası məcburi olan qərarlar qəbul edir;
 3.3.6. Ekspert Komissiyasının fəaliyyətinin təşkili ilə bağlı digər məsələləri həll edir.
-3.4. Ekspert Komissiyasının tərkibinə Nazirliyin nümayəndələri ilə yanaşı, aidiyyəti dövlət orqanlarının (qurumlarının) nümayəndələri də daxil edilirlər. Ekspert Komissiyasının işinə elmi müəssisələrin, qeyri-hökumət təşkilatlarının, media subyektlərinin, vətəndaşların təşəbbüs qruplarının və bələdiyyələrin məhəllə komitələrinin nümayəndələri və müvafiq sahə üzrə müqavilə əsasında ekspertlər cəlb oluna bilər. [^1]
+3.4. Ekspert Komissiyasının tərkibinə Nazirliyin nümayəndələri ilə yanaşı, aidiyyəti dövlət orqanlarının (qurumlarının) nümayəndələri də daxil edilirlər. Ekspert Komissiyasının işinə elmi müəssisələrin, qeyri-hökumət təşkilatlarının, media subyektlərinin, vətəndaşların təşəbbüs qruplarının və bələdiyyələrin məhəllə komitələrinin nümayəndələri və müvafiq sahə üzrə müqavilə əsasında ekspertlər cəlb oluna bilər. [^2]
 3.5. Ekspert Komissiyasının fəaliyyətinə ekspertlərin cəlb edilməsi ekoloji ekspertiza obyektinə dair layihənin xüsusiyyətindən asılı olaraq, Nazirliyin rəsmi internet səhifəsində elan edilən müsabiqə yolu ilə həyata keçirilir. Müsabiqədə iştirak etmək üçün aşağıdakı sənədlər 5 (beş) iş günü müddətində Nazirliyə təqdim edilməlidir:
 3.5.1. şəxsiyyət vəsiqəsinin surəti;
 3.5.2. tərcümeyi-hal;
 3.5.3. ekologiya, təbii ehtiyatlar, ətraf mühitin mühafizəsi və iqtisadiyyat sahələri üzrə ali təhsili haqqında sənədin surəti;
 3.5.4. layihələndirilən fəaliyyət sahəsində ən azı 3 (üç) il iş təcrübəsini təsdiq edən sənədin surəti.
-3.5.5. cəlb olunduqları təqdirdə, dövlət sosial sığorta şəhadətnaməsinin surətini.[^2]
+3.5.5. cəlb olunduqları təqdirdə, dövlət sosial sığorta şəhadətnaməsinin surətini.[^3]
 3.6. Bu Əsasnamənin 3.5-ci bəndində nəzərdə tutulan müsabiqənin keçirilməsi şərtləri və qaydası Nazirlik tərəfindən müəyyən edilir və Nazirliyin rəsmi internet səhifəsində yerləşdirilir.
 3.7. Ekspert Komissiyasının işinə cəlb edilən ekspertlərin fəaliyyəti bu Əsasnamənin 3.4-cü bəndində göstərilən müqavilə ilə tənzimlənir. Bu müqavilə tərəflərin birinin təşəbbüsü ilə bağlandığı vaxtdan başlayaraq, 5 (beş) gündən gec olmamaq şərtilə pozula bilər.
 3.8. Ekspert Komissiyasının tərkibinə daxil olan və onun işinə cəlb edilən şəxslər müvafiq olaraq komissiyanın tərkibinə daxil olunduğu və ya müqaviləni imzaladığı gündən ən geci 20 (iyirmi) gün müddətində müvafiq layihəyə dair rəyini hazırlayıb Ekspert Komissiyasına təqdim etməlidirlər.
@@ -89,8 +89,10 @@ Dövlət ekoloji ekspertizasını həyata keçirən Ekspert Komissiyası haqqın
 6.4. Maraqlı ölkədən (ölkələrdən) və müvafiq beynəlxalq təşkilatdan bu Əsasnamənin 6.3-cü bəndinə əsasən nəzərdə tutulan məlumat daxil olan kimi Azərbaycan Respublikasının Xarici İşlər Nazirliyi dərhal Nazirliyə bu barədə rəsmi məlumat göndərir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 dekabr 2021-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1296)
-2. 10 oktyabr 2023-cü il tarixli 363 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 oktyabr 2023-cü il, “Xalq” qəzeti, 12 oktyabr 2023-cü il, № 222)
+2. 10 oktyabr 2023-cü il tarixli 363 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 oktyabr 2023-cü il, “Xalq” qəzeti, 12 oktyabr 2023-cü il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1443)
+3. 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 441)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 10 oktyabr 2023-cü il tarixli 363 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ekoloji ekspertizasını həyata keçirən Ekspert Komissiyası haqqında Əsasnamə”nin 3.4-cü bəndinin ikinci cümləsində “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin” sözləri ilə əvəz edilmişdir.
-[^2]: 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ekoloji ekspertizasını həyata keçirən Ekspert Komissiyası haqqında Əsasnamə”nin 3.5.4-cü yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir. və 3.5.5-ci yarımbəndi ləğv edilmişdir.
+[^1]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 10 oktyabr 2023-cü il tarixli 363 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ekoloji ekspertizasını həyata keçirən Ekspert Komissiyası haqqında Əsasnamə”nin 3.4-cü bəndinin ikinci cümləsində “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin” sözləri ilə əvəz edilmişdir.
+[^3]: 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ekoloji ekspertizasını həyata keçirən Ekspert Komissiyası haqqında Əsasnamə”nin 3.5.4-cü yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir. və 3.5.5-ci yarımbəndi ləğv edilmişdir.

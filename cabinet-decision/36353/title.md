@@ -123,10 +123,16 @@ NİZAMNAMƏSİ
 10. Müfəttişliyin yenidən təşkili və ləğv edilməsi
 10.1. Müfəttişlik Azərbaycan Respublikasının Prezidenti tərəfindən yenidən təşkil olunur və ya ləğv edilir.
 10.2. Müfəttişlik ləğv edildikdə, onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
-Qeyd. Bu Nizamnamədə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+Qeyd. Bu Nizamnamədə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 2 avqust tarixli 313 nömrəli qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin
 Strukturu
 1. Rəhbərlik – Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi”nin İdarə Heyəti.
 2. Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi”nin Aparatı (departamentlər, idarələr).
-Qeyd. Bu Strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+Qeyd. Bu Strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^2]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 441)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Nizamnaməsi”nin “Qeyd” hissəsi ləğv edilmişdir.
+[^2]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administra-siyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Strukturu”nun “Qeyd” hissəsi ləğv edilmişdir.
