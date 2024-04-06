@@ -137,7 +137,7 @@ NİZAMNAMƏSİ
 5.1. Agentliyin nizamnamə fondu 872851,94 (səkkiz yüz yetmiş iki min səkkiz yüz əlli bir manat, doxsan dörd qəpik) manatdır.
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
-5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
+5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin sərəncamında qalan vəsaitdən Nazirliyin əməkdaş-larının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^2]
 5.5. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Nazirliyin qərarı ilə dövlət büdcəsinə köçürülür.
 5.6. Agentliyin məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənməyən qiymətlərə (tariflərə) aiddir.
 6. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
@@ -151,7 +151,9 @@ NİZAMNAMƏSİ
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 7 mart 2024-cü il, № 52)
+1. 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 7 mart 2024-cü il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 294)
+2. 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 aprel 2024-cü il, “Xalq” qəzeti, 7 aprel 2024-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 455)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geodeziya və Kartoqrafiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin 5.4-cü bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
