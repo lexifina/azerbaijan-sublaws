@@ -23,7 +23,7 @@ GÖSTƏRİŞ
 1. Ümumi müddəalar
 “Energetika haqqında” 1-energetika №-li illik rəsmi statistika hesabatı (bundan sonra – hesabat forması) mülkiyyət növündən və təşkilati-hüquqi formasından asılı olmayaraq elektrik və istilik enerjisi istehsal edən (su elektrik stansiyaları istisna olmaqla) hüquqi şəxslər (onların nümayəndəlik və filialları) tərəfindən elektron formada mart ayının 18-dək Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim olunur.
 2. Hesabat formasında istifadə edilən əsas anlayışlar
-2.1. Elektrik stansiyası - inşaat hissəsindən, müxtəlif növ enerjiləri elektrik və ya elektrik və istilik enerjisinə çevirən avadanlıqlardan, köməkçi avadanlıqlardan və elektrik paylayıcı qurğulardan ibarət, elektrik və ya elektrik və istilik enerjisini istehsal etmək üçün nəzərdə tutulmuş elektrik qurğusu.
+2.1. Elektrik stansiyası – bütün növ enerji resurslarından, o cümlədən bərpa olunan enerji mənbələrindən elektrik enerjisinin istehsalı üçün lazım olan qarşılıqlı əlaqəli avadanlıq və onlara aid tikililərin kompleksi.[^3]
 2.2. Qazanxana - istilik enerjisi alınması üçün nəzərdə tutulan, xüsusi ayrılmış istehsalat binalarında yerləşən, tikilmiş, üstü bağlanmış və ya üzərində tikilmiş qazan, suqızdırıcılar (həmçini, istilik enerjisinin qeyri-ənənəvi yolla alındığı qurğular) və köməkçi-qazan avadanlıqları - texnoloji əlaqəli istilik enerji qurğuları kompleksi.
 2.3. İstilik nasosu - isitmə məqsədləri üçün istiliyi aşağı səviyyəli temperaturdan (havadan, qruntdan, sudan) daha yüksək temperatur səviyyəsinə daşımasını yerinə yetirən qurğu.
 2.4. Enerji təchizatı müəssisəsi - icazə əsasında əhalinin və digər istehlakçıların enerji ilə təchizatına təminat verən hüquqi şəxs.
@@ -53,10 +53,11 @@ sətir 20 = sətir 21 + sətir 22
 sətir 24 = sətir 25+sətir 26+sətir 27+ sətir 28 + sətir 29 + sətir 30
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 dekabr 2022-ci il tarixli 45/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212224512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2023-cü il)
+2. 28 mart 2024-cü il tarixli 9/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202403280912, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 dekabr 2022-ci il tarixli 45/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212224512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2023-cü il) ilə qərarın adında, 1.1-ci və 1.2-ci bəndlərində “24-energetika” sözləri “1-energetika” sözləri ilə əvəz edilmişdir.
-[^2]: 22 dekabr 2022-ci il tarixli 45/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212224512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2023-cü il) ilə qərarın adında, 1.1-ci və 1.2-ci bəndlərində “24-energetika” sözləri “1-energetika” sözləri ilə əvəz edilmişdir.
+[^2]: 22 dekabr 2022-ci il tarixli 45/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202212224512, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 yanvar 2023-cü il) ilə “Energetika haqqında” 24-energetika №-li illik rəsmi statistika hesabatı forması və “Energetika haqqında” 24-energetika №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
      | “Təsdiq edilmişdir” Azərbaycan Respublikası Dövlət Statistika Komitəsi Qərar № 25/14 “8” aprel 2013-cü il Sədr ________________ Arif Vəliyev 24 - energetika №-li forma illik
     R Ə S M İ S T A T İ S T İ K A H E S A B A T I
@@ -101,3 +102,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Maksimum yüklənmə - hesabat ilində istilik elektrik stansiyasının cıhazlar üzrə sutkalıq cədvəllərdə qeydiyyatı aparılan aktiv yüklənmənin ən yüksək göstəricisidir.
     VI bölmə. İstehlakçılara istilik enerjisinin ötürülməsi
     VI bölmədə hesabat dövründə müəssisə tərəfindən istehsal olunmuş və müəssisəyə daxil olmuş istilik enerjisinin istehlakçılara ötürülməsi göstərilməlidir.
+[^3]: 28 mart 2024-cü il tarixli 9/12 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202403280912, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 aprel 2024-cü il) ilə “Energetika haqqında” 1-energetika №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2. Hesabat formasında istifadə edilən əsas anlayışlar” bölməsinin 2.1-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.1. Elektrik stansiyası - inşaat hissəsindən, müxtəlif növ enerjiləri elektrik və ya elektrik və istilik enerjisinə çevirən avadanlıqlardan, köməkçi avadanlıqlardan və elektrik paylayıcı qurğulardan ibarət, elektrik və ya elektrik və istilik enerjisini istehsal etmək üçün nəzərdə tutulmuş elektrik qurğusu.
+    .
