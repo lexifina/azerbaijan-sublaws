@@ -1,0 +1,8 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 26 fevral tarixli 54 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxsin Nizamnaməsi”ndə dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Respublikasının 2023-cü il dövlət büdcəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023 -cü il 16 iyun tarixli 917-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının 2023-cü il dövlət büdcəsi haqqında” Azərbaycan Respublikasının 2022-ci il 9 dekabr tarixli 672-VIQ nömrəli Qanununun tətbiqi ilə bağlı bir sıra məsələlər barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 30 dekabr tarixli 1947 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 19 iyun tarixli 2195 nömrəli Fərmanına əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 26 fevral tarixli 54 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022, № 2, maddə 178 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxsin Nizamnaməsi”nin 5.1-ci bəndində “295605880 (iki yüz doxsan beş milyon altı yüz beş min səkkiz yüz səksən)” sözləri “398605880 (üç yüz doxsan səkkiz milyon altı yüz beş min səkkiz yüz səksən)” sözləri ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 6 aprel 2024-cü il
+№ 204

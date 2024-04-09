@@ -132,7 +132,7 @@ NİZAMNAMƏSİ
 4.13.5. İdarə Heyətinin qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olur.
 4.14. İdarə Heyətinin üzvləri onun iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, İdarə Heyəti üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsi ilə müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Agentliyin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
-5.1. Agentliyin nizamnamə fondunun məbləği 295605880 (iki yüz doxsan beş milyon altı yüz beş min səkkiz yüz səksən) manatdır. [^1]
+5.1. Agentliyin nizamnamə fondunun məbləği 398605880 (üç yüz doxsan səkkiz milyon altı yüz beş min səkkiz yüz səksən) manatdır. [^1]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, peyk xidmətlərindən əldə olunan vəsait, fəaliyyətindən əldə olunmuş digər gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə və fəaliyyət istiqamətlərinə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
@@ -154,6 +154,8 @@ STRUKTURU
 “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxsin Aparatı.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 aprel 2023-cü il tarixli 101 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 10 aprel 2023-cü il, “Xalq” qəzeti, 13 aprel 2023-cü il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 572)
+2. 6 aprel 2024-cü il tarixli 204 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 aprel 2024-cü il, “Xalq” qəzeti, 17 aprel 2024-cü il, № 76)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 aprel 2023-cü il tarixli 101 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxsin Nizamnaməsi”nin 5.1-ci bəndində “272605880 (iki yüz yetmiş iki milyon altı yüz beş min səkkiz yüz səksən)” sözləri “295605880 (iki yüz doxsan beş milyon altı yüz beş min səkkiz yüz səksən)” sözləri ilə əvəz edilmişdir.
+    6 aprel 2024-cü il tarixli 204 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxsin Nizamnaməsi”nin 5.1-ci bəndində “295605880 (iki yüz doxsan beş milyon altı yüz beş min səkkiz yüz səksən)” sözləri “398605880 (üç yüz doxsan səkkiz milyon altı yüz beş min səkkiz yüz səksən)” sözləri ilə əvəz edilmişdir.
