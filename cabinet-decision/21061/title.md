@@ -184,30 +184,30 @@ Azərbaycan Respublikasının Gənclər və İdman Nazirliyi üzrə[^60]
 1. | Azərbaycan Dövlət Bədən Tərbiyəsi və İdman Akademiyası | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi üzrə
 1. | Azərbaycan İnşaat və Memarlıq Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi üzrə [^46]
+Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi üzrə [^61]
 1. | Azərbaycan İlahiyyat İnstitutu | fəlsəfə doktoru üzrə | -
-Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə[^61]
+Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə[^62]
 1. | Azərbaycan Turizm və Menecment Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə
 1. | “Neftqazelmitədqiqatlayihə” İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-2.[^62] | “Geofizika” Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
-3.[^63] | Bakı Ali Neft Məktəbi | fəlsəfə doktoru üzrə | -
+2.[^63] | “Geofizika” Elmi-Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | -
+3.[^64] | Bakı Ali Neft Məktəbi | fəlsəfə doktoru üzrə | -
 “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyəti üzrə
 1. | Milli Aviasiya Akademiyası (MAA) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 “Azərenerji” Açıq Səhmdar Cəmiyyəti üzrə
 1. | Azərbaycan Elmi-Tədqiqat və Layihə-Axtarış Energetika İnstitutu (MMC) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-Azərbaycan Dövlət Su Ehtiyatları Agentliyi üzrə[^64]
+Azərbaycan Dövlət Su Ehtiyatları Agentliyi üzrə[^65]
 1. | Su və Meliorasiya Elmi Tədqiqat İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 2. | Su və Meliorasiya Kompleksinin Layihələndirilməsi İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-“Azərsu” Açıq Səhmdar Cəmiyyəti üzrə [^65]
+“Azərsu” Açıq Səhmdar Cəmiyyəti üzrə [^66]
 1. | “Sukanal” Elmi-Tədqiqat və Layihə İnstitutu | fəlsəfə doktoru üzrə | -
-“Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə[^66]
+“Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə[^67]
 1. | Azərbaycan Dövlət Dəniz Akademiyası | fəlsəfə doktoru üzrə | -
 Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə
-1. | Azərbaycan Kooperasiya Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^67]
-“Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə[^68]
-1. | Milli Hematologiya və Transfuziologiya Mərkəzi | fəlsəfə doktoru üzrə[^69] | -
-2.[^70] | Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
+1. | Azərbaycan Kooperasiya Universiteti | fəlsəfə doktoru üzrə | elmlər doktoru üzrə[^68]
+“Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə[^69]
+1. | Milli Hematologiya və Transfuziologiya Mərkəzi | fəlsəfə doktoru üzrə[^70] | -
+2.[^71] | Akademik C.M.Abdullayev adına Elmi-Tədqiqat Kardiologiya İnstitutu | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 3. | M.A.Topçubaşov adına Elmi Cərrahiyyə Mərkəzi | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
 4. | K.Y.Fərəcova adına Elmi-Tədqiqat Pediatriya İnstitutu | fəlsəfə doktoru üzrə | -
 5. | Elmi-Tədqiqat Mamalıq və Ginekologiya İnstitutu | fəlsəfə doktoru üzrə | -
@@ -251,6 +251,8 @@ Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə
 33. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 34. 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 15 mart 2023-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 434)
 35. 17 mart 2023-cü il tarixli 88 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 438)
+36. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44)
+37. 15 aprel 2024-cü il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2024-cü il, “Xalq” qəzeti, 17 aprel 2024-cü il, № 76)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 aprel 2017-ci il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “və elmi təşkilatların” sözləri “, elmi müəssisə və təşkilatların” sözləri ilə əvəz edilmişdir.
@@ -372,17 +374,19 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^59]: 25 oktyabr 2017-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”na “Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə” bölməsi əlavə edilmişdir.
     17 mart 2023-cü il tarixli 88 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə” bölməsi ləğv edilmişdir.
 [^60]: 28 dekabr 2019-cu il tarixli 508 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi üzrə” bölməsindən sonra yeni məzmunda bölmə əlavə edilmişdir.
-[^61]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə” bölməsi əlavə edilmişdir.
-[^62]: 12 mart 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinin 2-ci hissəsi ləğv edilmişdir.
-[^63]: 31 yanvar 2020-ci il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinə yeni məzmunda 3-cü hissə əlavə edilmişdir.
-[^64]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə” bölməsi yeni redaksiyada verilmişdir.
+[^61]: 15 yanvar 2019-cu il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi üzrə” bölməsinə yeni məzmunda 9-cu hissə əlavə edilmişdir.
+[^62]: 21 sentyabr 2018-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi üzrə” bölməsindən sonra yeni məzmunda “Azərbaycan Respublikasının Dövlət Turizm Agentliyi üzrə” bölməsi əlavə edilmişdir.
+[^63]: 12 mart 2018-ci il tarixli 87 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinin 2-ci hissəsi ləğv edilmişdir.
+[^64]: 31 yanvar 2020-ci il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə” bölməsinə yeni məzmunda 3-cü hissə əlavə edilmişdir.
+[^65]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə” bölməsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə
     Azərbaycan Elmi-Tədqiqat Su Problemləri İnstitutu (AzETSPİ) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
     “Azərbaycan Hidrotexnika və Meliorasiya” Elmi-İstehsalat Birliyi (“AzH və M” EİB) | fəlsəfə doktoru üzrə | elmlər doktoru üzrə
-[^65]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə” bölməsindən sonra yeni məzmunda “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə” bölməsi əlavə edilmişdir.
-[^66]: 15 yanvar 2014-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nda “Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi üzrə” sözləri “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə” sözləri ilə əvəz edilmişdir.
-[^67]: 8 oktyabr 2021-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsinin 1-ci hissəsinin 4-cü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
-[^68]: 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsindən sonra yeni məzmunda “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsi ləğv edilmişdir.
-[^69]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsindən sonra yeni məzmunda “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsi əlavə edilmişdir.
-[^70]: 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsinə yeni məzmunda 2-9-cu hissələr əlavə edilmişdir.
+[^66]: 19 iyul 2017-ci il tarixli 297 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nda “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti üzrə” bölməsindən sonra yeni məzmunda “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə” bölməsi əlavə edilmişdir.
+    23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar (adyunkturalar) yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə” bölməsi ləğv edilmişdir.
+[^67]: 15 yanvar 2014-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin və elmi təşkilatların Siyahısı”nda “Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi üzrə” sözləri “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti üzrə” sözləri ilə əvəz edilmişdir.
+[^68]: 8 oktyabr 2021-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsinin 1-ci hissəsinin 4-cü sütununa “elmlər doktoru üzrə” sözləri əlavə edilmişdir.
+[^69]: 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsindən sonra yeni məzmunda “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsi ləğv edilmişdir.
+[^70]: 9 aprel 2020-ci il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Azərbaycan Mərkəzi Kooperativlər İttifaqı üzrə” bölməsindən sonra yeni məzmunda “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsi əlavə edilmişdir.
+[^71]: 30 noyabr 2020-ci il tarixli 469 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Doktoranturalar yaradılan Azərbaycan Respublikasının ali təhsil müəssisələrinin, elmi müəssisə və təşkilatların Siyahısı”nın “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxs üzrə” bölməsinə yeni məzmunda 2-9-cu hissələr əlavə edilmişdir.
