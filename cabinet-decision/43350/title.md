@@ -29,7 +29,12 @@ Dövlət Əməyin Mühafizəsi Fondunun
 2.7.4. əməyin mühafizəsi sahəsində təbliğat və maarifləndirmə işlərinə;
 2.7.5. əməyin mühafizəsi sahəsində fəaliyyət göstərən dövlət orqanlarının maddi-texniki bazasının yaradılmasına və inkişafına (o cümlədən, texnoloji qurğuların, cihazların, avadanlıqların, nəqliyyat vasitələrinin, qeyri-maddi aktivlərin, mal-materialların və ləvazimatların alınmasına, əsaslı və cari təmirinə);
 2.7.6. əməyin mühafizəsi sahəsində nəzarət və monitorinqlərin təşkilinə və həyata keçirilməsinə;
-2.7.7. Nazirliyin işçilərinin kollektiv və ya fərdi qaydada mükafatlandırılmasına;
+2.7.7. Nazirlik sistemində işçilərin kollektiv və ya fərdi qaydada mükafatlandırılmasına;[^1]
 2.7.8. əmək münasibətləri, məşğulluq, sosial müdafiə və təminat sahəsində dövlət və regional proqramların hazırlanmasına və yerinə yetirilməsinə.
 2.8. Fondun vəsaitlərindən istifadə olunması haqqında ilin yekunlarına görə hesabat Nazirlik tərəfindən hazırlanaraq, Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim olunur.
 2.9. Fondda olan vəsaitlərdən səmərəli istifadə olunmasına Nazirlik və Azərbaycan Respublikasının Maliyyə Nazirliyi tərəfindən nəzarət edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 aprel 2024-cü il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2024-cü il, “Xalq” qəzeti, 17 aprel 2024-cü il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 461)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 aprel 2024-cü il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət Əməyin Mühafizəsi Fondunun Əsasnaməsi”nin 2.7.7-ci yarımbəndində “Nazirliyin işçilərinin” sözləri “Nazirlik sistemində işçilərin” sözləri ilə əvəz edilmişdir.
