@@ -95,6 +95,7 @@ QAYDASI
 4.13. Dövlət proqramının qiymətləndirilməsi dövlət proqramının icra müddətinin yarısı bitdikdən və ya dövlət proqramının icrası yekunlaşdıqdan sonra aparılır. İcra müddəti 3 (üç) il və daha az olan dövlət proqramının qiymətləndirilməsi yalnız həmin proqram yekunlaşdıqdan sonra aparılır.
 4.14. Dövlət proqramının icra vəziyyətinin və nəticələrinin monitorinqi üzrə hesabat ildə bir dəfə, qiymətləndirilməsi üzrə hesabat isə bu Qaydanın 4.13-cü bəndi ilə müəyyən olunmuş müddət bitdikdən sonra Azərbaycan Respublikasının Prezidentinə təqdim edilir.
 4.15. Dövlət proqramının yekun qiymətləndirilməsi üzrə hesabat Azərbaycan Respublikasını n Prezidentinə təqdim edildikdən sonra bir ay müddətində monitorinq və qiymətləndirmə orqanının (qurumunun), habelə əlaqələndirici orqanın (qurumun) rəsmi internet səhifəsində yerləşdirilərək ictimaiyyətə açıqlanır.
+4.16. Azərbaycan Respublikasının İnsan hüquqları üzrə müvəkkili (ombudsman) insan hüquqları sahəsində dövlət proqramlarının icrası prosesinin təhlilini apara, rəy və təkliflərini monitorinq və qiymətləndirmə orqanına (qurumuna) təqdim edə bilər.[^1]
  | “Dövlət proqramlarının tərtibi, icrası, monitorinqi və qiymətləndirilməsi Qaydası”na 1 nömrəli əlavə
 Dövlət proqramının
 TƏDBİRLƏR PLANI
@@ -244,3 +245,8 @@ PLANI
 12. | Dövlət proqramını qiymətləndirəcək orqan (qurum)
 13. | Baza ili üzrə məlumat və metodologiya (Baza ili üzrə məlumatlar hansılardır? Nəticələrin effektivliyinin, uyğunluğunun və səmərəliliyinin ölçülməsi üçün hansı məlumattoplama metodlarından istifadə olunacaqdır? Məsələn, sorğu (anket), diaqramlar, xəritələr, proqramdan əvvəl və proqramın icrasından sonra statistika və ya birinci və ya ikinci dərəcəli məlumatlar)
 14. | Kommunikasiya planı (nəticələrin bildirilməsi)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2024-cü il, “Xalq” qəzeti, 20 aprel 2024-cü il, № 79)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 aprel 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət proqramlarının tərtibi, icrası, monitorinqi və qiymətləndirilməsi Qaydası”na yeni məzmunda 4.16-cı bənd əlavə edilmişdir.
