@@ -1,0 +1,20 @@
+“Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2024-cü il 29 mart tarixli 1114-VIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 387 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2024-cü il 29 mart tarixli 1114-VIQD nömrəli Qanununun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki:
+1.1. Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 251.9-cu maddəsinin ikinci cümləsində, 253-1.6-cı maddəsində, 253-1.7-ci maddəsinin üçüncü cümləsində, 253-1.10-cu, 253-1.15-ci, 253-1.16-cı, 446.2-2-ci və 448.6-3-cü maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+1.2. həmin Məcəllənin 253-1.15-ci maddəsində nəzərdə tutulmuş orqanın (qurumun) səlahiyyətlərini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+2. Azərbaycan Respublikasının Nazirlər Kabineti:
+2.1. üç ay müddətində:
+2.1.1. Azərbaycan Respublikası qanunlarının və Azərbaycan Respublikası Prezidentinin aktlarının “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2024-cü il 29 mart tarixli 1114-VIQD nömrəli Qanununa uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.1.2. Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 253-1.15-ci maddəsinə uyğun olaraq, üzərinə həbs qoyulmuş əmlakın yaxşılaşdırılması, satılması, icarəyə və ya idarəetməyə verilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
+2.2. Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin 251.9-cu maddəsinin ikinci cümləsində, 253-1.6-cı maddəsində, 253-1.7-ci maddəsinin üçüncü cümləsində, 253-1.10-cu, 253-1.16-cı, 446.2-2-ci və 448.6-3-cü maddələrində nəzərdə tutulmuş “orqan (qurum)” barədə təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+2.3. “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2024-cü il 29 mart tarixli 1114-VIQD nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
+3. “Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 387 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 8 (III kitab), maddə 610 (Cild I); 2024, № 1, maddələr 24, 33) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+3.1. üçüncü abzasa “Məcəlləsinin” sözündən sonra “251.9-cu maddəsinin ikinci cümləsində, 253-1.6-cı maddəsində, 253-1.7-ci maddəsinin üçüncü cümləsində, 253-1.10-cu, 253-1.15-ci, 253-1.16-cı, 446.2-2-ci, 448.6-3-cü,” sözləri əlavə edilsin;
+3.2. beşinci – iyirmi üçüncü abzaslar müvafiq olaraq altıncı – iyirmi dördüncü abzaslar hesab olunsun və aşağıdakı məzmunda beşinci abzas əlavə edilsin:
+“həmin Məcəllənin 253-1.15-ci maddəsində nəzərdə tutulmuş orqanın (qurumun) səlahiyyətlərini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;”.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 19 aprel 2024-cü il
+№ 40
