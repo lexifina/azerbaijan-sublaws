@@ -7,5 +7,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 12 fevral 2019-cu il
 №47
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2024-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2024-cü il, “Xalq” qəzeti, 21 aprel 2024-ci il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 468)
 
 [^1]: [*] Qayda Qərarın əslinə əlavə olunur.
