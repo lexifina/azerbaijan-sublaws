@@ -16,22 +16,29 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin inzibati binası;
 Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin inzibati binası;
 Azərbaycan Respublikası Ədliyyə Nazirliyinin inzibati binası;
 Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin inzibati binası;
-Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidmətinin inzibati binası;
-Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin;[^2]
+Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin inzibati binası;[^2]
+Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin inzibati binası; [^3]
+Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin inzibati binası;
+Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin;[^4]
 Azərbaycan Respublikası Müdafiə Nazirliyinin inzibati binası;
 Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin inzibati binası;
-Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin inzibati binası;[^3]
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin inzibati binası;[^5]
 Azərbaycan Respublikası Maliyyə Nazirliyinin inzibati binası;
 Azərbaycan Respublikası Xarici İşlər Nazirliyinin inzibati binası;
 Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin inzibati binası;
-Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin inzibati binası.[^4]
+Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin inzibati binası.[^6]
 2. Azərbaycan Respublikası rayon və şəhər icra hakimiyyəti orqanlarının inzibati binaları.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 30 sentyabr 2016-cı il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 9, maddə 1585)
 2. 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 mart 2022-ci il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 188)
+3. 19 aprel 2024-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2024-cü il, “Xalq” qəzeti, 21 aprel 2024-ci il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 468)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
-[^2]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəsinin səkkizinci abzasında “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin” sözləri “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin” sözləri ilə əvəz edilmişdir.
-[^3]: 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəsinin on birinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
-[^4]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəyə yeni məzmunda on beşinci abzas əlavə edilmişdir.
+[^2]: 19 aprel 2024-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissənin yeddinci abzası yei redaksiyada verilmişdir.
+    əvvəlki redekasiyada deyilirdi:
+    Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidmətinin inzibati binası;
+[^3]: 19 aprel 2024-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəsinin səkkizinci−on beşinci abzaslar onuncu−on yeddinci abzaslar hesab edilmişdir və yeni məzmunda səkkizinci, doqquzuncu abzaslar əlavə edilmişdir.
+[^4]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəsinin səkkizinci abzasında “Azərbaycan Respublikası Milli Təhlükəsizlik Nazirliyinin” sözləri “Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^5]: 26 fevral 2022-ci il tarixli 64 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəsinin on birinci abzasında “Azərbaycan Respublikası Vergilər Nazirliyinin” sözləri “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^6]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətrafında 200 metr radius çərçivəsində yığıncaqların, mitinqlərin, nümayişlərin və küçə yürüşlərinin keçirilməsi qadağan edilə bilən mərkəzi, rayon və şəhər icra hakimiyyəti orqanlarının yerləşdiyi binaların siyahısı”nın 1-ci hissəyə yeni məzmunda on beşinci abzas əlavə edilmişdir.
