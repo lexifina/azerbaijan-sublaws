@@ -93,7 +93,7 @@ III BÖLMƏ. NARKOTİK VASİTƏLƏRİN VƏ PSİXOTROP MADDƏLƏRİN QANUNSUZ DÖ
 QEYDƏ ALINMIŞ İNZİBATİ XƏTALAR VƏ MƏSULİYYƏTƏ CƏLB OLUNMUŞ ŞƏXSLƏR
 Sətrin nömrəsi | Hüquq pozuntularının növləri | Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin maddələri | Qeydə alınmış inzibati xətalar, cəmi | onlardan qadınlar tərəfindən törədilmiş inzibati xətalar | İnzibati məsuliyyətə cəlb olunmuş şəxslər | İnzibati həbs olunanlar
 A | B | C | 1 | 2 | 3 | 4
-1 | Qanunsuz olaraq narkotik vasitələrin, psixotrop maddələrin istehlakı, satış məqsədi olmadan şəxsi istehlak miqdarında hazırlanması, əldə edilməsi, saxlanılması, daşınması və ya göndərilməsi | 206
+1 | Qanunsuz olaraq narkotik vasitələrin, psixotrop maddələrin istehlakı, satış məqsədi olmadan az miqdarda hazırlanması, əldə edilməsi, saxlanılması, daşınması və ya göndərilməsi[^1] | 206
 2 | Narkotik vasitələrin və ya psixotrop maddələrin qanunsuz hazırlanmasında və emalında istifadə etmək məqsədi ilə prekursorların hazırlanması, əldə edilməsi, saxlanılması, göndərilməsi və ya daşınması | 206-1
 3 | Narkotik vasitələrin, psixotrop maddələrin istehlakı və ya daşınması hallarının, həmçinin belə istehlak nəticəsində yaranmış sərxoşluq vəziyyətinin müəyyən edilməsi məqsədi ilə keçirilən tibbi müayinədən boyun qaçırmaq | 207
 4 | Qanunsuz olaraq tərkibində narkotik maddələr olan bitkilərin az miqdarda kultivasiyası | 208
@@ -209,3 +209,8 @@ GÖSTƏRİŞ
 2.8. VIII Bölmə. Ölkə ərazisindən qanunsuz olaraq narkotik vasitələr, psixotrop maddələr və prekursorların çıxarılması və ya onların tranzit nəql edilməsi
 2.8.1. Bu bölmənin hər bir sütunu üzrə 1-ci sətrin məlumatları 2-6-cı sətirlərin məlumatlarının cəminə bərabər olmalıdır;
 2.8.2. Hər bir sətir üzrə 1-ci sütunun məlumatları 2-ci, 13-cü, 22-ci, 26-cı və 27-ci sütunların, 2-ci sütunun məlumatları 3-12-ci sütunların, 13-cü sütunun məlumatları 14-21-ci sütunların, 22-ci sütunun məlumatları 23-25-ci sütunların, 27-ci sütunun məlumatları 28-30-cu sütunların məlumatlarının cəminə bərabər olmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 aprel 2024-cü il tarixli 12/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404091209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 aprel 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 aprel 2024-cü il tarixli 12/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404091209, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 aprel 2024-cü il) ilə “Narkotik vasitələrin və psixotrop maddələrin qanunsuz dövriyyəsi ilə əlaqədar qeydə alınmış hüquq pozuntuları haqqında” 8 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının “III BÖLMƏ. NARKOTİK VASİTƏLƏRİN VƏ PSİXOTROP MADDƏLƏRİN QANUNSUZ DÖVRİYYƏSİ İLƏ ƏLAQƏDAR QEYDƏ ALINMIŞ İNZİBATİ XƏTALAR VƏ MƏSULİYYƏTƏ CƏLB OLUNMUŞ ŞƏXSLƏR” bölməsi üzrə cədvəlin 1-ci sətrində “şəxsi istehlak miqdarında” sözləri “az miqdarda” sözləri ilə əvəz edilmişdir.
