@@ -248,7 +248,7 @@ GÖSTƏRİŞ
 2.0.1. dəniz limanı (bundan sonra - liman) - xüsusi ərazidə və akvatoriyada yerləşən, ticarət gəmiçiliyi məqsədi ilə istifadə olunan gəmilərə və sərnişinlərə xidmət göstərilməsi, yük ilə əməliyyatların aparılması və dəniz limanlarında həyata keçirilən digər xidmətlərin göstərilməsi üçün nəzərdə tutulan qurğular kompleksi;
 2.0.2. gəmi - özühərəkətedən və ya özühərəkətetməyən, ticarət gəmiçiliyi məqsədləri üçün istifadə olunan üzən qurğu;
 2.0.3. gəminin tutumu - gəmilərin ölçülməsinə dair beynəlxalq müqavilələrə uyğun olaraq gəminin müəyyən edilən ümumi tutumu;
-2.0.4. kabotaj - Azərbaycan Respublikasının dəniz limanları arasında icra edilən daşıma və dəniz yedəkləməsi.
+2.0.4. kabotaj - Azərbaycan Respublikasının dəniz limanları və dəniz əməliyyatları bazaları arasında icra edilən daşıma və dəniz yedəkləməsi.[^2]
 3. Hesabat formasının doldurulmasına dair izahlar
 3.1. I bölmə. Ümumi iqtisadi göstəricilər
 3.1.1. 1-ci sətirdə dəniz limanında gəmilərə yüklənmiş və boşaldılmış yüklərin (o cümlədən, 1.1-ci sətirdə yüklənmiş, 1.2-ci sətirdə boşaldılmış yüklərin) həcmi göstərilir. Yüklənmiş və boşaldılmış yüklərə təyinatına görə ixrac yükləri (1.3-cü sətir), idxal yüklər (1.4-cü sətir), kabotaj yüklər (1.5-ci sətir), beynəlxalq tranzit yüklər (1.6-cı sətir), dəniz nəqliyyatı ilə əlaqəsi olmayan yüklər (1.7-ci sətir) daxildir. Dəniz nəqliyyatı ilə əlaqəsi olmayan yüklərə quru yol nəqliyyatı vasitələri ilə gətirilmiş və digər quru yol nəqliyyatı vasitələrinə yüklənmiş yüklər aid edilir.
@@ -279,6 +279,8 @@ GÖSTƏRİŞ
 Bu bölmə (50-70-ci sətirlər) daşınmış yüklərin Dövlət Statistika Komitəsi kollegiyasının 2019-cu il 30 avqust tarixli 7/2 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat statistikası üçün yük təsnifatı” üzrə növləri göstərilməklə ildə bir dəfə, ilin yekunu üzrə fevralın 1-dək doldurulur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+2. 4 aprel 2024-cü il tarixli 10/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404041018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 aprel 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Dəniz limanlarının işi haqqında” 12-liman №-li aylıq rəsmi statistika hesabatı formasının “IV bölmə. İşlənmiş yüklərin növlər üzrə bölgüsü” cədvəlinin 53-cü sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
+[^2]: 4 aprel 2024-cü il tarixli 10/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404041018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 aprel 2024-cü il) ilə “Dəniz limanlarının işi haqqında” 12-liman №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2. Əsas anlayışlar” bölməsinin 2.0.4-cü yarımbəndinə “limanları” sözündən sonra “və dəniz əməliyyatları bazaları” sözləri əlavə edilmişdir.
