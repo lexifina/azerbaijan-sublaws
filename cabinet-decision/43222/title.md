@@ -131,9 +131,11 @@ Bu Qaydanın ilkin mediasiya sessiyası ilə bağlı müddəaları 2021-ci il iy
 2. 26 sentyabr 2020-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 sentyabr 2020-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1229)
 3. 19 mart 2021-ci il tarixli 73 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 aprel 2021-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 292)
 4. 26 oktyabr 2021-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 oktyabr 2021-ci il, № 234, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1184)
+5. 24 aprel 2024-cü il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 aprel 2024-cü il, “Xalq” qəzeti, 28 aprel 2024-cü il, № 86, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 481)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 sentyabr 2020-ci il tarixli 356 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 7.2-ci bəndində “iqtisadi mübahisələr” sözləri “kommersiya mübahisələri” sözləri ilə əvəz edilmişdir.
+    24 aprel 2024-cü il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 7.2-ci bəndindən “kommersiya mübahisələri, həmçinin” sözləri çıxarılmışdır.
 [^2]: 26 oktyabr 2021-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”na yeni məzmunda 11.3-1-ci bənd əlavə edilmişdir.
 [^3]: 26 oktyabr 2021-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 11.4-cü bəndində “qüvvədə olan qanunvericiliyə” sözləri “qanuna” sözü ilə əvəz edilmişdir.
 [^4]: 21 sentyabr 2020-ci il tarixli 347 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediasiya prosesinin həyata keçirilməsi Qaydası”nın 14-cü hissəsində “2020-ci il iyulun 1-dən” sözləri “2021-ci il yanvarın 1-dən” sözləri ilə əvəz edilmişdir.
