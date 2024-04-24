@@ -146,12 +146,12 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 4.17. Pedaqoji Şuranın qərarı sadə səs çoxluğu ilə qəbul olunur. Səslər bərabər olduqda Şura sədrinin (rektorun) səsi həlledici sayılır. Şuranın qərarı Akademiya rektorunun əmri ilə qüvvəyə minir.
 4.18. Akademiyanın Bədii Şurası məşvərətçi orqandır.
 4.19. Bədii Şura:
-4.19.1. bədii rəhbərin, istehsalat təcrübəsi rəhbərinin, şöbə müdirlərinin dərs ili üçün perspektiv iş planlarını, ixtisas fənləri üzrə tədris proqramlarını müzakirə edir və tövsiyələr verir;
-4.19.2. ixtisas fənləri üzrə dövlət tədris plan və proqramlarının hər bir müəllim tərəfindən yerinə yetirilməsi, təlim prosesinin keyfiyyəti, bədii-estetik səviyyəsi, istedadlı şagird və tələbələrlə aparılan fərdi yaradıcılıq işlərinin vəziyyəti, şagird və tələbələrin səhnə və istehsalat təcrübəsinin təşkili və aparılması, baza teatrı ilə yaradıcılıq əlaqələrinə aid məsələləri müzakirə edir, yekunlaşdırır, qiymətləndirir, bu işlərin səmərəliliyinin artırılması yollarını müəyyənləşdirir;
+4.19.1. bədii rəhbərin, ixtisas üzrə təcrübə rəhbərinin, şöbə müdirlərinin dərs ili üçün perspektiv iş planlarını, ixtisas fənləri üzrə tədris proqramlarını müzakirə edir və tövsiyələr verir;[^12]
+4.19.2. ixtisas fənləri üzrə dövlət tədris plan və proqramlarının hər bir müəllim tərəfindən yerinə yetirilməsi, təlim prosesinin keyfiyyəti, bədii-estetik səviyyəsi, istedadlı şagird və tələbələrlə aparılan fərdi yaradıcılıq işlərinin vəziyyəti, şagird və tələbələrin səhnə və ixtisas üzrə təcrübəsinin təşkili və aparılması, baza teatrı ilə yaradıcılıq əlaqələrinə aid məsələləri müzakirə edir, yekunlaşdırır, qiymətləndirir, bu işlərin səmərəliliyinin artırılması yollarını müəyyənləşdirir;[^13]
 4.19.3. şagird və tələbələrin yaradıcılıq-hesabat konsertlərinin, digər açıq və qapalı konsertlərin proqramlarını, konserti hazırlayan müəllimlərin, ifaçıların fəaliyyətini müzakirə edir, qiymətləndirir, daha yüksək göstəricilərə nail olanların mənəvi və maddi cəhətdən həvəsləndirilməsi barədə təkliflər verir;
 4.19.4. ixtisas fənn müəllimlərinin pedaqoji ustalıqlarının artırılması məsələlərini, pedaqoji-yaradıcılıq konfrans və seminarların proqramlarını müzakirə edir;
 4.19.5. ixtisas üzrə sinifdən-sinfə (kursdan-kursa) keçid imtahanları aparılacaq fənləri müəyyənləşdirir, imtahan komissiyalarının tərkibi barədə təkliflər verir.
-4.20. Bədii Şuranın tərkibinə Akademiyanın rektoru (sədr), bədii rəhbər, istehsalat təcrübəsi müdiri, fəxri adları olan, habelə aparıcı rəqs müəllimləri, baza teatrlarından aparıcı mütəxəssislər və tanınmış səhnə ustaları daxil edilir.
+4.20. Bədii Şuranın tərkibinə Akademiyanın rektoru (sədr), bədii rəhbər, ixtisas üzrə təcrübə rəhbəri, fəxri adları olan, habelə aparıcı rəqs müəllimləri, baza teatrlarından aparıcı mütəxəssislər və tanınmış səhnə ustaları daxil edilir.[^14]
 4.21. Bədii Şuranın tərkibi Akademiyanın rektorunun əmri ilə 1 il müddətinə təsdiq edilir. Bədii Şura öz tərkibindən hər tədris ili üçün açıq səsvermə yolu ilə Şuranın katibini seçir.
 4.22. Bədii Şuranın iclasları tədris ilinin hər rübündə bir dəfədən az olmayaraq çağırılır. Şuranın növbədənkənar iclasları da çağırıla bilər.
 4.23. Bədii rəhbər:
@@ -159,7 +159,7 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 4.23.2. müəllimlərin peşəkar yaradıcılıq fəaliyyətinin daha da yaxşılaşdırılması və təkmilləşdirilməsi yollarını müəyyənləşdirir, Bədii Şuranın iclaslarını hazırlayır, yaradıcılıq konfranslarının keçirilməsi barədə Elmi və Bədii şuralara təkliflər verir, belə konfransların proqramlarını tərtib edir;
 4.23.3. tələbə və şagirdlərlə aparılan təlim işinin bədii-estetik səviyyəsini daha da yüksəltmək üçün tədbirlər görür;
 4.23.4. klassik, xalq və idman-bal rəqsləri üzrə istedadlı şagird və tələbələrin aşkar olunmasını, onlarla xüsusi proqramlar əsasında işlərin aparılmasını, Akademiyada daxili müsabiqələrin keçirilməsini təşkil edir. Gənc rəqqasların Azərbaycan Respublikasında və xarici ölkələrdə keçirilən müsabiqələrdə iştirakı üçün ixtisas fənn müəllimləri ilə birlikdə namizədləri müəyyən edir və bu barədə Elmi və Bədii şuralara təkliflər verir;
-4.23.5. şagird və tələbələrin istehsalat təcrübəsini təşkil edir, Akademiyanın təhkim olunduğu teatrlarla əlaqə saxlayır;
+4.23.5. şagird və tələbələrin səhnə və ixtisas üzrə təcrübəsini təşkil edir, Akademiyanın təhkim olunduğu teatrlarla əlaqə saxlayır;[^15]
 4.23.6. açıq və qapalı konsertlərin, bədii-kütləvi tədbirlərin hazırlanıb keçirilməsini təşkil edir, repertuar və konsert proqramlarını tərtib edir və təsdiq olunması üçün rektora təqdim edir;
 4.23.7. Bədii Şurada müzakirə olunacaq materialları hazırlayır və baxılması üçün Bədii Şuraya təqdim edir.
 4.24. Bədii rəhbər Akademiyada öz ixtisasına uyğun pedaqoji iş aparır.
@@ -170,15 +170,15 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 5. Akademiyaya qəbul
 5.1. Akademiyaya qəbul “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq təşkil edilir.
 5.2. Akademiyaya şagirdlər aşağıdakı qaydada qəbul olunurlar:
-5.2.1. irqindən, etnik mənsubiyyətindən, dinindən, mənşəyindən, cinsindən, əqidəsindən, sosial vəziyyətindən asılı olmayaraq, fiziki cəhətdən sağlam, xoreoqrafiya təlimi üçün müvafiq qabiliyyətə malik olan, Azərbaycan Respublikasının vətəndaşları, Azərbaycan Respublikasında daimi yaşayan əcnəbilər və vətəndaşlığı olmayan şəxslər, habelə xarici ölkələrin vətəndaşları qəbul komissiyası tərəfindən müsabiqə yolu ilə müvafiq yaş qrupu üzrə aşağıda göstərilən şöbə və siniflərə qəbul olunurlar:[^12]
+5.2.1. irqindən, etnik mənsubiyyətindən, dinindən, mənşəyindən, cinsindən, əqidəsindən, sosial vəziyyətindən asılı olmayaraq, fiziki cəhətdən sağlam, xoreoqrafiya təlimi üçün müvafiq qabiliyyətə malik olan, Azərbaycan Respublikasının vətəndaşları, Azərbaycan Respublikasında daimi yaşayan əcnəbilər və vətəndaşlığı olmayan şəxslər, habelə xarici ölkələrin vətəndaşları qəbul komissiyası tərəfindən müsabiqə yolu ilə müvafiq yaş qrupu üzrə aşağıda göstərilən şöbə və siniflərə qəbul olunurlar:[^16]
 5.2.1.1. 1-4-cü siniflərə (klassik rəqs bölməsinə hazırlıq kurslarına) – 6-10 yaşlı;
 5.2.1.2. klassika şöbəsinə – orta ümumtəhsil məktəbinin 4-cü sinfini bitirmiş 10-11 yaşlı;
 5.2.1.3. xalq şöbəsinə – orta ümumtəhsil məktəbinin 7-ci sinfini bitirmiş 13-14 yaşlı;
 5.2.1.4. idman-bal rəqsləri şöbəsinə – orta ümumtəhsil məktəbinin 9-cu sinfini bitirmiş 16 yaşadək şagirdlər.
 5.3. Akademiyaya ali təhsilin bakalavr səviyyəsinə tam orta təhsilli və orta ixtisas təhsilli şəxslər, magistratura səviyyəsinə bakalavr səviyyəsini bitirən şəxslər, ixtisasın sərbəst seçimi əsasında, müsabiqə yolu ilə qəbul olunurlar.
-5.4. Akademiyaya tələbə qəbulu biliyin qiymətləndirilməsi üzrə keçirilən imtahanlarda abituriyentlərin əldə etdikləri nəticələrə əsasən, Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən həyata keçirilir.[^13]
-5.5. Akademiyanın bakalavriat, magistratura, doktorantura səviyyələrinə əcnəbilərin və vətəndaşlığı olmayan şəxslərin qəbulu Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələr, Azərbaycan Respublikası Prezidentinin təsis etdiyi təhsil qrantı proqramı əsasında, habelə ödənişli əsaslarla həyata keçirilir. [^14]
-5.6. Akademiyaya müvafiq ixtisaslar üzrə tələbə qəbulunu Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.[^15]
+5.4. Akademiyaya tələbə qəbulu biliyin qiymətləndirilməsi üzrə keçirilən imtahanlarda abituriyentlərin əldə etdikləri nəticələrə əsasən, Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən həyata keçirilir.[^17]
+5.5. Akademiyanın bakalavriat, magistratura, doktorantura səviyyələrinə əcnəbilərin və vətəndaşlığı olmayan şəxslərin qəbulu Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələr, Azərbaycan Respublikası Prezidentinin təsis etdiyi təhsil qrantı proqramı əsasında, habelə ödənişli əsaslarla həyata keçirilir. [^18]
+5.6. Akademiyaya müvafiq ixtisaslar üzrə tələbə qəbulunu Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.[^19]
 6. Akademiyada tədrisin təşkili
 6.1. Akademiyada “Xoreoqrafiya sənəti” ixtisası üzrə tədris aşağıdakı qaydada təşkil olunur:
 6.1.1. klassik rəqs bölməsinə hazırlıq üzrə: 1-4-cü siniflər (4 il);
@@ -188,15 +188,15 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 6.3. Əyani tədris forması üzrə ali ixtisas təhsilinin təhsil proqramlarının mənimsəmə müddəti Akademiyanın Elmi Şurası tərəfindən dövlət təhsil standartlarının ali ixtisas təhsilinə aid tələblərinə uyğun olaraq müəyyən edilir. Əyani və qiyabi tədris şöbələrində, o cümlədən müxtəlif tədris formalarının birləşmələri halında, ali ixtisas təhsil proqramlarının həyata keçirilməsi Akademiyanın Elmi Şurasının qərarı əsasında əyani tədris formasının müddəti ilə müqayisədə 1 (bir) ilə qədər artırıla bilər. Müvafiq ixtisası olan orta ixtisas təhsilli və ya müxtəlif dərəcəli ali ixtisas təhsilli şəxslərin, o cümlədən daha qısa müddətə ali ixtisas təhsilinin əsas təhsil proqramını tam həcmdə mənimsəmə bacarığı olan şəxslərin, ali ixtisas təhsil proqramı üzrə tədris müddəti qısaldıla bilər. Qeyd olunan şəxslərin ali ixtisas təhsilinin əsas təhsil proqramlarının qısaldılmış müddətə mənimsəmə şərtləri Azərbaycan Respublikası Təhsil Nazirliyinin və Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin normativ hüquqi aktları əsasında təyin edilir.
 6.4. Akademiyada tədris dili - Azərbaycan dilidir. Təlim Akademiyanın imkanları nəzərə alınmaqla, xarici dillərdə də aparıla bilər.
 6.5. Akademiyada təhsil proqramları üzrə dərs prosesinin təşkili dövlət təhsil standartlarının ümumi, orta və ali ixtisas təhsili, tədris planı və dərs cədvəli ilə uyğunlaşdırılır.
-6.6. Ali təhsilin bakalavriat və magistratura səviyyələrinin proqramları təhsilalanların dövlət attestasiyası ilə yekunlaşır. Dövlət attestasiyası bütün təhsilalanlar üçün məcburidir. Təhsilalanların attestasiyasının aparılması qaydasını Azərbaycan Respublikasının Təhsil Nazirliyi müəyyən edir. Dövlət Attestasiya Komissiyasının yaradılması və işinin təşkili Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada həyata keçirilir. [^16]
-6.7. Akademiyada əyani forma üzrə dövlət hesabına təhsilalanların fəaliyyətini stimullaşdırmaq məqsədi ilə təqaüdlər verilir.[^17]
-6.8. Akademiyanın orta ixtisas, bakalavriat və magistratura təhsil proqramlarını başa vurmuş və yekun dövlət attestasiyasından keçmiş tələbələrə “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi (diplom) verilir. Həmin diplomun əlavəsində təhsilalanlar tərəfindən mənimsənilmiş fənlər, onların kreditlə həcmi və qiymətlər göstərilir.[^18]
-6.9. Akademiyada mütəxəssis, elmi və elmi-pedaqoji kadr hazırlığı ali təhsilin bakalavriat, magistratura və doktorantura səviyyələrindən ibarətdir. [^19]
+6.6. Ali təhsilin bakalavriat və magistratura səviyyələrinin proqramları təhsilalanların dövlət attestasiyası ilə yekunlaşır. Dövlət attestasiyası bütün təhsilalanlar üçün məcburidir. Təhsilalanların attestasiyasının aparılması qaydasını Azərbaycan Respublikasının Təhsil Nazirliyi müəyyən edir. Dövlət Attestasiya Komissiyasının yaradılması və işinin təşkili Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada həyata keçirilir. [^20]
+6.7. Akademiyada əyani forma üzrə dövlət hesabına təhsilalanların fəaliyyətini stimullaşdırmaq məqsədi ilə təqaüdlər verilir.[^21]
+6.8. Akademiyanın orta ixtisas, bakalavriat və magistratura təhsil proqramlarını başa vurmuş və yekun dövlət attestasiyasından keçmiş tələbələrə “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi (diplom) verilir. Həmin diplomun əlavəsində təhsilalanlar tərəfindən mənimsənilmiş fənlər, onların kreditlə həcmi və qiymətlər göstərilir.[^22]
+6.9. Akademiyada mütəxəssis, elmi və elmi-pedaqoji kadr hazırlığı ali təhsilin bakalavriat, magistratura və doktorantura səviyyələrindən ibarətdir. [^23]
 6.10. Akademiyada bakalavriat səviyyəsində təhsilalma yalnız əyani formada, magistratura səviyyəsində isə əyani və qiyabi formalarda təşkil olunur. Bakalavriat səviyyəsində əyani forma üzrə təhsilin normativ müddəti 4-5 ildir. Magistratura səviyyəsində əyani forma üzrə təhsilin normativ müddəti 1,5-2 ildir, qiyabi forma üzrə təhsilin müddəti 6 ay artıqdır.
 6.11. Akademiyada bakalavriat və magistratura təhsili “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq təşkil edilir.
 6.12. Akademiyada doktoranturanın yaradılması və doktoranturaya qəbul qaydası Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.
 6.13. Akademiyada çalışan elmi-pedaqoji kadrlara elmi dərəcələrin verilməsi dissertantlıq yolu ilə də reallaşdırılır. Akademiyanın müvafiq kafedralarına dissertantların təhkim olunması Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən olunmuş qaydada həyata keçirilir.
-6.14. Akademiyanın əməkdaşlarına elmi dərəcələr və elmi adlar Azərbaycan Respublikası Prezidentinin 2019-cu il 11 iyun tarixli 728 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələr verilməsi qaydası haqqında Əsasnamə”yə və “Elmi adlar verilməsi qaydası haqqında Əsasnamə”yə uyğun olaraq verilir. [^20]
+6.14. Akademiyanın əməkdaşlarına elmi dərəcələr və elmi adlar Azərbaycan Respublikası Prezidentinin 2019-cu il 11 iyun tarixli 728 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələr verilməsi qaydası haqqında Əsasnamə”yə və “Elmi adlar verilməsi qaydası haqqında Əsasnamə”yə uyğun olaraq verilir. [^24]
 6.15. Akademiyada əlavə təhsil “Təhsil haqqında” Azərbaycan Respublikasının Qanununa və bu Nizamnaməyə uyğun olaraq təşkil edilir.
 6.16. Akademiyada əlavə təhsil aşağıdakı istiqamətlərdə həyata keçirilir:
 6.16.1. ixtisasartırma;
@@ -206,10 +206,10 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 6.16.5. dərəcələrin yüksəldilməsi.
 6.17. Akademiyada əlavə təhsil ödənişli əsaslarla həyata keçirilir.
 6.18. Akademiyada ixtisaslar üzrə tədris prosesinin təşkili ali təhsil pilləsinin dövlət təhsil standartına və proqramına, habelə müvafiq ixtisaslar üzrə təhsil proqramına uyğun hazırlanmış və Akademiyanın rektoru tərəfindən təsdiq edilmiş tədris planı əsasında həyata keçirilir.
-6.19. Akademiya tədris prosesinin forma, metod və vasitələrini müəyyən edərkən, təhsil proqramlarının və tədris planlarının tam həcmdə mənimsənilməsinə şərait yaradır.[^21]
+6.19. Akademiya tədris prosesinin forma, metod və vasitələrini müəyyən edərkən, təhsil proqramlarının və tədris planlarının tam həcmdə mənimsənilməsinə şərait yaradır.[^25]
 6.20. Akademiyada eyni zamanda beynəlxalq təhsil proqramları həyata keçirilir. Beynəlxalq təhsil proqramları üzrə mütəxəssis hazırlığı beynəlxalq müqavilələr, “Təhsil haqqında” Azərbaycan Respublikasının Qanunu və bu Nizamnamə ilə tənzimlənir.
 6.21. Təhsilalanların bir təhsil proqramından digərinə və ya Akademiyadan başqa ali təhsil müəssisəsinə köçürülməsi, xaric edilməsi, Akademiyaya bərpa olunması və onlara akademik məzuniyyət verilməsi məsələləri Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən müəyyən edilir.
-6.22. Doktoranturada təhsilini başa vurmuş və müvafiq elmi dərəcə almış şəxslərə həmin elmi dərəcəni təsdiq edən vahid formalı dövlət sənədi - diplom verilir. [^22]
+6.22. Doktoranturada təhsilini başa vurmuş və müvafiq elmi dərəcə almış şəxslərə həmin elmi dərəcəni təsdiq edən vahid formalı dövlət sənədi - diplom verilir. [^26]
 6.23. Akademiyada tədrisin təşkilinə və həyata keçirilməsinə Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi nəzarət edir.
 7. Akademiyanın elmi tədqiqat fəaliyyəti
 7.1. Akademiyada mütəxəssis hazırlığı elmlə təhsilin vəhdəti əsasında həyata keçirilir.
@@ -217,7 +217,7 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 7.3. Akademiyada aparılan elmi tədqiqat işləri fundamental, nəzəri-metodoloji, pedaqoji-metodiki və tətbiqi xarakter daşıyır.
 7.4. Akademiya apardığı elmi tədqiqat işlərinin nəticələrinin yaradıcılıq təcrübəsi sahəsində və tədris prosesində (mühazirə, məşğələ, seminar və laboratoriya dərslərində, kurs layihələrində, kurs və buraxılış işlərində, magistr dissertasiyalarında) tətbiq olunmasını və onların monoqrafiyalar, elmi məqalələr, metodik vəsaitlər şəklində dərc olunmaqla, elmi forumlarda məruzə edilərək yayılmasını təşkil edir.
 7.5. Akademiyada həyata keçirilən elmi tədqiqat fəaliyyətinin məqsədi aşağıdakılardan ibarətdir:
-7.5.1. fundamental, nəzəri-metodoloji, pedaqoji-metodiki və tətbiqi araşdırmaların aparılmasını, elmi tədqiqat və elmi-texniki işlərin həyata keçirilməsini təmin etmək; [^23]
+7.5.1. fundamental, nəzəri-metodoloji, pedaqoji-metodiki və tətbiqi araşdırmaların aparılmasını, elmi tədqiqat və elmi-texniki işlərin həyata keçirilməsini təmin etmək; [^27]
 7.5.2. elmi xarakterli tapşırıqları icra etmək;
 7.5.3. kadrların elmi potensialından səmərəli istifadə etməklə təlimin keyfiyyətini yüksəltmək;
 7.5.4. təhsilverənlərin ixtisas səviyyəsini artırmaq;
@@ -237,30 +237,30 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 8.4. Akademiyanın işçi heyətinə daxil olan şəxslərin, o cümlədən Akademiyanın inzibati, inzibati-idarəetmə, inzibati-təsərrüfat, mühəndis-texnik, tədris-köməkçi heyətinə aid şəxslərin hüquq və vəzifələri Azərbaycan Respublikasının Konstitusiyası, Azərbaycan Respublikasının Əmək Məcəlləsi, “Təhsil haqqında” Azərbaycan Respublikasının Qanunu və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələr, bu Nizamnamə, Akademiyanın daxili intizam qaydaları, Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin normativ hüquqi aktları və işəgötürənlə işçi arasında bağlanılan əmək müqavilələri ilə tənzimlənir.
 8.5. Təhsilverənlərin vəzifələri aşağıdakılardır:
 8.5.1. təhsil sahəsində dövlət siyasətinin həyata keçirilməsində iştirak etmək;
-8.5.2. təhsil proqramlarının (kurikulumların) mənimsənilməsini təmin etmək, keyfiyyətli təhsil vermək;[^24]
+8.5.2. təhsil proqramlarının (kurikulumların) mənimsənilməsini təmin etmək, keyfiyyətli təhsil vermək;[^28]
 8.5.3. təhsilalanlarda fəal vətəndaş mövqeyi formalaşdırmaq, onları vətənpərvərlik və azərbaycançılıq ruhunda tərbiyə etmək, müstəqil həyata və əmək fəaliyyətinə hazırlamaq;
 8.5.4. təhsilalanları elmi fəaliyyətə cəlb etmək;
-8.5.5. şəxsi nümunəsi ilə təhsilalanlarda Azərbaycan Respublikasının müstəqilliyinə,Konstitusiyasına və qanunlarına, dövlət rəmzlərinə, Azərbaycan xalqının tarixinə, mədəniyyətinə, dilinə, adət və ənənələrinə, milli və ümumbəşəri dəyərlərə, cəmiyyətə, ətraf mühitə hörmət və qayğı hissləri aşılamaq;[^25]
-8.5.6. etik davranış qaydalarına, pedaqoji etika və əxlaq normalarına riayət etmək, müəllim nüfuzunu yüksək tutmaq, ziyalılıq nümunəsi göstərmək;[^26]
+8.5.5. şəxsi nümunəsi ilə təhsilalanlarda Azərbaycan Respublikasının müstəqilliyinə,Konstitusiyasına və qanunlarına, dövlət rəmzlərinə, Azərbaycan xalqının tarixinə, mədəniyyətinə, dilinə, adət və ənənələrinə, milli və ümumbəşəri dəyərlərə, cəmiyyətə, ətraf mühitə hörmət və qayğı hissləri aşılamaq;[^29]
+8.5.6. etik davranış qaydalarına, pedaqoji etika və əxlaq normalarına riayət etmək, müəllim nüfuzunu yüksək tutmaq, ziyalılıq nümunəsi göstərmək;[^30]
 8.5.7. təhsilalanların şərəf və ləyaqətinə hörmət etmək;
-8.5.8. təhsilalanları fiziki və psixi zorakılığın bütün formalarından qorumaq, onları zərərli vərdişlərdən çəkindirmək, onların təhlükəsizliyinin və sağlamlığının mühafizəsində iştirak etmək;[^27]
-8.5.9. ixtisas və elmi-pedaqoji səviyyəsini yüksəltmək, elmi araşdırmalar aparmaq, qabaqcıl pedaqoji təcrübə, müasir interaktiv təlim metodlarını, innovasiyaları öyrənmək və tətbiq etmək, əlavə məşğələlər keçmək;[^28]
+8.5.8. təhsilalanları fiziki və psixi zorakılığın bütün formalarından qorumaq, onları zərərli vərdişlərdən çəkindirmək, onların təhlükəsizliyinin və sağlamlığının mühafizəsində iştirak etmək;[^31]
+8.5.9. ixtisas və elmi-pedaqoji səviyyəsini yüksəltmək, elmi araşdırmalar aparmaq, qabaqcıl pedaqoji təcrübə, müasir interaktiv təlim metodlarını, innovasiyaları öyrənmək və tətbiq etmək, əlavə məşğələlər keçmək;[^32]
 8.5.10. attestasiyadan (ümumi təhsil üzrə təhsilverənlərə münasibətdə sertifikatlaşdırmadan) keçmək;
-8.5.11. Akademiyanın daxili intizam qaydalarına əməl etmək və əmək müqaviləsi ilə müəyyənləşdirilmiş əmək funksiyalarını yerinə yetirmək;[^29]
+8.5.11. Akademiyanın daxili intizam qaydalarına əməl etmək və əmək müqaviləsi ilə müəyyənləşdirilmiş əmək funksiyalarını yerinə yetirmək;[^33]
 8.5.12. valideynlərlə əməkdaşlıq etmək, təhsilalanların təlim nailiyyətləri barədə valideynləri məlumatlandırmaq;
-8.5.13. Akademiyanın rəhbərliyi, psixoloqu və həmkarları ilə əməkdaşlıq etmək, təhsilalanların təlimi və inkişafı ilə bağlı məsləhətləşmələr aparmaq.[^30]
+8.5.13. Akademiyanın rəhbərliyi, psixoloqu və həmkarları ilə əməkdaşlıq etmək, təhsilalanların təlimi və inkişafı ilə bağlı məsləhətləşmələr aparmaq.[^34]
 8.6. Təhsilverənlərin aşağıdakı hüquqları vardır:
 8.6.1. normal əmək, elmi-pedaqoji iş və təhsil şəraiti ilə, müasir standartlara cavab verən texnologiyalarla təmin olunmaq;
-8.6.2. bu Nizamnaməyə uyğun olaraq, təhsil prosesinin təşkilində və idarə olunmasında fəal iştirak etmək, təkliflər irəli sürmək;[^31]
-8.6.3. tədrisin formasını, metodlarını və vasitələrini sərbəst seçmək, tədris-metodik vəsaitlərlə təmin olunmaq;[^32]
+8.6.2. bu Nizamnaməyə uyğun olaraq, təhsil prosesinin təşkilində və idarə olunmasında fəal iştirak etmək, təkliflər irəli sürmək;[^35]
+8.6.3. tədrisin formasını, metodlarını və vasitələrini sərbəst seçmək, tədris-metodik vəsaitlərlə təmin olunmaq;[^36]
 8.6.4. şərəf və ləyaqətinə hörmətlə yanaşılmasını tələb etmək;
-8.6.5. Akademiyada vəzifə tutmaq, seçkili vəzifələrə seçmək və seçilmək;[^33]
+8.6.5. Akademiyada vəzifə tutmaq, seçkili vəzifələrə seçmək və seçilmək;[^37]
 8.6.6. əlavə təhsil almaq, elmi dərəcəsini yüksəltmək;
 8.6.7. qanunlara və Azərbaycan Respublikası Prezidentinin aktlarına uyğun olaraq mükafatlandırılmaq və təltif olunmaq.
 8.7. Akademiyada təhsilalanlar şagirdlərdən, tələbələrdən, dinləyicilərdən və doktorantlardan (dissertantlardan) ibarətdir.
 8.8. Şagird və tələbələr – Akademiyada təhsil alan şəxslərdir.
 8.9. Dinləyicilər – Akademiyada əlavə təhsil alan şəxslərdir.
-8.10. Doktorantlar (dissertantlar) – Akademiyanın müvafiq struktur bölməsində xüsusi elmi hazırlıq keçən şəxslərdir. [^34]
+8.10. Doktorantlar (dissertantlar) – Akademiyanın müvafiq struktur bölməsində xüsusi elmi hazırlıq keçən şəxslərdir. [^38]
 8.11. Təhsilalanların vəzifələri aiddir:
 8.11.1. dövlət təhsil standartına uyğun biliyə, bacarığa və vərdişlərə yiyələnmək;
 8.11.2. təhsilverənlərin şərəf və ləyaqətinə hörmətlə yanaşmaq;
@@ -268,28 +268,28 @@ Pedaqoji Şuranın üzvü olmayan müəllimlər Şuranın iclaslarında iştirak
 8.11.4. “Təhsil haqqında” Azərbaycan Respublikası Qanununun tələblərinə, etik normalara və təlim-tərbiyə prosesi ilə bağlı qaydalara əməl etmək;
 8.11.5. üzrsüz səbəblərdən dərsdənyayınma hallarına yol verməmək, verilən tapşırıqları vaxtında və keyfiyyətlə yerinə yetirmək;
 8.11.6. sağlam həyat tərzi keçirmək;
-8.11.7. dövlət, cəmiyyət, ailə və özü qarşısında məsuliyyətini dərk etmək.[^35]
+8.11.7. dövlət, cəmiyyət, ailə və özü qarşısında məsuliyyətini dərk etmək.[^39]
 8.12. Təhsilalanlar aşağıdakı hüquqlara malikdir:
-8.12.1. mənəvi-psixoloji cəhətdən sağlam pedaqoji mühitdə dövlət təhsil standartına uyğun keyfiyyətli təhsil almaq;[^36]
+8.12.1. mənəvi-psixoloji cəhətdən sağlam pedaqoji mühitdə dövlət təhsil standartına uyğun keyfiyyətli təhsil almaq;[^40]
 8.12.2. Akademiyanın tədris planlarına uyğun olaraq, tədris fənlərini, semestrlər üzrə kreditlərin miqdarını, təhsilverənləri və akademik məsləhətçiləri sərbəst seçmək;
-8.12.3. Akademiyanın mövcud infrastrukturundan (tədris-istehsalat, elmi tədqiqat, informasiya, mədəni-məişət, idman və sağlamlıq mərkəzlərindən, yataqxanalardan, laboratoriyalardan,kitabxanalardan və s.) istifadə etmək;[^37]
-8.12.4. ali təhsil müəssisəsini və ixtisasını dəyişmək;[^38]
+8.12.3. Akademiyanın mövcud infrastrukturundan (tədris-istehsalat, elmi tədqiqat, informasiya, mədəni-məişət, idman və sağlamlıq mərkəzlərindən, yataqxanalardan, laboratoriyalardan,kitabxanalardan və s.) istifadə etmək;[^41]
+8.12.4. ali təhsil müəssisəsini və ixtisasını dəyişmək;[^42]
 8.12.5. elmi tədqiqat fəaliyyəti ilə məşğul olmaq;
-8.12.6. həyat və sağlamlığı üçün təhlükəsiz və zərərsiz təhsil şəraiti ilə təmin olunmaq;[^39]
-8.12.7. Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada biliyinin yenidən qiymətləndirilməsini tələb etmək;[^40]
+8.12.6. həyat və sağlamlığı üçün təhlükəsiz və zərərsiz təhsil şəraiti ilə təmin olunmaq;[^43]
+8.12.7. Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada biliyinin yenidən qiymətləndirilməsini tələb etmək;[^44]
 8.12.8. təhsil prosesinin təşkilində və idarə olunmasında fəal iştirak etmək, öz fikir və mülahizələrini sərbəst ifadə etmək;
-8.12.9. Akademiyanın elmi, ictimai, sosial və mədəni həyatında, elmi cəmiyyətlərin, dərnəklərin, assosiasiyaların, birliklərin və digər təşkilatların yaradılmasında iştirak etmək, eləcə də ölkə və beynəlxalq səviyyəli belə təşkilatlara üzv olmaq;[^41]
-8.12.10. təhsillə bağlı inkişafyönlü tədbirlərdə (olimpiada, bilik yarışları, fənn müsabiqələri, konfrans, seminar, proqram və layihələrdə) iştirak etmək;[^42]
+8.12.9. Akademiyanın elmi, ictimai, sosial və mədəni həyatında, elmi cəmiyyətlərin, dərnəklərin, assosiasiyaların, birliklərin və digər təşkilatların yaradılmasında iştirak etmək, eləcə də ölkə və beynəlxalq səviyyəli belə təşkilatlara üzv olmaq;[^45]
+8.12.10. təhsillə bağlı inkişafyönlü tədbirlərdə (olimpiada, bilik yarışları, fənn müsabiqələri, konfrans, seminar, proqram və layihələrdə) iştirak etmək;[^46]
 8.12.11. şərəf və ləyaqəti aşağılayan, fiziki, mənəvi və psixoloji zorakılıq hallarından, insan hüquqlarına zidd hərəkətlərdən müdafiə olunmaq;
 8.12.12. müəyyən edilmiş qaydada Akademiyada təhsilini müvəqqəti dayandırmaq;
 8.12.13. “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada ödənişsiz psixoloji yardım almaq;
-8.12.14. bilik və bacarıqlarını təkmilləşdirmək üçün məktəbdənkənar təhsil müəssisələrinin imkanlarından istifadə etmək.[^43]
+8.12.14. bilik və bacarıqlarını təkmilləşdirmək üçün məktəbdənkənar təhsil müəssisələrinin imkanlarından istifadə etmək.[^47]
 9. Akademiyanın maliyyə-təsərrüfat fəaliyyəti
 9.1. Akademiyanın əmlakı dövlət və Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi tərəfindən onun istifadəsinə, hüquqi və fiziki şəxslər tərəfindən onun mülkiyyətinə və ya istifadəsinə verilən və bu Nizamnamədə öz əksini tapan fəaliyyəti nəticəsində əldə etdiyi əmlakdan, o cümlədən ona məxsus əqli mülkiyyət məhsullarından ibarətdir.
 9.2. Akademiya mülkiyyətində və istifadəsində olan əmlakın saxlanılması, qorunması və ondan səmərəli istifadə edilməsi üçün məsuliyyət daşıyır.
-9.3. Akademiya bu Nizamnaməyə əsasən göstərdiyi xidmətlər (təhsil, elmi tədqiqat, məsləhət-konsaltinq və digər xidmətlər) nəticəsində daşınar və daşınmaz əmlak, o cümlədən bina, avadanlıq, yeni texnologiya, nəqliyyat vasitələri və s. əldə edə bilər.[^44]
+9.3. Akademiya bu Nizamnaməyə əsasən göstərdiyi xidmətlər (təhsil, elmi tədqiqat, məsləhət-konsaltinq və digər xidmətlər) nəticəsində daşınar və daşınmaz əmlak, o cümlədən bina, avadanlıq, yeni texnologiya, nəqliyyat vasitələri və s. əldə edə bilər.[^48]
 9.4. Akademiyanın özəlləşdirilməsi qadağandır.
-9.5. Akademiya “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq ödənişli təhsil xidmətləri göstərmək, sahibkarlıq və innovasiya fəaliyyəti ilə məşğul olmaq, ianələr və könüllü yardımlar almaq hüququna malikdir. Sahibkarlıq və innovasiya fəaliyyətini təmin etmək üçün Akademiyanın nəzdində müvafiq təcrübə-istehsalat sahələri yaradıla, əlavə məşğələlər keçirilə, ödənişli əsaslarla dərnəklər, maraq kursları, sərgilər və s. təşkil oluna bilər. Akademiyanın işçilərinin səmərələşdirici təkliflərlə çıxış etmək və innovasiya fəaliyyəti ilə məşğul olmaq hüququ vardır.[^45]
+9.5. Akademiya “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq ödənişli təhsil xidmətləri göstərmək, sahibkarlıq və innovasiya fəaliyyəti ilə məşğul olmaq, ianələr və könüllü yardımlar almaq hüququna malikdir. Sahibkarlıq və innovasiya fəaliyyətini təmin etmək üçün Akademiyanın nəzdində müvafiq təcrübə-istehsalat sahələri yaradıla, əlavə məşğələlər keçirilə, ödənişli əsaslarla dərnəklər, maraq kursları, sərgilər və s. təşkil oluna bilər. Akademiyanın işçilərinin səmərələşdirici təkliflərlə çıxış etmək və innovasiya fəaliyyəti ilə məşğul olmaq hüququ vardır.[^49]
 9.6. Akademiyanın əldə etdiyi mənfəət yalnız təhsilin inkişafına, təhsilalanların və təhsilverənlərin sosial müdafiəsinə yönəldilir. Akademiya ödənişli təhsildən əldə olunan və digər büdcədənkənar vəsaitlərin xərclənməsi istiqamətlərini və işçilərin maddi həvəsləndirilməsinə ayırmaların xüsusi çəkisini sərbəst müəyyən edir, təhsilverənlərə və təhsilalanlara maddi yardımlar göstərir.
 9.7. Akademiyanın maliyyələşdirilməsi təhsilin hər səviyyəsi üzrə müəyyən edilmiş maliyyə normativlərinə əsasən həyata keçirilir. Bu normativlər hər bir təhsilalana düşən məsrəf məbləği nəzərə alınmaqla, Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir.
 9.8. Akademiya aşağıdakı mənbələrdən maliyyələşdirilir:
@@ -339,47 +339,51 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^9]: 27 fevral 2020-ci il tarixli 945 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “ADA” Universitetinin Nizamnaməsi”nin 4.10.8-ci yarımbəndində “elmi-pedaqoji işçilərinə” sözləri “işçilərinə elmi və elmi-pedaqoji fəaliyyətə görə” sözləri ilə əvəz edilmişdir.
 [^10]: 27 fevral 2020-ci il tarixli 945 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “ADA” Universitetinin Nizamnaməsi”nin 4.10.9-cu yarımbəndində “təsdiq” sözü “müəyyən” sözü ilə əvəz edilmişdir.
 [^11]: 11 iyul 2016-cı il tarixli 979 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.15.5-ci yarımbənddə “ümumi orta təhsil” sözlərindən sonra “, tam orta təhsil” sözləri əlavə edilmişdir.
-[^12]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.2.1-ci yarımbənddə “milliyyətindən” sözü “etnik mənsubiyyətindən” sözləri ilə əvəz edilmişdir.
-[^13]: 16 may 2017-ci il tarixli 1398 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.4-cü bəndində “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilmişdir.
-[^14]: 19 iyul 2019-cu il tarixli 783 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.5-ci bəndinə “müqavilələr” sözündən sonra “, Azərbaycan Respublikası Prezidentinin təsis etdiyi təhsil qrantı proqramı” sözləri əlavə edilmişdir.
-[^15]: 15 may 2017-ci il tarixli 1385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.6-cı bəndi yeni redaksiyada verilmişdir.
+[^12]: 24 aprel 2024-cü il tarixli 43 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.19.1-ci yarımbənddə “istehsalat təcrübəsi” sözləri “ixtisas üzrə təcrübə” sözləri ilə əvəz edilmişdir.
+[^13]: 24 aprel 2024-cü il tarixli 43 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.19.2-ci yarımbənddə “istehsalat” sözü “ixtisas üzrə” sözləri ilə əvəz edilmişdir.
+[^14]: 24 aprel 2024-cü il tarixli 43 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.20-ci bənddə “istehsalat təcrübəsi müdiri” sözləri “ixtisas üzrə təcrübə rəhbəri” sözləri ilə əvəz edilmişdir.
+[^15]: 24 aprel 2024-cü il tarixli 43 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.23.5-ci yarımbənddə “istehsalat” sözü “səhnə və ixtisas üzrə” sözləri ilə əvəz edilmişdir.
+[^16]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.2.1-ci yarımbənddə “milliyyətindən” sözü “etnik mənsubiyyətindən” sözləri ilə əvəz edilmişdir.
+[^17]: 16 may 2017-ci il tarixli 1398 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.4-cü bəndində “Tələbə Qəbulu üzrə Dövlət Komissiyası” sözləri “Dövlət İmtahan Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^18]: 19 iyul 2019-cu il tarixli 783 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.5-ci bəndinə “müqavilələr” sözündən sonra “, Azərbaycan Respublikası Prezidentinin təsis etdiyi təhsil qrantı proqramı” sözləri əlavə edilmişdir.
+[^19]: 15 may 2017-ci il tarixli 1385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.6-cı bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     5.6. Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi Akademiyaya qəbul planı barədə təkliflərini Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir. Azərbaycan Respublikasının Nazirlər Kabineti isə qəbul planı barədə təkliflərini Azərbaycan Respublikasının Prezidenti yanında Təhsil üzrə Komissiyaya təqdim edir. Akademiyaya qəbul planını Azərbaycan Respublikasının Prezidenti yanında Təhsil üzrə Komissiya müəyyən edir.
     1 mart 2019-cu il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 5.6-cı bəndində “qəbul planını” sözləri “müvafiq ixtisaslar üzrə tələbə qəbulunu” sözləri ilə əvəz edilmişdir.
-[^16]: 23 aprel 2018-ci il tarixli 20 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.6-cı bəndin üçüncü cümləsi yeni redaksiyada verilmişdir və dördüncü cümlə ləğv edilmişdir.
+[^20]: 23 aprel 2018-ci il tarixli 20 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.6-cı bəndin üçüncü cümləsi yeni redaksiyada verilmişdir və dördüncü cümlə ləğv edilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Təhsilalanların yekun attestasiyası Dövlət Attestasiya Komissiyası tərəfindən həyata keçirilir.
-[^17]: 21 may 2019-cu il tarixli 704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafıya Akademiyasının Nizamnaməsi’’nin 6.7-ci bəndi ləğv edilmişdir.
-[^18]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.8-ci bəndin birinci cümləsində “ali təhsil müəssisəsini bitirməsi barədə dövlət nümunəli sənəd” sözləri “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi” sözləri ilə əvəz edilmişdir.
-[^19]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.9-cu bənddə “mütəxəssis” sözündən sonra “, elmi” sözü əlavə edilmişdir.
-[^20]: 27 fevral 2020-ci il tarixli 945 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “ADA” Universitetinin Nizamnaməsi”nin 6.14-cü bəndində “2003-cü il 21 fevral tarixli 857 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələrin və elmi adların verilməsi qaydaları haqqında Əsasnamə”yə” sözləri “2019-cu il 11 iyun tarixli 728 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələr verilməsi qaydası haqqında Əsasnamə”yə və “Elmi adlar verilməsi qaydası haqqında Əsasnamə”yə” sözləri ilə əvəz edilmişdir.
-[^21]: 12 iyun 2020-ci il tarixli 1056 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.19-cu bəndində “peşə təhsili” sözləri “təhsil” sözü ilə əvəz edilmişdir.
-[^22]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.22-ci bəndində “formada dövlət nümunəli sənəd (diplom)” sözləri “formalı dövlət sənədi - diplom” sözləri ilə əvəz edilmişdir.
-[^23]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 7.5.1-ci yarımbəndində “və tətbiqi-nəzəri” sözləri “, nəzəri-metodoloji, pedaqoji-metodiki və tətbiqi” sözləri ilə əvəz edilmişdir.
-[^24]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.2-ci yarımbəndə “proqramlarının” sözündən sonra “(kurikulumların)” sözü və “etmək” sözündən sonra “, keyfiyyətli təhsil vermək” sözləri əlavə edilmişdir.
-[^25]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.5-ci yarımbənddən “şəxsi nümunəsi ilə” sözləri çıxarılsın və həmin yarımbəndə “Konstitusiyasına” sözündən əvvəl “müstəqilliyinə,” sözü əlavə edilmişdir.
-[^26]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.6-cı yarımbəndə “pedaqoji” sözündən əvvəl “etik davranış qaydalarına,” sözləri əlavə edilmişdir.
-[^27]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.8-ci yarımbəndə “çəkindirmək” sözündən sonra “, onların təhlükəsizliyinin və sağlamlığının mühafizəsində iştirak etmək” sözləri əlavə edilmişdir.
-[^28]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.9-cu yarımbənddə “aparmaq,” sözündən sonra “qabaqcıl pedaqoji təcrübə, müasir interaktiv təlim metodlarını, innovasiyaları öyrənmək və tətbiq etmək,” sözləri əlavə edilmişdir.
-[^29]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.10-cu və 8.5.11-ci yarımbəndlər yeni redaksiyada verilmişdir.
+[^21]: 21 may 2019-cu il tarixli 704 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafıya Akademiyasının Nizamnaməsi’’nin 6.7-ci bəndi ləğv edilmişdir.
+[^22]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.8-ci bəndin birinci cümləsində “ali təhsil müəssisəsini bitirməsi barədə dövlət nümunəli sənəd” sözləri “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə elektron sənəd formasında yaradılan təhsil haqqında dövlət sənədi” sözləri ilə əvəz edilmişdir.
+[^23]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.9-cu bənddə “mütəxəssis” sözündən sonra “, elmi” sözü əlavə edilmişdir.
+[^24]: 27 fevral 2020-ci il tarixli 945 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “ADA” Universitetinin Nizamnaməsi”nin 6.14-cü bəndində “2003-cü il 21 fevral tarixli 857 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələrin və elmi adların verilməsi qaydaları haqqında Əsasnamə”yə” sözləri “2019-cu il 11 iyun tarixli 728 nömrəli Fərmanı ilə təsdiq edilmiş “Elmi dərəcələr verilməsi qaydası haqqında Əsasnamə”yə və “Elmi adlar verilməsi qaydası haqqında Əsasnamə”yə” sözləri ilə əvəz edilmişdir.
+[^25]: 12 iyun 2020-ci il tarixli 1056 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.19-cu bəndində “peşə təhsili” sözləri “təhsil” sözü ilə əvəz edilmişdir.
+[^26]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 6.22-ci bəndində “formada dövlət nümunəli sənəd (diplom)” sözləri “formalı dövlət sənədi - diplom” sözləri ilə əvəz edilmişdir.
+[^27]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 7.5.1-ci yarımbəndində “və tətbiqi-nəzəri” sözləri “, nəzəri-metodoloji, pedaqoji-metodiki və tətbiqi” sözləri ilə əvəz edilmişdir.
+[^28]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.2-ci yarımbəndə “proqramlarının” sözündən sonra “(kurikulumların)” sözü və “etmək” sözündən sonra “, keyfiyyətli təhsil vermək” sözləri əlavə edilmişdir.
+[^29]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.5-ci yarımbənddən “şəxsi nümunəsi ilə” sözləri çıxarılsın və həmin yarımbəndə “Konstitusiyasına” sözündən əvvəl “müstəqilliyinə,” sözü əlavə edilmişdir.
+[^30]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.6-cı yarımbəndə “pedaqoji” sözündən əvvəl “etik davranış qaydalarına,” sözləri əlavə edilmişdir.
+[^31]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.8-ci yarımbəndə “çəkindirmək” sözündən sonra “, onların təhlükəsizliyinin və sağlamlığının mühafizəsində iştirak etmək” sözləri əlavə edilmişdir.
+[^32]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.9-cu yarımbənddə “aparmaq,” sözündən sonra “qabaqcıl pedaqoji təcrübə, müasir interaktiv təlim metodlarını, innovasiyaları öyrənmək və tətbiq etmək,” sözləri əlavə edilmişdir.
+[^33]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.5.10-cu və 8.5.11-ci yarımbəndlər yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8.5.10. attestasiyadan keçmək;
     8.5.11. Akademiyanın daxili intizam qaydalarına riayət etmək.
-[^30]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nə yeni məzmunda 8.5.12-ci və 8.5.13-cü yarımbəndlər əlavə edilmişdir.
-[^31]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.6.2-ci yarımbəndə “etmək” sözündən sonra “, təkliflər irəli sürmək” sözləri əlavə edilmişdir.
-[^32]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.6.3-cü yarımbəndə “seçmək” sözündən sonra “, tədris-metodik vəsaitlərlə təmin olunmaq” sözləri əlavə edilmişdir.
-[^33]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.6.5-ci yarımbənddə “və uyğun gəldikdə seçkili” sözləri “, seçkili” sözü ilə əvəz edilmişdir.
-[^34]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.10-cu bəndində “elmi və elmi-pedaqoji” sözləri “xüsusi elmi” sözləri ilə əvəz edilmişdir.
-[^35]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.11.4-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 8.11.5 – 8.11.7-ci yarımbəndlər əlavə olunmuşdur.
-[^36]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.1-ci yarımbəndə “dövlət” sözündən əvvəl “mənəvi-psixoloji cəhətdən sağlam pedaqoji mühitdə” sözləri əlavə edilmişdir.
-[^37]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.3-cü yarımbəndə “kitabxanalardan” sözündən əvvəl “laboratoriyalardan,” sözü əlavə edilmişdir.
-[^38]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.4-cü yarımbənddən “ali” sözü çıxarılmışdır.
-[^39]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.6-cı yarımbənddə “sağlamlıq” sözü “həyat və sağlamlığı” sözləri ilə əvəz edilmişdir.
-[^40]: 7 iyul 2020-ci il tarixli 1088 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.7-ci yarımbəndindən “Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada” sözləri çıxarılmışdır.
-[^41]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.9-cu yarımbənddə “iştirak etmək” sözləri “, elmi cəmiyyətlərin, dərnəklərin, assosiasiyaların, birliklərin və digər təşkilatların yaradılmasında iştirak etmək, eləcə də ölkə və beynəlxalq səviyyəli belə təşkilatlara üzv olmaq” sözləri ilə əvəz edilmişdir.
-[^42]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.10-cu yarımbənd aşağıdakı redaksiyada verilmişdir.
+[^34]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nə yeni məzmunda 8.5.12-ci və 8.5.13-cü yarımbəndlər əlavə edilmişdir.
+[^35]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.6.2-ci yarımbəndə “etmək” sözündən sonra “, təkliflər irəli sürmək” sözləri əlavə edilmişdir.
+[^36]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.6.3-cü yarımbəndə “seçmək” sözündən sonra “, tədris-metodik vəsaitlərlə təmin olunmaq” sözləri əlavə edilmişdir.
+[^37]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.6.5-ci yarımbənddə “və uyğun gəldikdə seçkili” sözləri “, seçkili” sözü ilə əvəz edilmişdir.
+[^38]: 21 iyul 2017-ci il tarixli 1556 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.10-cu bəndində “elmi və elmi-pedaqoji” sözləri “xüsusi elmi” sözləri ilə əvəz edilmişdir.
+[^39]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.11.4-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 8.11.5 – 8.11.7-ci yarımbəndlər əlavə olunmuşdur.
+[^40]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.1-ci yarımbəndə “dövlət” sözündən əvvəl “mənəvi-psixoloji cəhətdən sağlam pedaqoji mühitdə” sözləri əlavə edilmişdir.
+[^41]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.3-cü yarımbəndə “kitabxanalardan” sözündən əvvəl “laboratoriyalardan,” sözü əlavə edilmişdir.
+[^42]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.4-cü yarımbənddən “ali” sözü çıxarılmışdır.
+[^43]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.6-cı yarımbənddə “sağlamlıq” sözü “həyat və sağlamlığı” sözləri ilə əvəz edilmişdir.
+[^44]: 7 iyul 2020-ci il tarixli 1088 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.7-ci yarımbəndindən “Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada” sözləri çıxarılmışdır.
+[^45]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.9-cu yarımbənddə “iştirak etmək” sözləri “, elmi cəmiyyətlərin, dərnəklərin, assosiasiyaların, birliklərin və digər təşkilatların yaradılmasında iştirak etmək, eləcə də ölkə və beynəlxalq səviyyəli belə təşkilatlara üzv olmaq” sözləri ilə əvəz edilmişdir.
+[^46]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 8.12.10-cu yarımbənd aşağıdakı redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8.12.10. elmi-praktik konfransların, seminarların, yığıncaqların, görüşlərin və Akademiyanın fəaliyyət istiqamətləri ilə bağlı digər tədbirlərin keçirilməsində iştirak etmək.
-[^43]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin yeni məzmunda 8.12.11 – 8.12.14-cü yarımbəndlər əlavə edilmişdir.
-[^44]: 1 mart 2019-cu il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 9.3-cü bəndində “tədris” sözü “təhsil” sözü ilə əvəz edilmişdir.
-[^45]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 9.5-ci bəndə “sahibkarlıq” sözündən sonra “və innovasiya” sözləri əlavə olunmuşdur və yeni məzmunda ikinci və üçüncü cümlələr əlavə edilmişdir.
+[^47]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin yeni məzmunda 8.12.11 – 8.12.14-cü yarımbəndlər əlavə edilmişdir.
+[^48]: 1 mart 2019-cu il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 9.3-cü bəndində “tədris” sözü “təhsil” sözü ilə əvəz edilmişdir.
+[^49]: 5 fevral 2021-ci il tarixli 1281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bakı Xoreoqrafiya Akademiyasının Nizamnaməsi”nin 9.5-ci bəndə “sahibkarlıq” sözündən sonra “və innovasiya” sözləri əlavə olunmuşdur və yeni məzmunda ikinci və üçüncü cümlələr əlavə edilmişdir.
