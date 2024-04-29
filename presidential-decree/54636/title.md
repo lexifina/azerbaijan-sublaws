@@ -15,9 +15,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3. “Gənclər siyasəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2003-cü il 5 iyun tarixli 878 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 6, maddə 284) 2-ci hissəsi ləğv edilsin.
 4. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2013-cü il 29 oktyabr tarixli 790-IVQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2013-cü il 25 noyabr tarixli 38 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 11, maddə 1342) 3-cü hissəsi ləğv edilsin.
 5. Azərbaycan Respublikasının Nazirlər Kabineti:
-5.1. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 56-cı maddəsinin altıncı hissəsinə uyğun olaraq, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Tibbi Ərazi Bölmələrini İdarəetmə Birliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin qurumun hesabına köçürülən vəsaitdən istifadə qaydasını üç ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;
+5.1. “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununun 56-cı maddəsinin altıncı hissəsinə uyğun olaraq, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən Tibbi Ərazi Bölmələrini İdarəetmə Birliyi tərəfindən tətbiq edilən cərimələrdən toplanan və həmin qurumun hesabına köçürülən vəsaitdən istifadə qaydasını üç ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla müəyyən etsin;[^1]
 5.2. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 18 iyul 2023-cü il
 №2224
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 aprel 2024-cü il tarixli 45 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2024-cü il, “Xalq” qəzeti, 30 aprel 2024-cü il, № 87, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 392)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 aprel 2024-cü il tarixli 45 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
