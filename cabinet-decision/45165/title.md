@@ -18,6 +18,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 19 may 2020-ci il
 № 183
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 fevral 2022-ci il tarixli 54 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 mart 2022-ci il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 178)
+2. 26 aprel 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2024-cü il, “Xalq” qəzeti, 30 aprel 2024-ci il, № 87, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 483)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 aprel 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
 [^2]: 26 aprel 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
