@@ -15,11 +15,16 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 7.2. həmin mexanizmə əlavənin 2-ci hissəsinin onuncu abzasında “satınalma işlərinin planını” sözləri “satınalma planını” sözləri ilə, 4.3-cü bəndinin ikinci cümləsində isə “tender” sözü “satınalma” sözü ilə əvəz edilsin.
 8. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 8 iyul tarixli 258 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 7, maddə 889 (Cild I) ilə təsdiq edilmiş “Nəzarət markalarının alınmasına görə ödənilən vəsaitlərin dövlət büdcəsinə daxil olmasına nəzarət edilməsi və uçotunun aparılması Qaydası”nın 2.2-ci bəndinin birinci cümləsində “16-cı maddəsinə” sözləri “44-cü maddəsinə” sözləri ilə əvəz edilsin.
 9. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 18 dekabr tarixli 564 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 12 (II kitab), maddə 2512 (Cild I) ilə təsdiq edilmiş 1 nömrəli əlavə - “İnzibati xəta haqqında iş üzrə icraat zamanı götürülmüş tez xarab olan mallar barəsində sərəncam verilməsi Qaydası”nın 2.9-cu bəndində “müsabiqə” sözü “satınalmalar” sözü ilə, “podratçı təşkilat” sözləri isə “təchizatçı” sözü ilə əvəz edilsin.
-10. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 10 mart tarixli 86 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 3, maddə 347 (Cild I) ilə təsdiq edilmiş “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti Aparatının işçilərinin sosial müdafiəsinin gücləndirilməsi, maddi stimullaşdırılması məqsədilə Aparatın hesabına köçürülən büdcədənkənar vəsaitlərdən istifadə Qaydası”nın 2.1.2-ci yarımbəndi ləğv edilsin.
+10. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 10 mart tarixli 86 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 3, maddə 347 (Cild I) ilə təsdiq edilmiş “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti Aparatının işçilərinin sosial müdafiəsinin gücləndirilməsi, maddi stimullaşdırılması məqsədilə Aparatın hesabına köçürülən büdcədənkənar vəsaitlərdən istifadə Qaydası”nın 2.1.2-ci yarımbəndi ləğv edilsin.[^2]
 11. Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 17 avqust tarixli 310 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022, № 8, maddə 997 (Cild I) ilə təsdiq edilmiş “Enerji menecment sisteminə dair Tələblər”in 3.7.7-ci yarımbəndində “malgöndərənlərə (podratçılara)” sözləri “təchizat-çılara” sözü ilə əvəz edilsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 23 yanvar 2024-cü il
 № 38
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 fevral 2024-cü il tarixli 96 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 25 fevral 2024-ci il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 228)
+2. 26 aprel 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2024-cü il, “Xalq” qəzeti, 30 aprel 2024-ci il, № 87)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 aprel 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
+[^2]: 23 fevral 2024-cü il tarixli 96 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10-cu bənd ləğv edilmişdir.
