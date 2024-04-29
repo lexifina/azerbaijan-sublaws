@@ -29,6 +29,10 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 09 iyun 2008-ci il
 № 132
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 29 mart 2022-ci il, № 62)
+2. 26 aprel 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2024-cü il, “Xalq” qəzeti, 30 aprel 2024-ci il, № 87, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 483)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10-cu bənd ləğv edilmişdir.
 [^2]: 26 aprel 2024-cü il tarixli 232 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 15-ci bənd ləğv edilmişdir.
