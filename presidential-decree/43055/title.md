@@ -7,7 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının “Azərbaycan Respublikasının 1994-cü il 8 fevral tarixli 782 nömrəli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikasının Konsul Nizamnaməsi”ndə, “Xüsusi mühafizə olunan təbiət əraziləri və obyektləri haqqında”, “Dövlət rüsumu haqqında”, “Baytarlıq haqqında”, “Ekoloji təmiz kənd təsərrüfatı haqqında” və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
-2. Müəyyən edilsin ki, Azərbaycan Respublikasının 1994-cü il 8 fevral tarixli 782 nömrəli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikasının Konsul Nizamnaməsi”nin 93-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi həyata keçirirlər.
+2. Müəyyən edilsin ki, Azərbaycan Respublikasının 1994-cü il 8 fevral tarixli 782 nömrəli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikasının Konsul Nizamnaməsi”nin 93-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi və Azərbaycan Respublikasının Qida Təhlükəsizliyi Agentliyi həyata keçirirlər.[^1]
 3. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 22 noyabr tarixli 316 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 11, maddə 1011; 2008, № 8, maddə 718; 2009, № 8, maddə 630; 2010, № 3, maddə 186; 2015, № 7, maddə 841; 2018, № 4, maddə 672, № 12 (I kitab), maddə 2553) aşağıdakı dəyişikliklər edilsin:
 3.1. 2.1-ci bənd aşağıdakı redaksiyada verilsin:
 “2.1. “Baytarlıq haqqında” Azərbaycan Respublikası Qanununun 13.1.5-ci maddəsində, 14.1-ci maddəsinin birinci cümləsində, 16.2-ci, 18.3-cü maddələrində, 21.1-ci maddəsinin ikinci cümləsində, 21.2-ci maddəsinin birinci cümləsində (ikinci halda), 21.4-cü maddəsində, 21.5-ci maddəsinin birinci cümləsində (birinci halda), 24.1-ci, 33.9-cu, 36.1-ci maddələrində, 36.3-cü maddəsinin ikinci cümləsində, 36.6-cı maddəsində, 39.4-cü maddəsinin birinci (hər üç halda) və ikinci cümlələrində, 39.5-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;”;
@@ -25,3 +25,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 2 avqust 2019-cu il
 № 803
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+29 aprel 2024-cü il tarixli 48 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2024-cü il, “Azərbaycan” qəzeti, 30 aprel 2024-cü il, № 87, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 395)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 aprel 2024-cü il tarixli 48 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
