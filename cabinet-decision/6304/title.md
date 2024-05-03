@@ -6857,7 +6857,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 29 | Ərpə qarşı maddələrin istehsalında fosfat bişmə və soyudulma bölmələrində bilavasitə məşğul olan mütəxəssislər | 6
 30 | Refrijerator qatranlarının (seksiya və vaqonlarının) mexaniki, dizel və soyuducu qurğularının mexaniki | 6
 31 | Qatar dispetçeri | 6
- | B. Metropolitenin istismarı Tunellərdə yalnız gecə vaxtı daimi işlər
+ | B. Metropolitenin istismarı Tunellərdə yalnız gecə vaxtı yerinə yetirilən daimi işlər[^1]
 32 | Dəmir yolu nəqliyyatı və metropoliten müəssisələrinin briqadiri (azad) | 6
 33 | Ekskalator tutacaqlarının təmirində məşğul olan rezin məmulatlarının vulkanizatorçusu və təmirçisi | 6
 34 | Drenajçı | 6
@@ -6879,7 +6879,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 50 | Böyük usta, usta, usta köməkçisi | 6
  | Böyük elektrik mexaniki, elektrik mexaniki
 51 | Geodezik-markşeyder işlərində məşğul olan mühəndislər, texniklər | 6
- | Gecə də daxil olmaqla gündüz vaxtı və növbələrdə işlər
+ | Gecə vaxtı və çoxnövbəli iş rejimində yerinə yetirilən işlər[^2]
 52 | Tuneldə daimi iş zamanı nasos qurğularına xidmət ilə məşğul olan kameronçu | 6
 53 | Tuneldə metropolitenin stansiya və tunel avadanlığının təmiri və onlara xidmət ilə məşğul olan rəngsaz, malaçəkən, elektrik çilingəri | 6
 54 | Yer altında yerləşən dizel elektrik stansiyalarına xidmət ilə məşğul olan daxiliyanma mühərriklərinin maşinisti (həmçinin maşinist köməkçisi kimi işləyən), elektrik avadanlığına xidmət üzrə elektrik montyoru, elektrik avadanlığının təmiri üzrə elektrik montyoru, elektrik avadanlığının təmiri üzrə elektrik çilingəri, təmirçi-çilingər | 6
@@ -6915,7 +6915,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 82 | Daima tunel işlərində eskalatorun təmiri ilə məşğul olan elektrik mexaniki | 6
 83 | Tuneldə metalkonstruksiyalara xidmət və onların təmiri ilə məşğul olan elektrik mexaniki; sanitar-texniki avadanlığa xidmət ilə məşğul olan elektrik mexaniki | 6
 84 | Dartı yarımstansiyalarında civə düzləndiriciləri otağında daima işləyən elektrik mexaniki | 6
- | Metropoliten xətlərinin yerüstü istismarı üzrə gecə vaxtı daimi iş
+ | Metropoliten xətlərinin yerüstü istismarı üzrə gecə vaxtı yerinə yetirilən daimi iş[^3]
 85 | Elektrik nəqliyyat vasitələrinə baxış, onların təmiri və yığışdırılması üzrə fəhlələr | 6
 86 | SMB və rabitə tikintilərinə, yollara xidmət və onların təmiri üzrə fəhlələr | 6
 87 | Depoda elektrik nəqliyyatı vasitələrinin aşağı hissələrinin üfürülməsi ilə məşğul olan nəqliyyat vasitələrinin təmiri üzrə çilingər | 6
@@ -7059,7 +7059,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 2 | Ekspedisiya maşınlarında bilavasitə işləyən rabitə operatoru | 6
 3 | Köçürmə nəzarəti borusunda hesablayıcı-qeydedici maşınlarda bilavasitə işləyən rabitə operatoru | 6
 4 | Radioötürücü və radiolokasiya qurğuları quraşdırılmış yerlərdə bilavasitə işləyən köməkçi (1 kvt-a qədər gücə malik olan radiostansiyalardan başqa) | 6
-5 | Radiomərkəz, radiostansiya, radiobüro, eləcə də nəzarət stansiyaları və pelenqator məntəqələrində radio proqramlarının siqnallarına nəzarət, onların müşahidə və qəbulu ilə bilavasitə məşğul olan işçilər[^1] | 6
+5 | Radiomərkəz, radiostansiya, radiobüro, eləcə də nəzarət stansiyaları və pelenqator məntəqələrində radio proqramlarının siqnallarına nəzarət, onların müşahidə və qəbulu ilə bilavasitə məşğul olan işçilər[^4] | 6
 6 | Daima rabitənin yeraltı obyektlərində işləyən işçilər | 6
 7 | Radioaktiv maddə və ionlaşdırıcı şüa mənbələrinin nəqliyyatla daşınması və qorunması ilə bilavasitə məşğul olan işçilər | 6
 8 | Stasionar rabitə müəssisələri, poçt vaqonları və mətbəələrin nəzdindəki qəzet-jurnal ekspedisiyalarında çap əsərlərinin, poçt və teleqraf göndərişlərinin növlərə ayrılması ilə məşğul olan poçt göndəriciləri və çap əsərlərinin növləyicisi | 6
@@ -7072,7 +7072,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 15 | Bütün sistemli aparatlarda bilavasitə işləyən fotooperator | 6
 16 | Şəhərlərarası, eləcə də məlumat, nəzarət stollarının və bu stansiyaların sifariş stolları telefon danışıqlarının birləşdirilməsini həyata keçirmək üzrə işlərdə bilavasitə məşğul olan şəhərlərarası telefon stansiyaları və danışıq məntəqələrində işləyən şəhərlərarası telefon əlaqəsinin telefonçusu | 6
 17 | 100-dən az abunəçisi olmayan kommutator və 20-dən az birləşdirici xətləri olmayan ötürücü stollara, eyni zamanda 100-dən az abunəçi daxil edilməyən şəhərlərarası əlaqə kanalları daxil edilmiş kommutatorlara xidmət edən yerli telefon rabitəsinin telefonçusu | 6
-18 | 250-dən az olmayan abunəçilərə malik telefon stansiyalarının nəzarət, yoxlama və məlumat stollarına xidmət edən yerli telefon rabitəsinin telefonçusu[^2] | 6
+18 | 250-dən az olmayan abunəçilərə malik telefon stansiyalarının nəzarət, yoxlama və məlumat stollarına xidmət edən yerli telefon rabitəsinin telefonçusu[^5] | 6
 19 | Avtomat telefon stansiyalarında (ATS-də) işləyən, şəhər telefon şəbəkəsi məlumat xidmətinin telefonçusu | 6
 20 | Rabitənin xətli təsərrüfatı üçün sütun, travers və əlavələrin antiseptiklərlə hopdurulmasında bilavasitə məşğul olan rabitənin kanalizasiya tikililərinin elektrik montyoru, telefon əlaqəsi və radiofikasiyanın xətli tikililərinin elektrik montyoru və köməkçi fəhlə | 6
 21 | Quyu və kollektorlarda qurğuşunlu kabelin çəkilməsi ilə məşğul olan, rabitənin kanalizasiya tikilisinin elektrik montyoru, telefon əlaqəsi və radiofikasiyanın xətli tikililərinin elektrik montyoru və köməkçi fəhlə | 6
@@ -7182,7 +7182,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | b) kinosurətçıxarıcı fabriklərdə, subtitrli emalatxanalarda, kinobazalarda, kinofilmlərin prokatı üzrə şöbələrdə (məntəqələrdə) | 6
 22 | Sellüloidin cilalanmasında məşğul olan plastmasdan olan məmulatların naxışlayıcısı | 6
 23 | Tamaşa zalında idarəetmə pultu arxasında 6 saatdan az olmayaraq gündəlik işlə məşğul olan kinoqurğunun idarəetmə pultunun operatoru | 6
-24 | Televiziya proqramlarında, kinoçəkilişlərdə məşğul olan işıqlandırıcı[^3] | 6
+24 | Televiziya proqramlarında, kinoçəkilişlərdə məşğul olan işıqlandırıcı[^6] | 6
 25 | Bütün növ çaplar üçün rəng müəyyənləşdiricilərinin qeydləri əsasında rəng və işıq pasportunun düzəldilməsi ilə məşğul olan rəngin və işığın müəyyənedicisi | 6
 26 | Kinoplyonkanın dəliklənməsində məşğul olan kinofotomaterialların haşiyələyicisi | 6
 27 | Subtitrlərin çap edilməsi üzrə işlərin yerinə yetirilməsində məşğul olan subtitrləməni çap edən | 6
@@ -7210,7 +7210,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 44 | Film surətlərinin qablaşdırılması ilə məşğul olan qablaşdırıcı-bağlamalaşdırıcı | 6
 45 | Pavilyonlarda hündürlükdə işlərlə məşğul olan dekorasiyaların quraşdırıcısı | 6
 46 | Kinoplyonkanın işlənib hazırlanması ilə məşğul olan işığın və rəngin quraşdırıcısı | 6
-47 | Televiziya proqramları işığının quraşdırılması ilə məşğul olan işıqlandırıcı[^4] | 6
+47 | Televiziya proqramları işığının quraşdırılması ilə məşğul olan işıqlandırıcı[^7] | 6
 48 | Aşağıdakı işlərdə məşğul olan film yoxlayıcısı:
  | a) kinostudiyalarda və televiziyada | 6
  | b) kinosurətçıxarıcı fabriklərdə, subtitr emalatxanalarında və kinofilmlərin prokatı üzrə kinobazalarında, şöbələrdə (məntəqələrdə) | 6
@@ -7219,7 +7219,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 51 | Natrium-sulfid tətbiq edilməklə gümüşün regenerasiyasında məşğul olan elektrolizləyici | 6
 52 | Plyonkanın işlənib hazırlanması sexlərində və pavilyonlarda dekorasiya asılan tirlərə quraşdırılmış elektrik avadanlığına xidmət üzrə elektrik montyoru | 6
 53 | Aparat-studiya kompleksinin, radiomərkəzlərin səyyar televiziya stansiyalarının (telemərkəzlərin) bilavasitə texniki-istismar xidməti ilə məşğul olan mühəndislər, böyük elektrik-mexaniki, rabitə elektrik-mexaniki, texniklər, televiziya avadanlığına xidmət üzrə mexanik, kinoteleviziya avadanlığına xidmət üzrə mexanik, videoçəkilişin operatoru, həmçinin ekrana vizual müşahidə ilə bilavasitə məşğul olan texniki nəzarət qruplarının işçiləri | 6
-54 | Televiziya və radio proqramlarında səs nəzarəti, müşahidəsi və səsin qəbulu ilə bilavasitə məşğul olan işçilər[^5] | 6
+54 | Televiziya və radio proqramlarında səs nəzarəti, müşahidəsi və səsin qəbulu ilə bilavasitə məşğul olan işçilər[^8] | 6
 55 | Kimyəvi maddə anbarlarının müdiri | 6
 56 | Oyun kostyumlarının saxlanması üzrə anbarların müdiri | 6
 57 | Mühəndis-optik | 6
@@ -7233,9 +7233,9 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 65 | Plyonkanın işlənib hazırlanması sexində çalışan mühəndislər, texnoloqlar, növbə rəisi, böyük usta, usta, sex rəisi və sex rəisinin müavini | 6
 66 | Operator çəkilişləri və plyonkanın işlənib hazırlanması sexinin sınaq nəzarət laboratoriyaları üçün yalnız işıq filtrlərinin düzəldilməsi üçün operator sexinin nəzarət-sınaq laboratoriyası və sintetik materiallar laboratoriyasının mühəndisi, mühəndis-texnik, texnik-laborantları | 6
 67 | Tryukmaşını və dezanamorflama qurğusunda çəkiliş texnikasına xidmət üzrə texnik | 6
-68 | Televiziya və radio proqramları üzrə diktor[^6] | 6
-69 | Televiziya və radio proqramlarında səs rejissoru[^7] | 6
-70 | Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin lentəyazma studiyalarında işləyən səs rejissoru[^8] | 6
+68 | Televiziya və radio proqramları üzrə diktor[^9] | 6
+69 | Televiziya və radio proqramlarında səs rejissoru[^10] | 6
+70 | Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin lentəyazma studiyalarında işləyən səs rejissoru[^11] | 6
 71 | Neqativ və pozitivin quraşdırılmasında çalışan quraşdırıcı, assistent, kinorejissor | 6
 72 | Geniş ekranlı filmlərin və mikroçəkilişlərin dezanamorflanması üçün tryukmaşınlarda və maşınlarda, yalnız cizgi filmlərinin çəkilişi ilə bağlı işlərdə məşğul olan operator və operator assistenti | 6
 73 | Yalnız cizgi filmləri işlərində məşğul olan rəssam | 6
@@ -7349,7 +7349,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 38 | Kömür tozunun isti preslənməsi ilə daima məşğul olan elektrik kömürü məmulatlarının presləyicisi | 6
 39 | Termitin hazırlanması ilə məşğul olan termit qaynağının qaynaqçısı | 6
 40 | Yalnız gecə vaxtı tramvay yol oxlarının və yol konstruksiyalarının hazırlanması, qaynağı, quraşdırılması, təmiri ilə məşğul olan təmirçi-çilingər | 6
-41 | Daima gecə vaxtı işlərdə məşğul olan kontakt şəbəkəsinin elektrik montyoru | 6
+41 | Daima gecə vaxtı yerinə yetirilən işlərdə məşğul olan kontakt şəbəkəsinin elektrik montyoru[^12] | 6
 42 | İstilikölçən cihazların və avtomatikanın təmiri, sazlanması və yoxlanması ilə daima məşğul olan releçi-elekrik montyoru | 6
  | Şəhərlərin və fəhlə qəsəbələrinin sanitar təmizliyi
 43 | Natəmizliklərin, qoxumuş zibilin, heyvan cəsədlərinin daşınması, eləcə də 1,5-dən artıq tonnajlarda süpürüb-yığışdırıcı və assenizasiya maşınlarında məşğul olan avtomobil sürücüsü | 6
@@ -7426,7 +7426,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | a) un, xardal, istiot olan | 6
  | b) duz, paxla, dən, şəkər və yarma olan | 6
  | XXXVII . Səhiyyə
- | Yoluxucu, göbələkli və vərəmli xəstələr üçün (vərəmə qarşı) müalicə-profilaktika müəssisələri, şöbələri, palataları, kabinetləri; sanator-meşə məktəbləri və internat məktəbləri, uşaq evləri, uşaq bağçaları (qrupları), körpələr evi (qrupları), körpələr evi-bağçalar (qruplar) və xroniki dizenteriya xəstəliyi olan uşaq evləri (qrupları); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələri); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün tədris məktəbləri[^9]
+ | Yoluxucu, göbələkli və vərəmli xəstələr üçün (vərəmə qarşı) müalicə-profilaktika müəssisələri, şöbələri, palataları, kabinetləri; sanator-meşə məktəbləri və internat məktəbləri, uşaq evləri, uşaq bağçaları (qrupları), körpələr evi (qrupları), körpələr evi-bağçalar (qruplar) və xroniki dizenteriya xəstəliyi olan uşaq evləri (qrupları); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələri); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün tədris məktəbləri[^13]
  | Müəssisələrdə və şöbələrdə xəstələrə bilavasitə xidmət edən işçilər (o cümlədən əmək-müalicə emalatxanalarında və yardımçı kənd təsərrüfatında)
 1 | Həkim (o cümlədən şöbənin, kabinetin, laboratoriyaların həkimi-rəhbəri) | 6
 2 | Müntəzəm şəkildə rentgen-diaqnostika müayinəsini həyata keçirən həkim-ftiziatr | 6
@@ -7450,7 +7450,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 20 | Daima bu müəssisələrdə fizioterapiya, digər aparatlara və tibbi avadanlığa xidmət edən, onların təmiri üzrə texnik və elektrik mexaniki | 6
  | Cüzama qarşı müəssisələr və struktur bölmələri
 21 | Cüzam əleyhinə müəssisələrin klinik və təsərrüfat həyətinin işçiləri | 18
- | Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələr)[^10]
+ | Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələr)[^14]
  | Müəssisələrdə və şöbələrdə xəstələrə bilavasitə xidmət edən işçilər (o cümlədən əmək-müalicə emalatxanalarında və yardımçı kənd təsərrüfatında)
 22 | Rəhbər həkim, onun müavini - həkim, baş tibb bacısı(normalaşdırılmamış iş günü ilə) | 18
 23 | Həkim (o cümlədən həkim - şöbələrin, kabinetin rəhbəri), həkim-laborantdan başqa | 24
@@ -7535,7 +7535,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 95 | Həkim-məhkəmə-tibb eksperti (o cümlədən şöbənin, bölmənin rəhbəri) | 6
 96 | Meyit və meyit materialları ilə iş üzrə kiçik və orta tibbi heyət | 6
 97 | Ambulatoriyada işləyən tibb bacısı, feldşer, tibb qeydiyyatçısı və sanitar | 6
- | Sanitariya-epidemioloji xidmət müəssisələri[^11]
+ | Sanitariya-epidemioloji xidmət müəssisələri[^15]
 98 | Sanitariya-profilaktika və epidemiyaya qarşı tədbirlərin aparılması üzrə işlərdə bilavasitə məşğul olan işçilər | 6
 99 | Həkim-epidemioloq, həkim-parazitoloq, sanitar həkim (bütün adlarda), entomoloq, həmçinin onların köməkçiləri; bioloq, zooloq, dezinfektor və təlimatçı dezinfektor, laborant, həkim-laborant | 6
 100 | Bakterioloji, parazitoloji, virusoloji və immunoloji laboratoriyaların (bölmələrin) həkimi (o cümlədən həkim-rəhbər), orta və kiçik tibbi heyət, həkim-bakterioloq, həkim-virusoloq, həkim-immunoloq, bakte-riologiya, virusologiya, immunologiya, parazitologiya üzrə laborant | 6
@@ -7572,7 +7572,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 127 | Laborant, tibbi zəlilərin yetişdiricisi, yuyucu, qablaşdırıcı-bağlamalaşdırıcı, istehsalat sahələrini yığışdıran | 6
  | Qanköçürmə stansiyaları və şöbələri
 128 | Qanın, qan preparatlarının və qan əvəzedicilərinin tədarükü, emalı və qurudulması üzrə işlərdə məşğul olan bokslanmış cərrahiyyə otaqlarının və boksların işçiləri | 6
- | Aptek müəssisələri (həmçinin tibb və sosial təminat müəssisələrinin ştatlarında olanlar)[^12]
+ | Aptek müəssisələri (həmçinin tibb və sosial təminat müəssisələrinin ştatlarında olanlar)[^16]
 129 | Dərmanların hazırlanması və nəzarəti üzrə bilavasitə işləyən müalicə-profilaktika müəssisəsinin aptek şöbəsinin və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin aptek şöbələrinin müdiri (rəisi) və onun müavini | 6
 130 | İstehsalat vəzifələrini yerinə yetirməkdən azad olmayan şöbənin (bölmənin) müdiri və onun müavini | 6
 131 | Aptek məntəqəsinin, aptek mağazasının müdiri | 6
@@ -7608,7 +7608,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Tibbi ayıltma məntəqələri
 155 | Həkim | 6
 156 | Orta və kiçik tibbi heyət | 6
- | Tibb, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri[^13]
+ | Tibb, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri[^17]
 157 | Barokameralarda və kessonlarda işləyən həkim, orta tibbi heyət | 12
 158 | Müalicəvi barokameralarda bilavasitə işləyən mühəndis-texniki işçilər | 12
 159 | Qapalı zöhrəvi stasionarların həkimi, orta tibbi heyəti | 12
@@ -7624,8 +7624,8 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 169 | Stasionar doğum evində, doğum şöbəsində (palatalarda) işləyən mama, tibb məntəqəsinin, lazaretin, feldşer-mama məntəqəsinin maması; feldşer-mama məntəqəsinin feldşeri; müstəqil sahədə işləyən və feldşer məntəqəsinin feldşer funksiyalarını yerinə yetirən hərbi hissənin feldşeri | 6
 170 | Neft çıxarılmasının süni adalarındakı ambulatoriyalarda və sağlamlıq bölmələrində həkim, orta və kiçik tibbi heyət | 6
 171 | Tibb və sosial təminat müəssisələrinin uşaq stasionarlarının (şöbələrin, palataların və qrupların) orta və kiçik tibbi heyəti, körpələr evlərinin və körpələr evi-uşaq bağçalarının qrup tibb heyəti | 6
-172 | Uşaq tibb (qeyri-stasionar) müəssisələrinin (şöbə, kabinetlər) kiçik tibbi heyəti[^14] | 6
-173 | Tibb, təhsil və sosial təminat tibb müəssisələrinin orta tibbi heyəti[^15] | 6
+172 | Uşaq tibb (qeyri-stasionar) müəssisələrinin (şöbə, kabinetlər) kiçik tibbi heyəti[^18] | 6
+173 | Tibb, təhsil və sosial təminat tibb müəssisələrinin orta tibbi heyəti[^19] | 6
 174 | Tibb və sosial təminat müəssisələrinin stasionarlarının, eləcə də zərərli əmək şəraiti ilə bağlı bütün işçilər üçün əlavə məzuniyyət müəy-yənləşdirilmiş sexlərin səhiyyə və tibb məntəqələrinin kiçik tibbi heyəti | 6
 175 | Protezləmə üzrə tibbi şöbə və stasionarların kiçik tibbi heyəti | 6
 176 | İş ili ərzində aşağıdakı çaparaq saatlar zamanı həkim, feldşer və tibb bacısı:
@@ -7635,14 +7635,14 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | 401 saatdan 500 saata kimi | 24
  | 500 saatdan yuxarı | 30
 177 | Dəmir yol nəqliyyatında səyyar feldşer | 6
-178 | Psixikası pozulmadan fiziki cəhətdən pozuntusu və ya dayaq hərəkət apa-ratı pozulmaqla mərkəzi sinir sisteminin zədələnmələri olan uşaqlar üçün müalicə-profilaktika, sosial təminat (şöbələrinin, qrupların) təhsil müəssisələrinin (qrupların) həkimi, orta və kiçik tibbi heyəti[^16] | 6
-179 | Müalicə-profilaktika müəssisələrində və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində onurğa beyni və onurğa sütunu zədəli xəstələr üçün (spinal xəstələr) şöbələrin və palataların həkimi, orta və kiçik tibbi heyəti, eləcə də bu xəstələrə xidmətlə məşğul olan mədəni-kütləvi işlər üzrə təlimatçı[^17] | 6
+178 | Psixikası pozulmadan fiziki cəhətdən pozuntusu və ya dayaq hərəkət apa-ratı pozulmaqla mərkəzi sinir sisteminin zədələnmələri olan uşaqlar üçün müalicə-profilaktika, sosial təminat (şöbələrinin, qrupların) təhsil müəssisələrinin (qrupların) həkimi, orta və kiçik tibbi heyəti[^20] | 6
+179 | Müalicə-profilaktika müəssisələrində və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində onurğa beyni və onurğa sütunu zədəli xəstələr üçün (spinal xəstələr) şöbələrin və palataların həkimi, orta və kiçik tibbi heyəti, eləcə də bu xəstələrə xidmətlə məşğul olan mədəni-kütləvi işlər üzrə təlimatçı[^21] | 6
 180 | Müalicə profilaktika müəssisələrində mənbəli, kameralı və profilaktiki dezinfeksiyalar, deratizasiyalarda məşğul olan dezinfektor | 6
 181 | Yanıq şöbələrinin (palatalarının) orta tibbi heyəti | 6
 182 | Plitələr və avtoklavlar qarşısında işləyən, süd mətbəxinin tibb bacısı (dieta üzrə) və sanitar qadını | 6
 183 | Bokslarda işləyən, qanın yığılması və emalı üzrə həkim, orta və kiçik tibb heyəti və preparator | 6
-184 | Meyit qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması ilə məşğul olan laboratoriyaların, şöbələrin və bölmələrin işçiləri[^18] | 6
-185 | Ümumi tipli ahıllar və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin həkimi və orta tibbi heyəti[^19] | 6
+184 | Meyit qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması ilə məşğul olan laboratoriyaların, şöbələrin və bölmələrin işçiləri[^22] | 6
+185 | Ümumi tipli ahıllar və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin həkimi və orta tibbi heyəti[^23] | 6
 186 | Sosial təminat sistemi müəssisələrinin əmək üzrə təlimatçısı:
  | a) vərəm | 6
  | b) ruhi xroniki | 18
@@ -7671,7 +7671,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | b) iş yerində fəallığı II sinif işlərə müvafiq olan | 12
  | c) iş yerində fəallığı I sinif işlərə müvafiq olan | 18
 10 | Təbii və süni radon vannalarının hazırlanması və onlara xidmət ilə bilavasitə məşğul olan işçilər | 6
- | Qeyd. Müəssisə və idarələrin rəhbərliyi işin sinfini yerli həmkarlar təşkilatları ilə birgə dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri ilə razılaşdırmaqla qüvvədə olan radioaktiv maddələrlə və digər ion-şüalanma mənbələri ilə işlərin əsas sanitar qaydalarında nəzərdə tutulmuş tələblərə uyğun olaraq təyin edirlər.[^20]
+ | Qeyd. Müəssisə və idarələrin rəhbərliyi işin sinfini yerli həmkarlar təşkilatları ilə birgə dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri ilə razılaşdırmaqla qüvvədə olan radioaktiv maddələrlə və digər ion-şüalanma mənbələri ilə işlərin əsas sanitar qaydalarında nəzərdə tutulmuş tələblərə uyğun olaraq təyin edirlər.[^24]
  | XXXIX. Laboratoriyalar, elmi-tədqiqat laboratoriyaları, institutlar, idarə və təşkilatlar, tədris ocaqlarının laboratoriyaları
 1 | Laborant və preparator mühəndis, texnik, kimyaçı, usta, böyük laborant, böyük mühəndis, böyük texnik, böyük usta, aparatçı, böyük və kiçik elmi işçi, aparıcı elmi işçi, elmi işçi, laboratoriya müdiri və onun müavini, bioloq, biofizik, biokimyaçı, tibbi həkim, baytar həkimi, zooloq, zootexnik, kiçik və orta tibbi heyət, provizor, farmakoloq, entomoloq, mikoloq, mikrobioloq, məhkəmə tibb eksperti:
  | a) xəstəliktörədici mikrob, virus və aktinomisetlərlə, heyvan və buğumayaqlılarla yoluxmuş xəstəliktörədici mikrob, virus, toksoplazmalarla ümumi sahələrdə və bokslarda, eləcə də yoluxucu xəstəlikləri olan ifrazat və qanın tədqiqatı üzrə işləri həyata keçirənlər (xəstəliktörədici mikrob, viruslara aiddir:
@@ -8134,28 +8134,35 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 7. 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 may 2021-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 424)
 8. 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1198)
 9. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31)
+10. 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 may 2024-cü il, “Xalq” qəzeti, 5 may 2024-cü il, № 92)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 5-ci bəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
-[^2]: 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 17-ci bəndində “abonenti” sözü “abunəçisi” sözü ilə, “abonent” sözü “abunəçi” sözü ilə, 18-ci bənddə isə “abonentlərə” sözü “abunəçilərə” sözü ilə əvəz edilmişdir.
-[^3]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 24-cü bəndində “Televerilişlərdə” sözü “Televiziya proqramlarında” sözləri ilə əvəz edilmişdir.
-[^4]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 47-ci bəndində “verilişləri” sözü “proqramları” sözü ilə əvəz edilmişdir.
-[^5]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 54-cü bəndində “Radiotelemərkəz (telemərkəzlər) və teleradio şirkətlərində radioverilişlərin” sözləri “Televiziya və radio proqramlarında” sözləri ilə əvəz edilmişdir.
-[^6]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 68-ci bəndində “Televiziya və radioverilişləri üzrə televiziya və radioverilişləri diktoru” sözləri “Televiziya və radio proqramları üzrə diktor” sözləri ilə əvəz edilmişdir.
-[^7]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 69-cu bəndində “radioverilişlərində” sözü “radio proqramlarında” sözləri ilə əvəz edilmişdir.
-[^8]: 2 may 2006-cı il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın XXXIII fəslinin 70-ci bəndində “Mədəniyyət” sözü “Mədəniyyət və Turizm” sözləri ilə əvəz edilmişdir.
+[^1]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Tunellərdə yalnız gecə vaxtı daimi işlər” hissəsinin adına “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
+[^2]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Gecə də daxil olmaqla gündüz vaxtı və növbələrdə işlər” hissəsinin adı yeni redaksiyada deyilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Gecə də daxil olmaqla gündüz vaxtı və növbələrdə işlər
+[^3]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Metropoliten xətlərinin yerüstü istismarı üzrə gecə vaxtı daimi iş” hissəsinin adına “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
+[^4]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 5-ci bəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
+[^5]: 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 17-ci bəndində “abonenti” sözü “abunəçisi” sözü ilə, “abonent” sözü “abunəçi” sözü ilə, 18-ci bənddə isə “abonentlərə” sözü “abunəçilərə” sözü ilə əvəz edilmişdir.
+[^6]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 24-cü bəndində “Televerilişlərdə” sözü “Televiziya proqramlarında” sözləri ilə əvəz edilmişdir.
+[^7]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 47-ci bəndində “verilişləri” sözü “proqramları” sözü ilə əvəz edilmişdir.
+[^8]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 54-cü bəndində “Radiotelemərkəz (telemərkəzlər) və teleradio şirkətlərində radioverilişlərin” sözləri “Televiziya və radio proqramlarında” sözləri ilə əvəz edilmişdir.
+[^9]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 68-ci bəndində “Televiziya və radioverilişləri üzrə televiziya və radioverilişləri diktoru” sözləri “Televiziya və radio proqramları üzrə diktor” sözləri ilə əvəz edilmişdir.
+[^10]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 69-cu bəndində “radioverilişlərində” sözü “radio proqramlarında” sözləri ilə əvəz edilmişdir.
+[^11]: 2 may 2006-cı il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın XXXIII fəslinin 70-ci bəndində “Mədəniyyət” sözü “Mədəniyyət və Turizm” sözləri ilə əvəz edilmişdir.
     26 oktyabr 2020-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin 70-ci hissəsindən “və Turizm” sözləri çıxarılmışdır.
-[^9]: 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «İstehsalat, peşə və vəzifələrin adı» sütununda «XXXVII. Səhiyyə» bölməsinin mətnində «əlillər» sözündən sonra «(sağlamlıq imkanları məhdud uşaqlar)» sözləri əlavə edilmişdir.
+[^12]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXV. Mənzil-kommunal təsərrüfatı və əhaliyə məişət xidməti” bölməsinin “Şəhər elektrik nəqliyyatının istismar müəssisələri” hissəsinin 41-ci bəndinə “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
+[^13]: 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «İstehsalat, peşə və vəzifələrin adı» sütununda «XXXVII. Səhiyyə» bölməsinin mətnində «əlillər» sözündən sonra «(sağlamlıq imkanları məhdud uşaqlar)» sözləri əlavə edilmişdir.
     7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoluxucu, göbələkli və vərəmli xəstələr üçün (vərəmə qarşı) müalicə-profilaktika müəssisələri, şöbələri, palataları, kabinetləri; sanator-meşə məktəbləri və internat məktəbləri, uşaq evləri, uşaq bağçaları (qrupları), körpələr evi (qrupları), körpələr evi-bağçalar (qruplar) və xroniki dizenteriya xəstəliyi olan uşaq evləri (qrupları); vərəm xəstəliyi olan xəstələr üçün əlillər (sağlamlıq imkanları məhdud uşaqlar) evi (şöbələri); vərəm xəstəliyi olan əlillər üçün tədris məktəbləri” hissəsində “xəstələr üçün əlillər (sağlamlıq imkanları məhdud uşaqlar) evi” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə və ikinci halda “əlillər” sözü “əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.
-[^10]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstələr üçün əlillər evi (şöbələr)” hissəsində “xəstələr üçün əlillər evi” sözləri “xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
-[^11]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVII. Səhiyyə” bölməsi üzrə “Sanitariya-epidemioloji müəssisələr” hissəsinin adında “müəssisələr” sözü “xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
-[^12]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Aptek müəssisələri (həmçinin səhiyyə və sosial təminat müəssisələrinin ştatlarında olanlar)” hissəsinin adında “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
-[^13]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə adında, 168-ci, 171-ci və 174-cü bəndlərində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir.
-[^14]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 172-ci bənddə “Səhiyyə uşaq” sözləri “Uşaq tibb” sözləri ilə əvəz edilmişdir.
-[^15]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 173-cü bənddə “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir və həmin bənddən “tibb” sözü çıxarılmışdır.
-[^16]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 178-ci hissəsində “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
-[^17]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 179-cu bəndində “əlillər evində” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^18]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 184-cü hissəsində “qanı və toxumalarının tədarükü və konservasiyası” sözləri “qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması” sözləri ilə əvəz edilmişdir.
-[^19]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 129-cu və 185-ci bəndlərində “əlillər evlərinin” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^14]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstələr üçün əlillər evi (şöbələr)” hissəsində “xəstələr üçün əlillər evi” sözləri “xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
+[^15]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVII. Səhiyyə” bölməsi üzrə “Sanitariya-epidemioloji müəssisələr” hissəsinin adında “müəssisələr” sözü “xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
+[^16]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Aptek müəssisələri (həmçinin səhiyyə və sosial təminat müəssisələrinin ştatlarında olanlar)” hissəsinin adında “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^17]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə adında, 168-ci, 171-ci və 174-cü bəndlərində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir.
+[^18]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 172-ci bənddə “Səhiyyə uşaq” sözləri “Uşaq tibb” sözləri ilə əvəz edilmişdir.
+[^19]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 173-cü bənddə “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir və həmin bənddən “tibb” sözü çıxarılmışdır.
+[^20]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 178-ci hissəsində “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
+[^21]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 179-cu bəndində “əlillər evində” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^22]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 184-cü hissəsində “qanı və toxumalarının tədarükü və konservasiyası” sözləri “qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması” sözləri ilə əvəz edilmişdir.
+[^23]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 129-cu və 185-ci bəndlərində “əlillər evlərinin” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin” sözləri ilə əvəz edilmişdir.
     24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 185-ci hissəsində “qocalar” sözü “ahıllar” sözü ilə əvəz edilmişdir.
-[^20]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVIII. Radioaktiv maddələrlə və ion şüalanma mənbələri ilə işlər” bölməsinin “Açıq radioaktiv mənbələrin tətbiqi ilə işlər” hissəsinin “Qeyd”ində “Azərbaycan Respublikası Səhiyyə Nazirliyinin sanitar-epidemioloji xidmətinin müvafiq orqanları və idarələri” sözləri “dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
+[^24]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVIII. Radioaktiv maddələrlə və ion şüalanma mənbələri ilə işlər” bölməsinin “Açıq radioaktiv mənbələrin tətbiqi ilə işlər” hissəsinin “Qeyd”ində “Azərbaycan Respublikası Səhiyyə Nazirliyinin sanitar-epidemioloji xidmətinin müvafiq orqanları və idarələri” sözləri “dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
