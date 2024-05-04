@@ -72,6 +72,7 @@ Allergiya əleyhinə dərman vasitələri
 6. | Xloropiramin | tablet
 7. | Setirizin | tablet
 8. | Difenhidramin | tablet, inyeksiya üçün məhlul
+8-1. [^4] | Loratadin | tablet
 Ürək damar sistemi üçün dərman vasitələri
 9. | Amiodaron | tablet
 10. | Amlodipin | tablet
@@ -89,6 +90,8 @@ Allergiya əleyhinə dərman vasitələri
 22. | Korvalol | damcı
 23. | İzosorbid dinitrat | tablet
 24. | Atorvastatin | tablet
+24-1. [^5] | Amlodipin+İndapamid+Perindopril | tablet
+24-2. | Ramipril | tablet
 Beyin və periferik qan dövranını yaxşılaşdıran dərman vasitələri
 25. | Nimodipin | tablet
 26. | Sinnarizin | tablet
@@ -98,6 +101,8 @@ Beyin və periferik qan dövranını yaxşılaşdıran dərman vasitələri
 30. | Alfa lipoy turşusu | tablet, inyeksiya üçün məhlul
 31. | Aktovegin | inyeksiya üçün məhlul
 32. | Pentoksifillin | tablet
+32-1. [^6] | Betahistin dihidroxlorid | tablet
+32-2. | Neostiqmin metilsulfat | inyeksiya üçün məhlul
 Antiaqreqant, antikoaqulyant dərman vasitələri
 33. | Asetilsalisil turşusu | tablet
 34. | Klopidoqrel | tablet
@@ -113,11 +118,15 @@ Həzm sisteminə təsir edən dərman vasitələri
 42. | Aluminium hidroksid+ maqnezium hidroksid | suspenziya, tablet
 43. | Drotaverin | tablet
 44. | Ursodeoksixol turşusu | tablet, kapsul
+44-1. [^7] | Bisakodil | tablet
 Tənəffüs sisteminə təsir edən dərman vasitələri
 45. | Asetilsistein | tablet
 46. | Salbutamol | inhalyasiya üçün
 47. | İpratropium bromid+fenoterol | inhalyasiya üçün
 48. | Salmeterol+flutikazon | inhalyasiya üçün
+48-1. [^8] | Montelukast | tablet
+48-2. | Dornase alfa | inhalyasiya üçün məhlul
+48-3. | Hipertonik natrium xlorid məhlulu+natrium hialuronat | inhalyasiya üçün məhlul
 Sinir-əzələ sisteminə təsir edən dərman vasitələri
 49. | Piridostiqmin bromid | tablet
 50. | İpidakrin | tablet
@@ -129,10 +138,16 @@ Vitamin və minerallar
 55. | Polivitaminlər | tablet, inyeksiya üçün məhlul
 56. | Kalsium duzları | tablet
 57. | Xolekalsiferol | damcı, tablet
+57-1. [^9] | Maqnezium + Piridoksin HCl | tablet
 Antimikrob dərman vasitələri
 58. | Amoksisillin +klavulon turşusu | tablet, suspenziya
 59. | Sulfosalazin | tablet
 60. | Azitromisin | tablet, suspenziya
+60-1. [^10] | Metronidazol | tablet
+60-2. | Ofloksasin | tablet
+60-3. | Ko-trimoksazol | tablet
+60-4. | Tobramicin | inhalyasiya üçün məhlul
+60-5. | Siprofloksasin | tablet
 Oftalmoloji dərman vasitələri
 61. | Timolol | damcı
 62. | Adenozin+sitoxrom+ nikotinamid | damcı
@@ -154,6 +169,7 @@ Epilepsiya əleyhinə dərman vasitələri
 76. | Topiramat | kapsul
 77. | Fenobarbital | tablet
 78. | Lamotrigin | tablet
+78-1. [^11] | Preqabalin | kapsul
 Bazis iltihab əleyhinə (immunosupressiv) dərman vasitələri
 79. | Azatioprin | tablet
 80. | Everolimus | tablet
@@ -162,6 +178,7 @@ Bazis iltihab əleyhinə (immunosupressiv) dərman vasitələri
 83. | Siklosporin | kapsul
 84. | Mikofenolat mofetil | tablet, kapsul
 85. | Metotreksat | tablet
+85-1. [^12] | Mikofenolat turşusu | tablet
 Parkinsonizm əleyhinə dərman vasitələri
 86. | Levodopa+Karbidopa | tablet
 87. | Levodopa+Karbidopa+Entakapo | tablet
@@ -188,6 +205,7 @@ Antipsixotik dərman vasitələri
 105. | Xlorprotiksen | tablet
 106. | Aripiprazol | tablet
 107. | Xlorpromazin | tablet, draje
+107-1. [^13] | Olanzapin | tablet
 Trankvilizəedici dərman vasitələri
 108. | Alprazolam | tablet
 109. | Diazepam | tablet, inyeksiya üçün məhlul
@@ -195,12 +213,15 @@ Trankvilizəedici dərman vasitələri
 111. | Klonazepam | tablet
 112. | Hidroksizin | tablet
 113. | Zopiklon | tablet
+113-1. [^14] | Tetrametiltetraazabisiklooktandion | tablet
 Opioid analgetiklər
 114. | Fentanil | transdermal
 115. | Morfin | ampul
 116. | Omnopon | ampul
 117. | Tramadol | kapsul, ampul
 118. | Trimeperidin | ampul
+Metobolik proseslərə təsir edən dərman vasitələri[^15]
+119. | L-karnitin (levokarnitin) | məhlul
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 11 avqust 2023-cü il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1258)
 2. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59)
@@ -209,3 +230,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^1]: 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
 [^2]: 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”nın 2.1-ci, 2.2-ci və 3.2-ci bəndlərdə ismin müvafiq hallarında “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri ismin müvafiq hallarında “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
 [^3]: 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”nın 4.1-ci bənddə “işləməyən” sözü “işləyən” sözü ilə əvəz edilmişdir.
+[^4]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Allergiya əleyhinə dərman vasitələri” hissəsinə yeni məzmunda 8-1-ci abzas əlavə edilmişdir.
+[^5]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Ürək damar sistemi üçün dərman vasitələri” hissəsinə yeni məzmunda 24-1-ci və 24-2-ci abzaslar əlavə edilmişdir.
+[^6]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Beyin və periferik qan dövranını yaxşılaşdıran dərman vasitələri” hissəsinə yeni məzmunda 32-1-ci və 32-2-ci abzaslar əlavə edilmişdir.
+[^7]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Həzm sisteminə təsir edən dərman vasitələri” hissəsinə yeni məzmunda 44-1-ci abzas əlavə edilmişdir.
+[^8]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Tənəffüs sisteminə təsir edən dərman vasitələri” hissəsinə yeni məzmunda 48-1-48-3-cü abzaslar əlavə edilmişdir.
+[^9]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Vitamin və minerallar” hissəsinə yeni məzmunda 57-1-ci abzas əlavə edilmişdir.
+[^10]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Antimikrob dərman vasitələri” hissəsinə yeni məzmunda 60-1-60-5-ci abzaslar əlavə edilmişdir.
+[^11]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Epilepsiya əleyhinə dərman vasitələri” hissəsinə yeni məzmunda 78-1-ci abzas əlavə edilmişdir.
+[^12]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın “Bazis iltihab əleyhinə (immunosupressiv) dərman vasitələri” hissəsinə yeni məzmunda 85-1-ci abzas əlavə edilmişdir.
+[^13]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın“Antipsixotik dərman vasitələri” hissəsinə yeni məzmunda 107-1-ci abzas əlavə edilmişdir.
+[^14]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”nın“Trankvilizəedici dərman vasitələri” hissəsinə yeni məzmunda 113-1-ci abzas əlavə edilmişdir.
+[^15]: 4 may 2024-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin dərman preparatları, tibbi xidmət və ölkə hüdudları daxilində sanatoriya-kurort müalicəsi ilə təmin olunması Qaydası”na 2 nömrəli əlavə - “Əlilliyi olan şəxslər üçün ambulator şəraitdə istifadə olunan ən vacib dərman preparatlarının siyahısı”na yeni məzmunda yeni hissə əlavə edilmişdir.
