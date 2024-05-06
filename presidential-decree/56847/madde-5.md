@@ -1,0 +1,2 @@
+Maddə 5
+Bu Sazişin 1-ci maddəsinə və 2-ci maddəsinə uyğun olaraq əməkdaşlıq sahələrinə daxil edilən, hər biri ayrı-ayrı müvafiq sazişlər/müqaviləfər və müvafiq olaraq Tərəflər tərəfindən razılaşdırılacaq xüsusi prosedurlarla tənzimlənən bütün investisiya və qarşılıqlı əməkdaşlıq razılaşmaları bu Sazişin Tərəfləri, yaxud hər bir Tərəf və özəl sektor, yaxud hər iki Tərəfin özəl sektoru tərəfindən razılaşdırılmış şərtlər və qaydalar əsasında razılaşdırılır və həyata keçirilir.
