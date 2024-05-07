@@ -1,6 +1,7 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan müvəqqəti xüsusi idarəetmə orqanı haqqında Əsasnamə”nin və “Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan mərkəzi idarəetmə orqanı haqqında Əsasnamə”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
-Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun 17.1-ci və 18.2-ci maddələrinə əsasən qərara alıram:
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun 17.1-ci və 18.2-ci maddələrinə əsasən qərara alıram:[^1]
 1. “Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan müvəqqəti xüsusi idarəetmə orqanı haqqında Əsasnamə” təsdiq edilsin (Əlavə 1).
 2. “Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan mərkəzi idarəetmə orqanı haqqında Əsasnamə” təsdiq edilsin (Əlavə 2).
 3. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
@@ -12,9 +13,9 @@ Bakı şəhəri, 3 noyabr 2022-ci il
 Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan müvəqqəti xüsusi idarəetmə orqanı haqqında
 ƏSASNAMƏ
 1. Ümumi müddəalar
-1.1. Bu Əsasnamə “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 17.1-ci maddəsinə əsasən hazırlanmışdır və fövqəladə vəziyyətin tətbiq edildiyi ərazidə müvəqqəti xüsusi idarəetmə orqanının (bundan sonra – müvəqqəti xüsusi idarəetmə orqanı) fəaliyyətinin əsaslarını müəyyən edir.
+1.1. Bu Əsasnamə “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 17.1-ci maddəsinə əsasən hazırlanmışdır və fövqəladə vəziyyətin tətbiq edildiyi ərazidə müvəqqəti xüsusi idarəetmə orqanının (bundan sonra – müvəqqəti xüsusi idarəetmə orqanı) fəaliyyətinin əsaslarını müəyyən edir.[^2]
 1.2. Müvəqqəti xüsusi idarəetmə orqanı fövqəladə vəziyyətin tətbiq edildiyi ərazidə fövqəladə vəziyyətin tətbiqinə səbəb olmuş şəraitin aradan qaldırılması ilə bağlı işləri əlaqələndirməkdən ötrü, habelə həmin ərazinin yerli icra hakimiyyəti orqanları öz funksiyalarını lazımınca yerinə yetirmədikdə, Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən müddətə yaradılan xüsusi idarəetmə orqanıdır.
-1.3. Müvəqqəti xüsusi idarəetmə orqanı öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikasının Qanununu, bu Əsasnaməni, Azərbaycan Respublikası Prezidentinin aktlarını, digər normativ hüquqi aktları və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri rəhbər tutur.
+1.3. Müvəqqəti xüsusi idarəetmə orqanı öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikasının Qanununu, bu Əsasnaməni, Azərbaycan Respublikası Prezidentinin aktlarını, digər normativ hüquqi aktları və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri rəhbər tutur.
 1.4. Müvəqqəti xüsusi idarəetmə orqanı fövqəladə vəziyyətin tətbiq edildiyi ərazidə, bu mümkün olmadıqda isə yaxın ərazidə yerləşir.
 1.5. Müvəqqəti xüsusi idarəetmə orqanının fəaliyyətinin maliyyələşdirilməsi Azərbaycan Respublikası dövlət büdcəsinin vəsaiti hesabına həyata keçirilir.
 2. Müvəqqəti xüsusi idarəetmə orqanının fəaliyyət istiqamətləri
@@ -63,9 +64,9 @@ Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan müvəqqəti xü
 Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan mərkəzi idarəetmə orqanı haqqında
 ƏSASNAMƏ
 1. Ümumi müddəalar
-1.1. Bu Əsasnamə “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 18.2-ci maddəsinə əsasən hazırlanmışdır və fövqəladə vəziyyətin tətbiq edildiyi ərazidə mərkəzi idarəetmə orqanının (bundan sonra – mərkəzi idarəetmə orqanı) fəaliyyətinin əsaslarını müəyyən edir.
+1.1. Bu Əsasnamə “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 18.2-ci maddəsinə əsasən hazırlanmışdır və fövqəladə vəziyyətin tətbiq edildiyi ərazidə mərkəzi idarəetmə orqanının (bundan sonra – mərkəzi idarəetmə orqanı) fəaliyyətinin əsaslarını müəyyən edir.[^3]
 1.2. Mərkəzi idarəetmə orqanı fövqəladə vəziyyətin tətbiq edilməsinə səbəb olmuş şəraitin aradan qaldırılması ilə bağlı işləri əlaqələndirməkdən ötrü, habelə fövqəladə vəziyyətin tətbiq edildiyi ərazinin müvəqqəti xüsusi idarəetmə orqanı öz funksiyalarını lazımınca yerinə yetirə bilmədiyi halda Azərbaycan Respublikasının Prezidenti tərəfindən fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan xüsusi idarəetmə orqanıdır.
-1.3. Mərkəzi idarəetmə orqanı öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikasının Qanununu, bu Əsasnaməni, Azərbaycan Respublikası Prezidentinin aktlarını, digər normativ hüquqi aktları və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri rəhbər tutur.
+1.3. Mərkəzi idarəetmə orqanı öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikasının Qanununu, bu Əsasnaməni, Azərbaycan Respublikası Prezidentinin aktlarını, digər normativ hüquqi aktları və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri rəhbər tutur.
 1.4. Mərkəzi idarəetmə orqanının yaradılması ilə fövqəladə vəziyyətin tətbiq edildiyi ərazidə fəaliyyət göstərən müvəqqəti xüsusi idarəetmə orqanı öz fəaliyyətini dayandırır. Həmçinin yerli icra hakimiyyəti orqanlarının və yerli özünüidarə orqanlarının səlahiyyətlərinin həyata keçirilməsi də dayandırılır və onların funksiyaları mərkəzi idarəetmə orqanı tərəfindən həyata keçirilir.
 1.5. Mərkəzi idarəetmə orqanı fövqəladə vəziyyətin tətbiq edildiyi ərazidə, bu mümkün olmadıqda isə yaxın ərazidə yerləşir.
 1.6. Mərkəzi idarəetmə orqanının fəaliyyətinin maliyyələşdirilməsi Azərbaycan Respublikası dövlət büdcəsinin vəsaiti hesabına həyata keçirilir.
@@ -111,3 +112,10 @@ Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan mərkəzi idarə
 6. Yekun müddəalar
 6.1. Mərkəzi idarəetmə orqanı Azərbaycan Respublikası Prezidentinin fövqəladə vəziyyət rejimi çərçivəsində müəyyən etdiyi müddətdə fəaliyyət göstərir.
 6.2. Mərkəzi idarəetmə orqanı ləğv edildikdən sonra onun fəaliyyəti ərzində hazırlanmış, əldə olunmuş sənədlər və məlumatlar mərkəzi idarəetmə orqanı rəhbərinin təmsil etdiyi dövlət orqanında saxlanılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+7 may 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 may 2024-cü il, “Xalq” qəzeti, 8 may 2024-cü il, № 94, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 511)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 may 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə preambulaya “vəziyyət” sözündən sonra “və sosial xarakterli fövqəladə mühit” sözləri əlavə edilmişdir.
+[^2]: 7 may 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan müvəqqəti xüsusi idarəetmə orqanı haqqında Əsasnamə”nin 1.1-ci və 1.3-cü bəndlərinə “vəziyyət” sözündən sonra “və sosial xarakterli fövqəladə mühit” sözləri əlavə edilmişdir.
+[^3]: 7 may 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Fövqəladə vəziyyətin tətbiq edildiyi ərazidə yaradılan mərkəzi idarəetmə orqanı haqqında Əsasnamə”nin 1.1-ci və 1.3-cü bəndlərinə “vəziyyət” sözündən sonra “və sosial xarakterli fövqəladə mühit” sözləri əlavə edilmişdir.

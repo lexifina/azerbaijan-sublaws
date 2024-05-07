@@ -1,6 +1,7 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Fövqəladə vəziyyətin tətbiq edildiyi ərazinin komendantlığının fəaliyyəti Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
-Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun 13.4-cü maddəsinə əsasən qərara alıram:
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun 13.4-cü maddəsinə əsasən qərara alıram:[^1]
 1. “Fövqəladə vəziyyətin tətbiq edildiyi ərazinin komendantlığının fəaliyyəti Qaydası” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
 İlham ƏLİYEV,
@@ -11,9 +12,9 @@ Bakı şəhəri, 3 noyabr 2022-ci il
 Fövqəladə vəziyyətin tətbiq edildiyi ərazinin komendantlığının fəaliyyəti
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 13.4-cü maddəsinə əsasən hazırlanmışdır və fövqəladə vəziyyətin tətbiq edildiyi ərazinin komendantlığının (bundan sonra – komendantlıq) fəaliyyəti qaydasını müəyyən edir.
+1.1. Bu Qayda “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 13.4-cü maddəsinə əsasən hazırlanmışdır və fövqəladə vəziyyətin tətbiq edildiyi ərazinin komendantlığının (bundan sonra – komendantlıq) fəaliyyəti qaydasını müəyyən edir.[^2]
 1.2. Komendantlıq fövqəladə vəziyyətin tətbiq edildiyi ərazinin komendantının (bundan sonra – komendant) Qanunla müəyyən olunmuş səlahiyyətlərinin həyata keçirilməsinin təmin edilməsi və fövqəladə vəziyyət rejimini təmin edən qüvvə və vasitələrin fəaliyyətinin əlaqələndirilməsinin təşkil olunması üçün Azərbaycan Respublikasının Prezidenti tərəfindən yaradılan qurumdur.
-1.3. Komendantlıq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Fövqəladə vəziyyət haqqında” Azərbaycan Respublikasının Qanununu, bu Qaydanı, Azərbaycan Respublikası Prezidentinin aktlarını, digər normativ hüquqi aktları və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri rəhbər tutur.
+1.3. Komendantlıq öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, “Fövqəladə vəziyyət və sosial xarakterli fövqəladə mühit haqqında” Azərbaycan Respublikasının Qanununu, bu Qaydanı, Azərbaycan Respublikası Prezidentinin aktlarını, digər normativ hüquqi aktları və Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri rəhbər tutur.
 1.4. Komendantlıq aşağıdakı prinsiplər əsasında fəaliyyət göstərir:
 1.4.1. qanunçuluq;
 1.4.2. insan hüquq və azadlıqlarına hörmət;
@@ -71,3 +72,9 @@ QAYDASI
 6. Yekun müddəalar
 6.1. Komendantlıq fövqəladə vəziyyətin tətbiq edildiyi müddətdə fəaliyyət göstərir.
 6.2. Komendantlıq ləğv edildikdən sonra onun fəaliyyəti ərzində hazırlanmış, əldə olunmuş sənədlər və məlumatlar komendantın təmsil etdiyi dövlət orqanında saxlanılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 may 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 may 2024-cü il, “Xalq” qəzeti, 8 may 2024-cü il, № 94, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 511)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 may 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə preambulaya “vəziyyət” sözündən sonra “və sosial xarakterli fövqəladə mühit” sözləri əlavə edilmişdir.
+[^2]: 7 may 2024-cü il tarixli 59 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Fövqəladə vəziyyətin tətbiq edildiyi ərazinin komendantlığının fəaliyyəti Qaydası”nın 1.1-ci və 1.3-cü bəndlərinə “vəziyyət” sözündən sonra “və sosial xarakterli fövqəladə mühit” sözləri əlavə edilmişdir.
