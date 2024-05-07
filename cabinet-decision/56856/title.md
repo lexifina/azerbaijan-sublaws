@@ -1,0 +1,9 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli Qərarı ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”nda dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Dəniz limanları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 22 dekabr tarixli 1070-VIQD nömrəli Qanununun tətbiqi və “Dəniz limanları haqqında” Azərbaycan Respublikasının 2014-cü il 18 aprel tarixli 945-IVQ nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli 395 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə”də dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 14 may tarixli 161 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 15 fevral tarixli 4 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 28 sentyabr tarixli 178 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 9, maddə 869 (Cild I); 2024, № 1, maddə 80; Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 9 mart tarixli 130 nömrəli və 3 aprel tarixli 197 nömrəli qərarları) ilə təsdiq edilmiş “Qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən malların (işlərin, xidmətlərin) Siyahısı”nın 12-ci hissəsində “su limanı sahəsində xidmətlər (liman qurğularının istismarı, və yükaşırma)” sözləri “dəniz limanı xidmətləri (dəniz limanı qurğularının istismarı və yükaşırma daxil olmaqla)” sözləri ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 6 may 2024-cü il
+№ 247
