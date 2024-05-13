@@ -899,7 +899,7 @@ I. Məktəbəqədər təhsil müəssisələri
 5.167. | Tərtər rayonu Yenikənd kənd körpələr evi- uşaq bağçası
 5.168. | Tərtər rayonu Yuxarı Sarıcalı kənd körpələr evi- uşaq bağçası
 5.169. | Tərtər rayonu Zolgəran kənd körpələr ev uşaq bağçası
-5.170. | Tərtər rayonu Talış kənd uşaq bağçası
+5.170. | Ağdərə rayonu Talış kənd uşaq bağçası[^1]
 5.171. | Xocalı şəhər 1 nömrəli körpələr evi-uşaq bağçası
 5.172. | Xocalı şəhər 2 nömrəli körpələr evi-uşaq bağçası
 5.173. | Xocalı rayonu Meşəli kənd uşaq bağçası
@@ -3138,14 +3138,19 @@ II. Ümumi təhsil müəssisələri
 6.366. | Şuşa şəhəri 20 nömrəli tam orta məktəb
 6.367. | Şuşa rayonu 21 nömrəli tam orta məktəb
 6.368. | Şuşa rayonu 24 nömrəli ümumi orta məktəb
-6.369. | Şuşa rayonu Malıbəyli kənd 1 nömrəli tam orta məktəb
-6.370. | Şuşa rayonu Quşçular kənd tam orta məktəb
+6.369. | Xocalı rayonu Malıbəyli kənd tam orta məktəbi[^2]
+6.370. | Xocalı rayonu Quşçular kənd tam orta məktəbi[^3]
 6.371. | Tərtər şəhər Əsəd Məmmədov adına 1 nömrəli tam orta məktəb
 6.372. | Tərtər şəhər İsmayıl Məmmədov adına 2 nömrəli məktəb-lisey
 6.373. | Tərtər şəhər Aslan Kərimov adına 3 nömrəli ümumi orta məktəb
 6.374. | Tərtər şəhər Şikar Şikarov adına 5 nömrəli tam orta məktəb
 6.375. | Tərtər şəhər Rafiq Nuriyev adına 6 nömrəli tam orta məktəb
-6.376. | Tərtər rayonu Şıxarx kənd Dağıstan Əzizov adına 1 nömrəli tam orta məktəb
+6.376.[^4] | Tərtər rayonu Şıxarx kənd Dağıstan Əzizov adına 1 nömrəli tam orta məktəb
+6.376-1.[^5] | Ağdərə rayonu Göyarx kənd Dağıstan Əzizov adına tam orta məktəbi
+6.376-2. | Ağdərə rayonu Şıxarx qəsəbə Sarvan Quliyev adına tam orta məktəbi
+6.376-3. | Ağdərə rayonu Talış kənd tam orta məktəbi
+6.376-4. | Ağdərə rayonu Umudlu kənd Sabir Paşayev adına tam orta məktəbi
+6.376-5. | Ağdərə rayonu Həsənqaya kənd ümumi orta məktəbi
 6.377. | Tərtər rayonu Şıxarx kənd Sarvan Quliyev adına 2 nömrəli tam orta məktəb
 6.378. | Tərtər rayonu Azad Qaraqoyunlu kənd ibtidai məktəb
 6.379. | Tərtər rayonu Balakəngərli kənd Fikrət Rzayev adına ümumi orta məktəb
@@ -3182,7 +3187,7 @@ II. Ümumi təhsil müəssisələri
 6.410. | Tərtər rayonu Səhləbad kənd Vüqar Məmmədov adına tam orta məktəb
 6.411. | Tərtər rayonu Seydimli kənd Fəxrəddin Orucov adına tam orta məktəb
 6.412. | Tərtər rayonu Soyulan kənd Rizvan Nəbiyev adına tam orta məktəb
-6.413. | Tərtər rayonu Talış kənd tam orta məktəb
+6.413.[^6] | Tərtər rayonu Talış kənd tam orta məktəb
 6.414. | Tərtər rayonu Təzəkənd kənd Vasif Abdullayev adına ümumi orta məktəb
 6.415. | Tərtər rayonu Umudlu kənd Sabir Paşayev adına tam orta məktəb
 6.416. | Tərtər rayonu Xoruzlu kənd Adil Məmmədov adına tam orta məktəb
@@ -5637,7 +5642,7 @@ II. Ümumi təhsil müəssisələri
 13.145. | Kəlbəcər rayon 123 nömrəli tam orta məktəb
 13.146. | Kəlbəcər rayon 125 nömrəli tam orta məktəb
 13.147. | Kəlbəcər rayon 126 nömrəli tam orta məktəb
-13.148. | Kəlbəcər rayon 127 nömrəli tam orta məktəb
+13.148.[^7] | Kəlbəcər rayon 127 nömrəli tam orta məktəb
 13.149. | Kəlbəcər rayon 128 nömrəli tam orta məktəb
 13.150. | Laçın rayon 1 nömrəli tam orta məktəb
 13.151. | Laçın rayon 2 nömrəli tam orta məktəb
@@ -6345,3 +6350,14 @@ IV. Digər qurumlar
 4.12.3. | Hacıqabul rayonu üzrə Təsərrüfat qrupu
 4.12.4. | Neftçala rayonu üzrə Təsərrüfat qrupu
 4.12.5. | Salyan rayonu üzrə Təsərrüfat qrupu
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “I.Məktəbəqədər təhsil müəssisələri” bölməsinin 5.170-ci bəndində “Tərtər rayonu Talış kənd uşaq bağçası” sözləri “Ağdərə rayonu Talış kənd uşaq bağçası” sözləri ilə əvəz edilmişdir.
+[^2]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinin 6.369-cu bəndində “Şuşa rayonu Malıbəyli kənd 1 nömrəli tam orta məktəb” sözləri “Xocalı rayonu Malıbəyli kənd tam orta məktəbi” sözləri ilə əvəz edilmişdir.
+[^3]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinin 6.370-ci bəndində “Şuşa rayonu Quşçular kənd tam orta məktəb” sözləri “Xocalı rayonu Quşçular kənd tam orta məktəbi” sözləri ilə əvəz edilmişdir.
+[^4]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinin 6.376-cı və 6.377-ci bəndləri ləğv edilmişdir.
+[^5]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinə yeni məzmunda 6.376-1-ci, 6.376-2-ci, 6.376-3-cü, 6.376-4-cü və 6.376-5-ci bəndlər əlavə edilmişdir.
+[^6]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinin 6.413-cü və 6.415-ci bəndləri ləğv edilmişdir.
+[^7]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinin 13.148-ci bəndi ləğv edilmişdir.
