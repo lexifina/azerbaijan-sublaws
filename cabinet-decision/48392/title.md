@@ -73,7 +73,7 @@ AVM – işçinin aylıq vəzifə maaşı;
 Ə – əmsal;
 İG – iş günlərinin sayıdır.
 6. Vəsaitin uçota alınması və hesabatların təqdim edilməsi
-6.1. Agentlik tərəfindən vəsaitin uçotu “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1-ci maddəsinə uyğun olaraq həyata keçirilir.
+6.1. Agentlik tərəfindən vəsaitin uçotu “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanunu ilə publik hüquqi şəxslər üçün müəyyən edilmiş qaydada həyata keçirilir.[^2]
 7. Yekun müddəa
 7.1. Bu Qaydaya əsasən işçilərə ödənilən vəsaitdən gəlir vergisi, məcburi dövlət sosial sığorta haqqı, işsizlikdən sığorta haqqı və icbari tibbi sığorta haqqı Azərbaycan Respublikasının Vergi Məcəlləsinə, “Sosial sığorta haqqında”, “İşsizlikdən sığorta haqqında” və “Tibbi sığorta haqqında” Azərbaycan Respublikasının qanunlarına uyğun olaraq tutulur.
  | “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin işçilərinin sosial müdafiəsinin gücləndirilməsi və maddi-texniki bazasının yaxşılaşdırılması məqsədilə həmin Agentliyin hesabına köçürülən vəsaitdən istifadə Qaydası”na əlavə
@@ -90,7 +90,9 @@ ___________________________________________________ | ________
 (smetanı tərtib edən şəxsin vəzifəsi, soyadı, adı və atasının adı) | (imza)
 “______” ____________ 20 ___ il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 26 fevral 2024-cü il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47)
+1. 26 fevral 2024-cü il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 235)
+2. 13 may 2024-cü il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 may 2024-cü il, “Xalq” qəzeti, 15 may 2024-cü il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 593)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 fevral 2024-cü il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 13 may 2024-cü il tarixli 255 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin işçilərinin sosial müdafiəsinin gücləndirilməsi və maddi-texniki bazasının yaxşılaşdırılması məqsədilə həmin Agentliyin hesabına köçürülən vəsaitdən istifadə Qaydası”nın 6.1-ci bəndində “Qanununun 12-1-ci maddəsinə uyğun olaraq” sözləri “Qanunu ilə publik hüquqi şəxslər üçün müəyyən edilmiş qaydada” sözləri ilə əvəz edilmişdir.
