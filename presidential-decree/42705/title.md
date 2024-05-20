@@ -12,9 +12,11 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 3.2. həmin Qanunun 5.6-cı maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur;
 3.3. “Turizm haqqında” Azərbaycan Respublikası Qanununun 4-1.5-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 3.4. həmin Qanunun 4-1.5-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur;
-3.5. “Elektrik və istilik stansiyaları haqqında” Azərbaycan Respublikası Qanununun 8-ci maddəsinin 1-ci hissəsinin üçüncü abzasında nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+3.5. “Elektrik və istilik stansiyaları haqqında” Azərbaycan Respublikası Qanununun 8-ci maddəsinin 1-ci hissəsinin üçüncü abzasında nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir; [^1]
 3.6. həmin Qanunun 8-ci maddəsinin 1-ci hissəsinin üçüncü abzasında “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 iyun 2019-cu il
 № 733
+
+[^1]: 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.5-ci və 3.6-cı bəndlər ləğv edilmişdir.

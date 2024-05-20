@@ -13,7 +13,7 @@ QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Elektrik enerjisi istehsalında bərpa olunan enerji mənbələrindən istifadə haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 8.4, 8.6 və 9.3-cü maddələrinə əsasən, bərpa olunan enerji mənbələrinin ərazisində elektrik enerjisi istehsalçısının seçilməsi qaydasını, habelə istehsalçı ilə bağlanılan müqavilələrin xüsusiyyət və şərtlərini, eləcə də bərpa olunan enerji mənbələrinin ərazisində elektrik enerjisi istehsalçısının seçilməsi zamanı zəmanətli tariflərin formalaşdırılması meyarlarını müəyyən edir.
 1.2. Bu Qaydada istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
-1.2.1. hərrac – bərpa olunan enerji mənbələri ərazisində Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən güc həddindən yuxarı elektrik enerjisi istehsal edəcək istehsalçının seçilməsi və elektrik enerjisinin satınalma müqaviləsində tətbiq ediləcək zəmanətli tarifin müəyyən edilməsi üçün açıq auksion və müsabiqə formasında keçirilən prosedur;
+1.2.1. hərrac – bərpa olunan enerji mənbələri ərazisində 150 kVt-dan yuxarı elektrik enerjisi istehsal edəcək istehsalçının seçilməsi və elektrik enerjisinin satınalma müqaviləsində tətbiq ediləcək zəmanətli tarifin müəyyən edilməsi üçün açıq auksion və müsabiqə formasında keçirilən prosedur;[^1]
 1.2.2. hərrac iştirakçısı – bu Qaydaya uyğun olaraq hərracda iştirak üçün təklif verən hüquqi şəxslər və ya hüquqi şəxs yaratmadan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxslər;
 1.2.3. istehsalçı – elektrik stansiyasında elektrik enerjisi istehsal edən şəxs;
 1.2.4. ixtisas uyğunluğunun müəyyənləşdirilməsi sənədi – ixtisas uyğunluğunun müəyyənləşdirilməsi mərhələsində səlahiyyətli orqan tərəfindən hərrac iştirakçılarına təqdim edilən və hərracda iştirak üçün tələbləri ehtiva edən sənəd;
@@ -42,7 +42,7 @@ QAYDASI
 3.1. Qanunun 8.4-cü maddəsinə uyğun olaraq, aşağıdakı müqavilələr bağlanılır:
 3.1.1. investisiya müqaviləsi – səlahiyyətli orqanla istehsalçı arasında;
 3.1.2. elektrik enerjisinin satınalma müqaviləsi – zəmanətli alıcı ilə istehsalçı arasında;
-3.1.3. elektrik şəbəkəsinə qoşulma müqaviləsi – elektrik stansiyasının qoşulacağı şəbəkədən asılı olaraq, dövlət elektroenergetika müəssisəsi və ya enerji təchizatı müəssisəsi ilə istehsalçı arasında.
+3.1.3. elektrik şəbəkəsinə qoşulma müqaviləsi – elektrik stansiyasının qoşulacağı şəbəkədən asılı olaraq, ötürücü və ya paylayıcı sistem operatoru ilə istehsalçı arasında. [^2]
 3.2. Bu Qaydanın 3.1-ci bəndində nəzərdə tutulan müqavilələrə Azərbaycan Respublikası Mülki Məcəlləsinin, Qanunun, Azərbaycan Respublikasının digər qanunlarının, habelə Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrin tələbləri nəzərə alınmaqla aşağıdakılara dair məlumatlar daxil edilir:
 3.2.1. müqavilənin tərəfləri;
 3.2.2. müqavilənin predmeti və anlayışlar;
@@ -134,7 +134,7 @@ QAYDASI
 6.4.3. Azərbaycan Respublikası Maliyyə Nazirliyinin nümayəndəsi – 1 nəfər;
 6.4.4. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin nümayəndəsi – 1 nəfər;
 6.4.5. zəmanətli alıcının nümayəndəsi – 1 nəfər;
-6.4.6. elektrik stansiyasının qoşulduğu şəbəkədən asılı olaraq, dövlət elektroenergetika müəssisəsinin və ya enerji təchizatı müəssisəsinin nümayəndəsi – 1 nəfər;
+6.4.6. elektrik stansiyasının qoşulduğu şəbəkədən asılı olaraq, ötürücü və ya paylayıcı sistem operatorunun nümayəndəsi – 1 nəfər; [^3]
 6.4.7. bərpa olunan enerji mənbələri ərazisinin yerləşdiyi müvafiq inzibati ərazi vahidi üzrə yerli icra hakimiyyəti orqanının nümayəndəsi – 1 nəfər.
 6.5. Hərrac komissiyası fəaliyyətinə müstəqil ekspertləri və mütəxəssisləri cəlb edə bilər.
 6.6. Hərrac komissiyasının qərarları açıq səsvermə yolu ilə komissiya üzvlərinin sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər olduqda, hərrac komissiyası sədrinin səsi həlledicidir. Hərrac komissiyanın sədri sonda səs verir. Hərrac komissiyasının iclasları onun üzvlərinin azı üçdə ikisi iştirak etdikdə səlahiyyətlidir.
@@ -198,4 +198,11 @@ QAYDASI
 9.3. Hərracın qalibi ilə səlahiyyətli orqan arasında investisiya müqaviləsi hərrac başa çatandan sonra 20 (iyirmi) iş günü ərzində imzalanır və hərracın qalibi müqavilə üzrə öhdəliklərin icrasına təminatı təqdim edir.
 9.4. Hərracın qalibi müqaviləni imzalamaqdan imtina etdiyi təqdirdə, verdiyi hərrac təklifinin təminatını itirir, səlahiyyətli orqan hərracda ondan sonrakı yeri tutmuş iştirakçıya investisiya müqaviləsinin imzalanması təklifini göndərir.
 9.5. İnvestisiya müqaviləsi imzalandıqdan sonra 3 (üç) iş günü ərzində bu Qaydanın 9.2-ci bəndində nəzərdə tutulmuş digər iştirakçıların təminatı geri qaytarılır.
-9.6. Qanuna, bu Qaydaya və investisiya müqaviləsinə uyğun olaraq investisiya müqaviləsini imzalamış hərracın qalibi ilə zəmanətli alıcı arasında elektrik enerjisinin satınalma müqaviləsi, elektrik stansiyasının qoşulacağı şəbəkədən asılı olaraq dövlət elektroenergetika müəssisəsi və ya enerji təchizatı müəssisəsi arasında isə elektrik şəbəkəsinə qoşulma müqaviləsi bağlanılır.
+9.6. Qanuna, bu Qaydaya və investisiya müqaviləsinə uyğun olaraq investisiya müqaviləsini imzalamış hərracın qalibi ilə zəmanətli alıcı arasında elektrik enerjisinin satınalma müqaviləsi, elektrik stansiyasının qoşulacağı şəbəkədən asılı olaraq ötürücü və ya paylayıcı sistem operatoru arasında isə elektrik şəbəkəsinə qoşulma müqaviləsi bağlanılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2024-cü il, “Xalq” qəzeti, 21 may 2024-cü il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 515)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bərpa olunan enerji mənbələrinin ərazisində elektrik enerjisi istehsalçısının seçilməsi Qaydası”nın 1.2.1-ci yarımbəndində “Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən güc həddindən” sözləri “150 kVt-dan” sözləri ilə əvəz edilmişdir.
+[^2]: 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bərpa olunan enerji mənbələrinin ərazisində elektrik enerjisi istehsalçısının seçilməsi Qaydası”nın 3.1.3-cü yarımbəndində və 9.6-cı bəndində “dövlət elektroenergetika müəssisəsi və ya enerji təchizatı müəssisəsi” sözləri “ötürücü və ya paylayıcı sistem operatoru” sözləri ilə əvəz edilmişdir. ((paylayıcı sistem operatoruna münasibətdə) 2025-ci il iyulun 1-dən qüvvəyə minir.)
+[^3]: 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Bərpa olunan enerji mənbələrinin ərazisində elektrik enerjisi istehsalçısının seçilməsi Qaydası”nın 6.4.6-cı yarımbəndində “dövlət elektroenergetika müəssisəsinin və ya enerji təchizatı müəssisəsinin” sözləri “ötürücü və ya paylayıcı sistem operatorunun” sözləri ilə əvəz edilmişdir. ((paylayıcı sistem operatoruna münasibətdə) 2025-ci il iyulun 1-dən qüvvəyə minir.)
