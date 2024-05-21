@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın təsdiq edilməsi və “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın təsdiq edilməsi, Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişikliklər edilməsi və bəzi qərarlarının qüvvədən düşmüş hesab edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 19 yanvar tarixli 11 nömrəli Qərarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli 156 nömrəli Fərmanına əsasən, Azərbaycan Respublikası Təhsil Nazirliyinin təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -130,6 +131,7 @@ Sıra №-si | İxtisasların şifri və adı
 5.72. | 040572 | Vaqon və refrijerator təsərrüfatı
 5.73. | 040573 | Yanğın təhlükəsizliyi
 5.74. | 040574 | Yerüstü və yeraltı dəmir yolunun elektrikləşdirilməsi və təchizatı
+5.75. [^3] | 040575 | Uçan aparatların texniki istismarı
 6. Kənd təsərrüfatı ixtisasları qrupu
 6.1. | 040601 | Aqrar (fermer) təsərrüfatının təşkili
 6.2. | 040602 | Aqronomluq
@@ -162,13 +164,18 @@ Sıra №-si | İxtisasların şifri və adı
 7.15. | 040715 | Tibbi profilaktika
 7.16. | 040716 | Turizm bələdçiliyi
 7.17. | 040717 | Turizm işinin təşkili
-7.18. [^3] | 040718 | Optometriya
+7.18. [^4] | 040718 | Optometriya
+8. Xüsusi təyinatlı ixtisaslar qrupu[^5]
+8.1. | XTO 040801 | Müdafiə fəaliyyəti (sahələr üzrə)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 avqust 2020-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 avqust 2020-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 8, maddə 1117)
-2. 3 fevral 2024-cü il tarixli 66 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2024-cü il, “Azərbaycan” qəzeti, 4 fevral 2024-ci il, № 24)
-3. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31)
+2. 3 fevral 2024-cü il tarixli 66 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2024-cü il, “Azərbaycan” qəzeti, 4 fevral 2024-ci il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 198)
+3. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+4. 20 may 2024-cü il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2024-cü il, “Xalq” qəzeti, 24 may 2024-cü il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 603)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 avqust 2020-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinə yeni məzmunda 2.5-ci bənd əlavə edilmişdir.
 [^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın “5. Texniki və texnoloji ixtisaslar qrupu” hissəsinin 5.68-ci bəndinin “İxtisasların şifri və adı” sütununda “Teleradioyayım” sözü “Televiziya və radio yayımı” sözləri ilə əvəz edilmişdir.
-[^3]: 3 fevral 2024-cü il tarixli 66 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın “7. Səhiyyə, rifah və xidmət ixtisasları qrupu” hissəsinə yeni məzmunda 7.18-ci bənd əlavə edilmişdir.
+[^3]: 20 may 2024-cü il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın “5. Texniki və texnoloji ixtisaslar qrupu” hissəsinə yeni məzmunda 5.75-ci bənd əlavə edilmişdir.
+[^4]: 3 fevral 2024-cü il tarixli 66 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”nın “7. Səhiyyə, rifah və xidmət ixtisasları qrupu” hissəsinə yeni məzmunda 7.18-ci bənd əlavə edilmişdir.
+[^5]: 20 may 2024-cü il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Orta ixtisas təhsili üzrə ixtisasların Təsnifatı”na yeni məzmunda 8-ci hissə əlavə edilmişdir.
