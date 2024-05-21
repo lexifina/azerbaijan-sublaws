@@ -1,0 +1,14 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
+Azərbaycan Respublikası Nazirlər Kabinetinin “Məktəbəqədər təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin təsdiq edilməsi haqqında” 2012-ci il 2 oktyabr tarixli 218 nömrəli və “Dövlət ümumi təhsil müəssisələrində (ümumi təhsil üzrə təhsilverənlərə münasibətdə digər dövlət təhsil müəssisələrində) işləyən təhsilverənlərin sertifikatlaşdırma Qaydası”nın təsdiq edilməsi haqqında” 2020-ci il 30 aprel tarixli 155 nömrəli qərarlarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Əmək Məcəlləsində, “Məktəbəqədər təhsil haqqında” və “Ümumi təhsil haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 9 iyun tarixli 909-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikası Əmək Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası qanununun tətbiq edilməsi barədə” 1999-cu il 15 aprel tarixli 122 nömrəli, “Məktəbəqədər təhsil haqqında” Azərbaycan Respublikasının 2017-ci il 14 aprel tarixli 585-VQ nömrəli Qanununun tətbiqi barədə” 2017-ci il 19 iyun tarixli 1471 nömrəli, “Ümumi təhsil haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 532-VQ nömrəli Qanununun tətbiqi barədə” 2019-cu il 27 may tarixli 711 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 24 iyul tarixli 2238 nömrəli Fərmanının 2-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 2 oktyabr tarixli 218 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 10, maddə 1000 (Cild I); 2024, № 1, maddə 83) ilə təsdiq edilmiş “Məktəbəqədər təhsil müəssisəsinin Nümunəvi Nizamnaməsi”nin 5.6.2-ci yarımbəndində “attestasiyadan” sözü “sertifikatlaşdırmadan” sözü ilə əvəz edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 30 aprel tarixli 155 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 4, maddə 501 (Cild I); Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 13 mart tarixli 153 nömrəli Qərarı) ilə təsdiq edilmiş “Dövlət ümumi təhsil müəssisələrində (ümumi təhsil üzrə təhsilverənlərə münasibətdə digər dövlət təhsil müəssisələrində) işləyən təhsilverənlərin sertifikatlaşdırma Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+2.1. 1.1-ci bənddə “və idarəetmə fəaliyyəti ilə” sözləri “fəaliyyətlə” sözü ilə əvəz edilsin;
+2.2. 1.4.3-cü yarımbənddə “5 (beş)” sözləri “3 (üç)” sözləri ilə əvəz edilsin;
+2.3. aşağıdakı məzmunda 1.5-ci bənd əlavə edilsin:
+“1.5. 60 və daha yuxarı yaşda olan şəxslərin sertifikatlaşdırmada iştirakı könüllüdür.”.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 20 may 2024-cü il
+№ 268
