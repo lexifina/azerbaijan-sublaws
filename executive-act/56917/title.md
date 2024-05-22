@@ -1,0 +1,20 @@
+AZƏRBAYCAN RESPUBLİKASI ELM VƏ TƏHSİL NAZİRLİYİNİN
+KOLLEGİYASININ QƏRARI
+№ KQ-06
+Bakı şəhəri “13” may 2024-cü il
+“Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Elm və Ali Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki orta ixtisas təhsili müəssisələrinin və digər qurumların, Peşə Təhsili üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki peşə təhsili müəssisələrinin, digər qurumların və Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların siyahılarının təsdiq edilməsi barədə” Azərbaycan Respublikası Elm və Təhsil Nazirliyi Kollegiyasının 2023-cü il 24 oktyabr tarixli KQ-06 nömrəli Qərarında dəyişiklik edilməsi haqqında
+“Azərbaycan Respublikasının Ağdərə rayonunun yaradılması haqqında” Azərbaycan Respublikasının 2023-cü il 5 dekabr tarixli 1043-VIQ nömrəli Qanununun tətbiqi və bundan irəli gələn bəzi məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 27 dekabr tarixli 2431 nömrəli Fərmanının icrasını təmin edilməsi haqqında” Nazirlər Kabinetinin 2023-cü il 30 dekabr tarixli 1068s nömrəli Sərəncamının 4-cü hissəsinin və “Azərbaycan Respublikasının Ağdam, Cəbrayıl, Füzuli, Xocalı, Xocavənd, Qubadlı, Laçın və Şuşa rayonlarının inzibati ərazi bölgüsündə qismən dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 5 dekabr tarixli 1044-VIQ nömrəli Qanununun icrasının təmin edilməsi barədə” Nazirlər Kabinetinin 2023-cü il 30 dekabr tarixli 1069s nömrəli Sərəncamının 2-ci hissəsinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikası Prezidentinin 2023-cü il 24 iyul tarixli 2242 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi haqqında Əsasnamə”nin 5.11-ci bəndini rəhbər tutaraq Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyası qərara alır:
+1. Azərbaycan Respublikası Elm və Təhsil Nazirliyi Kollegiyasının 2023-cü il 24 oktyabr tarixli KQ-06 nömrəli Qərarı ilə təsdiq edilmiş 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda aşağıdakı dəyişikliklər edilsin:
+1.1. “I.Məktəbəqədər təhsil müəssisələri” bölməsinin 5.170-ci bəndində “Tərtər rayonu Talış kənd uşaq bağçası” sözləri “Ağdərə rayonu Talış kənd uşaq bağçası” sözləri ilə əvəz edilsin;
+1.2. “II.Ümumi təhsil müəssisələri” bölməsi üzrə:
+1.2.1. 6.369-cu bənddə “Şuşa rayonu Malıbəyli kənd 1 nömrəli tam orta məktəb” sözləri “Xocalı rayonu Malıbəyli kənd tam orta məktəbi” sözləri ilə əvəz edilsin;
+1.2.2. 6.370-ci bənddə “Şuşa rayonu Quşçular kənd tam orta məktəb” sözləri “Xocalı rayonu Quşçular kənd tam orta məktəbi” sözləri ilə əvəz edilsin;
+1.2.3. 6.376-cı, 6.377-ci, 6.413-cü, 6.415-ci və 13.148-ci bəndlər ləğv edilsin və aşağıdakı məzmunda 6.376-1-ci, 6.376-2-ci, 6.376-3-cü, 6.376-4-cü və 6.376-5-ci bəndlər əlavə edilsin:
+“6.376-1. Ağdərə rayonu Göyarx kənd Dağıstan Əzizov adına tam orta məktəbi
+6.376-2. Ağdərə rayonu Şıxarx qəsəbə Sarvan Quliyev adına tam orta məktəbi
+6.376-3. Ağdərə rayonu Talış kənd tam orta məktəbi
+6.376-4. Ağdərə rayonu Umudlu kənd Sabir Paşayev adına tam orta məktəbi
+6.376-5. Ağdərə rayonu Həsənqaya kənd ümumi orta məktəbi”.
+2. Azərbaycan Respublikası Elm və Təhsil Nazirliyi Aparatının Hüquq şöbəsinə (S.Mahmudov) tapşırılsın ki, bu Qərarın 3 gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
+3. Azərbaycan Respublikası Elm və Təhsil Nazirliyi Aparatının Vətəndaşlara xidmət və sənədlərlə iş şöbəsinə (R.Xanlarov) tapşırılsın ki, bu Qərarın surətinin Nazirliyin aidiyyəti struktur bölmə və qurumlarına göndərilməsini təmin etsin.
+Kollegiyanın sədri, Nazir | Emin Əmrullayev
