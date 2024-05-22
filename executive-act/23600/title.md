@@ -5,7 +5,7 @@ Bakı şəhəri “ 21 ” may 2012-ci il
 “Azərbaycan Respublikasında doğum, ölüm və perinatal ölüm halları haqqında” rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 14.4-cü bəndinin icrasının təmin edilməsi məqsədilə Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Əhali və gender statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
+1. Əhali və gender statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:[^1]
 1.1. “Azərbaycan Respublikasında doğum, ölüm və perinatal ölüm halları haqqında” 2 №-li (səhiyyə) aylıq rəsmi statistika hesabatı forması (əlavə olunur);
 1.2. “Azərbaycan Respublikasında doğum, ölüm və perinatal ölüm halları haqqında” 2 №-li (səhiyyə) aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən üç gün keçənədək Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
@@ -24,3 +24,8 @@ GÖSTƏRİŞ
 - A sütununda göstəricilərin sıra nömrəsi göstərilir;
 - B sütununda tibbi qeydiyyat formasının adı göstərilir;
 - 1-ci sütunda ölkə üzrə doğum (AZS-103), ölüm (AZS-106) və perinetal ölüm (AZS-106/2) haqqında tibbi şəhadətnamələrin sayı göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 may 2024-cü il tarixli 15/05 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405081505, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 may 2024-cü il tarixli 15/05 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405081505, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə qərarın 1-ci hissəsi ləğv edilmişdir.
