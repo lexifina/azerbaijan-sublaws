@@ -31,7 +31,7 @@ GÖSTƏRİŞ
 2. Azərbaycan Respublikasının Dövlət Statistika Komitəsi Formada açıqlanan məlumatlarının məxfi saxlanmasına zəmanət verir və həmin məlumatlardan yalnız ümumiləşdirilmiş göstəricilərin formalaşdırılması üçün istifadə edilir.
 3. Formada bank təşkilatının xarici ölkə rezidentləri qarşısında kredit, depozit, qiymətli kağızlar və s. üzrə borcun qalıqları və onun hərəkəti haqqında məlumatlar göstərilir.
 4. Xarici borc - gələcək dövrlərdə borcun əsas hissəsinin və ya faizlərin ödənilməsini tələb edən ölkə rezidentlərinin qeyri-rezidentlər qarşısında ödənilməmiş cari və şərtsiz öhdəliklərin qalıqlarıdır.
-5. Depozit – müvafiq müqavilə şərtləri ilə faizlər və ya komisyon haqlar ödənilməklə və ya ödənilmədən müştərilərin (əmanətçilərin) tələbi ilə qaytarılmasını və ya başqa hesaba köçürülməsini nəzərdə tutan bankın balansında aparılan cari, əmanət (depozit) və ya digər hesaba qoyulmuş və ya köçürülmüş pul vəsaitidir.
+5. Depozit – müvafiq müqavilə şərtləri ilə faizlər və ya komisyon haqlar ödənilməklə və ya ödənilmədən müştərilərin (əmanətçilərin) tələbi ilə qaytarılmasını və ya başqa hesaba köçürülməsini nəzərdə tutan bankın balansında aparılan cari, əmanət (depozit) və ya digər hesaba qoyulmuş və ya köçürülmüş pul vəsaitidir (elektron pulun emissiya edilməsi üçün qəbul edilmiş pul vəsaitləri istisna olmaqla).[^1]
 Depozitlər likvid və digər depozitlərə bölünür.
 Likvid depozitlərə aşağıdakılar aiddir:
 - cərimə və hər hansı bir məhdudiyyət qoyulmadan ilk tələblə nominalı üzrə nağd pula dəyişdirilə bilən depozitlər;
@@ -55,3 +55,8 @@ Uzunmüddətli kredit və borclara ilkin ödənilmə müddətləri bir ildən ar
 10. 10-cu sütunda hesabat dövrünün sonuna borcun əsas hissəsinin və ödənilməli olan faizlərin qalığı əks etdirilir.
 11. Formanın məlumatları doldurularkən aşağıdakı bərabərliyə riayət edilməlidir:
 süt.10 = süt.1 + süt.2 + süt 3 - süt.4 - süt.5 + süt.6 + süt.7 + süt.8 + süt.9
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 may 2024-cü il tarixli 14/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405081408, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 may 2024-cü il tarixli 14/08 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405081408, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə “Bankın xarici borcu haqqında” 3-xarici borc №-li rüblük rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 5-ci hissəsinin birinci abzasına “pul vəsaitidir” sözlərindən sonra “(elektron pulun emissiya edilməsi üçün qəbul edilmiş pul vəsaitləri istisna olmaqla)” sözləri əlavə edilmişdir.
