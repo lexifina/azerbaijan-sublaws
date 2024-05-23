@@ -1,4 +1,3 @@
-lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Dəmiryol nəqliyyatının texniki istismar Qaydaları”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2009-cu il 20 iyul tarixli 383 nömrəli Sərəncamında dəyişikliklər edilməsi və Səhmdar Cəmiyyətinin fəaliyyətinin təkmilləşdirilməsi ilə bağlı əlavə tədbirlər barədə” Azərbaycan Respublikası Prezidentinin 2015-ci il 18 sentyabr tarixli 622 nömrəli Fərmanının 2.1-1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -583,6 +582,7 @@ Bərpa vasitələri
 8.31.2. 5-ci sinif dəmir yollarında və qeyri-ümumi istifadəli dəmir yollarında olan bütün növ ballast dəmir yollarında tətbiq olunan ballast olmalıdır.
 8.32. Birbaşa ballast qatının altında, əsas meydançadan aşağı ballast qatının altında yerləşən süxurların təmirlərarası müddətdə dəmiryol hərəkət tərkibindən və dəmir yolunun üst quruluşundan, onun həndəsi konturlarını dağıtmadan və pozmadan, normativ yükgötürmə qabiliyyətini (bundan sonra-torpaq yatağının əsas meydançasının daşıma qabiliyyəti) təmin etmək üçün qarışmayan süxurdan xüsusi formaya salınmış torpaq yatağının düzəldilmiş üst qatının ballastın altından döşənməsinin vacibliyi, torpaq yatağının işçi zonasının normadan yüksək qalıq və elastik deformasiyaların qarşısının alınması (qoruyucu təbəqə) layihə sənədləri ilə müəyyən olunur.
 8.33. Asbest ballastı dəyişdirilərkən ətraf mühitin çirklənməsinin qarşısının alınmasına dair tələblər yerinə yetirilməlidir.
+* (8.33-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
 8.34. Ballast süxurlarının, ballast palçıq sıçramalarının, yatma və qabarmaların aktiv yaranma yerlərində torpaq yatağının əsas meydançasının stabilləşdirilməsi işləri nəzərdə tutulmalıdır.
 8.35. 1-3-cü sinif dəmir yollarında 1-3-cü dərəcəli (ƏTY, ƏTK, OT) əsaslı təmir işləri aparılan zaman yamacların artırılmış dikliyinin aradan qaldırılması və torpaq tökümünün yamaclarında ballast şleyflərinin kəsilməsi və ya bərkidilməsi nəzərdə tutulmalıdır.
 8.36. Suötürücü və drenaj qurğuları (küvetlər, novlar, uzununa və dağüstü qanovlar, drenajlar, eninə kəsmələr, lağımlar, quyular) onların fəaliyyətini təmin edən vəziyyətə gətirilməlidir. Suötürücü və drenaj qurğularının konstruksiyası və materialı növbəti planlı təmirə kimi onların saz işini təmin etməlidir.
@@ -2188,3 +2188,6 @@ Aktın arxa tərəfi
 Dəmiryol hərəkət tərkibinə baxış zamanı aşkar edilmiş uyğunsuzluqların siyahısı
 Dəmiryol hərəkət tərkibinə baxış zamanı “Dəmiryol nəqliyyatının texniki istismar Qaydaları”nın bəndi göstərilməklə aşkar edilmiş uyğunsuzluqların adı | Nəzarət metodu (vizual; alətlə ölçmə; hesabat-uçot sənədləri üzrə)
 İnfrastruktur sahibinin səlahiyyətli nümayəndəsi ______________________________________________________________________________ (soyadı, adı, atasının adı, vəzifəsi, imzası) Dəmiryol hərəkət tərkibini istehsal edən, modernləşdirən, təmir edən müəssisənin səlahiyyətli nümayəndəsi ______________________________________________________________________________ (soyadı, adı, vəzifəsi, imzası) Tarix və vaxt “____” ___________ 20___ il _______ saat _______ dəqiqə.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 sentyabr 2026-cı il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166) (Bu Qərar 2027-ci il iyulun 1-dən qüvvəyə minir.)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
