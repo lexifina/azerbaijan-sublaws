@@ -35,6 +35,8 @@ Q A Y D A S I
 3.9. Təqdim edilmiş sənədlərdə, yaxud müayinə zamanı nəqliyyat vasitəsinin mühərrik, ban və şassi nömrələrində, habelə rəngində uyğunsuzluq aşkar edildikdə, yeni dövlət qeydiyyat nişanı verilmir və səbəbləri göstərilməklə, şəxsə yazılı şəkildə imtina edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 may 2018-ci il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 may 2018-ci il, № 107, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 5, maddə 1121)
+2. 17 iyul 2021-ci il tarixli 219 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 iyul 2021-ci il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 881)
+3. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 may 2018-ci il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə rəqəmlərin və hərflərin kombinasiyası üzrə dövlət qeydiyyat nişanlarının verilmə Qaydası”nın 2.2.3-cü yarımbəndinə “dövlət rüsumunun” sözlərindən sonra “, habelə şəxs barəsində qanuni qüvvəyə minmiş və icrası təxirə salınmamış və ya icrasına möhlət verilməmiş yol hərəkəti və yol hərəkəti təhlükəsizliyinin təmin edilməsi qaydaları əleyhinə olan inzibati xəta haqqında iş üzrə tətbiq edilən inzibati cərimələrin” sözləri əlavə edilmişdir.
