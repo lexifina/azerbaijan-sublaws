@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məktəbəqədər təhsil haqqında” Azərbaycan Respublikasının 2017-ci il 14 aprel tarixli 585-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 19 iyun tarixli 1471 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -45,8 +46,9 @@ QAYDASI
 4.4.4. tərbiyəçi-müəllimin və ailə üzvlərinin sağlamlığı haqqında arayış;
 4.4.5. tərbiyəçi-müəllimin təhsili haqqında sənəd;
 4.4.6. ailə tipli təlim qrupu haqqında rayon (şəhər) gigiyena və epidemiologiya mərkəzlərinin və Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Dövlət Yanğın Nəzarəti Xidmətinin yerli qurumlarının müsbət rəyi.
+4.4-1. Ailə tipli təlim qruplarının yaradılması üçün tələb olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
 4.5. Ailə tipli təlim qrupunun yaradılması ilə bağlı ərizəyə “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq baxılır.
-4.6. Ailə tipli təlim qrupunun yaradılmasına razılıq verildiyi halda, Nazirlik ailə tipli təlim qrupu yaradılacaq ən yaxın inzibati ərazi vahidində fəaliyyət göstərən dövlət məktəbəqədər təhsil müəssisəsinə ailə tipli təlim qrupunun yaradılması barədə göstəriş verir. [^2]
+4.6. Ailə tipli təlim qrupunun yaradılmasına razılıq verildiyi halda, Nazirlik ailə tipli təlim qrupu yaradılacaq ən yaxın inzibati ərazi vahidində fəaliyyət göstərən dövlət məktəbəqədər təhsil müəssisəsinə ailə tipli təlim qrupunun yaradılması barədə göstəriş verir. [^3]
 4.7. Təqdim olunan sənədlərdə göstərilən məlumatlar “Məktəbəqədər təhsil haqqında” Azərbaycan Respublikası Qanununun və bu Qaydanın tələblərinə uyğun olmadıqda, ailə tipli təlim qruplarının yaradılmasından imtina edilir. Bu halda imtinanın əsasları göstərilməklə, ərizəçiyə məlumat verilir.
 4.8. Ailə tipli təlim qrupunun yaradılması ilə bağlı imtinadan inzibati qaydada və (və ya) məhkəməyə şikayət verilə bilər.
 5. Ailə tipli təlim qruplarının maliyyələşdirilməsi
@@ -58,7 +60,7 @@ QAYDASI
 6.4. İcma əsaslı təlim qrupları aşağıdakı binalarda təşkil edilə bilər:
 6.4.1. fəaliyyət göstərməyən hər hansı təhsil müəssisəsində;
 6.4.2. ümumi təhsil müəssisəsində;
-6.4.3. yaradıcılıq və inkişaf mərkəzində;[^3]
+6.4.3. yaradıcılıq və inkişaf mərkəzində;[^4]
 6.4.4. dövlət mülkiyyətində olan binalarda;
 6.4.5. bələdiyyə və xüsusi mülkiyyətdə olan binalarda.
 6.5. İcma əsaslı təlim qruplarının təşkil olunduğu binalar aşağıdakı tələblərə cavab verməlidir:
@@ -73,7 +75,7 @@ QAYDASI
 6.8.2. tərbiyəçi-müəllim və digər kadrların sağlamlığı haqqında arayış;
 6.8.3. icma əsaslı təlim qrupunun yerləşdirilməsi nəzərdə tutulan binanın ünvanı və rayon (şəhər) gigiyena və epidemiologiya mərkəzlərinin və Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Dövlət Yanğın Nəzarəti Xidmətinin yerli qurumlarının bina haqqında müsbət rəyi;
 6.8.4. Azərbaycan Respublikasında vergi ödəyicisi kimi uçota alınmış icma üzvü (üzvləri) və icma əsaslı təlim qrupunun yerləşdirilməsi nəzərdə tutulan binanın tabeliyində olduğu aidiyyəti orqan və ya mülkiyyətçi arasında bağlanılmış müqavilənin surəti.
-6.9. Nazirlik bu Qaydanın 6.8-ci bəndində göstərilən məlumatların təqdim edildiyini təsdiq edir. [^4]
+6.9. Nazirlik bu Qaydanın 6.8-ci bəndində göstərilən məlumatların təqdim edildiyini təsdiq edir. [^5]
 7. İcma əsaslı təlim qruplarında işləyən pedaqoji kadrlar
 7.1. İcma əsaslı təlim qruplarında işləmək üçün müvafiq təhsili olan müəllim-tərbiyəçilər və ya kadr çatışmazlığı olduğu halda, icma üzvləri tərəfindən qayğıkeş, məsuliyyətli valideynlər (digər qanuni nümayəndələr) tövsiyə edilir.
 7.2. İcma əsaslı təlim qruplarında pedaqoji işin təşkili və ona nəzarət yerli təhsili idarəetmə orqanı tərəfindən həyata keçirilir.
@@ -82,7 +84,7 @@ QAYDASI
 8.1.1. I növbə - saat 9:00-dan 12:00-dək;
 8.1.2. II növbə - saat 13:00-dan 16:00-dək.
 8.2. İcma əsaslı təlim qruplarında uşaqların sayı 10-15 nəfər müəyyən edilir.
-8.3. İcma əsaslı təlim qruplarında tibbi xidmət ərazi üzrə dövlət tibb müəssisəsi tərəfindən həyata keçirilir. [^5]
+8.3. İcma əsaslı təlim qruplarında tibbi xidmət ərazi üzrə dövlət tibb müəssisəsi tərəfindən həyata keçirilir. [^6]
 8.4. İcma əsaslı təlim qruplarında təlim bu qrupu təşkil edən icma üzvü (üzvləri) və valideynlər (digər qanuni nümayəndələr) arasında bağlanılmış müqaviləyə uyğun olaraq ödənişli əsaslarla həyata keçirilir.
 9. İcma əsaslı təlim qruplarının maliyyələşdirilməsi
 9.1. İcma əsaslı təlim qruplarında göstərilən xidmətlərə görə valideynlər (digər qanuni nümayəndələr) tərəfindən bu Qaydanın 8.4-cü bəndində qeyd olunan müqaviləyə müvafiq olaraq maliyyə vəsaiti ödənilir.
@@ -137,13 +139,16 @@ QAYDASI
 2. 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1409)
 3. 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 404)
 4. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+5. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.4-cü bəndində “yerli icra hakimiyyəti orqanına” sözləri “Azərbaycan Respublikasının Təhsil Nazirliyinə (bundan sonra – Nazirlik)” sözləri ilə əvəz edilmişdir.
     21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.4-cü bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^2]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.6-cı, 6.8-ci, 11.3-cü və 11.8-ci bəndlərində ismin müvafiq hallarında “yerli icra hakimiyyəti orqanı” sözləri ismin müvafiq hallarında “Nazirlik” sözü ilə əvəz edilmişdir.
-[^3]: 8 noyabr 2018-ci il tarixli 483 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 6.4.3-cü yarımbəndi yeni redaksiyada verilmişdir.
+[^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”na yeni məzmunda 4.4-1-ci bənd əlavə edilmişdir.
+    21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.4-cü bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^3]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 4.6-cı, 6.8-ci, 11.3-cü və 11.8-ci bəndlərində ismin müvafiq hallarında “yerli icra hakimiyyəti orqanı” sözləri ismin müvafiq hallarında “Nazirlik” sözü ilə əvəz edilmişdir.
+[^4]: 8 noyabr 2018-ci il tarixli 483 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 6.4.3-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     6.4.3. uşaq yaradıcılıq mərkəzində;
-[^4]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 6.9-cu bəndində “Yerli icra hakimiyyəti orqanı” sözləri “Nazirlik” sözü ilə əvəz edilmişdir.
-[^5]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 8.3-cü bəndində “ərazi üzrə səhiyyə müəssisəsi” sözləri “ərazi üzrə dövlət tibb müəssisəsi” sözləri ilə əvəz edilmişdir.
+[^5]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 6.9-cu bəndində “Yerli icra hakimiyyəti orqanı” sözləri “Nazirlik” sözü ilə əvəz edilmişdir.
+[^6]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə tipli, icma əsaslı, qısamüddətli təlim qruplarında məktəbəqədər təhsilin təşkili Qaydası”nın 8.3-cü bəndində “ərazi üzrə səhiyyə müəssisəsi” sözləri “ərazi üzrə dövlət tibb müəssisəsi” sözləri ilə əvəz edilmişdir.

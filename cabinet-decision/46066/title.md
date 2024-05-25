@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Mikro, kiçik və orta sahibkarlığın inkişafı ilə əlaqədar təhsil, elm, tədqiqat və dəstək layihələrinin maliyyələşdirilməsi Qaydası”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 26 iyun tarixli 148 nömrəli Fərmanının 6.7-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -83,6 +84,7 @@ QAYDASI
 7.9.3. layihənin büdcəsinin maliyyə əsaslandırılması;
 7.9.4. KOB subyekti olan fiziki şəxsin, yaxud hüquqi şəxsin nümayəndəsinin şəxsiyyətini və səlahiyyətlərini təsdiq edən sənədlərin surətləri;
 7.9.5. müraciət edən hüquqi şəxs barədə hüquqi şəxslərin dövlət reyestrindən çıxarışının və nizamnaməsinin surətləri.
+7.9-1. Müsabiqədə iştirak üçün tələb olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^3]
 7.10. Bu Qaydada nəzərdə tutulmuş sahələr üzrə müsabiqədə iştirak üçün bu Qaydanın 7.9-cu bəndində göstərilən sənədlər “Elektron hökumət” portalı vasitəsilə elektron qaydada və ya kağız daşıyıcılarda birbaşa Agentliyə təqdim olunur.
 7.11. Elan müddəti ərzində müsabiqəyə təqdim olunan bütün layihələr təqdim edildiyi gün Agentlik tərəfindən qeydiyyata alınır və bu barədə müraciət edənə məlumat verilir. Qeydiyyata alınmış layihələr müsabiqənin başlanıldığı gün layihələrin ekspertizasının keçirilməsi məqsədilə ekspert komissiyasına təqdim edilir.
 7.12. Müsabiqəyə təqdim olunan layihədə aşağıdakılar göstərilir:
@@ -167,9 +169,11 @@ QAYDASI
 12.1. Layihələrin hazırlanması, ərizə və digər sənədlərin düzgün doldurulması məqsədilə Agentlik tərəfindən təlim, məsləhət və seminar xarakterli tədbirlər təşkil edilir.
 12.2. Müsabiqələrlə bağlı məlumatlar daima yenilənməklə, Agentliyin rəsmi internet səhifəsində yerləşdirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31)
-2. 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 28 mart 2024-ci il, № 63)
+1. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
+2. 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 28 mart 2024-ci il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 341)
+3. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsi ləğv edilmişdir.
 [^2]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mikro, kiçik və orta sahibkarlığın inkişafı ilə əlaqədar təhsil, elm, tədqiqat və dəstək layihələrinin maliyyələşdirilməsi Qaydası”nın 1.5-ci bəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^3]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mikro, kiçik və orta sahibkarlığın inkişafı ilə əlaqədar təhsil, elm, tədqiqat və dəstək layihələrinin maliyyələşdirilməsi Qaydası”na yeni məzmunda 7.9-1-ci bənd əlavə edilmişdir.

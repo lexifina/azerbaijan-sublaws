@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Elmi fəaliyyətin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Elm haqqında” Azərbaycan Respublikasının 2016-cı il 14 iyun tarixli 271-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 9 avqust tarixli 1009 nömrəli Fərmanının 1.1.9-cu yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -36,6 +37,7 @@ QAYDASI
 3.2.1. iddiaçı olan fiziki şəxsin şəxsiyyətini təsdiq edən sənədin surəti;
 3.2.2. iddiaçı olan hüquqi şəxs barədə hüquqi şəxslərin dövlət reyestrindən çıxarışın və nizamnaməsinin surəti.
 3.3. Bu Qaydanın 3.2.1-ci və 3.2.2-ci yarımbəndlərində göstərilən şəxslərin adından başqa şəxs ərizə ilə müraciət etdiyi halda, onun səlahiyyətini təsdiq edən etibarnamə və təqdim edilməsi nəzərdə tutulmuş sənədlərin surəti notariat qaydada təsdiq edilir.
+3.3-1. Bu Qaydanın 3.2-ci və 3.3-cü bəndlərində nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^1]
 3.4. Təqdim olunan layihələrdə aşağıdakılar göstərilir:
 3.4.1. layihənin adı;
 3.4.2. layihənin annotasiyası və açar sözlər;
@@ -46,7 +48,7 @@ QAYDASI
 3.5. Müsabiqəyə təqdim edilən bütün layihələr iki dildə - Azərbaycan dilində və Donorun müəyyənləşdirdiyi xarici dildə tərtib edilməlidir. Xarici dildə müsabiqəyə təqdim edilən sənədlərin notariat qaydasında təsdiq edilmiş tərcüməsi əlavə edilməlidir.
 3.6. Yalnız bu Qaydanın tələblərə uyğun təqdim olunmuş layihələr ekspertiza mərhələsinə buraxılır.
 3.7. Müsabiqəyə təqdim olunan sənədlər geri qaytarılmır.
-3.8. Müsabiqəyə təqdim olunmuş layihənin ideyasının obyektiv formada orijinal ifadəsi müəlliflik hüququnun obyekti kimi Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyində qeydiyyatdan keçirilir.[^1]
+3.8. Müsabiqəyə təqdim olunmuş layihənin ideyasının obyektiv formada orijinal ifadəsi müəlliflik hüququnun obyekti kimi Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyində qeydiyyatdan keçirilir.[^2]
 3.9. Donor müsabiqəyə layihələrin təqdim olunması müddətində, layihələrin tərtibatı və tələb olunan sənədlərlə bağlı yaranan sualların cavablandırılması, məsləhətlərin verilməsi və təlimatların hazırlanması üzrə işləri təşkil edir.
 4. Müsabiqəyə təqdim olunan layihələrin ekspertizası
 4.1. Müsabiqəyə təqdim olunan bütün layihələr ekspertizadan keçirilir. Ekspertizanın əsas məqsədi təqdim olunmuş layihələrin elmi səviyyəsinin və onların yerinə yetirilməsi imkanlarının qiymətləndirilməsindən və maliyyələşdirilməsinin məqsədəuyğunluğunun müəyyən edilməsindən ibarətdir.
@@ -66,6 +68,8 @@ QAYDASI
 5.6. Donor verdiyi qrantın təyinatı üzrə istifadə edilməsinə nəzarəti həyata keçirir. Donor maliyyələşdirdiyi layihələr üzrə hesabatlar (rüblük, yarımillik, illik, aralıq və yekun) tələb etmək və maliyyə monitorinqini keçirmək, qiymətləndirmə aparmaq hüququna malikdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 dekabr 2018-ci il tarixli 537 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 dekabr 2018-ci il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №12, II kitab, maddə 2733)
+2. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 dekabr 2018-ci il tarixli 537 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elmi fəaliyyətin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 3.8-ci bəndində “Müəllif Hüquqları Agentliyində” sözləri “Əqli Mülkiyyət Agentliyində” sözləri ilə əvəz edilmişdir.
+[^1]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elmi fəaliyyətin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”na yeni məzmunda 3.3-1-ci bənd əlavə edilmişdir.
+[^2]: 18 dekabr 2018-ci il tarixli 537 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elmi fəaliyyətin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 3.8-ci bəndində “Müəllif Hüquqları Agentliyində” sözləri “Əqli Mülkiyyət Agentliyində” sözləri ilə əvəz edilmişdir.

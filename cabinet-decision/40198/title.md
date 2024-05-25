@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi Qaydası”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidməti haqqında Əsasnamənin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 19 aprel tarixli 1340 nömrəli Fərmanının 2.1.4-cü yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -33,7 +34,8 @@ QAYDASI
 3.2.3. sağlamlıq haqqında arayış;
 3.2.4. 3 x 4 sm ölçüdə 2 (iki) ədəd fotoşəkil;
 3.2.5. müraciət edənin şəxsiyyətini təsdiq edən sənəd.
-3.3. Bu Qaydanın 3.2-ci bəndində göstərilən sənədləri təqdim edən gəmi sürücüsü 10 (on) gün müddətində imtahanlara buraxılır. Sənədlərdə aradan qaldırılması mümkün olan çatışmazlıqlar aşkar edildikdə, həmin çatışmazlıqların aradan qaldırılmasının zəruriliyi barədə məlumat müraciət edənə 3 (üç) gün müddətində yazılı formada bildirilir. Müraciət edən aşkar olunmuş çatışmazlıqları aradan qaldırdıqdan sonra imtahana buraxılır.
+3.2-1. Gəmi sürücülərinin imtahanlara buraxılması üçün nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
+3.3. Bu Qaydanın 3.2-ci bəndində göstərilən sənədləri təqdim edən gəmi sürücüsü 10 (on) gün müddətində imtahanlara buraxılır. Sənədlərdə aradan qaldırılması mümkün olan çatışmazlıqlar (bu Qaydanın 3.2-1-ci bəndinin tələbləri nəzərə alınmaqla) aşkar edildikdə, həmin çatışmazlıqların aradan qaldırılmasının zəruriliyi barədə məlumat müraciət edənə 3 (üç) gün müddətində yazılı formada bildirilir. Müraciət edən aşkar olunmuş çatışmazlıqları aradan qaldırdıqdan sonra imtahana buraxılır. [^3]
 3.4. İmtahanın keçirilməsi haqqında qərar Xidmətin rəisi tərəfindən imtahan komissiyasının təqdimatına əsasən qəbul edilir.
 4. İmtahanların keçirilməsi
 4.1. İmtahanlar komissiya üzvləri tərəfindən tədris proqramı əsasında keçirilir.
@@ -46,7 +48,7 @@ QAYDASI
 5.3. “Qeyri-məqbul” qiyməti alan gəmi sürücüsü təkrar imtahanlara 7 (yeddi) gündən tez olmayaraq buraxılır.
 5.4. Protokol Xidmətdə saxlanılır.
 6. Sürücülük vəsiqəsinin rəsmiləşdirilməsi və verilməsi
-6.1. İmtahanlardan “məqbul” alan gəmi sürücüsünə 10 (on) gün müddətində sürücülük vəsiqəsi verilir (3 nömrəli əlavə). Sürücülük vəsiqəsini almaq üçün gəmi sürücüsü Xidmətə “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 28.20-ci maddəsində nəzərdə tutulmuş dövlət rüsumunun ödənilməsini təsdiq edən sənədi təqdim etməlidir. Sürücülük vəsiqəsi imtahan protokolunun əsasında tərtib edilir, Xidmətin rəisi tərəfindən imzalanır və möhürlənir.
+6.1. İmtahanlardan “məqbul” alan gəmi sürücüsünə 10 (on) gün müddətində sürücülük vəsiqəsi verilir (3 nömrəli əlavə). Sürücülük vəsiqəsini almaq üçün gəmi sürücüsü Xidmətə “Dövlət rüsumu haqqında” Azərbaycan Respublikası Qanununun 28.20-ci maddəsində nəzərdə tutulmuş dövlət rüsumunun ödənilməsini təsdiq edən sənədi təqdim etməlidir (bu Qaydanın 3.2-1-ci bəndinin tələbləri nəzərə alınmaqla). Sürücülük vəsiqəsi imtahan protokolunun əsasında tərtib edilir, Xidmətin rəisi tərəfindən imzalanır və möhürlənir. [^4]
 6.2. Sürücülük vəsiqəsi 5 (beş) il müddətinə verilir.
 6.3. Sürücülük vəsiqəsində aşağıdakı gəmi tipləri qeyd edilir:
 6.3.1. stasionar mühərrikli qayıq;
@@ -62,6 +64,7 @@ QAYDASI
 6.7.2. 3 x 4 sm ölçüdə 2 (iki) ədəd fotoşəkil;
 6.7.3. sağlamlıq haqqında arayış;
 6.7.4. müraciət edənin şəxsiyyətini təsdiq edən sənəd.
+6.7-1. Yeni sürücülük vəsiqəsi almaq üçün nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^5]
 6.8. Bu Qaydanın 6.7-ci bəndində göstərilən sənədləri təqdim edən gəmi sürücülərinə imtahanlar verilmədən etibarlılıq müddəti bitmiş sürücülük vəsiqəsi geri alınmaqla 10 (on) gün müddətində yeni sürücülük vəsiqəsi verilir.
 6.9. Sürücülük vəsiqəsində göstərilən qeydlər “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin qeydiyyatı kitabı”na (bundan sonra - qeydiyyat kitabı) daxil edilir (4 nömrəli əlavə). Gəmi sürücüsü sürücülük vəsiqəsini almasını qeydiyyat kitabında imzası ilə təsdiq edir.
 6.10. Gəmi sürücüsü tərəfindən sürücülük vəsiqəsinin itirilməsi ilə əlaqədar Xidmətə yazılı ərizə ilə müraciət olunduqda, ona 10 (on) gün müddətində üzərində “DUBLİKAT” ştampı vurulmuş yeni sürücülük vəsiqəsi verilir. Bu halda, qeydiyyat kitabında dublikat sürücülük vəsiqəsinin verilmə tarixi, seriyası və nömrəsi qeyd olunur.
@@ -93,6 +96,11 @@ Protokol | Gəminin tipi | Sürücülük vəsiqəsinin seriyası və nömrəsi |
 Nömrəsi | Tarixi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 4 aprel 2022-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 377)
+22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 aprel 2022-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi Qaydası”nın 2.6.3-cü yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə əvəz edilmişdir.
+[^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi Qaydası”na yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
+[^3]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi Qaydası”nın 3.3-cü bəndin ikinci cümləsinə (birinci halda) “çatışmazlıqlar” sözündən sonra “(bu Qaydanın 3.2-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^4]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi Qaydası”nın 6.1-ci bəndin ikinci cümləsinə “təqdim etməlidir” sözlərindən sonra “(bu Qaydanın 3.2-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^5]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi Qaydası”na yeni məzmunda 6.7-1-ci bənd əlavə edilmişdir.

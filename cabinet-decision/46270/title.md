@@ -8,6 +8,7 @@ Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 7 noyabr 2020-ci il
 № 447
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 7 noyabr tarixli 447 nömrəli Qərarı ilə təsdiq edilmişdir.
+* (Bu qaydanın Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 9 iyul tarixli 209 nömrəli Qərarı ilə yeni redaksiyada verilməsi 2028-ci il yanvar 1-dən qüvvəyə minir.)
 Tibb müəssisələrinin akkreditasiyası
 QAYDASI
 1. Ümumi müddəalar
@@ -24,8 +25,9 @@ QAYDASI
 2.3.2. təhlükəsizliyin təmin edilməsi (binanın təhlükəsizliyi, sanitariya-gigiyena və mühəndis-texniki vəziyyəti, infeksion nəzarət, tibbi tullantıların idarə edilməsi, tibbi avadanlıqlara nəzarət və farmakonəzarət və s.);
 2.3.3. müalicə və pasiyentlərə xidmət (pasiyentin təhlükəsizliyinin və hüquqlarının təmin olunması, müayinə və müalicə tədbirləri, qidalanma və s.).
 2.4. Tibb müəssisəsi akkreditasiyanın keçirilməsi üçün ərizə ilə Komissiyaya müraciət edir. Ərizəyə bu Qaydanın 1 nömrəli əlavəsinə uyğun olaraq “Tibb Müəssisələrinin Akkreditasiyası Komissiyasına təqdim olunmalı sənədlərin Siyahısı”nın (bundan sonra - Siyahı) 2-5-ci hissələrində göstərilən sənədlər əlavə edilir.
+2.4-1. Bu Qaydanın 1 nömrəli əlavəsinə uyğun olaraq “Tibb Müəssisələrinin Akkreditasiyası Komissiyasına təqdim olunmalı sənədlərin Siyahısı”nın 2-5-ci hissələrində göstərilən sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər tibb müəssisəsindən tələb edilmir. Belə sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi tibb müəssisəsinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya tibb müəssisəsi tərəfindən təmin edilir.[^3]
 2.5. Komissiya ərizənin qəbul edildiyi gündən etibarən 10 (on) iş günü müddətində təqdim edilmiş sənədlərin Siyahıya uyğun olmasını və düzgünlüyünü yoxlayır. Sənədlər Siyahıya uyğun olduğu halda Komissiya 3 (üç) iş günü müddətində akkreditasiya prosedurunun başlanılması tarixi barədə tibb müəssisəsinə bildiriş göndərir.
-2.6. Siyahıda göstərilən bütün sənədlər təqdim edilmədikdə və ya təqdim edilmiş sənədlərdə qeyri-dəqiq və ya natamam məlumatlar aşkarlandıqda, Komissiya 3 (üç) iş günü müddətində çatışmazlıqlar göstərilməklə müşayiət məktubu ilə təqdim olunan sənədləri tibb müəssisəsinə geri qaytarır.
+2.6. Siyahıda göstərilən bütün sənədlər təqdim edilmədikdə (bu Qaydanın 2.4-1-ci bəndinin tələbləri nəzərə alınmaqla) və ya təqdim edilmiş sənədlərdə qeyri-dəqiq və ya natamam məlumatlar aşkarlandıqda, Komissiya 3 (üç) iş günü müddətində çatışmazlıqlar göstərilməklə müşayiət məktubu ilə təqdim olunan sənədləri tibb müəssisəsinə geri qaytarır. [^4]
 2.7. Tibb müəssisəsinin sənədlərdəki çatışmazlıqlar aradan qaldırıldıqdan sonra yenidən müraciət etmək hüququ vardır.
 2.8. Bu Qaydanın 2.3-cü bəndinə uyğun olaraq tibb müəssisəsinin akkreditasiyası üzrə qiymətləndirmə Komissiyanın sədri tərəfindən yaradılmış işçi qrup tərəfindən aparılır.
 2.9. İşçi qrup aparılmış qiymətləndirmənin nəticəsi barədə hesabat hazırlayaraq Komissiyaya təqdim edir.
@@ -49,7 +51,7 @@ QAYDASI
 3.1.1. Komissiyanın qərarlarını qanunvericilikdə nəzərdə tutulmuş qaydada mübahisələndirmək;
 3.1.2. akkreditasiyadan təkrar keçmək.
 3.2. Akkreditasiya olunan tibb müəssisələrinin aşağıdakı vəzifələri vardır:
-3.2.1. akkreditasiyanın keçirilməsi üçün Siyahıda göstərilən sənədləri təqdim etmək;
+3.2.1. akkreditasiyanın keçirilməsi üçün Siyahıda göstərilən sənədləri təqdim etmək (bu Qaydanın 2.4-1-ci bəndinin tələbləri nəzərə alınmaqla); [^5]
 3.2.2. akkreditasiyanın keçirilməsi üçün müəssisədə şərait yaratmaq.
 4. Komissiyanın hüquq və vəzifələri
 4.1. Komissiyanın aşağıdakı hüquqları vardır:
@@ -92,7 +94,12 @@ ___________________________________ (soyadı, adı, atasının adı) |  | ______
 M.Y.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 noyabr 2023-cü il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1572)
+2. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
+3. 9 iyul 2026-cı il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyul 2026-cı il, “Xalq” qəzeti, 22 iyul 2026-cı il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 7, II kitab, maddə 725) (Bu Qərar 2028-ci il yanvarın 1-dən qüvvəyə minir)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 noyabr 2023-cü il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb müəssisələrinin akkreditasiyası Qaydası”nın 1.3-cü bəndindən “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyi, digər tibb müəssisələrinə münasibətdə isə” sözləri çıxarılmışdır.
 [^2]: 7 noyabr 2023-cü il tarixli 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb müəssisələrinin akkreditasiyası Qaydası”nın 1.4-cü bəndindən “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələrinə münasibətdə İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin, digər tibb müəssisələrinə münasibətdə isə” sözləri çıxarılmışdır.
+[^3]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb müəssisələrinin akkreditasiyası Qaydası”na yeni məzmunda 2.4-1-ci bənd əlavə edilmişdir.
+[^4]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb müəssisələrinin akkreditasiyası Qaydası”nın 2.6-cı bəndinə “təqdim edilmədikdə” sözlərindən sonra “(bu Qaydanın 2.4-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^5]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibb müəssisələrinin akkreditasiyası Qaydası”nın 3.2.1-ci yarımbəndinə “təqdim etmək” sözlərindən sonra “(bu Qaydanın 2.4-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.

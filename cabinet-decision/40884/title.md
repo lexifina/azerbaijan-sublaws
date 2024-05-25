@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Ali təhsil müəssisələrinin hazırlıq qruplarında tədrisin təşkili Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 13 iyun tarixli 741-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi publik hüquqi şəxsin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 11 aprel tarixli 860 nömrəli Fərmanında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2017-ci il 13 iyul tarixli 1522 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -27,10 +28,13 @@ QAYDASI
 3.4.1. tam orta təhsil haqqında sənədin əsli;
 3.4.2. təhsil haqqının ödənişini təsdiqləyən sənəd;
 3.4.3. 3x4 sm ölçüdə 6 ədəd fotoşəkil.
+3.4-1. Qeydiyyatdan keçmək üçün nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
 3.5. Qaydaların 5.10-cu bəndinə əsasən, hazırlıq qruplarında tədrisin sonunda Mərkəz tərəfindən Qaydalarda nəzərdə tutulmuş qəbul imtahanlarına uyğun olaraq buraxılış imtahanları keçirilir və buraxılış imtahanları nəticəsində müvəffəqiyyət qazanan tələbələr ali təhsil müəssisələrinin birinci kursuna qəbul olunurlar.
 3.6. Ali təhsil müəssisələrinin bakalavriat səviyyəsində hazırlıq qruplarında tədris bitdikdən sonra ali təhsil müəssisələrinin birinci kursuna qəbul olunmayan tələbələr barədə “Tələbə-Məzun” dövlət elektron məlumat sistemində müvafiq qeyd aparılır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+2. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsil müəssisələrinin hazırlıq qruplarında tədrisin təşkili Qaydası”nın 1.1-ci bəndində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsil müəssisələrinin hazırlıq qruplarında tədrisin təşkili Qaydası”na yeni məzmunda 3.4-1-ci bənd əlavə edilmişdir.

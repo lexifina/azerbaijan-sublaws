@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Peşəkar mühasib təşkilatının akkreditasiya olunması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 4 may tarixli 1140-VQD nömrəli Qanununun tətbiqi və “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 7 fevral tarixli 192 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 1 iyun tarixli 105 nömrəli Fərmanının 1.5-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -26,6 +27,7 @@ Qaydası
 2.1.3.3. üzvlüklə bağlı yaranmış mübahisələrin baxılması üzrə struktur bölmə və ya müvafiq vəzifə;
 2.1.4. üzvlərinin ixtisaslarının artırılması ilə əlaqədar təlimlərin keçirilməsi planına malik olmasını təsdiq edən sənədin surəti;
 2.1.5. bu Qaydanın 1.3-cü bəndində göstərilən istiqamətlərdən biri və ya bir neçəsi üzrə ən azı beş il fəaliyyət göstərməsini təsdiq edən sənədlərin surəti.
+2.1-1. Peşəkar mühasib təşkilatı kimi akkreditasiya olunma üçün nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
 2.2. Qeyri-kommersiya təşkilatının müraciətinə “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq baxılır və ərizəçinin akkreditasiyadan keçib-keçməməsi barədə Maliyyə Nazirliyi tərəfindən müvafiq qərar qəbul edilir.
 2.3. Peşəkar mühasib təşkilatı müddətsiz akkreditasiya olunur. Peşəkar mühasib təşkilatının akkreditasiya olunması barədə Maliyyə Nazirliyinin qərarının qüvvəyə mindiyi tarix təşkilatın akkreditasiya olunma tarixi hesab edilir.
 2.4. Qeyri-kommersiya təşkilatı tərəfindən təqdim edilmiş sənədlər bu Qaydanın 2.1-ci bəndinin tələblərinə cavab vermədiyi hallarda həmin təşkilatın akkreditasiyadan keçmədiyi barədə qərar qəbul edilir və səbəbi göstərilməklə qərarın surəti qeyri-kommersiya təşkilatına göndərilir.
@@ -65,7 +67,9 @@ Təşkilatın rəhbəri | _________________________________________________
  | (imza, soyadı, adı, atasının adı)
 M.Y. | _____________________________ (tarix)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 28 mart 2024-ci il, № 63)
+1. 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 28 mart 2024-ci il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 341)
+2. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 mart 2024-cü il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsi ləğv edilmişdir.
+[^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Peşəkar mühasib təşkilatının akkreditasiya olunması Qaydası”na yeni məzmunda 2.1-1-ci bənd əlavə edilmişdir.

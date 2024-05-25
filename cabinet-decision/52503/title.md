@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən mənzillərin hərrac vasitəsilə satışı Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən mənzillərin satışı və satışdan əldə olunan vəsaitdən istifadə Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 11 aprel tarixli 1661 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -41,7 +42,7 @@ QAYDASI
 3.7. Hərracın keçirilməsinə dair sifariş vermiş şəxs aşağıdakı hallarda hərracda iştirak etməyə buraxılmır:
 3.7.1. sifariş vermiş şəxs müvafiq normativ hüquqi aktlara uyğun olaraq iştirakçı kimi tanınmadıqda;
 3.7.2. sifariş vermiş şəxsin nümayəndəsinin səlahiyyəti qanunvericiliklə müəyyən edilmiş qaydada təsdiq edilmədikdə;
-3.7.3. bildirişdə göstərilən sənədlər tam şəkildə təqdim olunmadıqda, yaxud düzgün tərtib edilmədikdə;
+3.7.3. bildirişdə göstərilən sənədlər tam şəkildə təqdim olunmadıqda “(İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinin tələbləri nəzərə alınmaqla), yaxud düzgün tərtib edilmədikdə; [^2]
 3.7.4. beh Təşkilatçının hesabına bildirişdə göstərildiyindən az məbləğdə və ya bu Qaydanın 3.3-cü bəndində müəyyən edilmiş müddətdən gec köçürüldükdə.
 3.8. Hərraca çıxarılan mənzilin satışına onun başlanğıc qiyməti elan olunduqdan sonra başlanılır. Hərraca çıxarılan mənzilin başlanğıc qiyməti iştirakçılar tərəfindən əlavə etmə yolu ilə artırılır. Hər yeni təklif başlanğıc qiymətin 1 (bir) faizindən az olmamalıdır.
 3.9. İştirakçılar öz biletlərini qaldırmaqla, elan olunmuş qiymətə mənzili almağa razı olduqlarını bildirirlər.
@@ -60,7 +61,9 @@ QAYDASI
 4.2. Hərrac nəticəsində satılmış daşınmaz əmlak üzərində hərrac qalibinin hüquqlarının dövlət qeydiyyatının aparılması məqsədilə bu Qaydanın 4.1-ci bəndində müəyyən edilmiş qaydada imzalanan yekun protokol bu Qaydanın 3.14-cü bəndinə uyğun olaraq ödəniş etdikdən sonra Təşkilatçı tərəfindən 5 (beş) iş günü müddətində elektron qaydada daşınmaz əmlakın dövlət reyestrinə göndərilir və bu barədə hərracın qalibinə onun əks-əlaqə vasitələrinin biri ilə məlumat verilir. Hərracın qalibi müvafiq məlumatı əldə etdikdən sonra “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada mənzil üzərində mülkiyyət hüququnun qeydiyyata alınması ilə bağlı qeydiyyat orqanına müraciət edir. Həmin müraciət əsasında hərracın qalibinin mənzil üzərində mülkiyyət hüququ “Daşınmaz əmlakın dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq daşınmaz əmlakın dövlət reyestrində dövlət qeydiyyatına alınır və dövlət reyestrindən elektron çıxarış rəsmiləşdirilir.
 4.3. Təşkilatçı hərracın nəticələri haqqında məlumatı hərracın keçirildiyi gündən 15 (on beş) iş günü müddətində mediada dərc (elan) etdirir və özünün rəsmi internet səhifəsində yerləşdirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 5 mart 2024-cü il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 10 mart 2024-cü il, № 54)
+1. 5 mart 2024-cü il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 10 mart 2024-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 297)
+2. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2024-cü il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən mənzillərin hərrac vasitəsilə satışı Qaydası”nın 3.7.3-cü yarımbəndinə “təqdim olunmadıqda” sözlərindən sonra “(İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
