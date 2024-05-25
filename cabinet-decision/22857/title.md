@@ -157,6 +157,8 @@ M.Y
 5. 21 yanvar 2019-cu il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 163)
 6. 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 386)
 7. 19 aprel 2022-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 aprel 2022-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 414)
+8. 12 iyun 2023-cü il tarixli 191 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyun 2023-cü il, “Xalq” qəzeti, 14 iyun 2023-cü il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 854)
+9. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2023-cü il tarixli 191 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mobil cihazların qeydiyyatının aparılması Qaydası”nın 1.1-ci bəndinə “Qayda” sözündən sonra “Telekommunikasiya haqqında” Azərbaycan Respublikasının Qanununa müvafiq olaraq” sözləri əlavə edilmişdir.
