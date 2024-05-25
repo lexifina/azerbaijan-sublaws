@@ -27,8 +27,9 @@ QAYDALARI
 2.3.1. hüquqi şəxsin dövlət qeydiyyatı haqqında şəhadətnamənin (dövlət reyestrindən çıxarışın) və nizamnaməsinin notariat qaydasında təsdiq olunmuş surəti;
 2.3.2. gömrük ödənişlərini və digər ödənişləri həyata keçirmək üçün maliyyə imkanlarının olmasını təsdiq edən bank hesabına dair sənəd;
 2.3.3. 2 (iki) ildən az olmayan müddətdə xarici iqtisadi fəaliyyətin həyata keçirilməsi təcrübəsini təsdiq edən gömrük sənədlərinin surəti.
-2.4. Ərizə Komitəyə daxil olduğu gündən 30 (otuz) gün müddətində hüquqi şəxsin bu Qaydalarla müəyyən edilmiş şərtlərə uyğunluğu yoxlanılır və imtina üçün əsas olmadıqda, ona səlahiyyətli iqtisadi operator statusu verilir. Təqdim edilmiş sənədlərdə və ya yoxlama zamanı çatışmazlıqlar aşkar edildikdə, bu barədə ərizəçiyə dərhal yazılı məlumat verilir. Çatışmazlıqlar 15 (on beş) gün müddətində aradan qaldırıldıqda, müraciətə nəzərdə tutulmuş qaydada yenidən baxılır və müvafiq qərar qəbul edilir.
-2.4-1. Səlahiyyətli iqtisadi operator statusunun verilməsi haqqında qərarın qəbul edilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^1]
+2.3-1. İqtisadi operator statusunun alınması üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^1]
+2.4. Ərizə Komitəyə daxil olduğu gündən 30 (otuz) gün müddətində hüquqi şəxsin bu Qaydalarla müəyyən edilmiş şərtlərə uyğunluğu yoxlanılır və imtina üçün əsas olmadıqda, ona səlahiyyətli iqtisadi operator statusu verilir. Təqdim edilmiş sənədlərdə və ya yoxlama zamanı çatışmazlıqlar (bu Qaydaların 2.3-1-ci bəndinin tələbləri nəzərə alınmaqla) aşkar edildikdə, bu barədə ərizəçiyə dərhal yazılı məlumat verilir. Çatışmazlıqlar 15 (on beş) gün müddətində aradan qaldırıldıqda, müraciətə nəzərdə tutulmuş qaydada yenidən baxılır və müvafiq qərar qəbul edilir.[^2]
+2.4-1. Səlahiyyətli iqtisadi operator statusunun verilməsi haqqında qərarın qəbul edilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^3]
 2.5. Səlahiyyətli iqtisadi operator statusunun verilməsindən aşağıdakı hallarda imtina edilir:
 2.5.1. bu Qaydalarla müəyyən edilmiş şərtlərə riayət olunmadıqda;
 2.5.2. səlahiyyətli iqtisadi operator statusunun verilməsi üçün təqdim edilmiş sənədlərdə yanlış məlumatlar olduqda.
@@ -62,11 +63,13 @@ QAYDALARI
 4.4.5. səlahiyyətli iqtisadi operator statusunun müvəqqəti dayandırılmasına səbəb olmuş hallar 6 (altı) ay müddətində aradan qaldırılmadıqda;
 4.4.6. məhkəmənin müvafiq qərarı olduqda.
 4.5. Komitə səlahiyyətli iqtisadi operator statusunun ləğv edilməsi haqqında qərar qəbul etdiyi andan 1 (bir) iş günü müddətində hüquqi şəxsə və ərazi vergi orqanına məlumat göndərir.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^2]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^4]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 631)
 2. 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 may 2022-ci il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 552)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Səlahiyyətli iqtisadi operator statusunun verilməsi, müvəqqəti dayandırılması və ləğv olunması Qaydaları”na yeni məzmunda 2.4-1-ci bənd əlavə edilmişdir.
-[^2]: 01 may 2015-ci il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Səlahiyyətli iqtisadi operator statusunun verilməsi, müvəqqəti dayandırılması və ləğv olunması Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Səlahiyyətli iqtisadi operator statusunun verilməsi, müvəqqəti dayandırılması və ləğv olunması Qaydaları”na yeni dəyişikliklər edilmişdir.
+[^2]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Səlahiyyətli iqtisadi operator statusunun verilməsi, müvəqqəti dayandırılması və ləğv olunması Qaydaları”nın 2.4-cü bəndin ikinci cümləsində “çatışmazlıqlar” sözündən sonra “(bu Qaydaların 2.3-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^3]: 18 may 2022-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Səlahiyyətli iqtisadi operator statusunun verilməsi, müvəqqəti dayandırılması və ləğv olunması Qaydaları”na yeni məzmunda 2.4-1-ci bənd əlavə edilmişdir.
+[^4]: 01 may 2015-ci il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Səlahiyyətli iqtisadi operator statusunun verilməsi, müvəqqəti dayandırılması və ləğv olunması Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.

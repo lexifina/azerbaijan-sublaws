@@ -18,8 +18,9 @@ QAYDALARI
 2.1.1. şəxsə verilmiş vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN);
 2.1.2. bank hesabı barədə məlumat;
 2.1.3. mağazanın yerləşdiyi yer barədə məlumat.
+2.2-1. Mağazanın yaradılmasına icazənin verilməsi üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^1]
 2.2. Ərizəyə şəxsin mağazanın ərazisindən istifadə (icarə) hüququnu təsdiq edən sənədin surəti əlavə edilir.
-2.3. Ərizə Komitəyə daxil olduğu gündən 30 (otuz) gün müddətində mağazanın ərazisinin bu Qaydalarla müəyyən edilmiş tələblərə uyğunluğu yoxlanılır və imtina üçün əsas olmadıqda mağazanın yaradılmasına icazə verilir. Təqdim edilmiş sənədlərdə və ya yoxlama zamanı çatışmazlıqlar aşkar edildikdə, bu barədə ərizəçiyə dərhal yazılı məlumat verilir. Çatışmazlıqlar 15 (on beş) gün müddətində aradan qaldırıldıqda müvafiq qərar qəbul edilir.
+2.3. Ərizə Komitəyə daxil olduğu gündən 30 (otuz) gün müddətində mağazanın ərazisinin bu Qaydalarla müəyyən edilmiş tələblərə uyğunluğu yoxlanılır və imtina üçün əsas olmadıqda mağazanın yaradılmasına icazə verilir. Təqdim edilmiş sənədlərdə və ya yoxlama zamanı çatışmazlıqlar (bu Qaydaların 2.2-1-ci bəndinin tələbləri nəzərə alınmaqla) aşkar edildikdə, bu barədə ərizəçiyə dərhal yazılı məlumat verilir. Çatışmazlıqlar 15 (on beş) gün müddətində aradan qaldırıldıqda müvafiq qərar qəbul edilir.[^2]
 2.4. İcazə Komitənin sədri və ya onu əvəz edən şəxs tərəfindən imzalanır və möhürlə təsdiq edilir.
 2.5. İcazədə aşağıdakılar göstərilir:
 2.5.1. Komitənin tam adı;
@@ -81,9 +82,11 @@ QAYDALARI
 6.1. Mağazada yerləşdirilən malların gömrük rəsmiləşdirilməsi mağazanın anbarında və ya gömrük orqanının icazəsi ilə digər yerlərdə həyata keçirilir.
 6.2. Gömrük və müvəqqəti saxlanc anbarlarında yerləşdirilmiş mallar mağazanın anbarına gömrük nəzarəti altında çatdırılır.
 6.3. Fiziki şəxslər gömrük ərazisinə daxil olarkən, onların mağazadan aldıqları malların gömrük dəyəri Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 14 oktyabr tarixli 305 nömrəli qərarı ilə təsdiq edilmiş “Fiziki şəxslər tərəfindən istehsal, yaxud kommersiya məqsədləri üçün nəzərdə tutulmayan malların gömrük sərhədindən keçirilməsinin güzəştli və sadələşdirilmiş Qaydaları”nda nəzərdə tutulmuş həddən artıq olduqda, qanunvericiliklə müəyyən edilmiş qaydada gömrük idxal rüsumları və vergilər ödənilir.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 623)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 01 may 2015-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”na yeni məzmunda 2.2-1-ci bənd əlavə edilmişdir.
+[^2]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”nın 2.3-cü bəndin ikinci cümləsinə “çatışmazlıqlar” sözündən sonra “(bu Qaydaların 2.2-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^3]: 01 may 2015-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.

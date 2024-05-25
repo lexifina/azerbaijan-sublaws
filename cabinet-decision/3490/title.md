@@ -19,7 +19,7 @@ QAYDALARI
 1.7. Yer təki istifadəçiləri onlara verilən geoloji ayırmanı daimi və yaxud da müvəqqəti istifadə üçün digər hüquqi və ya fiziki şəxsə verə bilməzlər.
 2. Geolojİ ayırmanın verİlməsİ qaydası
 2.1. Geoloji ayırma — yer təkinin geoloji cəhətdən öyrənilməsi məqsədi ilə verilən yer təki sahələrinin hüdudlarını müəyyənləşdirən sənəddir (geoloji ayırmanın nümunəsi əlavə olunur).
-2.2. Geoloji ayırma almaq üçün hüquqi və ya fiziki şəxslər Agentliyə aşağıdakı sənədləri təqdim etməlidirlər: [^5]
+2.2. Geoloji ayırma almaq üçün (bu Qaydaların 2.2-1-ci bəndinin tələbləri nəzərə alınmaqla) hüquqi və ya fiziki şəxslər Agentliyə aşağıdakı sənədləri təqdim etməlidirlər: [^5]
 2.2.1. Geoloji ayırma almaq üçün ərizə.
 Ərizədə aşağıdakılar öz əksini tapmalıdır:
 Hüquqi şəxslər üçün — hüquqi şəxsin adı, təşkilati-hüquqi forması, hüquqi ünvanı;
@@ -51,6 +51,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 13 dekabr 2007-ci il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə «Geoloji öyrənilmə məqsədi ilə ayrılan yer təki sahələrinə geoloji ayırma statusunun verilməsi Qaydaları»nın 1.5-ci bəndində «xüsusi razılıq» sözlərindən sonra «və ya icazə» sözləri əlavə edilmişdir.
 [^5]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə “Geoloji öyrənilmə məqsədi ilə ayrılan yer təki sahələrinə geoloji ayırma statusunun verilməsi Qaydaları”nın 2.2-ci bəndində "Dövlət Geologiya və Mineral Ehtiyatlar Komitəsinə” sözləri "Ekologiya və Təbii Sərvətlər Nazirliyinə" sözləri ilə əvəz edilmişdir.
     28 dekabr 2019-cu il tarixli 511 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geoloji öyrənilmə məqsədi ilə ayrılan yer təki sahələrinə geoloji ayırma statusunun verilməsi Qaydaları”nın 2.2-ci, 2.3-cü bəndlərində ismin müvafiq hallarında “Ekologiya və Təbii Sərvətlər Nazirliyi” sözləri ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
+    22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geoloji öyrənilmə məqsədi ilə ayrılan yer təki sahələrinə geoloji ayırma statusunun verilməsi Qaydaları”nın 2.2-ci və 2.3-cü bəndlərdə “Geoloji ayırma almaq üçün” sözlərindən sonra “(bu Qaydaların 2.2-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
 [^6]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə “Geoloji öyrənilmə məqsədi ilə ayrılan yer təki sahələrinə geoloji ayırma statusunun verilməsi Qaydaları”nın 2.2.2-ci yarımbəndində "Dövlət Geologiya və Mineral Ehtiyatlar Komitəsi" sözləri "Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
 [^7]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə “Geoloji öyrənilmə məqsədi ilə ayrılan yer təki sahələrinə geoloji ayırma statusunun verilməsi Qaydaları”nın 2.3-cü bəndində "Dövlət Geologiya və Mineral Ehtiyatlar Komitəsi" sözləri "Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
 [^8]: 13 dekabr 2007-ci il tarixli 200 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə «Geoloji öyrənilmə məqsədi ilə ayrılan yer təki sahələrinə geoloji ayırma statusunun verilməsi Qaydaları»nın 2.6-cı bəndində «xüsusi razılıq» sözlərindən sonra «və ya icazə» sözləri əlavə edilmişdir.

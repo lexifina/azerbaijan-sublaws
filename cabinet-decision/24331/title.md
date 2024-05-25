@@ -29,8 +29,9 @@ QAYDALARI
 3.2.4. hüquqi şəxs ilə onun ştatında olan əməkdaş arasında bağlanılmış əmək müqaviləsinin və işə qəbulu barədə əmrin surəti;
 3.2.5. əməkdaşın müvafiq təhsili barədə dövlət sənədinin təsdiq edilmiş surəti;
 3.2.6. əməkdaşın hansı fəaliyyət növü ilə məşğul olmasını təsdiq edən sənədin surəti.
+3.2-1. İxtisas attestatının verilməsi üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^1]
 3.3. Təqdim edilmiş sənədlərə Komitə tərəfindən 5 (beş) iş günü müddətində baxılaraq, şəxsin testə buraxılması haqqında qərar qəbul edilir.
-3.4. Komitə tərəfindən bu Qaydaların 3.2-ci bəndində qeyd olunmuş sənədlərdə çatışmazlıqlar aşkar edildikdə, namizədin testə buraxılmasından imtina edilməsi barədə qərar qəbul edilir.
+3.4. Komitə tərəfindən bu Qaydaların 3.2-ci bəndində qeyd olunmuş sənədlərdə çatışmazlıqlar (bu Qaydaların 3.2-1-ci bəndinin tələbləri nəzərə alınmaqla) aşkar edildikdə, namizədin testə buraxılmasından imtina edilməsi barədə qərar qəbul edilir.[^2]
 3.5. Qəbul edilmiş qərar barədə 1 (bir) iş günü müddətində müraciət etmiş şəxsə müvafiq qaydada məlumat verilir və qəbul edilmiş qərarın surəti məlumata əlavə olunur.
 3.6. Bu Qaydaların 3.2-ci bəndində qeyd olunmuş sənədlərdə çatışmazlıqlar aradan qaldırıldıqdan sonra namizədin testdən keçməsi üçün tələb olunan sənədlər yenidən Komitəyə təqdim edilə bilər.
 3.7. Testdən uğurla keçmiş namizədlərə 5 (beş) iş günü müddətində ixtisas attestatı verilir (ixtisas attestatının forması bu Qaydaların əlavəsində göstərilmişdir).
@@ -58,11 +59,13 @@ QAYDALARI
 4.10. Gömrük rəsmiləşdirilməsi üzrə mütəxəssisin ixtisas attestatının fəaliyyəti dayandırıldıqda və ya ləğv edildikdə, ixtisas attestatının verilməsinə görə ödənilmiş yığım geri qaytarılmır.
 5. Yekun müddəa
 Bu Qaydaların müddəalarının tələblərinin pozulmasına görə ştatında gömrük rəsmiləşdirilməsi üzrə mütəxəssis olan gömrük brokeri, gömrük rəsmiləşdirilməsi üzrə mütəxəssislər və gömrük orqanının vəzifəli şəxsləri qanunvericiliklə müəyyən edilmiş qaydada məsuliyyət daşıyırlar.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər. [^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər. [^3]
 "Gömrük rəsmiləşdirilməsi üzrə mütəxəssislərə ixtisas attestatının verilməsi, fəaliyyətinin dayandırılması və ləğv edilməsi Qaydaları"na əlavə
 Azərbaycan Respublikasının Dövlət Gömrük Komitəsi Gömrük rəsmiləşdirilməsi üzrə mütəxəssisin ___________№-li İXTİSAS ATTESTATI ___________________________________________________________________________ (fiziki şəxsin adı, soyadı və atasının adı) Yaşadığı ünvan _______________________________________________________________ _____________________________________________________________________________ İxtisas attestatının verilmə tarixi: ________________________________________ İxtisas attestatının etibarlılıq müddəti: ___________________________________ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin sədri İmza M.Y.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 646)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 01 may 2015-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük rəsmiləşdirilməsi üzrə mütəxəssislərə ixtisas attestatının verilməsi, fəaliyyətinin dayandırılması və ləğv edilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük rəsmiləşdirilməsi üzrə mütəxəssislərə ixtisas attestatının verilməsi, fəaliyyətinin dayandırılması və ləğv edilməsi Qaydaları”na yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
+[^2]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük rəsmiləşdirilməsi üzrə mütəxəssislərə ixtisas attestatının verilməsi, fəaliyyətinin dayandırılması və ləğv edilməsi Qaydaları”nın 3.4-cü bəndə “çatışmazlıqlar” sözündən sonra “(bu Qaydaların 3.2-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^3]: 01 may 2015-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük rəsmiləşdirilməsi üzrə mütəxəssislərə ixtisas attestatının verilməsi, fəaliyyətinin dayandırılması və ləğv edilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.

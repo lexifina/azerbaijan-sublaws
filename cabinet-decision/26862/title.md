@@ -21,6 +21,7 @@ QAYDALAR
 2.1.1. hüquqi şəxslə və ya hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxslə əmək münasibətlərini təsdiq edən sənəd;
 2.1.2. hüquqi şəxs birbaşa təmsil edildikdə, onun rəhbərinin və ya nizamnaməsi ilə buna vəkil edilmiş digər şəxsin imzası ilə, həmin təşkilatın möhürü vurulmaqla etibarnamə;
 2.1.3. hüquqi şəxs yaratmadan sahibkarlıq fəaliyyətini həyata keçirən fiziki şəxs birbaşa təmsil edildikdə, notariat qaydasında təsdiq edilmiş etibarnamə.
+2.2. Birbaşa təmsilçiliyin həyata keçirilməsi üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar gömrük təmsilçisindən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi gömrük təmsilçisinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya gömrük təmsilçisi tərəfindən təmin edilir.[^1]
 3. İxtisas attestatı almış mütəxəssislər
 3.1. Azərbaycan Respublikasının Dövlət Gömrük Komitəsindən (bundan sonra — Dövlət Gömrük Komitəsi) ixtisas attestatı almış mütəxəssislər gömrük brokeri adından gömrük rəsmiləşdirilməsi ilə əlaqədar hərəkətləri yerinə yetirmək hüququna malikdirlər.
 3.2. Bu Qaydaların 3.1-ci bəndində göstərilən mütəxəssislər gömrük rəsmiləşdirilməsi ilə əlaqədar əməliyyatları gömrük brokerinin adından yerinə yetirdikdə, onlar gömrük brokerini təmsil edən şəxs hesab olunurlar.
@@ -47,9 +48,10 @@ QAYDALAR
 5.3. Gömrük brokeri fəaliyyətini həyata keçirmək üçün verilmiş lisenziyanın fəaliyyəti dayandırıldıqda və ya lisenziya ləğv edildikdə, gömrük rəsmiləşdirilməsi üzrə mütəxəssisin ixtisas attestatının fəaliyyəti dayandırıldıqda və ya ləğv edildikdə, onların verilməsinə görə ödənilmiş dövlət rüsumu və yığım qaytarılmır.
 5.4. Gömrük brokerlərinə münasibətdə gömrük sərhədindən keçirilən malların uçotunun və onlar haqqında hesabatın düzgün aparılmaması, yaxud Gömrük Məcəlləsinə əsasən müəyyən olunan müvafiq fəaliyyət növü ilə bağlı bu və ya digər tələb və şərtlərin yerinə yetirilməməsi faktı aşkar olunarsa, xüsusi gömrük auditi həyata keçirilir.
 5.5. Gömrük orqanları gömrük nəzarətinin həyata keçirilməsi üçün gömrük brokerlərindən və ya belə əməliyyatlara aidiyyəti olan digər şəxslərdən məlumatlar və arayışlar almaq hüququna malikdirlər.
-Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^1]
+Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^2]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 133 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 619)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 01 may 2015-ci il tarixli 133 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların xaricdə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+[^1]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük təmsilçiliyi, o cümlədən gömrük brokeri fəaliyyətini tənzimləyən Qaydalar”a yeni məzmunda 2.2-ci bənd əlavə edilmişdir.
+[^2]: 01 may 2015-ci il tarixli 133 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların xaricdə emal xüsusi gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.

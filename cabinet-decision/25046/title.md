@@ -23,6 +23,7 @@ Bu Qaydalar Azərbaycan Respublikasının Gömrük Məcəlləsinin (bundan sonra
 2.3.4. malların pirat və ya kontrafakt olmasını aşkar etməyə imkan verən məlumatlar;
 2.3.5. malların pirat və ya kontrafakt olmadığı müəyyən edildiyi halda, buraxılışın dayandırılması nəticəsində bəyannaməçiyə, mal sahibinə, yaxud digər maraqlı şəxslərə vurulan zərərin, habelə gömrük orqanlarının xərclərinin ödənilməsinə dair ərizəçinin öhdəliyi.
 2.4. Ərizəyə mallar üzərində ərizəçinin hüquqlarını təsdiq edən sənədlər (əsərin, əlaqəli hüquqlar obyektinin, inteqral sxem topologiyasının və məlumat toplusunun qeydiyyatı haqqında şəhadətnamə, əmtəə nişanı və coğrafi göstərici haqqında şəhadətnamə, patent, lisenziya müqaviləsi və ya əqli mülkiyyətə dair qanunvericiliyə uyğun olaraq digər sənədlər) əlavə olunur.
+2.4-1. Əqli mülkiyyət hüquqlarının qorunması və malların reyestrə daxil edilməsi üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^1]
 2.5. Bu Qaydaların 2.3.5-ci yarımbəndində nəzərdə tutulmuş öhdəliyin icrasının təmin edilməsi üçün ərizəçi Gömrük Məcəlləsinin 258.1-ci maddəsində göstərilən təminatlardan birini gömrük orqanına təqdim etməlidir. Həmin təminatın məbləği qanunvericiliklə müəyyən edilmiş qaydada gömrük orqanları tərəfindən müəyyənləşdirilir.
 2.6. Ərizə ilə birlikdə malların, habelə pirat, yaxud kontrafakt malların nümunələri təqdim edilə bilər.
 2.7. Komitə ərizəyə onun daxil olduğu gündən 1 (bir) ay müddətində baxır və malların reyestrə daxil edilməsi, yaxud bu Qaydaların 2.8-ci bəndində nəzərdə tutulmuş halda bundan imtina edilməsi barədə qərar qəbul edir.
@@ -56,3 +57,8 @@ Bu Qaydalar Azərbaycan Respublikasının Gömrük Məcəlləsinin (bundan sonra
 4. Gömrük orqanları tərəfindən hüquqların qorunma müddəti
 4.1. Hüquq sahibinin hüquqlarının qorunma müddəti Komitə tərəfindən malların reyestrə daxil edilməsi haqqında qərar qəbul olunduğu gündən etibarən ərizəçinin göstərdiyi müddət nəzərə alınmaqla, 5 (beş) ilədək müəyyən olunur. Ərizəçinin müraciəti olduqda, Komitənin qərarı ilə həmin müddət uzadılır.
 4.2. Mallara olan hüquqların gömrük orqanları tərəfindən qorunmasının ümumi müddəti hüquq sahibinin əqli mülkiyyət obyektinə olan hüquqlarının qüvvədə olma müddətindən artıq olmamalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tərkibində əqli mülkiyyət hüquqlarının obyektləri olan malların reyestrinin aparılması Qaydaları”na yeni məzmunda 2.4-1-ci bənd əlavə edilmişdir.
