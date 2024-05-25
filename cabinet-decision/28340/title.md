@@ -103,6 +103,8 @@ QAYDASI
 1. 29 noyabr 2017-ci il tarixli 522 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 dekabr 2017-ci il, № 265, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №11 , maddə 2184)
 2. 29 dekabr 2017-ci il tarixli 612 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 yanvar 2018-ci il, № 1, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 12, II kitab, maddə 2557)
 3. 26 oktyabr 2020-ci il tarixli 420 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 oktyabr 2020-ci il, № 224, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 10, maddə 1308)
+4. 15 aprel 2022-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 407)
+5. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2017-ci il tarixli 612 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mədəni sərvətlərin idxalı, ixracı və Azərbaycan Respublikasının ərazisindən tranzitlə keçirilməsi Qaydası”nın 3.2.6-cı yarımbəndində “otuz ildən çox tarixi” sözləri “1960-cı ildən əvvəlki dövrə aid” sözləri ilə əvəz edilmişdir.
