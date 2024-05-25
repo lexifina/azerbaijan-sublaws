@@ -39,8 +39,11 @@ Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 158 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 644)
 2. 8 may 2021-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 523)
+3. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
+4. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 may 2021-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 2.3-cü bəndindən “standartlarla və” sözləri çıxarılmışdır və həmin bəndə “normativ” sözündən sonra “hüquqi” sözü əlavə edilmişdir.
 [^2]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”na yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
 [^3]: 01 may 2015-ci il tarixli 158 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+    12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”nın “Qeyd” hissəsi ləğv edilmişdir.
