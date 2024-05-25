@@ -85,8 +85,11 @@ QAYDALARI
 Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikasının Prezidenti ilə razılaşdırıldıqdan sonra edilə bilər.[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 01 may 2015-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015-ci il, № 5, maddə 623)
+2. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
+3. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”na yeni məzmunda 2.2-1-ci bənd əlavə edilmişdir.
 [^2]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”nın 2.3-cü bəndin ikinci cümləsinə “çatışmazlıqlar” sözündən sonra “(bu Qaydaların 2.2-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
 [^3]: 01 may 2015-ci il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”nın sonuna yeni məzmunda “Qeyd” əlavə edilmişdir.
+    12 mart 2023-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rüsumsuz ticarət mağazalarının yaradılması və onların fəaliyyətinin tənzimlənməsi Qaydaları”nın “Qeyd” hissəsi ləğv edilmişdir.
