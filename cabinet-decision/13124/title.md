@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Ailə kəndli təsərrüfatının uçotunun aparılması Qaydaları” nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Ailə kəndli təsərrüfatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 22 noyabr tarixli 319 nömrəli Fərmanının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -26,6 +27,8 @@ Təsərrüfatın başçısı illik dövriyyə barədə məlumatı statistika orq
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 mart 2019-cu il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 mart 2019-cu il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 533)
 2. 25 fevral 2021-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 fevral 2021-ci il, № 46, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 208)
+3. 28 sentyabr 2021-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 oktyabr 2021-ci il, № 210, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1082)
+4. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 fevral 2021-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə kəndli təsərrüfatının uçotunun aparılması Qaydaları”nın 2-ci hissə yeni redaksiyada verilmişdir.
@@ -35,3 +38,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 25 fevral 2021-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə kəndli təsərrüfatının uçotunun aparılması Qaydaları”nın 3-cü hissəsində “2” rəqəmi “5” rəqəmi ilə əvəz edilmişdir.
 [^4]: 25 fevral 2021-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə kəndli təsərrüfatının uçotunun aparılması Qaydaları”nın 7-ci hissəsində “müvafiq icra hakimiyyəti orqanının müəyyən etdiyi” sözləri “Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 16 yanvar tarixli 11 nömrəli Qərarı ilə müəyyən edilən” sözləri ilə əvəz edilmişdir.
 [^5]: 14 mart 2019-cu il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə kəndli təsərrüfatının uçotunun aparılması Qaydaları”nın 8-ci hissəsinə “orqanına” sözündən sonra “, “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun 16.2-ci maddəsinə uyğun olaraq uçota aldığı gündən 1 (bir) ay ərzində bu barədə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə” sözləri əlavə edilmişdir.
+    28 sentyabr 2021-ci il tarixli 283 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ailə kəndli təsərrüfatının uçotunun aparılması Qaydaları”nın 8-ci hissəsindən “, “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun 16.2-ci maddəsinə uyğun olaraq uçota aldığı gündən 1 (bir) ay ərzində bu barədə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə” sözləri çıxarılmışdır.
