@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Tikintisi başa çatmayan binanın yerləşdiyi torpaq sahəsində müvafiq tərkib hissələrin bağlı olduğu payların nisbətini müəyyənləşdirən bölünmə planının razılaşdırılması Qaydası”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Mülki Məcəlləsində dəyişikliklər edilməsi haqqında” Azərbaycan Respublikasının 2017-ci il 15 dekabr tarixli 918-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikasının Mülki Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 386 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 fevral tarixli 1807 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -88,6 +89,10 @@ QAYDASI
 5.4. Mülkiyyətçi tərəfindən tərtib edilən bölünmə planı bu Qaydaya uyğun təsdiq edildikdən sonra mülkiyyətçinin bölünmə nəticəsində yaranan paylarının hər birinə mülkiyyət hüququ daşınmaz əmlakın dövlət reyestrində qeydə alınır.
 5.5. Daşınmaz əmlakın dövlət reyestri daşınmaz əmlakın dövlət reyestrində bölünmə nəticəsində yaranan payların hər birinə mülkiyyət hüququnun dövlət qeydiyyatına alınması barədə məlumatı qeydiyyatın aparıldığı gündən 3 (üç) iş günü müddətində Tikintilərin Dövlət Reyestrinə və bölünmə planını təsdiq etmiş müvafiq notariusa təqdim edir.
 5.6. Tikintilərin Dövlət Reyestrinə bu Qaydanın 5.2-ci bəndinə uyğun olaraq təqdim olunan bölünmə planı və 5.5-ci bəndinə uyğun olaraq təqdim olunan məlumat 3 (üç) iş günü müddətində Reyestrin internet səhifəsində yerləşdirilməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+5 mart 2024-cü il tarixli 120 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 10 mart 2024-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 298)
+22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2024-cü il tarixli 120 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
 [^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikintisi başa çatmayan binanın yerləşdiyi torpaq sahəsində müvafiq tərkib hissələrin bağlı olduğu payların nisbətini müəyyənləşdirən bölünmə planının razılaşdırılması Qaydası”na yeni məzmunda 3.3-1-ci bənd əlavə edilmişdir.
