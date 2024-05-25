@@ -92,7 +92,10 @@ Qeyd. Nəqliyyat vasitəsi istifadəyə (icarəyə) verilərkən, təbiət istif
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 iyun 2017-ci il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 iyun 2017-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №6 , maddə 1236)
 2. 25 iyun 2019-cu il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 iyun 2019-cu il, № 137, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №6, maddə 1167)
-3. 15 iyul 2021-ci il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 iyul 2021-ci il, № 147)
+3. 15 iyul 2021-ci il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 iyul 2021-ci il, № 147, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 871)
+4. 15 oktyabr 2021-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 19 oktyabr 2021-ci il, № 225, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1180)
+5. 23 dekabr 2021-ci il 409 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 dekabr 2021-ci il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1533) (2022-ci il iyulun 1-dən qüvvəyə minir)
+6. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 iyun 2019-cu il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi mühafizə olunan təbiət ərazilərindən və obyektlərindən elmi, mədəni, tədris, turizm və rekreasiya, məhdud təsərrüfat məqsədləri ilə ödənişli əsaslarla istifadə Qaydası və ödənişin məbləği”nin 2.1.2-ci yarımbəndinə “, dövlət təbiət yasaqlıqlarının” sözlərindən əvvəl “, geoloji parkların geoturizm və rekreasiya zonalarında” sözləri əlavə edilmişdir.
