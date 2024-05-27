@@ -7,9 +7,14 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.3. Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinin 181-2-ci maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlərə baxan müvafiq dövlət orqanı barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.4. “Ölkədən getmək, ölkəyə gəlmək və pasportlar haqqında” Azərbaycan Respublikası Qanununun 1-ci maddəsinin birinci hissəsinin 1-ci bəndinə, Azərbaycan Respublikası Milli Məclisinin 1994-cü il 29 noyabr tarixli 928 nömrəli qərarı ilə təsdiq edilmiş “Ölkədən getmək, ölkəyə gəlmək və pasportlar haqqında” Azərbaycan Respublikası Qanununun tətbiqi haqqında Əsasnamə” nin 2-ci bəndinin ikinci abzasına və Azərbaycan Respublikasının 1997- ci il 30 dekabr tarixli 421-IQ nömrəli Qanunu ilə təsdiq edilmiş “Azərbaycan Respublikasında daimi yaşayan vətəndaşlığı olmayan şəxslərin və əcnəbilərin xüsusi sənədləri haqqında Əsasnamə”nin 27-ci bəndinin birinci abzasına uyğun olaraq hərbi sirr, habelə hərbi sirr olan məlumatlar üzrə öhdəlik barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.5. öz səlahiyyətləri daxilində “Dövlət sirri haqqında” Azərbaycan Respublikası Qanununun tətbiqi ilə əlaqədar Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi və bəzi qanunvericilik aktlarının qüvvədən düşmüş hesab edilməsi barədə” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
-2. Müəyyən edilsin ki, “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun 16-cı maddəsinin üçüncü hissəsinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya həyata keçirir.
+2. Müəyyən edilsin ki, “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun 16-cı maddəsinin üçüncü hissəsinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiya həyata keçirir.[^1]
 3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 fevral 2006-cı il
 № 370
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 may 2024-cü il tarixli 74 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 may 2024-cü il, “Xalq” qəzeti, 28 may 2024-cü il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 526)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 may 2024-cü il tarixli 74 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.

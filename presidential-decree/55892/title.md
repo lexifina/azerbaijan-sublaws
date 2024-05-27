@@ -157,7 +157,7 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 1.3.2.10 | Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti | 29,204,621.0 | 29,204,621.0
 1.3.2.10.1 | Xidmətin və onun tabeliyində olan müəssisələrin saxlanılması | 29,000,621.0 | 29,000,621.0
 1.3.2.10.2 | Miqrasiya fəaliyyəti | 204,000.0 | 204,000.0
-1.3.2.11 | Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiyanın Katibliyi | 398,660.0 | 398,660.0
+1.3.2.11 | Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiyanın Katibliyi[^1] | 398,660.0 | 398,660.0
 1.3.2.12 | Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyasının İşçi Qrupu | 322,994.0 | 322,994.0
 1.3.2.13 | Azərbaycan Respublikasının Təhlükəsizlik Şurası katibinin xidməti | 2,272,488.0 | 2,272,488.0
 1.3.3 | Prokurorluq | 129,953,915.0 | 129,953,915.0
@@ -454,9 +454,9 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 1.11.7.22 | Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin tabeliyində "Azərbaycan Qida Təhlükəsizliyi İnstitutu” publik hüquqi şəxs | 10,000,000.0 | 10,000,000.0
 1.11.7.23 | Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin tabeliyində "Azərbaycan Metrologiya İnstitutu” publik hüquqi şəxs | 950,000.0 | 950,000.0
 1.11.7.24 | "Azərbaycan Respublikasının Maliyyə Monitorinqi Xidməti” publik hüquqi şəxs | 7,400,000.0 | 7,400,000.0
-1.11.7.25 | "Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs[^1] | 12,000,000.0 | 12,000,000.0
-1.11.7.26 | "Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs[^2] | 6,000,000.0 | 6,000,000.0
-1.11.7.27 | "Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs[^3] | 4,500,000.0 | 4,500,000.0
+1.11.7.25 | "Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs[^2] | 12,000,000.0 | 12,000,000.0
+1.11.7.26 | "Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs[^3] | 6,000,000.0 | 6,000,000.0
+1.11.7.27 | "Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti” publik hüquqi şəxs[^4] | 4,500,000.0 | 4,500,000.0
 1.11.7.28 | Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində "Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyi” publik hüquqi şəxs | 20,000,000.0 | 20,000,000.0
 1.11.7.29 | Bir sıra dövlət müəssisələrində islahatlar aparılması ilə bağlı texniki-iqtisadi əsaslandırmanın hazırlanması və güzəştlərə dair reyestrlərin yaradılması ilə bağlı xərclər | 5,000,000.0 | 5,000,000.0
 1.11.7.30 | İqtisadi dəstək üzrə tədbirlərin maliyyə təminatı | 508,000,000.0 | 508,000,000.0
@@ -556,8 +556,10 @@ Bakı şəhəri, 26 dekabr 2023-cü il
 № 2424
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 aprel 2024-cü il, “Xalq” qəzeti, 2 aprel 2024-cü il, № 67)
+2. 27 may 2024-cü il tarixli 74 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 may 2024-cü il, “Xalq” qəzeti, 28 may 2024-cü il, № 111)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.7.25-ci yarımbənddə “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
-[^2]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.7.26-cı yarımbənddə “Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı” sözləri “Cəbrayıl, Qubadlı və Zəngilan rayonlarında” sözləri ilə əvəz edilmişdir.
-[^3]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.7.27-ci yarımbənddə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
+[^1]: 27 may 2024-cü il tarixli 74 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.3.2.11-ci yarımbəndindən “Azərbaycan Respublikasının Prezidenti yanında” sözləri çıxarılmışdır.
+[^2]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.7.25-ci yarımbənddə “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
+[^3]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.7.26-cı yarımbənddə “Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı” sözləri “Cəbrayıl, Qubadlı və Zəngilan rayonlarında” sözləri ilə əvəz edilmişdir.
+[^4]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.7.27-ci yarımbənddə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
