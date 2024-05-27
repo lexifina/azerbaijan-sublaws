@@ -57,5 +57,10 @@ QAYDASI
 5.3.1. sahibkarın tələbi əsasında kredit təşkilatının Fonda müraciəti olduqda;
 5.3.2. iqtisadi fəaliyyət sahəsində cinayətlərə görə məsuliyyətini təsdiqləyən qanuni qüvvəyə minmiş məhkəmə qərarı olduqda;
 5.3.3. sahibkar fəaliyyətini dayandırdıqda, bu fəaliyyətə xitam verdikdə və ya onun bu fəaliyyətlə məşğul olmaq hüququ qanunla müəyyənləşdirilmiş qaydada ləğv edildikdə;
-5.3.4. müqavilə üzrə ödənişlərinin icrası 90 (doxsan) gündən çox gecikən krediti restrukturizasiya olunduqda.
+5.3.4. müqavilə üzrə ödənişlərinin icrası 90 (doxsan) gündən çox gecikən krediti restrukturizasiya olunduqda. [^1]
 5.4. Bu Qaydanın 5.3.2-ci yarımbəndində nəzərdə tutulmuş hal barədə kredit təşkilatına məlumat daxil olduğu gündən 3 (üç) iş günü müddətində həmin təşkilat Fonda sifarişli poçt göndərişi vasitəsilə məlumat verir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 may 2024-cü il tarixli 75 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 may 2024-cü il, “Xalq” qəzeti, 28 may 2024-cü il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 527)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 may 2024-cü il tarixli 75 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Sahibkarlara kredit təşkilatlarından manatla aldıqları kreditlər üzrə Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu vasitəsilə faiz subsidiyalarının verilməsi Qaydası”nın 5.3.4-cü yarımbəndi ləğv edilmişdir.
