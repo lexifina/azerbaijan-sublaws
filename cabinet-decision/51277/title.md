@@ -20,6 +20,11 @@ Təhsilalanların sayı (hər il yanvarın 1-i tarixinə) | Direktorun vəzifə 
 2500-dən çox | 1500 | 500
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 20 avqust tarixli 321 nömrəli Qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 Dövlət ümumi təhsil müəssisələrinin (ümumi təhsil üzrə təhsilverənlərə münasibətdə digər dövlət təhsil müəssisələrinin) təhsilverənlərinin (sertifikatlaşdırmanın nəticəsinə görə) vəzifə maaşlarına aylıq əlavələr
-Sertifikatlaşdırmanın nəticəsi üzrə | Dövlət ümumi təhsil müəssisələrində tədris edilən dərs saatına görə (faizlə)
+Sertifikatlaşdırmanın nəticəsi üzrə | Tədris edilən dərs saatına görə (faizlə)Dövlət ümumi təhsil müəssisələrində tədris edilən dərs saatına görə (faizlə)[^1]
 keçid balını toplayıb sertifikatlaşdırmanın test mərhələsində 50 baldan yuxarı bal toplamış təhsilverənlərə | 35
 keçid balını toplamış digər təhsilverənlərə | 10
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 may 2024-cü il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 may 2024-cü il, “Xalq” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 625)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 may 2024-cü il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət ümumi təhsil müəssisələrinin (ümumi təhsil üzrə təhsilverənlərə münasibətdə digər dövlət təhsil müəssisələrinin) təhsilverənlərinin (sertifikatlaşdırmanın nəticəsinə görə) vəzifə maaşlarına aylıq əlavələr”in cədvəlinin ikinci sütununda “Dövlət ümumi təhsil müəssisələrində tədris edilən dərs saatına görə (faizlə)” sözləri “Tədris edilən dərs saatına görə (faizlə)” sözləri ilə əvəz edilmişdir.
