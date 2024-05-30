@@ -1,7 +1,8 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:35.4pt'>
+body lang=AZ-LATIN link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 16 oktyabr tarixli 803 nömrəli Fərmanı ilə bu fərmanın 1–3-cü hissələrinin ləğv edilməsi “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 1. “Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) Nizamnaməsi” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Dövlət İnformasiya Agentliyində (AZƏRTAC-da) (bundan sonra – Agentlik) təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 2.1. Azərbaycan Respublikasının Prezidentinə:
@@ -155,6 +156,7 @@ NİZAMNAMƏSİ
 8.2. AZƏRTAC ləğv edildikdə, onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+2. 16 oktyabr 2026-cı il tarixli 803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2026-cı il, “Xalq” qəzeti, 17 oktyabr 2026-cı il, № 191) (Bu Fərman “Dövlət adından yaradılan bir sıra publik hüquqi şəxslərin fəaliyyətinin yenidən təşkili ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 25 iyun tarixli 700 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq qurumlara münasibətdə onların əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən tətbiq edilir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) Nizamnaməsi”nin 1.1-ci bəndində və 3.1.3-cü yarımbəndində “kütləvi informasiya vasitələrinə” sözləri “media subyektlərinə” sözləri ilə əvəz edilmişdir.
