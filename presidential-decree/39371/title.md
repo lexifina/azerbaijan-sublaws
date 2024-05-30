@@ -75,7 +75,7 @@ NİZAMNAMƏSİ
 3.1.14. xaricdə yaşayan azərbaycanlılar, onların təhsil müəssisələri və digər mərkəzləri üçün ana dili dərsliklərinin, müvafiq təhsil proqramlarının və vəsaitlərinin hazırlanmasına maddi yardım göstərmək;
 3.1.15. xarici ölkələrdə Azərbaycan dilində fəaliyyət göstərən məktəblərin tədris-metodik və maddi-texniki təminatına və inkişafına maddi yardım göstərmək;
 3.1.16. xaricdə yaşayan azərbaycanlıların ana dilini öyrənməsinə, bu dildə təhsil almasına və informasiya əldə etməsinə şərait yaradılmasına maddi yardım göstərmək;
-3.1.17. xaricdə yaşayan azərbaycanlılara məxsus kütləvi informasiya vasitələrinə maddi yardım göstərmək;
+3.1.17. xaricdə yaşayan azərbaycanlılara məxsus media subyektlərinə maddi yardım göstərmək; [^1]
 3.1.18. xaricdə təbii fəlakətlər, ekoloji və digər qəzalar baş vermiş yerlərdə yaşayan azərbaycanlılara Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada humanitar yardım göstərmək;
 3.1.19. kargüzarlığı və vətəndaşların qəbulunu müvafiq normativ hüquqi aktların tələblərinə uyğun təşkil etmək, Fond əməkdaşlarının əlavə təhsili və peşəkarlığının yüksəldilməsi üçün tədbirlər görmək;
 3.1.20. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daim yenilənməsini təmin etmək;
@@ -179,3 +179,5 @@ NİZAMNAMƏSİ
 7.4. Fond öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Fondun ləğvi və yenidən təşkili
 Fondun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+
+[^1]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Diasporuna Dəstək Fondunun Nizamnaməsi”nin 3.1.17-ci yarımbəndində “kütləvi informasiya vasitələrinə” sözləri “media subyektlərinə” sözləri ilə əvəz edilmişdir.

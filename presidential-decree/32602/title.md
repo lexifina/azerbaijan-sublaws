@@ -53,7 +53,7 @@ NİZAMNAMƏSİ
 2.2.3. müxtəlif təşkilatların, o cümlədən yerli və beynəlxalq kredit təşkilatlarının ayrı-ayrı sahələr üzrə həyata keçirdikləri layihələr çərçivəsində nəzərdə tutulan islahat xarakterli tədbirlər görülməsində iştirak edir;
 2.2.4. ölkənin iqtisadi potensialının artırılması, qeyri-neft sektorunun inkişafı, əlverişli investisiya mühitinin yaradılması, habelə yerli və xarici investorların cəlb edilməsi məqsədi ilə beynəlxalq təcrübəni təhlil edir;
 2.2.5. yerli və xarici biznes subyektlərinin iştirakı ilə müvafiq təşviqedici kampaniyaların (həm paytaxtda, həm də regionlarda: elmi dairələrdə və ali təhsil müəssisələrində dəyirmi masaların, sahibkarlar və sahibkarlıq fəaliyyətinə yeni başlayanlar üçün biznes ideyalarının formalaşdırılması, biznesin təşkili və inkişaf etdirilməsi istiqamətlərində təlim proqramlarının) keçirilməsi yolu ilə onların aparılan islahatlar prosesində yaxından iştirakını və bu sahədə aidiyyəti dövlət orqanları ilə əməkdaşlığını təmin edir;
-2.2.6. xarici investisiyaların ölkə iqtisadiyyatına cəlb edilməsi baxımından Azərbaycan Respublikasının xaricdə müsbət imicinin formalaşdırılması məqsədi ilə ölkədən kənarda kütləvi informasiya vasitələrində müxtəlif materiallar yayır, müvafiq təbliğat-təşviqat kampaniyaları (biznes konfranslar və s.) keçirir, aparılan iqtisadi islahatların beynəlxalq səviyyədə lobbiləşdirilməsini, müxtəlif sahələr üzrə xarici investorlarla birgə işçi qrupların fəaliyyətini təşkil edir və əlaqələndirir;
+2.2.6. xarici investisiyaların ölkə iqtisadiyyatına cəlb edilməsi baxımından Azərbaycan Respublikasının xaricdə müsbət imicinin formalaşdırılması məqsədi ilə ölkədən kənarda mediada müxtəlif materiallar yayır, müvafiq təbliğat-təşviqat kampaniyaları (biznes konfranslar və s.) keçirir, aparılan iqtisadi islahatların beynəlxalq səviyyədə lobbiləşdirilməsini, müxtəlif sahələr üzrə xarici investorlarla birgə işçi qrupların fəaliyyətini təşkil edir və əlaqələndirir; [^4]
 2.2.7. qlobal iqtisadi tendensiyaları araşdırır, ölkə daxilində və xaricdə maliyyə-iqtisadi münasibətləri təhlil edir, qonşu dövlətlərlə iqtisadi münasibətlərin inkişafına dair tədqiqatlar aparır, bu sahədə mövcud çağırışları qiymətləndirir və bununla bağlı elmi-analitik və proqnoz xarakterli təkliflər hazırlayır;
 2.2.8. aparılan iqtisadi islahatların nəticələrini, islahatların gedişi prosesində dövlət, özəl sektor və ictimaiyyət arasında qarşılıqlı etimadın inkişaf tendensiyasını təhlil edir;
 2.2.9. həyata keçirilən iqtisadi islahatların məzmunu və mahiyyəti, islahatların sahibkarlıq fəaliyyəti, investisiya mühiti və ümumilikdə iqtisadiyyat üçün üstünlükləri və verəcəyi səmərələr barədə sahibkarların və ictimaiyyətin məlumatlandırılmasını təmin edir;
@@ -61,7 +61,7 @@ NİZAMNAMƏSİ
 2.2.11. dövlət və kommersiya sirrinin, habelə məxfilik rejiminin qorunması üçün tədbirlər görür;
 2.2.12. beynəlxalq əlaqələr yaradır və əməkdaşlıq edir;
 2.2.13. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet səhifəsinin yaradılmasını, malik olduğu və siyahısı “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin səhifədə yerləşdirilməsini və bu informasiyanın daim yenilənməsini təmin edir;
-2.2.13-1. Azərbaycan Respublikasında istehsal olunan mallar və həmin malların istehsalçıları barədə məlumatları əks etdirən, ən azı üç dildə (Azərbaycan, ingilis və rus dillərində) fəaliyyət göstərən internet portalının fəaliyyətini, malların istehsalçıları tərəfindən məlumatların həmin portalda yerləşdirilməsi üçün təbliğat-təşviqat tədbirlərinin həyata keçirilməsini və portal barədə məlumatın kütləvi informasiya vasitələri ilə yayılmasını təmin edir;[^4]
+2.2.13-1. Azərbaycan Respublikasında istehsal olunan mallar və həmin malların istehsalçıları barədə məlumatları əks etdirən, ən azı üç dildə (Azərbaycan, ingilis və rus dillərində) fəaliyyət göstərən internet portalının fəaliyyətini, malların istehsalçıları tərəfindən məlumatların həmin portalda yerləşdirilməsi üçün təbliğat-təşviqat tədbirlərinin həyata keçirilməsini və portal barədə məlumatın mediada yayılmasını təmin edir;[^5]
 2.2.14. strukturunun və fəaliyyətinin təkmilləşdirilməsi üçün tədbirlər görür;
 2.2.15. fəaliyyəti ilə bağlı daxil olan müraciətlərə baxır;
 2.2.16. qanunla və Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri yerinə yetirir.
@@ -79,7 +79,7 @@ NİZAMNAMƏSİ
 4. Mərkəzin idarə olunması
 Mərkəz Müşahidə Şurası və İcraçı direktor tərəfindən idarə olunur.
 5. Müşahidə Şurası
-5.1. Mərkəzin fəaliyyətinə ümumi rəhbərliyi 10 nəfər üzvdən ibarət Müşahidə Şurası (bundan sonra – Şura) həyata keçirir. Şuranın sədrini və digər üzvlərini Azərbaycan Respublikasının Prezidenti vəzifəyə təyin və vəzifədən azad edir. Şura üzvlərinin səlahiyyət müddəti 5 ildir. [^5]
+5.1. Mərkəzin fəaliyyətinə ümumi rəhbərliyi 10 nəfər üzvdən ibarət Müşahidə Şurası (bundan sonra – Şura) həyata keçirir. Şuranın sədrini və digər üzvlərini Azərbaycan Respublikasının Prezidenti vəzifəyə təyin və vəzifədən azad edir. Şura üzvlərinin səlahiyyət müddəti 5 ildir. [^6]
 5.2. Şuranın sədri və üzvləri ödənişsiz qaydada ictimai əsaslarla fəaliyyət göstərirlər.
 5.3. Şura qərar qəbul etməkdə müstəqildir.
 5.4. Şura aşağıdakı vəzifələri yerinə yetirir:
@@ -155,10 +155,13 @@ Mərkəzin ləğvi və yenidən təşkili barədə qərarları Azərbaycan Respu
 1. 13 iyul 2016-cı il tarixli 990 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 14 iyul 2016-cı il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 7, maddə 1261)
 2. 29 noyabr 2016-cı il tarixli 1129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 noyabr 2016-cı il, № 265, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 11, maddə 1836)
 3. 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 iyul 2022-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 7, maddə 747)
+4. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bənddə “3” rəqəmi “10” rəqəmləri ilə əvəz edilmişdir.
 [^2]: 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissədə “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz edilmişdir.
 [^3]: 13 iyul 2016-cı il tarixli 990 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nə yeni məzmunda 2.2.1-1 – 2.2.1-4-cü yarımbəndlər əlavə edilmişdir.
-[^4]: 29 noyabr 2016-cı il tarixli 1129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nə yeni məzmunda 2.2.13-1-ci yarımbənd əlavə edilmişdir.
-[^5]: 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nin 5.1-ci bəndində “3” rəqəmi “10” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nin 2.2.6-cı yarımbənddə “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^5]: 29 noyabr 2016-cı il tarixli 1129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nə yeni məzmunda 2.2.13-1-ci yarımbənd əlavə edilmişdir.
+    30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nin 2.2.13-1-ci yarımbəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^6]: 22 iyul 2022-ci il tarixli 1758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi İslahatların Təhlili və Kommunikasiya Mərkəzinin Nizamnaməsi”nin 5.1-ci bəndində “3” rəqəmi “10” rəqəmləri ilə əvəz edilmişdir.

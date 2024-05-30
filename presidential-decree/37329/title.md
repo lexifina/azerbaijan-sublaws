@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
@@ -39,7 +40,7 @@ Bakı şəhəri, 19 dekabr 2017-ci il
 Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın)
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Azərbaycan Dövlət İnformasiya Agentliyi (AZƏRTAC) (bundan sonra – AZƏRTAC) “Azərbaycan Respublikasında dövlət idarəçiliyinin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 24 noyabr tarixli 1125 nömrəli Fərmanına əsasən yaradılmış, dövlətin və cəmiyyətin həyatının müxtəlif sahələrinə aid informasiya toplayan, onu yerli və xarici kütləvi informasiya vasitələrinə, Azərbaycan Respublikasının dövlət orqanlarına, fiziki və hüquqi şəxslərinə operativ surətdə çatdıran, Azərbaycan Respublikasını regional və beynəlxalq media qurumlarında təmsil edən publik hüquqi şəxsdir.
+1.1. Azərbaycan Dövlət İnformasiya Agentliyi (AZƏRTAC) (bundan sonra – AZƏRTAC) “Azərbaycan Respublikasında dövlət idarəçiliyinin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 24 noyabr tarixli 1125 nömrəli Fərmanına əsasən yaradılmış, dövlətin və cəmiyyətin həyatının müxtəlif sahələrinə aid informasiya toplayan, onu yerli və xarici media subyektlərinə, Azərbaycan Respublikasının dövlət orqanlarına, fiziki və hüquqi şəxslərinə operativ surətdə çatdıran, Azərbaycan Respublikasını regional və beynəlxalq media qurumlarında təmsil edən publik hüquqi şəxsdir. [^1]
 1.2. AZƏRTAC öz fəaliyyətində müstəqildir və Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərarlarını, sərəncamlarını və digər normativ hüquqi aktları rəhbər tutur.
 1.3. AZƏRTAC öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları, beynəlxalq və qeyri-hökumət təşkilatları, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. AZƏRTAC ümumdövlət və ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. AZƏRTAC-ın fəaliyyəti nəticəsində əldə olunan vəsaitlər onun fəaliyyətinin təmin edilməsinə yönəldilir.
@@ -48,16 +49,16 @@ NİZAMNAMƏSİ
 2. AZƏRTAC-ın fəaliyyətinin məqsədi və istiqamətləri
 2.1. AZƏRTAC-ın fəaliyyətinin məqsədi dövlət səviyyəsində rəsmi xəbərləri, ölkənin ictimai-siyasi, sosial-iqtisadi, elmi-mədəni həyatında baş verən yeniliklər barədə informasiyaları ictimaiyyətə çatdırmaq və Azərbaycan Respublikası haqqında obyektiv məlumatları beynəlxalq miqyasda geniş yaymaqdır.
 2.2. AZƏRTAC aşağıdakı istiqamətlərdə fəaliyyət göstərir:
-2.2.1. ölkənin daxili və xarici siyasəti ilə bağlı ən mühüm hadisələr haqqında, ictimai-siyasi, regional və beynəlxalq hadisələr barədə xəbərləri, şərh və rəyləri, analitik məqalələri, foto və videoinformasiyaları, infoqrafiya məhsullarını, Azərbaycan Respublikası Prezidentinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Nazirlər Kabinetinin və digər dövlət orqanlarının rəsmi materiallarını kütləvi informasiya vasitələri, hüquqi və fiziki şəxslərin müraciəti əsasında öz kanalları, beynəlxalq internet şəbəkəsi, üzvü olduğu beynəlxalq və regional media qurumlarının, tərəfdaşlıq etdiyi xarici ölkələrin informasiya agentliklərinin saytları və sosial şəbəkələr vasitəsilə yayır;
+2.2.1. ölkənin daxili və xarici siyasəti ilə bağlı ən mühüm hadisələr haqqında, ictimai-siyasi, regional və beynəlxalq hadisələr barədə xəbərləri, şərh və rəyləri, analitik məqalələri, foto və videoinformasiyaları, infoqrafiya məhsullarını, Azərbaycan Respublikası Prezidentinin, Azərbaycan Respublikası Milli Məclisinin, Azərbaycan Respublikası Nazirlər Kabinetinin və digər dövlət orqanlarının rəsmi materiallarını media, hüquqi və fiziki şəxslərin müraciəti əsasında öz kanalları, beynəlxalq internet şəbəkəsi, üzvü olduğu beynəlxalq və regional media qurumlarının, tərəfdaşlıq etdiyi xarici ölkələrin informasiya agentliklərinin saytları və sosial şəbəkələr vasitəsilə yayır; [^2]
 2.2.2. dövlət siyasətinə uyğun olaraq, ölkədə və xaricdə özünün informasiya xidmətlərini (müxbir məntəqələrini, informasiya mərkəzlərini) yaradır, yenidən təşkil və ya ləğv edir;
-2.2.3. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, xarici ölkələrin informasiya agentlikləri və digər kütləvi informasiya orqanları ilə mübadilə və ya kommersiya şərtləri əsasında informasiya verilməsi (əldə edilməsi) haqqında müqavilələr bağlayır;
+2.2.3. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, xarici ölkələrin informasiya agentlikləri və digər media subyektləri ilə mübadilə və ya kommersiya şərtləri əsasında informasiya verilməsi (əldə edilməsi) haqqında müqavilələr bağlayır; [^3]
 2.2.4. informasiya mübadiləsi aparır, müxtəlif təşkilatlarla, Azərbaycan Respublikasında fəaliyyət göstərən xarici şirkətlərlə əməkdaşlıq haqqında müqavilələr bağlayır;
 2.2.5. AZƏRTAC-ın maddi-texniki bazasının müasir tələblər və beynəlxalq standartlar səviyyəsində inkişafı üçün tədbirlər görür.
 3. AZƏRTAC-ın vəzifələri və hüquqları
 3.1. AZƏRTAC, bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq aşağıdakı vəzifələri yerinə yetirir:
 3.1.1. “Normativ hüquqi aktlar haqqında” Azərbaycan Respublikasının Konstitusiya Qanununa uyğun olaraq, fəaliyyət istiqamətləri üzrə dövlət proqramlarının, strategiyaların və inkişaf konsepsiyalarının hazırlanmasında və həyata keçirilməsində iştirak edir;
 3.1.2. rəsmi xəbərləri, ölkənin ictimai-siyasi, sosial-iqtisadi, elmi-mədəni həyatında baş verən yeniliklər barədə informasiyaları ictimaiyyətə çatdırır;
-3.1.3. dövlətin və cəmiyyətin həyatının müxtəlif sahələrinə aid informasiya toplayır, onu yerli və xarici kütləvi informasiya vasitələrinə, Azərbaycan Respublikasının dövlət orqanlarına, fiziki və hüquqi şəxslərinə, “İnformasiya əldə etmək haqqında” Azərbaycan Respublikası Qanununun tələblərini nəzərə alaraq operativ çatdırır;
+3.1.3. dövlətin və cəmiyyətin həyatının müxtəlif sahələrinə aid informasiya toplayır, onu yerli və xarici media subyektlərinə, Azərbaycan Respublikasının dövlət orqanlarına, fiziki və hüquqi şəxslərinə, “İnformasiya əldə etmək haqqında” Azərbaycan Respublikası Qanununun tələblərini nəzərə alaraq operativ çatdırır;
 3.1.4. informasiyanın toplanması və yayılması sahəsində fəaliyyətini ölkədə və xaricdə baş verən hadisələri obyektiv və hərtərəfli işıqlandırmaq prinsipləri əsasında həyata keçirir;
 3.1.5. Azərbaycan Respublikası vətəndaşlarının Azərbaycan Respublikası Prezidentinin və dövlət orqanlarının fəaliyyəti ilə, daxili və xarici siyasətlə bağlı düzgün və operativ informasiya almaq sahəsində hüquqlarını təmin edir;
 3.1.6. AZƏRTAC-ın fəaliyyəti ilə bağlı Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrin həyata keçirilməsində iştirak edir;
@@ -152,3 +153,10 @@ NİZAMNAMƏSİ
 8. AZƏRTAC-ın ləğvi və yenidən təşkili
 8.1. AZƏRTAC-ın ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 8.2. AZƏRTAC ləğv edildikdə, onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) Nizamnaməsi”nin 1.1-ci bəndində və 3.1.3-cü yarımbəndində “kütləvi informasiya vasitələrinə” sözləri “media subyektlərinə” sözləri ilə əvəz edilmişdir.
+[^2]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) Nizamnaməsi”nin 2.2.1-ci yarımbəndində “kütləvi informasiya vasitələri” sözləri “media” sözü ilə əvəz edilmişdir.
+[^3]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) Nizamnaməsi”nin 2.2.3-cü yarımbəndində “kütləvi informasiya orqanları” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
