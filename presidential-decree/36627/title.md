@@ -237,6 +237,8 @@ Nazirlər Kabineti Aparatının fəaliyyət istiqaməti Azərbaycan Respublikas�
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 aprel 2020-ci il tarixli 1004 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 421)
 2. 28 avqust 2020-ci il tarixli 1147 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 03 sentyabr 2020-ci il, № 176, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 8, maddə 1050)
+3. 20 may 2024-cü il tarixli 64 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2024-cü il, “Xalq” qəzeti, 21 may 2024-cü il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 516)
+4. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 avqust 2020-ci il tarixli 1147 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Nazirlər Kabinetinin iş qaydası”nın 1.4-cü bənddən “, bir qayda olaraq,” sözləri çıxarılmışdır.
