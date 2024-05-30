@@ -13,7 +13,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.1.2. icra orqanının yaradılması və onun səlahiyyətlərinin müəyyənləşdirilməsi;
 3.1.3. Fondun yenidən təşkil və ləğv edilməsi;
 3.2. Azərbaycan Respublikasının Nazirlər Kabinetinə:
-3.2.1. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Fondun strukturunun, işçilərinin say həddinin və əməkhaqqı fondunun təsdiq edilməsi;
+3.2.1. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Fondun strukturunun, işçilərinin say həddinin və əməkhaqqı fondunun təsdiq edilməsi;[^1]
 3.3. Azərbaycan Respublikasının Diasporla İş üzrə Dövlət Komitəsinə:
 3.3.1. bu Fərmanın 3.1-ci və 3.2-ci bəndlərində qeyd edilənlər istisna olmaqla, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində publik hüquqi şəxsin təsisçisinin səlahiyyətlərinə aid edilmiş digər məsələlər.
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -22,7 +22,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.3. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.4. Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi ilə birlikdə Fondun fəaliyyətinin təşkili üçün maddi-texniki təminat məsələlərini həll etsin;
 4.5. bu Fərmanla təsdiq edilmiş Nizamnamənin 5.1-ci bəndinə uyğun olaraq, Fondun nizamnamə fondunun formalaşdırılmasını bir ay müddətində təmin etsin;
-4.6. Fondun strukturunu, işçilərinin say həddini və əməkhaqqı fondunu, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, bir ay müddətində təsdiq etsin;
+4.6. Fondun strukturunu, işçilərinin say həddini və əməkhaqqı fondunu, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, bir ay müddətində təsdiq etsin;[^2]
 4.7. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.8. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 5. Azərbaycan Respublikasının Diasporla İş üzrə Dövlət Komitəsi:
@@ -75,7 +75,7 @@ NİZAMNAMƏSİ
 3.1.14. xaricdə yaşayan azərbaycanlılar, onların təhsil müəssisələri və digər mərkəzləri üçün ana dili dərsliklərinin, müvafiq təhsil proqramlarının və vəsaitlərinin hazırlanmasına maddi yardım göstərmək;
 3.1.15. xarici ölkələrdə Azərbaycan dilində fəaliyyət göstərən məktəblərin tədris-metodik və maddi-texniki təminatına və inkişafına maddi yardım göstərmək;
 3.1.16. xaricdə yaşayan azərbaycanlıların ana dilini öyrənməsinə, bu dildə təhsil almasına və informasiya əldə etməsinə şərait yaradılmasına maddi yardım göstərmək;
-3.1.17. xaricdə yaşayan azərbaycanlılara məxsus media subyektlərinə maddi yardım göstərmək; [^1]
+3.1.17. xaricdə yaşayan azərbaycanlılara məxsus media subyektlərinə maddi yardım göstərmək; [^3]
 3.1.18. xaricdə təbii fəlakətlər, ekoloji və digər qəzalar baş vermiş yerlərdə yaşayan azərbaycanlılara Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada humanitar yardım göstərmək;
 3.1.19. kargüzarlığı və vətəndaşların qəbulunu müvafiq normativ hüquqi aktların tələblərinə uyğun təşkil etmək, Fond əməkdaşlarının əlavə təhsili və peşəkarlığının yüksəldilməsi üçün tədbirlər görmək;
 3.1.20. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daim yenilənməsini təmin etmək;
@@ -103,7 +103,7 @@ NİZAMNAMƏSİ
 4. Fondun idarə olunması
 4.1. Fond öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. Fondun idarəetmə orqanları Müşahidə Şurası və İcraçı direktordur.
-4.3. Fondun strukturunu, işçilərinin say həddini və əməkhaqqı fondunu, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.
+4.3. Fondun strukturunu, işçilərinin say həddini və əməkhaqqı fondunu, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının Nazirlər Kabineti müəyyən edir.[^4]
 4.4. Fondun Müşahidə Şurası (bundan sonra – Şura) Fonda ümumi rəhbərliyi və nəzarəti həyata keçirir.
 4.5. Şura onun sədri də daxil olmaqla üç üzvdən ibarətdir. Şura üzvlərini Komitənin sədri vəzifəyə təyin və vəzifədən azad edir.
 4.6. Şura ictimai (ödənişsiz) əsaslarla fəaliyyət göstərir.
@@ -179,5 +179,12 @@ NİZAMNAMƏSİ
 7.4. Fond öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Fondun ləğvi və yenidən təşkili
 Fondun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 dekabr 2023-cü il tarixli 2396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1657)
+2. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Diasporuna Dəstək Fondunun Nizamnaməsi”nin 3.1.17-ci yarımbəndində “kütləvi informasiya vasitələrinə” sözləri “media subyektlərinə” sözləri ilə əvəz edilmişdir.
+[^1]: 15 dekabr 2023-cü il tarixli 2396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2.1-ci yarımbənddən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
+[^2]: 15 dekabr 2023-cü il tarixli 2396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.6-cı bənddən “, Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri çıxarılmışdır.
+[^3]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Diasporuna Dəstək Fondunun Nizamnaməsi”nin 3.1.17-ci yarımbəndində “kütləvi informasiya vasitələrinə” sözləri “media subyektlərinə” sözləri ilə əvəz edilmişdir.
+[^4]: 15 dekabr 2023-cü il tarixli 2396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Diasporuna Dəstək Fondunun Nizamnaməsi”nin 4.3-cü bəndindən ", Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla,” sözləri çıxarılmışdır.
