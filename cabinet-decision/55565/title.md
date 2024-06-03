@@ -8,7 +8,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3. “İstehlakçıların elektrik enerjisi (gücü) alması üçün texniki şərtlərin verilməsi və enerji təchizatı şəbəkəsinə qoşulması Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 27 avqust tarixli 234 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 8, maddə 1032; 2014, № 1, maddə 69; 2016, № 2 (II kitab), maddə 361, № 11, maddə 1951; 2017, № 7, maddə 1486; 2018, № 4, maddə 834, № 6, maddə 1366, № 11, maddələr 2455, 2461; 2020, № 6, maddə 813; 2022, № 2, maddə 171, № 4, maddə 373, № 5, maddə 570) ləğv edilsin.
 4. “Məişət abonentlərinin mövcud və ya inşa ediləcək tikinti obyektlərinin elektrik enerjisi (gücü) alması (mövcud 0,4 kV-luq şəbəkədən) üçün texniki şərtlərin, layihə sənədlərinin hazırlanması və verilməsi, habelə enerji təchizatı şəbəkəsinə qoşulması Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 24 iyul tarixli 326 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (II kitab), maddə 1659; 2019, № 12, maddə 2067; 2020, № 6, maddə 812) ləğv edilsin.
 5. Bu Qərar “Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 773-VIQD nömrəli Qanununun tətbiqi və “Elektroenergetika haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 723 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 8 fevral tarixli 2034 nömrəli Fərmanının 3-cü hissəsində nəzərdə tutulmuş tariflərlə eyni gündə qüvvəyə minir.
-6. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.
+6. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 3 noyabr 2023-cü il
@@ -273,3 +273,8 @@ SİYAHISI
 17. “Azərişıq” Açıq Səhmdar Cəmiyyəti.
 18. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti.
 19. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 fevral 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 fevral 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-cı hissə ləğv edilmişdir.
