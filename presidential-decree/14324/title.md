@@ -151,6 +151,8 @@ SİYAHISI[^10]
 5. 29 noyabr 2019-cu il tarixli 874 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1722)
 6. 11 avqust 2021-ci il tarixli 1420 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 982)
 7. 13 iyun 2022-ci il tarixli 1715 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 iyun 2022-ci il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 599)
+8. 31 mart 2023-cü il tarixli 2082 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 mart 2023-cü il, “Azərbaycan” qəzeti, 1 aprel 2023-cü il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 378)
+9. 3 iyun 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2024-cü il, “Azərbaycan” qəzeti, 4 iyun 2024-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 647)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 fevral 2009-cu il tarixli 53 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında, preambulasında, 1-5-ci, 7.1-ci, 8.1-ci, 8.2-ci (hər iki halda), 8.3-cü (hər iki halda) və 8.4-cü bəndlərində "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilmişdir.
