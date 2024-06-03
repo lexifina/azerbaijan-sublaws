@@ -13,8 +13,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.1. aşağıdakı məzmunda 3-cü hissə əlavə edilsin:
 “3. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 3.2. həmin Qərarla təsdiq edilmiş 1 nömrəli əlavə - “Obyektin Tikintisinə İcazə”nin və 2 nömrəli əlavə - “Tikintiyə icazə barədə Xüsusi Nişan”ın forma və məzmununda mətn üzrə ismin müvafiq hallarında verilən “orqan” sözündən sonra ismin müvafiq hallarında “(qurum)” sözü əlavə edilsin.
-4. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 24 iyul tarixli 326 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (II kitab), maddə 1659; 2019, № 7, maddə 2067) ilə təsdiq edilmiş “Məişət abonentlərinin mövcud və ya inşa ediləcək tikinti obyektlərinin elektrik enerjisi (gücü) alması (mövcud 0,4 kV-luq şəbəkədən) üçün texniki şərtlərin, layihə sənədlərinin hazırlanması və verilməsi, habelə enerji təchizatı şəbəkəsinə qoşulması Qaydası”nın 2.20-ci bəndinin birinci cümləsinə “həmin orqanın” sözlərindən sonra “(qurumun)” sözü əlavə edilsin.
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 24 iyul tarixli 326 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (II kitab), maddə 1659; 2019, № 7, maddə 2067) ilə təsdiq edilmiş “Məişət abonentlərinin mövcud və ya inşa ediləcək tikinti obyektlərinin elektrik enerjisi (gücü) alması (mövcud 0,4 kV-luq şəbəkədən) üçün texniki şərtlərin, layihə sənədlərinin hazırlanması və verilməsi, habelə enerji təchizatı şəbəkəsinə qoşulması Qaydası”nın 2.20-ci bəndinin birinci cümləsinə “həmin orqanın” sözlərindən sonra “(qurumun)” sözü əlavə edilsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 29 iyun 2020-ci il
 № 222
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 noyabr 2023-cü il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, “Azərbaycan” qəzeti, 15 noyabr 2023-cü il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1562)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 noyabr 2023-cü il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
