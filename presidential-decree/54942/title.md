@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Dərman vasitələri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 14 iyul tarixli 979-VIQD nömrəli Qanununun tətbiqi və “Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 fevral tarixli 528 nömrəli Fərmanında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Dərman vasitələri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 14 iyul tarixli 979-VIQD nömrəli Qanununun tətbiqini təmin etmək məqsədilə qərara alıram:
@@ -47,8 +48,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 “2.4-1. həmin Qanunun 16.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Tarif (qiymət) Şurası nəzərdə tutulur;”;
 5.8. 2.5-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və aşağıdakı məzmunda 2.5-1-ci bənd əlavə edilsin:
 “2.5-1. həmin Qanunun 9-1.18-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Gömrük Komitəsi nəzərdə tutulur.”.
-6. Bu Fərmanın 1.4-cü və 2.3-2-ci bəndləri (“Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun 12-1.2-ci maddəsinə, 12-1.5-ci maddəsinin ikinci cümləsinə, 12-1.6-cı və 12-1.7-ci maddələrinə münasibətdə) 2024-cü il yanvarın 1-dən qüvvəyə minir.
+6. Bu Fərmanın 1.4-cü və 2.2.3-cü bəndləri (“Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun 12-1.2-ci maddəsinə, 12-1.5-ci maddəsinin ikinci cümləsinə, 12-1.6-cı və 12-1.7-ci maddələrinə münasibətdə) 2024-cü il yanvarın 1-dən qüvvəyə minir.[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 15 avqust 2023-cü il
 № 2298
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+3 iyun 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2024-cü il, “Azərbaycan” qəzeti, 4 iyun 2024-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 647)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 iyun 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissəsində “2.3-2-ci” sözləri “2.2.3-cü” sözləri ilə əvəz edilmişdir.

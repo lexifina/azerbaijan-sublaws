@@ -47,7 +47,7 @@ III. XİDMƏTİN VƏZİFƏLƏRİ
 10.4. Xidmətin tabeliyində olan təşkilatların çarpayı fondu resurslarının istifadəsi, bu Əsasnamənin 10.1-ci bəndində göstərilən şəxslərin sanatoriya-kurort müalicəsi, istirahətə və sağlamlaşmaya tələbatı, eləcə də tabeliyində olan uşaq müəssisələrindəki yerlərin təhlili əsasında sanator-kurort müəssisələrində mövcud olan yerlərə bölgünü həyata keçirmək;
 10.5. Xidmətin tabeliyində olan təşkilatların fəaliyyətinin təkmilləşdirilməsi üzrə təkliflər hazırlamaq və müəyyən edilmiş qaydada Azərbaycan Respublikasının Prezidentinə təqdim etmək;
 10.6. Xidmətin tabeliyində olan təşkilatlara investisiyaların cəlb edilməsi barədə aidiyyəti icra hakimiyyəti orqanları ilə birgə təkliflər hazırlamaq;
-10.7.tibbi yardımı təmin etmək üçün zəruri olan dərman vasitələrini, tibbi ləvazimatları, avadanlıq və cihazları almaq;
+10.7.tibbi yardımı təmin etmək üçün zəruri olan dərman və tibb vasitələrini almaq;[^6]
 10.8.Xidmətə ayrılan büdcə vəsaitləri, kreditlər, qrantlar və digər maliyyə vəsaitlərindən təyinatı üzrə səmərəli istifadə olunmasını təmin etmək;
 10.9.qanunvericiliyə uyğun olaraq məxfilik rejiminin qorunması üçün zəruri tədbirlər, habelə fəaliyyət istiqamətlərinə uyğun təhlükəsizlik tədbirləri görmək;
 10.10. Xidmətin əməkdaşlarının ixtisaslarının artırılması və onların elmi-yaradıcılıq fəaliyyəti ilə məşğul olması üçün tədbirlər görmək;
@@ -84,10 +84,10 @@ V. XİDMƏTİN FƏALİYYƏTİNİN TƏŞKİLİ
 15.11. Xidmətin tabeliyində olan qurumların qanunvericiliyə zidd olan əmr və sərəncamlarını ləğv edir;
 15.12. Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq digər səlahiyyətləri həyata keçirir.
 16. Xidmətin səlahiyyətlərinə aid məsələlər üzrə elmi-texniki nailiyyətlərin və qabaqcıl təcrübənin öyrənilməsi və həyata keçirilməsi üçün Xidmətdə ictimai əsaslarla fəaliyyət göstərən elmi-texniki şura yaradıla bilər. Elmi-texniki şura haqqında əsasnamə Xidmətin rəisi tərəfindən təsdiq edilir.
-17. Xidmət tərəfindən fasiləsiz tibbi yardımın təmin edildiyini, habelə fəaliyyətin xüsusiyyətlərini nəzərə alaraq, Xidmətdə inzibati vəzifə tutan dövlət qulluqçularına dövlət büdcəsi vəsaiti hesabına hər ay əməkhaqlarına 5% əlavə vəsait ödənilir.[^6]
+17. Xidmət tərəfindən fasiləsiz tibbi yardımın təmin edildiyini, habelə fəaliyyətin xüsusiyyətlərini nəzərə alaraq, Xidmətdə inzibati vəzifə tutan dövlət qulluqçularına dövlət büdcəsi vəsaiti hesabına hər ay əməkhaqlarına 5% əlavə vəsait ödənilir.[^7]
  | Azərbaycan Respublikası Prezidentinin 26 sentyabr 2013-cü il tarixli 996 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikasının Xüsusi Tibb Xidmətinin
-STRUKTURU [^7]
+STRUKTURU [^8]
 Rəhbərlik
 Xidmətin rəisi | — | 1
 Xidmət rəisinin birinci müavini | — | 1
@@ -132,17 +132,17 @@ Maliyyə və təsərrüfat şöbəsi
 Şöbə müdiri | — | 1
 Şöbə müdirinin müavini | — | 1
 Ştat vahidi | — | 6
-Laboratoriya şöbəsi[^8]
+Laboratoriya şöbəsi[^9]
 Şöbə müdiri | - | 1
 Ştat vahidi | - | 23
 Azərbaycan Respublikası Prezidentinin 2007-ci il 26 dekabr tarixli 692 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikasının Xüsusi Tibb Xidmətinin tabeliyində olan təşkilatların
-SİYAHISI[^9]
+SİYAHISI[^10]
 1. Mərkəzi Klinik Xəstəxana.
 2. Diaqnostik-Müalicəvi Mərkəz.
 3. Stomatoloji Mərkəz.
 4. Tikilən obyektlərin müdiriyyəti.
-5. Diaqnostik - Konsultativ Mərkəz.[^10]
+5. Diaqnostik - Konsultativ Mərkəz.[^11]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 fevral 2009-cu il tarixli 53 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti 15 fevral 2009-cu il, № 36, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, №02, maddə 66)
 2. 30 dekabr 2009-cu il tarixli 208 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009-cu il, №12, maddə 996)
@@ -162,8 +162,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     29 noyabr 2019-cu il tarixli 874 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidməti haqqında Əsasnamə”nin adında və 1-ci hissəsində, “Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətinin strukturu”nun adında və “Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətinin tabeliyində olan təşkilatların siyahısı”nın adında ismin müvafiq hallarında “Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidməti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Xüsusi Tibb Xidməti” sözləri ilə əvəz edilmişdir.
 [^4]: 31 mart 2023-cü il tarixli 2082 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Xüsusi Tibb Xidməti haqqında Əsasnamə”nin 6-cı bəndində “bank idarələrində” sözləri “banklarda” sözü ilə əvəz edilmişdir.
 [^5]: 13 iyun 2022-ci il tarixli 1715 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Xüsusi Tibb Xidməti haqqında Əsasnamə”nin 10.1-ci bəndində “tibbi-sanitar yardım” sözləri “tibbi-sanitariya yardımı” sözləri ilə əvəz edilmişdir.
-[^6]: 6 may 2016-cı il tarixli 892 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidməti haqqında Əsasnamə”nin 17-ci hissəsi ləğv edilmişdir.
-[^7]: 13 fevral 2009-cu il tarixli 53 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin strukturu"nun adında "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilmişdir.
+[^6]: 3 iyun 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Xüsusi Tibb Xidməti haqqında Əsasnamə”nin 10.7-ci bəndində “vasitələrini, tibbi ləvazimatları, avadanlıq və cihazları” sözləri “və tibb vasitələrini” sözləri ilə əvəz edilmişdir.
+[^7]: 6 may 2016-cı il tarixli 892 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidməti haqqında Əsasnamə”nin 17-ci hissəsi ləğv edilmişdir.
+[^8]: 13 fevral 2009-cu il tarixli 53 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin strukturu"nun adında "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilmişdir.
     30 dekabr 2009-cu il tarixli 208 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Tibbi-profilaktik yardımın təşkili şöbəsi" hissəsinin "1 saylı Pansionatın Tibbi xidmət sektoru" bəndində "17" rəqəmi "20" rəqəmi ilə, "Gənclik" Qonaq evinin Tibbi xidmət sektoru" bəndində "8" rəqəmi "20" rəqəmi ilə, "Müşayiət sektoru" bəndində "6" rəqəmi "9" rəqəmi ilə əvəz edilmişdir.
     30 dekabr 2009-cu il tarixli 208 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Təchizat və təminat şöbəsi" hissəsinin "Xidmət sektoru" bəndi "Avtopark (sektor hüququnda)" adlandırılmışdır və həmin bənddə "9" rəqəmi "19" rəqəmi ilə əvəz edilmişdir.
     30 dekabr 2009-cu il tarixli 208 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Kadr və informasiya təminatı şöbəsi" hissəsinə "İnformasiya təminatı sektoru" bəndindən sonra yeni məzmunda bənd əlavə edilmişdir.
@@ -217,6 +218,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Şöbənin müdiri | - | 1
     Şöbə müdirinin müavini | - | 1
     Ştat vahidi | - | 6
-[^8]: 11 avqust 2021-ci il tarixli 1420 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Xüsusi Tibb Xidmətinin strukturu”na “Maliyyə və təsərrüfat şöbəsi” hissəsindən sonra aşağıdakı məzmunda yeni hissə əlavə edilmişdir.
-[^9]: 13 fevral 2009-cu il tarixli 53 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin tabeliyində olan təşkilatların siyahısı"nın adında "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilmişdir.
-[^10]: 30 dekabr 2009-cu il tarixli 208 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətinin tabeliyində olan təşkilatların siyahısı"na yeni məzmunda 4-cü və 5-ci bəndlər əlavə edilmişdir.
+[^9]: 11 avqust 2021-ci il tarixli 1420 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Xüsusi Tibb Xidmətinin strukturu”na “Maliyyə və təsərrüfat şöbəsi” hissəsindən sonra aşağıdakı məzmunda yeni hissə əlavə edilmişdir.
+[^10]: 13 fevral 2009-cu il tarixli 53 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Azərbaycan Respublikasının Prezidenti yanında Xüsusi Tibb Xidmətinin tabeliyində olan təşkilatların siyahısı"nın adında "Azərbaycan Respublikasının Prezidenti yanında" sözləri "Azərbaycan Respublikası Prezidentinin" sözləri ilə əvəz edilmişdir.
+[^11]: 30 dekabr 2009-cu il tarixli 208 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə "Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətinin tabeliyində olan təşkilatların siyahısı"na yeni məzmunda 4-cü və 5-ci bəndlər əlavə edilmişdir.
