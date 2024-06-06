@@ -61,12 +61,12 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 4.4. Fond satmaq öhdəliyi ilə kirayəyə verdiyi yaşayış sahələrinə dair məlumatları (binanın və ya yaşayış evinin ünvanı, yaşayış sahəsinin sayı, yerləşdiyi mərtəbə, mənzilin sahəsi, otaqların sayı və s.) Fondun rəsmi internet saytında və “Elektron ipoteka və kredit zəmanət” sistemində (bundan sonra – elektron sistem) yerləşdirir.
 5. Kirayə müqaviləsinin rəsmiləşdirilməsi
 5.1. Kirayə müqaviləsinin bağlanılması üçün müraciət elektron sistem vasitəsilə edilir.
-5.2. Müraciətlər növbəlilik əsasında qeydiyyata alınır və baxılır. Müraciət edən şəxsə qeydiyyat nömrəsi elektron sistem vasitəsilə verilir. Müraciət edən şəxs öz müraciətində Fondun elektron sistemdə yerləşdirərək satmaq öhdəliyi ilə kirayəyə verdiyi yaşayış sahələrindən birinin ünvanını qeyd etməlidir.
+5.2. Müraciətlər növbəlilik əsasında qeydiyyata alınır və baxılır. Elektron sistem vasitəsilə müraciət edən şəxsə qeydiyyat nömrəsi verilir və görüş vaxtı təyin edilir. Təyin edilmiş vaxtda görüşə gəlməyən şəxsin növbəsi ləğv edilir. Müraciət edən şəxs öz müraciətində Fondun elektron sistemdə yerləşdirərək satmaq öhdəliyi ilə kirayəyə verdiyi yaşayış sahələrindən birinin ünvanını qeyd etməlidir.[^7]
 5.3. Fond şəxsin müraciəti və təqdim etdiyi məlumatlar əsasında 5 iş günü müddətində kirayə müqaviləsinin bağlanmasına dair razılıq və ya əsaslandırılmış imtina barədə qərar qəbul etməlidir. Həmin qərar qəbul edildiyi gün müraciət edən şəxsə bildirilməklə, elektron sistemdə yerləşdirilməlidir.
-5.4. Fond razılıq barədə qərarını elektron sistemdə yerləşdirdiyi gündən 10 iş günü müddətində kirayə müqaviləsinin rəsmiləşdirilməsi həyata keçirilir.
-5.5. Kirayə müqaviləsi imzalandıqdan sonra 3 iş günü müddətində kirayəçi, bu Qaydanın 3.2.6-cı yarımbəndinə əsasən, aylıq ödənişin ən azı 12 mislini qabaqcadan Fondun hesabına ödəməlidir. Kirayə müqaviləsi kirayəçinin müvafiq ödənişi Fondun hesabına ödədiyi tarixdən qüvvəyə minir.
-5.6. Müraciət edən şəxs bu Qaydanın 5.4-cü bəndində nəzərdə tutulmuş müddətə riayət etmədikdə, kirayə müqaviləsinin bağlanmasından elektron sistem vasitəsilə avtomatik şəkildə imtina edilir, müraciət edən şəxs bu Qaydanın 5.5-ci bəndində müəyyən olunan tələbə əməl etmədikdə isə kirayə müqaviləsi hüquqi qüvvəyə malik olmur və Fond müqavilədən imtina edir.
-5.7. Kirayə müqaviləsinin bağlanılmasından imtina edilmiş və ya bu Qaydanın 5.5-ci bəndində müəyyən olunan tələbə əməl etməmiş şəxsin təkrar müraciət etmək hüququ vardır.
+5.4. Fond razılıq barədə qərarını elektron sistemdə yerləşdirdiyi gündən 7 iş günü müddətində müraciət edən şəxs yaşayış sahəsini seçir və yaşayış sahəsi onun tərəfindən seçildiyi gündən 7 iş günü müddətində kirayə müqaviləsinin rəsmiləşdirilməsi həyata keçirilir.[^8]
+5.5. Kirayəçi bu Qaydanın 3.2.6-cı yarımbəndinə əsasən aylıq ödənişin ən azı 12 mislini qabaqcadan kirayə müqaviləsi notariat qaydasında təsdiq edilərkən Fondun hesabına ödəyir.[^9]
+5.6. Müraciət edən şəxs bu Qaydanın 5.4-cü bəndində nəzərdə tutulmuş müddətlərə riayət etmədikdə, kirayə müqaviləsinin bağlanmasından elektron sistem vasitəsilə avtomatik şəkildə imtina edilir.[^10]
+5.7. Kirayə müqaviləsinin bağlanılmasından imtina edilmiş və ya bu Qaydanın 5.2-ci, 5.4-cü və 5.5-ci bəndlərində müəyyən olunan tələbə əməl etməmiş şəxsin təkrar müraciət etmək hüququ vardır. [^11]
 6. Aylıq ödənişin hesablanması
 6.1. Kirayə müqaviləsi üzrə aylıq ödəniş, bu Qaydanın 3.2.6-cı yarımbəndi nəzərə alınmaqla, hər ay bərabər hissələrlə ödənilməlidir.
 6.2. Kirayə müqaviləsi üzrə kirayəçinin ödədiyi aylıq ödənişin məbləğini Fond aşağıdakıları nəzərə almaqla hesablayır:
@@ -74,7 +74,7 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 6.2.2. Fondun bu məqsədlər üçün cəlb etdiyi vəsaitin dəyəri;
 6.2.3. kirayə müqaviləsi üzrə mümkün ola biləcək zərərlərin qarşılanması məqsədilə yaradılan ehtiyatlar üzrə ayırmalar;
 6.2.4. yaşayış sahəsini Fondun saxlaması, sığortalaması və idarə etməsi ilə bağlı bütün xərclər.
-6.3. Kirayəçinin bu Qaydanın 8.1-ci bəndində nəzərdə tutulmuş qaydada yaşayış sahəsini təhvil almadığı hal istisna olmaqla, Fonda ödənilmiş aylıq ödənişləri geri qaytarılmır və Fondun gəliri hesab olunur.[^7]
+6.3. Kirayəçinin bu Qaydanın 8.1-ci bəndində nəzərdə tutulmuş qaydada yaşayış sahəsini təhvil almadığı hal istisna olmaqla, Fonda ödənilmiş aylıq ödənişləri geri qaytarılmır və Fondun gəliri hesab olunur.[^12]
 7. Yaşayış sahəsindən istifadə və Fondun onu idarə etməsi
 7.1. Bu Qaydanın 8.1-ci bəndinə uyğun olaraq kirayəçinin istifadəsinə verilən yaşayış sahəsi istifadə üçün yararlı vəziyyətdə olmalı və yaşayış sahəsində sanitariya-texniki normalara cavab verən şərait yaradılmalıdır.
 7.2. Kirayəçinin istifadəsinə verildikdən sonra yaşayış sahəsinin təmir səviyyəsinin yaxşılaşdırılması və əlavə təmirlə bağlı xərclər kirayəçinin vəsaiti hesabına həyata keçirilir. Yaşayış sahəsində yenidənqurma və ya yenidənplanlaşdırma, habelə əsaslı təmir işləri yalnız Fondun yazılı razılığı ilə həyata keçirilə bilər.
@@ -88,7 +88,7 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 9. Kirayə müqaviləsinə xitam verilməsi
 9.1. Kirayəçi kirayə müqaviləsi üzrə alış qiymətini tam ödədikdə və yaşayış sahəsi kirayəçinin mülkiyyətinə keçdikdə, kirayə müqaviləsi üzrə kirayə hüquq münasibətlərinə xitam verilir.
 9.2. Kirayəçi Fondu 30 gün əvvəldən xəbərdar etməklə, kirayə müqaviləsinə birtərəfli qaydada vaxtından əvvəl xitam verə bilər.
-9.3. Aşağıdakı hallarda Fond kirayə müqaviləsinə vaxtından əvvəl xitam verilməsi ilə bağlı tədbirlərə başlayır:[^8]
+9.3. Aşağıdakı hallarda Fond kirayə müqaviləsinə vaxtından əvvəl xitam verilməsi ilə bağlı tədbirlərə başlayır:[^13]
 9.3.1. kirayəçi bu Qaydanın 8.1-ci bəndində nəzərdə tutulmuş qaydada yaşayış sahəsini təhvil almadıqda;
 9.3.2. kirayəçi yaşayış sahəsinin istifadəsi ilə bağlı bu Qaydada nəzərdə tutulmuş öhdəlikləri pozduqda, habelə bu Qaydanın 7.5-ci bəndində nəzərdə tutulmuş ödənişləri 60 gün və daha çox müddətə ödəmədikdə;
 9.3.3. kirayəçi aylıq ödənişi 60 gün müddətində ödəmədikdə. Kirayəçi kirayə hüququnu başqa şəxsə ötürmək barədə Fonda müraciət etdikdə, bu müddət 30 günə qədər uzadıla bilər;
@@ -96,8 +96,8 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 9.3.5. yaşayış sahəsi məhv olduqda və ya zədələnmə nəticəsində yaşayış sahəsi öz birbaşa təyinatı üzrə istifadə edilə bilməyəcək dərəcədə dəyişdikdə;
 9.3.6. kirayəçi yaşayış sahəsini üçüncü şəxsin qeyri-hüquqi istifadəsinə verdikdə.
 9.4. Bu Qaydanın 9.3.5-ci yarımbəndində göstərilmiş hallar nəticəsində həyata keçirilən sığorta ödənişi kirayə müqaviləsi üzrə alış qiymətinin kirayəçi tərəfindən ödənilmiş hissəsi ilə alış qiymətinin ödənilməli olan qalıq məbləğinin nisbətinə müvafiq olaraq Fond ilə kirayəçi arasında bölüşdürülür.
-9.5. Fond kirayə müqaviləsinə vaxtından əvvəl xitam verilməsi ilə bağlı tədbirlərə başlanılması barədə qərar qəbul etdikdə, bu barədə kirayəçiyə və ya onun vərəsələrinə 3 iş günü müddətində bildiriş göndərməlidir.[^9]
-9.6. Bu Qaydanın 9.3.3-cü yarımbəndində müəyyən edilən əsasla Fond kirayə müqaviləsinə vaxtından əvvəl xitam verilməsi ilə bağlı tədbirlərə başladıqda kirayəçi kirayə müqaviləsi üzrə yaranmış borc məbləğini kirayə münasibətlərinə xitam verilənədək (məhkəməyə müraciət edildiyi halda – məhkəmə qətnaməsi çıxarılanadək) tam ödəyərsə, Fond kirayəçi ilə kirayə münasibətlərini (məhkəməyə müraciət edildiyi halda – barışıq sazişi bağlamaqla) davam etdirir.[^10]
+9.5. Fond kirayə müqaviləsinə vaxtından əvvəl xitam verilməsi ilə bağlı tədbirlərə başlanılması barədə qərar qəbul etdikdə, bu barədə kirayəçiyə və ya onun vərəsələrinə 3 iş günü müddətində bildiriş göndərməlidir.[^14]
+9.6. Bu Qaydanın 9.3.3-cü yarımbəndində müəyyən edilən əsasla Fond kirayə müqaviləsinə vaxtından əvvəl xitam verilməsi ilə bağlı tədbirlərə başladıqda kirayəçi kirayə müqaviləsi üzrə yaranmış borc məbləğini kirayə münasibətlərinə xitam verilənədək (məhkəməyə müraciət edildiyi halda – məhkəmə qətnaməsi çıxarılanadək) tam ödəyərsə, Fond kirayəçi ilə kirayə münasibətlərini (məhkəməyə müraciət edildiyi halda – barışıq sazişi bağlamaqla) davam etdirir.[^15]
 10. Fondun mülkiyyətində olan yaşayış sahələrinin özgəninkiləşdirilməsi
 10.1. Satmaq öhdəliyi ilə kirayəyə vermək məqsədilə Fondun satın aldığı yaşayış sahələri aşağıdakı hallarda özgəninkiləşdirilir:
 10.1.1. yaşayış sahəsi dövlət ehtiyacları üçün alındıqda;
@@ -107,7 +107,9 @@ Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sah�
 11. Keçid müddəa
 Elektron sistem fəaliyyətə başlayanadək, bu Qaydanın 5-ci hissəsi ilə nəzərdə tutulmuş əməliyyatlar yazılı formada həyata keçirilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 iyun 2019-cu il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 6, maddə 1014)
+1. 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 iyun 2019-cu il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 6, maddə 1014)
+2. 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 mart 2022-ci il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 211)
+3. 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 7 iyun 2024-cü il, № 119, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 652)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 iyun 2019-cu il tarixli 722 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsinə “Fondu” sözündən sonra “bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş Qaydaya uyğun olaraq yaşayış sahələrinin satmaq öhdəliyi ilə kirayəyə verilməsi üzrə vətəndaşlara göstərilən xidmətlərin “ASAN xidmət” mərkəzləri vasitəsilə həyata keçirilməsini təşkil etsin və” sözləri əlavə edilmişdir.
@@ -116,9 +118,25 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”na yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
 [^5]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 3.3.4-cü yarımbəndindən “(kirayə müqaviləsi bağlanan gündən 3 ildən tez olmayaraq)” sözləri çıxarılmışdır.
 [^6]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 3.4-cü bəndinə “etməsi,” sözündən sonra “kirayəçinin maliyyə öhdəliklərinin restrukturizasiyası,” sözləri əlavə edilmişdir.
-[^7]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 6.3-cü bəndi yeni redaksiyada verilmişdir.
+[^7]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.2-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5.2. Müraciətlər növbəlilik əsasında qeydiyyata alınır və baxılır. Müraciət edən şəxsə qeydiyyat nömrəsi elektron sistem vasitəsilə verilir. Müraciət edən şəxs öz müraciətində Fondun elektron sistemdə yerləşdirərək satmaq öhdəliyi ilə kirayəyə verdiyi yaşayış sahələrindən birinin ünvanını qeyd etməlidir.
+    6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.2-ci bəndin dördüncü cümləsi çıxarılmışdır.
+[^8]: 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.4-cü bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5.4. Fond razılıq barədə qərarını elektron sistemdə yerləşdirdiyi gündən 10 iş günü müddətində kirayə müqaviləsinin rəsmiləşdirilməsi həyata keçirilir.
+[^9]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.5-ci bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5.5. Kirayə müqaviləsi imzalandıqdan sonra 3 iş günü müddətində kirayəçi, bu Qaydanın 3.2.6-cı yarımbəndinə əsasən, aylıq ödənişin ən azı 12 mislini qabaqcadan Fondun hesabına ödəməlidir. Kirayə müqaviləsi kirayəçinin müvafiq ödənişi Fondun hesabına ödədiyi tarixdən qüvvəyə minir.
+[^10]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.6-cı bəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5.6. Müraciət edən şəxs bu Qaydanın 5.4-cü bəndində nəzərdə tutulmuş müddətə riayət etmədikdə, kirayə müqaviləsinin bağlanmasından elektron sistem vasitəsilə avtomatik şəkildə imtina edilir, müraciət edən şəxs bu Qaydanın 5.5-ci bəndində müəyyən olunan tələbə əməl etmədikdə isə kirayə müqaviləsi hüquqi qüvvəyə malik olmur və Fond müqavilədən imtina edir.
+    6 iyun 2024-cü il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.6-cı bənddə “müddətə” sözü “müddətlərə” sözü ilə əvəz edilmişdir.
+[^11]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.7-ci bəndində “5.5-ci bəndində” sözləri “5.2-ci və 5.5-ci bəndlərində” sözləri ilə əvəz edilmişdir.
+    6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 5.7-ci bəndə “5.2-ci” sözlərindən sonra “, 5.4-cü” sözləri əlavə edilmişdir.
+[^12]: 4 mart 2022-ci il tarixli 1623 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 6.3-cü bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     6.3. Fonda ödənilmiş aylıq ödənişlər Fondun gəliri hesab olunur və geri qaytarılmır.
-[^8]: 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 9.3-cü bəndin birinci abzasında “verir” sözü “verilməsi ilə bağlı tədbirlərə başlayır” sözləri ilə əvəz edilmişdir.
-[^9]: 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 9.5-ci bəndə “verilməsi” sözündən sonra “ilə bağlı tədbirlərə başlanılması” sözləri əlavə edilmişdir.
-[^10]: 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”na yeni məzmunda 9.6-cı bənd əlavə edilmişdir.
+[^13]: 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 9.3-cü bəndin birinci abzasında “verir” sözü “verilməsi ilə bağlı tədbirlərə başlayır” sözləri ilə əvəz edilmişdir.
+[^14]: 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”nın 9.5-ci bəndə “verilməsi” sözündən sonra “ilə bağlı tədbirlərə başlanılması” sözləri əlavə edilmişdir.
+[^15]: 6 iyun 2024-cü il tarixli 86 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası İpoteka və Kredit Zəmanət Fondunun yaşayış sahələrini satmaq öhdəliyi ilə kirayəyə verməsi Qaydası”na yeni məzmunda 9.6-cı bənd əlavə edilmişdir.
