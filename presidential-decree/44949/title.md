@@ -6,7 +6,7 @@ Hərbi-həkim ekspertizası və tibbi şəhadətləndirilmə ilə bağlı toplan
 2.1. altsistemin formalaşdırılmasını 2021-ci il yanvarın 1-dək təmin etsin;
 2.2. tabeliyində hərbi-həkim komissiyaları və həkim-uçuş komissiyaları olan dövlət orqanlarının altsistemə çıxışını təmin etsin;
 2.3. altsistemə daxil ediləcək məlumatların, o cümlədən dövlət sirrinin və qanunla qorunan digər məlumatların mühafizəsinin təmin olunması üçün tədbirlər görsün.
-3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi altsistemin Elektron Hökumət İnformasiya Sisteminə inteqrasiyasını təmin etsin.
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi altsistemin Elektron Hökumət İnformasiya Sisteminə inteqrasiyasını təmin etsin.[^1]
 4. Tabeliyində hərbi-həkim komissiyaları və həkim-uçuş komissiyaları olan dövlət orqanları:
 4.1. altsistem formalaşdırıldıqdan sonra altı ay müddətində hərbi-həkim ekspertizası və tibbi şəhadətləndirilmə ilə bağlı rəsmiləşdirilmiş bütün sənədlərdəki məlumatların xəstəliklərin beynəlxalq təsnifatına uyğun şəkildə altsistemə daxil olunmasını təmin edib, Azərbaycan Respublikasının Prezidentinə məlumat versinlər;
 4.2. hərbi-həkim ekspertizası və tibbi şəhadətləndirilmə ilə bağlı sənədlərin rəsmiləşdirildiyi gün həmin sənədlərdəki məlumatların xəstəliklərin beynəlxalq təsnifatına uyğun şəkildə altsistemə daxil olunmasını təmin etsinlər.
@@ -19,3 +19,8 @@ Hərbi-həkim ekspertizası və tibbi şəhadətləndirilmə ilə bağlı toplan
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 24 aprel 2020-ci il
 №1000
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

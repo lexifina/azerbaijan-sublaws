@@ -129,7 +129,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 5.0.8. MEİS-in dayanıqlı və fasiləsiz fəaliyyətini təmin etmək;
 5.0.9. MEİS-in komponentlərinin və proqram təminatının təyinatı üzrə istismarını, texniki xidmətini, təmirini və yenilənməsini təmin etmək, təkmilləşdirilməsi ilə bağlı profilaktik işlər aparmaq;
 5.0.10. MEİS-dən istifadə ilə bağlı maarifləndirmə və məlumatlandırma işləri aparmaq;
-5.0.11. MEİS-in təşkili və fəaliyyəti ilə bağlı Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi (bundan sonra – əlaqələndirici qurum) tərəfindən qiymətləndirmələrin aparılmasına zəruri şərait yaratmaq;
+5.0.11. MEİS-in təşkili və fəaliyyəti ilə bağlı Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – əlaqələndirici qurum) tərəfindən qiymətləndirmələrin aparılmasına zəruri şərait yaratmaq;[^22]
 5.0.12. MEİS-in formalaşdırılması, aparılması, inteqrasiyası və ya arxivləşdirilməsi ilə bağlı rəsmi sənədləri və texniki məlumatları əlaqələndirici quruma təqdim etmək;
 5.0.13. MEİS-də yaradılan elektron imkanlar vasitəsilə, istifadəçilərin tələbi əsasında onlar barədə məlumatlarda aparılan düzəlişləri təsdiq və ya rədd etmək;
 5.0.14. əlaqələndirici qurumun əsaslandırılmış tələbinə uyğun MEİS-in fəaliyyətini təşkil etmək, onda dəyişiklik etmək və təkmilləşdirmələr aparmaq;
@@ -178,7 +178,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 1.5. Bu əsasnamədə istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
 1.5.1. operator – MEİS-in sahibi, yəni portalın yaradılmasını, idarə olunmasını və inkişafını təmin edən Nazirlik; MEİS-in və portalın üzərində sahiblik və istifadə hüququnu həyata keçirən, normativ hüquqi aktlarla müəyyənləşdirilmiş qaydada onların aparılmasını təmin edən Nazirlik;
 1.5.2. istifadəçi – normativ hüquqi aktlarla müəyyənləşdirilmiş qaydada MEİS-dən və portaldan informasiya əldəetmə və ya informasiyadan istifadə hüququ verilmiş dövlət və yerli özünüidarəetmə orqanları, hüquqi və ya fiziki şəxslər;
-1.5.3. əlaqələndirici qurum – Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi;
+1.5.3. əlaqələndirici qurum – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi; [^23]
 1.5.4. istifadəçinin elektron kabineti – müvafiq sahədə məlumatların əldə edilməsini, operator və digər dövlət qurumları ilə qarşılıqlı əlaqəni təmin edən xüsusi fərdi elektron səhifə.
 1.6. İştirakçılar özlərinin informasiya ehtiyatlarındakı məlumatlardan, həmçinin fərdi məlumatlardan elektron xidmətlər göstərilməsi zamanı qanunla müəyyənləşdirilmiş qaydada istifadəni təmin etməlidirlər.
 1.7. Portalda toplanmış fərdi məlumatların işlənilmə məqsədi Nazirliyin fəaliyyət istiqamətləri üzrə düzgün qərarların qəbul edilməsinə, vətəndaşların müraciətlərinin düzgün cavablandırılmasına və onların məlumatlandırılmasına xidmət edir.
@@ -273,6 +273,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 12. 18 iyul 2023-cü il tarixli 2225 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 950)
 13. 13 dekabr 2023-cü il tarixli 2378 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 dekabr 2023-cü il, “Xalq” qəzeti, 14 dekabr 2023-cü il, № 273, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1639)
 14. 19 aprel 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2024-cü il, “Xalq” qəzeti, 20 aprel 2024-cü il, № 79)
+15. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyul 2024-cü il, № 120)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 aprel 2020-ci il tarixli 1000 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 2.1.5-1-ci, 2.3.5-1-ci yarımbəndlər və 2.7-ci bənd əlavə edilmişdir.
@@ -304,3 +305,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^19]: 18 may 2021-ci il tarixli 1338 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin yeni məzmunda 4.1.14-1-ci yarımbənd əlavə edilmişdir.
 [^20]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4-cü hissəsinə yeni məzmunda 4.1.16-1-ci yarımbənd əlavə edilmişdir.
 [^21]: 18 iyul 2023-cü il tarixli 2225 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 4.1.16-2-ci yarımbənd əlavə edilmişdir.
+[^22]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 5.0.11-ci yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^23]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin “e-sosial” internet portalı haqqında Əsasnamə”nin 1.5.3-cü yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

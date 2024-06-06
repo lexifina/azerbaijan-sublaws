@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Əmək, məşğulluq, sosial müdafiə və sosial təminat sahələrində elektron xidmətlərin tətbiqinin genişləndirilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasında modern və çevik idarəetmənin təmin edilməsi, dövlət orqanlarının fəaliyyətində şəffaflığın artırılması və korrupsiyaya şərait yaradan halların aradan qaldırılması məqsədi ilə əhaliyə göstərilən xidmətlərin elektron qaydada həyata keçirilməsi istiqamətində əhəmiyyətli işlər görülmüşdür.
@@ -13,7 +14,7 @@ Göstərilən sahələrdə idarəetmə sisteminin təkmilləşdirilməsini, habe
 2.4.2. Portal haqqında əsasnamənin layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.4.3. pensiya təyinatının avtomatlaşdırılmasına, bu sahədə xidmətlərin elektron qaydada göstərilməsinə və vətəndaşların sosial sığorta stajının müəyyən edilməsinə dair qanunvericiliyin təkmilləşdirilməsi ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.5. bu Fərmandan irəli gələn digər tədbirləri görsün.
-3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi Portalın və bu Fərmanın 2.2-ci bəndində nəzərdə tutulan altsistemin fəaliyyətini təmin etmək məqsədilə onlarla digər dövlət orqanlarının informasiya sistemləri və ehtiyatları arasında informasiya mübadiləsinin və elektron xidmətlərin göstərilməsinin “elektron hökumət” portalı vasitəsilə təşkili üçün tədbirlər görsün.
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi Portalın və bu Fərmanın 2.2-ci bəndində nəzərdə tutulan altsistemin fəaliyyətini təmin etmək məqsədilə onlarla digər dövlət orqanlarının informasiya sistemləri və ehtiyatları arasında informasiya mübadiləsinin və elektron xidmətlərin göstərilməsinin Elektron Hökumət İnformasiya Sistemi vasitəsilə təşkili üçün tədbirlər görsün. [^2]
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. əmək, məşğulluq, sosial müdafiə və sosial təminat sahələrində xidmətlərin elektron qaydada həyata keçirilməsi və pensiya təyinatının tam elektronlaşdırılmasına keçidlə əlaqədar Azərbaycan Respublikası qanunlarının təkmilləşdirilməsi ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.2. Portalın və bu Fərmanın 2.2-ci bəndində nəzərdə tutulan altsistemin yaradılması və saxlanması ilə bağlı xərclərin maliyyələşdirilməsini iki ay müddətində təmin etsin;
@@ -28,6 +29,8 @@ Bakı şəhəri, 5 sentyabr 2018-ci il
 № 258
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
+6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
+[^2]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə, “elektron hökumət” portalı” sözləri “Elektron Hökumət İnformasiya Sistemi” sözləri ilə əvəz edilmişdir.

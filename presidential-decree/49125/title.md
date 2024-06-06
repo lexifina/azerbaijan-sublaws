@@ -26,7 +26,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.9. həmin Qanunun 35.1-ci və 35.2-ci maddələrinin birinci cümlələrində, 47.1.8-ci maddəsində, 54.6-cı maddəsinin birinci və ikinci cümlələrində, 57.7-ci və 58.6-cı maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Dövlət Radiotezliklər İdarəsi qismində Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi nəzərdə tutulur;
 2.10. həmin Qanunun 62.4-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dini Qurumlarla İş üzrə Dövlət Komitəsi nəzərdə tutulur.
 3. Azərbaycan Respublikasının Medianın İnkişafı Agentliyi:
-3.1. “Media haqqında” Azərbaycan Respublikası Qanununun 73.1-ci maddəsinə uyğun olaraq, Media Reyestrinin yaradılmasını Azərbaycan Respublikasının 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” nəzərə alınmaqla altı ay müddətində təmin etsin və həmin bazanın Elektron Hökumət İnformasiya Sisteminə inteqrasiyası üçün Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə birlikdə zəruri tədbirlər görsün;
+3.1. “Media haqqında” Azərbaycan Respublikası Qanununun 73.1-ci maddəsinə uyğun olaraq, Media Reyestrinin yaradılmasını Azərbaycan Respublikasının 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” nəzərə alınmaqla altı ay müddətində təmin etsin və həmin bazanın Elektron Hökumət İnformasiya Sisteminə inteqrasiyası üçün Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə zəruri tədbirlər görsün; [^4]
 3.2. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 4. Müəyyən edilsin ki:
 4.1. Şura Milli Televiziya və Radio Şurasının hüquqi varisidir, onun öhdəlikləri və əmlakı Şuraya keçir;
@@ -41,8 +41,10 @@ Bakı şəhəri, 8 fevral 2022-ci il
 № 1589
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 sentyabr 2023-cü il, “Xalq” qəzeti, 3 sentyabr 2023-cü il, № 189, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1285)
+2. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.2.3-cü yarımbənd ləğv edilmişdir.
 [^2]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddən “29.4-cü, 33.5-ci maddələrində,” sözləri çıxarılmışdır.
 [^3]: 2 sentyabr 2023-cü il tarixli 2315 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 2.5-1-ci bənd əlavə edilmişdir.
+[^4]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

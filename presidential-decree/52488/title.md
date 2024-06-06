@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Media haqqında” Azərbaycan Respublikasının 2021-ci il 30 dekabr tarixli 471-VIQ nömrəli Qanununun tətbiqi və bundan irəli gələn bir sıra məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 8 fevral tarixli 1589 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
 1. “Media Reyestrinin aparılması Qaydaları” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
-3. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq, Media Reyestrinin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin.
+3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq, Media Reyestrinin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin.[^1]
 4. Azərbaycan Respublikasının Medianın İnkişafı Agentliyi:
 4.1. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti ilə birgə Media Reyestrinin təhlükəsizliyinin təmin edilməsi üçün zəruri tədbirlər görsünlər;
 4.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
@@ -189,7 +189,7 @@ QAYDALARI
 5. məlumatların mühafizə səviyyəsini müəyyən etmək;
 6. məlumatlara giriş hüquqlarını müəyyən etmək;
 7. sistem proqramlarının, tətbiqi proqramların və informasiya ehtiyatlarının mütəmadi yenilənən ehtiyatının saxlanılmasını təmin etmək;
-10.1.4. Reyestrdə aparılan təmir və yenilənmə işləri haqqında istifadəçiləri və əlaqələndirici qurum olan Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyini əvvəlcədən məlumatlandırmaq;
+10.1.4. Reyestrdə aparılan təmir və yenilənmə işləri haqqında istifadəçiləri və əlaqələndirici qurum olan Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyini əvvəlcədən məlumatlandırmaq; [^2]
 10.1.5. Reyestrdə baş verən dayanmaları qısa vaxtda aradan qaldırmaq;
 10.1.6. Reyestrin dövri olaraq tam monitorinqini həyata keçirmək;
 10.1.7. Reyestrin əlçatanlığını və mobil cihazlara uyğunluğunu təmin etmək;
@@ -218,3 +218,6 @@ QAYDALARI
 12.8. Operator istifadəçinin Reyestr məlumatlarına giriş hüquqlarını aşağıdakı hallarda məhdudlaşdırır:
 12.8.1. Reyestrə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 12.8.2. bu Qaydalarla və Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” ilə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
+
+[^1]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir
+[^2]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Media Reyestrinin aparılması Qaydaları”nın 10.1.4-cü yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyini” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyini” sözləri ilə əvəz edilmişdir

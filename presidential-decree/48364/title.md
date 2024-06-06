@@ -24,7 +24,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5.6. dövlət qeydiyyatına alındığı gündən bir ay müddətində Agentliyin maddi-texniki təminat məsələlərini həll etsin;
 5.7. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 6. Nazirlik:
-6.1. Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na uyğun olaraq “AYNA” informasiya sisteminin yaradılmasını təmin etsin və həmin informasiya sisteminin Elektron Hökumət İnformasiya Sisteminə inteqrasiyası üçün Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə birlikdə zəruri tədbirlər görsün;
+6.1. Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na uyğun olaraq “AYNA” informasiya sisteminin yaradılmasını təmin etsin və həmin informasiya sisteminin Elektron Hökumət İnformasiya Sisteminə inteqrasiyası üçün Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə birlikdə zəruri tədbirlər görsün; [^1]
 6.2. Agentliyin dövlət qeydiyyatına alınması üçün onun nizamnaməsi təsdiq edildikdən sonra 3 (üç) gün müddətində “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada tədbirlər görsün;
 6.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 7. Sumqayıt Şəhər İcra Hakimiyyəti və Gəncə Şəhər İcra Hakimiyyəti bu Fərmandan irəli gələn zəruri tədbirlərin görülməsini təmin etsinlər.
@@ -33,3 +33,5 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 oktyabr 2021-ci il
 №1463
+
+[^1]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6.1-ci bəndindən “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə birlikdə” sözləri çıxarılmışdır.

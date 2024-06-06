@@ -27,7 +27,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 6.5. Fond vasitəsilə həyata keçirilən tədbirlərə könüllüləri cəlb etsin;
 6.6. Fondun vəsaitindən istifadəyə dair Himayəçilik Şurasına təkliflər versin;
 6.7. Fondun vəsaitinin idarə edilməsinə dair yarımillik və illik hesabatları, habelə digər zəruri məlumatları Himayəçilik Şurasına təqdim etsin.
-7. Dövlət Agentliyi və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi bu Fərmanın 3.1-ci bəndində nəzərdə tutulmuş şəxslərə Fond vasitəsilə göstərilən dəstək tədbirlərinin həmin şəxslərin sosial müdafiəsi sahəsində dövlət tərəfindən həyata keçirilən tədbirlərlə uzlaşdırılmasını, habelə bu sahədə informasiya mübadiləsini təmin etmək üçün müvafiq informasiya sistemlərinin inteqrasiyasını təşkil etsinlər.
+7. Dövlət Agentliyi və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi bu Fərmanın 3.1-ci bəndində nəzərdə tutulmuş şəxslərə Fond vasitəsilə göstərilən dəstək tədbirlərinin həmin şəxslərin sosial müdafiəsi sahəsində dövlət tərəfindən həyata keçirilən tədbirlərlə uzlaşdırılmasını, habelə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə bu sahədə informasiya mübadiləsini təmin etmək üçün müvafiq informasiya sistemlərinin inteqrasiyasını təşkil etsinlər.[^1]
 8. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn digər məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -80,3 +80,8 @@ QAYDASI
 5.2.1. Fonda daxil olan vəsaitin xərclənməsi istiqamətlərinə dair təkliflərini Himayəçilik Şurasına təqdim edir.
 5.2.2. Himayəçilik Şurasının qərarına əsasən Fondun vəsaitinin idarə edilməsi ilə bağlı cəlb edilmiş kənar auditor yoxlamalarının keçirilməsinə lazımi şərait yaradır;
 5.2.3. Fondun vəsaitinin idarə edilməsinə dair yarımillik və illik hesabatları, eləcə də digər zəruri məlumatları Himayəçilik Şurasına təqdim edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci hissəsinə “habelə” sözündən sonra “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə” sözləri əlavə edilmişdir.
