@@ -15,7 +15,7 @@ icra edən, sədrin birinci müavini | Vahab Məmmədov
 / əlavə 1 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2023-cü il 11 yanvar tarixli 2/09 №-li qərarı ilə təsdiq edilmişdir. 2-a №-li forma Yarımillik, illik R Ə S M İ S T A T İ S T İ K A H E S A B A T I Birinci instansiya məhkəmələrində kommersiya mübahisələrinə baxılması haqqında / / Hesabat formasının kodu Statistik vahidin identifikasiya (statistik) kodu VÖEN / 03114328 Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən Azərbaycan Respublikasının Dövlət Statistika Komitəsinə mart və sentyabr aylarının 5-dək yarımillik və illik dövrilikdə təqdim edilir. / / Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə bilərsiniz. Elektron poçt ünvanı: hesabat@stat.gov.az 20__ il üçün
 Sətrin nömrəsi | İşin növləri | Maddənin nömrəsi | Cəmi | Hesabat dövründə qurtaran işlər | Cəmi qurtaran işlər | o cümlədən, Azərbaycan Respublikası MPM-nin (172, 280, 337.1 və müddətlərlə bağlı sair maddələr üzrə) tələbləri pozulmaqla baxılmış işlər | Hesabat dövrünün sonuna qurtarmayan işlərin qalığı | onlardan: 4 aydan yuxarı icraatda olanlar | onlardan: icraatı dayandırılmış işlər | o cümlədən, Mediasiyaya yönəldilmə səbəbindən icraatı dayandırılmış işlər | Qalıq işlər üzrə icraatda olan işlərin müddəti (məhkəməyə daxil olduğu gündən | Müvəqqəti təminat tədbirləri tətbiq edilməsi barədə ərizə daxil olmuşdur | MPM-nin 364-cü maddəsinin tələbləri pozulmaqla Apellyasiya məhkəməsinə göndərilmiş işlərin sayı | Hesabat dövründə baxılmış işlər üzrə | Dövlət rüsumunun məbləği
 Hesabat dövrünün əvvəlinə qurtarmayan işlərin qalığı | Hesabat dövründə daxil olan işlər | Qətnamə çıxarılmaqla həll edilmiş işlərin yekunu | İddia təmin edilmişdir | İddia ərizəsinin qəbul edilməsindən imtina olunmuşdur | Xitam edilmiş işlər | onlardan: mediasiya prosesi nəticəsində barışıq sazişinin bağlanılması ilə əlaqədar | Baxılmamış qalan iddialar | Aidiyyəti üzrə başqa məhkəmələrə göndərilmişdir | Geri qaytarılmışdır | onlardan: ilkin mediasiyaya yönəldilməsi ilə əlaqədar | 1-2 il | 2-3 il | 3-5 il | 5 ildən artıq | Xüsusi qərar çıxarılmışdır | Xüsusi qərarın yerinə yetirilməsi barədə məlumat daxil olmuşdur
-A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26
+A | B | C | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11[^1] | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26
 1 | Mülkiyyət hüququ ilə əlaqədar mübahisələr
 2 | daşınmaz əmlak üzrə
 3 | daşınar əmlak üzrə
@@ -92,7 +92,7 @@ Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2023-cü il 11 yanvar
 “Birinci instansiya məhkəmələrində kommersiya mübahisələrinə baxılması haqqında” 2-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair
 GÖSTƏRİŞ
 1. “Birinci instansiya məhkəmələrində kommersiya mübahisələrinə baxılması haqqında” 2-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasında Azərbaycan Respublikasının birinci instansiya məhkəmələrində kommersiya mübahisələrinə baxılmasına dair fəaliyyətini səciyyələndirən məlumatlar qeyd edilir.
-2. Hesabat forması sətirlər üzrə doldurularkən aşağıdakılara əməl edilməlidir:
+2. Hesabat formasına dair məlumatlarforması sətirlər üzrə doldurularkən aşağıdakılara əməl edilməlidir:[^2]
 · 1-ci sətir 2-ci və 3-cü sətirlərin cəminə bərabər və ya çox ola bilər;
 · 4-cü sətir 5-ci və 6-cı sətirlərin cəminə bərabər və ya çox ola bilər;
 · 11-ci sətir 12-ci, 13-cü, 18-20-ci, 26-30-cu, 32-36-cı, 38-ci, 39-cu və 43-47-ci sətirlərin cəminə bərabər olmalıdır;
@@ -103,6 +103,13 @@ GÖSTƏRİŞ
 · 53-cü sətir 54-57-ci sətirlərin cəminə bərabər olmalıdır;
 · 63-cü sətir 64-67-ci sətirlərin cəminə bərabər və ya çox ola bilər;
 · 68-ci sətir 1-ci, 4-cü, 7-ci, 9-11-ci, 48-ci, 53-cü, 58-ci, 60-cı, 62 və 63-cü sətirlərin cəminə bərabər olmalıdır.
-3. Hesabat formasının sütunlar üzrə doldurularkən aşağıdakılara əməl edilməlidir:
+3. Hesabat formasına dair məlumatlarformasının sütunlar üzrə doldurularkən aşağıdakılara əməl edilməlidir:[^3]
 · 1-ci və 2-ci sütunların cəmi 12-ci və 14-cü sütunların cəminə bərabər olmalıdır;
 · 12-ci sütun 3-cü, 5-ci, 6-cı, 8-10-cu sütunların cəminə bərabər olmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 may 2024-cü il tarixli 18/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311809, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 may 2024-cü il tarixli 18/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311809, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2024-cü il) ilə “Birinci instansiya məhkəmələrində kommersiya mübahisələrinə baxılması haqqında” 2-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 11-ci sütunu ləğv edilmişdir.
+[^2]: 31 may 2024-cü il tarixli 18/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311809, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2024-cü il) ilə “Birinci instansiya məhkəmələrində kommersiya mübahisələrinə baxılması haqqında” 2-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin birinci abzasında “forması” sözü “formasına dair məlumatlar” sözləri ilə əvəz edilmişdir.
+[^3]: 31 may 2024-cü il tarixli 18/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311809, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 iyun 2024-cü il) ilə “Birinci instansiya məhkəmələrində kommersiya mübahisələrinə baxılması haqqında” 2-a №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 3-cü hissəsinin birinci abzasında “formasının” sözü “formasına dair məlumatlar” sözləri ilə əvəz edilmişdir.
