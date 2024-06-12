@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Şərur Sənaye Məhəlləsinin yaradılması və “Sənaye məhəllələrinin yaradılması və fəaliyyətinin təşkili haqqında” Azərbaycan Respublikası Prezidentinin 2014-cü il 8 oktyabr tarixli 288 nömrəli Fərmanında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Naxçıvan Muxtar Respublikasında sənaye sahəsində fəaliyyət göstərən mikro, kiçik və orta sahibkarların fəaliyyətinin dəstəklənməsi, qeyri-neft sektorunun davamlı inkişafının təmin edilməsi və əhalinin istehsal sahəsində məşğulluğunun artırılması məqsədi ilə qərara alıram:
@@ -10,7 +11,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 3.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 4. Naxçıvan Muxtar Respublikasının Nazirlər Kabineti:
-4.1. Şərur Sənaye Məhəlləsinin fəaliyyəti ilə bağlı müvafiq torpaq sahəsinin istifadəyə yararlı vəziyyətə gətirilməsini, xarici və daxili infrastrukturun (elektrik və istilik enerjisi, qaz, su, kanalizasiya, rabitə, nəqliyyat, yanğından mühafizə, istehsal təyinatlı, inzibati, sosial və digər infrastruktur obyektləri) qurulması, eləcə də iştirakçıların fəaliyyətinin dəstəklənməsi və sahibkarlıq fəaliyyətinin səmərəli həyata keçirilməsi üçün digər xidmətlərin göstərilməsini təmin etmək məqsədi ilə zəruri tədbirlər görsün;
+4.1. Şərur Sənaye Məhəlləsinin fəaliyyəti ilə bağlı müvafiq torpaq sahəsinin istifadəyə yararlı vəziyyətə gətirilməsini, xarici və daxili infrastrukturun (elektrik və istilik enerjisi, qaz, su, kanalizasiya, rabitə, nəqliyyat, yanğından mühafizə, istehsal təyinatlı, inzibati, sosial və digər infrastruktur obyektləri) qurulması, eləcə də rezidentləriniştirakçıların fəaliyyətinin dəstəklənməsi və sahibkarlıq fəaliyyətinin səmərəli həyata keçirilməsi üçün digər xidmətlərin göstərilməsini təmin etmək məqsədi ilə zəruri tədbirlər görsün;[^1]
 4.2. Şərur Sənaye Məhəlləsində istehsal olunan sənaye məhsulları üzrə prioritet istiqamətlərin müəyyənləşdirilməsi ilə bağlı tədbirlərin həyata keçirilməsini təmin etsin;
 4.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 5. Şərur Sənaye Məhəlləsinin fəaliyyətinin təşkilini, həmin ərazinin istifadəyə yararlı vəziyyətə gətirilməsini, xarici və daxili infrastrukturun (elektrik və istilik enerjisi, qaz, su, kanalizasiya, rabitə, nəqliyyat, yanğından mühafizə, istehsal təyinatlı, inzibati, sosial və digər infrastruktur obyektləri) qurulmasını təmin etmək məqsədi ilə ilkin olaraq Azərbaycan Respublikası Prezidentinin 2019-cu il 15 yanvar tarixli 890 nömrəli Sərəncamı ilə təsdiq edilmiş “Azərbaycan Respublikasının 2019-cu il dövlət büdcəsində digər layihələr üzrə dövlət əsaslı vəsait qoyuluşu (investisiya xərcləri) üçün nəzərdə tutulan vəsaitin bölgüsü”nün 1.47.2-ci yarımbəndində göstərilmiş məbləğin 5,0 (beş) milyon manatı Naxçıvan Muxtar Respublikasının Nazirlər Kabinetinə ayrılsın.
@@ -24,3 +25,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 sentyabr 2019-cu il
 № 831
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+12 iyun 2024-cü il tarixli 98 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 iyun 2024-cü il, “Xalq” qəzeti, 13 iyun 2024-cü il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 664)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 iyun 2024-cü il tarixli 98 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.1-ci bənddə “iştirakçıların” sözü “rezidentlərin” sözü ilə əvəz edilmişdir.
