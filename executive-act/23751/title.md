@@ -94,7 +94,7 @@ AS-332 L1 | 16
 Digər | 17
 CƏMİ | 18
 II bölmə. Hava gəmilərinin təqvim müddətinə görə uçuş saatları
-Təyyarə- lərin, vertolyot- ların (TV) tipi (modeli) | Sətrin kodu | TV-nin təqvim müddəti (vaxtı) cəmi, təyyarə (vertol- yot)-saat | o cümlədən:
+Hava gəmilərinin tipi (modeli)[^2] | Sətrin kodu | Hava gəmilərinin uçuş vaxtı – cəmi, saatla | o cümlədən:
 uçuşa yararlı | uçuşa yararsız
 cəmi | onlardan | texniki xid- mətdə olanlar | təmir- də olan- lar | ehtiyat his- sələrinin və aviasiya mü- hərriklərinin olmaması | İstis-mardan çıxarılmaqda olanlar
 reysdə olan- lar | əsas hava limanında uçuşun təmin olun- ması | ehti- yatda olan- lar | uçuşları başa çatdır- mamışlar
@@ -133,7 +133,7 @@ o cümlədən:
 IV bölmə. Aviasiya hadisələri
 Göstəricilərin adı | Sətrin kodu | Sayı
 A | B | 1
-Təyyarə və vertolyotlarla baş vermiş qəzaların sayı | 46
+Hava gəmiləri ilə baş vermiş qəzaların sayı[^3] | 46
 o cümlədən:
 həlak olanlar, nəfər | 47
 yaralananlar, nəfər | 48
@@ -141,7 +141,7 @@ Hesabatın tərtib olunmasına sərf edilən vaxt* (49)_________________ (adam-s
 *Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatlarla müəyyənləşdirilir və dövr ərzində hər hansı hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayını onların həmin hesabatın tərtib olunmasına sərf etdikləri vaxta vurmaqla tapılır.
 _______________________________________ ___________________________ İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı
 “ ___” ____________ 201 il
- | Əlavə 1 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 13 yanvar tarixli 3/18 nömrəli qərarı ilə təsdiq edilmişdir. 4-aviasiya №-li forma rüblük[^2]
+ | Əlavə 1 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 13 yanvar tarixli 3/18 nömrəli qərarı ilə təsdiq edilmişdir. 4-aviasiya №-li forma rüblük[^4]
 R Ə S M İ S T A T İ S T İ K A H E S A B A T I
 Aviasiya nəqliyyatının işi haqqında
 / “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir / Hesabat təqdim edən statistik vahidin: adı __________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı ____________ _____________________________________ _____________________________________ / Hesabat formasının kodu Statistik vahidin identifikasiya (statistik) kodu VÖEN / 03109079 Hesabat hava daşımaları ilə məşğul olan müəssisələr tərəfindən hesabat rübündən sonrakı ayın 30-dək (IV rüb üzrə martın 30-dək) elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir. Hesabat formasına və onun doldurulmasına dair rəy və təkliflərinizi Azərbaycan Respublikasının Dövlət Statistika Komitəsinə göndərə bilərsiniz. Elektron poçt ünvanı: hesabat@stat.gov.az 20___ilin________rübündə
@@ -253,7 +253,7 @@ VII bölmə. Növlər üzrə yük daşınması ildə bir dəfə, ilin yekunu üz
  | Duz | 03.4 | 27.4
  | Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 27.5
  | Uran və torium filizləri | 03.6 | 27.6
- | Qida məhsulları və tütün məmulatları[^3] | 04 | 28
+ | Qida məhsulları və tütün məmulatları[^5] | 04 | 28
  | Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 28.1
  | Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 28.2
  | Emal edilmiş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 28.3
@@ -331,21 +331,23 @@ VII bölmə. Növlər üzrə yük daşınması ildə bir dəfə, ilin yekunu üz
  | Təsnifləşdirilməyən sair yüklər | 20 | 44
  | Daşınmış yüklərin həcmi, cəmi | X | 45
 Hesabatın tərtib olunmasına sərf edilən vaxt* ______________ (adam-saat) * Rəsmi statistika hesabatlarının tərtib olunmasına sərf olunan vaxt adam-saatla ölçülür və hesabatın tərtib olunmasında iştirak edən işçilərin (işçinin) sayı onların (onun) həmin hesabatın tərtib olunmasına sərf etdikləri (etdiyi) vaxta vurulmaqla müəyyənləşdirilir. _______________________________________________ __________________________________ İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı “_____” _____________ 20__ il
- | Əlavə 2 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 13 yanvar tarixli 3/18 nömrəli qərarı ilə təsdiq edilmişdir. [^4]
+ | Əlavə 2 Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2022-ci il 13 yanvar tarixli 3/18 nömrəli qərarı ilə təsdiq edilmişdir. [^6]
 Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş
 1. Ümumi müddəalar
 Hava daşımaları ilə məşğul olan müəssisələr tərəfindən “Aviasiya nəqliyyatının işinin əsas göstəriciləri haqqında” 5-aviasiya №-li aylıq rəsmi statistika hesabatı (bundan sonra – 5-aviasiya №-li aylıq rəsmi statistika hesabatı forması) hesabat dövründən sonrakı ayın 4-cü iş gününədək, “Aviasiya nəqliyyatının işi haqqında” 4-aviasiya №-li rüblük rəsmi statistika hesabatı (bundan sonra – 4-aviasiya №-li rüblük rəsmi statistika hesabatı forması) hesabat rübündən sonrakı ayın 30-dək (IV rüb üzrə martın 30-dək), “Hava gəmilərinin parkı və onlardan istifadənin təqvim vaxtı haqqında” 34-aviasiya nömrəli illik rəsmi statistika hesabatı (bundan sonra – 34-aviasiya №-li illik rəsmi statistika hesabatı forması) hesabat dövründən sonrakı ayın 12-dək elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir.
 2. Hesabat formalarında istifadə edilən əsas anlayışlar
 2.0. Bu hesabat formalarının məqsədləri üçün aşağıdakı anlayışlardan istifadə edilir:
-2.0.1. aviasiya - hava məkanından insanın hava gəmisi vasitəsilə istifadə etməsinə və bunun üçün lazımi şəraitin yaradılmasına yönəldilən fəaliyyət və təsisatlar məcmusu;
-2.0.2. aviasiya hadisəsi - uçuş məqsədilə hava gəmisinə bütün şəxslərin mindiyi andan hava gəmisini tərk etdiyi anadək hava gəmisinin zədələnməsi və ya konstruksiyasının dağılması, itməsi və ya tamamilə əlçatmaz yerə düşməsi nəticəsində hər hansı şəxsin ölümü və ya bədən xəsarəti alması ilə bağlı hadisə (həmin nəticələrin təbii səbəblərdən, şəxsin özünün və ya başqa şəxslərin təqsiri üzündən, yaxud sərnişinlərin və ekipaj üzvlərinin daxil ola bildiyi zonalardan kənarda gizlənən biletsiz sərnişinlərlə əlaqədar baş verdiyi hallar istisna olmaqla);
-2.0.3. hava gəmisi - hava ilə qarşılıqlı təsir hesabına atmosferdə qalan (yer və su səthindən əks olunan hava ilə qarşılıqlı təsir istisna olmaqla) hər hansı aparat;
-2.0.4. hava limanı - hava gəmilərinin qəbulu və yola salınması, hava daşımalarına xidmət göstərilməsi üçün nəzərdə tutulan və müvafiq aerodromu, aerovağzalı, digər yerüstü tikililəri, lazımi avadanlığı olan qurğular kompleksi;
-2.0.5. hava nəqliyyatında daşınmış sərnişinlər - tarif tətbiq edilməsindən asılı olmayaraq, daxili və beynəlxalq hava xətləri üzrə bütün uçuş növlərində ölkənin nəqliyyat və sanitariya təyyarələri və vertolyotları vasitəsilə daşınmış bütün sərnişinlər (tranzit sərnişinlər istisna olunmaqla, sifarişli reyslər ilə sərnişin daşınmasını da daxil etməklə);
-2.0.6. hava nəqliyyatı ilə yük daşınması - hava nəqliyyatının təyyarə və vertolyotları ilə daxili və beynəlxalq əlaqə üzrə bütün yüklərin, poçt və ödənişli baqajların daşınması;
+2.0.1. aviasiya – hava gəmiləri vasitəsilə hava məkanından istifadə edilməsinə və ya bu məqsədlə lazımi şəraitin yaradılmasına yönəldilən fəaliyyət;[^7]
+2.0.2. aviasiya hadisəsi – uçuş məqsədilə bütün şəxslərin hava gəmisinə mindiyi andan hava gəmisini tərk etdiyi anadək şəxsin hava gəmisində, hava gəmisinin hər hansı hissəsi və ya ayrılmış hissəsi ilə birbaşa təması və ya reaktiv partlama nəticəsində ölümü və ya ağır yaralanması, həmçinin hava gəmisinin itməsi və ya əlçatmaz yerə düşməsi;[^8]
+2.0.3. hava gəmisi - hava ilə qarşılıqlı təsir hesabına atmosferdə qalan (yer və su səthindən əks olunan hava ilə qarşılıqlı təsir istisna olmaqla) hər hansı aparat; [^9]
+2.0.4. hava limanı (aeroport) - hava gəmilərinin qəbulu və yola salınması, hava daşımalarına xidmət göstərilməsi üçün nəzərdə tutulan və müvafiq aerodromu, aerovağzalı, digər yerüstü tikililəri, lazımi avadanlığı olan qurğular kompleksi; [^10]
+2.0.5. hava nəqliyyatında daşınmış sərnişinlər – sərnişinin hava nəqliyyatı ilə daşınma müqaviləsi və ya sifarişli reyslər və daşınma məqsədilə hava gəmisinin kirayələnməsi (çarteri) müqaviləsi əsasında daşınmış bütün fiziki şəxslər (tranzit sərnişinlər istisna olunmaqla);[^11]
+2.0.6. hava nəqliyyatı ilə yük daşınması – daxili və beynəlxalq hava daşımaları üzrə müəyyən haqq müqabilində hava gəmisi ilə baqaj və yüklərin, habelə poçt göndərişlərinin daşınması;[^12]
 2.0.7. hava nəqliyyatında yük dövriyyəsi - ton-kilometrlə yük daşımalarının həcmini əks etdirən göstəricidir və hər bir reys üzrə daşınmış yükün həcminin (poçt və pulu ödənilən baqaj da daxil edilməklə) daşınma məsafəsinə (uçuş məsafəsinə) vurulması və alınmış hasillərin cəmi kimi hesablanır;
-2.0.8. hava nəqliyyatında sərnişin dövriyyəsi - sərnişin-kilometrlə sərnişin daşımalarının həcmini əks etdirən göstəricidir və hesabat dövründə ölkənin aviasiya nəqliyyatının təyyarə və vertolyotları ilə daşınmış sərnişinlərin sayının sərnişinlərin daşınma məsafəsinə vurulması və hasillərin cəmlənməsi ilə müəyyən edilir;
-2.0.9. uçuş vaxtı - hava gəmisinin uçub-qalxma məqsədilə dartıcı qüvvəsi hesabına hərəkətinin başlandığı andan uçuş başa çatdıqdan sonra dayandığı anadək ümumi vaxt;
+2.0.8. hava nəqliyyatında sərnişin dövriyyəsi - sərnişin-kilometrlə sərnişin daşımalarının həcmini əks etdirən göstəricidir və hesabat dövründə ölkənin aviasiya nəqliyyatının təyyarə və helikopterləri ilə daşınmış sərnişinlərin sayının sərnişinlərin daşınma məsafəsinə vurulması və hasillərin cəmlənməsi ilə müəyyən edilir; [^13]
+2.0.9. uçuş vaxtı:[^14]
+2.0.9.1. təyyarə üçün – hava gəmisinin uçuş məqsədilə hərəkətə başladığı andan uçuşun sonunda dayandığı ana qədər olan ümumi müddət;
+2.0.9.2. helikopter üçün – hava gəmisinin pərlərinin fırlanmağa başladığı andan uçuşun sonunda dayandığı və pərlərinin dayandırıldığı ana qədər olan ümumi müddət;
 2.0.10. 3-cü ölkə yükləri - Azərbaycanda qeydiyyatda olan daşıyıcının iki xarici ölkə arasında (Azərbaycandan tranzit istisna olmaqla) daşıdığı yüklər.
 3. 5-aviasiya №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair izahlar
 3.1. I bölmə. Daşımalar haqqında əsas göstəricilər
@@ -410,10 +412,15 @@ Bu bölmə (25-45-ci sətirlər) daşınmış yüklərin Dövlət Statistika Kom
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il)
 2. 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+3. 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə 1.2-ci bənddə “65-aviasiya nömrəli” sözləri “4-aviasiya №-li” sözləri ilə əvəz edilmişdir.
-[^2]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə “Aviasiya nəqliyyatının işi haqqında” 65-aviasiya nömrəli rüblük rəsmi statistika hesabatı forması yeni redaksiyada verilmişdir.
+[^2]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava gəmilərinin parkı və onlardan istifadənin təqvim vaxtı haqqında” 34-aviasiya nömrəli illik rəsmi statistika hesabatı formasının “II bölmə. Hava gəmilərinin təqvim müddətinə görə uçuş saatları” bölməsi üzrə cədvəlin A sütununun adında “Təyyarələrin, vertolyotların (TV)” sözləri “Hava gəmilərinin” sözləri ilə əvəz edilmişdir, 1-ci sütununun adı “Hava gəmilərinin uçuş vaxtı – cəmi, saatla” redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    TV-nin təqvim müddəti (vaxtı) cəmi, təyyarə (vertolyot)-saat
+[^3]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava gəmilərinin parkı və onlardan istifadənin təqvim vaxtı haqqında” 34-aviasiya nömrəli illik rəsmi statistika hesabatı formasının “IV bölmə. Aviasiya hadisələri” bölməsi üzrə cədvəlin 46-cı sətrində “Təyyarə və vertolyotlarla” sözləri “Hava gəmiləri ilə” sözləri ilə əvəz edilmişdir.
+[^4]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə “Aviasiya nəqliyyatının işi haqqında” 65-aviasiya nömrəli rüblük rəsmi statistika hesabatı forması yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
      | “Təsdiq edilmişdir”
      | Azərbaycan Respublikası
@@ -505,8 +512,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     ______________________________________ _________________________
     İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı
     “ ___” ____________ 201 il
-[^3]: 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Aviasiya nəqliyyatının işi haqqında” 4-aviasiya №-li rüblük rəsmi statistika hesabatı formasının “VII bölmə. Növlər üzrə yük daşınması” cədvəlinin 28-ci sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
-[^4]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
+[^5]: 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Aviasiya nəqliyyatının işi haqqında” 4-aviasiya №-li rüblük rəsmi statistika hesabatı formasının “VII bölmə. Növlər üzrə yük daşınması” cədvəlinin 28-ci sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
+[^6]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
      | “Təsdiq edilmişdir”
      | Azərbaycan Respublikası
@@ -585,3 +592,21 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.4. IV bölmə. Aviasiya hadisələri
     Bu bölmədə A sütununda göstəricilərin adı, B sütununda sətirlərin kodu, 1-ci sütunda isə baş vermiş aviasiya hadisələrinin sayı əks olunur.
     46-cı sətirdə aviasiya hadisələri zamanı baş vermiş qəzaların sayı, o cümlədən həlak olan (sətir 47) və yaralananların sayı (sətir 48) əks olunur.
+[^7]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.1-ci bəndi redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.0.1. aviasiya - hava məkanından insanın hava gəmisi vasitəsilə istifadə etməsinə və bunun üçün lazımi şəraitin yaradılmasına yönəldilən fəaliyyət və təsisatlar məcmusu;
+[^8]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.2-ci bəndi redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.0.2. aviasiya hadisəsi - uçuş məqsədilə hava gəmisinə bütün şəxslərin mindiyi andan hava gəmisini tərk etdiyi anadək hava gəmisinin zədələnməsi və ya konstruksiyasının dağılması, itməsi və ya tamamilə əlçatmaz yerə düşməsi nəticəsində hər hansı şəxsin ölümü və ya bədən xəsarəti alması ilə bağlı hadisə (həmin nəticələrin təbii səbəblərdən, şəxsin özünün və ya başqa şəxslərin təqsiri üzündən, yaxud sərnişinlərin və ekipaj üzvlərinin daxil ola bildiyi zonalardan kənarda gizlənən biletsiz sərnişinlərlə əlaqədar baş verdiyi hallar istisna olmaqla);
+[^9]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.3-cü yarımbəndindən “və su” sözləri çıxarılmışdır.
+[^10]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.4-cü yarımbəndinə “hava limanı” sözlərindən sonra “(aeroport)” sözü əlavə edilmişdir.
+[^11]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.5-ci bəndi redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.0.5. hava nəqliyyatında daşınmış sərnişinlər - tarif tətbiq edilməsindən asılı olmayaraq, daxili və beynəlxalq hava xətləri üzrə bütün uçuş növlərində ölkənin nəqliyyat və sanitariya təyyarələri və vertolyotları vasitəsilə daşınmış bütün sərnişinlər (tranzit sərnişinlər istisna olunmaqla, sifarişli reyslər ilə sərnişin daşınmasını da daxil etməklə);
+[^12]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.6-cı bəndi redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.0.6. hava nəqliyyatı ilə yük daşınması - hava nəqliyyatının təyyarə və vertolyotları ilə daxili və beynəlxalq əlaqə üzrə bütün yüklərin, poçt və ödənişli baqajların daşınması;
+[^13]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.8-ci yarımbəndində “vertolyotları” sözü “helikopterləri” sözü ilə əvəz edilmişdir.
+[^14]: 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş”in “2. Hesabat formalarında istifadə edilən əsas anlayışlar” bölməsinin 2.0.9-cu bəndi redaksiyasında verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.0.9. uçuş vaxtı - hava gəmisinin uçub-qalxma məqsədilə dartıcı qüvvəsi hesabına hərəkətinin başlandığı andan uçuş başa çatdıqdan sonra dayandığı anadək ümumi vaxt;
