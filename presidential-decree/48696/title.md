@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyindəki İqtisadi Zonaların İnkişafı Agentliyinin fəaliyyətinin təmin edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Sənaye parklarının, sənaye məhəllələrinin və aqroparkların idarə edilməsinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 22 yanvar tarixli 1257 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
@@ -39,7 +40,7 @@ NİZAMNAMƏSİ
 3.1.3. dövlət tərəfindən yeni iqtisadi zonaların yaradılması, onların fəaliyyəti üçün nəzərdə tutulan ərazilərin müəyyən edilməsi və torpaq sahələrinin təyinatının dəyişdirilməsi ilə bağlı Nazirliyə təkliflər vermək, digər dövlət orqanları (qurumları) qarşısında məsələ qaldırmaq;
 3.1.4. dövlət tərəfindən yaradılan iqtisadi zonaların ərazisinin genişləndirilməsi, onların fəaliyyətinin təkmilləşdirilməsi və inkişafı, habelə bu sahədə idarəetmənin yaxşılaşdırılması məqsədilə Nazirliyə təkliflər vermək;
 3.1.5. dövlət tərəfindən yaradılan iqtisadi zonaların fəaliyyəti üçün ayrılmış əraziləri istifadəyə yararlı vəziyyətə gətirmək, həmin ərazilərin planlaşdırılmasını müvafiq tikinti ərazisi üçün qüvvədə olan ərazi planlaşdırılması sənədləri əsasında həyata keçirmək, elektrik və istilik enerjisi, qaz, su, kanalizasiya, nəqliyyat, rabitə, logistika, yanğından mühafizə, istehsal təyinatlı, inzibati, sosial və digər infrastruktur obyektlərinə olan ehtiyacını müəyyən etmək və onların dövlət–özəl tərəfdaşlığı əsasında qurulmasını təşviq etmək;
-3.1.6. iqtisadi zonaların və onların rezidentlərinin reyestrini aparmaq, onun müntəzəm yenilənməsini təmin etmək;
+3.1.6. iqtisadi zonaların və onların rezidentlərinin, habelə sənaye parklarının qeyri-rezidentlərinin reyestrini aparmaq, onun müntəzəm yenilənməsini təmin etmək;[^1]
 3.1.7. dövlət tərəfindən yaradılan sənaye parklarının və aqroparkların əsasnaməsini təsdiq etmək, özəl aqroparkın əsasnamə layihəsinə rəy vermək;
 3.1.8. dövlət tərəfindən yaradılan sənaye parklarının rezidenti olmaq istəyən hüquqi və fiziki şəxslərlə niyyət razılaşmaları bağlamaq;
 3.1.9. iqtisadi zonaların rezidenti kimi qeydiyyata alınmaq üçün müraciət edən ərizəçilərin investisiya layihəsini qiymətləndirmək, onları iqtisadi zonaların rezidenti kimi qeydiyyata almaq və ya qeydiyyata alınmasından imtina barədə qərar qəbul etmək, “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq qeydiyyat şəhadətnamələri vermək, yenidən rəsmiləşdirmək, dayandırmaq, bərpa və ləğv etmək;
@@ -198,3 +199,8 @@ NİZAMNAMƏSİ
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 iyun 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 iyun 2024-cü il, “Xalq” qəzeti, 13 iyun 2024-cü il, № 124, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 665)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 iyun 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İqtisadi Zonaların İnkişafı Agentliyinin Nizamnaməsi”nin 3.1.6-cı yarımbəndinə “rezidentlərinin” sözündən sonra “, habelə sənaye parklarının qeyri-rezidentlərinin” sözləri əlavə edilmişdir.
