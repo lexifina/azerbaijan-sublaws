@@ -1,7 +1,8 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 Kənd təsərrüfatında özəl təsərrüfatların formalaşmasına yardım üzrə Dövlət Komissiyasının və Kənd Təsərrüfatında Özəl Bölmənin İnkişafına Yardım Agentliyinin Əsasnamələri haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "Kənd təsərrüfatında özəl təsərrüfatların formalaşmasına yardım üzrə Dövlət Komissiyası haqqında" Azərbaycan Respublikası Prezidentinin 2000-ci il 7 fevral tarixli, 275 nömrəli Fərmanının icrası ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Kənd təsərrüfatında özəl təsərrüfatların formalaşmasına yardım üzrə Dövlət Komissiyasının və Kənd Təsərrüfatında Özəl Bölmənin İnkişafına Yardım Agentliyinin Əsasnamələri" təsdiq edilsin (əlavə olunur.)
+1. "Kənd təsərrüfatında özəl təsərrüfatların formalaşmasına yardım üzrə Dövlət Komissiyasının və Kənd Təsərrüfatında Özəl Bölmənin İnkişafına Yardım Agentliyinin Əsasnamələri" təsdiq edilsin (əlavə olunur.)[^1]
 2. "Kənd təsərrüfatında nümunəvi özəl təsərrüfatların formalaşmasına yardım üzrə Dövlət Komissiyasının Əsasnaməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 8 oktyabr tarixli 138 nömrəli qərarı və Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 2 dekabr tarixli, 168 nömrəli qərarı ilə təsdiq edilmiş "Nümunəvi özəl təsərrüfat müəssisələrinin yaradılması layihəsinin tətbiqi üzrə Mərkəzi işçi orqanı haqqında Əsasnamə" qüvvədən düşmüş hesab edilsin.
 3. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. Rasİzadə
@@ -67,7 +68,7 @@ layihələrin tətbiqi ilə əlaqədar təklif, müraciət və ərizələrə mü
 layihələrin tətbiqinə ona verilən səlahiyyətlər daxilində bağlanmış "Kredit Sazişi"ndən irəli gələn vəzifələri icra edir;
 layihə üzrə həyata keçirilən işlərin monitorinqini təşkil edir;
 tətbiq olunan layihələr çərçivəsində xaricdən cəlb edilmiş kredit vəsaitlərinin istifadəsi üzrə bütün prosedurlar barədə (audit, tender, malların alqı-satqısı, kontraktlar və s.) ödənişlər həyata keçirilməzdən əvvəl xarici dövlət borcunun idarə edilməsini həyata keçirən Azərbaycan Respublikasının Maliyyə Nazirliyinə məlumat verir;
-layihələrin tətbiqi ilə əlaqədar malların tədarükü və xidmətlərin göstərilməsi ilə bağlı keçirilən tenderlərdə Azərbaycan Respublikası maliyyə və İqtisadiyyat və Sənaye nazirliklərinin nümayəndələrinin iştirakını təmin edir.[^1]
+layihələrin tətbiqi ilə əlaqədar malların tədarükü və xidmətlərin göstərilməsi ilə bağlı keçirilən tenderlərdə Azərbaycan Respublikası maliyyə və İqtisadiyyat və Sənaye nazirliklərinin nümayəndələrinin iştirakını təmin edir.[^2]
 2.2. Agentliyin hüquqları:
 layihələrin həyata keçirilməsi ilə əlaqədar Dövlət Komissiyasına təkliflər verilməsi;
 layihələrin yerinə yetirilməsi ilə əlaqədar kənardan ekspert və məsləhətçilərin cəlb edilməsi;
@@ -84,14 +85,16 @@ Agentliyi üçüncü şəxslərlə münasibətlərdə təmsil edir;
 layihələrin tətbiqi ilə əlaqədar nazirlik, komitə, şirkət və digər baş idarə rəhbərlərinə, rayon (şəhər) icra hakimiyyəti orqanlarına müraciət edib onlardan lazımi məlumat və köməklik ala bilər;
 layihələrin ayrı-ayrı tərkib hissələrinin həyata keçirilməsi üçün layihə iştirakçılarının sifarişləri əsasında Dövlət Komissiyası ilə razılaşdırılmaqla xüsusi hesablardan vəsait götürmək səlahiyyətinə malikdir;
 texniki, maliyyə və hüquq məsləhətlərinin verilməsi, təhlillər aparmaq üçün yüksək ixtisaslı yerli mütəxəssisləri cəlb etməkdən ötrü layihələrdə göstərilən məqsədlərdə nəzərdə tutulmuş vəsaitlərdən Dövlət Komissiyasının sədri ilə razılaşdırılmaqla istifadə edə bilər;
-layihələr üzrə maliyyə vəsaitlərinin nəzərdə tutulan məqsədlərə səmərəli istifadə edilməsinə görə məsuliyyət daşıyır.[^2]
+layihələr üzrə maliyyə vəsaitlərinin nəzərdə tutulan məqsədlərə səmərəli istifadə edilməsinə görə məsuliyyət daşıyır.[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 18 iyul 2002-ci il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 07, maddə 452)
 2. 14 fevral 2014-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 20 fevral 2014-cü il, № 37, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, №02, maddə 201)
-3. 13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 20 may 2016-cı il, № 108) , Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 5, maddə 955
+3. 13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 20 may 2016-cı il, № 108) , Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 5, maddə 955)
+4. 12 iyun 2024-cü il tarixli 298 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyun 2024-cü il, “Xalq” qəzeti, 15 iyun 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 718)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 iyul 2002-ci il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Kənd Təsərrüfatında Özəl Bölmənin İnkişafına Yardım Agentliyi haqqında Əsasnamə"yə II bölmənin 2.1-ci bəndinə yeni məzmunda 9, 10, 11 və 12-ci abzaslar əlavə edilmişdir.
+[^1]: 12 iyun 2024-cü il tarixli 298 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissə ləğv edilmişdir.
+[^2]: 18 iyul 2002-ci il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Kənd Təsərrüfatında Özəl Bölmənin İnkişafına Yardım Agentliyi haqqında Əsasnamə"yə II bölmənin 2.1-ci bəndinə yeni məzmunda 9, 10, 11 və 12-ci abzaslar əlavə edilmişdir.
     14 fevral 2014-cü il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kənd təsərrüfatında özəl təsərrüfatların formalaşmasına yardım üzrə Dövlət Komissiyası haqqında Əsasnamə”nin 2.1-ci bəndinin on ikinci abzasında “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
     13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kənd təsərrüfatında özəl təsərrüfatların formalaşmasına yardım üzrə Dövlət Komissiyası haqqında Əsasnamə”nin 2.1-ci bəndinin on ikinci abzasından “və Sənaye” sözləri çıxarılmışdır.
-[^2]: 18 iyul 2002-ci il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Kənd Təsərrüfatında Özəl Bölmənin İnkişafına Yardım Agentliyi haqqında Əsasnamə"yə III bölmənin 3.2-ci bəndinə yeni məzmunda 11-ci abzas əlavə edilmişdir.
+[^3]: 18 iyul 2002-ci il tarixli 114 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Kənd Təsərrüfatında Özəl Bölmənin İnkişafına Yardım Agentliyi haqqında Əsasnamə"yə III bölmənin 3.2-ci bəndinə yeni məzmunda 11-ci abzas əlavə edilmişdir.
