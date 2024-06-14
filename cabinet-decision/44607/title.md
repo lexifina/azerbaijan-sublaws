@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Azərbaycan Respublikası Nazirlər Kabinetinin “İnsan alveri qurbanları ilə bağlı Milli İstiqamətləndirmə Mexanizmi Qaydaları”nın təsdiq edilməsi barədə” 2009-cu il 11 avqust tarixli 123 nömrəli, “Ümumtəhsil məktəbinin Nümunəvi Nizamnaməsi”nin təsdiq edilməsi haqqında” 2011-ci il 13 yanvar tarixli 5 nömrəli, “Narkoloji yardımın dövlət büdcəsinin vəsaiti hesabına həyata keçirilməsi Qaydası”nın təsdiq edilməsi haqqında” 2012-ci il 10 avqust tarixli 180 nömrəli, “Tutulmuş və ya həbs edilmiş şəxslərə tibbi və psixoloji yardım göstərilməsi, habelə onların tibb müəssisələrində saxlanılması Qaydaları”nın təsdiq edilməsi barədə” 2013-cü il 18 aprel tarixli 67 nömrəli, “Narkomanlığa düçar olmuş şəxslərin müalicəsi, reabilitasiyası və resosializasiyası üzrə Proqram”ın təsdiq edilməsi barədə” 2014-cü il 13 avqust tarixli 276 nömrəli və “Gənclər evi” sosial xidmət müəssisələri şəbəkəsinin yaradılması Qaydaları”nın təsdiq edilməsi barədə” 2016-cı il 8 iyun tarixli 218 nömrəli qərarlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının “Uşaq hüquqları haqqında”, “Narkoloji xidmət və nəzarət haqqında”, “Gənclər siyasəti haqqında”, “Yetkinlik yaşına çatmayanların baxımsızlığının və hüquq pozuntularının profilaktikası haqqında”, “İnsan alverinə qarşı mübarizə haqqında”, “Azərbaycan Qızıl Aypara Cəmiyyəti haqqında” və “Təhsil haqqında” qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 8 oktyabr tarixli 1675-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 14 noyabr tarixli 1562 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -5,7 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 13 yanvar tarixli 5 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 1, maddə 58; 2012, № 1, maddə 34, № 10, maddə 1007; 2014, № 10, maddə 1329; 2015, № 12, maddə 1562; 2016, № 7, maddə 1351, № 10, maddə 1717; 2017, № 4, maddə 612, № 12 (II kitab), maddələr 2519, 2535; 2018, № 5, maddə 1144, № 11, maddə 2429; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 519 nömrəli Qərarı) ilə təsdiq edilmiş “Ümumtəhsil məktəbinin Nümunəvi Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 2.1. 4.20-ci bəndə “təşkil olunur” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirilir” sözləri əlavə edilsin;
 2.2. aşağıdakı məzmunda 7.1.4-1-ci yarımbənd əlavə edilsin:
-“7.1.4-1. “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada ödənişsiz psixoloji yardım almaq;”.
+“7.1.4-1. “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada ödənişsiz psixoloji yardım almaq;”.[^1]
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 10 avqust tarixli 180 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 8, maddə 828) ilə təsdiq edilmiş “Narkoloji yardımın dövlət büdcəsinin vəsaiti hesabına həyata keçirilməsi Qaydası”nın 2.1.6-cı yarımbəndində “sosial-psixoloji reabilitasiya” sözləri “psixoloji reabilitasiya və psixoloji korreksiya” sözləri ilə əvəz edilsin.
 4. “Tutulmuş və ya həbs edilmiş şəxslərə tibbi və psixoloji yardım göstərilməsi, habelə onların tibb müəssisələrində saxlanılması Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 18 aprel tarixli 67 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 4, maddə 445) aşağıdakı dəyişikliklər edilsin:
 4.1. adından və 1-ci hissəsindən “və psixoloji” sözləri çıxarılsın;
@@ -21,3 +22,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 22 fevral 2020-ci il
 № 63
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyun 2024-cü il, “Xalq” qəzeti, 15 iyun 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 720)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.

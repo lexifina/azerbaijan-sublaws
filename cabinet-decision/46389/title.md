@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 Azərbaycan Respublikası Nazirlər Kabinetinin “Xəstəlik vərəqələrinin verilməsi və müalicə-sağlamlıq məqsədlərinə ödənişlərin təyin edilməsi və verilməsi qaydalarının təsdiqi haqqında” 1993-cü il 8 yanvar tarixli 9 nömrəli, “Azərbaycan Respublikası dövlət sərhədinin mühafizəsini gücləndirmək məqsədi ilə əlavə qayda və əsasnamələrin təsdiq edilməsi haqqında” 1993-cü il 9 mart tarixli 140 nömrəli, “Sülh və müharibə dövrlərindəki fövqəladə hallarda Azərbaycan Respublikasında əhalinin köçürülməsi haqqında Əsasnamənin təsdiq edilməsi barədə” 1993-cü il 6 avqust tarixli 438 nömrəli, “Ümumtəhsil internat məktəblərinin nümunəvi əsasnaməsinin təsdiq edilməsi haqqında” 1994-cü il 5 may tarixli 176 nömrəli, “Azərbaycan Respublikasında əlillərin problemləri üzrə kompleks proqramın həyata keçirilməsi haqqında” 1994-cü il 10 may tarixli 185 nömrəli, “Xroniki alkoqoliklərin və narkomanların ixtisaslaşdırılmış tibb müəssisələrində saxlanması rejimi, normativləri və müalicəsi haqqında Əsasnamənin təsdiq edilməsi barədə” 1997-ci il 5 dekabr tarixli 135 nömrəli, “Azərbaycan Respublikası Ailə Məcəlləsinin tətbiqi ilə əlaqədar bəzi normativ hüquqi aktların təsdiq edilməsi haqqında” 2001-ci il 1 mart tarixli 52 nömrəli, “Epidemik göstərişlərə görə profilaktik peyvəndlərin aparılma müddəti və Qaydasının təsdiq edilməsi barədə” 2001-ci il 3 may tarixli 87 nömrəli, “Azərbaycan Respublikası ərazisində dövlət mühafizəsinə götürülmüş daşınmaz tarix və mədəniyyət abidələrinin əhəmiyyət dərəcələrinə görə bölgüsünün təsdiq edilməsi haqqında” 2001-ci il 2 avqust tarixli 132 nömrəli və “Psixoloji-tibbi-pedaqoji komissiya barədə Əsasnamənin təsdiq edilməsi haqqında” 2002-ci il 29 aprel tarixli 74 nömrəli qərarlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -67,7 +68,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 6 avqust tarixli 438 nömrəli Qərarı ilə təsdiq edilmiş “Sülh və müharibə dövrlərindəki fövqəladə hallarda Azərbaycan Respublikasında əhalinin köçürülməsi haqqında Əsasnamə”nin 3.10-cu bəndində aşağıdakı dəyişikliklər edilsin:
 3.1. birinci abzasa “ərazi səhiyyə orqanlarına” sözləri “ərazi üzrə dövlət tibb müəssisələrinə” sözləri ilə əvəz edilsin;
 3.2. üçüncü abzasda “Səhiyyə Nazirliyi” sözlərindən sonra “və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri əlavə edilsin və həmin abzasda “təşkil edir” sözləri “təşkil edirlər” sözləri ilə əvəz edilsin.
-4. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 5 may tarixli 176 nömrəli Qərarı ilə təsdiq edilmiş “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 5 may tarixli 176 nömrəli Qərarı ilə təsdiq edilmiş “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsi”ndə aşağıdakı dəyişikliklər edilsin:[^1]
 4.1. 23-cü hissədə “səhiyyə şöbələri” sözləri “ərazi üzrə dövlət tibb müəssisələri” sözləri ilə əvəz edilsin;
 4.2. 25-ci hissədə “təhsil və səhiyyə orqanları” sözləri “ərazi üzrə dövlət təhsil və tibb müəssisələri” sözləri ilə əvəz edilsin;
 4.3. 31-ci hissədə “səhiyyə orqanlarının” sözləri “Səhiyyə Nazirliyinin” sözləri ilə əvəz edilsin;
@@ -103,3 +104,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 noyabr 2020-ci il
 № 474
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyun 2024-cü il, “Xalq” qəzeti, 15 iyun 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 720)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.

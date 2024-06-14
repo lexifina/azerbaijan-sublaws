@@ -1,8 +1,9 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Azərbaycan Respublikası Nazirlər Kabinetinin “Sülh və müharibə dövrlərindəki fövqəladə hallarda Azərbaycan Respublikasında əhalinin köçürülməsi haqqında Əsasnamənin təsdiq edilməsi barədə” 1993-cü il 6 avqust tarixli 438 nömrəli, “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsinin təsdiq edilməsi haqqında” 1994-cü il 5 may tarixli 176 nömrəli, “Azərbaycan Respublikasında əlillərin problemləri üzrə kompleks proqramın həyata keçirilməsi haqqında” 1994-cü il 10 may tarixli 185 nömrəli, “Respublikanın tədris müəssisələrində ibtidai hərbi hazırlığın tədrisinin yaxşılaşdırılması tədbirləri haqqında” 1995-ci il 22 avqust tarixli 190 nömrəli, “Gənclərin ibtidai hərbi hazırlıq Əsasnaməsinin təsdiq edilməsi haqqında” 1998-ci il 29 may tarixli 119 nömrəli, “Məcburi dövlət sosial sığortası üzrə ödəmələrin və əmək qabiliyyətini müvəqqəti itirmiş işçilərə sığortaedənin vəsaiti hesabına ödənilən müavinətin hesablanması və ödənilməsi haqqında Əsasnamə”nin təsdiq edilməsi barədə” 1998-ci il 15 sentyabr tarixli 189 nömrəli və “Mülki müdafiənin təmin edilməsi haqqında” 1998-ci il 25 sentyabr tarixli 193 nömrəli qərarlarında dəyişikliklər edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Peşə təhsili haqqında” Azərbaycan Respublikasının 2018-ci il 24 aprel tarixli 1071-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 18 iyun tarixli 140 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 6 avqust tarixli 438 nömrəli Qərarı ilə təsdiq edilmiş “Sülh və müharibə dövrlərindəki fövqəladə hallarda Azərbaycan Respublikasında əhalinin köçürülməsi haqqında Əsasnamə”nin 1.6-cı bəndinin ikinci cümləsində və 2.4.3-cü yarımbəndində “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilsin.
-2. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 5 may tarixli 176 nömrəli Qərarı ilə təsdiq edilmiş “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsi”nin 18-ci hissəsinin üçüncü abzasında “texniki-peşə” sözləri “peşə” sözü ilə əvəz edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 5 may tarixli 176 nömrəli Qərarı ilə təsdiq edilmiş “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsi”nin 18-ci hissəsinin üçüncü abzasında “texniki-peşə” sözləri “peşə” sözü ilə əvəz edilsin.[^1]
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 185 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasında əlillərin və ya sağlamlıq imkanları məhdud uşaqların problemləri üzrə kompleks Proqram”ın 5.6-cı bəndinin ikinci abzasında aşağıdakı dəyişikliklər edilsin:
 3.1. “Tədbirlər” sütununda “texniki-peşə” sözləri “peşə” sözü ilə əvəz edilsin;
 3.2. “Məsul idarə və təşkilatlar” sütununda “Material Ehtiyatları Nazirliyi, Sənaye-Ticarət Dövlət Konserni, “Xalq üçün mallar” Dövlət Konserni” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi” sözləri ilə əvəz edilsin.
@@ -27,3 +28,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 19 dekabr 2018-ci il
 № 540
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyun 2024-cü il, “Xalq” qəzeti, 15 iyun 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 720)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.

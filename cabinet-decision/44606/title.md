@@ -1,7 +1,8 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Azərbaycan Respublikası Nazirlər Kabinetinin “Ümumtəhsil internat məktəblərinin nümunəvi əsasnaməsinin təsdiq edilməsi haqqında” 1994-cü il 5 may tarixli 176 nömrəli, “Dövlət büdcəsinin vəsaiti hesabına göstərilən narkoloji yardımın minimal standartlarının təsdiq edilməsi haqqında” 2002-ci il 10 dekabr tarixli 193 nömrəli, “İnsan həyatı üçün təhlükə yaradan üsullarla narkoloji xəstələrin müalicəsi Qaydasının təsdiq edilməsi barədə” 2002-ci il 12 avqust tarixli 130 nömrəli, “Narkoloji yardımın həyata keçirilməsi zamanı şəxslər üzərində xüsusi müşahidənin aparılması Qaydasının təsdiq edilməsi haqqında” 2002-ci il 12 avqust tarixli 131 nömrəli, “Açıq və qapalı tipli xüsusi təlim-tərbiyə müəssisələri haqqında Nümunəvi Nizamnamə”nin təsdiq edilməsi barədə” 2003-cü il 13 may tarixli 65 nömrəli, “Yetkinlik yaşına çatmayanlar üçün ixtisaslaşdırılmış sosial reabilitasiya müəssisələrində yetkinlik yaşına çatmayanlara xidmət göstərilməsi Qaydası”nın təsdiq edilməsi haqqında” 2008-ci il 7 mart tarixli 66 nömrəli qərarlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının “Uşaq hüquqları haqqında”, “Narkoloji xidmət və nəzarət haqqında”, “Gənclər siyasəti haqqında”, “Yetkinlik yaşına çatmayanların baxımsızlığının və hüquq pozuntularının profilaktikası haqqında”, “İnsan alverinə qarşı mübarizə haqqında”, “Azərbaycan Qızıl Aypara Cəmiyyəti haqqında” və “Təhsil haqqında” qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 8 oktyabr tarixli 1675-VQD nömrəli Qanununun tətbiqi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 14 noyabr tarixli 1562 nömrəli Sərəncamının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 5 may tarixli 176 nömrəli Qərarı ilə təsdiq edilmiş “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsi”nin 53-cü hissəsinə “fəaliyyət göstərir” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirilir” sözləri əlavə edilsin.
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 5 may tarixli 176 nömrəli Qərarı ilə təsdiq edilmiş “Ümumtəhsil internat məktəblərinin nümunəvi Əsasnaməsi”nin 53-cü hissəsinə “fəaliyyət göstərir” sözlərindən sonra “və “Psixoloji yardım haqqında” Azərbaycan Respublikası Qanununun tələblərinə riayət edilməklə, psixoloji yardım həyata keçirilir” sözləri əlavə edilsin.[^1]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 10 dekabr tarixli 193 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002, № 12, maddə 747) ilə təsdiq edilmiş “Dövlət büdcəsinin vəsaiti hesabına göstərilən narkoloji yardımın minimal Standartları”nda aşağıdakı dəyişikliklər edilsin:
 2.1. 3-cü hissə aşağıdakı redaksiyada verilsin:
 “3. fiziki vəziyyətin korreksiyası – ümumi möhkəmləndirici, psixotrop maddələrlə müalicə;”;
@@ -20,3 +21,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 22 fevral 2020-ci il
 № 62
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyun 2024-cü il, “Xalq” qəzeti, 15 iyun 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 720)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.
