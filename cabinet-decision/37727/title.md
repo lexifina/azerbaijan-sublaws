@@ -33,7 +33,7 @@ QAYDASI (rejimi)
 4.1.3. yaşıllıq ərazilərinin ekoloji, sağlamlaşdırılma, turizm və rekreasiya məqsədləri ilə istifadəsinə neqativ təsir göstərən təsərrüfat fəaliyyətinin aparılmaması.
 4.2. Yaşıllıqlardan istifadə zamanı istifadəçilər onları zədələməməli və məhv etməməli, o cümlədən onların zədələnməsinə və məhv edilməsinə səbəb ola biləcək aşağıdakı fəaliyyətlərə yol verməməlidirlər:
 4.2.1. yaşıllıq ərazilərinin tikintisi və abadlaşdırılması ilə əlaqədar olan hallar istisna olmaqla, həmin ərazilərdə material və konstruksiyaların anbarlanması;
-4.2.2. yaşıllıqların istehsalat və məişət tullantıları ilə çirkləndirilməsi;
+4.2.2. yaşıllıqların tullantılar ilə çirkləndirilməsi;[^2]
 4.2.3. yaşıllıqların zədələnməməsi üçün müvafiq tədbirlər görülmədən binaların üstündən qar və buzların yaşıllıq ərazilərinə kürünməsi;
 4.2.4. yarpaq tökümü zamanı xəzəlin ağacların gövdə ətrafına və kolların, çəmənliyin üzərinə toplanaraq yandırılması;
 4.2.5. buzlaşmaya qarşı duz və digər kimyəvi preparatlardan istifadə olunması;
@@ -66,6 +66,8 @@ Sıra №-si | Obyektlər və yaşıllıqlar arasındakı ölçülər | Ağac g�
 8.4. | rabitə və elektrik xətlərindən | 2 | 0,7
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1409)
+2. 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyun 2024-cü il, “Xalq” qəzeti, 22 iyun 2024-cü il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 724)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyinatı və onlardan istifadə Qaydası (rejimi)”nın 3.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^2]: 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyinatı və onlardan istifadə Qaydası (rejimi)”nın 4.2.2-ci yarımbəndində “istehsalat və məişət tullantıları” sözləri “tullantılar” sözü ilə əvəz edilmişdir.

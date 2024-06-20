@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
 “Yaşıllıq salınması məqsədi ilə bələdiyyələrin, qeyri-hökumət təşkilatlarının və əhalinin əkin materialları, avadanlıq, inventar və digər vasitələrlə əvəzsiz təmin olunması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Yaşıllıqların mühafizəsi haqqında” Azərbaycan Respublikasının 2014-cü il 2 may tarixli 957-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 27 iyun tarixli 190 nömrəli Fərmanının 1.1.6-cı yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -30,9 +31,14 @@ QAYDASI
 2.9. Ərizəçiyə yaşıllıq salınması məqsədi ilə əkin materialları, avadanlıq, inventar və digər vasitələr həmin vasitələrin təbii istismar müddətinə uyğun verilir. Müvafiq vasitələrin təbii istismar müddəti bitdikdə, onlar üzrlü səbəblərdən sıradan çıxdıqda, həmçinin istifadə olunaraq tükəndikdə, Ərizəçi yeni vasitələrlə təmin olunması ilə bağlı istifadəsində olan torpaq sahələrinə münasibətdə mərkəzi icra hakimiyyəti orqanlarına, digər torpaq sahələrinə münasibətdə isə yerli icra hakimiyyəti orqanlarına yenidən müraciət edə bilər.
 2.10. Ərizəçi əvəzsiz verilən əkin materiallarından istifadə etməklə, yaşıllıq salınan ərazilərdə aşağıdakı tələblərə əməl etməlidir:
 2.10.1. ərazidə torpağın münbitliyinin qorunmasının təmin edilməsi və onun deqradasiyasına yol verilməməsi;
-2.10.2. ərazilərin zibillənməsinə, istehsalat və məişət tullantıları ilə çirklənməsinə yol verilməməsi;
+2.10.2. ərazilərin zibillənməsinə və tullantılar ilə çirklənməsinə yol verilməməsi;[^1]
 2.10.3. ərazidə yanğın təhlükəsizliyi qaydalarına əməl edilməsi;
 2.10.4. yaşıllıqların mühafizəsi sahəsində normativ hüquqi aktların tələblərinə əməl edilməsi, qanun pozuntularının qarşısının alınması.
 2.11. Ərizəçi bu Qaydanın 2.10-cu bəndində göstərilən tələblərə əməl etmədiyi təqdirdə, istifadəsində olan torpaq sahələrinə münasibətdə mərkəzi icra hakimiyyəti orqanları, digər torpaq sahələrinə münasibətdə isə yerli icra hakimiyyəti orqanları tərəfindən əkin materialları, avadanlıq, inventar və digər vasitələrlə əvəzsiz təmin olunmur.
 2.12. Ərizəçi tərəfindən yaşıllıq salınması məqsədi ilə əvəzsiz qaydada verilmiş əkin materialları, avadanlıq, inventar və digər vasitələrdən təyinatı üzrə istifadə etmədiyi aşkar edildikdə, həmin vasitələr geri alınır.
 2.13. Yaşıllıq salınması məqsədi ilə əvəzsiz qaydada verilmiş əkin materialları, avadanlıq, inventar və digər vasitələrin təyinatı üzrə istifadəsinə həmin vasitələri vermiş istifadəsində olan torpaq sahələrinə münasibətdə mərkəzi icra hakimiyyəti orqanları, digər torpaq sahələrinə münasibətdə isə yerli icra hakimiyyəti orqanları, həmçinin “Yaşıllıqların mühafizəsi haqqında” Azərbaycan Respublikasının Qanununa əsasən yaşıllıqların mühafizəsinə dövlət nəzarətini həyata keçirən Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən nəzarət edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyun 2024-cü il, “Xalq” qəzeti, 22 iyun 2024-cü il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 724)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıq salınması məqsədi ilə bələdiyyələrin, qeyri-hökumət təşkilatlarının və əhalinin əkin materialları, avadanlıq, inventar və digər vasitələrlə əvəzsiz təmin olunması Qaydası”nın 2.10.2-ci yarımbəndində “, istehsalat və məişət tullantıları” sözləri “və tullantılar” sözləri ilə əvəz edilmişdir.
