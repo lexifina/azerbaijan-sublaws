@@ -1,0 +1,15 @@
+body lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
+“Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 21 may tarixli 1153-VIQD nömrəli Qanununun tətbiqi və “Gömrük orqanlarında xidmət haqqında” Əsasnamənin təsdiq edilməsi barədə Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 30 dekabr tarixli 243 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 21 may tarixli 1153-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. Müəyyən edilsin ki, Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”nin 59-cu və 59-1-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+2. Azərbaycan Respublikasının Nazirlər Kabineti:
+2.1. iki ay müddətində:
+2.1.1. Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”nin 59-cu maddəsinə uyğun olaraq, gömrük orqanlarının vəzifəli şəxslərinin və onların ailəsinin yeni qulluq yerinə köçməsi, habelə əmlakının daşınması xərclərinin və birdəfəlik kompensasiyanın ödənilməsi qaydasını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+2.1.2. həmin Əsasnamənin 59-1-ci maddəsinə uyğun olaraq, gömrük orqanlarında qulluq yerinin dəyişdirilməsi ilə əlaqədar yaşayış yeri olmayan və bu səbəbdən kirayə götürülmüş mənzildə yaşayan gömrük orqanlarının vəzifəli şəxslərinə və onların ailə üzvlərinə mənzil kirayəsi üçün pul kompensasiyasının ödənilməsi qaydasını və məbləğini təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
+2.2. “Azərbaycan Respublikasının 1999-cu il 7 dekabr tarixli 768-IQ nömrəli Qanunu ilə təsdiq edilmiş “Gömrük orqanlarında xidmət haqqında Əsasnamə”də dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 21 may tarixli 1153-VIQD nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
+3. “Gömrük orqanlarında xidmət haqqında” Əsasnamənin təsdiq edilməsi barədə Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1999-cu il 30 dekabr tarixli 243 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 1, maddə 22 (Cild I) 2-ci hissəsinin üçüncü abzasında “81-ci maddəsində” sözləri “59-cu, 59-1-ci və 81-ci maddələrində” sözləri ilə əvəz edilsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 21 iyun 2024-cü il
+№ 111
