@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.1. 2.5-ci bənddə “müvafiq yerli icra hakimiyyəti orqanına (bundan sonra – MYİHO)” sözləri “tikintiyə icazə verən orqana (quruma)” sözləri ilə və “MYİHO-nun” sözü “həmin orqanın (qurumun)” sözləri ilə əvəz edilsin;
 1.2. 2.7-ci, 2.8-ci, 2.9-cu, 2.12-ci bəndlərdə, 2.14-cü, 2.15-ci və 2.22-ci bəndlərin birinci cümlələrində, 2.28-ci bəndin birinci və ikinci cümlələrində, 2.39-cu (ikinci halda) və 2.41-ci bəndlərdə ismin müvafiq hallarında “MYİHO” akronimi ismin müvafiq hallarında “tikintiyə icazə verən orqan (qurum)” sözləri ilə əvəz edilsin;
 1.3. 2.14-cü bəndin üçüncü və 2.15-ci bəndin ikinci cümlələrində, 2.17-ci, 2.18-ci və 2.39-cu (birinci halda) bəndlərdə ismin müvafiq hallarında “MYİHO” akronimi ismin müvafiq hallarında “Tikintiyə icazə verən orqan (qurum)” sözləri ilə əvəz edilsin.
-2. “İstehlakçıların su təchizatı və tullantı sularının axıdılması sisteminə qoşulması üçün texniki şərtlərin verilməsi və qoşulması Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 avqust tarixli 275 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 8, maddə 1009; 2016, № 2 (II kitab), maddə 362; 2018, № 8, maddə 1817) aşağıdakı dəyişikliklər edilsin:
+2. “İstehlakçıların su təchizatı və tullantı sularının axıdılması sisteminə qoşulması üçün texniki şərtlərin verilməsi və qoşulması Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 avqust tarixli 275 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 8, maddə 1009; 2016, № 2 (II kitab), maddə 362; 2018, № 8, maddə 1817) aşağıdakı dəyişikliklər edilsin: [^1]
 2.1. ikinci abzas 1-ci hissə hesab edilsin və aşağıdakı məzmunda 2-ci hissə əlavə edilsin:
 “2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 2.2. həmin Qərarla təsdiq edilmiş “İstehlakçıların su təchizatı və tullantı sularının axıdılması sisteminə qoşulması üçün texniki şərtlərin verilməsi və qoşulması Qaydaları” üzrə:
@@ -33,3 +33,5 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 29 iyun 2020-ci il
 № 223
+
+[^1]: 20 iyun 2024-cü il tarixli 305 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
