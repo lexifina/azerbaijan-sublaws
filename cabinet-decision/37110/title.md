@@ -10,7 +10,7 @@ Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında
 ƏSASNAMƏ
 1. Ümumi müddəalar
 1.1. “Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında Əsasnamə” (bundan sonra – Əsasnamə) “Elm haqqında” Azərbaycan Respublikasının 2016-cı il 14 iyun tarixli 271-VQ nömrəli Qanununun 22.4-cü maddəsinə uyğun olaraq hazırlanmışdır.
-1.2. Elmi Tədqiqatların Əlaqələndirilməsi Şurası (bundan sonra - Şura) Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən yaradılır və ictimai əsaslarla fəaliyyət göstərir.
+1.2. Elmi Tədqiqatların Əlaqələndirilməsi Şurası (bundan sonra – Şura) Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən yaradılır və ictimai əsaslarla fəaliyyət göstərir.[^1]
 1.3. Şura öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri və bu Əsasnaməni rəhbər tutur.
 1.4. Şura Bakı şəhərində yerləşir.
 2. Şuranın vəzifələri
@@ -54,7 +54,7 @@ Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında
 4.1.10. elmi müəssisə və təşkilatlardan təbiət, texnika, humanitar və ictimai elmlər sahəsində elmi tədqiqat işlərinin planlarına, sahələrarası elmi-texniki proqramlara dair təkliflər, onların yerinə yetirilməsi haqqında hesabatlar, əlaqələndirilən proqramlara dair zəruri məlumatlar almaq;
 4.1.11. elmi müəssisə və təşkilatlardan mühüm elmi tədqiqat işləri və onların nəticələrindən təcrübədə istifadə edilməsi haqqında məlumatlar almaq.
 5. Şuranın fəaliyyətinin təşkili
-5.1. Şuranın 26 nəfərdən ibarət tərkibi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir.[^1]
+5.1. Şura üzvlərinin sayı və tərkibi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən təsdiq edilir.[^2]
 5.2. Şuranın sədri:
 5.2.1. Şuranın işini təşkil edir;
 5.2.2. Şuranın illik fəaliyyət planını təsdiq edir;
@@ -81,6 +81,11 @@ Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında
 5.13. İşçi qrup Şuranın iclaslarında müzakirəyə çıxarılacaq qərar layihələrini hazırlayır və qəbul edilmiş qərarların yerinə yetirilməsinə nəzarət edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 yanvar 2020-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 fevral 2020-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 1, maddə 79)
+2. 25 iyun 2024-cü il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 iyun 2024-cü il, “Azərbaycan” qəzeti, 26 iyun 2024-cü il, № 131, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 735)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 yanvar 2020-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında Əsasnamə”nin 5.1-ci bəndində “15” rəqəmləri “26” rəqəmləri ilə əvəz edilmişdir.
+[^1]: 25 iyun 2024-cü il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında Əsasnamə”nin 1.2-ci bəndində “Nazirlər Kabineti” sözləri “Elm və Təhsil Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 30 yanvar 2020-ci il tarixli 23 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında Əsasnamə”nin 5.1-ci bəndində “15” rəqəmləri “26” rəqəmləri ilə əvəz edilmişdir.
+    25 iyun 2024-cü il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elmi Tədqiqatların Əlaqələndirilməsi Şurası haqqında Əsasnamə”nin 5.1-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    5.1. Şuranın 26 nəfərdən ibarət tərkibi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir.
