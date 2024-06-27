@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:35.4pt'>
 AZƏRBAYCAN RESPUBLİKASI
 MALİYYƏ NAZİRLİYİNİN KOLLEGİYASININ
 QƏRARI
@@ -2805,6 +2806,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 5. 19 may 2023-cü il tarixli Q-10 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305190010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 may 2023-cü il)
 6. 19 may 2023-cü il tarixli Q-09 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202305190009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 may 2023-cü il)
 7. 19 iyul 2023-cü il tarixli Q-13 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202307190013, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 avqust 2023-cü il)
+9. 9 fevral 2026-cı il tarixli 3-23/3-4-1/2026 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202602093341, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 fevral 2026-cı il) (Bu Qərar 2027-ci il 01 yanvar tarixdən qüvvəyə minir)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 18 oktyabr 2018-ci il tarixli Q-09 nömrəli Azərbaycan Respublikası Maliyyə Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201810180009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 oktyabr 2018-ci il) ilə adından və 1-ci hissəsindən “və Kommersiya Təşkilatları üçün Milli Mühasibat Uçotu Standartlarına” sözləri çıxarılmışdır.
