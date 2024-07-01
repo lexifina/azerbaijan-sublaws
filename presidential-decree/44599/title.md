@@ -2,7 +2,7 @@ body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Respublikasının Elm, texnologiya, memarlıq, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları Komissiyasının yeni tərkibinin təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
-1. Azərbaycan Respublikasının Elm, texnika, memarlıq, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları Komissiyasının aşağıdakı yeni tərkibi təsdiq edilsin:
+1. Azərbaycan Respublikasının texnologiya, texnika, memarlıq, mədəniyyət və ədəbiyyat üzrə Dövlət Mükafatları Komissiyasının aşağıdakı yeni tərkibi təsdiq edilsin:
 Komissiyanın sədri
 Əli Əsədov – Azərbaycan Respublikasının Baş Naziri
 Komissiyanın üzvləri
@@ -33,6 +33,10 @@ Mövlud Süleymanlı – Xalq yazıçısı.
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 24 fevral 2020-ci il
 № 936
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 iyul 2023-cü il tarixli 2254 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2023-cü il, “Xalq” qəzeti, 29 iyul 2023-cü il, № 158, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 979)
+2. 28 dekabr 2023-cü il tarixli 2436 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı,28 dekabr 2023-cü il, “Xalq” qəzeti 29 dekabr 2023-cü il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1697)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 dekabr 2023-cü il tarixli 2436 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında və 1-ci hissəsində “texnika” sözü “texnologiya” sözü ilə əvəz edilmişdir.
 [^2]: 28 iyul 2023-cü il tarixli 2254 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinin “Ramiz Mehdiyev” sözləri “İsa Həbibbəyli” sözləri ilə əvəz edilmişdir.
