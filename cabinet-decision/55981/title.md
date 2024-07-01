@@ -26,6 +26,11 @@ Radiotezliklərin müddətli ayrılmasına keçid ilə əlaqədar olaraq, radiot
 3.4.1. radiotezlik istifadəçisi tərəfindən istifadə edilən radiotezliklərdə (radiotezlik zolaqlarında) istifadə olunan dövlət qeydiyyatında olan radioelektron vasitələrinin mövcudluğu və onların sayı haqqında məlumat toplayır və təhlil edir;
 3.4.2. radioelektron vasitələrin bazar qiymətləri və amortizasiyası haqqında məlumat toplayır və təhlil edir;
 3.4.3. radiotezlik istifadəçisinə ödəniləcək kompensasiya ilə əlaqədar müzakirələr aparır;
-3.4.4. razılaşma əldə edilmədikdə və ya kompensasiya məbləğinin müəyyən edilməsində əlavə mütəxəssis rəyinə ehtiyac yarandıqda, radiotezlik istifadəçisinin hesabına müstəqil qiymətləndirici cəlb edir;
+3.4.4. razılaşma əldə edilmədikdə və ya kompensasiya məbləğinin müəyyən edilməsi zərurəti yarandıqda, radiotezlik istifadəçisinin hesabına müstəqil qiymətləndirici cəlb edir;[^1]
 3.4.5. radiotezlik istifadəçisi tərəfindən istifadə edilən radiotezliklərdə (radiotezlik zolaqlarında) işləyən radioelektron vasitələri, onların sayı, bazar qiymətləri, amortizasiyası haqqında toplanılmış məlumatları təhlil edir və vurulmuş zərər üzrə ödəniləcək kompensasiyanın məbləğini müəyyən edir.
 3.5. Dövlət Komissiyasının qərarı qeydiyyata alındığı tarixdən 30 (otuz) iş günü müddətində qiymətləndirmə təşkil olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 may 2024-cü il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2024-cü il, “Xalq” qəzeti, 24 may 2024-cü il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 606)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 may 2024-cü il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Radiotezliklərin müddətli ayrılmasına keçid ilə əlaqədar olaraq, radiotezlik istifadəçilərinə vurulan zərərə görə kompensasiyanın verilməsi şərtləri və mexanizmi”nin 3.4.4-cü yarımbəndində “edilməsində əlavə mütəxəssis rəyinə ehtiyac” sözləri “edilməsi zərurəti” sözləri ilə əvəz edilmişdir.
