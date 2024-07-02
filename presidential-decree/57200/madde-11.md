@@ -1,0 +1,7 @@
+Maddə 11
+Məlumatların və sənədlərin istifadəsinə dair məhdudiyyətlər
+1. Əgər məlumatları və ya sənədləri təqdim edən Tərəf onların açıqlanmasını arzuolunmaz hesab edirsə, hər bir Tərəf digər Tərəfdən alınmış məlumatların və sənədlərin konfidensiallığını təmin edir.
+2. Bu Saziş əsasında edilmiş sorğunun icrası nəticəsində alınmış məlumat və sənədlər, onları təqdim edən Tərəfin razılığı olmadan, sorğu edildiyi və təqdim edildiyi məqsədlərdən başqa digər məqsədlər üçün istifadə edilə bilməz. Belə sənəd və məlumatlan digər məqsədlər üçün istifadə etdikdə, sorğu edən Tərəf onların istifadəsinə dair sorğu edilən Tərəfin müəyyən etdiyi məhdudiyyətlərə riayət edir.
+3. Bu Saziş əsasında bir Tərəfin aldığı məlumatların və sənədlərin üçüncü tərəfə ötürülməsi üçün bu məlumatları və sənədləri təqdim edən Tərəfin əvvəlcədən yazılı razılığı tələb olunur.
+4. Əgər sorğu edən Tərəfin dövlətinin milli qanunvericiliyində nəzərdə tutularsa, bu maddənin müddəaları sorğunun icrası nəticəsində əldə edilmiş məlumat və sənədlərin istifadəsini və ya açıqlanmasını istisna etmir. Sorğu edən Tərəf belə məlumat və sənədlərin mümkün və nəzərdə tutulan istifadəsi və ya açıqlanması barədə sorğu edilən Tərəfi əvvəlcədən yazılı məlumatlandırır.
+5. Bu Saziş çərçivəsində əldə olunmuş məlumat və sənədlər onun ötürülmə məqsədinin tələb etdiyi müddətdən artıq saxlanılmır və hər bir Tərəfin dövlətinin milli qanunvericiliyinə əsasən məhv edilir.
