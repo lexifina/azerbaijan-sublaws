@@ -1,0 +1,7 @@
+Maddə 9
+Məlumatın konfidensiallığının qorunması
+9.1. Hər bir Tərəf digər Tərəfdən alınmış məlumat və sənədlər məxfidirsə və ya bu məlumatı təqdim etmiş səlahiyyətli orqan onların açıqlanmasını arzuolunmaz hesab edirsə, onların məxfiliyini təmin edir. Sorğunu konfidensiallıq qorunmaqla icra etmək mümkün olmadığı təqdirdə, Sorğu edilən Tərəf bu barədə belə şərtlərlə sorğunun icra olunub-olunmamasına dair qərar qəbul edən Sorğu edən Tərəfi məlumatlandırır.
+9.2. Sorğu edən Tərəf sorğunun icrası nəticəsində əldə olunmuş məlumatlardan digər məqsədlər üçün yalnız Sorğu edilən Tərəfin yazılı razılığı əsasında istifadə edə bilər. Bu hallarda Sorğu edən Tərəf sorğunun icrası nəticəsində əldə edilmiş məlumatlardan istifadə zamanı Sorğu edilən Tərəfin müəyyən etdiyi məhdudiyyətlərə riayət edir.
+9.3. Bu Saziş əsasında əldə edilmiş məlumatların üçüncü tərəfə ötürülməsi üçün bu məlumatları təqdim edən Tərəfin əvvəlcədən razılığı tələb olunur.
+9.4. Tərəflər öz milli qanunvericiliyini və Tərəflərin dövlətlərinin hər birinin beynəlxalq öhdəliklərini rəhbər tutaraq, bu Saziş çərçivəsində əldə olunmuş məlumatın təsadüfi və ya qanunsuz məhv edilmədən, dəyişdirilmədən və ya yayılmadan, həmçinin hər hansı digər sanksiyalaşdırılmamış çıxış və istifadədən qorunmasına yönəldilmiş zəruri təşkilati və texniki tədbirləri həyata keçirirlər.
+9.5. Bu Saziş çərçivəsində əldə olunmuş məlumat onun ötürülmə məqsədlərinin tələb etdiyi müddətdən artıq saxlanılmır və hər bir Tərəfin milli qanunvericiliyinə uyğun olaraq məhv edilməlidir.
