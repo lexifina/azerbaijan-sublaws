@@ -1,34 +1,34 @@
 Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü il büdcəsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü il büdcəsini formalaşdırmaq və Fondun valyuta vəsaitinin səmərəli idarə edilməsini təmin etmək məqsədilə qərara alıram:
-1. Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü il büdcəsinin gəlirləri 12 073 255,5 min manat, xərcləri isə 12 900 232,5 min manat məbləğində təsdiq edilsin.
+1. Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü il büdcəsinin gəlirləri 14 109 215,6 min manat, xərcləri isə 12 904 943,4 min manat məbləğində təsdiq edilsin.[^1]
 2. Müəyyən edilsin ki, Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü il büdcəsinin gəlirləri aşağıdakı daxilolmalar hesabına formalaşır:
 Sıra №-si | Gəlir mənbələri | Gəlirlərin məbləği (min manat)
-2.1. | Azərbaycan Respublikasının payına düşən karbohidrogenlərin satışından əldə edilən xalis gəlir (karbohidrogenlərin nəqli üzrə məsrəflər, bank, gömrük rəsmiləşdirilməsi, müstəqil nəzarət (sörveyer), marketinq və sığorta xərcləri çıxılmaq şərtilə, habelə Azərbaycan Respublikası Dövlət Neft Şirkətinin sərmayəçisi, payçısı və ya tərəfdaşı olduğu layihələrdə onun sərmayəsinə və ya iştirak payına düşən gəlirlər istisna olmaqla) | 8 146 218,8
+2.1. | Azərbaycan Respublikasının payına düşən karbohidrogenlərin satışından əldə edilən xalis gəlir (karbohidrogenlərin nəqli üzrə məsrəflər, bank, gömrük rəsmiləşdirilməsi, müstəqil nəzarət (sörveyer), marketinq və sığorta xərcləri çıxılmaq şərtilə, habelə Azərbaycan Respublikası Dövlət Neft Şirkətinin sərmayəçisi, payçısı və ya tərəfdaşı olduğu layihələrdə onun sərmayəsinə və ya iştirak payına düşən gəlirlər istisna olmaqla) | 10 197 589,6[^2]
 2.2. | Karbohidrogen ehtiyatlarının işlənilməsi ilə əlaqədar müqavilə sahəsindən istifadə üçün sərmayəçilərin akrhesabı ödənişləri | 3 600,6
-2.3. | Neftin və qazın Azərbaycan Respublikasının ərazisi ilə ötürülməsindən əldə edilən gəlir | 24 223,4
+2.3. | Neftin və qazın Azərbaycan Respublikasının ərazisi ilə ötürülməsindən əldə edilən gəlir | 170,0[^3]
 2.4. | Dövlət Neft Fondunun valyuta aktivlərinin yerləşdirilməsindən və idarə olunmasından əldə edilən gəlir | 3 131 968,3
-2.5. | Neft-qaz sazişlərinin imzalanması və ya icrası ilə bağlı sərmayəçilər tərəfindən ödənilən bonuslar | 767 244,4
- | Cəmi | 12 073 255,5
+2.5. | Neft-qaz sazişlərinin imzalanması və ya icrası ilə bağlı sərmayəçilər tərəfindən ödənilən bonuslar | 775 887,1[^4]
+ | Cəmi | 14 109 215,6[^5]
 3. Müəyyən edilsin ki, Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü il büdcəsinin xərcləri aşağıdakı məqsədlərə yönəldilir:
 Sıra №-si | Xərc istiqamətləri | Xərclərin məbləği (min manat)
 3.1. | Azərbaycan Respublikasının 2024-cü il dövlət büdcəsinə transfertin yuxarı həddi | 12 781 000,0
-3.2. | Azərbaycan Respublikası Prezidentinin 2018-ci il 16 noyabr tarixli 711 nömrəli Sərəncamı ilə təsdiq edilmiş “2019–2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın maliyyələşdirilməsi | 33 526,0
-3.3. | Azərbaycan Respublikası Prezidentinin 2022-ci il 28 fevral tarixli 3163 nömrəli Sərəncamı ilə təsdiq edilmiş “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022–2026-cı illər üçün Dövlət Proqramı”nın maliyyələşdirilməsi | 47 460,0
+3.2. | Azərbaycan Respublikası Prezidentinin 2018-ci il 16 noyabr tarixli 711 nömrəli Sərəncamı ilə təsdiq edilmiş “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın maliyyələşdirilməsi | 38 237,9[^6]
+3.3. | Azərbaycan Respublikası Prezidentinin 2022-ci il 28 fevral tarixli 3163 nömrəli Sərəncamı ilə təsdiq edilmiş “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022-2026-cı illər üçün Dövlət Proqramı”nın maliyyələşdirilməsi | 47 459,0[^7]
 3.4. | Azərbaycan Respublikası Dövlət Neft Fondunun idarə edilməsi ilə bağlı xərclər | 38 246,5
- | Cəmi | 12 900 232,5
+ | Cəmi | 12 904 943,4[^8]
 4. “2024-cü ildə Azərbaycan Respublikası Dövlət Neft Fondunun vəsaitindən istifadənin əsas istiqamətləri (proqramı) və investisiya siyasəti” təsdiq edilsin (əlavə olunur).
 5. “Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü ildə idarə edilməsi ilə bağlı xərclər smetası” təsdiq edilsin (əlavə olunur).
 İlham ƏLİYEV ,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 dekabr 2023-cü il
-№2430
- | Azərbaycan Respublikası Prezidentinin 2023-cü il 27 dekabr tarixli Fərmanı ilə təsdiq edilmişdir
+№ 2430
+ | Azərbaycan Respublikası Prezidentinin 2023-cü il 27 dekabr tarixli 2430 nömrəli Fərmanı ilə təsdiq edilmişdir
 2024-cü ildə Azərbaycan Respublikası Dövlət Neft Fondunun vəsaitindən istifadənin əsas istiqamətləri (proqramı) və investisiya siyasəti
 1. Azərbaycan Respublikası Dövlət Neft Fondunun (bundan sonra – Fond) vəsaitinin xərc istiqamətləri:
 1.1. Azərbaycan Respublikasının 2024-cü il dövlət büdcəsinə transfertin yuxarı həddi;
-1.2. Azərbaycan Respublikası Prezidentinin 2018-ci il 16 noyabr tarixli 711 nömrəli Sərəncamı ilə təsdiq edilmiş “2019–2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın maliyyələşdirilməsi;
-1.3. Azərbaycan Respublikası Prezidentinin 2022-ci il 28 fevral tarixli 3163 nömrəli Sərəncamı ilə təsdiq edilmiş “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022–2026-cı illər üçün Dövlət Proqramı”nın maliyyələşdirilməsi.
+1.2. Azərbaycan Respublikası Prezidentinin 2018-ci il 16 noyabr tarixli 711 nömrəli Sərəncamı ilə təsdiq edilmiş “2019-2023-cü illər üçün Azərbaycan Respublikasında ali təhsil sisteminin beynəlxalq rəqabətliliyinin artırılması üzrə Dövlət Proqramı”nın maliyyələşdirilməsi;
+1.3. Azərbaycan Respublikası Prezidentinin 2022-ci il 28 fevral tarixli 3163 nömrəli Sərəncamı ilə təsdiq edilmiş “Gənclərin xarici ölkələrin nüfuzlu ali təhsil müəssisələrində təhsil almalarına dair 2022-2026-cı illər üçün Dövlət Proqramı”nın maliyyələşdirilməsi.
 2. Fondun 2024-cü il üçün investisiya siyasəti
 2.1. Fondun investisiya siyasətinin məqsədi:
 2.1.1. 2024-cü ildə Fond əsas kapitalın itirilməsi riskinin aşağı olması şərtilə maksimum gəlirliliyin əldə edilməsinə imkan verən investisiya siyasəti həyata keçirəcəkdir.
@@ -64,7 +64,7 @@ Bakı şəhəri, 27 dekabr 2023-cü il
 2.3.4.1. cəlb edilən xarici menecerin özünün və ya onun əsas təsisçisinin kredit reytinqi beynəlxalq kredit agentliklərinin (Standard & Poor's, Fitch və ya Moody's) investisiya dərəcəli kredit reytinqindən aşağı olmamalı və ya onun aktivlərin idarə edilməsində ən azı 5 il müsbət təcrübəsi, yaxud dəyəri 1 (bir) milyard ABŞ dolları məbləğindən az olmayan aktivlərin idarə edilməsində səriştəsi olmalıdır.
 2.3.4.2. xarici menecerlərə idarəetməyə verilən vəsaitin ümumi həcmi investisiya portfelinin məcmu dəyərinin 60 faizindən, bir xarici menecerə idarəetməyə verilən vəsaitin maksimum həcmi investisiya portfelinin məcmu dəyərinin 5 faizindən artıq olmamalıdır;
 2.3.4.3. Fondun vəsaitinin idarə olunmasına cəlb edilən xarici menecerlərin səlahiyyətləri və idarəetməyə verilmə müddəti Fondla həmin menecerlər arasında bağlanılan sazişdə göstərilməlidir.
- | Azərbaycan Respublikası Prezidentinin 2023-cü il 27 dekabr tarixli Fərmanı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Prezidentinin 2023-cü il 27 dekabr tarixli 2430 nömrəli Fərmanı ilə təsdiq edilmişdir
 Azərbaycan Respublikası Dövlət Neft Fondunun 2024-cü ildə idarə edilməsi ilə bağlı xərclər smetası
 Sıra №-si | Xərclər | Kod | Məbləğ (manat)
 1. | Əməyin ödənişi | 210000 | 15 348 440
@@ -76,3 +76,15 @@ Sıra №-si | Xərclər | Kod | Məbləğ (manat)
 3. | Sosial ödənişlər | 270000 | 100 000
 4. | Qeyri-maliyyə aktivləri | 310000 | 5 275 996
  | Cəmi |  | 38 246 510
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 iyul 2024-cü il, “Xalq” qəzeti, 9 iyul 2024-cü il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 787)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “12 073 255,5” və “12 900 232,5” rəqəmləri müvafiq olaraq “14 109 215,6” və “12 904 943,4” rəqəmləri ilə əvəz edilmişdir.
+[^2]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bəndin “Gəlirlərin məbləği (min manat)” sütununda “8 146 218,8” rəqəmləri “10 197 589,6” rəqəmləri ilə əvəz edilmişdir.
+[^3]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndin “Gəlirlərin məbləği (min manat)” sütununda “24 223,4” rəqəmləri “170,0” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.5-ci bəndin “Gəlirlərin məbləği (min manat)” sütununda “767 244,4” rəqəmləri “775 887,1” rəqəmləri ilə əvəz edilmişdir.
+[^5]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Gəlirlərin məbləği (min manat)” sütununun “Cəmi” abzasında “12 073 255,5” rəqəmləri “14 109 215,6” rəqəmləri ilə əvəz edilmişdir.
+[^6]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bəndin “Xərclərin məbləği (min manat)” sütununda “33 526,0” rəqəmləri “38 237,9” rəqəmləri ilə əvəz edilmişdir.
+[^7]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndin “Xərclərin məbləği (min manat)” sütununda “47 460,0” rəqəmləri “47 459,0” rəqəmləri ilə əvəz edilmişdir.
+[^8]: 8 iyul 2024-cü il tarixli 128 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xərclərin məbləği (min manat)” sütununun “Cəmi” abzasında “12 900 232,5” rəqəmləri “12 904 943,4” rəqəmləri ilə əvəz edilmişdir.
