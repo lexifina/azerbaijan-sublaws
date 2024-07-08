@@ -17,7 +17,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.8. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
 2.1. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 5.3-cü maddəsinin ikinci cümləsində, 6.1-ci və 9.2-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
-2.2. həmin Qanunun 4.3-cü maddəsinin ikinci cümləsində, 4.4-cü maddəsində, 5.2-ci maddəsinin ikinci cümləsində (hər iki halda), 6.3.3-cü maddəsində (birinci halda), 6.3.3-1-ci maddəsində (birinci halda), 7.0.8-ci maddəsində (hər iki halda), 8.4-cü, 16.3-cü və 31.2-ci maddələrində, həmin Qanunun 3 nömrəli əlavəsinin 41-ci, 53-cü və 57-ci maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir; [^1]
+2.2. həmin Qanunun 4.3-cü maddəsinin ikinci cümləsində, 4.4-cü maddəsində, 5.2-ci maddəsinin ikinci cümləsində (hər iki halda), 6.3.3-cü maddəsində (birinci halda), 6.3.3-1-ci maddəsində (birinci halda), 7.0.8-ci maddəsində (hər iki halda), 8.4-cü, 16.3-cü və 31.2-ci maddələrində, həmin Qanunun 3 nömrəli əlavəsinin 41-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir; [^1]
 2.3. həmin Qanunun 1.0.2-ci maddəsində nəzərdə tutulmuş dövlət orqanının səlahiyyətlərini:[^2]
 2.3.1. həmin Qanunun 1 nömrəli əlavəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növləri üzrə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi;
 2.3.2. həmin Qanunun 2 nömrəli əlavəsinin 1-ci maddəsində nəzərdə tutulmuş lisenziya tələb olunan fəaliyyət növü üzrə Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidməti (Azərbaycan Respublikasının ərazisində xarici hüquqi şəxslər, yaxud əcnəbi və ya vətəndaşlığı olmayan şəxslər tərəfindən təsis edilmiş hüquqi şəxslərin, o cümlədən birbaşa və ya dolayı yolla xarici kapitalın iştirakı ilə yaradılmış hüquqi şəxslərin öz mühafizəsini təmin etməsi ilə bağlı) və Azərbaycan Respublikasının Daxili İşlər Nazirliyi (digər hallarda);
@@ -43,6 +43,7 @@ Bakı şəhəri, 20 aprel 2016-cı il
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 noyabr 2019-cu il tarixli 866 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndə “6.3.3-cü maddəsində (birinci halda),” sözlərindən sonra “6.3.3-1-ci maddəsində (birinci halda),” sözləri əlavə edilmişdir.
+    8 iyul 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bəndində “, 53-cü və 57-ci maddələrində” sözləri “maddəsində” sözü ilə əvəz edilmişdir.
 [^2]: 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bənddə “müvafiq icra hakimiyyəti” sözləri “dövlət” sözü ilə əvəz edilmişdir.
 [^3]: 7 dekabr 2016-cı il tarixli 1146 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.4-cü yarımbənddən “həyata keçirir” sözləri çıxarılmışdır.
     5 aprel 2017-ci il tarixli 1318 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3.4-cü yarımbənddə “və 4-cü” sözləri “, 4-cü və 4-1-ci” sözləri ilə əvəz edilmişdir, “Respublikasının” sözündən sonra “Nəqliyyat,” sözü əlavə edilmişdir.
