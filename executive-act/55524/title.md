@@ -6003,7 +6003,7 @@ II. Ümumi təhsil müəssisələri
 III. Məktəbdənkənar təhsil müəssisələri
 1. Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin Aparatının tabeliyində:
 1.1. | Təhsil Respublika İdman Mərkəzi
-1.2. | Təhsil Respublika İdman Mərkəzinin 1 nömrəli respublika ixtisaslaşdırılmış olimpiya ehtiyatları Uşaq-Gənclər İdman Məktəbi
+1.2. | Təhsil Respublika İdman Mərkəzinin 1 nömrəli respublika ixtisaslaşdırılmış olimpiya ehtiyatları Uşaq-Gənclər İdman Məktəbi [^8]
 1.3. | Təhsil Respublika İdman Mərkəzinin 2 nömrəli respublika ixtisaslaşdırılmış olimpiya ehtiyatları Uşaq-Gənclər
 1.4. | Təhsil Respublika İdman Mərkəzinin 3 nömrəli respublika ixtisaslaşdırılmış olimpiya ehtiyatları Uşaq-Gənclər İdman-Şahmat Məktəbi
 1.5. | Təhsil Respublika İdman Mərkəzinin 4 nömrəli ixtisaslaşdırılmış olimpiya ehtiyatları Uşaq-Gənclər İdman- Şahmat Məktəbi
@@ -6016,6 +6016,8 @@ III. Məktəbdənkənar təhsil müəssisələri
 1.12. | Təhsil Respublika İdman Mərkəzinin 11 nömrəli Uşaq-Gənclər İdman Məktəbi”
 1.13. | Vətən ixtisaslaşdırılmış olimpiya ehtiyatları Uşaq-Gənclər futbol məktəbi
 1.14. | İxtisaslaşdırılmış olimpiya ehtiyatları Uşaq-Gənclər Gimnastika məktəbi
+1.15.[^9] | Respublika Uşaq-Gənclər İnkişaf Mərkəzi
+1.16. | Gənclərin Respublika Bədii Yaradıcılıq Evi
 2. Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin Bakı Şəhəri üzrə Təhsil İdarəsi üzrə:
 2.1. | 1 nömrəli Uşaq-Gənclər İnkişaf Mərkəzi
 2.2. | 2 nömrəli Uşaq-Gənclər İnkişaf Mərkəzi
@@ -6056,6 +6058,8 @@ III. Məktəbdənkənar təhsil müəssisələri
 5.8. | Naftalan şəhər Uşaq-Gənclər İnkişaf Mərkəzi
 5.9. | Samux rayon Uşaq-Gənclər İnkişaf Mərkəzi
 5.10. | Samux rayon Uşaq-Gənclər İdman-Şahmat Məktəbi
+5.11.[^10] | Goranboy rayon Uşaq-Gənclər İdman-Şahmat Məktəbi
+5.12. | Goranboy rayon Uşaq-Gənclər İnkişaf Mərkəzi
 6. Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin Qarabağ Regional Təhsil İdarəsi üzrə:
 6.1. | Ağcabədi rayon Uşaq-Gənclər İdman-Şahmat Məktəbi
 6.2. | Ağcabədi rayon Uşaq-Gənclər İnkişaf Mərkəzi
@@ -6156,6 +6160,8 @@ III. Məktəbdənkənar təhsil müəssisələri
 14.4. | Salyan rayon Uşaq-Gənclər İdman-Şahmat Məktəbi
 14.5. | Şirvan şəhər Uşaq-Gənclər İnkişaf Mərkəzi
 14.6. | Təhsil Respublika İdman Mərkəzinin Şirvan şəhər Uşaq-Gənclər İdman-Şahmat Məktəbi
+14.7.[^11] | Neftçala rayon Uşaq-Gənclər İdman-Şahmat Məktəbi
+14.8. | Cavid Mahmudov adına Biləsuvar rayon Uşaq-Gənclər İdman-Şahmat Məktəbi
 IV. Digər qurumlar
 1. Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin Aparatının tabeliyində:
 1.1. | “Məktəbəqədər və ibtidai təhsil” elmi-metodik jurnalının redaksiyası
@@ -6352,6 +6358,7 @@ IV. Digər qurumlar
 4.12.5. | Salyan rayonu üzrə Təsərrüfat qrupu
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il)
+2. 25 iyun 2024-cü il tarixli KQ-08 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202406250008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyul 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “I.Məktəbəqədər təhsil müəssisələri” bölməsinin 5.170-ci bəndində “Tərtər rayonu Talış kənd uşaq bağçası” sözləri “Ağdərə rayonu Talış kənd uşaq bağçası” sözləri ilə əvəz edilmişdir.
@@ -6361,3 +6368,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinə yeni məzmunda 6.376-1-ci, 6.376-2-ci, 6.376-3-cü, 6.376-4-cü və 6.376-5-ci bəndlər əlavə edilmişdir.
 [^6]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinin 6.413-cü və 6.415-ci bəndləri ləğv edilmişdir.
 [^7]: 13 may 2024-cü il tarixli KQ-06 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405130006, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nda “II.Ümumi təhsil müəssisələri” bölməsinin 13.148-ci bəndi ləğv edilmişdir.
+[^8]: 25 iyun 2024-cü il tarixli KQ-08 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202406250008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyul 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nın “III.Məktəbdənkənar təhsil müəssisələri” bölməsinin 1.2-ci - 1.12-ci, 2.10-cu, 2.11-ci, 3.7-ci, 3.8-ci, 5.2-ci, 5.3-cü, 9.6-cı və 14.6-cı bəndlər ləğv edilmişdir.
+[^9]: 25 iyun 2024-cü il tarixli KQ-08 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202406250008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyul 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nın “III.Məktəbdənkənar təhsil müəssisələri” bölməsinə yeni məzmunda 1.15-ci və 1.16-cı bəndlər əlavə edilmişdir.
+[^10]: 25 iyun 2024-cü il tarixli KQ-08 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202406250008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyul 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nın “III.Məktəbdənkənar təhsil müəssisələri” bölməsinə yeni məzmunda 5.11-ci və 5.12-ci bəndlər əlavə edilmişdir.
+[^11]: 25 iyun 2024-cü il tarixli KQ-08 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202406250008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 iyul 2024-cü il) ilə 3 nömrəli əlavə - “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin strukturuna daxil olmayan tabeliyindəki məktəbəqədər, ümumi təhsil və məktəbdənkənar təhsil müəssisələrinin və digər qurumların Siyahısı”nın “III.Məktəbdənkənar təhsil müəssisələri” bölməsinə yeni məzmunda 14.7-ci və 14.8-ci bəndlər əlavə edilmişdir.
