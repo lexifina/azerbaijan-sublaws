@@ -27,7 +27,7 @@ QAYDASI
 3.2.2. gediş talonunu ödəyir;
 3.2.3. avtomatik elektron ödəniş cihazını əldə edir.
 3.3. Ödənişli avtomagistraldan istifadəyə xitam verilməsi və dayandırılması halları istisna olmaqla, avtomobil yolunun sahibi (operator) həmin yoldan istifadə üçün müqavilə bağlamaqdan əsassız imtina edə bilməz.
-3.4. Ödənişli avtomagistralla nəqliyyat vasitəsinin gedişi üçün ödənişin məbləği avtomobil yolunun dərəcəsi, nəqliyyat vasitəsinin qət etdiyi məsafə, çəkisi və ay ərzində gedişlərin sayı nəzərə alınmaqla, Azərbaycan Respublikasının Tarif (qiymət) Şurası tərəfindən müəyyənləşdirilir.
+3.4. Hər bir ödənişli avtomagistral ilə nəqliyyat vasitələrinin gedişi üçün ödənişin məbləği avtomobil yolunun dərəcəsi nəzərə alınmaqla Azərbaycan Respublikasının Tarif (qiymət) Şurası tərəfindən təsdiq edilir.[^1]
 3.5. Operator tərəfindən nəqliyyat vasitəsinin gedişinə görə tutulan ödənişlərdən başqa, istifadəçilərdən digər ödənişlərin tutulmasına yol verilmir.
 3.6. Müdafiə əhəmiyyətli, ictimai asayişin qorunması, fövqəladə halların aradan qaldırılması, qəza-bərpa işləri ilə əlaqədar olan daşımalarda iştirak edən, habelə polis və təcili tibbi yardım xidmətlərinə məxsus xüsusi təyinatlı, həmçinin ödənişli avtomagistrala xidməti təşkil edən operatorun nəqliyyat vasitələri gediş üçün ödənişdən azaddırlar. Bu zaman ödənişsiz gediş hüququna malik olan nəqliyyat vasitələrinin buraxılmasını təmin edən buraxılış məntəqəsi (açıq məntəqə) nəzərdə tutulur.
 3.7. Nəqliyyat vasitəsinin gedişi üçün haqqın əvvəlcədən ödənilməsi halları istisna olmaqla, ödənişin tutulması ödəniş məntəqələrində həyata keçirilir.
@@ -41,7 +41,7 @@ QAYDASI
 3.11.1. ödənişli avtomagistralın ilk və son məntəqəsinin, ödəniş məntəqələrinin və alternativ ödənişsiz hərəkət marşrutunun göstərilməsi ilə ödənişli avtomagistralın sxemi;
 3.11.2. operatorun tam rəsmi adı, ünvanı (yerləşdiyi yer) və dövlət qeydiyyatı haqqında məlumatlar;
 3.11.3. operator tərəfindən təqdim olunan xidmətlərin ödənilməsi qaydası və müqavilənin şərtləri, o cümlədən:
-3.11.3.1. avtomobil yolunun dərəcəsindən, nəqliyyat vasitəsinin qət etdiyi məsafədən, çəkisindən və ay ərzində gedişlərin sayından asılı olaraq müəyyən edilmiş ödənişin məbləği;
+3.11.3.1. avtomobil yolunun dərəcəsi nəzərə alınmaqla müəyyən edilmiş ödənişin məbləği;[^2]
 3.11.3.2. gedişin ödənilməsi qaydası və üsulları (formaları);
 3.11.3.3. ödənişsiz gediş hüququna malik olan istifadəçilərin siyahısı;
 3.11.3.4. operatorun qəza xidmətinin ünvanı və telefon nömrəsi;
@@ -89,3 +89,8 @@ QAYDASI
 5.3.5. bu Qaydada nəzərdə tutulan hallar istisna olmaqla, ödənişdən imtina etməklə, ödənişdən yayınmaqla və ya müəyyən olunmuş məbləğdən aşağı məbləğdə ödəniş etməklə, ödənişli avtomagistraldan istifadə etmək və ödəniş məntəqəsi vasitəsilə gedişin müəyyən olunmuş qaydasını pozmaq, həmçinin digər qanunazidd fəaliyyəti həyata keçirmək və ya ödəniş məntəqələrinin avadanlığını korlamaq və ya dağıtmaq;
 5.3.6. Azərbaycan Respublikasının Cinayət Məcəlləsində, İnzibati Xətalar Məcəlləsində və Mülki Məcəllədə nəzərdə tutulan digər əməlləri törətmək.
 5.4. Bu Qaydanın 5.1-ci, 5.2-ci və 5.3-cü bəndlərində nəzərdə tutulan hüquq, vəzifə və qadağalar ödənişli avtomagistrala giriş yolunda yerləşdirilməlidir. İstifadəçinin bu Qaydanın 3.1-ci bəndinə uyğun olaraq operatorla müqavilə bağlaması həmin tələblərlə, o cümlədən bu Qayda ilə müəyyən olunmuş digər tələblərlə tanış olduğunu və razılığını ifadə edir.
+
+[^1]: 12 iyul 2024-cü il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında avtomagistraldan ödənişli yol kimi istifadə Qaydası”nın 3.4-cü bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.4. Ödənişli avtomagistralla nəqliyyat vasitəsinin gedişi üçün ödənişin məbləği avtomobil yolunun dərəcəsi, nəqliyyat vasitəsinin qət etdiyi məsafə, çəkisi və ay ərzində gedişlərin sayı nəzərə alınmaqla, Azərbaycan Respublikasının Tarif (qiymət) Şurası tərəfindən müəyyənləşdirilir.
+[^2]: 12 iyul 2024-cü il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında avtomagistraldan ödənişli yol kimi istifadə Qaydası”nın 3.11.3.1-ci yarımbəndində “dərəcəsindən, nəqliyyat vasitəsinin qət etdiyi məsafədən, çəkisindən və ay ərzində gedişlərin sayından asılı olaraq” sözləri “dərəcəsi nəzərə alınmaqla” sözləri ilə əvəz edilmişdir.
