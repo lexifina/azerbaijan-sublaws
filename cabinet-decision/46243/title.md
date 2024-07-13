@@ -310,11 +310,11 @@ Miqrasiya ardıcıllığı | Dövlət qurumunun adı | “Hökumət buludu”na 
 89. | Qarabağ Dirçəliş Fondu[^14]
 90. | Şuşa Şəhəri Dövlət Qoruğu İdarəsi[^15]
 91. | Azərbaycan Respublikasının Baş Prokurorluğu[^16]
-92. | Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^17]
-93. | Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti
-94. [^18] | Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti
-95.[^19] | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi
-96. [^20] | Azərbaycan Dövlət Su Ehtiyatları Agentliyi
+92. | Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^17]
+93. | Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^18]
+94. [^19] | Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti
+95.[^20] | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi
+96. [^21] | Azərbaycan Dövlət Su Ehtiyatları Agentliyi
 Qeyd. Dövlət qurumları “Hökumət buludu”nda formalaşdırılması və aparılması üçün informasiya sistemlərinin və ehtiyatlarının həcmini və zaman planlamalarını hər növbəti təqvim ili üçün operatorla birgə hazırlayacaqdır və bunun əsasında tələb olunan vəsait barədə operatordan alınmış təklifləri hər növbəti ilin dövlət büdcəsində nəzərə alınması üçün hökumətə təqdim edəcəkdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 fevral 2021-ci il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 fevral 2021-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 2, maddə 203)
@@ -352,6 +352,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^15]: 6 dekabr 2021-ci il tarixli 384 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 90-cı sətir əlavə edilmişdir.
 [^16]: 24 iyun 2022-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”na yeni məzmunda 91-ci sətir əlavə edilmişdir.
 [^17]: 15 noyabr 2022-ci il tarixli 414 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 92-ci və 93-cü sətirlər əlavə edilmişdir.
-[^18]: 3 noyabr 2023-cü il tarixli 398 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 94-cü sətir əlavə edilmişdir.
-[^19]: 25 yanvar 2024-cü il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 95-ci sətir əlavə edilmişdir.
-[^20]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 96-cı sətir əlavə edilmişdir.
+    9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsin 92-ci sətrin “Dövlət qurumunun adı” sütununda “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
+[^18]: 9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsin 93-cü sətrin “Dövlət qurumunun adı” sütununda “Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı” sözləri “Cəbrayıl, Qubadlı və Zəngilan rayonlarında” sözləri ilə əvəz edilmişdir.
+[^19]: 3 noyabr 2023-cü il tarixli 398 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 94-cü sətir əlavə edilmişdir.
+    9 iyul 2024-cü il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsin 94-cü sətrin “Dövlət qurumunun adı” sütununda “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
+[^20]: 25 yanvar 2024-cü il tarixli 44 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 95-ci sətir əlavə edilmişdir.
+[^21]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə yeni məzmunda 96-cı sətir əlavə edilmişdir.
