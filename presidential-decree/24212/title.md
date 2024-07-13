@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin Əsasnamə”si təsdiq edilsin (Əlavə 1).
 2. “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin Strukturu” təsdiq edilsin (Əlavə 2).
 3. “ASAN xidmət” mərkəzlərinin fəaliyyətinin təşkili və xidmətlərin göstərilməsi Qaydaları” təsdiq edilsin (Əlavə 3).
-4. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin işçilərinin say həddi 1539 (dövlət qulluqçusu olmayan işçilərinin say həddi 395 olmaqla) ştat vahidi müəyyən edilsin.[^1]
+4. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin işçilərinin say həddi 1560 (dövlət qulluqçusu olmayan işçilərinin say həddi 395 olmaqla) ştat vahidi müəyyən edilsin.[^1]
 5. “ASAN xidmət” mərkəzlərində dövlət orqanları tərəfindən aşağıdakı xidmətlərin həyata keçirilməsi təmin edilsin:
 5.1. vətəndaşlıq vəziyyəti aktlarının dövlət qeydiyyatı ilə bağlı:[^2]
 5.1.1. doğumun qeydə alınması;
@@ -85,7 +85,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5.21.8. qazın istehsalına və təbii qazın emalına icazənin verilməsi;
 5.21.9. qazın nəqli üçün icazənin verilməsi;
 5.21.10. qazın paylanmasına icazənin verilməsi;
-5.21.11. yeraltı qaz anbarlarının işlənməsi, tikilməsi və istismarına icazənin verilməsi;
+5.21.11. yeraltı qaz anbarlarının işlənməsi, tikilməsi və istismarına icazənin verilməsi; *
 5.21.12. neft və qaz yataqlarının kəşfiyyatına icazənin verilməsi;
 5.21.13. neft və qaz yataqlarının işlənməsinə və hasilatına icazənin verilməsi;
 5.21.14. neft və neft məhsullarının emalına icazənin verilməsi;
@@ -355,8 +355,10 @@ Mərkəzlərdə vətəndaşların gözləməsi və vaxtını səmərəli keçirm
 42. 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2023-cü il, “Xalq” qəzeti, 20 avqust 2023-cü il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1176)
 43. 15 noyabr 2023-cü il tarixli 2352 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 noyabr 2023-cü il, “Xalq” qəzeti, 16 noyabr 2023-cü il, № 249, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1506)
 44. 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
-45. 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2024-cü il, “Xalq” qəzeti, 21 may 2024-cü il, № 105)
-46. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113)
+45. 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2024-cü il, “Xalq” qəzeti, 21 may 2024-cü il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 515)
+46. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+47. 13 iyul 2024-cü il tarixli 138 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 iyul 2024-cü il, “Xalq” qəzeti, 14 iyul 2024-cü il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 797)
+48. 19 avqust 2025-ci il tarixli 486 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2025-ci il, “Azərbaycan” qəzeti, 21 avqust 2025-ci il, № 175, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 771, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 771) (Bu Fərman 2026-cı il yanvarın 1-dən qüvvəyə minir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 aprel 2013-cü il tarixli 863 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissəsində “120” rəqəmləri “260” rəqəmləri ilə əvəz edilmişdir.
@@ -372,6 +374,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     28 sentyabr 2021-ci il tarixli 1450 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “895” rəqəmləri “995” rəqəmləri ilə əvəz edilmişdir.
     17 oktyabr 2022-ci il tarixli 1856 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “995” rəqəmləri “1490 (dövlət qulluqçusu olmayan işçilərinin say həddi 395 olmaqla)” sözləri ilə əvəz edilmişdir.
     31 may 2023-cü il tarixli 2161 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “1490” rəqəmləri “1539” rəqəmləri ilə əvəz edilmişdir.
+    13 iyul 2024-cü il tarixli 138 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “1539” rəqəmləri “1560” rəqəmləri ilə əvəz edilmişdir.
 [^2]: 21 avqust 2020-ci il tarixli 1144 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bəndə “qeydiyyatı” sözündən sonra “ilə bağlı” sözləri əlavə edilmişdir.
 [^3]: 24 yanvar 2023-cü il tarixli 1996 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1.8-ci yarımbəndə “verilməsi” sözündən əvvəl “və ya arayışların” sözləri əlavə edilmişdir.
 [^4]: 21 avqust 2020-ci il tarixli 1144 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 5.1.9-cu yarımbənd əlavə edilmişdir.
