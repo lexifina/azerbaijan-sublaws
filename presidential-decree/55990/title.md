@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. “Qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu qiymətləndirilməklə təsdiq olunan qida zənciri obyektlərinin Siyahısı” təsdiq edilsin (əlavə olunur).
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
-Bakı şəhəri,30 dekabr 2023-cü il
+Bakı şəhəri, 30 dekabr 2023-cü il
 № 2442
  | Azərbaycan Respublikası Prezidentinin 2023-cü il 30 dekabr tarixli 2442 nömrəli Fərmanı ilə təsdiq edilmişdir
 Qida zənciri obyektlərinin və qida zənciri subyektlərinin, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalını və emalını həyata keçirən obyektlərin qeydiyyatı, qida zənciri obyektlərinin təsdiqi, xarici ölkələrin təsdiq sisteminin ekvivalentliyinin tanınması və Qida Təhlükəsizliyi Reyestrinin aparılması
@@ -37,11 +37,13 @@ QAYDASI
 2.10. Ərizəçi ərizədə və ona əlavə edilən sənədlərdə aşkar olunmuş çatışmazlıqları bu Qaydanın 2.9-cu bəndində qeyd edilən müddətdə aradan qaldırmadıqda müraciətin baxılmamış saxlanılması barədə qərar qəbul olunur. Müvafiq qərar qəbul olunduğu tarixdən 2 (iki) iş günündən gec olmayaraq ərizəçiyə şəxsən və ya sifarişli poçt göndərişi vasitəsilə təqdim edilir, habelə ərizəçinin elektron kabinetinə (mövcud olduqda) göndərilir.
 3. Qida obyektlərinin (obyektlərin) və qida subyektlərinin qeydiyyatı
 3.1. Azərbaycan Respublikasının ərazisində qida və yem məhsullarının ilkin istehsalı, istehsalı, emalı, dövriyyəsi və utilizasiyası həyata keçirilən qida obyektləri (“Qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu qiymətləndirilməklə təsdiq olunan qida zənciri obyektlərinin Siyahısı”nda göstərilən qida obyektləri və bu Qaydaya 2 nömrəli əlavədə göstərilən qeydiyyatı tələb olunmayan qida obyektləri və subyektləri istisna olmaqla), qida obyektləri olmadan fəaliyyət göstərən qida subyektləri, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalı və emalı həyata keçirilən obyektlərin qeydiyyatı ilə bağlı ərizədə və müvafiq sənədlərdə uyğunsuzluq və ya çatışmazlıq aşkar edilmədikdə, həmin qida obyekti (obyekt) və ya qida subyekti Agentlik tərəfindən ərizənin qeydiyyata alındığı tarixdən 7 (yeddi) iş günü müddətində qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu qiymətləndirilmədən qeydiyyata alınır.
+3.1-1. Alkoqollu içkilərin idxalı həyata keçirilən qida obyektlərinin və bu sahədə qida obyekti olmadan fəaliyyət göstərən qida subyektlərinin qeydiyyata alınması üçün Agentlik Qanunun 24.1-1-ci maddəsində nəzərdə tutulan şərtlərə uyğunluğa dair Azərbaycan Respublikası İqtisadiyyat Nazirliyinin rəyini alır. Rəyin verilməsi üçün müraciətə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq baxılır.[^1]
 3.2. Qeydiyyataalınmadan “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 20.1-ci maddəsi ilə müəyyən edilmiş hallarda imtina edilir. İmtina barədə qərar imtina hallarına istinad edilməklə əsaslandırılmalıdır. Qeydiyyatdan imtina olunması ilə bağlı Agentliyin müvafiq qərarı qəbul olunduğu tarixdən 2 (iki) iş günü müddətində ərizəçiyə şəxsən və ya sifarişli poçt göndərişi vasitəsilə təqdim edilir, habelə ərizəçinin elektron kabinetinə (mövcud olduqda) göndərilir. Ərizəçi imtina haqqında qərardan inzibati qaydada və məhkəməyə şikayət verə bilər.
 3.3. Bu Qaydanın 3.1-ci bəndinə uyğun olaraq qeydiyyata alınmış qida obyektinə, qida obyekti olmadan fəaliyyət göstərən qida subyektinə, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalı və emalı həyata keçirilən obyektə qeydiyyat nömrəsi verilir, Reyestrə daxil edilir və Reyestrdən elektron və ya kağız formada çıxarış Agentlik tərəfindən ərizəçiyə şəxsən və ya sifarişli poçt göndərişi vasitəsilə təqdim edilir, habelə ərizəçinin elektron kabinetinə (mövcud olduqda) göndərilir.
 3.4. Bu Qaydanın 3.1-ci bəndinə uyğun olaraq qeydiyyata alınan qida obyektlərinin (obyektlərin) və qida subyektlərinin qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu dövlət nəzarəti tədbirləri çərçivəsində qiymətləndirilir.
 4. Qida obyektlərinin təsdiqi
 4.1. “Qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu qiymətləndirilməklə təsdiq olunan qida zənciri obyektlərinin Siyahısı”nda göstərilən, qida və yem məhsullarının istehsalı, emalı, dövriyyəsi və utilizasiyası ilə məşğul olan qida obyektləri Agentlik tərəfindən ərizəçinin müraciətinin qeydiyyata alındığı tarixdən 30 (otuz) iş günü müddətində qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu qiymətləndirilməklə təsdiq olunur və ya onların təsdiqindən imtina edilir.
+4.1-1. Alkoqollu içkilərin istehsalı həyata keçirilən qida obyektlərinin təsdiqi üçün Agentlik Qanunun 24.1-1-ci maddəsində nəzərdə tutulan şərtlərə uyğunluğa dair Azərbaycan Respublikası İqtisadiyyat Nazirliyinin rəyini alır. Rəyin verilməsi üçün müraciətə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq baxılır.[^2]
 4.2. Qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğun qiymətləndirilməsi məqsədilə Agentliyin qərarı ilə qiymətləndirməni aparacaq şəxs (şəxslər) təyin olunur.
 4.3. Qiymətləndirici şəxs (şəxslər) tərəfindən aparılan qiymətləndirmə nəticələri əsasında obyektin qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğunluğu haqqında qiymətləndirmə aktı tərtib olunur.
 4.4. Qida obyektlərinin təsdiq olunması məqsədilə aparılan qiymətləndirmələr zamanı götürülən məhsul nümunələrinin tədqiqi (sınağı) ərizəçinin seçiminə uyğun olaraq “Uyğunluğun qiymətləndirilməsi sahəsində akkreditasiya haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada akkreditasiyadan keçmiş laboratoriyalarda və ya Agentliyin tabeliyində olan akkreditasiya edilmiş sınaq laboratoriyalarında həyata keçirilir.
@@ -146,7 +148,8 @@ QAYDASI
 10.1.5. bu Qaydanın 4.13-cü bəndində qeyd edilən halda;
 10.1.6. məhkəmənin qanuni qüvvəyə minmiş qərarı olduqda;
 10.1.7. bu Qaydanın 9.3-cü bəndində qeyd edilən məsələ ilə bağlı Agentliyə yazılı məlumat verilmədikdə;
-10.1.8. qida obyektinin qeydiyyatı və təsdiqi, qida obyektləri olmadan fəaliyyət göstərən qida subyektlərinin, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalını və emalını həyata keçirən obyektlərin qeydiyyatı ilə bağlı icazə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 3 nömrəli əlavəsində göstərilmiş sahibkarlıq fəaliyyətinə verilən icazələrin siyahısından çıxarıldıqda.
+10.1.8. qida obyektinin qeydiyyatı və təsdiqi, qida obyektləri olmadan fəaliyyət göstərən qida subyektlərinin, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalını və emalını həyata keçirən obyektlərin qeydiyyatı ilə bağlı icazə “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun 3 nömrəli əlavəsində göstərilmiş sahibkarlıq fəaliyyətinə verilən icazələrin siyahısından çıxarıldıqda;
+10.1.9. alkoqollu içkilərin istehsalı və ya idxalı həyata keçirilən qida obyektləri və bu sahədə qida obyekti olmadan fəaliyyət göstərən qida subyektlərinə münasibətdə həmçinin Qanunun 24.1-4-cü maddəsində nəzərdə tutulmuş hallarda.[^3]
 10.2. Qida obyektlərinin (obyektlərin) və qida subyektlərinin qeydiyyat və təsdiqi bu Qaydanın 10.1-ci bəndində qeyd edilən hallara (bu Qaydanın 10.1.6-cı yarımbəndi istisna olmaqla) istinad edilməklə, Agentliyin qərarı ilə ləğv edilir. Həmin qərar qəbul olunduğu tarixdən 2 (iki) iş günü müddətində icazə sahibinə şəxsən və ya sifarişli poçt göndərişi vasitəsilə təqdim edilir, habelə icazə sahibinin elektron kabinetinə (mövcud olduqda) göndərilir.
 10.3. Qida obyektlərinin (obyektərin) qeydiyyatı və təsdiqi, qida obyektləri olmadan fəaliyyət göstərən qida subyektlərinin qeydiyyatı ləğv edildikdə Reyestrə bu barədə məlumatlar daxil edilir.
 10.4. Qida obyektlərinin (obyektlərin) qeydiyyatının və təsdiqinin, qida obyektləri olmadan fəaliyyət göstərən qida subyektlərinin qeydiyyatının ləğv edilməsi qeydiyyat və təsdiq üçün yenidən müraciətə mane olmur. Bu zaman qeydiyyat və təsdiq proseslərinin bütün mərhələləri bu Qaydaya əsasən təkrar icra edilir. Qida obyektləri yenidən qeydiyyata alındığı və ya təsdiq edildiyi, qida obyektləri olmadan fəaliyyət göstərən qida subyektləri yenidən qeydiyyata alındığı halda Reyestrdə ilkin qeydiyyat barədə məlumatlar əks olunur.
@@ -214,14 +217,14 @@ Subyektin adı (fiziki şəxs olduqda – soyadı, adı, atasının adı)
 Hüquqi şəxsin təşkilati-hüquqi forması
 VÖEN-i
 Qida subyektinin hüquqi ünvanı (fiziki şəxslərə münasibətdə fəaliyyət və ya qeydiyyat ünvanı)
-Obyektin tipi | / ☐Stasionar ☐Modul / ☐Daşınabilən
+Obyektin tipi | / ☐Stasionar ☐Modul ☐Daşınabilən
 Obyektin firma adı (əmtəə nişanı)
 Obyektin faktiki ünvanı
 İşçilərin sayı | 1. Ümumi _______ 2. Qida məhsulları ilə bilavasitə təmasda olan _______
 Fəaliyyət istiqaməti (ilkin istehsal, istehsal, emal, dövriyyə və utilizasiya)
 Fəaliyyət növü (fəaliyyət istiqamətləri üzrə ayrı-ayrı proseslər)
-Fəaliyyət sahəsi (məhsul və ya xidmət sahəsinin adı) | / ☐ Kağız ☐ Karton ☐ Taxta ☐ Şüşə / ☐ Metal ☐ Polipropilen ☐ Polietilen / ☐ Tetra-pak ☐ Digər ________ /
-Qablaşdırma növləri
+Fəaliyyət sahəsi (məhsul və ya xidmət sahəsinin adı)
+Qablaşdırma növləri | / ☐ Kağız ☐ Karton ☐ Taxta ☐ Şüşə / ☐ Metal ☐ Polipropilen ☐ Polietilen / ☐ Tetra-pak ☐ Digər ________ /
 Müraciət edən səlahiyyətli nümayəndə (etibarnamə əsasında) | Şəxsiyyət vəsiqəsinin seriyası və nömrəsi
 Telefon nömrəsi
 Elektron poçt ünvanı
@@ -252,3 +255,10 @@ Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin səlahiyyətli nü
 Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinin səlahiyyətli nümayəndəsi | ______________________
  |  | (imza)
  | M.Y. | QR kod
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+15 iyul 2024-cü il tarixli 142 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2024-cü il, “Azərbaycan” qəzeti, 16 iyul 2024-cü il, № 147, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 801)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 iyul 2024-cü il tarixli 142 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qida zənciri obyektlərinin və qida zənciri subyektlərinin, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalını və emalını həyata keçirən obyektlərin qeydiyyatı, qida zənciri obyektlərinin təsdiqi, xarici ölkələrin təsdiq sisteminin ekvivalentliyinin tanınması və Qida Təhlükəsizliyi Reyestrinin aparılması Qaydası”na yeni məzmunda 3.1-1-ci bənd əlavə edilmişdir.
+[^2]: 15 iyul 2024-cü il tarixli 142 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qida zənciri obyektlərinin və qida zənciri subyektlərinin, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalını və emalını həyata keçirən obyektlərin qeydiyyatı, qida zənciri obyektlərinin təsdiqi, xarici ölkələrin təsdiq sisteminin ekvivalentliyinin tanınması və Qida Təhlükəsizliyi Reyestrinin aparılması Qaydası”na yeni məzmunda 4.1-1-ci bənd əlavə edilmişdir.
+[^3]: 15 iyul 2024-cü il tarixli 142 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qida zənciri obyektlərinin və qida zənciri subyektlərinin, habelə qida məhsulları ilə təmasda olan material və məmulatların istehsalını və emalını həyata keçirən obyektlərin qeydiyyatı, qida zənciri obyektlərinin təsdiqi, xarici ölkələrin təsdiq sisteminin ekvivalentliyinin tanınması və Qida Təhlükəsizliyi Reyestrinin aparılması Qaydası”nın 10.1.8-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 10.1.9-cu yarımbənd əlavə edilmişdir.
