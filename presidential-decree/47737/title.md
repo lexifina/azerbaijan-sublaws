@@ -56,6 +56,7 @@ Sıra №-si | Xidmətin adı
 5. Yerli icra hakimiyyəti orqanları
 5.1. | yaşayış sahəsinə ehtiyacı olan qismində müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxsin, şəhid ailə üzvünün uçota alınması barədə müraciətlərin qəbulu
 5.2. | yaşayış sahəsinə ehtiyacı olan şəxs qismində uçota alınmış müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxs vəfat etdiyi halda həmin uçotun onun ailə üzvləri üçün saxlanılması barədə müraciətlərin qəbulu
+5.2-1. | yaşayış sahəsinə ehtiyacı olan şəxs qismində uçota alınmış şəhid ailəsinin üzvü vəfat etdiyi, habelə yaşayış sahəsinə ehtiyacı olan şəxs qismində uçota alınmış şəxsə sonradan şəhid statusu verildiyi halda, həmin uçotun onun ailə üzvləri üçün saxlanılması barədə müraciətlərin qəbulu[^3]
 5.3. | ərazisində yaşayan şəhid ailələrinə, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçulara və əlilliyi müəyyən edilmiş şəxslərə ailə tərkibini təsdiq edən arayışlar və digər arayışlar verilməsi
 5.4. | şəhid adının əbədiləşdirməsi, o cümlədən prospekt, küçə, meydan və müvafiq ərazi vahidinin digər tərkib hissələrinə ad verilməsi, eləcə də onların adlarının dəyişdirilməsi barədə müraciətlərin qəbulu
 6. İcbari Tibbi Sığorta üzrə Dövlət Agentliyi
@@ -122,3 +123,4 @@ Sıra №-si | Xidmətin adı
 [^2]: 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”nın 4.2-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.2. | çağırışçılara müddətli həqiqi hərbi xidməti hansı hərbi hissədə keçdikləri barədə məlumat verilməsi
+[^3]: 16 iyul 2024-cü il tarixli 145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”na yeni məzmunda 5.2-1-ci bənd əlavə edilmişdir.
