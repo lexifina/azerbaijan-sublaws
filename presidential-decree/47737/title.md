@@ -58,12 +58,12 @@ Sıra №-si | Xidmətin adı
 5.2. | yaşayış sahəsinə ehtiyacı olan şəxs qismində uçota alınmış müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxs vəfat etdiyi halda həmin uçotun onun ailə üzvləri üçün saxlanılması barədə müraciətlərin qəbulu
 5.2-1. | yaşayış sahəsinə ehtiyacı olan şəxs qismində uçota alınmış şəhid ailəsinin üzvü vəfat etdiyi, habelə yaşayış sahəsinə ehtiyacı olan şəxs qismində uçota alınmış şəxsə sonradan şəhid statusu verildiyi halda, həmin uçotun onun ailə üzvləri üçün saxlanılması barədə müraciətlərin qəbulu[^3]
 5.3. | ərazisində yaşayan şəhid ailələrinə, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçulara və əlilliyi müəyyən edilmiş şəxslərə ailə tərkibini təsdiq edən arayışlar və digər arayışlar verilməsi
-5.4. | şəhid adının əbədiləşdirməsi, o cümlədən prospekt, küçə, meydan və müvafiq ərazi vahidinin digər tərkib hissələrinə ad verilməsi, eləcə də onların adlarının dəyişdirilməsi barədə müraciətlərin qəbulu
-6. İcbari Tibbi Sığorta üzrə Dövlət Agentliyi
+5.4. | şəhid adının əbədiləşdirilməsi, o cümlədən prospekt, küçə, meydan və müvafiq ərazi vahidinin digər tərkib hissələrinə ad verilməsi, eləcə də onların adlarının dəyişdirilməsi barədə müraciətlərin qəbulu[^4]
+6. Tibbi Ərazi Bölmələrini İdarəetmə Birliyi[^5]
 6.1. | tabeliyində olan tibb müəssisələrində səhiyyə xidmətləri ilə bağlı müraciətlərin qəbulu
 6.2. | immunoprofilaktikaya dair məlumat verilməsi
 6.3. | tibbi arayışların elektron registrindən məlumatların verilməsi
-7. Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti
+7. Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti[^6]
 7.1. | şəhid statusu verilmiş şəxsin vərəsələrinə sığorta ödənişlərinin verilməsi ilə bağlı müraciətlərin qəbulu
 7.2. | müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxslərə sığorta ödənişlərinin verilməsi ilə bağlı müraciətlərin qəbulu
 7.3. | hərbi xidmət vəzifələrinin (xidməti vəzifələrinin) yerinə yetirilməsi ilə əlaqədar xəsarət (yaralanma, travma, kontuziya) alan hərbi qulluqçulara sığorta ödənişlərinin verilməsi ilə bağlı müraciətlərin qəbulu
@@ -118,9 +118,17 @@ Sıra №-si | Xidmətin adı
 4.16. Səyyar xidmət göstərilməsinə dair müraciəti operator qəbul edərək təsdiqlədikdən sonra həmin müraciət xüsusi proqram təminatı vasitəsilə müvafiq Mərkəzə ötürülür.
 4.17. Mərkəzin səyyar xidmət göstərəcək əməkdaşı müraciətdə qeyd edilən ünvana getməzdən əvvəl xidmətin qüvvədə olmasını dəqiqləşdirir.
 4.18. “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 19-cu maddəsinə əsasən, səyyar sosial xidmətlər Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydaya uyğun olaraq göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 25 noyabr 2021-cü il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1216)
+2. 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 954)
+3. 16 iyul 2024-cü il tarixli 145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 iyul 2024-cü il, “Azərbaycan” qəzeti, 17 iyul 2024-cü il, № 148, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 804)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”na yeni məzmunda 1.7 – 1.9-cu bəndlər əlavə edilmişdir.
 [^2]: 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”nın 4.2-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.2. | çağırışçılara müddətli həqiqi hərbi xidməti hansı hərbi hissədə keçdikləri barədə məlumat verilməsi
 [^3]: 16 iyul 2024-cü il tarixli 145 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”na yeni məzmunda 5.2-1-ci bənd əlavə edilmişdir.
+[^4]: 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”nın 5.4-cü bəndində “əbədiləşdirməsi” sözü “əbədiləşdirilməsi” sözü ilə əvəz edilmişdir.
+[^5]: 18 iyul 2023-cü il tarixli 2229 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”nın 6-cı hissəsində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
+[^6]: 24 noyabr 2021-cü il tarixli 1478 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərində göstərilən xidmətlərin və həmin xidmətləri göstərən dövlət orqanlarının (qurumlarının) siyahısı”nın 7-ci hissəsi ləğv edilmişdir.
