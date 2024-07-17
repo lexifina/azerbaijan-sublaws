@@ -1,4 +1,4 @@
-"Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları"nın təsdiq edilməsi haqqında
+"Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları"nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "Dərman vasitələri haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2007-ci il 6 fevral tarixli 528 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır :
 1. "Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları" təsdiq edilsin (əlavə olunur).
@@ -12,7 +12,7 @@ QAYDALARI
 ÜMUMİ MÜDDƏALAR
 1.1. Bu Qaydalar "Dərman vasitələri haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2007-ci il 6 fevral 528 nömrəli Fərmanının 1.3-cü bəndinə əsasən hazırlanmışdır və Azərbaycan Respublikasına idxal edilən, Azərbaycan Respublikasında istehsal olunan dərman vasitələrinin dövlət qeydiyyatına alınması və dövlət reyestrinin aparılması qaydalarını müəyyən edir.
 1.2. Bu Qaydalar xəstəliklərin diaqnostikası, profilaktikası və müalicəsi məqsədilə istifadə edilən tibb vasitələrinə (tibbi cihazlara, məmulatlara, əşya və materiallara, alət və avadanlıqlara, tibbi reaktiv və optik ləvazimatlara) şamil edilmir.
-1.3. "Dərman vasitələri haqqında" Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş xüsusi hallar istisna olmaqla, dərman vasitələri Azərbaycan Respublikasının Səhiyyə Nazirliyi və ya onun səlahiyyət verdiyi qurumu (bundan sonra-Səhiyyə Nazirliyi) tərəfindən dövlət qeydiyyatına alındıqdan sonra Azərbaycan Respublikasının dərman vasitələrinin reyestrinə daxil edilir və onların üzərinə nəzarət markası yapışdırıldıqdan sonra Azərbaycan Respublikasının ərazisinə idxalına, Azərbaycan Respublikasının ərazisində istehsalına, satışına, tibbdə istifadəsinə icazə verilir.[^1]
+1.3. "Dərman vasitələri haqqında" Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş xüsusi hallar istisna olmaqla, dərman vasitələri Azərbaycan Respublikasının Səhiyyə Nazirliyi və ya onun səlahiyyət verdiyi qurumu (bundan sonra-Səhiyyə Nazirliyi) tərəfindən dövlət qeydiyyatına alındıqdan sonra Azərbaycan Respublikasının dərman vasitələrinin reyestrinə daxil edilir və onların üzərinə nəzarət markası yapışdırıldıqdan sonra Azərbaycan Respublikasının ərazisinə idxalına, Azərbaycan Respublikasının ərazisində istehsalına, satışına, tibbdə istifadəsinə icazə verilir.[^2]
 1.4. "Dərman vasitələri haqqında" Azərbaycan Respublikası Qanununa uyğun olaraq aşağıdakı dərman vasitələri dövlət qeydiyyatına alınır:
 1.4.1. orijinal dərman vasitələri;
 1.4.2. dərman vasitələrinin analoqları (generikləri );
@@ -21,7 +21,7 @@ QAYDALARI
 1.4.5. dərman vasitələrinin istehsalında təsiredici maddə kimi istifadə olunan dərman maddələri (dərman substansiyaları).
 1.5. Dövlət qeydiyyatına alınmış dərman vasitələrinin qeydiyyat sənədlərində əks olunan məlumatlarda hər hansı dəyişiklik edilərsə, həmin dəyişikliklər dövlət qeydiyyatına alınır.
 1.6. Əvvəl qeydiyyata alınmış dərman vasitələrinin qeydiyyat sənədlərində olan məlumatlarda edilmiş dəyişikliklərin dövlət qeydiyyatına alınması barədə bu Qaydaların 3.7-ci bəndində müəyyən edilmiş müddətdə və qaydada müraciət edilmədikdə, həmin dərman vasitələrinin dövlət qeydiyyatı etibarsız hesab olunur.
-1.7. Dərman vasitələrinin və maddələrinin dövlət qeydiyyatı, o cümlədən yenidən dövlət qeydiyyatı və onların qeydiyyat sənədlərində dəyişikliklərin dövlət qeydiyyatı üçün “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu ödənilir.[^2]
+1.7. Dərman vasitələrinin və maddələrinin dövlət qeydiyyatı, o cümlədən yenidən dövlət qeydiyyatı və onların qeydiyyat sənədlərində dəyişikliklərin dövlət qeydiyyatı üçün “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu ödənilir.[^3]
 2. ƏSAS ANLAYIŞLAR
 Bu Qaydalarda aşağıdakı anlayışlardan istifadə olunmuşdur:
 2.1. dərman vasitələrinin dövlət qeydiyyatı - tibbi praktikada istifadə məqsədilə dərman vasitələrinin müvafiq sənədlər əsasında ekspertizası və (və ya) aparılmış sınaqların nəticələrinə görə Azərbaycan Respublikasında sənaye üsulu ilə istehsalına, idxalına və tətbiqinə icazə verilməsini və müəyyən olunmuş qaydada uçota alınmasını nəzərdə tutan tədbirlər sistemi;
@@ -35,7 +35,7 @@ Bu Qaydalarda aşağıdakı anlayışlardan istifadə olunmuşdur:
 2.9. Azərbaycan Respublikasının qeydiyyata alınmış dərman vasitələrinin reyestri - Azərbaycan Respublikasının ərazisinə idxalına, Azərbaycan Respublikasının ərazisində istehsalına, satışına və tibbdə tətbiqinə icazə verilən dərman vasitələrinin məlumat bankı;
 2.10. "OTC" (over the counter) kateqoriyalı dərman vasitələri - həkim resepti olmadan buraxılan dərman vasitələri;
 2.11. təsiredici maddə - dərman vasitələrinin istehsalında istifadə olunan əsas dərman maddəsi (dərman substansiyası);
-2.12. qeydiyyat sənədi - dərman vasitələrinin dövlət qeydiyyatı üçün ərizəçi tərəfindən təqdim olunan dərman vasitələrinin təhlükəsizliyini, effektivliyini və keyfiyyətini təsdiq edən sənədlər toplusu.[^3]
+2.12. qeydiyyat sənədi - dərman vasitələrinin dövlət qeydiyyatı üçün ərizəçi tərəfindən təqdim olunan dərman vasitələrinin təhlükəsizliyini, effektivliyini və keyfiyyətini təsdiq edən sənədlər toplusu.[^4]
 DÖVLƏT QEYDİYYATI ÜÇÜN MÜRACİƏT EDİLMƏSİ QAYDASI
 3.1. Qeydiyyat müddəti bitmiş dərman vasitələrinin qeydiyyata alınması və həmçinin əvvəllər qeydiyyata alınmış dərman vasitələrinin qeydiyyat sənədlərində olan məlumatlarda baş vermiş dəyişikliklərin qeydiyyata alınması məqsədilə istehsalçının müvəkkil etdiyi şəxs (bundan sonra-ərizəçi) Səhiyyə Nazirliyinə məktubla müraciət edir.
 3.2. Ərizəçi səlahiyyətlərini təsdiq edən etibarnaməni Səhiyyə Nazirliyinə təqdim etməlidir.
@@ -303,7 +303,7 @@ XARİCİ DÖVLƏTDƏ İSTEHSAL OLUNAN DƏRMAN VASİTƏSİNİN AZƏRBAYCAN RESPUB
 4.2. hazır dərman vasitəsinin keyfiyyətinə nəzarət üzrə normativ sənədlər;
 4.3. istehsalçı tərəfindən təsdiqlənmiş dərman substansiyasına və hazır dərman vasitəsinə verilən keyfiyyət sertifikatlarının nümunələri (bir seriyaya).
 5. Dərman vasitəsinin istifadəsi üçün təlimat.
-6. Qablaşdırmanın Azərbaycan, türk, rus və ya ingilis dilində markalanmasının və istifadəsinə aid təlimatın Azərbaycan dilində nümunələri (kağız və elektron daşıyıcısında). [^4]
+6. Qablaşdırmanın Azərbaycan, türk, rus və ya ingilis dilində markalanmasının və istifadəsinə aid təlimatın Azərbaycan dilində nümunələri (kağız və elektron daşıyıcısında). [^5]
 7. Qeydiyyat qovluğunda 5 il ərzində dəyişiklik aparılmaması haqqında arayış-sübut. Əgər dəyişiklik edilmişdirsə, həmin sənədin yeni bölməsi təqdim olunur.
 8. Klinik sınaqların sənədləri: dərman vasitəsinin klinik tətbiqi və təhlükəsizliyi haqqında sonuncu 5 il ərzində alınan məlumat və hesabat.
  | "Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları"na 7 nömrəli ƏLAVƏ
@@ -317,7 +317,7 @@ XARİCİ DÖVLƏTDƏ İSTEHSAL OLUNAN DƏRMAN VASİTƏSİNİN AZƏRBAYCAN RESPUB
 6. 5 il ərzində dərman vasitəsinin klinik tətbiqi və təhlükəsizliyi haqqında əldə edilmiş yeni məlumat və hesabat.
 "Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları"na 8 nömrəli ƏLAVƏ
 DƏRMAN VASİTƏSİNİN MARKALANMASINA OLAN TƏLƏBLƏRİN SİYAHISI
-1. *Yekun qablaşdırmada, o olmadıqda, ilkin qablaşdırmada (etiketdə) aşağıdakı məlumatlar Azərbaycan, türk, rus və ya ingilis dilində göstərilməlidir: [^5]
+1. *Yekun qablaşdırmada, o olmadıqda, ilkin qablaşdırmada (etiketdə) aşağıdakı məlumatlar Azərbaycan, türk, rus və ya ingilis dilində göstərilməlidir: [^6]
 - istehsalçının adı, ölkə, ünvanı, onun ticarət nişanı;
 - dərman vasitəsinin ticarət (patentləşdirilmiş) adı;
 - dərman vasitəsinin beynəlxalq (patentləşdirilməmiş) adı;
@@ -410,10 +410,13 @@ Qeyd: Bu Qaydaların əlavələrinin "OTC" kateqoriyalı dərman vasitələri ü
 1. 12 iyul 2013-cü il tarixli 178 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 14 iyul 2013-cü il, № 152, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 07, maddə 875)
 2. 16 dekabr 2016-cı il tarixli 513 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 dekabr 2016-cı il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 12, maddə 2232)
 3. 13 mart 2019-cu il tarixli 89 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 mart 2019-cu il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 523)
+4. 15 aprel 2022-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 407)
+5. 17 iyul 2024-cü il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyul 2024-cü il, “Xalq” qəzeti, 20 iyul 2024-cü il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 906)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 12 iyul 2013-cü il tarixli 178 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları”nın 1.3-cü bəndinə “və onların” sözlərindən sonra “üzərinə nəzarət markası yapışdırıldıqdan sonra” sözləri əlavə edilmişdir.
-[^2]: 15 aprel 2022-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları”na yeni məzmunda 1.7-ci bənd əlavə edilmişdir.
-[^3]: 13 mart 2019-cu il tarixli 89 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları”nın 2.12-ci, 4.4-cü, 6.1-ci bəndlərində və 8.1.4-cü, 8.1.5-ci yarımbəndlərində ismin müvafiq hallarında “səmərəlilik” sözü ismin müvafiq hallarında “effektivlik” sözü ilə əvəz edilmişdir.
-[^4]: 16 dekabr 2016-cı il tarixli 513 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6 nömrəli əlavə - “Xarici dövlətdə istehsal olunan dərman vasitəsinin Azərbaycan Respublikasında yenidən dövlət qeydiyyatına alınması üçün təqdim olunan sənədlərin siyahısı (qeydiyyat sənədləri)”nın 6-cı hissəsinə “Qablaşdırmanın Azərbaycan,” sözlərindən sonra “türk,” sözü əlavə edilmişdir.
-[^5]: 16 dekabr 2016-cı il tarixli 513 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8 nömrəli əlavə - “Dərman vasitəsinin markalanmasına olan tələblərin siyahısı”nın 1-ci hissəsinə “Azərbaycan,” sözündən sonra “türk,” sözü əlavə edilmişdir.
+[^1]: 17 iyul 2024-cü il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv edişmişdir.
+[^2]: 12 iyul 2013-cü il tarixli 178 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları”nın 1.3-cü bəndinə “və onların” sözlərindən sonra “üzərinə nəzarət markası yapışdırıldıqdan sonra” sözləri əlavə edilmişdir.
+[^3]: 15 aprel 2022-ci il tarixli 160 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları”na yeni məzmunda 1.7-ci bənd əlavə edilmişdir.
+[^4]: 13 mart 2019-cu il tarixli 89 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin dövlət qeydiyyatına alınması və reyestrinin aparılması Qaydaları”nın 2.12-ci, 4.4-cü, 6.1-ci bəndlərində və 8.1.4-cü, 8.1.5-ci yarımbəndlərində ismin müvafiq hallarında “səmərəlilik” sözü ismin müvafiq hallarında “effektivlik” sözü ilə əvəz edilmişdir.
+[^5]: 16 dekabr 2016-cı il tarixli 513 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6 nömrəli əlavə - “Xarici dövlətdə istehsal olunan dərman vasitəsinin Azərbaycan Respublikasında yenidən dövlət qeydiyyatına alınması üçün təqdim olunan sənədlərin siyahısı (qeydiyyat sənədləri)”nın 6-cı hissəsinə “Qablaşdırmanın Azərbaycan,” sözlərindən sonra “türk,” sözü əlavə edilmişdir.
+[^6]: 16 dekabr 2016-cı il tarixli 513 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8 nömrəli əlavə - “Dərman vasitəsinin markalanmasına olan tələblərin siyahısı”nın 1-ci hissəsinə “Azərbaycan,” sözündən sonra “türk,” sözü əlavə edilmişdir.
