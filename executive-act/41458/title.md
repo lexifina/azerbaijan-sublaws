@@ -5,7 +5,7 @@ Bakı şəhəri 30 yanvar 2019-cu il
 “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdarəsi haqqında Əsasnamə”nin təsdiq edilməsi barədə
 Azərbaycan Respublikası Prezidentinin 2012-ci il 4 iyun tarixli 646 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə”nin 5.6.3-cü və 5.11.5-ci yarımbəndlərini rəhbər tutaraq Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyası
 QƏRARA ALIR:
-1. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
+1. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).[^1]
 2. “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi təminat şöbəsi haqqında Əsasnamə”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının 2017-ci il 23 avqust tarixli 100/04/001 nömrəli qərarının 1-ci hissəsi ləğv edilsin.
 3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 4. Qərar aidiyyəti üzrə göndərilsin.
@@ -15,7 +15,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdar�
 Ə S A S N A M Ə
 1. Ümumi müddəalar
 1.1. Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdarəsi (bundan sonra – İdarə) Azərbaycan Respublikası Dövlət Gömrük Komitəsinin (bundan sonra – Komitə) aparatının müstəqil struktur bölməsidir.
-1.2. İdarə öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının Gömrük Məcəlləsini, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin 4 iyun 2012-ci il tarixli 646 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə”ni, Azərbaycan Respublikasının digər normativ hüquqi aktlarını, Komitənin kollegiyasının qərarlarını, Azərbaycan Respublikası Dövlət Gömrük Komitəsi sədrinin (bundan sonra - Komitə sədri) qərar, əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
+1.2. İdarə öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının Gömrük Məcəlləsini, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin 4 iyun 2012-ci il tarixli 646 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə”ni, Azərbaycan Respublikasının digər normativ hüquqi aktlarını, Komitənin kollegiyasının qərarlarını, Azərbaycan Respublikası Dövlət Gömrük Komitəsi sədrinin (bundan sonra – Komitə sədri) qərar, əmr və sərəncamlarını və bu Əsasnaməni rəhbər tutur.
 1.3. İdarə fəaliyyətini Komitənin aparatının, onun sisteminə daxil olan gömrük orqanlarının və qurumlarının struktur bölmələri, hüquq mühafizə və digər dövlət qurumları, habelə yerli özünüidarə orqanları ilə əlaqəli həyata keçirir.
 1.4. İdarə fəaliyyətini insan və vətəndaş hüquqları və azadlıqlarına hörmət, qanunçuluq və humanizm prinsipləri əsasında qurur.
 2. İdarənin fəaliyyət istiqamətləri
@@ -54,7 +54,7 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdar�
 4.1.1. fəaliyyətinə dair aidiyyəti dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə, o cümlədən Komitənin aparatının müvafiq struktur bölmələrinə, onun sisteminə daxil olan gömrük orqanlarına və qurumlarına zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
 4.1.2. müstəqil ekspertləri və mütəxəssisləri öz fəaliyyətinə cəlb etmək;
 4.1.3. gömrük işinin inkişaf proseslərini nəzərə almaqla Komitə rəhbərliyi qarşısında gömrük qanunvericiliyinin təkmilləşdirilməsi təşəbbüsü ilə çıxış etmək;
-4.1.4. Komitənin aparatının, onun strukturuna daxil olan gömrük orqanlarının və tabeliyində olan digər qurumların, həmçinin Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin fəaliyyətində qanunçuluğun möhkəmləndirilməsi məqsədi ilə təkliflər hazırlamaq;[^1]
+4.1.4. Komitənin aparatının, onun strukturuna daxil olan gömrük orqanlarının və tabeliyində olan digər qurumların, həmçinin Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin fəaliyyətində qanunçuluğun möhkəmləndirilməsi məqsədi ilə təkliflər hazırlamaq;[^2]
 4.1.5. İdarənin fəaliyyət istiqamətlərinə uyğun olaraq həyata keçirilmiş işin təkmilləşdirilməsinə dair təkliflər vermək;
 4.1.6. müvafiq sahədə Komitənin vəzifəli şəxslərinin və tabeliliyində olan qurumların işçilərinin peşə hazırlığının və ixtisaslarının artırılması üçün təkliflər vermək;
 4.1.7. vəzifələrinin icrası ilə əlaqədar Komitənin Əsasnaməsində nəzərdə tutulmuş digər hüquqları həyata keçirmək.
@@ -130,6 +130,8 @@ Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdar�
 5.13.6. xidməti fəaliyyətlə bağlı Komitə rəhbərliyinin və bölmə rəisinin digər tapşırıqlarını yerinə yetirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 avqust 2023-cü il tarixli 3-33/3-2-000001/2023 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308280001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2023-cü il)
+2. 5 iyul 2024-cü il tarixli 3-33/000004K nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407050004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 iyul 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 28 avqust 2023-cü il tarixli 3-33/3-2-000001/2023 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308280001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdarəsi haqqında Əsasnamə”nin 4.1.4-cü yarımbəndindən “, həmçinin Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin” sözləri çıxarılmışdır.
+[^1]: 5 iyul 2024-cü il tarixli 3-33/000004K nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407050004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 iyul 2024-cü il) ilə Qərarın 1-ci hissəsi ləğv edilmişdir.
+[^2]: 28 avqust 2023-cü il tarixli 3-33/3-2-000001/2023 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308280001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2023-cü il) ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Hüquqi Təminat İdarəsi haqqında Əsasnamə”nin 4.1.4-cü yarımbəndindən “, həmçinin Naxçıvan Muxtar Respublikasının Dövlət Gömrük Komitəsinin” sözləri çıxarılmışdır.
