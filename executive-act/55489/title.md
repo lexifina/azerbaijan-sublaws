@@ -51,4 +51,10 @@ QAYDALARI
 3.4. Müəllimlərin yerdəyişməsində ilk növbədə şəhid ailəsinin üzvü olan namizədlərə üstünlük verilir.
 3.5. Yerdəyişmənin nəticələri barədə məlumat müəllimlərin “Şəxsi kabinet”inə göndərilir.
 4. İşə qəbul və yerdəyişmə müsabiqəsinin nəticələri
-İşə qəbul və yerdəyişmə müsabiqəsindən müvəffəqiyyətlə keçmiş namizədlərin siyahısı əmək münasibətlərinin rəsmiləşdirilməsi üçün Nazirlik yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin yerli bölmələrinə göndərilir.
+İşə qəbul və yerdəyişmə müsabiqəsindən müvəffəqiyyətlə keçmiş namizədlərin siyahısı əmək münasibətlərinin rəsmiləşdirilməsi üçün Nazirlik yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin yerli bölmələrinə və Naxçıvan Muxtar Respublikasının Təhsil Nazirliyinə göndərilir.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 8 iyul 2024-cü il tarixli KQ-09 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407080009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 iyul 2024-cü il)
+2. 14 mart 2025-ci il tarixli KQ-03 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202503140003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 8 iyul 2024-cü il tarixli KQ-09 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407080009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 iyul 2024-cü il) ilə “Müəllimlərin işə qəbulu və yerdəyişməsi Qaydaları”nın 4-cü hissəsində “yerli bölmələrinə” sözlərindən sonra “və Naxçıvan Muxtar Respublikasının Təhsil Nazirliyinə” sözləri əlavə edilmişdir.
