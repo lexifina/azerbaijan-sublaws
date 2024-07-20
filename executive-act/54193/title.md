@@ -3,13 +3,13 @@ QƏRAR
 № 3-46/3-2-4KQ/23
 Bakı şəhəri «2» may 2023-cü il
 “Mehmanxanaların (hotellərin) ulduz kateqoriyaları üzrə qiymətləndirmə meyarları”nın təsdiq edilməsi haqqında
-“Turizm haqqında” Azərbaycan Respublikasının 2021-ci il 27 dekabr tarixli 448-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 18 fevral 2022-ci il tarixli 1601 nömrəli Fərmanının 2.2-ci bəndinin icrasının təmin edilməsi məqsədi ilə “Azərbaycan Respublikası Prezidentinin 21 sentyabr 2018-ci il tarixli 278 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.30-3 və 5.9.2-ci yarımbəndlərini rəhbər tutaraq, Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyası
+“Turizm haqqında” Azərbaycan Respublikasının 2021-ci il 27 dekabr tarixli 448-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 18 fevral 2022-ci il tarixli 1601 nömrəli Fərmanının 2.2-ci bəndinin icrasının təmin edilməsi məqsədi ilə Azərbaycan Respublikası Prezidentinin 21 sentyabr 2018-ci il tarixli 278 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.30-3 və 5.9.2-ci yarımbəndlərini rəhbər tutaraq, Azərbaycan Respublikasının Dövlət Turizm Agentliyinin Kollegiyası
 qərara alır:
 1. “Mehmanxanaların (hotellərin) ulduz kateqoriyaları üzrə qiymətləndirmə meyarları” təsdiq edilsin (əlavə olunur).
 2. Qərar qəbul edildiyi gündən 3 (üç) gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
 3. Qərarın icrasına nəzarəti öz üzərimdə saxlayıram.
 Kollegiyanın sədri Fuad Nağıyev
- | Azərbaycan Respublikası Dövlət Turizm Agentliyinin Kollegiyasının 2023-ci il “2” may tarixli 3-46/3-2-4KQ/23 nömrəli Qərarı ilə təsdiq edilmişdir.
+ | Azərbaycan Respublikası Dövlət Turizm Agentliyinin Kollegiyasının 2023-ci il 2 may tarixli 3-46/3-2-4KQ/23 nömrəli Qərarı ilə təsdiq edilmişdir.
 Mehmanxanaların (hotellərin) ulduz kateqoriyaları üzrə qiymətləndirmə
 MEYARLARI
 1. Ümumi müddəalar
@@ -259,7 +259,7 @@ Səhər yeməyi | 197 | Səhər yeməyi ərazisi | 1 | M | M | M | M | M
 200 | Personal tərəfindən xidmət göstərilən səhər yeməyi bufeti və ya ekvivalent səhər yeməyi menyusu | 10 |  |  |  | M | M
 201 | Nömrəyə çatdırma xidməti ilə səhər yeməyi menyusu | 5 |  |  |  |  | M
 Qida xidməti | 202 | Allergiyaya həssas qonaqlara uyğun qida məhsulları (qlutensiz, laktozsuz və s.) | 3
-203 | Regional/milli xüsusiyyətlərə malik, ərzaqlarının əksər hissəsinin regiondan idxal edildiyi yeməklər | 5
+203 | Regional/milli xüsusiyyətlərə malik, tərkibindəki qida məhsullarının əksər hissəsinin regiondan idxal edildiyi yeməklər[^1] | 5
 204 | 16 saat ərzində nömrəyə çatdırma xidməti vasitəsilə qida təklifi | 10 |  |  |  | M
 205 | 24 saat ərzində nömrəyə çatdırma xidməti vasitəsilə qida təklifi | 15 |  |  |  |  | M
 206 | Restoran | Hər bir restoran üçün 5, bu meyar üzrə cəmi 10 bal | M | M | M
@@ -354,7 +354,7 @@ III. Qış turizmi ilə əlaqədar xidmətlər təqdim edən rezort mehmanxanala
 4.2. Daha yüksək ulduz dərəcəsinin minimal bal miqdarını toplayan, lakin həmin ulduz dərəcəsinin təyin edilməsi üçün məcburi meyarlara uyğun olmayan mehmanxanaya əlavə olaraq üstünlük (superior) dərəcəsi təyin edilir.
 4.3. Ulduz dərəcəsi və superior dərəcəsinin təyin edilməsi üçün bal tələbi aşağıdakı cədvəldə göstərilmişdir:
 Cədvəl 4
-Ulduz dərəcəsinin işarəsi | Məcburi meyarların (M) sayı | Minimal bal tələbi | Superior dərəcəsi üzrə bal tələbi
+Ulduz dərəcəsinin işarəsi | Məcburi Meyarların (M) sayı | Minimal bal tələbi | Superior dərəcəsi üzrə bal tələbi
 1* | 51 | 95 | 180
 2* | 58 | 180 | 270
 3* | 80 | 270 | 410
@@ -364,3 +364,8 @@ Ulduz dərəcəsinin işarəsi | Məcburi meyarların (M) sayı | Minimal bal t�
 4.4.1. Meyar üzrə bal mehmanxananın həmin meyar üzrə tələblərə tam uyğunluğu müəyyən edildiyi halda verilir. Meyara qismən uyğunluq müəyyən edildiyi halda həmin meyar üzrə bal verilmir.
 4.4.2. Ulduz kateqoriyasının müəyyən edilməsi üçün mehmanxananın yerləşdiyi binada yerində qiymətləndirmə aparılmalı və nəticə aktlaşdırılmalıdır.
 4.4.3. Eyni sahibkarlıq subyekti tərəfindən idarə olunan və müxtəlif ünvanlarda eyni ad ilə fəaliyyət göstərən mehmanxanaların hər birinin yerləşdiyi binalarda ayrı-ayrılıqda qiymətləndirmə aparılmalı və sertifikatlaşdırılmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 iyul 2024-cü il tarixli 3-46/3-2-5KQ/24 nömrəli Azərbaycan Respublikası Dövlət Turizm Agentliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407106325, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 iyul 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 iyul 2024-cü il tarixli 3-46/3-2-5KQ/24 nömrəli Azərbaycan Respublikası Dövlət Turizm Agentliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407106325, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 iyul 2024-cü il) ilə “Mehmanxanaların (hotellərin) ulduz kateqoriyaları üzrə qiymətləndirmə meyarları”ın 3-cü hissəsində “Cədvəl 2” üzrə 203 sıra nömrəli meyarda “ərzaqlarının” sözləri “tərkibindəki qida məhsullarının” sözləri ilə əvəz edilmişdir.
