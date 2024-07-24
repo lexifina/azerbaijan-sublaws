@@ -18,7 +18,7 @@ QAYDASI
 2. Vəsaitdən istifadə istiqamətləri
 2.1. Nazirlik və Agentlik tərəfindən vəsaitdən aşağıdakı istiqamətlər üzrə istifadə olunur:
 2.1.1. parklanma yerlərinin idarə olunması və saxlanılması (kommunal, mühafizə, təsərrüfat və rabitə xərcləri);
-2.1.2. parklanma ilə əlaqədar yol infrastrukturu xərclərinin ödənilməsi, maddi və qeyri-maddi aktivlərin, o cümlədən parkomatların, foto və ya video qeydiyyat funksiyalarına malik xüsusi texniki vasitələrin alınması və onların yararlı vəziyyətdə saxlanılması;
+2.1.2. parklanma ilə əlaqədar yol infrastrukturu xərclərinin ödənilməsi, maddi və qeyri-maddi aktivlərin, o cümlədən parkomatların, foto və ya video qeydiyyat funksiyalarına malik xüsusi texniki vasitələrin alınması və onların yararlı vəziyyətdə saxlanılması;[^1]
 2.1.3. parklanma ilə əlaqədar tətbiqlərin yaradılması və onların saxlanılması;
 2.1.4. parklanma ilə bağlı maarifləndirmə və təbliğat işləri;
 2.1.5. nəqliyyat vasitələrinin saxlanılması üçün balanslarında olan qaraj və duracaqların idarə olunması və saxlanılması;
@@ -31,3 +31,8 @@ QAYDASI
 3.1. Vəsaitdən istifadəyə dair rüblük hesabatlar artan yekunla tərtib edilir. Rüblük hesabat hər rübdən sonrakı ayın 20-dən gec olmayaraq, Nazirlik tərəfindən, Bakı şəhərinin inzibati ərazisi üzrə isə Agentlik tərəfindən Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edilir.
 3.2. Agentliyin hesabına köçürülən vəsaitin uçotu “Mühasibat uçotu haqqında” Azərbaycan Respublikası Qanununun 12-1-ci maddəsinə uyğun olaraq həyata keçirilir.
 3.3. Bu Qaydada büdcədənkənar vəsaitdən istifadə ilə bağlı nəzərdə tutulmayan digər məsələlər Azərbaycan Respublikasının dövlət büdcəsindən maliyyələşən idarə və təşkilatların büdcədənkənar vəsaitləri haqqında Əsasnaməyə uyğun olaraq həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+24 iyul 2024-cü il tarixli 156 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2024-cü il, “Azərbaycan” qəzeti, 25 iyul 2024-cü il, № 155, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 815)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 iyul 2024-cü il tarixli 156 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Nəqliyyat vasitələrinin ödənişli parklanmasından daxil olan vəsaitdən istifadə Qaydası”nın 2.1.2-ci yarımbəndindən “parkomatların,” sözü çıxarılmışdır.
