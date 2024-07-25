@@ -123,7 +123,7 @@ Dövlət informasiya sistemlərinin və ehtiyatlarının formalaşdırılması, 
 2.11.2. digər işçilər;
 2.11.3. istifadəçilər.
 2.12. Qurum tərəfindən dövlət informasiya ehtiyatının və sisteminin nüsxələnməsi (backup) üzrə strategiya müəyyən edilməlidir.
-2.13. Dövlət informasiya ehtiyatının və sisteminin formalaşdırılması zamanı Elektron Hökumət İnformasiya Sistemi (bundan sonra – EHİS) vasitəsilə inteqrasiya imkanı təmin edilməlidir.
+2.13. Dövlət informasiya ehtiyatının və sisteminin formalaşdırılması və istismarı zamanı Azərbaycan Respublikası Prezidentinin “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” 2018-ci il 12 sentyabr tarixli 263 nömrəli, “Dövlət orqanları (qurumları) arasında sənəd mübadiləsinin elektronlaşdırılması haqqında” 2023-cü il 1 avqust tarixli 2279 nömrəli və “Dövlət orqanlarında (qurumlarında) normayaratma fəaliyyətinin təkmilləşdirilməsi və bundan irəli gələn bir sıra məsələlərin tənzimlənməsi haqqında” 2023-cü il 6 oktyabr tarixli 2328 nömrəli fərmanlarına uyğun olaraq, Elektron Hökumət İnformasiya Sistemi (bundan sonra – EHİS), EHİS-in Rəqəmsal Sənəd Dövriyyəsi altsistemi (elektron sənəd dövriyyəsi sistemlərinə münasibətdə) və “Normativ hüquqi aktlar” informasiya sisteminə (normayaratma fəaliyyətinin elektron qaydada həyata keçirilməsinə münasibətdə) inteqrasiya imkanı təmin edilməlidir.[^1]
 3. Dövlət informasiya ehtiyatının və sisteminin aparılması
 3.1. Qurum tərəfindən dövlət informasiya ehtiyatının və sisteminin inkişaf strategiyası hazırlanmalıdır.
 3.2. Dövlət informasiya ehtiyatının və sisteminin istifadəçiləri, habelə aşağıda qeyd edilən texnoloji avadanlıqları və proqram təminatları üzrə təhlükəsizlik qaydaları hazırlanmalıdır:
@@ -229,3 +229,10 @@ Dövlət informasiya sistemlərinin və ehtiyatlarının formalaşdırılması, 
 5.6. arxivləşdirilmə məlumatlarının arxitekturası müəyyən edilməlidir.
 5.7. Arxivlərdən məlumatların axtarılması və oxunması təmin edilməlidir.
 5.8. Dövlət informasiya sistemlərinin və ehtiyatlarının aparılması, inteqrasiyası və arxivləşdirilməsi ilə bağlı texniki tələblər qurum tərəfindən təmin edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 iyul 2024-cü il tarixli 3-27/3-7-11/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407153711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 iyul 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 iyul 2024-cü il tarixli 3-27/3-7-11/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407153711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 iyul 2024-cü il) ilə “Dövlət informasiya sistemlərinin və ehtiyatlarının formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi ilə bağlı texniki tələblər”in 2.13-cü bəndi yeni redaksiyada verimişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.13. Dövlət informasiya ehtiyatının və sisteminin formalaşdırılması zamanı Elektron Hökumət İnformasiya Sistemi (bundan sonra – EHİS) vasitəsilə inteqrasiya imkanı təmin edilməlidir.
