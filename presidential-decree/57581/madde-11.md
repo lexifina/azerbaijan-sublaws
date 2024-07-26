@@ -1,0 +1,3 @@
+Maddə 11
+Konfidensiallıq
+Bu Saziş çərçivəsində mübadilə edilən məlumatlar və həyata keçirilən əməkdaşlığın yekunları və ya nəticələri konfidensial saxlanılır. Tərəflərdən biri bu Saziş çərçivəsində mübadilə edilmiş məlumatı, həyata keçirilən əməkdaşlığın yekunlarını və ya nəticələrini üçüncü tərəflə bölüşmək istərsə, digər Tərəfin əvvəlcədən yazılı razılığı alınmalıdır. Bu Sazişin ləğv edilməsindən və ya müddətinin başa çatmasından asılı olmayaraq, Tərəflər arasında yazılı şəkildə başqa hal razılaşdırılmayıbsa, Tərəflər hər hansı vaxt məhdudiyyəti olmadan bu maddənin şərtləri və öhdəliklərinə əməl etməyə davam edəcəklər.
