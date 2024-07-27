@@ -5,7 +5,7 @@ Bakı şəhəri | 22 sentyabr 2021-ci il
 "Ümumi risklərin idaraedilməsi Qaydaları"nın təsdiq edilməsi barədə
 Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyası Azərbaycan Respublikası Prezidentinin 2012-ci il 4 iyun tarixli 646 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Dövlət Gömrük Komitəsi haqqında Əsasnamə"nin 5.11-ci bəndinə əsasən.
 QƏRARA ALIR:
-1. "Ümumi risklərin idarəedilməsi Qaydararı" təsdiq edilsin (əlavə olunur).
+1. "Ümumi risklərin idarəedilməsi Qaydararı" təsdiq edilsin (əlavə olunur). [^1]
 2. "Ümumi risklərin idaraedilməsi Qaydaları"nın təsdiq edilməsi barədə Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının 4 may 2015-ci il tarixli 1000/03/001 nömrəli qərarı ləğv edilsin.
 3. Hüquqi Təminat idarəsi (Sənan Muxtarov) Qaydaların 3 (üç) gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxiledilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim olunmasını təmin etsin.
 4. Qarar aidiyyəti üzrə göndərilsin.
@@ -52,7 +52,7 @@ yetirilməməsi ehtimalı;
 3.1. Risklərin səmərəli idarə edilməsi məqsədilə gömrük əməkdaşlarının məsuliyyət dərəcəsi və hesabatlılıq hədləri müəyyən edilir. Risklərin idarəolunmasında iştirak edən hər bir gömrük əməkdaşı məsuliyyət dərəcəsindən və idarəetmə səviyyəsindən asılı olmayaraq riskləri bu Qaydalarda nəzərdə tutulmuş prosesə uyğun müəyyənləşdirir və idarə edir.
 3.2. Risklərin idarəolunması sisteminin təşkilati strukturuna aşağıdakılar daxildir:
 3.2.1. tərkibi Komitə sədri tərəfindən təsdiq olunan Risklərin İdarəolunması Şurası (bundan sonra - Şura). Şura Komitənin risklərin idarəolunması üzrə siyasətini müəyyən edir, strateji baxış və hədəfləri müəyyənləşdirməklə Komitənin fəaliyyətinin maraqlı tərəflərin gözləntilərinə və tələblərinə cavab verən şəkildə qurulması məqsədilə ümumi müşahidəni həyata keçirir;
-3.2.2. risklərinin idarəolunması sisteminin subyektləri – risk meneceri, risk sahibi, risk koordinatoru və nəzarət sahibi. Komitənin struktur bölmələri öz fəaliyyət istiqamətlərinə uyğun risk sahibi, onların tərkibində fəaliyyət göstərən və risk sahibi tərəfindən müəyyən olunmuş məsul vəzifəli şəxslər risk koordinatoru, riskə təsir və nəzarət tədbirlərini bilavasitə, yaxud dolayısı ilə həyata keçirən bütün vəzifəli şəxslər isə nəzarət sahibi hesab olunur. Komitə aparatının struktur bölməsi olan Gömrük Riskləri İdarəsi risk meneceri vəzifələrini icra edir.[^1]
+3.2.2. risklərinin idarəolunması sisteminin subyektləri – risk meneceri, risk sahibi, risk koordinatoru və nəzarət sahibi. Komitənin struktur bölmələri öz fəaliyyət istiqamətlərinə uyğun risk sahibi, onların tərkibində fəaliyyət göstərən və risk sahibi tərəfindən müəyyən olunmuş məsul vəzifəli şəxslər risk koordinatoru, riskə təsir və nəzarət tədbirlərini bilavasitə, yaxud dolayısı ilə həyata keçirən bütün vəzifəli şəxslər isə nəzarət sahibi hesab olunur. Komitə aparatının struktur bölməsi olan Gömrük Riskləri İdarəsi risk meneceri vəzifələrini icra edir.[^2]
 3.3. Risklərin idarəolunması sisteminin subyektlərinin vəzifələri aşağıdakı cədvəldə təsbit olunmuşdur.
 Cədvəl 1 – risklərin idarəolunmasının subyekləri və onların vəzifələri
 4. Risklərin növləri və onların strateji hədəflərlə uzlaşdırılması
@@ -125,6 +125,8 @@ Cədvəl 4 – risklərin əhəmiyyətlilik matrisi
 12.3. Risklərin idarə edilməsi prosesinin hər bir mərhələsinin Vahid Avtomatlaşdırılmış İdarəetmə Sisteminin (bundan sonra VAİS) risklərin idarə edilməsi altsistemi vasitəsilə müvafiq qaydada qeydiyyatı aparılır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 yanvar 2024-cü il tarixli 3-33/3-2-000003/2024 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401220003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2024-cü il)
+2. 12 iyul 2024-cü il tarixli 3-33/000001K nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407120001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 26 iyul 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 22 yanvar 2024-cü il tarixli 3-33/3-2-000003/2024 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401220003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2024-cü il) ilə "Ümumi risklərin idarəedilməsi Qaydaları”nın 3.2.2-ci yarımbəndində “Gömrük Risklərinin İdarəolunması və Audit Baş İdarəsi” sözləri “Gömrük Riskləri İdarəsi” sözləri ilə əvəz olunmuşdur.
+[^1]: 12 iyul 2024-cü il tarixli 3-33/000001K nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407120001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 26 iyul 2024-cü il) ilə 1-ci hissə ləğv edilişdir.
+[^2]: 22 yanvar 2024-cü il tarixli 3-33/3-2-000003/2024 nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401220003, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 fevral 2024-cü il) ilə "Ümumi risklərin idarəedilməsi Qaydaları”nın 3.2.2-ci yarımbəndində “Gömrük Risklərinin İdarəolunması və Audit Baş İdarəsi” sözləri “Gömrük Riskləri İdarəsi” sözləri ilə əvəz olunmuşdur.
