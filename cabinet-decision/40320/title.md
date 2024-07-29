@@ -14,11 +14,11 @@ QAYDASI
 1.3. Müsabiqənin keçirilməsi müddəti (başlama və bitmə tarixi) Fondun Müşahidə Şurası (bundan sonra – Şura) tərəfindən müəyyən edilir.
 2. Əsas anlayışlar
 2.1. Bu Qaydanın məqsədləri üçün aşağıdakı əsas anlayışlardan istifadə edilir:
-2.1.1. yerli layihələr – Azərbaycan Respublikasında dövlət qeydiyyatına alınmış gənclər təşkilatlarının Azərbaycan Respublikasının ərazisində həyata keçirdiyi layihələr (bundan sonra - “A” kateqoriyası);
-2.1.2. beynəlxalq layihələr – ən azı iki xarici ölkədən olan gənclər təşkilatı və beş ölkəni təmsil edən gənclərin iştirakı ilə Azərbaycan Respublikasında dövlət qeydiyyatına alınmış gənclər təşkilatlarının Azərbaycan Respublikasında həyata keçirdiyi, habelə Azərbaycan Respublikasından olan gənclərin iştirakı ilə xarici ölkələrdə həyata keçirilməsi nəzərdə tutulan layihələr (bundan sonra - “B” kateqoriyası);
-2.1.3. fərdi layihələr – 16-29 yaşlarında olan Azərbaycan Respublikası vətəndaşlarının təqdim etdikləri layihələr (bundan sonra - “C” kateqoriyası);
+2.1.1. yerli layihələr – Azərbaycan Respublikasında dövlət qeydiyyatına alınmış gənclər təşkilatlarının Azərbaycan Respublikasının ərazisində həyata keçirdiyi layihələr (bundan sonra – “A” kateqoriyası);
+2.1.2. beynəlxalq layihələr – ən azı iki xarici ölkədən olan gənclər təşkilatı və beş ölkəni təmsil edən gənclərin iştirakı ilə Azərbaycan Respublikasında dövlət qeydiyyatına alınmış gənclər təşkilatlarının Azərbaycan Respublikasında həyata keçirdiyi, habelə Azərbaycan Respublikasından olan gənclərin iştirakı ilə xarici ölkələrdə həyata keçirilməsi nəzərdə tutulan layihələr (bundan sonra – “B” kateqoriyası);
+2.1.3. fərdi layihələr – 16-29 yaşlarında olan Azərbaycan Respublikası vətəndaşlarının təqdim etdikləri layihələr (bundan sonra – “C” kateqoriyası);
 2.1.4. qrant alan – yerli, beynəlxalq və fərdi layihələr çərçivəsində Fonddan maliyyə dəstəyi almaq üçün müraciət edən gənclər və gənclər təşkilatları;
-2.1.5. gənclər - Azərbaycan Respublikası vətəndaşı olan 16-29 yaşında fiziki şəxslər.
+2.1.5. gənclər – Azərbaycan Respublikası vətəndaşı olan 16-29 yaşında fiziki şəxslər.
 3. Qrant maliyyələşdirilməsi ilə bağlı ümumi məsələlər
 3.1. Müsabiqədə yalnız bu Qayda ilə müəyyən edilmiş tələblərə cavab verən gənclər və gənclər təşkilatları iştirak etmək hüququna malikdirlər.
 3.2. Gənclər təşkilatlarının hər qrant müsabiqəsi çərçivəsində müsabiqəyə “A” və ya “B” kateqoriyaları üzrə təqdim etdikləri yalnız 1 layihənin Fond tərəfindən maliyyələşdirilməsinə yol verilir.
@@ -99,6 +99,10 @@ QAYDASI
 7.8. Fond hesabatların yoxlanılması zamanı layihənin icrası və nəticələri barədə daha ətraflı təsəvvür əldə etmək üçün qrant alandan Şuranın müəyyən etdiyi siyahıda göstərilən sənədlərlə yanaşı, əlavə məlumat və (və ya) sənədlər tələb etmək hüququna malikdir.
 7.9. Fond hesabatları yoxladıqdan sonra onları təsdiq edir və bu barədə qrant alanı elektron məktub və digər vasitələrlə məlumatlandırır.
 Qeyd. Bu Qaydada dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 noyabr 2023-cü il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1560)
+2. 29 iyul 2024-cü il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2024-cü il, “Xalq” qəzeti, 2 avqust 2024-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 925)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 3 noyabr 2023-cü il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 1.2-ci bəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
 [^2]: 29 iyul 2024-cü il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”na yeni məzmunda 4.3-1-ci bənd əlavə edilmişdir.
