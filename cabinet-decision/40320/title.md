@@ -35,6 +35,7 @@ QAYDASI
 4.2.3. müraciət edən fiziki şəxsin şəxsiyyətini təsdiq edən sənədin surəti;
 4.2.4. müraciət edən hüquqi şəxs barədə hüquqi şəxslərin dövlət reyestrindən çıxarışın və nizamnaməsinin surəti.
 4.3. Müraciətə əlavə olunan sənədlər elektron qaydada və ya kağız daşıyıcılarda təqdim olunur.
+4.3-1. Müsabiqədə iştirak etmək üçün nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
 4.4. Müsabiqəyə təqdim olunan layihədə aşağıdakılar göstərilir:
 4.4.1. layihənin adı;
 4.4.2. layihənin annotasiyası və açar sözlər;
@@ -52,7 +53,7 @@ QAYDASI
 4.11. Siyasi, xeyriyyə, kommersiya və dini fəaliyyəti nəzərdə tutan layihələr Fond tərəfindən maliyyələşdirilmir.
 5. Layihələrin ekspertizası və qiymətləndirilməsi
 5.1. Müsabiqəyə təqdim olunan bütün layihələr ekspertizadan keçirilir. Ekspertizanın əsas məqsədi təqdim olunmuş layihələrin məzmununun və onların yerinə yetirilməsi imkanlarının qiymətləndirilməsindən və maliyyələşdirilməsinin məqsədəuyğunluğunun müəyyən edilməsindən ibarətdir.
-5.2. Müsabiqəyə təqdim olunan layihələr 30 (otuz) iş günü müddətində ekspertizadan keçirilir və müsabiqənin nəticələri barədə Fondun rəsmi internet saytı və mediada ictimaiyyətə məlumat verilir. [^2]
+5.2. Müsabiqəyə təqdim olunan layihələr 30 (otuz) iş günü müddətində ekspertizadan keçirilir və müsabiqənin nəticələri barədə Fondun rəsmi internet saytı və mediada ictimaiyyətə məlumat verilir. [^3]
 5.3. Layihələrin qiymətləndirmə meyarları və hər qrant müsabiqəsi üzrə mövzuların siyahısı Şura tərəfindən təsdiq edilir.
 5.4. Müsabiqəyə təqdim olunmuş layihələrin ekspertizası iki mərhələdə həyata keçirilir:
 5.4.1. layihələrin ilkin ekspertizası;
@@ -100,4 +101,5 @@ QAYDASI
 Qeyd. Bu Qaydada dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
 
 [^1]: 3 noyabr 2023-cü il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 1.2-ci bəndində “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
-[^2]: 3 noyabr 2023-cü il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 5.2-ci bəndində “digər kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^2]: 29 iyul 2024-cü il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”na yeni məzmunda 4.3-1-ci bənd əlavə edilmişdir.
+[^3]: 3 noyabr 2023-cü il tarixli 397 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclər siyasəti ilə bağlı proqram və layihələrin qrant maliyyələşdirilməsi üzrə müsabiqələrin keçirilməsi Qaydası”nın 5.2-ci bəndində “digər kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
