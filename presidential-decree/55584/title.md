@@ -82,7 +82,7 @@ Azərbaycan Dövlət Su Ehtiyatları Agentliyi haqqında
 3.1.1. Azərbaycan Respublikasının ərazisində yerləşən su təsərrüfatı obyektlərində, hidrotexniki qurğularda, su təchizatı sistemlərində, habelə aidiyyəti dövlət orqanlarının (qurumlarının) iştirakı ilə su obyektlərində monitorinqlərin, dövlət su kadastrının, yerüstü və yeraltı suların dövlət uçotunun aparılmasını təmin etmək;
 3.1.2. su obyektlərindən təyinatına görə istifadə edilməsinə dair monitorinq aparmaq və müvafiq tədbirlər görmək;
 3.1.3. suların vəziyyətinə zərərli təsir edən texniki qurğuların, avadanlığın, müəssisələrin (və ya onların bir hissəsinin) və digər obyektlərin istismara buraxılmasının qadağan edilməsi barədə, habelə onların istismarının məhdudlaşdırılması, dayandırılması və fəaliyyətinin qadağan edilməsi ilə bağlı təkliflər vermək;
-3.1.4. qanunla nəzərdə tutulmuş hallarda və qaydada su obyektlərinin, o cümlədən içməli su təchizatı mənbələrinin sanitariya mühafizə zonaları və dairələrinin rejiminin təyin edilməsi, tabeliyindəki qurum vasitəsilə su təchizatı və kanalizasiya sistemi obyektlərində qanunla nəzərdə tutulmuş sanitariya mühafizə zonalarının yaradılması və ona nəzarətin həyata keçirilməsi ilə bağlı tədbirlər görmək;
+3.1.4. qanunla nəzərdə tutulmuş hallarda və qaydada su obyektlərinin, o cümlədən içməli su təchizatı mənbələrinin sanitariya mühafizə zonaları və dairələrinin rejiminin təyin edilməsi, tabeliyindəki qurum vasitəsilə su təchizatı və kanalizasiya sistemi obyektlərində qanunla nəzərdə tutulmuş sanitariya mühafizə zonalarının yaradılması və ona nəzarətin həyata keçirilməsi ilə bağlı tədbirlər görmək;[^1]
 3.1.5. su mühafizə zonalarının, sahil mühafizə zolaqlarının ölçülərinin, sərhədlərinin və onlardan istifadə qaydasının müəyyən edilməsi ilə bağlı aidiyyəti dövlət orqanları (qurumları) ilə birlikdə müvafiq tədbirləri həyata keçirmək;
 3.1.6. yeraltı və yerüstü suların zərərli təsirinin qarşısının alınması və nəticələrinin aradan qaldırılması üçün aidiyyəti dövlət orqanlarının (qurumlarının) iştirakı ilə tədbirlər planı hazırlamaq və həyata keçirilməsini təmin etmək;
 3.1.7. təbii fəlakət və texnogen qəzalar nəticəsində zədələnmiş və ya sıradan çıxmış su təsərrüfatı obyektlərinin bərpasına dair təkliflər hazırlamaq, sel və daşqın nəticələrinin aradan qaldırılması üçün su və su təsərrüfatı obyektlərinin tikintisi (bərpası) işlərinin həyata keçirilməsini təşkil etmək;
@@ -120,7 +120,7 @@ Azərbaycan Dövlət Su Ehtiyatları Agentliyi haqqında
 3.1.39. Birliklərin istifadəsində olan sistemlər istisna olmaqla, dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin istismarını tabeliyindəki qurum vasitəsilə həyata keçirmək;
 3.1.40. “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikasının Qanununa əsasən Birliklərin reyestrini aparmaq və onların fəaliyyətinə dövlət nəzarətini tabeliyindəki qurum vasitəsilə həyata keçirmək;
 3.1.41. meliorasiya və irriqasiya sahəsində ölkə və regional miqyaslı proqramları hazırlamaq və həyata keçirmək;
-3.1.42. su və su təsərrüfatı obyektlərindən götürülən suların bölüşdürülməsini və sudan istifadəyə nəzarəti strukturuna daxil olan qurum vasitəsilə həyata keçirmək;
+3.1.42. su və su təsərrüfatı obyektlərindən götürülən suların bölüşdürülməsini və sudan istifadəyə nəzarəti strukturuna daxil olan qurum vasitəsilə həyata keçirmək; [^2]
 3.1.43. suvarılan və meliorasiya olunmuş torpaqların uçotunu tabeliyindəki qurum vasitəsilə təşkil etmək və monitorinqini aparmaq;
 3.1.44. meliorasiya və irriqasiya sistemlərinin layihələrinin dövlət ekspertizasını tabeliyindəki qurum vasitəsilə həyata keçirmək;
 3.1.45. suvarılan və meliorasiya olunmuş torpaqların vəziyyətinə, dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin istismarına nəzarəti tabeliyindəki qurum vasitəsilə həyata keçirmək;
@@ -206,3 +206,9 @@ Azərbaycan Dövlət Su Ehtiyatları Agentliyinin
 STRUKTURU
 1. Azərbaycan Dövlət Su Ehtiyatları Agentliyinin Aparatı (şöbələr və sektorlar).
 2. Azərbaycan Dövlət Su Ehtiyatları Agentliyi yanında Suların İstifadəsinə və Mühafizəsinə Dövlət Nəzarəti Xidməti və onun yerli bölmələri.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 iyul 2024-cü il tarixli 162 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2024-cü il, “Xalq” qəzeti, 30 iyul 2024-cü il, № 159)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyul 2024-cü il tarixli 162 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Dövlət Su Ehtiyatları Agentliyi haqqında Əsasnamə”nin 3.1.4-cü, 3.1.24-cü, 3.1.38–3.1.40-cı, 3.1.43–3.1.45-ci, 3.1.51-ci, 3.1.53-cü, 3.1.54-cü və 3.1.57-ci yarımbəndlərdən “tabeliyindəki qurum vasitəsilə” sözləri çıxarılmışdır.
+[^2]: 29 iyul 2024-cü il tarixli 162 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Dövlət Su Ehtiyatları Agentliyi haqqında Əsasnamə”nin 3.1.42-ci, 3.1.48-ci, 3.1.49-cu, 3.1.52-ci və 3.1.55-ci yarımbəndlərdən “strukturuna daxil olan qurum vasitəsilə” sözləri çıxarılmışdır.
