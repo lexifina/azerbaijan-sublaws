@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 30 oktyabr tarixli 360 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 11, maddə 1504; 2016, № 11, maddə 1976; 2017, № 5, maddə 1009) ilə təsdiq edilmiş “Əfqanıstanda sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olan, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilən hərbi qulluqçuların ailələri üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin olunması və ödənilməsi Qaydası”nın 3-cü hissəsinin birinci cümləsində “və ya Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələrinə” sözləri “, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələrinə və ya “DOST” mərkəzlərinə” sözləri ilə əvəz edilsin.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 21 sentyabr tarixli 311 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1225; 2016, № 7, maddə 1343, № 11, maddə 1977; 2017, № 12 (II kitab), maddə 2552; 2018, № 2, maddə 354, № 12 (II kitab), maddə 2730; Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 29 may tarixli 250 nömrəli Qərarı) ilə təsdiq edilmiş “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 3.1. 1.1-ci bəndə “(bundan sonra – Şöbə)” sözlərindən sonra “və ya “DOST” mərkəzləri (bundan sonra – Mərkəz)” sözləri əlavə edilsin;
-3.2. 1.5-ci bəndə, 2.1.1-ci yarımbəndə, 3.1-ci, 4.2-ci, 4.6-cı və 7.1-ci bəndlərə ismin müvafiq hallarında “Şöbə” sözündən sonra ismin müvafiq hallarında “və ya Mərkəz” sözləri əlavə edilsin.
+3.2. 1.5-ci bəndə, 2.1.1-ci yarımbəndə, 3.1-ci, 4.2-ci, 4.6-cı və 7.1-ci bəndlərə ismin müvafiq hallarında “Şöbə” sözündən sonra ismin müvafiq hallarında “və ya Mərkəz” sözləri əlavə edilsin.[^1]
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 37 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 379, № 7, maddə 1342, № 11, maddələr 1965, 1976, № 12, maddə 2239; 2018, № 8, maddələr 1793, 1795, № 12 (II kitab), maddə 2730; 2019, № 1, maddə 165, № 3, maddə 532) ilə təsdiq edilmiş “Ünvanlı dövlət sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 4.1. 1.2.4-cü yarımbəndə “yerli orqanında” sözlərindən sonra “və ya “DOST” mərkəzində” sözləri əlavə edilsin;
 4.2. 2.4-cü bəndə “(bundan sonra – Şöbə)” sözlərindən sonra “və ya “DOST” mərkəzinə (bundan sonra – Mərkəz)” sözləri əlavə edilsin;
@@ -24,3 +24,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 9 iyul 2019-cu il
 № 295
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

@@ -12,8 +12,13 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 21 sentyabr tarixli 311 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1225; 2016, № 7, maddə 1343, № 11, maddə 1977; 2017, № 12 (II kitab), maddə 2552; 2018, № 2, maddə 354, № 12 (II kitab), maddə 2730; 2019, № 5, maddə 983, № 7, maddələr 1318, 1330; 2020, № 5, maddə 633, № 10, maddə 1269, № 11, maddə 1411; 2021, № 3, maddələr 281, 287, 289, № 4, maddə 404, № 5, maddə 525, № 9, maddə 1080, № 10, maddə 1163; 2022, № 8, maddə 973, № 9, maddə 1100, № 11, maddə 1339, № 12, maddə 1552; 2023, № 3, maddə 434; Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 27 iyul tarixli 243 nömrəli Qərarı) ilə təsdiq edilmiş “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 4.1. aşağıdakı məzmunda 4.9-cu bənd əlavə edilsin:
 “4.9. Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.”;
-4.2. həmin Qaydalara 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 1-ci hissəsinə “tələb olunur” sözlərindən əvvəl və 2-ci hissəsinə “təqdim edilməlidir” sözlərindən əvvəl “(bu Qaydaların 4.9-cu bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilsin.
+4.2. həmin Qaydalara 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 1-ci hissəsinə “tələb olunur” sözlərindən əvvəl və 2-ci hissəsinə “təqdim edilməlidir” sözlərindən əvvəl “(bu Qaydaların 4.9-cu bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 16 oktyabr 2023-cü il
 № 369
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.

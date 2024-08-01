@@ -75,8 +75,13 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 21 sentyabr tarixli 311 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1225; 2016, № 7, maddə 1343, № 11, maddə 1977; 2017, № 12 (II kitab), maddə 2552; 2018, № 2, maddə 354, № 12 (II kitab), maddə 2730; 2019, № 5, maddə 983, № 7, maddələr 1318, 1330; 2020, № 5, maddə 633, № 10, maddə 1269, № 11, maddə 1411; 2021, № 3, maddələr 281, 287, 289, № 4, maddə 404, № 5, maddə 525, № 9, maddə 1080, № 10, maddə 1163; 2022, № 8, maddə 973, № 9, maddə 1100, № 11, maddə 1339, № 12, maddə 1552; 2023, № 3, maddə 434) ilə təsdiq edilmiş “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşzirilməsi, baxılması və saxlanılması Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 4.1. 3.1-1-ci bəndin birinci cümləsində “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinə təqdim edildiyi” sözləri “Elektron məhkəmə” informasiya sistemindən Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin mərkəzləşdirilmiş elektron informasiya sisteminə ötürüldüyü” sözləri ilə əvəz edilsin;
 4.2. 6.7-ci bənddən “rayon (şəhər)” sözləri çıxarılsın;
-4.3. həmin Qaydalara 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.1-2.2-ci və 2.3-2.2-ci yarımbəndləri ləğv edilsin.
+4.3. həmin Qaydalara 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 2.1-2.2-ci və 2.3-2.2-ci yarımbəndləri ləğv edilsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 27 iyul 2023-cü il
 № 243
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.

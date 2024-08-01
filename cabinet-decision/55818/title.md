@@ -5,9 +5,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.1. 1.1-ci bəndə “uşağa görə” sözlərindən sonra “, himayədar ailəyə verilmiş uşağın, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə” sözləri əlavə edilsin;
 1.2. aşağıdakı məzmunda 3.1-2-ci bənd əlavə edilsin:
 “3.1-2. Azərbaycan Respublikasının Ailə Məcəlləsinin 142.9-cu maddəsinə uyğun olaraq himayədar valideyn olmaq istəyən şəxslə (şəxslərlə) Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyi arasında uşağın himayədar ailəyə verilməsinə dair müqavilənin imzalandığı gündən ən geci 5 (beş) iş günü müddətində himayədar ailəyə verilmiş uşağın, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə müavinət, habelə himayədar ailəyə verilmiş uşaqlara mövsümi geyim alınması üçün ildə 4 dəfə (mart, iyun, sentyabr və dekabr aylarında) olmaqla, birdəfəlik müavinət təyin edilir. Təyin edilmiş müavinətlər bu Qaydaların 5.4-cü bəndinə uyğun olaraq ödənilir.”;
-1.3. 7.13.1-ci yarımbəndə “uşaqlara görə,” sözlərindən sonra “himayədar ailəyə verilmiş 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə,” sözləri əlavə edilsin.
+1.3. 7.13.1-ci yarımbəndə “uşaqlara görə,” sözlərindən sonra “himayədar ailəyə verilmiş 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə,” sözləri əlavə edilsin.[^1]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 37 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 379, № 7, maddə 1342, № 11, maddələr 1965, 1976, № 12, maddə 2239; 2018, № 8, maddələr 1793, 1795, № 12 (II kitab), maddə 2730; 2019, № 1, maddə 165, № 3, maddə 532, № 7, maddələr 1318, 1334; 2020, № 10, maddə 1269, № 11, maddə 1389; 2022, № 4, maddə 382, № 9, maddə 1100, № 12, maddə 1552; 2023, № 6, maddə 846; Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 25 oktyabr tarixli 381 nömrəli Qərarı) ilə təsdiq edilmiş “Ünvanlı dövlət sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nın 5.24.3-cü yarımbəndinə “dəstəklənməsi üçün müavinət” sözlərindən sonra “, himayədar ailəyə verilmiş uşaqlara mövsümi geyim alınması üçün müavinət” sözləri əlavə edilsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 20 dekabr 2023-cü il
 № 459
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.

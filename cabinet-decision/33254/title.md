@@ -40,8 +40,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 14.1. 4.7-ci bənddə “Dövlət Sosial Müdafiə Fondunun rayon (şəhər) şöbəsinə” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun yerli orqanına” sözləri ilə əvəz edilsin;
 14.2. 6.6-cı bənddə “Dövlət Sosial Müdafiə Fondunun rayon (şəhər) şöbələrinə” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun yerli orqanlarına” sözləri ilə əvəz edilsin;
 14.3. 6.9-cu bəndin birinci cümləsində “Dövlət Sosial Müdafiə Fondunun orqanlarından” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun yerli orqanlarından” sözləri ilə əvəz edilsin;
-14.4. həmin Qaydalara 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 1.2-ci bəndində, 2.15.3-cü, 2.19.4-cü, 2.22.2-ci və 2.23.4-cü yarımbəndlərində “Dövlət Sosial Müdafiə Fondunun rayon (şəhər) şöbəsinin” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun yerli orqanlarının” sözləri ilə əvəz edilsin.
+14.4. həmin Qaydalara 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı”nın 1.2-ci bəndində, 2.15.3-cü, 2.19.4-cü, 2.22.2-ci və 2.23.4-cü yarımbəndlərində “Dövlət Sosial Müdafiə Fondunun rayon (şəhər) şöbəsinin” sözləri “Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun yerli orqanlarının” sözləri ilə əvəz edilsin.[^1]
 15. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 36 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, N 2, II kitab, maddə 378) ilə təsdiq edilmiş “Tibbi-sosial ekspert komissiyaları haqqında Əsasnamə”nin 4.28-ci bəndindən “Azərbaycan Respublikası Dövlət Sosial Müdafiə Fondunun,” sözləri çıxarılsın.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 1 iyul 2016-cı il
 № 263
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 14-cü maddə ləğv edilmişdir.

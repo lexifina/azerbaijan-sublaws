@@ -6,8 +6,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.1. 2.22-ci və 2.24-cü bəndlər ləğv edilsin;
 2.2. aşağıdakı məzmunda 2.33-cü bənd əlavə edilsin:
 “2.33. müharibə veteranlarına Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:
-2.33.1. müharibə veteranı vəsiqəsinin surəti.”.
+2.33.1. müharibə veteranı vəsiqəsinin surəti.”.[^1]
 3. Bu Qərarın 2-ci hissəsi 2019-cu il aprelin 1-dən tətbiq edilir.
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 29 may 2019-cu il
 № 250
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.

@@ -9,7 +9,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.4-1.3. cəzaçəkmə müddətinin başlanğıcı;
 1.4-1.4. cəzanın çəkilməsi üçün müəyyən edilmiş cəzaçəkmə müəssisəsinin ünvanı;
 1.4-1.5. məhkumun şəxsi hesabının nömrəsi;
-1.4-1.6. məhkumun bir cəzaçəkmə müəssisəsindən digərinə keçirilməsi.”.
+1.4-1.6. məhkumun bir cəzaçəkmə müəssisəsindən digərinə keçirilməsi.”.[^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 15 iyul 2019-cu il
 № 307
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.

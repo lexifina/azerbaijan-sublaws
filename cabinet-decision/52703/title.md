@@ -14,8 +14,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.1-2. 5 və daha çox uşağı övladlığa götürüb 8 yaşınadək tərbiyə edən və böyüdən qadınlara yaşa görə müavinətin təyin edilməsi üçün:
 2.1-2.1. qadının 5 və daha çox uşağı 8 yaşınadək tərbiyə etməsi və böyütməsi barədə yerli icra hakimiyyəti başçısının inzibati ərazi dairələri üzrə və ya sahə inzibati ərazi dairələri üzrə nümayəndələrinin arayışı;
 2.1-2.2. uşağın övladlığa götürülməsi haqqında məhkəmənin qanuni qüvvəyə minmiş qətnaməsinin surəti;”;
-3.3. 2.3.1-ci yarımbəndə “növbəti” sözündən əvvəl “və ya əlilliyi müəyyən edilmiş uşağını” sözləri əlavə edilsin.
+3.3. 2.3.1-ci yarımbəndə “növbəti” sözündən əvvəl “və ya əlilliyi müəyyən edilmiş uşağını” sözləri əlavə edilsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 3 noyabr 2022-ci il
 № 402
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

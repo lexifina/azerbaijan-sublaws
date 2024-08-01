@@ -11,9 +11,14 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 3.5. həmin Qaydalara 7 nömrəli əlavə - “Müavinət, təqaüd və kompensasiyanın təyin edilməsi üçün tələb olunan sənədlərin siyahısı” üzrə:
 3.5.1. 2.5-ci bəndə “əlilliyə” sözündən əvvəl “18 yaşından yuxarı əlilliyi olan şəxslərə” sözləri əlavə edilsin;
 3.5.2. 2.11-ci bənddə “qrup əlil olmuş” sözləri “dərəcə əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilsin;
-3.5.3. 2.19-cu bənddə (hər iki halda) “əmək xəsarəti” sözləri “istehsalatda bədbəxt hadisələr” sözləri ilə əvəz edilsin.
+3.5.3. 2.19-cu bənddə (hər iki halda) “əmək xəsarəti” sözləri “istehsalatda bədbəxt hadisələr” sözləri ilə əvəz edilsin.[^1]
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 37 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 379, № 7, maddə 1342, № 11, maddələr 1965, 1976, № 12, maddə 2239; 2018, № 8, maddələr 1793, 1795, № 12 (II kitab), maddə 2730; 2019, № 1, maddə 165, № 3, maddə 532, № 7, maddələr 1318, 1334) ilə təsdiq edilmiş “Ünvanlı dövlət sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nın 3.6.1-ci yarımbəndində “qocalar, əlillər və ya sağlamlıq imkanları məhdud uşaqlar üçün internat evlərində” sözləri “ahıllar və əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 8 oktyabr 2020-ci il
 № 381
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

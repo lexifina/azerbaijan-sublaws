@@ -2,7 +2,7 @@ Azərbaycan Respublikası Nazirlər Kabinetinin “Sosial müavinətlərin, təq
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Əmək, məşğulluq, sosial müdafiə və sosial təminat sahələrində elektron xidmətlərin tətbiqinin genişləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 sentyabr tarixli 258 nömrəli Fərmanının 4.4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 21 sentyabr tarixli 311 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1225; 2016, № 7, maddə 1343, № 11, maddə 1977; 2017, № 12 (II kitab), maddə 2552; 2018, № 2, maddə 354) ilə təsdiq edilmiş “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”na aşağıdakı məzmunda 1.5-ci bənd əlavə edilsin:
-“1.5. Müavinət, təqaüd və kompensasiyanın təyin olunması ilə bağlı elektron xidmətlər Şöbə tərəfindən mərkəzləşdirilmiş elektron informasiya sistemi vasitəsilə həyata keçirilir.”.
+“1.5. Müavinət, təqaüd və kompensasiyanın təyin olunması ilə bağlı elektron xidmətlər Şöbə tərəfindən mərkəzləşdirilmiş elektron informasiya sistemi vasitəsilə həyata keçirilir.”.[^1]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 36 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 378, № 7, maddə 1343, № 11, maddələr 1934, 1976) ilə təsdiq edilmiş “Tibbi-sosial ekspert komissiyaları haqqında Əsasnamə”nin 4.9-cu bəndinə “Mərkəzləşdirilmiş” sözündən sonra “Elektron” sözü əlavə edilsin.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 fevral tarixli 37 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 379, № 7, maddə 1342, № 11, maddələr 1965, 1976, № 12, maddə 2239; 2018, № 8, maddələr 1793, 1795) ilə təsdiq edilmiş “Ünvanlı dövlət sosial yardımın alınması üçün müraciət edilməsi, onun təyin olunması, verilməsi və verilməsindən imtina edilməsi Qaydaları”nın 2.3-cü bəndinin ikinci cümləsində “Elektron xidmətlər” sözləri “e-sosial” internet” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 11 iyul tarixli 285 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 7, maddə 1482, № 10, maddə 1906, № 11, maddə 2177; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 8 noyabr tarixli 482 nömrəli Qərarı) ilə təsdiq edilmiş “Dövlət qulluğuna qəbul üzrə müsahibədə iştirak etmək üçün müraciətə əlavə edilməli sənədlərin siyahısı və sənədlərin qəbulu Qaydaları”nın 3.5-ci bəndinə “mərkəzləşdirilmiş” sözündən sonra “elektron” sözü əlavə edilsin.
@@ -20,3 +20,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 13 dekabr 2018-ci il
 № 534
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənd ləğv edilmişdir.

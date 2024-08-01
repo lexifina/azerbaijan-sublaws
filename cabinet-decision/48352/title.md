@@ -8,8 +8,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 5 noyabr tarixli 320 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 11, maddə 1457; 2015, № 12, maddə 1584; 2016, № 11, maddə 1976; 2019, № 3, maddə 514, № 7, maddə 1318; 2020, № 11, maddə 1410; 2021, № 3, maddə 273) ilə təsdiq edilmiş “Çətin həyat şəraitində olan şəxslərin (ailələrin) dövlət sosial xidmət müəssisələrinə yerləşdirilməsi Qaydası”nın 2.2.1.1-ci və 2.4.1-ci yarımbəndlərinin birinci cümlələrində “və ya “DOST” mərkəzlərinə” sözləri “, “DOST” mərkəzlərinə və ya “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərinə” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 21 sentyabr tarixli 311 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1225; 2016, № 7, maddə 1343, № 11, maddə 1977; 2017, № 12 (II kitab), maddə 2552; 2018, № 2, maddə 354, № 12 (II kitab), maddə 2730; 2019, № 5, maddə 983, № 7, maddələr 1318, 1330; 2020, № 5, maddə 633, № 10, maddə 1269, № 11, maddə 1411; 2021, № 3, maddələr 281, 287, 289, № 4, maddə 404, № 5, maddə 525) ilə təsdiq edilmiş “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 4.1. 2.1.1-ci yarımbənddə və 4.2-ci bənddə “Quruma və ya Mərkəzə” sözləri “Quruma, Mərkəzə və ya “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərinə” sözləri ilə əvəz edilsin;
-4.2. 3.1-ci bəndə “poçt vasitəsilə” sözlərindən sonra “, habelə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərinə” sözləri əlavə edilsin.
+4.2. 3.1-ci bəndə “poçt vasitəsilə” sözlərindən sonra “, habelə “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərinə” sözləri əlavə edilsin.[^1]
 Əli ƏSƏDOV,
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 6 oktyabr 2021-ci il
 № 294
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 929)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
