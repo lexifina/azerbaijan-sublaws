@@ -16,7 +16,7 @@ s) 3.3-cü bənddə aşağıdakı redaksiyada ikinci abzas əlavə edilsin:
 "Bu Qaydaların 2.5-ci bəndində nəzərdə tutulmuş müddətlərdə vergi öhdəliyi mərhələlərlə yerinə yetirildikdə, vergi orqanlarının vergi öhdəliyinin yerinə yetirilməsi müddətinin uzadılması haqqında qərarında vergi öhdəliyinin mərhələlərlə yerinə yetirilməsi qaydası göstərilməlidir".
 7. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 23 fevral tarixli 48 nömrəli qərarı ilə təsdiq edilmiş "Artıq ödənilmiş vergilərin, faizlərin və maliyyə sanksiyalarının vergi ödəyicisinə qaytarılması Qaydaları"nın 2-ci bölməsindən "vergi ödəyicisinin müraciətinə əsasən" sözləri çıxarılsın və həmin bölmədə "və maliyyə sanksiyalarının" sözləri "maliyyə sanksiyalarının və inzibati cərimələr üzrə borcların" sözləri ilə əvəz edilsin, 5.1-ci bəndinin birinci abzasından "vergi ödəyicisinin müraciəti əsasında" sözləri çıxarılsın, 5.1.1-ci yarımbəndində "və maliyyə sanksiyalarının" sözləri "maliyyə sanksiyalarının və inzibati cərimələr üzrə borcların" sözləri ilə əvəz edilsin.
 8. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 23 fevral tarixli 51 nömrəli qərarı ilə təsdiq edilmiş "Vergi ödəyicisi tərəfindən verginin hesablanması üçün zəruri olan hesabat məlumatlarının verilmədiyi hallarda verginin əlaqəli məlumata əsasən hesablanması Qaydası"nın 4.1.1-ci yarımbəndinin ikinci abzasından "sistem üzrə" sözləri çıxarılsın.
-9. "Xarici hüquqi şəxsin əldə etdiyi mənfəəti birbaşa müəyyən etmək mümkün olmadığı hallarda mənfəətin hesablanması Qaydalarının təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 1 mart tarixli 55 nömrəli qərarının adında və 1-ci bəndində "Xarici hüquqi şəxsin əldə etdiyi" sözləri "Vergi ödəyicisinin" sözləri ilə əvəz edilsin.
+9. "Xarici hüquqi şəxsin əldə etdiyi mənfəəti birbaşa müəyyən etmək mümkün olmadığı hallarda mənfəətin hesablanması Qaydalarının təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 1 mart tarixli 55 nömrəli qərarının adında və 1-ci bəndində "Xarici hüquqi şəxsin əldə etdiyi" sözləri "Vergi ödəyicisinin" sözləri ilə əvəz edilsin.[^1]
 10. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 1 mart tarixli 55 nömrəli qərarı ilə təsdiq edilmiş "Xarici hüquqi şəxsin əldə etdiyi mənfəəti birbaşa müəyyən etmək mümkün olmadığı hallarda mənfəətin hesablanması Qaydaları"na aşağıdakı əlavə və dəyişikliklər edilsin:
 a) 1-ci bölmədə "xarici hüquqi şəxsin Azərbaycan Respublikasında daimi nümayəndəliyi vasitəsi ilə" sözləri "vergi ödəyicisinin" sözləri ilə əvəz edilsin;
 b) 5-ci bölmənin adı aşağıdakı redaksiyada verilsin:
@@ -44,3 +44,8 @@ X1-vergi ödəyicisinin fəaliyyəti ilə bağlı xərclər;
 13. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 4 aprel 2003-cü il № 42
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 930)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9 və 10-cu bəndlər ləğv edilmişdir.

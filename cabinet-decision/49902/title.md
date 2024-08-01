@@ -1,8 +1,8 @@
-“Satışı əlavə dəyər vergisindən azad olunan heyvandarlıq və quşçuluq təsərrüfatlarında istifadə edilən yem və yem əlavələrinin Siyahısı”nın təsdiq edilməsi haqqında
+“Satışı əlavə dəyər vergisindən azad olunan heyvandarlıq və quşçuluq təsərrüfatlarında istifadə edilən yem və yem əlavələrinin Siyahısı”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2021-ci il 3 dekabr tarixli 406-VIQD nömrəli Qanununun tətbiqi və həmin Qanunun tətbiqi ilə əlaqədar bir sıra məsələlərin tənzimlənməsi barədə” Azərbaycan Respublikası Prezidentinin 2021-ci il 29 dekabr tarixli 1533 nömrəli Fərmanının 2.1.4-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Satışı əlavə dəyər vergisindən azad olunan heyvandarlıq və quşçuluq təsərrüfatlarında istifadə edilən yem və yem əlavələrinin Siyahısı” təsdiq edilsin (əlavə olunur).
-2. Bu Qərar 2022-ci il 1 yanvar tarixindən tətbiq edilir və 2024-cü il 1 yanvar tarixinədək qüvvədədir.
+2. Bu Qərar 2022-ci il 1 yanvar tarixindən tətbiq edilir və 2027-ci il 1 yanvar tarixinədək qüvvədədir.[^2]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 iyun 2022-ci il
@@ -63,13 +63,13 @@ I. Yemlər
 2.22. | Sümük unu
 2.23. | Qarışıq yemlər (kombinə edilmiş)
 II. Yem əlavələri
-1. Heyvandarlıqda və quşçuluqda yem əlavəsi təyinatlı amin turşuları
+1. Yem əlavəsi təyinatlı amin turşuları[^3]
 1.1. | Triptofan
 1.2. | Lizin
 1.3. | Metionin
 1.4. | Treonin
 1.5. | Valin
-2. Heyvandarlıqda və quşçuluqda yem əlavəsi təyinatlı minerallar, vitaminlər və digər maddələr
+2. Yem əlavəsi təyinatlı minerallar, vitaminlər və digər maddələr
 2.1. | Monokalsiumfosfat
 2.2. | Dikalsiumfosfat
 2.3. | Trikalsiumfosfat
@@ -90,3 +90,10 @@ II. Yem əlavələri
 2.18. | Provitaminlər
 2.19. | Fermentlər və ferment qarışıqları
 2.20. | Mikroorqanizmlər
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 930)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adından və 1-ci hissəsindən “heyvandarlıq və quşçuluq təsərrüfatlarında istifadə edilən” sözləri çıxarılmışdır.
+[^2]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “2024-cü” sözləri “2027-ci” sözləri ilə əvəz edilmişdir.
+[^3]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satışı əlavə dəyər vergisindən azad olunan heyvandarlıq və quşçuluq təsərrüfatlarında istifadə edilən yem və yem əlavələrinin Siyahısı”nın “II. Yem əlavələri”nin 1-ci və 2-ci hissələrində “Heyvandarlıqda və quşçuluqda yem” sözləri “Yem” sözü ilə əvəz edilmişdir.

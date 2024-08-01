@@ -11,8 +11,8 @@ Nəzarət-kassa aparatlarının istismarı
 QAYDALARI
 1. Ümumi müddəalar
 1.1. Nəzarət-kassa aparatlarının istismarı Qaydaları (bundan sonra – Qaydalar) “Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1356-VQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və bu Qanunla təsdiq edilmiş Azərbaycan Respublikası Vergi Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 30 avqust tarixli 393 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 20 dekabr tarixli 414 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrası məqsədilə hazırlanmışdır.
-1.2. Bu Qaydalar Azərbaycan Respublikasının ərazisində tətbiq olunan nəzarət-kassa aparatlarının (bundan sonra – NKA) meyarları, qeydiyyatı, dövlət reyestri, onlara servis texniki xidmətin göstərilməsi, habelə NKA operatoruna dair tələblər və onların qeydiyyatı ilə bağlı qaydaları müəyyən edir və bununla bağlı yaranan münasibətləri tənzimləyir.
-1.3. NKA-nın istismarında, o cümlədən qeydiyyatı və servis texniki xidmətində iştirak edən subyektlərə aşağıdakılar aiddir:
+1.2. Bu Qaydalar Azərbaycan Respublikasının ərazisində tətbiq olunan nəzarət-kassa aparatlarının (bundan sonra – NKA) meyarları, uçotu, dövlət reyestri, onlara servis texniki xidmətin göstərilməsi, habelə NKA operatoruna dair tələblər və onların qeydiyyatı ilə bağlı qaydaları müəyyən edir və bununla bağlı yaranan münasibətləri tənzimləyir.[^1]
+1.3. NKA-nın istismarında, o cümlədən uçotu və servis texniki xidmətində iştirak edən subyektlərə aşağıdakılar aiddir:
 1.3.1. NKA-nın operatorları (bundan sonra – Operator);
 1.3.2. NKA-nın istifadəçiləri (bundan sonra – İstifadəçi);
 1.3.3. Vergilər Nazirliyi tərəfindən müsabiqə əsasında seçilən hüquqi şəxs;
@@ -20,7 +20,8 @@ QAYDALARI
 1.3.5. Azərbaycan Respublikasının Vergilər Nazirliyi (bundan sonra – Nazirlik);
 1.3.6. Azərbaycan Respublikasının Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi (bundan sonra – Agentlik).
 1.4. Bu Qaydaların məqsədləri üçün aşağıdakı anlayışlardan istifadə edilir:
-1.4.1. NKA – malların təqdim edilməsi (xidmətlərin göstərilməsi) zamanı aparılan pul hesablaşmalarının qeydiyyatında istifadə edilən, hesablaşmalar zamanı aparılan əməliyyatlar barədə məlumatların toplanması, emal edilməsi, saxlanması və internet bağlantısı yaranan kimi Nazirliyin elektron informasiya sisteminə real vaxt rejimində qoşulmalı və bu Qaydalarla müəyyən olunan meyarlara cavab verməli olan aşağıdakı avadanlıqlar:
+1.4.1. NKA - malların (işlərin, xidmətlərin) təqdim edilməsi zamanı aparılan pul hesablaşmaları barədə məlumatların toplanması, emal edilməsi, saxlanması və internet vasitəsilə ötürülməsi imkanına malik olan elektron avadanlıq və ya kompüter sistemləri.
+NKA-lar aşağıdakı qruplara (kateqoriyalara) bölünür:[^2]
 1.4.1.1. proqram təminatlı nəzarət-kassa aparatları – hesablama qurğusuna malik, proqram təminatı və əməliyyat sistemi ilə təchiz edilmiş avadanlıq;
 1.4.1.2. proqram təminatlı portativ tipli nəzarət-kassa aparatları – hesablama qurğusuna malik, proqram təminatı və əməliyyat sistemi ilə təchiz edilmiş, öz enerji mənbəyinə malik olan və müvəqqəti olaraq xarici enerji mənbəyi olmadan işləyə bilən elektron avadanlıq;
 1.4.2. proqram kassası – malların təqdim edilməsi (xidmətlərin göstərilməsi) zamanı aparılan əməliyyatlar üçün nəzərdə tutulmuş xüsusi proqram təminatı və ya proqram-aparat kompleksi;
@@ -34,7 +35,7 @@ QAYDALARI
 1.4.10. QR Code (Quick Response Code) – xüsusi qurğular vasitəsilə oxunan, hər hansı ictimai mənbəyə keçidi olan və Vergi Məcəlləsinin 50.8-ci maddəsində nəzərdə tutulmuş çekin bütün məlumatlarını keçid mənbədə əks etdirən optik ştrix-kod, malın sürətli məlumat kodu;
 1.4.11. unikal identifikator – çekdə onaltılıq say sistemi üzrə simvollardan ibarət NKA-nın fiskal rejiminin nişanını kriptoqrafik məlumat mühafizəsi vasitəsindən istifadə etməklə formalaşdıran, nəzarət mexanizmi qurğusu tərəfindən tərtib edilmiş rəmzi sətir.
 2. NKA-nın meyarları və nəzarət mexanizmi qurğusu
-2.1. Azərbaycan Respublikasının ərazisində yalnız dövlət reyestrinə daxil edilmiş NKA modellərindən istifadə olunur. [^1]
+2.1. Azərbaycan Respublikasının ərazisində yalnız dövlət reyestrinə daxil edilmiş NKA modellərindən istifadə olunur. [^3]
 2.2. NKA vahid şəkildə işləyən iki hissədən – proqram kassası və nəzarət mexanizmi qurğusundan ibarətdir.
 2.3. Aşağıdakı meyarlara cavab verən NKA əhali ilə hesablaşmaların aparılmasında istifadə edilə bilər:
 2.3.1. NKA-da aparılan əməliyyatların, çeklərin və onların formalaşma ardıcıllığının etibarlı uçotunu, habelə həmin məlumatların toplanması, emalı, saxlanması və internet bağlantısı yaranan kimi Nazirliyə ötürülməsini təmin edən proqram təminatı və əməliyyat sistemləri ilə təchiz edilən;
@@ -52,7 +53,7 @@ QAYDALARI
 2.7.4. fəaliyyətə başladığı andan NKA çeklərinin sıra ardıcıllığının pozulmamasını;
 2.7.5. çekin formalaşma tarixinə nəzarət edilməsini. Nəzarət mexanizmi qurğusu bu Qaydaların 2.7.1-ci yarımbəndində nəzərdə tutulmuş müddətdən sonrakı tarixə çekin formalaşmasına icazə vermir.
 2.8. NKA çeki yalnız nəzarət mexanizmi qurğusu quraşdırıldığı halda və Operator tərəfindən göndərilmiş pin kod İstifadəçi tərəfindən daxil edildikdən sonra çap edilə bilər.
-2.9. Aşağıdakı hallarda NKA-nın istifadəsinə icazə verilmir: [^2]
+2.9. Aşağıdakı hallarda NKA-nın istifadəsinə icazə verilmir: [^4]
 2.9.1. proqram kassası dövlət reyestrinə daxil edilmiş modelə nisbətdə dəyişdirildikdə;
 2.9.2. unikal identifikatora malik çeki çap etmək mümkün olmadıqda;
 2.9.3. proqram kassası yararsız hala düşdükdə;
@@ -61,9 +62,9 @@ QAYDALARI
 2.9.6. bu Qaydaların 2.7.1-ci yarımbəndində nəzərdə tutulan müddət ərzində nəzarət mexanizmi qurğusunda olan məlumatların Nazirliyə ötürülməsi mümkün olmadıqda;
 2.9.7. nəzarət mexanizmi qurğusunda olan məlumatların dəyişdirilməsi məqsədilə hər hansı əməliyyatlar aparıldıqda;
 2.9.8. nəzarət mexanizmi qurğusunun sertifikat müddəti bitdikdə və ya yararsız hala düşdükdə;
-2.9.9. nəzarət mexanizmi qurğusu olmadıqda və ya onun məlumat saxlama imkanı tükəndikdə;[^3]
+2.9.9. nəzarət mexanizmi qurğusu olmadıqda və ya onun məlumat saxlama imkanı tükəndikdə;[^5]
 2.9.10. Komissiya tərəfindən müəyyən edilmiş NKA ilə bağlı texniki tələblər pozulduqda.
-2.10. Bu Qaydaların 2.9-cu bəndində nəzərdə tutulan hallar aradan qaldırıldıqdan sonra NKA-nın istismarına icazə verilir.[^4]
+2.10. Bu Qaydaların 2.9-cu bəndində nəzərdə tutulan hallar aradan qaldırıldıqdan sonra NKA-nın istismarına icazə verilir.[^6]
 3. Operatora dair tələblər və onun qeydiyyatı
 3.1. Operatora dair tələblər aşağıdakılardır:
 3.1.1. bank hesabına malik olmalı;
@@ -83,13 +84,13 @@ QAYDALARI
 3.7.2. Operator sahibkarlıq və digər vergi tutulan əməliyyatlarını 6 aydan çox müddətə müvəqqəti dayandırdıqda;
 3.7.3. onun adına dövlət reyestrinə daxil edilən NKA modeli üzrə əldə etdiyi NKA-nın məlumatlarının 1 il müddətində Nazirliyin informasiya sisteminə daxil edilmədikdə;
 3.7.4. istifadəçilərə meyarlara cavab verməyən NKA modeli təqdim edildikdə;
-3.7.5. bu Qaydaların 3.1-ci bəndində və Komissiya tərəfindən müəyyən edilmiş nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatda nəzərdə tutulan tələblərdən hər hansı biri pozulduqda; [^5]
+3.7.5. bu Qaydaların 3.1-ci bəndində və Komissiya tərəfindən müəyyən edilmiş nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatda nəzərdə tutulan tələblərdən hər hansı biri pozulduqda; [^7]
 3.7.6. İstifadəçiyə vergidən yayınması ilə əlaqədar şərait yaratdığı aşkar olunduqda;
-3.7.6-1. NKA-nın istehsalçıdan əldə edilməməsi, həmçinin NKA-ların ölkəyə gətirilməsini təsdiq edən sənədin olmaması və ya qanunla müəyyən edilmiş qaydada tərtib edilməməsi aşkar edildikdə; [^6]
+3.7.6-1. NKA-nın istehsalçıdan əldə edilməməsi, həmçinin NKA-ların ölkəyə gətirilməsini təsdiq edən sənədin olmaması və ya qanunla müəyyən edilmiş qaydada tərtib edilməməsi aşkar edildikdə; [^8]
 3.7.6-2. Operator tərəfindən dövlət reyestrinə daxil edilən NKA modelləri son 2 il müddətində vergi orqanında heç bir istifadəçinin adına uçota alınmadıqda;
 3.7.7. öz müraciətinə əsasən.
 3.8. Bu Qaydaların 3.7.1-ci və 3.7.7-ci yarımbəndlərində nəzərdə tutulmuş hallarda Operator servis-texniki xidmət göstərdiyi istifadəçilərə ləğvi barədə məlumat verir.
-3.9. Bu Qaydaların 3.7.2-3.7.6-2-ci yarımbəndlərində nəzərdə tutulmuş hallarda Nazirlik tərəfindən istifadəçilərə Operatorun ləğvi barədə xəbərdarlıq bildirişi göndərilir. [^7]
+3.9. Bu Qaydaların 3.7.2-3.7.6-2-ci yarımbəndlərində nəzərdə tutulmuş hallarda Nazirlik tərəfindən istifadəçilərə Operatorun ləğvi barədə xəbərdarlıq bildirişi göndərilir. [^9]
 3.10. İstifadəçi Operatorun ləğvi barədə məlumat aldıqdan sonra yeni Operatorla müqavilə bağlamalıdır.
 3.11. İstifadəçi və servis-texniki xidmətin göstərilməsi barədə müqavilə bağlayan yeni Operator 3 gün ərzində portal üzərindən Nazirliyə bu barədə məlumat verir. Məlumatlar yoxlandıqdan sonra Nazirlik NKA, nəzarət mexanizmi qurğusu və İstifadəçi ilə bağlı məlumatlarda Operatorun dəyişdirilməsinə dair müvafiq düzəlişləri aparır. Yeni Operator servis-texniki xidmətin göstərdiyi NKA-da, o cümlədən zəruri texniki sazlama işlərini (müvafiq proqram təminatının yazılmasını və s.) həyata keçirir.
 4. NKA məlumatlarının Nazirliyin informasiya sisteminə daxil edilməsi
@@ -100,7 +101,7 @@ QAYDALARI
 4.5. Operator Nazirliyin informasiya sisteminə daxil edilmiş və nəzarət mexanizmi qurğusu ilə təchiz edilmiş NKA-nı yalnız vergi orqanında uçota alınmış təsərrüfat subyekti (obyekti) olan hüquqi şəxs və ya fərdi sahibkara təqdim edə bilər.
 4.6. Nazirlik tərəfindən göndərilmiş sertifikatı Operator nəzarət mexanizmi qurğusuna yüklədikdən sonra aktla birlikdə İstifadəçiyə təqdim edir və nəzarət mexanizmi qurğusu İstifadəçi tərəfindən elektron kabinetdən aktivləşdirilir.
 4.7. Nəzarət mexanizmi qurğusunun sertifikat müddətinin bitməsinə 7 gün qaldıqda Nazirlik tərəfindən Operator və İstifadəçinin elektron kabinetinə bu barədə bildiriş göndərilir. Nəzarət mexanizmi qurğusunun sertifikat müddəti bitdikdən sonra həmin nəzarət mexanizmi qurğusunda olan məlumatlar Operator tərəfindən Nazirliyə ötürülür və yeni sertifikat yüklənir.
-4.8. NKA tətbiq edilməklə aparılan əməliyyatlar üzrə vergi orqanının informasiya sistemlərinə daxil edilən və vergi ödəyicisinin kommersiya sirrini təşkil edən məlumatlar və (və ya) vergi sirri vergi orqanları, onların vəzifəli şəxsləri tərəfindən qanunda nəzərdə tutulmuş hallar istisna olmaqla açıqlanmamalıdır.[^8]
+4.8. NKA tətbiq edilməklə aparılan əməliyyatlar üzrə vergi orqanının informasiya sistemlərinə daxil edilən və vergi ödəyicisinin kommersiya sirrini təşkil edən məlumatlar və (və ya) vergi sirri vergi orqanları, onların vəzifəli şəxsləri tərəfindən qanunda nəzərdə tutulmuş hallar istisna olmaqla açıqlanmamalıdır.[^10]
 5. NKA işləmədikdə həyata keçirilməli tədbirlər
 5.1. İstismar zamanı NKA-da nasazlıqlar yarandıqda İstifadəçi vergi orqanlarına və Operatora dərhal bu barədə məlumat verir.
 5.2. NKA nasaz vəziyyətdə olduqda, Operator bu barədə ona çağırış verildiyi andan 36 saatdan çox olmayan vaxt ərzində NKA-nın təmirini təmin etməlidir.
@@ -134,10 +135,10 @@ QAYDALARI
 7.2.9. NKA və nəzarət mexanizmi qurğusunun istifadəçilərin təsərrüfat subyektində (obyektində) quraşdırılmasını təmin etmək;
 7.2.10. istifadəçilərə təqdim edilmiş NKA-ya servis-texniki xidmətlər göstərmək;
 7.2.11. servis-texniki xidmət filiallarına və ya məntəqələrinə malik olmaq;
-7.2.12. NKA məlumatlarının Nazirliyin informasiya sisteminə daxil edilməsi ilə bağlı aparılan bütün əməliyyatlar zamanı təqdim edilən məlumatların tamlığını, düzgünlüyünü, konfidensiallığını təmin etmək; [^9]
+7.2.12. NKA məlumatlarının Nazirliyin informasiya sisteminə daxil edilməsi ilə bağlı aparılan bütün əməliyyatlar zamanı təqdim edilən məlumatların tamlığını, düzgünlüyünü, konfidensiallığını təmin etmək; [^11]
 7.2.13. NKA-ya servis-texniki xidmətin göstərilməsi, xidmətin növlərini və qaydalarını müəyyənləşdirən sənədlər işləyib hazırlamaq və İstifadəçiyə təqdim etmək;
 7.2.14. NKA-ya servis-texniki xidmət üçün tələbləri, onların sınaq metodlarını, servis-texniki xidmət qaydalarını müəyyənləşdirən sənədlər toplusunu, həmçinin sınaq, servis-texniki xidmət zamanı istifadə olunan ölçü vasitələri və avadanlıqların sənədləri fondunu yaratmaq və onları lazımi səviyyədə saxlamaq;
-7.2.15. NKA servis-texniki xidmətə qoyulduqda, vergi orqanlarında qeydiyyata alındıqda, qeydiyyatdan çıxarıldıqda və digər hallarda onların sazlığı barədə akt tərtib etmək;
+7.2.15. NKA servis-texniki xidmətə qoyulduqda, vergi orqanlarında uçota alındıqda, uçotdan çıxarıldıqda və digər hallarda onların sazlığı barədə akt tərtib etmək;[^12]
 7.2.16. NKA-nın istismarı üçün İstifadəçi tərəfindən lazımi şəraitin yaradılmasının yerinə yetirilməsini yoxlamaq;
 7.2.17. NKA-nın texniki pasportu (formulyarı) itdikdə, həmin sənədin dublikatını vermək (bu vaxt modelin adının və zavod nömrəsinin dəyişdirilməsinə icazə verilmir);
 7.2.18. dövlət reyestrindən çıxarılmış və bərpası mümkün olmayan NKA modellərinin uçotdan çıxarılması üçün Nazirliyə müraciət etmək;
@@ -145,19 +146,19 @@ QAYDALARI
 7.2.20. servis-texniki xidmətində olan NKA-nın keyfiyyəti, aşkar edilmiş çatışmazlıqları, istifadəçilərin təklif və iradları barəsində məlumatların yığılmasını, təhlil olunmasını və bu məlumatların Komissiyaya təqdim olunmasını təmin etmək;
 7.2.21. NKA-nın servis-texniki xidməti ilə bağlı sənədlərin uçotu, saxlanılması və məhv edilməsini təşkil etmək;
 7.2.22. NKA-nın müvafiq modellərinə göstərilən servis-texniki xidmət üzrə öz texniki heyətinin öyrədilməsini təşkil etmək;
-7.2.23. nasaz NKA-nı dəyişdirmək üçün qanunla müəyyən edilmiş qaydada əldə etdiyi NKA-nın 20 faizi həcmində ehtiyata malik olmaq; [^10]
+7.2.23. nasaz NKA-nı dəyişdirmək üçün qanunla müəyyən edilmiş qaydada əldə etdiyi NKA-nın 20 faizi həcmində ehtiyata malik olmaq; [^13]
 7.2.24. NKA-nın texniki pasportuna (formulyarına) onların istismara verilməsi, servis-texniki xidmət göstərilməsi, habelə aktivləşdirilmiş, istismar müddəti başa çatmış və ya nasaz hala düşmüş nəzarət mexanizmi qurğusu barədə məlumatları daxil etmək;
 7.2.25. İstifadəçini Operatorun imzası və möhürü ilə təsdiq edilməklə texniki xidmət jurnalı və NKA-nın nasaz olduğu dövrdə aparılan əməliyyatların uçotu kitabı ilə təmin etmək, habelə istifadəçilərdə saxlanılan texniki xidmət jurnalında göstərilən servis-texniki xidmətlər barədə müvafiq qeydlər aparmaq;
-7.2.26. NKA qeydiyyatdan çıxarıldıqda, nəzarət mexanizmi qurğusunda olan bütün məlumatların Nazirliyə ötürülməsini təmin etmək və bu barədə tərtib olunmuş aktda müvafiq qeydlər aparmaq;
+7.2.26. NKA uçotdan çıxarıldıqda, nəzarət mexanizmi qurğusunda olan bütün məlumatların Nazirliyə ötürülməsini təmin etmək və bu barədə tərtib olunmuş aktda müvafiq qeydlər aparmaq;[^14]
 7.2.27. nəzarət mexanizmi qurğusunu sazlayıb işə salmaq, tələb olunan hallarda dəyişdirmək;
-7.2.28. müvafiq qanunvericiliyə əsasən qeydiyyata alınmamış NKA-ya servis-texniki xidmət göstərməmək;
+7.2.28. vergi orqanlarında uçota alınmamış NKA-ya servis-texniki xidmət göstərməmək;[^15]
 7.2.29. istifadəçilərə servis-texniki xidmətlərin həyata keçirilməsini təsdiq edən akt təqdim etmək;
 7.2.30. Komissiyanın qərarlarını yerinə yetirmək;
 7.2.31. bu Qaydalarla müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 8. İstifadəçinin hüquq və vəzifələri
 8.1. İstifadəçi bu Qaydaların 3.7-ci bəndində nəzərdə tutulan hallar istisna olmaqla, yalnız müqavilə bağladığı Operatorun xidmətlərindən istifadə edə bilər.
 8.2. İstifadəçinin hüquqları:
-8.2.1. vergi orqanları ilə müəyyən edilmiş qaydada qeydiyyatdan keçirilməsi üçün NKA-nın müəyyən olunmuş modelini sifariş vermək;
+8.2.1. vergi orqanlarında müəyyən edilmiş qaydada uçota alınması üçün NKA-nın müəyyən olunmuş modelini sifariş vermək;[^16]
 8.2.2. NKA-nın istismar hazırlığını, servis-texniki xidmətinin keyfiyyətini yaxşılaşdırmaq məqsədilə Komissiyaya təkliflər vermək;
 8.2.3. vergi orqanlarının və Operatorun səlahiyyətli nümayəndəsinin qeyri-qanuni hərəkətləri barəsində qanunla müəyyən edilmiş qaydada şikayət etmək.
 8.3. İstifadəçinin vəzifələri:
@@ -166,8 +167,8 @@ QAYDALARI
 8.3.3. nəzarət mexanizmi qurğusunun saz vəziyyətdə olmasını təmin etmək;
 8.3.4. NKA ilə əlaqədar olan sənədlərin uçotunun aparılmasını, saxlanılmasını və məhv edilməsini təşkil edir və bunun üçün ayrıca məsul şəxs təyin etmək;
 8.3.5. öz əməkdaşının NKA ilə işləməsinin öyrədilməsini təmin etmək;
-8.3.6. NKA-nın vergi orqanlarında qeydiyyata alınmasını və qeydiyyatdan çıxarılmasını təmin etmək;
-8.3.7. vergi orqanlarında qeydiyyatdan keçmiş NKA-dan istifadə etmək, texniki xidmət jurnalını və əməliyyatların uçotu kitabını Operatordan tələb etmək və NKA işləmədiyi dövrdə əməliyyatların uçotu kitabında müvafiq qeydlər aparmaq;
+8.3.6. NKA-nın vergi orqanlarında uçota alınmasını və uçotdan çıxarılmasını təmin etmək;[^17]
+8.3.7. dövlət reyestrinə daxil edilmiş NKA-dan istifadə etmək, texniki xidmət jurnalını və əməliyyatların uçotu kitabını Operatordan tələb etmək və NKA işləmədiyi dövrdə əməliyyatların uçotu kitabında müvafiq qeydlər aparmaq;[^18]
 8.3.8. NKA-nın istismara hazırlıqla əlaqədar olan işlərini yalnız Operatorun nümayəndəsinin iştirakı ilə yerinə yetirmək;
 8.3.9. NKA-nın işə salınmasında və işə salınma aktının tərtib edilməsində iştirak etmək;
 8.3.10. NKA-nın istismar sənədlərinə və qüvvədə olan normativ aktlara uyğun istismarını təmin etmək;
@@ -177,16 +178,16 @@ QAYDALARI
 8.3.14. Operatorun bu Qaydaların tələblərinə uyğun olaraq NKA-ya servis-texniki xidmət göstərmələri üçün şərait yaratmaq;
 8.3.15. NKA-nın istismarı zamanı istənilən nasazlıq meydana çıxarsa, bu barədə vergi orqanlarına və Operatora dərhal məlumat vermək;
 8.3.16. pul hesablaşmaları aparılan zaman alıcıya çek təqdim etmək və həmin çekdə qanunvericiliklə müəyyən edilmiş məlumatların əks etdirilməsini təmin etmək;
-8.3.16-1. təsərrüfat subyektlərində (obyektlərində) əhali ilə pul hesablaşmalarında, o cümlədən sifarişlərin idarə edilməsi, müştərilərin ödəməli olduğu yekun məbləğin hesablanmasında istifadə edilən və proqram təminatı və ya əməliyyat sistemi ilə təchiz edilmiş istənilən avadanlıq və qurğuların, o cümlədən istənilən xarakterli çap avadanlıqlarının NKA-ya tam inteqrasiya edilməsini təmin etmək;[^11]
+8.3.16-1. təsərrüfat subyektlərində (obyektlərində) əhali ilə pul hesablaşmalarında, o cümlədən sifarişlərin idarə edilməsi, müştərilərin ödəməli olduğu yekun məbləğin hesablanmasında istifadə edilən və proqram təminatı və ya əməliyyat sistemi ilə təchiz edilmiş istənilən avadanlıq və qurğuların, o cümlədən istənilən xarakterli çap avadanlıqlarının NKA-ya tam inteqrasiya edilməsini təmin etmək;[^19]
 8.3.17. bu Qaydalarla müəyyən edilmiş digər vəzifələri yerinə yetirmək.
 9. NKA üzrə sahələrarası ekspert komissiyasının vəzifələri
 9.1. Komissiya öz işini “Nəzarət-kassa aparatları üzrə sahələrarası ekspert komissiyası haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 18 iyul tarixli 168 nömrəli Qərarı ilə təsdiq edilmiş Əsasnaməyə əsasən təşkil edir və onun aşağıdakı vəzifələri vardır:
-9.1.1. NKA ilə bağlı texniki tələbləri və nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatı müəyyən edir və onların təkmilləşdirilməsi barədə təkliflərə baxır; [^12]
+9.1.1. NKA ilə bağlı texniki tələbləri və nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatı müəyyən edir və onların təkmilləşdirilməsi barədə təkliflərə baxır; [^20]
 9.1.2. Komissiya NKA-nın istismarının, servis-texniki xidməti və təmirinin tənzimlənməsi məsələləri barəsində qərarlar qəbul edir;
-9.1.3. NKA-nın yeni modellərinin texniki sınağını və sertifikatlaşdırılmasını, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını təşkil edir; [^13]
+9.1.3. NKA-nın yeni modellərinin texniki sınağını və sertifikatlaşdırılmasını, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını təşkil edir; [^21]
 9.1.4. NKA-ya dair texniki tələblərin təkmilləşdirilməsi barədə təkliflərə baxır, yeni tələbləri təsdiq edir, mənəvi köhnəlmiş və yeni tələblərə uyğun gəlməyən NKA üçün istismar müddətlərini müəyyən edir;
 9.1.5. Azərbaycan Respublikasında istismarına icazə verilmiş NKA modelləri haqqında maraqlı təşkilatlara və şəxslərə məlumat verir;
-9.1.6. Operatorun və NKA-nın bu Qaydalar və Komissiya tərəfindən müəyyən edilmiş tələblərə uyğun olub-olmadıqlarının qiymətləndirilməsini həyata keçirir;[^14]
+9.1.6. Operatorun və NKA-nın bu Qaydalar və Komissiya tərəfindən müəyyən edilmiş tələblərə uyğun olub-olmadıqlarının qiymətləndirilməsini həyata keçirir;[^22]
 9.1.7. NKA-nın istismarı və servis-texniki xidmət vəziyyətinə nəzarəti təşkil edir;
 9.1.8. NKA-nın konkret modellərinin optimal istismar şəraitini, servis-texniki xidmətinin keyfiyyətini təyin etmək məqsədilə eksperimentlərin keçirilməsi barəsində qərarlar qəbul edir və onların həyata keçirilməsinə nəzarət edir;
 9.1.9. Azərbaycan Respublikasında NKA-nın servis-texniki xidmət vəziyyəti haqqında məlumatın yığılmasını və təhlilini təmin edir;
@@ -196,18 +197,18 @@ QAYDALARI
 10.1.1. Azərbaycan Respublikası ərazisində istismarına icazə verilmiş NKA-nın elektron uçotunu aparır;
 10.1.2. qeydiyyatdan keçmiş operatorlar barəsində Komissiya və Agentliyə məlumat verir;
 10.1.3. Operatorların qeydiyyatını həyata keçirir;
-10.1.4. NKA qeydiyyata alınarkən vergi ödəyicisi və Operatorun NKA-ya dair daxil etdiyi məlumatların eyniliyini yoxlayır;
+10.1.4. NKA vergi orqanlarında uçota alınarkən vergi ödəyicisi və Operatorun NKA-ya dair daxil etdiyi məlumatların eyniliyini yoxlayır;[^23]
 10.1.5. nəzarət mexanizmi qurğusunun etibarlılığının artırılması üçün tədbirlər görür;
 10.1.6. NKA modellərinin dövlət reyestrini aparır və reyestrə daxil edilmiş modellər barədə məlumatı portalda yerləşdirir, habelə istifadəsi qadağan olunmuş və bərpası mümkün olmayan NKA modellərini dövlət reyestrindən çıxarır;
-10.1.7. özü və ya müqavilə əsasında cəlb etdiyi hüquqi şəxs vasitəsilə NKA modellərinin texniki sınağını, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını həyata keçirir; [^15]
+10.1.7. özü və ya müqavilə əsasında cəlb etdiyi hüquqi şəxs vasitəsilə NKA modellərinin texniki sınağını, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını həyata keçirir; [^24]
 10.1.8. NKA-nın istismarı üçün bu Qaydalarla müəyyən edilmiş tələblərin yerinə yetirilməsini yoxlayır;
-10.1.9. operatorların servis-texniki xidmətinin keyfiyyəti barədə irad və təkliflərini Komissiyaya təqdim edir; [^16]
+10.1.9. operatorların servis-texniki xidmətinin keyfiyyəti barədə irad və təkliflərini Komissiyaya təqdim edir; [^25]
 10.1.10. vergi orqanlarının əməkdaşlarına NKA-nın tətbiqi ilə bağlı təlimlər təşkil edir;
 10.1.11. nəzarət mexanizmi qurğusundan məlumatların ötürülməsi ilə bağlı texniki parametrləri müəyyən edir;
 10.1.12. nəzarət mexanizmi qurğusundan ötürülən məlumatların fasiləsiz olaraq qəbulunu və emalını təşkil edir;
 10.1.13. portalın işlək vəziyyətdə olmasını təmin edir;
 10.1.14. bu Qaydaların 1.3.3-cü yarımbəndində nəzərdə tutulan hüquqi şəxsin müsabiqə əsasında seçilməsi qaydasını müəyyən edir;
-10.1.14-1. Komissiya tərəfindən müəyyən edilmiş nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatın yerinə yetirilməsini yoxlayır; [^17]
+10.1.14-1. Komissiya tərəfindən müəyyən edilmiş nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatın yerinə yetirilməsini yoxlayır; [^26]
 10.1.14-2. Operator qismində qeydiyyatdan keçmiş hüquqi şəxsin Operator kimi fəaliyyətini dövri olaraq təhlil edir və bu Qaydalarla müəyyən edilmiş tələblərə uyğunluğunu yoxlayır;
 10.1.15. bu Qaydalarla müəyyən edilmiş digər funksiyaları həyata keçirir.
 11. NKA üzrə Agentliyin vəzifələri
@@ -234,22 +235,33 @@ Təhvil verdi: | Təhvil aldı:
 __________________________ | __________________________
 (imza, soyad və adı) | (imza, soyad və adı)
 
-[^1]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 2.1-ci bəndində “modellərinin tətbiqinə icazə verilir” sözləri “modellərindən istifadə olunur” sözləri ilə əvəz edilmişdir.
-[^2]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 2.9-cu bəndin “istifadəsi mümkün deyildir” sözləri “istifadəsinə icazə verilmir” sözləri ilə əvəz edilmişdir.
-[^3]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 2.9.8-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.9.9-cu və 2.9.10-cu yarımbəndlər əlavə edilmişdir.
-[^4]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
-[^5]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 3.7.5-ci yarımbəndinə “bəndində” sözündən sonra “və Komissiya tərəfindən müəyyən edilmiş nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatda” sözləri əlavə edilmişdir.
-[^6]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 3.7.6-1-ci və 3.7.6-2-ci yarımbəndlər əlavə edilmişdir.
-[^7]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 3.9-cu bəndində “3.7.6-cı” sözləri “3.7.6-2-ci” sözləri ilə əvəz edilmişdir.
-[^8]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 4.8-ci bənd əlavə edilmişdir.
-[^9]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 7.2.12-ci yarımbəndində “və eyni zamanda” sözləri vergül işarəsi ilə əvəz edilmişdir.
-[^10]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 7.2.23-cü yarımbəndində “10” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir.
-[^11]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 8.3.16-1-ci yarımbənd əlavə edilmişdir.
-[^12]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 9.1.1-ci yarımbəndində “müəyyən edir” sözləri “və nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatı müəyyən edir və onların təkmilləşdirilməsi barədə təkliflərə baxır” sözləri ilə əvəz edilmişdir.
-[^13]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 9.1.3-cü yarımbəndinə “sertifikatlaşdırılmasını” sözündən sonra “, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını” sözləri əlavə edilmişdir.
-[^14]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 9.1.6-cı yarımbəndi yeni redaksiyada verilmişdir.
+[^1]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 1.2-ci bənddə (birinci halda), 1.3-cü bənddə və 8.3.1-ci yarımbənddə “qeydiyyatı” sözü “uçotu” sözü ilə əvəz edilmişdir.
+[^2]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 1.4.1-ci yarımbənd yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1.4.1. NKA – malların təqdim edilməsi (xidmətlərin göstərilməsi) zamanı aparılan pul hesablaşmalarının qeydiyyatında istifadə edilən, hesablaşmalar zamanı aparılan əməliyyatlar barədə məlumatların toplanması, emal edilməsi, saxlanması və internet bağlantısı yaranan kimi Nazirliyin elektron informasiya sisteminə real vaxt rejimində qoşulmalı və bu Qaydalarla müəyyən olunan meyarlara cavab verməli olan aşağıdakı avadanlıqlar:
+[^3]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 2.1-ci bəndində “modellərinin tətbiqinə icazə verilir” sözləri “modellərindən istifadə olunur” sözləri ilə əvəz edilmişdir.
+[^4]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 2.9-cu bəndin “istifadəsi mümkün deyildir” sözləri “istifadəsinə icazə verilmir” sözləri ilə əvəz edilmişdir.
+[^5]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 2.9.8-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.9.9-cu və 2.9.10-cu yarımbəndlər əlavə edilmişdir.
+[^6]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 2.10-cu bənd əlavə edilmişdir.
+[^7]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 3.7.5-ci yarımbəndinə “bəndində” sözündən sonra “və Komissiya tərəfindən müəyyən edilmiş nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatda” sözləri əlavə edilmişdir.
+[^8]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 3.7.6-1-ci və 3.7.6-2-ci yarımbəndlər əlavə edilmişdir.
+[^9]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 3.9-cu bəndində “3.7.6-cı” sözləri “3.7.6-2-ci” sözləri ilə əvəz edilmişdir.
+[^10]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 4.8-ci bənd əlavə edilmişdir.
+[^11]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 7.2.12-ci yarımbəndində “və eyni zamanda” sözləri vergül işarəsi ilə əvəz edilmişdir.
+[^12]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 7.2.15-ci yarımbənddə “qeydiyyata alındıqda, qeydiyyatdan çıxarıldıqda” sözləri “uçota alındıqda, uçotdan çıxarıldıqda” sözləri ilə əvəz edilmişdir.
+[^13]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 7.2.23-cü yarımbəndində “10” rəqəmləri “20” rəqəmləri ilə əvəz edilmişdir.
+[^14]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 7.2.26-cı yarımbənddə “qeydiyyatdan” sözü “uçotdan” sözü ilə əvəz edilmişdir.
+[^15]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 7.2.28-ci yarımbənddə “müvafiq qanunvericiliyə əsasən qeydiyyata alınmamış” sözləri “vergi orqanlarında uçota alınmamış” sözləri ilə əvəz edilmişdir.
+[^16]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 8.2.1-ci yarımbənddə “vergi orqanları ilə müəyyən edilmiş qaydada qeydiyyatdan keçirilməsi” sözləri “vergi orqanlarında müəyyən edilmiş qaydada uçota alınması” sözləri ilə əvəz edilmişdir.
+[^17]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 8.3.6-cı yarımbənddə “qeydiyyata alınmasını və qeydiyyatdan çıxarılmasını sözləri “uçota alınmasını və uçotdan çıxarılmasını” sözləri ilə əvəz edilmişdir.
+[^18]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 8.3.7-ci yarımbənddə “vergi orqanlarında qeydiyyatdan keçmiş” sözləri “dövlət reyestrinə daxil edilmiş” sözləri ilə əvəz edilmişdir.
+[^19]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 8.3.16-1-ci yarımbənd əlavə edilmişdir.
+[^20]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 9.1.1-ci yarımbəndində “müəyyən edir” sözləri “və nəzarət-kassa aparatlarının operatorlarına dair funksional tələblər və fəaliyyətinin təşkili üzrə təlimatı müəyyən edir və onların təkmilləşdirilməsi barədə təkliflərə baxır” sözləri ilə əvəz edilmişdir.
+[^21]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 9.1.3-cü yarımbəndinə “sertifikatlaşdırılmasını” sözündən sonra “, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını” sözləri əlavə edilmişdir.
+[^22]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 9.1.6-cı yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9.1.6. qeydiyyata alınmış və istismarda olan NKA-nın bu Qaydalarla müəyyən edilmiş meyarlara uyğun olmasına nəzarət edir;
-[^15]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 10.1.7-ci yarımbəndinə “sınağını” sözündən sonra “, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını” sözləri əlavə edilmişdir.
-[^16]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 10.1.9-cu yarımbəndində “NKA-nın” sözləri “operatorların” sözü ilə əvəz edilmişdir.
-[^17]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 10.1.14-1-ci və 10.1.14-2-ci yarımbəndlər əlavə edilmişdir.
+[^23]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nda 10.1.4-cü yarımbənddə “qeydiyyata” sözü “vergi orqanlarında uçota” sözləri ilə əvəz edilmişdir.
+[^24]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 10.1.7-ci yarımbəndinə “sınağını” sözündən sonra “, həmçinin müdaxilə nəticəsində NKA modellərinin bu Qaydalarla müəyyən edilmiş meyarlara və Komissiyanın müəyyən etdiyi texniki tələblərə uyğun olmadığı aşkar edildiyi hallarda onların təkrar texniki sınağını” sözləri əlavə edilmişdir.
+[^25]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”nın 10.1.9-cu yarımbəndində “NKA-nın” sözləri “operatorların” sözü ilə əvəz edilmişdir.
+[^26]: 5 fevral 2024-cü il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət-kassa aparatlarının istismarı Qaydaları”na yeni məzmunda 10.1.14-1-ci və 10.1.14-2-ci yarımbəndlər əlavə edilmişdir.
