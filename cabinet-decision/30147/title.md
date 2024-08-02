@@ -8,8 +8,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.2. 12-ci, 11-ci, 8-ci və 7-ci kateqoriyaların “Vəzifə” sütununda ismin müvafiq hallarında “Beynəlxalq Dəniz Ticarət Limanı” sözləri ismin müvafiq hallarında “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 12 yanvar tarixli 4 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, №1, maddə 28) ilə təsdiq edilmiş “Azərbaycan Respublikası Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 4-cü hissəsi aşağıdakı redaksiyada verilsin:
 “4. “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti.”.
-5. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 19 iyul tarixli 189 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 7, maddə 884; 2014, № 6, maddə 745; 2015, № 3, maddə 331) ilə təsdiq edilmiş “Təbii inhisar subyektlərinin Siyahısı”nın 26-cı hissəsinin “Müəssisənin (təşkilatın) adı” sütununda “Bakı Beynəlxalq Dəniz Ticarət Limanı” sözləri “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti” sözləri ilə əvəz edilsin.
+5. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 19 iyul tarixli 189 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 7, maddə 884; 2014, № 6, maddə 745; 2015, № 3, maddə 331) ilə təsdiq edilmiş “Təbii inhisar subyektlərinin Siyahısı”nın 26-cı hissəsinin “Müəssisənin (təşkilatın) adı” sütununda “Bakı Beynəlxalq Dəniz Ticarət Limanı” sözləri “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti” sözləri ilə əvəz edilsin.[^1]
 6. “Azərbaycan Respublikası Dövlət Dəniz Administrasiyasının tabeliyində Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzinin bəzi məsələləri haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 23 may tarixli 164 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, №5, maddə 588) 5-ci hissəsində “Azərbaycan Respublikasının Bakı Beynəlxalq Dəniz Ticarət Limanına” sözləri “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyətinə” sözləri ilə əvəz edilsin.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 4 iyun 2015-ci il
 № 212
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 avqust 2024-cü il tarixli 372 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 988)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 avqust 2024-cü il tarixli 372 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.

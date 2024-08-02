@@ -23,8 +23,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 12. "Bakı Metropoliteninin yeni tikiləcək stansiyalarının adlandırılması barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 20 may tarixli 86 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 5, maddə 457) 3-cü hissəsində "Bakı Metropoliteninin" sözləri "Bakı Metropoliteni" Qapalı Səhmdar Cəmiyyətinin" sözləri ilə əvəz edilsin.
 13. "Bakı Metropoliteninin "Məşədi Əzizbəyov" stansiyasının adının dəyişdirilərək "Koroğlu" adlandırılması haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 2 mart tarixli 49 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 3, maddə 250) 2-ci hissəsində "Bakı Metropoliteni" sözləri "Bakı Metropoliteni" Qapalı Səhmdar Cəmiyyəti" sözləri ilə əvəz edilsin.
 14. "Torpağın alınmasını zəruri edən dövlət ehtiyacının və həmin torpağı alan orqanın müəyyən edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 21 iyun tarixli 158 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 6, maddə 769) 1-ci hissəsində "Bakı Metropoliteni" sözləri "Bakı Metropoliteni" Qapalı Səhmdar Cəmiyyəti" sözləri ilə və 2-ci hissəsində "Bakı Metropoliteninə" sözləri "Bakı Metropoliteni" Qapalı Səhmdar Cəmiyyətinə" sözləri ilə əvəz edilsin.
-15. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 19 iyul tarixli 189 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 7, maddə 884) ilə təsdiq edilmiş "Təbii inhisar subyektlərinin Siyahısı"nın 25-ci hissəsində "Bakı Metropoliteni" sözləri "Bakı Metropoliteni" Qapalı Səhmdar Cəmiyyəti" sözləri ilə əvəz edilsin.
+15. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 19 iyul tarixli 189 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 7, maddə 884) ilə təsdiq edilmiş "Təbii inhisar subyektlərinin Siyahısı"nın 25-ci hissəsində "Bakı Metropoliteni" sözləri "Bakı Metropoliteni" Qapalı Səhmdar Cəmiyyəti" sözləri ilə əvəz edilsin.[^1]
 Abid ŞƏRİFOV,
 Azərbaycan Respublikası Baş nazirinin müavini
 Bakı şəhəri, 12 iyun 2014-cü il
 № 192
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 avqust 2024-cü il tarixli 372 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 988)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 avqust 2024-cü il tarixli 372 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 15-ci bənd ləğv edilmişdir.
