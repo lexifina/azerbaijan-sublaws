@@ -24,7 +24,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.5.2. aşağıdakı məzmunda 3.1.12-1-ci yarımbənd əlavə edilsin:
 “3.1.12-1. “Elektron hökumət” portalının operatorunun rəyinə və əsaslandırılmış tələbinə uyğun olaraq portala qoşulmaq üçün müəyyən edilmiş texniki tələblərə cavab verməyən elektron xidmətlərlə, informasiya sistemləri və ehtiyatları ilə bağlı zəruri texniki tədbirlər və təkmilləşdirmələr aparmaq;”.
 5. Aidiyyəti mərkəzi icra hakimiyyəti orqanları bu Fərmanın 4.1-4.3-cü bəndlərində nəzərdə tutulan xidmətlərin “ASAN xidmət” mərkəzlərində təşkilini “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 5 sentyabr tarixli 706 nömrəli Fərmanında verilmiş tapşırıqlara uyğun olaraq təmin etsinlər.
-6. Azərbaycan Respublikasının Daxili İşlər, Ədliyyə nazirlikləri və aidiyyəti mərkəzi icra hakimiyyəti orqanları bu Fərmanın 1-ci hissəsində nəzərdə tutulan “ASAN ödəniş” sisteminin təşkili məqsədi ilə Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyini zəruri informasiya resursları ilə təmin etsinlər.
+6. Azərbaycan Respublikasının Daxili İşlər, Ədliyyə nazirlikləri və aidiyyəti mərkəzi icra hakimiyyəti orqanları bu Fərmanın 1-ci hissəsində nəzərdə tutulan “ASAN ödəniş” informasiya sisteminin təşkili məqsədi ilə Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyini zəruri informasiya resursları ilə təmin etsinlər.
 7. Azərbaycan Respublikası Prezidentinin Administrasiyası yol hərəkəti qaydaları əleyhinə olan inzibati xətalara dair işlərə baxılma qaydası və nəqliyyat vasitələrinin dövlət qeydiyyatının aparılması qaydası ilə bağlı şəffaf və operativ mexanizmin tətbiq edilməsi barədə təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin.
 8. Azərbaycan Respublikasının Nazirlər Kabineti:
 8.1. dövlət orqanları tərəfindən həyata keçirilən xidmətlərin reyestrinin elektronlaşdırılması ilə bağlı təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -33,6 +33,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 fevral 2014-cü il
 № 110
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+28 dekabr 2022-ci il tarixli 1932 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2022-ci il, “Xalq” qəzeti, 29 dekabr 2022-ci il, № 286, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1442)
+2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 937)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissəsinə, 2-ci və 3-cü hissələrinin birinci abzaslarına, 6-cı hissəsinə “ASAN ödəniş” sözlərindən sonra “informasiya” sözü əlavə edilmişdir.
 [^2]: 28 dekabr 2022-ci il tarixli 1932 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Vergilər” sözü “İqtisadiyyat” sözü ilə əvəz edilmişdir.
