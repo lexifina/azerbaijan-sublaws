@@ -163,6 +163,8 @@ STRUKTURU
 3. 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 oktyabr 2019-cu il, № 232, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 10, maddə 1588)
 4. 24 sentyabr 2020-ci il tarixli 1164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 25 sentyabr 2020-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №9, maddə 1154)
 5. 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 fevral 2022-ci il, № 38, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 113)
+6. 8 fevral 2023-cü il tarixli 2035 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 fevral 2023-cü il, “Xalq” qəzeti, 9 fevral 2023-cü il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 243)
+7. 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 oktyabr 2019-cu il tarixli 841 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “55” rəqəmi “63” rəqəmi ilə əvəz edilmişdir.
