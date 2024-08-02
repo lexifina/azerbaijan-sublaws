@@ -2,7 +2,7 @@ Azərbaycan Respublikasının beynəlxalq hava limanlarında əcnəbilərə və 
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasının beynəlxalq hava limanlarında viza verilməsi prosedurunu təkmilləşdirmək, bu sahədə müasir informasiya texnologiyalarını tətbiq etməklə operativliyi və şəffaflığı təmin etmək məqsədi ilə qərara alıram:
 1. Müəyyən edilsin ki, Azərbaycan Respublikasının qanunlarında, Azərbaycan Respublikası Prezidentinin aktlarında və Azərbaycan Respublikasının dövlətlərarası və ya hökumətlərarası müqavilələrində nəzərdə tutulmuş hallarda əcnəbilərə və vətəndaşlığı olmayan şəxslərə Azərbaycan Respublikasının beynəlxalq hava limanlarında viza verilməsi “ASAN Viza” sistemi vasitəsilə elektron qaydada həyata keçirilir.
-2. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi Azərbaycan Respublikasının beynəlxalq hava limanlarında vizaların “ASAN Viza” sistemi vasitəsilə verilməsini, habelə viza ilə əlaqədar ödənişlərin “ASAN ödəniş” sistemi vasitəsilə həyata keçirilməsini təmin etsin.
+2. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi Azərbaycan Respublikasının beynəlxalq hava limanlarında vizaların “ASAN Viza” sistemi vasitəsilə verilməsini, habelə viza ilə əlaqədar ödənişlərin “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə həyata keçirilməsini təmin etsin.[^1]
 3. Azərbaycan Respublikasının Xarici İşlər Nazirliyi:
 3.1. Azərbaycan Respublikasının beynəlxalq hava limanlarında yerləşən xidmət məntəqələrinin Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə təhvil verilməsini mərhələli şəkildə həyata keçirsin;
 3.2. Azərbaycan Respublikasının dövlətlərarası və ya hökumətlərarası müqavilələrinə əsasən vətəndaşlarına Azərbaycan Respublikasının beynəlxalq hava limanlarında viza verilməsi nəzərdə tutulmuş ölkələrin siyahısını Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə təqdim etsin;
@@ -20,3 +20,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 31 yanvar 2018-ci il
 № 1803
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 937)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsində “sistemi” sözü “informasiya sistemi üzərindən ödəniş xidməti təchizatçıları” sözləri ilə əvəz edilmişdir.

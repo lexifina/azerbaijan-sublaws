@@ -179,14 +179,14 @@ QAYDASI
 4.2.7. Azərbaycan Respublikasının Daxili İşlər Nazirliyi tərəfindən:
 1. elektron imza sertifikatının verilməsi, habelə ixrac əməliyyatlarının aparılması ilə bağlı müraciətlərin portal vasitəsilə qəbulunu, cavablandırılmasını və bu məqsədlə Azərbaycan Respublikası Prezidentinin bu Əsasnamənin təsdiq edilməsi haqqında Fərmanının 7-ci hissəsində nəzərdə tutulan dövlət orqanları arasında məlumat mübadiləsinin aparılmasını təmin edəcək hüdudlarda “Giriş-çıxış və qeydiyyat” idarələrarası avtomatlaşdırılmış məlumat-axtarış sistemi;
 4.2.8. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi tərəfindən:
-1. portal vasitəsilə dövlət rüsumunun və digər ödənişlərin həyata keçirilməsi məqsədilə “ASAN ödəniş” sistemi;
-4.2.9. Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən:[^11]
+1. portal vasitəsilə dövlət rüsumunun və digər ödənişlərin həyata keçirilməsi məqsədilə “ASAN ödəniş” informasiya sistemi;[^11]
+4.2.9. Azərbaycan Respublikasının Vergilər Nazirliyi tərəfindən:[^12]
 1. fiziki və hüquqi şəxslərin vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN) barədə məlumatlar;
 2. “ASAN imza” sertifikatının verilməsi;
 4.2.10. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi tərəfindən:
 1. “E-imza” sertifikatının verilməsi;
 2. “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa əsasən Azərbaycan Respublikasında tanınmış elektron imza sertifikatları;
-4.2.11. Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən:[^12]
+4.2.11. Azərbaycan Respublikasının Mərkəzi Bankı tərəfindən:[^13]
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin müraciəti əsasında ixrac təşviqinin ixracatçının Azərbaycan Respublikasındakı bank hesabına köçürülməsini təsdiq edən sənədlər barədə məlumatlar.
 5. Portal vasitəsilə göstərilən digər xidmətlər
 5.1. İstifadəçilər icazələrlə və ya investisiya təşviqi sənədi ilə bağlı qəbul edilmiş inzibati aktlardan portal vasitəsilə inzibati qaydada şikayət verə bilərlər. Həmin şikayətlərə inzibati orqan qanunla nəzərdə tutulmuş qaydada və müddətdə baxır, nəticə barədə qəbul edilmiş inzibati aktı istifadəçinin portaldakı elektron kabinetinə göndərir və portal vasitəsilə bu barədə onun elektron poçt ünvanına məlumat ötürülür.
@@ -198,7 +198,7 @@ QAYDASI
 6.0.3. portala daxil edilən məlumatların etibarlılığını, əlçatanlığını, təhrifolunmazlığını və konfidensiallığını (məxfiliyini), habelə onların ehtiyat surətlərinin saxlanmasını və mühafizəsini təmin etmək;
 6.0.4. portalın texniki-texnoloji infrastrukturunun, o cümlədən elektron sistemin komponentlərinin və proqram təminatının təyinatı üzrə istismarını, texniki xidmətini, təmirini və saxlanmasını təmin etmək, tərtib olunmuş qrafik üzrə müvafiq profilaktik işlər aparmaq;
 6.0.5. elektron sistemin iştirakçılarına informasiya sistemləri arasında informasiya mübadiləsinin sistem vasitəsilə həyata keçirilməsi üzrə təkliflər vermək, həmin təkliflər qəbul edildiyi halda onların həyata keçirilməsində iştirak etmək və yerinə yetirilməsinə nəzarət etmək;
-6.0.6. istifadəçilərin qanunla tələb olunan dövlət rüsumlarını və ya ödənişləri portal, “ASAN ödəniş” sistemi, portala inteqrasiya olunmuş digər ödəniş sistemləri və terminalları vasitəsilə ödəməsi barədə məlumatların qəbulunu, portalın müvafiq iştirakçılarına və istifadəçilərinə çatdırılmasını təmin etmək;
+6.0.6. istifadəçilərin qanunla tələb olunan dövlət rüsumlarını və ya ödənişləri portal, “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları, portala inteqrasiya olunmuş digər ödəniş sistemləri və terminalları vasitəsilə ödəməsi barədə məlumatların qəbulunu, portalın müvafiq iştirakçılarına və istifadəçilərinə çatdırılmasını təmin etmək;[^14]
 6.0.7. portalın təhlükəsizliyinin pozulduğu, əsas avadanlıqlarda qəza (xəta) baş verdiyi hallarda elektron sistemin iştirakçılarını və istifadəçilərini bu barədə məlumatlandırmaq, dərhal onun aradan qaldırılması üçün müvafiq tədbirlər görmək, baş vermiş qəzanın (xətanın) qısa müddətdə aradan qaldırılması mümkün olmadıqda, portalın ehtiyat mərkəzinin fəaliyyətə başlamasını təmin etmək;
 6.0.8. portala inteqrasiya olunan informasiya sistemlərinin, elektron xidmətlərin dayanıqlı və fasiləsiz fəaliyyətinin iştirakçılar tərəfindən təmin olunmasına nəzarət etmək;
 6.0.9. iştirakçılar tərəfindən portal vasitəsilə icazənin, onun əlavəsinin, dublikatının verilməsi, yenidən rəsmiləşdirilməsi, dayandırılması, bərpası və ya ləğvi haqqında, habelə icazənin verilməsindən imtina edilməsi barədə məlumatın istifadəçilərin elektron kabinetinə, elektron poçt ünvanına və mobil nömrəsinə göndərilməsi imkanlarını təmin etmək;
@@ -293,5 +293,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^8]: 13 iyun 2019-cu il tarixli 739 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinin birinci abzası ləğv edilmişdir.
 [^9]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.2-ci yarımbəndinə yeni məzmunda 4-cü və 5-ci abzaslar əlavə edilmişdir.
 [^10]: 29 yanvar 2021-ci il tarixli 1274 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.4-cü yarımbəndindən “və Turizm” sözləri çıxarılmışdır.
-[^11]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”də 4.2.9-cu yarımbənd ləğv edilmişdir.
-[^12]: 2 avqust 2023-cü il tarixli 2280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.11-ci yarımbəndində “Maliyyə Bazarlarına Nəzarət Palatası” sözləri “Mərkəzi Bankı” sözləri ilə əvəz edilmişdi.
+[^11]: 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.8-ci yarımbəndin birinci abzasına “ASAN ödəniş” sözlərindən sonra “informasiya” sözü əlavə edilmişdir.
+[^12]: 3 avqust 2022-ci il tarixli 1796 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”də 4.2.9-cu yarımbənd ləğv edilmişdir.
+[^13]: 2 avqust 2023-cü il tarixli 2280 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 4.2.11-ci yarımbəndində “Maliyyə Bazarlarına Nəzarət Palatası” sözləri “Mərkəzi Bankı” sözləri ilə əvəz edilmişdi.
+[^14]: 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “www.azexport.az” internet portalı haqqında Əsasnamə”nin 6.0.6-cı yarımbənddə “sistemi” sözü “informasiya sistemi üzərindən ödəniş xidməti təchizatçıları” sözləri ilə əvəz edilmişdir.

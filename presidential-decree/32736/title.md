@@ -14,9 +14,11 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3. “Azərişıq” Açıq Səhmdar Cəmiyyəti, “Azərsu” Açıq Səhmdar Cəmiyyəti və Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi fiziki və hüquqi şəxslərə xidmət göstərilməsi sahəsində olan xidmətlərinin “ASAN Kommunal” mərkəzlərində həyata keçirilməsini təmin etmək üçün aşağıdakı tədbirləri görsünlər:
 3.1. Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin həmin mərkəzlərdə onlar üçün müəyyən etdiyi yerləri zəruri işçi qüvvəsi, texniki kommunikasiya və informasiya resursları ilə təmin etsin;
 3.2. müştəri xidmətləri sahəsində funksiyalarının “ASAN Kommunal” mərkəzlərinə ötürülməsini (“outsource”) təmin etməklə həmin xidmətlərin bu mərkəzlərdə göstərilməsi, habelə bu Fərmanın 1-ci hissəsində nəzərdə tutulmuş mərkəzlərin yaradılması və təşkili ilə bağlı xərcləri maliyyələşdirsin;
-3.3. mövcud informasiya sistemlərinin “ASAN ödəniş” sistemi ilə inteqrasiyasını təmin etsin.
+3.3. mövcud informasiya sistemlərinin “ASAN ödəniş” informasiya sistemi ilə inteqrasiyasını təmin etsin.[^1]
 4. Əhaliyə müştəri xidmətləri göstərən digər hüquqi şəxslər Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə razılaşdırılmış qaydada bu Fərmanın tələblərinə uyğun olaraq müştəri xidmətlərini “ASAN Kommunal” mərkəzlərində həyata keçirə bilərlər.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 may 2016-cı il
 № 890
+
+[^1]: 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.3-cü bəndə “ASAN ödəniş” sözlərindən sonra “informasiya” sözü əlavə edilmişdir.

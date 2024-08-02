@@ -56,7 +56,7 @@ QAYDALARI
 4.2.6. “hesabatlar” modulu vasitəsilə müxtəlif parametrlərə görə hesabatların tərtib edilməsi;
 4.2.7. “digər sistemlərlə inteqrasiya” modulu vasitəsilə Elektron Hökumət İnformasiya Sistemi (bundan sonra – EHİS) üzərindən digər informasiya sistemləri və ehtiyatları ilə inteqrasiya proseslərinin həyata keçirilməsi;
 4.2.8. “inzibatçılıq” modulu vasitəsilə operatorun funksiyalarına uyğun olaraq əməkdaşlara səlahiyyətlərin verilməsi;
-4.2.9. “ödəniş” modulu vasitəsilə elektron formada (“ASAN ödəniş” sisteminə keçid verilməklə) ödəniş proseslərinin həyata keçirilməsi.
+4.2.9. “ödəniş” modulu vasitəsilə elektron formada (“ASAN ödəniş” informasiya sisteminə keçid verilməklə) ödəniş proseslərinin həyata keçirilməsi.[^2]
 5. Reyestrin texniki-texnoloji və funksional infrastrukturu
 5.1. Reyestrin infrastrukturu texniki-texnoloji və funksional baxımdan aşağıdakı əsas komponentlərdən ibarətdir:
 5.1.1. proqram-texniki vasitələr və proqram təminatı;
@@ -189,7 +189,7 @@ QAYDALARI
 5. məlumatların mühafizə səviyyəsini müəyyən etmək;
 6. məlumatlara giriş hüquqlarını müəyyən etmək;
 7. sistem proqramlarının, tətbiqi proqramların və informasiya ehtiyatlarının mütəmadi yenilənən ehtiyatının saxlanılmasını təmin etmək;
-10.1.4. Reyestrdə aparılan təmir və yenilənmə işləri haqqında istifadəçiləri və əlaqələndirici qurum olan Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyini əvvəlcədən məlumatlandırmaq; [^2]
+10.1.4. Reyestrdə aparılan təmir və yenilənmə işləri haqqında istifadəçiləri və əlaqələndirici qurum olan Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyini əvvəlcədən məlumatlandırmaq; [^3]
 10.1.5. Reyestrdə baş verən dayanmaları qısa vaxtda aradan qaldırmaq;
 10.1.6. Reyestrin dövri olaraq tam monitorinqini həyata keçirmək;
 10.1.7. Reyestrin əlçatanlığını və mobil cihazlara uyğunluğunu təmin etmək;
@@ -214,10 +214,12 @@ QAYDALARI
 12.4. Media subyektlərinin və jurnalistlərin siyahısı istisna olmaqla, Reyestrə daxil edilmiş digər məlumatlar ictimaiyyət üçün açıq deyildir.
 12.5. Reyestrdə elektron sənədlərin təsdiqi və göndərilməsi elektron imzadan və ya qanunla müəyyənləşdirilmiş digər identifikasiya vasitələrindən istifadə edilməklə həyata keçirilir.
 12.6. İstifadəçilər identikləşdirildikdən sonra elektron kabinetdə açıq sənədlərlə (məlumatlarla), habelə özlərinə aid sənədlərlə (məlumatlarla) tanış ola və onları çap edə bilərlər, habelə həmin sənədlərin (məlumatların) gücləndirilmiş elektron imza ilə imzalanmış elektron variantlarını əldə edə, elektron xidmətlərdən istifadə edə, ödənişlər və digər əməliyyatlar həyata keçirə bilərlər.
-12.7. Reyestrdə vəsiqənin verilməsi və dəyişdirilməsi üçün ödənişlərin edilməsi “ASAN ödəniş” sistemi vasitəsilə (xidmət yerini tərk etmədən elektron qaydada) həyata keçirilir.
+12.7. Reyestrdə vəsiqənin verilməsi və dəyişdirilməsi üçün ödənişlərin edilməsi “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə (xidmət yerini tərk etmədən elektron qaydada) həyata keçirilir.[^4]
 12.8. Operator istifadəçinin Reyestr məlumatlarına giriş hüquqlarını aşağıdakı hallarda məhdudlaşdırır:
 12.8.1. Reyestrə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 12.8.2. bu Qaydalarla və Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları” ilə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
 
 [^1]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir
-[^2]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Media Reyestrinin aparılması Qaydaları”nın 10.1.4-cü yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyini” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyini” sözləri ilə əvəz edilmişdir
+[^2]: 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Media Reyestrinin aparılması Qaydaları”nın 4.2.9-cu yarımbəndə “ASAN ödəniş” sözlərindən sonra “informasiya” sözü əlavə edilmişdir.
+[^3]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Media Reyestrinin aparılması Qaydaları”nın 10.1.4-cü yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyini” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyini” sözləri ilə əvəz edilmişdir
+[^4]: 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Media Reyestrinin aparılması Qaydaları”nın 12.7-ci bənddə “sistemi” sözü “informasiya sistemi üzərindən ödəniş xidməti təchizatçıları” sözləri ilə əvəz edilmişdir.
