@@ -101,7 +101,7 @@ Bakı şəhəri, 21 yanvar 2017-ci il
 8.0.1. portalın fəaliyyətini və idarə olunmasını təşkil etmək, portal vasitəsilə dayanıqlı, fasiləsiz, operativ və təhlükəsiz xidmət göstərilməsini təmin etmək, onun funksional imkanlarının artırılması və təkmilləşdirilməsi istiqamətində tədbirlər görmək;
 8.0.2. iştirakçıların informasiya sistemlərinin portala təhlükəsiz inteqrasiyasını və onların qarşılıqlı əlaqəsini təmin etmək;
 8.0.3. portala daxil edilən məlumatların etibarlılığını, əlçatanlığını, təhrifolunmazlığını və konfidensiallığını (məxfiliyini), habelə onların ehtiyat surətlərinin saxlanmasını və mühafizəsini təmin etmək;
-8.0.4. lisenziya və ya icazələrin verilməsi üçün istifadəçilərin qanunla tələb olunan dövlət rüsumlarını və ya ödənişləri portal, “ASAN ödəniş” sistemi, portala inteqrasiya olunmuş digər ödəniş sistemləri və terminalları vasitəsilə ödəməsi barədə məlumatların qəbulunu, portalın müvafiq iştirakçılarına və istifadəçilərinə çatdırılmasını təmin etmək;
+8.0.4. lisenziya və ya icazələrin verilməsi üçün istifadəçilərin qanunla tələb olunan dövlət rüsumlarını və ya ödənişləri portal, “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları, portala inteqrasiya olunmuş digər ödəniş sistemləri və terminalları vasitəsilə ödəməsi barədə məlumatların qəbulunu, portalın müvafiq iştirakçılarına və istifadəçilərinə çatdırılmasını təmin etmək;
 8.0.5. portalın texniki-texnoloji infrastrukturunun təyinatı üzrə istismarını, ona texniki xidməti, təmirini və saxlanmasını təmin etmək, tərtib olunmuş qrafik üzrə profilaktik işlər aparmaq;
 8.0.6. portalın təhlükəsizliyinin pozulduğu, əsas avadanlıqlarda qəza (xəta) baş verdiyi hallarda onun ehtiyat mərkəzinin fəaliyyətə başlamasını təmin etmək, iştirakçıları və istifadəçiləri bu barədə məlumatlandırmaq, baş vermiş qəzanın (xətanın) aradan qaldırılması üçün müvafiq tədbirlər görmək;
 8.0.7. portala inteqrasiya olunan informasiya sistemlərinin, elektron xidmətlərin dayanıqlı və fasiləsiz fəaliyyətinin iştirakçılar tərəfindən təmin olunmasına nəzarət etmək;
@@ -140,8 +140,10 @@ Bakı şəhəri, 21 yanvar 2017-ci il
 10.0.7. reyestrə daxil olmaq və oradan məlumatları əldə etmək;
 10.0.8. bu Əsasnamədən irəli gələn digər hüquqları həyata keçirmək.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-29 noyabr 2019-cu il tarixli 867 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 noyabr 2019-cu il, № 266, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1715)
-3 avqust 2022-ci il tarixli 1797 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 857)
+1. 29 noyabr 2019-cu il tarixli 867 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 noyabr 2019-cu il, № 266, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1715)
+2. 3 avqust 2022-ci il tarixli 1797 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 857)
+3. 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
+4. 2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 937)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4.3-cü bənddə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
