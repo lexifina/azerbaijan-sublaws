@@ -48,6 +48,8 @@ QAYDASI
 29 dekabr 2021-ci il tarixli 1539 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1404)
 2 avqust 2022-ci il tarixli 1787 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 847)
 20 dekabr 2022-ci il tarixli 1913 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 dekabr 2022-ci il, “Xalq” qəzeti 21 dekabr 2022-ci il, № 279, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1423)
+19 iyul 2023-cü il tarixli 2233 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyul 2023-cü il, “Xalq” qəzeti, 20 iyul 2023-cü il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 958)
+2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 sentyabr 2016-cı il tarixli 1025 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənd ləğv edilmişdir.
