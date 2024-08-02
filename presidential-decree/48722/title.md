@@ -23,7 +23,7 @@ Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti rəisinin müa
 Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi rəisinin müavini
 Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti rəisinin müavini
 Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti rəisinin müavini
-Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin sədri.
+“Azərsığorta” Açıq Səhmdar Cəmiyyətinin sədri.[^1]
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. bu Fərmanın 3-cü hissəsi ilə yaradılan Komissiyanın təklifləri əsasında birdəfəlik ödəmənin verilməsi qaydasını iki ay müddətində Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 4.2. bu Fərmanın 1-ci və 8-ci hissələrində nəzərdə tutulmuş ödənişlərin verilməsi üçün Azərbaycan Respublikasının 2021-ci il dövlət büdcəsindən ilkin olaraq 50,0 (əlli) milyon manat vəsait ayrılması üçün tədbirlər görsün;
@@ -42,4 +42,11 @@ Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin sədri.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 dekabr 2021-ci il
-№1513
+№ 1513
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+24 yanvar 2023-cü il tarixli 1998 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 yanvar 2023-cü il, “Xalq” qəzeti, 25 yanvar 2023-cü il, № 16, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 86)
+2 avqust 2024-cü il tarixli 169 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 936)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 yanvar 2023-cü il tarixli 1998 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Azərbaycan Respublikası Dövlət Sığorta Kommersiya Şirkətinin” sözləri “Azərsığorta” Açıq Səhmdar Cəmiyyətinin” sözləri ilə əvəz edilmişdir.
+    2 avqust 2024-cü il tarixli 169 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsindən “Azərsığorta” Açıq Səhmdar Cəmiyyətinin sədri” sözləri çıxarılmışdır.
