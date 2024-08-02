@@ -200,6 +200,10 @@ Bakı şəhəri, 3 mart 2022-ci il
 13.5. Sahib istifadəçinin İnformasiya sistemindəki məlumatlara (elektron kabinetə) giriş hüququnu aşağıdakı hallarda məhdudlaşdıra bilər:
 13.5.1. İnformasiya sisteminə qeyri-qanuni daxilolma və ya müdaxilə baş verdikdə;
 13.5.2. bu Əsasnamədə müəyyən edilmiş tələblər yerinə yetirilmədikdə.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
+2 avqust 2024-cü il tarixli 170 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 937)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^2]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Elektron prokurorluq” informasiya sistemi haqqında Əsasnamə”nin 7.2.8-ci yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyini” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyini” sözləri ilə əvəz edilmişdir.
