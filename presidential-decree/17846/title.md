@@ -10,7 +10,7 @@ Bakı şəhəri, 27 yanvar 1997-ci il
  | Azərbaycan Respublikası Prezidentinin 1997-ci il 27 yanvar tarixli 546 nömrəli fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Narkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyası haqqında
 ƏSASNAMƏ
-1.ÜMUMİ MÜDDƏALAR
+1. ÜMUMİ MÜDDƏALAR
 1.1. Narkomanlığa və narkotik vasitələrin qanunsuz dövriyyəsinə qarşı mübarizə üzrə dövlət komissiyası (bundan sonra “komissiya” adlandırılacaqdır) Azərbaycan Respublikası Prezidentinin 1996-cı il 26 avqust tarixli 485 nömrəli fərmanı ilə yaradılmışdır.
 1.2. Komissiya üzərinə düşən vəzifələrin yerinə yetirilməsində Azərbaycan Respublikasının Prezidenti qarşısında məsuldur və fəaliyyəti barədə Azərbaycan Respublikasının Prezidentinə mütəmadi hesabat verir.
 1.3. Komissiya öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, habelə bu əsasnaməni rəhbər tutur.
@@ -36,10 +36,11 @@ Narkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Müba
 - komissiya səlahiyyətinə aid məsəllər üzrə qərarlar qəbul edir;
 - Azərbaycan Respublikası Prezidentinin razılığı ilə narkomanlığa və narkotik vasitələrin qanunsuz dövriyyəsinə qarşı mübarizə məsələlərinə dair beynəlxalq müqavilələr bağlayır;
 - komissiyanın fəaliyyətini təmin etmək məqsədi ilə respublika büdcəsi və beynəlxalq təşkilatların ayırdığı vasitələr hesabına maliyyələşdirilən hüquqi şəxs statusu olan və daimi fəaliyyət göstərən işçi qrupu yaradır, ona müvafiq tapşırıqlar verir;
+- barəsində məhvetmə qərarı qəbul edilmiş narkotik vasitələrin, psixotrop maddələrin və onların prekursorlarının məhv edilməsi məqsədilə külli və xüsusilə külli miqdarlarda olan narkotik vasitələrin, psixotrop maddələrin və onların prekursorlarının məhv edilməsi üzrə komissiyaların, habelə az və xeyli miqdarlarda olan narkotik vasitələrin, psixotrop maddələrin və onların prekursorlarının məhv edilməsi üzrə rayon (şəhər) komissiyalarının fəaliyyətinə nəzarət edir;[^1]
 - narkomanlığa və narkotik vasitələrin qanunsuz dövriyyəsinə qarşı mübarizə ilə əlaqədar xarici dövlətlərin və beynəlxalq təşkilatların Azərbaycan Respublikasına ayırdıqları vasitədən mərkəzi və yerli icra hakimiyyəti orqanlarının, habelə idarə və təşkilatların səmərəli istifadə etməsinə nəzarət edir;
 - səlahiyyətlərinə aid məsələlərlə bağlı mütəxəssislərin xaricə göndərilməsini və xarici mütəxəssislərin Azərbaycana dəvət edilməsini təmin edir.
 Komissiya narkotiklərə nəzarət üzrə proqramın həyata keçirilməsinə yardım edilməsi məqsədi ilə fond yarada bilər.
-4. KOMİSSiYANIN İŞİNİN TƏŞKİLİ
+4. KOMİSSİYANIN İŞİNİN TƏŞKİLİ
 4.1. Komissiyanın tərkibini Azərbaycan Respublikasının Prezidenti müəyyən edir.
 4.2. Komissiyanın işinə Azərbaycan Respublikası Prezidentinin təyin etdiyi sədr rəhbərlik edir.
 4.3. Komissiya öz fəaliyyətini iclaslar vasitəsilə həyata keçirir.
@@ -55,7 +56,7 @@ Komissiya narkotiklərə nəzarət üzrə proqramın həyata keçirilməsinə ya
 - komissiyanın iş planını təsdiq etmək;
 - komissiyanın iclaslarında sədrlik etmək;
 - komissiyanın iclaslarının gündəliyini müəyyənləşdirmək;
-- komissiyanın qərarlarını imzalamaq;
+- komissiyanın qərarlarını, həmçinin Komissiyanın fəaliyyəti ilə bağlı icrası məcburi olan daxili əmr və sərəncamları imzalamaq;[^2]
 - Azərbaycan Respublikasının Prezidenti ilə razılaşdırılmaqla narkotiklərin dövriyyəsi ilə bağlı məsələlərlə əlaqədar xarici ölkələrin müvafiq qurumları ilə müqavilələr bağlamaq;
 - müvafiq orqan və təşkilatlarda komissiyanı təmsil etmək;
 - komissiyanın qərarlarının icrası ilə əlaqədar müvafiq orqanlara, təşkilatlara, idarələrə müraciət etmək;
@@ -66,3 +67,9 @@ Komissiya narkotiklərə nəzarət üzrə proqramın həyata keçirilməsinə ya
 - işçi qrupu tərəfindən müvafiq qaydada bağlanmış saziş və müqavilələri təsdiq etmək;
 - komissiyanın sədri vəzifələrini yerinə yetirmək üçün Azərbaycan Respublikasının qanunvericiliyində nəzərdə tutulmuş digər hüquqlardan da istifadə edə bilər.
 Komissiyanın sədr müavini sədr tərəfindən müəyyən edilmiş məsələləri həll edir, sədrin tapşırığı ilə onun ayrı-ayrı səlahiyyətlərini həyata keçirir, sədr olmadıqda və ya öz vəzifələrini yerinə yetirə bilmədikdə onu əvəz edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+5 avqust 2024-cü il tarixli 173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2024-cü il, “Azərbaycan” qəzeti, 6 avqust 2024-cü il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 940)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 avqust 2024-cü il tarixli 173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Narkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyası haqqında Əsasnamə”də 3.1-ci bəndin altıncı – səkkizinci abzasları müvafiq olaraq yeddinci – doqquzuncu abzaslar hesab olunmuşdur və yeni məzmunda altıncı abzas əlavə edilmişdir.
+[^2]: 5 avqust 2024-cü il tarixli 173 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Narkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə Qarşı Mübarizə üzrə Dövlət Komissiyası haqqında Əsasnamə”də 5.1-ci bəndin beşinci abzasına “qərarlarını” sözündən sonra “, həmçinin Komissiyanın fəaliyyəti ilə bağlı icrası məcburi olan daxili əmr və sərəncamları” sözləri əlavə edilmişdir.
