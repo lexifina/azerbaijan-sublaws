@@ -51,10 +51,10 @@ QAYDALARI
 6.1. gəminin adı və tipi;
 6.2. gəminin Beynəlxalq Dəniz Təşkilatı nömrəsi (bundan sonra – BDT nömrəsi);[^7]
 6.3. çağırış siqnalı;
-6.4. giriş/çıxış limanının adı;
-6.5. limana girişin/çıxışın tarixi;
+6.4. giriş/çıxış limanının və ya dəniz əməliyyatları bazasının adı;
+6.5. limana və ya dəniz əməliyyatları bazasına girişin/çıxışın tarixi;
 6.6. milli mənsubiyyəti (Dövlət bayrağı);
-6.7. gəminin tərk etdiyi son limanın adı.
+6.7. gəminin tərk etdiyi son limanın və ya dəniz əməliyyatları bazasının adı.
 7. Siyahıya hər bir heyət üzvü haqqında aşağıdakı məlumatlar daxil edilir:
 7.1. soyadı, adı, atasının adı;
 7.2. gəmidə tutduğu vəzifə;
@@ -66,12 +66,12 @@ QAYDALARI
 8.2. gəmiyə üzgüçülük təcrübəsi keçmək üçün göndərilmiş təlim-tədris mərkəzlərinin müdavimləri;[^8]
 8.3. gəmilərdə işləmək üçün xidməti ezamiyyətə göndərilən şəxslər və gəmi sahibinin nümayəndələri;
 8.4. gəminin heyət üzvlərinin gəmidə olan ailə üzvləri, valideynləri və övladlığa götürülənləri.
-9. Üzgüçülük təcrübəsi keçmək üçün göndərilmiş tədris müəssisələrinin müdavimləri və gəmiyə xidməti ezamiyyətə göndərilən şəxslər, habelə gəmi sahibinin nümayəndələri gəmidə olarkən onların vəzifələri gəmi sahibi tərəfindən müəyyənləşdirilir.
+9. Üzgüçülük təcrübəsi keçmək üçün göndərilmiş təlim-tədris mərkəzlərinin müdavimləri və gəmiyə xidməti ezamiyyətə göndərilən şəxslər, habelə gəmi sahibinin nümayəndələri gəmidə olarkən onların vəzifələri gəmi sahibi tərəfindən müəyyənləşdirilir.
 10. Siyahıda ardıcıllıq - Siyahı Azərbaycan Respublikası Nazirlər Kabinetinin 83 nömrəli 8 may 2000-ci il tarixli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının nəqliyyat donanması gəmilərində xidmət Nizamnaməsi”nə uyğun olaraq gəmi heyəti üzvlərinin aid olduqları xidmətlər və gəmidə tutduqları vəzifələr əsas alınaraq tərtib edilir.
 11. Siyahı aşağıda göstərilən qaydada tərtib edilir:
-11.1. gəmi Azərbaycan Respublikasının limanına (liman məntəqələrinə) daxil olduqda və ya oranı tərk etdikdə - Azərbaycan dilində;
-11.2. gəmi xarici limana (liman məntəqələrinə) daxil olduqda və ya oranı tərk etdikdə – ingilis dilində.[^9]
-12. Azərbaycan Respublikasının Dövlət bayrağı altında üzən gəmilər limanı tərk edərək səfərə çıxdıqda Siyahı gəmi kapitanının və ya gəmi sahibinin imzası və müvafiq möhürü ilə təsdiqlənir.
+11.1. gəmi Azərbaycan Respublikasının limanına və ya dəniz əməliyyatları bazasına (liman məntəqələrinə) daxil olduqda və ya oranı tərk etdikdə - Azərbaycan dilində;
+11.2. gəmi xarici limana və ya dəniz əməliyyatları bazasına (liman məntəqələrinə) daxil olduqda və ya oranı tərk etdikdə – ingilis dilində.[^9]
+12. Azərbaycan Respublikasının Dövlət bayrağı altında üzən gəmilər limanı və ya dəniz əməliyyatları bazasını tərk edərək səfərə çıxdıqda Siyahı gəmi kapitanının və ya gəmi sahibinin imzası və müvafiq möhürü ilə təsdiqlənir.
 13. Siyahı aydın və tam olaraq doldurulmalıdır.
 14. Gəminin heyət üzvlərinin şəxsiyyətlərini təsdiq edən sənədlər aşağıdakılardır:
 14.1. Azərbaycan Respublikası vətəndaşları üçün – dənizçinin şəxsiyyət sənədi, Azərbaycan Respublikası vətəndaşının pasportu və Azərbaycan Respublikası vətəndaşının şəxsiyyət vəsiqəsi;
@@ -86,6 +86,8 @@ QAYDALARI
 2. 23 iyul 2019-cu il tarixli 008 nömrəli Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201907230008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 avqust 2019-cu il)
 3. 6 yanvar 2022-ci il tarixli KQ-1/22 nömrəli Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201060122, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 yanvar 2022-ci il)
 4. 17 mart 2022-ci il tarixli KQ-5/22 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202203170522, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 aprel 2022-ci il)
+5. 22 noyabr 2023-cü il tarixli 3-27/3-7-16/2023 nömrəli Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309133711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 26 sentyabr 2023-cü il)
+6. 26 iyul 2024-cü il tarixli 3-27/3-7-14/2024 nömrəli Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202408063714, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 iyul 2019-cu il tarixli 008 nömrəli Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201907230008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 avqust 2019-cu il) ilə preambuladan “Azərbaycan Respublikasının Prezidentinin 20 aprel 2006-cı il tarixli, 395 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə”nin 18-ci bəndini rəhbər tutaraq” sözləri çıxarılmışdır.
