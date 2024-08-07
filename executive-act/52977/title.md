@@ -607,6 +607,8 @@ Tirajın uduş fondunun oynanılmasının nəticələri haqqında akt Lotereya t
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 10 oktyabr 2023-cü il tarixli 22 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310100022, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 oktyabr 2023-cü il)
 2. 15 noyabr 2023-cü il tarixli 25 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202311150025, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 noyabr 2023-cü il)
+3. 29 dekabr 2023-cü il tarixli 29 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312290029, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 yanvar 2023-cü il)
+4. 22 iyul 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407220008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 6 avqust 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 oktyabr 2023-cü il tarixli 22 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202310100022, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 oktyabr 2023-cü il) ilə “Lotereyaların təşkili və keçirilməsi Qaydası”nın 2.6-cı, 8.5-ci, 10.1-ci və 12.7-ci bəndlərdə “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilmişdir.
