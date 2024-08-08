@@ -307,7 +307,7 @@ Meşə istifadəçiləri tərəfindən yanğın təhlükəsizlik qaydalarının 
 Yanğın təhlükəsizlik qaydaları və meşə qanunvericiliyinin pozulmaları halları baş verdiyi təqdirdə bu barədə protokollar (aktlar) tərtib edib rəhbərliyə təqdim edir.
 Meşə qanunvericiliyinin pozulmasına görə təbiətə dəymiş ziyanların ödənilməsini təmin edir.
 Meşələrdə yüksək yanğın təhlükəsi dövründə əhalinin, nəqliyyat vasitələrinin meşəyə girməsini və bu sahələrdə görülən müəyyən növ işlərin fəaliyyətinin müvəqqəti dayandırılmasını təmin edir.
-Meşə ərazilərində istehsalat və məişət tullantıları basdırılmasının qarşısını almaq istiqamətində tədbirlər görür.
+Meşə ərazilərində tullantıların basdırılmasının qarşısını almaq istiqamətində tədbirlər görür.[^1]
 Meşə fondundan səmərəli istifadəyə, meşələri məhv olmadan, zədələnmədən, zəifləmədən, çirklənmədən və digər mənfi təsirlərdən mühafizə edir.
 Meşəbəyilərin, meşə mühafizəçilərinin və yanğın keşikçilərinin bilik səviyyələrinin artırılması üzrə təlimlər təşkil edir.
 Meşə qanunvericiliyinin pozulması hallarını aşkar edib qanunamüvafiq tədbir görür.
@@ -422,3 +422,8 @@ Bilməlidir: su nasosunun əsas iş prinsiplərini (işə salma və dayandırma)
 7-ci dərəcə: əmək stajına tələb qoyulmadan;
 8-ci dərəcə: xidmət etdiyi sahədə 1 ildən az olmayaraq əmək stajı olduqda;
 9-cu dərəcə: xidmət etdiyi sahədə 3 ildən az olmayaraq əmək stajı olduqda.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 iyul 2024-cü il tarixli 3-17/3-5-20/2024 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407293520, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyul 2024-cü il tarixli 3-17/3-5-20/2024 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202407293520, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2024-cü il) ilə “Meşə təsərrüfatı sahəsinə aid olan qulluqçu vəzifələrinin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “TARİF-İXTİSAS XÜSUSİYYƏTLƏRİ”nin “2. MÜTƏXƏSSİSLƏR” bölməsinin “MEŞƏ TƏSƏRRÜFATI MƏRKƏZİNDƏ MEŞƏ MÜHAFİZƏ MÜHƏNDİSİ” hissəsinin səkkizinci abzasında “istehsalat və məişət tullantıları” sözləri “tullantıların” sözü ilə əvəz edilmişdir.
