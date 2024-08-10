@@ -104,8 +104,8 @@ nikah müqaviləsinin dəyişdirilməsi, pozulması və etibarsız hesab edilmə
 83 | onlardan: iddia icraatına keçirilmiş işlər
  | Cədvəlin ardı
 Sətrin nömrəsi | İşin növləri | Maddənin nömrəsi | Qalıq işlər üzrə icraatda olan işlərin müddəti (məhkəməyə daxil olduğu gündən) | MPM-in 364-cü maddəsinin tələbləri pozulmaqla Apellyasiya məhkəməsinə göndərilmiş işlərin sayı | Müvəqqəti təminat tədbirləri tətbiq edilməsi barədə ərizə daxil olmuşdur | Hesabat dövründə baxılmış işlər üzrə | İşlərin baxılmasında iştirak etmişdir | Dövlət rüsumunun məbləği
-1-2 il | 2-3 il | 3-5 il | 5 ildən artıq | xüsusi qərardad çıxarılmışdır | xüsusi qəradadın yerinə yetirilməsi barədə məlumat daxil olmuşdur | Fiziki şəxsin nümayəndəsi | o cümlədən: Vəkil | onlardan: ödənişsiz əsaslarla | Hüquqi şəxsin nümayəndəsi | o cümlədən: Vəkil
-A | B | C | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30
+1-2 il | 2-3 il | 3-5 il | 5 ildən artıq | xüsusi qərardad çıxarılmışdır | xüsusi qəradadın yerinə yetirilməsi barədə məlumat daxil olmuşdur | Fiziki şəxsin nümayəndəsi | o cümlədən: Vəkil | onlardan: ödənişsiz əsaslarla | Hüquqi şəxsin nümayəndəsi | o cümlədən: Vəkil | Prokuror
+A | B | C | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 29-1[^5] | 30
 1 | Ailə münasibətləri üzrə mübahisələr üzrə | Ailə Məcəlləsi
 2 | o cümlədən: | 40
 nikah müqaviləsinin dəyişdirilməsi, pozulması və etibarsız hesab edilməsi üzrə
@@ -200,7 +200,7 @@ GÖSTƏRİŞ
 · 18-ci sətir 19-21-ci sətirlərin cəminə bərabər olmalıdır;
 · 22-ci sətir 23-cü və 24-cü sətirlərin cəminə bərabər və ya ondan çox olmalıdır;
 · 25-ci sətir 26-29-cu sətirlərin cəminə bərabər və ya ondan çox olmalıdır;
-· 35-ci sətir 36-cı, 37-ci, 39–45-ci, 47-ci, 49-51-ci sətirlərin cəminə bərabər olmalıdır;[^5]
+· 35-ci sətir 36-cı, 37-ci, 39–45-ci, 47-ci, 49-51-ci sətirlərin cəminə bərabər olmalıdır;[^6]
 · 52-ci sətir 53-cü və 54-cü sətirlərin cəminə bərabər və ya ondan çox olmalıdır;
 · 56-cı sətir 57-71-ci sətirlərin cəminə bərabər olmalıdır;
 · 72-ci sətir 73-76-cı sətirlərin cəminə bərabər olmalıdır;
@@ -219,4 +219,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     41 | Onlardan: İpoteka
 [^3]: 8 sentyabr 2023-cü il tarixli 41/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309084109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 sentyabr 2023-cü il) ilə “Birinci instansiya məhkəmələrində mülki işlərə baxılması haqqında” 2 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 43-cü sətrindən sonra (hər iki halda) yeni məzmunda 43-1-ci sətir əlavə edilmişdir.
 [^4]: 31 mart 2023-cü il tarixli 16/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2023-cü il) ilə “Birinci instansiya məhkəmələrində mülki işlərə baxılması haqqında” 2 №-li (yarımillik, illik) rəsmi statistika hesabatı formasından 67-ci sətir (hər iki halda) çıxarılmışdır.
-[^5]: 8 sentyabr 2023-cü il tarixli 41/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309084109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 sentyabr 2023-cü il) ilə “Birinci instansiya məhkəmələrində mülki işlərə baxılması haqqında” 2 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin altıncı abzasında “39-cu, 40-cı, 42-45-ci” sözləri “39–45-ci” sözləri ilə əvəz edilmişdir.
+[^5]: 8 avqust 2024-cü il tarixli 26/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202408082609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 avqust 2024-cü il) ilə “Birinci instansiya məhkəmələrində mülki işlərə baxılması haqqında” 2 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının “İşlərin baxılmasında iştirak etmişdir” sütununa “Prokuror” məzmununda 29-1-ci altsütun əlavə edilmişdir.
+[^6]: 8 sentyabr 2023-cü il tarixli 41/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309084109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 sentyabr 2023-cü il) ilə “Birinci instansiya məhkəmələrində mülki işlərə baxılması haqqında” 2 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin altıncı abzasında “39-cu, 40-cı, 42-45-ci” sözləri “39–45-ci” sözləri ilə əvəz edilmişdir.
