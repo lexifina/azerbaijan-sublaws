@@ -145,11 +145,12 @@ nikah müqaviləsinin dəyişdirilməsi, pozulması və etibarsız hesab edilmə
 36 | o cümlədən: Alqı-satqı müqaviləsi üzrə | 567-658
 37 | İcarə müqaviləsi üzrə | 700-722
 38 | onlardan: torpaq icarə müqaviləsi üzrə | 706-722
-39 | Borc müqaviləsi üzrə | 739-746
-40 | Kredit
-41 | Onlardan: İpoteka
+39 | Borc müqaviləsi üzrə | 739-742
+40 | Kredit müqaviləsi üzrə | 743–745
+41 | İstehlak krediti müqaviləsi üzrə | 746–746-6
 42 | Zaminlik | 470-477
 43 | Girov | 276-306
+43-1 | İpoteka | 307–323-1
 44 | Renta
 45 | Daşıma müqavilələri üzrə | 842-861
 46 | onlardan: yük daşınması müqaviləsi üzrə | 850-861
@@ -210,6 +211,8 @@ GÖSTƏRİŞ
 · 11-ci sütun 3-cü, 5-ci, 7-9-cu sütunların cəminə bərabər olmalıdır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 31 mart 2023-cü il tarixli 16/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202303311609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2023-cü il)
+2. 8 sentyabr 2023-cü il tarixli 41/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309084109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 sentyabr 2023-cü il)
+3. 8 avqust 2024-cü il tarixli 26/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202408082609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 9 avqust 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 sentyabr 2023-cü il tarixli 41/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309084109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 sentyabr 2023-cü il) ilə “Birinci instansiya məhkəmələrində mülki işlərə baxılması haqqında” 2 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının 39-cu sətrində (hər iki halda) “739-746” rəqəmləri “739-742” rəqəmləri ilə əvəz edilmişdir.
