@@ -71,7 +71,9 @@ QAYDALARI
 7. 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 30 dekabr 2020-ci il, № 276)
 8. 10 mart 2021-ci il tarixli 1297 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 mart 2021-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 221)
 9. 09 avqust 2021-ci il tarixli 1414 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 10 avqust 2021-ci il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 8, maddə 906)
-10. 1 fevral 2022-ci il tarixli 2014 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 1 fevral 2023-cü il, “Azərbaycan” qəzeti, 2 fevral 2023-cü il, № 23)
+10. 1 fevral 2022-ci il tarixli 2014 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2023-cü il, “Azərbaycan” qəzeti, 2 fevral 2023-cü il, № 23, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 222)
+11. 10 aprel 2023-cü il tarixli 2095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 aprel 2023-cü il, “Azərbaycan” qəzeti, 11 aprel 2023-cü il, № 74, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 480)
+12. 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2024-cü il, “Azərbaycan” qəzeti, 13 avqust 2024-cü il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 943)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın adında və 1-ci bəndində "İcra hakimiyyəti" sözləri "Dövlət" sözü ilə əvəz edilmişdir.
@@ -79,6 +81,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 24 iyun 2009-cu il tarixli 107 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 3-cü bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3. Dövlət qulluqçusunun ixtisas dərəcəsi onun ixtisas səviyyəsini göstərir, onun tuta bildiyi dövlət qulluğu növlərinin və dövlət vəzifələrinin təsnifat siyahısını müəyyənləşdirir, dövlət qulluqçusuna vəzifə maaşına əlavə haqq almaq və sosial təminatlardan istifadə etmək hüququ verir.
+    10 aprel 2023-cü il tarixli 2095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın 3-cü hissəsi ləğv edilmişdir.
 [^4]: 4 avqust 2003-cü il tarixli 912 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi qaydalarının” 4-cü bəndindən "inzibati" sözü çıxarılmış və bəndə üçüncü cümlə əlavə edilmişdir.
     24 iyun 2009-cu il tarixli 107 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət orqanlarında dövlət qulluqçularına ixtisas dərəcələrinin verilməsi Qaydaları”nın ilə 4-cü bəndin ikinci cümləsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
