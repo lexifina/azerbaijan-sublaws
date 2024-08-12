@@ -45,7 +45,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.18. həmin Qanunun 24.6-cı maddəsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi nəzərdə tutulur;
 2.19. həmin Qanunun 33.2-ci maddəsinin birinci cümləsində (üçüncü halda) “orqan (qurum)” dedikdə Azərbaycan Respublikası Prezidentinin Administrasiyası və Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur; [^14]
 2.20. həmin Qanunun 33.2-ci maddəsinin birinci cümləsində “orqanların (qurumların) işçiləri” dedikdə Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçuları, həmçinin Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin işçiləri nəzərdə tutulurlar;
-2.21. həmin Qanunun 8.0.16-cı maddəsində “müvafiq icra hakimiyyəti orqanı” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur.[^15]
+2.21. həmin Qanunun 8.0.16-cı maddəsində “müvafiq icra hakimiyyəti orqanı” dedikdə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur;[^15]
+2.22. həmin Qanunun 4.4.11-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ədliyyə Nazirliyi nəzərdə tutulur.[^16]
 3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi:
 3.1. “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun 1.1.16-cı maddəsinə uyğun olaraq, konkret peşə sahəsi üzrə işçinin yerinə yetirməli olduğu işin məzmununa və əmək şəraitinə qoyulan minimum tələbləri üç ay müddətində təsdiq edib Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 3.2. həmin Qanunun 5.3-cü maddəsinə uyğun olaraq, elektron ərizənin formasını üç ay müddətində təsdiq edib Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -99,3 +100,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     8 iyul 2024-cü il tarixli 132 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.17-ci bənddə “və 25.2-ci” sözləri “, 25.2-ci və 26.6-cı (ikinci halda)” sözləri ilə əvəz edilmişdir.
 [^14]: 22 may 2020-ci il tarixli 1036 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.19-cu və 2.20-ci bəndlər ləğv edilmişdir.
 [^15]: 3 iyul 2019-cu il tarixli 769 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.20-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.21-ci bənd əlavə edilmişdir.
+[^16]: 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.21-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.22-ci bənd əlavə edilmişdir.

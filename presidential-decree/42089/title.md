@@ -13,10 +13,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 11 fevral 2019-cu il
-№527
- | Azərbaycan Respublikası Prezidentinin
- | 2019-cu il 11 fevral tarixli 527 nömrəli Fərmanı ilə
- | TƏSDİQ EDİLMİŞDİR
+№ 527
+ | Azərbaycan Respublikası Prezidentinin 2019-cu il 11 fevral tarixli 527 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Dövlət qulluqçusunun şəxsi işinin aparılması
 QAYDALARI
 1. ÜMUMİ MÜDDƏALAR
@@ -40,10 +38,10 @@ QAYDALARI
 2.3.2. “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 28-ci və 29-cu maddələrinə uyğun olaraq, dövlət qulluğuna qəbul haqqında ərizə, müsabiqə vasitəsilə dövlət qulluğuna qəbul edilmiş şəxslər üçün müsabiqənin, müsahibə vasitəsilə inzibati vəzifələri tutmuş şəxslər üçün müsahibənin nəticəsinə dair sənədlər;
 2.3.3 dövlət qulluğu vəzifəsinə təyin edilməsi, dövlət qulluqçusunun başqa dövlət qulluğu vəzifəsinə keçirilməsi, müvəqqəti olaraq başqa dövlət qulluğu vəzifəsi üzrə qulluq funksiyalarının yerinə yetirilməsinin ona həvalə edilməsi haqqında sənədlərin surəti;
 2.3.4. dövlət qulluğuna xitam verilməsi haqqında sənədlərin surəti;
-2.3.5. əmək müqavilələrinin əsli, əmək müqavilələrinə dəyişikliklər edilməsi haqqında sənədlərin əsli, habelə əmək müqavilələrinin bağlanılması, onlara dəyişikliklər edilməsi və xitam verilməsi ilə bağlı əmək müqaviləsi bildirişinin qeydiyyata alınmasına dair müvafiq məlumatlar;
+2.3.5. əmək müqavilələrinin əsli, əmək müqavilələrində dəyişikliklər edilməsi haqqında sənədlərin əsli, elektron sənəd formasında bağlanılan əmək müqavilələrinə münasibətdə isə əmək müqavilələri, onlarda edilmiş dəyişikliklər və onlara xitam verilməsi barədə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemindən çıxarış;[^1]
 2.3.6. dövlət qulluqçusunun imzaladığı dövlət qulluqçusunun andı;
 2.3.7. “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 28.10-cu maddəsinə əsasən, daimi dövlət qulluğuna qəbula dair Azərbaycan Respublikasının adından verilən sənəd;
-2.3.8. ixtisas dərəcələrinin, habelə hərbi rütbələrin, diplomatik və ya digər xüsusi rütbələrin verilməsi, aşağı salınması və onlardan məhrum edilməsi haqqında sənədlərin surəti; [^1]
+2.3.8. ixtisas dərəcələrinin, habelə hərbi rütbələrin, diplomatik və ya digər xüsusi rütbələrin verilməsi, aşağı salınması və onlardan məhrum edilməsi haqqında sənədlərin surəti; [^2]
 2.3.9. dövlət qulluqçusunun xidməti fəaliyyətinin qiymətləndirilməsinin nəticələri barədə sənədlər;
 2.3.10. dövlət qulluqçusunun sertifikatları barədə məlumat;
 2.3.11. 2016-cı il 9 avqust tarixinədək attestasiyadan keçmiş dövlət qulluqçusunun attestasiya vərəqəsi və xidməti xasiyyətnaməsi;
@@ -55,10 +53,10 @@ QAYDALARI
 2.4. Dövlət qulluqçusunun şəxsi işinin üçüncü hissəsinə aşağıdakı sənədlər tikilir:
 2.4.1. şəxsiyyət vəsiqəsinin, diplomatik və ya xidməti pasportun (vardırsa) surəti;
 2.4.2. təhsili haqqında, habelə əlavə təhsil, elmi dərəcə və elmi adların verilməsi haqqında rəsmi sənədlərin surəti;
-2.4.3. əmək kitabçasının və hərbi xidmət keçməsini təsdiq edən sənədlərin surəti;
+2.4.3. əmək kitabçasının (olduğu halda) və hərbi xidmət keçməsini təsdiq edən sənədlərin surəti;[^3]
 2.4.4. hərbi qeydiyyat haqqında sənədlərin (hərbi vəzifəlilər və çağırışçılar üçün) surəti;
 2.4.5. dövlət qulluqçusunun xidməti vəsiqəsinin surəti;
-2.4.6. dövlət sosial sığorta şəhadətnaməsinin surəti;[^2]
+2.4.6. dövlət sosial sığorta şəhadətnaməsinin surəti;[^4]
 2.4.7. sağlamlıq haqqında arayış (olduğu halda);
 2.4.8. dövlət qulluqçusunun soyadı, adı və ata adı dəyişmişdirsə, işlədiyi dövlət orqanında buna dair qəbul edilmiş sənəd;
 2.4.9. dövlət qulluqçusunun şəxsi işi ilə tanış olduqdan sonra yazılı izahatları olduqda, həmin sənədlər;
@@ -110,7 +108,7 @@ Soyadınızı, adınızı və ya atanızın adını dəyişmisinizsə, nə vaxt 
 Doğulduğunuz tarix (gün, ay, il) və yer (ölkə, şəhər, rayon, qəsəbə, kənd)
 Cinsiniz
 Vətəndaşlığınız (dəyişmisinizsə, nə vaxt və hansı səbəbə görə)
-Təhsiliniz (tam orta, ilk peşə, orta ixtisas, ali) [^3]
+Təhsiliniz (tam orta, ilk peşə, orta ixtisas, ali) [^5]
 Təhsil müəssisəsinin adı, fakültə | Təhsil dövrü | Təhsil haqqında sənəd üzrə ixtisasınız və peşəniz | Təhsil haqqında sənədin nömrəsi, verildiyi tarix (gün, ay, il)
 daxil olduğunuz tarix | bitirdiyiniz tarix
 Əlavə təhsiliniz (ixtisasartırma, təkmilləşdirmə və s. kurslarda iştirak)
@@ -130,7 +128,7 @@ Hərbi xidmətə münasibətiniz, hərbi rütbəniz və verildiyi tarix (gün, a
 Cinayət məsuliyyətinə cəlb edilmisinizsə, nə vaxt və hansı əmələ görə
 Əlavə etmək istədiyiniz məlumat
 Şəxsiyyət vəsiqənizin seriyası, nömrəsi__________________________________________________
-Fərdi identifikasiya nömrəniz (FİN)_____________________________________________________ Sosial sığorta nömrəniz (SSN)__________________________[^4]
+Fərdi identifikasiya nömrəniz (FİN)_____________________________________________________ Sosial sığorta nömrəniz (SSN)__________________________[^6]
 Qeydiyyatda olduğunuz ünvan və ev telefonu ___________________________________________
 Faktiki yaşadığınız ünvan və ev telefonu _______________________________________________
 İş tel.: _______________________________ Mob.tel.: _____________________________
@@ -162,7 +160,7 @@ DÖVLƏT QULLUQÇUSUNUN ŞƏXSİ VƏRƏQƏSİ ÜMUMİ MƏLUMAT
 1. Soyadı _________________________ Adı ___________________________ Atasının adı ___________________________
 2. Doğulduğu tarix _____________________________ 3. Doğulduğu yer ________________________________________ (gün, ay, il)
 4. Xarici dil bilməsi ________________________________________________________________________________________________
-5. Təhsil _______________________________________________________________________________________________ (ali, orta ixtisas, ilk peşə, tam orta) [^5]
+5. Təhsil _______________________________________________________________________________________________ (ali, orta ixtisas, ilk peşə, tam orta) [^7]
 / Təhsil müəssisəsinin adı Təhsil haqqında sənəd üzrə peşəsi, ixtisası Təhsil haqqında sənəd, seriyası, nömrəsi Bitirmə tarixi / / /
 6. Elmi dərəcəsi, elmi adı _________________________________________________________________________________ (fəlsəfə doktoru, elmlər doktoru, dosent, professor)
 7. Ümumi iş stajı ___________________ il ___________________________ay __________________________________gün
@@ -174,7 +172,7 @@ Hazırda işlədiyi orqanda iş stajı ______________ il _______________________
 HƏRBİ QEYDİYYAT BARƏDƏ MƏLUMAT
 Qeydiyyat qrupu _________________________________ | Hərbi qeydiyyat üzrə Səfərbərlik və Hərbi
 Qeydiyyat kateqoriyası ___________________________ | Xidmətə Çağırış üzrə Dövlət Xidmətinin
-Hərbi rütbə _____________________________________ | yerli baş idarə, idarə, şöbə və ya bölməsinin adı_________________[^6]
+Hərbi rütbə _____________________________________ | yerli baş idarə, idarə, şöbə və ya bölməsinin adı_________________[^8]
 Heyət __________________________________________ | Hərbi qeydiyyata alındığı tarix ______________________
 Hərbi uçot ixtisası _______________________________ | Ümumi (komanda nömrəsi) _________________________
 Hərbi xidmətə yararlıq ___________________________ | Xüsusi ____________________________________________
@@ -214,12 +212,17 @@ Verildiyi tarix | Kimə | İmza | Telefon nömrəsi | Qaytarıldığı tarix
 3. 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 579)
 4. 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 323)
 5. 18 noyabr 2023-cü il tarixli 2360 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2023-cü il, “Xalq” qəzeti, 19 noyabr 2023-cü il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1514)
+6. 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2024-cü il, “Azərbaycan” qəzeti, 13 avqust 2024-cü il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 943)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.3.8-ci yarımbəndinə “verilməsi” sözündən sonra “, aşağı salınması və onlardan məhrum edilməsi” sözləri əlavə edilmişdir.
-[^2]: 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.4.6-cı yarımbənd ləğv edilmişdir.
-[^3]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 2 nömrəli əlavə – “Kadrlar uçotunun şəxsi vərəqəsi”nin “Təhsiliniz” hissəsindən “ilk” sözü çıxarılmışdır.
-[^4]: 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2 nömrəli əlavəyə “Fərdi identifikasiya nömrəniz (FİN)” sözlərindən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^1]: 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.3.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.3.5. əmək müqavilələrinin əsli, əmək müqavilələrinə dəyişikliklər edilməsi haqqında sənədlərin əsli, habelə əmək müqavilələrinin bağlanılması, onlara dəyişikliklər edilməsi və xitam verilməsi ilə bağlı əmək müqaviləsi bildirişinin qeydiyyata alınmasına dair müvafiq məlumatlar;
+[^2]: 26 dekabr 2020-ci il tarixli 1218 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.3.8-ci yarımbəndinə “verilməsi” sözündən sonra “, aşağı salınması və onlardan məhrum edilməsi” sözləri əlavə edilmişdir.
+[^3]: 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.4.3-cü yarımbəndinə “kitabçasının” sözündən sonra “(olduğu halda)” sözləri əlavə edilmişdir.
+[^4]: 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.4.6-cı yarımbənd ləğv edilmişdir.
+[^5]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 2 nömrəli əlavə – “Kadrlar uçotunun şəxsi vərəqəsi”nin “Təhsiliniz” hissəsindən “ilk” sözü çıxarılmışdır.
+[^6]: 16 iyun 2021-ci il tarixli 1364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2 nömrəli əlavəyə “Fərdi identifikasiya nömrəniz (FİN)” sözlərindən sonra yeni məzmunda sətir əlavə edilmişdir.
     18 noyabr 2023-cü il tarixli 2360 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 2 nömrəli əlavə – “Kadrlar uçotunun şəxsi vərəqəsi”nin “Dövlət sosial sığorta sistemində sosial sığorta nömrəniz (SSN)” sətrində “Dövlət sosial sığorta sistemində sosial” sözləri “Sosial” sözü ilə əvəz edilmişdir.
-[^5]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Ümumi məlumat” hissəsinin 5-ci bəndindən “ilk” sözü çıxarılmışdır.
-[^6]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Hərbi qeydiyyat barədə məlumat” hissəsinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
+[^7]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Ümumi məlumat” hissəsinin 5-ci bəndindən “ilk” sözü çıxarılmışdır.
+[^8]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Hərbi qeydiyyat barədə məlumat” hissəsinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
