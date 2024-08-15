@@ -1,0 +1,9 @@
+“Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 387 nömrəli Fərmanında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2024-cü il 29 mart tarixli 1114-VIQD nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
+“Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 387 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 8 (III kitab), maddə 610 (Cild I); 2024, № 1, maddələr 24, 33, № 4, maddə 387) 2-ci hissəsinin iyirmi birinci–iyirmi dördüncü abzasları müvafiq olaraq iyirmi ikinci–iyirmi beşinci abzaslar hesab olunsun və aşağıdakı məzmunda iyirmi birinci abzas əlavə edilsin:
+“həmin Məcəllənin 251.9-cu maddəsinin ikinci cümləsində, 253-1.6-cı maddəsində, 253-1.7-ci maddəsinin üçüncü cümləsində, 253-1.10-cu, 253-1.16-cı, 446.2-2-ci və 448.6-3-cü maddələrində “orqan (qurum)” dedikdə Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;”.
+İlham ƏLİYEV
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 15 avqust 2024-cü il
+№ 178
