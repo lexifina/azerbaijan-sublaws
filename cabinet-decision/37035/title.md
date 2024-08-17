@@ -17415,57 +17415,57 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8702 30 999 0 | – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
 8702 40 000 | – yalnız elektrik mühərriklə hərəkətə gətirilən:
 8702 40 000 1 | – – məxsusi olaraq hava limanlarında istifadə üçün | əd | 0
-8702 40 000 9 | – – digərləri | əd | 15
-8702 90[^776] | – digərləri:
+8702 40 000 9 | – – digərləri | əd | 0[^776]
+8702 90[^777] | – digərləri:
  | – – yalnız qığılcımdan alışan porşenli daxili yanma mühərrikli:
  | – – – mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olan:
 8702 90 11 | – – – – yeni:
-8702 90 111[^777] | – – – – – xüsusi olaraq tibbi məqsədlər üçün, nəzərdə tutulmuş avtomobillər:
+8702 90 111[^778] | – – – – – xüsusi olaraq tibbi məqsədlər üçün, nəzərdə tutulmuş avtomobillər:
 8702 90 111 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 0
 8702 90 111 2 | – – – – – – digərləri | əd | 0
 8702 90 112 | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar:
 8702 90 112 1 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün | əd | 0
 8702 90 112 2 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün, sıxılmış qazla hərəkətə gətirilən | əd | 0
-8702 90 112 3[^778] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,5 ABŞ dolları
+8702 90 112 3[^779] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,5 ABŞ dolları
 8702 90 112 9 | – – – – – – digərləri | əd | 1 sm³ 0,5 ABŞ dolları
 8702 90 119 | – – – – – digərləri:
 8702 90 119 1 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün | əd | 0
 8702 90 119 2 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün, sıxılmış qazla hərəkətə gətirilən | əd | 0
-8702 90 119 3[^779] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,5 ABŞ dolları
+8702 90 119 3[^780] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,5 ABŞ dolları
 8702 90 119 9 | – – – – – – digərləri | əd | 1 sm³ 0,5 ABŞ dolları
 8702 90 19 | – – – – istismar olunmuş:
-8702 90 191[^780] | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər:
+8702 90 191[^781] | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər:
 8702 90 191 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 0
 8702 90 191 2 | – – – – – – digərləri | əd | 0
-8702 90 192[^781] | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar:
+8702 90 192[^782] | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar:
 8702 90 192 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 1,2 ABŞ dolları
 8702 90 192 9 | – – – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
-8702 90 199[^782] | – – – – – digərləri:
+8702 90 199[^783] | – – – – – digərləri:
 8702 90 199 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 1,2 ABŞ dolları
 8702 90 199 9 | – – – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
  | – – – mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan:
 8702 90 31 | – – – – yeni:
-8702 90 311[^783] | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər:
+8702 90 311[^784] | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər:
 8702 90 311 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 0
 8702 90 311 2 | – – – – – – digərləri | əd | 0
 8702 90 312 | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar:
 8702 90 312 1 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün | əd | 0
 8702 90 312 2 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün, sıxılmış qazla hərəkətə gətirilən | əd | 0
-8702 90 312 3[^784] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,7 ABŞ dolları
+8702 90 312 3[^785] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,7 ABŞ dolları
 8702 90 312 9 | – – – – – – digərləri | əd | 1 sm³ 0,7 ABŞ dolları
 8702 90 319 | – – – – – digərləri:
 8702 90 319 1 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün | əd | 0
 8702 90 319 2 | – – – – – – məxsusi olaraq hava limanlarında istifadə üçün, sıxılmış qazla hərəkətə gətirilən | əd | 0
-8702 90 319 3[^785] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,7 ABŞ dolları
+8702 90 319 3[^786] | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 0,7 ABŞ dolları
 8702 90 319 9 | – – – – – – digərləri | əd | 1 sm³ 0,7 ABŞ dolları
 8702 90 39 | – – – – istismar olunmuş:
-8702 90 391[^786] | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər:
+8702 90 391[^787] | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər:
 8702 90 391 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 0
 8702 90 391 2 | – – – – – – digərləri | əd | 0
-8702 90 392[^787] | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar:
+8702 90 392[^788] | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar:
 8702 90 392 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 1,2 ABŞ dolları
 8702 90 392 9 | – – – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
-8702 90 399[^788] | – – – – – digərləri:
+8702 90 399[^789] | – – – – – digərləri:
 8702 90 399 1 | – – – – – – sıxılmış qazla hərəkətə gətirilən | əd | 1 sm³ 1,2 ABŞ dolları
 8702 90 399 9 | – – – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
 8702 90 80 | – – digərləri:
@@ -17480,7 +17480,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8703 10 | – xüsusi olaraq qar üzərində hərəkət üçün nəzərdə tutulmuş nəqliyyat vasitələri; qolf oyunçularını daşımaq üçün avtomobillər və analoji nəqliyyat vasitələri:
 8703 10 110 0 | – – sıxılmadan alışan porşenli daxili yanma mühərrikli (dizel və ya yarimdizel), və ya qığılcımdan alışan porşenli daxili yanma mühərrikli xüsusi olaraq qar üzərində hərəkət üçün nəzərdə tutulmuş nəqliyyat vasitələri | əd | 1 sm³ 0,7 ABŞ dolları
 8703 10 180 0 | – – digərləri | əd | 15
- | – yalnız qığılcımdan alışan, porşenli edən daxili yanma mühərrikli digər nəqliyyat vasitələri:[^789]
+ | – yalnız qığılcımdan alışan, porşenli edən daxili yanma mühərrikli digər nəqliyyat vasitələri:[^790]
 8703 21 | – – mühərrikinin silindrlərinin işçi həcmi 1000 sm³-dən çox olmayan:
 8703 21 10 | – – – yeni:
 8703 21 101 0 | – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 0
@@ -17594,7 +17594,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8703 40 602 0 | – – – – – daxili yanma mühərrikinin silindrlərinin işçi həcmi 1500 sm³-dən çox, lakin 1800 sm³-dən çox olmayan | əd | 1 sm³ 1,2 ABŞ dolları
  | – – – – daxili yanma mühərrikinin silindrlərinin işçi həcmi 1800 sm³-dən çox, lakin 3000 sm³-dən çox olmayan:
 8703 40 603 0 | – – – – – daxili yanma mühərrikinin silindrlərinin işçi həcmi 1800 sm³-dən çox, lakin 2300 sm³-dən çox olmayan | əd | 1 sm³ 1,2 ABŞ dolları
-8703 40 609 0 | – – – – – digərləri[^790] | əd | 1 sm³ 1,2 ABŞ dolları
+8703 40 609 0 | – – – – – digərləri[^791] | əd | 1 sm³ 1,2 ABŞ dolları
  | – – daxili yanma mühərrikinin silindrlərinin işçi həcmi 3000 sm³-dən çox olan:
 8703 40 70 | – – – yeni:
 8703 40 701 0 | – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 0
@@ -17717,8 +17717,8 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8703 70 609 0 | – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
 8703 80 000 | – yalnız elektrik mühərriklə hərətə gətirilən nəqliyyat vasitələri:
 8703 80 000 1 | – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 0
-8703 80 000 2[^791] | – – zavod buraxılış tarixindən 3 ilədək ötmüş minik avtomobilləri | əd | 0
-8703 80 000 8[^792] | – – digər minik avtomobilləri | əd | 15
+8703 80 000 2[^792] | – – zavod buraxılış tarixindən 3 ilədək ötmüş minik avtomobilləri | əd | 0
+8703 80 000 8[^793] | – – digər minik avtomobilləri | əd | 15
 8703 80 000 9 | – – digərləri | əd | 15
 8703 90 00 | – digərləri:
 8703 90 001 0 | – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 15
@@ -17732,7 +17732,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8704 10 900 0 | – – digərləri | əd | 5
  | – digər sıxılmadan alışan porşenli daxili yanma mühərrikli (dizel və yarımdizel):
 8704 21 | – – nəqliyyat vasitəsinin tam kütləsi 5 t-dan çox olmayan:
-8704 21 200 0[^793] | – – – xüsusi olaraq yüksək radioaktiv materialların nəqli üçün nəzərdə tutulmuş | əd | 5
+8704 21 200 0[^794] | – – – xüsusi olaraq yüksək radioaktiv materialların nəqli üçün nəzərdə tutulmuş | əd | 5
  | – – – digərləri:
  | – – – – mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olan:
 8704 21 320 0 | – – – – – yeni | əd | 5
@@ -17764,7 +17764,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8704 32 200 0 | – – – xüsusi olaraq yüksək radioaktiv materialların nəqli üçün nəzərdə tutulmuş | əd | 5
  | – – – digərləri:
 8704 32 920 0 | – – – – yeni | əd | 5
-8704 32 980 0[^794] | – – – – istismar olunmuş | əd | 1 sm³ 0,7 ABŞ dolları
+8704 32 980 0[^795] | – – – – istismar olunmuş | əd | 1 sm³ 0,7 ABŞ dolları
  | – digərləri, həm sıxılmadan alışan porşenli daxiliyanma mühərriki (dizel və ya yarıdizel), həm də elektrik mühərriki ilə hərəkətə gətirilən:
 8704 41 | – – nəqliyyat vasitəsinin tam kütləsi 5 t-dan çox olmayan:
 8704 41 100 0 | – – – xüsusi olaraq yüksək radioaktiv materialların nəqli üçün nəzərdə tutulmuş | əd | 5
@@ -17823,7 +17823,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8706 00 990 0 | – – digərləri | əd | 5
 8707 | 8701-8705 mal mövqelərinin mühərrikli nəqliyyat vasitələri üçün kuzovlar (kabinlər daxil olmaqla):
 8707 10 | – 8703 mal mövqeyinin nəqliyyat vasitələri üçün:
-8707 10 100 [^795] | – – sənaye yığımı üçün
+8707 10 100 [^796] | – – sənaye yığımı üçün
 8707 10 100 1 | – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8707 10 100 9 | – – – digərləri | əd | 5
 8707 10 900 0 | – – digərləri | əd | 15
@@ -17832,31 +17832,31 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8707 90 900 0 | – – digərləri | əd | 15
 8708 | 8701-8705 mal mövqelərinin mühərrikli nəqliyyat vasitələri üçün hissələr və ləvazimatlar:
 8708 10 | – bamperlər və onların hissələri:
-8708 10 100 [^796] | – – sənaye yığımı üçün nəzərdə tutulmuş: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 10 100 [^797] | – – sənaye yığımı üçün nəzərdə tutulmuş: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 10 100 1 | – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 10 100 9 | – – – digərləri | əd | 5
 8708 10 900 0 | – – digərləri | – | 5
  | – kuzov (kabinlər daxil olmaqla) hissələri və ləvazimatları:
 8708 21 | – – təhlükəsizlik kəmərləri:
-8708 21 100 [^797] | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 21 100 [^798] | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 21 100 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 21 100 9 | – – – – digərləri | əd | 5
 8708 21 900 0 | – – – digərləri | əd | 5
-8708 22 000 0[^798] | – – bu qrupun yarımmövqeyinə dair 1-ci qeydində göstərilən ön şüşələr (qabaq şüşələr), arxa və digər pəncərələr | – | 5
+8708 22 000 0[^799] | – – bu qrupun yarımmövqeyinə dair 1-ci qeydində göstərilən ön şüşələr (qabaq şüşələr), arxa və digər pəncərələr | – | 5
 8708 29 | – – digərləri:
-8708 29 100 [^799] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili-yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 29 100 [^800] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili-yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 29 100 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 29 100 9 | – – – – digərləri | əd | 5
 8708 29 900 0 | – – – digərləri | – | 5
 8708 30 | – əyləclər, servogücləndiricili əyləclər; onların hissələri:
-8708 30 100 [^800] | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 30 100 [^801] | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 30 100 1 | – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 30 100 9 | – – – digərləri | əd | 5
  | – – digərləri:
-8708 30 910 0 | – – – diskli əyləc sistemləri və onların hissələri[^801] | – | 5
+8708 30 910 0 | – – – diskli əyləc sistemləri və onların hissələri[^802] | – | 5
 8708 30 990 0 | – – – digərləri | – | 5
 8708 40 | – ötürücü qutular və onların hissələri:
-8708 40 200 [^802] | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 40 200 [^803] | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 40 200 1 | – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 40 200 9 | – – – digərləri | əd | 5
  | – – digərləri:
@@ -17865,7 +17865,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8708 40 910 0 | – – – – poladdan ştamplanmış | – | 5
 8708 40 990 0 | – – – – digərləri | – | 5
 8708 50 | – transmissiyanın başqa elementləri ilə yığılmış və ya ayrı olan diferensiallı aparıcı körpülər və aparıcı olmayan körpülər; onların hissələri:
-8708 50 200[^803] | – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili-yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 50 200[^804] | – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili-yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 50 200 1 | – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 50 200 9 | – – – digərləri | əd | 5
  | – – digərləri:
@@ -17876,7 +17876,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8708 50 910 0 | – – – – – aparıcı olmayan körpülər üçün | – | 5
 8708 50 990 0 | – – – – – digərləri | – | 5
 8708 70 | – hərəkət təkərləri, onların hissələri və ləvazimatları:
-8708 70 100 [^804] | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqe-yinin nəqliyyat vasitələrinin
+8708 70 100 [^805] | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqe-yinin nəqliyyat vasitələrinin
 8708 70 100 1 | – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 70 100 9 | – – – digərləri | əd | 5
  | – – digərləri:
@@ -17884,7 +17884,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8708 70 910 0 | – – – bütöv şəkildə qara metallardan tökülmüş ulduzabənzər formalı çarx topu | – | 5
 8708 70 990 0 | – – – digərləri | – | 5
 8708 80 | – asma sistemləri və onların hissələri (amortizatorlar daxil olmaqla):
-8708 80 200 [^805] | – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 80 200 [^806] | – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 80 200 1 | – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 80 200 9 | – – – digərləri | əd | 5
  | – – digərləri:
@@ -17895,7 +17895,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8708 80 990 0 | – – – – digərləri | – | 5
  | – digər hissələri və ləvazimatları:
 8708 91 | – – radiatorlar və onların hissələri:
-8708 91 200 [^806] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 91 200 [^807] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 91 200 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 91 200 9 | – – – – digərləri | əd | 5
  | – – – digərləri:
@@ -17904,7 +17904,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8708 91 910 0 | – – – – – poladdan ştamplanmış | – | 5
 8708 91 990 0 | – – – – – digərləri | – | 5
 8708 92 | – – səsboğucular və tullantı boruları; onların hissələri:
-8708 92 200[^807] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 92 200[^808] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 92 200 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 92 200 9 | – – – – digərləri | əd | 5
  | – – – digərləri:
@@ -17913,12 +17913,12 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8708 92 910 0 | – – – – – poladdan ştamplanmış | – | 5
 8708 92 990 0 | – – – – – digərləri | – | 5
 8708 93 | – – yığılmış şəkildə ilişmələr və onların hissələri:
-8708 93 100[^808] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 93 100[^809] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 93 100 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 93 100 9 | – – – – digərləri | əd | 5
 8708 93 900 0 | – – – digərləri | – | 5
 8708 94 | – – sükan çarxları, sükan sütunları və sükan mexanizmlərin karterləri; onların hissələri:
-8708 94 200[^809] | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 94 200[^810] | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 94 200 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 94 200 9 | – – – – digərləri | əd | 5
  | – – – digərləri:
@@ -17927,14 +17927,14 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8708 94 910 0 | – – – – – poladdan ştamplanmış | – | 5
 8708 94 990 0 | – – – – – digərləri | – | 5
 8708 95 | – – üfürülmə sistemli təhlükəsizlik pnevmoyastıqları; onların hissələri:
-8708 95 100[^810] | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 95 100[^811] | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili-yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxiliyanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 95 100 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 95 100 9 | – – – – digərləri | əd | 5
  | – – – digərləri:
 8708 95 910 0 | – – – – poladdan ştamplanmış | – | 5
 8708 95 990 0 | – – – – digərləri | – | 5
 8708 99 | – – digərləri:
-8708 99 100[^811] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili-yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
+8708 99 100[^812] | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxiliyanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili-yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin
 8708 99 100 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 8708 99 100 9 | – – – – digərləri | əd | 5
  | – – – digərləri:
@@ -17951,7 +17951,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8709 90 000 0 | – hissələri | əd | 0
 8710 00 000 0 | Silahlı və ya silahsız, tanklar və digər özügedən zirehli döyüş nəqliyyat vasitələri, və onların hissələri | əd | 0
 8711 | Qoşulma arabalı və ya onsuz motosikllər (mopedlər daxil olmaqla) və yardımçı mühərrikli velosipedlər; qoşulma arabalar:
-8711 10 000[^812] | – – mühərrikinin silindrlərinin işçi həcmi 50 sm3-dən çox olmayan porşenli daxiliyanma mühərrikli:
+8711 10 000[^813] | – – mühərrikinin silindrlərinin işçi həcmi 50 sm3-dən çox olmayan porşenli daxiliyanma mühərrikli:
 8711 10 000 1 | – – – konstruksiyası ilə (və ya texniki göstəriciləri ilə) müəyyən olunan maksimal sürəti saatda 50 km-dən çox olan | əd | 15
 8711 10 000 9 | – – – digərləri | əd | 15
 8711 20 | – mühərrikinin silindrlərinin işçi həcmi 50 sm³-dən çox, lakin 250 sm³ çox olmayan irəli-geri hərəkət edən porşenli daxili yanma mühərrikli:
@@ -17966,14 +17966,14 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8711 50 000 0 | – mühərrikinin silindrlərinin işçi həcmi 800 sm³-dən çox olan irəli-geri hərəkət edən porşenli daxili yanma mühərrikli | əd | 15
 8711 60 | – elektrik mühərriklə hərəkətə gətirilən:
 8711 60 100 0 | – – nominal gücü 250 Vt-dan çox olmayan quraşdırılmış köməkçi elektrik mühərrikli velosipedlər | əd | 15
-8711 60 900[^813] | – – digərləri:
+8711 60 900[^814] | – – digərləri:
 8711 60 900 1 | – – – konstruksiyası ilə (və ya texniki göstəriciləri ilə) müəyyən olunan maksimal sürəti saatda 50 km-dən çox olan | əd | 15
 8711 60 900 9 | – – – digərləri | əd | 15
 8711 90 000 0 | – digərləri | əd | 15
 8712 00 | İkitəkərli və digər mühərriksiz velosipedlər (yüklərin nəqli üçün üçtəkərli velosipedlər daxil olmaqla):
 8712 00 300 0 | – diyircəkli diyirlənmə yastıqlı ikitəkərli velosipedlər | əd | 15
 8712 00 700 0 | – digərləri | əd | 15
-8713 | Mühərriklə və ya digər hərəkət üçün mexaniki qurğuları ilə təchiz olunmuş və ya olunmamış, hərəkət edə bilməyən adamlar üçün təkərli oturacaqlar (əlilliyi olan şəxslər üçün təkərli oturacaqlar):[^814]
+8713 | Mühərriklə və ya digər hərəkət üçün mexaniki qurğuları ilə təchiz olunmuş və ya olunmamış, hərəkət edə bilməyən adamlar üçün təkərli oturacaqlar (əlilliyi olan şəxslər üçün təkərli oturacaqlar):[^815]
 8713 10 000 0 | – hərəkət üçün mexaniki qurğuları ilə təchiz olunmamış | əd | 0
 8713 90 000 0 | – digərləri | əd | 0
 8714 | 8711-8713 mal mövqeyinin nəqliyyat vasitələri üçün hissələr və ləvazimatlar:
@@ -17984,13 +17984,13 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8714 10 400 0 | – – səsboğucular və tullantı boruları | – | 5
 8714 10 500 0 | – – yığılmış şəkildə ilişmələr və onların hissələri | – | 5
 8714 10 900 0 | – – digərləri | – | 5
-8714 20 000 0 | – hərəkət edə bilməyən adamlar üçün arabalar (əlilliyi olan şəxslər üçün təkərli oturacaqlar) üçün[^815] | – | 0
+8714 20 000 0 | – hərəkət edə bilməyən adamlar üçün arabalar (əlilliyi olan şəxslər üçün təkərli oturacaqlar) üçün[^816] | – | 0
  | – digərləri:
 8714 91 | – – çərçivələr və çəngəllər, onların hissələri:
 8714 91 100 0 | – – – çərçivələr | əd | 15
 8714 91 300 0 | – – – qabaq çəngəllər | əd | 15
 8714 91 900 0 | – – – hissələr | – | 15
-8714 92 | – – çənbərlər və təkər milləri: [^816]
+8714 92 | – – çənbərlər və təkər milləri: [^817]
 8714 92 100 0 | – – – çənbərlər | əd | 15
 8714 92 900 0 | – – – millər | – | 15
 8714 93 000 0 | – – sərbəst hərəkətli əyləc çarx toplarından və vtulkalı əyləclərdən başqa, çarx topları, ötmə muftalarının zəncirli ulduzcuqları | – | 15
@@ -18013,7 +18013,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8716 | Qoşqular və yarımqoşqular; digər özügetməyən nəqliyyat vasitələri; onların hissələri:
 8716 10 | – yaşayış üçün və ya avtoturistlər üçün "ev-avtoqoşqu" tipli qoşqular və yarımqoşqular:
 8716 10 920 0 | – – çəkisi 1600 kq-dan çox olmayan | əd | 15
-8716 10 980 0 | – – çəkisi 1600 kq-dan çox olan[^817] | əd | 15
+8716 10 980 0 | – – çəkisi 1600 kq-dan çox olan[^818] | əd | 15
 8716 20 000 0 | – kənd təsərrüfatı üçün özüyüklənən və ya özüboşalan qoşqular və yarımqoşqular | əd | 0
  | – yüklərin nəqli üçün digər qoşqular və yarımqoşqular:
 8716 31 000 0 | – – qoşqu sisternlər və yarımqoşqu sisternlər | əd | 0
@@ -18025,7 +18025,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8716 39 500 0 | – – – – – digərləri | əd | 5
 8716 39 800 0 | – – – – istismar olunmuş | əd | 5
 8716 40 000 0 | – digər qoşqular və yarımqoşqular | əd | 5
-8716 80 000[^818] | – digər nəqliyyat vasitələri:
+8716 80 000[^819] | – digər nəqliyyat vasitələri:
 8716 80 000 2 | – – əl arabaları | əd | 5
 8716 80 000 9 | – – digərləri | əd | 5
 8716 90 | – hissələr:
@@ -18033,10 +18033,10 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8716 90 300 0 | – – kuzovlar | – | 5
 8716 90 500 0 | – – oxlar | – | 5
 8716 90 900 0 | – – digər hissələr | – | 5
-Əlavə qeydlər: [^819]
+Əlavə qeydlər: [^820]
 a) “Zavod buraxılış tarixi” – nəqliyyat vasitəsinin istehsal olunduğu ili, ayı və günü bildirir.
 b) “İstismar olunmuş” – 8701; 8702; 8703; 8704; 8705 və 8716 mal mövqeləri üzrə yürüş məsafəsindən asılı olmayaraq, zavod buraxılış tarixindən 1 (bir) il və ya daha çox ili ötmüş avtonəqliyyat vasitələrinə şamil edilir.
-c) “minik avtomobillərinin tam istehsal formasında sənaye yığımı” - minik avtomobillərinin aşağıdakı bütün texnoloji əməliyyatların yerinə yetirilməsi ilə həyata keçirilən yığımı hesab olunur: [^820]
+c) “minik avtomobillərinin tam istehsal formasında sənaye yığımı” - minik avtomobillərinin aşağıdakı bütün texnoloji əməliyyatların yerinə yetirilməsi ilə həyata keçirilən yığımı hesab olunur: [^821]
 - kuzovun istehsal xəttinə yerləşdirilməsi;
 - yan, ön və arxa şüşələrin, ön və arxa qapıların, şitin, ön və arxa buferlərin quraşdırılması;
 - mühərrikin quraşdırılması və bərkidilməsi, mühərrikə idarəetmə mexanizmlərinin birləşdirilməsi;
@@ -18071,7 +18071,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8801 00 | Aerostatlar və dirijabllar; planerlər, deltaplanlar və digər mühərriksiz uçuş aparatları:
 8801 00 100 0 | – aerostatlar və dirijabllar; planerlər və deltaplanlar | əd | 0
 8801 00 900 0 | – digərləri | əd | 0
-8802 | Digər uçuş aparatları (məsələn, vertolyotlar, təyyarələr), 8806 mal mövqeyinin pilotsuz uçuş aparatları istisna olmaqla; kosmik aparatlar (peyklər daxil olmaqla) və suborbital və kosmik raket-daşıyıcılar:[^821]
+8802 | Digər uçuş aparatları (məsələn, vertolyotlar, təyyarələr), 8806 mal mövqeyinin pilotsuz uçuş aparatları istisna olmaqla; kosmik aparatlar (peyklər daxil olmaqla) və suborbital və kosmik raket-daşıyıcılar:[^822]
  | – vertolyotlar:
 8802 11 000 0 | – – boş təchiz olunmuş aparatın kütləsi 2000 kq-dan çox olmayan | əd | 0
 8802 12 000 0 | – – boş təchiz olunmuş aparatın kütləsi 2000 kq-dan çox olan | əd | 0
@@ -18085,7 +18085,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8802 60 | – kosmik aparatlar (peyklər daxil olmaqla) və suborbital və kosmik raket-daşıyıcılar:
 8802 60 100 0 | – – kosmik aparatlar (peyklər daxil olmaqla) | əd | 0
 8802 60 900 0 | – – suborbital və kosmik raket-daşıyıcılar | əd | 0
-[8803] [^822]
+[8803] [^823]
 8804 00 000 0 | Paraşütlər (idarə olunan paraşütlər və paraplanlar daxil olmaqla) və rotoşütlər; onların hissələri və ləvazimatları | – | 0
 8805 | Uçuş aparatları üçün start avadanlığı; göyərtə əyləcləri və ya analoji qurğular; uçuş heyəti üçün yerüstü trenajorlar; onların hissələri:
 8805 10 | – uçuş aparatlar üçün start avadanlığı və onların hissələri; göyərtə əyləc qurğuları və ya analoji qurğular və onların hissələri:
@@ -18094,7 +18094,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
  | – uçuş heyəti üçün yerüstü trenajorlar və onların hissələri:
 8805 21 000 0 | – – havada döyüş təqlidediciləri və onların hissələri | – | 0
 8805 29 000 0 | – – digərləri | – | 0
-8806[^823] | Pilotsuz uçuş aparatları:
+8806[^824] | Pilotsuz uçuş aparatları:
 8806 10 00 | – sərnişinlərin daşınması üçün nəzərdə tutulmuş:
 8806 10 001 0 | – – vertolyotlar | əd | 0
  | – – təyyarələr və digər uçuş aparatları:
@@ -18154,19 +18154,19 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8902 00 100 0 | – dəniz üçün | əd | 0
 8902 00 900 0 | – digərləri | əd | 0
 8903 | İstirahət və ya idman üçün yaxtalar və digər üzən vasitələr; avarlı qayıqlar və kanoe:
- | – qayıqlar və hava ilə doldurulan katerlər (sərt-gövdəli hava ilə doldurulanlar da daxil olmaqla):[^824]
+ | – qayıqlar və hava ilə doldurulan katerlər (sərt-gövdəli hava ilə doldurulanlar da daxil olmaqla):[^825]
 8903 11 000 0 | – – mühərriklə təchiz olunmuş və ya təchiz olunmaq üçün nəzərdə tutulmuş, boş üzən vasitənin (mühərriksiz) kütləsi (netto) 100 kq-dan çox olmayan | əd | 15
 8903 12 000 0 | – – mühərriklə istifadə üçün nəzərdə tutulmamış və boş üzən vasitənin kütləsi (netto) 100 kq-dan çox olmayan | əd | 15
 8903 19 000 0 | – – digərləri | əd | 15
-8903 10[^825] | – hava ilə doldurulan:
+8903 10[^826] | – hava ilə doldurulan:
 8903 10 100 0 | – – hər birinin kütləsi 100 kq-dan çox olmayan | əd | 15
 8903 10 900 0 | – – digərləri | əd | 15
- | – digərləri:[^826]
- | – – hava ilə doldurulanlardan başqa, köməkçi mühərrikli və ya onsuz yelkənli gəmilər:[^827]
+ | – digərləri:[^827]
+ | – – hava ilə doldurulanlardan başqa, köməkçi mühərrikli və ya onsuz yelkənli gəmilər:[^828]
 8903 21 000 0 | – – uzunluğu 7,5 m-dən çox olmayan | əd | 15
 8903 22 000 0 | – – uzunluğu 7,5 m-dən çox olan, lakin 24 m-dən çox olmayan | əd | 15
 8903 23 000 0 | – – uzunluğu 24 m-dən çox olan | əd | 15
- | – – hava ilə doldurulanlardan və asma mühərrikli qayıqlardan başqa, mühərrikli qayıqlar və katerlər:[^828]
+ | – – hava ilə doldurulanlardan və asma mühərrikli qayıqlardan başqa, mühərrikli qayıqlar və katerlər:[^829]
 8903 31 000 0 | – – uzunluğu 7,5 m-dən çox olmayan | əd | 5
 8903 32 | – – uzunluğu 7,5 m-dən çox olan, lakin 24 m-dən çox olmayan:
 8903 32 100 0 | – – – dəniz üçün | əd | 5
@@ -18179,8 +18179,8 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 8903 93 100 0 | – – – boş üzən vasitənin (mühərriksiz) kütləsi (netto) 100 kq-dan çox olmayan | əd | 5
 8903 93 990 0 | – – – digərləri | əd | 5
 8903 99 000 0 | – – digərləri | əd | 5
-8903 92 100 0[^829] | – – – dəniz üçün | əd | 5
- | – – – digərləri: [^830]
+8903 92 100 0[^830] | – – – dəniz üçün | əd | 5
+ | – – – digərləri: [^831]
 8903 92 910 0 | – – – – uzunluğu 7,5 m-dən çox olmayan | əd | 5
 8903 92 990 0 | – – – – uzunluğu 7,5 m-dən çox olan | əd | 5
 8903 99 | – – digərləri:
@@ -18223,7 +18223,7 @@ Qeydlər:
 (c) 6903 mal mövqeyinin odadavamlı məmulatları; 6909 mal mövqeyinin laborator, kimyəvi və ya digər texniki məqsədlər üçün keramika məmulatları;
 (ç) 7009 mal mövqeyinin optik emal olunmamış şüşə güzgüləri və ya optik element olmayan qiymətsiz və ya qiymətli metallardan güzgülər (8306 mal mövqeyi və ya 71-ci qrup);
 (d) 7007, 7008, 7011, 7014, 7015 və ya 7017 mal mövqeyinin malları;
-(e) XV bölməyə dair 2-ci qeydində göstərilmiş qiymətsiz metallardan (XV bölmə) ümumi təyinatlı hissələr və ya plastmasdan analoji mallar (39-cu qrup); lakin tibdə, cərrahiyyədə, stomatologiyada və ya baytarlıqda tətbiq edilən və yalnız implantlarda istifadə üçün nəzərdə tutulmuş xüsusi məmulatlar 9021 mal mövqeyində sinifləşdirilməlidir;[^831]
+(e) XV bölməyə dair 2-ci qeydində göstərilmiş qiymətsiz metallardan (XV bölmə) ümumi təyinatlı hissələr və ya plastmasdan analoji mallar (39-cu qrup); lakin tibdə, cərrahiyyədə, stomatologiyada və ya baytarlıqda tətbiq edilən və yalnız implantlarda istifadə üçün nəzərdə tutulmuş xüsusi məmulatlar 9021 mal mövqeyində sinifləşdirilməlidir;[^832]
 (ə) 8413 mal mövqeyinin ölçü cihazlı nasosları; çəkilən yükün ağırlıq güçü ilə hərəkətə gətirilən hesablayıcı və ya nəzarət avadanlığı, və ya ayrıca təqdim olunan tərəzilər üçün çəki daşları (8423 mal mövqeyi); qaldırıcı və ya yükləyici-boşaldıcı avadanlıq (8425 - 8428 mal mövqeyi); kağızın və ya kartonun kəsilməsi üçün bütün növ maşınlar (8441 mal mövqeyi); cihaz göstəricilərinin oxunması üçün optik elementli qurğular daxil olmaqla (məsələn, “optik” bölücü başlıqlar), lakin, özü yalnız optik cihaz olan qurğular istisna olmaqla (məsələn, yustirləmə teleskoplar) 8466 mal mövqeyinin dəzgahlarda və ya suşırnaqlı kəsici maşınlarında emal olunan detalların və ya alətlərin vəziyyətinin tənzimlənməsi üçün qurğular; hesablayıcı maşınlar (8470 mal mövqeyi); klapanlar və 8481 mal mövqeyinin digər armaturası; 8486 mal mövqeyinin maşınları və aparaturası (sensibilizasiya olunmuş yarımkeçirici materialların üzərinə maska şəklinin proyeksiyası və ya köçürülməsi üçün aparatura daxil olmaqla);
 (f) velosipedlərdə və ya mühərrikli nəqliyyat vasitələrində istifadə olunan projektorlar və ya fənərlər (8512 mal mövqeyi); 8513 mal mövqeyinin portativ elektrik fənərləri; səsin yazılması, səsləndirilməsi və təkrar yazılması üçün kinematoqrafiya aparatları (8519 mal mövqeyi); səs oxuma başlıqları (8522 mal mövqeyi); televiziya kameraları, rəqəmsal kameralar və yazan videokameralar (8525 mal mövqeyi); radiolokasiya, radionaviqasiya aparaturası və uzaqdan idarəetmə üçün radioaparatura (8526 mal mövqeyi); optik liflər, optik-lifli jqutlar və ya kabellər üçün birləşdiricilər (8536 mal mövqeyi); 8537 mal mövqeyinin rəqəmsal idarəetmə aparaturası; 8539 mal mövqeyinin hermetik istiqamətləndirilmiş işıq lampaları; 8544 mal mövqeyinin optik-lifli kabelləri;
 (g) 9405 mal mövqeyinin projektorları və ya fənərləri;
@@ -18247,7 +18247,7 @@ Ortopedik ləvazimatlara ölçü üzrə sifarişlə hazırlanan (1), yaxud bir �
 (b) işin tənzimlənməsi tələb olunan parametrlərə müvafiq olaraq dəyişilən elektrik hadisənin əsasında, bu parametrləri lazımi səviyyəyə çatdırmaq və saxlamaq üçün (daima və ya vaxtaşırı həqiqi kəmiyyəti ölçməklə, dalğalanmanı tənzimləyərək) konstruksiya olunmuş elektrik kəmiyyətlərinin avtomatik tənzimləyiciləri və qeyri-elektrik kəmiyyətlərinin avtomatik tənzimlənməsi üçün cihazlar və ya qurğular.
 Əlavə qeyd:
 1. 9015 10 100 0, 9015 20 100 0, 9015 30 100 0, 9015 40 100 0, 9015 80 110 0, 9015 80 190 0, 9024 10 110 0, 9024 10 130 0, 9024 10 190 0, 9024 80 110 0, 9024 80 190 0, 9025 19 200 0, 9025 80 400 0, 9026 10 210 0, 9026 10 290 0, 9026 20 200 0, 9026 80 200 0, 9027 10 100 0, 9027 80 110 0, 9027 80 130 0, 9027 80 170 0, 9030 20 910 0, 9030 33 100 0, 9030 89 300 0, 9031 80 320 0, 9031 80 340 0, 9031 80 380 0 və 9032 10 200 0 alt yarımmövqelərində “elektron” termini, özündə 8540, 8541 və ya 8542 mal mövqeyinin bir və ya bir neçə məmulatları olan çihazları və aparatları bildirir. Lakin, bu 8540, 8541 və ya 8542 mal mövqeyinə daxil olunan yalnız cərəyanın düzləndirilməsi funksiyasını yerinə yetirən və ya yalnız cihazların və ya aparatların qida bloklarını tərkibinə daxil edən məmulatlara şamil edilmir.
-2. “minik avtomobillərinin tam istehsal formasında sənaye yığımı” – Qrup 87-yə aid “Əlavə qeydlər”in c) bəndində nəzərdə tutulan mənanı ifadə edir.[^832]
+2. “minik avtomobillərinin tam istehsal formasında sənaye yığımı” – Qrup 87-yə aid “Əlavə qeydlər”in c) bəndində nəzərdə tutulan mənanı ifadə edir.[^833]
 XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)
 1 | 2 | 3 | 4
 9001 | Optik liflər və optik-lifli jqutlar; 8544 mal mövqeyində göstərilənlərdən başqa, lifli-optik kabellər; polyarlaşma materialından təbəqələr və lövhələr;optik emal olunmamış şüşədən olan analoji elementlərdən başqa, istənilən materiallardan çərçivəyə salınmamış linzalar (kontakt linzaları daxil olmaqla), prizmalar, güzgülər və istənilən materialdan digər optik elementlər:
@@ -18299,12 +18299,12 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9006 30 000 0 | – xüsusi olaraq sualtı çəkiliş, aerofotoçəkiliş və ya daxili orqanların tibbi və ya cərrahi müayinəsi üçün fotokameralar; məhkəmə və ya kriminalistik məqsədlərlə müqayisə aparmağa imkan verən kameralar | əd | 5
 9006 40 000 0 | – hazır şəklin ani alınması üçün fotokameralar | əd | 15
  | – digər fotokameralar:
-9006 51 000 0[^833] | – – güzgülü, eni 35 mm-dən çox olmayan makaralı fotolent üçün | əd | 15
+9006 51 000 0[^834] | – – güzgülü, eni 35 mm-dən çox olmayan makaralı fotolent üçün | əd | 15
 9006 52 000 0 | – – digərləri, eni 35 mm-dən az olan makaralı fotolent üçün | əd | 15
-9006 53 | – – digərləri, eni 35 mm olan makaralı fotolent üçün:[^834]
+9006 53 | – – digərləri, eni 35 mm olan makaralı fotolent üçün:[^835]
 9006 53 100 0 | – – – "birdəfəlik" fotokameralar | əd | 15
 9006 53 800 0 | – – – digərləri | əd | 15
-9006 59 000 0 | – – digərləri[^835] | ədəd | 15
+9006 59 000 0 | – – digərləri[^836] | ədəd | 15
  | – fotoişartılar və işartı lampaları:
 9006 61 000 0 | – – boşalma ("elektron") fotoişartılar | əd | 15
 9006 69 000 0 | – – digərləri | əd | 15
@@ -18344,14 +18344,14 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9012 90 | – hissələr və ləvazimatlar:
 9012 90 100 0 | – – 9012 10 100 0 alt yarımmövqeyinin aparaturasının | – | 0
 9012 90 900 0 | – – digərləri | – | 0
-9013 | Lazer diodlarından başqa, lazerlər; bu qrupun başqa yerində adları çəkilməyən və ya daxil olunmayan digər optik cihazlar və alətlər:[^836]
+9013 | Lazer diodlarından başqa, lazerlər; bu qrupun başqa yerində adları çəkilməyən və ya daxil olunmayan digər optik cihazlar və alətlər:[^837]
 9013 10 000 0 | – silahlarda quraşdırılmaq üçün teleskopik nişangahlar; periskoplar; bu qrupun və ya XVI bölmənin maşınlarının, alətlərinin,cihazlarının və aparaturanın hissələri kimi hazırlanmış müşahidə borular | əd | 0
 9013 20 000 0 | – lazer diodlarından başqa, lazerlər | əd | 5
-9013 80 000 0[^837] | – digər qurğular, cihazlar və alətlər | əd | 5
-9013 80 200 0[^838] | – – – maye kristallarda fəal matrisalı qurğular | əd | 5
+9013 80 000 0[^838] | – digər qurğular, cihazlar və alətlər | əd | 5
+9013 80 200 0[^839] | – – – maye kristallarda fəal matrisalı qurğular | əd | 5
 9013 80 300 0 | – – – digərləri | əd | 5
 9013 80 900 0 | – – digərləri | əd | 5
-9013 90 000 0[^839] | – hissələri və ləvazimatları | – | 5
+9013 90 000 0[^840] | – hissələri və ləvazimatları | – | 5
 9014 | İstiqamətin müəyyənləşdirilməsi üçün kompaslar; digər naviqasiya cihazları və alətləri:
 9014 10 000 0 | – istiqamətin müəyyənləşdirilməsi üçün kompaslar | əd | 5
 9014 20 | – aeronaviqasiyası və ya kosmik naviqasiyası üçün cihazlar və alətlər (kompaslardan başqa):
@@ -18410,7 +18410,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9018 20 000 0 | – ultrabənövşəyi və ya infraqırmızı şüaların istifadəsinə əsaslanan aparatura | – | 0
  | – şprislər, iynələr, kateterlər, kanüllər və analoji alətlər:
 9018 31 | – – iynəli və ya iynəsiz şprislər:
-9018 31 100[^840] | – – – plastmasdan:
+9018 31 100[^841] | – – – plastmasdan:
 9018 31 100 1 | – – – – insulin üçün nəzərdə tutulan və həcmi 1 millilitr (ml) və ya daha az olan | əd | 0
 9018 31 100 2 | – – – – həcmi 2 millilitr və ya daha az olan | əd | 0 (31.12.2024-cü il tarixinədək 1 ədədi üçün 0,02 ABŞ dolları)
 9018 31 100 3 | – – – – həcmi 2 millilitrdən çox, lakin 5 millilitrdən çox olmayan | əd | 0 (31.12.2024-cü il tarixinədək 1 ədədi üçün 0,025 ABŞ dolları)
@@ -18427,7 +18427,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9018 49 | – – digərləri:
 9018 49 100 0 | – – – bormaşınlarda istifadə olunan borlar, disklər, ucluqlar və fırçalar | əd | 0
 9018 49 900 0 | – – – digərləri | əd | 0
-9018 50 | – digər oftalmoloji alətlər və cihazlar:[^841]
+9018 50 | – digər oftalmoloji alətlər və cihazlar:[^842]
 9018 50 100 0 | – – qeyri-optik | – | 0
 9018 50 900 0 | – – optik | – | 0
 9018 90 | – digər alətlər və avadanlıq:
@@ -18450,7 +18450,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9021 | Qoltuq ağacları, cərrahiyyə kəmərləri və bandajlar daxil olmaqla ortopedik ləvazimatlar; sınıqların müalicəsi üçün şinlər və digər ləvazimatlar; süni bədən hissələri; eşitmə aparatları və orqanın qüsurunu kompensasiya etmək üçün özündə və özü ilə daşınan və ya bədənə implantasiya edilən digər ləvazimatlar:
 9021 10 | – ortopedik və ya sınıqların müalicəsi üçün ləvazimatlar:
 9021 10 100 0 | – – ortopedik ləvazimatlar | – | 0
-9021 10 800 0[^842] | – – sınıqların müalicəsi üçün şinlər və digər ləvazimatlar | – | 0
+9021 10 800 0[^843] | – – sınıqların müalicəsi üçün şinlər və digər ləvazimatlar | – | 0
  | – süni dişlər və stomatoloji birləşdirici detallar:
 9021 21 | – – süni dişlər:
 9021 21 100 0 | – – – plastmasdan | 100 əd | 0
@@ -18466,13 +18466,13 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9021 90 | – digərləri:
 9021 90 100 0 | – – eşitmə aparatlarının hissələri və ləvazimatları | – | 0
 9021 90 900 0 | – – digərləri | – | 0
-9022 | Rentgenoqrafik və ya radioterapevtik aparatura, rentgen borucuqlar və digər rentgen şüaların generatorları, yüksək gərginlik generatorları, idarəetmə şitləri və pultları, ekranlar, masalar, kreslolar və müayinə və ya müalicə üçün analoji məmulatlar daxil olmaqla rentgen, alfa-, beta- və ya qamma- və ya digər ionlaşdırıcı şüaların istifadəsinə əsaslanan tibbi, cərrahi, stomatoloji və ya baytarlıqda istifadəsi üçün nəzərdə tutulmuş və ya nəzərdə tutulmamış aparatura:[^843]
+9022 | Rentgenoqrafik və ya radioterapevtik aparatura, rentgen borucuqlar və digər rentgen şüaların generatorları, yüksək gərginlik generatorları, idarəetmə şitləri və pultları, ekranlar, masalar, kreslolar və müayinə və ya müalicə üçün analoji məmulatlar daxil olmaqla rentgen, alfa-, beta- və ya qamma- və ya digər ionlaşdırıcı şüaların istifadəsinə əsaslanan tibbi, cərrahi, stomatoloji və ya baytarlıqda istifadəsi üçün nəzərdə tutulmuş və ya nəzərdə tutulmamış aparatura:[^844]
  | – rentgenoqrafik və ya radioterapevtik aparaturası daxil olmaqla rentgen şüaların istifadəsinə əsaslanan tibbdə, cərrahiyədə, stomatoloqiyada və ya baytarlıqda istifadə üçün nəzərdə tutulmuş və ya nəzərdə tutulmamış aparatura:
 9022 12 000 0 | – – kompüter tomoqrafları | əd | 0
 9022 13 000 0 | – – digər, stomatologiyada istifadə üçün | əd | 0
 9022 14 000 0 | – – digər, tibbi, cərrahi və baytarlıqda istifadə üçün | əd | 0
 9022 19 000 0 | – – digər məqsədlər üçün | əd | 0
- | – rentgenoqrafik və ya radioterapevtik aparaturası daxil olmaqla alfa-, beta- və ya qamma- və ya digər ionlaşdırıcı şüaların istifadəsinə əsaslanan aparatura, o cümlədən tibbdə, cərrahiyədə, stomatoloqiyada və ya baytarlıqda istifadəsi üçün nəzərdə tutulmuş və ya nəzərdə tutulmamış aparatura:[^844]
+ | – rentgenoqrafik və ya radioterapevtik aparaturası daxil olmaqla alfa-, beta- və ya qamma- və ya digər ionlaşdırıcı şüaların istifadəsinə əsaslanan aparatura, o cümlədən tibbdə, cərrahiyədə, stomatoloqiyada və ya baytarlıqda istifadəsi üçün nəzərdə tutulmuş və ya nəzərdə tutulmamış aparatura:[^845]
 9022 21 000 0 | – – tibbdə, cərrahiyədə, stomatoloqiyada və ya baytarlıqda istifadə üçün aparatura | əd | 0
 9022 29 000 0 | – – digər məqsədlər üçün | əd | 0
 9022 30 000 0 | – rentgen borucuqları | əd | 0
@@ -18531,10 +18531,10 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9027 20 000 0 | – xromatoqraflar və elektroforez üçün cihazlar | əd | 0
 9027 30 000 0 | – optik şüalanmanın təsirinə əsaslanan spektrometrlər, spektrofotometrlər və spektroqraflar (ultrabənövşəyi, spektrin görünən hissəsi, infraqırmızı) | əd | 0
 9027 50 000 0 | – optik şüalanmanın təsirinə əsaslanan digər cihazlar və aparatura (ultrabənövşəyi, spektrin görünən hissələri, infraqırmızı) | əd | 0
- | – digər cihazlar və aparatura:[^845]
+ | – digər cihazlar və aparatura:[^846]
 9027 81 000 0 | – – kütlə-spektrometr | əd | 0
 9027 89 000 0 | – – digələri | əd | 0
-9027 80 050 0[^846] | – – eksponometrlər | əd | 0
+9027 80 050 0[^847] | – – eksponometrlər | əd | 0
  | – – digərləri:
  | – – – elektron:
 9027 80 110 0 | – – – – pH-metrlər, rH-metrlər və elektrik keçiriciliyi ölçmək üçün digər aparatura | əd | 0
@@ -18546,7 +18546,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9027 90 | – mikrotomlar; hissələri və ləvazimatları:
 9027 90 100 0 | – – mikrotomlar | əd | 0
  | – – hissələri və ləvazimatları:
-9027 90 500 0 | – – – 9027 20 – 9027 89 yarımmövqelərinin aparaturasının[^847] | – | 0
+9027 90 500 0 | – – – 9027 20 – 9027 89 yarımmövqelərinin aparaturasının[^848] | – | 0
 9027 90 800 0 | – – – mikrotomların və ya qaz- və ya tüstü analizatorların | – | 0
 9028 | Kalibrlasiya edənlər daxil olmaqla qazın, mayenin və ya elektrik enerjisinin verilməsinin və ya istehsalının sayğacları:
 9028 10 000 0 | – qaz sayğacları | əd | 15
@@ -18565,7 +18565,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9029 10 000 9 | – – digərləri | – | 15
 9029 20 | – spidometrlər və taxometrlər; stroboskoplar:
  | – – spidometrlər və taxometrlər:
-9029 20 310[^848] | – – – yerüstü nəqliyyat vasitələri üçün spidometrlər
+9029 20 310[^849] | – – – yerüstü nəqliyyat vasitələri üçün spidometrlər
 9029 20 310 1 | – – – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 9029 20 310 9 | – – – – digərləri | əd | 15
 9029 20 380 0 | – – – digərləri | əd | 15
@@ -18579,7 +18579,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
  | – – digərləri:
 9030 20 910 0 | – – – elektron | əd | 0
 9030 20 990 0 | – – – digərləri | əd | 0
- | – gərginliyin, cərəyan qüvvəsinin, müqavimətin və ya gücün ölçülməsi və ya ona nəzarət üçün digər cihazlar və aparatura (yarımkeçirici lövhələrin və ya cihazların ölçülməsi və ya yoxlanılması üçün nəzərdə tutulmuş cihaz və aparaturalardan başqa):[^849]
+ | – gərginliyin, cərəyan qüvvəsinin, müqavimətin və ya gücün ölçülməsi və ya ona nəzarət üçün digər cihazlar və aparatura (yarımkeçirici lövhələrin və ya cihazların ölçülməsi və ya yoxlanılması üçün nəzərdə tutulmuş cihaz və aparaturalardan başqa):[^850]
 9030 31 000 0 | – – qeydedici qurğusuz universal ölçü cihazları | əd | 0
 9030 32 000 0 | – – qeydedici qurğulu universal ölçü cihazları | əd | 0
 9030 33 | – – qeydedici qurğusuz, digərləri:
@@ -18592,7 +18592,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9030 40 000 1 | – – mülki aviasiya üçün | əd | 0
 9030 40 000 9 | – – digərləri | əd | 5
  | – digər cihazlar və aparatura:
-9030 82 000 0 | – – yarımkeçirici lövhələrin və ya cihazların ölçülməsi və ya yoxlanılması üçün (inteqral sxemlər də daxil olmaqla)[^850] | əd | 5
+9030 82 000 0 | – – yarımkeçirici lövhələrin və ya cihazların ölçülməsi və ya yoxlanılması üçün (inteqral sxemlər də daxil olmaqla)[^851] | əd | 5
 9030 84 000 0 | – – qeydedici qurğulu, digərləri | əd | 0
 9030 89 | – – digərləri:
 9030 89 300 0 | – – – elektron | əd | 0
@@ -18604,7 +18604,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9031 10 000 0 | – mexaniki hissələr üçün balans maşınları | əd | 5
 9031 20 000 0 | – sınaq stendləri | əd | 5
  | – digər optik cihazlar və qurğular:
-9031 41 000 0 | – – yarımkeçirici lövhələrin və ya qurğuların yoxlanılması (inteqral sxemlər də daxil olmaqla) və ya yarımkeçirici cihazların (inteqral sxemlər də daxil olmaqla) istehsalında istifadə olunan fotomaskaların və ya fotoşablonların yoxlanılması üçün[^851] | əd | 5
+9031 41 000 0 | – – yarımkeçirici lövhələrin və ya qurğuların yoxlanılması (inteqral sxemlər də daxil olmaqla) və ya yarımkeçirici cihazların (inteqral sxemlər də daxil olmaqla) istehsalında istifadə olunan fotomaskaların və ya fotoşablonların yoxlanılması üçün[^852] | əd | 5
 9031 49 | – – digərləri:
 9031 49 100 0 | – – – profil proyektorları | əd | 5
 9031 49 900 0 | – – – digərləri | əd | 5
@@ -18650,7 +18650,7 @@ Qeydlər:
 (ə) birlikdə və ya başqa komponentlərlə saat mexanizmlərinə və ya yalnız və ya əsasən bu mexanizmlərin hissələri kimi istifadə üçün nəzərdə tutulmuş məmulatlar şəklində hələ yığılmamış 85-ci qrupun məmulatları (85-ci qrup).
 2. 9101 mal mövqeyinə yalnız, korpusu tamamilə qiymətli metaldan və ya üzərinə qiymətli metal çəkilmiş metaldan, və ya 7101 - 7104 mal mövqelərinin təbii və ya becərilmiş mirvari ilə, qiymətli və ya azqiymətli daşlarla (təbii, süni və ya rekonstruksiya olunmuş) həmin materialların birləşməsindən hazırlanan öz üzərində və ya özü ilə gəzdirmək üçün nəzərdə tutulmuş saatlar daxil olunur. Korpusları qiymətli metallarla inkrustasiya edilmiş qiymətsiz metallardan olan öz üzərində və ya özü ilə gəzdirmək üçün nəzərdə tutulmuş saatlar 9102 mal mövqeyində daxil olunur.
 3. Bu qrupda “öz üzərində və ya özü ilə gəzdirmək üçün nəzərdə tutulmuş saat mexanizmləri” termini işi balans-spiral sistemi ilə, kvars ossilyatorla və ya zaman intervallarını müəyyən edən istənilən digər sistemlə tənzimlənən, indikatorlu və ya mexaniki indikator qoşula bilən sistemli qurğuları bildirir. Belə saat mexanizmlərinin qalınlığı 12 mm-dən, onların eni, uzunluğu və ya diametri isə 50 mm-dən çox olmamalıdır.
-4. 1-ci qeyddə göstərilən hallardan başqa, bütün növ saatlarda və digər məmulatlarda (məsələn, çox dəqiq alətlərdə) istifadə üçün nəzərdə tutulmuş saat mexanizmləri və digər hissələr bu qrupa daxil edilir.[^852]
+4. 1-ci qeyddə göstərilən hallardan başqa, bütün növ saatlarda və digər məmulatlarda (məsələn, çox dəqiq alətlərdə) istifadə üçün nəzərdə tutulmuş saat mexanizmləri və digər hissələr bu qrupa daxil edilir.[^853]
 XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)
 1 | 2 | 3 | 4
 9101 | Saniyəölçənlər daxil olmaqla öz üzərində və ya özü ilə gəzdirmək üçün nəzərdə tutulmuş, qiymətli metaldan və ya qiymətli metalla örtülmüş korpuslu qol, cib saatları və digər saatlar:
@@ -18729,7 +18729,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9113 20 000 0 | – qiymətsiz metaldan, o cümlədən qalvanik üsulla qızıla və ya gümüşə tutulmuş | – | 15
 9113 90 000 0 | – digərləri | – | 15
 9114 | Digər saat hissələri:
-9114 10 000 0[^853] | – yastı spiral şəkilli yaylar daxil olmaqla yaylar | – | 15
+9114 10 000 0[^854] | – yastı spiral şəkilli yaylar daxil olmaqla yaylar | – | 15
 9114 30 000 0 | – siferblatlar | – | 15
 9114 40 000 0 | – platinlər və körpülər | – | 15
 9114 90 000 0 | – digərləri | – | 15
@@ -18762,14 +18762,14 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 [9203]
 [9204]
 9205 | Yarmarka orqanlarından və mexaniki şarmankalardan başqa, digər nəfəsli musiqi alətləri (məsələn, borulu klavişli orqanlar, akkordeonlar, klarnetlər, trubalar, tuluqzurnaları):
-9205 10 000 0 | – “mis” nəfəs alətləri[^854] | əd | 15
+9205 10 000 0 | – “mis” nəfəs alətləri[^855] | əd | 15
 9205 90 | – digərləri:
 9205 90 100 0 | – – akkordeonlar və analoji alətlər | əd | 15
 9205 90 300 0 | – – dodaq qarmonları | əd | 15
 9205 90 500 0 | – – borulu klavişli orqanlar; fisqarmoniyalar və ucuboş metal dilcikli analoji klavişli alətlər | əd | 15
 9205 90 900 0 | – – digərləri | əd | 15
 9206 00 000 0 | Zərb musiqi alətləri (məsələn, barabanlar, ksilofonlar, sinclər, kastanyetlər, marakaslar) | əd | 15
-9207 | Səsin elektriklə çıxarıldığı və ya gücləndirildiyi musiqi alətləri (məsələn, orqanlar, gitaralar, akkordeonlar): [^855]
+9207 | Səsin elektriklə çıxarıldığı və ya gücləndirildiyi musiqi alətləri (məsələn, orqanlar, gitaralar, akkordeonlar): [^856]
 9207 10 | – akkordeonlardan başqa, klavişli alətlər:
 9207 10 100 0 | – – orqanlar | əd | 15
 9207 10 300 0 | – – rəqəmsal fortepiano | əd | 15
@@ -18791,7 +18791,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9209 99 200 0 | – – – 9205 mal mövqeyinin musiqi alətlərinin hissələri və ləvazimatları | – | 0
  | – – – digərləri:
 9209 99 400 0 | – – – – metronomlar, kamertonlar və səs ucalığı təsbit olunmuş trubalar | – | 0
-9209 99 500 0 | – – – – musiqili sandıqçaların mexanizmləri[^856] | – | 0
+9209 99 500 0 | – – – – musiqili sandıqçaların mexanizmləri[^857] | – | 0
 9209 99 700 0 | – – – – digərləri | – | 0
 BÖLMƏ XIX
 SİLAH VƏ SURSAT; ONLARIN HİSSƏLƏRİ VƏ LƏVAZİMATLARI
@@ -18851,7 +18851,7 @@ Qeydlər:
 (c) 71-ci qrupun məmulatları;
 (ç) XV bölməyə dair 2-ci qeydində göstərilmiş qiymətsiz metallardan ümumi təyinatlı hissələr (XV bölmə) və ya plastmasdan analoji hissələr (39-cu qrup), və ya 8303 mal mövqeyinin seyfləri;
 (d) 8418 mal mövqeyinin soyuducu və ya dondurucu avadanlığının hissələri kimi xüsusi konstruksiya olunmuş mebel; xüsusi olaraq tikiş maşınları üçün konstruksiya olunmuş mebel (8452 mal mövqeyi);
-(e) 85-ci qrupun lampaları və ya işıq mənbələri və onların hissələri;[^857]
+(e) 85-ci qrupun lampaları və ya işıq mənbələri və onların hissələri;[^858]
 (ə) 8518 mal mövqeyinin (8518 mal mövqeyi), 8519 və ya 8521 mal mövqeyinin (8522 mal mövqeyi) və ya 8525 - 8528 mal mövqelərinin (8529 mal mövqeyi) aparaturasının hissəsi kimi xüsusi konstruksiya olunmuş mebel;
 (f) 8714 mal mövqeyinin məmulatları;
 (g) 9018 mal mövqeyinin quraşdırılmış stomatoloji avadanlığı və ya stomatoloji tüpürcək qabları olan stomatoloji kreslolar (9018 mal mövqeyi);
@@ -18865,20 +18865,20 @@ Lakin, divarda bərkidilməsi və ya quraşdırılması üçün və ya bir-birin
 3. (A) 9401 - 9403 mal mövqelərində malların hissələrinə dair istinadlar şüşədən (güzgülər daxil olmaqla), mərmərdən və ya digər daşlardan və ya 68-ci və ya 69-cu qrupda göstərilən digər materiallardan olan vərəqlərə və ya lövhələrə (forma üzrə kəsilmiş və ya kəsilməmiş, lakin, başqa hissələrlə birləşdirilməmiş) istinadları daxil etmir.
 (B) Ayrıca təqdim olunmuş 9404 mal mövqeyinin məmulatları, malların hissələri kimi 9401, 9402 və ya 9403 mal mövqeyinə daxil edilməməlidir.
 4. 9406 mal mövqeyində “yığma tikinti konstruksiyaları” termini tamamilə müəssisədə hazırlanmış və ya birlikdə təqdim olunan, yerində yığıla bilən elementlərin toplusu şəklində idxal olunan tikililəri bildirir, məsələn, yaşayış və ya sənaye tikililəri, idarələr, məktəblər, mağazalar, çardaqlar, qarajlar və ya analoji tikililər.
-“Yığma tikinti konstruksiyalarına” əsasən və ya tam olaraq daxili avadanlıqlarla təchiz olunmuş, adətən standart nəqliyyat vasitəsinin konteynerinə uyğun olan ölçü və formaya malik olan poladdan “modul tikinti blokları” daxil edilir.[^858]
-Əlavə qeyd: [^859]
+“Yığma tikinti konstruksiyalarına” əsasən və ya tam olaraq daxili avadanlıqlarla təchiz olunmuş, adətən standart nəqliyyat vasitəsinin konteynerinə uyğun olan ölçü və formaya malik olan poladdan “modul tikinti blokları” daxil edilir.[^859]
+Əlavə qeyd: [^860]
 “minik avtomobillərinin tam istehsal formasında sənaye yığımı” – 87-ci qrupa aid c) əlavə qeydində nəzərdə tutulan mənanı ifadə edir.
 XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)
 1 | 2 | 3 | 4
 9401 | Çarpayıya çevrilən və ya çevrilməyən oturma mebeli (9402 mal mövqeyində göstərilənlərdən başqa), və onun hissələri:
 9401 10 000 0 | – hava nəqliyyatı vasitələrində istifadə olunan oturacaqlar | əd | 0
-9401 20 000[^860] | – mühərrikli nəqliyyat vasitələrində istifadə olunan oturacaqlar
+9401 20 000[^861] | – mühərrikli nəqliyyat vasitələrində istifadə olunan oturacaqlar
 9401 20 000 1 | – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 9401 20 000 9 | – – digərləri | əd | 15
- | – hündürlüyü tənzimləyən qurğuları olan fırlanan oturma mebeli: [^861]
+ | – hündürlüyü tənzimləyən qurğuları olan fırlanan oturma mebeli: [^862]
 9401 31 000 0 | – – ağacdan | əd | 15
 9401 39 000 0 | – – digər | əd | 15
- | – bağ və ya səfər mebelindən başqa, çarpayıya çevrilən oturma mebeli: [^862]
+ | – bağ və ya səfər mebelindən başqa, çarpayıya çevrilən oturma mebeli: [^863]
 9401 41 000 0 | – – ağacdan | əd | 15
 9401 49 000 0 | – – digər | əd | 15
  | – qamışdan, söyüddən, bambukdan və ya analoji materiallardan oturma mebeli:
@@ -18893,9 +18893,9 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9401 79 000 0 | – – digər | əd | 15
 9401 80 000 0 | – digər oturma mebeli | əd | 15
 9401 90 | – hissələri:
-9401 90 100 0[^863] | – – hava nəqliyyatı vasitələrində istifadə olunan oturacaqların | – | 0
+9401 90 100 0[^864] | – – hava nəqliyyatı vasitələrində istifadə olunan oturacaqların | – | 0
  | – – digərləri:
-9401 91 000 0[^864] | – – taxtadan | – | 15 (31.12.2030-cu il tarixinədək 0%)
+9401 91 000 0[^865] | – – taxtadan | – | 15 (31.12.2030-cu il tarixinədək 0%)
 9401 99 000 0 | – – digərləri | – | 15
 9402 | Tibbi, cərrahi, stomatoloji və ya baytarlıq mebeli (məsələn, cərrahiyyə masaları, müayinə masaları, mexaniki qurğulu xəstəxana çarpayıları, stomatoloji kreslolar); bərbərxana kresloları və fırlanan və eyni zamanda əyilmə və qalxma qurğuları olan analoji kreslolar; yuxarıda adları çəkilən məmulatların hissələri:
 9402 10 000 0 | – stomatoloji, bərbərxana kresloları və ya analoji kreslolar və onların hissələri | – | 15
@@ -18934,7 +18934,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9403 82 000 0 | – – bambukdan | – | 15
 9403 83 000 0 | – – rotanqdan | – | 15
 9403 89 000 0 | – – digər | – | 15
- | – hissələri: [^865]
+ | – hissələri: [^866]
 9403 91 000 0 | – – ağacdan | – | 15
 9403 99 000 0 | – – digər materiallardan | – | 15
 9404 | Döşək əsasları; yaylı, içi istənilən materiallarla doldurulmuş və ya məsaməli rezindən və ya plastmasdan olan, örtüklü və ya örtüksüz, yataq ləvazimatları və analoji mebel məmulatları (məsələn, döşəklər, yorqanlar, pərğulu yonğanlar, divan yastıqları, yumşaq kətillər və yastıqlar):
@@ -18947,12 +18947,12 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9404 29 100 0 | – – – yaylı | əd | 15
 9404 29 900 0 | – – – digərləri | əd | 15
 9404 30 000 0 | – yuxu tuluqları | əd | 15
-9404 40 000 0[^866] | – sırınmış yorğan, çarpayı üçün örtük, pərqu döşək | – | 15
+9404 40 000 0[^867] | – sırınmış yorğan, çarpayı üçün örtük, pərqu döşək | – | 15
 9404 90 | – digərləri:
-9404 90 200 0[^867] | – – pərğulu və ya quş tükü ilə | – | 15
+9404 90 200 0[^868] | – – pərğulu və ya quş tükü ilə | – | 15
 9404 90 800 0 | – – digərləri | – | 15
 9405 | Projektorlar, dar istiqamətli işıq lampaları, fənərlər və onların hissələri daxil olmaqla başqa yerdə adları çəkilməyən və ya daxil olunmayan lampalar və işıqlandırıcı avadanlıq; başqa yerdə adları çəkilməyən və ya daxil olmayan işıq lövhələri, üzərində ad və ya ünvan yazılmış işıq tabloları və quraşdırılmış işıq mənbəyi olan analoji məmulatlar, və onların hissələri:
- | – açıq ictimai yerlərin və ya nəqliyyat magistrallarının işıqlandırılması üçün istifadə olunan işıq avadanlığından başqa, asma və ya divar üçün çilçıraqlar və digər elektrik işıqlandırma avadanlığı:[^868]
+ | – açıq ictimai yerlərin və ya nəqliyyat magistrallarının işıqlandırılması üçün istifadə olunan işıq avadanlığından başqa, asma və ya divar üçün çilçıraqlar və digər elektrik işıqlandırma avadanlığı:[^869]
 9405 11 00 | – – yalnız işıq mənbəsi olan diod lampaları (LED) ilə istifadə üçün nəzərdə tutulmuş:
 9405 11 001 0 | – – – plastmasdan və ya keramikadan | – | 15
 9405 11 002 0 | – – – şüşədən | – | 15
@@ -18973,7 +18973,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
  | – yeni il ağaclarını bəzəmək üçün istifadə olunan işıqlandırıcılar:
 9405 31 000 0 | – – yalnız işıq mənbəsi olan diod lampaları (LED) ilə istifadə üçün nəzərdə tutulmuş | – | 15
 9405 39 000 0 | – – digərləri | – | 15
-9405 10 210 0[^869] | – – – plastmasdan, közərmə lampaları ilə istifadə üçün nəzərdə tutulan | – | 15
+9405 10 210 0[^870] | – – – plastmasdan, közərmə lampaları ilə istifadə üçün nəzərdə tutulan | – | 15
 9405 10 400 0 | – – – digərləri | – | 15
 9405 10 500 0 | – – şüşədən | – | 15
  | – – digər materiallardan:
@@ -18982,19 +18982,19 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9405 10 980 1 | – – – – mülki aviasiya üçün | – | 0
 9405 10 980 9 | – – – – digərləri | – | 15
 9405 20 | – masaüstü, döşəməüstü və ya çarpayıyanı elektrik lampaları:
- | – – plastmasdan və ya keramikadan: [^870]
+ | – – plastmasdan və ya keramikadan: [^871]
 9405 20 110 0 | – – – plastmasdan, közərmə lampaları ilə istifadə üçün nəzərdə tutulan | – | 15
 9405 20 400 0 | – – – digərləri | – | 15
 9405 20 500 0 | – – şüşədən | – | 15
- | – – digər materiallardan: [^871]
+ | – – digər materiallardan: [^872]
 9405 20 910 0 | – – – közərmə lampaları ilə istifadə üçün nəzərdə tutulan | – | 15
 9405 20 990 0 | – – – digərləri | – | 15
 9405 30 000 0 | – yeni il ağaclarını bəzəmək üçün istifadə olunan işıqlandırıcı avadanlıq dəstləri | – | 15
- | – digər elektrik lampaları və işıqlandırma avadanlığı: [^872]
+ | – digər elektrik lampaları və işıqlandırma avadanlığı: [^873]
 9405 41 00 | – – yalnız işıq mənbəsi olan diod lampaları (LED) ilə istifadə üçün nəzərdə tutulmuş fotoqalvaniklər:
-9405 41 001 0[^873] | – – – projektorlar və dar istiqamətli işıq lampaları | – | 15
+9405 41 001 0[^874] | – – – projektorlar və dar istiqamətli işıq lampaları | – | 15
 9405 41 002 0 | – – – – plastmasdan | – | 15
-9405 41 003 0[^874] | – – – – digər materiallardan | – | 15
+9405 41 003 0[^875] | – – – – digər materiallardan | – | 15
 9405 42 00 | – – yalnız işıq mənbəsi olan diod lampaları (LED) ilə istifadə üçün nəzərdə tutulmuş digərləri:
 9405 42 001 0 | – – – projektorlar və dar istiqamətli işıq lampaları | – | 15
  | – – – digərləri:
@@ -19005,13 +19005,13 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
  | – – – digərləri:
 9405 49 002 0 | – – – – plastmasdan | – | 15
 9405 49 003 0 | – – – – digər materiallardan | – | 15
-9405 40 390 0[^875] | – – – – digərləri | – | 15
+9405 40 390 0[^876] | – – – – digərləri | – | 15
  | – – – digər materiallardan:
 9405 40 910 0 | – – – – közərmə lampaları ilə istifadə üçün nəzərdə tutulan | – | 15
 9405 40 950 0 | – – – – lüminessent borucuqlu lampalarla istifadə üçün nəzərdə tutulan | – | 15
 9405 40 990 0 | – – – – digərləri | – | 15
 9405 50 000 0 | – qeyri-elektrik lampalar və işıqlandırma avadanlığı | – | 15
- | – işıq lövhələri, üzərində ad və ya ünvan yazılmış işıq tabloları və analoji məmulatlar:[^876]
+ | – işıq lövhələri, üzərində ad və ya ünvan yazılmış işıq tabloları və analoji məmulatlar:[^877]
 9405 61 000 0 | – – yalnız işıq mənbəsi olan diod lampaları(LED) ilə istifadə üçün nəzərdə tutulmuş | – | 15
 9405 69 000 0 | – – digərləri | – | 15
  | – hissələri:
@@ -19024,7 +19024,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9406 10 | – ağacdan:
 9406 10 100 0 | – – mobil evlər | – | 15
 9406 10 900 0 | – – digərləri | – | 15
-9406 20 000 0[^877] | – poladdan modul tikinti blokları | – | 15
+9406 20 000 0[^878] | – poladdan modul tikinti blokları | – | 15
 9406 90 | – digərləri:
 9406 90 100 0 | – – mobil evlər | – | 15
  | – – digərləri:
@@ -19050,7 +19050,7 @@ Qeydlər:
 (x) maye nasosları (8413 mal mövqeyi), mayelərin və ya qazların filtrlənməsi və ya təmizlənməsi üçün avadanlıq və qurğular (8421 mal mövqeyi), elektrik mühərrikləri (8501 mal mövqeyi), elektrik transformatorlar (8504 mal mövqeyi), yazılmış və ya yazılmamış disklər, lentlər, enerjidən asıllığı olmayan məlumatların saxlaması ücün sərt cismli qurğular, “intelektual kartlar” və səsin və ya başqa hadisələrin yazılması üçün digər daşıyıcılar (8523 mal mövqeyi), uzaqdan idarəetmə üçün radioaparatura (8526 mal mövqeyi) və ya uzaqdan idarəetmə üçün naqilsiz infraqırmızı qurğular (8543 mal mövqeyi).
 (ı) XVII bölmənin idman nəqliyyat vasitələri (bobsley xizəkləri, toboqqanlar və analoji məmulatlardan başqa);
 (i) iki təkərli uşaq velosipedləri (8712 mal mövqeyi);
-(j) pilotsuz uçuş aparatı (8806 mal mövqeyi);[^878]
+(j) pilotsuz uçuş aparatı (8806 mal mövqeyi);[^879]
 (k) kanoe və skiflər kimi idman qayıqları (89-cu qrup) və ya onları hərəkətə gətirmək üçün vasitələr (oduncaqdan hazırlananmış 44-cü qrupa aid olunur);
 (q) eynəklər, qoruyucu eynəklər və ya açıq havada idman və ya oyunlar üçün analoji məmulatlar (9004 mal mövqeyi);
 (l) ov heyvanları və quşları çağırmaq üçün hər cür düdüklər və ya fitlər (9208 mal mövqeyi);
@@ -19063,7 +19063,7 @@ Qeydlər:
 3. Bu qrupa dair 1-ci qeydin müddəalarına riayyət etmək şərti ilə yalnız və ya əsasən bu qrupun malları ilə birlikdə istifadə üçün nəzərdə tutulmuş hissələr və ləvazimatlar həmin mallarla birlikdə sinifləşdirilir.
 4. Yuxarıdakı 1-ci qeyddə göstərilən müddəalara riayət etmək şərti ilə bir və ya bir neçə əşya ilə birlikdə təqdim olunmuş, Əsas Şərhetmə Qaydalarının 3 (b) müddəalarına əsasən dəst kimi qiymətləndirilməyən və ayrı-ayrılıqda başqa mal mövqelərində sinifləşdirilə bilən məmulatlar, pərakəndə satış üçün bir yerdə qablaşdırıldıqda və onların birliyi oyuncaqların əsas xüsusiyətinə malik olan bu mal mövqeyinin məmulatları 9503 mal mövqeyinə, inter alia, daxil edilir.
 5. Təyinatına, formasına və ya hazırlandığı materiala görə yalnız heyvanlar üçün nəzərdə tutuldulmuş kimi eynilləşdirilməsi mümkün olan mallar 9503 mal mövqeyinə daxil olunmur, məsələn, “ev heyvanları üçün oyuncaqlar” (onlar üçün müvafiq mal mövqelərində sinifləşdirilir).
-6. 9508 mal mövqeyində:[^879]
+6. 9508 mal mövqeyində:[^880]
 (a) “əyləncə parkı attraksionları” ifadəsi insanı və ya insanları əyləndirmək məqsədilə müəyyən edilmiş və ya məhdudlaşmış marşrut üzrə su yolu da daxil olmaqla və ya təyin olunmuş zonanın sərhədi daxilində daşıyan, nəql edən və ya yönəldilən, qurğu və ya qurğu və avadanlıqların kombinasiyasına deyilir. Belə attraksionlar əyləncə parklarında, mövzu üzrə parklarda, su parklarında və ya yarmarka meydançalarında yerləşə bilər. Bu əyləncə parkı attraksionlarına yaşayış evlərində və ya oyun meydançalarında quraşdırılan avadanlıqlar daxil edilmir;
 (b) “su parkı attraksionları” ifadəsi nizamlanan marşrutu olmayan, müəyyən su zonası ilə xarakterizə olunan qurğu və ya qurğu və avadanlıqların kombinasiyasına deyilir. Su parkı attraksionlarına xüsusi olaraq su parkları üçün nəzərdə tutulmuş avadanlıqlar daxildir; və
 (c) “yarmarka attraksionu” ifadəsi stasionar binalarda və ya müstəqil ticari pavilyonlarda quraşdırıla bilən, operatorun və ya xidmət göstərənin iştirakı ilə şans, güc və ya bacarıq təzahürü ilə əlaqəli əyləncəni bildirir. Yarmarka attraksionlarına 9504 mal mövqeyinin avadanlıqları daxil edilmir.
@@ -19103,7 +19103,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
  | – – digərləri:
 9503 00 950 0 | – – – plastmasdan | əd | 15
 9503 00 990 0 | – – – digərləri | əd | 15
-9504 | Pinbol, bilyard oyunları üçün masalar, kazino oyunları üçün xüsusi masalar və boulinq üçün avtomatik avadanlıq, sikkə, banknot, bank kartları, jeton və ya digər ödəniş vasitələri ilə işə salınan avtomat oyunlar da daxil olmaqla video oyunlar üçün konsollar və avadanlıqlar, masaüstü və ya otaq oyunları:[^880]
+9504 | Pinbol, bilyard oyunları üçün masalar, kazino oyunları üçün xüsusi masalar və boulinq üçün avtomatik avadanlıq, sikkə, banknot, bank kartları, jeton və ya digər ödəniş vasitələri ilə işə salınan avtomat oyunlar da daxil olmaqla video oyunlar üçün konsollar və avadanlıqlar, masaüstü və ya otaq oyunları:[^881]
 9504 20 000 0 | – bilyardın bütün növləri üçün məmulatlar və ləvazimatlar | – | 15
 9504 30 | – boulinq üçün avtomatik avadanlığından başqa, sikkə, banknot, bank kartı, jeton və analoji ödəniş vasitələri ilə işə salınan digər oyunlar:
 9504 30 100 0 | – – ekranlı oyunlar | əd | 15
@@ -19166,9 +19166,9 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9507 20 900 0 | – – digərləri | – | 15
 9507 30 000 0 | – balıq ovu üçün tilov ipli makaralar | əd | 15
 9507 90 000 0 | – digərləri | əd | 15
-9508 | Səyyar sirklər və səyyar heyvanxanalar; əyləncə parkı attraksionları və su parkı attraksionları; tir də daxil olmaqla yarmarka attraksionu; səyyar teatrlar:[^881]
+9508 | Səyyar sirklər və səyyar heyvanxanalar; əyləncə parkı attraksionları və su parkı attraksionları; tir də daxil olmaqla yarmarka attraksionu; səyyar teatrlar:[^882]
 9508 10 000 0 | – səyyar sirklər və səyyar heyvanxanalar | – | 15
- | – əyləncə parkı attraksionları və su parkı attraksionları:[^882]
+ | – əyləncə parkı attraksionları və su parkı attraksionları:[^883]
 9508 21 000 0 | – – relsli sürüşmələr | – | 15
 9508 22 000 0 | – – karusel, yelləncək | – | 15
 9508 23 000 0 | – – bamperli maşınları ilə attraksion | – | 15
@@ -19205,10 +19205,10 @@ Bu alt yarımmövqelərinə aşağıdakılardan ibarət olan çoxkomponentli mə
 (a) nəmin hopması üçün və beləliklə qıcıqlanmanın qarşısını almaq üçün daxili qatdan (məsələn, toxunmamış materiallardan);
 (b) məmulatın götürülməsinə qədər nəmin yığılması və saxlaması üçün absorbsiyaedici əsasdan; və
 (c) absorbsiyaedici əsasdan nəmin axmasını qarşısını alan xarici qatdan (məsələn, plastmasdan).
-2. “minik avtomobillərinin tam istehsal formasında sənaye yığımı” – Qrup 87-yə aid “Əlavə qeydlər”in c) bəndində nəzərdə tutulan mənanı ifadə edir.[^883]
+2. “minik avtomobillərinin tam istehsal formasında sənaye yığımı” – Qrup 87-yə aid “Əlavə qeydlər”in c) bəndində nəzərdə tutulan mənanı ifadə edir.[^884]
 XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)
 1 | 2 | 3 | 4
-9601 | Emal olunmuş və oyma üçün yararlı fil sümüyü, sümük, tısbağa qını sümüyü, buynuz, maral buynuzu, mərcanlar, sədəf, digər heyvan mənşəli materiallar və bu materiallardan məmulatlar (qəlibləmə yolu ilə alınan məmulatlar daxil olmaqla): [^884]
+9601 | Emal olunmuş və oyma üçün yararlı fil sümüyü, sümük, tısbağa qını sümüyü, buynuz, maral buynuzu, mərcanlar, sədəf, digər heyvan mənşəli materiallar və bu materiallardan məmulatlar (qəlibləmə yolu ilə alınan məmulatlar daxil olmaqla): [^885]
 9601 10 000 0 | – emal olunmuş fil sümüyü və onun məmulatları | – | 15
 9601 90 000 0 | – digərləri | – | 15
 9602 00 000 0 | Oyma üçün yararlı, emal olunmuş bitki və ya mineral mənşəli materiallar və onların məmulatları; mumdan, stearindən, təbii qatranlardan və ya təbii kauçukdan və ya model pastalarından formalaşdırılmış məmulatlar, və başqa yerdə adları çəkilməyən və ya daxil olunmayan digər formalaşdırılmış və ya oyma məmulatları; emal olunmuş, bərkiməmiş jelatin (3503 mal mövqeyinin jelatinindən başqa) və bərkiməmiş jelatindən məmulatlar | – | 15
@@ -19225,7 +19225,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9603 40 | – boya, tempera, lak çəkmək üçün fırçalar və analoji fırçalar (9603 30 yarımmövqeyində göstərilənlərdən başqa); boya üçün rəngsaz yastıqçaları və valları:
 9603 40 100 0 | – – boya, tempera, lak çəkmək üçün fırçalar və ya analoji fırçalar | əd | 15
 9603 40 900 0 | – – boya üçün rəngsaz yastıqçaları və valları | əd | 15
-9603 50 000[^885] | – mexanizmlərin, cihazların və nəqliyyat vasitələrinin hissələri olan digər fırçalar
+9603 50 000[^886] | – mexanizmlərin, cihazların və nəqliyyat vasitələrinin hissələri olan digər fırçalar
 9603 50 000 1 | – – minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirildikdə | əd | 0
 9603 50 000 9 | – – digərləri | əd | 15
 9603 90 | – digərləri:
@@ -19249,19 +19249,19 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9607 20 | – hissələri:
 9607 20 100 0 | – – dişcikləri qiymətsiz metaldan olan ensiz lentlər daxil olmaqla qiymətsiz metallardan | – | 15
 9607 20 900 0 | – – digərləri | – | 15
-9608 | Diyircəkli qələmlər; ucluğu fetrdən və digər məsaməli materiallardan olan qələmlər və markerlər; mürəkkəbli avtoqələmlər, stiloqraflar və digər qələmlər; surətçıxaran qələmucu; çubuqla doldurulan karandaşlar; qələmucu tutqacları, karandaş üçün tutqaclar və analoji tutqaclar; 9609 mal mövqeyinin məmulatlarından başqa, yuxarıda göstərilən məmulatların hissələri (qapaqlar və sıxaclar daxil olmaqla): [^886]
+9608 | Diyircəkli qələmlər; ucluğu fetrdən və digər məsaməli materiallardan olan qələmlər və markerlər; mürəkkəbli avtoqələmlər, stiloqraflar və digər qələmlər; surətçıxaran qələmucu; çubuqla doldurulan karandaşlar; qələmucu tutqacları, karandaş üçün tutqaclar və analoji tutqaclar; 9609 mal mövqeyinin məmulatlarından başqa, yuxarıda göstərilən məmulatların hissələri (qapaqlar və sıxaclar daxil olmaqla): [^887]
 9608 10 | – diyircəkli qələmlər:
 9608 10 100 0 | – – maye mürəkkəbli (diyircəkli) | əd | 15
  | – – digərləri:
 9608 10 920 0 | – – – dəyişilən baloncuklu | əd | 15
 9608 10 990 0 | – – – digərləri | əd | 15
-9608 20 000 0 | – ucluğu fetrdən və digər məsaməli materiallardan olan qələmlər və markerlər[^887] | əd | 15
+9608 20 000 0 | – ucluğu fetrdən və digər məsaməli materiallardan olan qələmlər və markerlər[^888] | əd | 15
 9608 30 000 0 | – mürəkkəbli avtoqələmlər, stiloqraflar və digər qələmlər | əd | 15
 9608 40 000 0 | – çubuqla doldurulan karandaşlar | əd | 15
 9608 50 000 0 | – yuxarıda göstərilən yarımmövqelərində göstərilən iki və daha çox məmulatlardan ibarət olan dəstlər | əd | 15
 9608 60 000 0 | – diyircəkli ucluqdan və mürəkkəb baloncuğundan ibarət olan diyircəkli qələmlər üçün çubuqlar | əd | 15
  | – digərləri
-9608 91 000 0 | – – qələmlər üçün qələmucları və qələmucu taxmaları[^888] | əd | 15
+9608 91 000 0 | – – qələmlər üçün qələmucları və qələmucu taxmaları[^889] | əd | 15
 9608 99 000 0 | – – digərləri | – | 15
 9609 | Sadə karandaşlar (9608 mal mövqeyində göstərilənlərdən başqa), rəngli karandaşlar, karandaşlar üçün qrifellər, pastellər, kömür karandaşlar, yazmaq və ya şəkil çəkmək üçün təbaşirlər və dərzilər üçün tabaşirlər:
 9609 10 | – bərk örtüklü qrifelli sadə və rəngli karandaşlar:
@@ -19299,7 +19299,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 9616 20 000 0 | – kosmetik və ya tualet vasitələrinin çəkilməsi üçün pudra yastığı və yastıqçalar | – | 15
 9617 00 000 0 | Termoslar və yığılmış halda digər vakuum tutumları; şüşə kolbalardan başqa, onların hissələri | – | 15
 9618 00 000 0 | Dərzilər üçün manekenlər və digər manekenlər; vitrinlərin tərtibatı üçün maneken-avtomatlar və digər hərəkət edən əşyalar | – | 15
-9619 00 | İstənilən materialdan qadınlar üçün gigiyenik bezlər və tamponlar, uşaq bələkləri və əskiləri və analoji məmulatlar:[^889]
+9619 00 | İstənilən materialdan qadınlar üçün gigiyenik bezlər və tamponlar, uşaq bələkləri və əskiləri və analoji məmulatlar:[^890]
 9619 00 300 0 | – tekstil materialların pambığından | – | 15
  | – digər tekstil materiallardan:
 9619 00 400 0 | – – qadınlar üçün gigiyenik bezlər, tamponlar və analoji məmulatlar | – | 15
@@ -19317,7 +19317,7 @@ BÖLMƏ XXI
 İNCƏSƏNƏT ƏSƏRLƏRİ, KOLLEKSİYA ƏŞYALARI VƏ ƏNTİQ ƏŞYALARI
 QRUP 97
 İNCƏSƏNƏT ƏSƏRLƏRİ, KOLLEKSİYA ƏŞYALARI VƏ ƏNTİQ ƏŞYALARI
-Qeydlər: [^890]
+Qeydlər: [^891]
 1. Bu qrupa daxil olunmur:
 (a) söndürülməmiş (istifadə olunmamış) poçt markaları və ya dövlət rüsumu markaları, poçt dəftərxana ləvazimatları (gerbli kağız) və ya 4907 mal mövqeyinin analoji məmulatları;
 (b) 9706 mal mövqeyinə daxil oluna bilənlər istisna olmaqla teatr dekorasiyaları, bədii studiyalarda arxa fon olan və ya analoji təsvirli kətanlar (5907 mal mövqeyi); və ya
@@ -19330,8 +19330,8 @@ Qeydlər: [^890]
 6. Xüsusiyyəti və qiyməti əsərlərə uyğun gələn rəsmlər, şəkillər, pastellər, kollajlar və ya digər dekorativ təsvirlər, qravürlər, estamplar və ya litoqrafiyalar üçün çərçivələr həmin sənət əsərləri ilə eyni mal mövqelərinə aid edilməlidir. Xüsusiyyəti və qiyməti bu qeyddə göstərilən sənət əsərlərinə uyğun gəlməyən çərçivələr ayrı sinifləşdirilir.
 Kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)
 1 | 2 | 3 | 4
-9701 | 4906 mal mövqeyində göstərilmiş rəsmlərdən, və digər üzərinə əl ilə şəkil çəkilmiş və ya bəzədilmiş hazır məmulatlardan başqa, tamamilə əllə çəkilmiş şəkillər, rəsmlər və pastellər; kolajlar, mozaikalar və analoji dekorativ təsvirlər:[^891]
- | – yaşı 100 ildən çox olan:[^892]
+9701 | 4906 mal mövqeyində göstərilmiş rəsmlərdən, və digər üzərinə əl ilə şəkil çəkilmiş və ya bəzədilmiş hazır məmulatlardan başqa, tamamilə əllə çəkilmiş şəkillər, rəsmlər və pastellər; kolajlar, mozaikalar və analoji dekorativ təsvirlər:[^892]
+ | – yaşı 100 ildən çox olan:[^893]
 9701 21 000 0 | – – şəkillər, rəsmlər və pastellər | əd | 0
 9701 22 000 0 | – – mozaikalar | – | 0
 9701 29 000 0 | – – digərləri | – | 0
@@ -19339,14 +19339,14 @@ Kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (g
 9701 91 000 0 | – – şəkillər, rəsmlər və pastellər | əd | 5
 9701 92 000 0 | – – mozaikalar | – | 5
 9701 99 000 0 | – – digərləri | – | 5
-9702[^893] | Qravürələrin, estampların və litoqrafiyaların orijinalları:
+9702[^894] | Qravürələrin, estampların və litoqrafiyaların orijinalları:
 9702 10 000 0 | – yaşı 100 ildən çox olan | əd | 0
 9702 90 000 0 | – digərləri | əd | 5
-9703[^894] | İstənilən materialdan olan heykəllərin və heykəlciklərin orijinalları:
+9703[^895] | İstənilən materialdan olan heykəllərin və heykəlciklərin orijinalları:
 9703 10 000 0 | – yaşı 100 ildən çox olan | əd | 0
 9703 90 000 0 | – digərləri | əd | 5
 9704 00 000 0 | 4907 mal mövqeyinin mallarından başqa, istifadə olunmuş və ya istifadə olunmamış poçt markaları və ya dövlət rüsumu markaları, poçt ödəniş nişanları, o cümlədən birinci buxalış günü söndürülmüş, poçt dəftərxana ləvazimatları (gerb kağızı) və analoji əşyalar | – | 5
-9705[^895] | Kolleksiyalar və arxeologiya, etnoqrafiya, tarix, zoologiya, botanika, mineralogiya, anatomiya, paleontologiya və ya numizmatika üzrə kolleksiya əşyaları:
+9705[^896] | Kolleksiyalar və arxeologiya, etnoqrafiya, tarix, zoologiya, botanika, mineralogiya, anatomiya, paleontologiya və ya numizmatika üzrə kolleksiya əşyaları:
 9705 10 000 0 | – kolleksiyalar və arxeologiya, etnoqrafiya və ya tarix üzrə kolleksiya əşyaları | – | 0
  | – kolleksiyalar və zoologiya, botanika, mineralogiya, anatomiya, paleontologiya üzrə kolleksiya əşyaları:
 9705 21 000 0 | – – insan cəsədi materialları və onların hissələri | – | 0
@@ -19355,7 +19355,7 @@ Kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (g
  | – kolleksiyalar və numizmatika üzrə kolleksiya əşyaları:
 9705 31 000 0 | – – yaşı 100 ildən çox olan | – | 0
 9705 39 000 0 | – – digərləri | – | 0
-9706[^896] | Yaşı 100 ildən yuxarı olan əntiq əşyaları:
+9706[^897] | Yaşı 100 ildən yuxarı olan əntiq əşyaları:
 9706 10 000 0 | – yaşı 250 ildən çox olan | – | 0
 9706 90 000 0 | – digərləri | – | 0
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
@@ -20746,111 +20746,112 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^773]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8701 20 10 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8701 21 10” rəqəmləri ilə, 8701 20 101 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8701 21 101 0” rəqəmləri ilə, 8701 20 109 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8701 21 109 0” rəqəmləri ilə, 8701 20 90 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8701 21 90” rəqəmləri ilə, 8701 20 901 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8701 21 901 0” rəqəmləri ilə, 8701 20 909 0 alt yarımmövqeyinə aid sətrin birinci sütununda rəqəmlər “8701 21 909 0” rəqəmləri ilə əvəz edilmişdir və həmin sətirlərin ikinci sütununun əvvəlinə “–” işarəsi əlavə edilmişdir.
 [^774]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8701 30 000 0 alt yarımmövqeyinə aid sətirdən əvvəl yeni məzmunda sətirlər əlavə edilmişdir.
 [^775]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8702 30, 8703 40 və 8703 60 yarımmövqelərinə aid sətirlərin ikinci sütunundan “irəli-geri hərəkət edən” sözləri çıxarılmışdır.
-[^776]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8702 40 000 9 alt yarımmövqeyindən sonrakı sətiri yeni redaksiyada verilmişdir.
+[^776]: 17 iyul 2024-cü il tarixli 342 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “8702 40 000 9” alt yarımmövqeyinə aid sətrin “Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “15” rəqəmləri “0” rəqəmi ilə əvəz edilmişdir. (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 2025-ci il yanvarın 1-dək qüvvədədir.)
+[^777]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8702 40 000 9 alt yarımmövqeyindən sonrakı sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
      | – digərləri:
-[^777]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 111 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^778]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 111 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 111 0 | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 0
-[^778]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 112 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
-[^779]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 119 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
-[^780]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 191 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^779]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 112 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
+[^780]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 119 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
+[^781]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 191 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 191 0 | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 0
-[^781]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 192 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^782]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 192 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 192 0 | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar | əd | 1 sm³ 1,2 ABŞ dolları
-[^782]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 199 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^783]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 199 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 199 0 | – – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
-[^783]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 311 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^784]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 311 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 311 0 | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 0
-[^784]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 312 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
-[^785]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 319 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
-[^786]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 391 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^785]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 312 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
+[^786]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 319 1” alt yarımmövqeyinə aid sətirdən sonra yeni sətirlər əlavə edilmişdir.
+[^787]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 391 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 391 0 | – – – – – xüsusi olaraq tibbi məqsədlər üçün nəzərdə tutulmuş avtomobillər | əd | 0
-[^787]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 392 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^788]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 392 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 392 0 | – – – – – sürücü daxil olmaqla 120 nəfərdən çox adam daşımaq üçün nəzərdə tutulmuş avtobuslar | əd | 1 sm³ 1,2 ABŞ dolları
-[^788]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 399 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
+[^789]: 5 fevral 2019-cu il tarixli 34 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8702 90 399 0” alt yarımmövqeyinə aid sətiri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8702 90 399 0 | – – – – – digərləri | əd | 1 sm³ 1,2 ABŞ dolları
-[^789]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8703 10 180 0 alt yarımmövqeyinə aid sətirdən sonrakı sətrin ikinci sütununda “porşeni irəli-geri hərəkət” sözləri “porşenli” sözü ilə əvəz edilmişdir.
-[^790]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8703 40 609 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “ddigərləri” sözü “digərləri” sözü ilə əvəz edilmişdir.
-[^791]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8703 80 000 1 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^790]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8703 10 180 0 alt yarımmövqeyinə aid sətirdən sonrakı sətrin ikinci sütununda “porşeni irəli-geri hərəkət” sözləri “porşenli” sözü ilə əvəz edilmişdir.
+[^791]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8703 40 609 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “ddigərləri” sözü “digərləri” sözü ilə əvəz edilmişdir.
+[^792]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8703 80 000 1 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
     10 noyabr 2022-ci il tarixli 411 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “8703 80 000 2” alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8703 80 000 2 | – – minik avtomobilləri | əd | 15
-[^792]: 10 noyabr 2022-ci il tarixli 411 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “8703 80 000 2” alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
-[^793]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8704 21 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 200 0” rəqəmləri ilə, 8704 21 310 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 320 0” rəqəmləri ilə, 8704 21 390 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 380 0” rəqəmləri ilə, 8704 21 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 920 0” rəqəmləri ilə, 8704 21 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 980 0” rəqəmləri ilə, 8704 22 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 22 200 0” rəqəmləri ilə, 8704 22 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 22 920 0” rəqəmləri ilə, 8704 22 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 22 980 0” rəqəmləri ilə, 8704 23 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 23 200 0” rəqəmləri ilə, 8704 23 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 23 920 0” rəqəmləri ilə, 8704 23 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 23 980 0” rəqəmləri ilə, 8704 31 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 200 0” rəqəmləri ilə, 8704 31 310 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 320 0” rəqəmləri ilə, 8704 31 390 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 380 0” rəqəmləri ilə, 8704 31 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 920 0” rəqəmləri ilə, 8704 31 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 980 0” rəqəmləri ilə, 8704 32 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 32 200 0” rəqəmləri ilə, 8704 32 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 32 920 0” rəqəmləri ilə əvəz edilmişdir.
-[^794]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8704 32 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 32 980 0” rəqəmləri ilə əvəz edilmişdir və həmin sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
-[^795]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8707 10 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^793]: 10 noyabr 2022-ci il tarixli 411 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “8703 80 000 2” alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^794]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8704 21 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 200 0” rəqəmləri ilə, 8704 21 310 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 320 0” rəqəmləri ilə, 8704 21 390 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 380 0” rəqəmləri ilə, 8704 21 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 920 0” rəqəmləri ilə, 8704 21 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 21 980 0” rəqəmləri ilə, 8704 22 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 22 200 0” rəqəmləri ilə, 8704 22 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 22 920 0” rəqəmləri ilə, 8704 22 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 22 980 0” rəqəmləri ilə, 8704 23 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 23 200 0” rəqəmləri ilə, 8704 23 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 23 920 0” rəqəmləri ilə, 8704 23 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 23 980 0” rəqəmləri ilə, 8704 31 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 200 0” rəqəmləri ilə, 8704 31 310 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 320 0” rəqəmləri ilə, 8704 31 390 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 380 0” rəqəmləri ilə, 8704 31 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 920 0” rəqəmləri ilə, 8704 31 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 31 980 0” rəqəmləri ilə, 8704 32 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 32 200 0” rəqəmləri ilə, 8704 32 910 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 32 920 0” rəqəmləri ilə əvəz edilmişdir.
+[^795]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8704 32 990 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “8704 32 980 0” rəqəmləri ilə əvəz edilmişdir və həmin sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
+[^796]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8707 10 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8707 10 100 0 | – – sənaye yığımı üçün | əd | 5
-[^796]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 10 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^797]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 10 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 10 100 0 | – – sənaye yığımı üçün nəzərdə tutulmuş: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | əd | 5
-[^797]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 21 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^798]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 21 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 21 100 0 | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | əd | 5
-[^798]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8708 21 900 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
-[^799]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 29 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^799]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8708 21 900 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^800]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 29 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 29 100 0 | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^800]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 30 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^801]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 30 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 30 100 0 | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^801]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8708 30 910 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “əyləclər üçün” sözləri “əyləc sistemləri və onların hissələri” sözləri ilə əvəz edilmişdir.
-[^802]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 40 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^802]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8708 30 910 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “əyləclər üçün” sözləri “əyləc sistemləri və onların hissələri” sözləri ilə əvəz edilmişdir.
+[^803]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 40 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 40 200 0 | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm3-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm3-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^803]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 50 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^804]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 50 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 50 200 0 | – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^804]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 70 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^805]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 70 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 70 100 0 | – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^805]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 80 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^806]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 80 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 80 200 0 | – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm3-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm3-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^806]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 91 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^807]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 91 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 91 200 0 | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^807]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 92 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^808]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 92 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 92 200 0 | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^808]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 93 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^809]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 93 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 93 100 0 | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm3-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm3-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^809]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 94 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^810]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 94 200 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 94 200 0 | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^810]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 95 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^811]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 95 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 95 100 0 | – – – sənaye yığımı üçün: 8703 mal mövqeyinin nəqliyyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^811]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 99 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^812]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 8708 99 100 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8708 99 100 0 | – – – sənaye yığımı üçün: 8701 10 000 0 alt yarımmövqeyinin təkoxlu traktorların; 8703 mal mövqeyinin nəqliyat vasitələrinin; mühərrikinin silindrlərinin işçi həcmi 2500 sm³-dən çox olmayan sıxılmaqla alışan porşenli daxili yanma mühərrikli (dizel və ya yarımdizel), yaxud mühərrikinin silindrlərinin işçi həcmi 2800 sm³-dən çox olmayan qığılcımla alışan porşenli daxili yanma mühərrikli 8704 mal mövqeyinin nəqliyyat vasitələrinin; 8705 mal mövqeyinin nəqliyyat vasitələrinin | – | 5
-[^812]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8711 10 000 0, 8711 40 000 0, 8711 50 000 0 alt yarımmövqelərinə və 8711 20, 8711 30 yarımmövqelərinə aid sətirlərin ikinci sütunundan “irəli-geri hərəkət edən” sözləri çıxarılmışdır.
+[^813]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8711 10 000 0, 8711 40 000 0, 8711 50 000 0 alt yarımmövqelərinə və 8711 20, 8711 30 yarımmövqelərinə aid sətirlərin ikinci sütunundan “irəli-geri hərəkət edən” sözləri çıxarılmışdır.
     17 aprel 2024-cü il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8711 10 000 0” alt yarımmövqeyinə aid sətirlər yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8711 10 000 0 | – mühərrikinin silindrlərinin işçi həcmi 50 sm³-dən çox olmayan irəli-geri hərəkət edən porşenli daxili yanma mühərrikli | əd | 15
-[^813]: 17 aprel 2024-cü il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8711 60 900 0” alt yarımmövqeyinə aid sətirlər yeni redaksiyada verilmişdir.
+[^814]: 17 aprel 2024-cü il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “8711 60 900 0” alt yarımmövqeyinə aid sətirlər yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     8711 60 900 0 | – – digərləri | əd | 15
-[^814]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8713 alt yarımmövqeyinə aid sətirdə “arabalar (əlil arabaları)” sözləri “təkərli oturacaqlar (əlilliyi olan şəxslər üçün təkərli oturacaqlar)” sözləri ilə əvəz edilmişdir.
-[^815]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8714 20 000 0 alt yarımmövqeyinə aid sətirdə “üçün (əlil arabaları üçün)” sözləri “(əlilliyi olan şəxslər üçün təkərli oturacaqlar) üçün” sözləri ilə əvəz edilmişdir.
-[^816]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8714 92 yarımmövqeyinə aid sətrin ikinci sütununda “cənbərlər” sözü “çənbərlər” sözü ilə əvəz edilmişdir.
-[^817]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8716 10 980 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “3500 kq-dan” sözləri “1600 kq-dan” sözləri ilə əvəz edilmişdir.
-[^818]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8716 80 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^815]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8713 alt yarımmövqeyinə aid sətirdə “arabalar (əlil arabaları)” sözləri “təkərli oturacaqlar (əlilliyi olan şəxslər üçün təkərli oturacaqlar)” sözləri ilə əvəz edilmişdir.
+[^816]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8714 20 000 0 alt yarımmövqeyinə aid sətirdə “üçün (əlil arabaları üçün)” sözləri “(əlilliyi olan şəxslər üçün təkərli oturacaqlar) üçün” sözləri ilə əvəz edilmişdir.
+[^817]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8714 92 yarımmövqeyinə aid sətrin ikinci sütununda “cənbərlər” sözü “çənbərlər” sözü ilə əvəz edilmişdir.
+[^818]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 8716 10 980 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “3500 kq-dan” sözləri “1600 kq-dan” sözləri ilə əvəz edilmişdir.
+[^819]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 87” üzrə 8716 80 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8716 80 000 0 | – digər nəqliyyat vasitələri | əd | 5
-[^819]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “Xarici İqtisadi Fəaliyyətin Mal Nomenklaturası”nın 87-ci qrupuna aid qeydlər hissəsinə yeni məzmunda “Əlavə qeydlər:” əlavə edilmişdir.
-[^820]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın Qrup 87-yə aid “Əlavə qeydlər”ə yeni məzmunda c) bəndi əlavə edilmişdir.
-[^821]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 88” üzrə 8802 mal mövqeyinə aid sətrin ikinci sütununa “(məsələn, vertolyotlar, təyyarələr)” sözlərindən sonra “, 8806 mal mövqeyinin pilotsuz uçuş aparatları istisna olmaqla” sözləri əlavə edilmişdir.
-[^822]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 88” üzrə 8803 mal mövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^820]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin “Xarici İqtisadi Fəaliyyətin Mal Nomenklaturası”nın 87-ci qrupuna aid qeydlər hissəsinə yeni məzmunda “Əlavə qeydlər:” əlavə edilmişdir.
+[^821]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın Qrup 87-yə aid “Əlavə qeydlər”ə yeni məzmunda c) bəndi əlavə edilmişdir.
+[^822]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 88” üzrə 8802 mal mövqeyinə aid sətrin ikinci sütununa “(məsələn, vertolyotlar, təyyarələr)” sözlərindən sonra “, 8806 mal mövqeyinin pilotsuz uçuş aparatları istisna olmaqla” sözləri əlavə edilmişdir.
+[^823]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 88” üzrə 8803 mal mövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8803 | 8801 və ya 8802 mal mövqeyinin uçuş aparatlarının hissələri:
     8803 10 000 0 | – hava vintləri və aparıcı vintlər və onların hissələri | – | 0
@@ -20861,133 +20862,133 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     8803 90 200 0 | – – kosmik aparatların (peyklər daxil olmaqla) | – | 0
     8803 90 300 0 | – – suborbital və kosmik raket-daşıyıcıların | – | 0
     8803 90 900 0 | – – digərləri | – | 0
-[^823]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 88” üzrə 8805 29 000 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
-[^824]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 mal mövqeyinə aid sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
-[^825]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 10 yarımmövqeyinə və 8903 10 100 0 alt yarımmövqeyinə aid sətirlər, 8903 10 900 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir çıxarılmışdır.
-[^826]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 10 900 0 alt yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
-[^827]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 91 yarımmövqeyinə və 8903 91 100 0, 8903 91 900 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^824]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 88” üzrə 8805 29 000 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
+[^825]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 mal mövqeyinə aid sətirdən sonra yeni məzmunda sətirlər əlavə edilmişdir.
+[^826]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 10 yarımmövqeyinə və 8903 10 100 0 alt yarımmövqeyinə aid sətirlər, 8903 10 900 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir çıxarılmışdır.
+[^827]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 10 900 0 alt yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
+[^828]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 91 yarımmövqeyinə və 8903 91 100 0, 8903 91 900 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8903 91 | – – köməkçi mühərrikli və ya onsuz yelkənli gəmilər:
     8903 91 100 0 | – – – dəniz üçün | əd | 15
     8903 91 900 0 | – – – digərləri | əd | 15
-[^828]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 92 yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^829]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 92 yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     8903 92 | – – asma mühərrikli qayıqlardan başqa, mühərrikli qayıqlar və katerlər:
-[^829]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 92 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 8903 92 910 0, 8903 92 990 0 alt yarımmövqelərinə aid sətirlər, 8903 99 yarımmövqeyinə aid sətir, 8903 99 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 8903 99 910 0, 8903 99 990 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
-[^830]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 92 100 0 alt yarımmövqeyinə aid sətirdən sonrakı sətir və 8903 99 100 0 alt yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
-[^831]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə “Qeydlər”in 1-ci hissəsinin (e) bəndinə “(39-cu qrup);” sözlərindən sonra “lakin tibdə, cərrahiyyədə, stomatologiyada və ya baytarlıqda tətbiq edilən və yalnız implantlarda istifadə üçün nəzərdə tutulmuş xüsusi məmulatlar 9021 mal mövqeyində sinifləşdirilməlidir;” sözləri əlavə edilmişdir.
-[^832]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın Qrup 90-na aid “Əlavə qeyd”in mətni 1-ci hissə hesab edilmişdir və yeni məzmunda 2-ci hissə əlavə edilmişdir.
-[^833]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9006 51 000 0, 9006 52 000 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
-[^834]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9006 53 yarımmövqeyinə aid sətrin ikinci sütunundan “digərləri,” sözü çıxarılmışdır.
-[^835]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9006 59 000 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^830]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 92 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 8903 92 910 0, 8903 92 990 0 alt yarımmövqelərinə aid sətirlər, 8903 99 yarımmövqeyinə aid sətir, 8903 99 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 8903 99 910 0, 8903 99 990 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
+[^831]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 8903 92 100 0 alt yarımmövqeyinə aid sətirdən sonrakı sətir və 8903 99 100 0 alt yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
+[^832]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə “Qeydlər”in 1-ci hissəsinin (e) bəndinə “(39-cu qrup);” sözlərindən sonra “lakin tibdə, cərrahiyyədə, stomatologiyada və ya baytarlıqda tətbiq edilən və yalnız implantlarda istifadə üçün nəzərdə tutulmuş xüsusi məmulatlar 9021 mal mövqeyində sinifləşdirilməlidir;” sözləri əlavə edilmişdir.
+[^833]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın Qrup 90-na aid “Əlavə qeyd”in mətni 1-ci hissə hesab edilmişdir və yeni məzmunda 2-ci hissə əlavə edilmişdir.
+[^834]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9006 51 000 0, 9006 52 000 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
+[^835]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9006 53 yarımmövqeyinə aid sətrin ikinci sütunundan “digərləri,” sözü çıxarılmışdır.
+[^836]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9006 59 000 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     9006 59 000 | – – digərləri:
-[^836]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 mal mövqeyinə aid sətrin ikinci sütununda “Başqa mal mövqelərində daha dəqiq təsvir olunmuş məmulatlardan başqa, maye kristallarda qurğular; lazer” sözləri “Lazer” sözü ilə əvəz edilmişdir.
-[^837]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 80 yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir yeni redaksiyada verilmişdir.
+[^837]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 mal mövqeyinə aid sətrin ikinci sütununda “Başqa mal mövqelərində daha dəqiq təsvir olunmuş məmulatlardan başqa, maye kristallarda qurğular; lazer” sözləri “Lazer” sözü ilə əvəz edilmişdir.
+[^838]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 80 yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9013 80 | – digər qurğular, cihazlar və alətlər:
      | – – maye kristallarda qurğular:
-[^838]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 80 200 0, 9013 80 300 0, 9013 80 900 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
-[^839]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 90 yarımmövqeyinə və 9013 90 100 0, 9013 90 900 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^839]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 80 200 0, 9013 80 300 0, 9013 80 900 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
+[^840]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9013 90 yarımmövqeyinə və 9013 90 100 0, 9013 90 900 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9013 90 | – hissələri və ləvazimatları:
     9013 90 100 0 | – – maye kristallarda qurğular üçün | – | 5
     9013 90 900 0 | – – digərləri | – | 5
-[^840]: 5 noyabr 2022-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 9018 31 100, 9018 31 100 1, 9018 31 100 2, 9018 31 100 3, 9018 31 100 4, 9018 31 100 5 və 9018 31 100 9 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^841]: 5 noyabr 2022-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 9018 31 100, 9018 31 100 1, 9018 31 100 2, 9018 31 100 3, 9018 31 100 4, 9018 31 100 5 və 9018 31 100 9 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9018 31 100 0 | – – – plastmasdan | əd | 0
-[^841]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9018 50 yarımmövqeyinə aid sətrin ikinci sütununda “digət” sözü “digər” sözü ilə əvəz edilmişdir.
-[^842]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9021 10 900 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “9021 10 800 0” rəqəmləri ilə əvəz edilmişdir.
-[^843]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9022 mal mövqeyinə aid sətrin ikinci sütununa “qamma-” sözündən sonra “və ya digər ionlaşdırıcı” sözləri əlavə edilmişdir.
-[^844]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9022 19 000 0 alt yarımmövqeyinə aid sətirdən sonrakı sətrin ikinci sütununa “qamma-” sözündən sonra “və ya digər ionlaşdırıcı” sözləri əlavə edilmişdir.
-[^845]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9027 80 yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^842]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9018 50 yarımmövqeyinə aid sətrin ikinci sütununda “digət” sözü “digər” sözü ilə əvəz edilmişdir.
+[^843]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9021 10 900 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “9021 10 800 0” rəqəmləri ilə əvəz edilmişdir.
+[^844]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9022 mal mövqeyinə aid sətrin ikinci sütununa “qamma-” sözündən sonra “və ya digər ionlaşdırıcı” sözləri əlavə edilmişdir.
+[^845]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9022 19 000 0 alt yarımmövqeyinə aid sətirdən sonrakı sətrin ikinci sütununa “qamma-” sözündən sonra “və ya digər ionlaşdırıcı” sözləri əlavə edilmişdir.
+[^846]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9027 80 yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9027 80 | – digər cihazlar və aparatura:
-[^846]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9027 80 050 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı iki sətir, 9027 80 110 0, 9027 80 130 0 alt yarımmövqelərinə aid sətirlər, 9027 80 170 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9027 80 910 0, 9027 80 990 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
-[^847]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9027 90 500 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “9027 80” rəqəmləri “9027 89” rəqəmləri ilə əvəz edilmişdir.
-[^848]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 9029 20 310 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^847]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9027 80 050 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı iki sətir, 9027 80 110 0, 9027 80 130 0 alt yarımmövqelərinə aid sətirlər, 9027 80 170 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9027 80 910 0, 9027 80 990 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
+[^848]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9027 90 500 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “9027 80” rəqəmləri “9027 89” rəqəmləri ilə əvəz edilmişdir.
+[^849]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 9029 20 310 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     9029 20 310 0 | – – – yerüstü nəqliyyat vasitələri üçün spidometrlər | əd | 15
-[^849]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9030 20 990 0 alt yarımmövqeyinə aid sətirdən sonrakı sətrin ikinci sütununda “aparatura” sözündən sonra “(yarımkeçirici lövhələrin və ya cihazların ölçülməsi və ya yoxlanılması üçün nəzərdə tutulmuş cihaz və aparaturalardan başqa)” sözləri əlavə edilmişdir.
-[^850]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9030 82 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununa “üçün” sözündən sonra “(inteqral sxemlər də daxil olmaqla)” sözləri əlavə edilmişdir.
-[^851]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9031 41 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “və ya yarımkeçirici cihazların” sözləri “(inteqral sxemlər də daxil olmaqla) və ya yarımkeçirici cihazların (inteqral sxemlər də daxil olmaqla)” sözləri ilə əvəz edilmişdir.
-[^852]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 91” üzrə “Qeydlər”in 3-cü hissəsinin ikinci abzası 4-cü hissə hesab edilmişdir.
-[^853]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 91” üzrə 9114 10 000 0 alt yarımmövqeyinə aid sətir çıxarılmışdır.
-[^854]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 92” üzrə 9205 10 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “– mis nəfəs alətləri” sözləri “– “mis” nəfəs alətləri” sözləri ilə əvəz edilmişdir.
-[^855]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9207 mal mövqeyinə aid sətrin ikinci sütununda “cıxarıldığı” sözü “çıxarıldığı” sözü ilə əvəz edilmişdir.
-[^856]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9209 99 500 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “sandıqçalarının” sözü “sandıqçaların” sözü ilə əvəz edilmişdir.
-[^857]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə “Qeydlər”in 1-ci hissəsinin (e) bəndi yeni redaksiyada verilmişdir.
+[^850]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9030 20 990 0 alt yarımmövqeyinə aid sətirdən sonrakı sətrin ikinci sütununda “aparatura” sözündən sonra “(yarımkeçirici lövhələrin və ya cihazların ölçülməsi və ya yoxlanılması üçün nəzərdə tutulmuş cihaz və aparaturalardan başqa)” sözləri əlavə edilmişdir.
+[^851]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9030 82 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununa “üçün” sözündən sonra “(inteqral sxemlər də daxil olmaqla)” sözləri əlavə edilmişdir.
+[^852]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 90” üzrə 9031 41 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “və ya yarımkeçirici cihazların” sözləri “(inteqral sxemlər də daxil olmaqla) və ya yarımkeçirici cihazların (inteqral sxemlər də daxil olmaqla)” sözləri ilə əvəz edilmişdir.
+[^853]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 91” üzrə “Qeydlər”in 3-cü hissəsinin ikinci abzası 4-cü hissə hesab edilmişdir.
+[^854]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 91” üzrə 9114 10 000 0 alt yarımmövqeyinə aid sətir çıxarılmışdır.
+[^855]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 92” üzrə 9205 10 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “– mis nəfəs alətləri” sözləri “– “mis” nəfəs alətləri” sözləri ilə əvəz edilmişdir.
+[^856]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9207 mal mövqeyinə aid sətrin ikinci sütununda “cıxarıldığı” sözü “çıxarıldığı” sözü ilə əvəz edilmişdir.
+[^857]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9209 99 500 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “sandıqçalarının” sözü “sandıqçaların” sözü ilə əvəz edilmişdir.
+[^858]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə “Qeydlər”in 1-ci hissəsinin (e) bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     (e) 85-ci qrupun lampaları və ya işıqlandırıcı avadanlığı;
-[^858]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə “Qeydlər”in 4-cü hissəsinə yeni məzmunda ikinci abzas əlavə edilmişdir.
-[^859]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın Qrup 94-ə aid “Qeydlər”ə yeni məzmunda “Əlavə qeyd” əlavə edilmişdir.
-[^860]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 9401 20 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^859]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə “Qeydlər”in 4-cü hissəsinə yeni məzmunda ikinci abzas əlavə edilmişdir.
+[^860]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın Qrup 94-ə aid “Qeydlər”ə yeni məzmunda “Əlavə qeyd” əlavə edilmişdir.
+[^861]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 9401 20 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     9401 20 000 0 | – mühərrikli nəqliyyat vasitələrində istifadə olunan oturacaqlar | əd | 15
-[^861]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 30 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^862]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 30 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9401 30 000 0 | – hündürlüyü tənzimləyən qurğuları olan fırlanan oturma mebeli | əd | 15
-[^862]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 40 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^863]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 40 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9401 40 000 0 | – bağ və ya səfər mebelindən başqa, çarpayıya çevrilən oturma mebeli | əd | 15
-[^863]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 90 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir çıxarılmışdır.
-[^864]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 90 300 0 və 9401 90 800 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^864]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 90 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir çıxarılmışdır.
+[^865]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9401 90 300 0 və 9401 90 800 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9401 90 300 0 | – – – taxtadan | – | 15
     9401 90 800 0 | – – – digərləri | – | 15
-[^865]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9403 90 yarımmövqeyinə, 9403 90 100 0, 9403 90 300 0, 9403 90 900 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^866]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9403 90 yarımmövqeyinə, 9403 90 100 0, 9403 90 300 0, 9403 90 900 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9403 90 | – hissələri:
     9403 90 100 0 | – – metaldan | – | 15
     9403 90 300 0 | – – ağacdan | – | 15
     9403 90 900 0 | – – digər materiallardan | – | 15
-[^866]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9404 30 000 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
-[^867]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9404 90 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “9404 90 200 0” rəqəmləri ilə və 9404 90 900 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “9404 90 800 0” rəqəmləri ilə əvəz edilmişdir.
-[^868]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 10 yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir yeni redaksiyada verilmişdir.
+[^867]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9404 30 000 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^868]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9404 90 100 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “9404 90 200 0” rəqəmləri ilə və 9404 90 900 0 alt yarımmövqeyinə aid sətrin birinci sütunundakı rəqəmlər “9404 90 800 0” rəqəmləri ilə əvəz edilmişdir.
+[^869]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 10 yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9405 10 | – açıq ictimai yerlərin və ya nəqliyyat magistrallarının işıqlandırılması üçün istifadə olunan işıq avadanlığından başqa, asma və ya divar üçün çılçıraqlar və digər elektrik işıqlandırma avadanlığı:
      | – – plastmasdan və ya keramikadan:
-[^869]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 10 210 0, 9405 10 400 0 alt yarımmövqelərinə aid sətirlər, 9405 10 500 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 10 910 0, 9405 10 980, 9405 10 980 1, 9405 10 980 9 alt yarımmövqelərinə aid sətirlər, 9405 20 yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 20 110 0, 9405 20 400 0 alt yarımmövqelərinə aid sətirlər, 9405 20 500 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 20 910 0, 9405 20 990 0, 9405 30 000 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
-[^870]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 20 yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
-[^871]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 20 500 0 yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
-[^872]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^870]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 10 210 0, 9405 10 400 0 alt yarımmövqelərinə aid sətirlər, 9405 10 500 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 10 910 0, 9405 10 980, 9405 10 980 1, 9405 10 980 9 alt yarımmövqelərinə aid sətirlər, 9405 20 yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 20 110 0, 9405 20 400 0 alt yarımmövqelərinə aid sətirlər, 9405 20 500 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 20 910 0, 9405 20 990 0, 9405 30 000 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
+[^871]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 20 yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
+[^872]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 20 500 0 yarımmövqeyinə aid sətirdən sonrakı sətir çıxarılmışdır.
+[^873]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9405 40 | – digər elektrik və işıqlandırma avadanlığı:
-[^873]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı iki sətir yeni redaksiyada verilmişdir.
+[^874]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 100 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı iki sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9405 40 100 0 | – – projektorlar və dar istiqamətli işıq lampaları | – | 15
      | – – digərləri:
      | – – – plastmasdan:
-[^874]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 310 0 və 9405 40 350 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^875]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 310 0 və 9405 40 350 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9405 40 310 0 | – – – – közərmə lampaları ilə istifadə üçün nəzərdə tutulan | – | 15
     9405 40 350 0 | – – – – lüminessent borucuqlu lampalarla istifadə üçün nəzərdə tutulan | – | 15
-[^875]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 390 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 40 910 0, 9405 40 950 0, 9405 40 990 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
-[^876]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 60 yarımmövqeyinə, 9405 60 200 0, 9405 60 800, 9405 60 800 1, 9405 60 800 9 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^876]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 40 390 0 alt yarımmövqeyinə aid sətir və həmin sətirdən sonrakı sətir, 9405 40 910 0, 9405 40 950 0, 9405 40 990 0 alt yarımmövqelərinə aid sətirlər çıxarılmışdır.
+[^877]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9405 60 yarımmövqeyinə, 9405 60 200 0, 9405 60 800, 9405 60 800 1, 9405 60 800 9 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9405 60 | – işıq lövhələri, üzərində ad və ya ünvan yazılmış işıq tabloları və analoji məmulatlar:
     9405 60 200 0 | – – plastmasdan | – | 15
     9405 60 800 | – – digər materiallardan:
     9405 60 800 1 | – – mülki aviasiya üçün | – | 5
     9405 60 800 9 | – – digərləri | – | 15
-[^877]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9406 10 900 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
-[^878]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə “Qeydlər”in 1-ci hissənin (j), (k), (q), (l), (m), (n), (o) və (ö) bəndləri müvafiq olaraq (k), (q), (l), (m), (n), (o), (ö) və (p) bəndləri hesab edilmişdir və həmin hissəyə yeni məzmunda (j) bəndi əlavə edilmişdir.
-[^879]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə “Qeydlər”ə yeni məzmunda 6-cı hissə əlavə edilmişdir.
-[^880]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9504 mal mövqeyinə aid sətrin ikinci sütununda “Video oyunlar üçün konsollar və avadanlıq, pinbol, bilyard oyunları üçün masalar, kazino üçün xüsusi masalar və boulinq üçün avtomatik avadanlıq daxil olmaqla əyləncə üçün mallar” sözləri “Pinbol, bilyard oyunları üçün masalar, kazino oyunları üçün xüsusi masalar və boulinq üçün avtomatik avadanlıq, sikkə, banknot, bank kartları, jeton və ya digər ödəniş vasitələri ilə işə salınan avtomat oyunlar da daxil olmaqla video oyunlar üçün konsollar və avadanlıqlar” sözləri ilə əvəz edilmişdir.
-[^881]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9508 mal mövqeyinə aid sətrin ikinci sütununda “Karusellər, yelləncəklər, tirlər və digər attraksionlar; səyyar sirklər və səyyar heyvanxanalar;” sözləri “Səyyar sirklər və səyyar heyvanxanalar; əyləncə parkı attraksionları və su parkı attraksionları; tir də daxil olmaqla yarmarka attraksionu;” sözləri ilə əvəz edilmişdir.
-[^882]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9508 90 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^878]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 94” üzrə 9406 10 900 0 alt yarımmövqeyinə aid sətirdən sonra yeni məzmunda sətir əlavə edilmişdir.
+[^879]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə “Qeydlər”in 1-ci hissənin (j), (k), (q), (l), (m), (n), (o) və (ö) bəndləri müvafiq olaraq (k), (q), (l), (m), (n), (o), (ö) və (p) bəndləri hesab edilmişdir və həmin hissəyə yeni məzmunda (j) bəndi əlavə edilmişdir.
+[^880]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə “Qeydlər”ə yeni məzmunda 6-cı hissə əlavə edilmişdir.
+[^881]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9504 mal mövqeyinə aid sətrin ikinci sütununda “Video oyunlar üçün konsollar və avadanlıq, pinbol, bilyard oyunları üçün masalar, kazino üçün xüsusi masalar və boulinq üçün avtomatik avadanlıq daxil olmaqla əyləncə üçün mallar” sözləri “Pinbol, bilyard oyunları üçün masalar, kazino oyunları üçün xüsusi masalar və boulinq üçün avtomatik avadanlıq, sikkə, banknot, bank kartları, jeton və ya digər ödəniş vasitələri ilə işə salınan avtomat oyunlar da daxil olmaqla video oyunlar üçün konsollar və avadanlıqlar” sözləri ilə əvəz edilmişdir.
+[^882]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9508 mal mövqeyinə aid sətrin ikinci sütununda “Karusellər, yelləncəklər, tirlər və digər attraksionlar; səyyar sirklər və səyyar heyvanxanalar;” sözləri “Səyyar sirklər və səyyar heyvanxanalar; əyləncə parkı attraksionları və su parkı attraksionları; tir də daxil olmaqla yarmarka attraksionu;” sözləri ilə əvəz edilmişdir.
+[^883]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9508 90 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9508 90 000 0 | – digərləri | – | 15
-[^883]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nınQrup 96-ya aid “Əlavə qeydlər”ə yeni məzmunda 2-ci hissə əlavə edilmişdir.
-[^884]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9601 mal mövqeyinə aid sətrin ikinci sütununda “bağa” sözü “tısbağa” sözü ilə əvəz edilmişdir.
-[^885]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 9603 50 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^884]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nınQrup 96-ya aid “Əlavə qeydlər”ə yeni məzmunda 2-ci hissə əlavə edilmişdir.
+[^885]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9601 mal mövqeyinə aid sətrin ikinci sütununda “bağa” sözü “tısbağa” sözü ilə əvəz edilmişdir.
+[^886]: 31 yanvar 2020-ci il tarixli 28 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 7 (yeddi) il müddətində qüvvədədir.) ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nın 9603 50 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     9603 50 000 0 | – mexanizmlərin, cihazların və nəqliyyat vasitələrinin hissələri olan digər fırçalar | əd | 15
-[^886]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9608 mal mövqeyinə aid sətrin ikinci sütununda “cubuqla” sözü “çubuqla” sözü ilə, “qələmuçu” sözü hər iki halda “qələmucu” sözü ilə əvəz edilmişdir.
-[^887]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9608 20 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “olaq” sözü “olan” sözü ilə əvəz edilmişdir.
-[^888]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9608 91 000 0 alt yarımmövqeyindən əvvəlki sətrin ikinci sütununda “qələmucular” sözü “qələmucları” sözü ilə əvəz edilmişdir.
-[^889]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9619 00 yarımmövqeyinə aid sətrin ikinci sütununda “uºaq bələkləri” sözləri “uşaq bələkləri” sözləri ilə əvəz edilmişdir.
-[^890]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə “Qeydlər” yeni redaksiyada verilmişdir.
+[^887]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9608 mal mövqeyinə aid sətrin ikinci sütununda “cubuqla” sözü “çubuqla” sözü ilə, “qələmuçu” sözü hər iki halda “qələmucu” sözü ilə əvəz edilmişdir.
+[^888]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9608 20 000 0 alt yarımmövqeyinə aid sətrin ikinci sütununda “olaq” sözü “olan” sözü ilə əvəz edilmişdir.
+[^889]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 9608 91 000 0 alt yarımmövqeyindən əvvəlki sətrin ikinci sütununda “qələmucular” sözü “qələmucları” sözü ilə əvəz edilmişdir.
+[^890]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 95” üzrə 9619 00 yarımmövqeyinə aid sətrin ikinci sütununda “uºaq bələkləri” sözləri “uşaq bələkləri” sözləri ilə əvəz edilmişdir.
+[^891]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə “Qeydlər” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Qeydlər:
     1. Bu qrupa daxil olunmur:
@@ -20999,20 +21000,20 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4. (A) Yuxarıda göstərilən 1 - 3 qeydlərin müddəalarına riayət etmək şərti ilə bu qrupun məmulatları Nomenklaturanın başqa qrupuna deyil, məhz bu qrupa daxil olunur.
     (B) 9706 mal mövqeyinə bu qrupun əvvəlki mal mövqelərinə daxil olunan məmulatlar aid olunmur.
     5. Xüsusiyyəti və qiyməti əsərlərə uyğun gələn rəsmlər, şəkillər, pastellər, kollajlar və ya digər dekorativ təsvirlər, qravüralar, estamplar və ya litoqrafiyalar üçün çərçivələr həmin sənət əsərləri ilə eyni mal mövqelərinə aid edilməlidir. Xüsusiyyəti və qiyməti bu qeyddə göstərilən sənət əsərlərinə uyğun gəlməyən çərçivələr ayrı sinifləşdirilir.
-[^891]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9701 mal mövqeyinə aid sətrin ikinci sütununa “kolajlar” sözündən sonra “, mozaikalar” sözü əlavə edilmişdir.
-[^892]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9701 10 000 0, 9701 90 000 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
+[^892]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9701 mal mövqeyinə aid sətrin ikinci sütununa “kolajlar” sözündən sonra “, mozaikalar” sözü əlavə edilmişdir.
+[^893]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9701 10 000 0, 9701 90 000 0 alt yarımmövqelərinə aid sətirlər yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9701 10 000 0 | – şəkillər, rəsmlər və pastellər | əd | 5
     9701 90 000 0 | – digərləri | – | 5
-[^893]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9702 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^894]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9702 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9702 00 000 0 | Qravüraların, estampların və litoqrafiyaların orijinalları | əd | 5
-[^894]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9703 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^895]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9703 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9703 00 000 0 | İstənilən materialdan olan heykəllərin və heykəlciklərin orijinalları | əd | 5
-[^895]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9705 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^896]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9705 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9705 00 000 0 | Kolleksiyalar və zoologiya, botanika, mineralogiya, anatomiya, tarix, arxeologiya, paleontologiya, etnoqrafiya və ya numizmatika üzrə kolleksiya əşyaları | – | 0
-[^896]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9706 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
+[^897]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 97” üzrə 9706 00 000 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     9706 00 000 0 | Yaşı 100 ildən yuxarı olan əntiq əşyaları | – | 0
