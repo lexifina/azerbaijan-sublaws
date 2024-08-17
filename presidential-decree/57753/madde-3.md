@@ -1,0 +1,2 @@
+Maddə 3
+Tərəflər elm və texnologiyaya dair öz aidiyyəti qurumları, müəssisələri və institutları arasında əməkdaşlığı təşviq edirlər. Tərəflərin dövlətlərinin milli qanunvericiliklərinə uyğun olaraq, bu Saziş çərçivəsində onlar arasında müvafiq protokollar və müqavilələr imzalana bilər. Belə müqavilələr və protokollar məlumatın və sənədləşmənin mübadiləsi, birgə tədqiqat layihələrinin təşkili, araşdırma nəticələrinin patentləşdirilməsi və ya kommersiyalaşdırılması və digər sahələrə aid ola bilər.
