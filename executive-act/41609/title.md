@@ -27,13 +27,14 @@ Azərbaycan Respublikasının Xarici İşlər Nazirliyi tərəfindən rəsmi sə
 - rəsmi sənəd etibarnamə və ya qurumların müraciət məktubu əsasında təqdim edildikdə, müvafiq etibarnamənin və ya müraciət məktubunun əsli və surəti;
 - rəsmi sənəd hüquqi şəxsə, nümayəndəliyə və ya filiala məxsus olduqda, həmin hüquqi şəxsin, nümayəndəliyin və ya filialın dövlət qeydiyyatına alınmasını təsdiq edən sənədin əsli və surəti;
 - dövlət rüsumunun ödənilməsi barədə qəbz.
+2.2-1. Rəsmi sənədlərə apostilin verilməsi üçün bu Qaydaların 2.2-ci bəndində nəzərdə tutulan sənədlərin və ya məlumatların Azərbaycan Respublikasının Xarici İşlər Nazirliyi tərəfindən Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar müraciət etmiş şəxsdən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi müraciət etmiş şəxsin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya müraciət etmiş şəxs tərəfindən təmin edilir. Həmin sənədlər kağız daşıyıcıda və ya elektron sənəd formasında təqdim edilə bilər.[^1]
 2.3. Rəsmi sənədə apostilin verilməsinə görə ödənilən dövlət rüsumunun məbləği “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə tənzimlənir.
 3. Apostilin verilməsi üçün təqdim edilmiş rəsmi sənədlərə dair tələblər
 3.1. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrlə və ya Azərbaycan Respublikasının qanunvericilik aktları ilə ziddiyyət təşkil edən, eləcə də məzmununa görə Azərbaycan Respublikasının mənafeyinə, Azərbaycan Respublikası vətəndaşlarının şərəf və ləyaqətinə xələl gətirən sənədlərə apostil verilmir.
 3.2. Apostilin verilməsi üçün təqdim edilmiş rəsmi sənədlərə sonradan əlavə məlumatın daxil edilməsinə, sona qədər tamamlanmamış sətirlərə və digər boş yerlərə xətt çəkilməsinə yol verilmir.
 3.3. Rəsmi sənədin üzərində nümunəsi Azərbaycan Respublikasının Xarici İşlər Nazirliyində olmayan imza, möhür və ya ştamp olduqda, yaxud rəsmi sənəd qanunvericiliklə müəyyən edilmiş blankda (formada) tərtib edilmədikdə, habelə rəsmi sənədin üzərindəki imza, möhür və ya ştamp silindikdə, yaxud korlandıqda sənədə apostil verilmir.
 3.4. Bir neçə vərəqdən ibarət olan rəsmi sənədlər tikilərək vərəqləri nömrələnməli və sənədin tikilmiş hissəsi səlahiyyətli şəxs tərəfindən imzalanaraq möhürlə təsdiq edilməlidir.
-3.5. Apostilin verilməsi üçün təqdim edilmiş rəsmi sənədlərin bu Qaydalara uyğunluğu Azərbaycan Respublikası Xarici İşlər Nazirliyinin məsul əməkdaşı tərəfindən yoxlanılır.
+3.5. Apostilin verilməsi üçün təqdim edilmiş rəsmi sənədlərin bu Qaydalara uyğunluğu Azərbaycan Respublikası Xarici İşlər Nazirliyinin məsul əməkdaşı tərəfindən yoxlanılır (bu Qaydaların 2.2-1-ci bəndi nəzərə alınmaqla).[^2]
 3.6. Bu Qaydalara uyğun olmayan rəsmi sənədlərə apostilin verilməsindən imtina edilir. Apostilin verilməsindən imtina edilən sənəd 3 (üç) iş günü müddətində Azərbaycan Respublikası Xarici İşlər Nazirliyinin məsul əməkdaşı tərəfindən müraciət etmiş şəxsə imtinanın səbəbi izah edilməklə geri qaytarılır. Rəsmi sənədə apostilin verilməsi ilə bağlı təkrar müraciətə imtinanı doğuran səbəblər aradan qaldırıldıqdan sonra bu Qaydalara uyğun olaraq baxılır.
 4. Rəsmi sənədlərə apostilin verilməsi
 4.1. Apostilin verilməsi üçün təqdim edilmiş rəsmi sənədlərə 5 (beş) iş günü müddətində bu Qaydalara uyğunluğu yoxlanıldıqdan sonra apostil verilir.
@@ -73,13 +74,16 @@ Təsdiq еdilmişdir / Certified
 5. şəhər/city | 6.tarixdə/date
 in | Bakı |  | at__________________________________
 7. tərəfindən
-by | Xarici İşlər Nazirliyi/Ministry of Foreign Affairs[^1]
+by | Xarici İşlər Nazirliyi/Ministry of Foreign Affairs[^3]
 8. nömrəli
 reg.number _______________________________________________________________________
 9. möhür (ştаmp) / seal (stamp) | 10.imzа / signature
  |  | ____________________________________
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 9 oktyabr 2019-cu il tarixli Q/09-19 nömrəli Azərbaycan Respublikası Xarici İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201910090919, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 oktyabr 2019-cu il)
+2. 21 avqust 2024-cü il tarixli Q/02-24 nömrəli Azərbaycan Respublikası Xarici İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202408210224, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 9 oktyabr 2019-cu il tarixli Q/09-19 nömrəli Azərbaycan Respublikası Xarici İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201910090919, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 oktyabr 2019-cu il) ilə “Azərbaycan Respublikasının Xarici İşlər Nazirliyi tərəfindən rəsmi sənədlərə şəhadətnamənin (apostilin) verilməsi Qaydaları”na əlavə olunmuş apostil blankının 5-ci bəndindən “Bakı” sözü çıxarılmışdır, 7-ci bəndində “Xarici İşlər Nazirliyinin Konsulluq idarəsi/Consular Department of the Ministry of Foreign Affairs” sözləri “Xarici İşlər Nazirliyi/Ministry of Foreign Affairs” sözləri ilə əvəz edilmişdir.
+[^1]: 21 avqust 2024-cü il tarixli Q/02-24 nömrəli Azərbaycan Respublikası Xarici İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202408210224, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2024-cü il) ilə “Azərbaycan Respublikasının Xarici İşlər Nazirliyi tərəfindən rəsmi sənədlərə şəhadətnamənin (apostilin) verilməsi Qaydaları”na yeni məzmunda 2.2-1-ci bənd əlavə edilmişdir.
+[^2]: 21 avqust 2024-cü il tarixli Q/02-24 nömrəli Azərbaycan Respublikası Xarici İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202408210224, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 avqust 2024-cü il) ilə “Azərbaycan Respublikasının Xarici İşlər Nazirliyi tərəfindən rəsmi sənədlərə şəhadətnamənin (apostilin) verilməsi Qaydaları”nın 3.5-ci bəndinə “yoxlanılır” sözündən sonra “(bu Qaydaların 2.2-1-ci bəndi nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^3]: 9 oktyabr 2019-cu il tarixli Q/09-19 nömrəli Azərbaycan Respublikası Xarici İşlər Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201910090919, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 oktyabr 2019-cu il) ilə “Azərbaycan Respublikasının Xarici İşlər Nazirliyi tərəfindən rəsmi sənədlərə şəhadətnamənin (apostilin) verilməsi Qaydaları”na əlavə olunmuş apostil blankının 5-ci bəndindən “Bakı” sözü çıxarılmışdır, 7-ci bəndində “Xarici İşlər Nazirliyinin Konsulluq idarəsi/Consular Department of the Ministry of Foreign Affairs” sözləri “Xarici İşlər Nazirliyi/Ministry of Foreign Affairs” sözləri ilə əvəz edilmişdir.
