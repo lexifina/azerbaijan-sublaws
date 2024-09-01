@@ -1,0 +1,10 @@
+Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin əməkdaşlarının sağlamlığının mühafizəsi ilə əlaqədar bir sıra məsələlərin tənzimlənməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin Azərbaycan Respublikasının Dövlət Sərhəd Xidməti, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Ədliyyə Nazirliyi ilə razılaşdırılmış təklifini nəzərə alaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin əməkdaşlarına (Xidmətdən pensiyaya çıxmış əməkdaşlar da daxil olmaqla) və onların ailə üzvlərinə tibbi xidmətin göstərilməsi, o cümlədən xəstəliklərin profilaktikası, ilkin tibbi-sanitariya yardımı, təcili və təxirəsalınmaz tibbi yardım, ambulator-poliklinik və stasionar tibbi yardım, onların tibbi reabilitasiyası və sağlamlaşdırılmasının təmin edilməsi “Hərbi qulluqçuların statusu haqqında” Azərbaycan Respublikası Qanununun və Azərbaycan Respublikasının 1997-ci il 3 oktyabr tarixli 377-IQ nömrəli Qanunu ilə təsdiq edilmiş “Hərbi xidmətkeçmə haqqında Əsasnamə”nin tələbləri nəzərə alınmaqla, Azərbaycan Respublikasının Dövlət Sərhəd Xidməti tərəfindən həyata keçirilsin.
+2. Azərbaycan Respublikasının Maliyyə Nazirliyinə tapşırılsın ki, bu Qərarın icrası ilə əlaqədar müvafiq vəsaitin hər il növbəti ilin dövlət büdcəsi layihəsinin tərtibi zamanı Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin Azərbaycan Respublikasının Dövlət Sərhəd Xidməti ilə razılaşdırılmış təklifləri əsasında Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin saxlanılması xərclərinin tərkibində nəzərdə tutulmasını təmin etsin.
+3. Bu Qərar 2024-cü il sentyabrın 1-dən qüvvəyə minir.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 7 avqust 2024-cü il
+№ 377
