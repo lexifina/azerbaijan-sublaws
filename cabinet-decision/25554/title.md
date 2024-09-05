@@ -13,7 +13,7 @@ Dəniz limanı kapitanı haqqında
 ƏSASNAMƏ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə "Azərbaycan Respublikasının Ticarət Gəmiçiliyi Məcəlləsində dəyişikliklər edilməsi haqqında" Azərbaycan Respublikasının 2012-ci il 29 may tarixli 371-IVQD nömrəli Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 6 iyul tarixli 669 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədi ilə dəniz nəqliyyatı sahəsində beynəlxalq konvensiyalara, Azərbaycan Respublikasının müvafiq sahədəki qanunvericiliyinə, eləcə də Beynəlxalq Dəniz Təşkilatının qətnamələrinə uyğun olaraq hazırlanmışdır.
-1.2. Dəniz limanı kapitanı (bundan sonra - liman kapitanı) Azərbaycan Respublikasının dəniz nəqliyyatı sahəsində qoşulduğu beynəlxalq konvensiyaların və daxili qanunvericiliyin tələblərinə əsasən fəaliyyət göstərən liman akvatoriyasında dəniz üzgüçülüyünün təhlükəsizliyini və məcburi üzmə qaydalarına riayət olunmasını təmin edən, bilavasitə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyinin (bundan sonra – Agentlik) İdarə Heyətinin sədrinə tabe olan vəzifəli şəxsdir.[^2]
+1.2. Dəniz limanı kapitanı (bundan sonra - liman kapitanı) Azərbaycan Respublikasının dəniz nəqliyyatı sahəsində qoşulduğu beynəlxalq konvensiyaların və daxili qanunvericiliyin tələblərinə əsasən fəaliyyət göstərən liman akvatoriyasında, habelə dəniz əməliyyatları bazasında dəniz üzgüçülüyünün təhlükəsizliyini və məcburi üzmə qaydalarına riayət olunmasını təmin edən, bilavasitə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyinin (bundan sonra – Agentlik) İdarə Heyətinin sədrinə tabe olan vəzifəli şəxsdir.[^2]
 1.3. Liman kapitanı Agentliyin İdarə Heyətinin sədri tərəfindən vəzifəyə təyin və vəzifədən azad edilir. Liman kapitanının müavini Agentlik ilə razılaşdırılmaqla, liman rəhbəri tərəfindən vəzifəyə təyin və vəzifədən azad edilir.[^3]
 1.4. Liman kapitanının vəzifə səlahiyyətlərinin icrası ilə bağlı xərclər müvafiq liman tərəfindən ödənilir.
 1.5. Liman kapitanının aylıq vəzifə maaşı liman idarəsinin müavininin vəzifə maaşı həcmində müəyyən edilir (liman kapitanının statusu liman idarəsinin müavininin statusuna bərabər tutulur). [^4]
@@ -27,15 +27,15 @@ Dəniz limanı kapitanı haqqında
 2. Liman kapitanının vəzifə və hüquqları
 2.1. Liman kapitanı vəzifə və hüquqlarını Azərbaycan Respublikasının qanunvericiliyində, dəniz nəqliyyatı sahəsində beynəlxalq konvensiyalarda və Beynəlxalq Dəniz Təşkilatının qətnamələrində, habelə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin normativ hüquqi aktlarında nəzərdə tutulmuş qaydada həyata keçirir.[^6]
 2.2. Liman kapitanının vəzifələri aşağıdakılardır:
-2.2.1. liman akvatoriyasında dəniz üzgüçülüyünün təhlükəsizliyini və məcburi üzmə qaydalarına riayət olunması məqsədi ilə ticarət gəmiçiliyi sahəsində Azərbaycan Respublikasında qüvvədə olan qanun, qayda və beynəlxalq müqavilələrə riayət olunmasını təmin etmək;
-2.2.2. gəmilərin limana girişini və çıxışını rəsmiləşdirmək;
+2.2.1. liman akvatoriyasında, habelə dəniz əməliyyatları bazasında dəniz üzgüçülüyünün təhlükəsizliyini və məcburi üzmə qaydalarına riayət olunması məqsədi ilə ticarət gəmiçiliyi sahəsində Azərbaycan Respublikasında qüvvədə olan qanun, qayda və beynəlxalq müqavilələrə riayət olunmasını təmin etmək;
+2.2.2. gəmilərin limana və ya dəniz əməliyyatları bazasına girişini və çıxışını rəsmiləşdirmək; [^7]
 2.2.3. gəmi sənədlərini, eləcə də sertifikat (diplom) və şəhadətnamələri yoxlamaq;
 2.2.4. liman akvatoriyasında gəmilərə bələdçi xidmətinin göstərilməsini təşkil etmək;
 2.2.5. liman ərazisində və akvatoriyasında dənizdə batan əmlakın çıxarılmasını təmin etmək ;
 2.2.6. dəniz hadisələrinin (insidentlərinin) araşdırılmasını təmin etmək;
 2.2.7. dəniz qəzalarının araşdırılmasında iştirak etmək;
-2.2.8. limanda və onun yaxınlığında bədbəxt hadisələrə düçar olmuş insanlara, gəmilərə yardım göstərmək məqsədi ilə xilasetmə əməliyyatlarını təşkil etmək. Xilasetmə əməliyyatlarını həyata keçirərkən, limanın ərazisində və akvatoriyasında yerləşən mənsubiyyətindən asılı olmayaraq, bütün gəmilər liman kapitanının əmrlərinə tabe olmalıdır; [^7]
-2.2.9. limanda, limanın yaxınlığında olan kanal və farvaterlərdə dərinliklərin tələb olunan səviyyədə saxlanılmasına nəzarət etmək;
+2.2.8. limanda və onun yaxınlığında, habelə dəniz əməliyyatları bazasında bədbəxt hadisələrə düçar olmuş insanlara, gəmilərə yardım göstərmək məqsədi ilə xilasetmə əməliyyatlarını təşkil etmək. Xilasetmə əməliyyatlarını həyata keçirərkən, limanın ərazisində və akvatoriyasında, habelə dəniz əməliyyatları bazasında yerləşən mənsubiyyətindən asılı olmayaraq, bütün gəmilər liman kapitanının əmrlərinə tabe olmalıdır; [^8]
+2.2.9. limanda, limanın yaxınlığında və ya dəniz əməliyyatları bazasında olan kanal və farvaterlərdə dərinliklərin tələb olunan səviyyədə saxlanılmasına nəzarət etmək; [^9]
 2.2.10. limanda və limanın yaxınlığında naviqasiya avadanlıqlarının işlək vəziyyətdə saxlanılmasını təmin etmək;
 2.2.11. liman kapitanının sərəncamında olan naviqasiya və hidrometeoroloji məlumatların gəmi kapitanlarına çatdırılmasını təmin etmək.
 2.3. Liman kapitanı aşağıdakı hüquqlara malikdir:
@@ -44,7 +44,7 @@ Dəniz limanı kapitanı haqqında
 2.3.3. Liman Nəzarəti Müfəttişliyinin işçilərinin vəzifə təlimatlarını təsdiq etmək;
 2.3.4. liman nəzarəti müfəttişlərinin attestasiyadan keçirilməsində iştirak etmək;
 2.3.5. dənizçilərin bilik və bacarıqlarının qiymətləndirilməsində iştirak etmək.
-2.4. Liman kapitanı aşağıdakı hallarda gəmilərin səfərə çıxmasını qadağan edə bilər:
+2.4. Liman kapitanı aşağıdakı hallarda gəmilərin səfərə çıxmasını Agentlik ilə razılaşdırmaqla qadağan edə bilər: [^10]
 2.4.1. gəmi üzməyə yararlı olmadıqda;
 2.4.2. gəminin yüklənilməsində, təchizatında, heyət üzvləri ilə komplektləşdirilməsində çatışmazlıqlar olduqda;
 2.4.3. dəniz üzgüçülüyünün, gəmidə olan insanların həyatının və ətraf mühitin təhlükəsizliyini aşkar surətdə təhdid edən hallarda;
@@ -52,7 +52,8 @@ Dəniz limanı kapitanı haqqında
 2.4.5. gəmi sənədlərinə olan tələblər pozulduqda;
 2.4.6. qanuni qüvvəyə minmiş məhkəmə qərarı olduqda;
 2.4.7. Beynəlxalq Dəniz Təşkilatının qətnamələrində nəzərdə tutulduğu hallarda;
-2.4.8. "Azərbaycan Respublikasında gəmilərin nəzarət yoxlamasına dair Əsasnamə" ilə müəyyən edilmiş hallarda.
+2.4.8. "Azərbaycan Respublikasında gəmilərin nəzarət yoxlamasına dair Əsasnamə" ilə müəyyən edilmiş hallarda;
+2.4.9. hidrometeoroloji və naviqasiya şəraitinin dəyişməsi gəminin limandan çıxmasına maneə törətdikdə.[^11]
 Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 4 aprel tarixli 59 nömrəli qərarı ilə təsdiq edilmişdir 2 nömrəli əlavə
 Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması
 QAYDALARI
@@ -63,7 +64,7 @@ QAYDALARI
 1.4. Bu Qaydalar hərbi, hərbi-yardımçı və dövlət tərəfindən qeyri-kommersiya məqsədləri üçün istifadə olunan gəmilərdə, habelə kiçikhəcmli, idman gəmilərində, eləcə də tərsanədə inşa və ya təmirdə olan, dayanacaqda heyətsiz dayanan gəmilərdə baş vermiş qəzaların araşdırılması zamanı tətbiq edilmir.
 1.5. Bu Qaydalar balıqçı torlarının pərlərə dolaşması halları istisna olmaqla, gəmilər tərəfindən balıqçı torlarının zədələnməsi ilə bağlı qəzaların araşdırılmasında tətbiq edilmir.
 1.6. Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması cinayət, inzibati və ya başqa icraat qaydasında aparılan hər hansı bir araşdırmadan asılı olmayaraq həyata keçirilir və qeyd olunan araşdırmaların aparılmasına maneçilik törətmir.
-1.7. Gəmilərdə baş vermiş qəzalar insan ölümünə, gəminin tam məhvinə, dəniz mühitinin ciddi çirklənməsinə səbəb olduqda, qəzaların araşdırılmasının nəticəsinə dair rəy müvafiq istintaq orqanlarına təqdim edilir.
+1.7. Gəmilərdə baş vermiş qəzalar insan ölümünə, gəminin tam məhvinə, dəniz ətraf mühitinin ciddi çirklənməsinə səbəb olduqda, qəzaların araşdırılmasının nəticəsinə dair rəy müvafiq istintaq orqanlarına təqdim edilir. [^12]
 1.8. Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması gəminin, hər hansı şəxsin və ya ətraf mühitin təhlükəsizliyinə zərər vurulması niyyəti ilə törədilmiş hərəkətin və ya hərəkətsizliyin istintaqını nəzərdə tutmur.
 1.9. Dənizdə gəmilərdə baş vermiş qəzaların araşdırılmasında iştirak edən şəxslər gəmilərə, sahildə yerləşən obyektlərə, müəssisələrə və təşkilatlara maneəsiz girmək, hadisələrin şahidi olmuş şəxsləri sorğu etmək hüququna malikdirlər.
 1.10. Gəminin istismarı ilə bilavasitə əlaqədar olaraq baş vermiş və aşağıda göstərilənlərə səbəb olmuş hadisələr dənizdə gəmilərdə baş vermiş qəza hesab edilir:
@@ -85,13 +86,13 @@ QAYDALARI
 2.1.1. ən yaxın limanın və ya daxil olması planlaşdırılan limanın kapitanına;
 2.1.2. gəminin qeydiyyat limanının kapitanına;
 2.1.3. gəmi sahibinə;
-2.1.4. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyinə (bundan sonra – Agentlik).[^8]
+2.1.4. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyinə (bundan sonra – Agentlik).[^13]
 2.2. Dənizdə gəmilərdə baş vermiş qəza nəticəsində gəmidə naviqasiya avadanlığı vasitələri (NAV) zədələndikdə, gəminin kapitanı belə zədələnmə haqqında aşağıdakılara dərhal məlumat verməlidir:
 2.2.1. gəmi sahibinə;
-2.2.2. Agentliyə;[^9]
+2.2.2. Agentliyə;[^14]
 2.2.3. akvatoriyasında olduğu Azərbaycan Respublikasının dəniz limanının liman kapitanına.
 2.3. Dənizdə gəmilərdə baş vermiş qəza haqqında məlumatda aşağıdakılar göstərilir:
-2.3.1. gəminin adı və BDT/İMO nömrəsi;
+2.3.1. gəminin adı və Beynəlxalq Dəniz Təşkilatı nömrəsi; [^15]
 2.3.2. gəmi kapitanının soyadı, adı və atasının adı;
 2.3.3. gəmi sahibi və onun identifikasiya nömrəsi (mövcud olduqda);
 2.3.4. gəmi sahibinin ünvanı, telefon və faks nömrələri;
@@ -109,7 +110,7 @@ QAYDALARI
 3.1. Qəzanın baş verdiyi gəminin kapitanı aşağıdakıları həyata keçirir:
 3.1.1. baş vermiş qəza haqqında aktı təsdiq edir;
 3.1.2. şahidlərdən və aidiyyəti şəxslərdən izahat alınmasını və sorğu protokollarının tərtib edilməsini (şahidlər və aidiyyəti şəxslər ayrı-ayrılıqda sorğu edilirlər) təşkil edir;
-3.1.3. baş vermiş qəza haqqında Agentliyin İdarə Heyətinin sədrinə ünvanlanmış ərizəni tərtib edir;[^10]
+3.1.3. baş vermiş qəza haqqında Agentliyin İdarə Heyətinin sədrinə ünvanlanmış ərizəni tərtib edir;[^16]
 3.1.4. baş vermiş qəza haqqında ətraflı məlumatı tərtib edir;
 3.1.5. gəmi jurnallarından çıxarışları, naviqasiya keçidi xəritələrini, manevretmə, toqquşma planlarını, sxemlərini, gəmilərin təsnifat cəmiyyətlərinin aktlarını, gəmi sənədlərini, manevr elementlərinin cədvəllərinin surətlərini, qəzanın sxematik çertyojunu, zədələnmə çertyojlarını, sorğu protokollarını, radioqramları, teleksləri, arayışları, baxış aktlarını, dərinlik planşetlərini, yedək troslarının quraşdırılması sxemlərini, laboratoriya analizlərini, texniki ekspertizaların nəticələrini, fotoşəkilləri və dənizdə gəmilərdə qəzanın baş verməsini təsdiq edən digər sənədləri hazırlayır.
 3.2. Dənizdə gəmilərdə baş vermiş qəza haqqında aktda aşağıdakılar göstərilir:
@@ -134,8 +135,8 @@ QAYDALARI
 3.6.5. qəzanın iştirakçıları haqqında məlumatlar;
 3.6.6. qəzanın başvermə yeri, tarixi və vaxtı;
 3.6.7. ərizənin tərtib edilmə tarixi.
-3.7. Gəmi kapitanı gəminin və ya onun heyət üzvlərinin Azərbaycan Respublikasının birinci dəniz limanına gəlməsindən sonra 24 (iyirmi dörd) saat müddətində dəniz limanı kapitanına bu Qaydaların 3.1-ci bəndində göstərilmiş sənədləri təqdim etməlidir.
-3.8. Liman kapitanı gəmi kapitanından alınmış sənədləri 24 (iyirmi dörd) saat müddətində Agentliyə təqdim edir. Agentlikdə təqdim edilmiş sənədlər əsasında 3 (üç) gün müddətində bu Qaydaların 1.11-ci bəndinə uyğun olaraq, dənizdə gəmilərdə baş vermiş qəzanın dəniz qəzası və ya dəniz hadisəsi (insidenti) olması müəyyən edilir və qeydiyyatı aparılır. [^11]
+3.7. Gəmi kapitanı gəminin və ya onun heyət üzvlərinin Azərbaycan Respublikasının birinci dəniz limanına və ya dəniz əməliyyatları bazasına gəlməsindən sonra 24 (iyirmi dörd) saat müddətində dəniz limanı kapitanına bu Qaydaların 3.1-ci bəndində göstərilmiş sənədləri təqdim etməlidir. [^17]
+3.8. Liman kapitanı gəmi kapitanından alınmış sənədləri 24 (iyirmi dörd) saat müddətində Agentliyə təqdim edir. Agentlikdə təqdim edilmiş sənədlər əsasında 3 (üç) gün müddətində bu Qaydaların 1.11-ci bəndinə uyğun olaraq, dənizdə gəmilərdə baş vermiş qəzanın dəniz qəzası və ya dəniz hadisəsi (insidenti) olması müəyyən edilir və qeydiyyatı aparılır. [^18]
 3.9. Dənizdə gəmilərdə baş vermiş qəzanın dəniz hadisəsi (insidenti) olması müəyyən edildikdə, təqdim edilmiş sənədlər Agentliyin qərarı əsasında, araşdırma aparılması üçün liman kapitanına qaytarılır.
 3.10. Liman kapitanı 30 (otuz) iş günü müddətində araşdırmanı aparır, dəniz hadisəsinin (insidentinin) araşdırılması haqqında rəyi tərtib və təsdiq edir, zəruri sənədlərlə birlikdə gəmi sahibinə və Agentliyə göndərir.
 3.11. Dəniz qəzalarının araşdırılmasını Agentlik tərəfindən yaradılmış və müvafiq liman kapitanının da üzvü olduğu komissiya araşdırma planına uyğun olaraq aparır.
@@ -167,7 +168,7 @@ QAYDALARI
 3.20. Dəniz hadisəsinin (insidentinin) və dəniz qəzasının araşdırılması haqqında rəylərdə aşağıdakı məlumatlar əks etdirilir:
 3.20.1. araşdırmanın tarixi və yeri;
 3.20.2. komissiya üzvlərinin və ya gəmi kapitanının soyadı, adı və atasının adı;
-3.20.3. gəminin səfəri (çıxdığı liman, gəldiyi liman);
+3.20.3. gəminin səfəri (çıxdığı liman və ya dəniz əməliyyatları bazası, gəldiyi liman və ya dəniz əməliyyatları bazası); [^19]
 3.20.4. dəniz qəzasının növü (toqquşma, sayaoturma, konstruksiyanın zədələnməsi, çirklənmə və s.) və ya hadisənin (insidentin) növü;
 3.20.5. dəniz qəzasının və ya hadisənin (insidentin) başvermə tarixi və vaxtı (gün, ay, il, saat, dəqiqə);
 3.20.6. dəniz qəzasının və ya hadisənin (insidentin) başvermə yeri (liman, kanal, boğaz, körfəz, dəniz, okean, koordinatlar);
@@ -232,7 +233,7 @@ Gəmilərin nəzarət yoxlamasına dair
 ƏSASNAMƏ
 1. Ümumi müddəalar
 1.1. Bu Əsasnamə "Azərbaycan Respublikasının Ticarət Gəmiçiliyi Məcəlləsində dəyişikliklər edilməsi haqqında" Azərbaycan Respublikasının 2012-ci il 29 may tarixli 371-IVQD nömrəli Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 6 iyul tarixli 669 nömrəli Fərmanının 1.1.5-ci yarımbəndinin icrasını təmin etmək məqsədi ilə və dəniz nəqliyyatı sahəsində beynəlxalq konvensiyalara, Azərbaycan Respublikasının müvafiq sahədəki qanunvericiliyinə, eləcə də Beynəlxalq Dəniz Təşkilatının qətnamələrinə uyğun olaraq hazırlanmışdır və Azərbaycan Respublikasında kiçikhəcmli, hərbi və hərbi-yardımçı gəmilər istisna olmaqla, gəmilərin (bundan sonra - gəmilər) nəzarət yoxlamasının həyata keçirilməsi qaydasını müəyyən edir.
-1.2. Gəmilərin nəzarət yoxlaması Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.[^12]
+1.2. Gəmilərin nəzarət yoxlaması Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.[^20]
 2. Gəmilərin nəzarət yoxlamasını həyata keçirən müfəttişlərə dair tələblər
 2.1. Gəmilərin nəzarət yoxlamasını həyata keçirən müfəttişlərə dair tələblər aşağıdakılardır:
 2.1.1. gəmi komandir heyətinin tərkibində işləmək üçün müvafiq ixtisasa və sertifikata (diploma) malik olmalı;
@@ -244,7 +245,7 @@ Gəmilərin nəzarət yoxlamasına dair
 2.2. Müfəttişlər onların gəmilərin nəzarət yoxlamasını həyata keçirmək səlahiyyətlərinə malik olmalarını təsdiq edən xidməti vəsiqəyə malikdirlər.
 3. Gəmilərin nəzarət yoxlamasının həyata keçirilməsi qaydası
 3.1. Gəmilərin nəzarət yoxlaması ilkin və geniş nəzarət yoxlaması olmaqla, 2 (iki) növə bölünür.
-3.2. Azərbaycan Respublikasının Dövlət bayrağı altında üzən gəmilərin, habelə Azərbaycan Respublikasının dəniz limanlarına daxil olan xarici dövlətlərin bayraqları altında üzən gəmilərin ortaillik sayının ən azı 25 (iyirmi beş) faizi nəzarət yoxlamasından keçirilməlidir.
+3.2. Azərbaycan Respublikasının Dövlət bayrağı altında üzən gəmilərin, habelə Azərbaycan Respublikasının dəniz limanlarına və ya dəniz əməliyyatları bazalarına daxil olan xarici dövlətlərin bayraqları altında üzən gəmilərin ortaillik sayının ən azı 25 (iyirmi beş) faizi nəzarət yoxlamasından keçirilməlidir. [^21]
 3.3. Gəmilərdə nəzarət yoxlamaları hər 6 (altı) aydan bir həyata keçirilir. Aşağıdakı hallarda qeyd edilən müddət nəzərə alınmadan gəmilərin nəzarət yoxlaması həyata keçirilir:
 3.3.1. gəmi Azərbaycan Respublikasının limanlarına ilk dəfə səfər etdikdə və ya Azərbaycan Respublikasının dəniz limanlarına sonuncu səfər tarixindən 12 (on iki) aydan artıq müddət keçdikdə;
 3.3.2. gəminin bayrağı altında üzdüyü dövlət və ya gəmi sahibi liman nəzarəti üzrə ixtisaslaşmış beynəlxalq qurumların "Qara siyahı"sında olduqda;
@@ -253,7 +254,7 @@ Gəmilərin nəzarət yoxlamasına dair
 3.3.5. gəminin bortunda olan təhlükəli yüklər barədə səlahiyyətli orqanlara tam məlumat verilmədikdə;
 3.3.6. son 6 (altı) ay müddətində təsnifat cəmiyyəti tərəfindən gəminin təsnifatı dayandırıldıqda;
 3.3.7. gəmi təhlükəsizlik şəhadətnamələrində göstərilmiş inşa tarixindən 10 (on) ildən artıq müddət keçmiş qaz və kimyəvi maddələr daşıyan tanker, 12 (on iki) ildən artıq müddət keçmiş balker yük gəmisi, 15 (on beş) ildən artıq müddət keçmiş sərnişin gəmisi, eləcə də ümumi tonnajı 3000 (üç min) tondan artıq olan və təhlükəsizlik şəhadətnamələrində göstərilmiş inşa tarixindən 15 (on beş) ildən artıq müddət keçmiş neft tankeri olduqda.
-3.4. Gəmilərin nəzarət yoxlaması planlı və növbədənkənar qaydada, yəni hüquqi və fiziki şəxslərdən, dövlət və yerli özünüidarə orqanlarından konkret faktlara əsaslanan rəsmi müraciətlər (məlumatlar) daxil olduqda, habelə mediada məlumatlar yayıldıqda aparılır. Müfəttiş daxil olmuş məlumatın mənbəyini açıqlamamaq hüququna malikdir. [^13]
+3.4. Gəmilərin nəzarət yoxlaması planlı və növbədənkənar qaydada, yəni hüquqi və fiziki şəxslərdən, dövlət və yerli özünüidarə orqanlarından konkret faktlara əsaslanan rəsmi müraciətlər (məlumatlar) daxil olduqda, habelə mediada məlumatlar yayıldıqda aparılır. Müfəttiş daxil olmuş məlumatın mənbəyini açıqlamamaq hüququna malikdir. [^22]
 3.5. Gəmilərdə nəzarət yoxlamalarının planlaşdırılması aşağıdakı meyarlar əsasında həyata keçirilir:
 3.5.1. gəminin bayrağı;
 3.5.2. gəminin yaşı;
@@ -267,23 +268,23 @@ Gəmilərin nəzarət yoxlamasına dair
 4.1.1. Dövlət bayrağı altında üzmək hüququ haqqında şəhadətnamə;
 4.1.2. gəmiyə mülkiyyət hüququ haqqında şəhadətnamə;
 4.1.3. təsnifat şəhadətnaməsi;
-4.1.4. gəminin səfərə çıxa bilməsi üçün heyətin minimal tərkibi haqqında şəhadətnamə;
+4.1.4. minimum heyət tərkibi haqqında Şəhadətnamə;[^23]
 4.1.5. yük gəmisinin quruluşu üzrə təhlükəsizliyi haqqında şəhadətnamə;
 4.1.6. yük gəmisinin avadanlıq üzrə təhlükəsizliyi haqqında şəhadətnamə;
 4.1.7. yük gəmisinin radio avadanlığı üzrə təhlükəsizliyi haqqında şəhadətnamə;
 4.1.8. yük gəmisinin təhlükəsizliyi haqqında şəhadətnamə;
 4.1.9. uyğunluq haqqında şəhadətnamə;
 4.1.10. əmniyyətli idarəetmə haqqında şəhadətnamə;
-4.1.11. neftlə çirkləndirmənin qarşısının alınması haqqında şəhadətnamə;
+4.1.11. neftlə çirkləndirmədən vurulan zərərə görə mülki məsuliyyətin sığortalanması və ya “Neftlə çirkləndirmədən vurulan zərərə görə mülki məsuliyyət haqqında” 1969-cu il tarixli Beynəlxalq Konvensiyaya uyğun digər maliyyə təminatı haqqında Şəhadətnamə; [^24]
 4.1.12. yük nişanı haqqında şəhadətnamə;
 4.1.13. çirkab sularla çirkləndirmənin qarşısının alınması haqqında şəhadətnamə;
 4.1.14. gəmi radiostansiyasının fəaliyyəti üçün xüsusi icazə və radio-jurnal;
 4.1.15. ölçü şəhadətnaməsi;
 4.1.16. gəminin mühafizəsi haqqında beynəlxalq şəhadətnamə;
 4.1.17. gəmi tarixinin fasiləsiz qeydlər sənədi;
-4.1.18. sərnişin gəmisinin təhlükəsizliyi haqqında şəhadətnamə;
+4.1.18. sərnişin gəmisinin təhlükəsizlik üzrə şəhadətnaməsi; [^25]
 4.1.19. dənli yüklərin daşınmasına icazə haqqında sənəd;
-4.1.20. neftlə çirklənmədən vurulan zərərə görə mülki məsuliyyətin sığorta və ya digər maliyyə təminatı haqqında şəhadətnamə;
+4.1.20. neftlə çirklənmədən vurulan zərərə görə mülki məsuliyyətin sığorta və ya digər maliyyə təminatı haqqında şəhadətnamə; [^26]
 4.1.21. maye halında olan zərərli maddələrin tökmə üsulu ilə daşınması üçün çirkləndirmənin qarşısının alınması haqqında beynəlxalq şəhadətnamə;
 4.1.22. təhlükəli kimyəvi maddələrin tökmə üsulu ilə daşınması üçün yararlılıq haqqında şəhadətnamə;
 4.1.23. gəminin sanitar şəhadətnaməsi;
@@ -307,10 +308,10 @@ Gəmilərin nəzarət yoxlamasına dair
 5.1. Gəminin geniş nəzarət yoxlaması gəminin real vəziyyətinin müəyyən olunması məqsədi ilə gəmi quruluşunun, onun avadanlığının, gəminin heyətlə komplektləşdirilməsinin, heyətin iş və məişət şəraitinin, gəminin istismar vəziyyətinin hərtərəfli yoxlamasından ibarətdir.
 5.2. Gəminin ilkin nəzarət yoxlaması zamanı onun ümumi texniki vəziyyətinin (maşın şöbəsi, yaşayış bölməsi, məişət və gigiyena şəraiti və s.) və heyət üzvlərinin Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq konvensiyaların tələblərinə uyğun olmadığı müəyyən edildikdə və ya bununla bağlı şübhə və əsaslar olduqda, gəminin geniş nəzarət yoxlaması həyata keçirilir.
 5.3. Gəminin geniş nəzarət yoxlaması zamanı gəminin tipindən, üzmə rayonundan və ümumi tutumundan asılı olaraq aşağıdakılar yoxlanılmalıdır:
-5.3.1. heyətin minimum tərkibi;
+5.3.1. minimum heyət tərkibi; [^27]
 5.3.2. heyət üzvlərinin istirahət vaxtlarının təmin edilməsi;
 5.3.3. heyət üzvlərinin minimum yaş həddi;
-5.3.4. heyət üzvlərinin sənədləri (ixtisas şəhadətnamələri (diplomlar), xüsusi hazırlıq sertifikatları, tibbi şəhadətnamələri, onların əsli və etibarlılıq müddəti);
+5.3.4. heyət üzvlərinin sənədləri (ixtisas şəhadətnamələri (diplomlar), xüsusi hazırlıq şəhadətnamələri, tibbi şəhadətnamələri, onların əsli və etibarlılıq müddəti); [^28]
 5.3.5. yük avadanlığının vəziyyəti;
 5.3.6. naviqasiya avadanlığı;
 5.3.7. dəniz xəritələri və Beynəlxalq Dəniz Təşkilatının tələblərinə əsasən gəmidə olması nəzərdə tutulan ədəbiyyat;
@@ -345,8 +346,8 @@ Gəmilərin nəzarət yoxlamasına dair
 5.3.36. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq konvensiyalarda və Beynəlxalq Dəniz Təşkilatının qətnamələrində nəzərdə tutulan digər tələblər.
 5.4. Gəminin geniş nəzarət yoxlamasının nəticələri nümunəvi forması Agentlik tərəfindən təsdiq edilən akt (forma B) ilə rəsmiləşdirilir. Tərtib olunmuş aktın bir nüsxəsi gəmi kapitanına, digər nüsxəsi isə dəniz limanı kapitanına və gəmi sahibinə təqdim edilir. Gəminin geniş nəzarət yoxlaması zamanı uyğunsuzluqlar aşkar edildikdə, nümunəvi forması Agentlik tərəfindən təsdiq edilən akt (forma B) tərtib olunur və aktın nüsxələri gəmi kapitanına, dəniz limanı kapitanına və gəmi sahibinə təqdim edilir.
 5.5. Bu Əsasnamənin 5.4-cü bəndində göstərilən akt əsasında müfəttiş tərəfindən aşağıdakı qərarlardan biri qəbul edilir:
-5.5.1. aşkar edilmiş uyğunsuzluqlar gəmi limanı tərk etməzdən əvvəl aradan qaldırılsın;
-5.5.2. aşkar edilmiş uyğunsuzluqların növbəti limanda aradan qaldırılmasına icazə verilsin (bu halda növbəti liman müvafiq qaydada məlumatlandırılmalıdır);
+5.5.1. aşkar edilmiş uyğunsuzluqlar gəmi limanı və ya dəniz əməliyyatları bazasını tərk etməzdən əvvəl aradan qaldırılsın; [^29]
+5.5.2. aşkar edilmiş uyğunsuzluqların növbəti limanda və ya dəniz əməliyyatları bazasında aradan qaldırılmasına icazə verilsin (bu halda növbəti liman və ya dəniz əməliyyatları bazası müvafiq qaydada məlumatlandırılmalıdır);
 5.5.3. aşkar edilmiş uyğunsuzluqlar 14 (on dörd) gün müddətində aradan qaldırılsın;
 5.5.4. aşkar edilmiş uyğunsuzluqlar 3 (üç) ay müddətində aradan qaldırılsın.
 5.6. Aşkar edilmiş uyğunsuzluqlar aradan qaldırıldıqdan sonra gəmi kapitanının məlumatı əsasında gəmidə təkrar nəzarət yoxlaması həyata keçirilir və uyğunsuzluqların aradan qaldırıldığı müəyyən edildikdə, onların göstərildiyi aktda (forma B) bu barədə müvafiq qeydlər aparılır və gəminin səfərə çıxmasına icazə verilməsi məqsədi ilə dəniz limanı kapitanına məlumat verilir.
@@ -397,11 +398,11 @@ Gəmilərin nəzarət yoxlamasına dair
 6.1.42. qaz və zəhərli maddələrin sızmasını bildirən siqnalizasiya sisteminin nasaz vəziyyətdə olması.
 6.2. Gəminin səfərə çıxmasına icazə verilmədiyi (saxlanıldığı) hallarda bayraq dövləti, gəmi sahibi, gəminin nəzarəti altında olduğu təsnifat cəmiyyəti və Beynəlxalq Dəniz Təşkilatı məlumatlandırılmalıdır.
 6.3. Gəmidə onun təhlükəsiz istismarını istisna edən uyğunsuzluqlar aşkar edildikdə, yükləmə əməliyyatlarının dayandırılması barədə qərar qəbul olunur.
-6.4. Gəminin saxlanılmasına səbəb olan uyğunsuzluqlar aşkar edildikdə, nəzərdə tutulan səfərin xüsusiyyəti və müddəti, gəminin ölçüləri və növü, yükün xüsusiyyətləri, heyət üzvlərinin istirahət vaxtının təmin edilməsi nəzərə alınmaqla, gəminin texniki vəziyyəti imkan verdiyi hallarda ona yalnız təmir məqsədi ilə digər limanadək və ya gəmi təmiri müəssisəsinədək səfər etməsinə icazə verilə bilər.
-6.5. Aşağıdakı hallarda gəmilərin Azərbaycan Respublikasının dəniz limanlarına daxil olmasına icazə verilmir:
+6.4. Gəminin saxlanılmasına səbəb olan uyğunsuzluqlar aşkar edildikdə, nəzərdə tutulan səfərin xüsusiyyəti və müddəti, gəminin ölçüləri və növü, yükün xüsusiyyətləri, heyət üzvlərinin istirahət vaxtının təmin edilməsi nəzərə alınmaqla, gəminin texniki vəziyyəti imkan verdiyi hallarda ona yalnız təmir məqsədi ilə digər limana və ya dəniz əməliyyatları bazasınadək və ya gəmi təmiri müəssisəsinədək səfər etməsinə icazə verilə bilər. [^30]
+6.5. Aşağıdakı hallarda gəmilərin Azərbaycan Respublikasının dəniz limanlarına və ya dəniz əməliyyatları bazalarına daxil olmasına icazə verilmir:
 6.5.1. gəminin bayrağı altında üzdüyü dövlət və ya gəmi sahibi liman nəzarəti üzrə ixtisaslaşmış beynəlxalq qurumların "qara siyahı"sında olduqda;
 6.5.2. gəminin uyğunsuzluqlar səbəbindən il ərzində Azərbaycan Respublikasının limanlarında 2 (iki) dəfədən artıq saxlanılması barədə qərar qəbul edildikdə;
-6.5.3. dəniz limanına daxil olmasına icazə verilməsi ilə bağlı müraciət edən gəmi dəniz üzgüçülüyünə, insan həyatına və dəniz mühitinin mühafizəsinə real təhlükə törətdikdə;
+6.5.3. dəniz limanına və ya dəniz əməliyyatları bazasına daxil olmasına icazə verilməsi ilə bağlı müraciət edən gəmi dəniz üzgüçülüyünə, insan həyatına və dəniz ətraf mühitinin mühafizəsinə real təhlükə törətdikdə; [^31]
 6.5.4. dövlətin müdafiəsi və təhlükəsizliyi ilə əlaqədar zərurət yarandıqda;
 6.5.5. qanunvericilikdə nəzərdə tutulan digər hallarda.
 7. Gəmilərin nəzarət yoxlaması nəticəsində qəbul edilmiş qərardan şikayətlərə baxılması qaydası
@@ -419,15 +420,37 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     13 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissə ləğv edilmişdir.
 [^2]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dəniz limanı kapitanı haqqında Əsasnamə”nin 1.2-ci bəndində “Respublikası Dövlət Dəniz Administrasiyasının (bundan sonra – Administrasiya) rəisinə” sözləri “Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin (bundan sonra – Agentlik) direktoruna” sözləri ilə, 2.1-ci bəndində “Administrasiyanın” sözü “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri ilə, 1.3-cü bəndinin birinci cümləsində “Administrasiyanın rəisi” sözləri “Agentliyin direktoru” sözləri ilə, 1.3-cü bəndinin ikinci cümləsində, 1.9-cu və 1.11-ci bəndlərində ismin müvafiq hallarında “Administrasiya” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
     18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəniz limanı kapitanı haqqında Əsasnamə”nin 1.2-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə, “direktoruna” sözü “İdarə Heyətinin sədrinə” sözləri ilə əvəz edilmişdir.
+    4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dəniz limanı kapitanı haqqında Əsasnamə”nin 1.2-ci bəndinə və 2.2.1-ci yarımbəndinə “liman akvatoriyasında” sözlərindən sonra “, habelə dəniz əməliyyatları bazasında” sözləri əlavə edilmişdir.
 [^3]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəniz limanı kapitanı haqqında Əsasnamə”nin 1.3-cü bəndində “direktoru” sözü “İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.
 [^4]: 23 oktyabr 2014-cü il tarixli 350 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəniz limanı kapitanı haqqında Əsasnamə”nin 1.5-ci bənddə hər iki halda “liman rəhbərinin” sözləri “liman idarəsinin” sözləri ilə əvəz edilmişdir.
 [^5]: 23 oktyabr 2014-cü il tarixli 350 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəniz limanı kapitanı haqqında Əsasnamə”nin 1.9-cu bənddə və 1.10-cu bəndin birinci cümləsində “liman rəhbəri” sözləri “liman idarəsi” sözləri ilə əvəz edilmişdir.
 [^6]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^7]: 23 oktyabr 2014-cü il tarixli 350 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.2.8-ci yarımbəndin ikinci cümləsində “liman ərazisində” sözləri “limanın ərazisində və akvatoriyasında” sözləri ilə əvəz edilmişdir.
-[^8]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 2.1.4-cü yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə əvəz edilmişdir.
-[^9]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 2.2.2-ci yarımbəndində “Agentliyin Uzaq Məsafədən Tanınma və İzləmə Mərkəzinə” sözləri “Agentliyə” sözü ilə əvəz edilmişdir.
-[^10]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 3.1.3-cü yarımbəndində və 3.12-ci bəndində ismin müvafiq hallarında “direktoru” sözü ismin müvafiq hallarında “İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.
-[^11]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 3.8-ci bəndinin birinci və ikinci cümlələrində, 3.9-3.11-ci, 3.13-cü, 3.22-3.24-cü, 3.26-cı, 3.27-ci, 4.2-ci, 4.5-ci, 5.1-ci, 5.5-ci, 5.6-cı bəndlərində və 2.2.2-ci yarımbəndində ismin müvafiq hallarında “Administrasiya” sözü ismin müvafiq hallarında “Agentlik” sözü ilə, 3.12-ci bəndinin ikinci cümləsində və 3.1.3-cü yarımbəndində ismin müvafiq hallarında “Administrasiya rəisi” sözləri ismin müvafiq hallarında “Agentliyin direktoru” sözləri ilə, 2.1.4-cü yarımbəndində “Dövlət Dəniz Administrasiyasına (bundan sonra – Administrasiya)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinə (bundan sonra – Agentlik)” sözləri ilə əvəz edilmişdir.
-[^12]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 1.2-ci bəndində “Dövlət Dəniz Administrasiyası (bundan sonra – Administrasiya)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyi (bundan sonra – Agentlik)” sözləri ilə, 3.7-ci bəndində, 4.2-ci bəndinin birinci cümləsində, 5.4-cü bəndinin birinci və üçüncü cümlələrində, 5.7-ci bəndinin birinci cümləsində, 7.1-ci və 7.2-ci bəndlərində ismin müvafiq hallarında “Administrasiya” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
+[^7]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.2.2-ci və 2.3.1-ci yarımbəndlərə ismin müvafiq hallarında “liman” sözündən sonra ismin müvafiq hallarında “və ya dəniz əməliyyatları bazası” sözləri əlavə edilmişdir.
+[^8]: 23 oktyabr 2014-cü il tarixli 350 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.2.8-ci yarımbəndin ikinci cümləsində “liman ərazisində” sözləri “limanın ərazisində və akvatoriyasında” sözləri ilə əvəz edilmişdir.
+    4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.2.8-ci yarımbəndin birinci cümləsinə “yaxınlığında” sözündən sonra, ikinci cümləsinə isə “akvatoriyasında” sözündən sonra “, habelə dəniz əməliyyatları bazasında” sözləri əlavə edilmişdir.
+[^9]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.2.9-cu yarımbəndinə “yaxınlığında” sözündən sonra “və ya dəniz əməliyyatları bazasında” sözləri əlavə edilmişdir.
+[^10]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.4-cü bəndinə “çıxmasını” sözündən sonra “Agentlik ilə razılaşdırmaqla” sözləri əlavə edilmişdir.
+[^11]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Dəniz limanı kapitanı haqqında Əsasnamə”nin 2.4.8-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.4.9-cu yarımbənd əlavə edilmişdir.
+[^12]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 1.7-ci bəndinə “dəniz” sözündən sonra “ətraf” sözü əlavə edilmişdir.
+[^13]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 2.1.4-cü yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə əvəz edilmişdir.
+[^14]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 2.2.2-ci yarımbəndində “Agentliyin Uzaq Məsafədən Tanınma və İzləmə Mərkəzinə” sözləri “Agentliyə” sözü ilə əvəz edilmişdir.
+[^15]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 2.3.1-ci, 3.6.1-ci və 3.20.7-ci yarımbəndlərində “BDT/İMO” akronimləri “Beynəlxalq Dəniz Təşkilatı” sözləri ilə əvəz edilmişdir.
+[^16]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 3.1.3-cü yarımbəndində və 3.12-ci bəndində ismin müvafiq hallarında “direktoru” sözü ismin müvafiq hallarında “İdarə Heyətinin sədri” sözləri ilə əvəz edilmişdir.
+[^17]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 3.7-ci bəndinə “limanına” sözündən sonra “və ya dəniz əməliyyatları bazasına” sözləri əlavə edilmişdir.
+[^18]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 3.8-ci bəndinin birinci və ikinci cümlələrində, 3.9-3.11-ci, 3.13-cü, 3.22-3.24-cü, 3.26-cı, 3.27-ci, 4.2-ci, 4.5-ci, 5.1-ci, 5.5-ci, 5.6-cı bəndlərində və 2.2.2-ci yarımbəndində ismin müvafiq hallarında “Administrasiya” sözü ismin müvafiq hallarında “Agentlik” sözü ilə, 3.12-ci bəndinin ikinci cümləsində və 3.1.3-cü yarımbəndində ismin müvafiq hallarında “Administrasiya rəisi” sözləri ismin müvafiq hallarında “Agentliyin direktoru” sözləri ilə, 2.1.4-cü yarımbəndində “Dövlət Dəniz Administrasiyasına (bundan sonra – Administrasiya)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinə (bundan sonra – Agentlik)” sözləri ilə əvəz edilmişdir.
+[^19]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Dənizdə gəmilərdə baş vermiş qəzaların araşdırılması Qaydaları”nın 3.20.3-cü (hər iki halda) və 3.20.7-ci yarımbəndlərə ismin müvafiq hallarında “liman” sözündən sonra ismin müvafiq hallarında “və ya dəniz əməliyyatları bazası” sözləri əlavə edilmişdir.
+[^20]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 1.2-ci bəndində “Dövlət Dəniz Administrasiyası (bundan sonra – Administrasiya)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyi (bundan sonra – Agentlik)” sözləri ilə, 3.7-ci bəndində, 4.2-ci bəndinin birinci cümləsində, 5.4-cü bəndinin birinci və üçüncü cümlələrində, 5.7-ci bəndinin birinci cümləsində, 7.1-ci və 7.2-ci bəndlərində ismin müvafiq hallarında “Administrasiya” sözü ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
     18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 1.2-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Dəniz və Liman” sözləri ilə əvəz edilmişdir.
-[^13]: 10 oktyabr 2023-cü il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 3.4-cü bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^21]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 3.2-ci və 6.5-ci bəndlərə, 3.3.1-ci yarımbəndə (hər iki halda) “limanlarına” sözündən sonra, 6-cı hissənin adına “limanlara” sözündən sonra “və ya dəniz əməliyyatları bazalarına” sözləri əlavə edilmişdir.
+[^22]: 10 oktyabr 2023-cü il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 3.4-cü bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^23]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 4.1.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.1.4. gəminin səfərə çıxa bilməsi üçün heyətin minimal tərkibi haqqında şəhadətnamə;
+[^24]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 4.1.11-ci yarımbəndində “çirkləndirmənin qarşısının alınması haqqında şəhadətnamə” sözləri “çirkləndirmədən vurulan zərərə görə mülki məsuliyyətin sığortalanması və ya “Neftlə çirkləndirmədən vurulan zərərə görə mülki məsuliyyət haqqında” 1969-cu il tarixli Beynəlxalq Konvensiyaya uyğun digər maliyyə təminatı haqqında Şəhadətnamə” sözləri ilə əvəz edilmişdir.
+[^25]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 4.1.18-ci yarımbəndində “təhlükəsizliyi haqqında şəhadətnamə” sözləri “təhlükəsizlik üzrə şəhadətnaməsi” sözləri ilə əvəz edilmişdir.
+[^26]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 4.1.20-ci yarımbəndi ləğv edilmişdir.
+[^27]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.3.1-ci yarımbəndində “heyətin minimum” sözləri “minimum heyət” sözləri ilə əvəz edilmişdir.
+[^28]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.3.4-cü yarımbəndində “sertifikatları” sözü “şəhadətnamələri” sözü ilə əvəz edilmişdir.
+[^29]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.5.1-ci, 5.5.2-ci (hər iki halda) və 6.5.3-cü yarımbəndlərə ismin müvafiq hallarında “liman” sözündən sonra ismin müvafiq hallarında “və ya dəniz əməliyyatları bazası” sözləri əlavə edilmişdir.
+[^30]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 6.4-cü bəndində “limanadək” sözü “limana və ya dəniz əməliyyatları bazasınadək” sözləri ilə əvəz edilmişdir.
+[^31]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 6.5.3-cü yarımbəndə (üçüncü halda) “dəniz” sözündən sonra “ətraf” sözü əlavə edilmişdir.
