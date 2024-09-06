@@ -32,7 +32,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.6. 4.15-ci bəndə birinci halda “attestasiyasının” sözündən sonra “(dövlət ümumtəhsil məktəbində - sertifikatlaşdırılmasının)” sözləri əlavə edilsin;
 3.7. aşağıdakı məzmunda 4.20-ci bənd əlavə edilsin:
 “4.20. Ümumtəhsil məktəbində “Təhsil haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq psixoloji xidmət təşkil olunur.”;
-3.8. 6.3-cü bəndə və 8.2.9-cu yarımbəndə “attestasiyadan” sözündən sonra “(dövlət ümumtəhsil məktəbində - sertifikatlaşdırmadan)” sözləri əlavə edilsin.
+3.8. 6.3-cü bəndə və 8.2.9-cu yarımbəndə “attestasiyadan” sözündən sonra “(dövlət ümumtəhsil məktəbində - sertifikatlaşdırmadan)” sözləri əlavə edilsin.[^1]
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 14 yanvar tarixli 7 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 1, maddə 60; 2012, № 5, maddə 484, № 6, maddə 625, № 10, maddə 1008; 2013, № 10, maddə 1230; 2015, № 12, maddə 1561; 2016, № 10, maddə 1701, № 12, maddə 2239; 2017, № 4, maddə 640, № 12 (II kitab), maddə 2536; 2018, № 5, maddə 1143) ilə təsdiq edilmiş 1 nömrəli əlavə - “Orta ixtisas təhsili müəssisəsinin Nümunəvi Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 4.1. 1.16-cı bənd üzrə:
 4.1.1. birinci abzas ləğv edilsin;
@@ -98,7 +98,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 7.7.2. preambulada birinci və beşinci hallarda ismin müvafiq hallarında “müəssisələri” sözündən sonra ismin müvafiq hallarında “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası” sözləri əlavə edilsin, “bakalavriat və magistratura səviyyələrində” sözləri “bakalavriat (əsas (baza ali) tibb təhsili), magistratura (rezidentura) səviyyələrində və 2015/2016-cı tədris ilindən başlayaraq magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında” sözləri ilə əvəz edilsin, üçüncü, dördüncü və altıncı hallarda ismin müvafiq hallarında “müəssisələri” sözündən sonra ismin müvafiq hallarında “və Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsi” sözləri, “müəssisəsi” sözündən sonra “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası” sözləri əlavə edilsin;
 7.7.3. 1.1-ci bəndə hər iki halda ismin müvafiq hallarında “müəssisələri” sözündən sonra ismin müvafiq hallarında “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası” sözləri əlavə edilsin;
 7.7.4. 6.4-cü bəndə “müəssisəsində” sözündən sonra “və Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində” sözləri və “müəssisələrinə” sözündən sonra “və ya magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına” sözləri əlavə edilsin;
-7.7.5. 11-ci hissəyə “müəssisəsi” sözündən sonra “və ya Azərbaycan Milli Elmlər Akademiyası” sözləri əlavə edilsin.
+7.7.5. 11-ci hissəyə “müəssisəsi” sözündən sonra “və ya Azərbaycan Milli Elmlər Akademiyası” sözləri əlavə edilsin.[^2]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 8 noyabr 2018-ci il
 № 479
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyun 2024-cü il, “Xalq” qəzeti, 15 iyun 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 720)
+2. sentyabr 2024-cü il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2024-cü il, “Xalq” qəzeti, 12 sentyabr 2024-cü il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1058)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyun 2024-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv ediımişdir.
+[^2]: 5 sentyabr 2024-cü il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd ləğv edilmişdir.
