@@ -38,6 +38,7 @@ Azərbaycan Respublikasında ümumi təhsilin dövlət standartları
 2.1.5. potensialın reallaşdırılması və inkişafı üçün etibarlı zəmin yaradılması.
 2.2. Ümumi təhsilin məzmunu milli və ümumbəşəri dəyərləri əks etdirməklə dünyəvilik, şəxsiyyətyönümlülük, şagirdyönümlülük, nəticəyönümlülük, varislik və inteqrativlik prinsipləri əsasında hazırlanır.
 2.3. Ümumi təhsilin məzmununa şagirdlərin ümumi inkişafına xidmət etməyən, tətbiqi və tərbiyəvi xarakter daşımayan, milli və ümumbəşəri mənəvi dəyərlərə zidd olan, elmi cəhətdən təsdiqini tapmayan, mübahisə doğuran, habelə məzmunu ağırlaşdıran az əhəmiyyətli, ikinci dərəcəli məsələlərin daxil edilməsi yolverilməzdir.
+2.4. Ümumi təhsil pilləsində tədris olunan müvafiq fənn və dərsdənkənar məşğələlərin məzmununa təhsilalanların yaş xüsusiyyətləri nəzərə alınmaqla, qarşılıqlı hörmət, qarşılıqlı yardım, mübahisələrin qeyri-zorakı yollarla həlli, gender bərabərliyi və şəxsiyyətlərarası münasibətlərə dair mövzular daxil edilir.[^1]
 3. Ümumi təhsilin idarə olunması
 3.1. Ümumi təhsilin idarə olunması hesabatlılıq, məsuliyyətin bölüşdürülməsi və inkişafın monitorinqi prinsipləri əsasında həyata keçirilir. Təhsil müəssisəsinin fəaliyyətinin düzgün və səmərəli planlaşdırılması idarəetmənin keyfiyyətini təmin edən başlıca şərtlərdən biri hesab olunur.
 3.2. Hesabatlılıq müəssisənin fəaliyyətində iştirak edən hər bir kollektiv üzvünün qarşılıqlı hesabatvermə yolu ilə tapşırılmış iş sahəsində cavabdehliyini və vəzifə məsuliyyətini təmin edir.
@@ -95,7 +96,7 @@ mədəni müxtəlifliyə hörmət | mədəni müxtəliflik barədə məlumatlıd
 9.3. Ümumi orta təhsil səviyyəsində:
 “Azərbaycan dili” (tədris Azərbaycan dilində olan məktəblərdə), tədris digər dillərdə olan məktəblərdə müvafiq dil, “Azərbaycan dili-dövlət dili kimi” (tədris digər dillərdə olan məktəblərdə), “Ədəbiyyat”, “Xarici dil”, “İkinci xarici dil” (tədris Azərbaycan dilində olan məktəblərdə), “Riyaziyyat”, “İnformatika”, “Azərbaycan tarixi”, “Ümumi tarix”, “Təbiət”, “Fizika”, “Kimya”, “Biologiya”, “Coğrafiya”, “Texnologiya”, “Fiziki tərbiyə”, “Musiqi” və “Təsviri incəsənət”.
 9.4. Tam orta təhsil səviyyəsində:
-9.4.1. təmayül siniflərində - təmayül fənləri[^1], tədris dili, “Azərbaycan dili - dövlət dili kimi” (tədris digər dillərdə olan məktəblərdə), “Xarici dil”, “Riyaziyyat”, “İnformatika”, “Azərbaycan tarixi”, “Fiziki tərbiyə” və “Çağırışaqədərki hazırlıq”;
+9.4.1. təmayül siniflərində - təmayül fənləri[^2], tədris dili, “Azərbaycan dili - dövlət dili kimi” (tədris digər dillərdə olan məktəblərdə), “Xarici dil”, “Riyaziyyat”, “İnformatika”, “Azərbaycan tarixi”, “Fiziki tərbiyə” və “Çağırışaqədərki hazırlıq”;
 9.4.2. qeyri-təmayül siniflərində - “Azərbaycan dili” (tədris Azərbaycan dilində olan məktəblərdə),tədris digər dillərdə olan məktəblərdə müvafiq dil, “Azərbaycan dili - dövlət dili kimi” (tədris digər dillərdə olan məktəblərdə), “Ədəbiyyat”, “Xarici dil”, “İkinci xarici dil” (tədris Azərbaycan dilində olan məktəblərdə), “Riyaziyyat”, “İnformatika”, “Azərbaycan tarixi”, “Ümumi tarix”, “Fizika”, “Kimya”, “Biologiya”, “Coğrafiya”, “Fiziki tərbiyə” və “Çağırışaqədərki hazırlıq”.
 9.5. Ümumi təhsilin səviyyələrində nəzərdə tutulmuş fənlərin siniflər üzrə tədrisi hər dərs ili üçün təsdiq edilən tədris planları ilə tənzimlənir.
 9.6. Azsaylı xalqların kompakt yaşadığı bölgələrdə valideynlərin arzusu və razılığı olduğu halda, həmin azsaylı xalqın dili tədris edilir.
@@ -379,5 +380,9 @@ Qeydlər:
 14.9. Ümumi təhsil müəssisələrində təhsilalanların yekun attestasiyası ümumi təhsil pilləsinin ümumi orta və tam orta təhsil səviyyələrini başa vuran təhsilalanların təhsildə nailiyyətlərinin qiymətləndirilməsi məqsədilə həyata keçirilir.
 14.10. Milli qiymətləndirmə müxtəlif siniflərdə ayrı-ayrı fənlər üzrə keyfiyyət dəyişikliklərini dəyərləndirmək məqsədilə 3-5 ildən bir təşkil olunur.
 14.11. Beynəlxalq qiymətləndirmə şagirdlərin təlim göstəriciləri əsasında ümumi təhsilin mövcud vəziyyəti barədə təsəvvür əldə etmək, problemləri aşkara çıxarıb həlli yollarını müəyyənləşdirmək, digər ölkələrlə müqayisələr aparıb inkişaf perspektivlərini proqnozlaşdırmaq üçün 3-5 ildən bir keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 sentyabr 2024-cü il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2024-cü il, “Xalq” qəzeti, 13 sentyabr 2024-cü il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1062)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: [*] Şagirdlərin meyil, maraq və qabiliyyətlərinə uyğun istiqamətlər üzrə xüsusi tədris planı və proqramları əsasında tədris edilən fənlər.
+[^1]: 5 sentyabr 2024-cü il tarixli 399 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında ümumi təhsilin dövlət standartları”na aşağıdakı məzmunda 2.4-cü bənd əlavə edilmişdir.
+[^2]: [*] Şagirdlərin meyil, maraq və qabiliyyətlərinə uyğun istiqamətlər üzrə xüsusi tədris planı və proqramları əsasında tədris edilən fənlər.
