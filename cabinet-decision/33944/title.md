@@ -31,8 +31,13 @@ Azərbaycan Respublikası Prezidentinin 2013-cü il 24 oktyabr tarixli 13 nömr�
 20. Sənaye və Texnologiyalar üzrə Gəncə Dövlət Peşə Təhsil Mərkəzi
 22. Ticarət və Xidmət üzrə Gəncə Dövlət Peşə Təhsil Mərkəzi
 55. Aviasiya və Avtomobil Nəqliyyatı üzrə Bakı Dövlət Peşə Təhsil Mərkəzi”.
-16. Müəyyən edilsin ki, bu qərarın 1-13-cü hissələri ilə yaradılan Dövlət Peşə Təhsil mərkəzləri peşə liseyi statusu ilə fəaliyyət göstərirlər.
+16. Müəyyən edilsin ki, bu qərarın 1-13-cü hissələri ilə yaradılan Dövlət Peşə Təhsil mərkəzləri peşə liseyi statusu ilə fəaliyyət göstərirlər.[^1]
 17. Azərbaycan Respublikasının Təhsil Nazirliyi Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsi ilə birlikdə bu qərardan irəli gələn məsələləri həll etsin.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 11 oktyabr 2016-cı il
 № 405
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 sentyabr 2024-cü il tarixli 396 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2024-cü il, “Xalq” qəzeti, 12 sentyabr 2024-cü il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1059)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 sentyabr 2024-cü il tarixli 396 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 16-cı hissəsi ləğv edilmişdir.

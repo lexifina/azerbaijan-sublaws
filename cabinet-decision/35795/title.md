@@ -1,7 +1,7 @@
 Qəbələ Dövlət Peşə Təhsil Mərkəzinin, İstedadlı Uşaqlarla İş Mərkəzinin yaradılması və Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 15 iyul tarixli 118 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası Təhsil Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nda dəyişikliklər edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikası Təhsil Nazirliyinin təklifinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Qəbələ Peşə Məktəbi Qəbələ Turizm və Otelçilik üzrə Peşə Tədris Mərkəzi ilə birləşdirilsin və onların bazasında peşə liseyi statusu ilə fəaliyyət göstərən Qəbələ Dövlət Peşə Təhsil Mərkəzi yaradılsın.
+1. Qəbələ Peşə Məktəbi Qəbələ Turizm və Otelçilik üzrə Peşə Tədris Mərkəzi ilə birləşdirilsin və onların bazasında peşə liseyi statusu ilə fəaliyyət göstərən Qəbələ Dövlət Peşə Təhsil Mərkəzi yaradılsın.[^1]
 2. Respublika Uşaq Birliyi Təşkilatı Rəhbərləri Məktəbinin bazasında İstedadlı Uşaqlarla İş Mərkəzi yaradılsın.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 15 iyul tarixli 118 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 7, maddə 745, № 10, maddə 969, № 12, maddələr 1241, 1245; 2012, № 3, maddə 257, № 4, maddə 399, № 6, maddələr 633, 634, № 12, maddə 1346; 2013, № 6, maddə 775, № 9, maddə 1130; 2014, № 1, maddə 72, № 2, maddə 214, № 6, maddə 751, № 7, maddə 907, № 9, maddə 1120; 2015, № 3, maddə 336, № 6, maddə 807, № 8, maddə 966, № 10, maddələr 1226, 1229, № 12, maddə 1571; 2016, № 1, maddə 176, № 2 (II kitab), maddə 373, № 3, maddə 622, № 5, maddə 957, № 6, maddə 1209, № 10, maddə 1723, № 11, maddə 1919; 2017, № 2, maddələr 285, 302, 319 ) ilə təsdiq edilmiş “Azərbaycan Respublikası Təhsil Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nda aşağıdakı dəyişikliklər edilsin:
 3.1. “Əlavə təhsil müəssisələri” bölməsinin 2-ci hissəsi ləğv edilsin;
@@ -37,3 +37,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 5 iyun 2017-ci il
 № 250
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 sentyabr 2024-cü il tarixli 396 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 sentyabr 2024-cü il, “Xalq” qəzeti, 12 sentyabr 2024-cü il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1059)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 sentyabr 2024-cü il tarixli 396 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsindən “peşə liseyi statusu ilə fəaliyyət göstərən” sözləri çıxarılmışdır.
