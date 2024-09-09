@@ -43,26 +43,26 @@ Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsi
 2.2.4. uşaq şəxsiyyətinin harmonik inkişafının, onun maraqlarının təmin olunmasının və milli dəyərlərlə tanışlıq əsasında bacarıqlarının inkişafının təmin edilməsi;
 2.2.5. uşağın sosial mühitdə və cəmiyyətdə səmərəli şəkildə yaşamasına imkan verən fərdi sosial və mənəvi keyfiyyətlərin formalaşdırılması;
 2.2.6. kommunikativ, əqli, oyun və digər fəaliyyətlərin stimullaşdırılması;
-2.2.7. müstəqillik, məsuliyyət və cavabdehlik hissi, öz qüvvəsinə inam, iradi xüsusiyyətlər (əqli cəhətdən geri qalan uşaqlar istisna olmaqla);
-2.2.8. müstəqil öyrənmə və qərar qəbuletmə meylinin inkişaf etdirilməsi (əqli cəhətdən geri qalan uşaqlar istisna olmaqla);
+2.2.7. müstəqillik, məsuliyyət və cavabdehlik hissi, öz qüvvəsinə inam, iradi xüsusiyyətlər (əqli geriliyi olan uşaqlar istisna olmaqla);[^2]
+2.2.8. müstəqil öyrənmə və qərar qəbuletmə meylinin inkişaf etdirilməsi (əqli geriliyi olan uşaqlar istisna olmaqla);
 2.2.9. ətraf aləmin dərk olunması.
 2.3. Xüsusi məktəbəqədər təhsil müəssisəsində qruplar üzrə uşaqların sayı aşağıdakı kimi müəyyənləşdirilir:
  | 1-3 yaşadək | 3-7 yaşadək
-kor uşaqlar | 6 | 6
-zəifgörən, çəpgöz və ambliopiyalı uşaqlar | 6 | 6
-kar uşaqlar | 6 | 6
-zəifeşidən uşaqlar | 6 | 8
+görmə qabiliyyəti tam məhdud olan uşaqlar[^3] | 6 | 6
+görmə qabiliyyəti qismən məhdud olan, çəpgözlüyü olan və ambliopiyalı uşaqlar[^4] | 6 | 6
+eşitmə qabiliyyəti tam məhdud olan uşaqlar[^5] | 6 | 6
+eşitmə qabiliyyəti qismən məhdud olan uşaqlar[^6] | 6 | 8
 nitqi ümumən inkişaf etməyən uşaqlar | 6 | 10
-kəkələyən uşaqlar | - | 10
+qeyri-iradi nitq pozuntusu olan uşaqlar[^7] | - | 10
 nitqi fonetik cəhətdən inkişaf etməyən uşaqlar | - | 12
-əqli cəhətdən geri qalan uşaqlar | 6 | 6
+əqli geriliyi olan uşaqlar[^8] | 6 | 6
 dayaq-hərəkət aparatının funksiyalarının pozuntuları olan uşaqlar | 6 | 6
 mürəkkəb çatışmazlıqları olan uşaqlar | - | 6
 2.4. Xüsusi məktəbəqədər təhsil müəssisələrində uşaqlar sağlamlıq imkanlarının məhdudluğuna və yaş səviyyəsinə uyğun qruplara qəbul olunurlar.
 3. Xüsusi məktəbəqədər təhsilin idarə olunması
 3.1. Xüsusi məktəbəqədər təhsil müəssisəsi aşkarlıq, şəffaflıq və demokratiklik prinsipləri əsas tutulmaqla, Azərbaycan Respublikasının “Təhsil haqqında”, “Publik hüquqi şəxslər haqqında”, “Məktəbəqədər təhsil haqqında” qanunlarına və öz nizamnaməsinə uyğun olaraq idarə edilir.
 3.2. Xüsusi məktəbəqədər təhsil müəssisəsinin rəhbəri ali ixtisas təhsilinə və ya ali pedaqoji təhsilə (ali ixtisas təhsilinə üstünlük verilir) malik olan və təhsil sahəsində təcrübəsi olan şəxs təyin edilir.
-3.3. Dövlət xüsusi məktəbəqədər təhsil müəssisəsinə Azərbaycan Respublikası elm və təhsil nazirinin təyin etdiyi şəxs rəhbərlik edir.[^2]
+3.3. Dövlət xüsusi məktəbəqədər təhsil müəssisəsinə Azərbaycan Respublikası elm və təhsil nazirinin təyin etdiyi şəxs rəhbərlik edir.[^9]
 3.4. Bələdiyyənin təsis etdiyi xüsusi məktəbəqədər təhsil müəssisəsinə rəhbərliyi bələdiyyə tərəfindən, özəl xüsusi məktəbəqədər təhsil müəssisəsinə rəhbərliyi isə həmin təhsil müəssisəsinin təsisçisi (təsisçiləri) tərəfindən təyin edilmiş şəxs həyata keçirir.
 3.5. Xüsusi məktəbəqədər təhsil müəssisəsinin rəhbərinin səlahiyyətləri onun nizamnaməsi ilə müəyyən edilir.
 3.6. Xüsusi məktəbəqədər təhsil müəssisəsinin idarə olunmasında demokratikliyi, kollegiallığı və şəffaflığı təmin etmək məqsədi ilə müəssisədə ictimai əsaslarla özünüidarə orqanları (ümumi yığıncaq, pedaqoji şura, himayəçilər və qəyyumlar şurası, valideynlər şurası) yaradılır.
@@ -71,8 +71,8 @@ mürəkkəb çatışmazlıqları olan uşaqlar | - | 6
 3.9. Bələdiyyə və özəl xüsusi məktəbəqədər təhsil müəssisələrində ali idarəetmə orqanı həmin təhsil müəssisələrinin nizamnaməsi ilə müəyyən olunur.
 4. Xüsusi məktəbəqədər təhsilin infrastrukturu, maddi-texniki və tədris bazası
 4.1. Standartların yerinə yetirilməsini təmin etmək və korreksiyaedici təlim-tərbiyəni həyata keçirmək məqsədilə xüsusi məktəbəqədər təhsil müəssisələrində əlverişli infrastruktur və zəruri maddi-texniki və tədris bazası yaradılır.
-4.2. Xüsusi məktəbəqədər təhsilin infrastrukturuna təhlükəsiz təhsil şəraiti, peşəkar pedaqoji (korreksiyaedici) kadrlarla təminat, Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 3 avqust tarixli 171 nömrəli qərarı ilə təsdiq edilmiş “Təhsil müəssisələrinin tikintisinə, maddi-texniki təchizatına dair vahid normalar, ümumi sanitariya-gigiyena tələbləri, şagird yerləri ilə təminat normativləri”nə cavab verən binalar (yardımçı bina), həyətyanı sahə, sadə idman qurğuları, rabitə, su, istilik, elektrik sistemləri, bərpa olunan enerji mənbələri, internet xidməti, sağlamlıq imkanları məhdud olan uşaqlar üçün müvafiq şərait (liftlər, panduslar, divarboyu tutacaqlar və s.) daxildir.[^3]
-4.3. Xüsusi məktəbəqədər təhsil müəssisəsinin maddi-texniki bazasına qrup, yataq və oyun otaqları, uşaq mebelləri, musiqi və idman zalları, metodiki kabinet, tibb otağı, tibb avadanlıqları, izolyator, yeməkxana, mətbəx, mətbəx avadanlıqları, qida anbarı, yumşaq inventar anbarı, camaşırxana daxildir.[^4]
+4.2. Xüsusi məktəbəqədər təhsilin infrastrukturuna təhlükəsiz təhsil şəraiti, peşəkar pedaqoji (korreksiyaedici) kadrlarla təminat, Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 3 avqust tarixli 171 nömrəli qərarı ilə təsdiq edilmiş “Təhsil müəssisələrinin tikintisinə, maddi-texniki təchizatına dair vahid normalar, ümumi sanitariya-gigiyena tələbləri, şagird yerləri ilə təminat normativləri”nə cavab verən binalar (yardımçı bina), həyətyanı sahə, sadə idman qurğuları, rabitə, su, istilik, elektrik sistemləri, bərpa olunan enerji mənbələri, internet xidməti, sağlamlıq imkanları məhdud olan uşaqlar üçün müvafiq şərait (liftlər, panduslar, divarboyu tutacaqlar və s.) daxildir.[^10]
+4.3. Xüsusi məktəbəqədər təhsil müəssisəsinin maddi-texniki bazasına qrup, yataq və oyun otaqları, uşaq mebelləri, musiqi və idman zalları, metodiki kabinet, tibb otağı, tibb avadanlıqları, izolyator, yeməkxana, mətbəx, mətbəx avadanlıqları, qida anbarı, yumşaq inventar anbarı, camaşırxana daxildir.[^11]
 4.4. Xüsusi məktəbəqədər təhsilin tədris bazasına xüsusi metodik ədəbiyyat, məşğələ cədvəli, əyani vəsaitlər, masaüstü oyunlar, didaktik, nümayişetdirici və paylayıcı materiallar, ekoloji cəhətdən təhlükəsiz oyuncaqlar, sağlamlıq imkanları məhdud olan uşaqların kateqoriyalarına uyğun xüsusi texniki təlim vasitələri (eşitmə, görmə aparatları və s.), əşyalar və süjetli şəkillərdən ibarət illüstrasiyalar, şeir və yanıltmacların səsləndirilməsi üçün oyuncaqlar, səslərin düzgün tələffüzü üçün illüstrasiyalı materiallar, uşaq bədii ədəbiyyatı, kiçik musiqi alətləri, fizioterapiya otağı daxildir.
 5. Xüsusi məktəbəqədər təhsil müəssisəsində təhsil prosesinin iştirakçıları
 5.1. Xüsusi məktəbəqədər təhsil prosesinin iştirakçıları aşağıdakılardır:
@@ -176,12 +176,20 @@ aşağıdakı məqsədlərlə aparılır:
 3. 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 aprel 2022-ci il, № 79, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 404)
 4. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 5. 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 80)
+6. 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 11 sentyabr 2024-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1067)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 noyabr 2020-ci il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.1.1-ci yarımbəndində “qüsurların” sözü “pozuntuların” sözü ilə əvəz edilmişdir.
-[^2]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 3.3-cü bəndi yeni redaksiyada verilmişdir.
+[^2]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.2.7-ci və 2.2.8-ci yarımbəndlərində “əqli cəhətdən geri qalan” sözləri “əqli geriliyi olan” sözləri ilə əvəz edilmişdir.
+[^3]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.3-cü bəndin ikinci abzasında “kor” sözü “görmə qabiliyyəti tam məhdud olan” sözləri ilə əvəz edilmişdir.
+[^4]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.3-cü bəndin üçüncü abzasında “zəifgörən, çəpgöz” sözləri “görmə qabiliyyəti qismən məhdud olan, çəpgözlüyü olan” sözləri ilə əvəz edilmişdir.
+[^5]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.3-cü bəndin dördüncü abzasında “kar” sözü “eşitmə qabiliyyəti tam məhdud olan” sözləri ilə əvəz edilmişdir.
+[^6]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.3-cü bəndin beşinci abzasında “zəifeşidən” sözü “eşitmə qabiliyyəti qismən məhdud olan” sözləri ilə əvəz edilmişdir.
+[^7]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.3-cü bəndin yeddinci abzasında “kəkələyən” sözü “qeyri-iradi nitq pozuntusu olan” sözləri ilə əvəz edilmişdir.
+[^8]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 2.3-cü bəndin doqquzuncu abzasında “əqli cəhətdən geri qalan” sözləri “əqli geriliyi olan” sözləri ilə əvəz edilmişdir.
+[^9]: 15 aprel 2022-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 3.3-cü bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.3. Yerli icra hakimiyyəti orqanlarının tabeliyində olan dövlət xüsusi məktəbəqədər təhsil müəssisəsinə yerli icra hakimiyyəti orqanının təyin etdiyi şəxs rəhbərlik edir.
     21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 3.3-cü bəndində “təhsil” sözü “elm və təhsil” sözləri ilə əvəz edilmişdir.
-[^3]: 1 noyabr 2021-ci il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 4.2-ci bəndində “alternativ” sözü “bərpa olunan” sözləri ilə əvəz edilmişdir.
-[^4]: 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 4.3-cü bəndində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^10]: 1 noyabr 2021-ci il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 4.2-ci bəndində “alternativ” sözü “bərpa olunan” sözləri ilə əvəz edilmişdir.
+[^11]: 12 yanvar 2024-cü il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan məktəbəqədər yaşlı uşaqların təhsilinin dövlət standartları”nın 4.3-cü bəndində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
