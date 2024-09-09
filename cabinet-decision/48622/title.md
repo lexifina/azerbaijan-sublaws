@@ -119,19 +119,25 @@ Sıra №-si | Qurumun adı
 8. | “Azərenerji” Açıq Səhmdar Cəmiyyəti
 9. | “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyəti
 10. | Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi
-11. | Qarabağ İqtisadi Rayonunda Bərpa, Tikinti və İdarəetmə Xidməti
-12. | Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı Bərpa, Tikinti və İdarəetmə Xidməti[^3]
-13. [^4] | Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidməti
-14. [^5] | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan Regional Su Meliorasiya Xidməti
+11. | Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^3]
+12. | Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^4]
+13. | Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^5]
+14. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan Regional Su Meliorasiya Xidməti[^6]
+15. | Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^7]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 29 dekabr 2022-ci il, “Xalq” qəzeti, 30 dekabr 2022-ci il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1557)
 2. 1 iyun 2023-cü il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2023-cü il, “Xalq” qəzeti, 4 iyun 2023-cü il, № 117, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 839)
 3. 2 dekabr 2023-cü il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 dekabr 2023-cü il, “Xalq” qəzeti, 5 dekabr 2023-cü il, № 265, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1765)
-4. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44)
+4. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 229)
+5. 6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Xalq” qəzeti, 13 sentyabr 2024-cü il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1066)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 iyun 2023-cü il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”nin 1.3-cü bəndində “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxsdir” sözləri “İnnovasiyalar Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətdir” sözləri ilə əvəz edilmişdir.
 [^2]: 20 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nın 7-ci hissədə “Azərsu” Açıq Səhmdar Cəmiyyəti” sözləri “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” sözləri ilə əvəz edilmişdir.
-[^3]: 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə - “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 11-ci və 12-ci sətirlər əlavə edilmişdir.
-[^4]: 2 dekabr 2023-cü il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 13-cü sətir əlavə edilmişdir.
-[^5]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 14-cü sətir əlavə edilmişdir.
+[^3]: 6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nın 11-ci hissəsində “Qarabağ İqtisadi Rayonunda” sözləri “Ağdam, Füzuli və Xocavənd rayonlarında” sözləri ilə əvəz edilmişdir.
+[^4]: 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə - “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 11-ci və 12-ci sətirlər əlavə edilmişdir.
+    6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nın 12-ci hissəsində “Şərqi Zəngəzur İqtisadi Rayonunda 1 saylı” sözləri “Cəbrayıl, Qubadlı və Zəngilan rayonlarında” sözləri ilə əvəz edilmişdir.
+[^5]: 2 dekabr 2023-cü il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 13-cü sətir əlavə edilmişdir.
+    6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nın 13-cü hissəsində “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
+[^6]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 14-cü sətir əlavə edilmişdir.
+[^7]: 6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 15-ci hissə əlavə edilmişdir.
