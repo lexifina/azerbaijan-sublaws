@@ -25,7 +25,7 @@ Razılaşdırılmışdır: 1. Ekologiya və Təbii Sərvətlər Nazirliyinin ər
 _________________________________________ İcraçının vəzifəsi, soyadı, telefon nömrəsi | ____________________________________ Rəhbərin adı, soyadı, imzası
 “ ___” ____________ 201_____ il
  | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 119/11 “29” oktyabr 2013-cü il Sədr ________________ Arif Vəliyev
-“Tibbi tullantıların əmələ gəlməsi və hərəkətinə dair” 1-tibbi tullantılar №-li illik rəsmi statistika hesabatı formasının doldurulması dair
+“Tibbi tullantıların əmələ gəlməsi və hərəkətinə dair” 1-tibbi tullantılar №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair
 GÖSTƏRİŞ
 “Tibbi tullantıların əmələ gəlməsi və hərəkətinə dair” 1-tibbi tullantılar №-li illik rəsmi statistika hesabatı forması (bundan sonra – hesabat forması) mülkiyyət formasından asılı olmayaraq bütün tibb müəssisələri tərəfindən tərtib edilir və yanvar ayının 31-dək Səhiyyə Nazirliyinin ərazi üzrə Gigiyena və Epidemiologiya mərkəzinə və Ekologiya və Təbii Sərvətlər Nazirliyinin ərazi üzrə şöbəsinə təqdim edilir. Səhiyyə Nazirliyi isə icmal hesabatı mart ayının 5-dək Dövlət Statistika Komitəsinə təqdim edir.
 Hesabat formasında əks etdirilən tibbi tullantıların miqdarı onda bir dəqiqliklə, kiloqramla göstərilməlidir.
@@ -34,10 +34,10 @@ Profilindən və çarpayı sayından asılı olmayaraq müalicə-profilaktika m�
 A sinfi - müalicə-profilaktika müəssisələrinin təhlükəsiz tullantıları. Buraya daxildir:
 - yoluxucu xəstəliklər xəstəxanaları və xəstələrin bioloji mayeləri ilə təmasda olmayan, eləcə də qeyri-toksiki tullantılar;
 - yoluxucu xəstəliklər xəstəxanaları və vərəm əleyhinə müəssisələr (şöbələr) istisna olmaqla, bütün müalicə-profilaktika müəssisələrinin qida tullantıları;
-- mebel, inventar, tərkibində toksik elementlər olmayan və işləməyən diaqnostika avadanlıqları;
+- mebel, inventar, tərkibində toksik elementlər olmayan və işləməyən diaqnostik tibb vasitələri;[^1]
 - yoluxmamış kağız, tikinti və s. bu kimi tullantılar.
 B sinfi - müalicə-profilaktika müəssisələrinin təhlükəli tullantıları. Buraya daxildir:
-- potensial yoluxucu xəstələrlə təmasda olmuş tullantılar, ifrazat, o cümlədən qanla çirklənmiş materiallar və alətlər;
+- potensial yoluxucu xəstələrlə təmasda olmuş tullantılar, ifrazat, o cümlədən qanla çirklənmiş tibb vasitələri;[^2]
 - patoloqo-anatomik tullantılar, xəstələrin üzvü (bədən üzvləri, toxumalar və s.), cərrahiyə tullantıları;
 - qida qalıqları da daxil olmaqla, yoluxucu xəstəliklər şöbələrinin bütün tullantıları;
 - 3-cü və 4-cü qrup patogen mikroorqanizmlərlə işləyən mikrobioloji laboratoriyaların tullantıları;
@@ -51,10 +51,10 @@ D sinfi - müalicə-profilaktika müəssisələrinin tərkibinə görə sənaye 
 - sitostatiklər və digər kimyəvi preparatlar;
 - tərkibində civə olan əşya, cihaz və avadanlıqlar.
 Hesabat formasının C sütununda tibbi tullantıların Bazel Konvensiyası üzrə kodu göstərilir:
-H6.1 – Zəhərli (toksiki) maddələr. İnsan orqanizminə dəri, həzm orqanları və nəfəs yolları ilə düşməklə, onun sağlamlığına mənfi təsir göstərən, onu ciddi zədələyən və ya ölümünə səbəb olan maddələr və tullantılar. Civə və onun birləşmələri, müddəti keçmiş dərmanlar və digər əczaçılıq maddələri belə maddələrə aiddir.
+H6.1 – Zəhərli (toksiki) maddələr. İnsan orqanizminə dəri, həzm orqanları və nəfəs yolları ilə düşməklə, onun sağlamlığına mənfi təsir göstərən, onu ciddi zədələyən və ya ölümünə səbəb olan maddələr və tullantılar. Civə və onun birləşmələri, yararlılıq müddəti bitmiş dərman və tibb vasitələri belə maddələrə aiddir.[^3]
 H6.2 – Yoluxucu materiallar. Tərkibində canlı mikroorqanizmlər və ya onların toksinləri olan, insanlarda xəstəlik törətməsi müəyyən olunmuş və ya güman edilən maddələr və tullantılar.
 Y1 – Müalicə-profilaktika müəssisələrində xəstələrə tibbi qulluq nəticəsində əmələ gələn tibbi tullantılar;
-Y3 – Farmasevtika məhsullarının, dərman və preparatların tullantıları.
+Y3 – Dərman və tibb vasitələrinin tullantıları.[^4]
 Beləliklə, C sütunu doldurularkən 4 koddan istifadə olunur və eyni zamanda nəzərə alınmalıdır ki, H6.1 və H6.2 kodları B, C və D siniflərinə, Y1 kodu – A, B, C və D siniflərinə, Y3 isə yalnız D sinfinə aid ola bilər.
 1-ci sütunda əvvəlki illərdən yığılıb qalmış tullantılar nəzərə alınmaqla, hesabat ilinin əvvəlinə müalicə-profilaktika müəssisələrinin öz ərazisində, həm də onun tabeliyindəki digər yerlərdə mövcud olan tibbi tullantıların miqdarı göstərilir.
 2-ci sütunda hesabat ili ərzində müalicə-profilaktika müəssisələrində yaranmış tullantıların miqdarı qeyd olunur.
@@ -67,3 +67,11 @@ süt.7 = süt.1 + süt.2 - süt.3 - süt.4 + süt.5
 Bu göstəricini hesabat ilinin əvvəlinə müəssisədə mövcud olan, hesabat ilində müəssisədə əmələ gələn və digər müəssisə və təşkilatlardan daxil olan tullantıların cəmindən tamamilə zərərsizləşdirilən və digər müəssisələrə verilən tullantıların miqdarını çıxmaqla hesablamaq lazımdır.
 Hesabat forması onun düzgün tərtib edilməsinə və göstərilmiş müddətdə müvafiq ünvana göndərilməsinə görə məsuliyyət daşıyan tibb müəssisəsinin rəhbəri tərəfindən imzalanır.
 Hesabat forması mütləq Ekologiya və Təbii Sərvətlər Nazirliyinin ərazi üzrə şöbəsi və Səhiyyə Nazirliyinin ərazi üzrə Gigiyena və Epidemiologiya mərkəzi ilə razılaşdırılmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Tibbi tullantıların əmələ gəlməsi və hərəkətinə dair” 1-tibbi tullantılar №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in beşinci hissəsinin dördüncü abzasında “diaqnostika avadanlıqları” sözləri “diaqnostik tibb vasitələri” sözləri ilə əvəz edilmişdir.
+[^2]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Tibbi tullantıların əmələ gəlməsi və hərəkətinə dair” 1-tibbi tullantılar №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in altıncı hissəsinin ikinci abzasında “materiallar və alətlər” sözləri “tibb vasitələri” sözləri ilə əvəz edilmişdir.
+[^3]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Tibbi tullantıların əmələ gəlməsi və hərəkətinə dair” 1-tibbi tullantılar №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in onuncu hissəsinin üçüncü cümləsində “müddəti keçmiş dərmanlar və digər əczaçılıq maddələri” sözləri “yararlılıq müddəti bitmiş dərman və tibb vasitələri” sözləri ilə əvəz edilmişdir.
+[^4]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Tibbi tullantıların əmələ gəlməsi və hərəkətinə dair” 1-tibbi tullantılar №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in on üçüncü hissəsində “Farmasevtika məhsullarının, dərman və preparatların” sözləri “Dərman və tibb vasitələrinin” sözləri ilə əvəz edilmişdir.

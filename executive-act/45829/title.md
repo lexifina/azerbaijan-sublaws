@@ -245,7 +245,7 @@ Piylənmə | E66.0-E66.9 | k | 107
 q | 108
 o cümlədən: energetik resursların artıq miqdarda daxil olması nəticəsində meydana çıxan piylənmə | E66.0- | k | 109
 q | 110
-dərman maddələrinin qəbulu ilə əlaqədar meydana çıxan piylənmə | E66.1 | k | 111
+dərman vasitələrinin qəbulu ilə əlaqədar meydana çıxan piylənmə[^1] | E66.1 | k | 111
 q | 112
 Digər və dəqiqləşdirilməmiş endokrin xəstəliklər | E34.0-E34.9 | k | 113
 q | 114
@@ -288,3 +288,8 @@ Qeyd: Bakı şəhəri üzrə 0-18 yaş qrup şəkərli diabet xəstələrin disp
 2001 saylı cədvəldə endokrin xəstəliyi olub, ikincili olaraq vərəmlə xəstələnən xəstələrin sayı göstərilməlidir.
 2002 saylı cədvəldə isə Endokrin xəstəliyi olub hamilə olan qadınların sayı göstərilməlidir.
 Qeyd: Hamiləlik, doğuş və zahılıq zamanı qlükozuriya olduqda bu göstəricilər 1003 saylı cədvəlin 6-cı sırasında göstərilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Endokrin xəstəliklərinə nəzarət haqqında” 16 №-li illik rəsmi statistika hesabatı formasının “2000 Digər endokrin xəstəliklər” cədvəlinin “dərman maddələrinin qəbulu ilə əlaqədar meydana çıxan piylənmə” sətrində “dərman maddələrinin” sözləri “dərman vasitələrinin” sözləri ilə əvəz edilmişdir.

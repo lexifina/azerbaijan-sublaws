@@ -182,10 +182,10 @@ A | B
 47.00.71.90 | Sair geyimin pərakəndə satışı
 47.00.72 | Ayaqqabının pərakəndə satışı
 47.00.73.00 | Dəridən hazırlanan məmulatların və yol ləvazimatlarının pərakəndə satışı
-47.00.74.10 | Dərmanların pərakəndə satışı
+47.00.74.10 | Dərman vasitələrinin pərakəndə satışı[^2]
 47.00.74.20 | Sarğı materiallarının pərakəndə satışı
-47.00.74.90 | Sair əczaçılıq mallarının pərakəndə satışı
-47.00.75.00 | Tibbi və ortopediya mallarının pərakəndə satışı
+47.00.74.90 | Sair əczaçılıq məhsullarının pərakəndə satışı
+47.00.75.00 | Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının pərakəndə satışı
 47.00.76.00 | Kosmetika məmulatının və tualet ləvazimatlarının pərakəndə satışı
 47.00.77.00 | Güllərin, bitkilərin və toxumların pərakəndə satışı
 47.00.78.00 | Gübrələrin və aqrokimyəvi məhsulların pərakəndə satışı
@@ -266,8 +266,8 @@ A | B
 46.44.11.00 | Şüşə, çini və saxsıdan olan məmulatların topdan satışı
 46.44.12.00 | Təmizləyici vasitələrin topdan satışı
 46.45.10.00 | Ətriyyat və kosmetikanın topdan satışı
-46.46.11.00 | Əczaçılıq mallarının və preparatlarının topdan satışı
-46.46.12.00 | Cərrahiyyə, tibb və ortopediya alətlərinin və cihazlarının topdan satışı
+46.46.11.00 | Əczaçılıq məhsullarının və dərman vasitələrinin topdan satışı[^3]
+46.46.12.00 | Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının topdan satışı
 46.47.11 | Məişət mebelinin topdan satışı
 46.47.12.00 | İşıqlandırma avadanlığının topdan satışı
 46.47.13.00 | Xalı və xalçaların topdan satışı
@@ -369,7 +369,7 @@ Hesabat formasının I bölməsində hesabatı təqdim edən statistik vahidin h
 5-ci sətirdə ƏDV və aksiz vergisi daxil olmaqla hesabat dövrünün sonuna statistik vahidin topdansatış ticarət şəbəkəsində mal ehtiyatlarının qalığı göstərilir.
 6-cı sətirdə ƏDV və aksiz vergisi daxil olmaqla əhaliyə göstərilmiş ödənişli xidmətlərin dəyəri, 6.1-ci sətirdə isə əhaliyə göstərilmiş ödənişli xidmətlərə görə elektron ödəmələrin dəyəri göstərilir.
 II bölmə. Satılmış malların və göstərilmiş xidmətlərin strukturu
-Bu bölmədə statistik vahidin hesabat dövründə satdığı malların və göstərdiyi xidmətlərin bölgüsü yazılır. Mal və xidmətlərin bölgüsü Dövlət Statistika Komitəsinin 2018-ci il 31 oktyabr tarixli 9/2 nömrəli kollegiya qərarı ilə təsdiq edilmiş və Azərbaycan Standartlaşdırma İnstitutunun 2018-ci il 12 dekabr tarixli 053 qeydiyyat nömrəsi ilə Standartlaşdırma üzrə normativ sənədlərin Dövlət Fonduna daxil edilmiş “Məhsul Növləri Təsnifatı” əsasında tərtib edilərək hesabat formasına əlavə edilmiş siyahıya uyğun aparılır.[^2]
+Bu bölmədə statistik vahidin hesabat dövründə satdığı malların və göstərdiyi xidmətlərin bölgüsü yazılır. Mal və xidmətlərin bölgüsü Dövlət Statistika Komitəsinin 2018-ci il 31 oktyabr tarixli 9/2 nömrəli kollegiya qərarı ilə təsdiq edilmiş və Azərbaycan Standartlaşdırma İnstitutunun 2018-ci il 12 dekabr tarixli 053 qeydiyyat nömrəsi ilə Standartlaşdırma üzrə normativ sənədlərin Dövlət Fonduna daxil edilmiş “Məhsul Növləri Təsnifatı” əsasında tərtib edilərək hesabat formasına əlavə edilmiş siyahıya uyğun aparılır.[^4]
 Bölmənin “A” sütununda mal və xidmət növlərinin kodu, “B” sütununda adı yazılır.
 “C” sütununda satışın pərakəndə və ya topdansatış qaydada həyata keçirildiyini, habelə xidmət göstərilməsini müəyyən etmək məqsədilə aşağıdakı şərti kodlardan istifadə edilir: xidmətlər üzrə - “60”, pərakəndə satış üzrə - “70”, topdansatış üzrə - “80”.
 1-ci və 2-ci sütunlarda satılmış malların və göstərilmiş xidmətlərin mal və xidmət növləri üzrə dəyəri göstərilir.
@@ -379,7 +379,10 @@ I bölmənin 1-ci sütunu üzrə: 1) 3-cü sətrin məlumatı II bölmənin 3-c�
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 iyul 2020-ci il tarixli 16/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007221614, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2020-ci il)
 2. 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+3. 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı fоrmаsının əlavəsində - “Pərakəndə satış üzrə malların siyahısı” cədvəlinin “ƏRZAQ MALLARI üzrə” hissəsinin “47.00.22.12” kod üzrə sətrində “yeyinti” sözü “qida” sözü ilə, “47.00.23.00” kod üzrə sətrində “hazır yeyinti məhsullarının və pəhriz ərzaq” sözləri “qida məhsullarının və tibbi məqsədli qida” sözləri ilə, “47.00.24.90” kod üzrə sətrində “ərzaq” sözü “qida” sözü ilə, “Topdansatış üzrə malların siyahısı” cədvəlinin “ƏRZAQ MALLARI üzrə” hissəsinin “46.33.13.00” kod üzrə sətrində “Yeyinti yağ” sözləri “Qida yağı” sözləri ilə, “46.38.21.00” kod üzrə sətrində “ərzaq məhsullarının və pəhriz ərzaq” sözləri “qida məhsullarının və tibbi məqsədli qida” sözləri ilə, “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “46.69.14.00” kod üzrə sətrində “Yeyinti məhsullarının, içkilərin” sözləri “Qida məhsullarının” sözləri ilə əvəz edilmişdir.
-[^2]: 22 iyul 2020-ci il tarixli 16/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007221614, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2020-ci il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahat” bölməsinin “II bölmə. Satılmış malların və göstərilmiş xidmətlərin strukturu” hissəsinin birinci abzasının ikinci cümləsindən “normativ sənədlərin” sözləri çıxarılmışdır.
+[^2]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Pərakəndə satış üzrə malların siyahısı” cədvəlinin “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “47.00.74.10” kod üzrə sətrində “Dərmanların” sözü “Dərman vasitələrinin” sözləri ilə, “47.00.74.90” kod üzrə sətrində “mallarının” sözü “məhsullarının” sözü ilə, “47.00.75.00” kod üzrə sətrində “Tibbi və ortopediya mallarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
+[^3]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Topdansatış üzrə malların siyahısı” cədvəlinin “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “46.46.11.00” kod üzrə sətrində “mallarının və preparatlarının” sözləri “məhsullarının və dərman vasitələrinin” sözləri ilə, “46.46.12.00” kod üzrə sətrində “Cərrahiyyə, tibb və ortopediya alətlərinin və cihazlarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
+[^4]: 22 iyul 2020-ci il tarixli 16/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007221614, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2020-ci il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahat” bölməsinin “II bölmə. Satılmış malların və göstərilmiş xidmətlərin strukturu” hissəsinin birinci abzasının ikinci cümləsindən “normativ sənədlərin” sözləri çıxarılmışdır.
