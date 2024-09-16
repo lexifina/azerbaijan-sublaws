@@ -128,14 +128,14 @@ Sair qısamüddətli öhdəliklər
 Cəmi qısamüddətli öhdəliklər
 Cəmi öhdəliklər
 Cəmi xalis aktivlər (kapital) və öhdəliklər
-Rəhbər | ____________________________________________ |  | _________________
+Rəhbər | ___________________________________________ |  | _________________
  | (soyadı, adı və atasının adı) |  | (imza)
-Baş mühasib | __________________________________________ |  | _________________
+Baş mühasib | _______________________________________ |  | _________________
  | (soyadı, adı və atasının adı) |  | (imza)
 M.Y.
  |  |  | “____” ____________ 20 ____il
  |  |  | “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”na 2 nömrəli əlavə
- | Maliyyə fəaliyyətinin nəticələri haqqında hesabat 31 dekabr 20 _______ il tarixinə
+ | Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat[^1] 31 dekabr 20 _______ il tarixinə
  |  |  |  |  | 2 nömrəli Forma
 VÖEN | /
 Siyasi partiyanın adı_________________________________________________________________
@@ -162,9 +162,14 @@ kreditlər üzrə faizlər
 fərdi xərclər
 sair xərclər
 ümumi mənfəət (zərər)
-Rəhbər | ____________________________________________ |  | _________________
+Rəhbər | ___________________________________________ |  | _________________
  | (soyadı, adı və atasının adı) |  | (imza)
-Baş mühasib | __________________________________________ |  | _________________
+Baş mühasib | ______________________________________ |  | _________________
  | (soyadı, adı və atasının adı) |  | (imza)
 M.Y.
  |  |  | “____” ____________ 20 ____il
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 sentyabr 2024-cü il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 sentyabr 2024-cü il, “Xalq” qəzeti, 20 sentyabr 2024-cü il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1086)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 sentyabr 2024-cü il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”na 2 nömrəli əlavə - “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın adında “Maliyyə” sözü “Maliyyə-təsərrüfat” sözləri ilə əvəz edilmişdir.
