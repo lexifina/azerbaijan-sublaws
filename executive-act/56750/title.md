@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 AZƏRBAYCAN RESPUBLİKASI
 DÖVLƏT ŞƏHƏRSALMA VƏ ARXİTEKTURA KOMİTƏSİNİN
 KOLLEGİYASI
@@ -513,7 +514,7 @@ Boylerlər; su kəməri və kanalizasiya nasosxanaları; ventilyasiya və havan�
 2. Avtodayanacaqlar;
 3. Birinci mərtəbədən xaricə çıxışı olan vestibül; qarderoblar, ayaqyolular, əlüzyuyanlar; tütün çəkmək üçün otaqlar; soyunub-geyinmə otaqları və saunalardakı duş otaqları; qadınların şəxsi gigiyena kabinələri;
 4. Yardımçı otaqlar və anbar otaqları (tezalışan və yanar mayelərin saxlanması üçün olan otaqlardan başqa);
-5. Ticarət sahəsi 400 m² –dək olan ərzaq və qeyri-ərzaq mallarının ticarət köşkləri məkanları;
+5. Ticarət sahəsi 400 m² –dək olan qida və qeyri-qida məhsullarının ticarət köşkləri məkanları;[^1]
 6. Yeməkxanalar, bufetlər, qida qəbulu otaqları;
 7. Layihə institutlarının maket emalatxanaları, binaların mühəndis xidməti emalat-xanaları;
 8. Radio qovşaqlar; laboratoriyalar; qapalı televiziya sistemləri üçün otaqlar.
@@ -545,3 +546,8 @@ MÜNDƏRİCAT
 Əlavə 3. Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin və büdcə təşkilatlarının inzibati binalarında otaqların sahələri üçün yolverilən maksimal ölçülər ..................................................................................... | 24
 Əlavə 4. Məhkəmə və prokurorluq orqanlarının inzibati binalarında otaqların sahələrinin tövsiyə olunan maksimal ölçüləri .......................................................... | 25
 Əlavə 5. İdarə və təşkilatların zirzəmi və kürsülük mərtəbələrində yerləşdirilməsinə yol verilən otaqlarının siyahısı ................................................................................ | 26
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 08 sentyabr 2024-cü il tarixli 3-35/3-2-4/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409085324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 08 sentyabr 2024-cü il tarixli 3-35/3-2-4/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409085324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2024-cü il) ilə “İdarə və təşkilatlar üçün binalar və otaqlar. Layihələndirmə normaları”nın Əlavə 5 - “İdarə və təşkilatların zirzəmi və kürsülük mərtəbələrində yerləşdirilməsinə yol verilən otaqlarının siyahısı”nın “1-ci yeraltı (zirzəmi) mərtəbələr:” hissəsinin 5-ci bəndində “ərzaq və qeyri-ərzaq mallarının” sözləri “qida və qeyri-qida məhsullarının” sözləri ilə əvəz edilmişdir.

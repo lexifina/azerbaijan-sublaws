@@ -1,0 +1,12 @@
+body lang=RU link="#0563C1" vlink="#954F72" style='tab-interval:36.0pt'>
+AZƏRBAYCAN RESPUBLİKASI
+DÖVLƏT ŞƏHƏRSALMA VƏ ARXİTEKTURA KOMİTƏSİNİN
+KOLLEGİYASI
+QƏRAR № 3-35/3-2-4/2024
+Bakı şəhəri | “08” sentyabr 2024-cü il
+Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin 2024-cü il 5 aprel tarixli 3-35/3-2-2/2024 nömrəli Kollegiya Qərarı ilə təsdiq edilmiş “İdarə və təşkilatlar üçün binalar və otaqlar. Layihələndirmə normaları”nda dəyişiklik edilməsi haqqında
+“Qida təhlükəsizliyi haqqında” Azərbaycan Respublikasının 2022-ci il 5 may tarixli 523-VIQ nömrəli Qanununun icrası ilə əlaqədar Azərbaycan Respublikasının bəzi qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 5 mart tarixli 1108-VIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 29 aprel tarixli 47 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 16 may tarixli 263s nömrəli Sərəncamının 2-ci hissəsinin icrasını təmin etmək məqsədilə və Azərbaycan Respublikası Prezidentinin 2007-ci il 9 noyabr tarixli 647 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi haqqında Əsasnamə”nin 17-1.6-cı bəndini rəhbər tutaraq Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyası qərara alır:
+1. Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin 2024-cü il 5 aprel tarixli 3-35/3-2-2/2024 nömrəli Kollegiya Qərarı ilə təsdiq edilmiş “İdarə və təşkilatlar üçün binalar və otaqlar. Layihələndirmə normaları”nın Əlavə 5 - “İdarə və təşkilatların zirzəmi və kürsülük mərtəbələrində yerləşdirilməsinə yol verilən otaqlarının siyahısı”nın “1-ci yeraltı (zirzəmi) mərtəbələr:” hissəsinin 5-ci bəndində “ərzaq və qeyri-ərzaq mallarının” sözləri “qida və qeyri-qida məhsullarının” sözləri ilə əvəz edilsin.
+2. Ümumi işlər və ictimaiyyətlə əlaqələr şöbəsinə (G.Əliyeva) və Hüquq şöbəsinə (N.Mehtiyev) tapşırılsın ki, bu Qərarın 1-ci hissəsi ilə edilmiş dəyişikliyin Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün 3 (üç) gün müddətində Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilməsini təmin etsin.
+3. Bu Qərarın icrasına nəzarət Komitənin sədr müavini D.Dövlətxanova həvalə edilsin.
+Kollegiyanın sədri | Anar Quliyev
