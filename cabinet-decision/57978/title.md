@@ -1,0 +1,11 @@
+İşəgötürənlər tərəfindən əmək müqavilələrinin elektron sənəd formasına keçirilməsi mərhələlərinin müəyyən edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Azərbaycan Respublikasının Əmək Məcəlləsində, Azərbaycan Respublikasının Vergi Məcəlləsində, Azərbaycan Respublikasının Cəzaların İcrası Məcəlləsində, “Təhqiqat, ibtidai istintaq, prokurorluq və məhkəmə orqanlarının qanunsuz hərəkətləri nəticəsində fiziki şəxslərə vurulmuş ziyanın ödənilməsi haqqında”, “Məcburi köçkünlərin və onlara bərabər tutulan şəxslərin sosial müdafiəsi haqqında”, “Gömrük orqanlarında xidmət haqqında Əsasnamə”nin təsdiq edilməsi barədə”, “Dövlət qulluğu haqqında”, “Azərbaycan Respublikasının daxili işlər orqanlarında xidmət keçmə haqqında Əsasnamənin təsdiq edilməsi barədə”, “Dövlət sosial sığorta sistemində fərdi uçot haqqında”, “İşsizlikdən sığorta haqqında” və “Məşğulluq haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 28 iyun tarixli 1195-VIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 12 avqust tarixli 176 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+Azərbaycan Respublikasının 2024-cü il 28 iyun tarixli 1195-VIQD nömrəli Qanunu qüvvəyə minənədək bağlanılmış qüvvədə olan əmək müqavilələrinin (əsas və əlavə şərtləri barədə məlumatlar tam daxil edilməklə) işəgötürənlər tərəfindən elektron sənəd formasına keçirilməsi mərhələləri aşağıdakı kimi müəyyən edilsin:
+1. Azərbaycan Respublikasının dövlət orqanları, dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslər, dövlət adından yaradılan publik hüquqi şəxslər olan işəgötürənlər üçün 2025-ci il 1 yanvaradək.
+2. İri, orta, kiçik və mikro sahibkarlıq subyekti olan, habelə sahibkarlıq subyekti olmayan işəgötürənlər üçün 2025-ci il 1 iyuladək.
+3. Ailə kəndli təsərrüfatları və ailə müəssisələrinin işəgötürənləri üçün 2026-cı il 1 yanvaradək.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 17 sentyabr 2024-cü il
+№ 425
