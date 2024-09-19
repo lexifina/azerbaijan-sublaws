@@ -19,7 +19,7 @@ QAYDALAR
 2.2. İnformasiya sahibi aşağıdakı hallarda sənədə malikdir:
 2.2.1. informasiya sahibində mövcud olan sənəd digər informasiya sahibinə məxsus deyilsə;
 2.2.2. digər informasiya sahibində mövcud olan sənəd informasiya sahibinə məxsusdursa.
-2.3. Sənəd “İcra hakimiyyəti orqanlarının, idarə, müəssisə və təşkilatların fəaliyyəti nəticəsində yaranan sənədlərin saxlanma müddətləri göstərilməklə nümunəvi Siyahısı”na müvafiq və arxiv sənədlərinin saxlanması tələblərinə uyğun olaraq xüsusi saxlama yerlərində saxlanılır.
+2.3. Sənəd “İcra hakimiyyəti orqanlarının, idarə, müəssisə və təşkilatların fəaliyyəti nəticəsində yaranan sənədlərin saxlanma müddətləri göstərilməklə nümunəvi Siyahısı”na müvafiq və arxiv sənədlərinin saxlanması tələblərinə uyğun olaraq xüsusi saxlama yerlərində saxlanılır.[^2]
 2.4. Xidməti istifadə üçün nəzərdə tutulan sənədlərin və (və ya) onların saxlandığı qovluğun üzərinə “Xidməti istifadə üçün” qeydi yazılır. Fərdi məlumatları əks etdirən sənədlərin və (və ya) onların saxlandığı qovluğun üzərində “Xidməti istifadə üçün. Fərdi məlumatlar” qeydi aparılır. Hər iki halda sənədlərin və (və ya) onların saxlandığı qovluğun üzərində məhdudiyyətin qüvvəyə mindiyi və qüvvədən düşdüyü tarix göstərilməlidir.
 2.5. Məxfi sənədlərin saxlanması müvafiq qanunvericiliklə tənzimlənir.
 3. SƏNƏDLƏRİN KOMPLEKTLƏŞDİRİLMƏSİ
@@ -35,9 +35,9 @@ QAYDALAR
 4.1.2. sənədlərin istifadə üçün verilməsinə nəzarət etmək;
 4.1.3. sənədlərin mövcudluğu və fiziki vəziyyətlərini yoxlamaq;
 4.1.4. xüsusi qiymətli sənədlər üçün sığorta və istifadə fondu yaratmaq.
-4.2. Sənədlər xüsusi qəfəslərdən, rəflərdən, seyflərdən, qutulardan, qovluqlardan və ya digər xüsusi vasitələrdən istifadə edilməklə mühafizə olunur.
+4.2. Sənədlər “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa və arxiv sənədlərinin mühafizəsi tələblərinə uyğun olaraq xüsusi qəfəslərdən, rəflərdən, seyflərdən, qutulardan, qovluqlardan və ya digər xüsusi vasitələrdən istifadə edilməklə mühafizə olunur.[^3]
 4.3. Sənədlərin mühafizəsi üçün optimal şərait yaratmaq məqsədilə sənədlər saxlanılan mühafizəxanalar yanğından mühafizə vasitələri və yanğın əleyhinə siqnalizasiya sistemləri ilə təchiz edilməli, orada optimal temperatur (rütubət) təmin edilməli və sanitar-gigiyena rejimi yaradan texniki vasitələrdən istifadə edilməlidir.
-4.4. Milli arxiv fonduna daxil olan arxiv sənədləri “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsində göstərilən müddətlər başa çatdıqdan sonra daimi mühafizə üçün müvafiq dövlət arxivlərinə təhvil verilir.
+4.4. Milli arxiv fonduna daxil olan arxiv sənədləri “Milli arxiv fondu haqqında” Azərbaycan Respublikası Qanununun 10-cu maddəsində göstərilən müddətlər başa çatdıqdan sonra Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 24 may tarixli 163 nömrəli Qərarı ilə təsdiq edilmiş “Arxiv fondu sənədlərinin daimi dövlət mühafizəsinə təhvil verilməsi qaydası”na uyğun olaraq daimi dövlət mühafizəsinə təhvil verilir.[^4]
 5. MƏSULİYYƏT
 İnformasiya sahibi malik olduğu sənədlərin bu Qaydalara uyğun saxlanmasının, komplektləşdirilməsinin və mühafizəsinin təşkilinə görə məsuliyyət daşıyır.
 Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 7 fevral tarixli 38 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
@@ -54,7 +54,7 @@ olan, ictimai vəzifələrin yerinə yetirilməsi nəticəsində yaradılan və 
 2.3.1. daxil olan, göndərilən və ya idarə daxilində hazırlanan sənədlər - daxil olduğu, göndərildiyi və ya idarə daxilində hazırlandığı gün;
 2.3.2. hüquqi aktlar - imzalandığı gün;
 2.3.3. müqavilələr - qüvvəyə mindiyi gün.
-2.4. Mühasibat uçotu sənədləri, təbrik məktubları, bildirişlər, memorandumlar, zəmanətlər, habelə iclaslar, müşavirələr, konfranslar və digər kütləvi tədbirlərin proqramları və ya belə tədbirlər haqqında məlumatlar, müxtəlif statistik hesabatlar sənədlərin reyestrində qeydə alınmır. [^2]
+2.4. Mühasibat uçotu sənədləri, təbrik məktubları, bildirişlər, memorandumlar, zəmanətlər, habelə iclaslar, müşavirələr, konfranslar və digər kütləvi tədbirlərin proqramları və ya belə tədbirlər haqqında məlumatlar, müxtəlif statistik hesabatlar sənədlərin reyestrində qeydə alınmır. [^5]
 2.5. Yazılı informasiya sorğusu üzrə reyestrə aşağıdakı məlumatlar daxil edilir:
 2.5.1. sorğuçunun adı və soyadı;
 2.5.2. sorğu hüquqi şəxs tərəfindən təqdim edildikdə - həmçinin hüquqi şəxsin adı;
@@ -98,7 +98,11 @@ sənədin növü (informasiya sorğusu, təklif, ərizə və şikayət, raport, 
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 noyabr 2016-cı il tarixli 471 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 noyabr 2016-cı il, № 258, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 11, maddə 1959)
 2. 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 sentyabr 2018-ci il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1938)
+3. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 noyabr 2016-cı il tarixli 471 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sənədlərin saxlanmasına, komplektləşdirilməsinə və mühafizəsinə dair Qaydalar”ın 1.3-cü bəndinin birinci cümləsinə (birinci halda) “şəxslər” sözündən sonra “(o cümlədən, publik hüquqi şəxslər)” sözləri əlavə edilmişdir.
-[^2]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sənədlərin reyestrinin yaradılması, saxlanması və vaxtaşırı yeniləşdirilməsi Qaydaları”nın 2.4-cü bəndinə “Mühasibat” sözündən sonra “uçotu” sözü əlavə edilmişdir.
+[^2]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sənədlərin saxlanmasına, komplektləşdirilməsinə və mühafizəsinə dair Qaydalar”ın 2.3-cü bəndi ləğv edilmişdir.
+[^3]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sənədlərin saxlanmasına, komplektləşdirilməsinə və mühafizəsinə dair Qaydalar”ın 4.2-ci bəndinə “Sənədlər” sözündən sonra “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa və arxiv sənədlərinin mühafizəsi tələblərinə uyğun olaraq” sözləri əlavə edilmişdir.
+[^4]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sənədlərin saxlanmasına, komplektləşdirilməsinə və mühafizəsinə dair Qaydalar”ın 4.4-cü bəndində “daimi mühafizə üçün müvafiq dövlət arxivlərinə” sözləri “Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 24 may tarixli 163 nömrəli Qərarı ilə təsdiq edilmiş “Arxiv fondu sənədlərinin daimi dövlət mühafizəsinə təhvil verilməsi qaydası”na uyğun olaraq daimi dövlət mühafizəsinə” sözləri ilə əvəz edilmişdir.
+[^5]: 22 sentyabr 2018-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sənədlərin reyestrinin yaradılması, saxlanması və vaxtaşırı yeniləşdirilməsi Qaydaları”nın 2.4-cü bəndinə “Mühasibat” sözündən sonra “uçotu” sözü əlavə edilmişdir.

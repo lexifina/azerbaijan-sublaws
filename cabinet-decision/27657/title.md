@@ -66,12 +66,12 @@ QAYDASI
 4.5. Məlumat vərəqəsi və ona əlavə olunan sənədlərin təsdiq edilmiş nüsxələri hər bir avtomobil yoluna aid reyestr qovluğunda saxlanılır. Qovluğa reyestr nömrəsi verilir və tərtib olunduğu tarix göstərilir. Məlumat vərəqəsində sənədlərin reyestr qovluğuna qoyulması haqqında tarix göstərilir. Bütün bu əməliyyatlar qeydiyyat jurnalında qeyd edilir.
 4.6. Avtomobil yolunun mülkiyyətçisinə, sahibinə sənədlərin qəbulu haqqında təsdiqedici sənəd verilir.
 4.7. Avtomobil yolları istismardan çıxarıldığı, bir neçə yerə bölündüyü və ya bir neçə yolun bir yol kimi birləşdirildiyi hallarda avtomobil yolunun köhnə indeks nömrələrinə uyğun qovluqlar bağlanılır və reyestr arxiv bölməsinə təhvil verilir. Reyestr qovluğunda qovluğun arxivə təhvil verilməsi haqqında sənədin əsası və tarixi göstərilir. Yerinə yetirilən əməliyyatlar qeydiyyat jurnalında da qeyd edilir.
-4.8. Reyestrin sənədləri daimi olaraq qorunmalıdır. Reyestrdən hər hansı bir sənədin götürülməsi və ya məhv edilməsi qadağandır. Reyestr qovluqlarının daimi saxlanılması üçün dövlət arxivlərinə verilməsi mövcud qanunvericiliyə uyğun aparılır.
+4.8. Reyestrin sənədləri daimi olaraq qorunmalıdır. Reyestrdən hər hansı bir sənədin götürülməsi və ya məhv edilməsi qadağandır. Reyestr qovluqları daimi mühafizə üçün dövlət arxivinə Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 24 may tarixli 163 nömrəli Qərarı ilə təsdiq edilmiş “Arxiv fondu sənədlərinin daimi dövlət mühafizəsinə təhvil verilməsi qaydası”na uyğun olaraq təhvil verilməlidir.[^1]
 4.9. Reyestr kənar şəxslərin daxil olması mümkün olmayan, məlumatların oğurlanmasının, korlanmasının, dəyişikliklər edilməsinin qarşısını almağa imkan verən xüsusi yerlərdə saxlanılır.
 4.10. Elektron daşıyıcılarda olan reyestr məlumatlarının itirilməsinin qarşısını almaq məqsədi ilə Azərbaycan Avtomobil Yolları Dövlət Agentliyi tərəfindən elektron daşıyıcılarda olan məlumatların ehtiyat surətləri yaradılır və xüsusi yerlərdə saxlanılır.
-4.11. Qeydiyyat jurnalının, çıxarışların qeydiyyatı jurnalının elektron daşıyıcılarda reyestr məlumatlarının yaradılması və onlarda dəyişikliklər edilməsi qaydaları Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən müəyyən edilir.[^1]
+4.11. Qeydiyyat jurnalının, çıxarışların qeydiyyatı jurnalının elektron daşıyıcılarda reyestr məlumatlarının yaradılması və onlarda dəyişikliklər edilməsi qaydaları Azərbaycan Respublikasının Nəqliyyat Nazirliyi tərəfindən müəyyən edilir.[^2]
 5. Reyestrə daxil edilmiş məlumatların verilməsi
-5.1. Dövlət və kommersiya sirri təşkil edən məlumatlar istisna olmaqla, reyestrə daxil edilmiş digər məlumatlar Azərbaycan Avtomobil Yolları Dövlət Agentliyi tərəfindən reyestrdən çıxarış hər bir maraqlı şəxsə qanunda nəzərdə tutulmuş qaydada verilir.[^2]
+5.1. Dövlət və kommersiya sirri təşkil edən məlumatlar istisna olmaqla, reyestrə daxil edilmiş digər məlumatlar Azərbaycan Avtomobil Yolları Dövlət Agentliyi tərəfindən reyestrdən çıxarış hər bir maraqlı şəxsə qanunda nəzərdə tutulmuş qaydada verilir.[^3]
 5.2. Reyestrə daxil edilmiş məlumatların reyestrdən çıxarış şəklində (2 nömrəli əlavə) verilməsi (və ya reyestrdən çıxarışın verilməsindən imtina edilməsi) bu haqda sorğu daxil olduğu gündən 10 gün müddətində yerinə yetirilir.
 5.3. Reyestrə daxil edilmiş məlumatların reyestrdən çıxarış şəklində verilməsi (və ya reyestrdən çıxarışın verilməsində imtina edilməsi) barədə məlumatlar çıxarışların qeydiyyatı jurnalında qeyd edilir.
 "Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası"na 1 nömrəli əlavə
@@ -89,7 +89,7 @@ avtomobil yolu haqqında məlumatları özündə əks etdirir
 Avtomobil yollarının vahid dövlət reyestrinə daxil edilmiş məlumatlar
 / Sıra №-si Məlumatların adı ** Məlumatların təsviri *** / 1. / 2. / 3.
 Vəzifəli şəxs ___________________________________________________________________________________
-(struktur bölmənin tam adı)[^3]
+(struktur bölmənin tam adı)[^4]
 ________________________ | _________________________________________
 (imza) | (soyadı, adı və atasının adı)
 ___________________________________________________________________________________________
@@ -98,8 +98,12 @@ ________________________________________________________________________________
 *** Məlumatlar olmayan sütunda "yox" sözü yazılır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 17 sentyabr 2021-ci il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1065)
+2. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası”nın 4.11-ci bəndi ləğv edilmişdir.
-[^2]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası”nda 1.3-cü, 2.6-cı, 2.8-ci, 4.10-cu və 5.1-ci bəndlərdə “Azərbaycan Respublikasının Nəqliyyat Nazirliyi” sözləri “Azərbaycan Avtomobil Yolları Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
-[^3]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrindən Çıxarış”ın formasından “(struktur bölmənin tam adı)” sözləri çıxarılmışdır.
+[^1]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası”nın 4.8-ci bəndinin üçüncü cümləsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Reyestr qovluqlarının daimi saxlanılması üçün dövlət arxivlərinə verilməsi mövcud qanunvericiliyə uyğun aparılır.
+[^2]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası”nın 4.11-ci bəndi ləğv edilmişdir.
+[^3]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrinin yaradılması və aparılması, habelə reyestrə daxil edilmiş məlumatların verilməsi Qaydası”nda 1.3-cü, 2.6-cı, 2.8-ci, 4.10-cu və 5.1-ci bəndlərdə “Azərbaycan Respublikasının Nəqliyyat Nazirliyi” sözləri “Azərbaycan Avtomobil Yolları Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^4]: 13 sentyabr 2021-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtomobil yollarının vahid dövlət reyestrindən Çıxarış”ın formasından “(struktur bölmənin tam adı)” sözləri çıxarılmışdır.

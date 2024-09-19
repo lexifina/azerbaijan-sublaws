@@ -1,6 +1,6 @@
 “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-“Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 16 iyul tarixli 204 nömrəli Fərmanının 2.3.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 16 iyul tarixli 204 nömrəli Fərmanının 2.3.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının N azirlər Kabineti qərara alır:
 1. “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu Qərar dərc edildiyi gündən 6 (altı) ay sonra qüvvəyə minir.
 Əli ƏSƏDOV,
@@ -308,7 +308,7 @@ d) həmçinin naryad üzrə, bu Qaydanın müvafiq fəsillərində göstərilmi�
 2.3.1.6. Naryadı bir birləşmənin bir və ya bir neçə iş yerinə verilməsinə icazə verilir.
 Naryadı verən bir nəfər işə məsul rəhbərə, işəburaxana, iş icraçısına (nəzarətçiyə) görüləcək işləri və növbə ilə işə buraxılışı, verilən naryadların sayını, naryadın qüvvədə olma müddətini təyin edir. Naryadın müddətini uzatmağa icazə verilmir.
 2.3.1.7. Naryadda göstərilən işlər tam başa çatdıqdan sonra, naryad xidmət heyəti olan elektrik və ya istilik stansiyalarında işlər zamanı növbətçidə, naryadı verəndə və ya xidmət heyəti olmayan yarımstansiyalarda işlər zamanı operativ səyyar briqadanın dispetçerində 30 gün müddətində saxlanılır.
-Əgər naryad üzrə işlər yerinə yetirilərkən qəzalar və ya bədbəxt hadisələr baş vermişsə, naryad təhqiqat materialları ilə birlikdə müəssisənin arxivində saxlanılır.
+Əgər naryad üzrə işlər yerinə yetirilərkən qəzalar və ya bədbəxt hadisələr baş vermişsə, naryad təhqiqat materialları ilə birlikdə müəssisənin arxivində mühafizə edilir.[^1]
 2.3.1.8. Görüləcək işlərin həcmindən və onların icrasının təşkilindən asılı olaraq naryad-buraxılışın blankı aşağıdakı kimi rəsmiləşdirilir:
 a) elektrik stansiyasının və ya istilik şəbəkəsinin istilik texniki avadanlığının bir birləşmə sxemi ilə bir neçə iş yerlərində eyni növlü işlərin ardıcıl yerinə yetirilməsinə və ya bir iş yerində hər hansı konkret işin yerinə yetirilməsinə naryad-buraxılış verilir;
 b) aqreqatda bütövlüklə, bir neçə iş yerlərində və ya istilik şəbəkəsinin sahələrində işləri yerinə yetirmək üçün ümumi naryad-buraxılış verilir;
@@ -2397,7 +2397,7 @@ Rütubətli otaqlar | Havasının nisbi rütubətliyi 75%-dən yuxarı olan otaq
 Özüalışma temperaturu | Ekzotermik reaksiyaların kəskin artması və alovlu yanmanın baş verməsi ilə nəticələnən, maddələrin (materialların, qarışığın) ən kiçik temperaturu
 Közərmə temperaturu | Ekzotermik reaksiyaların kəskin artması və közərmənin baş verməsi ilə nəticələnən, maddələrin (materialların, qarışığın) ən kiçik temperaturu
 İstilik şəbəkəsi | İstilik daşıyıcılarını və istilik enerjisini ötürmək və paylamaq üçün nəzərdə tutulmuş qurğular toplusu.
-İstilik enerji qurğusu | İstilik enerjisinin və istilik daşıyıcılarının istehsalı, saxlanması və ya çevrilməsi, ötürülməsi, toplanması, paylanması və ya istehlakı üçün nəzərdə tutulmuş qurğu.[^1]
+İstilik enerji qurğusu | İstilik enerjisinin və istilik daşıyıcılarının istehsalı, saxlanması və ya çevrilməsi, ötürülməsi, toplanması, paylanması və ya istehlakı üçün nəzərdə tutulmuş qurğu.[^2]
 İstilik nasosu | İsitmə məqsədləri üçün istiliyi aşağı səviyyəli temperaturdan (havadan, qruntdan, sudan) daha yüksək temperatur səviyyəsinə daşımasını yerinə yetirən qurğu
 Texniki xidmət | Təyinatı üzrə istifadə olunduqda, saxlanıldıqda və daşındıqda məmulatın iş qabiliyyətini və sazlığını saxlamaq üçün kompleks əməliyyatlar və ya əməliyyat.
 Cərəyan daşıyıcı hissə | İş prosesində işçi gərginlik altında olan, elektrik qurğusunun elektrik hissəsi.
@@ -2411,12 +2411,14 @@ Elektrik təchizatı | İstehlakçıların elektrik enerjisi ilə təmin olunmas
 Elektrik stansiyası | İnşaat hissəsindən, müxtəlif növ enerjiləri elektrik və ya elektrik və istilik enerjisinə çevirən avadanlıqlardan, köməkçi avadanlıqlardan və elektrik paylayıcı qurğulardan ibarət, elektrik və elektrik və istilik enerjisini istehsal etmək üçün nəzərdə tutulmuş elektrik qurğusu.
 Elektrotexniki heyət | Elektrik qurğularına texniki xidməti, elektrik qurğularında əməliyyat çevirmələri, montajı, sazlamanı, ölçmələri və diaqnozu yerinə yetirən, elektrik təhlükəsizliyi üzrə II və daha yüksək qrupa malik müəssisə heyəti.
 Elektrotexnoloji heyət | Elektrotexnoloji qurğuların (elektrik qaynağı, elektroliz, elektrotermiya və sair), həmçinin işləyərkən, daim elektrik aparatlarının, elektrik naqillərinin, əldə işlənən elektromexaniki alətlərin, əldə daşınan və səyyar elektrik qəbuledicilərin, texniki xidməti və tənzimlənməsi tələb olunan, mürəkkəb enerjidoyumlu istehsal-texnoloji avadanlıqların istismarını yerinə yetirən, elektrik təhlükəsizliyi üzrə II və daha yüksək qrupa malik, müəssisə heyəti. Öz hüquq və vəzifələrinə görə elektrotexnoloji heyət elektrotexnoloji qurğuları istismar edərkən, elektrotexniki heyətə bərabər qəbul olunur.
-Elektrik qurğusu | Elektrik enerjisinin istehsalı, saxlanılması, ötürülməsi və paylanması üçün lazım olan avadanlıq və onlara aid tikililər.[^2]
+Elektrik qurğusu | Elektrik enerjisinin istehsalı, saxlanılması, ötürülməsi və paylanması üçün lazım olan avadanlıq və onlara aid tikililər.[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 5 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1533)
+2. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”na 4 nömrəli əlavənin “Terminlər və anlayışlar” cədvəlində “İstilik enerji qurğusu” anlayışına aid ikinci sütuna “istehsalı” sözündən sonra “, saxlanması” sözü əlavə edilmişdir.
-[^2]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”na 4 nömrəli əlavənin “Terminlər və anlayışlar” cədvəlində “Elektrik qurğusu” anlayışına aid ikinci sütun yeni redaksiyada verilmişdir.
+[^1]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”nın 2.3.1.7-ci yarımbəndinin ikinci abzasında “saxlanılır” sözü “mühafizə edilir” sözləri ilə əvəz edilmişdir.
+[^2]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”na 4 nömrəli əlavənin “Terminlər və anlayışlar” cədvəlində “İstilik enerji qurğusu” anlayışına aid ikinci sütuna “istehsalı” sözündən sonra “, saxlanması” sözü əlavə edilmişdir.
+[^3]: 2 dekabr 2022-ci il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”na 4 nömrəli əlavənin “Terminlər və anlayışlar” cədvəlində “Elektrik qurğusu” anlayışına aid ikinci sütun yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Elektrik enerjisinin istehsalı, çevrilməsi, transformasiyası, ötürülməsi, paylanması və onun digər növ enerjiyə çevrilməsi üçün nəzərdə tutulmuş, maşınlar, aparatlar, xətlər və köməkçi avadanlıqlar (onların qurulduğu qurğular və otaqlarla birlikdə) toplumu.

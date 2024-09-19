@@ -50,9 +50,9 @@ QAYDASI
 2.3. Telekommunikasiya kanalları Reyestrin fəaliyyətinin etibarlılığı və təhlükəsizliyini, operativ və keyfiyyətli elektron xidmətlərin göstərilməsini, habelə məlumat mübadiləsini təmin edən dayanıqlı, mühafizəli, yüksək ötürücülü fiber-optik əsas və digər ehtiyat telekommunikasiya xətlərinə malikdir.
 2.4. Reyestrin idarəetmə paneli onun informasiya ehtiyatının formalaşdırılmasını, idarə olunmasını və istifadəsini təmin edir.
 2.5. Reyestrin fəaliyyətinin dayanıqlılığını və təhlükəsizliyini təmin etmək məqsədilə onun ehtiyat mərkəzi yaradılır və proqram-texniki vasitələrin nüsxələri bu mərkəzdə saxlanılır.
-2.6. Formalaşan məlumatlar Reyestrin informasiya ehtiyatında, onların ehtiyat surətləri isə informasiya ehtiyatının arxiv mərkəzində saxlanılır.
+2.6. Formalaşan məlumatlar Reyestrin informasiya ehtiyatında, onların ehtiyat surətləri isə informasiya ehtiyatının arxiv mərkəzində mühafizə edilir.[^6]
 2.7. Axtarış modulu Reyestrdə çoxfunksiyalı axtarış sistemini təmin edir.
-2.8. Statistika modulu turizm sənayesi və turizm fəaliyyəti barədə statistik məlumatların toplanmasını və istifadəçilər tərəfindən əldə edilməsini təmin edir.[^6]
+2.8. Statistika modulu turizm sənayesi və turizm fəaliyyəti barədə statistik məlumatların toplanmasını və istifadəçilər tərəfindən əldə edilməsini təmin edir.[^7]
 3. Reyestrin strukturu və ona daxil edilən məlumatlar
 3.1. Reyestrin strukturu aşağıdakılardan ibarətdir:
 3.1.1. turizm ehtiyatları;
@@ -70,7 +70,7 @@ QAYDASI
 10. turizm təhsili və təlimi xidmətləri göstərən şəxslər;
 11. turizm sənayesi assosiasiyaları;
 12. sənətkarlar;
-13. digər turizm xidmətləri göstərən subyektlər;[^7]
+13. digər turizm xidmətləri göstərən subyektlər;[^8]
 3.1.4. turizm təqvimləri;
 3.1.5. turizm sənayesi və turizm fəaliyyəti barədə statistik məlumatlar;
 3.1.6. turizm sənayesi və turizm fəaliyyəti ilə bağlı məlumatların monitorinqlərinin nəticələri:
@@ -80,13 +80,13 @@ QAYDASI
 3.3. Reyestrə bu Qaydanın 3.1.3-cü yarımbəndində qeyd edilənlər barədə aşağıdakı məlumatlar daxil edilir:
 3.3.1. ümumi məlumatlar: obyektin adı, ünvanı və ya yerləşdiyi ərazi, şəkil, əlaqə vasitələri, il ərzində fəaliyyət göstərdiyi müddət, iş vaxtı, rəhbərin adı, soyadı və ata adı, hüquqi şəxsin adı və dövlət qeydiyyatına alındığı tarix, filial və nümayəndəliyi barədə məlumat, vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN), ödəniş üsulları, işçilərin sayı və təlim ehtiyacları, yaratdıqları turizm məhsulları barədə və turizm sənaye assosiasiyalarına üzvlük barədə;
 3.3.2. ayrıca daxil edilməli olan məlumatlar:
-1. yerləşmə vasitələri üzrə: yerləşmə vasitəsinin növü, otaqların sayı (hər bir təsnifat üzrə), çarpayıların sayı, mehmanxanalara (hotellərə) münasibətdə, həmçinin ulduz kateqoriyası barədə məlumat;[^8]
-2. turoperator və turagentlər üzrə: Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq öhdəliklərinin icrasını təmin etmək məqsədilə mülki məsuliyyət sığortası barədə məlumat (olduğu halda), fəaliyyət növü, fəaliyyət istiqaməti, turistlərin (alıcıların) turoperator və ya turagent tərəfindən göstərilən turizm xidmətlərinə dair şikayətlərinin idarə edilməsi, turistlərlə (alıcılarla) bağlanılmış müqavilələrin ləğvi və kompensasiya siyasəti;[^9]
+1. yerləşmə vasitələri üzrə: yerləşmə vasitəsinin növü, otaqların sayı (hər bir təsnifat üzrə), çarpayıların sayı, mehmanxanalara (hotellərə) münasibətdə, həmçinin ulduz kateqoriyası barədə məlumat;[^9]
+2. turoperator və turagentlər üzrə: Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq öhdəliklərinin icrasını təmin etmək məqsədilə mülki məsuliyyət sığortası barədə məlumat (olduğu halda), fəaliyyət növü, fəaliyyət istiqaməti, turistlərin (alıcıların) turoperator və ya turagent tərəfindən göstərilən turizm xidmətlərinə dair şikayətlərinin idarə edilməsi, turistlərlə (alıcılarla) bağlanılmış müqavilələrin ləğvi və kompensasiya siyasəti;[^10]
 3. turizm bələdçiləri üzrə: ad, soyad, ata adı, doğulduğu tarix və yer, dil bilgiləri, bələdçilik etdiyi region və mövzu, təhsili, müvafiq sahə üzrə təhsilini və ya təlim (ixtisasartırma) proqramını bitirməsini təsdiq edən sənəd (olduğu halda), ilkin tibbi yardımın göstərilməsi üzrə təlimdə iştirakını təsdiq edən sənəd (olduğu halda), sahə üzrə iş stajı, əməkdaşlıq etdiyi turagentlərin adları və əlaqə vasitələri barədə;
 4. aqroturizm obyektləri üzrə: ixtisaslaşdığı kənd təsərrüfatı sahəsi, turistlərə göstərilən xidmətlər;
-5. məsuliyyətli ekoturizm obyektləri üzrə: turistlərə göstərilən xidmətlər;[^10]
-6. çimərlik xidmətləri təqdim edən subyektlər üzrə: çimərlikdə göstərilən əlavə xidmətlər;[^11]
-7. özündə bir neçə fəaliyyət sahəsini birləşdirən qarışıq tipli turizm xidmətləri göstərən subyektlər üzrə: fəaliyyət göstərdiyi sahələr və hər bir sahə üzrə bu Qayda ilə müəyyən edilmiş məlumatlar;[^12]
+5. məsuliyyətli ekoturizm obyektləri üzrə: turistlərə göstərilən xidmətlər;[^11]
+6. çimərlik xidmətləri təqdim edən subyektlər üzrə: çimərlikdə göstərilən əlavə xidmətlər;[^12]
+7. özündə bir neçə fəaliyyət sahəsini birləşdirən qarışıq tipli turizm xidmətləri göstərən subyektlər üzrə: fəaliyyət göstərdiyi sahələr və hər bir sahə üzrə bu Qayda ilə müəyyən edilmiş məlumatlar;[^13]
 8. işgüzar turizm subyektləri üzrə: təşkil edilən tədbir növləri;
 9. ictimai iaşə xidmətləri göstərən subyektlər üzrə: qida məhsulları sahəsində fəaliyyət göstərən subyektlərin dövlət reyestrindən çıxarış, ixtisaslaşdığı kulinariya sahəsi, menyu, obyektin sahəsi və oturacaqların sayı;
 10. turizm nəqliyyat fəaliyyəti ilə məşğul olan şəxslər üzrə: nəqliyyat vasitələrinin və hər bir nəqliyyat vasitəsi üzrə oturacaqların sayı, sürücülərin sayı və dil bilgisi, xidmət göstərdikləri şəhərlər (rayonlar);
@@ -101,13 +101,13 @@ QAYDASI
 5. Reyestrə məlumatların daxil edilməsi
 5.1. Bu Qaydanın 3.1.1-ci, 3.1.2-ci, 3.1.4-cü və 3.1.6-cı yarımbəndlərində qeyd edilənlər barədə məlumatlar bilavasitə Agentlik tərəfindən Reyestrə daxil edilir.
 5.2. Bu Qaydanın 3.1.3-cü və 3.1.5-ci yarımbəndlərində qeyd edilənlər barədə digər dövlət informasiya ehtiyatlarında və sistemlərində toplanılan məlumatlar EHİS vasitəsilə real vaxt rejimində Reyestrə ötürülür.
-5.3. Bu Qaydanın 5.3-1-ci və 5.3-2-ci bəndlərinin tələbləri nəzərə alınmaqla Bu Qaydanın 3.1.3-cü yarımbəndində qeyd edilənlər barədə digər dövlət informasiya ehtiyatlarında və sistemlərində mövcud olmayan məlumatlar müvafiq fəaliyyət növləri ilə məşğul olan fiziki və hüquqi şəxslər tərəfindən Vahid Giriş Sistemi (“ASAN login”) vasitəsilə identikləşdirildikdən sonra elektron kabinetləri üzərindən Reyestrə daxil edilir.[^13]
+5.3. Bu Qaydanın 5.3-1-ci və 5.3-2-ci bəndlərinin tələbləri nəzərə alınmaqla Bu Qaydanın 3.1.3-cü yarımbəndində qeyd edilənlər barədə digər dövlət informasiya ehtiyatlarında və sistemlərində mövcud olmayan məlumatlar müvafiq fəaliyyət növləri ilə məşğul olan fiziki və hüquqi şəxslər tərəfindən Vahid Giriş Sistemi (“ASAN login”) vasitəsilə identikləşdirildikdən sonra elektron kabinetləri üzərindən Reyestrə daxil edilir.[^14]
 5.3-1. Turoperator və turagentlər fəaliyyətə başladıqları tarixdən 15 (on beş) gün müddətində mülki məsuliyyətin sığortası barədə məlumatları Reyestrə daxil etməlidirlər.
-5.3-2. Mehmanxanalar (hotellər) ulduz kateqoriyaları barədə məlumatları “Turizm haqqında” Azərbaycan Respublikası Qanununun 9.1-ci maddəsinə uyğun olaraq ulduz kateqoriyası əldə edilən tarixdən 15 (on beş) gün müddətində Reyestrə daxil etməlidirlər.[^14]
+5.3-2. Mehmanxanalar (hotellər) ulduz kateqoriyaları barədə məlumatları “Turizm haqqında” Azərbaycan Respublikası Qanununun 9.1-ci maddəsinə uyğun olaraq ulduz kateqoriyası əldə edilən tarixdən 15 (on beş) gün müddətində Reyestrə daxil etməlidirlər.[^15]
 5.4. “ASAN login” (https://asanlogin.my.gov.az) vasitəsilə istifadəçi “Elektron hökumət” portalında qeydiyyatdan keçməklə əldə etdiyi vahid istifadəçi adı və şifrəsi ilə qeydiyyatdan keçir və avtomatik qaydada istifadəçinin adına elektron kabinet formalaşdırılır.
 6. Reyestrə daxil edilmiş məlumatların yenilənməsi
 6.1. Bu Qaydanın 3.1.1-ci, 3.1.2-ci, 3.1.4-cü və 3.1.6-cı yarımbəndlərində qeyd edilənlər barədə Reyestrə daxil edilmiş məlumatlarla bağlı dəyişikliklər olduqda və ya yeni məlumatlar əldə edildikdə, ilkin məlumatların yenilənməsi və yeni məlumatların daxil edilməsi bu Qaydanın 5.1-ci bəndinə uyğun olaraq 1 (bir) iş günü müddətində həyata keçirilir.
-6.2. Turizm sənayesi subyektləri Reyestrdə onlar barədə olan məlumatlar dəyişdiyi halda (real vaxt rejimində yenilənən məlumatlar istisna olmaqla) 15 (on beş) gün müddətində bu məlumatların Reyestrdə yenilənməsini təmin etməlidirlər.[^15]
+6.2. Turizm sənayesi subyektləri Reyestrdə onlar barədə olan məlumatlar dəyişdiyi halda (real vaxt rejimində yenilənən məlumatlar istisna olmaqla) 15 (on beş) gün müddətində bu məlumatların Reyestrdə yenilənməsini təmin etməlidirlər.[^16]
 7. Reyestrdən istifadə qaydaları
 7.1. “ASAN login” vasitəsilə identikləşdirildikdən sonra Reyestrdə yaradılan elektron kabinetlərə daxil olmaqla, istifadəçilər (Azərbaycan Respublikasında vergi uçotuna alınmamış xarici hüquqi və fiziki şəxslər istisna olmaqla) aşağıdakı xidmətlərdən istifadə edirlər:
 7.1.1. turizm sənayesinin subyektləri tərəfindən turizm tədbirlərində (sərgi, festival, konfrans, seminar və s.) iştirak etmək üçün müraciətlərin edilməsi;
@@ -119,16 +119,18 @@ QAYDASI
 7.5. Reyestrdən istifadə və Reyestrdən məlumatların əldə edilməsi ödənişsizdir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 967)
-2. 2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 4 aprel 2024-ci il, № 69)
+2. 2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 4 aprel 2024-ci il, № 69, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 439)
+3. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsi ləğv edilmişdir.
+[^1]: 2 aprel 2024-cü il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
 [^2]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 1.2.1-1.2.14-cü və 7.1.2-ci yarımbəndlər ləğv edilmişdir.
 [^3]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”na yeni məzmunda 1.2-1-ci bənd əlavə edilmişdir.
 [^4]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 1.3-cü bənddə “sənayesinə dair” sözləri “turizm ehtiyatları, turizm məhsulları və turizm sənayesi subyektləri haqqında” sözləri ilə əvəz edilmişdir və həmin bəndə “ötürülməsi,” sözündən sonra “həmin məlumatların monitorinqi,” sözləri əlavə edilmişdir.
 [^5]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 1.6-cı bənddə “qanunvericiliklə” sözü “qanunla” sözü ilə əvəz edilmişdir.
-[^6]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 2.8-ci bənddə, 3.1.5-ci və 7.1.3-cü yarımbəndlərdə “turizm sahəsində” sözləri “turizm sənayesi və turizm fəaliyyəti barədə” sözləri ilə əvəz edilmişdir.
-[^7]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.1.3-cü və 3.1.6-cı yarımbəndlər yeni redaksiyada verilmişdir.
+[^6]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 2.6-cı bəndində “saxlanılır” sözü “mühafizə edilir” sözləri ilə əvəz edilmişdir.
+[^7]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 2.8-ci bənddə, 3.1.5-ci və 7.1.3-cü yarımbəndlərdə “turizm sahəsində” sözləri “turizm sənayesi və turizm fəaliyyəti barədə” sözləri ilə əvəz edilmişdir.
+[^8]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.1.3-cü və 3.1.6-cı yarımbəndlər yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.1.3. turizm sənayesinin subyektləri:
     1. yerləşmə vasitələri;
@@ -149,15 +151,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.1.6. turizm sahəsində aparılmış monitorinqlərin nəticələri:
     1. turizm sənayesi subyektləri tərəfindən bu Qaydanın 5.3-cü bəndinə uyğun olaraq Reyestrə daxil edilmiş məlumatların monitorinqinə dair Agentliyin qeydləri;
     2. turizm sənayesi subyektləri tərəfindən bu Qaydanın 5.3-cü bəndinə uyğun olaraq Reyestrə daxil edilmiş məlumatların əsasında sistem tərəfindən formalaşdırılan reytinq cədvəlləri.
-[^8]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 1-ci abzas yeni redaksiyada verilmişdir.
+[^9]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 1-ci abzas yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1. yerləşmə vasitələri üzrə: ulduz kateqoriyası, otaqların sayı (hər bir təsnifat üzrə), yataqların sayı;
-[^9]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 2-ci abzasdan “(olduğu halda)” sözləri çıxarılmışdır.
-[^10]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 4-cü, 5-ci və 13-cü abzaslar ləğv edilmişdir.
-[^11]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 6-cı abzasda “operatorları” sözü “xidmətləri təqdim edən subyektlər” sözləri ilə əvəz edilmişdir.
-[^12]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 7-ci, 9-cu və 11-ci abzaslarda “obyektləri” sözləri “xidmətləri göstərən subyektlər” sözləri ilə əvəz edilmişdir.
-[^13]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 5.3-cü bəndə “bu Qaydanın” sözlərindən əvvəl “Bu Qaydanın 5.3-1-ci və 5.3-2-ci bəndlərinin tələbləri nəzərə alınmaqla” sözləri əlavə edilmişdir.
-[^14]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”na yeni məzmunda 5.3-1-ci və 5.3-2-ci bəndlər əlavə edilmişdir.
-[^15]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 6.2-ci bənd yeni redaksiyada verilmişdir.
+[^10]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 2-ci abzasdan “(olduğu halda)” sözləri çıxarılmışdır.
+[^11]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 4-cü, 5-ci və 13-cü abzaslar ləğv edilmişdir.
+[^12]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 6-cı abzasda “operatorları” sözü “xidmətləri təqdim edən subyektlər” sözləri ilə əvəz edilmişdir.
+[^13]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 3.3.2-ci yarımbəndinin 7-ci, 9-cu və 11-ci abzaslarda “obyektləri” sözləri “xidmətləri göstərən subyektlər” sözləri ilə əvəz edilmişdir.
+[^14]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 5.3-cü bəndə “bu Qaydanın” sözlərindən əvvəl “Bu Qaydanın 5.3-1-ci və 5.3-2-ci bəndlərinin tələbləri nəzərə alınmaqla” sözləri əlavə edilmişdir.
+[^15]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”na yeni məzmunda 5.3-1-ci və 5.3-2-ci bəndlər əlavə edilmişdir.
+[^16]: 3 avqust 2022-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Turizm Reyestrinin aparılma Qaydası”nın 6.2-ci bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     6.2. Bu Qaydanın 3.1.3-cü və 3.1.5-ci yarımbəndlərində qeyd edilənlər barədə Reyestrə daxil edilmiş məlumatlarla bağlı dəyişikliklər olduqda və ya yeni məlumatlar əldə edildikdə ilkin məlumatların yenilənməsi və yeni məlumatların daxil edilməsi bu Qaydanın 5.2-ci və 5.3-cü bəndlərinə uyğun olaraq həyata keçirilir.

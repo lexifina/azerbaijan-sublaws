@@ -6,9 +6,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 25 aprel 2011-ci il
 № 57
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2011-ci il 25 aprel tarixli 57 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 25 aprel tarixli 57 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikası Milli Arxiv İdarəsinin strukturuna daxil olmayan tabeliyindəki qurumların
 SİYAHISI
 Dövlət büdcəsindən maliyyələşən təşkilatlar
@@ -35,7 +33,7 @@ Sumqayıt filialı
 Şəmkir filialı
 Şirvan filialı
 Yevlax filialı
-Azərbaycan Respublikasının sənədləri dəyişən tərkibli şəhər və rayon dövlət arxivləri
+Azərbaycan Respublikasının sənədləri dəyişən tərkibli rayon (şəhər) dövlət arxivləri[^1]
 Abşeron rayon Dövlət Arxivi
 Ağdaş rayon Dövlət Arxivi
 Ağstafa rayon Dövlət Arxivi
@@ -98,3 +96,8 @@ Sədərək rayon Dövlət Arxivi
 Şərur rayon Dövlət Arxivi
 Təsərrüfathesablı təşkilatlar
 Azərbaycan Respublikasının Milli Arxiv İdarəsi yanında idarə sənədlərini qaydaya salan mərkəz.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Milli Arxiv İdarəsinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nda “şəhər və rayon” sözləri “rayon (şəhər)” sözləri ilə əvəz edilmişdir.

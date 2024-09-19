@@ -87,12 +87,12 @@ QAYDASI
 4.1. Texnoparkın (inkubatorun) rezidenti özü barəsində reyestrdəki məlumatlarla tanış olmaq, reyestrdən çıxarışı və texnoparkda (inkubatorda) qeydiyyata alınmaq üçün təqdim etdiyi sənədlərin surətlərini almaq hüququna malikdir.
 4.2. Reyestrdən çıxarış idarəedici təşkilatın səlahiyyətli vəzifəli şəxsinin imzası ilə verilir və möhürlə təsdiq edilir.
 4.3. Reyestrdən çıxarış “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, müvafiq sorğu əsasında üçüncü şəxslərə də verilir. Bu halda reyestrdən çıxarışda əks olunan məlumatlar (rezident olan hüquqi şəxsin təsisçiləri (iştirakçıları) və onların nizamnamə kapitalındakı payları barədə məlumatlar istisna olmaqla) sorğuya uyğun verilir.
-4.4. Reyestr məlumatlarını əks etdirən və texnoparkda qeydiyyata alınmaq üçün təqdim edilən sənədlər, o cümlədən texnoparkın qeydiyyat şəhadətnaməsi və reyestrdən çıxarış “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq saxlanılmaq üçün arxivə verilir.
+4.4. Reyestr məlumatlarını əks etdirən və texnoparkda qeydiyyata alınmaq üçün təqdim edilən sənədlər, o cümlədən texnoparkın qeydiyyat şəhadətnaməsi və reyestrdən çıxarış “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq mühafizə edilmək üçün arxivə verilir.[^2]
 5. Mübahisələrin həlli
 5.1. Bu Qayda ilə tənzimlənən münasibətlər üzrə idarəedici təşkilat və rezidentlər (ərizəçilər) arasında mübahisələr yarandıqda, mübahisənin həll edilməsi üçün texnoparkın səlahiyyətli orqanına (dövlət elm və təhsil müəssisəsinə) və ya məhkəməyə müraciət edilir.
 5.2. Tərəflər arasında bu Qaydada nəzərdə tutulmayan münasibətlər üzrə mübahisələr ümumi qaydada Azərbaycan Respublikasının qüvvədə olan qanunvericiliyi ilə tənzimlənir.
 5.3. Texnoparkın (inkubatorun) rezidentlərinin öhdəliklərinə görə texnoparkın səlahiyyətli orqanı və idarəedici təşkilat məsuliyyət daşımırlar.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 26 iyul tarixli 241 nömrəli Qərarı ilə yeni redaksiyada verilmişdir. 2 nömrəli əlavə[^2]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 26 iyul tarixli 241 nömrəli Qərarı ilə yeni redaksiyada verilmişdir. 2 nömrəli əlavə[^3]
 Texnologiyalar parkının qeydiyyat şəhadətnaməsinin
 Üz tərəfi
 _____________________________________________________________________________
@@ -125,10 +125,12 @@ Texnologiyalar parkının rezidenti kimi qeydiyyatdan keçmək üçün ərizəni
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 26 iyul 2023-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2023-cü il, “Azərbaycan” qəzeti, 29 iyul 2023-cü il, № 158, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1080)
 2. 5 avqust 2023-cü il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 11 avqust 2023-cü il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1261)
+3. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 avqust 2023-cü il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Texnoloji biznes inkubatoru rezidentlərinin qeydiyyatının, həmçinin texnologiyalar parkı rezidentlərinin və texnoloji biznes inkubatoru rezidentlərinin reyestrinin aparılması Qaydası”nın 3.14-cü bəndində “Vergilər Nazirliyinə” sözləri “İqtisadiyyat Nazirliyi yanından Dövlət Vergi Xidmətinə” sözləri ilə əvəz edilmişdir.
-[^2]: 26 iyul 2023-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Texnologiyalar parkının və texnoloji biznes inkubatorunun qeydiyyat şəhadətnamələrinin Forması”nın “Texnologiyalar parkının qeydiyyat şəhadətnaməsinin Forması” yeni redaksiyada verilmişdir.
+[^2]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Texnoloji biznes inkubatoru rezidentlərinin qeydiyyatının, həmçinin texnologiyalar parkı rezidentlərinin və texnoloji biznes inkubatoru rezidentlərinin reyestrinin aparılması Qaydası”nın 4.4-cü bəndində “saxlanılmaq” sözü “mühafizə edilmək” sözləri ilə əvəz edilmişdir.
+[^3]: 26 iyul 2023-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Texnologiyalar parkının və texnoloji biznes inkubatorunun qeydiyyat şəhadətnamələrinin Forması”nın “Texnologiyalar parkının qeydiyyat şəhadətnaməsinin Forması” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
      | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 8 iyul tarixli 257 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 2 nömrəli əlavə
     Texnologiyalar parkının və texnoloji biznes inkubatorunun qeydiyyat şəhadətnamələrinin Forması

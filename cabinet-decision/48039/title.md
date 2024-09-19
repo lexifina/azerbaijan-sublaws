@@ -95,4 +95,9 @@ Q A Y D A S I
 4. Reyestrdən istifadə
 4.1. Reyestr ictimaiyyət üçün açıqdır. Reyestr Nazirliyin rəsmi internet səhifəsində yerləşdirilir və məlumatlar mütəmadi olaraq yenilənir.
 4.2. Reyestrdən məlumatın kağız daşıyıcıda əldə edilməsi ilə bağlı informasiya sorğuları “İnformasiya əldə etmək haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq icra edilir.
-4.3. Reyestrə daxil olunmuş məlumatlar Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən edilmiş qaydada və müddətdə Reyestr arxivində saxlanılır.
+4.3. Reyestrə daxil olunmuş məlumatlar “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada və müddətdə Reyestr arxivində mühafizə edilir.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Uyğunluq sertifikatlarının və uyğunluq bəyannamələrinin reyestrinin aparılması Qaydası”nın 4.3-cü bəndində “Azərbaycan Respublikasının qanunvericiliyi ilə” sözləri “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanunu ilə” sözləri ilə, “saxlanılır” sözü isə “mühafizə edilir” sözləri ilə əvəz edilmişdir.
