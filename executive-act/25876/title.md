@@ -251,6 +251,7 @@ Bu bölmə (16-36-cı sətirlər) daşınmış yüklərin Dövlət Statistika Ko
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 yanvar 2022-ci il tarixli 4/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130418, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il)
 2. 02 avqust 2023-cü il tarixli 31/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023215, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+4. 14 may 2026-cı il tarixli 3-34/3-2-17/2026 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202605143217, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 iyun 2026-cı il) (Bu Qərar 2027-ci il aprelin 1-dən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 yanvar 2022-ci il tarixli 4/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130418, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə adında, 1.1-ci və 1.2-ci bəndlərdə “65 №-li (dəmir yolu)” sözləri “4-dəmir yolu №-li” sözləri ilə əvəz edilmişdir.
