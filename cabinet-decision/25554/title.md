@@ -39,7 +39,7 @@ Dəniz limanı kapitanı haqqında
 2.2.10. limanda və limanın yaxınlığında naviqasiya avadanlıqlarının işlək vəziyyətdə saxlanılmasını təmin etmək;
 2.2.11. liman kapitanının sərəncamında olan naviqasiya və hidrometeoroloji məlumatların gəmi kapitanlarına çatdırılmasını təmin etmək.
 2.3. Liman kapitanı aşağıdakı hüquqlara malikdir:
-2.3.1. limanda olan gəmilərin nəzarət yoxlamasının həyata keçirilməsində iştirak etmək;
+2.3.1. limanda və ya dəniz əməliyyatları bazasında olan gəmilərin nəzarət yoxlamasının həyata keçirilməsində iştirak etmək;
 2.3.2. gəmi jurnallarını yoxlamaq, o cümlədən onların nömrələnməsini, qaytanlanmasını və təsdiq edilməsini təmin etmək;
 2.3.3. Liman Nəzarəti Müfəttişliyinin işçilərinin vəzifə təlimatlarını təsdiq etmək;
 2.3.4. liman nəzarəti müfəttişlərinin attestasiyadan keçirilməsində iştirak etmək;
@@ -128,7 +128,7 @@ QAYDALARI
 3.4.7. sorğu aparan şəxsin soyadı, adı, atasının adı və vəzifəsi.
 3.5. Sorğu protokolunun hər bir vərəqi sorğu olunan və sorğunu aparan şəxs tərəfindən imzalanmalıdır.
 3.6. Dənizdə gəmilərdə baş vermiş qəza haqqında ərizədə aşağıdakılar göstərilir:
-3.6.1. gəminin adı və BDT/İMO nömrəsi;
+3.6.1. gəminin adı və Beynəlxalq Dəniz Təşkilatı nömrəsi;
 3.6.2. gəmi kapitanının soyadı, adı və atasının adı;
 3.6.3. gəminin sahibi və onun identifikasiya nömrəsi (mövcud olduqda);
 3.6.4. qəzanın qısa təsviri;
@@ -172,7 +172,7 @@ QAYDALARI
 3.20.4. dəniz qəzasının növü (toqquşma, sayaoturma, konstruksiyanın zədələnməsi, çirklənmə və s.) və ya hadisənin (insidentin) növü;
 3.20.5. dəniz qəzasının və ya hadisənin (insidentin) başvermə tarixi və vaxtı (gün, ay, il, saat, dəqiqə);
 3.20.6. dəniz qəzasının və ya hadisənin (insidentin) başvermə yeri (liman, kanal, boğaz, körfəz, dəniz, okean, koordinatlar);
-3.20.7. gəmi haqqında məlumatlar (adı, bayrağı, gəminin BDT/İMO nömrəsi, qeydiyyat limanı (yeri) və qeydiyyat nömrəsi, gəmi sahibi və onun identifikasiya nömrəsi (mövcud olduqda), ünvanı, inşa yeri və ili, ən böyük ölçüləri, tutumu (ümumi/xalis), gəminin energetik qurğusunun növü və gücü, avar pərlərinin sayı və quruluşu, sükanın konstruksiyası, tam gediş sürəti (manevr/dəniz mili ilə), hadisə (insident) anında suya oturumu (burun, arxa, orta hissə), sərnişinlərin sayı, yükün sayı, növü və anbarlar üzrə yerləşdirilməsi, heyət üzvlərinin sayı, xilasetmə vasitələrinin ştat dəsti, radiostansiyanın gücü və əhatə radiusu, elektrik radionaviqasiyası cihazları, suaxıdıcı vasitələrin sayı və gücü, yanğından mühafizə vasitələri, gəminin buzgücləndirmə kateqoriyası);
+3.20.7. gəmi haqqında məlumatlar (adı, bayrağı, gəminin Beynəlxalq Dəniz Təşkilatı nömrəsi, qeydiyyat limanı və ya dəniz əməliyyatları bazası (yeri) və qeydiyyat nömrəsi, gəmi sahibi və onun identifikasiya nömrəsi (mövcud olduqda), ünvanı, inşa yeri və ili, ən böyük ölçüləri, tutumu (ümumi/xalis), gəminin energetik qurğusunun növü və gücü, avar pərlərinin sayı və quruluşu, sükanın konstruksiyası, tam gediş sürəti (manevr/dəniz mili ilə), hadisə (insident) anında suya oturumu (burun, arxa, orta hissə), sərnişinlərin sayı, yükün sayı, növü və anbarlar üzrə yerləşdirilməsi, heyət üzvlərinin sayı, xilasetmə vasitələrinin ştat dəsti, radiostansiyanın gücü və əhatə radiusu, elektrik radionaviqasiyası cihazları, suaxıdıcı vasitələrin sayı və gücü, yanğından mühafizə vasitələri, gəminin buzgücləndirmə kateqoriyası);
 3.20.8. gəminin və gəmiçilik şirkətinin sonuncu şəhadətləndirilməsini həyata keçirən və təsnifat şəhadətnaməsini və konvension sənədləri təqdim edən təsnifat cəmiyyəti barədə məlumatlar;
 3.20.9. üzməyə yararlılıq haqqında şəhadətnamənin son etibarlılıq tarixi;
 3.20.10. təsnifat şəhadətnaməsinin son etibarlılıq tarixi;
@@ -247,7 +247,7 @@ Gəmilərin nəzarət yoxlamasına dair
 3.1. Gəmilərin nəzarət yoxlaması ilkin və geniş nəzarət yoxlaması olmaqla, 2 (iki) növə bölünür.
 3.2. Azərbaycan Respublikasının Dövlət bayrağı altında üzən gəmilərin, habelə Azərbaycan Respublikasının dəniz limanlarına və ya dəniz əməliyyatları bazalarına daxil olan xarici dövlətlərin bayraqları altında üzən gəmilərin ortaillik sayının ən azı 25 (iyirmi beş) faizi nəzarət yoxlamasından keçirilməlidir. [^21]
 3.3. Gəmilərdə nəzarət yoxlamaları hər 6 (altı) aydan bir həyata keçirilir. Aşağıdakı hallarda qeyd edilən müddət nəzərə alınmadan gəmilərin nəzarət yoxlaması həyata keçirilir:
-3.3.1. gəmi Azərbaycan Respublikasının limanlarına ilk dəfə səfər etdikdə və ya Azərbaycan Respublikasının dəniz limanlarına sonuncu səfər tarixindən 12 (on iki) aydan artıq müddət keçdikdə;
+3.3.1. gəmi Azərbaycan Respublikasının limanlarına və ya dəniz əməliyyatları bazalarına ilk dəfə səfər etdikdə və ya Azərbaycan Respublikasının dəniz limanlarına və ya dəniz əməliyyatları bazalarına sonuncu səfər tarixindən 12 (on iki) aydan artıq müddət keçdikdə;
 3.3.2. gəminin bayrağı altında üzdüyü dövlət və ya gəmi sahibi liman nəzarəti üzrə ixtisaslaşmış beynəlxalq qurumların "Qara siyahı"sında olduqda;
 3.3.3. əvvəlki yoxlamalar zamanı gəminin və heyət üzvlərinin dəniz nəqliyyatı sahəsində beynəlxalq konvensiyalar və Azərbaycan Respublikasının müvafiq qanunvericiliyi ilə müəyyən edilmiş tələblərə və standartlara uyğunsuzluğu (bundan sonra - uyğunsuzluq) aşkar edildikdə, onların aradan qaldırılmasına dair müddət müəyyən edilməklə, səfərə çıxmasına icazə verilmiş gəmilər dəniz limanına daxil olduqda;
 3.3.4. dəniz üzgüçülüyünün təhlükəsizliyinə, insan həyatına və ya ətraf mühitə real təhlükə yaradan uyğunsuzluqların mövcudluğuna dair məlumatlar olduqda;
@@ -352,7 +352,7 @@ Gəmilərin nəzarət yoxlamasına dair
 5.5.4. aşkar edilmiş uyğunsuzluqlar 3 (üç) ay müddətində aradan qaldırılsın.
 5.6. Aşkar edilmiş uyğunsuzluqlar aradan qaldırıldıqdan sonra gəmi kapitanının məlumatı əsasında gəmidə təkrar nəzarət yoxlaması həyata keçirilir və uyğunsuzluqların aradan qaldırıldığı müəyyən edildikdə, onların göstərildiyi aktda (forma B) bu barədə müvafiq qeydlər aparılır və gəminin səfərə çıxmasına icazə verilməsi məqsədi ilə dəniz limanı kapitanına məlumat verilir.
 5.7. Bu Əsasnamədə göstərilən aktların tərtib olunması zamanı gəmilərin nəzarət yoxlaması üzrə beynəlxalq təcrübədə istifadə edilən və Agentlik tərəfindən təsdiq olunan kod və ifadələrdən istifadə edilir. Qeyd edilən kod və ifadələr ingilis dilində olmalıdır.
-6. Gəminin səfərə çıxmasına və limanlara daxil olmasına icazənin verilməməsi
+6. Gəminin səfərə çıxmasına və limanlara və ya dəniz əməliyyatları bazalarına daxil olmasına icazənin verilməməsi
 6.1. Gəminin nəzarət yoxlamasını həyata keçirən müfəttiş tərəfindən gəmidə dəniz üzgüçülüyünün təhlükəsizliyinə, insan həyatına və ya ətraf mühitə real təhlükə yaradan uyğunsuzluqlar aşkar edildikdə, gəminin səfərə çıxmasına icazə verilmir (gəmi saxlanılır). Bu uyğunsuzluqlara gəminin tipindən, üzmə rayonundan və ümumi tutumundan asılı olaraq aşağıdakılar daxildir:
 6.1.1. baş mühərriklərdə, elektrik avadanlıqlarında, nasos və sükan sistemlərində nasazlıqların olması;
 6.1.2. maşın bölməsində natəmizlik, döşəməaltı suların həddindən çox olması və boru xətlərinin izolyasiyasının yağa batması;
@@ -412,8 +412,10 @@ Gəmilərin nəzarət yoxlamasına dair
 1. 23 oktyabr 2014-cü il tarixli 350 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 28 oktyabr 2014-cü il, № 234, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 10, maddə 1320)
 2. 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 may 2019-cu il, № 102, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 948)
 3. 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 may 2022-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 555)
-4. 10 oktyabr 2023-cü il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 oktyabr 2023-cü il, “Xalq” qəzeti, 12 oktyabr 2023-cü il, № 222)
-5. 13 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61)
+4. 10 oktyabr 2023-cü il tarixli 362 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 oktyabr 2023-cü il, “Xalq” qəzeti, 12 oktyabr 2023-cü il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1442)
+5. 13 mart 2024-cü il tarixli 151 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 19 mart 2024-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 328)
+6. 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 sentyabr 2024-cü il, “Xalq” qəzeti, 12 sentyabr 2024-cü il, № 198, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1056)
+7. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 4-cü hissə əlavə edilmişdir.
