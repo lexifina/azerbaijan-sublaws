@@ -25,6 +25,8 @@ QAYDASI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 19 mart 2019-cu il tarixli 117 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 mart 2019-cu il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 551)
 5 avqust 2023-cü il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 11 avqust 2023-cü il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1261)
+23 yanvar 2024-cü il tarixli 38 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2024-cü il, “Xalq” qəzeti, 24 yanvar 2024-ci il, № 14, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 105)
+25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzarət markalarının alınmasına görə ödənilən vəsaitlərin dövlət büdcəsinə daxil olmasına nəzarət edilməsi və uçotunun aparılması Qaydası”nın 1.2-ci bəndinə “dərman vasitələrinə” sözlərindən sonra “, dərman maddələrinə” sözləri əlavə edilmişdir.
