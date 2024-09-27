@@ -10,7 +10,7 @@ Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 8 may tarixli 112 nö
 Meliorasiya və irriqasiya sistemlərinin pasportlaşdırılması
 Q A Y D A L A R I
 1. ÜMUMİ MÜDDƏALAR
-1.1. Bu Qaydalar “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikasının Qanununa və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə dəyişikliklər və əlavələr edilməsi barədə» Azərbaycan Respublikasının 2007-ci il 1 oktyabr tarixli 423-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 23 noyabr tarixli 664 nömrəli Fərmanına əsasən hazırlanmışdır.
+1.1. Bu Qaydalar “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikasının Qanununa və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikasının 2007-ci il 1 oktyabr tarixli 423-IIIQD nömrəli Qanununun tətbiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 23 noyabr tarixli 664 nömrəli Fərmanına əsasən hazırlanmışdır.
 1.2. Bu Qaydalar meliorasiya və irriqasiya sistemlərinin pasportlaşdırılmasının əsas məqsədlərini, pasportlaşdırılmanın aparılması və təqdim edilməsi mexanizmini müəyyənləşdirir.
 1.3. Bu Qaydalara riayət etməklə, meliorasiya və irriqasiya sistemlərinin pasportlaşdırılması meliorasiya və irriqasiya sistemlərini istismar edənlər üçün məcburidir. Pasportlaşdırılma aparılarkən meliorasiya və irriqasiya sistemləri, habelə meliorasiya və irriqasiya sistemlərinə daxil olan və ya ayrılıqda yerləşən hər bir hidrotexniki qurğu üçün onların texniki xarakteristikası və vəziyyəti barədə məlumatları özündə əks etdirən pasport tərtib edilir.
 2. PASPORTLAŞDIRILMANIN APARILMASININ MƏQSƏDLƏRİ
@@ -777,6 +777,8 @@ TP 10.2. Körpünün konstruktiv xüsusiyyətləri _____________________________
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 iyun 2013-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 21 iyun 2013-cü il, № 133; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 06, maddə 742)
 2. 22 may 2017-ci il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 may 2017-ci il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 5, maddə 988)
+3. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
+4. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2013-cü il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Meliorasiya və irriqasiya sistemlərinin istismarı və qoruyucu meşə əkinlərinin saxlanması Qaydaları”nın 1.22-ci bəndi ləğv edilmişdir.
