@@ -215,10 +215,10 @@ Q A Y D A L A R I
 12.8. Mərkəzin işçilərindən başqa, Mərkəzə daxil olan şəxslərin müvafiq kitabda (31 nömrəli əlavə) qeydiyyatı aparılır.
 12.9. Mərkəzdə könüllü yerləşdirilən əcnəbilərə verilən buraxılış vərəqədə əcnəbinin Mərkəzdən gedə biləcəyi və Mərkəzə qayıtmalı olduğu vaxt göstərilir.
 12.10. Üzərində xidməti silah olan kənar şəxslər Mərkəzə daxil olarkən, xidməti silahı Mərkəzin nəzarət-buraxılış məntəqəsi üzrə növbətçisinə təhvil verir. Mərkəzin növbətçisi təhvil aldığı xidməti silahları müəyyən olunmuş yerdə qorunub saxlanılmasını təmin edir və bu barədə müvafiq kitabda qeydlər aparır (32 nömrəli əlavə).
-13. Mərkəzdə saxlanılan əcnəbinin idmanla məşğul olması, stolüstü oyunlar oynaması və televiziya verilişlərinə baxması
-13.1. Mərkəzdə saxlanılan əcnəbilər gün bölgüsünə uyğun olaraq, Mərkəzdə idmanla məşğul olmaq və stolüstü oyunlar (şahmat, dama, domino, nərdtaxta) oynamaq, habelə televiziya verilişlərinə baxmaq hüququna malikdirlər.
+13. Mərkəzdə saxlanılan əcnəbinin idmanla məşğul olması, stolüstü oyunlar oynaması və televiziya proqramlarına baxması
+13.1. Mərkəzdə saxlanılan əcnəbilər gün bölgüsünə uyğun olaraq, Mərkəzdə idmanla məşğul olmaq və stolüstü oyunlar (şahmat, dama, domino, nərdtaxta) oynamaq, habelə televiziya proqramlarına baxmaq hüququna malikdirlər.
 13.2. Mərkəzdə saxlanılan əcnəbilər bədən tərbiyəsi ilə yataq otaqlarında, idmanla isə gəzinti yerlərində və ya idman ləvazimatları ilə təchiz edilmiş idman zallarında, meydançalarda məşğul ola bilərlər.
-13.3. Yaşayış binalarında Mərkəzdə saxlanılan əcnəbilərin asudə vaxtlarının maraqlı keçməsi üçün stolüstü oyun ləvazimatları ilə təchiz edilmiş otaqlar və televiziya verilişlərinə baxmaq üçün mərkəzləşdirilmiş qoşucu qurğu ilə idarə olunan televizor quraşdırılmış istirahət otaqları nəzərdə tutulur.
+13.3. Yaşayış binalarında Mərkəzdə saxlanılan əcnəbilərin asudə vaxtlarının maraqlı keçməsi üçün stolüstü oyun ləvazimatları ilə təchiz edilmiş otaqlar və televiziya proqramlarına baxmaq üçün mərkəzləşdirilmiş qoşucu qurğu ilə idarə olunan televizor quraşdırılmış istirahət otaqları nəzərdə tutulur.
 14. Mərkəzdə saxlanılan əcnəbinin müdafiəçisi, qanuni nümayəndəsi, qohumları, hüquqi yardım göstərən və ya əlaqələri onun üçün maraq doğuran digər şəxslərlə görüşlərinin təmin edilməsi
 14.1. Mərkəzdə saxlanılan əcnəbiyə Mərkəzdə yerləşdirilməsi barədə qərarın ona elan olunduğu andan görüşlərin sayı və müddəti məhdudlaşdırılmadan müdafiəçisi və qanuni nümayəndəsi ilə təklikdə görüşməsinə və konfidensial ünsiyyət saxlamasına şərait yaradılır.
 14.2. Hüquqi yardım almaq üçün Mərkəzdə saxlanılan əcnəbiyə özlərinin, yaxın qohumlarının və ya onların qanuni nümayəndələrinin ərizəsinə əsasən vəkillərlə görüş verilir. Görüşlər Mərkəzdə saxlanılan əcnəbilərə Mərkəzin iş vaxtı (9:00-dan 18:00-dək) ərzində təqdim edilir.
@@ -424,7 +424,7 @@ Qeyd. Bu Qaydalarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 200
 16.4. imzası
 17. Uçot vərəqinin doldurulduğu | 17.1. tarix
 17.2. yer
-Qeyd. Uçot vərəqinə nömrələr əcnəbinin və ya vətəndaşlığı olmayan şəxsin “Qanunsuz miqrantların saxlanılması mərkəzində yerləşdirilən əcnəbilərin və ya vətəndaşlığı olmayan şəxslərin uçotu kitabı” nda qeydiyyata düşmüş sıra sayına uyğun qoyulur.
+Qeyd. Uçot vərəqinə nömrələr əcnəbinin və ya vətəndaşlığı olmayan şəxsin “Qanunsuz miqrantların saxlanılması mərkəzində yerləşdirilən əcnəbilərin və ya vətəndaşlığı olmayan şəxslərin uçotu kitabı”nda qeydiyyata düşmüş sıra sayına uyğun qoyulur.
 “Qanunsuz miqrantların saxlanılması mərkəzlərinin daxili intizam Qaydaları”na 3 nömrəli əlavə ______________________________________ (orqanın adı) QANUNSUZ MİQRANTLARIN SAXLANILMASI MƏRKƏZİNDƏ SAXLANILAN ƏCNƏBİLƏRİN VƏ VƏTƏNDAŞLIĞI OLMAYAN ŞƏXSLƏRİN FOTOŞƏKİLLƏRİNİN ÇƏKİLMƏSİNİN VƏ ƏL-BARMAQ İZLƏRİNİN GÖTÜRÜLMƏSİNİN QEYDİYYATI K İ T A B I Başlanıb “____” _____________ 20 ___ il Qurtarıb “____” _____________ 20 ___ il
 1. Sıra №-si | 2. Əcnəbinin və ya vətəndaşlığı olmayan şəxsin soyadı və adı | 3. Vətəndaşlıq mənsubiyyəti | 4. Şəxsiyyəti təsdiq edən sənədin (pasportun və ya digər sərhədkeçmə sənədinin, 18 yaşına çatmamış şəxsə münasibətdə doğum haqqında şəhadətnamənin və ya ona bərabər tutulan digər sənədin) seriyası və nömrəsi | 5. Fotoşəklini çəkən və əl-barmaq izlərini götürən işçinin vəzifəsi, rütbəsi, adı və soyadı (tarix və saat)
 1 | 2 | 3 | 4 | 5
