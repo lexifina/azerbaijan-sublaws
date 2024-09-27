@@ -171,6 +171,8 @@ Tədqiqatda iştirak zamanı könüllü şəxsə və ya onun qanuni nümayəndə
 Sınananlar üçün qaçılmaz risk olması halları istisna olmaqla, qərar qəbul edilməzdən əvvəl Səhiyyə Nazirliyi sponsorun və/və ya tədqiqatçının fikrini soruşmalıdır. Sorğuya cavab bir həftə ərzində təqdim edilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 mart 2019-cu il tarixli 89 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 16 mart 2019-cu il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 523)
+2. 30 oktyabr 2021-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 noyabr 2021-ci il, № 237, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1194)
+3. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin elmi tədqiqatlarının, klinikaya qədər tədqiqatlarının və klinik sınaqlarının aparılması Qaydaları”nın 2.8-ci bənddə “standartların” sözü “texniki normativ hüquqi aktların” sözləri ilə əvəz edilmişdir.
