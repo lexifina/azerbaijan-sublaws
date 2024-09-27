@@ -74,15 +74,15 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 3.12. | rentgendifraktometrik analiz | 50
 3.13. | nitrat və nitritlərin ekspertizası | 30
 3.14. | ağır metalların ekspertizası (hər parametr üzrə) | 10
-3.15. | yeyinti məhsullarında və suda ion-xromatoqrafiya ekspertizası (hər bir parametr üzrə) | 10
+3.15. | qida məhsullarında və suda ion-xromatoqrafiya ekspertizası (hər bir parametr üzrə) | 10
 3.16. | məhsullarda genetik modifikasiya olunmuş orqanizmlərin ekspertizası | 150
-3.17. | yeyinti məhsullarında baytarlıq preparatlarının miqdarının müəyyən edilməsinə dair ekspertiza | 100
-3.18. | yeyinti məhsullarında antibiotiklərin ekspertizası | 50
-3.19. | yeyinti məhsullarında histaminin ekspertizası | 50
-3.20. | yeyinti məhsullarında qida əlavələrinin (konservantların, boyaq maddələrinin və s.) ekspertizası (hər bir parametr üzrə) | 30
+3.17. | qida məhsullarında baytarlıq preparatlarının miqdarının müəyyən edilməsinə dair ekspertiza | 100
+3.18. | qida məhsullarında antibiotiklərin ekspertizası | 50
+3.19. | qida məhsullarında histaminin ekspertizası | 50
+3.20. | qida məhsullarında qida əlavələrinin (konservantların, boyaq maddələrinin və s.) ekspertizası (hər bir parametr üzrə) | 30
 3.21. | fiziki-kimyəvi ekspertiza (bir parametr üzrə) | 10
 3.22. | orqanoleptik ekspertiza | 10
-3.23. | dərman vasitələrinin və bioloji fəal qida əlavələrinin və onların substansiyalarının ekspertizası (hər bir parametr üzrə) | 30
+3.23. [^9] | dərman və tibb vasitələrinin, habelə dərman maddələrinin, bioloji aktiv qida məhsullarının ekspertizası (hər bir parametr üzrə)[^10] | 30
 3.24. | malların tərkibində güclü təsirli, zəhərli, narkotik, psixotrop maddələrin və onların prekursorlarının müəyyən edilməsi üzrə ekspertiza | 100
 3.25. | neft və neft məhsullarının ekspertizası | 100
 3.26. | malların keyfiyyət göstəricilərinin tədqiqi | 70
@@ -106,7 +106,7 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 5. Gömrük müşayiətinə görə gömrük yığımlarının məbləği
 5.1. Gömrük müşayiətinə görə aşağıdakı məbləğdə gömrük yığımları alınır:
 5.1.1. gömrük orqanlarının vəzifəli şəxsləri tərəfindən hər avtonəqliyyat vasitəsinin və ya vahid qatarın və ya dəniz, çay gəmisinin və ya hava gəmisinin fiziki olaraq gömrük müşayiətinin aparılmasına görə - 100 manat;
-5.1.2. stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə (hər 24 saat üçün) - 10 manat.[^9]
+5.1.2. stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə (hər 24 saat üçün) - 10 manat.[^11]
 5.2. Gömrük müşayiətinə görə gömrük yığımlarının hesablanması müşayiətin başlandığı gün qüvvədə olan gömrük yığımlarının məbləğləri əsasında həyata keçirilir.
 5.3. Bu Sənədin 5.1.1-ci yarımbəndi ilə müəyyən edilmiş gömrük müşayiətinə görə gömrük yığımları müşayiətə başlanılmazdan əvvəl ödənilir.
 5.4. Stasionar GPS qurğusu olmayan nəqliyyat vasitələrinə elektron qıfıllar (GPS qurğuları) quraşdırılaraq, GPS xidməti vasitəsilə gömrük müşayiətinin aparılmasına görə gömrük yığımları hesablanarkən, 24 saatdan az olan müddət tam 24 saata bərabər tutulur.
@@ -133,7 +133,10 @@ Sıra №-si | Gömrük ekspertizasının növləri | Gömrük yığımlarının
 1. 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 avqust 2018-ci il, № 174, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №8, maddə 1797)
 2. 4 fevral 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 6 fevral 2023-cü il, “Xalq” qəzeti, 8 fevral 2023-cü il, № 28, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 298)
 3. 5 iyun 2023-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2023-cü il, “Xalq” qəzeti, 7 iyun 2023-cü il, № 119, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 844)
-4. 25 dekabr 2023-cü il tarixli 473 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2023-cü il, “Xalq” qəzeti, 28 dekabr 2023-cü il, № 285)
+4. 25 dekabr 2023-cü il tarixli 473 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2023-cü il, “Xalq” qəzeti, 28 dekabr 2023-cü il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1808)
+5. 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 77)
+6. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
+7. 17 mart 2025-ci il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2025-ci il, “Xalq” qəzeti, 20 mart 2025-ci il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 293) (Bu Qərar 2025-ci il 1 aprel tarixindən qüvvəyə minir və 2026-cı il 1 yanvar tarixinədək qüvvədədir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.1.1-2.1.4-cü yarımbəndləri yeni redaksiyada verilmişdir.
@@ -149,4 +152,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 4 fevral 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.4-cü yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.7.5-ci və 2.7.6-cı yarımbəndlər əlavə edilmişdir.
 [^7]: 25 dekabr 2023-cü il tarixli 473 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 2.7.6-cı yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.7.7-ci yarımbənd əlavə edilmişdir.
 [^8]: 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.9-cu, 3.15-ci, 3.17-3.20-ci sütunlarda “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
-[^9]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 5.1.2-ci yarımbəndində “5” rəqəmi “10” rəqəmi ilə əvəz edilmişdir.
+[^9]: 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.23-cü sütunda “bioloji fəal qida əlavələrinin” sözləri “bioloji aktiv qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^10]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 3.1-ci bəndinin cədvəl hissəsinin “3. Malların mənşə ölkəsinin, emal prosesində hasilat normalarının və keyfiyyətinin müəyyən edilməsi” bölməsinin 3.23-cü bəndinin 2-ci sütununda “dərman vasitələrinin və bioloji aktiv qida məhsullarının və onların substansiyalarının” sözləri “dərman və tibb vasitələrinin, habelə dərman maddələrinin, bioloji aktiv qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^11]: 6 avqust 2018-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük yığımlarının məbləğləri”nin 5.1.2-ci yarımbəndində “5” rəqəmi “10” rəqəmi ilə əvəz edilmişdir.
