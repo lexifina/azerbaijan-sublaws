@@ -12,13 +12,13 @@ Dərman vasitələrinin geri çağırılması
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun 12.3-cü maddəsinə uyğun olaraq hazırlanmışdır və əhalinin sağlamlığı və təhlükəsizliyinin təmin edilməsi məqsədilə yararsız dərman vasitələrinin dövriyyədən çıxarılması qaydasını tənzimləyir.
-1.2. Bu Qayda dərman vasitələrinin dövriyyəsinin bütün mərhələlərini (dərman vasitələrinin istehsalı, saxlanması, daşınması, satışı, istifadəsi və tətbiqi) əhatə edir.
-1.3. Yüksək risk qrupuna daxil olan tibb vasitələri (invaziv tibb vasitələri və tibbi qazlar) bu Qaydanın məqsədləri üçün dərman vasitələrinə bərabər tutulur.
+1.2. Bu Qayda dərman vasitələrinin dövriyyəsinin bütün mərhələlərini (dərman vasitələrinin istehsalı, idxalı, saxlanması, daşınması, satışı, istifadəsi və tətbiqi) əhatə edir.[^1]
+1.3. Dərman maddələri və yüksək risk qrupuna daxil olan tibb vasitələri (invaziv tibb vasitələri və tibbi qazlar) bu Qaydanın məqsədləri üçün dərman vasitələrinə bərabər tutulur.[^2]
 2. Əsas anlayışlar
 2.1. Bu Qaydada istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. yararsız dərman vasitəsi – insan sağlamlığı üçün təhlükəli və ya keyfiyyətsiz dərman vasitəsi;
-2.1.2. Etibarlı İstehsalat Təcrübəsi – keyfiyyətə təminatın əsas tərkib hissəsi olub dərman vasitəsinin daim müvafiq keyfiyyət standartlarına uyğun istehsal olunduğuna və yoxlanıldığına, öz təyinatına, dövlət qeydiyyat sənədlərinə və bu dərman vasitəsinə dair aparılmış kliniki sınaqların nəticələrinə uyğunluğuna zəmanət verən sistem;
-2.1.3. Etibarlı Distribüter Təcrübəsi – dərman vasitələrinin topdansatış müəssisələri tərəfindən alınmasının, saxlanmasının və satışının dövlət standartlarına, sanitariya, baytarlıq, yanğın əlеyhinə, əməyin mühafizəsi və təhlükəsizlik tехnikası qaydalarına uyğunluğuna zəmanət verən sistemdir.
+2.1.2. Etibarlı İstehsalat Təcrübəsi – dərman vasitələrinin texniki normativ hüquqi aktların tələblərinə uyğun istehsal olunduğunu və yoxlanıldığını, öz təyinatına, dövlət qeydiyyat sənədlərinin və bu dərman vasitəsinə dair aparılmış kliniki sınaqların nəticələrinə uyğunluğun qiymətləndirilməsinə dair prosedur;[^3]
+2.1.3. Etibarlı Distribüter Təcrübəsi – dərman vasitələrinin topdansatış müəssisələri tərəfindən alınmasına, saxlanılmasına və satışına dair texniki normativ hüquqi aktların tələblərinə, sanitariya, baytarlıq, yanğın əlеyhinə, əməyin mühafizəsi və təhlükəsizlik tехnikası qaydalarına uyğunluğuna zəmanət verən sistemdir.[^4]
 2.2. Bu Qaydada istifadə olunan digər anlayışlar “Dərman vasitələri haqqında” Azərbaycan Respublikasının Qanunu və bu sahədə Azərbaycan Respublikasının digər normativ hüquqi aktları ilə müəyyən edilmiş mənaları ifadə edir.
 3. Məlumatın təqdim edilməsi
 3.1. Yararsız dərman vasitələri barədə məlumatlar birbaşa Azərbaycan Respublikası Səhiyyə Nazirliyinin “Analitik Ekspertiza Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinə (bundan sonra – Qurum) və ya dərman vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin sahibinə, dərman və tibb vasitələrinin istehsalçısına, dərman vasitəsinin topdansatışını həyata keçirən hüquqi şəxslərə, tibb vasitələrinin topdansatışını həyata keçirən fiziki və hüquqi şəxslərə (bundan sonra – məsul şəxs) aşağıdakı subyektlər tərəfindən təqdim edilir:
@@ -41,7 +41,7 @@ QAYDASI
 5.2. Dərman vasitəsinin geri çağırılmasının aşağıdakı dərəcələri müəyyən edilir:
 5.2.1. birinci dərəcə – dərman vasitəsinin şəxsin həyat və sağlamlığına təhlükə yaratdığı və ya yarada biləcəyi hallar;
 5.2.2. ikinci dərəcə – dərman vasitəsinin şəxsin həyat və sağlamlığına müvəqqəti və müalicə edilə bilən təhlükə yaratdığı və ya yarada biləcəyi hallar;
-5.2.3. üçüncü dərəcə – dərman vasitəsinin şəxsin həyat və sağlamlığına birbaşa təhlükə yaratmadığı hallar (dərman vasitəsinin ilkin və ikincili qablaşma qüsurları, istifadə təlimatında olan texniki səhvlər və s.).
+5.2.3. üçüncü dərəcə – dərman vasitəsinin şəxsin həyat və sağlamlığına birbaşa təhlükə yaratmadığı hallar (dərman vasitəsinin ilkin və ikinci qablaşma qüsurları, istifadə təlimatında olan texniki səhvlər və s.).[^5]
 5.3. Dərman vasitəsinin geri çağırılmasının aşağıdakı səviyyələri müəyyən edilir:
 5.3.1. A səviyyəsi – son istifadəçiyə qədər;
 5.3.2. B səviyyəsi – son istifadəçini dərman vasitəsilə təmin edən müəssisələrə qədər (pərakəndə satış müəssisəsi, tibb müəssisəsi);
@@ -63,7 +63,7 @@ QAYDASI
 71.6. dərman vasitəsinin geri çağırılması üsulu;
 7.1.7. dərman vasitəsinin geri çağırılması ilə bağlı kompensasiyanın ödənilməsi forması.
 7.2. Məsul şəxs tərəfindən göndərilən dərman vasitəsinin geri çağırılması barədə məlumatda reklam xarakterli məlumatın yerləşdirilməsinə yol verilmir.
-7.3. Dərman vasitəsinin geri çağırılması ilə bağlı Qurum mediadan və özünün rəsmi internet səhifəsindən istifadə edərək, yararsız dərman vasitəsi haqqında əhalini məlumatlandırır. [^1]
+7.3. Dərman vasitəsinin geri çağırılması ilə bağlı Qurum mediadan və özünün rəsmi internet səhifəsindən istifadə edərək, yararsız dərman vasitəsi haqqında əhalini məlumatlandırır. [^6]
 7.4. Dərman vasitəsinin geri çağırılması ilə bağlı məsul şəxs geri çağırılma səviyyəsinə görə yararsız dərman vasitəsinin mövcud olduğu təşkilatlara və bu Qaydanın 1.3-cü bəndində nəzərdə tutulmuş tibb vasitələrinin mövcud olduğu fiziki şəxslərə yazılı məlumat göndərir.
 7.5. Dərman vasitəsinin geri çağırılması dərəcəsi nəzərə alınmaqla, bu Qaydanın 7.1-ci bəndində nəzərdə tutulan məlumat göndərildikdən sonra məsul şəxs dövriyyədə olan yararsız dərman vasitəsinin geri çağırılması üçün aşağıdakı müddətlərdə həmin dərman vasitəsini nəzarətə götürür və Etibarlı Distribüter Təcrübəsində nəzərdə tutulan tədbirləri görür:
 7.5.1. birinci dərəcəli geri çağırılma zamanı - 24 saat ərzində;
@@ -151,4 +151,11 @@ M.Y.
 1. 10 oktyabr 2023-cü il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 oktyabr 2023-cü il, “Xalq” qəzeti, 13 oktyabr 2023-cü il, № 223)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 10 oktyabr 2023-cü il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 7.3-cü bəndində “KİV-dən” sözləri “mediadan” sözü ilə əvəz edilmişdir.
+[^1]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 1.2-ci bəndə “istehsalı,” sözündən sonra “idxalı,” sözü əlavə edilmişdir.
+[^2]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 1.3-cü bənddə “Yüksək” sözü “Dərman maddələri və yüksək” sözləri ilə əvəz edilmişdir.
+[^3]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 2.1.2-ci yarımbənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.1.2. Etibarlı İstehsalat Təcrübəsi – keyfiyyətə təminatın əsas tərkib hissəsi olub dərman vasitəsinin daim müvafiq keyfiyyət standartlarına uyğun istehsal olunduğuna və yoxlanıldığına, öz təyinatına, dövlət qeydiyyat sənədlərinə və bu dərman vasitəsinə dair aparılmış kliniki sınaqların nəticələrinə uyğunluğuna zəmanət verən sistem;
+[^4]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 2.1.3-cü yarımbənddə “alınmasının, saxlanmasının və satışının dövlət standartlarına” sözləri “alınmasına, saxlanılmasına və satışına dair texniki normativ hüquqi aktların tələblərinə,” sözləri ilə əvəz edilmişdir.
+[^5]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 5.2.3-cü yarımbənddə “ikincili” sözü “ikinci” sözü ilə əvəz edilmişdir.
+[^6]: 10 oktyabr 2023-cü il tarixli 361 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin geri çağırılması Qaydası”nın 7.3-cü bəndində “KİV-dən” sözləri “mediadan” sözü ilə əvəz edilmişdir.

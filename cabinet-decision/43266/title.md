@@ -12,7 +12,7 @@ Dərman qutusunun tərkibinə və odsöndürənə dair tələblər, habelə onla
 1.2. Bu Sənəd nəqliyyat vasitələrində (minik və yük avtomobillərində, avtobusda, təkərli traktorda, yanqoşqulu motosikletdə, habelə tramvay və trolleybusda) olan dərman qutusunun tərkibinə və odsöndürənə dair tələbləri, habelə onlardan istifadə təlimatını müəyyən edir.
 2. Dərman qutusunun tərkibinə dair tələblər
 2.1. Sürücülər idarə etdikləri nəqliyyat vasitələrində (minik və yük avtomobillərində, avtobusda, təkərli traktorda, yanqoşqulu motosikletdə, habelə tramvay və trolleybusda) xüsusi dərman qutularının olmasını, onların komplektləşdirilməsini təmin etməlidirlər.
-2.2. Nəqliyyat vasitəsində olan dərman qutusunda bu Sənədin 1 nömrəli əlavəsində göstərilən tibbi ləvazimatlar və dərman vasitələri, habelə qeyri-tibb işçiləri tərəfindən ilk tibbi yardımın göstərilməsinə dair şəkilli (illüstrasiyalı) təlimat kitabçası olmalıdır.
+2.2. Nəqliyyat vasitəsində olan dərman qutusunda bu Sənədin 1 nömrəli əlavəsində göstərilən tibb vasitələri və dərman vasitələri, habelə qeyri-tibb işçiləri tərəfindən ilk tibbi yardımın göstərilməsinə dair şəkilli (illüstrasiyalı) təlimat kitabçası olmalıdır.[^1]
 3. Odsöndürənə dair tələblər
 3.1. Nəqliyyat vasitələri (minik və yük avtomobilləri, avtobus, təkərli traktor, habelə tramvay və trolleybus) növündən asılı olaraq, bu Sənədin 2 nömrəli əlavəsində göstərilən odsöndürənlərlə təmin olunmalıdır.
 3.2. Nəqliyyat vasitəsinin mühərrik bölməsi əlavə olaraq məsafədən işə salınan yanğınsöndürmə qurğusu ilə (su ilə, köpüklə və ya alovsuz aerozolla) təchiz edilə bilər.
@@ -25,7 +25,7 @@ Dərman qutusunun tərkibinə və odsöndürənə dair tələblər, habelə onla
 4. Dərman qutusundan istifadə təlimatı
 4.1. Dərman qutusundakı hər hansı dərman vasitəsi tam istifadə edildikdə, dərman vasitəsinin komplektləşdirmə qabı zədələndikdə, habelə dərman vasitəsinin yararlılıq müddəti bitdikdə, yerinə yenisi qoyulmalıdır.
 4.2. Dərman qutusu nəqliyyat vasitəsində elə yerdə saxlanılmalıdır ki, ətraf mühitin təsiri (günəş şüaları və s.) onun içindəki dərman vasitələrinə zərər yetirməsin. Dərman qutusu şüşə və digər tezsınan qablaşdırmada olan dərman vasitələrinin qorunmasını təmin etməlidir.
-4.3. Yol-nəqliyyat hadisəsi nəticəsində xəsarət almış şəxslərə ilk tibbi yardımın göstərilməsi üçün bu Sənədin 1 nömrəli əlavəsində göstərilən tibbi ləvazimatlardan aşağıdakı qaydada istifadə edilir:
+4.3. Yol-nəqliyyat hadisəsi nəticəsində xəsarət almış şəxslərə ilk tibbi yardımın göstərilməsi üçün bu Sənədin 1 nömrəli əlavəsində göstərilən tibb vasitələrindən aşağıdakı qaydada istifadə edilir:
 4.3.1. ilk tibbi yardımın göstərilməsi zamanı bütün hərəkətlər tibbi əlcəklərdən istifadə edilməklə aparılmalıdır;
 4.3.2. ətraflarda böyük (əsas) arteriyadan arterial qanaxma halında, qanaxma nöqtələrinə barmaqlarla basaraq yara sahəsindən yuxarı hissədə bazu və ya bud nahiyəsinə jqut sarınmalı, jqut qanaxma dayanan həddə kimi sıxılmalı və fiksə edilməli, jqutun sarınma vaxtı qeydə alınmalı və yaranın üzəri steril salfetlə örtülərək steril bintlə sarğı qoyulmalıdır;
 4.3.3. yara olduğu halda, steril salfet və bintdən istifadə edilməklə yaranın üzəri sıx sarınmalı, qanaxma olmadıqda və sıx sarğının tətbiqinə imkan olmadıqda yaranın üzərinə steril salfet qoyularaq leykoplastrla yapışdırılmalıdır. Mikrotravmaların üzərinə bakterisid leykoplastr yapışdırılmalıdır;
@@ -40,7 +40,7 @@ Dərman qutusunun tərkibinə və odsöndürənə dair tələblər, habelə onla
 5.7. Odsöndürən zədələndikdə, ondan istifadə edildikdə, yaxud yararlılıq müddəti bitdikdə, yenisi ilə əvəzlənməlidir.
  | “Dərman qutusunun tərkibinə və odsöndürənə dair tələblər, habelə onlardan istifadə təlimatı”na 1 nömrəli əlavə
 Dərman qutusunun tərkibi
-Sıra №-si | Tibbi ləvazimatların və dərman vasitələrinin adı | Ölçü vahidi | Miqdarı
+Sıra №-si | Tibb vasitələrinin və dərman vasitələrinin adı[^2] | Ölçü vahidi | Miqdarı
 1. Travma (çıxıqlar, sınıqlar, əzilmələr), şok, yaralanmalar zamanı istifadə olunan ağrıkəsici, şoka qarşı və iltihab əleyhinə vasitələr
 1.1. | Analgin 0.5 (yaxud əvəzedici) | qutu | 1
 1.2. | Portativ hipotermik (soyuducu) paket-konteyner | ədəd | 1
@@ -78,3 +78,9 @@ Sıra №-si | Nəqliyyat vasitələrinin növləri | Odsöndürənlərin növl�
 4. | Təhlükəli yükləri daşıyan nəqliyyat vasitələri (kabinədə və yük yerində olmaqla) | 2x5 (tozlu və ya karbon qazlı)
 5. | Səyyar laboratoriyalar | 2x5 və ya 1x10 (tozlu, köpüklü və ya karbon qazlı)
 6. | Təkərli traktor və digər xüsusi texnikalar: benzin yanacaqlı; dizel yanacaqlı | 1x5 (tozlu, köpüklü və ya karbon qazlı) 2x5 və ya 1x10 (tozlu, köpüklü və ya karbon qazlı)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman qutusunun tərkibinə və odsöndürənə dair tələblər, habelə onlardan istifadə təlimatı”nın 2.2-ci və 4.3-cü bəndlərində ismin müvafiq hallarında “tibbi ləvazimatlar” sözləri ismin müvafiq hallarında “tibb vasitələri” sözləri ilə əvəz edilmişdir.
+[^2]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman qutusunun tərkibinə və odsöndürənə dair tələblər, habelə onlardan istifadə təlimatı”n 1 nömrəli əlavə - “Dərman qutusunun tərkibi”nin “Tibbi ləvazimatların və dərman vasitələrinin adı” sütununun adında “Tibbi ləvazimatların” sözləri “Tibb vasitələrinin” sözləri ilə əvəz edilmişdir.

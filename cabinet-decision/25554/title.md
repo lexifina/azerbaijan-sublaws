@@ -336,7 +336,7 @@ Gəmilərin nəzarət yoxlamasına dair
 5.3.26. işıqlandırma sistemləri;
 5.3.27. havalandırma sistemləri;
 5.3.28. qidanın və içməli suyun keyfiyyəti və miqdarı;
-5.3.29. tibbi ləvazimatlar;
+5.3.29. tibb vasitələri;[^29]
 5.3.30. ərzaq anbarları, mətbəx, soyuducular və yeməkxana;
 5.3.31. sanitariya şəraiti;
 5.3.32. neftlə çirklənməyə qarşı gəminin fövqəladə mübarizə planı;
@@ -346,7 +346,7 @@ Gəmilərin nəzarət yoxlamasına dair
 5.3.36. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq konvensiyalarda və Beynəlxalq Dəniz Təşkilatının qətnamələrində nəzərdə tutulan digər tələblər.
 5.4. Gəminin geniş nəzarət yoxlamasının nəticələri nümunəvi forması Agentlik tərəfindən təsdiq edilən akt (forma B) ilə rəsmiləşdirilir. Tərtib olunmuş aktın bir nüsxəsi gəmi kapitanına, digər nüsxəsi isə dəniz limanı kapitanına və gəmi sahibinə təqdim edilir. Gəminin geniş nəzarət yoxlaması zamanı uyğunsuzluqlar aşkar edildikdə, nümunəvi forması Agentlik tərəfindən təsdiq edilən akt (forma B) tərtib olunur və aktın nüsxələri gəmi kapitanına, dəniz limanı kapitanına və gəmi sahibinə təqdim edilir.
 5.5. Bu Əsasnamənin 5.4-cü bəndində göstərilən akt əsasında müfəttiş tərəfindən aşağıdakı qərarlardan biri qəbul edilir:
-5.5.1. aşkar edilmiş uyğunsuzluqlar gəmi limanı və ya dəniz əməliyyatları bazasını tərk etməzdən əvvəl aradan qaldırılsın; [^29]
+5.5.1. aşkar edilmiş uyğunsuzluqlar gəmi limanı və ya dəniz əməliyyatları bazasını tərk etməzdən əvvəl aradan qaldırılsın; [^30]
 5.5.2. aşkar edilmiş uyğunsuzluqların növbəti limanda və ya dəniz əməliyyatları bazasında aradan qaldırılmasına icazə verilsin (bu halda növbəti liman və ya dəniz əməliyyatları bazası müvafiq qaydada məlumatlandırılmalıdır);
 5.5.3. aşkar edilmiş uyğunsuzluqlar 14 (on dörd) gün müddətində aradan qaldırılsın;
 5.5.4. aşkar edilmiş uyğunsuzluqlar 3 (üç) ay müddətində aradan qaldırılsın.
@@ -398,11 +398,11 @@ Gəmilərin nəzarət yoxlamasına dair
 6.1.42. qaz və zəhərli maddələrin sızmasını bildirən siqnalizasiya sisteminin nasaz vəziyyətdə olması.
 6.2. Gəminin səfərə çıxmasına icazə verilmədiyi (saxlanıldığı) hallarda bayraq dövləti, gəmi sahibi, gəminin nəzarəti altında olduğu təsnifat cəmiyyəti və Beynəlxalq Dəniz Təşkilatı məlumatlandırılmalıdır.
 6.3. Gəmidə onun təhlükəsiz istismarını istisna edən uyğunsuzluqlar aşkar edildikdə, yükləmə əməliyyatlarının dayandırılması barədə qərar qəbul olunur.
-6.4. Gəminin saxlanılmasına səbəb olan uyğunsuzluqlar aşkar edildikdə, nəzərdə tutulan səfərin xüsusiyyəti və müddəti, gəminin ölçüləri və növü, yükün xüsusiyyətləri, heyət üzvlərinin istirahət vaxtının təmin edilməsi nəzərə alınmaqla, gəminin texniki vəziyyəti imkan verdiyi hallarda ona yalnız təmir məqsədi ilə digər limana və ya dəniz əməliyyatları bazasınadək və ya gəmi təmiri müəssisəsinədək səfər etməsinə icazə verilə bilər. [^30]
+6.4. Gəminin saxlanılmasına səbəb olan uyğunsuzluqlar aşkar edildikdə, nəzərdə tutulan səfərin xüsusiyyəti və müddəti, gəminin ölçüləri və növü, yükün xüsusiyyətləri, heyət üzvlərinin istirahət vaxtının təmin edilməsi nəzərə alınmaqla, gəminin texniki vəziyyəti imkan verdiyi hallarda ona yalnız təmir məqsədi ilə digər limana və ya dəniz əməliyyatları bazasınadək və ya gəmi təmiri müəssisəsinədək səfər etməsinə icazə verilə bilər. [^31]
 6.5. Aşağıdakı hallarda gəmilərin Azərbaycan Respublikasının dəniz limanlarına və ya dəniz əməliyyatları bazalarına daxil olmasına icazə verilmir:
 6.5.1. gəminin bayrağı altında üzdüyü dövlət və ya gəmi sahibi liman nəzarəti üzrə ixtisaslaşmış beynəlxalq qurumların "qara siyahı"sında olduqda;
 6.5.2. gəminin uyğunsuzluqlar səbəbindən il ərzində Azərbaycan Respublikasının limanlarında 2 (iki) dəfədən artıq saxlanılması barədə qərar qəbul edildikdə;
-6.5.3. dəniz limanına və ya dəniz əməliyyatları bazasına daxil olmasına icazə verilməsi ilə bağlı müraciət edən gəmi dəniz üzgüçülüyünə, insan həyatına və dəniz ətraf mühitinin mühafizəsinə real təhlükə törətdikdə; [^31]
+6.5.3. dəniz limanına və ya dəniz əməliyyatları bazasına daxil olmasına icazə verilməsi ilə bağlı müraciət edən gəmi dəniz üzgüçülüyünə, insan həyatına və dəniz ətraf mühitinin mühafizəsinə real təhlükə törətdikdə; [^32]
 6.5.4. dövlətin müdafiəsi və təhlükəsizliyi ilə əlaqədar zərurət yarandıqda;
 6.5.5. qanunvericilikdə nəzərdə tutulan digər hallarda.
 7. Gəmilərin nəzarət yoxlaması nəticəsində qəbul edilmiş qərardan şikayətlərə baxılması qaydası
@@ -451,6 +451,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^26]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 4.1.20-ci yarımbəndi ləğv edilmişdir.
 [^27]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.3.1-ci yarımbəndində “heyətin minimum” sözləri “minimum heyət” sözləri ilə əvəz edilmişdir.
 [^28]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.3.4-cü yarımbəndində “sertifikatları” sözü “şəhadətnamələri” sözü ilə əvəz edilmişdir.
-[^29]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.5.1-ci, 5.5.2-ci (hər iki halda) və 6.5.3-cü yarımbəndlərə ismin müvafiq hallarında “liman” sözündən sonra ismin müvafiq hallarında “və ya dəniz əməliyyatları bazası” sözləri əlavə edilmişdir.
-[^30]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 6.4-cü bəndində “limanadək” sözü “limana və ya dəniz əməliyyatları bazasınadək” sözləri ilə əvəz edilmişdir.
-[^31]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 6.5.3-cü yarımbəndə (üçüncü halda) “dəniz” sözündən sonra “ətraf” sözü əlavə edilmişdir.
+[^29]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.3.29-cu yarımbəndində “tibbi ləvazimatlar” sözləri “tibb vasitələri” sözləri ilə əvəz edilmişdir.
+[^30]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 5.5.1-ci, 5.5.2-ci (hər iki halda) və 6.5.3-cü yarımbəndlərə ismin müvafiq hallarında “liman” sözündən sonra ismin müvafiq hallarında “və ya dəniz əməliyyatları bazası” sözləri əlavə edilmişdir.
+[^31]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 6.4-cü bəndində “limanadək” sözü “limana və ya dəniz əməliyyatları bazasınadək” sözləri ilə əvəz edilmişdir.
+[^32]: 4 sentyabr 2024-cü il tarixli 393 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Gəmilərin nəzarət yoxlamasına dair Əsasnamə”nin 6.5.3-cü yarımbəndə (üçüncü halda) “dəniz” sözündən sonra “ətraf” sözü əlavə edilmişdir.

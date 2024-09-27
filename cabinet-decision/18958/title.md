@@ -245,7 +245,7 @@ Olimpiya Oyunlarına dördillik hazırlıq mərhələsində milli yığma komand
 milli yığma komandaların üzvlərinin yarışqabağı adaptasiyası;
 idmanda dopinq problemləri və buna nəzarət;
 adoptogen bioloji fəal maddələrin idmanda istifadə olunması və farmakoloji təminat;
-idmançının göstəricilərinə təsir edən müxtəlif tibbi preparatlardan və qidaya əlavələrdən istifadə.
+idmançının göstəricilərinə təsir edən müxtəlif dərman vasitələrindən və qidaya əlavələrdən istifadə.[^7]
 4.4. Milli yığma komandaların üzvlərinin tibbi təminatı idmançıların əsaslı tibbi müayinəsini (idmançıların fiziki inkişafı, sağlamlığı və funksional vəziyyəti haqqında məlumat) və müalicəsini özündə əks etdirir.
 4.5. Əsaslı tibbi müayinənin məqsədi aşağıdakılardır:
 milli yığma komandaların idmançılarının funksional imkanlarının səviyyəsinin müəyyən edilməsi;
@@ -254,15 +254,15 @@ patoloji hallara səbəb olan riskli amillərin müəyyən edilməsi;
 idman ustalığı səviyyəsindən asılı olaraq, hazırlıq dövrü prosesində idmançının fiziki inkişaf səviyyəsinin dəyişilməsinin diaqnostikası;
 idmançının orqanizminin sağlamlığı haqqında məlumatın təhlili və buna uyğun olaraq, onun fərdi hazırlıq planlarında müvafiq düzəlişlərin (əlavə və dəyişikliklərin) aparılması.
 Əsaslı tibbi müayinənin nəticələri idmançıların tibbi sənədlərində qeyd olunur.
-4.6. Milli yığma komandaların beynəlxalq yarışlara hazırlığı və beynəlxalq yarışlarda iştirakı zamanı elmi-metodiki və tibbi təminatı Nazirlik (elmi-metodiki təminata münasibətdə), Azərbaycan Respublikasının Səhiyyə Nazirliyi və Tibbi Ərazi Bölmələrini İdarəetmə Birliyi (tibbi təminata münasibətdə), Milli Olimpiya, Paralimpiya, Deflimpiya, Xüsusi Olimpiya komitələri və respublika idman federasiyaları tərəfindən həyata keçirilir.[^7]
-4.7. “İdmanda dopinqə qarşı mübarizə haqqında” Beynəlxalq Konvensiya və Ümumdünya Antidopinq Məcəlləsi ilə qadağan edilmiş dopinq vasitələrindən və üsullarından istifadəyə qarşı yönəlmiş nəzarət “İdmanda dopinq vasitələrindən və üsullarından istifadəyə qarşı mübarizə haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.[^8]
+4.6. Milli yığma komandaların beynəlxalq yarışlara hazırlığı və beynəlxalq yarışlarda iştirakı zamanı elmi-metodiki və tibbi təminatı Nazirlik (elmi-metodiki təminata münasibətdə), Azərbaycan Respublikasının Səhiyyə Nazirliyi və Tibbi Ərazi Bölmələrini İdarəetmə Birliyi (tibbi təminata münasibətdə), Milli Olimpiya, Paralimpiya, Deflimpiya, Xüsusi Olimpiya komitələri və respublika idman federasiyaları tərəfindən həyata keçirilir.[^8]
+4.7. “İdmanda dopinqə qarşı mübarizə haqqında” Beynəlxalq Konvensiya və Ümumdünya Antidopinq Məcəlləsi ilə qadağan edilmiş dopinq vasitələrindən və üsullarından istifadəyə qarşı yönəlmiş nəzarət “İdmanda dopinq vasitələrindən və üsullarından istifadəyə qarşı mübarizə haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.[^9]
 4.8. Milli yığma komandaların antidopinq təminatı aşağıdakıları özündə əks etdirir:
 milli yığma komandaların idmançıları, məşqçiləri və tibbi personalları üçün xüsusi antidopinq maarifləndirmə proqramları üzrə (Ümumdünya Antidopinq Agentliyi tərəfindən qadağan olunmuş dərman maddələrinin siyahısının izahı, idmançıların, həkimlərin və məşqçilərin məsuliyyətlərinin izahı, dopinq nəzarətinin klassik reqlamenti ilə tanışlıq) seminar-məşğələlərin mütəmadi olaraq təşkili və keçirilməsi;
 respublika və beynəlxalq miqyaslı yarışlarda, habelə yarışdankənar vaxtlarda dopinq nəzarətinin keçirilməsi;
 terapevtik istifadə ilə bağlı sorğuların vaxtında antidopinq təşkilatlarına, ÜADA-ya göndərilməsi, bu məsələlərlə bağlı mübahisəli və mürəkkəb vəziyyətlər yarandığı zaman tibbi ekspertlərin rəyinin öyrənilməsi, terapevtik istifadə məsələləri üzrə idman federasiyaları ilə qarşılıqlı fəaliyyəti tənzimləmək üçün xüsusi komissiyaların yaradılması;
-ÜADA tərəfindən akkreditasiya edilmiş laboratoriyalarından idmançıların bioloji nümunələrinin yoxlamalarının nəticələrinin əldə edilməsi, antidopinq qaydalarının pozulması aşkar edildiyi təqdirdə, idman federasiyalarının (assosiasiyalarının) bu barədə məlumatlandırılması;[^9]
-“İdmanda dopinq vasitələrindən və üsullarından istifadəyə qarşı mübarizə haqqında” Azərbaycan Respublikasının Qanununun 19-cu maddəsində nəzərdə tutulmuş vəzifələrin həyata keçirilməsi;[^10]
-dopinq nümunəsinin götürülməsi üçün mütəxəssis heyətinin təlimi və attestasiyasının keçirilməsinin təşkil edilməsi.[^11]
+ÜADA tərəfindən akkreditasiya edilmiş laboratoriyalarından idmançıların bioloji nümunələrinin yoxlamalarının nəticələrinin əldə edilməsi, antidopinq qaydalarının pozulması aşkar edildiyi təqdirdə, idman federasiyalarının (assosiasiyalarının) bu barədə məlumatlandırılması;[^10]
+“İdmanda dopinq vasitələrindən və üsullarından istifadəyə qarşı mübarizə haqqında” Azərbaycan Respublikasının Qanununun 19-cu maddəsində nəzərdə tutulmuş vəzifələrin həyata keçirilməsi;[^11]
+dopinq nümunəsinin götürülməsi üçün mütəxəssis heyətinin təlimi və attestasiyasının keçirilməsinin təşkil edilməsi.[^12]
 Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 24 dekabr tarixli, 198 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması
 QAYDALARI
@@ -284,11 +284,11 @@ müraciət edən təşkilatın təsis sənədlərinin, hüquqi şəxsin dövlət
 idman növü (fənni) üzrə yarışların keçirilməsi qaydaları;
 idman növünün (fənninin) perspektiv inkişaf proqramı;
 idman növünün (fənninin) təlimi üzrə metodiki təlimatlar və tövsiyələr.
-Ölkə ərazisində yayılan idman növünün (fənninin) tanınması üçün müraciətə əlavə olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^12]
+Ölkə ərazisində yayılan idman növünün (fənninin) tanınması üçün müraciətə əlavə olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^13]
 4. XÜSUSİ QEYDLƏR
 4.1. Ölkə ərazisində yayılan idman növünün (fənninin) tanınması haqqında təqdim olunmuş rəsmi müraciətə Nazirlikdə yaradılmış xüsusi komissiyada 2 (iki) həftə ərzində baxılır. Komissiyanın rəyi müsbət olduğu halda, məsələ Nazirliyin kollegiyasının müzakirəsinə təqdim edilir. İdman növünün (fənninin) tanınması haqqında qərar Nazirlik tərəfindən qəbul edilir və 2 (iki) həftə ərzində bu barədə müraciət edənə rəsmi olaraq yazılı formada məlumat göndərilir.
 4.2. Xüsusi komissiya ölkə ərazisində yayılan idman növünün (fənninin) tanınması ilə bağlı qeyri-müsbət qərar qəbul edərsə, bu barədə 2 (iki) həftə ərzində müraciət edənə idman növünün (fənninin) tanınmaması səbəbləri haqqında rəsmi yazılı məlumat verilməlidir. Müraciət edən həmin səbəbləri aradan qaldırmaqla, 6 (altı) aydan sonra ölkə ərazisində yayılan idman növünün (fənninin) tanınması ilə bağlı yenidən müraciət edə bilər.
-4.3. Nazirlik rəsmi qaydada tanınmış idman növü (fənni) haqqında mediada və özünün xüsusi bülletenində məlumat dərc etdirir.[^13]
+4.3. Nazirlik rəsmi qaydada tanınmış idman növü (fənni) haqqında mediada və özünün xüsusi bülletenində məlumat dərc etdirir.[^14]
 Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 24 dekabr tarixli, 198 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Respublika idman federasiyalarının dövlət reyestrinin aparılması
 QAYDALARI
@@ -296,7 +296,7 @@ QAYDALARI
 Bu Qaydalar "Bədən tərbiyəsi və idman haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.9-cu bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
 2. RESPUBLİKA İDMAN FEDERASİYALARININ (ASSOSİASİYALARININ) DÖVLƏT REYESTRİNƏ DAXİL EDİLMƏSİ QAYDALARI VƏ TƏLƏBLƏRİ
 2.1. Respublika idman federasiyalarının dövlət reyestri (bundan sonra — RİFDR) Azərbaycan Respublikasının Gənclər və İdman Nazirliyi (bundan sonra — Nazirlik) tərəfindən aparılır.
-2.2. İctimai birlik dövlət akkreditasiyasından keçdikdən sonra respublika idman federasiyası statusunu alır və respublika idman federasiyalarının dövlət reyestrinə daxil edilir.[^14]
+2.2. İctimai birlik dövlət akkreditasiyasından keçdikdən sonra respublika idman federasiyası statusunu alır və respublika idman federasiyalarının dövlət reyestrinə daxil edilir.[^15]
 2.3. RİFDR aşağıdakılardan ibarətdir:
 qeydiyyatın sıra nömrəsi;
 respublika idman federasiyasının (assosiasiyasının) adı və kod nömrəsi;
@@ -306,12 +306,12 @@ beynəlxalq və digər idman qurumlarına üzvlük haqqında məlumat;
 fəaliyyəti dayandırılmış, ləğv edilmiş və ya yenidən təşkil olunmuş respublika idman federasiyaları (assosiasiyaları) haqqında məlumatlar.
 2.4. RİFDR-ə daxil olma haqqında Nazirliyə təqdim edilmiş sənədlər bu Qaydaların tələblərinə uyğun gəlmədiyi halda, məsələyə baxılmır və həmin sənədlər 2 (iki) həftə ərzində müraciət edənə qaytarılır.
 2.5. Nazirlik təqdim olunmuş sənədlərdəki məlumatların həqiqətə uyğun olmadığı, qeyri-dəqiq və səhv olduğu hallarda, müvafiq respublika idman federasiyasının (assosiasiyasının) RİFDR-ə daxil edilməməsi haqqında qərar qəbul edir və bu barədə 10 (on) gün ərzində həmin təşkilatı rəsmi qaydada məlumatlandırır.
-2.4. Nazirlik təqdim edilmiş sənədlər əsasında respublika idman federasiyasının (assosiasiyasının) RİFDR-ə daxil edilməsi haqqında qərarın surətini və reyestr qeydiyyatı haqqında şəhadətnaməni 1 (bir) ay ərzində müvafiq respublika idman federasiyasına (assosiasiyasına) təqdim edir.[^15]
+2.4. Nazirlik təqdim edilmiş sənədlər əsasında respublika idman federasiyasının (assosiasiyasının) RİFDR-ə daxil edilməsi haqqında qərarın surətini və reyestr qeydiyyatı haqqında şəhadətnaməni 1 (bir) ay ərzində müvafiq respublika idman federasiyasına (assosiasiyasına) təqdim edir.[^16]
 3. RİFDR-də dəyİşİklİk edİlməsİ
 3.1. RİFDR-də dəyişikliklər edilməsi Nazirlik tərəfindən aşağıdakı hallarda həyata keçirilir:
 təqdim edilmiş sənəd və məlumatlara əlavələr və dəyişikliklər edildikdə;
 hər hansı bir respublika idman federasiyasının (assosiasiyasının) fəaliyyəti dayandırıldıqda və ya ləğv edildikdə.
-3.3-1. Respublika idman federasiyası (assosiasiyası) təklif etdiyi dəyişiklikləri təsdiqləyən sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^16]
+3.3-1. Respublika idman federasiyası (assosiasiyası) təklif etdiyi dəyişiklikləri təsdiqləyən sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^17]
 3.2. RİFDR-də dəyişikliklər respublika idman federasiyasının (assosiasiyasının) rəsmi müraciəti əsasında Nazirlik tərəfindən qəbul edilmiş qərarla edilir.
 3.3. Respublika idman federasiyası (assosiasiyası) təklif etdiyi dəyişiklikləri təsdiqləyən sənədləri öz müraciətinə əlavə etməlidir. Əks halda, həmçinin, təqdim olunmuş sənədlər həqiqətə uyğun olmadıqda, qeyri-dəqiq və səhv tərtib olunduqda, Nazirlik dəyişikliklər haqqında qaldırılmış məsələyə baxmır və bu barədə müraciət edəni 10 (on) gün ərzində rəsmi məlumatlandırır.
 3.4. Təqdim olunmuş sənədlər əsasında RİFDR-də dəyişikliklər aparılması və yaxud aparılmaması haqqında Nazirlik tərəfindən qəbul edilmiş qərar müəyyən edilmiş qaydalara uyğun olaraq 10 (on) gün ərzində müraciət edənə göndərilir.
@@ -328,8 +328,8 @@ QAYDALARI
 2.2. Azərbaycan Respublikasının Gənclər və İdman Nazirliyi (bundan sonra-Nazirlik) tərəfindən tanınmış idman növlərinin (fənlərinin) İNDR-ə daxil edilməsi müvafiq idman növləri üzrə respublika idman federasiyaları (assosiasiyaları), bədən tərbiyəsi və idman təşkilatları, icra hakimiyyəti və yerli özünüidarəetmə orqanlarının rəsmi müraciətləri əsasında Nazirlik tərəfindən həyata keçirilir.
 2.3. İNDR-ə daxil edilməsi üçün aşağıdakı sənədlər tələb olunur:
 idman növünün (fənninin) İNDR-ə daxil edilməsi haqqında rəsmi müraciət;
-idman növünün (fənninin) tanınması haqqında Nazirliyin qərarının təsdiq edilmiş surəti.[^17]
-2.2. Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü (fənni) İNDR-ə Nazirliyin qərarı əsasında daxil edilir.[^18]
+idman növünün (fənninin) tanınması haqqında Nazirliyin qərarının təsdiq edilmiş surəti.[^18]
+2.2. Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü (fənni) İNDR-ə Nazirliyin qərarı əsasında daxil edilir.[^19]
 3. XÜSUSİ QEYDLƏR
 3.1. Müvafiq idman növü üzrə ictimai birliyə respublika idman federasiyası statusunun verilməsi üçün onun dövlət akkreditasiyası məsələsinə yalnız həmin idman növünün İNDR-ə daxil edilməsindən sonra baxıla bilər.
 3.2. Hər ilin yekunlarına görə Nazirlik İNDR-ə daxil edilmiş bütün idman növlərinin (fənlərinin) siyahısını öz bülletenində və rəsmi sənədlər toplusunda nəşr etdirir.
@@ -345,7 +345,7 @@ Azərbaycan Respublikasının Əməkdar Bədən Tərbiyəsi və İdman Xadimi
 Azərbaycan Respublikasının Əməkdar Məşqçisi
 Azərbaycan Respublikasının Əməkdar İdman Ustası
 Azərbaycan Respublikasının Fəxri Bədən Tərbiyəsi və İdman İşçisi
-İlk ad Azərbaycan Respublikası Gənclər və İdman Nazirliyinin (bundan sonra — Nazirlik) təqdimatı əsasında Azərbaycan Respublikasının Prezidenti tərəfindən, sonrakı üç ad isə respublika miqyaslı bədən tərbiyəsi və idman təşkilatlarının, idman növləri üzrə respublika federasiyalarının təqdimatları əsasında Nazirliyin kollegiyasının qərarı ilə verilir.[^19]
+İlk ad Azərbaycan Respublikası Gənclər və İdman Nazirliyinin (bundan sonra — Nazirlik) təqdimatı əsasında Azərbaycan Respublikasının Prezidenti tərəfindən, sonrakı üç ad isə respublika miqyaslı bədən tərbiyəsi və idman təşkilatlarının, idman növləri üzrə respublika federasiyalarının təqdimatları əsasında Nazirliyin kollegiyasının qərarı ilə verilir.[^20]
 2. İDMAN DƏRƏCƏLƏRİ
 Azərbaycan Respublikasının idmançılarına aşağıdakı dərəcələr verilir:
 Beynəlxalq İdman Ustası
@@ -359,7 +359,7 @@ III idman dərəcəsi
 IV idman dərəcəsi
 Beynəlxalq İdman Ustası, Beynəlxalq Qrossmeyster, Qrossmeyster idman dərəcələri idmançıların beynəlxalq yarışlarda iştirakının nəticələrinə əsasən idman növləri üzrə beynəlxalq idman federasiyaları tərəfindən verilir.
 Respublika idman dərəcələri hər olimpiya dövrü üçün 4 (dörd) illik müddətə müvafiq idman növləri üzrə respublika idman federasiyalarının (assosiasiyalarının) təklifləri əsasında Nazirlik tərəfindən hazırlanmış və təsdiq edilmiş respublika Vahid idman təsnifatının tələb və şərtləri əsasında verilir.
-İdman Ustası və İdman Ustalığına namizəd dərəcələri — Nazirlik; I idman dərəcəsi — Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri, respublika miqyaslı bədən tərbiyəsi və idman təşkilatları; II, III və IV idman dərəcələri isə bədən tərbiyəsi və idman təşkilatları, idman klubları və idman məktəbləri tərəfindən müvafiq təqdimatlar əsasında respublika Vahid idman təsnifatına uyğun olaraq verilir.[^20]
+İdman Ustası və İdman Ustalığına namizəd dərəcələri — Nazirlik; I idman dərəcəsi — Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri, respublika miqyaslı bədən tərbiyəsi və idman təşkilatları; II, III və IV idman dərəcələri isə bədən tərbiyəsi və idman təşkilatları, idman klubları və idman məktəbləri tərəfindən müvafiq təqdimatlar əsasında respublika Vahid idman təsnifatına uyğun olaraq verilir.[^21]
 İdman ustalığına namizəd dərəcəsi, həmçinin, Naxçıvan MR-ın Gənclər və İdman Nazirliyi və Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi tərəfindən verilir.
 Beynəlxalq İdman Ustası, Beynəlxalq Qrossmeyster, Qrossmeyster, İdman Ustası dərəcələri daimi, digər dərəcələr isə verildiyi vaxtdan etibarən 2 (iki) il müddətində etibarlı sayılır.
 3. MƏŞQÇİLƏRİN TƏSNİFAT KATEQORİYALARI
@@ -376,7 +376,7 @@ I dərəcəli hakim
 İdman hakimi.
 "Beynəlxalq dərəcəli hakim" dərəcəsi hakimlərin beynəlxalq yarışlarda iştirakının nəticələrinə əsasən müvafiq idman növləri üzrə beynəlxalq federasiyalar tərəfindən verilir.
 "Respublika dərəcəli hakim" dərəcəsi müvafiq idman növləri üzrə respublika idman federasiyalarının təqdimatı əsasında Nazirliyin kollegiyasının qərarı ilə verilir.
-"1-ci dərəcəli hakim" dərəcəsi müvafiq təqdimatlar əsasında Naxçıvan MR-in Gənclər və İdman Nazirliyi, Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri, respublika miqyaslı bədən tərbiyəsi və idman təşkilatları və müvafiq idman növləri üzrə respublika idman federasiyaları tərəfindən verilir.[^21]
+"1-ci dərəcəli hakim" dərəcəsi müvafiq təqdimatlar əsasında Naxçıvan MR-in Gənclər və İdman Nazirliyi, Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri, respublika miqyaslı bədən tərbiyəsi və idman təşkilatları və müvafiq idman növləri üzrə respublika idman federasiyaları tərəfindən verilir.[^22]
 "İdman hakimi" dərəcəsi bədən tərbiyəsi və idman təşkilatları, idman klubları və idman məktəbləri tərəfindən verilir.
 İdman hakimlərinin təsnifat dərəcələri respublika Vahid idman təsnifatının müvafiq dövr üçün müəyyən edilmiş normaları, tələbləri və şərtləri əsasında verilir.
 Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 24 dekabr tarixli, 198 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
@@ -385,7 +385,7 @@ S İ Y A H I S I
 Bu Siyahı “Bədən tərbiyəsi və idman haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli, 147 nömrəli Fərmanının 1.14-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır.
 Dövlət bədən tərbiyəsi - idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin siyahısı aşağıda göstərildiyi kimi müəyyən edilir:
 şəhid ailələrindən olan uşaqlar;
-müharibə ilə əlaqədar və Çernobıl AES-də qəza nəticəsində əlilliyi müəyyən edilmiş şəxslər;[^22]
+müharibə ilə əlaqədar və Çernobıl AES-də qəza nəticəsində əlilliyi müəyyən edilmiş şəxslər;[^23]
 bədən tərbiyəsi və idman sahəsində yüksək dövlət təltiflərinə və fəxri adlara malik olan şəxslər;
 Olimpiya Oyunlarının, Dünya və Avropa yarışlarının mükafatçıları;
 “Bədən tərbiyəsi və idman haqqında” Azərbaycan Respublikası Qanununun 58.4-cü maddəsində nəzərdə tutulmuş şəxslər.
@@ -414,19 +414,20 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 22 sentyabr 2016-cı il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-tətbiqi və xidməti-tətbiqi idman növlərinin Siyahısı”nda “İdman növlərinin inkişafına rəhbərlik edən mərkəzi icra hakimiyyəti orqanı (aidiyyəti üzrə)” sütunundan “Milli Təhlükəsizlik Nazirliyi,” sözləri çıxarılmışdır və həmin sütunda “Ədliyyə Nazirliyi,” sözlərindən sonra “Dövlət Təhlükəsizliyi Xidməti, Xarici Kəşfiyyat Xidməti,” sözləri əlavə edilmişdir.
     25 avqust 2022-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hərbi-tətbiqi və xidməti-tətbiqi idman növlərinin Siyahısı”nın “İdman növlərinin inkişafına rəhbərlik edən mərkəzi icra hakimiyyəti orqanı (aidiyyəti üzrə)” sütununda hər iki halda “Xüsusi Dövlət Mühafizə Xidməti” sözləri “Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti, Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti, Strateji Obyektlərin Mühafizəsi Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
 [^6]: 19 aprel 2017-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İdman növlərinin inkişafına rəhbərlik edən mərkəzi icra hakimiyyəti orqanı (aidiyyəti üzrə)” sütunundan “, Dövlət Feldyeger Xidməti” sözləri çıxarılmışdır.
-[^7]: 29 sentyabr 2021-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli yığma komandaların maddi-texniki, elmi-metodiki, tibbi-bioloji, tibbi və antidopinq təminatı Qaydası”nın 4.6-cı bəndində “və Azərbaycan Respublikasının Səhiyyə Nazirliyi” sözləri “(elmi-metodiki təminata münasibətdə), Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi (tibbi təminata münasibətdə)” sözləri ilə əvəz edilmişdir.
+[^7]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli yığma komandaların maddi-texniki, elmi-metodiki, tibbi-bioloji, tibbi və antidopinq təminatı Qaydası”nın 4.3-cü bəndinin beşinci abzasında “tibbi preparatlardan” sözləri “dərman vasitələrindən” sözləri ilə əvəz edilmişdir.
+[^8]: 29 sentyabr 2021-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli yığma komandaların maddi-texniki, elmi-metodiki, tibbi-bioloji, tibbi və antidopinq təminatı Qaydası”nın 4.6-cı bəndində “və Azərbaycan Respublikasının Səhiyyə Nazirliyi” sözləri “(elmi-metodiki təminata münasibətdə), Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi (tibbi təminata münasibətdə)” sözləri ilə əvəz edilmişdir.
     4 noyabr 2023-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli yığma komandaların maddi-texniki, elmi-metodiki, tibbi-bioloji, tibbi və antidopinq təminatı Qaydası”nın 4.6-cı bəndində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
-[^8]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.7-ci bənd yeni redaksiyada verilmişdir.
+[^9]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.7-ci bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.7. Azərbaycan Respublikasında qadağan edilmiş dopinq vasitələrindən və metodlarından istifadəyə qarşı yönəldilmiş vahid siyasət "Bədən tərbiyəsi və idman haqqında" Azərbaycan Respublikasının Qanununa uyğun olaraq Nazirlik tərəfindən həyata keçirilir.
-[^9]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.8-ci bəndin beşinci abzasında “antidopinq” sözü “ÜADA tərəfindən akkreditasiya edilmiş” sözləri ilə və “analizin xoşagəlməz nəticələri” sözləri “antidopinq qaydalarının pozulması” sözləri ilə əvəz edilmişdir.
-[^10]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.8-ci bəndin altıncı abzası yeni redaksiyada verilmişdir.
+[^10]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.8-ci bəndin beşinci abzasında “antidopinq” sözü “ÜADA tərəfindən akkreditasiya edilmiş” sözləri ilə və “analizin xoşagəlməz nəticələri” sözləri “antidopinq qaydalarının pozulması” sözləri ilə əvəz edilmişdir.
+[^11]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.8-ci bəndin altıncı abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     dopinqin müəyyən edilməsi məqsədi ilə keçirilən "A" nümunəsinin analizi xoşagəlməz nəticə verdiyi təqdirdə, idmançıya onun hüquqlarının bildirilməsi;
-[^11]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.8-ci bəndin yeddinci abzası ləğv edilmişdir.
-[^12]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması Qaydaları”nın 3-cü hissəsinə yeni məzmunda yeddinci abzas əlavə edilmişdir.
-[^13]: 4 sentyabr 2023-cü il tarixli 302 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması Qaydaları”nın 4.3-cü bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
-[^14]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci bəndi yeni redaksiyada verilmişdir.
+[^12]: 17 mart 2017-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4.8-ci bəndin yeddinci abzası ləğv edilmişdir.
+[^13]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması Qaydaları”nın 3-cü hissəsinə yeni məzmunda yeddinci abzas əlavə edilmişdir.
+[^14]: 4 sentyabr 2023-cü il tarixli 302 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ölkə ərazisində yayılan idman növlərinin və idman fənlərinin tanınması Qaydaları”nın 4.3-cü bəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^15]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2. RİFDR-ə daxil edilməsi üçün Nazirlik tərəfindən respublika idman federasiyalarından (assosiasiyalarından) aşağıdakı sənədlər tələb olunur:
     akkreditasiya barədə qərarın təsdiq edilmiş surəti;
@@ -434,13 +435,13 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     təşkilati strukturu;
     beynəlxalq və digər idman qurumlarına üzvlüyü haqqında məlumat;
     rəhbərliyi və rəhbər orqanlarının tərkibi haqqında məlumat.
-[^15]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü və 2.5-ci bəndləri çıxarılmışdır və 2.6-cı bəndi 2.4-cü bənd hesab edilmişdir.
-[^16]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları”na yeni məzmunda 3.3-1-ci bənd əlavə edilmişdir.
-[^17]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci və 2.3-cü bəndləri çıxarılmışdır və 2.4-cü bəndi 2.2-ci bənd hesab edilmişdir.
-[^18]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü bəndində "İdman növü" sözləri "Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü" sözləri ilə əvəz edilmişdir.
-[^19]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri"nin 1-ci bəndinin altıncı abzasında "İlk iki ad" sözləri "İlk ad" sözləri ilə, "sonrakı iki ad" sözləri isə "sonrakı üç ad" sözləri ilə əvəz edilmişdir.
-[^20]: 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri”nin 2-ci hissəsinin on üçüncü abzasında “şəhər (rayon) gənclər və idman baş idarələri (idarələri)” sözləri “Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri” sözləri ilə, on dördüncü abzasında “Bakı şəhər Gənclər və İdman Baş İdarəsi” sözləri “Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi” sözləri ilə əvəz edilmişdir.
-[^21]: 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri”nin 4-cü hissəsinin səkkizinci abzasında “şəhər (rayon) gənclər və idman baş idarələri (idarələri)” sözləri “Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri” sözləri ilə əvəz edilmişdir.
-[^22]: 21 oktyabr 2020-ci il tarixli 406 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət bədən tərbiyəsi - idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin Siyahısı”nın ikinci hissəsinin üçüncü abzası yeni redaksiyada verilmişdir.
+[^16]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü və 2.5-ci bəndləri çıxarılmışdır və 2.6-cı bəndi 2.4-cü bənd hesab edilmişdir.
+[^17]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Respublika idman federasiyalarının dövlət reyestrinin aparılması Qaydaları”na yeni məzmunda 3.3-1-ci bənd əlavə edilmişdir.
+[^18]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.2-ci və 2.3-cü bəndləri çıxarılmışdır və 2.4-cü bəndi 2.2-ci bənd hesab edilmişdir.
+[^19]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "İdman növlərinin dövlət reyestrinin aparılması Qaydaları"nın 2.4-cü bəndində "İdman növü" sözləri "Ölkə ərazisində qanunvericiliklə müəyyən edilmiş qaydada tanınmış idman növü" sözləri ilə əvəz edilmişdir.
+[^20]: 12 aprel 2010-cu il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri"nin 1-ci bəndinin altıncı abzasında "İlk iki ad" sözləri "İlk ad" sözləri ilə, "sonrakı iki ad" sözləri isə "sonrakı üç ad" sözləri ilə əvəz edilmişdir.
+[^21]: 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri”nin 2-ci hissəsinin on üçüncü abzasında “şəhər (rayon) gənclər və idman baş idarələri (idarələri)” sözləri “Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri” sözləri ilə, on dördüncü abzasında “Bakı şəhər Gənclər və İdman Baş İdarəsi” sözləri “Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi” sözləri ilə əvəz edilmişdir.
+[^22]: 30 dekabr 2023-cü il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında bədən tərbiyəsi və idman sahəsində idman adları, idman dərəcələri, məşqçilərin təsnifat kateqoriyaları və idman hakimlərinin təsnifat dərəcələri”nin 4-cü hissəsinin səkkizinci abzasında “şəhər (rayon) gənclər və idman baş idarələri (idarələri)” sözləri “Nazirliyin Bakı Şəhər Gənclər və İdman İdarəsi və regional idarələri” sözləri ilə əvəz edilmişdir.
+[^23]: 21 oktyabr 2020-ci il tarixli 406 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət bədən tərbiyəsi - idman təşkilatlarında bədən tərbiyəsi və idman xidmətləri güzəştli şərtlərlə göstərilən bəzi kateqoriyadan olan şəxslərin Siyahısı”nın ikinci hissəsinin üçüncü abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     müharibə və Çernobıl əlilləri;
