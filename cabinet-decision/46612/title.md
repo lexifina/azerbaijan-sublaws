@@ -59,6 +59,8 @@ QAYDASI
 4.1. Bu Qaydanın 3.1.1-3.1.7-ci yarımbəndlərində əhatə olunmayan xüsusi müsadirə edilmiş əmlakın hərraca çıxarılması və hərracda satılması barədə təlimat müəyyən edilənədək həmin əmlakın hərraca çıxarılması və hərracda satılması müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın hərraca çıxarılması və hərracda satılması barədə təlimata uyğun həyata keçirilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 381)
+2. 21 may 2024-cü il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2024-cü il, “Xalq” qəzeti, 24 may 2024-cü il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 606)
+3. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 may 2024-cü il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Xüsusi müsadirə edilmiş əmlakın dövlət nəfinə verilməsi Qaydası”nda 2.4-cü bəndin ikinci cümləsinə “əmlakın” sözündən sonra “məcburi” sözü əlavə edilmişdir.
