@@ -277,40 +277,45 @@ o cümlədən: yük | 234
 xüsusi təyinatlı | 235
 avtobuslar | 236
 minik avtomobilləri | 237
-III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü
+III bölmə. Nəqliyyat vasitələrinin mühərrik növünə və yük tutumuna görə bölgüsü[^3]
 Göstəricilər | Sətrin kodu | Nəqliyyat vasitələrinin sayı, ilin sonuna
 Cəmi | o cümlədən ilkin qeydiyyatdan keçənlər
 A | B | 1 | 2
-Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növlərinə görə minik avtomobilləri | 238
+Nəqliyyat vasitələrinin mühərrik növünə görə minik avtomobilləri | 238
 benzin | 238.1
 dizel | 238.2
 qaz | 238.3
 elektrik mühərrikli | 238.4
 hibrid | 238.5
+ondan: plug-in hibrid[^4] | 238.5.1
 avtobuslar | 239
 benzin | 239.1
 dizel | 239.2
 qaz | 239.3
 elektrik mühərrikli | 239.4
 hibrid | 239.5
+ondan: plug-in hibrid | 239.5.1
 pikaplar | 240
 benzin | 240.1
 dizel | 240.2
 qaz | 240.3
 elektrik mühərrikli | 240.4
 hibrid | 240.5
+ondan: plug-in hibrid | 240.5.1
 yük avtomobilləri | 241
 benzin | 241.1
 dizel | 241.2
 qaz | 241.3
 elektrik mühərrikli | 241.4
 hibrid | 241.5
+ondan: plug-in hibrid | 241.5.1
 yəhərli dartıcı | 242
 benzin | 242.1
 dizel | 242.2
 qaz | 242.3
 elektrik mühərrikli | 242.4
 hibrid | 242.5
+ondan: plug-in hibrid | 242.5.1
 Nəqliyyat vasitələrinin yük tutumuna görə yük avtomobili | 250
 ≤ 3500 kq | 250.1
 3501 kq-7500 kq | 250.2
@@ -351,11 +356,12 @@ GÖSTƏRİŞ
 3.2. II bölmə. İl ərzində silinmiş avtomobillərin növlər üzrə bölgüsü
 3.2.1. 1-ci sütunda ilin sonuna avtomobillərin sayı, 2-ci sütunda il ərzində silinmiş avtomobillərin növlər üzrə sayı göstərilir.
 3.2.2. Texniki baxışdan keçmiş avtomobillərin ümumi sayı 233-cü sətirdə, o cümlədən yük avtomobillərinin sayı 234-cü sətirdə, xüsusi təyinatlı avtomobillərin sayı 235-ci sətirdə, avtobusların sayı 236-cı sətirdə və minik avtomobillərinin sayı 237-ci sətirdə qeyd olunur.
-3.3. III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü
+3.3. III bölmə. Nəqliyyat vasitələrinin mühərrik növünə və yük tutumuna görə bölgüsü[^5]
 3.3.1. 1-ci sütunda nəqliyyat vasitələrinin ilin sonuna sayı, o cümlədən 2-ci sütunda ilkin qeydiyyatdan keçmiş avtomobillərin sayı göstərilir.
-3.3.2. Nəqliyyat vasitələrinin növləri üzrə istifadə etdikləri yanacağa görə sayı 238-242.5-ci sətirlərdə, yük tutumuna görə bölgüsü isə 250-253.4-cü sətirlərdə qeyd olunur.
+3.3.2. Nəqliyyat vasitələrinin mühərrik növünə görə sayı 238-242.5.1-ci sətirlərdə, yük tutumuna görə bölgüsü isə 250-253.4-cü sətirlərdə qeyd olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 10 noyabr 2022-ci il tarixli 30/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211103018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2022-ci il)
+2. 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 10 noyabr 2022-ci il tarixli 30/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202211103018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 noyabr 2022-ci il) ilə adında, 1.1-ci və 1.2-ci bəndlərdə “3 №-li (DYP)” sözləri “3-DYP №-li” sözləri ilə əvəz edilmişdir.
@@ -634,3 +640,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     193-cü sətirdə yarımqoşquların sayı və yük tutumuna görə bölgüsü isə sətir 193.1-193.3-də göstərilir.
     Qoşquların sayı 194-cü sətirdə, o cümlədən yük tutumuna görə bölgüsü 194.1-194.3-də uçota alınır.
     195-ci sətirdə hesabatın tərtib olunmasına sərf edilən vaxt göstərilir.
+[^3]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” cədvəlinin adında “istifadə etdiyi yanacağın” sözləri “mühərrik” sözü ilə, 238-ci sətrində “istifadə etdiyi yanacağın növlərinə” sözləri “mühərrik növünə” sözləri ilə əvəz edilmişdir, 238.4-cü, 239.4-cü, 240.4-cü, 241.4-cü və 242.4-cü sətirlərindən “mühərrikli” sözü çıxarılmışdır.
+[^4]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” cədvəlinə yeni məzmunda 238.5.1-ci, 239.5.1-ci, 240.5.1-ci, 241.5.1-ci və 242.5.1-ci sətirlər əlavə edilmişdir.
+[^5]: 19 sentyabr 2024-cü il tarixli 33/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409193318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 sentyabr 2024-cü il) ilə “Avtomobil, motosiklet və qoşquların markalarına, tiplərinə görə sayı və texniki vəziyyətinə dair” 3-DYP №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3.3. III bölmə. Nəqliyyat vasitələrinin istifadə etdiyi yanacağın növünə və yük tutumuna görə bölgüsü” bölməsinin adında “istifadə etdiyi yanacağın” sözləri “mühərrik” sözü ilə, 3.3.2-ci yarımbəndində “növləri üzrə istifadə etdikləri yanacağa” sözləri “mühərrik növünə” sözləri ilə, “238-242.5-ci” sözləri “238-242.5.1-ci” sözləri ilə əvəz edilmişdir.
