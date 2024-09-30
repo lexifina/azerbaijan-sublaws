@@ -16,17 +16,27 @@ QAYDASI
 1.2. Satınalma komissiyası təklifləri qiymətləndirərkən, yerli mənşəli satınalma predmeti üzrə təqdim edilən və formal tələblərə uyğun təkliflərin xeyrinə idxal olunan eyni satınalma predmeti (malların idxalı ilə bağlı bütün gömrük ödənişləri, nəqliyyat və sığorta xərcləri, işlərə və xidmətlərə münasibətdə isə vergilər və qanunla müəyyən olunan digər xərclər nəzərə alınmaqla) üzrə təklif olunan qiymətlərə 20 faizə qədər həcmdə güzəştli düzəliş tətbiq edir.
 1.3. Yerli malların, işlərin və xidmətlərin xeyrinə tətbiq olunan güzəştli düzəlişin faizi həcmində məbləğ müqayisə məqsədilə həmin güzəştli düzəlişin tətbiq edildiyi malın, işin və xidmətin məbləğindən çıxılır.
 2. Malın yerli mənşəli olmasının müəyyən edilməsi və güzəştli düzəlişin tətbiqi proseduru
-2.1. Malın yerli mənşəli olması satınalmada iştirak etmək istəyən hüquqi və fiziki şəxslərin müraciətinə əsasən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin (bundan sonra - Xidmət) tabeliyində “İstehlak Mallarının Ekspertizası Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti (bundan sonra - Mərkəz) tərəfindən malın istehsalçısı olan təchizatçıya münasibətdə ona təqdim edilən malın mənşəyi barədə rəy və Xidmət tərəfindən verilən malın mənşə ölkəsini təsdiq edən sertifikat əsasında, malın istehsalçısı olmayan təchizatçıya münasibətdə isə ona təqdim edilən malın mənşə ölkəsini təsdiq edən sertifikat əsasında müəyyən edilir.
-2.2. Malın mənşəyi barədə rəy və ya malın mənşə ölkəsini təsdiq edən sertifikat təqdim edilmiş mallara satınalan təşkilat tərəfindən 20 faiz güzəştli düzəliş tətbiq edilir.
-2.3. Malın mənşəyi barədə rəyin alınması üçün istehsalçı olan təchizatçılar tərəfindən Mərkəzə ərizə ilə müraciət edilir. Ərizəyə aşağıdakı sənədlər əlavə olunmalıdır:
+2.1. Malın yerli mənşəli olması satınalmada iştirak etmək istəyən hüquqi və fiziki şəxslərin müraciətinə əsasən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin (bundan sonra - Xidmət) tabeliyində “İstehlak Mallarının Ekspertizası Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti (bundan sonra - Mərkəz) tərəfindən verilən malın mənşəyi barədə rəy və Xidmət tərəfindən verilən malın mənşə ölkəsini təsdiq edən sertifikat əsasında, malın istehsalçısı olmayan təchizatçıya münasibətdə isə ona təqdim edilən malın mənşə ölkəsini təsdiq edən sertifikat əsasında müəyyən edilir.[^1]
+2.2. Malın mənşəyi barədə rəy və ya malın mənşə ölkəsini təsdiq edən sertifikat təqdim edilmiş mallara satınalan təşkilat tərəfindən 20 faiz güzəştli düzəliş tətbiq edilir.[^2]
+2.3. Malın mənşəyi barədə rəyin alınması üçün istehsalçı olan təchizatçılar tərəfindən Mərkəzə ərizə ilə müraciət edilir. Ərizəyə aşağıdakı sənədlər əlavə olunmalıdır:[^3]
 2.3.1. təchizatçının təklif etdiyi malı istehsal etmək üçün istehsal sahəsinin, texniki təchizatının, işçi heyətin mövcudluğunu təsdiq edən sənədlər;
-2.3.2. malın istehsalında istifadə olunan xammal, yarımfabrikat, yaxud məhsulların hazırlanmasında iştirak edən digər materialların alınmasını təsdiq edən sənədlər (olduğu halda);
-2.3.3. malın istehsalında istifadə olunan xammal, yarımfabrikat, yaxud məhsulların hazırlanmasında iştirak edən digər materiallar xarici ölkə mənşəli olduğu halda, yəni advalor pay qaydası tətbiq olunduqda, xarici mənşəli xammal və komponentlərin dəyərinin təqdim edilən malın franko-zavod qiymətində faizlə payı barədə müvafiq qaydada təsdiq olunmuş arayış (zəruri hallarda kalkulyasiya);
+2.3.2. malın istehsalında istifadə olunan xammal, yarımfabrikat, yaxud məhsulların hazırlanmasında iştirak edən digər materialların alınmasını təsdiq edən sənədlər (olduğu halda);[^4]
+2.3.3. malın istehsalında istifadə olunan xammal, yarımfabrikat, yaxud məhsulların hazırlanmasında iştirak edən digər materiallar xarici ölkə mənşəli olduğu halda, yəni advalor pay qaydası tətbiq olunduqda, xarici mənşəli xammal və komponentlərin dəyərinin təqdim edilən malın franko-zavod qiymətində faizlə payı barədə müvafiq qaydada təsdiq olunmuş arayış (zəruri hallarda kalkulyasiya);[^5]
 2.3.4. təchizatçı təklif etdiyi malın istehsalçısı olmadığı halda, həmin malın əldə edilməsini təsdiq edən sənədlər;
 2.3.5. təchizatçının təklif etdiyi malın adı, miqdarı, hər bir mal vahidinin xarici iqtisadi fəaliyyətin mal nomenklaturası üzrə kodu;
 2.3.6. təchizatçının təklif təqdim etmək istədiyi satınalmanın şərtlər toplusu;
-2.3.7. dərman vasitələrinin istehsal prosesinin qablaşdırma mərhələsi ilə bağlı dərman vasitələri istehsalı ilə məşğul olmaq üçün verilmiş lisenziyanın surəti.
-2.4. Ərizənin qeydə alındığı tarixdən etibarən 5 (beş) iş günü müddətində bu Qaydanın 2.3-cü bəndində qeyd edilən sənədlərin, istehsalçının məlumatlarının və istehsal obyektinə baxışın nəticələrinin nəzərə alınması ilə aparılan ekspertizanın nəticələrinə əsasən Mərkəz tərəfindən malın mənşəyi barədə rəy təqdim edilir. Təklif edilən malın istehsalında istifadə olunan yerli xammal-materialların, həmçinin yerli işçi qüvvəsinin ümumi həcmi 50 faizdən artıq olduqda mal yerli hesab edilir.
+2.3.7. dərman vasitələrinin və dərman maddələrinin istehsal prosesinin qablaşdırma mərhələsi ilə bağlı dərman vasitələri və dərman maddələri istehsalı ilə məşğul olmaq üçün verilmiş lisenziyanın surəti.[^6]
+2.4. Ərizənin qeydə alındığı tarixdən etibarən 5 (beş) iş günü müddətində bu Qaydanın 2.3-cü bəndində qeyd edilən sənədlərin, istehsalçının məlumatlarının və istehsal obyektinə baxışın nəticələrinin nəzərə alınması ilə aparılan ekspertizanın nəticələrinə əsasən Mərkəz tərəfindən malın mənşəyi barədə rəy təqdim edilir. Satınalmalara təqdim edilən malların yerli (Azərbaycan) mənşəli olması aşağıdakı meyarlar əsasında müəyyən edilir (onlardan birinə cavab verdikdə):[^7]
+2.4.1. tam istehsal edilmiş mallar (ərzaq məhsullarının satın alınmasının “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun təsir dairəsinə düşməməsi şərti ilə):
+2.4.1.1. Azərbaycan Respublikasının ərazisində, o cümlədən Azərbaycan Respublikasının daxili sularında, Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsində, Azərbaycan Respublikasının üzərindəki hava məkanından hasil edilmiş təbii ehtiyatlar;
+2.4.1.2. istehsalat və ya təkrar emal üzrə digər əməliyyatlar nəticəsində əldə olunan tullantılar və qırıntılar (təkrar xammal), həmçinin Azərbaycan Respublikasında yığılmış, istifadədə olunmuş və yalnız xammala təkrar emal üçün yararlı hesab edilən məmulatlar;
+2.4.1.3. Azərbaycan Respublikasına məxsus olan, yaxud onun tərəfindən icarə (fraxt) olunan kosmik gəmidə kosmik fəzada əldə olunan yüksək texnologiya məhsulları;
+2.4.1.4. bu Qaydanın 2.4.1.1-2.4.1.3-cü yarımbəndlərində qeyd edilən məhsullardan Azərbaycan Respublikasında istehsal olunan mallar;
+2.4.2. kifayət qədər emal və ya təkrar emal meyarı əsasında müəyyən edilmiş mallar - istehsalında iki və daha çox ölkə mənşəli mal və materiallar istifadə edildiyi halda, kifayət qədər emal və ya təkrar emal Azərbaycan Respublikasında həyata keçirilmişdirsə, həmin mallar yerli (Azərbaycan) mənşəli hesab olunur. Kifayət qədər emal və ya təkrar emal meyarı aşağıdakı şərtlərin yerinə yetirilməsi ilə ifadə olunur:
+2.4.2.1. Azərbaycan Respublikasının ərazisində emal və ya təkrar emal nəticəsində malın xarici iqtisadi fəaliyyətin mal nomenklaturası üzrə mövqeyində ilk dörd rəqəmdən ən azı birinin səviyyəsində mal mövqeyinin (malın təsnifat kodunun) dəyişməsi;
+2.4.2.2. zəruri şərtlərin, istehsal və texnoloji əməliyyatların ölkə ərazisində yerinə yetirilməsi ilə mala onun xarakterik xüsusiyyətlərinin verilməsi;
+2.4.3. kifayət qədər emal və ya təkrar emal meyarının tətbiqi zamanı (malın mənşə ölkəsinin təyin edilməsi baxımından) malın yerli mənşəli olması şərtlərinə cavab verən məhsul digər malın istehsalında istifadə olunursa, onda həmin məhsulun istehsalı üçün istifadə olunan materiallara tətbiq edilən mənşə tələbi malın mənşə ölkəsinin müəyyən edilməsi zamanı nəzərə alınmır.
+2.5. Bu Qaydanın 2.4-cü bəndində qeyd olunan meyarlarla birgə malın istehsalında iştirak edən yerli işçi qüvvəsinin sayı ümumi işçilərin sayının 50 (əlli) faizindən artıq olmalıdır.[^8]
 3. Xidmətin yerli mənşəli olmasının müəyyən edilməsi və güzəştli düzəlişin tətbiqi proseduru
 3.1. Xidmətin yerli mənşəli olmasının müəyyən edilməsi məqsədilə təchizatçı öz təklifinə aşağıdakı sənədləri əlavə edir:
 3.1.1. təchizatçı ilə rəsmi əmək müqaviləsi əsasında çalışan işçilərə münasibətdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sisteminin “Əmək müqaviləsi bildirişi” altsistemindən satınalma predmetinin icrasına cəlb edilməsi nəzərdə tutulan işçilərin məlumatlarının çıxarışı;
@@ -50,24 +60,43 @@ Sıra №-si | Yerli malların və xidmətlərin həcmi | Tətbiq olunan satına
 6. | 80%-dən 100%-ə qədər | 20%
 5. Satınalmanın yekunlaşması və satınalma güzəştinin tətbiqinə nəzarət
 5.1. Satınalma komissiyası təklifləri qiymətləndirərkən və müqayisə edərkən mallara münasibətdə bu Qaydanın 2-ci, xidmətlərə münasibətdə isə bu Qaydanın 3-cü və işlərə münasibətdə isə bu Qaydanın 4-cü hissəsində nəzərdə tutulan sənədlərə və “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun 33-cü maddəsinə uyğun olaraq baxır, imtina üçün əsaslar olmadıqda güzəştli düzəlişi tətbiq edir və bu barədə yekun protokolda qeydlər aparır.
-5.2. Təchizatçı, o cümlədən malın mənşəyi barədə rəy təqdim etmiş təchizatçı bağlanılmış müqavilə üzrə güzəştli düzəlişin tətbiq edildiyi hər bir malı mənşə ölkəsini təsdiq edən sertifikatın əsli və ya notarial qaydada təsdiq edilmiş surəti ilə birlikdə satınalan təşkilata təqdim etməlidir.
+5.2. Təchizatçı, o cümlədən malın mənşəyi barədə rəy təqdim etmiş təchizatçı bağlanılmış müqavilə üzrə güzəştli düzəlişin tətbiq edildiyi hər bir malı, malın mənşə ölkəsinin müəyyən edilməsi barədə ekspertiza aktının əsli və ya notarial qaydada təsdiq edilmiş surəti ilə birlikdə satınalan təşkilata təqdim etməlidir.[^9]
 5.3. Təchizatçı bağlanılmış müqavilə üzrə güzəştli düzəlişin tətbiq edildiyi hər bir işçiyə münasibətdə bu Qaydanın 3.1.2-ci yarımbəndində nəzərdə tutulan arayışda qeyd edilən məbləğin ödənilməsi barədə həmin işçinin bank hesabına köçürülməni təsdiq edən bank tərəfindən verilmiş çıxarışı satınalan təşkilata təqdim etməlidir.
-5.4. Təchizatçı tərəfindən bu Qaydanın 5.2-ci və 5.3-cü bəndlərində nəzərdə tutulan malın mənşə ölkəsini təsdiq edən sertifikatın və işçinin bank hesabına köçürülməni təsdiq edən bank tərəfindən verilmiş çıxarışın təqdim etməməsi onun öz öhdəliklərini icra edə bilməməsi kimi qiymətləndirilir və icra təminatının geri qaytarılmaması ilə nəticələnir.
- | “Satınalma güzəştinin tətbiqi Qaydası”na əlavə Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin tabeliyində “İstehlak Mallarının Ekspertizası Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinə
-______________________ tarixində ________________________________________________
-(gün, ay, il) | (istehsalçının adı, ünvanı və VÖEN-i)
-_____________________________________________________________________ tərəfindən
+5.4. Təchizatçı tərəfindən bu Qaydanın 5.2-ci və 5.3-cü bəndlərində nəzərdə tutulan malın mənşə ölkəsinin müəyyən edilməsi barədə ekspertiza aktının və işçinin bank hesabına köçürülməni təsdiq edən bank tərəfindən verilmiş çıxarışın təqdim etməməsi onun öz öhdəliklərini icra edə bilməməsi kimi qiymətləndirilir və icra təminatının geri qaytarılmaması ilə nəticələnir.[^10]
+ | “Satınalma güzəştinin tətbiqi Qaydası”na əlavə
+Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin tabeliyində “İstehlak Mallarının Ekspertizası Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətinə
+___________________ tarixində ____________________________________________________
+(gün, ay, il) | (təchizatçının adı (fiziki şəxs olduqda soyadı, adı, atasının adı), ünvanı və VÖEN-i)[^11]
+______________________________________________________________________ tərəfindən
 ƏRİZƏ
-Xahiş edirəm_______________ tarixində ___________________________________tərəfindən
+Xahiş edirəm__________________ tarixində _________________________________tərəfindən
 (gün, ay, il, saat) | (satınalan təşkilatın adı, ünvanı)
-elan edilmiş ___________________________________________________________________
+elan edilmiş _____________________________________________________________________
 (satınalma predmeti)
 satınalmada iştirak məqsədilə təklifə daxil edəcəyim _________________________________
  | (kq, l, ton)
 miqdarında ____________________________________________________________________
- | (yerli malın adı)
+(yerli malın adı)
 üçün malın mənşəyi barədə rəyi təqdim edəsiniz.
-Mallar ______________________________________________________ istehsal olunmuşdur.
+Mallar _____________________________________________________ istehsal olunmuşdur.
 (istehsalçı ölkənin adı)
-_____________________ ____ | ______________
-(istehsalçının rəhbəri, imza) | (tarix)
+_________________________________________________ | _________________
+(təchizatçı qismində çıxış edən fiziki şəxs və ya hüquqi şəxsin icra orqanının rəhbəri, imza) | (tarix)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1082)
+2. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 2.1-ci bəndində “malın istehsalçısı olan təchizatçıya münasibətdə ona təqdim edilən” sözləri “verilən” sözü ilə əvəz edilmişdir və həmin bənddən “və Xidmət tərəfindən verilən malın mənşə ölkəsini təsdiq edən sertifikat əsasında, malın istehsalçısı olmayan təchizatçıya münasibətdə isə ona təqdim edilən malın mənşə ölkəsini təsdiq edən sertifikat” sözləri çıxarılmışdır.
+[^2]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 2.2-ci bəndindən “və ya malın mənşə ölkəsini təsdiq edən sertifikat” sözləri çıxarılmışdır.
+[^3]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 2.3-cü bəndindən “istehsalçı olan” sözləri çıxarılmışdır.
+[^4]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 2.3.2-ci yarımbəndindən “(olduğu halda)” sözləri çıxarılmışdır.
+[^5]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 2.3.3-cü yarımbəndi ləğv edilmişdir.
+[^6]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 2.3.7-ci yarımbəndinə ismin müvafiq hallarında “dərman vasitələri” sözlərindən sonra ismin müvafiq hallarında “və dərman maddələri” sözləri əlavə edilmişdir.
+[^7]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 2.4-cü bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.4. Ərizənin qeydə alındığı tarixdən etibarən 5 (beş) iş günü müddətində bu Qaydanın 2.3-cü bəndində qeyd edilən sənədlərin, istehsalçının məlumatlarının və istehsal obyektinə baxışın nəticələrinin nəzərə alınması ilə aparılan ekspertizanın nəticələrinə əsasən Mərkəz tərəfindən malın mənşəyi barədə rəy təqdim edilir. Təklif edilən malın istehsalında istifadə olunan yerli xammal-materialların, həmçinin yerli işçi qüvvəsinin ümumi həcmi 50 faizdən artıq olduqda mal yerli hesab edilir.
+[^8]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”na yeni məzmunda 2.5-ci bənd əlavə edilmişdir.
+[^9]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 5.2-ci bəndindən “, o cümlədən malın mənşəyi barədə rəy təqdim etmiş təchizatçı” sözləri çıxarılmışdır və həmin bənddə “mənşə ölkəsini təsdiq edən sertifikatın” sözləri “, malın mənşə ölkəsinin müəyyən edilməsi barədə ekspertiza aktının” sözləri ilə əvəz edilmişdir.
+[^10]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”nın 5.4-cü bəndində “ölkəsini təsdiq edən sertifikatın” sözləri “ölkəsinin müəyyən edilməsi barədə ekspertiza aktının” sözləri ilə əvəz edilmişdir.
+[^11]: 9 sentyabr 2024-cü il tarixli 419 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Satınalma güzəştinin tətbiqi Qaydası”na əlavə - “Ərizə”də “istehsalçının adı” sözləri “təchizatçının adı (fiziki şəxs olduqda soyadı, adı, atasının adı)” sözləri ilə və “istehsalçının rəhbəri” sözləri “təchizatçı qismində çıxış edən fiziki şəxs və ya hüquqi şəxsin icra orqanının rəhbəri” sözləri ilə əvəz edilmişdir.
