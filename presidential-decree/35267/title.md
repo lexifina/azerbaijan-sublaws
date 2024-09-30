@@ -5,7 +5,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. üç ay müddətində:
 2.1.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-2.1.2. kiçikhəcmli gəmilərin dayanacaq bazalarının (qurğularının), çimərliklərin, yanalma körpülərinin, su keçidlərinin texniki baxışdan keçirilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
+2.1.2. kiçikhəcmli gəmilərin və onların dayanacağı üçün bazaların (qurğuların), çimərliklərin, yanalma körpülərinin, su keçidlərinin texniki baxışdan keçirilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^1]
 2.1.3. kiçikhəcmli gəmilərin, yanalma körpülərinin və dənizkənarı kütləvi istirahət yerlərinin, o cümlədən çimərliklərin təsnifatı, qeydiyyatı və uçotu qaydalarını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.1.4. kiçikhəcmli gəmiləri idarə etmək üçün sürücülük vəsiqələrinin verilməsi qaydasını təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.1.5. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -58,7 +58,7 @@ Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Kiçikhəcmli Gəmil�
 3.0.21. kiçikhəcmli gəmilərin qeydiyyatı və uçotu, həmin gəmilərdən və onların dayanacaq bazalarından istifadə qaydalarının pozulması hallarının qeydiyyatını aparır və onların başvermə səbəblərini təhlil edir;
 3.0.22. kiçikhəcmli gəmilərin gəmi reyestrindən çıxarış verilməsi, kiçikhəcmli gəmilərin sürücülərinə sürücülük vəsiqələrinin verilməsi üçün “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş dövlət rüsumunun gəmi sahibləri tərəfindən ödənilməsinə nəzarət edir;
 3.0.23. çimərlik operatorları ilə müqavilə əsasında su hövzəsinin çimərliyə aid olan hissəsində xilasetmə işlərinin həyata keçirilməsi, habelə su nəqliyyatı vasitələri ilə xidmət göstərilməsi mexanizminin yaradılması ilə bağlı tədbirlər görür;
-3.0.24. kiçikhəcmli gəmilərin dayanacaq bazalarının, yanalma körpülərinin, su keçidlərinin, eləcə də çimərliklərin texniki baxışdan keçirilməsini təmin edir;
+3.0.24. kiçikhəcmli gəmilərin və onların dayanacağı üçün bazaların (qurğuların), yanalma körpülərinin, su keçidlərinin, eləcə də çimərliklərin texniki baxışdan keçirilməsini təmin edir;[^2]
 3.0.25. kiçikhəcmli gəmilərin istismarı zamanı qəzaların qarşısını almaq, insanların su obyektlərində təhlükəsizliyini təmin etmək məqsədi ilə əhali arasında maarifləndirmə işi aparır və bu sahədə aidiyyəti qurumların fəaliyyətini əlaqələndirir;
 3.0.26. Azərbaycan Respublikasının Prezidenti tərəfindən müəyyən edilmiş hallarda inzibati xətalar haqqında işlərə baxır;
 3.0.27. Xidmətin fəaliyyət istiqamətlərinə uyğun olaraq kadrların peşə və xüsusi hazırlığını, onların əlavə təhsilinin həyata keçirilməsini təşkil edir;
@@ -124,6 +124,9 @@ Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Kiçikhəcmli Gəmil�
 5.13. Xidmətin xüsusi rütbəsi olan əməkdaşları “Fövqəladə hallar orqanlarında xidmətkeçmə haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq xidməti silah gəzdirmək hüququna malikdirlər.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 dekabr 2023-cü il tarixli 2382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1643)
+2. 30 sentyabr 2024-cü il tarixli 202 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 sentyabr 2024-cü il, “Xalq” qəzeti, 1 oktyabr 2024-cü il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1007)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1.2-ci yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
+    30 sentyabr 2024-cü il tarixli 202 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1.2-ci yarımbənddə “dayanacaq bazalarının (qurğularının)” sözləri “və onların dayanacağı üçün bazaların (qurğuların)” sözləri ilə əvəz edilmişdir.
+[^2]: 30 sentyabr 2024-cü il tarixli 202 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Kiçikhəcmli Gəmilərə Nəzarət və Sularda Xilasetmə Dövlət Xidməti haqqında Əsasnamə”nin 3.0.24-cü yarımbəndində “dayanacaq bazalarının” sözləri “və onların dayanacağı üçün bazaların (qurğuların)” sözləri ilə əvəz edilmişdir.
