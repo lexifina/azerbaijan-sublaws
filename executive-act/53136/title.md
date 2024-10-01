@@ -160,13 +160,13 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 16.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 16.5
 Uran və torium filizləri | 03.6 | 16.6
-Qida məhsulları və tütün məmulatları[^1] | 04 | 17
+Qida və yem məhsulları, tütün məmulatları[^1] | 04 | 17
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 17.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 17.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 17.3
 Heyvan və bitki yağları, piyləri | 04.4 | 17.4
 Süd məhsulları və dondurma | 04.5 | 17.5
-Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 17.6
+Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 17.6
 İçkilər | 04.7 | 17.7
 Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 17.8
 Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 17.9
@@ -300,6 +300,8 @@ Türkiyə | 12.3 |  | 1500 | X | X | X | X | X
 Bu bölmə (13-33-cü sətirlər) daşınmış yüklərin Dövlət Statistika Komitəsi kollegiyasının 2019-cu il 30 avqust tarixli 7/2 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat statistikası üçün yük təsnifatı, 2007” üzrə növləri göstərilməklə ildə bir dəfə, ilin yekunu üzrə doldurulur. Cədvəlin 1-ci sütununda avtomobil nəqliyyatı ilə növlər üzrə daşınmış yüklərin ümumi həcmi, 2-ci sütunda ölkə daxilində daşınmış yüklərin, 3-cü sütunda idxal yüklərinin, 4-cü sütunda ixrac yüklərinin, 5-ci sütunda tranzit yüklərin, 6-cı sütunda isə 3-cü ölkə yüklərinin həcminə dair məlumatlar göstərilir. 1-ci sütun üzrə məlumatlar 2, 3, 4, 5 və 6-cı sütunlardakı məlumatların cəminə bərabər olmalıdır.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+2. 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Avtomobil nəqliyyatının işi haqqında” 4-avtomobil №-li rüblük rəsmi statistika hesabatı formasının “III bölmə. Növlər üzrə yük daşınması” cədvəlinin 17-ci sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
+    20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il) ilə “Avtomobil nəqliyyatının işi haqqında” 4-avtomobil №-li rüblük rəsmi statistika hesabatı formasının “III bölmə. Növlər üzrə yük daşınması” cədvəlinin 17-ci sətrində “məhsulları və” sözləri “və yem məhsulları,” sözləri ilə, 17.6-ci sətrində “heyvan yemləri” sözləri “yem məhsulları” sözləri ilə əvəz edilmişdir.

@@ -15,7 +15,7 @@ Sədr | Tahir Budaqov
  | Əlavə 1
  | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2019-cu il 28 dekabr tarixli 36/13 nömrəli qərarı ilə təsdiq edilmişdir
  | 12-ticarət №-li forma Aylıq
-R Ə S M İ S T A T İ S T İ K A H E S A B A T I Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında
+R Ə S M İ S T A T İ S T İ K A H E S A B A T I* Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında
 “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq hesabat forması üzrə məlumatların konfidensiallığına zəmanət verilir və onlardan yalnız ümumiləşdirilmiş şəkildə istifadə ediləcəkdir
 Hesabat təqdim edən statistik vahidin: adı _________________________________________ inzibati ərazi vahidinin və yaşayış məntəqəsinin adı göstərilməklə dəqiq ünvanı ___________________ ____________________________________________ | Hesabat əsas fəaliyyəti ticarət, avtonəqliyyat vasitələrinə texniki qulluq göstərilməsi və onların təmiri olan hüquqi şəxslər (onların nümayəndəlik və filialları) tərəfindən elektron formada Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real vaxt rejimində təqdim edilir:
 / Hesabat formasının kodu Statistik vahidin identifikasiya (statistik) kodu VÖEN / 03108213 | - kiçik, orta və iri sahibkarlıq subyektləri aylıq dövriliklə, hesabat ayından sonrakı ayın 5-ci iş günü saat 13.00-dək; - mikro sahibkarlıq subyektləri rüblük dövriliklə, hesabat rübündən sonrakı ayın 20-dək.
@@ -190,7 +190,7 @@ A | B
 47.00.77.00 | Güllərin, bitkilərin və toxumların pərakəndə satışı
 47.00.78.00 | Gübrələrin və aqrokimyəvi məhsulların pərakəndə satışı
 47.00.79.10 | Ev heyvanlarının pərakəndə satışı (dekorativ balıqlar və quşlar, tısbağa və s.)
-47.00.79.20 | Ev heyvanları üçün yemlərin pərakəndə satışı
+47.00.79.20 | Ev heyvanları üçün yem məhsullarının pərakəndə satışı [^3]
 47.00.81.10 | Avtomobil benzininin pərakəndə satışı
 47.00.81.20 | Dizel yanacağının pərakəndə satışı
 47.00.81.30 | Yağların pərakəndə satışı
@@ -216,7 +216,7 @@ A | B
 46.21.11.00 | Taxılın topdan satışı
 46.21.12.00 | Toxumların (yağlı toxumlardan başqa) topdan satışı
 46.21.13.00 | Yağlı toxumların və tərkibində yağ olan meyvələrin topdan satışı
-46.21.14.00 | Heyvanlar üçün yemlərin topdan satışı
+46.21.14.00 | Yem məhsullarının topdan satışı
 46.21.19.00 | Digər qruplara daxil edilməyən kənd təsərrüfatı xammalının topdan satışı
 46.21.20.00 | Emal edilməmiş tütünün topdan satışı
 46.23.10.00 | Diri heyvanların topdan satışı
@@ -266,7 +266,7 @@ A | B
 46.44.11.00 | Şüşə, çini və saxsıdan olan məmulatların topdan satışı
 46.44.12.00 | Təmizləyici vasitələrin topdan satışı
 46.45.10.00 | Ətriyyat və kosmetikanın topdan satışı
-46.46.11.00 | Əczaçılıq məhsullarının və dərman vasitələrinin topdan satışı[^3]
+46.46.11.00 | Əczaçılıq məhsullarının və dərman vasitələrinin topdan satışı[^4]
 46.46.12.00 | Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının topdan satışı
 46.47.11 | Məişət mebelinin topdan satışı
 46.47.12.00 | İşıqlandırma avadanlığının topdan satışı
@@ -348,7 +348,7 @@ A | B
  | Əlavə 2
  | Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2019-cu il 28 dekabr tarixli 36/13 nömrəli qərarı ilə təsdiq edilmişdir
 “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair
-GÖSTƏRİŞ
+GÖSTƏRİŞ*
 1. Ümumi müddəalar
 “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı forması (bundan sonra - hesabat forması) təşkilati-hüquqi formasından və mülkiyyət növündən asılı olmayaraq əsas fəaliyyəti ticarət, avtonəqliyyat vasitələrinə texniki qulluq göstərilməsi və onların təmiri olan hüquqi şəxslər (onların nümayəndəlik və filialları) tərəfindən Dövlət Statistika Komitəsinin internet səhifəsində (www.stat.gov.az) real-vaxt rejimində təqdim edilir.
 Hesabat forması kiçik, orta və iri sahibkarlıq subyektləri tərəfindən aylıq dövriliklə, mikro sahibkarlıq subyektləri üzrə isə rüblük dövriliklə təqdim edilir.
@@ -369,7 +369,7 @@ Hesabat formasının I bölməsində hesabatı təqdim edən statistik vahidin h
 5-ci sətirdə ƏDV və aksiz vergisi daxil olmaqla hesabat dövrünün sonuna statistik vahidin topdansatış ticarət şəbəkəsində mal ehtiyatlarının qalığı göstərilir.
 6-cı sətirdə ƏDV və aksiz vergisi daxil olmaqla əhaliyə göstərilmiş ödənişli xidmətlərin dəyəri, 6.1-ci sətirdə isə əhaliyə göstərilmiş ödənişli xidmətlərə görə elektron ödəmələrin dəyəri göstərilir.
 II bölmə. Satılmış malların və göstərilmiş xidmətlərin strukturu
-Bu bölmədə statistik vahidin hesabat dövründə satdığı malların və göstərdiyi xidmətlərin bölgüsü yazılır. Mal və xidmətlərin bölgüsü Dövlət Statistika Komitəsinin 2018-ci il 31 oktyabr tarixli 9/2 nömrəli kollegiya qərarı ilə təsdiq edilmiş və Azərbaycan Standartlaşdırma İnstitutunun 2018-ci il 12 dekabr tarixli 053 qeydiyyat nömrəsi ilə Standartlaşdırma üzrə normativ sənədlərin Dövlət Fonduna daxil edilmiş “Məhsul Növləri Təsnifatı” əsasında tərtib edilərək hesabat formasına əlavə edilmiş siyahıya uyğun aparılır.[^4]
+Bu bölmədə statistik vahidin hesabat dövründə satdığı malların və göstərdiyi xidmətlərin bölgüsü yazılır. Mal və xidmətlərin bölgüsü Dövlət Statistika Komitəsinin 2018-ci il 31 oktyabr tarixli 9/2 nömrəli kollegiya qərarı ilə təsdiq edilmiş və Azərbaycan Standartlaşdırma İnstitutunun 2018-ci il 12 dekabr tarixli 053 qeydiyyat nömrəsi ilə Standartlaşdırma üzrə normativ sənədlərin Dövlət Fonduna daxil edilmiş “Məhsul Növləri Təsnifatı” əsasında tərtib edilərək hesabat formasına əlavə edilmiş siyahıya uyğun aparılır.[^5]
 Bölmənin “A” sütununda mal və xidmət növlərinin kodu, “B” sütununda adı yazılır.
 “C” sütununda satışın pərakəndə və ya topdansatış qaydada həyata keçirildiyini, habelə xidmət göstərilməsini müəyyən etmək məqsədilə aşağıdakı şərti kodlardan istifadə edilir: xidmətlər üzrə - “60”, pərakəndə satış üzrə - “70”, topdansatış üzrə - “80”.
 1-ci və 2-ci sütunlarda satılmış malların və göstərilmiş xidmətlərin mal və xidmət növləri üzrə dəyəri göstərilir.
@@ -380,9 +380,12 @@ I bölmənin 1-ci sütunu üzrə: 1) 3-cü sətrin məlumatı II bölmənin 3-c�
 1. 22 iyul 2020-ci il tarixli 16/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007221614, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2020-ci il)
 2. 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 3. 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il)
+4. 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il)
+5. 18 noyabr 2024-cü il tarixli 42/13 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202411184213, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 25 noyabr 2024-cü il) (Bu Qərar 2025-ci il fevralın 1-dən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 avqust 2023-cü il tarixli 33/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023315, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı fоrmаsının əlavəsində - “Pərakəndə satış üzrə malların siyahısı” cədvəlinin “ƏRZAQ MALLARI üzrə” hissəsinin “47.00.22.12” kod üzrə sətrində “yeyinti” sözü “qida” sözü ilə, “47.00.23.00” kod üzrə sətrində “hazır yeyinti məhsullarının və pəhriz ərzaq” sözləri “qida məhsullarının və tibbi məqsədli qida” sözləri ilə, “47.00.24.90” kod üzrə sətrində “ərzaq” sözü “qida” sözü ilə, “Topdansatış üzrə malların siyahısı” cədvəlinin “ƏRZAQ MALLARI üzrə” hissəsinin “46.33.13.00” kod üzrə sətrində “Yeyinti yağ” sözləri “Qida yağı” sözləri ilə, “46.38.21.00” kod üzrə sətrində “ərzaq məhsullarının və pəhriz ərzaq” sözləri “qida məhsullarının və tibbi məqsədli qida” sözləri ilə, “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “46.69.14.00” kod üzrə sətrində “Yeyinti məhsullarının, içkilərin” sözləri “Qida məhsullarının” sözləri ilə əvəz edilmişdir.
 [^2]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Pərakəndə satış üzrə malların siyahısı” cədvəlinin “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “47.00.74.10” kod üzrə sətrində “Dərmanların” sözü “Dərman vasitələrinin” sözləri ilə, “47.00.74.90” kod üzrə sətrində “mallarının” sözü “məhsullarının” sözü ilə, “47.00.75.00” kod üzrə sətrində “Tibbi və ortopediya mallarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
-[^3]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Topdansatış üzrə malların siyahısı” cədvəlinin “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “46.46.11.00” kod üzrə sətrində “mallarının və preparatlarının” sözləri “məhsullarının və dərman vasitələrinin” sözləri ilə, “46.46.12.00” kod üzrə sətrində “Cərrahiyyə, tibb və ortopediya alətlərinin və cihazlarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
-[^4]: 22 iyul 2020-ci il tarixli 16/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007221614, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2020-ci il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahat” bölməsinin “II bölmə. Satılmış malların və göstərilmiş xidmətlərin strukturu” hissəsinin birinci abzasının ikinci cümləsindən “normativ sənədlərin” sözləri çıxarılmışdır.
+[^3]: 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı fоrmаsının əlavəsi - “Pərakəndə satış üzrə malların siyahısı” cədvəlinin “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “47.00.79.20” kod üzrə sətrində “yemlərin” sözü “yem məhsullarının” sözləri ilə, “Topdansatış üzrə malların siyahısı” cədvəlinin “ƏRZAQ MALLARI üzrə” hissəsinin “46.21.14.00” kod üzrə sətrində “Heyvanlar üçün yemlərin” sözləri “Yem məhsullarının” sözləri ilə əvəz edilmişdir.
+[^4]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Topdansatış üzrə malların siyahısı” cədvəlinin “QEYRİ-ƏRZAQ MALLARI üzrə” hissəsinin “46.46.11.00” kod üzrə sətrində “mallarının və preparatlarının” sözləri “məhsullarının və dərman vasitələrinin” sözləri ilə, “46.46.12.00” kod üzrə sətrində “Cərrahiyyə, tibb və ortopediya alətlərinin və cihazlarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
+[^5]: 22 iyul 2020-ci il tarixli 16/14 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202007221614, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 avqust 2020-ci il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 12-ticarət №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “3. Hesabat formasının doldurulmasına dair izahat” bölməsinin “II bölmə. Satılmış malların və göstərilmiş xidmətlərin strukturu” hissəsinin birinci abzasının ikinci cümləsindən “normativ sənədlərin” sözləri çıxarılmışdır.

@@ -73,13 +73,13 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 12.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 12.5
 Uran və torium filizləri | 03.6 | 12.6
-Qida məhsulları və tütün məmulatları[^1] | 04 | 13
+Qida və yem məhsulları, tütün məmulatları[^1] | 04 | 13
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 13.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 13.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 13.3
 Heyvan və bitki yağları, piyləri | 04.4 | 13.4
 Süd məhsulları və dondurma | 04.5 | 13.5
-Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 13.6
+Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 13.6
 İçkilər | 04.7 | 13.7
 Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 13.8
 Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 13.9
@@ -172,13 +172,13 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 33.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 33.5
 Uran və torium filizləri | 03.6 | 33.6
-Qida məhsulları və tütün məmulatları | 04 | 34
+Qida və yem məhsulları tütün məmulatları | 04 | 34
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 34.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 34.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 34.3
 Heyvan və bitki yağları, piyləri | 04.4 | 34.4
 Süd məhsulları və dondurma | 04.5 | 34.5
-Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 34.6
+Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 34.6
 İçkilər | 04.7 | 34.7
 Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 34.8
 Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 34.9
@@ -271,13 +271,13 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 54.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 54.5
 Uran və torium filizləri | 03.6 | 54.6
-Qida məhsulları və tütün məmulatları | 04 | 55
+Qida və yem məhsulları tütün məmulatları | 04 | 55
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 55.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 55.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 55.3
 Heyvan və bitki yağları, piyləri | 04.4 | 55.4
 Süd məhsulları və dondurma | 04.5 | 55.5
-Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 55.6
+Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 55.6
 İçkilər | 04.7 | 55.7
 Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 55.8
 Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 55.9
@@ -370,13 +370,13 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 75.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 75.5
 Uran və torium filizləri | 03.6 | 75.6
-Qida məhsulları və tütün məmulatları | 04 | 76
+Qida və yem məhsulları tütün məmulatları | 04 | 76
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 76.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 76.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 76.3
 Heyvan və bitki yağları, piyləri | 04.4 | 76.4
 Süd məhsulları və dondurma | 04.5 | 76.5
-Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 76.6
+Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 76.6
 İçkilər | 04.7 | 76.7
 Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 76.8
 Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 76.9
@@ -497,13 +497,13 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 102.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 102.5
 Uran və torium filizləri | 03.6 | 102.6
-Qida məhsulları və tütün məmulatları | 04 | 103
+Qida və yem məhsulları, tütün məmulatları[^2] | 04 | 103
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 103.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 103.2
 Emal olunmuş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 103.3
 Heyvan və bitki yağları, piyləri | 04.4 | 103.4
 Süd məhsulları və dondurma | 04.5 | 103.5
-Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 103.6
+Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 103.6
 İçkilər | 04.7 | 103.7
 Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 103.8
 Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 103.9
@@ -615,6 +615,9 @@ növlər üzrə bölgüsü
 99-119-cu sətirlər üzrə 1-ci sütunda Bakı-Tbilisi-Qars dəmir yolu xətti ilə növlər üzrə daşınmış bütün yüklərin, 2-ci sütunda növlər üzrə daşınmış idxal yüklərinin, 3-cü sütunda ixrac yüklərinin, 4-cü sütunda isə tranzit yüklərin həcminə dair məlumatlar göstərilir. Bu bölmədəki cədvəl ildə bir dəfə, dekabr ayı üçün hesabat təqdim edilərkən ilin yekunu üzrə yalnız “Azərbaycan Dəmir Yolları” QSC tərəfindən doldurulur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
+2. 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Nəqliyyat dəhlizlərinin fəaliyyəti haqqında” 12-ND (nəqliyyat dəhlizləri) №-li aylıq rəsmi statistika hesabatı formasının “II bölmə. Nəqliyyat dəhlizlərində daşınmış yüklərin növlər üzrə bölgüsü” cədvəlinin 13-cü, 34-cü, 55-ci və 76-cı sətirlərində və “IV bölmə. Bakı-Tbilisi-Qars dəmir yolu xətti ilə daşınmış yüklərin növlər üzrə bölgüsü” cədvəlinin 103-cü sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
+    20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il) ilə “Nəqliyyat dəhlizlərinin fəaliyyəti haqqında” 12-ND (nəqliyyat dəhlizləri) №-li aylıq rəsmi statistika hesabatı formasının “II bölmə. Nəqliyyat dəhlizlərində daşınmış yüklərin növlər üzrə bölgüsü” cədvəlinin 13-cü, 34-cü, 55-ci və 76-cı sətirlərində “məhsulları və” sözləri “və yem məhsulları,” sözləri ilə, 13.6-cı, 34.6-cı, 55.6-cı və 76.6-cı sətirlərində “heyvan yemləri” sözləri “yem məhsulları” sözləri ilə əvəz edilmişdir.
+[^2]: 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il) ilə “Nəqliyyat dəhlizlərinin fəaliyyəti haqqında” 12-ND (nəqliyyat dəhlizləri) №-li aylıq rəsmi statistika hesabatı formasının “IV bölmə. Bakı-Tbilisi-Qars dəmir yolu xətti ilə daşınmış yüklərin növlər üzrə bölgüsü” cədvəlinin 103-cü sətrində “məhsulları və” sözləri “və yem məhsulları,” sözləri ilə, 103.6-cı sətrində “heyvan yemləri” sözləri “yem məhsulları” sözləri ilə əvəz edilmişdir.

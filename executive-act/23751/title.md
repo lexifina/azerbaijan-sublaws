@@ -253,13 +253,13 @@ VII bölmə. Növlər üzrə yük daşınması ildə bir dəfə, ilin yekunu üz
  | Duz | 03.4 | 27.4
  | Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 27.5
  | Uran və torium filizləri | 03.6 | 27.6
- | Qida məhsulları və tütün məmulatları[^5] | 04 | 28
+ | Qida və yem məhsulları, tütün məmulatları[^5] | 04 | 28
  | Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 28.1
  | Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 28.2
  | Emal edilmiş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 28.3
  | Heyvan və bitki yağları, piyləri | 04.4 | 28.4
  | Süd məhsulları və dondurma | 04.5 | 28.5
- | Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 28.6
+ | Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 28.6
  | İçkilər | 04.7 | 28.7
  | Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 28.8
  | Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 28.9
@@ -413,6 +413,7 @@ Bu bölmə (25-45-ci sətirlər) daşınmış yüklərin Dövlət Statistika Kom
 1. 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il)
 2. 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 3. 31 may 2024-cü il tarixli 19/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202405311918, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 iyun 2024-cü il)
+4. 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə 1.2-ci bənddə “65-aviasiya nömrəli” sözləri “4-aviasiya №-li” sözləri ilə əvəz edilmişdir.
@@ -513,6 +514,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     İcraçının vəzifəsi, adı, soyadı, imzası, tel. nömrəsi Rəhbərin adı, soyadı
     “ ___” ____________ 201 il
 [^5]: 2 avqust 2023-cü il tarixli 30/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023015, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Aviasiya nəqliyyatının işi haqqında” 4-aviasiya №-li rüblük rəsmi statistika hesabatı formasının “VII bölmə. Növlər üzrə yük daşınması” cədvəlinin 28-ci sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
+    20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il) ilə “Aviasiya nəqliyyatının işi haqqında” 4-aviasiya №-li rüblük rəsmi statistika hesabatı formasının “VII bölmə. Növlər üzrə yük daşınması” cədvəlinin 28-ci sətrində “məhsulları və” sözləri “və yem məhsulları,” sözləri ilə, 28.6-cı sətrində “heyvan yemləri” sözləri “yem məhsulları” sözləri ilə əvəz edilmişdir.
 [^6]: 13 yanvar 2022-ci il tarixli 3/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202201130318, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 yanvar 2022-ci il) ilə “Hava nəqliyyatı üzrə rəsmi statistika hesabatı formalarının doldurulmasına dair göstəriş” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
      | “Təsdiq edilmişdir”

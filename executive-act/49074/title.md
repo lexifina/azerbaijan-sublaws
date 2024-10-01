@@ -156,13 +156,13 @@ Kimya sənayesi məhsulları və gübrə istehsalı üçün minerallar | 03.3 | 
 Duz | 03.4 | 52.4
 Daş, qum, çınqıl, gil, torf və digər qruplara daxil edilməyən digər mədənçıxarma sənayesi və karxana məhsulları | 03.5 | 52.5
 Uran və torium filizləri | 03.6 | 52.6
-Qida məhsulları və tütün məmulatları[^1] | 04 | 53
+Qida və yem məhsulları, tütün məmulatları[^1] | 04 | 53
 Ət, aşılanmamış gön və dəri, ət məhsulları | 04.1 | 53.1
 Emal olunmuş və konservləşdirilmiş balıq və balıq məhsulları | 04.2 | 53.2
 Emal edilmiş və konservləşdirilmiş meyvə və tərəvəz | 04.3 | 53.3
 Heyvan və bitki yağları, piyləri | 04.4 | 53.4
 Süd məhsulları və dondurma | 04.5 | 53.5
-Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır heyvan yemləri | 04.6 | 53.6
+Üyüdülmüş taxıl məhsulları, nişasta, nişasta məhsulları və hazır yem məhsulları | 04.6 | 53.6
 İçkilər | 04.7 | 53.7
 Digər qruplara daxil edilməyən sair qida məhsulları və tütün məmulatları (qruplaşdırılmış və ya bağlama şəklində daşınma istisna olmaqla) | 04.8 | 53.8
 Qruplaşdırılmış və ya bağlama şəklində daşınan müxtəlif qida məhsulları və tütün məmulatları | 04.9 | 53.9
@@ -280,7 +280,9 @@ Bu bölmə (50-70-ci sətirlər) daşınmış yüklərin Dövlət Statistika Kom
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 2. 4 aprel 2024-cü il tarixli 10/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404041018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 aprel 2024-cü il)
+3. 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Dəniz limanlarının işi haqqında” 12-liman №-li aylıq rəsmi statistika hesabatı formasının “IV bölmə. İşlənmiş yüklərin növlər üzrə bölgüsü” cədvəlinin 53-cü sətrində “(yeyinti) məhsulları, içki” sözləri “məhsulları” sözü ilə əvəz edilmişdir.
+    20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il) ilə “Dəniz limanlarının işi haqqında” 12-liman №-li aylıq rəsmi statistika hesabatı formasının “IV bölmə. İşlənmiş yüklərin növlər üzrə bölgüsü” cədvəlinin 53-cü sətrində “məhsulları və” sözləri “və yem məhsulları,” sözləri ilə, 53.6-cı sətrində “heyvan yemləri” sözləri “yem məhsulları” sözləri ilə əvəz edilmişdir.
 [^2]: 4 aprel 2024-cü il tarixli 10/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404041018, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 aprel 2024-cü il) ilə “Dəniz limanlarının işi haqqında” 12-liman №-li aylıq rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in “2. Əsas anlayışlar” bölməsinin 2.0.4-cü yarımbəndinə “limanları” sözündən sonra “və dəniz əməliyyatları bazaları” sözləri əlavə edilmişdir.

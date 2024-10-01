@@ -206,7 +206,7 @@ Sıra № | MNT kodu | Adı
 134 | 47.00.77.00 | Güllərin, bitkilərin və toxumların pərakəndə satışı
 135 | 47.00.78.00 | Gübrələrin və aqrokimyəvi məhsulların pərakəndə satışı
 136 | 47.00.79.10 | Ev heyvanlarının pərakəndə satışı (dekorativ balıqlar və quşlar, tısbağa və s.)
-137 | 47.00.79.20 | Ev heyvanları üçün yemlərin pərakəndə satışı
+137 | 47.00.79.20 | Ev heyvanları üçün yem məhsullarının pərakəndə satışı [^3]
 138 | 47.00.81.10 | Avtomobil benzininin pərakəndə satışı
 139 | 47.00.81.20 | Dizel yanacağının pərakəndə satışı
 140 | 47.00.81.30 | Yağların pərakəndə satışı
@@ -230,7 +230,7 @@ Sıra № | MNT kodu | Adı
 1 | 46.21.11.00 | Taxılın topdan satışı
 2 | 46.21.12.00 | Toxumların (yağlı toxumlardan başqa) topdan satışı
 3 | 46.21.13.00 | Yağlı toxumların və tərkibində yağ olan meyvələrin topdan satışı
-4 | 46.21.14.00 | Heyvanlar üçün yemlərin topdan satışı
+4 | 46.21.14.00 | Yem məhsullarının topdan satışı
 5 | 46.21.19.00 | Digər qruplara daxil edilməyən kənd təsərrüfatı xammalının topdan satışı
 6 | 46.21.20.00 | Emal edilməmiş tütünün topdan satışı
 7 | 46.23.10.00 | Diri heyvanların topdan satışı
@@ -242,7 +242,7 @@ Sıra № | MNT kodu | Adı
 13 | 46.32.12.00 | Ət məhsullarının topdan satışı (ev quşlarının ət məhsulları da daxil edilməklə)
 14 | 46.33.11.00 | Süd məhsullarının topdan satışı
 15 | 46.33.12.00 | Yumurtaların topdan satışı
-16 | 46.33.13.00 | Qida yağı və piylərinin topdan satışı[^3]
+16 | 46.33.13.00 | Qida yağı və piylərinin topdan satışı[^4]
 17 | 46.34.11.00 | Meyvə və tərəvəz şirələrinin mineral suların və spirtsiz içkilərin topdan satışı
 18 | 46.34.12.00 | Spirtli içkilərin topdan satışı
 19 | 46.35.10.00 | Tütün məmulatlarının topdan satışı
@@ -279,7 +279,7 @@ Sıra № | MNT kodu | Adı
 49 | 46.44.11.00 | Şüşə, çini və saxsıdan olan məmulatların topdan satışı
 50 | 46.44.12.00 | Təmizləyici vasitələrin topdan satışı
 51 | 46.45.10.00 | Ətriyyat və kosmetikanın topdan satışı
-52 | 46.46.11.00 | Əczaçılıq məhsullarının və dərman vasitələrinin topdan satışı[^4]
+52 | 46.46.11.00 | Əczaçılıq məhsullarının və dərman vasitələrinin topdan satışı[^5]
 53 | 46.46.12.00 | Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının topdan satışı
 54 | 46.47.11 | Məişət mebelinin topdan satışı
 55 | 46.47.12.00 | İşıqlandırma avadanlığının topdan satışı
@@ -407,9 +407,11 @@ Anbarlar, soyuducu anbarlar ayrı-ayrı şöbələrə (kameralara) bölünübsə
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il)
 2. 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il)
+3. 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 1-ticarət №-li illik rəsmi statistika hesabatı formasına əlavə - “Pərakəndə satış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Ərzaq malları, içkilər və tütün məmulatları üzrə” hissəsinin 26-cı sətrində “yeyinti” sözü “qida” sözü ilə, 28-ci sətrində “yeyinti məhsullarının və pəhriz ərzaq” sözləri “qida məhsullarının və tibbi məqsədli qida” sözləri ilə, 35-ci sətrində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
 [^2]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Pərakəndə satış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Qeyri-ərzaq malları üzrə” hissəsinin 129-cu sətrində “Dərmanların” sözü “Dərman vasitələrinin” sözləri ilə, 131-ci sətrində “mallarının” sözü “məhsullarının” sözü ilə, 132-ci sətrində “Tibb və ortopediya mallarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
-[^3]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 1-ticarət №-li illik rəsmi statistika hesabatı formasına əlavə - “Topdansatış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Ərzaq malları, içkilər və tütün məmulatları üzrə” hissəsinin 16-cı sətrində “Yeyinti yağ” sözləri “Qida yağı” sözləri ilə, 25-ci sətrində “yeyinti məhsullarının və pəhriz ərzaq” sözləri “qida məhsullarının və tibbi məqsədli qida” sözləri ilə, “Qeyri-ərzaq malları üzrə” hissəsinin 87-ci sətrində “Yeyinti məhsullarının, içkilərin” sözləri “Qida məhsullarının” sözləri ilə əvəz edilmişdir.
-[^4]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Topdansatış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Qeyri-ərzaq malları üzrə” hissəsinin 52-ci sətrində “mallarının və preparatlarının” sözləri “məhsullarının və dərman vasitələrinin” sözləri ilə, 53-cü sətrində “Cərrahiyyə, tibb və ortopediya alətlərinin və cihazlarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
+[^3]: 20 sentyabr 2024-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409203415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2024-cü il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 1-ticarət №-li illik rəsmi statistika hesabatı formasına əlavə “Pərakəndə satış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Qeyri-ərzaq malları üzrə” hissəsinin 137-ci sətrində “yemlərin” sözü “yem məhsullarının” sözləri ilə, “Topdansatış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Ərzaq malları, içkilər və tütün məmulatları üzrə” hissəsinin 4-cü sətrində “Heyvanlar üçün yemlərin” sözləri “Yem məhsullarının” sözləri ilə əvəz edilmişdir.
+[^4]: 02 avqust 2023-cü il tarixli 34/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202308023415, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2023-cü il) ilə “Malların satışı, işlərin görülməsi və xidmətlərin göstərilməsi haqqında” 1-ticarət №-li illik rəsmi statistika hesabatı formasına əlavə - “Topdansatış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Ərzaq malları, içkilər və tütün məmulatları üzrə” hissəsinin 16-cı sətrində “Yeyinti yağ” sözləri “Qida yağı” sözləri ilə, 25-ci sətrində “yeyinti məhsullarının və pəhriz ərzaq” sözləri “qida məhsullarının və tibbi məqsədli qida” sözləri ilə, “Qeyri-ərzaq malları üzrə” hissəsinin 87-ci sətrində “Yeyinti məhsullarının, içkilərin” sözləri “Qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^5]: 4 sentyabr 2024-cü il tarixli 28/15 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409042815, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 13 sentyabr 2024-cü il) ilə “Topdansatış üzrə malların Məhsul Növlərinin Təsnifatına uyğun olaraq siyahısı” cədvəlinin “Qeyri-ərzaq malları üzrə” hissəsinin 52-ci sətrində “mallarının və preparatlarının” sözləri “məhsullarının və dərman vasitələrinin” sözləri ilə, 53-cü sətrində “Cərrahiyyə, tibb və ortopediya alətlərinin və cihazlarının” sözləri “Tibb vasitələrinin, o cümlədən ortopediya məmulatlarının” sözləri ilə əvəz edilmişdir.
