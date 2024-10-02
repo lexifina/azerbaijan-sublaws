@@ -8,7 +8,7 @@ tutulur.
 1.7. "Dövlət qulluğu haqqında" Azərbaycan Respublikası Qanununun 11.4-cü maddəsinə əsasən dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) yardımçı bölmələri dedikdə, müvafiq dövlət hakimiyyəti orqanlarının vəzifə, funksiya və səlahiyyətlərini həyata keçirməyə yardım edən, habelə təminedici bölmələrin işinin təşkilinə kömək edən dövlət orqanının struktur vahidi nəzərdə tutulur.
 1.8. "Dövlət qulluğu haqqında" Azərbaycan Respublikası Qanununun 8.3-cü maddəsinə əsasən dövlət orqanlarının aparatının (və ya onların fəaliyyətini təmin edən qurumların) ölmələrinin təminedici və yardımçı bölmələrə aid edilməsi müvafiq dövlət orqanlarının rəhbərləri tərəfindən həll edilir.";
 1.2. 2.1.2-ci və 3.2.2-ci bəndlərdə "aparıcı şöbəsinin" sözləri, 2.1.3-2.1.5-ci, 3.2.3-3.2.5-ci bəndlərdə "aparıcı şöbəsinin" və "köməkçi şöbəsinin" sözləri müvafiq olaraq "təminedici şöbəsinin" və "yardımçı şöbəsinin" sözləri ilə, 2.1.5-2.1.6-cı, 3.2.5-3.2.6-cı bəndlərdə "(aparıcı və köməkçi)" sözləri isə "(təminedici və yardımçı)" sözləri ilə əvəz edilsin.
-2. " İcra hakimiyyəti orqanlarında onlara həvalə edilmiş funksiyalara görə aparıcı və köməkçi bölmələrin Siyahısı"nın təsdiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2003-cü il 22 oktyabr tarixli 937 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 10, maddə 542) aşağıdakı dəyişikliklər edilsin:
+2. "İcra hakimiyyəti orqanlarında onlara həvalə edilmiş funksiyalara görə aparıcı və köməkçi bölmələrin Siyahısı"nın təsdiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2003-cü il 22 oktyabr tarixli 937 nömrəli Fərmanına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 10, maddə 542) aşağıdakı dəyişikliklər edilsin:[^1]
 2.1. Fərmanın adında və mətnində "aparıcı və köməkçi" sözləri "təminedici və yardımçı" sözləri ilə əvəz edilsin;
 2.2. həmin Fərmanla təsdiq edilmiş "İcra hakimiyyəti orqanlarında onlara həvalə edilmiş funksiyalara görə aparıcı və köməkçi bölmələrin Siyahısı"nın:
 2.2.1. adında və mətnində "aparıcı" sözü "təminedici" sözü ilə, "köməkçi" sözü "yardımçı" sözü ilə əvəz edilsin;
@@ -21,3 +21,8 @@ hallarında "aparıcı şöbə" sözləri "təminedici şöbə" sözləri ilə, 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 mart 2007-ci il
 № 548
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 oktyabr 2024-cü il tarixli 204 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 oktyabr 2024-cü il, “Xalq” qəzeti, 3 oktyabr 2024-cü il, № 216, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1121)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 oktyabr 2024-cü il tarixli 204 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
