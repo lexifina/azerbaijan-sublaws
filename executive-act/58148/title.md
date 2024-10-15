@@ -1,0 +1,19 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 35/09
+Bakı şəhəri 02 oktyabr 2024-cü il
+Azərbaycan Respublikasının 2024-cü il 28 iyun tarixli 1191-VIQD nömrəli Qanununun qəbul edilməsi ilə əlaqədar normativ hüquqi aktların kolliziyasının aradan qaldırılması məqsədilə Azərbaycan Respublikası Dövlət Statistika Komitəsinin bəzi qərarlarında dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2024-cü il 28 iyun tarixli 1191-VIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2024-cü il 24 iyul tarixli 155 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 1 avqust tarixli 423s nömrəli Sərəncamının 2-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 26 fevral tarixli 9/09 nömrəli qərarı ilə təsdiq edilmiş “Yol hərəkəti və onun təhlükəsizliyi göstəriciləri haqqında” 2 №-li (DYP) rüblük rəsmi statistika hesabatı formasının “I bölmə. Yol hərəkəti ilə bağlı inzibatı xətalar” bölməsinin:
+1.1. 159-cu sətrinə “pozmaqla” sözündən sonra “(eni üzrə 0,15 metr və daha artıq, uzunluğu üzrə 0,20 metr və daha artıq, hündürlüyü üzrə 0,20 metr və daha artıq)” sözləri, 160-cı sətrinə “aşmaqla” sözündən sonra “(icazə verilən ümumi kütlə və ya oxa düşən yükün kütləsi üzrə 5 faiz və daha artıq)” sözləri, 161-ci sətrinə “aşmaqla” sözündən sonra “(eni üzrə 0,15 metr və daha artıq, uzunluğu üzrə 0,20 metr və daha artıq, hündürlüyü üzrə 0,20 metr və daha artıq, icazə verilən ümumi kütlə və ya oxa düşən yükün kütləsi üzrə 5 faiz və daha artıq)” sözləri əlavə edilsin;
+1.2. 189-cu sətrində “353.2-ci maddəsində nəzərdə tutulan inzibati xətanın” sözləri “353.1, 353.2, 353.4 və ya 353.5-ci maddələrində nəzərdə tutulan inzibati xətaların” sözləri ilə əvəz edilsin.
+2. “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2016-cı il 28 dekabr tarixli 20/09 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
+2.1. həmin qərarla təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının:
+2.1.1. 88-ci sətrində (hər iki halda) “353.2-ci maddəsində nəzərdə tutulan inzibati xəta haqqında iş” sözləri “353.1, 353.2, 353.4 və ya 353.5-ci maddələrində nəzərdə tutulan inzibati xətalar haqqında işlər” sözləri ilə əvəz edilsin;
+2.1.2. 97-ci sətri (hər iki halda) ləğv edilsin;
+2.2. həmin qərarla təsdiq edilmiş “Birinci instansiya məhkəmələrində baxılmış inzibati xətalar haqqında işlər barədə” 3 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş”in 2-ci hissəsinin on birinci abzasında “95-97-ci” sözləri “95-96-1-ci” sözləri ilə əvəz edilsin.
+3. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+4. Aparatın Xidmət statistikası və Sosial statistika şöbələrinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsinlər.
+5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədrin səlahiyyətlərini müvəqqəti icra edən, sədrin birinci müavini | Vahab Məmmədov
