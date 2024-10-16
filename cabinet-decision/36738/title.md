@@ -38,7 +38,8 @@ QAYDASI
 3.1.5. gömrük orqanının vəzifəli şəxslərinə verilən geyim formasının və ərzaq payının pul kompensasiyasının ödənilməsi;
 3.1.6. gömrük orqanları əməkdaşlarının əlavə təhsil alması;
 3.1.7. daimi yaşayış sahəsinə ehtiyacı olan gömrük orqanlarının vəzifəli şəxslərinin mənzillə təmin edilməsinin maliyyələşdirilməsi;
-3.1.8. gömrük orqanlarının vəzifəli şəxslərinin kollektiv və fərdi qaydada mükafatlandırılması.
+3.1.8. gömrük orqanlarının vəzifəli şəxslərinin kollektiv və fərdi qaydada mükafatlandırılması;
+3.1.9. gömrük orqanlarının vəzifəli şəxslərinin və onların ailəsinin yeni qulluq yerinə köçməsi, habelə əmlakının daşınması xərclərinin və birdəfəlik kompensasiyanın ödənilməsi.[^3]
 4. Vəsaitin xərclənməsi qaydaları
 4.1. Cari ildə Komitə tərəfindən Nazirliklə razılaşdırılmış formada növbəti il üçün vəsaitin xərc maddələri üzrə proqnoz layihəsi hazırlanır və Nazirliyə təqdim edilir.
 4.2. Təqdim edilmiş proqnoz layihəsi əsasında vəsaitin icmal smetasının maddələr üzrə razılaşdırılma protokolu tərtib edilir və Nazirliklə razılaşdırılır.
@@ -54,6 +55,7 @@ QAYDASI
 1. 11 sentyabr 2020-ci il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 sentyabr 2020-ci il, № 185, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1207)
 2. 21 aprel 2022-ci il tarixli 170 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
 3. 26 aprel 2023-cü il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 28 aprel 2023-cü il, № 86, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 603)
+4. 15 oktyabr 2024-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2024-cü il, “Xalq” qəzeti, 23 oktyabr 2024-cü il, № 233, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1166)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 sentyabr 2020-ci il tarixli 334 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə preambulasından “və “Azərbaycan Respublikası Prezidentinin Administrasiyasında, Azərbaycan Respublikası Prezidentinin İşlər İdarəsində və Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətində işləyən dövlət qulluqçularının sosial müdafiəsinin gücləndirilməsi ilə bağlı əlavə tədbirlər haqqında” 2017-ci il 1 may tarixli 1358 nömrəli Fərmanının 4.5-ci bəndinin” sözləri çıxarılmışdır.
@@ -65,3 +67,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     1.2. Vəsait Komitənin işçilərinin sosial müdafiəsinin gücləndirilməsinə, gömrük orqanlarının, Komitənin tabeliyində olan qurumların maddi-texniki və sosial bazasının möhkəmləndirilməsinə, habelə gömrük işi sahəsində elmi-texniki potensialın artırılmasına, elmi tədqiqat işlərinin, o cümlədən gömrük tənzimlənməsi vasitələrinin tətbiqi ilə bağlı tədqiqatların aparılmasına, beynəlxalq təcrübədə qəbul edilən yeni metod və üsulların öyrənilməsinə sərf olunması məqsədi ilə Komitənin hesabına köçürülür.
     1.3. Vəsaitin 60 (altmış) faizi dövlət büdcəsinə köçürülür və həmin vəsait tam həcmdə Komitənin xüsusi rütbəsi olan əməkdaşlarının və mülki işçilərinin aylıq vəzifə maaşlarına əlavənin verilməsi üçün istifadə edilir.
+[^3]: 15 oktyabr 2024-cü il tarixli 454 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Dövlət Gömrük Komitəsinin hesabına köçürülən vəsaitlərdən istifadə Qaydası”nın 3.1.8-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.1.9-cu yarımbənd əlavə edilmişdir.
