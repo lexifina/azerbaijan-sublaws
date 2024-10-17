@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsinin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 14 dekabr tarixli 400 nömrəli Fərmanının 5.5-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -33,7 +32,7 @@ NİZAMNAMƏSİ
 2.9. Cəmiyyətin aparatının və onun struktur bölmələrinin rəhbərləri Azərbaycan Respublikasının Kənd Təsərrüfatı naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
 3. Cəmiyyətin vəzifələri və hüquqları
 3.1. Cəmiyyət aşağıdakı vəzifələri yerinə yetirir:
-3.1.1. dövlət müəssisə və təşkilatları (idarələri) tərəfindən kənd təsərrüfatı və ərzaq məhsullarının (dövlət taxıl fondu üçün alınan buğda istisna olmaqla) mərkəzləşdirilmiş qaydada dövlət büdcəsinin vəsaitləri hesabına elektron portal vasitəsilə satın alınmasını təşkil edir; [^3]
+3.1.1. dövlət müəssisə və təşkilatları (idarələri) tərəfindən kənd təsərrüfatı və ərzaq məhsullarının (dövlət ehtiyatları üçün alınan ərzaq məhsulları istisna olmaqla) mərkəzləşdirilmiş qaydada dövlət büdcəsinin vəsaitləri hesabına elektron portal vasitəsilə satın alınmasını təşkil edir; [^3]
 3.1.1-1. elektron portalın operatoru funksiyasını həyata keçirir; [^4]
 3.1.2. satın alınması nəzərdə tutulan ərzaq məhsulları, həmin məhsulların qiyməti, növü, miqdarı və satınalma şərtləri (o cümlədən, satınalma dövriliyi) barədə elanı hər il avqustun 1-dək elektron portalda yerləşdirilir;[^5]
 3.1.3. kommersiya fəaliyyəti ilə məşğul olan hüquqi və fiziki şəxslərin verdiyi sifarişlər üzrə kənd təsərrüfatı və ərzaq məhsullarının məhsul istehsalçılarından birbaşa satın alınmasını və təchizatını həyata keçirir;
@@ -188,6 +187,7 @@ NİZAMNAMƏSİ
 2. 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 aprel 2022-ci il, № 80, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 409)
 3. 27 may 2022-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 5, maddə 574)
 4. 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 mart 2024-cü il, “Xalq” qəzeti, 31 mart 2024-cü il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 356)
+5. 16 oktyabr 2024-cü il tarixli 455 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2024-cü il, “Azərbaycan” qəzeti, 18 oktyabr 2024-cü il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1167)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 mart 2024-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
@@ -195,6 +195,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     2.1. Cəmiyyət dövlət sifarişi ilə kənd təsərrüfatı və ərzaq məhsullarının istehsalçılardan və satıcılardan mərkəzləşdirilmiş qaydada satın alınmasını və ixracını, habelə tədarük edilərək satınalan təşkilatların müraciətləri əsasında onlara təqdim edilməsini həyata keçirən, eləcə də qeyd olunan istiqamətlərdə fəaliyyətin təşkili ilə bağlı digər tədbirlər görülməsini təmin edən kommersiya hüquqi şəxsidir.
 [^3]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.1-ci yarımbəndə “hesabına” sözündən sonra “elektron portal vasitəsilə” sözləri əlavə edilmişdir.
+    16 oktyabr 2024-cü il tarixli 455 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.1-ci yarımbəndində “dövlət taxıl fondu üçün alınan buğda” sözləri “dövlət ehtiyatları üçün alınan ərzaq məhsulları” sözləri ilə əvəz edilmişdir.
 [^4]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nə yeni məzmunda 3.1.1-1-ci yarımbənd əlavə edilmişdir.
 [^5]: 15 aprel 2022-ci il tarixli 162 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Aqrar tədarük və təchizat” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.1.2-ci bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
