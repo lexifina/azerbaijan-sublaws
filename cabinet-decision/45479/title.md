@@ -2,8 +2,8 @@ Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi am
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Yeni növ koronavirus (COVID-19) infeksiyası ilə mübarizə tədbirlərində iştirak edən tibb işçilərinin sosial müdafiəsinin gücləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 18 mart tarixli 1947 nömrəli Sərəncamına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Bakı şəhər Baş Səhiyyə İdarəsinin tabeliyində yaradılmış xüsusi ambulator tibb məntəqələrində yeni növ koronavirus (COVID-19) infeksiyasına yoluxmuş xəstələrə ambulator-poliklinik yardım göstərən tibb işçilərinin əməkhaqlarına aylıq vəzifə (tarif) maaşının 3 misli məbləğində müddətli əlavə müəyyən edilsin.
-2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2024-cü il oktyabrın 1-dək olan müddət üçün ödənilir.[^1]
-3. Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi Tibbi Ərazi Bölmələrini İdarəetmə Birliyi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə birlikdə bu Qərardan irəli gələn digər məsələləri həll etsinlər. [^2]
+2. Bu Qərarın 1-ci hissəsi ilə müəyyən edilən müddətli əlavə iş vaxtına mütənasib olaraq 2020-ci il iyulun 1-dən 2025-ci il yanvarın 1-dək olan müddət üçün ödənilir.[^1]
+3. Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi Tibbi Ərazi Bölmələrini İdarəetmə Birliyi Azərbaycan Respublikasının Maliyyə Nazirliyi ilə birlikdə bu Qərardan irəli gələn digər məsələləri həll etsinlər.[^2]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 23 iyul 2020-ci il
@@ -27,10 +27,11 @@ Bakı şəhəri, 23 iyul 2020-ci il
 16. 27 mart 2023-cü il tarixli 91 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 27 mart 2023-cü il, “Xalq” qəzeti, 29 mart 2023-cü il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 441)
 17. 23 may 2023-cü il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 may 2023-cü il, “Xalq” qəzeti, 24 may 2023-cü il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 728)
 18. 26 avqust 2023-cü il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 avqust 2023-cü il, “Xalq” qəzeti, 27 avqust 2023-cü il, № 183, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1271)
-19. 25 oktyabr 2023-cü il tarixli 379 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 oktyabr 2023-cü il, “Xalq” qəzeti, 27 oktyabr 2023-cü il, № 235)
+19. 25 oktyabr 2023-cü il tarixli 379 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 oktyabr 2023-cü il, “Xalq” qəzeti, 27 oktyabr 2023-cü il, № 235, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1459)
 20. 16 yanvar 2024-cü il tarixli 25 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 yanvar 2024-cü il, “Xalq” qəzeti, 19 yanvar 2024-cü il, № 11, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 92)
-21. 15 aprel 2024-cü il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2024-cü il, “Xalq” qəzeti, 17 aprel 2024-cü il, № 76)
-22. 15 iyul 2024-cü il tarixli 340 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2024-cü il, “Xalq” qəzeti, 18 iyul 2024-cü il, № 149)
+21. 15 aprel 2024-cü il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2024-cü il, “Xalq” qəzeti, 17 aprel 2024-cü il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 459)
+22. 15 iyul 2024-cü il tarixli 340 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 iyul 2024-cü il, “Xalq” qəzeti, 18 iyul 2024-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 901)
+23. 22 oktyabr 2024-cü il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 oktyabr 2024-cü il, “Xalq” qəzeti, 23 oktyabr 2024-cü il, № 233)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 noyabr 2020-ci il tarixli 461 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “oktyabrın 1-dək” sözləri “2021-ci il yanvarın 1-dək” sözləri ilə əvəz edilmişdir.
@@ -54,4 +55,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     16 yanvar 2024-cü il tarixli 25 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “yanvarın” sözü “aprelin” sözü ilə əvəz edilmişdir.
     15 aprel 2024-cü il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “aprelin 2-dək” sözləri “iyulun 1-dək” sözləri ilə əvəz edilmişdir.
     15 iyul 2024-cü il tarixli 340 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsində “iyulun” sözü “oktyabrın” sözü ilə əvəz edilmişdir.
+    22 oktyabr 2024-cü il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissədə “2024-cü il oktyabrın” sözləri “2025-ci il yanvarın” sözləri ilə əvəz edilmişdir.
 [^2]: 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissəsində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözlərindən sonra “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri əlavə edilmişdir.
