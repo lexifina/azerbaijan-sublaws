@@ -1,0 +1,2 @@
+Maddə 1
+Bu Saziş Özbəkistan Respublikası ərazisində müvəqqəti işləyən Azərbaycan Respublikası vətəndaşlarının və Azərbaycan Respublikası ərazisində müvəqqəti işləyən Özbəkistan Respublikası vətəndaşlarının əmək fəaliyyəti və hüquqlarının müdafiəsi məsələlərini ərazisində əmək fəaliyyətinin həyata keçirildiyi Tərəfin dövlətinin milli qanunvericiliyi ilə müəyyən edilmiş hüquqlarını məhdudlaşdırmadan tənzimləyir.

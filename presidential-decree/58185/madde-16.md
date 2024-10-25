@@ -1,0 +1,4 @@
+Maddə 16
+1. İstehsalatda bədbəxt hadisə və ya peşə xəstəliyi nəticəsində əməkçi miqrantın ölümü və ya sağlamlığına zərər vurulması halında müvafiq təminat və təzminat işlə təmin edən dövlətin milli qanunvericiliyi ilə müəyyən edilmiş qaydada və məbləğdə təqdim edilir.
+2. İstehsalatda bədbəxt hadisə və ya peşə xəstəliyi nəticəsində əməkçi miqrantın ölümü halında işəgötürən vəfat etmiş əməkçi miqrantın cəsədinin və əmlakının daimi yaşadığı Tərəfin dövlətinə daşınmasının təşkili xərclərini işlə təmin edən dövlətin milli qanunvericiliyi ilə müəyyən edilmiş qaydada və məbləğdə qarşılayır.
+3. İşlə təmin edən dövlətin müvafiq səlahiyyətli orqanı əməkçi miqrantın ölümü barədə digər Tərəfin dövlətinin müvafiq səlahiyyətli orqanını, həmçinin diplomatik nümayəndəliyini və ya konsulluğunu dərhal məlumatlandırır.
