@@ -28,11 +28,13 @@ Azərbaycan Respublikası rəqəmsal inkişaf və nəqliyyat nazirinin müavini
 Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidməti rəisinin müavini[^3]
 Azərbaycan Respublikası Dövlət Sərhəd Xidməti rəisinin müavini
 Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti rəisinin müavini
-İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini.
+İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin İdarə Heyəti sədrinin müavini
+Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin İcraçı direktoru.[^4]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 fevral 2017-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 316)
 2. 18 mart 2022-ci il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 mart 2022-ci il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 278)
-3. 13 may 2024-cü il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 may 2024-cü il, “Xalq” qəzeti, 15 may 2024-cü il, № 100)
+3. 13 may 2024-cü il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 may 2024-cü il, “Xalq” qəzeti, 15 may 2024-cü il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 592)
+4. 1 noyabr 2024-cü il tarixli 470 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 noyabr 2024-cü il, “Xalq” qəzeti, 5 noyabr 2024-cü il, № 244, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1246)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 fevral 2017-ci il tarixli 63 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi”nin “Komissiyanın üzvləri” hissəsinə “Toğrul Musayev - Azərbaycan Respublikası ədliyyə nazirinin müavini” sözlərindən sonra “Ceyhun Bayramov - Azərbaycan Respublikası təhsil nazirinin müavini” və “İntiqam Babayev - Azərbaycan Respublikası gənclər və idman nazirinin müavini” sözləri əlavə edilmişdir.
@@ -53,3 +55,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Niyazi Hacıyev | - | Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidməti rəisinin müavini
 [^2]: 13 may 2024-cü il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi”nin “Komissiyanın üzvləri:” hissəsində beşinci abzasa “təhsil” sözündən əvvəl “elm və” sözləri əlavə edilmişdir.
 [^3]: 13 may 2024-cü il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi”nin “Komissiyanın üzvləri:” hissəsində yeddinci-doqquzuncu abzaslar on birinci-on üçüncü abzaslar hesab edilmişdir və yeni məzmunda yeddinci-onuncu abzaslar əlavə edilmişdir.
+[^4]: 1 noyabr 2024-cü il tarixli 470 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Azərbaycan Respublikası vətəndaşlarının müddətli həqiqi hərbi xidmətə çağırışı üzrə Mərkəzi Çağırış Komissiyasının tərkibi”nin “Komissiyanın üzvləri:” hissəsinin on üçüncü abzasından nöqtə işarəsi çıxarılmışdır və yeni məzmunda on dördüncü abzas əlavə edilmişdir.
