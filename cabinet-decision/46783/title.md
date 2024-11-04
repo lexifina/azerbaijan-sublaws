@@ -19,7 +19,7 @@ QAYDALARI
 2.2.1. Reyestrə daxil edilmiş məlumatların elektron informasiya ehtiyatında ümumi istifadə üçün açıq şəkildə yerləşdirilməsini təmin edir;
 2.2.2. layihələrin qeydiyyata alınması və qeydiyyatının ləğv edilməsinin elektron formada təşkili və idarə olunmasını həyata keçirir;
 2.2.3. Reyestrdə qeydiyyatdan keçən ərizəçilərə “Startap” pasportu verir;
-2.2.4. Reyestrə daxil edilmiş layihələrə dair məlumatların arxivləşdirilməsini və saxlanılmasını təşkil edir;
+2.2.4. Reyestrə daxil edilmiş layihələrə dair məlumatların arxivləşdirilməsini və mühafizə olunmasını təşkil edir; [^2]
 2.2.5. Reyestrin dayanıqlı, fasiləsiz və təhlükəsiz fəaliyyətini təmin edir.
 2.3. Reyestrin formalaşdırılması və aparılması ilə bağlı xərclər Reyestrin operatorunun büdcəsi hesabına maliyyələşdirilir.
 2.4. Reyestrə məlumatların daxil edilməsi ilə bağlı müraciət edən şəxslərlə Reyestrin operatoru arasında münasibətlər bu Qaydaların tələbləri nəzərə alınmaqla, “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanunu ilə tənzimlənir.
@@ -61,6 +61,8 @@ QAYDALARI
 4.4. Reyestr qeydi ləğv edildikdə “Startap” pasportu qüvvədən düşür.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 may 2023-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2023-cü il, “Xalq” qəzeti, 6 may 2023-cü il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 714)
+2. 1 noyabr 2024-cü il tarixli 471 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 noyabr 2024-cü il, “Xalq” qəzeti, 22 noyabr 2024-cü il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1247)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 may 2023-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnnovativ layihələrin ictimaiyyət üçün açıq reyestrinin aparılması və “Startap” pasportunun verilməsi Qaydaları”nın 2.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin tabeliyində İnnovasiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində İnnovasiya və Rəqəmsal İnkişaf” sözləri ilə əvəz edilmişdir.
+[^2]: 1 noyabr 2024-cü il tarixli 471 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnnovativ layihələrin ictimaiyyət üçün açıq reyestrinin aparılması və “Startap” pasportunun verilməsi Qaydaları”nın 2.2.4-cü yarımbəndində “saxlanılmasını” sözü “mühafizə olunmasını” sözləri ilə əvəz edilmişdir.
