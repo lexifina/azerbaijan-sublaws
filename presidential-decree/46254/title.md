@@ -30,13 +30,13 @@ siyahısı
 2. “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyəti
 3. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti
 4. “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti
-5. “Bakı Metropoliteni” Qapalı Səhmdar Cəmiyyəti
+5. “Bakı Metropoliteni” Qapalı Səhmdar Cəmiyyəti[^1]
 6. “AzerGold” Qapalı Səhmdar Cəmiyyəti
 7. “Azərenerji” Açıq Səhmdar Cəmiyyəti
 8. “Azərsu” Açıq Səhmdar Cəmiyyəti
 9. “Azərişıq” Açıq Səhmdar Cəmiyyəti
 10. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti
-11. “Azərkosmos” Açıq Səhmdar Cəmiyyəti[^1]
+11. “Azərkosmos” Açıq Səhmdar Cəmiyyəti[^2]
 12. “Azərbaycan Beynəlxalq Bankı” Açıq Səhmdar Cəmiyyəti
 13. “Azər-Türk Bank” Açıq Səhmdar Cəmiyyəti
 14. “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyəti
@@ -47,12 +47,14 @@ siyahısı
 16.3. “Azerbaijan International Telecom” (AzInTelecom)” Məhdud Məsuliyyətli Cəmiyyəti
 16.4. “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti
 16.5. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti
-16-1. Bakı Nəqliyyat Agentliyinin tabeliyindəki “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti[^2]
+16-1. Bakı Nəqliyyat Agentliyinin tabeliyindəki “BakuBus” Məhdud Məsuliyyətli Cəmiyyəti[^3]
 17. Azərbaycan Respublikasının Dövlət Sığorta Kommersiya Şirkəti.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 26 yanvar 2021-ci il, № 17, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 1, maddə 29)
 2. 27 aprel 2021-ci il tarixli 1324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 28 aprel 2021-ci il, № 88, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 329)
+3. 07 noyabr 2024-cü il tarixli 226 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2024-cü il, “Xalq” qəzeti, 8 noyabr 2024-cü il, № 247, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1196)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 27 aprel 2021-ci il tarixli 1324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 11-ci hissəsi və 16.2 – 16.5-ci bəndləri ləğv edilmişdir.
-[^2]: 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”na yeni məzmunda 16-1-ci hissə əlavə edilmişdir.
+[^1]: 07 noyabr 2024-cü il tarixli 226 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 2–5-ci, 16-cı və 16-1-ci hissələri ləğv edilmişdir.
+[^2]: 27 aprel 2021-ci il tarixli 1324 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”nın 11-ci hissəsi və 16.2 – 16.5-ci bəndləri ləğv edilmişdir.
+[^3]: 25 yanvar 2021-ci il tarixli 1259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan İnvestisiya Holdinqinin idarəetməsinə veriləcək dövlət şirkətlərinin və müəssisələrinin, habelə dövlət payı olan təsərrüfat cəmiyyətlərinin siyahısı”na yeni məzmunda 16-1-ci hissə əlavə edilmişdir.
