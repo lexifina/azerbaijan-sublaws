@@ -1,0 +1,10 @@
+“Balıqçılıq haqqında”, “Heyvanlar aləmi haqqında”, “Ətraf mühitin mühafizəsi haqqında” və “Ovçuluq haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 8 oktyabr tarixli 43-VIIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi haqqında
+AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
+Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Balıqçılıq haqqında”, “Heyvanlar aləmi haqqında”, “Ətraf mühitin mühafizəsi haqqında” və “Ovçuluq haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 8 oktyabr tarixli 43-VIIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
+1. “Heyvanlar aləmi haqqında” Azərbaycan Respublikası Qanununun icrasının təmin edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 6 mart tarixli 294 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000, № 3, maddə 161 (Cild I) 2-ci hissəsinin yeddinci abzasında “növləri, dərəcələri,” sözləri “məbləği,” sözü ilə, “cərimələr” sözü “təbiətə dəymiş ziyanın məbləği” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Prezidentinin 2016-cı il 23 iyun tarixli 962 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 6, maddə 1058 (Cild I) ilə təsdiq edilmiş “Su bioresurslarının artırılması, bərpası və mühafizəsi fondu haqqında Əsasnamə”nin 2.1.2-ci yarımbəndinə “ödəmələr” sözündən sonra “, balıq və digər su bioresurslarının qeyri-qanuni ovuna görə təbiətə dəymiş ziyan” sözləri əlavə edilsin.
+3. Azərbaycan Respublikasının Nazirlər Kabineti “Balıqçılıq haqqında”, “Heyvanlar aləmi haqqında”, “Ətraf mühitin mühafizəsi haqqında” və “Ovçuluq haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2024-cü il 8 oktyabr tarixli 43-VIIQD nömrəli Qanunundan irəli gələn məsələləri həll etsin.
+İlham ƏLİYEV,
+Azərbaycan Respublikasının Prezidenti
+Bakı şəhəri, 8 noyabr 2024-cü il
+№ 228

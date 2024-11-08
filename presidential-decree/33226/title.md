@@ -22,9 +22,9 @@ Su bioresurslarının artırılması, bərpası və mühafizəsi fondu haqqında
 2. Fondun vəsaitinin formalaşdırılması
 2.1. Fond aşağıdakı vəsaitlər hesabına formalaşır:
 2.1.1. balıqçılıq haqqında qanunvericiliyin pozulmasına görə alınan cərimələr;
-2.1.2. balıq və digər su bioresurslarından istifadəyə görə ödəmələr;
+2.1.2. balıq və digər su bioresurslarından istifadəyə görə ödəmələr, balıq və digər su bioresurslarının qeyri-qanuni ovuna görə təbiətə dəymiş ziyan;[^1]
 2.1.3. balıq və digər su bioresurslarına vurulan zərərə görə kompensasiyalar;
-2.1.4. balıqçılıq su obyektlərinin vəziyyətinə təsir edə bilən obyektlərin dövlət ekoloji ekspertizasının maliyyələşdirilməsi məqsədi ilə daxil olan vəsaitlər;[^1]
+2.1.4. balıqçılıq su obyektlərinin vəziyyətinə təsir edə bilən obyektlərin dövlət ekoloji ekspertizasının maliyyələşdirilməsi məqsədi ilə daxil olan vəsaitlər;[^2]
 2.1.5. dövlət və qeyri-dövlət təşkilatlarının, fiziki və hüquqi şəxslərin könüllü ianələri;
 2.1.6. qanunla nəzərdə tutulan digər mənbələr.
 3. Fondun vəsaitindən istifadə
@@ -39,6 +39,8 @@ Su bioresurslarının artırılması, bərpası və mühafizəsi fondu haqqında
 4.2. Fondun vəsaitindən istifadəyə dair illik hesabatı Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi hazırlayıb Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 iyul 2020-ci il tarixli 1116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 31 iyul 2020-ci il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №7, maddə 896)
+2. 8 noyabr 2024-cü il tarixli 228 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 noyabr 2024-cü il, “Azərbaycan” qəzeti, 12 noyabr 2024-cü il, № 248)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 iyul 2020-ci il tarixli 1116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Su bioresurslarının artırılması, bərpası və mühafizəsi fondu haqqında Əsasnamə”nin 2.1.4-cü yarımbəndində “balıqçılıq təsərrüfatı” sözləri “balıqçılıq su obyektlərinin vəziyyətinə təsir edə bilən obyektlərin dövlət ekoloji” sözləri ilə əvəz edilmişdir.
+[^1]: 8 noyabr 2024-cü il tarixli 228 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Su bioresurslarının artırılması, bərpası və mühafizəsi fondu haqqında Əsasnamə”nin 2.1.2-ci yarımbəndinə “ödəmələr” sözündən sonra “, balıq və digər su bioresurslarının qeyri-qanuni ovuna görə təbiətə dəymiş ziyan” sözləri əlavə edilmişdir.
+[^2]: 30 iyul 2020-ci il tarixli 1116 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Su bioresurslarının artırılması, bərpası və mühafizəsi fondu haqqında Əsasnamə”nin 2.1.4-cü yarımbəndində “balıqçılıq təsərrüfatı” sözləri “balıqçılıq su obyektlərinin vəziyyətinə təsir edə bilən obyektlərin dövlət ekoloji” sözləri ilə əvəz edilmişdir.
