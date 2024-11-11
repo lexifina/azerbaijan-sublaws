@@ -1,0 +1,9 @@
+“Azərbaycan Respublikası Rəqabət Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2023-cü il 8 dekabr tarixli 1051-VIQ nömrəli Qanununun icrası ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Respublikası Rəqabət Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2023-cü il 8 dekabr tarixli 1051-VIQ nömrəli Qanununun icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 2 fevral tarixli 18 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 2, maddə 121 (Cild I); 2024, № 1, maddə 116, № 4, maddə 471) ilə təsdiq edilmiş “Elektrik enerjisindən istifadə Qaydaları”nın 8.1-ci bəndinin ikinci abzasında “, “Təbii inhisarlar haqqında” Azərbaycan Respublikasının qanunlarına” sözləri “Azərbaycan Respublikasının Qanununa, Azərbaycan Respublikasının Rəqabət Məcəlləsinə” sözləri ilə əvəz edilsin.
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 30 dekabr tarixli 247 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 12, maddə 1246 (Cild I); 2024, № 1, maddə 116) ilə təsdiq edilmiş “Dövlət tənzimlənməsi tətbiq olunan tariflərin (qiymətlərin) formalaşması və tətbiqi üzərində dövlət nəzarətinin təmin edilməsi Qaydaları”nın 1.1-ci bəndində “Təbii inhisarlar haqqında” sözləri “Azərbaycan Respublikasının Rəqabət Məcəlləsinin” sözləri ilə, “qanunlarının” sözü “Qanununun” sözü ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 7 noyabr 2024-cü il
+№ 477
