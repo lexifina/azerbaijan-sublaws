@@ -1,10 +1,10 @@
 “Müdafiə və ya dövlət təhlükəsizlik ehtiyaclarının meyarları və onlarla bağlı satınalmaların keçirilməsi Qaydası”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının 2023-cü il 14 iyul tarixli 988-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 19 avqust tarixli 2307 nömrəli Fərmanının 2.2.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 “Müdafiə və ya dövlət təhlükəsizlik ehtiyaclarının meyarları və onlarla bağlı satınalmaların keçirilməsi Qaydası” təsdiq edilsin (əlavə olunur).
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
-Bakı şəhəri, 14 iyun 2024
+Bakı şəhəri, 14 iyun 2024-cü il
 № 303
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 14 iyun tarixli 303 nömrəli Qərarı ilə təsdiq edilmişdir.
 Müdafiə və ya dövlət təhlükəsizlik ehtiyaclarının meyarları və onlarla bağlı satınalmaların keçirilməsi
@@ -148,7 +148,8 @@ Satınalan təşkilat satınalmaya başlamazdan əvvəl ehtimal olunan qiyməti 
 13.3.7. satınalan təşkilat hər hansı təchizatçıdan malları, avadanlıqları, texnologiyanı və ya xidmətləri satın aldıqdan sonra standartlaşdırma mülahizələrinə əsasən və ya mövcud mallara, avadanlıqlara, texnologiyaya və ya xidmətlərə uyğunluğu təmin etmək zərurəti baxımından, onların hər hansı ehtiyat hissələrinin həmin təchizatçıdan satın alınması qənaətinə gəldikdə, habelə keçirilməsi planlaşdırılan satınalma texnoloji və ya müəlliflik hüququ baxımından əvvəlki satınalma predmetinin davamı olduqda;
 13.3.8. satınalma predmetinə təcili tələbat yarandıqda:
 13.3.8.1. tələbatın təcili olmasına gətirib çıxarmış halları qabaqcadan görmək qeyri-mümkün olarsa və ya bu hallar satın alan təşkilatın bilərəkdən gözləməsinin nəticəsi olmadıqda;
-13.3.8.2. təbii fəlakətlər, texnoloji qəzalar, epidemiyalar baş verdikdə və fövqəladə xarakter daşıyan digər hallarda bilavasitə insanların həyat və sağlamlığına vurulan ziyanın qarşısının təcili alınması məqsədilə.
+13.3.8.2. təbii fəlakətlər, texnoloji qəzalar, epidemiyalar baş verdikdə və fövqəladə xarakter daşıyan digər hallarda bilavasitə insanların həyat və sağlamlığına vurulan ziyanın qarşısının təcili alınması məqsədilə;
+13.3.9. satınalma predmeti ərzaq məhsulları olduqda.[^1]
 13.4. Vahid mənbədən satınalma metodunun tətbiqi ilə bağlı satınalmaya cavabdeh və ya tələbatın zəruriliyinə dair vəsatət qaldıran struktur bölmələr tərəfindən satınalan təşkilatın rəhbərinə (Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin strukturuna daxil olan və ya tabeliyində olan müəssisələrə və qurumlara, eləcə də onların strukturuna daxil olan və ya tabeliyində olan müəssisələrə münasibətdə Azərbaycan Respublikasının müdafiə sənayesi nazirinə) müraciət edilir. Satınalan təşkilatın rəhbəri müraciəti qəbul və ya rədd edə bilər. Müraciət rədd edildikdə satınalma bu Qaydanın 13.2-ci bəndinin tələblərinə uyğun olaraq həyata keçirilir.
 13.5. Vahid mənbədən satınalma metodu tətbiq edildikdə satınalan təşkilat satınalma predmetinə dair tələblərini konkret təchizatçıya təqdim edərək satınalma müqaviləsini bağlayır.
 14. Satınalma müqaviləsinə dəyişiklik
@@ -313,3 +314,8 @@ Sıra №-si | Rəyin müəllifi | Məzmunu
 1.
 2.
 3.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 noyabr 2024-cü il tarixli 479 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2024-cü il, “Xalq” qəzeti, 22 noyabr 2024-cü il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1255)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 noyabr 2024-cü il tarixli 479 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müdafiə və ya dövlət təhlükəsizlik ehtiyaclarının meyarları və onlarla bağlı satınalmaların keçirilməsi Qaydası”nın 13.3.8.2-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 13.3.9-cu yarımbənd əlavə edilmişdir.
