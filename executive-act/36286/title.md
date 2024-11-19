@@ -13,7 +13,7 @@ Kollegiya sədri, Nazir | Oqtay Şirəliyev
 Kollegiyanın məsul katibi | Nərgiz Şahbazova
  | Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının 27.07.2017-ci il tarixli 34 nömrəli Qərarı ilə təsdiq edilmişdir.
 Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı
-Sıra №-si | Dərman vasitəsinin adı ( Azərbaycanca / İngiliscə ) | Beynəlxalq patentləşdirilmiş adı | Dərman vasitəsinin marketinq və qeydiyyat sahibi
+Sıra №-si | Dərman vasitəsinin adı ( Azərbaycanca / İngiliscə ) | Beynəlxalq patentləşdirilmiş adı | Dərman vasitəsinin marketinq və dövlət qeydiyyatı haqqında vəsiqənin sahibi[^1]
 1 | Afinitor / Afinitor Votubia / Votubia | Everolimus | Novartis Europharm Limited
 2 | Eksicad / Exjade | Deferasirox | Novartis Europharm Limited
 3 | Qlivek / Glivec | İmatinib | Novartis Europharm Limited
@@ -23,7 +23,7 @@ Sıra №-si | Dərman vasitəsinin adı ( Azərbaycanca / İngiliscə ) | Beyn�
 7 | Tasiqna / Tasigna | Nilotinib | Novartis Europharm Limited
 8 | Sitozar / Citozar | Cytarabin | Pfizer Ltd
 9 | Busilveks /Busilvex Mileran / Myleran | Busulfan | Pierre Fabre Medicament / Aspen Pharmacare
-10 | Tepadina / Tepadina | Thiotepa | Adienne S.r.l. / Accord Healthcare[^1]
+10 | Tepadina / Tepadina | Thiotepa | Adienne S.r.l. / Accord Healthcare[^2]
 11 | Filqrastim Heksal/ Filgrastim Hexal | Filgrastim | Hexal AG
 12 | Holoklar / Holoclar | Ex vivo expanded autologous human corneal epithelial cells containing stem cells | Chiesi Farmaceutici S.p.A.
 13 | Kresemba / Cresemba | İsavuconazole | Basilea Medical Ltd
@@ -104,7 +104,7 @@ Sıra №-si | Dərman vasitəsinin adı ( Azərbaycanca / İngiliscə ) | Beyn�
 89 | Daunorubisin / Daunorubucin | Daunorubicin hydrochloride | Pfizer Ltd
 90 | Dakarbazin / Dacarbazine | Dacarbazine | Medac GmbH
 91 | Leykeran / Leukeran | Chlorambucil | Aspen Pharma Trading Limited
-92 | Vesanoid / Vesanoid | Tretionin | Roche/ Cheplapharm[^2]
+92 | Vesanoid / Vesanoid | Tretionin | Roche/ Cheplapharm[^3]
 93 | Leustat / Leustat | Cladribine | Janssen-Cilag Ltd
 94 | Ferriproks/Ferriprox | Deferiprone | Swedish Orphan Biovitrum Ltd
 95 | Zavesca | Miglustat | Actelion Ltd
@@ -114,14 +114,14 @@ Sıra №-si | Dərman vasitəsinin adı ( Azərbaycanca / İngiliscə ) | Beyn�
 99 | Antirabik immunoqlobulin / Rabies immunoglobulin | Rabies immunoglobulin 150 IU | Rusiya taun əleyhinə elmi tədqiqat institutu Mikrob,Rusiya Federasiyası
 100 | Menveo/ Menveo Nimenriks / Nimenrix | Meningococcal ACYW-135 (conjugate vaccine) | Novartis Vaccines and Diagnostics S.r.l / Pfizer
 101 | Stamaril / Stamaril | Yellow Fever vaccine | Sanofi Pasteur SA
-102. [^3] | Mestinon/Mestinon | Pyridostigmine bromide | F.Hoffmann-La Roche Ltd
+102. [^4] | Mestinon/Mestinon | Pyridostigmine bromide | F.Hoffmann-La Roche Ltd
 103. | Kalium xlorid/ Potassium chloride | Potassium chloride 7,5% | Yuriya-Farm MMC, Ukrayna
-104. [^4] | Adsetris/Adcetris | Brentuximab vedotin | Takeda Pharma A/S
+104. [^5] | Adsetris/Adcetris | Brentuximab vedotin | Takeda Pharma A/S
 105. | Serezim/Cerezyme | İmiglucerase | Genzyme Europe B.V.
 106. | Fabrazim/Fabrazyme | Agalsidase beta | Genzyme Europe B.V.
-107.[^5] | Entivio / Entyvio | Vedolizumab | Takeda Pharma A/S
-108. [^6] | Zolgensma/Zolgensma | Onasemnogene abeparvovec | Novartis Gene Therapies EU Limited / Novartis Gene Therapies, Inc (AveXis, Inc) (ABŞ)
-109.[^7] | Pulmozim/Pulmozyme | Dornase alfa | Roche Products Limited / Genentech Inc / F. Hoffmann-La Roche Ltd
+107.[^6] | Entivio / Entyvio | Vedolizumab | Takeda Pharma A/S
+108. [^7] | Zolgensma/Zolgensma | Onasemnogene abeparvovec | Novartis Gene Therapies EU Limited / Novartis Gene Therapies, Inc (AveXis, Inc) (ABŞ)
+109.[^8] | Pulmozim/Pulmozyme | Dornase alfa | Roche Products Limited / Genentech Inc / F. Hoffmann-La Roche Ltd
 110. | Ambisom / AmBisome | Amphotericin B | Gilead Sciences
 111. | Sitoqam / Cytogam | Cytomegalovirus immune globulin intravenous (human) | CSL Behring
 112. | Defitelio / Defitelio | Defibrotide | Jazz Pharmaceuticals
@@ -132,7 +132,7 @@ Sıra №-si | Dərman vasitəsinin adı ( Azərbaycanca / İngiliscə ) | Beyn�
 117. | Biknu / Bicnu | Carmustine | Bristol-Myers Squibb
 118. | Rapamun / Rapamun | Sirolimus | Pfizer
 119. | Venkliksto / Venclyxto | Venetoclax | Abbvie
-120. | Lanvis / Lanvis | Thioguanine | Aspen[^8]
+120. | Lanvis / Lanvis | Thioguanine | Aspen[^9]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 avqust 2018-ci il tarixli 49 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201808290049, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2018-ci il)
 2. 7 mart 2019-cu il tarixli 27 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903070027, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 mart 2019-cu il)
@@ -140,13 +140,15 @@ Sıra №-si | Dərman vasitəsinin adı ( Azərbaycanca / İngiliscə ) | Beyn�
 4. 01 fevral 2021-ci il tarixli 04 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202102010004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 fevral 2021-ci il)
 5. 26 oktyabr 2022-ci il tarixli 26 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210260026, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 noyabr 2022-ci il)
 6. 28 dekabr 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312280035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2023-cü il)
+7. 4 noyabr 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202411040016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 noyabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 28 dekabr 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312280035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2023-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”nın 10-cu hissədə “Dərman vasitəsinin marketinq və qeydiyyat sahibi” sütununda “Adienne S.r.l.” sözlərindən sonra “/ Accord Healthcare” sözləri əlavə edilmişdir.
-[^2]: 28 dekabr 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312280035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2023-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”nın 92-ci hissədə “Dərman vasitəsinin marketinq və qeydiyyat sahibi” sütununda “Roche” sözündən sonra “/ Cheplapharm” sözü əlavə edilmişdir.
-[^3]: 29 avqust 2018-ci il tarixli 49 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201808290049, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2018-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 102-ci və 103-cü hissələr əlavə edilmişdir.
-[^4]: 7 mart 2019-cu il tarixli 27 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903070027, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 mart 2019-cu il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 104-106-cı hissələr əlavə edilmişdir.
-[^5]: 17 fevral 2020-ci il tarixli 08 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202002170008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 fevral 2020-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 107-ci hissə əlavə edilmişdir.
-[^6]: 01 fevral 2021-ci il tarixli 04 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202102010004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 fevral 2021-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 108-ci hissə əlavə edilmişdir.
-[^7]: 26 oktyabr 2022-ci il tarixli 26 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210260026, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 noyabr 2022-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 109-cu hissə əlavə edilmişdir.
-[^8]: 28 dekabr 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312280035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2023-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 110-120-ci hissələr əlavə edilmişdir.
+[^1]: 4 noyabr 2024-cü il tarixli 16 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202411040016, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 noyabr 2024-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”nda “Dərman vasitəsinin marketinq və qeydiyyat sahibi” sütununun adında “qeydiyyat” sözü “dövlət qeydiyyatı haqqında vəsiqənin” sözləri ilə əvəz edilmişdir.
+[^2]: 28 dekabr 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312280035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2023-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”nın 10-cu hissədə “Dərman vasitəsinin marketinq və qeydiyyat sahibi” sütununda “Adienne S.r.l.” sözlərindən sonra “/ Accord Healthcare” sözləri əlavə edilmişdir.
+[^3]: 28 dekabr 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312280035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2023-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”nın 92-ci hissədə “Dərman vasitəsinin marketinq və qeydiyyat sahibi” sütununda “Roche” sözündən sonra “/ Cheplapharm” sözü əlavə edilmişdir.
+[^4]: 29 avqust 2018-ci il tarixli 49 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201808290049, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 sentyabr 2018-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 102-ci və 103-cü hissələr əlavə edilmişdir.
+[^5]: 7 mart 2019-cu il tarixli 27 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201903070027, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 14 mart 2019-cu il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 104-106-cı hissələr əlavə edilmişdir.
+[^6]: 17 fevral 2020-ci il tarixli 08 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202002170008, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 27 fevral 2020-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 107-ci hissə əlavə edilmişdir.
+[^7]: 01 fevral 2021-ci il tarixli 04 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202102010004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 fevral 2021-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 108-ci hissə əlavə edilmişdir.
+[^8]: 26 oktyabr 2022-ci il tarixli 26 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202210260026, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 1 noyabr 2022-ci il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 109-cu hissə əlavə edilmişdir.
+[^9]: 28 dekabr 2023-cü il tarixli 35 nömrəli Azərbaycan Respublikası Səhiyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202312280035, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 yanvar 2023-cü il) ilə “Nadir hallarda rast gəlinən və spesifik müalicə tələb edən xəstəliklərin müalicəsi üçün nəzərdə tutulan dərman vasitələrinin siyahısı”na yeni məzmunda 110-120-ci hissələr əlavə edilmişdir.
