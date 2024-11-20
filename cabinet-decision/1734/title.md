@@ -15,7 +15,7 @@ QAYDALARI
 4. İnteqrasiya təlimli təhsil müəssisəsi sağlamlıq imkanları məhdud şəxslərlə sağlam şəxslərin birgə təhsil alması üçün xüsusi şərait yaradılmış ümumtəhsil müəssisəsidir.
 5. Təhsil müəssisəsinin rəhbərliyi sağlamlıq imkanları məhdud şəxslərə tədris prosesində zəruri köməkçi xidməti təşkil edir.
 6. İnteqrasiya təlimli təhsil müəssisələrində sağlamlıq imkanları məhdud şəxslərin sayı ümumi kontingentin 20 faizindən çox ola bilməz.
-7. Eşitmə, görmə qabiliyyəti tam məhdud olan, görmə qabiliyyəti 40 faizdən az olan uşaqların təhsili sağlam uşaqlarla birlikdə təşkil edilə bilməz. [^2]
+7. Eşitmə, görmə qabiliyyəti tam məhdud olan, görmə qabiliyyəti 40 faizdən az olan uşaqların təhsili sağlam uşaqlarla birlikdə təşkil edilə bilməz.[^2]
 8. İnteqrasiya təlimli təhsil müəssisəsinin rəhbərliyi şəxslərdə fiziki çatışmazlıq, əqli və (və ya) psixi ləngimələrə görə təlim və ya peşə təhsili yaxud konkret bir peşə (ixtisas) üzrə məhdudiyyət barədə əks göstərici yoxdursa, onların qəbuluna etiraz edə bilməz.[^3]
 9. İnteqrasiya təlimli təhsil müəssisələrinin xüsusi təhsil üzrə tədris proqramlarını uğurla mənimsəyən şəxslər psixoloji-tibbi-pedaqoji komissiyanın qərarı ilə həmin müəssisənin ümumtəhsil sinfinə və ya digər ümumi təhsil müəssisələrinə köçürülə bilərlər.[^4]
 10. Xüsusi siniflərdə şagirdlərin orta sıxlığı 8-10 nəfər miqdarında müəyyən edilir. 8 nəfərdən az şagirdi olan xüsusi siniflər komplektləşdirilir. Komplektləşdirilmiş siniflərdə şagirdlərin maksimum sayı 14 nəfər götürülür.[^5]
@@ -32,11 +32,13 @@ QAYDALARI
 2. 19 aprel 2022-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 412)
 3. 15 sentyabr 2022-ci il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 16 sentyabr 2022-ci il, “Xalq” qəzeti, 17 sentyabr 2022-ci il, № 201, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1085)
 4. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
-5. 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 11 sentyabr 2024-cü il, № 197)
+5. 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 11 sentyabr 2024-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1067)
+6. 20 noyabr 2024-cü il tarixli 480 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 noyabr 2024-cü il, “Xalq” qəzeti, 22 noyabr 2024-cü il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1256)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 sentyabr 2022-ci il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnteqrasiya təlimli təhsil müəssisələrində təhsilin təşkili Qaydaları”nın 2-ci hissədə “müəssisədə” sözü “müəssisənin xüsusi siniflərində” sözləri ilə əvəz edilmişdir.
 [^2]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnteqrasiya təlimli təhsil müəssisələrində təhsilin təşkili Qaydaları”nın 7-ci hissəsində “Kar, kor” sözləri “Eşitmə, görmə qabiliyyəti tam məhdud olan” sözləri ilə əvəz edilmişdir.
+    20 noyabr 2024-cü il tarixli 480 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnteqrasiya təlimli təhsil müəssisələrində təhsilin təşkili Qaydaları”nın 7-ci hissəsi ləğv edilmişdir.
 [^3]: 15 sentyabr 2022-ci il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnteqrasiya təlimli təhsil müəssisələrində təhsilin təşkili Qaydaları”nın 8-ci hissədə “müəssisəsi sağlamlıq imkanları məhdud şəxslərdə fiziki və ya psixi çatışmazlıqlarına” sözləri “müəssisəsinin rəhbərliyi şəxslərdə fiziki çatışmazlıq, əqli və (və ya) psixi ləngimələrə” sözləri ilə əvəz edilmişdir.
 [^4]: 14 iyun 2021-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnteqrasiya təlimli təhsil müəssisələrində təhsilin təşkili Qaydaları”nın 9-cu hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
