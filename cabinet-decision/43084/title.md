@@ -1,14 +1,13 @@
-lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin yaradılması haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan dilinin saflığının qorunması və dövlət dilindən istifadənin daha da təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 1 noyabr tarixli 323 nömrəli Fərmanının 1-ci və 4-cü hissələrinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzi yaradılsın.
-2. “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).
+2. “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi” təsdiq edilsin (əlavə olunur).[^1]
 3. Müəyyən edilsin ki, Azərbaycan Respublikasının Nazirlər Kabineti:
 3.1. Mərkəzin təsisçisinin “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikası Qanununun 8.2-ci maddəsində qeyd edilən səlahiyyətlərini həyata keçirir;
-3.2. Mərkəzin işçilərinin say həddini və əməkhaqqı fondunu müəyyən edir.[^1]
+3.2. Mərkəzin işçilərinin say həddini və əməkhaqqı fondunu müəyyən edir.[^2]
 4. Mərkəz dövlət qeydiyyatına alınması üçün bu Qərarın qüvvəyə mindiyi tarixdən üç gün müddətində “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada Azərbaycan Respublikasının Vergilər Nazirliyinə müraciət etsin.
-5. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 722 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6.1-ci bəndinə uyğun edilə bilər. [^2]
+5. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 722 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6.1-ci bəndinə uyğun edilə bilər.[^3]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 30 iyul 2019-cu il
 № 335
@@ -16,25 +15,25 @@ Bakı şəhəri, 30 iyul 2019-cu il
 Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzi (bundan sonra – Mərkəz) Azərbaycan Respublikasının dövlət dilinin tətbiqinə nəzarət edən, media məhsullarında, internet resurslarında və reklam daşıyıcılarında ədəbi dil normalarının qorunmasını təmin edən, dövlət büdcəsindən maliyyələşən publik hüquqi şəxsdir. [^3]
+1.1. Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzi (bundan sonra – Mərkəz) Azərbaycan Respublikasının dövlət dilinin tətbiqinə nəzarət edən, media məhsullarında, internet resurslarında və reklam daşıyıcılarında ədəbi dil normalarının qorunmasını təmin edən, dövlət büdcəsindən maliyyələşən publik hüquqi şəxsdir. [^4]
 1.2. Mərkəz öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikasının Qanununu və digər qanunları, Azərbaycan Respublikası Prezidentinin digər fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını və bu Nizamnaməni rəhbər tutur.
 1.3. Mərkəz öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları, beynəlxalq və qeyri-hökumət təşkilatları, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Mərkəz ümumdövlət və ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur.
 1.5. Mərkəzin müstəqil balansı, əmlakı, xəzinə və bank hesabları, üzərində öz adı həkk olunmuş möhürü, ştampı və blankları vardır.
 1.6. Mərkəzin qanuna uyğun olaraq, əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək hüququ, həmçinin vəzifələri vardır. Mərkəz məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
 1.7. Mərkəz Bakı şəhərində yerləşir.
-2. Mərkəzin fəaliyyətinin məqsədi və fəaliyyət istiqamətləri[^4]
-2.1. Mərkəzin fəaliyyətinin məqsədi Azərbaycan Respublikasının dövlət dilinin tətbiqinə nəzarəti həyata keçirmək, kütləvi informasiya vasitələrində, internet resurslarında və reklam daşıyıcılarında ədəbi dil normalarının qorunmasını təmin etməkdir.[^5]
+2. Mərkəzin fəaliyyətinin məqsədi və fəaliyyət istiqamətləri[^5]
+2.1. Mərkəzin fəaliyyətinin məqsədi Azərbaycan Respublikasının dövlət dilinin tətbiqinə nəzarəti həyata keçirmək, kütləvi informasiya vasitələrində, internet resurslarında və reklam daşıyıcılarında ədəbi dil normalarının qorunmasını təmin etməkdir.[^6]
 2.2. Mərkəzin fəaliyyət istiqamətləri aşağıdakılardır:
 2.2.1. Azərbaycan Respublikasının dövlət dilinin tətbiqinə kompleks nəzarətin həyata keçirilməsi;
-2.2.2. televiziya və radioda yayımlanan proqramlarda, çap və onlayn media məhsullarında, reklam, elan və afişalarda, küçə adlarında ədəbi dil normalarına riayət olunması ilə bağlı materialların toplanılması, araşdırılması, sistemləşdirilməsi və təhlilinin aparılması, ədəbi dil normalarının pozuntularının aradan qaldırılması üsullarının müəyyənləşdirilməsi; [^6]
-2.2.3. reklamlarda, müxtəlif xidmət sahələrində, çap və onlayn media məhsullarında Azərbaycan dilinin fonetik, leksik-semantik və qrammatik normalarına riayət olunmasının təmin edilməsi; [^7]
+2.2.2. televiziya və radioda yayımlanan proqramlarda, çap və onlayn media məhsullarında, reklam, elan və afişalarda, küçə adlarında ədəbi dil normalarına riayət olunması ilə bağlı materialların toplanılması, araşdırılması, sistemləşdirilməsi və təhlilinin aparılması, ədəbi dil normalarının pozuntularının aradan qaldırılması üsullarının müəyyənləşdirilməsi; [^7]
+2.2.3. reklamlarda, müxtəlif xidmət sahələrində, çap və onlayn media məhsullarında Azərbaycan dilinin fonetik, leksik-semantik və qrammatik normalarına riayət olunmasının təmin edilməsi; [^8]
 2.2.4. filmlərin dublyajı sahəsində qüsurların aradan qaldırılması üçün zəruri tədbirlərin müəyyənləşdirilməsi və aidiyyəti üzrə təkliflərin verilməsi.
 3. Mərkəzin vəzifələri və hüquqları
 3.1. Bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq Mərkəzin vəzifələri aşağıdakılardır:
-3.1.1. Azərbaycan dilinin inkişafını və ədəbi dil normalarının qorunmasını təmin edən normativ hüquqi aktların, inkişaf konsepsiyalarının və məqsədli proqramların həyata keçirilməsində iştirak etmək;[^8]
+3.1.1. Azərbaycan dilinin inkişafını və ədəbi dil normalarının qorunmasını təmin edən normativ hüquqi aktların, inkişaf konsepsiyalarının və məqsədli proqramların həyata keçirilməsində iştirak etmək;[^9]
 3.1.2. Azərbaycan dilinin dövlət dili kimi inkişafı, tədrisi, fonetik, leksik-semantik, qrammatik quruluşunun qorunması prosesinə nəzarət etmək;
-3.1.3. media subyektlərində çalışan mütəxəssislərin dil hazırlıqlarının yüksəldilməsinin təmin edilməsi məqsədilə Mərkəzlə bu qurumlar arasında əməkdaşlığı təşkil etmək; [^9]
+3.1.3. media subyektlərində çalışan mütəxəssislərin dil hazırlıqlarının yüksəldilməsinin təmin edilməsi məqsədilə Mərkəzlə bu qurumlar arasında əməkdaşlığı təşkil etmək; [^10]
 3.1.4. reklam, afişa və elanlarda, küçə adlarında ədəbi dil normalarının pozulması hallarının qarşısını almaq üçün tədbirlər görmək;
 3.1.5. ədəbi dil normalarını daha çox pozan redaksiyaların və onların əməkdaşlarının məsuliyyətinin artırılması istiqamətində maarifləndirici tədbirlər təşkil etmək, mətbu orqanlarında, televiziya və radio kanallarında, internet resurslarında və sosial şəbəkələrdə ədəbi dil normalarının pozulması hallarının qarşısını almaq üsullarını müəyyənləşdirmək;
 3.1.6. reklam, elan və afişalarda aparılan monitorinqlərin effektli olması üçün dövlət və bələdiyyə orqanları, idarə, təşkilat və müəssisələrlə birgə layihələr həyata keçirmək;
@@ -62,7 +61,7 @@ NİZAMNAMƏSİ
 4.8.1. Mərkəzin fəaliyyətinə nəzarət edir;
 4.8.2. Mərkəzin strateji məqsədini və planlarını müəyyən edir;
 4.8.3. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər verir və sənədlər (o cümlədən Mərkəzin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim edir;
-4.8.4. Mərkəzin işçilərinin əməkhaqlarının məbləği (vəzifə maaşını, vəzifə maaşına əlavələri, mükafatları və digər ödənişləri), o cümlədən Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemi barədə Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər vermək;[^10]
+4.8.4. Mərkəzin işçilərinin əməkhaqlarının məbləği (vəzifə maaşını, vəzifə maaşına əlavələri, mükafatları və digər ödənişləri), o cümlədən Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemi barədə Azərbaycan Respublikasının Nazirlər Kabinetinə təkliflər vermək;[^11]
 4.8.5. Mərkəzin maliyyə planlaşdırmasını və büdcəsini təsdiq edir;
 4.8.6. Mərkəzin direktorunun fəaliyyətinə nəzarət edir və onun fəaliyyətini yoxlayır;
 4.8.7. Mərkəzin direktorunun təqdimatı əsasında onun müavinini vəzifəyə təyin və vəzifədən azad edir;
@@ -74,9 +73,9 @@ NİZAMNAMƏSİ
 4.8.13. Şura üzvləri və Mərkəzin direktoru tərəfindən qaldırılan məsələlərə baxır və qərar qəbul edir;
 4.8.14. Mərkəzin fəaliyyətinə dair illik hesabatı dinləyir;
 4.8.15. Azərbaycan Respublikası Nazirlər Kabinetinin razılığı ilə Mərkəzin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Mərkəzin aktivlərinin 5 (beş) faizini və daha çox hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul edir.
-4.9. Şuranın sədri rübdə bir dəfədən az olmayaraq Şuranın iclaslarını çağırır və iclaslara sədrlik edir. Şuranın iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya Mərkəzin direktoru çıxış edir. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasları müvafiq qaydada protokollaşdırılır. Şuranın iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Şuranın iclaslarında Mərkəzin direktoru, o, üzrlü səbəbdən olmadıqda, direktor müavini iştirak edir.[^11]
-4.10. Şuranın üzvlərinə, habelə Mərkəzin direktoruna və Şuranın iclaslarına dəvət olunan şəxslərə Şuranın iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə Şuranın hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.[^12]
-4.10-1. Şuranın iclasının nəticəsi Şura üzvlərinin və katibinin imzaladıqları protokolda əks olunmaqla rəsmiləşdirilir. Şuranın katibi Şuranın iclasında iştirak edə bilmədikdə, Şuranın sədri onu əvəz edəcək şəxsi təyin edir. Şura protokolu təsdiq edərək direktora göndərir.[^13]
+4.9. Şuranın sədri rübdə bir dəfədən az olmayaraq Şuranın iclaslarını çağırır və iclaslara sədrlik edir. Şuranın iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya Mərkəzin direktoru çıxış edir. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasları müvafiq qaydada protokollaşdırılır. Şuranın iclasında hər üzv bir səsə malikdir və qərarlar sadə səs çoxluğu ilə qəbul edilir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Şuranın iclaslarında Mərkəzin direktoru, o, üzrlü səbəbdən olmadıqda, direktor müavini iştirak edir.[^12]
+4.10. Şuranın üzvlərinə, habelə Mərkəzin direktoruna və Şuranın iclaslarına dəvət olunan şəxslərə Şuranın iclaslarının keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir. İclasın gündəliyinə Şuranın hər hansı üzvünün maraqlarına toxunan məsələ daxil ediləndə, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir. Gündəliyə daxil edilməmiş və ya tələb olunan aidiyyəti sənədləri iclasdan əvvəl təqdim edilməmiş məsələlər barədə, bütün iştirakçı üzvlərin razılıq verdiyi hallar istisna olmaqla, qərar qəbul edilə bilməz.[^13]
+4.10-1. Şuranın iclasının nəticəsi Şura üzvlərinin və katibinin imzaladıqları protokolda əks olunmaqla rəsmiləşdirilir. Şuranın katibi Şuranın iclasında iştirak edə bilmədikdə, Şuranın sədri onu əvəz edəcək şəxsi təyin edir. Şura protokolu təsdiq edərək direktora göndərir.[^14]
 4.10-2. Şuranın katibini Şuranın üzvü olmayan əməkdaşlar sırasından Şuranın sədri təyin edir və Şuranın katibi Şuranın sədrinə hesabat verir.
 4.10-3. Şuranın katibi:
 4.10-3.1. Şuranın iclaslarını təşkil edir;
@@ -85,11 +84,11 @@ NİZAMNAMƏSİ
 4.10-3.4. Şuranın qərarlarının layihələrini hazırlayır, baxılmaq və imzalanmaq üçün Şuranın sədrinə təqdim edir;
 4.10-3.5. Şuranın qəbul etdiyi qərarların aidiyyəti üzrə göndərilməsini təmin edir.
 4.11. Şuranın sədri:
-4.11.1. Şuranın işini təşkil edir və onun fəaliyyətinə rəhbərlik edir, habelə özünün və Mərkəzin direktorunun qanunvericiliyə zidd olan qərarlarını ləğv edir;[^14]
+4.11.1. Şuranın işini təşkil edir və onun fəaliyyətinə rəhbərlik edir, habelə özünün və Mərkəzin direktorunun qanunvericiliyə zidd olan qərarlarını ləğv edir;[^15]
 4.11.2. Şuranın iclaslarının gündəliyini müəyyənləşdirir, iclasları çağırır və iclaslara sədrlik edir;
 4.11.3. öz təşəbbüsü ilə, həmçinin Şuranın hər hansı bir üzvünün və ya Mərkəzin direktorunun təklifi əsasında digər şəxsləri və ekspertləri Şuranın iclasında iştirak etməyə dəvət edir;
 4.11.4. Şuranın fəaliyyətinin təşkili ilə bağlı digər tədbirlər görür.
-4.12. Şuranın sədri müvəqqəti olmadıqda, onun səlahiyyətlərini müvafiq əmrlə Şuranın üzvləri arasından sədrin müəyyən etdiyi digər şəxs icra edir. [^15]
+4.12. Şuranın sədri müvəqqəti olmadıqda, onun səlahiyyətlərini müvafiq əmrlə Şuranın üzvləri arasından sədrin müəyyən etdiyi digər şəxs icra edir. [^16]
 4.13. Şuranın üzvləri:
 4.13.1. Şuranın səlahiyyətlərinə aid olan məsələlərin həllində iştirak edirlər;
 4.13.2. Şuranın iclasının gündəliyi və baxılması nəzərdə tutulmuş materiallarla əvvəlcədən tanış olurlar;
@@ -109,9 +108,9 @@ NİZAMNAMƏSİ
 4.17.7. bu Nizamnamənin 3.1.1-ci və 3.2.1-ci yarımbəndlərində nəzərdə tutulmuş məsələlərin həlli üçün tədbirlər görür;
 4.17.8. Mərkəzin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.17.9. Mərkəzin fəaliyyət istiqamətlərinə dair qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və ona nəzarəti həyata keçirir;
-4.17.10. Özünün və Mərkəzin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^16]
+4.17.10. Özünün və Mərkəzin struktur bölmələrinin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;[^17]
 4.17.11. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilmiş struktur, əməyin ödənişi fondu və işçilərin say həddi daxilində Mərkəzin Aparatının və digər struktur bölmələrinin strukturunu, ştat cədvəlini və xərclər smetasını təsdiq edir;
-4.17.12. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^17]
+4.17.12. Mərkəzin işçilərinin vəzifə maaşlarının, vəzifə maaşlarına əlavələrin, mükafatların və digər ödənişlərin verilməsini əməyin ödənişi fondu çərçivəsində təşkil edir;[^18]
 4.17.13. Mərkəzin Nizamnaməsi ilə müəyyən edilmiş hallar istisna olmaqla Mərkəzin, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirlərinin görülməsi barədə qərarlar qəbul edir;
 4.17.14. aidiyyəti şəxslə dəyəri Mərkəzin aktivlərinin 5 (beş) faizədək hissəsini təşkil edən əqdin bağlanılması haqqında qərar qəbul edir;
 4.17.15. Mərkəzin əmlakından onun Nizamnaməsində nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
@@ -121,7 +120,7 @@ NİZAMNAMƏSİ
 4.17.19. Mərkəzdə kargüzarlıq və arxiv işinin aparılmasını təmin edir;
 4.17.20. Mərkəzdə müraciətlərə baxılmasını və vətəndaşların qəbulunu təmin edir;
 4.17.21. Şuranın səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar verir.
-4.17-1. Direktor müvəqqəti olmadıqda onun səlahiyyətlərini müvafiq əmrlə müavini icra edir.[^18]
+4.17-1. Direktor müvəqqəti olmadıqda onun səlahiyyətlərini müvafiq əmrlə müavini icra edir.[^19]
 4.18. Şura üzvləri, habelə direktor və onun müavini adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməli, həmçinin Azərbaycan Respublikasının Mülki Məcəlləsinin 49-cu maddəsi ilə müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
 5. Mərkəzin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
 5.1. Mərkəzin nizamnamə fondunun məbləği 50.000 (əlli min) manatdır.
@@ -135,7 +134,7 @@ NİZAMNAMƏSİ
 7. Mərkəzdə uçot və hesabat
 7.1. Mərkəz “Mühasibat uçotu haqqında” Azərbaycan Respublikasının Qanunu ilə publik hüquqi şəxslər üçün müəyyən edilmiş qaydada mühasibat uçotu aparır, maliyyə hesabatlarını tərtib, təqdim və dərc edir.
 7.2. Mərkəz “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
-7.3. Mərkəz özünün idarə, filial və nümayəndəliklərində, habelə təsərrüfat cəmiyyətlərində maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.[^19]
+7.3. Mərkəz özünün idarə, filial və nümayəndəliklərində, habelə təsərrüfat cəmiyyətlərində maliyyə-təsərrüfat fəaliyyətinin yoxlanılmasını təmin edir.[^20]
 7.4. Mərkəz öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Mərkəzin ləğvi və yenidən təşkili
 8.1. Mərkəzin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
@@ -145,29 +144,31 @@ NİZAMNAMƏSİ
 3. 24 yanvar 2024-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 yanvar 2024-cü il, “Xalq” qəzeti, 31 yanvar 2024-cü il, № 20, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 108)
 4. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 5. 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Xalq” qəzeti, 12 mart 2024-cü il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 306)
+6. 23 noyabr 2024-cü il tarixli 494 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 noyabr 2024-cü il, “Xalq” qəzeti, 26 noyabr 2024-cü il, № 260, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1270)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 24 yanvar 2024-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 3.2-ci bəndi ləğv edilmişdir.
-[^2]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci hissə ləğv edilmişdir.
-[^3]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 1.1-ci bəndində “kütləvi informasiya vasitələrində” sözləri “media məhsullarında” sözləri ilə əvəz edilmişdir.
-[^4]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”ndə 2-ci hissənin adından “məqsədi və fəaliyyət” sözləri çıxarılmışdır.
-[^5]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”ndə 2.1-ci bənd ləğv edilmişdir.
-[^6]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 2.2.2-ci yarımbəndində “verilişlərdə” sözü “proqramlarda” sözü ilə, “elektron kütləvi informasiya vasitələrində” sözləri “onlayn media məhsullarında” sözləri ilə əvəz edilmişdir.
-[^7]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 2.2.3-cü yarımbəndində “elektron kütləvi informasiya vasitələrində” sözləri “onlayn media məhsullarında” sözləri ilə əvəz edilmişdir.
-[^8]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 3.1.1-ci yarımbəndində “qanunvericilik aktlarının” sözləri “normativ hüquqi aktların” sözləri ilə əvəz edilmişdir.
-[^9]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 3.1.3-cü yarımbəndində “kütləvi informasiya vasitələrində” sözləri “media subyektlərində” sözləri ilə əvəz edilmişdir.
-[^10]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.8.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+[^1]: 23 noyabr 2024-cü il tarixli 494 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 2-ci və 3-cü hissələri ləğv edilmişdir.
+[^2]: 24 yanvar 2024-cü il tarixli 41 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 3.2-ci bəndi ləğv edilmişdir.
+[^3]: 7 mart 2024-cü il tarixli 129 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 5-ci hissəsi ləğv edilmişdir.
+[^4]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 1.1-ci bəndində “kütləvi informasiya vasitələrində” sözləri “media məhsullarında” sözləri ilə əvəz edilmişdir.
+[^5]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”ndə 2-ci hissənin adından “məqsədi və fəaliyyət” sözləri çıxarılmışdır.
+[^6]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”ndə 2.1-ci bənd ləğv edilmişdir.
+[^7]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 2.2.2-ci yarımbəndində “verilişlərdə” sözü “proqramlarda” sözü ilə, “elektron kütləvi informasiya vasitələrində” sözləri “onlayn media məhsullarında” sözləri ilə əvəz edilmişdir.
+[^8]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 2.2.3-cü yarımbəndində “elektron kütləvi informasiya vasitələrində” sözləri “onlayn media məhsullarında” sözləri ilə əvəz edilmişdir.
+[^9]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 3.1.1-ci yarımbəndində “qanunvericilik aktlarının” sözləri “normativ hüquqi aktların” sözləri ilə əvəz edilmişdir.
+[^10]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 3.1.3-cü yarımbəndində “kütləvi informasiya vasitələrində” sözləri “media subyektlərində” sözləri ilə əvəz edilmişdir.
+[^11]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.8.4-cü yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     4.8.4. Mərkəzin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirir;
-[^11]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.9-cu bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
+[^12]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.9-cu bəndin birinci və altıncı cümlələri yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Şuranın iclasları rübdə bir dəfədən az olmamaqla çağırılır.
     Səslərin sayı bərabər olduqda, Şura sədrinin (və ya onu əvəz edən Şuranın digər üzvünün) səsi həlledici hesab edilir.
-[^12]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.10-cu bəndin birinci cümləsində “iclasın” sözü “, habelə Mərkəzin direktoruna və Şuranın iclaslarına dəvət olunan şəxslərə Şuranın iclaslarının” sözləri ilə əvəz edilmişdir.
-[^13]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nə yeni məzmunda 4.10-1 – 4.10-3-cü bəndlər əlavə edilmişdir.
-[^14]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.11.1-ci yarımbəndə “rəhbərlik edir” sözlərindən sonra “, habelə özünün və Mərkəzin direktorunun qanunvericiliyə zidd olan qərarlarını ləğv edir” sözləri əlavə edilmişdir.
-[^15]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.12-ci bəndə “səlahiyyətlərini” sözündən sonra “müvafiq əmrlə” sözləri əlavə edilmişdir və həmin bənddən “digər” sözü çıxarılmışdır.
-[^16]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.17.10-cu yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
-[^17]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”ndə 4.17.11-ci və 4.17.12-ci yarımbəndlərdə “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
-[^18]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nə yeni məzmunda 4.17-1-ci bənd əlavə edilmişdir.
-[^19]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 7.3-cü bəndindən “, habelə təsərrüfat cəmiyyətlərində” sözləri çıxarılmışdır.
+[^13]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.10-cu bəndin birinci cümləsində “iclasın” sözü “, habelə Mərkəzin direktoruna və Şuranın iclaslarına dəvət olunan şəxslərə Şuranın iclaslarının” sözləri ilə əvəz edilmişdir.
+[^14]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nə yeni məzmunda 4.10-1 – 4.10-3-cü bəndlər əlavə edilmişdir.
+[^15]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.11.1-ci yarımbəndə “rəhbərlik edir” sözlərindən sonra “, habelə özünün və Mərkəzin direktorunun qanunvericiliyə zidd olan qərarlarını ləğv edir” sözləri əlavə edilmişdir.
+[^16]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.12-ci bəndə “səlahiyyətlərini” sözündən sonra “müvafiq əmrlə” sözləri əlavə edilmişdir və həmin bənddən “digər” sözü çıxarılmışdır.
+[^17]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 4.17.10-cu yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilmişdir.
+[^18]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”ndə 4.17.11-ci və 4.17.12-ci yarımbəndlərdə “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
+[^19]: 13 may 2022-ci il tarixli 186 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nə yeni məzmunda 4.17-1-ci bənd əlavə edilmişdir.
+[^20]: 16 avqust 2022-ci il tarixli 306 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin Nizamnaməsi”nin 7.3-cü bəndindən “, habelə təsərrüfat cəmiyyətlərində” sözləri çıxarılmışdır.

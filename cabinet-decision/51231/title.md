@@ -12,7 +12,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.7. 5.6.5-1-ci və 5.6.6-cı yarımbəndlərdə “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilsin;
 1.8. aşağıdakı məzmunda 6.4-1-ci bənd əlavə edilsin:
 “6.4-1. Mərkəzin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə dövlət büdcəsinə köçürülə bilər.”.
-2. “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzi publik hüquqi şəxsin strukturunun, işçilərinin say həddinin təsdiq edilməsi və əməkhaqqı fondunun müəyyən edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 17 aprel tarixli 175 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 768) adında və 3-cü hissəsində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilsin.
+2. “Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzi publik hüquqi şəxsin strukturunun, işçilərinin say həddinin təsdiq edilməsi və əməkhaqqı fondunun müəyyən edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 17 aprel tarixli 175 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 768) adında və 3-cü hissəsində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilsin.[^1]
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 22 may tarixli 236 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 5, maddə 969; 2022, № 2, maddə 182) ilə təsdiq edilmiş “DOST” mərkəzlərinin Nümunəvi Nizamnaməsində aşağıdakı dəyişikliklər edilsin:
 3.1. 2-ci hissənin adından “məqsədi və” sözləri çıxarılsın;
 3.2. 2.1-ci bənd ləğv edilsin;
@@ -59,3 +59,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 16 avqust 2022-ci il
 № 306
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 noyabr 2024-cü il tarixli 494 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 noyabr 2024-cü il, “Xalq” qəzeti, 26 noyabr 2024-cü il, № 260, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1270)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 noyabr 2024-cü il tarixli 494 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
