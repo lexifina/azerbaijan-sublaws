@@ -2,7 +2,7 @@ Azərbaycan Respublikası Nazirlər Kabinetinin və bəzi qərarlarına və sər
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2005-ci il 16 sentyabr tarixli 1008 nömrəli Sərəncamına əsasən Azərbaycan Respublikası Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsinin yaradılması ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 I. Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına və sərəncamlarına aşağıdakı dəyişikliklər edilsin:
-1. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 19 avqust tarixli 164s nömrəli sərəncamının mətnində ismin müvafiq hallarında verilmiş "İqtisadi İnkişaf Nazirliyi" sözləri ismin müvafiq hallarında "Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin;
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 19 avqust tarixli 164s nömrəli sərəncamının mətnində ismin müvafiq hallarında verilmiş "İqtisadi İnkişaf Nazirliyi" sözləri ismin müvafiq hallarında "Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin;[^1]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 2 fevral tarixli 32 nömrəli qərarı ilə təsdiq edilmiş "Dövlət əmlakının özəlləşdirilməsində iştirak etmək üçün təqdim edilməli sənədlərin siyahısı və qaydaları"nın 2.2-ci, 2.3-cü və 2.4-cü bəndlərində "İqtisadi İnkişaf Nazirliyi" sözləri ismin müvafiq hallarında "Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin;
 3. "Müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın və dəfinələrin uçotu, qiymətləndirilməsi, saxlanılması, istifadəsi və satışı barədə Əsasnamənin təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 18 aprel tarixli 69 nömrəli qərarının 3-cü və 4-cü bəndlərində, həmin qərarla təsdiq edilmiş "Müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın və dəfinələrin uçotu, qiymətləndirilməsi, saxlanılması, istifadəsi və satışı barədə Əsasnamə"nin 3.1.1-ci və 3.1.8-ci bəndlərində ismin müvafiq hallarında verilmiş "İqtisadi İnkişaf Nazirliyi" sözləri ismin müvafiq hallarında "Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin;
 4. "Orta ixtisas təhsili müəssisələri şəbəkəsinin təkmilləşdirilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 26 avqust tarixli 140 nömrəli qərarının 3-cü bəndində "İqtisadi İnkişaf Nazirliyi" sözləri "Dövlət Əmlakının İdarə Edilməsi üzrə Dövlət Komitəsi" sözləri ilə əvəz edilsin;
@@ -15,3 +15,8 @@ II. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 28 noyabr 2005-ci il
 № 220
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 noyabr 2024-cü il tarixli 590s nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Sərəncamı
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 noyabr 2024-cü il tarixli 590s nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Sərəncamı ilə 1-ci bənd ləğv edilmişdir.
