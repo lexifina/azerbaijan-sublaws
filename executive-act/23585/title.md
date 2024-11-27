@@ -5,7 +5,7 @@ Bakı şəhəri “ 15 ” may 2012-ci il
 “İşçilərin peşə və vəzifələri, əmək haqqı və işlədikləri vaxta dair” seçmə statistik müayinənin sorğu anketi və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 14.4-cü bəndinin icrasının təmin edilməsi məqsədilə Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Əmək statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
+1. Əmək statistikası üzrə hazırlanmış aşağıdakı sənədlər təsdiq edilsin:[^1]
 1.1. “İşçilərin peşə və vəzifələri, əmək haqqı və işlədikləri vaxta dair” ildə bir dəfə keçirilən seçmə statistik müayinənin sorğu anketi (əlavə olunur);
 1.2. “İşçilərin peşə və vəzifələri, əmək haqqı və işlədikləri vaxta dair” ildə bir dəfə keçirilən seçmə statistik müayinənin sorğu anketinin doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən üç gün keçənədək Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
@@ -18,8 +18,7 @@ Sədr Arif Vəliyev
  |  | “Təsdiq edilmişdir” Azərbaycan Respublikasının Dövlət Statistika Komitəsi Qərar № 27/6 15 may 2012-ci il Sədr _______________ A.Vəliyev
  |  | ildə bir dəfə
 RƏSMİ STATİSTİKA MÜŞAHİDƏSİ
-İşçilərin peşə və vəzifələri, əmək haqqı və işlədikləri
-vaxta dair seçmə statistik müayinənin sorğu
+İşçilərin peşə və vəzifələri, əmək haqqı və işlədikləri vaxta dair seçmə statistik müayinənin sorğu
 ANKETİ
 “Rəsmi statistika haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq, ilkin məlumatların məxfiliyinə zəmanət verilir.
 Hesabat təqdim edən müəssisənin, təşkilatın: |  | əsas fəaliyyət növü __________________________________
@@ -124,3 +123,8 @@ Daxili əvəzçilik şərtləri ilə işləyən işçilər üçün həm əsas i�
 9. Müayinənin sorğu anketinin II bölməsində müəssisə və təşkilatlarda ayrı-ayrı peşələr və ixtisaslar üzrə çalışan işçilərin əmək haqqı və işlədikləri vaxta dair məlumatlar göstərilir.
 10. Müayinənin sorğu anketinin III bölməsində müəssisənin, təşkilatın və idarənin fəaliyyəti üzrə orta aylıq əmək haqqının və faktiki iş saatlarının hesablanması üçün qəbul edilən işçilərin cəmi sayı və siyahı tərkibində olan işçilərin əmək haqqı fondu göstərilir. Bütövlükdə müəssisə və təşkilatlar üzrə oktyabr ayının yekun məlumatları göstərilir.
 İşçilərin siyahı tərkibinə daimi, mövsümi, habelə bir günlük və daha çox müddətə müvəqqəti işə götürülmüş işçilərin hər biri daxil edilir. İşçilər işə götürüldükləri gündən etibarən işçilərin siyahı tərkibinə daxil edilirlər. İşçilərin siyahı tərkibində hər bir təqvim günü həm faktiki olaraq işləyənlər, həm də hər hansı səbəbə görə işdə olmayanlar, lakin rəsmi olaraq işdə sayılanlar uçota alınmalıdırlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 noyabr 2024-cü il tarixli 44/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202411234406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 26 noyabr 2024-cü il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 noyabr 2024-cü il tarixli 44/06 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202411234406, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 26 noyabr 2024-cü il) ilə qərarın 1-ci hissəsi ləğv edilmişdir.
