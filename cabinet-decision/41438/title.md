@@ -1,9 +1,9 @@
 “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nın təsdiq edilməsi və Azərbaycan Respublikası Nazirlər Kabinetinin “Ali təhsilin bakalavriat səviyyəsi ixtisaslarının (proqramlarının) Təsnifatı”nın təsdiq edilməsi haqqında” 2009-cu il 12 yanvar tarixli 8 nömrəli, “Ali təhsilin bakalavriat və magistratura səviyyələri üzrə bəzi ixtisasların (ixtisaslaşmaların) Təsnifatı”nın təsdiq edilməsi haqqında” 2011-ci il 31 oktyabr tarixli 177 nömrəli və “Ali təhsil pilləsində tibb təhsilinin əsas təhsili üzrə ixtisasların Təsnifatı”nın təsdiq edilməsi və “Ali təhsilin bakalavriat səviyyəsi ixtisaslarının (proqramlarının) Təsnifatı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 12 yanvar tarixli 8 nömrəli Qərarında dəyişikliklər edilməsi barədə” 2012-ci il 24 dekabr tarixli 314 nömrəli qərarlarında dəyişikliklər edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli 156 nömrəli Fərmanına əsasən, Azərbaycan Respublikası Təhsil Nazirliyinin təklifini nəzərə alaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı” təsdiq edilsin (əlavə olunur).
+1. “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı” təsdiq edilsin (əlavə olunur). [^1]
 2. “Ali təhsilin bakalavriat səviyyəsi ixtisaslarının (proqramlarının) Təsnifatı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 12 yanvar tarixli 8 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 1, maddə 29, № 4, maddə 287; 2011, № 3, maddə 230, № 11, maddə 1069; 2012, № 4, maddə 387, № 8, maddə 823, № 12, maddə 1378; 2013, № 3, maddə 330; 2015, № 6, maddə 786; 2016, № 3, maddə 619; 2017, № 2, maddə 313, № 4, maddə 607, № 9, maddə 1734; 2018, № 3, maddə 610) 1-ci hissəsi ləğv edilsin.
-3. “Ali təhsilin bakalavriat və magistratura səviyyələri üzrə bəzi ixtisasların (ixtisaslaşmaların) Təsnifatı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 31 oktyabr tarixli 177 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 10, maddə 976; 2014, № 4, maddə 446; 2015, № 3, maddə 325; 2017, № 4, maddə 620, № 7, maddə 1500; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 26 noyabr tarixli 503 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin:
+3. “Ali təhsilin bakalavriat və magistratura səviyyələri üzrə bəzi ixtisasların (ixtisaslaşmaların) Təsnifatı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 31 oktyabr tarixli 177 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 10, maddə 976; 2014, № 4, maddə 446; 2015, № 3, maddə 325; 2017, № 4, maddə 620, № 7, maddə 1500; Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 26 noyabr tarixli 503 nömrəli Qərarı) aşağıdakı dəyişikliklər edilsin: [^2]
 3.1. adında və 1-ci hissəsində “bakalavriat və magistratura səviyyələri” sözləri “magistratura səviyyəsi” sözləri ilə əvəz edilsin;
 3.2. həmin Qərarla təsdiq edilmiş “Ali təhsilin bakalavriat və magistratura səviyyələri üzrə bəzi ixtisasların (ixtisaslaşmaların) Təsnifatı” üzrə:
 3.2.1. adında “bakalavriat və magistratura səviyyələri” sözləri “magistratura səviyyəsi” sözləri ilə əvəz edilsin;
@@ -56,7 +56,7 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 34. | 050213 | Sosiologiya
 35. | 050214 | Tarix
 36. | 050215 | Tərcümə (dillər üzrə)
-36-1. [^1] | 050216 | Kommunikasiya və rəqəmsal media
+36-1. [^3] | 050216 | Kommunikasiya və rəqəmsal media
 3. Mədəniyyət və incəsənət ixtisasları qrupu
 37. | 050301 | Aktyor sənəti
 38. | 050302 | Bədii yaradıcılıq və ekran dramaturgiyası
@@ -110,7 +110,7 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 83. | 050608 | Energetika mühəndisliyi
 84. | 050609 | Gəmi energetik qurğularının istismarı mühəndisliyi
 85. | 050610 | Gəmiqayırma və gəmi təmiri mühəndisliyi
-86. | 050611 | Geologiya və geofizika mühəndisliyi[^2]
+86. | 050611 | Geologiya və geofizika mühəndisliyi[^4]
 87. | 050612 | Geomatika və geodeziya mühəndisliyi
 88. | 050613 | Hava nəqliyyatının hərəkətinin təşkili
 89. | 050614 | Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi
@@ -165,7 +165,7 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 136. | 050810 | Turizm işinin təşkili
 136-1. | 050811 | Ümumi fiziki hazırlıq
 136-2. | 050812 | Kütləvi-sağlamlaşdırıcı idman
-136-3. | 050813 | Adaptiv bədən tərbiyəsi[^3]
+136-3. | 050813 | Adaptiv bədən tərbiyəsi[^5]
 9. Əsas (baza ali) tibb təhsili üzrə ixtisaslar qrupu
 137. | 050901 | Hərbi tibb
 138. | 050902 | İctimai səhiyyə
@@ -180,15 +180,18 @@ Sıra №-si |  | İxtisasların (proqramların) şifri və adı
 146. | XTB050106 | Silah və silah sistemləri mühəndisliyi
 147. | XTB050107 | Sistemlər mühəndisliyi
 148. | XTB050108 | İctimai təhlükəsizlik və idarəetmə
-149.[^4] | XTB050109 | Dövlət təhlükəsizliyi və idarəetmə
+149.[^6] | XTB050109 | Dövlət təhlükəsizliyi və idarəetmə
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 7 noyabr 2019-cu il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 11, maddə 1858)
 2. 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 aprel 2021-ci il, № 66, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 298)
 3. 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 13 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 576)
 4. 19 aprel 2023-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 596)
+5. 2 dekabr 2024-cü il tarixli 503 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2024-cü il, “Xalq” qəzeti, 5 dekabr 2024-cü il, № 268, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, I kitab, maddə 1308)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 36-1-ci hissə əlavə edilmişdir.
-[^2]: 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nın 86-cı hissəsində “Geofizika mühəndisliyi” sözləri “Geologiya və geofizika mühəndisliyi” sözləri ilə əvəz edilmişdir.
-[^3]: 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 136-1-ci, 136-2-ci və 136-3-cü hissələr əlavə edilmişdir.
-[^4]: 19 aprel 2023-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 149-cu hissə əlavə edilmişdir.
+[^1]: 2 dekabr 2024-cü il tarixli 503 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissə ləğv edilmişdir.
+[^2]: 2 dekabr 2024-cü il tarixli 503 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissə ləğv edilmişdir.
+[^3]: 30 mart 2021-ci il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 36-1-ci hissə əlavə edilmişdir.
+[^4]: 4 noyabr 2019-cu il tarixli 438 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nın 86-cı hissəsində “Geofizika mühəndisliyi” sözləri “Geologiya və geofizika mühəndisliyi” sözləri ilə əvəz edilmişdir.
+[^5]: 13 aprel 2023-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 136-1-ci, 136-2-ci və 136-3-cü hissələr əlavə edilmişdir.
+[^6]: 19 aprel 2023-cü il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”na yeni məzmunda 149-cu hissə əlavə edilmişdir.

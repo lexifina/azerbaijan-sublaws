@@ -1,7 +1,7 @@
 “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın, “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın və “Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşmüş bəzi qərarlarının Siyahısı”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli 156 nömrəli Fərmanının 2.2-ci bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı” təsdiq edilsin (əlavə olunur).
+1. “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı” təsdiq edilsin (əlavə olunur).[^1]
 2. “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı” təsdiq edilsin (əlavə olunur).
 3. “Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşmüş bəzi qərarlarının Siyahısı” təsdiq edilsin (əlavə olunur).
 4. Bu qərar 2011-ci il sentyabrın 1-dən qüvvəyə minir.
@@ -50,11 +50,11 @@ TƏSNİFATI
  | - Məktəbəqədər təlim və tərbiyənin metodika və metodologiyası
 060118 | Təhsildə sosial-psixoloji xidmət
  | - Təhsildə sosial-psixoloji xidmət
-060119 | Pedaqogika [^1]
+060119 | Pedaqogika [^2]
  | - Pedaqogika nəzəriyyəsi və tarixi
  | - Sosial pedaqogika
  | - Təhsildə qiymətləndirmə və monitorinq
- | - Təlim və tədrisin təşkili və metodikası[^2]
+ | - Təlim və tədrisin təşkili və metodikası[^3]
 2. Humanitar və sosial ixtisaslar qrupu
 060201 | Filologiya
  | - Ədəbiyyatşünaslıq (ölkələr və sahələr üzrə)
@@ -77,10 +77,10 @@ TƏSNİFATI
  | - Mətbuat tarixi
  | - Jurnalistika nəzəriyyəsi
  | - Publisistik jurnalistika
- | - Media və kommunikasiya sistemləri[^3]
+ | - Media və kommunikasiya sistemləri[^4]
  | - Televiziya və radio yayımları menecmenti
- | - İdman jurnalistikası[^4]
- | - Jurnalistika[^5]
+ | - İdman jurnalistikası[^5]
+ | - Jurnalistika[^6]
 060205 | Kitabşünaslıq
  | - Nəşriyyat işi və redaktəetmə
  | - Nəşr işinin metodologiyası
@@ -103,7 +103,7 @@ TƏSNİFATI
  | - Azərbaycanın yeni və ən yeni tarixi
  | - Azərbaycan tarixinin mənbəşünaslığı və tarixşünaslığı
  | - Slavyan ölkələri tarixi
- | - Qafqaz xalqlarının tarixi[^6]
+ | - Qafqaz xalqlarının tarixi[^7]
 060207 | Antropologiya
  | - Antropologiya
  | - Mədəni antropologiya
@@ -117,7 +117,7 @@ TƏSNİFATI
 060209 | Psixologiya
  | - Ümumi psixologiya
  | - Sosial psixologiya
- | - Klinik (tibbi) psixologiya[^7]
+ | - Klinik (tibbi) psixologiya[^8]
  | - İnkişaf psixologiyası
  | - Hüquq psixologiyası
  | - Pedaqoji psixologiya
@@ -139,19 +139,19 @@ TƏSNİFATI
  | - İnsan hüquqları
  | - Konstitusiya hüququ
  | - Avropa hüququ
- | - Dəniz və enerji hüququ[^8]
- | - Transmilli cinayət hüququ [^9]
- | - İnformasiya hüququ[^10]
+ | - Dəniz və enerji hüququ[^9]
+ | - Transmilli cinayət hüququ [^10]
+ | - İnformasiya hüququ[^11]
  | - İnzibati hüquq, inzibati proses, iqtisadi və maliyyə hüququ
  | - Tibbi hüquq
  | - Əqli mülkiyyət hüququ
  | - Əmək hüququ: sosial təminat hüququ
  | - İdman hüququ
- | - Turizm hüququ[^11]
- | - Beynəlxalq iqtisadi hüquq[^12]
- | - Ekologiya hüququ[^13]
+ | - Turizm hüququ[^12]
+ | - Beynəlxalq iqtisadi hüquq[^13]
+ | - Ekologiya hüququ[^14]
  | - Mədəniyyət hüququ
- | - Vergi hüququ[^14]
+ | - Vergi hüququ[^15]
 060213 | Beynəlxalq münasibətlər
  | - Beynəlxalq münasibətlər və diplomatiya
  | - Müasir dövrdə Yaxın və Orta Şərq ölkələrinin xarici siyasəti
@@ -172,7 +172,7 @@ TƏSNİFATI
  | - Biblioqrafik ehtiyatların yaradılması və istifadəsi
  | - Kitabxana-informasiya texnologiyası
  | - Kitabxana fondlarının formalaşması və istifadəsi
-060216 [^15] | Dövlət və ictimai münasibətlər
+060216 [^16] | Dövlət və ictimai münasibətlər
  | - İctimai siyasət
 3. Mədəniyyət və incəsənət ixtisasları qrupu
 060301 | Muzeyşünaslıq, arxiv və abidələrin qorunması
@@ -189,49 +189,49 @@ TƏSNİFATI
  | - Təsviri incəsənət tarixi və nəzəriyyəsi
 060303 | İnstrumental ifaçılıq
  | İnstrumental ifaçılığın tarixi, nəzəriyyəsi və metodikası (musiqi alətləri üzrə)
- | - İnstrumental ifaçılıq (musiqi alətləri üzrə) [^16]
+ | - İnstrumental ifaçılıq (musiqi alətləri üzrə) [^17]
 060304 | Solo oxuma
  | - Xanəndəlik sənətinin tarixi, nəzəriyyəsi və metodikası
  | - Vokal ifaçılığının tarixi və nəzəriyyəsi
  | - Muğamın tədrisi metodikası
  | - Aşıq sənəti ifaçılığının tarixi və nəzəriyyəsi
- | - Xanəndəlik[^17]
+ | - Xanəndəlik[^18]
  | - Vokal ifaçılığı (sahələr üzrə)
  | Aşıq sənəti
 060305 | Dirijorluq
  | - Alətşünaslıq
  | - Dirijorluğun tarixi və nəzəriyyəsi
- | - Dirijorluq (növlər üzrə) [^18]
+ | - Dirijorluq (növlər üzrə) [^19]
 060306 | Bəstəkarlıq
  | - Bəstəkarlığın tarixi və nəzəriyyəsi
- | - Bəstəkarlıq[^19]
+ | - Bəstəkarlıq[^20]
 060307 | Musiqişünaslıq
  | - Muğamşünaslıq
  | - Etnomusiqişünaslıq
  | - Etnoorqanologiya
  | - Aşıqşünaslıq
  | - Musiqi tənqidi
- | - Musiqi tarixi[^20]
+ | - Musiqi tarixi[^21]
  | - Musiqi nəzəriyyəsi
- | - Musiqi texnologiyaları[^21]
+ | - Musiqi texnologiyaları[^22]
 060308 | Xoreoqrafiya sənəti
  | - Balet tarixi
  | - Balet tənqidi
  | - Xoreoqrafiya sənətinin tarixi və nəzəriyyəsi
- | - Rəqs sənəti üzrə müəllim-tədqiqatçı[^22]
- | - Xoreoqrafiya sənəti (sahələr üzrə)[^23]
+ | - Rəqs sənəti üzrə müəllim-tədqiqatçı[^23]
+ | - Xoreoqrafiya sənəti (sahələr üzrə)[^24]
 060309 | Estrada sənəti
  | - Estrada populyar musiqisinin tarixi və nəzəriyyəsi
- | - Populyar musiqi və caz ifaçılığı[^24]
+ | - Populyar musiqi və caz ifaçılığı[^25]
 060310 | Xalq çalğı alətləri ifaçılığı
  | - Xalq çalğı alətləri ifaçılığının nəzəriyyəsi və metodikası
- | - Xalq çalğı alətləri ifaçılığı (musiqi alətləri üzrə) [^25]
+ | - Xalq çalğı alətləri ifaçılığı (musiqi alətləri üzrə) [^26]
 060311 | Aktyor sənəti
  | - Aktyor ifaçılığının tarixi və nəzəriyyəsi
- | - Aktyor sənəti (sahələr üzrə) [^26]
+ | - Aktyor sənəti (sahələr üzrə) [^27]
 060312 | Dekorativ sənət
  | - Dekorativ tətbiqi sənətin tarixi və nəzəriyyəsi
- | - Dekorativ sənət (sahələr üzrə) [^27]
+ | - Dekorativ sənət (sahələr üzrə) [^28]
 060313 | Teatrşünaslıq
  | - Teatr tənqidi
  | - Teatr tarixi və nəzəriyyəsi
@@ -241,28 +241,28 @@ TƏSNİFATI
  | - Ssenarist
 060315 | Rejissorluq
  | - Rejissor sənətinin tarixi və nəzəriyyəsi
- | - Rejissorluq (sahələr üzrə) [^28]
+ | - Rejissorluq (sahələr üzrə) [^29]
 060316 | Kinoşünaslıq
  | - Kino tənqidi
  | - Kino tarixi və nəzəriyyəsi
 060317 | Operator sənəti
  | - Kinooperator sənətinin tarixi və nəzəriyyəsi
- | - Operator sənəti (sahələr üzrə) [^29]
+ | - Operator sənəti (sahələr üzrə) [^30]
 060318 | Rəngkarlıq
  | - Rəngkarlığın tarixi və nəzəriyyəsi
- | - Rəngkarlıq (sahələr üzrə) [^30]
+ | - Rəngkarlıq (sahələr üzrə) [^31]
 060319 | Qrafika
  | - Qrafika sənətinin tarixi və nəzəriyyəsi
- | - Qrafika (sahələr üzrə) [^31]
+ | - Qrafika (sahələr üzrə) [^32]
 060320 | Heykəltəraşlıq
  | - Heykəltəraşlığın tarixi və nəzəriyyəsi
- | - Heykəltəraşlıq[^32]
+ | - Heykəltəraşlıq[^33]
 060321 | Dizayn
  | - Dizayn və texniki estetika
  | - Dizayn sənətinin tarixi və nəzəriyyəsi
- | - Vizual dizayn və media[^33]
- | - Dizayn (sahələr üzrə) [^34]
- | - Landşaft bağçılığı[^35]
+ | - Vizual dizayn və media[^34]
+ | - Dizayn (sahələr üzrə) [^35]
+ | - Landşaft bağçılığı[^36]
 4. İqtisadiyyat və idarəetmə ixtisasları qrupu
 060401 | Dünya iqtisadiyyatı
  | - Beynəlxalq iqtisadi münasibətlər
@@ -320,7 +320,7 @@ TƏSNİFATI
 060409 | Biznesin idarə edilməsi
  | - Biznesin təşkili və idarə edilməsi
  | - Biznes inzibatçılığı
- | - Aqrobiznes[^36]
+ | - Aqrobiznes[^37]
 060410 | Dövlət və bələdiyyə idarəetməsi
  | - Dövlət strukturlarında menecment
  | - Bələdiyyə menecmenti
@@ -334,13 +334,13 @@ TƏSNİFATI
  | - Birja fəaliyyəti
  | - Reklam işi
  | - Bazar infrastrukturu
- | - Elektron kommersiya[^37]
-060412 | Davamlı inkişafın idarə edilməsi[^38]
+ | - Elektron kommersiya[^38]
+060412 | Davamlı inkişafın idarə edilməsi[^39]
  | - Davamlı inkişafın siyasi idarə edilməsi
  | - Davamlı inkişafda insan potensialı
  | - Davamlı inkişafın planlaşdırılması
  | - Davamlı insan inkişafı
- | - Davamlı inkişafda təbii ehtiyatların idarə edilməsi[^39]
+ | - Davamlı inkişafda təbii ehtiyatların idarə edilməsi[^40]
 5. Təbiət ixtisasları qrupu
 060501 | Riyaziyyat
  | - Riyazi analiz
@@ -361,7 +361,7 @@ TƏSNİFATI
  | - Optimal proseslərin riyazi nəzəriyyəsi
  | - Riyazi məntiq və ədədlər nəzəriyyəsi
  | - Ədədi üsullar
- | - Aktuar riyaziyyat[^40]
+ | - Aktuar riyaziyyat[^41]
 060502 | Mexanika
  | - Deformasiya olunan bərk cism mexanikası
  | - Maye, qaz və plazma mexanikası
@@ -382,10 +382,10 @@ TƏSNİFATI
  | - Radiofizika
  | - Fotoelektronika
  | - Nanoelektronika
- | - Yüksək enerjilər fizikası[^41]
- | - Radiasiya materialşünaslığı[^42]
+ | - Yüksək enerjilər fizikası[^42]
+ | - Radiasiya materialşünaslığı[^43]
  | - Atom və nüvə fizikası
- | - Kosmologiya[^43]
+ | - Kosmologiya[^44]
 060504 | Kimya
  | - Kimyəvi kinetika və kataliz
  | - Kompozisiya materialları kimyası
@@ -472,9 +472,9 @@ TƏSNİFATI
  | - İnformatika
  | - Kompüter riyaziyyatı
  | - Dövlət informasiya sistemlərinin təhlükəsizliyi
- | - Rəqəmsal hökumət[^44]
+ | - Rəqəmsal hökumət[^45]
  | - Verilənlərin təhlili (Data analitikası)
- | - Mobil tətbiqlərin hazırlanması və oyun dizaynı[^45]
+ | - Mobil tətbiqlərin hazırlanması və oyun dizaynı[^46]
  | - Kompüter elmləri və texnologiyaları
 060510 | Ekologiya
  | - Ətraf mühitin mühafizə metodları və bərpası
@@ -529,7 +529,7 @@ TƏSNİFATI
  | - Laylardan karbohidrogen alınmasının artırılması
  | - Neft-qaz quyularının istismarı
  | - Neft-qaz sənayesində texnoloji proseslərin və istehsalatın təhlükəsizliyi
- | - Yatağın qiymətləndirilməsi və idarə olunması[^46]
+ | - Yatağın qiymətləndirilməsi və idarə olunması[^47]
  | - Neft-qaz çıxarmada nanotexnologiya
 060607 | Neft-qaz qurğuları mühəndisliyi
  | - Neft-qaz kəmərlərinin, anbarlarının etibarlılığı və texniki diaqnostikası
@@ -630,8 +630,8 @@ TƏSNİFATI
  | - Beynəlxalq avtomobil daşımaları
  | - Nəqliyyat ekspedisiya xidməti
  | - Şəhər nəqliyyat şəbəkəsi və nəqliyyat xidmətinin təşkili
- | - Nəqliyyat xidmətləri üçün böhran və risklərin idarə edilməsi[^47]
- | - Logistika və nəqliyyat[^48]
+ | - Nəqliyyat xidmətləri üçün böhran və risklərin idarə edilməsi[^48]
+ | - Logistika və nəqliyyat[^49]
 060624 | Cihazqayırma mühəndisliyi
  | - Cihazqayırma texnologiyası
  | - İdxal-ixrac nəzarətinin cihaz və sistemləri
@@ -652,7 +652,7 @@ TƏSNİFATI
  | - Məişət maşın və cihazları
  | - Neft-qaz istehsal vasitələrinin renovasiyası
  | - Yüngül sənaye və məişət xidmətinin texnoloji maşın və avadanlıqları
- | - Qida sənayesi iaşə və ticarətinin texnoloji maşın və avadanlıqları[^49]
+ | - Qida sənayesi iaşə və ticarətinin texnoloji maşın və avadanlıqları[^50]
  | - Plastik kütlə və rezin emalının maşın və avadanlıqları
 060626 | Elektrik mühəndisliyi
  | - Kabel və keçiricilərin fizikası və texnikası
@@ -785,7 +785,7 @@ TƏSNİFATI
  | - Tikinti materialları sənayesində xammal ehtiyatlarının mühafizəsi və ekologiya
  | - Sement texnologiyası
  | - Bəzək və izolyasiya materialları
- | - Şüşə və keramika məmulatları texnologiyası[^50]
+ | - Şüşə və keramika məmulatları texnologiyası[^51]
 060639 | Meşə materiallarının və ağac emalının texnologiyası mühəndisliyi
  | - Ağac emalı texnologiyası
  | - Mebel istehsalı texnologiyası
@@ -795,7 +795,7 @@ TƏSNİFATI
  | - Kosmik geodeziya
  | - Geomatika
  | - Xəritəçilik
- | - Məsafədən müşahidə[^51]
+ | - Məsafədən müşahidə[^52]
 060641 | Kimya mühəndisliyi
  | - Neft-kimya sintezinin texnologiyası
  | - Əsas üzvi sintezin kimyası və texnologiyası
@@ -808,7 +808,7 @@ TƏSNİFATI
  | - Neft-kimya proseslərinin riyazi modelləşdirilməsi
  | - Neft-kimya proseslərinin kibernetikası
  | - Kimya texnologiyasının proses və aparatları
- | - Neft və qaz texnologiyası[^52]
+ | - Neft və qaz texnologiyası[^53]
 060642 | Qida məhsulları mühəndisliyi
  | - Bitki mənşəli qida məhsullarının emalı texnologiyası
  | - Heyvan mənşəli qida məhsullarının emalı texnologiyası
@@ -832,14 +832,14 @@ TƏSNİFATI
 060643 | Çoxişlənən malların texnologiyası mühəndisliyi
  | - Tikiş məmulatlarının texnologiyası
  | - Təbii liflərin istehsalının texnologiyası və avadanlıqları
- | - Şüşə və keramika məmulatları texnologiyası[^53]
+ | - Şüşə və keramika məmulatları texnologiyası[^54]
  | - Toxuculuq texnologiyası
  | - Trikotaj texnologiyası
  | - Gön-dəri məmulatının konstruksiya edilməsi və istehsalı
 060644 | İstehlak mallarının ekspertizası və marketinqi
  | - İstehlak mallarının keyfiyyət ekspertizası
- | - Qida məhsullarının ekspertizası və marketinqi[^54]
- | - Qeyri-qida məhsullarının ekspertizası və marketinqi[^55]
+ | - Qida məhsullarının ekspertizası və marketinqi[^55]
+ | - Qeyri-qida məhsullarının ekspertizası və marketinqi[^56]
  | - Neft və neft məhsullarının əmtəəşünaslığı və marketinqi
  | - Kənd təsərrüfatı xammalının əmtəəşünaslığı və marketinqi
  | - Məişət elektrik mallarının ekspertizası və marketinqi
@@ -886,8 +886,8 @@ TƏSNİFATI
  | - Ətraf mühitin mühəndis mühafizəsi (sahələr üzrə)
  | - Fövqəladə hallarda texnoloji proseslərin təhlükəsizliyi
  | - Fövqəladə halların idarə olunması
-060652 | Kosmik texnika və texnologiyalar mühəndisliyi[^56]
- | - Kosmik infokommunikasiya texnologiyaları[^57]
+060652 | Kosmik texnika və texnologiyalar mühəndisliyi[^57]
+ | - Kosmik infokommunikasiya texnologiyaları[^58]
  | - Kosmik aparatlar və idarəetmə sistemləri
 060653 | Şəhərsalma
  | - Dayanıqlı şəhərsalma və region planlaşdırılması
@@ -897,7 +897,7 @@ TƏSNİFATI
  | - Torpağın aqroekoloji qiymətləndirilməsi və tiplərə ayrılması
  | - Landşaftın aqrogeokimyası
  | - Torpağın ekoloji monitorinqi və qorunması
- | - Torpaqşünaslıq[^58]
+ | - Torpaqşünaslıq[^59]
 060702 | Aqronomluq
  | - Bitkilərin mühafizəsi
  | - İpəkçilik
@@ -914,7 +914,7 @@ TƏSNİFATI
  | - Aqrogeobotanika
  | - Biologiya və kənd təsərrüfatının əsasları
  | - Bitki anatomiyası və morfologiyası
- | - Ekoloji kənd təsərrüfatı[^59]
+ | - Ekoloji kənd təsərrüfatı[^60]
 060703 | Zootexniklik
  | - Maldarlıq
  | - Qoyunçuluq
@@ -959,12 +959,12 @@ TƏSNİFATI
  | - Əczaçılıq texnologiyası
  | - Toksikoloji kimya
  | - Əczaçılığın təşkili
- | - Dərman preparatlarının keyfiyyətinin təminatı[^60]
+ | - Dərman preparatlarının keyfiyyətinin təminatı[^61]
 060802 | Bədən tərbiyəsi və idman
  | - Fiziki tərbiyə nəzəriyyəsi və metodikası
  | - İdman məşqinin nəzəriyyəsi və metodikası
  | - Bədən tərbiyəsi və idmanda tibbi-bioloji təminat və reabilitasiya
- | - İdman tibbi və reabilitasiya[^61]
+ | - İdman tibbi və reabilitasiya[^62]
 060803 | Turizm və otelçilik
  | - Sosial-mədəni sahələrdə xidmətlərin təşkili
  | - Sanatoriya-kurort işinin təşkili
@@ -988,7 +988,7 @@ TƏSNİFATI
  | - Əhalinin sosial müdafiəsi
  | - Əhalinin əmək və həyat şəraitinin yaxşılaşdırılması
  | - Həyat fəaliyyətinin müxtəlif sahələrində sosial iş
- | - Gənclərlə iş[^62]
+ | - Gənclərlə iş[^63]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 14 iyun tarixli 95 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların
 TƏSNİFATI
@@ -1008,14 +1008,14 @@ TƏSNİFATI
 060912 | Mamalıq-ginekologiya
 060913 | Psixiatriya
 060914 | Nevrologiya
-060915 | Daxili xəstəliklər[^63]
+060915 | Daxili xəstəliklər[^64]
 060916 | Kardiologiya
 060917 | Nefrologiya
 060918 | Qastroenterologiya
 060919 | Hematologiya
 060920 | Dermatovenerologiya
-060921 | İmmunologiya[^64]
-060922 | Allerqologiya və immunologiya[^65]
+060921 | İmmunologiya[^65]
+060922 | Allerqologiya və immunologiya[^66]
 060923 | Yoluxucu xəstəliklər
 060924 | Revmatologiya
 060925 | Endokrinologiya
@@ -1026,14 +1026,14 @@ TƏSNİFATI
 060930 | Pediatriya
 060931 | Şüa terapiyası
 060932 | Şüa diaqnostikası
-060933 | Stomatologiya[^66]
+060933 | Stomatologiya[^67]
 060934 | Üz-çənə cərrahiyyəsi
 060935 | Sosial gigiyena və səhiyyənin təşkili
 060936 | Gigiyena
-060937 | Tibbi mikrobiologiya[^67]
+060937 | Tibbi mikrobiologiya[^68]
 060938 | Laboratoriya işi
-060939 | Tibbi genetika[^68]
-060940 | Epidemiologiya[^69]
+060939 | Tibbi genetika[^69]
+060940 | Epidemiologiya[^70]
 060941 | Ailə təbabəti
 060942 | Nüvə təbabəti
 060943 | Endodontiya
@@ -1087,74 +1087,76 @@ SİYAHISI
 16. 3 avqust 2022-ci il tarixli 273 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 3 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 962)
 17. 25 avqust 2022-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 25 avqust 2022-ci il, “Xalq” qəzeti, 26 avqust 2022-ci il, № 182, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 1014)
 18. 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 yanvar 2024-cü il, “Xalq” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 82)
+19. 2 dekabr 2024-cü il tarixli 503 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 dekabr 2024-cü il, “Xalq” qəzeti, 5 dekabr 2024-cü il, № 268, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, I kitab, maddə 1308)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: [*] Təhsil ixtisasları qrupuna daxil olan bütün ixtisasları bitirən bakalavr məzunları pedaqogika ixtisası üzrə magistraturaya qəbul oluna bilərlər.
-[^2]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “1. Təhsil ixtisasları qrupu” bölməsinin “060119 Pedaqogika” ixtisasına “- Təhsildə qiymətləndirmə və monitorinq” sətrindən sonra “- Təlim və tədrisin təşkili və metodikası” sətri əlavə edilmişdir.
-[^3]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060204 Jurnalistika” ixtisasına “- Publisistik jurnalistika” sətrindən sonra “- Media və kommunikasiya sistemləri” və “- Televiziya və radio yayımları menecmenti” sətirləri əlavə edilmişdir.
-[^4]: 8 fevral 2017-ci il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060204 Jurnalistika” ixtisasına “- Televiziya və radio yayımları menecmenti” sətrindən sonra “- İdman jurnalistikası” sətri əlavə edilmişdir.
-[^5]: 25 avqust 2022-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060204 Jurnalistika” ixtisasına “- İdman jurnalistikası” sətrindən sonra “- Jurnalistika” sətri əlavə edilmişdir.
-[^6]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060204 Jurnalistika” ixtisasına “- Slavyan ölkələri tarixi” sətrindən sonra “- Qafqaz xalqlarının tarixi” sətri əlavə edilmişdir.
-[^7]: 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060209 Psixologiya” ixtisasına “Klinik” sözündən sonra “(tibbi)” sözü əlavə edilmişdir.
-[^8]: 23 may 2012-ci il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060212 Hüquqşünaslıq” ixtisasında “- Avropa hüququ” sözlərindən sonra “- Dəniz və enerji hüququ” sözləri əlavə edilmişdir.
-[^9]: 1 mart 2013-cü il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060212 Hüquqşünaslıq” ixtisasına “- Dəniz və enerji hüququ” sözlərindən sonra “- Transmilli cinayət hüququ” sözləri əlavə edilmişdir.
-[^10]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060212 Hüquqşünaslıq” ixtisasına “- Transmilli cinayət hüququ” sətrindən sonra “- İnformasiya hüququ” sətri əlavə edilmişdir.
-[^11]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- İnformasiya hüququ” sətrindən sonra “- İnzibati hüquq, inzibati proses, iqtisadi və maliyyə hüququ”, “- Tibbi hüquq”, “- Əqli mülkiyyət hüququ”, “- Əmək hüququ: sosial təminat hüququ”, “- İdman hüququ” və “- Turizm hüququ” sətirləri əlavə edilmişdir.
-[^12]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- Turizm hüququ” sətrindən sonra “- Beynəlxalq iqtisadi hüquq” sətri əlavə edilmişdir.
-[^13]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- Beynəlxalq iqtisadi hüquq” sətrindən sonra “- Ekologiya hüququ” sətri əlavə edilmişdir.
-[^14]: 3 avqust 2022-ci il tarixli 273 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- Ekologiya hüququ” sətrindən sonra “- Mədəniyyət hüququ” və “- Vergi hüququ” sətirləri əlavə edilmişdir.
-[^15]: 1 mart 2013-cü il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060215 Kitabxanaçılıq və informasiya” ixtisasında “- Kitabxana fondlarının formalaşması və istifadəsi” sözlərindən sonra “060216 Dövlət və ictimai münasibətlər” ixtisası və “- İctimai siyasət” sözləri əlavə edilmişdir.
-[^16]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060303 İnstrumental ifaçılıq” ixtisasına “- İnstrumental ifaçılığın tarixi, nəzəriyyəsi və metodikası (musiqi alətləri üzrə)” sətrindən sonra “- İnstrumental ifaçılıq (musiqi alətləri üzrə)” sətri əlavə edilmişdir.
-[^17]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060304 Solo oxuma “ ixtisasına “- Aşıq sənəti ifaçılığının tarixi və nəzəriyyəsi” sətrindən sonra “- Xanəndəlik”, “- Vokal ifaçılığı (sahələr üzrə)” və “Aşıq sənəti” sətirləri əlavə edilmişdir.
-[^18]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060305 Dirijorluq” ixtisasına “- Dirijorluğun tarixi və nəzəriyyəsi” sətrindən sonra “- Dirijorluq (növlər üzrə)” sətri əlavə edilmişdir.
-[^19]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060306 Bəstəkarlıq” ixtisasına “- Bəstəkarlığın tarixi və nəzəriyyəsi” sətrindən sonra “- Bəstəkarlıq” sətri əlavə edilmişdir.
-[^20]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060307 Musiqişünaslıq” ixtisasına “- Musiqi tənqidi” sətrindən sonra “- Musiqi tarixi” və “- Musiqi nəzəriyyəsi” sətirləri əlavə edilmişdir.
-[^21]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060307 Musiqişünaslıq” ixtisasına “- Musiqi nəzəriyyəsi” sətrindən sonra “- Musiqi texnologiyaları” sətri əlavə edilmişdir.
-[^22]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” hissəsinin “060308 Xoreoqrafiya sənəti” ixtisasına “- Xoreoqrafiya sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Rəqs sənəti üzrə müəllim-tədqiqatçı” sətri əlavə edilmişdir.
-[^23]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060308 Xoreoqrafiya sənəti” ixtisasına “- Rəqs sənəti üzrə müəllim-tədqiqatçı” sətrindən sonra “- Xoreoqrafiya sənəti (sahələr üzrə)” sətri əlavə edilmişdir.
-[^24]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060309 Estrada sənəti” ixtisasına “- Estrada populyar musiqisinin tarixi və nəzəriyyəsi” sətrindən sonra “- Populyar musiqi və caz ifaçılığı” sətri əlavə edilmişdir.
-[^25]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060310 Xalq çalğı alətləri ifaçılığı” ixtisasına “- Xalq çalğı alətləri ifaçılığının nəzəriyyəsi və metodikası” sətrindən sonra “- Xalq çalğı alətləri ifaçılığı (musiqi alətləri üzrə)” sətri əlavə edilmişdir.
-[^26]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060311 Aktyor sənəti” ixtisasına “- Aktyor ifaçılığının tarixi və nəzəriyyəsi” sətrindən sonra “- Aktyor sənəti (sahələr üzrə)” sətri əlavə edilmişdir.
-[^27]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060312 Dekorativ sənət” ixtisasına “- Dekorativ tətbiqi sənətin tarixi və nəzəriyyəsi” sətrindən sonra “- Dekorativ sənət (sahələr üzrə)” sətri əlavə edilmişdir.
-[^28]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060315 Rejissorluq” ixtisasına “- Rejissor sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Rejissorluq (sahələr üzrə)” sətri əlavə edilmişdir.
-[^29]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060317 Operator sənəti” ixtisasına “- Kinooperator sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Operator sənəti (sahələr üzrə)” sətri əlavə edilmişdir.
-[^30]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060318 Rəngkarlıq” ixtisasına “- Rəngkarlığın tarixi və nəzəriyyəsi" sətrindən sonra “- Rəngkarlıq (sahələr üzrə)” sətri əlavə edilmişdir.
-[^31]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060319 Qrafika” ixtisasına “- Qrafika sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Qrafika (sahələr üzrə)” sətri əlavə edilmişdir.
-[^32]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060320 Heykəltəraşlıq” ixtisasına “- Heykəltəraşlığın tarixi və nəzəriyyəsi” sətrindən sonra “- Heykəltəraşlıq” sətri əlavə edilmişdir.
-[^33]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” hissəsinin “060321 Dizayn” ixtisasına “- Dizayn sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Vizual dizayn və media” sətri əlavə edilmişdir.
-[^34]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060321 Dizayn” ixtisasına “- Vizual dizayn və media” sətrindən sonra “- Dizayn (sahələr üzrə)” sətri əlavə edilmişdir.
-[^35]: 20 sentyabr 2017-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060321 Dizayn” ixtisasına “- Dizayn (sahələr üzrə)” sətrindən sonra “- Landşaft bağçılığı” sətri əlavə edilmişdir.
-[^36]: 20 sentyabr 2017-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060409 Biznesin idarə edilməsi” ixtisasına “- Biznes inzibatçılığı” sətrindən sonra “- Aqrobiznes” sətri əlavə edilmişdir.
-[^37]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060411 Kommersiya” ixtisasına “- Bazar infrastrukturu” sətrindən sonra “- Elektron kommersiya” sətri əlavə edilmişdir.
-[^38]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” hissəsinin “060411 Kommersiya” ixtisasına “- Bazar infrastrukturu” sətrindən sonra “060412 Davamlı inkişafın idarə edilməsi” ixtisası əlavə edilmişdir.
-[^39]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060412 Davamlı inkişafın idarə edilməsi” ixtisasına “- Davamlı inkişafın siyasi idarə edilməsi”, “- Davamlı inkişafda insan potensialı”, “- Davamlı inkişafın planlaşdırılması”, “- Davamlı insan inkişafı” və “- Davamlı inkişafda təbii ehtiyatların idarə edilməsi” sətirləri əlavə edilmişdir.
-[^40]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060411 Kommersiya” ixtisasına “- Bazar infrastrukturu” sətrindən sonra “- Elektron kommersiya” sətri əlavə edilmişdir.
-[^41]: 7 avqust 2013-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “5. Təbiət ixtisasları qrupu” hissəsinin “060503 Fizika” ixtisasına “- Nanoelektronika” sözündən sonra “- Yüksək enerjilər fizikası” sözləri əlavə edilmişdir.
-[^42]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “5. Təbiət ixtisasları qrupu” hissəsinin “060503 Fizika” ixtisasına “- Yüksək enerjilər fizikası” sətrindən sonra “- Radiasiya materialşünaslığı”, “- Atom və nüvə fizikası” sətirləri, “060507 Hidrometeorologiya” ixtisasına “- Aqrometeorologiya” sətrindən sonra “- Su ehtiyatlarının inteqrasiyalı idarə edilməsi” sətri, “060510 Ekologiya” ixtisasına “- Aqrar sahədə ətraf mühitin mühafizəsi” sətrindən sonra “- Biomüxtəliflik və təbiətin mühafizəsi”, “- Bioekologiya” sətirləri əlavə edilmişdir.
-[^43]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “5. Təbiət ixtisasları qrupu” bölməsinin “060503 Fizika” ixtisasına “- Atom və nüvə fizikası” sətrindən sonra “- Kosmologiya” sətri əlavə edilmişdir.
-[^44]: 30 yanvar 2020-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “5. Təbiət ixtisasları qrupu” bölməsinin “060509 Kompüter elmləri” ixtisasına “- Kompüter riyaziyyatı” sətrindən sonra “- Dövlət informasiya sistemlərinin təhlükəsizliyi” və “- Rəqəmsal hökumət” sətirləri əlavə edilmişdir.
-[^45]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “5. Təbiət ixtisasları qrupu” bölməsinin “060509 Kompüter elmləri” ixtisasına “- Rəqəmsal hökumət” sətrindən sonra “- Verilənlərin təhlili (Data analitikası)” və “- Mobil tətbiqlərin hazırlanması və oyun dizaynı” sətirləri əlavə edilmişdir.
-[^46]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060606 Neft-qaz mühəndisliyi” ixtisasına “- Neft-qaz sənayesində texnoloji proseslərin və istehsalatın təhlükəsizliyi” sətrindən sonra “- Yatağın qiymətləndirilməsi və idarə olunması” sətri əlavə edilmişdir.
-[^47]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060623 Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi” ixtisasına “- Şəhər nəqliyyat şəbəkəsi və nəqliyyat xidmətinin təşkili” sətrindən sonra “- Nəqliyyat xidmətləri üçün böhran və risklərin idarə edilməsi” sətri əlavə edilmişdir.
-[^48]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060623 Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi” ixtisasına “- Nəqliyyat xidmətləri üçün böhran və risklərin idarə edilməsi” sətrindən sonra “- Logistika və nəqliyyat” sətri, “060632 İnformasiya texnologiyaları və sistemləri mühəndisliyi” ixtisasına “- Aerokosmik informasiya sistemləri” sətrindən sonra “- Kibertəhlükəsizlik” sətri, “060635 Mühəndis sistemlərinin və qurğularının tikintisi mühəndisliyi” ixtisasına “- Alternativ enerji mənbələri” sətrindən sonra “- Şəhər infrastrukturunda smart texnologiyalar” sətri, “060652 Kosmik texnika və texnologiyalar mühəndisliyi” ixtisasının “- Kosmik aparatlar və idarəetmə sistemləri” sətrindən sonra “060653 Şəhərsalma” ixtisası və “- Dayanıqlı şəhərsalma və region planlaşdırılması” sətri əlavə edilmişdir.
-[^49]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060625 Texnoloji maşın və avadanlıqlar mühəndisliyi” ixtisasının “- Yeyinti sənayesi iaşə və ticarətinin texnoloji maşın və avadanlıqları” sətrində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
-[^50]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinin “060638 Tikinti materialları və məmulatlarının texnologiyası mühəndisliyi” ixtisasına “- Bəzək və izolyasiya materialları” sətrindən sonra “- Şüşə və keramika məmulatları texnologiyası” sətri əlavə edilmişdir.
-[^51]: 30 yanvar 2020-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060606 Neft-qaz mühəndisliyi” ixtisasına “- Yatağın qiymətləndirilməsi və idarə olunması” sətrindən sonra “- Neft-qaz çıxarmada nanotexnologiya” sətri, “060629 Mexatronika və robototexnika mühəndisliyi” ixtisasına “- Kompüterləşdirilmiş inteqrallaşdırılmış istehsalat” sətrindən sonra “- Süni intellekt” sətri və “060640 Geodeziya və xəritəçilik mühəndisliyi” ixtisasına “- Xəritəçilik” sətrindən sonra “- Məsafədən müşahidə” sətri əlavə edilmişdir.
-[^52]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060641 Kimya mühəndisliyi” ixtisasına “- Kimya texnologiyasının proses və aparatları” sətrindən sonra “- Neft və qaz texnologiyası” sətri əlavə edilmişdir.
-[^53]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinin “060643 Çoxişlənən malların texnologiyası mühəndisliyi” ixtisasından “- Şüşə və keramika məmulatları texnologiyası” sətri çıxarılmışdır.
-[^54]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “060644 İstehlak mallarının ekspertizası və marketinqi” ixtisasının “- Ərzaq məhsullarının ekspertizası və marketinqi” sətrində “Ərzaq” sözü “Qida” sözü ilə əvəz edilmişdir.
-[^55]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “060644 İstehlak mallarının ekspertizası və marketinqi” ixtisasının “- Qeyri-ərzaq məhsullarının ekspertizası və marketinqi” sətrində “Qeyri-ərzaq” sözü “Qeyri-qida” sözü ilə əvəz edilmişdir.
-[^56]: 5 aprel 2012-ci il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinə “060652 Kosmik texnika və texnologiyalar mühəndisliyi” sözləri əlavə edilmişdir.
-[^57]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinin “060652 Kosmik texnika və texnologiyalar mühəndisliyi” ixtisasına “- Kosmik infokommunikasiya texnologiyaları” və “- Kosmik aparatlar və idarəetmə sistemləri” sətirləri əlavə edilmişdir.
-[^58]: 7 avqust 2013-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “7. Kənd təsərrüfatı ixtisasları qrupu” hissəsinin “060701 Torpaqşünaslıq və aqrokimya” ixtisasına “- Torpağın ekoloji monitorinqi və qorunması” sözlərindən sonra “- Torpaqşünaslıq” sözü əlavə edilmişdir.
-[^59]: 20 sentyabr 2017-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “7. Kənd təsərrüfatı ixtisasları qrupu” bölməsinin “060702 Aqronomluq” ixtisasına “- Bitki anatomiyası və morfologiyası” sətrindən sonra “- Ekoloji kənd təsərrüfatı” sətri əlavə edilmişdir.
-[^60]: 30 yanvar 2020-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “8. Səhiyyə, rifah və xidmət ixtisasları qrupu” bölməsinin “060801 Əczaçılıq” ixtisasına “- Əczaçılığın təşkili” sətrindən sonra “- Dərman preparatlarının keyfiyyətinin təminatı” sətri əlavə edilmişdir.
-[^61]: 8 fevral 2017-ci il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “8. Səhiyyə, rifah və xidmət ixtisasları qrupu” bölməsinin “060802 Bədən tərbiyəsi və idman” ixtisasında “- Bədən tərbiyəsi və idmanda tibbi-bioloji təminat və reabilitasiya” sətrindən “və reabilitasiya” sözləri çıxarılmışdır və həmin sətirdən sonra “- İdman tibbi və reabilitasiya” sətri əlavə edilmişdir.
-[^62]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “8. Səhiyyə, rifah və xidmət ixtisasları qrupu” bölməsinin “060805 Sosial iş” ixtisasına “- Həyat fəaliyyətinin müxtəlif sahələrində sosial iş” sətrindən sonra “- Gənclərlə iş” sətri əlavə edilmişdir.
-[^63]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060915” sətrində “Terapiya” sözü “Daxili xəstəliklər” sözləri ilə əvəz edilmişdir.
-[^64]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060921” sətri ləğv edilmişdir.
-[^65]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060922” sətrində “Allerqologiya” sözü “Allerqologiya və immunologiya” sözləri ilə əvəz edilmişdir.
-[^66]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060933” sətri ləğv edilmişdir.
-[^67]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060937” sətrində “Mikrobiologiya” sözü “Tibbi mikrobiologiya” sözləri ilə əvəz v edilmişdir.
-[^68]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060939” sətrində “Genetika” sözü “Tibbi genetika” sözləri ilə əvəz edilmişdir.
-[^69]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060940” sətrindən sonra yeni məzmunda sətirlər əlavə edilmişdir.
+[^1]: 2 dekabr 2024-cü il tarixli 503 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci və 2-ci hissələr ləğv edilmişdir.
+[^2]: [*] Təhsil ixtisasları qrupuna daxil olan bütün ixtisasları bitirən bakalavr məzunları pedaqogika ixtisası üzrə magistraturaya qəbul oluna bilərlər.
+[^3]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “1. Təhsil ixtisasları qrupu” bölməsinin “060119 Pedaqogika” ixtisasına “- Təhsildə qiymətləndirmə və monitorinq” sətrindən sonra “- Təlim və tədrisin təşkili və metodikası” sətri əlavə edilmişdir.
+[^4]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060204 Jurnalistika” ixtisasına “- Publisistik jurnalistika” sətrindən sonra “- Media və kommunikasiya sistemləri” və “- Televiziya və radio yayımları menecmenti” sətirləri əlavə edilmişdir.
+[^5]: 8 fevral 2017-ci il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060204 Jurnalistika” ixtisasına “- Televiziya və radio yayımları menecmenti” sətrindən sonra “- İdman jurnalistikası” sətri əlavə edilmişdir.
+[^6]: 25 avqust 2022-ci il tarixli 327 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060204 Jurnalistika” ixtisasına “- İdman jurnalistikası” sətrindən sonra “- Jurnalistika” sətri əlavə edilmişdir.
+[^7]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060204 Jurnalistika” ixtisasına “- Slavyan ölkələri tarixi” sətrindən sonra “- Qafqaz xalqlarının tarixi” sətri əlavə edilmişdir.
+[^8]: 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060209 Psixologiya” ixtisasına “Klinik” sözündən sonra “(tibbi)” sözü əlavə edilmişdir.
+[^9]: 23 may 2012-ci il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060212 Hüquqşünaslıq” ixtisasında “- Avropa hüququ” sözlərindən sonra “- Dəniz və enerji hüququ” sözləri əlavə edilmişdir.
+[^10]: 1 mart 2013-cü il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060212 Hüquqşünaslıq” ixtisasına “- Dəniz və enerji hüququ” sözlərindən sonra “- Transmilli cinayət hüququ” sözləri əlavə edilmişdir.
+[^11]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060212 Hüquqşünaslıq” ixtisasına “- Transmilli cinayət hüququ” sətrindən sonra “- İnformasiya hüququ” sətri əlavə edilmişdir.
+[^12]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- İnformasiya hüququ” sətrindən sonra “- İnzibati hüquq, inzibati proses, iqtisadi və maliyyə hüququ”, “- Tibbi hüquq”, “- Əqli mülkiyyət hüququ”, “- Əmək hüququ: sosial təminat hüququ”, “- İdman hüququ” və “- Turizm hüququ” sətirləri əlavə edilmişdir.
+[^13]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- Turizm hüququ” sətrindən sonra “- Beynəlxalq iqtisadi hüquq” sətri əlavə edilmişdir.
+[^14]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- Beynəlxalq iqtisadi hüquq” sətrindən sonra “- Ekologiya hüququ” sətri əlavə edilmişdir.
+[^15]: 3 avqust 2022-ci il tarixli 273 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “2. Humanitar və sosial ixtisaslar qrupu” bölməsinin “060212 Hüquqşünaslıq” ixtisasına “- Ekologiya hüququ” sətrindən sonra “- Mədəniyyət hüququ” və “- Vergi hüququ” sətirləri əlavə edilmişdir.
+[^16]: 1 mart 2013-cü il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “2. Humanitar və sosial ixtisaslar qrupu” hissəsinin “060215 Kitabxanaçılıq və informasiya” ixtisasında “- Kitabxana fondlarının formalaşması və istifadəsi” sözlərindən sonra “060216 Dövlət və ictimai münasibətlər” ixtisası və “- İctimai siyasət” sözləri əlavə edilmişdir.
+[^17]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060303 İnstrumental ifaçılıq” ixtisasına “- İnstrumental ifaçılığın tarixi, nəzəriyyəsi və metodikası (musiqi alətləri üzrə)” sətrindən sonra “- İnstrumental ifaçılıq (musiqi alətləri üzrə)” sətri əlavə edilmişdir.
+[^18]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060304 Solo oxuma “ ixtisasına “- Aşıq sənəti ifaçılığının tarixi və nəzəriyyəsi” sətrindən sonra “- Xanəndəlik”, “- Vokal ifaçılığı (sahələr üzrə)” və “Aşıq sənəti” sətirləri əlavə edilmişdir.
+[^19]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060305 Dirijorluq” ixtisasına “- Dirijorluğun tarixi və nəzəriyyəsi” sətrindən sonra “- Dirijorluq (növlər üzrə)” sətri əlavə edilmişdir.
+[^20]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060306 Bəstəkarlıq” ixtisasına “- Bəstəkarlığın tarixi və nəzəriyyəsi” sətrindən sonra “- Bəstəkarlıq” sətri əlavə edilmişdir.
+[^21]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060307 Musiqişünaslıq” ixtisasına “- Musiqi tənqidi” sətrindən sonra “- Musiqi tarixi” və “- Musiqi nəzəriyyəsi” sətirləri əlavə edilmişdir.
+[^22]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060307 Musiqişünaslıq” ixtisasına “- Musiqi nəzəriyyəsi” sətrindən sonra “- Musiqi texnologiyaları” sətri əlavə edilmişdir.
+[^23]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” hissəsinin “060308 Xoreoqrafiya sənəti” ixtisasına “- Xoreoqrafiya sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Rəqs sənəti üzrə müəllim-tədqiqatçı” sətri əlavə edilmişdir.
+[^24]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060308 Xoreoqrafiya sənəti” ixtisasına “- Rəqs sənəti üzrə müəllim-tədqiqatçı” sətrindən sonra “- Xoreoqrafiya sənəti (sahələr üzrə)” sətri əlavə edilmişdir.
+[^25]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060309 Estrada sənəti” ixtisasına “- Estrada populyar musiqisinin tarixi və nəzəriyyəsi” sətrindən sonra “- Populyar musiqi və caz ifaçılığı” sətri əlavə edilmişdir.
+[^26]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060310 Xalq çalğı alətləri ifaçılığı” ixtisasına “- Xalq çalğı alətləri ifaçılığının nəzəriyyəsi və metodikası” sətrindən sonra “- Xalq çalğı alətləri ifaçılığı (musiqi alətləri üzrə)” sətri əlavə edilmişdir.
+[^27]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060311 Aktyor sənəti” ixtisasına “- Aktyor ifaçılığının tarixi və nəzəriyyəsi” sətrindən sonra “- Aktyor sənəti (sahələr üzrə)” sətri əlavə edilmişdir.
+[^28]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060312 Dekorativ sənət” ixtisasına “- Dekorativ tətbiqi sənətin tarixi və nəzəriyyəsi” sətrindən sonra “- Dekorativ sənət (sahələr üzrə)” sətri əlavə edilmişdir.
+[^29]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060315 Rejissorluq” ixtisasına “- Rejissor sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Rejissorluq (sahələr üzrə)” sətri əlavə edilmişdir.
+[^30]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060317 Operator sənəti” ixtisasına “- Kinooperator sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Operator sənəti (sahələr üzrə)” sətri əlavə edilmişdir.
+[^31]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060318 Rəngkarlıq” ixtisasına “- Rəngkarlığın tarixi və nəzəriyyəsi" sətrindən sonra “- Rəngkarlıq (sahələr üzrə)” sətri əlavə edilmişdir.
+[^32]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060319 Qrafika” ixtisasına “- Qrafika sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Qrafika (sahələr üzrə)” sətri əlavə edilmişdir.
+[^33]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060320 Heykəltəraşlıq” ixtisasına “- Heykəltəraşlığın tarixi və nəzəriyyəsi” sətrindən sonra “- Heykəltəraşlıq” sətri əlavə edilmişdir.
+[^34]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” hissəsinin “060321 Dizayn” ixtisasına “- Dizayn sənətinin tarixi və nəzəriyyəsi” sətrindən sonra “- Vizual dizayn və media” sətri əlavə edilmişdir.
+[^35]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060321 Dizayn” ixtisasına “- Vizual dizayn və media” sətrindən sonra “- Dizayn (sahələr üzrə)” sətri əlavə edilmişdir.
+[^36]: 20 sentyabr 2017-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “3. Mədəniyyət və incəsənət ixtisasları qrupu” bölməsinin “060321 Dizayn” ixtisasına “- Dizayn (sahələr üzrə)” sətrindən sonra “- Landşaft bağçılığı” sətri əlavə edilmişdir.
+[^37]: 20 sentyabr 2017-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060409 Biznesin idarə edilməsi” ixtisasına “- Biznes inzibatçılığı” sətrindən sonra “- Aqrobiznes” sətri əlavə edilmişdir.
+[^38]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060411 Kommersiya” ixtisasına “- Bazar infrastrukturu” sətrindən sonra “- Elektron kommersiya” sətri əlavə edilmişdir.
+[^39]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” hissəsinin “060411 Kommersiya” ixtisasına “- Bazar infrastrukturu” sətrindən sonra “060412 Davamlı inkişafın idarə edilməsi” ixtisası əlavə edilmişdir.
+[^40]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060412 Davamlı inkişafın idarə edilməsi” ixtisasına “- Davamlı inkişafın siyasi idarə edilməsi”, “- Davamlı inkişafda insan potensialı”, “- Davamlı inkişafın planlaşdırılması”, “- Davamlı insan inkişafı” və “- Davamlı inkişafda təbii ehtiyatların idarə edilməsi” sətirləri əlavə edilmişdir.
+[^41]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “4. İqtisadiyyat və idarəetmə ixtisasları qrupu” bölməsinin “060411 Kommersiya” ixtisasına “- Bazar infrastrukturu” sətrindən sonra “- Elektron kommersiya” sətri əlavə edilmişdir.
+[^42]: 7 avqust 2013-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “5. Təbiət ixtisasları qrupu” hissəsinin “060503 Fizika” ixtisasına “- Nanoelektronika” sözündən sonra “- Yüksək enerjilər fizikası” sözləri əlavə edilmişdir.
+[^43]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “5. Təbiət ixtisasları qrupu” hissəsinin “060503 Fizika” ixtisasına “- Yüksək enerjilər fizikası” sətrindən sonra “- Radiasiya materialşünaslığı”, “- Atom və nüvə fizikası” sətirləri, “060507 Hidrometeorologiya” ixtisasına “- Aqrometeorologiya” sətrindən sonra “- Su ehtiyatlarının inteqrasiyalı idarə edilməsi” sətri, “060510 Ekologiya” ixtisasına “- Aqrar sahədə ətraf mühitin mühafizəsi” sətrindən sonra “- Biomüxtəliflik və təbiətin mühafizəsi”, “- Bioekologiya” sətirləri əlavə edilmişdir.
+[^44]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “5. Təbiət ixtisasları qrupu” bölməsinin “060503 Fizika” ixtisasına “- Atom və nüvə fizikası” sətrindən sonra “- Kosmologiya” sətri əlavə edilmişdir.
+[^45]: 30 yanvar 2020-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “5. Təbiət ixtisasları qrupu” bölməsinin “060509 Kompüter elmləri” ixtisasına “- Kompüter riyaziyyatı” sətrindən sonra “- Dövlət informasiya sistemlərinin təhlükəsizliyi” və “- Rəqəmsal hökumət” sətirləri əlavə edilmişdir.
+[^46]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “5. Təbiət ixtisasları qrupu” bölməsinin “060509 Kompüter elmləri” ixtisasına “- Rəqəmsal hökumət” sətrindən sonra “- Verilənlərin təhlili (Data analitikası)” və “- Mobil tətbiqlərin hazırlanması və oyun dizaynı” sətirləri əlavə edilmişdir.
+[^47]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060606 Neft-qaz mühəndisliyi” ixtisasına “- Neft-qaz sənayesində texnoloji proseslərin və istehsalatın təhlükəsizliyi” sətrindən sonra “- Yatağın qiymətləndirilməsi və idarə olunması” sətri əlavə edilmişdir.
+[^48]: 8 avqust 2020-ci il tarixli 285 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060623 Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi” ixtisasına “- Şəhər nəqliyyat şəbəkəsi və nəqliyyat xidmətinin təşkili” sətrindən sonra “- Nəqliyyat xidmətləri üçün böhran və risklərin idarə edilməsi” sətri əlavə edilmişdir.
+[^49]: 1 aprel 2021-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060623 Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi” ixtisasına “- Nəqliyyat xidmətləri üçün böhran və risklərin idarə edilməsi” sətrindən sonra “- Logistika və nəqliyyat” sətri, “060632 İnformasiya texnologiyaları və sistemləri mühəndisliyi” ixtisasına “- Aerokosmik informasiya sistemləri” sətrindən sonra “- Kibertəhlükəsizlik” sətri, “060635 Mühəndis sistemlərinin və qurğularının tikintisi mühəndisliyi” ixtisasına “- Alternativ enerji mənbələri” sətrindən sonra “- Şəhər infrastrukturunda smart texnologiyalar” sətri, “060652 Kosmik texnika və texnologiyalar mühəndisliyi” ixtisasının “- Kosmik aparatlar və idarəetmə sistemləri” sətrindən sonra “060653 Şəhərsalma” ixtisası və “- Dayanıqlı şəhərsalma və region planlaşdırılması” sətri əlavə edilmişdir.
+[^50]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060625 Texnoloji maşın və avadanlıqlar mühəndisliyi” ixtisasının “- Yeyinti sənayesi iaşə və ticarətinin texnoloji maşın və avadanlıqları” sətrində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^51]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinin “060638 Tikinti materialları və məmulatlarının texnologiyası mühəndisliyi” ixtisasına “- Bəzək və izolyasiya materialları” sətrindən sonra “- Şüşə və keramika məmulatları texnologiyası” sətri əlavə edilmişdir.
+[^52]: 30 yanvar 2020-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060606 Neft-qaz mühəndisliyi” ixtisasına “- Yatağın qiymətləndirilməsi və idarə olunması” sətrindən sonra “- Neft-qaz çıxarmada nanotexnologiya” sətri, “060629 Mexatronika və robototexnika mühəndisliyi” ixtisasına “- Kompüterləşdirilmiş inteqrallaşdırılmış istehsalat” sətrindən sonra “- Süni intellekt” sətri və “060640 Geodeziya və xəritəçilik mühəndisliyi” ixtisasına “- Xəritəçilik” sətrindən sonra “- Məsafədən müşahidə” sətri əlavə edilmişdir.
+[^53]: 17 mart 2017-ci il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” bölməsinin “060641 Kimya mühəndisliyi” ixtisasına “- Kimya texnologiyasının proses və aparatları” sətrindən sonra “- Neft və qaz texnologiyası” sətri əlavə edilmişdir.
+[^54]: 04 iyun 2015-ci il tarixli 214 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinin “060643 Çoxişlənən malların texnologiyası mühəndisliyi” ixtisasından “- Şüşə və keramika məmulatları texnologiyası” sətri çıxarılmışdır.
+[^55]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “060644 İstehlak mallarının ekspertizası və marketinqi” ixtisasının “- Ərzaq məhsullarının ekspertizası və marketinqi” sətrində “Ərzaq” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^56]: 12 yanvar 2024-cü il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “060644 İstehlak mallarının ekspertizası və marketinqi” ixtisasının “- Qeyri-ərzaq məhsullarının ekspertizası və marketinqi” sətrində “Qeyri-ərzaq” sözü “Qeyri-qida” sözü ilə əvəz edilmişdir.
+[^57]: 5 aprel 2012-ci il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinə “060652 Kosmik texnika və texnologiyalar mühəndisliyi” sözləri əlavə edilmişdir.
+[^58]: 9 mart 2016-cı il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “6. Texniki və texnoloji ixtisaslar qrupu” hissəsinin “060652 Kosmik texnika və texnologiyalar mühəndisliyi” ixtisasına “- Kosmik infokommunikasiya texnologiyaları” və “- Kosmik aparatlar və idarəetmə sistemləri” sətirləri əlavə edilmişdir.
+[^59]: 7 avqust 2013-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “7. Kənd təsərrüfatı ixtisasları qrupu” hissəsinin “060701 Torpaqşünaslıq və aqrokimya” ixtisasına “- Torpağın ekoloji monitorinqi və qorunması” sözlərindən sonra “- Torpaqşünaslıq” sözü əlavə edilmişdir.
+[^60]: 20 sentyabr 2017-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “7. Kənd təsərrüfatı ixtisasları qrupu” bölməsinin “060702 Aqronomluq” ixtisasına “- Bitki anatomiyası və morfologiyası” sətrindən sonra “- Ekoloji kənd təsərrüfatı” sətri əlavə edilmişdir.
+[^61]: 30 yanvar 2020-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda “8. Səhiyyə, rifah və xidmət ixtisasları qrupu” bölməsinin “060801 Əczaçılıq” ixtisasına “- Əczaçılığın təşkili” sətrindən sonra “- Dərman preparatlarının keyfiyyətinin təminatı” sətri əlavə edilmişdir.
+[^62]: 8 fevral 2017-ci il tarixli 36 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “8. Səhiyyə, rifah və xidmət ixtisasları qrupu” bölməsinin “060802 Bədən tərbiyəsi və idman” ixtisasında “- Bədən tərbiyəsi və idmanda tibbi-bioloji təminat və reabilitasiya” sətrindən “və reabilitasiya” sözləri çıxarılmışdır və həmin sətirdən sonra “- İdman tibbi və reabilitasiya” sətri əlavə edilmişdir.
+[^63]: 19 fevral 2018-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nın “8. Səhiyyə, rifah və xidmət ixtisasları qrupu” bölməsinin “060805 Sosial iş” ixtisasına “- Həyat fəaliyyətinin müxtəlif sahələrində sosial iş” sətrindən sonra “- Gənclərlə iş” sətri əlavə edilmişdir.
+[^64]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060915” sətrində “Terapiya” sözü “Daxili xəstəliklər” sözləri ilə əvəz edilmişdir.
+[^65]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060921” sətri ləğv edilmişdir.
+[^66]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060922” sətrində “Allerqologiya” sözü “Allerqologiya və immunologiya” sözləri ilə əvəz edilmişdir.
+[^67]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060933” sətri ləğv edilmişdir.
+[^68]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060937” sətrində “Mikrobiologiya” sözü “Tibbi mikrobiologiya” sözləri ilə əvəz v edilmişdir.
+[^69]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060939” sətrində “Genetika” sözü “Tibbi genetika” sözləri ilə əvəz edilmişdir.
+[^70]: 15 mart 2019-cu il tarixli 103 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisasların Təsnifatı”nın “060940” sətrindən sonra yeni məzmunda sətirlər əlavə edilmişdir.
