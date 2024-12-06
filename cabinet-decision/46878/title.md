@@ -1,4 +1,4 @@
-“Ərzaq mallarının və neft məhsullarının azaldılmaz ehtiyatlarının həcmi, nomenklaturu və istifadə qaydasının təsdiq edilməsi və “Dövlət ehtiyatının nomenklaturası və yığım həcmlərinin yuxarı həddi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 9 dekabr tarixli 187-11 nömrəli Qərarının ləğv edilməsi barədə
+“Ərzaq mallarının və neft məhsullarının azaldılmaz ehtiyatlarının həcmi, nomenklaturu və istifadə qaydasının təsdiq edilməsi və “Dövlət ehtiyatının nomenklaturası və yığım həcmlərinin yuxarı həddi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 9 dekabr tarixli 187-11 nömrəli Qərarının ləğv edilməsi barədə[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Ərzaq mallarının və neft məhsullarının azaldılmaz ehtiyatlarının həcmi, nomenklaturu və istifadə qaydası” təsdiq edilsin (əlavə olunur, məxfi).
@@ -10,4 +10,9 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 31 oktyabr 2020-ci il
-№433
+№ 433
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+6 dekabr 2024-cü il tarixli 516 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 dekabr 2024-cü il, “Azərbaycan” qəzeti, 7 dekabr 2024-cü il, № 270, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, I kitab, maddə 1321)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 dekabr 2024-cü il tarixli 516 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci hissə istisna olmaqla ləğv edilmişdir.
