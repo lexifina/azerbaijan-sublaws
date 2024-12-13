@@ -1,4 +1,4 @@
-Azərbaycan Respublikası Ədliyyə Nazirliyində “QEYDƏ ALINMIŞDIR” Qeydiyyat № 1718 20.06.2000-ci il Nazir. __________ F.F.MƏMMƏDOV | “TƏSDİQ EDİLMİŞDİR” Azərbaycan Respublikası Dövlət Gömrük Komitəsi Əmr № 039 25 may 2000-ci il SƏDR _________K.F.HEYDƏROV
+Azərbaycan Respublikası Ədliyyə Nazirliyində “QEYDƏ ALINMIŞDIR” Qeydiyyat № 1718 20.06.2000-ci il Nazir. __________ F.F.MƏMMƏDOV | “TƏSDİQ EDİLMİŞDİR” Azərbaycan Respublikası Dövlət Gömrük Komitəsi Əmr № 039 25 may 2000-ci il SƏDR _________K.F.HEYDƏROV[^1]
 “Yük gömrük bəyannamələrinin doldurulması
 Qaydaları”na dəyişikliklər edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI DÖVLƏT GÖMRÜK KOMİTƏSİ
@@ -46,3 +46,8 @@ SİYAHISI
 30. Təkrar ixrac üçün -140
 31. Prezidentin Fərmanı -600
 32. Nazirlər Kabinetinin məktubu -610
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+2 dekabr 2024-cü il tarixli 3-33/000001K nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412020001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 dekabr 2024-cü il)
+BÜLLETENƏ EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 dekabr 2024-cü il tarixli 3-33/000001K nömrəli Azərbaycan Respublikası Dövlət Gömrük Komitəsinin Kollegiyası Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412020001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 dekabr 2024-cü il) ilə (2-ci hissə istisna olmaqla) ləğv edilmişdir.
