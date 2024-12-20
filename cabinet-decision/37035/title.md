@@ -13663,33 +13663,33 @@ Yarımmövqelərə dair qeydlər:
 XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)
 1 | 2 | 3 | 4
 7401 00 000 0 | Mis şteyni; sementasiya misi (çökdürülmüş mis) | – | 0 (1000 kq - 15 ABŞ dolları*)
-7402 00 000 0 | Saflaşdırılmamış mis; elektrolitik saflaşdırma üçün mis anodları | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək -10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)[^624]
+7402 00 000 0 | Saflaşdırılmamış mis; elektrolitik saflaşdırma üçün mis anodları | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək -10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)[^624]
 7403 | Saflaşdırılmış mis və emal olunmamış mis ərintiləri:
  | – saflaşdırılmış mis:
 7403 11 000 0 | – – katodlar və katodların seksiyaları | – | 0 (1000 kq - 15 ABŞ dolları*)
-7403 12 000 0 | – – məftilin hazırlanması üçün biçmələr | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)[^625]
-7403 13 000 0 | – – prokat üçün biçmələr | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
-7403 19 000 0 | – – digər | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7403 12 000 0 | – – məftilin hazırlanması üçün biçmələr | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)[^625]
+7403 13 000 0 | – – prokat üçün biçmələr | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7403 19 000 0 | – – digər | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
  | – mis ərintiləri:
-7403 21 000 0 | – – mis və sink əsasında ərintilər (latun) | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək -10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
-7403 22 000 0 | – – mis və qalay əsasında ərintilər (tunc) | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək -10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
-7403 29 000 0 | – – digər mis ərintiləri (7405 mal mövqeyinin liqaturlarından başqa) | – | 0 (1000 kq – 15 ABŞ dolları, 31.12.2024-cü il tarixinədək - 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7403 21 000 0 | – – mis və sink əsasında ərintilər (latun) | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək -10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7403 22 000 0 | – – mis və qalay əsasında ərintilər (tunc) | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək -10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7403 29 000 0 | – – digər mis ərintiləri (7405 mal mövqeyinin liqaturlarından başqa) | – | 0 (1000 kq – 15 ABŞ dolları, 31.12.2029-cu il tarixinədək - 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
 7404 00 | Mis tullantıları və qırıntıları:
 7404 00 100 0 | – saflaşdırılmış misin | – | 0 (50%, lakin 1000 kq-a 4000 ABŞ dollarından az olmamaqla*)[^626]
  | – mis ərintilərinin:
 7404 00 910 0 | – – mis və sink əsasında ərintilərin (latunun) | – | 0 (50%, lakin 1000 kq-a 4000 ABŞ dollarından az olmamaqla*)
 7404 00 990 0 | – – digərləri | – | 0 (50%, lakin 1000 kq-a 4000 ABŞ dollarından az olmamaqla*)
-7405 00 000 0 | Mis əsaslı liqaturlar | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7405 00 000 0 | Mis əsaslı liqaturlar | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
 7406 | Mis tozu və pulcuqları:
 7406 10 000 0 | – lay strukturu olmayan tozlar | – | 0 (1000 kq - 15 ABŞ dolları*)
 7406 20 000 0 | – lay strukturlu tozlar; pulcuqlar | – | 0 (1000 kq - 15 ABŞ dolları*)
 7407 | Mis çubuqlar və profillər:
-7407 10 000 0 | – saflaşdırılmış misdən | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7407 10 000 0 | – saflaşdırılmış misdən | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
  | – mis ərintilərindən:
 7407 21 | – – mis və sink əsasında ərintilərdən (latundan):
 7407 21 100 0 | – – – çubuqlar | – | 0 (1000 kq - 15 ABŞ dolları*)
 7407 21 900 0 | – – – profillər | – | 5 (1000 kq - 15 ABŞ dolları*)
-7407 29 000 0 | – – digərləri | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2024-cü il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
+7407 29 000 0 | – – digərləri | – | 0 (1000 kq - 15 ABŞ dolları, 31.12.2029-cu il tarixinədək 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*)
 7408 | Mis məftillər:
  | – saflaşdırılmış misdən:
 7408 11 000 0 | – – en kəsiyinin maksimum ölçüsü 6 mm-dən çox olan | – | 5 (1000 kq - 15 ABŞ dolları*)
@@ -19546,13 +19546,13 @@ Kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif dərəcəsi (g
 55. 31 yanvar 2024-cü il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 fevral 2024-cü il, “Xalq” qəzeti, 2 fevral 2024-cü il, № 22, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 127)
 56. 29 fevral 2024-cü il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 mart 2024-cü il, “Xalq” qəzeti, 2 mart 2024-cü il, № 48, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 244)
 57. 17 aprel 2024-cü il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 aprel 2024-cü il, “Xalq” qəzeti, 19 aprel 2024-cü il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 465)
-58. 3 iyul 2024-cü il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyul 2024-cü il, “Xalq” qəzeti, 14 iyul 2024-cü il, № 146)
+58. 3 iyul 2024-cü il tarixli 330 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyul 2024-cü il, “Xalq” qəzeti, 14 iyul 2024-cü il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 891)
 59. 17 iyul 2024-cü il tarixli 342 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 iyul 2024-cü il, “Xalq” qəzeti, 18 iyul 2024-cü il, № 149) (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra qüvvəyə minir və 2025-ci il yanvarın 1-dək qüvvədədir.)
 60. 3 sentyabr 2024-cü il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 sentyabr 2024-cü il, “Xalq” qəzeti, 11 sentyabr 2024-cü il, № 197)
 61. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213)
 62. 15 oktyabr 2024-cü il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 oktyabr 2024-cü il, “Xalq” qəzeti, 23 oktyabr 2024-cü il, № 233)
 63. 31 oktyabr 2024-cü il tarixli 467 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 noyabr 2024-cü il, “Xalq” qəzeti, 5 noyabr 2024-cü il, № 244)
-64. 20 noyabr 2024-cü il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 noyabr 2024-cü il, “Xalq” qəzeti, 23 noyabr 2024-cü il, № 258) (Bu Qərarın 1.1-ci bəndi dərc edildiyi gündən 30 (otuz) gün sonra (20.12.2024-də), 1.2-ci bəndi 2026-cı il yanvarın 1-dən qüvvəyə minir.)
+64. 20 noyabr 2024-cü il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 noyabr 2024-cü il, “Xalq” qəzeti, 23 noyabr 2024-cü il, № 258) (Bu Qərarın 1.2-ci bəndi 2026-cı il yanvarın 1-dən qüvvəyə minir.)
 65. 6 dekabr 2024-cü il tarixli 514 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 dekabr 2024-cü il, “Azərbaycan” qəzeti, 7 dekabr 2024-cü il, № 270) (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra (05.01.2025-də) qüvvəyə minir.)
 66. 10 dekabr 2024-cü il tarixli 520 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 dekabr 2024-cü il, “Xalq” qəzeti, 21 dekabr 2024-cü il, № 282) (Bu Qərar dərc edildiyi gündən 30 (otuz) gün sonra (15.01.2025-də) qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
@@ -20585,6 +20585,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7318 29 000 0 | – – digərləri | – | 15
 [^623]: 7 aprel 2022-ci il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə “QRUP 74” üzrə “Qeyd”in 1-ci hissəsinin (ç), (d), (e), (ə) və (f) bəndləri çıxarılmışdır.
 [^624]: 11 oktyabr 2021-ci il tarixli 303 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 7402 00 000 0, 7403 21 000 0, 7403 22 000 0, 7403 29 000 0, 7404 00 100 0, 7404 00 910 0, 7404 00 990 0 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütunlarında “05.09.2021-ci il tarixinədək” sözləri “31.12.2024-cü il tarixinədək” sözləri ilə əvəz edilmişdir.
+    20 noyabr 2024-cü il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 7402 00 000 0, 7403 12 000 0, 7403 13 000 0, 7403 19 000 0, 7403 21 000 0, 7403 22 000 0, 7403 29 000 0, 7405 00 000 0, 7407 10 000 0, 7407 29 000 0 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “31.12.2024-cü il” sözləri “31.12.2029-cu il” sözləri ilə əvəz edilmişdir.
 [^625]: 11 oktyabr 2021-ci il tarixli 303 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 7403 12 000 0, 7403 13 000 0, 7403 19 000 0, 7405 00 000 0, 7407 10 000 0, 7407 29 000 0 alt yarımövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə faizlə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütunlarında “12.02.2022-ci il tarixinədək” sözləri “31.12.2024-cü il tarixinədək” sözləri ilə əvəz edilmişdir.
 [^626]: 3 sentyabr 2024-cü il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 7404 00 100 0, 7404 00 910 0, 7404 00 990 0 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “1000 kq – 15 ABŞ dolları, 31.12.2024-cü il tarixinədək - 10 %, lakin 1000 kq-a 300 ABŞ dollarından az olmamaqla*” sözləri “50%, lakin 1000 kq-a 4000 ABŞ dollarından az olmamaqla*” sözləri ilə əvəz edilmişdir.
 [^627]: 9 iyul 2019-cu il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”nin 7418 mal mövqeyinə aid sətrin ikinci sütununda “Süfrə, mətbəx məmulatları və ya digər məişət ehtiyacları üçün məmulatlar və onların misdən olan hissələri; mətbəx qablarının təmizlənməsi üçün liflər, pardaqlama və ya təmizləmə üçün yastıqcıqlar, əlcəklər və misdən olan analoji məmulatlar; sanitar-texniki avadanlıq və onun misdən olan hissələri:” sözləri “Misdən süfrə, mətbəx məmulatları və ya digər məişət ehtiyacları üçün məmulatlar və onların hissələri; misdən mətbəx qablarının təmizlənməsi üçün liflər, pardaqlama və ya təmizləmə üçün yastıqcıqlar, əlcəklər və analoji məmulatlar; misdən sanitar-texniki avadanlıq və onun hissələri:” sözləri ilə əvəz edilmişdir.
