@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 AZƏRBAYCAN RESPUBLİKASI
 DÖVLƏT ŞƏHƏRSALMA VƏ ARXİTEKTURA KOMİTƏSİNİN
 KOLLEGİYASI
@@ -13,13 +12,13 @@ Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin 5.1.9-cu
 5. Bu Qərarın icrasına nəzarət Komitənin sədr müavini D.Dövlətxanova həvalə edilsin.
 Kollegiyanın sədri | Anar Quliyev
 Kollegiyanın katibi | Anar Səfərov
- | Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının «5» aprel 2024-cü il tarixli 3-35/3-2-2/2024№-li qərarı ilə təsdiq edilmişdir.
+ | Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının 5 aprel 2024-cü il tarixli 3-35/3-2-2/2024№-li qərarı ilə təsdiq edilmişdir.
 İDARƏ VƏ TƏŞKİLATLAR ÜÇÜN BİNALAR VƏ OTAQLAR.
 LAYİHƏLƏNDİRMƏ NORMALARI
 1. Tətbiq sahəsi
 Bu normalar dövlət orqanlarında, paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərdə və büdcə təşkilatlarında (bundan sonra - idarə və təşkilatlar) dövlət vəsaitləri hesabına inşa edilən inzibati bina və otaqlarına olan tələbləri müəyyən edir.
 İdarə və təşkilatlar mövcud yaşayış binasının qeyri-yaşayış sahələrində yerləşdirildikdə bu normalarla yanaşı həmin binaların layihələndirilməsi normalarının tələbləri nəzərə alınmalıdır.
-Bu normaların tələbləri Prezident Administrasiyası, Nazirlər Kabineti, Milli Məclis, müdafiə, daxili işlər, xarici işlər nazirliklərinin, dövlət sərhəd, səfərbərlik, dövlət təhlükəsizliyi, xarici kəşfiyyat xidmətlərinin, səfirlik, dövlət arxivi, telekommunikasiya rabitəsi binalarının, həmçinin mobil (səyyar) binalarda yerləşmiş ofis otaqlarının layihələndirilməsinə şamil edilmir.
+Bu normaların tələbləri Prezident Administrasiyasının, Prezidentin Təhlükəsizlik Xidmətinin, Nazirlər Kabinetinin, Milli Məclisin, müdafiə, daxili işlər, xarici işlər nazirliklərinin, dövlət sərhəd, səfərbərlik, dövlət təhlükəsizliyi, xarici kəşfiyyat xidmətlərinin, Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin, Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin, səfirlik, dövlət arxivi, telekommunikasiya rabitəsi binalarının, həmçinin mobil (səyyar) binalarda yerləşmiş ofis otaqlarının layihələndirilməsinə şamil edilmir.[^1]
 2. Normativ istinadlar
 Bu normalarda Azərbaycan Respublikası ərazisində qüvvədə olan aşağıdakı normativ sənədlərə istinad olunur:
 Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsi;
@@ -74,7 +73,7 @@ texniki mərtəbə - binanın mühəndis avadanlığının yerləşdirilməsi v�
 yeraltı mərtəbə - mərtəbə örtüyünün alt səviyyəsi hamarlanmış yer səthindən aşağı olmaqla, tam hündürlüyü boyu yerin altında yerləşən mərtəbə;
 zirzəmi mərtəbəsi - mərtəbə hündürlüyünün yarıdan çox hissəsi torpağın planlaşdırma səviyyəsindən aşağıda olan mərtəbə.
 4. Ümumi müddəalar
-4.1. İdarə və təşkilatlar üçün binaların (bundan sonra-binalar) layihələndirilməsi, tikintisi və yenidən qurulması Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsi, bu layihələndirmə normaları və şəhərsalma və tikintiyə dair digər normativ sənədlərin tələblərinə, həmçinin “Azərbaycan Respublikasında dövlət əmlakının idarə edilməsinin təkmilləşdirilməsi üzrə Dövlət Proqramı”nın 6.3-cü bəndinə müvafiq olaraq həyata keçirilməlidir.
+4.1. İdarə və təşkilatlar üçün binaların (bundan sonra - binalar) layihələndirilməsi, tikintisi və yenidən qurulması Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsi, bu layihələndirmə normaları və şəhərsalma və tikintiyə dair digər normativ sənədlərin tələblərinə, həmçinin “Azərbaycan Respublikasında dövlət əmlakının idarə edilməsinin təkmilləşdirilməsi üzrə Dövlət Proqramı”nın 6.3-cü bəndinə müvafiq olaraq həyata keçirilməlidir.
 4.2. Layihələndirilən binaların tikinti ərazisində yerləşdirilməsi, qüvvədə olan qanunvericiliyin, şəhərsalma və tikintiyə dair normativ sənədlərin və ərazi planlaşdırılması sənədlərinin (baş plan, müfəssəl plan) tələblərinə uyğun olaraq həyata keçirilməlidir.
 4.3. Binaların layihələndirilməsi və tikintisi zamanı qüvvədə olan şəhərsalma və tikintiyə dair normativ sənədlərin tələblərinə müvafiq olaraq binaların əlilliyi olan şəxslər üçün müyəssər olması təmin olunmalıdır.
 Binaların hər mərtəbəsində əlilliyi olan şəxslər üçün müyəssər olan ayaqyolu nəzərdə tutulmalıdır. Ayaqyolunun (əlüzyuyan olmaqla) ölçüləri əlilliyi olan şəxslərin, xüsusilə də əlil arabası istifadəçilərinin rahat istifadəsi üçün müvafiq standartlara uyğun olmalı, qapıların həm içəri, həm də çölə açılması mümkün olmalıdır. Sanitar qovşağında siqnalizasiya çəkilməlidir.
@@ -514,7 +513,7 @@ Boylerlər; su kəməri və kanalizasiya nasosxanaları; ventilyasiya və havan�
 2. Avtodayanacaqlar;
 3. Birinci mərtəbədən xaricə çıxışı olan vestibül; qarderoblar, ayaqyolular, əlüzyuyanlar; tütün çəkmək üçün otaqlar; soyunub-geyinmə otaqları və saunalardakı duş otaqları; qadınların şəxsi gigiyena kabinələri;
 4. Yardımçı otaqlar və anbar otaqları (tezalışan və yanar mayelərin saxlanması üçün olan otaqlardan başqa);
-5. Ticarət sahəsi 400 m² –dək olan qida və qeyri-qida məhsullarının ticarət köşkləri məkanları;[^1]
+5. Ticarət sahəsi 400 m² –dək olan qida və qeyri-qida məhsullarının ticarət köşkləri məkanları;[^2]
 6. Yeməkxanalar, bufetlər, qida qəbulu otaqları;
 7. Layihə institutlarının maket emalatxanaları, binaların mühəndis xidməti emalat-xanaları;
 8. Radio qovşaqlar; laboratoriyalar; qapalı televiziya sistemləri üçün otaqlar.
@@ -548,6 +547,10 @@ MÜNDƏRİCAT
 Əlavə 5. İdarə və təşkilatların zirzəmi və kürsülük mərtəbələrində yerləşdirilməsinə yol verilən otaqlarının siyahısı ................................................................................ | 26
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 08 sentyabr 2024-cü il tarixli 3-35/3-2-4/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409085324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2024-cü il)
+2. 12 dekabr 2024-cü il tarixli 3-35/3-2-8/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412125328, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 dekabr 2024-cü il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 08 sentyabr 2024-cü il tarixli 3-35/3-2-4/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409085324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2024-cü il) ilə “İdarə və təşkilatlar üçün binalar və otaqlar. Layihələndirmə normaları”nın Əlavə 5 - “İdarə və təşkilatların zirzəmi və kürsülük mərtəbələrində yerləşdirilməsinə yol verilən otaqlarının siyahısı”nın “1-ci yeraltı (zirzəmi) mərtəbələr:” hissəsinin 5-ci bəndində “ərzaq və qeyri-ərzaq mallarının” sözləri “qida və qeyri-qida məhsullarının” sözləri ilə əvəz edilmişdir.
+[^1]: 12 dekabr 2024-cü il tarixli 3-35/3-2-8/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412125328, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 dekabr 2024-cü il) ilə “İdarə və təşkilatlar üçün binalar və otaqlar. Layihələndirmə normaları”ın 1-ci hissəsinin üçüncü abzası yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Bu normaların tələbləri Prezident Administrasiyası, Nazirlər Kabineti, Milli Məclis, müdafiə, daxili işlər, xarici işlər nazirliklərinin, dövlət sərhəd, səfərbərlik, dövlət təhlükəsizliyi, xarici kəşfiyyat xidmətlərinin, səfirlik, dövlət arxivi, telekommunikasiya rabitəsi binalarının, həmçinin mobil (səyyar) binalarda yerləşmiş ofis otaqlarının layihələndirilməsinə şamil edilmir.
+[^2]: 08 sentyabr 2024-cü il tarixli 3-35/3-2-4/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202409085324, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2024-cü il) ilə “İdarə və təşkilatlar üçün binalar və otaqlar. Layihələndirmə normaları”nın Əlavə 5 - “İdarə və təşkilatların zirzəmi və kürsülük mərtəbələrində yerləşdirilməsinə yol verilən otaqlarının siyahısı”nın “1-ci yeraltı (zirzəmi) mərtəbələr:” hissəsinin 5-ci bəndində “ərzaq və qeyri-ərzaq mallarının” sözləri “qida və qeyri-qida məhsullarının” sözləri ilə əvəz edilmişdir.
