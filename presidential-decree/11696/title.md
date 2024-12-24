@@ -43,7 +43,7 @@ III. NAZİRLİYİN VƏZİFƏLƏRİ
 8.4-4. müvafiq sahədə əhalinin maarifləndirilməsi ilə bağlı tədbirlər görmək və bu tədbirlərin icrasının effektivliyinə nəzarəti təmin etmək;[^7]
 8.5. müvafiq sahədə qanunvericiliklə onun səlahiyyətlərinə aid edilmiş dövlət nəzarətini, o cümlədən səlahiyyətləri daxilində dövlət səhiyyə sisteminə daxil olan qurumların fəaliyyətinə, tibb təhsilinə, tibb sahəsində elmi tədqiqat işlərinə rəhbərliyi və nəzarəti, uşaqların icbari dispanserizasiyasının həyata keçirilməsinə nəzarəti, qeyri-dövlət tibb müəssisələrinin fəaliyyətinə nəzarəti və dövlət sanitariya-epidemioloji nəzarətini həyata keçirmək;[^8]
 8.5-1. uşaq hüquqlarının təmin edilməsi vəziyyətinə dair monitorinqlər aparılmasında iştirak etmək;
-8.5-2. Nazirliyin qanun əsasında müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq, uşaq hüquqlarının təmin edilməsi vəziyyətinə dair illik hesabat hazırlamaq;[^9]
+8.5-2. Nazirliyin qanun əsasında müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq, uşaq hüquqlarının təmin edilməsi vəziyyətinə dair illik məlumat hazırlamaq;[^9]
 8.5-3. icbari dispanserizasiyadan keçiriləcək və dispanserizasiyadan keçmiş uşaqların uçotu qaydasını müəyyən etmək;[^10]
 8.6. öz səlahiyyətləri daxilində ölkə ərazisinin karantin infeksiyalarının gətirilməsindən və yayılmasından, sağlamlıq üçün təhlükəli yeyinti məhsulları və istehlak mallarının (qida məhsulları istisna olmaqla) idxalından sanitariya mühafizəsini təmin etmək, bu sahədə gömrük orqanları ilə qarşılıqlı məlumat mübadiləsini həyata keçirmək;[^11]
 8.7. qanunvericiliyə uyğun olaraq gigiyenik sertifikatlaşdırma işinin aparılmasını təşkil etmək;
@@ -223,6 +223,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^8]: 26 sentyabr 2013-cü il tarixli 994 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8.5-ci bəndə “qeyri-dövlət” sözündən əvvəl “uşaqların icbari dispanserizasiyasının həyata keçirilməsinə nəzarəti,” sözləri əlavə edilmişdir.
     12 iyun 2021-ci il tarixli 1355 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.5-ci bəndindən “uşaqların icbari dispanserizasiyasının həyata keçirilməsinə nəzarəti,” sözləri çıxarılmışdır.
 [^9]: 4 sentyabr 2012-ci il tarixli 703 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”yə 8.5-1-ci və 8.5-2-ci yarımbəndlər əlavə edilmişdir.
+    24 dekabr 2024-cü il tarixli 263 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.5-2-ci bəndində “hesabat” sözü “məlumat” sözü ilə əvəz edilmişdir.
 [^10]: 26 sentyabr 2013-cü il 994 nömrəli tarixli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8.5-3-cü bənd əlavə edilmişdir.
     12 iyun 2021-ci il tarixli 1355 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.5-3-cü bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
