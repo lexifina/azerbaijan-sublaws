@@ -53,8 +53,8 @@ S İ Y A H I S I
 3.5. 1 nömrəli Respublika Psixiatriya Xəstəxanası
 3.6. 1 nömrəli Respublika Psixiatriya Xəstəxanası nəzdində Müalicə istehsalat Əmək Emalatxanası
 3.7. 2 nömrəli Ağdam rayonlararası Psixiatriya Xəstəxanası
-3.8. “Azərsutikinti” Xəstəxanası
-3.9. Neyrocərrahlıq Xəstəxanası
+3.8. Nizami Tibb Mərkəzi[^4]
+3.9. Respublika Neyrocərrahiyyə Xəstəxanası[^5]
 3.10. Respublika Dəri-Zöhrəvi Dispanseri
 3.11. Tibbi Reabilitasiya Xəstəxanası
 3.12. Psixi Sağlamlıq Mərkəzi
@@ -80,7 +80,8 @@ S İ Y A H I S I
 6.1. İnformatika və Statistika İdarəsi
 6.2. Səhiyyənin İnformasiyalaşdırılması Mərkəzi
 6.3. Xüsusi Tibbi Təchizat Bazası
-6.4. “İnnovasiya və Təchizat Mərkəzi” publik hüquqi şəxsi [^4]
+6.4. “İnnovasiya və Təchizat Mərkəzi” publik hüquqi şəxsi [^6]
+6.5. Yeni Klinika[^7]
 7. Bakı şəhəri üzrə
 7.1. Bakı Şəhər Baş Səhiyyə İdarəsi
 7.2. A.H.Kazımov adına 1 nömrəli Şəhər Poliklinikası
@@ -156,7 +157,7 @@ S İ Y A H I S I
 7.72. 2 nömrəli Uşaq Stomatoloji Poliklinikası
 7.73. 3 nömrəli Uşaq Stomatoloji Poliklinikası
 7.74. 4 nömrəli Uşaq Stomatoloji Poliklinikası
-7.75. Ə.D.Məlikov adına 6 nömrəli Birləşmiş Şəhər Xəstəxanası
+7.75. Ə.D.Məlikov adına Binəqədi Tibb Mərkəzi[^8]
 7.76. 7 nömrəli Birləşmiş Şəhər Xəstəxanası
 7.77. 9 nömrəli Birləşmiş Şəhər Xəstəxanası
 7.78. 10 nömrəli Birləşmiş Şəhər Xəstəxanası
@@ -179,9 +180,9 @@ S İ Y A H I S I
 7.95. 31 nömrəli Birləşmiş Şəhər Xəstəxanası
 7.96. 32 nömrəli Birləşmiş Şəhər Xəstəxanası
 7.97. Kliniki Tibbi Mərkəz
-7.98. M.Ə.Əfəndiyev adına 2 nömrəli Şəhər Klinik Xəstəxanası
-7.99. 3 nömrəli Şəhər Klinik Xəstəxanası
-7.100. 5 nömrəli Şəhər Klinik Xəstəxanası
+7.98. M.Ə.Əfəndiyev adına Xətai Tibb Mərkəzi[^9]
+7.99. Sabunçu Tibb Mərkəzi[^10]
+7.100. Nərimanov Tibb Mərkəzi[^11]
 7.101. 8 nömrəli Şəhər Xəstəxanası
 7.102. Uşaq Bərpa Müalicə Mərkəzi
 7.103. 4 nömrəli Birləşmiş Uşaq Xəstəxanası
@@ -314,7 +315,7 @@ Ayaq Qərvənd | Qarapirimli
 Gül Baharlı | Qarazeynallı
 Baharlı | Qəhrəmanbəyli
 Ballılar | Qızıllı
-Baş Güneypəyə[^5] | Qullar
+Baş Güneypəyə[^12] | Qullar
 Bəşirlər | Məmmədbağırlı
 Böyükbəyli | Mirəşelli
 Cavahirli | Mollalar
@@ -1053,8 +1054,8 @@ Ağcakənd | Qamışlı
 Bağlıpəyə | Lev
 Böyük İstisu | Mozqaraçanlı
 Cəmilli | Nadirxanlı
-Çaykənd | Narınclar[^6]
-Çərəkdar[^7] | Orta Şurtan
+Çaykənd | Narınclar[^13]
+Çərəkdar[^14] | Orta Şurtan
 Daşbulaq | Şaplar
 Dəmirçidam | Taxtabaşı
 Geşdək | Yanşaq
@@ -1752,6 +1753,7 @@ Balaca Həmyə | Qozağacı
 Beşdam | Sədan
 Eynibulaq | Tuğay
 Gilgilçay | Yanıq Ələz
+58.1-1. Siyəzən Rayon Mərkəzi Xəstəxanası[^15]
 59. Şamaxı rayonu üzrə
 59.1. Şamaxı Rayon Mərkəzi Xəstəxanası
 59.2. Göylər Dağ kənd sahə xəstəxanası
@@ -1770,7 +1772,7 @@ Böyük Xınıslı | Qonaqkənd
 Dağ Bağırlı | Məlhəm
 Dəmirçi | Mərzəndiyə
 Ərçiman | Nüydi
-Hacılı | Günəşli[^8]
+Hacılı | Günəşli[^16]
 İkinci Çağan | Şərədil
 Kələxana | Talışnuru
 Kərkənc
@@ -1906,7 +1908,7 @@ Düyərli | Qaynaq
 Güləbatlı | Səhləbad
 İlxıçılar | Şıxarx
 İsmayılbəyli | Ağkənd
-Umudlu[^9] | Zolgəran
+Umudlu[^17] | Zolgəran
 65. Tovuz rayonu üzrə
 65.1. Tovuz Rayon Mərkəzi Xəstəxanası
 65.2. Yanıqlı kənd sahə xəstəxanası
@@ -2065,7 +2067,7 @@ Keçikli | Yenikənd
 Kolluqışlaq | Yuxarı Yeməzli
 Qaradərə | Zəngilan
 Qarqulu | Zərnəli
-71-1. Ağdərə rayonu üzrə [^10]
+71-1. Ağdərə rayonu üzrə [^18]
 71-1.1. Kənd tibb məntəqələri:
 Baş Güneypəyə | Orta Güneypəyə
 Bəşirlər | Sırxavənd
@@ -2099,17 +2101,26 @@ Narınclar
 2. 22 aprel 2021-ci il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2021-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 408)
 3. 5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 11 avqust 2023-cü il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1258)
 4. 31 avqust 2023-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 sentyabr 2023-cü il, “Xalq” qəzeti, 2 sentyabr 2023-cü il, № 188, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1283)
-5. 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyul 2024-cü il, “Xalq” qəzeti, 28 iyul 2024-cü il, № 158)
+5. 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyul 2024-cü il, “Xalq” qəzeti, 28 iyul 2024-cü il, № 158, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 910)
+6. 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 dekabr 2024-cü il, , “Xalq” qəzeti, 29 dekabr 2024-cü il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1443)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 may 2020-ci il tarixli 170 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və 1-ci hissəsində “Bölmələrinin” sözü “Bölmələrini” sözü ilə əvəz edilmişdir.
 [^2]: 14 may 2020-ci il tarixli 170 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrinin İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın adında “Bölmələrinin” sözü “Bölmələrini” sözü ilə əvəz edilmişdir.
 [^3]: 14 may 2020-ci il tarixli 170 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrinin İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 1.1-ci bənddə “B.Ə.Eyvazov adına Elmi-Tədqiqat Hematologiya və Transfuziologiya İnstitutu” sözləri “Milli Hematologiya və Transfuziologiya Mərkəzi” sözləri ilə əvəz edilmişdir.
     5 avqust 2023-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 1-ci hissəsi və 2.1-ci bəndi ləğv edilmişdir.
-[^4]: 31 avqust 2023-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”na yeni məzmunda 6.4-cü bənd əlavə edilmişdir.
-[^5]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 10.22-ci bənddən “Baş Güneypəyə”, “Bəşirlər”, “Orta Güneypəyə”, “Xatonbəyli”, “Sırxavənd”, “Yeni Qaralar” sözləri çıxarılmışdır.
-[^6]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 36.10-cu bəndindən “Narınclar” sözləri çıxarılmışdır.
-[^7]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 36.10-cu bəndindən “Çərəkdar” sözü çıxarılmışdır.
-[^8]: 22 aprel 2021-ci il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 59.4-cü bəndində “Saqiyan” sözü “Günəşli” sözü ilə əvəz edilmişdir.
-[^9]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 64.6-cı bəndindən isə “Umudlu” və “Şıxarx” sözləri çıxarılmışdır.
-[^10]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”na yeni məzmunda 71-1-ci bənd əlavə edilmişdir.
+[^4]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 3.8-ci bənddə “Azərsutikinti” Xəstəxanası” sözləri “Nizami Tibb Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^5]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 3.9-cu bənddə “Neyrocərrahlıq” sözü “Respublika Neyrocərrahiyyə” sözləri ilə əvəz edilmişdir.
+[^6]: 31 avqust 2023-cü il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”na yeni məzmunda 6.4-cü bənd əlavə edilmişdir.
+[^7]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”na yeni məzmunda 6.5-ci bənd əlavə edilmişdir.
+[^8]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 7.75-ci bənddə “6 nömrəli Birləşmiş Şəhər Xəstəxanası” sözləri “Binəqədi Tibb Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^9]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 7.98-ci bənddə “2 nömrəli Şəhər Klinik Xəstəxanası” sözləri “Xətai Tibb Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^10]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 7.99-cu bənddə “3 nömrəli Şəhər Klinik Xəstəxanası” sözləri “Sabunçu Tibb Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^11]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 7.100-cü bənddə “5 nömrəli Şəhər Klinik Xəstəxanası” sözləri “Nərimanov Tibb Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^12]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 10.22-ci bənddən “Baş Güneypəyə”, “Bəşirlər”, “Orta Güneypəyə”, “Xatonbəyli”, “Sırxavənd”, “Yeni Qaralar” sözləri çıxarılmışdır.
+[^13]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 36.10-cu bəndindən “Narınclar” sözləri çıxarılmışdır.
+[^14]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 36.10-cu bəndindən “Çərəkdar” sözü çıxarılmışdır.
+[^15]: 25 dekabr 2024-cü il tarixli 538 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”na yeni məzmunda 58.1-1-ci bənd əlavə edilmişdir.
+[^16]: 22 aprel 2021-ci il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 59.4-cü bəndində “Saqiyan” sözü “Günəşli” sözü ilə əvəz edilmişdir.
+[^17]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”nın 64.6-cı bəndindən isə “Umudlu” və “Şıxarx” sözləri çıxarılmışdır.
+[^18]: 20 iyul 2024-cü il tarixli 349 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” publik hüquqi şəxsin tabeliyindəki tibb müəssisələrinin Siyahısı”na yeni məzmunda 71-1-ci bənd əlavə edilmişdir.
