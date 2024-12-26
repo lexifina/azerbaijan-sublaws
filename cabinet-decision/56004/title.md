@@ -34,7 +34,7 @@ QAYDASI
 3. Sertifikatlaşdırmanın keçirilməsi
 3.1. Sertifikatlaşdırma iki mərhələdən (test imtahanı və müsahibə) ibarət olmaqla və videoçəkiliş təmin edilməklə keçirilir.
 3.2. Sertifikatlaşdırmanın keçirilməsi yerini və vaxtını Nazirlik müəyyən edir və altsistemdə yerləşdirir. Sertifikatlaşdırma təhsilverənlərin tədris apardığı dildə keçirilir.
-3.3. Nazirlik yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin yerli bölmələri altsistemdə sertifikatlaşdırmada iştirak edəcək təhsilverənlərin qeydiyyatını aparır və həmin təhsilverənlərin müəyyənləşdirilmiş vaxtda sertifikatlaşdırmada iştirakını təmin edirlər.
+3.3. Nazirlik yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin yerli bölmələri və Naxçıvan Muxtar Respublikasının Təhsil Nazirliyi altsistemdə sertifikatlaşdırmada iştirak edəcək təhsilverənlərin qeydiyyatını aparır və həmin təhsilverənlərin müəyyənləşdirilmiş vaxtda sertifikatlaşdırmada iştirakını təmin edirlər.[^1]
 3.4. Qeydiyyatdan keçmiş hər bir təhsilverən üçün altsistemdə “Şəxsi kabinet” açılır və kabinetin şifrəsi təhsilverənin əlaqə vasitələrinə (mobil telefonuna və ya elektron poçt ünvanına) göndərilir. Təhsilverənlər sertifikatlaşdırma ilə bağlı məlumatları (sertifikatlaşdırmanın keçirilmə vaxtı və yeri, yaddaş kitabçası və s.) “Şəxsi kabinet” vasitəsilə əldə edirlər. Sertifikatlaşdırmanın keçirilməsinə ən azı 1 (bir) ay qalmış onun vaxtı və yeri barədə bildiriş “Şəxsi kabinet”ə göndərilir. Təhsilverən sertifikatlaşdırmaya yalnız şəxsiyyət vəsiqəsi təqdim etdikdə buraxılır.
 3.5. Sertifikatlaşdırma zamanı qadağan olunan hərəkətlərin, habelə gətirilməsi qadağan edilən əşyaların siyahısı Sertifikatlaşdırma Şurası tərəfindən təsdiq olunaraq yaddaş kitabçasına daxil edilir və namizədin “Şəxsi kabineti”nə göndərilir.
 3.6. Təhsilverən yaddaş kitabçasında müəyyən edilmiş tələbləri pozduqda, bu barədə akt tərtib edilir və həmin şəxs sertifikatlaşdırmadan kənarlaşdırılır. Müvafiq pozuntular sertifikatlaşdırma başa çatdıqdan sonra videomüşahidə kameralarının məlumatları əsasında aşkar edilərsə, həmin təhsilverənin sertifikatlaşdırma nəticələri Sertifikatlaşdırma Şurası tərəfindən ləğv edilir.
@@ -56,9 +56,9 @@ QAYDASI
 3.19. Sertifikatlaşdırmanın test imtahanı və müsahibə mərhələlərində bu Qaydanın müvafiq olaraq 3.13-cü və 3.17-ci bəndlərində göstərilən minimal balları toplamış təhsilverənlər sertifikatlaşdırmadan keçmiş hesab olunurlar.
 3.20. Sertifikatlaşdırmanın nəticələri ilə razılaşmayan təhsilverənlər məhkəməyə və (və ya) nəticənin onun “Şəxsi kabinet”inə göndərildiyi tarixdən 30 (otuz) iş günü müddətində inzibati qaydada Nazirliyə şikayət verə bilərlər. Nazirlik təhsilverənin şikayətinə onun iştirakı ilə “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa uyğun baxır.
 4. Sertifikatlaşdırmanın nəticələri
-4.1. Sertifikatlaşdırma Şurasının təqdim etdiyi sertifikatlaşdırmanın nəticələri barədə məlumat əsasında Nazirlik sertifikatlaşdırmadan keçən və keçməyən təhsilverənlərin siyahısını hazırlayaraq Nazirlik yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinə göndərir.
+4.1. Sertifikatlaşdırma Şurasının təqdim etdiyi sertifikatlaşdırmanın nəticələri barədə məlumat əsasında Nazirlik sertifikatlaşdırmadan keçən və keçməyən təhsilverənlərin siyahısını hazırlayaraq Nazirlik yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinə və Naxçıvan Muxtar Respublikasının Təhsil Nazirliyinə göndərir.[^2]
 4.2. Sertifikatlaşdırmadan keçmiş təhsilverənlərə “Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi”ndə “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun olaraq elektron sənəd formasında yaradılan sertifikat verilir. Sertifikat sertifikatlaşdırmanın nəticələri elan olunduqdan sonra 5 (beş) iş günü müddətində hazırlanır.
-4.3. Sertifikatın həqiqiliyi “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq yoxlanıla bilər.
+4.3. Sertifikatın həqiqiliyi ““Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq yoxlanıla bilər.
 4.4. Sertifikat Sertifikatlaşdırma Şurasının sədrinin elektron imzası ilə təsdiq edilir.
 4.5. Sertifikat təhsilverən üçün açılmış “Şəxsi kabinet”də yerləşdirilir.
 4.6. Sertifikatda aşağıdakı məlumatlar əks olunmalıdır:
@@ -77,3 +77,9 @@ QAYDASI
 5.2. Üzrlü səbəblərdən sertifikatlaşdırmada iştirak etməyən və ya sertifikatlaşdırmadan keçməyən təhsilverənlər 1 (bir) il müddətində iş yeri saxlanılmaqla təkrar sertifikatlaşdırmada iştirak etmək hüququna malikdirlər.
 5.3. Təkrar sertifikatlaşdırmada iştirak etməyən və ya bu Qayda ilə müəyyən olunmuş keçid balını toplaya bilməyən təhsilverənlər sertifikatlaşdırmadan keçməmiş hesab olunurlar.
 5.4. Təkrar sertifikatlaşdırmadan keçməyən təhsilverənlərlə bağlanılmış əmək müqaviləsi 1 (bir) ay müddətində Azərbaycan Respublikası Əmək Məcəlləsinin 70-ci maddəsinin “c” bəndinə müvafiq olaraq işəgötürən tərəfindən ləğv edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 dekabr 2024-cü il tarixli 543 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2024-cü il, , “Xalq” qəzeti, 29 dekabr 2024-cü il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1448)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 dekabr 2024-cü il tarixli 543 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət məktəbəqədər təhsil müəssisələrində işləyən təhsilverənlərin sertifikatlaşdırma Qaydası”nın 3.3-cü bəndə “yerli bölmələri” sözlərindən sonra “və Naxçıvan Muxtar Respublikasının Təhsil Nazirliyi” sözləri əlavə edilmişdir.
+[^2]: 26 dekabr 2024-cü il tarixli 543 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət məktəbəqədər təhsil müəssisələrində işləyən təhsilverənlərin sertifikatlaşdırma Qaydası”nın 4.1-ci bəndə “Agentliyinə” sözündən sonra “və Naxçıvan Muxtar Respublikasının Təhsil Nazirliyinə” sözləri əlavə edilmişdir.
