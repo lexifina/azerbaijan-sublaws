@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə məlumat göndərilməli olan lisenziyaların və icazələrin Siyahısı”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2019-cu il 22 oktyabr tarixli 1686-VQD nömrəli Qanununun tətbiqi və “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının 2016-cı il 15 mart tarixli 176-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 20 aprel tarixli 866 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 29 noyabr tarixli 866 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -45,11 +44,13 @@ SİYAHISI
 2.27. investisiya təşviqi sənədi;
 2.28. malın mənşə ölkəsini təsdiq edən sertifikat;
 2.29. mədəni sərvətlərin ixracına mədəni sərvətin mühafizə şəhadətnaməsi;
-2.30. sərgi, qastrol səfərləri, bərpa işləri, təqdimat, beynəlxalq mədəniyyət tədbirlərinin keçirilməsi ilə əlaqədar Azərbaycan Respublikasının milli mədəniyyət əmlakının Dövlət Siyahısına daxil edilmiş mədəni sərvətlərin müvəqqəti ixracına mədəni sərvətin mühafizə şəhadətnaməsi.
+2.30. sərgi, qastrol səfərləri, bərpa işləri, təqdimat, beynəlxalq mədəniyyət tədbirlərinin keçirilməsi ilə əlaqədar Azərbaycan Respublikasının milli mədəniyyət əmlakının Dövlət Siyahısına daxil edilmiş mədəni sərvətlərin müvəqqəti ixracına mədəni sərvətin mühafizə şəhadətnaməsi;
+2.31. tütün məmulatının idxalını və istehsalını həyata keçirən sahibkarlıq subyektlərinin Reyestrindən çıxarış.[^5]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 aprel 2023-cü il tarixli 104 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 13 aprel 2023-cü il, “Xalq” qəzeti, 15 aprel 2023-cü il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 575)
 2. 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 75)
 3. 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 may 2024-cü il, “Xalq” qəzeti, 14 may 2024-cü il, № 99, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 586)
+4. 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2024-cü il, “Azərbaycan” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1460)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 aprel 2023-cü il tarixli 104 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə məlumat göndərilməli olan lisenziyaların və icazələrin Siyahısı”nın 1.1-1.3-cü bəndləri müvafiq olaraq 1.2-1.4-cü bəndlər hesab edilmişdir və həmin Siyahıya yeni məzmunda 1.1-ci bənd əlavə edilmişdir.
@@ -60,3 +61,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 12 yanvar 2024-cü il tarixli 8 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə məlumat göndərilməli olan lisenziyaların və icazələrin Siyahısı”nın 2.22-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.22. qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınmasına dair reyestrdən çıxarış;
+[^5]: 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə Azərbaycan Respublikasının Dövlət Gömrük Komitəsinə məlumat göndərilməli olan lisenziyaların və icazələrin Siyahısı”nın 2.30-cu bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və həmin Siyahıya yeni məzmunda 2.31-ci bənd əlavə edilmişdir.
