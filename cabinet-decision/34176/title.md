@@ -31,7 +31,7 @@ SİYAHISI
 20. Elektrik enerjisinin ötürülməsinə icazə. [^5]
 21. Elektrik enerjisinin paylanmasına icazə.
 22. Elektrik enerjisinin ixrac və idxal edilməsinə icazə.
-23. Müvafiq icra hakimiyyəti orqanı tərəfindən müəyyən edilən güc həddindən yuxarı elektrik qurğularının istismara buraxılış aktı.
+23. 200 kVt-dan yuxarı elektrik qurğularının istismara buraxılış aktı. [^6]
 24. Qazın istehsalına və təbii qazın emalına icazə.
 25. Qazın nəqli üçün icazə.
 26. Qazın paylanmasına icazə.
@@ -44,7 +44,7 @@ SİYAHISI
 33. Əcnəbilərin və vətəndaşlığı olmayan şəxslərin Azərbaycan Respublikasının ərazisində haqqı ödənilən əmək fəaliyyəti ilə məşğul olmaları üçün iş icazəsi.
 34. İdman mərc oyunlarının həyata keçirilməsi məqsədi ilə hüquqi şəxsin akkreditasiyası haqqında qərar.
 35. Xüsusi iqtisadi zonanın qeydiyyat şəhadətnaməsi.
-36. Qiymətli metallardan hazırlanmış məhsulların, o cümlədən zərgərlik və digər məişət məmulatlarının dövlət əyar damğası. [^6]
+36. Qiymətli metallardan hazırlanmış məhsulların, o cümlədən zərgərlik və digər məişət məmulatlarının dövlət əyar damğası. [^7]
 37. Sənaye parkının qeydiyyat şəhadətnaməsi.
 38. Texnologiyalar parkının qeydiyyat şəhadətnaməsi.
 39. Texnoloji biznes inkubatorunun qeydiyyat şəhadətnaməsi.
@@ -56,7 +56,7 @@ SİYAHISI
 45. Tikinti obyektinin istismarına icazə.
 46. Audiovizual əsərin, fonoqramın, kompüter proqramının, məlumat toplusunun, kitabın nüsxələrinə verilən nəzarət markası.
 47. Səyyar (mövsümi) ticarət və xidmət yerlərinin müəyyən edilməsinə görə icazə.
-48. Tütün məmulatının idxalını və istehsalını həyata keçirən sahibkarlıq subyektlərinin Reyestrindən çıxarış.[^7]
+48. Tütün məmulatının idxalını və istehsalını həyata keçirən sahibkarlıq subyektlərinin Reyestrindən çıxarış.[^8]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 noyabr 2018-ci il tarixli 489 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 noyabr 2018-ci il, № 261, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2439)
 2. 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 iyun 2021-ci il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 533)
@@ -82,5 +82,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     15. Qida təhlükəsizliyi sertifikatı, qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınmasına dair reyestrdən çıxarış.
 [^4]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 16-cı hissəsində “qeydiyyat vəsiqəsi” sözləri “vəsiqə” sözü ilə əvəz edilmişdir.
 [^5]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 20-ci hissəsində “nəqlinə” sözü “ötürülməsinə” sözü ilə əvəz edilmişdir.
-[^6]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 36-cı hissəsindən “məhsulların, o cümlədən” sözləri çıxarılmışdır.
-[^7]: 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”na yeni məzmunda 48-ci hissə əlavə edilmişdir.
+[^6]: 29 dekabr 2024-cü il tarixli 556 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 23-cü hissəsində “Müvafiq icra hakimiyyəti orqanı tərəfindən müəyyən edilən güc həddindən” sözləri “200 kVt-dan” sözləri ilə əvəz edilmişdir.
+[^7]: 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 36-cı hissəsindən “məhsulların, o cümlədən” sözləri çıxarılmışdır.
+[^8]: 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”na yeni məzmunda 48-ci hissə əlavə edilmişdir.
