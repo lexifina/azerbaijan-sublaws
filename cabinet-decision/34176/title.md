@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının 2016-cı il 15 mart tarixli 176-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 20 aprel tarixli 866 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -64,6 +63,8 @@ SİYAHISI
 4. 12 yanvar 2024-cü il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 77)
 5. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 6. 7 may 2024-cü il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 may 2024-cü il, “Xalq” qəzeti, 14 may 2024-cü il, № 99, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 586)
+7. 29 dekabr 2024-cü il tarixli 555 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2024-cü il, “Azərbaycan” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1460)
+8. 29 dekabr 2024-cü il tarixli 556 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2024-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1461)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2021-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Verildiyi, dayandırıldığı, bərpa və ya ləğv edildiyi barədə vergi orqanlarına məlumat göndərilməli olan icazələrin Siyahısı”nın 9-cu hissəsində “dövlətlərin” sözü “dövlətlərdə qeydiyyatda olan” sözləri ilə əvəz edilmişdir.
