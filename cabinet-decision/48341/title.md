@@ -8,9 +8,16 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Müqavilənin yerinə yetirilməsinin təminatının qüvvədəolma müddəti satınalma müqaviləsinin yerinə yetirilməsi müddətindən (tələb olunduğu halda texniki təminat müddəti daxil olmaqla) 30 bank günü çox olmalıdır.”;
 2.3. 14.2-ci bənd aşağıdakı redaksiyada verilsin;
 “14.2. Müqavilə Sifarişçi və İcraçı tərəfindən imzalandığı andan qüvvəyə minir. Tenderin əsas şərtlər toplusunda müqavilənin Sifarişçinin yuxarı idarəetmə orqanı tərəfindən təsdiq olunması nəzərdə tutulmuşdursa, müqavilə həmin orqanın təsdiqinədək qüvvəyə minmir. Yuxarı idarəetmə orqanı təqdim olunmuş satınalma müqaviləsini 5 bank günündən gec olmayaraq təsdiq edir.”.
-2.4. 24.2-ci bəndin üçüncü abzasının birinci cümləsində “10 gün” sözləri “sonrakı 10 bank günü” sözləri ilə əvəz edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 18 mart tarixli 107 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 3, maddə 541) ilə təsdiq edilmiş “Azərbaycan Respublikası Mülki Məcəlləsinin 422-ci maddəsində nəzərdə tutulmuş halların satınalma müqaviləsinə təsirinin qiymətləndirilməsi Qaydası”nın 2.3-cü bəndində “20” rəqəmləri “10” rəqəmləri ilə əvəz edilsin.
+2.4. 24.2-ci bəndin üçüncü abzasının birinci cümləsində “10 gün” sözləri “sonrakı 10 bank günü” sözləri ilə əvəz edilsin.[^1]
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 18 mart tarixli 107 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 3, maddə 541) ilə təsdiq edilmiş “Azərbaycan Respublikası Mülki Məcəlləsinin 422-ci maddəsində nəzərdə tutulmuş halların satınalma müqaviləsinə təsirinin qiymətləndirilməsi Qaydası”nın 2.3-cü bəndində “20” rəqəmləri “10” rəqəmləri ilə əvəz edilsin. [^2]
 Əli ƏSƏDOV,
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 oktyabr 2021-ci il
 № 293
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 yanvar 2024-cü il, “Xalq” qəzeti, 10 yanvar 2024-ci il, № 3)
+2. 11 yanvar 2024-cü il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 yanvar 2024-cü il, “Xalq” qəzeti, 14 yanvar 2024-cü il, № 7, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 72)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 dekabr 2023-cü il tarixli 502 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 11 yanvar 2024-cü il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
