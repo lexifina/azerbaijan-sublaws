@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Dövlət Turizm Agentliyinin fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
 1. “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. “Azərbaycan Respublikası Dövlət Turizm Agentliyinin strukturu” təsdiq edilsin (əlavə olunur).
-3. Azərbaycan Respublikası Dövlət Turizm Agentliyinin işçilərinin say həddi cəmi 151 ştat vahidi olmaqla, Agentliyin Aparatı üzrə 63 ştat vahidi, regional turizm idarələri üzrə 88 ştat vahidi müəyyən edilsin.[^1]
+3. Azərbaycan Respublikası Dövlət Turizm Agentliyinin işçilərinin say həddi cəmi 156 ştat vahidi olmaqla, Agentliyin Aparatı üzrə 68 ştat vahidi, regional turizm idarələri üzrə 88 ştat vahidi müəyyən edilsin.[^1]
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -164,13 +164,15 @@ STRUKTURU
 4. 24 sentyabr 2020-ci il tarixli 1164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 25 sentyabr 2020-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №9, maddə 1154)
 5. 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 19 fevral 2022-ci il, № 38, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 2, maddə 113)
 6. 8 fevral 2023-cü il tarixli 2035 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 fevral 2023-cü il, “Xalq” qəzeti, 9 fevral 2023-cü il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 243)
-7. 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163)
+7. 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 938)
+8. 27 dekabr 2024-cü il tarixli 267 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2024-cü il, “Xalq” qəzeti, 28 dekabr 2024-cü il, № 288, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1373)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 oktyabr 2019-cu il tarixli 841 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “55” rəqəmi “63” rəqəmi ilə əvəz edilmişdir.
     8 fevral 2023-cü il tarixli 2035 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3. Azərbaycan Respublikası Dövlət Turizm Agentliyi Aparatının işçilərinin say həddi 63 ştat vahidi müəyyən edilsin.
+    27 dekabr 2024-cü il tarixli 267 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “151” rəqəmləri “156” rəqəmləri ilə, “63” rəqəmləri “68” rəqəmləri ilə əvəz edilmişdir.
 [^2]: 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 1.1-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.1. Azərbaycan Respublikasının Dövlət Turizm Agentliyi (bundan sonra – Agentlik) turizm sahəsində, habelə tabeliyindəki dövlət qoruqlarının (bundan sonra – Qoruqlar) ərazilərində yerləşən tarix və mədəniyyət abidələrinin qorunması sahəsində (bundan sonra – müvafiq sahə) dövlət siyasətini və tənzimləməsini həyata keçirən mərkəzi icra hakimiyyəti orqanıdır.
