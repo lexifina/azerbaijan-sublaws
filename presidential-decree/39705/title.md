@@ -3,13 +3,13 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, sahibkarlığın inkişafına dəstək mexanizminin təkmilləşdirilməsi, qeyri-neft sektorunda innovativ texnologiyalara əsaslanan yeni istehsal, emal və infrastruktur müəssisələrinin yaradılması, ixrac əməliyyatlarının maliyyələşdirilməsi, real sektora investisiya qoyuluşlarının sürətləndirilməsi və özəl sektorda fəaliyyət göstərən təsərrüfat subyektlərinin maliyyə resurslarına çıxış imkanlarının genişləndirilməsi məqsədi ilə qərara alıram:
 1. Azərbaycan Respublikasının Sahibkarlığa Kömək Milli Fondu ləğv edilsin.
 2. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu publik hüquqi şəxs təsis edilsin.
-3. “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi” təsdiq edilsin (əlavə olunur).
-4. “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaitindən istifadə Qaydası” təsdiq edilsin (əlavə olunur).[^1]
+3. “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi” təsdiq edilsin (əlavə olunur). [^1]
+4. “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaitindən istifadə Qaydası” təsdiq edilsin (əlavə olunur).[^2]
 5. Müəyyən edilsin ki:
 5.1. Azərbaycan Respublikası Sahibkarlığa Kömək Milli Fondunun Azərbaycan Respublikası Prezidentinin 2009-cu il 7 oktyabr tarixli 162 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikası Sahibkarlığa Kömək Milli Fondunun vəsaitlərinin istifadəsi Qaydaları”na uyğun olaraq göstərdiyi fəaliyyətdən irəli gələn hüquq və öhdəlikləri, o cümlədən güzəştli kreditlərdən istifadə şərtləri haqqında müvəkkil kredit təşkilatları ilə bağlanmış müqavilələr üzrə hüquqlar (müvafiq sənədlərin, məlumatların alınması və s.), verdiyi güzəştli kreditlərdən irəli gələn tələb hüququ, müvəkkil kredit təşkilatlarına müəyyən edilmiş limitlər üzrə vəsaitin ayrılmasına, eləcə də Azərbaycan Respublikası Sahibkarlığa Kömək Milli Fondu tərəfindən maliyyələşdirilməsi barədə qərar qəbul edilmiş sahibkarlıq subyektlərinin investisiya layihələrinə güzəştli kredit ayrılmasına dair öhdəliklər Azərbaycan Respublikasının Sahibkarlığın İnkişafı Fondu publik hüquqi şəxsə (bundan sonra – Fond) keçir;
 5.2. Fondun fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün ictimai əsaslarla fəaliyyət göstərən 9 nəfərdən ibarət Müşahidə Şurası yaradılır;
 5.3. Müşahidə Şurasının 5 (beş) üzvünü Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, 4 (dörd) üzvünü isə aşağıdakı dövlət qurumları (hər qurumdan bir nəfər olmaqla) təyin edirlər:
-5.3.1. Azərbaycan Respublikasının Mərkəzi Bankı; [^2]
+5.3.1. Azərbaycan Respublikasının Mərkəzi Bankı; [^3]
 5.3.2. Azərbaycan Respublikasının Maliyyə Nazirliyi;
 5.3.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi;
 5.3.4. Azərbaycan Respublikasının Dövlət Turizm Agentliyi;
@@ -53,37 +53,37 @@ NİZAMNAMƏSİ
 1.2. Fond Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, digər normativ hüquqi aktları rəhbər tutur.
 1.3. Fond öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət və yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Fond ümumdövlət və ictimai əhəmiyyət daşıyan fəaliyyətlə məşğul olur. Fond bu Nizamnamədə qarşıya qoyulmuş məqsədlərə nail olmaq üçün sahibkarlıq fəaliyyəti ilə məşğul ola bilər.
-1.5. Fondun müstəqil balansı, əmlakı, xəzinə və bank hesabları, öz adı həkk olunmuş möhürü, müvafiq ştampları blankları və loqotipi (emblemi) vardır. [^3]
+1.5. Fondun müstəqil balansı, əmlakı, xəzinə və bank hesabları, öz adı həkk olunmuş möhürü, müvafiq ştampları blankları və loqotipi (emblemi) vardır. [^4]
 1.6. Qanuna uyğun olaraq, Fondun əqdlər bağlamaq, öz adından əmlak və qeyri-əmlak hüquqları əldə etmək və həyata keçirmək hüququ, həmçinin vəzifələri vardır. Fond məhkəmədə iddiaçı və ya cavabdeh qismində çıxış edə bilər.
 1.7. Fond Bakı şəhərində yerləşir.
 2. Fondun fəaliyyətinin məqsədi və istiqamətləri
 2.1. Fondun fəaliyyətinin məqsədi Azərbaycan Respublikasında sahibkarlığın inkişafına maliyyə dəstəyi verməkdən ibarətdir. Fond bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərini həyata keçirərkən qabaqcıl beynəlxalq təcrübə və standartları əsas götürür.
 2.2. Fondun fəaliyyət istiqamətləri aşağıdakılardır:
 2.2.1. Azərbaycan Respublikasının sosial-iqtisadi inkişafının prioritet istiqamətləri üzrə sahibkarlıq subyektlərinin investisiya layihələrini güzəştli kredit vəsaiti hesabına maliyyələşdirmək;
-2.2.1-1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən hallarda və qaydada sahibkarlıq subyektlərinin manatla aldıqları kreditlərə zəmanət və faiz subsidiyası vermək; [^4]
+2.2.1-1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən hallarda və qaydada sahibkarlıq subyektlərinin manatla aldıqları kreditlərə zəmanət və faiz subsidiyası vermək; [^5]
 2.2.1-2. sahibkarlığın inkişafına dəstək sahəsində proqramların (o cümlədən dövlət proqramlarının) hazırlanmasında, həyata keçirilməsində və maliyyələşdirilməsində iştirak etmək;
 2.2.2. müasir texnologiyalara əsaslanan investisiya layihələri üzrə qabaqcıl beynəlxalq təcrübənin öyrənilməsi məqsədilə müvafiq təhlil və araşdırmalar aparmaq;
 2.2.3. sahibkarların yeni bazarlara çıxış imkanlarını öyrənmək və əldə olunan beynəlxalq təcrübəni sahibkarlara çatdırmaq, maarifləndirmə işləri aparmaq və onlara məsləhət xidmətləri göstərmək.
 3. Fondun hüquq və vəzifələri
 3.1. Bu Nizamnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq, Fondun vəzifələri aşağıdakılardır:
 3.1.1. Fondun vəsaiti hesabına Azərbaycan Respublikasının sosial-iqtisadi inkişafının prioritet istiqamətləri üzrə sahibkarlıq subyektlərinin investisiya layihələrini maliyyələşdirmək;
-3.1.1-1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən hallarda və qaydada sahibkarlıq subyektlərinin manatla aldıqları kreditlərə zəmanət və faiz subsidiyası vermək;[^5]
-3.1.2. Fonda maliyyə ehtiyatlarının cəlb olunması üçün tədbirlər görmək, o cümlədən maliyyə bazarlarından kreditlərin cəlb olunması barədə danışıqlar aparmaq və təkliflər vermək; [^6]
+3.1.1-1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən hallarda və qaydada sahibkarlıq subyektlərinin manatla aldıqları kreditlərə zəmanət və faiz subsidiyası vermək;[^6]
+3.1.2. Fonda maliyyə ehtiyatlarının cəlb olunması üçün tədbirlər görmək, o cümlədən maliyyə bazarlarından kreditlərin cəlb olunması barədə danışıqlar aparmaq və təkliflər vermək; [^7]
 3.1.3. Fonda sahibkarlıq subyektlərinin maliyyələşdirilməsi üçün verilmiş vəsaitdən səmərəli və təyinatı üzrə istifadəni təmin etmək;
-3.1.4. Fonda təqdim olunan investisiya layihələrinin ekspertizasını həyata keçirmək;[^7]
+3.1.4. Fonda təqdim olunan investisiya layihələrinin ekspertizasını həyata keçirmək;[^8]
 3.1.5. sahibkarlığın inkişafına yönəldilmiş dövlət proqramlarından irəli gələn investisiya layihələrinin maliyyələşdirilməsinə üstünlük vermək;
 3.1.6. sahibkarlığın inkişafını, yeni iş yerlərinin yaradılmasını təmin edən sahəvi və regional proqramların işlənib hazırlanmasında və həyata keçirilməsində iştirak etmək;
-3.1.7. Fonda təqdim olunan investisiya layihələrinin tərtib olunmasına dair minimal tələbləri və investisiya layihələrinin qiymətləndirilmə meyarlarını müəyyən etmək; [^8]
+3.1.7. Fonda təqdim olunan investisiya layihələrinin tərtib olunmasına dair minimal tələbləri və investisiya layihələrinin qiymətləndirilmə meyarlarını müəyyən etmək; [^9]
 3.1.8. kreditlərdən öz təyinatına uyğun istifadə olunmasına nəzarət etmək məqsədilə monitorinqlərin keçirilməsi qaydasını müəyyən etmək;
 3.1.9. sahibkarlıq subyektlərinə zəruri hüquqi, iqtisadi və digər məlumatların toplanmasında və yayılmasında, bazar konyunkturunun öyrənilməsində, sahibkarlıq fəaliyyəti ilə bağlı proqramların və investisiya layihələrinin işlənib hazırlanmasında kömək etmək;
-3.1.9-1. iqtisadiyyatın sahələri üzrə beynəlxalq təcrübəni öyrənmək, müvafiq təhlil və araşdırmalar aparmaq;[^9]
-3.1.10. sahibkarlıq subyektləri üçün kadrların hazırlanmasına və onların ixtisasının artırılmasına dəstək vermək; [^10]
+3.1.9-1. iqtisadiyyatın sahələri üzrə beynəlxalq təcrübəni öyrənmək, müvafiq təhlil və araşdırmalar aparmaq;[^10]
+3.1.10. sahibkarlıq subyektləri üçün kadrların hazırlanmasına və onların ixtisasının artırılmasına dəstək vermək; [^11]
 3.1.11. sahibkarlıq subyektlərinin xarici iqtisadi fəaliyyətinin genişləndirilməsinə kömək etmək;
 3.1.12. ölkədə sahibkarlığın bazar infrastrukturunun formalaşmasına və inkişafına kömək göstərmək;
 3.1.13. sahibkarlıq subyektləri üçün zəruri elmi-texniki biliklərin və yeniliklərin təbliğinə kömək etmək;
 3.1.14. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər vəzifələri həyata keçirmək.
 3.2. Öz vəzifələrini yerinə yetirmək üçün Fondun aşağıdakı hüquqları vardır:
-3.2.1. Fonda maliyyə ehtiyatlarının cəlb olunması üçün tədbirlər görmək, o cümlədən maliyyə bazarlarından kreditlərin cəlb olunması barədə danışıqlar aparmaq, təkliflər vermək, bu məqsədlə əqdlər bağlamaq və könüllü ianə, yardım, qrant almaq;[^11]
+3.2.1. Fonda maliyyə ehtiyatlarının cəlb olunması üçün tədbirlər görmək, o cümlədən maliyyə bazarlarından kreditlərin cəlb olunması barədə danışıqlar aparmaq, təkliflər vermək, bu məqsədlə əqdlər bağlamaq və könüllü ianə, yardım, qrant almaq;[^12]
 3.2.2. Fondun fəaliyyət istiqamətlərinə uyğun olaraq, Azərbaycan Respublikasında və xarici ölkələrdə hüquqi və fiziki şəxslərlə işgüzar münasibətlər yaratmaq;
 3.2.3. sərəncamında olan əmlakdan istifadə etmək;
 3.2.4. sahibkarlıq fəaliyyəti ilə bağlı beynəlxalq konfranslar, simpoziumlar və digər tədbirlər təşkil etmək, Azərbaycan Respublikasında və xaricdə keçirilən belə tədbirlərdə iştirak etmək;
@@ -105,7 +105,7 @@ NİZAMNAMƏSİ
 4.3. Şura sədr daxil olmaqla 9 (doqquz) üzvdən ibarət tərkibdə təşkil edilir.
 4.4. Şuranın 5 (beş) üzvünü Nazirlik təyin edir.
 4.5. Şuranın 4 (dörd) üzvünü aşağıdakı dövlət qurumları (hər qurumdan bir nəfər olmaqla) təyin edirlər:
-4.5.1. Azərbaycan Respublikasının Mərkəzi Bankı; [^12]
+4.5.1. Azərbaycan Respublikasının Mərkəzi Bankı; [^13]
 4.5.2. Azərbaycan Respublikasının Maliyyə Nazirliyi;
 4.5.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi;
 4.5.4. Azərbaycan Respublikasının Dövlət Turizm Agentliyi.
@@ -119,27 +119,27 @@ NİZAMNAMƏSİ
 4.9.4. Fondun vəsaitindən istifadə istiqamətlərini müəyyən etmək;
 4.9.5. Şura üzvlərinin və İdarə Heyətinin müraciətlərinə baxmaq və qərar qəbul etmək;
 4.9.6. Fondun fəaliyyətinə dair illik hesabatı dinləmək və Azərbaycan Respublikasının iqtisadiyyat nazirinə təqdim etmək;
-4.9.7. Nazirliklə razılaşdırmaqla, Fondun maliyyə planlaşdırmasını, o cümlədən güzəştli kreditlər üzrə daxilolmaların (faiz, cərimə və sair) və fəaliyyətindən əldə olunmuş digər gəlirlərin Fondun saxlanma xərclərinə ayrılan hissəsini təsdiq etmək; [^13]
-4.9.7-1. müvəkkil kredit təşkilatının Fond qarşısındakı borc öhdəliyinin restrukturizasiyası (öhdəliyin icrasına möhlət verilməsi) qaydasını müəyyən etmək; [^14]
+4.9.7. Nazirliklə razılaşdırmaqla, Fondun maliyyə planlaşdırmasını, o cümlədən güzəştli kreditlər üzrə daxilolmaların (faiz, cərimə və sair) və fəaliyyətindən əldə olunmuş digər gəlirlərin Fondun saxlanma xərclərinə ayrılan hissəsini təsdiq etmək; [^14]
+4.9.7-1. müvəkkil kredit təşkilatının Fond qarşısındakı borc öhdəliyinin restrukturizasiyası (öhdəliyin icrasına möhlət verilməsi) qaydasını müəyyən etmək; [^15]
 4.9.7-2. müvəkkil kredit təşkilatının lisenziyası ləğv edildikdə və bununla əlaqədar ləğvetmə proseduruna məruz qaldıqda, Fondun vəsaiti hesabına maliyyələşdirilən kredit portfelinin hamısının və ya bir hissəsinin ləğvetməyə məruz qalmış bankdan (və ya bank olmayan kredit təşkilatından) digər müvəkkil banka (və ya bank olmayan kredit təşkilatına) köçürülən güzəştli kreditin restrukturizasiya şərtlərini müəyyən etmək;
 4.9.7-3. Fondun müvəkkil kredit təşkilatları vasitəsilə yerləşdirilən aktivlərinin təsnifləşdirilməsi və mümkün zərərlərin ödənilməsi üçün xüsusi ehtiyatların yaradılması (o cümlədən ümidsiz aktivlərin silinməsi) qaydalarını təsdiq etmək və nizamnamə fondunun dəyişdirilməsi barədə müvafiq təkliflər vermək;
 4.9.7-4. Fond qarşısında öhdəlikləri yerinə yetirməyən müvəkkil kredit təşkilatları ilə bağlı həyata keçirilməli daxili prosedurları nəzərdə tutan qaydaları təsdiq etmək;
-4.9.8. Fondun fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), fəaliyyət istiqamətləri ilə bağlı komitələrin əsasnamələrini, habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək; [^15]
+4.9.8. Fondun fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), fəaliyyət istiqamətləri ilə bağlı komitələrin əsasnamələrini, habelə idarə, filial və nümayəndəliklərinin əsasnamələrini, törəmə təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək; [^16]
 4.9.9. İdarə Heyətinin fəaliyyətinə nəzarət etmək və onun fəaliyyətini yoxlamaq;
 4.9.10. Fondun kənar auditorunu təyin etmək və audit hesabatını qəbul etmək;
 4.9.11. kənar auditorun yoxlamalarının, habelə digər yoxlamaların nəticələrinə dair tədbirlər görmək;
 4.9.12. Nazirliyin razılığı ilə Fondun xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqdin (xüsusi əhəmiyyətli əqdin) və aidiyyəti şəxslə dəyəri Fondun aktivlərinin 5 faizini və daha çox hissəsini təşkil edən əqdin bağlanması haqqında qərar qəbul etmək;
 4.9.13. Fondun vəsaitinin səmərəli yerləşdirilməsi məqsədilə iqtisadiyyatın sahələri və iqtisadi rayonlar üzrə prioritet istiqamətləri müəyyənləşdirmək;
 4.9.14. müvəkkil kredit təşkilatlarının seçilməsi meyarlarını təsdiq etmək və onların seçilməsi barədə qərar qəbul etmək;
-4.9.15. Fond ilə müvəkkil kredit təşkilatları arasında Fondun vəsaitlərinin istifadə edilməsinin şərtləri haqqında bağlanılan müqavilələrin nümunəvi layihələrini təsdiq etmək; [^16]
-4.9.16. Fonda təqdim olunan investisiya layihələrinin tərtib olunmasına dair minimal tələbləri və investisiya layihələrinin qiymətləndirilmə meyarlarını təsdiq etmək; [^17]
-4.9.17. Fondun vəsaiti hesabına verilmiş kreditlərdən təyinatına uyğun istifadə olunmasına nəzarət etmək üçün monitorinq aparılması qaydasını təsdiq etmək; [^18]
+4.9.15. Fond ilə müvəkkil kredit təşkilatları arasında Fondun vəsaitlərinin istifadə edilməsinin şərtləri haqqında bağlanılan müqavilələrin nümunəvi layihələrini təsdiq etmək; [^17]
+4.9.16. Fonda təqdim olunan investisiya layihələrinin tərtib olunmasına dair minimal tələbləri və investisiya layihələrinin qiymətləndirilmə meyarlarını təsdiq etmək; [^18]
+4.9.17. Fondun vəsaiti hesabına verilmiş kreditlərdən təyinatına uyğun istifadə olunmasına nəzarət etmək üçün monitorinq aparılması qaydasını təsdiq etmək; [^19]
 4.9.18. müvəkkil kredit təşkilatları üçün əsas və əlavə limitləri müəyyən etmək;
 4.9.19. Fondun fəaliyyətinin təkmilləşdirilməsi ilə bağlı aidiyyəti üzrə təkliflər vermək;
 4.9.20. Fondun fəaliyyəti ilə bağlı daxil olan müraciətlərə baxmaq;
 4.9.21. Fondun daxili audit bölməsinin fəaliyyətinə nəzarət etmək və fəaliyyətinə dair hesabatlar almaq, habelə onun üzvlərini vəzifəyə təyin və vəzifədən azad etmək;
-4.9.22. Fondun Nizamnaməsi ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.[^19]
-4.10. Şuranın sədri rübdə azı bir dəfə Şuranın iclasını çağırır. Şuranın iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya İdarə Heyətinin sədri çıxış edə bilər. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasında, hər üzvün bir səsi olmaqla, qərarlar açıq səsvermə yolu ilə sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.[^20]
+4.9.22. Fondun Nizamnaməsi ilə müəyyən edilmiş digər vəzifələri yerinə yetirmək.[^20]
+4.10. Şuranın sədri rübdə azı bir dəfə Şuranın iclasını çağırır. Şuranın iclaslarının keçirilməsi təşəbbüsü ilə Şuranın üzvü və ya İdarə Heyətinin sədri çıxış edə bilər. Şuranın iclasları Şura üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. Şuranın iclasında, hər üzvün bir səsi olmaqla, qərarlar açıq səsvermə yolu ilə sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.[^21]
 4.11. Şuranın üzvlərinə iclasın keçiriləcəyi yer və vaxt, habelə gündəliyə daxil edilmiş məsələlər barədə iclasa azı 3 (üç) iş günü qalmış, zəruri sənədlər əlavə edilməklə yazılı məlumat verilir.
 4.12. Şuranın iclasında İdarə Heyətinin sədri də iştirak edir.
 4.13. İclasın gündəliyinə Şuranın hər hansı üzvünün maraqlarına toxunan məsələ çıxarıldıqda, həmin üzv bununla bağlı maraqları haqqında ətraflı məlumat verməli, bu məsələnin müzakirəsində və həmin məsələyə dair səsvermədə iştirak etməməlidir.
@@ -156,7 +156,7 @@ NİZAMNAMƏSİ
 4.17.3. Şurada qəbul ediləcək qərarlara dair fikir bildirirlər;
 4.17.4. Şuranın səlahiyyətlərinə aid məsələlərə Şuranın iclaslarında baxılmaq barədə təkliflər verirlər;
 4.17.5. Şuranın qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
-4.18. Şura üzvləri Şuranın iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, Şura üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikasının normativ hüquqi aktlarından irəli gələn digər tələbləri yerinə yetirməlidirlər. [^21]
+4.18. Şura üzvləri Şuranın iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, Şura üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikasının normativ hüquqi aktlarından irəli gələn digər tələbləri yerinə yetirməlidirlər. [^22]
 4.19. Şuranın iclaslarının nəticəsi Şura üzvlərinin və Şuranın katibinin imzaladıqları iclas protokolunda əks olunmaqla rəsmiləşdirilir. Şuranın katibi Şuranın iclasında iştirak edə bilmədikdə, Şuranın sədri onu əvəz edəcək şəxsi təyin edir. Protokol Şura tərəfindən təsdiq edilərək İdarə Heyətinə göndərilir.
 4.20. Şuranın katibini Şuranın sədri Şura üzvü olmayan əməkdaşlar sırasından təyin edir və katib Şuranın sədrinə hesabat verir.
 4.21. Şuranın katibi:
@@ -167,7 +167,7 @@ NİZAMNAMƏSİ
 4.21.5. Şuranın qəbul etdiyi qərarların aidiyyəti üzrə göndərilməsini təmin edir.
 5. Fondun İdarə Heyəti
 5.1. İdarə Heyəti Fondun fəaliyyətinə cari rəhbərliyi həyata keçirir.
-5.2. İdarə Heyətinin tərkibi dörd nəfərdən – Azərbaycan Respublikasının iqtisadiyyat naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyəti sədrindən və sədrin üç müavinindən ibarətdir.[^22]
+5.2. İdarə Heyətinin tərkibi dörd nəfərdən – Azərbaycan Respublikasının iqtisadiyyat naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyəti sədrindən və sədrin üç müavinindən ibarətdir.[^23]
 5.3. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərini İdarə Heyəti üzvləri arasından sədrin müəyyən etdiyi şəxs icra edir.
 5.4. İdarə Heyətinin vəzifələri aşağıdakılardır:
 5.4.1. Fondun fəaliyyətini təşkil etmək;
@@ -186,7 +186,7 @@ NİZAMNAMƏSİ
 5.4.14. Fondun təsərrüfat cəmiyyətlərinin yaradılması və ya onlarda iştirak barədə, həmçinin idarə, filial və nümayəndəliklərinin yaradılması barədə təkliflər vermək;
 5.4.15. Şura tərəfindən təşkil edilən Fondun kənar auditinin keçirilməsini təmin etmək;
 5.4.16. Şuranın və İdarə Heyəti sədrinin səlahiyyətlərinə aid edilməyən bütün digər məsələlər barədə qərar vermək.
-5.5. İdarə Heyətinin iclasları rübdə bir dəfədən az olmayaraq çağırılır. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin sədri və ya üzvü çıxış edir. İdarə Heyətinin iclasları müvafiq qaydada protokollaşdırılır və müzakirə edilmiş məsələlər üzrə qərarlar qəbul edilir. İdarə Heyətinin iclasları İdarə Heyəti üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında, hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir. İdarə Heyətinin iclasına münasibətdə bu Nizamnamənin 4.11-ci, 4.13-cü və 4.14-cü bəndlərində nəzərdə tutulmuş müddəalar tətbiq edilir.[^23]
+5.5. İdarə Heyətinin iclasları rübdə bir dəfədən az olmayaraq çağırılır. İdarə Heyətinin iclaslarının keçirilməsi təşəbbüsü ilə İdarə Heyətinin sədri və ya üzvü çıxış edir. İdarə Heyətinin iclasları müvafiq qaydada protokollaşdırılır və müzakirə edilmiş məsələlər üzrə qərarlar qəbul edilir. İdarə Heyətinin iclasları İdarə Heyəti üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətlidir. İdarə Heyətinin iclasında, hər üzvün bir səsi olmaqla, qərarlar sadə səs çoxluğu ilə qəbul edilir. Səsvermə zamanı üzvlərin bitərəf qalmasına icazə verilmir. Səslərin sayı bərabər olduqda, İdarə Heyəti sədrinin (və ya onu əvəz edən digər üzvün) səsi həlledicidir. İdarə Heyətinin iclasına münasibətdə bu Nizamnamənin 4.11-ci, 4.13-cü və 4.14-cü bəndlərində nəzərdə tutulmuş müddəalar tətbiq edilir.[^24]
 5.6. İdarə Heyətinin sədri:
 5.6.1. Fondun cari fəaliyyətinə rəhbərlik edir və onu təmsil edir;
 5.6.2. İdarə Heyətinin fəaliyyətini təşkil edir, iclaslarının gündəliyini müəyyənləşdirir və iclaslarına sədrlik edir;
@@ -201,7 +201,7 @@ NİZAMNAMƏSİ
 5.6.11. bu Nizamnamə ilə müəyyən edilmiş hallar istisna olmaqla, Fondun, o cümlədən onun idarə, filial və nümayəndəliklərinin, habelə tabeliyindəki digər qurumların işçilərinin (təsərrüfat cəmiyyətlərində isə yalnız rəhbərlərin) vəzifəyə təyin və vəzifədən azad edilməsi, onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsi barədə qərarlar qəbul edir;
 5.6.12. Fondun əmlakından onun Nizamnaməsində nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
 5.6.13. bu Nizamnamə ilə müəyyən edilmiş səlahiyyətlər çərçivəsində Fondun adından əməliyyatlar aparır, müqavilələr bağlayır və onların yerinə yetirilməsini təmin edir;
-5.6.14. Fondun fəaliyyət istiqamətləri ilə bağlı komitələr, məşvərətçi komitələr və işçi qruplar yaradır; [^24]
+5.6.14. Fondun fəaliyyət istiqamətləri ilə bağlı komitələr, məşvərətçi komitələr və işçi qruplar yaradır; [^25]
 5.6.15. Fondun fəaliyyət istiqamətləri üzrə dövlət sirrinin və məxfilik rejiminin, habelə qanunla qorunan digər məlumatların mühafizəsi üçün zəruri tədbirlər görür;
 5.6.16. kargüzarlıq və arxiv işinin aparılmasını təmin edir;
 5.6.17. Fondda müraciətlərə baxılmanı və vətəndaşların qəbulunu təmin edir;
@@ -235,9 +235,9 @@ NİZAMNAMƏSİ
 7. Fondun nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları
 7.1. Fondun nizamnamə fondu 1 094 254 581 (bir milyard doxsan dörd milyon iki yüz əlli dörd min beş yüz səksən bir) manatdır.
 7.2. Fondun əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
-7.3. Fond ona verilmiş əmlakdan yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Fondun saxlanması xərcləri Nazirliklə razılaşdırmaqla təsdiq olunmuş Fondun maliyyə planlaşdırmasına uyğun olaraq güzəştli kreditlər üzrə daxilolmalar (faiz, cərimə və sair) və fəaliyyətindən əldə olunmuş digər gəlirlər hesabına ödənilir. Fondun güzəştli kreditlər üzrə daxilolmalarının (faiz, cərimə və sair) 10 faizi (Fondun saxlanması xərcləri güzəştli kreditlər üzrə daxilolmaların 90 faizindən daha çox hissəsini təşkil etdikdə isə, Fondun saxlanma xərclərinə ayrılan hissəsi istisna olmaqla, qalan vəsait) Azərbaycan Respublikası Prezidentinin müəyyən etdiyi qaydada bölüşdürülür və Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada istifadə olunur. Fond balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.[^25]
-7.3-1. Fondun milli valyutada pul vəsaiti Azərbaycan Respublikasının Mərkəzi Bankında açılan bank hesablarında saxlanıla bilər.[^26]
-7.4. Maliyyə ilinin sonuna Fondun hesabında qalan vəsait növbəti ilin xərclərinin maliyyələşdirilməsinə yönəldilir. [^27]
+7.3. Fond ona verilmiş əmlakdan yalnız bu Nizamnamədə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Fondun saxlanması xərcləri Nazirliklə razılaşdırmaqla təsdiq olunmuş Fondun maliyyə planlaşdırmasına uyğun olaraq güzəştli kreditlər üzrə daxilolmalar (faiz, cərimə və sair) və fəaliyyətindən əldə olunmuş digər gəlirlər hesabına ödənilir. Fondun güzəştli kreditlər üzrə daxilolmalarının (faiz, cərimə və sair) 10 faizi (Fondun saxlanması xərcləri güzəştli kreditlər üzrə daxilolmaların 90 faizindən daha çox hissəsini təşkil etdikdə isə, Fondun saxlanma xərclərinə ayrılan hissəsi istisna olmaqla, qalan vəsait) Azərbaycan Respublikası Prezidentinin müəyyən etdiyi qaydada bölüşdürülür və Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada istifadə olunur. Fond balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.[^26]
+7.3-1. Fondun milli valyutada pul vəsaiti Azərbaycan Respublikasının Mərkəzi Bankında açılan bank hesablarında saxlanıla bilər.[^27]
+7.4. Maliyyə ilinin sonuna Fondun hesabında qalan vəsait növbəti ilin xərclərinin maliyyələşdirilməsinə yönəldilir. [^28]
 8. Fondun fəaliyyətinə nəzarətin forması və əhatə dairəsi
 8.1. Fondun fəaliyyətinə nəzarəti Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada Şura və İdarə Heyəti həyata keçirirlər.
 8.2. Fondun fəaliyyətinə dair illik hesabat Nazirliyə təqdim edilir.
@@ -258,8 +258,8 @@ Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaitindən is
 1.4. Fondun Müşahidə Şurasının müəyyən etdiyi meyarlara uyğun olan bütün banklar və bank olmayan kredit təşkilatları müvəkkil kredit təşkilatı kimi güzəştli kreditlərin verilməsində iştirak edə bilər.
 1.5. Vəsaitin müvəkkil kredit təşkilatları arasında səmərəli bölgüsünü təmin etmək məqsədilə hər il fevral ayının 1-dək Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası müvəkkil kredit təşkilatlarının maliyyə-statistik göstəriciləri barədə Fonda müvafiq məlumat təqdim edir.
 1.6. Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası Fondun vəsaitinin yerləşdirilməsinə cəlb edilmiş müvəkkil kredit təşkilatlarının maliyyə-statistik göstəricilərində il ərzində baş verən dəyişikliklər barədə məlumatı mütəmadi olaraq Fonda təqdim edir.
-1.7. Qaytarılan güzəştli kredit vəsaiti və güzəştli kreditlər üzrə daxilolmalar (faiz, cərimə və sair), həmin daxilolmaların Fondun saxlanma xərclərinə ayrılan , həmçinin bu Qaydanın 1.8-ci bəndində nəzərdə tutulan hissələri istisna olmaqla, Fondun hesabında saxlanılır və yenidən bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş məqsədlərlə istifadə olunur.[^28]
-1.8. Fondun güzəştli kreditlər üzrə daxilolmalarının (faiz, cərimə və sair) 10 faizi (Fondun saxlanması xərcləri güzəştli kreditlər üzrə daxilolmaların 90 faizindən daha çox hissəsini təşkil etdikdə isə, Fondun saxlanma xərclərinə ayrılan hissəsi istisna olmaqla, qalan vəsait) Azərbaycan Respublikası Prezidentinin müəyyən etdiyi qaydada bölüşdürülür və Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada istifadə olunur.[^29]
+1.7. Qaytarılan güzəştli kredit vəsaiti və güzəştli kreditlər üzrə daxilolmalar (faiz, cərimə və sair), həmin daxilolmaların Fondun saxlanma xərclərinə ayrılan , həmçinin bu Qaydanın 1.8-ci bəndində nəzərdə tutulan hissələri istisna olmaqla, Fondun hesabında saxlanılır və yenidən bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş məqsədlərlə istifadə olunur.[^29]
+1.8. Fondun güzəştli kreditlər üzrə daxilolmalarının (faiz, cərimə və sair) 10 faizi (Fondun saxlanması xərcləri güzəştli kreditlər üzrə daxilolmaların 90 faizindən daha çox hissəsini təşkil etdikdə isə, Fondun saxlanma xərclərinə ayrılan hissəsi istisna olmaqla, qalan vəsait) Azərbaycan Respublikası Prezidentinin müəyyən etdiyi qaydada bölüşdürülür və Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi qaydada istifadə olunur.[^30]
 2. Fondun vəsaitindən istifadə istiqamətləri
 Fondun vəsaiti ölkənin sosial-iqtisadi inkişafı istiqamətləri çərçivəsində Azərbaycan Respublikası Prezidentinin aktları ilə, eləcə də Fondun Müşahidə Şurasının qərarı ilə müəyyən edilmiş prioritet sahələr, xüsusilə qeyri-neft sektorunun inkişafı, innovativ texnologiyaların tətbiqi və ixrac əməliyyatları üzrə investisiya layihələrinin maliyyələşdirilməsinə yönəldilir.
 3. Müvəkkil kredit təşkilatları vasitəsilə kreditlərin verilməsi
@@ -306,48 +306,50 @@ Bu Qaydanın 3.6-cı və 8.4-cü bəndləri bu Qayda təsdiq olunduğu günədə
 2. 27 iyun 2019-cu il tarixli 758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 28 iyun 2019-cu il, № 137, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №6, maddə 1049)
 3. 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 iyun 2020-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 6, maddə 694)
 4. 12 dekabr 2020-ci il tarixli 1212 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 13 dekabr 2020-ci il, № 262, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, I kitab, maddə 1474)
+5. 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 dekabr 2024-cü il, “Xalq” qəzeti, 24 dekabr 2024-cü il, № 284, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1364)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissə ləğv edilmişdir.
-[^2]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3.1 – 5.3.4-cü yarımbəndlər yeni redaksiyada verilmişdir.
+[^1]: 23 dekabr 2024-cü il tarixli 258 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsi, 5.2 – 5.6-cı bəndləri və 6-cı hissəsi ləğv edilmişdir.
+[^2]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissə ləğv edilmişdir.
+[^3]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3.1 – 5.3.4-cü yarımbəndlər yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     5.3.1. Azərbaycan Respublikasının Maliyyə Nazirliyi;
     5.3.2. Azərbaycan Respublikasının Vergilər Nazirliyi;
     5.3.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi;
     5.3.4. Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası;
-[^3]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 1.5-ci bəndində “və blankları” sözləri “blankları və loqotipi (emblemi)” sözləri ilə əvəz edilmişdir.
-[^4]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 2.2.1-1-ci və 2.2.1-2-ci yarımbəndlər əlavə edilmişdir.
-[^5]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 3.1.1-1-ci yarımbənd əlavə edilmişdir.
-[^6]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.2-ci yarımbəndi ləğv edilmişdir.
-[^7]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.4-cü yarımbəndində “Fondun vəsaiti hesabına maliyyələşdiriləcək” sözləri “Fonda təqdim olunan” sözləri ilə əvəz edilmişdir.
-[^8]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.7-ci yarımbəndində “Fondun vəsaiti hesabına güzəştli kreditlərin alınması üçün” sözləri “Fonda təqdim olunan” sözləri ilə əvəz edilmişdir.
-[^9]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 3.1.9-1-ci yarımbənd əlavə edilmişdir.
-[^10]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.10-cu, 3.1.11-ci və 3.1.12-ci yarımbəndləri ləğv edilmişdir.
-[^11]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.2.1-ci yarımbəndi yeni redaksiyada verilmişdir.
+[^4]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 1.5-ci bəndində “və blankları” sözləri “blankları və loqotipi (emblemi)” sözləri ilə əvəz edilmişdir.
+[^5]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 2.2.1-1-ci və 2.2.1-2-ci yarımbəndlər əlavə edilmişdir.
+[^6]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 3.1.1-1-ci yarımbənd əlavə edilmişdir.
+[^7]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.2-ci yarımbəndi ləğv edilmişdir.
+[^8]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.4-cü yarımbəndində “Fondun vəsaiti hesabına maliyyələşdiriləcək” sözləri “Fonda təqdim olunan” sözləri ilə əvəz edilmişdir.
+[^9]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.7-ci yarımbəndində “Fondun vəsaiti hesabına güzəştli kreditlərin alınması üçün” sözləri “Fonda təqdim olunan” sözləri ilə əvəz edilmişdir.
+[^10]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 3.1.9-1-ci yarımbənd əlavə edilmişdir.
+[^11]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.1.10-cu, 3.1.11-ci və 3.1.12-ci yarımbəndləri ləğv edilmişdir.
+[^12]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 3.2.1-ci yarımbəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.2.1. Fonda vəsait cəlb etmək və bu məqsədlə könüllü ianə, yardım, qrant alınması ilə bağlı və digər bu kimi əqdlər bağlamaq;
-[^12]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.5.1 – 4.5.4-cü yarımbəndləri yeni redaksiyada verilmişdir.
+[^13]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.5.1 – 4.5.4-cü yarımbəndləri yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.5.1. Azərbaycan Respublikasının Maliyyə Nazirliyi;
     4.5.2. Azərbaycan Respublikasının Vergilər Nazirliyi;
     4.5.3. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi;
     4.5.4. Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası.
-[^13]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.7-ci yarımbəndinə “daxilolmaların (faiz, cərimə və sair)” sözlərindən sonra “və fəaliyyətindən əldə olunmuş digər gəlirlərin” sözləri əlavə edilmişdir.
-[^14]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 4.9.7-1 – 4.9.7-4-cü yarımbəndlər əlavə edilmişdir.
-[^15]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.8-ci yarımbəndinə “habelə” sözündən əvvəl “fəaliyyət istiqamətləri ilə bağlı komitələrin əsasnamələrini,” sözləri əlavə edilmişdir.
-[^16]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.15-ci yarımbəndindən “Fondun vəsaitlərinin istifadə edilməsinin şərtləri haqqında” sözləri çıxarılmışdır.
-[^17]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.16-cı yarımbəndində “Fondun vəsaiti hesabına güzəştli kreditlərin alınması üçün” sözləri “Fonda təqdim olunan” sözləri ilə əvəz edilmişdir.
-[^18]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.17-ci yarımbəndindən "Fondun vəsaiti hesabına verilmiş” sözləri çıxarılmışdır.
-[^19]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.21-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 4.9.22-ci yarımbənd əlavə edilmişdir.
-[^20]: 27 iyun 2019-cu il tarixli 758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.10-cu bəndinin üçüncü cümləsində “üçdə ikisi” sözləri “yarıdan çoxu” sözləri ilə əvəz edilmişdir.
-[^21]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.18-ci bəndində “Mülki Məcəlləsində müəyyən edilmiş” sözləri “normativ hüquqi aktlarından irəli gələn” sözləri ilə əvəz edilmişdir.
-[^22]: 12 dekabr 2020-ci il tarixli 1212 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 5.2-ci bəndində “üç” sözü “dörd” sözü ilə və “iki” sözü “üç” sözü ilə əvəz edilmişdir.
-[^23]: 27 iyun 2019-cu il tarixli 758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 5.5-ci bəndin dördüncü cümləsində “ən azı ikisi” sözləri “yarıdan çoxu” sözləri ilə əvəz edilmişdir.
+[^14]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.7-ci yarımbəndinə “daxilolmaların (faiz, cərimə və sair)” sözlərindən sonra “və fəaliyyətindən əldə olunmuş digər gəlirlərin” sözləri əlavə edilmişdir.
+[^15]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 4.9.7-1 – 4.9.7-4-cü yarımbəndlər əlavə edilmişdir.
+[^16]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.8-ci yarımbəndinə “habelə” sözündən əvvəl “fəaliyyət istiqamətləri ilə bağlı komitələrin əsasnamələrini,” sözləri əlavə edilmişdir.
+[^17]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.15-ci yarımbəndindən “Fondun vəsaitlərinin istifadə edilməsinin şərtləri haqqında” sözləri çıxarılmışdır.
+[^18]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.16-cı yarımbəndində “Fondun vəsaiti hesabına güzəştli kreditlərin alınması üçün” sözləri “Fonda təqdim olunan” sözləri ilə əvəz edilmişdir.
+[^19]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.17-ci yarımbəndindən "Fondun vəsaiti hesabına verilmiş” sözləri çıxarılmışdır.
+[^20]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.9.21-ci yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 4.9.22-ci yarımbənd əlavə edilmişdir.
+[^21]: 27 iyun 2019-cu il tarixli 758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.10-cu bəndinin üçüncü cümləsində “üçdə ikisi” sözləri “yarıdan çoxu” sözləri ilə əvəz edilmişdir.
+[^22]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 4.18-ci bəndində “Mülki Məcəlləsində müəyyən edilmiş” sözləri “normativ hüquqi aktlarından irəli gələn” sözləri ilə əvəz edilmişdir.
+[^23]: 12 dekabr 2020-ci il tarixli 1212 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 5.2-ci bəndində “üç” sözü “dörd” sözü ilə və “iki” sözü “üç” sözü ilə əvəz edilmişdir.
+[^24]: 27 iyun 2019-cu il tarixli 758 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 5.5-ci bəndin dördüncü cümləsində “ən azı ikisi” sözləri “yarıdan çoxu” sözləri ilə əvəz edilmişdir.
     4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 5.5-ci bəndin birinci cümləsində “ayda” sözü “rübdə” sözü ilə əvəz edilmişdir.
-[^24]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 5.6.14-cü yarımbəndində “bağlı” sözündən sonra “komitələr,” sözü əlavə edilmişdir.
-[^25]: 9 aprel 2019-cu il tarixli 614 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 7.3-cü bəndinə yeni məzmunda üçüncü cümlə əlavə edilmişdir.
+[^25]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 5.6.14-cü yarımbəndində “bağlı” sözündən sonra “komitələr,” sözü əlavə edilmişdir.
+[^26]: 9 aprel 2019-cu il tarixli 614 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 7.3-cü bəndinə yeni məzmunda üçüncü cümlə əlavə edilmişdir.
     4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 7.3-cü bəndin ikinci cümləsinə “daxilolmalar (faiz, cərimə və sair)” sözlərindən sonra “və fəaliyyətindən əldə olunmuş digər gəlirlər” sözləri əlavə edilmişdir.
-[^26]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 7.3-1-ci bənd əlavə edilmişdir.
-[^27]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 7.4-cü bənd ləğv edilmişdir.
-[^28]: 9 aprel 2019-cu il tarixli 614 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaitindən istifadə Qaydası”nın 1.7-ci bənddə “hissəsi” sözü “, həmçinin bu Qaydanın 1.8-ci bəndində nəzərdə tutulan hissələri” sözləri ilə əvəz edilmişdir.
-[^29]: 9 aprel 2019-cu il tarixli 614 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaitindən istifadə Qaydası”na 1.8-ci bənd əlavə edilmişdir.
+[^27]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nə yeni məzmunda 7.3-1-ci bənd əlavə edilmişdir.
+[^28]: 4 iyun 2020-ci il tarixli 1052 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun Nizamnaməsi”nin 7.4-cü bənd ləğv edilmişdir.
+[^29]: 9 aprel 2019-cu il tarixli 614 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaitindən istifadə Qaydası”nın 1.7-ci bənddə “hissəsi” sözü “, həmçinin bu Qaydanın 1.8-ci bəndində nəzərdə tutulan hissələri” sözləri ilə əvəz edilmişdir.
+[^30]: 9 aprel 2019-cu il tarixli 614 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Sahibkarlığın İnkişafı Fondunun vəsaitindən istifadə Qaydası”na 1.8-ci bənd əlavə edilmişdir.
