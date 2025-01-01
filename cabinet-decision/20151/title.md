@@ -88,8 +88,8 @@ Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri
 9.4.3. fiziki şəxsin soyadı, adı, atasının adı və ya hüquqi şəxsin tam adı;
 9.4.4. fiziki və ya hüquqi şəxsin ünvanı;
 9.4.5. torpaq sahəsinin kadastr nömrəsi;
-9.4.6. torpaq sahəsinin təyinatı;
-9.4.7. torpaq sahəsinin uqodiyası;
+9.4.6. torpaq sahəsinin kateqoriyası;
+9.4.7. torpaq sahəsinin məqsədli təyinatı;[^9]
 9.4.8. torpaq sahəsinin sərhədlərinin plan və ölçüsü və mərz nişanlarının (döngə nöqtələrinin) nömrələri;
 9.4.9. torpaq sahəsinin sərhədlərinin döngə nöqtələrinin nömrələri, koordinatları və onlar arasındakı məsafələr (ayrı vərəqdə);
 9.4.10. torpaq sahəsinin sahəsi, kv.m-lə;
@@ -99,7 +99,7 @@ Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri
 9.4.14. şərti işarələr;
 9.4.15. mərzçəkmə planının tərtib olunma tarixi.
 9.5. Torpaq sahəsinin mərzçəkmə planında göstərilən layihə sərhədləri qırmızı xətlə çəkilir.
-9.6. Torpaq sahəsinin mərzçəkmə planı mərzçəkmə işlərini yerinə yetirən Əmlak Məsələləri Dövlət Xidmətinin müvafiq struktur bölməsinin mütəxəssisi tərəfindən tərtib edilir və Əmlak Məsələləri Dövlət Xidmətinin yerli bölmələri tərəfindən imzalanır və möhürlə təsdiq edilir.[^9]
+9.6. Torpaq sahəsinin mərzçəkmə planı mərzçəkmə işlərini yerinə yetirən Əmlak Məsələləri Dövlət Xidmətinin müvafiq struktur bölməsinin mütəxəssisi tərəfindən tərtib edilir və Əmlak Məsələləri Dövlət Xidmətinin yerli bölmələri tərəfindən imzalanır və möhürlə təsdiq edilir.[^10]
 10. Mərzçəkmə qovluğunun hazırlanması və təqdim edilməsi
 10.1. Bu Qaydalara uyğun olaraq torpaq sahələrinin sərhədlərinin yerdə (naturada) müəyyən edilməsi, razılaşdırılması, mərz nişanlarının basdırılması və döngə nöqtələrinin koordinatlarının müəyyən edilməsinə dair mərzçəkmə qovluğu hazırlanır.
 10.2. Mərzçəkmə qovluğu 2 (iki) nüsxədə hazırlanır və qovluğa aşağıdakı sənədlər daxil edilir:
@@ -109,8 +109,8 @@ Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri
 10.2.4. verilmiş bildirişlər və etibarnamələr;
 10.2.5. bu Qaydaların 6.2-ci və 7.3-cü bəndlərində göstərilən aktlar;
 10.2.6. torpaq sahəsinin mərzçəkmə planı.
-10.3. Mərzçəkmə qovluğunun bir nüsxəsi xidməti istifadə üçün Əmlak Məsələləri Dövlət Xidmətinin Dövlət torpaq kadastrı fonduna, digər bir nüsxəsi isə saxlanmaq üçün Əmlak Məsələləri Dövlət Xidmətinin müvafiq struktur bölməsinin arxivinə verilir.[^10]
-10.4. Bu Qaydaların 6.1, 6.2 və 7.3-cü bəndlərində nəzərdə tutulmuş bildiriş və aktların nümunəvi forması Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən təsdiq edilir.[^11]
+10.3. Mərzçəkmə qovluğunun bir nüsxəsi xidməti istifadə üçün Əmlak Məsələləri Dövlət Xidmətinin Dövlət torpaq kadastrı fonduna, digər bir nüsxəsi isə saxlanmaq üçün Əmlak Məsələləri Dövlət Xidmətinin müvafiq struktur bölməsinin arxivinə verilir.[^11]
+10.4. Bu Qaydaların 6.1, 6.2 və 7.3-cü bəndlərində nəzərdə tutulmuş bildiriş və aktların nümunəvi forması Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən təsdiq edilir.[^12]
 11. Mərz nişanlarının nümunələri və onların bərkidilməsi
 11.1. Mərz nişanlarının nümunələri və onların bərkidilməsi üçün aşağıdakı konstruksiyalardan istifadə olunur:
 11.1.1. mərz nişanı (1 nömrəli əlavə) üzərində eni 110 mm və uzunluğu 140 mm olan kəsilmiş hissə olan, 119 mm diametrli metal borudur. Borunun yuxarı hissəsinə məlumat xarakterli yazı yazmaq üçün diametri 130 mm olan metal qapaq qaynaqlanmışdır. Qapağın mərkəzində diametri 2 mm olan yuva açılmışdır. Boru aşağı hissədən kəsik piramida formasında bərabər tərəflərə malik hündürlüyü 500 mm, yuxarı tərəfinin ölçüsü 200 mm və aşağı tərəfinin ölçüsü 400 mm olan dəmir-beton plitəyə qaynaq vasitəsilə bərkidilmişdir. Dəmir-beton plitə diametri 10 mm olan armaturdan hazırlanaraq betonlanmışdır.
@@ -134,6 +134,7 @@ Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri
 1. 12 dekabr 2012-ci il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 18 dekabr 2012-ci il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 12, maddə 1375)
 2. 4 noyabr 2015-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 11, maddə 1418)
 3. 19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 noyabr 2021-ci il, № 255, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 11, maddə 1283)
+4. 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2024-cü il, “Xalq” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1451)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”ndə 1-5 nömrəli əlavələrdə “DTXK” akronimi “ƏMDX” akronimi ilə əvəz edilmişdir.
@@ -146,8 +147,12 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”nin 6.2-ci bəndinin ikinci cümləsində “ƏMDK-nə” sözü “Əmlak Məsələləri Dövlət Xidmətinə” sözləri ilə əvəz edilmişdir.
 [^7]: 19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”nin 7.1-ci və 7.2-ci bəndlərdə birinci halda “ƏMDK-nin” sözü “Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə, “ƏMDK-nin ərazi bölmələrinin” sözləri “Əmlak Məsələləri Dövlət Xidmətinin yerli bölmələrinin” sözləri ilə əvəz edilmişdir.
 [^8]: 4 noyabr 2015-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7.1-ci və 7.2-ci bəndlərdə “DTXK-nın rayon (şəhər) şöbəsinin” sözləri “ƏMDK-nin ərazi bölmələrinin” sözləri ilə əvəz edilmişdir.
-[^9]: 4 noyabr 2015-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.4-cü, 6.1-ci, 9.6-cı bəndlərdə “DTXK-nin müvafiq rayon (şəhər) şöbəsi” sözləri “ƏMDK-nin ərazi bölmələri” sözləri ilə əvəz edilmişdir.
+[^9]: 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”nin 9.4.6-cı və 9.4.7-ci yarımbəndləri yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    9.4.6. torpaq sahəsinin təyinatı;
+    9.4.7. torpaq sahəsinin uqodiyası;
+[^10]: 4 noyabr 2015-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.4-cü, 6.1-ci, 9.6-cı bəndlərdə “DTXK-nin müvafiq rayon (şəhər) şöbəsi” sözləri “ƏMDK-nin ərazi bölmələri” sözləri ilə əvəz edilmişdir.
     19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”nin 9.6-cı bənddə birinci halda “ƏMDK-nin” sözü “Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə, “ƏMDK-nin ərazi bölmələri” sözləri “Əmlak Məsələləri Dövlət Xidmətinin yerli bölmələri” sözləri ilə əvəz edilmişdir.
-[^10]: 4 noyabr 2015-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci, 6.2-ci, 7.1-ci, 7.2-ci, 9.6-cı və 10.3-cü (hər iki halda) bəndlərdə ismin müvafiq hallarında “DTXK-nın” sözləri “ƏMDK-nin” sözləri ilə əvəz edilmişdir.
+[^11]: 4 noyabr 2015-ci il tarixli 354 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci, 6.2-ci, 7.1-ci, 7.2-ci, 9.6-cı və 10.3-cü (hər iki halda) bəndlərdə ismin müvafiq hallarında “DTXK-nın” sözləri “ƏMDK-nin” sözləri ilə əvəz edilmişdir.
     19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”nin 10.3-cü bəndində hər iki halda “ƏMDK-nin” sözü “Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
-[^11]: 19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”nin 10.4-cü bəndində “DTXK” akronimi “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^12]: 19 noyabr 2021-ci il tarixli 360 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mərzçəkmə qaydaları və mərz nişanlarının formalarının nümunələri”nin 10.4-cü bəndində “DTXK” akronimi “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

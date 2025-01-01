@@ -13,9 +13,14 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 10. Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 23 fevral tarixli 46 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 2, maddə 235 (Cild I) ilə təsdiq edilmiş “Tikinti obyektlərinin mühəndis-kommunikasiya təminatı Qaydaları”nın “Qeyd” hissəsi ləğv edilsin.
 11. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 5 iyul tarixli 264 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 7, maddə 1344 (Cild I) ilə təsdiq edilmiş “Tikintiyə icazənin qüvvədə olma müddətinin uzadılması ilə bağlı hallar”ın “Qeyd” hissəsi ləğv edilsin.
 12. Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 531 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 12, maddə 2246 (Cild I) ilə təsdiq edilmiş “Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı”nın “Qeyd” hissəsi ləğv edilsin.
-13. “Torpaqların kateqoriyalara aid edilməsi və onların bir kateqoriyadan digərinə keçirilməsi Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 20 yanvar tarixli 10 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 1, maddə 124 (Cild I) 2-ci hissəsi ləğv edilsin.
+13. “Torpaqların kateqoriyalara aid edilməsi və onların bir kateqoriyadan digərinə keçirilməsi Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 20 yanvar tarixli 10 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 1, maddə 124 (Cild I) 2-ci hissəsi ləğv edilsin.[^1]
 14. Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 10 fevral tarixli 50 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 2, maddə 303 (Cild I) ilə təsdiq edilmiş “Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər”in “Qeyd” hissəsi ləğv edilsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 2 aprel 2024-cü il
 № 187
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2024-cü il, “Xalq” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1451)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13-cü bənd ləğv edilmişdir.

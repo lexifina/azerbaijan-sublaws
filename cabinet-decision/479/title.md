@@ -636,14 +636,14 @@ Göstəricilər | Ölçü vahidi
 1 | 2
 Ərazi
 Cəmi | min ha
-o cümlədən: kənd təsərrüfatı təyinatlı torpaqlar (əkin, çoxillik əkmələr, dincə qoyulmuş, örüş, otlaq) | _”_
+o cümlədən: kənd təsərrüfatı təyinatlı torpaqlar (əkin, çoxillik əkmələrin altında olan torpaqlar, örüş, otlaq)[^26] | _”_
 onlardan ailə kəndli təsərrüfatı torpaqları | _”_
 şəhər, qəsəbə və kənd yaşayış məskənlərinin torpaqları | _”_
 onlardan: şəhər məskənlərinin | _”_
 qəsəbə məskənlərinin | _”_
 kənd məskənlərinin torpaqları | _”_
 sənaye, nəqliyyat, rabitə torpaqları | _”_
-təbiəti mühafizə, sağlamlaşdırma, turizm və rekreasiya təbii-qoruq və tarixi-mədəniyyət təyinatlı torpaqlar[^26] | _”_
+təbiəti mühafizə, sağlamlaşdırma, turizm və rekreasiya təbii-qoruq və tarixi-mədəniyyət təyinatlı torpaqlar[^27] | _”_
 meşə fondu torpaqları | min ha
 o cümlədən 1-ci qrup meşələr | _”_
 su fondu torpaqları | _”_
@@ -684,7 +684,7 @@ o cümlədən: şəhər və qəsəbə yaşayış məskənlərində | _”_
 kənd yaşayış məskənlərində | _”_
 Əhalinin məskənlərarası mədəni-məişət xidməti obyektləri ilə təminatı | min adam üçün tutum vahidi
 o cümlədən: mədəniyyət müəssisələri ilə (teatrlar, klublar, kinoteatrlar, muzeylər, sərgi zalları və başqaları) | _”_
-tibb müəssisələri ilə (xəstəxana, poliklinika və başqaları)[^27] | _”_
+tibb müəssisələri ilə (xəstəxana, poliklinika və başqaları)[^28] | _”_
 uzunmüddətli istirahət müəssisələri ilə (istirahət evləri, pansionatlar, məktəbli düşərgələri və başqaları) | _”_
 sosial təminat müəssisələri ilə | _”_
 digər müəssisələrlə | _”_
@@ -740,7 +740,7 @@ onlardan: həyətyanı sahəsi olan tikililərin | _”_
 çoxmənzilli evlərin tikililəri | _”_
 ictimai tikililərin | _”_
 ümumi istifadədə olan torpaqların | _”_
-onlardan: ümumi istifadəli yaşıllıqlar, magistral küçələrin, yolların, meydançaların, turizmin və rekreasiyaların, müalicə-sağlamlıq, tarixi-mədəni və təbii irsin[^28] | _”_
+onlardan: ümumi istifadəli yaşıllıqlar, magistral küçələrin, yolların, meydançaların, turizmin və rekreasiyaların, müalicə-sağlamlıq, tarixi-mədəni və təbii irsin[^29] | _”_
 istehsalat və kommunal-ambar tikililərinin | _”_
 sosial təyinatlı tikililərin | _”_
 xarici nəqliyyatın | ha,%
@@ -752,7 +752,7 @@ Torpaqların ümumi sayından: dövlət mülkiyyətində olan torpaqlar | _”_
 bələdiyyə mülkiyyətində olan torpaqlar | _”_
 xüsusi mülkiyyətdə olan torpaqlar | _”_
 Şəhərətrafı zona (konsepsiya üçün)- cəmi | ha
-o cümlədən: təbiəti mühafizə, təbii qoruq, sağlamlaşdırma, turizm və rekreasiya, tarix-mədəniyyət təyinatlı [^29] | _”_
+o cümlədən: təbiəti mühafizə, təbii qoruq, sağlamlaşdırma, turizm və rekreasiya, tarix-mədəniyyət təyinatlı [^30] | _”_
 şəhər və kənd yaşayış məskənlərinin torpaqları | _”_
 sənaye, nəqliyyat, rabitə, müdafiə və digər təyinatlı | _”_
 kənd təsərrüfatı təyinatlı torpaqlar | _”_
@@ -808,7 +808,7 @@ azmərtəbəli | _”_
 5 mərtəbəli | _”_
 çoxmərtəbəli | _”_
 Əhaliyə mədəni-məişət xidməti sisteminin müəssisələri
-Məktəbəqədər təhsil müəssisələri - cəmi/1000 adam[^30] | yer
+Məktəbəqədər təhsil müəssisələri - cəmi/1000 adam[^31] | yer
 Ümumtəhsil məktəbləri – cəmi/1000 adam | _”_
 Xəstəxanalar - cəmi/1000 adam | çarpayı
 Poliklinikalar – cəmi 1000 adam | növbə/gəlmə
@@ -818,7 +818,7 @@ Uzunmüddətli istirahət müəssisələri – cəmi/1000 adam | yer
 o cümlədən: istirahət evləri, pansionatlar və sair (kurort şəhərlərində mehmanxanalar da daxil olmaqla) | _”_
 Məktəblilər üçün düşərgə | _”_
 Nəqliyyat xidməti
-Ümumi istifadədə olan sərnişin nəqliyyatı xətlərinin uzunluğu – cəmi[^31]
+Ümumi istifadədə olan sərnişin nəqliyyatı xətlərinin uzunluğu – cəmi[^32]
 o cümlədən: elektrikləşdirilmiş dəmir yolu | ikitərəfli yol/km
 Metropoliten | _”_
 sürətli tramvay | _”_
@@ -914,7 +914,7 @@ bağ-bağça təyinatlı | _”_
 sənaye və kommunal-anbar təyinatlı ərazilər | _”_
 onlardan: emal sənayesi | _”_
 kommunal obyektləri | _”_
-nəqliyyat, rabitə və mühəndis kommunikasiyaları, sağlamlıq, turizm və rekreasiya, təbiəti mühafizə və tarixi-mədəniyyət təyinatlı ərazilər[^32] | ha /%
+nəqliyyat, rabitə və mühəndis kommunikasiyaları, sağlamlıq, turizm və rekreasiya, təbiəti mühafizə və tarixi-mədəniyyət təyinatlı ərazilər[^33] | ha /%
 meşə fondu əraziləri | _”_
 su hövzələrinin və akvatoriyaların ərazisi | _”_
 digər ərazilər | _”_
@@ -934,7 +934,7 @@ onlardan: həyətyanı tikililər | ha, kv. m/adam
 onlardan: küçələr, yollar, meydanlar | _”_
 kənd təsərrüfatı üçün istifadəli ərazilər | _”_
 sənaye, kommunal, ambar tikililəri ərazisi | _”_
-turizm və rekreasiya zonaları,, tarixi-mədəniyyət və digər təyinatlı ərazilər[^33] | _”_
+turizm və rekreasiya zonaları,, tarixi-mədəniyyət və digər təyinatlı ərazilər[^34] | _”_
 su hövzələrinin və akvatoriyaların ərazisi | ha, kv.m/adam
 ehtiyat əraziləri | _”_
 digər ərazilər | _”_
@@ -961,7 +961,7 @@ o cümlədən: saxlanılan | _”_
 yeni tikilən | _”_
 Əhaliyə mədəni-məişət xidməti sisteminin müəssisələri
 Layihələndirilən ərazidə ümumi tutum: | 1000 adam/yer
-məktəbəqədər təhsil müəssisələri[^34] | _”_
+məktəbəqədər təhsil müəssisələri[^35] | _”_
 ümumtəhsil məktəbləri | _”_
 mədəniyyət müəssisələri (klublar, kinoteatrlar) | _”_
 tibb müəssisələri | çarpayı/1000 adama
@@ -976,7 +976,7 @@ rabitə və maliyyə-kredit müəssisələri | obyekt
 məişət xidməti müəssisələri | işçi yeri/1000 adama
 bazar infrastrukturu müəssisələri | obyekt
 Nəqliyyat
-Yol-nəqliyyat şəbəkəsinin uzunluğu (yolların və ümumi istifadədə olan nəqliyyat xətlərinin növü və kateqoriyaları üzrə)[^35] | km
+Yol-nəqliyyat şəbəkəsinin uzunluğu (yolların və ümumi istifadədə olan nəqliyyat xətlərinin növü və kateqoriyaları üzrə)[^36] | km
 Mühəndis təminatı və abadlaşdırma
 Su təchizatı:
 Su sərfi-cəmi | min kub.m/sutka
@@ -1070,7 +1070,7 @@ o cümlədən: azmərtəbəli | _”_
 5 mərtəbəli çoxmərtəbəli | mənzillərin ümumi sahəsi (min kv.m)
 Əhalinin sıxlığı | ha/adam
 Əhaliyə xidmət müəssisə və idarələri
-Məktəbəqədər təhsil müəssisələri - cəmi/1000 adam[^36] | yer
+Məktəbəqədər təhsil müəssisələri - cəmi/1000 adam[^37] | yer
 Ümumtəhsil məktəbləri - cəmi/1000 adam | _”_
 Poliklinikalar – cəmi/1000 adam | növbə/gəlmə
 Ərzaq malları dükanları - cəmi/1000 adam | ticarət sahəsi kv.m
@@ -1177,7 +1177,7 @@ o cümlədən: Azmərtəbəli | mənzillərin ümumi sahəsi (min kv. m)
 çoxmərtəbəli | _”_
 Əhalinin sıxlığı (brutto) | ha/adam
 Xidmət müəssisə və idarələri
-Məktəbəqədər təhsil müəssisələri–cəmi/1000 adam[^37] | yer
+Məktəbəqədər təhsil müəssisələri–cəmi/1000 adam[^38] | yer
 Ümumtəhsil məktəbləri-cəmi/1000 adam | yer
 Ərzaq malları dükanları | ticarət sahəsi kv.m
 Qeyri-ərzaq malları dükanları | _”_
@@ -1187,14 +1187,14 @@ Qaydaları
 Bu Qaydalar «Memarlıq fəaliyyəti haqqında», «İnvestisiya fəaliyyəti haqqında», «İstehlakçıların hüquqlarının müdafiəsi haqqında» və «Standartlaşdırma haqqında» Azərbaycan Respublikası qanunlarına uyğun olaraq, «Şəhərsalmanın əsasları haqqında» qanunun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 1999-cu il 30 avqust tarixli, 187 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə hazırlanmışdır və tikinti-investisiya fəaliyyətinin tənzimlənməsinə aid olan digər normativ-hüquqi aktları da əsas götürərək, şəhərsalma sənədlərinin hazırlanması, tikinti layihələrinin həyata keçirilməsi işində sifarişçi, tərtibatçı və podratçının fəaliyyətinə nəzarətin həyata keçirilməsini müəyyən edir.
 1. Ümumİ müddəalar
 1.1. Bu Qaydalar şəhərsalma işinin həyata keçirilməsində sifarişçi, tərtibatçı və podratçının fəaliyyətinə nəzarətin, şəhərsalma sahəsində dövlət siyasətinin təsdiq olunmuş şəhərsalma sənədlərinə, müvafiq tikinti norma, qayda və standartlarına uyğun olaraq, tələb olunan keyfiyyət səviyyəsində həyata keçirilməsinin təmin edilməsini tənzimləyir.
-1.2. Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçi, tərtibatçı və podratçının fəaliyyətinə nəzarətin həyata keçirilməsinin məqsədi hüquqi və fiziki şəxslər tərəfindən qanunların və qanunvericilik aktlarının tələblərinə, təsdiq olunmuş şəhərsalma sənədlərinə mütləq əməl olunmasını təmin etməkdən, ərazilərdə və mövcud tikililərdə müvafiq razılaşmalar olmadan yenidən planlaşdırma, yenidən qurulma, konstruktiv dəyişikliklər edilməsinin qarşısını almaqdan ibarətdir.[^38]
-1.3. Şəhərsalma sənədləri və tikinti layihələrinin həyata keçirilməsində şəhərsalma fəaliyyətinə dövlət memarlıq-tikinti nəzarəti funksiyalarını respublika səviyyəsində Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi və Azərbaycan Respublikası Fövqəladə Hallar Nazirliyi, yerli səviyyədə Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Memarlıq və Şəhərsalma İdarəsi, Respublikanın digər şəhər və rayonlarının yerli icra hakimiyyətlərinin memarlıq-tikinti xidmətləri həyata keçirirlər.[^39]
-1.4. Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi respublika ərazisinin inkişaf etdirilməsi və şəhərsalma planlaşdırılması üzrə şəhərsalma sənədlərinin hazırlanması, aidiyyәti təşkilatlarda onlara baxılması və razılaşdırılması üçün bu sənədlərin tərtibatçılarına lazımi köməklik edir və yerlərdə şəhərsalma sənədlərinin, o cümlədən Baş planların və ərazi planlaşdırma layihələrinin həyata keçirilməsini dövri olaraq yoxlayır.[^40]
+1.2. Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçi, tərtibatçı və podratçının fəaliyyətinə nəzarətin həyata keçirilməsinin məqsədi hüquqi və fiziki şəxslər tərəfindən qanunların və qanunvericilik aktlarının tələblərinə, təsdiq olunmuş şəhərsalma sənədlərinə mütləq əməl olunmasını təmin etməkdən, ərazilərdə və mövcud tikililərdə müvafiq razılaşmalar olmadan yenidən planlaşdırma, yenidən qurulma, konstruktiv dəyişikliklər edilməsinin qarşısını almaqdan ibarətdir.[^39]
+1.3. Şəhərsalma sənədləri və tikinti layihələrinin həyata keçirilməsində şəhərsalma fəaliyyətinə dövlət memarlıq-tikinti nəzarəti funksiyalarını respublika səviyyəsində Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi və Azərbaycan Respublikası Fövqəladə Hallar Nazirliyi, yerli səviyyədə Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin Memarlıq və Şəhərsalma İdarəsi, Respublikanın digər şəhər və rayonlarının yerli icra hakimiyyətlərinin memarlıq-tikinti xidmətləri həyata keçirirlər.[^40]
+1.4. Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi respublika ərazisinin inkişaf etdirilməsi və şəhərsalma planlaşdırılması üzrə şəhərsalma sənədlərinin hazırlanması, aidiyyәti təşkilatlarda onlara baxılması və razılaşdırılması üçün bu sənədlərin tərtibatçılarına lazımi köməklik edir və yerlərdə şəhərsalma sənədlərinin, o cümlədən Baş planların və ərazi planlaşdırma layihələrinin həyata keçirilməsini dövri olaraq yoxlayır.[^41]
 1.5. Dövlət memarlıq-tikinti nəzarəti funksiyalarını həyata keçirən xidmətlərlə yanaşı, şəhərsalma fəaliyyətinə dövlət nəzarətini layihə sənədlərinin ekspertizası, yanğın təhlükəsizliyi, gigiyena və epidemiologiya, ekologiya və qaz nəzarəti orqanları (xidmətləri) öz səlahiyyətləri daxilində həyata keçirirlər.
 2. Dövlət memarlıq-tİkİntİ nəzarətİ xİdmətlərİnİn vəzİfələrİ və səlahİyyətlərİ
 2.1. Dövlət memarlıq-tikinti nəzarəti funksiyasını həyata keçirən xidmətlərin əsas vəzifələri sifarişçi, tərtibatçı və podratçı tərəfindən şəhərsalma və tikintinin (yeni tikilən və yenidən qurulan bina, qurğu, mühəndis-nəqliyyat obyekti və kommunikasiyaları) bütün mərhələlərinin, habelə tikintisi tamamlanmış obyektlərin istismara qəbulunun və tikililərin keyfiyyət səviyyələrinin qüvvədə olan tikinti norma, qayda və standartlarına, təsdiq olunmuş layihə sənədlərinin tələblərinə uyğun olmasına nəzarət etməkdir.
 2.2. Dövlət memarlıq-tikinti nəzarəti funksiyasını həyata keçirən xidmətlər vəzifələrinə müvafiq olaraq, aşağıdakı səlahiyyətlərə malikdirlər:
-şəhərsalma fəaliyyətinin subyektləri olan sifarişçi, tərtibatçısı və podratçının (mülkiyyət və tabeliyindən asılı olmayaraq) hüquqi şəxslərində, hüquqi şəxs olmayan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxslərdə təşkilati-hüquqi qaydaya uyğun müvafiq sənədlərin (dövlət qeydiyyatı, vergi orqanlarında uçotu, tikinti aparılmasına və başlanmasına icazələr, obyektin layihəsi, dövlət ekspertizasının müsbət rəyi və qeydiyyatı, müvafiq fəaliyyət növləri üzrə lisenziyası və s.) olmasını yoxlamaq; [^41]
+şəhərsalma fəaliyyətinin subyektləri olan sifarişçi, tərtibatçısı və podratçının (mülkiyyət və tabeliyindən asılı olmayaraq) hüquqi şəxslərində, hüquqi şəxs olmayan sahibkarlıq fəaliyyəti ilə məşğul olan fiziki şəxslərdə təşkilati-hüquqi qaydaya uyğun müvafiq sənədlərin (dövlət qeydiyyatı, vergi orqanlarında uçotu, tikinti aparılmasına və başlanmasına icazələr, obyektin layihəsi, dövlət ekspertizasının müsbət rəyi və qeydiyyatı, müvafiq fəaliyyət növləri üzrə lisenziyası və s.) olmasını yoxlamaq; [^42]
 şəhər və digər yaşayış məskənlərinin inkişafının planlaşdırılması, onların torpaqlarından təyinatı üzrə və səmərəli istifadə olunması, qorunması, tikintisi və yenidən qurulmasında şəhərsalma norma və qaydalarına əməl olunmasına nəzarət etmək;
 mülkiyyət forması və mənsubiyyətindən asılı olmayaraq, şəhərsalma obyektlərinin tikintisi və yenidənqurulması üzrə tərtib olunmuş layihə sənədləri və görülmüş tikinti işlərinin müvafiq tikinti norma, qayda və standartlarına, tikinti aparılmasına və başlanmasına verilən icazə sənədlərinin tələblərinə uyğunluğunu yoxlamaq;
 lazım gələrsə sifarişçi, tərtibatçı və podratçıdan bina, qurğu, mühəndis-nəqliyyat təminatı obyekti və kommunikasiyaların ayrı-ayrı konstruktiv elementlərinin seçmə açılmasını, əlavə laboratoriya və digər sınaqların aparılmasını, icra sxemlərinin tərtibini, ölçmələrin keçirilməsini tələb etmək;
@@ -1313,19 +1313,20 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^23]: 6 may 2008-ci il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma sənədlərinin tərkibi, tərtibatı, razılaşdırılması, dövlət ekspertizası aparılması və təsdiq olunması Qaydaları»nın 13.6-cı bəndinin ikinci abzasında «Dövlət Tikinti və Arxitektura Komitəsi» sözləri «Dövlət Şəhərsalma və Arxitektura Komitəsi və Fövqəladə Hallar Nazirliyi» sözləri ilə əvəz edilmişdir.
 [^24]: 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhərsalma layihələrinin tərtibatına aid ümumi tələblər”in “Qeyd” hissəsinin 2-ci bəndində “, sifarişçinin və arxiv xidmətinin müvafiq qaydada müəyyənləşdirdiyi müddətdə daimi saxlanılmasını” sözləri “Milli arxiv fondu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş müddətlərdə mühafizəsini” sözləri ilə əvəz edilmişdir.
 [^25]: 29 dekabr 2005-ci il tarixli 245 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma sənədlərinin tərkibi, tərtibatı, razılaşdırılması, dövlət ekspertizası aparılması və təsdiq olunması Qaydaları»na 11 nömrəli əlavənin beşinci və 13 nömrəli əlavənin yeddinci abzaslarında «kəndli (fermer)» sözləri «ailə kəndli» sözləri ilə əvəz edilmişdir.
-[^26]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11 nömrəli əlavənin «Ərazi» hissəsinin onuncu abzasında «istirahət (rekreasiya)» sözləri «turizm və rekreasiya» sözləri ilə əvəz edilmişdir.
-[^27]: 30 oktyabr 2021-ci il tarixli 326 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhərsalma sənədlərinin tərkibi, tərtibatı, razılaşdırılması, dövlət ekspertizası aparılması və təsdiq olunması Qaydaları”na 11 nömrəli əlavə - “Rayon planlaşdırma sxemi və layihəsinin əsas texniki-iqtisadi göstəriciləri”nin ikinci cədvəlinin “Sosial infrastruktur” bölməsinin doqquzuncu sətrində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
-[^28]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12 nömrəli əlavənin «Ərazi» hissəsinin onuncu abzasında «rekreasiyaların» sözündən əvvəl «turizmin və» sözləri əlavə edilmişdir.
-[^29]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12 nömrəli əlavənin «Ərazi» hissəsinin iyirmi dördüncü abzasında isə «istirahət (rekreasiya) və» sözləri «turizm və rekreasiya,» sözləri ilə əvəz edilmişdir.
-[^30]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhər (qəsəbə) yaşayış məskəninin Baş planının əsas texniki iqtisadi göstəriciləri”nin “Əhaliyə mədəni-məişət xidməti sisteminin müəssisələri” hissəsinin ikinci sətrində “Uşaq məktəbəqədər müəssisələri” sözləri “Məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
-[^31]: 7 fevral 2008-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12 nömrəli əlavənin «Nəqliyyat xidməti» bölməsinin birinci abzasında «Sərnişin ictimai» sözləri «Ümumi istifadədə olan sərnişin» sözləri ilə əvəz edilmişdir.
-[^32]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13 nömrəli əlavənin «Ərazi» hissəsinin on üçüncü abzasında «sağlamlıq-rekreasiya» sözləri «sağlamlıq, turizm və rekreasiya» sözləri ilə əvəz edilmişdir.
-[^33]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13 nömrəli əlavənin «Ərazi» hissəsinin otuz beşinci abzasında «rekreasiya» sözü «turizm və rekreasiya zonaları,» sözləri ilə əvəz edilmişdir.
-[^34]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kənd yaşayış məskəninin Baş planına əsas texniki-iqtisadi göstəriciləri”nin “Əhaliyə mədəni-məişət xidməti sisteminin müəssisələri” hissəsinin üçüncü sətrində “uşaq məktəbəqədər müəssisələri” sözləri “məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
-[^35]: 7 fevral 2008-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13 nömrəli əlavənin «Nəqliyyat» bölməsində «ictimai» sözü «ümumi istifadədə olan» sözləri ilə əvəz edilmişdir.
-[^36]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müfəssəl planlaşdırma layihəsinin əsas texniki-iqtisadi göstəriciləri”nin “Əhaliyə xidmət müəssisə və idarələri” hissəsinin ikinci sətrində “Uşaq məktəbəqədər müəssisələri” sözləri “Məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
-[^37]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərazinin tikinti-planlaşdırma layihəsinin əsas texniki-iqtisadi göstəriciləri”nin “Xidmət müəssisə və idarələri” hissəsinin ikinci sətrində “Uşaq məktəbəqədər müəssisələri” sözləri “Məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
-[^38]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları"nın 1.2-ci bəndində "yenidənqurma (genişləndirmə, texniki yeniləşdirmə)" sözləri "yenidən qurulma" sözləri ilə əvəz edilmişdir.
-[^39]: 6 may 2008-ci il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları»nın 1.3-cü bəndində «Azərbaycan Respublikası Dövlət Tikinti və Arxitektura Komitəsinin Dövlət arxitektura-tikinti nəzarəti idarəsi (müfəttişliyi)» sözləri «Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi və Azərbaycan Respublikası Fövqəladə Hallar Nazirliyi» sözləri ilə əvəz edilmişdir.
-[^40]: 6 may 2008-ci il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları»nın 1.4-cü bəndində «Dövlət Tikinti və Arxitektura Komitəsi» sözləri «Dövlət Şəhərsalma və Arxitektura Komitəsi» sözləri ilə əvəz edilmişdir.
-[^41]: 4 sentyabr 2008-ci il tarixli 202 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları»nın 2.2-ci bəndinin ikinci abzasından «dövlət qeydiyyatı,» sözləri çıxarılmışdır.
+[^26]: 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Rayon planlaşdırma sxemi və layihəsinin əsas texniki-iqtisadi göstəriciləri”n 1-ci cədvəlinin “Göstəricilər” bölməsinin beşinci sətrində “çoxillik əkmələr, dincə qoyulmuş” sözləri “çoxillik əkmələrin altında olan torpaqlar” sözləri ilə əvəz edilmişdir.
+[^27]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11 nömrəli əlavənin «Ərazi» hissəsinin onuncu abzasında «istirahət (rekreasiya)» sözləri «turizm və rekreasiya» sözləri ilə əvəz edilmişdir.
+[^28]: 30 oktyabr 2021-ci il tarixli 326 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhərsalma sənədlərinin tərkibi, tərtibatı, razılaşdırılması, dövlət ekspertizası aparılması və təsdiq olunması Qaydaları”na 11 nömrəli əlavə - “Rayon planlaşdırma sxemi və layihəsinin əsas texniki-iqtisadi göstəriciləri”nin ikinci cədvəlinin “Sosial infrastruktur” bölməsinin doqquzuncu sətrində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^29]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12 nömrəli əlavənin «Ərazi» hissəsinin onuncu abzasında «rekreasiyaların» sözündən əvvəl «turizmin və» sözləri əlavə edilmişdir.
+[^30]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12 nömrəli əlavənin «Ərazi» hissəsinin iyirmi dördüncü abzasında isə «istirahət (rekreasiya) və» sözləri «turizm və rekreasiya,» sözləri ilə əvəz edilmişdir.
+[^31]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhər (qəsəbə) yaşayış məskəninin Baş planının əsas texniki iqtisadi göstəriciləri”nin “Əhaliyə mədəni-məişət xidməti sisteminin müəssisələri” hissəsinin ikinci sətrində “Uşaq məktəbəqədər müəssisələri” sözləri “Məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^32]: 7 fevral 2008-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 12 nömrəli əlavənin «Nəqliyyat xidməti» bölməsinin birinci abzasında «Sərnişin ictimai» sözləri «Ümumi istifadədə olan sərnişin» sözləri ilə əvəz edilmişdir.
+[^33]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13 nömrəli əlavənin «Ərazi» hissəsinin on üçüncü abzasında «sağlamlıq-rekreasiya» sözləri «sağlamlıq, turizm və rekreasiya» sözləri ilə əvəz edilmişdir.
+[^34]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13 nömrəli əlavənin «Ərazi» hissəsinin otuz beşinci abzasında «rekreasiya» sözü «turizm və rekreasiya zonaları,» sözləri ilə əvəz edilmişdir.
+[^35]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Kənd yaşayış məskəninin Baş planına əsas texniki-iqtisadi göstəriciləri”nin “Əhaliyə mədəni-məişət xidməti sisteminin müəssisələri” hissəsinin üçüncü sətrində “uşaq məktəbəqədər müəssisələri” sözləri “məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^36]: 7 fevral 2008-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 13 nömrəli əlavənin «Nəqliyyat» bölməsində «ictimai» sözü «ümumi istifadədə olan» sözləri ilə əvəz edilmişdir.
+[^37]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müfəssəl planlaşdırma layihəsinin əsas texniki-iqtisadi göstəriciləri”nin “Əhaliyə xidmət müəssisə və idarələri” hissəsinin ikinci sətrində “Uşaq məktəbəqədər müəssisələri” sözləri “Məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^38]: 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ərazinin tikinti-planlaşdırma layihəsinin əsas texniki-iqtisadi göstəriciləri”nin “Xidmət müəssisə və idarələri” hissəsinin ikinci sətrində “Uşaq məktəbəqədər müəssisələri” sözləri “Məktəbəqədər təhsil müəssisələri” sözləri ilə əvəz edilmişdir.
+[^39]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları"nın 1.2-ci bəndində "yenidənqurma (genişləndirmə, texniki yeniləşdirmə)" sözləri "yenidən qurulma" sözləri ilə əvəz edilmişdir.
+[^40]: 6 may 2008-ci il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları»nın 1.3-cü bəndində «Azərbaycan Respublikası Dövlət Tikinti və Arxitektura Komitəsinin Dövlət arxitektura-tikinti nəzarəti idarəsi (müfəttişliyi)» sözləri «Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi və Azərbaycan Respublikası Fövqəladə Hallar Nazirliyi» sözləri ilə əvəz edilmişdir.
+[^41]: 6 may 2008-ci il tarixli 109 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları»nın 1.4-cü bəndində «Dövlət Tikinti və Arxitektura Komitəsi» sözləri «Dövlət Şəhərsalma və Arxitektura Komitəsi» sözləri ilə əvəz edilmişdir.
+[^42]: 4 sentyabr 2008-ci il tarixli 202 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə «Şəhərsalma fəaliyyətinə, o cümlədən şəhərsalma sənədlərinin həyata keçirilməsində sifarişçinin, tərtibatçının və podratçının fəaliyyətinə də nəzarətin həyata keçirilməsi Qaydaları»nın 2.2-ci bəndinin ikinci abzasından «dövlət qeydiyyatı,» sözləri çıxarılmışdır.
