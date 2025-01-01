@@ -15,7 +15,7 @@ Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının İqtisa
 2.2.2. 6.1-ci, 6.6-cı, 6.15-ci bəndlərdə və 6.15.2-ci yarımbənddə “AİBNDA-nın” sözü “Xidmətin” sözü ilə əvəz edilsin;
 2.2.3. “Qeyd” hissəsi ləğv edilsin.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 13 avqust tarixli 275 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 8, maddə 1009; 2016, № 2 (II kitab), maddə 362; 2018, № 8, maddə 1817; 2020, № 6, maddə 813; Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 21 fevral tarixli 48 nömrəli Qərarı) ilə təsdiq edilmiş “İstehlakçıların su təchizatı və tullantı sularının axıdılması sisteminə qoşulması üçün texniki şərtlərin verilməsi və qoşulması Qaydaları”nın 2.29-cu bəndinin birinci cümləsində və həmin Qaydaların 1 nömrəli əlavəsində “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri ilə əvəz edilsin. [^1]
-4. “Torpaqların kateqoriyalara aid edilməsi və onların bir kateqoriyadan digərinə keçirilməsi Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 20 yanvar tarixli 10 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 1, maddə 124; 2020, № 5, maddə 635; 2021, № 6 (IV kitab), maddə 676) aşağıdakı dəyişikliklər edilsin:
+4. “Torpaqların kateqoriyalara aid edilməsi və onların bir kateqoriyadan digərinə keçirilməsi Qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 20 yanvar tarixli 10 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 1, maddə 124; 2020, № 5, maddə 635; 2021, № 6 (IV kitab), maddə 676) aşağıdakı dəyişikliklər edilsin:[^2]
 4.1. ikinci abzas 1-ci hissə hesab edilsin və aşağıdakı məzmunda 2-ci hissə əlavə edilsin:
 “2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 4.2. həmin Qərarla təsdiq edilmiş “Torpaqların kateqoriyalara aid edilməsi və onların bir kateqoriyadan digərinə keçirilməsi Qaydaları” üzrə:
@@ -27,5 +27,10 @@ Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının İqtisa
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 26 fevral 2022-ci il
 № 61
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2024-cü il, “Xalq” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1451)
+2. 20 iyun 2024-cü il tarixli 305 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 iyun 2024-cü il, “Xalq” qəzeti, 25 iyun 2024-cü il, № 130, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 725)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 iyun 2024-cü il tarixli 305 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
+[^2]: 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
