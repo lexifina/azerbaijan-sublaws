@@ -27,6 +27,7 @@ Q A Y D A L A R I
 - zavodda istehsal olunan gəmilərə, əsas və ya asma mühərriklərə aid olan texniki sənədlərin əsli və surəti;
 - gəminin dövlət qeydiyyatına alınması üçün müəyyən edilmiş haqqın ödənilməsini təsdiq edən sənəd;
 - Azərbaycan Respublikasının qanunvericiliyində nəzərdə tutulmuş digər hüquq müəyyən edən sənədlər.
+2.2-1. Bu Qaydaların 2.2-ci bəndində nəzərdə tutulmuş sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^1]
 2.3. Dövlət qeydiyyatına təqdim olunmuş bütün sənədlərdə aparılan qeydlər Azərbaycan Respublikasının dövlət dilində tərtib olunmalıdır (və ya qanunvericiliklə müəyyən edilmiş qaydada təsdiq edilmiş Azərbaycan Respublikasının dövlət dilinə tərcümə).
 2.4. Qeydiyyat zamanı təqdim olunan rəsmi xarici sənədlər Azərbaycan Respublikasının xarici ölkələrdəki diplomatik nümayəndəliklərində və ya konsulluqlarında müəyyən olunmuş qaydada təsdiq edilməlidir.
 2.5. Hüquqi şəxsə məxsus olan gəminin dövlət qeydiyyatı üçün bu Qaydaların 2.2 bəndində göstərilənlərdən əlavə aşağıdakı sənədlər təqdim olunur:
@@ -34,11 +35,12 @@ Q A Y D A L A R I
 - qeydiyyatdan keçirilən gəminin, müəssisənin balansında olması haqqında arayış;
 - gəminin istismarına görə məsul şəxsin təyinatı haqqında, müəssisə rəhbəri tərəfindən verilmiş əmrin surəti;
 - dövlət qeydiyyatı üçün lazım olan sənədləri Müfəttişliyə təqdim edən şəxsə verilmiş etibarnamə.
+2.5-1. Bu Qaydaların 2.5-ci bəndində nəzərdə tutulmuş sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
 2.6. Azərbaycan Respublikasının ərazisində yaşayan əcnəbilərə və vətəndaşlığı olmayan şəxslərə məxsus olan gəmilərin dövlət qeydiyyatı ümumi əsaslarla həyata keçirilir.
 2.7. Qeydiyyatdan keçmiş gəmiyə gəmi bileti təqdim edildikdən sonra qeydiyyat üçün təqdim edilmiş sənədlərin əsli qaytarılır.
 2.8. Qeydə alınmış gəmiyə bort nömrəsi və gəmi sahibinə gəmi bileti verilir. (əlavə 3).
 2.9. Ərizə kartı Müfəttişliyin arxivində saxlanılır.
-2.10. Gəminin dövlət qeydiyyatına alınması üçün təqdim olunmuş sənədlərdə müəyyən olunmuş qaydada təsdiq edilməmiş qeydlər, silinmiş sözlər və digər düzəlişlər olduğu halda sənədlər icraya qəbul edilmir.
+2.10. Gəminin dövlət qeydiyyatına alınması üçün təqdim olunmuş sənədlərdə (bu Qaydaların 2.2-1-ci və 2.5-1-ci bəndlərinin tələbləri nəzərə alınmaqla) müəyyən olunmuş qaydada təsdiq edilməmiş qeydlər, silinmiş sözlər və digər düzəlişlər olduğu halda sənədlər icraya qəbul edilmir.[^3]
 2.11. Vərəsəlik üzrə alınmış gəmilərdən başqa, gəmilərin qeydiyyatı 16 yaşına çatmış şəxslər üçün edilə bilər. Gəmi vərəsəlik hüquqi ilə 16 yaşına çatmamış şəxsin adına qeydə götürülərkən qeyd vərəqində valideynin və ya qəyyumun soyadı, adı, atasının adı yazılır və qeyd olunur ki, valideynlərin, himayədar orqanların və qəyyumun razılığı olmadan gəminin qeydiyyatdan çıxarılması qadağandır.
 2.12. Qeydiyyata götürülməmiş gəmilərin istismarı qadağandır.
 3. Gəminin təkrar dövlət qeydiyyatı
@@ -54,6 +56,7 @@ Q A Y D A L A R I
 - təkrar dövlət qeydiyyatına görə müəyyən olunmuş haqqın ödənilməsini təsdiq edən sənəd;
 - gəminin istismara yararlı olması haqqında texniki baxış aktı.
 Gəmi təkrar dövlət qeydiyyatına alındıqda gəmi sahibinə yeni gəmi bileti verilir və ya mövcud olan gəmi biletində müvafiq düzəlişlər edilir.
+3.2-1. Bu Qaydaların 3.2-ci bəndində nəzərdə tutulmuş sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^4]
 3.3. Gəminin mühərriki daha zəif və ya eyni gücə malik mühərriklə əvəz olunduqda gəmi təkrar dövlət qeydiyyatına alınmadan qeydiyyat reyestr kitabında və gəmi biletində müvafiq düzəlişlər edilir.
 4. Gəminin qeydiyyatının rəsmiləşdirilməsi
 4.1. Gəmi biletinin alınması faktı, gəmi mülkiyyətçisinin və ya onun səlahiyyətli nümayəndəsinin qeydiyyat reyestr kitabında imzası ilə təsdiq edilir.
@@ -108,7 +111,7 @@ Gəmi təkrar dövlət qeydiyyatına alındıqda gəmi sahibinə yeni gəmi bile
 8.1. Gəminin dövlət qeydiyyatından aşağıdakı hallarda imtina edilir:
 - səlahiyyəti olmayan şəxs tərəfindən qeydiyyata alınmaq üçün müraciət olunduqda;
 - gəminin əvvəlki reyestrindən çıxarılması ilə bağlı tələblərə riayət olunmadıqda;
-- dövlət qeydiyyatı üçün təqdim olunmuş sənədlər Azərbaycan Respublikasının qüvvədə olan qanunvericiliyində nəzərdə tutulmuş tələblərə uyğun olmadıqda.
+- dövlət qeydiyyatı üçün təqdim olunmuş sənədlər (bu Qaydaların 2.2-1-ci, 2.5-1-ci və 3.2-1-ci bəndlərinin tələbləri nəzərə alınmaqla) Azərbaycan Respublikasının qüvvədə olan qanunvericiliyində nəzərdə tutulmuş tələblərə uyğun olmadıqda.[^5]
 8.2. Gəmi dövlət qeydiyyatına götürülmədikdə imtina hallarının konkret səbəbləri Müfəttişliyin rəhbərliyi tərəfindən gəmi sahibinə yazılı şəkildə təqdim edilir.
 8.3. Gəminin dövlət qeydiyyatı qanunvericiliyin və bu Qaydaların tələbləri pozularaq həyata keçirildikdə, həmçinin imtina üçün əsas olan hallar gələcəkdə müəyyən edildikdə dövlət qeydiyyatı etibarsız hesab olunur.
 Bu halda gəmi bileti dövlət qeydiyyatı orqanına təhvil verilərək, üzərində "qeydiyyat etibarsızdır" qeydi aparılır. Bu cür qeydlər dövlət qeydiyyat reyestr kitabında və qeydiyyatdan çıxarılmış gəmilər üçün arxivdə saxlanılan ərizə kartında da aparılır.
@@ -118,3 +121,12 @@ Bu halda gəmi bileti dövlət qeydiyyatı orqanına təhvil verilərək, üzər
 8.7. Gəmi texniki cəhətdən tamamilə işlənib sıradan çıxdıqda, yaxud məhv olduqda texniki baxış zamanı bu hallar aktla təsdiq edildikdə gəminin silinməsi üçün Müfəttişlik tərəfindən qərar çıxarılır və dövlət reyestr kitabında müvafiq qeydlər edilir. Belə hallarda gəmi bileti alınır və Müfəttişliyin arxivində saxlanılır.
 9. Yekun müddəalar
 Bu Qaydalar dövlət qeydiyyatına alındığı gündən qüvvəyə minir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il)
+QAYDALARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmilərin dövlət qeydiyyatı Qaydaları”na yeni məzmunda 2.2-1-ci bənd əlavə edilmişdir.
+[^2]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmilərin dövlət qeydiyyatı Qaydaları”na yeni məzmunda 2.5-1-ci bənd əlavə edilmişdir.
+[^3]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmilərin dövlət qeydiyyatı Qaydaları”nın 2.10-cu bəndə “sənədlərdə” sözündən sonra “(bu Qaydaların 2.2-1-ci və 2.5-1-ci bəndlərinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^4]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin 2007-ci il 16 iyul tarixli 073 nömrəli əmri ilə təsdiq edilmiş “Kiçik həcmli gəmilərin dövlət qeydiyyatı Qaydaları”na 3.2-1-ci bənd əlavə edilmişdir.
+[^5]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmilərin dövlət qeydiyyatı Qaydaları”nın 8.1-bəndin dördüncü abzasına “sənədlər” sözündən sonra (bu Qaydaların 2.2-1-ci, 2.5-1-ci və 3.2-1-ci bəndlərinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.

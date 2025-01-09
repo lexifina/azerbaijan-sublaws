@@ -27,8 +27,9 @@ Q A Y D A L A R I
 - sağlamlıq haqqında arayış;
 - 3x4 ölçüdə 2 ədəd şəkil;
 - gəmi sürücüsünün şəxsiyyətini təsdiq edən sənəd (imtahan günü təqdim olunur).
-3.2. Gəmi sürücüsü 3.1-ci bənddə göstərilən sənədlərin hamısını təqdim etmədikdə imtahana buraxılmır.
-3.3. İmtahana buraxılma 3.1-ci bənddə göstərilən sənədlər yoxlanıldıqdan sonra İmtahan Komissiyasının sədri tərəfindən həyata keçirilir.
+3.1-1. Bu Qaydaların 3.1-ci bəndində nəzərdə tutulmuş sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^1]
+3.2. Gəmi sürücüsü 3.1-ci bənddə göstərilən sənədlərin (bu Qaydaların 3.1-1-ci bəndinin tələbləri nəzərə alınmaqla) hamısını təqdim etmədikdə imtahana buraxılmır.[^2]
+3.3. İmtahana buraxılma 3.1-ci bənddə göstərilən sənədlər (bu Qaydaların 3.1-1-ci bəndinin tələbləri nəzərə alınmaqla) yoxlanıldıqdan sonra İmtahan Komissiyasının sədri tərəfindən həyata keçirilir.[^3]
 3.4. İmtahana buraxılma haqqında qərar İmtahan Komissiyasının təqdimatına əsasən Müfəttişliyin rəisi tərəfindən qəbul edilir.
 3.5. Gəmi sürücüsü imtahana buraxılmadıqda, imtinanın səbəbi göstərilməklə təqdim etdiyi sənədlər geri qaytarılır.
 3.6. Gəmi sürücülərinin imtahana buraxılmaması ilə razı olmadığı halda onun ərizəsinə Müfəttişlik tərəfindən ərizə daxil olduğu gündən beş gün müddətində baxılır.
@@ -65,12 +66,13 @@ Q A Y D A L A R I
 - 60 kv.m qədər sahəsi olan yelkənli gəmi üçün - 1-ci dərəcəli yaxta sürücüsü vəsiqəsi;
 - 22 kv.m qədər sahəsi olan yelkənli gəmi üçün - 2-ci dərəcəli yaxta sürücüsü vəsiqəsi;
 - 12 kv.m qədər sahəsi olan yelkənli gəmi üçün - 3-cü dərəcəli yaxta sürücüsü vəsiqəsi.
+5.3-1. Bu Qaydaların 5.3-cü bəndində nəzərdə tutulmuş sənədlərin Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^4]
 5.4. Sürücülük vəsiqəsində üzmə rayonu haqqında aşağıdakı qeydlər aparılır:
 - gəmi sürücüsü imtahanda "daxili dəniz sularında" üzmə hüququ qazanmışdırsa, ona "DDS" dərəcəsi verilir;
 - gəmi sürücüsü "daxili su yollarında" üzmə hüququ qazanırsa, ona "DSY" dərəcəsi verilir;
 - gəmi sürücüsü "qapalı su hövzələrində" üzmə hüququ qazanırsa, ona "QSH" dərəcəsi verilir.
 5.5. Sürücülük vəsiqəsi 5 (beş) il müddətinə verilir.
-5.6. Sürücülük vəsiqəsinin qüvvədə olma müddəti bitdikdə gəmi sürücüləri bu Qaydalarda nəzərdə tutulmuş sənədləri təqdim edir və imtahan vermədən müsahibədən keçirlər. Müsahibədən keçən gəmi sürücülərinə yeni sürücülük vəsiqəsi verilir.
+5.6. Sürücülük vəsiqəsinin qüvvədə olma müddəti bitdikdə gəmi sürücüləri bu Qaydalarda nəzərdə tutulmuş sənədləri (bu Qaydaların 5.3-1-ci bəndinin tələbləri nəzərə alınmaqla) təqdim edir və imtahan vermədən müsahibədən keçirlər. Müsahibədən keçən gəmi sürücülərinə yeni sürücülük vəsiqəsi verilir.[^5]
 5.7. Sürücülük vəsiqəsi tərtib edilmiş imtahan protokolu əsasında doldurulur, Müfəttişlik tərəfindən möhürlənir, imzalanır və 10 (on) gün ərzində gəmi sürücülərinə təqdim edilir. Vəsiqədə göstərilmiş qeydlər sürücülük vəsiqəsinin verilməsi haqqında qeydiyyat kitabında (əlavə 4) öz əksini tapır. Sürücülük vəsiqəsinin alınması qeydiyyat kitabında gəmi sürücüsünün şəxsi imzası ilə təsdiq edilir.
 5.8. Sürücülük vəsiqəsində qeyd olunmuş üzmə rayonu və gəminin tipi, gəmi sürücüsünün yazılı ərizəsinə əsasən, təyin olunmuş imtahandan keçdikdən sonra dəyişdirilir. Bu halda yeni vəsiqə verilir, əvvəlki vəsiqə geri alınır və bir il saxlanıldıqdan sonra ləğv edilir.
 6. Kiçik həcmli gəmilərin təcrübi idarə olunması bacarıqlarının yoxlanılma qaydaları
@@ -154,3 +156,12 @@ Qeydiyyat kitabı
 s/s № | Sənədin seriyası və nömrəsi | Adı, soyadı, atasının adı | Anadan olduğu tarix | Ev ünvanı | Protokol | Təqdim olunmuşdur | Verilmə tarixi | İmza
 № | Tarixi
 2sm | 3sm | 8sm | 3sm | 7sm | 2sm | 2sm | 2sm | 5sm | 2sm | 2sm
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il)
+QAYDALARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmi sürmək hüququ üçün imtahan və attestasiya Qaydaları”na yeni məzmunda 3.1-1-ci bənd əlavə edilmişdir.
+[^2]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmi sürmək hüququ üçün imtahan və attestasiya Qaydaları”nın 3.2-ci bəndə “sənədlərin” sözündən sonra “(bu Qaydaların 3.1-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^3]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmi sürmək hüququ üçün imtahan və attestasiya Qaydaları”nın 3.3-cü bəndə “sənədlər” sözündən sonra “(bu Qaydaların 3.1-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^4]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmi sürmək hüququ üçün imtahan və attestasiya Qaydaları”na yeni məzmunda 5.3-1-ci bənd əlavə edilmişdir.
+[^5]: 26 dekabr 2024-cü il tarixli 20/01-017 nömrəli Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412261017, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 8 yanvar 2025-ci il) ilə “Kiçik həcmli gəmi sürmək hüququ üçün imtahan və attestasiya Qaydaları”nın 5.6-cı bəndə “sənədləri” sözündən sonra “(bu Qaydaların 5.3-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
