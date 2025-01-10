@@ -37,8 +37,8 @@ QAYDALARI
 1.2.8. Geoportal – milli məkan məlumatlarının axtarılmasını, əldə edilməsini və xidmətlərin göstərilməsini təmin edən informasiya ehtiyatı;
 1.2.9. milli məkan məlumatlarının monitorinqi – milli məkan məlumatlarının aero, peyk və ya digər vasitələrdən daxil olan məlumatlar əsasında təsdiq edilməsi ilə bağlı həyata keçirilən nəzarət tədbirləri.
 1.3. Bu Qaydalarda istifadə olunan digər anlayışlar “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanunu və “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı, o cümlədən Azərbaycan Respublikasının digər normativ hüquqi aktları ilə müəyyən edilmiş mənaları ifadə edir.
-1.4. MMM informasiya sisteminin yaradılmasını, idarə olunmasını, fəaliyyətinin təşkilini və inkişafını sistemin operatoru (bundan sonra - Operator) – Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti təmin edir.[^4]
-1.5. “Elektron hökumət” portalının (bundan sonra – Portal) altsistemi olan Geoportalın yaradılmasını, idarə olunmasını, fəaliyyətinin təşkilini və inkişafını Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra - Əlaqələndirici qurum) təmin edir. [^5]
+1.4. MMM informasiya sisteminin yaradılmasını, idarə olunmasını, fəaliyyətinin təşkilini və inkişafını sistemin operatoru (bundan sonra – Operator) – Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti təmin edir.[^4]
+1.5. “Elektron hökumət” portalının (bundan sonra – Portal) altsistemi olan Geoportalın yaradılmasını, idarə olunmasını, fəaliyyətinin təşkilini və inkişafını Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – Əlaqələndirici qurum) təmin edir.[^5]
 1.6. Milli məkan məlumatlarının formalaşdırılmasını, əldə edilməsini, idarə olunmasını, aktuallığının təmin edilməsini və mühafizəsini dövlət qurumları səlahiyyətlərinə uyğun olaraq həyata keçirirlər.
 1.7. Dövlət qurumları tərəfindən milli məkan məlumatlarının təkrar formalaşdırılmasına yol verilmir.
 1.8. Dövlət informasiya ehtiyatlarında və sistemlərində formalaşdırılan, əldə edilən və istifadə olunan milli məkan məlumatları və metaməlumatlar Azərbaycan Respublikasının mülkiyyətidir.
@@ -91,7 +91,7 @@ QAYDALARI
 3.8.4. MMM informasiya sistemi vasitəsilə milli məkan məlumatlarının formalaşdırılmasını həyata keçirən dövlət qurumlarına sorğular göndərmək, həmin sorğulara cavab almaq;
 3.8.5. MMM informasiya sisteminin fəaliyyətinin təkmilləşdirilməsinə dair təkliflər vermək;
 3.8.6. bu Qaydalardan irəli gələn digər hüquqları həyata keçirmək.
-3.9. Milli məkan məlumatlarından istifadə ilə bağlı dövlət qurumlarına, yerli özünüidarəetmə orqanlarına, hüquqi və fiziki şəxslərə bu Qaydaların 6.0.7-ci və 6.0.8-ci yarımbəndində qeyd edilən xidmətlər göstərilir.
+3.9. Milli məkan məlumatlarından istifadə ilə bağlı dövlət qurumlarına, yerli özünüidarəetmə orqanlarına, hüquqi və fiziki şəxslərə bu Qaydaların 6.0.7-ci və 6.0.8-ci yarımbəndində qeyd edilən xidmətlər göstərilir.[^6]
 3.10. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələr əsasında milli məkan məlumatlarının və metaməlumatların transsərhəd ötürülməsi və istifadəsi mümkündür.
 3.11. Milli məkan məlumatları üzrə xidmətlər, bu Qaydaların 3.3.1-3.3.5-ci yarımbəndlərində və 3.10-cu bəndində qeyd edilən hallar istisna olmaqla, ödənişli qaydada göstərilir.
 3.12. Milli məkan məlumatlarından istifadəyə görə ödənişləri (xidmət haqqı) Operatorun təklifləri əsasında Azərbaycan Respublikasının Tarif Şurası müəyyən edir. Qeyd edilən ödənişlərdən toplanan vəsait Operator tərəfindən milli məkan məlumatları infrastrukturunun idarə edilməsinin və təkmilləşdirilməsinin maliyyələşdirilməsinə sərf edilir.
@@ -112,10 +112,10 @@ QAYDALARI
 5.0.4. milli məkan məlumatları ilə bağlı Operatorun monitorinq aparmasına şərait yaratmaq, zəruri məlumatları operatora təqdim etmək;
 5.0.5. milli məkan məlumatlarının formalaşdırılması və istifadəsi ilə bağlı beynəlxalq təcrübəni və standartları öyrənmək, tətbiq etmək, bu sahədə müvafiq ölkədaxili və beynəlxalq qurumlarla (təşkilatlarla) əməkdaşlıq etmək;
 5.0.6. bu Qaydalardan irəli gələn digər funksiyaları yerinə yetirmək.
-6. Operatorun funksiyaları
+6. Operatorun funksiyaları[^7]
 6.0. Operatorun funksiyaları aşağıdakılardır:
 6.0.1. milli məkan məlumatları infrastrukturunun formalaşdırılması, istifadəsi, saxlanılması və inkişaf etdirilməsi ilə bağlı tədbirlər görmək üçün aidiyyəti dövlət qurumlarının əməkdaşlarından ibarət işçi qruplar yaratmaq, o cümlədən işçi qrupların fəaliyyətinə ekspert və mütəxəssislər cəlb etmək;
-6.0.2. aidiyyəti dövlət qurumları ilə birlikdə milli məkan məlumatları infrastrukturunun inkişaf etdirilməsi ilə bağlı perspektiv və illik tədbirlər planlarını hazırlamaq və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi vasitəsilə Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etmək;[^6]
+6.0.2. aidiyyəti dövlət qurumları ilə birlikdə milli məkan məlumatları infrastrukturunun inkişaf etdirilməsi ilə bağlı perspektiv və illik tədbirlər planlarını hazırlamaq və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi vasitəsilə Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim etmək;[^8]
 6.0.3. milli məkan məlumatları infrastrukturunun istifadəsi və inkişafı ilə bağlı aidiyyəti dövlət qurumlarına təkliflər vermək, bu sahədə beynəlxalq təşkilatlarla və xarici dövlətlərin aidiyyəti qurumları ilə əməkdaşlıq etmək və təcrübə mübadiləsi aparmaq;
 6.0.4. milli məkan məlumatlarının elektron informasiya ehtiyatını, o cümlədən metaməlumatları dövlət informasiya ehtiyatlarının və sistemlərinin inteqrasiyası və MMM informasiya sistemində yaradılan inteqrasiya pəncərəsi vasitəsilə formalaşdırmaq;
 6.0.5. aidiyyəti dövlət qurumları ilə birlikdə milli məkan məlumatlarının mühafizəsini, aktuallığını, tamlığını və əlçatanlığını təmin etmək;
@@ -130,6 +130,7 @@ QAYDALARI
 1. 2 avqust 2022-ci il tarixli 1786 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 2 avqust 2022-ci il, “Xalq” qəzeti 4 avqust 2022-ci il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 846)
 2. 14 dekabr 2023-cü il tarixli 2388 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1649)
 3. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
+4. 10 yanvar 2025-ci il tarixli 281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 yanvar 2025-ci il, “Xalq” qəzeti, 11 yanvar 2025-ci il, № 5, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 21)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 avqust 2022-ci il tarixli 1786 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədə “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
@@ -137,4 +138,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^3]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^4]: 2 avqust 2022-ci il tarixli 1786 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Milli məkan məlumatlarının formalaşdırılması və inteqrasiyası Qaydaları”nın 1.4-cü bənddə “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
 [^5]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Milli məkan məlumatlarının formalaşdırılması və inteqrasiyası Qaydaları”nın 1.5-ci bəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^6]: 2 avqust 2022-ci il tarixli 1786 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Milli məkan məlumatlarının formalaşdırılması və inteqrasiyası Qaydaları”nın6.0.2-ci və 6.0.11-ci yarımbəndlərə “Azərbaycan Respublikasının Nazirlər Kabinetinə” sözlərindən əvvəl “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi vasitəsilə” sözləri əlavə edilmişdir.
+[^6]: 10 yanvar 2025-ci il tarixli 281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Milli məkan məlumatlarının formalaşdırılması və inteqrasiyası Qaydaları”nın 3.8-ci və 3.9-cu bəndləri ləğv edilmişdir.
+[^7]: 10 yanvar 2025-ci il tarixli 281 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Milli məkan məlumatlarının formalaşdırılması və inteqrasiyası Qaydaları”nın 6-cı hissəsi ləğv edilmişdir.
+[^8]: 2 avqust 2022-ci il tarixli 1786 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Milli məkan məlumatlarının formalaşdırılması və inteqrasiyası Qaydaları”nın6.0.2-ci və 6.0.11-ci yarımbəndlərə “Azərbaycan Respublikasının Nazirlər Kabinetinə” sözlərindən əvvəl “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi vasitəsilə” sözləri əlavə edilmişdir.
