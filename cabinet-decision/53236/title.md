@@ -1,8 +1,7 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin əməkhaqlarının artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 13 yanvar tarixli 3715 nömrəli Sərəncamının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşlarının sxemi bu Qərarın 1-15 nömrəli əlavələrinə uyğun olaraq təsdiq edilsin.
+1. Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşlarının sxemi bu Qərarın 1-15 nömrəli əlavələrinə uyğun olaraq təsdiq edilsin.[^1]
 2. Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda bilavasitə ixtisası üzrə çalışan işçilərə bu Qərarın 1-15 nömrəli əlavələrində qeyd olunan vəzifə maaşlarına elmlər doktoru elmi dərəcəsi üzrə 100 manat, fəlsəfə doktoru elmi dərəcəsi üzrə 60 manat əlavələr ödənilsin.
 3. “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2022-ci il 14 yanvar tarixli 10 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022, № 1, maddə 62, № 4, maddə 400) ləğv edilsin (3-cü hissə istisna olmaqla).
 4. Bu Qərar 2023-cü il yanvarın 1-dən tətbiq edilir.
@@ -44,7 +43,7 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 12. | Xadimə | 1007
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 16 yanvar tarixli 11 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə
 Bakı Beynəlxalq Multikulturalizm Mərkəzinin işçilərinin aylıq vəzifə maaşlarının
-CƏDVƏLİ[^1]
+CƏDVƏLİ[^2]
 Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 1. | İcraçı direktor | 2732
 2. | İcraçı direktorun müavini | 2458
@@ -239,9 +238,11 @@ Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
 Qeyd. *Regional mədəniyyət idarələrində, Bakı və Sumqayıt şəhərlərinin səhiyyə şöbələrində mövcud olan baş mühasiblər istisna olmaqla.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 fevral 2024-cü il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2024-cü il, “Xalq” qəzeti, 1 mart 2024-cü il, № 47, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 234)
+2. 10 yanvar 2025-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 yanvar 2025-ci il, “Xalq” qəzeti, 12 yanvar 2025-ci il, № 6, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 79)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 24 fevral 2024-cü il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Bakı Beynəlxalq Multikulturalizm Mərkəzinin işçilərinin aylıq vəzifə maaşlarının cədvəli” yeni redaksiyada verilmişdir.
+[^1]: 10 yanvar 2025-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci və 2-ci hissələr ləğv edilmişdir.
+[^2]: 24 fevral 2024-cü il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Bakı Beynəlxalq Multikulturalizm Mərkəzinin işçilərinin aylıq vəzifə maaşlarının cədvəli” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Sıra №-si | Vəzifələrin adı | Aylıq vəzifə maaşı (manatla)
     1. | İcraçı direktor | 2732
