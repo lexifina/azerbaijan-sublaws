@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. Azərbaycan Respublikası ərazisində tətbiq olunan müəllif müqavilələrinin nümunəsi təsdiq edilsin (Əlavə 1).
 3. Ədəbiyyat və incəsənət əsərlərindən istifadənin bəzi növlərinə görə müəllif qonorarının minimum miqdarları və hesablanması qaydaları təsdiq edilsin (Əlavə 3-8).
 4. Televiziya və radio verilişlərinin, televiziya filmlərinin və digər televiziya və radio əsərlərinin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları təsdiq edilsin (9 nömrəli əlavə).[^1]
-5. Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları” təsdiq edilsin (10 nömrəli əlavə).[^2]
+5. “Dövlət sifarişi ilə istehsal edilən filmlərin müəlliflərinə ödənilən müəllif qonorarlarının və haqlarının minimum miqdarı və verilməsi Qaydaları” təsdiq edilsin (10 nömrəli əlavə).[^2]
 6. Müəyyən edilsin ki, müəllif qonorarının bu qərarın 3-cü bəndində müəyyən edilmiş miqdarları 3 yanvar 1997-ci il tarixdən tətbiq olunur.[^3]
 7. Azərbaycan Respublikası Müəllif Hüquqları Agentliyi əlaqəli hüquq sahiblərinin əmlak hüquqlarının qorunması üçün əlaqəli hüquq obyektlərindən istifadəyə görə minimum miqdarlar haqqında müvafiq təklif hazırlayıb Nazirlər Kabinetinə təqdim etsin.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
@@ -1438,140 +1438,53 @@ Komissiya sənədlər daxil olduğu vaxtdan 10 gün müddətində öz təkliflə
 13. Yekun müddəaları
 13.1. Bu Qaydalarla müəyyən edilən televiziya və radio verilişlərinin, televiziya filmlərinin və digər televiziya və radio əsərlərinin müəllif qonorarlarının, quruluş haqlarının və sair ödənilən haqların miqdarı, onların bədii-ideya səviyyəsindən, mövzunun aktuallığından, yaradıcılıq işinin orijinallığından və mürəkkəbliyindən, görülən işlərin çətinliyindən, müəllifin peşəkarlıq səviyyəsindən və s. faktorlardan asılı olaraq istehsalçı təşkilat tərəfindən büdcədə bu məqsədlər üçün nəzərdə tutulmuş vəsait dairəsində ödənilir.
 13.2. Televiziya və radio verilişlərinin, televiziya filmlərinin və digər televiziya və radio əsərlərinin müəllif qonorarlarının, quruluş haqlarının və sair haqların konkret ödəniş məbləğləri onların istehsala qəbul edilməsinə, istehsala buraxılmasına, efirdə səsləndirilməsinə bilavasitə cavabdeh olan müvafiq rəhbər (baş redaktor, quruluşçu rejissor, baş quruluşçu kinooperator və s.) tərəfindən təşkilatın aidiyyəti maliyyə strukturu ilə razılaşdırılmaqla müəyyənləşdirilir. Bu halda müvafiq ödəniş qrupu üzrə müəllif qonorarlarının, quruluş haqlarının və sair ödənilən haqların ondan aşağı olan ödəniş qrupunun uyğun məbləğlərindən az miqdarda müəyyənləşdirilməsinə icazə verilmir.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 2 may tarixli, 38 nömrəli qərarına 10 nömrəli əlavə
-Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 2 may tarixli 38 nömrəli qərarına 10 nömrəli əlavə[^46]
+Dövlət sifarişi ilə istehsal edilən filmlərin müəlliflərinə ödənilən müəllif qonorarlarının və haqlarının minimum miqdarı və verilməsi
 QAYDALARI
-1. Kinofilmlərin ədəbi ssenarilərinə görə müəllif qonorarının minimum miqdarı
-Dövlət sifarişi ilə istehsal edilən kinofilmlərin (bundan sonra — ismin müvafiq hallarında filmlər) ədəbi ssenarilərinə görə müəlliflərə ödənilən qonorarlar aşağıdakı məbləğlərdə müəyyənləşdirilir:
- |  | (mln. manatla)
+1. Ümumi müddəalar
+1.1. Bu Qaydalar “Müəlliflik hüququ və əlaqəli hüquqlar haqqında” Azərbaycan Respublikası Qanununun 40-cı maddəsinin ikinci hissəsinə uyğun olaraq hazırlanmışdır və dövlət sifarişi ilə istehsal edilən filmlərin müəlliflərinə ödənilən müəllif qonorarlarının və haqlarının minimum miqdarı və verilməsi qaydalarını müəyyən edir.
+1.2. Bu Qaydalarda istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
+1.2.1. dövlət sifarişi - milli-mənəvi dəyərlərin qorunub saxlanılmasında və təbliğində, milli kimliyin və vətənpərvərlik ruhunun formalaşmasında əhəmiyyətli rol oynayan, milli kimliyi bədii təsirli forma və obrazlarla nümayiş etdirən, istehsalı dövlət büdcəsindən maliyyələşdirilən filmin yaradılması ilə bağlı münasibətlər;
+1.2.2. filmin istehsal prosesi - hazırlıq, çəkiliş və filmin işlənilməsi (montaj, tonlaşdırma, səsləndirmə, dublyaj və s.) mərhələlərini özündə ehtiva edən filmin istehsal dövrü;
+1.2.3. müəllif qonorarı - filmin hər bir müəllifinin və ya filmə müəlliflik hüququnun digər şərikli sahiblərinin müəllif müqaviləsinə və ya digər müqaviləyə əsasən filmdən istifadə hüquqlarının verilməsinə görə aldıqları və istifadənin bütün növlərini əhatə edən haqq.
+1.3. Bu Qaydalarda istifadə olunan digər anlayışlar Azərbaycan Respublikasının digər normativ hüquqi aktlarında nəzərdə tutulmuş mənaları ifadə edir.
+1.4. Müəllif qonorarlarının məbləği bu Qaydaların 2-ci hissəsində nəzərdə tutulmuş minimum məbləğdən az olmamaqla, filmin istehsalı üçün dövlət büdcəsindən ayrılan vəsait, filmin istehsalçısı (prodüseri) ilə filmin müəllifləri arasında bağlanılan müqavilələrdə tərəflərin qarşılıqlı razılığı ilə müəyyən edilir.
+2. Müəllif qonorarlarının minimum məbləği
+2.1. Filmlərin ədəbi ssenariləri üçün müəlliflik hüquqlarına görə ödənilən müəllif qonorarının minimum məbləği filmin növündən və ssenarinin orijinallığından asılı olaraq aşağıdakı kimi müəyyən edilir:
+ |  | (min manatla)
 Filmin növü | Orijinal ədəbi ssenari | Dərc olunmuş əsərin motivləri əsasında yazılan ssenari
-Tammetrajlı bədii film | 25,0 | 12,0
-Qısametrajlı bədii film (hər bir hissə üçün) | 3,0 | 1,5
-Tammetrajlı cizgi filmi | 10,0 | 5,0
-Tammetrajlı sənədli film | 10,0 | -
-Qısametrajlı sənədli film və ya cizgi filmi (hər bir hissə üçün) | 3,0 | -
-2. Filmlərin orijinal musiqisinə görə müəllif qonorarının minimum miqdarı
-Filmlərə musiqi bəstələyən bəstəkarlara orijinal musiqiyə görə ödənilən qonorarlar filmin növündən və həcmindən asılı olaraq aşağıdakı məbləğlərdə müəyyənləşdirilir:
- | (mln. manatla)
+Tammetrajlı bədii film | 10,0 | 4,8
+Qısametrajlı bədii film və ya çoxseriyalı filmlərdə hər bir seriya üçün | 1,2 | 0,6
+Tammetrajlı cizgi filmi | 4,0 | 2,0
+Tammetrajlı sənədli film | 4,0 | 3,0
+Qısametrajlı sənədli film və ya çoxseriyalı filmlərdə hər bir seriya üçün | 1,2 | 1,0
+Qısametrajlı cizgi filmi və ya çoxseriyalı filmlərdə hər bir seriya üçün | 1,2 | 1,0
+2.2. Filmlərin orijinal musiqisinə görə filmlərə musiqi bəstələyən bəstəkarlara ödənilən müəllif qonorarının minimum məbləği filmin növündən və həcmindən asılı olaraq aşağıdakı kimi müəyyən edilir:
+ | (min manatla)
 Filmin növü | Orijinal musiqi
-Tammetrajlı bədii film | 12,0
-Tammetrajlı sənədli film və ya tammetrajlı cizgi filmi | 5,0
-Qısametrajlı bədii film və ya cizgi filmi (hər bir hissə üçün) | 1,5
-Qısametrajlı sənədli film (hər bir hissə üçün) | 1,0
-3. Filmləri istehsal edən quruluşçu heyətə ödənilən quruluş haqqının minimum miqdarı
-3.1. Tammetrajlı və qısametrajlı bədii filmlərin quruluş haqqının minimum miqdarı
-Tammetrajlı və qısametrajlı bədii filmlərin quruluşçu heyətinə quruluş haqqı filmin ödəniş qrupundan asılı olaraq aşağıdakı məbləğlərdə ödənilir:
- | (mln. manatla)
-Quruluşçu heyət | Bədii filmin növü
-tammetrajlı | qısametrajlı (hər bir hissə üçün)
-I qrup | II qrup | I qrup | II qrup
-Quruluşçu kinorejissor | 25,0 | 18,0 | 3,5 | 2,5
-Kinorejissor | 7,0 | 5,0 | 1,0 | 0,8
-Quruluşçu kinooperator | 18,0 | 14,0 | 2,5 | 1,5
-Quruluşçu rəssam | 10,0 | 8,0 | 1,5 | 1,2
-Geyim üzrə rəssam | 2,5 | 1,5 | 0,6 | 0,5
-Qrim üzrə rəssam | 2,5 | 1,5 | 0,6 | 0,5
-Səs operatoru | 4,0 | 3,5 | 1,0 | 0,8
-İcraçı prodüser | 6,0 | 5,0 | 1,5 | 1,0
-Rejissor-montajçı | 2,5 | 2,0 | 0,6 | 0,5
-3.2. Tammetrajlı sənədli və cizgi filmlərinin quruluş haqqının minimum miqdarı
-Tammetrajlı sənədli və cizgi filmlərinin quruluşçu heyətinə quruluş haqqı filmin ödəniş qrupundan asılı olaraq aşağıdakı məbləğlərdə ödənilir:
- | (mln. manatla)
-Quruluşçu heyət | Tammetrajlı filmin növü (beş və daha çox hissələr üçün)
-sənədli | cizgi
-I qrup | II qrup | I qrup | II qrup
-Kinorejissor | 8,0 | 6,0 | 17,0 | 13,0
-Operator | 6,0 | 5,0 | 10,0 | 8,0
-Quruluşçu rəssam | - | - | 14,0 | 10,0
-Səs operatoru | 3,5 | 2,5 | 6,0 | 4,5
-İcraçı prodüser | 4,0 | 3,5 | 10,0 | 6,0
-Rejissor-montajçı | 1,5 | 1,2 | 3,5 | 2,5
-3.3. Qısametrajlı sənədli və cizgi filmlərinin quruluş haqqının minimum miqdarı
-Qısametrajlı sənədli və cizgi filmlərinin quruluşçu heyətinə quruluş haqqı filmin ödəniş qrupundan asılı olaraq aşağıdakı məbləğlərdə ödənilir:
- | (mln. manatla)
-Quruluşçu heyət | Qısametrajlı filmin növü (hər bir hissə üçün)
-sənədli | cizgi
-I qrup | II qrup | I qrup | II qrup
-Kinorejissor | 2,0 | 1,5 | 2,5 | 2,0
-Kinooperator | 1,5 | 1,2 | 2,5 | 1,7
-Quruluşçu rəssam | - | - | 2,7 | 1,9
-Səs operatoru | 1,0 | 0,8 | 1,5 | 1,2
-İcraçı prodüser | 1,2 | 1,0 | 2,7 | 2,0
-4. Filmlərin dublyajına (səsləndirilməsinə) görə ödənilən haqq
-4.1. Filmi dublyaj edən müəssisənin (studiyanın) rəhbəri ilə filmlərin dublyajına cəlb edilən yaradıcı heyət üzvləri arasında müəllif müqaviləsi, dublyaja cəlb edilən işçilərlə isə mülki-hüquqi müqavilə bağlanılır.
-4.2. Tammetrajlı xarici bədii filmlərin Azərbaycan dilinə, eləcə də tammetrajlı milli bədii filmlərin xarici dillərə dublyajına görə yaradıcı heyətə aşağıdakı minimum məbləğlərdə müəllif haqqı ödənilir:
- | (mln. manatla)
-Dublyaj heyəti | Müəllif haqqı
-Rejissor | 2,5
-Səs operatoru | 1,8
-İcraçı prodüser | 1,8
-4.3. Tammetrajlı xarici filmlərin Azərbaycan dilinə, eləcə də milli filmlərin xarici dillərə dublyajına cəlb edilən işçilərə gördükləri işə görə aşağıdakı məbləğlərdə aylıq haqq ödənilir:
- | (mln. manatla)
-Filmin dublyajına cəlb edilən işçilər | Məbləğ
-Rejissor | 0,8
-Rejissor assistenti | 0,4
-Səs operatoru | 0,6
-İcraçı prodüser | 0,6
-Montajçı | 0,5
-4.4. Tammetrajlı xarici bədii filmlərin Azərbaycan dilinə, eləcə də tammetrajlı milli bədii filmlərin xarici dillərə dublyajı zamanı dialoqların sinxron tərcüməsi və dialoq mətninin tənzimlənməsi (ukladkası) işlərinin ayrılıqda hər birinin yerinə yetirilməsinə görə mütəxəssisə 2,0 milyon manat haqq ödənilir.
-5. Filmlərin yaradıcılarına müəllif qonorarlarının, quruluş haqlarının və sair ödənilən haqların digər ümumi ödənilmə şərtləri
-5.1. Filmin ədəbi ssenarisinə görə müəllif qonorarının ödənilməsi şərtləri və dövrləri ssenarinin hazırlanması, təsdiq edilməsi, filmin istehsala buraxılması, filmin qəbul edilməsi və s. mərhələlərindən asılı olaraq filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə müəllif arasında bağlanılan müəllif müqaviləsində müəyyən edilir.
-5.2. Əsərin bədii-ideya səviyyəsindən, mövzunun aktuallığından, yaradıcılıq işinin orijinallığından və mürəkkəbliyindən, materialların axtarışı və öyrənilməsi çətinliyindən, müəllifin peşəkarlıq səviyyəsindən asılı olaraq filmi istehsal edən müəssisələrdə (studiyalarda) bu məqsədlərə büdcədən ayrılmış vəsait dairəsində orijinal ədəbi ssenarilər üçün müəlliflərə ödənilən qonorarların tammetrajlı və qısametrajlı bədii filmlər, tammetrajlı və qısametrajlı sənədli və cizgi filmləri üzrə 25 faiz artırılmasına yol verilir.
-5.3. Filmin orijinal musiqisinə görə müəllif qonorarının ödənilməsi şərtləri və dövrləri yerinə yetirilən işin həcminə uyğun olaraq filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə müəllif arasında bağlanılan müəllif müqaviləsində müəyyən edilir.
-5.4. Bəstəkarın yaratdığı musiqi əsəri filmə uyğun gəlmədikdə və başqa bir bəstəkara musiqi sifariş verilməli olduqda, musiqi əsərini hazırlamış bəstəkara görülmüş işə görə ödəniləcək müəllif qonorarının 50 faizinə qədəri ödənilə bilər.
-5.5. Musiqini bəstələyən bəstəkarın peşəkarlıq səviyyəsindən və bəstənilən musiqinin orijinallığından asılı olaraq filmi istehsal edən müəssisələrdə (studiyalarda) büdcədən ayrılmış vəsait dairəsində filmin orijinal musiqisinə görə, müəllifə ödənilən qonorarın tammetrajlı bədii, sənədli və cizgi filmləri, eləcə də qısametrajlı bədii, sənədli və cizgi filmləri üzrə 25 faiz artırılmasına yol verilir. Tammetrajlı bədii film musiqili janrda çəkildikdə, musiqini bəstələyən bəstəkara ödənilən qonorar 25 faizədək artırıla bilər.
-5.6. Quruluş haqqı filmlərin quruluşçu heyətinə vəzifə funksiyaları ilə bağlı yerinə yetirilən işlərə görə, əmək haqqına əlavə ödənilən müəllif qonorarıdır. Quruluş haqqı filmin quruluşunda iştirak edən yaradıcı heyətə onlar tərəfindən mülki-hüquqi müqavilə və ya əmək müqaviləsi ilə müəyyən edilmiş vəzifə funksiyaları ilə bağlı işlər və ya müəyyən edilmiş iş həcmi normaları yerinə yetirildiyi halda, müəllif müqaviləsində nəzərdə tutulan şərtlərlə ödənilir.
-5.7. Filmləri istehsal edən yaradıcı heyətin üzvlərinə ödənilən quruluş haqqının filmlərin çəkiliş işinin mürəkkəbliyindən, quruluşçu heyətin peşəkarlıq səviyyəsindən və yaradıcı işin digər xüsusiyyətlərindən asılı olaraq filmi istehsal edən müəssisələrdə (studiyalarda) büdcədən ayrılmış vəsait dairəsində 25 faiz artırılmasına yol verilir. Çoxseriyalı tammetrajlı bədii film çəkildikdə, filmi istehsal edən yaradıcı heyətin üzvlərinə ödənilən qonorar ikinci seriyadan başlayaraq, hər bir əlavə seriya üçün 25 faizədək artırıla bilər.
-5.8. Quruluş haqqı filmi istehsal edən müəssisənin (studiyanın) direktoru ilə quruluşçu heyət üzvü arasında bağlanılan müəllif müqaviləsinə uyğun olaraq ödənilir. Quruluşçu heyətin üzvlərinə müqavilədə nəzərdə tutulan quruluş haqqının 50 faizi film iki plyonkada müəssisələrin (studiyaların) rəhbərləri tərəfindən qəbul olunduqdan sonra ödənilir. Qalan 50 faiz isə film müəyyən olunmuş qaydada Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin Dövlət Film Fonduna təhvil verildikdən sonra ödənilir.[^46]
-5.9. Neqativ və pozitiv lentlərin, eləcə də maqnit, optik səs lentlərinin normadan artıq sərf olunmasına yol verən quruluşçu heyət üzvlərinə quruluş haqqı artıq sərf olunmuş lentlərin dəyəri qədər azaldılır.
-5.10. Quruluşçu heyət üzvünün yaradıcılıq işləri bir neçə mütəxəssis tərəfindən yerinə yetirildikdə, quruluş haqqının məbləği onlara gördükləri işə görə müvafiq quruluş haqqı çərçivəsində müəyyənləşdirilir.
-5.11. Filmlərin istehsalında məsləhətçilər tələb olunduqda, filmi istehsal edən müəssisənin (studiyanın) rəhbəri tərəfindən müəyyən sahə üzrə məsləhətçi dəvət edilir. Məsləhətçi ilə filmi istehsal edən müəssisənin (studiyanın) rəhbəri arasında görüləcək iş və onun ödəniş dəyəri barədə mülki-hüquqi müqavilə bağlanılır.
-5.12. Filmin çəkiliş qrupunun təsdiq edilmiş iş qrafikinə uyğun olaraq filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə çəkiliş qrupunun üzvləri arasında vəzifə funksiyalarının icrası ilə əlaqədar yerinə yetiriləcək işləri, onların icra müddətini və ödəniş məbləğini müəyyənləşdirən mülki-hüquqi müqavilələr bağlanılır. Bu müqavilələrdə çəkiliş qrupunun üzvünün aylıq ödəniş haqqı filmin növündən asılı olaraq aşağıdakı məbləğlərdə müəyyənləşdirilir:
- | (mln. manatla)
-Filmin çəkiliş qrupunun üzvləri | Filmin növü
-bədii tammetrajlı | sənədli | cizgi
-Quruluşçu kinorejissor | 1,0 | - | -
-Kinorejissor | 0,6 | 0,8 | 0,6
-Kinorejissor assistenti | 0,5 | 0,4 | -
-Kinorejissor köməkçisi | 0,3 | - | -
-Quruluşçu kinooperator | 0,8 | - | -
-Kinooperator | 0,6 | 0,8 | 0,5
-Kinooperator assistenti | 0,4 | 0,4 | -
-Quruluşçu rəssam | 0,8 | - | 0,6
-Rəssam assistenti | 0,4 | - | -
-Qrim üzrə rəssam | 0,5 | - | -
-Geyim üzrə rəssam | 0,5 | - | -
-Rejissor-montajçı | 0,5 | 0,3 | 0,3
-Montajçı | 0,3 | - | -
-Səs operatoru | 0,6 | 0,5 | 0,5
-Redaktor | 0,5 | 0,3 | 0,3
-İcraçı prodüser | 0,8 | 0,8 | 0,6
-İcraçı prodüser müavini | 0,4 | - | -
-Böyük mühasib | 0,3 | 0,3 | 0,3
-5.13. Filmin istehsalına xələl gətirmədən onun çəkilişinin səmərəliliyini yüksəltmək məqsədilə filmi istehsal edən müəssisənin (studiyanın) rəhbərinin razılığı ilə quruluşçu heyət üzvünün səriştəsi olan digər heyət üzvü ilə əvəz edilməsinə yol verilir. Bu halda əvəzetməyə görə ödənilən aylıq haqq əvəz edilən işçinin aylıq haqqının 50 faizindən az olmayaraq, quruluş haqqı isə bu vəzifələrdə quruluş haqqı almaq hüququ olduqda, hər iki vəzifə üzrə tam məbləğdə ödənilir.
-5.14. Filmin çəkilişi üzrə iş planı vaxtından əvvəl yerinə yetirildikdə, filmi istehsal edən müəssisənin (studiyanın) rəhbəri tərəfindən filmin çəkiliş qrupunun üzvləri, həmçinin quruluşçu heyətin üzvləri filmin çəkilişi üçün müvafiq qaydada təsdiq edilmiş smeta xərclərində bu məqsədlər üçün nəzərdə tutulmuş vəsait dairəsində mükafatlandırıla bilərlər.
-5.15. Filmlərin çəkilişinə cəlb edilən artistlərlə filmi istehsal edən müəssisənin (studiyanın) rəhbəri arasında mülki-hüquqi müqavilə bağlanılır. Müqavilədə artistə ödəniləcək haqqın məbləği onun peşəkarlıq səviyyəsindən, yerinə yetiriləcək işlərin həcmindən və çətinliyindən, filmin çəkiliş şəraitindən və s. xüsusiyyətlərindən asılı olaraq, tərəflərin qarşılıqlı razılığı ilə bu məqsədlər üçün ayrılmış büdcə xərcləri çərçivəsində müəyyənləşdirilir. Kino-foto sınaqlarının keçirilməsinə, artistlərin çağırışa gəlmələrinə, baxışlara, kostyumların ölçülməsinə görə artistlərə əlavə haqq ödənilmir. Müqavilə bağlandıqdan sonra müqavilədə göstərilən məbləğin 30 faizi həcmində artistə avans, rolda çəkiliş başa çatdıqda müqavilə məbləğinin 40 faizi həcmində haqq, film səsləndirildikdən sonra isə qalan haqq ödənilir.
-5.16. Filmin çəkilişinə başqa şəhərlərdən müəyyən yaradıcı və çəkiliş qrupu üzvləri, eləcə də artistlər çağırıldıqda, filmi istehsal edən müəssisə (studiya) qüvvədə olan qanunvericiliyə uyğun olaraq onlara ezamiyyə xərcləri ödəyə bilər.
-5.17. Tryuk çəkilişlərinə tryuk ifaçılığı sahəsində böyük təcrübəsi olan və tryuk nömrələrinin ifası üçün xüsusi vəsiqəsi olan şəxslər cəlb edilirlər. Bu halda filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə tryuk ifaçısı arasında müəllif müqaviləsi bağlanılır və bu müqavilədə tərəflərin qarşılıqlı razılığı ilə tryukların ifası üçün ödəniləcək haqqın məbləği və şərtləri müəyyənləşdirilir.
-5.18. Kütləvi çəkilişlərin iştirakçılarına çəkiliş pavilyonlarda aparıldıqda, bir tam kütləvi çəkiliş günü üçün 50000 manata, açıq havada aparıldıqda isə 70000 manata qədər haqq ödənilə bilər. Kütləvi səhnələr və ya birdəfəlik çəkilişlər üçün haqqın yazılı müqavilə əsasında yox, müəyyən edilmiş iş və ya qulluq cədvəli üzrə ödənilməsinə yol verilir.
-5.19. Filmlərin çəkilişinə kənardan cəlb edilən digər köməkçi heyət ilə filmi istehsal edən müəssisənin (studiyanın) rəhbəri arasında mülki-hüquqi müqavilə bağlanır. Bu halda müqavilədə köməkçi heyət üzvünə ödəniləcək haqqın məbləği onun peşəkarlığından, yerinə yetiriləcək işlərin həcmindən və çətinliyindən, eləcə də filmin çəkiliş xüsusiyyətlərindən asılı olaraq tərəflərin qarşılıqlı razılığı ilə bu məqsədlər üçün ayrılmış büdcə xərcləri çərçivəsində müəyyənləşdirilir.
-6. Filmlərin ödəniş qrupunun müəyyənləşdirilməsi Qaydaları
-6.1. Filmlərin ödəniş qrupunun müəyyənləşdirilməsi məqsədilə Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyində rəhbərliyin əmri ilə nazirliyin mərkəzi aparatının aidiyyəti struktur bölmələrindən, habelə Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikası Kino Agentliyinin, respublikada kinofilmləri istehsal edən müəssisələrin (studiyaların), respublikanın analoji yaradıcılıq birliyi, idarə və təşkilatlarının bu sahədə qabaqcıl iş təcrübəsi olan nümayəndələrindən, eləcə də respublikada kinofilmlərin yaradılması sahəsində misilsiz xidmətləri olan şəxslərdən ibarət daimi fəaliyyət göstərən komissiya yaradılır.[^47]
-6.2. Filmin ödəniş qrupunun təyin edilməsi məqsədilə filmi istehsal edən müəssisə (studiya) tərəfindən komissiyaya aşağıdakı sənədlər təqdim edilir:
-a) filmin müəyyən ödəniş qrupuna aid edilməsi barədə marağı olan tərəfin rəy və təklifləri;
-b) filmin bir nüsxəsi;
-c) filmin müəyyən olunmuş qaydada Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin Dövlət Film Fonduna təhvil verilməsi barədə akt.
-6.3. Komissiya filmin bədii-ideya səviyyəsindən, mövzunun aktuallığından, yaradıcılıq işinin orijinallığından və mürəkkəbliyindən, materialların axtarışı və öyrənilməsi çətinliyindən, müəllifin peşəkarlıq səviyyəsindən asılı olaraq filmi I və II qrupa aid edir.
-6.4. Komissiyanın heyəti və say tərkibi Azərbaycan Respublikasının mədəniyyət və turizm naziri tərəfindən təsdiq edilir.
-6.5. Komissiya müvafiq qaydada qəbul edilmiş filmə baxdıqdan sonra filmin ödəniş qrupu barədə qərar qəbul edir. Qərar komissiyanın iclasında komissiya üzvlərinin açıq və ya gizli səsverməsində səs çoxluğu ilə qəbul edilir. Qərar komissiyanın sədri və katibinin imzası ilə müvafiq protokolla rəsmiləşdirilir. Qərarın qəbul edilməsi üçün komissiyanın iclasında onun üzvlərinin 50 faizindən çoxunun iştirakı vacibdir.
-Komissiyanın qərarı əsasında filmi istehsal edən müəssisənin (studiyanın) rəhbəri filmin ödəniş qrupundan asılı olaraq müəllif qonorarlarının qalan hissəsinin hesablanaraq tam məbləğdə ödənilməsi barədə əmr verir.
-6.6. Komissiya üzvlərinin səsvermədə qiyabi iştirakına yol verilmir. Komissiya üzvləri səsvermədən qabaq çıxışlarında filmin bu və ya digər ödəniş qrupuna aid edilməsi barədə fikirlərini komissiyanın digər üzvlərinə açıqlamalıdırlar. Komissiyanın üzvü müzakirə edilən filmin yaradıcılarından biri olarsa, səsvermədə iştirak etmir.
-6.7. Komissiya filmi müvafiq ödəniş qrupuna aid edərkən aşağıdakı meyarları rəhbər tutur:
-- kinofilm sənətinin inkişafına əhəmiyyətli yenilik gətirən, yüksək ideya-bədii səviyyəsi, ictimai-siyasi məzmunu ilə diqqəti cəlb edən, həyat problemlərinin dərindən açıqlanmasında, mövzunun özünəməxsus yaradıcılıq həllində müasirliyi ilə fərqlənən, yüksək tərbiyəvi əhəmiyyətə malik olan, yüksək peşəkarlıq və zövq ilə hazırlanmış filmlər birinci ödəniş qrupuna aid edilirlər;
-- müəyyən ideya-bədii dəyəri olan, özünəməxsus yaradıcılıq həlli ilə fərqlənən və lazımi peşəkarlıqla hazırlanmış filmlər ikinci ödəniş qrupuna aid edilirlər.
-7. Yekun müddəalar
-7.1. Bu Qaydalara uyğun olaraq filmlərin yaradıcılarına ödənilən müəllif qonorarları, quruluş haqları və sair ödənilən haqlar filmi istehsal edən müəssisə (studiya) tərəfindən filmin çəkilişi üçün müvafiq qaydada təsdiq edilmiş smeta xərcləri üzrə bu məqsədlərə dövlət büdcəsindən ayrılmış vəsait dairəsində ödənilir.
-7.2. Dövlət sifarişi ilə filmi istehsal edən müəssisənin (studiyanın) rəhbəri tərəfindən filmin yaradıcılarına müəllif qonorarlarının, quruluş haqlarının və sair ödənilən haqların bu Qaydalarla müəyyən edilmiş həddən aşağı səviyyədə müəyyənləşdirilməsinə yol verilmir.
+Tammetrajlı bədii film | 4,8
+Tammetrajlı sənədli film və ya tammetrajlı cizgi filmi | 2,0
+Qısametrajlı bədii film və ya cizgi filmi, çoxseriyalı filmlərdə hər bir seriya üçün | 0,6
+Qısametrajlı sənədli film və ya çoxseriyalı filmlərdə hər bir seriya üçün | 0,4
+2.3. Filmin digər müəlliflərinə ödənilən müəllif qonorarının minimum məbləği filmin növündən və həcmindən asılı olaraq aşağıdakı kimi müəyyən edilir:
+ |  | (min manatla)
+Filmin digər müəllifləri | Bədii film | Sənədli və ya cizgi film
+ | tammetrajlı | qısametrajlı (hər bir seriya üçün) | tammetrajlı (beş və daha çox seriya üçün) | qısametrajlı (hər bir seriya üçün)
+Quruluşçu rejissor | 9,0 | 1,4 | 4,0 | 1,0
+Quruluşçu operator | 7,0 | 1,0 | 3,0 | 0,8
+Quruluşçu rəssam | 4,0 | 0,6 | 2,6 | 0,5
+3. Müəllif qonorarlarının ödənilməsi qaydaları
+3.1. Bu Qaydalara uyğun olaraq ödənilən müəllif qonorarları dövlət büdcəsindən bu məqsədlə ayrılmış vəsait çərçivəsində filmin istehsalçısı (prodüseri) tərəfindən filmin çəkilişi üçün müvafiq qaydada təsdiq edilmiş smeta xərcləri üzrə ödənilir.
+3.2. Müəllif qonorarının ödənilməsi şərtləri filmin istehsal prosesinin mərhələlərindən və yerinə yetirilən işin həcmindən asılı olaraq filmin istehsalçısı (prodüseri) ilə filmin müəllifləri arasında bağlanılan müqavilədə tərəflərin qarşılıqlı razılığı ilə müəyyən edilir.
+3.3. Müəllif qonorarının məbləği müəyyən edilərkən əsərin bədii-ideya səviyyəsi, mövzunun aktuallığı, filmin istehsalı prosesinin mürəkkəbliyi, ssenarinin orijinallığı, filmin müəlliflərinin peşəkarlıq səviyyəsi və xüsusi nailiyyətləri (qanunvericilikdə nəzərdə tutulmuş müvafiq fəxri adlara və ya digər mükafatlara malik olması) və bu məqsədlə dövlət büdcəsindən ayrılan vəsaitin məbləği nəzərə alınır.
+3.4. Bəstəkarın yaratdığı musiqi əsəri filmin rejissor həllinə uyğun gəlmədikdə və başqa bir bəstəkara musiqi sifariş verilməli olduqda, musiqi əsərini hazırlamış bəstəkara müəllif qonorarının ümumi məbləğinin 50 (əlli) faizinə qədəri ödənilir.
+3.5. Filmin müəllifi qismində bir neçə şəxs çıxış etdikdə, hər bir müəllifə ödəniləcək müəllif qonorarının ümumi məbləği yerinə yetirdikləri işə mütənasib olaraq həmin şəxslər arasında bölüşdürülür.
+3.6. Filmin istehsalı prosesində məsləhətçilər tələb olunduqda, filmin istehsalçısı (prodüseri) tərəfindən müvafiq sahə üzrə məsləhətçilər dəvət edilə bilər. Məsləhətçi ilə filmin istehsalçısı (prodüseri) arasında yerinə yetiriləcək xidmətlərə dair mülki-hüquqi müqavilə bağlanılır.
+3.7. Filmin istehsalına yetkinlik yaşına çatmayan və ya məhdud fəaliyyət qabiliyyətli şəxslər cəlb edildikdə, görüləcək işlər və ödənişlə bağlı müvafiq mülki-hüquqi müqavilə filmin istehsalçısı (prodüseri) ilə həmin şəxslərin qanuni nümayəndəsi (qəyyumu və ya himayəçisi) arasında bağlanılır.
+3.8. Dövlət sifarişi ilə istehsal edilən filmlərin yaradılma proseslərinə cəlb olunmuş digər yaradıcı heyətinin üzvlərinə ödənilən haqlar filmin istehsalına ayrılan maliyyə vəsaiti çərçivəsində prodüserlə həmin yaradıcı heyətin üzvləri arasında bağlanılmış müqavilə ilə müəyyənləşdirilir.
+4. Yekun müddəalar
+4.1. Dövlət sifarişi ilə film istehsalı üçün filmin müəlliflərinə ödənilən müəllif qonorarlarının məbləğinin bu Qaydalarla müəyyən edilmiş həddən aşağı səviyyədə müəyyənləşdirilməsinə yol verilmir.
+4.2. Dövlət sifarişi ilə istehsal edilən film istehsalçı (prodüser) tərəfindən bir nüsxədə Azərbaycan Respublikası Mədəniyyət Nazirliyinin müəyyən etdiyi qaydada Azərbaycan Dövlət Film Fonduna müvafiq daşıyıcıda təhvil verilməlidir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 may 2002-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 5, maddə 320)
 2. 16 sentyabr 2003-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 09, maddə 524)
@@ -1587,10 +1500,12 @@ Komissiyanın qərarı əsasında filmi istehsal edən müəssisənin (studiyan�
 12. 2 sentyabr 2021-ci il tarixli 249 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 11 sentyabr 2021-ci il, № 193, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1049)
 13. 7 mart 2023-cü il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı 10 mart 2023-cü il, “Xalq” qəzeti, 11 mart 2023-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 425)
 14. 28 iyul 2023-cü il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2023-cü il, “Xalq” qəzeti, 30 iyul 2023-cü il, № 159, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 1086)
+15. 10 yanvar 2025-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 yanvar 2025-ci il, “Xalq” qəzeti, 12 yanvar 2025-ci il, № 6, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 78)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 may 2002-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd əlavə edilmişdir. 4 - 5-ci bəndlər müvafiq olaraq 5-ci və 6-cı bəndlər hesab edilmişdir.
 [^2]: 11 may 2004-cü il tarixli 65 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd əlavə edilmişdir. 5-ci və 6-cı bəndlər müvafiq olaraq 6-cı və 7-ci bəndlər hesab olunmuşdur.
+    10 yanvar 2025-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci hissədə “Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları” sözləri “Dövlət sifarişi ilə istehsal edilən filmlərin müəlliflərinə ödənilən müəllif qonorarlarının və haqlarının minimum miqdarı və verilməsi Qaydaları” sözləri ilə əvəz edilmişdir.
 [^3]: 24 may 2002-ci il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bəndində "bu qərarla" sözləri "bu qərarın 3-cü bəndində" sözləri ilə əvəz edilmişdir.
 [^4]: 27 avqust 2018-ci il tarixli 358 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əsərin qeydiyyatı haqqında Şəhadətnamə”nin nümunəsində hər iki halda “Azərbaycan Respublikası Müəllif Hüquqları” sözləri “Azərbaycan Respublikasının Əqli Mülkiyyət” sözləri ilə, “Copyright” sözü “Intellectual Property” sözləri ilə və “bənd” sözü “hissə” sözü ilə əvəz edilmişdir.
 [^5]: 4 aprel 2011-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Əsərin qeydiyyatı haqqında Şəhadətnamə"nin nümunəsindən "Bu Şəhadətnamə müəlliflik prezumpsiyası kimi çıxış etmir." cümləsi çıxarılmışdır.
@@ -1658,4 +1573,139 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^44]: 28 iyul 2023-cü il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9 nömrəli əlavə - “Televiziya və radio verilişlərinin, televiziya filmlərinin və digər televiziya və radio əsərlərinin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları”nın 9-cu hissənin adında “Teleradio verilişlərinin” sözləri “Televiziya və radio proqramlarının” sözləri ilə əvəz edilmişdir.
 [^45]: 25 avqust 2021-ci il tarixli 242 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9 nömrəli əlavə - “Televiziya və radio verilişlərinin, televiziya filmlərinin və digər televiziya və radio əsərlərinin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları”nın 11.15.3-cü yarımbəndinin ikinci abzasında “əmək münasibətləri mülki-hüquqi müqavilə əsasında yaradılır” sözləri “mülki-hüquqi müqavilə bağlanılır” sözləri ilə əvəz edilmişdir.
 [^46]: 26 oktyabr 2020-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10 nömrəli əlavə - “Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları”nın 5.8-ci bəndinin üçüncü cümləsindən, 6.1-ci bəndindən, 6.2-ci bəndinin “c” yarımbəndindən “və Turizm” sözləri və 6.4-cü bəndindən “və turizm” sözləri çıxarılmışdır.
-[^47]: 7 mart 2023-cü il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10 nömrəli əlavə - “Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları”nın 6.1-ci bəndinə “struktur bölmələrindən,” sözlərindən sonra “habelə Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikası Kino Agentliyinin,” sözləri əlavə edilmişdir.
+    7 mart 2023-cü il tarixli 75 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10 nömrəli əlavə - “Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları”nın 6.1-ci bəndinə “struktur bölmələrindən,” sözlərindən sonra “habelə Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikası Kino Agentliyinin,” sözləri əlavə edilmişdir.
+    10 yanvar 2025-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi Qaydaları” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Dövlət sifarişi ilə istehsal edilən kinofilmlərin yaradıcılarına ödənilən müəllif qonorarlarının və sair ödənilən haqların miqdarı və verilməsi
+    QAYDALARI
+    1. Kinofilmlərin ədəbi ssenarilərinə görə müəllif qonorarının minimum miqdarı
+    Dövlət sifarişi ilə istehsal edilən kinofilmlərin (bundan sonra — ismin müvafiq hallarında filmlər) ədəbi ssenarilərinə görə müəlliflərə ödənilən qonorarlar aşağıdakı məbləğlərdə müəyyənləşdirilir:
+     |  | (mln. manatla)
+    Filmin növü | Orijinal ədəbi ssenari | Dərc olunmuş əsərin motivləri əsasında yazılan ssenari
+    Tammetrajlı bədii film | 25,0 | 12,0
+    Qısametrajlı bədii film (hər bir hissə üçün) | 3,0 | 1,5
+    Tammetrajlı cizgi filmi | 10,0 | 5,0
+    Tammetrajlı sənədli film | 10,0 | -
+    Qısametrajlı sənədli film və ya cizgi filmi (hər bir hissə üçün) | 3,0 | -
+    2. Filmlərin orijinal musiqisinə görə müəllif qonorarının minimum miqdarı
+    Filmlərə musiqi bəstələyən bəstəkarlara orijinal musiqiyə görə ödənilən qonorarlar filmin növündən və həcmindən asılı olaraq aşağıdakı məbləğlərdə müəyyənləşdirilir:
+     | (mln. manatla)
+    Filmin növü | Orijinal musiqi
+    Tammetrajlı bədii film | 12,0
+    Tammetrajlı sənədli film və ya tammetrajlı cizgi filmi | 5,0
+    Qısametrajlı bədii film və ya cizgi filmi (hər bir hissə üçün) | 1,5
+    Qısametrajlı sənədli film (hər bir hissə üçün) | 1,0
+    3. Filmləri istehsal edən quruluşçu heyətə ödənilən quruluş haqqının minimum miqdarı
+    3.1. Tammetrajlı və qısametrajlı bədii filmlərin quruluş haqqının minimum miqdarı
+    Tammetrajlı və qısametrajlı bədii filmlərin quruluşçu heyətinə quruluş haqqı filmin ödəniş qrupundan asılı olaraq aşağıdakı məbləğlərdə ödənilir:
+     | (mln. manatla)
+    Quruluşçu heyət | Bədii filmin növü
+    tammetrajlı | qısametrajlı (hər bir hissə üçün)
+    I qrup | II qrup | I qrup | II qrup
+    Quruluşçu kinorejissor | 25,0 | 18,0 | 3,5 | 2,5
+    Kinorejissor | 7,0 | 5,0 | 1,0 | 0,8
+    Quruluşçu kinooperator | 18,0 | 14,0 | 2,5 | 1,5
+    Quruluşçu rəssam | 10,0 | 8,0 | 1,5 | 1,2
+    Geyim üzrə rəssam | 2,5 | 1,5 | 0,6 | 0,5
+    Qrim üzrə rəssam | 2,5 | 1,5 | 0,6 | 0,5
+    Səs operatoru | 4,0 | 3,5 | 1,0 | 0,8
+    İcraçı prodüser | 6,0 | 5,0 | 1,5 | 1,0
+    Rejissor-montajçı | 2,5 | 2,0 | 0,6 | 0,5
+    3.2. Tammetrajlı sənədli və cizgi filmlərinin quruluş haqqının minimum miqdarı
+    Tammetrajlı sənədli və cizgi filmlərinin quruluşçu heyətinə quruluş haqqı filmin ödəniş qrupundan asılı olaraq aşağıdakı məbləğlərdə ödənilir:
+     | (mln. manatla)
+    Quruluşçu heyət | Tammetrajlı filmin növü (beş və daha çox hissələr üçün)
+    sənədli | cizgi
+    I qrup | II qrup | I qrup | II qrup
+    Kinorejissor | 8,0 | 6,0 | 17,0 | 13,0
+    Operator | 6,0 | 5,0 | 10,0 | 8,0
+    Quruluşçu rəssam | - | - | 14,0 | 10,0
+    Səs operatoru | 3,5 | 2,5 | 6,0 | 4,5
+    İcraçı prodüser | 4,0 | 3,5 | 10,0 | 6,0
+    Rejissor-montajçı | 1,5 | 1,2 | 3,5 | 2,5
+    3.3. Qısametrajlı sənədli və cizgi filmlərinin quruluş haqqının minimum miqdarı
+    Qısametrajlı sənədli və cizgi filmlərinin quruluşçu heyətinə quruluş haqqı filmin ödəniş qrupundan asılı olaraq aşağıdakı məbləğlərdə ödənilir:
+     | (mln. manatla)
+    Quruluşçu heyət | Qısametrajlı filmin növü (hər bir hissə üçün)
+    sənədli | cizgi
+    I qrup | II qrup | I qrup | II qrup
+    Kinorejissor | 2,0 | 1,5 | 2,5 | 2,0
+    Kinooperator | 1,5 | 1,2 | 2,5 | 1,7
+    Quruluşçu rəssam | - | - | 2,7 | 1,9
+    Səs operatoru | 1,0 | 0,8 | 1,5 | 1,2
+    İcraçı prodüser | 1,2 | 1,0 | 2,7 | 2,0
+    4. Filmlərin dublyajına (səsləndirilməsinə) görə ödənilən haqq
+    4.1. Filmi dublyaj edən müəssisənin (studiyanın) rəhbəri ilə filmlərin dublyajına cəlb edilən yaradıcı heyət üzvləri arasında müəllif müqaviləsi, dublyaja cəlb edilən işçilərlə isə mülki-hüquqi müqavilə bağlanılır.
+    4.2. Tammetrajlı xarici bədii filmlərin Azərbaycan dilinə, eləcə də tammetrajlı milli bədii filmlərin xarici dillərə dublyajına görə yaradıcı heyətə aşağıdakı minimum məbləğlərdə müəllif haqqı ödənilir:
+     | (mln. manatla)
+    Dublyaj heyəti | Müəllif haqqı
+    Rejissor | 2,5
+    Səs operatoru | 1,8
+    İcraçı prodüser | 1,8
+    4.3. Tammetrajlı xarici filmlərin Azərbaycan dilinə, eləcə də milli filmlərin xarici dillərə dublyajına cəlb edilən işçilərə gördükləri işə görə aşağıdakı məbləğlərdə aylıq haqq ödənilir:
+     | (mln. manatla)
+    Filmin dublyajına cəlb edilən işçilər | Məbləğ
+    Rejissor | 0,8
+    Rejissor assistenti | 0,4
+    Səs operatoru | 0,6
+    İcraçı prodüser | 0,6
+    Montajçı | 0,5
+    4.4. Tammetrajlı xarici bədii filmlərin Azərbaycan dilinə, eləcə də tammetrajlı milli bədii filmlərin xarici dillərə dublyajı zamanı dialoqların sinxron tərcüməsi və dialoq mətninin tənzimlənməsi (ukladkası) işlərinin ayrılıqda hər birinin yerinə yetirilməsinə görə mütəxəssisə 2,0 milyon manat haqq ödənilir.
+    5. Filmlərin yaradıcılarına müəllif qonorarlarının, quruluş haqlarının və sair ödənilən haqların digər ümumi ödənilmə şərtləri
+    5.1. Filmin ədəbi ssenarisinə görə müəllif qonorarının ödənilməsi şərtləri və dövrləri ssenarinin hazırlanması, təsdiq edilməsi, filmin istehsala buraxılması, filmin qəbul edilməsi və s. mərhələlərindən asılı olaraq filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə müəllif arasında bağlanılan müəllif müqaviləsində müəyyən edilir.
+    5.2. Əsərin bədii-ideya səviyyəsindən, mövzunun aktuallığından, yaradıcılıq işinin orijinallığından və mürəkkəbliyindən, materialların axtarışı və öyrənilməsi çətinliyindən, müəllifin peşəkarlıq səviyyəsindən asılı olaraq filmi istehsal edən müəssisələrdə (studiyalarda) bu məqsədlərə büdcədən ayrılmış vəsait dairəsində orijinal ədəbi ssenarilər üçün müəlliflərə ödənilən qonorarların tammetrajlı və qısametrajlı bədii filmlər, tammetrajlı və qısametrajlı sənədli və cizgi filmləri üzrə 25 faiz artırılmasına yol verilir.
+    5.3. Filmin orijinal musiqisinə görə müəllif qonorarının ödənilməsi şərtləri və dövrləri yerinə yetirilən işin həcminə uyğun olaraq filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə müəllif arasında bağlanılan müəllif müqaviləsində müəyyən edilir.
+    5.4. Bəstəkarın yaratdığı musiqi əsəri filmə uyğun gəlmədikdə və başqa bir bəstəkara musiqi sifariş verilməli olduqda, musiqi əsərini hazırlamış bəstəkara görülmüş işə görə ödəniləcək müəllif qonorarının 50 faizinə qədəri ödənilə bilər.
+    5.5. Musiqini bəstələyən bəstəkarın peşəkarlıq səviyyəsindən və bəstənilən musiqinin orijinallığından asılı olaraq filmi istehsal edən müəssisələrdə (studiyalarda) büdcədən ayrılmış vəsait dairəsində filmin orijinal musiqisinə görə, müəllifə ödənilən qonorarın tammetrajlı bədii, sənədli və cizgi filmləri, eləcə də qısametrajlı bədii, sənədli və cizgi filmləri üzrə 25 faiz artırılmasına yol verilir. Tammetrajlı bədii film musiqili janrda çəkildikdə, musiqini bəstələyən bəstəkara ödənilən qonorar 25 faizədək artırıla bilər.
+    5.6. Quruluş haqqı filmlərin quruluşçu heyətinə vəzifə funksiyaları ilə bağlı yerinə yetirilən işlərə görə, əmək haqqına əlavə ödənilən müəllif qonorarıdır. Quruluş haqqı filmin quruluşunda iştirak edən yaradıcı heyətə onlar tərəfindən mülki-hüquqi müqavilə və ya əmək müqaviləsi ilə müəyyən edilmiş vəzifə funksiyaları ilə bağlı işlər və ya müəyyən edilmiş iş həcmi normaları yerinə yetirildiyi halda, müəllif müqaviləsində nəzərdə tutulan şərtlərlə ödənilir.
+    5.7. Filmləri istehsal edən yaradıcı heyətin üzvlərinə ödənilən quruluş haqqının filmlərin çəkiliş işinin mürəkkəbliyindən, quruluşçu heyətin peşəkarlıq səviyyəsindən və yaradıcı işin digər xüsusiyyətlərindən asılı olaraq filmi istehsal edən müəssisələrdə (studiyalarda) büdcədən ayrılmış vəsait dairəsində 25 faiz artırılmasına yol verilir. Çoxseriyalı tammetrajlı bədii film çəkildikdə, filmi istehsal edən yaradıcı heyətin üzvlərinə ödənilən qonorar ikinci seriyadan başlayaraq, hər bir əlavə seriya üçün 25 faizədək artırıla bilər.
+    5.8. Quruluş haqqı filmi istehsal edən müəssisənin (studiyanın) direktoru ilə quruluşçu heyət üzvü arasında bağlanılan müəllif müqaviləsinə uyğun olaraq ödənilir. Quruluşçu heyətin üzvlərinə müqavilədə nəzərdə tutulan quruluş haqqının 50 faizi film iki plyonkada müəssisələrin (studiyaların) rəhbərləri tərəfindən qəbul olunduqdan sonra ödənilir. Qalan 50 faiz isə film müəyyən olunmuş qaydada Azərbaycan Respublikası Mədəniyyət Nazirliyinin Dövlət Film Fonduna təhvil verildikdən sonra ödənilir.
+    5.9. Neqativ və pozitiv lentlərin, eləcə də maqnit, optik səs lentlərinin normadan artıq sərf olunmasına yol verən quruluşçu heyət üzvlərinə quruluş haqqı artıq sərf olunmuş lentlərin dəyəri qədər azaldılır.
+    5.10. Quruluşçu heyət üzvünün yaradıcılıq işləri bir neçə mütəxəssis tərəfindən yerinə yetirildikdə, quruluş haqqının məbləği onlara gördükləri işə görə müvafiq quruluş haqqı çərçivəsində müəyyənləşdirilir.
+    5.11. Filmlərin istehsalında məsləhətçilər tələb olunduqda, filmi istehsal edən müəssisənin (studiyanın) rəhbəri tərəfindən müəyyən sahə üzrə məsləhətçi dəvət edilir. Məsləhətçi ilə filmi istehsal edən müəssisənin (studiyanın) rəhbəri arasında görüləcək iş və onun ödəniş dəyəri barədə mülki-hüquqi müqavilə bağlanılır.
+    5.12. Filmin çəkiliş qrupunun təsdiq edilmiş iş qrafikinə uyğun olaraq filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə çəkiliş qrupunun üzvləri arasında vəzifə funksiyalarının icrası ilə əlaqədar yerinə yetiriləcək işləri, onların icra müddətini və ödəniş məbləğini müəyyənləşdirən mülki-hüquqi müqavilələr bağlanılır. Bu müqavilələrdə çəkiliş qrupunun üzvünün aylıq ödəniş haqqı filmin növündən asılı olaraq aşağıdakı məbləğlərdə müəyyənləşdirilir:
+     | (mln. manatla)
+    Filmin çəkiliş qrupunun üzvləri | Filmin növü
+    bədii tammetrajlı | sənədli | cizgi
+    Quruluşçu kinorejissor | 1,0 | - | -
+    Kinorejissor | 0,6 | 0,8 | 0,6
+    Kinorejissor assistenti | 0,5 | 0,4 | -
+    Kinorejissor köməkçisi | 0,3 | - | -
+    Quruluşçu kinooperator | 0,8 | - | -
+    Kinooperator | 0,6 | 0,8 | 0,5
+    Kinooperator assistenti | 0,4 | 0,4 | -
+    Quruluşçu rəssam | 0,8 | - | 0,6
+    Rəssam assistenti | 0,4 | - | -
+    Qrim üzrə rəssam | 0,5 | - | -
+    Geyim üzrə rəssam | 0,5 | - | -
+    Rejissor-montajçı | 0,5 | 0,3 | 0,3
+    Montajçı | 0,3 | - | -
+    Səs operatoru | 0,6 | 0,5 | 0,5
+    Redaktor | 0,5 | 0,3 | 0,3
+    İcraçı prodüser | 0,8 | 0,8 | 0,6
+    İcraçı prodüser müavini | 0,4 | - | -
+    Böyük mühasib | 0,3 | 0,3 | 0,3
+    5.13. Filmin istehsalına xələl gətirmədən onun çəkilişinin səmərəliliyini yüksəltmək məqsədilə filmi istehsal edən müəssisənin (studiyanın) rəhbərinin razılığı ilə quruluşçu heyət üzvünün səriştəsi olan digər heyət üzvü ilə əvəz edilməsinə yol verilir. Bu halda əvəzetməyə görə ödənilən aylıq haqq əvəz edilən işçinin aylıq haqqının 50 faizindən az olmayaraq, quruluş haqqı isə bu vəzifələrdə quruluş haqqı almaq hüququ olduqda, hər iki vəzifə üzrə tam məbləğdə ödənilir.
+    5.14. Filmin çəkilişi üzrə iş planı vaxtından əvvəl yerinə yetirildikdə, filmi istehsal edən müəssisənin (studiyanın) rəhbəri tərəfindən filmin çəkiliş qrupunun üzvləri, həmçinin quruluşçu heyətin üzvləri filmin çəkilişi üçün müvafiq qaydada təsdiq edilmiş smeta xərclərində bu məqsədlər üçün nəzərdə tutulmuş vəsait dairəsində mükafatlandırıla bilərlər.
+    5.15. Filmlərin çəkilişinə cəlb edilən artistlərlə filmi istehsal edən müəssisənin (studiyanın) rəhbəri arasında mülki-hüquqi müqavilə bağlanılır. Müqavilədə artistə ödəniləcək haqqın məbləği onun peşəkarlıq səviyyəsindən, yerinə yetiriləcək işlərin həcmindən və çətinliyindən, filmin çəkiliş şəraitindən və s. xüsusiyyətlərindən asılı olaraq, tərəflərin qarşılıqlı razılığı ilə bu məqsədlər üçün ayrılmış büdcə xərcləri çərçivəsində müəyyənləşdirilir. Kino-foto sınaqlarının keçirilməsinə, artistlərin çağırışa gəlmələrinə, baxışlara, kostyumların ölçülməsinə görə artistlərə əlavə haqq ödənilmir. Müqavilə bağlandıqdan sonra müqavilədə göstərilən məbləğin 30 faizi həcmində artistə avans, rolda çəkiliş başa çatdıqda müqavilə məbləğinin 40 faizi həcmində haqq, film səsləndirildikdən sonra isə qalan haqq ödənilir.
+    5.16. Filmin çəkilişinə başqa şəhərlərdən müəyyən yaradıcı və çəkiliş qrupu üzvləri, eləcə də artistlər çağırıldıqda, filmi istehsal edən müəssisə (studiya) qüvvədə olan qanunvericiliyə uyğun olaraq onlara ezamiyyə xərcləri ödəyə bilər.
+    5.17. Tryuk çəkilişlərinə tryuk ifaçılığı sahəsində böyük təcrübəsi olan və tryuk nömrələrinin ifası üçün xüsusi vəsiqəsi olan şəxslər cəlb edilirlər. Bu halda filmi istehsal edən müəssisənin (studiyanın) rəhbəri ilə tryuk ifaçısı arasında müəllif müqaviləsi bağlanılır və bu müqavilədə tərəflərin qarşılıqlı razılığı ilə tryukların ifası üçün ödəniləcək haqqın məbləği və şərtləri müəyyənləşdirilir.
+    5.18. Kütləvi çəkilişlərin iştirakçılarına çəkiliş pavilyonlarda aparıldıqda, bir tam kütləvi çəkiliş günü üçün 50000 manata, açıq havada aparıldıqda isə 70000 manata qədər haqq ödənilə bilər. Kütləvi səhnələr və ya birdəfəlik çəkilişlər üçün haqqın yazılı müqavilə əsasında yox, müəyyən edilmiş iş və ya qulluq cədvəli üzrə ödənilməsinə yol verilir.
+    5.19. Filmlərin çəkilişinə kənardan cəlb edilən digər köməkçi heyət ilə filmi istehsal edən müəssisənin (studiyanın) rəhbəri arasında mülki-hüquqi müqavilə bağlanır. Bu halda müqavilədə köməkçi heyət üzvünə ödəniləcək haqqın məbləği onun peşəkarlığından, yerinə yetiriləcək işlərin həcmindən və çətinliyindən, eləcə də filmin çəkiliş xüsusiyyətlərindən asılı olaraq tərəflərin qarşılıqlı razılığı ilə bu məqsədlər üçün ayrılmış büdcə xərcləri çərçivəsində müəyyənləşdirilir.
+    6. Filmlərin ödəniş qrupunun müəyyənləşdirilməsi Qaydaları
+    6.1. Filmlərin ödəniş qrupunun müəyyənləşdirilməsi məqsədilə Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyində rəhbərliyin əmri ilə nazirliyin mərkəzi aparatının aidiyyəti struktur bölmələrindən, habelə Azərbaycan Respublikası Mədəniyyət Nazirliyinin tabeliyində Azərbaycan Respublikası Kino Agentliyinin, respublikada kinofilmləri istehsal edən müəssisələrin (studiyaların), respublikanın analoji yaradıcılıq birliyi, idarə və təşkilatlarının bu sahədə qabaqcıl iş təcrübəsi olan nümayəndələrindən, eləcə də respublikada kinofilmlərin yaradılması sahəsində misilsiz xidmətləri olan şəxslərdən ibarət daimi fəaliyyət göstərən komissiya yaradılır.
+    6.2. Filmin ödəniş qrupunun təyin edilməsi məqsədilə filmi istehsal edən müəssisə (studiya) tərəfindən komissiyaya aşağıdakı sənədlər təqdim edilir:
+    a) filmin müəyyən ödəniş qrupuna aid edilməsi barədə marağı olan tərəfin rəy və təklifləri;
+    b) filmin bir nüsxəsi;
+    c) filmin müəyyən olunmuş qaydada Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin Dövlət Film Fonduna təhvil verilməsi barədə akt.
+    6.3. Komissiya filmin bədii-ideya səviyyəsindən, mövzunun aktuallığından, yaradıcılıq işinin orijinallığından və mürəkkəbliyindən, materialların axtarışı və öyrənilməsi çətinliyindən, müəllifin peşəkarlıq səviyyəsindən asılı olaraq filmi I və II qrupa aid edir.
+    6.4. Komissiyanın heyəti və say tərkibi Azərbaycan Respublikasının mədəniyyət və turizm naziri tərəfindən təsdiq edilir.
+    6.5. Komissiya müvafiq qaydada qəbul edilmiş filmə baxdıqdan sonra filmin ödəniş qrupu barədə qərar qəbul edir. Qərar komissiyanın iclasında komissiya üzvlərinin açıq və ya gizli səsverməsində səs çoxluğu ilə qəbul edilir. Qərar komissiyanın sədri və katibinin imzası ilə müvafiq protokolla rəsmiləşdirilir. Qərarın qəbul edilməsi üçün komissiyanın iclasında onun üzvlərinin 50 faizindən çoxunun iştirakı vacibdir.
+    Komissiyanın qərarı əsasında filmi istehsal edən müəssisənin (studiyanın) rəhbəri filmin ödəniş qrupundan asılı olaraq müəllif qonorarlarının qalan hissəsinin hesablanaraq tam məbləğdə ödənilməsi barədə əmr verir.
+    6.6. Komissiya üzvlərinin səsvermədə qiyabi iştirakına yol verilmir. Komissiya üzvləri səsvermədən qabaq çıxışlarında filmin bu və ya digər ödəniş qrupuna aid edilməsi barədə fikirlərini komissiyanın digər üzvlərinə açıqlamalıdırlar. Komissiyanın üzvü müzakirə edilən filmin yaradıcılarından biri olarsa, səsvermədə iştirak etmir.
+    6.7. Komissiya filmi müvafiq ödəniş qrupuna aid edərkən aşağıdakı meyarları rəhbər tutur:
+    - kinofilm sənətinin inkişafına əhəmiyyətli yenilik gətirən, yüksək ideya-bədii səviyyəsi, ictimai-siyasi məzmunu ilə diqqəti cəlb edən, həyat problemlərinin dərindən açıqlanmasında, mövzunun özünəməxsus yaradıcılıq həllində müasirliyi ilə fərqlənən, yüksək tərbiyəvi əhəmiyyətə malik olan, yüksək peşəkarlıq və zövq ilə hazırlanmış filmlər birinci ödəniş qrupuna aid edilirlər;
+    - müəyyən ideya-bədii dəyəri olan, özünəməxsus yaradıcılıq həlli ilə fərqlənən və lazımi peşəkarlıqla hazırlanmış filmlər ikinci ödəniş qrupuna aid edilirlər.
+    7. Yekun müddəalar
+    7.1. Bu Qaydalara uyğun olaraq filmlərin yaradıcılarına ödənilən müəllif qonorarları, quruluş haqları və sair ödənilən haqlar filmi istehsal edən müəssisə (studiya) tərəfindən filmin çəkilişi üçün müvafiq qaydada təsdiq edilmiş smeta xərcləri üzrə bu məqsədlərə dövlət büdcəsindən ayrılmış vəsait dairəsində ödənilir.
+    7.2. Dövlət sifarişi ilə filmi istehsal edən müəssisənin (studiyanın) rəhbəri tərəfindən filmin yaradıcılarına müəllif qonorarlarının, quruluş haqlarının və sair ödənilən haqların bu Qaydalarla müəyyən edilmiş həddən aşağı səviyyədə müəyyənləşdirilməsinə yol verilmir.
