@@ -327,12 +327,13 @@ Müəyyən zaman kəsiyində isti su tələb edilən isti su təchizatı sisteml
 5.3.18. Suyun götürülməsi vaxta görə reqlamentləşdirilən isti su kəməri sistemlərində suyun götürüldüyü yerlərdə onun temperaturu bu normaların 5.1.2-ci yarımbəndində nəzərdə tutulandan aşağı düşmürsə isti suyun sirkulyasiyasının nəzərdə tutulmamasına yol verilir.
 Yanğın əleyhinə su kəməri sistemləri
 5.3.19. Yaşayış və ictimai binalar, həmçinin sənaye müəssisələrinin inzibati-məişət binaları üçün daxili yanğın əleyhinə su kəmərinin vacibliyi və yanğın söndürmək üçün minimal su sərfi cədvəl 2-yə, istehsalat və anbar binaları üçün cədvəl 3-ə əsasən təyin edilməlidir.
-Cədvəl 2
-Yaşayış, ictimai və inzibati-məişət bina və otaqları | Şırnaqların sayı | Bir şırnağın daxili minimal yanğın söndürmə sərfi, l/s
-1.Yaşayış binaları: mərtəbələrin sayı 12-dən 16-a qədər həmçinin dəhlizin ümumi uzunluğu >10 m mərtəbələrin sayı 16–dan artıq 25-ə qədər həmçinin dəhlizin ümumi uzunluğu >10 m | 1 2 2 3 | 2,5 2,5 2,5 2,5
-2. İctimai, inzibati binalar və yataqxanalar: mərtəbələrin sayı 6-dan - 10-a və həcmi 25 000 m³-ə qədər həmçinin həcmi 25 000 m³ - dən artıq olan mərtəbələrin sayı 10-dan artıq və həcmi 25 000 m³-ə qədər həmçinin həcmi 25 000 m³–dən artıq olan | 1 2 2 3 | 2,5 2,5 2,5 2,5
-3. Kinoaparatlarla təchiz edilmiş estradalı klublar, teatrlar, kinoteatrlar, akt və konfrans zalları | TNvəQ 2.08.02-yə əsasən
-4. Sənaye müəssisələrinin inzibati-məişət binaları: həcmi 5000 m³-dən 25 000 m³-ə qədər həcmi 25000 m³-dən artıq | 1 2 | 2,5 2,5
+Cədvəl 2[^1]
+Yaşayış, ictimai və yardımçı bina və yerləşgələr | Şırnaqların sayı | Daxili yanğın-söndürmə üçün bir şırnağın minimal sərfi, l/s
+1.Yaşayış binaları: -mərtəbələrin sayı 12-dən 16-a qədər olduqda, həmçinin dəhlizin ümumi uzunluğu 10 m-dən çox olduqda, -mərtəbələrin sayı 16-dan artıq 25-ə qədər olduqda, həmçinin dəhlizin ümumi uzunluğu 10 m-dən cox olduqda | 1 2 2 3 | 2,5 2,5 2,5 2,5
+2. İnzibati binalar: -mərtəbələrin sayı 6-dan-10-a və həcmi 25 000 m³-ə qədər olduqda, həmçinin həcmi 25 000 m³-dən artıq olduqda, -mərtəbələrin sayı 10-dan artıq və həcmi 25 000 m³-ə qədər olduqda, həmçinin həcmi 25 000 m³-dən artıq olduqda, | 1 2 2 3 | 2,5 2,5 2,5 2,5
+3. Kinoaparatlarla təchiz edilmiş estradalı klublar, teatrlar, kinoteatrlar, akt və konfrans zalları | TN və Q 2.08.02* üzrə
+4. Yataqxanalar və 2-ci bənddə qeyd olunmayan ictimai binalar: -mərtəbələrin sayı 10-a və həcmi 5000 m³-dən 25 000 m³-ə qədər olduqda, həmçinin həcmi 25 000 m³-dən artıq olduqda -mərtəbələrin sayı 10-dan artıq və həcmi 25 000 m³-ə qədər olduqda, həmçinin həcmi 25 000 m³-dən artıq olduqda | 1 2 2 3 | 2,5 2,5 2,5 2,5
+5. Sənaye müəssisələrinin yardımçı binaları: həcmi 5000 m³-dən 25 000 m³-ə qədər olduqda həcmi 25000 m³-dən artıq olduqda | 1 2 | 2,5 2,5
 Qeyd: 1.Diametri 38 mm-ə bərabər lülə, boru və digər yanğın söndürmə avadanlığı olan yaşayış binaları üçün minimal su sərfinin 1,5 l/s qəbul edilməsinə yol verilir; 2. *Binanın həcmi “Tikinti obyektinin sahəsinin və həcminin hesablanması qaydaları”na uyğun olaraq qəbul edilir.
 Cədvəl 3
 Binaların odadavamlılıq dərəcəsi | Binaların yanğın təhlükəsi kateqoriyası | Hündürlüyü 50 m-ə qədər olan istehsalat və anbar binalarında, aşağıdakı inşaat həcmlərində, min m³ daxili yanğın söndürməyə şırnaqların sayı və bir şırnağın su sərfi, l,s
@@ -2134,3 +2135,15 @@ MÜNDƏRİCAT
  | Binaların dam və xarici divar konstruksiyalarına inteqrasiya edən fotovoltaik modullar ............................................................................................... | 7
  | Binanın xarici konstruksiyasının bir hissəsi kimi fotovoltaik modullar ................... | 8
  | Əlavə olunan və inteqrasiya edilən fotovoltaik panellər .......................................... | 9
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 dekabr 2024-cü il tarixli 3-35/3-2-9/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412285329, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 yanvar 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 dekabr 2024-cü il tarixli 3-35/3-2-9/2024 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202412285329, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 10 yanvar 2025-ci il) ilə “Binaların daxili su təchizatı və kanalizasiyası. Layihələndirmə normaları”nda “Cədvəl 2” yeni yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    Yaşayış, ictimai və inzibati-məişət bina və otaqları | Şırnaqların sayı | Bir şırnağın daxili minimal yanğın söndürmə sərfi, l/s
+    1.Yaşayış binaları: mərtəbələrin sayı 12-dən 16-a qədər həmçinin dəhlizin ümumi uzunluğu >10 m mərtəbələrin sayı 16–dan artıq 25-ə qədər həmçinin dəhlizin ümumi uzunluğu >10 m | 1 2 2 3 | 2,5 2,5 2,5 2,5
+    2. İctimai, inzibati binalar və yataqxanalar: mərtəbələrin sayı 6-dan - 10-a və həcmi 25 000 m³-ə qədər həmçinin həcmi 25 000 m³ - dən artıq olan mərtəbələrin sayı 10-dan artıq və həcmi 25 000 m³-ə qədər həmçinin həcmi 25 000 m³–dən artıq olan | 1 2 2 3 | 2,5 2,5 2,5 2,5
+    3. Kinoaparatlarla təchiz edilmiş estradalı klublar, teatrlar, kinoteatrlar, akt və konfrans zalları | TNvəQ 2.08.02-yə əsasən
+    4. Sənaye müəssisələrinin inzibati-məişət binaları: həcmi 5000 m³-dən 25 000 m³-ə qədər həcmi 25000 m³-dən artıq | 1 2 | 2,5 2,5
+    Qeyd: 1.Diametri 38 mm-ə bərabər lülə, boru və digər yanğın söndürmə avadanlığı olan yaşayış binaları üçün minimal su sərfinin 1,5 l/s qəbul edilməsinə yol verilir; 2. *Binanın həcmi “Tikinti obyektinin sahəsinin və həcminin hesablanması qaydaları”na uyğun olaraq qəbul edilir.
