@@ -10300,7 +10300,7 @@ XİF MN üzrə kod | Mal mövqelərinin adları | Əlavə ölçü vahidi | Tarif
 5603 11 900 1 | - - - - tibbi (cərrahiyyə əməliyyatı və ya prosedur üçün) maskaların istehsalı məqsədilə | - | 15 (31.12.2030-cu il tarixinədək 0%)[^498]
 5603 11 900 9 | - - - - digərləri[^499] | - | 15 (31.12.2030-cu il tarixinədək 0%)
 5603 12 | – – səthi sıxlığı 25 q/m²-dən çox olan, lakin 70 q/m²-dən çox olmayan:
-5603 12 100 0 | – – – örtüklü | – | 15 (31.12.2024-cü il tarixinədək 0%)[^500]
+5603 12 100 0 | – – – örtüklü | – | 15 (31.12.2027-ci il tarixinədək 0%)[^500]
 5603 12 900 | - - - digərləri
 5603 12 900 1 | - - - - tibbi (cərrahiyyə əməliyyatı və ya prosedur üçün) maskaların istehsalı məqsədilə | - | 15 (31.12.2030-cu il tarixinədək 0%)[^501]
 5603 12 900 9 | - - - - digərləri | - | 15 (31.12.2030-cu il tarixinədək 0%)
@@ -20386,6 +20386,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     5603 11 900 0 | – – – digərləri | – | 15
 [^500]: 5 noyabr 2022-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 5603 12 100 0 və 5603 13 100 0 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütunu "15 (31.12.2024-cü il tarixinədək 0%)" redaksiyada verilmişdir.
+    10 dekabr 2024-cü il tarixli 520 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri”ndə 5603 12 100 0, 5603 13 100 0, 6307 90 980 1 və 6307 90 980 2 alt yarımmövqelərinə aid sətirlərin “Tarif dərəcəsi (gömrük dəyərinə görə %-lə və ya ölçü vahidinə görə ABŞ dolları ilə)” sütununda “31.12.2024-cü il” sözləri “31.12.2027-ci il” sözləri ilə əvəz edilmişdir.
 [^501]: 29 avqust 2020-ci il tarixli 313 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasının xarici iqtisadi fəaliyyətin mal nomenklaturası, idxal gömrük rüsumlarının dərəcələri və ixrac gömrük rüsumlarının dərəcələri"nın 5603 12 900 0 alt yarımmövqeyinə aid sətir yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     5603 12 900 0 | – – – digərləri | – | 15
