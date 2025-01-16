@@ -24,9 +24,14 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.20. öz səlahiyyətləri daxilində “Azərbaycan Respublikasında səfərbərlik hazırlığı və səfərbərlik haqqında” Azərbaycan Respublikasının Qanunundan irəli gələn digər məsələləri həll etsin.
 2. Müəyyən edilsin ki:
 2.1. “Azərbaycan Respublikasında səfərbərlik hazırlığı və səfərbərlik haqqında” Azərbaycan Respublikası Qanununun 3.2-ci maddəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın, 5.1-ci maddəsində (5.1.7-ci, 5.1.10-cu və 5.1.12-ci maddələrə münasibətdə) və 18.1-ci maddəsində nəzərdə tutulmuş “Azərbaycan Respublikasının müvafiq icra hakimiyyəti orqanı” nın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
-2.2. həmin Qanunun 7.1.10-cu, 7.1.12-ci, 7.4-cü, 8.1.3-cü, 10.4-cü, 11.3-cü və 17.5-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı” nın, 5.1-ci maddəsində (5.1.5-ci və 5.1.9-cu maddələrə münasibətdə), 5.2-ci maddəsində (5.2.5-ci, 5.2.6-cı, 5.2.18-5.2.20-ci maddələrə münasibətdə) və 5.3.10-cu maddəsində nəzərdə tutulmuş “Azərbaycan Respublikasının müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+2.2. həmin Qanunun 7.1.10-cu, 7.1.12-ci, 7.4-cü, 8.1.3-cü, 10.4-cü, 11.3-cü və 17.5-ci maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı” nın, 5.1-ci maddəsində (5.1.5-ci və 5.1.9-cu maddələrə münasibətdə), 5.2-ci maddəsində (5.2.5-ci, 5.2.6-cı, 5.2.19-cu və 5.2.20-ci maddələrə münasibətdə) və 5.3.10-cu maddəsində nəzərdə tutulmuş “Azərbaycan Respublikasının müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.[^1]
 3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 9 avqust 2005-ci il
 № 275
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 yanvar 2025-ci il tarixli 283 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2025-ci il, “Azərbaycan” qəzeti, 16 yanvar 2025-ci il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 23)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 yanvar 2025-ci il tarixli 283 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “5.2.18–5.2.20-ci” sözləri “5.2.19-cu və 5.2.20-ci” sözləri ilə əvəz edilmişdir.
