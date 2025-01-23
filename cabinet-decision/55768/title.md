@@ -12,7 +12,7 @@ Bakı şəhəri, 13 dekabr 2023-cü il
 Azərbaycan Respublikası Nazirlər Kabinetinin 2023-cü il 13 dekabr tarixli 451 nömrəli Qərarı ilə təsdiq edilmişdir. 1 nömrəli əlavə
 Cinayət yolu ilə əldə edilmiş əmlakın leqallaşdırılmasına, terrorçuluğun maliyyələşdirilməsinə, kütləvi qırğın silahlarının yayılmasına və yayılmasının maliyyələşdirilməsinə qarşı mübarizə sahəsində Koordinasiya Şurasının tərkibi
 Koordinasiya Şurasının sədri
-Əli Əhmədov - Azərbaycan Respublikası Baş nazirinin müavini
+Samir Şərifov – Azərbaycan Respublikası Baş nazirinin müavini[^1]
 Koordinasiya Şurasının üzvləri:
 Azərbaycan Respublikası xarici işlər nazirinin müavini
 Azərbaycan Respublikası ədliyyə nazirinin müavini
@@ -145,3 +145,8 @@ QAYDASI
 6.15. İşçi qrup iclasda müzakirə etdiyi məsələlərə dair qərarlar qəbul edir. İşçi qrupun qərarları iclasda iştirak edən üzvlərin sadə səs çoxluğu ilə qəbul edilir. İşçi qrupun rəhbəri sonda səs verir. Qərar qəbul edilərkən səslər bərabər bölündükdə, işçi qrupun rəhbəri həlledici səs hüququna malikdir. İşçi qrupun üzvü qrupun qəbul etdiyi qərarla razılaşmadıqda xüsusi rəy işçi qrupun qərarına əlavə edilir və bu barədə məlumat protokolda qeyd olunur.
 6.16. İşçi qrupların bütün iclasları və qəbul edilən qərarları protokolla rəsmiləşdirilir. Protokol işçi qrupun əlaqələndirici şəxsi tərəfindən hazırlanır, işçi qrupun rəhbəri tərəfindən imzalanır və 1 (bir) iş günü müddətində qrup üzvlərinə və Katibliyə təqdim edilir.
 6.17. İşçi qrupun rəhbəri rüblük əsasda işçi qrup tərəfindən görülən işlərə dair Katibliyə elektron formada hesabat təqdim edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 yanvar 2025-ci il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 87)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 yanvar 2025-ci il tarixli 13 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Cinayət yolu ilə əldə edilmiş əmlakın leqallaşdırılmasına, terrorçuluğun maliyyələşdirilməsinə, kütləvi qırğın silahlarının yayılmasına və yayılmasının maliyyələşdirilməsinə qarşı mübarizə sahəsində Koordinasiya Şurasının tərkibi”nin “Koordinasiya Şurasının sədri” hissəsində “Əli Əhmədov” sözləri “Samir Şərifov” sözləri ilə əvəz edilmişdir.
