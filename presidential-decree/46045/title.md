@@ -71,7 +71,8 @@ SİYAHISI
 45. Ağdam, Füzuli və Xocavənd rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^16]
 46. Cəbrayıl, Qubadlı və Zəngilan rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^17]
 47. Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^18]
-48. Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti.[^19]
+48. Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^19]
+49. Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti.[^20]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 may 2021-ci il tarixli 1336 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 9 may 2021-ci il, № 98, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 443)
 2. 21 iyun 2021-ci il tarixli 1369 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 22 iyun 2021-ci il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 584)
@@ -86,6 +87,7 @@ SİYAHISI
 11. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
 12. 14 iyun 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyun 2024-cü il, “Xalq” qəzeti, 15 iyul 2024-cü il, № 126, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 675)
 13. 15 avqust 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 avqust 2024-cü il, “Xalq” qəzeti, 16 avqust 2024-cü il, № 174, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 948)
+14. 23 yanvar 2025-ci il tarixli 289 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 avqust 2024-cü il tarixli 181 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin Siyahısı”nın 10-cu hissəsi ləğv edilmişdir
@@ -108,3 +110,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^18]: 25 iyun 2023-cü il tarixli 2197 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 39-cu hissənin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 40 – 47-ci hissələr əlavə edilmişdir.
     1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 47-ci hissədə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
 [^19]: 14 iyun 2024-cü il tarixli 109 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 47-ci hissənin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 48-ci hissə əlavə edilmişdir.
+[^20]: 23 yanvar 2025-ci il tarixli 289 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət büdcəsindən ayrılmış vəsait hesabına işlərin və xidmətlərin göstərilməsinə görə əlavə dəyər vergisindən azad olunan publik hüquqi şəxslərin siyahısı”nın 48-ci hissəsinin sonundan nöqtə işarəsi çıxarılmışdır və yeni məzmunda 49-cu hissə əlavə edilmişdir.
