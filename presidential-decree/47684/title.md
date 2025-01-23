@@ -222,6 +222,8 @@ NİZAMNAMƏSİ
 2. 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 oktyabr 2022-ci il, “Xalq” qəzeti, 22 oktyabr 2022-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10 maddə 1135)
 3. 30 mart 2023-cü il tarixli 2075 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 mart 2023-cü il, “Xalq” qəzeti, 31 mart 2023-cü il, № 65, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 371)
 4. 8 aprel 2023-cü il tarixli 2090 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 aprel 2023-cü il, “Azərbaycan” qəzeti, 9 aprel 2023-cü il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 475)
+5. 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 aprel 2024-cü il, “Xalq” qəzeti, 2 aprel 2024-cü il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 373)
+6. 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 oktyabr 2022-ci il tarixli 1858 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 4.2-1-ci bənd əlavə edilmişdir.
