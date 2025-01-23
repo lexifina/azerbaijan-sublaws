@@ -57,13 +57,13 @@ NİZAMNAMƏSİ
 3.1.2. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binaların qorunmasını və saxlanılmasını təmin etmək, həmin binalardakı mənzillər sakinlərə tam təhvil verilənədək müvəqqəti olaraq bu binaları idarə etmək;
 3.1.3. idarə etdiyi çoxmənzilli binaları isti su və istiliklə təchiz etmək, həmin binaların istilik enerjisinə olan tələbatının ödənilməsini təmin etmək;
 3.1.4. idarə etdiyi çoxmənzilli binalarda quraşdırılmış liftlərin işlək vəziyyətdə saxlanılmasını, cari və əsaslı təmirini həyata keçirmək, onların istismarına nəzarət etmək;
-3.1.5. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə haqq almaq;
+3.1.5. tikintisini təşkil etdiyi çoxmənzilli binaların idarə edilməsi, ümumi əmlakının (o cümlədən liftlərin) saxlanılması, cari və əsaslı təmiri üzrə xidmət və işlərə görə ödənilən haqqın daxil olduğu yaşayış sahəsinin saxlanılmasına və təmirinə görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq; [^5]
 3.1.6. müvafiq ərazidə tikintisini təşkil etdiyi çoxmənzilli binalara və fərdi yaşayış evlərinə sakinlərin köçməsindən irəli gələn təşkilati və digər tədbirlər görmək;
 3.1.7. müvafiq ərazidə mənzil-kommunal təsərrüfatı sahəsində dövlət siyasətinin həyata keçirilməsində iştirak etmək, kommunal təsərrüfatın və mənzil-istismar sahələrinin yaradılmasını və idarə olunmasını təşkil etmək, mühəndis-kommunikasiya təminatı sistemlərinin saxlanılmasına, cari və əsaslı təmirinə, eləcə də istismarına nəzarət etmək, mənzil-kommunal infrastrukturunun inkişafını təmin etmək;
 3.1.8. müvafiq ərazidə əhaliyə göstərilən kommunal xidmətlərin keyfiyyətinə və həcminə nəzarəti həyata keçirmək;
 3.1.9. müvafiq ərazidə içməli su, kanalizasiya, elektrik və qaz şəbəkələri və qurğularının fasiləsiz işinin təmin olunmasına nəzarət etmək, bu sahədə təsərrüfat xidmətlərinin fəaliyyətini əlaqələndirmək;
 3.1.10. idarə etdiyi çoxmənzilli binaların və tikintisini təşkil etdiyi digər obyektlərin, habelə müvafiq ərazidə sosial-mədəni obyektlərin qış mövsümünə istismara hazırlıq işlərinin həyata keçirilməsi üçün müvafiq tədbirlər görmək;
-3.1.11. müvafiq ərazidə müqavilə əsasında isti su və istilik təchizatı xidmətlərini göstərmək və bu xidmətlərə (o cümlədən bu Nizamnamənin 3.1.3-cü yarımbəndində göstərilən hallarda) görə haqq almaq;
+3.1.11. müvafiq ərazidə müqavilə əsasında isti su və istilik təchizatı xidmətlərini göstərmək və bu xidmətlərə (o cümlədən bu Nizamnamənin 3.1.3-cü yarımbəndində göstərilən hallarda) görə müqavilə ilə müəyyən edilmiş məbləğdə haqq almaq;
 3.1.12. müvafiq ərazidə yaşayış məntəqələri ərazilərinin abadlaşdırılması və yaşıllaşdırılması işini və yaşıllıqların mühafizəsini təşkil etmək;
 3.1.13. müvafiq ərazidə yerləşən, ümumi istifadədə və balansında olan şəhər avtomobil yollarının idarə olunmasını, təmirini, saxlanılmasını, qorunmasını təşkil etmək və onların vəziyyətinə nəzarət etmək;
 3.1.14. müvafiq ərazidə məhəllələrin, küçələrin, meydanların, parkların və yaşıllıq zonalarının işıqlandırılması sisteminin istismara yararlı vəziyyətdə olması işini təşkil etmək;
@@ -106,10 +106,11 @@ NİZAMNAMƏSİ
 4.7.1. təsisçi səlahiyyətlərinin həyata keçirilməsi üçün Azərbaycan Respublikasının Prezidentinə təkliflər vermək və müvafiq sənədlər (o cümlədən Xidmətin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim etmək;
 4.7.2. Xidmətin inkişaf istiqamətlərini, strateji məqsədlərini və planlarını müəyyən etmək;
 4.7.3. Xidmətin fəaliyyətinə nəzarət etmək;
-4.7.4. Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^5]
+4.7.4. Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;[^6]
 4.7.5. Xidmətin təsərrüfat cəmiyyətlərinin yaradılması və onlarda iştirak barədə, həmçinin Xidmətin idarə, filial və nümayəndəliklərinin yaradılması barədə qərar qəbul etmək;
 4.7.6. Xidmətin maliyyə planlaşdırmasını və büdcəsini təsdiq etmək;
 4.7.7. Xidmətin fəaliyyətinə dair daxili qaydaları (o cümlədən maraqlar münaqişəsinin istisna olunması qaydasını), habelə Xidmətin idarə, filial və nümayəndəliklərinin əsasnamələrini, təsərrüfat cəmiyyətlərinin nizamnamələrini təsdiq etmək;
+4.7.7-1. bu Nizamnamənin 3.1.5-ci və 3.1.11-ci yarımbəndlərində göstərilən müqavilələr üzrə haqların məbləğlərini təsdiq etmək;[^7]
 4.7.8. İcraçı direktorun fəaliyyətinə nəzarət etmək və onun fəaliyyətini yoxlamaq;
 4.7.9. Şura üzvlərinin və İcraçı direktorun müraciətlərinə baxmaq və qərar qəbul etmək;
 4.7.10. Xidmətin fəaliyyətinə dair illik hesabatı dinləmək;
@@ -190,12 +191,15 @@ Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 aprel 2024-cü il, “Xalq” qəzeti, 2 aprel 2024-cü il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 373)
 2. 10 iyul 2024-cü il tarixli 135 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 iyul 2024-cü il, “Xalq” qəzeti, 11 iyul 2024-cü il, № 143, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 794)
+3. 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 28)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında, 1-ci, 2-ci hissələrdə və 3.1-ci bənddə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
 [^2]: 10 iyul 2024-cü il tarixli 135 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bənddə “Laçın və Kəlbəcər rayonlarına” sözləri “adıçəkilən rayona” sözləri ilə əvəz edilmişdir.
 [^3]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin adında və 1.1-ci bənddə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
 [^4]: 10 iyul 2024-cü il tarixli 135 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 1.1-ci bəndində “Laçın və Kəlbəcər rayonlarına” sözləri “adıçəkilən rayona” sözləri ilə əvəz edilmişdir.
-[^5]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.7.4-cü yarımbənd yeni redaksiyada verilmişdir.
+[^5]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 3.1.5-ci və 3.1.11-ci yarımbəndlərinə “haqq” sözündən əvvəl “müqavilə ilə müəyyən edilmiş məbləğdə” sözləri əlavə edilmişdir.
+[^6]: 1 aprel 2024-cü il tarixli 26 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.7.4-cü yarımbənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4.7.4. Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla Xidmətin strukturunu, əməyin ödənişi fondunu, işçilərin say həddini və onların əməkhaqlarının (vəzifə maaşının, vəzifə maaşına əlavələrin, mükafatların və digər ödənişlərin) məbləğini təsdiq etmək, o cümlədən Xidmətin əldə etdiyi vəsait (dövlət büdcəsindən və dövlətə məxsus digər fondlardan ayrılan vəsait istisna olmaqla) hesabına işçilərə əlavə ödənilən həvəsləndirmə sistemini müəyyənləşdirmək;
+[^7]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nnə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.
