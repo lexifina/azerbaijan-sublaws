@@ -1,11 +1,11 @@
 Yol hərəkətinin təhlükəsizliyinin təmin edilməsi məsələləri haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-"Yol hərəkəti haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Nəqliyyat vasitələrinin duracaqları və qarajları haqqında nümunəvi Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. “Yol hərəkətinin təhlükəsizliyinin təmin edilməsi sahəsində dövlət uçotunun aparılması, məlumat uçotlarının istifadəsi və hesabat məlumatlarının formalaşdırılması Qaydaları” təsdiq edilsin (əlavə olunur).
 3. “Yol hərəkətinin təhlükəsizliyi göstəricilərinin siyahısı, uçot və hesabat Qaydası” təsdiq edilsin (əlavə olunur).
-4. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən ödənilən cərimələrdən daxil olan vəsaitin təyinatı üzrə istifadə olunması Qaydası" təsdiq edilsin (əlavə olunur).
-5. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununda nəzərdə tutulmuş pozuntulara görə inzibati tənbeh tətbiq edilmiş şəxslərin cərimə ballarının uçotu Qaydası" təsdiq edilsin (əlavə olunur).
+4. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən ödənilən cərimələrdən daxil olan vəsaitin təyinatı üzrə istifadə olunması Qaydası” təsdiq edilsin (əlavə olunur).
+5. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununda nəzərdə tutulmuş pozuntulara görə inzibati tənbeh tətbiq edilmiş şəxslərin cərimə ballarının uçotu Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 6 aprel 1999-cu il
@@ -16,8 +16,8 @@ Nəqliyyat vasitələrinin duracaqları və qarajları haqqında nümunəvi
 1. Ümumİ müddəalar
 1.1. Bu Əsasnamə pullu duracaq və qarajlarda nəqliyyat vasitələrinin saxlanılması qaydalarını müəyyən edir.
 1.2. Bu Əsasnamədə aşağıdakı əsas anlayışlardan istifadə olunur:
-duracaq-hərəkətsiz vəziyyətə gətirilmiş nəqliyyat vasitəsinin saxlandığı mühafizə olunan qapalı ərazidir;
-qaraj-nəqliyyat vasitələrinin durması və parklanması üçün nəzərdə tutulan mühafizə olunan tikilidir.[^1]
+duracaq – hərəkətsiz vəziyyətə gətirilmiş nəqliyyat vasitəsinin saxlandığı mühafizə olunan qapalı ərazidir;
+qaraj – nəqliyyat vasitələrinin durması və parklanması üçün nəzərdə tutulan mühafizə olunan tikilidir.[^1]
 1.3. Duracaq və qarajlar fiziki və hüquqi şəxslər tərəfindən yaradıla bilər. Onlar bu Əsasnamə əsasında fəaliyyət göstərirlər.
 1.4. Duracaq və qarajlar nəqliyyat vasitələrinin saxlanılması məqsədilə yol hərəkətinin təhlükəsizliyi təmin olunan, ətraf mühitin mühafizəsi və ictimai təhlükəsizlik tələblərinə cavab verən yerlərdə təşkil olunmalıdır.
 1.5. Qanunla müəyyən olunmuş hallarda istismarı qadağan edilən, eləcə də yol hərəkətindən kənarlaşdırılan nəqliyyat vasitələrinin müvəqqəti olaraq saxlanılması üçün Daxili İşlər Nazirliyinin Dövlət Yol Polisi* bölümləri tərəfindən duracaq və qarajlar təşkil edilir.
@@ -113,17 +113,17 @@ Yol hərəkəti təhlükəsizliyi göstəricilərinə aşağıdakılar aid edili
 2. 1. nəqliyyat vasitələrinin sayı;
 2. 2. nəqliyyat vasitələri sürücülərinin sayı;
 2.3. yol hərəkəti qaydalarını pozmuş şəxslərin sayı;
-2.4. yol hərəkəti sahəsində xətaların və cinayətlərin sayı; [^11]
+2.4. yol hərəkəti sahəsində xətaların və cinayətlərin sayı;[^11]
 2.5. yol-nəqliyyat hadisələrinin sayı;
 2.6. yol-nəqliyyat hadisələrində zərər çəkmiş şəxslərin sayı;
 2.7. nəqliyyat vasitələrinin texniki vəziyyəti və texniki baxışdan keçməsi.
 Qeyd. Azərbaycanda bərabər hüquq və imkanların təmin edilməsi və gender inkişafının keyfiyyət parametrləri xüsusiyyətlərinin ifadə edilməsi məqsədi ilə 2.2, 2.3, 2.4 və 2.6 maddələrində göstəricilər kişi və qadın bölgüsündə verilir.
 3. Yol hərəkətİ təhlükəsİzlİyİ göstərİcİlərİnİn uçotunun aparılması
-3.1. Nəqliyyat vasitələrinin uçotu "Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında" Əsasnamə ilə nizamlanır.
-3.2. Nəqliyyat vasitələrinin sürücülərinin uçotu "Nəqliyyat vasitəsini idarə etmək hüquqi verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında" Əsasnamə ilə nizamlanır.
-3.3. "Yol hərəkəti haqqında" Azərbaycan Respublikasının Qanununda məsuliyyət nəzərdə tutulmuş hüquqpozmalara yol vermiş şəxslərin uçotu daxili işlər orqanlarında aparılır.
+3.1. Nəqliyyat vasitələrinin uçotu “Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında” Əsasnamə ilə nizamlanır.
+3.2. Nəqliyyat vasitələrinin sürücülərinin uçotu “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında” Əsasnamə ilə nizamlanır.
+3.3. “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda məsuliyyət nəzərdə tutulmuş hüquqpozmalara yol vermiş şəxslərin uçotu daxili işlər orqanlarında aparılır.
 3.4. Yol hərəkəti sahəsində inzibati xətaların, habelə cinayətlərin uçotu daxili işlər orqanlarında aparılır.[^12]
-3.5. Nəqliyyat vasitələrinin texniki vəziyyəti və texniki baxışdan keçirilməsi "Nəqliyyat vasitələrinə və onların qoşqularına dövlət texniki baxışının keçirilməsi qaydaları haqqında" Əsasnamə ilə tənzimlənir.
+3.5. Nəqliyyat vasitələrinin texniki vəziyyəti və texniki baxışdan keçirilməsi “Nəqliyyat vasitələrinə və onların qoşqularına dövlət texniki baxışının keçirilməsi qaydaları haqqında” Əsasnamə ilə tənzimlənir.
 3.6. Yol-nəqliyyat hadisələrinin, yol-nəqliyyat hadisələrində zərər çəkmiş şəxslərin uçotu:
 daxili işlər orqanları;
 nəqliyyat vasitələri olan hüquqi şəxslər;
@@ -183,7 +183,7 @@ Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 6 aprel tarixli 60 n�
 “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən ödənilən cərimələrdən daxil olan vəsaitin təyinatı üzrə istifadə olunması
 QAYDASI
 1. Ümumİ müddəalar
-1.1. Bu Qayda "Yol hərəkəti haqqında" Azərbaycan Respublikasının Qanununa* əsasən hazırlanmışdır və bu Qanunun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən Azərbaycan Respublikasının inzibati Xətalar Məcəlləsi ilə müəyyən olunmuş miqdarda ödənilən cərimələrdən toplanan vəsaitin yol hərəkətinin təhlükəsizliyi tədbirlərinə istifadəsi qaydasını müəyyən edir.[^19]
+1.1. Bu Qayda “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununa* əsasən hazırlanmışdır və bu Qanunun müddəalarının pozulmasına görə fiziki və hüquqi şəxslər tərəfindən Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsi ilə müəyyən olunmuş miqdarda ödənilən cərimələrdən toplanan vəsaitin yol hərəkətinin təhlükəsizliyi tədbirlərinə istifadəsi qaydasını müəyyən edir.[^19]
 2. Cərİmələrdən daxİl olan vəsaİtlərİn təyİnatı üzrə İstİfadəsİnə nəzarət
 2.1. Cərimələrdən daxil olan vəsait aşağıdakı təyinat üzrə istifadə olunur:
 2.1.1. yol hərəkətinin təhlükəsiz təşkili tədbirlərinin maliyyələşdirilməsinə;
@@ -239,10 +239,7 @@ Balla qiymətləndirilən xətalar haqqında işlərə baxılarkən DİN BDYP-ni
 * bundan sonra - "Qanun"
 * bundan sonra - "DYP"
 * bundan sonra - "Məcəllə"
-Azərbaycan Respublikası Nazirlər Kabinetinin
-1999-cu il 6 aprel tarixli 60 nömrəli qərarı ilə
-təsdiq edilmiş Qaydaya
-1 NÖMRƏLI ƏLAVƏ
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 6 aprel tarixli 60 nömrəli qərarı ilə təsdiq edilmiş Qaydaya 1 NÖMRƏLI ƏLAVƏ
 YOL HƏRƏKƏTİ QAYDALARININ POZULMASINA GÖRƏ CƏRİMƏ BALLARININ UÇOT VƏRƏQİ
 üz tərəfi
 YHQ pozuntularına görə cərimə ballarının uçot vərəqi | 3. 4. 5. 6. 7. 8. 9 cəmi bal
@@ -275,6 +272,8 @@ Qayda pozuntusu __________ ________________________ ________________________ yer
 21. 30 aprel 2019-cu il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 1 may 2019-cu il, № 94, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №4, maddə 788)
 22. 30 oktyabr 2021-ci il tarixli 332 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1199)
 23. 4 aprel 2022-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 385)
+24. 21 dekabr 2023-cü il tarixli 465 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 dekabr 2023-cü il, “Xalq” qəzeti, 23 dekabr 2023-cü il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1800)
+25. 23 yanvar 2025-ci il tarixli 14 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 yanvar 2025-ci il, “Xalq” qəzeti, 31 yanvar 2025-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 88)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 iyun 2017-ci il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinin duracaqları və qarajları haqqında nümunəvi Əsasnamə”nin 1.2-ci bəndinin üçüncü abzasından “və parklanması” sözləri çıxarılmışdır.
