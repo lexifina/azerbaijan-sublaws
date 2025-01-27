@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Enerji effektivliyi fondunun yaradılması və bundan irəli gələn bir sıra məsələlərin tənzimlənməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Enerji resurslarından səmərəli istifadə və enerji effektivliyi haqqında” Azərbaycan Respublikasının 2021-ci il 9 iyul tarixli 359-VIQ nömrəli Qanununun icrası ilə əlaqədar qərara alıram:
@@ -20,7 +19,7 @@ Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Enerji resurslarından səmərəli istifadə və enerji effektivliyi haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 16.4-cü maddəsinə uyğun olaraq hazırlanmışdır və enerji effektivliyi fondunun (bundan sonra – Fond) vəsaitinin formalaşdırılması və həmin vəsaitdən istifadə ilə əlaqədar hüquqi və təşkilati məsələləri tənzimləyir.
-1.2. Fondun vəsaitindən Qanunun 15.2-ci maddəsində nəzərdə tutulan tədbirlərin və Fondun saxlanılması xərclərinin maliyyələşdirilməsi üçün istifadə olunur.
+1.2. Fondun vəsaitindən Qanunun 15.2-ci maddəsində nəzərdə tutulan tədbirlərin və Fondun saxlanılması xərclərinin maliyyələşdirilməsi üçün istifadə olunur.[^1]
 1.3. Bu Qaydada istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
 1.3.1. qrant – Qanunun 15.2-ci maddəsində nəzərdə tutulan istiqamətlər üzrə “Qrant haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq göstərilən yardım;
 1.3.2. subsidiya – Qanunun 15.2-ci maddəsində nəzərdə tutulan istiqamətlər üzrə maliyyələşdirmənin həyata keçirilməsi üçün əvəzsiz verilən maliyyə vəsaiti;
@@ -31,13 +30,13 @@ QAYDASI
 1.6. Fondun vəsaiti dövlət mülkiyyəti hesab olunur və onun sərəncamçısı dəyişdirilə bilməz.
 2. Fondun vəsaitinin formalaşdırılması və ondan istifadə istiqamətləri
 2.1. Fondun vəsaiti Qanunun 16.2-ci maddəsinə əsasən aşağıdakı mənbələr hesabına formalaşdırılır:
-2.1.1. enerji resurslarının tarif və qiymətlərində nəzərdə tutulan vəsait (enerji resurslarının satışından əldə olunan vəsait);
+2.1.1. enerji resurslarının satışından bu Qaydanın Əlavəsində müəyyən edilən məbləğdə Fonda köçürülən vəsait;[^2]
 2.1.2. kreditlər və qrantlar;
 2.1.3. hüquqi və fiziki şəxslərin könüllü ianələri;
 2.1.4. beynəlxalq təşkilatların və digər donorların ayırmaları;
 2.1.5. Fondun vəsaitinin idarə edilməsindən əldə olunan gəlir;
 2.1.6. qanunla qadağan olunmayan digər mənbələr.
-2.2. Bu Qaydanın 2.1.1-ci yarımbəndində nəzərdə tutulan vəsait bu Qaydanın Əlavəsinə uyğun olaraq, enerji resurslarının ölkədaxili istehsalçı tarifi ilə satışından daxil olan vəsaitdən həmin enerji resurslarının istehsalını həyata keçirən subyektlər (elektrik enerjisini bərpa olunan enerji mənbələri hesabına istehsal edən subyektlər istisna olmaqla) tərəfindən nağdsız formada hər rüb üçün növbəti rübün ilk ayının 15-dən gec olmayaraq Fonda köçürülür.
+2.2. Bu Qaydanın 2.1.1-ci yarımbəndində nəzərdə tutulan vəsait bu Qaydanın Əlavəsinə uyğun olaraq, ölkədə istehsal edilən və qiymətləri (tarifləri) dövlət tərəfindən tənzimlənən enerji resurslarının istehsalçı tarifi (ƏDV çıxıldıqdan sonra) ilə ölkədaxili satışından, ölkədə istehsal edilən və dövlət tənzimlənməsi tətbiq olunmayan enerji resurslarına münasibətdə isə istehsalçının satış qiyməti ilə (ƏDV və aksiz vergisi çıxıldıqdan sonra) ölkədaxili satışından həmin enerji resurslarının istehsalçıları (elektrik enerjisini bərpa olunan enerji mənbələri hesabına istehsal edən subyektlər istisna olmaqla) tərəfindən nağdsız qaydada hər rüb üçün növbəti rübün ilk ayının 15-dən gec olmayaraq Fonda köçürülür.[^3]
 2.3. Bu Qaydanın 2.1.5-ci yarımbəndinə uyğun olaraq əldə olunan gəlir dedikdə Fondun sərbəst vəsaitinin yerləşdirilməsi üzrə müvəkkil kredit təşkilatının ödədiyi faiz gəlirləri, habelə Fondun vəsaiti hesabına güzəştli kreditlərin verilməsindən əldə olunan faiz gəlirləri və cərimələr nəzərdə tutulur.
 2.4. Qanunun 16.3-cü maddəsinə uyğun olaraq, Fondun vəsaitindən aşağıdakı istiqamətlərdə istifadə edilir:
 2.4.1. enerji effektivliyi üzrə tədbirlərin və dövlət proqramlarının icrasının dəstəklənməsi;
@@ -128,10 +127,33 @@ QAYDASI
 6.8. Vəsaitdən təyinatı üzrə istifadəyə nəzarət məqsədilə Agentlik güzəştli kredit götürən fiziki və ya hüquqi şəxsdə müstəqil monitorinq apara bilər. Agentliyin apardığı monitorinq zamanı güzəştli kredit vəsaitindən təyinatı üzrə istifadə edilməməsi halları aşkar olunduqda, müvəkkil kredit təşkilatı tərəfindən fiziki və ya hüquqi şəxsin onun qarşısında öhdəliklərini icra edib-etməməsindən asılı olmayaraq, kreditin təyinatı üzrə istifadə edilməmiş hissəsi və ona hesablanmış faiz borcu Fonda köçürülür. Agentliyin yazılı tələbindən sonra müvəkkil kredit təşkilatı vəsaitin 10 (on) iş günü müddətində köçürülməsini gecikdirərsə, bu Qaydanın 4.17-ci bəndinə uyğun olaraq Agentliyə cərimə ödəyir. Tələb edilən vəsaitin köçürülməsi 30 (otuz) iş gününü keçdiyi təqdirdə, Agentlik gecikdirilən məbləğin qaytarılması üçün tədbirlər görür.
 6.9. Agentliyin müəyyən etdiyi monitorinq keçirilməsi qaydasını müvəkkil kredit təşkilatı 3 (üç) dəfə pozduqda, həmin müvəkkil kredit təşkilatı üçün Agentliyin müəyyən etdiyi limitlər ləğv edilə və müvəkkil kredit təşkilatı kimi onun xidmətindən imtina edilə bilər.
  | “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”na Əlavə
-Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği (ƏDV-siz)
-Sıra №-si | Enerji resursları | Köçürülən vəsaitin məbləği (faizlə)
- | Ölkədaxili istehsalçı tarifi ilə satışdan daxil olan vəsaitdən:
-1. | Elektrik enerjisi | 0,03
-2. | Təbii qaz | 0,03
-3. | Avtomobil benzini (Aİ-92) | 0,5
-4. | Dizel yanacağı | 0,5
+Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği[^4]
+Sıra №-si | Enerji resursları | Köçürülən vəsaitin məbləği
+faizlə | manat/ton ilə
+1. | Elektrik enerjisi | 0,03 | -
+2. | Təbii qaz | 0,03 | -
+3. | Dizel yanacağı | 0,5 | -
+4. | Avtomobil benzini (Aİ-92) | 0,5 | -
+5. | Avtomobil benzini (Aİ-95, Aİ-98) | - | 0,5
+6. | Reaktiv mühərrik yanacağı | - | 0,5
+7. | Maye qazlar | - | 0,25
+8. | Mühərrik yanacaqları | - | 0,25
+9. | Soba mazutu | - | 0,25
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 yanvar 2025-ci il, “Azərbaycan” qəzeti, 29 yanvar 2025-ci il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 32)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 1.2-ci bəndindən “və Fondun saxlanılması xərclərinin” sözləri çıxarılmışdır.
+[^2]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 2.1.1-ci yarımbəndində “tarif və qiymətlərində nəzərdə tutulan vəsait (enerji resurslarının satışından əldə olunan vəsait)” sözləri “satışından bu Qaydanın Əlavəsində müəyyən edilən məbləğdə Fonda köçürülən vəsait” sözləri ilə əvəz edilmişdir.
+[^3]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”nın 2.2-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.2. Bu Qaydanın 2.1.1-ci yarımbəndində nəzərdə tutulan vəsait bu Qaydanın Əlavəsinə uyğun olaraq, enerji resurslarının ölkədaxili istehsalçı tarifi ilə satışından daxil olan vəsaitdən həmin enerji resurslarının istehsalını həyata keçirən subyektlər (elektrik enerjisini bərpa olunan enerji mənbələri hesabına istehsal edən subyektlər istisna olmaqla) tərəfindən nağdsız formada hər rüb üçün növbəti rübün ilk ayının 15-dən gec olmayaraq Fonda köçürülür.
+[^4]: 27 yanvar 2025-ci il tarixli 292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Enerji effektivliyi fondunun vəsaitlərinin formalaşdırılması və istifadə Qaydası”na Əlavə – “Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği (ƏDV-siz)” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Satışından enerji effektivliyi fonduna vəsait köçürülməsi nəzərdə tutulan enerji resurslarının siyahısı və köçürülən vəsaitin məbləği (ƏDV-siz)
+    Sıra №-si | Enerji resursları | Köçürülən vəsaitin məbləği (faizlə)
+     | Ölkədaxili istehsalçı tarifi ilə satışdan daxil olan vəsaitdən:
+    1. | Elektrik enerjisi | 0,03
+    2. | Təbii qaz | 0,03
+    3. | Avtomobil benzini (Aİ-92) | 0,5
+    4. | Dizel yanacağı | 0,5
