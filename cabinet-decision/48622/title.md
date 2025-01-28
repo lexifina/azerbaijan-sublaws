@@ -1,3 +1,4 @@
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “ASAN müraciət” informasiya sisteminin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 21 avqust tarixli 2232 nömrəli Sərəncamının 5.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -6,6 +7,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi ilə birlikdə Azərbaycan Respublikası Prezidentinin 2019-cu il 3 iyun tarixli 718 nömrəli Fərmanı ilə təsdiq edilmiş “Hökumət buludu” (G-cloud) Konsepsiyası”na uyğun olaraq, Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 29 oktyabr tarixli 428 nömrəli Qərarının 1-ci hissəsi ilə təsdiq edilmiş “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nda müəyyən edilən keçid dövrü nəzərə alınmaqla, “ASAN müraciət” informasiya sisteminin “Hökumət buludu”na keçidinin təşkili ilə bağlı tədbirlər görsün.
 4. Bu Qərarın 1-ci hissəsi ilə təsdiq edilmiş “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə - “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nda qeyd olunan dövlət orqanlarına (qurumlarına) tapşırılsın ki, həmin Əsasnamə ilə müəyyən edilmiş funksiyalarının həyata keçirilməsini təmin etmək məqsədilə 2 (iki) ay müddətində müvafiq tədbirlər görsünlər.
 5. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
+* (Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 25 sentyabr tarixli 314 nömrəli Qərarı ilə 5-ci bəndin yeni redaksiyada verilməsi Azərbaycan Respublikası Prezidentinin 2026-cı il 20 fevral tarixli 600 nömrəli Fərmanının 1.1-ci və 1.2-ci bəndlərində nəzərdə tutulmuş qapalı səhmdar cəmiyyətləri “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındıqları gündən qüvvəyə minir.)
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 7 dekabr 2021-ci il
@@ -108,6 +110,7 @@ Bakı şəhəri, 7 dekabr 2021-ci il
  | “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə
 “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların
 SİYAHISI
+* (Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 25 sentyabr tarixli 314 nömrəli Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə – “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nın 7-ci və 14-cü hissələrinə edilmiş dəyişiklik Azərbaycan Respublikası Prezidentinin 2026-cı il 20 fevral tarixli 600 nömrəli Fərmanının 1.1-ci və 1.2-ci bəndlərində nəzərdə tutulmuş qapalı səhmdar cəmiyyətləri “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındıqları gündən qüvvəyə minir.)
 Sıra №-si | Qurumun adı
 1. | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi
 2. | Yerli icra hakimiyyəti orqanları
@@ -124,12 +127,15 @@ Sıra №-si | Qurumun adı
 13. | Laçın rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^5]
 14. | Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan Regional Su Meliorasiya Xidməti[^6]
 15. | Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidməti[^7]
+16. | Kəlbəcər rayonunda Bərpa, Tikinti və İdarəetmə Xidməti[^8]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 dekabr 2022-ci il tarixli 453 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 29 dekabr 2022-ci il, “Xalq” qəzeti, 30 dekabr 2022-ci il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1557)
 2. 1 iyun 2023-cü il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2023-cü il, “Xalq” qəzeti, 4 iyun 2023-cü il, № 117, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 839)
 3. 2 dekabr 2023-cü il tarixli 430 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 dekabr 2023-cü il, “Xalq” qəzeti, 5 dekabr 2023-cü il, № 265, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1765)
 4. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 229)
 5. 6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Xalq” qəzeti, 13 sentyabr 2024-cü il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1066)
+6. 27 yanvar 2025-ci il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 yanvar 2025-ci il, “Xalq” qəzeti, 31 yanvar 2025-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 89)
+7. 25 sentyabr 2026-cı il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 sentyabr 2026-cı il, “Xalq” qəzeti, 3 oktyabr 2026-cı il, № 181) (Bu Qərar “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan “Regional Su Meliorasiya Xidməti” və “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxslərin yenidən təşkili haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 20 fevral tarixli 600 nömrəli Fərmanının 1.1-ci və 1.2-ci bəndlərində nəzərdə tutulmuş qapalı səhmdar cəmiyyətləri “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş qaydada dövlət qeydiyyatına alındıqları gündən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 iyun 2023-cü il tarixli 176 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”nin 1.3-cü bəndində “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxsdir” sözləri “İnnovasiyalar Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətdir” sözləri ilə əvəz edilmişdir.
@@ -141,3 +147,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”nın 13-cü hissəsində “Şərqi Zəngəzur İqtisadi Rayonunda 2 saylı” sözləri “Laçın rayonunda” sözləri ilə əvəz edilmişdir.
 [^6]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 14-cü sətir əlavə edilmişdir.
 [^7]: 6 sentyabr 2024-cü il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 15-ci hissə əlavə edilmişdir.
+[^8]: 27 yanvar 2025-ci il tarixli 15 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “ASAN müraciət” informasiya sistemi haqqında Əsasnamə”yə əlavə – “ASAN müraciət” informasiya sisteminin fəaliyyətində iştirak edən qurumların Siyahısı”na yeni məzmunda 16-cı hissə əlavə edilmişdir.
