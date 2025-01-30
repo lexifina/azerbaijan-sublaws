@@ -12,5 +12,6 @@ Bakı şəhəri, 22 fevral 2019-cu il
 № 540
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 30 yanvar 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 54)
+23 fevral 2026-cı il tarixli 603 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 2, maddə 122)
 
 [^1]: [*] Əsasnamə Fərmanın əslinə əlavə olunur.
