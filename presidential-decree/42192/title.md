@@ -10,5 +10,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 fevral 2019-cu il
 № 540
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+30 yanvar 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 54)
 
 [^1]: [*] Əsasnamə Fərmanın əslinə əlavə olunur.
