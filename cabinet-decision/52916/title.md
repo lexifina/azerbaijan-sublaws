@@ -7,10 +7,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.3. 11.14.10-cu yarımbənddə “istehsalında, ötürülməsində və satılmasında, enerjiresurslarından səmərəli istifadə olunmasında” sözləri “istehsalında, saxlanılmasında, ötürülməsində, paylanmasında, satışında, istehlakında və enerji effektivliyi sahəsində” sözləri ilə əvəz edilsin;
 1.4. 12.1-ci bəndin birinci və dördüncü abzaslarına və 12.2-ci bəndə “istehsalı” sözündən sonra “və saxlanılması” sözləri əlavə edilsin;
 1.5. 12.15.9-cu yarımbənddə “istehsalında, ötürülməsində və satılmasında enerjiresurslarından səmərəli istifadə olunmasında” sözləri “istehsalında, saxlanılmasında, ötürülməsində, paylanmasında, satışında, istehlakında və enerji effektivliyi sahəsində” sözləri ilə əvəz edilsin.
-2. “Gərginliyi 1000 voltadək olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın və “Gərginliyi 1000 voltdan yuxarı olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 10 iyun tarixli 103 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 6, maddə 539; 2006, № 9, maddə 822; 2008, № 2, maddə 116, № 5, maddə 432; 2014, № 1, maddə 69; 2015, № 11, maddə 1418; 2019, № 12, maddə 2104, 2021, № 11, maddə 1256) aşağıdakı dəyişikliklər edilsin:
+2. “Gərginliyi 1000 voltadək olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın və “Gərginliyi 1000 voltdan yuxarı olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 10 iyun tarixli 103 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 6, maddə 539; 2006, № 9, maddə 822; 2008, № 2, maddə 116, № 5, maddə 432; 2014, № 1, maddə 69; 2015, № 11, maddə 1418; 2019, № 12, maddə 2104, 2021, № 11, maddə 1256) aşağıdakı dəyişikliklər edilsin:[^1]
 2.1. həmin Qərarla təsdiq edilmiş “Gərginliyi 1000 voltadək olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın 1-ci hissəsinin üçüncü abzasına “istehsalı,” sözündən sonra “saxlanılması,” sözü əlavə edilsin;
 2.2. həmin Qərarla təsdiq edilmiş “Gərginliyi 1000 voltdan yuxarı olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın 1-ci hissəsinin üçüncü abzasına “istehsalı,” sözündən sonra “saxlanılması,” sözü əlavə edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 12, maddə 2100; 2021, № 10, maddə 1197, № 11, maddə 1256; 2022, № 4, maddə 380) ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nda aşağıdakı dəyişikliklər edilsin: [^1]
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 12, maddə 2100; 2021, № 10, maddə 1197, № 11, maddə 1256; 2022, № 4, maddə 380) ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nda aşağıdakı dəyişikliklər edilsin: [^2]
 3.1. 1.1.5.15-ci yarımbəndin “e” abzasına (ikinci halda) “istehsalı” sözündən sonra “, saxlanılması,” sözü əlavə edilsin;
 3.2. 1.1.5.56-cı yarımbəndin “b” abzasına “istehsalı” sözündən sonra “, saxlanılması,” sözü əlavə edilsin;
 3.3. 2.1.1.4-cü yarımbəndin “i” abzasına “istehsalı” sözündən sonra “, saxlanılması,” sözü əlavə edilsin;
@@ -44,5 +44,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 2 dekabr 2022-ci il
 № 427
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 may 2024-cü il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2024-cü il, “Xalq” qəzeti, 21 may 2024-cü il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 599)
+2. 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Xalq” qəzeti, 5 fevral 2025-ci il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 92)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv 3-cü, 4-cü və 5-ci bəndlər edilmişdir.
+[^1]: 16 may 2024-cü il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
+[^2]: 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv 3-cü, 4-cü və 5-ci bəndlər edilmişdir.
