@@ -9,15 +9,18 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 4.2. 2.4.9.30-cu yarımbənd üzrə:
 4.2.1. üçüncü abzasda “Sanitar orqanların” sözləri “Dövlət sanitariya nəzarəti orqanlarının” sözləri ilə əvəz edilsin;
 4.2.2. beşinci abzasda “sanitar-epidemioloji xidmət təşkilatları” sözləri “dövlət sanitariya-epidemioloji xidmət müəssisələri” sözləri ilə əvəz edilsin.
-5. “Xüsusi karantin rejimində tənəffüs yollarını qoruyan fərdi vasitələrdən istifadə tələbləri barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 29 may tarixli 189 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 5, maddə 660; 2021, № 5, maddə 530) 1.6-cı bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin.
+5. “Xüsusi karantin rejimində tənəffüs yollarını qoruyan fərdi vasitələrdən istifadə tələbləri barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 29 may tarixli 189 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 5, maddə 660; 2021, № 5, maddə 530) 1.6-cı bəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin.[^3]
 6. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 11 iyun tarixli 199 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 6, maddə 789; 2021, № 5, maddə 504, № 6 maddələr 662, 673, № 7, maddə 884) ilə təsdiq edilmiş “Koronavirus (COVID-19) pandemiyası dövründə Azərbaycan Respublikasında uçuşların və hava nəqliyyatı ilə sərnişin daşımalarının təşkili üzrə müvəqqəti Qaydalar”ın 8.2-ci bəndində “səlahiyyətli sanitar orqanların” sözləri “dövlət sanitariya nəzarəti orqanlarının” sözləri ilə əvəz edilsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 oktyabr 2021-ci il
 № 330
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 14 yanvar 2022-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 yanvar 2022-ci il, № 13)
+1. 14 yanvar 2022-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 yanvar 2022-ci il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 1, maddə 62)
+2. 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 aprel 2022-ci il, № 84, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 417)
+3. 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Xalq” qəzeti, 5 fevral 2025-ci il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 92)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 yanvar 2022-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
 [^2]: 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
+[^3]: 22 aprel 2022-ci il tarixli 171 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.
