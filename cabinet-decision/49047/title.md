@@ -1,4 +1,3 @@
-y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Şəhərdaxili hərəkət (mobillik) planının hazırlanması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2018-ci il 27 dekabr tarixli 852 nömrəli Sərəncamı ilə təsdiq edilmiş “Azərbaycan Respublikasında yol hərəkətinin təhlükəsizliyinə dair 2019-2023-cü illər üçün Dövlət Proqramı”nın həyata keçirilməsi üzrə Tədbirlər Planı”nın 7.4.6.1-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -47,7 +46,7 @@ QAYDASI
 4.1.4. ümumi istifadədə olan nəqliyyatın digər növlərinə (metro, şəhərətrafı qatar, şəhərlərarası avtobuslar və taksilər) keçidlərin və şəhər ərazisində ümumi istifadədə olan nəqliyyatın təşkilinin nəqliyyat mübadilə mərkəzlərindən planlaşdırılması;
 4.1.5. ümumi istifadədə olan nəqliyyat vasitələri üçün hərəkət zolaqları;
 4.1.6. müntəzəm şəhərdaxili marşrutların sərnişin axınına və yol infrastrukturuna uyğun olaraq optimallaşdırılması;
-4.1.7. şəhər ərazisində ümumi istifadədə olan nəqliyyat vasitələrinin dayanacaqlarının, taksi duracaqlarının və parklanma yerlərinin optimallaşdırılması;
+4.1.7. şəhər ərazisində ümumi istifadədə olan nəqliyyat vasitələrinin dayanacaqlarının, taksi duracaqlarının və parklanma məntəqələrinin (yerlərinin) optimallaşdırılması; [^2]
 4.1.8. ümumşəhər mərkəzində, mövcud yaşayış, sənaye və istirahət zonalarının mərkəzlərində və gündəlik istifadə olunan ticarət, məişət və digər növ xidmət sahələrinin fəaliyyət göstərdiyi ərazilərdə bu Qaydanın 3.1.8-ci yarımbəndində nəzərdə tutulan piyada infrastrukturunun və velosiped yollarının təşkilinin və əlçatanlığının artırılması istiqamətinə dair tədbirlər;
 4.1.9. nəqliyyat vasitələrinin və piyadaların hərəkət təhlükəsizliyinin nəqliyyat axınının nizamlanması vasitələrindən və xüsusi texniki avadanlıqlardan istifadə edilməklə təmin olunmasına dair tədbirlər;
 4.1.10. fövqəladə hallar və təcili xidmətlər üçün nəqliyyat idarəetmə tədbirləri;
@@ -73,7 +72,7 @@ QAYDASI
 5.1.5. mobillik planının təsdiq edilməsi.
 5.2. Mövcud mobillik vəziyyətinin təhlili üçün aşağıdakı məlumatlar toplanılır:
 5.2.1. ərazidə olan əhalinin sayı və yaşayış, ictimai-işgüzar, rekreasiya, istehsalat (sənaye, elmi-istehsalat, kommunal-anbar) və nəqliyyat infrastrukturu zonalarına dair məlumatlar;
-5.2.2. mövcud nəqliyyat infrastrukturu, nəqliyyat parkı, nəqliyyat xidməti, avtomobil yollarında hərəkət sıxlığı, hərəkətin təşkili, marşrut xətləri və parklanma yerlərinə dair məlumatlar;
+5.2.2. mövcud nəqliyyat infrastrukturu, nəqliyyat parkı, nəqliyyat xidməti, avtomobil yollarında hərəkət sıxlığı, hərəkətin təşkili, marşrut xətləri və parklanma məntəqələrinə (yerlərinə) dair məlumatlar;
 5.2.3. yol hərəkətinin təhlükəsizliyi vəziyyətinin təhlili və yol-nəqliyyat hadisələrinin nəticələrinə dair məlumatlar;
 5.2.4. əhali artımına görə nəqliyyat tələbinin proqnozlaşdırılması;
 5.2.5. nəqliyyat axınlarının və əsas yerdəyişmə istiqamətlərinin araşdırılması;
@@ -100,6 +99,8 @@ QAYDASI
 6.1.8. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti (aidiyyəti üzrə).
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 oktyabr 2023-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2023-cü il, “Xalq” qəzeti, 18 oktyabr 2023-cü il, № 227, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1448)
+2. 1 fevral 2025-ci il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Xalq” qəzeti, 9 fevral 2025-ci il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 180)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 16 oktyabr 2023-cü il tarixli 368 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhərdaxili hərəkət (mobillik) planının hazırlanması Qaydası”nın 1.5-ci bəndinin birinci cümləsində “Bakı Nəqliyyat Agentliyinin” sözləri “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyindəki Azərbaycan Yerüstü Nəqliyyat Agentliyinin” sözləri ilə əvəz edilmişdir.
+[^2]: 1 fevral 2025-ci il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Şəhərdaxili hərəkət (mobillik) planının hazırlanması Qaydası”nın 4.1.7-ci və 5.2.2-ci yarımbəndlərində ismin müvafiq hallarında “parklanma yerləri” sözləri ismin müvafiq hallarında “parklanma məntəqələri (yerləri)” sözləri ilə əvəz edilmişdir.
