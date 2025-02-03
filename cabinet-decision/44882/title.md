@@ -10,10 +10,15 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 2.1. həmin Qərarla təsdiq edilmiş “Azərbaycan Respublikasının büdcə xərclərinin funksional təsnifatına əlavə”nin “6.2.5. “Əmək və əhalinin sosial müdafiəsi tədbirləri” paraqrafında “dövlət uşaq müəssisələrinin” sözləri “uşaqlar üçün sosial xidmət müəssisələrinin” sözləri ilə əvəz edilsin;
 2.2. həmin Qərarla təsdiq edilmiş “Azərbaycan Respublikasının büdcə xərclərinin iqtisadi təsnifatına əlavə”nin “221900. “Digər malların alınması” paraqrafında “uşaq müəssisələrində” sözləri “uşaqlar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilsin.
 3. “Azərbaycan Respublikası Nazirlər Kabinetinin “Dövlət büdcəsindən maliyyələşən bir sıra təşkilatlarda çalışan işçilərin aylıq vəzifə maaşları haqqında” 2018-ci il 14 mart tarixli 94 nömrəli, “Azərbaycan Respublikasının Prezidenti yanında Qeyri-hökumət Təşkilatlarına Dövlət Dəstəyi Şurasının Katibliyinin xərclər smetası, işçilərinin say həddi və aylıq vəzifə maaşları haqqında” 2008-ci il 1 iyul tarixli 149 nömrəli və “Mənəvi Dəyərlərin Təbliği Fondunun işçilərinin say həddinin müəyyən edilməsi və aylıq vəzifə maaşlarının təsdiq edilməsi barədə” 2017-ci il 16 noyabr tarixli 494 nömrəli qərarlarında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 7 avqust tarixli 348 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 8, maddə 1455) ilə təsdiq edilmiş 15 nömrəli əlavə - “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun nəzdindəki dövlət uşaq müəssisələrinin valideyn himayəsindən məhrum olmuş məzunları üçün “Məzun evi” Sosial Müəssisəsinin işçilərinin aylıq vəzifə maaşlarının cədvəli”nin adında “dövlət uşaq müəssisələrinin” sözləri “uşaqlar üçün sosial xidmət müəssisələrinin və təhsil müəssisələrinin” sözləri ilə əvəz edilsin.
-4. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 11 fevral tarixli 40 nömrəli Qərarı ilə təsdiq edilmiş “Elektrik qurğularının quraşdırılması Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 11 fevral tarixli 40 nömrəli Qərarı ilə təsdiq edilmiş “Elektrik qurğularının quraşdırılması Qaydası”nda aşağıdakı dəyişikliklər edilsin: [^1]
 4.1. 2.4.9.5-ci və 2.5.14.8-ci yarımbəndlərdə “uşaq müəssisələrinin” sözləri “təhsil müəssisələrinin” sözləri ilə əvəz edilsin;
 4.2. 7.1.4.3-cü və 7.1.4.5-ci yarımbəndlərin ikinci abzaslarında “Uşaq müəssisələrindəki (bağçalarda, körpələr evlərində, məktəblərdə və s.) uşaq otaqlarında” sözləri “Təhsil müəssisələrindəki otaqlarda” sözləri ilə əvəz edilsin.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 9 aprel 2020-ci il
 № 132
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Xalq” qəzeti, 5 fevral 2025-ci il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 92)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.

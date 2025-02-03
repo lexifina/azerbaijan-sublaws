@@ -10,7 +10,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. “Gərginliyi 1000 voltadək olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın və “Gərginliyi 1000 voltdan yuxarı olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 10 iyun tarixli 103 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005, № 6, maddə 539; 2006, № 9, maddə 822; 2008, № 2, maddə 116, № 5, maddə 432; 2014, № 1, maddə 69; 2015, № 11, maddə 1418; 2019, № 12, maddə 2104, 2021, № 11, maddə 1256) aşağıdakı dəyişikliklər edilsin:
 2.1. həmin Qərarla təsdiq edilmiş “Gərginliyi 1000 voltadək olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın 1-ci hissəsinin üçüncü abzasına “istehsalı,” sözündən sonra “saxlanılması,” sözü əlavə edilsin;
 2.2. həmin Qərarla təsdiq edilmiş “Gərginliyi 1000 voltdan yuxarı olan elektrik şəbəkələrinin mühafizəsi Qaydaları”nın 1-ci hissəsinin üçüncü abzasına “istehsalı,” sözündən sonra “saxlanılması,” sözü əlavə edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 12, maddə 2100; 2021, № 10, maddə 1197, № 11, maddə 1256; 2022, № 4, maddə 380) ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 12, maddə 2100; 2021, № 10, maddə 1197, № 11, maddə 1256; 2022, № 4, maddə 380) ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nda aşağıdakı dəyişikliklər edilsin: [^1]
 3.1. 1.1.5.15-ci yarımbəndin “e” abzasına (ikinci halda) “istehsalı” sözündən sonra “, saxlanılması,” sözü əlavə edilsin;
 3.2. 1.1.5.56-cı yarımbəndin “b” abzasına “istehsalı” sözündən sonra “, saxlanılması,” sözü əlavə edilsin;
 3.3. 2.1.1.4-cü yarımbəndin “i” abzasına “istehsalı” sözündən sonra “, saxlanılması,” sözü əlavə edilsin;
@@ -44,3 +44,5 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 2 dekabr 2022-ci il
 № 427
+
+[^1]: 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv 3-cü, 4-cü və 5-ci bəndlər edilmişdir.

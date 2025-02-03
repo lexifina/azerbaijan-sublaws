@@ -151,7 +151,7 @@ Fiziki və ya hüquqi şəxsin mülkiyyətində olan arxiv sənədləri üzərin
 31.1. 9.19.6.1-ci yarımbənddə “saxlanılmasını” sözü “mühafizəsini” sözü ilə əvəz edilsin;
 31.2. 10.23-cü bəndin birinci cümləsində və 10.24-cü bəndin ikinci cümləsində “saxlanılması” sözü “mühafizəsi” sözü ilə əvəz edilsin.
 32. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 4 dekabr tarixli 522 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 12 (II kitab), maddə 2725 (Cild I); 2024, № 1, maddə 77) ilə təsdiq edilmiş “Qəbiristanlıqların salınması və idarə olunması Qaydaları”nın 4.14-cü bəndində “saxlanılmaq” sözü “mühafizə edilmək” sözləri ilə əvəz edilsin.
-33. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 12, maddə 2100 (Cild I); 2024, № 4, maddə 471) ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+33. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 12, maddə 2100 (Cild I); 2024, № 4, maddə 471) ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nda aşağıdakı dəyişikliklər edilsin: [^1]
 33.1. 2.1.2.37-ci yarımbənd üzrə:
 33.1.1. birinci cümlədə “saxlanmalıdır” sözü “mühafizə edilməlidir” sözləri ilə əvəz edilsin;
 33.1.2. ikinci cümlə aşağıdakı redaksiyada verilsin:
@@ -159,7 +159,7 @@ Fiziki və ya hüquqi şəxsin mülkiyyətində olan arxiv sənədləri üzərin
 33.2. 2.1.7.1-ci yarımbəndin iyirmi birinci abzasında “saxlanmalıdır” sözü “mühafizə edilməlidir” sözləri ilə əvəz edilsin.
 34. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 10 yanvar tarixli 3 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 1, maddə 61 (Cild I); 2024, № 3, maddə 299; Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 18 iyul tarixli 346 nömrəli Qərarı) ilə təsdiq edilmiş “Ərazi Tikinti-Planlaşdırma Mərkəzinin göstərdiyi xidmətlərə görə ödənilən xidmət haqqı məbləğləri”nin cədvəlinin 8-ci hissəsinin “Xidmətin adı” sütununda “saxlanılan” sözü “mühafizə edilən” sözləri ilə əvəz edilsin.
 35. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 23 yanvar tarixli 16 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 1, maddə 73 (Cild I); 2024, № 4, maddə 439) ilə təsdiq edilmiş “Turizm Reyestrinin aparılma Qaydası”nın 2.6-cı bəndində “saxlanılır” sözü “mühafizə edilir” sözləri ilə əvəz edilsin.
-36. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 11 fevral tarixli 41 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 2, maddə 192 (Cild I) ilə təsdiq edilmiş “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”nın 2.3.1.7-ci yarımbəndinin ikinci abzasında “saxlanılır” sözü “mühafizə edilir” sözləri ilə əvəz edilsin.
+36. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 11 fevral tarixli 41 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 2, maddə 192 (Cild I) ilə təsdiq edilmiş “Elektrik və istilik qurğularının istismarında təhlükəsizlik texnikası Qaydası”nın 2.3.1.7-ci yarımbəndinin ikinci abzasında “saxlanılır” sözü “mühafizə edilir” sözləri ilə əvəz edilsin. [^2]
 37. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 29 oktyabr tarixli 428 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 10, maddə 1316 (Cild I); 2024, № 1, maddə 111, № 2, maddə 229; Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 9 iyul tarixli 334 nömrəli və 23 iyul tarixli 354 nömrəli qərarları) ilə təsdiq edilmiş “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nda aşağıdakı dəyişikliklər edilsin:
 37.1. 2-ci hissənin dördüncü abzasının dördüncü cümləsində “saxlanılmasında” sözü “mühafizə edilməsində” sözləri ilə əvəz edilsin;
 37.2. 3-cü hissənin on üçüncü abzasının birinci cümləsində “saxlanılması” sözü “mühafizə edilməsi” sözləri ilə əvəz edilsin.
@@ -171,3 +171,6 @@ Fiziki və ya hüquqi şəxsin mülkiyyətində olan arxiv sənədləri üzərin
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 18 sentyabr 2024-cü il
 № 427
+
+[^1]: 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 33-cü bənd ləğv edilmişdir.
+[^2]: 31 yanvar 2025-ci il tarixli 18 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 36-cı bənd ləğv edilmişdir.
