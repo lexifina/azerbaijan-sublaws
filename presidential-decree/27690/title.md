@@ -23,6 +23,7 @@ Bakı şəhəri, 15 may 2014-cü il
  | Azərbaycan Respublikası Prezidentinin 2014-cü il 15 may tarixli 168 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Texnologiyalar parkı haqqında
 NÜMUNƏVİ ƏSASNAMƏ
+* (Azərbaycan Respublikasının Prezidentinin 2026-cı il 22 oktyabr tarixli Fərmanı ilə “Texnologiyalar parkı haqqında Nümunəvi Əsasnamə”yə edilmiş dəyişikliklər 2027-ci il 1 yanvar tarixindən qüvvəyə minir.)
 1. Ümumi müddəalar
 1.1. “Texnologiyalar parkı haqqında Nümunəvi Əsasnamə” (bundan sonra – Əsasnamə) “Yüksək Texnologiyalar Parkının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2012-ci il 5 noyabr tarixli 736 nömrəli Fərmanının 7.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və dövlət tərəfindən texnologiyalar parklarının yaradılması, idarə edilməsi və onlarda fəaliyyətin həyata keçirilməsi ilə bağlı məsələləri tənzimləyir.
 1.2. Bu Əsasnamədə istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
@@ -225,6 +226,7 @@ Texnoparkın yaradılması və fəaliyyətinin təşkili dövlət büdcəsinin v
 6. 30 dekabr 2022-ci il tarixli 1955 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 dekabr 2022-ci il, “Xalq” qəzeti, 31 dekabr 2022-ci il, № 288, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1465)
 7. 19 iyul 2023-cü il tarixli 2232 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyul 2023-cü il, “Xalq” qəzeti, 20 iyul 2023-cü il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 957)
 8. 3 fevral 2025-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Azərbaycan” qəzeti, 4 fevral 2025-ci il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 109)
+9. 22 oktyabr 2026-cı il tarixli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 oktyabr 2026-cı il, “Xalq” qəzeti, 23 oktyabr 2026-cı il, № 195) (Bu Fərmanın 1-ci hissəsi 2027-ci il yanvarın 1-dən qüvvəyə minir)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 avqust 2017-ci il tarixli 1574 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəyə “Rabitə” sözündən əvvəl “Nəqliyyat,” sözü əlavə edilmişdir.
