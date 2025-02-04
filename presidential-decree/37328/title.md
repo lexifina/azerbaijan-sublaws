@@ -88,7 +88,7 @@ NİZAMNAMƏSİ
 4. Agentliyin idarə olunması
 4.1. Agentlik öz fəaliyyətində və idarəetmədə mütərəqqi korporativ idarəetmə standartlarını tətbiq edir.
 4.2. Agentliyin idarəetmə orqanı onun İdarə Heyətidir.
-4.3. İdarə Heyəti Agentliyə rəhbərliyi və nəzarəti həyata keçirir. İdarə Heyətinin tərkibi üç nəfərdən - Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyəti sədrindən və iki sədr müavinindən ibarətdir.
+4.3. İdarə Heyəti Agentliyə rəhbərliyi və nəzarəti həyata keçirir. İdarə Heyətinin tərkibi dörd nəfərdən - Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən İdarə Heyəti sədrindən və üç sədr müavinindən ibarətdir.[^5]
 4.4. İdarə Heyətinin sədri müvəqqəti olmadıqda, onun səlahiyyətlərinin icrasını İdarə Heyəti sədrinin müəyyən etdiyi İdarə Heyətinin digər üzvü həyata keçirir.
 4.5. İdarə Heyəti aşağıdakı vəzifələri yerinə yetirir:
 4.5.1. Agentliyin inkişaf istiqamətlərini müəyyən edir;
@@ -167,15 +167,17 @@ Azərbaycan Avtomobil Yolları Dövlət Agentliyinin strukturu
 2. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin təsərrüfat cəmiyyətləri.
 3. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin tabeliyində olan hüquqi şəxs statusuna malik olmayan təşkilatlar (idarələr).
 4. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin filial və nümayəndəlikləri.
-5. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin tabeliyində olan publik hüquqi şəxslər.[^5]
+5. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin tabeliyində olan publik hüquqi şəxslər.[^6]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 9 iyul 2020-ci il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 10 iyul 2020-ci il, № 132, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 875)
 2. 10 oktyabr 2022-ci il tarixli 1853 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 10 oktyabr 2022-ci il, “Xalq” qəzeti, 11 oktyabr 2022-ci il, № 221, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1130)
 3. 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2023-cü il, “Xalq” qəzeti, 20 avqust 2023-cü il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1176)
+4. 4 fevral 2025-ci il tarixli 319 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 fevral 2025-ci il, “Xalq” qəzeti, 5 fevral 2025-ci il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 111)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.3-cü yarımbənddə “satınalmalar haqqında qanunvericilikdə nəzərdə tutulmuş qaydada tenderlərin (müsabiqələrin)” sözləri “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalmaların” sözləri ilə əvəz edilmişdir.
 [^2]: 10 oktyabr 2022-ci il tarixli 1853 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.5-ci, 3.1.11-ci, 3.1.31-ci, 4.7.6-cı, 4.7.21-ci, 4.7.27-ci yarımbəndlərinə, 5.4-cü və 7.4-cü bəndlərinə “təsərrüfat cəmiyyətlərinin” sözlərindən sonra “və tabeliyindəki digər qurumların” sözləri əlavə edilmişdir.
 [^3]: 9 iyul 2020-ci il tarixli 1095 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.22-ci yarımbəndi ləğv edilmişdir.
 [^4]: 19 avqust 2023-cü il tarixli 2309 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 3.1.26-cı yarımbənddə “tenderlərdə (müsabiqələrdə) müvafiq qanunvericiliyə” sözləri “satınalmalarda “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa” sözləri ilə əvəz olunmuşdur.
-[^5]: 10 oktyabr 2022-ci il tarixli 1853 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin strukturu”na yeni məzmunda 5-ci hissə əlavə edilmişdir.
+[^5]: 4 fevral 2025-ci il tarixli 319 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin Nizamnaməsi”nin 4.3-cü bəndinin ikinci cümləsində “üç” sözü “dörd” sözü ilə, “iki” sözü “üç” sözü ilə əvəz edilmişdir.
+[^6]: 10 oktyabr 2022-ci il tarixli 1853 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Avtomobil Yolları Dövlət Agentliyinin strukturu”na yeni məzmunda 5-ci hissə əlavə edilmişdir.

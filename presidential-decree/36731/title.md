@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. “Azəravtoyol” Açıq Səhmdar Cəmiyyəti “Azərbaycan Avtomobil Yolları Dövlət Agentliyi” publik hüquqi şəxsə çevrilmə yolu ilə yenidən təşkil edilsin.
 2. Müəyyən edilsin ki:
 2.1. Azərbaycan Avtomobil Yolları Dövlət Agentliyi (bundan sonra - Agentlik) Azərbaycan Respublikasının avtomobil yolları təsərrüfatı sahəsində xidmətlər göstərən, balansına verilmiş avtomobil yollarının, habelə körpülərin, tunellərin və digər yol qurğularının layihələndirilməsini, istismarını, bərpasını, təmirini, yenidən qurulmasını və tikilməsini, avtomobil yollarının və yol qurğularının qorunub saxlanılmasını və onların vəziyyətinə nəzarəti, o cümlədən yol infrastrukturunun inkişafı ilə bağlı digər işləri kompleks şəkildə həyata keçirən publik hüquqi şəxsdir;
-2.2. Agentliyin fəaliyyətinə cari rəhbərliyi və nəzarəti həyata keçirmək məqsədilə sədr və onun iki müavinindən ibarət İdarə Heyəti yaradılır;
+2.2. Agentliyin fəaliyyətinə cari rəhbərliyi və nəzarəti həyata keçirmək məqsədilə sədr və onun üç müavinindən ibarət İdarə Heyəti yaradılır;[^1]
 2.3. Agentliyin İdarə Heyətinin sədrini və onun müavinlərini Azərbaycan Respublikasının Prezidenti vəzifəyə təyin və vəzifədən azad edir.
 3. Agentlikdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 3.1. Azərbaycan Respublikasının Prezidentinə:
@@ -35,3 +35,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 18 oktyabr 2017-ci il
 № 1638
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+4 fevral 2025-ci il tarixli 319 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 fevral 2025-ci il, “Xalq” qəzeti, 5 fevral 2025-ci il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 111)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 fevral 2025-ci il tarixli 319 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənddə “iki” sözü “üç” sözü ilə əvəz edilmişdir.
