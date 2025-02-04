@@ -1,7 +1,5 @@
 AZƏRBAYCAN RESPUBLİKASI ƏDLİYYƏ NAZİRLİYİNDƏ QEYDƏ ALINMIŞDIR Qeyd № 18 30. 10. 1996-cı il Nazir əvəzi: ________S. C. Həsənova | AZƏRBAYCAN RESPUBLİKASININ ƏMƏK VƏ ƏHALİNİN SOSİAL MÜDAFİƏSİ Nazirliyinin 17 iyul 1996-cı il 5-6 nömrəli kollegiya qərarı ilə təsdiq edilmişdir Nazir əvəzi: ___________İ. Rəhimov
-TİCARƏT VƏ İAŞƏ SAHƏSİNƏ AİD OLAN FƏHLƏ
-PEŞƏLƏRİNİN VƏ İŞLƏRİN VAHİD
-TARİF-İXTİSAS SORĞU KİTABÇASI
+TİCARƏT VƏ İAŞƏ SAHƏSİNƏ AİD OLAN FƏHLƏ PEŞƏLƏRİNİN VƏ İŞLƏRİN VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI
 AZƏRBAYCAN RESPUBLİKASI TİCARƏT NAZİRLİYİ
 BAKI — 1996
 Azərbaycan Respublikasının Ticarət Nazirliyi
@@ -10,17 +8,12 @@ VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI
 hissə: 55 - 2
 Bölmə: Ticarət və iaşə
 Bakı - 1996-cı il
-Azərbaycan Respublikasının
-Əmək və Əhalinin Sosial
-Müdafiə Nazirliyinin Kollegiyasının
-17 iyul 1996-cı il 5-6 nömrəli qərarına
-ƏLAVƏ
-Ticarət və iaşə sahəsinə aid olan fəhlə
-peşələrinin və işlərin
+ | Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiə Nazirliyinin Kollegiyasının 17 iyul 1996-cı il 5-6 nömrəli qərarına ƏLAVƏ
+Ticarət və iaşə sahəsinə aid olan fəhlə peşələrinin və işlərin
 VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI
 GİRİŞ
 1. Ticarət və iaşə sahəsinə aid olan qulluqçu vəzifələrinin VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI Azərbaycan Respublikası Nazirlər Kabinetinin 25 aprel 1995-ci il tarixli 93 saylı "Fəhlə peşələri və qulluqçu vəzifələri üzrə ümumrespublika Təsnifatının və fəhlə peşələri və qulluqçu vəzifələrinin Vahid Tarif-Sorğu Kitabçalarının işlənib hazırlanması haqqında" qırarına əsasən işlənilmişdir.
-2. VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI mülkiyyət formasından asılı olmayaraq bütün müəssisə, idarə və təşkilatlarda işlərin tarifləşdirilməsi, fəhlə peşələri üzrə əməyin ödənilmə dərəcələrinin müəyyən edilməsi, bütün kateqoriyadan olan işçilərin əmək kitabçalarının doldurulması üçün ilkin hüquqi normativ sənəd sayılır.
+2. VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI mülkiyyət formasından asılı olmayaraq bütün müəssisə, idarə və təşkilatlarda işlərin tarifləşdirilməsi, fəhlə peşələri üzrə əməyin ödənilmə dərəcələrinin müəyyən edilməsi, bütün kateqoriyadan olan işçilərin əmək kitabçalarının doldurulması üçün ilkin hüquqi normativ sənəd sayılır.[^1]
 3. VAHİD TARİF-İXTİSAS SORĞU KİTABÇASI ticarət və iaşə sahəsinə aid edilən peşə adlarının siyahısı, dərəcələr diapazonu və yerləşdiyi səhifə, peşələrin indiyədək qüvvədə olan adları (rusca) və dərəcələr diapazonu ilə yeni adları və dərəcələr diapazonunun müqayisəli siyahısı verilmişdir.
 Ticarət və iaşə sahəsinə aid olan fəhlə peşələrinin adlarının siyahısı və dərəcələr diapazonu.
 № | Peşələrin adı | Dərəcələr diapazonu | Səh.
@@ -385,3 +378,8 @@ Müxtəlif çay növlərindən istifadə edilməsi. Müxtəlif çay və dəmlər
 Bilməlidir:
 çayın süfrəyə verilmə qaydalarını /tək çaydanla, cüt çaydanla, kiçik samovarla, fincanla, armudu bardaqlarla və s./; suyun codluğunun və yumşaqlığının ayırd edilməsi; müxtəlif çay növlərinin orqanoleptik qiymətləndirilməsini; çay hazırlanması nüsxələrini; çay süfrəsinə verilən qab-qaçaq dəstlərindən düzgün istifadə edilməsi; müxtəlif üsullarla /qumda/ buxarda/ daimi istilik verilməklə və ya daimi istilik verilmədən, samovarın dudkeşində və s./ çay dəmlənməsi üsullarını; çay və digər məhsulların saxlnma qaydalarını; mərasim və ənənəvi mətbəxdə milli çayvermə adətlərini; xarici çay ənənələrini, hazırlanma və verilmə üsullarını.
 Əməyin təhlükəsizliyi və iş yerində yanğından mühafizə vasitələri ilə işləmək qaydalarını.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 yanvar 2025-ci il tarixli 3-17/3-5-3/2025 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202501247353, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 fevral 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 yanvar 2025-ci il tarixli 3-17/3-5-3/2025 nömrəli Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202501247353, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 3 fevral 2025-ci il) ilə “Ticarət və iaşə sahəsinə aid olan fəhlə peşələrinin və işlərin Vahid Tarif-İxtisas Sorğu Kitabçası”nın “Giriş” hissəsinin 2-ci bəndindən “, bütün kateqoriyadan olan işçilərin əmək kitabçalarının doldurulması” sözləri çıxarılmışdır.
