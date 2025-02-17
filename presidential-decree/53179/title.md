@@ -1,7 +1,7 @@
 “Sosial sığorta haqqında”, “Diplomatik xidmət haqqında” Azərbaycan Respublikasının qanunlarında və Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 30 dekabr tarixli 780-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Diplomatik xidmət haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2001-ci il 3 sentyabr tarixli 572 nömrəli, “Diplomatik xidmət haqqında” Azərbaycan Respublikasının Qanununa əlavələr və dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında” 2004-cü il 17 iyun tarixli 77 nömrəli fərmanlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Sosial sığorta haqqında”, “Diplomatik xidmət haqqında” Azərbaycan Respublikasının qanunlarında və Azərbaycan Respublikasının Vergi Məcəlləsində dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 30 dekabr tarixli 780-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
-1. Müəyyən edilsin ki:
+1. Müəyyən edilsin ki:[^1]
 1.1. “Diplomatik xidmət haqqında” Azərbaycan Respublikası Qanununun 21.3-1-ci, 21.6-1-ci, 21.6-2-ci, 21.7-1-ci (hər iki halda), 21.7-2-ci maddələrində, 23.2-ci maddəsinin birinci və ikinci cümlələrində, 23.3-cü maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 1.2. həmin Qanunun 23.3-cü maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti nəzərdə tutulur;
 1.3. həmin Qanunun 21.3-1-ci, 21.6-1-ci, 21.6-2-ci, 21.7-1-ci (hər iki halda), 21.7-2-ci maddələrində, 23.2-ci maddəsinin birinci və ikinci cümlələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur.
@@ -26,4 +26,9 @@ həmin Qanunun 21.3-1-ci, 21.6-1-ci, 21.6-2-ci, 21.7-1-ci (hər iki halda), 21.7
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 12 yanvar 2023-cü il
-№1965
+№ 1965
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+17 fevral 2025-ci il tarixli 331 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 fevral 2025-ci il, “Azərbaycan” qəzeti, 19 fevral 2025-ci il, № 37, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 123)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 fevral 2025-ci il tarixli 331 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci və 2-ci hissələr ləğv edilmişdir.
