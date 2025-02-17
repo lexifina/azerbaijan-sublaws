@@ -1,0 +1,2 @@
+Maddə 3
+Tərəflər bu Anlaşma Memorandumu çərçivəsində əməkdaşlıq sahələrini üç illik iş Planı vasitəsilə müəyyən edir. İş Planında əməkdaşlığın mövzuları və formaları, texniki və maliyyə öhdəlikləri, cədvəllər və qarşılıqlı əsasda razılaşdırılmış digər məsələlər əks etdirilir, iş Planı Tərəflərin rəhbərlərinin imzası ilə təsdiq edilir və bu Anlaşma Memorandumunun ayrılmaz tərkib hissəsi hesab olunur.
