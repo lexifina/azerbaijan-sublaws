@@ -5,9 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 27 avqust 2012-ci il
 № 186
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2012-ci il 27 avqust tarixli 186 nömrəli qərarı ilə
-təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 27 avqust tarixli 186 nömrəli qərarı ilə təsdiq edilmişdir
 Gömrük nəzarətindən keçməli olan malların yoxlanılmasının sürətləndirilməsi, gömrük nəzarətinin səmərəliliyinin artırılması və həyata keçirilmə müddətinin azaldılması məqsədi ilə gömrük orqanları tərəfindən istifadə olunan texniki vasitələrin siyahısı və onlardan istifadə
 QAYDALARI
 1. Ümumi müddəalar
@@ -41,7 +39,7 @@ QAYDALARI
 3.2.1. obyektin daxilində olan əşyaların aid olduğu qrup, növ, tip və siniflərin müəyyən edilməsi;
 3.2.2. yoxlanılan obyektdə gizli saxlanc yerlərinin əlamətlərinin aşkar edilməsi;
 3.2.3. gömrük sərhəd buraxılış məntəqələrindən Azərbaycan Respublikasının ərazisinə gətirilməsi və bu ərazidən aparılması qadağan edilən malların və əşyaların aşkar edilməsi.
-3.3. Baxış-rentgen texnikasından aeroportlarda, dəniz və dəmiryol vağzallarında, avtomobil yollarında yerləşən gömrük sərhəd buraxılış məntəqələrinin sərnişin zallarında, anbarlarda, bağlı yük meydançalarında, poçtamtlarda və xüsusi olaraq tikilmiş gömrük baxış terminallarında istifadə olunur .
+3.3. Baxış-rentgen texnikasından hava limanlarında, dəniz və dəmiryol vağzallarında, avtomobil yollarında yerləşən gömrük sərhəd buraxılış məntəqələrinin sərnişin zallarında, anbarlarda, bağlı yük meydançalarında, poçtamtlarda və xüsusi olaraq tikilmiş gömrük baxış terminallarında istifadə olunur. [^1]
 3.4. Yoxlama baxış sistemləri gömrük sərhədindən keçən iriqabaritli malların və nəqliyyat vasitələrinin növündən, texnologiyanın tətbiq edildiyi sahədən və şəraitdən asılı olaraq aşağıdakılardan ibarətdir:
 3.4.1. malların və nəqliyyat vasitələrinin yoxlanılması üçün stasionar tipli yoxlama baxış sistemi;
 3.4.2. malların və nəqliyyat vasitələrinin yoxlanılması üçün səyyar tipli yoxlama baxış sistemi;
@@ -119,3 +117,8 @@ QAYDALARI
 3.18.6. stikerlər.
 3.19. Gömrük təminatının atributlarının vurulması vasitələrindən mallara, konteynerlərə, vaqonlara, çənlərə, nəqliyyat vasitələrinə və digər taralara təminat atributları vurulduqdan sonra onlara icazə olmadan müdaxilənin qarşısının alınması üçün istifadə olunur. Vurulmuş gömrük təminatı barədə məlumat mal-müşayiət sənədlərində qeyd edilir.
 3.20. Gömrük nəzarətindən keçməli olan malların və nəqliyyat vasitələrinin yoxlanılmasının sürətləndirilməsi, gömrük nəzarətinin səmərəliliyinin artırılması və həyata keçirilmə müddətinin azaldılması məqsədi ilə zərurət olduğu hallarda, gömrük orqanları tərəfindən xüsusi təlim keçmiş xidməti itlərdən də istifadə olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gömrük nəzarətindən keçməli olan malların yoxlanılmasının sürətləndirilməsi, gömrük nəzarətinin səmərəliliyinin artırılması və həyata keçirilmə müddətinin azaldılması məqsədi ilə gömrük orqanları tərəfindən istifadə olunan texniki vasitələrin siyahısı və onlardan istifadə Qaydaları”nın 3.3-cü bəndində “aeroportlarda” sözü “hava limanlarında” sözləri ilə əvəz edilmişdir.

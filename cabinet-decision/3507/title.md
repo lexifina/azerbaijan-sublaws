@@ -160,8 +160,8 @@ heyvandarlıq üçün hidrometeoroloji proqnozlar;
 meşə yanğını təhlükəsizliyi barədə hidrometeoroloji proqnozlar;
 alpinizm üçün hidrometeoroloji proqnozlar;
 qar uçqunu təhlükəsizliyi barədə hidrometeoroloji proqnozlar;
-respublika aeroportu üzrə müxtəlif müddətlərə hazırlanan aviameteoroloji proqnozlar;
-aviasiya marşrutları, trasları, aviasiya işləyən rayonlar və yerli aeroportlar üçün hündürlüklər üzrə aviameteoroloji proqnozlar.
+hava limanı üzrə müxtəlif müddətlərə hazırlanan aviameteoroloji proqnozlar; [^23]
+hava marşrutları, trasları, aviasiya işləyən rayonlar və hava limanları üçün hündürlüklər üzrə aviameteoroloji proqnozlar.
 6. Xüsusiləşdirilmiş araşdırmalar və xülasələr (icmallar):
 təhlükəli sel və qar uçqunu barədə məlumatlar;
 kənd təsərrüfatı bitkilərinin vəziyyəti və inkişaf barədə məlumatlar;
@@ -180,7 +180,7 @@ hidrometeoroloji atlaslar, monoqrafiyalar, hesabatlar, ekspertiza materialları.
 Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarına 3 nömrəli Əlavə
 Hidrometeorologiya və təbii mühitin çirklənməsi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotu
 QAYDASI
-1. Hidrometeorologiya və təbii mühitin monitorinqi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotu Ümumdünya Meteorologiya Təşkilatının təlimat və qaydalarına və Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən təsdiq edilmiş təlimatlara uyğun aparılır. [^23]
+1. Hidrometeorologiya və təbii mühitin monitorinqi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotu Ümumdünya Meteorologiya Təşkilatının təlimat və qaydalarına və Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən təsdiq edilmiş təlimatlara uyğun aparılır. [^24]
 2. Hidrometeorologiya və təbii mühitin monitorinqi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotuna dair təlimatlarda təbii mühitin dəyişməsinin qeydə alınması və onun gözlənilən vəziyyətinin proqnozlaşdırılmasının metodları göstərilir.
 3. Hidrometeorologiya və təbii mühitin monitorinqi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotuna dair təlimatlar aşağıdakı prinsiplərə əsaslanır:
 hidrometeorologiya və təbii mühitin monitorinqi üzrə müşahidələrin və tədqiqatların aparılmasının, meteoroloji hadisələrin uçotunun vahid sistemi üzrə təşkili və aparılması;
@@ -222,4 +222,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^21]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə 2 nömrəli əlavədə "Hidrometeorologiya və təbii mühitin monitorinqi üzrə ödənişsiz və ödənişli məlumatların növləri"nin "Ödənişli məlumatlar" bölməsinin 2-ci bəndində "Azərbaycan Respublikası Dövlət Hidrometeorologiya Komitəsinin" sözləri "Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin" sözləri ilə əvəz edilmişdir.
 [^22]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə 2 nömrəli əlavədə "Hidrometeorologiya və təbii mühitin monitorinqi üzrə ödənişsiz və ödənişli məlumatların növləri"nin "Ödənişli məlumatlar" bölməsinin 5-ci bəndinin altıncı abzasında "Azərbalıq" Dövlət Konserninin" sözləri "Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin" sözləri ilə əvəz edilmişdir.
     15 yanvar 2014-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hidrometeorologiya və təbii mühitin monitorinqi üzrə ödənişsiz və ödənişli məlumatların növləri”nin “Ödənişli məlumatlar” bölməsinin 5-ci hissəsinin altıncı abzasında “Azərbaycan Dövlət Xəzər Dəniz Gəmiçiliyi, Xəzər Neft Donanması” sözləri “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti” sözləri ilə əvəz edilmişdir.
-[^23]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Hidrometeorologiya və təbii mühitin çirklənməsi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotu Qaydası"nın 1-ci bəndində "Azərbaycan Respublikası Dövlət Hidrometeorologiya Komitəsi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.
+[^23]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Hidrometeorologiya və təbii mühitin monitorinqi üzrə ödənişsiz və ödənişli məlumatların növləri”nin “Ödənişli məlumatlar” bölməsinin 5-ci hissəsinin onuncu abzasında “respublika aeroportu” sözləri “hava limanı” sözləri ilə, on birinci abzasında “aviasiya marşrutları” sözləri “hava marşrutları” sözləri ilə və “yerli aeroportlar” sözləri “hava limanları” sözləri ilə əvəz edilmişdir.
+[^24]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Hidrometeorologiya və təbii mühitin çirklənməsi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotu Qaydası"nın 1-ci bəndində "Azərbaycan Respublikası Dövlət Hidrometeorologiya Komitəsi" sözləri "Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi" sözləri ilə əvəz edilmişdir.

@@ -260,7 +260,7 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.39.2. gəmilərin təmiri üçün qurğular;
 1.39.3. çay və dəniz vağzalları.
 1.40. Hava nəqliyyatı müəssisələri:
-1.40.1. aeroportlar;
+1.40.1. hava limanları; [^5]
 1.40.2. uçuş-enmə zolaqları və onların avadanlıqları;
 1.40.3. uçuşu idarəetmə dispetçer məntəqəsi;
 1.40.4. aerovağzallar;
@@ -303,9 +303,11 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1. 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 74)
 2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 3. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
+4. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.9-cu bəndində və 1.9.8-ci yarımbəndində “yeyinti” sözü “qida” sözü ilə, 1.20-ci bəndində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
 [^2]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.25.1-ci yarımbəndində “dərman vasitələrinin” sözlərindən sonra “və dərman maddələrinin” sözləri əlavə edilmişdir.
 [^3]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.25.2-ci yarımbəndində “tibb texnikası və avadanlıqları” sözləri “tibb vasitələri” sözləri ilə əvəz edilmişdir.
 [^4]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.29.4-cü yarımbəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
+[^5]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.40.1-ci yarımbəndində “aeroportlar” sözü “hava limanları” sözləri ilə əvəz edilmişdir.

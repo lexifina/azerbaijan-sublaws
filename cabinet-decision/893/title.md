@@ -2282,8 +2282,8 @@ bütün növ donanmanın üzən heyəti;
 liman fəhləsi;
 liman fəhlə-krançısı.
 Mülki aviasiya:
-uçma aparatlara xidmət edən aviasiya mexaniki (motorçu);
-uçma təlim xidmətinin aviasiya mexaniki;
+uçuş aparatlarına xidmət edən aviasiya mexaniki (motorçu);[^5]
+uçuş təlimi xidmətinin aviasiya mexaniki;
 paraşüt-qəza-xilasedici vasitələr üzrə aviasiya mexaniki;
 səyyar təmir üzrə aviasiya mexaniki;
 REİA (radio-elektro və işıq avadanlığı) üzrə aviasiya mexaniki, aviasiya motorçusu, aerodrom fəhləsi;
@@ -2293,7 +2293,7 @@ motorçu-akkumulyatorçu;
 projektorçu;
 mülki aviasiyanın uçuş-qalxma heyətinin işçiləri;
 paraşütlərin yıcığı-təmirçisi;
-təyyarələrin enməsinin işıq-texnika sisteminə xidmət üzrə elektrik mexaniki;
+təyyarələrin və helikopterlərin enməsinin işıq-texnika sisteminə xidmət üzrə elektrik mexaniki;
 elektrik avadanlığının təmiri üzrə elektrik mexaniki.
 Avtomobil nəqliyyatı və şose yolları:
 avtoqudronatorların maşinistləri;
@@ -2444,25 +2444,25 @@ ləkətəmizləyən;
 quruducu;
 həlledicilərlə təmizləyən.
 XXXIII. Tibb müəssisələri, tİbbİ-əmək ekspertİzası təşkİlatları, baytarlıq İdarələrİ, tİbbİ elmİ tədqİqat və təhsİl müəssİsələrİ, bakterİyalar və vİruslu preparatların İstehsalı üzrə müəssİsələr və əczaçı fabrİklərİ
-Tibb müəssisələri və tibb-əmək ekspertizası təşkilatları:[^5]
+Tibb müəssisələri və tibb-əmək ekspertizası təşkilatları:[^6]
 təcili və təxirəsalınmaz tibbi yardım stansiyalarının (bölmələrinin) səyyar tibb heyəti;
 vərəm, infeksion, dəri-zöhrəvi və psixi xəstələrə, xroniki alkoqolizmdən və narkomaniyadan əziyyət çəkən xəstələrə xidmətlə məşğul olan işçilər;
-uşaq psixiartiya, psixonevrologiya təşkilatlarında, əqli və fiziki cəhətdən pozuntusu olan uşaqlar üçün təşkilatlarda məşğul olan işçilər;[^6]
+uşaq psixiartiya, psixonevrologiya təşkilatlarında, əqli və fiziki cəhətdən pozuntusu olan uşaqlar üçün təşkilatlarda məşğul olan işçilər;[^7]
 leproz (leprozəleyhinə) təşkilatlarda, palatalarda, izolyatorlarda, kabinetlərdə və məntəqələrdə məşğul olan işçilər;
 barooperasiya və çoxyerli barokameralarda məşğul olan işçilər;
 anesteziya-reanimasiya, reanimasiya və intensiv terapiya bölmələrində (palatalarında) məşğul olan işçilər;
 rentgenologiya (o cümlədən flüoroqrafiya), rentgenoradiologiya təşkilatlarında və struktur bölmələrində məşğul olan işçilər;
 zəhərli və çox güclü maddələrlə məşğul olan aptek anbarlarının işçiləri;
 patoloji anatomiya bölmələrində, prozektorlarda, meyitxanalarda və vivariumlarda məşğul olan işçilər;
-qanın konservasiyasında, meyit orqan və toxumalarının götürülməsi, hazırlanması və saxlanılmasında məşğul olan işçilər;[^7]
+qanın konservasiyasında, meyit orqan və toxumalarının götürülməsi, hazırlanması və saxlanılmasında məşğul olan işçilər;[^8]
 hidrogen-sulfidli, kükürdlü, karbonlu, naftalan və radonlu vanna otaqlarına xidmətlə məşğul olan işçilər;
 hidrogen-sulfid sularının hazırlanmasında məşğul olan işçilər;
 palçıqların, ozokeritin gətirilməsi, qızdırılması, hazırlanması və buraxılması ilə və brezentlərin yuyulması ilə məşğul olan fəhlələr;
 hidrogen-sulfidli, kükürdlü, karbonhi40ftalan və radonlu vanna otaqlarında məşğul olan orta və kiçik tibb heyəti;
 tibbi-məhkəmə ekspertizasının orta və kiçik tibb heyəti.
-Tibbi elmi tədqiqat təşkilatları və təhsil müəssisələri, tibb müəssisələrinin laboratoriyaları:[^8]
+Tibbi elmi tədqiqat təşkilatları və təhsil müəssisələri, tibb müəssisələrinin laboratoriyaları:[^9]
 xüsusi təhlükəli infeksiya, bakteriologiya, virusologiya, dərin mikoz və eksperimental sifilis laboratoriyalarında (bölmələrində), zəhərli və çox güclü maddələr istifadə olunan işlərdə məşğul olan işçilər;
-meyit toxumalarının, orqanlarının götürülməsi, hazırlanması və saxlanılması, qanın konservasiyası üzrə laboratoriyalarda, patomorfologiya laboratoriyalarında (bölmələrində, şöbələrində) vivariumlarda, volyerlərdə məşğul olan işçilər.[^9]
+meyit toxumalarının, orqanlarının götürülməsi, hazırlanması və saxlanılması, qanın konservasiyası üzrə laboratoriyalarda, patomorfologiya laboratoriyalarında (bölmələrində, şöbələrində) vivariumlarda, volyerlərdə məşğul olan işçilər.[^10]
 Əczaçılıq fabrikləri (istehsalları):
 zəhərli və çox güclü maddələr ilə işlərdə məşğul olan işçilər.
 Bakteriyalı və viruslu preparatların istehsalı üzrə müəssisələr:
@@ -2603,15 +2603,17 @@ Qeyd. Əgər siyahıya fəhlə peşələri ümumi ad altında daxil edilibsə, m
 3. 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 sentyabr 2021-ci il, № 200, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1069)
 4. 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 11 sentyabr 2024-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1067)
 5. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
+6. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın X bölmənin adından “Tibbi,” sözü çıxarılmışdır.
 [^2]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın X bölmənin üçüncü və otuzuncu abzaslarda “tibbi preparatların” sözləri “dərman vasitələrinin” sözləri ilə əvəz edilmişdir.
 [^3]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın X bölmənin səkkizinci abzasda “tibbi məmulatların” sözləri “dərman vasitələrinin” sözləri ilə əvəz edilmişdir.
 [^4]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XI bölmədə “Tibbi alətlərin və avadanlıqların istehsalı” hissəsinin adında “Tibbi alətlərin və avadanlıqların” sözləri “Tibb vasitələrinin” sözləri ilə əvəz edilmişdir.
-[^5]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin adında və “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin adında “Səhiyyə” sözü “Tibb müəssisələri” sözləri ilə əvəz edilmişdir.
-[^6]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin üçüncü abzasında “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
+[^5]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın “XXVII. Nəqliyyat” bölməsinin “Mülki aviasiya” hissəsinin birinci abzasında “uçma aparatlara” sözləri “uçuş aparatlarına” sözləri ilə, ikinci abzasında “uçma təlim” sözləri “uçuş təlimi” sözləri ilə əvəz edilmişdir və on ikinci abzasına “təyyarələrin” sözündən sonra “və helikopterlərin” sözləri əlavə edilmişdir.
+[^6]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin adında və “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin adında “Səhiyyə” sözü “Tibb müəssisələri” sözləri ilə əvəz edilmişdir.
+[^7]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Səhiyyə və tibb əmək ekspertizası təşkilatları” hissəsinin üçüncü abzasında “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
     6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Tibb müəssisələri və tibb-əmək ekspertizası təşkilatları” hissəsinin üçüncü abzasından “cəhətdən” sözü çıxarılmışdır.
-[^7]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsində “Səhiyyə və tibb-əmək ekspertizası təşkilatları:” hissəsinin onuncu abzasında “qanın, meyit əzalarının və toxumaların konservasiyasında” sözləri “qanın konservasiyasında, meyit orqan və toxumalarının götürülməsi, hazırlanması və saxlanılmasında” sözləri ilə əvəz edilmişdir.
-[^8]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Tibbi elmi tədqiqat təşkilatları və təhsil müəssisələri, səhiyyə təşkilatlarının laboratoriyaları” hissəsinin adında “səhiyyə təşkilatlarının” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
-[^9]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsində “Tibbi elmi-tədqiqat təşkilatları və təhsil müəssisələri, səhiyyə təşkilatlarının laboratoriyaları:” hissəsinin ikinci abzasında “əzalarının” sözü “orqanlarının götürülməsi, hazırlanması və saxlanılması” sözləri ilə əvəz edilmişdir.
+[^8]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsində “Səhiyyə və tibb-əmək ekspertizası təşkilatları:” hissəsinin onuncu abzasında “qanın, meyit əzalarının və toxumaların konservasiyasında” sözləri “qanın konservasiyasında, meyit orqan və toxumalarının götürülməsi, hazırlanması və saxlanılmasında” sözləri ilə əvəz edilmişdir.
+[^9]: 17 sentyabr 2021-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsinin “Tibbi elmi tədqiqat təşkilatları və təhsil müəssisələri, səhiyyə təşkilatlarının laboratoriyaları” hissəsinin adında “səhiyyə təşkilatlarının” sözləri “tibb müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^10]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Yaşı 18-dən az olan işçilərin əməyinin tətbiqi qadağan olunan əmək şəraiti zərərli və ağır olan istehsalatların, peşələrin (vəzifələrin), habelə yeraltı işlərin siyahısı”nın XXXIII bölməsində “Tibbi elmi-tədqiqat təşkilatları və təhsil müəssisələri, səhiyyə təşkilatlarının laboratoriyaları:” hissəsinin ikinci abzasında “əzalarının” sözü “orqanlarının götürülməsi, hazırlanması və saxlanılması” sözləri ilə əvəz edilmişdir.

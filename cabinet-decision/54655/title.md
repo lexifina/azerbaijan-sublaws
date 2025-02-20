@@ -144,12 +144,12 @@ QRUP 87. DƏMİR YOLU VƏ TRAMVAY NƏQLİYYAT VASİTƏLƏRİNDƏN BAŞQA, YERÜS
 8705 | Sərnişinlərin və ya yüklərin daşınması üçün istifadə olunanlardan başqa, xüsusi təyinatlı mühərrikli nəqliyyat vasitələri (məsələn, qəza-yük avtomobilləri, avto-kranlar, yanğınsöndürən nəqliyyat vasitələri, avtobetonqarışdırıcılar, yolların təmizlənməsi üçün avtomobillər, çiləyici-yuyucu maşınlar, avtoemalatxanalar, rentgen qurğulu avtomobillər)
 8706 00 | 8701-8705 mal mövqelərinin mühərrikli nəqliyyat vasitələri üçün mühərrik quraşdırılmış şassilər
 8708 | 8701-8705 mal mövqelərinin mühərrikli nəqliyyat vasitələri üçün hissələr və ləvazimatlar
-8709 | Qaldırıcı və ya yükləmə qurğuları ilə təchiz olunmamış, zavodlarda, anbarlarda, limanlarda və ya aeroportlarda yükləri qısa məsafələrə daşımaq üçün sənaye təyinatlı özügedən nəqliyyat vasitələri; dəmiryol platformalarında istifadə olunan traktorlar; yuxarıda göstərilmiş nəqliyyat vasitələrinin hissələri
+8709 | Qaldırıcı və ya yükləmə qurğuları ilə təchiz olunmamış, zavodlarda, anbarlarda, limanlarda və ya hava limanlarında yükləri qısa məsafələrə daşımaq üçün sənaye təyinatlı özügedən nəqliyyat vasitələri; dəmiryol platformalarında istifadə olunan traktorlar; yuxarıda göstərilmiş nəqliyyat vasitələrinin hissələri [^1]
 8711 | Qoşulma arabalı və ya onsuz motosikllər (mopedlər daxil olmaqla) və yardımçı mühərrikli velosipedlər; qoşulma arabalar
 8716 | Qoşqular və yarımqoşqular; digər özügetməyən nəqliyyat vasitələri; onların hissələri
 QRUP 88. UÇUŞ APARATLARI, KOSMİK APARATLAR VƏ ONLARIN HİSSƏLƏRİ
 8801 00 | Aerostatlar və dirijabllar; planerlər, deltaplanlar və digər mühərriksiz uçuş aparatları | yalnız turizm istiqamətli layihələr üçün
-8802 | Digər uçuş aparatları (məsələn, vertolyotlar, təyyarələr), 8806 mal mövqeyinin pilotsuz uçuş aparatları istisna olmaqla; kosmik aparatlar (peyklər daxil olmaqla) və suborbital və kosmik raket-daşıyıcılar
+8802 | Digər uçuş aparatları (məsələn, helikopterlər, təyyarələr), 8806 mal mövqeyinin pilotsuz uçuş aparatları istisna olmaqla; kosmik aparatlar (peyklər daxil olmaqla) və suborbital və kosmik raket-daşıyıcılar [^2]
 8804 00 000 0 | Paraşütlər (idarə olunan paraşütlər və paraplanlar daxil olmaqla) və rotoşütlər; onların hissələri və ləvazimatları | yalnız turizm istiqamətli layihələr üçün
 QRUP 89. GƏMİLƏR, QAYIQLAR VƏ ÜZƏN KONSTRUKSİYALAR
 8907 | Digər üzən konstruksiyalar (məsələn, sallar, üzən çənlər, kessonlar, debar-kaderlər, buylar və bakenlər) | yalnız balıqyetişdirmə layihələri üçün
@@ -180,3 +180,9 @@ QRUP 95. OYUNCAQLAR, OYUNLAR VƏ İDMAN İNVENTARI; ONLARIN HİSSƏLƏRİ VƏ L�
 9504 | Pinbol, bilyard oyunları üçün masalar, kazino oyunları üçün xüsusi masalar və boulinq üçün avtomatik avadanlıq, sikkə, banknot, bank kartları, jeton və ya digər ödəniş vasitələri ilə işə salınan avtomat oyunlar da daxil olmaqla video oyunlar üçün konsollar və avadanlıqlar, masaüstü və ya otaq oyunları | yalnız turizm istiqamətli layihələr üçün
 9506 | Başqa yerdə adları çəkilməyən və ya daxil olunmayan bədən tərbiyəsi, gimnastika, yüngül atletika, idmanın digər növləri (masaüstü tennis daxil olmaqla) və ya açıq hava oyunları üçün inventar və avadanlıq; üzgüçülük hovuzları və uşaqlar üçün hovuzlar | yalnız turizm istiqamətli layihələr üçün
 9508 | Səyyar sirklər və səyyar heyvanxanalar; əyləncə parkı attraksionları və su parkı attraksionları; tir də daxil olmaqla yarmarka attraksionu; səyyar teatrlar | yalnız turizm istiqamətli layihələr üçün
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnvestisiya təşviqi sənədini almış hüquqi şəxslərə və fərdi sahibkarlara texnikanın, texnoloji avadanlıq və qurğuların idxalı üçün təsdiqedici sənədin verilməsi nəzərdə tutulan mal mövqelərinin siyahısı”nın “QRUP 87.” hissənin “8709” alt yarımmövqeyinə aid sətrin “Mal mövqeyinin adı” sütununda “aeroportlarda” sözü “hava limanlarında” sözləri ilə əvəz edilmişdir.
+[^2]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İnvestisiya təşviqi sənədini almış hüquqi şəxslərə və fərdi sahibkarlara texnikanın, texnoloji avadanlıq və qurğuların idxalı üçün təsdiqedici sənədin verilməsi nəzərdə tutulan mal mövqelərinin siyahısı”nın “QRUP 88.” hissənin “8802” alt yarımmövqeyinə aid sətrin “Mal mövqeyinin adı” sütununda “vertolyotlar” sözü “helikopterlər” sözü ilə əvəz edilmişdir.
