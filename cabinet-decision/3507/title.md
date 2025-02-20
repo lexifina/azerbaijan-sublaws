@@ -8,7 +8,7 @@ Azərbaycan Respublİkası Nazİrlər KabİnetİnİN Qərarı
 Azərbaycan Respublikasının Baş naziri A. Rasİzadə
 Bakı şəhəri, 14 dekabr 1998-ci il
 № 237
-Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Hidrometeorologiya və təbii mühitin monitorinqi üzrə Azərbaycan Respublikası dövlət məlumatlar fondunun
 ƏSASNAMƏSİ
 1. Ümumİ müddəalar
@@ -88,7 +88,7 @@ geoloji kəşfiyyat (partlayışsız), dalğıc işləri, hidrometrik qurğulard
 gəmi yanalan körpülərin, dalğa qabağı alan tikililərin tikilməsi, dənizdə dibləşdirmə və torpaqçıxarma işləri — 150 m məsafədə;
 balıq tutulması və başqa dəniz məhsullarının əldə edilməsi hidrometrik qurğulardan və bu qurğuların olduğu yerləri göstərən buylardan — 150 m məsafədə.
 10. Ərazilərində hidrometeorologiya və təbii mühitin monitorinqi üzrə rəsədxanalar, stansiyalar, digər müşahidə məntəqələri yerləşən torpaq sahələrinin və su obyektlərinin mülkiyyətçiləri və istifadəçiləri həmin məntəqələrin və ölçü vasitələrinin toxunulmazlığını təmin etməli, onların korlanması və ya məhv edilməsi barədə Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinə məlumat verməli, məntəqələrdə hidrometeoroloji işlərin aparılması üçün lazımi şərait yaratmalıdırlar.[^15]
-Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Hidrometeorologiya və təbii mühitin monitorinqi üzrə məlumatların qeydiyyatına və onların mənbəyi barədə sertifikatların verilməsinə dair
 TƏLİMAT
 1. Hidrometeorologiya və təbii mühitin monitorinqi üzrə məlumatların qeydiyyatı atmosferdə, yer səthində və su obyektlərində baş verən proseslərin nəticələrinin uçotunu aparmaq, hazırlanmış məlumatların mənbəyinə və düzgünlüyünə nəzarət etmək məqsədi ilə həyata keçirilir.
@@ -129,7 +129,7 @@ respublika ərazisində və Azərbaycanla həmsərhəd olan dövlətlərdə radi
 təbii mühitin qəza və yüksək ekstremal çirklənməsi nəticəsində təbii mühitin çirklənməsi və radiasiya vəziyyəti (aylıq);
 ifrat təhlükəli hidrometeoroloji hadisələr və hidrometeoroloji şəraitlər haqqında və onların əsas xalq təsərrüfatı sahələrinin fəaliyyətinə təsiri (aylıq).
 İşlər müdiri A. Hacıyev
-Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarına 2 nömrəli Əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarına 2 nömrəli Əlavə
 Hidrometeorologiya və təbii mühitin monitorinqi üzrə ödənişsiz və ödənişli məlumatların növləri
 Ödənişsiz məlumatlar
 1. İfrat təhlükəli hidrometeoroloji hadisələr və təbii mühitin ekstremal çirklənməsi barədə məlumatlar, xəbərdarlıq, proqnozlar.
@@ -177,7 +177,7 @@ iqtisadiyyat sahələri üzrə hazırlanan xüsusiləşdirilmiş hidrometeoroloj
 ekspedisiya və xüsusiləşdirilmiş hidrometeoroloji müşahidələrin ümumiləşdirilmiş məlumatları;
 hidrometeoroloji atlaslar, monoqrafiyalar, hesabatlar, ekspertiza materialları.
 İşlər müdiri A.Hacıyev.
-Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarına 3 nömrəli Əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 14 dekabr tarixli 237 nömrəli qərarına 3 nömrəli Əlavə
 Hidrometeorologiya və təbii mühitin çirklənməsi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotu
 QAYDASI
 1. Hidrometeorologiya və təbii mühitin monitorinqi üzrə müşahidələrin və tədqiqatların aparılması, meteoroloji hadisələrin uçotu Ümumdünya Meteorologiya Təşkilatının təlimat və qaydalarına və Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən təsdiq edilmiş təlimatlara uyğun aparılır. [^24]
@@ -193,6 +193,10 @@ hidrometeorologiya və təbii mühitin monitorinqi üzrə müşahidələrin və 
 1. 7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 1, maddə 49)
 2. 15 yanvar 2014-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 26 yanvar 2014-cü il, № 16, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 1, maddə 57)
 3. 10 aprel 2017-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 aprel 2017-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 4, maddə 627)
+4. 8 may 2021-ci il tarixli 143 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 may 2021-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 522)
+5. 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2023-cü il, “Xalq” qəzeti, 13 sentyabr 2023-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1340)
+6. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
+7. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: Azərbaycan Respublikası Nazirlər Kabinetinin 7 yanvar 2005-ci il tarixli 5 nömrəli qərarı ilə "Hidrometeorologiya və təbii mühitin monitorinqi üzrə Azərbaycan Respublikası dövlət məlumatlar fondunun Əsasnaməsi"nin 1.2-ci bəndində "Dövlət Hidrometeorologiya Komitəsinin" sözləri "Ekologiya və Təbii Sərvətlər Nazirliyinin" sözləri ilə əvəz edilmişdir.
