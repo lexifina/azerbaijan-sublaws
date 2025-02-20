@@ -7,8 +7,7 @@ R. HÜSEYNOV
 Bakı şəhəri, 28 dekabr 1992-ci il
 № 700
  | Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 28 dekabr tarixli 700 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin
-Əsas Prinsipləri
+Azərbaycan Respublikasında sülh və müharibə dövrlərində fövqəladə hallarda əhalini mühafizənin Əsas Prinsipləri
 1. Giriş
 1.1. Sülh və müharibə dövrlərindəki fövqəladə hallarda əhalini mühafizə etmək Azərbaycan Respublikası Mülki müdafiəsinin başlıca vəzifələrindən biridir.[^1]
 Bu vəzifənin yerinə yetirilməsində bütün dövlət hakimiyyəti orqanları, fiziki və hüquqi şəxslər yaxından iştirak etməlidirlər.[^2]
@@ -62,8 +61,8 @@ fövqəladə hallarda mühafizə və fəaliyyət qaydalarının bütün əhaliy�
 əhalini xəbərdar edən mərkəzləşdirilmiş respublika və ərazi avtomat xəbərdarlıq sistemlərini əvvəlcədən yaratmaq və daimi hazır vəziyyətdə saxlamaqla;
 mərkəzləşdirilmiş ərazi xəbərdarlıq sistemlərini və xalq təsərrüfatı obyektlərinin məhəlli xəbərdarlıq sistemlərini təşkilati-texniki cəhətdən bir-birinə qoşub əlaqələndirməklə;
 ehtimal olunan fəlakətli daşqın zonalarında, radiasiya və kimyəvi zəhərlənmə təhlükəli müəssisələr və yüksək təhlükəli digər obyektlər yerləşmiş fəaliyyət göstərən məhəlli xəbərdarlıq sistemləri yaratmaq və onları təşkilati-texniki cəhətdən müşahidə və nəzarət sistemlərinə qoşmaqla;
-ümumdövlət və sahə rabitə sistemlərindən, radio, televiziya verilişləri və yerli radio şəbəkəsindən, digər texniki informasiya vasitələrindən mərkəzləşdirilmiş surətdə xəbərdarlıq üçün istifadə etməklə.
-4.3. Ətraf mühitə, ərzaq məhsullarına, suya müşahidə və nəzarət aşağıdakı yollarla edilir:
+ümumdövlət və sahə rabitə sistemlərindən, radio, televiziya proqramları və yerli radio şəbəkəsindən, digər texniki informasiya vasitələrindən mərkəzləşdirilmiş surətdə xəbərdarlıq üçün istifadə etməklə.
+4.3. Ətraf mühitə, qida məhsullarına, suya müşahidə və nəzarət aşağıdakı yollarla edilir:
 sanitariya-epidemioloji stansiyaları, baytarlıq, aqrokimyəvi və obyekt laboratoriyalarını, Dövlət Hidrometeorologiya Komitəsi müəssisələrini, radiasiya və kimya müşahidəsi postlarını cəlb etməklə əvvəlcədən ümumdövlət və sahə müşahidə və laboratoriya nəzarəti şəbəkəsi yaratmaq və daim hazır vəziyyətdə saxlamaqla;
 ətraf mühitin vəziyyəti barədə, eləcə də qida məhsullarının, əlafın, suyun radioaktiv, kimyəvi və bakterioloji (bioloji) maddələrlə çirklənməsi haqqında məlumatları toplamaq, təhlil etmək və yaymaqla.[^7]
 4.4. Mülki müdafiənin mühafizə qurğuları (sığınacaqlar, radiasiya daldalanacaqları, sadə daldalanacaqlar - zirzəmilər və başqa yeraltı tikililəri) respublikanın bütün əhalisinin qorunmasını təmin etməlidir.
@@ -94,7 +93,7 @@ Bunun üçün:
 sahə tabeliyindən asılı olmayaraq bütün mövcud tibb müəssisələrinin qüvvələrinin və vasitələrinin fəaliyyətini planlaşdırmaq və onlardan istifadə etmək;[^9]
 fövqəladə vəziyyət yaranarkən kifayət qədər tibb müəssisələri açmaq;
 tibbi profilaktika vasitələrindən vaxtında istifadə etmək;
-ərzaq mallarına və suya nəzarət etmək;
+qida məhsullarına və suya nəzarət etmək;
 vaxtında ixtisaslı tibb dəstələri yaratmaq və onları fəaliyyətə hazırlamaq;
 tibbi mühafizə vasitələri ehtiyatları, tibbi və xüsusi avadanlıq və texniki ehtiyatları yaratmaq;
 tibb işçiləri hazırlamaq və bütün əhaliyə tibbi sanitariya biliklərini öyrətmək lazımdır.
@@ -159,6 +158,10 @@ istehsalat-ərazi mülki müdafiə orqanlarının fəaliyyətə hazırlanması, 
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 iyun 1998-ci il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 06, maddə 434)
 2. 2 oktyabr 2013-cü il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 4 oktyabr 2013-cü il, № 219; Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013-cü il, № 10, maddə 1193)
+3. 21 sentyabr 2021-ci il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 sentyabr 2021-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 9, maddə 1073)
+4. 9 sentyabr 2023-cü il tarixli 319 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2023-cü il, “Xalq” qəzeti, 13 sentyabr 2023-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1340)
+5. 12 yanvar 2024-cü il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 17 yanvar 2024-cü il, № 9, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 79)
+6. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 iyun 1998-ci il tarixli 139 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.1-ci bəndin birinci abzasında “vəzifəsidir” sözü “vəzifələrindən biridir” sözləri ilə əvəz edilmişdir.
