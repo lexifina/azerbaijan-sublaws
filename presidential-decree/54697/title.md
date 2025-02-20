@@ -17,7 +17,7 @@ Azərbaycan Respublikasının Elm və Təhsil Nazirliyi haqqında
 1.2. Nazirlik öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Əsasnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını rəhbər tutur.
 1.3. Nazirlik öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, habelə digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Nazirliyin müstəqil balansı, istifadəsində olan dövlət əmlakı, xəzinə və bank hesabları, üzərində Azərbaycan Respublikası Dövlət Gerbinin təsviri və öz adı həkk olunmuş möhürü, kargüzarlıq xidmətinin gerbsiz möhürü, müvafiq ştampları və blankları vardır.
-1.5. Nazirliyin saxlanılması xərcləri və fəaliyyəti, habelə maddi-texniki təminatı Azərbaycan Respublikasının dövlət büdcəsi və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşdirilir.
+1.5. Nazirliyin saxlanılması xərcləri və fəaliyyəti, habelə maddi-texniki təminatı Azərbaycan Respublikasının dövlət büdcəsi və qanunda nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.[^1]
 1.6. Nazirlik Bakı şəhərində yerləşir.
 2. Nazirliyin fəaliyyət istiqamətləri
 2.1. Nazirliyin fəaliyyət istiqamətləri aşağıdakılardır:
@@ -170,7 +170,7 @@ Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Elm və Ali Tə
 1.2. Agentlik öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Əsasnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, habelə Nazirliyin hüquqi aktlarını rəhbər tutur.
 1.3. Agentlik öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, habelə hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Agentliyin müstəqil balansı, istifadəsində olan dövlət əmlakı, xəzinə və bank hesabları, üzərində Azərbaycan Respublikası Dövlət Gerbinin təsviri, Nazirliyin adı və öz adı həkk olunmuş möhürü, kargüzarlıq xidmətinin gerbsiz möhürü, müvafiq ştampları və blankları vardır.
-1.5. Agentliyin saxlanılması xərcləri və fəaliyyəti, habelə maddi-texniki təminatı Azərbaycan Respublikası dövlət büdcəsinin vəsaiti və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşdirilir.
+1.5. Agentliyin saxlanılması xərcləri və fəaliyyəti, habelə maddi-texniki təminatı Azərbaycan Respublikası dövlət büdcəsinin vəsaiti və qanunda nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.[^2]
 1.6. Agentlik Bakı şəhərində yerləşir.
 2. Agentliyin fəaliyyət istiqamətləri
 2.1. Agentliyin fəaliyyət istiqamətləri aşağıdakılardır:
@@ -286,7 +286,7 @@ Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqəd�
 1.2. Agentlik öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Əsasnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, habelə Nazirliyin hüquqi aktlarını rəhbər tutur.
 1.3. Agentlik öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünüidarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, habelə hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
 1.4. Agentliyin müstəqil balansı, istifadəsində olan dövlət əmlakı, xəzinə və bank hesabları, üzərində Azərbaycan Respublikası Dövlət Gerbinin təsviri, Nazirliyin adı və öz adı həkk olunmuş möhürü, kargüzarlıq xidmətinin gerbsiz möhürü, müvafiq ştampları və blankları vardır.
-1.5. Agentliyin saxlanılması xərcləri və fəaliyyəti, habelə maddi-texniki təminatı Azərbaycan Respublikası dövlət büdcəsinin vəsaiti və qanunla qadağan olunmayan digər mənbələr hesabına maliyyələşdirilir.
+1.5. Agentliyin saxlanılması xərcləri və fəaliyyəti, habelə maddi-texniki təminatı Azərbaycan Respublikası dövlət büdcəsinin vəsaiti və qanunda nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.[^3]
 1.6. Agentlik Bakı şəhərində yerləşir.
 2. Agentliyin fəaliyyət istiqamətləri
 2.1. Agentliyin fəaliyyət istiqamətləri aşağıdakılardır:
@@ -387,3 +387,10 @@ Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqəd�
 5.5.15. dövlət büdcəsindən ayrılan vəsaitin, büdcədənkənar vəsaitin təyinatı üzrə xərclənməsini təmin edir, ayrılmış vəsaitin həddi nəzərə alınmaqla, Agentliyin işçilərinin vəzifə maaşlarına əlavələrin, maddi yardım və mükafatların verilməsini təmin edir;
 5.5.16. dövlət büdcəsindən ayrılan vəsaitin, büdcədənkənar vəsaitin xərclənməsinə dair hesabatları rübdə bir dəfə Nazirliyə təqdim edir;
 5.5.17. Agentliyin fəaliyyət istiqamətlərinə uyğun olaraq, elmi-texniki nailiyyətlərin və qabaqcıl təcrübənin öyrənilməsi və həyata keçirilməsi üçün ictimai əsaslarla fəaliyyət göstərən elmi-metodik şuranın yaradılması barədə Nazirliyə təkliflər verir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+20 fevral 2025-ci il tarixli 337 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 21 fevral 2025-ci il, № 39, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 129)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 fevral 2025-ci il tarixli 337 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi haqqında Əsasnamə”nin 1.5-ci bəndində “qanunla qadağan olunmayan” sözləri “qanunda nəzərdə tutulan” sözləri ilə əvəz edilmişdir.
+[^2]: 20 fevral 2025-ci il tarixli 337 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Elm və Ali Təhsil üzrə Dövlət Agentliyinin Əsasnaməsi”nin 1.5-ci bəndində “qanunla qadağan olunmayan” sözləri “qanunda nəzərdə tutulan” sözləri ilə əvəz edilmişdir.
+[^3]: 20 fevral 2025-ci il tarixli 337 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Elm və Təhsil Nazirliyi yanında Məktəbəqədər və Ümumi Təhsil üzrə Dövlət Agentliyinin Əsasnaməsi”nin 1.5-ci bəndində “qanunla qadağan olunmayan” sözləri “qanunda nəzərdə tutulan” sözləri ilə əvəz edilmişdir.
