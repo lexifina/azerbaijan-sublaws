@@ -138,7 +138,7 @@ kurortların, su təchizatı mənbələrinin, təbiət və tarixi-mədəniyyət 
 kənd yaşayış məskənləri, bağ-bostan təsərrüfatları;
 nəqliyyat təminatı kommunikasiyalar və qurğular;
 ayrıca yerləşmiş istehsalat və mühəndis təyinatlı iri obyektlər və qurğular;
-məişət, bərk və istehsalat tullantılarının təkrar emalı, zərərsizləşdirilməsi və basdırılması;
+tullantıların təkrar emalı, zərərsizləşdirilməsi və basdırılması;
 təhlükəli ekzogen və texnogen proseslərə qarşı mühafizə qurğuları, ərazinin rekultivasiyası üzrə tədbirlər;
 müxtəlif tikinti növləri üçün ərazi ehtiyatları göstərilir.
 5.7. Rayon planlaşdırma layihəsinin izahat yazısında bu Qaydaların 3 nömrəli əlavəsində olan tələblərin nəzərə alınması göstərilməli, 4.2.-4.7., 5.4. və 5.5-ci bəndlərində və 11 nömrəli əlavəsində sadalanan təklif və həllər əsaslandırılmalıdır.
@@ -191,7 +191,7 @@ Göstərilən miqyaslar, konkret vəziyyət nəzərə alınmaqla, sifarişçi t�
 yaşayış, ictimai, istehsalat, kommunal, anbar və digər funksional zonaların planlaşdırma strukturu;
 yaşayış, ictimai, istehsalat, kommunal, anbar tikintisinin mərtəbəlilik və əsaslılıq dərəcəsinə görə zonalaşması;
 kənd təsərrüfat təyinatlı, yaşıllıq, istirahət və idman, xarici nəqliyyat qurğuları və kommunikasiyaları, mühəndis təminatının baş qurğuları əraziləri;
-məişət, bərk və istehsalat tullantılarının təkrar emalı, zərərsizləşdirilməsi və basdırılması;
+tullantıların təkrar emalı, zərərsizləşdirilməsi və basdırılması;
 yol-küçə şəbəkəsi, yüksək gərginlikli elektrik ötürücü xətləri;
 təbii və tarixi-mədəni abidələrin mühafizə zonalarının sərhədləri;
 dövlət, bələdiyyə və digər mülkiyyət formalı ərazilər göstərilir.
@@ -500,8 +500,7 @@ Qeyd.
 5. Şəhərsalma layihələrinin əsas qrafik materialları—ərazinin müasir istifadə etmə planı (istinad planı) və layihə planı (əsas cizgi) kartoqrafik xəritələrin üzərində, qalan layihə cizgiləri (sxemləri) isə layihə planının surətləri və ya kiçildilmiş surətləri üzərində işlənilir.
 6. Əsas cizgilərin təkrar surəti layihə təsdiq olunduqdan sonra qəbul edilmiş qaydada çıxarılır. Təkrar surətdə layihəni təsdiq edən orqanın, qərarın tarix və nömrəsi göstərilməlidir.
 3 nömrəli əlavə
-Rayon planlaşdırma sxeminin və layihəsinin, şəhər, qəsəbə və kənd yaşayış məskəninin Baş
-planının işlənməsi üçün tapşırığa olan əsas tələblər
+Rayon planlaşdırma sxeminin və layihəsinin, şəhər, qəsəbə və kənd yaşayış məskəninin Baş planının işlənməsi üçün tapşırığa olan əsas tələblər
 Rayon planlaşdırma sxeminin və layihəsinin, şəhər, qəsəbə və kənd yaşayış məskəninin Baş planının işlənməsinə dair tapşırığında:
 obyektin adi və əsas göstəriciləri (yeri, əhalinin sayı, ərazisi, maddi ehtiyatlarının əsas növləri, istehsalatın əsas sahələri, inzibati strukturu, mühəndis-nəqliyyat infrastrukturu ilə təminat şərtləri, digər spesifik göstəricilər);
 layihə materiallarının işlənməsi üçün əsas;
@@ -605,8 +604,7 @@ tarix və mədəniyyət abidələrinin mövcudluğu və istifadəsi haqqında ma
 bu Qaydalarda nəzərdə tutulan miqyasda hazırlanmış topo-geodeziya xəritə materialları, keçən illərin foto çəkilişləri, aerofotoçəkilişlərin deşifrlənmiş materialları, lazımi miqyasadək böyüdülmüş topoqrafik xəritələri;
 mövcud ərazidə mümkün olan təhlükəli geoloji, hidrogeoloji, hidroloji prosesləri xarakterizə edən mühəndis axtarışlarının materialları.
 9 nömrəli əlavə
-Müfəssəl planlaşdırma layihəsinin işlənməsi üçün lazım olan ilkin məlumatların tərkibi və
-məzmunu
+Müfəssəl planlaşdırma layihəsinin işlənməsi üçün lazım olan ilkin məlumatların tərkibi və məzmunu
 Müfəssəl planlaşdırma layihəsinin işlənməsi üçün sifarişçi layihə sənədlərini işləyən hüquqi və ya fiziki şəxsə aşağıdakı ilkin məlumatları təqdim edir:
 topo-geodeziya və mühəndis-geoloji axtarışların materiallarını;
 layihələndirilən rayonun hüdudlarında ətraf mühitin müasir və gözlənilən sanitar-gigiyenik vəziyyətinin qiymətləndirilməsi materiallarını;
@@ -631,7 +629,7 @@ inşaat bazasının müəssisələri tərəfindən buraxılan konstruksiyaların
 topoqrafik plan və mühəndis axtarışları materiallarını (sifarişçi tərəfindən verilə bilər və ya onun tapşırığı ilə tikinti layihəsinin icraçısı tərəfindən və ya onun sifarişi ilə layihə, axtarış təşkilatı tərəfindən).
 Şəhərsalma sənədlərinin tərkibi, tərtibatı, razılaşdırılması, dövlət ekspertizası aparılması və təsdiq olunması Qaydalarına
 11 nömrəli əlavə
-Rayon planlaşdırma sxemi və layihəsinin əsas texniki-iqtisadi göstəriciləri [^27]
+Rayon planlaşdırma sxemi və layihəsinin əsas texniki-iqtisadi göstəriciləri[^27]
 Göstəricilər | Ölçü vahidi
 1 | 2
 Ərazi
@@ -693,7 +691,6 @@ Dəmiryol şəbəkəsinin uzunluğu | km
 o cümlədən: respublika əhəmiyyətli | _”_
 rayon əhəmiyyətli | _”_
 Avtomobil yollarının uzunluğu
-1 | 2
 o cümlədən:
 respublika əhəmiyyətli | km/%
 rayon əhəmiyyətli | km/%
@@ -1286,6 +1283,11 @@ tikinti-quraşdırma işlərinin qəbulu nəzarəti daxildir.
 5. 4 sentyabr 2008-ci il tarixli 202 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı(Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 9, maddə 853)
 6. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 7. 15 oktyabr 2018-ci il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 19 oktyabr 2018-ci il, № 235, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 10, maddə 2164)
+8. 30 oktyabr 2021-ci il tarixli 326 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 noyabr 2021-ci il, № 237, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1193)
+9. 20 dekabr 2023-cü il tarixli 460 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 dekabr 2023-cü il, “Azərbaycan” qəzeti, 23 dekabr 2023-cü il, № 281, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, II kitab, maddə 1795)
+10. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
+11. 28 dekabr 2024-cü il tarixli 546 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 dekabr 2024-cü il, “Xalq” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1451)
+12. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 fevral 2008-ci il tarixli 55 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.4-cü bənddə yeddinci abzasında «istirahət zonalarının» sözləri «turizm və rekreasiya zonalarının» sözləri ilə əvəz edilmişdir.
