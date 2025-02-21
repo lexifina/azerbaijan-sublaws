@@ -1,4 +1,3 @@
-y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin və “Aqrar sığorta” informasiya sisteminə inteqrasiya ediləcək informasiya sistemlərinin və onlardan əldə olunması nəzərdə tutulan məlumatların Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Aqrar sığorta haqqında” Azərbaycan Respublikasının 2019-cu il 27 iyun tarixli 1617-VQ nömrəli Qanununun tətbiqi və Aqrar Sığorta Fondunun yaradılması barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 19 avqust tarixli 809 nömrəli Fərmanının 2.3.4-cü və 2.3.5-ci yarımbəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -57,7 +56,7 @@ Bakı şəhəri, 6 iyul 2020-ci il
 3.2.4. “sığorta” modulu vasitəsilə sığorta müqaviləsinin bağlanılması üçün tələb olunan məlumatların daxil edilməsi, sığorta, təkrarsığorta müqavilələrinin elektron sənəd formasında tərtibi, bu müqavilələrdə dəyişiklik edilməsi;
 3.2.5. “qiymətləndirmə və zərərin yoxlanılması” modulu vasitəsilə məlumatların təhlili, risklərin qiymətləndirilməsi, zərərin yoxlanılması və miqdarının dəqiqləşdirilməsi, sığorta haqlarının, sığorta ödənişlərinin və xərclərinin müəyyənləşdirilməsi;
 3.2.6. “ekspert” modulu vasitəsilə riskin və ya zərərin dəqiqləşdirilməsi və sığorta hadisəsinin araşdırılması üçün ekspertlərin təyin edilməsi, riskin və ya zərərin müəyyənləşdirilməsi və sığorta hadisəsi barədə məlumatların daxil edilməsi, müstəqil ekspert fəaliyyəti üzrə proseslərin həyata keçirilməsi, ekspertlərin qiymətləndirilməsi;
-3.2.7. “maliyyə və ödəniş” modulu vasitəsilə elektron formada (“ASAN ödəniş” sisteminə keçid verilməklə) hesablaşmaların və ödəniş proseslərinin həyata keçirilməsi;
+3.2.7. “maliyyə və ödəniş” modulu vasitəsilə elektron formada (“ASAN ödəniş” informasiya sisteminə keçid verilməklə) hesablaşmaların və ödəniş proseslərinin həyata keçirilməsi;[^2]
 3.2.8. “hesabatlar” modulu vasitəsilə müxtəlif parametrlərə görə hesabatların alınması;
 3.2.9. “inzibatçılıq” modulu vasitəsilə sistem məlumatlarının, metadataların daxil edilməsi, sahibin və operatorun funksiyalarına uyğun olaraq əməkdaşlara səlahiyyətlərin verilməsi;
 3.2.10. “şikayət” modulu vasitəsilə şikayətlərin (ərizələrin, təkliflərin) qəbulu və aidiyyəti üzrə yönəldilməsi;
@@ -93,7 +92,7 @@ Bakı şəhəri, 6 iyul 2020-ci il
 6.1.7. ASİS-in dayanıqlı və fasiləsiz fəaliyyətinin təmin edilməsinə nəzarət edir;
 6.1.8. ASİS-dən istifadə və onun funksiyaları ilə bağlı maarifləndirmə və məlumatlandırma işləri aparır;
 6.1.9. öz fəaliyyətinə nəzarət məqsədilə ASİS-ə giriş üçün Himayəçilik Şurasının üzvləri olan qurumlara, habelə ASİS-in təşkili və fəaliyyəti üzrə qiymətləndirmələrin aparılması məqsədilə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə zəruri şərait yaradır;
-6.1.10. ASİS-in formalaşdırılması, aparılması, inteqrasiyası və ya arxivləşdirilməsi ilə bağlı rəsmi sənədləri və texniki məlumatları Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə təqdim edir;[^2]
+6.1.10. ASİS-in formalaşdırılması, aparılması, inteqrasiyası və ya arxivləşdirilməsi ilə bağlı rəsmi sənədləri və texniki məlumatları Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə təqdim edir;[^3]
 6.1.11. ASİS-də dəyişikliklər təkmilləşdirmələr aparılması üçün operatora təkliflər verir və onların həyata keçirilməsinə nəzarət edir;
 6.1.12. aqrar sığortaya dair qanunvericiliklə müəyyən edilmiş digər funksiyaları həyata keçirir.
 7. Operatorun funksiyaları
@@ -106,7 +105,7 @@ Bakı şəhəri, 6 iyul 2020-ci il
 7.1.6. ASİS-in komponentlərinin və proqram təminatının təyinatı üzrə istismarını, texniki xidmətini, təmirini və yenilənməsini təmin edir, təkmilləşdirilməsi üzrə profilaktik işlər aparır;
 7.1.7. sahibin təklifləri əsasında ASİS-də dəyişikliklər edilməsi və təkmilləşdirmələrin aparılması üçün tədbirlər görür;
 7.1.8. ASİS-in formalaşdırılması, aparılması, inteqrasiyası və ya arxivləşdirilməsi ilə bağlı rəsmi sənədləri və texniki məlumatları sahibə təqdim edir;
-7.1.9. “ASAN ödəniş” sistemi vasitəsilə qəbul edilən ödənişin həyata keçirilməsi barədə istifadəçilərin məlumatlandırılmasını təmin edir;
+7.1.9. “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə qəbul edilən ödənişin həyata keçirilməsi barədə istifadəçilərin məlumatlandırılmasını təmin edir;[^4]
 7.1.10. ASİS-in təhlükəsizliyi pozulduqda, əsas avadanlıqda hər hansı qəza (xəta) baş verdiyi halda qəzanın (xətanın) dərhal aradan qaldırılması üçün tədbirlər görür, bu mümkün olmadıqda ASİS-in ehtiyat mərkəzinin fəaliyyətə başlamasını təmin edir;
 7.1.11. sahibin adından aqrar sığortalıların əmlak mənafelərinin sığortalanması üçün sığorta müqavilələri bağlayır, sığorta müqavilələrinə aqrar sığortaya dair qanunvericiliyin tələblərinə uyğun olaraq dəyişikliklər edir və ya müqaviləyə xitam verir, habelə bu barədə məlumatları ASİS-ə daxil edir;
 7.1.12. aqrar sığorta haqqını hesablayır;
@@ -191,7 +190,7 @@ SİYAHISI
 2.8.2. aqrar sığorta üzrə təminat verilən risklərin baş verməsi səbəbindən aqrar sığorta predmetinə zərər dəyməsi ilə nəticələnən digər fövqəladə hallar haqqında məlumatlar;
 2.9. Azərbaycan Milli Elmlər Akademiyası:
 2.9.1. seysmoloji məlumatlar;
-2.10. Azərbaycan Dövlət Su Ehtiyatları Agentliyi: [^3]
+2.10. Azərbaycan Dövlət Su Ehtiyatları Agentliyi: [^5]
 2.10.1. su kadastrı məlumatları;
 2.10.2. suvarılan torpaq sahələri haqqında məlumatlar;
 2.10.3. meliorasiya və irriqasiya şəbəkələri haqqında məlumatlar;
@@ -202,8 +201,11 @@ SİYAHISI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 01 iyun 2023-cü il, “Xalq” qəzeti, 03 iyun 2023-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 741)
 2. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2024-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 229)
+3. 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 fevral 2025-ci il, “Xalq” qəzeti, 22 fevral 2025-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 196)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissədə “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^2]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin 6.1.9-cu və 6.1.10-cu yarımbəndlərində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
-[^3]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta” informasiya sisteminə inteqrasiya ediləcək informasiya sistemlərinin və onlardan əldə olunması nəzərdə tutulan məlumatların Siyahısı”nın 2.10-cu bəndində “Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti” sözləri “Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin 3.2.7-ci yarımbəndinə “ASAN ödəniş” sözlərindən sonra “informasiya” sözü əlavə edilmişdir.
+[^3]: 31 may 2023-cü il tarixli 174 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin 6.1.9-cu və 6.1.10-cu yarımbəndlərində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinə” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə” sözləri ilə əvəz edilmişdir.
+[^4]: 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta” informasiya sisteminin Əsasnaməsi”nin 7.1.9-cu yarımbəndində “ASAN ödəniş” sistemi” sözləri “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları” sözləri ilə əvəz edilmişdir.
+[^5]: 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta” informasiya sisteminə inteqrasiya ediləcək informasiya sistemlərinin və onlardan əldə olunması nəzərdə tutulan məlumatların Siyahısı”nın 2.10-cu bəndində “Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti” sözləri “Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilmişdir.

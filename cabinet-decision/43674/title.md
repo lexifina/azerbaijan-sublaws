@@ -8,7 +8,7 @@ Bakı şəhəri, 20 noyabr 2019-cu il
 № 453
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 20 noyabr tarixli 453 nömrəli Qərarı ilə təsdiq edilmişdir.
 İxtira, faydalı model və sənaye nümunələrinin dövlət reyestrinə daxil edilməsi
-Q A Y D A S I
+QAYDASI
 1. Ümumi müddəalar
 1.1. “İxtira, faydalı model və sənaye nümunələrinin dövlət reyestrinə daxil edilməsi Qaydası” (bundan sonra – Qayda) “Patent haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 32-ci maddəsinin 1-ci hissəsinin ikinci abzasına uyğun olaraq hazırlanmışdır və ixtira, faydalı model və sənaye nümunələri barədə məlumatların dövlət reyestrinə daxil edilməsi, reyestrdə dəyişikliklərin aparılması və patentin dublikatının verilməsi ilə bağlı məsələləri tənzimləyir.
 1.2. Azərbaycan Respublikasının ixtira, faydalı model və sənaye nümunəsinin Dövlət reyestri (bundan sonra – Reyestr) həmin obyektlərin qeydiyyata alınması və onların qeydiyyatına aid dəyişikliklərin edilməsi barədə məlumatların daxil olduğu rəsmi sənəddir. Reyestr Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi (bundan sonra – Agentlik) tərəfindən aparılır.
@@ -60,7 +60,7 @@ Q A Y D A S I
 2.1.33. texniki səhvlərin və ya mətbəə xətalarının düzəldilməsi haqqında;
 2.1.34. Qanunun tələbləri nəzərə alınmaqla, digər dəyişikliklərin edilməsi haqqında (səbəblər göstərilməklə).
 2.2. Elektron Reyestrə məlumatlar “Vahid Giriş Sistemi”ndən (“ASAN login”) istifadə edilməklə daxil edilir.
-2.3. Patent sahibi və ya onun vərəsəsi (hüquqi varisi), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsi tələb olunan dövlət rüsumu və xidmət haqqını “ASAN ödəniş” sistemi üzərindən ödəyərək, gücləndirilmiş elektron imza ilə imzaladığı ərizə ilə məlumatları elektron sistemdə Agentliyə təqdim edir.
+2.3. Patent sahibi və ya onun vərəsəsi (hüquqi varisi), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsi tələb olunan dövlət rüsumu və xidmət haqqını “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə ödəyərək, gücləndirilmiş elektron imza ilə imzaladığı ərizə ilə məlumatları elektron sistemdə Agentliyə təqdim edir.[^1]
 2.4. Elektron Reyestrə məlumatlar bu Qaydanın 2.2-ci bəndinə uyğun olaraq, Agentliyin rəhbəri tərəfindən səlahiyyət verilmiş şəxs tərəfindən daxil edilir.
 2.5. Reyestrə məlumatlar daxil edildikdən dərhal sonra bu barədə patent sahibinə və ya onun vərəsəsinə (hüquqi varisinə), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsinə elektron sistemdə bildiriş göndərilir.
 2.6. Agentliyə göndərilən məlumatlara münasibətdə Qanunun tələblərinə əməl edilmədikdə və ya onlarda qeyri-dəqiqlik müəyyən edildikdə, onlar Reyestrə daxil edilmir və bu barədə ərizəçi elektron sistem vasitəsilə məlumatlandırılır.
@@ -72,7 +72,7 @@ Q A Y D A S I
 3. Reyestrdə dəyişikliklərin edilməsi
 3.1. Patent sahibi və ya onun vərəsəsi (hüquqi varisi), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsi ixtira, faydalı model və sənaye nümunəsinə verilən patentə münasibətdə baş vermiş bütün dəyişikliklər, o cümlədən iddiaçı olan hüquqi şəxsin adı, hüquqi ünvanı, iddiaçı olan fiziki şəxsin (iddiaçı olmayan müəllif də daxil olmaqla) soyadı, adı, atasının adı, yaşadığı və ya qeydiyyatda olduğu ünvanı, ixtira, faydalı model və sənaye nümunəsindən istifadə hüquqlarının verilməsi barədə müqavilədə edilmiş dəyişikliklər və s.) barədə məlumatları həmin dəyişiklikləri təsdiq edən sənədlərin təsdiqlənmiş surətlərini əlavə etməklə, ərizə ilə Agentliyə müraciət edir.
 3.2. Reyestrdə dəyişikliklərin edilməsi üçün “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu ödənilir. Dövlət rüsumunun ödənilməsi barədə sənəd ərizə ilə birlikdə Agentliyə təqdim edildikdən sonra 15 (on beş) iş günündən gec olmayaraq, Reyestrdə müvafiq dəyişikliklər edilir.
-3.3. Reyestrdə dəyişikliklərin edilməsi üçün tələb olunan dövlət rusumu “ASAN ödəniş” sistemi üzərindən ödənildikdən sonra Qanunun tələbləri nəzərə alınmaqla patent sahibi və ya onun vərəsəsi (hüquqi varisi), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsi elektron sistem vasitəsilə Agentliyə müraciət edə bilər. Bu halda Reyestrdə dəyişikliklərin edilməsi barədə müraciət Agentliyə daxil olduqdan sonra 3 (üç) iş günü müddətində dəyişikliklərə dair məlumatlar elektron daşıyıcıda tərtib olunan Reyestrə daxil edilir.
+3.3. Reyestrdə dəyişikliklərin edilməsi üçün tələb olunan dövlət rusumu “ASAN ödəniş” informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə ödənildikdən sonra Qanunun tələbləri nəzərə alınmaqla patent sahibi və ya onun vərəsəsi (hüquqi varisi), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsi elektron sistem vasitəsilə Agentliyə müraciət edə bilər. Bu halda Reyestrdə dəyişikliklərin edilməsi barədə müraciət Agentliyə daxil olduqdan sonra 3 (üç) iş günü müddətində dəyişikliklərə dair məlumatlar elektron daşıyıcıda tərtib olunan Reyestrə daxil edilir.
 3.4. Reyestrdə dəyişikliklərin aparılması üçün Agentliyə təqdim olunan məlumatların dürüst, dəqiq və tam olmasına görə məsuliyyət patent sahibinin və ya onun vərəsəsinin (hüquqi varisinin), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsinin üzərinə düşür.
 3.5. Patentdə aşkar edilmiş səhvlər Agentlikdə patentin yazılmasına və rəsmiləşdirilməsinə cavabdeh olan işçinin və ya ekspertizanın səhvi üzündən baş verdikdə, Reyestrdə dəyişikliklərin edilməsi üçün dövlət rüsumu ödənilmir.
 3.6. Dəyişikliklərə dair məlumatlar Reyestrə daxil edildikdən sonra 5 (beş) iş günü müddətində patent sahibinə və ya onun vərəsəsinə (hüquqi varisinə), yaxud etibarnamə üzrə səlahiyyətli nümayəndəsinə bu barədə yazılı bildiriş göndərilir.
@@ -96,3 +96,8 @@ Q A Y D A S I
 4.3. Reyestrdə aşkar edilmiş səhv məlumatın (qeydin) üstündən xətt çəkilir və bu Qaydaya uyğun yeni qeyd yazılır. Yeni qeyddə səhv hesab edilmiş məlumata (qeydə) istinad olunur.
 4.4. Reyestrin kağız və elektron daşıyıcılarındakı qeydləri arasında ziddiyyət olduqda, qanunvericilikdə ayrı qayda nəzərdə tutulmadıqda, kağız daşıyıcıda olan qeydlər əsas götürülür.
 4.5. Reyestrin aparılması ilə bağlı bu Qaydada nəzərdə tutulmayan digər məsələlər Qanuna uyğun olaraq tənzimlənir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 fevral 2025-ci il, “Xalq” qəzeti, 22 fevral 2025-ci il, № 40, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 196)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 20 fevral 2025-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İxtira, faydalı model və sənaye nümunələrinin dövlət reyestrinə daxil edilməsi Qaydası”nın 2.3-cü və 3.3-cü bəndlərində “sistemi üzərindən” sözləri “informasiya sistemi üzərindən ödəniş xidməti təchizatçıları vasitəsilə” sözləri ilə əvəz edilmişdir.
