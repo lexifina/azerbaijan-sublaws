@@ -1,4 +1,4 @@
-[^1]“Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər pozulduğu halda onların geri alınması Qaydası”nın, “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin forması”nın və “Azərbaycan Respublikasının Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişə uyğun olaraq bağlanılan illik müqavilənin forması”nın təsdiq edilməsi haqqında
+“Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər pozulduğu halda onların geri alınması Qaydası”nın, “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin forması”nın və “Azərbaycan Respublikasının Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişə uyğun olaraq bağlanılan illik müqavilənin forması”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun icrası ilə əlaqədar əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 29 dekabr tarixli 165 nömrəli Fərmanına əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər pozulduğu halda onların geri alınması Qaydası”, “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin forması” və “Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişə uyğun olaraq bağlanılan illik müqavilənin forması” təsdiq edilsin (əlavə olunur).
@@ -7,16 +7,11 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 18 iyul 2005-ci il
 № 138
-Azərbaycan Respublikası Nazirlər Kabinetinin
-18 iyul 2005-ci il tarixli 138 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
-Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən
-dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin
-Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər
-pozulduğu halda onların geri alınması
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 18 iyul tarixli 138 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər pozulduğu halda onların geri alınması
 QAYDASI
 1. Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən, dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər pozulduğu halda onların geri alınması Qaydası “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər və əlavələr edilməsi barədə” Azərbaycan Respublikası Qanununun icrası ilə əlaqədar əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2004-cü il 29 dekabr tarixli 165 nömrəli Fərmanına əsasən hazırlanmışdır.
-2. Bu şərtlər və Qayda [^2]Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarələrinin balansında olan və Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən meliorasiya və irriqasiya sistemlərinə (bundan sonra - sistemlər) şamil edilir.
+2. Bu şərtlər və Qayda Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarələrinin balansında olan və Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən meliorasiya və irriqasiya sistemlərinə (bundan sonra - sistemlər) şamil edilir.[^2]
 3. Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan sistemlər Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarələri tərəfindən “Meliorasiya və irriqasiya haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq yaradılan Sudan İstifadəedənlər
 Birliyinin uzunmüddətli (20 ildən az olmayan müddətə) istifadəsinə aşağıdakı şərtlərlə verilir:
 3.1. sistemlərin mövcud qaydalara uyğun istismarının təmin edilməsi, onlara texniki xidmət göstərilməsi, saz və işlək vəziyyətdə saxlanması;
@@ -26,7 +21,7 @@ Birliyinin uzunmüddətli (20 ildən az olmayan müddətə) istifadəsinə aşa�
 3.5. sistemlərin mütəmadi olaraq lildən və alaqdan təmizlənməsi, kanal və hidrotexniki qurğuların su mühafizə zolaqlarının istifadə rejiminə riayət edilməsi;
 3.6. sistemlərə göstərilən texniki xidmətin müvafiq qaydalara uyğun uçotunun aparılması, Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarəsinin yazılı tələbi əsasında göstərilmiş xidmətlər haqqında məlumatların ona təqdim edilməsi;
 3.7. sistemlərə verilən suyun dəyərinin və onların istismarı zamanı istifadə edilmiş elektrik enerjisi xərclərinin vaxtında ödənilməsi;
-3.8. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarəsinin yazılı icazəsi olmadan sistemlərdə və qurğularda hər hansı bir yenidənqurma işlərinin aparılmaması;
+3.8. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarəsinin razılığı olmadan sistemlərdə və qurğularda hər hansı bir yenidənqurma işlərinin aparılmaması;[^3]
 3.9. sistemlər üzərində istifadə hüququnun tam və ya qismən üçüncü şəxsə verilməməsi.
 4. Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan sistemlərin Birliyin uzunmüddətli istifadəsinə verilməsi Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarəsi ilə Sudan İstifadəedənlər Birliyi arasında bağlanılan müqavilə və inventarlaşdırma aktı əsasında həyata keçirilir. Müqavilənin və inventarlaşdırma aktının nümunəvi formaları Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti tərəfindən təsdiq edilir.
 5. Sistemlərin Birliyin uzunmüddətli istifadəsinə verilməsi məqsədilə Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarəsinin və Sudan İstifadəedənlər Birliyinin mütəxəssislərindən ibarət komissiya yaradılır.
@@ -38,13 +33,9 @@ Birliyinin uzunmüddətli (20 ildən az olmayan müddətə) istifadəsinə aşa�
 11. Sudan İstifadəedənlər Birliyinin sistemin normal istismarını təmin etmək imkanı olmadıqda Birlik bu sistemi tam və ya hissə-hissə, vaxtından əvvəl, işlək vəziyyətdə Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarəsinə qaytara bilər.
 12. Sudan İstifadəedənlər Birliyinin uzunmüddətli istifadəsinə verilmiş sistemlərin mövcud qaydalara və şərtlərə uyğun istismarına və saxlanmasına Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin yerli istismar idarəsi nəzarət edir.
 13. Tərəflər arasında yaranan mübahisələr qarşılıqlı razılıq əsasında həll edilməlidir. Tərəflər qarşılıqlı razılığa gələ bilmədikdə, mübahisələr qanunvericiliklə nəzərdə tutulmuş qaydada məhkəmədə həll olunur.
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2005-ci il 18 iyul tarixli 138 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
-[^3]Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan
-İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin forması
-Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər
-Birliyi arasında su təchizatı üzrə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 18 iyul tarixli 138 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin forması[^4]
+Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə
 S A Z İ Ş
 “___ ” _________________ 200_-cı il
 Bu saziş___________________________________________________________________________
@@ -162,87 +153,17 @@ Bank hesabı Bank hesabı
 İmzalayan şəxsin adı, İmzalayan şəxsin adı,
 vəzifəsi və imzası vəzifəsi və imzası
 M.Y. M.Y.
-Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq
-Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər
-Birliyi arasında su təchizatı üzrə sazişin formasına
-ƏLAVƏ
-1. “Sifarişçi”nin (Sudan İstifadəedənlər Birliyinin) xidmət göstərdiyi ərazi
-“Sifarişçi”nin (Sudan İstifadəedənlər Birliyinin) xidmət göstərdiyi ərazi ____________ çayından, su anbarından, __________________ magistral kanalından sugötürən ________________ irriqasiya sistemindən suvarılan, _____________________ rayonunun ___________________ kəndlərinə məxsus olan ________________ hektar suvarılan, o cümlədən drenaj olunmuş ____________ hektar torpaq sahəsidir (sxematik plan əlavə olunur).
-2. Su mənbəyi
-____________________ çayı (su anbarı, yeraltı sular və s.)
-3. Suvermə məntəqəsi
-Suvermə məntəqəsi _______________________ kanalındakı (su anbarı, boru kəməri və s.) _________________________ su buraxıcı (su bölüşdürən və s.) qurğudur.
-4. Veriləcək suyun yuxarı və aşağı hədləri
-Su mənbələrində suyun bolluğu səviyyəsinə mütənasib olaraq “Sifarişçi”yə il ərzində aşağıda göstərilən maksimum və minimum hədlər daxilində suvarma suyu veriləcək:
-Sugötürmə məntəqələri | Veriləcək suyun miqdarı min kub m | Aylar üzrə | Cəmi il ərzində min kub m
-I | II | III | IV | V | VI | VII | VIII | IX | X | XI | XII
- | yuxarı hədd
- | aşağı hədd
- | yuxarı hədd
- | aşağı hədd
-5. Bildiriş günü
-Bildiriş günü hər il yanvar ayının 30-dur.
-6. Bu əlavə tərəflər arasında razılaşdırılmış və onların səlahiyyətli şəxsləri tərəfindən imzalanmışdır.
-“Sifarişçi”nin tam adı “İcraçı”nın tam adı
-İmzalayan şəxsin adı, İmzalayan şəxsin adı,
-vəzifəsi və imzası vəzifəsi və imzası
-M.Y. M.Y.
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2005-ci il 18 iyul tarixli 138 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
-[^4]Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti
-ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişə uyğun
-olaraq bağlanılan illik müqavilənin forması
-İLLİK MÜQAVİLƏ
-“___ ” ___________________ 200___ il
-Bu müqavilə _______________________________________________________________________
-(su verən idarənin adı)
-“İcraçı” adlanan ____________________________________________________________________
-(vəzifəsi
-______________________________________________________________________________________
-adı, soyadı, atasının adı)
-______________________________________________________
-(Sudan İstifadəedənlər Birliyinin adı)
-“Sifarişçi” adlanan _________________________________________________________________
-(vəzifəsi
-______________________________________________________________________________________
-adı, soyadı, atasının adı)
-arasında bağlanılmışdır.
-Tərəflər Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin istismar idarəsi ilə birliklər arasında bağlanılan su təchizatı üzrə sazişin tələblərinə uyğun olaraq aşağıdakılar haqqında müqavilə bağlayırlar:
-1. “Sifarişçi”nin suvarılan əkin sahələrində 200___ ildə aparılacaq əkinlərin strukturu:
-Bitkilərin adı Taxıl | Əkin altında olan suvarılacaq sahələr (hektar)
-Pambıq
-Yetn bitkiləri
-Çoxillik əkmələr
-Bostan-tərəvəz
-Həyətyanı sahələr
-Cəmi:
-2. “İcraçı” “Sifarişçi”yə 200___ildə aşağıda göstərilən qrafikə uyğun olaraq su verəcəkdir.
-İlin ayları | Veriləcək suyun həcmi min kub m
-___________ayı | ___________min kub m
-___________ayı | ___________min kub m
-___________ayı | ___________min kub m
-Cəmi: | ___________min kub.m
-3. “Sifarişçi” təsdiq edilmiş tariflərə əsasən götürdüyü suya görə aşağıdakı cədvələ uyğun olaraq su haqlarını “İcraçı”ya ödəyəcəkdir:
-Su haqqının ödənilmə müddəti | Ödəniləcək vəsaitin məbləği, min manat
-İlkin ödəmə, müqavilə bağlanılan gün | Ödəniləcək ümumi vəsaitin 30 faizi məbləğində
-____________ayının 5-dək | ____________ayı ərzində götürülən suyun məbləği
-____________ayının 5-dək | ____________ayı ərzində götürülən suyun məbləği
-____________ayının 5-dək | ____________ayı ərzində götürülən suyun məbləği
-Cəmi: | _____________________
-4. Bu müqavilə Tərəflər arasında razılaşdırılmış və onların səlahiyyətli şəxsləri tərəfindən imzalanmışdır.
-“Sifarişçi”nin tam adı “İcraçı”nın tam adı
-VÖEN №-si VÖEN №-si
-Bankın adı Bankın adı
-Bank hesabı Bank hesabı
-İmzalayan şəxsin adı, İmzalayan şəxsin adı,
-vəzifəsi və imzası vəzifəsi və imzası
-M.Y. M.Y.
+ | Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin formasına ƏLAVƏ
+1. “Sifarişçi”nin (Sudan İstifadəedənlər Birliyinin) xidmət göstərdiyi ərazi “Sifarişçi”nin (Sudan İstifadəedənlər Birliyinin) xidmət göstərdiyi ərazi ____________ çayından, su anbarından, __________________ magistral kanalından sugötürən ________________ irriqasiya sistemindən suvarılan, _____________________ rayonunun ___________________ kəndlərinə məxsus olan ________________ hektar suvarılan, o cümlədən drenaj olunmuş ____________ hektar torpaq sahəsidir (sxematik plan əlavə olunur). 2. Su mənbəyi ____________________ çayı (su anbarı, yeraltı sular və s.) 3. Suvermə məntəqəsi Suvermə məntəqəsi _______________________ kanalındakı (su anbarı, boru kəməri və s.) _________________________ su buraxıcı (su bölüşdürən və s.) qurğudur. 4. Veriləcək suyun yuxarı və aşağı hədləri Su mənbələrində suyun bolluğu səviyyəsinə mütənasib olaraq “Sifarişçi”yə il ərzində aşağıda göstərilən maksimum və minimum hədlər daxilində suvarma suyu veriləcək: / Sugötürmə məntəqələri Veriləcək suyun miqdarı min kub m Aylar üzrə Cəmi il ərzində min kub m / I II III IV V VI VII VIII IX X XI XII / yuxarı hədd / aşağı hədd / yuxarı hədd / aşağı hədd 5. Bildiriş günü Bildiriş günü hər il yanvar ayının 30-dur. 6. Bu əlavə tərəflər arasında razılaşdırılmış və onların səlahiyyətli şəxsləri tərəfindən imzalanmışdır. “Sifarişçi”nin tam adı “İcraçı”nın tam adı İmzalayan şəxsin adı, İmzalayan şəxsin adı, vəzifəsi və imzası vəzifəsi və imzası M.Y. M.Y.
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 18 iyul tarixli 138 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişə uyğun olaraq bağlanılan illik müqavilənin forması İLLİK MÜQAVİLƏ[^5] “___ ” ___________________ 200___ il Bu müqavilə _______________________________________________________________________ (su verən idarənin adı) “İcraçı” adlanan ____________________________________________________________________ (vəzifəsi ______________________________________________________________________________________ adı, soyadı, atasının adı) ______________________________________________________ (Sudan İstifadəedənlər Birliyinin adı) “Sifarişçi” adlanan _________________________________________________________________ (vəzifəsi ______________________________________________________________________________________ adı, soyadı, atasının adı) arasında bağlanılmışdır. Tərəflər Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyətinin istismar idarəsi ilə birliklər arasında bağlanılan su təchizatı üzrə sazişin tələblərinə uyğun olaraq aşağıdakılar haqqında müqavilə bağlayırlar: 1. “Sifarişçi”nin suvarılan əkin sahələrində 200___ ildə aparılacaq əkinlərin strukturu: / Bitkilərin adı Taxıl Əkin altında olan suvarılacaq sahələr (hektar) / Pambıq / Yetn bitkiləri / Çoxillik əkmələr / Bostan-tərəvəz / Həyətyanı sahələr / Cəmi: 2. “İcraçı” “Sifarişçi”yə 200___ildə aşağıda göstərilən qrafikə uyğun olaraq su verəcəkdir. / İlin ayları Veriləcək suyun həcmi min kub m / / ___________ayı ___________min kub m / ___________ayı ___________min kub m / ___________ayı ___________min kub m / / / / Cəmi: ___________min kub.m 3. “Sifarişçi” təsdiq edilmiş tariflərə əsasən götürdüyü suya görə aşağıdakı cədvələ uyğun olaraq su haqlarını “İcraçı”ya ödəyəcəkdir: / Su haqqının ödənilmə müddəti Ödəniləcək vəsaitin məbləği, min manat / İlkin ödəmə, müqavilə bağlanılan gün Ödəniləcək ümumi vəsaitin 30 faizi məbləğində / ____________ayının 5-dək ____________ayı ərzində götürülən suyun məbləği / ____________ayının 5-dək ____________ayı ərzində götürülən suyun məbləği / ____________ayının 5-dək ____________ayı ərzində götürülən suyun məbləği / / / / Cəmi: _____________________ 4. Bu müqavilə Tərəflər arasında razılaşdırılmış və onların səlahiyyətli şəxsləri tərəfindən imzalanmışdır. “Sifarişçi”nin tam adı “İcraçı”nın tam adı VÖEN №-si VÖEN №-si Bankın adı Bankın adı Bank hesabı Bank hesabı İmzalayan şəxsin adı, İmzalayan şəxsin adı, vəzifəsi və imzası vəzifəsi və imzası M.Y. M.Y.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 8 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 370)
+2. 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 fevral 2025-ci il, “Azərbaycan” qəzeti, 26 fevral 2025-ci il, № 43)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında, 1-ci və 2-ci bəndlərində ismin müvafiq hallarında" Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi" sözləri ismin müvafiq hallarında "Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti" sözləri ilə əvəz edilmişdir.
 [^2]: 8 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər pozulduğu halda onların geri alınması Qaydası"nın 2-ci, 3-cü, 3.6-cı, 3.8-ci, 4-cü, 5-ci, 7-ci, 8-ci, 9-cu, 10-cu, 11-ci və 12-ci bəndlərində ismin müvafiq hallarında "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi" sözləri ismin müvafiq hallarında "Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti" sözləri ilə əvəz edilmişdir.
-[^3]: 8 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin forması"nın adında, bütün mətnində və saziş formasına əlavənin adında ismin müvafiq hallarında "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi" sözləri ismin müvafiq hallarında "Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti" sözləri ilə əvəz edilmişdir.
-[^4]: 8 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişə uyğun olaraq bağlanılan illik müqavilənin forması"nın adında və mətnində ismin müvafiq hallarında "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi" sözləri ismin müvafiq hallarında "Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti" sözləri ilə əvəz edilmişdir.
+[^3]: 21 fevral 2025-ci il tarixli 43 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sudan İstifadəedənlər Birliyinin xidmət göstərdiyi ərazidə yerləşən dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin Birliyin uzunmüddətli istifadəsinə verilməsi şərtləri və bu şərtlər pozulduğu halda onların geri alınması Qaydası”nın 3.8-ci bəndində “yazılı icazəsi” sözləri “razılığı” sözü ilə əvəz edilmişdir.
+[^4]: 8 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişin forması"nın adında, bütün mətnində və saziş formasına əlavənin adında ismin müvafiq hallarında "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi" sözləri ismin müvafiq hallarında "Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti" sözləri ilə əvəz edilmişdir.
+[^5]: 8 aprel 2006-cı il tarixli 100 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi ilə Sudan İstifadəedənlər Birliyi arasında su təchizatı üzrə sazişə uyğun olaraq bağlanılan illik müqavilənin forması"nın adında və mətnində ismin müvafiq hallarında "Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Dövlət Meliorasiya və Su Təsərrüfatı Agentliyi" sözləri ismin müvafiq hallarında "Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti" sözləri ilə əvəz edilmişdir.
