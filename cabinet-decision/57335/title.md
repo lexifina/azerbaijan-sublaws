@@ -1,4 +1,3 @@
-y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxslərinə, habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərə hazırlığın və yenidən hazırlığın keçirilməsi və qiymətləndirilmənin aparılması qaydasının, qiymətləndirmənin nəticələrinə dair sənədin forması və qiymətləndirilmənin aparılmasına görə haqqın məbləğinin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 14 iyul tarixli 973-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 2008-ci il 4 iyul tarixli 792 nömrəli, “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 23 fevral tarixli 1016-VQD nömrəli Qanununun tətbiqi və “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” 2018-ci il 17 aprel tarixli 1926 nömrəli, “Azərbaycan Yerüstü Nəqliyyat Agentliyinin fəaliyyətinin təmin edilməsi və Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin fəaliyyətinin təmin edilməsi haqqında” 2011-ci il 20 iyul tarixli 472 nömrəli, “Sumqayıt şəhərində avtomobil nəqliyyatı ilə sərnişin daşınması sahəsində idarəetmənin təkmilləşdirilməsi haqqında” 2015-ci il 7 dekabr tarixli 704 nömrəli və “Gəncə şəhərində avtomobil nəqliyyatı ilə sərnişin daşınması sahəsində idarəetmənin təkmilləşdirilməsi haqqında” 2016-cı il 25 yanvar tarixli 750 nömrəli fərmanlarında dəyişiklik edilməsi barədə” 2022-ci il 8 sentyabr tarixli 1842 nömrəli fərmanlarında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 18 avqust tarixli 2300 nömrəli Fərmanının 2.1.8-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -38,17 +37,17 @@ Bu Qayda “Avtomobil nəqliyyatı haqqında” Azərbaycan Respublikası Qanunu
 3.3.2. hazırlıq və yenidən hazırlıq keçdiyi tədris proqramı və hazırlıq materialları;
 3.3.3. sürücülük vəsiqəsinin nömrəsi, etibarlılıq müddəti və kateqoriyası (sürücülərə münasibətdə).
 3.4. Bu Qaydanın 3.2-ci bəndində nəzərdə tutulmuş məlumatlar təqdim edildikdən sonra Mərkəz tərəfindən bu Qaydanın 3.6.4-cü yarımbəndinə uyğun olaraq qiymətləndirilmənin keçirilməsi tarixinə dair elan verilir. Qiymətləndirilmə təqvim ili ərzində 4 (dörd) dəfədən çox olmamaqla keçirilir.
-3.5. Qiymətləndirilmədə iştirak etmək üçün namizəd sənəd qəbulunun həyata keçirildiyi müddət ərzində Mərkəzin internet portalı (bundan sonra - portal) vasitəsilə onlayn qeydiyyatdan keçir, Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi məbləğdə ödəniş edir və ona qeydiyyatdan keçdiyini təsdiq edən elektron bildiriş və qiymətləndirilmə qaydaları barədə məlumatların əks olunduğu yaddaş kitabçası göndərilir.
+3.5. Qiymətləndirilmədə iştirak etmək üçün namizəd sənəd qəbulunun həyata keçirildiyi müddət ərzində Mərkəzin rəsmi internet saytı vasitəsilə onlayn qeydiyyatdan keçir, Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi məbləğdə ödəniş edir və ona qeydiyyatdan keçdiyini təsdiq edən elektron bildiriş və qiymətləndirilmə qaydaları barədə məlumatların əks olunduğu yaddaş kitabçası göndərilir. [^1]
 3.6. Qiymətləndirilmənin təşkili ilə əlaqədar Mərkəz:
 3.6.1. qiymətləndirilmənin keçiriləcəyi tarixi, yeri və aparılma texnologiyasını müəyyən edir;
 3.6.2. test tapşırıqlarına dair düzgün cavabların siyahısını tərtib edir və konfidensiallığın gözlənilməsi şərtilə həmin siyahının xüsusi ayrılmış məlumat bazasında saxlanılmasını təmin edir;
 3.6.3. qiymətləndirilmədə iştirak edəcək nəzarətçiləri müəyyən edir;
 3.6.4. qiymətləndirilmənin keçirilmə tarixindən ən azı 1 (bir) ay əvvəl sənəd qəbuluna dair elan verir;
-3.6.5. qiymətləndirilmənin qrafikini internet saytı və çap mediası subyekti vasitəsilə yayır;
-3.6.6. qiymətləndirilmənin keçirilməsinə 7 (yeddi) gün qalmış namizədlərin qiymətləndirməyə buraxılış vərəqəsini portala yerləşdirir;
+3.6.5. qiymətləndirilmənin qrafikini rəsmi internet saytı və çap mediası subyekti vasitəsilə yayır; [^2]
+3.6.6. qiymətləndirilmənin keçirilməsinə 7 (yeddi) gün qalmış namizədlərin qiymətləndirməyə buraxılış vərəqəsini rəsmi internet saytına yerləşdirir; [^3]
 3.6.7. qiymətləndirilmədə iştirak edəcək hər bir namizədə şəxsi eyniləşdirmə kodu verir;
 3.6.8. qiymətləndirilmənin təşkili, keçirilməsi və nəticələri ilə əlaqədar ərizə, şikayət və təkliflərə baxır və həll edir;
-3.6.9. qiymətləndirilmənin nəticəsi haqqında məlumatları portala yerləşdirir;
+3.6.9. qiymətləndirilmənin nəticəsi haqqında məlumatları rəsmi internet saytına yerləşdirir;
 3.6.10. qiymətləndirilmənin nəticəsinin elan edildiyi gündən 15 (on beş) gün müddətində bu Qaydanın 3.16-cı bəndi ilə müəyyən edilmiş sənədi verir.
 3.7. Qiymətləndirilmə qanunçuluq, obyektivlik, bərabərlik, şəffaflıq və aşkarlıq prinsipləri əsasında keçirilir.
 3.8. Hazırlıq və ya yenidən hazırlıq keçmiş şəxslər şəxsiyyətini təsdiq edən sənədi və buraxılış vərəqəsini təqdim etməklə qiymətləndirilmədə iştirak edirlər.
@@ -229,7 +228,7 @@ Qeydlər:
 2. Sənədin çapı üçün istifadə olunmuş kağız və boya ən azı 7 (yeddi) il öz keyfiyyətini və xüsusiyyətlərini saxlamalıdır.
 3. Sənədin istehsalı üçün istifadə olunan kağızın tərkibində görünən flüoressent liflər vardır, optik cəhətdən ultrabənövşəyi şüaları buraxmır, istehsalında gilyoş, mikroçap və qabarıq çap üsullarından istifadə edilir.
 4. Sənədin verilməsinə görə əlavə ödəniş tələb edilmir.
-5. Sənəd Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən internet portalında yaradılmış sürücünün şəxsi kabinetinə yerləşdirilir.
+5. Sənəd Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən Mərkəzin rəsmi internet saytında yaradılmış sürücünün şəxsi kabinetinə yerləşdirilir. [^4]
 Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının qiymətləndirilməsinin nəticələrinə dair sənədin forması
  | Sürücünün Peşəkarlıq Səriştəsi Şəhadətnaməsi/ Certificate of Professional Competence for Driver | Azərbaycan Respublikası/ The Republic of Azerbaijan
 QR kod
@@ -243,4 +242,12 @@ Qeydlər:
 2. Sənədin çapı üçün istifadə olunmuş kağız və boya ən azı 7 (yeddi) il öz keyfiyyətini və xüsusiyyətlərini saxlamalıdır.
 3. Sənədin istehsalı üçün istifadə olunan kağızın tərkibində görünən flüoressent liflər vardır, optik cəhətdən ultrabənövşəyi şüaları buraxmır, istehsalında gilyoş, mikroçap və qabarıq çap üsullarından istifadə edilir.
 4. Sənədin verilməsinə görə əlavə ödəniş tələb edilmir.
-5. Sənəd Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən internet portalında yaradılmış sürücünün şəxsi kabinetinə yerləşdirilir.
+5. Sənəd Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən Mərkəzin rəsmi internet saytında yaradılmış sürücünün şəxsi kabinetinə yerləşdirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 fevral 2025-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 206)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxslərinə, habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərə hazırlığın və yenidən hazırlığın keçirilməsi və qiymətləndirilmənin aparılması Qaydası”nın 3.5-ci bəndində “Mərkəzin internet portalı (bundan sonra - portal)” sözləri “Mərkəzin rəsmi internet saytı” sözləri ilə əvəz edilmişdir.
+[^2]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxslərinə, habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərə hazırlığın və yenidən hazırlığın keçirilməsi və qiymətləndirilmənin aparılması Qaydası”nın 3.6.5-ci yarımbəndinə “qrafikini” sözündən sonra “rəsmi” sözü əlavə edilmişdir.
+[^3]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxslərinə, habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərə hazırlığın və yenidən hazırlığın keçirilməsi və qiymətləndirilmənin aparılması Qaydası”nın 3.6.6-cı və 3.6.9-cu yarımbəndlərində “portala” sözü “rəsmi internet saytına” sözləri ilə əvəz edilmişdir.
+[^4]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının qiymətləndirilməsinin nəticələrinə dair sənədin forması”nın “Qeydlər” hissəsinin 5-ci bəndində və “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının qiymətləndirilməsinin nəticələrinə dair sənədin forması”nın “Qeydlər” hissəsinin 5-ci bəndində “internet portalında” sözləri “Mərkəzin rəsmi internet saytında” sözləri ilə əvəz edilmişdir.

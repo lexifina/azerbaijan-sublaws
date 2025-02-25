@@ -1,4 +1,3 @@
-y lang=RU link="#0563C1" vlink="#954F72" style='tab-interval:35.4pt'>
 “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Aqrar sığorta haqqında” Azərbaycan Respublikasının 2019-cu il 27 iyun tarixli 1617-VQ nömrəli Qanununun tətbiqi və Aqrar Sığorta Fondunun yaradılması barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 19 avqust tarixli 809 nömrəli Fərmanının 2.1.4-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -50,7 +49,7 @@ QAYDASI[^1]
 3.12. Təlimi müvəffəqiyyətlə başa vurmuş şəxslərin siyahısı və bu Qaydanın 3.1.1-3.1.4-cü yarımbəndlərində nəzərdə tutulmuş sənədlər Fond tərəfindən Mərkəzə göndərilir.
 4. İmtahanın keçirilməsi
 4.1. Təlimi müvəffəqiyyətlə başa vurmuş şəxslərin siyahısı və sənədləri bu Qaydanın 3.12-ci bəndində nəzərdə tutulmuş qaydada Fond tərəfindən təqdim edildikdən sonra Mərkəz tərəfindən bu Qaydanın 2.5.4-cü yarımbəndinə uyğun olaraq sənəd qəbuluna dair elan verilir. İmtahan sənəd qəbulunun başa çatdığı gündən ən geci 1 (bir) ay müddətində keçirilməlidir.
-4.2. İmtahanda iştirak etmək üçün namizəd sənəd qəbulunun həyata keçirildiyi müddət ərzində Mərkəzin internet portalı (bundan sonra – portal) vasitəsilə onlayn qeydiyyatdan keçir və portal vasitəsilə ona qeydiyyatdan keçdiyini təsdiq edən elektron bildiriş və imtahanın qaydaları barədə məlumatların əks olunduğu yaddaş kitabçası göndərilir.
+4.2. İmtahanda iştirak etmək üçün namizəd sənəd qəbulunun həyata keçirildiyi müddət ərzində Mərkəzin rəsmi internet saytı vasitəsilə onlayn qeydiyyatdan keçir və Mərkəzin rəsmi internet saytı vasitəsilə ona qeydiyyatdan keçdiyini təsdiq edən elektron bildiriş və imtahanın qaydaları barədə məlumatların əks olunduğu yaddaş kitabçası göndərilir. [^3]
 4.3. İmtahan test tapşırıqlarından ibarətdir. Test tapşırıqlarının sayı Mərkəz tərəfindən müəyyən olunur. Test tapşırıqlarının aşağıdakı növləri vardır:
 4.3.1. qapalı tipli, yəni verilən cavab variantlarından 1 (bir) doğru cavabın müəyyənləşdirilərək qeyd edilməsi tələb olunan test tapşırıqları;
 4.3.2. açıq tipli, yəni cavab variantları verilməyən, doğru cavabın müəyyənləşdirilərək yazılı formada ifadə olunması tələb olunan test tapşırıqları.
@@ -63,7 +62,7 @@ QAYDASI[^1]
 4.8. İmtahanda müvəffəqiyyət qazanan namizədlər barədə məlumatlar Fonda təqdim olunur. İmtahanda iştirak etmiş namizədə Mərkəz tərəfindən imtahanın nəticəsi üzrə arayış verilir.
 4.9. İmtahanın nəticəsindən narazı qalan namizəd bu barədə nəticənin ona elan olunduğu vaxtdan 3 (üç) iş günü müddətində Mərkəzə müraciət edə bilər.
 4.10. Müraciətə namizədin iştirakı ilə baxılır və ona Mərkəz tərəfindən əsaslandırılmış cavab verilir. Namizədlərin imtahan nəticələrinin düzgün hesablanmadığı aşkar edildikdə, yenidən hesablama aparılır və namizədlərin imtahan nəticələri yenilənir.
-4.11. İmtahanın nəticələri haqqında məlumat portalda yerləşdirilir.
+4.11. İmtahanın nəticələri haqqında məlumat Mərkəzin rəsmi internet saytında yerləşdirilir. [^4]
 4.12. İmtahan zamanı namizədin aşağıdakı hərəkətlərə yol verməsi qadağandır:
 4.12.1. saxta və ya başqasına aid sənəd təqdim etmək, imtahana öz yerinə başqasını göndərmək və ya sərxoş vəziyyətdə gəlmək;
 4.12.2. imtahanlara mobil telefon və digər rabitə vasitələri, kalkulyator, konspekt, lüğət, cədvəl, məlumat kitabçası və digər yardımçı vasitələr gətirmək və onlardan istifadə etmək;
@@ -98,6 +97,7 @@ AQRAR SIĞORTA FƏALİYYƏTİ ÜZRƏ MÜSTƏQİL EKSPERT SERTİFİKATI № 00000
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 oktyabr 2022-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 5 oktyabr 2022-ci il, “Xalq” qəzeti, 6 oktyabr 2022-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1211)
 2. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
+3. 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 fevral 2025-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 oktyabr 2022-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası” yeni redaksiyada təsdiq edilmişdir.
@@ -180,3 +180,5 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 3.2-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     3.2. “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinə əsasən aidiyyəti dövlət orqanlarının (qurumlarının) informasiya sistemlərindən və ya ehtiyatlarından bu Qaydanın 3.1-ci bəndində qeyd olunan sənədlərdəki məlumatları əldə etmək mümkün olduqda həmin sənədlərin təqdim edilməsi tələb olunmur.
+[^3]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 4.2-ci bəndində “Mərkəzin internet portalı (bundan sonra – portal)” və “portal” sözləri “Mərkəzin rəsmi internet saytı” sözləri ilə əvəz edilmişdir.
+[^4]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 4.11-ci bəndində “portalda” sözü “Mərkəzin rəsmi internet saytında” sözləri ilə əvəz edilmişdir.
