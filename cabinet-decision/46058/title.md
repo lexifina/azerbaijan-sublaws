@@ -10,7 +10,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 “Yükgöndərən daşıma müqaviləsinin lazımınca icrası üçün yükə aid olan sənədləri və digər məlumatları daşıyıcıya təqdim etməlidir. Yükgöndərən bu məlumatların və sənədlərin olmaması və dəqiqsizliyi nəticəsində dəyən zərərin əvəzini ödəyir.”;
 3.2. 17.5-ci bəndə aşağıdakı məzmunda ikinci cümlə əlavə edilsin:
 “Nəqliyyat-ekspedisiya xidmətləri ilə əlaqədar ekspeditora qarşı yaranan tələblər üzrə iddia qaldırılması Azərbaycan Respublikasının Mülki Məcəlləsinin 861.2-ci maddəsinə uyğun həyata keçirilir.”.
-4. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 11 iyun tarixli 94 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 6, maddə 699; 2011, № 4, maddə 373; 2016, № 12, maddə 2221; 2017, № 9, maddə 1749; 2019, № 1, maddələr 158, 166, № 12, maddə 2105; 2020, № 3, maddə 371) ilə təsdiq edilmiş “Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə və qanunvericiliyə uyğun olaraq hava daşımalarına dair müqavilələrin rəsmiləşdirilməsi və sənədlərin tərtib edilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 11 iyun tarixli 94 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 6, maddə 699; 2011, № 4, maddə 373; 2016, № 12, maddə 2221; 2017, № 9, maddə 1749; 2019, № 1, maddələr 158, 166, № 12, maddə 2105; 2020, № 3, maddə 371) ilə təsdiq edilmiş “Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə və qanunvericiliyə uyğun olaraq hava daşımalarına dair müqavilələrin rəsmiləşdirilməsi və sənədlərin tərtib edilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:[^1]
 4.1. II hissənin dördüncü abzasına “sertifikatlara” sözündən sonra “, həmçinin mülkiyyət, icarə və ya istifadə hüququ ilə nəqliyyat vasitələrinə” sözləri əlavə edilsin;
 4.2. 4.6.1-ci yarımbəndə aşağıdakı məzmunda üçüncü abzas əlavə edilsin:
 “Yükgöndərən daşıma müqaviləsinin lazımınca icrası üçün yükə aid olan sənədləri və digər məlumatları aviaşirkətə (daşıyıcıya) təqdim etməlidir. Yükgöndərən bu məlumatların, sənədlərin olmaması və dəqiqsizliyi nəticəsində dəyən zərərin əvəzini ödəyir.”.
@@ -18,3 +18,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 sentyabr 2020-ci il
 № 366
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 fevral 2025-ci il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 fevral 2025-ci il, “Xalq” qəzeti, 1 mart 2025-ci il, № 46, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 191)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 fevral 2025-ci il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
