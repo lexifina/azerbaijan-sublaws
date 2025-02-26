@@ -7,5 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 24 fevral 2025-ci il
 № 46
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 yanvar 2026-cı il tarixli 25 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2026-cı il, “Xalq” qəzeti, 27 yanvar 2026-cı il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 1, maddə 95)
 
 [^1]: [*] Siyahı Qərarın əslinə əlavə olunur.
