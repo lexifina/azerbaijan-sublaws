@@ -47,7 +47,7 @@ QAYDASI
 2.1.13. uçuşların təhlükəsizliyinin təmin edilməsinə nəzarət - aviasiya fəaliyyətini həyata keçirən fiziki və hüquqi şəxslər tərəfindən uçuşların təhlükəsizliyi sahəsində beynəlxalq standartlara, tövsiyə olunan təcrübəyə, habelə aviasiya sahəsində yaranan münasibətləri tənzimləyən Azərbaycan Respublikasının digər normativ hüquqi aktlarının tələblərinə riayət olunmasının təmin edilməsi və həmin tələblərin pozulması hallarının aradan qaldırılması məqsədilə həyata keçirilən fəaliyyət.
 2.2. Bu Qaydada istifadə olunan digər anlayışlar “Aviasiya haqqında” Azərbaycan Respublikasının Qanununda və bu sahəni tənzimləyən digər normativ hüquqi aktlarda nəzərdə tutulan mənaları ifadə edir.
 3. UÇUŞLARIN TƏHLÜKƏSİZLİYİNİN TƏŞKİLİ
-3.1. Uçuşların təhlükəsizliyinin təşkilini Nazirlik və Nazirliyin yanında Dövlət Mülki Aviasiya Agentliyi (bundan sonra - Agentlik) həyata keçirirlər.
+3.1. Uçuşların təhlükəsizliyinin təşkilini Nazirlik və Nazirliyin tabeliyində Dövlət Mülki Aviasiya Agentliyi (bundan sonra - Agentlik) həyata keçirirlər.[^3]
 3.2. Uçuşların təhlükəsizliyinin təmin edilməsi sahəsində Nazirliyin vəzifələri aşağıdakılardır:
 3.2.1. dövlət tənzimləməsini, dövlət nəzarətini və əlaqələndirməni həyata keçirmək;
 3.2.2. uçuşların təhlükəsizliyinin, aviasiya təhlükəsizliyinin, habelə mülki hava gəmilərinin ətraf mühitin mühafizəsi tələblərinə uyğunluğunun təmin edilməsinə nəzarət etmək;
@@ -112,7 +112,7 @@ NƏZARƏT
 5.5. Plan üzrə (növbəti) müfəttiş yoxlaması ildə bir dəfə yoxlamanın müddəti, yeri və yoxlamanın keçiriləcəyi sahələr göstərilməklə Agentliyin xidmət təminatçıları ilə razılaşdırmaqla təsdiq etdiyi illik plan əsasında həyata keçirilir.
 5.6. Plandankənar (növbədənkənar) müfəttiş yoxlaması aşağıdakı hallarda həyata keçirilir:
 5.6.1. sonuncu müfəttiş yoxlaması zamanı aşkar edilmiş pozuntuların və onların nəticələrinin aradan qaldırıldığı barədə xidmət təminatçısı Agentliyə məlumat vermədikdə və ya verilmiş məlumatın yanlış olduğu müəyyən edildikdə;
-5.6.2. uçuşların təhlükəsizliyinə təhdid yarada biləcək halların olması barədə fiziki və hüquqi şəxslərdən, dövlət və yerli özünüidarəetmə orqanlarından yoxlayıcı orqana konkret faktlara əsaslanan rəsmi müraciətlər (məlumatlar) daxil olduqda, habelə kütləvi informasiya vasitələrində məlumatlar yayıldıqda; [^3]
+5.6.2. uçuşların təhlükəsizliyinə təhdid yarada biləcək halların olması barədə fiziki və hüquqi şəxslərdən, dövlət və yerli özünüidarəetmə orqanlarından yoxlayıcı orqana konkret faktlara əsaslanan rəsmi müraciətlər (məlumatlar) daxil olduqda, habelə kütləvi informasiya vasitələrində məlumatlar yayıldıqda; [^4]
 5.6.3. xidmət təminatçısının müraciəti əsasında.
 5.7. Müfəttiş yoxlamalarının nəticələrinə dair, o cümlədən aşkar edilmiş pozuntular və nöqsanlar barədə hesabat hazırlanır, Agentliyə və yoxlamanın aparıldığı xidmət təminatçısına təqdim edilir.
 5.8. Müfəttiş yoxlaması zamanı aşkar edilmiş pozuntuların və uçuş təhlükəsizliyinə təsir edə biləcək nöqsanların müəyyən edilmiş müddətdə aradan qaldırılması üçün müfəttiş xidmət təminatçısına müvafiq göstəriş verir.
@@ -150,7 +150,7 @@ NƏZARƏT
 6.5.1. avadanlığın konstruksiyasına və layihəndirməsinə dair tələblər;
 6.5.2. personalın fəaliyyəti üçün məhdudiyyətlər (fizioloji və psixoloji vəziyyəti, qavrama qabiliyyəti);
 6.5.3. istismar təcrübəsi və bu sahədə müvafiq prosedurlar, o cümlədən həmin prosedurların rəsmiləşdirilməsi sənədləri və müfəttişin yoxlama vərəqələri;
-6.5.4. məlumatlandırma sisteminin vəziyyəti, o cümlədən mediadan və digər informasiya-kommunikasiya texnologiyalarından istifadə etməklə məlumatların toplanması və təhlili vəziyyəti;[^4]
+6.5.4. məlumatlandırma sisteminin vəziyyəti, o cümlədən mediadan və digər informasiya-kommunikasiya texnologiyalarından istifadə etməklə məlumatların toplanması və təhlili vəziyyəti;[^5]
 6.5.5. təşkilati amillər (xidmət təminatçısının personalın işə qəbulu sahəsində siyasəti, personalın hazırlıq səviyyəsi və uçuşların təhlükəsizliyinin təmin edilməsi ilə bağlı digər təşkilati amillər);
 6.5.6. istismar sahəsinə dair amillər (ətraf mühitə və insan sağlamlığına mənfi təsir edən vibrasiya, səs-küy və digər zərərli fiziki amillər, istismar sahələrinin işıqlandırılması və zəruri avadanlıqla təmin edilməsi, habelə personalın xüsusi geyimlə təchiz edilməsi səviyyəsi);
 6.5.7. uçuşların təhlükəsizliyi sahəsində qaydaların yerinə yetirilməsinin təmin edilməsi, avadanlığın sertifikatlaşdırılması, personalın attestasiyası və sair nəzarət amilləri;
@@ -264,8 +264,8 @@ Dövlət Proqramının müddəaları Azərbaycan Respublikasında mülki aviasiy
 4.2. Milli qanunvericilik aktları:
 4.2.1. Azərbaycan Respublikasının Konstitusiyası;
 4.2.2. “Aviasiya haqqında” Azərbaycan Respublikasının Qanunu;
-4.2.3. “Azərbaycan Respublikasında rəqəmsal inkişaf və nəqliyyat sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı; [^5]
-4.2.4. “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 22 may tarixli 90 nömrəli Fərmanı;[^6]
+4.2.3. “Azərbaycan Respublikasında rəqəmsal inkişaf və nəqliyyat sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 yanvar tarixli 1785 nömrəli Fərmanı; [^6]
+4.2.4. Azərbaycan Respublikası Prezidentinin 2025-ci il 21 fevral tarixli 341 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxsin Nizamnaməsi;[^7]
 4.2.5. “Azərbaycan Respublikasının “Mülki aviasiya haqqında” Beynəlxalq Konvensiyaya qoşulması haqqında” Azərbaycan Respublikası Milli Məclisinin qərarı;
 4.2.6. Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 22 mart tarixli 87 nömrəli qərarı ilə təsdiq edilmiş “Aviasiya qəzasının və insidentinin araşdırılması üzrə işlərin maliyyələşdirilməsi Qaydası”;
 4.2.7. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 sentyabr tarixli 219 nömrəli qərarı ilə təsdiq edilmiş “Aviasiya qəzası və ya insidenti barədə məlumatın verilməsi Qaydası”;
@@ -309,7 +309,7 @@ dövlətin vəzifələri
 3. uçuşların təhlükəsizliyi ilə bağlı məlumat və təcrübə mübadiləsi.
 8. Dövlət Proqramının maliyyə təminatı
 8.1. Uçuşların təhlükəsizliyinin təmin edilməsi xərclərinin Azərbaycan Respublikasının qanunlarına, beynəlxalq qayda və təcrübəyə uyğun olaraq aşağıdakı mənbələr hesabına maliyyələşdirilməsi nəzərdə tutulur:
-8.1.1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üçün müvafiq il üzrə dövlət büdcəsində nəzərdə tutulmuş vəsait; [^7]
+8.1.1. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üçün müvafiq il üzrə dövlət büdcəsində nəzərdə tutulmuş vəsait; [^8]
 8.1.2. yerli və xarici investisiyalar;
 8.1.3. beynəlxalq təşkilatların və xarici dövlətlərin maliyyə vəsaiti;
 8.1.4. büdcədənkənar fondlar;
@@ -360,8 +360,12 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
 [^2]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 1.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^3]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 5.6.2-ci yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
-[^4]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 6.5.4-cü yarımbəndində “kütləvi informasiya vasitələrindən” sözləri “mediadan” sözü ilə əvəz edilmişdir.
-[^5]: 3 sentyabr 2022-ci il tarixli 1839 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 4.2.3-cü yarımbəndində “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^6]: 5 avqust 2023-cü il tarixli 2292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 4.2.4-cü yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyi və Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında əsasnamələrin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında Əsasnamə”nin” sözləri ilə əvəz edilmişdir.
-[^7]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 8.1.1-ci, 10.2.2-ci, 10.3.1-ci və 10.4.5-ci yarımbəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^3]: 11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 3.1-ci bəndində “yanında” sözü “tabeliyində” sözü ilə əvəz edilmişdir.
+[^4]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 5.6.2-ci yarımbəndində “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^5]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinin təmin edilməsi Qaydası”nın 6.5.4-cü yarımbəndində “kütləvi informasiya vasitələrindən” sözləri “mediadan” sözü ilə əvəz edilmişdir.
+[^6]: 3 sentyabr 2022-ci il tarixli 1839 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 4.2.3-cü yarımbəndində “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^7]: 5 avqust 2023-cü il tarixli 2292 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 4.2.4-cü yarımbəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyi və Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında əsasnamələrin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında Əsasnamə”nin” sözləri ilə əvəz edilmişdir.
+    11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 4.2.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.2.4. “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 22 may tarixli 90 nömrəli Fərmanı;
+[^8]: 31 may 2022-ci il tarixli 1695 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Uçuşların təhlükəsizliyinə dair Dövlət Proqramı”nın 8.1.1-ci, 10.2.2-ci, 10.3.1-ci və 10.4.5-ci yarımbəndlərində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
