@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “AYNA” informasiya sistemi haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 30 dekabr tarixli 1956 nömrəli Fərmanının icrası ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “AYNA” informasiya sistemi haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2022-ci il 30 dekabr tarixli 1956 nömrəli Fərmanının 4-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -42,7 +43,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Taxoqraf kartlarının verilməsi üçün elektron qaydada müraciətlərin qəbulu Azərbaycan Respublikası Prezidentinin 2022-ci il 30 dekabr tarixli 1956 nömrəli Fərmanı ilə təsdiq edilmiş “AYNA” informasiya sistemi haqqında Əsasnamə”yə uyğun olaraq “AYNA” informasiya sistemi vasitəsilə də həyata keçirilir.”;
 14.3. aşağıdakı məzmunda 9.18-ci bənd əlavə edilsin:
 “9.18. Taxoqraf kartlarının qeydiyyatı və onların verildiyi şəxslərin uçotunun aparılması Azərbaycan Respublikası Prezidentinin 2022-ci il 30 dekabr tarixli 1956 nömrəli Fərmanı ilə təsdiq edilmiş “AYNA” informasiya sistemi haqqında Əsasnamə”yə uyğun olaraq “AYNA” informasiya sistemi vasitəsilə təmin edilir və onlar barədə məlumatlar informasiya sisteminə daxil edilir.”.
-15. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 8 iyul tarixli 247 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 7, maddə 977 (Cild I) ilə təsdiq edilmiş 1 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin (şəxslərinin), habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının keçirilməsi Qaydası”nın 3.8-ci bəndi aşağıdakı redaksiyada verilsin:
+15. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 8 iyul tarixli 247 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 7, maddə 977 (Cild I) ilə təsdiq edilmiş 1 nömrəli əlavə - “Avtomobil nəqliyyatı ilə beynəlxalq sərnişin və yük daşımaları fəaliyyətinin operatorunun məsul şəxsinin (şəxslərinin), habelə beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin peşəkarlıq səriştəsinə dair hazırlığının və yenidən hazırlığının keçirilməsi Qaydası”nın 3.8-ci bəndi aşağıdakı redaksiyada verilsin:[^1]
 “3.8. Hazırlıq və yenidən hazırlıq keçmiş operatorun məsul şəxsi (məsul şəxsləri), həmçinin beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülər və onlara verilmiş şəhadətnamələr barədə məlumatlar Azərbaycan Respublikası Prezidentinin 2022-ci il 30 dekabr tarixli 1956 nömrəli Fərmanı ilə təsdiq edilmiş “AYNA” informasiya sistemi haqqında Əsasnamə”yə uyğun olaraq “AYNA” informasiya sisteminə daxil edilir. Hazırlıq və yenidən hazırlıq keçmiş operatorun məsul şəxsinin (məsul şəxslərinin), həmçinin beynəlxalq sərnişin və yük daşımalarını həyata keçirən sürücülərin və onlara verilmiş şəhadətnamələrin uçotu “AYNA” informasiya sistemi vasitəsilə təmin edilir.”.
 16. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 29 oktyabr tarixli 428 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020, № 10, maddə 1316 (Cild I) ilə təsdiq edilmiş “Dövlət informasiya sistemlərinin və ehtiyatlarının “Hökumət buludu”na Keçid Planı”nın 6-cı hissəsinə aşağıdakı məzmunda 95-ci sətir əlavə edilsin:
 95. | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi
@@ -52,3 +53,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 25 yanvar 2024-cü il
 № 44
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 mart 2025-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2025-ci il, “Xalq” qəzeti, 18 mart 2025-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 282)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 mart 2025-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 15-ci bənd ləğv edilmişdir.
