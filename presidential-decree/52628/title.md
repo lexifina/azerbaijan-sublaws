@@ -18,9 +18,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 oktyabr 2022-ci il
-№1862
+№ 1862
  | Azərbaycan Respublikası Prezidentinin 2022-ci il 21 oktyabr tarixli 1862 nömrəli Fərmanı ilə təsdiq edilmişdir
-İnnovasiya və Rəqəmsal İnkişaf Agentliyinin NİZAMNAMƏSİ
+İnnovasiya və Rəqəmsal İnkişaf Agentliyinin
+NİZAMNAMƏSİ
 1. Ümumi müddəalar
 1.1. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra – Nazirlik) tabeliyində İnnovasiya və Rəqəmsal İnkişaf Agentliyi (bundan sonra – Agentlik) rəqəmsal inkişaf sahəsində fəaliyyətin təşkili, əlaqələndirilməsi, həyata keçirilməsi (o cümlədən nəzarət və tənzimləmə), habelə yüksək texnologiyalar, nüvə elmləri, nüvə texnologiyaları və nüvə energetikası sahəsində kompleks tədbirlərin və innovasiya fəaliyyətinin həyata keçirilməsi, eləcə də fiziki və hüquqi şəxslərə müasir texnologiyaların və texnoloji həllərin əldə olunmasında yardım göstərilməsi, innovasiyayönümlü elmi tədqiqatların və innovativ layihələrin (həmçinin startapların) təşviqi, onlara maliyyə dəstəyi göstərilməsi və innovasiya təşəbbüskarlığının təbliği sahəsində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir.
 1.2. Agentlik öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Azərbaycan Respublikasının qanunlarını, bu Nizamnaməni, Azərbaycan Respublikası Prezidentinin digər fərmanlarını, həmçinin sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, həmçinin digər normativ hüquqi aktları, o cümlədən Nazirliyin qərar, əmr və sərəncamlarını rəhbər tutur.
@@ -176,7 +177,7 @@ Bakı şəhəri, 21 oktyabr 2022-ci il
 5.1. Agentliyin nizamnamə fondunun məbləği 6 783 392 (altı milyon yeddi yüz səksən üç min üç yüz doxsan iki) manatdır.[^1]
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi digər əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, kreditlərdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
-5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir.
+5.4. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəliklərinin və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin sərəncamında qalan vəsaitdən Nazirlik əməkdaşlarının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^2]
 5.5. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Nazirliyin qərarı ilə dövlət büdcəsinə köçürülür.
 5.6. Agentliyin məhsullarının (malların, işlərin, xidmətlərin) qiymətləri dövlət tərəfindən tənzimlənən qiymətlərə (tariflərə) aid deyildir.
 6. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
@@ -191,6 +192,8 @@ Bakı şəhəri, 21 oktyabr 2022-ci il
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 iyul 2023-cü il tarixli 2259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2023-cü il, “Xalq” qəzeti, 30 iyul 2023-cü il, № 159, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 984)
+2. 13 mart 2025-ci il tarixli 351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2025-ci il, “Xalq” qəzeti, 14 mart 2025-ci il, № 56, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 227)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 iyul 2023-cü il tarixli 2259 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnnovasiya və Rəqəmsal İnkişaf Agentliyinin Nizamnaməsi”nin 5.1-ci bəndində “6 778 392 (altı milyon yeddi yüz yetmiş səkkiz min üç yüz doxsan iki)” sözləri “6 783 392 (altı milyon yeddi yüz səksən üç min üç yüz doxsan iki)” sözləri ilə əvəz edilmişdir.
+[^2]: 13 mart 2025-ci il tarixli 351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnnovasiya və Rəqəmsal İnkişaf Agentliyinin Nizamnaməsi”nin 5.4-cü bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
