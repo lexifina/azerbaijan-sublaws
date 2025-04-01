@@ -170,14 +170,12 @@ Hazırda işlədiyi orqanda iş stajı ______________ il _______________________
 9. Ailə tərkibi (ata, ana, qardaşlar, bacılar, arvad (ər), uşaqlar, qayınata, qayına- na, qayınlar, baldızlar)
 / Qohumluq dərəcəsi Soyadı, adı, atasının adı Doğulduğu il / / / / / /
 HƏRBİ QEYDİYYAT BARƏDƏ MƏLUMAT
-Qeydiyyat qrupu _________________________________ | Hərbi qeydiyyat üzrə Səfərbərlik və Hərbi
-Qeydiyyat kateqoriyası ___________________________ | Xidmətə Çağırış üzrə Dövlət Xidmətinin
-Hərbi rütbə _____________________________________ | yerli baş idarə, idarə, şöbə və ya bölməsinin adı_________________[^8]
-Heyət __________________________________________ | Hərbi qeydiyyata alındığı tarix ______________________
-Hərbi uçot ixtisası _______________________________ | Ümumi (komanda nömrəsi) _________________________
-Hərbi xidmətə yararlıq ___________________________ | Xüsusi ____________________________________________
- | Hərbi vəzifəli olmaması barədə qeyd _________________
- | __________________________________________________
+Qeydiyyat qrupu ________________________________ | Hərbi qeydiyyata alındığı dövlət orqanının adı_________[^8]
+Qeydiyyat kateqoriyası ___________________________ | Hərbi qeydiyyata alındığı tarix ____________________
+Hərbi rütbə _____________________________________ | Ümumi (komanda nömrəsi) _______________________
+Heyət __________________________________________ | Xüsusi __________________________________________
+Hərbi uçot ixtisası _______________________________ | Hərbi vəzifəli olmaması barədə qeyd _______________
+Hərbi xidmətə yararlıq ___________________________ | _________________________________________________
 TƏYİNEDİLMƏ VƏ YERDƏYİŞMƏ
 / Tarix (gün, ay, il) Sənədin nömrəsi Struktur bölmə Vəzifə Əsas / / / / /
  | Arxa tərəf
@@ -213,6 +211,7 @@ Verildiyi tarix | Kimə | İmza | Telefon nömrəsi | Qaytarıldığı tarix
 4. 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 aprel 2022-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 323)
 5. 18 noyabr 2023-cü il tarixli 2360 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2023-cü il, “Xalq” qəzeti, 19 noyabr 2023-cü il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1514)
 6. 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2024-cü il, “Azərbaycan” qəzeti, 13 avqust 2024-cü il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 943)
+7. 1 aprel 2025-ci il tarixli 358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 aprel 2025-ci il, “Azərbaycan” qəzeti, 2 aprel 2025-ci il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 325)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”nın 2.3.5-ci yarımbəndi yeni redaksiyada verilmişdir.
@@ -226,3 +225,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     18 noyabr 2023-cü il tarixli 2360 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 2 nömrəli əlavə – “Kadrlar uçotunun şəxsi vərəqəsi”nin “Dövlət sosial sığorta sistemində sosial sığorta nömrəniz (SSN)” sətrində “Dövlət sosial sığorta sistemində sosial” sözləri “Sosial” sözü ilə əvəz edilmişdir.
 [^7]: 29 noyabr 2019-cu il tarixli 871 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Ümumi məlumat” hissəsinin 5-ci bəndindən “ilk” sözü çıxarılmışdır.
 [^8]: 13 aprel 2022-ci il tarixli 1662 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Hərbi qeydiyyat barədə məlumat” hissəsinə “yerli” sözündən sonra “baş idarə,” sözləri əlavə edilmişdir.
+    1 aprel 2025-ci il tarixli 358 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Dövlət qulluqçusunun şəxsi işinin aparılması Qaydaları”na 4 nömrəli əlavə – “Dövlət qulluqçusunun şəxsi vərəqəsi”nin “Hərbi qeydiyyat barədə məlumat” hissəsində “qeydiyyat üzrə Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin yerli baş idarə, idarə, şöbə və ya bölməsinin” sözləri “qeydiyyata alındığı dövlət orqanının” sözləri ilə əvəz edilmişdir.
