@@ -18,4 +18,9 @@ SİYAHISI
 8. Tikintidə Qiymətqoyma Mərkəzi.
 9. “Sedam” Məhdud Məsuliyyətli Cəmiyyəti.
 10. “Nəqliyyat Servis FH” Məhdud Məsuliyyətli Cəmiyyəti.
-11. “Hidrotex” Məhdud Məsuliyyətli Cəmiyyəti.
+11. “Hidrotex” Məhdud Məsuliyyətli Cəmiyyəti.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 384)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 9-cu və 11-ci bəndləri ləğv edilmişdir.

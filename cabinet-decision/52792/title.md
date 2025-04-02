@@ -48,7 +48,7 @@ NİZAMNAMƏSİ
 3.1.17. mürəkkəb mühəndis-geoloji şərait mövcud olduqda, kompleks qiymətləndirmə sxeminə əlavə edilməsi nəzərdə tutulan mühəndis-geoloji və hidrogeoloji xəritələrin, mikroseysmik rayonlaşdırma xəritələrinin hazırlanmasında iştirak etmək;
 3.1.18. kəşf edilmiş faydalı qazıntı və proqnoz ehtiyatlarının hesabatlarını hazırlamaq və Dövlət Geoloji İnformasiya Fonduna təqdim etmək;
 3.1.19. yerin təkində baş verən dəyişikliklərin, o cümlədən ekzogen geoloji proseslərin hidrogeoloji müşahidələrini aparmaq;
-3.1.20. yeraltı su obyektlərinin monitorinqini, habelə yeraltı suların istismar ehtiyatlarını müəyyən etməklə dövlət uçotunun aparılmasında iştirak etmək;
+3.1.20. Nazirliyin razılığı ilə aidiyyəti dövlət orqanı (qurumu) ilə birlikdə yeraltı su obyektlərinin monitorinqinin, habelə yeraltı suların istismar ehtiyatlarını müəyyən etməklə dövlət uçotunun aparılmasında iştirak etmək;[^2]
 3.1.21. müvafiq sahənin inkişafı məqsədilə investisiyaların cəlb olunması üçün tədbirlər görmək;
 3.1.22. peşəkar mütəxəssislər üçün müvafiq sahənin cəlbediciliyinin artırılması məqsədilə tədbirlər görmək;
 3.1.23. ölkədə özəl geoloji kəşfiyyat bazarının inkişafını təşviq etmək;
@@ -136,7 +136,7 @@ NİZAMNAMƏSİ
 5.2. Agentliyin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, həmçinin dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə olunmuş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Agentlik öz əmlakından yalnız bu Nizamnamə ilə müəyyən olunmuş məqsədlərə uyğun istifadə edir. Agentlik balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
 5.4. Agentliyin mənfəəti bu Nizamnamədə nəzərdə tutulmayan məqsədlər üçün yalnız Nazirliyin qərarı ilə dövlət büdcəsinə köçürülür.
-5.5. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin sərəncamında qalan vəsaitdən Nazirliyin əməkdaş-larının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^2]
+5.5. Agentlik qanunda nəzərdə tutulmuş vergiləri və digər məcburi ödənişləri ödədikdən sonra Agentliyin, onun idarə, filial, nümayəndəlik və təsərrüfat cəmiyyətlərinin, habelə tabeliyindəki digər qurumların fəaliyyətindən əldə edilmiş vəsait üzərində müstəqil sərəncam vermək hüququna malikdir. Agentliyin sərəncamında qalan vəsaitdən Nazirliyin əməkdaş-larının vəzifə maaşlarına əlavə və mükafatların verilməsi üçün ayırmalar nəzərdə tutulur.[^3]
 5.6. Agentliyin məhsullarının (malların, işlərin, xidmətlərin) qiymətləri tənzimlənməyən qiymətlərə (tariflərə) aiddir.
 6. Agentliyin fəaliyyətinə nəzarətin forması və əhatə dairəsi
 6.1. Agentliyin fəaliyyətinə nəzarəti Nazirlik, həmçinin bu Nizamnamə ilə müəyyən edilmiş qaydada İdarə Heyəti həyata keçirirlər.
@@ -151,7 +151,11 @@ Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prez
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 mart 2024-cü il, “Xalq” qəzeti, 7 mart 2024-cü il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 294)
 2. 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 aprel 2024-cü il, “Xalq” qəzeti, 7 aprel 2024-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 455)
+3. 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 384)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 mart 2024-cü il tarixli 116 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
-[^2]: 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geoloji Kəşfiyyat Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin 5.5-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
+[^2]: 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geoloji Kəşfiyyat Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin 3.1.20-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    3.1.20. yeraltı su obyektlərinin monitorinqini, habelə yeraltı suların istismar ehtiyatlarını müəyyən etməklə dövlət uçotunun aparılmasında iştirak etmək;
+[^3]: 5 aprel 2024-cü il tarixli 203 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Geoloji Kəşfiyyat Agentliyi” publik hüquqi şəxsin Nizamnaməsi”nin 5.5-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.

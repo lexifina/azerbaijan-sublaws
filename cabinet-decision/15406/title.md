@@ -18,8 +18,8 @@ Bakı şəhəri, 3 mart 1992-ci il
 1. Bu Qaydalar ətraf mühitin mühafizəsi sahəsində normativ hüquqi aktlara uyğun olaraq hazırlanmışdır.[^7]
 2. Bu Qaydalar təbiətdən istifadənin ödənişli olmasının, ətraf mühitə zərərli maddələr atılması (axıdılması, yerləşdirilməsi) üçün iqtisadi tənzimləmə üsullarının əsas prinsiplərini müəyyən edir.[^8]
 3. Bu Qaydalar Azərbaycan Respublikasının bütün ərazisində və Xəzər dənizi akvatoriyasının ona bitişik sahəsində hüquqi şəxslər, sahibkarlıq fəaliyyətini hüquqi şəxs yaratmadan həyata keçirən fiziki şəxslər (xarici istifadəçilər də daxil olmaqla), dövlət, qeyri-dövlət təşkilatları, daimi və müvəqqəti, ilkin və təkrar istifadəçilərə şamil olunur.[^9]
-4. Ətraf mühitə zərərli maddələrin atılmasına (axıdılmasına, yerləşdirilməsinə) görə ödəniş normativlərini Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tətbiq edir.[^10]
-5. Təbiətdən istifadəçilər üçün müvafiq müddətə çirkləndirici maddələrin ətraf mühitə atılmasının (axıdılmasının) və tullantılarının yerləşdirilməsinin yol verilən həcmləri Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən qoyulan limitlərlə müəyyənləşdirilir.[^11]
+4. Atmosfer havasına zərərli maddələrin atılmasına və tullantıların ətraf mühitdə yerləşdirilməsinə görə ödəniş normativlərini Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, su obyektlərinə zərərli maddələrin axıdılmasına görə ödəniş normativlərini Azərbaycan Dövlət Su Ehtiyatları Agentliyi tətbiq edir;[^10]
+5. Təbiətdən istifadəçilər üçün müvafiq müddətə çirkləndirici maddələrin ətraf mühitə atılmasının və tullantılarının yerləşdirilməsinin yol verilən həcmləri Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, su obyektlərinə çirkləndirici maddələrin axıdılmasının yol verilən həcmləri Azərbaycan Dövlət Su Ehtiyatları Agentliyi tərəfindən qoyulan limitlərlə müəyyənləşdirilir.[^11]
 6. Ətraf mühitin çirkləndirilməsinə görə ödənişlərə aşağıdakılar daxildir:[^12]
 - çirkləndirici maddələrin müəyyən olunmuş limitlər (normativlər) çərçivəsində atılmasına (axıdılmasına) görə ödənişlər;
 - çirkləndirici maddələrin müəyyən olunmuş limitlərdən (normativlərdən) artıq atılmasına (axıdılmasına) görə ödənişlər.[^13]
@@ -48,7 +48,7 @@ Həmin qayda təbiət istifadəçilərinin çirkləndirici maddələrin ətraf m
 17. Təbii mühitə atılan (axıdılan, yerləşdirilən) normaya uyğun və normadan yuxarı çirkləndirici maddələrə görə ödəmələr təbiəti mühafizə ehtiyat fonduna yönəldilir və ondan fond haqqında əsasnaməyə uyğun surətdə istifadə edilir.[^26]
 Təbiətdən istifadəçilər vəsaiti atılan çirkləndirici maddələrin gözlənilən və ya faktik kütləsi nəzərə alınmaqla hər ayın 10-dan gec olmayaraq ödəyirlər.[^27]
 Ödəmə vəsaitlərini vaxtında keçirməyənlərdən hər gecikdirilən gün üçün ödənişin 0,1 faizi miqdarında qədər cərimə tutulur.
-Təbiətdən istifadəçilər ödənişləri 2 ay ardıcıl olaraq ödəmədikdə, Ekologiya və Təbii Sərvətlər Nazirliyi məhkəməyə müraciət edir.[^28]
+Təbiətdən istifadəçilər ödənişləri 2 ay ardıcıl olaraq ödəmədikdə, bu Qaydaların 4-cü hissəsinə müvafiq olaraq Ekologiya və Təbii Sərvətlər Nazirliyi və ya Azərbaycan Dövlət Su Ehtiyatları Agentliyi məhkəməyə müraciət edirlər.[^28]
 18. Çirkabları kommunal kanalizasiya sistemləri vasitəsi ilə axıdan müəssisə və təşkilatlardan alınan ödəmələr su kəməri-kanalizasiya təsərrüfatı müəssisələrinin hesabına keçirilir və şəhərə su verilməsi işlərində istifadə olunan texnika və texnologiyanın təkmilləşməsinə sərf olunur.
 19. Çirkləndirici maddələrin ətraf mühitə atılmasına (axıdılmasına, yerləşdirilməsinə və s.) görə ödənişlər təbiətdən istifadəçilərin ətraf mühitin qorunması ilə bağlı tədbirləri yerinə yetirməkdən, təbii resurslardan (ehtiyatlardan) səmərəli istifadə etməkdən və ətraf mühitin mühafizəsi sahəsində qanunvericiliyə riayət etməkdən azad etmir.[^29]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 3 mart tarixli 122 nömrəli qərarına 1 nömrəli əlavə[^30]
@@ -301,6 +301,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 8. 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 29 mart 2022-ci il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 272)
 9. 17 avqust 2022-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 19 avqust 2022-ci il, “Xalq” qəzeti, 20 avqust 2022-ci il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 995)
 10. 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyun 2024-cü il, “Xalq” qəzeti, 22 iyun 2024-cü il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 724)
+11. 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 384)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 17 avqust 2022-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adı yeni redaksiyada verilmişdir.
@@ -327,9 +328,15 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     4. Təbii ehtiyatlardan istifadəyə və ətraf mühitə zərərli maddələrin atılmasına (axıdılmasına, yerləşdirilməsinə) görə ödəmələr təbiətdən istifadə edənlərdən təbii ehtiyatların istifadəsinə razılıq verən müvafiq orqanlar tərəfindən alınır.
     Müvafiq icazə olmadan təbii ehtiyatlar istifadə üçün cəlb edildikdə və ya təbii mühitə təsir göstərildikdə, Azərbaycan Respublikasının qanunvericiliyi ilə reqlamentləşdirilən iqtisadi tənbehlər tətbiq edilir.
+    1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin çirkləndirilməsinə görə ödənişlərin tətbiqi Qaydaları”nın 4-cü hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    4. Ətraf mühitə zərərli maddələrin atılmasına (axıdılmasına, yerləşdirilməsinə) görə ödəniş normativlərini Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tətbiq edir.
 [^11]: 17 avqust 2022-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii ehtiyatlara görə haqq və təbii mühitə atılan zərərli maddələrə görə ödəmələr alınması və bu ödəmələrdən istifadə Qaydaları”nın 5-ci hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5. Konkret təbiət istifadəçiləri üçün müvafiq müddətə təbii ehtiyatlardan istifadənin (onların çıxarılmasının), habelə çirkləndirici maddələrin ətraf mühitə atılmasının (axıdılmasının) və tullantılarının yerləşdirilməsinin yol verilən (müvəqqəti razılaşdırılan) həcmləri respublikanın xüsusi səlahiyyətli orqanlarının qoyduğu təbiətdən istifadə limitləri ilə müəyyənləşdirilir.
+    1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin çirkləndirilməsinə görə ödənişlərin tətbiqi Qaydaları”nın 5-ci hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    5. Təbiətdən istifadəçilər üçün müvafiq müddətə çirkləndirici maddələrin ətraf mühitə atılmasının (axıdılmasının) və tullantılarının yerləşdirilməsinin yol verilən həcmləri Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən qoyulan limitlərlə müəyyənləşdirilir.
 [^12]: 17 avqust 2022-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii ehtiyatlara görə haqq və təbii mühitə atılan zərərli maddələrə görə ödəmələr alınması və bu ödəmələrdən istifadə Qaydaları”nın 6-cı hissəsinin birinci abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Çirkləndirici maddələrin atılmasına (axıdılmasına) görə ödəmələrə daxildir:
@@ -356,6 +363,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^28]: 17 avqust 2022-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii ehtiyatlara görə haqq və təbii mühitə atılan zərərli maddələrə görə ödəmələr alınması və bu ödəmələrdən istifadə Qaydaları”nın 17-ci hissəsinin dördüncü abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Təbiət istifadəçiləri ödəmələri verməkdən boyun qaçırdıqda, təbiəti mühafizəyə nəzarət edən yerli orqanların ixtiyarı var ki, arbitraj məhkəməsi və ya xalq məhkəməsi vasitəsilə müvafiq məbləği və penyanı məcburi qaydada almağı tələb etsinlər.
+    1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ətraf mühitin çirkləndirilməsinə görə ödənişlərin tətbiqi Qaydaları”nın 17-ci hissəsinin dördüncü abzasında “Ekologiya və Təbii Sərvətlər Nazirliyi məhkəməyə müraciət edir” sözləri “bu Qaydaların 4-cü hissəsinə müvafiq olaraq Ekologiya və Təbii Sərvətlər Nazirliyi və ya Azərbaycan Dövlət Su Ehtiyatları Agentliyi məhkəməyə müraciət edirlər” sözləri ilə əvəz edilmişdir.
 [^29]: 17 avqust 2022-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təbii ehtiyatlara görə haqq və təbii mühitə atılan zərərli maddələrə görə ödəmələr alınması və bu ödəmələrdən istifadə Qaydaları”nın 19-cu hissəsində “ödəmələr təbiət istifadəçilərinin” sözləri “ödənişlər təbiətdən istifadəçilərin” sözləri ilə, “ehtiyatlardan” sözü “resurslardan (ehtiyatlardan)” sözləri ilə, “təbiəti mühafizə qanunvericiliyi aktlarına” sözləri “ətraf mühitin mühafizəsi sahəsində qanunvericiliyə” sözləri ilə əvəz edilmişdir.
 [^30]: 17 mart 2022-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 1 və 2 nömrəli əlavələri ləğv edilmişdir.
 [^31]: 1 may 1993-cü il tarixli 216 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 3 mart tarixli 122 saylı «Təbii ehtiyatlara görə ödəmələrin, çirkləndirici maddələrin təbii mühitə atılmasına görə ödəmələrin tətbiqi və həmin ödənişlərdən əmələ gələn vəsaitdən istifadə haqqında» Qərarı ilə təsdiq edilmiş normativlər on dəfə artırılmışdır.
