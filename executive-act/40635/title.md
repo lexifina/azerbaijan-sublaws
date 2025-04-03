@@ -56,14 +56,14 @@ Nümunəvi Əsasnaməsi
 4.1. Qurum öz vəzifələrini həyata keçirmək üçün aşağıdakı hüquqlara malikdir:
 4.1.1. icrası icra məmurlarına həvalə edilmiş məhkəmə qərarlarının və əmrlərinin, habelə digər icra sənədlərinin icrası, eləcə də müvafiq məhkəmələrin müəyyən olunmuş fəaliyyət qaydasının təmini ilə əlaqədar qanunvericiliklə müəyyən edilmiş hüquqları həyata keçirmək;
 4.1.2. cərimə, nəqliyyat vasitəsini idarəetmə hüququndan məhrum etmə, müəyyən vəzifə tutma və ya müəyyən fəaliyyətlə məşğul olma hüququndan məhrum etmə, ictimai işlər, islah işləri, azadlığın məhdudlaşdırılması növündə cəzaların icrası, habelə probasiya nəzarətinin həyata keçirilməsi ilə əlaqədar qanunvericiliklə müəyyən edilmiş hüquqları həyata keçirmək;
-4.1.3. mürəkkəbliyi ilə fərqlənən və icrası çətinlik törədən icra sənədlərinin icrasını təmin etmək məqsədi ilə Xüsusi icra qrupunun və ya digər yerli qurumların işçilərinin icra prosesinə cəlb olunması üçün Nazirliyin İcra baş idarəsinə müraciət etmək;
+4.1.3. mürəkkəbliyi ilə fərqlənən və icrası çətinlik törədən icra sənədlərinin icrasını təmin etmək məqsədi ilə Xüsusi icra qrupunun və ya digər yerli qurumların işçilərinin icra prosesinə cəlb olunması üçün Nazirliyin İcra xidmətinə müraciət etmək; [^6]
 4.1.4. fəaliyyət istiqamətlərinə uyğun olaraq dövlət orqanlarına, dövlət və qeyri-dövlət təşkilatlarına, Nazirliyin sisteminə daxil olan qurumlara müraciət etmək, sorğular vermək məlumat, arayış və izahatlar almaq;
-4.1.4-1. İcra hərəkətlərinin həyata keçirilməsi ilə əlaqədar məlumatları “Elektron icra” informasiya sistemi vasitəsi ilə əldə etmək;[^6]
-4.1.5. icra hərəkətlərinin həyata keçirilməsinə çətinlik yaradan hallar olduqda, tələbkarın və ya borclunun əsaslandırılmış müraciətinə əsasən icra hərəkətlərini 10 gündən çox olmayan müddətə təxirə salmaq;[^7]
+4.1.4-1. İcra hərəkətlərinin həyata keçirilməsi ilə əlaqədar məlumatları “Elektron icra” informasiya sistemi vasitəsi ilə əldə etmək;[^7]
+4.1.5. icra hərəkətlərinin həyata keçirilməsinə çətinlik yaradan hallar olduqda, tələbkarın və ya borclunun əsaslandırılmış müraciətinə əsasən icra hərəkətlərini 10 gündən çox olmayan müddətə təxirə salmaq;[^8]
 4.1.5-1. borclunun yaşayış və ya qeyri-yaşayış sahəsindən çıxarılması zamanı, habelə borclu tələbkarın köçürülməsi haqqında icra sənədinin icrasına mane olduqda Azərbaycan Respublikasının Daxili İşlər Nazirliyinin, rayon (şəhər) icra hakimiyyəti orqanlarının və yerli özünüidarə orqanlarının əməkdaşlarını dəvət etmək;
 4.1.6. “İcra haqqında” Qanunun 18-ci maddəsi ilə müəyyən edilmiş hallar olduğu halda icra sənədi üzrə icraatın dayandırılması üçün məhkəməyə təqdimat vermək;
 4.1.7. əmlak tələbləri üzrə icra sənədinin icrasını təmin etmək məqsədi ilə borclunun əmlakını siyahıya almaq;
-4.1.7-1. qanunda nəzərdə tutulmuş qaydada eyni vaxtda birdən çox məcburi icra tədbiri görmək;[^8]
+4.1.7-1. qanunda nəzərdə tutulmuş qaydada eyni vaxtda birdən çox məcburi icra tədbiri görmək;[^9]
 4.1.8. təxirəsalınmaz hallarda borclu tərəfindən əmlakın məhv edilməsini, zədələnməsini, korlanmasını, gizlədilməsini və ya özgəninkiləşdirilməsini güman etməyə əsas verən dəqiq məlumat olduqda, 24 saat ərzində bu barədə icra üzrə nəzarəti həyata keçirən məhkəməyə məlumat vermək şərti ilə əmlakın üzərinə həbs qoymaq;
 4.1.9. “Qiymətləndirmə fəaliyyəti haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq borclunun əmlakının qiymətləndirilməsini təşkil etmək, bunun üçün qiymətləndiricini dəvət etmək;
 4.1.10. hərracların keçirilməsi üçün hərraca qoyulan əmlakın ilkin qiyməti göstərilməklə ixtisaslaşdırılmış müəssisələrə sifariş vermək;
@@ -83,7 +83,7 @@ Nümunəvi Əsasnaməsi
 5.4. Probasiya şöbələri istisna olmaqla digər qurumların rəislərinin Azərbaycan Respublikasının ədliyyə naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilən müavini vardır. Qurumun rəis müavini ona həvalə edilmiş vəzifələri yerinə yetirir və bunun üçün şəxsən məsuliyyət daşıyır.
 5.5. Qurumun rəis və rəis müavinləri icra məmurunun səlahiyyətlərinə malikdirlər.
 5.6. Qurumun rəis müavini və işçiləri öz funksiyalarını vəzifə və iş bölgüsünə əsasən yerinə yetirirlər.
-5.7. Qurumun işi fəaliyyət istiqamətləri üzrə, habelə Nazirliyin, İcra baş idarəsinin və Probasiya xidmətinin iş planları əsasında həyata keçirilir.
+5.7. Qurumun işi fəaliyyət istiqamətləri üzrə, habelə Nazirliyin, İcra xidmətinin və Probasiya xidmətinin iş planları əsasında həyata keçirilir.
 5.8. Qurumun rəhbəri:
 5.8.1. qurumun işini təşkil edir və fəaliyyətinə rəhbərliyi həyata keçirir;
 5.8.2. qurumun işçiləri arasında vəzifə və iş bölgüsü aparır, onlar tərəfindən icra və əmək intizamına, ədliyyə orqanları işçilərinin etik davranış qaydalarına əməl olunmasına nəzarət edir;
@@ -100,8 +100,8 @@ Nümunəvi Əsasnaməsi
 5.8.13. işçilərin həvəsləndirilməsi, onlara xüsusi rütbə və ixtisas dərəcələrinin verilməsi, intizam tənbeh tədbirlərinin tətbiq edilməsi və vəzifədən kənarlaşdırılması məsələsinə baxılması üçün təkliflər verir;
 5.8.14. səlahiyyətləri daxilində qurumun işçiləri üçün icrası məcburi olan əmr və yazılı göstərişlər verir, onların icrasını təşkil edir və icrasına nəzarəti həyata keçirir;
 5.8.15. qurumun depozit hesabına daxil olmuş pul vəsaitinin təyinatı üzrə sərəncam verir;
-5.8.16. mürəkkəbliyi ilə fərqlənən və icrası çətinlik törədən ayrı-ayrı icra sənədlərinin icrasına bilavasitə rəhbərlik edir, bu icra sənədlərinin icrasını təmin etmək məqsədi ilə digər qurumun işçilərinin icra prosesinə cəlb edilməsi üçün Nazirliyin İcra baş idarəsinin rəisinə müraciət edir;
-5.8.17. icra sənədində göstərilən tələblərin icra müddətinin 1 ayadək uzadılması məsələsinə baxılması üçün Nazirliyin İcra baş idarəsinə əsaslandırılmış təqdimat verir;
+5.8.16. mürəkkəbliyi ilə fərqlənən və icrası çətinlik törədən ayrı-ayrı icra sənədlərinin icrasına bilavasitə rəhbərlik edir, bu icra sənədlərinin icrasını təmin etmək məqsədi ilə digər qurumun işçilərinin icra prosesinə cəlb edilməsi üçün Nazirliyin İcra xidmətinin rəisinə müraciət edir;
+5.8.17. icra sənədində göstərilən tələblərin icra müddətinin 1 ayadək uzadılması məsələsinə baxılması üçün Nazirliyin İcra xidmətinə əsaslandırılmış təqdimat verir;
 5.8.18. icra məmuruna etiraz etmə haqqında məsələni həll edir;
 5.8.19. müvafiq məhkəmələrin müəyyən olunmuş fəaliyyət qaydasının təmin edilməsi və müvafiq məhkəmələrdə təhlükəsizlik tədbirlərinin həyata keçirilməsi ilə bağlı icra məmurlarının fəaliyyətinə nəzarət edir və bu sahədə məhkəmə sədrləri ilə qarşılıqlı tədbirlər görür;
 5.8.20. vəzifələrinin həyata keçirilməsi ilə bağlı icra məmurlarına maneçilik törədildikdə və ya onların həyat və sağlamlıqları üçün təhlükə yarandıqda, habelə məhkəmələrin müəyyən olunmuş fəaliyyət qaydasının təmin edilməsi ilə əlaqədar zərurət yarandıqda kömək üçün polis və təhlükəsizlik orqanlarının əməkdaşlarının, daxili qoşunların hərbi qulluqçularının dəvət olunmasını təmin edir;
@@ -109,7 +109,7 @@ Nümunəvi Əsasnaməsi
 5.8.21. ədliyyə orqanları işçilərinin etik davranış qaydalarına əməl edir, peşə hazırlığının yüksəldilməsi məqsədilə qanunvericiliyi daim öyrənir, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır;
 5.8.22. səlahiyyətlərinin bir hissəsinin həyata keçirilməsini, yaxud vəzifələrinin müvəqqəti olaraq icrasını müavininə tapşırır;
 5.8.23. vətəndaşları qəbul edir;
-5.8.24. xidməti fəaliyyətlə bağlı Nazirliyin rəhbərliyinin, İcra baş idarəsi və Probasiya xidməti rəislərinin tapşırıqlarını yerinə yetirir;
+5.8.24. xidməti fəaliyyətlə bağlı Nazirliyin rəhbərliyinin, İcra xidməti və Probasiya xidməti rəislərinin tapşırıqlarını yerinə yetirir;
 5.8.25. hüquqi maarifləndirmə işində iştirak edir;
 5.8.26. qanunvericiliklə müəyyən edilmiş digər hüquq və vəzifələri həyata keçirir.
 5.9. Qurumun rəis müavini:
@@ -122,7 +122,7 @@ Nümunəvi Əsasnaməsi
 5.9.7. ona tapşırılmış sahədə işin düzgün təşkil və icra edilməsini təmin edir;
 5.9.8. müvafiq məhkəmələrin müəyyən olunmuş fəaliyyət qaydasının təmin edilməsi və müvafiq məhkəmələrdə təhlükəsizlik tədbirlərinin həyata keçirilməsi ilə bağlı icra məmurlarının fəaliyyətini təşkil edir və bu sahədə işin vəziyyəti barədə vaxtaşırı olaraq qurum rəhbərinə məlumat verir;
 5.9.9. ədliyyə orqanları işçilərinin etik davranış qaydalarına əməl edir, peşə hazırlığının yüksəldilməsi məqsədilə qanunvericiliyi daim öyrənir, onların tətbiqi və işçilər arasına təbliği ilə məşğul olur, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır;
-5.9.10. xidməti fəaliyyətlə əlaqədar Nazirliyinin rəhbərliyinin, İcra baş idarəsinin, Probasiya xidmətinin rəislərinin və qurum rəhbərinin tapşırıqlarını yerinə yetirir;
+5.9.10. xidməti fəaliyyətlə əlaqədar Nazirliyinin rəhbərliyinin, İcra xidmətinin, Probasiya xidmətinin rəislərinin və qurum rəhbərinin tapşırıqlarını yerinə yetirir;
 5.9.11. hüquqi şəxslərin və vətəndaşların müraciətlərinə baxılması vəziyyətini ümumiləşdirir, qurumun hər bir işçisinin icraatına daxil olan sənədlərin hesabatlarını toplayıb qurum rəhbərinə təqdim edir;
 5.9.12. hüquqi maarifləndirmə işində iştirak edir;
 5.9.13. bu Əsasnamə ilə həvalə edilmiş vəzifələri yerinə yetirir və bunun üçün şəxsən məsuliyyət daşıyır.
@@ -146,7 +146,7 @@ Nümunəvi Əsasnaməsi
 5.11.6. qurum rəhbərinin əmr, sərəncam və ya yazılı göstərişlərinin qeydiyyatını aparır, onların işçilərə çatdırılmasını təmin edir;
 5.11.7. ədliyyə orqanları işçilərinin etik davranış qaydalarına əməl edir, işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, vəzifələrinin vaxtında və düzgün icra edilməsinə görə məsuliyyət daşıyır;
 5.11.8. xidməti fəaliyyətlə bağlı qurum rəhbərliyinin digər tapşırıqlarını yerinə yetirir.
-5.12. Probasiya idarəsinin (şöbəsinin) baş məsləhətçisi, böyük məsləhətçisi və aparıcı məsləhətçisi: [^9]
+5.12. Probasiya idarəsinin (şöbəsinin) baş məsləhətçisi, böyük məsləhətçisi və aparıcı məsləhətçisi: [^10]
 5.12.1.cərimə, nəqliyyat vasitəsini idarəetmə hüququndan məhrum etmə, müəyyən vəzifə tutma və ya müəyyən fəaliyyətlə məşğul olma hüququndan məhrum etmə, ictimai işlər, islah işləri, azadlığın məhdudlaşdırılması növündə cəzalara məhkum edilmiş şəxslər üzərində probasiya nəzarətinin həyata keçirilməsi ilə bağlı fəaliyyətin təşkilində iştirak edir;
 5.12.2. şərti məhkum edilmiş, cəzadan şərti olaraq vaxtından əvvəl azad edilmiş və ya məhkəmə tərəfindən cəzasının çəkilməsi təxirə salınmış şəxslər üzərində probasiya nəzarətinin həyata keçirilməsi ilə bağlı fəaliyyətin təşkilində iştirak edir;
 5.12.3. barəsində məhkəmə hökmü qanuni qüvvəyə minmiş həbsdə olmayan məhkumların məntəqə tipli cəzaçəkmə müəssisələrinə göndərilməsi ilə bağlı fəaliyyətin təşkilində iştirak edir;
@@ -170,6 +170,7 @@ Nümunəvi Əsasnaməsi
 31 oktyabr 2019-cu il tarixli 23-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201910310023, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 31 oktyabr 2019-cu il)
 5 oktyabr 2020-ci il tarixli 14-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050014, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il)
 30 aprel 2021-ci il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104300001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 aprel 2021-ci il)
+2 aprel 2025-ci il tarixli 4-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504020004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2025-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 aprel 2021-ci il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104300001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 aprel 2021-ci il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nin 1.1-ci bəndində ikinci halda “probasiya şöbələri” sözləri “probasiya idarələri və şöbələri” sözləri ilə əvəz edilmişdir.
@@ -178,7 +179,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 15 may 2019-cu il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905150010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 3.1.9-1-ci yarımbənd əlavə edilmişdir.
     5 oktyabr 2020-ci il tarixli 14-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050014, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nin 3.1.9-1-ci yarımbəndində “barədə” sözündən sonra “1 iş günündən gec olmayaraq” sözləri əlavə edilmişdir.
 [^5]: 2 avqust 2019-cu il tarixli 19-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201908020019, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 avqust 2019-cu il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 3.1.9-2 – 3.1.9-5-ci, 4.1.5-1-ci, 5.8.20-1-ci və 5.10.5-1-ci yarımbəndlər əlavə edilmişdir.
-[^6]: 15 may 2019-cu il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905150010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 4.1.4-1-ci yarımbənd əlavə edilmişdir.
-[^7]: 15 may 2019-cu il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905150010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nin 4.1.5-ci yarımbəndində “ərizəsinə” sözü “əsaslandırılmış müraciətinə” sözləri ilə əvəz edilmişdir.
-[^8]: 5 oktyabr 2020-ci il tarixli 14-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050014, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 4.1.7-1-ci yarımbənd əlavə edilmişdir.
-[^9]: 30 aprel 2021-ci il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104300001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 aprel 2021-ci il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 5.12-ci bənd əlavə edilmişdir.
+[^6]: 2 aprel 2025-ci il tarixli 4-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504020004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 aprel 2025-ci il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nin 4.1.3-cü yarımbəndində, 5.7-ci bəndində, 5.8.16-cı, 5.8.17-ci, 5.8.24-cü və 5.9.10-cu yarımbəndlərində ismin müvafiq hallarında “İcra baş idarəsi” sözləri ismin müvafiq hallarında “İcra xidməti” sözləri ilə əvəz edilmişdir.
+[^7]: 15 may 2019-cu il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905150010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 4.1.4-1-ci yarımbənd əlavə edilmişdir.
+[^8]: 15 may 2019-cu il tarixli 10-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201905150010, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 may 2019-cu il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nin 4.1.5-ci yarımbəndində “ərizəsinə” sözü “əsaslandırılmış müraciətinə” sözləri ilə əvəz edilmişdir.
+[^9]: 5 oktyabr 2020-ci il tarixli 14-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202010050014, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 5 oktyabr 2020-ci il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 4.1.7-1-ci yarımbənd əlavə edilmişdir.
+[^10]: 30 aprel 2021-ci il tarixli 1-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202104300001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 aprel 2021-ci il) ilə “Yerli icra və probasiya qurumlarının Nümunəvi Əsasnaməsi”nə yeni məzmunda 5.12-ci bənd əlavə edilmişdir.
