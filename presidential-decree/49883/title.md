@@ -4,7 +4,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 1. “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
 3. Azərbaycan Respublikasının Dövlət Gömrük Komitəsi bu Fərmandan irəli gələn məsələlərin həlli üçün zəruri tədbirlər görsün.
-4. Bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş siyahının 1–26 və 44–53-cü hissələri 2026-cı il dekabrın 31-dək, 62–106-cı hissələri 2031-ci ilin yanvarın 1-dək qüvvədədir.[^1]
+4. Bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş siyahının 1–26 və 44–53-cü hissələri 2026-cı il dekabrın 31-dək, 62–106-cı hissələri 2031-ci ilin yanvarın 1-dək, 107-ci və 108-ci hissələri 2027-ci il yanvarın 1-dək qüvvədədir.[^1]
 4-1. Bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş siyahının 62–106-cı hissələrində nəzərdə tutulan “minik avtomobillərinin tam istehsal formasında sənaye yığımı” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilən texnoloji əməliyyatların məcmusu başa düşülür.[^2]
 5. “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 2 noyabr tarixli 1654 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017, № 11, maddə 1993; 2019, № 7, maddə 1212; 2020, № 3, maddə 250) ləğv edilsin.
 İlham ƏLİYEV,
@@ -123,17 +123,22 @@ Sıra №-si | Kod | Xarici iqtisadi fəaliyyətin mal nomenklaturası üzrə xa
 104 | 9029 20 310 1 | Minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirilən spidometrlər və taxometrlər
 105 | 9401 20 000 1 | Minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirilən mühərrikli nəqliyyat vasitələrində istifadə olunan oturacaqlar
 106 | 9603 50 000 1 | Minik avtomobillərinin tam istehsal formasında sənaye yığımı üçün komplekt şəkildə gətirilən nəqliyyat vasitələrinin hissələri olan digər fırçalar
+107 | 8537 10 910 0 | Elektrik mühərriki ilə işləyən avtomobillər üçün ikinci və üçüncü səviyyə elektrik enerjisi doldurucularının yaddaşlı proqramlaşdırılan kontrolleri
+108[^6] | 8537 10 980 0 | Elektrik mühərriki ilə işləyən avtomobillər üçün ikinci və üçüncü səviyyə elektrik enerjisi doldurucularının yaddaşlı proqramlaşdırılmayan kontrolleri
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 fevral 2023-cü il tarixli 2044 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2023-cü il, “Azərbaycan” qəzeti, 28 fevral 2023-cü il, № 45, “Xalq” qəzeti, 1 mart 2023-cü il, № 46, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 252)
 2. 8 iyun 2023-cü il tarixli 2177 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 iyun 2023-cü il, “Azərbaycan” qəzeti, 9 iyun 2023-cü il, № 121, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 6, maddə 782)
 3. 17 iyul 2023-cü il tarixli 2217 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 iyul 2023-cü il, “Xalq” qəzeti, 18 iyul 2023-cü il, № 148, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 942)
 4. 27 dekabr 2023-cü il tarixli 2428 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2023-cü il, “Xalq” qəzeti, 28 dekabr 2023-cü il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1689)
+5. 7 aprel 2025-ci il tarixli 361 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 aprel 2025-ci il, “Xalq” qəzeti, 8 aprel 2025-ci il, № 67, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 328)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 27 fevral 2023-cü il tarixli 2044 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “2022-ci” sözləri “2023-cü” sözləri ilə əvəz edilmişdir.
     17 iyul 2023-cü il tarixli 2217 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissəyə “dekabrın 31-dək” sözlərindən sonra “, 62–106-cı hissələri 2031-ci ilin yanvarın 1-dək” sözləri əlavə edilmişdir.
     27 dekabr 2023-cü il tarixli 2428 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissəsində “2023-cü” sözləri “2026-cı” sözləri ilə əvəz edilmişdir.
+    7 aprel 2025-ci il tarixli 361 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissəyə “1-dək” sözlərindən sonra “, 107-ci və 108-ci hissələri 2027-ci il yanvarın 1-dək” sözləri əlavə edilmişdir.
 [^2]: 17 iyul 2023-cü il tarixli 2217 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 4-1-ci hissə əlavə edilmişdir.
 [^3]: 27 fevral 2023-cü il tarixli 2044 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı”na yeni məzmunda 44-1-ci və 46-1-ci hissələr əlavə edilmişdir.
 [^4]: 8 iyun 2023-cü il tarixli 2177 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı”na yeni məzmunda 61-ci hissə əlavə edilmişdir.
 [^5]: 17 iyul 2023-cü il tarixli 2217 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə edilmiş “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı”na yeni məzmunda 62–106-cı hissələr əlavə edilmişdir.
+[^6]: 7 aprel 2025-ci il tarixli 361 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İdxalı əlavə dəyər vergisindən azad edilən xammal və materialların siyahısı”na yeni məzmunda 107-ci və 108-ci hissələr əlavə edilmişdir.
