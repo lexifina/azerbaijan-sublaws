@@ -16,7 +16,7 @@ Mülki dövriyyəsi məhdudlaşdırılmış əşyaların nomenklaturu
 Bu sənəd Azərbaycan Respublikası Prezidentinin 2005-ci il 12 sentyabr tarixli 292 nömrəli Fərmanı ilə təsdiq edilmiş “Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların dövriyyəsinə xüsusi icazə verən mərkəzi icra hakimiyyəti orqanlarının Siyahısı”nın 4-cü, 13-cü və 14-cü hissələrinə uyğun olaraq mülki dövriyyəsi məhdudlaşdırılmış əşyaların nomenklaturunu müəyyən edir.
 2. Mülki dövriyyədə olmasına xüsusi icazə əsasında yol verilən kosmik-peyk rabitə vasitələrinin nomenklaturu
 2.1. Mülki dövriyyədə olmasına xüsusi icazə əsasında yol verilən kosmik-peyk rabitə vasitələrinin nomenklaturu aşağıdakılardan ibarətdir:
-2.1.1. Azərbaycan Respublikasının 2022-ci il 15 aprel tarixli 506-VIQ nömrəli Qanunu ilə təsdiq edilmiş “Beynəlxalq Telekommunikasiya İttifaqının Radiorabitə Reqlamenti”nin (bundan sonra - Radiorabitə Reqlamenti) IV bölməsində (Radiostansiyalar və sistemlər) qeyd olunan aşağıdakı stansiyalar:
+2.1.1. Azərbaycan Respublikasının 2022-ci il 15 aprel tarixli 506-VIQ nömrəli Qanunu ilə təsdiq edilmiş “Beynəlxalq Telekommunikasiya İttifaqının Radiorabitə Reqlamenti”nin (bundan sonra – Radiorabitə Reqlamenti) IV bölməsində (Radiostansiyalar və sistemlər) qeyd olunan və kosmik fəzaya, kosmik obyektlərə hər hansı siqnal, səs və ya təsvir ötürən aşağıdakı stansiyalar:[^1]
 2.1.1.1 yer stansiyası;
 2.1.1.2 mobil peyk yer stansiyası;
 2.1.1.3 quruda yer stansiyası;
@@ -26,8 +26,8 @@ Bu sənəd Azərbaycan Respublikası Prezidentinin 2005-ci il 12 sentyabr tarixl
 2.1.1.7 gəmi yer stansiyası;
 2.1.1.8 havada mobil xidmətin stasionar yer stansiyası;
 2.1.1.9 hava gəmisinin yer stansiyası;
-2.1.1.10 qəza yerini göstərən – peyk radiomayak stansiyası;
-2.1.1.11 Radiorabitə Reqlamentinin I bölməsinin (Ümumi terminlər) 1.8-ci bəndində kosmik radiorabitə üçün nəzərdə tutulmuş radionaviqasiya, radiolokasiya və digər növ peyk xidmətinin yer stansiyası.
+2.1.1.10 qəza yerini göstərən – peyk radiomayak stansiyası;[^2]
+2.1.1.11 Radiorabitə Reqlamentinin I bölməsinin (Ümumi terminlər) 1.8-ci bəndində kosmik radiorabitə üçün nəzərdə tutulmuş radionaviqasiya, radiolokasiya və digər növ peyk xidmətinin yer stansiyası (Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyindəki Dövlət Radiotezliklər İdarəsində qeydiyyata alınan qəza yerini göstərən peyk radiomayak stansiyaları istisna olmaqla).[^3]
 2.1.2. bütün növ peyk telefonları.
 3. Mülki dövriyyədə olmasına xüsusi icazə əsasında yol verilən radiomüşahidə və radionəzarət aparmaq üçün geniş tezlik diapazonlu radioqəbuledici qurğuların nomenklaturu
 3.1. Mülki dövriyyədə olmasına xüsusi icazə əsasında yol verilən radiomüşahidə və radionəzarət aparmaq üçün geniş tezlik diapazonlu radioqəbuledici qurğuların nomenklaturu aşağıdakılardan ibarətdir:
@@ -48,3 +48,10 @@ Bu sənəd Azərbaycan Respublikası Prezidentinin 2005-ci il 12 sentyabr tarixl
 4.1.10. MMDS (Microwave Multipoint Distribution System), LMDS (Local Multipoint Distribution Service), MVDS (Multipoint Video Distribution Systems) ötürücü radioavadanlıqları;
 4.1.11. analoq və rəqəmsal radiorele telekommunikasiya avadanlıqları;
 4.1.12. bütün növ radiorabitə şəbəkələrində istifadə olunan (2G, 3G, 4G, 5G, 6G və digər texnoloji standartlar) baza stansiyaları, o cümlədən CDMA, WiMax və W-Fi baza stansiyaları, təkrarlayıcılar (repiterlər).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 aprel 2025-ci il tarixli 3-27/3-7-3/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504027373, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 2 aprel 2025-ci il tarixli 3-27/3-7-3/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504027373, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2025-ci il) ilə “Mülki dövriyyəsi məhdudlaşdırılmış əşyaların nomenklaturu”nun 2.1.1-ci yarımbəndinə “qeyd olunan” sözlərindən sonra “və kosmik fəzaya, kosmik obyektlərə hər hansı siqnal, səs və ya təsvir ötürən” sözləri əlavə edilmişdir.
+[^2]: 2 aprel 2025-ci il tarixli 3-27/3-7-3/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504027373, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2025-ci il) ilə “Mülki dövriyyəsi məhdudlaşdırılmış əşyaların nomenklaturu”nun 2.1.1.10-cu yarımbəndi ləğv edilmişdir.
+[^3]: 2 aprel 2025-ci il tarixli 3-27/3-7-3/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504027373, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 11 aprel 2025-ci il) ilə “Mülki dövriyyəsi məhdudlaşdırılmış əşyaların nomenklaturu”nun 2.1.1.11-ci yarımbəndinə “stansiyası” sözündən sonra “(Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyindəki Dövlət Radiotezliklər İdarəsində qeydiyyata alınan qəza yerini göstərən peyk radiomayak stansiyaları istisna olmaqla)” sözləri əlavə edilmişdir.
