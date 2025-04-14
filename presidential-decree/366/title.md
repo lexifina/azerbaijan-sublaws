@@ -57,31 +57,31 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 1.43-2. həmin Məcəllənin 102.1.33-1-ci, 106.1.28-1-ci, 106.1.28-2-ci və 164.1.49-1-ci (hər iki halda) maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur;[^37]
 1.44. həmin Məcəllənin 102.1.28-ci maddəsində “qurum” dedikdə, Mənəvi Dəyərlərin Təbliği Fondu nəzərdə tutulur;
 1.45. həmin Məcəllənin 199.16-cı (birinci halda) və 207.7-ci (birinci halda) maddələrində “orqan (qurum)” dedikdə, “Aqrarkredit” Qapalı Səhmdar Cəmiyyəti Bank Olmayan Kredit Təşkilatı və “Azərbaycan Sənaye Korporasiyası” Açıq Səhmdar Cəmiyyəti nəzərdə tutulur;
-1.46. həmin Məcəllənin 102.1.33-cü, 106.1.24-cü və 164.1.42-ci maddələrində “qurum” dedikdə, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dayanıqlı və Operativ Sosial Təminat Agentliyinin bu məqsədlə yaratdığı hüquqi şəxs nəzərdə tutulur;
-1.47. həmin Məcəllənin 164.1.20-ci maddəsində “qurum” dedikdə, Beynəlxalq Humanitar Yardım üzrə Respublika Komissiyası nəzərdə tutulur;[^38]
+1.46. həmin Məcəllənin 101.6-1-ci, 102.1.33-cü, 106.1.24-cü, 150.1.14-1-ci və 164.1.42-ci maddələrində “orqan (qurum)” dedikdə Dayanıqlı və Operativ Sosial Təminat Agentliyi qismində Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi nəzərdə tutulur;[^38]
+1.47. həmin Məcəllənin 164.1.20-ci maddəsində “qurum” dedikdə, Beynəlxalq Humanitar Yardım üzrə Respublika Komissiyası nəzərdə tutulur;[^39]
 1.48. həmin Məcəllənin 164.1.28-ci və 165.1.7-ci maddələrində “sənaye parkı” dedikdə, Azərbaycan Respublikası Prezidentinin 2015-ci il 3 iyun tarixli 1255 nömrəli Sərəncamına əsasən yaradılmış Qaradağ Sənaye Parkı, “müəyyən etdiyi fəaliyyətlə məşğul olan sənaye parkının rezidenti” dedikdə, gəmiqayırma fəaliyyəti ilə məşğul olan sənaye parkının rezidenti nəzərdə tutulur;
-1.49. həmin Məcəllənin 164.1.56-cı və 164.1.56-1-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Minatəmizləmə Agentliyi nəzərdə tutulur;[^39]
-1.50. həmin Məcəllənin 164.1.61-ci maddəsində “orqan (qurum)” dedikdə birinci halda “Azərenerji” Açıq Səhmdar Cəmiyyəti, ikinci halda “Azərbaycan İstilik Elektrik Stansiyası” Məhdud Məsuliyyətli Cəmiyyəti nəzərdə tutulur;[^40]
-1.51. həmin Məcəllənin 102.1.39-cu, 106.1.32-ci və 218-1.1.7-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Medianın İnkişafı Agentliyi nəzərdə tutulur.[^41]
+1.49. həmin Məcəllənin 164.1.56-cı və 164.1.56-1-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Minatəmizləmə Agentliyi nəzərdə tutulur;[^40]
+1.50. həmin Məcəllənin 164.1.61-ci maddəsində “orqan (qurum)” dedikdə birinci halda “Azərenerji” Açıq Səhmdar Cəmiyyəti, ikinci halda “Azərbaycan İstilik Elektrik Stansiyası” Məhdud Məsuliyyətli Cəmiyyəti nəzərdə tutulur;[^41]
+1.51. həmin Məcəllənin 102.1.39-cu, 106.1.32-ci və 218-1.1.7-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Medianın İnkişafı Agentliyi nəzərdə tutulur.[^42]
 2. Azərbaycan Respublikasının Nazirlər Kabineti iki ay müddətində:
 qüvvədə olan qanunvericilik aktlarının Azərbaycan Respublikası Vergi Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında Azərbaycan Respublikasının Qanununa və Azərbaycan Respublikasının Vergi Məcəlləsinə uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna və Azərbaycan Respublikasının Vergi Məcəlləsinə uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
 Azərbaycan Respublikasının Vergi Məcəlləsinin 14.6-cı maddəsində nəzərdə tutulmuş malın (işin, xidmətin) bazar qiymətinin müəyyən edilməsi qaydalarını təsdiq etsin;
-həmin Məcəllənin 22.2-ci maddəsində nəzərdə tutulmuş vergi orqanlarının maddi həvəsləndirmə və inkişaf fondundan istifadə qaydalarını təsdiq etsin;[^42]
-həmin Məcəllənin 23.1.3-cü maddəsində nəzərdə tutulmuş xronometraj metodu ilə müşahidə aparılmasının qaydalarını təsdiq etsin;[^43]
+həmin Məcəllənin 22.2-ci maddəsində nəzərdə tutulmuş vergi orqanlarının maddi həvəsləndirmə və inkişaf fondundan istifadə qaydalarını təsdiq etsin;[^43]
+həmin Məcəllənin 23.1.3-cü maddəsində nəzərdə tutulmuş xronometraj metodu ilə müşahidə aparılmasının qaydalarını təsdiq etsin;[^44]
 həmin Məcəllənin 23.1.13-cü maddəsində nəzərdə tutulmuş məsul saxlamanın qaydalarını təsdiq etsin;
 həmin Məcəllənin 28.1-ci və 28.2-ci maddələrində nəzərdə tutulmuş vergi orqanlarının vəzifəli şəxslərinə xüsusi rütbələrin verilməsi, həmin rütbələrdən məhrum edilməsi və xüsusi rütbələrlə bağlı digər məsələlərə dair təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 həmin Məcəllənin 28.3-cü maddəsində nəzərdə tutulmuş vergi orqanlarının vəzifəli şəxslərinin xüsusi rütbələrinə uyğun olaraq xüsusi geyim forması və fərqlənmə nişanlarının nümunələrini hazırlayıb təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-həmin Məcəllənin 30.4-cü maddəsində nəzərdə tutulmuş kommersiya (vergi) sirrini təşkil edən məlumatları müəyyən edən dövlət hakimiyyəti orqanlarının və onların vəzifəli şəxslərinin siyahısını təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim etsin; [^44]
+həmin Məcəllənin 30.4-cü maddəsində nəzərdə tutulmuş kommersiya (vergi) sirrini təşkil edən məlumatları müəyyən edən dövlət hakimiyyəti orqanlarının və onların vəzifəli şəxslərinin siyahısını təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim etsin; [^45]
 kommersiya sirri ilə bağlı münasibətləri tənzimləyən Azərbaycan Respublikasının Qanun layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 həmin Məcəllənin 34.7-ci maddəsində nəzərdə tutulmuş vergi ödəyicilərinə eyniləşdirmə nömrəsinin verilməsi və tətbiq edilməsi qaydasını təsdiq etsin;
 həmin Məcəllənin 34.8-ci maddəsində nəzərdə tutulmuş vergi ödəyicisinin vahid dövlət reyestrinin aparılması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 həmin Məcəllənin 43.2-ci maddəsində nəzərdə tutulmuş səyyar vergi yoxlaması zamanı əşyaların nümunə kimi götürülməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
-həmin Məcəllənin 51-ci maddəsində nəzərdə tutulmuş vergi qanunvericiliyinin pozulmasına görə məsuliyyətə cəlb edilən şəxsdən maliyyə sanksiyalarının alınması qaydalarının layihəsini hazırlayıb təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim etsin;[^45]
+həmin Məcəllənin 51-ci maddəsində nəzərdə tutulmuş vergi qanunvericiliyinin pozulmasına görə məsuliyyətə cəlb edilən şəxsdən maliyyə sanksiyalarının alınması qaydalarının layihəsini hazırlayıb təsdiq olunmaq üçün Azərbaycan Respublikasının Prezidentinə təqdim etsin;[^46]
 həmin Məcəllənin 65.2-ci maddəsində nəzərdə tutulmuş hüquqi şəxslərdən vergilər üzrə borcların və faizlərin alınması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 həmin Məcəllənin 67.1-ci maddəsində nəzərdə tutulmuş birbaşa və dolayı qiymətləndirmə metodlarının tətbiq edilməsi qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 həmin Məcəllənin 83.3-cü maddəsində nəzərdə tutulmuş vergi ödəyicisi tərəfindən verginin hesablanması üçün zəruri olan hesabat məlumatlarının verilmədiyi hallarda verginin əlaqəli məlumata əsasən hesablanması qaydasını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
-həmin Məcəllənin 83.9-cu maddəsində nəzərdə tutulmuş xarici hüquqi şəxsin əldə etdiyi mənfəəti birbaşa müəyyən etmək mümkün olmadığı hallarda mənfəətin hesablanması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^46]
+həmin Məcəllənin 83.9-cu maddəsində nəzərdə tutulmuş xarici hüquqi şəxsin əldə etdiyi mənfəəti birbaşa müəyyən etmək mümkün olmadığı hallarda mənfəətin hesablanması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;[^47]
 həmin Məcəllənin 85.9-cu maddəsində nəzərdə tutulmuş vergi öhdəliyinin yerinə yetirilməsi müddətinin uzadılması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 həmin Məcəllənin 87.4-cü maddəsində nəzərdə tutulmuş artıq ödənilmiş vergilərin, faizlərin və maliyyə sanksiyalarının vergi ödəyicisinə qaytarılması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 həmin Məcəllənin 90.3-cü maddəsində nəzərdə tutulmuş vergi ödəyicisinin siyahıya alınmış əmlakının açıq hərraclarda satılması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
@@ -94,7 +94,7 @@ həmin Məcəllənin 157.2-ci maddəsində nəzərdə tutulmuş əlavə dəyər 
 həmin Məcəllənin 172.3-cü maddəsində nəzərdə tutulmuş ümumi qaydalara əsasən vergitutma bazasının müəyyənləşdirilməsi çətin olan sahələr üzrə əlavə dəyər vergisinin hesablanması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin;
 həmin Məcəllənin 190.1-ci maddəsində nəzərdə tutulmuş aksizli mallar üçün aksizlərin dərəcələrini təsdiq etsin;
 həmin Məcəllənin 194.1-ci maddəsində nəzərdə tutulmuş aksiz tutulan mallara, o cümlədən idxal mallarına aksiz markalarının tətbiqi qaydalarını təsdiq etsin;
-həmin Məcəllənin 200.1-ci maddəsində nəzərdə tutulmuş binalar üzrə əmlak vergisinin hesablanması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin; [^47]
+həmin Məcəllənin 200.1-ci maddəsində nəzərdə tutulmuş binalar üzrə əmlak vergisinin hesablanması qaydalarını Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla təsdiq etsin; [^48]
 həmin Məcəllənin 206.2-ci maddəsində nəzərdə tutulmuş kadastr qiymət rayonları və ona daxil olan inzibati rayonlar üzrə kənd təsərrüfatı torpaqlarının təyinatı, coğrafi yerləşməsi və keyfiyyəti nəzərə alınmaqla şərti balları müəyyənləşdirib təsdiq etsin;
 həmin Məcəllənin 217.6-cı maddəsində nəzərdə tutulmuş hasil edilmiş neftin və qazın texnoloji proseslə əlaqədar quyuya geri vurulma normativlərini təsdiq etsin;
 Azərbaycan Respublikasının müvafiq icra hakimiyyəti orqanları ilə birlikdə Azərbaycan Respublikası Vergi Məcəlləsinin təbliği, onun tətbiqi ilə bağlı hazırlıq işlərinin aparılması və vergi orqanları işçilərinin vergi qanunvericiliyinin tələblərinə uyğun olaraq hazırlığının təmin edilməsi üçün lazımi tədbirlər həyata keçirsin;
@@ -466,14 +466,17 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     30 dekabr 2022-ci il tarixli 1946 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.43-cü bənddə “və 106.1.5-ci (birinci halda)” sözləri “, 106.1.5-ci (birinci halda) və 164.1.10-1-ci” sözləri ilə əvəz edilmişdir.
 [^36]: 29 dekabr 2021-ci il tarixli 1533 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.43-1-ci bənd əlavə edilmişdir.
 [^37]: 6 iyun 2024-cü il tarixli 87 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.43-2-ci bənd əlavə edilmişdir.
-[^38]: 2 dekabr 2024-cü il tarixli 239 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.47-ci bənd ləğv edilmişdir.
-[^39]: 11 yanvar 2022-ci il tarixli 1575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.48-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.49-cu bənd əlavə edilmişdir.
+[^38]: 14 aprel 2025-ci il tarixli 364 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.46-cı bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    1.46. həmin Məcəllənin 102.1.33-cü, 106.1.24-cü və 164.1.42-ci maddələrində “qurum” dedikdə, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dayanıqlı və Operativ Sosial Təminat Agentliyinin bu məqsədlə yaratdığı hüquqi şəxs nəzərdə tutulur;
+[^39]: 2 dekabr 2024-cü il tarixli 239 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.47-ci bənd ləğv edilmişdir.
+[^40]: 11 yanvar 2022-ci il tarixli 1575 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.48-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.49-cu bənd əlavə edilmişdir.
     17 iyul 2023-cü il tarixli 2216 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.49-cu bənddə “maddəsində” sözü “və 164.1.56-1-ci maddələrində” sözləri ilə əvəz edilmişdir.
-[^40]: 30 dekabr 2022-ci il tarixli 1946 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.49-cu bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.50-ci bənd əlavə edilmişdir.
-[^41]: 1 aprel 2023-cü il tarixli 2084 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.50-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 1.51-ci bənd əlavə edilmişdir.
-[^42]: 11 aprel 2007-ci il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın 2-ci bəndinin beşinci abzası çıxarılmışdır.
-[^43]: 23 iyul 2013-cü il tarixli 940 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin dördüncü bəndi ləğv edilmişdir.
-[^44]: 12 sentyabr 2018-ci il tarixli 267 nömrəlii Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin səkkizinci abzası ləğv edilmişdir.
-[^45]: 31 may 2017-ci il tarixli 1441 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin on üçüncü abzası ləğv edilmişdir.
-[^46]: 28 dekabr 2023-cü il tarixli 2439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin on beşinci abzası ləğv edilmişdir.
-[^47]: 17 noyabr 2014-cü il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin otuzuncu abzası ləğv edilmişdir.
+[^41]: 30 dekabr 2022-ci il tarixli 1946 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.49-cu bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.50-ci bənd əlavə edilmişdir.
+[^42]: 1 aprel 2023-cü il tarixli 2084 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.50-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 1.51-ci bənd əlavə edilmişdir.
+[^43]: 11 aprel 2007-ci il tarixli 561 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Fərmanın 2-ci bəndinin beşinci abzası çıxarılmışdır.
+[^44]: 23 iyul 2013-cü il tarixli 940 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin dördüncü bəndi ləğv edilmişdir.
+[^45]: 12 sentyabr 2018-ci il tarixli 267 nömrəlii Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin səkkizinci abzası ləğv edilmişdir.
+[^46]: 31 may 2017-ci il tarixli 1441 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin on üçüncü abzası ləğv edilmişdir.
+[^47]: 28 dekabr 2023-cü il tarixli 2439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin on beşinci abzası ləğv edilmişdir.
+[^48]: 17 noyabr 2014-cü il tarixli 350 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissənin otuzuncu abzası ləğv edilmişdir.
