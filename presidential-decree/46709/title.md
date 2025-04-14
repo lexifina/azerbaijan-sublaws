@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikasında aparılan iqtisadi islahatların davam etdirilməsi, ölkədəki mövcud sənaye parkları, sənaye məhəllələri və aqroparklar sahəsində idarəetməni, habelə nəzarət mexanizmlərini daha da təkmilləşdirmək, bu sahədə həyata keçirilən tədbirlərin səmərəliliyini artırmaq, daha sıx koordinasiyanı və sistemliliyi təmin etmək məqsədilə qərara alıram:
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyindəki “Sumqayıt Kimya Sənaye Parkı” Məhdud Məsuliyyətli Cəmiyyətinin əsasında Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində publik hüquqi şəxs statuslu İqtisadi Zonaların İnkişafı Agentliyi yaradılsın.
 2. Müəyyən edilsin ki:
-2.1. İqtisadi Zonaların İnkişafı Agentliyi (bundan sonra – Agentlik) sənaye parklarının (Balaxanı Sənaye Parkı istisna olmaqla), sənaye məhəllələrinin (Naxçıvan Muxtar Respublikasında yaradılan sənaye məhəllələri istisna olmaqla) və aqroparkların fəaliyyətinin təşkili, onların idarə olunması və inkişafı ilə bağlı tədbirlər hazırlayan, həyata keçirilməsini təmin edən, o cümlədən bu istiqamətdə göstərilən dövlət dəstəyi tədbirlərində iştirak edən publik hüquqi şəxsdir;
+2.1. İqtisadi Zonaların İnkişafı Agentliyi (bundan sonra – Agentlik) sənaye parklarının (Balaxanı Sənaye Parkı istisna olmaqla), sənaye məhəllələrinin (Naxçıvan Muxtar Respublikasında yaradılan sənaye məhəllələri istisna olmaqla) və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən Yevlax rayonunda yaradılmış aqroparkın fəaliyyətinin təşkili, onların idarə olunması və inkişafı ilə bağlı tədbirlər hazırlayan, həyata keçirilməsini təmin edən, o cümlədən bu istiqamətdə göstərilən dövlət dəstəyi tədbirlərində iştirak edən publik hüquqi şəxsdir;[^1]
 2.2. Agentliyin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün 7 (yeddi) üzvdən ibarət Müşahidə Şurası yaradılır;
 2.3. Agentliyin fəaliyyətinə cari rəhbərliyi 5 (beş) üzvdən ibarət İdarə Heyəti həyata keçirir;
 2.4. Müşahidə Şurasının 4 (dörd) üzvünü Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, 3 (üç) üzvünü isə aşağıdakı dövlət qurumları (hər qurumdan bir nəfər olmaqla) təyin edirlər:
@@ -37,3 +37,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 yanvar 2021-ci il
 № 1257
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 aprel 2025-ci il, “Xalq” qəzeti, 15 aprel 2025-ci il, № 73)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “aqroparkların” sözü “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən Yevlax rayonunda yaradılmış aqroparkın” sözləri ilə əvəz edilmişdir.

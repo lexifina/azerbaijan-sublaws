@@ -2,10 +2,12 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Sənaye parklarının, sənaye məhəllələrinin və aqroparkların idarə edilməsinin təkmilləşdirilməsi ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2021-ci il 22 yanvar tarixli 1257 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
 1. “Aqroparklar haqqında Nümunəvi Əsasnamə” təsdiq edilsin (əlavə olunur).
-2. Müəyyən edilsin ki, “Aqroparklar haqqında Nümunəvi Əsasnamə”də səlahiyyətli orqan dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur.
+2. Müəyyən edilsin ki:[^1]
+2.1. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş “Aqroparklar haqqında Nümunəvi Əsasnamə”də “səlahiyyətli orqan” dedikdə Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi, “idarəedici təşkilat” dedikdə (Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən Yevlax rayonunda yaradılmış aqropark istisna olmaqla) Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində “Aqrar Tədqiqatlar Mərkəzi” publik hüquqi şəxs nəzərdə tutulur;
+2.2. bu Fərmanın 1-ci hissəsi ilə təsdiq edilmiş “Aqroparklar haqqında Nümunəvi Əsasnamə”də nəzərdə tutulmuş idarəedici təşkilatın vəzifələrini və hüquqlarını Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən Yevlax rayonunda yaradılmış aqroparka münasibətdə Azərbaycan Respublikası İqtisadiyyat Nazirliyinin tabeliyində İqtisadi Zonaların İnkişafı Agentliyi həyata keçirir.
 3. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi:
 3.1. “Aqroparklar haqqında Nümunəvi Əsasnamə”nin 3.7-ci bəndinin ikinci cümləsində, 4.3-cü bəndinin üçüncü cümləsində, 5.1.6-cı, 6.1.11-ci, 8.6.6-cı yarımbəndlərində və 8.8-ci bəndində nəzərdə tutulmuş aktları altı ay müddətində qəbul etsin;
-3.2. “Aqroparklar haqqında Nümunəvi Əsasnamə”dən irəli gələn digər vəzifələri həyata keçirsin.
+3.2. “Aqroparklar haqqında Nümunəvi Əsasnamə”dən irəli gələn digər vəzifələri həyata keçirsin.[^2]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 dekabr 2021-ci il
@@ -81,7 +83,7 @@ Aqroparklar haqqında Nümunəvi
 5.1. Səlahiyyətli orqanın vəzifələri aşağıdakılardır:
 5.1.1. aqroparkın yaradılması və fəaliyyəti sahəsində dövlət siyasətinin hazırlanmasında iştirak etmək və bu siyasətin həyata keçirilməsini təmin etmək;
 5.1.2. dövlət tərəfindən aqroparkın yaradılması, fəaliyyət müddətinin artırılması, habelə ləğv edilməsi ilə bağlı tədbirlər görmək;
-5.1.3. aqroparklarda inhisarçılığa yol verilməməsi üçün tədbirlər görmək;
+5.1.3. aqroparklarda inhisarçılığa yol verilməməsi üçün tədbirlər görmək;[^3]
 5.1.4. aqroparkların fəaliyyəti barədə illik hesabat hazırlamaq və Azərbaycan Respublikasının Prezidentinə təqdim etmək;
 5.1.5. aqroparklarda istehsal və emal olunan aqrar-sənaye məhsulları üzrə prioritet istiqamətlərin müəyyənləşdirilməsi ilə bağlı tədbirlər görmək;
 5.1.6. dövlət tərəfindən yaradılan aqroparkın idarə olunmasına görə haqqın məbləğini müəyyən etmək;
@@ -133,7 +135,7 @@ Aqroparklar haqqında Nümunəvi
 8. Aqroparkın rezidentinin fəaliyyəti
 8.1. Aqroparkın rezidenti aqroparkda sahibkarlıq fəaliyyətini Azərbaycan Respublikasının qanunlarına və idarəedici təşkilatla bağladığı müqaviləyə uyğun həyata keçirir.
 8.2. Aqroparkda fəaliyyət göstərmək üçün hüquqi və fiziki şəxslər bu Əsasnamə ilə müəyyən edilmiş qaydada aqroparkın rezidenti kimi qeydiyyatdan keçərək “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq aqroparkın rezidentinin qeydiyyat şəhadətnaməsini almalıdırlar. Aqroparkın rezidentinin aqroparkda həyata keçirdiyi investisiya layihəsi barədə məlumatlar qeydiyyat şəhadətnaməsinin əlavəsində göstərilir.
-8.2-1. Aqroparkın rezidentinin qeydiyyat şəhadətnaməsinin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^1]
+8.2-1. Aqroparkın rezidentinin qeydiyyat şəhadətnaməsinin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^4]
 8.3. Hüquqi və fiziki şəxslər aqroparkın rezidenti kimi qeydiyyatdan keçmək üçün “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq ərizə ilə idarəedici təşkilata müraciət edirlər.
 8.4. İdarəedici təşkilat ərizəni “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 31-ci maddəsinə uyğun olaraq qəbul edir, qeydiyyata alır və ərizəyə əlavə edilmiş sənədlərin “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğunluğunu yoxlayır. Ərizədə və ona əlavə edilmiş sənədlərdə aradan qaldırılması mümkün olan, ərizəçinin aqroparkın rezidenti kimi qeydiyyata alınmasından imtinaya səbəb olmayan çatışmazlıqlar aşkar edildikdə, ərizənin qeydiyyata alındığı tarixdən 5 (beş) iş günündən gec olmayaraq, idarəedici təşkilat onların aradan qaldırılması barədə məlumatı ərizəçiyə təqdim edir və ya sifarişli poçt göndərişi vasitəsilə göndərir.
 8.5. Ərizəçi həmin çatışmazlıqları məlumatı aldığı gündən ən geci 10 (on) iş günü müddətində aradan qaldırmalıdır. Bu zaman qeydiyyat müddətinin axımı dayandırılır. Çatışmazlıqların aradan qaldırılması barədə ərizəçinin müraciətindən sonra müddətin axımı bərpa olunur. Ərizəçi ərizədə və ona əlavə edilmiş sənədlərdə aşkar olunmuş çatışmazlıqları 10 (on) iş günü müddətində aradan qaldırmadıqda idarəedici təşkilat ərizənin baxılmamış saxlanılması haqqında qərar qəbul edir və bu barədə məlumatı 2 (iki) iş günü müddətində ərizəçiyə təqdim edir və ya sifarişli poçt göndərişi vasitəsilə göndərir. Ərizəçi aşkar olunmuş çatışmazlıqları aradan qaldırdıqdan sonra aqroparkın rezidenti kimi qeydiyyata alınması üçün təkrar ərizə ilə idarəedici təşkilata müraciət edə bilər.
@@ -147,7 +149,7 @@ Aqroparklar haqqında Nümunəvi
 8.7. Ərizəçi tərəfindən təqdim olunan layihə ilə bağlı investisiyanın həcminin minimal həddi kənd təsərrüfatı məhsullarının istehsalına (istehsal ediləcək məhsulun növü nəzərə alınmaqla bir hektar torpaq sahəsi üzrə), emalına, habelə işlərin görülməsinə və xidmətlərin göstərilməsinə münasibətdə ayrı-ayrılıqda müəyyən edilir.
 8.8. İdarəedici təşkilat təqdim olunan ərizəyə və ona əlavə edilən sənədlərə baxılmasının nəticəsi əsasında ərizənin qeydiyyata alındığı tarixdən 7 (yeddi) iş günündən gec olmayaraq ərizəçinin aqroparkın rezidenti kimi qeydiyyata alınması haqqında qərar qəbul edir və ərizəçiyə səlahiyyətli orqanın təsdiq etdiyi formaya uyğun aqroparkın rezidentinin qeydiyyat şəhadətnaməsini verir və ya qeydiyyat şəhadətnaməsinin verilməsindən imtinaya dair əsaslandırılmış qərar qəbul edir.
 8.8-1. İdarəedici təşkilat aqroparkın rezidentinin qeydiyyat şəhadətnaməsinin verilməsi üçün dövlət rüsumunu ödəmək vəzifəsi barədə 2 (iki) iş günü müddətində ərizəçiyə şifahi və ya yazılı formada məlumat verir. Ərizəçi tərəfindən məlumat alındığı tarixdən 5 (beş) iş günü müddətində aqroparkın rezidentinin qeydiyyat şəhadətnaməsinin verilməsi üçün dövlət rüsumu ödənilir və ödənişi təsdiq edən sənəd idarəedici təşkilata təqdim edilir.
-8.8-2. Ərizəçi tərəfindən dövlət rüsumunun ödənilməsi faktını təsdiq edən sənəd təqdim edildikdən sonra aqroparkın rezidentinin qeydiyyat şəhadətnaməsi 2 (iki) iş günündən gec olmayaraq ərizəçiyə verilir. Dövlət rüsumunun ödənilməsi faktını təsdiq edən sənəd təqdim edilmədikdə, idarəedici təşkilat tərəfindən aqroparkın rezidentinin qeydiyyat şəhadətnaməsi ləğv edilir və bu barədə məlumat 2 (iki) iş günü müddətində ərizəçiyə göndərilir.[^2]
+8.8-2. Ərizəçi tərəfindən dövlət rüsumunun ödənilməsi faktını təsdiq edən sənəd təqdim edildikdən sonra aqroparkın rezidentinin qeydiyyat şəhadətnaməsi 2 (iki) iş günündən gec olmayaraq ərizəçiyə verilir. Dövlət rüsumunun ödənilməsi faktını təsdiq edən sənəd təqdim edilmədikdə, idarəedici təşkilat tərəfindən aqroparkın rezidentinin qeydiyyat şəhadətnaməsi ləğv edilir və bu barədə məlumat 2 (iki) iş günü müddətində ərizəçiyə göndərilir.[^5]
 8.9. Ərizəçinin aqroparkın rezidenti kimi qeydiyyata alınmasından aşağıdakı hallarda imtina olunur:
 8.9.1. ərizəçi tərəfindən təqdim olunan investisiya layihəsi bu Əsasnamənin 8.6-cı bəndində göstərilən meyarlara uyğun olmadıqda;
 8.9.2. ərizədə və ona əlavə olunan sənədlərdə təhrif olunmuş məlumatlar olduqda, yaxud sənədlər tam təqdim edilmədikdə.
@@ -201,8 +203,14 @@ Səlahiyyətli orqanın qərarı ilə aqroparkın yaradılması və fəaliyyəti
 13.3. Aqroparkın qeydiyyatının ləğv edilməsi və ona dair məlumatların Reyestrdən çıxarılması onun rezidenti olmuş hüquqi və fiziki şəxslərin həmin ərazidə fəaliyyətinin davam etdirilməsinə mane olmur.
 13.4. Dövlət tərəfindən yaradılan aqroparkın ləğvi haqqında qərarı səlahiyyətli orqan, özəl aqroparkın ləğvi haqqında qərarı isə onun rezidenti qəbul edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 3 fevral 2025-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Azərbaycan” qəzeti, 4 fevral 2025-ci il, № 24)
+1. 3 fevral 2025-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Azərbaycan” qəzeti, 4 fevral 2025-ci il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 109)
+2. 14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 aprel 2025-ci il, “Xalq” qəzeti, 15 aprel 2025-ci il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 330)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 3 fevral 2025-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqroparklar haqqında Nümunəvi Əsasnamə”yə yeni məzmunda 8.2-1-ci bənd əlavə edilmişdir.
-[^2]: 3 fevral 2025-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqroparklar haqqında Nümunəvi Əsasnamə”yə yeni məzmunda 8.8-1-ci və 8.8-2-ci bəndlər əlavə edilmişdir.
+[^1]: 14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2. Müəyyən edilsin ki, “Aqroparklar haqqında Nümunəvi Əsasnamə”də səlahiyyətli orqan dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur.
+[^2]: 14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənd ləğv edilmişdir.
+[^3]: 14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqroparklar haqqında Nümunəvi Əsasnamə”nin 5.1.3-cü yarımbəndi ləğv edilmişdir.
+[^4]: 3 fevral 2025-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqroparklar haqqında Nümunəvi Əsasnamə”yə yeni məzmunda 8.2-1-ci bənd əlavə edilmişdir.
+[^5]: 3 fevral 2025-ci il tarixli 317 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Aqroparklar haqqında Nümunəvi Əsasnamə”yə yeni məzmunda 8.8-1-ci və 8.8-2-ci bəndlər əlavə edilmişdir.
