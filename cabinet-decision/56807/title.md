@@ -15,7 +15,7 @@ Bakı şəhəri, 26 aprel 2024-cü il
 “Regional Su Meliorasiya Xidməti” publik hüquqi şəxsin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. Regional Su Meliorasiya Xidməti (bundan sonra – Xidmət) meliorasiya və irriqasiya sahəsində xidmətlər göstərən, dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin istismarını və mühafizəsini, balansında (istifadəsində) olan su təsərrüfatı obyektlərinin (su anbarlarının, kanalların, boru xətlərinin və s.) istismarını həyata keçirən, həmçinin Azərbaycan Respublikasının rayon və şəhərlərində (Bakı, Sumqayıt, Gəncə, Mingəçevir və Şirvan şəhərləri (bundan sonra – iri şəhərlər) istisna olmaqla) istehlakçıların məişət (təsərrüfat) – içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir;
+1.1. Regional Su Meliorasiya Xidməti (bundan sonra – Xidmət) meliorasiya və irriqasiya sahəsində xidmətlər göstərən, dövlət mülkiyyətində olan meliorasiya və irriqasiya sistemlərinin istismarını və mühafizəsini, balansında (istifadəsində) olan su təsərrüfatı obyektlərinin (su anbarlarının, kanalların, boru xətlərinin və s.) istismarını həyata keçirən, həmçinin Azərbaycan Respublikasının rayon və şəhərlərində (Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərləri (bundan sonra – iri şəhərlər) istisna olmaqla) istehlakçıların məişət (təsərrüfat) – içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir; [^1]
 1.2. Xidmət Azərbaycan Dövlət Su Ehtiyatları Agentliyinin (bundan sonra – Agentlik) tabeliyində fəaliyyət göstərir.
 1.3. Xidmət öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, bu Nizamnaməni, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarlarını, həmçinin sərəncamlarını, digər normativ hüquqi aktları və Agentliyin sədrinin əmr və sərəncamlarını rəhbər tutur.
 1.4. Xidmət öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünü-idarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
@@ -193,7 +193,7 @@ Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezi
 “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxsin
 NİZAMNAMƏSİ
 1. Ümumi müddəalar
-1.1. İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti (bundan sonra – Xidmət) Bakı, Sumqayıt, Gəncə, Mingəçevir və Şirvan şəhərlərində (bundan sonra – iri şəhərlər) istehlakçıların məişət (təsərrüfat) - içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir.
+1.1. İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti (bundan sonra – Xidmət) Bakı, Sumqayıt, Gəncə, Mingəçevir, Naxçıvan və Şirvan şəhərlərində (bundan sonra – iri şəhərlər) istehlakçıların məişət (təsərrüfat) - içməli, istehsalat və digər məqsədlər üçün su ilə təmin olunması, yağış və tullantı sularının emalı və axıdılması (bundan sonra – müvafiq sahə) xidmətlərini göstərən publik hüquqi şəxsdir. [^2]
 1.2. Xidmət Azərbaycan Dövlət Su Ehtiyatları Agentliyinin (bundan sonra – Agentlik) tabeliyində fəaliyyət göstərir.
 1.3. Xidmət öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, bu Nizamnaməni, Azərbaycan Respublikası Nazirlər Kabinetinin digər qərarlarını, həmçinin sərəncamlarını, digər normativ hüquqi aktlarını və Agentliyin sədrinin əmr və sərəncamlarını rəhbər tutur.
 1.4. Xidmət öz vəzifələrini yerinə yetirərkən və hüquqlarını həyata keçirərkən dövlət orqanları (qurumları) ilə, yerli özünü-idarəetmə orqanları ilə, beynəlxalq və qeyri-hökumət təşkilatları ilə, digər hüquqi və fiziki şəxslərlə qarşılıqlı əlaqədə fəaliyyət göstərir.
@@ -772,3 +772,9 @@ NİZAMNAMƏSİ
 7.4. İnstitut öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. İnstitutun ləğvi və yenidən təşkili
 İnstitutun ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 aprel 2025-ci il, “Xalq” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 398)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Regional Su Meliorasiya Xidməti” publik hüquqi şəxsin Nizamnaməsi”nin 1.1-ci bəndinə “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
+[^2]: 15 aprel 2025-ci il tarixli 110 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxsin Nizamnaməsi”nin 1.1-ci bəndinə “Mingəçevir” sözündən sonra “, Naxçıvan” sözü əlavə edilmişdir.
