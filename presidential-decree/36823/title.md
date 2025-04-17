@@ -5,8 +5,8 @@ Uğurlu inkişafın təmin edilməsi üçün növbəti dövrlərdə də, müasir
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Milli iqtisadiyyat və iqtisadiyyatın əsas sektorları üzrə strateji yol xəritələrinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 6 dekabr tarixli 1138 nömrəli Fərmanının tətbiqi ilə əlaqədar dövlət əmlakının idarə edilməsinin səmərəliliyini artırmaq, korporativ idarəetmə prinsiplərinə əsaslanan hesabatlılıq və nəzarət sistemini formalaşdırmaq, dövlətə məxsus müəssisələr arasında əlverişli kooperasiya əlaqələrinin yaradılmasına və istehsal potensialının dəyər zəncirinin həlqələri üzrə artırılmasına nail olmaq məqsədilə qərara alıram:
 1. Səhmləri dövlətə məxsus olan “Azərbaycan Sənaye Korporasiyası” Açıq Səhmdar Cəmiyyəti yaradılsın.
 2. “Azərbaycan Sənaye Korporasiyası” Açıq Səhmdar Cəmiyyətinin (bundan sonra – “ASK” ASC) strukturu təsdiq edilsin (əlavə olunur).
-3. Müəyyən edilsin ki:
-3.1. “ASK” ASC-də 6 üzvdən ibarət Müşahidə Şurası yaradılır;[^1]
+3. Müəyyən edilsin ki:[^1]
+3.1. “ASK” ASC-də 6 üzvdən ibarət Müşahidə Şurası yaradılır;[^2]
 3.2. “ASK” ASC-nin fəaliyyətinə cari rəhbərliyi Baş direktor həyata keçirir;
 3.3. “ASK” ASC-də Azərbaycan Respublikasının Mülki Məcəlləsi ilə ümumi yığıncağın müstəsna səlahiyyətlərinə aid edilmiş məsələləri Azərbaycan Respublikasının Prezidenti həll edir;
 3.4. “ASK” ASC-nin strukturunun təsdiqini, işçilərinin əməkhaqlarının müəyyənləşdirilməsini və nizamnaməsi ilə Müşahidə Şurasına həvalə edilmiş digər səlahiyyətləri “ASK” ASC-nin Müşahidə Şurası həyata keçirir;
@@ -58,6 +58,8 @@ STRUKTURU
 2.5. İnsan resursları departamenti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 aprel 2020-ci il tarixli 997 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 21 aprel 2020-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 414)
+2. 17 aprel 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 aprel 2025-ci il, “Xalq” qəzeti, 18 aprel 2025-ci il, № 76, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 334)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 20 aprel 2020-ci il tarixli 997 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndində “5” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
+[^1]: 17 aprel 2025-ci il tarixli 367 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə ləğv edilmişdir.
+[^2]: 20 aprel 2020-ci il tarixli 997 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bəndində “5” rəqəmi “6” rəqəmi ilə əvəz edilmişdir.
