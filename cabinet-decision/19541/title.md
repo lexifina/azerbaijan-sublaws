@@ -22,10 +22,12 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 8. "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin müvəqqəti yaşayış yeri ilə təmin olunma qaydası və həmin müvəqqəti yaşayış yerlərində yaşamaq müddətinin artırılmasının müstəsna halları"nın təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 18 aprel tarixli, 91 nömrəli qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 4, maddə 311, № 8, maddə 787) aşağıdakı dəyişikliklər edilsin:
 8.1. adında və 1-ci bəndində "müvəqqəti yaşayış yeri" sözləri "manevr fondu yaşayış sahəsi" sözləri ilə, "müvəqqəti yaşayış yerlərində" sözləri "manevr fondu yaşayış sahələrində" sözləri ilə əvəz edilsin;
 8.2. həmin qərarla təsdiq edilmiş "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin müvəqqəti yaşayış yeri ilə təmin olunma qaydası və həmin müvəqqəti yaşayış yerlərində yaşamaq müddətinin artırılmasının müstəsna halları"nın adında, 1-ci, 3-8-ci bəndlərdə, 9-cu bəndin birinci və ikinci cümlələrində, 10-11-ci bəndlərdə, 12-ci bəndin ikinci abzasında, 15-16-cı, 18-19-cu bəndlərdə ismin müvafiq hallarında "müvəqqəti yaşayış yeri" sözləri ismin müvafiq hallarında "manevr fondu yaşayış sahəsi" sözləri ilə, 13-cü bənddə (hər iki halda) "müvəqqəti yaşayış yerlərinin" sözləri "manevr fondu yaşayış sahələrinin" sözləri ilə, 17-ci bənddə "müvəqqəti ayrılmış yaşayış yerinə" sözləri "ayrılmış manevr fondu yaşayış sahəsinə" sözləri ilə əvəz edilsin.
-9. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 13 iyun tarixli, 138 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 6, maddə 590) ilə təsdiq edilmiş "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə"yə aşağıdakı əlavə və dəyişiklik edilsin:
+9. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 13 iyun tarixli 138 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 6, maddə 590) ilə təsdiq edilmiş "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiya mərkəzlərinin yaradılması haqqında Əsasnamə"yə aşağıdakı əlavə və dəyişiklik edilsin:[^1]
 9.1. 2.4.11-ci yarımbənddə "göndərilməsinə" sözündən sonra «və sosial kirayə müqaviləsinə əsasən növbədənkənar yaşayış sahələrinin verilməsinə" sözləri əlavə edilsin;
 9.2. 5.2-ci bənddə "müvəqqəti yaşayış sahəsi" sözləri "manevr fondu yaşayış sahəsi" sözləri ilə əvəz edilsin.
 10. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİ-ZADƏ
 Bakı şəhəri, 14 aprel 2010-cu il
 № 68
+
+[^1]: 16 aprel 2025-ci il tarixli 112 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9-cu bənd ləğv edilmişdir.
