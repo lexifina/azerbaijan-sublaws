@@ -1,5 +1,5 @@
 “Sağlamlıq imkanları məhdud olan şəxslərin təhsili üçün xüsusi təhsilin dövlət standartları”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Ümumi təhsil haqqında” Azərbaycan Respublikasının 2019-cu il 29 mart tarixli 1532-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 27 may tarixli 711 nömrəli Fərmanının 2.3-cü bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 “Sağlamlıq imkanları məhdud olan şəxslərin təhsili üçün xüsusi təhsilin dövlət standartları” təsdiq edilsin (əlavə olunur).
 Əli ƏSƏDOV
@@ -98,7 +98,7 @@ Qeydlər:
 7.8.5. fənn müəllimləri.
 7.9. Fərdi tədris planı təhsil müəssisəsinin rəhbəri tərəfindən təsdiq edilir və təhsilalanın yarımillik qiymətləndirilməsinə əsasən mütəmadi yenilənir.
 7.10. Təhsil müəssisələrində təlimin səmərəliliyinin artırılmasına xidmət edən müvafiq gün rejimi yaradılır, təlim-tərbiyə prosesində təhsilalanların fərdi inkişafı üçün həkimlərin tibbi tövsiyələri nəzərə alınır.
-7.11. Görmə qabiliyyəti tam məhdud olanlar və zəif görənlər üçün təhsil müəssisələrində:
+7.11. Görmə qabiliyyəti tam və qismən məhdud olanlar üçün təhsil müəssisələrində:[^1]
 7.11.1. görmə qabiliyyətinin mühafizə olunması üçün həkim məsləhəti əsasında təhsilalanların görmə və fiziki yükünün xüsusi həddi müəyyənləşdirilir və tətbiq edilir;
 7.11.2. təhsilalanların görmə pozuntusunun dərəcəsi və xarakteri nəzərə alınaraq, onların görmə qabiliyyətini korreksiya etmək məqsədilə optik cihaz və vasitələrdən istifadə olunur;
 7.11.3. təhsilalanların görmə pozuntusunun dərəcəsi və görmə yükü nəzərə alınaraq, siniflərin normativ üzrə işıqlandırılması (500-1500 lüks) təmin edilir.
@@ -110,7 +110,7 @@ Qeydlər:
 7.15.2. eşitmə qabiliyyəti qismən məhdud olan və eşitmə qabiliyyətini sonradan itirmiş şəxslərin təhsil müddəti I bölmədə 10 il (I-X siniflər), II bölmədə 12 ildir (I-XII siniflər). I bölməyə eşitmə qabiliyyətinə görə nitq inkişafında yüngül formada, II bölməyə isə nitq inkişafında ağır formada pozuntusu olan şəxslər qəbul edilirlər. Hər iki bölmənin təhsilalanları ümumi orta təhsil səviyyəsi üzrə tədris proqramları həcmində təhsil alırlar;
 7.15.3. ağır nitq pozuntularının aradan qaldırılması üzrə aparılan işlər səmərəli nəticə verərsə, IX sinifdən sonra psixoloji-tibbi-pedaqoji komissiyanın qərarı əsasında onlar I bölmənin müvafiq sinfinə keçirilə bilərlər. Lazımi təlim-tərbiyə şəraiti və maddi-tədris bazası olduğu hallarda, valideynlərin və təhsilalanların arzusu ilə I bölmədə XI-XII siniflər təşkil edilə bilər. I bölmənin XI-XII siniflərində təhsilalanlar tam orta təhsil səviyyəsi üzrə tədris proqramları həcmində təhsil alırlar;
 7.15.4. nitq pozuntusu olan şəxslərin I bölmədə təhsil müddəti 10 il (I-X siniflər), II bölmədə isə 9 ildir (I-IX siniflər). I bölməyə ümumi nitq inkişafında ağır pozuntusu olan, II bölməyə isə ağır formalı qeyri-iradi nitq pozuntusu olan şəxslər qəbul edilirlər. Hər iki bölmədə təhsilalanlar ümumi orta təhsil səviyyəsi üzrə tədris proqramları həcmində təhsil alırlar;
-7.15.5. görmə qabiliyyəti tam məhdud olanların və zəif görənlərin təhsil müddəti 12 ildir (I-XII siniflər). Bu şəxslərə internat tipli müəssisənin I-X siniflərində ümumi orta təhsil səviyyəsində, XI-XII siniflərində isə tam orta təhsil səviyyəsində təhsil verilir;
+7.15.5. görmə qabiliyyəti tam və qismən məhdud olanların təhsil müddəti 12 ildir (I-XII siniflər). Bu şəxslərə internat tipli müəssisənin I-X siniflərində ümumi orta təhsil səviyyəsində, XI-XII siniflərində isə tam orta təhsil səviyyəsində təhsil verilir;[^2]
 7.15.6. əqli geriliyi olan şəxslərin təhsil müddəti 9 ildir (I-IX siniflər). Əqli geriliyi olan şəxslər bu müddət ərzində ümumi orta təhsil səviyyəsi üzrə tədris proqramları həcmində təhsil alırlar. Əqli geriliyi olan şəxslərin təhsil aldığı təhsil müəssisələrində lazımi maddi-tədris bazası və kadr potensialı olduqda, onlara müvafiq peşələr öyrədilir. Bu təhsil müəssisələrində təhsil müddəti 10 ildir (I-X siniflər);
 7.15.7. dayaq-hərəkət aparatının funksiyalarının pozuntuları olan şəxslərin təhsil müddəti 10 ildir (I-X siniflər). Bu müddətdə təhsilalanlar ümumi orta təhsil səviyyəsi üzrə tədris proqramları həcmində təhsil alırlar;
 7.15.8. mürəkkəb və ağır çatışmazlığı olan şəxslərin təhsil müddəti 11 ildir (I-XI siniflər). Bu müddətdə təhsilalanlar ümumi orta təhsil səviyyəsi üzrə tədris proqramları həcmində təhsil alırlar;
@@ -161,3 +161,9 @@ Qeydlər:
 8.8. Summativ qiymətləndirmə hər bir fənn üzrə təhsil proqramı (kurikulumu) ilə müəyyənləşdirilmiş məzmun standartlarının və fərdi tədris planı üzrə bilik, bacarıq və vərdişlərin mənimsənilməsində təhsilalanların nailiyyətlərinin müəyyən olunması məqsədilə aparılır.
 8.9. Təhsilalanların yekun attestasiyası ümumi təhsil pilləsinin ümumi orta və tam orta təhsil səviyyələrini başa vuran təhsilalanların təhsildə nailiyyətlərinin qiymətləndirilməsi məqsədilə həyata keçirilir.
 8.10. Təhsilalanlar (əqli geriliyi olanlar istisna olmaqla) milli və beynəlxalq qiymətləndirmə tədqiqatlarına cəlb edilirlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 aprel 2025-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 aprel 2025-ci il, “Xalq” qəzeti, 23 aprel 2025-ci il, № 80)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 aprel 2025-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan şəxslərin təhsili üçün xüsusi təhsilin dövlət standartları”nın 7.11-ci bəndində “məhdud olanlar və zəif görənlər” sözləri “və qismən məhdud olanlar” sözləri ilə əvəz edilmişdir.
+[^2]: 18 aprel 2025-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sağlamlıq imkanları məhdud olan şəxslərin təhsili üçün xüsusi təhsilin dövlət standartları”nın 7.15.5-ci yarımbəndinin birinci cümləsində “məhdud olanların və zəif görənlərin” sözləri “və qismən məhdud olanların” sözləri ilə əvəz edilmişdir.
