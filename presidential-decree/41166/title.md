@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Azərbaycan Respublikasının Mülki Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1436-VQD nömrəli Qanununun tətbiqi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Mülki Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2018-ci il 28 dekabr tarixli 1436-VQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədi ilə qərara alıram:
@@ -8,8 +7,13 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Azərbaycan Respublikasının Mülki Prosessual Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
-3. Müəyyən edilsin ki, Azərbaycan Respublikası Mülki Prosessual Məcəlləsinin 10-1.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Ədliyyə Nazirliyi həyata keçirir.
+3. Müəyyən edilsin ki, Azərbaycan Respublikası Mülki Prosessual Məcəlləsinin 10-1.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Ədliyyə Nazirliyi həyata keçirir. [^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 28 dekabr 2018-ci il
 № 455
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2025-ci il tarixli 373 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2025-ci il, “Azərbaycan” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 340)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 aprel 2025-ci il tarixli 373 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissə ləğv edilmişdir.
