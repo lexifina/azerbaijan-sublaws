@@ -23,7 +23,10 @@ Eyni zamanda, ədalət mühakiməsi mexanizmlərinin effektiv fəaliyyətinin t�
 5.4. ədalət mühakiməsinin həyata keçirilməsində aşkarlığın və qərəzsizliyin daha dolğun şəkildə təmin edilməsi məqsədilə aşağıdakı sahələrdə “Məhkəmələr və hakimlər haqqında” Azərbaycan Respublikası Qanununun tələblərinə məhkəmələrin riayət etməsinin mütəmadi monitorinqini aparsın:
 5.4.1. məhkəmə qərarlarının elektron qaydada dərc edilməsi;
 5.4.2. məhkəmələrdə işlərin təsadüfi və avtomatik şəkildə elektron qaydada bölüşdürülməsi;
-5.4.3. qeyri-prosessual münasibətlərin yolverilməzliyinin təmin edilməsi.
+5.4.3. qeyri-prosessual münasibətlərin yolverilməzliyinin təmin edilməsi;
+5.5. ədalət mühakiməsinin əlçatanlığını və şəffaflığını daha da artırmaq məqsədilə: [^1]
+5.5.1. “Elektron məhkəmə” informasiya sistemində dərc edilən məhkəmə qərarları üzrə müxtəlif meyarlar əsasında effektiv axtarış aparmaq üçün müvafiq funksional imkan yaradılması üçün tədbirlər görsün;
+5.5.2. fiziki və hüquqi şəxslərin “Elektron məhkəmə” informasiya sistemindən istifadəsinin təşviqi üçün tədbirlər görsün.
 6. Azərbaycan Respublikasının Ali Məhkəməsinə tövsiyə edilsin ki:
 6.1. məhkəmələrdə hüquqi məsələlərin həllinə yanaşmanın sabitliyini təmin etmək məqsədilə vahid məhkəmə təcrübəsinin formalaşdırılması üçün ciddi tədbirlər görsün;
 6.2. ədalət mühakiməsinin keyfiyyətinin artırılması məqsədilə məhkəmə təcrübəsinin öyrənilməsi və ümumiləşdirilməsi sahəsində fəaliyyətini gücləndirsin;
@@ -33,7 +36,7 @@ Eyni zamanda, ədalət mühakiməsi mexanizmlərinin effektiv fəaliyyətinin t�
 7.2. məhkəmələrin və digər orqanların qərarlarının icrasının sürətləndirilməsi və effektivliyinin artırılması məqsədilə bu sahədə qanunvericiliyin təkmilləşdirilməsi ilə bağlı təkliflərini iki ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 7.3. məhkəmələrin və digər orqanların qərarlarının icrasının alternativ mexanizmləri, o cümlədən icranın özəl qurumlara həvalə edilməsi ilə bağlı qabaqcıl beynəlxalq təcrübəni öyrənsin və həmin təcrübənin Azərbaycan Respublikasında tətbiqinin mümkünlüyü barədə üç ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 7.4. məhkəmə ekspertizası fəaliyyətinin alternativ mexanizmləri, o cümlədən ekspertizanın özəl qurumlar tərəfindən həyata keçirilməsi ilə bağlı beynəlxalq təcrübəni təhlil etsin və müvafiq təkliflərini üç ay müddətində Azərbaycan Respublikasının Prezidentinə təqdim etsin;
-7.5. ədalət mühakiməsinin əlçatanlığını və şəffaflığını daha da artırmaq məqsədilə:
+7.5. ədalət mühakiməsinin əlçatanlığını və şəffaflığını daha da artırmaq məqsədilə: [^2]
 7.5.1. “Elektron məhkəmə” informasiya sisteminin tətbiqi ilə əlaqədar təşkilati işlərin yekunlaşdırılmasını təmin etsin;
 7.5.2. “Elektron məhkəmə” informasiya sistemində dərc edilən məhkəmə qərarları üzrə müxtəlif meyarlar əsasında effektiv axtarış aparmaq üçün müvafiq funksional imkan yaradılması məqsədilə tədbirlər görsün;
 7.5.3. fiziki və hüquqi şəxslərin “Elektron məhkəmə” informasiya sistemindən istifadəsinin təşviqi üçün tədbirlər görsün;
@@ -56,3 +59,9 @@ Eyni zamanda, ədalət mühakiməsi mexanizmlərinin effektiv fəaliyyətinin t�
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 3 aprel 2019-cu il
 № 604
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2025-ci il, “Xalq” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 341)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.4.3-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 5.5-ci bənd əlavə edilmişdir.
+[^2]: 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7.5-ci bənd ləğv edilmişdir.

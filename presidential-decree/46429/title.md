@@ -20,10 +20,10 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
  | Ədliyyə Nazirliyi üzrə
 3.1. | “Elektron notariat” informasiya sistemi
 3.2. | “Vətəndaşlıq vəziyyəti aktları” avtomatlaşdırılmış qeydiyyat informasiya sistemi
-3.3. | “Elektron məhkəmə” informasiya sistemi
+3.3. [^4] | “Elektron məhkəmə” informasiya sistemi
  | Səhiyyə Nazirliyi üzrə
 4.1. | Vətəndaşın Elektron Sağlamlıq Kartı Sistemi
- | Elm və Təhsil Nazirliyi üzrə[^4]
+ | Elm və Təhsil Nazirliyi üzrə[^5]
 5.1. | Təhsil Mərkəzləşdirilmiş İnformasiya Sistemi
  | İqtisadiyyat Nazirliyi üzrə
 6.1. | Daşınmaz Əmlakın Qeydiyyatı, Kadastrı və İdarə Edilməsi Sistemi
@@ -37,13 +37,18 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 9.1. | İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin icbari tibbi sığorta sahəsində vahid elektron informasiya sistemi
  | Kredit Büroları üzrə
 10.1. | Kredit tarixçələrinin məlumat bazası
+ | Məhkəmə-Hüquq Şurası üzrə[^6]
+11.1. | “Elektron məhkəmə” informasiya sistemi
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 349)
 2. 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 iyul 2023-cü il, “Azərbaycan” qəzeti, 13 iyul 2023-cü il, № 144, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 932)
 3. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
+4. 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 aprel 2025-ci il, “Xalq” qəzeti, 20 aprel 2025-ci il, № 78, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 341)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adına və 1 – 3-cü hissələrə “uşaqlar” sözündən sonra “, himayədar ailə” sözləri əlavə edilmişdir.
 [^2]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^3]: 12 iyul 2023-cü il tarixli 2207 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın adına “uşaqlar” sözündən sonra “, himayədar ailə” sözləri əlavə edilmişdir.
-[^4]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın “İnformasiya sisteminin və ehtiyatının adı” sütununda “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^4]: 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 3.3-cü bənd ləğv edilmişdir.
+[^5]: 03 mart 2023-cü il tarixli 2054 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın “İnformasiya sisteminin və ehtiyatının adı” sütununda “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^6]: 19 aprel 2025-ci il tarixli 374 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Valideyn himayəsindən məhrum olmuş uşaqlar, himayədar ailə və övladlığagötürmə” altsisteminə inteqrasiya olunacaq dövlət orqanlarının (qurumlarının) və digər aidiyyəti qurumların informasiya sistemlərinin və ehtiyatlarının Siyahısı”na yeni məzmunda on birinci hissə əlavə edilmişdir.
