@@ -52,7 +52,7 @@ Nazir Fərid Əhmədov
 3.3.4. şəxs eyni hərrac predmeti üzrə əvvəlki hərracın qalibi olduqda, lakin əmlakın satış qiymətini ödəmədikdə, yaxud əmlakı təklif etdiyi qiymətə almaqdan imtina etdikdə;
 3.3.5. müraciət elanda göstərilən müraciətlərin qəbulu müddəti qurtardıqdan sonra təqdim edildikdə.
 3.4. Hərracda iştirak üçün müraciət etmiş şəxsə bu Qaydanın 3.1–3.3-cü bəndlərinin tələbləri nəzərə alınmaqla hərracın tarixi və vaxtı göstərilməklə iştirakçı kimi qeydə alınması barədə, yaxud səbəbi göstərilməklə iştirakçı qismində qeydə alınmasından imtina edilməsi barədə “elektron kabinet”i vasitəsilə bildiriş göndərilir.
-3.5. Hərracda iştirak üçün behin məbləği daşınmaz əmlaka münasibətdə minimum satış qiymətinin 5 faizi, daşınar əmlaka münasibətdə isə həmin qiymətin 10 faizi həcmində müəyyən edilir. İcra sənədi üzrə tələbkar beh ödəməkdən azaddır.
+3.5. Hərracda iştirak üçün behin məbləği daşınmaz əmlaka münasibətdə minimum satış qiymətinin 5 faizi, daşınar əmlaka münasibətdə isə həmin qiymətin 10 faizi həcmində müəyyən edilir. İcra sənədi üzrə tələbkar beh ödəməkdən azaddır. [^1]
 3.6. Hərracın keçirilməsinə 1 iş günü qalanadək iştirakçılara sifarişçi tərəfindən satışa çıxarılan əmlakla tanış olmaq üçün imkan yaradılır.
 3.7. Aşağıdakı hallarda hərrac baş tutmamış sayılır:
 3.7.1. hərracın iştirakçısı olmadıqda;
@@ -105,3 +105,8 @@ Hərracların keçirilməsi ilə bağlı xərclər Qanunun 79 və 81-ci maddəl�
 7.1. Sifarişçi tərəfindən verilən sifarişlər və bu sifarişlər üzrə keçirilmiş hərracların nəticələri barədə məlumatlar (hərracın başlanması, başa çatması, aparılan əməliyyatlar və s.) təşkilatçı tərəfindən arxivləşdirilir və tələb olunduğu təqdirdə təqdim edilməlidir.
 7.2 Hərraca çıxarılan bütün əmlaklar ümumi siyahıda göstərilməklə yanaşı, hərracın mərhələsinə, əmlakların mülkiyyət formasına, növünə, qiymətinə, ünvanına, yeni və ya işlənmiş olmasına, sifarişlər üzrə bu Qayda ilə müəyyən edilən hərəkətlərin başlanması və başa çatması müddətlərinə görə təsnifatlaşdırılır.
 7.3. Hərracın Qanunun və bu Qaydanın tələblərinin pozulmaqla həyata keçirilməsini irəli sürən şəxs qanunvericiliyə uyğun olaraq məhkəmədə iddia qaldırmaq hüququna malikdir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 aprel 2025-ci il tarixli 5-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504230005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 aprel 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 aprel 2025-ci il tarixli 5-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504230005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 23 aprel 2025-ci il) ilə “İcra sənədinin icrası ilə bağlı borclunun əmlakının elektron hərracda satılması Qaydası”nın 3.5-ci bəndinin ikinci cümləsi çıxarılmışdır.
