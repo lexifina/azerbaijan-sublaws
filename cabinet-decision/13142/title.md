@@ -144,15 +144,15 @@ Sıra №-si | Diplomatik xidmət əməkdaşları | Yaşayış sahəsinin yuxar�
 2. | Baş konsul | 150
 2-1.[^21] | Səfir müavini, daimi nümayəndənin müavini | 80
 3. | Müşavir-elçi , daimi nümayəndənin müavini | 70
-4. | Müşavir, hərbi attaşe (nümayəndə) | 60
-5. | Birinci katib, konsul, hərbi attaşenin (nümayəndənin) baş köməkçisi, ikinci katib, vitse-konsul, maliyyə məsələləri üzrə attaşe | 50
-6. | Üçüncü katib, konsul agenti, hərbi attaşenin (nümayəndənin) köməkçisi, attaşe, mühafizəni həyata keçirən zabitlər [^22] | 40
-7. | Digər işçilər, əməliyyat əməkdaşı [^23] | 35
+4. | Müşavir, hərbi attaşe (nümayəndə)[^22] | 60
+5. | Birinci katib, konsul, hərbi attaşenin (nümayəndənin) baş köməkçisi, ikinci katib, vitse-konsul, maliyyə məsələləri üzrə attaşe[^23] | 50
+6. | Üçüncü katib, konsul agenti, hərbi attaşenin (nümayəndənin) köməkçisi, attaşe, mühafizəni həyata keçirən zabitlər [^24] | 40
+7. | Digər işçilər, əməliyyat əməkdaşı [^25] | 35
 Qeydlər: 1. Diplomatik nümayəndəlikdə çalışan diplomatik xidmət əməkdaşı ilə birlikdə yaşayan 2 və daha çox ailə üzvü olduqda, diplomatik nümayəndəliyin rəhbəri göstərilən yaşayış sahəsinin yuxarı həddini (adambaşına düşən yaşayış sahəsi 12 kv. metrdən artıq olmamaqla) artıra bilər.
 2. Yaşayış yerinin sahəsi nəzərdə tutulmuş normalardan (diplomatik nümayəndəliyin rəhbəri tərəfindən müvafiq qaydada artırılmış normalar nəzərə alınmaqla) yuxarı olduğu təqdirdə, artıq olan sahənin haqqı diplomatik xidmət əməkdaşının öz şəxsi vəsaiti hesabına ödənilir.
 3. Yaşayış sahəsinə yataq otaqlarının tutduğu sahə daxil edilir.
 “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 3 nömrəli əlavə
-Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında xidməti minik və digər avtonəqliyyat vasitələri üçün aylıq yürüş həddinin və istismar xərclərinin normaları, xidməti minik avtomobillərinin say həddi (limiti)[^24]
+Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında xidməti minik və digər avtonəqliyyat vasitələri üçün aylıq yürüş həddinin və istismar xərclərinin normaları, xidməti minik avtomobillərinin say həddi (limiti)[^26]
 1. Azərbaycan Respublikasının diplomatik nümayəndəliklərində tam iş vaxtı üzrə xidməti minik və digər avtonəqliyyat vasitələri üçün aylıq yürüş həddinin normaları aşağıdakı kimi müəyyən edilir:
 Sıra №-si | Avtonəqliyyat vasitələrinin növləri | Aylıq yürüş həddi (km)
 1. | Diplomatik nümayəndəliklərin rəhbərlərinin xidməti minik avtomobilləri | 1500
@@ -248,7 +248,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 2.22. | Polşa Respublikası
 2.23. | Rumıniya
 2.24. | Serbiya Respublikası
-2.24-1.[^25] | Slovakiya Respublikası
+2.24-1.[^27] | Slovakiya Respublikası
 2.25. | Türkiyə Respublikası
 2.26. | Yunanıstan Respublikası
 3. | Böyük Britaniya funt sterlinqi
@@ -334,7 +334,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun təsis olunduğu
 71. | Rumıniya, Buxarest şəhəri | 2,775
 72. | Serbiya Respublikası, Belqrad şəhəri | 3,015
 73. | Səudiyyə Ərəbistanı Krallığı, Ər-Riad şəhəri | 3,410
-73-1. [^26] | Slovakiya Respublikası, Bratislava şəhəri | 2,829
+73-1. [^28] | Slovakiya Respublikası, Bratislava şəhəri | 2,829
 74. | Suriya Ərəb Respublikası, Dəməşq şəhəri | 2,893
 75. | Tailand Krallığı, Banqkok şəhəri | 3,308
 76. | Tacikistan Respublikası, Düşənbə şəhəri | 2,992
@@ -355,7 +355,7 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 4. | Suriya Ərəb Respublikası
 5. | Ukrayna
 6. | Fələstin Dövləti
-7. [^27] | İsrail Dövləti
+7. [^29] | İsrail Dövləti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 2. 26 dekabr 2012-ci il tarixli 322 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012-ci il, № 12, maddə 1385)
@@ -366,6 +366,8 @@ Sıra №-si | Diplomatik nümayəndəliyin və ya konsulluğun fəaliyyət gös
 7. 27 mart 2017-ci il tarixli 104 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 29 mart 2017-ci il, № 63, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 3, maddə 502)
 8. 23 sentyabr 2020-ci il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 9, maddə 1224)
 9. 31 yanvar 2023-cü il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 fevral 2023-cü il, № 24, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 1, maddə 148)
+10. 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, “Azərbaycan” qəzeti, 15 noyabr 2023-cü il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1570)
+11. 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 415)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 31 yanvar 2023-cü il tarixli 29 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na yeni məzmunda 1.1-1-ci bənd əlavə edilmişdir.
@@ -417,11 +419,14 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     4. | Üçüncü katib, konsul agenti, hərbi attaşenin (nümayəndənin) köməkçisi, attaşe, mühasib | 40
     5. | Digər işçilər | 35
 [^21]: 12 iyul 2013-cü il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə cədvəlinin 3-cü sırasından “, daimi nümayəndənin müavini” sözləri çıxarılmışdır və cədvələ 2-1-ci sıra əlavə edilmişdir.
-[^22]: 23 sentyabr 2020-ci il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normalan”nın cədvəlində “Diplomatik xidmət əməkdaşları” sütununun 6-cı sırasında “mühafizə zabiti, zabit-mütəxəssis” sözləri “mühafizəni həyata keçirən zabitlər” sözləri ilə əvəz edilmişdir.
-    [19] 14 avqust 2013-cü il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları"na 2 nömrəli əlavə - "Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normaları"nın cədvəlinnin . “Diplomatik xidmət əməkdaşları” sütununun 6-cı sırasına “attaşe” sözündən sonra “, mühafizə zabiti, zabit-mütəxəssis” sözləri əlavə edilmişdir.
-[^23]: 14 avqust 2013-cü il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları"na 2 nömrəli əlavə - "Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normaları"nın cədvəlinnin . “Diplomatik xidmət əməkdaşları” sütununun “Diplomatik xidmət əməkdaşları” sütununun 7-ci sırasına “Digər işçilər” sözlərindən sonra “, əməliyyat işçisi” sözləri əlavə edilmişdir.
+[^22]: 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 2 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normaları”nın “Diplomatik xidmət əməkdaşları” sütunun 4-cü sətirdən “, hərbi attaşe (nümayəndə)” sözləri çıxarılmışdır.
+[^23]: 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 2 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normaları”nın “Diplomatik xidmət əməkdaşları” sütunun 5-ci sətirdən “hərbi attaşenin (nümayəndənin) baş köməkçisi,” sözləri çıxarılmışdır.
+[^24]: 23 sentyabr 2020-ci il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normalan”nın cədvəlində “Diplomatik xidmət əməkdaşları” sütununun 6-cı sırasında “mühafizə zabiti, zabit-mütəxəssis” sözləri “mühafizəni həyata keçirən zabitlər” sözləri ilə əvəz edilmişdir.
+    [21] 14 avqust 2013-cü il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları"na 2 nömrəli əlavə - "Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normaları"nın cədvəlinnin . “Diplomatik xidmət əməkdaşları” sütununun 6-cı sırasına “attaşe” sözündən sonra “, mühafizə zabiti, zabit-mütəxəssis” sözləri əlavə edilmişdir.
+    23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na 2 nömrəli əlavə – “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normaları”nın “Diplomatik xidmət əməkdaşları” sütunun 6-cı sətirdən “hərbi attaşenin (nümayəndənin) köməkçisi,” sözləri çıxarılmışdır.
+[^25]: 14 avqust 2013-cü il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları"na 2 nömrəli əlavə - "Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normaları"nın cədvəlinnin . “Diplomatik xidmət əməkdaşları” sütununun “Diplomatik xidmət əməkdaşları” sütununun 7-ci sırasına “Digər işçilər” sözlərindən sonra “, əməliyyat işçisi” sözləri əlavə edilmişdir.
     23 sentyabr 2020-ci il tarixli 351 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarında çalışan diplomatik xidmət əməkdaşlarının yaşayış yeri ilə təminatı normalan”nın cədvəlində “Diplomatik xidmət əməkdaşları” sütununun 7-ci sırasında “əməliyyat işçisi” sözləri “əməliyyat əməkdaşı” sözləri ilə əvəz edilmişdir.
-[^24]: 24 dekabr 2015-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 3 nömrəli əlavəsi yeni redaksiyada verilmişdir.
+[^26]: 24 dekabr 2015-ci il tarixli 403 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 3 nömrəli əlavəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Azərbaycan Respublikasının diplomatik nümayəndəlikləri və konsulluqlarının nəqliyyat vasitələri üçün aylıq yürüş həddi normaları
     Sıra №-si | Nəqliyyat vasitələrinin növləri | Aylıq yürüş həddi (km)
@@ -430,6 +435,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Qeydlər: 1. Nəqliyyat vasitələrinin 1 ədədi üçün 100 km yürüşə görə yanacaq sərfi norması həmin nəqliyyat vasitəsinin texniki göstəricilərinə əsasən hər 100 km məsafəyə görə istifadə olunan yanacağın miqdarına uyğun olaraq müəyyən edilir.
     2. İşin xüsusiyyəti ilə əlaqədar olaraq, nəqliyyat vasitələri ilə xidməti ezamiyyətə gedilməsi zəruri olan hallarda nəqliyyat vasitələri üçün müəyyən edilmiş aylıq yürüş həddindən artıq yol qət edildiyi təqdirdə, sərf edilən yanacağın dəyəri təsdiqedici sənədlər əsasında ezamiyyə xərcləri üçün nəzərdə tutulmuş vəsaitlər hesabına nəqliyyat xərci kimi ödənilir.
     3. Zərurət yarandığı təqdirdə, diplomatik nümayəndəliklərin rəhbərlərinin xidməti minik avtomobilləri üçün müəyyən edilən norma 40 faizə qədər artırıla bilər.
-[^25]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 4 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri”nin cədvəlinə yeni məzmunda 2.24-1-ci bənd əlavə edilmişdir.
-[^26]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
-[^27]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
+[^27]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 4 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında dövlət məvacibinin, aylıq əlavənin və digər təminatlarla bağlı ödənişlərin həyata keçirildiyi valyutaların növləri”nin cədvəlinə yeni məzmunda 2.24-1-ci bənd əlavə edilmişdir.
+[^28]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 5 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərində və konsulluqlarında işləyən diplomatik xidmət əməkdaşlarının və diplomatik xidmət orqanlarının inzibati-texniki xidmətini həyata keçirən şəxslərin dövlət məvacibinə tətbiq edilən fərqləndirici əmsallar”ın cədvəlinə yeni məzmunda 73-1-ci hissə əlavə edilmişdir.
+[^29]: 6 noyabr 2023-cü il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”nın 6 nömrəli əlavə - “Azərbaycan Respublikasının diplomatik nümayəndəliklərinin və konsulluqlarının fəaliyyət göstərdikləri müharibə və silahlı münaqişə şəraitində olan xarici dövlətlərin siyahısı”nın cədvəlinə yeni məzmunda 7-ci hissə əlavə edilmişdir.
