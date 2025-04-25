@@ -29,8 +29,13 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 3.2.11. 5.7-ci bəndin birinci cümləsində “onların təyin olunduğu diplomatik nümayəndəliyin” və həmin bəndin ikinci cümləsində “diplomatik nümayəndəliyin” sözləri “ticarət nümayəndəsi aparatının” sözləri ilə əvəz edilsin;
 3.2.12. 5.8-ci bəndin ikinci cümləsindən “diplomatik nümayəndəliyin yerləşdiyi” sözləri çıxarılsın;
 3.2.13. 8.1-ci bəndin ikinci cümləsində “diplomatik nümayəndəliyin yerləşdiyi” sözləri “ticarət nümayəndəsinin təyin olunduğu” sözləri ilə əvəz edilsin;
-3.3. həmin Qaydaya 1, 2 və 3 nömrəli əlavələrin yuxarı sağ küncündən və adından, 4 nömrəli əlavənin yuxarı sağ küncündən “fəaliyyət göstərən səfirlik və konsulluqlarında” sözləri çıxarılsın.
+3.3. həmin Qaydaya 1, 2 və 3 nömrəli əlavələrin yuxarı sağ küncündən və adından, 4 nömrəli əlavənin yuxarı sağ küncündən “fəaliyyət göstərən səfirlik və konsulluqlarında” sözləri çıxarılsın.[^1]
 Əli ƏSƏDOV,
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 4 dekabr 2021-ci il
 № 382
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 415)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 “5.3. Mərkəzin ştatında nəzərdə tutulan işçilərin yaşayış yeri ilə təminat normaları, nəqliyyat vasitələri üçün aylıq yürüş həddi normaları, yüklərinin daşınması, məzuniyyət, təhsil və tibbi sığorta xərcləri Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 21 yanvar tarixli 11 nömrəli qərarı ilə təsdiq edilmiş “Diplomatik xidmət əməkdaşlarına təminat və kompensasiyaların verilməsi Qaydaları”na uyğun olaraq müəyyən edilir. Yaşayış sahəsinin yuxarı həddi mərkəzin direktoru üçün 50 kv.m, direktorun müavini üçün 40 kv.m, digər işçilər üçün isə 35 kv.m müəyyən edilir.”;
 1.3. 5.4-cü bənddə “Mərkəzin direktoru vəzifəsinə təyin olunmuş şəxsin” sözləri “Mərkəzin ştatında nəzərdə tutulan işçilərin” sözləri ilə əvəz edilsin;
 1.4. 5.6-cı bənddə “Mərkəzin direktorunun” sözləri “Mərkəzin ştatında nəzərdə tutulan işçilərin” sözləri ilə əvəz edilsin.
-2. Azərbaycan Respublikasının xarici ölkədəki diplomatik nümayəndəliyinin tabeliyində olan mədəniyyət mərkəzinin işçilərinin aylıq vəzifə maaşları bu qərarın əlavəsinə uyğun olaraq müəyyən edilsin.
+2. Azərbaycan Respublikasının xarici ölkədəki diplomatik nümayəndəliyinin tabeliyində olan mədəniyyət mərkəzinin işçilərinin aylıq vəzifə maaşları bu qərarın əlavəsinə uyğun olaraq müəyyən edilsin.[^1]
 3. Bu qərar 2013-cü il yanvarın 1-dən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 18 fevral 2013-cü il
@@ -21,3 +21,8 @@ Mərkəzin direktorunun müavini | 92
 İnzibatçı | 45
 Texniki və təsərrüfat işləri üzrə mütəxəssis | 45
 İnspektor | 40
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 aprel 2025-ci il, “Xalq” qəzeti, 26 aprel 2025-ci il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 415)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 aprel 2025-ci il tarixli 127 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissəsi ləğv edilmişdir.
