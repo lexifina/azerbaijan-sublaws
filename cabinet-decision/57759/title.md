@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun 1.0.35-ci maddəsinə əsasən, “Dərman vasitələri haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 14 iyul tarixli 979-VIQD nömrəli Qanununun tətbiqi və “Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 fevral tarixli 528 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 15 avqust tarixli 2298 nömrəli Fərmanının 2.2.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Dərman vasitələrinin təqib və izləmə sisteminin Əsasnaməsi” təsdiq edilsin (əlavə olunur).
-2. Azərbaycan Respublikasının Səhiyyə Nazirliyi Dərman vasitələrinin təqib və izləmə sisteminin (bundan sonra - sistem) iştirakçılarının həmin sistemə çıxışını təmin etsin.
+2. Azərbaycan Respublikasının Səhiyyə Nazirliyi Dərman vasitələrinin təqib və izləmə sisteminin (bundan sonra – sistem) iştirakçılarının həmin sistemə çıxışını təmin etsin.
 3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi:
 3.1. Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na uyğun olaraq, sistemin aidiyyəti dövlət informasiya ehtiyatları və sistemləri ilə əlaqələndirilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təmin etsin;
 3.2. Azərbaycan Respublikası Prezidentinin 2019-cu il 3 iyun tarixli 718 nömrəli Fərmanı ilə təsdiq edilmiş “Hökumət buludu” (G-cloud) Konsepsiyası”na uyğun olaraq, sistemin “Hökumət buludu”nda yerləşdirilməsini təmin etsin.
@@ -18,7 +18,7 @@ Bakı şəhəri, 20 iyul 2024-cü il
 “Dərman vasitələrinin təqib və izləmə sistemi”nin
 ƏSASNAMƏSİ
 1. Ümumi müddəalar
-1.1. Bu Əsasnamə “Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 1.0.35-ci maddəsinə əsasən hazırlanmışdır və Dərman vasitələrinin təqib və izləmə sisteminin (bundan sonra - sistem) formalaşdırılmasının, aparılmasının və digər qurumların informasiya sistemləri və ehtiyatları ilə inteqrasiya olunmasının hüquqi, təşkilati və texnoloji əsaslarını müəyyən edir.
+1.1. Bu Əsasnamə “Dərman vasitələri haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 1.0.35-ci maddəsinə əsasən hazırlanmışdır və Dərman vasitələrinin təqib və izləmə sisteminin (bundan sonra – sistem) formalaşdırılmasının, aparılmasının və digər qurumların informasiya sistemləri və ehtiyatları ilə inteqrasiya olunmasının hüquqi, təşkilati və texnoloji əsaslarını müəyyən edir.
 1.2. Sistem bu Əsasnamənin 7.3-cü bəndində qeyd olunan, sistemə daxil edilən və avtomatlaşdırılmış qaydada ötürülən məlumatlar əsasında dərman vasitələrinin idxalını və dövriyyəsinə nəzarətin həyata keçirilməsini təmin edir.
 1.3. Sistemin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi ilə bağlı bu Əsasnamədə tənzimlənməyən məsələlər Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na (bundan sonra - Qaydalar) uyğun həyata keçirilir.
 1.4. Fərdi məlumatların sistemdə toplanılması, işlənilməsi, ötürülməsi və mühafizəsi “Fərdi məlumatlar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq həyata keçirilir.
@@ -29,7 +29,7 @@ Bakı şəhəri, 20 iyul 2024-cü il
 2.1. Bu Əsasnamədə istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. istifadəçi – normativ hüquqi aktlarla müəyyən edilmiş qaydada sistemdən informasiya əldə etmək və ya istifadə etmək hüququ verilmiş fiziki şəxs;
 2.1.2. iştirakçı – sistemin informasiya proseslərində iştirak edən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Daxili İşlər Nazirliyi, Azərbaycan Respublikasının Dövlət Gömrük Komitəsi, tibb müəssisələri, özəl tibbi praktika və əczaçılıq fəaliyyəti ilə məşğul olan şəxslər;
-2.1.3. sahib – normativ hüquqi aktlarla müəyyən edilmiş qaydada sistem üzərində sahiblik və istifadə hüququnu həyata keçirən, habelə onun aparılmasını təmin edən Azərbaycan Respublikasının Səhiyyə Nazirliyi (bundan sonra-Nazirlik);
+2.1.3. sahib – normativ hüquqi aktlarla müəyyən edilmiş qaydada sistem üzərində sahiblik və istifadə hüququnu həyata keçirən, habelə onun aparılmasını təmin edən Azərbaycan Respublikasının Səhiyyə Nazirliyi (bundan sonar – Nazirlik);
 2.1.4. operator – sahibin bu sahədə fəaliyyətinin həyata keçirilməsi üzrə hüquq və vəzifələrini normativ hüquqi aktlarla müəyyən edilən həcmdə və şərtlərlə həvalə etdiyi Nazirliyin tabeliyində olan Analitik Ekspertiza Mərkəzi;
 2.1.5. elektron kabinet – tibb müəssisələri, özəl tibbi praktika və əczaçılıq fəaliyyəti ilə məşğul olan şəxslərin, bu Əsasnamənin 7.3-cü bəndində nəzərdə tutulan hallarda isə dövlət orqanlarının Vahid Giriş Sistemi ilə eyniləşdirilməklə sistemə daxil olmasına imkan verən, həmçinin sahib və operator ilə qarşılıqlı əlaqəsini təmin edən fərdi elektron səhifə.
 2.2. Bu Əsasnamədə istifadə olunan digər anlayışlar Qanunda, “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda, Qaydalarda və Azərbaycan Respublikasının digər normativ hüquqi aktlarında nəzərdə tutulmuş mənaları ifadə edir.
@@ -46,7 +46,7 @@ Bakı şəhəri, 20 iyul 2024-cü il
 4.1.3. “Aptek təşkilatları” modulu;
 4.1.4. “Tibb müəssisələri” modulu;
 4.1.5. “Topdansatış əczaçılıq müəssisələri” modulu;
-4.1.6. “İstehsalçılar və dərman vasitəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsi sahibləri” modulu;
+4.1.6. “İstehsalçılar və dərman vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin sahibləri” modulu;[^1]
 4.1.7. “Resept” modulu;
 4.1.8. “Təqib və izləmə” modulu.
 4.2. Sistemin modullarının tərkibinə aşağıdakılar daxildir:
@@ -64,7 +64,7 @@ Bakı şəhəri, 20 iyul 2024-cü il
 4.2.1.11. dərman vasitəsinin reseptlə və ya reseptsiz buraxılması barədə məlumat;
 4.2.1.12. dərman vasitəsinin istehsalçısı;
 4.2.1.13. dərman vasitəsinin istehsal edildiyi ölkə;
-4.2.1.14. dərman vasitəsinin dövlət reyestrinə daxil edildiyi və dövlət qeydiyyatının qüvvədəolma müddətinin bitmə tarixləri, həmçinin dərman vasitəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsinin nömrəsi, tarixi, habelə qeydiyyat vəsiqəsində Azərbaycan əlifbasında yazılan əmtəə nişanının adı;
+4.2.1.14. dərman vasitəsinin dövlət reyestrinə daxil edildiyi və dövlət qeydiyyatının qüvvədəolma müddətinin bitmə tarixləri, həmçinin dərman vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin nömrəsi, tarixi, habelə vəsiqədə Azərbaycan əlifbasında yazılan əmtəə nişanının adı;[^2]
 4.2.1.15. dərman vasitəsi kimi tibdə istifadə edilən narkotik vasitələr, psixotrop maddələr və onların prekursorlarının, zəhərli maddələrin dövriyyəsinə xüsusi icazə;
 4.2.1.16. dövlət qeydiyyatına alınmış dərman vasitələrinin topdan və pərakəndə satış qiymətlərinin Azərbaycan Respublikasının Tarif (qiymət) Şurası tərəfindən müəyyən edilən yuxarı həddi;
 4.2.1.17. dərman vasitəsinin Azərbaycan dilində istifadə təlimatı;
@@ -78,7 +78,7 @@ Bakı şəhəri, 20 iyul 2024-cü il
 4.2.2.7. tibb vasitəsinin qablaşdırma miqdarı;
 4.2.2.8. tibb vasitəsinin istehsalçısı;
 4.2.2.9. tibb vasitəsinin istehsal edildiyi ölkə;
-4.2.2.10. tibb vasitəsinin dövlət reyestrinə daxil edildiyi və dövlət qeydiyyatının qüvvədəolma müddətinin bitmə tarixləri, həmçinin tibb vasitəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsinin nömrəsi, tarixi, habelə qeydiyyat vəsiqəsində Azərbaycan əlifbasında yazılan əmtəə nişanının adı;
+4.2.2.10. tibb vasitəsinin dövlət reyestrinə daxil edildiyi və dövlət qeydiyyatının qüvvədəolma müddətinin bitmə tarixləri, həmçinin tibb vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin nömrəsi, tarixi, habelə vəsiqədə Azərbaycan əlifbasında yazılan əmtəə nişanının adı;
 4.2.2.11. tibb vasitəsinin qlobal identifikasiya nömrəsi (olduğu halda);
 4.2.2.12. dərman maddəsinin adı;
 4.2.2.13. dərman maddəsinin ingilis dilində beynəlxalq patentləşdirilməmiş adı;
@@ -88,7 +88,7 @@ Bakı şəhəri, 20 iyul 2024-cü il
 4.2.2.17. dərman maddəsinin qlobal identifikasiya nömrəsi (olduğu halda);
 4.2.2.18. dərman maddəsinin istehsalçısı;
 4.2.2.19. dərman maddəsinin istehsal edildiyi ölkə;
-4.2.2.20. dərman maddəsinin dövlət reyestrinə daxil edildiyi və dövlət qeydiyyatının qüvvədəolma müddətinin bitmə tarixləri, həmçinin dərman maddəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsinin nömrəsi, tarixi, habelə qeydiyyat vəsiqəsində Azərbaycan əlifbasında yazılan əmtəə nişanının adı;
+4.2.2.20. dərman maddəsinin dövlət reyestrinə daxil edildiyi və dövlət qeydiyyatının qüvvədəolma müddətinin bitmə tarixləri, həmçinin dərman maddəsinin dövlət qeydiyyatı haqqında vəsiqənin nömrəsi, tarixi, habelə vəsiqədə Azərbaycan əlifbasında yazılan əmtəə nişanının adı;
 4.2.3. “Aptek təşkilatları” modulu dərman vasitələrinin pərakəndə satışı fəaliyyət növü üzrə lisenziyaya malik aptek təşkilatları barədə məlumatların sistemə daxil edilməsini təmin edir. “Aptek təşkilatları” moduluna aşağıdakı məlumatlar daxildir:
 4.2.3.1. aptek təşkilatının Azərbaycan və ingilis dillərində adı;
 4.2.3.2. aptek təşkilatının təsisçisi hüquqi şəxs olduqda adı, VÖEN-i və ya fərdi sahibkar olduqda soyadı,adı, atasının adı, FİN-i, VÖEN-i;
@@ -114,7 +114,7 @@ Bakı şəhəri, 20 iyul 2024-cü il
 4.2.5.5. əlaqə vasitələri (telefon, elektron poçt ünvanı);
 4.2.5.6. lisenziyanın və onun əlavəsinin qeydiyyat nömrəsi və verilmə tarixi;
 4.2.5.7. sahibkarın və müəssisədə çalışan sistemə giriş imkanı verilən şəxs (şəxslərin) soyadı, adı, atasının adı, şəxsiyyət vəsiqəsinin FİN-i, vəzifəsi, əlaqə məlumatları (telefon, elektron poçt ünvanı);
-4.2.6. “İstehsalçılar və qeydiyyat vəsiqəsi sahibləri” modulu istehsalçılar və qeydiyyat vəsiqəsi sahiblərinə dair məlumatların sistemə daxil edilməsini təmin edir. “İstehsalçılar və qeydiyyat vəsiqəsi sahibləri” moduluna bu Əsasnamənin 4.2.4.3-cü, 4.2.5.1-4.2.5.7-ci abzaslarındakı və dərman vasitəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsinin nömrəsi və tarixi;
+4.2.6. “İstehsalçılar və dərman vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin sahibləri” modulu istehsalçılar və dərman vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin sahiblərinə dair məlumatların sistemə daxil edilməsini təmin edir. Həmin modula dərman vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin nömrəsi və tarixi barədə məlumatlar, habelə bu Əsasnamənin 4.2.4.3-cü, 4.2.5.1-4.2.5.7-ci abzaslarında olan məlumatlar daxildir;[^3]
 4.2.7. “Resept” modulu dərman vasitələrinə yazılan reseptlər barədə məlumatların sistemə daxil edilməsini, habelə Qanunun 12-1.5-ci maddəsinə uyğun olaraq reseptin təqdim edilməsini, həmin reseptin klinik protokollara və xəstənin elektron sağlamlıq kartındakı məlumatlara uyğunluğunun yoxlanılmasını və nəticəsinə uyğun olaraq reseptin təsdiq edilməsini və ya təsdiqindən imtina edilməsini təmin edir;
 4.2.8. “Təqib və izləmə” modulu yerli istehsalçılar tərəfindən istehsal olunan, idxalçılar tərəfindən ölkəyə idxal edilən, müəssisələr tərəfindən digər müəssisəyə köçürülən, aptek təşkilatları vasitəsilə fiziki şəxslərə satılan, tibb müəssisəsi daxilində istehlak olunan, satışı dayandırılan və geri çağırılan, ölkə ərazisində əczaçılıq fəaliyyəti ilə məşğul olan müəssisənin ehtiyatında mövcud olan müvafiq olaraq dərman və tibb vasitələri, həmçinin yerli istehsalçılar tərəfindən istehsal olunan, idxalçılar tərəfindən ölkəyə idxal edilən dərman maddələri barədə məlumatların sistemə daxil edilməsini, yerli istehsalçılar tərəfindən istehsal olunan, idxalçılar tərəfindən ölkəyə idxal edilən dərman vasitələrinin idxalına icazənin elektron qaydada verilməsini, onlar barədə məlumatların axtarılması üçün sorğunun verilməsini bu Əsasnamənin 4.2.8.11-ci abzasına uyğun olaraq dərman vasitələrinin sistemdən çıxarılmasını təmin edir. “Təqib və izləmə” moduluna aşağıdakı altmodullar daxildir:
 4.2.8.1. “İstehsal bildirişi” altmodulu yerli istehsalçılar tərəfindən istehsal olunan dərman vasitələrinin bildiriş tarixi, bildiriş haqqında qeydi, dərman vasitəsinin adı, dozası və qablaşdırma forması, partiya nömrəsi, istehsal tarixi, son istifadə tarixi, tibb vasitələrinə və dərman maddələrinə münasibətdə onların bildiriş tarixi, bildiriş haqqında qeydi, tibb vasitəsinin və dərman maddəsinin adı, tibb vasitəsinin tərkibində dərman vasitəsi olduqda bu dərman vasitəsinin təsiredici maddəsi və dozası, dərman maddəsinin miqdarı, onların istehsal tarixi, son istifadə tarixi məlumatlarının daxil edildiyi altmoduldur;
@@ -218,3 +218,12 @@ Bakı şəhəri, 20 iyul 2024-cü il
 11.2. Tibb müəssisələri, özəl tibbi praktika və əczaçılıq fəaliyyəti ilə məşğul olan şəxslər Vahid Giriş Sistemi üzərindən təkmil sertifikatlı gücləndirilmiş elektron imza və digər elektron eyniləşdirmə vasitələri (istifadəçi adı, şifrə və s.) ilə sistemə daxil olurlar.
 11.3. Bu Əsasnamənin 4.2.8.8-ci abzasındakı altmodulda fiziki şəxslərin dərman vasitəsinin adı, dozası, qablaşdırma forması, miqdarı, qlobal identifikasiya nömrəsi (olduğu halda), sıra nömrəsi, partiya nömrəsi, istehsal tarixi, son istifadə tarixi, dərman vasitələrini əldə edə biləcəyi aptek təşkilatlarını axtarması, həmin aptek təşkilatlarındakı minimum sayını, reseptlə və ya reseptsiz buraxılmasını, dərman vasitələrinin Azərbaycan dilində istifadə təlimatını və Azərbaycan Respublikasının Tarif Şurası tərəfindən müəyyən edilən satış qiymətlərinin yuxarı həddini, tibb vasitələrinə münasibətdə isə tibb vasitəsinin adı, növü, qlobal identifikasiya nömrəsi (olduğu halda), qablaşdırma miqdarı, onu əldə edə biləcəyi aptek təşkilatlarını axtarması, həmin aptek təşkilatlarındakı minimum sayını görməsi üçün “Axtarış” bölməsi mövcuddur. Sistemdən istifadəyə görə fiziki şəxslər üçün qeydiyyat tələb olunmur.
 11.4. Operator tərəfindən sistemdən istifadə və giriş hüquqları qeyri-qanuni daxilolma və ya müdaxilə, o cümlədən bu Əsasnamə ilə müəyyən edilmiş tələbləri yerinə yetirmədikdə məhdudlaşdırılır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 aprel 2025-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 aprel 2025-ci il, “Xalq” qəzeti, 30 aprel 2025-ci il, № 86, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 426)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 aprel 2025-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin təqib və izləmə sistemi”nin Əsasnaməsi”nin 4.1.6-cı yarımbəndində “qeydiyyat vəsiqəsi” sözləri “vəsiqənin” sözü ilə əvəz edilmişdir.
+[^2]: 25 aprel 2025-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin təqib və izləmə sistemi”nin Əsasnaməsi”nin 4.2.1.14-cü abzasında (hər iki halda), 4.2.2.10-cu abzasında (hər iki halda), 4.2.2.20-ci abzasında (hər iki halda) ismin müvafiq hallarında “qeydiyyat vəsiqəsi” sözləri ismin müvafiq hallarında “vəsiqə” sözü ilə əvəz edilmişdir.
+[^3]: 25 aprel 2025-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dərman vasitələrinin təqib və izləmə sistemi”nin Əsasnaməsi”nin 4.2.6-cı yarımbəndinin birinci cümləsində (hər iki halda) “qeydiyyat vəsiqəsi” sözləri “dərman vasitəsinin dövlət qeydiyyatı haqqında vəsiqənin” sözləri ilə əvəz edilmişdir və ikinci cümlə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    “İstehsalçılar və qeydiyyat vəsiqəsi sahibləri” moduluna bu Əsasnamənin 4.2.4.3-cü, 4.2.5.1-4.2.5.7-ci abzaslarındakı və dərman vasitəsinin dövlət qeydiyyatı haqqında qeydiyyat vəsiqəsinin nömrəsi və tarixi;
