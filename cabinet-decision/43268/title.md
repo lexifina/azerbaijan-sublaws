@@ -3,15 +3,26 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının aylıq pul təminatının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının artırılması haqqında” Azərbaycan Respublikası Prezidentinin 2019-cu il 18 iyun tarixli 1255 nömrəli Sərəncamının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının aylıq vəzifə (tarif) maaşlarının məbləğləri” təsdiq edilsin (1 nömrəli əlavə).*
 2. “Azərbaycan Respublikası Müdafiə Nazirliyinin dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğləri” təsdiq edilsin (2 nömrəli əlavə).
-3. “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının hərbi rütbəyə görə maaşlarının məbləğləri” təsdiq edilsin (3 nömrəli əlavə).
+3. “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının hərbi rütbəyə görə maaşlarının məbləğləri” təsdiq edilsin (3 nömrəli əlavə).[^1]
 4. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Qərara əsasən hərbi qulluqçuların pul təminatının və dövlət qulluqçusu olmayan mülki işçilərin aylıq vəzifə (tarif) maaşlarının artımı ilə əlaqədar tələb olunan vəsaitlərin ödənilməsi məqsədilə müvafiq tədbirlərin həyata keçirilməsini təmin etsin.
 5. Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi bu Qərarda nəzərdə tutulmuş artımla əlaqədar olaraq, Azərbaycan Respublikasının Müdafiə Nazirliyində xidmət etmiş hərbi qulluqçulara və onların ailə üzvlərinə əmək pensiyalarının qanunvericiliklə müəyyən edilmiş qaydada yenidən hesablanmasını və “Sosial təminatı və müdafiəni həyata keçirən müvafiq icra hakimiyyəti orqanının 2019-cu il büdcəsi haqqında” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1350-VQ nömrəli Qanununda bu məqsədlər üçün nəzərdə tutulmuş vəsait hesabına ödənilməsini təmin etsin.
 6. “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının və mülki işçilərinin vəzifə (tarif) maaşlarının artırılması haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2004-cü il 21 avqust tarixli 115-12 nömrəli qərarına əlavə edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 14 mart tarixli 73-3 nömrəli qərarına və “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının (müddətli həqiqi hərbi xidmət hərbi qulluqçuları istisna olmaqla) və mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 12 sentyabr tarixli 199-20 nömrəli qərarına dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 26 yanvar tarixli 16-2 nömrəli Qərarının 1-ci hissəsi ləğv edilsin.
 7. “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğlərinin təsdiq edilməsi və “Azərbaycan Respublikasının Müdafiə Nazirliyinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 4 mart tarixli 115-5 nömrəli qərarında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 13 aprel tarixli 148-10 nömrəli Qərarının 1-ci və 2-ci hissələri ləğv edilsin.
 8. “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğlərinin təsdiq edilməsi və “Azərbaycan Respublikası Müdafiə Nazirliyinin hərbi qulluqçularının və dövlət qulluqçusu olmayan mülki işçilərinin aylıq vəzifə (tarif) maaşlarının məbləğlərinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 4 mart tarixli 115-5 nömrəli qərarında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 13 aprel tarixli 148-10 nömrəli qərarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 aprel tarixli 154-4 nömrəli Qərarı ləğv edilsin.
 9. Bu Qərar 2019-cu il sentyabrın 1-dən tətbiq edilir.
-________
-*Əlavələr dərc edilmir.
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 6 sentyabr 2019-cu il
 № 394
+__________________________
+*Əlavələr dərc edilmir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 yanvar 2022-ci il tarixli 32 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+2. 15 mart 2022-ci il tarixli 86 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+3. 8 iyul 2022-ci il tarixli 262 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+4. 17 avqust 2022-ci il tarixli 312 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 999)
+5. 20 fevral 2023-cü il tarixli 60 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 24 fevral 2023-cü il, № 42, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 323)
+6. 5 fevral 2024-cü il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 fevral 2024-cü il, “Xalq” qəzeti, 7 fevral 2024-cü il, № 26, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 203)
+7. 25 aprel 2025-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 aprel 2025-ci il, “Xalq” qəzeti, 30 aprel 2025-ci il, № 86, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, II kitab, maddə 425)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 aprel 2025-ci il tarixli 138 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-3-cü hissələri ləğv edilmişdir.
