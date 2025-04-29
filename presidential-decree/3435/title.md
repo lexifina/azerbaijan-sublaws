@@ -4,7 +4,7 @@ Azərbaycan Respublikası Prezidentinin Fərmanı
 1. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, iki ay müddətində:
 qüvvədə olan qanunvericilik aktlarının “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununa uyğunlaşdırılması barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 Nazirlər Kabinetinin və müvafiq mərkəzi icra hakimiyyəti orqanlarının normativ-hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Prezidentinə məlumat versin;
-(Çıxarılıb) [^1]
+“Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun müddəalarını nəzərə alaraq, qaz sahəsində ayrı-ayrı fəaliyyət növlərinə xüsusi icazə (razılıq) verən müvafiq icra hakimiyyəti orqanları barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin; [^1]
 həmin Qanunun 1-ci maddəsinin axırıncı abzasında, 3-cü maddəsinin 3-cü hissəsində, 5-ci maddəsinin 2-ci hissəsində, 8-ci maddəsinin 1-ci, 3-cü, 4-cü və 5-ci hissələrində, 9-cu maddəsinin 2-ci və 4-cü hissələrində, 11-ci maddəsinin 1-ci və 5-ci hissələrində, 12-ci maddəsinin 5-ci hissəsinin birinci və ikinci abzaslarında, 13-cü maddəsinin 5-ci hissəsində, 15-ci maddəsinin 2-ci hissəsində və 3-cü hissəsinin birinci, ikinci və üçüncü abzaslarında, 16-cı maddəsinin 3-cü hissəsində, 17-ci maddəsinin 1-ci və 2-ci hissələrində, 18-ci maddəsinin 2-ci hissəsinin ikinci abzasında, 20-ci maddəsində, 21-ci maddəsinin 1-ci və 2-ci hissələrində göstərilmiş “müvafiq icra hakimiyyəti orqan”ları barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 qaz təchizatı haqqında qanunvericiliyin pozulmasına görə məsuliyyət növlərini müəyyən edən qanunvericilik aktının layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 bu fərmanın 2-ci bəndində Azərbaycan Respublikası Nazirlər Kabinetinin səlahiyyətlərinə aid edilmiş digər məsələlərə dair müvafiq normativ-hüquqi aktların işlənib hazırlanmasını və təsdiq edilməsini təmin etsin;
@@ -31,8 +31,8 @@ bu fərmanın 2-ci bəndində Azərbaycan Respublikası Nazirlər Kabinetinin s�
 2.17. həmin Qanunun 18-ci maddəsinin 4-cü hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi nəzərdə tutulur; [^16]
 2.18. həmin Qanunun 6-1-ci maddəsinin 1-ci hissəsinin ikinci cümləsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Energetika Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və balansında dövlət mənzil fonduna aid yaşayış sahələri olan dövlət orqanları (qurumları) nəzərdə tutulur; [^17]
 2.19. həmin Qanunun 6-3-cü maddəsinin 6-cı hissəsinin ikinci abzasında “orqan (qurum)” dedikdə balansında dövlət mənzil fonduna aid yaşayış sahələri olan dövlət orqanları (qurumları) nəzərdə tutulur;
-2.20. həmin Qanunun 1-ci maddəsinin onuncu abzasında “orqan (qurum)” dedikdə Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti nəzərdə tutulur.
-2.21. həmin Qanunun 6-4-cü maddəsinin birinci cümləsində “orqan (qurum)” dedikdə qaz qurğularının etibarlı istismarı sahəsi üzrə Enerji Məsələlərini Tənzimləmə Agentliyi qismində Azərbaycan Respublikasının Energetika Nazirliyi və texniki təhlükəsizlik sahəsi üzrə Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi nəzərdə tutulur.[^18]
+2.20. həmin Qanunun 1-ci maddəsinin onuncu abzasında “orqan (qurum)” dedikdə Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti nəzərdə tutulur. [^18]
+2.21. həmin Qanunun 6-4-cü maddəsinin birinci cümləsində “orqan (qurum)” dedikdə qaz qurğularının etibarlı istismarı sahəsi üzrə Enerji Məsələlərini Tənzimləmə Agentliyi qismində Azərbaycan Respublikasının Energetika Nazirliyi və texniki təhlükəsizlik sahəsi üzrə Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi nəzərdə tutulur.[^19]
 Azərbaycan Respublikasının Prezidenti
 Heydər ƏLİYEV
 Bakı şəhəri, 28 sentyabr 1998-ci il
@@ -50,15 +50,13 @@ Bakı şəhəri, 28 sentyabr 1998-ci il
 10. 8 aprel 2022-ci il tarixli 1658 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 13 aprel 2022-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 319)
 11. 3 fevral 2023-cü il tarixli 2020 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2023-cü il, “Azərbaycan” qəzeti, 4 fevral 2023-cü il, № 25, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 228)
 12. 20 aprel 2023-cü il tarixli 2112 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 aprel 2023-cü il, “Azərbaycan” qəzeti, 21 aprel 2023-cü il, № 83, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 497)
+13. 29 aprel 2025-ci il tarixli 379 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 aprel 2025-ci il, “Xalq” qəzeti, 30 aprel 2025-ci il, № 86)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 oktyabr 2003-cü il tarixli 980 nömrəli Fərman ilə 1-ci bəndin dördüncü abzası çıxarılmışdır.
-    Əvvəlki redaksiyada deyilirdi:
-    “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun müddəalarını nəzərə alaraq, qaz sahəsində ayrı-ayrı fəaliyyət növlərinə xüsusi icazə (razılıq) verən müvafiq icra hakimiyyəti orqanları barədə təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 [^2]: 11 oktyabr 2001-ci il tarixli 587 nömrəli Fərman ilə 2-ci bəndin üçüncü abzasında "Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Dövlət Antiinhisar Siyasəti və Sahibkarlığa Kömək Komitəsi" sözləri "Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi" sözləri ilə əvəz edilmişdir.
     19 iyul 2004-cü il tarixli 87 nömrəli Fərman ilə 2-ci bəndinin ikinci abzasından "17-ci maddəsinin 3-cü hissəsində" sözləri çıxarılmışdır.
     Əvvəlki redaksiyada deyilirdi:
-    “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 13-cü maddəsinin 3-cü hissəsində, 17-ci maddəsinin 3-cü hissəsində və 19-cu maddəsinin 1-ci hissəsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
     14 iyun 2007-ci il tarixli 588 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2-ci bəndinin üçüncü abzasında «orqanları»nın səlahiyyətlərini Azərbaycan Respublikasının İqtisadi İnkişaf Nazirliyi həyata keçirirlər» sözləri «orqanı»nın səlahiyyətlərini Tarif (qiymət) Şurası həyata keçirir» sözləri ilə əvəz edilmişdir.
     01 oktyabr 2010-cu il tarixli 336 nömrəli Azərbaycan Respublikasının Fərmanı ilə 2-ci bəndinə yeni məzmunda beşinci abzas əlavə edilmişdir.
     1 mart 2018-ci il tarixli 1860 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə 2-ci hissəsinə yeni məzmunda ikinci abzas əlavə edilmişdir.
@@ -98,4 +96,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^15]: 20 aprel 2023-cü il tarixli 2112 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.16-cı bəndə “Qanunun” sözündən sonra “6-3-cü maddəsinin 4-cü hissəsinin dördüncü cümləsində və” sözləri və “Azərbaycan Respublikasının” sözlərindən əvvəl “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti qismində” sözləri əlavə edilmişdir.
 [^16]: 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.13-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.14 – 2.17-ci bəndlər əlavə edilmişdir.
 [^17]: 8 aprel 2022-ci il tarixli 1658 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.17-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.18 – 2.20-ci bəndlər əlavə edilmişdir.
-[^18]: 20 aprel 2023-cü il tarixli 2112 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.20-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və yeni məzmunda 2.21-ci bənd əlavə edilmişdir.
+[^18]: 29 aprel 2025-ci il tarixli 379 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.20-ci bəndindən “və Naxçıvan Muxtar Respublikasının ərazisində Naxçıvan Muxtar Respublikasının Qaz İstismar Xidməti” sözləri çıxarılmışdır.
+[^19]: 20 aprel 2023-cü il tarixli 2112 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.20-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunsun və yeni məzmunda 2.21-ci bənd əlavə edilmişdir.
