@@ -26,10 +26,10 @@ QAYDALARI
 2.1.3. Azərbaycan Respublikasında ali təhsil müəssisəsini bitirən abituriyentlərə həmin təhsil müəssisəsi tərəfindən verilən və ali təhsilinin dövlət hesabına olub-olmamasını təsdiq edən arayışı (3 nömrəli əlavə);
 2.1.4. hərbi bilet və ya çağırışçı şəhadətnaməsini.
 2.1-1. Bu Qaydaların 2.1-ci bəndində qeyd olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^10]
-2.2. Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan), bu mümkün olmadığı hallarda ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olmadıqda əcnəbilər və xarici ölkələrdə təhsil almış şəxslər bu Qaydaların 2.1-ci bəndində qeyd olunan sənədlərlə yanaşı, həmin sənədlərin notarial qaydada təsdiq edilmiş Azərbaycan dilinə tərcüməsini də SQK-ya təqdim edirlər. [^11]
+2.2. Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan), bu mümkün olmadığı hallarda ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olmadıqda əcnəbilər və xarici ölkələrdə təhsil almış şəxslər bu Qaydaların 2.1-ci bəndində qeyd olunan sənədlərlə yanaşı, həmin sənədlərin notarial qaydada təsdiq edilmiş Azərbaycan dilinə tərcüməsini də SQK-ya təqdim edirlər.[^11]
 2.3. Xüsusi təyinatlı təhsil müəssisələrinə qəbul olmaq istəyənlər müvafiq təhsil müəssisəsində yaradılmış SQK-ya sağlamlıq və fiziki vəziyyətləri haqqında arayış və özləri haqqında məlumat təqdim etməlidirlər.
-2.3-1. Abituriyentlər ali təhsil müəssisələrinə sənəd qəbulu zamanı III ixtisas qrupu üzrə elektron ərizə doldurarkən, öz istəklərinə uyğun olaraq ərizələrində təhsil almaq istədikləri ixtisas və ya ixtisaslara uyğun olan iki altqrupdan birini, yaxud hər iki altqrupu seçməlidirlər.[^12]
-2.3-2. Abituriyentlər ali təhsil müəssisələrinə sənəd qəbulu zamanı I ixtisas qrupu üzrə elektron ərizə doldurarkən, öz istəklərinə uyğun olaraq ərizələrində təhsil almaq istədikləri ixtisas və ya ixtisaslara uyğun olan iki altqrupdan birini, yaxud hər iki altqrupu seçməlidirlər.[^13]
+2.3-1. Abituriyentlər yaz və yay sessiyalarının hər birində ali təhsil müəssisələrinə imtahanda iştirak üçün qeydiyyat zamanı III ixtisas qrupu üzrə elektron ərizə doldurarkən, öz istəklərinə uyğun olaraq ərizələrində təhsil almaq istədikləri ixtisas və ya ixtisaslara uyğun olan iki altqrupdan birini, yaxud hər iki altqrupu seçməlidirlər.[^12]
+2.3-2. Abituriyentlər hər sessiyada ali təhsil müəssisələrinə imtahanda iştirak üçün qeydiyyat zamanı I ixtisas qrupu üzrə elektron ərizə doldurarkən, öz istəklərinə uyğun olaraq ərizələrində təhsil almaq istədikləri ixtisas və ya ixtisaslara uyğun olan iki altqrupdan birini, yaxud hər iki altqrupu seçməlidirlər.[^13]
 2.4. Ali təhsil müəssisələrinin xüsusi qabiliyyət tələb edən ixtisasları üzrə təhsil almaq istəyən abituriyentlər elektron ərizələrini rəsmiləşdirdikdən sonra Mərkəz tərəfindən mərkəzləşdirilmiş qaydada keçirilən qəbul (V ixtisas qrupunda cari ilin abituriyentləri buraxılış) imtahanında iştirak edirlər. İmtahanda topladıqları ümumi balları müsabiqə şərtlərinə uyğun olan abituriyentlər Mərkəzin rəsmi internet saytında seçdikləri xüsusi qabiliyyət tələb edən ixtisasın daxil olduğu komissiya üzrə qeydiyyatdan keçirlər. Qeydiyyatdan keçmiş abituriyentlər müəyyən edilmiş cədvəl üzrə qabiliyyət imtahanlarında iştirak edirlər. Müvafiq ixtisaslar üzrə müsabiqə və qabiliyyət imtahanlarının keçirilməsi şərtləri ali təhsil müəssisələrinin təklifləri əsasında Mərkəz tərəfindən Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə razılaşdırılmaqla müəyyən edilir. Qabiliyyət imtahanının nəticəsi balla, habelə “məqbul” və ya “qeyri-məqbul”la qiymətləndirilir.[^14]
 3. Qəbul imtahanı[^15]
 3.1. Bu Qaydaların 3.4-cü bəndində nəzərdə tutulan abituriyentlər istisna olmaqla, qəbul imtahanlarının birinci mərhələsində abituriyentlər təhsil almaq istədikləri tədris dilinə uyğun olaraq, Azərbaycan dili və ya rus dili, xarici dil və riyaziyyat fənlərindən qəbul imtahanı verirlər. Qəbul imtahanını Azərbaycan dilində verən abituriyentlər xarici dil kimi ingilis, alman, fransız, rus, ərəb və ya fars, qəbul imtahanını rus dilində verən abituriyentlər isə ingilis, alman və ya fransız dillərini seçə bilərlər. İmtahanda abituriyentlərə Azərbaycan (rus) dili fənnindən 30, xarici dil fənnindən 30 və riyaziyyat fənnindən 25 olmaqla, ümumilikdə 85 tapşırıq təqdim edilir. Qəbul imtahanının birinci mərhələsində abituriyentlərin toplaya biləcəyi maksimal bal hər fənn üzrə 100 bal olmaqla, cəmi 300 baldır. İmtahanın davametmə müddəti 3 saatdır.
@@ -39,7 +39,7 @@ QAYDALARI
 3.5. Azərbaycan və rus dilləri istisna olmaqla, tədris ingilis, gürcü və digər dillərdə aparılan ümumi təhsil müəssisələrində təhsil alan şagirdlər buraxılış imtahanının nəticələrinə əsasən ali təhsil müəssisələrinin ixtisasları üzrə müsabiqədə iştirak etmək üçün buraxılış imtahanı çərçivəsində ali təhsil pilləsində təhsil almaq istədikləri tədris dilinə uyğun olaraq, Azərbaycan dili və ya rus dili fənnindən də imtahan verməlidirlər. Tədris Azərbaycan dilində aparılan ümumi təhsil müəssisələrində təhsil alan şagirdlər buraxılış imtahanının nəticələrinə əsasən ali təhsil müəssisələrinin tədris rus dilində aparılan ixtisasları üzrə müsabiqədə iştirak etmək üçün rus dili fənnindən, tədris rus dilində aparılan ümumi təhsil müəssisələrində təhsil alan şagirdlər buraxılış imtahanının nəticələrinə əsasən ali təhsil müəssisələrinin tədris Azərbaycan dilində aparılan ixtisasları üzrə müsabiqədə iştirak etmək üçün Azərbaycan dili fənnindən imtahan verməlidirlər.
 3.6. Buraxılış imtahanının nəticələrinə əsasən ali təhsil müəssisələrinin ixtisasları üzrə müsabiqədə iştirak edən abituriyentlər buraxılış imtahanı çərçivəsində verdikləri xarici dildən fərqli xarici dil bilikləri tələb edən ixtisaslar üzrə müsabiqədə iştirak etmək üçün qəbul imtahanının birinci mərhələsi çərçivəsində tələb edilən xarici dildən imtahan verməlidirlər.
 3.7. Qəbul imtahanlarının birinci mərhələsinin (buraxılış imtahanlarının) nəticələri 2 il qüvvədə olur, cari və növbəti tədris illərində abituriyentə ali təhsil müəssisələrinə keçirilən tələbə qəbulu müsabiqəsində iştirak etmək hüququ verir. Abituriyent öz istəyinə uyğun olaraq, müsabiqədə iştirak etmək üçün müvafiq tədris ilində yenidən qəbul imtahanının birinci mərhələsində iştirak edə bilər. Bu zaman abituriyent müsabiqədə hansı imtahanın nəticəsi ilə iştirak edəcəyini özü müəyyən edir.
-3.8. Ali təhsil müəssisələrinə qəbul imtahanlarının ikinci mərhələsi təhsil müəssisələrinə qəbul aparılan ixtisas qrupları üzrə həyata keçirilir, 1 il qüvvədə olur və yalnız cari tədris ilində abituriyentə ali təhsil müəssisələrinə keçirilən tələbə qəbulu müsabiqəsində iştirak etmək hüququ verir. Qəbul imtahanları hər tədris ilində iki dəfə – yaz və yay sessiyaları şəklində keçirilir. Abituriyent hər sessiyada istədiyi ixtisas qrupu üzrə yalnız bir imtahanda iştirak edə bilər. I-IV ixtisas qrupları üzrə qəbul imtahanında iştirakından asılı olmayaraq, abituriyent V ixtisas qrupu üzrə də imtahanda iştirak edə bilər. İxtisas qrupları və altqrupları üzrə imtahan fənləri, onların üstünlük dərəcələri və nisbi əmsalları aşağıdakı kimi müəyyən edilmişdir: [^17]
+3.8. Ali təhsil müəssisələrinə qəbul imtahanlarının ikinci mərhələsi təhsil müəssisələrinə qəbul aparılan ixtisas qrupları üzrə həyata keçirilir, 1 il qüvvədə olur və yalnız cari tədris ilində abituriyentə ali təhsil müəssisələrinə keçirilən tələbə qəbulu müsabiqəsində iştirak etmək hüququ verir. Qəbul imtahanları hər tədris ilində iki dəfə – yaz və yay sessiyaları şəklində keçirilir. Abituriyent hər sessiyada istədiyi ixtisas qrupu (altqrupu) üzrə yalnız bir imtahanda iştirak edə bilər. I-IV ixtisas qrupları üzrə qəbul imtahanında iştirakından asılı olmayaraq, abituriyent V ixtisas qrupu üzrə də imtahanda iştirak edə bilər. İxtisas qrupları və altqrupları üzrə imtahan fənləri, onların üstünlük dərəcələri və nisbi əmsalları aşağıdakı kimi müəyyən edilmişdir:[^17]
 3.8.1. I ixtisas qrupu:[^18]
 3.8.1.1. riyaziyyat-kimya (RK) altqrupuna daxil olan ixtisaslar üzrə - riyaziyyat (nisbi əmsal:1,5), fizika (nisbi əmsal:1,5) və kimya (nisbi əmsal:1);
 3.8.1.2. riyaziyyat-informatika (Rİ) altqrupuna daxil olan ixtisaslar üzrə - riyaziyyat (nisbi əmsal:1,5), fizika (nisbi əmsal:1,5) və informatika (nisbi əmsal:1);
@@ -60,7 +60,7 @@ QAYDALARI
 4.3. Abituriyentlər ali təhsil müəssisələrinin imtahan verdikləri ixtisas qruplarına aid ixtisaslarını seçir, onları istədikləri ardıcıllıqla elektron ixtisas seçimi ərizə formasına daxil edir və təsdiqləyirlər.
 4.4. Ali təhsil müəssisələrinin xüsusi qabiliyyət tələb edən ixtisaslarını ərizələrində yalnız qabiliyyət imtahanından Mərkəz tərəfindən müəyyən edilən müsabiqə şərtlərinə uyğun qiymət alan abituriyentlər göstərə bilərlər.
 5. Müsabiqənin keçirilməsi
-5.1. Ali təhsil müəssisələrinin I-IV ixtisas qrupuna daxil olan ixtisasları üzrə müsabiqə abituriyentin qəbul imtahanında (iki mərhələnin nəticəsində) topladığı ümumi bal əsasında aparılır. Abituriyent eyni tədris ilində eyni qrup üzrə keçirilən bir neçə qəbul imtahanında iştirak etdiyi halda, müsabiqədə hansı imtahanın nəticəsi ilə iştirak edəcəyini özü müəyyən edir.[^23]
+5.1. Ali təhsil müəssisələrinin I-IV ixtisas qrupuna daxil olan ixtisasları üzrə müsabiqə abituriyentin qəbul imtahanında (iki mərhələnin nəticəsində) topladığı ümumi bal əsasında aparılır. Abituriyent eyni tədris ilində eyni qrup (altqrup) üzrə keçirilən bir neçə qəbul imtahanında iştirak etdiyi halda, müsabiqədə hansı imtahanın nəticəsi ilə iştirak edəcəyini özü müəyyən edir.[^23]
 5.2. Ümumi balı eyni olan 2 və daha çox abituriyenti bir-birindən fərqləndirmək məqsədi ilə aşağıda qeyd edilən ardıcıllıqla əlavə göstəricilərdən istifadə edilir:[^24]
 5.2.1. təhsil haqqında sənədə (attestata) tədris dili, ədəbiyyat, xarici dil, riyaziyyat, Azərbaycan tarixi, ümumi tarix, fizika, kimya, biologiya, coğrafiya fənləri üzrə yazılmış yekun qiymətlərin ədədi ortası;
 5.2.2. xüsusi qabiliyyət tələb edən ixtisaslar üzrə qabiliyyət imtahanının yekun nəticəsi (bal);
@@ -75,7 +75,7 @@ QAYDALARI
 5.3.2. təhsil haqqında sənədə (attestata) tədris dili, ədəbiyyat, xarici dil, riyaziyyat, Azərbaycan tarixi, ümumi tarix, fizika, kimya, biologiya, coğrafiya fənləri üzrə yazılmış yekun qiymətlərin ədədi ortası;
 5.3.3. riyaziyyat fənni üzrə imtahan balı;
 5.3.4. Azərbaycan (rus) dili fənni üzrə imtahan balı.
-5.4. Ali təhsil müəssisələrinin V ixtisas qrupuna daxil olan, qabiliyyət imtahanlarının nəticələri “məqbul”la qiymətləndirilən, xüsusi qabiliyyət tələb edən ixtisasları üzrə müsabiqə abituriyentin qəbul (müvafiq ilin abituriyentləri üçün buraxılış) imtahanında topladığı ümumi bal əsasında aparılır. Ümumi balı eyni olan iki və daha çox abituriyenti bir-birindən fərqləndirmək məqsədi ilə aşağıda qeyd edilən ardıcıllıqla əlavə göstəricilərdən istifadə edilir: [^27]
+5.4. Ali təhsil müəssisələrinin V ixtisas qrupuna daxil olan ixtisaslar, o cümlədən qabiliyyət imtahanlarının nəticələri “məqbul”la qiymətləndirilən, xüsusi qabiliyyət tələb edən ixtisasları üzrə müsabiqə abituriyentin qəbul (müvafiq ilin abituriyentləri üçün buraxılış) imtahanında topladığı ümumi bal əsasında aparılır. Ümumi balı eyni olan iki və daha çox abituriyenti bir-birindən fərqləndirmək məqsədi ilə aşağıda qeyd edilən ardıcıllıqla əlavə göstəricilərdən istifadə edilir:[^27]
 5.4.1. təhsil haqqında sənədə (attestata) tədris dili, ədəbiyyat, xarici dil, riyaziyyat, Azərbaycan tarixi, ümumi tarix, fizika, kimya, biologiya, coğrafiya fənləri üzrə yazılmış yekun qiymətlərin ədədi ortası;
 5.4.2. riyaziyyat fənni üzrə imtahan balı;
 5.4.3. Azərbaycan (rus) dili fənni üzrə imtahan balı.
@@ -96,73 +96,74 @@ QAYDALARI
 6.4.4. səbəbindən asılı olmayaraq, imtahan zalında yerini dəyişmək, gəzişmək, yerindən durmaq, “İmtahan başlandı!” elan olunan andan 2 saat müddət keçənədək və imtahanın son 15 dəqiqəsi ərzində zaldan çıxmaq və digər hərəkətlərlə imtahanın gedişinə mane olmaq;
 6.4.5. başqasının nəticəsinə təsir göstərmək, o cümlədən başqasının cavab kartına (vərəqinə), sual kitabçasına baxmaq və ya öz cavab kartına (vərəqinə), sual kitabçasına başqasının baxmasına şərait yaratmaq, sualın cavabını soruşmaq və ya bildirmək; [^32]
 6.4.6. nəzarətçiyə və ya digər şəxslərə tapşırıqların həllində kömək üçün müraciət etmək;
-6.4.7. cavab kartını (vərəqini) və sual kitabçasını zədələmək, onları nəzarətçiyə təhvil vermədən imtahan zalından çıxmaq. [^33]
+6.4.7. cavab kartını (vərəqini) və sual kitabçasını zədələmək, onları nəzarətçiyə təhvil vermədən imtahan zalından çıxmaq.[^33]
 6.5. Abituriyentin bu Qaydaların 6.4-cü bəndində göstərilən hərəkətlərə yol verməsi halları Mərkəz tərəfindən aşkar edildikdə, onun müsabiqə (imtahan) nəticələri ləğv edilir. Bu qərardan inzibati qaydada və ya məhkəməyə şikayət verilə bilər.
 Qeyd. Bu Qaydalarda “müvafiq tədris ili” dedikdə, buraxılış imtahanının nəticələrinin qüvvədə olduğu tədris ili (cari və növbəti) nəzərdə tutulur.[^34]
- | “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 1 nömrəli əlavə [^35]
+ | “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 1 nömrəli əlavə[^35]
 İxtisas qrupları və ixtisaslar
-İxtisas qrupları
-I | II | III[^36] | IV | V
+ | İxtisas qrupları (altqrupları)
+I | II | III | IV | V
+Riyaziyyat-kimya (RK) altqrupu | Riyaziyyat-informatika (Rİ) altqrupu |  | Dil-tarix (DT) altqrupu | Tarix-coğrafiya (TC) altqrupu
 İxtisasların adı
-Riyaziyyat-kimya (RK) altqrupu | Riyaziyyat-informatika (Rİ) altqrupu[^37] | 1. Coğrafiya müəllimliyi | Dil-tarix (DT) altqrupu | Tarix-coğrafiya (TC) altqrupu | 1. Biologiya müəllimliyi | 1. Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi*
-1. Fizika müəllimliyi | 1. İnformatika müəllimliyi | 2. Tarix və coğrafiya müəllimliyi | 1. Azərbaycan dili və ədəbiyyatı müəllimliyi | 1. Beynəlxalq münasibətlər | 2. Kimya müəllimliyi | 2. Musiqi müəllimliyi*
-2. Riyaziyyat müəllimliyi | 2. Riyaziyyat və informatika müəllimliyi | 3. Beynəlxalq münasibətlər | 2. Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2. Regionşünaslıq (regionlar üzrə) | 3. Kimya və biologiya müəllimliyi | 3. Təsviri incəsənət müəllimliyi*
-3. Texnologiya müəllimliyi | 3. Kompüter elmləri | 4. Regionşünaslıq (regionlar üzrə)[^38] | 3. İbtidai sinif müəllimliyi |  | 4. Psixologiya | 4. Aktyor sənəti*
-4. Fizika | 4. İnformasiya təhlükəsizliyi | 5. Sosiologiya | 4. Korreksiyaedici təlim |  | 5. Biologiya | 5. Bəstəkarlıq*
-5. Geologiya | 5. İnformasiya texnologiyaları | 6. Beynəlxalq ticarət və logistika | 5. Məktəbəqədər təhsil |  | 6. Ekologiya | 6. Dekorativ-tətbiqi sənət (sahələr üzrə)*
-6. Mexanika | 6. Kompüter mühəndisliyi | 7. Biznesin idarə edilməsi | 6. Tarix müəllimliyi |  | 7. Kimya | 7. Dirijorluq (sahələr üzrə)*
-7. Riyaziyyat | 7. Mexatronika və robototexnika mühəndisliyi | 8. Davamlı inkişafın idarə edilməsi | 7. Təhsildə sosial-psixoloji xidmət |  | 8. Bağçılıq və tərəvəzçilik | 8. Dizayn (sahələr üzrə)*
-8. Aerokosmik mühəndislik | 8. Proseslərin avtomatlaşdırılması mühəndisliyi | 9. Dövlət və bələdiyyə idarəetməsi | 8. Xarici dil müəllimliyi (dillər üzrə) |  | 9. Baytarlıq təbabəti | 9. Heykəltəraşlıq*
-9. Aqromühəndislik | 9. Sistemlər mühəndisliyi | 10. İqtisadiyyat | 9. Dinşünaslıq |  | 10. Bitki mühafizəsi | 10. İnstrumental ifaçılıq (sahələr üzrə)*
-10. Aviasiya təhlükəsizliyi mühəndisliyi |  | 11. Maliyyə | 10. Dövlət və ictimai münasibətlər |  | 11. Su bioehtiyatları və akvakultura | 11. Musiqişünaslıq*
-11. Cihaz mühəndisliyi |  | 12. Marketinq | 11. Fəlsəfə |  | 12. Bədən tərbiyəsi və idmanda reabilitasiya | 12. Operator sənəti*
-12. Dəniz naviqasiyası mühəndisliyi |  | 13. Menecment | 12. Filologiya (dil və ədəbiyyat göstərilməklə) |  | 13. Fizioterapiya və tibbi reabilitasiya | 13. Populyar musiqi və caz ifaçılığı (sahələr üzrə)*
-13. Ekologiya mühəndisliyi |  | 14. Mühasibat | 13. Hüquqşünaslıq |  | 14. Əczaçılıq | 14. Qrafika*
-14. Elektrik və elektronika mühəndisliyi |  | 15. Statistika | 14. İslamşünaslıq |  | 15. Tibb bacısı işi | 15. Rejissorluq*
-15. Energetika mühəndisliyi |  | 16. Coğrafiya | 15. Jurnalistika* |  | 16. Hərbi tibb | 16. Rəngkarlıq*
-16. Gəmi energetik qurğularının istismarı mühəndisliyi |  | 17. Hidro meteorologiya | 16. Kitabxanaçılıq və informasiya fəaliyyəti |  | 17. İctimai səhiyyə | 17. Vokal sənəti (sahələr üzrə)*
-17. Gəmiqayırma və gəmi təmiri mühəndisliyi |  | 18. İdman menecmenti və kommunikasiya | 17. Politologiya |  | 18. Stomatologiya | 18. Xoreoqrafiya sənəti (sahələr üzrə)*
-18. Geologiya və geofizika mühəndisliyi |  | 19. Nəqliyyatda servis (nəqliyyat növləri üzrə) | 18. Tarix |  | 19. Tibb | 19. Məşqçilik*
-19. Geomatika və geodeziya mühəndisliyi |  | 20. Turizm bələdçiliyi | 19. Tərcümə (dillər üzrə) |  | 20. Biotexnologiya
-20. Hava nəqliyyatının hərəkətinin təşkili |  | 21. Turizm işinin təşkili | 20. Bədii yaradıcılıq və ekran dramaturgiyası
-21. Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi |  |  | 21. Muzey, arxiv işi və abidələrin qorunması
-22. İnşaat mühəndisliyi |  |  | 22. Sənətşünaslıq (sahələr üzrə)
-23. Kimya mühəndisliyi |  |  | 23. Sosial iş
-24. Kommunikasiya sistemləri mühəndisliyi |  |  | 24. İctimai təhlükəsizlik və idarəetmə
-25. Logistika və nəqliyyat texnologiyaları mühəndisliyi
-26. Maşın mühəndisliyi
-27. Materiallar mühəndisliyi
-28. Mədən mühəndisliyi
-29. Meliorasiya mühəndisliyi
-30. Memarlıq*
-31. Metallurgiya mühəndisliyi
+1. Fizika müəllimliyi | 1. İnformatika (rəqəmsal bacarıqlar) müəllimliyi | 1. Coğrafiya müəllimliyi | 1. Azərbaycan dili və ədəbiyyatı müəllimliyi | 1. Beynəlxalq münasibətlər | 1. Biologiya müəllimliyi | 1. Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi*
+2. Riyaziyyat müəllimliyi | 2. Riyaziyyat və informatika (rəqəmsal bacarıqlar) müəllimliyi | 2. Tarix və coğrafiya müəllimliyi | 2. Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2. Regionşünaslıq (regionlar və ya ölkələr üzrə) | 2. Kimya müəllimliyi | 2. Musiqi müəllimliyi*
+3. Texnologiya müəllimliyi | 3. Kompüter elmləri | 3. Sosiologiya | 3. Xarici dil müəllimliyi (dillər üzrə) |  | 3. Kimya və biologiya müəllimliyi | 3. Təsviri incəsənət müəllimliyi*
+4. Fizika | 4. Data analitikası | 4. Davamlı inkişaf | 4. Xüsusi pedaqogika |  | 4. Psixologiya | 4. Aktyor sənəti (sahələr üzrə)*
+5. Geologiya | 5. İnformasiya texnologiyaları | 5. Beynəlxalq ticarət və logistika | 5. İbtidai sinif müəllimliyi |  | 5. Biologiya | 5. Bəstəkarlıq*
+6. Mexanika | 6. İnformasiya təhlükəsizliyi | 6. Biznesin idarə edilməsi | 6. Məktəbəqədər təhsil |  | 6. Biotexnologiya | 6. Dekorativ-tətbiqi sənət (sahələr üzrə)*
+7. Riyaziyyat | 7. Kompüter mühəndisliyi | 7. Dövlət və bələdiyyə idarəetməsi | 7. Tarix müəllimliyi |  | 7. Ekologiya | 7. Dirijorluq (sahələr üzrə)*
+8. Riyaziyyat və fizika müəllimliyi | 8. Mexatronika və robototexnika mühəndisliyi | 8. İqtisadiyyat | 8. Təhsildə sosial-psixoloji xidmət |  | 8. Kimya | 8. Dizayn (sahələr üzrə)*
+9. Aerokosmik mühəndislik | 9. Proqram təminatı mühəndisliyi | 9. Maliyyə | 9. Dinşünaslıq |  | 9. Su bioehtiyatları və akvakultura | 9. Heykəltəraşlıq*
+10. Aqromühəndislik | 10. Proseslərin avtomatlaşdırılması mühəndisliyi | 10. Marketinq | 10. Dövlət və ictimai münasibətlər |  | 10. Bağçılıq və tərəvəzçilik | 10. Xoreoqrafiya sənəti (sahələr üzrə)*
+11. Aviasiya təhlükəsizliyi mühəndisliyi | 11. Sistemlər mühəndisliyi | 11. Menecment | 11. Fəlsəfə |  | 11. Baytarlıq təbabəti | 11. İnstrumental ifaçılıq (sahələr üzrə)*
+12. Cihaz mühəndisliyi |  | 12. Mühasibat | 12. Filologiya (dil və ədəbiyyat göstərilməklə) |  | 12. Bitki mühafizəsi | 12.Musiqişünaslıq*
+13. Dəniz naviqasiyası mühəndisliyi |  | 13. Coğrafiya | 13. Hüquqşünaslıq |  | 13. Əczaçılıq | 13. Operator sənəti*
+14. Ekologiya mühəndisliyi |  | 14. Hidrometeorologiya | 14. İslamşünaslıq |  | 14. Fizioterapiya | 14. Qrafika*
+15. Elektrik və elektronika mühəndisliyi |  | 15. Statistika | 15. Jurnalistika * |  | 15. İctimai səhiyyə | 15. Populyar musiqi və caz ifaçılığı (sahələr üzrə)*
+16. Energetika mühəndisliyi |  | 16. İdman menecmenti və kommunikasiya | 16. Kitabxanaçılıq və informasiya fəaliyyəti |  | 16. Qidalanma və diyetologiya | 16. Rejissorluq (sahələr üzrə)*
+17. Geologiya və geofizika mühəndisliyi |  | 17. Nəqliyyatda servis (nəqliyyat növləri üzrə) | 17. Kommunikasiya və rəqəmsal media |  | 17. Tibb bacısı (qardaşı) işi | 17. Rəngkarlıq*
+18. Geomatika və geodeziya mühəndisliyi |  | 18. Turizm bələdçiliyi | 18. Politologiya |  | 18. Hərbi tibb | 18. Vokal sənəti (sahələr üzrə)*
+19. Gəmi energetik qurğularının istismarı mühəndisliyi |  | 19.Turizm işinin təşkili | 19. Tarix |  | 19. Stomatologiya | 19. Adaptiv bədən tərbiyəsi*
+20. Gəmiqayırma və gəmi təmiri mühəndisliyi |  |  | 20. Tərcümə (dillər üzrə) |  | 20. Tibb | 20. Kütləvi-sağlamlaşdırıcı idman*
+21. Hava nəqliyyatının hərəkətinin təşkili |  |  | 21. Ədəbi yaradıcılıq və ekran dramaturgiyası |  |  | 21. Məşqçilik*
+22. Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi |  |  | 22. Muzey, arxiv işi və abidələrin qorunması |  |  | 22. Ümumi fiziki hazırlıq*
+23. İnşaat mühəndisliyi |  |  | 23. Sənətşünaslıq (sahələr üzrə)
+24. Kənd təsərrüfatı texnologiyaları |  |  | 24. Sosial iş
+25. Kimya mühəndisliyi |  |  | 25. Dövlət təhlükəsizliyi və idarəetmə
+26. Kommunikasiya sistemləri mühəndisliyi |  |  | 26. İctimai təhlükəsizlik və idarəetmə
+27. Qida mühəndisliyi
+28. Qida texnologiyaları
+29. Logistika və nəqliyyat texnologiyaları mühəndisliyi
+30. Maşın mühəndisliyi
+31. Materiallar mühəndisliyi
 32. Mexanika mühəndisliyi
-33. Mühəndis fizikası
-34. Neft-qaz mühəndisliyi
-35. Nəqliyyat mühəndisliyi
-36. Nəqliyyat tikintisi mühəndisliyi
-37. Qida mühəndisliyi
-38. Radiotexnika və telekommunikasiya mühəndisliyi
-39. Şəhərsalma
-40. Sənaye mühəndisliyi
-41. Uçuş mühəndisliyi
-42. Yanğın təhlükəsizliyi mühəndisliyi
-43. Aqronomluq
-44. Balıqçılıq
-45. Meşəçilik
-46. Şərabçılıq
-47. Torpaqşünaslıq və aqrokimya
-48. Yerquruluşu və daşınmaz əmlakın kadastrı
-49. Zoomühəndislik
-50. Hərbi kompozisiya materialları mühəndisliyi
-51. Hərbi rabitə vasitələri mühəndisliyi
-52. Optotexnika mühəndisliyi
-53. Pirotexniki və partladıcı vasitələr mühəndisliyi
-54. Sərhəd təhlükəsizliyi və idarəetmə
-55. Silah və silah sistemləri mühəndisliyi
+33. Meliorasiya mühəndisliyi
+34. Memarlıq*
+35. Metallurgiya mühəndisliyi
+36. Mədən mühəndisliyi
+37. Mühəndislik fizikası
+38. Neft-qaz mühəndisliyi
+39. Nəqliyyat mühəndisliyi
+40. Nəqliyyat tikintisi mühəndisliyi
+41. Radiotexnika və telekommunikasiya mühəndisliyi
+42. Sənaye mühəndisliyi
+43. Şəhərsalma
+44. Şərabçılıq
+45. Uçuş mühəndisliyi
+46. Yanğın təhlükəsizliyi mühəndisliyi
+47. Aqronomluq
+48. Balıqçılıq
+49. Heyvandarlıq
+50. Meşəçilik
+51.Torpaqşünaslıq və aqrokimya
+52. Yerquruluşu və daşınmaz əmlakın kadastrı
+53. Zoomühəndislik
+54. Xüsusi rabitə vasitələri mühəndisliyi
+55. Sərhəd təhlükəsizliyi və idarəetmə
+56. Silah sistemləri mühəndisliyi
 * Bu ixtisaslar xüsusi qabiliyyət tələb edən ixtisaslardır.
 “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 2 nömrəli əlavə ARAYIŞ № _____________________________________________________________________________ (arayışı verən təhsil müəssisəsinin adı) məzunu _____________________________________________________________________ (soyadı, adı, atasının adı) ondan ötrü verilir ki, həqiqətən onun qeyd olunan fənlər üzrə attestat qiymətləri aşağıdakı kimidir: / Tədris (_______________) dili / Ədəbiyyat / Xarici dil / Riyaziyyat / Azərbaycan tarixi / Ümumi tarix / Fizika / Kimya / Biologiya / Coğrafiya Arayış Sənəd Qəbulu Komissiyasına təqdim edilmək üçün verilir. Məsul şəxs ______________ _____________________________ (imza) (soyadı, adı, atasının adı) M.Y. Tarix _____ ___________ 20 __ -ci il
-“Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 3 nömrəli əlavə [^39] ARAYIŞ № _____________________________________________________________________________ (təhsil müəssisəsinin adı) _____________________________________________________________________________ (təhsil aldığı ixtisasın adı) _________________________________________ üzrə bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsində təhsilini _________ ildə bitirən _________________________________________ ondan ötrü verilir ki, həqiqətən o, (soyadı, adı, atasının adı) bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsində təhsilini _________________________ (dövlət sifarişi əsasında/ ödənişli əsaslarla) almışdır. Arayış Sənəd Qəbulu Komissiyasına təqdim edilmək üçün verilir. Məsul şəxs ______________ _______________________________________________ (imza) (soyadı, adı, atasının adı) M.Y. Tarix _____ ___________ 20__-ci il
+“Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 3 nömrəli əlavə [^36] ARAYIŞ № _____________________________________________________________________________ (təhsil müəssisəsinin adı) _____________________________________________________________________________ (təhsil aldığı ixtisasın adı) _________________________________________ üzrə bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsində təhsilini _________ ildə bitirən _________________________________________ ondan ötrü verilir ki, həqiqətən o, (soyadı, adı, atasının adı) bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsində təhsilini _________________________ (dövlət sifarişi əsasında/ ödənişli əsaslarla) almışdır. Arayış Sənəd Qəbulu Komissiyasına təqdim edilmək üçün verilir. Məsul şəxs ______________ _______________________________________________ (imza) (soyadı, adı, atasının adı) M.Y. Tarix _____ ___________ 20__-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 oktyabr 2017-ci il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 oktyabr 2017-ci il, № 230, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №10 , maddə 1905)
 2. 13 fevral 2018-ci il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti 15 fevral 2018-ci il, № 35, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 2, maddə 351)
@@ -181,6 +182,7 @@ Riyaziyyat-kimya (RK) altqrupu | Riyaziyyat-informatika (Rİ) altqrupu[^37] | 1.
 15. 21 sentyabr 2022-ci il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 sentyabr 2022-ci il, “Xalq” qəzeti, 25 sentyabr 2022-ci il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1097)
 16. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 17. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
+18. 1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 may 2025-ci il, “Xalq” qəzeti, 3 may 2025-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 495)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 avqust 2020-ci il tarixli 291 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 1.2-ci bəndinə “tam orta,” sözlərindən sonra “yüksək texniki peşə,” sözləri əlavə edilmişdir.
@@ -200,7 +202,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^10]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na yeni məzmunda 2.1-1-ci bənd əlavə edilmişdir.
 [^11]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 2.2-ci bəndində “Əcnəbilər” sözü “Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan), bu mümkün olmadığı hallarda ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olmadıqda əcnəbilər” sözləri ilə əvəz edilmişdir.
 [^12]: 22 fevral 2022-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na yeni məzmunda 2.3-1-ci bənd əlavə edilmişdir.
+    1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 2.3-1-ci bəndində “ali təhsil müəssisələrinə sənəd qəbulu” sözləri “yaz və yay sessiyalarının hər birində ali təhsil müəssisələrinə imtahanda iştirak üçün qeydiyyat” sözləri ilə əvəz edilmişdir.
 [^13]: 12 mart 2022-ci il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na yeni məzmunda 2.3-2-ci bənd əlavə edilmişdir.
+    1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 2.3-2-ci bəndində “ali təhsil müəssisələrinə sənəd qəbulu” sözləri “hər sessiyada ali təhsil müəssisələrinə imtahanda iştirak üçün qeydiyyat” sözləri ilə əvəz edilmişdir və həmin bənddən “, yaxud hər iki altqrupu” sözləri çıxarılmışdır.
 [^14]: 13 fevral 2018-ci il tarixli 47 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 2.4-cü bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.4. Ali təhsil müəssisələrinin xüsusi qabiliyyət tələb edən ixtisasları üzrə təhsil almaq istəyən abituriyentlər elektron ərizələrini rəsmiləşdirdikdən sonra Mərkəzin rəsmi internet saytında seçdiyi xüsusi qabiliyyət tələb edən ixtisasın daxil olduğu komissiya üzrə qeydiyyatdan keçirlər. Qeydiyyatdan keçmiş abituriyentlərin Mərkəz tərəfindən mərkəzləşdirilmiş qaydada keçirilən qəbul (V ixtisas qrupunda cari ilin abituriyentləri buraxılış) imtahanında topladıqları ümumi balları Mərkəz tərəfindən müəyyən edilən müsabiqə şərtlərinə uyğun olduqda, onlar qabiliyyət imtahanlarına buraxılırlar. Qabiliyyət imtahanlarının keçirilməsi şərtləri ali təhsil müəssisələrinin təklifləri əsasında Mərkəz tərəfindən müəyyən edilir. Qabiliyyət imtahanının nəticəsi balla və ya “məqbul” və “qeyri-məqbul”la qiymətləndirilir.
@@ -227,6 +231,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.5. Qəbul imtahanlarında sağlamlıq imkanları məhdud şəxslərin iştirakının təmin edilməsi üçün Mərkəz tərəfindən əlverişli şərait yaradılır. Görmə qabiliyyəti olmayan (I qrup əlil) abituriyentlərə fərdi nəzarətçi təyin edilir və onlar üçün imtahanın davametmə müddəti 1 saat artırılır.
 [^16]: 17 fevral 2020-ci il tarixli 48 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 3.2-ci bəndinin dördüncü cümləsində “45” rəqəmləri “1 saat 30” sözləri ilə əvəz edilmişdir.
 [^17]: 22 fevral 2022-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 3.8-ci bəndin beşinci cümləsinə “İxtisas qrupları” sözlərindən sonra “və altqrupları” sözləri əlavə edilmişdir.
+    1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 3.8-ci bəndinin üçüncü cümləsinə “qrupu” sözündən sonra “(altqrupu)” sözü əlavə edilmişdir.
 [^18]: 12 mart 2022-ci il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nda 3.8.1-ci yarımbənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.8.1. I ixtisas qrupu – riyaziyyat (nisbi əmsal:1,5), fizika (nisbi əmsal:1,5) və kimya (nisbi əmsal:1);
@@ -235,9 +240,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3.8.3. III ixtisas qrupu – qəbul imtahanının dilinə uyğun olaraq, Azərbaycan dili və ya rus dili (nisbi əmsal:1,5), tarix (nisbi əmsal:1,5) və ədəbiyyat (nisbi əmsal:1);
 [^20]: 22 fevral 2022-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na yeni məzmunda 3.9-1-ci bənd əlavə edilmişdir.
 [^21]: 12 mart 2022-ci il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na yeni məzmunda 3.9-2-ci bənd əlavə edilmişdir.
+    1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 3.9-2-ci bəndi ləğv edilmişdir.
 [^22]: 7 mart 2019-cu il tarixli 83 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 3.11-ci bəndinin ikinci cümləsində “qrup” sözü “dərəcə” sözü ilə əvəz edilmişdir.
     21 sentyabr 2022-ci il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 3.11-ci bəndinin ikinci cümləsində “I dərəcə gözdən əlilliyi olan” sözləri “Orqanizmin funksiyalarının 81-100 faiz pozulmasına görə gözdən əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
 [^23]: 19 dekabr 2018-ci il tarixli 553 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 5.1-ci bəndin birinci cümləyə “imtahanında” sözündən sonra “(iki mərhələnin nəticəsində)” sözləri əlavə edilmişdir və ikinci cümləyə “ilində” sözündən sonra “eyni qrup üzrə” sözləri əlavə edilmişdir.
+    1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 5.1-ci bəndinin ikinci cümləsinə “qrup” sözündən sonra “(altqrup)” sözü əlavə edilmişdir.
 [^24]: 19 dekabr 2018-ci il tarixli 553 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 5.2-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     5.2. Ümumi balı eyni olan iki və daha çox abituriyenti bir-birindən fərqləndirmək məqsədi ilə aşağıda qeyd edilən ardıcıllıqla əlavə göstəricilərdən istifadə edilir:
@@ -251,6 +258,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^25]: 19 dekabr 2018-ci il tarixli 553 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 5.3-cü bəndin ikinci cümləsində “Ümumi” sözü “Yekun” sözü ilə əvəz edilmişdir.
 [^26]: 19 dekabr 2018-ci il tarixli 553 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 5.3.1-ci yarımbəndində “cari” sözü “müvafiq” sözü ilə əvəz edilmişdir.
 [^27]: 19 dekabr 2018-ci il tarixli 553 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 5.4-cü bəndin birinci cümləsində “cari” sözü “müvafiq” sözü ilə və “yekun” sözü “ümumi” sözü ilə əvəz edilmişdir.
+    1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 5.4-cü bəndinin birinci cümləsində “olan,” sözü “olan ixtisaslar, o cümlədən” sözləri ilə əvəz edilmişdir.
 [^28]: 17 oktyabr 2017-ci il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na yeni məzmunda 5.10-cu bənd əlavə edilmişdir.
 [^29]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 6.1-ci və 6.3-cü bəndlərin birinci cümlələrində “təqdim etməklə” sözlərindən sonra “(bu Qaydaların 2.1-1-ci bəndinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
 [^30]: 19 dekabr 2018-ci il tarixli 553 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 6.4.1-ci yarımbəndinə “göndərmək” sözündən sonra “və ya sərxoş vəziyyətdə gəlmək” sözləri əlavə edilmişdir.
@@ -274,36 +282,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     İxtisasların adı
     1. Fizika müəllimliyi 2. Riyaziyyat və informatika müəllimliyi 3. Riyaziyyat müəllimliyi 4. Texnologiya müəllimliyi 5. İnformatika müəllimliyi 6. Riyaziyyat 7. Mexanika 8. Fizika 9. Geologiya 10. Kompüter elmləri 11. Materialşünaslıq mühəndisliyi 12. Geologiya mühəndisliyi 13. Hidrogeologiya mühəndisliyi 14. Geofizika mühəndisliyi 15. Dağ-mədən mühəndisliyi 16. Neft-qaz mühəndisliyi 17. Neft-qaz qurğuları mühəndisliyi 18. Elektroenergetika mühəndisliyi 19. İstilik energetikası mühəndisliyi 20. Enerji maşınqayırması mühəndisliyi 21. Metallurgiya mühəndisliyi 22. Maşın mühəndisliyi 23. Avianəqliyyat istehsalatının təşkili mühəndisliyi 24. Aviasiya texnikası avadanlıqlarının istismarı mühəndisliyi 25. Hava nəqliyyatının hərəkətinin idarə olunması mühəndisliyi 26. Uçuş mühəndisliyi 27. Hava nəqliyyatında texnoloji proseslərin və istehsalatın təhlükəsizliyi mühəndisliyi 28. Gəmiqayırma və gəmi təmiri mühəndisliyi 29. Gəmi energetik qurğularının istismarı mühəndisliyi 30. Dəniz naviqasiyası mühəndisliyi 31. Dəmiryol nəqliyyatı və təsərrüfatı mühəndisliyi 32. Yerüstü nəqliyyat vasitələrinin mühəndisliyi 33. Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi 34. Cihazqayırma mühəndisliyi 35. Texnoloji maşın və avadanlıqlar mühəndisliyi 36. Elektrik mühəndisliyi 37. Elektronika, telekommunikasiya və radiotexnika mühəndisliyi 38. Proseslərin avtomatlaşdırılması mühəndisliyi 39. Mexatronika və robototexnika mühəndisliyi 40. Mexanika mühəndisliyi 41. Kompüter mühəndisliyi 42. İnformasiya texnologiyaları və sistemləri mühəndisliyi 43. Memarlıq* 44. İnşaat mühəndisliyi 45. Mühəndis sistemlərinin və qurğularının tikintisi mühəndisliyi 46. Nəqliyyat tikintisi mühəndisliyi 47. Meliorasiya və su təsərrüfatı tikintisi mühəndisliyi 48. Tikinti materialları və məmulatlarının texnologiyası mühəndisliyi 49. Meşə materiallarının və ağac emalının texnologiyası mühəndisliyi 50. Torpaqşünaslıq və aqrokimya 51. Kimya mühəndisliyi 52. Qida məhsulları mühəndisliyi 53. Çoxişlənən malların texnologiyası mühəndisliyi 54. İstehlak mallarının ekspertizası və marketinqi 55. Poliqrafiya mühəndisliyi 56. Təkrar emal və bərpa texnologiyaları mühəndisliyi 57. Metrologiya, standartlaşdırma və sertifikasiya mühəndisliyi 58. Biotibbi texnologiya mühəndisliyi 59. Ekologiya mühəndisliyi 60. Yanğın təhlükəsizliyi mühəndisliyi 61. Aqromühəndislik 62. Aqronomluq 63. Zootexniklik 64. Balıqçılıq və balıqçılıq təsərrüfatı işi 65. Meşəçilik 66. Fövqəladə hallar və həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi 67. Optotexnika 68. Pirotexniki vasitələrin texnologiyası 69. Kompozisiya materiallarından müdafiə təyinatlı məmulatların layihələndirilməsi və istehsalı 70. İnformasiya təhlükəsizliyi 71. Çoxkanallı radiorele və troposfer rabitəsinin yerüstü aparatlarının hazırlanması, istismarı və təmiri 72. Silah və silah sistemlərinin istehsal texnologiyası 73. Xüsusi təyinatlı texnika və sistemlər 74. Kosmik texnologiyalar mühəndisliyi 75. Kosmik texnika mühəndisliyi 76. Kosmik idarəetmə sistemləri mühəndisliyi 77. Geodeziya və xəritəçilik mühəndisliyi 78. Yer quruluşu, torpaq və şəhər kadastrı 79. İnformasiya texnologiyaları 80. Sistem mühəndisliyi 81. Sənaye mühəndisliyi 82. Logistika və nəqliyyat texnologiyaları mühəndisliyi 83. Şəhərsalma 84. Şərabçılıq | 1. Tarix və coğrafiya müəllimliyi 2. Coğrafiya müəllimliyi 3. Sosiologiya 4. Regionşünaslıq (regionlar üzrə) 5. Beynəlxalq münasibətlər 6. Dünya iqtisadiyyatı 7. Mühasibat uçotu və audit 8. Maliyyə 9. İqtisadiyyat 10. Sənayenin təşkili və idarə olunması 11. Statistika 12. Menecment 13. Marketinq 14. Biznesin idarə edilməsi 15. Dövlət və bələdiyyə idarəetməsi 16. Kommersiya 17. Hidrometeorologiya 18. Turizm və otelçilik 19. Coğrafiya 20. Nəqliyyat servisi (nəqliyyat növləri üzrə) 21. Davamlı inkişafın idarə edilməsi 22. İdman menecmenti və kommunikasiya | 1. Azərbaycan dili və ədəbiyyatı müəllimliyi 2. Xarici dil müəllimliyi (dillər üzrə) 3. Tarix müəllimliyi 4. İbtidai sinif müəllimliyi 5. Korreksiyaedici təlim 6. Məktəbəqədər təlim və tərbiyə 7. Təhsildə sosial-psixoloji xidmət 8. Filologiya (dil və ədəbiyyat göstərilməklə) 9. Fəlsəfə 10. Tərcümə (dillər üzrə) 11. Jurnalistika* 12. Kitabşünaslıq 13. Tarix 14. Antropologiya 15. Politologiya 16. Hüquqşünaslıq 17. Dinşünaslıq 18. Kitabxanaçılıq və informasiya 19. Muzeyşünaslıq, arxiv işi və abidələrin qorunması 20. Sənətşünaslıq 21. Teatrşünaslıq 22. Kinoşünaslıq 23. Bədii yaradıcılıq və ekran dramaturgiyası 24. Sosial iş 25. Dil və ədəbiyyat müəllimliyi (dillər üzrə) 26. Dövlət və ictimai münasibətlər | 1. Biologiya müəllimliyi 2. Kimya müəllimliyi 3. Kimya və biologiya müəllimliyi 4. Psixologiya 5. Biologiya 6. Ekologiya 7. Baytarlıq 8. Müalicə işi 9. Hərbi həkim işi 10. Tibbi profilaktika 11. Stomatologiya 12. Əczaçılıq 13. Həkim yardımçısı 14. Su bioehtiyatları və akvabitkilər 15. Kimya 16. Bitki mühafizəsi 17. Bağçılıq və tərəvəzçilik 18. Bədən tərbiyəsi və idmanda reabilitasiya | 1. Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi (qızlar üçün fiziki tərbiyə)* 2. Bədən tərbiyəsi və idman* 3. Musiqi müəllimliyi* 4. Təsviri incəsənət müəllimliyi* 5. İnstrumental ifaçılıq* 6. Solo oxuma* 7. Dirijorluq* 8. Bəstəkarlıq* 9. Musiqişünaslıq* 10. Xoreoqrafiya sənəti* 11. Estrada sənəti* 12. Xalq çalğı alətləri ifaçılığı* 13. Aktyor sənəti* 14. Dekorativ sənət* 15. Rejissorluq* 16. Operator sənəti* 17. Rəngkarlıq* 18. Qrafika* 19. Heykəltəraşlıq* 20. Dizayn* (təsviri sənət istiqaməti) 21. Dizayn* (memarlıq və dizayn istiqaməti) 22. Məşqçi (idman növü üzrə) 23. Rəqs müəllimliyi
     *Bu ixtisaslar xüsusi qabiliyyət tələb edən ixtisaslardır.
-[^36]: 9 sentyabr 2021-ci il tarixli 252 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar”nın III ixtisas qrupu sütununa yeni məzmunda 25-26-cı hissələr əlavə edilmişdir.
-    22 fevral 2022-ci il tarixli 51 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”nın 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar”ın III ixtisas qrupu sütunu “İxtisasların adı” sətrindən sonra “Dil-tarix (DT) altqrupu” və “Tarix-coğrafiya (TC) altqrupu” adlı iki sütuna bölünməklə yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
-    1. Azərbaycan dili və ədəbiyyatı müəllimliyi
-    2. Dil və ədəbiyyat müəllimliyi (dillər üzrə)
-    3. İbtidai sinif müəllimliyi
-    4. Korreksiyaedici təlim
-    5. Məktəbəqədər təhsil
-    6. Tarix müəllimliyi
-    7. Təhsildə sosial-psixoloji xidmət
-    8. Xarici dil müəllimliyi (dillər üzrə)
-    9. Dinşünaslıq
-    10. Dövlət və ictimai münasibətlər
-    11. Fəlsəfə
-    12. Filologiya (dil və ədəbiyyat göstərilməklə)
-    13. Hüquqşünaslıq
-    14. İslamşünaslıq
-    15. Jurnalistika*
-    16. Kitabxanaçılıq və informasiya fəaliyyəti
-    17. Politologiya
-    18. Tarix
-    19. Tərcümə (dillər üzrə)
-    20. Bədii yaradıcılıq və ekran dramaturgiyası
-    21. Muzey, arxiv işi və abidələrin qorunması
-    22. Sənətşünaslıq (sahələr üzrə)
-    23. Sosial iş
-    24. İctimai təhlükəsizlik və idarəetmə
-    25. Beynəlxalq münasibətlər
-    26. Regionşünaslıq (regionlar üzrə)
-[^37]: 12 mart 2022-ci il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydalara 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar”ın I ixtisas qrupu sütunu “İxtisasların adı” sətrindən sonra “Riyaziyyat-kimya (RK) altqrupu” və “Riyaziyyat-informatika (Rİ) altqrupu” adlı iki sütuna bölünməklə yeni redaksiyada verilmişdir.
+    9 sentyabr 2021-ci il tarixli 252 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar”nın III ixtisas qrupu sütununa yeni məzmunda 25-26-cı hissələr əlavə edilmişdir.
+    12 mart 2022-ci il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydalara 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar”ın I ixtisas qrupu sütunu “İxtisasların adı” sətrindən sonra “Riyaziyyat-kimya (RK) altqrupu” və “Riyaziyyat-informatika (Rİ) altqrupu” adlı iki sütuna bölünməklə yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     1. Fizika müəllimliyi
     2. İnformatika müəllimliyi
@@ -369,5 +349,68 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     62. Sərhəd təhlükəsizliyi və idarəetmə
     63. Silah və silah sistemləri mühəndisliyi
     64. Sistemlər mühəndisliyi
-[^38]: 9 sentyabr 2021-ci il tarixli 252 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar”nın II ixtisas qrupu sütunundan “3. Beynəlxalq münasibətlər” və “4. Regionşünaslıq (regionlar üzrə)” hissələri ləğv edilmişdir.
-[^39]: 8 noyabr 2018-ci il tarixli 482 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 3 nömrəli əlavənin mətninə hər iki halda “bakalavriat” sözündən sonra “(əsas (baza ali) tibb təhsili)” sözləri əlavə edilmişdir.
+    9 sentyabr 2021-ci il tarixli 252 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar”nın II ixtisas qrupu sütunundan “3. Beynəlxalq münasibətlər” və “4. Regionşünaslıq (regionlar üzrə)” hissələri ləğv edilmişdir.
+    1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 1 nömrəli əlavə - “İxtisas qrupları və ixtisaslar” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    İxtisas qrupları və ixtisaslar
+    İxtisas qrupları
+    I | II | III | IV | V
+    İxtisasların adı
+    Riyaziyyat-kimya (RK) altqrupu | Riyaziyyat-informatika (Rİ) altqrupu | 1. Coğrafiya müəllimliyi | Dil-tarix (DT) altqrupu | Tarix-coğrafiya (TC) altqrupu | 1. Biologiya müəllimliyi | 1. Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi*
+    1. Fizika müəllimliyi | 1. İnformatika müəllimliyi | 2. Tarix və coğrafiya müəllimliyi | 1. Azərbaycan dili və ədəbiyyatı müəllimliyi | 1. Beynəlxalq münasibətlər | 2. Kimya müəllimliyi | 2. Musiqi müəllimliyi*
+    2. Riyaziyyat müəllimliyi | 2. Riyaziyyat və informatika müəllimliyi | 3. Beynəlxalq münasibətlər | 2. Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2. Regionşünaslıq (regionlar üzrə) | 3. Kimya və biologiya müəllimliyi | 3. Təsviri incəsənət müəllimliyi*
+    3. Texnologiya müəllimliyi | 3. Kompüter elmləri | 4. Regionşünaslıq (regionlar üzrə) | 3. İbtidai sinif müəllimliyi |  | 4. Psixologiya | 4. Aktyor sənəti*
+    4. Fizika | 4. İnformasiya təhlükəsizliyi | 5. Sosiologiya | 4. Korreksiyaedici təlim |  | 5. Biologiya | 5. Bəstəkarlıq*
+    5. Geologiya | 5. İnformasiya texnologiyaları | 6. Beynəlxalq ticarət və logistika | 5. Məktəbəqədər təhsil |  | 6. Ekologiya | 6. Dekorativ-tətbiqi sənət (sahələr üzrə)*
+    6. Mexanika | 6. Kompüter mühəndisliyi | 7. Biznesin idarə edilməsi | 6. Tarix müəllimliyi |  | 7. Kimya | 7. Dirijorluq (sahələr üzrə)*
+    7. Riyaziyyat | 7. Mexatronika və robototexnika mühəndisliyi | 8. Davamlı inkişafın idarə edilməsi | 7. Təhsildə sosial-psixoloji xidmət |  | 8. Bağçılıq və tərəvəzçilik | 8. Dizayn (sahələr üzrə)*
+    8. Aerokosmik mühəndislik | 8. Proseslərin avtomatlaşdırılması mühəndisliyi | 9. Dövlət və bələdiyyə idarəetməsi | 8. Xarici dil müəllimliyi (dillər üzrə) |  | 9. Baytarlıq təbabəti | 9. Heykəltəraşlıq*
+    9. Aqromühəndislik | 9. Sistemlər mühəndisliyi | 10. İqtisadiyyat | 9. Dinşünaslıq |  | 10. Bitki mühafizəsi | 10. İnstrumental ifaçılıq (sahələr üzrə)*
+    10. Aviasiya təhlükəsizliyi mühəndisliyi |  | 11. Maliyyə | 10. Dövlət və ictimai münasibətlər |  | 11. Su bioehtiyatları və akvakultura | 11. Musiqişünaslıq*
+    11. Cihaz mühəndisliyi |  | 12. Marketinq | 11. Fəlsəfə |  | 12. Bədən tərbiyəsi və idmanda reabilitasiya | 12. Operator sənəti*
+    12. Dəniz naviqasiyası mühəndisliyi |  | 13. Menecment | 12. Filologiya (dil və ədəbiyyat göstərilməklə) |  | 13. Fizioterapiya və tibbi reabilitasiya | 13. Populyar musiqi və caz ifaçılığı (sahələr üzrə)*
+    13. Ekologiya mühəndisliyi |  | 14. Mühasibat | 13. Hüquqşünaslıq |  | 14. Əczaçılıq | 14. Qrafika*
+    14. Elektrik və elektronika mühəndisliyi |  | 15. Statistika | 14. İslamşünaslıq |  | 15. Tibb bacısı işi | 15. Rejissorluq*
+    15. Energetika mühəndisliyi |  | 16. Coğrafiya | 15. Jurnalistika* |  | 16. Hərbi tibb | 16. Rəngkarlıq*
+    16. Gəmi energetik qurğularının istismarı mühəndisliyi |  | 17. Hidro meteorologiya | 16. Kitabxanaçılıq və informasiya fəaliyyəti |  | 17. İctimai səhiyyə | 17. Vokal sənəti (sahələr üzrə)*
+    17. Gəmiqayırma və gəmi təmiri mühəndisliyi |  | 18. İdman menecmenti və kommunikasiya | 17. Politologiya |  | 18. Stomatologiya | 18. Xoreoqrafiya sənəti (sahələr üzrə)*
+    18. Geologiya və geofizika mühəndisliyi |  | 19. Nəqliyyatda servis (nəqliyyat növləri üzrə) | 18. Tarix |  | 19. Tibb | 19. Məşqçilik*
+    19. Geomatika və geodeziya mühəndisliyi |  | 20. Turizm bələdçiliyi | 19. Tərcümə (dillər üzrə) |  | 20. Biotexnologiya
+    20. Hava nəqliyyatının hərəkətinin təşkili |  | 21. Turizm işinin təşkili | 20. Bədii yaradıcılıq və ekran dramaturgiyası
+    21. Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi |  |  | 21. Muzey, arxiv işi və abidələrin qorunması
+    22. İnşaat mühəndisliyi |  |  | 22. Sənətşünaslıq (sahələr üzrə)
+    23. Kimya mühəndisliyi |  |  | 23. Sosial iş
+    24. Kommunikasiya sistemləri mühəndisliyi |  |  | 24. İctimai təhlükəsizlik və idarəetmə
+    25. Logistika və nəqliyyat texnologiyaları mühəndisliyi
+    26. Maşın mühəndisliyi
+    27. Materiallar mühəndisliyi
+    28. Mədən mühəndisliyi
+    29. Meliorasiya mühəndisliyi
+    30. Memarlıq*
+    31. Metallurgiya mühəndisliyi
+    32. Mexanika mühəndisliyi
+    33. Mühəndis fizikası
+    34. Neft-qaz mühəndisliyi
+    35. Nəqliyyat mühəndisliyi
+    36. Nəqliyyat tikintisi mühəndisliyi
+    37. Qida mühəndisliyi
+    38. Radiotexnika və telekommunikasiya mühəndisliyi
+    39. Şəhərsalma
+    40. Sənaye mühəndisliyi
+    41. Uçuş mühəndisliyi
+    42. Yanğın təhlükəsizliyi mühəndisliyi
+    43. Aqronomluq
+    44. Balıqçılıq
+    45. Meşəçilik
+    46. Şərabçılıq
+    47. Torpaqşünaslıq və aqrokimya
+    48. Yerquruluşu və daşınmaz əmlakın kadastrı
+    49. Zoomühəndislik
+    50. Hərbi kompozisiya materialları mühəndisliyi
+    51. Hərbi rabitə vasitələri mühəndisliyi
+    52. Optotexnika mühəndisliyi
+    53. Pirotexniki və partladıcı vasitələr mühəndisliyi
+    54. Sərhəd təhlükəsizliyi və idarəetmə
+    55. Silah və silah sistemləri mühəndisliyi
+    * Bu ixtisaslar xüsusi qabiliyyət tələb edən ixtisaslardır.
+[^36]: 8 noyabr 2018-ci il tarixli 482 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının ali təhsil müəssisələrinə tələbə qəbulu Qaydaları”na 3 nömrəli əlavənin mətninə hər iki halda “bakalavriat” sözündən sonra “(əsas (baza ali) tibb təhsili)” sözləri əlavə edilmişdir.

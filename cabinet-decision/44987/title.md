@@ -11,7 +11,7 @@ Bakı şəhəri, 30 aprel 2020-ci il
 Pedaqoji fəaliyyətlə məşğul olma
 QAYDASI
 1. Ümumi müddəalar
-1.1. Bu Qayda “Təhsil haqqında” Azərbaycan Respublikası Qanununun (bundan sonra - Qanun) 36-1.1-ci və “Ümumi təhsil haqqında” Azərbaycan Respublikası Qanununun 27.1-ci maddələrinə uyğun olaraq hazırlanmışdır və pedaqoji fəaliyyətlə məşğul olma qaydasını müəyyən edir.
+1.1. Bu Qayda “Təhsil haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 36-1.1-ci və “Ümumi təhsil haqqında” Azərbaycan Respublikası Qanununun 27.1-ci maddələrinə uyğun olaraq hazırlanmışdır və pedaqoji fəaliyyətlə məşğul olma qaydasını müəyyən edir.
 1.2. Bu Qaydanın tələbləri Qanunun 2.3-cü maddəsi nəzərə alınmaqla Azərbaycan Respublikasının bütün ümumi təhsil müəssisələrinə şamil edilir.
 2. Pedaqoji fəaliyyətlə məşğul olmaq hüququ olan şəxslər
 2.1. Müvafiq ixtisas üzrə pedaqoji təhsilə malik olan şəxslər Azərbaycan Respublikasının ümumi təhsil müəssisələrində pedaqoji fəaliyyətlə məşğul olmaq hüququna malikdirlər.
@@ -93,14 +93,15 @@ Sıra №-si | İxtisasların (proqramların) adı | İxtisasın uyğun gəldiyi
 57. | Xalçaçı-rəssam** | təsviri incəsənət
 58. | Modelyer-rəssam** | təsviri incəsənət
 59. | Memarlıq | təsviri incəsənət
-* 2010/2011-ci tədris ilinədək bu ixtisaslar üzrə ali təhsilin bakalavriat səviyyəsinə qəbul olunanlar pedaqoji təhsilə malik olan şəxslər hesab edilirlər.
-** Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 fevral tarixli 45 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı” qüvvəyə minənədək mütəxəssis hazırlığı aparılmış ixtisaslar (proqramlar) nəzərdə tutulur.
+* 1993-cü ilədək ali təhsil pilləsinə, 1993/1994-2009/2010-cu tədris illərində ali təhsilin bakalavr pilləsinə bu ixtisaslar üzrə qəbul olunanlar pedaqoji təhsilə malik olan şəxslər hesab edilirlər.
+** 1993-2020-ci illərdə qüvvədə olan ixtisaslar təsnifatlarında mövcud olan ixtisaslar (proqramlar) nəzərdə tutulur.[^9]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 21 iyun 2022-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 23 iyun 2022-ci il, № 131, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 6, maddə 674)
 2. 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, “Xalq” qəzeti, 19 mart 2023-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 435)
 3. 31 oktyabr 2023-cü il tarixli 391 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 noyabr 2023-cü il, “Xalq” qəzeti, 5 noyabr 2023-cü il, № 243, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1471)
 4. 3 noyabr 2023-cü il tarixli 396 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1559)
 5. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 330)
+6. 1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 may 2025-ci il, “Xalq” qəzeti, 3 may 2025-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 495)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
@@ -149,3 +150,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     27. | 050809 | Bədən tərbiyəsi və idman | fiziki tərbiyə
     28. | 050814 | Məşqçi (idman növü üzrə) | fiziki tərbiyə
     29. | 050815 | Bədən tərbiyəsi və idmanda reabilitasiya | fiziki tərbiyə
+[^9]: 1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Pedaqoji fəaliyyətlə məşğul olma Qaydası”na əlavə - “Ali təhsilin bakalavriat səviyyəsi ixtisaslarının (proqramlarının) ümumi təhsil pilləsində tədris olunan fənlərə uyğunluğu” cədvəlindən sonra göstərilmiş qeydlər yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    * 2010/2011-ci tədris ilinədək bu ixtisaslar üzrə ali təhsilin bakalavriat səviyyəsinə qəbul olunanlar pedaqoji təhsilə malik olan şəxslər hesab edilirlər.
+    ** Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 fevral tarixli 45 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı” qüvvəyə minənədək mütəxəssis hazırlığı aparılmış ixtisaslar (proqramlar) nəzərdə tutulur.
