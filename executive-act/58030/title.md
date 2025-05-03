@@ -15,7 +15,7 @@ rəqəmsal inkişaf və nəqliyyat naziri | Rəşad Nəbiyev
 Hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılması
 QAYDASI
 1. Ümumi müddəalar
-1.1. “Hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılması Qaydası” (bundan sonra – Qayda) “Aviasiya haqqında” Azərbaycan Respublikası Qanununun 24.1-ci maddəsinə, “Beynəlxalq Mülki Aviasiya haqqında” 1944-cü il 7 dekabr tarixli Konvensiyanın (bundan sonra - Konvensiya) 6 və 8 nömrəli Əlavələrinə əsasən hazırlanmışdır və mülki hava gəmilərinin (pilotsuz uçuş aparatları istisna olmaqla) və onların komponentlərinin uçuşa yararlılığının saxlanılmasına dair qaydaları müəyyən edir.
+1.1. “Hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılması Qaydası” (bundan sonra – Qayda) “Aviasiya haqqında” Azərbaycan Respublikası Qanununun 24.1-ci maddəsinə, “Beynəlxalq Mülki Aviasiya haqqında” 1944-cü il 7 dekabr tarixli Konvensiyanın (bundan sonra – Konvensiya) 6 və 8 nömrəli Əlavələrinə əsasən hazırlanmışdır və mülki hava gəmilərinin (pilotsuz uçuş aparatları istisna olmaqla) və onların komponentlərinin uçuşa yararlılığının saxlanılmasına dair qaydaları müəyyən edir.
 1.2. Bu Qayda ilə tənzimlənməyən müddəalar Konvensiyanın 6 və 8 nömrəli Əlavələrininələblərinə uyğun həyata keçirilir.
 1.3. Bu Qaydada istifadə olunan anlayışlar “Aviasiya haqqında” Azərbaycan Respublikasının Qanununda və Konvensiyanın 6 və 8 nömrəli Əlavələrində nəzərdə tutulmuş mənaları ifadə edir.
 1.4. Pilotsuz uçuş aparatlarının uçuşa yararlılığının saxlanılması ilə bağlı müddəalar Konvensiyanın 6 və 8 nömrəli Əlavələrinə uyğun həyata keçirilir.
@@ -25,7 +25,7 @@ QAYDASI
 2.2.1. hava gəmisinin uçuşa yararlı vəziyyətdə saxlanılması;
 2.2.2. uçuş əməliyyatlarının həyata keçirilməsini, eləcə də hava gəmisinin istismarı zamanı baş verə biləcək qəza hallarının mənfi təsirlərinin azaldılmasını təmin edən avadanlıqların hava gəmisinin istehsalçısı tərəfindən müəyyən edilən təlimatlara uyğun şəkildə hava gəmisində quraşdırılması və istismara yararlı olması, eləcə də həmin avadanlıqlar istismara yararlı olmadıqda bu barədə məlumatların hava gəmisinin texniki jurnalında ətraflı qeyd edilməsi;
 2.2.3. hava gəmisinin uçuşa yararlılıq sertifikatının etibarlı olması;
-2.2.4. hava gəmisinin və onun komponentlərinin uçuşa yararlılığının saxlanılmasının idarə edilməsinin, habelə hava gəmisinə texniki xidmət göstərilməsinin Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – Agentlik) sertifikatlaşdırdığı təşkilatlar tərəfindən həyata keçirilməsi;
+2.2.4. hava gəmisinin və onun komponentlərinin uçuşa yararlılığının saxlanılmasının idarə edilməsinin, habelə hava gəmisinə texniki xidmət göstərilməsinin Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxsin (bundan sonra – Agentlik) sertifikatlaşdırdığı təşkilatlar tərəfindən həyata keçirilməsi;[^1]
 2.2.5. hava gəmiləri üçün texniki xidmət proqramının təsdiq edilməsi ilə bağlı tədbirlərin görülməsi, həmçinin texniki xidmətin həmin proqrama uyğun olaraq həyata keçirilməsi.
 2.3. Hava gəmisinin uçuş əməliyyatlarına başlamasına hava gəmisinin sahibi tərəfindən bu Qaydanın 2.2-ci bəndində qeyd edilən tələblər təmin edildikdən sonra yol verilir.
 2.4. Hava gəmisi icarəyə verildikdə bu Qaydanın 2.2-ci bəndində qeyd edilən tələblərin təmin olunması öhdəliyi hava gəmisinin icarəsi haqqında müqavilədə nəzərdə tutulduğu hallarda icarəçi tərəfindən həyata keçirilir.
@@ -70,3 +70,8 @@ QAYDASI
 6.4. Uçuşdan əvvəl aradan qaldırılmamış nasazlıqlar barədə məlumatlar hava gəmisinin texniki jurnalında qeyd edilməlidir.
 7. Hava gəmisinin istismar müddəti məhdud olan və nəzarət edilən komponentləri
 Hava gəmisinin istismar müddəti məhdud olan və nəzarət edilən komponentləri texniki xidmət proqramında və uçuşa yararlılıq direktivlərində müəyyən edilmiş tələblərə uyğun olaraq istismar olunmalıdır. Həmin komponentlər texniki xidmət proqramında və uçuşa yararlılıq direktivlərində qeyd edilən müddətlər başa çatdıqdan sonra hava gəmisindən çıxarılmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il) ilə “Hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılması Qaydası”nın 2.2.4-cü yarımbəndində “Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin” sözləri “Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxsin” sözləri ilə əvəz edilmişdir.

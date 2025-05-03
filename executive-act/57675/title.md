@@ -22,7 +22,7 @@ QAYDASI
 2.2. Hava gəmisinin kapitanı (komanda verən pilotu) uçuşdan əvvəl hava gəmisinin uçuşa yararlı və hazır olmasına, müvafiq heyətlə komplektləşdirilməsinə və yüklənilməsinə əmin olmalıdır.
 2.3. Uçuş zamanı hava gəmisində baş verən və ya baş vermə ehtimalı yaranan bütün nasazlıq və uyğunsuzluqlar barədə hava gəmisinin kapitanına (komanda verən pilotuna) hava gəmisinin digər heyət üzvləri tərəfindən dərhal məruzə edilməlidir.
 3. Hava gəmisinin kapitanının (komanda verən pilotunun) məlumatlandırma etməli olduğu hallar
-3.1. Hava gəmisinin kapitanı (komanda verən pilotu) uçuş zamanı baş verən aşağıdakı hallara dair uçuş başa çatdıqdan sonra Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinə (bundan sonra – Agentlik), hava gəmisinin sahibinə, hava gəmisinin sahibi tərəfindən istismar edilmədiyi halda isə istismarçısına məlumat verməlidir:
+3.1. Hava gəmisinin kapitanı (komanda verən pilotu) uçuş zamanı baş verən aşağıdakı hallara dair uçuş başa çatdıqdan sonra Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxsə (bundan sonra – Agentlik), hava gəmisinin sahibinə, hava gəmisinin sahibi tərəfindən istismar edilmədiyi halda isə istismarçısına məlumat verməlidir:[^1]
 3.1.1. hava gəmisinin istismarı ilə bağlı baş verən texniki nasazlıq səbəbindən təhlükəsiz uçuş həyata keçirə bilmədikdə;
 3.1.2. sərnişinlərin və hava gəmisinin digər heyət üzvlərinin ciddi xəsarət alması və ya ölümü, yaxud hava gəmisinə və ya baqaj və ya yükə ciddi ziyan vurulması ilə nəticələnən hadisə baş verdikdə;
 3.1.3. hava şəraiti ilə əlaqədar təhlükəsiz uçuş həyata keçirə bilmədikdə;
@@ -42,3 +42,8 @@ QAYDASI
 5. Məlumatlardan istifadə qaydası və mühafizə
 5.1. Hava gəmisinin kapitanı (komanda verən pilotu) tərəfindən təqdim edilən məlumatlar Agentlik, hava hərəkətini idarə edən qurum, hava gəmisinin sahibi, hava gəmisinin sahibi tərəfindən istismar edilmədiyi halda isə istismarçısı tərəfindən təyinatı üzrə istifadə edilməlidir.
 5.2. Bu Qaydanın 5.1-ci bəndində qeyd edilən məlumatların (o cümlədən məxfi və ya konfidensial olduqda) mühafizəsi, saxlanılması və istifadəsi Azərbaycan Respublikasının “Dövlət sirri haqqında”, “Fərdi məlumatlar haqqında”, “İnformasiya əldə etmək haqqında”, “Kommersiya sirri haqqında”, “Milli arxiv fondu haqqında” və “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” qanunlarına uyğun olaraq təmin edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il) ilə “Kapitan (komanda verən pilot) tərəfindən obyektiv səbəblərdən öz vəzifələrini yerinə yetirə bilmədikdə, uçuş başa çatdıqdan sonra bu halla bağlı bütün məlumatların təqdim edilməsi Qaydası”nın 3.1-ci bəndində “Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinə” sözləri “Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxsə” sözləri ilə əvəz edilmişdir.

@@ -15,7 +15,7 @@ rəqəmsal inkişaf və nəqliyyat naziri | Rəşad Nəbiyev
 Uçuş əməliyyatlarına hazırlıq
 QAYDASI
 1. Ümumi müddəalar
-1.1. “Uçuş əməliyyatlarına hazırlıq Qaydası” (bundan sonra – Qayda) “Aviasiya haqqında” Azərbaycan Respublikası Qanununun 38-ci maddəsinə, “Beynəlxalq Mülki Aviasiya haqqında” 1944-cü il 7 dekabr tarixli Konvensiyanın (bundan sonra - Konvensiya) 6 nömrəli Əlavəsinin I hissəsinə uyğun olaraq hazırlanmışdır və beynəlxalq, habelə ölkədaxili kommersiya hava daşımalarının həyata keçirilməsində istifadə edilən mülki hava gəmilərinin uçuş əməliyyatlarına hazırlığının təmin olunmasına dair qaydaları müəyyən edir.
+1.1. “Uçuş əməliyyatlarına hazırlıq Qaydası” (bundan sonra – Qayda) “Aviasiya haqqında” Azərbaycan Respublikası Qanununun 38-ci maddəsinə, “Beynəlxalq Mülki Aviasiya haqqında” 1944-cü il 7 dekabr tarixli Konvensiyanın (bundan sonra – Konvensiya) 6 nömrəli Əlavəsinin I hissəsinə uyğun olaraq hazırlanmışdır və beynəlxalq, habelə ölkədaxili kommersiya hava daşımalarının həyata keçirilməsində istifadə edilən mülki hava gəmilərinin uçuş əməliyyatlarına hazırlığının təmin olunmasına dair qaydaları müəyyən edir.
 1.2. Bu Qayda ilə tənzimlənməyən müddəalar Konvensiyanın 6 nömrəli Əlavəsinin I hissəsinin tələblərinə uyğun həyata keçirilir.
 2. Əsas anlayışlar
 2.1. Bu Qaydada istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
@@ -42,7 +42,7 @@ QAYDASI
 4. Əməliyyat uçuş planlaması
 4.1. Əməliyyat uçuş planı nəzərdə tutulan hər bir uçuş üçün tərtib edilərək hava gəmisinin kapitanı (komanda verən pilotu) tərəfindən, eləcə də uçuş əməliyyatları üzrə məsul şəxs/uçuş dispetçeri tərəfindən imzalanır.
 4.2. Əməliyyat uçuş planının surəti hava gəmisinin istismarçısına, bu mümkün olmadıqda isə hava limanının və ya aerodromun istismarçısına təqdim edilməli və ya yola düşmə məntəqəsində (hava limanı və ya aerodromda) uyğun yerdə saxlanılmalıdır.
-4.3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi tərəfindən təsdiq edilən uçuş əməliyyatları barədə təlimatda uçuş planının məzmunu və həyata keçirilməsi qaydası qeyd olunur.
+4.3. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxs tərəfindən təsdiq edilən uçuş əməliyyatları barədə təlimatda uçuş planının məzmunu və həyata keçirilməsi qaydası qeyd olunur.[^1]
 5. Alternativ aerodromlar
 5.1. Uçuş aerodromunda meteoroloji şərait uçuş əməliyyatının həyata keçirilməsi üçün aerodrom eniş minimumundan (hava gəmisinin istismarçısı tərəfindən müəyyən edilmiş) aşağı olduqda və hava gəmisinin yola düşdüyü aerodroma qayıtması mümkün olmadıqda, hava gəmisinin istismarçısı tərəfindən uçuş üçün alternativ aerodrom seçilməlidir. Bununla bağlı əməliyyat uçuş planında da dəyişiklik edilməlidir.
 5.2. Alternativ aerodromda meteoroloji şərait uçuş əməliyyatının həyata keçirilməsi üçün aerodrom eniş minimumuna (hava gəmisinin istismarçısı tərəfindən müəyyən edilmiş) uyğun və ya həmin minimumdan yuxarı olmalıdır.
@@ -67,3 +67,8 @@ QAYDASI
 7.4.4. alternativ təyinat yanacağı – hava gəmisinin alternativ aerodroma çatması üçün sərf edəcəyi yanacaq;
 7.4.5. əlavə yanacaq - bu Qaydanın 7.4.1-7.4.4-cü yarımbəndlərində qeyd edilən yanacaqlar uçuş əməliyyatları üçün kifayət etmədiyi halda hava gəmisinin yerdə hərəkəti və uçuşun həyata keçirilməsi üçün sərf edəcəyi əlavə yanacaqlar;
 7.4.6. diskresion yanacaq – hava gəmisinin kapitanının (komanda verən pilotunun) seçimi əsasında həyata keçiriləcək əməliyyatlar üzrə sərf ediləcək yanacaq.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il) ilə “Uçuş əməliyyatlarına hazırlıq Qaydası”nın 4.3-cü bəndində “Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi” sözləri “Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxs” sözləri ilə əvəz edilmişdir.

@@ -1,4 +1,5 @@
-AZƏRBAYCAN RESPUBLİKASININ RƏQƏMSAL İNKİŞAF VƏ NƏQLİYYAT NAZİRLİYİNİN KOLLEGİYASI
+AZƏRBAYCAN RESPUBLİKASININ RƏQƏMSAL İNKİŞAF VƏ NƏQLİYYAT
+NAZİRLİYİNİN KOLLEGİYASI
 QƏRAR
 № 3-27/3-7-12/2024
 Bakı şəhəri | 22 iyul 2024-cü il
@@ -36,4 +37,9 @@ Uçuş əməliyyatının həyata keçirilməsinə dair məlumatlar üzrə qeydl�
 3.4. Hava gəmisinin istismarçısı tərəfindən Aviasiya hadisələrinin və insidentlərinin araşdırılması üzrə daimi komissiyaya təqdim edilən sənədlər elektron formatda, habelə Konvensiyanın 6 nömrəli Əlavəsinin tələblərinə uyğun olmalıdır.
 4. Uçuş əməliyyatının həyata keçirilməsinə dair məlumatların saxlanılması və mühafizəsi
 4.1. Uçuş əməliyyatının həyata keçirilməsinə dair məlumatların (o cümlədən məxfi və ya konfidensial olduqda) saxlanılması və mühafizəsi Azərbaycan Respublikasının “Dövlət sirri haqqında”, “Fərdi məlumatlar haqqında”, “İnformasiya əldə etmək haqqında”, “Kommersiya sirri haqqında”, “Milli arxiv fondu haqqında” və “İnformasiya, informasiyalaşdırma və informasiyanın mühafizəsi haqqında” qanunlarına uyğun olaraq təmin edilir.
-4.2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi əldə edilməsi məhdudlaşdırılan (məxfi və konfidensial) məlumatlar istisna olmaqla, məlumatların mühafizəsi vəzifəsini mülki aviasiya subyektlərinə ötürə bilər. Mülki aviasiya subyektləri qeyd olunan halda informasiya mühafizəsini həyata keçirəcək şəxsləri həmin Agentlik ilə razılaşdırmaqla müəyyən etməlidirlər.
+4.2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxs əldə edilməsi məhdudlaşdırılan (məxfi və konfidensial) məlumatlar istisna olmaqla, məlumatların mühafizəsi vəzifəsini mülki aviasiya subyektlərinə ötürə bilər. Mülki aviasiya subyektləri qeyd olunan halda informasiya mühafizəsini həyata keçirəcək şəxsləri həmin Agentlik ilə razılaşdırmaqla müəyyən etməlidirlər.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 25 aprel 2025-ci il tarixli 3-27/3-7-4/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202504257374, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 may 2025-ci il) ilə “Uçuş əməliyyatının həyata keçirilməsinə dair məlumatlar üzrə qeydlərin, səs yazılarının, sənədlərin qorunub saxlanılması və kənar müdaxilədən mühafizə edilməsi Qaydası”nın 4.2-ci bəndinin birinci cümləsində “Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi” sözləri “Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxs” sözləri ilə əvəz edilmişdir.
