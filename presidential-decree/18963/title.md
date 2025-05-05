@@ -79,7 +79,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 9.7. 17.9-cu bənddən «mərkəzi aparatın strukturuna daxil olan qurumlar,» sözləri çıxarılsın;
 9.8. 17.11-ci bənd aşağıdakı redaksiyada verilsin:
 «17.11. müəyyən edilmiş struktur, əməkhaqqı fondu, hərbi qulluqçuların və işçilərin say həddi daxilində Dövlət Sərhəd Xidmətinin aparatının, yerli və digər qurumlarının strukturunu, ştat cədvəlini və ayrılmış büdcə təxsisatı daxilində onların xərclər smetasını təsdiq edir;».
-10. Azərbaycan Respublikası Prezidentinin 2003-cü il 20 fevral tarixli, 855 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 2, maddə 87; 2008-ci il, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Satınalmalar üzrə Dövlət Agentliyi haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin:
+10. Azərbaycan Respublikası Prezidentinin 2003-cü il 20 fevral tarixli, 855 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003-cü il, № 2, maddə 87; 2008-ci il, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Satınalmalar üzrə Dövlət Agentliyi haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin:[^4]
 10.1. 5-ci bənd aşağıdakı redaksiyada verilsin:
 «5. Agentliyin saxlanma xərcləri və fəaliyyəti Azərbaycan Respublikasının dövlət büdcəsi və qanunvericilikdə nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.»;
 10.2. 7.4-cü bənd aşağıdakı redaksiyada verilsin:
@@ -106,7 +106,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 «13.2. müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi daxilində İdarənin aparatının, yerli və digər qurumlarının strukturunu, ştat cədvəlini və ayrılmış büdcə təxsisatı daxilində onların xərclər smetasını təsdiq edir;
 13.3. İdarənin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 13.4. 18-ci bənddə «rəhbərləri» sözü «nümayəndələri» sözü ilə əvəz edilsin.
-14. Azərbaycan Respublikası Prezidentinin 2004-cü il 29 yanvar tarixli, 16 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 1, maddə 22; 2005-ci il, № 10, maddə 910; 2008-ci il, № 11, maddə 970; 2009-cu il, № 2, maddə 59, № 7, maddə 532) ilə təsdiq edilmiş «Azərbaycan Respublikasının Xarici İşlər Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^4]
+14. Azərbaycan Respublikası Prezidentinin 2004-cü il 29 yanvar tarixli, 16 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 1, maddə 22; 2005-ci il, № 10, maddə 910; 2008-ci il, № 11, maddə 970; 2009-cu il, № 2, maddə 59, № 7, maddə 532) ilə təsdiq edilmiş «Azərbaycan Respublikasının Xarici İşlər Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^5]
 14.1. aşağıdakı məzmunda 7.9-1-ci bənd əlavə edilsin:
 «7.9-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasının, internet saytının yaradılmasının, malik olduğu və siyahısı qanunvericiliklə müəyyən olunmuş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsinin və bu informasiyanın daimi yeniləşdirilməsinin təmin edilməsi;»;
 14.2. 8.23-cü, 13.5-ci, 13.8-ci bəndlərdən, 21-ci bəndin üçüncü abzasından «mərkəzi» sözü çıxarılsın;
@@ -126,7 +126,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 «16.3-1. Nazirliyin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 15.6. 16.11-ci bənd aşağıdakı redaksiyada verilsin:
 «16.11. müəyyən edilmiş struktur, əməkhaqqı fondu, hərbi qulluqçuların və işçilərin say həddi daxilində Nazirliyin aparatının və tabeliyində olan qurumların strukturunu, ştat cədvəlini və ayrılmış büdcə təxsisatı daxilində onların xərclər smetasını təsdiq edir;».
-16. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli, 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970; 2009-cu il, № 7, maddə 533) ilə təsdiq edilmiş «Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^5]
+16. Azərbaycan Respublikası Prezidentinin 2004-cü il 10 avqust tarixli, 111 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 8, maddə 619; 2008-ci il, № 11, maddə 970; 2009-cu il, № 7, maddə 533) ilə təsdiq edilmiş «Azərbaycan Respublikasının Rabitə və İnformasiya Texnologiyaları Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^6]
 16.1. aşağıdakı məzmunda 9.4-1-ci bənd əlavə edilsin:
 «9.4-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək;»;
 16.2. 10.43-cü bənd aşağıdakı redaksiyada verilsin:
@@ -136,7 +136,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 15.6. Nazirliyin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 16.4. 15.7-ci, 15.8-ci bəndlərdən və 16-cı bəndin birinci cümləsindən «mərkəzi» sözü çıxarılsın;
 16.5. 22-ci bənddən «rəhbərləri» sözü çıxarılsın.
-17. Azərbaycan Respublikası Prezidentinin 2004-cü il 14 oktyabr tarixli, 133 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 10, maddə 789) ilə təsdiq edilmiş «Azərbaycan Respublikasının Nazirlər Kabineti yanında Dövlət Feldyeger Xidməti haqqında Əsasnamə»yə aşağıdakı məzmunda 7.6-cı bənd əlavə edilsin:
+17. Azərbaycan Respublikası Prezidentinin 2004-cü il 14 oktyabr tarixli, 133 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 10, maddə 789) ilə təsdiq edilmiş «Azərbaycan Respublikasının Nazirlər Kabineti yanında Dövlət Feldyeger Xidməti haqqında Əsasnamə»yə aşağıdakı məzmunda 7.6-cı bənd əlavə edilsin:[^7]
 «7.6. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək.».
 18. Azərbaycan Respublikası Prezidentinin 2005-ci il 1 fevral tarixli, 187 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 2, maddə 63; 2008-ci il, № 3, maddə 168, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin:
 18.1. 1.4-cü bənd aşağıdakı redaksiyada verilsin:
@@ -155,7 +155,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 «7.5-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək;»;
 20.2. 13.3-cü, 13.4-cü, 13.5-ci və 14-cü bəndlərdən «mərkəzi» sözü çıxarılsın;
 20.3. 13.6-cı bənddə «mərkəzi aparatın» sözləri «Nazirliyin aparatının» sözləri ilə əvəz edilsin;
-20.4. 19-cu bənddən «rəhbərləri» sözü çıxarılsın. [^6]
+20.4. 19-cu bənddən «rəhbərləri» sözü çıxarılsın. [^8]
 21. Azərbaycan Respublikası Prezidentinin 2005-ci il 6 aprel tarixli, 219 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 4, maddə 294; 2006-cı il, № 12, maddə 1047) ilə təsdiq edilmiş «Azərbaycan Respublikasının Tələbə Qəbulu üzrə Dövlət Komissiyası haqqında Əsasnamə»yə aşağıdakı məzmunda 6.4-1-ci bənd əlavə edilsin:
 «6.4-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasının, internet saytının yaradılmasının, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsinin və bu informasiyanın daimi yeniləşdirilməsinin təmin edilməsi;».
 22. Azərbaycan Respublikası Prezidentinin 2005-ci il 20 aprel tarixli, 226 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 4, maddə 301; 2006-cı il, № 2, maddə 91, № 5, maddə 397; 2007-ci il, № 2, maddə 87; 2008-ci il, № 6, maddə 488, № 11, maddə 970; Azərbaycan Respublikası Prezidentinin 2009-cu il 28 oktyabr tarixli, 166 nömrəli Fərmanı) ilə təsdiq edilmiş «Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin:
@@ -167,7 +167,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 22.4. 18.5-ci bənd aşağıdakı redaksiyada verilsin:
 «18.5. Nazirliyin aparatının struktur bölmələrinin və bilavasitə tabeliyində olan qurumlarının əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 22.5. 25-ci bənddən «rəhbərləri» sözü çıxarılsın.
-23. Azərbaycan Respublikası Prezidentinin 2005-ci il 3 iyun tarixli 247 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 6, maddə 484; 2007-ci il, № 11, maddə 1108; 2008-ci il, № 5, maddələr 360, 363, № 11, maddə 970; 2009-cu il, № 6, maddə 419) ilə təsdiq edilmiş «Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin: [^7]
+23. Azərbaycan Respublikası Prezidentinin 2005-ci il 3 iyun tarixli 247 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 6, maddə 484; 2007-ci il, № 11, maddə 1108; 2008-ci il, № 5, maddələr 360, 363, № 11, maddə 970; 2009-cu il, № 6, maddə 419) ilə təsdiq edilmiş «Azərbaycan Respublikasının Prezidenti yanında Dövlət Qulluğu Məsələləri üzrə Komissiya haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin: [^9]
 23.1. 7-ci bənd aşağıdakı redaksiyada verilsin:
 «7. Komissiyanın saxlanma xərcləri və fəaliyyəti Azərbaycan Respublikasının dövlət büdcəsi və qanunvericilikdə nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.»;
 23.2. aşağıdakı məzmunda 9.6-2-ci və 9.6-3-cü bəndlər əlavə edilsin:
@@ -178,7 +178,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 23.4. aşağıdakı məzmunda 15.4-1-ci bənd əlavə edilsin:
 «15.4-1. Komissiyanın aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 23.5. 21-ci bənddən «rəhbərləri,» sözü çıxarılsın.
-24. Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 287 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 8, maddə 719; 2008-ci il, № 11, maddə 970; Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli, 176 nömrəli Fərmanı) ilə təsdiq edilmiş «Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^8]
+24. Azərbaycan Respublikası Prezidentinin 2005-ci il 30 avqust tarixli 287 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 8, maddə 719; 2008-ci il, № 11, maddə 970; Azərbaycan Respublikası Prezidentinin 2009-cu il 30 oktyabr tarixli, 176 nömrəli Fərmanı) ilə təsdiq edilmiş «Azərbaycan Respublikasının Müəllif Hüquqları Agentliyi haqqında Əsasnamə»yə aşağıdakı əlavə və dəyişikliklər edilsin: [^10]
 24.1. aşağıdakı məzmunda 7.9-1-ci bənd əlavə edilsin:
 «7.9-1. öz fəaliyyəti haqqında əhalinin məlumatlandırılmasını, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini təmin etmək;»;
 24.2. 14.3-cü və 14.4-cü bəndlər aşağıdakı redaksiyada verilsin:
@@ -204,7 +204,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 26.5. 14.2-ci bənd aşağıdakı redaksiyada verilsin:
 «14.2. Nazirliyin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 26.6. 21-ci bənddən «rəhbərləri» sözü çıxarılsın.
-27. Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 393 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 325, № 9, maddə 737; 2007-ci il, № 2, maddə 85, № 4, maddə 330; 2008-ci il, № 8, maddə 715, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavə edilsin: [^9]
+27. Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 393 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 325, № 9, maddə 737; 2007-ci il, № 2, maddə 85, № 4, maddə 330; 2008-ci il, № 8, maddə 715, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Mədəniyyət və Turizm Nazirliyi haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavə edilsin: [^11]
 27.1. 5-ci bənddə «mövcud qanunvericiliyə zidd olmayan» sözləri «qanunvericilikdə nəzərdə tutulan» sözləri ilə əvəz edilsin;
 27.2. 8.13-cü bənddə «məlumatlandırılmasını» sözündən sonra «, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini» sözləri əlavə edilsin;
 27.3. 8.14-cü bənddə «həyata keçirmək və onların seçilib yerləşdirilməsini təmin etmək, habelə ixtisasartırma, yenidən hazırlanma» sözləri «təmin etmək, həmçinin mütəxəssislərin hazırlanması və ixtisasının artırılması üçün tədbirlər görmək» sözləri ilə əvəz edilsin;
@@ -228,7 +228,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 28.1.9. 10.10.8-ci bənddə «mərkəzi» sözü «Nazirliyin» sözü ilə əvəz edilsin;
 28.1.10. 10.21-ci bənddən «rəhbərləri» sözü çıxarılsın;
 28.2. həmin Fərmanla təsdiq edilmiş «Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyinin Strukturu»nun birinci abzasından «Mərkəzi» sözü çıxarılsın.
-29. Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli, 395 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 327; 2008-ci il, № 8, maddə 720, № 11, maddələr 970, 980) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin: [^10]
+29. Azərbaycan Respublikası Prezidentinin 2006-cı il 20 aprel tarixli, 395 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006-cı il, № 4, maddə 327; 2008-ci il, № 8, maddə 720, № 11, maddələr 970, 980) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Dəniz Administrasiyası haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin: [^12]
 29.1. 5-ci bənddə «mövcud qanunvericiliyə zidd olmayan» sözləri «qanunvericilikdə nəzərdə tutulan» sözləri ilə əvəz edilsin;
 29.2. 8.10-cu bənddə «məlumatlandırılmasını» sözündən sonra «, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini» sözləri əlavə edilsin;
 29.3. 8.11-ci bənddə «təmin etmək» sözlərindən sonra «, həmçinin mütəxəssislərin hazırlanması və ixtisasının artırılması üçün tədbirlər görmək» sözləri əlavə edilsin;
@@ -298,7 +298,7 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 36.7. aşağıdakı məzmunda 16.3-1-ci bənd əlavə edilsin:
 «16.3-1. Dövlət Miqrasiya Xidmətinin aparatının struktur bölmələrinin və tabeliyində olan qurumların əsasnamələrini təsdiq edir, tabeliyində olan hüquqi şəxslərin nizamnamələrini isə təsdiq edilməsi üçün müəyyən olunmuş qaydada təqdim edir;»;
 36.8. 24-cü bənddən «rəhbərləri» sözü çıxarılsın.
-37. Azərbaycan Respublikası Prezidentinin 2007-ci il 20 aprel tarixli, 565 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 4, maddə 327; 2008-ci il, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin:
+37. Azərbaycan Respublikası Prezidentinin 2007-ci il 20 aprel tarixli, 565 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 4, maddə 327; 2008-ci il, № 11, maddə 970) ilə təsdiq edilmiş «Azərbaycan Respublikasının Dövlət Mülki Aviasiya Administrasiyası haqqında Əsasnamə»yə aşağıdakı dəyişikliklər və əlavələr edilsin:[^13]
 37.1. 5-ci bənddə «Azərbaycan Respublikasının mövcud qanunvericiliyinə zidd olmayan» sözləri «qanunvericilikdə nəzərdə tutulan» sözləri ilə əvəz edilsin;
 37.2. 8.11-ci bənddə «məlumatlandırılmasını» sözündən sonra «, internet saytının yaradılmasını, malik olduğu və siyahısı qanunvericiliklə müəyyən edilmiş açıqlanmalı olan ictimai informasiyanın həmin saytda yerləşdirilməsini və bu informasiyanın daimi yeniləşdirilməsini» sözləri əlavə edilsin;
 37.3. 8.12-ci bənddə «təmin etmək» sözlərindən sonra «, həmçinin mütəxəssislərin hazırlanması və ixtisasının artırılması üçün tədbirlər görmək» sözləri əlavə edilsin;
@@ -346,14 +346,31 @@ müəyyən edilmiş struktur, əməkhaqqı fondu və işçilərin say həddi dax
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 21 dekabr 2009-cu il
 № 195
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+1. 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 20 iyun 2014-cü il, № 129, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014-cü il, № 6, maddə 635)
+2. 20 may 2016-cı il tarixli 899 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 22 may 2016-cı il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 5, maddə 860)
+3. 24 iyun 2016-cı il tarixli 976 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 26 iyun 2016-cı il, № 137, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 6, maddə 1072)
+4. 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 18 may 2017-ci il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 5, maddə 801)
+5. 4 aprel 2018-ci il tarixli 1906 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 aprel 2018-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 4, maddə 657)
+6. 22 may 2018-ci il tarixli 90 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 23 may 2018-ci il, № 115, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 5, maddə 958)
+7. 6 iyun 2018-ci il tarixli 119 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 7 iyun 2018-ci il, № 127, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №6, maddə 1209)
+8. 11 iyun 2018-ci il tarixli 132 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 iyun 2018-ci il, № 131, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №6, maddə 1222)
+9. 27 mart 2020-ci il tarixli 975 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 aprel 2020-ci il, № 64, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, №3, maddə 251)
+10. 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 14 may 2020-ci il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 542)
+11. 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 iyul 2023-cü il, “Xalq” qəzeti, 25 iyul 2023-cü il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 966)
+12. 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2025-ci il, “Xalq” qəzeti, 6 may 2025-ci il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 445)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 12 may 2020-ci il tarixli 1017 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.
 [^2]: 27 mart 2020-ci il tarixli 975 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 7-ci bənd ləğv edilmişdir.
 [^3]: 24 iyun 2016-cı il tarixli 976 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8-ci bənd ləğv edilmişdir.
-[^4]: 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 14-cü bənd ləğv edilmişdir.
-[^5]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.
-[^6]: 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 20-ci bənd ləğv edilmişdir.
-[^7]: 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 23-cü bənd ləğv edilmişdir.
-[^8]: 4 aprel 2018-ci il tarixli 1906 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 24-cü bənd ləğv edilmişdir.
-[^9]: 6 iyun 2018-ci il tarixli 119 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 27-ci bənd ləğv edilmişdir.
-[^10]: 22 may 2018-ci il tarixli 90 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 29-cu bənd ləğv edilmişdir.
+[^4]: 20 may 2016-cı il tarixli 899 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 10-cu bənd ləğv edilmişdir.
+[^5]: 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 14-cü bənd ləğv edilmişdir.
+[^6]: 19 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 16-cı bənd ləğv edilmişdir.
+[^7]: 11 iyun 2018-ci il tarixli 132 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 17-ci bənd ləğv edilmişdir.
+[^8]: 24 iyul 2023-cü il tarixli 2241 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 20-ci bənd ləğv edilmişdir.
+[^9]: 16 may 2017-ci il tarixli 1397 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 23-cü bənd ləğv edilmişdir.
+[^10]: 4 aprel 2018-ci il tarixli 1906 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 24-cü bənd ləğv edilmişdir.
+[^11]: 6 iyun 2018-ci il tarixli 119 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 27-ci bənd ləğv edilmişdir.
+[^12]: 22 may 2018-ci il tarixli 90 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 29-cu bənd ləğv edilmişdir.
+[^13]: 22 may 2018-ci il tarixli 90 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 37-ci bənd ləğv edilmişdir.
