@@ -8,7 +8,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 3.1. 1-ci bənddə "və əməkdar dövlət qulluqçusu" sözləri "əməkdar dövlət qulluqçusu, əməkdar jurnalist, əməkdar mühəndis və əməkdar hüquqşünas" sözləri ilə əvəz edilsin;
 3.2. 1-ci bəndə aşağıdakı məzmunda ikinci abzas əlavə edilsin:
 "Bu bəndin birinci abzasında müəyyən edilmiş fəxri adlara görə aylıq təqaüdlərin məbləğləri "Azərbaycan Respublikasının fəxri adları haqqında" Azərbaycan Respublikası Prezidentinin 1998-ci il 22 may tarixli 706 nömrəli Fərmanının 2-ci bəndinə müvafiq olaraq həmin Fərman imzalandığı günə qədər verilmiş və Azərbaycan Respublikasının fəxri adları hesab edilmiş fəxri adlar barəsində də tətbiq edilir.".
-4. "Azərbaycan Respublikasının Xarici İşlər Nazirliyində işləyən diplomatik xidmət əməkdaşlarının vəzifələri haqqında" Azərbaycan Respublikası Prezidentinin 2005-ci il 26 oktyabr tarixli 1066 nömrəli Sərəncamına aşağıdakı əlavə və dəyişiklik edilsin:
+4. "Azərbaycan Respublikasının Xarici İşlər Nazirliyində işləyən diplomatik xidmət əməkdaşlarının vəzifələri haqqında" Azərbaycan Respublikası Prezidentinin 2005-ci il 26 oktyabr tarixli 1066 nömrəli Sərəncamına aşağıdakı əlavə və dəyişiklik edilsin: [^1]
 4.1. aşağıdakı məzmunda 1.8-ci bənd əlavə edilsin:
 "1.8. müşavir;";
 4.2. 1.8-1.14-cü bəndlər müvafiq olaraq 1.9-1.15-ci bəndlər hesab edilsin.
@@ -19,3 +19,8 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 noyabr 2005-ci il
 № 318
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2025-ci il, “Xalq” qəzeti, 6 may 2025-ci il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 445)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd ləğv edilmişdir.

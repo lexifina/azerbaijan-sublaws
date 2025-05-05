@@ -29,7 +29,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 14.1. 6-cı hissənin birinci abzasında “kütləvi informasiya vasitələri ilə” sözləri “mediada” sözü ilə əvəz edilsin;
 14.2. 7-ci hissənin birinci abzasında “kütləvi informasiya vasitələrində” sözləri “mediada” sözü ilə əvəz edilsin;
 14.3. 13-cü hissənin birinci abzasının altıncı cümləsində “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin” sözləri ilə əvəz olunsun və həmin cümləyə “nümayəndələri” sözündən sonra “və jurnalistlər” sözləri əlavə edilsin.
-15. Azərbaycan Respublikası Prezidentinin 2004-cü il 29 yanvar tarixli 16 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 1, maddə 22 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının Xarici İşlər Nazirliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
+15. Azərbaycan Respublikası Prezidentinin 2004-cü il 29 yanvar tarixli 16 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 1, maddə 22 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının Xarici İşlər Nazirliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin: [^1]
 15.1. 8.15-ci bənddə “və kütləvi informasiya vasitələrini” sözləri “, media subyektlərini və jurnalistləri” sözləri ilə əvəz edilsin;
 15.2. 9.8-ci bənddən “qanunvericiliklə müəyyən edilmiş qaydada dövri mətbuat orqanı təsis etmək,” sözləri çıxarılsın.
 16. Azərbaycan Respublikası Prezidentinin 2004-cü il 28 iyul tarixli 97 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004, № 7, maddə 536 (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Protokolunun Əsas Qaydaları”nın 3.11-ci bəndində “kütləvi informasiya vasitələrinin” sözləri “media subyektlərinin” sözləri ilə əvəz olunsun və həmin bəndə “nümayəndələri” sözündən sonra “və jurnalistlər” sözləri əlavə edilsin.
@@ -165,3 +165,5 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 30 may 2024-cü il
 № 77
+
+[^1]: 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 15-ci bənd ləğv edilmişdir.

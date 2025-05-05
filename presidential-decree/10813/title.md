@@ -1,9 +1,8 @@
-ody lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
 Azərbaycan Respublikası Xarici İşlər Nazirliyinin Naxçıvan Muxtar Respublikasındakı İdarəsinin yaradılması haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
-Azərbaycan Respublikasının vahid xarici siyasət xəttinin həyata keçirilmə-sini təmin etmək məqsədilə və Azərbaycan Respublikasının beynəlxalq münasibətlərində Naxçıvan Muxtar Respublikasının iqtisadi, ticarət, elmi-texniki və mədəni məsələlərlə əlaqədar iştirakını nəzərə alaraq qərara alıram:
+Azərbaycan Respublikasının vahid xarici siyasət xəttinin həyata keçirilməsini təmin etmək məqsədilə və Azərbaycan Respublikasının beynəlxalq münasibətlərində Naxçıvan Muxtar Respublikasının iqtisadi, ticarət, elmi-texniki və mədəni məsələlərlə əlaqədar iştirakını nəzərə alaraq qərara alıram:
 1. Azərbaycan Respublikası Xarici İşlər Nazirliyinin Naxçıvan Muxtar Respublikasındakı İdarəsi yaradılsın.
-2. "Azərbaycan Respublikası Xarici İşlər Nazirliyinin Naxçıvan Muxtar Respublikasındakı İdarəsi haqqında Əsasnamə" təsdiq edilsin (əlavə olunur).
+2. "Azərbaycan Respublikası Xarici İşlər Nazirliyinin Naxçıvan Muxtar Respublikasındakı İdarəsi haqqında Əsasnamə" təsdiq edilsin (əlavə olunur). [^1]
 3. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
 3.1. Azərbaycan Respublikası Xarici İşlər Nazirliyinin Naxçıvan Muxtar Respublikasındakı İdarəsinin fəaliyyətinin maliyyələşdirilməsi ilə əlaqədar 2005-ci il üçün dövlət büdcəsindən və 2006-cı il və növbəti illər üçün dövlət büdcəsi layihələrində vəsaitin ayrılmasını nəzərdə tutsun;
 3.2. bu Fərmanın icrasını təmin etmək üçün digər məsələləri həll etsin.
@@ -43,7 +42,7 @@ III. İDARƏNİN ƏSAS FUNKSİYALARI
 10.2. Azərbaycan Respublikasının qanunvericiliyinə müvafiq olaraq Naxçıvan Muxtar Respublikasında fəaliyyət göstərən xarici nümayəndəliklərin Azərbaycan Respublikasının qanunvericiliyindən, eləcə də Azərbaycan Respublikasının və xarici dövlətlərin və beynəlxalq təşkilatların iştirak etdikləri beynəlxalq müqavilələrdən irəli gələn vəzifələrinin tam həcmdə yerinə yetirilməsi üçün tədbirlər görür;
 10.3. Azərbaycan Respublikasının beynəlxalq münasibətlərində Naxçıvan Muxtar Respublikasının iqtisadi, ticarət, elmi-texniki və mədəni məsələlərlə əlaqədar Azərbaycan Respublikasının qanunları ilə müəyyən edilmiş hallarda, qaydada və səlahiyyətlər daxilində Naxçıvan Muxtar Respublikası ilə xarici dövlətlər və beynəlxalq təşkilatlar arasında sazişlərin bağlanması, icrası, ləğv edilməsi və qüvvəsinin dayandırılması barədə təkliflər hazırlayır və müəyyən olunmuş qaydada Nazirliyə təqdim edir;
 10.4. Azərbaycan Respublikasının xarici və daxili siyasəti, tarixi, sosial-iqtisadi və mədəni həyatı haqqında Naxçıvan Muxtar Respublikasında fəaliyyət göstərən xarici nümayəndəlikləri rəsmi məlumatlandırır;
-10.5. Naxçıvan Muxtar Respublikasının mərkəzi və yerli icra hakimiyyəti orqanlarını və bələdiyyələrini, həmçinin media subyektlərini və jurnalistləri Azərbaycan Respublikasının beynəlxalq vəziyyəti və xarici siyasəti haqqında məlumatlandırır. [^1]
+10.5. Naxçıvan Muxtar Respublikasının mərkəzi və yerli icra hakimiyyəti orqanlarını və bələdiyyələrini, həmçinin media subyektlərini və jurnalistləri Azərbaycan Respublikasının beynəlxalq vəziyyəti və xarici siyasəti haqqında məlumatlandırır. [^2]
 10.6. Azərbaycan Respublikasının beynəlxalq münasibətlərində Naxçıvan Muxtar Respublikasının iqtisadi, ticarət, elmi-texniki və mədəni məsələlərlə əlaqədar Azərbaycan Respublikasının qanunları ilə müəyyən edilmiş hallarda, qaydada və səlahiyyətlər daxilində xarici dövlətlər və beynəlxalq təşkilatlarla münasibətlər sahəsində Nazirlik ilə Naxçıvan Muxtar Respublikası arasında əlaqələndirmənin təkmilləşdirilməsinə dair təkliflər verir və Nazirlik tərəfindən müəyyən edilmiş tədbirlərin həyata keçirilməsində iştirak edir;
 10.7. Azərbaycan Respublikasının beynəlxalq münasibətlərində Naxçıvan Muxtar Respublikasının iqtisadi, ticarət, elmi-texniki və mədəni məsələlərlə əlaqədar Azərbaycan Respublikasının qanunları ilə müəyyən edilmiş hallarda, qaydada və səlahiyyətlər daxilində Naxçıvan Muxtar Respublikasının Nazirliklə razılaşdırmaqla xarici dövlətlərlə və beynəlxalq təşkilatlarla Nazirliyin iştirakı ilə danışıqların aparılmasını təşkil edir;
 10.8. Naxçıvan Muxtar Respublikasında keçirilən beynəlxalq xarakterli tədbirlərin hazırlanmasında və həyata keçirilməsində iştirak edir və müvafiq işlərin aparılmasını əlaqələndirir;
@@ -68,7 +67,7 @@ IV. İDARƏNİN HÜQUQLARI
 11.4. öz səlahiyyətləri daxilində qanunvericiliklə müəyyən edilmiş qaydada bülletenlər və digər məcmuələr buraxmaq;
 11.5. qanunvericilikdə nəzərdə tutulmuş digər hüquqları həyata keçirmək.
 V. İDARƏNİN FƏALİYYƏTİNİN TƏŞKİLİ
-12. İdarənin fəaliyyətinə rəhbərliyi Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin təqdimatı ilə Azərbaycan Respublikasının xarici işlər naziri tərəfindən vəzifəyə təyin edilən və vəzifədən azad edilən İdarənin rəhbəri həyata keçirir.[^2]
+12. İdarənin fəaliyyətinə rəhbərliyi Naxçıvan Muxtar Respublikası Nazirlər Kabinetinin təqdimatı ilə Azərbaycan Respublikasının xarici işlər naziri tərəfindən vəzifəyə təyin edilən və vəzifədən azad edilən İdarənin rəhbəri həyata keçirir.[^3]
 13. İdarənin rəhbəri İdarəyə həvalə edilmiş vəzifələrin yerinə yetirilməsi və onun funksiyalarının həyata keçirilməsi üçün şəxsən məsuliyyət daşıyır.
 14. İdarənin rəhbərinin Azərbaycan Respublikasının xarici işlər naziri tərəfindən vəzifəyə təyin edilən və vəzifədən azad edilən bir müavini vardır.
 15. İdarənin rəhbəri:
@@ -84,9 +83,11 @@ V. İDARƏNİN FƏALİYYƏTİNİN TƏŞKİLİ
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 22 noyabr 2005-ci il tarixli 318 nömrəli Azərbaycan Respublikası Prezidentinin Fərman (“Azərbaycan Respublikasının Qanunvericilik Toplusu, 2005-ci il, № 11, maddə 1013)
 2. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+3. 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2025-ci il, “Xalq” qəzeti, 6 may 2025-ci il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 445)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Xarici İşlər Nazirliyinin Naxçıvan Muxtar Respublikasındakı İdarəsi haqqında Əsasnamə”nin 10.5-ci bəndində “kütləvi informasiya vasitələrini” sözləri “media subyektlərini və jurnalistləri” sözləri ilə əvəz edilmişdir.
-[^2]: 22 noyabr 2005-ci il tarixli 318 nömrəli Azərbaycan Respublikası Prezidentinin Fərman ilə 12-ci bəndi yeni redaksiyada verilmişdir.
+[^1]: 5 may 2025-ci il tarixli 383 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsi ləğv edilmişdir.
+[^2]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Xarici İşlər Nazirliyinin Naxçıvan Muxtar Respublikasındakı İdarəsi haqqında Əsasnamə”nin 10.5-ci bəndində “kütləvi informasiya vasitələrini” sözləri “media subyektlərini və jurnalistləri” sözləri ilə əvəz edilmişdir.
+[^3]: 22 noyabr 2005-ci il tarixli 318 nömrəli Azərbaycan Respublikası Prezidentinin Fərman ilə 12-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     12. İdarənin fəaliyyətinə rəhbərliyi Azərbaycan Respublikasının xarici işlər naziri tərəfindən vəzifəyə təyin edilən və vəzifədən azad edilən İdarənin rəhbəri həyata keçirir.
