@@ -17,7 +17,10 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu bəndini 
 1.1.12. həmin Qanunun pozulmasına görə məsuliyyət növlərini müəyyən edən qanunvericilik aktının layihəsini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.2. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə altı ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.3. həmin Qanundan irəli gələn digər məsələləri həll etsin.
-2. Müəyyən edilsin ki, “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 7.1.4-cü maddəsində birinci halda, 7.2-ci, 12.5-ci, 13.2-ci, 15.1.3-cü, 19.1-ci, 25.3-cü və 26-cı maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+2. Müəyyən edilsin ki:[^2]
+2.1. “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 28.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
+2.2. həmin Qanunun 7.1.4-cü maddəsində birinci halda, 7.2-ci, 12.5-ci, 13.2-ci, 15.1.3-cü, 19.1-ci, 25.3-cü və 26-cı maddələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
+2.3. həmin Qanunun 28.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur.
 3. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Sosial xidmət haqqında” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin etsin və bu barədə Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 4. Bu Fərmanın icrası ilə əlaqədar qəbul ediləcək normativ hüquqi və normativ xarakterli aktlar “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun qüvvəyə mindiyi gündən tez olmayaraq qüvvəyə minir.
 İlham ƏLİYEV,
@@ -26,6 +29,10 @@ Bakı şəhəri, 14 mart 2012-ci il
 № 600
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1647)
+2. 5 may 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2025-ci il, “Azərbaycan” qəzeti, 6 may 2025-ci il, № 91, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 447)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2023-cü il tarixli 2386 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1.4-cü yarımbəndindən “Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla” sözləri çıxarılmışdır.
+[^2]: 5 may 2025-ci il tarixli 385 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2. Müəyyən edilsin ki, “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 7.1.4-cü maddəsində birinci halda, 7.2-ci, 12.5-ci, 13.2-ci, 15.1.3-cü, 19.1-ci, 25.3-cü və 26-cı maddələrində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
