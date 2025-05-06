@@ -1,0 +1,2 @@
+Maddə 4
+Tərəflər planların icrasını nəzərdən keçirmək məqsədilə əməkdaşlıq planlarının hazırlanmasında və ikitərəfli görüşlərin keçirilməsindən məsul olan texniki ekspertlərdən ibarət Birgə İşçi Qrup (Qrup) yaradırlar. Qrup tərəfindən hazırlanmış planlar Tərəflərin təsdiqindən sonra qüvvəyə minir. Tərəflər bu Anlaşma Memorandumunun həyata keçirilməsini təmin etmək və icrasını sürətləndirmək məqsədilə “Əlaqələndirici Şəxsləri” təyin edirlər.
