@@ -1,0 +1,3 @@
+Maddə 5
+Məlumatların təhlükəsizliyi
+Bu Anlaşma Memorandumu çərçivəsində elektron şəkildə mübadilə edilən məlumatlar, sorğu edilən Tərəfin əvvəlcədən yazılı razılığı olmadan heç bir üçüncü tərəflə paylaşıla, onlara bildirilə və göndərilə bilməz. Mübadilə edilən elektron məlumatlar konfidensial xarakter daşıyır və Tərəflərin razılığına əsasən müvafiq beynəlxalq, hüquqi və tənzimləyici müddəalar əsasında oxşar məlumatlara şamil edilən mühafizədən yararlanır. Bu Anlaşma Memorandumu çərçivəsində elektron qaydada mübadilə edilən məlumatlar yalnız gömrük məqsədləri üçün, o cümlədən məhkəmə, istintaq və ya inzibati proseslərdə istifadə olunur.
