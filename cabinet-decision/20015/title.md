@@ -9,336 +9,412 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 25 iyun 2010-cu il
 № 120
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 6 sentyabr tarixli 405 nömrəli Qərarı ilə yeni redaksiyada verilmişdir. 1 nömrəli əlavə[^6]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 2 may tarixli 145 nömrəli Qərarı ilə yeni redaksiyada verilmişdir. 1 nömrəli əlavə[^6]
 Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və əsas (baza ali) tibb təhsili səviyyələrində hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı
-İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı (manatla)
-1 | 2
-Azərbaycan dili və ədəbiyyatı müəllimliyi | 2100
-Biologiya müəllimliyi | 2200
-Coğrafiya müəllimliyi | 2100
-Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2100
-Fizika müəllimliyi | 2200
-Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi | 2100
-İbtidai sinif müəllimliyi | 2100
-İnformatika müəllimliyi | 2100
-Kimya müəllimliyi | 2200
-Kimya və biologiya müəllimliyi | 2200
-Korreksiyaedici təlim | 2100
-Məktəbəqədər təhsil | 2100
-Musiqi müəllimliyi | 2200
-Riyaziyyat müəllimliyi | 2200
-Riyaziyyat və informatika müəllimliyi | 2200
-Tarix müəllimliyi | 2100
-Tarix və coğrafiya müəllimliyi | 2100
-Təhsildə sosial-psixoloji xidmət | 2100
-Təsviri incəsənət müəllimliyi | 2100
-Texnologiya müəllimliyi | 2100
-Xarici dil müəllimliyi (dillər üzrə) | 2100
-Beynəlxalq münasibətlər | 2400
-Dinşünaslıq | 2400
-Dövlət və ictimai münasibətlər | 2400
-Fəlsəfə | 2400
-Filologiya (dil və ədəbiyyat göstərilməklə) | 2400
-Hüquqşünaslıq | 2400
-İslamşünaslıq | 2400
-Jurnalistika | 2400
-Kitabxanaçılıq və informasiya fəaliyyəti | 2400
-Politologiya | 2400
-Psixologiya | 2400
-Regionşünaslıq (regionlar üzrə) | 2400
-Sosiologiya | 2400
-Tarix | 2400
-Tərcümə (dillər üzrə) | 2400
-Kommunikasiya və rəqəmsal media | 2400
-Aktyor sənəti | 3500
-Bədii yaradıcılıq və ekran dramaturgiyası | 2500
-Bəstəkarlıq | 9000
-Dekorativ-tətbiqi sənət (sahələr üzrə) | 7000
-Dirijorluq (sahələr üzrə) | 9000
-Dizayn (sahələr üzrə) | 3000
-Heykəltəraşlıq | 7000
-İnstrumental ifaçılıq (sahələr üzrə) | 9000
-Musiqişünaslıq | 8200
-Muzey, arxiv işi və abidələrin qorunması | 2500
-Operator sənəti | 3500
-Populyar musiqi və caz ifaçılığı (sahələr üzrə) | 5000
-Qrafika | 7000
-Rejissorluq | 4500
-Rəngkarlıq | 7000
-Sənətşünaslıq (sahələr üzrə) | 2500
-Vokal sənəti (sahələr üzrə) | 9000
-Xoreoqrafiya sənəti (sahələr üzrə) | 3500
-Beynəlxalq ticarət və logistika | 2100
-Biznesin idarə edilməsi | 2100
-Davamlı inkişafın idarə edilməsi | 2100
-Dövlət və bələdiyyə idarəetməsi | 2100
-İqtisadiyyat | 2100
-Maliyyə | 2100
-Marketinq | 2100
-Menecment | 2100
-Mühasibat | 2100
-Statistika | 2100
-Biologiya | 2500
-Biotexnologiya | 2500
-Coğrafiya | 2500
-Ekologiya | 2500
-Fizika | 2500
-Geologiya | 2500
-Hidrometeorologiya | 2500
-Kimya | 2500
-Kompüter elmləri | 2500
-Mexanika | 2500
-Riyaziyyat | 2500
-Aerokosmik mühəndislik | 2700
-Aqromühəndislik | 2500
-Aviasiya təhlükəsizliyi mühəndisliyi | 2700
-Cihaz mühəndisliyi | 2700
-Dəniz naviqasiyası mühəndisliyi | 2700
-Ekologiya mühəndisliyi | 2700
-Elektrik və elektronika mühəndisliyi | 2700
-Energetika mühəndisliyi | 2700
-Gəmi energetik qurğularının istismarı mühəndisliyi | 2700
-Gəmiqayırma və gəmi təmiri mühəndisliyi | 2700
-Geologiya və geofizika mühəndisliyi | 2700
-Geomatika və geodeziya mühəndisliyi | 2700
-Hava nəqliyyatının hərəkətinin təşkili | 2700
-Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi | 2700
-İnformasiya təhlükəsizliyi | 2700
-İnformasiya texnologiyaları | 2700
-İnşaat mühəndisliyi | 2700
-Kimya mühəndisliyi | 2700
-Kommunikasiya sistemləri mühəndisliyi | 2700
-Kompüter mühəndisliyi | 2700
-Logistika və nəqliyyat texnologiyaları mühəndisliyi | 2700
-Maşın mühəndisliyi | 2700
-Materiallar mühəndisliyi | 2700
-Mədən mühəndisliyi | 2700
-Meliorasiya mühəndisliyi | 2700
-Memarlıq | 2700
-Metallurgiya mühəndisliyi | 2700
-Mexanika mühəndisliyi | 2700
-Mexatronika və robototexnika mühəndisliyi | 2700
-Mühəndis fizikası | 2700
-Neft-qaz mühəndisliyi | 2700
-Nəqliyyat mühəndisliyi | 2700
-Nəqliyyat tikintisi mühəndisliyi | 2700
-Proseslərin avtomatlaşdırılması mühəndisliyi | 2700
-Qida mühəndisliyi | 2700
-Radiotexnika və telekommunikasiya mühəndisliyi | 2700
-Şəhərsalma | 2700
-Sənaye mühəndisliyi | 2700
-Uçuş mühəndisliyi | 2700
-Yanğın təhlükəsizliyi mühəndisliyi | 2700
-Aqronomluq | 2500
-Bağçılıq və tərəvəzçilik | 2500
-Balıqçılıq | 2500
-Baytarlıq təbabəti | 2500
-Bitki mühafizəsi | 2500
-Meşəçilik | 2500
-Şərabçılıq | 2500
-Su bioehtiyatları və akvakultura | 2500
-Torpaqşünaslıq və aqrokimya | 2500
-Yerquruluşu və daşınmaz əmlakın kadastrı | 2500
-Zoomühəndislik | 2500
-Bədən tərbiyəsi və idmanda reabilitasiya | 2500
-Əczaçılıq | 6000
-Fizioterapiya və tibbi reabilitasiya | 6000
-İdman menecmenti və kommunikasiya | 2500
-Məşqçilik | 2500
-Ümumi fiziki hazırlıq | 2500
-Kütləvi-sağlamlaşdırıcı idman | 2500
-Adaptiv bədən tərbiyəsi | 2500
-Nəqliyyatda servis (nəqliyyat növləri üzrə) | 2500
-Sosial iş | 2100
-Tibb bacısı işi | 6000
-Turizm bələdçiliyi | 2500
-Turizm işinin təşkili | 2500
-Hərbi tibb | 8000
-Hərbi həkim işi | 8000
-Müalicə işi | 8000
-İctimai səhiyyə | 5700
-Stomatologiya | 7000
-Tibbi profilaktika | 6000
-Tibb | 8000
-Hərbi kompozisiya materialları mühəndisliyi | 2500
-Hərbi rabitə vasitələri mühəndisliyi | 2500
-Optotexnika mühəndisliyi | 2500
-Pirotexniki və partladıcı vasitələr mühəndisliyi | 2500
-Sərhəd təhlükəsizliyi və idarəetmə | 2500
-Silah və silah sistemləri mühəndisliyi | 2500
-Sistemlər mühəndisliyi | 2500
-İctimai təhlükəsizlik və idarəetmə | 2500
-Dövlət təhlükəsizliyi və idarəetmə | 2500
+Sıra №-si | İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı (manatla)
+1 | 2 | 3
+1. | Azərbaycan dili və ədəbiyyatı müəllimliyi | 2100
+2. | Biologiya müəllimliyi | 2200
+3. | Coğrafiya müəllimliyi | 2100
+4. | Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2100
+5. | Fizika müəllimliyi | 2200
+6. | Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi | 2100
+7. | İbtidai sinif müəllimliyi | 2100
+8. | İnformatika müəllimliyi | 2100
+9. | İnformatika (rəqəmsal bacarıqlar) müəllimliyi | 2100
+10. | Kimya müəllimliyi | 2200
+11. | Kimya və biologiya müəllimliyi | 2200
+12. | Korreksiyaedici təlim | 2100
+13. | Xüsusi pedaqogika | 2100
+14. | Məktəbəqədər təhsil | 2100
+15. | Musiqi müəllimliyi | 2200
+16. | Riyaziyyat müəllimliyi | 2200
+17. | Riyaziyyat və fizika müəllimliyi | 2200
+18. | Riyaziyyat və informatika müəllimliyi | 2200
+19. | Riyaziyyat və informatika (rəqəmsal bacarıqlar) müəllimliyi | 2200
+20. | Tarix müəllimliyi | 2100
+21. | Tarix və coğrafiya müəllimliyi | 2100
+22. | Təhsildə sosial-psixoloji xidmət | 2100
+23. | Təsviri incəsənət müəllimliyi | 2100
+24. | Texnologiya müəllimliyi | 2100
+25. | Xarici dil müəllimliyi (dillər üzrə) | 2100
+26. | Beynəlxalq münasibətlər | 2400
+27. | Dinşünaslıq | 2400
+28. | Dövlət və ictimai münasibətlər | 2400
+29. | Fəlsəfə | 2400
+30. | Filologiya (dil və ədəbiyyat göstərilməklə) | 2400
+31. | Hüquqşünaslıq | 2400
+32. | İslamşünaslıq | 2400
+33. | Jurnalistika | 2400
+34. | Kitabxanaçılıq və informasiya fəaliyyəti | 2400
+35. | Politologiya | 2400
+36. | Psixologiya | 2400
+37. | Regionşünaslıq (regionlar üzrə) | 2400
+38. | Regionşünaslıq (regionlar və ya ölkələr üzrə) | 2400
+39. | Sosiologiya | 2400
+40. | Tarix | 2400
+41. | Tərcümə (dillər üzrə) | 2400
+42. | Kommunikasiya və rəqəmsal media | 2400
+43. | Aktyor sənəti | 3500
+44. | Aktyor sənəti (sahələr üzrə) | 3500
+45. | Bədii yaradıcılıq və ekran dramaturgiyası | 2500
+46. | Ədəbi yaradıcılıq və ekran dramaturgiyası | 2500
+47. | Bəstəkarlıq | 9000
+48. | Dekorativ-tətbiqi sənət (sahələr üzrə) | 7000
+49. | Dirijorluq (sahələr üzrə) | 9000
+50. | Dizayn (sahələr üzrə) | 3000
+51. | Heykəltəraşlıq | 7000
+52. | İnstrumental ifaçılıq (sahələr üzrə) | 9000
+53. | Musiqişünaslıq | 8200
+54. | Muzey, arxiv işi və abidələrin qorunması | 2500
+55. | Operator sənəti | 3500
+56. | Populyar musiqi və caz ifaçılığı (sahələr üzrə) | 5000
+57. | Qrafika | 7000
+58. | Rejissorluq | 4500
+59. | Rejissorluq (sahələr üzrə) | 4500
+60. | Rəngkarlıq | 7000
+61. | Sənətşünaslıq (sahələr üzrə) | 2500
+62. | Vokal sənəti (sahələr üzrə) | 9000
+63. | Xoreoqrafiya sənəti (sahələr üzrə) | 3500
+64. | Beynəlxalq ticarət və logistika | 2100
+65. | Biznesin idarə edilməsi | 2100
+66. | Davamlı inkişafın idarə edilməsi | 2100
+67. | Davamlı inkişaf | 2100
+68. | Dövlət və bələdiyyə idarəetməsi | 2100
+69. | İqtisadiyyat | 2100
+70. | Maliyyə | 2100
+71. | Marketinq | 2100
+72. | Menecment | 2100
+73. | Mühasibat | 2100
+74. | Statistika | 2100
+75. | Biologiya | 2500
+76. | Biotexnologiya | 2500
+77. | Coğrafiya | 2500
+78. | Ekologiya | 2500
+79. | Fizika | 2500
+80. | Geologiya | 2500
+81. | Hidrometeorologiya | 2500
+82. | Kimya | 2500
+83. | Kompüter elmləri | 2500
+84. | Mexanika | 2500
+85. | Riyaziyyat | 2500
+86. | Aerokosmik mühəndislik | 2700
+87. | Aqromühəndislik | 2500
+88. | Aviasiya təhlükəsizliyi mühəndisliyi | 2700
+89. | Cihaz mühəndisliyi | 2700
+90. | Data analitikası | 2700
+91. | Dəniz naviqasiyası mühəndisliyi | 2700
+92. | Ekologiya mühəndisliyi | 2700
+93. | Elektrik və elektronika mühəndisliyi | 2700
+94. | Energetika mühəndisliyi | 2700
+95. | Gəmi energetik qurğularının istismarı mühəndisliyi | 2700
+96. | Gəmiqayırma və gəmi təmiri mühəndisliyi | 2700
+97. | Geologiya və geofizika mühəndisliyi | 2700
+98. | Geomatika və geodeziya mühəndisliyi | 2700
+99. | Hava nəqliyyatının hərəkətinin təşkili | 2700
+100. | Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi | 2700
+101. | İnformasiya təhlükəsizliyi | 2700
+102. | İnformasiya texnologiyaları | 2700
+103. | İnşaat mühəndisliyi | 2700
+104. | Kənd təsərrüfatı texnologiyaları | 2700
+105. | Kimya mühəndisliyi | 2700
+106. | Kommunikasiya sistemləri mühəndisliyi | 2700
+107. | Kompüter mühəndisliyi | 2700
+108. | Logistika və nəqliyyat texnologiyaları mühəndisliyi | 2700
+109. | Maşın mühəndisliyi | 2700
+110. | Materiallar mühəndisliyi | 2700
+111. | Mədən mühəndisliyi | 2700
+112. | Meliorasiya mühəndisliyi | 2700
+113. | Memarlıq | 2700
+114. | Metallurgiya mühəndisliyi | 2700
+115. | Mexanika mühəndisliyi | 2700
+116. | Mexatronika və robototexnika mühəndisliyi | 2700
+117. | Mühəndis fizikası | 2700
+118. | Mühəndislik fizikası | 2700
+119. | Neft-qaz mühəndisliyi | 2700
+120. | Nəqliyyat mühəndisliyi | 2700
+121. | Nəqliyyat tikintisi mühəndisliyi | 2700
+122. | Proqram təminatı mühəndisliyi | 2500
+123. | Proseslərin avtomatlaşdırılması mühəndisliyi | 2700
+124. | Qida mühəndisliyi | 2700
+125. | Qida texnologiyaları | 2700
+126. | Radiotexnika və telekommunikasiya mühəndisliyi | 2700
+127. | Şəhərsalma | 2700
+128. | Sənaye mühəndisliyi | 2700
+129. | Uçuş mühəndisliyi | 2700
+130. | Yanğın təhlükəsizliyi mühəndisliyi | 2700
+131. | Aqronomluq | 2500
+132. | Bağçılıq və tərəvəzçilik | 2500
+133. | Balıqçılıq | 2500
+134. | Baytarlıq təbabəti | 2500
+135. | Bitki mühafizəsi | 2500
+136. | Meşəçilik | 2500
+137. | Şərabçılıq | 2500
+138. | Su bioehtiyatları və akvakultura | 2500
+139. | Torpaqşünaslıq və aqrokimya | 2500
+140. | Yerquruluşu və daşınmaz əmlakın kadastrı | 2500
+141. | Zoomühəndislik | 2500
+142. | Heyvandarlıq | 2500
+143. | Bədən tərbiyəsi və idmanda reabilitasiya | 2500
+144. | Əczaçılıq | 6000
+145. | Fizioterapiya və tibbi reabilitasiya | 6000
+146. | Fizioterapiya | 6000
+147. | İdman menecmenti və kommunikasiya | 2500
+148. | Məşqçilik | 2500
+149. | Ümumi fiziki hazırlıq | 2500
+150. | Kütləvi-sağlamlaşdırıcı idman | 2500
+151. | Adaptiv bədən tərbiyəsi | 2500
+152. | Nəqliyyatda servis (nəqliyyat növləri üzrə) | 2500
+153. | Sosial iş | 2100
+154. | Tibb bacısı işi | 6000
+155. | Tibb bacısı (qardaşı) işi | 6000
+156. | Turizm bələdçiliyi | 2500
+157. | Turizm işinin təşkili | 2500
+158. | Hərbi tibb | 8000
+159. | Hərbi həkim işi | 8000
+160. | Müalicə işi | 8000
+161. | İctimai səhiyyə | 5700
+162. | Qidalanma və diyetologiya | 5700
+163. | Stomatologiya | 7000
+164. | Tibbi profilaktika | 6000
+165. | Tibb | 8000
+166. | Hərbi kompozisiya materialları mühəndisliyi | 2500
+167. | Hərbi rabitə vasitələri mühəndisliyi | 2500
+168. | Xüsusi rabitə vasitələri mühəndisliyi | 2500
+169. | Optotexnika mühəndisliyi | 2500
+170. | Pirotexniki və partladıcı vasitələr mühəndisliyi | 2500
+171. | Sərhəd təhlükəsizliyi və idarəetmə | 2500
+172. | Silah və silah sistemləri mühəndisliyi | 2500
+173. | Silah sistemləri mühəndisliyi | 2500
+174. | Sistemlər mühəndisliyi | 2500
+175. | İctimai təhlükəsizlik və idarəetmə | 2500
+176. | Dövlət təhlükəsizliyi və idarəetmə | 2500
 Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki illik xərc təsdiq edilmiş illik təhsil xərclərinin məbləğindən artıq olduğu halda, onun qalan hissəsi həmin ali təhsil müəssisəsi və ya onun tabe olduğu qurum tərəfindən ödənilir.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 6 sentyabr tarixli 405 nömrəli Qərarı ilə yeni redaksiyada verilmişdir. 2 nömrəli əlavə[^7]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 2 may tarixli 145 nömrəli Qərarı ilə yeni redaksiyada verilmişdir. 2 nömrəli əlavə[^7]
 Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin magistratura və rezidentura səviyyələrində hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı
-İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı (manatla)
-1 | 2
-Azərbaycan dili və ədəbiyyatı müəllimliyi | 2200
-Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2200
-Xarici dil müəllimliyi (dillər üzrə) | 2200
-Fizika müəllimliyi | 2300
-Riyaziyyat müəllimliyi | 2300
-Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi (qızlar üçün fiziki tərbiyə) | 2200
-Texnologiya müəllimliyi | 2200
-Musiqi müəllimliyi | 2300
-Biologiya müəllimliyi | 2300
-Kimya müəllimliyi | 2300
-Tarix müəllimliyi | 2200
-Coğrafiya müəllimliyi | 2200
-İnformatika müəllimliyi | 2200
-Təsviri incəsənət müəllimliyi | 2200
-İbtidai sinif müəllimliyi | 2200
-Korreksiyaedici təlim | 2200
-Məktəbəqədər təlim və tərbiyə | 2200
-Təhsildə sosial-psixoloji xidmət | 2200
-Pedaqogika | 2200
-Filologiya | 2500
-Fəlsəfə | 2500
-Tərcümə | 2500
-Jurnalistika | 2500
-Kitabşünaslıq | 2500
-Tarix | 2500
-Antropologiya | 2500
-Politologiya | 2500
-Psixologiya | 2500
-Sosiologiya | 2500
-Regionşünaslıq | 2500
-Hüquqşünaslıq | 2500
-Beynəlxalq münasibətlər | 2500
-Dinşünaslıq | 2500
-Kitabxanaçılıq və informasiya | 2500
-Dövlət və ictimai münasibətlər | 2500
-Muzeyşünaslıq, arxiv və abidələrin qorunması | 2600
-Sənətşünaslıq | 2600
-İnstrumental ifaçılıq | 10000
-Solo oxuma | 4700
-Dirijorluq | 10000
-Bəstəkarlıq | 10000
-Musiqişünaslıq | 8300
-Xoreoqrafiya sənəti | 4000
-Estrada sənəti | 2600
-Xalq çalğı alətləri ifaçılığı | 5100
-Aktyor sənəti | 4000
-Dekorativ sənət | 7200
-Teatrşünaslıq | 2600
-Bədii yaradıcılıq və ekran dramaturgiyası | 2600
-Rejissorluq | 4600
-Kinoşünaslıq | 2600
-Operator sənəti | 4000
-Rəngkarlıq | 7200
-Qrafika | 7200
-Heykəltəraşlıq | 7200
-Dizayn | 3200
-Dünya iqtisadiyyatı | 2200
-Mühasibat uçotu və audit | 2200
-Maliyyə | 2200
-İqtisadiyyat | 2200
-Sənayenin təşkili və idarə edilməsi | 2200
-Statistika | 2200
-Menecment | 2200
-Marketinq | 2200
-Biznesin idarə edilməsi | 2200
-Dövlət və bələdiyyə idarəetməsi | 2200
-Kommersiya | 2200
-Davamlı inkişafın idarə edilməsi | 2200
-Riyaziyyat | 2700
-Mexanika | 2700
-Fizika | 2700
-Kimya | 2700
-Biologiya | 2700
-Coğrafiya | 2700
-Hidrometeorologiya | 2700
-Geologiya | 2700
-Kompüter elmləri | 2700
-Ekologiya | 2700
-Materialşünaslıq mühəndisliyi | 2800
-Geologiya mühəndisliyi | 2800
-Hidrogeologiya mühəndisliyi | 2800
-Geofizika mühəndisliyi | 2800
-Dağ-mədən mühəndisliyi | 2800
-Neft-qaz mühəndisliyi | 2800
-Neft-qaz qurğuları mühəndisliyi | 2800
-Elektroenergetika mühəndisliyi | 2800
-İstilik energetikası mühəndisliyi | 2800
-Enerji maşınqayırması mühəndisliyi | 2800
-Metallurgiya mühəndisliyi | 2800
-Maşın mühəndisliyi | 2800
-Avianəqliyyat istehsalatının təşkili mühəndisliyi | 2800
-Aviasiya texnikası avadanlıqlarının istismarı mühəndisliyi | 2800
-Hava nəqliyyatının hərəkətinin idarə olunması mühəndisliyi | 2800
-Uçuş mühəndisliyi | 2800
-Hava nəqliyyatında texnoloji proseslərin və istehsalatın təhlükəsizliyi mühəndisliyi | 2800
-Dəniz texnikası və texnologiyası mühəndisliyi | 2800
-Dəniz texnikası və avadanlıqlarının istismarı mühəndisliyi | 2800
-Gəmiçilik və gəmilərin hərəkətinin idarə edilməsi | 2800
-Dəmiryol nəqliyyatı və təsərrüfatı mühəndisliyi | 2800
-Yerüstü nəqliyyat vasitələrinin mühəndisliyi | 2800
-Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi | 2800
-Cihazqayırma mühəndisliyi | 2800
-Texnoloji maşın və avadanlıqlar mühəndisliyi | 2800
-Elektrik mühəndisliyi | 2800
-Elektronika, telekommunikasiya və radio-texnika mühəndisliyi | 2800
-Proseslərin avtomatlaşdırılması mühəndisliyi | 2800
-Mexatronika və robototexnika mühəndisliyi | 2800
-Mexanika mühəndisliyi | 2800
-Kompüter mühəndisliyi | 2800
-İnformasiya texnologiyaları və sistemləri mühəndisliyi | 2800
-Memarlıq | 2800
-İnşaat mühəndisliyi | 2800
-Mühəndis sistemlərinin və qurğularının tikintisi mühəndisliyi | 2800
-Nəqliyyat tikintisi mühəndisliyi | 2800
-Meliorasiya və su təsərrüfatı tikintisi mühəndisliyi | 2800
-Tikinti materialları və məmulatlarının texnologiyası mühəndisliyi | 2800
-Meşə materiallarının və ağac emalının texnologiyası mühəndisliyi | 2800
-Geodeziya və xəritəçilik mühəndisliyi | 2800
-Kimya mühəndisliyi | 2800
-Qida məhsulları mühəndisliyi | 2800
-Çoxişlənən malların texnologiyası mühəndisliyi | 2800
-İstehlak mallarının ekspertizası və marketinqi | 2800
-Poliqrafiya mühəndisliyi | 2800
-Təkrar emal və bərpa texnologiyaları mühəndisliyi | 2800
-Metrologiya, standartlaşdırma və sertifikasiya mühəndisliyi | 2800
-Biotibbi texnika mühəndisliyi | 2800
-Ekologiya mühəndisliyi | 2800
-Yanğın təhlükəsizliyi mühəndisliyi | 2800
-Fövqəladə hallar və həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi | 2800
-Kosmik texnika və texnologiyalar mühəndisliyi | 2800
-Şəhərsalma | 2800
-Torpaqşünaslıq və aqrokimya | 3300
-Aqronomluq | 3300
-Zootexniklik | 3300
-Baytarlıq | 3300
-Yer quruluşu, torpaq və şəhər kadastrı | 3300
-Aqromühəndislik | 3300
-Balıqçılıq və balıqçılıq təsərrüfatı işi | 3300
-Meşəçilik | 3300
-Su bioehtiyatları və akvabitkilər | 3300
-Əczaçılıq | 6200
-Bədən tərbiyəsi və idman | 3000
-Turizm və otelçilik | 3210
-Nəqliyyat servisi (nəqliyyat növləri üzrə) | 3210
-Sosial iş | 2700
-Silah və silah sistemlərinin istehsal texnologiyası | 2600
-Optotexnika | 2600
-Pirotexniki vasitələrin texnologiyası | 2600
-Çoxkanallı radiorele və troposfer rabitənin yerüstü aparatlarının hazırlanması, istismarı və təmiri | 2600
-Kompozisiya materiallarından müdafiə təyinatlı məmulatların layihələndirilməsi və istehsalı | 2600
-İnformasiya təhlükəsizliyi | 2800
-Hərbi və dövlət müdafiəsini idarəetmə | 2600
-Xüsusi təyinatlı texnika və sistemlər | 2600
-İnformasiya-təhlil fəaliyyəti | 2600
-Sərhəd təhlükəsizliyi və idarəetmə | 2600
-Dövlət təhlükəsizliyi və idarəetmə | 2600
-Səhiyyədə həkim-mütəxəssis hazırlığı aparılan ixtisaslar üzrə:
-magistraturada həkim-mütəxəssis hazırlığı aparılan ixtisaslar | 6200
-rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisaslar | 8600
-Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki xərc təsdiq edilmiş təhsil xərclərinin məbləğindən artıq olduğu halda, onun qalan hissəsi həmin ali təhsil müəssisəsi və yaxud onun tabe olduğu qurum tərəfindən ödənilir.
+Sıra №-si | İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı (manatla)
+1. | 2 | 3
+1. | Azərbaycan dili və ədəbiyyatı müəllimliyi | 2200
+2. | Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2200
+3. | Xarici dil müəllimliyi (dillər üzrə) | 2200
+4. | Fizika müəllimliyi | 2300
+5. | Riyaziyyat müəllimliyi | 2300
+6. | Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi (qızlar üçün fiziki tərbiyə) | 2200
+7. | Texnologiya müəllimliyi | 2200
+8. | Musiqi müəllimliyi | 2300
+9. | Biologiya müəllimliyi | 2300
+10. | Kimya müəllimliyi | 2300
+11. | Tarix müəllimliyi | 2200
+12. | Coğrafiya müəllimliyi | 2200
+13. | İnformatika müəllimliyi | 2200
+14. | Təsviri incəsənət müəllimliyi | 2200
+15. | İbtidai sinif müəllimliyi | 2200
+16. | Korreksiyaedici təlim | 2200
+17. | Məktəbəqədər təlim və tərbiyə | 2200
+18. | Təhsildə sosial-psixoloji xidmət | 2200
+19. | Pedaqogika | 2200
+20. | Filologiya | 2500
+21. | Fəlsəfə | 2500
+22. | Tərcümə | 2500
+23. | Jurnalistika | 2500
+24. | Kitabşünaslıq | 2500
+25. | Tarix | 2500
+26. | Antropologiya | 2500
+27. | Politologiya | 2500
+28. | Psixologiya | 2500
+29. | Sosiologiya | 2500
+30. | Regionşünaslıq | 2500
+31. | Hüquqşünaslıq | 2500
+32. | Beynəlxalq münasibətlər | 2500
+33. | Dinşünaslıq | 2500
+34. | İslamşünaslıq | 2500
+35. | Kommunikasiya və rəqəmsal media | 2500
+36. | Kitabxanaçılıq və informasiya | 2500
+37. | Kitabxanaçılıq və informasiya fəaliyyəti | 2500
+38. | Dövlət və ictimai münasibətlər | 2500
+39. | Muzeyşünaslıq, arxiv və abidələrin qorunması | 2600
+40. | Muzey, arxiv işi və abidələrin qorunması | 2600
+41. | Sənətşünaslıq | 2600
+42. | İnstrumental ifaçılıq | 10000
+43. | Solo oxuma | 4700
+44. | Vokal sənəti | 4700
+45. | Dirijorluq | 10000
+46. | Bəstəkarlıq | 10000
+47. | Musiqişünaslıq | 8300
+48. | Xoreoqrafiya sənəti | 4000
+49. | Estrada sənəti | 2600
+50. | Populyar musiqi və caz ifaçılığı | 2600
+51. | Xalq çalğı alətləri ifaçılığı | 5100
+52. | Aktyor sənəti | 4000
+53. | Dekorativ sənət | 7200
+54. | Dekorativ-tətbiqi sənət | 7200
+55. | Teatrşünaslıq | 2600
+56. | Bədii yaradıcılıq və ekran dramaturgiyası | 2600
+57. | Ədəbi yaradıcılıq və ekran dramaturgiyası | 2600
+58. | Rejissorluq | 4600
+59. | Kinoşünaslıq | 2600
+60. | Operator sənəti | 4000
+61. | Rəngkarlıq | 7200
+62. | Qrafika | 7200
+63. | Heykəltəraşlıq | 7200
+64. | Dizayn | 3200
+65. | Dünya iqtisadiyyatı | 2200
+66. | Mühasibat uçotu və audit | 2200
+67. | Mühasibat | 2200
+68. | Maliyyə | 2200
+69. | İqtisadiyyat | 2200
+70. | Sənayenin təşkili və idarə edilməsi | 2200
+71. | Statistika | 2200
+72. | Menecment | 2200
+73. | Marketinq | 2200
+74. | Biznesin idarə edilməsi | 2200
+75. | Dövlət və bələdiyyə idarəetməsi | 2200
+76. | Kommersiya | 2200
+77. | Beynəlxalq ticarət və logistika | 2200
+78. | Biznesin təşkili və idarə edilməsi (MBA) | 2200
+79. | Davamlı inkişafın idarə edilməsi | 2200
+80. | Davamlı inkişaf | 2200
+81. | Riyaziyyat | 2700
+82. | Mexanika | 2700
+83. | Fizika | 2700
+84. | Kimya | 2700
+85. | Biologiya | 2700
+86. | Coğrafiya | 2700
+87. | Hidrometeorologiya | 2700
+88. | Geologiya | 2700
+89. | Kompüter elmləri | 2700
+90. | Ekologiya | 2700
+91. | Biotexnologiya | 2800
+92. | Materialşünaslıq mühəndisliyi | 2800
+93. | Materiallar mühəndisliyi | 2800
+94. | Geologiya mühəndisliyi | 2800
+95. | Hidrogeologiya mühəndisliyi | 2800
+96. | Geofizika mühəndisliyi | 2800
+97. | Geologiya və geofizika mühəndisliyi | 2800
+98. | Dağ-mədən mühəndisliyi | 2800
+99. | Mədən mühəndisliyi | 2800
+100. | Neft-qaz mühəndisliyi | 2800
+101. | Neft-qaz qurğuları mühəndisliyi | 2800
+102. | Elektroenergetika mühəndisliyi | 2800
+103. | İstilik energetikası mühəndisliyi | 2800
+104. | Energetika mühəndisliyi | 2800
+105. | Enerji maşınqayırması mühəndisliyi | 2800
+106. | Metallurgiya mühəndisliyi | 2800
+107. | Maşın mühəndisliyi | 2800
+108. | Avianəqliyyat istehsalatının təşkili mühəndisliyi | 2800
+109. | Aviasiya texnikası avadanlıqlarının istismarı mühəndisliyi | 2800
+110. | Hava nəqliyyatının hərəkətinin idarə olunması mühəndisliyi | 2800
+111. | Hava nəqliyyatının hərəkətinin təşkili | 2800
+112. | Uçuş mühəndisliyi | 2800
+113. | Hava nəqliyyatında texnoloji proseslərin və istehsalatın təhlükəsizliyi mühəndisliyi | 2800
+114. | Aviasiya təhlükəsizliyi mühəndisliyi | 2800
+115. | Dəniz texnikası və texnologiyası mühəndisliyi | 2800
+116. | Gəmiqayırma və gəmi təmiri mühəndisliyi | 2800
+117. | Dəniz texnikası və avadanlıqlarının istismarı mühəndisliyi | 2800
+118. | Gəmi energetik qurğularının istismarı mühəndisliyi | 2800
+119. | Gəmiçilik və gəmilərin hərəkətinin idarə edilməsi | 2800
+120. | Dəniz naviqasiyası mühəndisliyi | 2800
+121. | Dəmiryol nəqliyyatı və təsərrüfatı mühəndisliyi | 2800
+122. | Yerüstü nəqliyyat vasitələrinin mühəndisliyi | 2800
+123. | Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi | 2800
+124. | Nəqliyyat mühəndisliyi | 2800
+125. | Logistika və nəqliyyat texnologiyaları mühəndisliyi | 2800
+126. | Cihazqayırma mühəndisliyi | 2800
+127. | Cihaz mühəndisliyi | 2800
+128. | Texnoloji maşın və avadanlıqlar mühəndisliyi | 2800
+129. | Elektrik mühəndisliyi | 2800
+130. | Elektrik və elektronika mühəndisliyi | 2800
+131. | Elektronika, telekommunikasiya və radio-texnika mühəndisliyi | 2800
+132. | Radiotexnika və telekommunikasiya mühəndisliyi | 2800
+133. | Proseslərin avtomatlaşdırılması mühəndisliyi | 2800
+134. | Sənaye mühəndisliyi | 2800
+135. | Mexatronika və robototexnika mühəndisliyi | 2800
+136. | Mexanika mühəndisliyi | 2800
+137. | Kompüter mühəndisliyi | 2800
+138. | İnformasiya texnologiyaları və sistemləri mühəndisliyi | 2800
+139. | İnformasiya texnologiyaları | 2800
+140. | Data elmləri | 2800
+141. | Proqram təminatı mühəndisliyi | 2800
+142. | Memarlıq | 2800
+143. | İnşaat mühəndisliyi | 2800
+144. | Mühəndislik fizikası | 2800
+145. | Mühəndis sistemlərinin və qurğularının tikintisi mühəndisliyi | 2800
+146. | Kommunikasiya sistemləri mühəndisliyi | 2800
+147. | Nəqliyyat tikintisi mühəndisliyi | 2800
+148. | Meliorasiya mühəndisliyi | 2800
+149. | Meliorasiya və su təsərrüfatı tikintisi mühəndisliyi | 2800
+150. | Tikinti materialları və məmulatlarının texnologiyası mühəndisliyi | 2800
+151. | Meşə materiallarının və ağac emalının texnologiyası mühəndisliyi | 2800
+152. | Geomatika və geodeziya mühəndisliyi | 2800
+153. | Geodeziya və xəritəçilik mühəndisliyi | 2800
+154. | Kimya mühəndisliyi | 2800
+155. | Qida məhsulları mühəndisliyi | 2800
+156. | Qida mühəndisliyi | 2800
+157. | Çoxişlənən malların texnologiyası mühəndisliyi | 2800
+158. | İstehlak mallarının ekspertizası və marketinqi | 2800
+159. | Poliqrafiya mühəndisliyi | 2800
+160. | Təkrar emal və bərpa texnologiyaları mühəndisliyi | 2800
+161. | Metrologiya, standartlaşdırma və sertifikasiya mühəndisliyi | 2800
+162. | Biotibbi texnika mühəndisliyi | 2800
+163. | Ekologiya mühəndisliyi | 2800
+164. | Yanğın təhlükəsizliyi mühəndisliyi | 2800
+165. | Fövqəladə hallar və həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi | 2800
+166. | Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi | 2800
+167. | Kosmik texnika və texnologiyalar mühəndisliyi | 2800
+168. | Aerokosmik mühəndislik | 2800
+169. | Şəhərsalma | 2800
+170. | Şərabçılıq | 2800
+171. | Torpaqşünaslıq və aqrokimya | 3300
+172. | Aqronomluq | 3300
+173. | Zootexniklik | 3300
+174. | Zoomühəndislik | 3300
+175. | Baytarlıq | 3300
+176. | Baytarlıq təbabəti | 3300
+177. | Yerquruluşu, torpaq və şəhər kadastrı | 3300
+178. | Yerquruluşu və daşınmaz əmlakın kadastrı | 3300
+179. | Aqromühəndislik | 3300
+180. | Kənd təsərrüfatı texnologiyaları | 3300
+181. | Balıqçılıq və balıqçılıq təsərrüfatı işi | 3300
+182. | Balıqçılıq | 3300
+183. | Meşəçilik | 3300
+184. | Bağçılıq və tərəvəzçilik | 3300
+185. | Bitki mühafizəsi | 3300
+186. | Heyvandarlıq elmləri | 3300
+187. | Su bioehtiyatları və akvabitkilər | 3300
+188. | Əczaçılıq | 6200
+189. | Fizioterapiya | 6200
+190. | İdman tibbi | 6200
+191. | İctimai səhiyyə | 6200
+192. | Qidalanma və diyetologiya | 6200
+193. | Tibb bacısı (qardaşı) işi | 6200
+194. | Bədən tərbiyəsi və idman | 3000
+195. | Məşqçilik | 3000
+196. | Turizm və otelçilik | 3210
+197. | Nəqliyyat servisi (nəqliyyat növləri üzrə) | 3210
+198. | Nəqliyyatda servis | 3210
+199. | Sosial iş | 2700
+200. | Silah və silah sistemlərinin istehsal texnologiyası | 2600
+201. | Silah sistemləri mühəndisliyi | 2600
+202. | Optotexnika | 2600
+203. | Pirotexniki vasitələrin texnologiyası | 2600
+204. | Çoxkanallı radiorele və troposfer rabitənin yerüstü aparatlarının hazırlanması, istismarı və təmiri | 2600
+205. | Xüsusi rabitə vasitələri mühəndisliyi | 2600
+206. | Kompozisiya materiallarından müdafiə təyinatlı məmulatların layihələndirilməsi və istehsalı | 2600
+207. | İnformasiya təhlükəsizliyi | 2800
+208. | Hərbi və dövlət müdafiəsini idarəetmə | 2600
+209. | Xüsusi təyinatlı texnika və sistemlər | 2600
+210. | Sistemlər mühəndisliyi | 2600
+211. | İnformasiya-təhlil fəaliyyəti | 2600
+212. | Sərhəd təhlükəsizliyi və idarəetmə | 2600
+213. | Dövlət təhlükəsizliyi və idarəetmə | 2600
+214. | İctimai təhlükəsizlik və idarəetmə | 2600
+215. | Rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisaslar | 8600
+Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki xərc təsdiq edilmiş təhsil xərclərinin məbləğindən artıq olduğu halda, onun qalan hissəsi həmin ali təhsil müəssisəsi və ya onun tabe olduğu qurum tərəfindən ödənilir.
 Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 25 iyun tarixli, 120 nömrəli qərarı ilə təsdiq edilmişdir 3 nömrəli əlavə
 Azərbaycan Respublikasında ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla), əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının maliyyələşdirilməsi[^8]
 QAYDALARI
 1. Ümumi müddəalar
-1.1. Bu Qaydalar “Ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli, 220 nömrəli Fərmanına əsasən hazırlanmışdır və Azərbaycan Respublikasında ali təhsil müəssisələrinin bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla), əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının dövlət sifarişi əsasında maliyyələşdirilməsi məsələlərini tənzimləyir.[^9]
+1.1. Bu Qaydalar “Ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli 220 nömrəli Fərmanına əsasən hazırlanmışdır və Azərbaycan Respublikasında ali təhsil müəssisələrinin bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla), əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının dövlət sifarişi əsasında maliyyələşdirilməsi məsələlərini tənzimləyir.[^9]
 1.2. Azərbaycan Respublikası ərazisində fəaliyyət göstərən ali təhsil müəssisələrinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının dövlət büdcəsindən maliyyələşdirilməsi dövlət sifarişi əsasında həyata keçirilir.[^10]
 1.3. Ali təhsil müəssisələrinin maliyyələşdirilməsinin dövlət sifarişi əsasında həyata keçirilməsi həm bakalavriat və əsas (baza ali) tibb təhsili, həm magistratura, doktorantura (dissertantlıq istisna olmaqla) və rezidentura səviyyələrini, həm də Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsini əhatə edir. Ali təhsil müəssisələrində baza ali tibb təhsili bakalavr səviyyəsinə, rezidentura isə magistratura səviyyəsinə bərabər tutulur.[^11]
 1.4. Mülkiyyət formasından asılı olmayaraq, qanunvericiliyə uyğun fəaliyyət göstərən bütün ali təhsil müəssisələri və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası dövlət sifarişinin yerinə yetirilməsində iştirak edə bilərlər.[^12]
@@ -359,7 +435,7 @@ adambaşına maliyyələşdirmə prinsipi — ali təhsil müəssisələrində v
 4.5. Dövlət sifarişi ilə təhsil almaq hüququnu qazanan şəxslərə Dövlət İmtahan Mərkəzi tərəfindən müvafiq identifikasiya kodu verilir.[^22]
 4.6. Ali təhsil müəssisələrinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına qəbul imtahanları nəticəsində müxtəlif ixtisaslar üzrə dövlət sifarişi ilə təhsil almaq hüququnu qazanan şəxslər mülkiyyət formasından asılı olmayaraq, dövlət sifarişində iştirak etmək istəyən ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının seçimində sərbəstdirlər.[^23]
 4.7. Dövlət sifarişi yerləri tələbə qəbulu üzrə müsabiqənin nəticələrinə əsasən boş qaldığı halda, Dövlət İmtahan Mərkəzi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə razılaşdırmaqla həmin yerlərə eyni ixtisas (ixtisaslaşma) üzrə tələbə qəbulu imtahanlarının nəticələrinə əsasən ən yüksək bal toplamış ödənişli əsaslarla qəbul olmuş şəxsi, eyni ixtisas (ixtisaslaşma) üzrə təhsilalan olmadıqda isə eyni ixtisas qrupu üzrə tələbə qəbulu imtahanlarının nəticələrinə əsasən ən yüksək bal toplamış ödənişli əsaslarla qəbul olmuş şəxsi yerləşdirir.
-Qeyd. Bu Qaydaların 4.7-ci bəndində “ixtisas” və “ixtisas qrupu” dedikdə, Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 fevral tarixli 45 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nda və 2011-ci il 14 iyun tarixli 95 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda qeyd olunan ixtisaslar və ixtisas qrupları nəzərdə tutulur.[^24]
+Qeyd. Bu Qaydaların 4.7-ci bəndində “ixtisas” və “ixtisas qrupu” dedikdə, Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 2 dekabr tarixli 503 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin bakalavriat səviyyəsi üzrə ixtisasların Təsnifatı”nda, “Ali təhsilin əsas (baza ali) tibb təhsili səviyyəsi üzrə ixtisasların Təsnifatı”nda və “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların Təsnifatı”nda qeyd olunan ixtisaslar və ixtisas qrupları nəzərdə tutulur.[^24]
 5. Dövlət sifarişi əsasında maliyyələşmənin şərtləri
 5.1. Dövlət sifarişi əsasında maliyyələşmənin şərtləri bu Qaydaların 1 və 2 nömrəli əlavələrində göstərilən nümunəvi müqavilələr əsasında müəyyənləşdirilir.
 5.2. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə bakalavriat və magistratura, əsas (baza ali) tibb təhsili və rezidentura səviyyələri üzrə ali təhsil müəssisələri və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası arasında hər il sentyabrın 15-dək, Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə doktorantura (dissertantlıq istisna olmaqla) səviyyəsi üzrə ali təhsil müəssisələri arasında isə hər il oktyabrın 15-dək bu Qaydaların 1 nömrəli əlavəsinə uyğun olaraq müqavilə imzalanır.[^25]
@@ -388,14 +464,14 @@ Dövlət sifarişində iştirak edən ali təhsil müəssisələrində və magis
 Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası arasında
 NÜMUNƏVİ ÇƏRÇİVƏ MÜQAVİLƏSİ[^34]
 Bakı şəhəri | “_____”__________________ 20___ il
-Bir tərəfdən, Azərbaycan Respublikasının Elm və Təhsil Nazirliyi və digər tərəfdən, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası[^35] ____________________________________________________________________________ (adı, təşkilati-hüquqi forması, hüquqi ünvanı) birgə “tərəflər”, ayrı-ayrılıqda isə “tərəf” adlanmaqla, bu Müqaviləni aşağıdakı şərtlərlə imzaladılar: 1. Müqavilənin predmeti 1.1. Bu Müqavilənin predmeti “Ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli, 220 nömrəli Fərmanına uyğun olaraq Azərbaycan Respublikası ərazisində fəaliyyət göstərən ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında kadr hazırlığının adambaşına maliyyələşdirmə prinsipi əsasında dövlət büdcəsinin vəsaiti hesabına dövlət sifarişi ilə həyata keçirilməsi zamanı tərəflər arasında yaranan münasibətlərdir.[^36] 1.2. Bakalavriat, magistratura, əsas (baza ali) tibb təhsili və rezidentura səviyyələrinə 2010/2011-ci tədris ilindən, doktorantura (dissertantlıq istisna olmaqla) səviyyəsinə 2020-ci ildən başlayaraq qəbul olunanlara münasibətdə hər il dövlət sifarişinin yerinə yetirilməsi üçün dövlət büdcəsindən ayrılan vəsaitlərin məbləği Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı əsasında müəyyən olunur.[^37] 2. Tərəflərin hüquq və öhdəlikləri 2.1. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi illik təhsil xərclərini Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarına uyğun olaraq, bu Müqavilənin 3-cü bəndində nəzərdə tutulmuş qaydada dövlət sifarişi ilə təhsil almaq hüququnu qazanan şəxsin seçdiyi ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına ödəməyi öhdəsinə götürür. [^38] 2.2. Azərbaycan Respublikası Elm və Təhsil Nazirliyinin aşağıdakı hüquqları vardır: 2.2.1. ali təhsil müəssisəsindən və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasından bu Müqavilənin tələblərinə riayət edilməsini tələb etmək;[^39] 2.2.2. ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, Müqaviləyə mülki qanunvericiliklə müəyyən edilmiş qaydada vaxtından əvvəl xitam verildikdə, Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə uyğun olaraq, çəkilmiş xərclərin məbləğinin geri qaytarılmasını tələb etmək. 2.3. Ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası aşağıdakı öhdəlikləri öz üzərinə götürür: 2.3.1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən təhsil xərclərinin miqdarı daxilində təhsilalanların dövlət standartlarına uyğun təhsilini təşkil etmək; [^40] 2.3.2. Azərbaycan Respublikasının Elm və Təhsil Nazirliyindən bu Müqavilənin tələblərinə riayət edilməsini tələb etmək; 2.3.3. ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, Müqaviləyə mülki qanunvericiliklə müəyyən edilmiş qaydada vaxtından əvvəl xitam verildikdə, Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə müvafiq olaraq, çəkilmiş xərclərin məbləğinin geri qaytarılmasını tələb etmək; 2.3.4. hər bir təhsilalana düşən illik təhsil xərclərinin miqdarının ödənilməsi üçün zəruri olan sənədləri Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tələbi ilə təqdim etmək;[^41] 2.3.5. təhsilalanlara təqaüdlərin və qanunvericiliklə müəyyən olunmuş digər xərclərin ödənilməsini təmin etmək; 2.3.6. tədris ili bitdikdən sonra 20 (iyirmi) iş günü müddətində təhsilalanın illik təhsilinin nəticələrinə dair hesabatı Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə təqdim etmək; 2.3.7. bu Müqavilə üzrə öhdəliklərin yerinə yetirilməsini çətinləşdirən və ya mümkünsüz edən hallar haqqında Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə 5 (beş) təqvim günü müddətində məlumat vermək. 2.4. Ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının Azərbaycan Respublikasının Elm və Təhsil Nazirliyindən bu Müqavilə üzrə öhdəliklərin yerinə yetirilməsini tələb etmək hüququ vardır.[^42] 3. Xərclərin məbləği və ödəniş qaydası 3.1. Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir. 3.2. Nəzərdə tutulmuş xərclərin maliyyələşdirilməsi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına tərəflər arasında bağlanmış müqavilələr və ödəniş sənədləri (ödəmə hesabları/invoys, qəbzlər, çeklər və s.) əsasında həyata keçirilir. 3.3. Bir təhsilalana müəyyən edilmiş xərclər ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının təqdim etdiyi rəsmi ödəniş sənədləri və hesab-fakturalar (invoyslar) əsasında tərəflər arasında bağlanmış müqaviləyə uyğun olaraq, Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən vəsaitin birbaşa ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının xəzinədəki (bankdakı) müvafiq hesabına köçürülməsi yolu ilə semestrlər üzrə ödənilir. 4. Fors-major 4.1. Qarşısıalınmaz qüvvənin təsirinə tərəflərin nəzarət edə bilmədikləri, onların səhvi və ya laqeydliyi nəticəsində baş verməyən, qabaqcadan nəzərdə tutulması mümkün olmayan hadisələr aid edilir. Bunlara müharibələr və ya inqilablar, daşqınlar, epidemiyalar, epizootiyalar, karantinlər, embarqolar, müvafiq qanunvericilik qərarları və digər hallar aiddir. 4.2. Qarşısıalınmaz hallara istinad edən tərəf: 4.2.1. qeyd olunan halların yarandığı vaxtdan 10 təqvim günü müddətində digər tərəfi məsələ ilə yazılı şəkildə xəbərdar edir və onun tələbinə əsasən səlahiyyətli dövlət orqanı tərəfindən məlumatı təsdiq edən rəsmi sənədi ona təqdim edir. Məlumatda baş vermiş hadisənin xarakteri təsvir edilməli və mümkün olduqda, hadisənin tərəflərin bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsinə təsirinin qiymətləndirilməsi əks etdirilməlidir; 4.2.2. həmin hallar aradan qaldırıldıqda, dərhal bu barədə digər tərəfi yazılı surətdə məlumatlandırmalıdır. Bu zaman Müqavilə üzrə öhdəliklərin yerinə yetirilməsi müddəti qeyd olunmalıdır. Bildirişin göndərilmədiyi və ya vaxtında göndərilmədiyi təqdirdə, məlumatı təqdim etməyən və ya vaxtında təqdim etməyən tərəf müvafiq xərcləri ödəməlidir. 4.3. Bu Müqavilə üzrə öhdəliklərin yerinə yetirilmə müddəti qarşısıalınmaz qüvvənin mövcud olduğu müddət ərzində uzadılır. Qarşısıalınmaz qüvvənin təsiri 2 (iki) aydan çox davam edirsə, istənilən tərəf bu Müqaviləni məhkəməyə müraciət etmədən, digər tərəf isə bu Müqavilənin şərtlərinə müvafiq olaraq, məlumatlandıraraq poza bilər. 5. Müqavilənin ləğv edilməsi qaydası 5.1. Tərəflərdən biri üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, digər tərəf Müqaviləni mülki qanunvericiliklə müəyyən edilmiş qaydada ləğv edə bilər. 5.2. Tərəflərdən biri bu Müqaviləni davam etdirməkdən könüllü olaraq imtina etdiyi halda, Müqavilə hər iki tərəfin razılığı ilə ləğv edilir. 5.3. Müqavilənin ləğv edilməsi tələbi ilə çıxış edən tərəf digər tərəfə ləğvetməyə səbəb olmuş halları əsaslandırmaqla, yazılı bildiriş göndərir. Tərəflərdən biri Müqavilənin ləğv edilməsi barədə digər tərəfin imtina etməsi barədə məlumat aldıqda və ya həmin məlumatda göstərilmiş vaxt göstərilmədikdə və 30 (otuz) iş günü müddətində ondan cavab almadıqda, Müqavilənin ləğv edilməsi barədə məhkəməyə müraciət edə bilər. 5.4. Müqaviləyə vaxtından əvvəl xitam verilərkən, ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında dövlət sifarişi əsasında təhsil alanlar təhsil aldıqları ixtisaslar və onların istəkləri nəzərə alınmaqla, digər ali təhsil müəssisələrinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına köçürülürlər.[^43] 6. Mübahisəli məsələlərin həlli 6.1. Tərəflər Müqavilə üzrə öz aralarında yaranmış mübahisəli məsələləri danışıqlar və qarşılıqlı güzəştlər yolu ilə həll etməlidirlər. 6.2. Mübahisəli məsələlərin həlli danışıqlar yolu ilə mümkün olmadıqda, bu məsələlər Azərbaycan Respublikasının mövcud qanunvericiliyinə əsasən məhkəmə qaydasında həll edilməlidir. 7. Tərəflərin məsuliyyəti Tərəflər bu Müqavilə üzrə öhdəlikləri yerinə yetirmədikdə və ya lazımi səviyyədə yerinə yetirmədikdə, onlar Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə uyğun olaraq məsuliyyət daşıyırlar. 8. Müqaviləyə əlavə və dəyişikliklər edilməsi Tərəflər qarşılıqlı razılıq əsasında bu Müqaviləyə müvafiq protokollarla rəsmiləşdirilən əlavələr və dəyişikliklər edə bilərlər. Həmin əlavələr və dəyişikliklər bu Müqavilənin ayrılmaz hissəsi hesab edilir. 9. Digər şərtlər 9.1. Bu Müqavilə hər iki tərəfin onu imzaladığı tarixdən qüvvəyə minir. Müqavilənin qüvvədə olma müddəti _______________ tarixinədəkdir. 9.2. Bu Müqavilənin qüvvədə olma müddəti başa çatdıqdan sonrakı bir həftə ərzində tərəflərdən heç biri Müqaviləyə xitam verilməsini tələb etmirsə və əgər ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında dövlət sifarişi əsasında təhsil alan təhsilalan olarsa, həmin Müqavilənin qüvvədə olma müddəti avtomatik olaraq eyni şərtlərlə və eyni müddətə uzadılır.[^44] 9.3. Bu Müqavilə Azərbaycan dilində eyni hüquqi qüvvəyə malik olan iki nüsxədə tərtib olunmuşdur və bir nüsxəsi müvafiq ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında, digər nüsxəsi isə Azərbaycan Respublikasının Elm və Təhsil Nazirliyində saxlanılır. 10. Tərəflərin rekvizitləri və imzaları
+Bir tərəfdən, Azərbaycan Respublikasının Elm və Təhsil Nazirliyi və digər tərəfdən, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası[^35] ____________________________________________________________________________ (adı, təşkilati-hüquqi forması, hüquqi ünvanı) birgə “tərəflər”, ayrı-ayrılıqda isə “tərəf” adlanmaqla, bu Müqaviləni aşağıdakı şərtlərlə imzaladılar: 1. Müqavilənin predmeti 1.1. Bu Müqavilənin predmeti “Ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli 220 nömrəli Fərmanına uyğun olaraq Azərbaycan Respublikası ərazisində fəaliyyət göstərən ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında kadr hazırlığının adambaşına maliyyələşdirmə prinsipi əsasında dövlət büdcəsinin vəsaiti hesabına dövlət sifarişi ilə həyata keçirilməsi zamanı tərəflər arasında yaranan münasibətlərdir.[^36] 1.2. Bakalavriat, magistratura, əsas (baza ali) tibb təhsili və rezidentura səviyyələrinə 2010/2011-ci tədris ilindən, doktorantura (dissertantlıq istisna olmaqla) səviyyəsinə 2020-ci ildən başlayaraq qəbul olunanlara münasibətdə hər il dövlət sifarişinin yerinə yetirilməsi üçün dövlət büdcəsindən ayrılan vəsaitlərin məbləği Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı əsasında müəyyən olunur.[^37] 2. Tərəflərin hüquq və öhdəlikləri 2.1. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi illik təhsil xərclərini Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarına uyğun olaraq, bu Müqavilənin 3-cü bəndində nəzərdə tutulmuş qaydada dövlət sifarişi ilə təhsil almaq hüququnu qazanan şəxsin seçdiyi ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına ödəməyi öhdəsinə götürür. [^38] 2.2. Azərbaycan Respublikası Elm və Təhsil Nazirliyinin aşağıdakı hüquqları vardır: 2.2.1. ali təhsil müəssisəsindən və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasından bu Müqavilənin tələblərinə riayət edilməsini tələb etmək;[^39] 2.2.2. ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, Müqaviləyə mülki qanunvericiliklə müəyyən edilmiş qaydada vaxtından əvvəl xitam verildikdə, Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə uyğun olaraq, çəkilmiş xərclərin məbləğinin geri qaytarılmasını tələb etmək. 2.3. Ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası aşağıdakı öhdəlikləri öz üzərinə götürür: 2.3.1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən təhsil xərclərinin miqdarı daxilində təhsilalanların dövlət standartlarına uyğun təhsilini təşkil etmək; [^40] 2.3.2. Azərbaycan Respublikasının Elm və Təhsil Nazirliyindən bu Müqavilənin tələblərinə riayət edilməsini tələb etmək; 2.3.3. ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, Müqaviləyə mülki qanunvericiliklə müəyyən edilmiş qaydada vaxtından əvvəl xitam verildikdə, Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə müvafiq olaraq, çəkilmiş xərclərin məbləğinin geri qaytarılmasını tələb etmək; 2.3.4. hər bir təhsilalana düşən illik təhsil xərclərinin miqdarının ödənilməsi üçün zəruri olan sənədləri Azərbaycan Respublikası Elm və Təhsil Nazirliyinin tələbi ilə təqdim etmək;[^41] 2.3.5. təhsilalanlara təqaüdlərin və qanunvericiliklə müəyyən olunmuş digər xərclərin ödənilməsini təmin etmək; 2.3.6. tədris ili bitdikdən sonra 20 (iyirmi) iş günü müddətində təhsilalanın illik təhsilinin nəticələrinə dair hesabatı Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə təqdim etmək; 2.3.7. bu Müqavilə üzrə öhdəliklərin yerinə yetirilməsini çətinləşdirən və ya mümkünsüz edən hallar haqqında Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə 5 (beş) təqvim günü müddətində məlumat vermək. 2.4. Ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının Azərbaycan Respublikasının Elm və Təhsil Nazirliyindən bu Müqavilə üzrə öhdəliklərin yerinə yetirilməsini tələb etmək hüququ vardır.[^42] 3. Xərclərin məbləği və ödəniş qaydası 3.1. Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir. 3.2. Nəzərdə tutulmuş xərclərin maliyyələşdirilməsi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına tərəflər arasında bağlanmış müqavilələr və ödəniş sənədləri (ödəmə hesabları/invoys, qəbzlər, çeklər və s.) əsasında həyata keçirilir. 3.3. Bir təhsilalana müəyyən edilmiş xərclər ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının təqdim etdiyi rəsmi ödəniş sənədləri və hesab-fakturalar (invoyslar) əsasında tərəflər arasında bağlanmış müqaviləyə uyğun olaraq, Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən vəsaitin birbaşa ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının xəzinədəki (bankdakı) müvafiq hesabına köçürülməsi yolu ilə semestrlər üzrə ödənilir. 4. Fors-major 4.1. Qarşısıalınmaz qüvvənin təsirinə tərəflərin nəzarət edə bilmədikləri, onların səhvi və ya laqeydliyi nəticəsində baş verməyən, qabaqcadan nəzərdə tutulması mümkün olmayan hadisələr aid edilir. Bunlara müharibələr və ya inqilablar, daşqınlar, epidemiyalar, epizootiyalar, karantinlər, embarqolar, müvafiq qanunvericilik qərarları və digər hallar aiddir. 4.2. Qarşısıalınmaz hallara istinad edən tərəf: 4.2.1. qeyd olunan halların yarandığı vaxtdan 10 təqvim günü müddətində digər tərəfi məsələ ilə yazılı şəkildə xəbərdar edir və onun tələbinə əsasən səlahiyyətli dövlət orqanı tərəfindən məlumatı təsdiq edən rəsmi sənədi ona təqdim edir. Məlumatda baş vermiş hadisənin xarakteri təsvir edilməli və mümkün olduqda, hadisənin tərəflərin bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsinə təsirinin qiymətləndirilməsi əks etdirilməlidir; 4.2.2. həmin hallar aradan qaldırıldıqda, dərhal bu barədə digər tərəfi yazılı surətdə məlumatlandırmalıdır. Bu zaman Müqavilə üzrə öhdəliklərin yerinə yetirilməsi müddəti qeyd olunmalıdır. Bildirişin göndərilmədiyi və ya vaxtında göndərilmədiyi təqdirdə, məlumatı təqdim etməyən və ya vaxtında təqdim etməyən tərəf müvafiq xərcləri ödəməlidir. 4.3. Bu Müqavilə üzrə öhdəliklərin yerinə yetirilmə müddəti qarşısıalınmaz qüvvənin mövcud olduğu müddət ərzində uzadılır. Qarşısıalınmaz qüvvənin təsiri 2 (iki) aydan çox davam edirsə, istənilən tərəf bu Müqaviləni məhkəməyə müraciət etmədən, digər tərəf isə bu Müqavilənin şərtlərinə müvafiq olaraq, məlumatlandıraraq poza bilər. 5. Müqavilənin ləğv edilməsi qaydası 5.1. Tərəflərdən biri üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, digər tərəf Müqaviləni mülki qanunvericiliklə müəyyən edilmiş qaydada ləğv edə bilər. 5.2. Tərəflərdən biri bu Müqaviləni davam etdirməkdən könüllü olaraq imtina etdiyi halda, Müqavilə hər iki tərəfin razılığı ilə ləğv edilir. 5.3. Müqavilənin ləğv edilməsi tələbi ilə çıxış edən tərəf digər tərəfə ləğvetməyə səbəb olmuş halları əsaslandırmaqla, yazılı bildiriş göndərir. Tərəflərdən biri Müqavilənin ləğv edilməsi barədə digər tərəfin imtina etməsi barədə məlumat aldıqda və ya həmin məlumatda göstərilmiş vaxt göstərilmədikdə və 30 (otuz) iş günü müddətində ondan cavab almadıqda, Müqavilənin ləğv edilməsi barədə məhkəməyə müraciət edə bilər. 5.4. Müqaviləyə vaxtından əvvəl xitam verilərkən, ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında dövlət sifarişi əsasında təhsil alanlar təhsil aldıqları ixtisaslar və onların istəkləri nəzərə alınmaqla, digər ali təhsil müəssisələrinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına köçürülürlər.[^43] 6. Mübahisəli məsələlərin həlli 6.1. Tərəflər Müqavilə üzrə öz aralarında yaranmış mübahisəli məsələləri danışıqlar və qarşılıqlı güzəştlər yolu ilə həll etməlidirlər. 6.2. Mübahisəli məsələlərin həlli danışıqlar yolu ilə mümkün olmadıqda, bu məsələlər Azərbaycan Respublikasının mövcud qanunvericiliyinə əsasən məhkəmə qaydasında həll edilməlidir. 7. Tərəflərin məsuliyyəti Tərəflər bu Müqavilə üzrə öhdəlikləri yerinə yetirmədikdə və ya lazımi səviyyədə yerinə yetirmədikdə, onlar Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə uyğun olaraq məsuliyyət daşıyırlar. 8. Müqaviləyə əlavə və dəyişikliklər edilməsi Tərəflər qarşılıqlı razılıq əsasında bu Müqaviləyə müvafiq protokollarla rəsmiləşdirilən əlavələr və dəyişikliklər edə bilərlər. Həmin əlavələr və dəyişikliklər bu Müqavilənin ayrılmaz hissəsi hesab edilir. 9. Digər şərtlər 9.1. Bu Müqavilə hər iki tərəfin onu imzaladığı tarixdən qüvvəyə minir. Müqavilənin qüvvədə olma müddəti _______________ tarixinədəkdir. 9.2. Bu Müqavilənin qüvvədə olma müddəti başa çatdıqdan sonrakı bir həftə ərzində tərəflərdən heç biri Müqaviləyə xitam verilməsini tələb etmirsə və əgər ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında dövlət sifarişi əsasında təhsil alan təhsilalan olarsa, həmin Müqavilənin qüvvədə olma müddəti avtomatik olaraq eyni şərtlərlə və eyni müddətə uzadılır.[^44] 9.3. Bu Müqavilə Azərbaycan dilində eyni hüquqi qüvvəyə malik olan iki nüsxədə tərtib olunmuşdur və bir nüsxəsi müvafiq ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında, digər nüsxəsi isə Azərbaycan Respublikasının Elm və Təhsil Nazirliyində saxlanılır. 10. Tərəflərin rekvizitləri və imzaları
 Azərbaycan Respublikasının Təhsil Elm və Təhsil Azərbaycan Respublikası, Bakı şəhəri A31008, Xətai pr., 49 Tel: (+99412) 496-35-55 VÖEN 1500046011 h/h 137010002944 Azərbaycan Beynəlxalq Bankının mərkəzi filialı SWIFT BIK_IBAZAZ 2X Bankın VÖENi 9900001881 | Ali təhsil müəssisəsi və ya Azərbaycan Milli Elmlər Akademiyası[^45] ______________________________________ (adı, təşkilati-hüquqi forması, hüquqi ünvanı) _____________________________________ ______________________________________
 ______________________________________ (səlahiyyətli şəxsin vəzifəsi, soyadı, adı və atasının adı) ______________________________________ ______________________________________ imza _________________________________ | ______________________________________ (səlahiyyətli şəxsin vəzifəsi, soyadı, adı və atasının adı) ______________________________________ imza ______________________________________
 “Azərbaycan Respublikasında ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla), əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının maliyyələşdirilməsi Qaydaları”na 2 nömrəli ƏLAVƏ[^46]
 Ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası ilə dövlət sifarişi ilə təhsil alacaq təhsilalan arasında[^47]
 NÜMUNƏVİ FƏRDİ MÜQAVİLƏ № _______
 Bakı şəhəri | “_____”__________________ 20___ il
-Bir tərəfdən, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası və digər tərəfdən, dövlət sifarişi ilə təhsil alacaq təhsilalan _____________________________________________________________________________ (soyadı, adı, atasının adı) birgə “tərəflər”, ayrı-ayrılıqda isə “tərəf” adlanmaqla, Azərbaycan Respublikasının Mülki Məcəlləsinin yetkinlik yaşına çatmayanlar tərəfindən əqdlərin bağlanmasına dair müddəaları nəzərə almaqla, bu Müqaviləni aşağıdakı şərtlərlə imzaladılar: 1. Müqavilənin predmeti 1.1. Bu Müqavilənin predmeti “Ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli, 220 nömrəli Fərmanına uyğun olaraq, Azərbaycan Respublikası ərazisində fəaliyyət göstərən ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında kadr hazırlığının adambaşına maliyyələşdirmə prinsipi əsasında dövlət büdcəsinin vəsaiti hesabına dövlət sifarişi ilə həyata keçirilməsi zamanı tərəflər arasında yaranan münasibətlərdir.[^48] 1.2. Bakalavriat, magistratura, əsas (baza ali) tibb təhsili və rezidentura səviyyələrinə 2010/2011-ci tədris ilindən, doktorantura (dissertantlıq istisna olmaqla) səviyyəsinə 2020-ci ildən başlayaraq qəbul olunanlara münasibətdə hər il dövlət sifarişinin yerinə yetirilməsi üçün dövlət büdcəsindən ayrılan vəsaitlərin məbləği Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı əsasında müəyyən olunur.[^49] 2. Tərəflərin hüquq və öhdəlikləri 2.1. Ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarına uyğun olaraq, təhsilalana ödənilməli olan məbləği bu Müqavilənin 3-cü bəndində nəzərdə tutulmuş qaydada ödəməyi öhdəsinə götürür. [^50] 2.2. Ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının təhsilalandan təhsil müddətində bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsini, habelə ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının qayda və tələblərinə riayət edilməsini tələb etmək hüququ vardır.[^51] 2.3. Təhsilalan aşağıdakı öhdəlikləri öz üzərinə götürür: 2.3.1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən təhsil xərclərinin miqdarı daxilində təhsilini müvəffəqiyyətlə başa çatdırmaq; 2.3.2. ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının daxili intizam və davranış qaydalarına riayət etmək; 2.3.3. Azərbaycan Respublikasının qüvvədə olan qanunvericiliyini, həmçinin ümumi əxlaq və etik davranış qaydalarını pozmamaq; 2.3.4. ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının təyin etdiyi müddət ərzində seçdiyi ixtisas üzrə tədris planlarını və tədris proqramlarını yerinə yetirmək; 2.3.5. öz hərəkətləri ilə ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına maddi zərər vurduqda, Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq, dəymiş maddi zərəri ödəmək;[^52] 2.3.6. ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası tərəfindən tələb olunan sənədləri şifahi və ya yazılı sorğu alındığı andan 10 (on) iş günü müddətində təqdim etmək; 2.3.7. bu Müqavilə üzrə öhdəliklərin yerinə yetirilməsini çətinləşdirən və ya mümkünsüz edən hallar haqqında ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına 5 (beş) təqvim günü müddətində məlumat vermək. 2.4. Təhsilalanın ali təhsil müəssisəsindən və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasından bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsini tələb etmək hüququ vardır.[^53] 3. Xərclərin məbləği və ödəniş qaydası 3.1. Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir. 3.2. Bu Müqaviləyə uyğun olaraq, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası tərəfindən təhsilalana ödənilməli olan bütün pul ödənişləri onun şəxsi kart-hesabına köçürmə yolu ilə həyata keçirilir. 3.3. Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq, təhsilalan təhsil müəssisəsini və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasını dəyişdirdikdə, müvafiq müqaviləyə xitam verilir və təhsilalanın təhsil xərclərinin maliyyələşdirilməsi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə yeni ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası arasında bağlanmış müqaviləyə əsasən həyata keçirilir. [^54] 4. Fors-major 4.1. Qarşısıalınmaz qüvvənin təsirinə tərəflərin nəzarət edə bilmədikləri, onların səhvi və ya laqeydliyi nəticəsində baş verməyən, qabaqcadan nəzərdə tutulması mümkün olmayan hadisələr aid edilir. Bunlara müharibələr və ya inqilablar, daşqınlar, epidemiyalar, epizootiyalar, karantinlər, embarqolar, müvafiq qanunvericilik qərarları və digər hallar aiddir. 4.2. Qarşısıalınmaz hallara istinad edən tərəf: 4.2.1. qeyd olunan halların yarandığı vaxtdan 10 təqvim günü müddətində digər tərəfi məsələ ilə yazılı şəkildə xəbərdar edir və onun tələbinə əsasən səlahiyyətli dövlət orqanı tərəfindən hadisəni təsdiq edən rəsmi sənədi ona təqdim edir. Məlumatda baş vermiş hadisənin xarakteri təsvir edilməli və mümkün olduqda, hadisənin tərəflərin bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsinə təsirinin qiymətləndirilməsi əks etdirilməlidir; 4.2.2. həmin hallar aradan qaldırıldıqda, dərhal bu barədə digər tərəfi yazılı surətdə məlumatlandırmalıdır. Bu zaman Müqavilə üzrə öhdəliklərin yerinə yetirilməsi müddəti qeyd olunmalıdır. Məlumatın göndərilmədiyi və ya vaxtında göndərilmədiyi təqdirdə, məlumatı təqdim etməyən və ya vaxtında təqdim etməyən tərəf müvafiq xərcləri ödəməlidir. 4.3. Bu Müqavilə üzrə öhdəliklərin yerinə yetirilmə müddəti qarşısıalınmaz halların mövcud olduğu müddətə uzadılır. Qarşısıalınmaz hallar 2 (iki) aydan çox davam edərsə, istənilən tərəf bu Müqaviləni məhkəməyə müraciət etmədən, digər tərəfi bu Müqavilənin şərtlərinə müvafiq olaraq məlumatlandıraraq poza bilər. 5. Müqavilənin ləğv edilməsi qaydası 5.1. Tərəflərdən biri üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, digər tərəf Müqaviləni birtərəfli qaydada ləğv edə bilər. 5.2. Tərəflərdən biri bu Müqaviləni davam etdirməkdən könüllü olaraq imtina etdiyi halda, Müqavilə hər iki tərəfin razılığı ilə ləğv edilir. 5.3. Müqavilənin ləğv edilməsi tələbi ilə çıxış edən tərəf digər tərəfə ləğvetməyə səbəb olmuş halları əsaslandırmaqla, yazılı bildiriş göndərir. Müqavilənin ləğv edilməsi haqqında bildirişi alan tərəf həmin bildirişi aldıqdan sonra 15 (on beş) təqvim günü müddətində digər tərəfə cavab ünvanlamalıdır. 5.4. Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq, təhsilalan ali təhsil müəssisəsini və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasını dəyişdirdikdə, müvafiq müqaviləyə xitam verilir və təhsilalanın təhsil xərclərinin maliyyələşdirilməsi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə yeni ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası arasında bağlanmış Müqaviləyə əsasən həyata keçirilir. 5.5. Belə hallarda Müqavilənin ləğv edilməsinə səbəb olmuş hallar göstərilməklə, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası tərəfindən Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə məlumat təqdim olunur. 6. Mübahisəli məsələlərin həlli 6.1. Tərəflər Müqavilə üzrə öz aralarında yaranmış mübahisəli məsələləri danışıqlar və qarşılıqlı güzəştlər yolu ilə həll etməlidirlər. 6.2. Mübahisəli məsələlərin həlli danışıqlar yolu ilə mümkün olmadıqda, bu məsələlər Azərbaycan Respublikasının mövcud qanunvericiliyinə əsasən məhkəmə qaydasında həll edilməlidir. 6.3. Mübahisənin həlli üçün tərəflər Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə də müraciət edə bilər. 7. Tərəflərin məsuliyyəti Tərəflər bu Müqavilə üzrə öhdəlikləri yerinə yetirmədikdə və ya lazımi səviyyədə yerinə yetirmədikdə, onlar Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə müvafiq olaraq məsuliyyət daşıyırlar. 8. Müqaviləyə əlavə və dəyişikliklər edilməsi Tərəflər qarşılıqlı razılıq əsasında bu Müqaviləyə protokollarla rəsmiləşdirilən müvafiq əlavələr və dəyişikliklər edə bilərlər. Həmin əlavə və dəyişikliklər bu Müqavilənin ayrılmaz hissəsi hesab olunur. 9. Digər şərtlər 9.1. Bu Müqavilə tərəflərin onu imzaladıqları andan qüvvəyə minir. Müqavilənin qüvvədə olma müddəti 1 (bir) ildir. 9.2. Bu Müqavilənin qüvvədə olma müddəti başa çatdıqdan sonrakı bir həftə ərzində tərəflərdən heç biri Müqaviləyə xitam verilməsini tələb etmirsə və əgər ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında dövlət sifarişi əsasında təhsilalan olarsa, onun qüvvədə olma müddəti avtomatik olaraq eyni şərtlərlə növbəti tədris ilinin sonunadək uzadılır. 9.3. Bu Müqavilə Azərbaycan dilində eyni hüquqi qüvvəyə malik olan iki nüsxədə tərtib olunmuşdur və bir nüsxəsi təhsilalana verilir, digər nüsxəsi isə ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında saxlanılır. 10. Tərəflərin rekvizitləri və imzaları
+Bir tərəfdən, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası və digər tərəfdən, dövlət sifarişi ilə təhsil alacaq təhsilalan _____________________________________________________________________________ (soyadı, adı, atasının adı) birgə “tərəflər”, ayrı-ayrılıqda isə “tərəf” adlanmaqla, Azərbaycan Respublikasının Mülki Məcəlləsinin yetkinlik yaşına çatmayanlar tərəfindən əqdlərin bağlanmasına dair müddəaları nəzərə almaqla, bu Müqaviləni aşağıdakı şərtlərlə imzaladılar: 1. Müqavilənin predmeti 1.1. Bu Müqavilənin predmeti “Ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 10 fevral tarixli 220 nömrəli Fərmanına uyğun olaraq, Azərbaycan Respublikası ərazisində fəaliyyət göstərən ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında kadr hazırlığının adambaşına maliyyələşdirmə prinsipi əsasında dövlət büdcəsinin vəsaiti hesabına dövlət sifarişi ilə həyata keçirilməsi zamanı tərəflər arasında yaranan münasibətlərdir.[^48] 1.2. Bakalavriat, magistratura, əsas (baza ali) tibb təhsili və rezidentura səviyyələrinə 2010/2011-ci tədris ilindən, doktorantura (dissertantlıq istisna olmaqla) səviyyəsinə 2020-ci ildən başlayaraq qəbul olunanlara münasibətdə hər il dövlət sifarişinin yerinə yetirilməsi üçün dövlət büdcəsindən ayrılan vəsaitlərin məbləği Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı əsasında müəyyən olunur.[^49] 2. Tərəflərin hüquq və öhdəlikləri 2.1. Ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən illik təhsil xərclərinin miqdarına uyğun olaraq, təhsilalana ödənilməli olan məbləği bu Müqavilənin 3-cü bəndində nəzərdə tutulmuş qaydada ödəməyi öhdəsinə götürür. [^50] 2.2. Ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının təhsilalandan təhsil müddətində bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsini, habelə ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının qayda və tələblərinə riayət edilməsini tələb etmək hüququ vardır.[^51] 2.3. Təhsilalan aşağıdakı öhdəlikləri öz üzərinə götürür: 2.3.1. Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilən hər bir təhsilalana düşən təhsil xərclərinin miqdarı daxilində təhsilini müvəffəqiyyətlə başa çatdırmaq; 2.3.2. ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının daxili intizam və davranış qaydalarına riayət etmək; 2.3.3. Azərbaycan Respublikasının qüvvədə olan qanunvericiliyini, həmçinin ümumi əxlaq və etik davranış qaydalarını pozmamaq; 2.3.4. ali təhsil müəssisəsinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının təyin etdiyi müddət ərzində seçdiyi ixtisas üzrə tədris planlarını və tədris proqramlarını yerinə yetirmək; 2.3.5. öz hərəkətləri ilə ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına maddi zərər vurduqda, Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq, dəymiş maddi zərəri ödəmək;[^52] 2.3.6. ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası tərəfindən tələb olunan sənədləri şifahi və ya yazılı sorğu alındığı andan 10 (on) iş günü müddətində təqdim etmək; 2.3.7. bu Müqavilə üzrə öhdəliklərin yerinə yetirilməsini çətinləşdirən və ya mümkünsüz edən hallar haqqında ali təhsil müəssisəsinə və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına 5 (beş) təqvim günü müddətində məlumat vermək. 2.4. Təhsilalanın ali təhsil müəssisəsindən və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasından bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsini tələb etmək hüququ vardır.[^53] 3. Xərclərin məbləği və ödəniş qaydası 3.1. Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən müəyyən edilir. 3.2. Bu Müqaviləyə uyğun olaraq, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası tərəfindən təhsilalana ödənilməli olan bütün pul ödənişləri onun şəxsi kart-hesabına köçürmə yolu ilə həyata keçirilir. 3.3. Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq, təhsilalan təhsil müəssisəsini və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasını dəyişdirdikdə, müvafiq müqaviləyə xitam verilir və təhsilalanın təhsil xərclərinin maliyyələşdirilməsi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə yeni ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası arasında bağlanmış müqaviləyə əsasən həyata keçirilir. [^54] 4. Fors-major 4.1. Qarşısıalınmaz qüvvənin təsirinə tərəflərin nəzarət edə bilmədikləri, onların səhvi və ya laqeydliyi nəticəsində baş verməyən, qabaqcadan nəzərdə tutulması mümkün olmayan hadisələr aid edilir. Bunlara müharibələr və ya inqilablar, daşqınlar, epidemiyalar, epizootiyalar, karantinlər, embarqolar, müvafiq qanunvericilik qərarları və digər hallar aiddir. 4.2. Qarşısıalınmaz hallara istinad edən tərəf: 4.2.1. qeyd olunan halların yarandığı vaxtdan 10 təqvim günü müddətində digər tərəfi məsələ ilə yazılı şəkildə xəbərdar edir və onun tələbinə əsasən səlahiyyətli dövlət orqanı tərəfindən hadisəni təsdiq edən rəsmi sənədi ona təqdim edir. Məlumatda baş vermiş hadisənin xarakteri təsvir edilməli və mümkün olduqda, hadisənin tərəflərin bu Müqavilə üzrə öhdəliklərinin yerinə yetirilməsinə təsirinin qiymətləndirilməsi əks etdirilməlidir; 4.2.2. həmin hallar aradan qaldırıldıqda, dərhal bu barədə digər tərəfi yazılı surətdə məlumatlandırmalıdır. Bu zaman Müqavilə üzrə öhdəliklərin yerinə yetirilməsi müddəti qeyd olunmalıdır. Məlumatın göndərilmədiyi və ya vaxtında göndərilmədiyi təqdirdə, məlumatı təqdim etməyən və ya vaxtında təqdim etməyən tərəf müvafiq xərcləri ödəməlidir. 4.3. Bu Müqavilə üzrə öhdəliklərin yerinə yetirilmə müddəti qarşısıalınmaz halların mövcud olduğu müddətə uzadılır. Qarşısıalınmaz hallar 2 (iki) aydan çox davam edərsə, istənilən tərəf bu Müqaviləni məhkəməyə müraciət etmədən, digər tərəfi bu Müqavilənin şərtlərinə müvafiq olaraq məlumatlandıraraq poza bilər. 5. Müqavilənin ləğv edilməsi qaydası 5.1. Tərəflərdən biri üzərinə götürdüyü öhdəlikləri tam və ya lazımi qaydada yerinə yetirmədikdə, digər tərəf Müqaviləni birtərəfli qaydada ləğv edə bilər. 5.2. Tərəflərdən biri bu Müqaviləni davam etdirməkdən könüllü olaraq imtina etdiyi halda, Müqavilə hər iki tərəfin razılığı ilə ləğv edilir. 5.3. Müqavilənin ləğv edilməsi tələbi ilə çıxış edən tərəf digər tərəfə ləğvetməyə səbəb olmuş halları əsaslandırmaqla, yazılı bildiriş göndərir. Müqavilənin ləğv edilməsi haqqında bildirişi alan tərəf həmin bildirişi aldıqdan sonra 15 (on beş) təqvim günü müddətində digər tərəfə cavab ünvanlamalıdır. 5.4. Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq, təhsilalan ali təhsil müəssisəsini və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasını dəyişdirdikdə, müvafiq müqaviləyə xitam verilir və təhsilalanın təhsil xərclərinin maliyyələşdirilməsi Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə yeni ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası arasında bağlanmış Müqaviləyə əsasən həyata keçirilir. 5.5. Belə hallarda Müqavilənin ləğv edilməsinə səbəb olmuş hallar göstərilməklə, ali təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası tərəfindən Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə məlumat təqdim olunur. 6. Mübahisəli məsələlərin həlli 6.1. Tərəflər Müqavilə üzrə öz aralarında yaranmış mübahisəli məsələləri danışıqlar və qarşılıqlı güzəştlər yolu ilə həll etməlidirlər. 6.2. Mübahisəli məsələlərin həlli danışıqlar yolu ilə mümkün olmadıqda, bu məsələlər Azərbaycan Respublikasının mövcud qanunvericiliyinə əsasən məhkəmə qaydasında həll edilməlidir. 6.3. Mübahisənin həlli üçün tərəflər Azərbaycan Respublikasının Elm və Təhsil Nazirliyinə də müraciət edə bilər. 7. Tərəflərin məsuliyyəti Tərəflər bu Müqavilə üzrə öhdəlikləri yerinə yetirmədikdə və ya lazımi səviyyədə yerinə yetirmədikdə, onlar Azərbaycan Respublikasının qüvvədə olan qanunvericiliyinə müvafiq olaraq məsuliyyət daşıyırlar. 8. Müqaviləyə əlavə və dəyişikliklər edilməsi Tərəflər qarşılıqlı razılıq əsasında bu Müqaviləyə protokollarla rəsmiləşdirilən müvafiq əlavələr və dəyişikliklər edə bilərlər. Həmin əlavə və dəyişikliklər bu Müqavilənin ayrılmaz hissəsi hesab olunur. 9. Digər şərtlər 9.1. Bu Müqavilə tərəflərin onu imzaladıqları andan qüvvəyə minir. Müqavilənin qüvvədə olma müddəti 1 (bir) ildir. 9.2. Bu Müqavilənin qüvvədə olma müddəti başa çatdıqdan sonrakı bir həftə ərzində tərəflərdən heç biri Müqaviləyə xitam verilməsini tələb etmirsə və əgər ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında dövlət sifarişi əsasında təhsilalan olarsa, onun qüvvədə olma müddəti avtomatik olaraq eyni şərtlərlə növbəti tədris ilinin sonunadək uzadılır. 9.3. Bu Müqavilə Azərbaycan dilində eyni hüquqi qüvvəyə malik olan iki nüsxədə tərtib olunmuşdur və bir nüsxəsi təhsilalana verilir, digər nüsxəsi isə ali təhsil müəssisəsində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında saxlanılır. 10. Tərəflərin rekvizitləri və imzaları
 Təhsil müəssisəsi və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası ______________________________________ (səlahiyyətli şəxsin vəzifəsi, soyadı, adı və atasının adı) ______________________________________ imza _________________________________ | Təhsilalan ______________________________________ (soyadı, adı, atasının adı) Yaşadığı yer: Azərbaycan Respublikası ______________________________________ ünvan: ______________ küçəsi, ev № _____ mənzil № __________, tel: _______________ pasport/şəx.vəsiqəsi ____________________ seriya ________________________________ imza _________________________________
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 6 sentyabr tarixli 405 nömrəli Qərarı ilə yeni redaksiyada verilmişdir. 4 nömrəli əlavə[^55]
 Ayrı-ayrı elm sahələri üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin doktorantura (dissertantlıq istisna olmaqla) səviyyəsində hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı
@@ -447,6 +523,7 @@ Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir t
 17. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
 18. 3 avqust 2024-cü il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 avqust 2024-cü il, “Xalq” qəzeti, 7 avqust 2024-cü il, № 166, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 990)
 19. 6 sentyabr 2024-cü il tarixli 405 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Xalq” qəzeti, 13 sentyabr 2024-cü il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1068)
+20. 2 may 2025-ci il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 may 2025-ci il, “Xalq” qəzeti, 15 may 2025-ci il, № 99, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 496)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 8 noyabr 2018-ci il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adına, preambulasına və 2-ci hissəsinə ismin müvafiq hallarında “müəssisələri” sözündən sonra ismin müvafiq hallarında “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası” sözləri əlavə edilmişdir.
@@ -1841,6 +1918,169 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     İctimai təhlükəsizlik | 2100
     İctimai təhlükəsizlik və idarəetmə | 2100
     Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki illik xərc təsdiq edilmiş illik təhsil xərclərinin məbləğindən artıq olduğu halda, onun qalan hissəsi həmin ali təhsil müəssisəsi və ya onun tabe olduğu qurum tərəfindən ödənilir.
+    2 may 2025-ci il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və əsas (baza ali) tibb təhsili səviyyələrində hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+     | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 6 sentyabr tarixli 405 nömrəli Qərarı ilə yeni redaksiyada verilmişdir.
+    Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və əsas (baza ali) tibb təhsili səviyyələrində hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı
+    İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı (manatla)
+    1 | 2
+    Azərbaycan dili və ədəbiyyatı müəllimliyi | 2100
+    Biologiya müəllimliyi | 2200
+    Coğrafiya müəllimliyi | 2100
+    Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2100
+    Fizika müəllimliyi | 2200
+    Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi | 2100
+    İbtidai sinif müəllimliyi | 2100
+    İnformatika müəllimliyi | 2100
+    Kimya müəllimliyi | 2200
+    Kimya və biologiya müəllimliyi | 2200
+    Korreksiyaedici təlim | 2100
+    Məktəbəqədər təhsil | 2100
+    Musiqi müəllimliyi | 2200
+    Riyaziyyat müəllimliyi | 2200
+    Riyaziyyat və informatika müəllimliyi | 2200
+    Tarix müəllimliyi | 2100
+    Tarix və coğrafiya müəllimliyi | 2100
+    Təhsildə sosial-psixoloji xidmət | 2100
+    Təsviri incəsənət müəllimliyi | 2100
+    Texnologiya müəllimliyi | 2100
+    Xarici dil müəllimliyi (dillər üzrə) | 2100
+    Beynəlxalq münasibətlər | 2400
+    Dinşünaslıq | 2400
+    Dövlət və ictimai münasibətlər | 2400
+    Fəlsəfə | 2400
+    Filologiya (dil və ədəbiyyat göstərilməklə) | 2400
+    Hüquqşünaslıq | 2400
+    İslamşünaslıq | 2400
+    Jurnalistika | 2400
+    Kitabxanaçılıq və informasiya fəaliyyəti | 2400
+    Politologiya | 2400
+    Psixologiya | 2400
+    Regionşünaslıq (regionlar üzrə) | 2400
+    Sosiologiya | 2400
+    Tarix | 2400
+    Tərcümə (dillər üzrə) | 2400
+    Kommunikasiya və rəqəmsal media | 2400
+    Aktyor sənəti | 3500
+    Bədii yaradıcılıq və ekran dramaturgiyası | 2500
+    Bəstəkarlıq | 9000
+    Dekorativ-tətbiqi sənət (sahələr üzrə) | 7000
+    Dirijorluq (sahələr üzrə) | 9000
+    Dizayn (sahələr üzrə) | 3000
+    Heykəltəraşlıq | 7000
+    İnstrumental ifaçılıq (sahələr üzrə) | 9000
+    Musiqişünaslıq | 8200
+    Muzey, arxiv işi və abidələrin qorunması | 2500
+    Operator sənəti | 3500
+    Populyar musiqi və caz ifaçılığı (sahələr üzrə) | 5000
+    Qrafika | 7000
+    Rejissorluq | 4500
+    Rəngkarlıq | 7000
+    Sənətşünaslıq (sahələr üzrə) | 2500
+    Vokal sənəti (sahələr üzrə) | 9000
+    Xoreoqrafiya sənəti (sahələr üzrə) | 3500
+    Beynəlxalq ticarət və logistika | 2100
+    Biznesin idarə edilməsi | 2100
+    Davamlı inkişafın idarə edilməsi | 2100
+    Dövlət və bələdiyyə idarəetməsi | 2100
+    İqtisadiyyat | 2100
+    Maliyyə | 2100
+    Marketinq | 2100
+    Menecment | 2100
+    Mühasibat | 2100
+    Statistika | 2100
+    Biologiya | 2500
+    Biotexnologiya | 2500
+    Coğrafiya | 2500
+    Ekologiya | 2500
+    Fizika | 2500
+    Geologiya | 2500
+    Hidrometeorologiya | 2500
+    Kimya | 2500
+    Kompüter elmləri | 2500
+    Mexanika | 2500
+    Riyaziyyat | 2500
+    Aerokosmik mühəndislik | 2700
+    Aqromühəndislik | 2500
+    Aviasiya təhlükəsizliyi mühəndisliyi | 2700
+    Cihaz mühəndisliyi | 2700
+    Dəniz naviqasiyası mühəndisliyi | 2700
+    Ekologiya mühəndisliyi | 2700
+    Elektrik və elektronika mühəndisliyi | 2700
+    Energetika mühəndisliyi | 2700
+    Gəmi energetik qurğularının istismarı mühəndisliyi | 2700
+    Gəmiqayırma və gəmi təmiri mühəndisliyi | 2700
+    Geologiya və geofizika mühəndisliyi | 2700
+    Geomatika və geodeziya mühəndisliyi | 2700
+    Hava nəqliyyatının hərəkətinin təşkili | 2700
+    Həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi | 2700
+    İnformasiya təhlükəsizliyi | 2700
+    İnformasiya texnologiyaları | 2700
+    İnşaat mühəndisliyi | 2700
+    Kimya mühəndisliyi | 2700
+    Kommunikasiya sistemləri mühəndisliyi | 2700
+    Kompüter mühəndisliyi | 2700
+    Logistika və nəqliyyat texnologiyaları mühəndisliyi | 2700
+    Maşın mühəndisliyi | 2700
+    Materiallar mühəndisliyi | 2700
+    Mədən mühəndisliyi | 2700
+    Meliorasiya mühəndisliyi | 2700
+    Memarlıq | 2700
+    Metallurgiya mühəndisliyi | 2700
+    Mexanika mühəndisliyi | 2700
+    Mexatronika və robototexnika mühəndisliyi | 2700
+    Mühəndis fizikası | 2700
+    Neft-qaz mühəndisliyi | 2700
+    Nəqliyyat mühəndisliyi | 2700
+    Nəqliyyat tikintisi mühəndisliyi | 2700
+    Proseslərin avtomatlaşdırılması mühəndisliyi | 2700
+    Qida mühəndisliyi | 2700
+    Radiotexnika və telekommunikasiya mühəndisliyi | 2700
+    Şəhərsalma | 2700
+    Sənaye mühəndisliyi | 2700
+    Uçuş mühəndisliyi | 2700
+    Yanğın təhlükəsizliyi mühəndisliyi | 2700
+    Aqronomluq | 2500
+    Bağçılıq və tərəvəzçilik | 2500
+    Balıqçılıq | 2500
+    Baytarlıq təbabəti | 2500
+    Bitki mühafizəsi | 2500
+    Meşəçilik | 2500
+    Şərabçılıq | 2500
+    Su bioehtiyatları və akvakultura | 2500
+    Torpaqşünaslıq və aqrokimya | 2500
+    Yerquruluşu və daşınmaz əmlakın kadastrı | 2500
+    Zoomühəndislik | 2500
+    Bədən tərbiyəsi və idmanda reabilitasiya | 2500
+    Əczaçılıq | 6000
+    Fizioterapiya və tibbi reabilitasiya | 6000
+    İdman menecmenti və kommunikasiya | 2500
+    Məşqçilik | 2500
+    Ümumi fiziki hazırlıq | 2500
+    Kütləvi-sağlamlaşdırıcı idman | 2500
+    Adaptiv bədən tərbiyəsi | 2500
+    Nəqliyyatda servis (nəqliyyat növləri üzrə) | 2500
+    Sosial iş | 2100
+    Tibb bacısı işi | 6000
+    Turizm bələdçiliyi | 2500
+    Turizm işinin təşkili | 2500
+    Hərbi tibb | 8000
+    Hərbi həkim işi | 8000
+    Müalicə işi | 8000
+    İctimai səhiyyə | 5700
+    Stomatologiya | 7000
+    Tibbi profilaktika | 6000
+    Tibb | 8000
+    Hərbi kompozisiya materialları mühəndisliyi | 2500
+    Hərbi rabitə vasitələri mühəndisliyi | 2500
+    Optotexnika mühəndisliyi | 2500
+    Pirotexniki və partladıcı vasitələr mühəndisliyi | 2500
+    Sərhəd təhlükəsizliyi və idarəetmə | 2500
+    Silah və silah sistemləri mühəndisliyi | 2500
+    Sistemlər mühəndisliyi | 2500
+    İctimai təhlükəsizlik və idarəetmə | 2500
+    Dövlət təhlükəsizliyi və idarəetmə | 2500
+    Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki illik xərc təsdiq edilmiş illik təhsil xərclərinin məbləğindən artıq olduğu halda, onun qalan hissəsi həmin ali təhsil müəssisəsi və ya onun tabe olduğu qurum tərəfindən ödənilir.
 [^7]: 6 iyul 2020-ci il tarixli 239 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə – “Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının magistratura və rezidentura səviyyələrində hər bir təhsilalana düşən təhsil xərclərinin miqdarı”nın adında “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının magistratura və rezidentura səviyyələrində hər bir təhsilalana düşən” sözləri “magistratura və rezidentura səviyyələrində, habelə Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsi üzrə hər bir təhsilalana düşən illik” sözləri ilə əvəz edilmişdir.
     6 iyul 2020-ci il tarixli 239 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə – “Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının magistratura və rezidentura səviyyələrində hər bir təhsilalana düşən təhsil xərclərinin miqdarı”nın “Hər bir təhsilalana düşən təhsil xərclərinin miqdarı” sütununda “təhsil xərclərinin” sözləri “illik təhsil xərclərinin” sözləri ilə əvəz edilmişdir.
     6 iyul 2020-ci il tarixli 239 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə – “Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının magistratura və rezidentura səviyyələrində hər bir təhsilalana düşən təhsil xərclərinin miqdarı”nın “Qeyd”də “xərc” sözü “illik xərc” sözləri ilə və “təhsil xərclərinin” sözləri “illik təhsil xərclərinin” sözləri ilə əvəz edilmişdir.
@@ -2011,6 +2251,172 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     magistraturada həkim-mütəxəssis hazırlığı aparılan ixtisaslar | 5600
     rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisaslar | 5600
     Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki illik xərc təsdiq edilmiş illik təhsil xərclərinin məbləğindən artıq olduğu halda, onun qalan hissəsi həmin ali təhsil müəssisəsi və yaxud onun tabe olduğu qurum tərəfindən ödənilir.
+    2 may 2025-ci il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin magistratura və rezidentura səviyyələrində hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı” yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+     | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 6 sentyabr tarixli 405 nömrəli Qərarı ilə yeni redaksiyada verilmişdir.
+    Ayrı-ayrı ixtisaslar üzrə dövlət sifarişi ilə ali təhsil müəssisələrinin magistratura və rezidentura səviyyələrində hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı
+    İxtisaslar | Hər bir təhsilalana düşən illik təhsil xərclərinin miqdarı (manatla)
+    1 | 2
+    Azərbaycan dili və ədəbiyyatı müəllimliyi | 2200
+    Dil və ədəbiyyat müəllimliyi (dillər üzrə) | 2200
+    Xarici dil müəllimliyi (dillər üzrə) | 2200
+    Fizika müəllimliyi | 2300
+    Riyaziyyat müəllimliyi | 2300
+    Fiziki tərbiyə və çağırışaqədərki hazırlıq müəllimliyi (qızlar üçün fiziki tərbiyə) | 2200
+    Texnologiya müəllimliyi | 2200
+    Musiqi müəllimliyi | 2300
+    Biologiya müəllimliyi | 2300
+    Kimya müəllimliyi | 2300
+    Tarix müəllimliyi | 2200
+    Coğrafiya müəllimliyi | 2200
+    İnformatika müəllimliyi | 2200
+    Təsviri incəsənət müəllimliyi | 2200
+    İbtidai sinif müəllimliyi | 2200
+    Korreksiyaedici təlim | 2200
+    Məktəbəqədər təlim və tərbiyə | 2200
+    Təhsildə sosial-psixoloji xidmət | 2200
+    Pedaqogika | 2200
+    Filologiya | 2500
+    Fəlsəfə | 2500
+    Tərcümə | 2500
+    Jurnalistika | 2500
+    Kitabşünaslıq | 2500
+    Tarix | 2500
+    Antropologiya | 2500
+    Politologiya | 2500
+    Psixologiya | 2500
+    Sosiologiya | 2500
+    Regionşünaslıq | 2500
+    Hüquqşünaslıq | 2500
+    Beynəlxalq münasibətlər | 2500
+    Dinşünaslıq | 2500
+    Kitabxanaçılıq və informasiya | 2500
+    Dövlət və ictimai münasibətlər | 2500
+    Muzeyşünaslıq, arxiv və abidələrin qorunması | 2600
+    Sənətşünaslıq | 2600
+    İnstrumental ifaçılıq | 10000
+    Solo oxuma | 4700
+    Dirijorluq | 10000
+    Bəstəkarlıq | 10000
+    Musiqişünaslıq | 8300
+    Xoreoqrafiya sənəti | 4000
+    Estrada sənəti | 2600
+    Xalq çalğı alətləri ifaçılığı | 5100
+    Aktyor sənəti | 4000
+    Dekorativ sənət | 7200
+    Teatrşünaslıq | 2600
+    Bədii yaradıcılıq və ekran dramaturgiyası | 2600
+    Rejissorluq | 4600
+    Kinoşünaslıq | 2600
+    Operator sənəti | 4000
+    Rəngkarlıq | 7200
+    Qrafika | 7200
+    Heykəltəraşlıq | 7200
+    Dizayn | 3200
+    Dünya iqtisadiyyatı | 2200
+    Mühasibat uçotu və audit | 2200
+    Maliyyə | 2200
+    İqtisadiyyat | 2200
+    Sənayenin təşkili və idarə edilməsi | 2200
+    Statistika | 2200
+    Menecment | 2200
+    Marketinq | 2200
+    Biznesin idarə edilməsi | 2200
+    Dövlət və bələdiyyə idarəetməsi | 2200
+    Kommersiya | 2200
+    Davamlı inkişafın idarə edilməsi | 2200
+    Riyaziyyat | 2700
+    Mexanika | 2700
+    Fizika | 2700
+    Kimya | 2700
+    Biologiya | 2700
+    Coğrafiya | 2700
+    Hidrometeorologiya | 2700
+    Geologiya | 2700
+    Kompüter elmləri | 2700
+    Ekologiya | 2700
+    Materialşünaslıq mühəndisliyi | 2800
+    Geologiya mühəndisliyi | 2800
+    Hidrogeologiya mühəndisliyi | 2800
+    Geofizika mühəndisliyi | 2800
+    Dağ-mədən mühəndisliyi | 2800
+    Neft-qaz mühəndisliyi | 2800
+    Neft-qaz qurğuları mühəndisliyi | 2800
+    Elektroenergetika mühəndisliyi | 2800
+    İstilik energetikası mühəndisliyi | 2800
+    Enerji maşınqayırması mühəndisliyi | 2800
+    Metallurgiya mühəndisliyi | 2800
+    Maşın mühəndisliyi | 2800
+    Avianəqliyyat istehsalatının təşkili mühəndisliyi | 2800
+    Aviasiya texnikası avadanlıqlarının istismarı mühəndisliyi | 2800
+    Hava nəqliyyatının hərəkətinin idarə olunması mühəndisliyi | 2800
+    Uçuş mühəndisliyi | 2800
+    Hava nəqliyyatında texnoloji proseslərin və istehsalatın təhlükəsizliyi mühəndisliyi | 2800
+    Dəniz texnikası və texnologiyası mühəndisliyi | 2800
+    Dəniz texnikası və avadanlıqlarının istismarı mühəndisliyi | 2800
+    Gəmiçilik və gəmilərin hərəkətinin idarə edilməsi | 2800
+    Dəmiryol nəqliyyatı və təsərrüfatı mühəndisliyi | 2800
+    Yerüstü nəqliyyat vasitələrinin mühəndisliyi | 2800
+    Nəqliyyatda daşımaların və idarəetmənin təşkili mühəndisliyi | 2800
+    Cihazqayırma mühəndisliyi | 2800
+    Texnoloji maşın və avadanlıqlar mühəndisliyi | 2800
+    Elektrik mühəndisliyi | 2800
+    Elektronika, telekommunikasiya və radio-texnika mühəndisliyi | 2800
+    Proseslərin avtomatlaşdırılması mühəndisliyi | 2800
+    Mexatronika və robototexnika mühəndisliyi | 2800
+    Mexanika mühəndisliyi | 2800
+    Kompüter mühəndisliyi | 2800
+    İnformasiya texnologiyaları və sistemləri mühəndisliyi | 2800
+    Memarlıq | 2800
+    İnşaat mühəndisliyi | 2800
+    Mühəndis sistemlərinin və qurğularının tikintisi mühəndisliyi | 2800
+    Nəqliyyat tikintisi mühəndisliyi | 2800
+    Meliorasiya və su təsərrüfatı tikintisi mühəndisliyi | 2800
+    Tikinti materialları və məmulatlarının texnologiyası mühəndisliyi | 2800
+    Meşə materiallarının və ağac emalının texnologiyası mühəndisliyi | 2800
+    Geodeziya və xəritəçilik mühəndisliyi | 2800
+    Kimya mühəndisliyi | 2800
+    Qida məhsulları mühəndisliyi | 2800
+    Çoxişlənən malların texnologiyası mühəndisliyi | 2800
+    İstehlak mallarının ekspertizası və marketinqi | 2800
+    Poliqrafiya mühəndisliyi | 2800
+    Təkrar emal və bərpa texnologiyaları mühəndisliyi | 2800
+    Metrologiya, standartlaşdırma və sertifikasiya mühəndisliyi | 2800
+    Biotibbi texnika mühəndisliyi | 2800
+    Ekologiya mühəndisliyi | 2800
+    Yanğın təhlükəsizliyi mühəndisliyi | 2800
+    Fövqəladə hallar və həyat fəaliyyətinin təhlükəsizliyi mühəndisliyi | 2800
+    Kosmik texnika və texnologiyalar mühəndisliyi | 2800
+    Şəhərsalma | 2800
+    Torpaqşünaslıq və aqrokimya | 3300
+    Aqronomluq | 3300
+    Zootexniklik | 3300
+    Baytarlıq | 3300
+    Yer quruluşu, torpaq və şəhər kadastrı | 3300
+    Aqromühəndislik | 3300
+    Balıqçılıq və balıqçılıq təsərrüfatı işi | 3300
+    Meşəçilik | 3300
+    Su bioehtiyatları və akvabitkilər | 3300
+    Əczaçılıq | 6200
+    Bədən tərbiyəsi və idman | 3000
+    Turizm və otelçilik | 3210
+    Nəqliyyat servisi (nəqliyyat növləri üzrə) | 3210
+    Sosial iş | 2700
+    Silah və silah sistemlərinin istehsal texnologiyası | 2600
+    Optotexnika | 2600
+    Pirotexniki vasitələrin texnologiyası | 2600
+    Çoxkanallı radiorele və troposfer rabitənin yerüstü aparatlarının hazırlanması, istismarı və təmiri | 2600
+    Kompozisiya materiallarından müdafiə təyinatlı məmulatların layihələndirilməsi və istehsalı | 2600
+    İnformasiya təhlükəsizliyi | 2800
+    Hərbi və dövlət müdafiəsini idarəetmə | 2600
+    Xüsusi təyinatlı texnika və sistemlər | 2600
+    İnformasiya-təhlil fəaliyyəti | 2600
+    Sərhəd təhlükəsizliyi və idarəetmə | 2600
+    Dövlət təhlükəsizliyi və idarəetmə | 2600
+    Səhiyyədə həkim-mütəxəssis hazırlığı aparılan ixtisaslar üzrə:
+    magistraturada həkim-mütəxəssis hazırlığı aparılan ixtisaslar | 6200
+    rezidenturada həkim-mütəxəssis hazırlığı aparılan ixtisaslar | 8600
+    Qeyd. Ali təhsil müəssisəsi tərəfindən dövlət sifarişi ilə hər bir təhsilalana çəkilən faktiki xərc təsdiq edilmiş təhsil xərclərinin məbləğindən artıq olduğu halda, onun qalan hissəsi həmin ali təhsil müəssisəsi və yaxud onun tabe olduğu qurum tərəfindən ödənilir.
 [^8]: 01 aprel 2015-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Azərbaycan Respublikasında ali təhsil müəssisələrində yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və magistratura səviyyələrində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın adına, 1.1-ci, 5.4-cü bəndlərinə, 1.3-cü və 4.1-ci bəndlərinin birinci cümlələrinə, 1 və 2 nömrəli əlavələrinin yuxarı sağ küncünə “magistratura” sözündən sonra “(rezidentura)” sözü əlavə edilmişdir.
     13 avqust 2015-ci il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında ali təhsil müəssisələrində yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və magistratura (rezidentura) səviyyələrində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın adında, 1.1-ci, 4.1-ci, 4.2-ci bəndlərində, 1 və 2 nömrəli əlavələrinin yuxarı sağ küncündə “(rezidentura)” sözü “, tibb təhsili üzrə əsas təhsil və rezidentura” sözləri ilə əvəz edilmişdir.
     17 iyul 2020-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Azərbaycan Respublikasında ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və magistratura, əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın adında və 1.1-ci bəndində “bakalavriat və magistratura” sözləri “bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla)” sözləri ilə əvəz edilmişdir.
@@ -2061,6 +2467,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^23]: 8 noyabr 2018-ci il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında ali təhsil müəssisələrində yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və magistratura, tibb təhsili üzrə əsas təhsil və rezidentura səviyyələrində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın 4.6-cı bəndinə “müəssisələrinə” sözündən sonra “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına” sözləri və “müəssisəsinin” sözündən sonra “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının” sözləri əlavə edilmişdir.
     3 avqust 2024-cü il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Azərbaycan Respublikasında ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla), əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın 4.6-cı bənddən “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasına” və “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasının” sözləri çıxarılmışdır.
 [^24]: 19 aprel 2021-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla), əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının maliyyələşdirilməsi Qaydaları”na yeni məzmunda 4.7-ci bənd və həmin bənddən sonra “Qeyd” hissəsi əlavə edilmişdir.
+    2 may 2025-ci il tarixli 145 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Azərbaycan Respublikasında ali təhsil müəssisələrində yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat, magistratura, doktorantura (dissertantlıq istisna olmaqla), əsas (baza ali) tibb təhsili və rezidentura səviyyələrində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın 4.7-ci bəndindən sonrakı “Qeyd” hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    Qeyd. Bu Qaydaların 4.7-ci bəndində “ixtisas” və “ixtisas qrupu” dedikdə, Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 11 fevral tarixli 45 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin bakalavriat (əsas (baza ali) tibb təhsili) səviyyəsi üzrə ixtisasların (proqramların) Təsnifatı”nda və 2011-ci il 14 iyun tarixli 95 nömrəli Qərarı ilə təsdiq edilmiş “Ali təhsilin magistratura səviyyəsi üzrə ixtisasların (ixtisaslaşmaların) Təsnifatı”nda qeyd olunan ixtisaslar və ixtisas qrupları nəzərdə tutulur.
 [^25]: 8 noyabr 2018-ci il tarixli 481 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında ali təhsil müəssisələrində yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və magistratura, tibb təhsili üzrə əsas təhsil və rezidentura səviyyələrində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın 5.3-cü bəndinə “müəssisəsi” sözündən sonra “və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyası” sözləri əlavə edilmişdir.
     17 iyul 2020-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Azərbaycan Respublikasında ali təhsil müəssisələrində və magistratura səviyyəsi üzrə Azərbaycan Milli Elmlər Akademiyasında yeni maliyyələşmə mexanizminin tətbiqi ilə bağlı dövlət sifarişi ilə ali təhsil müəssisələrinin bakalavriat və magistratura, əsas (baza ali) tibb təhsili və rezidentura səviyyələrində, Azərbaycan Milli Elmlər Akademiyasının magistratura səviyyəsində kadr hazırlığının maliyyələşdirilməsi Qaydaları”nın 5.2-ci və 5.3-cü bəndləri yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
