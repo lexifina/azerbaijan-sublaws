@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “İnformasiya Təhlükəsizliyi üzrə Koordinasiya Komissiyası haqqında Əsasnamə”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “İnformasiya Təhlükəsizliyi üzrə Koordinasiya Komissiyasının yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 29 mart tarixli 3851 nömrəli Sərəncamının icrası ilə əlaqədar qərara alıram:
@@ -82,10 +81,12 @@ Bakı şəhəri, 21 fevral 2019-cu il
 5.18. İşçi qrup üzvlərinin baxılan məsələlərin əhəmiyyətindən asılı olaraq, müxtəlif qrifli məxfi sənədlərlə işləməyə buraxılışı olmalıdır. İşçi qrupun tərkibinə müvafiq sahələr üzrə müstəqil ekspertlər də daxil edilə bilər.
 5.19. İşçi qrupun hazırladığı sənədlər Komissiyanın iclaslarında müzakirəyə çıxarılır və müvafiq qərarlar qəbul edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
-30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+1. 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
+2. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
+3. 12 may 2025-ci il tarixli 391 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 13 may 2025-ci il, № 97, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 453)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnformasiya Təhlükəsizliyi üzrə Koordinasiya Komissiyası haqqında Əsasnamə”nin 3.0.16-cı yarımbənddinə “kütləvi informasiya vasitələri” sözləri “media subyektləri” sözləri ilə əvəz edilmişdir.
 [^2]: 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnformasiya Təhlükəsizliyi üzrə Koordinasiya Komissiyası haqqında Əsasnamə”nin 4.0.7-ci yarımbəndində “kütləvi informasiya vasitələrini” sözləri “media subyektlərini və jurnalistləri” sözləri ilə əvəz edilmişdir.
 [^3]: 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnformasiya Təhlükəsizliyi üzrə Koordinasiya Komissiyası haqqında Əsasnamə”nin 5.15-ci bəndində “Respublikası Xüsusi Dövlət Mühafizə Xidmətinin Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Agentliyi” sözləri “Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
+    12 may 2025-ci il tarixli 391 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İnformasiya Təhlükəsizliyi üzrə Koordinasiya Komissiyası haqqında Əsasnamə”nin 5.15-ci bəndinin ikinci cümləsi çıxarılmışdır.
