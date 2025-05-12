@@ -1,4 +1,3 @@
-lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Respublikası Müdafiə Nazirliyinin strukturuna daxil olan Milli Müdafiə Universitetinin tabeliyində Bakı Hərbi Kollecinin, Gəncə Hərbi Kollecinin və Naxçıvan Hərbi Kollecinin yaradılması haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Gənclərin hərbi sahədə təhsil almasının təşviq edilməsi il bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 14 dekabr tarixli 2381 nömrəli Fərmanının 1-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -605,6 +604,10 @@ NİZAMNAMƏSİ
 11. Kollecin yenidən təşkili və ləğvi
 11.1. Kollecin yenidən təşkili və ləğvi Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən həyata keçirilir.
 11.2. Kollec ləğv edildikdə onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 386)
+2. 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 504)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bakı Hərbi Kollecinin Nizamnaməsi”nin 7.19-cu bəndində “ərzaq” sözü “qida məhsulları” sözləri ilə əvəz edilmişdir.
 [^2]: 3 aprel 2025-ci il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Bakı Hərbi Kollecinin Nizamnaməsi”nin 7.27-ci bəndinə “gizir” sözündən sonra “(miçman)” sözü əlavə edilmişdir.
