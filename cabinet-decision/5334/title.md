@@ -8,7 +8,7 @@ Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 6 sentyabr 1999-cu il
 № 146
  | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 6 sentyabr tarixli 146 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Balıqçılıq əhəmiyyətli su obyektlərinə zərərli təsirin yol verilən normaları[^2]
+Balıqçılıq su obyektlərinə zərərli təsirin yol verilən normaları[^2]
 1. Ümumi müddəalar
 1. “Balıqçılıq əhəmiyyətli su obyektlərinə zərərli təsirin yol verilən normaları” (bundan sonra — normalar) Azərbaycan Respublikası Su Məcəlləsi və “Balıqçılıq haqqında” Azərbaycan Respublikası Qanununa əsasən tərtib edilmiş və balıqçılıq əhəmiyyətli su obyektlərinə aid olan yerüstü su axınları və su tutarları, habelə Xəzər dənizinin Azərbaycan Respublikasına mənsub olan bölməsinin (bundan sonra — su obyektləri) tullantı və tullantı suları ilə çirklənməsinin qarşısının alınması məqsədini daşıyır.
 2. Hər növ məişət və təsərrüfat mənşəli tullantıların və tullantı sularının birbaşa və ya dolayı təsiri nəticəsində suyun tərkibi və xassələri dəyişərək, balıq və digər su bioresurslarının varlığı və inkişafı üçün qismən və yaxud tamamilə yararsız hala düşdükdə su obyektləri çirklənmiş sayılır.[^3]
@@ -223,6 +223,8 @@ N — ovlanması nəzərdə tutulan vətəgə obyektinin ümumi miqdarı (kvotas
 11. 3 may 2021-cı il tarixli 128 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 6 may 2021-cı il, № 95, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 507)
 12. 30 oktyabr 2021-ci il tarixli 332 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 4 noyabr 2021-ci il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1199)
 13. 8 fevral 2024-cü il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 11 fevral 2024-cü il, № 30, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 208)
+14. 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70)
+15. 8 may 2025-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 503)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 noyabr 2014-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədən “əhəmiyyətli” sözü çıxarılmışdır, “balıq ehtiyatlarından” (hər iki halda) sözləri “balıq və digər su bioresurslarından” sözləri ilə, “qeyri-qanuni balıq ovuna” sözləri “balıq və digər su bioresurslarının qeyri-qanuni ovuna” sözləri ilə əvəz edilmişdir.
