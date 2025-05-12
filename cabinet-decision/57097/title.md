@@ -48,7 +48,7 @@ QAYDASI
 3.2.2. silah, döyüş sursatı, hərbi texnika və digər hərbi əmlak istehsal etmək üçün avadanlıq;
 3.2.3. silahların, döyüş sursatlarının, hərbi texnikanın və digər hərbi əmlakın hazırlanması məqsədilə istifadə olunan xammal, material və onların komponentləri;
 3.2.4. kəşfiyyat və əks-kəşfiyyat fəaliyyətinin təmin edilməsi üçün zəruri olan mallar, işlər və xidmətlər;
-3.2.5. hərbi qulluqçuların hərbi geyim forması, əşya əmlakı və ərzaq məhsulları;
+3.2.5. hərbi qulluqçuların hərbi geyim forması, əşya əmlakı və qida məhsulları;[^1]
 3.2.6. hərbi hissələrin, hərbi şəhərciklərin, hərbi infrastruktur obyektlərinin (bina və (və ya) qurğuların), habelə digər məxfi rejimli obyektlərin (bina və (və ya) qurğuların) layihələndirilməsi, tikintisi (inşası, cari və əsaslı təmiri, yenidən qurulması, bərpası), sökülməsi, o cümlədən tikinti meydançasının təşkili, zəruri konstruksiyaların qurulması, tamamlama və ya abadlıq işləri, müəllif nəzarəti, habelə bunlarla əlaqədar digər xidmətlər və işlər (qazma, geodeziya, mühəndis-axtarış, elmi-konstruktor, geoloji-kəşfiyyat, peykdən çəkiliş, seysmik, elmi tədqiqat işləri, əsas fondlara və vəsaitlərə xidmət göstərilməsi);
 3.2.7. müdafiə sənayesi obyektlərinin (silah, sursat, hərbi texnika və digər hərbi əmlakın istehsalı, təkmilləşdirilməsi, təmiri və utilizasiya üçün sahələrin) inşası, cari və əsaslı təmiri, yenidən qurulması, bərpası və sökülməsi;
 3.2.8. beynəlxalq və ölkə səviyyəli hərbi təlimlərin və hərbi yarışların təşkili ilə bağlı satın alınan mallar, işlər və xidmətlər;
@@ -149,7 +149,7 @@ Satınalan təşkilat satınalmaya başlamazdan əvvəl ehtimal olunan qiyməti 
 13.3.8. satınalma predmetinə təcili tələbat yarandıqda:
 13.3.8.1. tələbatın təcili olmasına gətirib çıxarmış halları qabaqcadan görmək qeyri-mümkün olarsa və ya bu hallar satın alan təşkilatın bilərəkdən gözləməsinin nəticəsi olmadıqda;
 13.3.8.2. təbii fəlakətlər, texnoloji qəzalar, epidemiyalar baş verdikdə və fövqəladə xarakter daşıyan digər hallarda bilavasitə insanların həyat və sağlamlığına vurulan ziyanın qarşısının təcili alınması məqsədilə;
-13.3.9. satınalma predmeti ərzaq məhsulları olduqda.[^1]
+13.3.9. satınalma predmeti qida məhsulları olduqda.[^2]
 13.4. Vahid mənbədən satınalma metodunun tətbiqi ilə bağlı satınalmaya cavabdeh və ya tələbatın zəruriliyinə dair vəsatət qaldıran struktur bölmələr tərəfindən satınalan təşkilatın rəhbərinə (Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin strukturuna daxil olan və ya tabeliyində olan müəssisələrə və qurumlara, eləcə də onların strukturuna daxil olan və ya tabeliyində olan müəssisələrə münasibətdə Azərbaycan Respublikasının müdafiə sənayesi nazirinə) müraciət edilir. Satınalan təşkilatın rəhbəri müraciəti qəbul və ya rədd edə bilər. Müraciət rədd edildikdə satınalma bu Qaydanın 13.2-ci bəndinin tələblərinə uyğun olaraq həyata keçirilir.
 13.5. Vahid mənbədən satınalma metodu tətbiq edildikdə satınalan təşkilat satınalma predmetinə dair tələblərini konkret təchizatçıya təqdim edərək satınalma müqaviləsini bağlayır.
 14. Satınalma müqaviləsinə dəyişiklik
@@ -316,6 +316,8 @@ Sıra №-si | Rəyin müəllifi | Məzmunu
 3.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 16 noyabr 2024-cü il tarixli 479 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2024-cü il, “Xalq” qəzeti, 22 noyabr 2024-cü il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1255)
+2. 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 504)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 16 noyabr 2024-cü il tarixli 479 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müdafiə və ya dövlət təhlükəsizlik ehtiyaclarının meyarları və onlarla bağlı satınalmaların keçirilməsi Qaydası”nın 13.3.8.2-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 13.3.9-cu yarımbənd əlavə edilmişdir.
+[^1]: 08 may 2025-ci il tarixli 154 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müdafiə və ya dövlət təhlükəsizlik ehtiyaclarının meyarları və onlarla bağlı satınalmaların keçirilməsi Qaydası”nın 3.2.5-ci və 13.3.9-cu yarımbəndlərində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^2]: 16 noyabr 2024-cü il tarixli 479 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müdafiə və ya dövlət təhlükəsizlik ehtiyaclarının meyarları və onlarla bağlı satınalmaların keçirilməsi Qaydası”nın 13.3.8.2-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 13.3.9-cu yarımbənd əlavə edilmişdir.
