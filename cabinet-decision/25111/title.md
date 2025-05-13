@@ -67,7 +67,7 @@ Q A Y D A S I
 6.3. Namizədə iş təklif olunmazdan əvvəl, həmin namizəd tərəfindən sadalanan əvvəlki iş yerlərindən, təhsil müəssisələrindən və s. aşağıda göstərilənlər barədə yazılı təsdiqləyici sənədlər alınmalıdır:
 6.3.1. sənədlərdə göstərilən tarixlərin düzgün olması barədə;
 6.3.2. onun peşəkarlığına hər hansı bir formada təsir edən və ya onun dürüst olmamasını göstərən məlumatların olmaması barədə.
-6.4. Namizədin əmək kitabçasında və digər sənədlərində hər-hansı bir qeyri-dəqiqlik aşkarlandığı və ya təqdim edilmiş həmin məlumatların az ehtimal olduğu halda, aşağıda qeyd olunanlar barədə sorğular edilir:
+6.4. Namizədin əmək kitabçasında və digər sənədlərində hər-hansı bir qeyri-dəqiqlik aşkarlandığı və ya təqdim edilmiş həmin məlumatların az ehtimal olduğu halda, aşağıda qeyd olunanlar barədə sorğular edilir: [^3]
 6.4.1. informasiyanı təsdiqləyə bilən şəxs haqqında məlumat;
 6.4.2. növündən asılı olmayaraq, digər təsdiqləyici sənədlər.
 7. Müsabiqə Komissiyası
@@ -137,9 +137,9 @@ Q A Y D A S I
 10.1. Aviasiya təhlükəsizliyinin keyfiyyətinə nəzarət tədbirlərini həyata keçirən personala hər hansı bir nəzarət tədbirinə dair hüququn verilməsi zamanı cinayət məsuliyyətinə cəlb edilmə halları da daxil olmaqla, həmin şəxsin şəxsiyyətinin və əmək fəaliyyətinin araşdırılması məqsədi ilə anket məlumatlarının toplanılması və yoxlanılması həyata keçirilir.
 10.2. Şəxsə dair məlumatların toplanılması və yoxlanılması RİNN yanında DMAA-nın sorğusu əsasında həyata keçirilir.
 10.3. Anket məlumatlarının yoxlanılması üçün aşağıdakılar nəzərdə tutulur:
-10.3.1. müvafiq sənədlərin yoxlanılması yolu ilə namizədin şəxsiyyətinin müəyyən edilməsi;[^3]
+10.3.1. müvafiq sənədlərin yoxlanılması yolu ilə namizədin şəxsiyyətinin müəyyən edilməsi;[^4]
 10.3.2. cinayət məsuliyyətinə cəlb olunması barədə məlumatların yoxlanılması;
-10.3.3. ən azı son 5 (beş) il müddətində əvvəlki əmək fəaliyyəti, təhsili və yaxud digər fəaliyyəti barədə məlumatların yoxlanılması.[^4]
+10.3.3. ən azı son 5 (beş) il müddətində əvvəlki əmək fəaliyyəti, təhsili və yaxud digər fəaliyyəti barədə məlumatların yoxlanılması.[^5]
 10.4. Anket məlumatlarının yoxlanılması namizədin keyfiyyətə nəzarət tədbirlərinə cəlb olunmasına və Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən olunmuş qaydada məxfi məlumatlarla işləməyə buraxılış verilməsinə qədər başa çatdırılmalıdır.
 11. Yoxlamaların aparılmasına cəlb edilən şəxslərin (auditorların) iş prinsipi
 11.1. Yoxlamaların aparılmasına cəlb edilən şəxs aşağıdakılara diqqət yetirməlidir:
@@ -181,10 +181,12 @@ Q A Y D A S I
 1. 21 yanvar 2019-cu il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 25 yanvar 2019-cu il, № 19, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 01, maddə 164)
 2. 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 4, maddə 396)
 3. 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 aprel 2022-ci il, № 72, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 386)
+4. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2019-cu il tarixli 20 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 2.1-ci bəndində “Dövlət Mülki Aviasiya Administrasiyası (bundan sonra – DMAA)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – NRYTN yanında DMAA)” sözləri ilə, 2.4-cü, 6.1-ci (birinci cümləsində), 7.1-ci (birinci və ikinci cümlələrində), 7.3-cü, 10.2-ci, 13.2-ci, 13.4-cü, 13.5-ci və 13.6-cı (birinci cümləsində) bəndlərində və 12.1.1-ci yarımbəndində ismin müvafiq hallarında “DMAA” abreviaturası ismin müvafiq hallarında “NRYTN yanında DMAA” sözləri ilə əvəz edil edilmişdir.
     4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 2.1-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – NRYTN yanında DMAA)” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – RİNN yanında DMAA)” sözləri ilə əvəz edilmişdir.
 [^2]: 4 aprel 2022-ci il tarixli 136 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 2.4-cü, 6.1-ci bəndlərində (birinci cümlədə), 7.1-ci bəndində (birinci və ikinci cümlələrdə), 7.3-cü, 10.2-ci, 13.2-ci, 13.4-cü, 13.5-ci və 13.6-cı (birinci cümlədə) bəndlərində və 12.1.1-ci yarımbəndində “NRYTN” akronimi “RİNN” akronimi ilə əvəz edilmişdir.
-[^3]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.1-ci yarımbəndində “şəxsiyyəti təsdiq edən” sözləri “müvafiq” sözü ilə əvəz edilmişdir.
-[^4]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.3-cü yarımbəndinə “əmək” sözündən əvvəl “əvvəlki” sözü əlavə edilmişdir.
+[^3]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 6.4-cü bəndindən “əmək kitabçasında və digər” sözləri və “həmin” sözü çıxarılmışdır.
+[^4]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.1-ci yarımbəndində “şəxsiyyəti təsdiq edən” sözləri “müvafiq” sözü ilə əvəz edilmişdir.
+[^5]: 12 aprel 2021-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nın 10.3.3-cü yarımbəndinə “əmək” sözündən əvvəl “əvvəlki” sözü əlavə edilmişdir.

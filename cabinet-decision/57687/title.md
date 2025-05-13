@@ -1,3 +1,4 @@
+y lang=AZ-LATIN link="#0563C1" vlink="#954F72" style='tab-interval:35.4pt'>
 “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -37,7 +38,7 @@ QAYDASI
 4.1. Bu Qaydanın 3.1-ci bəndinə uyğun olaraq sosial ödənişlərin proaktiv təyinatının aparılması mümkün olmadığı hallarda sosial ödənişlərin təyinatı (bu Qaydanın 1.2-ci bəndi nəzərə alınmaqla) onları almaq hüququ olan şəxslərin (18 yaşınadək uşaqlara, habelə məhkəmə tərəfindən fəaliyyət qabiliyyəti olmayan və ya məhdud fəaliyyət qabiliyyətli hesab edilən şəxslərə münasibətdə onların valideynlərindən birinin və ya digər qanuni nümayəndələrinin (övladlığa götürənin, qəyyumun (və ya himayəçinin)) həmin hüququn yarandığı tarixdən sonra yaşayış yeri üzrə Fondun yerli qurumuna (bundan sonra – Qurum) və ya Nazirliyin tabeliyində Dayanıqlı və Operativ Sosial Təminat Agentliyinin “DOST” mərkəzlərinə (bundan sonra – “DOST” mərkəzi) bu Qaydanın 1 nömrəli əlavəsi ilə müəyyən edilmiş formada yazılı, o cümlədən elektron müraciəti, habelə şəhid ailəsi üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərinə qeyd edilən formada yazılı müraciəti əsasında Fond tərəfindən aparılır. Sosial ödənişlərin müraciət əsasında təyin edilməsi üçün sosial ödəniş almaq hüququ olan şəxsin şəxsiyyət vəsiqəsinin surəti (“Sosial müavinətlər haqqında” Azərbaycan Respublikası Qanununun 3.2-ci maddəsinə əsasən sosial müavinətlərin təyin edilməsi üçün müraciət etmiş əcnəbilərə və vətəndaşlığı olmayan şəxslərə münasibətdə isə Azərbaycan Respublikasının ərazisində daimi yaşayış hüququ verən icazə vəsiqəsinin surəti) və aşağıdakı aidiyyəti sənədlərin və ya onların surətinin (bu Qaydanın 4.4-cü bəndinin tələbi nəzərə alınmaqla) təqdim edilməsi tələb olunur:
 4.1.1. dövlət qulluqçularına ömürlük müavinətin təyin edilməsi üçün:
 4.1.1.1. dövlət qulluqçusunun dövlət məvacibi barədə dövlət orqanının arayışı;
-4.1.1.2. əmək kitabçasının surəti və ya əmək kitabçasından çıxarış;
+4.1.1.2. MEİS-in “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda, eləcə də 2014-cü il iyulun 1-dək xitam verilmiş əmək müqavilələrinə münasibətdə isə əmək kitabçasının surəti;[^1]
 4.1.2. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı olan (uşaqların səkkiz yaşınadək sağ olması şərtilə) qadınlara yaş həddi 5 il azaldılmaqla yaşa görə müavinətin təyin edilməsi üçün:
 4.1.2.1. uşaqların doğum haqqında şəhadətnamələrinin və şəxsiyyət vəsiqələrinin surəti (uşaq vəfat etdikdə uşağın ölüm haqqında şəhadətnaməsinin surəti);
 4.1.2.2. uşağın (uşaqların) övladlığa götürülməsi haqqında məhkəmənin qanuni qüvvəyə minmiş qətnaməsinin surəti;
@@ -164,7 +165,7 @@ QAYDASI
 8.2.1. MEİS-də:
 8.2.1.1. əmək pensiyası alan şəxslər barədə məlumat;
 8.2.1.2. şəxsin əlillik müddətinin bitməsi barədə məlumat;
-8.2.1.3. əmək müqaviləsi bildirişi üzrə məlumat;
+8.2.1.3. əmək müqaviləsi bildirişi üzrə məlumat; [^2]
 8.2.2. Azərbaycan Respublikası Ədliyyə Nazirliyinin “Vətəndaşlıq vəziyyəti aktları” avtomatlaşdırılmış qeydiyyat informasiya sistemində:
 8.2.2.1. sosial ödəniş alan şəxsin ölüm haqqında şəhadətnaməsi;
 8.2.2.2. şəhidin, o cümlədən vəfat etmiş Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” və ya “Azərbaycanın Milli Qəhrəmanı” adı verilmiş şəxsin dul arvadının (ərinin) yeni nikaha daxil olması haqqında şəhadətnamə;
@@ -333,3 +334,11 @@ Aşağıdakı sənədlərin 5 (beş) iş günü müddətində kağız daşıyıc
 2. ____________________________________________________
 3. ____________________________________________________
 Əlaqə üçün – 142 çağrı mərkəzi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 4.1.1.2-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.1.1.2. əmək kitabçasının surəti və ya əmək kitabçasından çıxarış;
+[^2]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 8.2.1.3-cü yarımbəndindən “bildirişi” sözü çıxarılmışdır.

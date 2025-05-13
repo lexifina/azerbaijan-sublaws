@@ -1,4 +1,3 @@
-y lang=RU link=blue vlink=blue style='tab-interval:35.4pt'>
 “Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının 1.1.7-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -10,14 +9,14 @@ Bakı şəhəri, 16 sentyabr 2019-cu il
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 16 sentyabr tarixli 411 nömrəli Qərarı ilə təsdiq edilmişdir.
 Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması
 1. Ümumi müddəalar
-1.1. “Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması” (bundan sonra - Qayda) “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun (bundan sonra - Qanun) 18.3-cü maddəsinə uyğun olaraq hazırlanmışdır və yeni iş yeri və ya boşalan iş yeri barədə məlumatların Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra - Nazirlik) Mərkəzləşdirilmiş Elektron İnformasiya Sisteminin (bundan sonra - MEİS) “Məşğulluq” altsisteminə (bundan sonra - MAS) daxil edilməsi qaydasını və formasını müəyyən edir.
+1.1. “Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması” (bundan sonra - Qayda) “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun (bundan sonra - Qanun) 18.3-cü maddəsinə uyğun olaraq hazırlanmışdır və yeni iş yeri və ya boşalan iş yeri barədə məlumatların Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra - Nazirlik) Mərkəzləşdirilmiş elektron informasiya sisteminin (bundan sonra - MEİS) “Əmək və məşğulluq” altsisteminə (bundan sonra - ƏMAS) daxil edilməsi qaydasını və formasını müəyyən edir. [^2]
 1.2. Bu Qaydada istifadə olunan əsas anlayışlar Azərbaycan Respublikasının Əmək Məcəlləsi, “Məşğulluq haqqında” və “İşsizlikdən sığorta haqqında” qanunları ilə müəyyənləşdirilmiş mənaları ifadə edir.
-2. Yeni iş yeri və ya boşalan iş yeri barədə məlumatların əldə olunması və MAS-a daxil edilməsi
-2.1. İşəgötürənlər yeni iş yeri yarandığı və ya iş yeri boşaldığı gündən ən geci 5 (beş) iş günü müddətində əməkhaqqı göstərilməklə bu barədə məlumatı “Elektron hökumət” və ya Nazirliyin “e-sosial” internet portallarından istifadə etməklə MAS-da formalaşdırılmış “Vakansiya Bankı”na daxil edirlər.
-2.2. Qanunun 7.2-ci maddəsinə əsasən MAS işəgötürənlərin əmək müqaviləsi bildirişi və vakansiya bankının məlumatları əsasında hər bir işəgötürən üzrə ştat vahidlərinə dair cədvəl yaradır.
+2. Yeni iş yeri və ya boşalan iş yeri barədə məlumatların əldə olunması və ƏMAS-a daxil edilməsi[^3]
+2.1. İşəgötürənlər yeni iş yeri yarandığı və ya iş yeri boşaldığı gündən ən geci 5 (beş) iş günü müddətində əməkhaqqı göstərilməklə bu barədə məlumatı “Elektron hökumət” və ya Nazirliyin “e-sosial” internet portallarından istifadə etməklə ƏMAS-da formalaşdırılmış “Vakansiya Bankı”na daxil edirlər.
+2.2. Qanunun 7.2-ci maddəsinə əsasən ƏMAS işəgötürənlərin Azərbaycan Respublikasının Əmək Məcəlləsinə uyğun olaraq həmin sistemə daxil etdikləri ştat vahidləri əsasında hər bir işəgötürən üzrə ştat vahidlərinə dair cədvəl yaradır. [^4]
 2.3. İşəgötürənlər boş olan iş yerlərini ləğv etdikdə, ştat vahidlərinə dair cədvəldə nəzərə alınması məqsədilə Nazirliyə bu barədə 5 (beş) iş günü müddətində rəsmi məlumat verməlidirlər.
-2.4. Bu Qaydanın 2.3-cü bəndində göstərilən müddətdə məlumatlar Nazirliyə təqdim edilmədiyi halda, həmin iş yeri MAS tərəfindən vakansiya bankına daxil edilir.
-2.5. İşəgötürənlər yeni iş yeri və ya boşalan iş yeri barədə məlumatları MAS-a bu Qaydanın 1 nömrəli əlavəsinə uyğun daxil edirlər.
+2.4. Bu Qaydanın 2.3-cü bəndində göstərilən müddətdə məlumatlar Nazirliyə təqdim edilmədiyi halda, həmin iş yeri ƏMAS tərəfindən vakansiya bankına daxil edilir.
+2.5. İşəgötürənlər yeni iş yeri və ya boşalan iş yeri barədə məlumatları ƏMAS-a bu Qaydanın 1 nömrəli əlavəsinə uyğun daxil edirlər.
 “Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması”na Əlavə
 Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi forması
 1 | 2 | 3
@@ -68,6 +67,10 @@ T ev təsərrüfatlarının fəaliyyəti; fərdi istehlak üçün ev təsərrüf
 U toxunulmazlıq hüququ olan təşkilatların fəaliyyəti
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 16 mart 2024-cü il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 314)
+2. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 mart 2024-cü il tarixli 137 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
+[^2]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması”nın 1.1-ci bəndində “Elektron İnformasiya Sisteminin (bundan sonra - MEİS) “Məşğulluq” altsisteminə (bundan sonra - MAS)” sözləri “elektron informasiya sisteminin (bundan sonra - MEİS) “Əmək və məşğulluq” altsisteminə (bundan sonra - ƏMAS)” sözləri ilə əvəz edilmişdir.
+[^3]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması”nın 2-ci hissəsinin adında, 2.1-ci, 2.4-cü və 2.5-ci bəndlərində ismin müvafiq hallarında “MAS” akronimi ismin müvafiq hallarında “ƏMAS” akronimi ilə əvəz edilmişdir.
+[^4]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yeni iş yeri və ya boşalan iş yeri barədə məlumatların elektron informasiya sisteminə daxil edilməsi Qaydası və Forması”nın 2.2-ci bəndində “MAS” akronimi “ƏMAS” akronimi ilə, “əmək müqaviləsi bildirişi və vakansiya bankının məlumatları” sözləri “Azərbaycan Respublikasının Əmək Məcəlləsinə uyğun olaraq həmin sistemə daxil etdikləri ştat vahidləri” sözləri ilə əvəz edilmişdir.

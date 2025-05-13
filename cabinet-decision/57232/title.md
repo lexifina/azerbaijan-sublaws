@@ -43,7 +43,7 @@ QAYDASI
 2.5.1. şəxsiyyəti təsdiq edən sənədin surəti;
 2.5.2. təhsil haqqında dövlət sənədinin surəti (olduğu halda);
 2.5.3. sağlamlıq haqqında tibbi arayış (qanunvericiliklə müəyyən edilmiş qaydada nəqliyyatla bilavasitə əlaqədar olan işlərdə çalışan işçinin işə yararlılığının müəyyən edilməsi üçün aparılan tibbi müayinəyə uyğun);
-2.5.4. əmək kitabçasının təsdiq edilmiş surəti (olduğu halda);
+2.5.4. ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sisteminin “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda, eləcə də 2014-cü il iyulun 1-dək xitam verilmiş əmək müqavilələrinə münasibətdə isə əmək kitabçasının surəti;[^1]
 2.5.5. qanunvericiliklə müəyyən edilmiş qaydada verilmiş məhkumluq barədə arayış;
 2.5.6. dəmiryol nəqliyyatı vasitəsinin sürücüsü peşəsində çalışdıqda bu Qaydanın 2.4.4-cü yarımbəndinə əsasən məhdudiyyətin olmaması barədə həmin müəssisənin arayışı.
 2.6. Bu Qaydanın 2.5-ci bəndində nəzərdə tutulan ərizə kağız daşıyıcıda bilavasitə və ya “Elektron imza və elektron sənəd haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq elektron qaydada təqdim oluna bilər.
@@ -226,3 +226,10 @@ təcrübi bacarıqların qiymətləndirilməsi (hər tapşırıq üzrə) | təcr
 1.
 2.
 Komissiyanın sədri: ____________________________ (imza) Komissiyanın üzvləri: ____________________________ (imza) ____________________________ (imza) ____________________________ (imza) ____________________________ (imza)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı vasitələrini idarə etmək hüququnun verilməsi üçün ixtisas imtahanının təşkili və keçirilməsi Qaydası”nın 2.5.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.5.4. əmək kitabçasının təsdiq edilmiş surəti (olduğu halda);

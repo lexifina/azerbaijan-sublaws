@@ -16,7 +16,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 9-2. Müəyyən edilsin ki, bu Qərarın 9-1-ci hissəsində nəzərdə tutulan artım əmsalları özəl sektorda fəaliyyət göstərən işəgötürənlər tərəfindən könüllü şəkildə kollektiv müqavilədə, kollektiv müqavilənin bağlanmadığı hallarda isə əmək müqaviləsində nəzərdə tutulmaqla tətbiq edilir.”;
 3.5. 10-cu hissədə “bəndlərində” sözü “hissələrində” sözü ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 16 avqust tarixli 212 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2013, № 8, maddə 1011; 2014, № 12, maddə 1667; 2016, № 9, maddə 1585; 2019, № 3, maddə 533; 2021, № 3, maddə 273) ilə təsdiq edilmiş “Azərbaycan Respublikasının büdcədən maliyyələşdirilən meliorasiya və su təsərrüfatı işçilərinin əməyinin ödənilməsi sistemi, növləri və məbləği”nin 2.1-ci bəndinə “işçilərin” sözündən sonra “və Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində işləyən mütəxəssislərin” sözləri əlavə edilsin.
-5. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 6 iyun tarixli 183 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 738; 2015, № 5, maddə 651, № 6, maddə 780; 2019, № 4, maddə 782, № 7, maddə 1330; 2021, № 9, maddə 1060; 2022, № 10, maddə 1216) ilə təsdiq edilmiş “Əmək müqaviləsi bildirişinin forması və onun elektron informasiya sisteminə daxil edilməsi qaydaları, əmək müqaviləsi bildirişinin qeydiyyata alınması ilə bağlı işəgötürənə və Azərbaycan Respublikasının Vergilər Nazirliyinə göndərilən məlumat forması, habelə qeydiyyata alınmış əmək müqaviləsi bildirişinin məlumatlarını real vaxt rejimində əldə etməklə bağlı Qaydalar”da aşağıdakı dəyişikliklər edilsin:
+5. Azərbaycan Respublikası Nazirlər Kabinetinin 2014-cü il 6 iyun tarixli 183 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 738; 2015, № 5, maddə 651, № 6, maddə 780; 2019, № 4, maddə 782, № 7, maddə 1330; 2021, № 9, maddə 1060; 2022, № 10, maddə 1216) ilə təsdiq edilmiş “Əmək müqaviləsi bildirişinin forması və onun elektron informasiya sisteminə daxil edilməsi qaydaları, əmək müqaviləsi bildirişinin qeydiyyata alınması ilə bağlı işəgötürənə və Azərbaycan Respublikasının Vergilər Nazirliyinə göndərilən məlumat forması, habelə qeydiyyata alınmış əmək müqaviləsi bildirişinin məlumatlarını real vaxt rejimində əldə etməklə bağlı Qaydalar”da aşağıdakı dəyişikliklər edilsin: [^1]
 5.1. 4.1.2.4-cü yarımbənddə “ünvanı” sözü “və faktiki fəaliyyət göstərdiyi ünvanları” sözləri ilə əvəz edilsin;
 5.2. 4.3.5-ci yarımbəndə “iş yerinin adı” sözlərindən sonra “və işçinin faktiki fəaliyyət göstərdiyi ünvan” sözləri əlavə edilsin.
 6. Bu Qərarın 3.1-ci, 3.4-cü bəndləri, 4-cü və 5-ci hissələri 2023-cü il yanvarın 1-dən tətbiq edilir və 2028-ci il yanvarın 1-dək qüvvədədir.
@@ -24,3 +24,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 iyun 2023-cü il
 № 182
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.

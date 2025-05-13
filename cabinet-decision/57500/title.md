@@ -25,7 +25,7 @@ QAYDASI
 2.8. Nazirlik tərəfindən VSİS-nin müvafiq altsistemi vasitəsilə namizədin təqdim etdiyi sənədlərin düzgünlüyü qeydiyyat üçün nəzərdə tutulan müddətin bitdiyi tarixdən 5 (beş) iş günü müddətində avtomatlaşdırılmış qaydada yoxlanılır. Sənədlərin avtomatlaşdırılmış qaydada yoxlanması müsbət nəticələndikdə elektron poçt və (və ya) şəxsi kabineti vasitəsilə müsahibəyə buraxılması barədə namizədə, vakansiyanın aid olduğu tibb müəssisəsinə və tibb müəssisəsinin tabe olduğu quruma məlumat verilir. Təqdim edilmiş sənədlərdə aradan qaldırılması mümkün olan çatışmazlıqlar aşkar edildikdə, bu barədə ərizəçiyə 1 (bir) iş günündən gec olmayaraq məlumat verilir və ya göndərilir. Ərizəçi həmin çatışmazlıqlar barədə məlumatı aldığı gündən ən geci 5 (beş) iş günü müddətində aradan qaldırmalıdır. Yoxlama nəticəsində uyğunsuzluq aşkarlandıqda bu hal aktla rəsmiləşdirilir, buna əsasən namizədin müsahibəyə buraxılmaması barədə ona sistem üzərindən (şəxsi kabineti) və (və ya) elektron poçt vasitəsilə məlumat verilir.
 2.9. VSİS vasitəsilə əldə olunması mümkün olan sənədlər istisna olmaqla işə qəbul olunmaq üçün tələb olunan sənədlər aşağıdakılardır:
 2.9.1. xarici ölkələrdə təhsil alan namizədlərə münasibətdə onların xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınmasına dair sənədinin və elmi dərəcəsinin olduğunu təsdiq edən sənədin (olduğu halda) surəti;
-2.9.2. əmək kitabçasının notariat qaydasında və ya işəgötürən tərəfindən təsdiq edilmiş surəti (ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla);
+2.9.2. ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sisteminin “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda, eləcə də 2014-cü il iyulun 1-dək xitam verilmiş əmək müqavilələrinə münasibətdə isə əmək kitabçasının notariat qaydasında və ya işəgötürən tərəfindən təsdiq edilmiş surəti;[^1]
 2.9.3. ixtisas dərəcəsinin verilməsi barədə sənədin surəti;
 2.9.4. ixtisası və əmək funksiyası ilə bağlı əlavə təhsili barədə müvafiq sertifikatlar (şəhadətnamələr) olduğu halda.
 2.10. İşə qəbul olunmaq üçün tələb olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət qurumundan əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar namizəddən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi namizədin razılığı ilə sorğu əsasında müvafiq dövlət qurumundan tələb olunur və ya namizəd tərəfindən təmin edilir.
@@ -104,3 +104,10 @@ __________________________________________________________________
 __________________________________________________________________ | imza
 İşə qəbul komissiyası üzvünün soyadı, adı, atasının adı
  |  | “___” _____________ 20 __ il
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət səhiyyə sisteminə daxil olan tibb müəssisələrinə tibb işçilərinin işə qəbulu Qaydası”nın 2.9.2-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.9.2. əmək kitabçasının notariat qaydasında və ya işəgötürən tərəfindən təsdiq edilmiş surəti (ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla);

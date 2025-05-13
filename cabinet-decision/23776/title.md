@@ -43,7 +43,7 @@ Gənclərin kadr potensialı barəsində məlumat bankı haqqında
 3.4.3. ali təhsil haqqında sənədin notarial qaydada təsdiq edilmiş surəti və "Tələbə-məzun" dövlət elektron məlumat sistemindən çıxarış;
 3.4.4. əlavə təhsil haqqında sənədin notarial qaydada təsdiq edilmiş surəti;
 3.4.5. xarici dili bilmək haqqında müvafiq təsdiqedici sənədin notarial qaydada təsdiq edilmiş surəti;
-3.4.6. əmək kitabçasının notarial qaydada təsdiq olunmuş surəti;
+3.4.6. Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sisteminin “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda isə əmək kitabçasının notarial qaydada təsdiq olunmuş surəti; [^1]
 3.4.7. tərcümeyi-hal;
 3.4.8. kadrlar uçotunun şəxsi vərəqi;
 3.4.9. xasiyyətnamə əlavə olunmaqla, ən azı iki şəxs tərəfindən verilən zəmanət məktubları;
@@ -80,3 +80,8 @@ Gənclərin kadr potensialı barəsində məlumat bankı haqqında
 5.4.4. məhkəmə tərəfindən şəxs xəbərsiz itkin düşmüş hesab edildikdə və ya ölmüş elan edildikdə.
 6. Məlumat Bankından istifadə
 6.1. Məlumat Bankı məlumat xarakteri daşıyan, vakant vəzifələrin qanunvericiliklə müəyyən edilmiş qaydada tutulması məqsədi ilə dövlət qurumları tərəfindən istifadə üçün açıq informasiya resursudur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Gənclərin kadr potensialı barəsində məlumat bankı haqqında Əsasnamə”nin 3.4.6-cı yarımbəndinə “əmək kitabçasının” sözlərindən əvvəl “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sisteminin “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda isə” sözləri əlavə edilmişdir.
