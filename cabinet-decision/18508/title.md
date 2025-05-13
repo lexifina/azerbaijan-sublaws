@@ -1,9 +1,9 @@
 Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişikliklər və əlavələr edilməsi barədə
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "Azərbaycan Respublikasının Əmək Məcəlləsinə dəyişikliklər və əlavələr edilməsi haqqında" Azərbaycan Respublikasının 2009-cu il 24 fevral tarixli 771-IIIQD nömrəli Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 14 may tarixli 266 nömrəli Sərəncamının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 9 yanvar tarixli 6 nömrəli qərarına əlavə - "Əqli və ya fiziki inkişafında qüsurlar olan uşaqlar üçün xüsusi internat məktəblərin rəhbər işçiləri, inzibati-təsərrüfat, tədris-yardımçı və xidmət işçiləri heyətinin Nümunəvi Ştatları"nın "Qeydlər:" hissəsinin 2-ci bəndinin birinci abzasında "İstirahət və iş günü hesab edilməyən bayram günləri" sözləri "İstirahət, səsvermə, iş günü hesab edilməyən bayram günləri və ümumxalq hüzn günü" sözləri ilə əvəz edilsin.
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 may tarixli 59 nömrəli qərarı ilə təsdiq edilmiş 1 nömrəli əlavə - "Azərbaycan Respublikası ibtidai, əsas, orta ümumtəhsil məktəblərinin, liseylərin və gimnaziyaların rəhbər işçilərinin, inzibati-təsərrüfat, tədris-yardımçı və xidmət işçiləri heyətinin nümunəvi ştatları"nın "Qeydlər" hissəsinin 13-cü bəndində "istirahət və iş günü hesab edilməyən bayram günləri" sözləri "istirahət, səsvermə, iş günü hesab edilməyən bayram günləri və ümumxalq hüzn günü" sözləri ilə əvəz edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarı ilə təsdiq edilmiş "İşçilərin əmək kitabçasının forması və onun tərtibi Qaydaları"na aşağıdakı məzmunda 3.2.c. bəndi əlavə edilsin:
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarı ilə təsdiq edilmiş "İşçilərin əmək kitabçasının forması və onun tərtibi Qaydaları"na aşağıdakı məzmunda 3.2.c. bəndi əlavə edilsin:[^1]
 3.2.c. "Əvəzçilik üzrə əmək fəaliyyəti haqqında əmək kitabçasında qeydlər əvəzçilik üzrə əmək müqaviləsinin surəti əsasında işçinin arzusu ilə əsas iş yerində aparılır.".
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 5 dekabr tarixli 135 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1997-ci il, № 6, maddə 544; 2001-ci il, № 1, maddə 70, № 3, maddə 214; 2002-ci il, № 2, maddə 100; 2007-ci il, № 2, maddə 185, № 8, maddə 847; 2008-ci il, № 2, maddələr 123, 130) ilə təsdiq edilmiş "Xroniki alkoqoliklərin və narkomanların ixtisaslaşdırılmış tibb müəssisələrində saxlanması rejimi, normativləri və müalicəsi haqqında Əsasnamə"də aşağıdakı dəyişikliklər edilsin:
 4.1. 3.3-cü bəndin birinci abzasında "bayram günləri" sözləri "səsvermə, iş günü hesab edilməyən bayram günləri və ümumxalq hüzn günü" sözləri ilə, ikinci abzasında "Bazar və iş günü hesab edilməyən bayram günləri" sözləri "İstirahət, səsvermə, iş günü hesab edilməyən bayram günləri və ümumxalq hüzn günü" sözləri ilə əvəz edilsin;
@@ -36,3 +36,8 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 19 oktyabr 2009-cu il
 № 168
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 506)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

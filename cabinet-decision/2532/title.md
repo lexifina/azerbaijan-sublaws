@@ -1,8 +1,8 @@
 “İşçilərin əmək kitabçasının forması və onun tərtibi qaydaları”nın təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarına əlavələr edilməsi və bəzi qərarlarının və sərəncamlarının qüvvədən düşmüş hesab edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2001-ci il 9 avqust tarixli 549 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarı ilə təsdiq edilmiş “İşçilərin əmək kitabçasının forması və onun tərtibi qaydaları”na aşağıdakı əlavələr edilsin: [^1]
-a) 3.1-ci bəndində “işəgötürən” sözündən sonra “və ya qanunvericiliklə müəyyən edilmiş hallarda Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin yerli orqanları” sözləri əlavə edilsin;
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarı ilə təsdiq edilmiş “İşçilərin əmək kitabçasının forması və onun tərtibi qaydaları”na aşağıdakı əlavələr edilsin:[^1]
+a) 3.1-ci bəndində “işəgötürən” sözündən sonra “və ya qanunvericiliklə müəyyən edilmiş hallarda Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin yerli orqanları” sözləri əlavə edilsin;[^2]
 b) aşağıdakı redaksiyada yeni 3.2a bəndi əlavə edilsin:
 “3.2a Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin yerli orqanları tərəfindən əmək kitabçasında aşağıdakı qeydlər aparılır:
 “İş haqqında məlumat” bölməsinin 3-cü qrafasında başlıq formasında Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin yerli orqanının tam adı yazılır, 1-ci qrafada daxil edilən yazılışın sıra nömrəsi, 2-ci qrafada isə Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin yerli orqanlarının göndərişi ilə təqaüd almaqla peşə hazırlığı, yenidən hazırlıq keçənlər və ixtisasını artıranlar üçün təhsilin başlanması və başa çatdırılması tarixi (gün, ay, il) göstərilməklə, işsizlik müavinətləri alanlar üçün isə işsizlik müavinətinin ödənilməsinin başlanması, dayandırılması və başa çatdırılması tarixi (gün, ay, il) göstərilməklə, 4-cü qrafada isə bu qeydləri aparmağa əsas verən müvafiq qərara (tarixi və nömrəsi göstərilməklə) uyğun yazılar aparılır.
@@ -14,11 +14,8 @@ b) aşağıdakı redaksiyada yeni 3.2a bəndi əlavə edilsin:
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 27 noyabr 2001-ci il
 № 189
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2001-ci il 27 noyabr tarixli 189 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşmüş
-hesab edilən bəzi qərarlarının və sərəncamlarının
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 27 noyabr tarixli 189 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşmüş hesab edilən bəzi qərarlarının və sərəncamlarının
 Sİyahısı
 1. “Mütəşəkkil surətdə fəhlə toplanması qaydası haqqında” SSRİ Nazirlər Sovetinin 1953-cü il 6 may tarixli 1206 nömrəli qərarının həyata keçirilməsi barəsində” Azərbaycan SSR Nazirlər Sovetinin 1953-cü il 4 iyun tarixli 508 nömrəli qərarının 4-cü və 5-ci bəndləri.
 2. “Ehtiyata buraxılan hərbi qulluqçuların ölkənin ən vacib müəssisə və tikintilərinə göndərilməsi qaydası haqqında” Azərbaycan SSR Nazirlər Sovetinin 1964-cü il 18 may tarixli 313 nömrəli qərarı.
@@ -39,6 +36,8 @@ Sİyahısı
 17. Azərbaycan SSR Nazirlər Kabinetinin 1993-cü il 20 sentyabr tarixli 472 nömrəli sərəncamı.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 10 may 2011-ci il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011-ci il, № 5, maddə 449)
+2. 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 506)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 10 may 2011-ci il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “a” bəndində, “b” bəndinin ikinci abzasında, üçüncü abzasında hər iki halda, dördüncü abzasında və “s” yarımbəndinin ikinci abzasında “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Baş Məşğulluq İdarəsinin” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin” sözləri ilə əvəz edilmişdir.
+[^1]: 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissə ləğv edilmişdir.
+[^2]: 10 may 2011-ci il tarixli 76 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissəsinin “a” bəndində, “b” bəndinin ikinci abzasında, üçüncü abzasında hər iki halda, dördüncü abzasında və “s” yarımbəndinin ikinci abzasında “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Baş Məşğulluq İdarəsinin” sözləri “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin” sözləri ilə əvəz edilmişdir.

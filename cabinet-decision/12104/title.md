@@ -11,7 +11,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 4. “Azərbaycan Respublikası hərbi qulluqçularının və hərbi mükəlləfiyyətlilərinin sosial müdafiəsinin gücləndirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 17 fevral tarixli 67 nömrəli qərarının 4-cü bəndinin birinci abzasından “, eləcə də himayəsində olanların hər birinə 23 yaşınadək əyani oxuyan tələbə və şagirdlər də daxil olmaqla 7000 manat miqdarında” sözləri çıxarılsın və ikinci abzası aşağıdakı redaksiyada verilsin:
 “Müddətli xidmət hərbi qulluqçularının 16 yaşadək (ümumtəhsil müəssisələrində əyani təhsil alanlar üçün 18 yaşadək) uşaqlarına qanunvericiliklə nəzərdə tutulmuş miqdarda sosial müavinət verilir.”.
 5. “Azərbaycan Respublikasında əməyin ödənilməsi qaydası haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 may tarixli 60 nömrəli qərarının 10-cu bəndinin üçüncü abzasında “, eləcə də himayəsində olanların hər birinə 23 yaşınadək əyani oxuyan tələbə və şagirdlər də daxil olmaqla 7000 manat miqdarında” sözləri və dördüncü abzası çıxarılsın.
-6. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarı ilə təsdiq edilmiş “İşçilərin əmək kitabçasının forması və onun tərtibi qaydaları”nın 4.2-ci bəndində “rayon (şəhər) Əhalinin Sosial Müdafiəsi Mərkəzləri” sözləri “pensiya təyin edən orqanları” sözləri ilə əvəz edilsin.
+6. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarı ilə təsdiq edilmiş “İşçilərin əmək kitabçasının forması və onun tərtibi qaydaları”nın 4.2-ci bəndində “rayon (şəhər) Əhalinin Sosial Müdafiəsi Mərkəzləri” sözləri “pensiya təyin edən orqanları” sözləri ilə əvəz edilsin.[^1]
 7. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 19 avqust tarixli 93 nömrəli qərarı ilə təsdiq edilmiş “Tibbi-sosial ekspert komissiyaları haqqında Əsasnamə”yə aşağıdakı dəyişikliklər edilsin:
 2.9-cu bənddə “əhalinin sosial müdafiəsi mərkəzinin” sözləri “sosial müavinət və pensiya təyin edən orqanlarının” sözləri ilə əvəz edilsin;
 4.6-cı bənddə “sosial pensiya” sözləri “sosial müavinət” sözləri ilə əvəz edilsin;
@@ -29,9 +29,7 @@ ikinci abzası çıxarılsın;
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 13 sentyabr 2006-cı il
 № 204
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2006-cı il 13 sentyabr tarixli 204 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 13 sentyabr tarixli 204 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşmüş hesab edilən bəzi qərarlarının
 S İ YA H I S I
 1. “Fəhlə və qulluqçu qadınlara hamiləlik və doğum müavinətləri təyin etmək və məzuniyyət vaxtı xəstələnmiş fəhlə və qulluqçulara iş qabiliyyətini müvəqqəti itirdiyinə görə müavinət vermək qaydası haqqında” Azərbaycan SSR Nazirlər Sovetinin 1956-cı il 27 dekabr tarixli 697 nömrəli qərarının 2- ci bəndinin ikinci abzası.
@@ -79,3 +77,8 @@ SSR Nazirlər Sovetinin 1981-ci il 6 oktyabr tarixli 442 nömrəli qərarının 
 40. “Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 18 yanvar tarixli 13 nömrəli “Əhalinin aztəminatlı təbəqələri üçün əlavə pul kompensasiyalarının təyin edilməsi haqqında” qərarında dəyişikliklər edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 1 fevral tarixli 21 nömrəli qərarı.
 41. “Yetim və valideyn himayəsindən məhrum uşaqları qəyyumluğa (himayəyə) götürmüş şəxslərə pul müavinəti ödənilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 2 fevral tarixli 22 nömrəli qərarı.
 42. “Əhalinin aztəminatlı təbəqələri üçün əlavə pul kompensasiyalarının artırılması haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 5 may tarixli 105 nömrəli qərarı.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 506)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-cı bənd ləğv edilmişdir.
