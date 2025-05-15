@@ -4,7 +4,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 21 iyun tarixli 103 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1999-cu il, № 6, maddə 381; 2002-ci il, № 11, maddə 675; 2004-cü il, № 9, maddə 750, № 12, maddə 1077; 2006-cı il, № 9, maddə 822; 2007-ci il, № 2, maddə 185) ilə təsdiq edilmiş “Qaz təchizatında mühafizə zonaları və təhlükəsizlik tədbirləri qaydaları”nın 1.5-ci bəndinin birinci abzasında və 7.11-ci bəndində “üzrə işlər” sözlərindən sonra “Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi ilə razılaşdırılaraq” sözləri əlavə edilsin.
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 28 fevral tarixli 27 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 2, maddə 123; 2005-ci il, № 11, maddə 1061; 2006-cı il, № 9, maddə 822; Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 8 fevral tarixli 35 nömrəli, 22 fevral tarixli 50 nömrəli qərarları) ilə təsdiq edilmiş “İstehsalatda baş verən bədbəxt hadisələrin təhqiqi və uçota alınması Qaydaları”nın 2-ci bölməsinə aşağıdakı məzmunda 2.1.1-ci yarımbənd əlavə edilsin:
 “2.1.1. Təhlükə potensiallı obyektlərdə və dağ-mədən sahələrində baş vermiş qəza və bədbəxt hadisə faktı üzrə texniki təhqiqatın aparılması üçün xüsusi komissiya Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi tərəfindən yaradılır.”
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 10 may tarixli 94 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 5, maddə 344) ilə təsdiq edilmiş “Təhlükə potensiallı obyektlərin Siyahısı”na aşağıdakı əlavələr edilsin:
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 10 may tarixli 94 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2001-ci il, № 5, maddə 344) ilə təsdiq edilmiş “Təhlükə potensiallı obyektlərin Siyahısı”na aşağıdakı əlavələr edilsin:[^1]
 3.1. 1-ci bənddə “Partlayıcı,” sözündən sonra “pirotexnik,” sözü əlavə edilsin;
 3.2. 3-cü bənddə “kanat yolları,” sözlərindən sonra “mexanikləşdirilmiş attraksionları,” sözləri əlavə edilsin.
 4. “Təhlükə potensiallı obyektlərdə istifadə olunan texniki qurğulara və avadanlıqlara sertifikatın verilmə Qaydalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2002-ci il 8 iyul tarixli 102 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 7, maddə 442; 2006-cı il, № 9, maddə 822) adında və 1-ci bəndində “Təhlükə potensiallı obyektlərdə” sözlərindən sonra “istehsal və” sözləri əlavə edilsin.
@@ -13,3 +13,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 1 may 2008-ci il
 № 107
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 may 2025-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 509)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 15 may 2025-ci il tarixli 159 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
