@@ -1,0 +1,8 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 11/09
+Bakı şəhəri 15 may 2025-ci il
+Azərbaycan Respublikasının 2024-cü il 27 dekabr tarixli 115-VIIQD nömrəli Qanununun və Azərbaycan Respublikası Prezidentinin 2025-ci il 17 fevral tarixli 335 nömrəli Fərmanının qəbul edilməsi ilə əlaqədar normativ hüquqi aktların kolliziyasının aradan qaldırılması məqsədilə Azərbaycan Respublikası Dövlət Statistika Komitəsinin bəzi qərarlarında dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Cinayət Məcəlləsində və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2024-cü il 27 dekabr tarixli 115-VIIQD nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2025-ci il 17 fevral tarixli 335 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 27 fevral tarixli 121s nömrəli Sərəncamının 2-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2013-cü il 26 fevral tarixli 9/09 nömrəli qərarı ilə təsdiq edilmiş “Yol hərəkəti və onun təhlükəsizliyi göstəriciləri haqqında” 2 №-li (DYP) rüblük rəsmi statistika hesabatı formasının “I bölmə. Yol hərəkəti ilə bağlı inzibati xətalar” bölməsi üzrə cədvələ aşağıdakı məzmunda 157-2 – 157-4-cü sətirlər əlavə edilsin:
