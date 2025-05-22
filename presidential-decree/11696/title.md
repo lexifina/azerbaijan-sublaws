@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasının Səhiyyə Nazirliyinin fəaliyyətini təmin etmək məqsədilə qərara alıram:
 1. “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. “Azərbaycan Respublikasının Səhiyyə Nazirliyinin strukturu” təsdiq edilsin (əlavə olunur).
-3. Azərbaycan Respublikasının Səhiyyə Nazirliyinin aparatının işçilərinin say həddi 130 ştat vahidi müəyyən edilsin.[^1]
+3. Azərbaycan Respublikasının Səhiyyə Nazirliyinin aparatının işçilərinin say həddi 138 ştat vahidi müəyyən edilsin.[^1]
 4. Azərbaycan Respublikasının Nazirlər Kabinetinə tapşırılsın ki, bir ay müddətində:
 4.1. qüvvədə olan normativ hüquqi aktların bu Fərmana uyğunlaşdırılması barədə təkliflərini hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.2. bu Fərmandan irəli gələn digər məsələləri həll etsin.
@@ -208,6 +208,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 aprel 2021-ci il tarixli 1322 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “87” rəqəmləri “88” rəqəmləri ilə əvəz edilmişdir.
     13 may 2022-ci il tarixli 1677 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “88” rəqəmləri “130” rəqəmləri ilə əvəz edilmişdir.
+    22 may 2025-ci il tarixli 396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “130” rəqəmləri “138” rəqəmləri ilə əvəz edilmişdir.
 [^2]: 21 dekabr 2009-cu il tarixli 195 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə «Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə»nin 5-ci bənddə «mövcud qanunvericiliyə zidd olmayan» sözləri «qanunvericilikdə nəzərdə tutulan» sözləri ilə əvəz edilmişdir.
     27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 5-ci bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
