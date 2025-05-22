@@ -5,7 +5,7 @@ Bu qaydalar Azərbaycan Respublikasının “Torpaq məcəlləsinə”, “İcar
 İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən dövlət mülkiyyətində olan torpaq sahələrinin icarəyə verilməsi bu qaydalara uyğun olaraq həyata keçirilir.
 Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsində süni torpaq sahələrinin icarəyə verilməsi “Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsində süni torpaq sahələrinin yaradılması haqqında” Azərbaycan Respublikası Qanunu ilə tənzimlənir.[^3]
 1. Sənədləşdirilməsindən asılı olaraq icarəyə verilən torpaq sahələri bir neçə yerə bölünür:
-1.1. Əvvəllər icarəyə verilmiş və qanunvericiliyə əsasən icarəyəverənin hüquqi varisliyi Dövlət Əmlak Komitəsinə keçmiş torpaq sahələri;
+1.1. Əvvəllər icarəyə verilmiş və qanunvericiliyə əsasən icarəyəverənin hüquqi varisliyi İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinə keçmiş torpaq sahələri;
 1.2. Özəlləşdirilmiş müəssisə və obyektlərin altında yerləşən və alıcı tərəfindən özəlləşdirilməsindən imtina edilən torpaq sahələri;
 1.3. Özəlləşdirilən müəssisə və obyektlərin altında yerləşən və özəlləşdirilməsi nəzərdə tutulmayan (ümumi istifadədə olan və s.) torpaq sahələri;
 1.4. İlk dəfə icarəyə veriləcək torpaq sahələri; (dövlət torpaqları və obyekt altında yerləşən torpaqlar)
@@ -31,23 +31,27 @@ a) 1.2. Bəndində göstərilən sənədlər (b) yarımbəndli istisna olmaqla)
 a) müvafiq ərazidə olan torpaq sahəsinin istifadə məqsədi göstərilməklə hüquqi və fiziki şəxsin ərizəsi; (fiziki şəxslər üçün notarial qaydada təsdiq olunmuş ərizə)
 b) müvafiq yerli icra hakimiyyəti orqanının razılıq məktubu;
 v) hüquqi şəxsin Nizamnamə və Şəhadətnaməsinin surəti;
-3. Qeyd olunan sənədlər müvafiq qaydada Dövlət Əmlak Komitəsinə təqdim edildikdən sonra Torpaq sahələrinin özəlləşdirilməsi və icarəyə verilməsi idarəsi tərəfindən 10 gün müddətində həmin sənədlər yoxlanılır və konkret torpaq sahəsinin icarəyə verilməsi barədə DƏK-in Sərəmcan layihəsi hazırlanaraq imzalanmaq üçün təqdim edilir.
-4. Torpaq sahəsinin icarəyə verilməsi barədə Sərəncam imzalandıqdan sonra 5 gün müddətində qanunvericiliyə uyğun olaraq icarə müqaviləsi bağlanılır. İcarə müqaviləsi 3 nüsxədən ibarət tərtib olunur. Bir nüsxə Dövlət Əmlak Komitəsində, bir nüsxə icarəçidə qalır. Bir nüsxə isə müvafiq yerli icra hakimiyyəti orqanına göndərilir.
-5. İcarə müqaviləsinin bağlanılması üçün sənədlərin dövriyyə müddəti Dövlət Əmlak Komitəsində sənədlərin dövriyyəsi üçün müəyyən olunmuş müddətlə tənzimlənir.
+1.5. bəndində göstərilən torpaq sahələri üçün;[^5]
+a) hüquqi və ya fiziki şəxsin ərizəsi;
+b) süni torpaq sahəsinin yaradılması məqsədilə su fondu torpaq sahəsinin ayrılması barədə qərar.
+2-1. Dövlət mülkiyyətində olan torpaq sahələrinin icarəyə verilməsi ilə əlaqədar tələb olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^6]
+3. Qeyd olunan sənədlər müvafiq qaydada İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinə təqdim edildikdən (bu Qaydaların 2-1-ci hissəsinin tələbləri nəzərə alınmaqla) sonra Torpaq sahələrinin özəlləşdirilməsi və icarəyə verilməsi idarəsi tərəfindən 10 gün müddətində həmin sənədlər yoxlanılır və konkret torpaq sahəsinin icarəyə verilməsi barədə İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin Sərəmcan layihəsi hazırlanaraq imzalanmaq üçün təqdim edilir.[^7]
+4. Torpaq sahəsinin icarəyə verilməsi barədə Sərəncam imzalandıqdan sonra 5 gün müddətində qanunvericiliyə uyğun olaraq icarə müqaviləsi bağlanılır. İcarə müqaviləsi 3 nüsxədən ibarət tərtib olunur. Bir nüsxə İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətində, bir nüsxə icarəçidə qalır. Bir nüsxə isə müvafiq yerli icra hakimiyyəti orqanına göndərilir.
+5. İcarə müqaviləsinin bağlanılması üçün sənədlərin dövriyyə müddəti İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətində sənədlərin dövriyyəsi üçün müəyyən olunmuş müddətlə tənzimlənir.
 6. İcarə müqaviləsi bağlanıldıqdan sonra 5 gün müddətində icarəyə verilmiş torpaq sahəsi akt əsasında icarəçiyə təhvil verilir.
-— icarəyə verilmiş torpaq sahələrinin qeydiyyatı aparılır;
-— icarəyə verilmiş torpaq sahələrindən təyinatı üzrə istifadə olunmasına və icarə haqlarının vaxtlı-vaxtında ödənilməsinə nəzarət edilir;
-7. Torpaq sahəsinin icarəyə verilməsi ilə əlaqədar Dövlət Əmlak Komitəsinin Sərəncamı verildiyi kündən 3 ay ərzində icarə müqaviləsi bağlanılmadığda həmin Sərəncam qüvvədən düşmüş hesab olunur və bu müvafiq qaydada sənədləşdirilir.
+- icarəyə verilmiş torpaq sahələrinin qeydiyyatı aparılır;
+- icarəyə verilmiş torpaq sahələrindən təyinatı üzrə istifadə olunmasına və icarə haqlarının vaxtlı-vaxtında ödənilməsinə nəzarət edilir;
+7. Torpaq sahəsinin icarəyə verilməsi ilə əlaqədar İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin Sərəncamı verildiyi kündən 3 ay ərzində icarə müqaviləsi bağlanılmadığda həmin Sərəncam qüvvədən düşmüş hesab olunur və bu müvafiq qaydada sənədləşdirilir.
 8. İcarəyə verilmiş torpaq sahəsi iki il müddətində istifadə edilmədikdə və ya həmin müddətə icarə haqqı ödənilmədikdə icarə müqaviləsinin pozulması üçün qanunla müəyyən edilmiş müvafiq tədbirlər görülür.
 9. İcarə müqaviləsinin ləğv edilməsi qanunvericilikdə nəzərdə tutulmuş qaydada həyata keçirilir.
 TORPAQ SAHƏLƏRİ ÜÇÜN
 İCARƏ MÜQAVİLƏSİ
 №___________________
 Bakı şəhəri “____” ______________1998-ci il
-Bundan sonra “İcarəyəverən” adlandırılacaq, Əsasnamə əsasında fəaliyyət göstərən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti onun rəisi (S.A.A) [^5]
+Bundan sonra “İcarəyəverən” adlandırılacaq, Əsasnamə əsasında fəaliyyət göstərən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti onun rəisi (S.A.A) [^8]
 şəxsində bir tərəfdən, bundan sonra “İcarəçi” adlandırılacaq Nizamnamə əsasında fəaliyyət göstərən _________ (hüquqi şəxsin adı) _____________ , fiziki şəxsin S.A.A, yaşadığı ünvan, şəxsiyyəti təsdiq edən sənədin sıra sayı və verilmə tarixi) onun (rəhbər şəxsin vəzifəsi, S.A.A) __________________ şəxsində diqqət tərəfdən öz aralarında aşağıdakı şərtlər daxilində bu müqaviləni imzalamışlar.
 1. Müqavilənin predmeti
-1.1. “İcarəyəverən” Azərbaycan Respublikası Dövlət Əmlak Komitəsinin “___” ________199 –ci il tarixli, _______ saylı Sərəncamı əsasında _________ şəhəri (rayonu) ________küçə də (prospekt) yerləşən ümumi sahəsi ___________ kv/m torpaq sahəsini, o cümlədən kv/m tikinti altında yerləşən və ________ kv/m açıq sahəni müvəqqəti istifadə üçün icarəyə verir.
+1.1. “İcarəyəverən” Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin “___” ________199 –ci il tarixli, _______ saylı Sərəncamı əsasında _________ şəhəri (rayonu) ________küçə də (prospekt) yerləşən ümumi sahəsi ___________ kv/m torpaq sahəsini, o cümlədən kv/m tikinti altında yerləşən və ________ kv/m açıq sahəni müvəqqəti istifadə üçün icarəyə verir.
 “İcarəçi” isə onu qəbil edir.
 1.2. İcarə haqqı aşağıdakı qaydada tətbiq olunur.
 bir kv/m tikinti altında yerləşən torpaq sahəsinin illik icarə haqqı __________ manat, bir kv/m açıq sahə üçün illik icarə haqqı _______________ manat.
@@ -85,14 +89,15 @@ Müqaviləyə aşağıdakı hallarda xitam verilir;
 7. Tərəflər
 “İcarəyəverən” tərəfdən “ İcarəçi” tərəfdən
 Azərbaycan Respublikasının
-Dövlət Əmlak Komitəsi Ünvanı
+İqtisadiyyat Nazirliyi yanında Ünvanı
+Əmlak Məsələləri Dövlət Xidməti
 Ünvanı h/h __________________
 h/h______________
 kod_____________________________________ kod__________________
 İmza: İmza:
 M.Y M.Y
 AZƏRBAYCAN RESPUBLİKASI
-İQTİSADİYYAT NAZİRLİYİ YANINDA ƏMLAK MƏSƏLƏLƏRİ DÖVLƏT XİDMƏTİNƏ[^6]
+İQTİSADİYYAT NAZİRLİYİ YANINDA ƏMLAK MƏSƏLƏLƏRİ DÖVLƏT XİDMƏTİNƏ[^9]
 TORPAQ SAHƏSİNİN İCARƏYƏ VERİLMƏSİ BARƏDƏ
 ƏRİZƏ
 Xahiş edirəm ____________________________________________________________________
@@ -117,10 +122,19 @@ N.Nəsrullayev
 № 17/3-2-38
 9 aprel 1998-ci il
 Azərbaycan Respublikası Nazirlər Kabinetinin 01.09.1997-ci il tarixli 180 s saylı sərəncamının icrası olaraq “Büdcədən maliyyələşdirilən dövlət orqanlarının (Müdafiə Nazirliyi, Daxili işlər Nazirliyi, Milli Təhlükəsizlik Nazirliyi, Prokurorluq və başqa xüsusi orqanlar istisna olmaqla), eləcə də büdcədən tam və qismən maliyyələşdirilən digər təşkilatların tabeliyində olan xidməti minik, yük, sərnişindaşıyan və xüsusi təyinatlı avtonəqliyyat vasitələrinin bir ədədi üçün yürüş və neft məhsullarının aylıq normaları” əlavəyə əsasən təsdiq edilsin.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 iyun 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306060011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2023-cü il)
+2. 1 aprel 2024-cü il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404010004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 aprel 2024-cü il)
+3. 7 may 2025-ci il tarixli 5 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202505070005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2025-ci il)
+QAYDAYA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 iyun 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306060011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2023-cü il) ilə “Dövlət Əmlak Komitəsi tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın adında və mətnində ismin müvafiq hallarında “Dövlət Əmlak Komitəsi” sözləri ismin müvafiq hallarında “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
 [^2]: 7 may 2025-ci il tarixli 5 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202505070005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2025-ci il) ilə “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın birinci abzasına “Torpaq islahatı haqqında” sözlərindən sonra “, “Xəzər dənizinin (gölünün) Azərbaycan Respublikasına mənsub olan bölməsində süni torpaq sahələrinin yaradılması haqqında” sözləri əlavə edilmişdir.
 [^3]: 7 may 2025-ci il tarixli 5 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202505070005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2025-ci il) ilə “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”na yeni məzmunda 3-cü abzas əlavə edilmişdir.
 [^4]: 7 may 2025-ci il tarixli 5 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202505070005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2025-ci il) ilə “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın 1-ci hissəsinə yeni məzmunda 1.5-ci bənd əlavə edilmişdir.
-[^5]: 6 iyun 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306060011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2023-cü il) ilə “Dövlət Əmlak Komitəsi tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın “Torpaq sahələri üçün icarə müqaviləsi”nin birinci abzasında “Dövlət Əmlak Komitəsi onun Sədri” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti onun rəisi” sözləri ilə, 1.1-ci bəndin birinci abzasında “Dövlət Əmlak Komitəsinin” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə, 7-ci hissəsində “Dövlət Əmlak Komitəsi” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
-[^6]: 6 iyun 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306060011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2023-cü il) ilə “Dövlət Əmlak Komitəsi tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın “TORPAQ SAHƏSİNİN İCARƏYƏ VERİLMƏSİ BARƏDƏ ƏRİZƏ” formasının adında “DÖVLƏT ƏMLAK KOMİTƏSİNƏ” sözləri “İQTİSADİYYAT NAZİRLİYİ YANINDA ƏMLAK MƏSƏLƏLƏRİ DÖVLƏT XİDMƏTİNƏ” sözləri ilə əvəz edilmişdir.
+[^5]: 7 may 2025-ci il tarixli 5 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202505070005, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 may 2025-ci il) ilə “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın 2-ci hissəsinin sonuna yeni məzmunda abzas əlavə edilmişdir.
+[^6]: 1 aprel 2024-cü il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404010004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 aprel 2024-cü il) ilə “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”na yeni məzmunda 2-1-ci hissə əlavə edilmişdir.
+[^7]: 6 iyun 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306060011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2023-cü il) ilə “Dövlət Əmlak Komitəsi tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın 3-cü hissədən “Torpaq sahələrinin özəlləşdirilməsi və icarəyə verilməsi idarəsi tərəfindən” sözləri çıxarılmışdır və “DƏK-in” abreviaturası “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
+    1 aprel 2024-cü il tarixli 4 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202404010004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 aprel 2024-cü il) ilə “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın 3-cü hissəyə “təqdim edildikdən” sözlərindən sonra “(bu Qaydaların 2-1-ci hissəsinin tələbləri nəzərə alınmaqla)” sözləri əlavə edilmişdir.
+[^8]: 6 iyun 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306060011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2023-cü il) ilə “Dövlət Əmlak Komitəsi tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın “Torpaq sahələri üçün icarə müqaviləsi”nin birinci abzasında “Dövlət Əmlak Komitəsi onun Sədri” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti onun rəisi” sözləri ilə, 1.1-ci bəndin birinci abzasında “Dövlət Əmlak Komitəsinin” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin” sözləri ilə, 7-ci hissəsində “Dövlət Əmlak Komitəsi” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
+[^9]: 6 iyun 2023-cü il tarixli 11 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202306060011, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2023-cü il) ilə “Dövlət Əmlak Komitəsi tərəfindən torpaq sahələrinin icarəyə verilməsi Qaydaları”nın “TORPAQ SAHƏSİNİN İCARƏYƏ VERİLMƏSİ BARƏDƏ ƏRİZƏ” formasının adında “DÖVLƏT ƏMLAK KOMİTƏSİNƏ” sözləri “İQTİSADİYYAT NAZİRLİYİ YANINDA ƏMLAK MƏSƏLƏLƏRİ DÖVLƏT XİDMƏTİNƏ” sözləri ilə əvəz edilmişdir.
