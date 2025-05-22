@@ -29,7 +29,7 @@ SİYAHISI
 11.3.1. “Daşınmaz Əmlakın Dövlət Kadastrı və Reyestri” publik hüquqi şəxsin tabeliyindəki ərazi idarələri (ixtisaslaşdırılmış hüquqi şəxslər);
 11.3.2. “Kadastr və Yerquruluşu Layihə-Tədqiqat Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.
 11.4. “Bakı Kristal Zalı” Məhdud Məsuliyyətli Cəmiyyəti.[^5]
-12. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin strukturuna daxil olmayan tabeliyindəki qurumlar:
+12. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin strukturuna daxil olmayan tabeliyindəki qurumlar:[^6]
 12.1. “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs;
 12.2. “Azərbaycan Metrologiya İnstitutu” publik hüquqi şəxs;
 12.3. “Azərbaycan Akkreditasiya Mərkəzi” publik hüquqi şəxs;
@@ -50,6 +50,7 @@ SİYAHISI
 13. 12 may 2023-cü il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2023-cü il, “Xalq” qəzeti, 14 may 2023-cü il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 722)
 14. 18 sentyabr 2023-cü il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 9, maddə 1354)
 15. 7 noyabr 2023-cü il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 7 noyabr 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1571)
+16. 22 may 2025-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 25 may 2025-ci il, № 108, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 515)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyun 2014-cü il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və 1-ci hissəsində “İqtisadi İnkişaf” sözləri “İqtisadiyyat və Sənaye” sözləri ilə əvəz edilmişdir.
@@ -87,3 +88,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 12 may 2023-cü il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 2-ci hissəsinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
 [^5]: 18 sentyabr 2023-cü il tarixli 333 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 11.3.2-ci yarımbəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 11.4-cü bənd əlavə edilmişdir.
     7 noyabr 2023-cü il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 11.3.2-ci yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz olunmuşdur və 11.4-cü bəndi ləğv edilmişdir.
+[^6]: 22 may 2025-ci il tarixli 165 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 12-ci hissəsi ləğv edilmişdir.
