@@ -25,7 +25,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 3.3.7. 8-ci hissənin ikinci abzasının birinci cümləsi aşağıdakı redaksiyada verilsin:
 “Məcburi qaydada yerə enmək barədə xüsusi tələblərə riayət etməyən, bortunda pozuntu törədilməsində təqsiri olmayan sərnişinlərin olması barədə düzgün məlumat olmayan və ya özünümüdafiə tələb edilən halda hava gəmisinin məhvinə icazə verilir.”.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 may tarixli 185 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu (Cild I); 2024, № 1, maddə 79, № 9, maddə 1067) ilə təsdiq edilmiş “Azərbaycan Respublikasında əlilliyi olan şəxslərin problemləri üzrə kompleks Proqram”ın 5.3-cü bəndinin onuncu abzasının “Tədbirlər” sütununda “aeroport” sözü “hava limanı” sözləri ilə əvəz edilsin.
-5. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 12 iyul tarixli 269 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikası diplomatik poçtunun daşınması qaydası haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
+5. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 12 iyul tarixli 269 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu (Cild I) ilə təsdiq edilmiş “Azərbaycan Respublikası diplomatik poçtunun daşınması qaydası haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin: [^1]
 5.1. 3-cü hissənin birinci abzasında “aviasiya marşrutları” sözləri “hava marşrutları” sözləri ilə və üçüncü abzasında “aviasiya marşrutları sərnişin təyyarələrinin birinci” sözləri “hava marşrutları sərnişin daşımasını həyata keçirən hava gəmilərinin birinci dərəcəli” sözləri ilə əvəz edilsin;
 5.2. 5-ci hissənin birinci cümləsində “Təyyarənin” sözü “Hava gəmisinin” sözləri ilə əvəz edilsin;
 5.3. 5-ci hissənin ikinci cümləsində, 20-ci hissənin birinci abzasının ikinci cümləsində və 21-ci hissədə ismin müvafiq hallarında “təyyarə” sözü ismin müvafiq hallarında “hava gəmisi” sözləri ilə əvəz edilsin;
@@ -119,3 +119,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 19 fevral 2025-ci il
 № 26
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 may 2025-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 may 2025-ci il, “Azərbaycan” qəzeti, 30 may 2025-ci il, № 111)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 may 2025-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.

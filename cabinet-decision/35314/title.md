@@ -5,7 +5,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. “Azərbaycan Respublikası hərbi qulluqçularının və hərbi vəzifəlilərinin sosial müdafiəsinin gücləndirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 17 fevral tarixli 67 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
 2.1. 1-1-ci hissədən “, Dövlət Feldyeger Xidmətinin” sözləri çıxarılsın;
 2.2. 2-ci hissədə “Dövlət Feldyeger Xidməti” sözləri “Xüsusi Dövlət Mühafizə Xidməti” sözləri ilə əvəz edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 12 iyul tarixli 269 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası diplomatik poçtunun daşınması qaydası haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 12 iyul tarixli 269 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası diplomatik poçtunun daşınması qaydası haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin: [^1]
 3.1. 1-ci hissədə “Dövlət Feldyeger xidməti strukturunda fəaliyyət göstərən diplomatik kuryer rabitə xidməti şöbəsi” sözləri “Xüsusi Dövlət Mühafizə Xidmətinin Feldyeger Rabitəsi idarəsi” sözləri ilə əvəz edilsin;
 3.2. 2-ci hissə aşağıdakı redaksiyada verilsin:
 “2. Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidmətinin Feldyeger Rabitəsi idarəsi diplomatik korrespondensiyaların çatdırılması sahəsində “Diplomatik əlaqələr haqqında” 1961-ci il 18 aprel tarixli Vyana Konvensiyasını və bu Əsasnaməni rəhbər tutur.”;
@@ -26,3 +26,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 19 aprel 2017-ci il
 № 159
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 may 2025-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 may 2025-ci il, “Azərbaycan” qəzeti, 30 may 2025-ci il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 519)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 may 2025-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
