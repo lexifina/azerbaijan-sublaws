@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 6 iyul tarixli 938-VIQD nömrəli Qanununun qüvvəyə minməsi ilə əlaqədar həmin Qanunun tətbiqini təmin etmək məqsədilə qərara alıram:
 1. Azərbaycan Respublikasının Nazirlər Kabineti:
-1.1. Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin 440.3-cü maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslər barədə təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
+1.1. Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin 440.3-cü maddəsində nəzərdə tutulmuş inzibati xətalar haqqında işlər üzrə protokol tərtib etmək səlahiyyəti olan vəzifəli şəxslər barədə təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;[^1]
 1.2. “Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2023-cü il 6 iyul tarixli 938-VIQD nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
 2. “Azərbaycan Respublikası İnzibati Xətalar Məcəlləsinin təsdiq edilməsi haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 96-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 15 fevral tarixli 795 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016, № 2 (II kitab), maddə 259, № 3, maddə 460, № 4, maddə 670, № 6, maddələr 1025, 1063, № 7, maddə 1272, № 9, maddə 1468, № 10, maddələr 1614, 1638; 2017, № 2, maddələr 176, 202, № 3, maddə 351, № 4, maddələr 530, 537, № 6, maddə 1101, № 7, maddələr 1314, 1346, № 8, maddə 1521, № 9, maddə 1637, № 10, maddələr 1788, 1798, № 11, maddələr 2003, 2027, № 12 (I kitab), maddələr 2290, 2320; 2018, № 1, maddə 36, № 2, maddələr 198, 201, № 3, maddələr 418, 428, 443, 445, № 5, maddələr 914, 918, 926, 955, № 6, maddələr 1225, 1234, № 7 (I kitab), maddələr 1465, 1477, 1494, 1504, № 8, maddələr 1678, 1697, № 9, maddə 1840, № 11, maddələr 2244, 2256, 2273, 2289, № 12 (I kitab), maddələr 2541, 2566, 2573, 2610; 2019, № 1, maddələr 52, 68, № 3, maddə 426, № 4, maddələr 602, 630, № 5, maddələr 825, 846, 852, № 6, maddələr 1035, 1046, № 8, maddələr 1395, 1401, № 11, maddə 1700; 2020, № 3, maddələr 238, 240, 241, № 5, maddələr 540, 564, № 6, maddələr 691, 709, № 7, maddələr 863, 880, 884, № 8, maddələr 1027, 1032, № 9, maddə 1155, № 11, maddə 1359, № 12 (I kitab), maddə 1484; 2021, № 1, maddə 36, № 4, maddə 317, № 5, maddə 444, № 6 (I kitab), maddələr 565, 575, № 7, maddələr 724, 728, 741, № 10, maddə 1101, № 12, maddələr 1407, 1423; 2022, № 1, maddə 28, № 2, maddə 111, № 4, maddələr 313, 323, № 5, maddə 473, № 8, maddələr 837, 861, 897, № 12, maddə 1462; 2023, № 1, maddələr 52, 66, 97, № 2, maddələr 220, 226, 231, № 3, maddələr 350, 360, 375, № 4, maddə 505; Azərbaycan Respublikası Prezidentinin 2023-cü il 14 iyun tarixli 2190 nömrəli Fərmanı) aşağıdakı dəyişikliklər edilsin:
 2.1. 4-cü hissə üzrə:
@@ -31,4 +31,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 avqust 2023-cü il
-№2272
+№ 2272
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+30 may 2025-ci il tarixli 401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2025-ci il, “Azərbaycan” qəzeti, 31 may 2025-ci il, № 112, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 463)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 30 may 2025-ci il tarixli 401 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1-ci bənd ləğv edilmişdir.
