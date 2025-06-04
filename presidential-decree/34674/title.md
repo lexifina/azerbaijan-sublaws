@@ -9,15 +9,16 @@ Dövlət büdcəsindən məcburi köçkünlərin və onlara bərabər tutulan ş
 2.1. bu Fərmanın 1-ci hissəsində göstərilən vahid aylıq müavinətin şamil ediləcəyi kontingenti və müavinətin ödənilməsi qaydasını müəyyən edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.2. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini bir ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.3. bu Fərmandan irəli gələn digər məsələləri həll etsin.
-3. Azərbaycan Respublikasının Dövlət Neft Şirkəti, “Azərişıq” Açıq Səhmdar Cəmiyyəti və “Azərsu” Açıq Səhmdar Cəmiyyəti məcburi köçkünlərin məskunlaşdığı yerlərdə sayğacların quraşdırılmasını qısa müddətdə təmin etsin.
+3. Azərbaycan Dövlət Su Ehtiyatları Agentliyi, Azərbaycan Respublikasının Dövlət Neft Şirkəti, “Azərişıq” Açıq Səhmdar Cəmiyyəti və “Azərsu” Açıq Səhmdar Cəmiyyəti məcburi köçkünlərin məskunlaşdığı yerlərdə sayğacların quraşdırılmasını qısa müddətdə təmin etsin. [^3]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 yanvar 2017-ci il
 № 1206
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 14 fevral 2017-ci il tarixli 1243 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 15 fevral 2017-ci il, № 34, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 187)
+14 fevral 2017-ci il tarixli 1243 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 15 fevral 2017-ci il, № 34, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, № 2, maddə 187)
 16 aprel 2018-ci il tarixli 1920 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №4, maddə 671)
 10 iyun 2019-cu il tarixli 723 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 11 iyun 2019-cu il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 6, maddə 1015)
+4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Xalq” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 541)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 fevral 2017-ci il tarixli 1243 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissədə “məcburi köçkünlər və onlara bərabər tutulan şəxslər” sözlərindən sonra “(fərdi qaydada sayğacların quraşdırılması və texniki istismarı mümkün olmayan, habelə təbii qazla təmin olunmayan sıx müvəqqəti məskunlaşma yerlərində faktiki yaşayan məcburi köçkünlər və onlara bərabər tutulan şəxslər istisna olmaqla)” sözləri əlavə edilmişdir.
@@ -26,3 +27,4 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^2]: 14 fevral 2017-ci il tarixli 1243 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1-1-ci, 1-2-ci və 1-3-cü hissələr əlavə edilmişdir.
     16 aprel 2018-ci il tarixli 1920 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-3-cü hissədə “20,0 (iyirmi)” sözləri “22,0 (iyirmi iki)” sözləri ilə əvəz edilmişdir.
     10 iyun 2019-cu il tarixli 723 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-3-cü hissədə “22,0 (iyirmi iki)” sözləri “33,0 (otuz üç)” sözləri ilə əvəz edilmişdir.
+[^3]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsinə “Azərbaycan” sözündən əvvəl “Azərbaycan Dövlət Su Ehtiyatları Agentliyi,” sözləri əlavə edilmişdir və həmin hissədən “və “Azərsu” Açıq Səhmdar Cəmiyyəti” sözləri çıxarılmışdır.

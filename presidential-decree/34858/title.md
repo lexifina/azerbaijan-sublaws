@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:35.4pt'>
 “Məcburi köçkünlər və onlara bərabər tutulan şəxslər üçün vahid aylıq müavinətin müəyyən edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 23 yanvar tarixli 1206 nömrəli Fərmanında dəyişikliklər edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
@@ -15,10 +16,16 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 2.6. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 3. Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi:
-3.1. fərdi qaydada sayğacların quraşdırılması və texniki istismarı mümkün olmayan, habelə təbii qazla təmin olunmayan sıx müvəqqəti məskunlaşma yerlərində (keçmiş yataqxana, müalicə pansionatları və digər binalarda) faktiki yaşayan məcburi köçkünlərin və onlara bərabər tutulan şəxslərin sayını, məskunlaşma yerlərini və adlı siyahılarını aidiyyəti şəhər (rayon) icra hakimiyyətləri, “Azəriqaz” İstehsalat Birliyi, “Azərişıq” Açıq Səhmdar Cəmiyyəti və “Azərsu” Açıq Səhmdar Cəmiyyəti ilə birgə müəyyən etsin;
-3.2. bu Fərmanın 3.1-ci bəndində nəzərdə tutulmuş məcburi köçkünlər və onlara bərabər tutulan şəxslər tərəfindən istehlak olunan təbii qaz, elektrik enerjisi, su və məişət tullantılarının daşınmasına görə haqların mərkəzləşmiş qaydada birbaşa “Azəriqaz” İstehsalat Birliyinə, “Azərişıq” Açıq Səhmdar Cəmiyyətinə, “Azərsu” Açıq Səhmdar Cəmiyyətinə və məişət tullantılarının daşınmasını həyata keçirən müvafiq xidmət təşkilatlarına ödənilməsini təmin etsin.
+3.1. fərdi qaydada sayğacların quraşdırılması və texniki istismarı mümkün olmayan, habelə təbii qazla təmin olunmayan sıx müvəqqəti məskunlaşma yerlərində (keçmiş yataqxana, müalicə pansionatları və digər binalarda) faktiki yaşayan məcburi köçkünlərin və onlara bərabər tutulan şəxslərin sayını, məskunlaşma yerlərini və adlı siyahılarını aidiyyəti şəhər (rayon) icra hakimiyyətləri, “Azəriqaz” İstehsalat Birliyi, “Azərişıq” Açıq Səhmdar Cəmiyyəti və Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyindəki Regional Su Meliorasiya Xidməti və İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti ilə birgə müəyyən etsin;[^1]
+3.2. bu Fərmanın 3.1-ci bəndində nəzərdə tutulmuş məcburi köçkünlər və onlara bərabər tutulan şəxslər tərəfindən istehlak olunan təbii qaz, elektrik enerjisi, su və məişət tullantılarının daşınmasına görə haqların mərkəzləşmiş qaydada birbaşa “Azəriqaz” İstehsalat Birliyinə, “Azərişıq” Açıq Səhmdar Cəmiyyətinə, Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyindəki Regional Su Meliorasiya Xidmətinə və İri Şəhərlərin Birləşmiş Su Təchizatı Xidmətinə və məişət tullantılarının daşınmasını həyata keçirən müvafiq xidmət təşkilatlarına ödənilməsini təmin etsin. [^2]
 4. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 14 fevral 2017-ci il
 № 1243
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Xalq” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 541)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.1-ci bənddə “Azərsu” Açıq Səhmdar Cəmiyyəti” sözləri “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyindəki Regional Su Meliorasiya Xidməti və İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” sözləri ilə əvəz edilmişdir.
+[^2]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “Azərsu” Açıq Səhmdar Cəmiyyətinə” sözləri “Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyindəki Regional Su Meliorasiya Xidmətinə və İri Şəhərlərin Birləşmiş Su Təchizatı Xidmətinə” sözləri ilə əv əzedilmişdir.

@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin “Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin və “e-sosial” internet portalı haqqında Əsasnamə”nin təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Əmək, məşğulluq, sosial müdafiə və sosial təminat sahələrində elektron xidmətlərin tətbiqinin genişləndirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 5 sentyabr tarixli 258 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
@@ -115,7 +116,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 4.1.16-1. İcbari Tibbi Sığorta üzrə Dövlət Agentliyi;[^26]
 4.1.16-2. Tibbi Ərazi Bölmələrini İdarəetmə Birliyi;[^27]
 4.1.17. “Azərişıq” Açıq Səhmdar Cəmiyyəti;
-4.1.18. “Azərsu” Açıq Səhmdar Cəmiyyəti;
+4.1.18. Azərbaycan Dövlət Su Ehtiyatları Agentliyi; [^28]
 4.1.19. Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi;
 4.1.20. yerli icra hakimiyyəti orqanları, yerli icra hakimiyyəti başçısının inzibati ərazi dairəsi və sahə inzibati ərazi dairəsi üzrə nümayəndəlikləri.
 4.2. Bu Əsasnamənin 4.1-ci bəndində qeyd edilən dövlət qurumlarının informasiya ehtiyatlarının və sistemlərinin MEİS-ə inteqrasiyası Qaydalara uyğun həyata keçirilir.
@@ -131,7 +132,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 5.0.8. MEİS-in dayanıqlı və fasiləsiz fəaliyyətini təmin etmək;
 5.0.9. MEİS-in komponentlərinin və proqram təminatının təyinatı üzrə istismarını, texniki xidmətini, təmirini və yenilənməsini təmin etmək, təkmilləşdirilməsi ilə bağlı profilaktik işlər aparmaq;
 5.0.10. MEİS-dən istifadə ilə bağlı maarifləndirmə və məlumatlandırma işləri aparmaq;
-5.0.11. MEİS-in təşkili və fəaliyyəti ilə bağlı Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – əlaqələndirici qurum) tərəfindən qiymətləndirmələrin aparılmasına zəruri şərait yaratmaq;[^28]
+5.0.11. MEİS-in təşkili və fəaliyyəti ilə bağlı Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – əlaqələndirici qurum) tərəfindən qiymətləndirmələrin aparılmasına zəruri şərait yaratmaq;[^29]
 5.0.12. MEİS-in formalaşdırılması, aparılması, inteqrasiyası və ya arxivləşdirilməsi ilə bağlı rəsmi sənədləri və texniki məlumatları əlaqələndirici quruma təqdim etmək;
 5.0.13. MEİS-də yaradılan elektron imkanlar vasitəsilə, istifadəçilərin tələbi əsasında onlar barədə məlumatlarda aparılan düzəlişləri təsdiq və ya rədd etmək;
 5.0.14. əlaqələndirici qurumun əsaslandırılmış tələbinə uyğun MEİS-in fəaliyyətini təşkil etmək, onda dəyişiklik etmək və təkmilləşdirmələr aparmaq;
@@ -180,7 +181,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 1.5. Bu əsasnamədə istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
 1.5.1. operator – MEİS-in sahibi, yəni portalın yaradılmasını, idarə olunmasını və inkişafını təmin edən Nazirlik; MEİS-in və portalın üzərində sahiblik və istifadə hüququnu həyata keçirən, normativ hüquqi aktlarla müəyyənləşdirilmiş qaydada onların aparılmasını təmin edən Nazirlik;
 1.5.2. istifadəçi – normativ hüquqi aktlarla müəyyənləşdirilmiş qaydada MEİS-dən və portaldan informasiya əldəetmə və ya informasiyadan istifadə hüququ verilmiş dövlət və yerli özünüidarəetmə orqanları, hüquqi və ya fiziki şəxslər;
-1.5.3. əlaqələndirici qurum – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi; [^29]
+1.5.3. əlaqələndirici qurum – Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi; [^30]
 1.5.4. istifadəçinin elektron kabineti – müvafiq sahədə məlumatların əldə edilməsini, operator və digər dövlət qurumları ilə qarşılıqlı əlaqəni təmin edən xüsusi fərdi elektron səhifə.
 1.6. İştirakçılar özlərinin informasiya ehtiyatlarındakı məlumatlardan, həmçinin fərdi məlumatlardan elektron xidmətlər göstərilməsi zamanı qanunla müəyyənləşdirilmiş qaydada istifadəni təmin etməlidirlər.
 1.7. Portalda toplanmış fərdi məlumatların işlənilmə məqsədi Nazirliyin fəaliyyət istiqamətləri üzrə düzgün qərarların qəbul edilməsinə, vətəndaşların müraciətlərinin düzgün cavablandırılmasına və onların məlumatlandırılmasına xidmət edir.
@@ -279,6 +280,7 @@ Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyin
 16. 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2024-cü il, “Azərbaycan” qəzeti, 13 avqust 2024-cü il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 943)
 17. 29 oktyabr 2024-cü il tarixli 223 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 oktyabr 2024-cü il, “Xalq” qəzeti, 30 oktyabr 2024-cü il, № 239, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1140)
 18. 29 dekabr 2024-cü il tarixli 277 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2024-cü il, “Azərbaycan” qəzeti, 30 dekabr 2024-cü il, № 290, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1383)
+19. 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Xalq” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 541)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 avqust 2024-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 2.1.2-ci yarımbəndi yeni redaksiyada verilmişdir.
@@ -324,5 +326,6 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^25]: 18 may 2021-ci il tarixli 1338 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin yeni məzmunda 4.1.14-1-ci yarımbənd əlavə edilmişdir.
 [^26]: 12 iyun 2021-ci il tarixli 1351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4-cü hissəsinə yeni məzmunda 4.1.16-1-ci yarımbənd əlavə edilmişdir.
 [^27]: 18 iyul 2023-cü il tarixli 2225 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”yə yeni məzmunda 4.1.16-2-ci yarımbənd əlavə edilmişdir.
-[^28]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 5.0.11-ci yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^29]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin “e-sosial” internet portalı haqqında Əsasnamə”nin 1.5.3-cü yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^28]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 4.1.18-ci yarımbəndində “Azərsu” Açıq Səhmdar Cəmiyyəti” sözləri “Azərbaycan Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilmişdir.
+[^29]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi haqqında Əsasnamə”nin 5.0.11-ci yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^30]: 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin “e-sosial” internet portalı haqqında Əsasnamə”nin 1.5.3-cü yarımbəndində “Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.

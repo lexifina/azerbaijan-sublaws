@@ -8,8 +8,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 2.3. Agentliyin fəaliyyətinə cari rəhbərliyi 5 (beş) üzvdən ibarət İdarə Heyəti həyata keçirir;
 2.4. Müşahidə Şurasının 4 (dörd) üzvünü Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, 3 (üç) üzvünü isə aşağıdakı dövlət qurumları (hər qurumdan bir nəfər olmaqla) təyin edirlər:
 2.4.1. Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi;
-2.4.2. “Azərişıq” Açıq Səhmdar Cəmiyyəti;
-2.4.3. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti.
+2.4.2. Azərbaycan Dövlət Su Ehtiyatları Agentliyi;[^2]
+2.4.3. “Azərişıq” Açıq Səhmdar Cəmiyyəti.
 2.5. Müşahidə Şurasının sədri və İdarə Heyətinin üzvləri Azərbaycan Respublikasının iqtisadiyyat naziri tərəfindən vəzifəyə təyin və vəzifədən azad edilir.
 3. Agentlikdə təsisçinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
 3.1. Azərbaycan Respublikasının Prezidentinə:
@@ -38,7 +38,12 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 yanvar 2021-ci il
 № 1257
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 aprel 2025-ci il, “Xalq” qəzeti, 15 aprel 2025-ci il, № 73)
+14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 aprel 2025-ci il, “Xalq” qəzeti, 15 aprel 2025-ci il, № 73, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 330)
+4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Xalq” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 541)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 aprel 2025-ci il tarixli 363 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənddə “aqroparkların” sözü “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən Yevlax rayonunda yaradılmış aqroparkın” sözləri ilə əvəz edilmişdir.
+[^2]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4.2-ci və 2.4.3-cü yarımbəndləri yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    2.4.2. “Azərişıq” Açıq Səhmdar Cəmiyyəti;
+    2.4.3. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti.

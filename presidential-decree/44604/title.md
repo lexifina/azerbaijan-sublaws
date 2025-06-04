@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Qeyri-formal məşğulluğa nəzarət” vahid elektron informasiya ehtiyatına inteqrasiyası tələb olunan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Məşğulluq haqqında” Azərbaycan Respublikasının 2018-ci il 29 iyun tarixli 1196-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 24 avqust tarixli 233 nömrəli Fərmanının icrasını təmin etmək məqsədilə qərara alıram:
@@ -53,14 +54,20 @@ Sıra №-si | İnformasiya sisteminin və ehtiyatının adı
 14.1. | İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin icbari tibbi sığorta sahəsində vahid elektron informasiya sistemi
 15. | Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi üzrə
 15.1. | Əmək Münasibətlərinin Monitorinqi Mərkəzinin “Analitik Monitorinq Sistemi”
-16. | “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə
-16.1. | “Azərsu” ASC-nin Abonent Sistemi və Coğrafi İnformasiya Sistemi
+16. | Azərbaycan Dövlət Su Ehtiyatları Agentliyi üzrə[^2]
+16.1. | İri Şəhərlərin Birləşmiş Su Təchizatı Xidmətinin Abonent Sistemi və Coğrafi İnformasiya Sistemi
+16.2. | Regional Su Meliorasiya Xidmətinin Abonent Sistemi və Coğrafi İnformasiya Sistemi
 17. | “Azərişıq”Açıq Səhmdar Cəmiyyəti üzrə
 17.1. | “Azərişıq” ASC-nin abunəçiləri üzrə “Əhali” abunə informasiya bazası
 18. | Azərbaycan Respublikası Dövlət Neft Şirkətinin “Azəriqaz” İstehsalat Birliyi üzrə
 18.1. | Qaz abunəçiləri üzrə informasiya ehtiyatı
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 03 mart 2023-cü il tarixli 2058 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 353)
+2. 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Xalq” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 541)
 FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 03 mart 2023-cü il tarixli 2058 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qeyri-formal məşğulluğa nəzarət” vahid elektron informasiya ehtiyatına inteqrasiyası tələb olunan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 7-ci hissəsində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^2]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Qeyri-formal məşğulluğa nəzarət” vahid elektron informasiya ehtiyatına inteqrasiyası tələb olunan informasiya sistemlərinin və ehtiyatlarının Siyahısı”nın 16-cı hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    16. | “Azərsu” Açıq Səhmdar Cəmiyyəti üzrə
+    16.1. | “Azərsu” ASC-nin Abonent Sistemi və Coğrafi İnformasiya Sistemi

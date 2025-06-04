@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 Ərzaqlıq buğda ilə özünütəminetmə səviyyəsinin yüksəldilməsinə dair bir sıra tədbirlər haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikasında ərzaq təhlükəsizliyinin təmin edilməsi, o cümlədən əsas ərzaq məhsulları ilə özünütəminetmə səviyyəsinin yüksəldilməsi ölkədə həyata keçirilən sosial-iqtisadi siyasətin mühüm istiqamətlərindən biridir. Bu məqsədlə aqrar sahəyə dövlət dəstəyi mexanizmləri təkmilləşdirilir və beynəlxalq təcrübəyə əsaslanan yeni dəstək tədbirləri həyata keçirilir.
@@ -16,9 +17,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3.3. bu Fərmanın 3.1-ci bəndində nəzərdə tutulan müqavilələrin bağlanılması şərtilə ərzaqlıq buğda istehsal etmək məqsədilə müasir suvarma sistemlərini qurmaq istəyən təsərrüfatlara həmin sistemlərin alınması üçün Azərbaycan Respublikası Prezidentinin 2018-ci il 19 dekabr tarixli 413 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi yanında Aqrar Kredit və İnkişaf Agentliyinin vəsaitindən istifadə Qaydası”na uyğun olaraq güzəştlərin tətbiq olunmasını təmin etsin.
 4. Azərbaycan Respublikasının Dövlət Statistika Komitəsi Azərbaycan Respublikasına idxal edilən ərzaqlıq buğdanın qiymətini əsas götürərək hər ay üçün orta idxal statistik göstəricini elan etsin.
 5. Aqrar Subsidiya Şurası bu Fərmanın 1-ci hissəsinə əsasən, ərzaqlıq buğdaya məhsul subsidiyasının tətbiqi üçün Azərbaycan Respublikası Prezidentinin 2019-cu il 27 iyun tarixli 759 nömrəli Fərmanı ilə təsdiq edilmiş “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”na uyğun olaraq əmsalı müəyyən etsin və məhsulun təhvil verilmə dövründə orta idxal statistik göstərici dövlət tədarük qiymətindən aşağı olduğu hallarda, aradakı fərqin istehsalçıya kompensasiya edilməsi məqsədilə məhsul subsidiyasının əmsalını yeniləsin.
-6. Azərbaycan Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti bu Fərmanda nəzərdə tutulan təsərrüfatların su təminatının təkmilləşdirilməsi məqsədilə tədbirlər görsün.
+6. Azərbaycan Dövlət Su Ehtiyatları Agentliyi bu Fərmanda nəzərdə tutulan təsərrüfatların su təminatının təkmilləşdirilməsi məqsədilə tədbirlər görsün.[^1]
 7. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Fərmanın 3.2-ci və 3.3-cü bəndlərində nəzərdə tutulan tədbirlərin maliyyələşməsi üçün tələb olunan vəsaiti 2023 – 2028-ci illərin dövlət büdcəsi layihələrində nəzərdə tutulmasını təmin etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 iyul 2022-ci il
 № 1754
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Xalq” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 541)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 iyun 2025-ci il tarixli 403 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissədə “Meliorasiya və Su Təsərrüfatı Açıq Səhmdar Cəmiyyəti” sözləri “Dövlət Su Ehtiyatları Agentliyi“ sözləri ilə əvəz edilmişdir.
