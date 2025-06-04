@@ -14,8 +14,9 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 2.2. həmin Qanunun 5.1-ci və 14.2-ci maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanları"nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi, Daxili İşlər Nazirliyi, Ədliyyə Nazirliyi, Elm və Təhsil Nazirliyi və Səhiyyə Nazirliyi öz səlahiyyətləri daxilində həyata keçirirlər;[^3]
 2.3. həmin Qanunun 5.4-cü, 6.3-cü, 7.1-ci, 7.2-ci, 8.1-ci, 10.4-cü, 11.1-ci və 11.2-ci maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi həyata keçirir;[^4]
 2.4. həmin Qanunun 10.1-ci maddəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Daxili İşlər Nazirliyi həyata keçirir;
-2.5. həmin Qanunun 10.5-ci və 13.1-ci maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Təhsil Nazirliyi həyata keçirir;
-2.6. həmin Qanunun 12.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Səhiyyə Nazirliyi və İcbari Tibbi Sığorta üzrə Dövlət Agentliyi nəzərdə tutulur.[^5]
+2.5. həmin Qanunun 10.5-ci və 13.1-ci maddələrində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Elm və Təhsil Nazirliyi həyata keçirir;
+2.6. həmin Qanunun 12.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Səhiyyə Nazirliyi və Tibbi Ərazi Bölmələrini İdarəetmə Birliyi nəzərdə tutulur;[^5]
+2.7. həmin Qanunun 10.1-1-ci maddəsində “orqanın (qurumun) informasiya sistemi” dedikdə himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi, digər hallarda isə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin “Rəqəmsal İcra Hakimiyyəti” portalı nəzərdə tutulur.[^6]
 3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -24,6 +25,9 @@ Bakı şəhəri, 3 iyul 2007-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 3 iyul 2019-cu il tarixli 771 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 4 iyul 2019-cu il, № 142, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 7, maddə 1219)
 2. 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 18 iyun 2021-ci il, № 125, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, I kitab, maddə 571)
+3. 03 mart 2023-cü il tarixli 2047 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 03 mart 2023-cü il, “Xalq” qəzeti, 04 mart 2023-cü il, № 49, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 342)
+4. 18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 iyul 2023-cü il, “Xalq” qəzeti, 19 iyul 2023-cü il, № 149, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 7, maddə 952)
+5. 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 iyun 2025-ci il, “Azərbaycan” qəzeti, 5 iyun 2025-ci il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 542)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.1-ci bənd 2.1-1-ci bənd hesab edilmişdir və yeni məzmunda 2.1-ci bənd əlavə edilmişdir.
@@ -34,3 +38,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 12 iyun 2021-cü il tarixli 1356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.6. həmin Qanunun 12.2-ci maddəsində nəzərdə tutulmuş "müvafiq icra hakimiyyəti orqanı"nın səlahiyyətlərini Azərbaycan Respublikasının Səhiyyə Nazirliyi həyata keçirir.
+    18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bəndində “İcbari Tibbi Sığorta üzrə Dövlət Agentliyi” sözləri “Tibbi Ərazi Bölmələrini İdarəetmə Birliyi” sözləri ilə əvəz edilmişdir.
+[^6]: 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.6-cı bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.7-ci bənd əlavə edilmişdir.
