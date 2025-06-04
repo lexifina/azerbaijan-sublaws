@@ -36,15 +36,16 @@ qiymətli kağızlarla rəsmiləşdirilən daşınmaz əmlakın ipotekasının d
 3.13. həmin Məcəllənin 748-5-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini daşınar əmlaka münasibətdə Azərbaycan Respublikası Prezidentinin 2007-ci il 11 aprel tarixli 564 nömrəli Fərmanı ilə müəyyən edilmiş daşınar əmlakın rəsmi reyestrlərini aparan orqanlar həyata keçirirlər;
 3.14. həmin Məcəllənin 1119.2-ci maddəsinin dördüncü cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi həyata keçirir;[^13]
 3.15. həmin Məcəllənin 1179.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini şəhər, rayon və şəhər rayonu icra hakimiyyəti başçılarının inzibati ərazi dairələri üzrə və sahə inzibati ərazi dairələri üzrə nümayəndəlikləri həyata keçirirlər;
-3.16. həmin Məcəllədə “maliyyə bazarlarına nəzarət orqanı” dedikdə, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur;[^14]
-3.17. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən aparılan Azərbaycan Respublikasında dövlət əmlakının Registrinə daxil olan məlumatlar, o cümlədən daşınmaz dövlət əmlakının istifadəyə və icarəyə verilməsinə, habelə ipoteka ilə yüklü edilməsinə dair əqdlərin qeydiyyatı haqqında məlumatlar daşınmaz əmlakın dövlət reyestrinə daxil edilir;[^15]
-3.18. Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası qeydiyyata alınan ipoteka kağızları barədə məlumatı 3 (üç) iş günü ərzində Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə təqdim edir;[^16]
-3.19. dövlət və bələdiyyə tərəfindən təhsil müəssisəsi (xüsusi təyinatlı təhsil müəssisəsi istisna olmaqla) publik hüquqi şəxs formasında yaradılır.[^17]
-4. Dövlət orqanları və yerli özünüidarə orqanları qanunvericiliklə onlara həvalə edilmiş hüquq və vəzifələri kommersiya və qeyri-kommersiya hüquqi şəxslərinə ötürə bilməzlər.[^18]
-5. Azərbaycan Respublikasında hüquqi şəxslərin dövlət qeydiyyatı haqqında məlumat aşağıdakı mətbu nəşrlərdə dərc edilir: [^19]
-5.1. qeyri-kommersiya hüquqi şəxsləri, xarici qeyri-kommersiya hüquqi şəxslərinin filial və nümayəndəlikləri və təhsil müəssisələri haqqında məlumat – “Ədliyyə” qəzetində;[^20]
+3.15-1. həmin Məcəllənin 36.2-1-ci maddəsində “orqanın (qurumun) informasiya sistemi” dedikdə himayədar ailəyə verilmiş uşaqlara, habelə Azərbaycan Respublikasının Ailə Məcəlləsinə uyğun olaraq yerləşdirilənədək – valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlara münasibətdə Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sistemi, digər hallarda isə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin “Rəqəmsal İcra Hakimiyyəti” portalı nəzərdə tutulur;[^14]
+3.16. həmin Məcəllədə “maliyyə bazarlarına nəzarət orqanı” dedikdə, Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası nəzərdə tutulur;[^15]
+3.17. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi tərəfindən aparılan Azərbaycan Respublikasında dövlət əmlakının Registrinə daxil olan məlumatlar, o cümlədən daşınmaz dövlət əmlakının istifadəyə və icarəyə verilməsinə, habelə ipoteka ilə yüklü edilməsinə dair əqdlərin qeydiyyatı haqqında məlumatlar daşınmaz əmlakın dövlət reyestrinə daxil edilir;[^16]
+3.18. Azərbaycan Respublikasının Maliyyə Bazarlarına Nəzarət Palatası qeydiyyata alınan ipoteka kağızları barədə məlumatı 3 (üç) iş günü ərzində Azərbaycan Respublikasının Əmlak Məsələləri Dövlət Komitəsinə təqdim edir;[^17]
+3.19. dövlət və bələdiyyə tərəfindən təhsil müəssisəsi (xüsusi təyinatlı təhsil müəssisəsi istisna olmaqla) publik hüquqi şəxs formasında yaradılır.[^18]
+4. Dövlət orqanları və yerli özünüidarə orqanları qanunvericiliklə onlara həvalə edilmiş hüquq və vəzifələri kommersiya və qeyri-kommersiya hüquqi şəxslərinə ötürə bilməzlər.[^19]
+5. Azərbaycan Respublikasında hüquqi şəxslərin dövlət qeydiyyatı haqqında məlumat aşağıdakı mətbu nəşrlərdə dərc edilir: [^20]
+5.1. qeyri-kommersiya hüquqi şəxsləri, xarici qeyri-kommersiya hüquqi şəxslərinin filial və nümayəndəlikləri və təhsil müəssisələri haqqında məlumat – “Ədliyyə” qəzetində;[^21]
 5.2. dini qurumlar haqqında məlumat - “Cəmiyyət və din” qəzetində;
-5.3. kommersiya hüquqi şəxsləri, xarici kommersiya hüquqi şəxslərinin filial və nümayəndəlikləri, publik hüquqi şəxslər, habelə təhsil müəssisələri haqqında məlumat – “Vergilər” qəzetində.[^21]
+5.3. kommersiya hüquqi şəxsləri, xarici kommersiya hüquqi şəxslərinin filial və nümayəndəlikləri, publik hüquqi şəxslər, habelə təhsil müəssisələri haqqında məlumat – “Vergilər” qəzetində.[^22]
 Heydər ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 25 avqust 2000-ci il
@@ -140,16 +141,17 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^11]: 4 avqust 2022-ci il tarixli 1803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.7-ci bənddə “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
 [^12]: 17 iyul 2020-ci il tarixli 1111 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.9-cu bəndən “139-1.1.10.2-ci,” sözləri çıxarılmışdır.
 [^13]: 4 avqust 2022-ci il tarixli 1803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.14-cü bənddə “Vergilər Nazirliyi” sözləri “İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^14]: 1 avqust 2023-cü il tarixli 2270 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.16-cı bəndi ləğv edilmişdir.
-[^15]: 4 avqust 2022-ci il tarixli 1803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.17-ci bənddə “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
-[^16]: 10 aprel 2019-cu il tarixli 617 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.18-ci bənd ləğv edilmişdir.
-[^17]: 13 fevral 2017-ci il tarixli 1242 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.18-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.19-cu bənd əlavə edilmişdir.
+[^14]: 4 iyun 2025-ci il tarixli 404 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.15-1-ci bənd əlavə edilmişdir.
+[^15]: 1 avqust 2023-cü il tarixli 2270 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.16-cı bəndi ləğv edilmişdir.
+[^16]: 4 avqust 2022-ci il tarixli 1803 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.17-ci bənddə “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^17]: 10 aprel 2019-cu il tarixli 617 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.18-ci bənd ləğv edilmişdir.
+[^18]: 13 fevral 2017-ci il tarixli 1242 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.18-ci bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.19-cu bənd əlavə edilmişdir.
     5 iyul 2018-ci il tarixli 162 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.19-cu bəndinə “müəssisəsi” sözündən sonra “(xüsusi təyinatlı təhsil müəssisəsi istisna olmaqla)” sözləri əlavə edilmişdir.
-[^18]: 24 may 2010-cu il tarixli 270 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd əlavə edilmişdir.
+[^19]: 24 may 2010-cu il tarixli 270 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü bənd əlavə edilmişdir.
     14 dekabr 2016-cı il tarixli 1153 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 4-cü hissədə “hüquqi şəxslərə” sözləri “kommersiya və qeyri-kommersiya hüquqi şəxslərinə” sözləri ilə əvəz edilmişdir.
-[^19]: 3 iyun 2014-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 5-ci hissə əlavə edilmişdir.
-[^20]: 14 dekabr 2016-cı il tarixli 1153 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bənddən “və təhsil müəssisələri” sözləri çıxarılmışdır.
+[^20]: 3 iyun 2014-cü il tarixli 176 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 5-ci hissə əlavə edilmişdir.
+[^21]: 14 dekabr 2016-cı il tarixli 1153 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bənddən “və təhsil müəssisələri” sözləri çıxarılmışdır.
     17 yanvar 2018-ci il tarixli 1787 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.1-ci bənddə “şəxslər” sözü “şəxsləri, xarici qeyri-kommersiya hüquqi şəxslərinin filial və nümayəndəlikləri” sözləri ilə əvəz edilmişdir.
-[^21]: 14 dekabr 2016-cı il tarixli 1153 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bəndə “şəxslər” sözündən sonra “və publik hüquqi şəxslər, habelə təhsil müəssisələri” sözləri əlavə edilmişdir.
+[^22]: 14 dekabr 2016-cı il tarixli 1153 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bəndə “şəxslər” sözündən sonra “və publik hüquqi şəxslər, habelə təhsil müəssisələri” sözləri əlavə edilmişdir.
     13 fevral 2017-ci il tarixli 1242 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bənddən “, habelə təhsil müəssisələri” sözləri çıxarılmışdır.
     17 yanvar 2018-ci il tarixli 1787 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bənddə “şəxslər və” sözləri “şəxsləri, xarici kommersiya hüquqi şəxslərinin filial və nümayəndəlikləri,” sözləri ilə əvəz edilmişdir.
