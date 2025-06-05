@@ -1,0 +1,11 @@
+“Korrespondensiyaların və digər göndərişlərin qəbulu, qablaşdırılması, mühafizəsi və çatdırılması Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 12 fevral tarixli 47 nömrəli Qərarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Feldyeger rabitəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2025-ci il 1 aprel tarixli 164-VIIQD nömrəli Qanununun tətbiqi və “Feldyeger rabitəsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2003-cü il 4 avqust tarixli 903 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 5 may tarixli 384 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Korrespondensiyaların və digər göndərişlərin qəbulu, qablaşdırılması, mühafizəsi və çatdırdması Qaydası”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 12 fevral tarixli 47 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 2, maddə 345 (Cild I); 2024, № 4, maddə 468) aşağıdakı dəyişikliklər edilsin:
+1. 2-ci hissə aşağıdakı redaksiyada verilsin:
+“2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.”.
+2. Həmin Qərarla təsdiq edilmiş “Korrespondensiyaların və digər göndərişlərin qəbulu, qablaşdırılması, mühafizəsi və çatdırılması Qaydası”nın 1.3-cü bəndində “1994-cü il 12 iyun tarixli 269 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Respublikası diplomatik poçtunun daşınması qaydası haqqında Əsasnamə”yə” sözləri “2025-ci il 26 may tarixli 169 nömrəli Qərarı ilə təsdiq edilmiş “Diplomatik korrespondensiyanın daşınması Qaydası”na” sözləri ilə əvəz edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 4 iyun 2025-ci il
+№ 178
