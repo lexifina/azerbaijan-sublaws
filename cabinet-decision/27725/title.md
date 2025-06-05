@@ -34,13 +34,13 @@ QAYDASI
 4.1.2. şəxsiyyətini təsdiq edən sənədin surəti;
 4.1.3. kadrlar uçotunun şəxsi vərəqəsi;
 4.1.4. 4x6 sm ölçüdə dörd ədəd rəngli fotoşəkil;
-4.1.5. əmək kitabçasının surəti (ilk dəfə işə qəbul olunanlar istisna olmaqla);
-4.1.6. dövlət sosial sığorta şəhadətnaməsi (ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla);[^4]
+4.1.5. ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla, Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin Mərkəzləşdirilmiş elektron informasiya sisteminin “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda, eləcə də 2014-cü il iyulun 1-dək xitam verilmiş əmək müqavilələrinə münasibətdə isə əmək kitabçasının surəti;[^4]
+4.1.6. dövlət sosial sığorta şəhadətnaməsi (ilk dəfə əmək fəaliyyətinə başlayanlar istisna olmaqla);[^5]
 4.1.7. hərbi biletin surəti;
 4.1.8. müvafiq təhsilə malik olmasını təsdiq edən sənədin surəti (müvafiq təhsili olduqda);
 4.1.9. tərcümeyi-hal;
 4.1.10. yaxın qohumlarının və himayəsində olan şəxslərin anadan olduqları il, iş (təhsil) və yaşayış yerləri haqqında məlumatlar.
-4.1-1. Müsahibədə iştirak etmək üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar namizəddən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi namizədin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya namizəd tərəfindən təmin edilir.[^5]
+4.1-1. Müsahibədə iştirak etmək üçün zəruri olan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar namizəddən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi namizədin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya namizəd tərəfindən təmin edilir.[^6]
 4.2. Tərcümeyi-hal müraciət edən tərəfindən şəxsən əllə yazılır və imzalanır. Müraciət edən tərcümeyi-halda göstərilən məlumatların düzgünlüyünə cavabdehdir.
 4.3. Təqdim olunmuş sənədlər müəyyən edilmiş tələblərə uyğun olmadıqda qəbul edilmir. Sənədlərdə yanlış məlumatlar aşkar edildikdə, həmin namizəd müsahibəyə buraxılmır və bu barədə ona yazılı surətdə məlumat verilir.
 4.4. Təqdim olunan sənədlər müəyyən edilmiş tələblərə uyğun olduqda, ərizələrin qəbulu jurnalında müvafiq qeydiyyat aparılır və namizədlərin müsahibəyə buraxılmasının mümkünlüyü barədə rəy hazırlamaq məqsədi ilə onun anket məlumatları yoxlanılır.
@@ -58,14 +58,14 @@ QAYDASI
 5.5.2. rəng qavrama qabiliyyəti — rəngli rentgen qurğularını işlətmək üçün və rəngli kodlaşdırma ilə olan buraxılış vərəqələrinin yoxlanılması üçün rəngi lazımi səviyyədə qavrama qabiliyyəti;
 5.5.3. eşitmə qabiliyyəti — eşitmə aparatlarından istifadə etmədən radio və telefon vasitəsilə verilən məlumatları, aviasiya təhlükəsizliyi məqsədi ilə cihaz və avadanlıqlar tərəfindən yaradılan səs siqnallarını, həmçinin adi danışıq tonunda insan səsini sakit otaqda 2,5 metrlik məsafədən eşitmək qabiliyyəti;
 5.5.4. iy duymaq qabiliyyəti — iyləri fərqləndirmək qabiliyyəti;
-5.5.5. nitq qabiliyyəti — nitqdə məlumatların tez və effektiv ötürülməsinə mane ola biləcək pozuntunun olmaması;[^6]
+5.5.5. nitq qabiliyyəti — nitqdə məlumatların tez və effektiv ötürülməsinə mane ola biləcək pozuntunun olmaması;[^7]
 5.5.6. vəziyyəti qavrama qabiliyyəti — müvafiq məlumata, yaranmış vəziyyətə və ya rentgen qurğusunun monitorunda yaranan təsvirlərə əsaslanaraq, müxtəlif faktorları aşkarlamaq, görmək və effektiv fəaliyyət göstərmək üçün kifayət edən müşahidə etmək və diqqəti cəmləşdirmək qabiliyyəti.
 5.6. Yoxlama zamanı həmçinin namizədin spirtli içkilərdən, narkotik vasitələrdən və psixotrop dərman preparatlarından, eləcə də insan psixikasına təsir edən digər vasitələrdən asılılığının olub-olmaması müəyyən edilir.
 5.7. Yoxlamanın nəticələri hər bir həkim-mütəxəssis tərəfindən “Xəstəliklər cədvəli”ndə və vətəndaşların sağlamlıq vəziyyətinə dair əlavə tələblər cədvəlində qeyd olunur. Namizədə dair yekun qərar cədvəllərdəki göstəricilər əsasında namizədi müayinə etmiş həkimlərin iştirak etdiyi iclasda olan həkimlərin sadə səs çoxluğu ilə qəbul edilir.
 5.8. Namizədin fiziki hazırlığının, yəni onun sosial-demoqrafik xüsusiyyətləri və fəaliyyət növü nəzərə alınmaqla fiziki keyfiyyətlərinin yoxlanılması onun tibbi şəhadətləndirilməsi ilə eyni vaxtda “AZAL” QSC-nin RİNN ilə razılaşdırılmaqla müəyyən etdiyi qaydada fiziki hazırlıq üzrə xüsusi normativlər əsasında həyata keçirilir və rəsmiləşdirilir.
 6. Müsahibə və onun keçirilməsi ilə bağlı ümumi tələblər
 6.1. Aviasiya təhlükəsizliyi sahəsində xidmətə qəbul olunmaq üçün müraciət etmiş və sənədləri qəbul edilmiş namizədlər anket məlumatları, fiziki hazırlıq və sağlamlıq vəziyyəti yoxlanıldıqdan sonra aşkarlıq şəraitində müsahibədən keçirilirlər.
-6.2. Müsahibə barədə “AZAL” QSC 1 (bir) ay əvvəldən öz rəsmi internet saytında, həmçinin mediada elan verir və sənədlərin qəbulunu həyata keçirir.[^7]
+6.2. Müsahibə barədə “AZAL” QSC 1 (bir) ay əvvəldən öz rəsmi internet saytında, həmçinin mediada elan verir və sənədlərin qəbulunu həyata keçirir.[^8]
 6.3. Müsahibəni “AZAL” QSC tərəfindən yaradılmış komissiya həyata keçirir. Komissiya sədr, katib və 5 (beş) üzvdən ibarət olmaqla yaradılır. Komissiyanın tərkibinə RİNN-nin 1 (bir) nümayəndəsi daxil edilir.
 6.4. Komissiyanın iş qaydası “AZAL” QSC tərəfindən müəyyən edilir.
 6.5. Komissiya qanunçuluq, obyektivlik, bərabərlik, şəffaflıq və aşkarlıq prinsipləri əsasında fəaliyyət göstərir.
@@ -89,8 +89,8 @@ QAYDASI
 6.19. Müsahibənin nəticələri ilə razı olmayan namizəd arayış aldığı gündən 10 (on) iş günü müddətində “AZAL” QSC tərəfindən yaradılmış Apellyasiya Komissiyasına şikayət vermək hüququna malikdir. Apellyasiya Komissiyası 7 (yeddi) iş günü müddətində şikayətə baxır və yekun qərar qəbul edir. Namizəd bu qərardan qanunvericiliklə müəyyən edilmiş qaydada şikayət verə bilər.
 7. İşə qəbulun rəsmiləşdirilməsi qaydası
 7.1. Müsahibədən müvəffəqiyyətlə keçmiş namizədlərin siyahısı komissiyanın sədri tərəfindən “AZAL” QSC-nin rəhbərinə təqdim edilir.
-7.2. Namizədin işə qəbul edilməsi barədə yekun qərarı “AZAL” QSC-nin rəhbəri qəbul edir və 3 (üç) ay sınaq müddəti müəyyən edilməklə, onunla əmək müqaviləsi bağlayır.[^8]
-7.3. Personalla bağlanmış əmək müqaviləsi hüquqi qüvvəyə mindiyi gündən yaranmış əmək münasibətləri, tərəflərin hüquqları, vəzifələri, məsuliyyəti, personalın iş və istirahət vaxtı, attestasiya qaydası, əməyin mühafizəsi, sosial müdafiəsi ilə bağlı məsələlər aviasiya təhlükəsizliyi sahəsindəki xüsusiyyətlər nəzərə alınmaqla, Azərbaycan Respublikasının Əmək Məcəlləsi ilə müəyyən edilmiş qaydalarla və prinsiplərlə tənzimlənir.[^9]
+7.2. Namizədin işə qəbul edilməsi barədə yekun qərarı “AZAL” QSC-nin rəhbəri qəbul edir və 3 (üç) ay sınaq müddəti müəyyən edilməklə, onunla əmək müqaviləsi bağlayır.[^9]
+7.3. Personalla bağlanmış əmək müqaviləsi hüquqi qüvvəyə mindiyi gündən yaranmış əmək münasibətləri, tərəflərin hüquqları, vəzifələri, məsuliyyəti, personalın iş və istirahət vaxtı, attestasiya qaydası, əməyin mühafizəsi, sosial müdafiəsi ilə bağlı məsələlər aviasiya təhlükəsizliyi sahəsindəki xüsusiyyətlər nəzərə alınmaqla, Azərbaycan Respublikasının Əmək Məcəlləsi ilə müəyyən edilmiş qaydalarla və prinsiplərlə tənzimlənir.[^10]
 8. Aviasiya təhlükəsizliyi personalının şəxsi işi
 8.1. İşə qəbul edilmiş personalın şəxsi işində onun təqdim etdiyi sənədlərlə yanaşı, aşağıdakı sənədlər də saxlanılır:
 8.1.1. peşəkarlıq, işgüzarlıq səviyyəsini, digər şəxsi və iş keyfiyyətlərini xarakterizə edən sənədlər;
@@ -112,15 +112,19 @@ QAYDASI
 7. 7 mart 2024-cü il tarixli 124 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 mart 2024-cü il, “Azərbaycan” qəzeti, 10 mart 2024-cü il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 301)
 8. 29 iyul 2024-cü il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2024-cü il, “Xalq” qəzeti, 2 avqust 2024-cü il, № 162, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 925)
 9. 8 oktyabr 2024-cü il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 oktyabr 2024-cü il, “Azərbaycan” qəzeti, 10 oktyabr 2024-cü il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1161)
+10. 04 iyun 2025-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 iyun 2025-ci il, “Xalq” qəzeti, 6 iyun 2025-ci il, № 117, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 592)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
 [^2]: 26 dekabr 2020-ci il tarixli 512 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 2.2-ci bəndində “qüsurlarına” sözü “pozuntularına” sözü ilə əvəz edilmişdir.
 [^3]: 7 may 2019-cu il tarixli 213 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 3.5-ci bəndində “Dövlət Mülki Aviasiya Administrasiyası (bundan sonra - Aviasiya Administrasiyası)” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra - NRYTN)” sözləri ilə, 5.8-ci bəndində “Aviasiya Administrasiyası” sözləri “NRYTN” abreviaturası ilə, 6.3-cü bəndində “Aviasiya Administrasiyasının” sözləri “NRYTN-nin” abreviaturası ilə əvəz edilmişdir.
     18 may 2022-ci il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 3.5-ci bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra – NRYTN)” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – RİNN)” sözləri ilə, 5.8-ci və 6.3-cü bəndlərində isə “NRYTN” akronimi “RİNN” akronimi ilə əvəz edilmişdir.
-[^4]: 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 4.1.6-cı yarımbəndi ləğv edilmişdir.
-[^5]: 29 iyul 2024-cü il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”na yeni məzmunda 4.1-1-ci bənd əlavə edilmişdir.
-[^6]: 8 oktyabr 2024-cü il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 5.5.5-ci yarımbəndinə “məlumatların” sözündən əvvəl “nitqdə” sözü əlavə edilmişdir və həmin yarımbənddə “nitqdə qüsurun” sözləri “pozuntunun” sözü ilə əvəz edilmişdir.
-[^7]: 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 6.2-ci bəndində “KİV-də” sözləri “mediada” sözü ilə əvəz edilmişdir.
-[^8]: 7 mart 2024-cü il tarixli 124 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 7.2-ci bəndindən “3 (üç) ay sınaq müddəti müəyyən edilməklə,” sözləri çıxarılmışdır.
-[^9]: 16 may 2014-cü il tarixli 150 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 7.3-cü bəndində “əmək müqaviləsi bağlanan” sözləri “bağlanmış əmək müqaviləsi hüquqi qüvvəyə mindiyi” sözləri ilə əvəz edilmişdir.
+[^4]: 04 iyun 2025-ci il tarixli 175 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 4.1.5-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    4.1.5. əmək kitabçasının surəti (ilk dəfə işə qəbul olunanlar istisna olmaqla);
+[^5]: 29 noyabr 2021-ci il tarixli 374 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 4.1.6-cı yarımbəndi ləğv edilmişdir.
+[^6]: 29 iyul 2024-cü il tarixli 364 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”na yeni məzmunda 4.1-1-ci bənd əlavə edilmişdir.
+[^7]: 8 oktyabr 2024-cü il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 5.5.5-ci yarımbəndinə “məlumatların” sözündən əvvəl “nitqdə” sözü əlavə edilmişdir və həmin yarımbənddə “nitqdə qüsurun” sözləri “pozuntunun” sözü ilə əvəz edilmişdir.
+[^8]: 26 fevral 2024-cü il tarixli 105 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 6.2-ci bəndində “KİV-də” sözləri “mediada” sözü ilə əvəz edilmişdir.
+[^9]: 7 mart 2024-cü il tarixli 124 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 7.2-ci bəndindən “3 (üç) ay sınaq müddəti müəyyən edilməklə,” sözləri çıxarılmışdır.
+[^10]: 16 may 2014-cü il tarixli 150 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aviasiya təhlükəsizliyi personalının seçilməsi Qaydası”nın 7.3-cü bəndində “əmək müqaviləsi bağlanan” sözləri “bağlanmış əmək müqaviləsi hüquqi qüvvəyə mindiyi” sözləri ilə əvəz edilmişdir.
