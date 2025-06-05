@@ -1,0 +1,10 @@
+“Azərbaycan Dövlət Tərcümə Mərkəzinin və Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 21 noyabr tarixli 368 nömrəli Sərəncamının icrası ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişiklik edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Azərbaycan Dövlət Tərcümə Mərkəzinin və Azərbaycan Respublikasının Dövlət Dil Komissiyası yanında Monitorinq Mərkəzinin ləğv edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 21 noyabr tarixli 368 nömrəli Sərəncamının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Azərbaycan Dövlət Tərcümə Mərkəzinin Nizamnaməsi”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 3 may tarixli 201 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 5, maddə 1111 (Cild I); 2024, № 4, maddə 441) ləğv edilsin.
+2. “Azərbaycan Dövlət Tərcümə Mərkəzinin strukturunun və işçilərinin say həddinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 14 iyun tarixli 266 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 6, maddə 1365 (Cild I); 2024, № 4, maddə 441) ləğv edilsin.
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 11 oktyabr tarixli 440 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 10, maddə 2155 (Cild I); 2024, № 1, maddə 84, № 2, maddələr 209, 229, № 3, maddələr 307, 359, № 6 (II kitab), maddə 739, № 7, maddələr 920, 930, № 9, maddələr 1067, 1099, 1106, № 10, maddə 1167, № 12 (II kitab), maddə 1428; 2025, № 2, maddə 187) ilə təsdiq edilmiş “Azərbaycan Respublikasının büdcə xərclərinin inzibati təsnifatı”nın 179-cu və 218-ci hissələri ləğv edilsin.
+Əli ƏSƏDOV
+Azərbaycan Respublikasının Baş naziri
+Bakı şəhəri, 4 iyun 2025-ci il
+№ 177

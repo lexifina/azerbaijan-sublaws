@@ -1,4 +1,4 @@
-Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 3 may tarixli 201 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Dövlət Tərcümə Mərkəzinin Nizamnaməsi”ndə dəyişikliklər edilməsi barədə
+Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 3 may tarixli 201 nömrəli Qərarı ilə təsdiq edilmiş “Azərbaycan Dövlət Tərcümə Mərkəzinin Nizamnaməsi”ndə dəyişikliklər edilməsi barədə[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Prezidentinin yaratdığı publik hüquqi şəxslərin Nümunəvi Nizamnaməsi”nin təsdiq edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 6 iyul tarixli 173 nömrəli Fərmanının 3.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 3 may tarixli 201 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 5, maddə 1111; 2019, № 2, maddə 360, № 3, maddə 550) ilə təsdiq edilmiş “Azərbaycan Dövlət Tərcümə Mərkəzinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
@@ -57,3 +57,8 @@ Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 3 may tarixli 201 nö
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 8 iyul 2019-cu il
 № 290
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 04 iyun 2025-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 iyun 2025-ci il, “Xalq” qəzeti, 6 iyun 2025-ci il, № 117, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 594)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 04 iyun 2025-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ləğv edilmişdir.

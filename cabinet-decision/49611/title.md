@@ -7,7 +7,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İdarə Heyətinin sədri ayda bir dəfədən az olmayaraq İdarə Heyətinin iclaslarını çağırır və iclaslara sədrlik edir.
 Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.”;
 1.3. 5.5-1-ci bənddə “iclasın” sözü “, habelə İdarə Heyətinin iclaslarına dəvət olunan şəxslərə İdarə Heyətinin iclaslarının” sözləri ilə əvəz edilsin;
-1.4. 5.6.11-ci yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilsin.
+1.4. 5.6.11-ci yarımbənddə “Mərkəzin” sözü “Özünün və Mərkəzin struktur bölmələrinin” sözləri ilə əvəz edilsin.[^1]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 15 iyul tarixli 305 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 7, maddə 1328) ilə təsdiq edilmiş “Azərbaycan Respublikası Dövlət Turizm Agentliyinin Qoruqları İdarəetmə Mərkəzinin Nizamnaməsi”ndə aşağıdakı dəyişikliklər edilsin:
 2.1. 1.6-cı bəndə “adı” sözündən sonra “və “Azərbaycan Respublikasının Dövlət Gerbindən istifadə qaydaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, həmçinin Azərbaycan Respublikası Dövlət Gerbinin təsviri” sözləri əlavə edilsin;
 2.2. 5.7-ci bəndin birinci və altıncı cümlələri aşağıdakı redaksiyada verilsin:
@@ -43,3 +43,8 @@ Səslər bərabər olduqda, iclasa sədrlik edənin səsi həlledicidir.”;
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 13 may 2022-ci il
 № 186
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 04 iyun 2025-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 iyun 2025-ci il, “Xalq” qəzeti, 6 iyun 2025-ci il, № 117, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 594)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 04 iyun 2025-ci il tarixli 177 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissə ləğv edilmişdir.
