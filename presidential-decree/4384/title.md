@@ -25,9 +25,9 @@ Azərbaycan Respublikasının əsir və itkin düşmüş, girov götürülmüş 
 əsirlikdə saxlanılan Azərbaycan Respublikası vətəndaşlarının hüquqlarının müdafiəsinin təmin edilməsi üçün tədbirlər görür;
 əsir və itkin düşmüş, girov götürülmüş şəxslərlə əlaqədar digər dövlətlərin nümayəndələri ilə müntəzəm əlaqə saxlayır, zəruri hallarda rəsmi görüşlər keçirir;
 Cenevrə Konvesiyalarının tələbləri pozulduğu hallarda, bu konvensiyaların müəyyən etdiyi prosedurlar çərçivəsində araşdırma aparılması barədə təşəbbüs göstərir;
-əsir və itkin düşmüş, girov götürülmüş şəxslərin problemləri ilə bağlı Beynəlxalq Qızıl Xaç Komitəsi, humanitar məsələlər ilə məşğul olan digər beynəlxalq təşkilatlar və bu sahədə fəaliyyət göstərən şəxslərlə əməkdaşlıq edir; [^1]
+əsir və itkin düşmüş, girov götürülmüş şəxslərin problemləri ilə bağlı Beynəlxalq Qızıl Xaç Komitəsi, humanitar məsələlər ilə məşğul olan digər beynəlxalq təşkilatlar və bu sahədə fəaliyyət göstərən şəxslərlə əməkdaşlıq edir;[^1]
 əsirlikdən və girovluqdan azad olunaraq Vətənə qaytarılmış şəxslərin sağlamlığının bərpası və sosial reabilitasiyası üçün tədbirlər görür;
-əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla elaqədar məktub, ərizə və müraciətlərə baxılmasını təmin edir;
+əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar məktub, ərizə və müraciətlərə baxılmasını təmin edir;
 Ermənistan Respublikası tərəfindən Azərbaycan xalqına qarşı həyata keçirilən soyqırımı və etnik təmizləmə siyasətini əks etdirən hüquqi-tarixi sənədlərin, əsir və itkin düşmüş, girov götürülmüş şəxslərlə bağlı materialların dünya ictimaiyyətinə çatdırılması üçün tədbirlər görür;
 hərbi təcavüz nəticəsində Azərbaycan Respublikasına ərazisində əsir götürülmüş, yaxud digər əsaslarla saxlanılmış əks tərəfə məxsus şəxsləri qeydiyyata alır, onların filtrasiya məntəqəsində cəmləşdirilməsini təşkil edir və saxlanma qaydalarının Cenevrə Konvensiyalarının tələblərinə uyğun olmasına nəzarət edir;
 Komissiya fəaliyyətini aşkarlıq zəminində qurur, əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar həyata keçirilən tədbirlər barədə müntəzəm olaraq ictimaiyyəti məlumatlandırır;
@@ -50,7 +50,7 @@ IV. Komİssİyanın fəalİyyətİnİn təşkİlİ
 4.6 Komissiyanın iclaslarına dövlət orqanlarının, müəssisə və təşkilatların, beynəlxalq və qeyri-hökumət ictimai təşkilatlarının, nümayəndələri və digər şəxslər dəvət edilə bilər.
 4.7. Komissiyanın iclasları onun üzvlərinin yarıdan çoxu iştirak etdikdə səlahiyyətli hesab olunur və qərarlar açıq səsvermə yolu ilə səsvermədə iştirak edən üzvlərin sadə səs çoxluğu ilə qəbul olunur. Komissiyanın iclasları protokolla rəsmiləşdirilir.
 4.8. Komissiyanın katibi iclasların keçirilməsini, məsələlərin müzakirəyə hazırlanmasını təşkil edir, qəbul olunmuş qərarların həyata keçirilməsinə nəzarət edir, Komissiyanın sədri tərəfindən müəyyən edilən digər vəzifələri yerinə yetirir.
-4.9. Komissiya tərəfindən qəbul edilmiş qərarları yerinə yetirmək, əsir və itkin düşmüş, girov götürülmüş şəxslərlə əlaqədar tədbirlərin bilavasitə həyata keçirilməsini təmin etmək məqsədilə Komissiyanın 8 nəfərdən ibarət İşçi qrupu daimi fəaliyyət göstərir. [^2]
+4.9. Komissiya tərəfindən qəbul edilmiş qərarları yerinə yetirmək, əsir və itkin düşmüş, girov götürülmüş şəxslərlə əlaqədar tədbirlərin bilavasitə həyata keçirilməsini təmin etmək məqsədilə Komissiyanın 15 nəfərdən ibarət İşçi qrupu daimi fəaliyyət göstərir. [^2]
 İşçi qrupunun fəaliyyətinin maliyyələşdirilməsi bu Əsasnamənin 1.4-cü bəndində göstərilən vəsaitlər hesabına həyata keçirilir.
 4.10. Komissiyanın fəaliyyətinin təşkili və vəzifələrin yerinə yetirilməsi ilə əlaqədar Komissiyanın sədri aşağıdakı hüquqlara malikdir:
 Komissiyanın tədbirlər planını təsdiq edir;
@@ -68,7 +68,9 @@ işçi qrupunun işçilərinin vəzifə səlahiyyətlərini müəyyən edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 28 sentyabr 2007-ci il tarixli 636 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 9, maddə 874)
 2. 11 mart 2022-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 12 mart 2022-ci il, № 54, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 218)
+3. 11 iyun 2025-ci il tarixli 409 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyun 2025-ci il, “Xalq” qəzeti, 12 iyun 2025-ci il, № 119, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 547)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 28 sentyabr 2007-ci il tarixli 636 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə "Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası haqqında Əsasnamə"nin 2.1-ci bəndinin doqquzuncu abzasında "Qırmızı Xaç" sözləri "Qızıl Xaç" sözləri ilə əvəz edilmişdir.
 [^2]: 11 mart 2022-ci il tarixli 1630 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası haqqında Əsasnamə”nin 4.9-cu bəndinin birinci abzasında “15” rəqəmləri “8” rəqəmi ilə əvəz edilmişdir.
+    11 iyun 2025-ci il tarixli 409 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası haqqında Əsasnamə”nin 4.9-cu bəndinin birinci abzasında “8” rəqəmi “15” rəqəmləri ilə əvəz edilmişdir.
