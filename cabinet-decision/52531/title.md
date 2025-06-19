@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Azərbaycan Milli Elmlər Akademiyasının strukturunun və işçilərinin say həddinin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasında elm və təhsil sahəsində idarəetmənin təkmilləşdirilməsi ilə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2022-ci il 28 iyul tarixli 1769 nömrəli Fərmanının 6.3-cü bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -23,7 +24,7 @@ S T R U K T U R U
 2.8. Memarlıq və İncəsənət İnstitutu;
 2.9. Məhəmməd Füzuli adına Əlyazmalar İnstitutu;
 2.10. Folklor İnstitutu;
-2.11. Qafqazşünaslıq İnstitutu;
+2.11. Qafqazşünaslıq İnstitutu; [^2]
 2.12. “Azərbaycan Milli Ensiklopediyası” Elmi Mərkəzi;
 2.13. Lənkəran Regional Elmi Mərkəzi;
 2.14. Şəki Regional Elmi Mərkəzi;
@@ -41,9 +42,11 @@ S T R U K T U R U
 6.3. Nizami Gəncəvi Mərkəzi.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 yanvar 2024-cü il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 yanvar 2024-cü il, “Xalq” qəzeti, 23 yanvar 2024-cü il, № 13, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 97)
+2. 18 iyun 2025-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2025-ci il, “Xalq” qəzeti, 24 iyun 2025-ci il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 597)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 yanvar 2024-cü il tarixli 30 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının strukturu”nun 2.2-ci və 2.3-cü bəndləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2. Abbasqulu Ağa Bakıxanov adına Tarix İnstitutu;
     2.3. Arxeologiya, Etnoqrafiya və Antropologiya İnstitutu;
+[^2]: 18 iyun 2025-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Milli Elmlər Akademiyasının strukturu”nun 2.11-ci bəndi ləğv edilmişdir.
