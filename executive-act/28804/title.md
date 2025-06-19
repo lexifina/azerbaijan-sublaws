@@ -5,7 +5,7 @@ Bakı şəhəri “ 28” oktyabr 2014-cü il
 "Elektron xidmətlərin göstərilməsi haqqında" 1-elektron xidmət №-li illik rəsmi statistika hesabatı və onun doldurulmasına dair göstəriş haqqında
 Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş "Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə"nin 9.6-cı və 14.4-cü bəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 QƏRARA ALIR:
-1. Xidmət statistikası şöbəsi tərəfindən hazırlanmış aşağıdakı sənədlər təsdiq edilsin:
+1. Xidmət statistikası şöbəsi tərəfindən hazırlanmış aşağıdakı sənədlər təsdiq edilsin:[^1]
 1.1. "Elektron xidmətlərin göstərilməsi haqqında" 1-elektron xidmət №-li illik rəsmi statistika hesabatı forması (əlavə olunur);
 1.2. "Elektron xidmətlərin göstərilməsi haqqında" 1-elektron xidmət №-li illik rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş (əlavə olunur).
 2. Qərar qəbul edildiyi gündən 3 gün müddətinə Azərbaycan Respublikasının Dövlət Statistika Komitəsi tərəfindən Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilsin.
@@ -48,3 +48,8 @@ Bu bölmədə mərkəzi icra hakimiyyəti orqanları tərəfindən hesabat dövr
 “A” sütununda göstərilmiş elektron xidmət növlərinin Siyahıya müvafiq olaraq tam adı, “B” sütununda isə “A” sütunundakı xidmət növlərinin Siyahının 1-ci sütunundakı sıra nömrələrinə uyğun olaraq nömrəsi göstərilməlidir.
 Bununla belə, Siyahıda olmayan elektron xidmətlər göstərildiyi halda, onların tam adı “A” sütununda qeyd edilməli, sıra nömrəsi isə həmin qurum üzrə Siyahıda mövcud olan və ardıcıllığa görə sonuncu elektron xidmətin sıra nömrəsindən sonrakı nömrə (nömrələr) əsasında “B” sütununda göstərilməlidir.
 1-ci sütunda göstərilmiş müvafiq elektron xidmət növü üzrə istifadələrin sayı, 2-ci sütunda isə “Elektron hökumət” portalı vasitəsilə göstərilmiş elektron xidmət növü üzrə istifadələrin sayı əks etdirilməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 5 iyun 2025-ci il tarixli 13/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202506051309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyun 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 5 iyun 2025-ci il tarixli 13/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202506051309, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyun 2025-ci il) ilə qərarın 1-ci hissəsi ləğv edilmişdir.
