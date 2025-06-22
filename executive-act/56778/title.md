@@ -20,7 +20,7 @@ QAYDALARI
 1.3.1. şəxs miqrasiya orqanlarında qulluğa qəbul zamanı rəhbər vəzifəyə təyin olunduqda;
 1.3.2. şəxsin fəlsəfə doktoru və ya elmlər doktoru elmi dərəcəsi olduqda;
 1.3.3. miqrasiya orqanlarına qulluğa qəbul edilən dövlət qulluqçusunun və ya əvvəllər dövlət qulluğunda işləmiş şəxsin malik olduğu ixtisas dərəcəsinin xüsusi rütbələrə uyğunlaşdırılması həyata keçirildikdə;
-1.3.4. qanunvericiliklə nəzərdə tutulmuş digər hallarda.
+1.3.4. dövlət qulluğunun xüsusi növünə aid dövlət orqanlarında xüsusi, hərbi və diplomatik rütbə nəzərdə tutulan vəzifələrdə daimi qulluğa (xidmətə) qəbul edilməklə xidmət (qulluq) keçən və ya əvvəllər xidmət (qulluq) keçmiş şəxs olduqda.[^1]
 1.4. Sınaq müddəti müəyyən edilmiş şəxslər üçün daxil olduqları vəzifədən və hazırlıq səviyyələrindən asılı olaraq 3 aydan 6 aya qədər sınaq müddəti (kiçik xüsusi rütbələr nəzərdə tutulan vəzifələrdə qulluğa qəbul edilən şəxslər üçün yalnız üç aylıq sınaq müddəti) müəyyən edilir. Sınaq müddəti müəyyən edilmiş şəxslər müvafiq vəzifəyə xüsusi rütbə verilmədən təyin olunur və onlar həmin müddət ərzində yalnız vəzifə maaşı alırlar.
 1.5. Sınaq müddəti miqrasiya orqanına işə qəbula dair əmrdə göstərilir.
 1.6. Sınaq keçmə işini Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin (bundan sonra - Xidmət) Kadrlar və kadr hazırlığı idarəsi (bundan sonra - Kadrlar və kadr hazırlığı idarəsi) təşkil edir.
@@ -124,3 +124,10 @@ ________________________________________________________________________________
 _____________________________________________________________________________________
 _____________________________________________________________________________________
 (sınaq keçməyə rəhbərlik etmiş şəxsin vəzifəsi, rütbəsi, adı, soyadı və imzası)
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 iyun 2025-ci il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202506130004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 iyun 2025-ci il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202506130004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 21 iyun 2025-ci il) ilə “Miqrasiya orqanlarında sınaq keçmə Qaydaları”nın 1.3.4-cü yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    1.3.4. qanunvericiliklə nəzərdə tutulmuş digər hallarda.
