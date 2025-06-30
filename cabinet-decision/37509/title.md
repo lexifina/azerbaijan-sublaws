@@ -59,6 +59,7 @@ SİYAHISI
 2.7. Arxeologiya və Antropologiya İnstitutu;
 2.8. Fəlsəfə və Sosiologiya İnstitutu;
 2.9. Akademik Ziya Bünyadov adına Şərqşünaslıq İnstitutu;
+2.9-1. Respublika Seysmoloji Xidmət Mərkəzi;[^3]
 2.10. Qafqazşünaslıq İnstitutu;
 2.11. “Azərbaycan Milli Ensiklopediyası” Elmi Mərkəzi;
 2.12. Lənkəran Regional Elmi Mərkəzi;
@@ -318,3 +319,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     14.7. Elmi-Tədqiqat Travmatologiya və Ortopediya İnstitutu;
     14.8. V.Y.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutu;
     14.9. Elmi-Tədqiqat Ağ Ciyər Xəstəlikləri İnstitutu.
+[^3]: 30 iyun 2025-ci il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın “2. Azərbaycan Milli Elmlər Akademiyası üzrə” hissəsinə yeni məzmunda 2.9-1-ci bənd əlavə edilmişdir.
