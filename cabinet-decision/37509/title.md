@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink="#954F72" style='tab-interval:36.0pt'>
 “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Elm haqqında” Azərbaycan Respublikasının 2016-cı il 14 iyun tarixli 271-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 9 avqust tarixli 1009 nömrəli Fərmanının 1.1.8-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -60,7 +59,7 @@ SİYAHISI
 2.8. Fəlsəfə və Sosiologiya İnstitutu;
 2.9. Akademik Ziya Bünyadov adına Şərqşünaslıq İnstitutu;
 2.9-1. Respublika Seysmoloji Xidmət Mərkəzi;[^3]
-2.10. Qafqazşünaslıq İnstitutu;
+2.10. Qafqazşünaslıq İnstitutu;[^4]
 2.11. “Azərbaycan Milli Ensiklopediyası” Elmi Mərkəzi;
 2.12. Lənkəran Regional Elmi Mərkəzi;
 2.13. Şəki Regional Elmi Mərkəzi;
@@ -125,6 +124,8 @@ Gəncə bölməsi:
 9. 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 15 mart 2023-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 434)
 10. 17 mart 2023-cü il tarixli 88 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 438)
 11. 20 may 2024-cü il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2024-cü il, “Azərbaycan” qəzeti, 22 may 2024-cü il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 602)
+12. 18 iyun 2025-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2025-ci il, “Xalq” qəzeti, 24 iyun 2025-ci il, № 128)
+13. 30 iyun 2025-ci il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2025-ci il, “Xalq” qəzeti, 03 iyul 2025-ci il, № 133)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 1.1-1.25-ci, 1.35-ci, 1.37-ci, 1.38-ci, 1.41-ci, 1.49- 1.51-ci və 1.56-1.59-cu bəndlər ləğv edilmişdir.
@@ -320,3 +321,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     14.8. V.Y.Axundov adına Elmi-Tədqiqat Tibbi Profilaktika İnstitutu;
     14.9. Elmi-Tədqiqat Ağ Ciyər Xəstəlikləri İnstitutu.
 [^3]: 30 iyun 2025-ci il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın “2. Azərbaycan Milli Elmlər Akademiyası üzrə” hissəsinə yeni məzmunda 2.9-1-ci bənd əlavə edilmişdir.
+[^4]: 18 iyun 2025-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 2.10-cu bəndi ləğv edilmişdir.
