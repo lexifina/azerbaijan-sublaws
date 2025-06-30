@@ -1,3 +1,4 @@
+y lang=RU link=blue vlink=blue style='tab-interval:36.0pt'>
 “Əmək pensiyalarının təyin edilməsi, hesablanması, yenidən hesablanması, bir növdən başqa növə keçirilməsi və ödənilməsi Qaydası”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 30 noyabr tarixli 1362-VQD nömrəli Qanununun tətbiqi və “Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 6 mart tarixli 377 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 21 dekabr tarixli 423 nömrəli Fərmanının 1.1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -151,7 +152,7 @@ Dövr | Kişilərin yaş həddi | Qadınların yaş həddi
 7.1. Əmək pensiyaları Fondun müvafiq banklarla bağladığı müqavilələr əsasında plastik kartlar vasitəsilə yalnız nağdsız qaydada ödənilir.
 7.2. Əmək pensiyasının ödənilməsi üçün müvafiq banka sifariş verilmiş plastik kartın bankdan alınmasına dair pensiyaçıya bu Qaydaya 9 nömrəli Əlavə ilə müəyyən edilmiş formada bildiriş müraciətdəki əlaqə vasitələrindən birinə göndərilir.
 7.3. Bank plastik kartını bankdan bu Qaydanın 7.1-ci bəndində nəzərdə tutulmuş müqavilə ilə müəyyən edilən müddətdə götürməyən pensiyaçılar barədə məlumatı Fonda təqdim edir.
-7.4.“Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanununa əsasən əmək pensiyasında baş verən artımlara görə keçmiş dövr üzrə alınmamış vəsait həmin artımın qüvvəyə mindiyi tarixdən hesablanmaqla ödənilir.
+7.4“Əmək pensiyaları haqqında” Azərbaycan Respublikasının Qanununa əsasən əmək pensiyasında baş verən artımlara görə keçmiş dövr üzrə alınmamış vəsait həmin artımın qüvvəyə mindiyi tarixdən hesablanmaqla ödənilir.
 7.5. Əmək pensiyasının və əmək pensiyasına əlavənin artıq ödənilmiş məbləği artıq ödəmənin aşkar olunduğu tarixdən əmək pensiyaçısından son üç il üçün hesablanaraq tutulur. Artıq ödənilmiş əmək pensiyası və əmək pensiyasına əlavənin məbləği Qanunun 39-cu maddəsinə əsasən pensiyaçının yazılı razılığına əsasən, yaxud məhkəmə qaydasında tutulur. [^37]
 8. Əmək pensiyasının və əmək pensiyasına əlavələrin ödənilməsinin dayandırılması
 8.1. Əmək pensiyasının və əmək pensiyasına əlavələrin ödənilməsi Qanunun 37.8-ci maddəsi ilə müəyyən edilmiş hallar aşkar edildikdə dayandırılır.
@@ -192,6 +193,8 @@ Dövr | Kişilərin yaş həddi | Qadınların yaş həddi
 8. 9 iyul 2024-cü il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 iyul 2024-cü il, “Xalq” qəzeti, 14 iyul 2024-cü il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 892)
 9. 8 oktyabr 2024-cü il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 oktyabr 2024-cü il, “Azərbaycan” qəzeti, 10 oktyabr 2024-cü il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1160)
 10. 1 noyabr 2024-cü il tarixli 471 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 noyabr 2024-cü il, “Xalq” qəzeti, 22 noyabr 2024-cü il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 11, maddə 1247)
+11. 20 fevral 2025-ci il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 200)
+12. 30 iyun 2025-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2025-ci il, “Xalq” qəzeti, 03 iyul 2025-ci il, № 133, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 605)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 fevral 2025-ci il tarixli 39 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə yeni redaksiyada verilmişdir.
