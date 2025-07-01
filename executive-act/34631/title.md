@@ -3,7 +3,7 @@ Q Ə R A R
 № 21/09
 Bakı şəhəri 28 dekabr 2016-cı il
 “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı forması və onun doldurulmasına dair göstəriş haqqında
-Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli, 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq Azərbaycan Respublikasının Dövlət Statistika Komitəsi
 qərara alır:
 1. “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı forması təsdiq edilsin (əlavə 1).
 2. “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı formasının doldurulmasına dair göstəriş” təsdiq edilsin (əlavə 2).
@@ -48,7 +48,7 @@ Sətrin nömrəsi | Hüquq pozuntularının növləri | Azərbaycan Respublikas�
 Səlahiyyətli orqanın (vəzifəli şəxsin) gəldiyi nəticələrin işin faktiki hallarına uyğun olmaması | Səlahiyyətli orqan (vəzifəli şəxs) tərəfindən müəyyən edilmiş iş üçün əhəmiyyətli olan halların sübuta yetirilməməsi | Qanunun inzibati məsuliyyət müəyyən edən normasının düzgün tətbiq edilməməsi | Tətbiq edilmiş tənbehin AR-nın İXM-nin 31-34-cü maddələrinin tələblərinə uyğun olmaması
 A | B | C | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
 1 | Sağlamlıq əleyhinə olan inzibati xətalar (Fəsil 20) | 157-163
-2 | Siyasi, sosial və əmək hüquqları əleyhinə olan inzibati xətalar (Fəsil 21) | 164 – 205-1
+2 | İnsan və vətəndaşın hüquq və azadlıqları əleyhinə olan inzibati xətalar (Fəsil 21) | 164 – 205-1
 3 | Narkotik vasitələrin və psixotrop maddələrin qanunsuz dövriyyəsi ilə əlaqədar inzibati xətalar (Fəsil 22) | 206-209
 4 | Əhalinin sanitariya-gigiyena və sanitariya-epidemioloji salamatlığı qaydaları əleyhinə olan inzibati xətalar (Fəsil 23) | 210-226
 5 | Mülkiyyət əleyhinə olan inzibati xətalar (Fəsil 24) | 227-232-1
@@ -66,7 +66,7 @@ A | B | C | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
 17 | Vergilərin, rüsumların ödənilməsi, maliyyə və sığorta qaydaları əleyhinə olan inzibati xətalar (Fəsil 36) | 460-478
 18 | Gömrük qaydaları əleyhinə olan inzibati xətalar (Fəsil 37) | 479-509
 19 | İctimai qayda, ictimai təhlükəsizlik və ictimai mənəviyyat əleyhinə olan inzibati xətalar (Fəsil 38) | 510-525
-20 | İdarəçilik qaydaları əleyhinə olan inzibati xətalar (Fəsil 39) | 526-602-2
+20 | İdarəçilik qaydaları əleyhinə olan inzibati xətalar (Fəsil 39) | 526-602-4
 21 | Hərbi uçot, hərbi qeydiyyat və səfərbərlik qaydaları əleyhinə olan inzibati xətalar (Fəsil 40) | 603-609
 21-1 | Hərbi xidmət əleyhinə olan inzibati xətalar (Fəsil 41) | 610-618
 22 | CƏMİ
@@ -94,7 +94,8 @@ GÖSTƏRİŞ
 6. 23 avqust 2021-ci il tarixli 16/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202108231609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 2 sentyabr 2021-ci il)
 7. 5 avqust 2022-ci il tarixli 19/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202208051909, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 15 avqust 2022-ci il)
 8. 19 sentyabr 2023-cü il tarixli 45/18 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202309194518, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 30 sentyabr 2023-cü il)
-9. 2 oktyabr 2024-cü il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202410023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 oktyabr 2024-cü il) (Bu Qərar 2025-ci il iyulun 1-dən qüvvəyə minir.)
+9. 2 oktyabr 2024-cü il tarixli 36/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202410023609, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 12 oktyabr 2024-cü il)
+10. 15 may 2025-ci il tarixli 11/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202505151109, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 20 may 2025-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 sentyabr 2020-ci il tarixli 20/09 nömrəli Azərbaycan Respublikası Dövlət Statistika Komitəsinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202009142009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 22 sentyabr 2020-ci il) ilə “Birinci instansiya məhkəmələrində inzibati xəta haqqında iş üzrə qərardan verilən şikayətlərə və ya protestlərə baxılmanın nəticəsi barədə” 3-1 №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının Alınmış ilkin məlumatların məxfi saxlanmasına zəmanət verilir”, “Hesabat təqdim edən statistik vahidin:”, “adı____”, “ünvanı____” və “rayonun (şəhərin) adı” sözləri çıxarılmışdır, “İdarə sənədlərinin təsnifatı üzrə formanın kodu” sözləri “Hesabat formasının kodu” sözləri ilə, elektron poçt ünvanını əks etdirən hissəsində “hesabat@azstat.org” sözləri “hesabat@stat.gov.az” sözləri ilə əvəz edilmişdir.
