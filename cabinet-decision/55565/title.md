@@ -1,3 +1,4 @@
+body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Tikinti obyektlərinin elektrik şəbəkəsinə qoşulması və ya əlavə enerji (güc) alması Qaydası”nın təsdiq edilməsi və Azərbaycan Respublikası Nazirlər Kabinetinin “İstehlakçıların elektrik enerjisi (gücü) alması üçün texniki şərtlərin verilməsi və enerji təchizatı şəbəkəsinə qoşulması Qaydaları”nın təsdiq edilməsi haqqında” 2013-cü il 27 avqust tarixli 234 nömrəli və “Məişət abonentlərinin mövcud və ya inşa ediləcək tikinti obyektlərinin elektrik enerjisi (gücü) alması (mövcud 0,4 kV-luq şəbəkədən) üçün texniki şərtlərin, layihə sənədlərinin hazırlanması və verilməsi, habelə enerji təchizatı şəbəkəsinə qoşulması Qaydası”nın təsdiq edilməsi haqqında” 2018-ci il 24 iyul tarixli 326 nömrəli qərarlarının ləğv edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 27 dekabr tarixli 773-VIQD nömrəli Qanununun tətbiqi və “Elektroenergetika haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 723 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 8 fevral tarixli 2034 nömrəli Fərmanının 2.1-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -275,8 +276,10 @@ SİYAHISI
 18. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti.
 19. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 24 fevral 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
-2. 14 mart 2024-cü il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62)
+1. 24 fevral 2024-cü il tarixli 99 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 230)
+2. 14 mart 2024-cü il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 333)
+3. 25 iyun 2024-cü il tarixli 315 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 iyul 2024-cü il, “Xalq” qəzeti, 14 iyul 2024-cü il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 734)
+4. 9 iyul 2024-cü il tarixli 332 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 iyul 2024-cü il, “Xalq” qəzeti, 14 iyul 2024-cü il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 893)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 iyun 2024-cü il tarixli 315 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci, 2-ci və 5-ci hissələri ləğv edilmişdir.
