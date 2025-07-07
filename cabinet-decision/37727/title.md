@@ -10,7 +10,7 @@ Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyina
 QAYDASI (rejimi)
 1. Ümumi müddəalar
 1.1. Bu Qayda “Yaşıllıqların mühafizəsi haqqında” Azərbaycan Respublikasının 2014-cü il 2 may tarixli 957-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 27 iyun tarixli 190 nömrəli Fərmanının 1.1.5-ci yarımbəndinə və “Yaşıllıqların mühafizəsi haqqında” Azərbaycan Respublikasının Qanununda dəyişikliklər edilməsi barədə” Azərbaycan Respublikasının 2017-ci il 31 oktyabr tarixli 840-VQD nömrəli Qanununun tətbiqi və “Yaşıllıqların mühafizəsi haqqında” Azərbaycan Respublikasının 2014-cü il 2 may tarixli 957-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2014-cü il 27 iyun tarixli 190 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 8 dekabr tarixli 1718 nömrəli Fərmanına əsasən hazırlanmışdır və yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydasını, təyinatını və onlardan istifadə qaydasını müəyyən edir.
-1.2. Bu Qayda meşə fondu torpaqlarında, xüsusi mühafizə olunan təbiət əraziləri və obyektlərində, xüsusi mülkiyyətdə olan həyətyanı və bağ sahələrində olan, habelə kənd təsərrüfatı məhsulları istehsalı üçün istifadə edilən bitkilərdən ibarət yaşıllıqlara (əkinlərə) şamil olunmur.
+1.2. Bu Qayda meşə fonduna daxil olan və xüsusi mühafizə olunan təbiət ərazilərində və obyektlərində olan yaşıllıqlara, kənd təsərrüfatı məhsulları istehsalı üçün istifadə edilən bitkilərdən ibarət yaşıllıqlara (əkinlərə), habelə xüsusi mülkiyyətdə olan həyətyanı və bağ sahələrindəki yaşıllıqlara şamil olunmur.[^1]
 1.3. Mədəni abidələr sayılan yaşıllıqlar - landşaft arxitektura abidələri və bağ-park incəsənəti (bağlar, parklar, xiyabanlar, bulvarlar) sahələri “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa və bu Qaydaya uyğun tənzimlənir.
 2. Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası
 2.1. Yaşıllıqların müfəssəl siyahısı (bundan sonra - Siyahı) yaşıllıqların uçotu və monitorinq məlumatları əsasında Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi tərəfindən tərtib edilir və bu Siyahıda dəyişikliklər həmin Nazirlik tərəfindən aparılır.
@@ -20,7 +20,7 @@ QAYDASI (rejimi)
 3. Yaşıllıqların təyinatı
 3.1. Yaşıllıqların təyinatından və istifadə qaydasından (rejimindən) asılı olaraq, şəhərlərdə və digər yaşayış məntəqələrində, infrastruktur obyektlərinin hüdudlarında yaşıllıqların növləri aşağıdakılardır:
 3.1.1. ümumi istifadədə olan yaşıllıqlar (park, meşə-park, bağ, bağça, bulvar ərazisində olan və digər yaşıllıqlar);
-3.1.2. məhdud istifadəli yaşıllıqlar (məhəllədaxili, təhsil və tibb, mədəni-məişət, sənaye müəssisələrinin və digər obyektlərin ərazisində olan yaşıllıqlar);[^1]
+3.1.2. məhdud istifadəli yaşıllıqlar (məhəllədaxili, təhsil və tibb, mədəni-məişət, sənaye müəssisələrinin və digər obyektlərin ərazisində olan yaşıllıqlar);[^2]
 3.1.3. xüsusi təyinatlı yaşıllıqlar:
 3.1.3.1. sənaye müəssisələri və kompleksləri ilə yaşayış zonaları arasında olan yaşıllıqlar;
 3.1.3.2. infrastruktur obyektlərinin (magistral dəmir və avtomobil yollarının, enerji kəmərlərinin və obyektlərinin, su kanallarının, digər obyektlərin) hüdudlarında salınmış yaşıllıq zolaqları, tinglər (şitillər), küçə yaşıllıqları;
@@ -33,7 +33,7 @@ QAYDASI (rejimi)
 4.1.3. yaşıllıq ərazilərinin ekoloji, sağlamlaşdırılma, turizm və rekreasiya məqsədləri ilə istifadəsinə neqativ təsir göstərən təsərrüfat fəaliyyətinin aparılmaması.
 4.2. Yaşıllıqlardan istifadə zamanı istifadəçilər onları zədələməməli və məhv etməməli, o cümlədən onların zədələnməsinə və məhv edilməsinə səbəb ola biləcək aşağıdakı fəaliyyətlərə yol verməməlidirlər:
 4.2.1. yaşıllıq ərazilərinin tikintisi və abadlaşdırılması ilə əlaqədar olan hallar istisna olmaqla, həmin ərazilərdə material və konstruksiyaların anbarlanması;
-4.2.2. yaşıllıqların tullantılar ilə çirkləndirilməsi;[^2]
+4.2.2. yaşıllıqların tullantılar ilə çirkləndirilməsi;[^3]
 4.2.3. yaşıllıqların zədələnməməsi üçün müvafiq tədbirlər görülmədən binaların üstündən qar və buzların yaşıllıq ərazilərinə kürünməsi;
 4.2.4. yarpaq tökümü zamanı xəzəlin ağacların gövdə ətrafına və kolların, çəmənliyin üzərinə toplanaraq yandırılması;
 4.2.5. buzlaşmaya qarşı duz və digər kimyəvi preparatlardan istifadə olunması;
@@ -67,7 +67,9 @@ Sıra №-si | Obyektlər və yaşıllıqlar arasındakı ölçülər | Ağac g�
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 dekabr 2020-ci il, № 253, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 11, maddə 1409)
 2. 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 iyun 2024-cü il, “Xalq” qəzeti, 22 iyun 2024-cü il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, II kitab, maddə 724)
+3. 04 iyul 2025-ci il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 07 iyul 2025-ci il, “Xalq” qəzeti, 26 iyul 2025-ci il, № 153, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 701)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyinatı və onlardan istifadə Qaydası (rejimi)”nın 3.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
-[^2]: 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyinatı və onlardan istifadə Qaydası (rejimi)”nın 4.2.2-ci yarımbəndində “istehsalat və məişət tullantıları” sözləri “tullantılar” sözü ilə əvəz edilmişdir.
+[^1]: 04 iyul 2025-ci il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyinatı və onlardan istifadə Qaydası (rejimi)”nın 1.2-ci bəndində “meşə fondu torpaqlarında, xüsusi mühafizə olunan təbiət əraziləri və obyektlərində, xüsusi mülkiyyətdə olan həyətyanı və bağ sahələrində olan, habelə kənd təsərrüfatı məhsulları istehsalı üçün istifadə edilən bitkilərdən ibarət yaşıllıqlara (əkinlərə)” sözləri “meşə fonduna daxil olan və xüsusi mühafizə olunan təbiət ərazilərində və obyektlərində olan yaşıllıqlara, kənd təsərrüfatı məhsulları istehsalı üçün istifadə edilən bitkilərdən ibarət yaşıllıqlara (əkinlərə), habelə xüsusi mülkiyyətdə olan həyətyanı və bağ sahələrindəki yaşıllıqlara” sözləri ilə əvəz edilmişdir.
+[^2]: 30 noyabr 2020-ci il tarixli 466 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyinatı və onlardan istifadə Qaydası (rejimi)”nın 3.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^3]: 20 iyun 2024-cü il tarixli 304 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yaşıllıqların müfəssəl siyahısının tərtib edilməsi qaydası, təyinatı və onlardan istifadə Qaydası (rejimi)”nın 4.2.2-ci yarımbəndində “istehsalat və məişət tullantıları” sözləri “tullantılar” sözü ilə əvəz edilmişdir.
