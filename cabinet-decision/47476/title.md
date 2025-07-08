@@ -16,8 +16,13 @@ Azərbaycan Respublikası Prezidentinin “Standartlaşdırma haqqında” Azər
 3.9. 41.1.4-cü yarımbənddə “dövlət standartlarına” sözləri “texniki normativ hüquqi aktlara” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 12 oktyabr tarixli 229 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 10, maddə 1011; 2015, № 5, maddə 644) ilə təsdiq edilmiş “Malların təkrar idxal gömrük proseduru altında yerləşdirilməsi Qaydaları”nın 2.3-cü bəndindən “standartlarla və” sözləri çıxarılsın və həmin bəndə “normativ” sözündən sonra “hüquqi” sözü əlavə edilsin.
 5. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 dekabr tarixli 315 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 12, maddə 1379; 2019, № 1, maddə 163, № 7, maddə 1333; Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 12 aprel tarixli 92 nömrəli Qərarı) ilə təsdiq edilmiş “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 3.3-cü bəndində “müəyyən edilmiş” sözləri “beynəlxalq” sözü ilə əvəz edilsin.
-6. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 3 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 747; 2016, № 9, maddə 1585; 2019, № 1, maddələr 164, 167) ilə təsdiq edilmiş “Azərbaycan Respublikasının hava məkanından istifadə Qaydaları”nın 4.7-ci bəndində “ölkədaxili və beynəlxalq tələb, standart, norma və prosedurlara” sözləri “beynəlxalq tələb, standart, norma və prosedurlara, Azərbaycan Respublikasının qanunvericiliyinə” sözləri ilə əvəz edilsin.
+6. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 3 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 747; 2016, № 9, maddə 1585; 2019, № 1, maddələr 164, 167) ilə təsdiq edilmiş “Azərbaycan Respublikasının hava məkanından istifadə Qaydaları”nın 4.7-ci bəndində “ölkədaxili və beynəlxalq tələb, standart, norma və prosedurlara” sözləri “beynəlxalq tələb, standart, norma və prosedurlara, Azərbaycan Respublikasının qanunvericiliyinə” sözləri ilə əvəz edilsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 8 may 2021-ci il
 № 144
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 iyul 2025-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 702)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6-cı bənd ləğv edilmişdir.

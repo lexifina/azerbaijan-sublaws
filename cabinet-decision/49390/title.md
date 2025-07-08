@@ -13,7 +13,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 6. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 25 dekabr tarixli 320 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 12, maddə 1384; 2019, № 1, maddə 164; 2021, № 4, maddə 396) ilə təsdiq edilmiş “Yoxlamaların aparılmasına cəlb edilən şəxslərin anket məlumatlarının toplanması, yoxlanması və onların seçilməsi Qaydası”nda aşağıdakı dəyişikliklər edilsin:
 6.1. 2.1-ci bənddə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – NRYTN yanında DMAA)” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin yanında Dövlət Mülki Aviasiya Agentliyinin (bundan sonra – RİNN yanında DMAA)” sözləri ilə əvəz edilsin;
 6.2. 2.4-cü, 6.1-ci bəndlərdə (birinci cümlədə), 7.1-ci bənddə (birinci və ikinci cümlələrdə), 7.3-cü, 10.2-ci, 13.2-ci, 13.4-cü, 13.5-ci və 13.6-cı (birinci cümlədə) bəndlərdə və 12.1.1-ci yarımbənddə “NRYTN” akronimi “RİNN” akronimi ilə əvəz edilsin.
-7. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 3 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 747; 2016, № 9, maddə 1585; 2019, № 1, maddələr 164, 167; 2021, № 5, maddə 523) ilə təsdiq edilmiş “Azərbaycan Respublikasının hava məkanından istifadə Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+7. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 3 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 747; 2016, № 9, maddə 1585; 2019, № 1, maddələr 164, 167; 2021, № 5, maddə 523) ilə təsdiq edilmiş “Azərbaycan Respublikasının hava məkanından istifadə Qaydaları”nda aşağıdakı dəyişikliklər edilsin:[^1]
 7.1. 2.1.2-ci yarımbənddə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi (bundan sonra – NRYTN)” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra – RİNN)” sözləri ilə əvəz edilsin;
 7.2. 3.14-cü, 3.15-ci, 3.16-cı, 4.2-ci, 4.9-cu, 4.13-cü, 4.16-cı, 4.22-ci, 4.23-cü, 4.26-cı, 4.44-cü, 4.54-cü, 4.58-ci, 4.69-cu, 4.78-ci, 4.79-cu bəndlərdə (birinci və ikinci cümlələrdə), 4.80-ci, 4.81-ci, 4.84-4.86-cı, 5.13-cü, 5.21-ci, 5.23-cü, 5.27-ci, 5.35-ci, 5.43-5.45-ci, 6.2-ci, 8.2-ci, 8.4-cü, 8.9-cu, 9.8-ci, 10.2-ci, 10.37-ci, 11.3-cü bəndlərdə, 4.73.3-cü, 5.47.6-cı, 8.3.1-ci, 8.3.2-ci, 8.6.3-cü, 8.6.4.3-cü, 8.6.4.4-cü, 8.8.1-ci, 8.8.2-ci, 9.3.1.2-ci, 9.5.1-ci, 9.5.2-ci və 10.30.2-ci yarımbəndlərdə “NRYTN” akronimi “RİNN” akronimi ilə əvəz edilsin;
 7.3. 3.17-ci (ikinci cümlədə), 4.10-cu (ikinci və üçüncü cümlələrdə), 4.11-ci, 4.12-ci (birinci cümlədə), 4.17-ci (ikinci cümlədə), 5.20-ci, 5.28-ci, 5.36-cı, 5.37-ci, 5.38-ci, 5.40-cı (birinci cümlədə), 6.5-ci, 8.4-cü, 9.12-ci bəndlərdə “nəqliyyat, rabitə və yüksək texnologiyalar” sözləri “rəqəmsal inkişaf və nəqliyyat” sözləri ilə əvəz edilsin.
@@ -21,3 +21,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 4 aprel 2022-ci il
 № 136
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 iyul 2025-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 702)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bənd ləğv edilmişdir.
