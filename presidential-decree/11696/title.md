@@ -63,7 +63,7 @@ III. NAZİRLİYİN VƏZİFƏLƏRİ
 8.12. müvafiq qanunvericiliklə yetkinlik yaşına çatmayanların baxımsızlığının və hüquq pozuntularının profilaktikası sahəsində tibb müəssisələrinə həvalə edilən məsələləri həll etmək;[^21]
 8.13. tibb müəssisələrini tibb təhsilli kadrlarla təmin etmək məqsədilə tibb təhsili müəssisələrində tibb və əczaçı kadrlarının hazırlanmasına rəhbərlik etmək, həmin kadrların ixtisas üzrə biliklərini və təcrübi vərdişlərini təkmilləşdirmək, qurumlarını ixtisaslı kadrlarla təmin etmək;[^22]
 8.13-1. qanunvericiliyə uyğun olaraq tabeliyində olan dövlət təhsil müəssisələrinin maliyyələşdirilməsini həyata keçirmək;
-8.13-2. səhiyyə işçilərinin əlavə təhsili üzrə tədbirləri, “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq, həkimlərin, əczaçıların və orta tibb və ya əczaçılıq təhsili olan şəxslərin (işçilərin) sertifikasiyasını və digər səhiyyə işçilərinin attestasiyasını həyata keçirmək;[^23]
+8.13-2. səhiyyə işçilərinin əlavə təhsili üzrə tədbirləri, “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq, praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan və ya bu fəaliyyətlə məşğul olmaq istəyən şəxslərin sertifikasiyasını və digər səhiyyə işçilərinin attestasiyasını həyata keçirmək;[^23]
 8.13-3. Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələri istisna olmaqla, digər tibb müəssisələrinin akkreditasiyasını həyata keçirmək;[^24]
 8.13-4. Azərbaycan Respublikasının iştirakçısı olduğu beynəlxalq müqavilələrdə digər qaydalar nəzərdə tutulmadıqda, xarici ölkələrdə tibb və ya əczaçılıq təhsili almış şəxsləri, xarici ölkələrdə hazırlıq alan tibb və əczaçılıq işçilərinin Azərbaycan Respublikasında tibbi və əczaçılıq fəaliyyəti ilə məşğul olmağa buraxılması qaydasına uyğun olaraq, ölkə ərazisində tibb və əczaçılıq fəaliyyəti ilə məşğul olmağa buraxmaq;
 8.13-5. ali və orta ixtisas tibb təhsili müəssisələrinə müvafiq ixtisaslar üzrə qəbul barədə təkliflər vermək;[^25]
@@ -157,7 +157,7 @@ Nazirin müavinləri onlara nazir tərəfindən həvalə edilmiş vəzifələri 
 Azərbaycan Respublikası Prezidentinin 2006-cı il 25 may tarixli 413 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikasının Səhiyyə Nazirliyinin
 STRUKTURU
-1. Azərbaycan Respublikasının Səhiyyə Nazirliyinin aparatı (şöbələr və sektorlar) [^59]
+1. Azərbaycan Respublikasının Səhiyyə Nazirliyinin aparatı (şöbələr və sektorlar)[^59]
 2. Azərbaycan Respublikası Səhiyyə Nazirliyinin strukturuna daxil olan qurumlar:[^60]
 Bakı Şəhər Baş Səhiyyə İdarəsi
 Gəncə Şəhər Səhiyyə İdarəsi
@@ -207,7 +207,8 @@ Respublika Sanitariya-Karantin Müfəttişliyi
 39. 30 may 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 may 2024-cü il, “Azərbaycan” qəzeti, 31 may 2024-cü il, № 113, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 529)
 40. 3 iyun 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 iyun 2024-cü il, “Azərbaycan” qəzeti, 4 iyun 2024-cü il, № 116, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 647)
 41. 24 dekabr 2024-cü il tarixli 263 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 dekabr 2024-cü il, “Xalq” qəzeti, 25 dekabr 2024-cü il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1369)
-42. 22 may 2025-ci il tarixli 396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 23 may 2025-ci il, № 106)
+42. 22 may 2025-ci il tarixli 396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 may 2025-ci il, “Xalq” qəzeti, 23 may 2025-ci il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 458)
+43. 11 iyul 2025-ci il tarixli 438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2025-ci il, “Azərbaycan” qəzeti, 12 iyul 2025-ci il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 641)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 aprel 2021-ci il tarixli 1322 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “87” rəqəmləri “88” rəqəmləri ilə əvəz edilmişdir.
@@ -215,14 +216,14 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     22 may 2025-ci il tarixli 396 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissəsində “130” rəqəmləri “138” rəqəmləri ilə əvəz edilmişdir.
 [^2]: 21 dekabr 2009-cu il tarixli 195 nömrəli Azərbaycan Respublikasının Prezidentinin Fərmanı ilə «Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə»nin 5-ci bənddə «mövcud qanunvericiliyə zidd olmayan» sözləri «qanunvericilikdə nəzərdə tutulan» sözləri ilə əvəz edilmişdir.
     27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 5-ci bənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     5. Nazirliyin saxlanma xərcləri və fəaliyyəti Azərbaycan Respublikasının dövlət büdcəsi və qanunvericilikdə nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.
 [^3]: 27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin yeni məzmunda 7.1-1-ci və 8.1-2-ci yarımbəndlər əlavə edilmişdir.
 [^4]: 12 iyun 2021-ci il tarixli 1355 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.1-ci bəndinə “əhaliyə” sözündən əvvəl “tabeliyində olan tibb müəssisələri vasitəsilə” sözləri əlavə edilmişdir.
 [^5]: 15 fevral 2011-ci il tarixli 381 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 8.1-1-ci bənd əlavə edilmişdir.
     12 iyun 2021-ci il tarixli 1355 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.1-1-ci bəndi ləğv edilmişdir.
 [^6]: 27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.3-cü yarımbənd yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     8.3. dövlət proqramlarının və inkişaf konsepsiyalarının həyata keçirilməsini öz səlahiyyətləri daxilində təmin etmək;
 [^7]: 27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”yə yeni məzmunda 8.4-1 – 8.4-4-cü yarımbəndlər əlavə edilmişdir.
 [^8]: 26 sentyabr 2013-cü il tarixli 994 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8.5-ci bəndə “qeyri-dövlət” sözündən əvvəl “uşaqların icbari dispanserizasiyasının həyata keçirilməsinə nəzarəti,” sözləri əlavə edilmişdir.
@@ -252,6 +253,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.13-cü yarımbəndə birinci halda “tibb” sözündən əvvəl “tibb müəssisələrini tibb təhsilli kadrlarla təmin etmək məqsədilə” sözləri əlavə edilmişdir və həmin yarımbənddən “, qurumlarını ixtisaslı kadrlarla təmin etmək” sözləri çıxarılmışdır.
 [^23]: 15 fevral 2011-ci il tarixli 381 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 8.13-1-ci və 8.13-2-ci bəndlər əlavə edilmişdir.
     27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.13-2-ci yarımbənddə “qanunvericiliyə uyğun olaraq həkimlərin və əczaçıların” sözləri “Əhalinin sağlamlığının qorunması haqqında” Azərbaycan Respublikası Qanununa uyğun olaraq, həkimlərin, əczaçıların və orta tibb və ya əczaçılıq təhsili olan şəxslərin (işçilərin)” sözləri ilə əvəz edilmişdir.
+    11 iyul 2025-ci il tarixli 438 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.13-2-ci yarımbəndində “həkimlərin, əczaçıların və orta tibb və ya əczaçılıq təhsili olan şəxslərin (işçilərin)” sözləri “praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan və ya bu fəaliyyətlə məşğul olmaq istəyən şəxslərin” sözləri ilə əvəz edilmişdir.
 [^24]: 2 iyun 2020-ci il tarixli 1048 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”yə yeni məzmunda 8.13-3-cü bənd əlavə edilmişdir.
     18 iyul 2023-cü il tarixli 2227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”nin 8.13-3-cü bəndindən “Tibbi Ərazi Bölmələrini İdarəetmə Birliyinin tabeliyindəki tibb müəssisələri istisna olmaqla, digər” sözləri çıxarılmışdır.
 [^25]: 27 oktyabr 2023-cü il tarixli 2335 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Səhiyyə Nazirliyi haqqında Əsasnamə”yə yeni məzmunda 8.13-4-cü və 8.13-5-ci yarımbəndlər əlavə edilmişdir.
