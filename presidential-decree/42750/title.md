@@ -159,7 +159,9 @@ baza məbləği × məhsul əmsalı = məhsul subsidiyası
 7. 4 mart 2022-ci il tarixli 1622 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 5 mart 2022-ci il, № 50, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 210)
 8. 17 oktyabr 2023-cü il tarixli 2329 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 oktyabr 2023-cü il, “Xalq” qəzeti, 18 oktyabr 2023-cü il, № 227, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 10, maddə 1377)
 9. 6 iyun 2024-cü il tarixli 88 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 iyun 2024-cü il, “Xalq” qəzeti, 8 iyun 2024-cü il, № 120, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 6, I kitab, maddə 654)
-10. 17 dekabr 2024-cü il tarixli 250 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 dekabr 2024-cü il, “Xalq” qəzeti, 18 dekabr 2024-cü il, № 279)
+10. 17 dekabr 2024-cü il tarixli 250 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 dekabr 2024-cü il, “Xalq” qəzeti, 18 dekabr 2024-cü il, № 279, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1356)
+11. 28 fevral 2025-ci il tarixli 345 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 fevral 2025-ci il, “Xalq” qəzeti, 1 mart 2025-ci il, № 46, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 137)
+12. 11 iyul 2025-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2025-ci il, “Azərbaycan” qəzeti, 12 iyun 2025-ci il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 642)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 dekabr 2019-cu il tarixli 896 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3.2-ci bənddə “Subsidiya” sözü “Elektron kənd təsərrüfatı” sözləri ilə əvəz edilmişdir.
@@ -223,6 +225,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^33]: 17 oktyabr 2023-cü il tarixli 2329 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.14-cü bəndin birinci cümləsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Məhsul subsidiyası ilə bağlı fermerlər hər il iyun ayının 1-dək bu Qaydanın 3.8.1-ci yarımbəndində nəzərdə tutulan elektron bəyannaməni (müraciəti), dekabrın 15-dək məhsulun tədarükçüyə təhvil verilməsi barədə sənədləri (məhsulun qəbul qəbzlərini), tədarükçülər isə təhvil aldıqları kənd təsərrüfatı məhsulunun növü və miqdarı barədə məlumatları SİS-ə daxil etməlidirlər.
+    11 iyul 2025-ci il tarixli 439 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.14-cü bəndinin birinci cümləsindən “məhsulun qəbul qəbzlərini və (və ya)” sözləri çıxarılmışdır.
 [^34]: 12 mart 2021-ci il tarixli 1300 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Kənd təsərrüfatı məhsulları istehsalının subsidiyalaşdırılması Qaydası”nın 3.17-ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.17. Təqvim ili ərzində istifadə edilməyən subsidiya məbləği büdcəyə qaytarılır.
