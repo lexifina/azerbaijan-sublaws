@@ -14,9 +14,14 @@ baş miqrasiya xidməti çavuşu üçün – 4 lent;
 miqrasiya xidməti çavuşu üçün – 3 lent;
 kiçik miqrasiya xidməti çavuşu üçün – 2 lent.
 29-2. Lent qızılı rəngli metaldan hazırlanır, üzərində aypara və səkkizguşəli ulduz həkk olunur. Arxasına, ölçüləri 1x4,7 sm olmaqla, nazik metal tutacaq lehimlənir.”.
-2. “Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətində qulluq keçən kiçik xüsusi rütbəsi olan işçilərin xüsusi geyim formasının və fərqlənmə nişanlarının təsvirləri” təsdiq edilsin (əlavə olunur).
+2. “Azərbaycan Respublikasının Dövlət Miqrasiya Xidmətində qulluq keçən kiçik xüsusi rütbəsi olan işçilərin xüsusi geyim formasının və fərqlənmə nişanlarının təsvirləri” təsdiq edilsin (əlavə olunur).[^1]
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 7 may 2013-cü il
 № 891
  | Azərbaycan Respublikasının Prezidentinin 2013-cü il 7 may tarixli 891 nömrəli Fərmanı ilə təsdiq edilmişdir
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+11 iyul 2025-ci il tarixli 434 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 iyul 2025-ci il, “Xalq” qəzeti, 12 iyul 2025-ci il, № 141, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 637)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 11 iyul 2025-ci il tarixli 434 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
