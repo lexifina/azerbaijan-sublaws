@@ -32,7 +32,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 11.4. kənd təsərrüfatının siyahıyaalınmasının başlanılmasına azı 2 (iki) ay qalmış onun keçirilməsi üçün zəruri olan metodoloji və digər materialların, habelə əhalinin məlumatlandırılması üçün əyani vəsaitlərin çap edilməsini, videoçarxların hazırlanmasını təmin etsin;
 11.5. kənd təsərrüfatının siyahıyaalınmasına, o cümlədən sınaq siyahıyaalınmasına cəlb olunacaq təlimatçı-nəzarətçilərin və sayıcıların seçilməsini və təlimatlandırılmasını təmin etsin;
 11.6. kənd təsərrüfatının siyahıyaalınmasının əhəmiyyəti haqqında mediada xüsusi maarifləndirici materialların yayımlanması üçün müvafiq tədbirlər görsün;
-11.7. kənd təsərrüfatının siyahıyaalınması başa çatdıqdan sonra bu məqsəd üçün alınmış planşet tipli kompüterlərin Azərbaycan Respublikası Elm və Təhsil Nazirliyinin balansına verilməsi məqsədilə qanunvericiliyə uyğun zəruri tədbirlər görsün.
+11.7. kənd təsərrüfatının siyahıyaalınması başa çatdıqdan sonra bu məqsəd üçün alınmış planşet tipli kompüterlərin Azərbaycan Respublikasının şəhər, rayon və şəhər rayonlarının icra hakimiyyəti başçılarının inzibati ərazi dairələri və sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin (hər birinə bir ədəd olmaqla) və Azərbaycan Respublikası Elm və Təhsil Nazirliyinin balansına verilməsi məqsədilə qanunvericiliyə uyğun zəruri tədbirlər görsün. [^1]
 12. Naxçıvan Muxtar Respublikasının Nazirlər Kabineti və Azərbaycan Respublikasının şəhər, rayon, şəhər rayonlarının icra hakimiyyətləri:
 12.1. siyahıyaalma ilə əlaqədar hazırlıq və onun keçirilməsi üzrə tədbirlərin vaxtında və mütəşəkkil yerinə yetirilməsini, qarşıya çıxan çətinliklərin operativ surətdə aradan qaldırılmasını, siyahıyaalmaya cəlb olunacaq təlimatçı-nəzarətçilərin və sayıcıların vaxtında müəyyənləşdirilməsini təmin etmək məqsədilə 2024-cü ilin sonunadək Naxçıvan Muxtar Respublikası Baş nazirinin müavininin, şəhər, rayon və şəhər rayonlarının icra hakimiyyəti başçıları müavinlərinin sədrliyi ilə kənd təsərrüfatının siyahıyaalınmasına yardım komissiyaları yaratsınlar;
 12.2. şəhər, qəsəbə, kənd və sahə inzibati ərazi dairələri üzrə təsərrüfatbaşına uçot sənədləri məlumatlarının aktuallaşdırılmasını və 2025-ci il aprelin 1-dən gec olmayaraq Azərbaycan Respublikası Dövlət Statistika Komitəsinin elektron informasiya sisteminə daxil edilməsini təmin etsinlər;
@@ -61,3 +61,8 @@ Azərbaycan Respublikası Qida Təhlükəsizliyi Agentliyinın sədrinin müavin
 Azərbaycan Dövlət İqtisad Universitetinin rektoru
 Azərbaycan Dövlət Aqrar Universitetinin rektoru
 Ağsu Rayon İcra Hakimiyyətinin başçısı.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 iyul 2025-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyul 2025-ci il, “Xalq” qəzeti, 27 iyul 2025-ci il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 711)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 iyul 2025-ci il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 11.7-ci bəndinə “kompüterlərin” sözündən sonra “Azərbaycan Respublikasının şəhər, rayon və şəhər rayonlarının icra hakimiyyəti başçılarının inzibati ərazi dairələri və sahə inzibati ərazi dairələri üzrə nümayəndəliklərinin (hər birinə bir ədəd olmaqla) və” sözləri əlavə edilmişdir.
