@@ -33,5 +33,10 @@ QAYDALARI
 3.2. Məlumatlar dəqiqləşdirildikdən sonra 10 (on) gün müddətində məlumat bankına göndərilir.
 3.3. Məlumat bankına daxil edilmiş aidiyyəti məlumatlara əlavələrin və ya dəyişikliklərin edilməsi bilavasitə bu məlumatları təqdim etmiş qurumların səlahiyyəti daxilindədir.
 4. Yekun müddəalar
-4.1. Məişət zorakılığı ilə bağlı məlumat bankında toplanmış məlumatların konfidensiallığı Komitə tərəfindən təmin edilir. Məişət zorakılığı ilə bağlı məlumatlar yalnız qanunvericiliklə müəyyən edilmiş hallarda və qaydada verilməlidir. Məişət zorakılığı ilə bağlı statistik məlumatlar adsızlaşdırılmış şəkildə açıqlanmalıdır.
+4.1. Məişət zorakılığı ilə bağlı məlumat bankında toplanmış məlumatların konfidensiallığı Komitə tərəfindən təmin edilir. Məişət zorakılığı ilə bağlı məlumatlar yalnız qanunla müəyyən edilmiş hallarda və qaydada verilməlidir. Məişət zorakılığı ilə bağlı statistik məlumatlar adsızlaşdırılmış şəkildə açıqlanmalıdır. [^1]
 4.2. Komitə tərəfindən məlumat bankında məişət zorakılığı halları üzrə toplanan məlumatlar əsasında ümumiləşdirmələr və təhlil materialları hazırlanır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyul 2025-ci il, “Xalq” qəzeti, 27 iyul 2025-ci il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 712)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Məişət zorakılığı ilə bağlı məlumat bankının təşkili və aparılması Qaydaları”nın 4.1-ci bəndinin ikinci cümləsində “qanunvericiliklə” sözü “qanunla” sözü ilə əvəz edilmişdir.

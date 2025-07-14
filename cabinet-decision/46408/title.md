@@ -42,8 +42,10 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 “1. Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətinin Gəncə Müalicə Diaqnostika Mərkəzinin işçilərinin aylıq vəzifə maaşları Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 28 fevral tarixli 68 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət büdcəsindən maliyyələşdirilən müəssisələrdə (Azərbaycan Milli Elmlər Akademiyasının (AMEA-nın), AMEA-nın Naxçıvan və Gəncə bölmələrinin tabeliyində olan elmi müəssisə və təşkilatlar istisna olmaqla) çalışan işçilərin əməyinin ödənilməsinin Vahid Tarif Cədvəli”nə müvafiq olaraq müəyyən edilsin.”;
 7.3. 2-ci (hər iki halda) və 3-cü hissələrdə ismin müvafiq hallarında “mərkəzləri” sözü ismin müvafiq hallarında “mərkəzi” sözü ilə əvəz edilsin;
 7.4. 4-cü hissə ləğv edilsin.
-8. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 fevral tarixli 46 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 189; 2019, № 3, maddə 518) ilə təsdiq edilmiş “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 1.5-ci bəndində və 2.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin.
+8. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 fevral tarixli 46 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 189; 2019, № 3, maddə 518) ilə təsdiq edilmiş “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 1.5-ci bəndində və 2.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin. [^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 noyabr 2020-ci il
 № 469
+
+[^1]: 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8-ci bənd ləğv edilmişdir.

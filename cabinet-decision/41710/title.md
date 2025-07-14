@@ -2,7 +2,7 @@ Azərbaycan Respublikası Nazirlər Kabinetinin “Azərbaycan Dəmir Yolları�
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Əlilliyi olan şəxslərin hüquqları haqqında” Azərbaycan Respublikasının 2018-ci il 31 may tarixli 1153-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2018-ci il 18 iyul tarixli 213 nömrəli Fərmanının 1.1.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 15 fevral tarixli 36 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 2, maddə 156; 2013, № 6, maddə 766; 2014, № 5, maddə 575; 2016, № 3, maddə 580, № 4, maddə 792; 2017, № 8, maddə 1613) ilə təsdiq edilmiş “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyətinin Nizamnaməsi”nin 3.2.38-ci yarımbəndində “əlillərə və sağlamlıq imkanları məhdud uşaqlara” sözləri “əlilliyi olan şəxslərə” sözləri ilə əvəz edilsin.
-2. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 fevral tarixli 46 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 189) aşağıdakı dəyişikliklər edilsin:
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 fevral tarixli 46 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 189) aşağıdakı dəyişikliklər edilsin: [^1]
 2.1. həmin Qərara aşağıdakı məzmunda 1-1-ci hissə əlavə edilsin:
 “1-1. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.”;
 2.2. həmin Qərarla təsdiq edilmiş “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 3.5-ci bəndində “sağlamlıq imkanları məhdud” sözləri “əlilliyi olan” sözləri ilə əvəz edilsin.
@@ -22,3 +22,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 7 mart 2019-cu il
 № 84
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyul 2025-ci il, “Xalq” qəzeti, 27 iyul 2025-ci il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 712)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
