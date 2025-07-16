@@ -1958,6 +1958,7 @@ Sıra №-si | Adları | Sektorun kodu | Proqramın kodu | Altproqramın kodu | 
 12.1. | Altproqram. Bitkiçilik məhsulları istehsalının dəstəklənməsi | 09 | 01 | 01 | 000
 12.1.1. | Əkin subsidiyasının verilməsi | 09 | 01 | 01 | 001
 12.1.2. | Məhsul subsidiyasının verilməsi | 09 | 01 | 01 | 002
+12.1.3. | Dincə qoyulmuş torpaq subsidiyasının verilməsi[^284] | 09 | 01 | 01 | 031
 12.2. | Altproqram. Toxum və ting istehsalının dəstəklənməsi | 09 | 01 | 02 | 000
 12.2.1. | Toxum subsidiyasının verilməsi | 09 | 01 | 02 | 003
 12.2.2. | Ozonlaşdırma texnologiyasını tətbiq etməklə yerli sortların məhsuldarlığının artırılması | 09 | 01 | 02 | 004
@@ -4204,3 +4205,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     164. | Qaçqın və məcburi köçkünlərin yaşayış məntəqələrində sanitar təmizlik | 025 | 3 | 164
      | Proqram. “Ətraf mühitin mühafizəsi” bölməsində nəzərdə tutulmuş ehtiyat vəsait | 026 | 0 | 000
     Qeyd. “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı” Ortamüddətli Xərclər Çərçivəsinin və nəticəəsaslı büdcə mexanizminin pilot əsasda tətbiq edildiyi büdcə xərclərinin funksional təsnifatının “Təhsil”, “Kənd Təsərrüfatı” və “Ətraf mühitin mühafizəsi” bölmələrini əhatə edir.
+[^284]: 15 iyul 2025-ci il tarixli 212 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının büdcə xərclərinin proqram təsnifatı”na yeni məzmunda 12.1.3-cü yarımbənd əlavə edilmişdir.
