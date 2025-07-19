@@ -28,27 +28,32 @@ Bu normalarda aşağıda göstərilən normativ sənədlərə istinad edilmişdi
 “Ətraf mühitə və insan sağlamlığına mənfi təsir göstərən vibrasiya və səs-küy çirklənmələri normaları” (Azərbaycan Respublikası Prezidentinin 08.07.2008-ci il tarixli 796 №-li Fərmanı ilə təsdiq edilmişdir);
 AzDTN 2.1-1 | Yüklər və təsirlər;
 AzDTN 2.6-1 | Dövlət şəhərsalma norma və qaydaları. Şəhər, qəsəbə və kənd yaşayış məskənlərinin planlaşdırılması və tikilib abadlaşdırılması;
-МСН 2.02-01-97 | Bina və qurğuların yanğın təhlükəsizliyi;
-МСН 3.02-01-2002 | İstehsalat binaları;
-МСН 4.02-02-2004 | İstilik şəbəkələri;
-СНиП 2.01.01-82 | İnşaat klimatologiyası və geofizika;
-СНиП 2.04.01-85* | Binaların daxili su kəmərləri və kanalizasiyası;
-СНиП 2.04.14-88 * | Avadanlıqların və boru kəmərlərinin istilik izolyasiyası;
-СНиП 2.08.01-89* | Yaşayış binaları;
-СНиП 2.08.02-89* | İctimai binalar və qurğular;
-СНиП 2.09.04-87 | İnzibati və məişət binaları;
-СНиП II-3-79* | İnşaat istilik texnikası;
-ОНТП 24-86 | Otaqların və binaların partlayış-yanğın və yanğın təhlükəliliyi kateqoriyalarının müəyyən edilməsi;
+AzDTN 2.12-4 | Binaların istilik mühafizəsi. Layihələndirmə normaları; [^1]
+AzDTN 2.12-6 | Avadanlıqların və boru kəmərlərinin istilik izolyasiyası. Layihələndirmə normaları;
+AzDTN 1.6-2* | Tikintinin təşkili;
+DÜİST 21.602-2003 | İsitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin layihə sənədlərinin yerinə yetirilməsi qaydaları;
+TNvəQ 3.05.01-85 | Binaların daxili sanitar-texniki sistemləri;
+DTN 2.02-01-97[^2] | Bina və qurğuların yanğın təhlükəsizliyi;
+DTN 3.02-01-2002 | İstehsalat binaları;
+DTN 4.02-02-2004 | İstilik şəbəkələri;
+TN və Q 2.01.01-82 | İnşaat klimatologiyası və geofizika;
+TN və Q 2.04.01-85* | Binaların daxili su kəmərləri və kanalizasiyası;
+TN və Q 2.04.14-88 * | Avadanlıqların və boru kəmərlərinin istilik izolyasiyası;
+TN və Q 2.08.01-89* | Yaşayış binaları;
+TN və Q 2.08.02-89* | İctimai binalar və qurğular;
+TN və Q 2.09.04-87 | İnzibati və məişət binaları;
+TN və Q II-3-79* | İnşaat istilik texnikası;
+TLÜN 24-86 | Otaqların və binaların partlayış-yanğın və yanğın təhlükəliliyi kateqoriyalarının müəyyən edilməsi;
 ОНД-86 | Müəssisələr tullantılarında olan zərərli maddələrin atmosfer havasında konsentrasiyalarının hesablanması metodikası;
-ПУЭ | Elektrik qurğularının quraşdırılması qaydaları (6-cı nəşr);
-ГОСТ 12.1.003-83 | Səs-küy. Ümumi təhlükəsizlik tələbləri;
-ГОСТ12.1.005-88 | İşçi zonanın havası üçün ümumi sanitar-gigiyenik tələblər;
-ГОСТ 2874-82 | İçməli su. Gigiyena tələbləri və keyfiyyətə nəzarət;
-ГОСТ 3262-75 | Polad su-qaz boruları. Texniki şərtlər;
-ГОСТ 8433-81 | Yardımçı maddələr;
-ГОСТ 8732-78 | Tikişsiz isti deformasiya edilmiş polad boru. Sortament;
-ГОСТ 10704-91 | Düz tikişli soyuq elektrik qaynaqlı polad boru. Sortament;
-ГОСТ 24751-31 | Havaötürücü texniki avadanlıqlar. Birləşmələrin en kəsiyi üzrə nominal ölçüləri.
+EQQQ | Elektrik qurğularının quraşdırılması qaydaları (6-cı nəşr);
+DÜİST 12.1.003-83 | Səs-küy. Ümumi təhlükəsizlik tələbləri;
+DÜİST 12.1.005-88 | İşçi zonanın havası üçün ümumi sanitar-gigiyenik tələblər;
+DÜİST 2874-82 | İçməli su. Gigiyena tələbləri və keyfiyyətə nəzarət;
+DÜİST 3262-75 | Polad su-qaz boruları. Texniki şərtlər;
+DÜİST 8433-81 | Yardımçı maddələr;
+DÜİST 8732-78 | Tikişsiz isti deformasiya edilmiş polad boru. Sortament;
+DÜİST 10704-91 | Düz tikişli soyuq elektrik qaynaqlı polad boru. Sortament;
+DÜİST 24751-31 | Havaötürücü texniki avadanlıqlar. Birləşmələrin en kəsiyi üzrə nominal ölçüləri.
 3. Əsas anlayışlar
 Bu normalarda aşağıdakı əsas anlayışlardan istifadə olunur:
 aralıq boşluğu - sobanın və ya tüstü kanalının (borusunun) xarici səthindən yanan və ya çətin yanan materiallardan olan, alovlanmaya qarşı mühafizə edilmiş və ya edilməmiş divar və ya arakəsməyə qədər olan məsafə;
@@ -91,7 +96,7 @@ zərərli maddələr - dövlət sanitariya-epidemioloji xidməti tərəfindən z
 4.1. İsitmə, ventilyasiya və havanın kondisiyalaşdırılması layihələrində aşağıdakıları təmin edən texniki həllər nəzərdə tutulmalıdır:
 a) yaşayış, ictimai, həmçinin müəssisələrin inzibati-məişət binalarının (bundan sonra - inzibati-məişət binaları) xidmət edilən zonasında normalaşdırılan meteoroloji şəraiti və havanın təmizliyini;
 b) istənilən təyinatlı binalarda istehsalat, laboratoriya və anbar (bundan sonra - istehsalat) sahələrinin işçi zonasında normalaşdırılan meteoroloji şəraiti və havanın təmizliyini;
-c) isitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin və avadanlığın işləməsi zamanı səs-küyün və vibrasiyanın normalaşdırılan səviyyəsini (qəza ventilyasiyası və tüstüyə qarşı mühafizə sistemləri üçün ГОСТ 12.1.003-ə uyğun olaraq avadanlığın işləməsi və ya yoxlanılması zamanı, avadanlığın quraşdırıldığı sahələrdə səs-küy 110 dBA-dan, impulslu səs-küy isə 125 dBA-dan çox olmamaqla yol verilir);
+c) isitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin və avadanlığın işləməsi zamanı səs-küyün və vibrasiyanın normalaşdırılan səviyyəsini (qəza ventilyasiyası və tüstüyə qarşı mühafizə sistemləri üçün DÜİST 12.1.003-ə uyğun olaraq avadanlığın işləməsi və ya yoxlanılması zamanı, avadanlığın quraşdırıldığı sahələrdə səs-küy 110 dBA-dan, impulslu səs-küy isə 125 dBA-dan çox olmamaqla yol verilir);
 ç) isitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin təmirə yararlılığını;
 d) isitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin partlayış və yanğın təhlükəsizliyini.
 Layihələrdə isitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin istismarı üçün işçi heyəti nəzərdə tutulmalıdır.
@@ -99,7 +104,7 @@ Layihələrdə isitmə, ventilyasiya və havanın kondisiyalaşdırılması sist
 4.3. Aqressiv mühitli sahələrdə yerləşdirilən, həmçinin aqressiv mühitli havanın xaric edilməsi üçün nəzərdə tutulmuş isitmə-ventilyasiya avadanlığının, boru və havakəmərlərinin korroziyaya uğramayan materiallardan və ya korroziyaya qarşı mühafizə örtükləri ilə nəzərdə tutulmalıdır.
 4.4. Otaqlarda yerləşdirilən isitmə və ventilyasiya avadanlığının, boru və havakəmərlərinin isti səthləri qazların, buxarların, aerozolların və tozun alovlanması təhlükəsini yaratdıqda, istilik izolyasiya konstruksiyasının səthində olan temperaturu qeyd olunan maddələrin öz-özünə alovlanma temperaturundan ən azı 20 % aşağı nəzərdə tutmaqla, izolyasiya edilməlidir.
 Qeyd. İzolyasiya səthində olan temperaturu göstərilən səviyyəyə qədər endirmək mümkün olmadıqda isitmə və ventilyasiya avadanlığı, boru və havakəmərləri göstərilən otaqda yerləşdirilməməlidir.
-4.5. İstilik izolyasiya konstruksiyaları СНиП 2.04.14-ə uyğun olaraq layihələndirilməlidir.
+4.5. İstilik izolyasiya konstruksiyaları TN və Q 2.04.14-ə uyğun olaraq layihələndirilməlidir.
 4.6. İsitmə və ventilyasiya sistemləri üçün qeyri-standart avadanlığın, havakəmərlərinin və istilik izolyasiya konstruksiyalarının hazırlanması tikintidə istifadəsinə yol verilən materiallardan nəzərdə tutulmalıdır.
 5. Hesabi şərtlər
 5.1. Yaşayış, ictimai və inzibati-məişət otaqlarının xidmət edilən zonasında meteoroloji şərait yolverilən normalar həddində əlavə 1, istehsalat sahələrinin (meteoroloji şəraiti digər normativ sənədlərlə təyin edilən sahələrdən başqa) daimi və müvəqqəti iş yerlərində isə əlavə 2 üzrə qəbul edilməlidir.
@@ -141,7 +146,7 @@ vn, tn - otağın xidmət edilən zonasında və ya sahənin işçi zonasının 
 К - havanın otaqda normalaşdırılan hərəkət sürətindən şırnaqda olan maksimal hava sürətinə keçid əmsalı olub, əlavə 6-ya görə müəyyən edilir;
 Δt1, Δt2 - müvafiq olaraq hava şırnağında temperaturun normalaşdırılan qiymətindən yolverilən kənara çıxması olub, °C, əlavə 7-yə əsasən müəyyən edilir.
 Havapaylayıcılar otağın xidmət edilən və ya işçi zonasında yerləşdirildikdə, onlardan 1 m məsafədə havanın hərəkət sürəti və temperaturu normalaşdırılmır.
-5.11. Ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin hesablanması zamanı istehsalat sahələrində iş yerlərinin işçi zonasında olan havada zərərli maddələrin qatılığı ГОСТ 12.1.005-ə uyğun təyin edilmiş işçi zonanın havasında olan YVQ-ya bərabər qəbul edilməlidir.
+5.11. Ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin hesablanması zamanı istehsalat sahələrində iş yerlərinin işçi zonasında olan havada zərərli maddələrin qatılığı DÜİST 12.1.005-ə uyğun təyin edilmiş işçi zonanın havasında olan YVQ-ya bərabər qəbul edilməlidir.
 5.12. Havapaylayıcıların və digər vurucu qurğuların çıxışlarında otağa vurulan havada zərərli maddələrin qatılığı, bu maddələrin havaqəbuledici qurğuların qoyulduğu yerlərdə fon qatılıqları nəzərə alınmaqla aparılan hesablamaya uyğun qəbul edilməli və aşağıdakı həddi keçməməlidir:
 a) istehsalat və inzibati-məişət otaqları üçün – işçi zonanın havasındakı YVQ-nın 30 %-ni;
 b) yaşayış və ictimai otaqları üçün – yaşayış məntəqələrinin havasındakı YVQ-nı.
@@ -165,6 +170,7 @@ b) infiltrasiya olunan xarici havanın qızdırılmasına sərf edilən istilik 
 c) materialların, avadanlıq və nəqliyyat vasitələrinin qızdırılmasına sərf edilən istilik;
 ç) elektrik cihazlarından, işiqlandırmadan, texnoloji avadanlıqdan, kommunikasiyalardan, materiallardan, insanlardan və digər istilik mənbələrindən müntəzəm daxil olan istilik; bu zaman yaşayış binalarının otaq və mətbəxlərinə daxil olan istilik seli döşəmənin hər 1 m² sahəsi üçün 10 Vt-dan az olmayaraq qəbul edilməlidir.
 Otaqlarda temperatur fərqi 3°С və daha az olduqda daxili qoruyucu konstruksiyalardan istilik itkilərinin nəzərə alınmamasına yol verilir.
+İsitmə və ventilyasiya sistemləri üzrə istilik yüklərin hesablanmasının Əlavə 26-ya uyğun yerinə yetirilməsi tövsiyə edilir.[^3]
 6.2. İnfiltrasiya olunan xarici havanın sərfi, küləyin hərəkət sürətini B parametrləri üzrə qəbul etməklə müəyyən edilməlidir. B parametrləri üzrə küləyin sürəti A parametrləri üzrə olan sürətdən az olduqda qızdırıcı cihazlar A parametrlərinə görə yoxlanılmalıdır.
 Küləyin sürəti əlavə 8-ə uyğun olaraq qəbul edilməlidir.
 6.3. İsitmə sistemləri (qızdırıcı cihazlar, istilikdaşıyıcı, istilikdaşıyıcının və ya istilik verən səthlərinin həddi temperaturu) binaların və otaqların təyinatından asılı olaraq əlavə 11-ə uyğun qəbul edilməlidir. Boruları istiliyədavamlı polimer materiallardan olan isitmə sistemlərində istilikdaşıyıcının parametrləri (temperatur, təzyiq), boruların hazırlanmasına dair normativ sənədlərdə göstərilən yol verilən həddi qiymətlərdən cox olmamalıdır, lakin 90°С və 1,0 MPa-dan yuxarı olmamaqla.
@@ -182,7 +188,7 @@ Küləyin sürəti əlavə 8-ə uyğun olaraq qəbul edilməlidir.
 6.12. Bir işçiyə 50 m²-dən çox döşəmə sahəsi düşən istehsalat sahələrinin isitmə sistemləri, daimi iş yerlərində havanın hesabi temperaturunun bənd 5.1-ə uyğun, müvəqqəti iş yerlərində isə 10°C-dən az olmamaqla daha alçaq temperaturun təmin edilməsi üçün layihələndirilməlidir.
 6.13. Yay dövründə xarici havanın hesabi temperaturu 25°C və daha yüksək olan (A parametrləri) rayonlarda yerləşən binalar üçün isitmə sistemindən otaqların soyudulması məqsədilə istifadə edilməsinə yol verilir. Bu zaman otağın döşəməsinin yanında hava temperaturunun (cihazdan 1 m-dən çox olan məsafədə) normalaşdırılan temperaturdan 2°C-dən çox aşağı olmasına yol verilmir.
 Qızdırıcı cihazlardan otaqların soyudulması məqsədilə istifadə edildikdə, onların səthinin temperaturu, otaqdakı havanın şeh nöqtəsi temperaturundan ən azı 1°C artıq qəbul edilməlidir.
-6.14. Yaşayış binalarının isitməsi layihələndirilərkən МСН 4.02-02 uyğun olaraq hər bir mənzilə, bu binada yerləşən ictimai təyinatlı otaqlara, həmçinin bütövlükdə bütün binaya və ya seksiyaya (bölməyə) verilən istilik sərfinin tənzimləməsini və uçotunu təmin edən texniki həllər nəzərdə tutulmalıdır.
+6.14. Yaşayış binalarının isitməsi layihələndirilərkən DTN 4.02-02 uyğun olaraq hər bir mənzilə, bu binada yerləşən ictimai təyinatlı otaqlara, həmçinin bütövlükdə bütün binaya və ya seksiyaya (bölməyə) verilən istilik sərfinin tənzimləməsini və uçotunu təmin edən texniki həllər nəzərdə tutulmalıdır.
 Hər bir mənzilin istilik sərfinin (ümumi sayğacın göstəricisi nəzərə alınmaqla) müəyyən edilməsi üçün yaşayış binalarında nəzərdə tutulmalıdır:
 - boruların üfüqi paylanması ilə mənzillər üzrə isitmə sisteminin və hər bir mənzil üçün istilik sərfi sayğacının quraşdırılması;
 - bir neçə mənzil üçün ümumi isitmə dayaqları olan binalarda, mənzillər üzrə istilik sərfinin uçotu sistemlərinin, hər bir qızdırıcı cihazda istilik sərfi indikatoru ilə, quraşdırılması;
@@ -200,7 +206,7 @@ c) tavanlar üçün otaqların hündürlüyü aşağıdakı kimi olduqda:
 33 - 3,0 m-dən 3,5 m-ə qədər olduqda;
 36 - 3,5 m-dən 4,0 m-ə qədər olduqda;
 38 - 4,0 m-dən 6,0 m-ə qədər olduqda.
-Məktəbəqədər təhsil müəssisələrində, yaşayış binalarında və üzgüçülük hovuzlarında qızdırıcı cihazların oxu boyunca döşəmə səthlərinin temperaturu 35°C-dən yuxarı olmamalıdır. [^1]
+Məktəbəqədər təhsil müəssisələrində, yaşayış binalarında və üzgüçülük hovuzlarında qızdırıcı cihazların oxu boyunca döşəmə səthlərinin temperaturu 35°C-dən yuxarı olmamalıdır. [^4]
 Səthin temperaturunun məhdudlaşdırılması mərtəbəarası örtük və ya döşəmə konstruksiyasında yerləşdirilmiş isitmə sistemlərinin tək-tək borularına aid edilmir.
 6.16. İş yerlərinin alçaq temperaturlu panellərlə radiasiyalı qızdırılmasında səthin temperaturu 60°C-dən yuxarı, radiasiyalı soyudulmasında isə 2°C-dən aşağı qəbul edilməməlidir.
 6.17. Şüalanma isitməsində yüksək temperaturlu cihazların səthinin temperaturu 250°C-dən yuxarı qəbul edilməməlidir.
@@ -282,7 +288,7 @@ c) hamar polad borulardan olan qızdırıcı cihazlar.
 6.44. Qızdırıcı cihazlar hesablanarkən isitmə sisteminin borularından otağa verilən istilik gücünün 90 %-i nəzərə alınmalıdır.
 6.45. Qızdırıcı cihazın nominal istilik gücü hesabi tələb olunandan 5 %-dən və ya 60 Vt-dan az qəbul edilməməlidir.
 6.46. Qızdırıcı cihazlar təbii işıq düşən boşluqların altında baxılması, təmir edilməsi və təmizlənməsi üçün asan keçilə bilən yerlərdə quraşdırılmalıdır.
-Xəstəxanalarda, məktəbəqədər və ümumi təhsil müəssisələrində, əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində quraşdırılan qızdırıcı cihazın uzunluğu işıq düşən boşluğun uzunluğunun 75 %-indən az olmamalıdır.[^2]
+Xəstəxanalarda, məktəbəqədər və ümumi təhsil müəssisələrində, əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində quraşdırılan qızdırıcı cihazın uzunluğu işıq düşən boşluğun uzunluğunun 75 %-indən az olmamalıdır.[^5]
 6.47. Şüa isitmə sistemlərində səthinin temperaturu 150°C-dən yuxarı olan qızdırıcı cihazlar otağın yuxarı zonasında nəzərdə tutulmalıdır.
 6.48. Qış dövründə xarici havanın hesabi temperaturu mənfi 15°C və daha aşağı olan (B paramertləri) rayonlarda daimi iş yerləri pəncərədən 2 m və daha az məsafədə yerləşən istehsalat sahələrində, işçilərin soyuq hava axınından qorunması məqsədilə, qızdırıcı cihazlar təbii işıq düşən boşluqların (pəncərələrin) altında yerləşdirilməlidir.
 Bu qızdırıcı cihazlar xarici qoruyucu konstruksiyaların döşəmədən və ya işçi meydançasından 4 m hündürlüyünə, əsaslandırıldıqda isə daha böyük hündürlüyünə uyğun itirilən istiliyin kompensasiya edilməsi üçün nəzərdə tutulmalıdır.
@@ -291,10 +297,10 @@ Su isitmə sisteminin qızdırıcı elementlərinin çoxlaylı xarici divarlarda
 6.50. Qızdırıcı cihazların ardıcıl qoşulması bir otağın daxilində nəzərdə tutula bilər. Qarderobların, dəhlizlərin, sanitar qovşaqların, yuyunma otaqlarının, anbarların qızdırıcı cihazlarının qonşu otaqların qızdırıcı cihazları ilə ardıcıl qoşulmasına yol verilir.
 6.51. İstehsalat binalarında ustalar, texniki nəzarətçilər, anbar üçün nəzərdə tutulmuş ayrı-ayrı kiçik otaqların qızdırıcı cihazlarının magistral tranzit boru kəmərlərinə birborulu sxem üzrə qoşulmasına yol verilir.
 6.52. Boru kəmərlərinin radiatorlara müxtəlif tərəfli birləşməsi seksiyaların sayı 20-dən çox (təbii sirkulyasiyalı sistemlərdə 15-dən çox) olduqda, həmçinin ikidən çox radiator ardıcıl qoşulduqda nəzərdə tutulmalıdır.
-6.53. Pilləkən qəfəslərində qızdırıcı cihazlar, bir qayda olaraq, birinci mərtəbədə, bölmələrə ayrılmış pilləkən qəfəslərində isə МСН 2.02-01-in tələblərini nəzərə alaraq hər bir bölmədə yerləşdirilməlidir.
+6.53. Pilləkən qəfəslərində qızdırıcı cihazlar, bir qayda olaraq, birinci mərtəbədə, bölmələrə ayrılmış pilləkən qəfəslərində isə DTN 2.02-01-in tələblərini nəzərə alaraq hər bir bölmədə yerləşdirilməlidir.
 Xarici qapıları olan tambur bölmələrində qızdırıcı cihazların yerləşdirilməsi nəzərdə tutulmamalıdır.
 Pilləkən qəfəsindəki qızdırıcı cihazlar isitmə sisteminin ayrıca qollarına və ya dayaqlarına birləşdirilməlidir.
-6.54. Hamam və duş otaqlarında isti su təchizatı sisteminə birləşdirilməmiş dəsmal quruducuları СНиП 2.04.01-ə uyğun olaraq isitmə sisteminə birləşdirilməlidir.
+6.54. Hamam və duş otaqlarında isti su təchizatı sisteminə birləşdirilməmiş dəsmal quruducuları TN və Q 2.04.01-ə uyğun olaraq isitmə sisteminə birləşdirilməlidir.
 6.55. Sıxılmış və ya maye qaz balonlarının doldurulması və saxlanılması üçün nəzərdə tutulmuş otaqlarda, həmçinin А, Б və В kateqoriyalı anbar otaqlarında, yanar materiallar anbarlarında və ya yanar materialların yığılması üçün sexlərdə ayrılmış yerlərdə qızdırıcı cihazlar, təmizlənməsi üçün onlara yaxınlaşma imkanını nəzərə almaqla, yanmayan materiallardan olan ekranla əhatələnməlidir.
 Ekranlar qızdırıcı cihazlardan ən azı 100 mm məsafədə quraşdırılmalıdır. Örtüklü konvektorlar ekranla əhatəyə alınmamalıdır.
 6.56. İctimai binalarda qızdırıcı cihazların (örtüklü konvektorlardan başqa) təmizlənməsi üçün, onlara yaxınlaşma imkanını nəzərə almaqla, dekorativ ekranlarla (şəbəkələrlə) əhatəyə alınmasına yol verilir. Qızdırıcı cihazın nominal istilik gücü, ekrandan (şəbəkədən) istifadə edildikdə, açıq quraşdırılmış qızdırıcı cihazın nominal istilik gücünün 10 %-dən artıq olmamalıdır.
@@ -368,7 +374,7 @@ b) qısa borunun altından yanar və çətin yanar materialdan olan döşəməy�
 Qısa borular yanmayan materiallardan hazırlanmalı və odadavamlılıq həddi 0,75 saat və daha artıq olmalıdır.
 Mənzillər üzrə istilik təchizatı
 6.86. Mənzillər üzrə istilik təchizatı sistemlərində istilik mənbəyi kimi zavod istehsalı olan tamamilə avtomatlaşdırılmış, daimi xidmət heyəti olmadan işləyən, yanacaq kimi təbii qazdan istifadə edən, germetik yanma kamerası olan və su istilikdaşıyıcısının temperaturu 90°C-yə və təzyiqi 1,0 MPa-a qədər olan qazanlardan istifadə olunmalıdır.
-Açıq yanma kameralı isitmə qazanların tətbiq olunması СНиП 2.08.01-in tələblərinə uyğun olaraq nəzərdə tutulmalıdır.
+Açıq yanma kameralı isitmə qazanların tətbiq olunması TN və Q 2.08.01-in tələblərinə uyğun olaraq nəzərdə tutulmalıdır.
 6.87. Germetik yanma kameralı istilik generatorlarında yanma üçün hava bilavasitə binanın xaricindən havakəmərləri vasitəsi ilə götürülməlidir.
 6.88. Kanal və havakəmərlərinin xarici səthində su buxarının kondensasiyası baş verməməlidir. Bacaların və tüstü xaricedicilərin konstruksiyası, istilik generatorunun daimi işlədiyi vaxtlarda, daxili səthlərdə kondensatın yaranmasına yol verməməlidir.
 6.89. Hər mərtəbədə tüstü bacasına yalnız bir istilik generatoru birləşdirilə bilər. Baca şaquli istiqamətdə olmalı və daralmaları olmamalıdır. Bacaların yaşayış otaqlarından keçirilməsinə yol verilmir.
@@ -600,16 +606,16 @@ Toztutucuları (toz-hava qarışığının quru və ya yaş təmizlənməsi üç
 A və Б kateqoriyalı sahələrə (bu sahələrdə yerləşmiş müdiriyyətin, işçilərin istirahət və qızınma otaqları da daxil olmaqla) xidmət edən vurucu sistemlərin havakəmərlərində, havakəmərlərinin ventilyasiya avadanlığı yerləşən otağların divarları ilə kəsişmə yerlərində partlayışdan mühafizəli əks klapanlar nəzərdə tutulmalıdır.
 7.90. В kateqoriyalı otaqlara xidmət edən resirkulyasiyalı vurucu sistemlərin avadanlığının, digər kateqoriyalı partlayış-yanğın təhlükəli otaqların sistemlərinin avadanlığı ilə birgə ventilyasiya avadanlığı üçün ümumi otaqda yerləşdirilməsinə yol verilmir.
 7.91. Yaşayış otaqlarına xidmət edən vurucu sistemlərin avadanlığının əhaliyə məişət xidməti göstərən sahələrin vurucu sistemlərinin və həmçinin sorucu sistemlərin avadanlığı ilə birgə ventilyasiya avadanlığı üçün olan ümumi otaqda yerləşdirilməsinə yol verilmir.
-7.92. Kəskin və ya xoşagəlməz iyli havanı xaric edən (tütün çəkilən otaqlardan, sanitar qovşaqlarından) sorucu sistemlərin avadanlığının, ventilyasiya avadanlığı üçün ümumi otaqda, vurucu sistemlərin avadanlığı ilə birgə yerləşdirilməsinə yol verilmir.[^3]
+7.92. Kəskin və ya xoşagəlməz iyli havanı xaric edən (tütün çəkilən otaqlardan, sanitar qovşaqlarından) sorucu sistemlərin avadanlığının, ventilyasiya avadanlığı üçün ümumi otaqda, vurucu sistemlərin avadanlığı ilə birgə yerləşdirilməsinə yol verilmir.[^6]
 7.93. A və Б kateqoriyalı otaqlara xidmət edən ümumi mübadilə sorucu ventilyasiya sistemlərin avadanlığının ventilyasiya avadanlığı üçün ümumi otaqda digər sistemlərin avadanlığı ilə birgə yerləşdirilməsinə yol verilmir.
 A və Б kateqoriyalı otaqlar üçün olan ümumi mübadilə sorucu ventilyasiya sistemlərinin avadanlığının, ventilyasiya avadanlığı üçün ümumi otaqda, partlayış təhlükəli qarışıqların toztutucusu olmayan və ya yaş toztutuculu yerli sorma sistemlərinin avadanlığı ilə birgə yerləşdirilməsinə, havakəmərlərində yanar maddələrin çökməsi istisna edildiyi halda yol verilir. В kateqoriyalı otaqların sorucu sistemlərinin avadanlığı, Г kateqoriyalı otaqların sorucu sistemlərinin avadanlığı ilə birgə ümumi otaqda yerləşdirilməməlidir.
 7.94. Partlayış təhlükəli qarışıqların yerli sorma sistemlərin avadanlığının, ventilyasiya avadanlığı üçün ümumi otaqda, bənd 7.93-də göstərilən hallardan başqa digər sistemlərin avadanlığı ilə birgə yerləşdirilməsinə yol verilmir.
 7.95. İstiliyi (soyuqluğu) hava ilə hava istilik utilizatorlarında istifadə edilən sorucu sistemlərin, həmçinin resirkulyasiya sistemlərinin avadanlığı bənd 7.92 və 7.93-ün tələbləri nəzərə alınmaqla yerləşdirilməlidir.
 Hava ilə hava istilik utilizatorları vurucu sistemlərin ventilyasiya avadanlığı üçün olan otaqlarda yerləşdirilməlidir.
 Avadanlıq üçün otaqlar
-7.96. Yaşayış, inzibati-məişət və istehsalat binalarında ventilyasiya avadanlığı üçün otaqların layihələndirilməsi zamanı МСН 3.02-01-in tələblərinə riayət edilməlidir.
+7.96. Yaşayış, inzibati-məişət və istehsalat binalarında ventilyasiya avadanlığı üçün otaqların layihələndirilməsi zamanı DTN 3.02-01-in tələblərinə riayət edilməlidir.
 7.97. Sorucu sistemlər üçün olan otaqlar partlayış-yanğın və yanğın təhlükəliliyinə görə xidmət etdikləri otaqların kateqoriyalarına aid edilməlidir. Ejektorlara xarici havanı vuran ventilyatorlar, hava üfürücüləri və kompressorlar üçün otaqlar Д kateqoriyasına (ejektorlar bu otaqlardan kənarda yerləşdikdə), digər otaqlardan götürülən havanı vurduqda isə həmin otaqların kateqoriyasına aid edilməlidir.
-В, Г və Д kateqoriyalı sahələrdə, ictimai və inzibati-məişət binalarının otaqlarında yerləşmiş texnoloji avadanlıqdan partlayış təhlükəli qarışıqları xaric edən yerli sorma sistemlərinin, həmçinin bənd 7.27-də göstərilən ümumi mübadilə sorucu ventilyasiya sistemlərinin avadanlığı üçün olan otaqların kateqoriyası ОНТП 24-ə uyğun olaraq hesablama ilə təyin edilməli və ya A və ya Б qəbul edilməlidir.
+В, Г və Д kateqoriyalı sahələrdə, ictimai və inzibati-məişət binalarının otaqlarında yerləşmiş texnoloji avadanlıqdan partlayış təhlükəli qarışıqları xaric edən yerli sorma sistemlərinin, həmçinin bənd 7.27-də göstərilən ümumi mübadilə sorucu ventilyasiya sistemlərinin avadanlığı üçün olan otaqların kateqoriyası TLÜN 24-ə uyğun olaraq hesablama ilə təyin edilməli və ya A və ya Б qəbul edilməlidir.
 Əsaslandırıldığı halda, ventilyatorlardan əvvəl yerləşdirilmiş yaş toztutuculu, partlayış təhlükəli toz-hava qarışıqlarını xaric edən yerli sorma sistemlərinin avadanlığı üçün otaqlar Д kateqoriyalı otaqlara aid edilməlidir.
 Yaşayış, ictimai və inzibati-məişət otaqlarının sorucu ümumi mübadilə ventilyasiya sistemlərinin avadanlığı üçün olan otaqlar Д kateqoriyasına aid edilməlidir.
 Partlayış-yanğın və yanğın təhlükəliliyinə görə müxtəlif kateqoriyalara aid edilən bir neçə otağa xidmət edən sorucu sistemlərin avadanlığı üçün olan otaqlar daha təhlükəli kateqoriyaya aid edilməlidir.
@@ -700,7 +706,7 @@ b) havakəmərləri və kollektorlar odadavamlılıq həddi 0,5 saat olan yanmay
 0,5 saat - mərtəbəarası örtük və ya səddin normalaşdırılan odadavamlılıq həddi 0,75 saat olduqda;
 0,25 saat - mərtəbəarası örtük və ya səddin normalaşdırılan odadavamlılıq həddi 0,25 saat olduqda.
 Digər hallarda odsaxlayıcı klapanların odadavamlılıq həddi, onların nəzərdə tutulduğu havakəmərinin odadavamlılıq həddindən az olmamaqla 0,25 saatdan aşağı olmamalıdır.
-7.122. Havakəmərlərinin МСН 2.02-01-ə riayət edilməklə yanğın əleyhinə divarlarda çəkilməsinə yol verilir.
+7.122. Havakəmərlərinin DTN 2.02-01-ə riayət edilməklə yanğın əleyhinə divarlarda çəkilməsinə yol verilir.
 7.123. Tranzit havakəmərlərinin pilləkən qəfəslərindən (tüstü əleyhinə vurucu ventilyasiyanın havakəmərləri istisna olunmaqla) və sığınacaq sahələrindən keçirilməsinə yol verilmir.
 7.124. A və Б kateqoriyalı sahələr üçün havakəmərlərinin və partlayış təhlükəli qarışıqların yerli sorma sistemlərin havakəmərlərinin zirzəmi və döşəməaltı kanallarda çəkilməsinə yol verilmir.
 7.125. Tranzit havakəmərlərinin binaların divar, arakəsmə və mərtəbəarası örtüklərlə kəsişmələrindəki (o cümlədən üzlük və şaxtalarda) boşluqları, kəsilən konstruksiyanın normalaşdırılan odadavamlılıq həddi təmin edilməklə, yanmayan materiallarla kipləşdirilməlidir.
@@ -713,7 +719,7 @@ Digər hallarda odsaxlayıcı klapanların odadavamlılıq həddi, onların nəz
 8. Yanğın zamanı tüstü əleyhinə mühafizə
 8.1. Otaqlardan birində baş vermiş yanğının başlanğıc mərhələsində binanın otaqlarından adamların təxliyyəsinin təmin edilməsi üçün, yanğın zamanı tüstünün xaric edilməsi məqsədilə tüstü əleyhinə qəza ventilyasiyası (bundan sonra – tüstü əleyhinə ventilyasiya) layihələndirilməlidir.
 8.2. Aşağıdakı yerlərdən tüstünün xaric edilməsi nəzərdə tutulmalıdır:
-a) СНиП 2.08.01, СНиП 2.08.02 və СНиП 2.09.04-ün tələblərinə müvafiq olaraq yaşayış, ictimai və inzibati-məişət binalarının dəhlizlərindən və ya hollarından;
+a) TN və Q 2.08.01, TN və Q 2.08.02 və TN və Q 2.09.04-ün tələblərinə müvafiq olaraq yaşayış, ictimai və inzibati-məişət binalarının dəhlizlərindən və ya hollarından;
 b) hündürlüyü 26,5 m-dən yüksək olan istehsalat, ictimai və inzibati-məişət binalarının dəhlizlərindən;
 c) xarici qoruyucu konstruksiyalarında təbii işıqlandırma üçün işıqlanma boşluqları olmayan (bundan sonra – təbii işıqlanmasız) iki və daha çox mərtəbəsi olan A, Б və В kateqoriyalı istehsalat binalarının uzunluğu 15 m-dən çox olan dəhlizlərindən;
 ç) daimi iş yerlərinə malik, təbii işıqlandırılması olan və ya olmayan A, Б və ya В kateqoriyalı, odadavamlılıq dərəcəsi IVa olan binalarda isə Г və ya Д kateqoriyalı hər bir istehsalat və ya anbar otağından, əgər pəncərələrinin yuxarısında (döşəmədən xəfəngin altına qədər 2,2 m və daha yüksək səviyyədə olan) xəfənglərin və fənərlərdəki boşluqların (hər iki halda yanğın vaxtı tüstünün xaric edilməsi üçün kifayət qədər sahəsi olan) mexanikləşdirilmiş şəkildə açılması nəzərdə tutularsa;
@@ -828,7 +834,7 @@ Vp - baxılan otağın həcmi, m³;
 9.7. Soyuducu qurğuların aparatlarını soyudan suyun temperaturu və keyfiyyəti maşının texniki şərtlərinə müvafiq olaraq qəbul edilməlidir.
 9.8. Suyu soyudan boru üzlüklü buxarlandırıcılarda (soyuducu agentin borulararası qaynaması ilə) soyuducu agentin qaynama temperaturu müsbət 2°C-dən, digər buxarlandırıcılar üçün isə mənfi 2°C-dən aşağı qəbul edilməməlidir.
 9.9. Hər hansı bir soyuducu maşınında 250 kq və daha çox yağı olan freon soyuducu agentli kompressor tipli soyuducu qurğuların, üstündəki və altındakı otaqlarda daimi və ya müvəqqəti olaraq (qəza hallarından başqa) insan kütləsi olduğu istehsalat, ictimai və inzibati-məişət binalarının otaqlarında yerləşdirilməsinə yol verilmir.
-Yaşayış binalarında, tibb müəssisələrində (stasionarlarda), əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində, məktəbəqədər təhsil müəssisələrində və mehmanxanalarda soyuducu qurğuların (avtonom kondisionerlərin soyuducu qurğularından başqa) yerləşdirilməsinə yol verilmir.[^4]
+Yaşayış binalarında, tibb müəssisələrində (stasionarlarda), əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində, məktəbəqədər təhsil müəssisələrində və mehmanxanalarda soyuducu qurğuların (avtonom kondisionerlərin soyuducu qurğularından başqa) yerləşdirilməsinə yol verilmir.[^7]
 9.10. İstehsalat sahələrin soyuqluq təchizatı üçün ammonyak soyuducu agentli soyuducu qurğuların nəzərdə tutulmasına, onları ayrıca binalarda, bitişik tikililərdə və ya birmərtəbəli istehsalat binalarının ayrıca otaqlarında yerləşdirilməsi ilə yol verilir. Kondensatorların və buxarlandırıcıların binanın divarından 2 m-dən az olmayan məsafədə açıq meydançalarda yerləşdirilməsinə yol verilir.
 Soyuducu agent ammonyak olduqda, səthli hava soyuducularının istifadə edilməsinə yol verilmir.
 9.11. Buxar ejektorlu soyuducu maşınlar açıq meydançalarda və ya istehsalat binalarında yerləşdirilməlidir.
@@ -884,25 +890,141 @@ q - yanar qazların, buxarların, tozun tullantı mənbəyinin çıxışında qa
 qz - yanar qazların, buxarların və tozun, onlarda AYHAQ-ın 10 %-inə bərabər olan qatılığı, mq/m³.
 10.7. Əgər boru və ya şaxtalardan birində yanar maddələrin çökməsi və ya tullantılar qarışdıqda partlayış təhlükəli tərkib əmələ gəlməsi mümkün olduqda, sorucu ventilyasiya sistemlərindən tullantıların atılmaları ayrıca layihələndirilməlidir.
 Belə tullantıların bir boru və ya şaxta ilə xaric edilməsinə, hər bir havakəmərinin birləşmə yerindən çıxışın ağzına qədər odadavamlılıq həddi 0,5 saat olan şaquli qoruyucu hörgü qatı nəzərdə tutulmaqla, yol verilir.
-11. Təkrar enerji ehtiyatların istiliyindən istifadə edilməsi
-11.1. İsitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemləri təkrar enerji ehtiyatların (bundan sonra - TEE) istiliyindən istifadə etməklə layihələndirilməlidir:
-a) ümumi mübadilə ventilyasiya və yerli sorma sistemləri ilə xaric edilən havadan;
-b) isitmə, ventilyasiya və havanın kondisiyalaşdırılması üçün yararlı olan, texnoloji qurğulardan verilən istilik və soyuqluq daşıyıcılarından.
-Təbii ventilyasiya sistemlərinin havasının istiliyindən istifadə edilməsinin layihələndirilməməsinə yol verilir.
-11.2. İsitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemləri üçün TEE-dən istifadənin məqsədəuyğunluğu və TEE-nin istiliyinin (soyuqluğunun) utilizasiya sxemlərinin, istilik utilizasiya avadanlığının və istilik nasos qurğularının seçilməsi, TEE-nin daxil olmasının və sistemlərdə istilik istehlakının qeyri-müntəzəmliyi nəzərə alınmaqla, texniki-iqtisadi hesabatla əsaslandırılmalıdır. Layihə həllərinin səmərəliliyi eyni olduqda (gətirilmiş xərclərə görə + 5 % həddində), yanacağa daha çox qənaət edən layihə həlli qəbul edilməlidir.
-11.3. TEE-nin istiliyini (soyuqluğunu) istifadə etdikdə vurucu havada zərərli maddələrin qatılığı bənd 5.12-də göstəriləndən yuxarı olmamalıdır.
-11.4. Hava ilə hava və qaz ilə hava istilik utilizatorlarında havakəmərlərinin birləşdiyi yerlərdə vurucu havanın təzyiqinin, xaric edilən havanın və ya qazın təzyiqindən yuxarı olması təmin edilməlidir. Bu zaman maksimal təzyiq fərqi, istilik utilizasiya avadanlığının texniki şərtləri ilə yolverilən qiymətdən yuxarı olmamalıdır.
-Hava ilə hava və ya qaz ilə hava istilik utilizatorlarında qurğunun konstruktiv xüsusiyyətləri ilə əlaqədar zərərli maddələrin daşına bilməsi nəzərə alınmalıdır.
-11.5. Hava ilə hava istilik utilizatorlarında (həmçinin istilik borulu istilik utilizatorlarında) vurucu havanın qızdırılması (soyudulması) üçün aşağıda göstərilən hava istifadə edilməməlidir:
-a) A və Б kateqoriyalı otaqlardan; partlayışdan mühafizə sistemli avadanlıq istifadə olunduqda A və Б kateqoriyalı otaqlardan xaric edilən havadan, bu otaqlara verilən havanın qızdırılması üçün istifadə edilməsinə yol verilir;
-b) partlayış təhlükəli qarışıqların yerli sorma sistemindən və ya tərkibində 1-ci sinif təhlükəli maddələr olan havadan. Partlayış təhlükəsi olmayan toz-hava qarışıqlarının yerli sorma sistemlərinin havasından istifadə edilməsinə, qarışıqlar tozdan təmizləndikdən sonra yol verilir;
-c) istilik mübadilə səthlərində çökən və ya kondensasiya olunan 1-ci və 2-ci sinif təhlükəli və ya kəskin iyli maddələr olduqda (regenerativ istilik utilizatorlarında, həmçinin istilik borularının bazasında olan istilik utilizatorlarında);
-ç) xəstəlik törədən bakteriyalar, viruslar, göbələklər dövlət sanitariya-epidemioloji xidmətinin müəyyən etdiyi təhlükəli qatılıqlarda olduqda.
-11.6. Vurucu havanın istilik utilizatorlarında qızdırılması (soyudulması) üçün, dövlət sanitariya-epidemioloji xidməti ilə razılaşdırmaqla, germetik boru kəmərlərinin və istilik mübadiləedicilərin daxilində aralıq istilikdaşıyıcı kimi istifadə edilən zərərli və yanar maye və qazların istiliyindən istifadə edilməsinə yol verilir; razılaşdırılma olmadıqda, tərkibində 1-ci, 2-ci və 3-cü sinif təhlükəli və ya qəza nəticəsində otağa yayıldıqda YVQ-nı ötə bilən zərərli maddələri olmayan istilikdaşıyıcılı əlavə kontur istifadə edilməlidir.
-11.7. Kontaktlı istilik utilizatorlarında (nəmləndirmə kameralarında) vurucu havanın qızdırılması (soyudulması) üçün içməli su və ya tərkibində zərərli maddələr olmayan sulu məhlullar istifadə edilməlidir.
-11.8. Tərkibində çökən toz və aerozollar olan ventilyasiya havasının istiliyindən (soyuqluğundan) istifadə edildikdə, istilik utilizasiya avadanlığının texniki şərtlərinə görə yol verilən qatılığa qədər havanın təmizlənməsi, həmçinin istilik mübadilə səthlərinin çirklənmələrdən təmizlənməsi nəzərdə tutulmalıdır.
-11.9. TEE-nin istiliyinin utilizasiyası sistemlərində, aralıq istilikdaşıyıcının donmaması və istilik utilizasiya qurğularının istilik mübadilə səthində buzlaşmanın əmələ gəlməməsi üçün mühafizə tədbirləri nəzərdə tutulmalıdır.
-11.10. Ventilyasiya sistemlərindən və texnoloji avadanlıqdan TEE-nin istiliyini (soyuqluğunu) istifadə edən sistemlər üçün ehtiyat istilik-soyuqluq təchizatı texniki-iqtisadi hesabatla əsaslandırıldıqda nəzərdə tutulmalıdır.
+11. Enerji effektivlik və digər tələblər.[^8]
+11.1. Enerjieffektivliyi üzrə tələblər və təbii resurslardan səmərəli istifadə edilməsi
+11.1.1. Bina və qurğuların istismarı müddətində enerji resurslarının qeyri-səmərəli istifadəsini istisna edən enerji effektivliyin yüksəldilməsi üzrə tələblərə yeni tikilən, yenidən qurulan, əsaslı təmir edilən yaşayış və ictimai binaların layihələndirilməsi, ekspertizası, tikintisi və istismara qəbulu mərhələlərində riayət edilməlidir.
+Tikinti layihələrində bina və qurğuların sərf edilən enerji resurslarının uçotunu aparan cihazlarla təchiz edilməsi nəzərdə tutulmalıdır.
+Bina və qurğuların daxili istilik-soyuqluq, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin enerji effektivliyi tələblərinə uyğunluğu tikinti layihələrində optimal mühəndis-texniki həllərin seçilməsi yolu ilə təmin edilməlidir.
+11.1.2. Binaların isitmə və ventilyasiyasına istilik enerjisi tələbatının qiymətləndirilməsi AzDTN 2.12-4-ə əsasən müəyyən edilir.
+11.1.3. Bina və qurğuların daxili istilik-soyuqluq, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin enerji effektivliyi qabaqcıl texnoloji avadanlığın seçilməsi, enerji səmərəli sxem həllərin qəbulu və sistemlərin idarəedilməsinin optimallaşdırılması vasitəsi ilə təmin edilməlidir, o cümlədən:
+- yüksək enerji effektivli ventilyasiya və soyuducu avadanlığın tətbiqi;
+- istilik enerjisinin istehsalı üçün kondensat qazanlarından istifadə edilməsi (isitmə sistemlərində istilikdaşıyıcısının maksimal temperaturunun 80 oC qədər aşağı salınmasına yol verildikdə);
+- yaşayış binalarında fərdi tənzimləmə və istilik enerjisinin uçotu təmin edilməklə ikiborulu isitmə sistemlərinin tətbiq edilməsi;
+- dik borulu isitmə sistemləri üçün isitmə cihazlarında termostatların və istilik sərfölçənlərin quraşdırılması;
+- kənarlaşdırılan havanın istiliyinin utilizasiyası və hava mübadiləsinin fərdi tənzimlənməsi təmin edilən mexaniki vurucu-sorucu ventilyasiya sistemlərinin (rekuperasiyanın) tətbiq edilməsi;
+- avtonom və mərkəzləşdirilmiş istilik təchizatı olan binalarda istilik təchizatı məqsədilə günəş enerjisindən (günəş kollektorlarından) istifadə etməklə kombinasiyalı sistem və sxem həllərinin tətbiq edilməsi;
+İctimai və sənaye binalarında elektrik enerjisi istehlakının, o cümlədən istiliyin, soyuğun və havanın istilik-nəm emalına elektrik enerjisi sərfinin azaldılması aşağıdakıların tətbiqi ilə təmin edilməlidir:
+- müxtəlif funksional təyinatlı yerləşgələr üçün ayrıca sistemlərin və müxtəlif iş rejimlərin;
+- hava sərfi dəyişən tənzimlənən ventilyasiya sistemlərinin (uyğunlaşan və fərdi ventilyasiya);
+- havanın ikipilləli və dolayı buxarlanma ilə soyudulması sxeminin, otaqlardan kənarlaşdırılan havanın istiliyinin və soyuğunun utilizasiyası aparatlarının tətbiqi sxemləri daxil olmaqla, havanın istilik-nəm emalının enerji effektiv sxemlərinin;
+- pik yüklərinin azaldılması üçün istilik nasosların, o cümlədən istilik və soyuqluq akkumulyatorlarının;
+- nasos, ventilyator və kompressorların elektrik mühərriki ötürücülərinin elektrik sərfinin azaldılması üçün qurğuların;
+- tam və ya qismən isidilməmiş havanı istifadə edən enerji qənaətli isti-hava pərdələrin;
+- aktiv enerjiqoruyucu kompleks sistemlərin.
+11.1.4. Ventilyatorlar elə seçilməlidir ki, iş rejimində onun xarakteristikaları maksimal faydalı əmsalın 0,8 həddində olsun.
+11.1.5. Binaların daxili istilik-soyuqluq, isitmə, havalandırma və kondisiyalaşdırma sistemlərində bərpa olunan enerji mənbələrindən və təkrar enerji resurslarından istifadə edilməsi tövsiyə edilir, o cümlədən:
+a) dövrü su təchizatı sistemlərinin və mərkəzləşdirilmiş istilik təchizatı sistemlərində qazana qayıdan suyun, eləcə də istilik nasoslarının və kanalizasiya axıntılarının istiliyinin;
+b) təkrar enerji resursları:
+- ümumi mübadilə ventilyasiya və yerli sorucu sistemləri ilə kənarlaşdırılan havanın istiliyinin rekuperasiyası (mümkün olduqda);
+- soyuducu maşınların kondensatorlarından yayılan istiliyin rekuperasiyası (tam və ya qismən);
+- daimi və ya iş gününün ən azı 50% müddətində işləyən qurğulardan və texnoloji proseslərdən yayılan istiliyinin rekuperasiyası;
+c) bərpa olunan enerji mənbələri:
+- ətraf havanın istiliyinin;
+- qrunt üzərində və daha dərin qatlardakı istiliyin;
+- qrunt və geotermal suların istiliyinin;
+- su hövzələrin və təbii su axınların istiliyinin;
+- günəş enerjisinin;
+- külək enerjisinin və sair.
+İsitmə, ventilyasiya və havanın kondisiyalaşdırılması üçün yuxarıda göstərilən mənbələrin uyğun kombinasiyalarda istifadəsi istilik utilizasiya avadanlığının, istiliyin (soyuğun) utilizasiya sxemlərinin, istilik-nasos qurğularının və s. seçimi müxtəlif mənbələrdən istiliyin (soyuğun) daxil olmasının, həmçinin sistemlərdə istiliyin (soyuğun) istehlak qrafiklərinin qeyri-müntəzəmliyi nəzərə alınaraq tətbiq edilməlidir.
+11.1.6. Təkrar enerji resurslarının istiliyindən istifadə edildikdə vurucu havada zərərli maddələrin qatılığı bu Normaların 5.11-ci bəndinə uyğun yol verilən hədlərdən çox olmamalıdır.
+11.1.7. Təbii resurslardan səmərəli istifadə üzrə texniki həllər texniki-iqtisadi təkliflərin uyğun variantlarının işlənməsi, texniki və təşkilati tədbirlərin görülməsi yolu ilə layihələndirmə mərhələsində qəbul edilməlidir, o cümlədən:
+- enerji ehtiyatlarına nəzərat metodlarının və uçotunun təkmilləşdirilməsi;
+- yaşayış binalarında mənzillərin və daxilində qurulmuş yerləşgələrin uçot cihazları ilə təmin edilməsi və bu cihazların göstəricilərinə əsasən hesablaşmaların aparılması;
+- elektrik və istilik enerji istehlakının uçotu üçün avtomatlaşdırılmış sistemin hazırlanması və tətbiqi;
+- enerji resursları (istilik, elektrik) istehlakının aşağı salınması məqsədilə istilik məntəqələri avadanlığının optimal iş rejiminin təmin edilməsi;
+- istilik məntəqələrində su təzyiqinin (basqısının) normallaşdırılması və nəzarəti üzrə işlərin aparılması;
+- istilik təchizatı şəbəkəsinin binalara girişində təzyiq düşküsünün optimallaşdırılması üzrə tədbirlərin görülməsi;
+- ümumi istifadə yerlərində icazəsiz müdaxilələrdən qorunan armaturun quraşdırılması;
+- enerji auditin keçirilməsi zamanı aşkar edilmiş istilik və elektrik enerjisinin qeyri-səmərəli istifadəsinin aşağı salınması;
+- daxili istilik təchizatı, isitmə, ventilyasiya və kondisiyalaşdırma sistemlərində qabaqcıl texnologiyaların və avadanlığın işlənməsi və tətbiqi.
+11.2. İstifadə zamanı təhlükəsizlik və əlçatanlıq tələbləri. Uzunömürlülük və təmir üçün yararlılığı
+11.2.1. Bina və qurğuların daxili istilik-soyuqluq, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin layihələndirilməsi, tikintisi, quraşdırılması, sazlanması, istismarı proseslərinin təhlükəsizliyi binaların və ya qurğuların həyatı dövründə müvafiq təhlükəsizlik tələblərinə cavab verən sistemlərin parametrlərinin və keyfiyyət xarakteristikalarının layihə göstəricilərinin təyin edilməsi, bu göstəricilərin və xarakteristikaların tikinti, yenidənqurma, əsaslı təmir prosesində reallaşdırılması və istismar prosesində vəziyyətinin tələb olunan səviyyədə saxlanılması yolu ilə təmin edilir.
+11.2.2. Binaların isitmə, havalandırma və kondisiyalaşdırma sistemlərinin layihələrində daxili istilik təchizatı, isitmə, havalandırma və havanın kondisiyalaşdırılması sistemlərinin, o cümlədən binaların tikintisi və istismarı prosesində onların təhlükəsizliyinə təsir edən materialların, məmulatların və qurğuların parametrlərinin faktiki qiymətlərinin və digər xarakteristikalarının müəyyən edilməsi və təmiri üçün yararlığını təmin edən texniki həllər nəzərdə tutulmalıdır.
+11.2.3. İstehsalat binalarında daxili istilik təchizatı sistemləri üçün istilik daşıyıcısının temperaturu otaqda yerləşən maddələrin öz-özünə alışma temperaturundan ən azı 20 oC aşağı və avadanlığın, armaturun və boru kəmərinin texniki xarakteristikalarına uyğun Əlavə 11-də göstərilən maksimal temperaturdan yuxarı olmayaraq qəbul edilməlidir.
+11.2.4. İsitmə cihazların, havaqızdırıcıların, həmçinin daxili istilik təchizatı sistemlərin boru kəmərlərinin əlçatan hissələrinin səthinin temperaturu yaşayış, ictimai və inzibati binalarında onların yerləşdiyi otaqların təyinatından və ya istehsalat yerləşgələrin kateqoriyasından asılı olaraq Əlavə 11-də göstərilən maksimal yolverilən temperaturdan yuxarı olmamalıdır.
+Məktəbəqədər təhsil müəssisələrində, pilləkən qəfəslərində və vestibüllərdə yerləşən isitmə cihazlarında qoruyucu sipər və boru xətlərində istilik izolyasiya nəzərdə tutulmalıdır.
+11.2.5. İsitmə sistemlərin boru xətlərinin çəkilməsi üsulu təmir zamanı onların rahat dəyişdirilməsini təmin etməlidir. İzolyasiya edilmiş boru xətlərinin daxili divarların oyuqlarında çəkilməsinə yol verilir.
+İsitmə sistemlərin boru xətlərinin xarici qoroyucu konstruksiyaların daxilinə yerləşdirməklə çəkilməsinə yol verilmir.
+Binaların istismar müddəti 20 ildən az və boruların hesabi xidmət müddəti 40 il və daha çox olduqda qoruyucu örtük olmadan boru xətlərinin inşaat konstruksiyalarının daxilində (xarici divarlar istisna olmaqla) çəkilməsinə yol verilir.
+İsitmə və daxili istilik təchizatı sistemlərin magistral və paylayıcı boru xətlərinin yaşayış mənzillərin otaqlarından çəkilməsinə, o cümlədən ümumi bina sistemlərin armaturunun və boşaltma qurğularının yerləşdirilməsinə yol verilmir.
+11.2.6. Polimer borulardan xətlər gizli çəkilməlidir: döşəmə əsasında (istilik izolyasiya örtüyündə və ya büzmə boruda), ekran və döşəmə yaşmağının arxasında, şaxtalarda, kanallarda, ştrabalarda.
+Boru xətləri gizli çəkildikdə söküləbilən birləşmələrin və armaturun yerləşdiyi yerlər əlçatan olmalıdır.
+Polimer boru xətlərinin açıq çəkilişinə boruların mexaniki və termiki zədələnməsi və ultrabənövşəyi şüaların təsiri istisna edilən yerlərdə yol verilir.
+Döşəmə isitməsi üçün polimer borular büzmə borusuz çəkilməlidir.
+Polimer borulu sistemlərdə bir istehsalçıya aid birləşdirici detallar və fitinqlər tətbiq edilməlidir.
+11.2.7. Mexaniki zədələnmə ehtimalı olan yerlərdə (qapının kandarı altında, örtük tavalarının calaqlarında, örtüklər, daxili divarlar və arakəsmələr kəsişən yerlərdə) polimer borular yanmayan materialdan olan futlyarda çəkilməlidir.
+Q kateqoriyalı və istilik mənbəyinin temperaturu 150 oC-dən çox olan yerləşgələrdə polimer boru xətlərinin çəkilməsinə yol verilmir.
+11.2.8. Boru xətlərinin qoruyucu konstruksiyalarla kəsişdiyi yerlərdə dəliklərin və aralıqların kipləşdirilməsi yanmayan materiallarla, kəsişən konstruksiyaların normalaşdırılan odadavamlılıq həddi təmin edilməklə nəzərdə tutulmalıdır.
+11.2.9. İstilik daşıyıcısının temperaturu 100 oC-dən çox olan boru xətlərinin, qızdırıcı cihazların və havaqızdırıcıların səthindən yanan materiallardan olan konstruksiyaların səthinə qədər məsafə 100 mm-dən az olmayaraq qəbul edilməlidir. Məsafə daha az olduqda konstruksiya səthinin yanmayan materiallarla istilik izolyasiyası nəzərdə tutulmalıdır.
+11.2.10. Aşağıdakıların təmin edilməsi məqsədilə isitmə-ventilyasiya avadanlığın, daxili istilik-soyuqluq təchizatı sistemlərin boru xətlərinin, havakəmərlərinin, tüstü borularının və bacaların istilik izolyasiyası nəzərdə tutulmalıdır:
+- yanıqların qarşısının alınması;
+- istilik (soyuqluq) itkilərinin yol verilən həddinin təmin edilməsi;
+- nəmliyin kondensasiyasının qarşısının alınması;
+- isidilməyən və ya süni soyudulan otaqlarda istilik daşıyıcısının boru xətlərində donmasının qarşısının alınması;
+- partlayış-yanğın təhlükəsizliyinin təmin edilməsi.
+İstilik izolyasiya səthinin temperaturu 40 oC-dən çox olmamalıdır.
+Binadaxili yeraltı avtomobil qarajlarından çəkilən daxili istilik-soyuqluq təchizatı, isitmə sistemlərinin boru kəmərləri HQ (yanmayan) və Q1 sinfinə aid istilikizolyasiya materialları ilə izolyasiya olunmalıdır.
+11.2.11. Otaqlarda yerləşdirilən və qaz, buxar, aerozol və tozların alovlanma təhlükəsini yaradan isitmə-ventilyasiya avadanlığının, boru kəmərlərinin, hava kəmərlərinin, tüstü borularının və bacaların isti səthləri, istilik izolyasiya konstruksiyanın səthində bu Normaların 11.2.3-cü bəndinə uyğun olaraq temperatur nəzərdə tutulmaqla izolyasiya edilməlidir.
+İstilik izolyasiyası temperaturunun qeyd edilən həddə qədar azaldılması üçün texniki imkanlar olmadıqda isitmə-ventilyasiya avadanlığı, boru kəmərləri və havakəmərləri həmin otaqlarda yerləşdirilməməlidir.
+11.2.12. İstilikizolyasiya konstruksiyaları AzDTN 2.12-6-ya uyğun nəzərdə tutulmalıdır.
+İzolyasiyanın konstruksiyası təmin etməlidir:
+- daxili sətlərində kondensatın yaranmamasını;
+- izolyasiyanın zədələnmədən qorunmasını;
+- havakəmərlərinin təmizlənməsinin mümkünlüyünü;
+- istehsalatın və əvəz olunan hissələrin ətraf mühitə zərərli təsirinin minimuma endirilməsini.
+Xarici havanın vurucu və resirkulyasiya hava kəmərlərində daxili izolyasiyanın istifadəsinə yol verilmir.
+11.2.13. Korroziya mühiti olan yerləşgələrdə, eləcə də korroziya mühiti olan havanın kənarlaşdırılması üçün nəzərdə tutulan isitmə-ventilyasiya avadanlığı, havakəmərləri və boru xətləri korroziyaya qarşı dayanıqlı materiallardan və ya korroziyaya qarşı mühafizə örtüklərlə nəzərdə tutulmalıdır. Havakəmərlərinin korroziyaya qarşı mühafizəsi üçün (odadavamlılıq həddi normalaşdırılan havakəmərləri istisna olmaqla) qalınlığı 0,2 mm-dən çox olmayaraq yanan materiallardan olan boyaların tətbiq edilməsinə yol verilir.
+11.2.14. Çoxmənzilli yaşayış, ictimai, inzibati-məişət və istehsalat binaları üçün istilik cihazların və avadanlığın xidmət müddəti 25 ildən az olmamalıdır.
+Xidmət müddətləri nəzərə alınmaqla avadanlığın planlı şəkildə dəyişdirilməsinə yol verilir.
+11.2.15. İsitmə cihazlarının önündə dekorativ sipər (şəbəkə) istifadə edildikdə isitmə cihazlarının təmizlənməsi üçün əlverişli şərait təmin edilməlidir.
+11.2.16. İsitmə elementlərinin birqatlı xarici və ya daxili divar və arakəsmələrin içində yerləşdirilməsinə yol verilmir.
+Su və elektrik isitməsinin konstruksiyadaxili isitmə elementlərinin çoxqatlı xarici divarlarda, o cümlədən mərtəbəarası örtüklərdə və döşəmələrdə nəzərdə tutulmasına yol verilir.
+11.2.17. Hesablama şərtlərinə uyğun isitmə elementləri yerləşən tikinti konstruksiyalarının səthlərinin orta temperaturu aşağıda göstəriləndən çox olmayaraq qəbul edilməlidir, oC:
+40 – divarlar üçün;
+29 – insanların daimi olduğu otaqların döşəmələri üçün;
+23 – məktəbəqədər təhsil müəssisələrinin döşəmələri üçün;
+31 – insanların müvəqqəti olduğu otaqların, o cümlədən örtülü üzgüçülük hovuzlarının hərəkət döşəmə örtükləri və skamyaları üçün;
+hesablamaya əsasən – tavanlar üçün.
+Məktəbəqədər təhsil müəssisələri, yaşayış binaları və üzgüçülük hovuzlarında isitmə elementinin oxu üzrə döşəmə səthinin temperaturu 35 oC-dən çox olmamalıdır.
+Döşəmə səthinin temperaturunun məhdudlaşdırılması isitmə sisteminin döşəmədə və ya mərtəbəarası örtükdə qurulmuş tək-tək borularına aid edilmir.
+Xarici qoruyucu konstruksiyalar boyunca eni 1 m-ə və temperaturu 35 oC-yə qədər olmaqla sərhəd zonalarının (insanların daimi olduğu zonalardan kənarda) formalaşdırılmasına yol verilir.
+11.2.18. Hava ilə hava və qaz ilə hava istilik utilizatorlarında havakəmərləri birləşdirilən yerlərdə vurucu havanın təzyiqinin kənarlaşdırılan havanın və ya qazın təzyiqindən çox olması təmin edilməlidir. Hava ilə hava və ya qaz ilə hava istilik utilizatorlarında aparatın konstruksiya xüsusiyyətləri hesabına zərərli maddələrin daşına bilməsi nəzərə alınmalıdır.
+11.2.19. Çökən toz və aerozollar olan ventilyasiya havasının istiliyindən (soyuğundan) istifadə edildikdə istilik utilizasiya avadanlığı üçün yol verilən qatılığa qədər havanın təmizlənməsi, o cümlədən istilik mübadilə səthlərinin çirkdən təmizlənməsi nəzərdə tutulmalıdır.
+11.2.20. Təkrar enerji resursların istiliyinin utilizasiyası sistemlərində aralıq istilikdaşıyıcısının donmadan və istilik utilizatorun istilik mübadilə səthinin buzlaşmadan qorunması üçün tədbirlər nəzərdə tutulmalıdır.
+11.2.21. Flans birləşmələrinin sıxlaşdırma düyünləri, odadavamlıq həddi normalaşdırılan qoruyucu tikinti konstruksiyalarla kəsişmə düyünləri, o cümlədən asma, dayaq və digər düyünlər daxil olmaqla odadavamlıq həddi normalaşdırılan havakəmərləri yanğın təhlükəsizliyi normalarının tələblərinə cavab verməlidir.
+11.2.22. Daxili istilik təchizatı və isitmə kəmərlərində istilikdən uzanmanın kompensasiyası nəzərdə tutulmalıdır.
+Boru xətlərinin öz-özünü kompensasiyasının istifadə edilməsi mümkün olmadıqda, quraşdırıldığı yerlərdə boruların yana hərəkətini istisna edən istiqamətləndirici dayaqlarla əlaqələndirilmiş silfon kompensatorların nəzərdə tutulması tövsiyə edilir.
+Ümumi istifadə yerlərlərində metal boru xətlərində quraşdırılan silfon kompensatorlar xarici qoruyucu örtüklə təmin edilməlidir. Qoruyucu örtüyün kompensatorun qısa borularına birləşdirilən yerlərində kondensatın kənarlaşdırılması üçün dəliklər nəzərdə tutulmalıdır.
+Kompensatorlar qapalı şaxtalarda quraşdırıldıqda onlara baxmaq və ya dəyişdirmək üçün baxış lyukları nəzərdə tutulmalıdır.
+Birqatlı və silfonunun stabilizatoru olmayan kompensatorların istifadə edilməsinə yol verilmir.
+Metal boru xətlərində silfon kompensatorların minimal quraşdırılma temperaturu mənfi 10 oC-dən az olmamalıdır. Akkreditasiya laboratoriyaları təqsdiq etdikdə boruların, fitinqlərin və kompensatorların istehsalçılarının tövsiyələri əsasında quraşdırma işlərinin daha aşağı temperaturlarda yerinə yetirilməsi mümkündür.
+Sıxılma zamanı kompensatorun ox üzrə hərəkəti kompensasiya olunan sahənin maksimal istilik uzanmasından çox olmalıdır.
+Sıxılmada kompensatorun ox üzrə hərəkətinin müntəzəmliyi etimalı 5 000 işə düşmə dövrünə uyğun olmalıdır və akkreditasiya laboratoriyalarında sınaqların protokolları ilə təsdiq olunmalıdır.
+11.2.23. Boru xətləri örtüklərlə kəsişən yerlərdə yanmayan materiallardan olan qilizlərlə çəkilməlidir. Qilizlərin kənarları tavanların səthi ilə bir səviyyədə və təmiz döşəmənin səthindən ən azı 30 mm hündür olmalıdır.
+Yanğınaqarşı örtüklərdən keçən polimer borulu drenaj xətləri yanğın əleyhinə öz-özünə genişlənən manjetlər (muftalar) istifadə edilməklə çəkilməlidir.
+Boruların çəkildiyi yerlərdə aralıqlar və dəliklərin hörülməsi kəsişən konstruksiyaların normalaşdırılan odadavamlılıq həddi təmin edilməklə yanmayan materiallarla nəzərdə tutulmalıdır.
+11.2.24. Zavod şəraitində sınaqlar və yoxlamalar keçirilmədən və hazır məmulatlara müvafiq sənədlər verilmədən, vacib düyünlərin və avadanlığın (təzyiq saxlama stansiyaları, nasos stansiyaları, soyuducu maşınlar və s.) tərkib hissələrdən və elementlərdən yığılmasına yol verilmir.
+11.3. İsitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin istismarı qaydaları
+11.3.1. Bina və ya qurğu və onun tərkibindəki daxili istilik-soyuqluq təchizatı, isitmə, havalandırma və kondisiyalaşdırma sistemləri elə layihələndirilib quraşdırılmalıdır ki, binanın və ya qurğunun istismarı prosesində insanların yaşaması üçün və orada olduğu müddətdə aşağıdakı göstəricilər üzrə təhlükəsiz şərait təmin edilsin:
+- binaların və qurğuların yaşayış, ictimai və digər yerləşgələrində, o cümlədən istehsalat binalarının və qurğuların işçi zonalarında havanın keyfiyyəti;
+- binaların və qurğuların yaşayış və ictimai yerləşgələrində, o cümlədən istehsalat binalarının və qurğuların işçi zonalarında səs-küydən mühafizə;
+- yerləşgələrin mikroiqlimi;
+- binaların və qurğuların yaşayış və ictimai yerləşgələrində səs-küyün və vibrasiyanın səviyyəsi, o cümlədən istehsalat binalarının və qurğuların işçi zonalarında səs-küyün və texnoloji vibrasiyanın səviyyəsi;
+Bina və qurğular elə layihələndirilib tikilməlidir ki, onların istismarı prosesində enerji resurslarının səmərəli istifadəsi təmin edilsin.
+11.3.2. Tikinti layihəsində aşağıdakılar nəzərdə tutulmalıdır:
+a) layihələndirilən bina və ya qurğuların və onların tərkibindəki daxili istilik-soyuqluq təchizatı, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin təhlükəsiz istismarı imkanının təmin edilməsi, o cümlədən tikinti konstruksiyaların, mühəndis-kommunikasiya təminatı sistemlərin və şəbəkələrin təhlükəsizliyinin pozulması və ya insanların yaşayış mühitinin parametrlərinin pisləşməsi təhlükəsi istisna olmaqla texniki xidmət üzrə tədbirlərin həyata keçirilməsi üsullarına dair tələblər;
+b) bina və ya qurğuların daxili istilik-soyuqluq təchizatı, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin vəziyyətinin yoxlanılması, baxışların və müayinələrin həyata keçirilməsi üzrə minimal dövriliyinin və ya bina və qurğuların istismarı prosesində daxili istilik-soyuqluq təchizatı, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin vəziyyətinin və ətraf mühitin komponentlərinin monitorinqinin keçirilməsinin vacibliyinin təyin edilməsi;
+с) istismar xidmətləri və istifadəçilər üçün tikinti konstruksiyalarına, mühəndis-kommunikasiya təminatı sistemlərinə və şəbəkələrinə bina və qurğuların istismarı prosesində həddinin aşılmasına yol verilməyən istismar yükləri barədə məlumat;
+ç) zədələnməsi nəticəsində insan həyatına və sağlamlığına, fiziki və hüquqi şəxslərin, o cümlədən dövlətin və bələdiyyənin əmlakına, ətraf mühitə, heyvanlara və bitkilərə ziyan vurma təhlükəsi yaradan daxili istilik-soyuqluq təchizatı, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin üstü örtülmüş xətlərinin, boru kəmərlərinin və digər qurğularının yerləşməsi barədə məlumat.
+11.3.3. Bina və ya qurğuların həyatı dövrünün bütün mərhələlərində bina və ya qurğuların və onların tərkibindəki mühəndis sistemlərin təhlükəsizliyinin təmin edilməsi ilə bağlı müvafiq qərarların qəbul edilməsi üçün əsas sənəd qismində layihə sənədləri istifadə edilməlidir.
+11.4. Binaların daxili istilik-soyuqluq, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin quraşdırılması və istismara verilməsi qaydası
+11.4.1. Binaların daxili istilik-soyuqluq, isitmə, havalandırma və kondisiyalaşdırma sistemlərinin quraşdırılması tikinti obyektinin DÜİST 21.602-2003 və AzDTN 1.6-2*-nin tələblərinə əsasən yerinə yetirilən tikinti layihəsi əsasında həyata keçirilməlidir.
+11.4.2. Layihə sənədlərində nəzərdə tutulmalıdır:
+- layihələndirilən bina və qurğulara dair istismar tələbləri (lazım olduqda);
+- TNvəQ 3.05.01-in və AzDTN 1.6-2*-nin tələblərinə əsasən bina və qurğuların təhlükəsizliyinə təsir edən və müayinə aktlarının (üstü örtülən işlər, məsul konstruksiyaların, daxili istilik-soyuqluq, isitmə, havalandırma və kondisiyalaşdırma sistemi sahələrinin) tərtib edilməsi tələb olunan müvafiq işlərin siyahısı.
+- 11.4.3. Aktların tərtib olunmasına və formasına dair tələblər 11.4.2-ci yarımbənddə göstərilən normativ sənədlərdə qeyd olunmuşdur.
+- 11.4.4. İşəsalma-sazlama işlərinin tərkibi və onların yerinə yetirilməsi proqramı əməyin mühafizəsi və təhlükəsizlik texnikasının, o cümlədən yanğın təhlükəsizliyi tələblərinə uyğun olmalıdır.
+- 11.4.5. Sınaq və avadanlığın kompleks yoxlanılması zamanı aşkar edilmiş qüsurlar TNvəQ 3.05.01-in tələblərinə uyğun aradan qaldırılmalıdır.
 12. Elektrik təchizatı və avtomatlaşdırma
 12.1. İsitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemlərinin elektrik qəbulediciləri, binanın texnoloji və mühəndis qurğularının elektrik qəbulediciləri ilə eyni kateqoriyalı nəzərdə tutulmalıdır.
 Qəza ventilyasiya və tüstü əleyhinə mühafizə sistemlərinin elektrik təchizatı, yanğından sonra (bax bənd 8.13) qazların və tüstünün xaric edilmə sistemləri istisna olmaqla, I kateqoriyalı nəzərdə tutulmalıdır. I kateqoriyalı elektrik qəbuledicilərinin, yerli şəraitə görə iki müstəqil mənbədən qıdalandırılması mümkün olmadıqda, bir mənbədən iki transformatorlu yarımstansiyanın müxtəlif transformatorlarından və ya biri-birinə yaxın bir transformatorlu iki yarımstansiyadan qidalandırılmasına yol verilir. Bu halda yarımstansiyalar müxtəlif traslarla çəkilmiş müxtəlif qidalandırıcı xətlərə qoşulmalı və aşağı gərginlik tərəfdən ehtiyatın avtomatik qoşulma qurğusu nəzərdə tutulmalıdır.
@@ -918,7 +1040,7 @@ Qeyd:
 12.4. Yanğın avtomatik siqnalizasiyasına malik otaqlar, xidmət etdiyi otaqlardan kənarda yerləşdirilmiş, məsafədən idarəetmə qurğuları ilə təchiz edilməlidir.
 A və Б kateqoriyalı otaqlarda bütün ventilyasiya sistemlərinin eyni vaxtda dayandırılması tələb olunduqda, məsafədən idarəetmə qurğuları binanın xaricində nəzərdə tutulmalıdır.
 В kateqoriyalı otaqların sahəsi ən azı 2500 m² olan ayrıca zonalarının ventilyasiya sistemlərinin məsafədən dayandırılmasının nəzərdə tutulmasına yol verilir.
-12.5. A və Б kateqoriyalı otaqların isitmə və ventilyasiya sistemlərinin avadanlığı, metal boru kəmərləri və havakəmərləri, həmçinin partlayış təhlükəli qarışıqları xaric edən yerli sorma sistemləri üçün ПУЭ-nin tələblərinə uyğun olaraq yerlə birləşdirmə nəzərdə tutulmalıdır.
+12.5. A və Б kateqoriyalı otaqların isitmə və ventilyasiya sistemlərinin avadanlığı, metal boru kəmərləri və havakəmərləri, həmçinin partlayış təhlükəli qarışıqları xaric edən yerli sorma sistemləri üçün EQQQ-nin tələblərinə uyğun olaraq yerlə birləşdirmə nəzərdə tutulmalıdır.
 12.6. Sistemlərin avtomatlaşdırma və nəzarət səviyyəsi texnoloji tələblərə və iqtisadi məqsədəuyğunluğa görə seçilməlidir.
 12.7. İstilikdaşıyıcının (soyuqluq daşıyıcının) və havanın aşağıdakı parametrlərinə sistemlərdə nəzarət edilməlidir:
 a) daxili istilik təchizatı sistemində - vurucu ventilyasiya avadanlığı üçün olan otaqda ümumi verici və qayıdıcı boru kəmərlərindəki istilikdaşıyıcının temperaturu və təzyiqinə; istilik mübadilə qurğularının çıxışında – temperatura və təzyiqə;
@@ -977,7 +1099,7 @@ Armaturların, cihazların, ventilyasiya və isitmə aqreqatlarının, həmçini
 13.6. Yanğın əleyhinə divarın (bax bənd 7.100) arxasında yerləşdirilmiş ventilyasiya avadanlığı otağının qoruyucu konstruksiyaları üçün odadavamlılıq həddi 0,75 saat, qapıları üçün isə 0,6 saat nəzərdə tutulmalıdır.
 13.7. Ventilyasiya və ya soyuducu avadanlığının quraşdırılması və sökülməsi (və ya onların hissələrinin dəyişdirilməsi) üçün quraşdırma boşluqları nəzərdə tutulmalıdır.
 14. Su təchizatı və kanalizasiya
-14.1. Vurucu və resirkulyasiya havasının emalı üçün istifadə olunan sulama, nəmləşdirmə və digər qurğuların kameralarının su təchizatı üçün ГОСТ 2874-ə uyğun olan içməli su istifadə edilməlidir.
+14.1. Vurucu və resirkulyasiya havasının emalı üçün istifadə olunan sulama, nəmləşdirmə və digər qurğuların kameralarının su təchizatı üçün DÜİST 2874-ə uyğun olan içməli su istifadə edilməlidir.
 14.2. Ventilyasiya və kondisiyalaşdırılma sistemlərinin nəmləşdirmə və digər qurğularında sirkulyasiya edən su filtrasiya edilməlidir. Yüksək sanitariya tələbləri olduqda suyun bakterisid təmizlənməsi nəzərdə tutulmalıdır.
 14.3. Texniki su sorucu sistemlərin (resirkulyasiya sistemləri istisna olmaqla) yaş toztutucuları üçün, həmçinin vurucu və istilik utilizasiya qurğularının yuyulması üçün nəzərdə tutulmalıdır.
 14.4. İsitmə, istilik və soyuqluq təchizatı sistemlərinin boşaldılması və kondensatın kənarlaşdırılması üçün suyun kanalizasiyaya axıdılması nəzərdə tutulmalıdır.
@@ -1082,18 +1204,18 @@ havanın temperaturu, °С | xüsusi entalpiya, kC/kq | küləyin sürəti, m/s 
 8. Naxçıvan | 39 | 1010 | yay qış | 32,4 -6 | 53,4 -1,9 | 1 2,2 | 37 -19 | 64,3 -17,7 | 1 2,2 | 14,2
 9. Şəki | 41 | 990 | yay qış | 27,1 -2 | 53,8 3,7 | 1 4,6 | 31,7 -8 | 66,8 -4,5 | 1 4,6 | 11,7
 10. Zaqatala | 42 | 1010 | yay qış | 28 0 | 48,0 5,4 | 1,5 1,3 | 32,6 -7 | 58,8 -3,0 | 1,5 1,3 | 12,3
-Qeyd: 1. Yaşayış məntəqələri üçün qəbul edilməlidir: - ilin yay mövsümü üçün: a) A parametrinin temperaturu СНиП 2.01.01-in “Xarici havanın temperaturu” cədvəlinin 17-ci sütununda verilmiş qiymətdən 1,8°С az, B parametrinin temperaturu isə həmin cədvəlin 17-ci sütununda verilmiş qiymətdən 2,8°С çox; b) nisbi rütubətliyi (bütün parametrlər üçün) СНиП 2.01.01-in 3-cü əlavəsinin 15-ci sütununa əsasən və temperaturu (müvafiq parametrlər üçün) qəbul etməklə, A və B parametrləri üçün xüsusi entalpiya hesablama ilə və ya i-d diaqramına əsasən; c) A və B parametrləri üçün küləyin sürəti 1 m/s-dən az olmayaraq СНиП 2.01.01-in 4-cü əlavəsinin 21-ci sütununa əsasən; ç) havanın temperaturunun orta sutkalıq amplitudası СНиП 2.01.01-in 2-ci əlavəsinin 8-ci sütununa əsasən; - ilin qış mövsümü üçün: d) A parametrinin temperaturu СНиП 2.01.01-in “Xarici havanın temperaturu” cədvəlinin 26-cı sütunu, B parametrinin temperaturu isə 21-ci sütunu üzrə; e) nisbi rütubətliyi (bütün parametrlər üçün) СНиП 2.01.01-in 3-cü əlavəsinin 14-cü sütununa əsasən və temperaturu (müvafiq parametrlər üçün) qəbul etməklə, A və B parametrləri üçün xüsusi entalpiya hesablama ilə və ya i-d diaqramına əsasən qrafiki olaraq; ə) A və B parametrləri üçün küləyin sürəti 1 m/s-dən az olmayaraq СНиП 2.01.01-in 4-cü əlavəsinin 11-ci sütununa əsasən. 2. Bu əlavədə və СНиП 2.01.01-də verilməyən yaşayış məntəqələri üçün xarici havanın hesabi parametrləri meteoroloji stansiyaların məlumatlarına əsasən müəyyən edilməlidir.
+Qeyd: 1. Yaşayış məntəqələri üçün qəbul edilməlidir: - ilin yay mövsümü üçün: a) A parametrinin temperaturu TN və Q 2.01.01-in “Xarici havanın temperaturu” cədvəlinin 17-ci sütununda verilmiş qiymətdən 1,8°С az, B parametrinin temperaturu isə həmin cədvəlin 17-ci sütununda verilmiş qiymətdən 2,8°С çox; b) nisbi rütubətliyi (bütün parametrlər üçün) TN və Q 2.01.01-in 3-cü əlavəsinin 15-ci sütununa əsasən və temperaturu (müvafiq parametrlər üçün) qəbul etməklə, A və B parametrləri üçün xüsusi entalpiya hesablama ilə və ya i-d diaqramına əsasən; c) A və B parametrləri üçün küləyin sürəti 1 m/s-dən az olmayaraq TN və Q 2.01.01-in 4-cü əlavəsinin 21-ci sütununa əsasən; ç) havanın temperaturunun orta sutkalıq amplitudası TN və Q 2.01.01-in 2-ci əlavəsinin 8-ci sütununa əsasən; - ilin qış mövsümü üçün: d) A parametrinin temperaturu TN və Q 2.01.01-in “Xarici havanın temperaturu” cədvəlinin 26-cı sütunu, B parametrinin temperaturu isə 21-ci sütunu üzrə; e) nisbi rütubətliyi (bütün parametrlər üçün) TN və Q 2.01.01-in 3-cü əlavəsinin 14-cü sütununa əsasən və temperaturu (müvafiq parametrlər üçün) qəbul etməklə, A və B parametrləri üçün xüsusi entalpiya hesablama ilə və ya i-d diaqramına əsasən qrafiki olaraq; ə) A və B parametrləri üçün küləyin sürəti 1 m/s-dən az olmayaraq TN və Q 2.01.01-in 4-cü əlavəsinin 11-ci sütununa əsasən. 2. Bu əlavədə və TN və Q 2.01.01-də verilməyən yaşayış məntəqələri üçün xarici havanın hesabi parametrləri meteoroloji stansiyaların məlumatlarına əsasən müəyyən edilməlidir.
 Əlavə 9
 məcburi olan
 Otaqların qoruyucu konstruksiyalarından olan istilik itkiləri
 1. Otaqlarıın əsas və əlavə istilik itkiləri ayrı-ayrı qoruyucu konstruksiyalardan Q istilik itkilərinin cəmi kimi, 10 Vt-a qədər yuvarlaqlaşdırmaqla aşağıdakı düsturla müəyyən edilməlidir, Vt:
 (9.1)
 burada A - qoruyucu konstruksiyanın hesabi sahəsi, m²;
-R - qoruyucu konstruksiyanın istilikötürməyə müqaviməti, m²∙°C/Vt. Konstruksiyanın istilikötürməyə müqaviməti СНиП II-3 üzrə müəyyən edilməlidir (qrunt üzərində olan döşəmələrdən başqa); qrunt üzərində olan döşəmələr üçün bu əlavənin 3-cü bəndinə uyğun olaraq isidilməyən döşəmələr üçün R=Rc, isidilən döşəmələr üçün isə R=Rh qəbul etməklə;
+R - qoruyucu konstruksiyanın istilikötürməyə müqaviməti, m²∙°C/Vt. Konstruksiyanın istilikötürməyə müqaviməti TN və Q II-3 üzrə müəyyən edilməlidir (qrunt üzərində olan döşəmələrdən başqa); qrunt üzərində olan döşəmələr üçün bu əlavənin 3-cü bəndinə uyğun olaraq isidilməyən döşəmələr üçün R=Rc, isidilən döşəmələr üçün isə R=Rh qəbul etməklə;
 tp - otaqda daxili havanın temperaturu, °C (hündürlüyü 4 m-dən çox olan otaqlarda hündürlükdən asılı olaraq artması nəzərə alınmaqla);
 text - xarici konstruksiyalardan istilik itkiləri hesablanarkən ilin qış dövründə xarici havanın hesabi temperaturu və ya daxili konstruksiyalardan istilik itkiləri hesablanarkan daha soyuq otaqda daxili havanın temperaturu, °C;
 b - bu əlavənin 2-ci bəndinə uyğun olaraq müəyyən edilən əsas istilik itkilərinin hissələrinə uyğun əlavə istilik itkiləri;
-n - СНиП II-3 üzrə qəbul edilən qoruyucu konstruksiyaların xarici səthinin xarici havaya görə yerləşməsini nəzərə alan əmsal.
+n - TN və Q II-3 üzrə qəbul edilən qoruyucu konstruksiyaların xarici səthinin xarici havaya görə yerləşməsini nəzərə alan əmsal.
 2. Xarici qoruyucu konstruksiyalardan əlavə b istilik itkiləri, əsas itkilərdən hissələr üzrə aşağıdakı kimi qəbul edilməlidir:
 a) istənilən təyinatlı otaqlarda xarici şaquli və maili (şaquli proyeksiyası) divarları, qapı və pəncərələri şimala, şərqə, şimal-qərbə və şimal-şərqə yönəldikdə – 0,1; cənub-şərqə və qərbə yönəldikdə – 0,05; künc otaqlarında əlavə olaraq divar, qapı və pəncərə üçün onlardan hər hansı biri şimala, şərqə, şimal-qərbə və şimal-şərqə yönəldikdə hər birinə görə – 0,05 və digər hallarda – 0,1;
 b) birtipli layihələndirilən otaqlarda divar, qapı və pəncərələrinin hansı cəhətə yönəlməsindən asılı olmayaraq bir xarici divarı olan otaqlar üçün 0,08 və künc otaqları (yaşayış otaqlarından başqa) üçün 0,13, bütün yaşayış otaqları üçün isə 0,13;
@@ -1135,8 +1257,8 @@ r - otaqda havanın sıxlığı, kq/m³.
 burada A1, A2 - xarici qoruyucu konstruksiyaların, müvafiq olaraq təbii işıq düşən boşluqların (pəncərə, balkon qapıları, fənərlər) və digər konstruksiyaların sahələri, m²;
 A3 - xarici qoruyucu konstruksiyalardakı yarıqların, kipsizliklərin və boşluqların sahəsi;
 Δpi, Δp1 - müvafiq olaraq hesabi mərtəbədə olmaqla qoruyucu konstruksiyaların xarici və daxili səthlərindəki hesabi təzyiq fərqi;
-Ru - СНиП II-3 üzrə qəbul edilən konstruksiyanın hava keçirməyə müqaviməti, m²×saat∙Pa/kq;
-GH - СНиП II-3 üzrə qəbul edilən xarici qoruyucu konstruksiyaların normativ hava keçiriciliyi, kq/(m²×saat);
+Ru - TN və Q II-3 üzrə qəbul edilən konstruksiyanın hava keçirməyə müqaviməti, m²×saat∙Pa/kq;
+GH - TN və Q II-3 üzrə qəbul edilən xarici qoruyucu konstruksiyaların normativ hava keçiriciliyi, kq/(m²×saat);
 l - divar panellərinin calaq yerlərinin uzunluğu, m.
 Hər bir xarici qoruyucu konstruksiyanın daxili və xarici səthlərindəki hesabi Δpi təzyiq fərqi, binada havanın pint şərti-daimi təzyiqi müəyyən edildikdən sonra (xarici qoruyucu konstruksiyaların daxili səthindəki təzyiqlərlə eyniləşdirilərək) qəbul edilir. Bunun üçün əsas kimi istilik və külək təzyiqləri və mexaniki ventilyasiya sistemləri tərəfindən otağa verilən və otaqdan xaric edilən və texnoloji məqsədlər üçün hava sərfləri arasındakı disbalans hesabına binaya verilən ΣGi (kq/saat) hava sərfi ilə binadan xaric edilən ΣGext (kq/saat) hava sərfi arasında bərabərlik (hava balansı) qəbul
 Əlavə 10-un davamı
@@ -1172,8 +1294,8 @@ Otaqlar (sahələr) | İsitmə sistemi (qızdırıcı cihazlar, istilikdaşıyı
 9. Vağzalların sərnişin zalları | Hava ilə isitmə. İstilikdaşıyıcının temperaturu 150°C olan radiatorlar və konvektorlarla su ilə isitmə. Xarici divarlar, mərtəbəarası örtük və döşəmələrdə quraşdırılmış qızdırıcı elementlərlə su ilə isitmə (bənd 6.15-nə uyğun). İstilikvermə səthində temperaturu 150°C olan elektrik qızdırıcıları ilə isitmə.
 10. Tamaşa zalları və restoranlar | İstilikdaşıyıcının temperaturu 115°C olan radiatorlar və konvektorlarla su ilə isitmə. Hava ilə isitmə. İstilikvermə səthinin temperaturu 115°C olan elektrik qızdırıcıları ilə isitmə.
 11. İstehsalat:
-a) A, Б və В kateqoriyalı toz və aerozollar ayrılmayan və ya yanmayan toz ayrılan otaqlar | Hava ilə isitmə (bənd 7.9 və 7.10-a uyğun). İstilikdaşıyıcı su olduqda temperaturu 150°C, buxar olduqda isə 130°C olan su və buxar ilə isitmə (bənd 6.8 və 6.18-ə uyğun). В kateqoriyalı otaqlar üçün (В kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 130°C olan elektrik və ya qaz qızdırıcıları ilə isitmə. A və Б kateqoriyalı otaqlar üçün (A və Б kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 130°C olan və ПУЭ-yə uyğun olaraq partlayışdan mühafizəli elektrik qızdırıcı ilə isitmə.
-b) A, Б və В kateqoriyalı yanar toz və aerozollar ayrılan otaqlar | Hava ilə isitmə (bənd 7.9 və 7.10-a uyğun). A və Б kateqoriyalı otaqlar üçün su istilikdaşıyıcının temperaturu 110°C, В kateqoriyalı otaqlar üçün isə temperaturu 130°C olan su və buxar ilə isitmə (bənd 6.8 və 6.18-ə uyğun). В kateqoriyalı otaqlar üçün (В kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 110°C olan elektrik və ya qaz qızdırıcıları ilə isitmə. A və Б kateqoriyalı otaqlar üçün (A və Б kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 110°C olan və ПУЭ-yə uyğun olaraq partlayışdan mühafizəli elektrik qızdırıcı ilə isitmə.
+a) A, Б və В kateqoriyalı toz və aerozollar ayrılmayan və ya yanmayan toz ayrılan otaqlar | Hava ilə isitmə (bənd 7.9 və 7.10-a uyğun). İstilikdaşıyıcı su olduqda temperaturu 150°C, buxar olduqda isə 130°C olan su və buxar ilə isitmə (bənd 6.8 və 6.18-ə uyğun). В kateqoriyalı otaqlar üçün (В kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 130°C olan elektrik və ya qaz qızdırıcıları ilə isitmə. A və Б kateqoriyalı otaqlar üçün (A və Б kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 130°C olan və EQQQ-yə uyğun olaraq partlayışdan mühafizəli elektrik qızdırıcı ilə isitmə.
+b) A, Б və В kateqoriyalı yanar toz və aerozollar ayrılan otaqlar | Hava ilə isitmə (bənd 7.9 və 7.10-a uyğun). A və Б kateqoriyalı otaqlar üçün su istilikdaşıyıcının temperaturu 110°C, В kateqoriyalı otaqlar üçün isə temperaturu 130°C olan su və buxar ilə isitmə (bənd 6.8 və 6.18-ə uyğun). В kateqoriyalı otaqlar üçün (В kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 110°C olan elektrik və ya qaz qızdırıcıları ilə isitmə. A və Б kateqoriyalı otaqlar üçün (A və Б kateqoriyalı anbarlardan başqa) istilikvermə səthinin temperaturu 110°C olan və EQQQ-yə uyğun olaraq partlayışdan mühafizəli elektrik qızdırıcı ilə isitmə.
 c) Г və Д kateqoriyalı toz və aerozollar ayrılmayan otaqlar | Hava ilə isitmə. İstilikdaşıyıcı su olduqda temperaturu 150°C, buxar olduqda isə 130°C olan qabırğalı boru, radiator və konvektorlarla su və buxar ilə isitmə. Xarici divarlar, mərtəbəarası örtük və döşəmələrdə quraşdırılmış qızdırıcı elementlərlə və dayaqlarla su ilə isitmə (bənd 6.15-ə uyğun). Elektrik və qaz qızdırıcıları ilə, o cümlədən yüksək temperaturlu tutqun şüalandırıcılarla isitmə (bənd 5.7 və 6.17-ə uyğun).
 Əlavə 11-in davamı
 Otaqlar (sahələr) | İsitmə sistemi (qızdırıcı cihazlar, istilikdaşıyıcı, istilikdaşıyıcının və ya istilikvermə səthinin həddi temperaturu)
@@ -1217,9 +1339,9 @@ məcburi olan
 Borular
 İstilikdaşıyıcı | Aşağıdakı xarici diametrli borular
 60 mm-ə qədər | 60 mm-dən yuxarı
-İsti su | ГОСТ 10704 üzrə elektrik qaynaqlı ГОСТ 3262 üzrə yungül | ГОСТ 10704 və ГОСТ 8732 üzrə elektrik qaynaqlı
-Doymuş buxar | ГОСТ 10704 üzrə elektrik qaynaqlı ГОСТ 3262 - üzrə adi
-Qeyd: 1. Borunun divarının qalınlığı, borunun yiv və ya qaynaqla birləşməsi nəzərə alınmaqla, hesabi diametri üçün ГОСТ üzrə minimal olanı qəbul edilməlidir. 2. Gizli çəkilən boru kəmərləri, həmçinin binaların inşaat konstruksiyalarında quraşdırılan isitmə sisteminin elementləri üçün ГОСТ 3262-yə uyğun olaraq adi borulardan və ya ГОСТ 10704-ə uyğun divarlarının qalınlığı eyni olan elektrik qaynaqlı borulardan istifadə edilməlidir. 3. Elektrik qaynaqlı polad boruları qaynaqla birləşdirilməlidir. 4. Drenaj və hava xaricedici kəmərlər üçün ГОСТ 3262-yə uyğun sinklənmiş borulardan istifadə edilməlidir.
+İsti su | DÜİST 10704 üzrə elektrik qaynaqlı DÜİST 3262 üzrə yungül | DÜİST 10704 və DÜİST 8732 üzrə elektrik qaynaqlı
+Doymuş buxar | DÜİST 10704 üzrə elektrik qaynaqlı DÜİST 3262 - üzrə adi
+Qeyd: 1. Borunun divarının qalınlığı, borunun yiv və ya qaynaqla birləşməsi nəzərə alınmaqla, hesabi diametri üçün DÜİST üzrə minimal olanı qəbul edilməlidir. 2. Gizli çəkilən boru kəmərləri, həmçinin binaların inşaat konstruksiyalarında quraşdırılan isitmə sisteminin elementləri üçün DÜİST 3262-yə uyğun olaraq adi borulardan və ya DÜİST 10704-ə uyğun divarlarının qalınlığı eyni olan elektrik qaynaqlı borulardan istifadə edilməlidir. 3. Elektrik qaynaqlı polad boruları qaynaqla birləşdirilməlidir. 4. Drenaj və hava xaricedici kəmərlər üçün DÜİST 3262-yə uyğun sinklənmiş borulardan istifadə edilməlidir.
 Əlavə 14
 məcburi olan
 Borularda suyun yolverilən hərəkət sürəti
@@ -1353,7 +1475,7 @@ Qeyd: 1. Vurucu ventilyasiya sistemlərində asbest-sement konstruksiyalı boru 
 Əlavə 21
 məcburi olan
 Metal havakəmərlərinin en kəsik sahəsinin xarici ölçüləri
-(ГОСТ 24751 üzrə) və metalın qalınlığına olan tələblər
+(DÜİST 24751 üzrə) və metalın qalınlığına olan tələblər
 Metal havakəmərlərinin en kəsik sahəsinin ölçüləri (diametri, xarici tərəfdən ölçülmüş hündürlüyü və ya eni) aşağıdakı ölçülərə uyğun qəbul edilməlidir, mm:
 50 | 56 | 63 | 71 | 80 | 90 | 100 | 112 | 125 | 140 | 160 | 180
 200 | 224 | 250 | 280 | 315 | 355 | 400 | 450 | 500 | 560 | 630 | 710
@@ -1471,7 +1593,7 @@ Borunun şərti diametri, mm | Zərbəyə qarşı möhkəmlik, C (kq×m)
 8. ХПВХ-dan hazırlanmış boruların və fasonlu hissələrin Vika görə müəyyən edilən yumşalma temperaturu 110°C-dən az olmamalıdır.
 9. ХПВХ-dan hazırlanmış boruların və fasonlu hissələrin su udması 4 mq/sm²-dan çox olmamalıdır.
 10. ПЭс və ПП-3-dən hazırlanmış borular və fasonlu hissələri hava mühitində (100±2)°С temperatura qədər qızdırdıqdan sonra, müvafiq olaraq 250, 500 və 1000 saat müddətində ərimiş (yumşalmış) materialın axıcılıq göstəricisi 25 %-dən çox dəyişməməlidir.
-11. ПЭс və ПП-3-dən hazırlanmış borular və fasonlu hissələr ГОСТ 8433-ə uyğun olaraq 20 %-li ОП-10 maddəsinin məhlulunda 80°С temperatura qədər qızdırıldıqdan sonra 24 saat müddətində çatlamamalıdır.
+11. ПЭс və ПП-3-dən hazırlanmış borular və fasonlu hissələr DÜİST 8433-ə uyğun olaraq 20 %-li ОП-10 maddəsinin məhlulunda 80°С temperatura qədər qızdırıldıqdan sonra 24 saat müddətində çatlamamalıdır.
 12. Boruların ovallığı və divarlarının qalınlığının müxtəlifliyi onun ölçülərinin və divarının qalınlığının yolverilən kənaraçıxmalarından artıq olmamalıdır. Əyilmiş boruların ovallığı 25 %-dən artıq olmamalıdır.
 13. Polietilen borularda gel-fraksiyanın (bitişmə dərəcəsi) miqdarı 60 %-dən az olmamalıdır.
 Əlavə 25
@@ -1510,10 +1632,96 @@ burada L - borunun uzunluğu, m;
 13. Bütün boru kəmərləri sınaq mühitinin sabit temperaturunda, bənd 6.41-ə uyğun təzyiqlə sınaqdan keçirilməlidir. Boru kəmərində sızma olmamalıdır.
 14. Borular və birləşdirici hissələr bağlı otaqda və ya talvar altında saxlanılmalı və günəş radiasiyasının təsirindən qorunmalıdır. Bu zaman borular əyilməyə və mexaniki zədələrə məruz qalmamalıdır.
 15. Boru kəmərlərinin quraşdırılması zamanı otağın havasının temperaturu 10°C-dən az olmamalıdır.
+Əlavə 26 [^9]
+(tövsiyə edilən)
+İsitmə və ventilyasiya sistemləri üzrə istilik yüklərin hesablanması
+1. İsitmə və ventilyasiya ehtiyaclarına ən əlverişsiz şərait üçün istilik sərfi (istilik yükü), Qivh, bu Normaların 5.1-ci bəndi və TNvəQ 2.01.01 nəzərə alınaraq aşağıdakı düsturla müəyyən edilir:
+Qivh = Σn (Qtr,n + Qven,n + Qinf,n + Qmnv,n – Qməiş,n) (1)
+burada Qtr,n – binanın n-ci yerləşgəsinin qoruyucu konstruksiyalarından istilikötürmənin kompensasiyası üçün transmissiya istilik itkiləri, Vt, bu əlavənin 2-ci bəndinə uyğun müəyyən edilir;
+Qven,n - binanın n-ci yerləşgəsinin tələbatına uyğun vurulan havanın qızdırılması üçün istilik sərfi, Vt, bu əlavənin 3-cü bəndinə uyğun müəyyən edilir;
+Qinf,n - binanın n-ci yerləşgəsinin qoruyucu konstruksiyalarının havakeçirmə xüsusiyyətinə görə yaranan infiltrasiya üzrə istilik itkiləri, Vt, bu əlavənin 5-ci bəndinə uyğun müəyyən edilir;
+Qmnv,n - binanın n-ci yerləşgəsinə daxil olan materialların, avadanlığın və nəqliyyat vasitələrinin qızmasına istilik sərfi, Vt, bu əlavənin 6-cı bəndinə uyğun müəyyən edilir;
+Qməiş,n – hesabi rejim (ən əlverişsiz şəraitdə) şərtlərinə uyğun, binanın n-ci yerləşgəsinin məişət istilik daxilolmaları, Vt.
+Qeyd. Məişət istilik daxilolmaları qismində ancaq hesabi rejimdə mövcud olan istilik daxilolmaları nəzərə alınır: daimi işləyən elektrik cihazlarından, işıqlandırmadan, boru xətlərindən və digər istilik mənbələrindən, o cümlədən hesabi rejimdə həmin yerləşgələrdə olan insanlardan istilik axınları.
+2. Binanın n-ci yerləşgəsindən transmissiya istilik itkiləri Qtr,n aşağıdakı düsturlarla müəyyən edilir:
+Qtr,n = (td,n – tx) Σi (nt,i Ai Ki) (2)
+Qtr,n = (td,n – tx) [Σi (nt,i Ai Ui) + Σj (nt,j Lj Ψ j) + Σk (nt,k Nk χk)] (3)
+burada td,n – n-ci yerləşgənin daxili havasının hesabi temperaturu, bu normaların 5.1-ci bəndinə uyğun müəyyən edilir;
+tx – xarici havanın hesabi temperaturu, oC, TNvəQ 2.01.01-ə uyğun müəyyən edilir;
+Ki – i-ninci qoruyucu konstruksiyanın və ya qoruyucu konstruksiyanın fraqmentinin istilikötürmə əmsalı, Vt /(m² oC), aşağıdakı düsturla müəyyən edilir:
+Ki = 1/ Ro,ir (4)
+burada Ro,ir – binanın istilik-mühafizə örtüyünün i-ninci (bundan sonra i-ci) fraqmentinin çevrilmiş istilikötürmə müqaviməti, (m² oC) /Vt, AzDTN 2.12-4-ün Əlavə 5 üzrə müəyyən edilir;
+Ai – yerləşgənin i-ci qoruyucu konstruksiyasının və ya qoruyucu konstruksiya fraqmentinin sahəsi, m²;
+nt,i – baxılan qoruyucu konstruksiyanın arxasında yerləşən məkanın temperaturunu nəzərə alan əmsal;
+Ui – qoruyucu konstruksiyanın i-ci fraqmentinin bircins hissəsinin istilikötürmə əmsalı, Vt /(m² oC), AzDTN 2.12-4-ə uyğun müəyyən edilir;
+Lj – n-ci yerləşgənin j-ci xətti istilikkeçirici qoşmasının uzunluğu, m;
+Nk - n-ci yerləşgənin k-cı nöqtəşəkilli istilikkeçirici qoşmalarının sayı, ədəd;
+Ψ j – j növ xətti qeyri bircinslikdən xüsusi istilik itkiləri, AzDTN 2.12-4 və ya temperatur sahələrin hesablanması üzrə müəyyən edilir;
+χk – k növ qeyri bircinslikdən xüsusi istilik itkiləri, AzDTN 2.12-4 və ya temperatur sahələrin hesablanması üzrə müəyyən edilir;
+Qeyd. 1. Daxili qoruyucu konstruksiyalardan transmissiya istilik itkilərinin hesablanması, yalnız həmin qoruyucu konstruksiyanın böldüyü otaqlarda temperatur fərqi 3 oC-dən çox olduğu halda, aşağıdakı şərtlərə uyğun (2) və (3)-cü düsturlarla yerinə yetirilir:
+- daxili konstruksiyalara məxsus istilik-texniki qeyri bircinsliklərin təsirinin nəzərə alınmamasına yol verilir;
+- xarici temperaturun əvəzinə baxılan daxili qoruyucu konstruksiyanın arxasındakı otağın temperaturu nəzərə alınır;
+- baxılan daxili qoruyucu konstruksiyanın arxasında yerləşən otaq üçün müvafiq transmissiya istilik daxilolmaları hesaba alınır (yəni, baxılan daxili qoruyucu konstruksiyadan keçən transmissiya istilik itkiləri, əks işarə ilə (“-“ və ya “+”) götürülməklə);
+2. İstilik itkiləri hesablanarkən daxili və xarici qoruyucu konstruksiyalarının sahələri 0,01 m²-ə qədər dəqiqliklə hesablanır (0,01 m-ə qədər dəqiqliklə konstruksiyaların ölçülərini istifadə etməklə). Xətti istilik-texniki elementlərin uzunluqları 0,1 m-ə qədər dəqiqliklə müəyyən edilir. Nöqtəşəkilli istilik-texniki elementlərin sayı tam vahidə qədər dəqiqliklə müəyyən edilir.
+3. Element yanaşması istifadə edildikdə, yəni, xətti və nöqtəşəkilli istilik-texniki qeyri bircisliklər toplusu fərdi qaydada otaqlar üzrə hesaba alındıqda, qoruyucu konstruksiyaların sahələri onların daxili səthləri üzrə müəyyən edilir.
+4. Pəncərələrin, vitrajların, balkon qapılarının, bayır qapılarının və fənərlərin sahələri ən kiçik tikinti oyuqları üzrə ölçülür.
+5. Qızdırıcı cihazların arxasında yerləşən xarici qoruyucu konstruksiyaların sahələrindən, o cümlədən isidilməyən otqlardan çəkilən boru xətlərində istilik daşıyıcısının soyuması hesabına əlavə istilik itkiləri hesaba alındıqda, onların cəmi binanın isitmə sisteminin istilik axınının 7%-ni üstələməməlidir.
+3. n-ci otağın ventilyasiyasına istilik sərfi Qvent,n, Vt, ilin soyuq dövrü üçün vurucu (bayır) havanın tələb olunan sərfinə uyğun aşağıdakı düsturla müəyyən edilir:
+Qvent,n = (td,n – tx) Gn c 0,28 = (td,n – tx) Ln ρx c 0,28 (5)
+burada td,n – bu əlavənin 2-ci bəndində olduğu kimidir;
+tx – bu əlavənin 2-ci bəndində olduğu kimidir;
+Gn - n-ci otağın ventilyasiyası üçün tələb olunan vurucu havanın kütlə üzrə sərfi, kq/st;
+c – havanın xüsusi istilik tutumu, 1 kC /kq oC-yə bərabərdir;
+0,28 – çevrilmə əmsalı;
+Ln - n-ci otağın ventilyasiyası üçün tələb olunan vurucu havanın həcmi üzrə sərfi, bu əlavənin 4-cü bəndi üzrə müəyyən olunur, m³/st;
+ρx – hesabi rejimə uyğun temperaturda vurucu havanın sıxlığı, kq/m³, aşağıdakı düsturla müəyyən edilir:
+ρx = 353/ 273 + tx (6)
+4. i-ci otağın ventilyasiyası üçün tələb olunan vurucu havanın sərfi, m³/st, normativ misillərə uyğun, adambaşına verilən havanın normalarına və ya bu Normaların 7.40-cı bəndinə əsasən hesablamaya uyğun müəyyən edilir.
+5. i-ci otağa infiltrasiya olunan havanın qızdırılmasına istilik sərfi, Qinf,n, Vt, aşağıdakı düsturla müəyyən edilir:
+Qinf,n = (td,n – tx) Ginf,n c 0,28 (7)
+burada td,n – bu əlavənin 2-ci bəndində olduğu kimidir;
+tx – bu əlavənin 2-ci bəndində olduğu kimidir;
+Ginf,n - n-ci otağa infiltrasiya olunan havanın kütlə üzrə hesabi sərfi, kq /st, bu əlavənin 8 düsturu ilə müəyyən edilir;
+c – bu əlavənin 5-ci bəndində olduğu kimidir;
+0,28 – bu əlavənin 3-cü bəndində olduğu kimidir;
+Qeyd. Baxılan otaqlarda mütəşəkkil ventilyasiya sistemləri ilə vurulan hava həcminin sorulandan çox olması hesabına (atmosferdə və ya qonşu otaqlardakı təzyiqlə müqayisədə daha çox izafi təqyiq olduqda) hesabi hava basqısı təmin edildikdə infiltrasiya istilik itkiləri nəzərə alınmır.
+Qoruyucu konstruksiyalardan n-ci otağa infiltrasiya olunan havanın miqdarı, Ginf,n, kq/st, aşağıdakı düsturla müəyyən edilir:
+Ginf,n = Σ1i (ΔPn / ΔPo)2/3 (A1i/Ru,1i)+ Σ1j (ΔPn / ΔPo)1/2 (A1j/Ru,1j) (8)
+ΔPn - n-ci otağın qoruyucu konstrusiyalarının xarici və daxili səthlərində hesabi təzyiq fərqi;
+ΔPo - qoruyucu konstrusiyaların xarici və daxili səthlərində standart təzyiq (havanüfuzetmə xassələri tədqiq edildikdə 10 Pa) fərqi;
+A1i – baxılan otağın 1i-ci işıqkeçirən konstruksiyasının sahəsi, m²;
+A1j – baxılan otağın 1j-ci havakeçirən konstruksiyasının sahəsi, m²;
+Ru,1i – baxılan otağın 1i-ci növ qoruyucu konstruksiyasının havanüfuzetməyə müqaviməti, m² st Pa /kq;
+Ru,1j – baxılan otağın 1j-ci növ qoruyucu konstruksiyasının havanüfuzetməyə müqaviməti, m² st Pa /kq;
+2/3 və 1/2 – havakeçirən konstruksiyanın filtrasiya rejiminin göstəricisi; pəncərə və işıqkeçirən konstruksiyalar üçün 2/3; binalara giriş qapıları və darvazalar, binadaxili otaqlara giriş qapıları, həmçinin oyuqlar üçün 1/2 qəbul edilir.
+Qoruyucu konstrusiyalarının xarici və daxili səthlərində hesabi təzyiq fərqi ΔPn, Pa, aşağıdakı düsturla müəyyən edilir:
+ΔPn = (H – hn) (ρn – ρx) g + (ρn v² /2) (ck –ct) kz(e) – Pd (9)
+burada H – binanın hündürlüyü (birinci mərtəbənin döşəməsi səviyyəsindən sorucu şaxtanın çıxışına qədər), m;
+h - birinci mərtəbənin döşəməsi səviyyəsindən baxılan qoruyucu konstruksiyanın mərkəzinə qədər məsafə, m;
+g – sərbəstdüşmə təcili, bərabərdir 9,81 m/s²;
+ρx – bu əlavənin 3-cü bəndində olduğu kimi;
+ρn – xarici havanın sıxlığı, bu əlavənin 6-cı düsturu ilə müəyyən edilir;
+v – ilin soyuq dövründə küləyin hesabi sürəti;
+ck və ct –binanın müvafiq olaraq küləkdöyən və küləktutmayan səthləri üçün aerodinamik əmsallardır, AzDTN 2.1-1 əsasında qəbul edilir. Düzbucaq formalı binalar üçün ck = 0,8; ct = minus 0,6 qəbul edilir;
+kz(e) – binanın hündürlüyündən asılı olaraq küləyin sürətinin dəyişməsindən yaranan təzyiqi nəzərə alan əmsal, AzDTN 2.1-1 üzrə qəbul edilir;
+Pd – otaqda şərti təzyiq, Pa;
+Otaqda mütəşəkkil ventilyasiya olmadıqda Pd, aşağıdakı düsturla müəyyən edilir:
+Pd = H (ρn – ρx) g /2 + (ρn v² /4) (ck –ct) kz(e) (10)
+Otaqlarda balanslaşdırılmış sorucu-vurucu ventilyasiya olduqda Ginf,n göstəricisi nəzərə alınmır.
+6. Binanın n-ci yerləşgəsinə daxil olan materialların, avadanlığın və nəqliyyat vasitələrinin qızması hesabına yaranan istilik itkiləri, Vt, aşağıdakı düsturla müəyyən olunur:
+Qmnv,n = (td,n - tmnv,n) Hmnv,n = Σm (td,n - tmnv,n) Gmnv,n cmnv,n βm (11)
+burada Qmnv,n - binanın n-ci yerləşgəsinə daxil olan materialların, avadanlığın və nəqliyyat vasitələrinin qızması səbəbindən istilik itkiləri, Vt,
+Hmnv,n - binanın n-ci yerləşgəsinə daxil olan materialların, avadanlığın və nəqliyyat vasitələrinin qızması səbəbindən yaranan xüsusi istilik tələbatı, Vt /oC;
+td,n – bu əlavənin 2-ci bəndində olduğu kimi;
+tmnv,n – baxılan otağa daxil olan m-ci materialın, avadanlığın və ya nəqliyyat vasitəsinin temperaturu, oC;
+Nəqliyyat vasitələri və metaldan olan materiallar üçün tmnv,n – nin temperaturu tx-yə bərabər, digər materiallar üçün isə, tmnv,n = tx + 10 oC qəbul edilir, tx – bu əlavənin 2-ci bəndinə uyğun;
+Gmnv,n – baxılan otağa gətirilən m-ci materialın, avadanlığın və ya nəqliyyat vasitəsinin kütləsi, kq;
+cmnv,n - baxılan otağa gətirilən m-ci materialın, avadanlığın və ya nəqliyyat vasitəsinin xüsusi istilik tutumu, kC/kq oC;
+βm – birinci saatda istiliyin udulması intensivliyini nəzərə alan əmsal. Nəqliyyat vasitələri üçün 0,6, qeyri dənəvər materiallar üçün – 0,5, dənəvər materiallar üçün 0,4 qəbul edilir.
  | Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiyasının 21 avqust 2017-ci il tarixli 06 nömrəli qərarı ilə təsdiq edilmişdir.
 QAZANXANA QURĞULARI. LAYİHƏLƏNDİRMƏ NORMALARI
 1. Tətbiq sahəsi
-1.1. Bu normalara, məhsuldarlığından asılı olmayaraq, buxarın təzyiqi 3,9 MPa-dan[^5] çox olmayan və suyun temperaturu 200°С-dən yuxarı olmayan buxar, suqızdırıcı və buxar-suqızdırıcı qazan qurğularının (qazanxanaların) layihələndirilməsi və ya yenidən qurulması (rekonstruksiyası) zamanı riayət edilməlidir.
+1.1. Bu normalara, məhsuldarlığından asılı olmayaraq, buxarın təzyiqi 3,9 MPa-dan[^10] çox olmayan və suyun temperaturu 200°С-dən yuxarı olmayan buxar, suqızdırıcı və buxar-suqızdırıcı qazan qurğularının (qazanxanaların) layihələndirilməsi və ya yenidən qurulması (rekonstruksiyası) zamanı riayət edilməlidir.
 1.2. Bu normalar istilik elektrik stansiyalarının qazanxanalarının, səyyar qazanxanalarının, elektrodlu qazanları olan qazanxanaların, qazan-utilizatorlu, yüksək temperaturlu üzvi istilikdaşıyıcılı və texnoloji məqsədlər üçün nəzərdə tutulmuş digər xüsusi tipli qazanları olan qazanxanaların, həmçinin ayrı-ayrı mənzillərin isitmə sistemi üçün qazanxanaların layihələndirilməsinə şamil edilmir.
 2. Normativ istinadlar
 Bu normalarda aşağıda göstərilən normativ sənədlərə istinad edilmişdir:
@@ -1600,7 +1808,7 @@ Fərdi qazanxananın istilik gücü, istilik təchizatı üçün nəzərdə tutu
 1,5 MVt - binanın daxilində yerləşdirilmiş bərk yanacaqla işləyən qazanxana üçün.
 Binanya bitişik yerləşən qazanxanaların ümumi istilik gücü məhdudlaşdırılmır.
 Binanın əsas fasadı tərəfindən ona bitişik qazanxanaların yerləşdirilməsinə yol verilmir. Qazanxananın divarından binanın ən yaxın pəncərəsinə qədər üfüqi məsafə 4 m-dən, qazanxananın örtüyündən ən yaxın pəncərəyə qədər şaquli məsafə isə 8 m-dən az olmamalıdır. Eyni vaxtda 50 nəfərdən artıq adam olan otaqlarla yanaşı bitişik qazanxanaların, onların altında və üstündə isə daxili qazanxanaların yerləşdirilməsinə yol verilmir.
-Məktəbəqədər və ümumi təhsil müəssisələrinin binalarının, xəstəxanaların, poliklinika, sanatoriya və istirahət müəssisələrinin müalicə və yataq korpuslarına bitişik, onların daxilində və damında qazanxanaların layihələndirilməsinə yol verilmir. [^6]
+Məktəbəqədər və ümumi təhsil müəssisələrinin binalarının, xəstəxanaların, poliklinika, sanatoriya və istirahət müəssisələrinin müalicə və yataq korpuslarına bitişik, onların daxilində və damında qazanxanaların layihələndirilməsinə yol verilmir. [^11]
 5.6. Qazanxanalar üçün yanacaq anbarları istisna olmaqla (bənd 15.51), yanan material, tezalışan və yanar mayelərin anbarlarına bitişik qazanxanaların layihələndirilməsinə yol verilmir.
 5.7. İctimai təyinatlı otaqların (foye və tamaşa zallarının, mağazaların ticarət sahələrinin, tədris müəssisələrinin sinif və auditoriyalarının, yeməkxana və restoran zallarının, hamamların soyunma və yuyunma, duş otaqlarının və s.) və yana bilən material anbarlarının altında qazanxanaların yerləşdirilməsinə yol verilmir.
 5.8. İstilik yükləri qazanxana avadanlığının hesablanması və seçilməsində aşağıdakı xarakterik rejimlər üçün müəyyən edilməlidir:
@@ -2085,7 +2293,7 @@ Bərk yanacaq anbarları layihələndirildikdə həmçinin РД 34.44.101 normat
 Abadlaşdırılmış yaşayış rayonlarının qazanxana meydançasının darısqallığı şəraitində, texnoloji prosesin xüsusiyyəti ilə əlaqədar olaraq sənaye müəssisələrinin xüsusi tələbinə görə açıq saxlamağa yararlı olmayan yanacaq yandırıldıqda, bərk yanacaq anbarlarının və qəbuledici-boşaldıcı qurğuların bağlı layihələndirilməsinə yol verilir.
 15.7. Açıq yanacaq anbarların meydançalarının örtüyü СНиП II-58-ə uyğun olaraq nəzərdə tutulmalıdır.
 Açıq yanacaq anbarları meydançalarının örtüyü üçün asfalt, beton və ağac materiallarından istifadə edilməsinə yol verilmir.
-15.8. Yanacaq anbarlarının həcmi yanacaq avtomobil nəqliyyatı ilə gətirildikdə 7 günlük sərfdən[^7], dəmiryol nəqliyyatı ilə gətirildikdə isə 14 günlük sərfdən artıq olmayaraq qəbul edilməlidir.
+15.8. Yanacaq anbarlarının həcmi yanacaq avtomobil nəqliyyatı ilə gətirildikdə 7 günlük sərfdən[^12], dəmiryol nəqliyyatı ilə gətirildikdə isə 14 günlük sərfdən artıq olmayaraq qəbul edilməlidir.
 Kömür çıxarma və kömür emal edən müəssisələrin qazanxanaları üçün kömür qazanxanaya konveyerlə nəql edildikdə, yanacaq anbarının həcmi 2 günlük sərfdən artıq olmamalıdır.
 15.9. Torfçıxarma və torf emal edən müəssisələrdən 15 km-ə qədər məsafədə yerləşən torfla işləyən qazanxanalar üçün yanacaq anbarları nəzərdə tutulmur.
 15.10. Anbar işlərində istifadə olunan mexanizmlər və avadanlıq təbəqəli yandırma üçün nəzərdə tutulmuş yanacağı xırdalamamalıdır.
@@ -2697,12 +2905,38 @@ b) ayrıca otaqlarda daimi işçi heyətsiz | Həmçinin | 5 | Həmçinin | Təb
 1. 9 aprel 2018-ci il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201804090004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 aprel 2018-ci il)
 2. 24 yanvar 2019-cu il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901240001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 fevral 2019-cu il)
 3. 25 yanvar 2021-ci il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202101250001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 fevral 2021-ci il)
+4. 11 iyul 2025-ci il tarixli 3-35/3-2-6/2025 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507115326, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyul 2025-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 24 yanvar 2019-cu il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901240001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 fevral 2019-cu il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın 6.15-ci bəndinin on dördüncü abzasında “Uşaq” sözü “Məktəbəqədər təhsil” sözləri ilə, 6.46-cı bəndinin ikinci abzasında “məktəbəqədər uşaq müəssisələrində, məktəblərdə” sözləri “məktəbəqədər və ümumi təhsil müəssisələrində” sözləri ilə, 9.9-cu bəndinin ikinci abzasında “uşaq” sözü “məktəbəqədər təhsil” sözləri ilə, Əlavə 11 – “İsitmə sistemləri”nin 2-ci sətrinin birinci sütununda “uşaq” sözü “təhsil” sözü ilə, Əlavə 15 – “Binalarda soba isitmənin istifadəsi”nin altıncı sətrində “məktəbləri” sözü “müəssisələri” sözü ilə, yeddinci sətrində “uşaq” sözü “təhsil” sözü ilə, Əlavə 16 – “Soba və tüstü kanallarının qoruyucu hörgü qatı və ara boşluğunun ölçüləri”nin “Qeyd” hissəsinin 2-ci bəndində “Uşaq” sözü “Məktəbəqədər təhsil” sözləri ilə əvəz edilmişdir.
-[^2]: 25 yanvar 2021-ci il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202101250001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 fevral 2021-ci il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nda 6.46-cı bəndin ikinci abzasında “əlil və qocalar evlərində” sözləri “əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^3]: 9 aprel 2018-ci il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201804090004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 aprel 2018-ci il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın 7.92-ci bəndində və 12.9-cu bəndin Qeyd hissəsində “siqaret” sözü “tütün” sözü ilə əvəz edilmişdir.
-[^4]: 25 yanvar 2021-ci il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202101250001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 fevral 2021-ci il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nda 9.9-cu bəndin ikinci abzasında “qocalar və əlillər üçün internatlarda” sözləri “əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^5]: Bu normalarda təzyiqin izafi qiyməti göstərilir.
-[^6]: 24 yanvar 2019-cu il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901240001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 fevral 2019-cu il) ilə “Qazanxana qurğuları. Layihələndirmə normaları”nın 5.5-ci bəndinin on ikinci abzasında “Məktəbəqədər uşaq və məktəb müəssisələrinin” sözləri “Məktəbəqədər və ümumi təhsil müəssisələrinin” sözləri ilə əvəz edilmişdir.
-[^7]: Bu bənddə yanacağın gündəlik sərfi, qazanxananın ən soyuq aydakı iş rejimində olan istilik gücünə müvafiq müəyyən edilir.
+[^1]: 11 iyul 2025-ci il tarixli 3-35/3-2-6/2025 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507115326, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyul 2025-ci il) ilə AzDTN 2.12-2 “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın “Normativ istinadlar” hissəsinə dördüncü abzasdan sonra yeni məzmunda yeni abzaslar əlavə edilmişdir və həmin hissənin on altıncı abzası ləğv edilmişdir.
+[^2]: 11 iyul 2025-ci il tarixli 3-35/3-2-6/2025 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507115326, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyul 2025-ci il) ilə AzDTN 2.12-2 “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın Mətn üzrə “МСН” sözü “DTN” sözü ilə, “СНиП” sözü “TN və Q” sözü ilə, “ОНТП” sözü “TLÜN” sözü ilə, “ПУЭ” sözü “EQQQ” sözü ilə, “ГОСТ” sözü “DÜİST” sözü ilə əvəz edilmişdir.
+[^3]: 11 iyul 2025-ci il tarixli 3-35/3-2-6/2025 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507115326, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyul 2025-ci il) ilə AzDTN 2.12-2 “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın 6.1-ci bəndinə yeni məzmunda yeni abzas əlavə edilmişdir.
+[^4]: 24 yanvar 2019-cu il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901240001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 fevral 2019-cu il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın 6.15-ci bəndinin on dördüncü abzasında “Uşaq” sözü “Məktəbəqədər təhsil” sözləri ilə, 6.46-cı bəndinin ikinci abzasında “məktəbəqədər uşaq müəssisələrində, məktəblərdə” sözləri “məktəbəqədər və ümumi təhsil müəssisələrində” sözləri ilə, 9.9-cu bəndinin ikinci abzasında “uşaq” sözü “məktəbəqədər təhsil” sözləri ilə, Əlavə 11 – “İsitmə sistemləri”nin 2-ci sətrinin birinci sütununda “uşaq” sözü “təhsil” sözü ilə, Əlavə 15 – “Binalarda soba isitmənin istifadəsi”nin altıncı sətrində “məktəbləri” sözü “müəssisələri” sözü ilə, yeddinci sətrində “uşaq” sözü “təhsil” sözü ilə, Əlavə 16 – “Soba və tüstü kanallarının qoruyucu hörgü qatı və ara boşluğunun ölçüləri”nin “Qeyd” hissəsinin 2-ci bəndində “Uşaq” sözü “Məktəbəqədər təhsil” sözləri ilə əvəz edilmişdir.
+[^5]: 25 yanvar 2021-ci il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202101250001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 fevral 2021-ci il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nda 6.46-cı bəndin ikinci abzasında “əlil və qocalar evlərində” sözləri “əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^6]: 9 aprel 2018-ci il tarixli 04 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsinin Kollegiya Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201804090004, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 aprel 2018-ci il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın 7.92-ci bəndində və 12.9-cu bəndin Qeyd hissəsində “siqaret” sözü “tütün” sözü ilə əvəz edilmişdir.
+[^7]: 25 yanvar 2021-ci il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202101250001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 fevral 2021-ci il) ilə “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nda 9.9-cu bəndin ikinci abzasında “qocalar və əlillər üçün internatlarda” sözləri “əlilliyi olan şəxslər və ahıllar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^8]: 11 iyul 2025-ci il tarixli 3-35/3-2-6/2025 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507115326, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyul 2025-ci il) ilə AzDTN 2.12-2 “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”nın 11-ci hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    11. Təkrar enerji ehtiyatların istiliyindən istifadə edilməsi
+    11.1. İsitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemləri təkrar enerji ehtiyatların (bundan sonra - TEE) istiliyindən istifadə etməklə layihələndirilməlidir:
+    a) ümumi mübadilə ventilyasiya və yerli sorma sistemləri ilə xaric edilən havadan;
+    b) isitmə, ventilyasiya və havanın kondisiyalaşdırılması üçün yararlı olan, texnoloji qurğulardan verilən istilik və soyuqluq daşıyıcılarından.
+    Təbii ventilyasiya sistemlərinin havasının istiliyindən istifadə edilməsinin layihələndirilməməsinə yol verilir.
+    11.2. İsitmə, ventilyasiya və havanın kondisiyalaşdırılması sistemləri üçün TEE-dən istifadənin məqsədəuyğunluğu və TEE-nin istiliyinin (soyuqluğunun) utilizasiya sxemlərinin, istilik utilizasiya avadanlığının və istilik nasos qurğularının seçilməsi, TEE-nin daxil olmasının və sistemlərdə istilik istehlakının qeyri-müntəzəmliyi nəzərə alınmaqla, texniki-iqtisadi hesabatla əsaslandırılmalıdır. Layihə həllərinin səmərəliliyi eyni olduqda (gətirilmiş xərclərə görə + 5 % həddində), yanacağa daha çox qənaət edən layihə həlli qəbul edilməlidir.
+    11.3. TEE-nin istiliyini (soyuqluğunu) istifadə etdikdə vurucu havada zərərli maddələrin qatılığı bənd 5.12-də göstəriləndən yuxarı olmamalıdır.
+    11.4. Hava ilə hava və qaz ilə hava istilik utilizatorlarında havakəmərlərinin birləşdiyi yerlərdə vurucu havanın təzyiqinin, xaric edilən havanın və ya qazın təzyiqindən yuxarı olması təmin edilməlidir. Bu zaman maksimal təzyiq fərqi, istilik utilizasiya avadanlığının texniki şərtləri ilə yolverilən qiymətdən yuxarı olmamalıdır.
+    Hava ilə hava və ya qaz ilə hava istilik utilizatorlarında qurğunun konstruktiv xüsusiyyətləri ilə əlaqədar zərərli maddələrin daşına bilməsi nəzərə alınmalıdır.
+    11.5. Hava ilə hava istilik utilizatorlarında (həmçinin istilik borulu istilik utilizatorlarında) vurucu havanın qızdırılması (soyudulması) üçün aşağıda göstərilən hava istifadə edilməməlidir:
+    a) A və Б kateqoriyalı otaqlardan; partlayışdan mühafizə sistemli avadanlıq istifadə olunduqda A və Б kateqoriyalı otaqlardan xaric edilən havadan, bu otaqlara verilən havanın qızdırılması üçün istifadə edilməsinə yol verilir;
+    b) partlayış təhlükəli qarışıqların yerli sorma sistemindən və ya tərkibində 1-ci sinif təhlükəli maddələr olan havadan. Partlayış təhlükəsi olmayan toz-hava qarışıqlarının yerli sorma sistemlərinin havasından istifadə edilməsinə, qarışıqlar tozdan təmizləndikdən sonra yol verilir;
+    c) istilik mübadilə səthlərində çökən və ya kondensasiya olunan 1-ci və 2-ci sinif təhlükəli və ya kəskin iyli maddələr olduqda (regenerativ istilik utilizatorlarında, həmçinin istilik borularının bazasında olan istilik utilizatorlarında);
+    ç) xəstəlik törədən bakteriyalar, viruslar, göbələklər dövlət sanitariya-epidemioloji xidmətinin müəyyən etdiyi təhlükəli qatılıqlarda olduqda.
+    11.6. Vurucu havanın istilik utilizatorlarında qızdırılması (soyudulması) üçün, dövlət sanitariya-epidemioloji xidməti ilə razılaşdırmaqla, germetik boru kəmərlərinin və istilik mübadiləedicilərin daxilində aralıq istilikdaşıyıcı kimi istifadə edilən zərərli və yanar maye və qazların istiliyindən istifadə edilməsinə yol verilir; razılaşdırılma olmadıqda, tərkibində 1-ci, 2-ci və 3-cü sinif təhlükəli və ya qəza nəticəsində otağa yayıldıqda YVQ-nı ötə bilən zərərli maddələri olmayan istilikdaşıyıcılı əlavə kontur istifadə edilməlidir.
+    11.7. Kontaktlı istilik utilizatorlarında (nəmləndirmə kameralarında) vurucu havanın qızdırılması (soyudulması) üçün içməli su və ya tərkibində zərərli maddələr olmayan sulu məhlullar istifadə edilməlidir.
+    11.8. Tərkibində çökən toz və aerozollar olan ventilyasiya havasının istiliyindən (soyuqluğundan) istifadə edildikdə, istilik utilizasiya avadanlığının texniki şərtlərinə görə yol verilən qatılığa qədər havanın təmizlənməsi, həmçinin istilik mübadilə səthlərinin çirklənmələrdən təmizlənməsi nəzərdə tutulmalıdır.
+    11.9. TEE-nin istiliyinin utilizasiyası sistemlərində, aralıq istilikdaşıyıcının donmaması və istilik utilizasiya qurğularının istilik mübadilə səthində buzlaşmanın əmələ gəlməməsi üçün mühafizə tədbirləri nəzərdə tutulmalıdır.
+    11.10. Ventilyasiya sistemlərindən və texnoloji avadanlıqdan TEE-nin istiliyini (soyuqluğunu) istifadə edən sistemlər üçün ehtiyat istilik-soyuqluq təchizatı texniki-iqtisadi hesabatla əsaslandırıldıqda nəzərdə tutulmalıdır.
+[^9]: 11 iyul 2025-ci il tarixli 3-35/3-2-6/2025 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202507115326, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 18 iyul 2025-ci il) ilə AzDTN 2.12-2 “İsitmə, ventilyasiya və havanın kondisiyalaşdırılması. Layihələndirmə normaları”na yeni məzmunda Əlavə 26 əlavə verilmişdir.
+[^10]: Bu normalarda təzyiqin izafi qiyməti göstərilir.
+[^11]: 24 yanvar 2019-cu il tarixli 01 nömrəli Azərbaycan Respublikası Dövlət Şəhərsalma və Arxitektura Komitəsi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15201901240001, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 7 fevral 2019-cu il) ilə “Qazanxana qurğuları. Layihələndirmə normaları”nın 5.5-ci bəndinin on ikinci abzasında “Məktəbəqədər uşaq və məktəb müəssisələrinin” sözləri “Məktəbəqədər və ümumi təhsil müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^12]: Bu bənddə yanacağın gündəlik sərfi, qazanxananın ən soyuq aydakı iş rejimində olan istilik gücünə müvafiq müəyyən edilir.
