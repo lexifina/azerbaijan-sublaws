@@ -15,7 +15,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.11. həmin Qanunun 23.7-ci maddəsinin ikinci cümləsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Ədliyyə Nazirliyi və Azərbaycan Respublikasının Daxili İşlər Nazirliyi nəzərdə tutulur;
 1.12. həmin Qanunun 23.8-ci maddəsində “orqan (qurum)” dedikdə Dövlət Vergi Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;
 1.13. həmin Qanunun 3.7-ci maddəsində “orqan (qurum)” dedikdə “Azərlotereya” Açıq Səhmdar Cəmiyyəti nəzərdə tutulur;
-1.14. həmin Qanunun 3.10-cu (birinci halda) maddəsində “orqan (qurum)” dedikdə Azərbaycan İnvestisiya Holdinqi nəzərdə tutulur.
+1.14. həmin Qanunun 3.10-cu (birinci halda) maddəsində “orqan (qurum)” dedikdə Azərbaycan İnvestisiya Holdinqi nəzərdə tutulur;
+1.15. istehsal prosesinin qablaşdırma mərhələsi Azərbaycan Respublikasının ərazisində həyata keçirilən dərman vasitələri və dərman maddələri 2025-ci il iyunun 1-dən 5 il müddətinə “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalma güzəştinin tətbiqi məqsədilə yerli mal hesab edilir.[^1]
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. “Dövlət satınalmaları haqqında” Azərbaycan Respublikası Qanununun pozulmasına görə məsuliyyət növlərini müəyyən edən qanun layihəsini dörd ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 2.2. aşağıdakı normativ hüquqi aktları dörd ay müddətində təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin:
@@ -49,3 +50,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 19 avqust 2023-cü il
 № 2307
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 iyul 2025-ci il tarixli 449 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 iyul 2025-ci il, “Xalq” qəzeti, 23 iyul 2025-ci il, № 150, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 652)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 iyul 2025-ci il tarixli 449 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.14-cü bəndinin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 1.15-ci bənd əlavə edilmişdir.
