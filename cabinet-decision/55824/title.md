@@ -60,7 +60,7 @@ QAYDALARI
 2.8.26. qatarın vaqonlarının qapılarını açmaq və ya bağlamaq, onların açılmasına, bağlanmasına mane olmaq, qatarın yola düşməsini yubatmaq;
 2.8.27. səlahiyyəti olmadan yük qatarlarında getmək;
 2.8.28. vaqonlardan dəmiryol xətlərinin arasına düşmək və qonşu yoldan qatar keçdiyi zaman orada dayanmaq;
-2.8.29. qatarın vaqonlarının pəncərələrindən və ya qapılarından zibil, yaxud başqa predmetlər atmaq;
+2.8.29. qatarın vaqonlarının pəncərələrindən və ya qapılarından tullantı, yaxud başqa predmetlər atmaq;[^1]
 2.8.30. vağzalın binasına, platformaya giriş və çıxışları, minik platformasını, piyada körpüsünü, keçid döşənəklərini və tunelləri əl yükü, baqaj və ya digər əşyalarla tutmaq və ya bağlamaq;
 2.8.31. əl yükləri ilə vaqonların tamburlarını, dəhlizlərini, giriş və çıxışlarını tutaraq maneələr yaratmaq;
 2.8.32. dəmir yolunu yaxınlaşmaqda olan hərəkət tərkibinin qarşısından keçmək;
@@ -89,3 +89,8 @@ QAYDALARI
 3.1.7. yenidənqurma, tikinti və təmir işlərinin aparıldığı yerlərin nişanlanması və çəpərlənməsi təmin edilir.
 3.2. Dəmiryol nəqliyyatının yüksək təhlükəli zonalarında dəmiryol nəqliyyatının istismarı və onun infrastruktur obyektlərinin fəaliyyətinin təmin edilməsi ilə əlaqədar olmayan obyektlərin yerləşdirilməsinə və işlərin aparılmasına yol verilmir.
 3.3. Yüksək təhlükəli zonalarda yanğınların, qəzaların, digər təbii və texnogen xarakterli fövqəladə hadisələrin nəticələrinin aradan qaldırılması üçün yanğından mühafizə, qəza-xilasetmə dəstələri, polis və daxili qoşun hissələri, təcili və təxirəsalınmaz tibbi yardım briqadaları, həmin zonada obyektləri yerləşən orqanların təmir briqadaları, həmçinin digər aidiyyəti qurumların əməkdaşları və xüsusi nəqliyyat vasitələri xilasetmə və qəza-bərpa işlərinin aparılması məqsədilə zonaya maneəsiz buraxılırlar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2025-ci il, “Xalq” qəzeti, 29 iyul 2025-ci il, № 155)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 03 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatının yüksək təhlükəli zonalarında vətəndaşların olması, obyektlərin yerləşdirilməsi və işlərin aparılması Qaydaları”nın 2.8.29-cu yarımbəndində “zibil” sözü “tullantı” sözü ilə əvəz edilmişdir.

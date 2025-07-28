@@ -33,7 +33,7 @@ QAYDALARI
 1.2.19. yük-baqaj - gediş sənədi tələb olunmadan sərnişin qatarının baqaj vaqonunda (boş yerlər olduqda) daşıma üçün qəbul edilən yük;
 1.2.20. yük-baqaj qəbzi - yük-baqajın daşıma müqaviləsinin bağlanılmasını təsdiq edən sənəd.
 1.3. Bu Qaydalarda istifadə olunan digər anlayışlar Azərbaycan Respublikasının normativ hüquqi aktlarında nəzərdə tutulmuş mənaları ifadə edir.
-1.4. Dəmiryol nəqliyyatı ilə daşınan sərnişinlər fərdi qəza sığortası üzrə “İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq icbari qaydada sığorta edilirlər.
+1.4. Dəmiryol nəqliyyatı ilə daşınan sərnişinlər fərdi qəza sığortası üzrə ““İcbari sığortalar haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq icbari qaydada sığorta edilirlər.
 1.5. Dəmiryol nəqliyyatı ilə sərnişinlərin, baqajın, yük-baqajın daşınması tarifləri (qiymətləri), həmçinin dəmiryol stansiyasında və sərnişin vağzalında əməliyyatlara, xidmətlərə və ya işlərə görə tarifə (qiymətə) daxil edilməyən yığımlar müvafiq olaraq infrastruktur sahibinin, daşıyıcının internet informasiya ehtiyatında dərc edilir.
 1.6. Daşıyıcı sərnişinlərin, baqajın və yük-baqajın daşınmasının təhlükəsizliyini, dəmiryol stansiyasında, dəmiryol vağzalında, sərnişin platformasında və qatarda sərnişinlərə keyfiyyətli xidmətin göstərilməsini, daşınan baqajın, yük-baqajın salamatlığını, sərnişin qatarlarının hərəkət cədvəlinə uyğun hərəkətini, baqajın, yük-baqajın vaxtında çatdırılmasını təmin etməlidir.
 1.7. Sərnişin vaqonları və sərnişinlərə xidmət göstərilməsi üçün nəzərdə tutulmuş obyektlər və qurğular, o cümlədən dəmiryol stansiyalarında talvar və pavilyonlarla təchiz edilmiş sərnişin platformaları, keçid döşənəkləri, tunelləri və körpülər texniki cəhətdən saz vəziyyətdə saxlanılmalı, şəhərsalma və tikinti normalarının və sanitariya-gigiyena tələblərinə uyğun olmalıdır.
@@ -122,7 +122,7 @@ QAYDALARI
 3.31.5. digər sərnişinlərə, onların baqajına və əl yükünə ziyan vura bilən hərəkətlərin edilməsinə;
 3.31.6. zərurət olmadan qatarın özbaşına dayandırılmasına (stop krandan istifadə edilməsinə);
 3.31.7. “Tütün məmulatlarının istifadəsinin məhdudlaşdırılması haqqında” Azərbaycan Respublikası Qanununun tələblərinin pozulmasına;
-3.31.8. vaqonun pəncərə və ya qapılarından zibil və başqa predmetlərin atılmasına;
+3.31.8. vaqonun pəncərə və ya qapılarından tullantı və başqa predmetlərin atılmasına;[^1]
 3.31.9. vaqonun daxilinin zibillənməsinə;
 3.31.10. vaqon bələdçisinin və (və ya) qatarın digər işçilərinin işinə maneçilik törədilməsinə;
 3.31.11. sərnişin vaqonunun qapılarına söykənilməsinə, hərəkətdə olan sərnişin qatarının qapılarını mexaniki qaydada açmağa cəhd edilməsinə, qatar dayandıqda qapıların açılmasına və ya bağlanmasına, sərnişinlərin sərbəst hərəkətinə maneçilik törədilməsinə;
@@ -174,3 +174,8 @@ QAYDALARI
 9.2. Baqaj və yük-baqaj çatdırılma müddəti başa çatdıqdan sonra təyinat stansiyasına 10 (on) gün müddətində gəlmədikdə (dövlət orqanlarının qərarları ilə saxlanıldığı hallar istisna olmaqla) itirilmiş hesab edilir və onun dəyəri daşıyıcı tərəfindən ödənilir.
 9.3. İtirilmiş hesab edilən baqaj, yük-baqajı təyinat stansiyasına çatdıqda onun sahibi daşıyıcıdan itirilən baqaja, yük-baqaja görə əvvəl aldığı məbləği gələn baqaja, yük-baqajına mütənasib qaydada geri qaytarılması şərti ilə təhvil almaq hüququna malikdir.
 9.4. Baqajın və yük-baqajın itməsi, əskik çıxması və zədələnməsi (xarab olması) ilə bağlı məsələlərə dair tələblər daşıyıcı tərəfindən müəyyən edilir və onun internet saytında yerləşdirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 03 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2025-ci il, “Xalq” qəzeti, 29 iyul 2025-ci il, № 155)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 03 aprel 2025-ci il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dəmiryol nəqliyyatı ilə sərnişinlərin, baqajın və yük-baqajın daşınması Qaydaları”nın 3.31.8-ci yarımbəndində “zibil” sözü “tullantı” sözü ilə əvəz edilmişdir.
