@@ -1,4 +1,4 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
+body lang=AZ-LATIN link=blue vlink=purple style='tab-interval:36.0pt'>
 “Dövlət tərəfindən yaradılan açıq və qapalı tipli xüsusi təlim-tərbiyə müəssisəsinin Nümunəvi Nizamnaməsi”nin təsdiq edilməsi və “Açıq və qapalı tipli xüsusi təlim-tərbiyə müəssisələri haqqında Nümunəvi Nizamnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 13 may tarixli 65 nömrəli Qərarında dəyişiklik edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Publik hüquqi şəxslər haqqında” Azərbaycan Respublikasının 2015-ci il 29 dekabr tarixli 97-VQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2016-cı il 3 fevral tarixli 759 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -213,6 +213,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 7.6. Bu Nümunəvi Nizamnamənin 7.3-cü bəndi nəzərə alınmaqla, müəssisə əmlakı üzərində sahiblik və istifadə hüquqlarını məqsədlərinə uyğun olaraq sərbəst, sərəncam vermək hüququnu isə tabe olduğu dövlət orqanı (qurumu) ilə razılaşdırmaqla həyata keçirir.
 7.7. Müəssisə mülkiyyətində və istifadəsində olan əmlakın saxlanılması, qorunması və ondan səmərəli istifadə edilməsinə görə məsuliyyət daşıyır. Müəssisənin əmlakının idarə olunması ilə bağlı fəaliyyətinə nəzarəti tabe olduğu dövlət orqanı (qurumu), yaxud onun səlahiyyət verdiyi şəxs həyata keçirir.
 7.8. Müəssisənin maddi-texniki bazası və təhsil infrastrukturu Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 3 avqust tarixli 171 nömrəli Qərarı ilə təsdiq edilmiş “Təhsil müəssisələrinin tikintisinə, maddi-texniki təchizatına dair vahid normalar, ümumi sanitariya-gigiyena tələbləri, şagird yerləri ilə təminat normativləri”nə uyğun olmalıdır.
+7.8-1. Müəssisədə Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 10 mart tarixli 68 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair Tələblər” Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 3 avqust tarixli 171 nömrəli Qərarı ilə təsdiq edilmiş “Təhsil müəssisələrinin tikintisinə, maddi-texniki təchizatına dair vahid normalar, ümumi sanitariya-gigiyena tələbləri, şagird yerləri ilə təminat normativləri” nəzərə alınmaqla ona zidd olmayan hissədə tətbiq edilir.[^1]
 7.9. Müəssisə “Təhsil haqqında” və “Ümumi təhsil haqqında” Azərbaycan Respublikasının qanunlarında nəzərdə tutulmuş mənbələrdən maliyyələşdirilir. Bu mənbələrdən, həmçinin sahibkarlıq fəaliyyətindən əldə olunan vəsait və digər əmlak müəssisəyə büdcədən ayrılan vəsaitin məbləğinə təsir göstərmir.
 7.10. Müəssisə Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi normativlərə uyğun olaraq tabe olduğu dövlət orqanı (qurumu) tərəfindən maliyyələşdirilir.
 7.11. Müəssisə bilavasitə mənfəət əldə etmək məqsədi güdmür.
@@ -234,3 +235,8 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 9.2. Müəssisə “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
 10. Müəssisənin yenidən təşkili və ləğv edilməsi
 Azərbaycan Respublikası Prezidentinin başqa qayda müəyyən etdiyi hallar istisna olmaqla, müəssisənin yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Nazirlər Kabineti ilə razılaşdırmaqla, tabe olduğu dövlət orqanı (qurumu) həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2025-ci il, “Xalq” qəzeti, 31 iyul 2025-ci il, № 157, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 730)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət tərəfindən yaradılan açıq və qapalı tipli xüsusi təlim-tərbiyə müəssisəsinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 7.8-1-ci bənd əlavə edilmişdir.
