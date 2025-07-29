@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Dövlət Turizm Agentliyinin fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
 1. “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. “Azərbaycan Respublikası Dövlət Turizm Agentliyinin strukturu” təsdiq edilsin (əlavə olunur).
-3. Azərbaycan Respublikası Dövlət Turizm Agentliyinin işçilərinin say həddi cəmi 156 ştat vahidi olmaqla, Agentliyin Aparatı üzrə 68 ştat vahidi, regional turizm idarələri üzrə 88 ştat vahidi müəyyən edilsin.[^1]
+3. Azərbaycan Respublikası Dövlət Turizm Agentliyinin işçilərinin say həddi cəmi 165 ştat vahidi olmaqla, Agentliyin Aparatı üzrə 77 ştat vahidi, regional turizm idarələri üzrə 88 ştat vahidi müəyyən edilsin.[^1]
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -31,7 +31,9 @@ Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında
 2.0.3. müvafiq sahədə dövlət tənzimləməsini, dövlət nəzarətini və əlaqələndirməni həyata keçirmək;
 2.0.4. turizmin inkişafı məqsədi ilə digər dövlət orqanları, müəssisələri və təşkilatları, habelə fiziki və hüquqi şəxslər, o cümlədən beynəlxalq və qeyri-hökumət təşkilatları arasında əlaqəli fəaliyyəti təmin etmək;
 2.0.5. Qoruqların ərazilərindən məqsədyönlü istifadəni təşkil etmək və onların qorunub saxlanılmasını təmin etmək;
-2.0.6. milli kulinariya nümunələrinin qorunmasını və təbliğini təmin etmək.
+2.0.6. milli kulinariya nümunələrinin qorunmasını və təbliğini təmin etmək;
+2.0.7. qanunla müəyyən edilmiş hallarda və qaydada sahibkarlıq fəaliyyətinin həyata keçirilməsi üçün lisenziya vermək, lisenziya şərtlərinə riayət olunmasına nəzarət etmək;
+2.0.8. kazino oyunlarının təşkili və keçirilməsinə nəzarət etmək.[^3]
 3. Agentliyin vəzifələri
 3.0. Bu Əsasnamə ilə müəyyən edilmiş fəaliyyət istiqamətlərinə uyğun olaraq, Agentliyin vəzifələri aşağıdakılardır:
 3.0.1. müvafiq sahədə normayaratma fəaliyyətindən irəli gələn vəzifələri həyata keçirmək;
@@ -46,7 +48,7 @@ Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında
 3.0.10. turizm sahəsində mövcud vəziyyətin və gələcək inkişaf istiqamətlərinin müəyyənləşdirilməsinə imkan verən məlumatları toplamaq, həmin məlumatlardan istifadəni və onların qanuna uyğun olaraq mühafizəsini təşkil etmək;
 3.0.11. turizmdə mövsümilik probleminin regional səviyyədə aradan qaldırılması üçün müvafiq tədbirlər görmək və bu istiqamətdə zəruri xidmət infrastrukturunun təkmilləşdirilməsi barədə təkliflər vermək;
 3.0.12. sağlamlıq, idman, dağ və qış turizmi, mədəni, ekstremal, işgüzar, ekoloji turizm, çimərlik, ov turizmi və digər turizm növlərinin inkişafını təmin etmək;
-3.0.13. aidiyyəti təşkilatlarla birlikdə turizm regionlarının, turizm-istirahət zonalarının və Qoruqların inkişaf istiqamətlərini və xarici turistlər üçün Azərbaycan Respublikası ərazisində turizm marşrutlarını müəyyən etmək;[^3]
+3.0.13. aidiyyəti təşkilatlarla birlikdə turizm regionlarının, turizm-istirahət zonalarının və Qoruqların inkişaf istiqamətlərini və xarici turistlər üçün Azərbaycan Respublikası ərazisində turizm marşrutlarını müəyyən etmək;[^4]
 3.0.14. əsas turizm bazarlarının müəyyənləşdirilməsi məqsədi ilə bazar araşdırmaları aparmaq, müvafiq ölkə və regionlardan turistlərin cəlb edilməsi üçün təbliğat-təşviqat tədbirləri həyata keçirmək;
 3.0.15. Azərbaycan Respublikası regionlarının, ayrı-ayrı şəhərlərinin marketinq və kommunikasiya planlarını hazırlamaq və icrasını təmin etmək;
 3.0.16. Azərbaycan Respublikası regionlarının, ayrı-ayrı şəhərlərinin turizm potensialından tam faydalanmaq üçün müvafiq təbliğat-təşviqat tədbirləri görmək;
@@ -64,32 +66,35 @@ Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında
 3.0.28. Azərbaycan Respublikasının diplomatik nümayəndəliklərinə turizm nümayəndələrinin təyin olunması barədə təklif vermək və həmin nümayəndələrin fəaliyyətini təşkil etmək;
 3.0.29. respublika ərazisində təşkil olunan beynəlxalq elmi, mədəni, idman və digər tədbirlərdə ölkənin turizm potensialını təbliğ və təşviq etmək, bu istiqamətdə fəaliyyətini aidiyyəti qurumlarla koordinasiya etmək;
 3.0.30. turizm və rekreasiya zonalarının yaradılması üçün təklif vermək və onların idarə olunmasını təmin etmək;
-3.0.30-1. turizm və mehmanxana (o cümlədən mehmanxana tipli digər obyektlər) fəaliyyəti ilə məşğul olan sahibkarlıq subyektləri və onların vəzifəli şəxsləri tərəfindən epidemiya əleyhinə rejimin, sanitariya-gigiyena və karantin rejimlərinin tələblərinə əməl edilməsinə nəzarəti həyata keçirmək;[^4]
+3.0.30-1. turizm və mehmanxana (o cümlədən mehmanxana tipli digər obyektlər) fəaliyyəti ilə məşğul olan sahibkarlıq subyektləri və onların vəzifəli şəxsləri tərəfindən epidemiya əleyhinə rejimin, sanitariya-gigiyena və karantin rejimlərinin tələblərinə əməl edilməsinə nəzarəti həyata keçirmək;[^5]
 3.0.30-2. turoperator və turagentlərin mülki məsuliyyətinin sığortası üzrə sığorta məbləğinə dair minimum tələbləri Azərbaycan Respublikasının Mərkəzi Bankı ilə razılaşdırmaqla müəyyən etmək;
 3.0.30-3. mehmanxanaların (hotellərin) ulduz kateqoriyaları üzrə qiymətləndirmə meyarlarını müəyyən etmək;
 3.0.30-4. Turizm Reyestrinin aparılmasını təmin etmək;
 3.0.30-5. turizm ehtiyatları ilə bağlı məlumatverici-göstərici lövhələrin quraşdırılmasını təmin etmək;
 3.0.30-6. “Turizm haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, turistlərin hüquq və vəzifələri barədə məlumatlandırılmasını təmin etmək üçün zəruri tədbirlər görmək;
 3.0.30-7. turizm sənayesi subyektlərinin etik davranış kodekslərini təsdiq etmək, mediada və rəsmi internet saytında dərc etmək;
-3.0.31. Qoruqların ərazilərində qanunla onun səlahiyyətinə aid edilmiş dövlət nəzarətini və dövlət monitorinqini həyata keçirmək; [^5]
+3.0.30-8. “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, kazino oyunlarının təşkili üçün lisenziya vermək, lisenziya şərtlərinə riayət olunmasına nəzarət etmək;
+3.0.30-9. qanunla müəyyən edilmiş hallarda və qaydada lisenziya müqaviləsinin formasını və bağlanılma qaydasını müəyyən etmək, lisenziya müqaviləsi bağlamaq;
+3.0.30-10. qanuna uyğun olaraq kazino oyunlarının keçirilməsi üçün kazino oyunları operatorunun cəlb edilməsinə dair müqavilələrin bağlanılmasına razılıq vermək; [^6]
+3.0.31. Qoruqların ərazilərində qanunla onun səlahiyyətinə aid edilmiş dövlət nəzarətini və dövlət monitorinqini həyata keçirmək; [^7]
 3.0.32. Qoruqların ərazilərində yerləşən və turizm baxış obyektləri olan mədəni, təbii və tarixi irsdən səmərəli istifadəni təşkil etmək;
 3.0.33. Qoruqların ərazilərində yerləşən dövlət və ya bələdiyyə mülkiyyətində olan ölkə və yerli əhəmiyyətli daşınmaz memarlıq abidələri, xüsusi mülkiyyətdə olan daşınmaz abidələr və onların ayrı-ayrı hissələri (arxeoloji abidələr istisna olmaqla) müqavilə əsasında elmi, mədəni, dini məqsədlər, xidmət və turizm məqsədləri üçün icarəyə verilərkən onlardan istifadə proqramına, uyğunlaşdırma və bərpa layihələrinə dair razılıq vermək;
-3.0.33-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində yerləşən yerli əhəmiyyətli abidələrin köçürülməsinə icazə vermək, döyüş təhlükəsi olan ərazilərdən və döyüş zonalarından daşınar abidələrin köçürülməsini həyata keçirmək;[^6]
+3.0.33-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində yerləşən yerli əhəmiyyətli abidələrin köçürülməsinə icazə vermək, döyüş təhlükəsi olan ərazilərdən və döyüş zonalarından daşınar abidələrin köçürülməsini həyata keçirmək;[^8]
 3.0.34. Qoruqların ərazilərində dövlət mülkiyyətində olan yerli əhəmiyyətli memarlıq abidələrinin özəlləşdirilməsinə razılıq vermək;
 3.0.35. Qoruqların ərazilərində mühafizə rejiminin pozulmasının qarşısını almaq;
-3.0.36. Qoruqların ərazilərində mühafizə dərəcəsi olan mədəni sərvətlərin, həmçinin tarix və mədəniyyət abidələrinin mülkiyyətçisi və ya istifadəçisi ilə həmin mədəni sərvətlərin qorunmasına dair mühafizə müqavilələri bağlamaq;[^7]
-3.0.36-1. konservasiya mühafizə dərəcəsi olan daşınmaz mədəni sərvətlərdən məhdud dairədə istifadə olunmasına nəzarət etmək; [^8]
+3.0.36. Qoruqların ərazilərində mühafizə dərəcəsi olan mədəni sərvətlərin, həmçinin tarix və mədəniyyət abidələrinin mülkiyyətçisi və ya istifadəçisi ilə həmin mədəni sərvətlərin qorunmasına dair mühafizə müqavilələri bağlamaq;[^9]
+3.0.36-1. konservasiya mühafizə dərəcəsi olan daşınmaz mədəni sərvətlərdən məhdud dairədə istifadə olunmasına nəzarət etmək; [^10]
 3.0.36-2. qabaqlayıcı mühafizə dərəcəsi tətbiq edilmiş mədəni sərvətlərin sökülməsinə, məhv edilməsinə, parçalanmasına, yeni quruluşa salınmasına, başqa yerə köçürülməsinə və zahiri görkəminin dəyişdirilməsinə razılıq vermək;
 3.0.37. Qoruqların ərazisində abadlıq və abidələrin mühafizə zonalarında yenidənqurma işlərinin aparılmasına razılıq vermək;
-3.0.38. Qoruqların ərazilərində qanuna uyğun olaraq icazə verilən arxeoloji qazıntı və arxeoloji mədəni sərvətlərin tədqiqi məqsədilə onlarla təmasda yerinə yetirilən elmi tədqiqat işlərini qeydə almaq, bu işləri aparan (yerinə yetirən) şəxslərdən aparılmış tədqiqat işləri barədə hesabat qəbul etmək, arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını tələb etmək, abidələrin öyrənilməsinə, arxeoloji qazıntı aparılmasına nəzarət etmək; [^9]
+3.0.38. Qoruqların ərazilərində qanuna uyğun olaraq icazə verilən arxeoloji qazıntı və arxeoloji mədəni sərvətlərin tədqiqi məqsədilə onlarla təmasda yerinə yetirilən elmi tədqiqat işlərini qeydə almaq, bu işləri aparan (yerinə yetirən) şəxslərdən aparılmış tədqiqat işləri barədə hesabat qəbul etmək, arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını tələb etmək, abidələrin öyrənilməsinə, arxeoloji qazıntı aparılmasına nəzarət etmək; [^11]
 3.0.39. Qoruqların ərazilərində abidələrin mühafizə zonalarını müəyyən etmək, Qoruqların mühafizə zonaları barədə məlumatları torpaqların elektron kadastr uçotu informasiya sisteminə daxil olunması üçün təqdim etmək;
-3.0.40. “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, Qoruqların ərazilərində, memarlıq abidələrinin (binaların) fasadlarında (divarlarında, hasarlarında), dam örtüklərində və onların mühafizə zonalarında reklam qurğularının (reklamın) yerləşdirilməsinə razılıq vermək;[^10]
+3.0.40. “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, Qoruqların ərazilərində, memarlıq abidələrinin (binaların) fasadlarında (divarlarında, hasarlarında), dam örtüklərində və onların mühafizə zonalarında reklam qurğularının (reklamın) yerləşdirilməsinə razılıq vermək;[^12]
 3.0.41. Qoruqların ərazilərində tarix və mədəniyyət abidələrindən istifadə rejimini təmin etmək, tarix və mədəniyyət abidələrinin mühafizəsi qaydalarını pozmuş hüquqi və fiziki şəxslərin məsuliyyətə cəlb edilməsi üçün tədbir görmək;
 3.0.42. Qoruqların ərazilərində dövlət mühafizəsində olan daşınmaz tarix və mədəniyyət abidələrinə aid yaşayış sahəsinin qeyri-yaşayış sahəsinə və ya qeyri-yaşayış sahəsinin yaşayış sahəsinə keçirilməsinə razılıq vermək;
 3.0.43. Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinə uyğun olaraq, Qoruqların ərazilərində dövlət mühafizəsində olan daşınmaz tarix və mədəniyyət abidələrinin mühafizə zonalarında tikintiyə icazə verilməsinə razılıq vermək;
 3.0.44. Qoruqların ərazilərində xüsusi mülkiyyətdə olan abidələrlə əlaqədar konservasiya, təmir, bərpa, rekonstruksiya və regenerasiya işlərinin həyata keçirilməsinə razılıq vermək və gedişinə nəzarət etmək;
 3.0.45. Qoruqların ərazilərində yerləşən tarix və memarlıq abidələrinin və tikililərin inventarlaşmasını aparmaq, səlahiyyətləri daxilində texniki pasportlaşmanı həyata keçirmək və abidələrin əhəmiyyət dərəcələrinə aid müvafiq siyahılar barədə təkliflər vermək;
-3.0.45-1. Qoruqların ərazilərində yerləşən tarix və mədəniyyət abidələrini siyahıya və dövlət qeydiyyatına almaq, pasportlaşdırılmasını həyata keçirmək;[^11]
+3.0.45-1. Qoruqların ərazilərində yerləşən tarix və mədəniyyət abidələrini siyahıya və dövlət qeydiyyatına almaq, pasportlaşdırılmasını həyata keçirmək;[^13]
 3.0.46. Qoruqların ərazilərində turizmi inkişaf etdirmək, turist marşrutlarını müəyyən etmək və bununla bağlı infrastrukturun yaradılmasını, idarə edilməsini və mühafizəsini təşkil etmək;
 3.0.47. Azərbaycan Respublikasında milli kulinariya nümunələrinin sistemləşdirilməsini, qorunmasını, təbliğini və milli mədəni irsə aid edilməsini təmin etmək;
 3.0.48. digər icra hakimiyyəti orqanlarının müvafiq sahə ilə bağlı işini, həmçinin müvafiq sahədə fəaliyyət göstərən qurumların, birliklərin, hüquqi şəxslərin fəaliyyətini əlaqələndirmək;
@@ -111,10 +116,10 @@ Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında
 4.0.12. mehmanxanalarda, mehmanxana tipli obyektlərdə və digər turizm obyektlərində monitorinqlər keçirmək;
 4.0.13. turizm obyektlərində xidmət keyfiyyətinin qiymətləndirilməsi ilə bağlı müvafiq sənədlər vermək;
 4.0.13-1. turizm marşrutlarını təsdiq etmək;
-4.0.13-2. turizm sənayesi subyektləri üçün müsabiqələr keçirmək və fərqləndirici nişanlar təsis etmək, həmin müsabiqələrin keçirilmə qaydasını və fərqləndirici nişanların verilməsi meyarlarını müəyyən etmək;[^12]
+4.0.13-2. turizm sənayesi subyektləri üçün müsabiqələr keçirmək və fərqləndirici nişanlar təsis etmək, həmin müsabiqələrin keçirilmə qaydasını və fərqləndirici nişanların verilməsi meyarlarını müəyyən etmək;[^14]
 4.0.14. dövlət-özəl sektor tərəfdaşlığı prinsipinə əsasən layihələr həyata keçirmək;
 4.0.15. Qoruqların ərazilərində yerləşən, dövlət və bələdiyyə mülkiyyətində olan abidələrin konservasiyası, təmiri, bərpası, rekonstruksiyası və regenerasiyası haqqında qərar qəbul etmək;
-4.0.15-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində və mühafizə zonalarında tarix və mədəniyyət abidələri üçün təhlükə yarada biləcək dövlət əhəmiyyətli tikinti və mühəndis-kommunikasiya işləri zamanı abidələrin təhlükəsizliyini təmin etmək üçün qabaqlayıcı tədbirlər görülməsi barədə qərar qəbul etmək, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində nəqliyyat vasitələrinin hərəkəti abidələrin qorunmasına təhlükə yaratdıqda, onların hərəkətini məhdudlaşdırmaq və ya qadağan etmək;[^13]
+4.0.15-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində və mühafizə zonalarında tarix və mədəniyyət abidələri üçün təhlükə yarada biləcək dövlət əhəmiyyətli tikinti və mühəndis-kommunikasiya işləri zamanı abidələrin təhlükəsizliyini təmin etmək üçün qabaqlayıcı tədbirlər görülməsi barədə qərar qəbul etmək, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində nəqliyyat vasitələrinin hərəkəti abidələrin qorunmasına təhlükə yaratdıqda, onların hərəkətini məhdudlaşdırmaq və ya qadağan etmək;[^15]
 4.0.16. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
 5. Agentliyin fəaliyyətinin təşkili
 5.1. Agentliyin Aparatı və onun strukturuna daxil olan qurumlar, tabeliyindəki digər qurumlar (hüquqi şəxslər, təşkilatlar və s.), habelə Naxçıvan Muxtar Respublikasının Turizm Departamenti Agentliyin vahid sistemini təşkil edir. Agentlik öz fəaliyyətini bilavasitə və həmin qurumlar vasitəsilə həyata keçirir.
@@ -166,6 +171,7 @@ STRUKTURU
 6. 8 fevral 2023-cü il tarixli 2035 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 fevral 2023-cü il, “Xalq” qəzeti, 9 fevral 2023-cü il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 2, maddə 243)
 7. 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 938)
 8. 27 dekabr 2024-cü il tarixli 267 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2024-cü il, “Xalq” qəzeti, 28 dekabr 2024-cü il, № 288, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1373)
+9. 29 iyul 2025-ci il tarixli 456 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2025-ci il, “Azərbaycan” qəzeti, 30 iyul 2025-ci il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 659)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 oktyabr 2019-cu il tarixli 841 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “55” rəqəmi “63” rəqəmi ilə əvəz edilmişdir.
@@ -173,21 +179,24 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Əvvəlki redaksiyada deyilirdi:
     3. Azərbaycan Respublikası Dövlət Turizm Agentliyi Aparatının işçilərinin say həddi 63 ştat vahidi müəyyən edilsin.
     27 dekabr 2024-cü il tarixli 267 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “151” rəqəmləri “156” rəqəmləri ilə, “63” rəqəmləri “68” rəqəmləri ilə əvəz edilmişdir.
+    29 iyul 2025-ci il tarixli 456 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “156” rəqəmləri “165” rəqəmləri ilə, “68” rəqəmləri “77” rəqəmləri ilə əvəz edilmişdir.
 [^2]: 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 1.1-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.1. Azərbaycan Respublikasının Dövlət Turizm Agentliyi (bundan sonra – Agentlik) turizm sahəsində, habelə tabeliyindəki dövlət qoruqlarının (bundan sonra – Qoruqlar) ərazilərində yerləşən tarix və mədəniyyət abidələrinin qorunması sahəsində (bundan sonra – müvafiq sahə) dövlət siyasətini və tənzimləməsini həyata keçirən mərkəzi icra hakimiyyəti orqanıdır.
-[^3]: 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.13-cü yarımbəndində “, Qoruqların” sözü “və Qoruqların” sözləri ilə əvəz edilmişdir və həmin yarımbənddən “və xarici turistlər üçün Azərbaycan Respublikası ərazisində turizm marşrutlarını” sözləri çıxarılmışdır.
-[^4]: 24 sentyabr 2020-ci il tarixli 1164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.30-1-ci yarımbənd əlavə edilmişdir.
-[^5]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.31-ci yarımbəndində “dövlət nəzarətini” sözlərindən sonra “və dövlət monitorinqini” sözləri əlavə edilmişdir.
-[^6]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.33-1-ci yarımbənd əlavə edilmişdir.
-[^7]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.36-cı yarımbəndi yeni redaksiyada verilmişdir.
+[^3]: 29 iyul 2025-ci il tarixli 456 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 2.0.6-cı yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 2.0.7-ci, 2.0.8-ci yarımbəndlər əlavə edilmişdir.
+[^4]: 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.13-cü yarımbəndində “, Qoruqların” sözü “və Qoruqların” sözləri ilə əvəz edilmişdir və həmin yarımbənddən “və xarici turistlər üçün Azərbaycan Respublikası ərazisində turizm marşrutlarını” sözləri çıxarılmışdır.
+[^5]: 24 sentyabr 2020-ci il tarixli 1164 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.30-1-ci yarımbənd əlavə edilmişdir.
+[^6]: 29 iyul 2025-ci il tarixli 456 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.30-8–3.0.30-10-cu yarımbəndlər əlavə edilmişdir.
+[^7]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.31-ci yarımbəndində “dövlət nəzarətini” sözlərindən sonra “və dövlət monitorinqini” sözləri əlavə edilmişdir.
+[^8]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.33-1-ci yarımbənd əlavə edilmişdir.
+[^9]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.36-cı yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.0.36. Qoruqların ərazilərində yerləşən abidələrin mülkiyyətçisi və ya istifadəçisi ilə həmin abidənin qorunmasına dair mühafizə müqavilələri bağlamaq;
-[^8]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.36-1-ci və 3.0.36-2-ci yarımbəndlər əlavə edilmişdir.
-[^9]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.38-ci yarımbəndində “arxeoloji işləri qeydə almaq” sözləri “arxeoloji qazıntı və arxeoloji mədəni sərvətlərin tədqiqi məqsədilə onlarla təmasda yerinə yetirilən elmi tədqiqat işlərini qeydə almaq, bu işləri aparan (yerinə yetirən) şəxslərdən aparılmış tədqiqat işləri barədə hesabat qəbul etmək, arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını tələb etmək” sözləri ilə əvəz edilmişdir.
-[^10]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.40-cı yarımbəndi yeni redaksiyada verilmişdir.
+[^10]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.36-1-ci və 3.0.36-2-ci yarımbəndlər əlavə edilmişdir.
+[^11]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.38-ci yarımbəndində “arxeoloji işləri qeydə almaq” sözləri “arxeoloji qazıntı və arxeoloji mədəni sərvətlərin tədqiqi məqsədilə onlarla təmasda yerinə yetirilən elmi tədqiqat işlərini qeydə almaq, bu işləri aparan (yerinə yetirən) şəxslərdən aparılmış tədqiqat işləri barədə hesabat qəbul etmək, arxeoloji qazıntı zamanı aşkar olunmuş maddi mədəniyyət qalıqlarının siyahısını tələb etmək” sözləri ilə əvəz edilmişdir.
+[^12]: 17 oktyabr 2019-cu il tarixli 843 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 3.0.40-cı yarımbəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     3.0.40. “Reklam haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, Qoruqlarda tarix və mədəniyyət abidələrinin ərazilərində və onların mühafizə zonalarında, memarlıq abidələrinin (binalarının) dam hissəsində reklam daşıyıcılarının yerləşdirilməsinə razılıq vermək;
-[^11]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.45-1-ci yarımbənd əlavə edilmişdir.
-[^12]: 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.30-2 – 3.0.30-7-ci, 4.0.13-1-ci və 4.0.13-2-ci yarımbəndlər əlavə edilmişdir.
-[^13]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 4.0.15-1-ci yarımbənd əlavə edilmişdir.
+[^13]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.45-1-ci yarımbənd əlavə edilmişdir.
+[^14]: 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.30-2 – 3.0.30-7-ci, 4.0.13-1-ci və 4.0.13-2-ci yarımbəndlər əlavə edilmişdir.
+[^15]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 4.0.15-1-ci yarımbənd əlavə edilmişdir.
