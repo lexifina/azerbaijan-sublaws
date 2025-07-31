@@ -148,9 +148,9 @@ NİZAMNAMƏSİ
 4.18.4. Şuranın səlahiyyətlərinə aid məsələlərə Şuranın iclaslarında baxılmaq barədə təkliflər verirlər;
 4.18.5. Şuranın qərarları ilə, iclas protokolları ilə və digər sənədlərlə tanış olurlar.
 4.19. Şura üzvləri Şuranın iclaslarında baxılan məsələlərə qərəzsiz yanaşmalı, Şura üzvünün adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
-4.20. Xidmətin cari fəaliyyətinə rəhbərliyi İcraçı direktor həyata keçirir. İcraçı direktor Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilir. İcraçı direktorun onun təqdimatı əsasında Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilən bir müavini vardır.
-4.21. İcraçı direktor müvəqqəti olmadıqda, onun səlahiyyətlərini müvafiq əmrlə onun müavini icra edir.
-4.22. İcraçı direktor və onun müavini adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
+4.20. Xidmətin cari fəaliyyətinə rəhbərliyi İcraçı direktor həyata keçirir. İcraçı direktor Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilir. İcraçı direktorun onun təqdimatı əsasında Şura tərəfindən vəzifəyə təyin və vəzifədən azad edilən 3 (üç) müavini vardır.[^3]
+4.21. İcraçı direktor müvəqqəti olmadıqda, onun səlahiyyətlərini müvafiq əmrlə onun müavinlərindən biri icra edir.[^4]
+4.22. İcraçı direktor və onun müavinləri adlarına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməlidirlər, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsində müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.[^5]
 4.23. İcraçı direktorun vəzifələri aşağıdakılardır:
 4.23.1. Xidmətin fəaliyyətini təşkil etmək;
 4.23.2. bu Nizamnamə ilə müəyyən edilmiş vəzifələrin yerinə yetirilməsi üçün Şuraya təkliflər vermək və sənədlər təqdim etmək;
@@ -193,7 +193,11 @@ NİZAMNAMƏSİ
 Xidmətin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 yanvar 2025-ci il, “Xalq” qəzeti, 24 yanvar 2025-ci il, № 15, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 28)
+2. 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 31 iyul 2025-ci il, “Xalq” qəzeti, 1 avqust 2025-ci il, № 158)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 3.1.6-cı və 3.1.12-ci yarımbəndlərinə “haqq” sözündən əvvəl “müqavilə ilə müəyyən edilmiş məbləğdə” sözləri əlavə edilmişdir.
 [^2]: 23 yanvar 2025-ci il tarixli 288 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nə yeni məzmunda 4.7.7-1-ci yarımbənd əlavə edilmişdir.
+[^3]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.20-ci bəndinin üçüncü cümləsində “bir” sözü “3 (üç)” sözləri ilə əvəz edilmişdir.
+[^4]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.21-ci bəndində “müavini” sözü “müavinlərindən biri” sözləri ilə əvəz edilmişdir.
+[^5]: 31 iyul 2025-ci il tarixli 458 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xankəndi şəhərində, Ağdərə və Xocalı rayonlarında Bərpa, Tikinti və İdarəetmə Xidmətinin Nizamnaməsi”nin 4.22-ci bəndində “müavini” sözü “müavinləri” sözü ilə əvəz edilmişdir.
