@@ -6,7 +6,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.2. həmin Qanunun 1.1.5-ci, 1.1.8-ci, 5.9-cu, 5.10-cu, 5.11-ci və 9.3-cü maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Nazirlər Kabineti nəzərdə tutulur;
 1.3. həmin Qanunun 6.2-ci maddəsində (ikinci halda) “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Sərhəd Xidməti nəzərdə tutulur;
 1.4. həmin Qanunun 6.8-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Müdafiə Nazirliyi və Dövlət Mülki Aviasiya Agentliyi qismində Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi nəzərdə tutulur;
-1.5. həmin Qanunun 6.10-cu maddəsində “orqan (qurum)” dedikdə odlu silah və onun əsas hissələrinə münasibətdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi nəzərdə tutulur;
+1.5. həmin Qanunun 6.10-cu maddəsində “orqan (qurum)” dedikdə odlu silah və onun əsas hissələrinə münasibətdə Azərbaycan Respublikasının Daxili İşlər Nazirliyi, təhlükəli maddələrə münasibətdə Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi nəzərdə tutulur;[^1]
+1.5-1. həmin Qanunun 6.2-ci maddəsində (birinci halda) “orqan (qurum)” dedikdə minatəmizləmə fəaliyyəti üzrə icraçı Azərbaycan Respublikasının Minatəmizləmə Agentliyi olduqda Azərbaycan Respublikasının Daxili İşlər Nazirliyi, digər icraçılar olduqda isə Azərbaycan Respublikasının Minatəmizləmə Agentliyi və Azərbaycan Respublikasının Daxili İşlər Nazirliyi nəzərdə tutulur;
+1.5-2. həmin Qanunun 6.11-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Mədəniyyət Nazirliyi, tabeliyindəki dövlət qoruqlarının ərazisində Azərbaycan Respublikasının Dövlət Turizm Agentliyi, Şuşa şəhərinin ərazisində Şuşa Şəhəri Dövlət Qoruğu İdarəsi, “İçərişəhər” Dövlət Tarix-Memarlıq və “Qala” Dövlət Tarix-Etnoqrafiya qoruqları ərazisində isə “İçərişəhər” Dövlət Tarix-Memarlıq Qoruğu İdarəsi nəzərdə tutulur;[^2]
 1.6. həmin Qanunun 1.1.7-ci və 1.1.11-ci maddələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Minatəmizləmə Agentliyi nəzərdə tutulur.
 2. Azərbaycan Respublikasının Nazirlər Kabineti:
 2.1. minatəmizləmə fəaliyyətini həyata keçirən zaman partlayıcı sursatların işə düşməsi nəticəsində baş verən bədbəxt hadisə ilə əlaqədar həlak olan və ya bu zaman aldığı xəsarətdən həyatını itirən minatəmizləyənlərin ailə üzvlərinin sosial müdafiəsi ilə bağlı təkliflərini dörd ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
@@ -23,3 +25,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 3 fevral 2025-ci il
 № 316
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 avqust 2025-ci il tarixli 460 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2025-ci il, “Xalq” qəzeti, 2 avqust 2025-ci il, № 159, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 745)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 avqust 2025-ci il tarixli 460 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.5-ci bəndə “Nazirliyi” sözündən sonra “, təhlükəli maddələrə münasibətdə Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi” sözləri əlavə edilmişdir.
+[^2]: 1 avqust 2025-ci il tarixli 460 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.5-1-ci və 1.5-2-ci bəndlər əlavə edilmişdir.
