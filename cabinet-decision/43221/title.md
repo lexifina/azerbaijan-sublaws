@@ -45,7 +45,7 @@ Mediatorların peşəkar etik davranış Qaydası
 3.9.1. peşə fəaliyyətini həyata keçirməklə bağlı mediatorların, qanunazidd olaraq, maddi və qeyri-maddi nemətlər, imtiyazlar və ya güzəştlər əldə etməyə yönəldilmiş hərəkət (hərəkətsizlik) etməsi qadağandır.
 3.10. Konfidensiallıq prinsipi:
 3.10.1. mediator “Mediasiya haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq peşə fəaliyyəti dövründə, habelə mediasiya təşkilatının müvafiq fəaliyyətini həyata keçirmək hüququ dayandırıldıqdan və ya Mediasiya Şurasının üzvlüyündən çıxarılmasından sonra əldə etdiyi bütün məlumatların konfidensiallığını təmin etməlidir;
-3.10.2. “Mediasiya haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq mediator mediasiya zamanı ona məlum olan məlumatları məhkəmə və arbitraj (münsiflər məhkəməsi) proseslərində, başqa mediasiya zamanı və ya hər hansı digər hallarda açıqlaya və ya onlara istinad edə bilməz (həmin məlumatı verən tərəfin yazılı razılığı olduğu hallar istisna olmaqla), habelə belə məlumatlarla bağlı şahid qismində iştirak edə bilməz;
+3.10.2. “Mediasiya haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq mediator mediasiya zamanı ona məlum olan məlumatları məhkəmə proseslərində və arbitraj icraatında, başqa mediasiya zamanı və ya hər hansı digər hallarda açıqlaya və ya onlara istinad edə bilməz (həmin məlumatı verən tərəfin yazılı razılığı olduğu hallar istisna olmaqla), habelə belə məlumatlarla bağlı şahid qismində iştirak edə bilməz;[^1]
 3.10.3. mediator peşə fəaliyyəti ilə bağlı əldə etdiyi məlumatlardan şəxsi maraqları üçün istifadə edə bilməz.
 4. Etik davranış qaydalarının həyata keçirilməsinin təmin olunması
 4.1. Mediator tərəfindən etik davranış qaydalarına əməl olunması üçün davranışının həmin qaydalara uyğunluğu onun özü, işlədiyi mediasiya təşkilatı və Mediasiya Şurası tərəfindən müntəzəm təhlil edilir və müvafiq olaraq bu Qaydanın 4.2-ci bəndində nəzərdə tutulmuş tədbirlər görülür.
@@ -59,3 +59,8 @@ Mediatorların peşəkar etik davranış Qaydası
 4.2.7. etik davranış qaydalarının pozulmasının nəticələrinin aradan qaldırılması, habelə mediatorlara ictimai etimadın artırılması üçün tədbirlər görülməlidir;
 4.2.8. etik davranış qaydalarına əməl olunması ilə bağlı digər tədbirlər görülməlidir.
 4.3. Etik davranış qaydalarının pozulması mediatorun intizam məsuliyyətinə cəlb edilməsi üçün əsasdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 avqust 2025-ci il tarixli 228 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Xalq” qəzeti, 5 avqust 2025-ci il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 800)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 avqust 2025-ci il tarixli 228 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mediatorların peşəkar etik davranış Qaydası”nın 3.10.2-ci yarımbəndində “və arbitraj (münsiflər məhkəməsi) proseslərində” sözləri “proseslərində və arbitraj icraatında” sözləri ilə əvəz edilmişdir.
