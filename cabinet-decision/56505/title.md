@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Qarabağ Universitetinin Nizamnaməsi”nin təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Qarabağ Universitetinin yaradılması haqqında” Azərbaycan Respublikası Prezidentinin 2023-cü il 28 noyabr tarixli 4182 nömrəli Sərəncamının 2.1.1-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -104,7 +103,7 @@ NİZAMNAMƏSİ
 4.11.3. Universitetin fəaliyyətinin təşkili ilə əlaqədar icrası məcburi olan daxili sərəncam və əmrlər verir;
 4.11.4. təsisçinin səlahiyyətlərinin həyata keçirilməsi üçün Nazirliyə təkliflər verir və sənədlər (o cümlədən, Universitetin maliyyə hesabatını və fəaliyyətinə dair illik hesabatı) təqdim edir;
 4.11.5. müəyyən edilmiş struktur daxilində əməyin ödənişi fondunu, işçilərin say həddini və ştat cədvəlini, onların əməkhaqlarının məbləğini (vəzifə maaşını, vəzifə maaşına əlavələri, mükafatları və digər ödənişləri), Nazirliklə razılaşdırmaqla gəlir və xərclər smetasını, həmçinin daxili intizam qaydalarını və işçilərin vəzifə təlimatlarını təsdiq edir;
-4.11.6. Universitetin işçilərinin (prorektorlar, filial və nümayəndəliklərin rəhbərləri istisna olmaqla), o cümlədən Nazirliklə razılaşdırmaqla, idarə və tabeliyindəki digər qurumların rəhbərlərinin vəzifəyə təyin və vəzifədən azad edilməsinə (bu Nizamnamənin 6.7-ci bəndi nəzərə alınmaqla), habelə onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;
+4.11.6. Universitetin işçilərinin (prorektorlar, filial və nümayəndəliklərin rəhbərləri istisna olmaqla), o cümlədən Nazirliklə razılaşdırmaqla, idarə və tabeliyindəki digər qurumların (“Qarabağ Universitetinin Klinikası” publik hüquqi şəxs istisna olmaqla) rəhbərlərinin vəzifəyə təyin və vəzifədən azad edilməsinə (bu Nizamnamənin 6.7-ci bəndi nəzərə alınmaqla), habelə onlar barəsində həvəsləndirmə və intizam tənbehi tədbirləri görülməsinə dair qərarlar qəbul edir;[^1]
 4.11.7. Universitetin fəaliyyət istiqamətlərinə aid məsələlərlə bağlı qəbul olunmuş aktların icrasını təşkil edir, yoxlayır və nəzarəti həyata keçirir;
 4.11.8. Elmi Şuranın qərarlarını təsdiq edir, onun və digər idarəetmə orqanlarının qərarlarını həyata keçirir;
 4.11.9. özünün və Universitetin digər vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;
@@ -151,3 +150,8 @@ NİZAMNAMƏSİ
 7.2. Universitet “Rəsmi statistika haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq statistik hesabatları tərtib və təqdim edir.
 8. Universitetin yenidən təşkili və ləğv edilməsi
 8.1. Universitetin yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Prezidenti ilə razılaşdırmaqla, Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 avqust 2025-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Xalq” qəzeti, 5 avqust 2025-ci il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 803)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 avqust 2025-ci il tarixli 231 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qarabağ Universitetinin Nizamnaməsi”nin 4.11.6-cı yarımbəndinə “digər qurumların” sözlərindən sonra “(“Qarabağ Universitetinin Klinikası” publik hüquqi şəxs istisna olmaqla)” sözləri əlavə edilmişdir.
