@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Elektrik gücü çatmadıqda, sistemin dayanıqlılığını təmin etmək üçün elektrik enerjisinin təminatına məhdudiyyətlər tətbiq edilməyən istehlakçıların siyahısı”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Elektroenergetika haqqında” Azərbaycan Respublikasının 2023-cü il 11 aprel tarixli 858-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 19 may tarixli 2143 nömrəli Fərmanının 2.2.4-cü yarımbəndinin 3-cü abzasının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -30,7 +29,7 @@ SİYAHISI
 18. Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin inzibati binaları. Xidmət üzrə: istintaq təcridxanası, struktur bölmələri, şəhər (rayon) idarə və şöbələrinin inzibati binaları;
 19. Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin inzibati binası və obyekti;
 20. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin inzibati binası və hərbi hissələri;
-21. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin aparatının inzibati binası. Xidmət üzrə: regional miqrasiya baş idarələrinin və regional miqrasiya idarələrinin inzibati binaları və onların Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində miqrasiya şöbələri (bölmələri) və qanunsuz miqrantların saxlanılması mərkəzləri;
+21. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin aparatının inzibati binası. Xidmət üzrə: regional miqrasiya baş idarələrinin və regional miqrasiya idarələrinin inzibati binaları və onların Azərbaycan Respublikasının dövlət sərhədindən buraxılış məntəqələrində miqrasiya şöbələri (bölmələri) və müvəqqəti yerləşdirmə mərkəzləri;[^1]
 22. Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti Aparatının inzibati binası. Xidmət üzrə: Mərkəzi çağırış məntəqəsi kompleksi, Qəbələ şöbəsinin inzibati binası;
 23. Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin inzibati binası, ixrac boru kəmərləri keçən şəhər və rayon mərkəzlərində regional idarələrinin inzibati binaları;
 24. Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin inzibati binası və texniki obyektləri;
@@ -49,3 +48,8 @@ SİYAHISI
 37. Xəstəxanalar, o cümlədən xəstəxana kimi fəaliyyət göstərən elmi tədqiqat institutları, doğum evləri, reabilitasiya müəssisələri, təcili və təxirəsalınmaz tibbi yardım stansiyaları, TƏBİB-in İnnovasiya və Təchizat Mərkəzi (anbar), Azərbaycan Respublikası Səhiyyə Nazirliyinin Səhiyyənin Təminatı Mərkəzi (anbar);
 38. “Azərbaycan Televiziya və Radio Verilişləri” Qapalı Səhmdar Cəmiyyətinin inzibati binaları, strukturunda olan qurumların inzibati binaları və texniki obyektləri;
 39. Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”na uyğun olaraq dövlət informasiya sistemlərinin saxlanıldığı binalar.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 1 avqust 2025-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Xalq” qəzeti, 5 avqust 2025-ci il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 802)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 1 avqust 2025-ci il tarixli 230 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik gücü çatmadıqda, sistemin dayanıqlılığını təmin etmək üçün elektrik enerjisinin təminatına məhdudiyyətlər tətbiq edilməyən istehlakçıların Siyahısı”nın 21-ci hissəsində “qanunsuz miqrantların saxlanılması” sözləri “müvəqqəti yerləşdirmə” sözləri ilə əvəz edilmişdir.
