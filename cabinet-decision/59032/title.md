@@ -1,4 +1,3 @@
-y lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
 “Aviasiya haqqında” Azərbaycan Respublikasının 2023-cü il 22 dekabr tarixli 1058-VIQ nömrəli Qanununun icrası ilə əlaqədar Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Aviasiya haqqında” Azərbaycan Respublikasının 2023-cü il 22 dekabr tarixli 1058-VIQ nömrəli Qanununun icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -72,10 +71,10 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 26.3. 3.1-ci bənddə (hər iki halda) və 3.2-ci bəndin birinci abzasında (hər iki halda) “ekipaj” sözü “heyət” sözü ilə əvəz edilsin;
 26.4. 3.2-ci bəndin birinci abzasında “vertolyotların” sözü “helikopterlərin” sözü ilə əvəz edilsin;
 26.5. 3.5-ci bənddə (hər üç halda) “vertolyotlardan” sözü “helikopterlərdən” sözü ilə əvəz edilsin;
-26.6. 3.3-cü bənddə “qəza-xilasetmə (axtarış-xilasetmə)” sözləri “axtarış və xilasetmə” sözləri ilə əvəz edilsin.
+26.6. 3.3-cü bənddə “qəza-xilasetmə (axtarış-xilasetmə)” sözləri “axtarış və xilasetmə” sözləri ilə əvəz edilsin.[^2]
 27. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 25 yanvar tarixli 14 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 1, maddə 58 (Cild I); 2024, № 5 (II kitab), maddə 612) ilə təsdiq edilmiş “Fitosanitar nəzarəti məntəqələrinin yerləşdirilməsi və fəaliyyəti Qaydası”nın 5.2-ci bəndində “təyyarələrə” sözü “hava gəmilərinə” sözləri ilə əvəz edilsin.
 28. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 1 fevral tarixli 22 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 2, maddə 182 (Cild I); 2024, № 2, maddələr 209, 211, 233) ilə təsdiq edilmiş “Radiotezliklərin ayrılması, qeydiyyatı, istifadəsi və ödənişlərin təyin olunması Qaydaları”nın 2.5-ci bəndində “təyyarələrdə” sözü “hava gəmilərində” sözləri ilə və “təyyarənin” sözü “hava gəmisinin” sözləri ilə əvəz edilsin.
-29. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 24 noyabr tarixli 191 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 11, maddə 1072 (Cild I) ilə təsdiq edilmiş 2 nömrəli əlavə - “Elektron xidmət növlərinin Siyahısı”nın 15.21-ci bəndində “Məsafədən idarə edilən pilotsuz uçan aparatların” sözləri “Mülki pilotsuz uçuş aparatlarının” sözləri ilə əvəz edilsin.
+29. Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 24 noyabr tarixli 191 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2011, № 11, maddə 1072 (Cild I) ilə təsdiq edilmiş 2 nömrəli əlavə - “Elektron xidmət növlərinin Siyahısı”nın 15.21-ci bəndində “Məsafədən idarə edilən pilotsuz uçan aparatların” sözləri “Mülki pilotsuz uçuş aparatlarının” sözləri ilə əvəz edilsin.[^3]
 30. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 27 avqust tarixli 186 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 8, maddə 834 (Cild I) ilə təsdiq edilmiş “Gömrük nəzarətindən keçməli olan malların yoxlanılmasının sürətləndirilməsi, gömrük nəzarətinin səmərəliliyinin artırılması və həyata keçirilmə müddətinin azaldılması məqsədi ilə gömrük orqanları tərəfindən istifadə olunan texniki vasitələrin siyahısı və onlardan istifadə Qaydaları”nın 3.3-cü bəndində “aeroportlarda” sözü “hava limanlarında” sözləri ilə əvəz edilsin.
 31. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 dekabr tarixli 315 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 12, maddə 1379 (Cild I) ilə təsdiq edilmiş “Aviasiya təhlükəsizliyi personalının xüsusi texniki vasitələrdən istifadə etməsi Qaydaları”nın 5.1-1-ci bəndində “aeroportun” sözü “hava limanının” sözləri ilə əvəz edilsin.
 32. “Azərbaycan Respublikası Silahlı Qüvvələrinin, Azərbaycan Respublikasının qanunvericiliyinə uyğun olaraq yaradılmış başqa silahlı birləşmələrin və Azərbaycan Respublikası Daxili İşlər Nazirliyinin şəxsi heyəti üçün ərzaq payı normalarının və xidməti heyvanlarının yemləmə normalarının təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 8 yanvar tarixli 2 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu (Cild I); 2024, № 1, maddə 82) aşağıdakı dəyişikliklər edilsin:
@@ -120,7 +119,11 @@ Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 19 fevral 2025-ci il
 № 26
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 26 may 2025-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 may 2025-ci il, “Azərbaycan” qəzeti, 30 may 2025-ci il, № 111)
+1. 26 may 2025-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 may 2025-ci il, “Azərbaycan” qəzeti, 30 may 2025-ci il, № 111, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 519)
+2. 30 iyun 2025-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2025-ci il, “Xalq” qəzeti, 03 iyul 2025-ci il, № 133, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 605)
+3. 1 avqust 2025-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 4 avqust 2025-ci il, “Xalq” qəzeti, 5 avqust 2025-ci il, № 161, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 805)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 26 may 2025-ci il tarixli 169 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.
+[^2]: 30 iyun 2025-ci il tarixli 190 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 26-ci bənd ləğv edilmişdir.
+[^3]: 1 avqust 2025-ci il tarixli 233 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 29-cu bənd ləğv edilmişdir.
