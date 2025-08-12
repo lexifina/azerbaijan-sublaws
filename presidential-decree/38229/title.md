@@ -19,11 +19,11 @@ Bununla əlaqədar bu sahədə idarəetmə sisteminin təkmilləşdirilməsini, 
 5. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi: [^3]
 5.1. elektron hökumət sahəsində dövlət siyasətini və tənzimləməsini həyata keçirsin;
 5.2. dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və effektiv idarə edilməsi sahəsində koordinasiyanı həyata keçirmək məqsədilə əlaqələndirici qurum funksiyalarını yerinə yetirsin;
-5.3. “Elektron hökumət” portalının idarə olunmasını və fəaliyyətini təmin etsin, təkmilləşdirilməsi ilə əlaqədar zəruri tədbirlər görsün;
-5.4. dövlət orqanlarının informasiya sistemləri və ehtiyatları arasında informasiya mübadiləsini Elektron Hökumət İnformasiya Sistemi, elektron xidmətlərin göstərilməsini isə “Elektron hökumət” portalı vasitəsilə təşkil etsin;
+5.3. Elektron Hökumət İnformasiya Sisteminin idarə olunmasını və fəaliyyətini təmin etsin, təkmilləşdirilməsi ilə əlaqədar zəruri tədbirlər görsün;[^4]
+5.4. dövlət orqanlarının informasiya ehtiyatları və sistemləri arasında informasiya mübadiləsini, habelə elektron xidmətlər göstərilməsini Elektron Hökumət İnformasiya Sistemi vasitəsilə təşkil etsin;[^5]
 5.5. elektron xidmətlərin, o cümlədən dövlət – biznes (G2B – government to business), biznes – dövlət (B2G – business to government) elektron xidmətlərinin inkişafı ilə bağlı tədbirlər görsün;
 5.6. rəqəmsal hökumətə keçid prosesinin sürətləndirilməsi məqsədilə mövcud kommunikasiya infrastrukturunun təkmilləşdirilməsi ilə bağlı tədbirlər görsün.
-6. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə ölkədə informasiya təhlükəsizliyi sahəsində mövcud vəziyyəti, o cümlədən qanunvericiliyi təhlil edərək, qabaqcıl beynəlxalq təcrübəni nəzərə almaqla müvafiq sahənin təkmilləşdirilməsinə dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin.[^4]
+6. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ilə birlikdə ölkədə informasiya təhlükəsizliyi sahəsində mövcud vəziyyəti, o cümlədən qanunvericiliyi təhlil edərək, qabaqcıl beynəlxalq təcrübəni nəzərə almaqla müvafiq sahənin təkmilləşdirilməsinə dair təkliflərini Azərbaycan Respublikasının Prezidentinə təqdim etsin.[^6]
 7. Azərbaycan Respublikasının Vergilər Nazirliyi “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxsin dövlət qeydiyyatı ilə bağlı zəruri tədbirləri həyata keçirsin.
 8. Azərbaycan Respublikasının Maliyyə Nazirliyi Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin təklifləri əsasında “Elektron Hökumətin İnkişafı Mərkəzi” publik hüquqi şəxsin fəaliyyətinin təşkili ilə bağlı maliyyə məsələlərini həll etsin.
 9. Azərbaycan Respublikasının Nazirlər Kabineti:
@@ -39,6 +39,7 @@ Bakı şəhəri, 14 mart 2018-ci il
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 24 noyabr 2022-ci il tarixli 1887 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 24 noyabr 2022-ci il, “Xalq” qəzeti, 25 noyabr 2022-ci il, № 257, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 11, maddə 1264)
 2. 29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 dekabr 2023-cü il, “Xalq” qəzeti, 30 dekabr 2023-cü il, № 287, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 12, I kitab, maddə 1701)
+3. 12 avqust 2025-ci il tarixli 474 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2025-ci il, “Xalq” qəzeti, 13 avqust 2025-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 759)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 24 noyabr 2022-ci il tarixli 1887 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.1 – 1.5-ci, 1.8-ci və 1.9-cu bəndlər ləğv edilmişdir.
@@ -49,5 +50,9 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     5.1. bu Fərmanın 3-cü hissəsində müəyyən edilən tapşırığın icrasını üç ay müddətində təmin etsin;
     5.2. dövlət informasiya ehtiyatlarının və sistemlərinin data mərkəzdə saxlanılmasının effektiv təşkili üçün tədbirlər görsün;
     5.3. “Rəqəmsal hökumət”ə keçid prosesinin sürətləndirilməsi məqsədilə mövcud kommunikasiya infrastrukturunun təkmilləşdirilməsi ilə bağlı tədbirlər görsün.
-[^4]: 24 noyabr 2022-ci il tarixli 1887 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
+[^4]: 12 avqust 2025-ci il tarixli 474 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.3-cü bənddə “Elektron hökumət” portalının” sözləri “Elektron Hökumət İnformasiya Sisteminin” sözləri ilə əvəz edilmişdir.
+[^5]: 12 avqust 2025-ci il tarixli 474 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.4-cü bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5.4. dövlət orqanlarının informasiya sistemləri və ehtiyatları arasında informasiya mübadiləsini Elektron Hökumət İnformasiya Sistemi, elektron xidmətlərin göstərilməsini isə “Elektron hökumət” portalı vasitəsilə təşkil etsin;
+[^6]: 24 noyabr 2022-ci il tarixli 1887 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyi” sözləri “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə əvəz edilmişdir.
     29 dekabr 2023-cü il tarixli 2440 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissədə “Dövlət Mühafizə” sözləri “Rabitə və İnformasiya Təhlükəsizliyi Dövlət” sözləri ilə əvəz edilmişdir.
