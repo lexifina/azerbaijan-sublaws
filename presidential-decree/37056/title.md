@@ -1,4 +1,4 @@
-Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun fəaliyyətinin təmin edilməsi haqqında[^1]
+Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunun fəaliyyətinin təmin edilməsi haqqında[^1] *
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. “Azərbaycan Respublikasının Kredit Zəmanət Fondu” Açıq Səhmdar Cəmiyyətinin Nizamnaməsi təsdiq edilsin (Əlavə 1). [^2]
@@ -7,6 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4. “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondunda kredit reytinqi sisteminin və digər risk menecmenti alətlərinin tətbiqi Qaydası” təsdiq edilsin (Əlavə 4).
 5. “Sahibkarlar tərəfindən manatla alınan kreditlərə hesablanmış faizlərə görə subsidiya verilməsi Qaydası” təsdiq edilsin (Əlavə 5).
 6. Müəyyən edilsin ki, subsidiya sahibkarlar tərəfindən 2018-ci il yanvarın 1-dən 2026-cı il dekabrın 31-dək banklardan manatla alınan kreditlərə hesablanmış faizlərə görə verilir.[^3]
+3 – 6-cı hissələr Azərbaycan Respublikasının Prezidentinin 2026-cı il 9 iyun tarixli 680 nömrəli Fərmanı ilə ləğv edilməsi Fərmanın 2-ci hissəsində nəzərdə tutulan mövcud öhdəlikləri tam icra olunduqdan sonra qüvvəyə minir.
 7. Azərbaycan Respublikasının Nazirlər Kabineti:
 7.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 7.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -529,6 +530,7 @@ Elektron sistem fəaliyyətə başlayanadək bu Qaydanın 5.1-ci, 5.2-ci, 5.4-c�
 12. 23 fevral 2024-cü il tarixli 11 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 24 fevral 2024-cü il, № 42, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 159)
 13. 6 fevral 2025-ci il tarixli 321 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 fevral 2025-ci il, “Xalq” qəzeti, 7 fevral 2025-ci il, № 27, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 113)
 14. 12 avqust 2025-ci il tarixli 476 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2025-ci il, “Xalq” qəzeti, 13 avqust 2025-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 761)
+15. 9 iyun 2026-cı il tarixli 680 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 iyun 2026-cı il, “Xalq” qəzeti, 10 iyun 2026-cı il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2026-cı il, № 6, maddə 501) (Bu Fərmanın 7-ci hissəsi Fondun bu Fərmanın 2-ci hissəsində nəzərdə tutulan mövcud öhdəlikləri tam icra olunduqdan sonra qüvvəyə minir.)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 dekabr 2017-ci il tarixli 1762 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə adında, 4-cü hissəsində və 7.4-cü bəndində ismin müvafiq hallarında “Azərbaycan Respublikasının Kredit Zəmanət Fondu” Açıq Səhmdar Cəmiyyəti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının İpoteka və Kredit Zəmanət Fondu” sözləri ilə əvəz edilmişdir.
