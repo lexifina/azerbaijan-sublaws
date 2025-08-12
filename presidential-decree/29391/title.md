@@ -18,9 +18,14 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 4.4. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.5. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 4.6. bu Fərmandan irəli gələn digər məsələləri həll etsin.
-5. Dövlət orqanları özlərinin “Elektron hökumət” portalına qoşulan informasiya sistemlərində və ehtiyatlarında bu Fərmanın 4.1-ci bəndinə uyğun ünvanlı dövlət sosial yardımı üçün tələb olunan arayış və məlumatlar üzrə informasiya resurslarının yerləşdirilməsini təmin etsinlər.
+5. Dövlət orqanları özlərinin Elektron Hökumət İnformasiya Sisteminə qoşulan informasiya sistemlərində və ehtiyatlarında bu Fərmanın 4.1-ci bəndinə uyğun ünvanlı dövlət sosial yardımı üçün tələb olunan arayış və məlumatlar üzrə informasiya resurslarının yerləşdirilməsini təmin etsinlər.[^1]
 6. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların bu Fərmana uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 23 fevral 2015-ci il
 № 477
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 avqust 2025-ci il tarixli 476 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 avqust 2025-ci il, “Xalq” qəzeti, 13 avqust 2025-ci il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 761)
+FƏRMAN EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 12 avqust 2025-ci il tarixli 476 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5-ci hissəsində “Elektron hökumət” portalına” sözləri “Elektron Hökumət İnformasiya Sisteminə” sözləri ilə əvəz edilmişdir.
