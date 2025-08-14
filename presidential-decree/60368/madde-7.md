@@ -1,0 +1,3 @@
+Maddə 7
+1. Tərəflər məlumatın ötürülməsini, istifadəsini və açıqlanmasını Tərəflərin dövlətlərinin hər birinin qanunvericiliyinə, habelə Tərəflərin dövlətlərinin iştirakçısı olduqları beynəlxalq müqavilələrə uyğun olaraq həyata keçirirlər. Tərəflər bu Sazişin icrası çərçivəsində alınan məlumatların Tərəflərin dövlətlərinin hər birinin qanunvericiliyinə uyğun olaraq lazımi mühafizəsini təmin edirlər.
+2. Bu Sazişə uyğun olaraq əldə edilən məlumat yalnız gömrük məqsədləri üçün istifadə olunur və bu məlumatı təqdim edən Tərəfin əvvəlcədən yazılı formada razılığı olmadan hər hansı üçüncü Tərəfə ötürə bilməz.

@@ -1,0 +1,3 @@
+Maddə 5
+1. Tərəflərdən biri digər Tərəfin öz dövlətinin səlahiyyətli iqtisadi operatoru tərəfindən gömrük qanunvericiliyinin pozulması hallarını müəyyən edərsə, bu cür halları müəyyən etmiş Tərəf təsdiqedici sənədləri və məlumatları təqdim etməklə belə səlahiyyətli iqtisadi operatorla bağlı yoxlama fəaliyyətinin həyata keçirilməsi xahişi ilə qarşı Tərəfi yazılı şəkildə xəbərdar edir.
+2. Bir Tərəfin dövlətinin gömrük qanunvericiliyinin digər Tərəfin səlahiyyətli iqtisadi operatoru tərəfindən pozulması faktı təsdiqləndiyi halda, həmin səlahiyyətli iqtisadi operatorun Tərəfi onun səlahiyyətli iqtisadi operator statusunun ləğv edilməsi məsələsini öz dövlətinin qanunvericiliyinə uyğun olaraq nəzərdən keçirməyi öhdəsinə götürür.

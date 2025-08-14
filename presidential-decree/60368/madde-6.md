@@ -1,0 +1,4 @@
+Maddə 6
+1. Tərəflər səlahiyyətli iqtisadi operator, o cümlədən hüquqi şəxsin adı, onun qeydiyyat nömrəsi (səlahiyyətli iqtisadi operatorun şəhadətnaməsinin nömrəsi və ya səlahiyyətli iqtisadi operator statusunun verilməsi haqqında qərarın nömrəsi), ünvanı və ona səlahiyyətli iqtisadi operator statusunun verildiyi tarix barədə məlumatların müntəzəm qaydada yazılı şəkildə mübadiləsini təmin edirlər.
+2. Bu maddənin 1-ci bəndində qeyd olunan məlumatın formatı və strukturu, habelə onun ötürülməsi qaydası Tərəflərin bu Sazişin qüvvəyə mindiyi tarixdən 6 (altı) aydan gec olmayaraq təsdiq edəcəyi ayrıca texniki şərtlərlə müəyyən edilir.
+3. Tərəflər səlahiyyətli iqtisadi operator institutunun normativ hüquqi tənzimləməsindəki dəyişikliklər barədə bir-birini məlumatlandırırlar və səlahiyyətli iqtisadi operator statusunun verilməsi sahəsində təcrübə mübadiləsi aparırlar.
