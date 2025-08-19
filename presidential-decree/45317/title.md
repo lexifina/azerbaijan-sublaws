@@ -1,8 +1,8 @@
 Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziya və icazələrin siyahısının təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Yerin təki haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2018-ci il 3 aprel tarixli 1058-VQD nömrəli Qanununun tətbiqi və “Yerin təki haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 27 aprel tarixli 701 nömrəli Fərmanında dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 22 may tarixli 78 nömrəli Fərmanının icrası ilə əlaqədar qərara alıram:
-1. “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı” təsdiq edilsin.
-2. “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan icazələrin siyahısı” təsdiq edilsin.
+1. “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı” təsdiq edilsin (əlavə olunur).
+2. “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan icazələrin siyahısı” təsdiq edilsin (əlavə olunur).
 3. Azərbaycan Respublikasının Nazirlər Kabineti bu Fərmandan irəli gələn məsələləri həll etsin.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -60,7 +60,7 @@ Sıra nömrəsi | İcazənin adı
 5. | Qazın istehsalına və təbii qazın emalına icazə
 6. | Qazın nəqli üçün icazə
 7. | Qazın paylanmasına icazə
-8. | Yeraltı qaz anbarlarının işlənməsi, tikilməsi və istismarına icazə
+8. | Qazın saxlanmasına icazə[^3]
 9. | Sənaye qaz qurğusunun istismarına icazə
 10. | Neft və qaz yataqlarının kəşfiyyatına icazə
 11. | Neft və qaz yataqlarının işlənməsi və hasilatına icazə
@@ -95,7 +95,11 @@ Sıra nömrəsi | İcazənin adı
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 15 iyul 2021-ci il, № 146, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 7, maddə 728)
 2. 14 noyabr 2023-cü il tarixli 2351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 noyabr 2023-cü il, “Azərbaycan” qəzeti, 15 noyabr 2023-cü il, № 248, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 11, maddə 1505)
+3. 19 avqust 2025-ci il tarixli 486 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2025-ci il, “Azərbaycan” qəzeti, 21 avqust 2025-ci il, № 175, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 771)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 noyabr 2023-cü il tarixli 2351 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı”nın 1-ci hissəsində “Rabitə” sözü “Telekommunikasiya” sözü ilə əvəz edilmişdir.
 [^2]: 13 iyul 2021-ci il tarixli 1394 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan lisenziyaların siyahısı”nın 3-cü hissəsi ləğv edilmişdir.
+[^3]: 19 avqust 2025-ci il tarixli 486 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikası Dövlət Neft Şirkətinin fəaliyyət istiqamətləri üzrə müvafiq işlərin görülməsi üçün alınması tələb olunmayan icazələrin siyahısı”nın 8-ci hissəsi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    8. | Yeraltı qaz anbarlarının işlənməsi, tikilməsi və istismarına icazə
