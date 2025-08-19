@@ -3,13 +3,18 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 “Elektroenergetika haqqında” Azərbaycan Respublikasının Qanununa, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununa və “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikasının Qanununa əlavələr edilməsi barədə” Azərbaycan Respublikasının 2010-cu il 2 aprel tarixli 980-IIIQD nömrəli Qanununa uyğun olaraq qərara alıram:
 1. “Elektroenergetika haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 13 iyun tarixli 723 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, №6, maddə 384; 2003-cü il, №10, maddə 582; 2007-ci il, №2, maddə 87, №6, maddə 601, №8, maddə 769; 2008-ci il, №8, maddə 719) 2-ci bəndinə aşağıdakı məzmunda onuncu abzas əlavə edilsin: [^1]
 “həmin Qanunun 8-ci maddəsinin səkkizinci hissəsinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini qaydanın müəyyən edilməsi hissəsində Azərbaycan Respublikasının Nazirlər Kabineti, haqqın müəyyən edilməsi hissəsində Azərbaycan Respublikasının Tarif (qiymət) Şurası həyata keçirirlər.”.
-2. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, №9, maddə 576; 2001-ci il, №10, maddə 640; 2003-cü il, №10, maddə 585; 2004-cü il, №7, maddə 526; 2007-ci il, №6, maddə 601) 2-ci bəndinə aşağıdakı məzmunda beşinci abzas əlavə edilsin:
+2. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, №9, maddə 576; 2001-ci il, №10, maddə 640; 2003-cü il, №10, maddə 585; 2004-cü il, №7, maddə 526; 2007-ci il, №6, maddə 601) 2-ci bəndinə aşağıdakı məzmunda beşinci abzas əlavə edilsin:[^2]
 “həmin Qanunun 13-cü maddəsinin 11-ci hissəsinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini qaydanın müəyyən edilməsi hissəsində Azərbaycan Respublikasının Nazirlər Kabineti, haqqın müəyyən edilməsi hissəsində Azərbaycan Respublikasının Tarif (qiymət) Şurası həyata keçirirlər.”.
 3. “Su təchizatı və tullantı suları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 26 yanvar tarixli 266 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, №1, maddə 45; 2001-ci il, №12, maddə 755; 2008-ci il, №8, maddə 719; 2010-cu il, №3, maddə 181) 2-ci bəndinə aşağıdakı məzmunda yeddinci abzas əlavə edilsin:
 “həmin Qanunun 23-cü maddəsinin 4-cü bəndinin ikinci cümləsində nəzərdə tutulmuş “müvafiq icra hakimiyyəti orqanı”nın səlahiyyətlərini qaydanın müəyyən edilməsi hissəsində Azərbaycan Respublikasının Nazirlər Kabineti, haqqın müəyyən edilməsi hissəsində Azərbaycan Respublikasının Tarif (qiymət) Şurası həyata keçirirlər.”.
-İlham Əliyev,
+İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 oktyabr 2010-cu il
 № 336
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 may 2024-cü il, “Xalq” qəzeti, 21 may 2024-cü il, № 105, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, I kitab, maddə 515)
+2. 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2025-ci il, “Azərbaycan” qəzeti, 20 avqust 2025-ci il, № 174, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 772)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 20 may 2024-cü il tarixli 63 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
+[^2]: 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.
