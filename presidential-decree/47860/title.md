@@ -21,7 +21,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 2.10. həmin Qanunun 10-cu maddəsinin üçüncü hissəsinin birinci cümləsində və 23-cü maddəsinin birinci hissəsində “orqan (qurum)” dedikdə, əsasnamələrinə uyğun olaraq, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Respublikasının Fövqəladə Hallar Nazirliyi nəzərdə tutulur;
 2.11. həmin Qanunun 36-cı maddəsinin ikinci hissəsində “orqan (qurum)” dedikdə, əsasnamələrinə uyğun olaraq, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Respublikasının Energetika Nazirliyi nəzərdə tutulur;
 2.12. həmin Qanunun 36-cı maddəsinin dördüncü (birinci halda) hissəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Dövlət Neft Şirkəti nəzərdə tutulur.”.
-3. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2010, № 10, maddə 848; 2011, № 4, maddə 291; 2018, № 3, maddə 410, № 4, maddə 654) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+3. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2010, № 10, maddə 848; 2011, № 4, maddə 291; 2018, № 3, maddə 410, № 4, maddə 654) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:[^1]
 3.1. 2.1-ci bəndə “11-ci” sözlərindən əvvəl “8-ci maddəsinin 5-ci hissəsinin ikinci cümləsində (ikinci halda), 7-ci maddəsinin 3-cü və 4-cü hissələrində,” sözləri, “, 21-1-ci” sözlərindən əvvəl “və 4-cü hissəsində” sözləri əlavə edilsin;
 3.2. 2.4-cü bənddən “və üçüncü cümlələrində, 7-ci maddəsinin birinci abzasının ikinci” sözləri çıxarılsın;
 3.3. 2.8-ci bənddən birinci halda “1-ci hissəsində,” və “4-cü hissəsinin ikinci cümləsində və” sözləri çıxarılsın və həmin bənddə “5-ci hissəsinin birinci və ikinci” sözləri “5-ci hissəsinin birinci və ikinci (birinci halda)” sözləri ilə əvəz edilsin;
@@ -40,7 +40,12 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 8. Azərbaycan Respublikasının Nazirlər Kabineti:
 8.1. beynəlxalq təcrübə nəzərə alınmaqla, “Yerin təki haqqında” Azərbaycan Respublikasının yeni qanununun layihəsini altı ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 8.2. “Azərbaycan Respublikasının Torpaq Məcəlləsində, Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində, “Antiinhisar fəaliyyəti haqqında”, “Enerji resurslarından istifadə haqqında”, “Yerin təki haqqında”, “Qaz təchizatı haqqında”, “Energetika haqqında”, “Lisenziyalar və icazələr haqqında” və “Tikinti və infrastruktur obyektləri ilə əlaqədar investisiya layihələrinin xüsusi maliyyələşmə əsasında həyata keçirilməsi haqqında” Azərbaycan Respublikasının qanunlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2021-ci il 27 may tarixli 337-VIQD nömrəli Qanunundan irəli gələn digər məsələləri həll etsin.
-İlham Əliyev
+İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 13 iyul 2021-ci il
-№1394
+№ 1394
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2025-ci il, “Azərbaycan” qəzeti, 20 avqust 2025-ci il, № 174, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 772)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.

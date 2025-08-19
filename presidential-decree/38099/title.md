@@ -7,7 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.3. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə beş ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.4. həmin Qanundan irəli gələn digər məsələləri həll etsin.
 2. Azərbaycan Respublikasının Ədliyyə Nazirliyi mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının və normativ xarakterli aktların “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının Qanununa uyğunlaşdırılmasını təmin edib Azərbaycan Respublikasının Nazirlər Kabinetinə məlumat versin.
-3. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2011, № 4, maddə 291) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+3. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2011, № 4, maddə 291) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:[^1]
 3.1. aşağıdakı məzmunda ikinci abzas əlavə edilsin:
 “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 21-1-ci maddəsinin adında, birinci və ikinci (birinci halda) cümlələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;”;
 3.2. üçüncü abzasda “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun” sözləri “həmin Qanunun” sözləri ilə əvəz edilsin;
@@ -18,4 +18,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 1 mart 2018-ci il
-№1860
+№ 1860
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2025-ci il, “Azərbaycan” qəzeti, 20 avqust 2025-ci il, № 174, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 772)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü bənd ləğv edilmişdir.

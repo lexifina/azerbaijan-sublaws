@@ -7,7 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 1.3. qaz qurğularının, o cümlədən qazpaylayıcı şəbəkələrin istismarı vəziyyətinə nəzarəti həyata keçirmək və ondan irəli gələn məsuliyyət bölgüsünü müəyyənləşdirmək məqsədi ilə Azərbaycan Respublikası Energetika Nazirliyinin və Azərbaycan Respublikası Fövqəladə Hallar Nazirliyinin əsasnamələrinə, Azərbaycan Respublikası Dövlət Neft Şirkətinin Nizamnaməsinə dair təkliflərini iki ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 1.4. mərkəzi icra hakimiyyəti orqanlarının normativ hüquqi aktlarının həmin Qanuna uyğunlaşdırılmasını nəzarətdə saxlasın və bunun icrası barədə üç ay müddətində Azərbaycan Respublikasının Prezidentinə məlumat versin;
 1.5. həmin Qanundan irəli gələn digər məsələləri həll etsin.
-2. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2010, № 10, maddə 848; 2011, № 4, maddə 291) 2-ci hissəsi aşağıdakı redaksiyada verilsin:
+2. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2010, № 10, maddə 848; 2011, № 4, maddə 291) 2-ci hissəsi aşağıdakı redaksiyada verilsin:[^1]
 “2. Müəyyən edilsin ki:
 2.1. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun 1-ci maddəsinin yeddinci abzasında (ikinci halda), 3-cü maddəsinin 3-cü hissəsinin birinci cümləsində (ikinci halda) və ikinci cümləsində (ikinci halda), 5-ci maddəsinin 2-ci hissəsində (ikinci halda), 11-ci maddəsinin 1-ci hissəsinin ikinci cümləsində (ikinci halda) və 5-ci hissəsinin ikinci cümləsində (ikinci və dördüncü hallarda), 15-ci maddəsinin 2-ci hissəsinin üçüncü cümləsində (ikinci halda), 3-cü hissəsinin dördüncü abzasında (ikinci halda), 16-cı maddəsinin 3-cü hissəsinin ikinci cümləsində (ikinci halda), 17-ci maddəsinin 1-ci və 2-ci hissələrində (ikinci halda), 18-ci maddəsinin 2-ci hissəsinin ikinci abzasında (ikinci halda), 21-1-ci maddəsinin adında, birinci və ikinci (birinci halda) cümlələrində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;
 2.2. həmin Qanunun 11-ci maddəsinin 6-cı hissəsinin üçüncü cümləsində, 12-ci maddəsinin 5-ci hissəsinin birinci abzasının ikinci və dördüncü cümlələrində, ikinci abzasının ikinci cümləsində, 13-cü maddəsinin 3-cü hissəsinin birinci və ikinci cümlələrində və 19-cu maddəsinin 1-ci hissəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;
@@ -25,4 +25,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 4 aprel 2018-ci il
-№1903
+№ 1903
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2025-ci il, “Azərbaycan” qəzeti, 20 avqust 2025-ci il, № 174, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 772)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci bənd ləğv edilmişdir.

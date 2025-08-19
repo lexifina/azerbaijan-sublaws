@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Prezidentinin “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” 1998-ci il 28 sentyabr tarixli 773 nömrəli, “Azərbaycan Respublikası Energetika Nazirliyinin tabeliyində Enerji Məsələlərini Tənzimləmə Agentliyinin yaradılması haqqında” 2017-ci il 22 dekabr tarixli 1750 nömrəli və “Elektrik və istilik enerjisi, habelə qaz təchizatı sahəsində nəzarətin həyata keçirilməsi Qaydası”nın təsdiq edilməsi haqqında” 2018-ci il 16 iyul tarixli 204 nömrəli fərmanlarında dəyişiklik edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, “Qaz təchizatı haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2022-ci il 25 fevral tarixli 486-VIQD nömrəli Qanununun icrasını təmin etmək məqsədilə qərara alıram:
-1. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2010, № 10, maddə 848; 2011, № 4, maddə 291; 2018, № 3, maddə 410, № 4, maddə 654; 2021, № 7, maddə 728; 2022, № 4, maddə 319; Azərbaycan Respublikası Prezidentinin 2023-cü il 3 fevral tarixli 2020 nömrəli Fərmanı) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:
+1. “Qaz təchizatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 28 sentyabr tarixli 773 nömrəli Fərmanının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998, № 9, maddə 576; 2001, № 10, maddə 640; 2003, № 10, maddə 585; 2004, № 7, maddə 526; 2007, № 6, maddə 601; 2010, № 10, maddə 848; 2011, № 4, maddə 291; 2018, № 3, maddə 410, № 4, maddə 654; 2021, № 7, maddə 728; 2022, № 4, maddə 319; Azərbaycan Respublikası Prezidentinin 2023-cü il 3 fevral tarixli 2020 nömrəli Fərmanı) 2-ci hissəsində aşağıdakı dəyişikliklər edilsin:[^1]
 1.1. 2.13-cü bəndə “Agentliyi” sözündən sonra “qismində Azərbaycan Respublikasının Energetika Nazirliyi” sözləri əlavə edilsin;
 1.2. 2.15-ci bəndə “7-ci maddəsinin” sözlərindən əvvəl “6-5-ci maddəsinin 1-ci, 2-ci və 4-cü hissələrində,” sözləri əlavə edilsin;
 1.3. 2.16-cı bəndə “Qanunun” sözündən sonra “6-3-cü maddəsinin 4-cü hissəsinin dördüncü cümləsində və” sözləri və “Azərbaycan Respublikasının” sözlərindən əvvəl “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti qismində” sözləri əlavə edilsin;
@@ -12,4 +12,9 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 aprel 2023-cü il
-№2112
+№ 2112
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2025-ci il, “Azərbaycan” qəzeti, 20 avqust 2025-ci il, № 174, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 772)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 19 avqust 2025-ci il tarixli 487 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci bənd ləğv edilmişdir.
