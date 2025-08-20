@@ -9,7 +9,7 @@ QƏRARA ALIR:
 2. “Azərbaycan Respublikası Ədliyyə Nazirliyinin Ədliyyə sahəsində xidmətlər baş idarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə 2).
 3. “Azərbaycan Respublikası Ədliyyə Nazirliyinin İnsan resursları baş idarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə 3).
 4. “Azərbaycan Respublikası Ədliyyə Nazirliyinin İnsan hüquqları və kommunikasiya idarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə 4).
-5. “Azərbaycan Respublikası Ədliyyə Nazirliyinin İnformasiya texnologiyaları və innovasiyalar idarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə 5).
+5. “Azərbaycan Respublikası Ədliyyə Nazirliyinin İnformasiya texnologiyaları və innovasiyalar idarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə 5).[^1]
 6. Bu qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi təmin olunsun (A.Əliyev).
 7. Azərbaycan Respublikası Ədliyyə Nazirliyi üzrə “Azərbaycan Respublikası Ədliyyə Nazirliyi İnsan hüquqları və ictimaiyyətlə əlaqələr idarəsi haqqında Əsasnamənin təsdiq edilməsi barədə” 06 mart 2007-ci il tarixli 6-T, “Azərbaycan Respublikası Ədliyyə Nazirliyinin Kadrlar idarəsi haqqında Əsasnamənin təsdiq edilməsi barədə” 07 mart 2007-ci il tarixli 7-T, “Azərbaycan Respublikası Ədliyyə Nazirliyinin Qeydiyyat və notariat baş idarəsi haqqında Əsasnamənin təsdiq edilməsi barədə” 19 mart 2007-ci il tarixli 11-T, “Azərbaycan Respublikası Ədliyyə Nazirliyinin Təşkilat-nəzarət baş idarəsi haqqında Əsasnamənin təsdiq edilməsi barədə” 05 oktyabr 2007-ci il tarixli 37-T nömrəli əmrlərin 1-ci hissələri və “Ədliyyə Nazirliyində yeni yaradılmış İnformasiya-kommunikasiya texnologiyaları idarəsinin fəaliyyətinin təmin edilməsi barədə” 29 dekabr 2016-cı il tarixli 24-T nömrəli əmrin 3-cü hissəsi ləğv edilsin.
 8. Əsasnamələrin əməkdaşlar tərəfindən dərindən öyrənilməsi, onların tələblərinə dönmədən və dürüst əməl edilməsi təmin olunsun (struktur qurumların rəhbərləri, Ş.Əliyev).
@@ -982,3 +982,8 @@ Azərbaycan Respublikası Ədliyyə Nazirliyinin İnformasiya texnologiyaları v
 5.13.4. daxil olan müraciətlərin həllinin nəzarətdə saxlayır;
 5.13.5. işgüzar və peşə keyfiyyətlərinin yüksəldilməsinə çalışır, əmək və icra intizamına əməl edir, vəzifələrinin vaxtında və düzgün icra edilməsinə görə məsuliyyət daşıyır;
 5.13.6. xidməti fəaliyyətlə bağlı idarənin rəhbərliyinin tapşırıqlarını yerinə yetirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 15 avqust 2025-ci il tarixli 9-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202508150009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 avqust 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHIS
+
+[^1]: 15 avqust 2025-ci il tarixli 9-N nömrəli Azərbaycan Respublikası Ədliyyə Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202508150009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 19 avqust 2025-ci il) ilə 1-5-ci hissələri ləğv edilmişdir.
