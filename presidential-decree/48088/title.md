@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsi yaradılsın.
 2. “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
-3. Müəyyən edilsin ki, Ağdam, Cəbrayıl, Füzuli, Kəlbəcər, Qubadlı, Laçın, Şuşa, Xocalı, Xocavənd və Zəngilan rayonlarının inzibati ərazilərində Azərbaycan Respublikası Prezidentinin 2014-cü il 24 noyabr tarixli 375 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət şəhərsalma nəzarətinin həyata keçirilməsi Qaydaları”nda nəzərdə tutulmuş yerli səviyyədə dövlət şəhərsalma nəzarətinin həyata keçirilməsi müvəqqəti olaraq Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsinə həvalə edilir.
+3. Müəyyən edilsin ki, Xankəndi şəhərinin, Ağdam, Ağdərə, Cəbrayıl, Füzuli, Kəlbəcər, Qubadlı, Laçın, Şuşa, Xocalı, Xocavənd və Zəngilan rayonlarının inzibati ərazilərində Azərbaycan Respublikası Prezidentinin 2014-cü il 24 noyabr tarixli 375 nömrəli Fərmanı ilə təsdiq edilmiş “Dövlət şəhərsalma nəzarətinin həyata keçirilməsi Qaydaları”nda nəzərdə tutulmuş yerli səviyyədə dövlət şəhərsalma nəzarətinin həyata keçirilməsi müvəqqəti olaraq Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsinə həvalə edilir.[^1]
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsinin fəaliyyətinin təşkili ilə bağlı müvafiq yerin ayrılması, zəruri maliyyə və maddi-texniki təminat məsələlərini həll etsin;
 4.2. bu Fərmandan irəli gələn məsələləri həll etsin.
@@ -25,7 +25,7 @@ Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi y
 1.2. Baş İdarə öz fəaliyyətində Azərbaycan Respublikasının Konstitusiyasını, Azərbaycan Respublikasının qanunlarını, Azərbaycan Respublikası Prezidentinin fərman və sərəncamlarını, Azərbaycan Respublikası Nazirlər Kabinetinin qərar və sərəncamlarını, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələri, Komitənin Əsasnaməsini, bu Əsasnaməni, Komitənin Kollegiyasının qərarlarını, Komitə sədrinin əmr və sərəncamlarını rəhbər tutur.
 1.3. Baş İdarənin müstəqil balansı, üzərində Azərbaycan Respublikası Dövlət Gerbinin təsviri, Komitənin və Baş İdarənin adı həkk olunmuş möhürü, müvafiq ştampları və blankları, xəzinə və bank hesabları vardır.
 1.4. Baş İdarənin saxlanılması xərcləri və fəaliyyəti Komitənin təsdiq etdiyi xərc smetasına uyğun olaraq ayrılmış büdcə vəsaiti və qanunla nəzərdə tutulan digər mənbələr hesabına maliyyələşdirilir.
-1.5. Baş İdarə Bərdə şəhərində yerləşir.
+1.5. Baş İdarə Xankəndi şəhərində yerləşir.[^2]
 2. Baş İdarənin fəaliyyət istiqamətləri
 2.1. Baş İdarənin fəaliyyət istiqamətləri aşağıdakılardır:
 2.1.1. müvafiq sahədə vahid dövlət siyasətinin formalaşmasında və həyata keçirilməsində iştirak etmək;
@@ -76,3 +76,9 @@ Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi y
 5.5.6. Baş İdarənin vəzifəli şəxslərinin qanunvericiliyə zidd olan qərarlarını ləğv edir;
 5.5.7. Baş İdarəni təmsil edir;
 5.5.8. Azərbaycan Respublikasının qanunvericiliyinə müvafiq olaraq digər səlahiyyətləri həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 avqust 2025-ci il tarixli 490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 avqust 2025-ci il, “Xalq” qəzeti, 29 avqust 2025-ci il, № 182, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 775)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 avqust 2025-ci il tarixli 490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “Ağdam” sözü “Xankəndi şəhərinin, Ağdam, Ağdərə” sözləri ilə əvəz edilmişdir.
+[^2]: 28 avqust 2025-ci il tarixli 490 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Şəhərsalma və Arxitektura Komitəsi yanında Qarabağ Regional Memarlıq və Şəhərsalma Baş İdarəsi haqqında Əsasnamə”nin 1.5-ci bəndində “Bərdə” sözü “Xankəndi” sözü ilə əvəz edilmişdir.
