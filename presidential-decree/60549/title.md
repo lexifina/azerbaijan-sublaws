@@ -18,3 +18,5 @@ Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 29 avqust 2025-ci il
 № 491
 * Əlavələr dərc edilmir
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 sentyabr 2025-ci il tarixli nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 818)
