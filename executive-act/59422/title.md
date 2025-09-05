@@ -541,7 +541,7 @@ Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və So
 3.1.5. səyyar xidmətlərin illik siyahısını müəyyən edir;
 3.1.6. səyyar xidmət məntəqələrinin illik qrafikini tərtib edir;
 3.1.7. daxil olmuş müraciətlər əsasında səyyar xidmətlərin göstərilməsini təşkil etmək;
-3.1.8. səyyar xidmətləri kənardan qulluğa və yardıma ehtiyacı olan orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və ya 18 yaşınadək əlilliyi müəyyən edilmiş şəxslər üçün əlavə ödəniş aparılmadan dövlət büdcəsinin vəsaiti hesabına həyata keçirmək;
+3.1.8. səyyar xidmətləri kənardan qulluğa və yardıma ehtiyacı olan orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər və ya əlilliyi olan uşaqlar üçün əlavə ödəniş aparılmadan dövlət büdcəsinin vəsaiti hesabına həyata keçirmək;[^1]
 3.1.9. fəaliyyətlərini vətəndaşlara xidmət göstərən vahid telefon nömrəsi (108) ilə təchiz edilmiş “Çağrı” mərkəzi ilə əlaqələndirmək;
 3.1.10. şəxslərin qəbulunu həyata keçirmək, fiziki və hüquqi şəxslərdən daxil olan müraciətləri araşdırmaq və aidiyyəti üzrə cavablandırmaq;
 3.1.11. Dövlət Agentliyinin sədrinin tapşırığı ilə hesabatlar, arayışlar və məlumatlar hazırlamaq;
@@ -1580,3 +1580,8 @@ NÜMUNƏVİ ƏSASNAMƏSİ
 9.8. Mərkəzlərin digər əməkdaşları Dövlət Agentliyinin sədri tərəfindən qanunvericiliyə uyğun olaraq vəzifəyə təyin və vəzifədən azad edilir.
 9.9. Mərkəzlərin hər bir əməkdaşı vəzifə təlimatlarında nəzərdə tutulmuş funksiyaların yerinə yetirilməsinə, həmçinin hazırladığı, araşdırdığı və imzaladığı sənədin Azərbaycan Respublikasının qanunvericilik aktlarına, sədrin əmr və sərəncamlarına uyğunluğuna görə bu Əsasnamə ilə müəyyən edilmiş vəzifələr çərçivəsində şəxsən məsuliyyət daşıyır.
 9.10. Mərkəzlərin hər bir əməkdaşı ona məlum olan və dövlət sirri, yaxud xidməti sirr təşkil edən məlumatların mühafizə olunmasına görə öz vəzifəsinə və səlahiyyətlərinə uyğun məsuliyyət daşıyır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 28 avqust 2025-ci il tarixli 3-45/3-2-22/2025 nömrəli Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202508283222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 sentyabr 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 28 avqust 2025-ci il tarixli 3-45/3-2-22/2025 nömrəli Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202508283222, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 4 sentyabr 2025-ci il) ilə “Azərbaycan Respublikasının Prezidenti yanında Vətəndaşlara Xidmət və Sosial İnnovasiyalar üzrə Dövlət Agentliyinin Səyyar xidmətlərin təşkili şöbəsi haqqında Əsasnamə”nin 3.1.8-ci yarımbəndində “və ya 18 yaşınadək əlilliyi müəyyən edilmiş şəxslər” sözləri “əlilliyi müəyyən edilmiş şəxslər və ya əlilliyi olan uşaqlar” sözləri ilə əvəz edilmişdir.
