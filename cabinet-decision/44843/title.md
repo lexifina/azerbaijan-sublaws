@@ -23,7 +23,7 @@ QAYDASI[^1]
 2.5.2. imtahan suallarına dair düzgün cavabların siyahısını tərtib edir və konfidensiallığın gözlənilməsi şərtilə həmin siyahının xüsusi ayrılmış məlumat bazasında saxlanılmasını təmin edir;
 2.5.3. imtahan nəzarətçilərini müəyyən edir;
 2.5.4. imtahanın keçirilmə tarixindən ən azı 1 (bir) ay əvvəl sənəd qəbuluna dair elan verir;
-2.5.5. imtahanın qrafikini və imtahanda iştirak edəcək namizədlərin siyahısını internet saytı, mətbu orqan, habelə ixtisaslaşdırılmış nəşrlər vasitəsilə yayır;
+2.5.5. imtahanın qrafikini və imtahanda iştirak edəcək namizədlərin siyahısını rəsmi internet saytı, mətbu orqan, habelə ixtisaslaşdırılmış nəşrlər vasitəsilə yayır;[^2]
 2.5.6. imtahanın keçirilməsinə 10 (on) gün qalmış imtahanda iştirak edəcək hər bir namizədi məlumatlandırır;
 2.5.7. imtahanda iştirak edəcək hər bir namizədə şəxsi eyniləşdirmə kodu verir;
 2.5.8. imtahanın təşkili, keçirilməsi və nəticələri ilə əlaqədar ərizə, şikayət və təkliflərə baxır və həll edir;
@@ -36,7 +36,7 @@ QAYDASI[^1]
 3.1.3. peşə təhsilinə malik olan namizədlərə münasibətdə müvafiq sahə üzrə 5 (beş) ildən az olmayan iş təcrübəsinin olmasını təsdiq edən sənədin surəti;
 3.1.4. xarici ölkədə ali təhsil aldıqda Azərbaycan Respublikasının Təhsil Nazirliyi tərəfindən verilən xarici dövlətlərin ali təhsilə aid kvalifikasiyalarının tanınmasını təsdiq edən sənədin surəti;
 3.1.5. ödəniş edilməsini təsdiq edən sənəd.
-3.2. Bu Qaydanın 3.1-ci bəndində qeyd olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^2]
+3.2. Bu Qaydanın 3.1-ci bəndində qeyd olunan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^3]
 3.3. Bu Qaydanın 3.1-ci bəndinin tələblərinə əməl etməyən namizədlər təlimə buraxılmırlar.
 3.4. Namizədlərin ali və ya orta ixtisas təhsili haqqında məlumatları “Tələbə-məzun” dövlət elektron məlumat sistemi vasitəsilə yoxlanılır. Fond namizədlərin ali və ya orta ixtisas təhsili haqqında məlumatlarının yoxlanılması məqsədilə Mərkəzə sorğu göndərir. Mərkəz tərəfindən sorğu daxil olduğu gündən 5 (beş) iş günü müddətində yoxlama aparılır və yoxlamanın nəticəsi barədə Fonda rəsmi cavab verilir.
 3.5. Təlimin keçirilməsi üzrə ödənişin məbləği Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi ilə razılaşdırılmaqla Fond tərəfindən müəyyən olunur.
@@ -49,7 +49,7 @@ QAYDASI[^1]
 3.12. Təlimi müvəffəqiyyətlə başa vurmuş şəxslərin siyahısı və bu Qaydanın 3.1.1-3.1.4-cü yarımbəndlərində nəzərdə tutulmuş sənədlər Fond tərəfindən Mərkəzə göndərilir.
 4. İmtahanın keçirilməsi
 4.1. Təlimi müvəffəqiyyətlə başa vurmuş şəxslərin siyahısı və sənədləri bu Qaydanın 3.12-ci bəndində nəzərdə tutulmuş qaydada Fond tərəfindən təqdim edildikdən sonra Mərkəz tərəfindən bu Qaydanın 2.5.4-cü yarımbəndinə uyğun olaraq sənəd qəbuluna dair elan verilir. İmtahan sənəd qəbulunun başa çatdığı gündən ən geci 1 (bir) ay müddətində keçirilməlidir.
-4.2. İmtahanda iştirak etmək üçün namizəd sənəd qəbulunun həyata keçirildiyi müddət ərzində Mərkəzin rəsmi internet saytı vasitəsilə onlayn qeydiyyatdan keçir və Mərkəzin rəsmi internet saytı vasitəsilə ona qeydiyyatdan keçdiyini təsdiq edən elektron bildiriş və imtahanın qaydaları barədə məlumatların əks olunduğu yaddaş kitabçası göndərilir. [^3]
+4.2. İmtahanda iştirak etmək üçün namizəd sənəd qəbulunun həyata keçirildiyi müddət ərzində Mərkəzin rəsmi internet saytı vasitəsilə onlayn qeydiyyatdan keçir və Mərkəzin rəsmi internet saytı vasitəsilə ona qeydiyyatdan keçdiyini təsdiq edən elektron bildiriş və imtahanın qaydaları barədə məlumatların əks olunduğu yaddaş kitabçası göndərilir. [^4]
 4.3. İmtahan test tapşırıqlarından ibarətdir. Test tapşırıqlarının sayı Mərkəz tərəfindən müəyyən olunur. Test tapşırıqlarının aşağıdakı növləri vardır:
 4.3.1. qapalı tipli, yəni verilən cavab variantlarından 1 (bir) doğru cavabın müəyyənləşdirilərək qeyd edilməsi tələb olunan test tapşırıqları;
 4.3.2. açıq tipli, yəni cavab variantları verilməyən, doğru cavabın müəyyənləşdirilərək yazılı formada ifadə olunması tələb olunan test tapşırıqları.
@@ -62,7 +62,7 @@ QAYDASI[^1]
 4.8. İmtahanda müvəffəqiyyət qazanan namizədlər barədə məlumatlar Fonda təqdim olunur. İmtahanda iştirak etmiş namizədə Mərkəz tərəfindən imtahanın nəticəsi üzrə arayış verilir.
 4.9. İmtahanın nəticəsindən narazı qalan namizəd bu barədə nəticənin ona elan olunduğu vaxtdan 3 (üç) iş günü müddətində Mərkəzə müraciət edə bilər.
 4.10. Müraciətə namizədin iştirakı ilə baxılır və ona Mərkəz tərəfindən əsaslandırılmış cavab verilir. Namizədlərin imtahan nəticələrinin düzgün hesablanmadığı aşkar edildikdə, yenidən hesablama aparılır və namizədlərin imtahan nəticələri yenilənir.
-4.11. İmtahanın nəticələri haqqında məlumat Mərkəzin rəsmi internet saytında yerləşdirilir. [^4]
+4.11. İmtahanın nəticələri haqqında məlumat Mərkəzin rəsmi internet saytında yerləşdirilir. [^5]
 4.12. İmtahan zamanı namizədin aşağıdakı hərəkətlərə yol verməsi qadağandır:
 4.12.1. saxta və ya başqasına aid sənəd təqdim etmək, imtahana öz yerinə başqasını göndərmək və ya sərxoş vəziyyətdə gəlmək;
 4.12.2. imtahanlara mobil telefon və digər rabitə vasitələri, kalkulyator, konspekt, lüğət, cədvəl, məlumat kitabçası və digər yardımçı vasitələr gətirmək və onlardan istifadə etmək;
@@ -82,7 +82,7 @@ QAYDASI[^1]
 5.3. Bu Qaydanın 5.2-ci bəndində qeyd edilən sertifikatların qüvvədəolma müddəti 5 (beş) ildir.
 5.4. Müstəqil ekspert kimi fəaliyyətini davam etdirmək istəyən şəxs sertifikatının qüvvədəolma müddətinin sonuncu ilində növbəti sertifikat almaq üçün Mərkəz tərəfindən keçirilən imtahanda iştirak etməli və yenidən sertifikat almalıdır. Müstəqil ekspert sonradan iki dəfə eyni növ sertifikat aldıqda, sonuncu sertifikat müddətsiz verilir və həmin şəxs bu növ üzrə fəaliyyətini davam etdirmək üçün imtahana cəlb olunmur.
 5.5. Sertifikat bu Qaydanın 2 nömrəli əlavəsində qeyd edilən formada tərtib olunur və Mərkəzin vəzifəli şəxsi tərəfindən imzalanaraq möhürlə təsdiq edilir.
- | “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”na 1 nömrəli əlavə[^5]
+ | “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”na 1 nömrəli əlavə[^6]
 Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanında iştirak etmək üçün tələb olunan ixtisaslar*
 Sıra №-si | Təhsilin pillələri və səviyyələri | Kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının (çoxillik əkmələr də daxil olmaqla) sığortası üzrə | Kənd təsərrüfatı heyvanlarının və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə | Akvakultura məhsullarının sığortası üzrə
 1 | 2 | 3 | 4 | 5
@@ -98,7 +98,8 @@ AQRAR SIĞORTA FƏALİYYƏTİ ÜZRƏ MÜSTƏQİL EKSPERT SERTİFİKATI № 00000
 1. 4 oktyabr 2022-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 5 oktyabr 2022-ci il, “Xalq” qəzeti, 6 oktyabr 2022-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1211)
 2. 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 611)
 3. 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 fevral 2025-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 206)
-4. 1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 may 2025-ci il, “Xalq” qəzeti, 3 may 2025-ci il, № 89)
+4. 1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 may 2025-ci il, “Xalq” qəzeti, 3 may 2025-ci il, № 89, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 495)
+5. 9 sentyabr 2025-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 848)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 oktyabr 2022-ci il tarixli 380 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası” yeni redaksiyada təsdiq edilmişdir.
@@ -178,12 +179,13 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     5.5. Sertifikat bu Qaydanın əlavəsində göstərilən formada tərtib olunur və Mərkəzin vəzifəli şəxsi tərəfindən imzalanaraq möhürlə təsdiq edilir.
      | “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”na əlavə
     AQRAR SIĞORTA FƏALİYYƏTİ ÜZRƏ MÜSTƏQİL EKSPERT SERTİFİKATI № 0000000 “______”________________ 20____ il ___________________________________________________________________________ (müstəqil ekspert sertifikatını verən qurumun adı) Aqrar sığorta fəaliyyəti üzrə müstəqil ekspert sertifikatının növü__________________ ___________________________________________________________________________ Aqrar sığorta fəaliyyəti üzrə müstəqil ekspert sertifikatı verilmişdir________________ ___________________________________________________________________________ (şəxsin adı, soyadı və atasının adı) Aqrar sığorta fəaliyyəti üzrə müstəqil ekspert sertifikatının qüvvədə olma müddəti ___________________________________________________________________________ ___________________________________________________________________________ Aqrar sığorta fəaliyyəti üzrə müstəqil ekspert sertifikatını təsdiq edən məsul şəxs_______________________________________________________________________ ___________________________________________________________________________ (adı, soyadı) Vəzifəsi ___________________________________________________________________ İmza ____________________________ M.Y.
-[^2]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 3.2-ci bəndi yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+[^2]: 9 sentyabr 2025-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 2.5.5-ci yarımbəndinə “siyahısını” sözündən sonra “rəsmi” sözü əlavə edilmişdir.
+[^3]: 22 may 2024-cü il tarixli 274 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 3.2-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
     3.2. “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30.5-ci maddəsinə əsasən aidiyyəti dövlət orqanlarının (qurumlarının) informasiya sistemlərindən və ya ehtiyatlarından bu Qaydanın 3.1-ci bəndində qeyd olunan sənədlərdəki məlumatları əldə etmək mümkün olduqda həmin sənədlərin təqdim edilməsi tələb olunmur.
-[^3]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 4.2-ci bəndində “Mərkəzin internet portalı (bundan sonra – portal)” və “portal” sözləri “Mərkəzin rəsmi internet saytı” sözləri ilə əvəz edilmişdir.
-[^4]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 4.11-ci bəndində “portalda” sözü “Mərkəzin rəsmi internet saytında” sözləri ilə əvəz edilmişdir.
-[^5]: 1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”na 1 nömrəli əlavə - “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanında iştirak etmək üçün tələb olunan ixtisaslar” yeni redaksiyada verilmişdir.
+[^4]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 4.2-ci bəndində “Mərkəzin internet portalı (bundan sonra – portal)” və “portal” sözləri “Mərkəzin rəsmi internet saytı” sözləri ilə əvəz edilmişdir.
+[^5]: 24 fevral 2025-ci il tarixli 45 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”nın 4.11-ci bəndində “portalda” sözü “Mərkəzin rəsmi internet saytında” sözləri ilə əvəz edilmişdir.
+[^6]: 1 may 2025-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanının keçirilməsi Qaydası”na 1 nömrəli əlavə - “Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanında iştirak etmək üçün tələb olunan ixtisaslar” yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     Aqrar sığorta fəaliyyəti üzrə müstəqil ekspertlərin imtahanında iştirak etmək üçün tələb olunan ixtisaslar*
     Təhsilin pillələri və səviyyələri | Kənd təsərrüfatı bitkilərinin və bitkiçilik məhsullarının (çoxillik əkmələr də daxil olmaqla) sığortası üzrə | Kənd təsərrüfatı heyvanlarının və kənd təsərrüfatı məqsədilə yetişdirilən heyvanların sığortası üzrə | Akvakultura məhsullarının sığortası üzrə

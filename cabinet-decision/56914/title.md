@@ -14,7 +14,7 @@ QAYDALARI
 Bu Qaydalar “Qiymətləndirmə fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun (bundan sonra − Qanun) 6.6-cı maddəsinə uyğun olaraq hazırlanmışdır və qiymətləndirmə fəaliyyəti ilə məşğul olmaq üçün ixtisas imtahanlarının təşkili və keçirilməsi, qiymətləndiricinin ixtisas şəhadətnaməsinin forması və verilməsi qaydalarını müəyyən edir.
 2. Test nümunələrinin hazırlanması, ekspertizası və təsdiqi
 2.1. Test tapşırıqlarının hazırlanması və ekspertizasının keçirilməsi Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi (bundan sonra − Mərkəz) tərəfindən təşkil edilir.
-2.2. Test tapşırıqlarının hazırlanması üçün müvafiq qiymətləndirmə fəaliyyəti istiqamətlərinə dair proqramlar Mərkəz tərəfindən təsdiq edilir. Proqramda test imtahanında yoxlanılacaq biliklər üzrə mövzular, bacarıqlar və ədəbiyyatın siyahısı göstərilir. Test imtahanı proqramları Mərkəzin internet saytında (bundan sonra − sayt) yerləşdirilir.
+2.2. Test tapşırıqlarının hazırlanması üçün müvafiq qiymətləndirmə fəaliyyəti istiqamətlərinə dair proqramlar Mərkəz tərəfindən təsdiq edilir. Proqramda test imtahanında yoxlanılacaq biliklər üzrə mövzular, bacarıqlar və ədəbiyyatın siyahısı göstərilir. Test imtahanı proqramları Mərkəzin rəsmi internet saytında (bundan sonra − sayt) yerləşdirilir.[^1]
 2.3. Test imtahanı bir mərhələdə keçirilir və proqrama uyğun olaraq hazırlanmış 30 (otuz) test tapşırığından ibarətdir. Test tapşırıqlarının aşağıdakı növləri vardır:
 2.3.1. qapalı tipli - verilən cavab variantlarından 1 (bir) doğru cavabın müəyyənləşdirilərək qeyd edilməsi tələb olunan test tapşırıqları;
 2.3.2. açıq tipli - cavab variantları verilməyən, doğru cavabın müəyyənləşdirilərək yazılı formada ifadə olunması tələb olunan test tapşırıqları.
@@ -73,3 +73,8 @@ Bu Qaydalar “Qiymətləndirmə fəaliyyəti haqqında” Azərbaycan Respublik
 4.3. İxtisas şəhadətnaməsinin verilməsi üçün haqq tutulmur.
 Qiymətləndirmə fəaliyyəti ilə məşğul olmaq üçün ixtisas imtahanlarının təşkili və keçirilməsi, qiymətləndiricinin ixtisas şəhadətnaməsinin forması və verilməsi Qaydaları”na əlavə Qiymətləndiricinin ixtisas şəhadətnaməsinin forması
 AZƏRBAYCAN RESPUBLİKASININ QİYMƏTLƏNDİRİCİNİN İXTİSAS ŞƏHADƏTNAMƏSİ Qeydiyyat № __________ ____________________________________________________________________________ (şəhadətnaməni verən qurumun adı) ____________________________________________________________________________ (qiymətləndirmə fəaliyyətinin istiqaməti) ____________________________________________________________________________ (qiymətləndiricinin soyadı, adı və atasının adı) ____________________________________________________________________________ (şəhadətnamənin verildiyi tarix) Bu sənəd səlahiyyətli şəxsin elektron imzası ilə imzalanmışdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2025-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 848)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 sentyabr 2025-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qiymətləndirmə fəaliyyəti ilə məşğul olmaq üçün ixtisas imtahanlarının təşkili və keçirilməsi, qiymətləndiricinin ixtisas şəhadətnaməsinin forması və verilməsi Qaydaları”nın 2.2-ci bəndinin üçüncü cümləsinə “Mərkəzin” sözündən sonra “rəsmi” sözü əlavə edilmişdir.

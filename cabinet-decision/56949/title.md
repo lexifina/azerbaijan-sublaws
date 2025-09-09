@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Müstəqil ekspert sertifikatının əldə edilməsi üçün imtahana buraxılan şəxslərə dair tələblər, imtahanın keçirilmə qaydası və müstəqil ekspert sertifikatının forması və verilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Sığorta fəaliyyəti haqqında” Azərbaycan Respublikasının Qanununda dəyişiklik edilməsi barədə” Azərbaycan Respublikasının 2023-cü il 6 iyul tarixli 948-VIQD nömrəli Qanununun tətbiqi və Azərbaycan Respublikası Prezidentinin “Sığorta fəaliyyəti haqqında” Azərbaycan Respublikasının 2007-ci il 25 dekabr tarixli 519-IIIQ nömrəli Qanununun tətbiq edilməsi barədə” 2008-ci il 13 mart tarixli 735 nömrəli, “Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi publik hüquqi şəxsin yaradılması haqqında” 2016-cı il 11 aprel tarixli 860 nömrəli fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 31 iyul tarixli 2266 nömrəli Fərmanının 2.1.2-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -38,11 +37,11 @@ QAYDASI
 3.1. İmtahanın təşkili, keçirilməsi və imtahan nəticəsində sertifikatların verilməsi Mərkəz tərəfindən həyata keçirilir.
 3.2. İmtahanın təşkili ilə əlaqədar Mərkəz:
 3.2.1. imtahanın keçirilmə tarixindən ən azı 1 (bir) ay əvvəl imtahanda iştirak etmək üçün qeydiyyat barədə elan verir;
-3.2.2. imtahanın keçirilməsinə ən azı 5 (beş) təqvim günü qalmış imtahanda iştirak edəcək namizədlərin buraxılış vərəqəsini və imtahan qaydaları barədə məlumatları əks olunan yaddaş kitabçasını Mərkəzin internet saytında (bundan sonra - sayt) yerləşdirir;
+3.2.2. imtahanın keçirilməsinə ən azı 5 (beş) təqvim günü qalmış imtahanda iştirak edəcək namizədlərin buraxılış vərəqəsini və imtahan qaydaları barədə məlumatları əks olunan yaddaş kitabçasını Mərkəzin rəsmi internet saytında (bundan sonra – sayt) yerləşdirir;[^1]
 3.2.3. imtahanın qrafikini və aparılma texnologiyasını müəyyən edir;
 3.2.4. imtahan suallarına dair düzgün cavabların siyahısını tərtib edir və konfidensiallığın gözlənilməsi şərtilə həmin siyahının xüsusi ayrılmış məlumat bazasında saxlanılmasını təmin edir;
 3.2.5. imtahanın təşkili, keçirilməsi və nəticələri ilə əlaqədar ərizə, şikayət və təkliflərə baxır və həll edir;
-3.2.6. imtahanın qrafikini internet saytı və çap mediası subyekti vasitəsilə yayır;
+3.2.6. imtahanın qrafikini internet saytı və çap mediası subyekti vasitəsilə yayır;[^2]
 3.2.7. imtahanda iştirak edəcək hər bir namizədə şəxsi eyniləşdirmə kodu verir;
 3.2.8. imtahan nəzarətçilərini müəyyən edir;
 3.2.9. imtahanın nəticəsinin elan edildiyi gündən 15 (on beş) təqvim günü müddətində bu Qaydanın 5.2-ci bəndi ilə müəyyən edilmiş sertifikatları verir.
@@ -85,3 +84,9 @@ QAYDASI
 Müəyyən sahə üzrə müstəqil ekspert sertifikatı almış şəxs digər sahə üzrə müstəqil ekspert sertifikatı almaq üçün bu Qaydanın və “Aqrar sığorta haqqında” Azərbaycan Respublikası Qanununun 10.1-ci maddəsinin tələbləri nəzərə alınmaqla müstəqil ekspert sertifikatı almaq istədiyi sahə üzrə imtahandan keçməlidir.
  | “Müstəqil ekspert sertifikatının əldə edilməsi üçün imtahana buraxılan şəxslərə dair tələblər, imtahanın keçirilmə qaydası və müstəqil ekspert sertifikatının forması və verilməsi Qaydası”na əlavə
 SIĞORTA FƏALİYYƏTİ ÜZRƏ MÜSTƏQİL EKSPERT SERTİFİKATI № _______ “_____”_____________ 20_____il _______________________________________________________________________________ (müstəqil ekspert sertifikatını verən qurumun adı) _______________________________________________________________________________ (müstəqil ekspert fəaliyyətinin sahəsi) Müstəqil ekspert sertifikatı verilmişdir _______________________________________________________________________________ (şəxsin soyadı, adı, atasının adı) Müstəqil ekspert sertifikatının qüvvədəolma müddəti _______________________________________________________________________________ Müstəqil ekspert sertifikatını təsdiq edən məsul şəxs _______________________________________________________________________________ (şəxsin soyadı, adı, atasının adı) Vəzifəsi _____________________________________________________ İmza _______________ M.Y.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 sentyabr 2025-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 848)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 sentyabr 2025-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müstəqil ekspert sertifikatının əldə edilməsi üçün imtahana buraxılan şəxslərə dair tələblər, imtahanın keçirilmə qaydası və müstəqil ekspert sertifikatının forması və verilməsi Qaydası”nın 3.2.2-ci yarımbəndinə “Mərkəzin” sözündən sonra “rəsmi” sözü əlavə edilmişdir.
+[^2]: 9 sentyabr 2025-ci il tarixli 248 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müstəqil ekspert sertifikatının əldə edilməsi üçün imtahana buraxılan şəxslərə dair tələblər, imtahanın keçirilmə qaydası və müstəqil ekspert sertifikatının forması və verilməsi Qaydası”nın 3.2.6-cı yarımbəndindən “internet” sözü çıxarılmışdır.
