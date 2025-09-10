@@ -1,10 +1,9 @@
-body lang=RU link=blue vlink=purple style='tab-interval:35.4pt'>
 İri dövlət şirkətlərinin gəlirlər və xərclər smetaları haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 İri dövlət şirkətlərinin maliyyə-təsərrüfat fəaliyyətində fiskal dayanıqlılığın təmin olunması, gəlirlərin və xərclərin proqnozlaşdırılmasına və icrasına nəzarətin daha da gücləndirilməsi, habelə bu sahədə idarəetmənin təkmilləşdirilməsi və şəffaflığın artırılması məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Gəlirlər və xərclər smetaları hazırlanmalı, təsdiq edilməli və icrası üzrə monitorinq aparılmalı olan iri dövlət şirkətlərinin Siyahısı” təsdiq edilsin (1 nömrəli əlavə).
 2. “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası” təsdiq edilsin (2 nömrəli əlavə).
-3. “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının icrası üzrə monitorinq aparılması Qaydası” təsdiq edilsin (3 nömrəli əlavə).
+3. “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının illik icrası üzrə monitorinqin aparılması Qaydası” təsdiq edilsin (3 nömrəli əlavə).
 4. İri dövlət şirkətlərinin gəlirlər və xərclər smetaları üzrə aşağıdakı tərkibdə Komissiya yaradılsın:[^1]
 Komissiyanın sədri
 Azərbaycan Respublikası Baş nazirinin birinci müavini
@@ -37,15 +36,15 @@ Bakı şəhəri, 30 dekabr 2016-cı il
 № 534
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 1 nömrəli əlavə[^14]
 Gəlirlər və xərclər smetaları hazırlanmalı, təsdiq edilməli və icrası üzrə monitorinq aparılmalı olan iri dövlət şirkətlərinin
-S İ Y A H I S I
+SİYAHISI
 1. “Azərenerji” Açıq Səhmdar Cəmiyyəti.
 2. “Azərişıq” Açıq Səhmdar Cəmiyyəti.
-3. Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyəti. [^15]
+3. Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyəti.[^15]
 4. Azərbaycan Dövlət Su Ehtiyatları Agentliyinin tabeliyində olan qurumlar (“Regional Su Meliorasiya Xidməti” publik hüquqi şəxs və “İri Şəhərlərin Birləşmiş Su Təchizatı Xidməti” publik hüquqi şəxs).[^16]
-5. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan qurumlar (“Aztelekom” Məhdud Məsuliyyətli Cəmiyyəti, Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos), “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti, “AzInTelekom” Məhdud Məsuliyyətli Cəmiyyəti və “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti).
+5. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan qurumlar (“Aztelekom” Məhdud Məsuliyyətli Cəmiyyəti, Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos), “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti, “AzInTelekom” Məhdud Məsuliyyətli Cəmiyyəti və “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti).[^17]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 20 iyul tarixli 300 nömrəli qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi
-QAYDASI[^17]
+QAYDASI[^18]
 İri dövlət şirkətlərinin gəlirlər və xərclər smetaları bu Qaydaya əlavə olunmuş formaya uyğun tərtib olunmaqla, “Əməliyyat fəaliyyətindən pul vəsaitlərinin hərəkəti”, “Maliyyələşdirmə fəaliyyətindən pul vəsaitlərinin hərəkəti”, “İnvestisiya fəaliyyətindən pul vəsaitlərinin hərəkəti”, “Digər əməliyyatlar üzrə pul vəsaitlərinin hərəkəti”, “Hesabat ilinin əvvəlinə kreditor borclar”, “Hesabat ilinin əvvəlinə debitor borclar” və “Hesabat ilinin əvvəlinə əsas vəsaitlərin (fondların) və qeyri-maddi aktivlərin balans dəyəri” hissələrindən ibarətdir.
 a). “Hesabat ilinin əvvəlinə pul vəsaitlərinin qalığı” bəndində hesabat ilinin əvvəlinə pul vəsaitlərinin qalığı göstərilir.
 “I. Əməliyyat fəaliyyətindən pul vəsaitlərinin hərəkəti” bölməsi
@@ -56,9 +55,9 @@ a). “Hesabat ilinin əvvəlinə pul vəsaitlərinin qalığı” bəndində he
 1.4. “Cəmi xərclər, o cümlədən” bəndində hesabat dövründə əməliyyat fəaliyyəti ilə əlaqədar xərclər (əlavə dəyər vergisi və aksiz daxil olmaqla) əks etdirilir.
 1.5. “Xammal və materiallara görə xərclər (2.1.)” bəndində xammal, əsas və köməkçi materiallar, yanacaq, alınmış yarımfabrikatlar, komplektləşdirici məmulatlar, ehtiyat hissələri, məhsulların (malların) qablaşdırılması və daşınması üçün istifadə olunan taralar və digər material ehtiyatları əks etdirilir. “2.1.1. Xammala görə” yarımbəndində xammal xərcləri, “2.1.1.1. Texnoloji məqsədlər üçün xammala görə” yarımbəndində isə texnoloji məqsədlər üçün xammal xərcləri əks etdirilir. Burada iri dövlət şirkətləri tərəfindən fəaliyyətlərindən asılı olaraq xammal kimi istifadə edilən təbii qaz, mazut, elektrik enerjisi, su və s. ödəmələr göstərilir. Yanacaq və sürtkü materiallarına görə xərclər “2.1.1.2. Yanacaq və sürtkü materiallarına görə” yarımbəndində əks etdirilir.
 Material ehtiyatlarına görə xammallar “2.1.2. Material ehtiyatlarına görə” yarımbəndində əks etdirilir.
-1.6. “Əməkhaqqı və ona bərabər tutulan ödənişlər (2.2.)” bəndində əməkhaqqı və ona bərabər tutulan ödənişlərin bütün növləri üzrə xərclər göstərilir. İşçilərin əməkhaqqı və s. pul ödənişləri, əməkhaqqı üzrə digər ödənişlər, fiziki şəxslərdən gəlir vergisi, işçilərin məcburi dövlət sosial sığorta haqları və işçilərin işsizlikdən sığorta haqları müvafiq olaraq 2.2.1-2.2.5-ci yarımbəndlərdə öz əksini tapır. [^18]
-1.7. “Əməkhaqqı fondundan məcburi ödənişlər (2.3.)” bəndində əmək ödənişinə (gəlirə) nisbətdə faizlə müəyyən edilən və sığortaedənin vəsaiti hesabına ödənilən məcburi dövlət sosial sığorta haqqı və işsizlikdən sığorta haqqı xərcləri əks etdirilir.[^19]
-1.7-1. “Hesablanmış əməyin ödənişi fondundan işsizlikdən sığorta haqqı (2.3.2.)” bəndində “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada sığortaedən tərəfindən sığortaçıya ödənilməli olan sığorta haqqı üzrə xərclər əks etdirilir. [^20]
+1.6. “Əməkhaqqı və ona bərabər tutulan ödənişlər (2.2.)” bəndində əməkhaqqı və ona bərabər tutulan ödənişlərin bütün növləri üzrə xərclər göstərilir. İşçilərin əməkhaqqı və s. pul ödənişləri, əməkhaqqı üzrə digər ödənişlər, fiziki şəxslərdən gəlir vergisi, işçilərin məcburi dövlət sosial sığorta haqları və işçilərin işsizlikdən sığorta haqları müvafiq olaraq 2.2.1-2.2.5-ci yarımbəndlərdə öz əksini tapır. [^19]
+1.7. “Əməkhaqqı fondundan məcburi ödənişlər (2.3.)” bəndində əmək ödənişinə (gəlirə) nisbətdə faizlə müəyyən edilən və sığortaedənin vəsaiti hesabına ödənilən məcburi dövlət sosial sığorta haqqı və işsizlikdən sığorta haqqı xərcləri əks etdirilir.[^20]
+1.7-1. “Hesablanmış əməyin ödənişi fondundan işsizlikdən sığorta haqqı (2.3.2.)” bəndində “İşsizlikdən sığorta haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş qaydada sığortaedən tərəfindən sığortaçıya ödənilməli olan sığorta haqqı üzrə xərclər əks etdirilir.[^21]
 1.8. “Rabitə xərcləri (2.4.)” bəndində rabitə xərcləri, o cümlədən operatorlararası rabitə hesablaşmaları əks etdirilir.
 1.9. “Nəqliyyat xərcləri (2.5.)” bəndində cəlb olunmuş nəqliyyatlara görə xərclər əks etdirilir. Burada hava, dəniz, avtomobil, boru və s. vasitələrlə bağlı nəqliyyat xərcləri ayrıca “2.5.1. Su nəqliyyatına görə”, “2.5.2. Hava nəqliyyatına görə”, “2.5.3. Dəmir yolu nəqliyyatına görə”, “2.5.4. Boru kəməri nəqliyyatına görə” və “2.5.5. Digər nəqliyyatlara görə” yarımbəndlərində əks etdirilir.
 1.10. “Cəmi kommunal xərclər, o cümlədən (2.6.)” bəndində yalnız kommunal məqsədlər üçün sərf edilmiş xərclər göstərilir. Burada suya, elektrik enerjisinə, təbii qaza, istilik enerjisinə və digər kommunal xidmətlərə görə xərclər ayrıca “2.6.1. Suya, kanalizasiya və tullantı sularının axıdılmasına görə”, “2.6.2. Elektrik enerjisinə görə”, “2.6.3. Təbii qaza görə”, “2.6.4. İstilik enerjisinə görə” və “2.6.5. Digər kommunal xidmətlərə görə” yarımbəndlərində əks etdirilir.
@@ -148,8 +147,8 @@ I. Əməliyyat fəaliyyətindən pul vəsaitlərinin hərəkəti
 2.2.2. | əməkhaqqı üzrə digər ödənişlər
 2.2.3. | fiziki şəxslərdən gəlir vergisi
 2.2.4. | işçilərin məcburi dövlət sosial sığorta haqqı (3%)
-2.2.5.[^21] | işçilərin əmək haqqından işsizlikdən sığorta haqqı (0,5 %)
-2.3. [^22] | Əməkhaqqı fondundan məcburi ödənişlər
+2.2.5.[^22] | işçilərin əmək haqqından işsizlikdən sığorta haqqı (0,5 %)
+2.3. [^23] | Əməkhaqqı fondundan məcburi ödənişlər
 2.3.1. | əməkhaqqı fondundan məcburi dövlət sosial sığorta haqqı (22 %);
 2.3.2. | hesablanmış əməyin ödənişi fondundan işsizlikdən sığorta haqqı (0,5 %)
 2.4. | Rabitə xərcləri
@@ -241,7 +240,7 @@ e). Pul vəsaitlərinin saldosu (sətir b + sətir c + sətir d+ sətir7)
 2. | Hesabat ilinin əvvəlinə debitor borclar |  |  |  | x | x | x | x
 3. | Hesabat ilinin əvvəlinə əsas vəsaitlərin (fondların) və qeyri-maddi aktivlərin balans dəyəri |  |  |  | x | x | x | x
 * Hər bir iri dövlət şirkəti tərəfindən fəaliyyətinin xüsusiyyətləri nəzərə alınmaqla, daxilolmaların növlərinə müvafiq bölünməlidir.
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 27 mart tarixli 119 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə[^23]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 27 mart tarixli 119 nömrəli Qərarı ilə təsdiq edilmişdir. 3 nömrəli əlavə[^24]
 İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının illik icrası üzrə monitorinqin aparılması
 QAYDASI
 1. Ümumi müddəalar
@@ -282,7 +281,8 @@ QAYDASI
 8. 20 fevral 2024-cü il tarixli 93 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 fevral 2024-cü il, “Xalq” qəzeti, 25 fevral 2024-cü il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 225)
 9. 23 fevral 2024-cü il tarixli 97 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 27 fevral 2025-ci il, № 44, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 229)
 10. 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 303)
-11. 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70)
+11. 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 aprel 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 4, I kitab, maddə 384)
+12. 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 sentyabr 2025-ci il, “Xalq” qəzeti, 11 sentyabr 2025-ci il, № 193, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 854)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissədə “Fazil Məmmədov” sözləri “Mikayıl Cabbarov” sözləri ilə əvəz edilmişdir.
@@ -344,7 +344,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     11. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan qurumlar (“Azərkosmos” Açıq Səhmdar Cəmiyyəti, “Aztelekom” Məhdud Məsuliyyətli Cəmiyyəti, Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos), “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti və “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyəti).
 [^15]: 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Gəlirlər və xərclər smetaları hazırlanmalı, təsdiq edilməli və icrası üzrə monitorinq aparılmalı olan iri dövlət şirkətlərinin Siyahısı”nın 3-cü hissəsi ləğv edilmişdir.
 [^16]: 1 aprel 2025-ci il tarixli 95 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Gəlirlər və xərclər smetaları hazırlanmalı, təsdiq edilməli və icrası üzrə monitorinq aparılmalı olan iri dövlət şirkətlərinin siyahısı”nın 4-cü hissəsi ləğv edilmişdir.
-[^17]: 20 iyul 2017-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası” yeni redaksiyada təsdiq edilmişdir.
+[^17]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə edilmiş 1 nömrəli əlavə - “Gəlirlər və xərclər smetaları hazırlanmalı, təsdiq edilməli və icrası üzrə monitorinq aparılmalı olan iri dövlət şirkətlərinin Siyahısı”nın 5-ci hissəsi ləğv edilmişdir.
+[^18]: 20 iyul 2017-ci il tarixli 300 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası” yeni redaksiyada təsdiq edilmişdir.
     əvvəlki redaksiyada deyilirdi:
      | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 2 nömrəli əlavə
     İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi
@@ -406,16 +407,16 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     gəlirlər və xərclər smetasının tərtibi və icrasına dair hesabat forması
     (mln. manatla) / Sıra №-si Gəlir və xərc maddələrinin məzmunu Keçən il fakt Cari il gözlənilən Növbəti il proqnoz O cümlədən / I rüb II rüb III rüb IV rüb / 1 2 3 4 5 6 7 8 9 / 1. GƏLİRLƏR və DAXİLOLMALAR, o cümlədən: / 1.1. Təqdim edilmiş malların, görülmüş işlərin və göstərilmiş xidmətlərin həcmi / 1.2. Malların təqdim edilməsindən, işlərin görülməsindən və xidmətlərin göstərilməsindən əldə olunan pul vəsaitləri* / 1.2.1. / 1.2.2. / 1.2.3. / 1.2.4. / 1.2.5. / 1.3. Sair daxilolmalar / 1.4. Dövlət büdcəsindən ayrılan vəsaitlər / 1.4.1. subsidiyalar / 1.4.2. dövlət əsaslı vəsait qoyuluşu / 1.4.3. digər ayırmalar / 1.5. Kreditlər / 1.5.1. dövlət zəmanəti ilə alınmış kreditlər / 1.5.2. digər kreditlər / 2. XƏRC İSTİQAMƏTLƏRİ, o cümlədən: / 2.1. Büdcə ödənişləri / 2.1.1. mənfəət vergisi / 2.1.2. əlavə dəyər vergisi / 2.1.3. aksiz / 2.1.4. mədən vergisi / 2.1.5. əmlak vergisi / 2.1.6. torpaq vergisi / 2.1.7. digər vergi və ödənişlər / 2.2. Əməkhaqqı və ona bərabər tutulan ödənişlər / 2.2.1. işçilərin əməkhaqqı / 2.2.2. əməyin ödənişi ilə bağlı sair pul ödənişləri (mükafat, müavinət və s.) / 2.2.3. gəlir vergisi / 2.2.4. məcburi dövlət sosial sığorta haqları / 2.2.5. əməkhaqqı üzrə digər ödənişlər / 2.3. Əməkhaqqı fondundan məcburi dövlət sosial sığorta ayırmalar / 2.4. Xammal və material / 2.4.1. yanacaq, o cümlədən: / 2.4.1.1. dolayı subsidiya hesabına alınan yanacaq / 2.5. Rabitə xərcləri / 2.6. Nəqliyyat xərcləri / 2.7. Kommunal xərclər / 2.7.1. su haqqı / 2.7.2. elektrik enerjisi haqqı / 2.7.3. qaz haqqı / 2.7.4. kanalizasiya və tullantı haqları / 2.7.5. istilik haqqı / 2.8. Ezamiyyə xərcləri / 2.8.1. ölkədaxili ezamiyyətlərlə bağlı xərclər / 2.8.2. xaricə ezamiyyətlərlə bağlı xərclər / 2.9. Reklam xərcləri / 2.10. Mühafizə xərcləri / 2.11. Bank xidməti üzrə xərclər / 2.12. Borca və kreditə görə ödənilmiş əsas məbləğlər, o cümlədən: / 2.12.1. dövlət zəmanəti ilə alınmış kreditlər üzrə / 2.13. Borca və kreditə görə ödənilmiş faizlər, o cümlədən: / 2.13.1. dövlət zəmanəti ilə alınmış kreditlər üzrə / 2.14. Vaxtı keçmiş borca və kreditə görə ödənilmiş faizlər, o cümlədən: / 2.14.1. dövlət zəmanəti ilə alınmış kreditlər üzrə / 2.15. Nümayəndəlik xərcləri / 2.16. Kadr hazırlığı xərcləri / 2.17. Elmi-tədqiqat, layihə-axtarış və təcrübə konstruktor işlərinə çəkilən xərclər, o cümlədən: / 2.17.1. normativ sənədlərin hazırlanması xərci / 2.18. Cari təmir xərcləri / 2.19. Sığorta xərcləri / 2.20. Dividendlərin ödənilməsi, o cümlədən: / 2.20.1. büdcəyə ödənilən dividendlər / 2.21. Kapital və maliyyə qoyuluşları / 2.21.1. tikinti-quraşdırma işləri / 2.21.1.1. əsaslı təmir / 2.21.1.2. yeni bina və qurğuların tikinti və quraşdırma işləri / 2.21.2. əsas vəsaitlərin alınması / 2.21.2.1. avtonəqliyyat vasitələrinin alınmasına / 2.21.2.2. əsas vəsaitlərin əsaslı təmiri / 2.21.3. qeyri-maddi aktivlərin alınmasına / 2.21.4. torpaq sahələrinin alınmasına / 2.21.5. qiymətli kağız və səhmlərin alınmasına, faizli istiqrazlara uzunmüddətli maliyyə qoyuluşları / 2.21.6. digər kapital və maliyyə qoyuluşları / 2.22. Sosial xərclər / 2.22.1. qeyri-istehsal təyinatlı yaşayış evlərinin, təhsil və səhiyyə obyektlərinin tikintisinə / 2.22.2. qeyri-istehsal təyinatlı obyektlərin əsas vəsaitlərinin yeniləşməsinə və əsaslı təmirinə / 2.22.3. xeyriyyəçilik məqsədi ilə ödənişlər / 2.22.4. digər sosial xərclər / 2.23. Digər xərclər**
     İri dövlət şirkətlərinin rəhbərinin imzası:__________________
-[^18]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın 1.6-cı bəndin ikinci cümləsində “və işçilərin məcburi dövlət sosial sığorta haqları müvafiq olaraq 2.2.1-2.2.4-cü” sözləri “, işçilərin məcburi dövlət sosial sığorta haqları və işçilərin işsizlikdən sığorta haqları müvafiq olaraq 2.2.1 -2.2.5-ci” sözləri ilə əvəz edilmişdir.
-[^19]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın 1.7-ci bəndi yeni redaksiyada verilmişdir.
+[^19]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın 1.6-cı bəndin ikinci cümləsində “və işçilərin məcburi dövlət sosial sığorta haqları müvafiq olaraq 2.2.1-2.2.4-cü” sözləri “, işçilərin məcburi dövlət sosial sığorta haqları və işçilərin işsizlikdən sığorta haqları müvafiq olaraq 2.2.1 -2.2.5-ci” sözləri ilə əvəz edilmişdir.
+[^20]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın 1.7-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.7. “Əməkhaqqı fondundan məcburi dövlət sosial sığorta haqqı (2.3.)” bəndində əmək ödənişinə (gəlirə) nisbətdə faizlə müəyyən edilən və sığortaedənin vəsaiti hesabına ödənilən məcburi dövlət sosial sığorta haqqı üzrə xərclər əks etdirilir.
-[^20]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”na yeni məzmunda 1.7-1-ci bənd əlavə edilmişdir.
-[^21]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın əlavəsinin cədvəl hissəsinə yeni məzmunda 2.2.5-ci yarımbənd əlavə edilmişdir.
-[^22]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın əlavəsinin cədvəl hissəsinin 2.3-cü bəndi yeni redaksiyada verilmişdir.
+[^21]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”na yeni məzmunda 1.7-1-ci bənd əlavə edilmişdir.
+[^22]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın əlavəsinin cədvəl hissəsinə yeni məzmunda 2.2.5-ci yarımbənd əlavə edilmişdir.
+[^23]: 5 iyul 2018-ci il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının tərtibi Qaydası”nın əlavəsinin cədvəl hissəsinin 2.3-cü bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.3. | Əməkhaqqı fondundan məcburi dövlət sosial sığorta haqqı (22%)
-[^23]: 27 mart 2019-cu il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının icrası üzrə monitorinqin aparılması Qaydası” yeni redaksiyada təsdiq edilmişdir.
+[^24]: 27 mart 2019-cu il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının icrası üzrə monitorinqin aparılması Qaydası” yeni redaksiyada təsdiq edilmişdir.
     Əvvəlki redaksiyada deyilirdi:
      | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 534 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR 3 nömrəli əlavə
     İri dövlət şirkətlərinin gəlirlər və xərclər smetalarının icrası üzrə monitorinqin aparılması
