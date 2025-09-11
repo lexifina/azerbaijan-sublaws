@@ -80,7 +80,10 @@ QAYDASI
 4.1.2. il ərzində oktyabrın 1-dək yeni yaradılan siyasi partiya üçün birinci hesabat dövrü onların qanunvericiliklə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı tarixdən dekabrın 31-i də daxil olmaqla;
 4.1.3. oktyabrın 1-dən sonra yeni yaradılmış siyasi partiya üçün isə birinci hesabat dövrü onların qanunla müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı tarixdən növbəti ilin dekabrın 31-i də daxil olmaqla.
 5. Maliyyə hesabatının təqdim edilməsi qaydası
-5.1. Siyasi partiyanın illik maliyyə hesabatı “Auditor xidməti haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun əldə edilmiş auditor rəyi ilə birlikdə hər il aprelin 1-dən gec olmayaraq, Mərkəzi Seçki Komissiyasına təqdim edilməlidir. Maliyyə hesabatı siyasi partiyanın rəhbəri (siyasi partiyanın sədri, siyasi partiyada sədr vəzifəsi olmadığı halda, partiyanın qurultayarası kollegial idarəetmə orqanının rəhbəri) və baş mühasibi tərəfindən imzalanır və siyasi partiyanın möhürü ilə təsdiq edilir.
+5.1. Siyasi partiyalar tərəfindən maliyyə hesabatı hər il aprelin 1-dən gec olmayaraq, aşağıdakı qaydada Mərkəzi Seçki Komissiyasına təqdim edilməlidir:[^1]
+5.1.1. hesabat dövrü ərzində maliyyə fəaliyyəti olan siyasi partiya “Auditor xidməti haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun əldə edilmiş auditor rəyi ilə birlikdə maliyyə vəziyyəti haqqında hesabatı, maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabatı və əhəmiyyətli uçot siyasəti və izahlı qeydləri;
+5.1.2. hesabat dövrü ərzində maliyyə fəaliyyəti olmayan siyasi partiya yalnız maliyyə vəziyyəti haqqında hesabat üzrə mövcud qalıqların istifadəsinin və maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat üzrə dəyişikliyin olmaması barədə arayışı (3 nömrəli əlavə).
+5.1-1. Maliyyə hesabatı və bu Qaydanın 5.1.2-ci yarımbəndində göstərilən arayış siyasi partiyanın rəhbəri (siyasi partiyanın sədri, siyasi partiyada sədr vəzifəsi olmadığı halda, partiyanın qurultayarası kollegial idarəetmə orqanının rəhbəri) və baş mühasibi tərəfindən imzalanır və siyasi partiyanın möhürü ilə təsdiq edilir.[^2]
 5.2. Maliyyə hesabatlarında heç bir pozuntu və qaralamalara yol verilməməli, düzəlişlər edildiyi hallarda isə müvafiq əsaslandırıcı qeydlər edilməli və düzəlişin tarixi göstərilməklə maliyyə hesabatlarını imzalayan şəxs (rəhbər və baş mühasib) tərəfindən təsdiq edilməlidir.
 5.3. Siyasi partiya illik maliyyə hesabatını auditor rəyi ilə birlikdə mediada dərc etdirir. Mərkəzi Seçki Komissiyası siyasi partiyanın illik maliyyə hesabatını özünün rəsmi internet səhifəsində yerləşdirir.
 5.4. İl ərzində yeni yaradılan siyasi partiya tərəfindən maliyyə hesabatının təqdim edilməsi bu Qaydanın 4.1.2-ci və 4.1.3-cü yarımbəndlərinin tələbləri nəzərə alınmaqla həyata keçirilir.
@@ -135,7 +138,7 @@ Baş mühasib | _______________________________________ |  | _________________
 M.Y.
  |  |  | “____” ____________ 20 ____il
  |  |  | “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”na 2 nömrəli əlavə
- | Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat[^1] 31 dekabr 20 _______ il tarixinə
+Maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat[^3] 31 dekabr 20 _______ il tarixinə
  |  |  |  |  | 2 nömrəli Forma
 VÖEN | /
 Siyasi partiyanın adı_________________________________________________________________
@@ -168,8 +171,31 @@ Baş mühasib | ______________________________________ |  | _________________
  | (soyadı, adı və atasının adı) |  | (imza)
 M.Y.
  |  |  | “____” ____________ 20 ____il
+ | “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”na 3 nömrəli əlavə
+Maliyyə vəziyyəti haqqında hesabat üzrə mövcud qalıqların istifadəsinin və maliyyə-təsərrüfat fəaliyyətinin nəticələri haqqında hesabat üzrə dəyişikliyin olmaması barədə ARAYIŞ
+31 dekabr 20 _______ il tarixinə
+3 nömrəli Forma
+VÖEN
+Siyasi partiyanın adı ___________________________________________________________
+_____________________________________________________________________________
+Qərargahının yerləşdiyi yer (hüquqi ünvanı) ________________________________________
+____________________________________________________________________________
+_____________________________________________________________________________
+Hesabat dövrü ərzində siyasi partiyanın maliyyə fəaliyyəti olmadıqda, göstərilən şərtlərə tam əməl olunması təsdiqlənir: / 1. Hesabat dövrü ərzində uzunmüddətli və qısamüddətli aktivlər (o cümlədən torpaq, tikili və avadanlıqlar, nəqliyyat vasitələri, qeyri-maddi aktivlər, daşınmaz əmlaka investisiyalar, ehtiyatlar, pul vəsaitləri və onların ekvivalentləri) ödənişli, əvəzsiz və ya dəyəri növbəti illərdə ödənilməsi tələb olunan (kreditlə) qaydada əldə edilməmiş və (və ya) verilməmişdir / 2. Dəyərinin növbəti illərdə ödənilməsi tələb olunan və ya əvəzsiz olaraq digər hüquqi və ya fiziki şəxslərlə tədbirlər təşkil edilməmiş, işlər görülməmiş, habelə digər hüquqi və ya fiziki şəxslər tərəfindən təşkil edilmiş tədbirlər, görülmüş işlər və göstərilmiş xidmətlər qəbul edilməmişdir / 3. Hesabat dövrü ərzində əməkhaqqı, dövlət büdcəsinə vergilər, büdcədənkənar dövlət fondlarına məcburi dövlət sosial sığorta haqları, işsizlikdən sığorta haqları, icbari tibbi sığorta fonduna icbari tibbi sığorta haqları hesablanmamışdır Qeyd. Hesabat dövrü ərzində maliyyə fəaliyyəti olmayan siyasi partiya fəaliyyətini müvəqqəti dayandırdıqda, onun fəaliyyətinin dayandırıldığı dövr qeyd edilir.
+“____” __________ tarixdən “____” __________ tarixədək
+Rəhbər | ____________________________________ | ________________
+ | (soyadı, adı və atasının adı) | (imza)
+Baş mühasib | ____________________________________ | ________________
+ | (soyadı, adı və atasının adı) | (imza)
+M.Y.
+“____”____________ 20___
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 14 sentyabr 2024-cü il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 16 sentyabr 2024-cü il, “Xalq” qəzeti, 20 sentyabr 2024-cü il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1086)
+2. 9 sentyabr 2025-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 847)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 14 sentyabr 2024-cü il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”na 2 nömrəli əlavə - “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın adında “Maliyyə” sözü “Maliyyə-təsərrüfat” sözləri ilə əvəz edilmişdir.
+[^1]: 9 sentyabr 2025-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”nın 5.1-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    5.1. Siyasi partiyanın illik maliyyə hesabatı “Auditor xidməti haqqında” Azərbaycan Respublikası Qanununun tələblərinə uyğun əldə edilmiş auditor rəyi ilə birlikdə hər il aprelin 1-dən gec olmayaraq, Mərkəzi Seçki Komissiyasına təqdim edilməlidir. Maliyyə hesabatı siyasi partiyanın rəhbəri (siyasi partiyanın sədri, siyasi partiyada sədr vəzifəsi olmadığı halda, partiyanın qurultayarası kollegial idarəetmə orqanının rəhbəri) və baş mühasibi tərəfindən imzalanır və siyasi partiyanın möhürü ilə təsdiq edilir.
+[^2]: 9 sentyabr 2025-ci il tarixli 247 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”na yeni məzmunda 5.1-1-ci bənd əlavə edilmişdir.
+[^3]: 14 sentyabr 2024-cü il tarixli 423 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Siyasi partiyanın maliyyə hesabatının forması, məzmunu və təqdim edilməsi qaydası”na 2 nömrəli əlavə - “Maliyyə fəaliyyətinin nəticələri haqqında hesabat”ın adında “Maliyyə” sözü “Maliyyə-təsərrüfat” sözləri ilə əvəz edilmişdir.
