@@ -64,7 +64,7 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 2.4.1.3. | uğurlu nəticənin əldə edilməsi məqsədi ilə valideynlərlə və ya digər qanuni nümayəndələrlə psixoloji konsultasiya işinin aparılması[^5] | Fərdi Reabilitasiya Proqramına əsasən
 2.4.2. Sosial-pedaqoji xidmətlər
 2.4.2.1. | uşağın mövcud potensialına və maraqlarına uyğun olaraq fiziki və əqli qabiliyyətinin inkişafı ilə bağlı tədbirlərin həyata keçirilməsi | Fərdi Reabilitasiya Proqramına əsasən
-2.4.2.2. | dərsdən sonrakı asudə vaxtının səmərəli təºkili | Fərdi Reabilitasiya Proqramına əsasən
+2.4.2.2. | dərsdən sonrakı asudə vaxtının səmərəli təşkili | Fərdi Reabilitasiya Proqramına əsasən
 2.4.2.3. | uşağın dünyagörüşünün geniləndirilməsinə, ünsiyyət qabiliyyətinin artırılmasına, yaradıcılıq fəaliyyətinin inkişaf etdirilməsinə yönəlmiş tədbirlərin təşkili, mədəni-kütləvi tədbirlərdə (ekskursiya, teatr, sərgi, konsert, yubileylər və digər) uşağın iştirakının təmin edilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.4.2.4. | uşağı müxtəlif peşələr və onların xüsusiyyətləri haqqında məlumatlandırmaqla, onun peşə meyillərinin aşkar edilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.4.2.5. | uşağın əmək, özünəqulluq, məişətdə və ictimai yerlərdə davranış, özünənəzarət, ünsiyyət və həyat fəaliyyətinin digər sahələrində bacarıqlarının artırılması | Fərdi Reabilitasiya Proqramına əsasən
@@ -120,20 +120,20 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 3.1.1.1. | diyetik yeməklər də daxil olmaqla, isti yeməklərlə təmin edilməsi | xidmət müddətində
 3.1.1.2. | yaşayış sahəsinin təmizlənməsi | xidmət müddətində
 3.1.1.3. | mədəni-asudə vaxtın təşkilinə kömək göstərilməsi, kitablar, dövrü mətbuat, stolüstü və digər oyunlarla təmin edilməsi | xidmət müddətində
-3.1.1.4. | yumşaq inventarlarla (paltar, ayaqqabı, yataq əşyaları və s.) təmin edilməsi | xidmət müddətində
+3.1.1.4. | geyim, ayaqqabı və yumşaq inventarlarla təmin edilməsi[^9] | xidmət müddətində
 3.1.2. Tibbi-sosial xidmətlər
 3.1.2.1. | ilkin tibbi yardımın göstərilməsi və dərman preparatlarının verilməsi | xidmət müddətində
 3.1.2.2. | sanitariya-gigiyena tələblərinin yerinə yetirilməsinin təmin edilməsi | xidmət müddətində
 3.1.2.3. | tibbi-sosial ekspertizanın keçirilməsinin təşkil edilməsi | xidmət müddətində
 3.1.3. Sosial-iqtisadi xidmətlər
-3.1.3.1. | peşə-əmək reabilitasiyasının həyata keçirilməsi[^9] | Fərdi Reabilitasiya Proqramına əsasən
+3.1.3.1. | peşə-əmək reabilitasiyasının həyata keçirilməsi[^10] | Fərdi Reabilitasiya Proqramına əsasən
 3.1.4. Sosial-hüquqi xidmətlər
 3.1.4.1. | hüquqi-məsləhət yardımları | Fərdi Reabilitasiya Proqramına əsasən
 3.2. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslər üçün
 3.2.1. Sosial-məişət xidmətləri
 3.2.1.1. | diyetik yeməklər də daxil olmaqla, isti yeməklərlə təmin edilməsi | xidmət müddətində
 3.2.1.2. | yaşayış sahəsinin təmizlənməsi | xidmət müddətində
-3.2.1.3. | yumşaq inventarlarla (paltar, ayaqqabı, yataq əşyaları və s.) təmin edilməsi | xidmət müddətində
+3.2.1.3. | geyim, ayaqqabı və yumşaq inventarlarla təmin edilməsi | xidmət müddətində
 3.2.2. Sosial-psixoloji xidmətlər
 3.2.2.1. | uşaqların ehtiyaclarının, psixoloji və emosional vəziyyətinin ilkin qiymətləndirilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.2.2.2. | yaradıcılıq, intellektual və fiziki imkanlarına, eləcə də yaş xüsusiyyətlərinə uyğun olaraq psixoloji yardımın göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
@@ -141,13 +141,13 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 3.2.3.1. | uşaqların gündəlik həyatda lazım olan vərdiş və bacarıqlarının, böyük və kiçik motorika, ünsiyyət və koqnitiv bacarıqlarının inkişaf etdirilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.2.3.2. | uşaqların sağlamlıq və əqli imkanlarına uyğun olaraq, ilkin biliklərə yiyələnməsinə, təhsil almasına və ya peşəyə yiyələnməsinə köməklik göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.2.4. Tibbi-sosial xidmətlər
-3.2.4.1. | tibbi reabilitasiya tədbirlərinin yerinə yetirilməsi[^10] | Fərdi Reabilitasiya Proqramına əsasən
+3.2.4.1. | tibbi reabilitasiya tədbirlərinin yerinə yetirilməsi[^11] | Fərdi Reabilitasiya Proqramına əsasən
 3.2.4.2. | ilkin tibbi yardımın göstərilməsi və dərman preparatlarının verilməsi | xidmət müddətində
 3.3. Valideynlərini itirmiş və valideyn himayəsindən məhrum olmuş uşaqlar üçün
 3.3.1. Sosial-məişət xidmətləri
 3.3.1.1. | diyetik yeməklər də daxil olmaqla, isti yeməklərlə təmin edilməsi | xidmət müddətində
 3.3.1.2. | yaşayış sahəsinin təmizlənməsi | xidmət müddətində
-3.3.1.3. | yumşaq inventarlarla (paltar, ayaqqabı, yataq əşyaları və s.) təmin edilməsi | xidmət müddətində
+3.3.1.3. | geyim, ayaqqabı və yumşaq inventarlarla təmin edilməsi | xidmət müddətində
 3.3.2. Sosial-psixoloji xidmətlər
 3.3.2.1. | uşağın intellektual səviyyəsinin və psixososial vəziyyətinin ilkin qiymətləndirilməsi | Fərdi Reabilitasiya Proqramına əsasən
 3.3.2.2. | yaradıcılıq, intellektual və fiziki imkanlarına, eləcə də yaş xüsusiyyətlərinə uyğun olaraq psixoloji yardımın göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
@@ -169,6 +169,7 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 3. 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 may 2019-cu il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 951)
 4. 21 sentyabr 2022-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 sentyabr 2022-ci il, “Xalq” qəzeti, 27 sentyabr 2022-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1100)
 5. 23 iyul 2024-cü il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 916)
+6. 11 sentyabr 2025-ci il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 1.1.2.1-ci yarımbəndində “əlillərin” sözü “əlilliyi olan şəxslərin” sözləri ilə əvəz edilmişdir.
@@ -181,5 +182,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     sənədlərin bərpası, boşanma, alimentin alınması, əmlak məsələləri, uşaqlarla bağlı və digər sənədlərin hazırlanmasında köməklik göstərilməsi
 [^8]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.9.1.3-cü yarımbəndində “sosial adaptasiyasına” sözləri “sosial bacarıqlarının inkişafına” sözləri ilə əvəz edilmişdir.
-[^9]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.3.1-ci yarımbəndində “peşə” sözü “peşə-əmək” sözləri ilə əvəz edilmişdir.
-[^10]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.2.4.1-ci yarımbəndində “tibbi-sosial xarakterli” sözləri “tibbi” sözü ilə əvəz edilmişdir.
+[^9]: 11 sentyabr 2025-ci il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.1.4-cü, 3.2.1.3-cü və 3.3.1.3-cü yarımbəndlərində “yumşaq inventarlarla (paltar, ayaqqabı, yataq əşyaları və s.)” sözləri “geyim, ayaqqabı və yumşaq inventarlarla” sözləri ilə əvəz edilmişdir.
+[^10]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.1.3.1-ci yarımbəndində “peşə” sözü “peşə-əmək” sözləri ilə əvəz edilmişdir.
+[^11]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 3.2.4.1-ci yarımbəndində “tibbi-sosial xarakterli” sözləri “tibbi” sözü ilə əvəz edilmişdir.
