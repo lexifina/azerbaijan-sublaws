@@ -19,7 +19,7 @@ Bu Siyahının qeyd hissəsində nəzərdə tutulmuş hallar istisna olmaqla fiz
 7) əsas məşğuliyyəti kənd təsərrüfatı olan borclu fiziki şəxs və onun ailəsi üçün yeni məhsul yetişdirilənədək zəruri olan azuqəyə, digər borclular üçün isə bir aylıq dolanışıq azuqəsinə;
 8) xörək hazırlamaq və ailənin yaşayış mənzilini qızdırmaq üçün mühüm əhəmiyyəti olmayan qızdırıcı soba və mövsüm ərzində lazım olan yanacağa;
 9) borclunun peşə fəaliyyətinin davam etdirilməsi üçün zəruri olan avadanlıq, o cümlədən ixtisas üzrə kitablar və vəsaitlərə;
-10) əlilliyi olan şəxslərin hərəkəti üçün xüsusi nəqliyyat vasitələrinə;[^2]
+10) əlilliyi olan şəxslərin hərəkəti üçün minik avtomobillərinə;[^2]
 11) əsas dolanacaq mənbəyi ov olan şəxslərin odlu silah, döyüş sursatı və digər ov alətlərinə;
 12) borclu və onun ailə üzvlərinin qazandıqları beynəlxalq və başqa prizlərə;
 13) borclu və onun ailə üzvləri üçün lazım olan aşağıdakı ev avadanlıqları, əşyalar və paltarlara:
@@ -33,9 +33,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 2. 12 noyabr 2010-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 11, maddə 1040)
 3. 8 dekabr 2017-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 dekabr 2017-ci il, № 274, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2017-ci il, №12, II kitab, maddə 2492)
 4. 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 mart 2019-cu il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 3, maddə 516)
+5. 10 sentyabr 2025-ci il tarixli 257 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 857)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 12 noyabr 2010-cu il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə preambulasında "Məhkəmə qərarlarının icrası" sözləri "İcra" sözü ilə əvəz edilmişdir.
 [^2]: 20 avqust 2008-ci il tarixli 192 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə “Fiziki şəxs barəsində icra sənədi icra olunarkən tələbin yönəldilməsinə yol verilməyən əmlak növlərinin dəqiq Siyahısı”nın 10-cu bəndində “əlillərin” sözündən sonra “və ya sağlamlıq imkanları məhdud uşaqların” sözləri əlavə edilmişdir.
     7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fiziki şəxs barəsində icra sənədi icra olunarkən tələbin yönəldilməsinə yol verilməyən əmlak növlərinin dəqiq Siyahısı”nın 10-cu hissəsində “əlillərin və ya sağlamlıq imkanları məhdud uşaqların” sözləri “əlilliyi olan şəxslərin” sözləri ilə əvəz edilmişdir.
+    10 sentyabr 2025-ci il tarixli 257 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fiziki şəxs barəsində icra sənədi icra olunarkən tələbin yönəldilməsinə yol verilməyən əmlak növlərinin dəqiq Siyahısı”nın 10-cu hissəsində “xüsusi nəqliyyat vasitələrinə” sözləri “minik avtomobillərinə” sözləri ilə əvəz edilmişdir.
 [^3]: 8 dekabr 2017-ci il tarixli 544 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fiziki şəxs barəsində icra sənədi icra olunarkən tələbin yönəldilməsinə yol verilməyən əmlak növlərinin dəqiq Siyahısı”nın “Qeyd”ində “girov və ipoteka ilə” sözləri “ipoteka ilə və qanunla müəyyən edilmiş qaydada daşınar əmlakın yüklülüyünün xüsusi növü ilə” sözləri ilə əvəz edilmişdir.
