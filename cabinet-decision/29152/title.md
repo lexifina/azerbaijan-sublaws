@@ -1,7 +1,7 @@
-"Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası"nın təsdiq edilməsi haqqında
+“Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-"Təhsil haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli, 156 nömrəli Fərmanının 1.18-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası" təsdiq edilsin (əlavə olunur).
+“Təhsil haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 5 sentyabr tarixli, 156 nömrəli Fərmanının 1.18-ci bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 21 yanvar 2010-cu il
@@ -11,16 +11,17 @@ Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini ba
 QAYDASI
 1. Ümumi müddəalar[^1]
 1.1. Bu Qayda “Təhsil haqqında” Azərbaycan Respublikası Qanununun 27.3-cü maddəsinə əsasən hazırlanmışdır və təhsilin hər hansı pilləsini və səviyyəsini müxtəlif səbəblərdən başa vurmayan şəxslərə arayışın verilməsi qaydasını tənzimləyir. Arayış təhsilin müvafiq pillələrini və səviyyələrini müxtəlif səbəblərdən başa vurmayan şəxslərin (yetkinlik yaşına çatmadıqda, valideynlərinin və ya digər qanuni nümayəndələrinin) müraciətləri əsasında verilir.
-1.2. Ümumi orta və tam orta təhsil səviyyələri üzrə müvafiq sinfi bitirdikdən sonra təhsilini davam etdirməyən və ya hər hansı dərs ilində dərs məşğələlərində iştirak etmədiyi üçün fənn (fənlər) üzrə biliyi qiymətləndirilməyən və ya buraxılış imtahanında iştirak etməyən, yaxud tam orta təhsil səviyyəsində fənn (fənlər) üzrə illik qiyməti “2” olduğu üçün yekun attestasiyaya buraxılmayan şəxslər ümumi təhsil pilləsini başa vurmamış hesab edilirlər.[^2]
-1.3. Müvafiq kursu bitirdikdən sonra təhsilini davam etdirməyən və ya hər hansı dərs ilində dərs məşğələlərində iştirak etmədiyi üçün ümumtəhsil fənni (fənləri) üzrə biliyi qiymətləndirilməyən, habelə tədris planında nəzərdə tutulmuş fənlər (peşə liseylərində ümumtəhsil fənləri istisna olmaqla) üzrə attestasiyadan və yaxud yekun attestasiyadan keçməyən, habelə istehsalat təcrübəsi və təlimlərdə iştirak etməyən şəxslər peşə təhsilini başa vurmamış hesab edilirlər.[^3]
+1.1-1. Arayışda göstərilən məlumatlar Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilə (əldə edilə) bilər. Arayışda göstərilən məlumatların Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilməsi arayışın təqdim edilməsinə bərabər tutulur.[^2]
+1.2. Ümumi orta və tam orta təhsil səviyyələri üzrə müvafiq sinfi bitirdikdən sonra təhsilini davam etdirməyən və ya hər hansı dərs ilində dərs məşğələlərində iştirak etmədiyi üçün fənn (fənlər) üzrə biliyi qiymətləndirilməyən və ya buraxılış imtahanında iştirak etməyən, yaxud tam orta təhsil səviyyəsində fənn (fənlər) üzrə illik qiyməti “2” olduğu üçün yekun attestasiyaya buraxılmayan şəxslər ümumi təhsil pilləsini başa vurmamış hesab edilirlər.[^3]
+1.3. Müvafiq kursu bitirdikdən sonra təhsilini davam etdirməyən və ya hər hansı dərs ilində dərs məşğələlərində iştirak etmədiyi üçün ümumtəhsil fənni (fənləri) üzrə biliyi qiymətləndirilməyən, habelə tədris planında nəzərdə tutulmuş fənlər (peşə liseylərində ümumtəhsil fənləri istisna olmaqla) üzrə attestasiyadan və yaxud yekun attestasiyadan keçməyən, habelə istehsalat təcrübəsi və təlimlərdə iştirak etməyən şəxslər peşə təhsilini başa vurmamış hesab edilirlər.[^4]
 1.4. Tədris planında nəzərdə tutulmuş fənn (fənlər) üzrə attestasiyadan və yaxud yekun attestasiyadan keçməyən şəxslər orta ixtisas təhsil pilləsini başa vurmamış hesab edilirlər.
 1.5. Tədris planında nəzərdə tutulmuş fənn (fənlər) üzrə tələb olunan kreditləri qazanmayan və yaxud yekun attestasiyadan keçməyən şəxslər ali təhsilin müvafiq səviyyələrini başa vurmamış hesab edilirlər.
 2. Ali təhsil pilləsinin bakalavr və magistr səviyyələri üzrə müxtəlif səbəblərdən təhsilini başa vurmayan şəxslərə arayışın verilməsi qaydası
 2.1. Ali təhsil pilləsinin səviyyələri üzrə təhsilini başa vurmayan şəxslərə onların müraciətindən sonra 5 gün ərzində bu Qaydanın 1 nömrəli əlavəsində verilmiş formaya uyğun arayış verilir. Arayışda hər bir semestr üzrə tələbənin dinlədiyi fənlər (kreditin qazanılıb-qazanılmadığından asılı olmayaraq) barədə məlumatlar verilir.
 2.2. Arayışlar qoruyucu nişanı olan xüsusi kağızda çap olunur.
-2.3. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən çap etdirilir və ali təhsil müəssisələrinə, həmçinin Azərbaycan Milli Elmlər Akademiyasına (bundan sonra - AMEA) onların müraciəti əsasında verilir. [^4]
-2.4. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyində, ali təhsil müəssisələrində və AMEA-da ciddi hesabat sənədi kimi saxlanılır. [^5]
-2.5. Korlanmış arayışlar blankları ciddi hesabat sənədi kimi ali təhsil müəssisələri və AMEA tərəfindən müvafiq qaydada aktla silinir. [^6]
+2.3. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən çap etdirilir və ali təhsil müəssisələrinə, həmçinin Azərbaycan Milli Elmlər Akademiyasına (bundan sonra - AMEA) onların müraciəti əsasında verilir. [^5]
+2.4. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyində, ali təhsil müəssisələrində və AMEA-da ciddi hesabat sənədi kimi saxlanılır. [^6]
+2.5. Korlanmış arayışlar blankları ciddi hesabat sənədi kimi ali təhsil müəssisələri və AMEA tərəfindən müvafiq qaydada aktla silinir. [^7]
 2.6. Arayışların verilməsi üçün ali təhsil müəssisələrində və AMEA qeydiyyat kitabı açılır. Qeydiyyat kitabına aşağıdakı məlumatlar daxil edilir:
 qeydiyyat nömrəsi;
 arayış verilən şəxsin soyadı, adı, atasının adı;
@@ -43,9 +44,9 @@ arayışın seriyası və nömrəsi;
 arayışın verilmə tarixi;
 arayışı alan şəxsin imzası.
 3.8. Arayışlar əlyazma və ya elektron formada qara şriftlə doldurulur.
-4. Peşə təhsili müəssisələrində müxtəlif səbəblərdən təhsilini başa vurmayan şəxslərə arayışın verilməsi qaydası[^7]
-4.1. Arayış peşə təhsili pilləsini müxtəlif səbəblərdən başa vurmayan şəxslərin (yetkinlik yaşına çatmadıqda valideynlərinin və ya digər qanuni nümayəndələrinin) müraciətləri əsasında verilir.[^8]
-Peşə təhsili müəssisələrində təhsilini başa vurmayan şəxslərə onların müraciətindən sonra 5 gün ərzində bu qaydanın 3 nömrəli əlavəsində verilmiş formaya uyğun arayış verilir.[^9]
+4. Peşə təhsili müəssisələrində müxtəlif səbəblərdən təhsilini başa vurmayan şəxslərə arayışın verilməsi qaydası[^8]
+4.1. Arayış peşə təhsili pilləsini müxtəlif səbəblərdən başa vurmayan şəxslərin (yetkinlik yaşına çatmadıqda valideynlərinin və ya digər qanuni nümayəndələrinin) müraciətləri əsasında verilir.[^9]
+Peşə təhsili müəssisələrində təhsilini başa vurmayan şəxslərə onların müraciətindən sonra 5 gün ərzində bu qaydanın 3 nömrəli əlavəsində verilmiş formaya uyğun arayış verilir.[^10]
 4.2. Arayışda şəxsin dinlədiyi fənlər barədə məlumatlar verilir.
 4.3. Arayışlar qoruyucu nişanı olan xüsusi kağızda çap olunur.
 4.4. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən çap etdirilir və peşə təhsili müəssisələrinə onların müraciəti əsasında verilir.
@@ -74,10 +75,10 @@ arayışı alan şəxsin imzası.
 6. Ali təhsil pilləsinin doktorantura səviyyəsini müxtəlif səbəblərdən başa vurmayan şəxslərə arayışın verilməsi
 6.1. Ali təhsil pilləsinin doktorantura səviyyəsi üzrə təhsilini başa vurmayan şəxslərə onların müraciətlərindən sonra 5 gün ərzində bu Qaydaların 7 nömrəli əlavəsinə uyğun formada arayış verilir. Arayışda doktoranturada təhsil müddətində verilmiş doktorluq imtahanlarının adları və qiymətləri göstərilir. İmtahanlar müxtəlif təşkilatlarda verildikdə, bu barədə cədvəlin sonunda müvafiq qeydlər aparılır.
 6.2. Arayışlar qoruyucu nişanı olan xüsusi kağızda çap olunur.
-6.3. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən çap etdirilir və ali təhsil müəssisələrinə, elmi müəssisə və təşkilatlara onların müraciəti əsasında verilir.[^10]
-6.4. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyində, ali təhsil müəssisələrində, elmi müəssisə və təşkilatlarda ciddi hesabat sənədi kimi saxlanılır.[^11]
-6.5. Korlanmış arayış blankları ciddi hesabat sənədi kimi ali təhsil müəssisəsi və ya elmi müəssisə və təşkilat tərəfindən müvafiq qaydada aktla silinir.[^12]
-6.6. Arayışların verilməsi üçün ali təhsil müəssisəsində, elmi müəssisə və təşkilatda qeydiyyat kitabı açılır. Qeydiyyat kitabına aşağıdakı məlumatlar daxil edilir:[^13]
+6.3. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyi tərəfindən çap etdirilir və ali təhsil müəssisələrinə, elmi müəssisə və təşkilatlara onların müraciəti əsasında verilir.[^11]
+6.4. Arayış blankları Azərbaycan Respublikasının Elm və Təhsil Nazirliyində, ali təhsil müəssisələrində, elmi müəssisə və təşkilatlarda ciddi hesabat sənədi kimi saxlanılır.[^12]
+6.5. Korlanmış arayış blankları ciddi hesabat sənədi kimi ali təhsil müəssisəsi və ya elmi müəssisə və təşkilat tərəfindən müvafiq qaydada aktla silinir.[^13]
+6.6. Arayışların verilməsi üçün ali təhsil müəssisəsində, elmi müəssisə və təşkilatda qeydiyyat kitabı açılır. Qeydiyyat kitabına aşağıdakı məlumatlar daxil edilir:[^14]
 qeydiyyat nömrəsi;
 arayış verilən şəxsin soyadı, adı, atasının adı;
 arayışın seriyası və nömrəsi;
@@ -91,7 +92,7 @@ Verilir ________________________________________________________________________
 (soyadı, adı, atasının adı)
 o, həqiqətən "________" ________________ il tarixindən "________"__________________ il tarixinədək
 ________________________________________________________________________________________
-(ali təhsil müəssisəsinin adı, və ya AMEA, təhsilin səviyyəsi, ixtisas və təhsilalma forması) [^14]
+(ali təhsil müəssisəsinin adı, və ya AMEA, təhsilin səviyyəsi, ixtisas və təhsilalma forması) [^15]
 ________________________________________________________________________________________
 * il tarixindən "________" _____________________ il "________" ______________ tarixinədək*
 ________________________________________________________________________________________
@@ -101,17 +102,17 @@ ____________________________________________________________________ təhsil mü
 (soyadı, adı, atasının adı)
 semestrlər üzrə cədvəldə göstərilən fənləri dinləmişdir.
 ________________________________________________________________________________________
-(ali təhsil müəssisəsindən və ya AMEA-dan xaric olunma səbəbləri göstərilməlidir) [^15]
+(ali təhsil müəssisəsindən və ya AMEA-dan xaric olunma səbəbləri göstərilməlidir) [^16]
 ________________________________________________________________________________________
 (əmrin №-si və tarixi)
 tələbələr sırasından xaric edilmişdir.
 M.Y.
-Rektor və ya AMEA-nın prezidenti _______________[^16]
+Rektor və ya AMEA-nın prezidenti _______________[^17]
 Qeydiyyat №-si ____________
 "_____" ________________ il
 Sıra №-si | Tədris planı üzrə fənnin adı | Kreditin miqdarı | Aldığı ** qiymət (hərf və balla)
 müəyyənləşdirilmiş | qazanılmış
-* Bu hissə tələbə təhsilini digər ali təhsil müəssisəsində və ya AMEA-da başladığı halda doldurulur[^17]
+* Bu hissə tələbə təhsilini digər ali təhsil müəssisəsində və ya AMEA-da başladığı halda doldurulur[^18]
 **Fənn üzrə tələbələrin biliyi aşağıdakı kimi qiymətləndirilir:
 A — "əla" | (91-100)
 B — "çox yaxşı" | (81-90)
@@ -309,7 +310,7 @@ ________________________________________________________________________________
 ondan ötrü ki, o, həqiqətən "_______"_____________________ il tarixindən
 "______" _____________________ tarixinədək ___________________________________
 ________________________________________________________________________________________
-(ali təhsil müəssisəsinin və ya elmi müəssisə və təşkilatın adı, təhsilin səviyyəsi, ixtisas və təhsilalma forması)[^18]
+(ali təhsil müəssisəsinin və ya elmi müəssisə və təşkilatın adı, təhsilin səviyyəsi, ixtisas və təhsilalma forması)[^19]
 ________________________________________________________________________________________
 ________________________________________________________________________________________
 _______________________________________________________________________ təhsil almışdır və
@@ -336,28 +337,31 @@ Qeyd: Hansı sənədlər əsasında hazırlanmışdır.
 5. 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 22 dekabr 2018-ci il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №12, II kitab, maddə 2738)
 6. 3 iyun 2019-cu il tarixli 252 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 5 iyun 2019-cu il, № 122, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, №6, maddə 1141)
 7. 21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 dekabr 2022-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 12, maddə 1552)
+8. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 may 2013-cü il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1-ci hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     1. Ümumi müddəa
     Bu Qayda "Təhsil haqqında" Azərbaycan Respublikasının Qanununa uyğun hazırlanmışdır və ali təhsil pilləsini müxtəlif səbəblərdən başa vurmayan şəxslərə arayışın verilməsi qaydasını tənzimləyir. Həmin arayış ali təhsilin müvafiq səviyyələrini müxtəlif səbəblərdən başa vurmayan şəxslərin (yetkinlik yaşına çatmadıqda, valideynlərinin və ya digər qanuni nümayəndələrinin) müraciətləri əsasında verilir.
-[^2]: 9 dekabr 2016-cı il tarixli 497 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2-ci bəndə “qiymətləndirilməyən və ya” sözlərindən sonra “buraxılış imtahanında iştirak etməyən, yaxud” sözləri əlavə edilmişdir.
+[^2]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”na yeni məzmunda 1.1-1-ci bənd əlavə edilmişdir.
     3 iyun 2019-cu il tarixli 252 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1.2-ci bəndindən “, yaxud tam orta təhsil səviyyəsində fənn (fənlər) üzrə illik qiyməti “2” olduğu üçün yekun attestasiyaya buraxılmayan” sözləri çıxarılmışdır.
-[^3]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1.3-cü bəndində, 4.4-4.7-ci bəndlərində və 3 nömrəli əlavədə hər iki halda “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
-[^4]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 2.3-cü bəndə “ali təhsil müəssisələrinə” sözlərindən sonra “, həmçinin Azərbaycan Milli Elmlər Akademiyasına (bundan sonra - AMEA)” sözləri əlavə edilmişdir.
+[^3]: 9 dekabr 2016-cı il tarixli 497 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1.2-ci bəndə “qiymətləndirilməyən və ya” sözlərindən sonra “buraxılış imtahanında iştirak etməyən, yaxud” sözləri əlavə edilmişdir.
+    3 iyun 2019-cu il tarixli 252 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1.2-ci bəndindən “, yaxud tam orta təhsil səviyyəsində fənn (fənlər) üzrə illik qiyməti “2” olduğu üçün yekun attestasiyaya buraxılmayan” sözləri çıxarılmışdır.
+[^4]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1.3-cü bəndində, 4.4-4.7-ci bəndlərində və 3 nömrəli əlavədə hər iki halda “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+[^5]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 2.3-cü bəndə “ali təhsil müəssisələrinə” sözlərindən sonra “, həmçinin Azərbaycan Milli Elmlər Akademiyasına (bundan sonra - AMEA)” sözləri əlavə edilmişdir.
     21 dekabr 2022-ci il tarixli 448 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 2.3-cü, 2.4-cü, 3.4-cü, 3.5-ci, 4.4-cü, 4.5-ci, 5.3-cü, 5.4-cü, 6.3-cü və 6.4-cü bəndlərində “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
-[^5]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 2.4-cü bənddə “və ali təhsil müəssisələrində” sözləri “, ali təhsil müəssisələrində və AMEA-da” sözləri ilə əvəz edilmişdir.
-[^6]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 2.5-ci və 2.6-cı bəndlərdə ismin müvafiq hallarında “ali təhsil müəssisəsi” sözləri ismin müvafiq hallarında “ali təhsil müəssisələri və AMEA” sözləri ilə əvəz edilmişdir.
-[^7]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 4-cü hissənin adında “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
-[^8]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 4.1-ci bəndinin birinci abzasında “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
-[^9]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 4.1-ci bəndinin ikinci abzasında “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
-[^10]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.3-cü bənddə “(elmi təşkilatlara)” sözləri “, elmi müəssisə və təşkilatlara” sözləri ilə əvəz edilmişdir.
-[^11]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.4-cü bənddə “və elmi təşkilatlarda” sözləri “, elmi müəssisə və təşkilatlarda” sözləri ilə əvəz edilmişdir.
-[^12]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.5-ci bənddə “elmi təşkilat” sözləri “elmi müəssisə və təşkilat” sözləri ilə əvəz edilmişdir.
-[^13]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.6-cı bənddə “və elmi təşkilatda” sözləri “, elmi müəssisə və təşkilatda” sözləri ilə əvəz edilmişdir.
-[^14]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının hər iki halda “ali təhsil müəssisəsinin adı,” sözlərindən sonra “və ya AMEA,” sözləri əlavə edilmişdir.
-[^15]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının “ali təhsil müəssisəsindən” sözlərindən sonra “və ya AMEA-dan” sözləri əlavə edilmişdir.
-[^16]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının “Rektor” sözündən sonra “və ya AMEA-nın prezidenti” sözləri əlavə edilmişdir.
-[^17]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının “ali təhsil müəssisəsində” sözlərindən sonra “və ya AMEA-da” sözləri əlavə edilmişdir.
-[^18]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 7 nömrəli əlavə - “Arayış”da “elmi təşkilatın” sözləri “elmi müəssisə və təşkilatın” sözləri ilə və “elmi təşkilatdan” sözləri “elmi müəssisə və təşkilatdan” sözləri ilə əvəz edilmişdir.
+[^6]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 2.4-cü bənddə “və ali təhsil müəssisələrində” sözləri “, ali təhsil müəssisələrində və AMEA-da” sözləri ilə əvəz edilmişdir.
+[^7]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 2.5-ci və 2.6-cı bəndlərdə ismin müvafiq hallarında “ali təhsil müəssisəsi” sözləri ismin müvafiq hallarında “ali təhsil müəssisələri və AMEA” sözləri ilə əvəz edilmişdir.
+[^8]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 4-cü hissənin adında “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
+[^9]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 4.1-ci bəndinin birinci abzasında “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.
+[^10]: 19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 4.1-ci bəndinin ikinci abzasında “İlk peşə-ixtisas” sözləri “Peşə” sözü ilə əvəz edilmişdir.
+[^11]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.3-cü bənddə “(elmi təşkilatlara)” sözləri “, elmi müəssisə və təşkilatlara” sözləri ilə əvəz edilmişdir.
+[^12]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.4-cü bənddə “və elmi təşkilatlarda” sözləri “, elmi müəssisə və təşkilatlarda” sözləri ilə əvəz edilmişdir.
+[^13]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.5-ci bənddə “elmi təşkilat” sözləri “elmi müəssisə və təşkilat” sözləri ilə əvəz edilmişdir.
+[^14]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.6-cı bənddə “və elmi təşkilatda” sözləri “, elmi müəssisə və təşkilatda” sözləri ilə əvəz edilmişdir.
+[^15]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının hər iki halda “ali təhsil müəssisəsinin adı,” sözlərindən sonra “və ya AMEA,” sözləri əlavə edilmişdir.
+[^16]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının “ali təhsil müəssisəsindən” sözlərindən sonra “və ya AMEA-dan” sözləri əlavə edilmişdir.
+[^17]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının “Rektor” sözündən sonra “və ya AMEA-nın prezidenti” sözləri əlavə edilmişdir.
+[^18]: 13 iyun 2016-cı il tarixli 222 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Müxtəlif səbəblərdən təhsilin hər hansı pilləsini və səviyyəsini başa vurmayan şəxslərə arayışın verilməsi Qaydası”nın 1 nömrəli əlavə - “Arayış”ının “ali təhsil müəssisəsində” sözlərindən sonra “və ya AMEA-da” sözləri əlavə edilmişdir.
+[^19]: 28 aprel 2017-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Qaydaya 7 nömrəli əlavə - “Arayış”da “elmi təşkilatın” sözləri “elmi müəssisə və təşkilatın” sözləri ilə və “elmi təşkilatdan” sözləri “elmi müəssisə və təşkilatdan” sözləri ilə əvəz edilmişdir.

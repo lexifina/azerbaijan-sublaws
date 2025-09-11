@@ -387,13 +387,14 @@ Qeyd: Xarici dövlətlərin səlahiyyətli orqanları tərəfindən beynəlxalq 
 3.15-5. Azərbaycan Respublikasının vətəndaşı yol hərəkətinin tənzimlənməsi sahəsində Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, xarici dövlətin səlahiyyətli orqanı tərəfindən verilmiş və etibarlılıq müddəti bitməmiş sürücülük vəsiqəsi əsasında Azərbaycan Respublikasının ərazisində nəqliyyat vasitələrini ölkə ərazisinə daxil olduğu gündən bir ay müddətində idarə etmək hüququna malikdir. Azərbaycan Respublikasının vətəndaşı ölkə ərazisində nəqliyyat vasitələrini həmin müddətdən artıq idarə etmək üçün sürücülük vəsiqəsini bu Əsasnamənin 3.15-1 - 3.15-4-cü bəndləri ilə müəyyən edilmiş qaydada dəyişdirməlidir.
 3.15-6. Azərbaycan Respublikasında müvəqqəti olan əcnəbi və ya vətəndaşlığı olmayan şəxs yol hərəkətinin tənzimlənməsi sahəsində Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə uyğun olaraq, xarici dövlətin səlahiyyətli orqanı tərəfindən verilmiş və etibarlılıq müddəti bitməmiş sürücülük vəsiqəsi əsasında Azərbaycan Respublikasının ərazisində nəqliyyat vasitələrini idarə etmək hüququna malikdir. Əcnəbi və ya vətəndaşlığı olmayan şəxs Azərbaycan Respublikasında müvəqqəti və ya daimi yaşamaq üçün icazə aldıqda, ölkə ərazisində nəqliyyat vasitələrini idarə etmək üçün sürücülük vəsiqəsini həmin icazəni aldığı gündən bir ay müddətində bu Əsasnamənin 3.15-1 - 3.15-4-cü bəndləri ilə müəyyən edilmiş qaydada dəyişdirməlidir.
 3.15-7. Bu Əsasnamənin 3.15-5-ci və 3.15-6-cı bəndlərində nəzərdə tutulmuş hallarda sürücülük vəsiqəsi dəyişdirildikdə, xarici dövlətin səlahiyyətli orqanı tərəfindən verilmiş sürücülük vəsiqəsi yeni sürücülük vəsiqəsi ilə birlikdə həmin şəxsə qaytarılır.[^83]
+3.15-8. Sürücülük vəsiqəsində göstərilən məlumatlar Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilə (əldə edilə) bilər. Sürücülük vəsiqəsində göstərilən məlumatların Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilməsi həmin vəsiqənin təqdim edilməsinə bərabər tutulur.[^84]
 3.16. “Yol hərəkəti haqqında” Azərbaycan Respublikasının Qanununun tətbiqi ilə əlaqədar bu Əsasnamədən irəli gələn digər məsələlər Azərbaycan Respublikasının Daxili İşlər Nazirliyinin təsdiq etdiyi müvafiq təlimatlarla tənzimlənir.
  | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 41 nömrəli qərarı ilə təsdiq edilmiş Əsasnaməyə 3 nömrəlİ əlavə
 Nəzəri imtahanın keçirilmə
 Metodikası*
 1. İmtahanın keçİrİlmə formaları
 1.1. Yol hərəkəti qaydaları üzrə nəzəri imtahan informasiya-kommunikasiya texnologiyaları vasitəsilə qəbul edilir.
-1.2. İmtahan prosesinin interaktiv şəkildə əks etdirən monitorlar, o cümlədən imtahan zalında quraşdırılan videokameralar vasitəsilə müşahidə edilməsi imkanı yaradılır. [^84]
+1.2. İmtahan prosesinin interaktiv şəkildə əks etdirən monitorlar, o cümlədən imtahan zalında quraşdırılan videokameralar vasitəsilə müşahidə edilməsi imkanı yaradılır. [^85]
 2. İmtahanın məzmunu
 2.1. Nəzəri imtahan aparılarkən sürücülüyə namizədin biliyi və fənni necə başa düşməsi müəyyən edilir:
 qanunçuluğu, o cümlədən xüsusi diqqət yetirməklə nəqliyyat vasitələrindən istifadə edilməsi barədə əsasnaməni və yol hərəkət qaydalarının pozulmasına görə inzibati məsuliyyəti;
@@ -406,28 +407,28 @@ yol-nəqliyyat hadisələrinin baş verməsinə imkan yaradan amilləri;
 yol hərəkətinin təhlükəsizliyinin təmin edilməsi üçün mühüm əhəmiyyət kəsb edən nəqliyyat vasitələrinin elementlərini;
 yol-nəqliyyat hadisələri nəticəsində zədə almış şəxslərə ilk tibbi yardım (həkimdən əvvəl) göstərilməsinin üsullarını;
 nəqliyyat vasitələrindən ətraf mühitə yayılan zərərli maddələrin normadan artıq olmasına imkan verməyən nəzarət-nizamlama işləri və idarəetmə üsullarını.
-2.2. İmtahan sualları, nəqliyyat vasitələrini idarə etmək hüququ verən sürücülük vəsiqəsi almaq arzusunda olan şəxslərdən, yol hərəkəti qaydaları haqqında imtahan qəbul edilməsi üçün nəzərdə tutulmuşdur.[^85]
+2.2. İmtahan sualları, nəqliyyat vasitələrini idarə etmək hüququ verən sürücülük vəsiqəsi almaq arzusunda olan şəxslərdən, yol hərəkəti qaydaları haqqında imtahan qəbul edilməsi üçün nəzərdə tutulmuşdur.[^86]
 İmtahan sualları yol-hərəkət qaydalarının bütün fəsillərini, hərəkətin təhlükəsizliyi tələblərini və tibbi hazırlığı əhatə edir.
-Hər bir namizədə 10 sual verilir. Öz növbəsində hər bir sualın 2-dən 5-dək cavabı vardır ki, onlardan yalnız biri tam və düzgündür.[^86]
-2.3. Yol hərəkəti qaydalarına, digər sənədlərə əlavələr və dəyişikliklər edilərsə və yaxud suallar cavablara uyğun gəlmədikdə, belə suallar imtahan üçün yararsız sayılır.[^87]
+Hər bir namizədə 10 sual verilir. Öz növbəsində hər bir sualın 2-dən 5-dək cavabı vardır ki, onlardan yalnız biri tam və düzgündür.[^87]
+2.3. Yol hərəkəti qaydalarına, digər sənədlərə əlavələr və dəyişikliklər edilərsə və yaxud suallar cavablara uyğun gəlmədikdə, belə suallar imtahan üçün yararsız sayılır.[^88]
 İmtahanlar, yalnız qüvvədə olan normativ sənədlərə tam cavab verən qaydada hazırlanmış suallara əsasən aparılır.
 2.4. İmtahanların nəticələri bu metodikaya əlavədə göstərilən formada xüsusi imtahan vərəqəsində qeyd olunur.
 3. Nəzərİ İmtahanın keçİrİlməsİ
 3.1. Otağın sahəsindən və orada olan avadanlıqdan, eləcə də imtahan verənlərin davranışına nəzarət etməyin mümkünlüyü ilə əlaqədar olaraq, imtahan eyni zamanda bir neçə şəxsdən qəbul edilir.
-İmtahan verənin şəxsiyyəti onun şəxsiyyət vəsiqəsi və ya şəxsiyyətini təsdiq edən digər sənədi əsasında müəyyənləşdirilir.[^88]
-3.2. İmtahan aparatı və imtahan vərəqi ilə rəftarla bağlı izahat apardıqdan sonra imtahan verən şəxsə bilet götürülməsi təklif edilir. İmtahan vaxtı 15 dəqiqə müəyyənləşdirilir. [^89]
+İmtahan verənin şəxsiyyəti onun şəxsiyyət vəsiqəsi və ya şəxsiyyətini təsdiq edən digər sənədi əsasında müəyyənləşdirilir.[^89]
+3.2. İmtahan aparatı və imtahan vərəqi ilə rəftarla bağlı izahat apardıqdan sonra imtahan verən şəxsə bilet götürülməsi təklif edilir. İmtahan vaxtı 15 dəqiqə müəyyənləşdirilir. [^90]
 İmtahan verən hər bir sualı diqqətlə oxumalı və təklif edilmiş variantlardan ən tam və düzgün bir cavab seçməlidir.
 Bütün dərəcələrdən olan avtonəqliyyat vasitələrinin, eləcə də tramvay və trolleybus sürücülərinə cavab üçün 10 sual təklif edilir.
 3.3. Bütün suallara cavab verdikdən sonra imtahan verən şəxs, imtahan vərəqəsini qəbul edən QİM əməkdaşına təhvil verir.
-İmtahanların nəticələri informasiya-kommunikasiya texnologiyaları vasitəsilə müəyyən edilir.[^90]
+İmtahanların nəticələri informasiya-kommunikasiya texnologiyaları vasitəsilə müəyyən edilir.[^91]
 İmtahan verən şəxsə məqbul qiymət o halda verilir ki, ona təklif olunmuş 10 sualdan 9-na düzgün cavab vermiş olsun.
 Təklif edilmiş suallara 15 dəqiqə ərzində cavab verə bilməyən və yaxud 2 səhv edən şəxs imtahanı verməmiş hesab edilir.
-3.4. İmtahan keçirilməzdən əvvəl QİM-in əməkdaşı imtahan verilmə qaydaları və bu işlə əlaqədar imtahan verən şəxsə izahat verməlidir. [^91]
+3.4. İmtahan keçirilməzdən əvvəl QİM-in əməkdaşı imtahan verilmə qaydaları və bu işlə əlaqədar imtahan verən şəxsə izahat verməlidir. [^92]
 Nəzəri imtahan
 keçirilməsinə metodikasına
 ƏLAVƏ
 Yol hərəkəti qaydalarına aid imtahan
-VƏRƏQƏSİ[^92]
+VƏRƏQƏSİ[^93]
 Sürmə təliminin imtahan cədvəli | Al | A | B | C | D | BE | CE | DE | Troll. | Tramv. | YHQ-dan imtahan cədvəli
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | Soyadı_______________________________________________ Adı _________________________________________________ Atasınınadı __________________________________________ Doğulduğu vaxt və yer________________________________ _____________________________________________________ _____________________________________________________ Yaşadığı yer __________________________________________ _____________________________________________________ Həkim müayinəsindən keçmişdir _______________________ _____________________________________________________ _____________________________________________________ İmatahan verənin imzası | -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 İmatahanın səbəbi (lazım olanın Altından xət çəkin) İlk sürücülük vəsiqəsinin alınması, Sürücülük hüququndan mərhum etmə müddətinin bitməsi Dövlət aftomobil müfətdişi__________________________
@@ -436,19 +437,19 @@ Təcrübi imtahanın keçirilmə Metodikası*
 1. Nəqlİyyat vasİtəsİ və onun avadanlığı
 1.1. Sürücülüyə namizəddən təcrübi imtahan uyğun dərəcəli nəqliyyat vasitəsində qəbul edilir:
 1.1.1. "B" - minik avtomobillərində;
-1.1.1-1. “B1” – “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 1-ci maddəsinin 25-3-cü bəndində nəzərdə tutulmuş kvadrisikllərdə;[^93]
+1.1.1-1. “B1” – “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 1-ci maddəsinin 25-3-cü bəndində nəzərdə tutulmuş kvadrisikllərdə;[^94]
 1.1.2. "BE" - qoşqulu minik avtomobillərində;
-1.1.3. "C", “C1” - yük avtomobillərində; [^94]
-1.1.4. "CE", “C1E” - qoşqulu yük avtomobillərində; [^95]
-1.1.5. "D", “D1” - avtobuslarda; [^96]
-1.1.6. "DE", “D1E” - qoşqulu avtobuslarda. [^97]
+1.1.3. "C", “C1” - yük avtomobillərində; [^95]
+1.1.4. "CE", “C1E” - qoşqulu yük avtomobillərində; [^96]
+1.1.5. "D", “D1” - avtobuslarda; [^97]
+1.1.6. "DE", “D1E” - qoşqulu avtobuslarda. [^98]
 1.2. Təcrübi imtahan qəbulu üçün nəzərdə tutulmuş avtomobillər əlavə ilişmə (avtomatik transmissiyalı nəqliyyat vasitələrindən başqa) və tormoz ayaq altlıqları ilə, eləcə də sağ arxanı göstərən güzgü ilə təchiz edilməlidir.
-1.3. Nəqliyyat vasitələrini idarəetmə vərdişləri üzrə təcrübi imtahanların qəbulunda növbələri istisna edəcək sayda və imtahan verilən gün istehsal tarixi beş ildən artıq olmayan imtahan prosesini qeydə alan videokameralarla təchiz edilmiş nəqliyyat vasitələrindən istifadə edilməlidir.[^98]
+1.3. Nəqliyyat vasitələrini idarəetmə vərdişləri üzrə təcrübi imtahanların qəbulunda növbələri istisna edəcək sayda və imtahan verilən gün istehsal tarixi beş ildən artıq olmayan imtahan prosesini qeydə alan videokameralarla təchiz edilmiş nəqliyyat vasitələrindən istifadə edilməlidir.[^99]
 2. Avtomobİldə İmtahan qəbul edİlməsİnİn təşkİlİ
-2.1. Nəqliyyat vasitələrini idarəetmə vərdişləri üzrə təcrübi imtahan ikimərhələli prinsiplə - birinci mərhələ xüsusi bağlı meydançada və ya avtodromda, ikinci mərhələ isə sınaq marşrutlarında qəbul edilir:[^99]
+2.1. Nəqliyyat vasitələrini idarəetmə vərdişləri üzrə təcrübi imtahan ikimərhələli prinsiplə - birinci mərhələ xüsusi bağlı meydançada və ya avtodromda, ikinci mərhələ isə sınaq marşrutlarında qəbul edilir:[^100]
 2.1.1. avtodrom və ya bağlı meydançanın ərazisinin örtüyü möhkəm olmalı, onlar nəqliyyat vasitələrinin hərəkətlərindən ayrılmalı və imtahan qəbul edilməsi üçün müvafiq vasitələrlə təchiz edilməlidir.
 İmtahanın birinci mərhələsində təcrid edilmiş ərazidə sürücülüyə namizədin sürmə təlimi elementlərinin yerinə yetirilməsi bacarığı və vərdişi yoxlanılır;
-2.1.2. “B”, “C”, “D”, “B1”, “C1”, “D1” təcrübi nəqliyyat vasitələrində, birinci mərhələdə imtahan üçün istifadə edilən ərazinin mütləq aşağıda göstərilən quruluşları olmalıdır: [^100]
+2.1.2. “B”, “C”, “D”, “B1”, “C1”, “D1” təcrübi nəqliyyat vasitələrində, birinci mərhələdə imtahan üçün istifadə edilən ərazinin mütləq aşağıda göstərilən quruluşları olmalıdır: [^101]
 2.1.2.1. yoxuş sahəsi (maillik 16%-dən aşağı olmayaraq);
 2.1.2.2. hərəkət hissəsinin geriyə dönmək üçün eni məhdudlaşdırılmış sahəsi;
 2.1.2.3. avtomobilin geriyə dayanacaq yerinə verilməsi üçün qutu (boks).
@@ -459,7 +460,7 @@ Yük avtomobilləri üçün isə belə elementlər, aralarında tarıma çəkilm
 Tarıma çəkilmiş trosun hündürlüyü, avtomobilin yük platformasının hündürlüyünə uyğun gəlməlidir;
 2.1.3.2. bütün tipli avtomobillər üçün nəzərdə tutulmuş “Yoxuşlu sahə” elementi, kifayət qədər davamlığı olan və onun üzərindən keçərkən hərəkətin təhlükəsizliyini təmin edən estakada kimi də düzəldilə bilər;
 2.1.4. vaxt itkisinə yol verməmək məqsədi ilə bağlı meydançalarda elementlərin yerləşdirilməsi onlarda eyni zamanda iki və daha çox avtomobildə imtahanların qəbulu mümkün olduqda məqsədəuyğun hesab edilir. Hərəkət yol nişanlarının və nişanlanma xətlərinin köməyi ilə təşkil olunur.
-Sürücülüyə namizədi əvvəlcədən tanış etmək üçün sınaq elementləri göstərilməklə bağlı meydançanın və ya avtodromun hərəkət sxemi tədris müəssisələrində yaxşı görünən yerdə asılmalıdır.[^101]
+Sürücülüyə namizədi əvvəlcədən tanış etmək üçün sınaq elementləri göstərilməklə bağlı meydançanın və ya avtodromun hərəkət sxemi tədris müəssisələrində yaxşı görünən yerdə asılmalıdır.[^102]
 2.2. Sınaq marşrutunda hərəkətin sıx olduğu şəraitdə:
 2.2.1. aşağıda göstərilən şəraitlərdə sürücülüyə namizədin bilik və vərdişlərinin sınaq marşrutunda mütləq yoxlanılması aparılmalıdır:
 2.2.1.1. “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun 4 nömrəli əlavəsində verilən üstünlük nişanlarından 2.4 “Yol verin”, yaxud 2.5 “Dayanmadan keçmək qadağandır” nişanında yol ayrıcından keçmək;
@@ -468,17 +469,17 @@ Sürücülüyə namizədi əvvəlcədən tanış etmək üçün sınaq elementl�
 2.2.1.4. iki dəfə sola dönmənin, yaxud da bir dəfə geriyə dönmənin yerinə yetirilməsi;
 2.2.1.5. iki dəfə sağa dönmənin yerinə yetirilməsi;
 2.2.1.6. bir istiqamətdə hərəkət üçün iki və daha çox zolağı olan yolla hərəkət.
-2.2.2. QİM-i üçün sınaq marşrutlarının sayı, xidmət edilən əhalinin sayı, küçə yol şəbəkəsinin vəziyyəti və uzunluğundan asılı olaraq müəyyən edilir.[^102]
+2.2.2. QİM-i üçün sınaq marşrutlarının sayı, xidmət edilən əhalinin sayı, küçə yol şəbəkəsinin vəziyyəti və uzunluğundan asılı olaraq müəyyən edilir.[^103]
 Marşrutların sayının əhalinin sayı 500000 və daha çox olan şəhərlərdən 5-dən 10-a qədər, digər yaşayış məntəqələrində isə 3-dən 5-ə qədər olması məsləhət görülür.
-Qeyd: BE", "CE" və "DE" kateqoriyalı və “C1E”, “D1E” altkateqoriyalı nəqliyyat vasitəsində sürmə üzrə birinci mərhələdə təcrübi imtahanın qəbul edilməsi üçün ərazi müvafiq mürəkkəb elementlərlə ölçüsündən asılı olaraq təchiz edilir.[^103]
+Qeyd: BE", "CE" və "DE" kateqoriyalı və “C1E”, “D1E” altkateqoriyalı nəqliyyat vasitəsində sürmə üzrə birinci mərhələdə təcrübi imtahanın qəbul edilməsi üçün ərazi müvafiq mürəkkəb elementlərlə ölçüsündən asılı olaraq təchiz edilir.[^104]
 2.2.3. Hər bir imtahan verən üçün marşrutun uzunluğunun, 2.2.1.1—2.2.1.6 bəndlərində göstərilmiş elementlər də daxil olmaqla, 1,5-dən 4 km-ə qədər olması məsləhət görülür.
 2.2.4. Sınaq marşrutu, marşrut xəritəsi (marşrut sxemi) 200´300 mm formatda tərtib edilir. Hər bir marşruta sıra nömrəsi verilir.
 İmtahan verənləri vaxtlı-vaxtında dəyişmək və vaxta qənaət etmək məqsədi ilə hər bir marşrutda imtahanın bir yerdən başlayaraq həmin yerdə də qurtarması məqsədəuyğun sayılır (məsələn, imtahan məntəqəsində).
 Əgər marşrutlar bir-birinin ardınca seçilibsə, onda birincinin başlanğıcı və axırıncının qurtaracağı eyni yer olmalıdır.
 Vaxtaşırı dəyişilməsi üçün sınaq marşrutlarının ehtiyat variantlarının olması məqsədəuyğun hesab edilir.
-2.2.5. İmtahanın ikinci mərhələsi başlanmazdan əvvəl imtahan qəbul edən DYP əməkdaşı növbəlik üsulu ilə sürücülüyə namizədi imtahan qəbul ediləcək müvafiq sınaq marşrut xəritəsi ilə tanış edir.[^104]
-2.3. Sürücülüyə namizədin müraciət etdiyi sürücülük kateqoriyasına (altkateqoriyasına) aid nəqliyyat vasitəsini idarə etmək bacarığının müəyyən edilməsi üçün imtahanın müddəti kifayət qədər olmalıdır.[^105]
-2.4. İmtahanın birinci mərhələsində elementlərin yerinə yetirilməsinə nəzarət informasiya-kommunikasiya texnologiyaları vasitələrinin köməyi ilə həyata keçirilir.[^106]
+2.2.5. İmtahanın ikinci mərhələsi başlanmazdan əvvəl imtahan qəbul edən DYP əməkdaşı növbəlik üsulu ilə sürücülüyə namizədi imtahan qəbul ediləcək müvafiq sınaq marşrut xəritəsi ilə tanış edir.[^105]
+2.3. Sürücülüyə namizədin müraciət etdiyi sürücülük kateqoriyasına (altkateqoriyasına) aid nəqliyyat vasitəsini idarə etmək bacarığının müəyyən edilməsi üçün imtahanın müddəti kifayət qədər olmalıdır.[^106]
+2.4. İmtahanın birinci mərhələsində elementlərin yerinə yetirilməsinə nəzarət informasiya-kommunikasiya texnologiyaları vasitələrinin köməyi ilə həyata keçirilir.[^107]
 Bu halda imtahanı qəbul edən imtahan avtomobilində, yaxud ondan kənarda olur və yaxud da bağlı meydançanın ölçülərindən və onlarda olan nəzarət texniki vasitələrindən asılı olaraq müəyyən edilir.
 3. İmtahanın məzmunu
 Sürücülüyə namizədin hazırlığını müəyyən etmək üçün, onlar tərəfindən aşağıdakı elementlərin yerinə yetirilməsi nəzərə alınır:
@@ -500,7 +501,7 @@ Bu element yerinə yetirilərkən boksdan olan minimal məsafə imtahan—avtomo
 3.2.2.1. nəqliyyat vasitələrinin arasında ara və yan məsafələrin seçilməsi;
 3.2.3. bir istiqamətdə iki və daha çox hərəkət zolağı olan yolda manevr etmə:
 3.2.3.1. xəbərdaredici siqnalların vaxtında verilməsi;
-3.2.3.2. dayanmış nəqliyyat vasitələrinin, o cümlədən ümumi istifadədə olan nəqliyyatın və digər maneələrin yanından düzgün ötmə;[^107]
+3.2.3.2. dayanmış nəqliyyat vasitələrinin, o cümlədən ümumi istifadədə olan nəqliyyatın və digər maneələrin yanından düzgün ötmə;[^108]
 3.2.3.3. bir zolaqdan digərinə yerdəyişmənin düzgün icra edilməsi;
 3.2.3.4. hərəkət iştirakçılarında siqnallara qarşı lazımi reaksiya;
 3.2.4. nizamlanan yol ayrıcından keçilməsi:
@@ -528,7 +529,7 @@ Bu element yerinə yetirilərkən boksdan olan minimal məsafə imtahan—avtomo
 4.1. İmtahanın yekunu üzrə imtahan qəbul edən, yol verilmiş səhvlər və qiymət barədə sürücülüyə namizədə məlumat verməlidir.
 4.2. Sürücülüyə namizəd imtahan elementlərinin hər hansı birinin icrasından imtina edərsə və yaxud da qəza şəraiti yaratmaqla imtahan qəbul edəni imtahanın gedişinə qarışmağa vadar edərsə, o, “qeyri-məqbul” qiyməti alır.
 5. Motosİkletdə İmtahan qəbul etmənİn təşkİlİ və tələblərİ
-5.1. Bir qayda olaraq, idarəetmə vərdişi bir nəfərlik motosikletdə, motorollerdə, trisikllərdə və yüngül kvadrisikllərdə yoxlanılır. [^108]
+5.1. Bir qayda olaraq, idarəetmə vərdişi bir nəfərlik motosikletdə, motorollerdə, trisikllərdə və yüngül kvadrisikllərdə yoxlanılır. [^109]
 5.2. Sürmə vərdişinin yoxlanılması xüsusi meydançada aparılır.
 5.3. Sürücülüyə namizəd aşağıda göstərilən manevrləri yerinə yetirməyə bacarmalıdır:
 5.3.1. düzünə hərəkət etməklə sürətlər qutusunu aşağıdan yuxarı və yuxarıdan aşağı ötürməyə keçirmək;
@@ -586,7 +587,8 @@ Bu element yerinə yetirilərkən boksdan olan minimal məsafə imtahan—avtomo
 40. 18 sentyabr 2024-cü il tarixli 427 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 21 sentyabr 2024-cü il, № 206, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1090)
 41. 1 fevral 2025-ci il tarixli 19 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 fevral 2025-ci il, “Xalq” qəzeti, 9 fevral 2025-ci il, № 29, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 180)
 42. 12 mart 2025-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2025-ci il, “Xalq” qəzeti, 18 mart 2025-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 282)
-43. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100)
+43. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+44. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adından “, Sürücülük vəsiqəsini almaq üçün yol hərəkəti qaydaları üzrə nəzəri və nəqliyyat vasitələrini idarəetmə məsələləri üzrə təcrübi imtahanlara müstəqil hazırlanması qaydalarının” sözləri çıxarılmışdır.
@@ -795,32 +797,33 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^81]: 17 may 2017-ci il tarixli 211 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 3.15-3.4-cü yarımbəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 3.15-3.5-ci yarımbənd əlavə edilmişdir.
 [^82]: 12 iyul 2013-cü il tarixli 179 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”də yeni məzmunda 3.15-1-ci-3.15-4-cü bəndlər əlavə edilmişdir.
 [^83]: 10 fevral 2017-ci il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə yeni məzmunda 3.15-5 - 3.15-7-ci bəndlər əlavə edilmişdir.
-[^84]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 1.1-ci və 1.2-ci bəndlər yeni redaksiyada verilmişdir.
+[^84]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə yeni məzmunda 3.15-8-ci bənd əlavə edilmişdir.
+[^85]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 1.1-ci və 1.2-ci bəndlər yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.1. Nəzəri imtahan, bütün tədris qrupundan, eləcə də, onun bir hissəsindən aşağıda göstərilən formada qəbul edilə bilər:
     DYPİ tərəfindən hazırlanmış biletlər üzrə şifahi sorğu əsasında;
     müxtəlif nəzarətedici qurumların vasitəsi ilə;
     imtahan aparatlarının, kompüterlərin vasitəsi ilə.
     1.2. İmtahan elə formada qəbul edilməlidir ki, sürücülüyə namizədin müxtəlif qayda və tələbləri dərk etməsi və bilməsini müəyyən etmək mümkün olsun.
-[^85]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 2.2-ci bəndin birinci və ikinci abzaslarında “biletləri” sözü “sualları” sözü ilə əvəz edilmişdir, üçüncü abzasının birinci cümləsi yeni redaksiyada verilmişdir.
+[^86]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 2.2-ci bəndin birinci və ikinci abzaslarında “biletləri” sözü “sualları” sözü ilə əvəz edilmişdir, üçüncü abzasının birinci cümləsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Sıra nömrəsi 1-dən 10-dək olan hər bir imtahan biletində 10 sual vardır.
-[^86]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzəri imtahanın keçirilmə Metodikası”nın 2.2-ci bəndinin üçüncü abzasından “tam və” sözləri çıxarılmışdır.
-[^87]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 2.3-cü bəndin birinci abzasında “biletlər” sözü “suallar” sözü ilə, ikinci abzasında “tərtib edilmiş biletlər ilə” sözləri “hazırlanmış suallara əsasən” sözləri ilə əvəz edilmişdir.
-[^88]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.1-ci bəndin ikinci abzası yeni redaksiyada verilmişdir.
+[^87]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəzəri imtahanın keçirilmə Metodikası”nın 2.2-ci bəndinin üçüncü abzasından “tam və” sözləri çıxarılmışdır.
+[^88]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 2.3-cü bəndin birinci abzasında “biletlər” sözü “suallar” sözü ilə, ikinci abzasında “tərtib edilmiş biletlər ilə” sözləri “hazırlanmış suallara əsasən” sözləri ilə əvəz edilmişdir.
+[^89]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.1-ci bəndin ikinci abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     İmtahan verən şəxsin lazımi sənədləri yoxlanıldıqdan sonra ona imtahan vərəqi verilir.
-[^89]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.2-ci bəndin birinci abzasının birinci cümləsi çıxarılmışdır.
-[^90]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.3-cü bəndin birinci abzası ləğv edilmişdir, ikinci abzası yeni redaksiyada verilmişdir.
+[^90]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.2-ci bəndin birinci abzasının birinci cümləsi çıxarılmışdır.
+[^91]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.3-cü bəndin birinci abzası ləğv edilmişdir, ikinci abzası yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     İmtahanların nəticəsini imtahan aparatları və ya kompüterlər müəyyən edir.
-[^91]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.4-cü bənddə “Kompüterlər və ya imtahan aparatlarının köməyi ilə nəzəri imtahan” sözləri “İmtahan” sözü ilə əvəz edilmişdir.
-[^92]: 20 avqust 2010-cu il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə"nin Əsasnamə"nin 3 nömrəli əlavənin - "Nəzəri imtahanın keçirilməsi metodikasına əlavə" - "Yol hərəkəti qaydalarına aid imtahan Vərəqəsində" "A", "B", "C", "D", "E", "Troll.", "Tramv.", "Motorol" sözləri "Al", "A", "B", "C", "D", "BE", "CE", "DE" , "Troll." və "Tramv." sözləri ilə əvəz edilmişdir.
-[^93]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”na yeni məzmunda 1.1.1-1-ci yarımbənd əlavə edilmişdir.
-[^94]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.1.3-cü yarımbəndinə “C” sözündən sonra “, “C1” sözü əlavə edilmişdir.
-[^95]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.1.4-cü yarımbəndinə “CE” sözündən sonra “, C1E” sözü əlavə edilmişdir.
-[^96]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.1.5-ci yarımbəndinə “D” sözündən sonra “, “D1” sözü əlavə edilmişdir.
-[^97]: 20 avqust 2010-cu il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə"nin Əsasnamə"nin 4 nömrəli əlavənin - "Təcrübi imtahanın keçirilmə Metodikası"nın 1.1 -ci bəndi yeni redaksiyada verilmişdir.
+[^92]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”yə 3 nömrəli əlavədə 3.4-cü bənddə “Kompüterlər və ya imtahan aparatlarının köməyi ilə nəzəri imtahan” sözləri “İmtahan” sözü ilə əvəz edilmişdir.
+[^93]: 20 avqust 2010-cu il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə"nin Əsasnamə"nin 3 nömrəli əlavənin - "Nəzəri imtahanın keçirilməsi metodikasına əlavə" - "Yol hərəkəti qaydalarına aid imtahan Vərəqəsində" "A", "B", "C", "D", "E", "Troll.", "Tramv.", "Motorol" sözləri "Al", "A", "B", "C", "D", "BE", "CE", "DE" , "Troll." və "Tramv." sözləri ilə əvəz edilmişdir.
+[^94]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”na yeni məzmunda 1.1.1-1-ci yarımbənd əlavə edilmişdir.
+[^95]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.1.3-cü yarımbəndinə “C” sözündən sonra “, “C1” sözü əlavə edilmişdir.
+[^96]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.1.4-cü yarımbəndinə “CE” sözündən sonra “, C1E” sözü əlavə edilmişdir.
+[^97]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.1.5-ci yarımbəndinə “D” sözündən sonra “, “D1” sözü əlavə edilmişdir.
+[^98]: 20 avqust 2010-cu il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə"nin Əsasnamə"nin 4 nömrəli əlavənin - "Təcrübi imtahanın keçirilmə Metodikası"nın 1.1 -ci bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilidi:
     1.1. Sürücülüyə namizəddən təcrübi imtahan uyğun dərəcəli nəqliyyat vasitəsində qəbul edilir:
     1.1.1. “B” — minik avtomobillərində;
@@ -828,23 +831,23 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     1.1.3. “D” —bir qayda olaraq tutumu ən azı 20 oturacaq yeri və uzunluğu ən azı 6,5 m olan avtobuslarda. Hərbi qulluqçulardan isə digər tutumlu avtobuslarda da aparıla bilər;
     1.1.4. “E” — tərkibində “C” dərəcəli nəqliyyat dartqısı və ona qoşulmuş ən azı iki oxu və aralarındakı məsafə 1 m-dən çox olan yarımqoşqu və yaxud qoşqu olan nəqliyyat vasitəsində, “D” dərəcəli nəqliyyat vasitələrində isə qoşqulu avtobuslarda.
     19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.1.6-cı yarımbəndinə “DE” sözündən sonra “, “D1E” sözü əlavə əlavə edilmişdir.
-[^98]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavəsinə yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
+[^99]: 11 may 2012-ci il tarixli 115 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavəsinə yeni məzmunda 1.3-cü bənd əlavə edilmişdir.
     10 fevral 2017-ci il tarixli 46 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 1.3-cü bəndinə “artıq olmayan” sözlərindən sonra “imtahan prosesini qeydə alan videokameralarla təchiz edilmiş” sözləri əlavə edilmişdir.
-[^99]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.1-ci bənd yeni redaksiyada verilmişdir.
+[^100]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.1-ci bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.1. Avtomobilin idarə edilməsi barədə təcrübi imtahan xüsusi meydançada, avtodromda və ya sınaq marşrutlarında qəbul edilir:
-[^100]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 2.1.2-ci yarımbəndinə “D” sözündən sonra “, “B1”, “C1”, “D1” sözləri əlavə edilmişdir.
-[^101]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.1.4-cü yarımbəndin ikinci abzasına “bağlı meydançanın” sözlərindən sonra “və ya avtodromun” sözləri əlavə edilmişdir.
-[^102]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.2-ci yarımbənddə hər iki halda “əhalinin miqdarı” sözləri “əhalinin sayı” sözləri ilə əvəz edilmişdir.
-[^103]: 20 avqust 2010-cu il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə"nin Əsasnamə"nin 2.2.2-ci bəndin "Qeyd" hissəsində "E" kateqoriyalı" sözləri "BE", "CE" və "DE" kateqoriyalı" sözləri ilə əvəz edilmişdir.
+[^101]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 2.1.2-ci yarımbəndinə “D” sözündən sonra “, “B1”, “C1”, “D1” sözləri əlavə edilmişdir.
+[^102]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.1.4-cü yarımbəndin ikinci abzasına “bağlı meydançanın” sözlərindən sonra “və ya avtodromun” sözləri əlavə edilmişdir.
+[^103]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.2-ci yarımbənddə hər iki halda “əhalinin miqdarı” sözləri “əhalinin sayı” sözləri ilə əvəz edilmişdir.
+[^104]: 20 avqust 2010-cu il tarixli 155 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə"nin Əsasnamə"nin 2.2.2-ci bəndin "Qeyd" hissəsində "E" kateqoriyalı" sözləri "BE", "CE" və "DE" kateqoriyalı" sözləri ilə əvəz edilmişdir.
     19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 2-ci hissənin “Qeyd” hissəsindən birinci halda “və” sözü çıxarılmışdır və həmin hissəyə “kateqoriyalı” sözündən sonra “və “C1E”, “D1E” altkateqoriyalı” sözləri əlavə edilmişdir.
-[^104]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.4-cü yarımbəndin beşinci abzası 2.2.5-ci yarımbənd hesab edilmişdir və yeni redaksiyada verilmişdir.
+[^105]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.4-cü yarımbəndin beşinci abzası 2.2.5-ci yarımbənd hesab edilmişdir və yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.2.5. İmtahanın ikinci etapı başlanmazdan əvvəl imtahan qəbul edən, təsadüfi seçmə üsulu ilə sürücülüyə namizədi sınaq marşrutunda hərəkət etmək üçün onu marşrut kartlarının biri ilə tanış edir.
-[^105]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “onun istədiyi dərəcəli nəqliyyat vasitəsinin” sözləri “müraciət etdiyi sürücülük kateqoriyasına aid nəqliyyat vasitəsini” sözləri ilə əvəz edilmişdir.
+[^106]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.3-cü bənddə “onun istədiyi dərəcəli nəqliyyat vasitəsinin” sözləri “müraciət etdiyi sürücülük kateqoriyasına aid nəqliyyat vasitəsini” sözləri ilə əvəz edilmişdir.
     19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 2.3-cü bəndinə “kateqoriyasına” sözündən sonra “(altkateqoriyasına)” sözü əlavə edilmişdir.
-[^106]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.4-cü bənd yeni redaksiyada verilmişdir, həmin bəndin ikinci abzası ləğv edilmişdir.
+[^107]: 8 oktyabr 2013-cü il tarixli 292 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.4-cü bənd yeni redaksiyada verilmişdir, həmin bəndin ikinci abzası ləğv edilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.4. İmtahanın birinci mərhələsində elementlərin yerinə yetirilməsinə nəzarəti, imtahanı qəbul edən vizual, yaxud da texniki vasitələrin köməyi ilə həyata keçirir.
-[^107]: 8 fevral 2008-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 nömrəli əlavənin - «Təcrübi imtahanın keçirilmə Metodikası»nın 3.2.3.2-ci yarımbəndində «ictimai» sözü «ümumi istifadədə olan» sözləri ilə əvəz edilmişdir.
-[^108]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 5.1-ci bəndinə “motorollerlərdə” sözündən sonra “, trisikllərdə və yüngül kvadrisikllərdə” sözləri əlavə edilmişdir.
+[^108]: 8 fevral 2008-ci il tarixli 35 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4 nömrəli əlavənin - «Təcrübi imtahanın keçirilmə Metodikası»nın 3.2.3.2-ci yarımbəndində «ictimai» sözü «ümumi istifadədə olan» sözləri ilə əvəz edilmişdir.
+[^109]: 19 noyabr 2018-ci il tarixli 493 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitəsini idarə etmək hüququ verən sürücülük vəsiqəsi almaq istəyən şəxslərdən imtahanların qəbul edilməsi və onlara sürücülük vəsiqəsinin verilməsi qaydaları haqqında Əsasnamə”nin 4 nömrəli əlavə - “Təcrübi imtahanın keçirilmə Metodikası”nın 5.1-ci bəndinə “motorollerlərdə” sözündən sonra “, trisikllərdə və yüngül kvadrisikllərdə” sözləri əlavə edilmişdir.

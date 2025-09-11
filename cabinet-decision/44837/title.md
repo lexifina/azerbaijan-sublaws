@@ -7,7 +7,12 @@ Azərbaycan Respublikasının Baş Naziri
 Bakı şəhəri, 20 mart 2020-ci il
 № 101
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 20 mart tarixli 101 nömrəli Qərarı ilə təsdiq edilmişdir.
- | Nümunəvi forma
+Nümunəvi forma
 İCBARİ TİBBİ SIĞORTA ŞƏHADƏTNAMƏSİ №___________
 ________________ şəhər (rayon və s.) “___” ___+_____ 20__ il
-Sığortaçı: / Adı İcbari Tibbi Sığorta üzrə Dövlət Agentliyi / Ünvanı / Telefon nömrəsi Sığortaolunan: / Soyadı, adı və atasının adı / Qeydiyyat ünvanı / Şəxsiyyət vəsiqəsi (müvəqqəti və daimi yaşamaq üçün icazə almış əcnəbiyə və ya vətəndaşlığı olmayan şəxsə verilən müvafiq vəsiqə) üzrə FİN-i / Sığortanın qüvvədə olduğu ərazi Azərbaycan Respublikası / QR kodu Qeyd. Sığortaolunan icbari tibbi sığorta şəhadətnaməsini real vaxt rejimində İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin məlumat bazasında mövcud autentifikasiya vasitələrindən istifadə etməklə “icbari tibbi sığorta şəhadətnaməsinin sığortaolunan tərəfindən əldə edilməsi” xidmətini seçərək, icbari tibbi sığorta şəhadətnaməsini əldə edə bilər.
+Sığortaçı: / Adı İcbari Tibbi Sığorta üzrə Dövlət Agentliyi / Ünvanı / Telefon nömrəsi Sığortaolunan: / Soyadı, adı və atasının adı / Qeydiyyat ünvanı / Şəxsiyyət vəsiqəsi (müvəqqəti və daimi yaşamaq üçün icazə almış əcnəbiyə və ya vətəndaşlığı olmayan şəxsə verilən müvafiq vəsiqə) üzrə FİN-i / Sığortanın qüvvədə olduğu ərazi Azərbaycan Respublikası / QR kodu Qeyd. Sığortaolunan icbari tibbi sığorta şəhadətnaməsini real vaxt rejimində İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin məlumat bazasında mövcud autentifikasiya vasitələrindən istifadə etməklə “icbari tibbi sığorta şəhadətnaməsinin sığortaolunan tərəfindən əldə edilməsi” xidmətini seçərək, icbari tibbi sığorta şəhadətnaməsini əldə edə bilər. İcbari tibbi sığorta şəhadətnaməsi Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilə (əldə edilə) bilər. İcbari tibbi sığorta şəhadətnaməsində göstərilən məlumatların Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilməsi icbari tibbi sığorta şəhadətnaməsinin təqdim edilməsinə bərabər tutulur.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “İcbari tibbi sığorta şəhadətnaməsi”nin Nümunəvi forması”nın Qeyd hissəsinə yeni məzmunda ikinci abzas əlavə edilmişdir.

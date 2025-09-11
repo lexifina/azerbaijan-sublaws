@@ -14,3 +14,9 @@ Könüllü tibbi sığorta şəhadətnaməsinin forması və onun tətbiqi QAYDA
 2.2. Könüllü tibbi sığorta şəhadətnaməsi sığortaçı tərəfindən hər bir sığortaolunana könüllü tibbi sığorta müqaviləsi ilə müəyyən edilmiş qaydada verilir. Könüllü tibbi sığorta şəhadətnaməsi vahid formada təsdiq edilir və Azərbaycan Respublikasının ərazisində qüvvəyə minir.
 2.3. Sığortaolunanlar tibbi yardım üçün tibb müəssisələrinə müraciət etdikdə könüllü tibbi sığorta şəhadətnaməsi ilə birlikdə şəxsiyyəti təsdiq edən sənədi təqdim etməlidirlər.
 2.4. Sığortaolunan könüllü tibbi sığorta şəhadətnaməsini itirdikdə bu barədə sığortaçıya rəsmi surətdə xəbər verməlidir. İtirilmiş könüllü tibbi sığorta şəhadətnaməsinin əvəzinə sığortaçı sığortaolunana şəhadətnamənin dublikatını verməlidir.
+2.5. Könüllü tibbi sığorta şəhadətnaməsi Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilə (əldə edilə) bilər. Könüllü tibbi sığorta şəhadətnaməsində göstərilən məlumatların Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilməsi könüllü tibbi sığorta şəhadətnaməsinin təqdim edilməsinə bərabər tutulur.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Könüllü tibbi sığorta şəhadətnaməsinin forması və onun tətbiqi Qaydaları”na yeni məzmunda 2.5-ci bənd əlavə edilmişdir.
