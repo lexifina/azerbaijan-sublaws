@@ -12,7 +12,7 @@ Təhsil müəssisələrində psixoloji xidmətin təşkili
 QAYDALARI
 1. Ümumi müddəalar
 1.1. Bu Qaydalar “Təhsil haqqında” Azərbaycan Respublikası Qanununun 14.20-ci maddəsinə uyğun olaraq hazırlanmışdır və tabeliyindən, təşkilati-hüquqi formasından asılı olmayaraq, bütün təhsil müəssisələrində psixoloji xidmətin təşkili ilə bağlı münasibətləri tənzimləyir.
-1.2. Təhsil müəssisəsində psixoloji xidmət təhsilalanların əqli və fiziki inkişafının, habelə onların sosial müdafiəsinin təmin olunması sahəsində Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə, Azərbaycan Respublikasının təhsil qanunvericiliyinə, digər normativ hüquqi aktlara və bu Qaydalara uyğun olaraq təşkil olunur, uşaq, yeniyetmə və gənclərin psixologiyası üzrə aparılan elmi tədqiqatların nəticələrinə və nailiyyətlərinə əsaslanır və Azərbaycan Respublikasının Elm və Təhsil Nazirliyi (bundan sonra - Nazirlik) ilə razılaşdırılmaqla, uşaqların inkişafı sahəsində müasir nəzəriyyələri istifadə və tətbiq etməklə həyata keçirilir.[^2]
+1.2. Təhsil müəssisəsində psixoloji xidmət təhsilalanların əqli və fiziki inkişafının, habelə onların sosial müdafiəsinin təmin olunması sahəsində Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə, Azərbaycan Respublikasının təhsil qanunvericiliyinə, digər normativ hüquqi aktlara və bu Qaydalara uyğun olaraq təşkil olunur, uşaq, yeniyetmə və gənclərin psixologiyası üzrə aparılan elmi tədqiqatların nəticələrinə və nailiyyətlərinə əsaslanır və Azərbaycan Respublikasının Elm və Təhsil Nazirliyi (bundan sonra – Nazirlik) ilə razılaşdırılmaqla, uşaqların inkişafı sahəsində müasir nəzəriyyələri istifadə və tətbiq etməklə həyata keçirilir.[^2]
 1.3. Təhsilalanlara psixoloji yardım “Psixoloji yardım haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq göstərilir.
 2. Psixoloji xidmətin əsas məqsədləri
 2.1. Psixoloji xidmət valideynlər və ya digər qanuni nümayəndələr, təhsil müəssisəsinin rəhbərliyi və pedaqoji işçiləri ilə əməkdaşlıq vasitəsilə təhsilalanların psixoloji vəziyyətinin, təhsil fəaliyyətinin, sosial-mənəvi problemlərinin öyrənilməsini və onlara psixoloji dəstəyin göstərilməsini, onların proqressiv psixi inkişafını, meyil, maraq və potensialının reallaşdırılmasını, habelə mümkün psixi pozuntuların profilaktikasını təmin edir.
@@ -56,7 +56,7 @@ QAYDALARI
 6.1.2. ölkə miqyasında psixoloq və sosial pedaqoqların şəbəkədaxili qarşılıqlı əlaqələrinin yaradılmasında və bu sahədə vahid informasiya məkanının formalaşdırılmasında iştirak etmək;
 6.1.3. təhsil proqramlarına və tədris-metodik vəsaitlərə rəy bildirmək;
 6.1.4. psixoloji-pedaqoji biliklərin təbliği sahəsində iş aparmaq;
-6.1.5. psixoloji-tibbi-pedaqoji komissiyaların və yetkinlik yaşına çatmayanların işləri və hüquqlarının müdafiəsi üzrə komissiyaların işində iştirak etmək;
+6.1.5. psixoloji-tibbi-pedaqoji komissiyaların və uşaq hüquqlarının müdafiəsi üzrə komissiyaların işində iştirak etmək;[^3]
 6.1.6. təhsil müəssisəsinin rəhbəri vasitəsilə təhsilalanlara psixoloji yardımın göstərilməsi ilə əlaqədar dövlət və yerli özünüidarəetmə orqanlarına, fiziki və hüquqi şəxslərə zəruri məlumatlar (sənədlər) barədə sorğu vermək və onlardan belə məlumatları (sənədləri) almaq;
 6.1.7. psixoloji xidmətin təşkili üzrə ölkə və beynəlxalq səviyyəli təşkilatlara üzv olmaq;
 6.1.8. pedaqoji tədbirlərin hazırlanmasında və keçirilməsində, tədris, təlim və tərbiyə prosesinin tənzimlənməsində, tərbiyəvi tədbirlərin planlaşdırılmasında iştirak etmək;
@@ -101,7 +101,9 @@ QAYDALARI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, “Xalq” qəzeti, 19 mart 2023-cü il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 435)
 2. 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 330)
+3. 11 sentyabr 2025-ci il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 12 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 861)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 mart 2024-cü il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə ləğv edilmişdir.
 [^2]: 17 mart 2023-cü il tarixli 85 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil müəssisələrində psixoloji xidmətin təşkili Qaydaları”nın 1.2-ci bəndində (ikinci halda) “Təhsil” sözü “Elm və Təhsil” sözləri ilə əvəz edilmişdir.
+[^3]: 11 sentyabr 2025-ci il tarixli 261 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhsil müəssisələrində psixoloji xidmətin təşkili Qaydaları”nın 6.1.5-ci yarımbəndində “yetkinlik yaşına çatmayanların işləri və” sözləri “uşaq” sözü ilə əvəz edilmişdir.
