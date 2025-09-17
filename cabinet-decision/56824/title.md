@@ -1,11 +1,10 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Energetika haqqında” Azərbaycan Respublikasının 2023-cü il 24 oktyabr tarixli 1006-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 5 dekabr tarixli 2372 nömrəli Fərmanının 2.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası” təsdiq edilsin (əlavə olunur).
 2. Azərbaycan Respublikasının Energetika Nazirliyi:
 2.1. enerji balansının tərtib edilməsi üçün energetika subyektlərindən alınan məlumatlara dair hesabat formaları və metodoloji izahları altı ay müddətində təsdiq etsin;
-2.2. bu Qərarın 2.1-ci bəndində qeyd olunan hesabat formalarının və metodoloji izahların, habelə hər il “Azərbaycan Respublikasının enerji balansı”nın layihəsinin tərtib edilməsi və icrasına nəzarət məqsədilə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının Dövlət Statistika Komitəsi, Azərbaycan Respublikasının Dövlət Neft Şirkəti, “Azərenerji” Açıq Səhmdar Cəmiyyəti, “Azərişıq” Açıq Səhmdar Cəmiyyəti, “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyəti və Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinin nümayəndələri də daxil olmaqla daimi fəaliyyət göstərən İşçi qrupun yaradılmasını və onun fəaliyyətinin əlaqələndirilməsini təmin etsin; [^1]
+2.2. bu Qərarın 2.1-ci bəndində qeyd olunan hesabat formalarının və metodoloji izahların, habelə hər il “Azərbaycan Respublikasının enerji balansı”nın layihəsinin tərtib edilməsi və icrasına nəzarət məqsədilə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi, Azərbaycan Respublikasının Dövlət Statistika Komitəsi, Azərbaycan Dövlət Su Ehtiyatları Agentliyi, Azərbaycan Respublikasının Dövlət Neft Şirkəti, “Azərenerji” Açıq Səhmdar Cəmiyyəti, “Azərişıq” Açıq Səhmdar Cəmiyyəti, “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyəti və Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinin nümayəndələri də daxil olmaqla daimi fəaliyyət göstərən İşçi qrupun yaradılmasını və onun fəaliyyətinin əlaqələndirilməsini təmin etsin;[^1]
 2.3. rəsmi internet səhifəsində “Azərbaycan Respublikasının enerji balansı” adlı məhdud giriş imkanlarına malik elektron məlumat bazasının on ay müddətində yaradılmasını təmin etsin;
 2.4. ölkədə istehsal (tədarük) olunan enerji və yanacaq növlərinin istiliktörətmə qabiliyyəti üzrə göstəricilərini müəyyən edərək, “Enerji məhsullarının şərti ölçü vahidlərinə orta çevrilmə əmsalları”nı səkkiz ay müddətində təsdiq etsin və rəsmi internet səhifəsində yerləşdirilməsini təmin etsin.
 3. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Qərarın 2.3-cü bəndində nəzərdə tutulmuş tədbirin həyata keçirilməsini təmin etmək məqsədilə müvafiq maliyyə vəsaitinin ayrılması üçün zəruri tədbirlər görsün.
@@ -28,9 +27,9 @@ QAYDASI
 2.2. Subyektlər hər il aprel ayının 15-dək enerji balansının tərtib edilməsi üçün bu Qaydanın 1.2-ci bəndində nəzərdə tutulan məlumatları Nazirlik tərəfindən təsdiq edilən hesabat formalarına uyğun olaraq Nazirliyə təqdim edir. Subyektlər məlumatları bu Qayda ilə müəyyən edilən müddətdə və düzgün təqdim etməlidirlər.
 2.3. Subyektlərin bu Qaydanın 2.2-ci bəndinə uyğun olaraq təqdim etdiyi məlumatlar İşçi qrup tərəfindən təhlil olunur və müvafiq düzəlişlərin edilməsi zərurəti yarandıqda, həmin məlumatlar İşçi qrupun rəyi əlavə olunaraq hər il may ayının 1-dək subyektlərə qaytarılır.
 2.4. İşçi qrupun rəyi nəzərə alınmaqla, subyektlər tərəfindən dəqiqləşdirilən məlumatlar hər il may ayının 15-dək yenidən Nazirliyə təqdim edilir.
-2.5. Nazirlik tərəfindən hər il iyun ayının 1-dək enerji balansının layihəsi tərtib olunur, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırılaraq təsdiq olunması üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.
+2.5. Nazirlik tərəfindən hər il iyun ayının 1-dək enerji balansının layihəsi tərtib edilir. Nazirlik həmin layihəni Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Dövlət Su Ehtiyatları Agentliyi ilə razılaşdıraraq Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir. Enerji balansının layihəsində dəyişiklik edilməsi zərurəti yarandığı təqdirdə Nazirlik bu barədə təklifləri və enerji balansının yenilənmiş layihəsini Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Dövlət Su Ehtiyatları Agentliyi ilə razılaşdırmaqla noyabr ayının 1-dək Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir.[^2]
 2.6. Bu Qaydanın 2.5-ci bəndinə uyğun olaraq təqdim edilmiş enerji balansının layihəsi noyabr ayının sonunadək Azərbaycan Respublikasının Nazirlər Kabineti tərəfindən təsdiq edilir və Nazirlik tərəfindən rəsmi internet səhifəsində məhdud giriş imkanlarına malik “Azərbaycan Respublikasının enerji balansı” elektron məlumat bazasında (bundan sonra – məlumat bazası) yerləşdirilir.
-2.7. Enerji resurslarının hərəkəti və qiymətlərində əhəmiyyətli dəyişikliklər baş verdiyi təqdirdə enerji balansının proqnoz göstəricilərinə müvafiq dəyişikliklərin edilməsi ilə bağlı təkliflər subyektlər tərəfindən dəyişikliklər baş verdiyi tarixdən 10 (on) gün müddətində Nazirliyə, Nazirlik tərəfindən dəyişikliklər baş verdiyi tarixdən 30 (otuz) gün müddətində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırılmaqla Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.
+2.7. Enerji resurslarının hərəkəti və qiymətlərində əhəmiyyətli dəyişikliklər baş verdiyi təqdirdə enerji balansının proqnoz göstəricilərinə müvafiq dəyişikliklərin edilməsi ilə bağlı təkliflər subyektlər tərəfindən dəyişikliklər baş verdiyi tarixdən 10 (on) gün müddətində Nazirliyə, Nazirlik tərəfindən dəyişikliklər baş verdiyi tarixdən 30 (otuz) gün müddətində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Dövlət Su Ehtiyatları Agentliyi ilə razılaşdırılmaqla Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.[^3]
 3. Enerji balansının icrasına nəzarət
 3.1. Enerji balansının icrasına nəzarət İşçi qrup tərəfindən həyata keçirilir.
 3.2. İşçi qrup subyektlər tərəfindən bu Qaydanın 2.2-ci bəndində nəzərdə tutulan hesabatların bu Qaydaya uyğun olaraq təqdim edilməsinə, eləcə də proqnozların icrasına nəzarət edir.
@@ -40,7 +39,7 @@ QAYDASI
 3.6. Bu Qaydanın 3.5-ci bəndində nəzərdə tutulan rüblük məlumatda enerji balansının faktiki göstəricisi proqnoz göstəricisindən 10 faizdən çox kənarlaşma olduğu halda rüblük məlumata bu kənarlaşma üzrə arayış əlavə edilir.
 3.7. İşçi qrup tərəfindən enerji balansının icrası barədə məlumatların təhlili, qiymətləndirilməsi aparılır, bu barədə rüblük (o cümlədən artan yekunla) arayışlar hazırlanaraq birinci rübün nəticələri üzrə cari ilin may ayının 15-dək, ikinci rübün nəticələri üzrə cari ilin avqust ayının 15-dək, üçüncü rübün nəticələri üzrə cari ilin noyabr ayının 15-dək, dördüncü rübün nəticələri üzrə isə növbəti ilin mart ayının 15-dək məlumat bazasında yerləşdirilir.
 3.8. Nazirlik bu Qaydanın 3.7-ci bəndində nəzərdə tutulan arayışlar əsasında enerji balansının cari il üzrə icra vəziyyəti haqqında (ayrı-ayrı subyektlər üzrə məlumatlar da daxil edilməklə) hesabatı növbəti ilin mart ayının 25-dək Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edir.
-3.9. Nazirlik Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası İqtisadiyyat Nazirliyinin, Azərbaycan Respublikası Maliyyə Nazirliyinin, Azərbaycan Respublikası Dövlət Statistika Komitəsinin, Azərbaycan Respublikası Dövlət Neft Şirkətinin, “Azərenerji” Açıq Səhmdar Cəmiyyətinin, “Azərişıq” Açıq Səhmdar Cəmiyyətinin, “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyətinin, Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinin və subyektlərin məlumat bazasına real vaxt rejimində çıxışını təmin edir. [^2]
+3.9. Nazirlik Azərbaycan Respublikası Nazirlər Kabinetinin, Azərbaycan Respublikası İqtisadiyyat Nazirliyinin, Azərbaycan Respublikası Maliyyə Nazirliyinin, Azərbaycan Respublikası Dövlət Statistika Komitəsinin, Azərbaycan Dövlət Su Ehtiyatları Agentliyinin, Azərbaycan Respublikası Dövlət Neft Şirkətinin, “Azərenerji” Açıq Səhmdar Cəmiyyətinin, “Azərişıq” Açıq Səhmdar Cəmiyyətinin, “Azəristiliktəchizat” Açıq Səhmdar Cəmiyyətinin, Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinin və subyektlərin məlumat bazasına real vaxt rejimində çıxışını təmin edir.[^4]
  |  | “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”na əlavə
 “Azərbaycan Respublikasının enerji balansı”nın strukturu
 (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)
@@ -436,122 +435,139 @@ Elektrik enerjisinin istehsalını və onun ötürülməsini vahid mərkəzdən 
  | ondan stansiyalar üzrə
 4.12. | Elektrik enerjisinin şindən buraxılışı | milyon kVt∙st
  | ondan stansiyalar üzrə
-4.13. | Müstəqil Elektrik Stansiyalarından (MES) daxil olan elektrik enerjisi | milyon kVt∙st
+4.13.[^5] | İdxal | milyon kVt∙st
+4.13.1. | paralel işin təmin edilməsi məqsədilə | milyon kVt∙st
+4.13.2. | kommersiya məqsədilə | milyon kVt∙st
+4.14. | İxrac | milyon kVt∙st
+4.14.1. | paralel işin təmin edilməsi məqsədilə | milyon kVt∙st
+4.14.2. | kommersiya məqsədilə | milyon kVt∙st
+4.15. | İdxal-ixracın saldosu | milyon kVt∙st
+4.16. | Müstəqil Elektrik Stansiyalarından (MES) daxil olan elektrik enerjisi | milyon kVt∙st
  | ondan stansiyalar üzrə
-4.14. | Tranzit ötürülən | milyon kVt∙st
-4.15. | İtkilər | milyon kVt∙st
+4.17. | Tranzit ötürülən | milyon kVt∙st
+4.18. | İtkilər | milyon kVt∙st
 %
-4.15.1. | İstehsalda | milyon kVt∙st
+4.18.1. | İstehsalda | milyon kVt∙st
 %
-4.15.2. | Ötürücü şəbəkədə | milyon kVt∙st
+4.18.2. | Ötürücü şəbəkədə | milyon kVt∙st
 %
-4.16. | İstehlaka verilən elektrik enerjisi | milyon kVt∙st
-4.16.1. | Yüksəkgərginlikli elektrik şəbəkəsindən birbaşa satılan (tranzitsiz) | milyon kVt∙st
+4.19. | İstehlaka verilən elektrik enerjisi | milyon kVt∙st
+4.19.1. | Yüksəkgərginlikli elektrik şəbəkəsindən birbaşa satılan (tranzitsiz) | milyon kVt∙st
  | ondan subyektlər üzrə
-4.16.2. | Paylayıcı elektrik şəbəkəsinə ötürülən (MES-lərdən tranzitsiz) | milyon kVt∙st
-4.17. | İstilik enerjisinin buraxılışı | min Qkal
+4.19.2. | Paylayıcı elektrik şəbəkəsinə ötürülən (MES-lərdən tranzitsiz) | milyon kVt∙st
+4.19.3.[^6] | Sənaye parklarının idarəedici təşkilatı | milyon kVt∙st
+4.19.3.1. | bərpa olunan enerji mənbələrindən istehsal edilmiş | milyon kVt∙st
+ | ondan mənbələr üzrə:
+4.19.3.2. | digər mənbələrdən istehsal edilmiş | milyon kVt∙st
+ | ondan mənbələr üzrə:
+4.20. | İstilik enerjisinin buraxılışı | min Qkal
  | ondan stansiyalar üzrə
-4.18. | Elektrik və istilik enerjisinin istehsalına sərf edilən şərti yanacaq | min ton
+4.21. | Elektrik və istilik enerjisinin istehsalına sərf edilən şərti yanacaq | min ton
  | elektrik enerjisinə | min ton
  | ondan stansiyalar üzrə
  | istilik enerjisinə | min ton
  | ondan stansiyalar üzrə
-4.18.1. | Təbii qaz
-4.18.1.1. | fiziki həcmdə | milyon m³
-4.18.1.2. | şərti yanacaq | min ton
-4.18.2. | Mazut
-4.18.2.1. | fiziki həcmdə | min ton
-4.18.2.2. | şərti yanacaq | min ton
-4.18.3. | Dizel
-4.18.3.1. | fiziki həcmdə | min ton
-4.18.3.2. | şərti yanacaq | min ton
-4.18.4. | Digər yanacaq
-4.18.4.1. | fiziki həcmdə | min ton
-4.18.4.2. | şərti yanacaq | min ton
-4.19. | 1 kVt·st elektrik enerjisinin buraxılışına sərf edilən şərti yanacaq | qr/kVt∙st
-4.20. | 1 kVt·st elektrik enerjisinin istehsalına sərf edilən şərti yanacaq | qr/kVt∙st
-4.21. | 1 Qkal istilik enerjisinin istehsalına sərf edilən şərti yanacaq | kq/Qkal
-4.22. | Alınan mazut | min ton
-4.23. | Ehtiyatda mazut qalığı | min ton
+4.21.1. | Təbii qaz
+4.21.1.1. | fiziki həcmdə | milyon m³
+4.21.1.2. | şərti yanacaq | min ton
+4.21.2. | Mazut
+4.21.2.1. | fiziki həcmdə | min ton
+4.21.2.2. | şərti yanacaq | min ton
+4.21.3. | Dizel
+4.21.3.1. | fiziki həcmdə | min ton
+4.21.3.2. | şərti yanacaq | min ton
+4.21.4. | Digər yanacaq
+4.21.4.1. | fiziki həcmdə | min ton
+4.21.4.2. | şərti yanacaq | min ton
+4.22. | 1 kVt·st elektrik enerjisinin buraxılışına sərf edilən şərti yanacaq | qr/kVt∙st
+4.23. | 1 kVt·st elektrik enerjisinin istehsalına sərf edilən şərti yanacaq | qr/kVt∙st
+4.24. | 1 Qkal istilik enerjisinin istehsalına sərf edilən şərti yanacaq | kq/Qkal
+4.25. | Alınan mazut | min ton
+4.26. | Ehtiyatda mazut qalığı | min ton
 Elektrik enerjisinin paylanması və satışını həyata keçirən müəssisələr
-4.24. | Alınan elektrik enerjisi | milyon kVt∙st
-4.25. | İtkilər | milyon kVt∙st
+4.27. | Alınan elektrik enerjisi | milyon kVt∙st
+4.28. | İtkilər | milyon kVt∙st
 %
-4.25.1. | Texnoloji itkilər | milyon kVt∙st
+4.28.1. | Texnoloji itkilər | milyon kVt∙st
 %
-4.26. | İstehlak (satış) | milyon kVt∙st
-4.26.1. | Əhali | milyon kVt∙st
-4.26.2. | Qeyri-əhali | milyon kVt∙st
-4.26.2.1. | sənaye | milyon kVt∙st
-4.26.2.2. | tikinti | milyon kVt∙st
-4.26.2.3. | kənd təsərrüfatı | milyon kVt∙st
-4.26.2.4. | ticarət və xidmət | milyon kVt∙st
-4.26.2.5. | nəqliyyat | milyon kVt∙st
+4.29. | İstehlak (satış) | milyon kVt∙st
+4.29.1. | Əhali | milyon kVt∙st
+4.29.2. | Qeyri-əhali | milyon kVt∙st
+4.29.2.1. | sənaye | milyon kVt∙st
+4.29.2.1.1. | sənaye parklarının idarəedici təşkilatı[^7] | milyon kVt∙st
+4.29.2.1.1.1. | bərpa olunan enerji mənbələrindən istehsal edilmiş | milyon kVt∙st
+ | ondan mənbələr üzrə:
+4.29.2.1.1.2. | digər mənbələrdən istehsal edilmiş | milyon kVt∙st
+ | ondan mənbələr üzrə:
+4.29.2.2. | tikinti | milyon kVt∙st
+4.29.2.3. | kənd təsərrüfatı | milyon kVt∙st
+4.29.2.4. | ticarət və xidmət | milyon kVt∙st
+4.29.2.5. | nəqliyyat | milyon kVt∙st
  | avtomobil | milyon kVt∙st
  | dəmir yolu | milyon kVt∙st
  | digər | milyon kVt∙st
-4.26.2.6. | büdcə təşkilatları | milyon kVt∙st
-4.26.2.7. | digər sahələr | milyon kVt∙st
+4.29.2.6. | büdcə təşkilatları | milyon kVt∙st
+4.29.2.7. | digər sahələr | milyon kVt∙st
 Naxçıvan Muxtar Respublikasında elektrik enerjisinin hərəkəti
-4.27. | Elektrik enerjisinin istehsalı | milyon kVt∙st
+4.30. | Elektrik enerjisinin istehsalı | milyon kVt∙st
  | ondan stansiyalar üzrə
-4.28. | Enerji istehsalında xüsusi sərfiyyat | milyon kVt∙st
+4.31. | Enerji istehsalında xüsusi sərfiyyat | milyon kVt∙st
 %
  | ondan stansiyalar üzrə
-4.29. | Elektrik enerjisinin şindən buraxılışı | milyon kVt∙st
+4.32. | Elektrik enerjisinin şindən buraxılışı | milyon kVt∙st
  | ondan stansiyalar üzrə
-4.30. | İtkilər | milyon kVt∙st
+4.33. | İtkilər | milyon kVt∙st
 %
-4.30.1. | İstehsalda | milyon kVt∙st
+4.33.1. | İstehsalda | milyon kVt∙st
 %
-4.30.2. | Ötürücü şəbəkədə | milyon kVt∙st
+4.33.2. | Ötürücü şəbəkədə | milyon kVt∙st
 %
-4.30.3. | Paylayıcı şəbəkədə | milyon kVt∙st
+4.33.3. | Paylayıcı şəbəkədə | milyon kVt∙st
 %
-4.31. | İstehlak | milyon kVt∙st
-4.31.1. | Əhali | milyon kVt∙st
-4.31.2. | Qeyri-əhali | milyon kVt∙st
-4.31.2.1. | sənaye | milyon kVt∙st
-4.31.2.2. | tikinti | milyon kVt∙st
-4.31.2.3. | kənd təsərrüfatı | milyon kVt∙st
-4.31.2.4. | ticarət və xidmət | milyon kVt∙st
-4.31.2.5. | nəqliyyat | milyon kVt∙st
+4.34. | İstehlak | milyon kVt∙st
+4.34.1. | Əhali | milyon kVt∙st
+4.34.2. | Qeyri-əhali | milyon kVt∙st
+4.34.2.1. | sənaye | milyon kVt∙st
+4.34.2.2. | tikinti | milyon kVt∙st
+4.34.2.3. | kənd təsərrüfatı | milyon kVt∙st
+4.34.2.4. | ticarət və xidmət | milyon kVt∙st
+4.34.2.5. | nəqliyyat | milyon kVt∙st
  | avtomobil | milyon kVt∙st
  | dəmir yolu | milyon kVt∙st
  | digər | milyon kVt∙st
-4.31.2.6. | büdcə təşkilatları | milyon kVt∙st
-4.31.2.7. | digər sahələr | milyon kVt∙st
-4.32. | Elektrik enerjisinin istehsalına sərf edilən şərti yanacaq | min ton
-4.32.1. | Təbii qaz
-4.32.1.1. | fiziki həcmdə | milyon m³
-4.32.1.2. | şərti yanacaq | min ton
-4.32.2. | Digər yanacaq
-4.32.2.1. | fiziki həcmdə | min ton
-4.32.2.2. | şərti yanacaq | min ton
-4.33. | 1 kVt·st elektrik enerjisinin buraxılışına sərf edilən şərti yanacaq | qr/kVt·st
-4.34. | 1 kVt·st elektrik enerjisinin istehsalına sərf edilən şərti yanacaq | qr/kVt·st
+4.34.2.6. | büdcə təşkilatları | milyon kVt∙st
+4.34.2.7. | digər sahələr | milyon kVt∙st
+4.35. | Elektrik enerjisinin istehsalına sərf edilən şərti yanacaq | min ton
+4.35.1. | Təbii qaz
+4.35.1.1. | fiziki həcmdə | milyon m³
+4.35.1.2. | şərti yanacaq | min ton
+4.35.2. | Digər yanacaq
+4.35.2.1. | fiziki həcmdə | min ton
+4.35.2.2. | şərti yanacaq | min ton
+4.36. | 1 kVt·st elektrik enerjisinin buraxılışına sərf edilən şərti yanacaq | qr/kVt·st
+4.37. | 1 kVt·st elektrik enerjisinin istehsalına sərf edilən şərti yanacaq | qr/kVt·st
 Digər elektrik stansiyaları
-4.35. | Elektrik enerjisinin istehsalı | milyon kVt∙st
+4.38. | Elektrik enerjisinin istehsalı | milyon kVt∙st
  | ondan stansiyalar üzrə
-4.36. | Enerji istehsalında xüsusi sərfiyyat | milyon kVt∙st
+4.39. | Enerji istehsalında xüsusi sərfiyyat | milyon kVt∙st
 %
  | ondan stansiyalar üzrə
-4.37. | Elektrik enerjisinin şindən buraxılışı | milyon kVt∙st
+4.40. | Elektrik enerjisinin şindən buraxılışı | milyon kVt∙st
  | ondan stansiyalar üzrə
-4.38. | Enerji sisteminə ötürülən elektrik enerjisi | milyon kVt∙st
-4.39. | İstilik enerjisinin buraxılışı | min Qkal
-4.40. | Elektrik və istilik enerjisinin istehsalına sərf edilən şərti yanacaq | min ton
-4.40.1. | İstilik elektrik stansiyaları üzrə | min ton
-4.40.1.1. | elektrik enerjisinə | min ton
-4.40.1.2. | istilik enerjisinə | min ton
-4.40.2. | Tullantı və biokütlə elektrik stansiyaları üzrə | min ton
-4.41. | 1 kVt·st elektrik enerjisinin buraxılışına sərf edilən şərti yanacaq
-4.41.1. | İstilik elektrik stansiyaları üzrə | qr/kVt∙st
-4.41.2. | Tullantı və biokütlə elektrik stansiyaları üzrə | qr/kVt∙st
-4.42. | 1 kVt·st elektrik enerjisinin istehsalına sərf edilən şərti yanacaq
-4.42.1. | İstilik elektrik stansiyaları üzrə | qr/kVt∙st
-4.42.2. | Tullantı və biokütlə elektrik stansiyaları üzrə | qr/kVt∙st
-4.43. | 1 Qkal istilik enerjisinin istehsalına sərf edilən şərti yanacaq | kq/Qkal
+4.41. | Enerji sisteminə ötürülən elektrik enerjisi | milyon kVt∙st
+4.42. | İstilik enerjisinin buraxılışı | min Qkal
+4.43. | Elektrik və istilik enerjisinin istehsalına sərf edilən şərti yanacaq | min ton
+4.43.1. | İstilik elektrik stansiyaları üzrə | min ton
+4.43.1.1. | elektrik enerjisinə | min ton
+4.43.1.2. | istilik enerjisinə | min ton
+4.43.2. | Tullantı və biokütlə elektrik stansiyaları üzrə | min ton
+4.44. | 1 kVt·st elektrik enerjisinin buraxılışına sərf edilən şərti yanacaq
+4.44.1. | İstilik elektrik stansiyaları üzrə | qr/kVt∙st
+4.44.2. | Tullantı və biokütlə elektrik stansiyaları üzrə | qr/kVt∙st
+4.45. | 1 kVt·st elektrik enerjisinin istehsalına sərf edilən şərti yanacaq
+4.45.1. | İstilik elektrik stansiyaları üzrə | qr/kVt∙st
+4.45.2. | Tullantı və biokütlə elektrik stansiyaları üzrə | qr/kVt∙st
+4.46. | 1 Qkal istilik enerjisinin istehsalına sərf edilən şərti yanacaq | kq/Qkal
 5. Hidrogen
 5.1. | İstehsalı | ton
 5.2. | İdxalı | ton
@@ -600,7 +616,17 @@ Digər elektrik stansiyaları
 Qeyd. Ayrı-ayrı subyektlər, elektrik stansiyaları və idxal-ixrac ölkələri üzrə ətraflı məlumatlar müvafiq göstəricilərin alt sətirlərində qeyd olunur.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2025-ci il, “Xalq” qəzeti, 11 aprel 2025-ci il, № 70, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 303)
+2. 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 869)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2-ci bənddən “Cəmiyyəti və Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar” sözləri çıxarılmışdır.
-[^2]: 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 3.9-cu bəndindən “, Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinin” sözləri çıxarılmışdır.
+    16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2-ci bəndə “Komitəsi” sözündən sonra “, Azərbaycan Dövlət Su Ehtiyatları Agentliyi” sözləri əlavə edilmişdir.
+[^2]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 2.5-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2.5. Nazirlik tərəfindən hər il iyun ayının 1-dək enerji balansının layihəsi tərtib olunur, Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Maliyyə Nazirliyi ilə razılaşdırılaraq təsdiq olunması üçün Azərbaycan Respublikasının Nazirlər Kabinetinə təqdim edilir.
+[^3]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 2.7-ci bəndində “və Azərbaycan Respublikasının Maliyyə Nazirliyi” sözləri “, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Dövlət Su Ehtiyatları Agentliyi” sözləri ilə əvəz edilmişdir.
+[^4]: 19 mart 2025-ci il tarixli 92 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 3.9-cu bəndindən “, Dövlət Kontrakt Korporasiyası “Azərkontrakt” Açıq Səhmdar Cəmiyyətinin” sözləri çıxarılmışdır.
+    16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji balansının hazırlanması, təsdiq edilməsi və icrasına nəzarət Qaydası”nın 3.9-cu bəndinə “Komitəsinin” sözündən sonra “, Azərbaycan Dövlət Su Ehtiyatları Agentliyinin” sözləri əlavə edilmişdir.
+[^5]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturun (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” 4.13 - 4.43-cü sətirləri müvafiq olaraq 4.16 - 4.46-cı sətirlər hesab olunmuşdur və yeni məzmunda 4.13 - 4.15-ci sətirlər əlavə edilmişdir.
+[^6]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.19.3-cü alt sətir əlavə edilmişdir.
+[^7]: 16 sentyabr 2025-ci il tarixli 269 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasının enerji balansı”nın strukturuna (əvvəlki iki ilin faktiki, cari ilin gözlənilən, növbəti ilin illik, rüblük və sonrakı üç il üzrə illik)” yeni məzmunda 4.29.2.1.1-ci alt sətir əlavə edilmişdir.
