@@ -1,7 +1,7 @@
 “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Əmək Məcəlləsinin 115-ci maddəsinin ikinci hissəsinə uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı" təsdiq edilsin.
+1. “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı” təsdiq edilsin.
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 5 iyul 2004-cü il
@@ -2663,7 +2663,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Fəhlələr və mütəxəssislər | 6
 154 | Poroplastlar və onlardan olan məmulatların istehsalı
  | Fəhlələr və mütəxəssislər | 6
-155 | Fenoplastların, aminoplastların, pulverbakelitin, faolitin, voloknitin, asbestli kütlələrin, asbovinilin, arzamitin, ATM-nin, FKF-nin, miporların, VDU-nun istehsalı
+155 | Fenoplastların, aminoplastların, pulverbakelitin, faolitin, voloknitin, asbestli kütlələrin, asbovinilin, arzamitin, ATM-nin, FKF-nin, miporların, VDU-nun istehsalı * (155-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
  | Fəhlələr və mütəxəssislər | 6
 156 | Bitumlu-asfalt kütləsinin istehsalı
  | Fəhlələr və mütəxəssislər | 6
@@ -3150,7 +3150,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Fəhlələr və mütəxəssislər | 6
 394 | Təcrübəvi-eksperimental istehsalat
  | Fəhlələr və mütəxəssislər | 6
- | Asbestli texniki məmulatların istehsalı Toxuculuq istehsalı
+ | Asbestli texniki məmulatların istehsalı Toxuculuq istehsalı*
 395 | Hazırlıq, darayıcı, əyirici, toxucu, naxışvurucu, toxunma əyləc lentlərin və digər asbestli məmulatların qaldırıcı-nəqliyyat mexanizmlərinin xidməti üzrə fəhlələr
 396 | Məftil-dartma bölmələrinin fəhlələri və mütəxəssisləri
 397 | Digər mütəxəssislər
@@ -3693,10 +3693,10 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 8 | Vulkanizatorçu | 6
 9 | Bərk ərintilərdən və almazlardan olan gözlüklərin emalı ilə məşğul olan filyerlərin hazırlayıcısı | 6
 10 | Aşağıdakı işlərdə məşğul olan kabel simlərinin izoləedicisi:
- | a) stiroflekslə, deltaasbestlə, kapronla, rezin və ftoroplastlı lentlə izoləetmədə | 6
+ | a) stiroflekslə, deltaasbestlə, kapronla, rezin və ftoroplastlı lentlə izoləetmədə * (10-cu bəndin ikinci abzasında Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
  | b) şüşəliflə, şüşəparçayla, şüşəlentlə izolədə, eləcə də üzvi birləşməli silisium laklar tətbiq edilməklə izolədə | 6
 11 | Aşağıdakı izolə işlərində məşğul olan məftillərin izoləedicisi:
- | a) stiroflekslə, deltaasbestlə, kapronla, rezin və ftoroplast lentlə | 6
+ | a) stiroflekslə, deltaasbestlə, kapronla, rezin və ftoroplast lentlə * (10-cu bəndin ikinci abzasında Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
  | b) şüşəliflə, şüşəparçayla, şüşəlentlə, eləcə də üzvi birləşməli silisium laklar tətbiq etməklə izolədə | 6
 12 | Yalnız quru sınaq aparatlarında izolə edilmiş simlərin və kabellərin sınaqdan keçiricisi | 6
 13 | Rezin qatışıqların kalandrlayıcısı | 6
@@ -3872,7 +3872,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 112 | Qurğuşun-qalaylı lehimlə bandajların lehimlənməsində daima məşğul olan bandajlayıcı | 6
 113 | Benzol, toluol, ksilol olan laklarla və üzvi birləşməli silisium və digər zəhərli həlledicilər olan laklarla hopdurulmuş materiallardan izolə materiallarının hazırlanması işlərində daima məşğul olan izolə hissələrinin hazırlayıcısı | 6
 114 | Arakəsmələrin və makaraların izolə edilməsində məşğul olan izoləedici:
- | a) isti vəziyyətdə və təbəqəli asbestlə polixlorvinil lentlə (şüşəparça, şüşəlif, şüşəlent) şüşə izolədə | 6
+ | a) isti vəziyyətdə və təbəqəli asbestlə polixlorvinil lentlə (şüşəparça, şüşəlif, şüşəlent) şüşə izolədə * (114-cü bəndin ikinci abzasında Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
  | b) üzvi birləşməli silisium laklar tətbiq edilməklə (şüşəparça, şüşəlif, şüşəlent) şüşə izolədə | 6
 115 | Epoksid və poliefir qatranla transformatorların sarğılarının izoləsində məşğul olan izoləçi; dördxlorlu karbon tətbiq edilməklə işlərdə məşğul olan lent şəkilli nüvələrin hazırlayıcısı və kürəçi-vakuumçu | 6
 116 | Şüşəizolə ilə (şüşəparça, şüşəlif, şüşəlent) arakəsmələri və makaraların sarınmasında izolə və sarğı sexlərində (sahələrində) bilavasitə məşğul olan elektrolizə materiallarının istehsalında nəzarətçi | 6
@@ -4328,7 +4328,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 174 | Avtoklavların enerji doldurucusu | 6
 175 | Pyezokvars kristalının alınması üzrə operator | 6
 176 | Çox dəqiq kəsmənin operatoru | 6
-177 | Avtoklavların kvarsdan təmizlənməsi üzrə və onların asbestli isti izolyasiya ilə təmirində məşğul olan presləyici-çilingər | 6
+177 | Avtoklavların kvarsdan təmizlənməsi üzrə və onların asbestli isti izolyasiya ilə təmirində məşğul olan presləyici-çilingər * (177-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 178 | Daima flüorit turşusu ilə pyezokvarsın aşındırılması işlərində məşğul olan aşındırmada dəqiq aşındırmaçı | 6
 179 | Aşağıdakı işlərdə məşğul olan pyezokvars lövhələri və kristalların pardaqlayıcısı:
  | a) yaş pardaqlamada | 6
@@ -4586,7 +4586,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 134 | Armatur torları və karkasların qaynaqçısı | 6
 135 | Sabun emulsiyasında, kükürd turşusundan və yağlardan sürtkü yağlayıcının hazırlanması ilə məşğul olan emulsiya bişirən | 6
 136 | Buxarvermə kameralarına, qarışdırıcı qovşaqların elektrik avadanlığına və yapışdırıcıların boşaldılması və nəql edilməsi üzrə avadanlığa xidmət ilə məşğul olan elektrik avadanlığına xidmət üzrə elektrik montyoru, elektrik avadanlığının təmiri üzrə elektrik montyoru | 6
- | Asbestsement məmulatlarının istehsalı
+ | Asbestsement məmulatlarının istehsalı * (“Asbestsement məmulatlarının istehsalı” hissəsində Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
 137 | Aşağıdakı işlərdə məşğul olan xırdalayıcı maşının maşinisti:
  | a) quru üsulla emalda | 6
  | b) emal olunan asbestin nəmləşdirilməsində | 6
@@ -4594,7 +4594,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 139 | Qollendorçu | 6
 140 | İçi boş asbestsementli məmulatların yığımı üzrə işlərlə məşğul olan asbestsement və asbestkülçəli məmulatların astarçəkəni | 6
 141 | Avtomatik olmayan dozalama zamanı işlərdə çalışan asbestin dozalayıcısı | 6
-42 | Təbəqə (list) qəlibləyici maşınların maşinisti | 6
+142 | Təbəqə (list) qəlibləyici maşınların maşinisti | 6
 143 | Borucuqlu maşının maşinisti | 6
 144 | Dozalayıcı və qarışdırıcıya xidmət ilə məşğul olan qarışdırıcı və yoğurucu-qarışdırıcının maşinisti | 6
 145 | Daima üzçəkməklə məşğul olan silindirlərin üzləyicisi | 6
@@ -4605,15 +4605,15 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 149 | Pekin qalaqla yüklənməsi ilə məşğul olan yükvuran fəhlə | 6
 150 | Pek suspenzini dozalaşdıran | 6
 151 | Peki xırdalayan | 6
-152 | Tərkibində metanol, benzol və onların törəmələri toluol və ksilol olan emallar və laklar, perxlorvinilli, nitrosellülozlu laklar və emallarla asbestsementli üzlük plitələrin rənglənməsi ilə daima məşğul əngsaz | 6
-153 | Hazırlıq bölməsində və asbestsementli üzlük plitələrin rənglənməsi bölməsində avadanlığa xidmət ilə daima məşğul olan təmirçi-çilingər | 6
+152 | Tərkibində metanol, benzol və onların törəmələri toluol və ksilol olan emallar və laklar, perxlorvinilli, nitrosellülozlu laklar və emallarla asbestsementli üzlük plitələrin rənglənməsi ilə daima məşğul əngsaz * (152-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
+153 | Hazırlıq bölməsində və asbestsementli üzlük plitələrin rənglənməsi bölməsində avadanlığa xidmət ilə daima məşğul olan təmirçi-çilingər * (153-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 154 | Örtülü binada işlərlə məşğul olan nəqledici:
  | a) sementin nəql edilməsində | 6
- | b) asbestin nəql edilməsində | 6
-155 | Pek ilə işlərdə məşğul olan asbestsementli plitələrin frezerçisi | 6
-156 | Quru üsulla asbestsement məmulatlarının emalında məşğul olan asbestsement və asbestkülçəli plitələrin cilalayıcısı | 6
-157 | Pek tətbiq edilməklə asbestsementli plitələrin istehsalında məşğul olan usta | 6
-158 | Perxlorvinil, nitrosellülozlu və tərkibində benzol, metanol və onların törəmələri: toluol, ksilol olan digər emallar və laklarla asbestsementli üzləyici plitələrin rənglənməsi sahəsində bilavasitə örtülü binalarda məşğul olan usta | 6
+ | b) asbestin nəql edilməsində * (154-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
+155 | Pek ilə işlərdə məşğul olan asbestsementli plitələrin frezerçisi * (155-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
+156 | Quru üsulla asbestsement məmulatlarının emalında məşğul olan asbestsement və asbestkülçəli plitələrin cilalayıcısı * (156-cı bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
+157 | Pek tətbiq edilməklə asbestsementli plitələrin istehsalında məşğul olan usta * (157-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
+158 | Perxlorvinil, nitrosellülozlu və tərkibində benzol, metanol və onların törəmələri: toluol, ksilol olan digər emallar və laklarla asbestsementli üzləyici plitələrin rənglənməsi sahəsində bilavasitə örtülü binalarda məşğul olan usta * (158-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
  | Rulonlu örtük və izolyasiya materiallarının istehsalı
 159 | Hopdurucu aqreqatlarda aparatçı | 6
 160 | Bitumun oksidləşdirilməsində (turşulaşdırılması) aparatçı | 6
@@ -4625,10 +4625,10 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | a) bərk yanacaqla işləyən | 6
  | b) duru və qaz yanacağı ilə işləyən | 6
 166 | Slyudanın xırdalayıcısı | 6
-167 | İşdə bitum və asbestlə məşğul olan bitum tədarükçüsü | 6
+167 | İşdə bitum və asbestlə məşğul olan bitum tədarükçüsü * (167-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 168 | Aşağıdakı işlərlə məşğul olan bişirmə qazanlarının yükləyicisi:
  | a) pek ilə | 6
- | b) bitumla və asbestlə | 6
+ | b) bitumla və asbestlə * (168-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 169 | İşdə kartonla məşğul olan yumaqlayıcı-yapışdırıcı dəzgahın operatoru | 6
 170 | İzolun istehsalında çalışan, rezin qatışıqlarının kalandrlayıcısı | 6
 171 | Lifli xammalın qəbulu ilə məşğul olan sellüloz-kağız istehsalının nəzarətçisi | 6
@@ -4895,13 +4895,13 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 376 | Mədəndə işlə məşğul olan yol-xətt fəhləsi | 6
 377 | Karxanalarda işlə məşğul olan sənaye-dəmir yolu nəqliyyatının hərəkət xidmətinin fəhlələri | 6
 378 | Boş süxurun ayrılması, filizin növlərə ayrılmasında məşğul olan dağ-mədən fəhləsi | 12
-379 | Filizi və asbesti qəbul edən | 6
+379 | Filizi və asbesti qəbul edən * (379-cu bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 380 | Texnoloji dağ-mədən avadanlığına xidmət ilə məşğul olan təmirçi-çilingər; dağ-mədən nəqliyyat avadanlığının təmiri ilə məşğul olan fəhlələr | 6
 381 | Civə düzləndiricilərinə xidmət ilə məşğul olan dartma yarımstansiyalarının elektrik montyoru | 12
 382 | Texnoloji dağ-mədən avadanlığına xidmət ilə məşğul olan elektrik avadanlığına xidmət üzrə elektrik montyoru | 6
 383 | Kontakt şəbəkəsinin elektrik montyoru, rabitə elektrik montyoru, siqnalizasiya, mərkəzləşdirmə və blokirovka cihazlarının elektrik montyoru | 6
-384 | Asbestin əllə hasilatı, perforatorlu qazma və partladıcı işlər üzrə usta | 6
- | Asbestin zənginləşdirilməsi
+384 | Asbestin əllə hasilatı, perforatorlu qazma və partladıcı işlər üzrə usta * (384-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
+ | Asbestin zənginləşdirilməsi * (“Asbestin zənginləşdirilməsi” hissədə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
 385 | Dağ-mədən emalı fabrikində işlə məşğul olan yükvurucunun sürücüsü | 6
 386 | Toz kameralarından tozun boşaldılması ilə məşğul olan tozu yükləyib-boşaldan | 18
 387 | Dağ-mədən emalı fabriklərində işlərdə məşğul olan laylarda yükləyib-boşaldan | 18
@@ -5967,7 +5967,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Tikiş istehsalatı
 374 | Rezinlənmiş və pudralanmış parçalardan kimyəvi mühafizə məmulatları istehsalında bilavasitə məşğul olan işçilər | 6
 375 | Tullantıları hazırlayan | 6
-376 | Asbest parçasından olan hissələrin kəsilməsi ilə məşğul olan biçib-kəsən | 6
+376 | Asbest parçasından olan hissələrin kəsilməsi ilə məşğul olan biçib-kəsən * (376-cı bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 377 | Anilin və urzollu rənglərlə rənglənmiş xəzlərlə işlərdə məşğul olan xəzçi-biçici | 6
 378 | Fetr şlyapa, papaq və furajkaların əllə nəm-isti emalında məşğul olan tikicilik məmulatlarının termo-emaledicisi | 6
  | Dəridən olan texniki məmulatların istehsalı
@@ -6001,12 +6001,12 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 402 | Metal üzərində dekorativ yazıların rəssamı | 6
 403 | Quru üsulla laklanmış və astarlanmış məmulatların cilalanması ilə məşğul olan məcməyilərin cilalayıcısı | 6
 404 | Nitrozamazka tətbiq olunmaqla məcməyilərin zamazkalanması ilə məşğul olan zamazkalayıcı | 6
- | XXVII. Yeyinti sənayesi
+ | XXVII. Qida sənayesi[^2]
  | Ət sənayesi, ət istehsalı
 1 | Hidrolizli və buxarlayıcı qurğulara xidmət ilə məşğul olan bulyon kubiklərin istehsalının aparatçısı | 6
 2 | Qanın emalı üzrə aparatçı | 6
-3 | İsti qazanların xidməti zamanı yeyinti yağları istehsalının aparatçısı | 6
-4 | Qazanlara xidmət ilə məşğul olan yemlərin hazırlayıcısı | 6
+3 | İsti qazanların xidməti zamanı qida yağları istehsalının aparatçısı | 6
+4 | Qazanlara xidmət ilə məşğul olan yem məhsullarının hazırlayıcısı[^3] | 6
 5 | Konservlərin sterilizə edilməsinin aparatçısı | 6
 6 | Əlavə məhsulların termik emalının aparatçısı | 6
 7 | Qəssab | 6
@@ -6030,7 +6030,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 25 | Əti sümükdən ayıran | 6
 26 | Əlavə məhsulların ütülməsi ilə məşğul olan əlavə məhsulların termik emalının aparatçısı | 6
 27 | Gönlərin yuyulması ilə məşğul olan gönlərin emaledicisi; gönlərin duzlayıcısı | 6
-28 | Unun ələnməsi ilə məşğul olan yeyinti xammalının və materiallarının hazırlayıcısı | 6
+28 | Unun ələnməsi ilə məşğul olan qida xammalının və materiallarının hazırlayıcısı | 6
 29 | Zal və kamera tipli termostatlı şöbələrdə məşğul olan fəhlələr | 6
 30 | Yoluxucu xəstəliklərlə şübhə doğuran (brusellyoz, qarayara, sap, vərəm) malın emalı üzrə sanitar sallaqxanalarında müntəzəm məşğul olan fəhlələr | 6
 31 | Tullantıların, qanın, bağırsaqların və onların çıxarlarının sexlərdən yığışdırılması, daşınıb aparılması üzrə fəhlələr | 6
@@ -6049,7 +6049,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 44 | Gön konservləşdirmə istehsalında çalışan gönləri növlərə ayıran | 6
 45 | Tükün, yunun və qılın emaledicisi; darayıcı maşınlara xidmət edən darayıcı və qarışdırıcı maşınların maşinisti; əllə qılın, lifin və tükün daranması ilə, qılın və digər məmulatların ağardılması ilə məşğul olan qıl-tüklü material və məmulatların təmizləyicisi, qıl və tükün termotəmizləyicisi | 6
 46 | Bişməarası işlərdə fəhlə | 6
-47 | Dərman və tibb vasitələrinin istehsalında qabların sterilizasiyasında məşğul olan material və preparatların sterilizatorçusu[^2] | 6
+47 | Dərman və tibb vasitələrinin istehsalında qabların sterilizasiyasında məşğul olan material və preparatların sterilizatorçusu[^4] | 6
 48 | Çənlərin (qaşpillərin) duzlanması və yüklənib-boşaldılması ilə məşğul olan gön duzlayan | 6
 49 | Duzlanmış məhsulla xammalın tay bağlanması ilə məşğul olan gön duzlayan | 6
 50 | İstehsalatın isti sahələrinin (kameraların, qazanların) yığışdırılması ilə məşğul olan istehsalat sahələrini yığışdıran | 6
@@ -6060,7 +6060,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 54 | Quşu konveyerə asmaqla məşğul olan quş emal edən | 6
 55 | Ət kəsilən sexdən texniki tullantıların daşınması ilə məşğul olan köməkçi fəhlə | 6
 56 | Quşun qızardılması ilə məşğul olan quş və dovşan ətindən xörək məmulatlarını hazırlayan | 6
-57 | Yemlərin bişirilməsi ilə məşğul olan yemləri hazırlayan | 6
+57 | Yem məhsullarının bişirilməsi ilə məşğul olan yem məhsullarını hazırlayan | 6
 58 | Diri quşun qəbulu və növlərə ayrılması ilə məşğul olan diri quş və dovşanları qəbul edib növlərə ayıran | 6
 59 | Mum kütləsinin regenerasiyasında aparatçı | 6
 60 | Quşun kəsilməsi ilə məşğul olan quş emal edən | 6
@@ -6069,10 +6069,10 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 63 | Qəfəslərin təmizlənməsi ilə məşğul olan quşçu və qəfəslərin dezinfeksiyası ilə məşğul olan dezinfektor | 6
  | Lələk-pərqu istehsalı
 64 | Pərqunun və lələyin yüklənməsi və boşaldılması ilə daima məşğul olan yükləyici | 6
-65 | Lələyin dozalanmasında məşğul olan yeyinti məhsullarının dozalayıcısı | 6
+65 | Lələyin dozalanmasında məşğul olan qida məhsullarının dozalayıcısı | 6
 66 | Lələk-pərqu emaledici maşınlarının maşinisti, yumşaq taranı çırpan | 6
 67 | Balış üzlərinin lələk-pərqu qatışığı ilə doldurulması və onların tikilməsi ilə məşğul olan lələk-pərqu məmulatlarını hazırlayan | 6
-68 | Lələk-pərqu xammalın yenidən emalı üzrə maşınların sazlanması ilə məşğul olan yeyinti məhsullarının istehsalında avadanlığın sazlayıcısı; | 6
+68 | Lələk-pərqu xammalın yenidən emalı üzrə maşınların sazlanması ilə məşğul olan qida məhsullarının istehsalında avadanlığın sazlayıcısı; | 6
 69 | Lələk-pərqu xammalının və yarımfabrikatların daşınması, yüklənməsi və boşaldılması ilə məşğul olan köməkçi fəhlə | 6
 70 | Pərqu ədyalların sırınması ilə məşğul olan lələk-pərqu məmulatlarını hazırlayan | 6
 71 | Lələk məmulatların təmizlənməsi ilə məşğul olan lələk-pərqu məmulatlarını hazırlayan | 6
@@ -6084,13 +6084,13 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 76 | Jelatinin birləşməsi ilə məşğul olan jelatinləşdirmənin aparatçısı | 6
 77 | Qaz konservləşdirməsinin aparatçısı | 6
 78 | Distillə aparatçısı | 6
-79 | Sümük yapışqanı istehsalında aparatçı, diffuzorların yükləyicisi (boşaldıcısı), ekstraktorlardan yüklənməsi (boşaldılması) ilə məşğul olan yeyinti məhsulunun yükləyicisi (boşaldıcısı) | 6
+79 | Sümük yapışqanı istehsalında aparatçı, diffuzorların yükləyicisi (boşaldıcısı), ekstraktorlardan yüklənməsi (boşaldılması) ilə məşğul olan qida məhsulunun yükləyicisi (boşaldıcısı) | 6
 80 | Külləmə aparatçısı və neytrallaşdırma aparatçısı | 6
 81 | Buxara verilmiş sümüyün qurudulmasında aparatçı | 6
 82 | Yapışqan və jelatinin qurudulmasında aparatçı, jelatinin qurudulması ilə məşğul olan jelatinləşdirmənin aparatçısı | 6
-83 | Sümük ununun taraya qablaşdırılması ilə məşğul olan yeyinti məhsulunun dozalayıcısı | 6
+83 | Sümük ununun taraya qablaşdırılması ilə məşğul olan qida məhsulunun dozalayıcısı | 6
 84 | Quru yapışqanın və jelatinin xırdalanması ilə məşğul olan xırdalayıcı qurğuların maşinisti, yapışqanın köçürülməsi və qablaşdırılması ilə məşğul olan yapışqan götürücüsü, jelatinin qablaşdırılması ilə məşğul olan yerləşdirici-qablaşdırıcı | 6
-85 | Jelatin istehsalında məşğul olan yeyinti məhsullarının nəzarətçisi | 6
+85 | Jelatin istehsalında məşğul olan qida məhsullarının nəzarətçisi | 6
 86 | Sümüyün xırdalanması-kalibrlənməsi ilə məşğul olan xırdalayıcı aqreqatın maşinisti | 6
 87 | Sümüyün xlorid turşusu ilə erasiyalaşması ilə məşğul olan külləmə aparatçısı | 6
 88 | Şrotun pardaqlayıcısı | 6
@@ -6127,10 +6127,10 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Bitki yağlarının istehsalı
 117 | Cecənin və şrotun xırdalanması ilə məşğul olan xırdalayıcı qurğuların maşinisti | 6
 118 | Qızardıcı | 6
-119 | Maqnitlərin köməyi ilə metal aşqarlardan məhsulların təmizlənməsi ilə məşğul olan yeyinti xammal və materiallarını hazırlayan | 6
-120 | Yeyinti məhsulunun sıxıcısı-presləyicisi | 6
-121 | Yeyinti məhsulunun presləyicisi-qəlibləyicisi | 6
-122 | Yeyinti məhsulunun quruducusu | 6
+119 | Maqnitlərin köməyi ilə metal aşqarlardan məhsulların təmizlənməsi ilə məşğul olan qida xammal və materiallarını hazırlayan | 6
+120 | Qida məhsulunun sıxıcısı-presləyicisi | 6
+121 | Qida məhsulunun presləyicisi-qəlibləyicisi | 6
+122 | Qida məhsulunun quruducusu | 6
  | Pərqu ayırıcı sexlər və şöbələr
 123 | Fəhlələr və növbə mütəxəssisləri | 6
  | Lestinin istehsalı
@@ -6154,7 +6154,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Yuyucu vasitələrin istehsalı
 137 | Vakuum-quruducu qurğunun aparatçısı | 6
 138 | Xammal və yarımfabrikatların yayıcısı | 6
-139 | Piyin əridilməsi ilə məşğul olan yeyinti piyinin əridicisi | 6
+139 | Piyin əridilməsi ilə məşğul olan qida piyinin əridicisi | 6
 140 | Dozalayıcı | 6
 141 | Yuyucu vasitələr üçün əsasın tədarükçüsü | 6
 142 | Nasos qurğularının maşinisti | 6
@@ -6186,7 +6186,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 158 | Passburqlarda və qızdırıcılarda fəhlələr | 6
 159 | Rafinadlı kəllələrin işıqla qurudulması və yuxarı qaldırılmasında fəhlələr | 6
  | Rafinad-qəndin qurudulma-presləmə istehsalı
-160 | Yeyinti məhsullarının presləyici-qəlibləyicisi | 6
+160 | Qida məhsullarının presləyici-qəlibləyicisi | 6
 161 | Süzgəcləyici | 6
  | Şəkərtozu və şəkərrafinad istehsalı üçün ümumi peşələr
 162 | Utfelin bişirilməsinin aparatçısı | 6
@@ -6194,7 +6194,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 164 | Ağardılma sahəsində məşğul olan qəndin saflaşdırıcısı, nasos qurğularının maşinisti, rafinad kəllələrinin emalında aparatçı və daşıyıcı | 6
 165 | Kristallaşdırmanın aparatçısı | 6
 166 | Utfelin doldurucusu | 6
-167 | Yeyinti məhsullarının quruducusu | 6
+167 | Qida məhsullarının quruducusu | 6
 168 | Sentrifuqaçı | 6
  | Sümük kömürünün istehsalı
 169 | Yükdaşıyan | 6
@@ -6212,11 +6212,11 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Konservlərin və konsentratların istehsalı
  | Meyvə-tərəvəz konservlərinin və şirələrin istehsalı
 181 | Konservlərin sterilizasiyasının aparatçısı, pasterizasiyanın aparatçısı, yarımfabrikatların blanşirlənməsi ilə məşğul olan blanşirləyici | 6
-182 | Tərəvəz və meyvələrin sulfidlənməsində aparatçı, odlu forsunka və sobalarda işlərlə məşğul olan yeyinti məhsulları və taranın hazırlayıcısı, yeyinti məhsullarının qızardıcısı | 6
+182 | Tərəvəz və meyvələrin sulfidlənməsində aparatçı, odlu forsunka və sobalarda işlərlə məşğul olan qida məhsulları və taranın hazırlayıcısı, qida məhsullarının qızardıcısı | 6
 183 | Sulfidlənmiş xammalın (püre, şirə, meyvə, giləmeyvə) emalı ilə məşğul olan fəhlələr | 6
-184 | Tərəvəzlərin qurudulması ilə məşğul olan yeyinti məhsullarının quruducusu | 6
-185 | Meyvələrin qələvilərlə təmizlənməsində məşğul olan yeyinti xammalı və materialların hazırlayıcısı | 6
- | Yeyinti konsentratlarının istehsalı
+184 | Tərəvəzlərin qurudulması ilə məşğul olan qida məhsullarının quruducusu | 6
+185 | Meyvələrin qələvilərlə təmizlənməsində məşğul olan qida xammalı və materialların hazırlayıcısı | 6
+ | Qida konsentratlarının istehsalı
 186 | Soyanın dezodoratorçusu | 6
 187 | Rüşeym ayırıcı maşınının operatoru | 6
 188 | Uşaq unu üçün kökələrin bişirilməsi ilə məşğul olan çörəkbişirən | 6
@@ -6227,7 +6227,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 192 | Həllolunan qəhvənin istehsalında məşğul olan ekstraktor aparatçısı | 6
 193 | Həllolunan qəhvənin istehsalında məşğul olan tozlandırıcı quruducunun operatoru | 6
 194 | Qatışıqların tərtibçisi, qablaşdırıcı-bağlamalaşdırıcı | 6
- | Yeyinti turşularının, esensiyanın, duzluturşulu betainin (asidinin) istehsalı
+ | Qida turşularının, esensiyanın, duzluturşulu betainin (asidinin) istehsalı
 195 | Avtoklavçı | 6
 196 | Buxara vermənin aparatçısı | 6
 197 | Qələvidə yumanın aparatçısı | 6
@@ -6244,7 +6244,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 208 | İstehsalat sahələrini yığışdıran | 6
 209 | Qablaşdırıcı-bağlamalaşdırıcı | 6
 210 | Sentrifuqaçı | 6
-211 | Yeyinti turşularının və esensiyaların istehsalı ilə məşğul olan növbələrdə işləyən mütəxəssislər | 6
+211 | Qida turşularının və esensiyaların istehsalı ilə məşğul olan növbələrdə işləyən mütəxəssislər | 6
  | Qlyutaminli turşunun istehsalı
 212 | Bilavasitə istehsalda çalışan fəhlələr və növbələrdə çalışan mütəxəssislər | 6
  | Sirkə istehsalı
@@ -6270,7 +6270,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | b) duz bişirilməsi üzrə | 6
 227 | Şor su mədənlərinin fəhlələri | 6
 228 | Şor suyun kimyəvi təmizlənməsi üzrə reaktorçu | 6
-229 | Yeyinti məhsullarının quruducusu, sentrifuqalanmanın aparatçısı | 6
+229 | Qida məhsullarının quruducusu, sentrifuqalanmanın aparatçısı | 6
  | Duzun üyüdülməsi və yüklənməsi
 230 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
  | Duzun çəkilib qablaşdırılması
@@ -6283,21 +6283,21 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 235 | Qıcqırma prosesinin aparatçısı | 6
 236 | Şampan istehsalının aparatçısı | 6
 237 | Acıtmaların yetişdirilməsində aparatçı | 6
-238 | Yeyinti xammalı və məhsulların bişiricisi | 6
+238 | Qida xammalı və məhsulların bişiricisi | 6
 239 | Deqorjerçi | 6
 240 | Spirtin denaturatorçusu | 6
-241 | İçkilər üçün quru konsentratların dozalanması və çəkib qablaşdırılması ilə məşğul olan yeyinti məhsulunun dozalayıcısı və qablaşdırıcı-bağlamalaşdırıcısı | 6
+241 | İçkilər üçün quru konsentratların dozalanması və çəkib qablaşdırılması ilə məşğul olan qida məhsulunun dozalayıcısı və qablaşdırıcı-bağlamalaşdırıcısı | 6
 242 | Mayanın, qıcqırdılmamış materialların və bardların xırdalanması ilə məşğul olan xırdalayıcı qurğuların maşinisti | 6
-243 | Maya quruducularına xidmət ilə məşğul olan yeyinti məhsulunun yükləyib-boşaldıcısı | 6
+243 | Maya quruducularına xidmət ilə məşğul olan qida məhsulunun yükləyib-boşaldıcısı | 6
 244 | Kupajçı | 6
-245 | Mayanın qızdırılması ilə məşğul olan yeyinti məhsullarının qızdırıcısı.. | 6
+245 | Mayanın qızdırılması ilə məşğul olan qida məhsullarının qızdırıcısı.. | 6
 246 | Şərabların (çaxır materiallarının) emalı ilə məşğul olan şərab materialları və şərab emaledicisi | 6
 247 | Konyakların emalı ilə məşğul olan konyak spirtlərini və konyakları emal edən | 6
 248 | Qıcqırtma və təmiz mayaların çoxaldılması proseslərində məşğul olan şirə və horranı emal edən | 6
 249 | Şərabçılıq tullantılarını emal edən | 6
 250 | Təmiz acıtma məhsullarının yetişdirilməsində operator | 6
 251 | Şampanlı şüşələrin soyudulması və dondurulması əməliyyatında məşğul olan şampanın hazırlayıcısı | 6
-252 | Yeyinti məhsulunun sıxıcı-presləyicisi | 6
+252 | Qida məhsulunun sıxıcı-presləyicisi | 6
 253 | Superfosfatlı çökmənin hazırlanması ilə məşğul olan qidalandırıcı məhsulların hazırlayıcısı | 6
 254 | Daima zirzəmilərdə işləyən fəhlələr | 6
 255 | Remyuyer | 6
@@ -6305,9 +6305,9 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 257 | Bilavasitə şərabdaşlı turşunun istehsalı ilə məşğul olan fəhlələr | 6
 258 | Dənin qəbulu, təmizlənməsi, növlərə ayrılması və daşınmasında məşğul olan fəhlələr | 6
 259 | Maya hazırlayan | 6
-260 | Mayanın qurudulması ilə məşğul olan yeyinti məhsulunun quruducusu | 6
+260 | Mayanın qurudulması ilə məşğul olan qida məhsulunun quruducusu | 6
 261 | Hidronəqlediciyə xidmət ilə məşğul olan nəqledici | 6
-262 | Yeyinti məhlulunun soyuducusu | 6
+262 | Qida məhlulunun soyuducusu | 6
 263 | Süzgəcləyici | 6
  | Acıtma istehsalı
 264 | Acıtma yetişdirilən aparatlar, mayalı və üzümsıxılan çənlərin yuyulması ilə məşğul olan yuyucu maşınların maşinisti | 6
@@ -6315,7 +6315,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 266 | Təmiz acıtma məhsulunun yetişdirilməsində operator | 6
 267 | Acıtmaların yetişdirilməsində operator | 6
 268 | Qidalandırıcı əsasların və duz məhlulunun hazırlanmasının operatoru | 6
-269 | Yeyinti məhlulunun sıxıcı-presləyicisi | 6
+269 | Qida məhlulunun sıxıcı-presləyicisi | 6
 270 | Biokütlənin separatorçusu | 6
 271 | Acıtmaların quruducusu | 6
 272 | Maya və qıcqırtma şöbələrində daima işləyən növbələrdə usta, texnik, mühəndis | 6
@@ -6324,14 +6324,14 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 274 | Drajelayıcı ocaqlarda işlə məşğul olan drajelayıcı, qənnadı məmulatlarının üzərinə səpici, karamel və drajenin hamarlayıcısı | 6
 275 | Əllə tökmə üsulu ilə məşğul olan konfet hazırlayan, kraxmalın ələnməsində, gözlərin ştamplanması və korpusların kraxmaldan təmizlənməsində konfetçi | 6
 276 | Daima sulfitlənmiş xammalla işlər zamanı taranın qaynar su ilə yuyulması və ağzının açılması ilə məşğul olan fəhlələr və sürtüb təmizləyici maşının maşinisti | 6
-277 | Yeyinti məhsullarının qızardıcısı | 6
+277 | Qida məhsullarının qızardıcısı | 6
 278 | Əllə yüklənib-boşaltmada və daima temperaturun nizama salınması işləri ilə məşğul olan qənnadçı | 6
-279 | Kakao kütləsinin preslənməsində məşğul olan yeyinti məhsulunun sıxıcı-presləyicisi | 6
+279 | Kakao kütləsinin preslənməsində məşğul olan qida məhsulunun sıxıcı-presləyicisi | 6
 280 | Qızartmada, döymə və küləşləmədə məşğul olan zülallı kütlələrin hazırlayıcısı | 6
 281 | Şəkərin üyüdülməsi ilə məşğul olan üyüdücü avadanlığın maşinisti.. | 6
 282 | Döymə qurğularının maşinisti | 6
 283 | Qarışdırıcı maşınlara şəkər pudrasının, şokolad kütləsinin, kakao tozunun daima əllə yüklənməsi işlərində qarışdırılması ilə məşğul olan qarışdırıcı | 6
-284 | Yeyinti məhsulunun quruducusu | 6
+284 | Qida məhsulunun quruducusu | 6
 285 | Əllə yüklənib-boşaltma ilə məşğul olan xəmirqarışdıran maşının maşinisti | 6
 286 | Kakao tozunun və üyüdülmüş qəhvənin əllə çəkib qablaşdırılması ilə məşğul olan qablaşdırıcı-bağlamalaşdırıcı | 6
  | Pektin istehsalı
@@ -6339,11 +6339,11 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 288 | Digər fəhlələr və növbələrdə işləyən mütəxəssislər | 6
  | Çörəkbişmə və makaron istehsalı
 289 | Zəhərli maddələr tətbiq etməklə işlərdə məşğul olan dezinfektor | 6
-290 | Xammalın dozalanması ilə (duzhəllediciyə xidmət zamanı) məşğul olan yeyinti məhsulunun dozalayıcısı | 6
+290 | Xammalın dozalanması ilə (duzhəllediciyə xidmət zamanı) məşğul olan qida məhsulunun dozalayıcısı | 6
 291 | Acıtmaçı | 6
 292 | Un anbarı binalarında işləyən anbardar | 6
 293 | Məmulatların bişirilməsi, siropun və pomadanın bişirilməsi ilə məşğul olan qənnadçı | 6
-294 | Unun istehsala hazırlanması ilə məşğul olan yeyinti məhsulunun yükləyib-boşaldıcısı | 6
+294 | Unun istehsala hazırlanması ilə məşğul olan qida məhsulunun yükləyib-boşaldıcısı | 6
 295 | Kündələyici maşınlarda xəmir tədarüklərinin kündələnməsi ilə məşğul olan xəmirayırıcı maşının maşinisti | 6
 296 | Buxarverici aqreqatın maşinisti | 6
 297 | Pruferin maşinisti | 6
@@ -6354,7 +6354,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 302 | Un ələyici avadanlığın, unun daşınması üzrə avadanlığın, çörəkbişirən sobaların və xəmirqarışdıran avadanlığın təmizlənməsi, təmiri və sazlanması ilə məşğul olan fəhlələr | 6
 303 | Yaymaçı dəzgahda makaron çıxarlarının üyüdülməsi ilə məşğul olan üyütmə avadanlığının maşinisti | 6
 304 | Siloslayıcı | 6
-305 | Uzun boru şəkilli makaronların qurudulması ilə məşğul olan yeyinti məhsulunun quruducusu | 6
+305 | Uzun boru şəkilli makaronların qurudulması ilə məşğul olan qida məhsulunun quruducusu | 6
 306 | Xəmirçi, pryaniklərin tirajlanması ilə məşğul olan biskvitçi | 6
 307 | Un anbarlarının yığışdırılmasında məşğul olan istehsalat sahələrinin xidmətçisi | 6
 308 | Bilavasitə çörəkbişirmə istehsalında isti çörəyin qablaşdırılması ilə məşğul olan çörək-bulka məmulatlarının qablaşdırıcısı | 6
@@ -6373,12 +6373,12 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 318 | Quru nişastanın alınmasında aparatçı | 6
 319 | Turşudulmuş nişastanın hazırlanmasında aparatçı | 6
 320 | Xlorlanmanın aparatçısı | 6
-321 | Yeyinti məhsullarının quruducusu | 6
+321 | Qida məhsullarının quruducusu | 6
 322 | Sentrifuqalanmanın aparatçısı | 6
  | Dekstrin istehsalı
 323 | Dekstrinin alınmasında aparatçı | 6
 324 | Turşudulmuş nişastanın hazırlanmasında aparatçı | 6
-325 | Material və məhsulların ələnməsi ilə məşğul olan yeyinti xammalını və materiallarını hazırlayan | 6
+325 | Material və məhsulların ələnməsi ilə məşğul olan qida xammalını və materiallarını hazırlayan | 6
 326 | Təmirçi-çilingər | 6
 327 | Daşıyıcı | 6
 328 | Elektrik avadanlığına xidmət üzrə elektrik montyoru | 6
@@ -6387,7 +6387,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 330 | Patkanın alınması ilə məşğul olan siropların alınmasında aparatçı | 6
 331 | Nişastanın alınması ilə məşğul olan siropların alınmasında aparatçı.. | 6
 332 | Qlükoza olan kisələrin təmizlənməsi ilə məşğul olan yumşaq taranı çırpan | 6
-333 | Nişasta südü və turşusunun dozalanması ilə məşğul olan yeyinti məhsulunun dozalayıcısı | 6
+333 | Nişasta südü və turşusunun dozalanması ilə məşğul olan qida məhsulunun dozalayıcısı | 6
 334 | Salfetlərin yuyulması ilə məşğul olan yuyucu maşınlarının maşinisti… | 6
 335 | Neytrallaşdırmanın aparatçısı | 6
 336 | Nişasta südünün hidrolizinin aparatçısı | 6
@@ -6408,14 +6408,14 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 349 | Zay məhsulun seçilməsi və mexaniki çəkib-ölçülmə konveyerinin yanında çalışan köməkçi fəhlə | 6
 350 | Kərpicşəkilli çayın presləyicisi | 6
 351 | Plitkaşəkilli çayın presləyicisi | 6
-352 | Kofein materiallarının preslənməsi ilə məşğul olan yeyinti məhsulunun presləyici-qəlibləyicisi | 6
+352 | Kofein materiallarının preslənməsi ilə məşğul olan qida məhsulunun presləyici-qəlibləyicisi | 6
 353 | Lao-çanın buğavericisi | 6
-354 | Çayın doğranması ilə məşğul olan yeyinti məhsulunun kəsicisi | 6
+354 | Çayın doğranması ilə məşğul olan qida məhsulunun kəsicisi | 6
 355 | Təmizləyici maşınların maşinisti | 6
-356 | Çay xammalının yarımfabrikatının seçilib ayrılması və lao-çanın emalında məşğul olan yeyinti məhsulunun istehsalında növləyici | 6
-357 | Kənar töküntülərin çaydan götürülməsi ilə məşğul olan yeyinti məhsulunun istehsalında növləyici | 6
+356 | Çay xammalının yarımfabrikatının seçilib ayrılması və lao-çanın emalında məşğul olan qida məhsulunun istehsalında növləyici | 6
+357 | Kənar töküntülərin çaydan götürülməsi ilə məşğul olan qida məhsulunun istehsalında növləyici | 6
 358 | Çayın seçib-növləyicisi | 6
-359 | Çayın qurudulması ilə məşğul olan yeyinti məhsulunun quruducusu.. | 6
+359 | Çayın qurudulması ilə məşğul olan qida məhsulunun quruducusu.. | 6
 360 | İstehsalat sahələrini yığışdıran | 6
 361 | Çaybağlayıcı və bağlamalaşdırıcı avtomatlarının yanında məşğul olan qablaşdırıcı-bağlamalaşdırıcı | 6
 362 | Çay çəkib qablaşdırılması ilə məşğul olan qablaşdırıcı-bağlamalaşdırıcı | 6
@@ -6427,7 +6427,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 366 | Anbardar | 6
 367 | Fermentləyici kameralara xidmət edən kimyəvi-bakterioloji analizlərin laborantı | 6
 368 | Tütünün fermentlənməyə hazırlığı xəttinin maşinisti | 6
-369 | Tayların preslənməsi ilə məşğul olan yeyinti məhsulunu presləyib-qəlibləyən | 6
+369 | Tayların preslənməsi ilə məşğul olan qida məhsulunu presləyib-qəlibləyən | 6
 370 | Farmaturanın təmizlənməsi ilə məşğul olan farmatura və tullantıların ələyicisi | 6
 371 | Fermentlənmə istehsalında tütünü növlərə ayıran | 6
 372 | Tütünün vaqonlu partiyasının tərtibatçısı | 6
@@ -6445,7 +6445,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Tütün, siqaret, papiros doldurma, giliz doldurma, siqar, maxorka istehsalları
  | Soyuducu sexlər, şöbələr və sahələr
 383 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
-384 | Siqar müəssisələrində kameralarda siqarın qurudulması ilə məşğul olan yeyinti məhsullarının quruducusu | 6
+384 | Siqar müəssisələrində kameralarda siqarın qurudulması ilə məşğul olan qida məhsullarının quruducusu | 6
  | İyləyici maxorkanın istehsalı
 385 | Fəhlələr və növbə mütəxəssisləri | 6
  | Viskozlu qapaqların istehsalı
@@ -6457,7 +6457,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 389 | Daima aşağıdakı işlərdə məşğul olan elektrik avadanlığının xidməti üzrə elektrik montyoru və təmirçi-çilingər:
  | a) tütün və maxorka istehsallarında | 6
  | b) fermentləyici istehsalda | 6
- | Yeyinti boyaqlarının istehsalı
+ | Qida boyaqlarının istehsalı
 390 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
 391 | Sintetik ətirli maddələrin istehsalı | 6
 392 | Aldehidlərin istehsalı:
@@ -6506,7 +6506,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 411 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
  | Tetralin istehsalı
 412 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
- | Sintetik yeyinti boyaqlarının istehsalı İndiqo-karmin və digər boyayıcılar
+ | Sintetik qida boyaqlarının istehsalı İndiqo-karmin və digər boyayıcılar
 413 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
  | Dırnaq üçün lakların və lakların silinməsi mayelərinin istehsalı
 414 | Fəhlələr və növbələrdə işləyən mütəxəssislər
@@ -6550,33 +6550,33 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Balığın sahilboyu tutulması
 439 | Sahilboyu balıqtutan balıqçı, sahilboyu dəniz zolağında məşğul olan üzən vasitələrin qəbuledicisi | 6
  | Balığın və dəniz heyvanının emalı
-440 | Balığın bişirilməsi ilə məşğul olan yeyinti xammalının və məhsulunun bişiricisi | 6
-441 | Piyin əridilməsi (bişirilməsi) ilə məşğul olan yeyinti piyinin əridicisi | 6
-442 | Hisəvermə kameralarının yüklənib boşaldılmasında məşğul olan yeyinti məhsullarını yükləyib-boşaldan | 6
+440 | Balığın bişirilməsi ilə məşğul olan qida xammalının və məhsulunun bişiricisi | 6
+441 | Piyin əridilməsi (bişirilməsi) ilə məşğul olan qida piyinin əridicisi | 6
+442 | Hisəvermə kameralarının yüklənib boşaldılmasında məşğul olan qida məhsullarını yükləyib-boşaldan | 6
 443 | Aşağıdakı işlərdə məşğul olan dəniz heyvanını emal edən:
  | a) dəniz heyvanının gönünün duzlanması ilə | 6
  | b) dəniz heyvanının gönünün lətinin təmizlənməsi ilə | 6
 444 | Patın alınmasında aparatçı | 6
 445 | Balığın hisə verilməsində çalışan hisəverilmə qurğusunun operatoru | 6
-446 | Distansiyalı idarəetmə ilə yuyucu aqreqatlarda yuyulma prosesi istisna olmaqla, duzlanmış balığın yuyulması ilə məşğul olan yeyinti xammalın və materiallarının hazırlayıcısı | 6
-447 | Qızardıcı sobalara xidmət edən yeyinti məhsulunun istehsalında avadanlığın sazlayıcısı | 6
-448 | Yeyinti məhsulunun qızardıcısı | 6
+446 | Distansiyalı idarəetmə ilə yuyucu aqreqatlarda yuyulma prosesi istisna olmaqla, duzlanmış balığın yuyulması ilə məşğul olan qida xammalın və materiallarının hazırlayıcısı | 6
+447 | Qızardıcı sobalara xidmət edən qida məhsulunun istehsalında avadanlığın sazlayıcısı | 6
+448 | Qida məhsulunun qızardıcısı | 6
 449 | Gəmilərdən və duzlanmış çənlərdən əllə boşaltmada, əllə dəniz heyvanının bölünməsində, kəsilməsində və duzlanmasında məşğul olan dəniz heyvanını emal edən | 6
 450 | Balığın gəmilərdən və duzlanmış çənlərdən əllə boşaldılması (atılması), duzluğun hazırlanması və müxtəlif tutumlara doldurulması, duzlu balığın yuyulması, balığın düzəlməsi və deşilməsi ilə məşğul olan balığı hazırlayan; balığın duzlanmasında, əllə balığın bölünüb-kəsilməsində, kameralı quruducularda balığın qurudulmasında, balığın əllə donunun açılmasında balıq hazırlayan | 6
 451 | Balina ətinin və dəniz heyvanlarının ətinin bişirilməsi ilə məşğul olan fəhlələr | 6
 452 | Hisəvermə kameralarına xidmət ilə məşğul olan fəhlələr | 6
 453 | Balinaların əllə bölünməsində və krabların əllə boşaldılmasında məşğul olan fəhlələr | 6
-454 | Kameralı quruducularda balığın qurudulması ilə məşğul olan yeyinti məhsulunun quruducusu | 6
+454 | Kameralı quruducularda balığın qurudulması ilə məşğul olan qida məhsulunun quruducusu | 6
  | Aqarın, aqaroidin, mannitin, natrium alhinatın, yosunlu tozun və digər dəniz məhsullarının istehsalı
-455 | Alfelsiyanın, filoforanın, dəniz məhsullarının bişirilməsi ilə məşğul olan yeyinti xammal və məhsullarının bişiricisi | 6
+455 | Alfelsiyanın, filoforanın, dəniz məhsullarının bişirilməsi ilə məşğul olan qida xammal və məhsullarının bişiricisi | 6
 456 | Aqarın (aqaroidin), yosunların xırdalanması (üyüdülməsi) ilə məşğul olan xırdalayıcı qurğuların maşinisti | 6
 457 | Natrium alhinatın və mannitin hazırlanması ilə məşğul olan ayırmanın aparatçısı | 6
 458 | Yosun tozunun düzəldilməsi ilə məşğul olan yosun tozunun və iri üyüdülmüş unun hazırlayıcısı | 6
-459 | Distansiyalı idarəetmə ilə yuyucu aqreqatlarda yuyulma prosesi istisna olmaqla, dəniz məhsullarının yuyulmasında məşğul olan yeyinti xammalın və məhsullarının hazırlayıcısı | 6
+459 | Distansiyalı idarəetmə ilə yuyucu aqreqatlarda yuyulma prosesi istisna olmaqla, dəniz məhsullarının yuyulmasında məşğul olan qida xammalın və məhsullarının hazırlayıcısı | 6
 460 | Dəniz məhsullarını emal edən | 6
 461 | Aqarlı soyudulmuşun ağardıcısı | 6
 462 | Dəniz məhsullarının növlərə ayrılması ilə məşğul olan ərzaq məhsulları istehsalında növləyici | 6
-463 | Aqarın, aqaroidli məhlulun, aqarlı soyudulmuş və dəniz məhsullarının qurudulması ilə məşğul olan yeyinti məhsullarının quruducusu | 6
+463 | Aqarın, aqaroidli məhlulun, aqarlı soyudulmuş və dəniz məhsullarının qurudulması ilə məşğul olan qida məhsullarının quruducusu | 6
 464 | Aqarlı, alhinatlı və yosunlu ovuntuların (tozların) bağlamalaşdırılması ilə məşğul olan qablaşdırıcı-bağlamalaşdırıcı | 6
 465 | Aqaroidli məhlulun süzgəclənməsində çalışan süzgəcçi | 6
  | Tor gəmitipli müəssisələr, ov alətləri müəssisələri və torhazırlayıcı emalatxanalar
@@ -6611,7 +6611,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Rabitə (sahil müəssisələri və flot) Radioötürücü və radiolokasiya qurğuları
 492 | Uzundalğalı, ortadalğalı, UQD və UYT ötürücü radiostansiyaları və radiolokasiya qurğuların istismar-texniki xidməti ilə məşğul olan işçilər, eləcə də radio əlaqə və texniki nəzarət punktlarında səs nəzarəti ilə məşğul olan işçilər, hidroakustikaçı | 6
 493 | Bilavasitə radioötürücü və radiolokasiya qurğuları qurulmuş binalarda köməkçi işləri yerinə yetirən fəhlələr | 6
- | Yeyinti sənayesinin ümumi istehsalları Piylərin, yağların və aromatlı maddələrin ayrılması Xloroform, dixloretan və benzol tətbiq edilən zaman
+ | Qida sənayesinin ümumi istehsalları Piylərin, yağların və aromatlı maddələrin ayrılması Xloroform, dixloretan və benzol tətbiq edilən zaman
 494 | Fəhlələr və mütəxəssislər | 6
  | Benzin və digər orqanik həlledicilərin tətbiqi zamanı
 495 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
@@ -6676,7 +6676,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 535 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
  | Kimyəvi məhsulların-aş-turşusunun və digər üzvi məhsulların, sodanın, bişmiş duzun, nitrium nitritin və digər üzvi olmayan məhsulların həll edilməsi üzrə stansiya (şöbə)
 536 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
- | Preslənmə materiallarının və plastmasdan olan məmulatların istehsalı Fenollu, karbamidli, karbinollu, furilli, rolimerizasonlu və digər birləşmiş fenollu (fenoplastlar, aminoplastlar, pulverbakelit, faolit, voloknit, asbest kütlələri, asbovinil, arzamit, ATM, FKF, VDU və böyük fəhlə). Doldurucuların əsasında preslənmə materiallarının istehsalı
+ | Preslənmə materiallarının və plastmasdan olan məmulatların istehsalı Fenollu, karbamidli, karbinollu, furilli, rolimerizasonlu və digər birləşmiş fenollu (fenoplastlar, aminoplastlar, pulverbakelit, faolit, voloknit, asbest kütlələri, asbovinil, arzamit, ATM, FKF, VDU və böyük fəhlə). Doldurucuların əsasında preslənmə materiallarının istehsalı * (hissəsinin adında Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
 537 | Fəhlələr və mütəxəssislər | 6
  | Plastmasdan olan məmulatların istehsalı Qaynar preslənmə, qəlibləmə və təzyiq altında tökmə üsulu ilə (hidravlik presləmədə, ştanq-presslərdə, tökməli şpris və digər maşınlarda) feno və aminoplastlardan, etrollardan, polixlorvinil qatranından, asbovinildən, ATM kütləsindən, faolitdən, plastikatdan, polietilendən və s.
 538 | Plastmasdan olan məmulatların presləyicisi, plastmas tökmə, təmirçi-çilingər, elektrik avadanlığına xidmət üzrə elektrik montyoru, tökmə və ekstruzion maşınlarını sazlayan armaturların yandırılmasında fəhlələr, tökmə və presləmə tullantılarının xırdalanmasında fəhlələr; orqanik həlledicilərlə işlərdə məşğul olan komplektləyici, polimerləşmənin aparatçısı və mütəxəssislər
@@ -6693,9 +6693,9 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 547 | Maşınlarda və aqreqatlarda qəbuledici | 6
 548 | Gövdəyaradıcı avtomat və pastadoldurucu aqreqata xidmət ilə məşğul olan tənəkə-banka avadanlığının dəzgahçısı | 6
 549 | Avtomatlarda və yarımavtomatlarda bankaların və qurtaracaqların ştamplanması ilə məşğul olan ştamplayıcı və köməkçi fəhlə | 6
- | Yeyinti məqsədi üçün emala lazım olmayan balığın, dəniz heyvanının, ətin emalı üzrə məhvetmə sexləri və şöbələri
+ | Qida məqsədi üçün emala lazım olmayan balığın, dəniz heyvanının, ətin emalı üzrə məhvetmə sexləri və şöbələri
 550 | Fəhlələr və növbələrdə işləyən mütəxəssislər | 6
- | Yeyinti sənayesinin bütün sahələri üzrə ümumi işlər
+ | Qida sənayesinin bütün sahələri üzrə ümumi işlər
 551 | Taranın sulfidləndirilmiş məhsulla qablaşdırılmasında çalışan çəlləkçi-qablaşdırıcı | 6
 552 | Traktor belləri ilə işlərdə məşğul olan yükvuranın sürücüsü; xammal və materialların boşaldılması və yüklənməsi üzrə burtoqablaşdırıcı, burtoqoruyucu və dairə frezer maşınlarına xidmət edən fəhlələr | 6
 553 | Qaynar texnoloji istehsalat avadanlığının və boruxətlərinin izolyasiyası ilə məşğul olan termoizolyasiyasında izoləçi | 6
@@ -6709,8 +6709,8 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 561 | Şəkərin, taxılın (dənin), yarmanın, paxlalı bitkilərin və digər tozlanan məhsulların taralara doldurulması, tıxaclanması və çəkilib-qablaşdırılması ilə müntəzəm məşğul olan fəhlələr | 6
 562 | Örtülü binalarda qatranların bişirilməsi və əridilməsi ilə məşğul olan fəhlələr | 6
 563 | Piy və yağların əridilməsi, yandırılması və ağardılması ilə məşğul olan fəhlələr | 6
-564 | Yeyinti esensiyalarının, turşuların və rəngləyicilərin çəkilib qablaşdırılması, axıdılması, çəkilməsi, tıxaclanması ilə məşğul olan fəhlələr | 6
-565 | Termostatlı şöbələrin fəhləsi; qaynar zay bankaların seçilib ayrılması ilə məşğul olan yeyinti məhsulunun nəzarətçisi | 6
+564 | Qida esensiyalarının, turşuların və rəngləyicilərin çəkilib qablaşdırılması, axıdılması, çəkilməsi, tıxaclanması ilə məşğul olan fəhlələr | 6
+565 | Termostatlı şöbələrin fəhləsi; qaynar zay bankaların seçilib ayrılması ilə məşğul olan qida məhsulunun nəzarətçisi | 6
 566 | Daima zirzəmi və tunelli sahələrdə işlərdə fəhlələr | 6
 567 | Taxılın, unun, yarmanın, kəpəklərin, qarışıq yemlərin, çıxarların və digər tozlanan materialların vaqonlarda, barjalarda, gəmilərdə və anbarlarda yüklənib-boşaldılması ilə daima məşğul olan fəhlələr, eləcə də mexaniki bellərə, yerini dəyişən noriyalara və transportyorlara, özü- ötürücülərə bilavasitə xidmət edən fəhlələr | 6
 568 | Qatranlama əməliyyatında çalışan qablaşdırıcı-bağlamalaşdırıcı | 6
@@ -6842,7 +6842,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 14 | Parovoz ocaqlarının yuyucusu | 6
 15 | Neft və kimyəvi məhsullar boşaldıqdan sonra çənlərin təmizlənməsi ilə məşğul olan çənləri yuyub-buxaraverən | 6
 16 | Ərpə qarşı maddələrin istehsalında fosfor, bişmə və soyudulma bölmələrində bilavasitə məşğul olan fəhlələr | 6
-17 | Dəmir yolu nəqliyyatı vaqonlarında və anbarlarında dənin, unun, yarmanın, kəpəklərin, kombinə edilmiş yemlərin və çıxarların yüklənməsi və boşaldılması ilə daima məşğul olan fəhlələr | 6
+17 | Dəmir yolu nəqliyyatı vaqonlarında və anbarlarında dənin, unun, yarmanın, kəpəklərin, kombinə edilmiş yem məhsullarının və çıxarların yüklənməsi və boşaldılması ilə daima məşğul olan fəhlələr[^5] | 6
 18 | Uzunluğu 0,5 km-dən artıq olan tunellərin daxilində təmir işlərində və tunellərin daxilində yolların təmirində daima məşğul olan fəhlələr | 6
 19 | Dəmir yolu nəqliyyatı vasitələrindən quru üsulla boyaqların təmizlənməsi və pasın götürülməsi ilə müntəzəm məşğul olan fəhlələr | 6
 20 | Parovozlarda qarnitur ilıq yuyulduqda onların təmiri üzrə işləri yerinə yetirən, odluq və tüstü bacalarında işlərdə məşğul olan dəmir yolu nəqliyyatı vasitələrinin təmiri üzrə çilingər | 6
@@ -6857,7 +6857,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 29 | Ərpə qarşı maddələrin istehsalında fosfat bişmə və soyudulma bölmələrində bilavasitə məşğul olan mütəxəssislər | 6
 30 | Refrijerator qatranlarının (seksiya və vaqonlarının) mexaniki, dizel və soyuducu qurğularının mexaniki | 6
 31 | Qatar dispetçeri | 6
- | B. Metropolitenin istismarı Tunellərdə yalnız gecə vaxtı yerinə yetirilən daimi işlər[^3]
+ | B. Metropolitenin istismarı Tunellərdə yalnız gecə vaxtı yerinə yetirilən daimi işlər[^6]
 32 | Dəmir yolu nəqliyyatı və metropoliten müəssisələrinin briqadiri (azad) | 6
 33 | Ekskalator tutacaqlarının təmirində məşğul olan rezin məmulatlarının vulkanizatorçusu və təmirçisi | 6
 34 | Drenajçı | 6
@@ -6879,7 +6879,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 50 | Böyük usta, usta, usta köməkçisi | 6
  | Böyük elektrik mexaniki, elektrik mexaniki
 51 | Geodezik-markşeyder işlərində məşğul olan mühəndislər, texniklər | 6
- | Gecə vaxtı və çoxnövbəli iş rejimində yerinə yetirilən işlər[^4]
+ | Gecə vaxtı və çoxnövbəli iş rejimində yerinə yetirilən işlər[^7]
 52 | Tuneldə daimi iş zamanı nasos qurğularına xidmət ilə məşğul olan kameronçu | 6
 53 | Tuneldə metropolitenin stansiya və tunel avadanlığının təmiri və onlara xidmət ilə məşğul olan rəngsaz, malaçəkən, elektrik çilingəri | 6
 54 | Yer altında yerləşən dizel elektrik stansiyalarına xidmət ilə məşğul olan daxiliyanma mühərriklərinin maşinisti (həmçinin maşinist köməkçisi kimi işləyən), elektrik avadanlığına xidmət üzrə elektrik montyoru, elektrik avadanlığının təmiri üzrə elektrik montyoru, elektrik avadanlığının təmiri üzrə elektrik çilingəri, təmirçi-çilingər | 6
@@ -6915,7 +6915,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 82 | Daima tunel işlərində eskalatorun təmiri ilə məşğul olan elektrik mexaniki | 6
 83 | Tuneldə metalkonstruksiyalara xidmət və onların təmiri ilə məşğul olan elektrik mexaniki; sanitar-texniki avadanlığa xidmət ilə məşğul olan elektrik mexaniki | 6
 84 | Dartı yarımstansiyalarında civə düzləndiriciləri otağında daima işləyən elektrik mexaniki | 6
- | Metropoliten xətlərinin yerüstü istismarı üzrə gecə vaxtı yerinə yetirilən daimi iş[^5]
+ | Metropoliten xətlərinin yerüstü istismarı üzrə gecə vaxtı yerinə yetirilən daimi iş[^8]
 85 | Elektrik nəqliyyat vasitələrinə baxış, onların təmiri və yığışdırılması üzrə fəhlələr | 6
 86 | SMB və rabitə tikintilərinə, yollara xidmət və onların təmiri üzrə fəhlələr | 6
 87 | Depoda elektrik nəqliyyatı vasitələrinin aşağı hissələrinin üfürülməsi ilə məşğul olan nəqliyyat vasitələrinin təmiri üzrə çilingər | 6
@@ -6997,7 +6997,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 126 | Uzundalğalı, ortadalğalı, qısadalğalı, UQD və UYT ötürücü radiostansiyaların və radiolokasiyalı qurğuların texniki-istismar xidməti ilə məşğul olan işçilər, eləcə də radiomayakların və ion sahəli stansiyaların işçiləri | 6
 127 | Bilavasitə radioötürücü və radiolokasiya qurğuları qurulmuş sahələrdə köməkçi işləri yerinə yetirən fəhlələr | 6
  | Ç. Mülki aviasiya
-128[^6] | Zəhərli kimyəvi maddələr tətbiq edilməklə kənd təsərrüfatı və meşə təsərrüfatı işlərində təyyarələrə və helikopterlərə xidmət edən mühəndis, planer və mühərriklər üzrə aviasiya texniki və mexaniki | 6
+128[^9] | Zəhərli kimyəvi maddələr tətbiq edilməklə kənd təsərrüfatı və meşə təsərrüfatı işlərində təyyarələrə və helikopterlərə xidmət edən mühəndis, planer və mühərriklər üzrə aviasiya texniki və mexaniki | 6
 129 | Xüsusi sürtkü yağlarını tətbiq etməklə aviamühərriklərin konservləşdirilməsi və yenidən işə salınması ilə daima məşğul olan avadanlığın və metal məmulatların konservləşdiricisi | 6
 130 | Zəhərli kimyəvi maddələrlə işlər zamanı tozlandırıcılara, çiləyicilərə, aerozol generatorlarına və təyyarələrə (helikopterlərə) xidmət və onların təmizlənməsi ilə bilavasitə məşğul olan uçucu aparatların yuyucusu | 6
 131 | Təyyarələrdə sanitariya qovşaqlarının yığışdırılması ilə məşğul olan uçucu aparatların yuyucusu | 6
@@ -7047,7 +7047,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 173 | Qoşqu qravitasiyalı sement paylaşdırıcısının maşinisti (yol işləri yerinə yetirilərkən) | 6
 174 | Etillənmiş benzinə bulaşmış avtomobil hissələrinin, qovşaqlarının yuyulması ilə məşğul olan yuyucu maşınların maşinisti | 6
 175 | Qurğuşun və onun ərintiləri ilə lehimləmədə daima məşğul olan isti üsulla lehimləyici və qalayçı | 6
-176 | Dənin, unun, yarmanın, kəpəyin, kombinə edilmiş yemlərin və onların tullantılarının yüklənməsi və boşaldılması ilə daima məşğul olan fəhlələr | 6
+176 | Dənin, unun, yarmanın, kəpəyin, kombinə edilmiş yem məhsullarının və onların tullantılarının yüklənməsi və boşaldılması ilə daima məşğul olan fəhlələr | 6
 177 | Avtomobilin təmiri üzrə çilingər və daima gecə növbələrində avtomobillər təmir edən və onlara baxış keçirən köməkçi (nəqliyyatçı) fəhlə | 6
 178 | Avtotəsərrüfatlarda aşağıda göstərilən yanacaqla işləyən avtomobil mühərriklərinin təmiri ilə məşğul olan avtomobillərin təmiri üzrə çilingər:
  | a) qazla | 6
@@ -7059,7 +7059,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 2 | Ekspedisiya maşınlarında bilavasitə işləyən rabitə operatoru | 6
 3 | Köçürmə nəzarəti borusunda hesablayıcı-qeydedici maşınlarda bilavasitə işləyən rabitə operatoru | 6
 4 | Radioötürücü və radiolokasiya qurğuları quraşdırılmış yerlərdə bilavasitə işləyən köməkçi (1 kvt-a qədər gücə malik olan radiostansiyalardan başqa) | 6
-5 | Radiomərkəz, radiostansiya, radiobüro, eləcə də nəzarət stansiyaları və pelenqator məntəqələrində radio proqramlarının siqnallarına nəzarət, onların müşahidə və qəbulu ilə bilavasitə məşğul olan işçilər[^7] | 6
+5 | Radiomərkəz, radiostansiya, radiobüro, eləcə də nəzarət stansiyaları və pelenqator məntəqələrində radio proqramlarının siqnallarına nəzarət, onların müşahidə və qəbulu ilə bilavasitə məşğul olan işçilər[^10] | 6
 6 | Daima rabitənin yeraltı obyektlərində işləyən işçilər | 6
 7 | Radioaktiv maddə və ionlaşdırıcı şüa mənbələrinin nəqliyyatla daşınması və qorunması ilə bilavasitə məşğul olan işçilər | 6
 8 | Stasionar rabitə müəssisələri, poçt vaqonları və mətbəələrin nəzdindəki qəzet-jurnal ekspedisiyalarında çap əsərlərinin, poçt və teleqraf göndərişlərinin növlərə ayrılması ilə məşğul olan poçt göndəriciləri və çap əsərlərinin növləyicisi | 6
@@ -7072,7 +7072,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 15 | Bütün sistemli aparatlarda bilavasitə işləyən fotooperator | 6
 16 | Şəhərlərarası, eləcə də məlumat, nəzarət stollarının və bu stansiyaların sifariş stolları telefon danışıqlarının birləşdirilməsini həyata keçirmək üzrə işlərdə bilavasitə məşğul olan şəhərlərarası telefon stansiyaları və danışıq məntəqələrində işləyən şəhərlərarası telefon əlaqəsinin telefonçusu | 6
 17 | 100-dən az abunəçisi olmayan kommutator və 20-dən az birləşdirici xətləri olmayan ötürücü stollara, eyni zamanda 100-dən az abunəçi daxil edilməyən şəhərlərarası əlaqə kanalları daxil edilmiş kommutatorlara xidmət edən yerli telefon rabitəsinin telefonçusu | 6
-18 | 250-dən az olmayan abunəçilərə malik telefon stansiyalarının nəzarət, yoxlama və məlumat stollarına xidmət edən yerli telefon rabitəsinin telefonçusu[^8] | 6
+18 | 250-dən az olmayan abunəçilərə malik telefon stansiyalarının nəzarət, yoxlama və məlumat stollarına xidmət edən yerli telefon rabitəsinin telefonçusu[^11] | 6
 19 | Avtomat telefon stansiyalarında (ATS-də) işləyən, şəhər telefon şəbəkəsi məlumat xidmətinin telefonçusu | 6
 20 | Rabitənin xətli təsərrüfatı üçün sütun, travers və əlavələrin antiseptiklərlə hopdurulmasında bilavasitə məşğul olan rabitənin kanalizasiya tikililərinin elektrik montyoru, telefon əlaqəsi və radiofikasiyanın xətli tikililərinin elektrik montyoru və köməkçi fəhlə | 6
 21 | Quyu və kollektorlarda qurğuşunlu kabelin çəkilməsi ilə məşğul olan, rabitənin kanalizasiya tikilisinin elektrik montyoru, telefon əlaqəsi və radiofikasiyanın xətli tikililərinin elektrik montyoru və köməkçi fəhlə | 6
@@ -7080,7 +7080,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Kənd təsərrüfatı işləri
 1 | Etillənmiş benzinin boşaldılması, doldurulması, buraxılışı və dondurulmasında çalışan yanacaqtökən stansiyanın operatoru və anbardar | 6
 2 | Buynuzların konservləşdiricisi | 6
-3 | Yemlərin qaynar bişirilməsi və buxara verilməsi zamanı yem mətbəxində işləyən yemlərin hazırlayıcısı | 6
+3 | Yem məhsullarının qaynar bişirilməsi və buxara verilməsi zamanı yem mətbəxində işləyən yem məhsullarının hazırlayıcısı[^12] | 6
 4 | Brusellyoz və vərəmli mal-qaraya xidmətlə məşğul olan fəhlələr | 6
  | Aerofoto üsulu ilə çəkilən materialların kameral hazırlanması, planların və xəritələrin tərtib edilməsi və çəkilməsi
 5 | Aerofoto üsulu ilə çəkilən materialların kameral hazırlanması, planların və xəritələrin tərtibi, çəkilməsi və hesablanması, eləcə də hesablama maşınlarında astronomik və geodezik hesablamalar ilə məşğul olan kənd, meşə və su təsərrüfatı müəssisə və təşkilatlarının bütün işçiləri | 6
@@ -7147,10 +7147,10 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 46 | İlanlardan zəhərçəkmə ilə bilavasitə və müntəzəm məşğul olan ilan yetişdirmə müəssisələrinin herpetoloji laboratoriyalarının fəhlələri və laborantları | 6
 47 | İlanlara qulluq və onların qidalandırılması ilə bilavasitə və daima məşğul olan ilanyetişdirmə müəssisələrinin herpetoloji laboratoriyalarının işçiləri | 6
  | Mayaotu emalı istehsalı
-48 | Tüstüvermə kameralarında məşğul olan (kükürd qazı tətbiq edilməklə) yeyinti məhsullarının yükləyici-boşaldıcısı | 6
-49 | Kükürd qazı ilə mayaotunun işlənib hazırlanması ilə məşğul olan yeyinti məhsullarını və taranı hazırlayan | 6
-50 | Mayaotunun kükürd qazı ilə tüstüyə verilməsindən sonra preslənməsi ilə məşğul olan yeyinti məhsullarının presləyicisi-qəlibləyicisi | 6
-51 | Yeyinti məhsulu istehsalında yalnız mayaotunun tüstüyə verilməsi və preslənməsi sexlərində və sahələrində mayaotunun növlərə ayrılması-çeşidlənməsi ilə məşğul olan növlərə ayıran | 6
+48 | Tüstüvermə kameralarında məşğul olan (kükürd qazı tətbiq edilməklə) qida məhsullarının yükləyici-boşaldıcısı | 6
+49 | Kükürd qazı ilə mayaotunun işlənib hazırlanması ilə məşğul olan qida məhsullarını və taranı hazırlayan | 6
+50 | Mayaotunun kükürd qazı ilə tüstüyə verilməsindən sonra preslənməsi ilə məşğul olan qida məhsullarının presləyicisi-qəlibləyicisi | 6
+51 | Qida məhsulu istehsalında yalnız mayaotunun tüstüyə verilməsi və preslənməsi sexlərində və sahələrində mayaotunun növlərə ayrılması-çeşidlənməsi ilə məşğul olan növlərə ayıran | 6
 52 | Yalnız mayaotunun tüstüyə verilməsi və preslənməsi sexlərində işləyən nəqliyyatla daşıyıcı | 6
 53 | Yalnız mayaotunun tüstüyə verilməsi və preslənməsi sexlərində çalışan istehsalat sahələrinin xidmətçisi | 6
  | Biyan kökünün emalı
@@ -7182,7 +7182,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | b) kinosurətçıxarıcı fabriklərdə, subtitrli emalatxanalarda, kinobazalarda, kinofilmlərin prokatı üzrə şöbələrdə (məntəqələrdə) | 6
 22 | Sellüloidin cilalanmasında məşğul olan plastmasdan olan məmulatların naxışlayıcısı | 6
 23 | Tamaşa zalında idarəetmə pultu arxasında 6 saatdan az olmayaraq gündəlik işlə məşğul olan kinoqurğunun idarəetmə pultunun operatoru | 6
-24 | Televiziya proqramlarında, kinoçəkilişlərdə məşğul olan işıqlandırıcı[^9] | 6
+24 | Televiziya proqramlarında, kinoçəkilişlərdə məşğul olan işıqlandırıcı[^13] | 6
 25 | Bütün növ çaplar üçün rəng müəyyənləşdiricilərinin qeydləri əsasında rəng və işıq pasportunun düzəldilməsi ilə məşğul olan rəngin və işığın müəyyənedicisi | 6
 26 | Kinoplyonkanın dəliklənməsində məşğul olan kinofotomaterialların haşiyələyicisi | 6
 27 | Subtitrlərin çap edilməsi üzrə işlərin yerinə yetirilməsində məşğul olan subtitrləməni çap edən | 6
@@ -7210,7 +7210,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 44 | Film surətlərinin qablaşdırılması ilə məşğul olan qablaşdırıcı-bağlamalaşdırıcı | 6
 45 | Pavilyonlarda hündürlükdə işlərlə məşğul olan dekorasiyaların quraşdırıcısı | 6
 46 | Kinoplyonkanın işlənib hazırlanması ilə məşğul olan işığın və rəngin quraşdırıcısı | 6
-47 | Televiziya proqramları işığının quraşdırılması ilə məşğul olan işıqlandırıcı[^10] | 6
+47 | Televiziya proqramları işığının quraşdırılması ilə məşğul olan işıqlandırıcı[^14] | 6
 48 | Aşağıdakı işlərdə məşğul olan film yoxlayıcısı:
  | a) kinostudiyalarda və televiziyada | 6
  | b) kinosurətçıxarıcı fabriklərdə, subtitr emalatxanalarında və kinofilmlərin prokatı üzrə kinobazalarında, şöbələrdə (məntəqələrdə) | 6
@@ -7219,7 +7219,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 51 | Natrium-sulfid tətbiq edilməklə gümüşün regenerasiyasında məşğul olan elektrolizləyici | 6
 52 | Plyonkanın işlənib hazırlanması sexlərində və pavilyonlarda dekorasiya asılan tirlərə quraşdırılmış elektrik avadanlığına xidmət üzrə elektrik montyoru | 6
 53 | Aparat-studiya kompleksinin, radiomərkəzlərin səyyar televiziya stansiyalarının (telemərkəzlərin) bilavasitə texniki-istismar xidməti ilə məşğul olan mühəndislər, böyük elektrik-mexaniki, rabitə elektrik-mexaniki, texniklər, televiziya avadanlığına xidmət üzrə mexanik, kinoteleviziya avadanlığına xidmət üzrə mexanik, videoçəkilişin operatoru, həmçinin ekrana vizual müşahidə ilə bilavasitə məşğul olan texniki nəzarət qruplarının işçiləri | 6
-54 | Televiziya və radio proqramlarında səs nəzarəti, müşahidəsi və səsin qəbulu ilə bilavasitə məşğul olan işçilər[^11] | 6
+54 | Televiziya və radio proqramlarında səs nəzarəti, müşahidəsi və səsin qəbulu ilə bilavasitə məşğul olan işçilər[^15] | 6
 55 | Kimyəvi maddə anbarlarının müdiri | 6
 56 | Oyun kostyumlarının saxlanması üzrə anbarların müdiri | 6
 57 | Mühəndis-optik | 6
@@ -7233,9 +7233,9 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 65 | Plyonkanın işlənib hazırlanması sexində çalışan mühəndislər, texnoloqlar, növbə rəisi, böyük usta, usta, sex rəisi və sex rəisinin müavini | 6
 66 | Operator çəkilişləri və plyonkanın işlənib hazırlanması sexinin sınaq nəzarət laboratoriyaları üçün yalnız işıq filtrlərinin düzəldilməsi üçün operator sexinin nəzarət-sınaq laboratoriyası və sintetik materiallar laboratoriyasının mühəndisi, mühəndis-texnik, texnik-laborantları | 6
 67 | Tryukmaşını və dezanamorflama qurğusunda çəkiliş texnikasına xidmət üzrə texnik | 6
-68 | Televiziya və radio proqramları üzrə diktor[^12] | 6
-69 | Televiziya və radio proqramlarında səs rejissoru[^13] | 6
-70 | Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin lentəyazma studiyalarında işləyən səs rejissoru[^14] | 6
+68 | Televiziya və radio proqramları üzrə diktor[^16] | 6
+69 | Televiziya və radio proqramlarında səs rejissoru[^17] | 6
+70 | Azərbaycan Respublikası Mədəniyyət və Turizm Nazirliyinin lentəyazma studiyalarında işləyən səs rejissoru[^18] | 6
 71 | Neqativ və pozitivin quraşdırılmasında çalışan quraşdırıcı, assistent, kinorejissor | 6
 72 | Geniş ekranlı filmlərin və mikroçəkilişlərin dezanamorflanması üçün tryukmaşınlarda və maşınlarda, yalnız cizgi filmlərinin çəkilişi ilə bağlı işlərdə məşğul olan operator və operator assistenti | 6
 73 | Yalnız cizgi filmləri işlərində məşğul olan rəssam | 6
@@ -7349,7 +7349,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 38 | Kömür tozunun isti preslənməsi ilə daima məşğul olan elektrik kömürü məmulatlarının presləyicisi | 6
 39 | Termitin hazırlanması ilə məşğul olan termit qaynağının qaynaqçısı | 6
 40 | Yalnız gecə vaxtı tramvay yol oxlarının və yol konstruksiyalarının hazırlanması, qaynağı, quraşdırılması, təmiri ilə məşğul olan təmirçi-çilingər | 6
-41 | Daima gecə vaxtı yerinə yetirilən işlərdə məşğul olan kontakt şəbəkəsinin elektrik montyoru[^15] | 6
+41 | Daima gecə vaxtı yerinə yetirilən işlərdə məşğul olan kontakt şəbəkəsinin elektrik montyoru[^19] | 6
 42 | İstilikölçən cihazların və avtomatikanın təmiri, sazlanması və yoxlanması ilə daima məşğul olan releçi-elekrik montyoru | 6
  | Şəhərlərin və fəhlə qəsəbələrinin sanitar təmizliyi
 43 | Natəmizliklərin, qoxumuş zibilin, heyvan cəsədlərinin daşınması, eləcə də 1,5-dən artıq tonnajlarda süpürüb-yığışdırıcı və assenizasiya maşınlarında məşğul olan avtomobil sürücüsü | 6
@@ -7426,7 +7426,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | a) un, xardal, istiot olan | 6
  | b) duz, paxla, dən, şəkər və yarma olan | 6
  | XXXVII . Səhiyyə
- | Yoluxucu, göbələkli və vərəmli xəstələr üçün (vərəmə qarşı) müalicə-profilaktika müəssisələri, şöbələri, palataları, kabinetləri; sanator-meşə məktəbləri və internat məktəbləri, uşaq evləri, uşaq bağçaları (qrupları), körpələr evi (qrupları), körpələr evi-bağçalar (qruplar) və xroniki dizenteriya xəstəliyi olan uşaq evləri (qrupları); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələri); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün tədris məktəbləri[^16]
+ | Yoluxucu, göbələkli və vərəmli xəstələr üçün (vərəmə qarşı) müalicə-profilaktika müəssisələri, şöbələri, palataları, kabinetləri; sanator-meşə məktəbləri və internat məktəbləri, uşaq evləri, uşaq bağçaları (qrupları), körpələr evi (qrupları), körpələr evi-bağçalar (qruplar) və xroniki dizenteriya xəstəliyi olan uşaq evləri (qrupları); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələri); vərəm xəstəliyi olan əlilliyi olan şəxslər üçün tədris məktəbləri[^20]
  | Müəssisələrdə və şöbələrdə xəstələrə bilavasitə xidmət edən işçilər (o cümlədən əmək-müalicə emalatxanalarında və yardımçı kənd təsərrüfatında)
 1 | Həkim (o cümlədən şöbənin, kabinetin, laboratoriyaların həkimi-rəhbəri) | 6
 2 | Müntəzəm şəkildə rentgen-diaqnostika müayinəsini həyata keçirən həkim-ftiziatr | 6
@@ -7450,7 +7450,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 20 | Daima bu müəssisələrdə fizioterapiya, digər aparatlara və tibbi avadanlığa xidmət edən, onların təmiri üzrə texnik və elektrik mexaniki | 6
  | Cüzama qarşı müəssisələr və struktur bölmələri
 21 | Cüzam əleyhinə müəssisələrin klinik və təsərrüfat həyətinin işçiləri | 18
- | Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələr)[^17]
+ | Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri (şöbələr)[^21]
  | Müəssisələrdə və şöbələrdə xəstələrə bilavasitə xidmət edən işçilər (o cümlədən əmək-müalicə emalatxanalarında və yardımçı kənd təsərrüfatında)
 22 | Rəhbər həkim, onun müavini - həkim, baş tibb bacısı(normalaşdırılmamış iş günü ilə) | 18
 23 | Həkim (o cümlədən həkim - şöbələrin, kabinetin rəhbəri), həkim-laborantdan başqa | 24
@@ -7471,7 +7471,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 38 | Bilavasitə və tam iş günü xəstələrlə işləyən psixoloq və fizioloq | 12
 39 | Təsərrüfat bacısı, kastelyançı qadın | 6
 40 | Orta tibbi heyət (laborantdan başqa) | 24
- | Uşaq psixiatrik (ruhi-əsəb) müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetləri (psixikası pozulmamaqla mərkəzi sinir sistemi zədələnmələri olan uşaqlar üçün nəzərdə tutulmuşlardan başqa); əqli geriliyi olan uşaqlar və psixikası pozulmaqla mərkəzi sinir sistemi zədələnmiş uşaqlar üçün sosial-təminat müəssisələri (şöbələr), məktəblər (siniflər), internat məktəbləri (siniflər), uşaq evləri (qrupları), körpələr evi-bağçalar (qruplar), körpələr evi (qruplar) və uşaq evləri (qrupları); görmə-nitq-eşitmə qabiliyyəti tam məhdud olan uşaqlar üçün evlər, internatlar[^18]
+ | Uşaq psixiatrik (ruhi-əsəb) müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetləri (psixikası pozulmamaqla mərkəzi sinir sistemi zədələnmələri olan uşaqlar üçün nəzərdə tutulmuşlardan başqa); əqli geriliyi olan uşaqlar və psixikası pozulmaqla mərkəzi sinir sistemi zədələnmiş uşaqlar üçün sosial-təminat müəssisələri (şöbələr), məktəblər (siniflər), internat məktəbləri (siniflər), uşaq evləri (qrupları), körpələr evi-bağçalar (qruplar), körpələr evi (qruplar) və uşaq evləri (qrupları); görmə-nitq-eşitmə qabiliyyəti tam məhdud olan uşaqlar üçün evlər, internatlar[^22]
  | Müəssisələrdə və şöbələrdə xəstələrə bilavasitə xidmət edən işçilər (o cümlədən əmək-müalicə emalatxanalarında və yardımçı kənd təsərrüfatında)
 41 | Rəhbər-həkim, onun müavini - həkim (normalaşdırılmamış iş günü ilə) | 18
 42 | Həkim (o cümlədən şöbə və kabinetin rəhbəri), həkim-laborantdan başqa | 24
@@ -7535,7 +7535,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 95 | Həkim-məhkəmə-tibb eksperti (o cümlədən şöbənin, bölmənin rəhbəri) | 6
 96 | Meyit və meyit materialları ilə iş üzrə kiçik və orta tibbi heyət | 6
 97 | Ambulatoriyada işləyən tibb bacısı, feldşer, tibb qeydiyyatçısı və sanitar | 6
- | Sanitariya-epidemioloji xidmət müəssisələri[^19]
+ | Sanitariya-epidemioloji xidmət müəssisələri[^23]
 98 | Sanitariya-profilaktika və epidemiyaya qarşı tədbirlərin aparılması üzrə işlərdə bilavasitə məşğul olan işçilər | 6
 99 | Həkim-epidemioloq, həkim-parazitoloq, sanitar həkim (bütün adlarda), entomoloq, həmçinin onların köməkçiləri; bioloq, zooloq, dezinfektor və təlimatçı dezinfektor, laborant, həkim-laborant | 6
 100 | Bakterioloji, parazitoloji, virusoloji və immunoloji laboratoriyaların (bölmələrin) həkimi (o cümlədən həkim-rəhbər), orta və kiçik tibbi heyət, həkim-bakterioloq, həkim-virusoloq, həkim-immunoloq, bakte-riologiya, virusologiya, immunologiya, parazitologiya üzrə laborant | 6
@@ -7572,12 +7572,12 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 127 | Laborant, tibbi zəlilərin yetişdiricisi, yuyucu, qablaşdırıcı-bağlamalaşdırıcı, istehsalat sahələrini yığışdıran | 6
  | Qanköçürmə stansiyaları və şöbələri
 128 | Qanın, qan preparatlarının və qan əvəzedicilərinin tədarükü, emalı və qurudulması üzrə işlərdə məşğul olan bokslanmış cərrahiyyə otaqlarının və boksların işçiləri | 6
- | Aptek müəssisələri (həmçinin tibb və sosial təminat müəssisələrinin ştatlarında olanlar)[^20]
+ | Aptek müəssisələri (həmçinin tibb və sosial təminat müəssisələrinin ştatlarında olanlar)[^24]
 129 | Dərmanların hazırlanması və nəzarəti üzrə bilavasitə işləyən müalicə-profilaktika müəssisəsinin aptek şöbəsinin və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin aptek şöbələrinin müdiri (rəisi) və onun müavini | 6
 130 | İstehsalat vəzifələrini yerinə yetirməkdən azad olmayan şöbənin (bölmənin) müdiri və onun müavini | 6
 131 | Aptek məntəqəsinin, aptek mağazasının müdiri | 6
 132 | Dərmanlar və digər aptek assortimentinin reseptsiz istisna buraxılışı ilə məşğul olanlardan başqa əczaçı, çəkib qablaşdırıcı, dərman hazırlayan | 6
-133 | Resept olmadan dərmanların və tibb vasitələrinin buraxılışı ilə məşğul olan dərman hazırlayan əczaçı, kiçik əczaçı, yuyucu sanitar bacısı, əczaxana köşkünün satıcısı[^21] | 6
+133 | Resept olmadan dərmanların və tibb vasitələrinin buraxılışı ilə məşğul olan dərman hazırlayan əczaçı, kiçik əczaçı, yuyucu sanitar bacısı, əczaxana köşkünün satıcısı[^25] | 6
  | Aptek bazaları və anbarlarının işçiləri
 134 | Tibbi dərmanların bilavasitə hazırlanması, çəkilib bükülməsi ilə məşğul olan əczaçı, dərman hazırlayan və çəkib qablaşdırıcı | 6
 135 | Zəhərli və narkotik dərman vasitələrinin çəkilib qablaşdırılması, xırdalanması, ölçülməsi və çəkilməsi ilə məşğul olan əczaçı, dərman hazırlayan, çəkib qablaşdırıcı, zəhərli və narkotik dərman vasitələri şöbəsində müdir və onun müavini | 6
@@ -7608,7 +7608,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | Tibbi ayıltma məntəqələri
 155 | Həkim | 6
 156 | Orta və kiçik tibbi heyət | 6
- | Tibb, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri[^22]
+ | Tibb, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri[^26]
 157 | Barokameralarda və kessonlarda işləyən həkim, orta tibbi heyət | 12
 158 | Müalicəvi barokameralarda bilavasitə işləyən mühəndis-texniki işçilər | 12
 159 | Qapalı zöhrəvi stasionarların həkimi, orta tibbi heyəti | 12
@@ -7624,8 +7624,8 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 169 | Stasionar doğum evində, doğum şöbəsində (palatalarda) işləyən mama, tibb məntəqəsinin, lazaretin, feldşer-mama məntəqəsinin maması; feldşer-mama məntəqəsinin feldşeri; müstəqil sahədə işləyən və feldşer məntəqəsinin feldşer funksiyalarını yerinə yetirən hərbi hissənin feldşeri | 6
 170 | Neft çıxarılmasının süni adalarındakı ambulatoriyalarda və sağlamlıq bölmələrində həkim, orta və kiçik tibbi heyət | 6
 171 | Tibb və sosial təminat müəssisələrinin uşaq stasionarlarının (şöbələrin, palataların və qrupların) orta və kiçik tibbi heyəti, körpələr evlərinin və körpələr evi-uşaq bağçalarının qrup tibb heyəti | 6
-172 | Uşaq tibb (qeyri-stasionar) müəssisələrinin (şöbə, kabinetlər) kiçik tibbi heyəti[^23] | 6
-173 | Tibb, təhsil və sosial təminat tibb müəssisələrinin orta tibbi heyəti[^24] | 6
+172 | Uşaq tibb (qeyri-stasionar) müəssisələrinin (şöbə, kabinetlər) kiçik tibbi heyəti[^27] | 6
+173 | Tibb, təhsil və sosial təminat tibb müəssisələrinin orta tibbi heyəti[^28] | 6
 174 | Tibb və sosial təminat müəssisələrinin stasionarlarının, eləcə də zərərli əmək şəraiti ilə bağlı bütün işçilər üçün əlavə məzuniyyət müəy-yənləşdirilmiş sexlərin səhiyyə və tibb məntəqələrinin kiçik tibbi heyəti | 6
 175 | Protezləmə üzrə tibbi şöbə və stasionarların kiçik tibbi heyəti | 6
 176 | İş ili ərzində aşağıdakı çaparaq saatlar zamanı həkim, feldşer və tibb bacısı:
@@ -7635,14 +7635,14 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | 401 saatdan 500 saata kimi | 24
  | 500 saatdan yuxarı | 30
 177 | Dəmir yol nəqliyyatında səyyar feldşer | 6
-178 | Psixikası pozulmadan fiziki cəhətdən pozuntusu və ya dayaq hərəkət apa-ratı pozulmaqla mərkəzi sinir sisteminin zədələnmələri olan uşaqlar üçün müalicə-profilaktika, sosial təminat (şöbələrinin, qrupların) təhsil müəssisələrinin (qrupların) həkimi, orta və kiçik tibbi heyəti[^25] | 6
-179 | Müalicə-profilaktika müəssisələrində və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində onurğa beyni və onurğa sütunu zədəli xəstələr üçün (spinal xəstələr) şöbələrin və palataların həkimi, orta və kiçik tibbi heyəti, eləcə də bu xəstələrə xidmətlə məşğul olan mədəni-kütləvi işlər üzrə təlimatçı[^26] | 6
+178 | Psixikası pozulmadan fiziki cəhətdən pozuntusu və ya dayaq hərəkət apa-ratı pozulmaqla mərkəzi sinir sisteminin zədələnmələri olan uşaqlar üçün müalicə-profilaktika, sosial təminat (şöbələrinin, qrupların) təhsil müəssisələrinin (qrupların) həkimi, orta və kiçik tibbi heyəti[^29] | 6
+179 | Müalicə-profilaktika müəssisələrində və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində onurğa beyni və onurğa sütunu zədəli xəstələr üçün (spinal xəstələr) şöbələrin və palataların həkimi, orta və kiçik tibbi heyəti, eləcə də bu xəstələrə xidmətlə məşğul olan mədəni-kütləvi işlər üzrə təlimatçı[^30] | 6
 180 | Müalicə profilaktika müəssisələrində mənbəli, kameralı və profilaktiki dezinfeksiyalar, deratizasiyalarda məşğul olan dezinfektor | 6
 181 | Yanıq şöbələrinin (palatalarının) orta tibbi heyəti | 6
 182 | Plitələr və avtoklavlar qarşısında işləyən, süd mətbəxinin tibb bacısı (dieta üzrə) və sanitar qadını | 6
 183 | Bokslarda işləyən, qanın yığılması və emalı üzrə həkim, orta və kiçik tibb heyəti və preparator | 6
-184 | Meyit qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması ilə məşğul olan laboratoriyaların, şöbələrin və bölmələrin işçiləri[^27] | 6
-185 | Ümumi tipli ahıllar və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin həkimi və orta tibbi heyəti[^28] | 6
+184 | Meyit qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması ilə məşğul olan laboratoriyaların, şöbələrin və bölmələrin işçiləri[^31] | 6
+185 | Ümumi tipli ahıllar və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin həkimi və orta tibbi heyəti[^32] | 6
 186 | Sosial təminat sistemi müəssisələrinin əmək üzrə təlimatçısı:
  | a) vərəm | 6
  | b) ruhi xroniki | 18
@@ -7671,13 +7671,13 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
  | b) iş yerində fəallığı II sinif işlərə müvafiq olan | 12
  | c) iş yerində fəallığı I sinif işlərə müvafiq olan | 18
 10 | Təbii və süni radon vannalarının hazırlanması və onlara xidmət ilə bilavasitə məşğul olan işçilər | 6
- | Qeyd. Müəssisə və idarələrin rəhbərliyi işin sinfini yerli həmkarlar təşkilatları ilə birgə dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri ilə razılaşdırmaqla qüvvədə olan radioaktiv maddələrlə və digər ion-şüalanma mənbələri ilə işlərin əsas sanitar qaydalarında nəzərdə tutulmuş tələblərə uyğun olaraq təyin edirlər.[^29]
+ | Qeyd. Müəssisə və idarələrin rəhbərliyi işin sinfini yerli həmkarlar təşkilatları ilə birgə dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri ilə razılaşdırmaqla qüvvədə olan radioaktiv maddələrlə və digər ion-şüalanma mənbələri ilə işlərin əsas sanitar qaydalarında nəzərdə tutulmuş tələblərə uyğun olaraq təyin edirlər.[^33]
  | XXXIX. Laboratoriyalar, elmi-tədqiqat laboratoriyaları, institutlar, idarə və təşkilatlar, tədris ocaqlarının laboratoriyaları
 1 | Laborant və preparator mühəndis, texnik, kimyaçı, usta, böyük laborant, böyük mühəndis, böyük texnik, böyük usta, aparatçı, böyük və kiçik elmi işçi, aparıcı elmi işçi, elmi işçi, laboratoriya müdiri və onun müavini, bioloq, biofizik, biokimyaçı, tibbi həkim, baytar həkimi, zooloq, zootexnik, kiçik və orta tibbi heyət, provizor, farmakoloq, entomoloq, mikoloq, mikrobioloq, məhkəmə tibb eksperti:
  | a) xəstəliktörədici mikrob, virus və aktinomisetlərlə, heyvan və buğumayaqlılarla yoluxmuş xəstəliktörədici mikrob, virus, toksoplazmalarla ümumi sahələrdə və bokslarda, eləcə də yoluxucu xəstəlikləri olan ifrazat və qanın tədqiqatı üzrə işləri həyata keçirənlər (xəstəliktörədici mikrob, viruslara aiddir:
  | qarın yatalağının, A və B paratifi və digər salmonellezlərin, dizenteriyanın, göbələklərin, sifilisin, listerellezin, erizineloidin, vərəmin, difteriyanın, botulizmin, qaz qanqrenasının, tetanusun, psevdovərəmin dabaq, qayıdan vərəmin, pappataçi qızdırma titrətməsi, parotitin, virusların törədiciləri, həmçinin heyvan və bakteriya mənşəli zəhərli məhsullar - toksinlər); | 6
  | b) meyit materialları ilə işləyənlər | 6
- | c) qazşəkilli və yüngül uçucu toksik cisimlər tətbiq edilməklə analiz üzrə işləyənlər: qaloidlər və qaloidli törəmələr, orqanik və qeyri- orqanik anhidridlər, qaloid qarışdırılmış getonlar və efirlər, fosfor və onun birləşmələri; arsen və onun birləşmələri; qurğuşun, kükürdkarbon, kükürdhidrogen; merkaptonlar, turşular (bor və yeyinti turşuları istisna olmaqla); azotun turşuları; nitroxloridlər; xloroform, dixloretan və digər xlorlanmış karbohidrogenlər; benzol, toluol, ksilol, fenol və digər ətirli sıra törəmələri; uayt-spirti; sulfidli efir, metil spirti və digər həlledicilər; piridin və onun əsası; ammiak, ilkin, ikinci və üçüncü aminlər; nitrobenzol, nitrometan və digər nitrobirləşmələr; sianlı və tiosianlı birləşmələr; metal, civə, civənin törəmələri və onun duzları; ftoroorqanik birləşmələr; formalin, formaldehid, akrolein, sirkə anhidridi, asetonhidrid, etilasetat, metilasetat və digər uçucu aldehidlər; sadə və mürəkkəb efirlər; nitridlər və izonitridlər; hidrazin və qarışıq hidrazinlər; aniloboyayıcılar və onun yarımməhsulları, aminoplast, neftin emalı məhsulları, aromatlı və xlorlanmış karbohidrogenlər, xloropren, sovpren, rezinit, sintetik lateks, alkoloidlər; gözyaşardan, ürəkbulandıran, asqırdan, boğucu və ümumi zəhərli təsirə malik olan birləşmələr; bu kimyəvi məhsullar olan qabların yuyucusu, həmçinin bütün iş günü ərzində kimyəvi və sanitar avadanlığına xidmət ilə məşğul olan laboratoriyaların fəhlələri | 6
+ | c) qazşəkilli və yüngül uçucu toksik cisimlər tətbiq edilməklə analiz üzrə işləyənlər: qaloidlər və qaloidli törəmələr, orqanik və qeyri- orqanik anhidridlər, qaloid qarışdırılmış getonlar və efirlər, fosfor və onun birləşmələri; arsen və onun birləşmələri; qurğuşun, kükürdkarbon, kükürdhidrogen; merkaptonlar, turşular (bor və qida turşuları istisna olmaqla); azotun turşuları; nitroxloridlər; xloroform, dixloretan və digər xlorlanmış karbohidrogenlər; benzol, toluol, ksilol, fenol və digər ətirli sıra törəmələri; uayt-spirti; sulfidli efir, metil spirti və digər həlledicilər; piridin və onun əsası; ammiak, ilkin, ikinci və üçüncü aminlər; nitrobenzol, nitrometan və digər nitrobirləşmələr; sianlı və tiosianlı birləşmələr; metal, civə, civənin törəmələri və onun duzları; ftoroorqanik birləşmələr; formalin, formaldehid, akrolein, sirkə anhidridi, asetonhidrid, etilasetat, metilasetat və digər uçucu aldehidlər; sadə və mürəkkəb efirlər; nitridlər və izonitridlər; hidrazin və qarışıq hidrazinlər; aniloboyayıcılar və onun yarımməhsulları, aminoplast, neftin emalı məhsulları, aromatlı və xlorlanmış karbohidrogenlər, xloropren, sovpren, rezinit, sintetik lateks, alkoloidlər; gözyaşardan, ürəkbulandıran, asqırdan, boğucu və ümumi zəhərli təsirə malik olan birləşmələr; bu kimyəvi məhsullar olan qabların yuyucusu, həmçinin bütün iş günü ərzində kimyəvi və sanitar avadanlığına xidmət ilə məşğul olan laboratoriyaların fəhlələri | 6
  | ç) xüsusi təhlükəli canlı bitkilərlə bilavasitə və həmişə işləyənlər, ensefalitlər, lepralar, meningit, küçə quduzluğu, sarı qızdırma-titrətmə, psittakoz, ornitoz, poliomiyelit, təbii çiçək, hemorragik qızdırma-titrətmə, viruslu hepatit, səpkili yatalaq, Ku qızdırması və digər rikketsiozlar, həmçinin xolera, sibir yarası, sap, melioidoza, çuma, brusellyoz, tulyaremiya, həmçinin yuxarıda qeyd olunan infeksiyalara yoluxmuş heyvanlarla işləyənlər; | 6
  | d) daima leptospirozanın canlı kulturası ilə işləyənlər | 6
  | e) tünd turşular, xlor əhəngi, xlorun, bromun, sianitli birləşmələrin, fenolun, formaldehidin, kükürd tərkibli orqanik birləşmələrin nümunəsinin götürülməsi üzrə istehsalat sahələrində işləyənlər; qurğuşunlu, marqanslı, arsenli, sürməli, metil spirtinin və metilasetatın xromlu, ftorlu və civəli birləşmələrin, xlorlanmış və ətirli karbohidrogenlərin və onların nitro və amino birləşmələrinin; qaynar və əridilmiş metalların və onların ərintilərinin, məhsullarının və yarım- məhsullarının filizlərinin yandırılması və əridilməsində işləyənlər | 6
@@ -7694,7 +7694,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 2 | Laboratoriyanın işçiləri:
  | a) rezin qatışıqları üçün gedən kimyəvi materialların analizi ilə bilavasitə məşğul olanlar | 6
  | b) rezin qatışıqlarının düzəldilməsində və vulkanizasiyasında bilavasitə məşğul olanlar | 6
-3 | Asbest və texniki asbest məmulatları ilə bilavasitə və müntəzəm məşğul olan laboratoriyaların işçiləri | 6
+3 | Asbest və texniki asbest məmulatları ilə bilavasitə və müntəzəm məşğul olan laboratoriyaların işçiləri * (3-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 4 | Texniki karbon (dudanın) istehsalına bilavasitə xidmət edən laboratoriyaların işçiləri | 6
 5 | Kolorist laboratoriyalarının işçiləri | 6
 6 | Plastmasların müxtəlif fiziki tədqiqatlarını bilavasitə həyata keçirən laboratoriyaların işçiləri | 6
@@ -7786,7 +7786,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 32 | Daima aşağıdakı işlərlə məşğul olan yükvuran fəhlə:
  | a) meyitlərin yüklənməsi ilə | 6
  | b) qalaqla pekanın yüklənməsi ilə | 6
- | c) tozlanan və digər toksiki yüklər yükləyib boşaltma işlərində; aqlomerat, asbest, alebastr, posalar, külkülü söndürülməmiş əhəng, xlorlu əhəng, koks, koksik, kokslu xırdavat, sement, texniki karbon (duda), kömür, isti süxur, təsirsiz və yanacaq tozu, lil; pambıq; mineral, şüşə, posa və ondan olan məmulatlar; qrafit: üyüdülməmiş, parça-parça və ovuntu şəklində, qalaqla; bağlamalaşdırılmamış kömür elektrodları; bağlamasız odadavamlılar və abrazivlər; nəm və qalaq halında üyüdülmüş sümük; dənəvər kuparoslar; qalaqla və yaxud taya ilə kəpitkə, yuyulmamış yun, tozlu talki; bağlamasız tütün, açıq və yaxud kisələrdə tütün tozu; filizlər və onların konsentratları, freyzer torfu, toyuq peyini; doldurulub boşaldılmada kreozot və kreozollar; açıq mineral gübrə, briket və kisələrdə naftalin; kaustik və kalsilənmiş soda; qurğuşunlu yanıq, pasta və piyot; fekaliy; doldurud-boşaldılma fenolu, buxar və qazlar ifraz edən şlamlar, doldurub-boşaldılmada qələvilər | 6
+ | c) tozlanan və digər toksiki yüklər yükləyib boşaltma işlərində; aqlomerat, asbest, alebastr, posalar, külkülü söndürülməmiş əhəng, xlorlu əhəng, koks, koksik, kokslu xırdavat, sement, texniki karbon (duda), kömür, isti süxur, təsirsiz və yanacaq tozu, lil; pambıq; mineral, şüşə, posa və ondan olan məmulatlar; qrafit: üyüdülməmiş, parça-parça və ovuntu şəklində, qalaqla; bağlamalaşdırılmamış kömür elektrodları; bağlamasız odadavamlılar və abrazivlər; nəm və qalaq halında üyüdülmüş sümük; dənəvər kuparoslar; qalaqla və yaxud taya ilə kəpitkə, yuyulmamış yun, tozlu talki; bağlamasız tütün, açıq və yaxud kisələrdə tütün tozu; filizlər və onların konsentratları, freyzer torfu, toyuq peyini; doldurulub boşaldılmada kreozot və kreozollar; açıq mineral gübrə, briket və kisələrdə naftalin; kaustik və kalsilənmiş soda; qurğuşunlu yanıq, pasta və piyot; fekaliy; doldurud-boşaldılma fenolu, buxar və qazlar ifraz edən şlamlar, doldurub-boşaldılmada qələvilər * (32-ci bəndin c) yarımbəndində Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 33 | Məmulatların və aparatların yapışqanlanması ilə bilavasitə məşğul olan məmulatların yapışqanlayıcısı | 6
 34 | Aşağıdakıların düzəldilməsi ilə məşğul olan təzyiqedici:
  | a) torna-təzyiq dəzgahlarında detalların | 6
@@ -7794,7 +7794,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 35 | Anbarların qazdan təmizlənməsi ilə məşğul olan dezaktivatorçu | 6
 36 | Dezinfeksiyaçı | 6
 37 | Daima səyyar defektskopla işləyən ultrasəsli defektskop nəzarətçisi… | 6
-38 | Qapalı binalarda gipsin, şixtanın, sementin, asbestin və digər tozlanan materialların dozalandırılması ilə məşğul olan dozalayıcı | 6
+38 | Qapalı binalarda gipsin, şixtanın, sementin, asbestin və digər tozlanan materialların dozalandırılması ilə məşğul olan dozalayıcı * (38-ci bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 39 | Yazı makinasında kor makinaçıya mətnin diktəsi ilə məşğul olan diktəçi | 6
 40 | Brayler yığımının yığıcısına (kora) mətnin diktəsi ilə daima məşğul olan brayler yığımının diktoru | 6
 41 | Plastmas çıxarlarının xırdalanması ilə məşğul olan xırdalayıcı | 6
@@ -8015,7 +8015,7 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 173 | Sənaye kanalizasiya şəbəkəsinin və duzaqların təmizlənməsi, təmiri və onlara xidmət ilə məşğul olan fəhlələr | 6
 174 | Şüşə tekstalitdən hissə və məmulatların mexaniki və əl ilə emal edilməsində məşğul olan fəhlələr | 6
 175 | Qəlib üsulu ilə penopoliurendən olan hissə və məmulatların istehsalında bilavasitə məşğul olan fəhlələr | 6
-176 | Sürtünmə halqasının və tormoz lövhələrinin tərkibinə daxil olan bütün komponentlərin ələnməsi sahələrində qurğuşun, qalay, nikel, dəmir, xrom, mis və digər metal tozların, pulverbakelitin, asbestin, qrafitdən ibarət sürtünmə halqalı tormoz lentinin, tormoz lövhələrinin düzəldilməsi sahələrində bilavasitə məşğul olan fəhlə və usta; qatışığın tərkibi, dozalanma, paketlərin, tormoz lövhələrinin yığılması, preslənmə, qızdırılıb bişirilmə, lazımınca bərpa edilmə, sürtünmə halqasının və tormoz təbəqəsinin üst qatının təmizlənməsi və yağdan təmizləmə (trixloretilenlə və asetonla), yapışqanın yeridilməsi (VS-10 T tipli), üst qatların və hissələrin yapışqanının qurudulması, quru üsulla sumbatada təmizləmə və quru üsulla sürtünmə halqasının və tormoz lövhələrinin daxili üst qatının yonulması | 6
+176 | Sürtünmə halqasının və tormoz lövhələrinin tərkibinə daxil olan bütün komponentlərin ələnməsi sahələrində qurğuşun, qalay, nikel, dəmir, xrom, mis və digər metal tozların, pulverbakelitin, asbestin, qrafitdən ibarət sürtünmə halqalı tormoz lentinin, tormoz lövhələrinin düzəldilməsi sahələrində bilavasitə məşğul olan fəhlə və usta; qatışığın tərkibi, dozalanma, paketlərin, tormoz lövhələrinin yığılması, preslənmə, qızdırılıb bişirilmə, lazımınca bərpa edilmə, sürtünmə halqasının və tormoz təbəqəsinin üst qatının təmizlənməsi və yağdan təmizləmə (trixloretilenlə və asetonla), yapışqanın yeridilməsi (VS-10 T tipli), üst qatların və hissələrin yapışqanının qurudulması, quru üsulla sumbatada təmizləmə və quru üsulla sürtünmə halqasının və tormoz lövhələrinin daxili üst qatının yonulması * (176-cı bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.) | 6
 177 | Dalğaların santimetr və desimetr diapazonlu generatorlarının nizamlanması, qurulması, sınağı və xidmətində, dalğaların elə həmin diapazonlarının açıq şüalanma sistemləri ilə (1 sm-dən 100 sm-də daxil olmaqla) işlər zamanı ölçücü generatorlarda bilavasitə məşğul olan işçilər | 6
 178 | Bütün hallar üçün gün ərzində enerji yüklənməsi 200 mkVt s/kv.sm normativ qiymətə bərabər olub elektromaqnit sahəsi enerjisinin axın sıxlığının buraxıla bilən ən yüksək həddini aşarkən iş növbəsi ərzində şüalanma zonasında saatlarla olduğu vaxtda (8 saatlıq iş günündə 25 mkVt/kv.sm bərabər olan sabit şüalanmada) bölüşdürülən fırlanan və əyilən antenalarda şüalanmanı istisna etməklə | 6
 179 | Fırlanan və əyilən antenalardan şüalanma halları üçün iş günü ərzində enerji yüklənməsi 2000 mk Vt s/kv.sm normativ qiymətə bərabər olub, elektromaqnit sahəsi enerjisinin axın sıxlığının buraxıla bilən yüksək həddini aşarkən iş növbəsi ərzində şüalanma zonasında saatlarla olduğu vaxtda (8 saatlıq iş günündə 250 mk Vt/kv.sm bərabər olan sabit şüalanmada) | 6
@@ -8138,40 +8138,46 @@ Sıra №-si | İstehsalat, peşə və vəzifələrin adı | Əlavə məzuniyyə
 11. 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 11 sentyabr 2024-cü il, № 197, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1067)
 12. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 13. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
+14. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+15. 8 sentyabr 2026-cı il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166) (Bu Qərar 2027-ci il iyulun 1-dən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütunun “VIII. Etil mayesinin tədqiqatı üzrə motor-sınaq stansiyasının fəhlələri və mütəxəssisləri” bölməsinin “Dərmanlar, vitaminlər, tibbi və bioloji preparatlar və materiallar” hissəsinin adından “tibbi və” sözləri çıxarılmışdır.
-[^2]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “XXVII. Yeyinti sənayesi” bölməsinin “Ət sənayesi, ət istehsalı” hissəsinin 47-ci bəndində “Tibbi preparatların” sözləri “Dərman və tibb vasitələrinin” sözləri ilə əvəz edilmişdir.
-[^3]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Tunellərdə yalnız gecə vaxtı daimi işlər” hissəsinin adına “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
-[^4]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Gecə də daxil olmaqla gündüz vaxtı və növbələrdə işlər” hissəsinin adı yeni redaksiyada deyilmişdir.
+[^2]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun mətn üzrə “Yeyinti” sözü “Qida” sözü ilə, “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^3]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXVII. Yeyinti sənayesi” bölməsinin 4-cü bəndində “yemlərin” sözü “yem məhsullarının”sözləri ilə, 57-ci bəndində “Yemlərin” sözü “Yem məhsullarının”sözləri ilə, “yemləri” sözü “yem məhsullarını” sözləri ilə əvəz edilmişdir.
+[^4]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “XXVII. Yeyinti sənayesi” bölməsinin “Ət sənayesi, ət istehsalı” hissəsinin 47-ci bəndində “Tibbi preparatların” sözləri “Dərman və tibb vasitələrinin” sözləri ilə əvəz edilmişdir.
+[^5]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin 17-ci və 176-cı bəndlərində “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.
+[^6]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Tunellərdə yalnız gecə vaxtı daimi işlər” hissəsinin adına “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
+[^7]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Gecə də daxil olmaqla gündüz vaxtı və növbələrdə işlər” hissəsinin adı yeni redaksiyada deyilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Gecə də daxil olmaqla gündüz vaxtı və növbələrdə işlər
-[^5]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Metropoliten xətlərinin yerüstü istismarı üzrə gecə vaxtı daimi iş” hissəsinin adına “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
-[^6]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “XXX. Nəqliyyat” bölməsinin “Ç. Mülki aviasiya” hissəsinin 128-ci, 130-cu, 148-ci və 151-ci (hər iki halda) bəndlərinin “İstehsalat, peşə və vəzifələrin adı” sütununda ismin müvafiq hallarında “vertolyotlar” sözü ismin müvafiq hallarında “helikopterlər” sözü ilə əvəz edilmişdir.
-[^7]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 5-ci bəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
-[^8]: 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 17-ci bəndində “abonenti” sözü “abunəçisi” sözü ilə, “abonent” sözü “abunəçi” sözü ilə, 18-ci bənddə isə “abonentlərə” sözü “abunəçilərə” sözü ilə əvəz edilmişdir.
-[^9]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 24-cü bəndində “Televerilişlərdə” sözü “Televiziya proqramlarında” sözləri ilə əvəz edilmişdir.
-[^10]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 47-ci bəndində “verilişləri” sözü “proqramları” sözü ilə əvəz edilmişdir.
-[^11]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 54-cü bəndində “Radiotelemərkəz (telemərkəzlər) və teleradio şirkətlərində radioverilişlərin” sözləri “Televiziya və radio proqramlarında” sözləri ilə əvəz edilmişdir.
-[^12]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 68-ci bəndində “Televiziya və radioverilişləri üzrə televiziya və radioverilişləri diktoru” sözləri “Televiziya və radio proqramları üzrə diktor” sözləri ilə əvəz edilmişdir.
-[^13]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 69-cu bəndində “radioverilişlərində” sözü “radio proqramlarında” sözləri ilə əvəz edilmişdir.
-[^14]: 2 may 2006-cı il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın XXXIII fəslinin 70-ci bəndində “Mədəniyyət” sözü “Mədəniyyət və Turizm” sözləri ilə əvəz edilmişdir.
+[^8]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXX. Nəqliyyat” bölməsinin “Metropoliten xətlərinin yerüstü istismarı üzrə gecə vaxtı daimi iş” hissəsinin adına “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
+[^9]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “XXX. Nəqliyyat” bölməsinin “Ç. Mülki aviasiya” hissəsinin 128-ci, 130-cu, 148-ci və 151-ci (hər iki halda) bəndlərinin “İstehsalat, peşə və vəzifələrin adı” sütununda ismin müvafiq hallarında “vertolyotlar” sözü ismin müvafiq hallarında “helikopterlər” sözü ilə əvəz edilmişdir.
+[^10]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 5-ci bəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
+[^11]: 15 iyul 2019-cu il tarixli 311 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXI. Rabitə” bölməsinin 17-ci bəndində “abonenti” sözü “abunəçisi” sözü ilə, “abonent” sözü “abunəçi” sözü ilə, 18-ci bənddə isə “abonentlərə” sözü “abunəçilərə” sözü ilə əvəz edilmişdir.
+[^12]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXII. Kənd təsərrüfatı” bölməsinin 3-cü bəndində “Yemlərin” sözü “Yem məhsullarının”sözləri ilə, “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.
+[^13]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 24-cü bəndində “Televerilişlərdə” sözü “Televiziya proqramlarında” sözləri ilə əvəz edilmişdir.
+[^14]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 47-ci bəndində “verilişləri” sözü “proqramları” sözü ilə əvəz edilmişdir.
+[^15]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 54-cü bəndində “Radiotelemərkəz (telemərkəzlər) və teleradio şirkətlərində radioverilişlərin” sözləri “Televiziya və radio proqramlarında” sözləri ilə əvəz edilmişdir.
+[^16]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 68-ci bəndində “Televiziya və radioverilişləri üzrə televiziya və radioverilişləri diktoru” sözləri “Televiziya və radio proqramları üzrə diktor” sözləri ilə əvəz edilmişdir.
+[^17]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin “Kinostudiyalar, kinosurətiçıxaran istehsalat, kinofikasiya, kinoprokat, televiziya, radio və teatr-tamaşa müəssisələri” hissəsinin 69-cu bəndində “radioverilişlərində” sözü “radio proqramlarında” sözləri ilə əvəz edilmişdir.
+[^18]: 2 may 2006-cı il tarixli 119 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın XXXIII fəslinin 70-ci bəndində “Mədəniyyət” sözü “Mədəniyyət və Turizm” sözləri ilə əvəz edilmişdir.
     26 oktyabr 2020-ci il tarixli 422 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXIII. Mədəniyyət müəssisələri, təşkilatları və idarələri” bölməsinin 70-ci hissəsindən “və Turizm” sözləri çıxarılmışdır.
-[^15]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXV. Mənzil-kommunal təsərrüfatı və əhaliyə məişət xidməti” bölməsinin “Şəhər elektrik nəqliyyatının istismar müəssisələri” hissəsinin 41-ci bəndinə “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
-[^16]: 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «İstehsalat, peşə və vəzifələrin adı» sütununda «XXXVII. Səhiyyə» bölməsinin mətnində «əlillər» sözündən sonra «(sağlamlıq imkanları məhdud uşaqlar)» sözləri əlavə edilmişdir.
+[^19]: 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXV. Mənzil-kommunal təsərrüfatı və əhaliyə məişət xidməti” bölməsinin “Şəhər elektrik nəqliyyatının istismar müəssisələri” hissəsinin 41-ci bəndinə “vaxtı” sözündən sonra “yerinə yetirilən” sözləri əlavə edilmişdir.
+[^20]: 22 fevral 2008-ci il tarixli 50 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «İstehsalat, peşə və vəzifələrin adı» sütununda «XXXVII. Səhiyyə» bölməsinin mətnində «əlillər» sözündən sonra «(sağlamlıq imkanları məhdud uşaqlar)» sözləri əlavə edilmişdir.
     7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Yoluxucu, göbələkli və vərəmli xəstələr üçün (vərəmə qarşı) müalicə-profilaktika müəssisələri, şöbələri, palataları, kabinetləri; sanator-meşə məktəbləri və internat məktəbləri, uşaq evləri, uşaq bağçaları (qrupları), körpələr evi (qrupları), körpələr evi-bağçalar (qruplar) və xroniki dizenteriya xəstəliyi olan uşaq evləri (qrupları); vərəm xəstəliyi olan xəstələr üçün əlillər (sağlamlıq imkanları məhdud uşaqlar) evi (şöbələri); vərəm xəstəliyi olan əlillər üçün tədris məktəbləri” hissəsində “xəstələr üçün əlillər (sağlamlıq imkanları məhdud uşaqlar) evi” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə və ikinci halda “əlillər” sözü “əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.
-[^17]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstələr üçün əlillər evi (şöbələr)” hissəsində “xəstələr üçün əlillər evi” sözləri “xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
-[^18]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “XXXVII. Səhiyyə” bölməsinin “İstehsalat, peşə və vəzifələrin adı”nın “Uşaq psixiatrik (ruhi-əsəb) müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetləri (psixikası pozulmamaqla mərkəzi sinir sistemi zədələnmələri olan uşaqlar üçün nəzərdə tutulmuşlardan başqa); ağıldan kəm uşaqlar və psixikası pozulmaqla mərkəzi sinir sistemi zədələnmiş uşaqlar üçün sosial-təminat müəssisələri (şöbələr), məktəblər (siniflər), internat məktəbləri (siniflər), uşaq evləri (qrupları), körpələr evi-bağçalar (qruplar), körpələr evi (qruplar) və uşaq evləri (qrupları); kor-lal-kar uşaqlar üçün evlər, internatlar” hissəsinin adında “ağıldan kəm” sözləri “əqli geriliyi olan” sözləri ilə, “kor-lal-kar” sözü “görmə-nitq-eşitmə qabiliyyəti tam məhdud olan” sözləri ilə əvəz edilmişdir.
-[^19]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVII. Səhiyyə” bölməsi üzrə “Sanitariya-epidemioloji müəssisələr” hissəsinin adında “müəssisələr” sözü “xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
-[^20]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Aptek müəssisələri (həmçinin səhiyyə və sosial təminat müəssisələrinin ştatlarında olanlar)” hissəsinin adında “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
-[^21]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “XXXVII. Səhiyyə” bölməsinin “Aptek müəssisələri (həmçinin tibb və sosial təminat müəssisələrinin ştatlarında olanlar)” hissəsinin 133-cü bəndində “Həkimin resepti” sözləri “Resept” sözü ilə, “tibbi təyinatlı məmulatların” sözləri “tibb vasitələrinin” sözləri ilə əvəz edilmişdir.
-[^22]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə adında, 168-ci, 171-ci və 174-cü bəndlərində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir.
-[^23]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 172-ci bənddə “Səhiyyə uşaq” sözləri “Uşaq tibb” sözləri ilə əvəz edilmişdir.
-[^24]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 173-cü bənddə “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir və həmin bənddən “tibb” sözü çıxarılmışdır.
-[^25]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 178-ci hissəsində “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
+[^21]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Psixiatriya (ruhi-əsəb), neyrocərrahiyyə və narkoloji müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetlər, eləcə də ruhi xəstələr üçün əlillər evi (şöbələr)” hissəsində “xəstələr üçün əlillər evi” sözləri “xəstəliyi olan əlilliyi olan şəxslər üçün sosial xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
+[^22]: 6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “XXXVII. Səhiyyə” bölməsinin “İstehsalat, peşə və vəzifələrin adı”nın “Uşaq psixiatrik (ruhi-əsəb) müalicə-profilaktika müəssisələri, şöbələr, palatalar və kabinetləri (psixikası pozulmamaqla mərkəzi sinir sistemi zədələnmələri olan uşaqlar üçün nəzərdə tutulmuşlardan başqa); ağıldan kəm uşaqlar və psixikası pozulmaqla mərkəzi sinir sistemi zədələnmiş uşaqlar üçün sosial-təminat müəssisələri (şöbələr), məktəblər (siniflər), internat məktəbləri (siniflər), uşaq evləri (qrupları), körpələr evi-bağçalar (qruplar), körpələr evi (qruplar) və uşaq evləri (qrupları); kor-lal-kar uşaqlar üçün evlər, internatlar” hissəsinin adında “ağıldan kəm” sözləri “əqli geriliyi olan” sözləri ilə, “kor-lal-kar” sözü “görmə-nitq-eşitmə qabiliyyəti tam məhdud olan” sözləri ilə əvəz edilmişdir.
+[^23]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVII. Səhiyyə” bölməsi üzrə “Sanitariya-epidemioloji müəssisələr” hissəsinin adında “müəssisələr” sözü “xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
+[^24]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Aptek müəssisələri (həmçinin səhiyyə və sosial təminat müəssisələrinin ştatlarında olanlar)” hissəsinin adında “səhiyyə” sözü “tibb” sözü ilə əvəz edilmişdir.
+[^25]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “XXXVII. Səhiyyə” bölməsinin “Aptek müəssisələri (həmçinin tibb və sosial təminat müəssisələrinin ştatlarında olanlar)” hissəsinin 133-cü bəndində “Həkimin resepti” sözləri “Resept” sözü ilə, “tibbi təyinatlı məmulatların” sözləri “tibb vasitələrinin” sözləri ilə əvəz edilmişdir.
+[^26]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə adında, 168-ci, 171-ci və 174-cü bəndlərində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir.
+[^27]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 172-ci bənddə “Səhiyyə uşaq” sözləri “Uşaq tibb” sözləri ilə əvəz edilmişdir.
+[^28]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “Səhiyyə, sosial təminat və maarif müəssisələrinin tibb işçilərinin ümumi peşələri” hissəsi üzrə 173-cü bənddə “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilmişdir və həmin bənddən “tibb” sözü çıxarılmışdır.
+[^29]: 24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 178-ci hissəsində “qüsurlu” sözü “pozuntusu” sözü ilə əvəz edilmişdir.
     6 sentyabr 2024-cü il tarixli 404 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “XXXVII. Səhiyyə” bölməsinin “İstehsalat, peşə və vəzifələrin adı”nın 178-ci hissədən “cəhətdən” sözü çıxarılmışdır.
-[^26]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 179-cu bəndində “əlillər evində” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
-[^27]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 184-cü hissəsində “qanı və toxumalarının tədarükü və konservasiyası” sözləri “qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması” sözləri ilə əvəz edilmişdir.
-[^28]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 129-cu və 185-ci bəndlərində “əlillər evlərinin” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin” sözləri ilə əvəz edilmişdir.
+[^30]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 179-cu bəndində “əlillər evində” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilmişdir.
+[^31]: 30 aprel 2021-ci il tarixli 121 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 184-cü hissəsində “qanı və toxumalarının tədarükü və konservasiyası” sözləri “qanının tədarükü, konservasiyası, orqan və toxumalarının hazırlanması və saxlanması” sözləri ilə əvəz edilmişdir.
+[^32]: 7 mart 2019-cu il tarixli 82 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın cədvəlinin 129-cu və 185-ci bəndlərində “əlillər evlərinin” sözləri “əlilliyi olan şəxslər üçün sosial xidmət müəssisələrinin” sözləri ilə əvəz edilmişdir.
     24 noyabr 2020-ci il tarixli 458 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununun “XXXVII. Səhiyyə” bölməsinin 185-ci hissəsində “qocalar” sözü “ahıllar” sözü ilə əvəz edilmişdir.
-[^29]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVIII. Radioaktiv maddələrlə və ion şüalanma mənbələri ilə işlər” bölməsinin “Açıq radioaktiv mənbələrin tətbiqi ilə işlər” hissəsinin “Qeyd”ində “Azərbaycan Respublikası Səhiyyə Nazirliyinin sanitar-epidemioloji xidmətinin müvafiq orqanları və idarələri” sözləri “dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri” sözləri ilə əvəz edilmişdir.
+[^33]: 30 oktyabr 2021-ci il tarixli 331 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək şəraitinə və əmək funksiyasının xarakterinə görə əlavə məzuniyyət hüququ verən, zərərli və ağır istehsalatların, peşə və vəzifələrin Siyahısı”nın “İstehsalat, peşə və vəzifələrin adı” sütununda “XXXVIII. Radioaktiv maddələrlə və ion şüalanma mənbələri ilə işlər” bölməsinin “Açıq radioaktiv mənbələrin tətbiqi ilə işlər” hissəsinin “Qeyd”ində “Azərbaycan Respublikası Səhiyyə Nazirliyinin sanitar-epidemioloji xidmətinin müvafiq orqanları və idarələri” sözləri “dövlət sanitariya nəzarəti orqanları və sanitariya-epidemioloji xidmət müəssisələri” sözləri ilə əvəz edilmişdir.

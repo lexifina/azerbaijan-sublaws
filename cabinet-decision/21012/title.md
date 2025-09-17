@@ -1,4 +1,3 @@
-body lang=RU link="#0563C1" vlink="#954F72" style='tab-interval:35.4pt'>
 İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta tariflərinin müəyyən edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “İstehsalatda bədbəxt hadisələr və peşə xəstəlikləri nəticəsində peşə əmək qabiliyyətinin itirilməsi hallarından icbari sığorta haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2010-cu il 2 iyul tarixli 289 nömrəli Fərmanının 1.4-cü bəndinin icrası ilə əlaqədar Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -73,7 +72,7 @@ Ovçuluq və vəhşi heyvanların yetişdirilməsi və bu sahələrdə xidmətin
 Ət məhsullarının istehsalı (emalı) | C 101
 Dəyirman-ding sənayesi məhsullarının nişasta və nişasta məhsullarının istehsalı | C 106
 Un və un məmulatlarının istehsalı | C 107
-Heyvanlar üçün hazır yemlərin istehsalı | C 109
+Heyvanlar üçün hazır yem məhsullarının istehsalı[^1] | C 109
 İçki istehsalı | C 11
 Toxuculuq sənayesi | C 13
 İstintaqın aparılması və təhlükəsizliyin təminatı | N 80
@@ -201,3 +200,8 @@ qulluqçular | fəhlələr
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 5 noyabr 2010-cu il
 № 200
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın cədvəlində “İqtisadi fəaliyyət növü” sütunu üzrə 5-ci risk dərəcəsinin beşinci abzasında “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.

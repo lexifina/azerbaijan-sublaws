@@ -42,7 +42,7 @@ Sıra №-si | Malın adı və təsviri | XİFMN üzrə kodu
 1.30. | Qabıqlı, təzə, konservləşdirilmiş və ya suda bişirilmiş quş yumurtası | 0407
 1.31. | Təzə, qurudulmuş, suda və ya buxarda bişirilmiş, qəliblənmiş, digər üsulla dondurulmuş və ya konservləşdirilmiş, şəkər və ya digər şirinləşdirici maddələr əlavə edilmiş və ya edilməmiş qabıqsız quş yumurtası və yumurta sarısı | 0408
 1.32. | Təbi ibal | 0409 00 000 0
-1.33. | Başqa yerdə adı çəkilməyən heyvan mənşəli yeyinti məhsulları | 0410 00 000 0
+1.33. | Başqa yerdə adı çəkilməyən heyvan mənşəli qida məhsulları[^1] | 0410 00 000 0
 1.34. | Donuz və ya qaban tükü; fırça məmulatlarının istehsalı üçün istifadə edilən porsuq tükü və ya digər tük; onların tullantıları | 0502
 1.35. | Heyvanların bütöv və ya hissələrlə, təzə, soyudulmuş, dondurulmuş, duzlu, duzlu suda, qurudulmuş və ya hisə verilmiş bağırsaqları, kisələri və mədələri (balıqlardan başqa) | 0504 00 000 0
 1.36. | Təmizlənmiş, dezinfeksiya edilmiş və ya saxlanma üçün emal olunmuş, lakin sonrakı emala məruz qalmamış lələklərlə və ya tüklə birlikdə quşların dərisi və başqa hissələri, lələklər və onların hissələri (kəsilmiş və ya kəsilməmiş kənarlarla) və pərğu; lələklərin və onların hissələrinin tozu və tullantısı | 0505
@@ -84,8 +84,8 @@ Sıra №-si | Malın adı və təsviri | XİFMN üzrə kodu
 1.72. | Tərkibində balıq, xərçəngkimilər, molyusklar və ya digər su onurğasızları, kolbasa, ət, ət əlavələri, qan, 04-cü qrupun məhsulları və ya onların istənilən kombinasiyaları olan dənəvər, lopa və ya dənə şəklində, yaxud başqa üsulla emal olunmuş (narın və qaba üyüdülmüş un və yarma istisna olmaqla), əvvəlcədən suda bişirilmiş və ya başqa üsulla hazırlanmış dənli bitkilər (qarğıdalı dənələrindən başqa) | 1904 20-dən
 1.73. | Tərkibində balıq, xərçəngkimilər, molyusklar və ya digər su onurğasızları, kolbasa, ət, ət əlavələri, qan, 04-cü qrupun məhsulları və ya onların istənilən kombinasiyaları olan tərəvəzlərin, meyvələrin, qoz-fındığın və ya bitkilərin digər hissələrinin emal məhsulları | 20-ci qrupdan
 1.74. | Heyvanların yemində istifadə edilən qeyri-aktiv mayalar, digər ölü birhüceyrəli mikroorqanizmlər | 2102 20-dən
-1.75. | Tərkibində balıq, xərçəngkimilər, molyusklar və ya digər su onurğasızları, kolbasa, ət, ət əlavələri, qan və ya 04-cü qrupun məhsulları və ya onların istənilən kombinasiyaları olan hazır şorbalar, bulyonlar və onların hazırlanması üçün tədarüklər; homogenləşdirilmiş mürəkkəb hazır ərzaq məhsulları | 2104-dən
-1.76. | Yeyinti buzu istisna olmaqla, meyvə-giləmeyvə əsaslı və meyvəli dondurmalar | 2105 00-dan
+1.75. | Tərkibində balıq, xərçəngkimilər, molyusklar və ya digər su onurğasızları, kolbasa, ət, ət əlavələri, qan və ya 04-cü qrupun məhsulları və ya onların istənilən kombinasiyaları olan hazır şorbalar, bulyonlar və onların hazırlanması üçün tədarüklər; homogenləşdirilmiş mürəkkəb hazır qida məhsulları[^2] | 2104-dən
+1.76. | Qida buzu istisna olmaqla, meyvə-giləmeyvə əsaslı və meyvəli dondurmalar | 2105 00-dan
 1.77. | Tərkibində balıq, xərçəngkimilər, molyusklar və ya digər su onurğasızları, kolbasa, ət, ət əlavələri, qan və ya 04-cü qrupun məhsulları və ya onların istənilən kombinasiyasında olan ərinmiş pendirlər və digər hazır qida məhsulları | 2106-dan
 1.78. | Heyvan yemi məqsədləri üçün ətdən və ya ət əlavələrindən, balıqdan və ya xərçəngkimilərdən, molyusklardan və ya digər su onurğasızlarından hazırlanan, qida üçün yararsız narın və ya qaba üyüdülmüş un və qranulalar; cızdaqlar | 2301
 1.79. | Heyvan yemi məqsədləri üçün dənli və ya paxlalı bitkilərin ələnməsindən, döyülməsindən və ya digər şəkildə emal edilməsindən alınan qranulalaşdırılmış və ya qranulalaşdırılmamış kəpəklər, ələntilər və başqa qalıqlar | 2302-dən
@@ -272,7 +272,7 @@ Sıra №-si | Malın adı və təsviri | XİFMN üzrə kodu
  | 2.3.25. | Yalnız bitki mühafizəsi üçün digər pestisidlər | 3808 50 100 0-dan 3808 99 900 1-dən 3808 99 900 9-dan
  | 2.3.26. | Tərkibində qidalandırıcı mikroelementlər və az miqdarda azot, fosfor və kalium elementləri olan aqrokimyəvi preparatlar; torpaq, qum və gil qarışığı | 3824 90 970 9-dan
  | 3. Sanitar nəzarətinə aid malların siyahısı
- | 3.1. | Duzlu, duzlu suda olan, qurudulmuş və ya hisə verilmiş ət və qidaya yararlı ət əlavələri; ətdən və ya ət əlavələrindən qida üçün yararlı olan qaba və narın üyüdülmüş un | 0210
+ | 3.1. [^3] | Duzlu, duzlu suda olan, qurudulmuş və ya hisə verilmiş ət və qidaya yararlı ət əlavələri; ətdən və ya ət əlavələrindən qida üçün yararlı olan qaba və narın üyüdülmüş un | 0210
  | 3.2. | Dondurulmuş balıq | 0303-dən
  | 3.3. | Təzə, soyudulmuş və ya dondurulmuş balıq filesi və digər balıq əti (qiymə də daxil olmaqla) | 0304-dən
  | 3.4. | Duzlu və ya duzlu suda qurudulmuş balıq; hisə verilməzdən əvvəl və ya sonra isti və emala qalmış və ya qalmamış hisə verilmiş balıq; yeməkdə istifadə üçün yararlı qaba və ya narın balıq unu və qranulalar | 0305-dən
@@ -400,3 +400,10 @@ Sıra №-si | Malın adı və təsviri | XİFMN üzrə kodu
  | 3.126. | Alüminiumdan yeməkxana və mətbəx qabları | 7615-dən
  | 3.127. | İçməli suyun, içkilərin süzülməsi və ya təmizlənməsi üçün, o cümlədən qida sənayesi üçün avadanlıq və qurğular | 8421 21-dən
 Qeyd. Siyahıdan istifadə üçün malın XİFMN üzrə kodu ilə birlikdə malın adı və təsvirin uyğunluğu rəhbər tutulmalıdır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baytarlıq, fitosanitar və sanitariya nəzarətinə aid malların Vahid Siyahısı”nın 1.33-cü bəndində “yeyinti” sözü “qida” sözü ilə, 1.76-cı bəndində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^2]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baytarlıq, fitosanitar və sanitariya nəzarətinə aid malların Vahid Siyahısı”nın 1.75-ci bəndində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir.
+[^3]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baytarlıq, fitosanitar və sanitariya nəzarətinə aid malların Vahid Siyahısı”nın 3.1-3.97-ci, 3.101-ci, 3.102-ci, 3.106-cı, 3.109-cu, 3.112-ci, 3.114-cü, 3.120-ci, 3.122-ci və 3.123-cü bəndlər ləğv edilmişdir.

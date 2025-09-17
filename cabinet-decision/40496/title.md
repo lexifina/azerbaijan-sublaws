@@ -6,7 +6,12 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2.1. həmin qərarla təsdiq edilmiş 1 nömrəli əlavə - “Daşınmaz əmlak üzərində hüquqların dövlət qeydiyyatı üçün sənədlərin qəbulu, yoxlanılması və verilməsinin prosedur Qaydaları”nın 1.1-ci bəndində “mobil səyyar xidmət bölmələri və “ASAN xidmət” mərkəzlərindəki” sözləri “mobil səyyar xidmət bölmələri, “ASAN xidmət” mərkəzlərindəki və kiçik və orta biznes evlərindəki” sözləri ilə əvəz edilsin;
 2.2. həmin qərarla təsdiq edilmiş 2 nömrəli əlavə - “Daşınmaz əmlakın təsvirinə, bu əmlak üzərində dövlət reyestrində qeydə alınmış hüquqlara və onların məhdudlaşdırılmasına (yüklülüyünə) dair arayışın verilməsi haqqında Təlimat”a aşağıdakı məzmunda 2.3-1-ci bənd əlavə edilsin:
 “2.3-1. “Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 26 iyun tarixli 148 nömrəli Fərmanına uyğun olaraq yaradılmış kiçik və orta biznes evlərində arayışın verilməsi üçün ərizənin qəbulu və arayışın verilməsi həmin evlərdə fəaliyyət göstərən Xidmətin ərazi idarələrinin işçiləri tərəfindən həyata keçirilir.”.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 16 iyul tarixli 303 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (II kitab), maddə 1637) ilə təsdiq edilmiş “Qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınması və dövlət reyestrinin aparılması Qaydaları”nın 2.3-cü bəndinə “ASAN xidmət mərkəzlərində” sözlərindən sonra “, kiçik və orta biznes evlərində” sözləri əlavə edilsin.
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 16 iyul tarixli 303 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (II kitab), maddə 1637) ilə təsdiq edilmiş “Qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınması və dövlət reyestrinin aparılması Qaydaları”nın 2.3-cü bəndinə “ASAN xidmət mərkəzlərində” sözlərindən sonra “, kiçik və orta biznes evlərində” sözləri əlavə edilsin. [^1]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 16 oktyabr 2018-ci il
 № 453
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

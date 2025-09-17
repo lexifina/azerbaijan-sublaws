@@ -1,6 +1,6 @@
 “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın təsdiq edilməsi barədə
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-"Əmək pensiyaları haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2006-cı il 6 mart tarixli 377 nömrəli Fərmanının 1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2006-cı il 6 mart tarixli 377 nömrəli Fərmanının 1.3-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı” təsdiq edilsin (əlavə olunur).
 1-1. Bu Qərarın 1-ci hissəsi ilə təsdiq edilmiş Siyahıda ümumi adla göstərilmiş peşələrdə və vəzifələrdə işləyən bütün adlardan (kiçik, böyük, baş, köməkçi və s.) olan işçilər güzəştli pensiya hüququna malikdirlər.[^1]
 2. Azərbaycan Respublikası Nazirlər Kabinetinin "Uzun müddət xidmətə görə pensiya təyinatına hüquq verən sahə, peşə və vəzifələrin Siyahılarının təsdiq edilməsi haqqında" 1992-ci il 21 dekabr tarixli 676 nömrəli qərarının 1-ci, 4-cü və 6-cı bəndləri, "Güzəştli şərtlərlə yaşa görə pensiya hüququ verən istehsalatların, işlərin, peşələrin, vəzifələrin və göstəricilərin siyahılarının təsdiq edilməsi haqqında" 1993-cü il 21 iyun tarixli 320 nömrəli və "Uzun müddət xidmətə görə pensiya təyinatına hüquq verən sahə, peşə və vəzifələrin Siyahılarının təsdiq edilməsi haqqında" Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 21 dekabr tarixli 676 nömrəli qərarına əlavə edilməsi barədə" 1996-cı il 24 sentyabr tarixli 128 nömrəli qərarları qüvvədən düşmüş hesab edilsin.
@@ -3776,7 +3776,7 @@ bütün adlarda mühəndislər
 bütün adlarda ustalar
 hava gəmilərinə və digər uçuş aparatlarına texniki xidmət üzrə sex, növbə, sahə, xidmət və qrup rəisləri və onların müavinləri
 müəssisələrdə, aviasiya-idman təşkilatlarında, həmçinin aviasiya təhsil müəssisələrinin tədris uçuş dəstələrində hava gəmilərinə operativ və dövri (zəmanət) texniki xidmət üzrə (xüsusi avadanlıqla təchiz olunmuş aerodromdan kənar şəraitdə işləyənlərdən başqa) tam iş günü ərzində bu Siyahıda sadalanan işlərdə bilavasitə çalışan işçilər yaşa görə əmək pensiyası hüququna malikdirlər[^36]
-hava hərəkətini idarə edən işçilərin hava gəmilərinin uçuşlarının idarə edilməsi və mühəndis-texniki heyətə daxil olan işçilərin hava gəmilərinə xidmət üzrə iş stajlarına «Əmək pensiyaları haqqında» Azərbaycan Respublikası Qanununun 9.3-cü maddəsində göstərilən işlər də aid edilir
+hava hərəkətini idarə edən işçilərin hava gəmilərinin uçuşlarının idarə edilməsi və mühəndis-texniki heyətə daxil olan işçilərin hava gəmilərinə xidmət üzrə iş stajlarına “Əmək pensiyaları haqqında” Azərbaycan Respublikası Qanununun 9.3-cü maddəsində göstərilən işlər də aid edilir
 hava gəmilərinin bort bələdçisi, böyük bort bələdçisi, təlimatçı-bort bələdçisi
 hava gəmilərinin bort operatoru, böyük bort operatoru, təlimatçı-bortoperator
 göstərilən işçilərin yaşa görə əmək pensiyası hüququ verən vəzifələrdə çalışması müvafiq müəssisə, idarə və təşkilat tərəfindən verilən arayışlar üzrə təsdiq olunur
@@ -3878,7 +3878,7 @@ göstərilən texnoloji prosesdə və avadanlığın təmiri ilə daim məşğul
 sənayedə materialların və məmulatların şüalandırılmasında səyyar radioizotop defektoskopiya (qammadefektoskopiya) qurğularında daim və bilavasitə məşğul olan işçilər
 sənayedə rentgen qurğuları, həmçinin onların tənzimlənməsi və sazlanması ilə daim məşğul olan işçilər
 detal və cihazları sınaqdan keçirənlər, stendlərdə 25 kilovolt və daha yüksək gərginliklə elektrik şüa borucuqlarının sınaqdan keçirilməsi ilə məşğul olan ustalar və böyük ustalar
-atom obyektlərində qəza nəticəsində radioaktiv zəhərlənməyə məruz qalmış və yerli istehsal yeyinti məhsulları və fərdi yardımçı təsərrüfatların məhsulları ilə qidalanma məhdudlaşdırılmış rayonlarda işləyən işçilər
+atom obyektlərində qəza nəticəsində radioaktiv zəhərlənməyə məruz qalmış və yerli istehsal qida məhsulları və fərdi yardımçı təsərrüfatların məhsulları ilə qidalanma məhdudlaşdırılmış rayonlarda işləyən işçilər[^43]
 22.6. Tədqiqat, nəqliyyat və sənaye-sınaq atom reaktorlarında və onların prototiplərində işlər
 texnoloji suyun yönəldilmiş radioaktivlikdən və radioaktiv parçalardan təmizlənməsi üzrə, həmçinin radiasiya zərərliliyi olan şəraitdə təmizləmə qurğularının texnoloji avadanlığının təmiri ilə daim məşğul olan fəhlələr, rəhbərlər və mütəxəssislər
 atom energetik qurğularının avadanlığının, texnoloji silahlanma vasitələrinin saxlanmasında binaların, gəmi qurğularının daxilində daim məşğul olan və 1-ci və 2-ci sinifə aid işləri aparan fəhlələr, rəhbərlər və mütəxəssislər
@@ -4301,7 +4301,7 @@ yumşaldıcı-didici maşın maşinistləri
 hazır məhsul və tullantı presləyiciləri
 xammalı işləyib hazırlayanlar
 təkrar toxuculuq xammalının çeşidlənməsi ilə məşğul olan xammal, material və məmulat çeşidləyiciləri
-27. Yeyinti sənayesi
+27. Qida sənayesi[^44]
 27.1. Hidrogen istehsalı
 a) fəhlələr:
 qaztəmizləyən aparatçılar
@@ -4314,7 +4314,7 @@ hidrogen istehsalında işləyən böyük ustalar, ustalar
 27.2. Yağ ekstraksiyası istehsalı
 a) fəhlələr:
 aparatçılar-ekstraksiyaçılar
-yeyinti məhsulunun yükləyiciləri-boşaldıcıları
+qida məhsulunun yükləyiciləri-boşaldıcıları[^45]
 b) mütəxəssislər:
 yağ ekstraksiyasının istehsalı ilə məşğul olan ustalar
 27.3. Mis-nikel katalizatorunun istehsalı
@@ -4517,7 +4517,7 @@ b) mütəxəssislər:
 29. Bina, qurğu və digər obyektlərin inşası, yenidən qurulması, texniki təchizatı, bərpası və təmiri
 a) fəhlələr:
 asfalt və beton döşəyənlər
-asfalt və beton bişirənlər[^43]
+asfalt və beton bişirənlər[^46]
 bitumçular
 şpur qazmaçıları
 hidromanitorçular
@@ -4551,7 +4551,7 @@ futerçilər (turşuyadavamlı materialla işləyənlər)
 daş məmulatlarının cilalayıcıları — pardaqlayıcıları, o cümlədən daş emalı müəssisələrində (sexlərində, sahələrində) və monumental heykəltəraşlıq müəssisələrində məşğul olanlar
 yüksək gərginlikli və kontakt şəbəkəli hava xətlərinin quraşdırılması üzrə elektrik montyorları, xətçilər
 5 m-dən yuxarı yüksəklikdə işləyən (gərginliyi 35 kV və artıq olan) elektrik keçirici hava xətlərinin təmiri üzrə elektrik montyorları
-texnoloji boru kəmərlərinin quraşdırıcıları[^44]
+texnoloji boru kəmərlərinin quraşdırıcıları[^47]
 b) mütəxəssislər:
 tikinti və quraşdırma işləri üzrə ustalar
 iş icraçıları
@@ -4569,7 +4569,7 @@ lövhələrdən üzçəkənlər
 pardaqlayıcı üzçəkənlər
 üzlükçülər
 üzlükçü-tavaçılar
-üzlüklü-plitəçilər[^45]
+üzlüklü-plitəçilər[^48]
 dülgərlər
 tikinti çilingərləri
 suvaqçılar
@@ -4588,7 +4588,7 @@ a) fəhlələr:
 texniki məhsulun istehsalında aparatçılar
 texniki xammalın kimyəvi emalının aparatçıları
 heyvan cəsədlərini toplamaq və daşımaqla məşğul olan avtomobil sürücüləri
-xüsusi geyimin yuyulması və təmiri üzrə maşinistlər[^46]
+xüsusi geyimin yuyulması və təmiri üzrə maşinistlər[^49]
 baytarlıq-sanitariya çıxdaşının emalçıları
 texniki məhsulun ələyiciləri
 istehsalat binalarını yığışdıranlar
@@ -4632,8 +4632,8 @@ peşəkar bədii kollektivlərdə rəqs nömrələrinin ifaçı artistləri
 mimika və jest teatrlarının artistləri
 travestlər (oğlan, yeniyetmə və qız rollarını ifa edən artistlər)
 sirk və konsert təşkilatlarının artistləri, gimnastlar, motovelofiquristlər, ekvelibristlər, kəndirbazlar, akrobatlar, at sürənlər, vəhşi heyvan təlimçiləri, pəhləvanlar, çoxillik xidmətə görə pensiyaya çıxmaq hüququ verən sirk sənəti janrları nömrələrinin ifaçıları olan klounlar, güc janqlyorları, bütün adlarda liliput-artistlər
-opera və balet teatrlarının, musiqi və musiqi-dram teatrlarının, konsert təşkilatlarının, televiziya və radio proqramlarının vokalçı-artistləri (solistləri) [^47]
-opera və balet teatrlarının, musiqi və musiqili dram teatrlarının, konsert təşkilatlarının, televiziya və radionun, ali incəsənət təhsil müəssisələri opera studiyalarının vokalçı-artistləri (solistləri) [^48]
+opera və balet teatrlarının, musiqi və musiqi-dram teatrlarının, konsert təşkilatlarının, televiziya və radio proqramlarının vokalçı-artistləri (solistləri) [^50]
+opera və balet teatrlarının, musiqi və musiqili dram teatrlarının, konsert təşkilatlarının, televiziya və radionun, ali incəsənət təhsil müəssisələri opera studiyalarının vokalçı-artistləri (solistləri) [^51]
 məharət tələb edən nömrələrin ifaçı-artistləri, kaskadyorlar
 peşəkar xor kollektivləri, solo partiyasını ifa edən artistlər
 kukla teatrının kuklaçı-artistləri
@@ -4645,7 +4645,7 @@ peşəkar bədii kollektivlərin xor artistləri
 kinoaktyorlar
 kinorejissorlar
 34. Penitensiar müəssisələrdə mülki işlər
-ümumi təhsil və peşə təhsili müəssisələrinin işçiləri[^49]
+ümumi təhsil və peşə təhsili müəssisələrinin işçiləri[^52]
 komendant
 tibb işçiləri
 əməyin təşkili və əmək haqqı şöbəsinin (hissəsinin) işçiləri
@@ -4738,7 +4738,8 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 10. 9 fevral 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 fevral 2024-cü il, “Xalq” qəzeti, 16 fevral 2024-cü il, № 35, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 213)
 11. 2 may 2024-cü il tarixli 241 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 may 2024-cü il, “Xalq” qəzeti, 5 may 2024-cü il, № 92, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 579)
 12. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
-13. 28 iyul 2025-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2025-ci il, “Xalq” qəzeti, 29 iyul 2025-ci il, № 155)
+13. 28 iyul 2025-ci il tarixli 223 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2025-ci il, “Xalq” qəzeti, 29 iyul 2025-ci il, № 155, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 727)
+14. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 9 fevral 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 1-1-ci hissə əlavə edilmişdir.
@@ -4800,14 +4801,17 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     əvvəlki redaksiyada deyilirdi:
     21.5.2. Yalnız gecə vaxtlarında tunellərdə və yeraltı qurğularda daimi məşğul olan rəhbərlər, mütəxəssislər, texniki icraçılar:
 [^42]: 30 noyabr 2020-ci il tarixli 470 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 22.1-ci və 22.9-cu bəndlərində “idarələrində” sözü “müəssisələrində” sözü ilə əvəz edilmişdir.
-[^43]: 24 dekabr 2022-ci il tarixli 451 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 29-cu hissənin “a) fəhlələr:” abzasının ikinci və üçüncü sətirləri yeni redaksiyada verilmişdir.
+[^43]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin SİYAHISI”nın 22-ci bölmənin 22.5-ci bəndinin beşinci abzasında “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^44]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin SİYAHISI”nın 27-ci bölmənin adında “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
+[^45]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin SİYAHISI”nın 27.2-ci bəndin “a) fəhlələr:” abzasının üçüncü sətrində “yeyinti” sözü “qida” sözü ilə əvəz edilmişdir.
+[^46]: 24 dekabr 2022-ci il tarixli 451 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 29-cu hissənin “a) fəhlələr:” abzasının ikinci və üçüncü sətirləri yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     asfalt-beton döşəyənlər
     asfalt-beton bişirənlər
-[^44]: 9 fevral 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 29-cu hissənin “a) fəhlələr:” abzasına “5 m-dən yuxarı yüksəklikdə işləyən (gərginliyi 35 kV və artıq olan) elektrik keçirici hava xətlərinin təmiri üzrə elektrik montyorları” sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
-[^45]: 24 dekabr 2022-ci il tarixli 451 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 29-cu hissənin “Metropoliten, yer qurğularının tikintisi və təmiri üzrə yeraltı işlər” bəndinin “a) fəhlələr:” abzasına “pardaqlayıcı üzçəkənlər” sətrindən sonra yeni məzmunda yeni sətirlər əlavə edilmişdir.
-[^46]: 9 fevral 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 31.1-ci bəndinin “a) fəhlələr:” abzasından “xüsusi geyimin yuyulması və təmiri üzrə maşinistlər” və “texniki məhsulun ələyiciləri” sətirləri çıxarılmışdır.
-[^47]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın “33. İncəsənətin xüsusi sahələri” hissəsinin yeddinci abzasında “teleradio verilişlərinin” sözləri “televiziya və radio proqramlarının” sözləri ilə, səkkizinci abzasında “teleradionun” sözü “televiziya və radionun” sözləri ilə əvəz edilmişdir.
-[^48]: 29 mart 2010-cu il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı 33-cü bəndin səkkizinci abzasında «tədris müəssisələri» sözləri «təhsil müəssisələri» sözləri ilə əvəz edilmişdir.
-[^49]: 29 mart 2010-cu il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı 34-cü bəndin ikinci abzasında «ümumtəhsil və texniki-peşə məktəblərinin işçiləri» sözləri «ümumi təhsil və ilk peşə-ixtisas təhsili müəssisələrinin işçiləri» sözləri ilə əvəz edilmişdir.
+[^47]: 9 fevral 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 29-cu hissənin “a) fəhlələr:” abzasına “5 m-dən yuxarı yüksəklikdə işləyən (gərginliyi 35 kV və artıq olan) elektrik keçirici hava xətlərinin təmiri üzrə elektrik montyorları” sətrindən sonra yeni məzmunda yeni sətir əlavə edilmişdir.
+[^48]: 24 dekabr 2022-ci il tarixli 451 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 29-cu hissənin “Metropoliten, yer qurğularının tikintisi və təmiri üzrə yeraltı işlər” bəndinin “a) fəhlələr:” abzasına “pardaqlayıcı üzçəkənlər” sətrindən sonra yeni məzmunda yeni sətirlər əlavə edilmişdir.
+[^49]: 9 fevral 2024-cü il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 31.1-ci bəndinin “a) fəhlələr:” abzasından “xüsusi geyimin yuyulması və təmiri üzrə maşinistlər” və “texniki məhsulun ələyiciləri” sətirləri çıxarılmışdır.
+[^50]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın “33. İncəsənətin xüsusi sahələri” hissəsinin yeddinci abzasında “teleradio verilişlərinin” sözləri “televiziya və radio proqramlarının” sözləri ilə, səkkizinci abzasında “teleradionun” sözü “televiziya və radionun” sözləri ilə əvəz edilmişdir.
+[^51]: 29 mart 2010-cu il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı 33-cü bəndin səkkizinci abzasında «tədris müəssisələri» sözləri «təhsil müəssisələri» sözləri ilə əvəz edilmişdir.
+[^52]: 29 mart 2010-cu il tarixli 53 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı 34-cü bəndin ikinci abzasında «ümumtəhsil və texniki-peşə məktəblərinin işçiləri» sözləri «ümumi təhsil və ilk peşə-ixtisas təhsili müəssisələrinin işçiləri» sözləri ilə əvəz edilmişdir.
     19 dekabr 2018-ci il tarixli 542 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Güzəştli şərtlərlə yaşa görə əmək pensiyası hüququ verən istehsalatların, peşələrin, vəzifələrin və göstəricilərin Siyahısı”nın 34-cü hissəsinin ikinci abzasında “ilk peşə-ixtisas” sözləri “peşə” sözü ilə əvəz edilmişdir.

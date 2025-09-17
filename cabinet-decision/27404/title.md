@@ -193,6 +193,7 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.28.1. beton istehsalı üzrə;
 1.28.2. dəmir-beton konstruksiyaların istehsalı üzrə;
 1.28.3. asbest-sement məmulatlarının istehsalı üzrə;
+* (1.28.3-cü bəndə Azərbaycan Respublikası Nazirlər Kabinetinin 2026-cı il 8 sentyabr 267 nömrəli Qərarı ilə edilmiş dəyişiklik 2027-ci il iyulun 1-dən qüvvəyə minir.)
 1.28.4. asfalt istehsalı üzrə;
 1.28.5. xarrat məmulatlarının istehsalı üzrə;
 1.28.6. yol və inşaat maşınlarının əsaslı təmiri üzrə;
@@ -209,8 +210,8 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.29.7. teleqraflar, poçtamtlar və rayon rabitə qovşaqları.
 1.30. Sənaye müəssisələri qurğuları:
 1.30.1. yeraltı qurğular (istinad divarları, zirzəmilər, tunellər və kanallar, endirmə quyuları;
-1.30.2. qaz və mayelər üçün həcmli qurğular (neft və neft məhsulları üçün rezervuarlar, qazqolderlər) ;
-1.30.3. dənəvər materiallar üçün həcmli qurğular (bunkerlər, siloslar və dənəvər materialların saxlanılması üçün silos korpusları, koks-kimya zavodlarının kömür qüllələri) ;
+1.30.2. qaz və mayelər üçün həcmli qurğular (neft və neft məhsulları üçün rezervuarlar, qazqolderlər);
+1.30.3. dənəvər materiallar üçün həcmli qurğular (bunkerlər, siloslar və dənəvər materialların saxlanılması üçün silos korpusları, koks-kimya zavodlarının kömür qüllələri);
 1.30.4. yerüstü qurğular (etajerlər və meydançalar, açıq kran estakadaları, ayrılıqda dayanan dirəklər, texnoloji boru kəməri altına estakadalar, qalereyalar və estakadalar, yükboşaltma dəmiryol estakadaları);
 1.30.5. yüksək qurğular (qradirnilər, faydalı qazıntıların hasilatı üzrə müəssisələrin qülləli kopyorları, tüstü boruları, sorucu və subasqılı qüllələr, sənaye sobaları).
 1.31. Kənd təsərrüfatı bina və qurğuları, onların kompleksləri:
@@ -231,9 +232,9 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.33.6. quşçuluq və maldarlıq fermalarına texniki xidmət üzrə stansiyalar;
 1.33.7. ehtiyat hissələri anbarları və ixtisaslaşmış mağazalar.
 1.34. Kənd təsərrüfatı məhsullarının saxlanılması və emalı üzrə müəssisələr:
-1.34.1. taxıl toxumları, kombinə edilmiş yem, meyvə və tərəvəz anbarları;
+1.34.1. taxıl toxumları, kombinə edilmiş yem məhsulları, meyvə və tərəvəz anbarları; [^5]
 1.34.2. bitkiçilik məhsullarının emalı üzrə zavodlar;
-1.34.3. yemlərin hazırlanması üzrə;
+1.34.3. yem məhsullarının hazırlanması üzrə;
 1.34.4. balıq zavodları.
 1.35. Nəqliyyat təyinatlı obyektlər və onların kompleksləri, dəmiryol nəqliyyatının müəssisələri:
 1.35.1. dəmiryol təsərrüfatı;
@@ -260,7 +261,7 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 1.39.2. gəmilərin təmiri üçün qurğular;
 1.39.3. çay və dəniz vağzalları.
 1.40. Hava nəqliyyatı müəssisələri:
-1.40.1. hava limanları; [^5]
+1.40.1. hava limanları; [^6]
 1.40.2. uçuş-enmə zolaqları və onların avadanlıqları;
 1.40.3. uçuşu idarəetmə dispetçer məntəqəsi;
 1.40.4. aerovağzallar;
@@ -304,10 +305,13 @@ Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hall
 2. 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 fevral 2024-cü il, “Xalq” qəzeti, 12 fevral 2024-cü il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 209)
 3. 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 sentyabr 2024-cü il, “Azərbaycan” qəzeti, 29 sentyabr 2024-cü il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1106)
 4. 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 20 fevral 2025-ci il, “Xalq” qəzeti, 23 fevral 2025-ci il, № 41, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 187)
+5. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+6. 8 sentyabr 2026-cı il tarixli 267 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 sentyabr 2026-cı il, “Xalq” qəzeti, 12 sentyabr 2026-cı il, № 166) (Bu Qərar 2027-ci il iyulun 1-dən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 yanvar 2024-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.9-cu bəndində və 1.9.8-ci yarımbəndində “yeyinti” sözü “qida” sözü ilə, 1.20-ci bəndində “Yeyinti” sözü “Qida” sözü ilə əvəz edilmişdir.
 [^2]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.25.1-ci yarımbəndində “dərman vasitələrinin” sözlərindən sonra “və dərman maddələrinin” sözləri əlavə edilmişdir.
 [^3]: 25 sentyabr 2024-cü il tarixli 443 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.25.2-ci yarımbəndində “tibb texnikası və avadanlıqları” sözləri “tibb vasitələri” sözləri ilə əvəz edilmişdir.
 [^4]: 8 fevral 2024-cü il tarixli 77 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.29.4-cü yarımbəndində “verilişlərinin” sözü “proqramlarının” sözü ilə əvəz edilmişdir.
-[^5]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.40.1-ci yarımbəndində “aeroportlar” sözü “hava limanları” sözləri ilə əvəz edilmişdir.
+[^5]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.34.1-ci yarımbəndinə “yem” sözündən sonra “məhsulları” sözü əlavə edilmişdir və 1.34.3-cü yarımbəndində “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.
+[^6]: 19 fevral 2025-ci il tarixli 26 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Tikinti layihəsinin texnologiya bölməsinin hazırlanması tələb olunan hallar”ın 1.40.1-ci yarımbəndində “aeroportlar” sözü “hava limanları” sözləri ilə əvəz edilmişdir.

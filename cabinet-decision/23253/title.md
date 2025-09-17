@@ -143,7 +143,7 @@ TƏSNİFATI
 3103.08 | Meyvəçilik və üzümçülük
 3103.09 | Tərəvəzçilik
 3103.10 | Subtropik bitkilər
-3103.11 | Yem istehsalı və otlaqçılıq
+3103.11 | Yem məhsulları istehsalı və otlaqçılıq[^1]
 3105.01 | Balıqçılıq
 3106.01 | Meşəçilik, meşə quruluşu və meşə taksasiyası
 3106.02 | Meşə aqromeliorasiyası, qoruyucu meşələrin salınması və yaşayış məntəqələrinin yaşıllaşdırılması
@@ -151,7 +151,7 @@ TƏSNİFATI
 3108.01 | Fitopatologiya
 3109.01 | Baytarlıq elmləri (konkret sahə göstərilməklə: heyvan xəstəliklərinin diaqnostikası və terapiyası, heyvanların patologiyası və morfologiyası; baytarlıq mikrobiologiyası, virusologiyası, epizootologiyası, mikotoksikologiya ilə mikologiyası və immunologiyası; baytarlıq farmakologiyası və toksikologiya; baytarlıq cərrahlığı; baytarlıq mamalığı və heyvandarlıq məhsullarının biotexnikası; baytarlıq sanitariyası, zoogigiyena və baytarlıq - sanitar ekspertizası və s.)
 3110.01 | Kənd təsərrüfatı heyvanlarının yetişdirilməsi, seleksiyası, genetikası və çoxaldılması
-3110.02 | Kənd təsərrüfatı heyvanlarının yemlənməsi və yemlərin texnologiyası
+3110.02 | Kənd təsərrüfatı heyvanlarının yemlənməsi və yem məhsullarının texnologiyası
 3110.03 | Xüsusi zootexniya, heyvandarlıq məhsullarının istehsalı texnologiyası
 32 | Tibb elmləri
 3202.01 | Epidemiologiya
@@ -286,7 +286,7 @@ TƏSNİFATI
 5103.01 | İctimai antropologiya
 53 | İqtisad elmləri
 5301.01 | Daxili fiskal siyasət və dövlət maliyyəsi
-5302.01 | Ekonometriya; iqtisadi statistika[^1]
+5302.01 | Ekonometriya; iqtisadi statistika[^2]
 5303.01 | Mühasibat uçotu
 5304.01 | İqtisadi fəaliyyət növləri
 5306.01 | Texnoloji innovasiyalar iqtisadiyyatı
@@ -366,7 +366,7 @@ TƏSNİFATI
 5808.01 | Sosial pedaqogika
 59 | Siyasi elmlər
 5901.01 | Beynəlxalq münasibətlər
-5902.17[^2] | Davamlı inkişafın idarə edilməsi
+5902.17[^3] | Davamlı inkişafın idarə edilməsi
 5904.01 | Siyasi institutlar və sistemlər
 5908.01 | Siyasi nəzəriyyə
 5909.01 | Dövlət idarəçiliyi
@@ -388,7 +388,7 @@ TƏSNİFATI
 6113.01 | Psixofarmakologiya
 6114.01 | Sosial psixologiya
 6115.01 | Psixofiziologiya
-6116.01 | Klinik (tibbi) psixologiya[^3]
+6116.01 | Klinik (tibbi) psixologiya[^4]
 6117.01 | Hüquqi psixologiya
 6118.01 | Etnopsixologiya
 62 | Sənətşünaslıq
@@ -415,7 +415,7 @@ TƏSNİFATI
 6311.01 | Yaşayış məntəqələrinin sosiologiyası
 6312.01 | Sosiologiyanın nəzəriyyəsi, metodologiyası və tarixi
 6313.01 | Sosial struktur, sosial institutlar və proseslər
-6314.01 | Sosial iş[^4]
+6314.01 | Sosial iş[^5]
 64 | Memarlıq
 6401.01 | Memarlıq nəzəriyyəsi və tarixi, abidələrin bərpası və rekonstruksiyası
 6404.01 | Bina və qurğuların memarlığı
@@ -435,7 +435,7 @@ TƏSNİFATI
 7213.01 | Dinşünaslıq
 7214.01 | Dinin tarixi və fəlsəfəsi
 7215.01 | Məntiq
-73 | Milli təhlükəsizlik və hərbi elmlər[^5]
+73 | Milli təhlükəsizlik və hərbi elmlər[^6]
 7301.01 | Hərbi nəzəri elmlər
 7302.01 | Hərbi xüsusi elmlər
 7303.01 | Hərbi təbabət
@@ -446,10 +446,12 @@ TƏSNİFATI
 3. 25 iyul 2016-cı il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, №7, maddə 1363)
 4. 11 sentyabr 2018-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 sentyabr 2018-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №9, maddə 1910)
 5. 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 may 2019-cu il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 951)
+6. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 25 iyul 2016-cı il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “53 İqtisad elmləri” bölməsində “Elm sahələri və ixtisaslar” sütununa “Ekonometriya” sözündən sonra “; iqtisadi statistika” sözləri əlavə edilmişdir.
-[^2]: 21 avqust 2015-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “59 Siyasi elmlər” bölməsinə “5901.01 Beynəlxalq münasibətlər” ixtisasından sonra “5902.17 Davamlı inkişafın idarə edilməsi” ixtisası əlavə edilmişdir.
-[^3]: 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “61. Psixologiya” bölməsində “Tibbi” sözü “Klinik (tibbi)” sözləri ilə əvəz edilmişdir.
-[^4]: 11 sentyabr 2018-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “63 Sosiologiya” bölməsinə “6313.01 Sosial struktur, sosial institutlar və proseslər” ixtisasından sonra “6314.01 Sosial iş” ixtisası əlavə edilmişdir.
-[^5]: 09 iyun 2014-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “72 Fəlsəfə” bölməsindən sonra yeni məzmunda “73 Milli təhlükəsizlik və hərbi elmlər” bölməsi əlavə edilmişdir.
+[^1]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “31. Aqrar elmlər” bölməsində “Yem” sözü “Yem məhsulları” sözləri ilə, “yemlərin” sözü “yem məhsullarının” sözləri ilə əvəz edilmişdir.
+[^2]: 25 iyul 2016-cı il tarixli 284 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “53 İqtisad elmləri” bölməsində “Elm sahələri və ixtisaslar” sütununa “Ekonometriya” sözündən sonra “; iqtisadi statistika” sözləri əlavə edilmişdir.
+[^3]: 21 avqust 2015-ci il tarixli 288 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “59 Siyasi elmlər” bölməsinə “5901.01 Beynəlxalq münasibətlər” ixtisasından sonra “5902.17 Davamlı inkişafın idarə edilməsi” ixtisası əlavə edilmişdir.
+[^4]: 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “61. Psixologiya” bölməsində “Tibbi” sözü “Klinik (tibbi)” sözləri ilə əvəz edilmişdir.
+[^5]: 11 sentyabr 2018-ci il tarixli 382 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “63 Sosiologiya” bölməsinə “6313.01 Sosial struktur, sosial institutlar və proseslər” ixtisasından sonra “6314.01 Sosial iş” ixtisası əlavə edilmişdir.
+[^6]: 09 iyun 2014-cü il tarixli 189 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ali təhsilin doktorantura səviyyəsi üzrə ixtisasların Təsnifatı”nın “72 Fəlsəfə” bölməsindən sonra yeni məzmunda “73 Milli təhlükəsizlik və hərbi elmlər” bölməsi əlavə edilmişdir.

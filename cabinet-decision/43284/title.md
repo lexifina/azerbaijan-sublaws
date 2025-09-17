@@ -9,7 +9,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Heyvanların, heyvan mənşəli məhsulların və xammalın baytarlıq normalarına cavab verməsini təsdiq edən ekspertiza aktının verilməsinə və ya ətin, heyvan və quş cəmdəklərinin və digər məhsulların üzərinə nişanın qoyulmasına görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.”.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 16 aprel tarixli 66 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007, № 4, maddə 392; 2008, № 1, maddə 39, № 2, maddə 116, № 5, maddə 448, № 7, maddə 673; 2010, № 2, maddə 148; 2014, № 7, maddə 940; 2015, № 2, maddə 227; 2018, № 12 (II kitab), maddə 2721) ilə təsdiq edilmiş “Azərbaycan Respublikasında baytarlıq preparatlarının aprobasiyası, ekspertizası, sınaqdan keçirilməsi, dövlət qeydiyyatına alınması və dövlət reyestrinin aparılması, istehsalı, idxalı, saxlanması, daşınması, satışı və istifadəsi Qaydaları”nın 8.2-ci bəndinə aşağıdakı məzmunda üçüncü cümlə əlavə edilsin:
 “Baytarlıq preparatlarının qeydiyyat şəhadətnaməsinin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.”.
-4. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 16 iyul tarixli 303 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (II kitab), maddə 1637; 2018, № 10, maddə 2167) ilə təsdiq edilmiş “Qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınması və dövlət reyestrinin aparılması Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 2018-ci il 16 iyul tarixli 303 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018, № 7 (II kitab), maddə 1637; 2018, № 10, maddə 2167) ilə təsdiq edilmiş “Qida məhsulları sahəsində fəaliyyət göstərən subyektlərin qida təhlükəsizliyi qeydiyyatına alınması və dövlət reyestrinin aparılması Qaydaları”nda aşağıdakı dəyişikliklər edilsin: [^1]
 4.1. 2.20-ci bəndə aşağıdakı məzmunda ikinci cümlə əlavə edilsin:
 “Qeydiyyata alınmış subyektlərin dövlət reyestri məlumatlarında fəaliyyət sahəsindən asılı olaraq baş verən dəyişikliyin edilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.”.
 4.2. 3.13-cü bəndə aşağıdakı məzmunda ikinci cümlə əlavə edilsin:
@@ -17,3 +17,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 16 sentyabr 2019-cu il
 № 409
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
