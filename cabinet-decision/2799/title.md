@@ -7,11 +7,7 @@ Azərbaycan RESPUBLİKASI NAZİRLƏR Kabİnetİnİn Qərarı
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 25 sentyabr 2001-ci il
 № 154
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-1 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 1 nömrəli əlavə
 Cəzaçəkmə müəssisələrində saxlanılan məhkumların gündəlik ərzaq normaları
 Ərzağın adı | Ərzağın miqdarı Bir adam üçün sutka ərzində (qramla)
 1-ci növ buğda unundan çörək | 700
@@ -33,13 +29,9 @@ Kərə yağı | 10
 Yumurta | həftədə 2 ədəd
 Qeyd.
 1. Yuxarıda göstərilən miqdarda ərzaq məhsulları 3305 kilokaloriyə bərabərdir.
-2. Xəstə olan, həmçinin orqanizminin funksiyalarının 61-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş, 18 yaşınadək əlilliyi müəyyən edilmiş məhkumlara normadan əlavə 20 qram ət, 10 qram kərə yağı verilir.[^2]
+2. Xəstə olan, həmçinin orqanizminin funksiyalarının 61-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş məhkumlara, əlilliyi olan məhkum uşaqlara normadan əlavə 20 qram ət, 10 qram kərə yağı verilir.[^2]
 3. Bu normalar istintaq təcridxanasında təsərrüfat və məişət xidməti işləri üçün saxlanılan məhkumlara da şamil olunur.[^3]
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-2 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 2 nömrəli əlavə
 “Cəzaçəkmə müəssisələrində saxlanılan məhkumların, ağır və zərərli əmək şəraitində işləyənlərin gündəlik ərzaq normaları
 Ərzağın adı | Ərzağın miqdarı Bir adam üçün sutka ərzində (qramla)
 1-ci növ buğda unundan çörək | 750
@@ -68,11 +60,7 @@ lak-rəngləmə işləri;
 assenizasiya ilə məşğul olma işi:
 əmək qanunvericiliyi ilə nəzərdə tutulmuş başqa işlər.
 2. Yuxarıda göstərilən miqdarda ərzaq məhsulları 3848 kilokaloriyə bərabərdir.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-3 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 3 nömrəli əlavə
 Həbsxanalarda saxlanılan məhkumların gündəlik ərzaq normaları
 Ərzağın adı | Ərzağın miqdarı Bir adam üçün sutka ərzində (qramla)
 1-ci növ buğda unundan çörək | 700
@@ -97,11 +85,7 @@ Qeydlər.
 3 qutu kibrit verilir.[^4]
 2. Müəssisənin təsərrüfat işlərində xidmət edən məhkumlar 1 nömrəli əlavədə göstərilən normalar ilə təmir olunurlar.
 3. Yuxarıda göstərilən miqdarda ərzaq məhsulları 3265 kilokaloriyə bərabərdir.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-4 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 4 nömrəli əlavə
 Tərbiyə müəssisələrində saxlanılan məhkumların gündəlik ərzaq normaları
 Ərzağın adı | Ərzağın miqdarı Bir adam üçün sutka ərzində (qramla)
 1-ci növ buğda unundan çörək | 700
@@ -128,11 +112,7 @@ Meyvə | 200
 Yumurta | həftədə 2 ədəd
 Qeyd.
 Yuxarıda göstərilən miqdarda ərzaq məhsulları 3746 kilokaloriyə bərabərdir.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-5 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 5 nömrəli əlavə
 Müalicə müəssisələrində müalicə olunan məhkumların gündəlik ərzaq normaları
 Ərzağın adı | “A” ümumi xəstələr, orqanizminin funksiyalarının 61-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər üçün norma (qramla)[^5] | “B” vərəm, distrofiya, avitominoz, xərçəng, mədə yarası xəstələri üçün norma | “C” yetkinlik yaşına çatmayan xəstələr üçün norma | “Ç” cəzaçəkmə müəssisələrində, həbsxanada və həbsdə saxlanılan hamilə və ya üç yaşına çatmamış uşağı olan məhkum qadınlar üçün norma
 1-ci növ buğda unundan çörək | 600 | 600 | 600 | 600
@@ -160,11 +140,7 @@ Qeydlər:
 2. Məhkum qadınların uşaqları körpələr evində, bağça-körpələr evində və uşaq evlərində uşaqlar üçün qida normalarla təmin olunurlar.
 3. Müalicə müəssisələrində təsərrüfat xidməti üçün saxlanılan məhkumlar 1 nömrəli əlavədə göstərilən normalarla təmin olunurlar.
 4. Ərzaq məhsullarının miqdarına görə “A” norması 3374 kilokaloriyə, “B” norması 3680 kilokaloriyə, “C” norması 3649 kilokaloriyə, “Ç” norması 3873 kilokaloriyə bərabərdir.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-6 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 6 nömrəli əlavə
 Məhkumların yol gedən vaxtlarında gündəlik ərzaq normaları
 Ərzağın adı | Ərzağın miqdarı Bir adam üçün sutka ərzində (qramla)
 1-ci növ buğda unundan çörək | 1000
@@ -180,11 +156,7 @@ Qeydlər:
 1. Quru qida tərkibində balıq və yaxud balıqla bitki konservi verilərsə, əlavə olaraq 20 qram sala, şpik və yaxud marqarin verilir.
 2. Yetkinlik yaşına çatmayan məhkumlar da yol gedən vaxtı yuxarıda göstərilən normalarla təmin olunurlar.
 3. Yuxarıda göstərilən miqdarda ərzaq məhsulları 2835 kilokaloriyə bərabərdir.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-7 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 7 nömrəli əlavə
 İnzibati qaydada həbs olunan şəxsləringündəlik ərzaq normaları[^6]
 Ərzağın adı | Ərzağın miqdarı Bir adam üçün sutka ərzində (qramla)
 1-ci növ buğda unundan çörək | 700
@@ -211,11 +183,7 @@ Yuxarıda göstərilən əlavələrə aid qeydlər:
 2. Məcburi qidalanma hallarına əməl etmək üçün məhkumlara və həbsdə saxlanılan şəxslərə əsas normaların əvəzinə gündəlik 50 qr. yarma, bulyon üçün 200 qr. ət, 30 qr. kərə yağı, 2 ədəd yumurta, 100 qr. qənd, 800 qr. süd, 10 qr. duz, 100 milliqram askarbin turşusu verilir. [^8]
 3. Məhkumlarda vitamin çatışmazlığının qarşısını almaq məqsədi ilə 15 apreldən 15 iyuna və 15 oktyabrdan 15 dekabra qədər hər adama gündəlik 1 draje yarı-vitaminli “geksavit” preparatı verilir.
 4. Şəxsi görüşdə olan, yeməkxanalara getməyən, məhkumlara ərzaq məhsulları onların razılığı ilə yazılmır və onlardan bu məhsulların dəyəri tutulmur.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-8 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 8 nömrəli əlavə
 Müəssisələrdə ərzaq-yeyinti işlərində istifadə olunan əşyaların normaları I hissə. Yeməkxanalar üçün qab-qacaq və əşyalar
 Əşyaların adları | Ölçü vahidi | İƏM-lərin, təcridxanaların və həbsxanaların ümumi yeməkxanaları üzrə | Xəstəxanalar və stasionar tibb hissələri üzrə | Tərbiyə-əmək müəssisələri üzrə
 əşyaların miqdarı | neçə nəfərə | əşyaların miqdarı | neçə nəfərə | əşyaların miqdarı | neçə nəfərə
@@ -431,11 +399,7 @@ Sıra N-si | Əşyaların adları | Ölçü vahidi | İstismar müddəti
 94. | Çörək formaları | “ | 2 il
 Qeyd.
 Əşya və avadanlıqların müddəti istismara buraxılan gündən hesab olunur.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-9 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 9 nömrəli əlavə
 1. Ərzaq məhsullarının bir-biri ilə dəyişmə normaları:
 Ərzağın adı | Dəyişdirilən ərzağın miqdarı (qramla) | Dəyişən ərzağın miqdarı (qramla)
 1 | 2 | 3
@@ -546,13 +510,8 @@ Konservlər | Bir banka üçün əvəz edilən ərzaqlar (qramla)
 Ət bitki konservi 1/100 | 65 | 10 | 10
 Qeyd.
 Menyu tərtib edilərkən müxtəlif xörəklərin alınması üçün ərzaqları bir-biri ilə dəyişdirmək olar, lakin həftə ərzində normadan az və çox olmamaq şərtilə.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-10 nömrəli əlavə
-I. hissə. Ərzaq məhsullarının anbarlarda saxlanılma müddətlərindən
-asılı olaraq təbii itki normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 10 nömrəli əlavə
+I. hissə. Ərzaq məhsullarının anbarlarda saxlanılma müddətlərindən asılı olaraq təbii itki normaları
 Ərzağın adı | Saxlanılma müddəti (sutka ilə) | İtki norması il boyu (faizlə)
 1 | 2 | 3
 1. Doldurulmuş ətlər (donuz ətindən başqa) | 2 3 3-10 10-30 | 0,05 0,10 hər növbəti sutka üçün 0,007 artırılır hər növbəti sutka üçün 0,005 artırılır
@@ -655,13 +614,8 @@ Menyunu tərtib edərkən anbarda olan ərzaq məhsullarının assortimentlərin
 5. Müəssisələrin anbarlarında, yeməkxanalarında və mətbəxlərində sanitar qaydalarına riayət etmək ciddi nəzarət altında olmalıdır, bundan əlavə yeməkxanalar estetik normalara uyğun təmin olunmalıdır. Mütəmadi olaraq mətbəx işçilərinin şəxsi gigiyenalarına nəzarət gücləndirilməlidir.
 6. Ərzaq məhsullarının anbarda olan qalıqları mühasibat və anbarların qeydiyyatlarında gündəlik olaraq çıxarılmalıdır. Anbarlarda ərzaq məhsullarının saxlanma rejiminə riayət etmək üçün termometr, psixrometr və yaxud qiqrometr kimi cihazlardan istifadə etmək zəruridir və bunların göstəricilərinə əsasən anbar müdiri tərəfindən gündəlik nisbi nəmlik dərəcəsi haqda qeydiyyat aparılmalıdır ki, ərzaqların saxlanma rejimini tənzimləmək mümkün olsun.
 7. Ərzaq məhsulları, əşya və avadanlıqlar subyektiv səbəblərdən xarab olub yararsız vəziyyətə düşərsə və yaxud yoxlama vaxtı əskiklik aşkar edilərsə, onların dəyəri maddi məsul şəxslər tərəfindən ödənilməlidir. Əşya və avadanlıqların dəyəri hesablanarkən, ümumi dəyər istismar müddətinə bölünməli və alınan nəticə istismar müddətinin qalığına vurulmalıdır.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-11 nömrəli əlavə
-Cəzaçəkmə müəssisələrində saxlanılan kişi
-məhkumların geyim əşyaları normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 11 nömrəli əlavə
+Cəzaçəkmə müəssisələrində saxlanılan kişi məhkumların geyim əşyaları normaları
 Sıra №-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 l. | Qulaqlı papaq (süni dəri) | 1 ədəd | 3 il
 2. | Yay papağı | 1 ədəd | 1 il
@@ -680,13 +634,8 @@ l. | Qulaqlı papaq (süni dəri) | 1 ədəd | 3 il
 15. | Əlcək (pambıq) | 2 cüt | 1 il
 Qeyd:
 Təsərrüfat işləri ilə məşğul olan məhkum xidmətçilər bu norma ilə təmin olunurlar.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-12 nömrəli əlavə
-Cəzaçəkmə müəssisələrində saxlanılan qadın məhkumların
-geyim əşyaları normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 12 nömrəli əlavə
+Cəzaçəkmə müəssisələrində saxlanılan qadın məhkumların geyim əşyaları normaları
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Beret (yarıyun) | 1 ədəd | 2 il
 2. | Baş yaylığı | 2 ədəd | 2 il
@@ -709,13 +658,8 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İsti
 19. | Əlcək (pambıq) | 2 cüt | 1 il
 Qeyd:
 Təsərrüfat işləri ilə məşğul olan və istintaq təcridxanalarında saxlanılan qadın məhkumlar bu norma ilə təmin olunurlar.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-13 nömrəli əlavə
-Tərbiyə müəssisəsində saxlanılan yetkinlik yaşına çatmayan məhkumların
-geyim əşyaları normaları (oğlanlar üçün)
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 13 nömrəli əlavə
+Tərbiyə müəssisəsində saxlanılan yetkinlik yaşına çatmayan məhkumların geyim əşyaları normaları (oğlanlar üçün)
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Qulaqlı papaq (süni dəri) | 1 ədəd | 2 il
 2. | Yay papağı | 1 ədəd | 1 il
@@ -734,13 +678,8 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İsti
 15. | Şapşap | 1 cüt | 2 il
 16. | Kəmər (pambıq) | 1 ədəd | 3 il
 17. | Əlcək | 2 cüt | 1 il
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-14 nömrəli əlavə
-Tərbiyə müəssisəsində saxlanılan yetkinlik yaşına çatmayan
-məhkumların geyim əşyaları normaları (qızlar üçün)
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 14 nömrəli əlavə
+Tərbiyə müəssisəsində saxlanılan yetkinlik yaşına çatmayan məhkumların geyim əşyaları normaları (qızlar üçün)
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Beret (yarıyun) | 1 ədəd | 2 il
 2. | Baş yaylıq (pambıq) | 2 ədəd | 2 il
@@ -764,13 +703,8 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İsti
 Qeyd:
 Təsərrüfat işləri ilə məşğul olan və istintaq təcridxanalarında saxlanılan qadın
 məhkumlar bu norma ilə təmin olunurlar.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-15 nömrəli əlavə
-Müalicə müəssisəsində saxlanılan kişi məhkumların
-geyim və yatacaq ləvazimatı normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 15 nömrəli əlavə
+Müalicə müəssisəsində saxlanılan kişi məhkumların geyim və yatacaq ləvazimatı normaları
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Alt tuman-köynəyi (nazik) | 2 ədəd | 2 il
 2. | Alt tuman-köynəyi (isti) | 2 dəst | 2 il
@@ -791,13 +725,8 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İsti
 17. | Şərf (pambıq) | 1 ədəd | 2 il
 18. | Qulaqlı papaq (süni dəri) | 1 ədəd | 3 il
 19. | İsti gödəkcə (pambıq) | 1 ədəd | 3 il
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-16 nömrəli əlavə
-Müalicə müəssisəsində saxlanılan qadın məhkumların
-geyim və yatacaq ləvazimatı normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 16 nömrəli əlavə
+Müalicə müəssisəsində saxlanılan qadın məhkumların geyim və yatacaq ləvazimatı normaları
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Baş yaylığı (nazik) | 1 ədəd | 1 il
 2. | Baş yaylığı (isti) | 1 ədəd | 1 il
@@ -820,11 +749,7 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İsti
 19. | Döşlük | 2 ədəd | 1 il
 20. | Kostyum (pambıq) yubka və kofta | 1 dəst | 2 il
 21. | İsti gödəkcə (pambıq) | 1 ədəd | 3 il
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-17 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 17 nömrəli əlavə
 İstintaq təcridxanalarında saxlanılan şəxslərin geyim əşyaları normaları [^10]
 Sıra N-si | Əşyaların adı | Ölçü vahidi | 4 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 Kişi üçün | Qadın üçün | il
@@ -850,11 +775,7 @@ Kişi üçün | Qadın üçün | il
 20. | Əlcək (pambıq) cüt | Cüt | 1 | 1 | 1
 Qeyd:
 Şəxslərə özlərinin geyim paltarları olmadıqda, istintaq təcridxanalarında onlara geyim əşyaları bu normaya əsasən verilir.
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-18 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 18 nömrəli əlavə
 Tibbi-sanitar hissələrində, stasionarda müalicə olunan məhkumların geyim və yatacaq əşyaları ilə təminatı normaları
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Döşək (pambıq) | 1 ədəd | 5 il
@@ -873,11 +794,7 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İsti
 15. | Alt tuman köynəyi | 2 dəst | 2 il
 16. | Corab | 2 cüt | 1 il
 17. | Şapşap | 1 cüt | 2 il
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-19 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 19 nömrəli əlavə
 Məhkum hamilə qadınların doğuşdan qabaq istirahət və uşağı yemləmə zamanı geyim əşyaları normaları
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Üst köynəyi | 3 ədəd | 2 il
@@ -900,18 +817,10 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İsti
 18. | Ədyal (bayka) | 1 ədəd | 4 il
 19. | Ədyal (yarıyun) | 1 ədəd | 4 il
 20 | Şapşap | 1 cüt | 1 il
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-20 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 20 nömrəli əlavə
 Doğum sahəsində məhkum qadınların və südəmər uşaqların geyim və yatacaq əşyaları normaları
 / Sıra N-si Əşyaların adı 1 nəfər üçün əşyaların miqdarı İstifadə müddəti / 1. Üst köynəyi 4 ədəd 3 il / 2. Gecə köynəyi 2 ədəd 2 il / 3. Döşlük 2 ədəd 2 il / 4. Baş yaylığı (pambıq) 2 ədəd 2 il / 5. İsti xalat 1 ədəd 3 il / 6. Balış üzü 6 ədəd 3 il / 7. Qısa corab (pambıq) 3 cüt 1 il / 8. Uzun corab (yarıyun) 2 cüt 1 il / 9. Mələfə 2 ədəd 1 il / 10. Yorğan üzü 2 ədəd 1,5 il / 11. Balış (tükdən) 1 ədəd 5 il / 12. Döşək (pambıq) 1 ədəd 5 il / 13. Əl-üz dəsmalı 2 ədəd 1,5 il / 14. Raspoşonka 6 ədəd 3 il / 15. Bələk 40 ədəd 3 il / 16. Uşaq mələfəsi (pambıq) 2 ədəd 3 il / 17. Uşaq mələfəsi (bayka) 2 ədəd 3 il / 18. Uşaq baş yaylığı 8 ədəd 2 il / 19. Körpə çarpayısı 1 ədəd 4 il / 20. Ədyal (yarıyun) 1 ədəd 4 il / 21. Doğum otaqları üçün mələfə 2 ədəd 2 il / 22. Ədyal (bayka) 1 ədəd 4 il / 23. Uşaq üçün ədyal (yarıyun) 1 ədəd 4 il / 24. Döşək uşaq üçün 1 ədəd 4 il / 25. Şapşap 1 cüt 1 il / 26. Xalat, baş yaylığı (xidmətçilər üçün) 12 metr 3 il
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-21 nömrəli əlavə
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 21 nömrəli əlavə
 Cəzaçəkmə müəssisələrində saxlanılan məhkumların və istintaq təcridxanalarında saxlanılan şəxslərin yatacaq və başqa məişət ləvazimatları[^11]
 NORMALAR I
 Sıra №-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | İstifadə müddəti
@@ -928,21 +837,11 @@ xüsusi rejimli cəzaçəkmə müəssisələrində, həbsxanada və istintaq tə
 9. | Tumboçka | 1 ədəd | 5 il | 10 il
 10. | Oturacaq | 1 ədəd | 5 il | 10 il
 Aparatın rəhbəri A. HACIYEV
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-22 nömrəli əlavə
-Məhkum qadınların az yaşlı uşaqlarının uşaq
-evində geyim əşyaları ilə təminatı normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 22 nömrəli əlavə
+Məhkum qadınların az yaşlı uşaqlarının uşaq evində geyim əşyaları ilə təminatı normaları
 / Sıra N-si Əşyaların adı Ölçü vahidi 1 yaşa qədər 2 yaşa qədər 2-3 yaşa qədər / 1 çarpayı üçün əşya miqdarı İstifadə müddəti (il) 1 çarpayı üçün əşya miqdarı İstifadə müddəti (il) 1 çarpayı üçün əşya miqdarı İstifadə müddəti (il) / 1 2 3 4 5 6 7 8 9 / 1. Çarpayı ədəd 1 5 1 5 1 5 / 2. Döşək (pambıq) “ 2 3 2 3 2 3 / 3. Ədyal (pamdıq) “ 2 3 2 3 2 3 / 4. Ədyal (bayka) “ 1 3 1 3 1 5 / 5. Ədyal (yarıyun) “ 1 5 1 5 1 5 / 6. Balış (tükdən) “ “ 4 1 4 1 4 / 7. Yatacaq kisəsi “ 1 4 1 4 1 4 / 8. Əşya kisəsi “ 1 4 1 4 1 4 / 9. Dəsmal (qab-qacaq üçün) “ 1 1 1 1 1 1 / 10. Burun dəsmalı “ 10 1 10 1 10 1 / 11. Xalat (gələnlər üçün) “ 1 3 1 3 1 3 / 12. Alt köynəyi mayka “ 25 3 10 3 10 3 / 13. Gecə köynəyi “ 12 3 15 3 6 2 / 14. Nazik tuman (gödək) “ 40 3 40 3 10 3 / 15. İsti tuman (gödək) “ 30 3 30 3 10 2 / 16. Mələfə 3 1 3 1 3 1 3 / 17. Bələk əskiləri (nazik) “ 130 3 50 3 10 2 / 18. Bələk əskiləri (isti) “ 30 4 10 4 5 4 / 19. Ədyal üzlüyü “ 8 3 8 4 5 4 / 20. Balış üzü “ 2 1 2 1 2 1 / 21. Əl-üz dəsmalı “ 4 2 8 3 8 3 / 22. Baş yaylığı “ 5 3 5 3 5 3 / 23. Kostyum (isti) “ - - 6 3 6 3 / 24. Don (isti) “ - - 6 3 6 3 / 25. Kostyum (nazik) “ - - 8 3 8 3 / 26. Don (nazik) ədəd - - 8 3 8 3 / 27. Kostyum (məşq üçün) dəst - - - 2 2 / 28. Önlük ədəd - - 3 2 3 2 / 29. Corab (yarıyun) cüt 5 1 10 1 10 1 / 30. Kolqotka ədəd - - 20 2 12 1 / 31. Üst paltarı (sviter, jaket yarıyun) “ 1 3 2 4 2 4 / 32. Retuz “ - - 3 1 3 1 / 33. Plaş-gödəkcə “ - - - - 1 2 / 34. Palto “ - - 1 2 1 2 / 35. Baş geyimi (panama, pilotka) “ - - 1 3 1 3 / 36. Qulaqlı papaq “ - - 1 3 1 3 / 37. Papaq (hörmə) “ 1 2 1 2 2 2 / 38. Şərf “ - - 1 2 1 2 / 39. Ayaqqabı (mövsümə görə) cüt 2 2 2 2 2 2 / 40. Kostyum (şənlik üçün) “ - - 1 2 1 2 / 41. Don (şənlik üçün) “ - - 1 2 1 2 / 42. Lent (rəngli) “ - - 2 2 2 2 / 43. Uşaq oyuncaqları ədəd 10 5 10 5 10 5 / 44. Əlcək cüt - - 1 2 1 2
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-23 nömrəli əlavə
-Cəzaçəkmə müəssisələrində saxlanılan məhkumların geyim
-əşyalarının təmiri üçün lazım olan əşyaların normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 23 nömrəli əlavə
+Cəzaçəkmə müəssisələrində saxlanılan məhkumların geyim əşyalarının təmiri üçün lazım olan əşyaların normaları
 Sıra N-si | Əşyaların adı | 1 nəfər üçün 1 ildə təmir üçün əşya miqdarı
 1. | Ayaqqabı altlığı-plastezin | 2 cüt
 2. | Xırda mismar | 30 qram
@@ -952,26 +851,16 @@ Sıra N-si | Əşyaların adı | 1 nəfər üçün 1 ildə təmir üçün əşya
 6. | Təmir üçün dəri | 250 qram
 7. | Yağlı krem (ayaqqabı üçün) | 500 qram
 8. | Vərəq (pambıq-kağız) | 1,5 m
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-24 nömrəli əlavə
-Cəzaçəkmə müəssisələrində saxlanılan şəxslərin sabun və
-yuyucu tozla, diş fırçası və pasta ilə təminatı normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 24 nömrəli əlavə
+Cəzaçəkmə müəssisələrində saxlanılan şəxslərin sabun və yuyucu tozla, diş fırçası və pasta ilə təminatı normaları
 Sıra N-si | Müəssisələr | 1 nəfərə 1 ay müddətinə | 1 ilə | 3 aya
 təsərrüfat sabunu | əl-üz sabunu | yuyucu toz | diş fırçası | pasta
 1. | Cəzaçəkmə müəssisələri, təcridxanalar[^13] | 250 qr. | 100 qr. | 150 qr. | 1 | 1
 2. | Tərbiyə müəssisəsi və müalicə müəssisəsi | 400 qr. | 100 qr. | 200 qr. | 1 | 1
 3. | Müalicə müəssisəsi | 300 qr. | 100 qr. | 200 qr. | 1 | 1
 4. | Doğum və uşaq evləri | 400 qr. | 200 qr. | 500 qr. | 1 | 1
-Azərbaycan Respublikası Nazirlər
-Kabinetinin 2001-ci il 25 sentyabr
-tarixli 154 nömrəli qərarı ilə
-təsdiq edilmişdir
-25 nömrəli əlavə[^14]
-Azadlığın məhdudlaşdırılması növündə cəzaya məhkum olunmuş
-şəxslərin xüsusi müəssisələrdə məişət əşyalarının normaları
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 sentyabr tarixli 154 nömrəli qərarı ilə təsdiq edilmişdir 25 nömrəli əlavə[^14]
+Azadlığın məhdudlaşdırılması növündə cəzaya məhkum olunmuş şəxslərin xüsusi müəssisələrdə məişət əşyalarının normaları
 Sıra N-si | Əşyaların adı | 1 nəfər üçün əşyaların miqdarı | 10 nəfər üçün əşyaların miqdarı | İstifadə müddəti
 1. | Şkaf (paltar üçün) | - | 1 ədəd | 10 il
 2. | Nahar masası | - | 1 ədəd | 10 il
@@ -1009,6 +898,7 @@ Xüsusi müəssisələrdə yerləşdirilən şəxslər yataqxananın kommunal m�
 7. 30 dekabr 2020-ci il tarixli 517 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 dekabr 2020-ci il, № 277, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 12, V kitab, maddə 1618)
 8. 5 noyabr 2021-ci il tarixli 342 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 noyabr 2021-ci il, № 244)
 9. 23 dekabr 2021-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 dekabr 2021-ci il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 12, maddə 1531) (2022-ci il iyulun 1-dən qüvvəyə minir)
+10. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 19 oktyabr 2011-ci il tarixli 167 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bənddə “(1-25 nömrəli əlavələr)” sözləri “(1-24 nömrəli əlavələr)” sözləri ilə əvəz edilmişdir.
@@ -1016,6 +906,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7 mart 2019-cu il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Cəzaçəkmə müəssisələrində saxlanılan məhkumların gündəlik ərzaq normaları”nın “Qeyd”inin 2-ci bəndində “qrup əlilliyi və ya sağlamlıq imkanlarının məhdudluğu” sözləri “dərəcə əlilliyi” sözləri ilə əvəz edilmişdir.
     30 dekabr 2020-ci il tarixli 517 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavəyə - “Cəzaçəkmə müəssisələrində saxlanılan məhkumların gündəlik ərzaq normaları”nın “Qeyd”inin 2-ci hissəsinə “əlilliyi olan” sözlərindən sonra “, sağlamlıq imkanları məhdud 18 yaşınadək” sözləri əlavə edilmişdir.
     23 dekabr 2021-ci il tarixli 407 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Cəzaçəkmə müəssisələrində saxlanılan məhkumların gündəlik ərzaq normaları”nın “Qeyd” hissəsinin 2-ci bəndində “birinci və ikinci dərəcə əlilliyi olan, sağlamlıq imkanları məhdud 18 yaşınadək” sözləri “orqanizminin funksiyalarının 61-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş, 18 yaşınadək əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə – “Cəzaçəkmə müəssisələrində saxlanılan məhkumların gündəlik ərzaq normaları”nın “Qeyd” hissəsinin 2-ci bəndində “, 18 yaşınadək əlilliyi müəyyən edilmiş məhkumlara” sözləri “məhkumlara, əlilliyi olan məhkum uşaqlara” sözləri ilə əvəz edilmişdir.
 [^3]: 8 oktyabr 2013-cü il tarixli 289 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Cəzaçəkmə müəssisələrində saxlanılan məhkumların gündəlik ərzaq normaları”nın “Qeyd"inə aşağıdakı məzmunda 3-cü hissə əlavə edilmişdir.
 [^4]: 17 aprel 2018-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavənin “Qeydlər” hissəsinin 1-ci bəndində “Siqaret” sözü “Tütün” sözü ilə əvəz edilmişdir.
 [^5]: 7 mart 2019-cu il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5 nömrəli əlavə – “Müalicə müəssisələrində müalicə olunan məhkumların gündəlik ərzaq normaları”nın cədvəlinin ikinci sütununun adında “qrup əlillər” sözləri “dərəcə əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.

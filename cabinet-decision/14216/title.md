@@ -1,15 +1,13 @@
 “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin manevr fondu yaşayış sahəsi ilə təmin olunma qaydası və həmin manevr fondu yaşayış sahələrində yaşamaq müddətinin artırılmasının müstəsna halları”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiyası haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 3 iyul tarixli 606 nömrəli Fərmanının 1.4-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin manevr fondu yaşayış sahəsi ilə təmin olunma qaydası və həmin manevr fondu yaşayış sahələrində yaşamaq müddətinin artırılmasının müstəsna halları” təsdiq edilsin (əlavə olunur).[^1]
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 18 aprel 2008-ci il
 № 91
-Azərbaycan Respublikası Nazirlər Kabinetinin
-2008-ci il 18 aprel tarixli 91 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR
-Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin manevr fondu yaşayış sahəsi ilə təmin olunma qaydası və həmin müvəqqəti yaşayış yerlərində yaşamaq müddətinin artırılmasının müstəsna halları[^2]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 18 aprel tarixli 91 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin manevr fondu yaşayış sahəsi ilə təmin olunma qaydası və həmin manevr fondu yaşayış sahələrində yaşamaq müddətinin artırılmasının müstəsna halları[^2]
 1. Bu Qayda “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiyası haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2007-ci il 3 iyul tarixli 606 nömrəli Fərmanının icrası ilə əlaqədar hazırlanmışdır və penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin manevr fondu yaşayış sahəsi ilə təmin olunma qaydasını, həmçinin həmin müvəqqəti yaşayış yerlərində yaşamaq müddətinin artırılmasının müstəsna hallarını müəyyən edir.
 2. Bu Qaydanın müddəaları cəza çəkməkdən azad edilmiş və sosial adaptasiyaya ehtiyacı olan Azərbaycan Respublikasının vətəndaşlarına, Azərbaycan Respublikasında daimi yaşayan vətəndaşlığı olmayan şəxslərə, habelə digər dövlətlərin penitensiar müəssisələrində cəza çəkməkdən azad edildikdən sonra üç ay müddətində Azərbaycan Respublikasına daimi yaşamaq üçün qayıtmış Azərbaycan Respublikasının vətəndaşlarına şamil olunur.
 3. “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiyası haqqında” Azərbaycan Respublikası Qanununun 7-ci maddəsinə uyğun olaraq, Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi tərəfindən qeydiyyata alınmış cəza çəkməkdən azad edilmiş şəxslər aşağıdakı hallarda manevr fondu yaşayış sahəsi ilə təmin olunurlar:
@@ -24,7 +22,7 @@ Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin ma
 9.1. fövqəladə vəziyyətin tətbiq edilməsi;
 9.2. hamiləlik dövrü və doğuşdan sonrakı dövr;
 9.3. öhdəsində iki və daha çox 14 yaşınadək uşağın olması;
-9.4. 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları olan qadınlar; [^3]
+9.4. əlilliyi olan uşaqları olan qadınlar;[^3]
 9.5. ağır xəstəliyə tutulma;
 9.6. məcburi köçkün, onlara bərabər tutulan şəxs və qaçqın statusunun olması;
 9.7. müharibə veteranı olması.
@@ -44,9 +42,11 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 20 avqust 2008-ci il tarixli 192 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008-ci il, № 8, maddə 787)
 2. 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010-cu il, № 4, maddə 359)
 3. 23 dekabr 2021-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 dekabr 2021-ci il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1534) (2022-ci il iyulun 1-dən qüvvəyə minir)
+4. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və 1-ci bəndində "müvəqqəti yaşayış yeri" sözləri "manevr fondu yaşayış sahəsi" sözləri ilə, "müvəqqəti yaşayış yerlərində" sözləri "manevr fondu yaşayış sahələrində" sözləri ilə əvəz edilmişdir.
 [^2]: 14 aprel 2010-cu il tarixli 68 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin müvəqqəti yaşayış yeri ilə təmin olunma qaydası və həmin müvəqqəti yaşayış yerlərində yaşamaq müddətinin artırılmasının müstəsna halları"nın adında, 1-ci, 3-8-ci bəndlərdə, 9-cu bəndin birinci və ikinci cümlələrində, 10-11-ci bəndlərdə, 12-ci bəndin ikinci abzasında, 15-16-cı, 18-19-cu bəndlərdə ismin müvafiq hallarında "müvəqqəti yaşayış yeri" sözləri ismin müvafiq hallarında "manevr fondu yaşayış sahəsi" sözləri ilə, 13-cü bənddə (hər iki halda) "müvəqqəti yaşayış yerlərinin" sözləri "manevr fondu yaşayış sahələrinin" sözləri ilə, 17-ci bənddə "müvəqqəti ayrılmış yaşayış yerinə" sözləri "ayrılmış manevr fondu yaşayış sahəsinə" sözləri ilə əvəz edilmişdir.
 [^3]: 20 avqust 2008-ci il tarixli 192 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə «Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin müvəqqəti yaşayış yeri ilə təmin olunma qaydası və həmin müvəqqəti yaşayış yerlərində yaşamaq müddətinin artırılmasının müstəsna halları»nın 9.4-cü bəndində «əlil» sözü «sağlamlıq imkanları məhdud» sözləri ilə əvəz edilmişdir.
     23 dekabr 2021-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin manevr fondu yaşayış sahəsi ilə təmin olunma qaydası və həmin manevr fondu yaşayış sahələrində yaşamaq müddətinin artırılmasının müstəsna halları”nın 9.4-cü bəndində “sağlamlıq imkanları məhdud” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin manevr fondu yaşayış sahəsi ilə təmin olunma qaydası və həmin müvəqqəti yaşayış yerlərində yaşamaq müddətinin artırılmasının müstəsna halları”nın 9.4-cü bəndində “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.

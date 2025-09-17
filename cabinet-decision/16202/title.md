@@ -90,7 +90,7 @@ V. Avtovağzalların (avtostansiyaların) işçi heyəti, işinin texnoloji pros
 5.15.5. taksi minik avtomobillərinin duracaq yerlərinin və digər avtomobillərin dayanacaq yerlərinin göstəriciləri və cizgiləri.[^11]
 5.16. Dispetçer rabitəsinin daxili və xarici vasitələrinin sxemi mövcud olan rabitə vasitələrinin və siqnalizasiyanın (telefon, radiostansiya, elektron rabitə və s.) avtovağzalda (avtostansiyada) həqiqi yerlərini və onların iş vaxtını müəyyənləşdirir.
 5.17. Məlumat və xəbərdarlıq sxemi avtovağzalın (avtostansiyanın) ərazisində, habelə avtovağzallar (avtostansiyalar) arasındakı avtomobil yollarında iqlim şəraiti və yol şəraiti haqqında məlumatların təxirəsalınmaz və operativ ötürülməsinin təyinatını, qaydasını və vaxtını müəyyən edir.
-5.18. Yanğın və fövqəladə hallar zamanı avtovağzalın (avtostansiyanın) işçi heyətinin və sərnişinlərin təxliyyə edilməsi planı insanların və mal-material qiymətlilərin avtovağzalın (avtostansiyanın) binasından evakuasiya edilməsi qaydasını və yollarını müəyyən edir.
+5.18. Yanğın və fövqəladə hallar zamanı avtovağzalın (avtostansiyanın) işçi heyətinin və sərnişinlərin təxliyə edilməsi planı insanların və mal-material qiymətlilərin avtovağzalın (avtostansiyanın) binasından evakuasiya edilməsi qaydasını və yollarını müəyyən edir.
 5.19. Avtovağzalın (avtostansiyanın) işinin texnoloji prosesi aşağıdakılardan ibarətdir:
 5.19.1. hərəkətin təşkil edilməsi və sərnişinlərə mədəni-məişət xidmətlərinin göstərilməsi;
 5.19.2. informasiya xidmətinin təşkil edilməsi;
@@ -105,8 +105,8 @@ V. Avtovağzalların (avtostansiyaların) işçi heyəti, işinin texnoloji pros
 VI. Avtovağzalda (avtostansiyada) sərnişinlərə mədəni-məişət xidmətlərinin göstərilməsi və avtonəqliyyat vasitələrinin hərəkətinin səmərəli təşkili
 6.1. Avtobusların gəlməsini və yola düşməsini gözləyən sərnişinlər üçün nəzərdə tutulan gözləmə zalı, ana və uşaq, mədəni-məişət otaqları və tibbi yardım məntəqəsi rahat mebellə və avadanlıqla təchiz olunmalı, habelə istilik, kondisioner və ventilyasiya sistemi ilə təmin edilməlidir.
 6.2. Gözləmə zalında köşklər, habelə qəzetlərin, suların və digər analoji malların satışı üçün avtomatlar yerləşdirilə bilər.
-6.3. Ana və uşaq otağı azyaşlı uşaqları (10 yaşına qədər) və 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları olan sərnişinlərə, həmçinin hamilə qadınlara xidmət göstərilməsi üçün nəzərdə tutulur. Ana və uşaq otağının, habelə tibbi yardım məntəqəsinin avadanlığı sanitariya-gigiyenik tələblərə uyğun olmalıdır. [^12]
-6.4. Azyaşlı uşaqları və 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları olan sərnişinlər ana və uşaq otağı üzrə növbətçinin vasitəsilə növbədənkənar qaydada gediş sənədləri ilə təmin olunurlar.
+6.3. Ana və uşaq otağı azyaşlı uşaqları (10 yaşına qədər) və əlilliyi olan uşaqları olan sərnişinlərə, həmçinin hamilə qadınlara xidmət göstərilməsi üçün nəzərdə tutulur. Ana və uşaq otağının, habelə tibbi yardım məntəqəsinin avadanlığı sanitariya-gigiyenik tələblərə uyğun olmalıdır.[^12]
+6.4. Azyaşlı uşaqları və əlilliyi olan uşaqları olan sərnişinlər ana və uşaq otağı üzrə növbətçinin vasitəsilə növbədənkənar qaydada gediş sənədləri ilə təmin olunurlar.[^13]
 6.5. Sürücülər üçün nəzərdə tutulmuş uzunmüddətli istirahət otaqlarından gediş sənədlərini və pasportlarını təqdim etmiş tranzitlə hərəkət edən sərnişinlər də ödənişli əsaslarla istifadə edə bilərlər.
 6.6. I kateqoriyalı avtovağzalda sərnişinlər tərəfindən dini ayinlərin keçirilməsi üçün xüsusi ibadət otağı olmalıdır.
 6.7. Avtovağzalın (avtostansiyanın) ərazisində sərnişinlərin hərəkəti üçün nəzərdə tutulan yollar qısa olmalı və digər axınlarla kəsişməməlidir. Beynəlxalq və şəhərlərarası (rayonlararası) istiqamətlərdə hərəkət edən sərnişinlər üçün nəzərdə tutulan yollar bir-birindən ayrı olmalıdır.
@@ -195,11 +195,11 @@ XI. Avtovağzalların (avtostansiyaların) təchizatı
 Kənar şəxslərin daxil olması qadağan edilən xidməti otaqların (bilet kassaları, dispetçer otağı, məlumat bürosu, rabitə aparatlarının yerləşdirildiyi otaqlar) qapılarına müvafiq xəbərdarlıq yazılan olan lövhəciklər vurulmalıdır.
 XII. Avtovağzalın (avtostansiyanın) rəhbərliyinin məsuliyyəti
 12.1. Müvafiq pasport olmadan avtovağzalın (avtostansiyanın) fəaliyyət göstərməsinə görə avtovağzalın (avtostansiyanın) rəhbərliyi (mülkiyyətçisi) Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən edilmiş qaydada məsuliyyət daşıyır.
-12.2. Avtovağzalın (avtostansiyanın) fəaliyyəti və göstərdiyi xidmətlər onlara verilmiş pasportla müəyyən edilmiş tələblərə uyğun olmadıqda, Agentlik tərəfindən qanunvericilikdə nəzərdə tutulmuş inzibati tənbeh tədbirləri tətbiq edilməklə həmin avtovağzala (avtostansiya) verilmiş pasportun qüvvəsinin dayandırılması və ya pasportla müəyyən olunmuş kateqoriyanın aşağı salınması məsələsinə baxılır.[^13]
+12.2. Avtovağzalın (avtostansiyanın) fəaliyyəti və göstərdiyi xidmətlər onlara verilmiş pasportla müəyyən edilmiş tələblərə uyğun olmadıqda, Agentlik tərəfindən qanunvericilikdə nəzərdə tutulmuş inzibati tənbeh tədbirləri tətbiq edilməklə həmin avtovağzala (avtostansiya) verilmiş pasportun qüvvəsinin dayandırılması və ya pasportla müəyyən olunmuş kateqoriyanın aşağı salınması məsələsinə baxılır.[^14]
 XIII. Avtovağzalların (avtostansiyaların) fəaliyyətinə nəzarət
 Avtovağzallar (avtostansiyalar) tərəfindən bu Əsasnamənin tələblərinə riayət edilməsinə nəzarəti qanunvericiliklə müəyyən edilmiş qaydada Agentlik həyata keçirir.
-“Avtovağzal və avtostansiya haqqında Əsasnamə”yə 1 nömrəli əlavə Avtovağzala (avtostansiyaya) pasportun verilməsi üçün ərizənin NÜMUNƏVİ FORMASI[^14]
-Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi[^15]
+“Avtovağzal və avtostansiya haqqında Əsasnamə”yə 1 nömrəli əlavə Avtovağzala (avtostansiyaya) pasportun verilməsi üçün ərizənin NÜMUNƏVİ FORMASI[^15]
+Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi[^16]
 Avtovağzala (avtostansiyaya) pasportun verilməsi üçün
 ƏRİZƏ
 Sizdən | ________________________________________________________________________________
@@ -210,12 +210,12 @@ avtovağzal (avtostansiya) üçün pasportun verilməsini xahiş edirik.
 1. Hüquqi şəxslər üçün dövlət qeydiyyatı haqqında şəhadətnamənin surəti, fiziki şəxslər üçün şəxsiyyətini təsdiq edən sənədin və vergi orqanında uçota alınması barədə şəhadətnamənin surəti.
 2. Avtovağzalın (avtostansiyanın) planı (avtovağzalın (avtostansiyanın) inzibati binasının planı və minik meydançalarını göstərməklə ümumi plan).
 3. Avtovağzalın (avtostansiyanın) qısa xarakteristikası.
-4. Dövlət rüsumunun ödənilməsini təsdiq edən sənəd.[^16]
+4. Dövlət rüsumunun ödənilməsini təsdiq edən sənəd.[^17]
 Rəhbərin soyadı, adı | ___________________________
  | (imza)
 __________________________ | “___” ______________ 200 ___ il
  | M.Y.
-Qeyd. Bu Ərizənin üçüncü abzasında nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^17]
+Qeyd. Bu Ərizənin üçüncü abzasında nəzərdə tutulan sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə müvafiq dövlət orqanından (qurumundan) əldə edilməsi mümkün olduqda, həmin sənədlər və ya məlumatlar ərizəçidən tələb edilmir. Belə sənədlərin və ya məlumatların Elektron Hökumət İnformasiya Sistemi vasitəsilə əldə edilməsi mümkün olmadığı hallarda onların təqdim edilməsi ərizəçinin razılığı ilə sorğu əsasında müvafiq dövlət orqanından (qurumundan) tələb olunur və ya ərizəçi tərəfindən təmin edilir.[^18]
 “Avtovağzal və avtostansiya haqqında Əsasnamə”yə 2 nömrəli əlavə Avtovağzalın (avtostansiyanın) QISA XARAKTERİSTİKASI I. Avtovağzalın (avtostansiyanın) strukturunun qısa xarakteristikası
 № | Göstəricilər
 1. | Məntəqənin ümumi sahəsi, m²
@@ -232,7 +232,7 @@ Rəhbər | ________________________________________________________________
  | (soyadı, adı, atasının adı, imza, möhürlə təsdiqlənir)
 “Avtovağzal və avtostansiya haqqında Əsasnamə”yə 3 nömrəli əlavə Avtovağzalın (avtostansiyanın) pasportunun NÜMUNƏSİ
  | “Təsdiq edirəm”
- | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyinin sədri[^18]
+ | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyinin sədri[^19]
  | ______________ / _______ /
  | “____” ___________ 200__ il
 Avtovağzalın (avtostansiyanın)
@@ -270,7 +270,7 @@ Sıra №-si | Göstəricilərin adı | Avtovağzal | Avtostansiya
 6. | Sürücülərin istirahət otaqları, ana və uşaq otağı, polis otağı | + | + | - | - | -
 7. | Əl yüklərinin saxlama kamerası, bufet və tibbi yardım məntəqəsi | + | + | + | -
 8. | Sərnişinlərin minməsi və düşməsi üçün perronlar, avtobusların reysarası dayanması üçün sahələr, avtobusun salonunun təmizlənməsi postları | + | + | + | + | Yalnız sərnişinlərin minməsi və düşməsi üçün perron
-9. | Şəhər nəqliyyatının dayanması üçün sahələri və taksi minik avtomobilləri üçün duracaq yerləri olan vağzalyanı sahə[^19] | + | + | + | +
+9. | Şəhər nəqliyyatının dayanması üçün sahələri və taksi minik avtomobilləri üçün duracaq yerləri olan vağzalyanı sahə[^20] | + | + | + | +
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 15 aprel 2016-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Azərbaycan” qəzeti, 3 may 2016-cı il, № 94, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2016-cı il, № 4, maddə 812)
 2. 1 may 2018-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 3 may 2018-ci il, № 99, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 5, maddə 1106)
@@ -283,6 +283,7 @@ Sıra №-si | Göstəricilərin adı | Avtovağzal | Avtostansiya
 9. 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 may 2024-cü il, “Xalq” qəzeti, 26 may 2024-cü il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 612)
 10. 30 yanvar 2025-ci il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 yanvar 2025-ci il, “Xalq” qəzeti, 31 yanvar 2025-ci il, № 21, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 1, maddə 90)
 11. 12 mart 2025-ci il tarixli 71 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2025-ci il, “Xalq” qəzeti, 18 mart 2025-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 282)
+12. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2016-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 2.1-ci bənddən “şəhərlərarası (rayonlararası) və beynəlxalq marşrutlar üzrə müntəzəm” sözləri çıxarılmışdır.
@@ -302,12 +303,13 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^11]: 1 may 2018-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 5.15.5-ci yarımbəndində “taksi minik avtomobillərin” sözləri “taksi minik avtomobillərinin duracaq yerlərinin” sözləri ilə əvəz edilmişdir.
 [^12]: 7 mart 2019-cu il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 6.3-cü bəndin birinci cümləsində və 6.4-cü bənddə “əlil” sözü “sağlamlıq imkanları məhdud 18 yaşınadək” sözləri ilə əvəz edilmişdir.
     23 dekabr 2021-ci il tarixli 410 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 6.3-cü və 6.4-cü bəndlərdə “sağlamlıq imkanları məhdud 18 yaşınadək” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
-[^13]: 8 may 2021-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 12.2-ci bəndində “standartlara” sözü “tələblərə” sözü ilə əvəz edilmişdir.
-[^14]: 30 yanvar 2025-ci il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 2.5-ci bəndində “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin” sözləri “Agentliyin” sözü ilə əvəz edilmişdir.
-[^15]: 21 yanvar 2019-cu il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Avtovağzala/avto-stansiyaya/pasportun verilməsi üçün ərizənin nümunəvi forması”nda “Nəqliyyat Nazirliyinə” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidməti” sözləri ilə əvəz edilmişdir.
+[^13]: 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 6.3-cü bəndinin birinci cümləsində və 6.4-cü bəndində “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.
+[^14]: 8 may 2021-ci il tarixli 142 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 12.2-ci bəndində “standartlara” sözü “tələblərə” sözü ilə əvəz edilmişdir.
+[^15]: 30 yanvar 2025-ci il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 2.5-ci bəndində “Azərbaycan Respublikası Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin” sözləri “Agentliyin” sözü ilə əvəz edilmişdir.
+[^16]: 21 yanvar 2019-cu il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Avtovağzala/avto-stansiyaya/pasportun verilməsi üçün ərizənin nümunəvi forması”nda “Nəqliyyat Nazirliyinə” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidməti” sözləri ilə əvəz edilmişdir.
     30 yanvar 2025-ci il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”yə 1 nömrəli əlavə - “Avtovağzala (avtostansiyaya) pasportun verilməsi üçün ərizənin nümunəvi forması”nda “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidməti” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyi” sözləri ilə əvəz edilmişdir.
-[^16]: 15 aprel 2016-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 1 nömrəli əlavə - “Avtovağzala / avtostansiyaya / pasportun verilməsi üçün ərizənin nümunəvi forması”na yeni məzmunda 4-cü hissə əlavə edilmişdir.
-[^17]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”yə 1 nömrəli əlavə - “Avtovağzala (avtostansiyaya) pasportun verilməsi üçün ərizənin Nümunəvi Forması”na yeni məzmunda “Qeyd” hissəsi əlavə edilmişdir.
-[^18]: 21 yanvar 2019-cu il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Avtovağzalın/avto-stansiyanın/ pasportunun nümunəsi”ndə “nəqliyyat naziri” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin rəisi” sözləri ilə əvəz edilmişdir.
+[^17]: 15 aprel 2016-cı il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”nin 1 nömrəli əlavə - “Avtovağzala / avtostansiyaya / pasportun verilməsi üçün ərizənin nümunəvi forması”na yeni məzmunda 4-cü hissə əlavə edilmişdir.
+[^18]: 22 may 2024-cü il tarixli 275 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”yə 1 nömrəli əlavə - “Avtovağzala (avtostansiyaya) pasportun verilməsi üçün ərizənin Nümunəvi Forması”na yeni məzmunda “Qeyd” hissəsi əlavə edilmişdir.
+[^19]: 21 yanvar 2019-cu il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3 nömrəli əlavə - “Avtovağzalın/avto-stansiyanın/ pasportunun nümunəsi”ndə “nəqliyyat naziri” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin rəisi” sözləri ilə əvəz edilmişdir.
     30 yanvar 2025-ci il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Avtovağzal və avtostansiya haqqında Əsasnamə”yə 3 nömrəli əlavə - “Avtovağzalın (avtostansiyanın) pasportunun nümunəsi”ndə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Avtomobil Nəqliyyatı Xidmətinin rəisi” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində olan Azərbaycan Yerüstü Nəqliyyat Agentliyinin sədri” sözləri ilə əvəz edilmişdir.
-[^19]: 1 may 2018-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Əsasnaməyə 4 nömrəli əlavə - “Avtovağzalların (avtostansiyaların) kateqoriyalarının müəyyən edilməsi Meyarları”nın 9-cu hissəsində “dayanacaqları” sözü “duracaq yerləri” sözləri ilə əvəz edilmişdir.
+[^20]: 1 may 2018-ci il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Əsasnaməyə 4 nömrəli əlavə - “Avtovağzalların (avtostansiyaların) kateqoriyalarının müəyyən edilməsi Meyarları”nın 9-cu hissəsində “dayanacaqları” sözü “duracaq yerləri” sözləri ilə əvəz edilmişdir.

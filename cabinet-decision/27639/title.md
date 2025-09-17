@@ -24,7 +24,7 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 1.1.1.9. | sosial xidmətə götürülmüş vətəndaş vəfat etdikdə, onun dəfni ilə bağlı məsələlərin həllinə köməklik göstərilməsi | xidmət müddətində
 1.1.2. Sosial-hüquqi xidmətlər
 1.1.2.1. | qəyyumluq və himayəçilik sənədlərinin hazırlanmasına, tənha ahıl vətəndaşların və əlilliyi olan şəxslərin sosial xidmət müəssisələrinə göndərilməsi üçün lazımi sənədlərin toplanılmasına köməklik göstərilməsi[^1] | xidmət müddətində
-1.2. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslər üçün[^2]
+1.2. Əlilliyi olan uşaqlar üçün[^2]
 1.2.1. Sosial-pedaqoji xidmətlər və sosial-psixoloji xidmətlər
 1.2.1.1. | uşaqların gündəlik həyatda lazım olan vərdiş və bacarıqlarının, böyük və kiçik motorika, ünsiyyət və koqnitiv bacarıqlarının inkişaf etdirilməsi | Fərdi Reabilitasiya Proqramına əsasən[^3]
 1.2.1.2. | uşaqların və ailələrin sosial inkluziyasına köməklik göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
@@ -39,7 +39,7 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 2.1.2.2. | maraqlar üzrə klubların yaradılması, poeziya gecələrinin keçirilməsi, əl işi sərgilərinin və yarmarkalarının təşkil edilməsi | xidmət müddətində
 2.1.3. Tibbi-sosial xidmətlər
 2.1.3.1. | şəxsi gigiyena və sanitariya qaydalarına əməl edilməsi şərtlərinin təmin edilməsi | xidmət müddətində
-2.2. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslər üçün
+2.2. Əlilliyi olan uşaqlar üçün
 2.2.1 Sosial-pedaqoji və sosial-psixoloji xidmətlər
 2.2.1.1. | inkişaf pozuntuları olan uşaqların psixoloji-tibbi- pedaqoji müayinəsi, uşaqlara hərtərəfli qabaqlayıcı-inkişafedici yardımın göstərilməsi və onların valideynlərinə (qanuni nümayəndələrinə) psixoloji-pedaqoji dəstəyin verilməsi | Fərdi Reabilitasiya Proqramına əsasən
 2.2.1.2. | uşaqlara qrup və fərdi məşğələlər, məsləhətlər (konsultasiya) formasında reabilitasiya xidmətlərinin göstərilməsi | Fərdi Reabilitasiya Proqramına əsasən
@@ -129,7 +129,7 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 3.1.3.1. | peşə-əmək reabilitasiyasının həyata keçirilməsi[^10] | Fərdi Reabilitasiya Proqramına əsasən
 3.1.4. Sosial-hüquqi xidmətlər
 3.1.4.1. | hüquqi-məsləhət yardımları | Fərdi Reabilitasiya Proqramına əsasən
-3.2. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslər üçün
+3.2. Əlilliyi olan uşaqlar üçün
 3.2.1. Sosial-məişət xidmətləri
 3.2.1.1. | diyetik yeməklər də daxil olmaqla, isti yeməklərlə təmin edilməsi | xidmət müddətində
 3.2.1.2. | yaşayış sahəsinin təmizlənməsi | xidmət müddətində
@@ -169,11 +169,13 @@ Sıra №-si | Xidmətlər | Xidmətin sayı (aylıq) | Xidmətin müddəti (hə
 3. 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 14 may 2019-cu il, № 104, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 5, maddə 951)
 4. 21 sentyabr 2022-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 sentyabr 2022-ci il, “Xalq” qəzeti, 27 sentyabr 2022-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1100)
 5. 23 iyul 2024-cü il tarixli 355 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 916)
-6. 11 sentyabr 2025-ci il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195)
+6. 11 sentyabr 2025-ci il tarixli 259 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 13 sentyabr 2025-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 859)
+7. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 1.1.2.1-ci yarımbəndində “əlillərin” sözü “əlilliyi olan şəxslərin” sözləri ilə əvəz edilmişdir.
 [^2]: 21 sentyabr 2022-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 1.2-ci, 2.2-ci və 3.2-ci bəndlərində “Sağlamlıq imkanları məhdud uşaqlar” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslər” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 1.2-ci, 2.2-ci və 3.2-ci bəndlərində “18 yaşınadək əlilliyi müəyyən edilmiş şəxslər” sözləri “Əlilliyi olan uşaqlar” sözləri ilə əvəz edilmişdir.
 [^3]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin mətn üzrə “fərdi iş planına” sözləri “Fərdi Reabilitasiya Proqramına” sözləri ilə əvəz edilmişdir.
 [^4]: 10 may 2019-cu il tarixli 217 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Çətin həyat şəraitində olan şəxslərə (ailələrə) dövlət büdcəsinin vəsaiti hesabına göstərilən sosial xidmətin zəmanət verilmiş həcmi”nin 2.1.1.1-ci yarımbəndində “psixodiaqnostika” sözü “psixoloji müayinə” sözləri ilə əvəz edilmişdir.
 [^5]: 11 aprel 2017-ci il tarixli 144 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.4.1.3-cü yarımbənddə “onları əvəz edən şəxslərlə” sözləri “digər qanuni nümayəndələrlə” sözləri ilə əvəz edilmişdir.

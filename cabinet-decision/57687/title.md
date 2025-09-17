@@ -1,6 +1,5 @@
-y lang=AZ-LATIN link="#0563C1" vlink="#954F72" style='tab-interval:35.4pt'>
 “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın təsdiq edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası” təsdiq edilsin (əlavə olunur).
 2. “Sosial müavinətlərin, təqaüdlərin və kompensasiyaların təyin olunması üçün təqdim edilən sənədlərin və məlumatların rəsmiləşdirilməsi, baxılması və saxlanılması Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 21 sentyabr tarixli 311 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2015, № 10, maddə 1225 (Cild I) ləğv edilsin.
@@ -13,7 +12,7 @@ Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandır�
 QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondu (bundan sonra – Fond) tərəfindən “Azərbaycan Respublikasının keçmiş Prezidentinin və onun ailə üzvlərinin təminatı haqqında” Azərbaycan Respublikasının Konstitusiya Qanununda, “Sosial müavinətlər haqqında” Azərbaycan Respublikasının Qanununda və “Penitensiar müəssisələrdə cəza çəkməkdən azad edilmiş şəxslərin sosial adaptasiyası haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş müavinətlərin, Azərbaycan Respublikası Prezidentinin fərmanları və ya sərəncamları ilə ayrı-ayrı kateqoriya şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdlərinin, Azərbaycan Respublikası Prezidentinin 2008-ci il 4 avqust tarixli 804 nömrəli Fərmanı ilə təsdiq edilmiş “Özəlləşdirilən və idarəetməyə verilən dövlət müəssisələrinin istehsalat qəzası və yaxud peşə xəstəliyi nəticəsində sağlamlığı pozulmuş işçisinə və ya bu səbəbdən həlak olmuş işçisinin ailə üzvlərinə və himayəsində olan digər şəxslərə aylıq ödənc üzrə borclarının tənzimlənməsi Qaydaları”nda nəzərdə tutulmuş aylıq müavinətin və Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 19 mart tarixli 51 nömrəli Qərarı ilə təsdiq edilmiş “Ermənistan Respublikasının müəssisələrində əmək xəsarəti və ya peşə xəstəliyi nəticəsində dəymiş zərərə görə ödənc almaq hüququ olan qaçqın statuslu zərərçəkənlərə və ləğv edilmiş kolxoz və sovxozlarda əmək xəsarəti və ya peşə xəstəliyi nəticəsində zərərçəkənlərə zərərə görə ödəncin əvəzinə aylıq kompensasiyanın verilməsi Qaydaları”nda nəzərdə tutulmuş kompensasiyanın (bundan sonra – sosial ödənişlər) təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizə olunması qaydasını müəyyən edir.
-1.2. Şəhid ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün (20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsinə münasibətdə bu Qaydaya uyğun olaraq), Əfqanıstanda sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olan, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilən hərbi qulluqçuların ailə üzvlərinə Azərbaycan Respublikası Prezidentinin təqaüdünün, orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və ya 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə qulluq edən şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdünün və 3 yaşınadək uşağa qulluğa görə müavinətin təyin olunması üçün müraciətin edilməsi, onların təyin olunması və ödənilməsi bu Qaydanın müddəaları nəzərə alınmaqla müvafiq olaraq Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 29 yanvar tarixli 18 nömrəli Qərarı ilə təsdiq edilmiş “Şəhid ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdü”nün təyin olunması və ödənilməsi Qaydaları”na, 2014-cü il 30 oktyabr tarixli 360 nömrəli Qərarı ilə təsdiq edilmiş “Əfqanıstanda sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olan, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilən hərbi qulluqçuların ailələri üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin olunması və ödənilməsi Qaydası”na, 2019-cu il 9 iyul tarixli 294 nömrəli Qərarı ilə təsdiq edilmiş “Orqanizmin funksiyalarının 81-100 faiz pozulmasına görə və ya 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə qulluq edən şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdü”nün ödənilməsi Qaydası”na 1998-ci il 15 sentyabr tarixli 189 nömrəli Qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası üzrə ödəmələrin və əmək qabiliyyətini müvəqqəti itirmiş sığortaolunanlara sığortaedənin vəsaiti hesabına ödənilən müavinətin hesablanması və ödənilməsi haqqında Əsasnamə”yə uyğun olaraq həyata keçirilir.
+1.2. Şəhid ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün (20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsinə münasibətdə bu Qaydaya uyğun olaraq), Əfqanıstanda sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olan, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilən hərbi qulluqçuların ailə üzvlərinə Azərbaycan Respublikası Prezidentinin təqaüdünün, orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə və ya əlilliyi olan uşaqlara qulluq edən şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdünün və 3 yaşınadək uşağa qulluğa görə müavinətin təyin olunması üçün müraciətin edilməsi, onların təyin olunması və ödənilməsi bu Qaydanın müddəaları nəzərə alınmaqla müvafiq olaraq Azərbaycan Respublikası Nazirlər Kabinetinin 2007-ci il 29 yanvar tarixli 18 nömrəli Qərarı ilə təsdiq edilmiş “Şəhid ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdü”nün təyin olunması və ödənilməsi Qaydaları”na, 2014-cü il 30 oktyabr tarixli 360 nömrəli Qərarı ilə təsdiq edilmiş “Əfqanıstanda sovet qoşunlarının tərkibində beynəlmiləl borcunu yerinə yetirərkən həlak olan, itkin düşmüş və məhkəmə qaydasında ölmüş elan edilən hərbi qulluqçuların ailələri üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin olunması və ödənilməsi Qaydası”na, 2019-cu il 9 iyul tarixli 294 nömrəli Qərarı ilə təsdiq edilmiş “Orqanizmin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslərə və ya əlilliyi olan uşaqlara qulluq edən şəxslərə Azərbaycan Respublikası Prezidentinin təqaüdü”nün ödənilməsi Qaydası”na 1998-ci il 15 sentyabr tarixli 189 nömrəli Qərarı ilə təsdiq edilmiş “Məcburi dövlət sosial sığortası üzrə ödəmələrin və əmək qabiliyyətini müvəqqəti itirmiş sığortaolunanlara sığortaedənin vəsaiti hesabına ödənilən müavinətin hesablanması və ödənilməsi haqqında Əsasnamə”yə uyğun olaraq həyata keçirilir.[^1]
 1.3. Sosial ödənişlər bu Qaydanın 3.1-ci bəndinə uyğun olaraq müraciət olunmadan proaktiv qaydada və ya onu almaq hüququ olan şəxslərin və yaxud onların qanuni nümayəndələrinin bu Qaydanın 4.1-ci bəndinə uyğun olaraq müraciəti əsasında Fond tərəfindən təyin edilir.
 1.4. Bu Qaydada nəzərdə tutulan sosial ödənişlərin təyin edilməsi, ödənilməsi və ödənişinin dayandırılması ilə bağlı sənədlərin (məlumatların) və onların surətinin elektron variantının Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra – Nazirlik) səlahiyyətli vəzifəli şəxsinin gücləndirilmiş elektron imzası ilə təsdiq edildikdən sonra Nazirliyin Mərkəzləşdirilmiş elektron informasiya sisteminin (bundan sonra – MEİS) “Sosial ödənişlər” altsisteminə daxil edilir və ya bildirişlər (bu Qaydanın 5.8-ci bəndi nəzərə alınmaqla) həmin altsistem vasitəsilə göndərilir.
 2. Əsas anlayışlar
@@ -25,8 +24,8 @@ QAYDASI
 2.2. Bu Qaydada istifadə olunan digər anlayışlar Azərbaycan Respublikasının normativ hüquqi aktlarında nəzərdə tutulan mənaları ifadə edir.
 3. Sosial ödənişlərin proaktiv təyinatı
 3.1. Sosial ödənişlərin proaktiv təyinatı (bu Qaydanın 3.2-ci bəndi nəzərə alınmaqla) Əsasnamənin 4.1-ci bəndində qeyd olunan MEİS-yə inteqrasiya edilən dövlət orqanlarının və qurumlarının informasiya ehtiyatlarından və sistemlərindən MEİS-nin “Sosial ödənişlər” altsisteminə şəxsin sosial ödənişi almaq hüququnun yaranması ilə bağlı məlumatın daxil olduğu gündən sonrakı 10 (on) iş günü müddətində aparılır.
-3.2. Övladlığa götürülən uşağa, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa görə müavinətin proaktiv təyinatı Azərbaycan Respublikası Ailə Məcəlləsinin 118.20-ci maddəsinə uyğun olaraq məhkəmənin uşağın övladlığa götürülməsi barədə qətnaməsindən çıxarış “Elektron məhkəmə” informasiya sistemindən MEİS-yə ötürüldüyü gündən ən geci 5 (beş) iş günü müddətində aparılır.
-3.3. Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində işləyən mütəxəssisə ilkin maddi-məişət şəraitinin dəstəklənməsi üçün müavinət, himayədar ailəyə verilmiş uşağın, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağın tərbiyə edilməsinə görə müavinət və həmin uşaqlara mövsümi geyimin alınması üçün müavinət yalnız proaktiv təyin edilir.
+3.2. Övladlığa götürülən uşağa, o cümlədən əlilliyi olan uşağa görə müavinətin proaktiv təyinatı Azərbaycan Respublikası Ailə Məcəlləsinin 118.20-ci maddəsinə uyğun olaraq məhkəmənin uşağın övladlığa götürülməsi barədə qətnaməsindən çıxarış “Elektron məhkəmə” informasiya sistemindən MEİS-yə ötürüldüyü gündən ən geci 5 (beş) iş günü müddətində aparılır.[^2]
+3.3. Azərbaycan Respublikasının işğaldan azad edilmiş ərazilərində işləyən mütəxəssisə ilkin maddi-məişət şəraitinin dəstəklənməsi üçün müavinət, himayədar ailəyə verilmiş uşağın, o cümlədən əlilliyi olan uşağın tərbiyə edilməsinə görə müavinət və həmin uşaqlara mövsümi geyimin alınması üçün müavinət yalnız proaktiv təyin edilir.
 3.4. Müəyyən müddətə və ya ömürlük azadlıqdan məhrumetmə növündə cəzaya məhkum edilmiş şəxslərə sosial ödənişlərin proaktiv təyin olunmasına Azərbaycan Respublikası Cəzaların İcrası Məcəlləsinin 90.4-cü maddəsinə uyğun olaraq həmçinin MEİS-yə ötürülən aşağıdakı məlumatlar əsasında baxılır:
 3.4.1. məhkəmə qərarının qanuni qüvvəyə mindiyi tarix;
 3.4.2. cəzaçəkmə müddəti;
@@ -38,13 +37,13 @@ QAYDASI
 4.1. Bu Qaydanın 3.1-ci bəndinə uyğun olaraq sosial ödənişlərin proaktiv təyinatının aparılması mümkün olmadığı hallarda sosial ödənişlərin təyinatı (bu Qaydanın 1.2-ci bəndi nəzərə alınmaqla) onları almaq hüququ olan şəxslərin (18 yaşınadək uşaqlara, habelə məhkəmə tərəfindən fəaliyyət qabiliyyəti olmayan və ya məhdud fəaliyyət qabiliyyətli hesab edilən şəxslərə münasibətdə onların valideynlərindən birinin və ya digər qanuni nümayəndələrinin (övladlığa götürənin, qəyyumun (və ya himayəçinin)) həmin hüququn yarandığı tarixdən sonra yaşayış yeri üzrə Fondun yerli qurumuna (bundan sonra – Qurum) və ya Nazirliyin tabeliyində Dayanıqlı və Operativ Sosial Təminat Agentliyinin “DOST” mərkəzlərinə (bundan sonra – “DOST” mərkəzi) bu Qaydanın 1 nömrəli əlavəsi ilə müəyyən edilmiş formada yazılı, o cümlədən elektron müraciəti, habelə şəhid ailəsi üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəzlərinə qeyd edilən formada yazılı müraciəti əsasında Fond tərəfindən aparılır. Sosial ödənişlərin müraciət əsasında təyin edilməsi üçün sosial ödəniş almaq hüququ olan şəxsin şəxsiyyət vəsiqəsinin surəti (“Sosial müavinətlər haqqında” Azərbaycan Respublikası Qanununun 3.2-ci maddəsinə əsasən sosial müavinətlərin təyin edilməsi üçün müraciət etmiş əcnəbilərə və vətəndaşlığı olmayan şəxslərə münasibətdə isə Azərbaycan Respublikasının ərazisində daimi yaşayış hüququ verən icazə vəsiqəsinin surəti) və aşağıdakı aidiyyəti sənədlərin və ya onların surətinin (bu Qaydanın 4.4-cü bəndinin tələbi nəzərə alınmaqla) təqdim edilməsi tələb olunur:
 4.1.1. dövlət qulluqçularına ömürlük müavinətin təyin edilməsi üçün:
 4.1.1.1. dövlət qulluqçusunun dövlət məvacibi barədə dövlət orqanının arayışı;
-4.1.1.2. MEİS-in “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda, eləcə də 2014-cü il iyulun 1-dək xitam verilmiş əmək müqavilələrinə münasibətdə isə əmək kitabçasının surəti;[^1]
+4.1.1.2. MEİS-in “Əmək və məşğulluq” altsistemindən əmək müqavilələrinə dair çıxarış, Azərbaycan Respublikası Əmək Məcəlləsinin 7-ci maddəsinin 2-1-ci hissəsi ilə müəyyən edilmiş hallarda, eləcə də 2014-cü il iyulun 1-dək xitam verilmiş əmək müqavilələrinə münasibətdə isə əmək kitabçasının surəti;[^3]
 4.1.2. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı olan (uşaqların səkkiz yaşınadək sağ olması şərtilə) qadınlara yaş həddi 5 il azaldılmaqla yaşa görə müavinətin təyin edilməsi üçün:
 4.1.2.1. uşaqların doğum haqqında şəhadətnamələrinin və şəxsiyyət vəsiqələrinin surəti (uşaq vəfat etdikdə uşağın ölüm haqqında şəhadətnaməsinin surəti);
 4.1.2.2. uşağın (uşaqların) övladlığa götürülməsi haqqında məhkəmənin qanuni qüvvəyə minmiş qətnaməsinin surəti;
 4.1.2.3. qəyyumluğu təsdiq edən sənəd;
-4.1.3.əlilliyi müəyyən edilmiş uşağı olan qadınlara yaş həddi 5 il azaldılmaqla yaşa görə müavinətin təyin edilməsi üçün uşağın doğum haqqında şəhadətnaməsinin və şəxsiyyət vəsiqəsinin surəti (uşaq vəfat etdikdə uşağın ölüm haqqında şəhadətnaməsinin surəti);
-4.1.4. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı və ya əlilliyi müəyyən edilmiş uşağı olan (uşaqların səkkiz yaşınadək sağ olması şərti ilə) kişilərə yaş həddi 5 il azaldılmaqla yaşa görə müavinətin təyin edilməsi üçün:
+4.1.3. əlilliyi olan uşağı olan qadınlara yaş həddi 5 il azaldılmaqla yaşa görə müavinətin təyin edilməsi üçün uşağın doğum haqqında şəhadətnaməsinin və şəxsiyyət vəsiqəsinin surəti (uşaq vəfat etdikdə uşağın ölüm haqqında şəhadətnaməsinin surəti);[^4]
+4.1.4. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş səkkiz yaşınadək övladlığa və ya qəyyumluğa götürülmüş uşaqlar da daxil olmaqla beş və daha çox uşağı və ya əlilliyi olan uşağı olan (uşaqların səkkiz yaşınadək sağ olması şərti ilə) kişilərə yaş həddi 5 il azaldılmaqla yaşa görə müavinətin təyin edilməsi üçün:
 4.1.4.1. uşağın (uşaqların) doğum haqqında şəhadətnaməsinin və şəxsiyyət vəsiqəsinin surəti;
 4.1.4.2. qadının ölüm haqqında şəhadətnaməsinin (ölmüş və ya xəbərsiz itkin düşmüş elan edilməsi barədə məhkəmə qərarının) və ya valideynlik hüququndan məhrum edilməsi, habelə uşağın kişinin himayəsinə verildiyi barədə məhkəmə qərarının surəti;
 4.1.4.3. uşağın (uşaqların) övladlığa götürülməsi haqqında məhkəmənin qanuni qüvvəyə minmiş qətnaməsinin surəti;
@@ -67,7 +66,7 @@ QAYDASI
 4.1.9.2. qəyyumluğu (himayəçiliyi) təsdiq edən sənəd;
 4.1.10. 1 yaşınadək uşağı olan aztəminatlı ailələrə müavinətin təyin edilməsi üçün uşağın (uşaqların) doğum haqqında şəhadətnaməsinin surəti;
 4.1.11. beşdən çox uşağı olan qadınlara müavinətin təyin edilməsi üçün uşaqların doğum haqqında şəhadətnamələrinin surəti;
-4.1.12. övladlığa götürülən uşağa, o cümlədən 18 yaşınadək əlilliyi müəyyən edilmiş uşağa görə müavinətin təyin edilməsi üçün:
+4.1.12. övladlığa götürülən uşağa, o cümlədən əlilliyi olan uşağa görə müavinətin təyin edilməsi üçün:
 4.1.12.1. uşağın (uşaqların) doğum haqqında şəhadətnaməsinin surəti;
 4.1.12.2. valideynlərini itirmiş və ya valideyn himayəsindən məhrum olmuş uşağın (uşaqların) övladlığa götürülməsi ilə bağlı məhkəmənin qanuni qüvvəyə minmiş qətnaməsinin surəti;
 4.1.13. özəlləşdirilən və idarəetməyə verilən dövlət müəssisələrinin istehsalat qəzası və ya peşə xəstəliyi nəticəsində sağlamlığı pozulmuş işçisinə və yaxud bu səbəbdən həlak olmuş işçisinin ailə üzvlərinə və himayəsində olan digər şəxslərə aylıq müavinətin təyin edilməsi üçün:
@@ -105,7 +104,7 @@ QAYDASI
 4.1.20.4. vəfat etmiş Azərbaycanın Milli Qəhrəmanının dul arvadının (ərinin) Azərbaycanın Milli Qəhrəmanı ilə nikahı haqqında şəhadətnamə;
 4.1.20.5. Azərbaycanın Milli Qəhrəmanının 23 yaşınadək övladının (övladlarının) peşə təhsili, orta ixtisas təhsili və ya ali təhsil müəssisəsində təhsil alması barədə müvafiq təhsil müəssisəsinin arayışı;
 4.1.20.6. Azərbaycanın Milli Qəhrəmanının 18 yaşına çatmamış (təhsil alanlar təhsilini bitirənədək, lakin ən çoxu 23 yaşına çatanadək), yaxud 18 yaşına çatanadək əlilliyi müəyyən edilmiş 18 yaşından yuxarı əlilliyi olan uşaq evlərində tərbiyə olunan qardaş və bacıları olduqda bu barədə həmin müəssisənin arayışı;
-4.1.21. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:
+4.1.20. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:
 4.1.21.1. “20 Yanvar şəhidi” fəxri adı ilə təltif olunma haqqında vəsiqənin və ya Azərbaycan Respublikası Prezidentinin müvafiq Sərəncamının surəti;
 4.1.21.2. 20 Yanvar şəhidinin ölüm haqqında şəhadətnaməsinin surəti;
 4.1.21.3. şəxslərin 20 Yanvar şəhidinin təqaüd almaq hüququ olan ailə üzvləri olmasını təsdiq edən sənədlərin (20 Yanvar şəhidinin övladlarına və uşaq evlərində tərbiyə olunan qardaş və bacılarına münasibətdə həmin şəxslərin doğum haqqında şəhadətnamələrinin, valideynlərinə münasibətdə 20 Yanvar şəhidinin doğum haqqında şəhadətnaməsinin, habelə 20 Yanvar şəhidinin vəfat etmiş ailə üzvlərinin ölüm haqqında şəhadətnaməsinin) surəti;
@@ -130,7 +129,7 @@ QAYDASI
 5.1. Müraciət əsasında təyinat aparılması üçün Quruma və ya “DOST” mərkəzinə təqdim edildiyi, poçtla və ya elektron qaydada daxil olduğu gün müraciət edən şəxsin MEİS-də olan əlaqə vasitələrindən birinə (elektron poçt ünvanı və ya sms vasitəsilə) bu Qaydanın 2 nömrəli əlavəsi ilə müəyyən edilmiş formada bildiriş göndərilməklə ərizə qeydiyyata alınır.
 5.2. Şəxsə sosial ödənişin təyin olunmasından imtinaya əsas olmadıqda sənədlər Quruma və ya “DOST” mərkəzinə daxil olduğu tarixdən 10 (on) iş günü müddətində Fond tərəfindən sosial ödənişin təyin edilməsi haqqında bu Qaydanın 3 nömrəli əlavəsi ilə müəyyən edilmiş formada qərar qəbul edilir və bu barədə şəxsin müraciətində qeyd olunmuş poçt ünvanına, yaxud əlaqə vasitələrindən birinə (elektron poçt ünvanı və ya sms vasitəsilə) bu Qaydanın 4 nömrəli əlavəsi ilə müəyyən edilmiş formada (müəyyən müddətə və ya ömürlük azadlıqdan məhrumetmə növündə cəzaya məhkum edilmiş şəxslərə münasibətdə bu Qaydanın 8 nömrəli əlavəsi ilə müəyyən edilmiş formada) bildiriş göndərilir.
 5.3. Müraciət edən şəxsin sosial ödəniş almaq hüququ olmadığı halda, sənədlər Quruma və ya “DOST” mərkəzinə daxil olduğu tarixdən 5 (beş) gün müddətində Fond tərəfindən imtinanın səbəbləri göstərilməklə bu Qaydanın 5 nömrəli əlavəsi ilə müəyyən edilmiş formada şəxsə sosial ödənişin təyin edilməsindən imtina olunması barədə qərar qəbul edilir və bu barədə şəxsin müraciətində qeyd olunmuş poçt ünvanına, yaxud əlaqə vasitələrindən birinə (elektron poçt ünvanı və ya sms vasitəsilə) bu Qaydanın 6 nömrəli əlavəsi ilə müəyyən edilmiş formada bildiriş göndərilir.
-5.3-1. Sosial ödənişlərin təyin edilməsi və təyin olunmasından imtina edilməsi barədə qərarlarda göstərilən məlumatlar Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilə (əldə edilə) bilər. Bu qərarlarda göstərilən məlumatların Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilməsi həmin qərarların təqdim edilməsinə bərabər tutulur.[^2]
+5.3-1. Sosial ödənişlərin təyin edilməsi və təyin olunmasından imtina edilməsi barədə qərarlarda göstərilən məlumatlar Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilə (əldə edilə) bilər. Bu qərarlarda göstərilən məlumatların Elektron Hökumət İnformasiya Sistemi üzərindən təqdim edilməsi həmin qərarların təqdim edilməsinə bərabər tutulur.[^5]
 5.4. Sosial ödənişin təyin olunması üçün təqdim edilmiş, poçtla və ya elektron qaydada daxil olmuş sənədlər və ya onların surəti bu Qaydanın 4.1-ci bəndində nəzərdə tutulan sənədlərin siyahısına əsasən tam olmadıqda bu barədə (bu Qaydanın 4.4-cü bəndinin tələbi nəzərə alınmaqla) müraciətin daxil olduğu tarixdən 5 (beş) iş günü müddətində şəxsin müraciətində qeyd olunmuş poçt ünvanına, yaxud əlaqə vasitələrindən birinə (elektron poçt ünvanı və ya sms vasitəsilə) çatışmayan sənədlərin və ya onların surətinin 5 (beş) iş günü müddətində təqdim olunması ilə bağlı bu Qaydanın 7 nömrəli əlavəsi ilə müəyyən edilmiş formada (müəyyən müddətə və ya ömürlük azadlıqdan məhrumetmə növündə cəzaya məhkum edilmiş şəxslərə münasibətdə bu Qaydanın 9 nömrəli əlavəsi ilə müəyyən edilmiş formada) bildiriş göndərilir. Bu zaman sosial ödənişin təyin edilməsi ilə bağlı müddətin axımı dayanır.
 5.5. Çatışmayan sənədlər və ya onların surəti bu Qaydanın 5.4-cü bəndində müəyyən olunmuş müddətdə (bu Qaydanın 5.7-ci bəndi nəzərə alınmaqla) təqdim olunmadıqda müraciətə baxılması ilə bağlı müddətin axımı dayandırılır.
 5.6. Çatışmayan sənədlər və ya onların surəti təqdim olunduğu andan müddətin axımı bərpa olunur və sosial ödənişin təyin edilməsi ilə bağlı müraciətə bu Qaydanın 5.2-5.5-ci bəndlərinə uyğun olaraq yenidən baxılır.
@@ -166,7 +165,7 @@ QAYDASI
 8.2.1. MEİS-də:
 8.2.1.1. əmək pensiyası alan şəxslər barədə məlumat;
 8.2.1.2. şəxsin əlillik müddətinin bitməsi barədə məlumat;
-8.2.1.3. əmək müqaviləsi bildirişi üzrə məlumat; [^3]
+8.2.1.3. əmək müqaviləsi bildirişi üzrə məlumat; [^6]
 8.2.2. Azərbaycan Respublikası Ədliyyə Nazirliyinin “Vətəndaşlıq vəziyyəti aktları” avtomatlaşdırılmış qeydiyyat informasiya sistemində:
 8.2.2.1. sosial ödəniş alan şəxsin ölüm haqqında şəhadətnaməsi;
 8.2.2.2. şəhidin, o cümlədən vəfat etmiş Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” və ya “Azərbaycanın Milli Qəhrəmanı” adı verilmiş şəxsin dul arvadının (ərinin) yeni nikaha daxil olması haqqında şəhadətnamə;
@@ -178,7 +177,7 @@ QAYDASI
 8.3. Sosial ödənişin dayandırılmasına səbəb olan hallar aradan qaldırıldıqda, şəxs bu Qaydanın 1 nömrəli əlavəsi ilə müəyyən edilmiş formada ərizə ilə müraciət edir və onun sosial ödəniş almaq hüququna yenidən baxılır.
 9. Sosial ödəniş işlərinin mühafizəsi
 9.1. Proaktiv təyinat aparılmış sosial ödənişlər üzrə sosial ödəniş işləri “Dövlət informasiya ehtiyatları və sistemlərinin formalaşdırılması, aparılması, inteqrasiyası və arxivləşdirilməsi Qaydaları”nın təsdiq edilməsi və elektron hökumətlə bağlı bəzi tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2018-ci il 12 sentyabr tarixli 263 nömrəli Fərmanına uyğun olaraq MEİS-nin “Sosial ödənişlər” altsistemində saxlanılır.
-9.2. Müraciət əsasında təyinat aparılmış sosial ödənişlər üzrə sosial ödəniş işləri və ya təyinat aparılmasından imtina edilmiş müraciətlər Fondun sosial ödəniş işləri üzrə müvafiq fəaliyyətini təmin edən struktur bölməsində (bundan sonra - Bölmə) mühafizə olunur.
+9.2. Müraciət əsasında təyinat aparılmış sosial ödənişlər üzrə sosial ödəniş işləri və ya təyinat aparılmasından imtina edilmiş müraciətlər Fondun sosial ödəniş işləri üzrə müvafiq fəaliyyətini təmin edən struktur bölməsində (bundan sonra – Bölmə) mühafizə olunur.
 9.3. Bölmə tərəfindən ildə ən azı bir dəfə sosial ödəniş işlərinin inventarizasiyası aparılır.
 9.4. Sosial ödənişlər üzrə müraciətlərlə bağlı sənədlərin mühafizəsinin təşkili aşağıdakı tələblərə uyğun həyata keçirilir:
 9.4.1. arxiv sənədlərini saxlamaq üçün Bölmənin rəhbəri və ya onu əvəz edən şəxs tərəfindən əlverişli yer və ya otaqlar ayrılır və sənədlərin mühafizəsi üçün məsul şəxslər təyin edilir;
@@ -189,17 +188,17 @@ QAYDASI
  | “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na 1 nömrəli əlavə
 Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondunun (və ya Dayanıqlı və Operativ Sosial Təminat Agentliyinin) ________________________________________________________________________________
 (Qurumun və ya “DOST” mərkəzinin adı)
-________________________________________________________________ ünvanında yaşayan
-________________________________________________________________________tərəfindən
+______________________________________________________________ ünvanında yaşayan
+_______________________________________________________________________tərəfindən
 (soyadı, adı və atasının adı)
 ƏRİZƏ
- | Ərizəçinin telefon nömrəsi _______________________
- | Şəxsiyyət vəsiqəsinin seriyası, nömrəsi ____________
- | Doğulduğu tarix və yer _________________________
-Xahiş edirəm mənə_________________________________________________________________
+ | Ərizəçinin telefon nömrəsi ____________________
+ | Şəxsiyyət vəsiqəsinin seriyası, nömrəsi __________
+ | Doğulduğu tarix və yer _______________________
+Xahiş edirəm mənə_______________________________________________________________
 (sosial ödənişin adı)
 təyin edəsiniz / ödənişini dayandırasınız / bərpa edəsiniz. (lazım olmayanların üstündən xətt çəkməli).
-Qanunvericiliyə əsasən mənə təyin edilmiş ___________________________________________
+Qanunvericiliyə əsasən mənə təyin edilmiş _________________________________________
  | (sosial ödənişin adı)
 ödənişinin dayandırılmasına səbəb olan hal baş verdikdə bu barədə 5 (beş) gün müddətində müvafiq Quruma (“DOST” mərkəzinə) məlumat verməyi öhdəmə götürürəm.
 Ərizəyə aşağıdakı sənədləri və (və ya) məlumatları əlavə edirəm:
@@ -214,9 +213,9 @@ Qanunvericiliyə əsasən mənə təyin edilmiş _______________________________
  | “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na 2 nömrəli əlavə
 Sosial ödənişin təyin edilməsi üçün müraciətin daxil olması barədə BİLDİRİŞ
  | “___” ___________ 20___ il
-Hörmətli _________________________________________________________________________
+Hörmətli _______________________________________________________________________
 (soyadı, adı və atasının adı)
-________________________________________________ təyin olunması ilə bağlı müraciətiniz
+______________________________________________ təyin olunması ilə bağlı müraciətiniz
 (sosial ödənişin adı)
 “___”_______ 20__ il tarixində __________________________________________________
  | (DSMF-nin yerli qurumunun və ya “DOST” mərkəzinin adı) daxil olmuşdur.
@@ -233,11 +232,11 @@ Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin t
 2. Qeydiyyatda olduğu rayon (şəhər): ____________________________
 3. Sosial ödənişin təyin olunması ilə bağlı müraciətin Quruma və ya “DOST” mərkəzinə daxil olduğu tarix: __________________________________________
  | (gün, ay, il)
-4. Şəxsin sosial ödəniş almaq hüququnun yarandığı tarix: ______________________________
+4. Şəxsin sosial ödəniş almaq hüququnun yarandığı tarix: _____________________________
  |  |  | (gün, ay, il)
-5. Sosial ödənişin təyin olunması üçün hüquqi əsas: ____________________________________
-6. Sosial ödənişin növü: _____________________________________________________________
-7. Sosial ödənişin məbləği: ____________________________________________________ manat
+5. Sosial ödənişin təyin olunması üçün hüquqi əsas: __________________________________
+6. Sosial ödənişin növü: ___________________________________________________________
+7. Sosial ödənişin məbləği: ___________________________________________________ manat
  | (rəqəmlə və sözlə)
 8. Əlavə məlumat: _________________________________________________________________ __________________________________________________________________________________
 9. Ötən dövr üzrə hesablanmış sosial ödənişin məbləğləri
@@ -248,9 +247,9 @@ başlanğıc tarixi | son tarix
 3
 4
 5
-Rəhbər: _________ | _________________________ | _______________________ | M.Y
+Rəhbər: _________ | _______________________ | _____________________ | M.Y
 (vəzifəsi) | (soyadı, adı və atasının adı) | (imza)
-İcraçı: ___________ | _________________________ | _______________________
+İcraçı: ___________ | _______________________ | ______________________
 (vəzifəsi) | (soyadı, adı və atasının adı) | (imza)
  | “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na 4 nömrəli əlavə
 Sosial ödənişin təyin olunması barədə BİLDİRİŞ
@@ -269,15 +268,15 @@ istənilən filialından _____ _______________ 20_____ il tarixindən sonra ala 
 Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondunun ___________________________________________________ (Fondun struktur bölməsinin adı)
 Sosial ödənişin təyin edilməsindən imtina olunması haqqında QƏRAR
 “___” ___________ 20___ il | № __________
-1. Sosial ödənişin təyin olunması ilə bağlı müraciət edən şəxs: ____________________________ __________________________________________________________________________________
-1-1. Qanuni nümayəndəsi: __________________________________________________________
-2. Qeydiyyatda olduğu rayon (şəhər): ________________________________________________
-3. Sosial ödənişin təyin olunması ilə bağlı müraciətin tarixi: _____________________________
+1. Sosial ödənişin təyin olunması ilə bağlı müraciət edən şəxs: __________________________ _________________________________________________________________________________
+1-1. Qanuni nümayəndəsi: _________________________________________________________
+2. Qeydiyyatda olduğu rayon (şəhər): _______________________________________________
+3. Sosial ödənişin təyin olunması ilə bağlı müraciətin tarixi: ____________________________
  |  |  | (gün, ay, il)
-4. Sosial ödənişin növü: _____________________________________________________________
-5. Sosial ödənişin təyin edilməsindən imtinanın hüquqi əsası: ____________________________ __________________________________________________________________________________
-6. İmtinanın səbəbi:_________________________________________________________________
-7. Əlavə məlumat: __________________________________________________________________ __________________________________________________________________________________
+4. Sosial ödənişin növü: ___________________________________________________________
+5. Sosial ödənişin təyin edilməsindən imtinanın hüquqi əsası: _________________________ ________________________________________________________________________________
+6. İmtinanın səbəbi:_______________________________________________________________
+7. Əlavə məlumat: ________________________________________________________________ _________________________________________________________________________________
 Rəhbər: ____________ | ___________________________ | _____________ | M.Y.
 (vəzifəsi) | (soyadı, adı və atasının adı) | (imza)
 İcraçı: ____________ | ___________________________ | _____________
@@ -287,17 +286,17 @@ Sosial ödənişin təyin olunmasından imtina edilməsi barədə BİLDİRİŞ
  | “___” __________ 20 ____ il
 Hörmətli__________________________________________________________________________
 (soyadı, adı və atasının adı)
-_____________________________________________________________ təyin olunması ilə bağlı
+___________________________________________________________ təyin olunması ilə bağlı
 (sosial ödənişin adı)
-müraciətinizə baxılmış,______________________________________________________________
-______________________________________________________ səbəbindən imtina edilmişdir.
+müraciətinizə baxılmış,_____________________________________________________________
+_____________________________________________________ səbəbindən imtina edilmişdir.
 Əlaqə üçün – 142 çağrı mərkəzi.
  | “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na 7 nömrəli əlavə
 Sosial ödənişin təyin olunması üçün çatışmayan sənədlər barədə BİLDİRİŞ
  | “___” _________20___ il
-Hörmətli _________________________________________________________________________
+Hörmətli ________________________________________________________________________
 (soyadı, adı və atasının adı)
-_____________________________________________________________ təyin olunması ilə bağlı
+____________________________________________________________ təyin olunması ilə bağlı
 (sosial ödənişin adı)
 “____” ______________ 20 __ il tarixli müraciətinizə zəruri sənədlər tam əlavə edilməmişdir.
 Aşağıdakı sənədlərin 5 (beş) iş günü müddətində kağız daşıyıcıda və ya elektron qaydada təqdim edilməsi xahiş olunur:
@@ -308,10 +307,10 @@ Aşağıdakı sənədlərin 5 (beş) iş günü müddətində kağız daşıyıc
  | “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na 8 nömrəli əlavə
 Sosial ödənişin təyin olunması barədə BİLDİRİŞ
  | “___” ___________ 20___ il
-Hörmətli__________________________________________________________________________
+Hörmətli_________________________________________________________________________
 (soyadı, adı və atasının adı)
 sizə _______ manat məbləğində
-____________________________________________________________________təyin edilmişdir.
+__________________________________________________________________təyin edilmişdir.
 (sosial ödənişin adı)
 Qeyd olunan sosial ödənişin ödənilməsi üçün plastik kartınız etibarnamə əsasında nümayəndəniz tərəfindən şəxsiyyət vəsiqəsi təqdim edilməklə
 __________________________________________________________________________________
@@ -327,7 +326,7 @@ ________________________________________________________________________________
 “___” _______ 20__il tarixli ____________________ nömrəli məktubunuza
 __________________________________________________________________________________
 (soyadı, adı və atasının adı)
-_____________________________________________ təyin olunması ilə bağlı
+___________________________________________________________ təyin olunması ilə bağlı
 (sosial ödənişin adı)
 zəruri sənədlər tam əlavə edilməmişdir.
 Aşağıdakı sənədlərin 5 (beş) iş günü müddətində kağız daşıyıcıda və ya elektron qaydada təqdim edilməsi xahiş olunur:
@@ -336,12 +335,16 @@ Aşağıdakı sənədlərin 5 (beş) iş günü müddətində kağız daşıyıc
 3. ____________________________________________________
 Əlaqə üçün – 142 çağrı mərkəzi.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100)
-2. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199)
+1. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+2. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
+3. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 4.1.1.2-ci yarımbəndi yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+[^1]: 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 1.2-ci bəndində (hər iki halda) “və ya 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri “əlilliyi müəyyən edilmiş şəxslərə və ya əlilliyi olan uşaqlara” sözləri ilə əvəz edilmişdir.
+[^2]: 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 3.2-ci və 3.3-cü bəndlərində, 4.1.12-ci yarımbəndində “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.
+[^3]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 4.1.1.2-ci yarımbəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
     4.1.1.2. əmək kitabçasının surəti və ya əmək kitabçasından çıxarış;
-[^2]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na yeni məzmunda 5.3-1-ci bənd əlavə edilmişdir.
-[^3]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 8.2.1.3-cü yarımbəndindən “bildirişi” sözü çıxarılmışdır.
+[^4]: 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 4.1.3-cü və 4.1.4-cü yarımbəndlərində “əlilliyi müəyyən edilmiş” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.
+[^5]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na yeni məzmunda 5.3-1-ci bənd əlavə edilmişdir.
+[^6]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 8.2.1.3-cü yarımbəndindən “bildirişi” sözü çıxarılmışdır.

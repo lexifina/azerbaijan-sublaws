@@ -13,11 +13,11 @@ SİYAHISI[^1]
 1.1. Azərbaycan Respublikasının Vətən müharibəsi Qəhrəmanları:[^2]
 Azərbaycan Respublikası Vətən müharibəsi Qəhrəmanlarının təltif edilmə barədə vəsiqəsi;
 1.1-1. Azərbaycanın Milli qəhrəmanları:
-Azərbaycan Respublikası Milli qəhrəmanlarının təltif edilmə barədə vəsiqəsi; [^3]
+Azərbaycan Respublikası Milli qəhrəmanlarının təltif edilmə barədə vəsiqəsi;[^3]
 1.2. Sovet İttifaqı və Sosialist Əməyi Qəhrəmanları:
 Sovet İttifaqı və Sosialist Əməyi Qəhrəmanlarının təltif edilmə barədə vəsiqəsi;
-1.3. "Şöhrət" ordeninin hər üç dərəcəsi ilə təltif edilmiş şəxslər:
-"Şöhrət" ordeninin hər üç dərəcəsi ilə təltif edilmə barədə vəsiqə;
+1.3. “Şöhrət” ordeninin hər üç dərəcəsi ilə təltif edilmiş şəxslər:
+“Şöhrət” ordeninin hər üç dərəcəsi ilə təltif edilmə barədə vəsiqə;
 1.4. orqanizminin funksiyaları 61-100 faiz pozulmuş müharibə ilə əlaqədar əlilliyi olan şəxslər:[^4]
 orqanizminin funksiyaları 61-100 faiz pozulmuş müharibə ilə əlaqədar əlilliyi olan şəxs barədə əlilliyi olan şəxslərin reyestrindən çıxarışı;[^5]
 Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin vəsiqəsi;
@@ -35,7 +35,7 @@ Azərbaycan Respublikası Müdafiə Nazirliyinin, Milli Təhlükəsizlik Nazirli
 1.8. Çernobıl AES-də qəza, mülki və ya hərbi təyinatlı atom obyektlərində, digər radiasiya qəzaları nəticəsində, habelə nüvə qurğularının hər hansı növləri, o cümlədən nüvə silahı və kosmik texnika ilə bağlı olan sınaqlar, təlimlər və başqa işlər nəticəsində şüa xəstəliyinə və şüa yükü ilə əlaqədar xəstəliyə tutulmuş və ya bu xəstəlikləri keçirmiş şəxslər:
 tibbi-sosial ekspert komissiyasının qərarı;[^9]
 Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin, Azərbaycan Respublikası Müdafiə Nazirliyinin, Milli Təhlükəsizlik Nazirliyinin, Ədliyyə Nazirliyinin və Daxili İşlər Nazirliyinin, Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinin, Dövlət Sərhəd Xidmətinin, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin, Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin arayışları:
-1.9. orqanizminin funksiyalarının 61-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər (müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxslər istisna olmaqla), 18 yaşınadək əlilliyi müəyyən edilmiş şəxslər;[^10]
+1.9. orqanizminin funksiyalarının 61-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxslər (müharibə ilə əlaqədar əlilliyi müəyyən edilmiş şəxslər istisna olmaqla), əlilliyi olan uşaqlar;[^10]
 Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Sosial Müdafiə Fondunun yerli qurumunun və ya “DOST” mərkəzinin arayışı;
 tibbi-sosial ekspert komissiyasının qərarı;[^11]
 1.10. həlak olmuş, yaxud sonralar vəfat etmiş döyüşçülərin (şəhid statusu almış şəxslər istisna olmaqla) valideynləri, habelə vəzifələrinin icrası zamanı həlak olmuş dövlət qulluqçularının valideynləri və arvadları (ərləri):[^12]
@@ -49,7 +49,7 @@ Azərbaycan Respublikası Müdafiə Nazirliyinin, Milli Təhlükəsizlik Nazirli
 Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin arayışı;
 hərbi hissənin, hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil müəssisənin arayışları;[^15]
 Azərbaycan Respublikası Müdafiə Nazirliyinin, Milli Təhlükəsizlik Nazirliyinin, Ədliyyə Nazirliyinin, Daxili İşlər Nazirliyinin, Naxçıvan Muxtar Respublikası Ədliyyə Nazirliyinin, Dövlət Sərhəd Xidmətinin, Azərbaycan Respublikasının Dövlət Təhlükəsizliyi Xidmətinin, Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin, Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin arayışları;
-1.13. daimi qulluq tələb edən 18 yaşınadək əlilliyi müəyyən edilmiş və ya orqanizminin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxsə baxan və onunla birlikdə yaşayan valideynlərdən (o cümlədən övladlığa götürən şəxslərdən) biri (özlərinin istəyi ilə), arvad (ər), himayəçi və ya qəyyum;[^16]
+1.13. daimi qulluq tələb edən əlilliyi olan uşağa və ya orqanizminin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş şəxsə baxan və onunla birlikdə yaşayan valideynlərdən (o cümlədən övladlığa götürən şəxslərdən) biri (özlərinin istəyi ilə), arvad (ər), himayəçi və ya qəyyum;[^16]
 himayədə olma faktı barədə məhkəmə orqanlarının qərarı:
 ər və arvaddan birinin güzəştdən istifadə edib-etməməsi barədə onların əsas iş yeri üzrə işəgötürənin arayışı; [^17]
 uşağın doğulması haqqında şəhadətnamənin surəti:
@@ -60,7 +60,7 @@ Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin t
 Azərbaycan Respublikası Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsinin qaçqın və ya məcburi köçkün statusu haqqında vəsiqəsi;[^19]
 1.15. himayədə olanlara görə əmək haqqından tutulan gəlir vergisindən güzəşt aşağıdakı sənədlərə əsasən verilir:
 ər və arvaddan birinin güzəştdən istifadə edib-etməməsi barədə onların əsas iş yerindən işəgötürənin arayışı;
-Azərbaycan Respublikası İqtisadiyyat Nazirliyinin təsdiq etdiyi formada yerli icra hakimiyyəti və ya bələdiyyə tərəfindən verilmiş arayışları; [^20]
+Azərbaycan Respublikası İqtisadiyyat Nazirliyinin təsdiq etdiyi formada yerli icra hakimiyyəti və ya bələdiyyə tərəfindən verilmiş arayışları;[^20]
 1.16. şəhid ailəsi statusu verilmiş şəxslərin valideynləri, dul arvadları (ərləri) və övladları:[^21]
 Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin yerli qurumları tərəfindən verilən şəhid ailəsi statusunu təsdiq edən vəsiqə.[^22]
 2. Güzəşt hüququna malik olan şəxslər yuxarıda adları çəkilən sənədlərdən birini təqdim etməlidirlər.
@@ -83,7 +83,8 @@ Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin t
 16. 4 avqust 2023-cü il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 avqust 2023-cü il, “Xalq” qəzeti, 6 avqust 2023-cü il, № 165, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1248)
 17. 5 avqust 2023-cü il tarixli 281 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 13 avqust 2023-cü il, № 171, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1264)
 18. 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 avqust 2024-cü il, “Xalq” qəzeti, 4 avqust 2024-cü il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 930)
-19. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100)
+19. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+20. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 2 oktyabr 2013-cü il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.4-cü bəndinin üçüncü abzasında, 1.5-ci bəndinin ikinci abzasında, 1.7-ci, 1.8-ci, 1.10-cu və 1.11-ci bəndlərinin üçüncü abzaslarında, 1.12-ci bəndinin ikinci abzasında “hərbi komissarlığın” sözləri “Azərbaycan Respublikası Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidmətinin” sözləri ilə, 1.12-ci bəndinin üçüncü abzasında “hərbi təhsil” sözləri “hərbi qulluqçu hazırlayan xüsusi təyinatlı təhsil” sözləri ilə əvəz edilmişdir.
@@ -106,6 +107,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     23 dekabr 2021-ci il tarixli 411 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.9-cu bəndin birinci abzası yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.9. I və II dərəcə əlilliyi olan şəxslər (müharibə ilə əlaqədar əlilliyi olan şəxslər istisna olmaqla), sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar:
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.9-cu bəndinin birinci abzasında “18 yaşınadək əlilliyi müəyyən edilmiş şəxslər” sözləri “əlilliyi olan uşaqlar” sözləri ilə əvəz edilmişdir.
 [^11]: 7 mart 2019-cu il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.9-cu bəndin üçüncü abzasında “rəyi və ya arayışı” sözləri “qərarı” sözü ilə əvəz edilmişdir.
 [^12]: 30 iyul 2024-cü il tarixli 369 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nda 1.10-cu bəndin birinci abzasına “döyüşçülərin” sözündən sonra “(şəhid statusu almış şəxslər istisna olmaqla)” sözləri əlavə edilmişdir.
 [^13]: 4 avqust 2023-cü il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.11-ci bəndin birinci abzasında “və arvadları (ərləri)” sözləri “, arvadları (ərləri) və övladları” sözləri ilə əvəz edilmişdir.
@@ -116,6 +118,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     7 mart 2019-cu il tarixli 79 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.13-cü bəndində “qrup əlilə” sözləri “dərəcə əlilliyi olan şəxsə” sözləri ilə əvəz edilmişdir.
     19 aprel 2021-ci il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nda 1.13-cü bəndin birinci abzasına “məhdud” sözündən sonra “18 yaşınadək” sözləri və “valideynlərdən” sözündən sonra “(o cümlədən övladlığa götürən şəxslərdən)” sözləri əlavə edilmişdir.
     23 dekabr 2021-ci il tarixli 411 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.13-cü bəndin birinci abzasında “sağlamlıq imkanları məhdud 18 yaşınadək uşağa və ya I dərəcə əlilliyi olan” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş və ya orqanizminin funksiyalarının 81-100 faiz pozulmasına görə əlilliyi müəyyən edilmiş” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.13-cü bəndinin birinci abzasında “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri “əlilliyi olan uşağa” sözləri ilə əvəz edilmişdir.
 [^17]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.13-cü bəndinin üçüncü abzasında “əmək kitabçasının olduğu işəgötürənin” sözləri “əsas iş yeri üzrə işəgötürənin” sözləri ilə əvəz edilmişdir.
 [^18]: 19 aprel 2021-ci il tarixli 102 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nda 1.13-cü bəndə yeni məzmunda yeddinci abzas əlavə edilmişdir.
 [^19]: 25 iyun 2010-cu il tarixli 125 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə təsdiq edilmiş “Əmək haqqından tutulan vergi hesablanarkən fiziki şəxslərin vergi güzəştləri hüququnun müəyyənləşdirilməsi üçün sənədlərin Siyahısı”nın 1.14-cü bəndinin ikinci abzasından “qaçqın və ya” sözləri çıxarılmışdır.

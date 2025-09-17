@@ -22,7 +22,7 @@ QAYDASI
 2.3. Abilitasiya tədbirlərinin hazırlanması zamanı əlilliyi olan şəxsin və (və ya) onun qanuni nümayəndəsinin fikirləri nəzərə alınır.
 2.4. TSEK tərəfindən əlilliyi olan şəxsin və (və ya) onun qanuni nümayəndəsinin iştirakı ilə abilitasiya tədbirləri 2 (iki) iş günü müddətində hazırlanır. Hazırlanmış abilitasiya tədbirləri 1 (bir) iş günü müddətində MEİS-ə daxil edilir.
 2.5. TSEK abilitasiya tədbirlərinin müəyyənləşdirilməsi prosesinə aidiyyəti üzrə mütəxəssisləri cəlb edə bilər.
-2.6. Müəyyən edilmiş abilitasiya tədbirlərinin effektivliyinin və ya hər hansı əlavə və dəyişikliklərin zəruriliyinin müəyyən olunması məqsədilə əlilliyi olan şəxslərə münasibətdə ildə bir dəfə, 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə münasibətdə isə altı ayda bir dəfə TSEK tərəfindən abilitasiya tədbirlərinə yenidən baxılır.[^2]
+2.6. Müəyyən edilmiş abilitasiya tədbirlərinin effektivliyinin və ya hər hansı əlavə və dəyişikliklərin zəruriliyinin müəyyən olunması məqsədilə əlilliyi olan şəxslərə münasibətdə ildə bir dəfə, əlilliyi olan uşaqlara münasibətdə isə altı ayda bir dəfə TSEK tərəfindən abilitasiya tədbirlərinə yenidən baxılır.[^2]
 2.7. Əlilliyi olan şəxsin və (və ya) onun qanuni nümayəndəsinin müraciəti əsasında abilitasiya tədbirlərinə əlavə və ya dəyişikliklərin zəruriliyinin müəyyən olunması məqsədilə bu Qaydanın 2.6-cı bəndində nəzərdə tutulmuş müddətdən əvvəl baxılır.
 2.8.TSEK əlilliyi olan şəxsə və (və ya) onun qanuni nümayəndəsinə abilitasiya tədbirlərinin məqsədi, vəzifəsi, sosialhüquqi səmərəsi və gözlənilən nəticələr barədə məlumat verir.
 2.9. Abilitasiya tədbirlərinin yerinə yetirilməsi müddəti əlilliyi olan şəxsin sabit fiziki, psixi, əqli və ya hissiyyat pozuntularının ağırlıq dərəcəsindən asılı olaraq TSEK tərəfindən müəyyən edilir.
@@ -77,8 +77,10 @@ Tibbi-sosial ekspert komissiyasının üzvü
  | (imza)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 dekabr 2021-ci il, № 285, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 12, maddə 1536)
+2. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin abilitasiyası Qaydası”nın 1.2-ci bəndində “etdirməklə” sözü “etdirmək, habelə əlilliyi olan şəxsdə olmayan bacarıqların öyrədilməsi yolu ilə” sözləri ilə əvəz edilmişdir.
 [^2]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin abilitasiyası Qaydası”nın 2.6-cı bəndində “sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin abilitasiyası Qaydası”nın 2.6-cı bəndində “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri “əlilliyi olan uşaqlara” sözləri ilə əvəz edilmişdir.
 [^3]: 23 dekabr 2021-ci il tarixli 412 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Əlilliyi olan şəxslərin abilitasiyası Qaydası”nın 2.10-cu bəndin ikinci cümləsində “əlillik dərəcəsi, əlilliyin səbəbi” sözləri “orqanizmin funksiyalarının pozulması faizi, səbəbi” sözləri ilə əvəz edilmişdir.

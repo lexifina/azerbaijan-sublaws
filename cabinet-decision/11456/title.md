@@ -9,9 +9,9 @@ Bakı şəhəri, 22 noyabr 2005-ci il
 Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 22 noyabr tarixli 213 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər üçün kvota tətbiq edilməsi
 QAYDASI[^2]
-Bu Qayda "Məşğulluq haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası prezidentinin 2001-ci il 9 avqust tarixli 549 nömrəli Fərmanına uyğun olaraq hazırlanmışdır və sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslərin məşğulluğunu təmin etmək üçün kvota tətbiq edilməsi qaydasını müəyyən edir.
+Bu Qayda “Məşğulluq haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası prezidentinin 2001-ci il 9 avqust tarixli 549 nömrəli Fərmanına uyğun olaraq hazırlanmışdır və sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslərin məşğulluğunu təmin etmək üçün kvota tətbiq edilməsi qaydasını müəyyən edir.
 1. ÜMUMİ MÜDDƏALAR
-1.1. Kvota şamil edilməyən müəssisələr istisna olmaqla, mülkiyyətindən və təşkilati-hüquqi formasından asılı olmayaraq, bütün idarə, müəssisə və təşkilatlarda (bundan sonra - müəssisə) sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslərin məşğulluğunu təmin etmək üçün kvota tətbiq edilir.
+1.1. Kvota şamil edilməyən müəssisələr istisna olmaqla, mülkiyyətindən və təşkilati-hüquqi formasından asılı olmayaraq, bütün idarə, müəssisə və təşkilatlarda (bundan sonra – müəssisə) sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslərin məşğulluğunu təmin etmək üçün kvota tətbiq edilir.
 Müəssisələr üçün kvota müəyyən edilərkən və işəgötürənlə işçi arasında əmək müqaviləsi bağlanarkən qadınların, yaşı 18-dən az olan işçilərin və əlilliyi olan şəxslərin işləməsi üçün müvafiq normativ hüquqi aktlarla qadağan olunan istehsalat sahələrinin siyahıları nəzərə alınır.[^3]
 1.2. Kvota ərazi əmək bazarındakı vəziyyətdən asılı olaraq müəssisələrdəki işçilərin orta illik siyahı sayının 5 faizindən çox olmamaq şərtilə aşağıdakı kimi müəyyən edilir:[^4]
 1.2.1. işçilərinin sayı 25-dən 50-dək olan müəssisələrdə işçilərin orta illik siyahı sayının 3 faizi (bir iş yerindən az olmamaqla) miqdarında; bu halda həmin iş yerlərindən biri əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün nəzərdə tutulur;[^5]
@@ -19,7 +19,7 @@ Müəssisələr üçün kvota müəyyən edilərkən və işəgötürənlə iş�
 1.2.3. işçilərinin sayı 100-dən çox olan müəssisələrdə işçilərin orta illik siyahı sayının 5 faizi miqdarında (işçilərin orta illik siyahı sayının 2,5 faizi əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün nəzərdə tutulmaqla).[^6]
 1.3. Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslərin kateqoriyasına aşağıdakılar aid edilirlər:
 20 yaşadək gənclər;
-1 və ya daha çox uşağını təkbaşına böyüdən, 5 və daha artıq uşağı olan, habelə 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları tərbiyə edən valideynlər; [^7]
+1 və ya daha çox uşağını təkbaşına böyüdən, 5 və daha artıq uşağı olan, habelə əlilliyi olan uşaqları tərbiyə edən valideynlər;[^7]
 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları tərbiyə edən valideynlər;[^8]
 pensiya yaşına 2 ildən az qalmış şəxslər;
 əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar;[^9]
@@ -28,7 +28,7 @@ məcburi köçkünlər;
 müharibə veteranları;
 şəhid ailəsinin üzvləri.[^10]
 2. KVOTA TƏYİN EDİLMƏSİ QAYDASI
-2.1. Bu Qaydanın 1.2-ci bəndinə uyğun olaraq müəyyən edilən kvota Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra - Nazirlik) Mərkəzləşdirilmiş elektron informasiya sistemində (bundan sonra - MEİS) qeydə alınmış məlumatlar əsasında real vaxt rejimində MEİS tərəfindən avtomatlaşdırılmış qaydada hesablanır. Kvota müəyyən edilərkən alınan nəticələr tam ədəd olmadıqda MEİS tərəfindən ən yaxın tam ədədə yuvarlaqlaşdırılır.
+2.1. Bu Qaydanın 1.2-ci bəndinə uyğun olaraq müəyyən edilən kvota Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin (bundan sonra – Nazirlik) Mərkəzləşdirilmiş elektron informasiya sistemində (bundan sonra – MEİS) qeydə alınmış məlumatlar əsasında real vaxt rejimində MEİS tərəfindən avtomatlaşdırılmış qaydada hesablanır. Kvota müəyyən edilərkən alınan nəticələr tam ədəd olmadıqda MEİS tərəfindən ən yaxın tam ədədə yuvarlaqlaşdırılır.
 2.2. İşəgötürənlər kvota barədə məlumatı kvota müəyyən edildiyi gündən 5 (beş) iş günü müddətində “e-sosial” internet portalında yaradılmış elektron kabinetləri vasitəsilə əldə edirlər.[^11]
 2.3. Kvota üzrə işçilərin sayı oktyabr ayının 15-dək yerli icra hakimiyyəti orqanının qərarı ilə təsdiq olunur.
 2.4. Həmin qərardan çıxarış 15 gün müddətində şəhər, rayon məşğulluq mərkəzləri tərəfindən müəssisələrə çatdırılır.[^12]
@@ -61,7 +61,8 @@ S İ Y A H I S I
 9. 27 may 2021-ci il tarixli 152 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 30 may 2021-ci il, № 110, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5, maddə 531)
 10. 21 sentyabr 2022-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 sentyabr 2022-ci il, “Xalq” qəzeti, 25 sentyabr 2022-ci il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1099)
 11. 12 mart 2024-cü il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 mart 2024-cü il, “Xalq” qəzeti, 14 mart 2024-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 311)
-12. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100)
+12. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
+13. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 mart 2024-cü il tarixli 134 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “vətəndaşlar” sözü “şəxslər” sözü ilə əvəz edilmişdir.
@@ -71,6 +72,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^5]: 24 noyabr 2020-ci il tarixli 459 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən vətəndaşlar üçün kvota tətbiq edilməsi Qaydası”nın 1.2.1-ci, 1.2.2-ci, 1.2.3-cü yarımbəndlərdə “əlillər və ya sağlamlıq imkanları məhdud 18 yaşınadək şəxslər” sözləri “əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar” sözləri ilə əvəz edilmişdir.
 [^6]: 21 sentyabr 2022-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən vətəndaşlar üçün kvota tətbiq edilməsi Qaydası”nın 1.2.1-ci, 1.2.2-ci, 1.2.3-cü yarımbəndlərindən “, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar” sözləri çıxarılmışdır.
 [^7]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər üçün kvota tətbiq edilməsi Qaydası”nın 1.3-cü bəndin üçüncü abzasında “yetkinlik yaşına çatmamış uşaqları tərbiyə edən tək və çoxuşaqlı valideynlər” sözləri “1 və ya daha çox uşağını təkbaşına böyüdən, 5 və daha artıq uşağı olan, habelə 18 yaşınadək əlilliyi müəyyən edilmiş uşaqları tərbiyə edən valideynlər” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən şəxslər üçün kvota tətbiq edilməsi Qaydası”nın 1.3-cü bəndinin üçüncü abzasında “18 yaşınadək əlilliyi müəyyən edilmiş” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.
 [^8]: 26 dekabr 2007-ci il tarixli 209 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə «Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən vətəndaşlar üçün kvota tətbiq edilməsi Qaydası»nın 1.3-cü bəndinin dördüncü abzasında «qadınlar» sözü «valideynlər» sözü ilə əvəz edilmişdir.
     20 avqust 2008-ci il tarixli 192 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə 1.3-cü bəndin dördüncü abzasında «əlil uşaqları» sözləri «sağlamlıq imkanları məhdud uşaqları» sözləri ilə əvəz edilmişdir.
     24 noyabr 2020-ci il tarixli 459 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial müdafiəyə xüsusi ehtiyacı olan və işə düzəlməkdə çətinlik çəkən vətəndaşlar üçün kvota tətbiq edilməsi Qaydası”nın 1.3-cü bəndin dördüncü abzasına “məhdud” sözündən sonra “18 yaşınadək” sözləri əlavə edilmişdir.

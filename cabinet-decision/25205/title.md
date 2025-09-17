@@ -8,7 +8,7 @@ Bakı şəhəri, 31 yanvar 2013-cü il
 № 17
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 31 yanvar tarixli 17 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Evdə (səyyar) sosial xidmətin göstərilməsi
-Q A Y D A S I
+QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Sosial xidmət haqqında” Azərbaycan Respublikası Qanununun 19.1-ci maddəsinə əsasən hazırlanmışdır və əmək qabiliyyətli qohumları və ya qanuni nümayəndələri ilə eyni yaşayış məntəqəsində yaşamayan və sosial xidmətə ehtiyacı olan tənha ahıllara, ahıl ər-arvadlara, əlilliyi olan şəxslərə, xəstəliyin terminal (son) mərhələsində olan şəxslərə evdə (səyyar) sosial xidmətin göstərilməsi məsələlərini tənzimləyir.[^1]
 1.2. Eyni yaşayış sahəsində yaşayan ər-arvada, valideyn-övlada və bacı-qardaşa bir sosial xidmətçi tərəfindən sosial məişət xidməti göstərilir.
@@ -23,13 +23,13 @@ Q A Y D A S I
 3.1. Evdə (səyyar) sosial xidmət həmin xidmətin xarakterindən asılı olaraq, sosial işçi və sosial xidmətçi tərəfindən göstərilir.
 3.2. Sosial işçi tərəfindən göstərilən xidmətlərə aşağıdakılar daxildir:
 3.2.1. sosial xidmətə ehtiyacı olan şəxsə tibbi və psixoloji yardım və hüquqi məsləhət almaqda köməklik göstərmək;
-3.2.2. qəyyumluq və himayəçilik sənədlərinin hazırlanmasına, tənha-ahıl vətəndaşların və əlilliyi olan şəxslərin internat evinə, 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə müvafiq xüsusi təhsil müəssisələrinə göndərilməsi üçün lazımi sənədlərin toplanmasına köməklik göstərmək;[^4]
+3.2.2. qəyyumluq və himayəçilik sənədlərinin hazırlanmasına, tənha-ahıl vətəndaşların və əlilliyi olan şəxslərin internat evinə, əlilliyi olan uşaqlara müvafiq xüsusi təhsil müəssisələrinə göndərilməsi üçün lazımi sənədlərin toplanmasına köməklik göstərmək;[^4]
 3.2.3. əlilliyi olan şəxslərə reabilitasiya xidməti göstərmək;
-3.2.4. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərin gündəlik həyatda lazım olan vərdiş və bacarıqlarını, böyük və kiçik motorika, ünsiyyət və koqnitiv bacarıqlarını inkişaf etdirmək;
-3.2.5. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərin sosial uyğunlaşmasına dəstək vermək;
-3.2.6. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərin inkişafı üçün valideynlərə müvafiq məsləhətlər vermək, o cümlədən zəruri yardımçı cihaz və vasitələrdən istifadəni öyrətmək;
+3.2.4. əlilliyi olan uşaqların gündəlik həyatda lazım olan vərdiş və bacarıqlarını, böyük və kiçik motorika, ünsiyyət və koqnitiv bacarıqlarını inkişaf etdirmək;
+3.2.5. əlilliyi olan uşaqların sosial uyğunlaşmasına dəstək vermək;
+3.2.6. əlilliyi olan uşaqların inkişafı üçün valideynlərə müvafiq məsləhətlər vermək, o cümlədən zəruri yardımçı cihaz və vasitələrdən istifadəni öyrətmək;
 3.2.7. ailənin sosial inkluziyasına köməklik göstərmək;
-3.2.8. 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərin ehtiyaclarının ödənilməsi və problemlərinin həlli məqsədi ilə müvəkkillik fəaliyyətini həyata keçirmək.
+3.2.8. əlilliyi olan uşaqların ehtiyaclarının ödənilməsi və problemlərinin həlli məqsədi ilə müvəkkillik fəaliyyətini həyata keçirmək.[^5]
 3.3. Sosial xidmətçi tərəfindən göstərilən xidmətlərə aşağıdakılar daxildir:
 3.3.1. yemək hazırlanmasına kömək etmək (o cümlədən diyetik yeməklər);
 3.3.2. özünə qulluq edə bilməyən xəstələri yedizdirmək və qabları yumaq;
@@ -44,7 +44,7 @@ Q A Y D A S I
 3.3.11. həyətyanı sahəni nizama salmaq;
 3.3.12. evə həkim çağırmaq, həkimin təyinatı ilə aptekdən dərman almaq, həkim müayinəsinə aparıb-gətirmək;
 3.3.13. sosial xidmətə götürülmüş vətəndaş vəfat etdikdə, dəfni ilə bağlı məsələlərin həllinə köməklik göstərmək.
-3.4. Sosial işçi xidmətə götürülmüş şəxsə fərdi plana uyğun olaraq xidmət göstərir. Əlilliyi olan şəxslərə xidmət göstərilməsi vaxtı reabilitasiya xidmətinin növündən asılı olaraq tərəflərin razılığı ilə müəyyən edilir.[^5]
+3.4. Sosial işçi xidmətə götürülmüş şəxsə fərdi plana uyğun olaraq xidmət göstərir. Əlilliyi olan şəxslərə xidmət göstərilməsi vaxtı reabilitasiya xidmətinin növündən asılı olaraq tərəflərin razılığı ilə müəyyən edilir.[^6]
 3.5. Evdə (səyyar) sosial xidmət ödənişsiz, qismən ödənişli və tam ödənişli əsaslarla göstərilir. Çətin həyat şəraitində olan şəxslərə (ailələrə) evlərdə (səyyar) sosial xidmət zəmanət verilmiş həcmdə ödənişsiz göstərilir.
 3.6. Qismən ödənişli və tam ödənişli sosial xidmət tərəflər arasında bağlanmış sosial xidmət müqaviləsi əsasında həyata keçirilir.
 3.7. Aşağıdakı hallarda evdə (səyyar) sosial xidmət göstərilməsi dayandırılır:
@@ -60,6 +60,7 @@ Q A Y D A S I
 4. 5 mart 2021-ci il tarixli 54 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 mart 2021-ci il, № 55, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 3, maddə 273)
 5. 6 oktyabr 2021-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 oktyabr 2021-ci il, № 216, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 10, maddə 1163)
 6. 21 sentyabr 2022-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 23 sentyabr 2022-ci il, “Xalq” qəzeti, 25 sentyabr 2022-ci il, № 208, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1099)
+7. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 1.1-ci, 1.3-cü, 2.1-ci bəndlərdə və 3.2.3-cü, 3.7.3-cü və 3.7.4-cü yarımbəndlərdə ismin müvafiq hallarında “əlillərə və sağlamlıq imkanları məhdud uşaqlar” sözləri ismin müvafiq hallarında “əlilliyi olan şəxslər” sözləri ilə əvəz edilmişdir.
@@ -73,4 +74,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     6 oktyabr 2021-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 2.2-ci və 2.3-cü bəndlərdə “Quruma və ya Mərkəzə” sözləri “Quruma, Mərkəzə və ya “Şəhid ailələri üzvlərinin, müharibə ilə əlaqədar xəsarət almış hərbi qulluqçuların və əlilliyi müəyyən edilmiş şəxslərin müraciətləri üzrə vahid əlaqələndirmə mərkəz-lərinə” sözləri ilə əvəz edilmişdir.
 [^4]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 3.2.2-ci yarımbəndində “əlillərin” sözü “əlilliyi olan şəxslərin” sözləri ilə əvəz edilmişdir.
     21 sentyabr 2022-ci il tarixli 366 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 3.2.2-ci, 3.2.4-cü, 3.2.5-ci, 3.2.6-cı və 3.2.8-ci yarımbəndlərində ismin müvafiq hallarında “sağlamlıq imkanları məhdud uşaqlar” sözləri ismin müvafiq hallarında “18 yaşınadək əlilliyi müəyyən edilmiş şəxslər” sözləri ilə əvəz edilmişdir.
-[^5]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 3.4-cü bəndin ikinci cümləsində “Əlillərə və sağlamlıq imkanları məhdud uşaqlara” sözləri “Əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 3.2.2-ci yarımbəndində “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri “əlilliyi olan uşaqlara” sözləri ilə əvəz edilmişdir.
+[^5]: 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 3.2.4-3.2.6-cı və 3.2.8-ci yarımbəndlərində “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərin” sözləri “əlilliyi olan uşaqların” sözləri ilə əvəz edilmişdir.
+[^6]: 7 mart 2019-cu il tarixli 80 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Evdə (səyyar) sosial xidmətin göstərilməsi Qaydası”nın 3.4-cü bəndin ikinci cümləsində “Əlillərə və sağlamlıq imkanları məhdud uşaqlara” sözləri “Əlilliyi olan şəxslərə” sözləri ilə əvəz edilmişdir.

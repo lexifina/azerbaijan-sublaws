@@ -24,7 +24,7 @@ QAYDASI
 2.7. Fərdi proqram hazırlanan zaman əlilliyi olan şəxsin və (və ya) onun qanuni nümayəndəsinin fikirləri nəzərə alınır.
 2.8. Əlilliyi olan şəxs və (və ya) onun qanuni nümayəndəsi Fərdi proqramın tərtib edilməsindən imtina etdikdə bu məsələ TSEK tərəfindən 1 (bir) iş günü müddətində aktlaşdırılır və həmin gün MEİS-ə daxil edilir.
 2.9. Azərbaycan Respublikası Nazirlər Kabinetinin 2020-ci il 16 yanvar tarixli 11 nömrəli Qərarı ilə təsdiq edilmiş “Əlilliyin qiymətləndirilməsi Qaydası”nın 3.7-ci bəndinə əsasən TSEK-in qəbul etdiyi qərarın dəyişdirilməsi barədə qərar qəbul edildiyi halda əlilliyi olan şəxsin Fərdi proqramına yenidən baxılması məqsədilə TSEK həmin şəxsi dəvət edir. Bununla əlaqədar MEİS üzərindən həmin əlilliyi olan şəxsin əlaqə vasitələrindən birinə (telefon, elektron poçt və ya mobil tətbiqlər vasitəsilə və s.) məlumat göndərilir.[^1]
-2.10. Fərdi proqramla müəyyən edilmiş tədbirlərin effektivliyinin və ya hər hansı əlavə və dəyişikliklərin zəruriliyinin müəyyən olunması məqsədilə əlilliyi olan şəxslərə münasibətdə ildə bir dəfə, 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə münasibətdə isə altı ayda bir dəfə TSEK tərəfindən aidiyyəti üzrə tədbirlərə yenidən baxılır.[^2]
+2.10. Fərdi proqramla müəyyən edilmiş tədbirlərin effektivliyinin və ya hər hansı əlavə və dəyişikliklərin zəruriliyinin müəyyən olunması məqsədilə əlilliyi olan şəxslərə münasibətdə ildə bir dəfə, əlilliyi olan uşaqlara münasibətdə isə altı ayda bir dəfə TSEK tərəfindən aidiyyəti üzrə tədbirlərə yenidən baxılır.[^2]
 2.11. Hazırlanmış Fərdi proqram Nazirliyin “e-sosial” internet portalında əlilliyi olan şəxsin şəxsi kabinetində (bundan sonra – şəxsi kabinet) xüsusi bölmədə əks olunur. Şəxsi kabinetdə əlilliyi olan şəxsin fərdi məlumatları, orqanizmin funksiyalarının pozulması faizi, səbəbi, müddəti, Fərdi proqramın təsdiq olunma tarixi, proqram üzrə keçiriləcək reabilitasiya tədbirləri, onların başlanma və bitmə tarixləri, habelə onların icra vəziyyəti barədə məlumatlar əks olunur.[^3]
 2.12. Əlilliyi olan şəxs və (və ya) onun qanuni nümayəndəsi TSEK tərəfindən müəyyənləşdirilmiş Fərdi proqram üzrə keçiriləcək reabilitasiya tədbirləri ilə razı olmadığı təqdirdə “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq inzibati qaydada və ya məhkəməyə şikayət edə bilər.
 3 Əlilliyi olan şəxslərin Fərdi proqramının həyata keçirilməsi
@@ -35,57 +35,7 @@ QAYDASI
 Müddəti başa çatmış Fərdi proqramın yerinə yetirilməsi barədə hesabat bu Qaydanın 2 nömrəli əlavəsi ilə müəyyən olunmuş məzmunda TSEK tərəfindən tərtib edilir və hesabat dövründən sonrakı ayın 5-dən gec olmayaraq MEİS üzərindən Agentliyə təqdim edilir.
  | “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”na 1 nömrəli əlavə
 Fərdi Reabilitasiya Proqramı
-Əlilliyi olan şəxs barədə məlumatlar:
-1. Soyadı, adı, atasının adı _________________________________________
-2. Doğum tarixi __________________________________________________
-3. Cinsi ______________________
-4. Şəxsiyyəti təsdiq edən sənədin nömrəsi _____________________________
-5. Fərdi identifikasiya nömrəsi (FİN) __________________________________
-6. Yaşayış yeri və ya faktiki yaşayış ünvanı ____________________________
-7. Telefon _______________________
-8. Ailə vəziyyəti ___________________
-9. Ailə tərkibi (say) _________________
-10. Orqanizmin funksiyalarının pozulması faizi[^4] _________________
-11. Əlilliyin səbəbi _________________
-12. Əlillik müddəti _________________
-Əlilliyi olan şəxsə verilən suallar:
-13. Əlilliyi olan şəxsin bacarıqlarına dair:
-13.1. bacardığı və bacarmadığı fəaliyyətlər;
-13.2. nail olmaq istədiyi bacarıqlar;
-13.3 üzləşdiyi problemlər, onların başvermə yerləri və zamanları;
-13.4. 13.3-cü bənddə qeyd olunmuş problemlərin özünəqulluq, sərbəst hərəkətetmə, istiqamət seçmə, ünsiyyət, davranışa nəzarət, öyrənmə və əmək fəaliyyəti bacarıqlarına təsiri;
-13.5. əlavə yaranan problemlər;
-13.6. müyəssərliklə əlaqədar problemlər.
-14. Hərəkət növü: ayağı ilə, təkərli oturacaqla və ya digər reabilitasiya vasitələri ilə.
-15. Mənzil şəraiti barədə məlumatlar (fərdi ev (mənzil), kirayə, valideynləri ilə, sosial xidmət müəssisəsi).
-16. Əlilliyi olan şəxsin gəlirləri (əməkhaqqı, əlilliyə görə əmək pensiyası, əlilliyə görə müavinət, təqaüd, işsizlikdən sığorta ödənişi və digər).
-17. Yaşayış yeri üzrə infrastruktur obyektləri üçün uyğunlaşdırma ehtiyacları:
-17.1. bina üzrə maneələr və uyğunlaşdırma ehtiyacları:
-17.1.1. evin ətrafı;
-17.1.2. avtodayanacaq;
-17.1.3. bina girişi rampaları və kandarlar;
-17.1.4. lift;
-17.1.5. binadaxili pilləkənlər və rampalar;
-17.2. mənzildaxili baryerlər və uyğunlaşdırma ehtiyacları:
-17.2.1. giriş və otaqlar arası qapıların ölçüləri və kandarlar;
-17.2.2. sanitar qovşağı;
-17.2.3. kommunal xidmətlər üzrə mövcud problemlər.
-18. Ətraf mühitin müyəssərliyi ilə bağlı ehtiyacları:
-18.1. ticarət mərkəzi;
-18.2. bank;
-18.3. poçt xidməti;
-18.4. tibb müəssisəsi;
-18.5. təhsil müəssisəsi;
-18.6. mədəniyyət və idman müəssisəsi;
-18.7. istirahət və əyləncə mərkəzləri.
-19. Təhsil üzrə müyəssərlik ehtiyacları.
-20. İş yeri və məşğulluq.
-21. Əlilliyi olan şəxslərin təmsil olunduğu təşkilatlarda üzvlüyü və seçki orqanlarında iştirakı.
-22. Zərərli vərdişlər və asılılıq dərəcəsi: alkoqol, tütün və digər toksik maddələrdən istifadə.
-23. Əlilliyi olan şəxsi müşayiət edən şəxsin soyadı, adı, atasının adı və telefonu _______
-TSEK tərəfindən müəyyənləşdirilir.
-24. Reabilitasiya potensialı (yüksək, orta, aşağı) _______________
-25. Tibbi reabilitasiya tədbirləri:
+Əlilliyi olan şəxs barədə məlumatlar: 1. Soyadı, adı, atasının adı ___________________________________________ 2. Doğum tarixi ____________________________________________________ 3. Cinsi ______________________ 4. Şəxsiyyəti təsdiq edən sənədin nömrəsi _____________________________ 5. Fərdi identifikasiya nömrəsi (FİN) __________________________________ 6. Yaşayış yeri və ya faktiki yaşayış ünvanı ____________________________ 7. Telefon _______________________ 8. Ailə vəziyyəti ___________________ 9. Ailə tərkibi (say) _________________ 10. Orqanizmin funksiyalarının pozulması faizi[^4] _________________ 11. Əlilliyin səbəbi _________________ 12. Əlillik müddəti _________________ Əlilliyi olan şəxsə verilən suallar: 13. Əlilliyi olan şəxsin bacarıqlarına dair: 13.1. bacardığı və bacarmadığı fəaliyyətlər; 13.2. nail olmaq istədiyi bacarıqlar; 13.3 üzləşdiyi problemlər, onların başvermə yerləri və zamanları; 13.4. 13.3-cü bənddə qeyd olunmuş problemlərin özünəqulluq, sərbəst hərəkətetmə, istiqamət seçmə, ünsiyyət, davranışa nəzarət, öyrənmə və əmək fəaliyyəti bacarıqlarına təsiri; 13.5. əlavə yaranan problemlər; 13.6. müyəssərliklə əlaqədar problemlər. 14. Hərəkət növü: ayağı ilə, təkərli oturacaqla və ya digər reabilitasiya vasitələri ilə. 15. Mənzil şəraiti barədə məlumatlar (fərdi ev (mənzil), kirayə, valideynləri ilə, sosial xidmət müəssisəsi). 16. Əlilliyi olan şəxsin gəlirləri (əməkhaqqı, əlilliyə görə əmək pensiyası, əlilliyə görə müavinət, təqaüd, işsizlikdən sığorta ödənişi və digər). 17. Yaşayış yeri üzrə infrastruktur obyektləri üçün uyğunlaşdırma ehtiyacları: 17.1. bina üzrə maneələr və uyğunlaşdırma ehtiyacları: 17.1.1. evin ətrafı; 17.1.2. avtodayanacaq; 17.1.3. bina girişi rampaları və kandarlar; 17.1.4. lift; 17.1.5. binadaxili pilləkənlər və rampalar; 17.2. mənzildaxili baryerlər və uyğunlaşdırma ehtiyacları: 17.2.1. giriş və otaqlar arası qapıların ölçüləri və kandarlar; 17.2.2. sanitar qovşağı; 17.2.3. kommunal xidmətlər üzrə mövcud problemlər. 18. Ətraf mühitin müyəssərliyi ilə bağlı ehtiyacları: 18.1. ticarət mərkəzi; 18.2. bank; 18.3. poçt xidməti; 18.4. tibb müəssisəsi; 18.5. təhsil müəssisəsi; 18.6. mədəniyyət və idman müəssisəsi; 18.7. istirahət və əyləncə mərkəzləri. 19. Təhsil üzrə müyəssərlik ehtiyacları. 20. İş yeri və məşğulluq. 21. Əlilliyi olan şəxslərin təmsil olunduğu təşkilatlarda üzvlüyü və seçki orqanlarında iştirakı. 22. Zərərli vərdişlər və asılılıq dərəcəsi: alkoqol, tütün və digər toksik maddələrdən istifadə. 23. Əlilliyi olan şəxsi müşayiət edən şəxsin soyadı, adı, atasının adı və telefonu _______ TSEK tərəfindən müəyyənləşdirilir. 24. Reabilitasiya potensialı (yüksək, orta, aşağı) _______________ 25. Tibbi reabilitasiya tədbirləri:
 Tibbi reabilitasiya tədbirlərinin adı | Tədbirlərin həyata keçirilmə müddəti | İcraçı (dövlət tibb müəssisələri, Nazirliyin tabeliyində olan reabilitasiya müəssisələri, digər dövlət reabilitasiya müəssisələri, Nazirliyin tabeliyində Sosial Xidmətlər Agentliyi) | Yerinə yetirilmə və ya yetirilməmə barədə qeyd (səbəb göstərilməklə)
 İxtisaslaşmış müalicə
 Bərpa müalicəsi
@@ -108,7 +58,7 @@ Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı | Tədbirlərin həyata ke
 Əsas təhsil bacarıqlarının (sayma, yazma, oxumaq) bərpasına dair xüsusi tədris vəsaitlərindən və metodlarından istifadə etməklə korreksiya aparılması
 İbtidai bacarıqların (peşə, sosial, məişət) formalaşdırılması (bərpası), o cümlədən məişət şəraitində elementar hərəkətləri yerinə yetirmək istiqamətində təlimlərin aparılması
 Sosial ünsiyyətin və mənimsəmə vərdişlərinin öyrədilməsi
-18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə özünəxidmət vərdişlərinin öyrədilməsinə dair valideynlərə təlimlərin təşkili[^5]
+əlilliyi olan uşaqlara özünəxidmət vərdişlərinin öyrədilməsinə dair valideynlərə təlimlərin təşkili[^5]
 Loqopedik korreksiyanın aparılması
 Surdopedaqoji yardım göstərilməsi
 Psixodiaqnostik dəyərləndirmə
@@ -131,54 +81,35 @@ Qeyd. 25-29-cu bəndlərdə qeyd olunmuş cədvəllərdə “Tədbirlərin həya
 Fərdi proqram tərtib olunub: ilk dəfə, təkrar, _________ müddətə
 Fərdi proqramın hazırlanma tarixi _________________
 Fərdi proqramın növbəti baxılma tarixi ______________
-Fərdi reabilitasiya proqramının məzmunu ilə razıyam __________________________
+Fərdi reabilitasiya proqramının məzmunu ilə razıyam ___________________________
  | (əlilliyi olan şəxsin (və ya onun qanuni nümayəndəsinin) imzası)
-Tibbi-sosial ekspert komissiyasının sədri __________________________________
+Tibbi-sosial ekspert komissiyasının sədri _____________________________________
  | (sədrin imzası və möhür)
-Tibbi-sosial ekspert komissiyasının üzvü __________________________________
+Tibbi-sosial ekspert komissiyasının üzvü ____________________________________
  | (imzası)
-Tibbi-sosial ekspert komissiyasının üzvü __________________________________
+Tibbi-sosial ekspert komissiyasının üzvü ___________________________________
  | (imzası)
  | “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”na 2 nömrəli əlavə
 Fərdi Reabilitasiya Proqramının yerinə yetirilməsi barədə hesabat
-1. Tibbi reabilitasiya tədbirlərinin nəticələrinin qiymətləndirilməsi:
-1.1. itirilmiş funksiyanın bərpasına nail olunmuşdur (tam, qismən);
-1.2. müsbət nəticələr müşahidə olunmur.
-2. Peşə-əmək reabilitasiya tədbirlərinin nəticələrinin qiymətləndirilməsi:
-2.1. əvvəlki iş yerinə uyğunlaşdırma;
-2.2. əmək şəraitini dəyişməklə əvvəlki iş yerinə uyğunlaşma;
-2.3. yeni peşə (ixtisas) alması;
-2.4. uyğun iş yerinin seçimi;
-2.5. məşğulluğun dayanıqlılığının müşahidəsi;
-2.6. müsbət nəticələr müşahidə olunmur.
-3. Psixoloji-pedaqoji reabilitasiya tədbirlərinin nəticələrinin qiymətləndirilməsi:
-3.1. ünsiyyət bacarığının bərpası;
-3.2. öz davranışına nəzarətetmə bacarığı;
-3.3. hər hansı ixtisasa yiyələnməsi;
-3.4. peşə istehsalat uyğunlaşmasına nailolma;
-3.5. iş yerinə və peşəsinə bağlanma.
-4. Sosial bacarıqların inkişafı üzrə tədbirlərin nəticələrinin qiymətləndirilməsi:
-4.1. özünəxidmət bacarıqlarının əldə edilməsi (tam, qismən);
-4.2. məişət fəaliyyəti bacarıqlarının bərpası (tam, qismən);
-4.3. yaşayış şəraitinin və ətraf mühitin uyğunlaşdırılması;
-4.4. sosial statusun bərpa edilməsi;
-4.5. müsbət nəticələr müşahidə olunmur.
+1. Tibbi reabilitasiya tədbirlərinin nəticələrinin qiymətləndirilməsi: 1.1. itirilmiş funksiyanın bərpasına nail olunmuşdur (tam, qismən); 1.2. müsbət nəticələr müşahidə olunmur. 2. Peşə-əmək reabilitasiya tədbirlərinin nəticələrinin qiymətləndirilməsi: 2.1. əvvəlki iş yerinə uyğunlaşdırma; 2.2. əmək şəraitini dəyişməklə əvvəlki iş yerinə uyğunlaşma; 2.3. yeni peşə (ixtisas) alması; 2.4. uyğun iş yerinin seçimi; 2.5. məşğulluğun dayanıqlılığının müşahidəsi; 2.6. müsbət nəticələr müşahidə olunmur. 3. Psixoloji-pedaqoji reabilitasiya tədbirlərinin nəticələrinin qiymətləndirilməsi: 3.1. ünsiyyət bacarığının bərpası; 3.2. öz davranışına nəzarətetmə bacarığı; 3.3. hər hansı ixtisasa yiyələnməsi; 3.4. peşə istehsalat uyğunlaşmasına nailolma; 3.5. iş yerinə və peşəsinə bağlanma. 4. Sosial bacarıqların inkişafı üzrə tədbirlərin nəticələrinin qiymətləndirilməsi: 4.1. özünəxidmət bacarıqlarının əldə edilməsi (tam, qismən); 4.2. məişət fəaliyyəti bacarıqlarının bərpası (tam, qismən); 4.3. yaşayış şəraitinin və ətraf mühitin uyğunlaşdırılması; 4.4. sosial statusun bərpa edilməsi; 4.5. müsbət nəticələr müşahidə olunmur.
 Hazırlanma tarixi “_____”___________ 20___il
-Tibbi-sosial ekspert komissiyasının sədri ________________________________________
+Tibbi-sosial ekspert komissiyasının sədri ______________________________________
  |  | (sədrin imzası və möhür)
-Tibbi-sosial ekspert komissiyasının üzvü ________________________________________
+Tibbi-sosial ekspert komissiyasının üzvü ______________________________________
  |  | (imzası)
-Tibbi-sosial ekspert komissiyasının üzvü ________________________________________
+Tibbi-sosial ekspert komissiyasının üzvü ______________________________________
  |  | (imzası)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 7 iyun 2021-ci il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 9 iyun 2021-ci il, № 118, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 6, IV kitab, maddə 670)
 2. 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 26 dekabr 2021-ci il, № 282, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 12, maddə 1532) (2022-ci il iyulun 1-dən qüvvəyə minir)
+3. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 iyun 2021-ci il tarixli 164 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”nın 2.9-cu bəndi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     2.9. Aparılmış araşdırmalar nəticəsində və ya əlilliyin əsassız müəyyən olunması ilə bağlı hüquqi və fiziki şəxslərdən daxil olmuş müraciətlərlə əlaqədar əlilliyi olan şəxsin Fərdi proqramına yenidən baxılması zərurəti yarandıqda TSEK həmin şəxsi dəvət edir. Bununla əlaqədar MEİS üzərindən həmin əlilliyi olan şəxsin əlaqə vasitələrindən birinə (telefon, elektron poçt və ya mobil tətbiqlər vasitəsilə və s.) məlumat göndərilir.
 [^2]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”nın 2.10-cu bənddə “sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
+    17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”nın 2.10-cu bəndində və həmin Qaydaya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 27-ci bəndinin cədvəlinin “Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı” sütununun dördüncü sətrində “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri “əlilliyi olan uşaqlara” sözləri ilə əvəz edilmişdir.
 [^3]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qaydası”nın 2.11-ci bəndin ikinci cümləsində “əlillik dərəcəsi, əlilliyin səbəbi” sözləri “orqanizmin funksiyalarının pozulması faizi, səbəbi” sözləri ilə əvəz edilmişdir.
 [^4]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 10-cu bənddə “Əlillik dərəcəsi” sözləri “Orqanizmin funksiyalarının pozulması faizi” sözləri ilə əvəz edilmişdir.
 [^5]: 23 dekabr 2021-ci il tarixli 408 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Fərdi Reabilitasiya Proqramının hazırlanması, təsdiq edilməsi və həyata keçirilməsi Qayda”ya 1 nömrəli əlavə - “Fərdi Reabilitasiya Proqramı”nın 27-ci bəndin cədvəlinin “Psixoloji-pedaqoji reabilitasiya tədbirlərinin adı” sütununun dördüncü sətrində “Sağlamlıq imkanları məhdud 18 yaşınadək uşaqlara” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri ilə əvəz edilmişdir.
