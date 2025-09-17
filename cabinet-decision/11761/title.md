@@ -1,0 +1,39 @@
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına əlavələr və dəyişikliklər edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2005-ci il 28 dekabr tarixli 345 nömrəli Fərmanının 1.2-ci bəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına edilən əlavələr və dəyişikliklər təsdiq edilsin (əlavə olunur).
+2. Bu qərar Azərbaycan Respublikasının İnzibati Prosessual Məcəlləsi ilə eyni gündə qüvvəyə minir. [^1]
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
+Bakı şəhəri, 22 may 2006-cı il
+№ 129
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 22 may tarixli 129 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına edilən
+ƏLAVƏLƏR və DƏYİŞİKLİKLƏR
+1. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 10 iyul tarixli 75 nömrəli qərarı ilə təsdiq edilmiş “Karantin obyektlərinin yayılmasının qarşısını almaq üçün profilaktik və ləğvedici tədbirlərin aparılması nəticəsində məhv edilən toxumlara və toxumluq əkinlərinə çəkilən xərclərin dövlət tərəfindən kompensasiya edilməsinin Qaydası”nın 8-ci bəndində “mövcud qanunvericiliyə uyğun şikayət ilə aidiyyəti məhkəməyə müraciət” sözləri “inzibati qaydada və ya məhkəmə qaydasında şikayət” sözləri ilə əvəz edilsin.
+2.(Qüvvədən düşüb)[^2]
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 29 may tarixli 120 nömrəli qərarı ilə təsdiq edilmiş “Antiinhisar qanunvericiliyinin pozulması haqqında işlərə baxılması Qaydaları”nın 4.1-ci bəndinin birinci abzasında “məhkəmə orqanlarına” sözləri “inzibati qaydada və ya məhkəmə qaydasında” sözləri ilə əvəz edilsin.
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarı ilə təsdiq edilmiş “Mexaniki nəqliyyat vasitələrinin və onların qoşqularının müəyyən edilmiş qaydada dövlət qeydiyyatından keçirilməsi və dövlət qeydiyyatı üzrə uçota alınması haqqında Əsasnamə”nin 16-cı bəndində “imtina olunmasından” sözlərindən sonra “inzibati qaydada və ya” sözləri əlavə edilsin.
+5. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 mart tarixli 39 nömrəli qərarı ilə təsdiq edilmiş “Nəqliyyat vasitəsinin özgəninkiləşdirilməsi və girov qoyulması Qaydası”nın 6.2-ci bəndində “müəyyən olunmuş qaydada” sözləri “inzibati qaydada və ya” sözləri ilə əvəz edilsin.
+6. Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 8 noyabr tarixli 174 nömrəli qərarı ilə təsdiq edilmiş “Meşə fondu torpaqlarının geri alınması ilə əlaqədar meşə istifadəçilərinə dəyən ziyanın ödənilməsi Qaydası”nın 6-cı bəndində “mövcud qanunvericiliyə uyğun qaydada” sözləri “inzibati qaydada və ya” sözləri ilə əvəz edilsin.
+7. Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 6 dekabr tarixli 214 nömrəli qərarı ilə təsdiq edilmiş “Əcnəbinin Azərbaycan Respublikası ərazisində haqqı ödənilən əmək fəaliyyətini həyata keçirməsi üçün fərdi icazənin verilməsi Qaydaları”nın 6.2-ci bəndində “müəyyən olunmuş qaydada” sözləri “inzibati qaydada və ya” sözləri ilə əvəz edilsin.
+8. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 2 fevral tarixli 32 nömrəli qərarı ilə təsdiq edilmiş “Dövlət əmlakının özəlləşdirilməsində iştirak etmək üçün təqdim edilməli sənədlərin siyahısı və qaydaları”nın 3-cü bəndində “Azərbaycan Respublikasının qanunvericiliyi ilə müəyyən edilmiş qaydada” sözləri “inzibati qaydada və ya” sözləri ilə əvəz edilsin.
+9. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 1 mart tarixli 52 nömrəli qərarı ilə təsdiq edilmiş “Vətəndaşlıq vəziyyəti aktlarının qeydində dəyişiklik, bərpa və ləğv qaydalarını müəyyən edən Əsas Müddəalar”ın 12-ci bəndində “imtina etməsindən” sözlərindən sonra “inzibati qaydada və ya” sözləri əlavə edilsin.
+10. Azərbaycan Respublikası Nazirlər Kabinetinin 2001-ci il 25 dekabr tarixli 201 nömrəli qərarı ilə təsdiq edilmiş “Təbii inhisar subyektləri tərəfindən dövlət nəzarətində olan hərəkətlərlə bağlı razılıq almaq üçün müraciətə baxılma və bununla əlaqədar müvafiq sənəd və məlumatın təqdim olunması Qaydası”nın 5.3-cü bəndində “müraciət edən” sözlərindən sonra “inzibati qaydada və ya” sözləri əlavə edilsin.[^3]
+11. Azərbaycan Respublikası Nazirlər Kabinetinin 2003-cü il 22 avqust tarixli 111 nömrəli qərarı ilə təsdiq edilmiş “Hidrotexniki qurğuların təhlükəsizlik bəyannaməsinin ekspertizasının layihə mərhələsi də daxil olmaqla keçirilmə Qaydaları”nın 2.6-cı bəndində “qəbul olunduğu gündən iki ay” sözləri “daxil olduğu gündən bir ay” sözləri ilə əvəz edilsin.
+12. Azərbaycan Respublikası Nazirlər Kabinetinin 2005-ci il 16 avqust tarixli 154 nömrəli qərarı ilə təsdiq edilmiş “Yeyinti məhsullarının keyfiyyətinin və təhlükəsizliyinin təmin edilməsi sahəsində standartlara və tələblərə əməl olunmasına dövlət nəzarətinin həyata keçirilməsi Qaydaları”nın 18-ci bəndinin üçüncü abzasında “müəyyən olunmuş qaydada” sözləri “inzibati qaydada və ya” sözləri ilə əvəz edilsin.[^4]
+13. Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 6 yanvar tarixli 3 nömrəli qərarı ilə təsdiq edilmiş “Azərbaycan Respublikasının sərhədyanı ərazilərində, o cümlədən sərhəd çaylarında, Xəzər dənizinin (gölünün) Azərbaycan hissəsində telekommunikasiya vasitələrinin və qurğularının tikintisi, istismarı və qəza-bərpa işlərinin aparılması Qaydaları”nın 1.15-ci bəndinin c) yarımbəndində “qanunvericiliyə uyğun olaraq” sözləri “inzibati qaydada və ya” sözləri ilə əvəz edilsin.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 13 yanvar 2007-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 1, maddə 48)
+2. 22 yanvar 2007-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2007-ci il, № 1, maddə 54)
+3. 24 dekabr 2024-cü il tarixli 537 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 26 dekabr 2024-cü il, “Xalq” qəzeti, 29 dekabr 2024-cü il, № 289, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1442)
+4. 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 868)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 13 yanvar 2007-ci il tarixli 4 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 2006-cı il 22 may tarixli 129 nömrəli qərarının 2-ci bəndi yeni redaksiyada verilmişdir.
+    Əvvəlki redaksiyada deyilirdi:
+    2. Bu qərar 2007-ci il yanvarın 1-dən qüvvəyə minir.
+[^2]: 22 yanvar 2007-ci il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndi qüvvədən düşmüşdür.
+    Əvvəlki redaksiyada deyilirdi:
+    2. Azərbaycan Respublikası Nazirlər Kabinetinin 1997-ci il 20 oktyabr tarixli 120 nömrəli qərarı ilə təsdiq edilmiş “Pestisidlərin və aqrokimyəvi maddələrin dövlət sınağı barədə Təlimat”ın 10-cu bəndində “mövcud qanunvericiliyə uyğun şikayət ilə aidiyyəti məhkəməyə müraciət” sözləri “inzibati qaydada və ya məhkəmə qaydasında şikayət” sözləri ilə əvəz edilsin.
+[^3]: 24 dekabr 2024-cü il tarixli 537 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 10-cu bənd ləğv edilmişdir.
+[^4]: 16 sentyabr 2025-ci il tarixli 268 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə əlavənin 12-ci hissəsi ləğv edilmişdir.
