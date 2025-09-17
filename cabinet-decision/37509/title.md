@@ -6,9 +6,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 21 dekabr 2017-ci il
 № 584
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 21 dekabr tarixli 584 nömrəli qərarı ilə təsdiq edilmişdir. [^1]
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2024-cü il 20 may tarixli 265 nömrəli Qərarı ilə yeni redaksiyada verilmişdir.
-Baza maliyyələşdirilməsinin subyektləri olan elmimüəssisə və təşkilatların[^2]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 21 dekabr tarixli 584 nömrəli qərarı ilə təsdiq edilmişdir.[^1]
+Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların[^2]
 SİYAHISI
 1. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi üzrə:
 1.1. Azərbaycan Respublikasının Təhsil İnstitutu;
@@ -92,7 +91,7 @@ Gəncə bölməsi:
 4.3. Baytarlıq Elmi-Tədqiqat İnstitutu;
 4.4. Bitki Mühafizə və Texniki Bitkilər Elmi-Tədqiqat İnstitutu;
 4.5. Əkinçilik Elmi-Tədqiqat İnstitutu;
-4.6. Heyvandarlıq Elmi-Tədqiqat İnstitutu;
+4.6. Heyvandarlıq və Balıqçılıq Elmi-Tədqiqat İnstitutu;[^5]
 4.7. Meyvəçilik və Çayçılıq Elmi-Tədqiqat İnstitutu;
 4.8. Üzümçülük və Şərabçılıq Elmi-Tədqiqat İnstitutu.
 5. Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi üzrə:
@@ -124,8 +123,9 @@ Gəncə bölməsi:
 9. 9 mart 2023-cü il tarixli 84 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 11 mart 2023-cü il, “Xalq” qəzeti, 15 mart 2023-cü il, № 57, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 434)
 10. 17 mart 2023-cü il tarixli 88 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 18 mart 2023-cü il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 3, maddə 438)
 11. 20 may 2024-cü il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 may 2024-cü il, “Azərbaycan” qəzeti, 22 may 2024-cü il, № 106, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 5, II kitab, maddə 602)
-12. 18 iyun 2025-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2025-ci il, “Xalq” qəzeti, 24 iyun 2025-ci il, № 128)
-13. 30 iyun 2025-ci il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2025-ci il, “Xalq” qəzeti, 03 iyul 2025-ci il, № 133)
+12. 18 iyun 2025-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 iyun 2025-ci il, “Xalq” qəzeti, 24 iyun 2025-ci il, № 128, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 597)
+13. 30 iyun 2025-ci il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 30 iyun 2025-ci il, “Xalq” qəzeti, 03 iyul 2025-ci il, № 133, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 6, maddə 602)
+14. 16 sentyabr 2025-ci il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 866)
 15. 5 oktyabr 2026-cı il tarixli 324 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 oktyabr 2026-cı il, “Azərbaycan” qəzeti, 7 oktyabr 2026-cı il, № 183) (Bu Qərar “Bir sıra dövlət qurumlarının fəaliyyətinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2026-cı il 20 fevral tarixli 599 nömrəli Fərmanının 1-ci və 2-ci hissələrinə əsasən yaradılan müvafiq büdcə təşkilatlarının əsasnamələri (nizamnamələri), strukturu və əməyin ödənilməsi sistemi müəyyən edildiyi gündən qüvvəyə minir.)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
@@ -323,3 +323,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     14.9. Elmi-Tədqiqat Ağ Ciyər Xəstəlikləri İnstitutu.
 [^3]: 30 iyun 2025-ci il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın “2. Azərbaycan Milli Elmlər Akademiyası üzrə” hissəsinə yeni məzmunda 2.9-1-ci bənd əlavə edilmişdir.
 [^4]: 18 iyun 2025-ci il tarixli 181 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 2.10-cu bəndi ləğv edilmişdir.
+[^5]: 16 sentyabr 2025-ci il tarixli 266 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Baza maliyyələşdirilməsinin subyektləri olan elmi müəssisə və təşkilatların Siyahısı”nın 4.6-cı bəndinə “Heyvandarlıq” sözündən sonra “və Balıqçılıq” sözləri əlavə edilmişdir.
