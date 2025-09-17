@@ -1,28 +1,25 @@
 Müstəqil Dövlətlər Birliyinə daxil olan ölkələrin sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafı haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-İstehsalatın ixtisaslaşması Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında mövcud olan və yeni yaradılan qarşılıqlı texnoloji və kooperasiya əlaqələrinin saxlanmasının və inkişafının mühüm şərtlərindən biri olduğu üçün həmin dövlətlərin və Azərbaycan Respublikasının sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafına əlverişli şərait yaradılması, eləcə də MDB hökumət başçıları şurasının müvafiq olaraq, 1993-cü il 23 dekabr tarixində Aşqabad şəhərində və 1994-cü il 15 aprel tarixində Moskva şəhərində keçirilmiş iclaslarında imzalanmış "Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafının dəstəklənməsi mexanizmi və ümumi şərtləri haqqında Saziş"də, həmin Sazişin icra mexanizminə dair Protokolda və MDB ölkələrinin parlamentləri tərəfindən təsdiq edilənə qədər göstərilən sazişin müvəqqəti tətbiq olunmasına dair qərarda Azərbaycan Respublikasının qəbul etdiyi öhdəliklərin yerinə yetirilməsi məqsədilə, Azərbaycan Respublikası Nazirlər Kabineti qərara alır:
-1. "Azərbaycan Respublikasının və Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) və həmin məhsulların Azərbaycan Respublikasının Gömrük sərhəddindən keçməsi qaydaları haqqında" Əsasnamə təsdiq edilsin (əlavə olunur).
+İstehsalatın ixtisaslaşması Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında mövcud olan və yeni yaradılan qarşılıqlı texnoloji və kooperasiya əlaqələrinin saxlanmasının və inkişafının mühüm şərtlərindən biri olduğu üçün həmin dövlətlərin və Azərbaycan Respublikasının sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafına əlverişli şərait yaradılması, eləcə də MDB hökumət başçıları şurasının müvafiq olaraq, 1993-cü il 23 dekabr tarixində Aşqabad şəhərində və 1994-cü il 15 aprel tarixində Moskva şəhərində keçirilmiş iclaslarında imzalanmış “Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafının dəstəklənməsi mexanizmi və ümumi şərtləri haqqında Saziş”də, həmin Sazişin icra mexanizminə dair Protokolda və MDB ölkələrinin parlamentləri tərəfindən təsdiq edilənə qədər göstərilən sazişin müvəqqəti tətbiq olunmasına dair qərarda Azərbaycan Respublikasının qəbul etdiyi öhdəliklərin yerinə yetirilməsi məqsədilə, Azərbaycan Respublikası Nazirlər Kabineti qərara alır:
+1. “Azərbaycan Respublikasının və Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) və həmin məhsulların Azərbaycan Respublikasının Gömrük sərhəddindən keçməsi qaydaları haqqında” Əsasnamə təsdiq edilsin (əlavə olunur).
 2. 1993-cü il 23 dekabr tarixli Sazişin iştirakçısı olan dövlətlərin müəssisələri, təşkilatları və sahələri arasında istehsalat kooperasiyasının və ixtisaslaşmanın qorunub saxlanması və inkişafına dair sahə və sahələrarası sazişləri bağlayan və icrasını təmin edən Azərbaycan Respublikası nazirlik, komitə, şirkət, konsern, birlik və təşkilatlarının siyahısı təsdiq edilsin (əlavə olunur).
 3. İstehsalat kooperasiyası üzrə məhsul göndərilməsinə dair sahələrarası Sazişin nümunəvi layihəsi bəyənilsin (əlavə olunur).
 4. Azərbaycan Respublikasının nazirlik, komitə, şirkət, konsern, birlik, baş idarə və müəssisələri:
 1993-cü il 23 dekabr tarixli Sazişin iştirakçısı olan dövlətlərin müəssisələri, təşkilatları və sahələri arasında istehsalat kooperasiyasının və ixtisaslaşmanın qorunub saxlanması, inkişafı üzrə, sahə və sahələrarası sazişlərin bağlanması və yerinə yetirilməsinə dair müvafiq tədbirlər görsünlər;
 Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri ilə bağlanan sahə və sahələrarası sazişlər əsasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) zamanı dünya bazarı qiymətlərini nəzərə alsınlar;
-"Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafının dəstəklənməsi mexanizmi və ümumi şərtləri haqqında" Sazişə əsasən göndərilən məhsullardan və göstərilən xidmətlərdən gömrük rüsumu, vergisi və aksiz dərəcəsi tutulmasın;
+“Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafının dəstəklənməsi mexanizmi və ümumi şərtləri haqqında” Sazişə əsasən göndərilən məhsullardan və göstərilən xidmətlərdən gömrük rüsumu, vergisi və aksiz dərəcəsi tutulmasın;
 istehsalat kooperasiyası üzrə bağlanan sahələrarası sazişlərin surətini, sazişlər əsasında məhsul göndərilməsinə (və ya alınmasına) dair təsərrüfat müqavilələri bağlamış müəssisələrin və eləcə də həmin müqavilələr üzrə göndəriləcək məhsulların siyahısını İqtisadiyyat Nazirliyinə, Xarici İqtisadi Əlaqələr Nazirliyinə, Dövlət Statistika Komitəsinə və Dövlət Gömrük Komitəsinə təqdim etsinlər.
 5. İqtisadiyyat Nazirliyi və Xarici İqtisadi Əlaqələr Nazirliyi sazişləri təhlil etsinlər və Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin və Azərbaycan Respublikasının sahə və müəssisələri arasında istehsalat kooperasiyasının inkişaf etdirilməsi mexanizminin təkmilləşdirilməsinə dair təkliflərini müntəzəm olaraq Nazirlər Kabinetinə təqdim etsinlər.
 6. Dövlət Statistika Komitəsi və Dövlət Gömrük Komitəsi kooperasiya üzrə göndərilən məhsulların və göstərilən xidmətlərin qeydiyyatının aparılmasını təmin etsinlər.
 7. Bu qərarın icrasına nəzarət Azərbaycan Respublikası Nazirlər Kabineti İşlər İdarəsinin müvafiq şöbələrinə tapşırılsın.
-Baş nazir
-F. QULİYEV.
+Baş nazir F. QULİYEV.
 Bakı şəhəri, 20 noyabr 1995-ci il
 № 251
-Azərbaycan Respublikası Nazirlər Kabinetinin
-1995-ci il 20 noyabr tarixli 251 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR.
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 20 noyabr tarixli 251 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
 Azərbaycan Respublikasının Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) və həmin məhsulların Azərbaycan Respublikasının Gömrük sərhəddindən keçməsi qaydaları haqqında
-Əsasnamə
+ƏSASNAMƏ
 1. Bu Əsasnamə mülkiyyət formasından asılı olmayaraq, Azərbaycan Respublikasının müəssisələri ilə MDB-nin iştirakçı dövlətlərinin müəssisələri arasında bağlanan sahə və sahələrarası sazişlər əsasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) və onların Azərbaycan Respublikasının Gömrük sərhəddindən keçməsi qaydalarını müəyyən edir.
-2. Əsasnamə MDB Hökumət başçıları şurasının iclaslarında 1993-cü il 23 dekabr tarixində Aşqabad şəhərində "Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafının dəstəklənməsi mexanizmi və ümumi şərtləri haqqında Saziş"i və 1994-cü il 15 aprel tarixində Moskva şəhərində bu Sazişin icra mexanizmi haqqında Protokolu imzalamış və kooperasiya üzrə məhsul göndərilməsi qaydaları və məhsulların gömrük tərtibatı barədə eyniləşdirilmiş normativ sənədlər qəbul etmiş və onları öz fəaliyyətində istifadə edən dövlətlər arasında və eləcə də Azərbaycan Respublikası Höküməti ilə MDB və Baltikayanı ölkələrin hökumətləri arasında imzalanan istehsalat kooperasiyası haqqında ikitərəfli sazişlərə tətbiq edilir.[^1]
+2. Əsasnamə MDB Hökumət başçıları şurasının iclaslarında 1993-cü il 23 dekabr tarixində Aşqabad şəhərində "Müstəqil Dövlətlər Birliyi iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyasının inkişafının dəstəklənməsi mexanizmi və ümumi şərtləri haqqında Saziş"i və 1994-cü il 15 aprel tarixində Moskva şəhərində bu Sazişin icra mexanizmi haqqında Protokolu imzalamış və kooperasiya üzrə məhsul göndərilməsi qaydaları və məhsulların gömrük tərtibatı barədə eyniləşdirilmiş normativ sənədlər qəbul etmiş və onları öz fəaliyyətində istifadə edən dövlətlər arasında və eləcə də Azərbaycan Respublikası Hökuməti ilə MDB və Baltikayanı ölkələrin hökumətləri arasında imzalanan istehsalat kooperasiyası haqqında ikitərəfli sazişlərə tətbiq edilir.[^1]
 Kooperasiya üzrə məhsul göndərilməsi qaydaları və məhsulların gömrük tərtibatı barədə eyniləşdirilmiş normativ sənədlər qəbul etmiş və onları öz fəaliyyətində istifadə edən dövlətlərin siyahısını Azərbaycan Respublikasının Nazirlər Kabineti müvafiq qaydada müəyyən edir.
 3. Əsasnamədə işlədilən anlayışlar aşağıdakı mənaları verir:
 kooperasiya üzrə məhsul göndərilməsi dedikdə — sahə və sahələrarası sazişlər üzrə qarşılıqlı texnoloji əlaqəli istehsalatlarda, eləcə də birgə son məhsul hazırlanması üçün vacib olan xammal, material, qovşaq, detal, ehtiyat hissələri, pəstah, yarımfabrikatlar, komplektləşdirici hissələr və digər məmulatların göndərilməsi;
@@ -63,38 +60,36 @@ Hesabatlar müvəkkil şəxslər və sahələrarası sazişi imzalamış müvafi
 23. Sahələrarası Saziş əsasında keçirilən malların ümumi uçotu bu Əsasnamənin 3 nömrəli əlavəsində göstərilən cədvəl üzrə, yük gömrük bəyannaməsi əsasında Azərbaycan Respublikası Dövlət Gömrük Komitəsi tərəfindən aparılır.
 Azərbaycan Respublikasının və MDB-nin iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) və həmin məhsulların Azərbaycan Respublikasının Gömrük sərhəddindən keçməsi qaydaları haqqında Əsasnaməyə 1 №-li Əlavə
 "___"____________199__il tarixli ___№-li sahələrarası Saziş üzrə ixrac edilən malların 1 №-li Siyahısı Müvəkkil şəxsin adı _____________________ Ərazi Gömrük idarəsi ____________________
-Sıra № -si | Mal göndərən təşkilat | Mal alan təşkilat | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Miqdarı | Müqavilə
+Sıra №-si | Mal göndərən təşkilat | Mal alan təşkilat | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Miqdarı | Müqavilə
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 "___"____________199__il tarixli ___№-li sahələrarası Saziş üzrə ixrac edilən malların 2 №-li Siyahısı Müvəkkil şəxsin adı _____________________ Ərazi Gömrük idarəsi _____________________
-Sıra № -si | Mal göndərən təşkilat | Mal alan təşkilat | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Miqdarı | Müqavilə
+Sıra №-si | Mal göndərən təşkilat | Mal alan təşkilat | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Miqdarı | Müqavilə
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 Azərbaycan Respublikasının və MDB-nin iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) və həmin məhsulların Azərbaycan Respublikasının Gömrük sərhəddindən keçməsi qaydaları haqqında Əsasnaməyə 2 № -li Əlavə
 İstehsalat kooperasiyası haqqında sazişlərə müvafiq olaraq ___-dən ___-dək olan müddətdə göndərilən (gətirilən) mallar haqqında Arayış "___"____________199__il tarixli ___№-li Saziş Müvəkkil şəxsin adı ____________________
-Sıra № -si | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Siyahılar üzrə göndərilən (gətirilən) malların miqdarı (DGK-də qeydiy- yatdan keçmiş siyahılar üzrə) | Siyahılar üzrə faktiki göndəril- miş (gətirilmiş) malların miqdarı (DGK üzrə) | % | Əlavə
+Sıra № -si | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Siyahılar üzrə göndərilən (gətirilən) malların miqdarı (DGK-də qeydiyyatdan keçmiş siyahılar üzrə) | Siyahılar üzrə faktiki göndərilmiş (gətirilmiş) malların miqdarı (DGK üzrə) | % | Əlavə
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8
 Azərbaycan Respublikasının və MDB-nin iştirakçı dövlətlərinin sahə və müəssisələri arasında istehsalat kooperasiyası üzrə məhsul göndərilməsi (xidmət göstərilməsi) və həmin məhsulların Azərbaycan Respublikasının Gömrük sərhəddindən keçməsi qaydaları haqqında Əsasnaməyə 3 №-li Əlavə
 İstehsalat kooperasiyası haqqında sazişlərə müvafiq olaraq ____-dən ____-dək olan müddətdə göndərilən (gətirilən) mallar haqqında Arayış
-Sıra № -si | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Faktiki göndərilmiş (gətirilmiş) malların miqdarı (DGK üzrə)
+Sıra №-si | XİF ƏVT* üzrə malın adı | XİF ƏVT üzrə kodu | XİF ƏVT üzrə ölçü vahidi | Faktiki göndərilmiş (gətirilmiş) malların miqdarı (DGK üzrə)
 1 | 2 | 3 | 4 | 5
-Azərbaycan Respublikası Nazirlər Kabinetinin
-1995-ci il 20 noyabr tarixli 251 nömrəli qərarı ilə
-TƏSDİQ EDİLMİŞDİR.
-Azərbaycan Respublikası tərəfindən Müstəqil Dövlətlər Birliyinin iştirakçısı olan dövlətlərin müəssisələri və təşkilatları ilə istehsal kooperasiyasının və ixtisaslaşmanın qorunub saxlanması və inkişafına dair sahə və sahələrarası sazişləri bağlayan və icrasını təmin edən nazirlik, komitə, şirkət, konsern, birlik və təşkilatların
-Siyahısı
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 20 noyabr tarixli 251 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
+Azərbaycan Respublikası tərəfindən Müstəqil Dövlətlər Birliyinin iştirakçısı olan dövlətlərin müəssisələri və təşkilatları ilə istehsalat kooperasiyasının və ixtisaslaşmanın qorunub saxlanması və inkişafına dair sahə və sahələrarası sazişləri bağlayan və icrasını təmin edən nazirlik, komitə, şirkət, konsern, birlik və təşkilatların
+SİYAHISI
 Kənd Təsərrüfatı Nazirliyi — kənd təsərrüfatı müəssisələri üzrə;
 Rabitə Nazirliyi — rabitə müəssisələri üzrə;
 Ticarət Nazirliyi — ticarət təşkilatları üzrə;
 Dövlət Tikinti və Arxitektura Komitəsi — tikinti sənayesi müəssisələri üzrə;
 Dövlət Xüsusi Maşınqayırma və Konversiya Komitəsi — xüsusi maşınqayırma müəssisələri üzrə;
 Dövlət Neft Şirkəti — neft məhsullarının emalı müəssisələri üzrə;
-"Azərikimya" Dövlət Şirkəti — kimya müəssisələri üzrə;[^4]
-"Metallurgiya" Dövlət Şirkəti — metallurgiya müəssisələri üzrə;
-"Azərenerji" Dövlət Şirkəti — energetika müəssisələri üzrə;
-"Azərneftkimyamaş" Dövlət Şirkəti, "Bakı kondisionerləri" EİB, "Azərelektromaş" EİB, "Azərelektroterm" EİB, "Azərelektroişıq" İB, "Çinar" İB, "Azəryolmaş" İB, "Azərdəzgahsənaye" İB və Bakı avtomobillər zavodu — maşınqayırma müəssisələri kompleksi üzrə;
-"Azərbalıq" Dövlət Konserni — balıqçılıq təsərrüfatları üzrə;
-"Xalq üçün mallar" Dövlət Konserni — yüngül sənaye müəssisələri üzrə;
+“Azərikimya” Dövlət Şirkəti — kimya müəssisələri üzrə;[^4]
+“Metallurgiya” Dövlət Şirkəti — metallurgiya müəssisələri üzrə;
+“Azərenerji” Dövlət Şirkəti — energetika müəssisələri üzrə;
+“Azərneftkimyamaş” Dövlət Şirkəti, “Bakı kondisionerləri” EİB, “Azərelektromaş” EİB, “Azərelektroterm” EİB, “Azərelektroişıq” İB, “Çinar” İB, “Azəryolmaş” İB, “Azərdəzgahsənaye” İB və Bakı avtomobillər zavodu — maşınqayırma müəssisələri kompleksi üzrə;
+“Azərbalıq” Dövlət Konserni — balıqçılıq təsərrüfatları üzrə;
+“Xalq üçün mallar” Dövlət Konserni — yüngül sənaye müəssisələri üzrə;
 Dövlət Sənaye Ticarət Konserni — yerli sənaye müəssisələri üzrə;
-"Azərmebelsənaye" Dövlət Konserni — meşə və ağac emalı müəssisələri üzrə;
+“Azərmebelsənaye” Dövlət Konserni — meşə və ağac emalı müəssisələri üzrə;
 “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyəti, Azərbaycan Avtomobil Yolları Dövlət Agentliyi, "Azərbaycan Dəmir Yolları" Qapalı Səhmdar Cəmiyyəti, “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti və “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti — nəqliyyat müəssisələri üzrə;[^5]
 Göstərilən nazirlik, komitə, şirkət, konsern, birlik və təşkilatların tabeliyində olmayan idarə və müəssisələr, eləcə də özəl təşkilatlar uyğun istehsalat sahəsi ilə əlaqəli olan təkliflərini sahələrarası sazişə daxil etmək üçün bu siyahıda adı verilmiş hər hansı eyni profilli təşkilata təqdim edirlər.
 Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 20 noyabr tarixli 251 nömrəli qərarı ilə bəyənilmişdir.
@@ -109,3 +104,4 @@ Azərbaycan Respublikası __________ Nazirliyi (təşkilatı) ____________ (mü�
 [^4]: 29 aprel 2010-cu il tarixli 81 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikası tərəfindən Müstəqil Dövlətlər Birliyinin iştirakçısı olan dövlətlərin müəssisələri və təşkilatları ilə istehsalat kooperasiyasının və ixtisaslaşmanın qorunub saxlanması və inkişafına dair sahə və sahələrarası sazişləri bağlayan və icrasını təmin edən nazirlik, komitə, şirkət, konsern, birlik və təşkilatların Siyahısı"nın yeddinci abzası çıxarılmışdır.
 [^5]: 04 sentyabr 2009-cu il tarixli 132 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikası tərəfindən Müstəqil Dövlətlər Birliyinin iştirakçısı olan dövlətlərin müəssisələri və təşkilatları ilə istehsal kooperasiyasının və ixtisaslaşmanın qorunub saxlanması və inkişafına dair sahə və sahələrarası sazişləri bağlayan və icrasını təmin edən nazirlik, komitə, şirkət, konsern, birlik və təşkilatların Siyahısı"nın on beşinci abzasında "Azərbaycan Dövlət Dəmir Yolu İdarəsi" sözləri "Azərbaycan Dəmir Yolları" Qapalı Səhmdar Cəmiyyəti" sözləri ilə əvəz edilmişdir.
     15 yanvar 2014-cü il tarixli 7 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası tərəfindən Müstəqil Dövlətlər Birliyinin iştirakçısı olan dövlətlərin müəssisələri və təşkilatları ilə istehsal kooperasiyasının və ixtisaslaşmanın qorunub saxlanması və inkişafına dair sahə və sahələrarası sazişləri bağlayan və icrasını təmin edən nazirlik, komitə, şirkət, konsern, birlik və təşkilatların Siyahısı”nın on beşinci abzasında “Xəzər Dəniz Gəmiçiliyi” sözləri “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyəti” sözləri ilə əvəz edilmişdir.
+    16 sentyabr 2025-ci il tarixli 263 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası tərəfindən Müstəqil Dövlətlər Birliyinin iştirakçısı olan dövlətlərin müəssisələri və təşkilatları ilə istehsalat kooperasiyasının və ixtisaslaşmanın qorunub saxlanması və inkişafına dair sahə və sahələrarası sazişləri bağlayan və icrasını təmin edən nazirlik, komitə, şirkət, konsern, birlik və təşkilatların Siyahısı”nın on dördüncü abzasından “və “Bakı Beynəlxalq Dəniz Ticarət Limanı” Qapalı Səhmdar Cəmiyyəti” sözləri çıxarılmışdır.
