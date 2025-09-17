@@ -38,7 +38,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.1.2-1. uşaqlara sosial xidmət göstərilərkən Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 10 mart tarixli 68 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət və qeyri-dövlət uşaq müəssisələrində göstərilən xidmətlərin keyfiyyətinə dair Tələblər”i nəzərə almaq;[^2]
 3.1.3. Müəssisəyə qəbul edilmiş şəxslərə sosial xidmətin göstərilməsini və onların sosial reabilitasiyasını təşkil etmək məqsədilə hər bir şəxs üçün fərdi plan hazırlamaq və həmin plan əsasında onların reabilitasiyasını həyata keçirmək;
 3.1.4. Müəssisəyə yarımstasionar formada qəbul edilmiş şəxsləri hər gün 1 (bir) dəfə, stasionar formada qəbul edilmiş şəxsləri isə hər gün 3 (üç) dəfə olmaqla keyfiyyətli qida ilə təmin etmək;
-3.1.5. Müəssisəyə stasionar formada qəbul edilmiş şəxsləri geyim, ayaqqabı və yataq dəstləri ilə təmin etmək;
+3.1.5. Müəssisəyə stasionar formada qəbul edilmiş şəxsləri geyim, ayaqqabı və yumşaq inventarlarla təmin olunmasını Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi normalara uyğun həyata keçirmək;[^3]
 3.1.6. Müəssisəyə qəbul edilmiş şəxslərin mədəni-asudə vaxtını səmərəli təşkil etmək;
 3.1.7. Müəssisədə ilkin tibbi yardımı təşkil etmək, tibbi məsləhətlər vermək, həmçinin ehtiyacı olan şəxslərin müalicə-profilaktika müəssisələrinə yerləşdirilməsini təmin etmək;
 3.1.8. Müəssisəyə qəbul edilmiş şəxslərin hüquq və mənafelərinin müdafiəsini təmin etmək;
@@ -126,9 +126,11 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 8.3. Bələdiyyə tərəfindən yaradılmış Müəssisənin yenidən təşkilini və ləğv edilməsini həmin bələdiyyə həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2025-ci il, “Xalq” qəzeti, 31 iyul 2025-ci il, № 157)
+2. 16 sentyabr 2025-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə” nin 2.6-1-ci bəndinə uyğun edilə bilər.
 [^2]: 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan sosial xidmət müəssisələrinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 3.1.2-1-ci yarımbənd əlavə edilmişdir.
+[^3]: 16 sentyabr 2025-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan sosial xidmət müəssisələrinin Nümunəvi Nizamnaməsi”nin 3.1.5-ci yarımbəndində “və yataq dəstləri ilə təmin etmək” sözləri “və yumşaq inventarlarla təmin olunmasını Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi normalara uyğun həyata keçirmək;” sözləri ilə əvəz edilmişdir.
