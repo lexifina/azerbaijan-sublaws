@@ -10,7 +10,7 @@ qərara alır:
 3. Bu Qərar Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinin elektron variantında dərc edildiyi gündən qüvvəyə minir.
 Kollegiyanın sədri,
 rəqəmsal inkişaf və nəqliyyat naziri | Rəşad Nəbiyev
- |  | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2024-cü il “20” fevral tarixli 3-27/3-7-4/2024 nömrəli qərarı ilə təsdiq edilmişdir.
+ |  | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının 2024-cü il 20 fevral tarixli 3-27/3-7-4/2024 nömrəli qərarı ilə təsdiq edilmişdir.
 Yerüstü yayımın təmin olunması və siqnalın ötürülməsi ilə əlaqədar xidmət haqlarının məbləği
 № | Xidmətin adı | Ölçü vahidi | Xidmət haqqı manatla (1 saat üçün ƏDV daxil olmaqla)
 1. Gücündən asılı olaraq rəqəmsal şəbəkədə 1 Mbit/saniyə üzrə televiziya yayımı üçün:
@@ -58,7 +58,7 @@ b) Radio proqramların qəbulu və ötürülməsi üçün:
 6.3.2 | 128,1 - 256 Kbt | proqram | 1.02
 6.3.3 | 256,1 Kbt-dən yuxarı | proqram | 1.12
 6.4 | Qəbuletmə-proqram (radio) | proqram | 0.24
-7. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin “Radio Televiziya Yayımı və Peyk Rabitəsi” İstehsalat Birliyinin bina və qüllələrində sifarişçi təşkilatlara məxsus avadanlıqlara göstərilən aylıq xidmət üçün:
+7. “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxsin idarəetməsinə verilmiş “Radio Televiziya Yayımı və Peyk Rabitəsi” İstehsalat Birliyinin bina və qüllələrində sifarişçi təşkilatlara məxsus avadanlıqlara göstərilən aylıq xidmət üçün: [^1]
 Xidmətin adı | Ölçü vahidi | xidmət haqqı- avadanlığa görə (aylıq xidmət haqqı ƏDV-siz) | xidmət haqqı- anten sistemlərinə görə (aylıq xidmət haqqı ƏDV-siz)
 7.1. Bina və qüllələrdə hündürlüyə görə:
 7.1.1 | +0 - 50 hündürlüyə | m | 100.00 | 100.00
@@ -75,3 +75,8 @@ Xidmətin adı | Ölçü vahidi | xidmət haqqı- avadanlığa görə (aylıq xi
 7.3.2 | Gündəlik |  | 100.00 | 0.00
 7.4. Mühafizə və təhlükəsizlik xidmətinə görə |  | 60.00 | 60.00
 Qeyd 1: Bu xidmət haqlarına radiotezliklərdən istifadə ilə bağlı ödənişlər daxil deyil. Qeyd 2: 6 (a) bəndi üzrə təklif olunan xidmət haqqı, verilmiş aralıqlar üzrə hər bir Mbt/saniyə tutum üçün nəzərdə tutulur. 6 (b) bəndi üzrə təklif olunan xidmət haqqı, verilmiş aralıqlar üzrə bir proqram üçün nəzərdə tutulur. Qeyd 3: 7-ci hissə üzrə xidmət haqlara faktiki enerji haqları daxil deyil və avadanlığın texniki parametrinə və ya sayğacın faktiki enerji sərfiyyatı göstəricisinə uyğun enerji haqqı hesablanır. Qeyd 4: 7.4-cü (Mühafizə və təhlükəsizlik xidmətinə görə) bənd üzrə xidmət haqqı, avadanlıq və anten sistemləri quraşdırıldığı təqdirdə biri üçün hesablanır.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 sentyabr 2025-ci il tarixli 3-27/3-7-11/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509103711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 sentyabr 2025-ci il tarixli 3-27/3-7-11/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509103711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2025-ci il) ilə “Yerüstü yayımın təmin olunması və siqnalın ötürülməsi ilə əlaqədar xidmət haqlarının məbləği”nin 7-ci hissəsində “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxsin idarəetməsinə verilmiş” sözləri ilə əvəz edilmişdir.

@@ -16,7 +16,7 @@ Qaydası
 1.1. Bu Qayda “Poçt haqqında” Azərbaycan Respublikası Qanununun 4.1.3-cü maddəsinə uyğun olaraq dövlət poçt ödənişi nişanlarının hazırlanması, nominal dəyərinin və tirajının təsdiq edilməsi, onların nəşri, dövriyyəyə buraxılması və dövriyyədən çıxarılması qaydalarını müəyyən edir.
 1.2. Bu Qaydada aşağıdakı anlayışlardan istifadə olunmuşdur:
 1.2.1. dövlət poçt ödənişi nişanları (bundan sonra - DPÖN) - poçt markaları, zərflərin və poçt kartlarının üzərində mətbəə üsulu ilə həkk edilmiş poçt markaları, dövlət poçt ödənişi nişanlarına bərabər tutulan markalayıcı maşının həkki;
-1.2.2. DPÖN-ün nominal dəyəri – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra - Nazirlik) strukturuna daxil olmayan tabeliyindəki “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti (bundan sonra - milli poçt operatoru) tərəfindən Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Nazirlik tərəfindən müəyyən edilmiş tariflərə uyğun olaraq, ərəb rəqəmləri və latın hərfləri ilə milli valyutada DPÖN-ün üzərində qeyd edilən dəyər;[^1]
+1.2.2. DPÖN-ün nominal dəyəri – “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqi (AZCON)” publik hüquqi şəxsin (bundan sonra – AZCON) idarəetməsinə verilmiş “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti (bundan sonra - milli poçt operatoru) tərəfindən Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi (bundan sonra - Nazirlik) tərəfindən müəyyən edilmiş tariflərə uyğun olaraq, ərəb rəqəmləri və latın hərfləri ilə milli valyutada DPÖN-ün üzərindən qeyd edilən dəyər;[^1]
 1.2.3. DPÖN-lərin dövriyyəyə buraxılması – bu Qaydaya uyğun olaraq hazırlanmış DPÖN-lərin istifadəyə verilməsi;
 1.2.4. DPÖN-lərin dövriyyədən çıxarılması – “Poçt haqqında” Azərbaycan Respublikasının Qanununa və bu Qaydaya uyğun olaraq DPÖN-lərin istifadədən çıxarılması;
 1.2.5. Milli poçt operatoru – Nazirlik tərəfindən universal poçt və poçt-maliyyə xidmətləri göstərilməsi üçün təyin olunmuş poçt operatoru.
@@ -30,7 +30,7 @@ Qaydası
 2.2.4. növbəti il üçün hazırlanması nəzərdə tutulan DPÖN-lərin dövriyyəyə buraxılması proseduru;
 2.2.5. növbəti il üçün dövriyyədən çıxarılması nəzərdə tutulan DPÖN-lər, onların dövriyyədən çıxarılma əsası və proseduru.
 2.3. Bu Qaydanın 2.2-ci bəndinə uyğun olaraq, Plana salınması nəzərdə tutulan DPÖN-lərin hazırlanması əsasları aşağıdakılardır:
-2.3.1. hazırlanması Azərbaycan Respublikası Prezidentinin və (və ya) Azərbaycan Respublikası Nazirlər Kabinetinin aktlarından irəli gəldiyi hallarda, həmin aktlarda bilavasitə Nazirliyə verilən müvafiq tapşırıqlar;
+2.3.1. hazırlanması Azərbaycan Respublikası Prezidentinin və (və ya) Azərbaycan Respublikası Nazirlər Kabinetinin aktlarından irəli gəldiyi hallarda, həmin aktlarda bilavasitə AZCON-a verilən müvafiq tapşırıqlar; [^2]
 2.3.2. növbəti il üçün müvafiq mövzular üzrə DPÖN-lərin hazırlanması barədə Azərbaycan Respublikasının üzv olduğu beynəlxalq təşkilatların müraciətləri və məlumatları (tövsiyələri);
 2.3.3. Azərbaycan Respublikası Prezidentinin və (və ya) Azərbaycan Respublikası Nazirlər Kabinetinin aktlarından irəli gəldiyi hallarda, həmin aktların konkret struktur elementlərinə istinad olunmaqla, növbəti il üçün müvafiq mövzular üzrə DPÖN-lərin hazırlanması barədə dövlət orqanlarının müraciətləri;
 2.3.4. növbəti il üçün müvafiq mövzular üzrə DPÖN-lərin hazırlanması barədə fiziki və ya hüquqi şəxslərin (o cümlədən dövlət qurumlarının) “İnzibati icraat haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq müraciətləri.
@@ -46,12 +46,12 @@ Qaydası
 3.2.5. bu Qaydanın 2.2.5-ci yarımbəndinə uyğun olaraq, növbəti il üçün dövriyyədən çıxarılması nəzərdə tutulan DPÖN-lər, onların dövriyyədən çıxarılma əsası və proseduru barədə əsaslandırma.
 3.3. Nazirlik təqdim olunan Plan layihəsini cari ilin dekabr ayının 5-dək təsdiq edir.
 3.4. Aşağıdakı hallarda Nazirlik Plan layihəsinin təsdiq olunmasından imtina edir:
-3.4.1. Plan layihəsində bu Qaydanın 2.2-ci və 2.3-cü bəndlərinə uyğun olaraq, müvafiq əsas olmadan DPÖN-lər barədə fəaliyyətin həyata keçirilməsi nəzərdə tutulduqda;
+3.4.1.Plan layihəsində bu Qaydanın 2.2-ci və 2.3-cü bəndlərinə uyğun olaraq, müvafiq əsas olmadan DPÖN-lər barədə fəaliyyətin həyata keçirilməsi nəzərdə tutulduqda;
 3.4.2. bu Qaydanın 3.2-ci bəndində nəzərdə tutulan sənədlər Plan layihəsinə əlavə edilmədikdə.
 3.5. Milli poçt operatoru bu Qaydanın 3.4-cü bəndində nəzərdə tutulan halları 5 (beş) iş günü müddətində aradan qaldırmalı və təkmilləşdirilmiş Plan layihəsini təsdiq edilməsi üçün yenidən Nazirliyə təqdim etməlidir.
 4. DPÖN-lərlə əlaqədar fəaliyyətin Plana dəyişikliklər edilməsi ilə tənzimlənməsi
-4.1. Bu Qaydanın 3-cü hissəsinə uyğun olaraq, təsdiq edilən Planda nəzərdə tutulmayan tədbirlər yalnız Plana dəyişikliklər təsdiq edildikdən sonra həyata keçirilə bilər.
-4.2. Nazirliyin təsdiq etdiyi Planda dəyişikliklər milli poçt operatorunun müraciəti əsasında edilir. Milli poçt operatoru Planda dəyişikliklərin edilməsi məqsədi ilə Nazirliyə müraciəti zamanı aşağıdakı sənədləri və məlumatları təqdim etməlidir:
+4.1.Bu Qaydanın 3-cü hissəsinə uyğun olaraq, təsdiq edilən Planda nəzərdə tutulmayan tədbirlər yalnız Plana dəyişikliklər təsdiq edildikdən sonra həyata keçirilə bilər.
+4.2.Nazirliyin təsdiq etdiyi Planda dəyişikliklər milli poçt operatorunun müraciəti əsasında edilir. Milli poçt operatoru Planda dəyişikliklərin edilməsi məqsədi ilə Nazirliyə müraciəti zamanı aşağıdakı sənədləri və məlumatları təqdim etməlidir:
 4.2.1. müvafiq müşayiət məktubu;
 4.2.2. təsdiq edilmiş Planda dəyişikliklər layihəsi;
 4.2.3. bu Qaydanın 2.2-ci, 2.3-cü və 3.2-ci bəndlərində nəzərdə tutulan müvafiq sənəd və məlumatları.
@@ -63,7 +63,7 @@ Qaydası
 5.2.2. bu Qaydanın 2.3.2-ci yarımbəndinə uyğun olaraq, beynəlxalq təşkilatların müraciətləri, məlumatları (tövsiyələri) və bu Qaydanın 3.2.3-cü yarımbəndində göstərilən sənəd və məlumatlar;
 5.2.3. bu Qaydanın 2.3.3-cü və 2.3.4-cü yarımbəndlərinə uyğun olaraq, müraciətlər və bu Qaydanın 3.2.4-cü yarımbəndində göstərilən sənəd və məlumatlar.
 5.3. DPÖN-lər aşağıdakı hallarda milli poçt operatorunun tərtib etdiyi eskizlər əsasında hazırlanır:
-5.3.1. bu Qaydanın 2.3.1-ci yarımbəndinə uyğun olaraq, DPÖN-ün eskizinin hazırlanmasını Nazirlik milli poçt operatoruna həvalə etdikdə;
+5.3.1. bu Qaydanın 2.3.1-ci yarımbəndinə uyğun olaraq, DPÖN-ün eskizinin hazırlanmasını AZCON milli poçt operatoruna həvalə etdikdə;
 5.3.2. DPÖN-ün eskizinin hazırlanması barədə müraciət edən tərəfin sifarişi olduqda.
 5.4. Mövzulara müvafiq olaraq, milli poçt operatoru DPÖN-ün eskizinin hazırlanmasına rəssamlar və dizaynerlər cəlb edə bilər.
 5.5. Milli poçt operatoru DPÖN-ləri bu Qaydanın 2.3.1-ci yarımbəndində nəzərdə tutulan halda aidiyyəti dövlət orqanı ilə razılaşdırmaqla, bu Qaydanın 2.3.2-ci yarımbəndində nəzərdə tutulan halda isə aidiyyəti beynəlxalq təşkilatların təklifləri (tövsiyələri) nəzərə alınmaqla hazırlayır.
@@ -213,6 +213,11 @@ YEKUN
 İdarə Heyətinin sədri ________________________ (imza, möhür) | _______________ _______________ ________________________ (imza, möhür)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 12 yanvar 2024-cü il tarixli 3-27/3-7-2/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401127372, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 yanvar 2024-cü il)
+2. 10 sentyabr 2025-ci il tarixli 3-27/3-7-11/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509103711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2025-ci il)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 12 yanvar 2024-cü il tarixli 3-27/3-7-2/2024 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202401127372, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 16 yanvar 2024-cü il) ilə “Dövlət poçt ödənişi nişanlarının hazırlanması, nominal dəyərinin və tirajının təsdiq edilməsi, onların nəşri, dövriyyəyə buraxılması və dövriyyədən çıxarılması Qaydası”nın 1.2.2-ci yarımbəndində, 6.1-ci bəndində və 10.2.1-ci yarımbəndində “Azərbaycan Respublikası Tarif (qiymət) Şurasının qərarı ilə” sözləri “Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Nazirlik tərəfindən” sözü ilə əvəz edilmişdir.
+    10 sentyabr 2025-ci il tarixli 3-27/3-7-11/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509103711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2025-ci il) ilə “Dövlət poçt ödənişi nişanlarının hazırlanması, nominal dəyərinin və tirajının təsdiq edilməsi, onların nəşri, dövriyyəyə buraxılması və dövriyyədən çıxarılması Qaydası”nın 1.2.2-ci yarımbəndi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    1.2.2. DPÖN-ün nominal dəyəri – Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin (bundan sonra - Nazirlik) strukturuna daxil olmayan tabeliyindəki “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyəti (bundan sonra - milli poçt operatoru) tərəfindən Azərbaycan Respublikası İqtisadiyyat Nazirliyinin və Azərbaycan Respublikası Maliyyə Nazirliyinin rəyi nəzərə alınmaqla, Nazirlik tərəfindən müəyyən edilmiş tariflərə uyğun olaraq, ərəb rəqəmləri və latın hərfləri ilə milli valyutada DPÖN-ün üzərində qeyd edilən dəyər;
+[^2]: 10 sentyabr 2025-ci il tarixli 3-27/3-7-11/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509103711, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 sentyabr 2025-ci il) ilə “Dövlət poçt ödənişi nişanlarının hazırlanması, nominal dəyərinin və tirajının təsdiq edilməsi, onların nəşri, dövriyyəyə buraxılması və dövriyyədən çıxarılması Qaydası”nın 2.3.1-ci və 5.3.1-ci yarımbəndlərdə ismin müvafiq hallarında “Nazirlik” sözü ismin müvafiq hallarında “AZCON” abreviaturası ilə əvəz edilmişdir.
