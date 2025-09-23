@@ -1,16 +1,16 @@
-“Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər”in təsdiq edilməsi haqqında
+“Xüsusi riskli və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər”in təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər”in təsdiq edilməsi haqqında
 “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.20-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-“Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər” təsdiq edilsin (əlavə olunur).
+“Xüsusi riskli və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər” təsdiq edilsin (əlavə olunur).
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 10 fevral 2017-ci il
 № 50
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 10 fevral tarixli 50 nömrəli qərarı ilə təsdiq edilmişdir.
-Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı
+Xüsusi riskli və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı[^2]
 ƏLAVƏ TƏLƏBLƏR
-1. Bu sənəd “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.20-ci yarımbəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələbləri müəyyən edir.
-2. Təhlükə potensiallı tikinti obyektlərinin tikintisinə icazə ilə bağlı aşağıda göstərilən əlavə tələblər müəyyən edilir:
+1. Bu sənəd “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.20-ci yarımbəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və xüsusi riskli və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələbləri müəyyən edir.
+2. Xüsusi riskli tikinti obyektlərinin tikintisinə icazə ilə bağlı aşağıda göstərilən əlavə tələblər müəyyən edilir:
 2.1. diametri 1000 millimetrdən artıq olan magistral (neft, qaz, su və kanalizasiya) boru kəmərlərində siqnalizasiya sisteminin quraşdırılması və magistral boru kəmərləri boyunca sağ və sol tərəflərdə müvafiq normalara uyğun mühafizə zonalarının saxlanması;
 2.2. su və istilik elektrik stansiyalarının tikintisində ərazinin mikroseysmikliyinin təyini;
 2.3. həcmi 10 milyon kubmetrdən artıq olan su hövzələrində (anbarlarında) və onların bəndlərində (hidrotexniki qurğularında) daimi monitorinqin keçirilməsi və fövqəladə halın baş verməsi gözlənildikdə qəza vəziyyətinin dərhal aradan qaldırılması sisteminin, eləcə də potensial təhlükəli ərazilərdə əhalinin qabaqcadan xəbərdarlıq edilməsi sisteminin yaradılması;
@@ -49,9 +49,12 @@ Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin ti
 3.14. yerüstü peyk idarəetmə mərkəzlərində mühafizə zonalarının saxlanılması və idarəetmə siqnallarının peykə ötürülməsinə və peykdən qəbul edilməsinə maneə törədə bilən vasitələrin qarşısının alınması;
 3.15. dövlət və beynəlxalq əhəmiyyətli neft, qaz boru kəmərlərində, 110 kilovat və ondan artıq gərginlikli elektrikötürücü xətlərdə, tutumu 10 min kubmetr və daha artıq olan neft, neft və kimya məhsullarının saxlandığı qurğularda qəzaların qarşısının alınması vasitələrinin nəzərdə tutulması və mühafizə zonalarının təminatı;
 3.16. məhsuldarlığı 10 min kubmetr/gün və daha artıq olan su və həcmi 20 min kubmetr və daha artıq olan çirkab sutəmizləmə qurğularında, əhalisinin sayı 5000 nəfərdən artıq olan yaşayış məntəqələrinin suqəbuledici qurğularında baş verə biləcək qəzaların qarşısının alınması vasitələrinin nəzərdə tutulması və mühafizə zonalarının təminatı.
-Qeyd. Bu normativ-hüquqi aktda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər. [^1]
+Qeyd. Bu normativ-hüquqi aktda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər. [^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-cü il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 440)
+2. 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 25 sentyabr 2025-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 877)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər”in “Qeyd” hissəsi ləğv edilmişdir.
+[^1]: 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və ikinci abzasında “Təhlükə potensiallı” sözləri “Xüsusi riskli” sözləri ilə əvəz edilmişdir.
+[^2]: 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı Əlavə Tələblər”in adında və 2-ci hissəsində “Təhlükə potensiallı” sözləri “Xüsusi riskli” sözləri ilə, 1-ci hissəsində “təhlükə potensiallı” sözləri “xüsusi riskli” sözləri ilə əvəz edilmişdir.
+[^3]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin tikintisinə icazə ilə bağlı əlavə tələblər”in “Qeyd” hissəsi ləğv edilmişdir.

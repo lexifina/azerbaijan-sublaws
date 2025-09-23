@@ -1,4 +1,4 @@
-“Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı”nın təsdiq edilməsi haqqında
+“Xüsusi riskli və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.21-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 “Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı” təsdiq edilsin (əlavə olunur).
@@ -6,7 +6,7 @@ Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 30 dekabr 2016-cı il
 № 531
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 531 nömrəli qərarı ilə təsdiq edilmişdir.
-Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin
+Xüsusi riskli və dövlət əhəmiyyətli tikinti obyektlərinin[^2]
 SİYAHISI
 1. Bu sənəd “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.21-ci yarımbəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin siyahısını müəyyən edir.
 2. Təhlükə potensiallı tikinti obyektlərinin siyahısına aşağıdakılar daxildir:
@@ -49,3 +49,6 @@ SİYAHISI
 3.15. dövlət və beynəlxalq əhəmiyyətli neft, qaz boru kəmərləri, 110 kilovat və ondan yuxarı gərginlikli elektrikötürücü xətlər, tutumu 10 min kubmetr və daha artıq olan neft, neft və kimya məhsullarının saxlandığı qurğular;
 3.16. məhsuldarlığı 10 min kubmetr/sutka və daha artıq olan su və 20 min kubmetr/gün və daha artıq olan çirkab sutəmizləmə qurğuları, əhalisinin sayı 5000 nəfərdən artıq olan yaşayış məntəqələrinin suqəbuledici qurğuları.
 Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.
+
+[^1]: 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və ikinci abzasda “Təhlükə potensiallı” sözləri “Xüsusi riskli” sözləri ilə əvəz edilmişdir.
+[^2]: 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin” Siyahısı”nın adında və 2-ci hissəsində “Təhlükə potensiallı” sözləri “Xüsusi riskli” sözləri ilə, 1-ci hissəsində “təhlükə potensiallı” sözləri “xüsusi riskli” sözləri ilə əvəz edilmişdir.
