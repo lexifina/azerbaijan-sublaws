@@ -1,15 +1,15 @@
 “Xüsusi riskli və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı”nın təsdiq edilməsi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.21-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-“Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı” təsdiq edilsin (əlavə olunur).
+“Xüsusi riskli və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı” təsdiq edilsin (əlavə olunur).
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 30 dekabr 2016-cı il
 № 531
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2016-cı il 30 dekabr tarixli 531 nömrəli qərarı ilə təsdiq edilmişdir.
 Xüsusi riskli və dövlət əhəmiyyətli tikinti obyektlərinin[^2]
 SİYAHISI
-1. Bu sənəd “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.21-ci yarımbəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və təhlükə potensiallı və ya dövlət əhəmiyyətli tikinti obyektlərinin siyahısını müəyyən edir.
-2. Təhlükə potensiallı tikinti obyektlərinin siyahısına aşağıdakılar daxildir:
+1. Bu sənəd “Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə haqqında” Azərbaycan Respublikasının 2012-ci il 29 iyun tarixli 392-IVQ nömrəli Qanununun tətbiqi barədə" Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 1.6.21-ci yarımbəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və xüsusi riskli və ya dövlət əhəmiyyətli tikinti obyektlərinin siyahısını müəyyən edir.
+2. Xüsusi riskli tikinti obyektlərinin siyahısına aşağıdakılar daxildir:
 2.1. diametri 1000 mm-dən artıq olan magistral (neft, qaz, su və kanalizasiya) boru kəmərləri;
 2.2. su və istilik elektrik stansiyaları;
 2.3. həcmi 10 milyon kubmetrdən artıq olan su hövzələri (anbarları) və onların bəndləri (hidrotexniki qurğuları);
@@ -48,7 +48,12 @@ SİYAHISI
 3.14. yerüstü peyk idarəetmə mərkəzləri;
 3.15. dövlət və beynəlxalq əhəmiyyətli neft, qaz boru kəmərləri, 110 kilovat və ondan yuxarı gərginlikli elektrikötürücü xətlər, tutumu 10 min kubmetr və daha artıq olan neft, neft və kimya məhsullarının saxlandığı qurğular;
 3.16. məhsuldarlığı 10 min kubmetr/sutka və daha artıq olan su və 20 min kubmetr/gün və daha artıq olan çirkab sutəmizləmə qurğuları, əhalisinin sayı 5000 nəfərdən artıq olan yaşayış məntəqələrinin suqəbuledici qurğuları.
-Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.
+Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2012-ci il 4 sentyabr tarixli 695 nömrəli Fərmanının 5-ci hissəsinə uyğun olaraq edilə bilər.[^3]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-cü il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 440)
+2. 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 25 sentyabr 2025-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 877)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və ikinci abzasda “Təhlükə potensiallı” sözləri “Xüsusi riskli” sözləri ilə əvəz edilmişdir.
 [^2]: 22 sentyabr 2025-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin” Siyahısı”nın adında və 2-ci hissəsində “Təhlükə potensiallı” sözləri “Xüsusi riskli” sözləri ilə, 1-ci hissəsində “təhlükə potensiallı” sözləri “xüsusi riskli” sözləri ilə əvəz edilmişdir.
+[^3]: 2 aprel 2024-cü il tarixli 187 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Təhlükə potensiallı və dövlət əhəmiyyətli tikinti obyektlərinin Siyahısı”nın “Qeyd” hissəsi ləğv edilmişdir.
