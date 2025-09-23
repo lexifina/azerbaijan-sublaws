@@ -1,6 +1,6 @@
 Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydalarının təsdiq edilməsi haqqında
 Azərbaycan Respublİkası Nazİrlər KabİnetİNİN QərarI
-“Əmtəə nişanları və coğrafi göstəricilər haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 19 avqust tarixli, 749 nömrəli Fərmanına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+“Əmtəə nişanları və coğrafi göstəricilər haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 19 avqust tarixli 749 nömrəli Fərmanına uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
@@ -9,9 +9,9 @@ Bakı şəhəri, 11 sentyabr 2000-ci il
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 11 sentyabr tarixli, 166 nömrəli qərarı ilə TƏSDİQ edİlmİşdİr
 Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası
 Qaydaları[^1]
-“Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları” “Əmtəə nişanı və coğrafi göstəricilər haqqında” Azərbaycan Respublikasının Qanununa uyğun işlənib-hazırlanmışdır.
+“Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları” “Əmtəə nişanları və coğrafi göstəricilər haqqında” Azərbaycan Respublikasının Qanununa uyğun işlənib-hazırlanmışdır.
 Qısaldılan ifadələr:
-Qanun — “Əmtəə nişanı və coğrafi göstəricilər haqqında” Azərbaycan Respublikasının Qanunu;
+Qanun — “Əmtəə nişanları və coğrafi göstəricilər haqqında” Azərbaycan Respublikasının Qanunu;
 Agentlik - Azərbaycan Respublikasının Əqli Mülkiyyət Agentliyi; [^2]
 İddia sənədi — coğrafi göstəricini qeydə almaq üçün tərtib olunan sənədlər toplusu;
 Reyestr — “coğrafi göstəricilərin Dövlət reyestri.”
@@ -55,21 +55,21 @@ Azərbaycan Respublikasının tərəfdar çıxdığı dövlətlərarası müqavi
 İddia sənədi ərizədən və ona qoşulan zəruri sənədlərdən ibarət olmaqla, bir coğrafi göstəriciyə aid olmalıdır.
 Coğrafi göstəricinin qeydə alınmasına dair ərizədə aşağıdakılar göstərilməlidir:
 qeydiyyat barəsində vəsatət;
-iddiaçının adı, yerləşdiyi və ya yaşadığı yer, imzası (iddia sənədi patent müvəkkili vasitəsi ilə verildikdə, patent müvəkkilinin soyadı, adı, ünvanı və imzası);
-iddia edilən coğrafi göstəricinin işarəsi;[^10]
+iddiaçının adı (fiziki şəxs olduqda soyadı, adı, atasının adı və fərdi identifikasiya nömrəsi), ünvanı, imzası (iddia sənədi patent müvəkkili vasitəsilə verildikdə patent müvəkkilinin soyadı, adı, atasının adı, fərdi identifikasiya nömrəsi, ünvanı və imzası);[^10]
+iddia edilən coğrafi göstəricinin işarəsi;[^11]
 coğrafi göstəricinin aid ediləcəyi əmtəələrin və ya xidmətlərin adı;
 əmtəənin istehsal edildiyi və ya xidmətin göstərildiyi coğrafi obyektin hüdudları;
 əmtəələrin və ya göstərilən xidmətlərin xüsusiyyətlərinin təsviri.
 Ərizəyə aşağıdakılar qoşulur:
-xidmət haqqının (ödənişin) ödənildiyini təsdiq edən sənəd;[^11]
+xidmət haqqının (ödənişin) ödənildiyini təsdiq edən sənəd;[^12]
 iddia sənədi patent müvəkkili vasitəsi ilə verildikdə onun səlahiyyətlərini təsdiq edən sənəd;
-coğrafi göstərici kollektiv nişanı kimi təqdim olunduqda, kollektiv nişanın nizamnaməsi, kollektiv nişanı öz adına qeydə almağa vəkil edilmiş subyektin adı, kollektiv nişandan istifadə hüququ olan subyektin bütün üzvlərinin siyahısı, bu nişanın aid ediləcəyi əmtəələrin və ya göstərilən xidmətlərin siyahısı, onların vahid keyfiyyət və digər xüsusiyyətləri;[^12]
+coğrafi göstərici kollektiv nişanı kimi təqdim olunduqda, kollektiv nişanın nizamnaməsi, kollektiv nişanı öz adına qeydə almağa vəkil edilmiş subyektin adı, kollektiv nişandan istifadə hüququ olan subyektin bütün üzvlərinin siyahısı, bu nişanın aid ediləcəyi əmtəələrin və ya göstərilən xidmətlərin siyahısı, onların vahid keyfiyyət və digər xüsusiyyətləri;[^13]
 iddiaçının göstərilən coğrafi obyektdə olması, şöhrəti, xüsusiyyəti başlıca olaraq coğrafi mənşəyindən irəli gələn əmtəəni istehsal etməsi və ya xidməti göstərməsi barədə sənəd və müvafiq yerli icra hakimiyyəti orqanının rəyi;
 əmtəənin və ya xidmətin mənşə ölkəsində xarici iddiaçının iddia etdiyi coğrafi göstərici üzərində hüququnu təsdiq edən sənəd.
 3. İddia sənədinin dili
 Coğrafi göstəricinin qeydə alınmasına dair ərizə Azərbaycan dilində verilir.
 İddia sənədinə daxil olan digər sənədlər Azərbaycan dilində və ya başqa dillərdə verilə bilər. İddia sənədinin başqa dildə verilmiş materiallarının Azərbaycan dilinə tərcüməsi iddia sənədinin verildiyi gündən 2 ay ərzində təqdim olunmalıdır.
-Agentliyə verilmiş materialların Azərbaycan dilinə tərcüməsi müəyyənləşdirilmiş müddətdə verilmədikdə və bu müddət başa çatanadək onun uzadılması üçün əsaslandırılmış vəsatət təqdim edilmədikdə iddia sənədi verilməmiş sayılır. İddiaçının vəsatəti əsasında və xidmət haqqı (ödəniş) ödənilməklə müəyyənləşdirilmiş müddət 2 aya qədər uzadılır.[^13]
+Agentliyə verilmiş materialların Azərbaycan dilinə tərcüməsi müəyyənləşdirilmiş müddətdə verilmədikdə və bu müddət başa çatanadək onun uzadılması üçün əsaslandırılmış vəsatət təqdim edilmədikdə iddia sənədi verilməmiş sayılır. İddiaçının vəsatəti əsasında və xidmət haqqı (ödəniş) ödənilməklə müəyyənləşdirilmiş müddət 2 aya qədər uzadılır.[^14]
 4. Nüsxələrin miqdarı
 Ərizə 2 nüsxədə təqdim olunur. Qeydiyyata alınmaq üçün iddia olunan nişan istisna olmaqla, ərizəyə əlavə olunan sənədlər 1 nüsxədə təqdim olunur.
 Qeydiyyata alınmaq üçün iddia olunan nişanın şəkli 12 nüsxədə təqdim olunur.
@@ -85,7 +85,7 @@ Qeydiyyata alınmaq üçün iddia olunan nişanın şəkli 12 nüsxədə təqdim
 İddia olunan nişanın şəkli, coğrafi göstəricinin adı (coğrafi obyektin rəsmi adı, tarixi adı və ya onlardan törəmə adlar) standart şriftlə verilir.
 İddia olunan nişanın şəkli təsviri formada da verilə bilər.
 Coğrafi göstərici kimi qeydiyyata alınan nişan (işarə) əlavə olaraq, müstəqil hüquqi mühafizə verilməyən mənzərəyə (əmtəənin cins əlamətlərinə, fantaziyalı işarələrə, görünüşlərə) malik ola bilər.
-İddia olunan nişanın şəkli təsviri formada iddia olunduqda, 80x80 mm ölçüdə mətbəə və ya qrafik təsvir formasında təqdim olunur (nişanın növündən asılı olaraq onun şəklinin bir tərəfinin ölçüsü 100 mm-ə qədər ola bilər). Nişan qeydiyyata alınmaq üçün etiket formasında təqdim olunarsa, etiketin özü olduğu ölçüdə, iddia olunan nişanın şəkli kimi verilə bilər. [^14]
+İddia olunan nişanın şəkli təsviri formada iddia olunduqda, 80x80 mm ölçüdə mətbəə və ya qrafik təsvir formasında təqdim olunur (nişanın növündən asılı olaraq onun şəklinin bir tərəfinin ölçüsü 100 mm-ə qədər ola bilər). Nişan qeydiyyata alınmaq üçün etiket formasında təqdim olunarsa, etiketin özü olduğu ölçüdə, iddia olunan nişanın şəkli kimi verilə bilər. [^15]
 Coğrafi göstərici ağ-qara rəngdə ifadə olunmaqla, istənilən rəngdə və ya rənglərin uzlaşmasında (kombinasiyasında) qeydiyyata alına bilər.
 Nişanın şəkli keyfiyyətli qrafiki tərtibatda olmalıdır. Bir iddia sənədinə nişanın bir variantda tərtibi daxil edilir.
 7.2. İddia sənədinin növü
@@ -93,7 +93,7 @@ Nişanın şəkli keyfiyyətli qrafiki tərtibatda olmalıdır. Bir iddia sənə
 coğrafi göstəricidən istifadə etmək hüququ almaq üçün verilən iddia sənədi;
 qeydiyyata alınmış coğrafi göstəricidən istifadə hüququ almaq üçün verilən iddia sənədi.
 7.3. İstehsal olunduğu yer göstərilməklə əmtəənin növləri
-Ərizədə coğrafi göstəricinin aid ediləcəyi əmtəənin (əmtəələrin) və ya xidmətin (xidmətlərin) adı göstərilməlidir. Bu zaman yalnız xüsusi xassələri təbii şəraitlə əlaqədar olan və ya coğrafi obyektin insani amilləri ilə bağlılıq təşkil edən əmtəə istehsalı (yəni istehsal olunan qida məhsullarının, o cümlədən şərablar və spirtli içkilərin coğrafi obyektdən olan xammal bazasında istehsalı) göstərilməlidir. [^15]
+Ərizədə coğrafi göstəricinin aid ediləcəyi əmtəənin (əmtəələrin) və ya xidmətin (xidmətlərin) adı göstərilməlidir. Bu zaman yalnız xüsusi xassələri təbii şəraitlə əlaqədar olan və ya coğrafi obyektin insani amilləri ilə bağlılıq təşkil edən əmtəə istehsalı (yəni istehsal olunan qida məhsullarının, o cümlədən şərablar və spirtli içkilərin coğrafi obyektdən olan xammal bazasında istehsalı) göstərilməlidir. [^16]
 Məhsulun istehsal olunduğu yer coğrafi obyektin sərhədlərinə (coğrafi obyektin hansı zonanı əhatə etməsinə) göstəriş olmaqla ifadə edilə bilər. Coğrafi obyektin sərhədləri, koordinatları bildirilməklə yerin təbii sərhədləri — çay, dağ, göl, inzibati sərhədlər, uzunmüddətli tikililər, kommunikasiyalar və s. vasitəsi ilə göstərilə bilər.
 7.4. Əmtəənin və ya göstərilən xidmətin xüsusi xassələrinin təsviri
 Əmtəənin və ya göstərilən xidmətin xüsusi xassələrinin təsvirində, onların oxşar əlamətlərdən və ya göstərilən xidmətlərdən fərqli xüsusiyyətləri göstərilir. Təsvirdə coğrafi obyektin təbii mühit və (və ya) insani amillərdən asılılığını əks etdirən xüsusiyyətləri verilməlidir.
@@ -101,7 +101,7 @@ Təsvir informasiya xarakteri daşımalıdır, xüsusən onda göstərilməlidir
 7.5. Ərizəyə qoşulan sənədlərin siyahısı
 Yerli icra hakimiyyəti orqanı tərəfindən verilən və ərizəyə qoşulan sənəddə, iddiaçının həmin coğrafi obyektdə yerləşdiyi və əmtəə istehsalı ilə məşğul olduğu göstərilməli, verilən coğrafi obyektin təbii şərait və insani amillərdən asılı olaraq istisna xüsusiyyətlərə malik olduğu qeyd edilməlidir.
 Əmtəənin və göstərilən xidmətin xüsusi keyfiyyətinin müəyyənləşdirilməsi zamanı yerli icra hakimiyyəti orqanı bu sahədə səlahiyyətli olan təşkilatları və ya müstəqil mütəxəssisləri cəlb edə bilər. Rəy əmtəənin və göstərilən xidmətin qiymətləndirilməsinə görə səlahiyyəti olan ixtisaslaşma qabiliyyətinə malik təşkilat tərəfindən hazırlanmalıdır. Göstərilən məhsulları hazırlayan şəxsin coğrafi obyektin hüdudlarında olduğu təsdiq olunmalıdır.
-Coğrafi göstəricinin adında “Şuşa” sözündən (“Şuşa” sözü olan söz birləşməsindən) istifadə olunduqda, bu barədə Şuşa Şəhəri Dövlət Qoruğu İdarəsinin razılığı barədə sənəd əlavə olunur.[^16]
+Coğrafi göstəricinin adında “Şuşa” sözündən (“Şuşa” sözü olan söz birləşməsindən) istifadə olunduqda, bu barədə Şuşa Şəhəri Dövlət Qoruğu İdarəsinin razılığı barədə sənəd əlavə olunur.[^17]
 7.6. Xarici iddiaçının iddia olunan coğrafi göstərici üzərində hüququnu təsdiq edən sənəd, əmtəənin mənşə ölkəsində coğrafi göstəricidən istifadə hüququna dair səlahiyyətli orqan tərəfindən verilən şəhadətnamə və ya sertifikat ola bilər. Şəhadətnamənin (sertifikatın) əsli və ya müəyyən edilmiş qaydada təsdiqlənmiş surəti təqdim olunur.
 III fəsil
 Coğrafİ göstərİcİnİ qeydə almaq üçün İddİa sənədİ üzrə İşlərİn AgentlİK İlə aparılması
@@ -120,9 +120,9 @@ Coğrafİ göstərİcİnİ qeydə almaq üçün İddİa sənədİ üzrə İşlə
 3. İddia sənədi materiallarına əlavələr edilməsi, həmin materiallarda dəyişikliklər və düzəlişlərin aparılması
 3.1. İddia sənədinin ekspertizasının aparıldığı dövrdə ona dair müvafiq qərar qəbul edilənədək iddiaçı öz təşəbbüsü ilə iddia sənədinin materiallarını tamamlaya, dəqiqləşdirə və onlara düzəliş edə bilər.
 3.2. İddia sənədində dəyişikliklərin edilməsi iddiaçı tərəfindən müəyyən olunmuş formaya uyğun ərizə verməklə həyata keçirilir. Ərizənin Agentliyə daxil olması və ona baxılmanın nəticəsi barədə iddiaçıya bildiriş göndərilir.
-Ərizəyə iddia sənədi materiallarında dəyişikliklərin aparılması üçün xidmət haqqın (ödənişin) ödənildiyini təsdiq edən sənəd qoşulur. [^17]
+Ərizəyə iddia sənədi materiallarında dəyişikliklərin aparılması üçün xidmət haqqın (ödənişin) ödənildiyini təsdiq edən sənəd qoşulur. [^18]
 Xidmət haqqın (ödənişin) ödənildiyi barədə sənəd təqdim olunmadıqda və ya ödənilən məbləğ müəyyən edilən həcmə uyğun gəlmədikdə, materiallar baxılmaq üçün qəbul olunmur və bu barədə iddiaçıya bildiriş göndərilir.
-Patent müvəkkilinin dəyişməsi və yazışma aparılmasına görə ünvanın dəyişməsi ilə əlaqədar dəyişikliklər üçün xidmət haqqı (ödəniş) alınmır.[^18]
+Patent müvəkkilinin dəyişməsi və yazışma aparılmasına görə ünvanın dəyişməsi ilə əlaqədar dəyişikliklər üçün xidmət haqqı (ödəniş) alınmır.[^19]
 3.3. İddia sənədi materiallarında mövcud olan səhvlər üzrə düzəlişlərin aparılması barədə iddiaçı tərəfindən Agentliyə ərizə verilir. Ərizə iddiaçı və ya onun patent müvəkkili tərəfindən imzalanır və ərizədə iddia sənədinin nömrəsi göstərilir. Agentlik iddiaçının ərizəsi əsasında uyğun sənədlərdə düzəlişlər aparır.
 4. İddia sənədi materialları ilə tanışlıq
 İddiaçı ekspertiza qərarında göstərilən sənədlərlə tanış ola bilər. İddiaçı iddia sənədi üzrə qərarı aldıqdan sonra 1 ay ərzində müəyyən edilmiş ödənişi aparmaqla həmin sənədlərin surətini tələb edə bilər.
@@ -132,18 +132,18 @@ Patent müvəkkilinin dəyişməsi və yazışma aparılmasına görə ünvanın
 5.2. Ekspertizanın tələbləri iddiaçıya göndərilən sorğuda göstərilir. Ekspertizanın sorğusuna cavab əlavə sənədlər sorğunun alındığı tarixdən 2 ay ərzində iddiaçı tərəfindən təqdim olunmalıdır (iddiaçının özünün müzakirələrdə iştirak edib-etməməsindən asılı olmayaraq).
 İddia sənədi ilə əlaqədar iddiaçının sualları isə vəsatətlə verilə bilər.
 5.3. İddia sənədinə baxılmanın tarixi və vaxtı əvvəlcədən razılaşdırılır. İddia sənədinə baxılma ilə bağlı tərəflərdən hər hansı birinin buna imkanı olmadığı təqdirdə digər tərəf xəbərdar edilir.
-5.4. İddia sənədinə baxılmada nümayəndənin iştirakı bu Qaydaların 6-cı hissəsində göstərilən şərtlərin yerinə yetirildiyi halda mümkün hesab edilir. [^19]
+5.4. İddia sənədinə baxılmada nümayəndənin iştirakı bu Qaydaların 6-cı hissəsində göstərilən şərtlərin yerinə yetirildiyi halda mümkün hesab edilir. [^20]
 6. Sorğu yolu ilə istənilən materialların təqdim olunma müddətinin uzadılması
-6.1. İddiaçının verdiyi vəsatətə əsasən xidmət haqqını (ödənişi) ödəmək şərtilə, sorğu yolu ilə istənilən materialların təqdim olunma müddəti 2 ay uzadıla bilər.[^20]
+6.1. İddiaçının verdiyi vəsatətə əsasən xidmət haqqını (ödənişi) ödəmək şərtilə, sorğu yolu ilə istənilən materialların təqdim olunma müddəti 2 ay uzadıla bilər.[^21]
 6.2. İddiaçı müddətin uzadılması barədə vəsatəti sorğunu aldığı tarixdən 2 ay müddət bitənə qədər təqdim etməlidir.
 6.3. Verilən sorğu üzrə materialların təqdim olunma müddətinin uzadılması ilə əlaqədar qəbul olunmuş qərar barədə iddiaçıya bildiriş göndərilir.
-6.4. İddiaçı tərəfindən müddətin uzadılması barədə vəsatət bu Qaydaların 6.1-ci və 6.2-ci bəndlərinə uyğun verilmədikdə və ya ödənilən xidmət haqqı (ödəniş) müəyyən edilmiş həcmə uyğun gəlmədikdə, materialların təqdim olunma müddəti uzadılmır və iddia sənədi verilməmiş sayılır. Bu barədə iddiaçıya bildiriş göndərilir. [^21]
+6.4. İddiaçı tərəfindən müddətin uzadılması barədə vəsatət bu Qaydaların 6.1-ci və 6.2-ci bəndlərinə uyğun verilmədikdə və ya ödənilən xidmət haqqı (ödəniş) müəyyən edilmiş həcmə uyğun gəlmədikdə, materialların təqdim olunma müddəti uzadılmır və iddia sənədi verilməmiş sayılır. Bu barədə iddiaçıya bildiriş göndərilir. [^22]
 7. İddia sənədinin geri götürülməsi
 7.1. İddia sənədi ona baxılmanın istənilən mərhələsində iddiaçının xahişi ilə geri götürülə bilər.
 7.2. Coğrafi göstəricinin kollektiv nişan kimi qeydiyyata alınmasına dair iddia sənədi veriləndə, o, yalnız həmin nişandan istifadə hüququ olan birliyin bütün üzvlərinin razılığı ilə geri götürülə bilər.
 7.3. İddia sənədi iddiaçının xahişinin qəbul olunduğu barədə ona bildirişin göndərildiyi tarixdən geri götürülmüş hesab olunur.
 IV fəsil
-Agentlİkdə İddİa sənədİnə baxılması[^22]
+Agentlİkdə İddİa sənədİnə baxılması[^23]
 1. İddia sənədinin qeydə alınması
 1.1. İddia sənədinin Agentliyə daxil olduğu tarix ərizənin verildiyi tarix sayılır. Agentliyə təqdim olunan ərizə ilə iddia sənədinə müvafiq nömrə verilir və həmin nömrə ərizədə qeyd edilir. Bununla yanaşı ərizədə iddia sənədinin daxil olduğu tarix (tarixlə yanaşı iddia sənədinin daxil olduğu saat və dəqiqə) qeyd edilir. Eyni vaxtda ərizənin ikinci nüsxəsində (surətində) həmin göstəricilər qeyd olunaraq iddiaçıya (onun patent müvəkkilinə, nümayəndəsinə) təqdim olunur.
 1.2. Azərbaycan dilində tərtib olunmayan ərizə qeydə alınmır və onu təqdim edən şəxsə qaytarılır.
@@ -152,26 +152,26 @@ Agentlİkdə İddİa sənədİnə baxılması[^22]
 2.1. İddia sənədinin ilkin ekspertizası iddia sənədinin Agentliyə daxil olduğu tarixdən 1 ay müddətində aparılır.
 2.1.1. İddia sənədinin ilkin ekspertizasının mərhələsində iddia sənədinin məzmunu, ərizəyə qoşulan zəruri sənədlərin müəyyənləşdirilmiş tələblərə uyğunluğu, o cümlədən aşağıdakıların mövcudluğu yoxlanılır:
 a) coğrafi göstəricinin qeydiyyata alınması barədə vəsatət və ondan istifadə hüququnun verilməsi və ya qeydiyyatda olan coğrafi göstəricidən istifadə hüququnun verilməsi barədə ərizə;
-b) iddiaçının adı, yerləşdiyi və ya yaşadığı yer, imzası (iddia sənədi patent müvəkkili vasitəsi ilə verildikdə, patent müvəkkilinin soyadı, adı, ünvanı və imzası);
+b) iddiaçının adı (fiziki şəxs olduqda soyadı, adı, atasının adı və fərdi identifikasiya nömrəsi), ünvanı, imzası (iddia sənədi patent müvəkkili vasitəsilə verildikdə patent müvəkkilinin soyadı, adı, atasının adı, fərdi identifikasiya nömrəsi, ünvanı və imzası);[^24]
 c) iddia edilən coğrafi göstəricinin şəkli;
 ç) qeydiyyata alınması xahiş olunan coğrafi göstəricinin aid edildiyi əmtəələrin və ya göstərilən xidmətlərin adı və ondan istifadə hüququnun verilməsi və ya artıq qeydiyyatda olan coğrafi göstəricidən istifadə hüququnun verilməsi;
 d) əmtəənin istehsal edildiyi və ya xidmətin göstərildiyi coğrafi obyektin hüdudları;
 e) əmtəənin və ya göstərilən xidmətin xüsusiyyətlərinin təsviri;
-ə) xidmət haqqının (ödənişin) ödənildiyini təsdiq edən sənəd;[^23]
+ə) xidmət haqqının (ödənişin) ödənildiyini təsdiq edən sənəd;[^25]
 f) patent müvəkkilinə verilmiş etibarnamə (iddia sənədi patent müvəkkili vasitəsilə verildiyi halda onun səlahiyyətini təsdiqləyən sənəd);
 g) iddiaçının göstərilən coğrafi obyektdə yerləşməsi və onun xüsusiyyətləri həmin coğrafi obyekt üçün səciyyəvi olan amillərlə əmtəə istehsal etməsi və ya xidmət göstərməsi barədə yerli icra hakimiyyəti orqanının rəyi və müvafiq sənədi;
 ğ) kollektiv nişanın nizamnaməsi, kollektiv nişanı öz adına qeydə almağa vəkil edilmiş subyektin adı, kollektiv nişandan istifadə hüququ olan subyektin bütün üzvlərinin siyahısı, bu nişanın aid ediləcəyi əmtəələrin və ya xidmәtlәrin siyahısı, vahid keyfiyyət və digər xüsusiyyətləri (əgər kollektivin subyektləri coğrafi göstəricini kollektiv nişanı kimi qeydə almaq barədə vəsatət verərsə);
 h) əmtəənin mənşə ölkəsində xarici iddiaçının iddia etdiyi coğrafi göstərici üzərində hüququnu təsdiq edən sənəd;
 x) iddia sənədinə və vəsatətə qoşulan və Azərbaycan dilində olmayan materialların tərcüməsi;
-i) “coğrafi göstəricinin adında “Şuşa” sözündən (“Şuşa” sözü olan söz birləşməsindən) istifadə olunduqda, bu barədə Şuşa Şəhəri Dövlət Qoruğu İdarəsinin razılığı barədə sənəd.[^24]
+i) “coğrafi göstəricinin adında “Şuşa” sözündən (“Şuşa” sözü olan söz birləşməsindən) istifadə olunduqda, bu barədə Şuşa Şəhəri Dövlət Qoruğu İdarəsinin razılığı barədə sənəd.[^26]
 2.1.2. İlkin ekspertiza keçirilərkən IV fəslinin 2.1.1 bəndində göstərilən məlumat və sənədlərin olması və həmin bəndin “a”, “b”, “c”, “ç”, “d”, “e” yarımbəndlərində sadalanan sənədlərin bu Qaydaların tələblərinə uyğunluğu yoxlanılır.
 2.1.3. İddia sənədinin daxil olma tarixi bu Qaydaların IV fəslinin 2.1.1 bəndinin “a”, “b”, “c”, “ç”, “d”, “e” yarımbəndlərində sadalanan sənədlərin və məlumatların daxil olma tarixi üzrə müəyyən edilir.
 2.2. İddia sənədi materiallarında çatışmayan sənədlər və ya düzəlişlər üzrə sorğu
 2.2.1. İlkin ekspertiza mərhələsində iddia sənədinin bu Qaydaların tələblərinə uyğun tərtib olunmadığı müəyyən edildikdə, iddiaçıya aşkar olunmuş səhvlər və (və ya) tələb olunan əlavə sənədlər barədə sorğu göndərilir. İddiaçı sorğunu aldığı tarixdən 2 ay müddətində ona cavab verməlidir.
-Bu müddət iddiaçının verdiyi vəsatətə əsasən xidmət haqqını (ödənişi) ödəmək şərtilə 2 ay uzadıla bilər.[^25]
+Bu müddət iddiaçının verdiyi vəsatətə əsasən xidmət haqqını (ödənişi) ödəmək şərtilə 2 ay uzadıla bilər.[^27]
 2.2.2. Sorğu üçün aşağıdakılar əsas götürülür:
 iddia sənədi materiallarında bu Qaydaların IV fəslinin 2.1.1 bəndində göstərilən məlumatların və (və ya) sənədlərin olmaması;
-ödənilmiş xidmət haqqının (ödənişin) məbləğinin müəyyən edilmiş məbləğə uyğun gəlməməsi.[^26]
+ödənilmiş xidmət haqqının (ödənişin) məbləğinin müəyyən edilmiş məbləğə uyğun gəlməməsi.[^28]
 İddia sənədinin baxılması gedişində ekspert iddiaçıdan onun üçün zəruri olan əlavə sənəd tələb edə bilər.
 2.2.3. İddiaçı tərəfindən sorğuya verilən cavab qənaətbəxş hesab edilmədikdə, ona təkrar sorğu göndərilə bilər.
 2.2.4. İddiaçı bu Qaydaların IV fəslinin 2.1.1 yarımbəndində göstərilən müddəti pozarsa və ya ekspertizanın tələbinə cavab verməzsə, iddia sənədi verilməmiş sayılır və bu barədə iddiaçıya bildiriş göndərilir.
@@ -188,7 +188,7 @@ qeydiyyata alınmaq üçün və coğrafi göstəricidən istifadə hüququnun ve
 iddia sənədində coğrafi göstəricinin hüquqlarının göstərilməməsi;
 iddia sənədində əmtəələrin və ya xidmətlərin xüsusi əlamətlərinin təsvirinin göstərilməməsi.
 3. Coğrafi göstəricinin ekspertizası
-3.1. İddia olunan coğrafi göstəricinin ekspertizası baxılmaq üçün qəbul edilmiş iddia sənədi üzrə ilkin ekspertiza başa çatdıqdan sonra 2 ay ərzində həyata keçirilir.[^27]
+3.1. İddia olunan coğrafi göstəricinin ekspertizası baxılmaq üçün qəbul edilmiş iddia sənədi üzrə ilkin ekspertiza başa çatdıqdan sonra 2 ay ərzində həyata keçirilir.[^29]
 Ekspertiza mərhələsində iddia olunan sənədlər barəsində aşağıdakılar yoxlanılır:
 yoxlanılması ilkin ekspertiza gedişində həyata keçirilən iddia sənədi materiallarından başqa, iddia sənədi materiallarının bu Qaydalarda nəzərdə tutulmuş və ona qoşulan sənədlərin məzmununa və tərtibinə görə qoyulan tələblərə uyğunluğu;
 iddiaçının göstərilən coğrafi obyektdə yerləşməsi və həmin coğrafi obyekt üçün səciyyəvi olan xüsusi xassəli əmtəə istehsal etməsi və ya xidmət göstərməsi barədə yerli icra hakimiyyəti orqanının rəyinin olması;
@@ -200,7 +200,7 @@ iddia sənədi verilən tarixə qədər coğrafi obyekt adının əmtəələrin 
 coğrafi obyektin adı əvvəllər əmtəənin fərdiləşdirilməsi üçün tətbiq edildiyi, lakin iddia sənədi verilən vaxtdan əmtəənin istehsal yerinin coğrafi göstəricisi olmaq və onun xüsusi xassələrini səciyyələndirmək qabiliyyətini itirdiyi halda, o, Azərbaycan Respublikasında müəyyən növ əmtəənin (növ anlayışı) hazırlanma yeri ilə bağlı olmayan işarəsi kimi ümumi istifadəyə daxil olmuş işarə sayılır;
 qeydiyyata almaq və coğrafi göstəricidən istifadə hüququnun verilməsi üçün və ya artıq qeydiyyata alınmış coğrafi göstəricidən istifadə hüququ verilməsi tələb edilən ərizədə əmtəələrin və ya xidmətlərin, göstərilən coğrafi obyektin sərhədlərində olması;
 əmtəənin və ya xidmətin xüsusi xassələrinin təsvirinin olması və onların yerli icra hakimiyyəti orqanının rəyinə uyğunluğu.
-3.2.1. İddia edilən nişan üzrə ekspertizanın nəticəsi əsasında rədd qərarı qəbul etməzdən əvvəl iddiaçıya bu barədə müvafiq bildiriş göndərilir. İddiaçı ekspertizanın nəticəsi ilə razılaşmadıqda, bildiriş aldığı tarixdən 2 (iki) ay ərzində öz dəlillərini ekspertizanı aparan tərəfə təqdim edə bilər.[^28]
+3.2.1. İddia edilən nişan üzrə ekspertizanın nəticəsi əsasında rədd qərarı qəbul etməzdən əvvəl iddiaçıya bu barədə müvafiq bildiriş göndərilir. İddiaçı ekspertizanın nəticəsi ilə razılaşmadıqda, bildiriş aldığı tarixdən 2 (iki) ay ərzində öz dəlillərini ekspertizanı aparan tərəfə təqdim edə bilər.[^30]
 3.3. Coğrafi göstəricinin qeydiyyatına və ondan istifadə hüququnun verilməsinə dair qərar. Artıq qeydiyyata alınmış coğrafi göstəricidən istifadə hüququnun verilməsinə dair qərar
 3.3.1. İddia olunan nişanın (işarənin) bu Qaydaların tələblərinə uyğunluğu müəyyən edilərkən, həmin nişanın (işarənin) reyestrdə qeydiyyatı olmadıqda, coğrafi göstəricinin qeydiyyata alınması və ondan istifadə hüququnun verilməsinə dair qərar çıxarılır.
 3.3.2. İddia olunan nişanın (işarənin) bu Qaydalara uyğunluğu müəyyən edilərkən, həmin nişanın (işarənin) reyestrdə qeydiyyatı olduğu halda artıq qeydiyyata alınmış coğrafi göstəricidən istifadə hüququnun verilməsinə dair qərar çıxarılır.
@@ -221,18 +221,18 @@ yerli icra hakimiyyəti orqanının rəyinə əsasən əmtəənin və ya xidmət
 iddia olunan nişan (işarə) coğrafi göstəricinin nəzərdə tutulmuş olduğu əmtəənin özünün adını ehtiva edirsə.
 4.3. Əlavə materiallar iddia sənədinin mahiyyətini dəyişdirən sayıldıqda, ekspertizanın qərarına qədər iddiaçıdan əlavə materiallara daxil edilmiş bu cür məlumatlara əsas verən sənəd tələb olunur.
 5. İddia sənədi barəsində ekspertizanın qərarından şikayət verilməsi
-5.1. İddiaçı iddia olunmuş coğrafi göstəricinin ilkin ekspertizası və ya ekspertizası nəticəsində qəbul olunmuş qərarla razılaşmadıqda, qərarı aldığı tarixdən 3 ay müddətində Apellyasiya şurasına şikayət verə bilər. [^29]
-5.2. Apellyasiya şurası etiraza onun daxil olduğu tarixdən 3 ay ərzində baxır.[^30]
+5.1. İddiaçı iddia olunmuş coğrafi göstəricinin ilkin ekspertizası və ya ekspertizası nəticəsində qəbul olunmuş qərarla razılaşmadıqda, qərarı aldığı tarixdən 3 ay müddətində Apellyasiya şurasına şikayət verə bilər. [^31]
+5.2. Apellyasiya şurası etiraza onun daxil olduğu tarixdən 3 ay ərzində baxır.[^32]
 5.3. İddiaçının və ya patent müvəkkilinin Apellyasiya şurasında iddiaya baxılmasında iştirak etmək və çıxarılmış qərarın materialları ilə tanış olmaq hüququ vardır.
 5.4. İddiaçı Apellyasiya şurasının qərarını aldığı tarixdən 3 ay ərzində həmin qərardan məhkəmə qaydasında şikayət verə bilər.
 6. Ötürülən müddətin bərpası
-6.1. Apellyasiya şurasına etirazın verilmə müddəti iddiaçı tərəfindən ötürüldükdə, həmin müddət iddiaçının əsaslandırılmış vəsatətinə əsasən və əlavə dövlət rüsumu ödəmək şərtilə Agentlik tərəfindən əlavə olaraq 6 ay keçənədək bərpa edilə bilər.[^31]
+6.1. Apellyasiya şurasına etirazın verilmə müddəti iddiaçı tərəfindən ötürüldükdə, həmin müddət iddiaçının əsaslandırılmış vəsatətinə əsasən və əlavə dövlət rüsumu ödəmək şərtilə Agentlik tərəfindən əlavə olaraq 6 ay keçənədək bərpa edilə bilər.[^33]
 6.2. Ötürülən müddətin bərpasına dair əsaslandırılmış vəsatətlə birgə ekspertizanın tələblərinə uyğun tərtib olunmuş zəruri sənədlər və ötürülmüş müddət üçün müəyyən edilmiş rüsumun ödənildiyini təsdiqləyən sənəd təqdim olunmalıdır. Həmin sənədlər təqdim edilmədikdə vəsatət verilməmiş sayılır.
 7. Coğrafi göstəricinin qeydə alınması
-Qeydə alınması haqqında qərar qəbul edildikdə iddiaçı 4 ay ərzində dövlət rüsumu ödədikdən sonra əmtəə nişanları və ya coğrafi göstəricilər qeydə alınır, onlara dair məlumat dərc edilir və şəhadətnamə verilir. İddiaçı müəyyən edilən müddət ərzində dövlət rüsumunu ödəmədikdə, əlavə haqq ödəmək şərtilə ona əlavə olaraq 4 (dörd) ay möhlət verilir. Bu şərtlər yerinə yetirilmədiyi halda, ekspertizanın qərarı ləğv edilmiş sayılır və iddia sənədi geri çağırılmış hesab edilir.[^32]
-Ekspertizanın qərarına və Apellyasiya şurasının etirazla bağlı müsbət qərarına əsasən 1 ay ərzində Agentlik coğrafi göstəricini reyestrdə qeydə alır. [^33]
+Qeydə alınması haqqında qərar qəbul edildikdə iddiaçı 4 ay ərzində dövlət rüsumu ödədikdən sonra əmtəə nişanları və ya coğrafi göstəricilər qeydə alınır, onlara dair məlumat dərc edilir və şəhadətnamə verilir. İddiaçı müəyyən edilən müddət ərzində dövlət rüsumunu ödəmədikdə, əlavə haqq ödəmək şərtilə ona əlavə olaraq 4 (dörd) ay möhlət verilir. Bu şərtlər yerinə yetirilmədiyi halda, ekspertizanın qərarı ləğv edilmiş sayılır və iddia sənədi geri çağırılmış hesab edilir.[^34]
+Ekspertizanın qərarına və Apellyasiya şurasının etirazla bağlı müsbət qərarına əsasən 1 ay ərzində Agentlik coğrafi göstəricini reyestrdə qeydə alır. [^35]
 8. Coğrafi göstəricilərlə bağlı iddia sənədinin qəbulu və onların ekspertizasının təşkili
-Coğrafi göstəricilərlə bağlı iddia sənədinin qəbulunu (iddia sənədinin ilkin ekspertizası və ekspertizası daxil olmaqla), coğrafi göstəricilərə dair ilkinliyin müəyyən edilməsini, iddia sənədinin materiallarının tamamlanmasına, dəqiqləşdirilməsinə və ona düzəliş edilməsinə və iddia sənədlərinin (o cümlədən, ilkinlik üzrə sənədlərin) təqdim edilmə müddətinin uzadılmasına dair vəsatətlərə baxılmasını SMPDK tərəfindən yaradılmış ixtisaslaşmış hüquqi şəxs həyata keçirir.[^34]
+Coğrafi göstəricilərlə bağlı iddia sənədinin qəbulunu (iddia sənədinin ilkin ekspertizası və ekspertizası daxil olmaqla), coğrafi göstəricilərə dair ilkinliyin müəyyən edilməsini, iddia sənədinin materiallarının tamamlanmasına, dəqiqləşdirilməsinə və ona düzəliş edilməsinə və iddia sənədlərinin (o cümlədən, ilkinlik üzrə sənədlərin) təqdim edilmə müddətinin uzadılmasına dair vəsatətlərə baxılmasını SMPDK tərəfindən yaradılmış ixtisaslaşmış hüquqi şəxs həyata keçirir.[^36]
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 1. 23 mart 2002-ci il tarixli 45 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2002-ci il, № 3, maddə 148)
 2. 10 mart 2004-cü il tarixli 27 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2004-cü il, № 3, maddə 193)
@@ -245,6 +245,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 9. 29 dekabr 2019-cu il tarixli 517 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 31 dekabr 2019-cu il, № 293, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cı il, № 12, maddə 2097)
 10. 30 sentyabr 2022-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 30 sentyabr 2022-ci il, “Xalq” qəzeti, 2 oktyabr 2022-ci il, № 214, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 9, maddə 1110)
 11. 12 yanvar 2024-cü il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 yanvar 2024-cü il, “Azərbaycan” qəzeti, 16 yanvar 2024-cü il, № 8, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 1, maddə 73)
+12. 22 sentyabr 2025-ci il tarixli 276 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 25 sentyabr 2025-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 876)
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 
 [^1]: 10 mart 2004-cü il tarixli 27 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə 6-cı, 8-ci, 11-ci, 13.2-ci, 13.3-cü bəndlərində, III fəslin adında, 15.1-ci, 15.2-ci, 15.3-cü, 15.6-cı, 15.7-ci, 16-cı, 16.1-ci, 16.3-cü, 17.1-ci, 17.2-ci, 17.3-cü, 17.4-cü, 17.6-cı bəndlərində, IV fəslin adında, 22.1-ci, 23.1-ci, 23.2-ci, 23.4-cü, 24.4-cü, 25.2-ci, 30.1-ci, 30.2-ci, 30.3-cü, 31.1-ci, 31.2-ci, 31.3-cü, 34.1-ci və 35.1-ci bəndlərində "DETK" qısaldılmış ifadəsi "SMPDA" qısaldılmış ifadəsi ilə əvəz edilmişdir.
@@ -260,40 +261,46 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^7]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2-ci bəndə yeddinci abzas əlavə edilmişdir.
 [^8]: 18 dekabr 2018-ci il tarixli 539 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın II fəslin 1-ci hissəsinin ikinci, üçüncü, beşinci və altıncı abzaslarında, 3-cü hissəsinin dördüncü abzasında, 6-cı hissəsinin ikinci abzasında, III fəslin adında, 1.1-ci, 1.2-ci, 1.3-cü bəndlərində, 2-ci hissəsində, 2.1-ci bəndinin ikinci abzasında, 2.3-cü (hər iki halda) bəndində, 3.2-ci bəndinin birinci abzasının ikinci cümləsində, 3.3-cü bəndinin birinci və üçüncü cümlələrində ismin müvafiq hallarında “SMPDK” abreviaturası ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
 [^9]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə II fəsil üzrə 1-ci bəndin beşinci abzasında "iddia sənədini SMPDK-ya yalnız patent müvəkkili vasitəsi ilə verirlər" sözləri "SMPDK ilə hüquqi əhəmiyyətli işləri yalnız patent müvəkkilləri vasitəsilə aparırlar" sözləri ilə əvəz edilmişdir.
-[^10]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd üzrə beşinci abzasda "şəkli" sözü "işarəsi" sözü ilə əvəz edilmişdir.
-[^11]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin on birinci abzasında "dövlət rüsumunun" sözləri "müəyyən edilmiş haqqın" sözləri ilə əvəz edilmişdir.
+[^10]: 22 sentyabr 2025-ci il tarixli 276 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın II fəslinin 2-ci hissəsinin beşinci abzası yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    iddiaçının adı, yerləşdiyi və ya yaşadığı yer, imzası (iddia sənədi patent müvəkkili vasitəsi ilə verildikdə, patent müvəkkilinin soyadı, adı, ünvanı və imzası);
+[^11]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd üzrə beşinci abzasda "şəkli" sözü "işarəsi" sözü ilə əvəz edilmişdir.
+[^12]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissənin on birinci abzasında "dövlət rüsumunun" sözləri "müəyyən edilmiş haqqın" sözləri ilə əvəz edilmişdir.
     25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın II fəslin 2-ci hissənin on birinci abzasında “müəyyən edilmiş haqqın” sözləri “xidmət haqqının (ödənişin)” sözləri ilə əvəz edilmişdir.
-[^12]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd üzrə on ikinci abzasda "xidmətlərin siyahısı," sözlərindən sonra "onların" sözü əlavə edilmişdir.
-[^13]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissənin dördüncü abzasının ikinci cümləsində "Əlavə dövlət rüsumu" sözləri "Müəyyən edilmiş haqq" sözləri ilə əvəz edilmişdir.
+[^13]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd üzrə on ikinci abzasda "xidmətlərin siyahısı," sözlərindən sonra "onların" sözü əlavə edilmişdir.
+[^14]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü hissənin dördüncü abzasının ikinci cümləsində "Əlavə dövlət rüsumu" sözləri "Müəyyən edilmiş haqq" sözləri ilə əvəz edilmişdir.
     25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın II fəslin 3-cü hissənin dördüncü abzasının ikinci cümləsində “Müəyyən edilmiş haqq” sözləri “İddiaçının vəsatəti əsasında və xidmət haqqı (ödəniş)” sözləri ilə əvəz əvəz edilmişdir.
-[^14]: 10 mart 2004-cü il tarixli 27 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə 7.1-ci bəndində "50x50 mm" sözləri "80x80 mm" sözləri ilə əvəz edilmişdir.
-[^15]: 12 yanvar 2024-cü il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın II fəslinin 7.3-cü bəndinin ikinci abzasının ikinci cümləsində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir və həmin abzasdan “, o cümlədən şərablar və spirtli içkilərin” sözləri çıxarılmışdır.
-[^16]: 30 sentyabr 2022-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın 7.5-ci bəndə yeni məzmunda dördüncü abzas əlavə edilmişdir.
-[^17]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın III fəslin 3.2-ci bəndin ikinci, üçüncü, dördüncü abzaslarında ismin müvafiq hallarında “haqq” sözü ismin müvafiq hallarında “xidmət haqqı (ödəniş)” sözləri ilə əvəz edilmişdir.
-[^18]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.2-ci bəndin ikinci, üçüncü və dördüncü abzaslarında ismin müvafiq hallarında "rüsum" sözü ismin müvafiq hallarında "haqq" sözü ilə əvəz edilmişdir.
-[^19]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın III fəslin 5.4-cü bənddə “15-ci bəndində” sözləri “6-cı hissəsində” sözləri ilə əvəz edilmişdir.
-[^20]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci və 6.4-cü bəndlərdə "rüsum" sözü "haqq" sözü ilə əvəz edilmişdir.
+[^15]: 10 mart 2004-cü il tarixli 27 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə 7.1-ci bəndində "50x50 mm" sözləri "80x80 mm" sözləri ilə əvəz edilmişdir.
+[^16]: 12 yanvar 2024-cü il tarixli 6 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın II fəslinin 7.3-cü bəndinin ikinci abzasının ikinci cümləsində “ərzaq” sözü “qida” sözü ilə əvəz edilmişdir və həmin abzasdan “, o cümlədən şərablar və spirtli içkilərin” sözləri çıxarılmışdır.
+[^17]: 30 sentyabr 2022-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın 7.5-ci bəndə yeni məzmunda dördüncü abzas əlavə edilmişdir.
+[^18]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın III fəslin 3.2-ci bəndin ikinci, üçüncü, dördüncü abzaslarında ismin müvafiq hallarında “haqq” sözü ismin müvafiq hallarında “xidmət haqqı (ödəniş)” sözləri ilə əvəz edilmişdir.
+[^19]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.2-ci bəndin ikinci, üçüncü və dördüncü abzaslarında ismin müvafiq hallarında "rüsum" sözü ismin müvafiq hallarında "haqq" sözü ilə əvəz edilmişdir.
+[^20]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın III fəslin 5.4-cü bənddə “15-ci bəndində” sözləri “6-cı hissəsində” sözləri ilə əvəz edilmişdir.
+[^21]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci və 6.4-cü bəndlərdə "rüsum" sözü "haqq" sözü ilə əvəz edilmişdir.
     25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın III fəslin 6.1-ci bənddə “və müəyyən edilmiş əlavə haqq ödəmək şərtilə” sözləri “xidmət haqqını (ödənişi) ödəmək şərtilə” sözləri ilə əvəz edilmişdir.
-[^21]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın III fəslin 6.4-cü bənddə “və ya ödənilən haqq” sözləri “və ya ödənilən xidmət haqqı (ödəniş)” sözləri ilə və “15.1 və 15.2 bəndlərinə” sözləri “6.1-ci və 6.2-ci bəndlərinə” sözləri ilə əvəz edilmişdir.
-[^22]: 18 dekabr 2018-ci il tarixli 539 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin adında, 1.1-ci bəndinin birinci və ikinci cümlələrində, 2.1-ci və 6.1-ci bəndlərində ismin müvafiq hallarında “SMPDK” abreviaturası ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
-[^23]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.1.1-ci yarımbəndin "ə)" yarımbəndində "dövlət rüsumunun" sözləri "müəyyən edilmiş haqqın" sözləri ilə əvəz edilmişdir.
+[^22]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın III fəslin 6.4-cü bənddə “və ya ödənilən haqq” sözləri “və ya ödənilən xidmət haqqı (ödəniş)” sözləri ilə və “15.1 və 15.2 bəndlərinə” sözləri “6.1-ci və 6.2-ci bəndlərinə” sözləri ilə əvəz edilmişdir.
+[^23]: 18 dekabr 2018-ci il tarixli 539 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin adında, 1.1-ci bəndinin birinci və ikinci cümlələrində, 2.1-ci və 6.1-ci bəndlərində ismin müvafiq hallarında “SMPDK” abreviaturası ismin müvafiq hallarında “Agentlik” sözü ilə əvəz edilmişdir.
+[^24]: 22 sentyabr 2025-ci il tarixli 276 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslinin 2.1.1-ci yarımbəndinin “b)” abzası yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    b) iddiaçının adı, yerləşdiyi və ya yaşadığı yer, imzası (iddia sənədi patent müvəkkili vasitəsi ilə verildikdə, patent müvəkkilinin soyadı, adı, ünvanı və imzası);
+[^25]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.1.1-ci yarımbəndin "ə)" yarımbəndində "dövlət rüsumunun" sözləri "müəyyən edilmiş haqqın" sözləri ilə əvəz edilmişdir.
     25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin 2.1.1-ci yarımbəndin səkkizinci abzasında “müəyyən edilmiş haqqın” sözləri “xidmət haqqının (ödənişin)” sözləri ilə əvəz edilmişdir.
-[^24]: 30 sentyabr 2022-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin 2.1.1-ci yarımbəndinin “x)” abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda “i)” abzası əlavə edilmişdir.
-[^25]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.1-ci yarımbəndin ikinci abzasında "dövlət rüsumunu" sözləri "haqqı" sözü ilə əvəz edilmişdir.
+[^26]: 30 sentyabr 2022-ci il tarixli 377 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin 2.1.1-ci yarımbəndinin “x)” abzasının sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda “i)” abzası əlavə edilmişdir.
+[^27]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.1-ci yarımbəndin ikinci abzasında "dövlət rüsumunu" sözləri "haqqı" sözü ilə əvəz edilmişdir.
     25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin 2.2.1-ci yarımbəndin ikinci abzasında "əlavə haqqı ödəmək şərti ilə" sözləri “xidmət haqqını (ödənişi) ödəmək şərtilə” sözləri ilə əvəz edilmişdir.
-[^26]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.2-ci yarımbəndin üçüncü abzasında "rüsumun" sözü "haqqın" sözü ilə əvəz edilmişdir.
+[^28]: 19 noyabr 2012-ci il tarixli 271 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2.2.2-ci yarımbəndin üçüncü abzasında "rüsumun" sözü "haqqın" sözü ilə əvəz edilmişdir.
     25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin 2.2.2-ci yarımbəndin üçüncü abzasında “haqqın” sözü “xidmət haqqının (ödənişin)” sözləri ilə əvəz edilmişdir.
-[^27]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.1-ci bəndin birinci abzasında "sonra" sözündən sonra "2 ay ərzində" sözləri əlavə edilmişdir.
-[^28]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.2.1-ci yarımbənd əlavə edilmişdir.
-[^29]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.1-ci, 5.2-ci, 5.3-cü, 5.4-cü, 6.1-ci bəndlərdə və 7-ci bəndin ikinci abzasında ismin müvafiq hallarında "Apellyasiya komissiyası" sözləri ismin müvafiq hallarında "Apellyasiya şurası" sözləri ilə əvəz edilmişdir.
-[^30]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.2-ci bənddə "2" rəqəmi "3" rəqəmi ilə əvəz edilmişdir.
-[^31]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci bənddə "əsasən" sözündən sonra "və əlavə dövlət rüsumu ödəmək şərtilə" sözləri, ikinci halda "tərəfindən" sözündən sonra isə "əlavə olaraq" sözləri əlavə edilmişdir.
-[^32]: 23 mart 2002-ci il tarixli 45 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə "Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları"nın IV-cü fəslinin 7-ci bəndinin ikinci abzası yeni redaksiyada verilmişdir
+[^29]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.1-ci bəndin birinci abzasında "sonra" sözündən sonra "2 ay ərzində" sözləri əlavə edilmişdir.
+[^30]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3.2.1-ci yarımbənd əlavə edilmişdir.
+[^31]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.1-ci, 5.2-ci, 5.3-cü, 5.4-cü, 6.1-ci bəndlərdə və 7-ci bəndin ikinci abzasında ismin müvafiq hallarında "Apellyasiya komissiyası" sözləri ismin müvafiq hallarında "Apellyasiya şurası" sözləri ilə əvəz edilmişdir.
+[^32]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.2-ci bənddə "2" rəqəmi "3" rəqəmi ilə əvəz edilmişdir.
+[^33]: 19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 6.1-ci bənddə "əsasən" sözündən sonra "və əlavə dövlət rüsumu ödəmək şərtilə" sözləri, ikinci halda "tərəfindən" sözündən sonra isə "əlavə olaraq" sözləri əlavə edilmişdir.
+[^34]: 23 mart 2002-ci il tarixli 45 nömrəli Azərbaycan Respublikasının Nazirlər Kabinetinin Qərarı ilə "Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları"nın IV-cü fəslinin 7-ci bəndinin ikinci abzası yeni redaksiyada verilmişdir
     Əvvəlki redaksiyada deyilirdi:
     İddiaçı coğrafi göstəricinin qeydə alınması, ona dair məlumatın dərci və şəhadətnamənin verilməsi barədə bildiriş aldığı tarixdən 2 ay ərzində dövlət rüsumu ödəməlidir.
     19 sentyabr 2009-cu il tarixli 148 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 7-ci bəndin birinci abzasında "iddiaçı" sözündən sonra "2 ay ərzində" sözləri əlavə edilmişdir və həmin abzasa ikinci və üçüncü cümlələr əlavə edilmişdir.
     13 sentyabr 2012-ci il tarixli 197 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları"nın IV fəslinin 7-ci hissəsinin ikinci abzasının birinci cümləsində "2" rəqəmi "4" rəqəmi ilə əvəz edilmişdir.
     29 dekabr 2019-cu il tarixli 517 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslinin 7-ci hissəsinin ikinci abzasının ikinci cümləsində “dövlət rüsumu” sözləri “haqq” sözü ilə əvəz edilmişdir.
-[^33]: 18 dekabr 2018-ci il tarixli 539 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin 7-ci hissənin üçüncü abzasında “SMPDK” abreviaturası “Agentlik” sözü ilə əvəz edilmişdir.
-[^34]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslə yeni məzmunda 8-ci hissə əlavə edilmişdir.
+[^35]: 18 dekabr 2018-ci il tarixli 539 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslin 7-ci hissənin üçüncü abzasında “SMPDK” abreviaturası “Agentlik” sözü ilə əvəz edilmişdir.
+[^36]: 25 iyun 2014-cü il tarixli 206 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın IV fəslə yeni məzmunda 8-ci hissə əlavə edilmişdir.
     18 dekabr 2018-ci il tarixli 539 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Coğrafi göstəricini qeydə almaq üçün iddia sənədinin verilməsi və ekspertizası Qaydaları”nın 8-ci hissə ləğv edilmişdir.
