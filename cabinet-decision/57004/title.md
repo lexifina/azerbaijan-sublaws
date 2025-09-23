@@ -12,7 +12,7 @@ QAYDALARI
 1. Ümumi müddəalar
 1.1. Bu Qaydalar “Standartlaşdırma haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 5.4-cü maddəsinə uyğun olaraq hazırlanmışdır və standartlaşdırma sahəsində normativ sənədlərin hazırlanması, razılaşdırılması, ekspertizası, qəbul edilməsi, dövlət reyestrinə və fonduna daxil edilməsi, dəyişiklik edilməsi və nəşri qaydalarını müəyyən edir.
 1.2. Bu Qaydalarda istifadə olunan anlayışlar aşağıdakı mənaları ifadə edir:
-1.2.1. milli standartlaşdırma qurumu - Qanunun 1.0.18-ci maddəsinə əsasən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin (bundan sonra - AİBNDX) tabeliyində olan “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs;
+1.2.1. milli standartlaşdırma qurumu - Qanunun 1.0.18-ci maddəsinə əsasən Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin (bundan sonra – ARPAİBNDA) tabeliyində olan “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs;[^1]
 1.2.2. milli standartlaşdırma proqramı - dövlət standartlarının hazırlanması işlərinin planlaşdırılması məqsədilə milli standartlaşdırma qurumu tərəfindən formalaşdırılan, təsdiq edilən və nəşr edilən proqram;
 1.2.3. maraqlı tərəflər - standartlaşdırma üzrə normativ sənədləri tətbiq edən və ya həmin sənədlərin hazırlanmasında maraqlı olan dövlət orqanları (qurumları), hüquqi və fiziki şəxslər.
 1.3. Aşağıdakılara dair texniki şərtlər (bildirişlər) şamil edilmişdir:
@@ -77,7 +77,7 @@ QAYDALARI
 2.2.14. İlkin dövlət standartının dövlət standartı kimi qəbul edilməsi barədə qərar qəbul edildikdə bu Qaydaların 4-cü və 6-cı hissələrinə uyğun iş aparılır.
 2.2.15. İlkin dövlət standartının növbəti 2 (iki) il müddətinə qüvvədə qalması barədə qərar qəbul edildikdə bu Qaydaların 4-cü hissəsinə uyğun iş aparılır.
 2.2.16. İlkin dövlət standartının qüvvədən düşməsi barədə qərar qəbul edildikdə 5 (beş) iş günü müddətində milli standartlaşdırma qurumu tərəfindən aidiyyəti texniki komitəyə məlumat verilir və qərar milli standartlaşdırma qurumunun rəsmi internet səhifəsində yerləşdirilir.
-2.3. Beynəlxalq, regional, dövlətlərarası və xarici dövlətlərin standartları (bundan sonra - beynəlxalq standart) milli standartlaşdırma qurumunun qərarı ilə dövlət standartı kimi qəbul edilərək Azərbaycan Respublikasının ərazisində birbaşa tətbiqi “Standartlaşdırma haqqında” Azərbaycan Respublikası Qanununun 18.2-ci maddəsinə uyğun olaraq həyata keçirilir.
+2.3. Beynəlxalq, regional, dövlətlərarası və xarici dövlətlərin standartları (bundan sonra – beynəlxalq standart) milli standartlaşdırma qurumunun qərarı ilə dövlət standartı kimi qəbul edilərək Azərbaycan Respublikasının ərazisində birbaşa tətbiqi “Standartlaşdırma haqqında” Azərbaycan Respublikası Qanununun 18.2-ci maddəsinə uyğun olaraq həyata keçirilir.
 2.4. Texniki şərtlər
 2.4.1. Texniki şərtlər müvafiq sahədə dövlət standartı və ya Azərbaycan Respublikasında birbaşa tətbiq olunan beynəlxalq, regional, dövlətlərarası və xarici dövlət standartları olmadığı təqdirdə və ya təsərrüfat subyekti tərəfindən müəyyən edilmiş yeni texniki həllərin istifadəsini təmin etmək məqsədilə təsərrüfat subyektləri tərəfindən hər hansı mala (işə, xidmətə), onunla əlaqəli prosesə (o cümlədən idarəetmə sisteminə), istehsal metoduna dair işlənilib hazırlanır və qəbul edilir. Texniki şərtlərin hazırlanması prosedurunu təsərrüfat subyekti müstəqil müəyyən edir.
 2.4.2. Təsərrüfat subyekti texniki şərti onun qəbul edildiyi tarixdən 1 (bir) ay müddətində “İnzibati icraat haqqında” Azərbaycan Respublikası Qanununun 30-cu maddəsinə uyğun olaraq tərtib edilmiş ərizəni (VÖEN qeyd edilməklə) aşağıdakı sənədlərlə birlikdə milli standartlaşdırma qurumuna göndərir:
@@ -144,7 +144,7 @@ AZ TŞ 0000000000.000:2000.
 4.3.3. standartlaşdırma üzrə normativ sənədin nişanı;
 4.3.4. standartlaşdırma üzrə normativ sənədin ilkin və ya təkrar nəşri barədə məlumat;
 4.3.5. düzəlişlərin edilməsi haqqında məlumat;
-4.3.6. AİBNDX tabeliyində olan “Azərbaycan Standartlaşdırma İnstitutu” publik hüququ şəxsin loqosu;
+4.3.6. ARPAİBNDA tabeliyində olan “Azərbaycan Standartlaşdırma İnstitutu” publik hüququ şəxsin loqosu;[^2]
 4.3.7. standartlaşdırma üzrə normativ sənədin istinad nömrəsi;
 4.3.8. məlumatı özündə əks etdirən QR kodu;
 4.3.9. standartlaşdırma üzrə normativ sənədi hazırlayan texniki komitə haqqında məlumat;
@@ -168,3 +168,9 @@ AZ TŞ 0000000000.000:2000.
 6. Standartlaşdırma sahəsində normativ sənədlərin nəşri
 6.1. Dövlət standartı və ilkin dövlət standartı milli standartlaşdırma qurumu tərəfindən dövlət reyestrinə daxil edildikdən sonra 1 (bir) iş günü müddətində rəsmi nəşr edilərək dövlət fonduna daxil edilir.
 6.2. Dövlət standartı və ilkin dövlət standartı ilə bağlı bu Qaydaların 4.3-cü bəndində qeyd edilən məlumatlar milli standartlaşdırma qurumunun rəsmi nəşrlərində dərc olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Standartlaşdırma sahəsində normativ sənədlərin hazırlanması, razılaşdırılması, ekspertizası, qəbul edilməsi, dövlət reyestrinə və fonduna daxil edilməsi, dəyişiklik edilməsi və nəşri Qaydaları”nın 1.2.1-ci yarımbəndində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin (bundan sonra - AİBNDX)” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin (bundan sonra – ARPAİBNDA)” sözləri ilə əvəz edilmişdir.
+[^2]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Standartlaşdırma sahəsində normativ sənədlərin hazırlanması, razılaşdırılması, ekspertizası, qəbul edilməsi, dövlət reyestrinə və fonduna daxil edilməsi, dəyişiklik edilməsi və nəşri Qaydaları”nın 4.3.6-cı yarımbəndində “AİBNDX” akronimi “ARPAİBNDA” akronimi ilə əvəz edilmişdir.

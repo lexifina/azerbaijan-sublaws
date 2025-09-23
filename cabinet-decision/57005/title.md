@@ -12,7 +12,7 @@ QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Standartlaşdırma haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 6.6-cı maddəsinə uyğun olaraq milli standartlaşdırma proqramının formalaşdırılması və onda dəyişiklik edilməsi məqsədilə hazırlanmışdır.
 1.2. Bu Qaydanın məqsədləri üçün istifadə olunan əsas anlayışlar aşağıdakı mənaları ifadə edir:
-1.2.1. milli standartlaşdırma qurumu - Qanunun 1.0.18-ci maddəsinə əsasən Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin tabeliyindəki “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs;
+1.2.1. milli standartlaşdırma qurumu - Qanunun 1.0.18-ci maddəsinə əsasən Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin tabeliyindəki “Azərbaycan Standartlaşdırma İnstitutu” publik hüquqi şəxs;[^1]
 1.2.2. milli standartlaşdırma proqramı - dövlət standartlarının hazırlanması işlərinin planlaşdırılması məqsədilə milli standartlaşdırma qurumu tərəfindən formalaşdırılan, təsdiq edilən və nəşr edilən proqram.
 1.3. Bu Qaydada istifadə olunan digər anlayışlar Qanunda nəzərdə tutulmuş mənaları ifadə edir.
 1.4. Dövlət standartlarının hazırlanması işlərinin planlaşdırılması Azərbaycan Respublikasının sosial-iqtisadi inkişafının əsas istiqamətlərinə uyğun olmalı, müasir elmi araşdırmaların nəticələrinə əsaslanmalı və Azərbaycan Respublikasının normativ hüquqi aktlarının tələblərinə cavab verməlidir.
@@ -56,3 +56,8 @@ Milli standartlaşdırma proqramı
 Sıra №-si | BSK-Beynəlxalq standartlar kodu | Dövlət standartı layihəsinin adı | İşlənilib hazırlanması üçün əsas | Əsas normativ baza | İşin yerinə yetirilməsi müddəti | Maliyyə mənbəyi | Sifarişi verən təşkilat | İqtisadi fəaliyyət növü üzrə məhsulun təsnifat kodu
 işin başlanılması | təsdiq üçün layihənin son variantının milli standartlaşdırma qurumuna təqdim edilməsi
 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Milli standartlaşdırma proqramının formalaşdırılması və onda dəyişiklik edilməsi Qaydası”nın 1.2.1-ci yarımbəndində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri ilə əvəz edilmişdir.

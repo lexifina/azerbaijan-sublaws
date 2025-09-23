@@ -1,17 +1,17 @@
 Nəqliyyat vasitələrinə texniki xidmət göstərilməsi haqqında nümunəvi Əsasnamənin, Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında nümunəvi Əsasnamənin və Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında nümunəvi Əsaanmənin təsdiq edilməsi barədə[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-"Yol hərəkəti haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Nəqliyyat vasitələrinə texniki xidmət göstərilməsi haqqında nümunəvi Əsasnamə" təsdiq edilsin (əlavə olunur).
-2. "Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında nümunəvi Əsasnamə" təsdiq edilsin (əlavə olunur).
-3. "Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında nümunəvi Əsasnamə" təsdiq edilsin (əlavə olunur).
+“Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanının icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Nəqliyyat vasitələrinə texniki xidmət göstərilməsi haqqında nümunəvi Əsasnamə” təsdiq edilsin (əlavə olunur).
+2. “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında nümunəvi Əsasnamə” təsdiq edilsin (əlavə olunur).
+3. “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında nümunəvi Əsasnamə” təsdiq edilsin (əlavə olunur).
 4. Bu əsasnamələrin tələblərinin həyata keçirilməsinə nəzarəti öz səlahiyyətləri daxilində Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyi təmin etsinlər.[^2]
 5. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 15 oktyabr 1999-cu il
 № 163
-Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 oktyabr tarixli 163 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
-Nəqliyyat vasitələrinə texniki xidmət göstərilməsi haqqında[^3]
-NÜMUNƏVİ ƏSASNAMƏ
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 oktyabr tarixli 163 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
+Nəqliyyat vasitələrinə texniki xidmət göstərilməsi haqqında nümunəvi
+ƏSASNAMƏ[^3]
 1. Ümumİ müddəalar
 1.1. Bu Əsasnamə “Yol hərəkəti haqqında”, “İstehlakçıların hüquqlarının müdafiəsi haqqında”, “Nəqliyyat haqqında” Azərbaycan Respublikasının qanunlarına, “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanına, “Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi haqqında Əsasnamə”yə və nəqliyyat-yol kompleksi sahəsi haqqında digər normativ hüquqi aktların tələblərinə müvafiq olaraq hazırlanmışdır və Azərbaycan Respublikasının ərazisində nəqliyyat vasitələrinə təminatlı texniki xidmət göstərilməsi qaydalarını müəyyən edir, nəzərdə tutulan xidmətlərin həyata keçirilməsi zamanı istehlakçılar və icraçılar arasında yaranan münasibətləri tənzimləyir.[^4]
 1.2. İstehlakçı — nəqliyyat vasitələrinə texniki xidmət göstərilməsini sifariş verən fiziki və yaxud hüquqi şəxsdir.
@@ -113,9 +113,9 @@ Göstərilən texniki xidmətlərin başlanması və başa çatması müddətlə
 İstehlakçının aldığı penyanın məbləği ayrıca xidmət növünün qiymətindən, əgər bu qiymət müqavilə ilə müəyyənləşdirilməmişdirsə — sifarişin ümumi qiymətindən yüksək ola bilməz.
 Texniki xidmətlərin göstərilməsi haqqında müqavilədə penya daha yüksək ölçüdə təyin edilə bilər.
 Əgər müqavilə ilə texniki xidmətin təcili görülməsi üçün üstəlik təyin edilmişdirsə, sifariş vaxtında yerinə yetirilmədikdə, istehlakçıya penyadan başqa tam həcmdə üstəlik də qaytarılır.
-Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 oktyabr tarixli 163 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
-Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında[^10]
-NÜMUNӘVİ ƏSASNAMƏ
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 oktyabr tarixli 163 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
+Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında nümunәvi
+ƏSASNAMƏ[^10]
 1. Ümumİ müddəalar
 1.1. Bu Əsasnamə “Yol hərəkəti haqqında”, “İstehlakçıların hüquqlarının müdafiəsi haqqında”, “Nəqliyyat haqqında” Azərbaycan Respublikasının qanunlarına, “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanına, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi haqqında Əsasnaməyə və nəqliyyat-yol kompleksi sahəsi haqqında digər normativ hüquqi aktların tələblərinə müvafiq olaraq hazırlanmışdır və Azərbaycan Respublikasının ərazisində mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq, nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir sahələrinin təşkili qaydalarını, təyinatını, strukturunu, vəzifə, funksiya və məsuliyyətini müəyyən edir.[^11]
 1.1-1. Avtonəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları (sahələri) avtonəqliyyat vasitələrinin təmiri və onlara texniki xidmət, nasazlığın aradan qaldırılması, eləcə də onların etibarlı və təhlükəsiz istismarı, həmçinin ekoloji yararlılığı üzrə kompleks işlərin təminatlı şərtlərlə yerinə yetirilməsi məqsədi ilə yaradılır. [^12]
@@ -127,7 +127,7 @@ Avtonəqliyyat müəssisəsində nəqliyyat vasitələrinin sayı 10 və daha ar
 2.2. Təminatlı texniki-təmir sahələri yaşayış məntəqələrində avtomagistralların və yolların kənarında yerləşdirilməklə, istirahət zonalarından, məktəblərdən, uşaq bağçalarından, müalicə ocaqlarından mövcud normalara uyğun məsafədə aralı olmalıdır.
 2.3. Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir sahələrinin texnoloji avadanlıqlarla təchizatı və işçilərinin peşəkarlıq yararlılığı texnoloji prosesin tələblərinə müvafiq olmalıdır. [^14]
 2.3-1. Texniki-təmir sahələrində çalışan şəxslər həmin sahələr tərəfindən Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin təsdiq etdiyi metodiki göstərişlərlə tanış edilir.[^15]
-2.3-2. Texniki-təmir sahələrinin istehsalat-texniki bazası, texnoloji təchizatı və istehsalat sahələrində texnoloji prosesin təşkili Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin müəyyən etdiyi sahə standartlarının tələblərinə uyğun olmalıdır.[^16]
+2.3-2. Texniki-təmir sahələrinin istehsalat-texniki bazası, texnoloji təchizatı və istehsalat sahələrində texnoloji prosesin təşkili Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin müəyyən etdiyi sahə standartlarının tələblərinə uyğun olmalıdır.[^16]
 2.4. təminatlı texniki-təmir sahələrinin layihələndirilməsində və istismarında ətraf mühitin mühafizəsinə dair ekoloji və sanitar-epidemioloji norma və standartlara əməl edilməlidir.
 2.5. Təminatlı texniki-təmir sahələrinin layihələndirilməsi və inşa edilməsi ixtisaslaşma profilini nəzərə almaqla, istehsalat gücünə, müasir tikinti norma və qaydalarına uyğun aparılmalıdır.
 2.6. Təminatlı texniki-təmir sahəsinin istehsalat prosesi ixtisaslaşma profili üzrə yerinə yetirilən işlərin xarakterindən asılı olaraq normativ-texniki sənədlərə uyğun müəyyənləşdirilir.
@@ -179,9 +179,9 @@ Bu tələblərə riayət olunmadığı halda, nəqliyyat vasitələri texniki xi
 Təminat müddəti ixtisaslaşma profilindən, avtonəqliyyat vasitələrinin tip və konstruktiv xüsusiyyətlərindən asılı olaraq, texniki-təmir sahələri tərəfindən mövcud normalar əsasında müəyyən edilir.
 4.3. Təminat müddəti ərzində texniki istismar qaydaları pozulduqda, yol-nəqliyyat hadisəsi baş verdiyi hallarda, nəqliyyat vasitələrini texniki-təmir sahələrindən kənarda təmir etdikdə texniki-təmir sahələri həmin xidmətlərin təminatı üçün məsuliyyət daşımır və sifarişçidən iddia qəbul edilmir.
 4.4. Təminatlı texniki-təmir sahələri (icraçı) ilə sifarişçi (istehlakçı) arasında olan münasibətlər «Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərilməsi haqqında nümunəvi Əsasnamə» ilə tənzimlənir.
-Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 oktyabr tarixli 163 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında[^19]
-NÜMUNӘVİ ƏSASNAMƏ
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1999-cu il 15 oktyabr tarixli 163 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR.
+Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında nümunәvi
+ƏSASNAMƏ[^19]
 1. Ümumİ müddəalar
 1.1. Bu Əsasnamə “Yol hərəkəti haqqında”, “İstehlakçıların hüquqlarının müdafiəsi haqqında”, “Nəqliyyat haqqında” Azərbaycan Respublikasının qanunlarına, “Yol hərəkəti haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1998-ci il 22 noyabr tarixli 24 nömrəli Fərmanına, Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi haqqında Əsasnaməyə və nəqliyyat-yol kompleksi sahəsi haqqında digər normativ hüquqi aktların tələblərinə müvafiq olaraq hazırlanmışdır və Azərbaycan Respublikasının ərazisində mülkiyyət və təşkilati-hüquqi formasından asılı olmayaraq, nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir stansiyalarının təşkili qaydalarını, təyinatını, strukturunu, vəzifə, funksiya və məsuliyyətini müəyyən edir.[^20]
 1.2. Təminatlı texniki-təmir stansiyaları — nəqliyyat vasitələrinə təminatlı texniki xidmətini yerinə yetirən tam təsərrüfat hesablı, özünümaliyyələşdirmə əsasında fəaliyyət göstərən hüquqi şəxsdir.
@@ -199,7 +199,7 @@ Texniki qulluq texniki normalarla nəzərdə tutulmuş yürüş normalarından s
 2.3. Təminatlı texniki-təmir stansiyalarının layihələndirilməsi və inşa edilməsi nəqliyyat vasitələrinin tipini və konstruktiv xüsusiyyətlərini nəzərə almaqla, istehsalat proqramına, müasir tikinti norma və qaydalarına uyğun aparılmalıdır.
 2.4. Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir stansiyalarının texnoloji avadanlıqlarla təchizi və işçilərin peşəkarlıq yararlılığı texnoloji prosesin tələblərinə müvafiq olmalıdır.[^22]
 2.4-1. Texniki-təmir stansiyalarında çalışan şəxslər həmin stansiyalar tərəfindən Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin təsdiq etdiyi metodiki göstərişlərlə tanış edilir.[^23]
-2.4-2. Texniki-təmir stansiyalarının istehsalat-texniki bazası, texnoloji təchizatı və istehsalat sahələrində texnoloji prosesin təşkili Azərbaycan Respublikası İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin müəyyən etdiyi sahə standartlarının tələblərinə uyğun olmalıdır.[^24]
+2.4-2. Texniki-təmir stansiyalarının istehsalat-texniki bazası, texnoloji təchizatı və istehsalat sahələrində texnoloji prosesin təşkili Azərbaycan Respublikası Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin müəyyən etdiyi sahə standartlarının tələblərinə uyğun olmalıdır.[^24]
 2.5. Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir stansiyaları istehsalat proqramından asılı olaraq, müvafiq istehsalat-texniki bazası — binalar, qurğular, avadanlıqlar, alətlər, tərtibatlar və nəzarət-ölçü cihazları ilə təchiz edilməlidir.
 2.6. Təminatlı texniki-təmir stansiyalarının istehsalat sahələri istehsalat proqramından asılı olaraq texniki sistemlərin diaqnostika vasitələrinin və mütərəqqi üsulların tətbiqini nəzərdə tutan texnoloji avadanlıqlarla təchiz edilməlidir.
 2.7. Təminatlı texniki-təmir stansiyalarının layihələndirilməsində və istismarında ətraf mühitin mühafizəsinə dair ekoloji və sanitar-epidemioloji norma və standartlara əməl edilməlidir.
@@ -307,6 +307,7 @@ qismən və tam rəngləmə üçün.
 11. 4 aprel 2022-ci il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 385)
 12. 12 avqust 2022-ci il tarixli 299 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 15 avqust 2022-ci il, “Xalq” qəzeti, 16 avqust 2022-ci il, № 173, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 986)
 13. 5 avqust 2023-cü il tarixli 282 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 avqust 2023-cü il, “Xalq” qəzeti, 10 avqust 2023-cü il, № 168, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1265)
+14. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 aprel 2016-cı il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adından, 1-ci, 2-ci və 3-cü hissələrindən “təminatlı” sözü çıxarılmışdır.
@@ -345,6 +346,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^16]: 15 aprel 2016-cı il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir sahələri haqqında Nümunəvi Əsasnamə”nə yeni məzmunda 2.3-1-ci və 2.3-2-ci bəndlər əlavə edilmişdir.
     30 avqust 2018-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında Nümunəvi Əsasnamə”nin 2.3-2-ci bəndində “Azərbaycan Respublikası Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin” sözləri “Azərbaycan Respublikasının Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri ilə əvəz edilmişdir.
     5 avqust 2023-cü il tarixli 282 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında Nümunəvi Əsasnamə”nin 2.3-2-ci bəndində “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
+    22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir sahələri haqqında Nümunəvi Əsasnamə”nin 2.3-2-ci bəndində “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin” sözləri “Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri ilə əvəz edilmişdir.
 [^17]: 15 aprel 2016-cı il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir sahələri haqqında Nümunəvi Əsasnamə”nin 2.10-cu bənd ləğv edilmişdir.
 [^18]: 15 aprel 2016-cı il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir sahələri haqqında Nümunəvi Əsasnamə”nə yeni məzmunda 2.16-1-ci bənd əlavə edilmişdir.
 [^19]: 15 aprel 2016-cı il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir stansiyaları haqqında Nümunəvi Əsasnamə”nin adından, 1.1-ci, 1.2-ci (birinci halda) bəndlərindən, II hissəsindən, 2.2-2.7-ci, 2.9-cu (hər iki halda), 2.11-2.15-ci, 2.17-2.19-cu, 2.21-2.22-ci bəndlərindən, III hissəsindən, 3.1-ci, 3.7-ci bəndlərindən, IV hissəsindən, 4.1-4.2-ci, 4.7-ci (hər iki halda) bəndlərindən “təminatlı” sözü çıxarılmışdır.
@@ -361,5 +363,6 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^24]: 15 aprel 2016-cı il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir stansiyaları haqqında Nümunəvi Əsasnamə”nə yeni məzmunda 2.4-1-ci və 2.4-2-ci bəndlər əlavə edilmişdir.
     30 avqust 2018-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında Nümunəvi Əsasnamə”nin 2.4-2-ci bəndində “Azərbaycan Respublikası Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsinin” sözləri “Azərbaycan Respublikası Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri ilə əvəz edilmişdir.
     5 avqust 2023-cü il tarixli 282 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında Nümunəvi Əsasnamə”nin 2.4-2-ci bəndində “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin” sözləri ilə əvəz edilmişdir.
+    22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında Nümunəvi Əsasnamə”nin 2.4-2-ci bəndində “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin” sözləri “Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri ilə əvəz edilmişdir.
 [^25]: 24 noyabr 2018-ci il tarixli 498 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə texniki xidmət göstərən texniki-təmir stansiyaları haqqında Nümunəvi Əsasnamə”nin 2.16-cı bəndinin ikinci abzasından “- texniki” sözü çıxarılmışdır.
 [^26]: 15 aprel 2016-cı il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Nəqliyyat vasitələrinə təminatlı texniki xidmət göstərən texniki-təmir stansiyaları haqqında Nümunəvi Əsasnamə”nin yeni məzmunda 2.22-1-ci bənd əlavə edilmişdir.

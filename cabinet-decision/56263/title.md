@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Texniki tənzimləmə haqqında” Azərbaycan Respublikasının 2019-cu il 30 sentyabr tarixli 1669-VQ nömrəli Qanununun icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Malların risk qruplarının təyin edilməsi meyarları” təsdiq edilsin (əlavə olunur).
-2. Azərbaycan Respublikasının İqtisadiyyat Nazirliyi bu Qərardan irəli gələn məsələləri həll etsin.
+2. Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi bu Qərardan irəli gələn məsələləri həll etsin.[^1]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 31 yanvar 2024-cü il
@@ -48,3 +48,8 @@ MEYARLARI
 2.2.3. maldan yarana biləcək təhlükə barədə dövlət orqanlarından (qurumlarından), bələdiyyələrdən, fiziki və hüquqi şəxslərdən daxil olan məlumatlar;
 2.2.4. malın qablaşdırılmasından yarana biləcək təhlükə;
 2.2.5. Qanunun 18.2-ci maddəsinə uyğun olaraq, texniki reqlamentlər qüvvəyə minənədək həmin reqlamentlərin əhatə etdiyi mallara dair standartların, həmçinin uyğunluğun qiymətləndirilməsi ilə bağlı müddəaları müəyyən edən normativ hüquqi aktların tələbləri.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 2-ci hissəsində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.

@@ -2,7 +2,7 @@
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Enerji resurslarından səmərəli istifadə və enerji effektivliyi haqqında” Azərbaycan Respublikasının 2021-ci il 9 iyul tarixli 359-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2021-ci il 20 avqust tarixli 1433 nömrəli Fərmanının 1.1.12-ci yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Enerji istehlak edən və ya enerji istehlakına təsir edən məhsullar üzrə ekoloji dizayn tələbləri” təsdiq edilsin (əlavə olunur).
-2. Azərbaycan Respublikasının Energetika Nazirliyi Azərbaycan Respublikasının İqtisadiyyat Nazirliyi və Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi ilə birlikdə qanunvericiliyin tələblərinə uyğun olaraq enerji istehlak edən və ya enerji istehlakına təsir edən məhsullar üzrə ekoloji dizayn tələblərinə dair texniki reqlamentlərin hazırlanması ilə bağlı tədbirlər həyata keçirsin.
+2. Azərbaycan Respublikasının Energetika Nazirliyi Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi və Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi ilə birlikdə qanunvericiliyin tələblərinə uyğun olaraq enerji istehlak edən və ya enerji istehlakına təsir edən məhsullar üzrə ekoloji dizayn tələblərinə dair texniki reqlamentlərin hazırlanması ilə bağlı tədbirlər həyata keçirsin.[^1]
 3. Bu Qərarın 1-ci hissəsi ilə təsdiq edilmiş “Enerji istehlak edən və ya enerji istehlakına təsir edən məhsullar üzrə ekoloji dizayn tələbləri” “Texniki tənzimləmə haqqında” Azərbaycan Respublikası Qanununun 7.1-ci maddəsinə uyğun olaraq, enerji istehlak edən və ya enerji istehlakına təsir edən məhsullar üzrə ekoloji dizayn tələblərinə dair texniki reqlamentlərlə eyni gündə qüvvəyə minir.
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
@@ -35,9 +35,9 @@ TƏLƏBLƏRİ
 1.5. Bu Tələblərdə istifadə olunan digər anlayışlar Azərbaycan Respublikasının normativ hüquqi aktları ilə müəyyən olunmuş mənaları ifadə edir.
 2. Məhsulların bazara yerləşdirilməsi, habelə ona nəzarət və idxalçının öhdəlikləri
 2.1. Məhsullar bu Tələblərə cavab verdiyi və Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 17 iyul tarixli 216 nömrəli Qərarı ilə təsdiq edilmiş “Uyğunluq nişanının forması, uyğunluq nişanından istifadə və verilməsi Qaydaları”nın tələblərinə uyğun olaraq AZC uyğunluq nişanını daşıdığı halda bazara yerləşdirilir.
-2.2. Texniki reqlamentlərin tələblərinə uyğun olmayan bazarda yerləşdirilmiş məhsullara qarşı nəzarət tədbirləri Azərbaycan Respublikasının İqtisadiyyat Nazirliyi (bundan sonra – Nazirlik) tərəfindən həyata keçirilir.
+2.2. Texniki reqlamentlərin tələblərinə uyğun olmayan bazarda yerləşdirilmiş məhsullara qarşı nəzarət tədbirləri Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.[^2]
 Məhsulların bazara yerləşdirilməsinə nəzarət tədbirləri, o cümlədən yoxlamaların təşkili və aparılması qaydaları, yoxlamalar zamanı yoxlayıcı orqanların, onların vəzifəli şəxslərinin hüquq və vəzifələri, sahibkarların hüquq və maraqlarının müdafiəsi ilə bağlı məsələlər “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq tənzimlənir.
-2.3. İstehlakçılar, həmçinin digər maraqlı tərəflər məhsulun texniki reqlamentin tələblərinə uyğunsuzluğu ilə bağlı məlumatları Nazirliyə təqdim etmək hüququna malikdirlər.
+2.3. İstehlakçılar, həmçinin digər maraqlı tərəflər məhsulun texniki reqlamentin tələblərinə uyğunsuzluğu ilə bağlı məlumatları Agentliyə təqdim etmək hüququna malikdirlər.
 2.4. Texniki reqlamentin tələblərinə uyğun olaraq istehsalçılar istehlakçıları aşağıdakılar barədə məlumatlarla (kağız və ya elektron formada) təmin edirlər:
 2.4.1. məhsulun dayanıqlı istifadəsində istehlakçının rolu;
 2.4.2. məhsulun ekoloji profili və ekodizayn tələbləri;
@@ -140,3 +140,9 @@ Məhsulların bazara yerləşdirilməsinə nəzarət tədbirləri, o cümlədən
 1. məhsulun dizayn spesifikasiyasına və texniki reqlamentin tələblərinə uyğun istehsal olunmasını təmin etmək üçün lazımi tədbirlərin görülməsi;
 2. uyğunsuzluğun müəyyən edilməsi və aradan qaldırılması prosedurunun yaradılması və ona riayət, habelə təshih tədbirləri nəticəsində edilmiş dəyişikliklər barədə məlumatların sənədləşdirilməsi;
 3. ən azı üç ildən bir idarəetmə sisteminin onun tərkib hissələri üzrə həyata keçirildiyinin yoxlanılması.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın 2-ci hissəsində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^2]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Enerji istehlak edən və ya enerji istehlakına təsir edən məhsullar üzrə ekoloji dizayn tələbləri”nin 2.2-ci bəndinin birinci abzasında “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi (bundan sonra – Nazirlik)” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi (bundan sonra – Agentlik)” sözləri ilə, 2.3-cü bəndində isə “Nazirliyə” sözü “Agentliyə” sözü ilə əvəz edilmişdir.

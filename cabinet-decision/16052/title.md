@@ -1,17 +1,16 @@
-"Ekoloji təmiz kənd təsərrüfatı haqqında" Azərbaycan Respublikasının Qanunu ilə bağlı bəzi normativ hüquqi aktların təsdiq edilməsi barədə
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİ QƏRARI
-"Ekoloji təmiz kənd təsərrüfatı haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11-ci bəndlərinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalı Qaydaları", "Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalı Qaydaları, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısı", "Ekoloji təmiz kənd təsərrüfatı subyektlərinə verilən sənədin (sertifikatın) forması və verilməsi Qaydası", "Ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma Qaydaları və akkreditasiya olunmuş orqanların funksiyaları", "Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının sertifikatlaşdırılması Qaydaları və sertifikatın nümunəvi forması", "Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının dövriyyəsi Qaydaları". "Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının markalanması Qaydası", "Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanması və daşınması Qaydaları" təsdiq edilsin (əlavə olunur).[^1]
+“Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikasının Qanunu ilə bağlı bəzi normativ hüquqi aktların təsdiq edilməsi barədə
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
+“Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.4, 1.5, 1.6, 1.7, 1.8, 1.9, 1.10, 1.11-ci bəndlərinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalı Qaydaları”, “Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalı Qaydaları, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin Siyahısı”, “Ekoloji təmiz kənd təsərrüfatı subyektlərinə verilən sənədin (sertifikatın) forması və verilməsi Qaydası”, “Ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma Qaydaları və akkreditasiya olunmuş orqanların funksiyaları”, “Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının sertifikatlaşdırılması Qaydaları və sertifikatın nümunəvi forması”, “Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının dövriyyəsi Qaydaları”,. “Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının markalanması Qaydası”, “Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanması və daşınması Qaydaları” təsdiq edilsin (əlavə olunur).[^1]
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
-Azərbaycan Respublikasının Baş naziri
-A. RASİ-ZADƏ
+Azərbaycan Respublikasının Baş naziri A. RASİZADƏ
 Bakı şəhəri, 8 yanvar 2009-cu il
 № 5
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalı
 QAYDALARI
 1. Ümumi müddəa
-1.1. Bu Qaydalar «Ekoloji təmiz kənd təsərrüfatı haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.4-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalı qaydalarını tənzimləyir.
+1.1. Bu Qaydalar “Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.4-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalı qaydalarını tənzimləyir.
 1.2. Eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalının məqsədi mövcud bazarın və əhalinin kənd təsərrüfatı məhsullarına olan tələbatının ödənilməsini təmin etməkdir.
 2. Eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalı
 2.1. Eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsalı Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi, Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyi, müşahidə və sertifikatlaşdırma orqanlarının nümayəndələrindən təşkil olunmuş Komissiya tərəfindən subyektin müraciəti əsasında ekoloji təmiz kənd təsərrüfatının ümumi prinsiplərinə əsaslanaraq, aşağıdakı müstəsna hallarda icazə verilir: [^2]
@@ -25,17 +24,17 @@ QAYDALARI
 - ekoloji təmiz kənd təsərrüfatı vasitələri (biopreparatlar, toxumlar və s.) üçün ayrıca anbar olmalı və bu anbar işarələnməlidir;
 - ekoloji təmiz kənd təsərrüfatı məhsulları üçün ayrıca çiləyici cihazlar olmalı və onlar işarələnib ayrıca saxlanılmalıdır;
 - ekoloji təmiz kənd təsərrüfatı məhsulları xüsusi yığım vasitələri ilə toplanmalı, belə imkan olmadıqda isə ekoloji məhsulların yığımından əvvəl həmin vasitələr yuyulub təmizlənməlidir.
-2.4. Ekoloji təmiz heyvandarlıqda bütün heyvanlar bir və yaxud bir neçə oxşar istehsal vahidində «Ekoloji təmiz kənd təsərrüfatı haqqında» Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş tələblərə uyğun saxlanmalıdır. Həmin Qanunun 8.2-ci maddəsinə uyğun olaraq ekoloji təmiz kənd təsərrüfatı subyektlərinə başqa təsərrüfatlarda yetişdirilən heyvanların gətirilməsinə müvafiq baytarlıq-sanitariya qaydalarına əməl etməklə qanunvericilikdə nəzərdə tutulmuş hallarda yol verilir.
+2.4. Ekoloji təmiz heyvandarlıqda bütün heyvanlar bir və yaxud bir neçə oxşar istehsal vahidində “Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş tələblərə uyğun saxlanmalıdır. Həmin Qanunun 8.2-ci maddəsinə uyğun olaraq ekoloji təmiz kənd təsərrüfatı subyektlərinə başqa təsərrüfatlarda yetişdirilən heyvanların gətirilməsinə müvafiq baytarlıq-sanitariya qaydalarına əməl etməklə qanunvericilikdə nəzərdə tutulmuş hallarda yol verilir.
 2.5. Ekoloji təmiz kənd təsərrüfatında saxlanılan heyvanlar adi otlaq sahələrində aşağıdakı şərtlərə əsasən otarıla bilər:
 - bu sahədə ən azı son üç il ərzində bu Qaydalara əsasən icazə verilən vasitələrdən başqa, digərlərindən istifadə edilməmiş olsun;
 - saxlanılan heyvanlarla digər heyvanlar arasında ayrılma sistemi olsun.
 2.6. Ekoloji təmiz kənd təsərrüfatı məhsullarının emalı üçün müvafiq emal müəssisəsi olmadıqda, məhsulun ənənəvi emal müəssisəsində avadanlıqlarla tam təmin edildikdən sonra və ayrılma sisteminə ciddi riayət olunmaqla emal edilməsinə yol verilir.
 3. Hesabat və nəzarət
 Eyni vaxtda ekoloji təmiz və ənənəvi kənd təsərrüfatı üsulları ilə məhsul istehsal edən subyektlər barədə hesabat və onlara nəzarət işləri müvafiq ekoloji müşahidə və sertifikatlaşma orqanları tərəfindən həyata keçirilir.
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalı Qaydaları, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısı[^3]
 1. Ümumi müddəa
-Bu Qaydalar "Ekoloji təmiz kənd təsərrüfatı haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.5-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsal qaydalarını, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısını müəyyən edir.
+Bu Qaydalar “Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.5-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsal qaydalarını, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısını müəyyən edir.
 2. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalı
 2.1. Ekoloji təmiz kənd təsərrüfatı və qida məhsulları istehsalında aşağıdakı tələblərə əməl olunmalıdır:
 - təsərrüfat subyektinin malik olduğu torpaq, su, əkin materialı və digər vasitələr ekoloji cəhətdən təmiz və təhlükəsiz olmalı;
@@ -433,9 +432,9 @@ Bitoksibatsillin
 Lepidotsid
 Bakteriodentisid
 3. Hesabat və nəzarət
-3.1. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalına, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısının tətbiq olunmasına nəzarəti Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti həyata keçirirlər.[^7]
+3.1. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalına, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısının tətbiq olunmasına nəzarəti Azərbaycan Respublikasının Kənd Təsərrüfatı Nazirliyi, Azərbaycan Respublikasının Səhiyyə Nazirliyi, Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi həyata keçirirlər.[^7]
 3.2. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalı barədə hesabatlar hər rübün sonunda Azərbaycan Respublikasının Dövlət Statistika Komitəsinə təqdim edilir.
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Ekoloji təmiz kənd təsərrüfatı subyektlərinə verilən sənədin (sertifikatın) forması və verilməsi Qaydası
 1. Ümumi müddəalar
 1.1. Bu Qayda "Ekoloji təmiz kənd təsərrüfatı haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.6-cı bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və ekoloji təmiz kənd təsərrüfatı subyektlərinə verilən sənədin (sertifikatın) forması və verilməsi ilə bağlı məsələləri tənzimləyir.
@@ -469,10 +468,10 @@ Müqavilə nömrəsi
  | Qüvvədədir | gün ay 200... -dən gün ay 200.. -dək
 Rəhbər adı, soyadı ______________________________ |  | Sertifikat № -si | Orijinal sertifikatların sayı: | Sertifikatlaşdırma aparan orqanın adı: | Kod №-si | Ünvan:
 ______________________________ imza | Möhür | Verilmə tarixi:
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma Qaydaları və akkreditasiya olunmuş orqanların funksiyaları[^8]
 1. Ümumi müddəalar
-1.1. Bu Qaydalar «Ekoloji təmiz kənd təsərrüfatı haqqında» Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə» Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.7-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma qaydalarını və akkreditasiya olunmuş orqanların funksiyalarını tənzimləyir.
+1.1. Bu Qaydalar “Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.7-ci bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma qaydalarını və akkreditasiya olunmuş orqanların funksiyalarını tənzimləyir.
 1.2. Ekoloji təmiz kənd təsərrüfatına keçid dövrü ekoloji müşahidə üzrə akkreditasiya olunmuş orqanı ilə istehsalçı arasında müvafiq müqavilə bağlandıqdan sonra başlanır.
 1.3. Ekoloji təmiz kənd təsərrüfatına keçid dövrü ərzində həyata keçirilən istehsal prosesləri üzərində ekoloji müşahidə üzrə akkreditasiya olunmuş orqan tərəfindən müntəzəm araşdırmalar, müşahidələr və təhlillər aparılır və istehsal metodlarının müəyyən olunmuş ekoloji tələblərə uyğunluğu təmin edilir.
 1.4. Ekoloji təmiz kənd təsərrüfatına keçid dövründə olan təsərrüfatda tətbiq edilən istehsal prosesləri ekoloji tələbləri ödədiyi halda sertifikatlaşdırma üzrə akkreditasiya olunmuş orqan həmin təsərrüfatda istehsal olunan məhsulların "keçid dövrünün məhsulu" adı ilə satışına icazə verə bilər. Bu halda satışa çıxarılan məhsullar "keçid dövrünün məhsulu" kimi markalanmalıdır.
@@ -499,7 +498,7 @@ Ekoloji təmiz kənd təsərrüfatı subyekti aşağıdakılar üçün cavabdehd
 - qanunvericilikdə nəzərdə tutulmuş hallar istisna olmaqla müvafiq qaydada akkreditasiya olunmuş sertifikatlaşdırma orqanına ekoloji istehsalla birbaşa və ya dolayısı ilə əlaqəsi olan bütün sənədləri (maliyyə sənədləri daxil olmaqla) təqdim etmək, obyektlərə və istehsal sektorlarını sərbəst müşahidə etməyə icazə vermək;
 - qanunvericilikdə nəzərdə tutulmuş hallar istisna olmaqla, ekoloji sertifikatlaşdırma sistemindəki bütün dəyişikliklər, yaxud ekoloji istehsalın idarə edilməsi, mülkiyyətçilik, istehsal növü və s. daxil olmaqla, sertifikatlaşdırma prosesinə təsir edə biləcək hər hansı fəaliyyət barədə sertifikatlaşdırma orqanmı xəbərdar etmək;
 - qanunvericilikdə nəzərdə tutulmuş qaydada akkreditasiya olunmuş sertifikatlaşdırma orqanını sertifikatlaşdırma və nəzarət sistemləri ilə əlaqəli, tərəflər arasında bağlanmış müqaviləyə əhəmiyyətli təsir edə biləcək hər hansı informasiya ilə təmin etmək.
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının sertifikatlaşdırılması Qaydaları və sertifikatın nümunəvi forması
 1. Ümumi müddəa
 Bu Qaydalar "Ekoloji təmiz kənd təsərrüfatı haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.8-ci bəndinə, "İstehlakçıların hüquqlarının müdafiəsi haqqında", "Yeyinti məhsulları haqqında" Azərbaycan Respublikasının qanunlarına uyğun hazırlanmışdır və beynəlxalq standartların tələbləri nəzərə alınmaqla ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının sertifikatlaşdırılması qaydalarını və sertifikatın nümunəvi formasını müəyyən edir.
@@ -524,11 +523,11 @@ Rəhbərin adı, soyadı | Möhür | № | Orijinal | Telefon: | Ünvan:
  | Verilmə tarixi: | sayı: 2
 ______________________________
 imza
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının dövriyyəsi
 QAYDALARI[^12]
 1. Ümumi müddəalar
-1.1. Bu Qaydalar "Ekoloji təmiz kənd təsərrüfatı haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.9-cu bəndinə, "İstehlakçıların hüquqlarının müdafiəsi haqqında", "Yeyinti məhsulları haqqında" Azərbaycan Respublikasının qanunlarına uyğun hazırlanmışdır və ekoloji təmiz kənd təsərrüfatı və qida məhsullarının dövriyyəsi ilə bağlı münasibətləri tənzimləyir.
+1.1. Bu Qaydalar “Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.9-cu bəndinə, “İstehlakçıların hüquqlarının müdafiəsi haqqında”, “Yeyinti məhsulları haqqında” Azərbaycan Respublikasının qanunlarına uyğun hazırlanmışdır və ekoloji təmiz kənd təsərrüfatı və qida məhsullarının dövriyyəsi ilə bağlı münasibətləri tənzimləyir.
 1.2. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının dövriyyəsi qaydalarının tətbiqində məqsəd ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalçıdan istehlakçıya doğru hərəkəti yolunda mövcud olan proseslərin tənzimlənməsindən, bazarda ekoloji təmiz kənd təsərrüfatı və qida məhsullarına olan tələbatın ödənilməsindən ibarətdir.
 2. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının dövriyyəsi
 2.1. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının satışı məhsulun istehsalçıdan istehlakçıya doğru hərəkəti üzrə müvafiq funksiyanı yerinə yetirən səmərəli marketinq strategiyasının formalaşdırılması vasitəsilə həyata keçirilir.
@@ -536,7 +535,7 @@ QAYDALARI[^12]
 2.3. Qida təhlükəsizliyi qeydiyyatına alınmış subyektlər tərəfindən istehsal olunmuş və ya məhsullarına qida təhlükəsizliyi (sağlamlıq) sertifikatı verilmiş ekoloji təmiz kənd təsərrüfatı və qida məhsulları ekoloji təmiz məhsul kimi satışa çıxarıla bilər.[^13]
 2.4. Azərbaycan Respublikasına idxal edilən ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının sertifikatlarının tanınması qanunvericiliyə uyğun həyata keçirilir. [^14]
 2.5. Azərbaycan Respublikasına idxal edilən ekoloji təmiz kənd təsərrüfatı və qida məhsullarının etiketi üzərində onların istehsalı prosesində genetik modifikasiya olunmuş orqanizmlərdən və onların törəmələrindən istifadə edilməməsi haqqında məlumat göstərilməlidir. [^15]
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının markalanması
 QAYDASI
 1. Ümumi müddəalar
@@ -569,11 +568,11 @@ QAYDASI
 2.10. "Azərbaycanda istehsal edilmişdir" bildirişi daxili dövriyyəyə və ixrac üçün təyin edilmiş ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının etiketində (Azərbaycan və ingilis dillərində) əks olunmalıdır.
 2.11. Etiket dövlət dilində və yaxud dövlət dili ilə birgə hər hansı bir xarici dildə tərtib olunmalı və etiketlənmə məhsulun ekoloji təmizliyinə xələl gətirməməlidir.
 2.12. Alıcıların seçim etmək hüququnu təmin etmək məqsədi ilə Azərbaycan Respublikasında satışa çıxarılan ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının etiketi üzərində həmin məhsulların istehsalında genetik modifikasiya olunmuş orqanizmlər və onların törəmələrindən istifadə olunmaması haqqında məlumatlar göstərilməlidir. [^16]
-Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 8 yanvar tarixli 5 nömrəli qərarı ilə təsdiq edilmişdir
 Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanması və daşınması
 QAYDALARI[^17]
 1. Ümumi müddəalar
-1.1. Bu Qaydalar "Ekoloji təmiz kənd təsərrüfatı haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.11-ci bəndinə, "İstehlakçıların hüquqlarının müdafiəsi haqqında" və "Yeyinti məhsulları haqqında" Azərbaycan Respublikasının Qanunlarına uyğun olaraq hazırlanmışdır və ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanması və daşınması ilə bağlı münasibətləri tənzimləyir.
+1.1. Bu Qaydalar “Ekoloji təmiz kənd təsərrüfatı haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2008-ci il 25 avqust tarixli 818 nömrəli Fərmanının 1.11-ci bəndinə, “İstehlakçıların hüquqlarının müdafiəsi haqqında” və “Yeyinti məhsulları haqqında” Azərbaycan Respublikasının Qanunlarına uyğun olaraq hazırlanmışdır və ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanması və daşınması ilə bağlı münasibətləri tənzimləyir.
 1.2. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanması və daşınması qaydalarının tətbiq edilməsində əsas məqsəd ekoloji təmiz məhsulların xüsusi saxlanma və daşınma üsullarının müəyyən edilməsindən ibarətdir.
 2. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanması və daşınması
 2.1. Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının saxlanma yerlərində (anbarlarda, soyuducularda) onların qida təhlükəsizliyi sahəsində texniki normativ hüquqi aktların tələblərinə uyğun olmayan başqa məhsullarla qarışmasına və ya çirkləndirilməsinə imkan verilməməlidir. [^18]
@@ -601,6 +600,7 @@ QAYDALARI[^17]
 5. 6 noyabr 2018-ci il tarixli 474 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 noyabr 2018-ci il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, № 11, maddə 2425)
 6. 7 fevral 2020-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 12 fevral 2020-ci il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 2, maddə 188)
 7. 5 avqust 2023-cü il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 12 avqust 2023-cü il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1262)
+8. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 6 noyabr 2018-ci il tarixli 474 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissədən “Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının markalanması Qaydası”, ” sözləri çıxarılmışdır.
@@ -614,6 +614,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^6]: 7 fevral 2020-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının istehsalı Qaydaları, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısı”nın 2.2-ci bəndin “10. Ekoloji yolla istehsal olunmayan kənd təsərrüfatı mənşəli, istifadəsinə icazə verilən inqrediyentlər” cədvəlində “Qeyri-ekoloji ərzaq” (hər iki halda) sözləri “Qeyri-ekoloji qida” sözləri ilə əvəz edilmişdir.
 [^7]: 30 avqust 2018-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təmiz kənd təsərrüfatı və ərzaq məhsullarının istehsalı Qaydaları, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısı”nın “3. Hesabat və nəzarət” hissəsinin 3.1-ci bəndində “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
     5 avqust 2023-cü il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalı Qaydaları, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısı”nın 3.1-ci bəndində “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
+    22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təmiz kənd təsərrüfatı və qida məhsullarının istehsalı Qaydaları, habelə ekoloji təmiz kənd təsərrüfatında istifadəsinə icazə verilən təbii və qeyri-təbii vasitələrin siyahısı”nın 3.1-ci bəndində “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri “Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
 [^8]: 7 fevral 2020-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma Qaydaları və akkreditasiya olunmuş orqanların funksiyaları”nın adından və 1.1-ci bəndindən “və sertifikatlaşdırma” sözləri çıxarılmışdır.
 [^9]: 7 fevral 2020-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma Qaydaları və akkreditasiya olunmuş orqanların funksiyaları”nın 1.5-ci bəndin birinci cümləsində “qiymətləndirilməsi və onun müasir standartların tələblərinə uyğun gəlməsini müəyyənləşdirməkdir” sözləri “qiymətləndirməkdir” sözü ilə əvəz edilmişdir.
 [^10]: 7 fevral 2020-ci il tarixli 37 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Ekoloji təmiz kənd təsərrüfatında ekoloji müşahidə və sertifikatlaşdırma Qaydaları və akkreditasiya olunmuş orqanların funksiyaları”nın 1.7-ci bənd, 4-cü hissə və 5-ci hissənin dördüncü abzası ləğv edilmişdir.

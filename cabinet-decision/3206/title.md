@@ -8,7 +8,7 @@ Bakı şəhəri, 15 oktyabr 1998-ci il
 № 205
 Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 15 oktyabr tarixli 205 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Hidrometeorologiya və təbii mühitin monitorinqi üzrə ölçmə vasitələrinin yoxlanılması və məlumatların sertifikatlaşdırılması
-QAYDASI [^1]
+QAYDASI[^1]
 1. Bu Qayda hidrometeorologiya və təbii mühitin monitorinqi sahəsində istifadə olunan cihaz, avadanlıq və qurğuların texniki tələblərə uyğun olaraq dəqiq işlənməsinə nəzarəti tənzimləyir.
 2. Ölçmə vasitələrinin yoxlanılmasını və məlumatların sertifikatlaşdırılması Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi həyata keçirirlər.[^2]
 3. Ölçmə vasitələrinin yoxlanılmasını və məlumatların sertifikatlaşdırılması Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi tərəfindən verilmiş akkreditasiya attestatı əsasında Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyində aparılır.[^3]
@@ -26,6 +26,7 @@ QAYDASI [^1]
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 21 yanvar 2009-cu il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Hidrometeorologiya və təbii mühitin monitorinqi üzrə ölçmə vasitələrinin yoxlanılması və məlumatların sertifikatlaşdırılması Qaydası"nın 2-ci, 3-cü, 5-ci və 8-ci bəndlərində "Agentliyi" sözü "Komitəsi" sözü ilə əvəz edilmişdir.
+    22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hidrometeorologiya və təbii mühitin monitorinqi üzrə ölçmə vasitələrinin yoxlanılması və məlumatların sertifikatlaşdırılması Qaydası”nın 2-ci, 3-cü, 5-ci və 8-ci hissələrində “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
 [^2]: 10 mart 2004-cü il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Hidrometeorologiya və təbii mühitin monitorinqi üzrə ölçmə vasitələrinin yoxlanılması və məlumatların sertifikatlaşdırılması Qaydası"nın 2-ci bəndində "Dövlət Standartlaşdırma və Metrologiya Mərkəzi" sözləri "Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyi" sözləri ilə əvəz edilmişdir.
     7 yanvar 2005-ci il tarixli 5 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Hidrometeorologiya və təbii mühitin monitorinqi üzrə ölçmə vasitələrinin yoxlanılması və məlumatların sertifikatlaşdırılması Qaydası"nın 2-ci bəndində "Dövlət Hidrometeorologiya Komitəsi" sözləri “Ekologiya və Təbii Sərvətlər Nazirliyi” sözləri ilə əvəz edilmişdir.
     30 avqust 2018-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hidrometeorologiya və təbii mühitin monitorinqi üzrə ölçmə vasitələrinin yoxlanılması və məlumatların sertifikatlaşdırılması Qaydası”nın 2-ci, 3-cü, 5-ci və 8-ci hissələrində “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.

@@ -1,4 +1,4 @@
-Azərbaycan Respublikası İqtisadiyyat və Sənaye Nazirliyinin kollegiyasının tərkibi haqqında[^1]
+Azərbaycan Respublikası İqtisadiyyat Nazirliyinin kollegiyasının tərkibi haqqında[^1]
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Prezidentinin 2014-cü il 20 fevral tarixli 111 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının İqtisadiyyat və Sənaye Nazirliyi haqqında Əsasnamə”nin 5.9-cu bəndinə uyğun olaraq Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. Azərbaycan Respublikası İqtisadiyyat Nazirliyinin kollegiya üzvlərinin sayı 11 nəfərdən ibarət müəyyənləşdirilsin və aşağıdakı tərkibdə təsdiq edilsin: [^2]
@@ -10,7 +10,7 @@ Azərbaycan Respublikası İqtisadiyyat nazirinin müavinləri
 Naxçıvan Muxtar Respublikasının İqtisadiyyat naziri
 Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Dövlət Vergi Xidmətinin rəisi
 Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Əmlak Məsələləri Dövlət Xidmətinin rəisi
-Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin rəisi.
+Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin rəisi.[^3]
 2. “Azərbaycan Respublikası İqtisadi İnkişaf Nazirliyinin kollegiyasının tərkibi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2009-cu il 3 aprel tarixli 51 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2009, № 4, maddə 269; 2010, № 6, maddə 565) 1-ci hissəsi ləğv edilsin.
 Azərbaycan Respublikasının Baş naziri Artur Rasi-zadə
 Bakı şəhəri, 23 may 2014-cü il
@@ -22,6 +22,7 @@ Bakı şəhəri, 23 may 2014-cü il
 4. 30 avqust 2018-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 2 sentyabr 2018-ci il, № 195, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2018-ci il, №8, maddə 1817)
 5. 19 iyul 2019-cu il tarixli 317 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 21 iyul 2019-cu il, № 157, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 7, maddə 1339)
 6. 18 aprel 2020-ci il tarixli 143 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 4, maddə 490)
+7. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 13 may 2016-cı il tarixli 195 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adından “və Sənaye” sözləri çıxarılmışdır.
@@ -55,3 +56,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     Naxçıvan Muxtar Respublikasının İqtisadiyyat naziri
     Azərbaycan Respublikası İqtisadiyyat Nazirliyi Aparatının rəhbəri
     Azərbaycan Respublikasının Kiçik və Orta Biznesin İnkişafı Agentliyinin icraçı direktoru.
+[^3]: 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci hissənin “Kollegiyanın üzvləri” bölməsindən “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin rəisi.” sözləri çıxarılmışdır.

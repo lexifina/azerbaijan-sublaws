@@ -2,17 +2,18 @@ Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının 
 Azərbaycan Respublİkası Nazİrlər KabİnetİnİN Qərarı
 “Rabitə haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 1997-ci il 25 iyul tarixli 624 nömrəli Fərmanının 3-cü bəndinə əsasən Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları” təsdiq edilsin (əlavə olunur).[^2]
-Azərbaycan Respublikasının Baş naziri A. Rasİzadə
+Azərbaycan Respublikasının Baş naziri A.Rasİzadə
 Bakı şəhəri, 21 avqust 1998-ci il
 № 175
-Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 21 avqust tarixli 175 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
-Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması [^3]
-Qaydaları [^4] (AZ 031.01.) [^5]
+ | Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 21 avqust tarixli 175 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması[^3]
+Qaydaları
+(AZ 031.01.)
 1. Tətbİq sahəsİ
 Bu Qaydalar “İstehlakçıların hüquqlarının qorunması haqqında” və “Telekommunikasiya haqqında” Azərbaycan Respublikasının qanunları, “Məhsulların (işlərin, xidmətlərin) mərhələli sertifikatlaşdırılmasının tətbiqi” haqqında Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 1 iyul tarixli 343 nömrəli qərarı, həmçinin Azərbaycan Respublikası milli sertifikatlaşdırma sisteminin (AZC sistemi) rəhbər sənədləri əsasında işlənib hazırlanmışdır.
 Sənəd Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının (RV) sertifikatlaşdırma qaydalarını və prosedurunu müəyyənləşdirir.
 Bu Qaydalar əvvəllər istismarda olmuş və təmirdən çıxmış telekommunikasiya vasitələri və qurğularına şamil edilmir.
-2. Rabİtə vasİtələrİnİn sertİfİkatlaşdırılmasının məqsəd və vəzİfələrİ [^6]
+2. Rabİtə vasİtələrİnİn sertİfİkatlaşdırılmasının məqsəd və vəzİfələrİ[^4]
 RV-nin sertifikatlaşdırılmasının əsas vəzifəsi respublikada telekommunikasiya vasitələri və qurğuları bazarının yaradılması və saxlanması, RV-nin texniki parametrlərinin Azərbaycan Respublikasının qarşılıqlı əlaqədə olan telekommunikasiya şəbəkələrinin (QTŞ) tələblərinə, milli beynəlxalq, dövlətlərarası və digər normativ sənədlərin tələblərinə cavab verməsi faktını müəyyənləşdirməkdir.
 RV-nin sertifikatlaşdırılmasının əsas məqsədi bunlardır:
 vahid əmtəə bazarında müəssisə və təşkilatların fəaliyyəti üçün lazımi şəraitin yaradılması;
@@ -42,7 +43,7 @@ akkreditasiya — sertifikatlaşdırma üzrə hər hansı bir fəaliyyətin həy
 akkreditasiya olunmuş sınaq laboratoriyaları — konkret məhsul (proses, xidmət) növlərinin, yaxud konkret sınaqların keçirilməsi səlahiyyətləri rəsmi tanınmış sınaq laboratoriyaları;
 təhlükəsizlik — ziyan vermək təhlükəsi ilə bağlı riskin olmaması;
 ətraf mühitin mühafizəsi — ətraf mühitin məhsulun, prosesin, yaxud xidmətin xoşagəlməz təsirlərindən mühafizəsi;
-istehsalın sertifikatlaşdırılması — sertifikatlaşdırma orqanı və ya səlahiyyət verilmiş digər orqanlar tərəfindən bu və ya digər məhsulun (xidmətin) istehsal zamanı normativ sənədlərdə nəzərdə tutulmuş stabilliyinin təmin olunmasının rəsmi təsdiqlənməsi; [^7]
+istehsalın sertifikatlaşdırılması — sertifikatlaşdırma orqanı və ya səlahiyyət verilmiş digər orqanlar tərəfindən bu və ya digər məhsulun (xidmətin) istehsal zamanı normativ sənədlərdə nəzərdə tutulmuş stabilliyinin təmin olunmasının rəsmi təsdiqlənməsi;[^5]
 təftiş nəzarəti — sertifikatlaşdırma üzrə akkreditasiya olunmuş orqanların, sınaq laboratoriyalarının, həmçinin sertifikatlaşdırılmış məhsulun fəaliyyətinə və istehsal prosesinə nəzarət;
 sifarişçi — sertifikatlaşdırma orqanına hər hansı bir konkret məhsul növünün sertifikatlaşdırılması üçün ərizə ilə müraciət edən müəssisə, orqan, hüquqi və fiziki şəxs;
 ekspert-auditor — sertifikatlaşdırma sahəsində bir və ya bir neçə növ işlərin keçirilməsinə səlahiyyəti olan attestasiyadan keçmiş şəxs;
@@ -73,9 +74,9 @@ uyğunluq sertifikatının Reyestrinin aparılması;
 sertifikatlaşdırmanın nəticələri haqqında məlumat;
 sertifikatlaşdırılmış məhsula, istehsala keyfiyyət sisteminə təftiş nəzarəti.
 4.12. Azərbaycan Respublikası ərazisinə gətirilən və respublika daxilində istehsal olunan RV sertifikatlaşdırmanın mərhələ və qaydalarından keçməlidir.
-4.13. Xarici sertifikatların tanınması AZC sisteminin RS 008-94 tələblərinə uyğun olaraq həyata keçirilir. Bu zaman Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi rəyi nəzərə alınmalıdır.[^8]
+4.13. Xarici sertifikatların tanınması AZC sisteminin RS 008-94 tələblərinə uyğun olaraq həyata keçirilir. Bu zaman Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi rəyi nəzərə alınmalıdır.[^6]
 4.14. Uyğunluq sertifikatı olmayan və telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması sistemində tanınmadan idxal olunan RV-nin Azərbaycan Respublikasının gömrük ərazisinə buraxılmasına icazə verilmir və bu RV-nin satışı və istismarı qadağan olunur.
-4.15. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ölkəyə idxal edilən RV-lər barədə Azərbaycan Respublikası Dövlət Gömrük Komitəsinin informasiya sistemlərindən aşağıdakı məlumatları real vaxt rejimində əldə edir: [^9]
+4.15. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi ölkəyə idxal edilən RV-lər barədə Azərbaycan Respublikası Dövlət Gömrük Komitəsinin informasiya sistemlərindən aşağıdakı məlumatları real vaxt rejimində əldə edir:[^7]
 4.15.1. məhsulun bəyan edilmə tarixi;
 4.15.2. məhsulun xarici iqtisadi fəaliyyətin mal nomenklaturası üzrə kodu;
 4.15.3. məhsul partiyasının qeydiyyat kodu;
@@ -83,19 +84,19 @@ sertifikatlaşdırılmış məhsula, istehsala keyfiyyət sisteminə təftiş n�
 4.15.5. məhsulu idxal edən şəxs barədə məlumat (hüquqi şəxsin adı, fiziki şəxsin soyadı, adı, atasının adı, vergi ödəyicisinin eyniləşdirmə nömrəsi (VÖEN).
 5. Rabİtə vasİtələrİnİn sertİfİkatlaşdırılması sİstemİnİn strukturu
 5.1. Azərbaycan Respublikası telekommunikasiya vasitələri və qurğularının (RV) sertifikatlaşdırılması sisteminin strukturunu təşkil edirlər (bax: şək. 1):
-sertifikatlaşdırma üzrə milli orqan — Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti;[^10]
+sertifikatlaşdırma üzrə milli orqan — Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi;[^8]
 Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi;
 Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin RV-nin sertifikatlaşdırma mərkəzi (RVSM);
 akkreditasiya olunmuş sınaq laboratoriyaları (ASL).
 RV-nin sertifikatlaşdırma sxemi və təşkilati strukturu
-5.2. Sertifikatlaşdırma üzrə milli orqan olan Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti aşağıdakı funksiyaları yerinə yetirir:
+5.2. Sertifikatlaşdırma üzrə milli orqan olan Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi aşağıdakı funksiyaları yerinə yetirir:
 RV sistemində sertifikatlaşdırma prosesinə ümumi nəzarətin aparılması;
 sınaq laboratoriyalarının akkreditasiyası;
 təhlükəsizlik göstəriciləri üzrə sertifikat alınması üçün verilən ərizələrin qəbulu və onlara baxılması;
 təhlükəsizlik göstəriciləri üzrə məhsulun sertifikatlaşdırılması üçün müqavilənin bağlanması;
 sertifikatlaşdırma sxemlərinin seçilməsi, akkreditasiya olunmuş laboratoriyaların müəyyənləşdirilməsi və sertifikatın keçirilməsinə qərarın hazırlanması;
 sertifikasiya üçün nümunələrin seçilməsi və sınaq üçün göndərilməsi;
-sınağın nəticəsinin və RVSM tərəfindən verilən nəticənin analizi, uyğunluq sertifikatının Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətində qeydiyyatdan keçirilməsi, uyğunluq sertifikatının verilməsi və AZS Milli uyğunluq nişanının tətbiqi hüququ;
+sınağın nəticəsinin və RVSM tərəfindən verilən nəticənin analizi, uyğunluq sertifikatının Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyində qeydiyyatdan keçirilməsi, uyğunluq sertifikatının verilməsi və AZS Milli uyğunluq nişanının tətbiqi hüququ;
 sertifikatlaşdırılmış RV-nin istehsalına təftiş nəzarətinin keçirilməsi;
 akkreditasiya olunmuş sınaq laboratoriyalarının və RVSM-in işinə təftiş nəzarətinin keçirilməsi;
 xarici ölkələrin sertifikatlarının tanınması.
@@ -106,7 +107,7 @@ RV-nin texniki parametrlərinin və QRŞ-nin tələblərinə uyğunluğunun sert
 RV-nin sertifikatlaşdırılması üzrə göstərişin hazırlanması;
 telekommunikasiya vasitələri və qurğularının uyğunluq sertifikatının verilməsi;
 telekommunikasiya vasitələri və qurğularının sertifikatlaşdırma nişanı (RVS) ilə markalanma hüququnun verilməsi;
-sertifikatlaşdırma məsələlərində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti ilə qarşılıqlı əlaqə;
+sertifikatlaşdırma məsələlərində Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi ilə qarşılıqlı əlaqə;
 sertifikatlaşdırılmaya görə ərizəçilərin appelyasiyasına baxılması;
 RV-nin istismarına təftiş nəzarəti qaydalarının təsdiq edilməsi;
 RV-nin sertifikatlaşdırma və istismara təftiş nəzarəti qaydalarına riayət edilməsinin yoxlanması;
@@ -116,7 +117,7 @@ Xarici ölkələrin sertifikatlarının tanınması üçün rəy verilməsi.
 telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması üzrə işlərin təşkili;
 RV-nin məcburi sertifikatlaşdırılması sisteminin reallaşdırılması;
 sertifikatlaşdırılma işlərinin keçirilməsinə görə müqavilələrin, kontraktların bağlanılması;
-RV-nin sertifikatlaşdırılması üzrə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin qərarlarının və Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin göstərişlərinin yerinə yetirilməsinin təmin olunması;
+RV-nin sertifikatlaşdırılması üzrə Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin qərarlarının və Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin göstərişlərinin yerinə yetirilməsinin təmin olunması;
 RV-nin sertifikatlaşdırılması proqramının və metodikasının hazırlanması;
 ASL-də və RV-nin sınaqlarının keçirilməsinin təşkili;
 sertifikasiya üçün nümunələrin seçilməsi və onların ASL-ə göndərilməsi;
@@ -129,7 +130,7 @@ uyğunluq sertifikatı funksiyasının müvəqqəti olaraq dayandırılması və
 telekommunikasiya vasitələri və qurğularının sertifikat sisteminin texniki və təşkilati sənədlərinin hazırlanması və təkmilləşdirilməsi;
 RV-nin sertifikatlaşdırılması qaydalarını müəyyənləşdirən sənədlərin (təlimatların) hazırlanması;
 sertifikasiya sınaqları və təftiş nəzarətinin proqram və metodikalarının hazırlanması və təsdiq olunması;
-sertifikatlaşdırılma və akkreditasiya məsələləri üzrə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti ilə qarşılıqlı işin təşkili;
+sertifikatlaşdırılma və akkreditasiya məsələləri üzrə Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi ilə qarşılıqlı işin təşkili;
 sertifikatlaşdırılma məsələləri üzrə digər dövlətlərin müvafiq orqanları ilə qarşılıqlı əlaqələrin yaradılması;
 RV-nin sertifikatlaşdırılmasının nəticələri haqqında məlumatların yayılması;
 sifarişçilərə onların tələblərinə görə öz səlahiyyətləri çərçivəsində lazım olan informasiyaların verilməsi;
@@ -138,8 +139,8 @@ sertifikatlaşdırılma sisteminin təşkilati metodik sənədlər fondunun haz�
 təftiş nəzarəti nəticəsində təşkilati işlərin hazırlanmasında iştirak. Sertifikatlaşdırılmış məhsulların texniki tələblərinin pozulması haqqındakı məlumatlara qarşı operativ tədbir görmək;
 texniki tələblərin, standartların dəyişməsi zamanı RV-nin verilən müddətdə sertifikatlaşdırılması üçün təşkilat və firmalarla qarşılıqlı əlaqələrin təşkili;
 texniki heyətin ixtisaslarının artırılması və attestasiyasının keçirilməsi;
-Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti və Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tələblərinə görə arayışların (hesabatların) hazırlanması;
-telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması mərkəzi, telekommunikasiya vasitələri və qurğularının uyğunluq sertifikatının verilməsinin düzgünlüyünə görə məsuliyyət daşıyır. Lazım gələrsə sertifikasiya sınaqlarının keçirilməsi müddətinin və görülən işlərin qiymətinin normalarını müəyyənləşdirir.[^11]
+Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi və Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tələblərinə görə arayışların (hesabatların) hazırlanması;
+telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması mərkəzi, telekommunikasiya vasitələri və qurğularının uyğunluq sertifikatının verilməsinin düzgünlüyünə görə məsuliyyət daşıyır. Lazım gələrsə sertifikasiya sınaqlarının keçirilməsi müddətinin və görülən işlərin qiymətinin normalarını müəyyənləşdirir.[^9]
 5.5. Akkreditasiya olunmuş sınaq laboratoriyaları öz funksiyalarını AZC sisteminin RS 004-93 “Sınaq laboratoriyalarına (mərkəzlərinə) qoyulan tələblər və onların akkreditasiyası qaydaları”na uyğun olaraq yerinə yetirirlər.
 ASL-lərin əsas funksiyaları aşağıdakılardır:
 sınaq keçirilməsi üçün təqdim olunmuş telekommunikasiya vasitələri və qurğuları nümunələrinin qəbulu və qeydiyyatı;
@@ -151,14 +152,14 @@ sınaqların nəticələrinə görə edilmiş bütün şikayətlərin qeydiyyat�
 yeni yoxlama üsul və növlərinin təkmilləşdirilməsi və tətbiqi.
 6. RV-nİn sertİfİkatlaşdırılmasının keçİrİlməsİ qaydaları
 6.1. RV-nin sertifikatlaşdırılması üzrə işlərin keçirilməsi ardıcıllığı və mərhələləri şək. 1-də göstərilmişdir:
-1 — təhlükəsizlik və ekoloji göstəricilərinə görə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinə və QRŞ-nin texniki tələblərinə uyğunluğuna görə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə RV-nin sertifikatlaşdırılması üçün ərizənin verilməsi.
-2 — qərarın qəbul edilməsi, sertifikatlaşdırma sxeminin və ASL-in müəyyənləşdirilməsi, nümunənin seçilməsi və onun RVSM-ə (lazım olarsa Səhiyyə Nazirliyinin ASL-nə, Fövqəladə Hallar Nazirliyinə və s.) sınaq üçün göndərilməsi.[^12]
+1 — təhlükəsizlik və ekoloji göstəricilərinə görə Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə və QRŞ-nin texniki tələblərinə uyğunluğuna görə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinə RV-nin sertifikatlaşdırılması üçün ərizənin verilməsi.
+2 — qərarın qəbul edilməsi, sertifikatlaşdırma sxeminin və ASL-in müəyyənləşdirilməsi, nümunənin seçilməsi və onun RVSM-ə (lazım olarsa Səhiyyə Nazirliyinin ASL-nə, Fövqəladə Hallar Nazirliyinə və s.) sınaq üçün göndərilməsi.[^10]
 3 — proqramın və sınağın həcminin müəyyənləşdirilməsi və onların sertifikasiyası nəzərdə tutulmuş nümunələrlə birlikdə RVSM tərəfindən ASL-na göndərilməsi.
 4 — təqdim olunan nümunələrin qeydiyyatı, onların identifikasiyasının müəyyənləşdirilməsi, RVSM-in proqramı üzrə sınaq həcminin keçirilməsi, sınaq protokolunun tərtib olunması və onun RVSM-ə təqdim olunması.
-5 — sınaq nəticələrinin müzakirəsi və onlara uyğun olaraq qərarın qəbul edilib Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinə və Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin rəhbərliyinə təqdim edilməsi. Sınaqların nəticələrinin müsbət olduğu halda RVSM tərəfindən uyğunluq sertifikatının və sertifikat Nişanının RVS tətbiqinə icazə hüququ verən sənəd hazırlanır və imzalamaq üçün Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin rəhbərliyinə təqdim edir və reyestrini həyata keçirir.
-6 — Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin hüquqi şəxsi tərəfindən sertifikatın və RVS Nişanının tətbiqinə icazə hüququ sənədinin imzalanması və Sifarişçiyə göndərilməsi. Sertifikatın surəti eyni vaxtda Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinə göndərilir.
+5 — sınaq nəticələrinin müzakirəsi və onlara uyğun olaraq qərarın qəbul edilib Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə və Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin rəhbərliyinə təqdim edilməsi. Sınaqların nəticələrinin müsbət olduğu halda RVSM tərəfindən uyğunluq sertifikatının və sertifikat Nişanının RVS tətbiqinə icazə hüququ verən sənəd hazırlanır və imzalamaq üçün Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin rəhbərliyinə təqdim edir və reyestrini həyata keçirir.
+6 — Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin hüquqi şəxsi tərəfindən sertifikatın və RVS Nişanının tətbiqinə icazə hüququ sənədinin imzalanması və Sifarişçiyə göndərilməsi. Sertifikatın surəti eyni vaxtda Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinə göndərilir.
 7 — sınağın nəticələrinin müzakirəsi, AZS sisteminin uyğunluq sertifikatının verilməsi (verilməməsi) haqqında qərarın qəbul olunması. Bu zaman sertifikatın verilməsi üçün Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi tərəfindən verilmiş uyğunluq sertifikatının olması əsas şərt hesab edilir. RV-nin uyğunluq sertifikatı verilmədikdə AZS sisteminin uyğunluq sertifikatı verilmir.
-8 —sertifikatlaşdırılmış RV-lərə istehsal prosesində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti tərəfindən təftiş nəzarətinin keçirilməsi.
+8 —sertifikatlaşdırılmış RV-lərə istehsal prosesində Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi tərəfindən təftiş nəzarətinin keçirilməsi.
 9 — sertifikatlaşdırılmış RV-lərə istismar prosesində Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin RVSM-i tərəfindən təftiş nəzarətinin keçirilməsi.
 7. Rabİtə vasİtələrİnİn sertİfİkatlaşdırılması sxemİ
 RV-nin sertifikatlaşdırılması sistemində AZS sisteminin əsas sənədlərində nəzərdə tutulmuş 12 (on iki) sertifikatlaşdırma sxeminin beşindən istifadə olunur.
@@ -170,7 +171,7 @@ RV-nin sertifikatlaşdırılması sistemində AZS sisteminin əsas sənədlərin
 7.2. 3, 4, 11, 12-ci sxemlər üzrə sertifikatlaşdırılmış məhsulların uyğunluq sertifikatının müddəti 1 ildən artıq, 5-ci sxem üzrə sertifikatlaşdırılan məhsullarınkı isə 2 ildən artıq olmamalıdır.
 7.3. RV-nin uyğunluq sertifikatının müddəti konkret məhsulun sertifikatlaşdırılması zamanı müəyyənləşdirilir.
 7.4. Sertifikat müddəti bitdikdən sonra sertifikatlaşdırma prosedurası təkrar olunur.
-8. Normatİv - texnİkİ sənədlər[^13]
+8. Normatİv - texnİkİ sənədlər[^11]
 8.1. telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması sistemində aşağıdakı sənədlərdən istifadə olunur:
 8.1.1. AZS sisteminin əsas sənədləri, o cümlədən:
 RS 001-93 — “Əsas qaydalar”;
@@ -187,9 +188,9 @@ RS 010-94 — “Sertifikatlaşdırılmış məhsullara təftiş nəzarətinin k
 8.1.5. AZS sisteminin uyğunluq sertifikatının doldurulma qaydaları haqqında 15.001.98 nömrəli təlimat.
 8.1.6. Standartlaşdırma, metrologiya və sertifikatlaşdırma üzrə Dövlətlərarası şuranın qəbul etdiyi uyğunluq sertifikatının vahid forması haqqında 15.002.98 saylı təlimat.
 8.1.7. Azərbaycan Respublikasında istifadə edilən RV-lərə qoyulan tələblər.
-Sistemin təkmilləşdirilməsi ilə əlaqədar olaraq bu Qaydalara Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi və Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti qarşılıqlı razılaşma əsasında qanunvericilik aktlarına uyğun olaraq dəyişiklik edə bilər. [^14]
+Sistemin təkmilləşdirilməsi ilə əlaqədar olaraq bu Qaydalara Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi və Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi qarşılıqlı razılaşma əsasında qanunvericilik aktlarına uyğun olaraq dəyişiklik edə bilər.[^12]
 9. Appelyasİyaya baxılması qaydası
-Sertifikasiya sınaqlarının nəticələri ilə razılaşmadıqları hallarda tərəflər Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Sertifikasiya üzrə komissiyasına appelyasiya verə bilərlər, onun qərarı ilə də razı olmadıqda məhkəməyə müraciət edə bilərlər. [^15]
+Sertifikasiya sınaqlarının nəticələri ilə razılaşmadıqları hallarda tərəflər Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Sertifikasiya üzrə komissiyasına appelyasiya verə bilərlər, onun qərarı ilə də razı olmadıqda məhkəməyə müraciət edə bilərlər.[^13]
 Sertifikasiya üzrə Komissiya marağı olan tərəfləri də cəlb etməklə bir ay ərzində appelyasiyanı müzakirə edir və qəbul edilmiş qərar barədə müvafiq şəxsə bildiriş göndərir.
 Bu Qaydalar sertifikasiya işində toplanan təcrübə nəzərə alınmaqla yaxud əlavə hüquqi və normativ materialların qəbul edilməsi ilə əlaqədar təshih oluna bilər.
 10. Avadanlığına İstehsalçı fİrma tərəfİndən, yaxud rabİtə avadanlığının Azərbaycan Respublİkası bazarlarında satan satıcı (dİstrİbyutor, dİler) tərəfİndən alınmış sertİfİkatların İstİfadə qaydaları
@@ -197,14 +198,9 @@ Sertifikat şəxsi sənəddir. Orada sertifikat sahibi haqqında məlumat (avada
 Adına sertifikat verilmiş hüquqi şəxs istehsal etdiyi, yaxud satdığı malın keyfiyyətinə görə məsuliyyət daşıyır və telekommunikasiya vasitələri və qurğularının işinin keyfiyyətindən şikayət gəldikdə Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi sertifikatın ləğv edilməsi, yaxud onun qüvvədə olmasına əlavə vaxt verilməməsi haqqında məsələ qaldıra bilər.
 Sertifikatın sahibinin razılığı olmadan “özgə sertifikatından istifadə edən satıcıların (təşkilatların)” Azərbaycan Respublikasının bazarlarında avadanlığın realizasiyası ilə məşğul olmaq hüquqları yoxdur.
 Sertifikatın etibarlılığı müddətində alınmış avadanlığa sertifikatın qüvvədə olma müddətinin məhdudiyyəti şamil edilmir, yəni belə avadanlıq sertifikatın vaxtının uzadılmasını tələb etmədən bütün xidmət müddəti ərzində istismar edilə bilər.
-Azərbaycan Respublikası Nazirlər Kabinetinin
-1998-ci il 21 avqust tarixli 175 nömrəli qərarı
-ilə təsdiq edilmiş “Azərbaycan Respublikasında
-telekommunikasiya vasitələri və qurğularının
-sertifikatlaşdırılması Qaydaları”na
-ƏLAVƏ
+ | “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”na ƏLAVƏ
 Azərbaycan Respublikasında məcburi sertifikatlaşdırılması aparılacaq ümumistifadəli telekommunikasiya şəbəkələrində istifadə edilən telekommunikasiya vasitələri və qurğularının
-S İY AHI S I [^16]
+SİYAHISI[^14]
 1. Kommutasiya sistemi funksiyasını yerinə yetirən telekommunikasiya vasitələri və qurğuları
 1.1. Tranzit, sonluq və sonluq tranzit qovşaq avadanlığı
 1.1.1. beynəlxalq telefon stansiyaları
@@ -304,29 +300,31 @@ S İY AHI S I [^16]
 14. 4 aprel 2022-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 13 aprel 2022-ci il, № 75, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 390)
 15. 5 avqust 2023-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 avqust 2023-cü il, “Xalq” qəzeti, 12 avqust 2023-cü il, № 170, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1263)
 16. 16 mart 2024-cü il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 mart 2024-cü il, “Xalq” qəzeti, 20 mart 2024-cü il, № 62, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 3, maddə 338)
+17. 22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 879)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və mətnində “rabitə vasitələrinin” sözləri “telekommunikasiya vasitələri və qurğularının” sözləri ilə əvəz edilmişdir.
 [^2]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və mətnində “rabitə vasitələrinin” sözləri “telekommunikasiya vasitələri və qurğularının” sözləri ilə əvəz edilmişdir.
 [^3]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə adında və mətnində ismin müvafiq hallarında verilmiş “rabitə vasitələri” sözləri ismin müvafiq hallarında “telekommunikasiya vasitələri və qurğuları” sözləri ilə əvəz edilmişdir.
-    5 avqust 2023-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın mətni üzrə ismin müvafiq hallarında “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ismin müvafiq hallarında “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
-[^4]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bölməsinin birinci abzasında “Rabitə haqqında” sözlərindən sonra “və “Telekommunikasiya haqqında” sözləri əlavə edilmişdir.
+    14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bölməsinin birinci abzasında “Rabitə haqqında” sözlərindən sonra “və “Telekommunikasiya haqqında” sözləri əlavə edilmişdir.
     28 dekabr 2006-cı il tarixli 278 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci bölməsinin birinci abzasından “,”Rabitə haqqında” sözləri çıxarılmışdır, 4.1-ci bəndində “Azərbaycan Respublikasının “Rabitə haqqında” Qanununa” sözləri “qanunvericiliyə” sözü ilə əvəz edilmişdir.
-[^5]: 21 yanvar 2009-cu il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları"nın 5.1-ci, 5.2-ci, 5.3-cü, 5.4-cü, 6.1-ci və 8.1.7-ci bəndlərində ismin müvafiq hallarında "Agentliyi" sözü ismin müvafiq hallarında "Komitəsi" sözü ilə əvəz edilmişdir.
-[^6]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndinin birinci abzasında, 4.2-ci bəndində “rabitə şəbəkələrinin (QRŞ)” sözləri, 3-cü bəndinin iyirmi beşinci abzasında “rabitə şəbəkələrində (QRŞ)” sözləri müvafiq olaraq “telekommunikasiya şəbəkələrinin (QTŞ)” və “telekommunikasiya şəbəkələrində (QTŞ)” sözləri ilə əvəz edilmişdir.
-[^7]: 11 oktyabr 2005-ci il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında rabitə vasitələrinin sertifikatlaşdırılması Qaydaları (AZ 031.01.)"na aşağıdakı dəyişikliklər edilmişdir. 3-cü bölmədə, ikinci abzasda ", prosesin və xidmətin" sözləri çıxarılmışdır, üçüncü abzasda "(prosesin, xidmətin)" sözləri çıxarılmışdır, beşinci abzasda "və xidmətlərə, həmçinin onların" sözləri ", həmçinin onun" sözləri ilə əvəz edilmişdir, doqquzuncu abzasda "proses və xidmətlərin" sözləri çıxarılmışdır, on birinci abzasda "(proseslərin və xidmətlərin)" və ", prosesin və ya xidmətin" sözləri çıxarılmışdır, on üçüncü abzasda "məhsul, proses və xidmətin" sözləri "məhsulun" sözü ilə əvəz edilmişdir, on dördüncü abzasda ", prosesin, yaxud xidmətin" sözləri çıxarılmışdır, on yeddinci abzasda "(proses, xidmət)" sözləri çıxarılmışdır və iyirminci abzasda "(xidmətin)" sözü çıxarılmışdır.
-[^8]: 21 sentyabr 2004-cü il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında rabitə vasitələrinin sertifikatlaşdırılması Qaydaları (AZ 031.01.)"nın 4.13-cü bəndində, 5.1-ci bəndinin üçüncü və dördüncü abzaslarında, 5.3-cü bəndinin birinci abzasında, 5.4-cü bəndinin beşinci və iyirmi yeddinci abzaslarında, 6.1- ci bəndinin 1-ci, 5-7-ci və 9-cu yarımbəndlərində, 8.1.7-ci bəndinin ikinci abzasında, 10-cu bəndinin ikinci abzasında və "RV-nin sertifikatlaşdırma sxemi və təşkilati strukturu"nda ismin müvafiq hallarında "Rabitə Nazirliyi" sözləri ismin müvafiq hallarında "Rabitə və İnformasiya Texnologiyaları Nazirliyi" sözləri ilə əvəz edilmişdir.
+    21 yanvar 2009-cu il tarixli 12 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları"nın 5.1-ci, 5.2-ci, 5.3-cü, 5.4-cü, 6.1-ci və 8.1.7-ci bəndlərində ismin müvafiq hallarında "Agentliyi" sözü ismin müvafiq hallarında "Komitəsi" sözü ilə əvəz edilmişdir.
+    5 avqust 2023-cü il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın mətni üzrə ismin müvafiq hallarında “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ismin müvafiq hallarında “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri ilə əvəz edilmişdir.
+    22 sentyabr 2025-ci il tarixli 279 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın mətni üzrə ismin müvafiq hallarında “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^4]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bəndinin birinci abzasında, 4.2-ci bəndində “rabitə şəbəkələrinin (QRŞ)” sözləri, 3-cü bəndinin iyirmi beşinci abzasında “rabitə şəbəkələrində (QRŞ)” sözləri müvafiq olaraq “telekommunikasiya şəbəkələrinin (QTŞ)” və “telekommunikasiya şəbəkələrində (QTŞ)” sözləri ilə əvəz edilmişdir.
+[^5]: 11 oktyabr 2005-ci il tarixli 184 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında rabitə vasitələrinin sertifikatlaşdırılması Qaydaları (AZ 031.01.)"na aşağıdakı dəyişikliklər edilmişdir. 3-cü bölmədə, ikinci abzasda ", prosesin və xidmətin" sözləri çıxarılmışdır, üçüncü abzasda "(prosesin, xidmətin)" sözləri çıxarılmışdır, beşinci abzasda "və xidmətlərə, həmçinin onların" sözləri ", həmçinin onun" sözləri ilə əvəz edilmişdir, doqquzuncu abzasda "proses və xidmətlərin" sözləri çıxarılmışdır, on birinci abzasda "(proseslərin və xidmətlərin)" və ", prosesin və ya xidmətin" sözləri çıxarılmışdır, on üçüncü abzasda "məhsul, proses və xidmətin" sözləri "məhsulun" sözü ilə əvəz edilmişdir, on dördüncü abzasda ", prosesin, yaxud xidmətin" sözləri çıxarılmışdır, on yeddinci abzasda "(proses, xidmət)" sözləri çıxarılmışdır və iyirminci abzasda "(xidmətin)" sözü çıxarılmışdır.
+[^6]: 21 sentyabr 2004-cü il tarixli 135 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Azərbaycan Respublikasında rabitə vasitələrinin sertifikatlaşdırılması Qaydaları (AZ 031.01.)"nın 4.13-cü bəndində, 5.1-ci bəndinin üçüncü və dördüncü abzaslarında, 5.3-cü bəndinin birinci abzasında, 5.4-cü bəndinin beşinci və iyirmi yeddinci abzaslarında, 6.1- ci bəndinin 1-ci, 5-7-ci və 9-cu yarımbəndlərində, 8.1.7-ci bəndinin ikinci abzasında, 10-cu bəndinin ikinci abzasında və "RV-nin sertifikatlaşdırma sxemi və təşkilati strukturu"nda ismin müvafiq hallarında "Rabitə Nazirliyi" sözləri ismin müvafiq hallarında "Rabitə və İnformasiya Texnologiyaları Nazirliyi" sözləri ilə əvəz edilmişdir.
     13 iyun 2014-cü il tarixli 194 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın 4.13-cü bəndində, 5.1-ci bəndinin üçüncü və dördüncü abzaslarında, 5.3-cü bəndinin birinci abzasında, 5.4-cü bəndinin beşinci və iyirmi yeddinci abzaslarında, 6.1-ci bəndinin 1-ci, 5-ci (hər iki halda), 6-cı, 7-ci və 9-cu abzaslarında, 8.1.7-ci bəndinin ikinci abzasında, 9-cu hissəsinin birinci abzasında, 10-cu hissəsinin ikinci abzasında və “RV-nin sertifikatlaşdırma sxemi və təşkilati strukturu”nda “İnformasiya Texnologiyaları” sözləri “Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     21 yanvar 2019-cu il tarixli 10 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın 4.13-cü bəndində, 5.1-ci bəndinin üçüncü və dördüncü abzaslarında, 5.3-cü bəndinin birinci abzasında, 5.4-cü bəndinin beşinci və iyirmi yeddinci abzaslarında, 6.1-ci bəndinin ikinci, altıncı (hər iki halda), yeddinci, səkkizinci və onuncu abzaslarında, 8.1.7-ci yarımbəndinin ikinci abzasında, 9-cu hissəsinin birinci abzasında, 10-cu hissəsinin ikinci abzasında və 5.1-ci bəndinin “RV-nin sertifikatlaşdırma sxemi və təşkilati strukturu”nda “Rabitə və Yüksək Texnologiyalar” sözləri “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri ilə əvəz edilmişdir.
     4 aprel 2022-ci il tarixli 140 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın 4.13-cü bəndində, 5.1-ci bəndinin üçüncü və dördüncü abzaslarında, 5.3-cü bəndinin birinci abzasında, 5.4-cü bəndinin beşinci və iyirmi yeddinci abzaslarında, 6.1-ci bəndinin ikinci, altıncı (hər iki halda), yeddinci, səkkizinci və onuncu abzaslarında, 8.1.7-ci yarımbəndinin ikinci abzasında, 9-cu hissəsinin birinci abzasında, 10-cu hissəsinin ikinci abzasında “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə, 5.1-ci bəndinin “RV-nin sertifikatlaşdırma sxemi və təşkilati strukturu”nda “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi” sözləri ilə, “Rabitə” sözü isə “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^9]: 16 mart 2024-cü il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”na yeni məzmunda 4.15-ci bənd əlavə edilmişdir.
-[^10]: 30 avqust 2018-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın 5.1-ci bəndinin ikinci abzasında, 5.2-ci bəndinin birinci və səkkizinci abzaslarında, 5.3-cü bəndinin səkkizinci abzasında, 5.4-cü bəndinin beşinci, on səkkizinci və iyirmi yeddinci abzaslarında, 6.1-ci bəndinin ikinci, altıncı, yeddinci, doqquzuncu abzaslarında, 8.1.7-ci yarımbəndinin ikinci abzasında ismin müvafiq hallarında “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri ismin müvafiq hallarında “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
-[^11]: 1 oktyabr 2007-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə "Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları"nın (AZ 031.01.) 5.4-cü bəndinin iyirmi səkkizinci abzasının ikinci cümləsi qüvvədən düşmüş hesab edilmişdir.
-[^12]: 13 sentyabr 2006-cı il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları (AZ 031.01.)”nın 6.1-ci bəndinin üçüncü abzasında “DİN-in yanğın təhlükəsizliyi idarəsinə” sözləri “Fövqəladə Hallar Nazirliyinə” sözləri ilə əvəz edilsin.
-[^13]: 24 noyabr 2018-ci il tarixli 498 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın 8-ci hissəsinin adından “- texniki” sözü çıxarılmışdır.
-[^14]: 10 mart 2004-cü il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 21 avqust tarixli 175 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikasında rabitə vasitələrinin sertifikatlaşdırılması Qaydaları"nın 5.1-ci, 5.2-ci, 5.3-cü, 5.4-cü, 6.1-ci və 8.1.7-ci bəndlərində "Azərdövlətstandart" sözləri ismin müvafiq hallarında "Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyi" sözləri ilə əvəz edilmişdir.
-[^15]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9-cu bəndinin birinci abzasında “Rabitə Nazirliyinin” sözləri “Rabitə və İnformasiya Texnologiyaları Nazirliyinin” sözləri ilə əvəz edilmişdir.
-[^16]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin qərarla təsdiq edilmiş Qaydalara əlavə olunan “Azərbaycan Respublikasında məcburi sertifikatlaşdırılması aparılacaq ümumistifadəli telekommunikasiya şəbəkələrində istifadə edilən telekommunikasiya vasitələri və qurğularının Siyahısı” yeni redaksiyada verilmişdir.
+[^7]: 16 mart 2024-cü il tarixli 161 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”na yeni məzmunda 4.15-ci bənd əlavə edilmişdir.
+[^8]: 30 avqust 2018-ci il tarixli 367 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın 5.1-ci bəndinin ikinci abzasında, 5.2-ci bəndinin birinci və səkkizinci abzaslarında, 5.3-cü bəndinin səkkizinci abzasında, 5.4-cü bəndinin beşinci, on səkkizinci və iyirmi yeddinci abzaslarında, 6.1-ci bəndinin ikinci, altıncı, yeddinci, doqquzuncu abzaslarında, 8.1.7-ci yarımbəndinin ikinci abzasında ismin müvafiq hallarında “Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Komitəsi” sözləri ismin müvafiq hallarında “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.
+[^9]: 1 oktyabr 2007-ci il tarixli 153 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin qərarı ilə "Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları"nın (AZ 031.01.) 5.4-cü bəndinin iyirmi səkkizinci abzasının ikinci cümləsi qüvvədən düşmüş hesab edilmişdir.
+[^10]: 13 sentyabr 2006-cı il tarixli 207 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları (AZ 031.01.)”nın 6.1-ci bəndinin üçüncü abzasında “DİN-in yanğın təhlükəsizliyi idarəsinə” sözləri “Fövqəladə Hallar Nazirliyinə” sözləri ilə əvəz edilsin.
+[^11]: 24 noyabr 2018-ci il tarixli 498 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikasında telekommunikasiya vasitələri və qurğularının sertifikatlaşdırılması Qaydaları”nın 8-ci hissəsinin adından “- texniki” sözü çıxarılmışdır.
+[^12]: 10 mart 2004-cü il tarixli 27 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 21 avqust tarixli 175 nömrəli qərarı ilə təsdiq edilmiş "Azərbaycan Respublikasında rabitə vasitələrinin sertifikatlaşdırılması Qaydaları"nın 5.1-ci, 5.2-ci, 5.3-cü, 5.4-cü, 6.1-ci və 8.1.7-ci bəndlərində "Azərdövlətstandart" sözləri ismin müvafiq hallarında "Azərbaycan Respublikasının Standartlaşdırma, Metrologiya və Patent üzrə Dövlət Agentliyi" sözləri ilə əvəz edilmişdir.
+[^13]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9-cu bəndinin birinci abzasında “Rabitə Nazirliyinin” sözləri “Rabitə və İnformasiya Texnologiyaları Nazirliyinin” sözləri ilə əvəz edilmişdir.
+[^14]: 14 dekabr 2005-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə həmin qərarla təsdiq edilmiş Qaydalara əlavə olunan “Azərbaycan Respublikasında məcburi sertifikatlaşdırılması aparılacaq ümumistifadəli telekommunikasiya şəbəkələrində istifadə edilən telekommunikasiya vasitələri və qurğularının Siyahısı” yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     Azərbaycan Respublikasında rabitə
     vasitələrinin sertifikatlaşdırılması
@@ -379,7 +377,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     telekommunikasiya avadanlıqları və proqram təminatı
     6.1. Əməliyyat-axtarış fəaliyyəti zamanı müvafiq tədbirlərin yerinə yetirilməsini təmin edən və kommutasiya sistemləri ilə qarşılıqlı əlaqədə fəaliyyət göstərən avadanlıqlar və proqram təminatı
     6.2. Əməliyyat-axtarış fəaliyyəti zamanı müvafiq tədbirlərin yerinə yetirilməsini təmin edən və rəqəmli daşıyıcı sistemləri ilə qarşılıqlı əlaqədə fəaliyyət göstərən avadanlıqlar və proqram təminatı
-    6.3. Əməliyyat-axtarış fəaliyyəti zamanı müvafiq tədbirlərin yerinə yetirilməsini təmin edən və telematik xidmətlər sistemləri ilə qarşılıqlı əlaqədə fəaliyyət göstərən avadanlıqlar və proqram təminatı. [16]
+    6.3. Əməliyyat-axtarış fəaliyyəti zamanı müvafiq tədbirlərin yerinə yetirilməsini təmin edən və telematik xidmətlər sistemləri ilə qarşılıqlı əlaqədə fəaliyyət göstərən avadanlıqlar və proqram təminatı. [14]
     7. Hərəkətli radiorabitənin texniki vasitələri
     7.1. GSM standartlı şanvari sistemlər.
     7.2. NMT-450 standartlı şanvari sistemlər.
