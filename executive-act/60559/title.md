@@ -1,0 +1,9 @@
+AZƏRBAYCAN RESPUBLİKASI XARİCİ İŞLƏR NAZİRLİYİNİN KOLLEGİYASI
+Q Ə R A R
+№ Q/04-25
+Bakı şəhəri, 18 sentyabr 2025-ci il
+“Azərbaycan Respublikasının xaricdə olan səfirlik, konsulluq və başqa diplomatik nümayəndəliklərinə ayrılan vəsaitlərin istifadəsinə dair hesabatın verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Xarici İşlər Nazirliyinin 2003-cü il 3 fevral tarixli 175 nömrəli Əmrinin ləğv edilməsi barədə
+“Diplomatik xidmət haqqında” Azərbaycan Respublikasının 2024-cü il 27 dekabr tarixli 109-VIIQ nömrəli Qanununun tətbiqi və bununla əlaqədar Azərbaycan Respublikası Prezidentinin bəzi fərmanlarında dəyişiklik edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2025-ci il 17 fevral tarixli 331 nömrəli Fərmanının icrasının təmin edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 28 fevral tarixli 134s nömrəli Sərəncamının 4-cü hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikası Prezidentinin 2025-ci il 5 may tarixli 383 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Xarici İşlər Nazirliyi haqqında Əsasnamə”nin 5.9-cu bəndini və 5.10.6-cı yarımbəndini rəhbər tutaraq, Azərbaycan Respublikası Xarici İşlər Nazirliyinin Kollegiyası QƏRARA ALIR:
+1. Azərbaycan Respublikasının Ədliyyə Nazirliyi tərəfindən 2003-cü il 12 mart tarixli 2966 nömrəli şəhadətnamə ilə dövlət qeydiyyatına alınmış “Azərbaycan Respublikasının xaricdə olan səfirlik, konsulluq və başqa diplomatik nümayəndəliklərinə ayrılan vəsaitlərin istifadəsinə dair hesabatın verilməsi Qaydaları”nın təsdiq edilməsi haqqında” Azərbaycan Respublikası Xarici İşlər Nazirliyinin 2003-cü il 3 fevral tarixli 175 nömrəli Əmri ləğv edilsin.
+2. Hüquqi təminat idarəsinin rəisi H.Hüseynov bu Qərarın 3 (üç) iş günü müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə göndərilməsini təmin etsin.
+Kollegiyanın sədri, Nazir | Ceyhun Bayramov
