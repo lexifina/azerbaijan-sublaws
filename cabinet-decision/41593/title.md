@@ -7,13 +7,15 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1.1.2. ikinci abzasda “təhqiqat” sözü “araşdırma” sözü ilə əvəz edilsin;
 1.1.3. üçüncü abzasda “təhqiqat təşkilatları” sözləri “araşdırma aparan təşkilatlar” sözləri ilə əvəz edilsin.
 1.2. 2.4-cü, 2.5-ci bəndlərin birinci abzaslarında və 2.7-ci bənddə “təhqiq edən” sözləri “araşdıran” sözü ilə əvəz edilsin.
-2. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 sentyabr tarixli 219 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 9, maddə 866; 2016, № 9, maddə 1585) ilə təsdiq edilmiş “Aviasiya qəzası və ya insidenti barədə məlumatın verilməsi Qaydası”nın 2.12-ci bəndində “Təhqiqat komissiyasının” sözləri “Aviasiya qəzalarını və insidentlərini araşdıran komissiyanın” sözləri ilə əvəz edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 3 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 747; 2016, № 9, maddə 1585) ilə təsdiq edilmiş “Azərbaycan Respublikasının hava məkanından istifadə Qaydaları”nın 11.3-cü bəndinin ikinci cümləsində “təhqiqat” sözü “araşdırma” sözü ilə əvəz edilsin.[^1]
+2. Azərbaycan Respublikası Nazirlər Kabinetinin 2008-ci il 19 sentyabr tarixli 219 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2008, № 9, maddə 866; 2016, № 9, maddə 1585) ilə təsdiq edilmiş “Aviasiya qəzası və ya insidenti barədə məlumatın verilməsi Qaydası”nın 2.12-ci bəndində “Təhqiqat komissiyasının” sözləri “Aviasiya qəzalarını və insidentlərini araşdıran komissiyanın” sözləri ilə əvəz edilsin.[^1]
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2013-cü il 15 yanvar tarixli 3 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2014, № 6, maddə 747; 2016, № 9, maddə 1585) ilə təsdiq edilmiş “Azərbaycan Respublikasının hava məkanından istifadə Qaydaları”nın 11.3-cü bəndinin ikinci cümləsində “təhqiqat” sözü “araşdırma” sözü ilə əvəz edilsin.[^2]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 21 yanvar 2019-cu il
 № 23
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı
+1. 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 iyul 2025-ci il, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 702)
+2. 22 sentyabr 2025-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 24 sentyabr 2025-ci il, “Xalq” qəzeti, 25 sentyabr 2025-ci il, № 205, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 880)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
+[^1]: 22 sentyabr 2025-ci il tarixli 280 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
+[^2]: 4 iyul 2025-ci il tarixli 198 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
