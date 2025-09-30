@@ -1,4 +1,4 @@
-AZƏRBAYCAN RESPUBLİKASI ELM VƏ TƏHSİL NAZİRLİYİ
+AZƏRBAYCAN RESPUBLİKASI ELM VƏ TƏHSİL NAZİRLİYİNİN
 KOLLEGİYASININ QƏRARI
 № KQ-14
 Bakı şəhəri “22” oktyabr 2024-cü il
@@ -13,7 +13,7 @@ Kollegiyanın sədri,
 Nazir | Emin Əmrullayev
  | Azərbaycan Respublikasının Elm və Təhsil Nazirliyinin Kollegiyasının 22 oktyabr 2024-cü il tarixli KQ-14 nömrəli Qərarı ilə təsdiq edilmişdir.
 Təhsilin bir pilləsindən və ya səviyyəsindən digərinə keçid zamanı təhsil proqramının (ixtisasın) uyğunluğuna dair
-Tələblər
+TƏLƏBLƏR
 1. Ümumi müddəalar
 1.1. Bu Tələblər “Təhsil haqqında” Azərbaycan Respublikası Qanununun 29.0.37-2-ci maddəsinə əsasən hazırlanmışdır və təhsilin bir pilləsindən və ya səviyyəsindən digərinə keçid zamanı təhsil proqramlarının (ixtisasların) uyğunluğuna dair tələbləri müəyyən edir.
 1.2. Təhsil proqramlarının (ixtisasların) uyğunluğu təhsilin müvafiq pilləsində (səviyyəsində) toplanılan kreditlərin təhsilin növbəti pilləsində (səviyyəsində) tanınması və ya təhsilin bir pilləsi (səviyyəsi) üzrə əldə olunan təlim nəticələrinin təhsilin növbəti pillədə (səviyyədə) inkişaf etdirilməsi (dərinləşdirilməsi) yolu ilə təmin edilir.
@@ -33,5 +33,10 @@ Tələblər
 3.2. Magistratura səviyyəsinə keçid zamanı təhsil proqramlarının (ixtisasların) uyğunluğu Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən Azərbaycan Respublikasının Elm və Təhsil Nazirliyi ilə razılaşdırmaqla müəyyən olunur. Bu zaman təhsil proqramlarının aid olduğu sahələr, təhsil proqramları və fənlər üzrə təlim nəticələri, təhsil proqramlarında tədrisi nəzərdə tutulan fənlər və onlara ayrılan kreditlər, eləcə də ixtisaslaşmaların xüsusiyyətləri nəzərə alınır.
 3.3. Rezidentura səviyyəsinə keçid zamanı təhsil proqramlarının (ixtisasların) uyğunluğu Azərbaycan Respublikasının Səhiyyə Nazirliyi tərəfindən Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi ilə razılaşdırılmaqla müəyyən olunur. Bu zaman təhsil proqramlarının aid olduğu sahələr, təhsil proqramları və fənlər üzrə təlim nəticələri, təhsil proqramlarında tədrisi nəzərdə tutulan fənlər və onlara ayrılan kreditlər, eləcə də ixtisas və ixtisaslaşmaların xüsusiyyətləri nəzərə alınır.
 3.4. Doktorantura səviyyəsinə keçid zamanı təhsil proqramlarının (ixtisasların) uyğunluğu ali təhsil müəssisəsində yaradılmış qəbul komissiyası tərəfindən müəyyən olunur. Bu zaman vətəndaşın ali təhsilin bakalavriat və magistratura (rezidentura) səviyyələrində təhsil aldığı ixtisasların və bu ixtisaslar üzrə təlim nəticələrinin doktorantura səviyyəsinin müvafiq ixtisasının xüsusiyyətlərinə uyğunluğu və dissertasiya üzrə tədqiqat sahəsi nəzərə alınır.
-3.5. Bu Tələblərin 2.1.1-2.1.3-cü yarımbəndlərində nəzərdə tutulan hallarda təhsil proqramlarının (ixtisasların) uyğunluğu müvafiq pilləyə (səviyyəyə) qəbul olunmaq üçün ixtisas seçimi başlayanadək müəyyən olunur və Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən Mərkəzin rəsmi internet səhifəsində dərc olunur. Mövcud uyğunluq sənədlərinə maraqlı tərəflərin (təhsil müəssisələrinin, işəgötürənlərin, vətəndaşların və s.) müraciətləri əsasında ixtisas seçimi başlayanadək dəyişikliklər edilə bilər.
+3.5. Bu Tələblərin 2.1.1-2.1.3-cü yarımbəndlərində nəzərdə tutulan hallarda təhsil proqramlarının (ixtisasların) uyğunluğu müvafiq pilləyə (səviyyəyə) qəbul olunmaq üçün ixtisas seçimi başlayanadək müəyyən olunur və Azərbaycan Respublikasının Dövlət İmtahan Mərkəzi tərəfindən həmin Mərkəzin rəsmi internet saytında dərc olunur. Mövcud uyğunluq sənədlərinə maraqlı tərəflərin (təhsil müəssisələrinin, işəgötürənlərin, vətəndaşların və s.) müraciətləri əsasında ixtisas seçimi başlayanadək dəyişikliklər edilə bilər.[^1]
 3.6. Bu Tələblərin 2.1.4-cü yarımbəndində nəzərdə tutulan halda təhsil proqramlarının (ixtisasların) uyğunluğu sənəd qəbulu zamanı fərdi şəkildə müəyyən olunur və elan edilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 sentyabr 2025-ci il tarixli KQ-07 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509170007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 sentyabr 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 sentyabr 2025-ci il tarixli KQ-07 nömrəli Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509170007, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 sentyabr 2025-ci il) ilə “Təhsilin bir pilləsindən və ya səviyyəsindən digərinə keçid zamanı təhsil proqramının (ixtisasın) uyğunluğuna dair tələblər”in 3.5-ci bəndinin birinci cümləsində “Mərkəzin rəsmi internet səhifəsində” sözləri “həmin Mərkəzin rəsmi internet saytında” sözləri ilə əvəz edilmişdir.
