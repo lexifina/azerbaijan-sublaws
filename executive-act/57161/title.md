@@ -14,3 +14,9 @@ Kollegiyanın sədri, rəqəmsal inkişaf və nəqliyyat naziri | Rəşad Nəbiy
 Müntəzəm şəhərdaxili (rayondaxili) avtobus marşrutlarında sərnişindaşıma xidmətlərinin tariflərinin yuxarı həddi
 Marşrut | Məsafə (dövrün uzunluğunun yarısı) | Tarif (manat)
 Şəhərdaxili (rayondaxili) | məsafədən asılı olmayaraq | 0,50
+Qeyd: Bakı şəhərinin inzibati ərazisində şəhərdaxili müntəzəm sərnişin daşımalarında istifadə olunan dizel mühərriki ilə təchiz edilmiş avtobuslar istisna olmaqla, şəhərdaxili müntəzəm sərnişin daşımalarında konkret marşrut üzrə istifadə edilən bütün avtobuslarda (sıxılmış qaz və ya elektrik mühərriki ilə işləyən, yaxud 2025-ci il 1 yanvar tarixindən sonra istehsal edilən və dizel mühərriki ilə işləyən) gediş haqqının ödəniş aləti vasitəsilə ödənildiyi halda həmin avtobuslara münasibətdə bu Cədvəldə qeyd olunan tarifə əlavə 0,10 manat tarif tətbiq edilir.[^1]
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 18 sentyabr 2025-ci il tarixli 3-27/3-7-12/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509183712, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 sentyabr 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 18 sentyabr 2025-ci il tarixli 3-27/3-7-12/2025 nömrəli Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202509183712, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 29 sentyabr 2025-ci il) ilə “Müntəzəm şəhərdaxili (rayondaxili) avtobus marşrutlarında sərnişindaşıma xidmətlərinin tariflərinin yuxarı həddi”nə yeni məzmunda “Qeyd” hissəsi əlavə edilmişdir.
