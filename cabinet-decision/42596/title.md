@@ -1,11 +1,10 @@
-lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətində səmərəliliyin artırılması ilə bağlı bir sıra normativ hüquqi aktların təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətində səmərəliliyin artırılması ilə bağlı əlavə tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2016-cı il 5 sentyabr tarixli 2300 nömrəli Sərəncamının 1.1.1-ci, 1.1.2-ci və 1.1.3-cü yarımbəndlərinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin səmərəliliyinin qiymətləndirilməsi Qaydası” təsdiq edilsin (1 nömrəli əlavə).
 2. “Səhmlərinin nəzarət zərfi dövlətə məxsus olan səhmdar cəmiyyətlərində korporativ idarəetmə Qaydaları və Standartları” təsdiq edilsin (2 nömrəli əlavə).
 3. “Paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin fəaliyyətinin nəticələrinə əsaslanan ödəniş sistemi əsasında hüquqi şəxslərin idarəetmə orqanlarının üzvlərinə bonus ödənişinin verilməsi Qaydası” təsdiq edilsin (3 nömrəli əlavə).
-3-1. Bu Qərar “Azərbaycan İnvestisiya Holdinqinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 5 noyabr tarixli 1174 nömrəli Fərmanına uyğun olaraq Azərbaycan İnvestisiya Holdinqinin idarəetməsinə verilmiş hüquqi şəxslərə şamil edilmir.[^1]
+3-1. Bu Qərar “Azərbaycan İnvestisiya Holdinqinin fəaliyyətinin təmin edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2020-ci il 5 noyabr tarixli 1174 nömrəli Fərmanına uyğun olaraq Azərbaycan İnvestisiya Holdinqinin və “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqinin yaradılması və bununla əlaqədar bəzi məsələlərin həll edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 7 noyabr tarixli 226 nömrəli Fərmanına uyğun olaraq Azərbaycan Nəqliyyat və Kommunikasiya Holdinqinin (AZCON-un) idarəetməsinə verilmiş hüquqi şəxslərə şamil edilmir.[^1]
 4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2023-cü il 6 oktyabr tarixli 2328 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının layihələrinin hazırlanması, razılaşdırılması, qəbul edilməsi və dərc edilməsi qaydası haqqında Əsasnamə”nin 3.5-ci bəndinə uyğun edilə bilər.[^2]
 Azərbaycan Respublikasının Baş naziri Novruz MƏMMƏDOV
 Bakı şəhəri, 4 iyun 2019-cu il
@@ -432,9 +431,11 @@ QAYDASI
 5. 3 avqust 2022-ci il tarixli 277 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 8, maddə 966)
 6. 14 aprel 2023-cü il tarixli 111 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 14 aprel 2023-cü il, “Xalq” qəzeti, 20 aprel 2023-cü il, № 82, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 4, maddə 582)
 7. 5 mart 2025-ci il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 mart 2025-ci il, “Xalq” qəzeti, 8 mart 2025-ci il, № 52, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 269)
+8. 2 oktyabr 2025-ci il tarixli 286 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 oktyabr 2025-ci il, “Azərbaycan” qəzeti, 4 oktyabr 2025-ci il, № 213, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 964)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 14 aprel 2023-cü il tarixli 111 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə yeni məzmunda 3-1-ci hissə əlavə edilmişdir.
+    2 oktyabr 2025-ci il tarixli 286 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-1-ci hissəyə ikinci halda “Holdinqinin” sözündən sonra “və “Azərbaycan Nəqliyyat və Kommunikasiya Holdinqinin yaradılması və bununla əlaqədar bəzi məsələlərin həll edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2024-cü il 7 noyabr tarixli 226 nömrəli Fərmanına uyğun olaraq Azərbaycan Nəqliyyat və Kommunikasiya Holdinqinin (AZCON-un)” sözləri əlavə edilmişdir.
 [^2]: 5 mart 2025-ci il tarixli 57 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissə yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     4. Bu Qərarda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
