@@ -102,7 +102,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 4.5.25. Müəssisənin əmlakından bu Nümunəvi Nizamnamə ilə müəyyən edilmiş məqsədlərə uyğun istifadə olunmasına nəzarət edir;
 4.5.26. Müəssisənin Nizamnaməsinə uyğun olaraq onun cari fəaliyyəti ilə bağlı digər məsələləri həll edir.
 4.6. Müəssisənin direktoru və onun müavini (müavinləri) Müəssisənin adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməli, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsi ilə müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
-5. Müəssisənin nizamnamə fondu, əmlakı və maliyyə-təsərrüfat fəaliyyəti
+5. Müəssisənin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları[^1]
 5.1. Müəssisənin nizamnamə fondunun məbləği (məbləğ göstərilməklə) manatdır.
 5.2. Müəssisənin əmlakı nizamnamə fondundan, təsisçi tərəfindən verilmiş digər əmlakdan, dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə edilən gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Müəssisə öz əmlakından yalnız nizamnaməsi ilə müəyyən olunmuş məqsədlərə uyğun olaraq istifadə edir. Müəssisə balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
@@ -119,3 +119,8 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 8. Müəssisənin ləğvi və yenidən təşkili
 8.1. Bu Nümunəvi Nizamnamənin 8.2-ci bəndi nəzərə alınmaqla, dövlət adından icra hakimiyyəti orqanının (dövlət adından yaradılan publik hüquqi şəxsin) tabeliyində yaradılan Müəssisəsinin yenidən təşkilini və ləğv edilməsini Azərbaycan Respublikasının Nazirlər Kabineti ilə razılaşdırmaqla həmin icra hakimiyyəti orqanı (dövlət adından yaradılan publik hüquqi şəxs) həyata keçirir.
 8.2. Azərbaycan Respublikası Prezidentinin başqa qayda müəyyən etdiyi hallar istisna olmaqla, dövlət adından dövlət mülkiyyətində olan və ya paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin (dövlət adından yaradılan publik hüquqi şəxslər istisna olmaqla) tabeliyindəki Müəssisənin yenidən təşkilini və ləğv edilməsini, həmin hüquqi şəxslərin təklifləri əsasında Azərbaycan Respublikasının Nazirlər Kabineti ilə razılaşdırmaqla Nazirlik həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 3 oktyabr 2025-ci il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 oktyabr 2025-ci il, “Xalq” qəzeti, 7 oktyabr 2025-ci il, № 215, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 968)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 3 oktyabr 2025-ci il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət reabilitasiya müəssisələrinin Nümunəvi Nizamnaməsi”nin 5-ci hissəsinin adında “maliyyə-təsərrüfat fəaliyyəti” sözləri “maliyyə fəaliyyətinin əsasları” sözləri ilə əvəz edilmişdir.

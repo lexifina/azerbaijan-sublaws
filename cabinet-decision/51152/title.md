@@ -106,7 +106,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 4.5.25. Müəssisədə vətəndaşların qəbulunu və müraciətlərinə baxılmasını təmin edir;
 4.5.26. Müəssisənin Nizamnaməsinə uyğun olaraq onun cari fəaliyyəti ilə bağlı digər məsələləri həll edir.
 4.6. Müəssisənin direktoru və onun müavini (müavinləri) Müəssisənin adına xələl gətirə biləcək hərəkətlərə və çıxışlara yol verməməli, həmçinin Azərbaycan Respublikası Mülki Məcəlləsinin 49-cu maddəsi ilə müəyyən edilmiş digər tələbləri yerinə yetirməlidirlər.
-5. Müəssisənin nizamnamə fondu, əmlakı və maliyyə-təsərrüfat fəaliyyəti
+5. Müəssisənin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları[^4]
 5.1. Müəssisənin nizamnamə fondunun məbləği (məbləğ göstərilməklə) manatdır.
 5.2. Müəssisənin əmlakı nizamnamə fondundan, təsisçinin verdiyi əmlakdan, dövlət büdcəsindən ayrılan vəsaitdən, fəaliyyətindən əldə edilmiş gəlirdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Müəssisə öz əmlakından yalnız nizamnaməsində müəyyən olunmuş məqsədlərə uyğun istifadə edir. Müəssisə balansında olan dövlət əmlakına münasibətdə səlahiyyətlərini “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirir.
@@ -125,8 +125,9 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 8.2. Azərbaycan Respublikası Prezidentinin başqa qayda müəyyən etdiyi hallar istisna olmaqla, dövlət adından dövlət mülkiyyətində olan və ya paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin (dövlət adından yaradılan publik hüquqi şəxslər istisna olmaqla) tabeliyindəki Müəssisənin yenidən təşkilini və ləğv edilməsini, həmin hüquqi şəxslərin təklifləri əsasında Azərbaycan Respublikasının Nazirlər Kabineti ilə razılaşdırmaqla Nazirlik həyata keçirir.
 8.3. Bələdiyyə tərəfindən yaradılmış Müəssisənin yenidən təşkilini və ləğv edilməsini həmin bələdiyyə həyata keçirir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-1. 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2025-ci il, “Xalq” qəzeti, 31 iyul 2025-ci il, № 157)
-2. 16 sentyabr 2025-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199)
+1. 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2025-ci il, “Xalq” qəzeti, 31 iyul 2025-ci il, № 157, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 730)
+2. 16 sentyabr 2025-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 865)
+3. 3 oktyabr 2025-ci il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 oktyabr 2025-ci il, “Xalq” qəzeti, 7 oktyabr 2025-ci il, № 215)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci hissə yeni redaksiyada verilmişdir.
@@ -134,3 +135,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     2. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə” nin 2.6-1-ci bəndinə uyğun edilə bilər.
 [^2]: 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan sosial xidmət müəssisələrinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 3.1.2-1-ci yarımbənd əlavə edilmişdir.
 [^3]: 16 sentyabr 2025-ci il tarixli 265 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan sosial xidmət müəssisələrinin Nümunəvi Nizamnaməsi”nin 3.1.5-ci yarımbəndində “və yataq dəstləri ilə təmin etmək” sözləri “və yumşaq inventarlarla təmin olunmasını Azərbaycan Respublikası Nazirlər Kabinetinin müəyyən etdiyi normalara uyğun həyata keçirmək;” sözləri ilə əvəz edilmişdir.
+[^4]: 3 oktyabr 2025-ci il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan sosial xidmət müəssisələrinin Nümunəvi Nizamnaməsi”nin 5-ci hissəsinin adında “maliyyə-təsərrüfat fəaliyyəti” sözləri “maliyyə fəaliyyətinin əsasları” sözləri ilə əvəz edilmişdir.

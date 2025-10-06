@@ -42,7 +42,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3.1.4. uşaqlar üçün ailə mühitini və münasib yaşayış şəraitini təmin etmək;
 3.1.5. keyfiyyətli sosial xidmətin həyata keçirilməsini təmin etmək;
 3.1.6. sosial işçi tərəfindən sosial xidmətin formasını, növünü, göstərilməsinin yerini və müddətini özündə əks etdirən sosial xidmətə olan tələbatın qiymətləndirilməsi və müəyyənləşdirilməsi üzrə hesabatı və uşağa sosial xidmətin göstərilməsinə dair fərdi planın hazırlanmasını təmin etmək;
-3.1.7. uşaqlarla bağlı Azərbaycan Respublikası Ailə Məcəlləsinin 116-1.3-cü maddəsinə uyğun olaraq fərdi inkişaf planının hazırlanmasında və icrasında Nazirliyə kömək göstərmək, o cümlədən uşaqların təhsil almaları məqsədilə təhsil müəssisələrinə müraciət etmək, yaş və fərdi xüsusiyyətlərini nəzərə almaqla onların intellektual, mənəvi, fiziki, psixoloji və sosial inkişafını, sadə əmək vərdişlərinə yiyələnməsini, istedadının və qabiliyyətinin üzə çıxarılmasını, sağlamlığının qorunmasını təmin etmək; [^4]
+3.1.7. uşaqlarla bağlı Azərbaycan Respublikası Ailə Məcəlləsinin 116-1.3-cü maddəsinə uyğun olaraq fərdi inkişaf planının hazırlanmasında və icrasında Nazirliyə kömək göstərmək, o cümlədən uşaqların təhsil almaları məqsədilə təhsil müəssisələrinə müraciət etmək, yaş və fərdi xüsusiyyətlərini nəzərə almaqla onların intellektual, mənəvi, fiziki, psixoloji və sosial inkişafını, sadə əmək vərdişlərinə yiyələnməsini, istedadının və qabiliyyətinin üzə çıxarılmasını, sağlamlığının qorunmasını təmin etmək;[^4]
 3.1.8. uşaqların dünyagörüşünün genişləndirilməsi məqsədilə onların mədəni-kütləvi tədbirlərdə (ekskursiya, teatr, sərgi, konsert, yubileylər və s.) iştirakını təmin etmək;
 3.1.9. uşaqların özünəxidmət, ictimai yerlərdə davranış, özünənəzarət, ünsiyyət və həyat fəaliyyətinin digər sahələrində bacarıqlarının artırılması istiqamətində müvafiq tədbirlər görmək;
 3.1.10. bacarığı və istedadı ilə fərqlənən uşaqların musiqi məktəblərinə, uşaq və gənclər yaradıcılıq evinə göndərilməsini, habelə olimpiadalarda, festivallarda, müsabiqələrdə, yarışlarda, sərgilərdə iştirakını təmin etmək;
@@ -101,7 +101,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 4.8.9. qrup evinin əmlakından bu Nümunəvi Nizamnamədə nəzərdə tutulmuş məqsədlərə uyğun istifadə olunmasına nəzarət edir və qrup evinin fəaliyyəti üçün nəzərdə tutulan vəsaitdən təyinatı üzrə səmərəli istifadə olunmasını təmin edir;
 4.8.10. bu Nümunəvi Nizamnamə ilə müəyyən edilmiş səlahiyyətlər çərçivəsində qrup evinin adından əməliyyatlar aparır, müqavilələr (o cümlədən təsisçinin razılığı ilə qrup evinin xalis aktivlərinin dəyərinin 25 faizindən artıq məbləğdə olan əqd (xüsusi əhəmiyyətli əqd) və aidiyyəti şəxslə dəyəri qrup evinin aktivlərinin 5 faizini və daha çox, həmçinin 5 faizədək hissəsini təşkil edən əqd) bağlayır və onların yerinə yetirilməsini təmin edir;
 4.8.11. uşaqların qrup evinə qəbulunu və oranı tərk etməsini təmin edir;
-4.8.12. Azərbaycan Respublikasının Ailə Məcəlləsinin 115.3-cü maddəsinə əsasən uşaqların tərbiyə olunması üçün ailəyə verilməsinin mümkün olduğunu bildikdə, 7 (yeddi) gün müddətində yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanlarına, habelə Nazirliyə bu barədə məlumat verir; [^9]
+4.8.12. Azərbaycan Respublikasının Ailə Məcəlləsinin 115.3-cü maddəsinə əsasən uşaqların tərbiyə olunması üçün ailəyə verilməsinin mümkün olduğunu bildikdə, 7 (yeddi) gün müddətində yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanlarına, habelə Nazirliyə bu barədə məlumat verir;[^9]
 4.8.13. bu Nümunəvi Nizamnamənin 3.1.6-cı yarımbəndində nəzərdə tutulmuş fərdi planı təsdiq edir;
 4.8.14. qrup evində uşaqların sağlam və keyfiyyətli qida məhsulları ilə təmin olunması üçün müvafiq tədbirlər görür;
 4.8.15. uşaqlara qarşı zorakılıq, istismar, sui-istifadə hallarının qarşısının alınması üçün konkret tədbirlər görür, belə hallar olduqda aidiyyəti üzrə daxili işlər və yerli icra hakimiyyətinin qəyyumluq və himayə orqanlarına, habelə Nazirliyə məlumat verir;
@@ -114,7 +114,7 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 4.8.22. qrup evində yanğından mühafizə, əməyin mühafizəsi, sanitariya-gigiyena normalarına və qaydalarına riayət olunmasını təmin edir;
 4.8.23. qrup evinin cari fəaliyyəti ilə bağlı digər məsələləri həll edir.
 4.9. Qrup evində xidmətlər qrup evi direktoru tərəfindən vəzifəyə təyin və vəzifədən azad edilən psixoloqlar, sosial işçilər və sosial xidmətçilər tərəfindən göstərilir.
-5. Qrup evinin nizamnamə fondu, əmlakı və maliyyə-təsərrüfat fəaliyyəti
+5. Qrup evinin nizamnamə fondu, əmlakı və maliyyə fəaliyyətinin əsasları[^10]
 5.1. Qrup evinin nizamnamə fondunun məbləği (məbləğ göstərilməklə) manatdır.
 5.2. Qrup evinin əmlakı nizamnamə fondundan, ona təsisçinin verdiyi digər əmlakdan, habelə dövlət büdcəsindən və ya bələdiyyə büdcəsindən ayrılan vəsaitdən, ianələrdən, qrantlardan, cəlb edilən investisiyalardan və qanunla qadağan edilməyən digər vəsaitdən formalaşır.
 5.3. Qrup evinin balansında olan dövlət əmlakına münasibətdə səlahiyyətləri “Dövlət əmlakının qorunub saxlanılması və səmərəli istifadə edilməsinin təkmilləşdirilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2007-ci il 6 iyun tarixli 586 nömrəli Fərmanı ilə müəyyən edilmiş qaydada həyata keçirilir.
@@ -144,10 +144,11 @@ NÜMUNƏVİ NİZAMNAMƏSİ
 3. 23 fevral 2024-cü il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 fevral 2024-cü il, “Xalq” qəzeti, 25 fevral 2024-ci il, № 43, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 2, maddə 230)
 4. 8 oktyabr 2024-cü il tarixli 449 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 9 oktyabr 2024-cü il, “Azərbaycan” qəzeti, 10 oktyabr 2024-cü il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 10, maddə 1161)
 5. 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2025-ci il, “Xalq” qəzeti, 31 iyul 2025-ci il, № 157)
+6. 3 oktyabr 2025-ci il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 oktyabr 2025-ci il, “Xalq” qəzeti, 7 oktyabr 2025-ci il, № 215)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü hissə yeni redaksiyada verilmişdir.
-    əvvəlki redaksiyada deyilirdi:
+    Əvvəlki redaksiyada deyilirdi:
     4. Bu Qərarda dəyişiklik Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.
 [^2]: 15 oktyabr 2022-ci il tarixli 395 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ailə tipli kiçik qrup evinin Nümunəvi Nizamnaməsi”nin 1.3-cü bəndində “sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar da” sözləri “18 yaşınadək əlilliyi müəyyən edilmiş şəxslər də” sözləri ilə əvəz edilmişdir.
 [^3]: 29 iyul 2025-ci il tarixli 226 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ailə tipli kiçik qrup evinin Nümunəvi Nizamnaməsi”nə yeni məzmunda 3.1.3-1-ci yarımbənd əlavə edilmişdir.
@@ -157,3 +158,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^7]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ailə tipli kiçik qrup evinin Nümunəvi Nizamnaməsi”nin 4.8.5-ci yarımbəndində “əməkhaqqı” sözü “əməyin ödənişi” sözləri ilə əvəz edilmişdir.
 [^8]: 16 avqust 2022-ci il tarixli 307 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ailə tipli kiçik qrup evinin Nümunəvi Nizamnaməsi”nin 4.8.8-ci yarımbəndində “əməkhaqları” sözü “müəyyən edilmiş əməyin ödənişi fondu” sözləri ilə əvəz edilmişdir.
 [^9]: 23 fevral 2024-cü il tarixli 98 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan uşaq evləri sosial xidmət müəssisələrinin Nümunəvi Nizamnaməsi”nin 4.8.12-ci yarımbəndindən “yerli icra hakimiyyətlərinin qəyyumluq və himayə orqanlarına, habelə” sözləri çıxarılmışdır.
+[^10]: 3 oktyabr 2025-ci il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Dövlət və bələdiyyə tərəfindən yaradılan ailə tipli kiçik qrup evinin Nümunəvi Nizamnaməsi”nin 5-ci hissəsinin adında “maliyyə-təsərrüfat fəaliyyəti” sözləri “maliyyə fəaliyyətinin əsasları” sözləri ilə əvəz edilmişdir.
