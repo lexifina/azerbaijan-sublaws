@@ -35,8 +35,7 @@ SİYAHISI[^4]
 19. Yardımçı Kənd Təsərrüfatı və Xidmət İdarəsi.
 20. “Azərbaycan Yerüstü Nəqliyyat Agentliyi” publik hüquqi şəxs.[^12]
 21. “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Dəniz və Liman Agentliyi” publik hüquqi şəxs.[^13]
-22. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin tabeliyindəki qurumlar:[^14]
-22.1. Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi publik hüquqi şəxs.
+22. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxs.[^14]
 23. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyətinin tabeliyindəki qurumlar:[^15]
 23.1. “Az-Euro Tel” Məhdud Məsuliyyətli Cəmiyyəti;
 23.2. Bakı Avtomat Telefon Qovşağı;
@@ -52,7 +51,8 @@ Qeyd. Bu Siyahıda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002
 5. 31 oktyabr 2022-ci il tarixli 400 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Respublikası Nazirlər Kabinetinin rəsmi internet saytı, 1 noyabr 2022-ci il, “Xalq” qəzeti, 3 noyabr 2022-ci il, № 241, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 10, maddə 1226)
 6. 4 may 2023-cü il tarixli 147 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 5 may 2023-cü il, “Xalq” qəzeti, 6 may 2023-cü il, № 93, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 5, maddə 714)
 7. 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 441)
-8. 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 sentyabr 2025-ci il, “Xalq” qəzeti, 11 sentyabr 2025-ci il, № 193)
+8. 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 10 sentyabr 2025-ci il, “Xalq” qəzeti, 11 sentyabr 2025-ci il, № 193, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 854)
+9. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 noyabr 2021-ci il tarixli 353 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə qərarın adında və 1-ci hissəsində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyinin” sözləri “Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin” sözləri ilə əvəz edilmişdir.
@@ -95,5 +95,9 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     21.1. Dəniz Üzgüçülüyünün Təhlükəsizliyi Mərkəzi;
     21.2. Nəqliyyat və Texniki-Təminat İdarəsi.
 [^14]: 18 may 2022-ci il tarixli 193 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nda 22-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+    7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 22-ci hissəsi yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    22. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin tabeliyindəki qurumlar:
+    22.1. Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi publik hüquqi şəxs.
 [^15]: 9 sentyabr 2025-ci il tarixli 254 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 23-cü və 24-cü hissələri ləğv edilmişdir.
 [^16]: 31 oktyabr 2022-ci il tarixli 400 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”na yeni məzmunda 24-cü hissə əlavə edilmişdir.

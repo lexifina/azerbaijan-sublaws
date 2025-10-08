@@ -38,7 +38,7 @@ TƏLƏBLƏR
 2.2. Bu Tələblərdə istifadə olunan digər anlayışlar Qanunla, Azərbaycan Respublikasının digər normativ hüquqi aktları və Konvensiyaya 14 nömrəli Əlavə ilə müəyyənləşdirilmiş mənaları ifadə edir.
 3. Hava limanı və (və ya) aerodromların layihələndirilməsi
 3.1. Uçuşların təhlükəsizliyi ilə əlaqədar hava limanları və aerodromların inşası və yenidən qurulması bu Tələblərin 1.1-ci bəndi ilə müəyyən edilmiş sənədlərin beynəlxalq standartları və tövsiyələrinə uyğun həyata keçirilməlidir.
-3.2. Hava limanları və aerodromların inşası və yenidən qurulması zamanı tikinti layihələrinin Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 75.5.2-ci maddəsinin tələblərinə uyğun olaraq mülki aviasiyaya münasibətdə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi, dövlət aviasiyasına münasibətdə Azərbaycan Respublikasının Müdafiə Nazirliyi ilə (bundan sonra – aidiyyəti üzrə qurum) razılaşdırılması həyata keçirilir.
+3.2. Hava limanları və aerodromların inşası və yenidən qurulması zamanı tikinti layihələrinin Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin 75.5.2-ci maddəsinin tələblərinə uyğun olaraq mülki aviasiyaya münasibətdə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi, dövlət aviasiyasına münasibətdə Azərbaycan Respublikasının Müdafiə Nazirliyi ilə (bundan sonra – aidiyyəti üzrə qurum) razılaşdırılması həyata keçirilir. [^1]
 3.3. Tikinti layihələri beynəlxalq sənədlərin, Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin, şəhərsalma və tikintiyə dair normativ sənədlərin tələblərinə uyğun olaraq, eləcə də aşağıdakı məlumatlar daxil edilməklə hazırlanır:
 3.3.1. hava limanı və (və ya) aerodromun perimetri üzrə quraşdırılmış mühafizə hasarlarının yeri;
 3.3.2. “WGS-84” üzrə “DD°MM'SS.s” formatında obyektin coğrafi koordinatları;
@@ -187,6 +187,11 @@ TƏLƏBLƏR
 25.1.1. təbiətdən gələn təhlükələr zamanı hava gəmilərində baş vermiş qəzaların qeydə alınması və məlumatlandırılması üçün prosedur yaratmalı;
 25.1.2. hava gəmilərinin istismarçılarından, aerodrom personalından və digər mənbələrdən hava gəmilərinin istismarı üçün potensial təhlükə yaradan canlı aləmin mövcudluğu haqqında məlumatları toplamalı, analiz etməli və aidiyyəti üzrə quruma təqdim etməlidir;
 25.1.3. təbiətdən gələn təhlükələrin səlahiyyətli işçi heyəti tərəfindən davamlı qiymətləndirilməsinin təmin edilməsi.
-25.2. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi təbiətdən gələn təhlükələrin təsirləri haqqında məlumatların toplanmasını və Beynəlxalq Mülki Aviasiya Təşkilatının “Quşlarla toqquşma haqqında İnformasiya Sistemi”nin (IBIS) məlumat bazasına daxil edilməsi üçün Beynəlxalq Mülki Aviasiya Təşkilatına göndərilməsini təmin etməlidir.
+25.2. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi təbiətdən gələn təhlükələrin təsirləri haqqında məlumatların toplanmasını və Beynəlxalq Mülki Aviasiya Təşkilatının “Quşlarla toqquşma haqqında İnformasiya Sistemi”nin (IBIS) məlumat bazasına daxil edilməsi üçün Beynəlxalq Mülki Aviasiya Təşkilatına göndərilməsini təmin etməlidir.
 26. Tələblərin tətbiqinə nəzarət
 Bu Tələblərdə nəzərdə tutulan müddəaların (tikintiyə icazə və tikinti obyektinin istismarına icazə ilə bağlı müddəalar istisna olmaqla) yerinə yetirilməsinə nəzarət aidiyyəti üzrə qurum tərəfindən həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hava limanları və (və ya) aerodromların layihələndirilməsi və istismarına dair Tələblər”in 3.2-ci və 25.2-ci bəndlərində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

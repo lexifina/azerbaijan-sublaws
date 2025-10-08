@@ -1,4 +1,3 @@
-y lang=AZ-LATIN link=blue vlink=purple style='tab-interval:35.4pt'>
 “Mülki hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılmasını idarə edən təşkilatların sertifikatlaşdırılması Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, “Aviasiya haqqında” Azərbaycan Respublikasının 2023-cü il 22 dekabr tarixli 1058-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2024-cü il 15 fevral tarixli 1 nömrəli Fərmanının 2.3.14-cü yarımbəndinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -15,7 +14,7 @@ QAYDASI
 1.2. Bu Qayda ilə tənzimlənməyən məsələlər Qanuna, Konvensiyaya 6 nömrəli Əlavə - “Hava gəmilərinin istismarı” və 8 nömrəli Əlavə - “Hava gəmilərinin uçuşa yararlığı” ilə müəyyən edilmiş Beynəlxalq Mülki Aviasiya Təşkilatının beynəlxalq standartlarına və tövsiyə olunan təcrübəsinə, o cümlədən “Doc 9760, uçuşa yararlılıq üzrə Təlimat”ına uyğun olaraq həyata keçirilir.
 1.3. Mülki hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılmasını idarə etmək üçün fəaliyyətin həyata keçirmək hüququnu təsdiq edən sənəd təsdiq sertifikatıdır. Mülki hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılmasını idarə edən təşkilatlar (bundan sonra – təşkilat) öz fəaliyyətlərini təsdiq sertifikatı əsasında həyata keçirir.
 1.4. Hər təşkilatın bir təsdiq sertifikatı ola bilər.
-1.5. Təşkilatların fəaliyyətinə nəzarət Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi (bundan sonra - Agentlik) tərəfindən həyata keçirilir.
+1.5. Təşkilatların fəaliyyətinə nəzarət Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi (bundan sonra - Agentlik) tərəfindən həyata keçirilir. [^1]
 1.6. Bu Qaydada istifadə olunan anlayışlar Qanunla, Azərbaycan Respublikasının digər normativ hüquqi aktları və bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş digər sənədlərlə müəyyənləşdirilmiş mənaları ifadə edir.
 2. Təsdiq sertifikatı
 2.1. Təsdiq sertifikatının alınması və ya onda dəyişiklik edilməsi üçün ərizəçi aşağıdakı məlumatları və sənədləri müraciət məktubu ilə birlikdə Agentliyə təqdim etməlidir:
@@ -112,3 +111,8 @@ Son təsdiq edilmiş dəyişikliyin tarixi / Date of last revision approved:
 Dəyişikliyin nömrəsi / Revision number:
 M.Y. / S.P. Səlahiyyətli şəxs (S.A.A., vəzifə) / Authorised person (name, position): İmza / Signature:
  |  |  | Səhifə/Page 2/2
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülki hava gəmilərinin və onların komponentlərinin uçuşa yararlılığının saxlanılmasını idarə edən təşkilatların sertifikatlaşdırılması Qaydası”nın 1.5-ci bəndində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

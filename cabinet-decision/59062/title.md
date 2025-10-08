@@ -13,7 +13,7 @@ QAYDASI
 1.1. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 58.1-ci maddəsinə uyğun olaraq hazırlanmışdır və hava hərəkəti xidmətlərini təmin edən təchizatçıların, habelə sistemlərin, onların tərkib hissələrinin layihələndirilməsinə, istehsalına və ya texniki xidmətinə cəlb olunan təşkilatların sertifikatlaşdırılması ilə bağlı tələbləri müəyyən edir.
 1.2. Bu Qayda ilə tənzimlənməyən məsələlər Qanuna, “Beynəlxalq Mülki Aviasiya haqqında” 1944-cü il 7 dekabr tarixli Konvensiyaya (bundan sonra - Konvensiya), Konvensiyaya 1 nömrəli Əlavə - “Aviasiya personalının sertifikatlaşdırılması”, 2 nömrəli Əlavə - “Uçuşların qaydaları”, 3 nömrəli Əlavə - “Beynəlxalq aeronaviqasiya üçün meteoroloji xidmətlər”, 4 nömrəli Əlavə - “Aeronaviqasiya xəritələri”, 10 nömrəli Əlavə - “Aeronaviqasiya telerabitəsi”, 11 nömrəli Əlavə - “Hava nəqliyyatı xidmətləri”, 15 nömrəli Əlavə - “Aeronaviqasiya məlumatı xidmətləri” və 19 nömrəli Əlavə - “Uçuşların təhlükəsizliyinin idarə olunması” ilə müəyyən edilmiş Beynəlxalq Mülki Aviasiya Təşkilatının beynəlxalq standartları və tövsiyə olunan təcrübəsinə, o cümlədən “Doc 10066, aeronaviqasiya məlumatlarının idarə edilməsi (PANS AIM)”, “Doc 4444, hava hərəkətinin idarəedilməsi (PANS ATM)”, “hava naviqasiyası xidmətləri üçün uçuş əməliyyatlarına nəzarət (PANS OPS) (2-ci hissə)” sənədlərinin tələblərinə uyğun olaraq həyata keçirilir.
 1.3. Bu Qaydada istifadə olunan anlayışlar Qanunla, Azərbaycan Respublikasının digər normativ hüquqi aktları və bu Qaydanın 1.2-ci bəndində nəzərdə tutulmuş digər sənədlərlə müəyyən edilmiş mənaları ifadə edir.
-1.4. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi (bundan sonra - Agentlik) tərəfindən həyata keçirilir.
+1.4. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi (bundan sonra - Agentlik) tərəfindən həyata keçirilir. [^1]
 2. Sertifikatlaşdırma proseduru
 2.1. Sertifikatlaşdırma aşağıdakı mərhələlərdən ibarətdir və 90 (doxsan) gün müddətində aparılır:
 2.1.1. müraciətdən əvvəlki mərhələ;
@@ -126,3 +126,8 @@ Aeronaviqasiya məlumat xidməti |  | □
 Meteoroloji xidmətlər |  | □
 Cihazlar üzrə uçuş prosedur dizaynı |  | □
 Aeronaviqasiya xəritələri |  | □
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hava hərəkəti xidmətlərini təmin edən təchizatçıların, habelə sistemlərin, onların tərkib hissələrinin layihələndirilməsinə, istehsalına və ya texniki xidmətinə cəlb olunan təşkilatların sertifikatlaşdırılması Qaydası”nın 1.4-cü bəndində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

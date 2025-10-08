@@ -15,7 +15,7 @@ QAYDASI
 1.3. Azərbaycan Respublikasının ərazisinə enməsi və ərazisindən qalxması üçün Konvensiyanın 83 bis maddəsinə uyğun olaraq, digər dövlətdə qeydiyyatda olan hava gəmisinin Beynəlxalq Mülki Aviasiya Təşkilatının üzv dövlətləri ilə saziş imzalamış və uçuşa yararlılıq sertifikatının verilməsi öhdəliyini ötürmüş qeydiyyat dövləti və ya istismarçı dövlət tərəfindən verilmiş hava gəmisinin uçuşa yararlılıq sertifikatı olmalıdır.
 1.4. Bu Qaydanın məqsədləri üçün istifadə olunan anlayışlar Qanunda, Konvensiyada və onun əlavələrində nəzərdə tutulmuş mənaları ifadə edir.
 1.5. Bu Qayda ilə tənzimlənməyən məsələlər Qanuna və bu Qaydanın 1.1-ci bəndində nəzərdə tutulmuş digər sənədlərə uyğun olaraq həyata keçirilir.
-1.6. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi tərəfindən həyata keçirilir.
+1.6. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi tərəfindən həyata keçirilir. [^1]
 2. Uçuşdan əvvəlki tədbirlər
 2.1. Digər dövlətdə qeydiyyatda olan istismarçı uçuşdan əvvəl istismar etdiyi hava gəmisində aşağıdakıları yoxlamalıdır:
 2.1.1. hava gəmisinin heyəti və sərnişinlər üçün tələb olunan miqdarda oksigen təminatı;
@@ -55,3 +55,8 @@ QAYDASI
 4.1. Digər dövlətdə qeydiyyatda olan istismarçı tərəfindən istismar edilən hava gəmisinin uçuş heyəti:
 4.1.1. şəhadətnamə, vəsiqə və sertifikatlara, habelə uçuş heyətinin hər bir üzvünün tibbi yoxlamadan keçməsini təsdiq edən sənədlərə malik olmalıdır;
 4.1.2. uçuşdan əvvəl alkoqollu içki, narkotik vasitələr, psixotrop maddələr və onların prekursorlarını və ya uçuşların təhlükəsizliyinə təsir göstərə bilən dərman vasitələrini qəbul etməməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Digər dövlətdə qeydiyyatda olan mülki hava gəmilərinin uçuşa və istismara yararlılığının təmin edilməsi, uçuş heyətinə və uçuş sənədlərinə dair tələblərin həyata keçirilməsi Qaydası”nın 1.6-cı bəndində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

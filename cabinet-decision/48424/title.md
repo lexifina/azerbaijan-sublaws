@@ -7,13 +7,12 @@ Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 9 iyul 2021-ci il
 № 199
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2021-ci il 9 iyul tarixli 199 nömrəli Qərarı ilə TƏSDİQ EDİLMİŞDİR
-Hava limanının nəzarət edilməyən zonalarının
-təhlükəsizliyinin təmin edilməsi
+Hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmin edilməsi
 QAYDASI
 1. ÜMUMİ MÜDDƏALAR
 1.1. Bu Qayda Azərbaycan Respublikası Prezidentinin 2012-ci il 24 aprel tarixli 613 nömrəli Fərmanı ilə təsdiq edilmiş “Aviasiya təhlükəsizliyinin təmin edilməsi Qaydaları”nın 7.1-3-cü bəndinə uyğun olaraq hazırlanmışdır və hava limanının nəzarət edilməyən zona kimi təsnifatlandırılmış hissəsinin təhlükəsizliyinin təmini üzrə tədbirlərə dair ümumi tələbləri müəyyən edir.
 1.2. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikasının Qanununa, Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrə, o cümlədən Beynəlxalq Mülki Aviasiya Təşkilatının (ICAO), Avropa Mülki Aviasiya Konfransının (ECAC) və digər beynəlxalq mülki aviasiya təşkilatlarının standartları və tövsiyə olunan təcrübəsi nəzərə alınmaqla hazırlanmışdır.
-1.3. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi tərəfindən həyata keçirilir. [^1]
+1.3. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi tərəfindən həyata keçirilir. [^1]
 1.4. Bu Qaydanın müddəaları Azərbaycan Respublikasının bütün mülki hava limanlarına şamil edilir.
 1.5. Bu Qaydanın məqsədi hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmininə cavabdeh olan subyektlərin fəaliyyəti üçün normativ hüquqi baza yaratmaq, təhlükəsizliyin təmin edilməsi məqsədilə zəruri texniki vasitələrin və insan resurslarının düzgün və səmərəli bölgüsünü təmin etmək, mümkün təhdidlərin müəyyən edilməsi və risklərin qiymətləndirilməsi əsasında hava limanının nəzarət edilməyən zonalarının ən optimal nəzarət tədbirlərini müəyyən etməkdir.
 2. ƏSAS ANLAYIŞLAR
@@ -63,6 +62,8 @@ ZONALARININ MÜƏYYƏN EDİLMƏSİ
 4.22. Hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmini məsələləri hava limanında fəaliyyət göstərən personalın aviasiya təhlükəsizliyi üzrə hazırlığı proqramına daxil edilir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 8 aprel 2022-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 4, maddə 381)
+2. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 4 aprel 2022-ci il tarixli 131 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmin edilməsi Qaydası”nın 1.3-cü bəndində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+    7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Hava limanının nəzarət edilməyən zonalarının təhlükəsizliyinin təmin edilməsi Qaydası”nın 1.3-cü bəndində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

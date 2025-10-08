@@ -13,7 +13,7 @@ QAYDASI
 1.1. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 29.5-ci maddəsinə uyğun olaraq hazırlanmışdır və digər dövlətdə yerləşən aviasiya personalının, habelə aviasiya personalının şəhadətnamə, vəsiqə və sertifikatlarını almaq istəyən namizədlərin və tələbələrin hazırlığı ilə məşğul olan tədris-təlim mərkəzlərinin tanınması ilə bağlı tələbləri müəyyən edir.
 1.2. Bu Qayda ilə tənzimlənməyən məsələlər “Beynəlxalq Mülki Aviasiya haqqında” 1944-cü il 7 dekabr tarixli Konvensiya və həmin Konvensiyaya 1 saylı Əlavə - “Aviasiya personalının sertifikatlaşdırılması” Beynəlxalq Mülki Aviasiya Təşkilatının beynəlxalq standartları və tövsiyə olunan təcrübəsi, o cümlədən “Doc 9841, təlim təşkilatlarının təsdiqi haqqında Təlimat” nəzərə alınmaqla həyata keçirilir.
 1.3. Digər dövlətdə yerləşən aviasiya personalının hazırlığı ilə məşğul olan tədris-təlim mərkəzlərinin (bundan sonra – xarici təlim təşkilatları) tanınması həmin xarici təlim təşkilatlarının birbaşa müraciəti və ya bu Qaydanın 2.9-cu bəndində nəzərdə tutulmuş müqavilə əsasında həyata keçirilir.
-1.4. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.
+1.4. Bu Qaydanın tələblərinin yerinə yetirilməsinə nəzarət Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir. [^1]
 1.5. Bu Qaydada istifadə olunan anlayışlar Qanun, Azərbaycan Respublikasının digər normativ hüquqi aktları və mülki aviasiya sahəsində Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrlə müəyyənləşdirilmiş mənaları ifadə edir.
 2. Xarici təlim təşkilatlarının tanınması
 2.1. Xarici təlim təşkilatlarının tanınması digər dövlətdə verilmiş analoji sənədin şərtlərindən Azərbaycan Respublikasının ərazisində istifadə etmək imkanı verir.
@@ -54,3 +54,8 @@ QAYDASI
 4.2.2. xarici təlim təşkilatlarının fəaliyyət göstərdiyi ölkənin Beynəlxalq Mülki Aviasiya Təşkilatının üzv dövləti olması;
 4.2.3. xarici təlim təşkilatlarına tətbiq olunan tələblərin Beynəlxalq Mülki Aviasiya Təşkilatı tərəfindən müəyyən edilmiş minimum standartlara uyğun olması;
 4.2.4. aviasiya personalının hazırlıq proqramlarının bu Qaydaya uyğun tələblərə cavab verməsi, tədris metodu və texniki vasitələrinin effektiv və keyfiyyətli tədris prosesini təmin etməsi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə ““Digər dövlətdə yerləşən aviasiya personalının hazırlığı ilə məşğul olan tədris-təlim mərkəzlərinin tanınması Qaydası”nın 1.4-cü bəndində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

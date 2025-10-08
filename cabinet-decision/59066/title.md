@@ -12,7 +12,7 @@ QAYDASI
 1. Ümumi müddəalar
 1.1. Bu Qayda “Aviasiya haqqında” Azərbaycan Respublikası Qanununun (bundan sonra – Qanun) 29.1–29.4-cü maddələrinə uyğun olaraq hazırlanmışdır və təlimçilərin, imtahançıların, təlim təşkilatlarının və uçuşu imitasiya edən təlim qurğularının sertifikatlaşdırılması tələblərini müəyyən edir.
 1.2. Bu Qayda ilə tənzimlənməyən məsələlər Qanuna, “Beynəlxalq Mülki Aviasiya haqqında” 1944-cü il 7 dekabr tarixli Konvensiyaya (bundan sonra – Konvensiya) və Konvensiyaya 1 nömrəli Əlavə - “Aviasiya personalının sertifikatlaşdırılması” (bundan sonra – Konvensiyaya 1 nömrəli Əlavə) ilə müəyyən edilmiş Beynəlxalq Mülki Aviasiya Təşkilatının beynəlxalq standartlarına və tövsiyə olunan təcrübəsinə uyğun olaraq həyata keçirilir.
-1.3. Bu Qayda ilə müəyyən olunmuş səlahiyyəti təsdiq edən sənədlərin verilməsi Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir.
+1.3. Bu Qayda ilə müəyyən olunmuş səlahiyyəti təsdiq edən sənədlərin verilməsi Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyi (bundan sonra – Agentlik) tərəfindən həyata keçirilir. [^1]
 2. Əsas anlayışlar
 2.1. Bu Qaydada istifadə olunmuş əsas anlayışlar aşağıdakı mənaları ifadə edir:
 2.1.1. imtahançı – aviasiya personalının bilik və bacarıqlarını yoxlayan və qiymətləndirən şəxs;
@@ -346,3 +346,8 @@ QAYDASI
 12. Yekun müddəalar
 12.1. Bu Qaydaya uyğun olaraq kabinə heyətinə təlim keçən təşkilatlara, o cümlədən onların bilik və bacarıqlarını yoxlayan təlimçilərə sertifikat verilməsi ilə bağlı tələblər Agentliyin təsdiq etdiyi təlimatlara uyğun olaraq müəyyən edilir.
 12.2. Bu Qaydada nəzərdə tutulan tələblərin yerinə yetirilməsinə ümumi nəzarəti Agentlik həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Uçuş və kabinə heyətinə təlim keçən təşkilatlara, uçuş və kabinə heyətinin bilik və bacarıqlarını yoxlayan təlimçilərə sertifikatın verilməsi Qaydası”nın 1.3-cü bəndində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

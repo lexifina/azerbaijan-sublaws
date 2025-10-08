@@ -276,7 +276,7 @@ Qeydlər: _______________________________________
 Risk qiymətləndirməsinin surəti və (və ya) əlavə edilmiş aeronaviqasiya tədqiqatının surəti əlavə olunur:
 bəli | o
 xeyr | o
-BƏYANNAMƏ: (1) Müraciətimin qiymətləndirilməsi məqsədilə Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin məqbul hesab etdiyi hər hansı mənbədən müvafiq məlumatın alınmasına etiraz etmirəm. (2) Bu müraciət formasında qeyd etdiyim və əlavə edilmiş qoşmalardakı məlumatların düzgünlüyünə səlahiyyətlərin çərçivəsində zəmanət verirəm. Eləcə də, təqdim edilməsi tələb olunan hər hansı faktı gizlətmədiyimi bəyan edirəm. Mənim tərəfindən təqdim edilən hər hansı məlumat hansısa səbəbdən yanlış və ya səhv olarsa, azadolma prosesindən diskvalifikasiya olunacağımı qəbul edirəm.
+BƏYANNAMƏ: (1) Müraciətimin qiymətləndirilməsi məqsədilə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyinin məqbul hesab etdiyi hər hansı mənbədən müvafiq məlumatın alınmasına etiraz etmirəm. [^1] (2) Bu müraciət formasında qeyd etdiyim və əlavə edilmiş qoşmalardakı məlumatların düzgünlüyünə səlahiyyətlərin çərçivəsində zəmanət verirəm. Eləcə də, təqdim edilməsi tələb olunan hər hansı faktı gizlətmədiyimi bəyan edirəm. Mənim tərəfindən təqdim edilən hər hansı məlumat hansısa səbəbdən yanlış və ya səhv olarsa, azadolma prosesindən diskvalifikasiya olunacağımı qəbul edirəm.
 Müraciət edənin soyadı, adı, atasının adı: ______________________________________________________________
 Vəzifəsi: ___________________
 İmza: ___________________
@@ -293,3 +293,8 @@ Vəzifəsi: ___________________
 Telefon/Faks/Elektron poçt ünvanı: ______________
 Qeydlər: __________________________________________________________________
 Tarix: _________________
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Mülki hava limanları və (və ya) aerodromların istismara yararlılıq, aeronaviqasiya təchizatı və təminatı, təhlükəsizlik tələblərinin təminatı baxımından sertifikatlaşdırılması, hava limanlarına və (və ya) aerodromlara uyğunluq sertifikatının alınması, onların dövlət qeydiyyatına alınması Qaydaları”na 3 nömrəli əlavənin “BƏYANNAMƏ” hissəsinin 1-ci bəndində “Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında” sözləri “Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində” sözləri ilə əvəz edilmişdir.

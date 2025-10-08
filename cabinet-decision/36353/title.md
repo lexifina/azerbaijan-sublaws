@@ -1,7 +1,7 @@
 Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin bəzi məsələləri haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin yaradılması ilə bağlı tədbirlər haqqında” Azərbaycan Respublikası Prezidentinin 2017-ci il 2 fevral tarixli 1223 nömrəli Fərmanının 1.1-ci, 1.2-ci və 1.3-cü bəndlərinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin yaradılması ilə əlaqədar:
+1. Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin yaradılması ilə əlaqədar: [^1]
 1.1. “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Nizamnaməsi” təsdiq edilsin (1 nömrəli əlavə);
 1.2. “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Strukturu” təsdiq edilsin (2 nömrəli əlavə);
 1.3. Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin işçilərinin say həddi 62 ştat vahidi müəyyən edilsin.
@@ -123,16 +123,18 @@ NİZAMNAMƏSİ
 10. Müfəttişliyin yenidən təşkili və ləğv edilməsi
 10.1. Müfəttişlik Azərbaycan Respublikasının Prezidenti tərəfindən yenidən təşkil olunur və ya ləğv edilir.
 10.2. Müfəttişlik ləğv edildikdə, onun əmlakına Azərbaycan Respublikasının Mülki Məcəlləsinə uyğun olaraq sərəncam verilir.
-Qeyd. Bu Nizamnamədə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^1]
+Qeyd. Bu Nizamnamədə dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər. [^2]
  | Azərbaycan Respublikası Nazirlər Kabinetinin 2017-ci il 2 avqust tarixli 313 nömrəli qərarı ilə təsdiq edilmişdir. 2 nömrəli əlavə
 Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin
 Strukturu
 1. Rəhbərlik – Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi”nin İdarə Heyəti.
 2. Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi”nin Aparatı (departamentlər, idarələr).
-Qeyd. Bu Strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^2]
+Qeyd. Bu Strukturda dəyişikliklər Azərbaycan Respublikası Prezidentinin 2002-ci il 24 avqust tarixli 772 nömrəli Fərmanı ilə təsdiq edilmiş “İcra hakimiyyəti orqanlarının normativ hüquqi aktlarının hazırlanması və qəbul edilməsi qaydası haqqında Əsasnamə”nin 2.6-1-ci bəndinə uyğun edilə bilər.[^3]
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 3 aprel 2024-cü il, “Xalq” qəzeti, 6 aprel 2024-ci il, № 71, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 4, maddə 441)
+2. 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 8 oktyabr 2025-ci il, “Xalq” qəzeti, 9 oktyabr 2025-ci il, № 217, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 972)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Nizamnaməsi”nin “Qeyd” hissəsi ləğv edilmişdir.
-[^2]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administra-siyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Strukturu”nun “Qeyd” hissəsi ləğv edilmişdir.
+[^1]: 7 oktyabr 2025-ci il tarixli 294 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1-ci və 2-ci hissələri ləğv edilmişdir.
+[^2]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 1 nömrəli əlavə - “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administrasiyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Nizamnaməsi”nin “Qeyd” hissəsi ləğv edilmişdir.
+[^3]: 2 aprel 2024-cü il tarixli 188 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2 nömrəli əlavə - “Azərbaycan Respublikası Dövlət Mülki Aviasiya Administra-siyasının tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin Strukturu”nun “Qeyd” hissəsi ləğv edilmişdir.
