@@ -37,6 +37,11 @@ TƏLƏBLƏR
 3.2.5. qaz qurğusunda nasazlıq və ya qaz iyinin yaranması zamanı dərhal qaz qurğusundan istifadəni dayandırmalı, qurğuya gedən xəttin və avadanlığın üzərində olan ventilləri bağlamalı, otaqların havasını dəyişdirmək üçün pəncərələri və ya nəfəslikləri açmalı, od yandırmamalı, tütün çəkməməli, elektrik cihazlarını yandırmamalı və ya söndürməməli, elektrik qapı zənglərindən istifadə etməməli və qaz paylayıcısına təcili məlumat verilməlidir;
 3.2.6. qaz qurğularının quruluşuna (konstruksiyasına) dəyişikliklər edilməməli və onların avtomatlaşdırılmış təhlükəsizlik və tənzimləmə vasitələri ləğv edilməməlidir;
 3.2.7. işə salınmış qaz qurğuları nəzarətsiz qoyulmamalıdır (daimi fəaliyyət üçün nəzərdə tutulmuş və müvafiq avtomatlaşdırma ilə təchiz edilmiş qaz qurğuları istisna olmaqla);
-3.2.8. qaz qurğularından yalnız təyinatına uyğun məqsədlər üçün istifadə edilməlidir;
-3.2.9. elektrik və istilik enerjisi qurğularının yerləşdiyi tikinti obyektlərinin qaz qurğularına münasibətdə əlavə olaraq Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nın 2.4.1.29-cu və 3.11.2.24-cü yarımbəndləri ilə müəyyən edilmiş tələblər yerinə yetirilməlidir.
+3.2.8. qaz qurğularından yalnız təyinatına uyğun məqsədlər üçün istifadə edilməlidir.
+3.2.9. elektrik və istilik enerjisi qurğularının yerləşdiyi tikinti obyektlərinin qaz qurğularına münasibətdə əlavə olaraq Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 30 dekabr tarixli 520 nömrəli Qərarı ilə təsdiq edilmiş “Elektrik və istilik qurğularının texniki istismar Qaydası”nın 2.4.1.29-cu və 3.11.2.24-cü yarımbəndləri ilə müəyyən edilmiş tələblər yerinə yetirilməlidir.[^1]
 3.3. Sənaye qaz qurğularına münasibətdə qaz qurğularının istismarı prosesində əlavə olaraq Azərbaycan Respublikası Nazirlər Kabinetinin 2011-ci il 12 may tarixli 80 nömrəli Qərarı ilə təsdiq edilmiş “Qazdan istifadə Qaydaları”nın 3.3-cü bəndi ilə müəyyən edilmiş tələblər yerinə yetirilməlidir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 9 oktyabr 2025-ci il tarixli 296 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 oktyabr 2025-ci il, “Xalq” qəzeti, 15 oktyabr 2025-ci il, № 221)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 9 oktyabr 2025-ci il tarixli 296 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qaz qurğularının tikintisinə, qurulmasına, istismarına və işçi vəziyyətdə saxlanmasına dair Tələblər”in 3.2.8-ci yarımbəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 3.2.9-cu yarımbəndi ləğv edilmişdir.
