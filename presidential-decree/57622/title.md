@@ -54,7 +54,7 @@ Azərbaycan Dövlət Su Ehtiyatları Agentliyi yanında Suların İstifadəsinə
 3.1.26. tərkibində çirkləndirici maddələrin miqdarı normadan artıq olan tullantı sularının su obyektlərinə axıdılmasının məhdudlaşdırılmasını, dayandırılmasını və ya qadağan olunmasını təmin etmək;
 3.1.27. sanitariya, hidrotexniki və meliorasiya tədbirlərinin görülməsi halları istisna olmaqla, çaylarda, çay qollarında, meliorasiya və irriqasiya sistemlərində qalaqların yaradılmasının, su axımının qarşısının özbaşına kəsilməsinin, göllərdən və limanlardan su buraxılmasının qarşısının alınması üçün tədbirlər görülməsini təmin etmək;
 3.1.28. hidrotexniki qurğuların təyinatı üzrə təhlükəsizlik bəyannamələrinin təsdiqini və hidrotexniki qurğuların dövlət reyestrinin aparılmasını təmin etmək;
-3.1.29. Agentlik tərəfindən verilmiş su ehtiyatlarından istifadəyə icazələrin şərtlərinə riayət olunmasına nəzarət etmək;
+3.1.29. Agentlik tərəfindən verilmiş su obyektlərindən xüsusi məqsədlər üçün istifadəyə icazənin şərtlərinə riayət olunmasına nəzarət etmək;[^1]
 3.1.30. müvafiq sahədə dövlət proqramlarının, inkişaf konsepsiyalarının layihələrinin hazırlanmasında və həyata keçirilməsində iştirak etmək;
 3.1.31. qanunda nəzərdə tutulmuş hallarda “Sahibkarlıq sahəsində aparılan yoxlamaların tənzimlənməsi və sahibkarların maraqlarının müdafiəsi haqqında” Azərbaycan Respublikası Qanununun tələbləri nəzərə alınmaqla yoxlama aparmaq;
 3.1.32. Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələrin həyata keçirilməsini fəaliyyət istiqamətləri üzrə təmin etmək;
@@ -98,3 +98,8 @@ Azərbaycan Dövlət Su Ehtiyatları Agentliyi yanında Suların İstifadəsinə
 5.5.10. işçilərin peşə hazırlığı və əlavə təhsili üçün zəruri tədbirlər görür;
 5.5.11. vətəndaşların qəbulunu və müraciətlərinə baxılmanı təmin edir;
 5.5.12. Xidmətin fəaliyyəti barədə Agentliyə hesabat verir;ən ayrılan vəsaitin təyinatı üzrə xərclənməsini təmin edir, ayrılmış vəsaitin həddi nəzərə alınmaqla, Xidmət işçilərinin vəzifə maaşlarına əlavələrin, maddi yardım və mükafatların verilməsini təmin edir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 oktyabr 2025-ci il tarixli 503 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 oktyabr 2025-ci il, “Xalq” qəzeti, 15 oktyabr 2025-ci il, № 221, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 900)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 14 oktyabr 2025-ci il tarixli 503 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Dövlət Su Ehtiyatları Agentliyi yanında Suların İstifadəsinə və Mühafizəsinə Dövlət Nəzarəti Xidməti haqqında Əsasnamə”nin 3.1.29-cu yarımbəndində “ehtiyatlarından istifadəyə icazələrin” sözləri “obyektlərindən xüsusi məqsədlər üçün istifadəyə icazənin” sözləri ilə əvəz edilmişdir.
