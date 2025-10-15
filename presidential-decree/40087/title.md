@@ -3,7 +3,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq, Azərbaycan Respublikası Dövlət Turizm Agentliyinin fəaliyyətini təmin etmək məqsədi ilə qərara alıram:
 1. “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə” təsdiq edilsin (əlavə olunur).
 2. “Azərbaycan Respublikası Dövlət Turizm Agentliyinin strukturu” təsdiq edilsin (əlavə olunur).
-3. Azərbaycan Respublikası Dövlət Turizm Agentliyinin işçilərinin say həddi cəmi 165 ştat vahidi olmaqla, Agentliyin Aparatı üzrə 77 ştat vahidi, regional turizm idarələri üzrə 88 ştat vahidi müəyyən edilsin.[^1]
+3. Azərbaycan Respublikası Dövlət Turizm Agentliyinin işçilərinin say həddi cəmi 181 ştat vahidi olmaqla, Agentliyin Aparatı üzrə 77 ştat vahidi, regional turizm idarələri üzrə 104 ştat vahidi müəyyən edilsin.[^1]
 4. Azərbaycan Respublikasının Nazirlər Kabineti:
 4.1. Azərbaycan Respublikası Prezidentinin aktlarının bu Fərmana uyğunlaşdırılması ilə bağlı təkliflərini üç ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 4.2. Azərbaycan Respublikası Nazirlər Kabinetinin normativ hüquqi aktlarının bu Fərmana uyğunlaşdırılmasını üç ay müddətində təmin edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
@@ -122,7 +122,7 @@ Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında
 4.0.15-1. “Tarix və mədəniyyət abidələrinin qorunması haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq, qoruqların ərazilərində və mühafizə zonalarında tarix və mədəniyyət abidələri üçün təhlükə yarada biləcək dövlət əhəmiyyətli tikinti və mühəndis-kommunikasiya işləri zamanı abidələrin təhlükəsizliyini təmin etmək üçün qabaqlayıcı tədbirlər görülməsi barədə qərar qəbul etmək, abidələrə yaxın olan və ya onların mühafizə zonasından keçən yol sahələrində nəqliyyat vasitələrinin hərəkəti abidələrin qorunmasına təhlükə yaratdıqda, onların hərəkətini məhdudlaşdırmaq və ya qadağan etmək;[^15]
 4.0.16. Azərbaycan Respublikası Prezidentinin aktları ilə müəyyən edilmiş digər hüquqları həyata keçirmək.
 5. Agentliyin fəaliyyətinin təşkili
-5.1. Agentliyin Aparatı və onun strukturuna daxil olan qurumlar, tabeliyindəki digər qurumlar (hüquqi şəxslər, təşkilatlar və s.), habelə Naxçıvan Muxtar Respublikasının Turizm Departamenti Agentliyin vahid sistemini təşkil edir. Agentlik öz fəaliyyətini bilavasitə və həmin qurumlar vasitəsilə həyata keçirir.
+5.1. Agentliyin Aparatı və onun strukturuna daxil olan qurumlar, tabeliyindəki digər qurumlar (hüquqi şəxslər, təşkilatlar və s.), habelə Naxçıvan Muxtar Respublikasının Turizm Departamenti Agentliyin vahid sistemini təşkil edir. Agentlik öz fəaliyyətini bilavasitə və həmin qurumlar vasitəsilə həyata keçirir. [^16]
 5.2. Agentliyin strukturunu, Agentliyin Aparatının və strukturuna daxil olan qurumların işçilərinin ümumi say həddini Azərbaycan Respublikasının Prezidenti müəyyən edir. Agentliyin strukturuna daxil olmayan tabeliyindəki qurumların (hüquqi şəxslərin, təşkilatların və s.) siyahısını Azərbaycan Respublikasının Nazirlər Kabineti təsdiq edir.
 5.3. Agentliyə Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən sədr rəhbərlik edir. Agentliyin sədri Agentliyə həvalə olunmuş vəzifələrin yerinə yetirilməsinə görə şəxsən məsuliyyət daşıyır.
 5.4. Agentlik sədrinin Azərbaycan Respublikasının Prezidenti tərəfindən vəzifəyə təyin və vəzifədən azad edilən bir müavini vardır. Agentlik sədrinin müavini sədrin ona həvalə etdiyi vəzifələri yerinə yetirir və bunun üçün şəxsən məsuliyyət daşıyır.
@@ -143,7 +143,7 @@ Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında
 5.5.14. Agentlikdə vətəndaşların qəbulunu və müraciətlərinə baxılmanı təmin edir;
 5.5.15. Agentliyin fəaliyyəti barədə Azərbaycan Respublikasının Prezidentinə mütəmadi olaraq hesabat verir;
 5.5.16. dövlət büdcəsindən ayrılmış vəsaitin təyinatı üzrə xərclənməsini təmin edir.
-5.6. Agentlikdə sədrdən (Kollegiyanın sədri), sədrin müavinindən, Naxçıvan Muxtar Respublikası Turizm Departamentinin direktorundan və Agentliyin rəhbər işçilərindən ibarət Kollegiya yaradılır. Agentliyin Kollegiyasının tərkibinə mütəxəssislər və alimlər də daxil edilə bilərlər.
+5.6. Agentlikdə sədrdən (Kollegiyanın sədri), sədrin müavinindən, Naxçıvan Muxtar Respublikası Turizm Departamentinin direktorundan və Agentliyin rəhbər işçilərindən ibarət Kollegiya yaradılır. Agentliyin Kollegiyasının tərkibinə mütəxəssislər və alimlər də daxil edilə bilərlər. [^17]
 5.7. Agentliyin Kollegiyası üzvlərinin sayını və Kollegiyanın tərkibini Azərbaycan Respublikasının Nazirlər Kabineti təsdiq edir.
 5.8. Agentliyin Kollegiyası öz iclaslarında Agentliyin fəaliyyəti ilə bağlı məsələləri müzakirə edir və müvafiq qərarlar qəbul edir.
 5.9. Agentliyin Kollegiyası qərarlar formasında aşağıdakı normativ hüquqi aktları qəbul edir:
@@ -172,6 +172,7 @@ STRUKTURU
 7. 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 2 avqust 2024-cü il, “Xalq” qəzeti, 3 avqust 2024-cü il, № 163, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 8, maddə 938)
 8. 27 dekabr 2024-cü il tarixli 267 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 dekabr 2024-cü il, “Xalq” qəzeti, 28 dekabr 2024-cü il, № 288, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 12, II kitab, maddə 1373)
 9. 29 iyul 2025-ci il tarixli 456 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 iyul 2025-ci il, “Azərbaycan” qəzeti, 30 iyul 2025-ci il, № 156, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 659)
+10. 15 oktyabr 2025-ci il tarixli 504 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 15 oktyabr 2025-ci il, “Xalq” qəzeti, 16 oktyabr 2025-ci il, № 222, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 901)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 15 oktyabr 2019-cu il tarixli 841 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “55” rəqəmi “63” rəqəmi ilə əvəz edilmişdir.
@@ -180,6 +181,7 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
     3. Azərbaycan Respublikası Dövlət Turizm Agentliyi Aparatının işçilərinin say həddi 63 ştat vahidi müəyyən edilsin.
     27 dekabr 2024-cü il tarixli 267 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “151” rəqəmləri “156” rəqəmləri ilə, “63” rəqəmləri “68” rəqəmləri ilə əvəz edilmişdir.
     29 iyul 2025-ci il tarixli 456 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “156” rəqəmləri “165” rəqəmləri ilə, “68” rəqəmləri “77” rəqəmləri ilə əvəz edilmişdir.
+    15 oktyabr 2025-ci il tarixli 504 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3-cü hissədə “165” rəqəmləri “181” rəqəmləri ilə, “88” rəqəmləri “104” rəqəmləri ilə əvəz edilmişdir.
 [^2]: 2 avqust 2024-cü il tarixli 171 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 1.1-ci bəndi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     1.1. Azərbaycan Respublikasının Dövlət Turizm Agentliyi (bundan sonra – Agentlik) turizm sahəsində, habelə tabeliyindəki dövlət qoruqlarının (bundan sonra – Qoruqlar) ərazilərində yerləşən tarix və mədəniyyət abidələrinin qorunması sahəsində (bundan sonra – müvafiq sahə) dövlət siyasətini və tənzimləməsini həyata keçirən mərkəzi icra hakimiyyəti orqanıdır.
@@ -200,3 +202,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^13]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.45-1-ci yarımbənd əlavə edilmişdir.
 [^14]: 18 fevral 2022-ci il tarixli 1602 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 3.0.30-2 – 3.0.30-7-ci, 4.0.13-1-ci və 4.0.13-2-ci yarımbəndlər əlavə edilmişdir.
 [^15]: 2 may 2019-cu il tarixli 670 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”yə yeni məzmunda 4.0.15-1-ci yarımbənd əlavə edilmişdir.
+[^16]: 15 oktyabr 2025-ci il tarixli 504 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 5.1-ci bəndin birinci cümləsindən “, habelə Naxçıvan Muxtar Respublikasının Turizm Departamenti” sözləri çıxarılmışdır.
+[^17]: 15 oktyabr 2025-ci il tarixli 504 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Azərbaycan Respublikasının Dövlət Turizm Agentliyi haqqında Əsasnamə”nin 5.6-cı bəndin birinci cümləsindən “, Naxçıvan Muxtar Respublikası Turizm Departamentinin direktorundan” sözləri çıxarılmışdır.
