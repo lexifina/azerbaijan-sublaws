@@ -1,8 +1,7 @@
-AZƏRBAYCAN RESPUBLİKASI
-İQTİSADİYYAT NAZİRLİYİNİN KOLLEGİYASI
+AZƏRBAYCAN RESPUBLİKASI İQTİSADİYYAT NAZİRLİYİNİN KOLLEGİYASI
 QƏRAR
 № 5
-Bakı şəhəri 15 may 2024-cü il
+Bakı şəhəri | 15 may 2024-cü il
 “Müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın və dəfinələrin hərraca çıxarılması və hərracda satılması barədə Təlimat”ın təsdiq edilməsi haqqında
 Müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın və dəfinələrin hərraca çıxarılması və hərracda satılması sahəsində səmərəliliyə nail olunması məqsədilə Azərbaycan Respublikası Prezidentinin 2019-cu il 30 dekabr tarixli 911 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının İqtisadiyyat Nazirliyi haqqında Əsasnamə”nin 5.11.6-cı yarımbəndini rəhbər tutaraq Azərbaycan Respublikası İqtisadiyyat Nazirliyinin Kollegiyası
 QƏRARA ALIR:
@@ -55,10 +54,11 @@ TƏLİMAT
 2.10. Sifariş və ona əlavə edilmiş (bu Təlimatın 2.7-cı bəndinin tələbləri nəzərə alınmaqla) sənədlər Təşkilatçı tərəfindən qəbul olunduğu gün qeydiyyata alınır və bunun müqabilində hərracda iştirak etmək üçün buraxılan şəxslərə sifarişin qəbul edildiyi gündən ən geci 3 (üç) iş günü müddətində ərizənin qeydiyyat tarixi və nömrəsi, habelə onların hərracda iştirak etmə nömrəsi, satışa çıxarılan əmlakın adı əks olunan bilet verilir.
 2.11. Əmlakın satışı üzrə keçirilən ilk iki hərracda sifariş verilmədikdə və ya əmlak satılmadıqda, üçüncü hərracda həmin əmlakın start qiyməti hərracın təşkilatçısı tərəfindən ilkin start qiymətinin 10 faizi həcmində, dördüncü hərracda ilkin start qiymətinin 25 faizi həcmində, beşinci hərracda ilkin start qiymətinin 50 faizi həcmində aşağı salınır.
 2.12. Hərracın nəticələri hərrac başa çatdığı gün Hərrac komissiyası və hərracın qalibi tərəfindən imzalanan hərrac protokolu ilə rəsmiləşdirilir.
-2.13. Hərrac protokolu 2 (iki) nüsxədə tərtib edilir, imzalanır və həmin protokol müqavilə qüvvəsinə malikdir. Hərrac Protokolunda Təşkilatçı, Hərrac komissiyasının üzvlərinin adı, soyadı, atasının adı və vəzifəsi haqqında və hərracın qalibi haqqında (fiziki şəxsin adı, soyadı, atasının adı, FİN nömrəsi, fərdi sahibkar olduqda VÖEN-ni, hüquqi şəxsin isə adı, VÖEN-i) məlumatlar, satılan əmlakın adı, satış qiyməti ( daşınmaz əmlak olduqda ünvanı, daşınmaz əmlakın dövlət reyestr nömrəsi) əks olunur.
+2.13. Hərrac protokolu 2 (iki) nüsxədə tərtib edilir, imzalanır və həmin protokol müqavilə qüvvəsinə malikdir. Hərrac Protokolunda Təşkilatçı, Hərrac komissiyasının üzvlərinin adı, soyadı, atasının adı və vəzifəsi haqqında və hərracın qalibi haqqında (fiziki şəxsin adı, soyadı, atasının adı, FİN nömrəsi, fərdi sahibkar olduqda VÖEN-ni, hüquqi şəxsin isə adı, VÖEN-i) məlumatlar, satılan əmlakın adı, satış qiyməti (daşınmaz əmlak olduqda ünvanı, daşınmaz əmlakın dövlət reyestr nömrəsi) əks olunur.
 2.14. Hərracda iştirak üçün ödənilmiş beh öhdəliklərin icrası hesabına aid edilməklə əmlakın satış məbləğinə daxil edilir.
 2.15. Hərracın qalibi əmlakın qiymətini 5 (beş) iş günü müddətində ödədiyi gün hərracın nəticələrinə dair protokolun bir nüsxəsi ona təqdim edilir və ya istəyinə uyğun sifarişində qeyd etdiyi poçt ünvanına göndərilir.
 2.16. Hərracın iştirakçısı olmadıqda (sifariş verilmədikdə), hərracın qalibi olmadıqda (iştirakçı biletini qaldırmadıqda) və ya hərracın qalibi tərəfindən protokol imzalanmadıqda həmin gün hərracın baş tutmaması barədə protokol tərtib olunur və Təşkilatçı tərəfindən rəsmi internet səhifəsində hərracın baş tutmaması haqqında elan və həmin əmlakın növbəti hərracda satışı barədə elan yerləşdirilir.
+2.16-1. Birinci hərrac baş tutmadıqda Təşkilatçı tərəfindən hər növbəti hərraclararası müddət 10 gündən az olmayaraq müəyyən edilir.[^1]
 2.17. Hərrac protokolunun və ya hərracın baş tutmaması barədə protokolun surəti Azərbaycan Respublikasının Maliyyə Nazirliyinə və icra məmuruna təqdim edilir.
 2.18. Əmlakın satışından daxil olan vəsaitlər həmin əmlakın saxlanılması, satışı, qiymətləndirilməsi, əyarlanması və ekspertizadan keçirilməsi ilə bağlı, Əsasnamənin 3.1.5-2-ci yarımbəndində nəzərdə tutulan məqsədlə məhv edilməsi və utilizasiyası üçün göstərilən xidmətlərə görə ödənişlər, habelə qanunvericiliklə müəyyən olunan digər ödənişlər çıxılmaqla 3 (üç) iş günü müddətində dövlət büdcəsinə köçürülür.
 2.19. Hərracın qalibi əmlakın dəyərini 5 (beş) iş günü ərzində ödəmədikdə hərracın nəticələri ləğv olunur və bu barədə həmin gün rəsmi elan yerləşdirilir. Hərracın qalibi hərrac başa çatdığı gün hərrac protokolunu imzalamadıqda və hərracın nəticələri ləğv edildikdə əmlak Təşkilatçıda saxlanılır və ödənilmiş beh hərracın qalibinə qaytarılmır, bu Təlimatın 2.18-ci bəndində göstərilən xərclər çıxılmaqla 3 (üç) iş günü müddətində dövlət büdcəsinə köçürülür.
@@ -71,3 +71,8 @@ TƏLİMAT
 3.2. Əmlak üzərində mülkiyyət hüququ qanunvericilikdə müəyyən edilmiş qaydada daşınmaz əmlakın dövlət reyestrində dövlət qeydiyyatına alınır və elektron qaydada dövlət reyestrindən çıxarış tərtib edilir.
 3.3. Hərrac protokolu hərracda satılan nəqliyyat vasitələrinin hərracın qalibinin adına rəsmiləşdirilməsi üçün əsasdır.
 3.4. Hərraclar vasitəsi ilə satılmış əmlakın hərracın qalibinə təhvil verilməsi Təşkilatçı tərəfindən qanunvericilikdə nəzərdə tutulmuş qaydada akt əsasında həyata keçirilir və həmin aktın surəti Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim olunur.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 10 oktyabr 2025-ci il tarixli 9 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202510100009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 oktyabr 2025-ci il)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 10 oktyabr 2025-ci il tarixli 9 nömrəli Azərbaycan Respublikası İqtisadiyyat Nazirliyi Kollegiyasının Qərarı (Hüquqi Aktların Dövlət Reyestrinin qeydiyyat nömrəsi 15202510100009, Hüquqi Aktların Dövlət Reyestrinə daxil edildiyi tarix 17 oktyabr 2025-ci il) ilə “Müsadirə edilmiş, sahibsiz qalmış, vərəsəlik hüququ əsasında dövlət mülkiyyətinə keçən əmlakın və dəfinələrin hərraca çıxarılması və hərracda satılması barədə Təlimat”a yeni məzmunda 2.16-1-ci bənd əlavə edilmişdir.
