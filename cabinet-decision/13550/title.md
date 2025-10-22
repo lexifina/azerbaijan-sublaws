@@ -1,5 +1,5 @@
 Azərbaycan Respublikası Nazirlər Kabinetinin bəzi qərarlarına dəyişikliklər və əlavələr edilməsi haqqında
-AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
+AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 "Məhkəmə qərarlarının icrası işinin təkmilləşdirilməsi və "Məhkəmə nəzarətçiləri və məhkəmə icraçıları haqqında", "Məhkəmə qərarlarının icrası haqqında" Azərbaycan Respublikasının qanunlarına, Azərbaycan Respublikasının Cinayət Məcəlləsinə, İnzibati Xətalar Məcəlləsinə və Cəzaların İcrası Məcəlləsinə dəyişikliklər və əlavələr edilməsi barədə" Azərbaycan Respublikası Qanununun tətbiq edilməsi haqqında" Azərbaycan Respublikası Prezidentinin 2010-cu il 15 iyul tarixli 303 nömrəli Fərmanının 3.2.2-ci yarımbəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
 1. "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının fəaliyyətinə nəzarət Qaydasının təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 1 may tarixli 80 nömrəli qərarına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 5, maddə 361; 2002-ci il, № 5, maddə 317, № 10, maddə 635; 2006-cı il, № 3, maddə 303, № 10, maddə 902) aşağıdakı dəyişikliklər və əlavələr edilsin:
 1.1. adında və 1-ci bənddə "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının" sözləri "İcra məmurlarının" sözləri ilə əvəz edilsin;
@@ -16,7 +16,7 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 1.3.5.4. 5-ci bənddə "məhkəmə icraçısının" sözləri "icra məmurunun" sözləri ilə əvəz edilsin;
 1.3.6. III bölmənin adında və mətnində "Məhkəmə nəzarətçilərinin" sözləri "Məhkəmələrin müəyyən olunmuş fəaliyyət qaydasının təmin edilməsi ilə əlaqədar icra məmurlarının" sözləri ilə əvəz edilsin;
 1.3.7. IV bölmənin 2-ci bəndinin birinci cümləsində "məhkəmə nəzarətçisi və məhkəmə icraçısı" sözləri "icra məmuru" sözləri ilə, üçüncü cümləsində "məhkəmə nəzarətçisinin və məhkəmə icraçısının" sözləri "icra məmurunun" sözləri ilə əvəz edilsin.
-2. "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının xüsusi Fondu haqqında Əsasnamənin təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 19 iyun tarixli 105 nömrəli qərarına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 6, maddə 470; 2002-ci il, № 5, maddə 317, № 10, maddə 635; 2010-cu il, № 1, maddələr 53, 60) aşağıdakı dəyişikliklər və əlavələr edilsin:
+2. "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının xüsusi Fondu haqqında Əsasnamənin təsdiq edilməsi barədə" Azərbaycan Respublikası Nazirlər Kabinetinin 2000-ci il 19 iyun tarixli 105 nömrəli qərarına (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2000-ci il, № 6, maddə 470; 2002-ci il, № 5, maddə 317, № 10, maddə 635; 2010-cu il, № 1, maddələr 53, 60) aşağıdakı dəyişikliklər və əlavələr edilsin:[^1]
 2.1. adında, preambulada və 1-ci bənddə ismin müvafiq hallarında verilmiş "Məhkəmə nəzarətçiləri və məhkəmə icraçıları" sözləri ismin müvafiq hallarında "İcra məmurları" sözləri ilə əvəz edilsin;
 2.2. həmin qərarla təsdiq edilmiş "Məhkəmə nəzarətçilərinin və məhkəmə icraçılarının xüsusi Fondu haqqında Əsasnamə"yə aşağıdakı dəyişikliklər və əlavə edilsin:
 2.2.1. adında və mətndə ismin müvafiq hallarında verilmiş "Məhkəmə nəzarətçiləri və məhkəmə icraçıları" sözləri ismin müvafiq hallarında "İcra məmurları" sözləri ilə əvəz edilsin;
@@ -46,3 +46,8 @@ AZƏRBAYCAN RESPUBLİKASININ NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 12 noyabr 2010-cu il
 № 211
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 oktyabr 2025-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 22 oktyabr 2025-ci il, “Xalq” qəzeti, 23 oktyabr 2025-ci il, № 227, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 985)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 oktyabr 2025-ci il tarixli 308 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
