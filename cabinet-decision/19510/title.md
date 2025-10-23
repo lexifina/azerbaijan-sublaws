@@ -18,7 +18,7 @@ SİYAHISI
 2.2. 2.4.3-cü yarımbənddə “ali, orta ixtisas məktəbi tələbələrinin, texniki peşə məktəbi şagirdlərinin” sözləri “ali təhsil, orta ixtisas və ilk peşə-ixtisas təhsili müəssisələrində təhsilalanların” sözləri ilə əvəz edilsin.
 3. “Təhsil müddəti 10 aydan az olmayan texniki peşə məktəbləri şagirdlərinə təqaüd müəyyən edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1993-cü il 16 avqust tarixli, 451 nömrəli qərarının adında və 1-ci bəndində “texniki peşə məktəbləri” sözləri “ilk peşə-ixtisas təhsili müəssisələri” sözləri ilə əvəz edilsin.
 4. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 15 yanvar tarixli, 10 saylı qərarı ilə təsdiq edilmiş “Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlərin tətbiqi qaydaları”nın 2.1.6-cı bəndində “tədris müəssisələrində” sözləri “təhsil müəssisələrində” sözləri ilə əvəz edilsin.
-5. “Təhsil ocaqlarında, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli, 103 nömrəli qərarının adında və 1-ci bəndində “təhsil ocaqlarında” sözləri “təhsil müəssisələrində” sözləri ilə əvəz edilsin.
+5. “Təhsil ocaqlarında, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli, 103 nömrəli qərarının adında və 1-ci bəndində “təhsil ocaqlarında” sözləri “təhsil müəssisələrində” sözləri ilə əvəz edilsin.[^1]
 6. “Azərbaycan Respublikası Ədliyyə Nazirliyi cəzaçəkmə müəssisəsi nəzdində olan peşə məktəbinin nümunəvi Əsasnaməsinin təsdiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 16 iyun tarixli, 239 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:
 6.1. 1-ci bənddən “Azərbaycan Respublikası “Təhsil Qanunu”nun 30-cu maddəsinə müvafiq olaraq,” sözləri çıxarılsın;
 6.2. qərarının adında və mətnində ismin müvafiq hallarında “Əsasnaməsi” sözü ismin müvafiq hallarında “Nizamnaməsi” sözü ilə əvəz edilsin;
@@ -69,7 +69,7 @@ SİYAHISI
 8.4. 3-cü bəndin ikinci abzasında “peşə tədris” sözləri “ilk peşə-ixtisas təhsili” sözləri ilə əvəz edilsin;
 8.5. 7-ci bənddə “yenidən hazırlanması və ixtisaslarının artırılması” sözləri “əlavə təhsili” sözləri ilə əvəz edilsin;
 8.6. həmin qərar ilə təsdiq edilmiş 1 №-li Əlavə “Peşə məktəbi və peşə liseyi statusu verilən tədris müəssisələrinin siyahısı”nın adında “tədris müəssisələrinin” sözləri “təhsil müəssisələrinin” sözləri ilə əvəz edilsin.
-9. “İşçilərin əmək kitabçasının forması və onun tərtibi qaydalarının təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:[^1]
+9. “İşçilərin əmək kitabçasının forması və onun tərtibi qaydalarının təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli qərarında aşağıdakı dəyişikliklər edilsin:[^2]
 9.1. həmin qərar ilə təsdiq edilmiş “İşçilərin əmək kitabçasının forması və onun tərtibi Qaydaları”nın 3.2-ci bəndinin ikinci abzasında “orta” sözü “tam orta, orta ixtisas” sözləri ilə, 3.2a-ci bəndinin ikinci abzasında “yenidən hazırlıq keçənlər və ixtisasını artıranlar” sözləri “əlavə təhsilalanlar” sözləri ilə, üçüncü abzasında “yenidən hazırlığa və ixtisasını artırmağa” sözləri “əlavə təhsilə” sözləri ilə, “yenidən hazırlıq keçmək və ixtisasını artırmaq” sözləri “əlavə təhsili” sözləri ilə əvəz edilsin;
 9.2. həmin qərar ilə təsdiq edilmiş əlavə 2-“Əmək kitabçasının forması”nın “II Titul vərəqi” bölməsinin yeddinci abzasında “natamam orta, orta, orta ixtisas” sözləri “başa çatdırılmamış ümumi təhsil, tam orta, orta ixtisas” sözləri ilə əvəz edilsin.
 10. Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 15 aprel tarixli, 80 nömrəli qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 4, maddə 288; 1999-cu il, № 1, maddə 48; 2001-ci il, № 1, maddə 74; 2003-cü il, № 7, maddə 390; 2004-cü il, № 3, maddə 193; 2009-cu il, № 1, maddə 32) ilə təsdiq edilmiş “Azərbaycan Respublikasında ticarət, məişət və digər növ xidmət (iş görülməsi, xidmət göstərilməsi) Qaydaları”nın 7-ci bəndində “təhsil ocaqlarında” sözləri “təhsil müəssisələrində” sözləri ilə əvəz edilsin.
@@ -261,7 +261,7 @@ Azərbaycan Respublikasının tərəfdar çıxdığı beynəlxalq müqavilələr
 40.2. 4.23-cü bəndin “Tədbirin adı” sütununda “yenidən ixtisaslaşma kurslarının” sözləri “əlavə təhsilinin” sözləri ilə əvəz edilsin;
 40.3. 6.4-cü bəndin “Tədbirin adı” sütununda “Tədris müəssisələrində” sözləri “Təhsil müəssisələrində” sözləri ilə əvəz edilsin;
 40.4. 6.18-ci bəndin “Tədbirin adı” sütununda “Ümumtəhsil məktəblərinin” sözləri “Ümumi təhsil müəssisələrində” sözləri ilə əvəz edilsin.
-Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 mart tarixli, nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
+Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 29 mart tarixli, 53 nömrəli qərarı ilə TƏSDİQ EDİLMİŞDİR
 Azərbaycan Respublikası Nazirlər Kabinetinin qüvvədən düşən bəzi qərarlarının
 SİYAHISI
 1. “Azərbaycan Respublikasında tədris müəssisələrinin qeydiyyatdan keçirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 4 fevral tarixli, 69 nömrəli qərarı;
@@ -269,5 +269,10 @@ SİYAHISI
 3. “Azərbaycan Respublikası Təhsil Nazirliyinin Əsasnaməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 10 fevral tarixli, 58 nömrəli qərarı;
 4. “Azərbaycan Respublikası dövlət tədris müəssisələrinin ödənişli əsaslarla təhsil qruplarında tədris ili üçün təhsil haqqının müəyyənləşdirilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 10 avqust tarixli, 176 nömrəli qərarı;
 5. “Ümumi icbari təhsil fondu haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 1998-ci il 15 aprel tarixli, 79 nömrəli qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 1998-ci il, № 4, maddə 287) 1-ci bəndi.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 506)
+2. 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 25 oktyabr 2025-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 991)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9-cu bənd ləğv edilmişdir.
+[^1]: 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5-ci bənd ləğv edilmişdir.
+[^2]: 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 9-cu bənd ləğv edilmişdir.
