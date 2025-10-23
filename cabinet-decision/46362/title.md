@@ -10,7 +10,7 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 2. “Bütün tipdən olan internat məktəblərdə, əqli və ya fiziki cəhətdən qüsurlu uşaqlar üçün internat məktəblərdə, uşaq evlərində, valideynlərini itirmiş və valideyn himayəsindən məhrum uşaqlar üçün internat məktəblərdə tərbiyə olunan uşaq və yeniyetmələrin geyim, ayaqqabı və yumşaq inventarlarla təmin olunması norması haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 17 yanvar tarixli 15 nömrəli Qərarında aşağıdakı dəyişikliklər edilsin:
 2.1. adında və 1-ci hissəsində “qüsurlu” sözü “pozuntusu olan” sözləri ilə əvəz edilsin;
 2.2. həmin Qərarla təsdiq edilmiş “Bütün tipdən olan internat məktəblərdə, əqli və ya fiziki cəhətdən qüsurlu uşaqlar üçün internat məktəblərdə, uşaq evlərində, valideynlərini itirmiş və valideyn himayəsindən məhrum olan uşaqlar üçün internat məktəblərdə tərbiyə olunan uşaq və yeniyetmələrin geyim, ayaqqabı, yumşaq inventarlarla təmin olunması norması”nın adında və “Bütün tipdən olan internat ümumtəhsil məktəblərində və əqli və ya fiziki cəhətdən qüsurlu uşaqlar üçün internat məktəblərdə tərbiyə olunan uşaqlar üçün” sütununda “qüsurlu” sözü “pozuntusu olan” sözləri ilə əvəz edilsin.
-3. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında aşağıdakı dəyişikliklər edilsin:
+3. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında aşağıdakı dəyişikliklər edilsin:[^1]
 3.1. 3-cü hissədə “qocalar və əlillər evlərində” sözləri “ahıllar, əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilsin;
 3.2. həmin Qərarın 4 nömrəli əlavəsində - “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin qocalar və əlillər evlərində, həmçinin ağıldankəm uşaqlar üçün internat evlərində vətəndaşların qida normaları” üzrə:
 3.2.1. adında “qocalar və əlillər evlərində” sözləri “ahıllar, əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün sosial xidmət müəssisələrində” sözləri ilə əvəz edilsin;
@@ -32,3 +32,8 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 24 noyabr 2020-ci il
 № 458
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 25 oktyabr 2025-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 991)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

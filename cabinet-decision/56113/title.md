@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 2.2. 2.2-ci bənddə “ərzaq” sözü “qida” sözü ilə əvəz edilsin;
 2.3. 2.22-ci bənddə “ərzaqla” sözü “qida ilə” sözləri ilə əvəz edilsin;
 2.4. 4.9-cu bəndin yeddinci abzasında “yeyinti” sözü “qida” sözü ilə əvəz edilsin, “və xammal” sözləri çıxarılsın.
-3. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu (Cild I) aşağıdakı dəyişikliklər edilsin:
+3. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında (Azərbaycan Respublikasının Qanunvericilik Toplusu (Cild I) aşağıdakı dəyişikliklər edilsin:[^1]
 3.1. 5-ci hissədə “ərzaq” sözü “qida” sözü ilə əvəz edilsin;
 3.2. həmin Qərarla təsdiq edilmiş 1-3 nömrəli əlavələrin cədvəlinin birinci sütununda “Ərzaq” sözü “Qida” sözü ilə əvəz edilsin;
 3.3. həmin Qərarla təsdiq edilmiş 1-3 nömrəli əlavələrin “Qeyd” hissəsi ləğv edilsin;
@@ -25,3 +25,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 12 yanvar 2024-cü il
 № 11
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 25 oktyabr 2025-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 991)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.

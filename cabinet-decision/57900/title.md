@@ -8,7 +8,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 1.4. 10-cu hissədə “Kar” sözü “Eşitmə qabiliyyəti tam məhdud olan” sözləri ilə, “zəif eşidən və sonradan karlaşmış” sözləri “eşitmə qabiliyyəti qismən məhdud olan və eşitmə qabiliyyətini sonradan tam itirmiş” sözləri ilə əvəz edilsin;
 1.5. 14-cü hissənin ikinci cümləsində “Kor və zəif görən” sözləri “Görmə qabiliyyəti tam və qismən məhdud olan” sözləri ilə əvəz edilsin.
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 1992-ci il 1 sentyabr tarixli 479 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, (Cild I) ilə təsdiq edilmiş “İstehlak mallarının və xidmətlərin qiymət artımı ilə əlaqədar əhalinin pul gəlirlərinin indeksləşdirilməsi qaydası haqqında metodiki təlimat”ın II hissəsinin birinci abzasında “şikəst olmaq və yaxud sağlamlığa digər zədə dəyməsi” sözləri “xəsarətalma və ya sağlamlığın başqa şəkildə pozulması” sözləri ilə əvəz edilsin.
-3. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında (Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 21 noyabr tarixli 402 nömrəli Qərarı; Azərbaycan Respublikasının Qanunvericilik Toplusu, (Cild I); 2024, № 1, maddə 78, № 5 (II kitab), maddə 618) aşağıdakı dəyişikliklər edilsin:
+3. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında (Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 21 noyabr tarixli 402 nömrəli Qərarı; Azərbaycan Respublikasının Qanunvericilik Toplusu, (Cild I); 2024, № 1, maddə 78, № 5 (II kitab), maddə 618) aşağıdakı dəyişikliklər edilsin:[^1]
 3.1. 3-cü hissədə “ağıldankəm” sözü “əqli geriliyi olan” sözləri ilə əvəz edilsin;
 3.2. həmin Qərarla təsdiq edilmiş 4 nömrəli əlavə - “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin ahıllar və əlilliyi olan şəxslər üçün sosial xidmət müəssisələrində, həmçinin ağıldankəm uşaqlar üçün internat evlərində və Dayanıqlı və Operativ Sosial Təminat Agentliyinin “DOST İnklüziv İnkişaf və Yaradıcılıq Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətində vətəndaşların qida normaları” üzrə:
 3.2.1. adında “ağıldankəm” sözü “əqli geriliyi olan” sözləri ilə əvəz edilsin;
@@ -239,3 +239,8 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 6 sentyabr 2024-cü il
 № 404
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 25 oktyabr 2025-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 991)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
