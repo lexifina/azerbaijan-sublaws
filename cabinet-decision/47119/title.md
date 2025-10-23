@@ -4,11 +4,11 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 1. Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 15 yanvar tarixli 10 nömrəli Qərarı ilə təsdiq edilmiş “Şəhid adının əbədiləşdirilməsi və şəhid ailələrinə edilən güzəştlərin tətbiqi qaydaları”nda aşağıdakı dəyişikliklər edilsin:
 1.1. 4.2-ci bənddə “Nazirliyi yanında Dövlət Sosial Müdafiə Fondunun şəhər, rayon şöbələri” sözləri “Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyinin yerli qurumları” sözləri ilə əvəz edilsin;
 1.2. 5.1-ci bəndin ikinci cümləsində “Nazirliyi yanında” sözləri “Nazirliyinin tabeliyində” sözləri ilə əvəz edilsin.
-2. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında aşağıdakı dəyişikliklər edilsin:
+2. “Təhsil müəssisələrində, xəstəxanalarda və sosial sahənin digər ictimai müəssisələrində vətəndaşların qida normalarının tətbiq edilməsi haqqında” Azərbaycan Respublikası Nazirlər Kabinetinin 1994-cü il 9 mart tarixli 103 nömrəli Qərarında aşağıdakı dəyişikliklər edilsin:[^1]
 2.1. 3-cü hissəyə “Nazirliyinin” sözündən sonra “tabeliyində Sosial Xidmətlər Agentliyinin” sözləri əlavə edilsin;
 2.2. həmin Qərarla təsdiq edilmiş 4 nömrəli əlavə - “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin ahıllar, əlilliyi olan şəxslər, o cümlədən sağlamlıq imkanları məhdud 18 yaşınadək uşaqlar üçün sosial xidmət müəssisələrində, həmçinin ağıldankəm uşaqlar üçün internat evlərində vətəndaşların qida normaları”nın adına “Nazirliyinin” sözündən sonra “tabeliyində Sosial Xidmətlər Agentliyinin” sözləri əlavə edilsin.
 3. Azərbaycan Respublikası Nazirlər Kabinetinin 1995-ci il 22 sentyabr tarixli 216 nömrəli Qərarı ilə təsdiq edilmiş “Müharibə veteranı, silahlı qüvvələr veteranı və əmək veteranı adlarının verilməsi qaydası və şərtləri haqqında Əsasnamə”nin “3. Əmək veteranları” hissəsinin onuncu abzasında “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Sosial Xidmətlər Agentliyi” sözləri ilə əvəz edilsin.
-4. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli Qərarı ilə təsdiq edilmiş “İşçilərin əmək kitabçasının forması və onun tərtibi Qaydaları”nda aşağıdakı dəyişikliklər edilsin:
+4. Azərbaycan Respublikası Nazirlər Kabinetinin 1996-cı il 26 dekabr tarixli 186 nömrəli Qərarı ilə təsdiq edilmiş “İşçilərin əmək kitabçasının forması və onun tərtibi Qaydaları”nda aşağıdakı dəyişikliklər edilsin:[^2]
 4.1. 3.1-ci bənddə və 3.5-ci bəndin üçüncü cümləsində “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin yerli orqanları” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin yerli qurumları” sözləri ilə əvəz edilsin;
 4.2. 3.2a bəndi üzrə:
 4.2.1. birinci abzasda “Azərbaycan Respublikasının Əmək və Əhalinin Sosial Müdafiəsi Nazirliyi yanında Dövlət Məşğulluq Xidmətinin yerli orqanları” sözləri “Azərbaycan Respublikası Əmək və Əhalinin Sosial Müdafiəsi Nazirliyinin tabeliyində Dövlət Məşğulluq Agentliyinin yerli qurumları” sözləri ilə əvəz edilsin;
@@ -38,3 +38,10 @@ AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 5 mart 2021-ci il
 № 56
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 17 may 2025-ci il, № 101, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 506)
+2. 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 25 oktyabr 2025-ci il, № 229, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 991)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 21 oktyabr 2025-ci il tarixli 314 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 2-ci bənd ləğv edilmişdir.
+[^2]: 12 may 2025-ci il tarixli 156 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 4-cü bənd ləğv edilmişdir.
