@@ -1,0 +1,13 @@
+AZƏRBAYCAN RESPUBLİKASININ DÖVLƏT STATİSTİKA KOMİTƏSİ
+Q Ə R A R
+№ 27/09
+Bakı şəhəri 14 oktyabr 2025-ci il
+“Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsı və onun doldurulmasına dair göstərişin təsdiq edilməsi barədə” Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2017-ci il 11 oktyabr tarixli 23/09 nömrəli qərarında dəyişiklik edilməsi haqqında
+Azərbaycan Respublikası Prezidentinin 2009-cu il 24 iyun tarixli 115 nömrəli Fərmanı ilə təsdiq edilmiş “Azərbaycan Respublikasının Dövlət Statistika Komitəsi haqqında Əsasnamə”nin 9.6-cı və 14.4-cü bəndlərini rəhbər tutaraq, “Azərbaycan Respublikasının Cinayət Məcəlləsində, Azərbaycan Respublikasının Cinayət-Prosessual Məcəlləsində və Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsində dəyişiklik edilməsi haqqında” Azərbaycan Respublikasının 2025-ci il 13 iyun tarixli 212-VIIQD nömrəli Qanununun tətbiqi və “Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin təsdiq edilməsi, qüvvəyə minməsi və bununla bağlı hüquqi tənzimləmə məsələləri haqqında” Azərbaycan Respublikası Qanununun və həmin Qanunla təsdiq edilmiş Azərbaycan Respublikası Cinayət-Prosessual Məcəlləsinin tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2000-ci il 25 avqust tarixli 387 nömrəli Fərmanında dəyişiklik edilməsi haqqında” Azərbaycan Respublikası Prezidentinin 2025-ci il 1 iyul tarixli 430 nömrəli Fərmanının icrasının təmin edilməsi barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2025-ci il 7 iyul tarixli 414s nömrəli Sərəncamının 2-ci hissəsinin icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Dövlət Statistika Komitəsi
+qərara alır:
+1. Azərbaycan Respublikası Dövlət Statistika Komitəsinin 2017-ci il 11 oktyabr tarixli 23/09 nömrəli qərarı ilə təsdiq edilmiş “Cinayətin növləri üzrə məhkumların sayı haqqında” 10-a №-li (yarımillik, illik) rəsmi statistika hesabatı fоrmаsının 46-cı sətrində “Xəstəyə kömək göstərməmə” sözləri “Tibbi xidmətin göstərilməsi qaydalarını pozma” sözləri ilə əvəz edilsin.
+2. Qərar qəbul edildiyi gündən üç gün müddətində Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edilməsi üçün Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim edilsin.
+3. Qərarın Azərbaycan Respublikasının Hüquqi Aktların Dövlət Reyestrinə daxil edildikdən sonra 72 saat müddətində rəsmi dərc edilməsi üçün zəruri tədbirlər görülsün.
+4. Aparatın Sosial statistika şöbəsinə tapşırılsın ki, bu qərardan irəli gələn məsələləri həll etsin.
+5. Qərarın icrasına nəzarət Statistika işlərinin əlaqələndirilməsi və strateji planlaşdırma şöbəsinə həvalə olunsun.
+Sədr Tahir Budaqov
