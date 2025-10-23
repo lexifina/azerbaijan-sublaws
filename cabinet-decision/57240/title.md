@@ -771,10 +771,10 @@ QAYDALAR
 54. Şəbəkəyə qoşulma tələblərinin şamil edildiyi qurğuların gərginliyi üçün tələblər
 54.1. Ötürücü sistemə birləşmə nöqtəsindəki gərginliklə eyni gərginlikdə qoşulan ötürücü şəbəkə tələblərinin şamil edildiyi qurğu və ya şəbəkə aşağıdakı gərginlik diapazonlarında və müddətlər ərzində şəbəkədən açılmayaraq işləmə imkanına malik olmalıdır:
 54.1.1. baza gərginlikləri – 110 kV ≤ U < 330 kV olduqda:
-54.1.1.1.0,90 pu - 1,118 pu gərginlik diapazonu üçün – qeyri-məhdud müddətə;
-54.1.1.2.1,118 pu - 1,15 pu gərginlik diapozonu üçün – 60 dəqiqə;
+54.1.1.1. 0,90 pu - 1,118 pu gərginlik diapazonu üçün – qeyri-məhdud müddətə;
+54.1.1.2. 1,118 pu - 1,15 pu gərginlik diapozonu üçün – 60 dəqiqə;
 54.1.2. baza gərginlikləri 330 kV ≤ U ≤ 500 kV olduqda:
-54.1.2.1.0,90 pu - 1,05 pu gərginlik diapozonu üçün – qeyri-məhdud müddətə;
+54.1.2.1. 0,90 pu - 1,05 pu gərginlik diapozonu üçün – qeyri-məhdud müddətə;
 54.1.2.2. 1,05 pu - 1,10 pu gərginlik diapozonu üçün – ÖSO tərəfindən dəqiqləşdirilən, lakin 20 dəqiqədən az və 60 dəqiqədən çox olmayan müddətə.
 54.2. Ötürücü şəbəkə tələblərinin şamil edildiyi qurğu və şəbəkələr həmin şəbəkənin sistem operatoru tərəfindən müəyyən edilmiş gərginliklərdə şəbəkədən avtomatik açılma imkanına malik olmalıdır. Şəbəkədən avtomatik açılma şərtləri və parametrləri sistem operatoru ilə ötürücü şəbəkə tələblərinin şamil edildiyi subyektlər arasında razılaşdırılmalıdır.
 54.3. Şəbəkəyə qoşulma nöqtəsindəki gərginlikdən aşağı gərginlikdə həmin şəbəkəyə qoşulan ötürücü şəbəkə tələblərinin şamil edildiyi qurğu və şəbəkələr qoşulma nöqtəsindəki nominal gərginliyin ±10 faizi aralığında şəbəkədən açılmayaraq işləmə imkanına malik olmalıdırlar.
@@ -1054,7 +1054,7 @@ QAYDALAR
 81.1. Qoşulma müqaviləsində başqa hal razılaşdırılmadıqda, YGSC sistemi simmetrik (3-fazalı) qısaqapanma zamanı şəbəkəyə qoşulma nöqtəsinə cəld qısaqapanma elektrik cərəyanını vermək imkanına malik olmalıdır.
 81.2. Qısaqapanma elektrik cərəyanı aşağıdakı hallarda verilməlidir:
 81.2.1. YGSC çevirici yarımstansiyasının şəbəkəyə qoşulma nöqtəsində gərginliyin meyiletməsi orta kvadratik qiymətin 10 faizdən artıq olduqda əlavə reaktiv elektrik cərəyanı verilməsi təmin edilməlidir;
-81.2.2. buraxılabilən diapazondan gərginliyin meyiletməsinin hər faizi üçün əlavə reaktiv elektrik cərəyanının verilməsi nominal elektrik cərəyanının minimum 2 faiz maksimum 10 faiz aralığında ( tam gücə əsasən) olmalıdır;
+81.2.2. buraxılabilən diapazondan gərginliyin meyiletməsinin hər faizi üçün əlavə reaktiv elektrik cərəyanının verilməsi nominal elektrik cərəyanının minimum 2 faiz maksimum 10 faiz aralığında (tam gücə əsasən) olmalıdır;
 81.2.3. qəza açılması baş verdikdən sonra reaktiv elektrik cərəyanının 10 faizindən 90 faizinə qədər artması 30 ms-dən az müddətdə, yekun qiyməti isə 40 ms ərzində tam təmin olunmalıdır;
 81.2.4. verilən əlavə reaktiv elektrik cərəyanın maksimal qiyməti şəbəkəyə qoşulma nöqtəsindəki nominal gərginliyin 120 faiz həddinədək artırılmasını təmin etməlidir;
 81.2.5. verilən reaktiv elektrik cərəyanı ΔIB (qəza açılması zamanı mövcud olan reaktiv elektrik cərəyanı (IB) ilə qəza açılmasından əvvəl mövcud olan reaktiv elektrik cərəyanı (IBO) arasındakı fərq ilə ifadə olunur) gərginlik diapazonuna aşağıdakı qeyd olunmuş düstura əsasən mütənasib olmalıdır:
@@ -1871,7 +1871,7 @@ Sistem operatorları ilə şəbəkə istifadəçiləri arasındakı rabitə vasi
 154.8. Tikintiyə icazə icraatı çərçivəsində tikinti obyektinin şəbəkəyə qoşulması məqsədilə texniki şərtlərin və şəbəkəyə qoşulması layihəsinin verilməsi Azərbaycan Respublikası Şəhərsalma və Tikinti Məcəlləsinin tələbləri nəzərə alınmaqla bu Qaydalara uyğun olaraq təmin edilir. Bu halda texniki şərtlər həmin Məcəllənin 77-ci maddəsində nəzərdə tutulmuş tikintiyə icazənin qüvvədə olduğu və ya qüvvədəolma müddətinin uzadıldığı müddətə verilir.
 154.9. Sifarişçinin barəsində tikintiyə icazə icraatı tətbiq edilən inşa ediləcək tikinti obyektinin şəbəkəyə qoşulması sifarişçi tərəfindən həmin tikinti obyektinin tikintisinə Azərbaycan Respublikasının Şəhərsalma və Tikinti Məcəlləsinə uyğun olaraq, icazə alındıqdan sonra onun bu Qaydaların 159.1-ci və ya 160.1-ci bəndlərində nəzərdə tutulmuş qaydada müraciətinə əsasən bu Qaydalara müvafiq olaraq həyata keçirilir.
 154.10. Bərpa olunan enerji mənbələrinin ərazisində elektrik enerjisi istehsalçısının seçilməsi qaydası, habelə bərpa olunan enerji mənbələrinin ərazisində hərrac və ya birbaşa cəlbetmə yolu ilə seçilmiş elektrik enerjisi istehsalçısı ilə bağlanılan müqavilələrin xüsusiyyətləri və şərtləri Azərbaycan Respublikasının Prezidenti tərəfindən müəyyənləşdirilir.
-154.11. 200 kVt-dan yuxarı elektrik qurğularının istismarına icazə alınmadan həmin qurğular elektrik şəbəkəsinə qoşula bilməz.
+154.11. 200 kVt-dan yuxarı elektrik qurğularının istismara buraxılmasına icazə alınmadan həmin qurğular elektrik şəbəkəsinə qoşula bilməz. İcazənin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^1]
 155. Qoşulma müqaviləsi və texniki şərt
 155.1. Tikinti obyektlərinin şəbəkəyə qoşulması və ya əlavə elektrik enerjisi (güc) alması qoşulma müqaviləsi əsasında həyata keçirilir və sifarişçiyə həmin müqavilənin tərkib hissəsi olan texniki şərt verilir.
 155.2. Qoşulma müqaviləsində dəyişiklik edildikdə elektrik enerjisinin alqı-satqı müqaviləsində də müvafiq dəyişikliklər edilir.
@@ -2472,9 +2472,9 @@ Cədvəl 1. Qoşulma nöqtəsindəki gərginliyin 1 pu etalondan meyiletmələri
 Nominal gərginlik | Gərginlik diapazonu | İşləmə müddəti
 330 kV-dək olan gərginliklər | 0,85 pu 1,118 pu | qeyri-məhdud
 1,118 pu 1,15 pu | 20 dəqiqə
-0,85 pu 1,05 pu | qeyri-məhdud
-330 kV və daha yüksək | 1,05 pu 1,0875 pu | 60 dəqiqə
-1,0875 pu 1,10 pu | 60 dəqiqə
+0,85 pu1,05 pu | qeyri-məhdud
+330 kV və daha yüksək | 1,05 pu1,0875 pu | 60 dəqiqə
+1,0875 pu1,10 pu | 60 dəqiqə
 Hissə 82. YGSC sistemində reaktiv güc imkanları üzrə tələblər.
 82.3. bənd.
 Şəkil 5. Gərginliyi 330 kV-dan aşağı olan şəbəkəyə qoşulan YGSC sistemləri üçün U ~ Q/Pmax profili
@@ -2532,3 +2532,8 @@ SİYAHISI
 18. “Azərişıq” Açıq Səhmdar Cəmiyyəti.
 19. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyəti.
 20. Şuşa Şəhəri Dövlət Qoruğu İdarəsi (Şuşa şəhəri ərazisinə münasibətdə).
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 29 oktyabr 2025-ci il, № 231)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Elektrik şəbəkəsinə dair Qaydalar”ın 154.11-ci bəndində “istismarına” sözü “istismara buraxılmasına” sözləri ilə əvəz edilmişdir və həmin bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.

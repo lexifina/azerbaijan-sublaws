@@ -1,4 +1,3 @@
-body lang=RU link=blue vlink=purple style='tab-interval:36.0pt'>
 “Qapalı paylayıcı şəbəkələrin fəaliyyət Qaydaları”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 “Elektroenergetika haqqında” Azərbaycan Respublikasının 2023-cü il 11 aprel tarixli 858-VIQ nömrəli Qanununun tətbiqi barədə” Azərbaycan Respublikası Prezidentinin 2023-cü il 19 may tarixli 2143 nömrəli Fərmanının 2.2.4-cü yarımbəndinin 4-cü abzasının icrasını təmin etmək məqsədilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -46,7 +45,7 @@ QAYDALARI
 2.14. Qapalı paylayıcı şəbəkə operatoru ilə paylanma xidmətlərinin göstərilməsi üçün qapalı paylayıcı şəbəkənin istifadəçisi qapalı paylayıcı şəbəkə operatoru ilə Qanunun 29.1.8-ci maddəsi ilə müəyyən edilmiş birtipli müqavilə rəhbər tutulmaqla razılaşdırılmış müqavilə bağlayır.
 2.15. Qapalı paylayıcı şəbəkə operatoru şəbəkə istifadəçisindən şəbəkədən istifadəyə görə Qanunda və bu Qaydalarda göstərilməyən hər hansı əlavə ödəniş tələb edə bilməz.
 3. Qapalı paylayıcı şəbəkə operatoruna icazənin verilməsi, onun vəzifələri və hüquqları
-3.1. Qapalı paylayıcı şəbəkə operatoru “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq Qanunun 8.1.3-cü maddəsinə əsasən elektrik enerjisinin paylanmasına verilən icazə əsasında fəaliyyət göstərir.
+3.1. Qapalı paylayıcı şəbəkə operatoru “Lisenziyalar və icazələr haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq Qanunun 8.1.3-cü maddəsinə əsasən elektrik enerjisinin paylanmasına verilən icazə əsasında fəaliyyət göstərir. İcazənin verilməsinə görə “Dövlət rüsumu haqqında” Azərbaycan Respublikasının Qanunu ilə müəyyən edilmiş məbləğdə dövlət rüsumu tutulur.[^1]
 3.2. Qapalı paylayıcı şəbəkə operatoruna verilmiş icazədə onun xidmət etdiyi ərazi göstərilir. İcazənin şərtləri aşağıdakılardır:
 3.2.1. paylama fəaliyyətini həyata keçirmək üçün şəxsin mülkiyyətində və ya istifadəsində paylayıcı şəbəkə olmalı;
 3.2.2. paylama fəaliyyətini həyata keçirmək üçün şəxs energetika və texniki sahələrdə müvafiq ixtisaslı kadrlara malik olmalı;
@@ -93,3 +92,8 @@ QAYDALARI
 4.7.6. təchizatçıdan bu Qaydaların 3.4.13-cü yarımbəndi ilə müəyyən edilən hallarda bildiriş almaq;
 4.7.7. təchizatçı tərəfindən təklif olunan elektrik enerjisinə görə ödəniş üsullarından və sistemlərindən birini seçmək.
 4.8. Təchizatçı ilə elektrik enerjisinin təchizatı müqaviləsini bağlayan qapalı paylayıcı şəbəkə istifadəçisinin elektrik enerjisi ilə təchizatı həmin təchizatçı ilə qapalı paylayıcı şəbəkə operatoru arasında bağlanılmış müqavilə əsasında həyata keçirilir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 29 oktyabr 2025-ci il, № 231, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 993)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 22 oktyabr 2025-ci il tarixli 316 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qapalı paylayıcı şəbəkələrin fəaliyyət Qaydaları”nın 3.1-ci bəndinə yeni məzmunda ikinci cümlə əlavə edilmişdir.
