@@ -6,6 +6,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 3. Müəyyən edilsin ki:
 3.1. Nazirliyin tabeliyində “Dövlət Mülki Aviasiya Agentliyi” publik hüquqi şəxs (bundan sonra – Agentlik) Azərbaycan Respublikasının ərazisində mülki aviasiya sahəsində dövlət siyasətinin formalaşdırılmasında, həyata keçirilməsində və inkişafında iştirak edən, uçuşların təhlükəsizliyi, aviasiya təhlükəsizliyi və hava daşımaları üzrə rəsmiyyətin sadələşdirilməsi üçün tənzimləmənin və nəzarətin (keyfiyyətə nəzarət də daxil olmaqla), habelə mülki aviasiyada dövlət nəzarəti çərçivəsində təhlükəsizliyin təmini ilə bağlı xidmətlər göstərilməsi sahələrində (bundan sonra – müvafiq sahə) fəaliyyət göstərən publik hüquqi şəxsdir;
 3.2. Agentlik bu Fərmanın 1-ci hissəsində qeyd edilən qurumların hüquqi varisidir, onların hüquq və öhdəlikləri, habelə əmlakı Agentliyə keçir;
+3.2-1. Agentliyin nizamnamə fondu bu Fərmanın 1-ci hissəsində qeyd edilən qurumlar üçün cari ilin dövlət büdcəsində nəzərdə tutulmuş və həmin qurumların öhdəliklərinin tam icra olunduğu tarixədək istifadə olunmamış vəsait, habelə Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin tabeliyində “Mülki Aviasiyada Uçuşların Təhlükəsizliyi üzrə Dövlət Müfəttişliyi” publik hüquqi şəxsin mövcud nizamnamə fondu və bölüşdürülməmiş mənfəəti hesabına formalaşdırılır;[^1]
 3.3. Agentliyin fəaliyyətinin təşkil və təmin edilməsi xərcləri dövlət büdcəsinin vəsaiti, həmçinin Agentliyin öz fəaliyyətindən, o cümlədən göstərdiyi xidmətlərdən əldə olunan vəsait, beynəlxalq təcrübəyə əsasən aviadaşıyıcılar tərəfindən hava limanlarına və aeronaviqasiya xidmətlərinə görə ödənilən məbləğdən nəzarət funksiyaları ilə bağlı yığımlar və qanunla qadağan edilməyən digər mənbələr hesabına maliyyələşdirilir;
 3.4. Agentliyin fəaliyyətinə ümumi rəhbərliyi və nəzarəti həyata keçirmək üçün dörd üzvdən – sədr və onun üç müavinindən ibarət İdarə Heyəti yaradılır.
 4. Agentliyin təsisçisinin səlahiyyətlərinin həyata keçirilməsi aşağıdakılara həvalə edilsin:
@@ -20,7 +21,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 5.1. hava limanlarının (aeroportların) idarə edilməsi ilə bağlı təkliflərini doqquz ay müddətində hazırlayıb Azərbaycan Respublikasının Prezidentinə təqdim etsin;
 5.2. Agentlik işçilərinin xidməti geyim formaları nümunələrini, fərqləndirmə nişanlarının təsvirini və onların daşınması qaydasını üç ay müddətində təsdiq edib Azərbaycan Respublikasının Prezidentinə məlumat versin;
 5.3. Agentlik dövlət qeydiyyatına alındığı gündən bir ay müddətində bu Fərmanın 1-ci hissəsində nəzərdə tutulan qurumların balansındakı dövlət əmlakının Agentliyin balansına verilməsi və Agentliyin inzibati bina ilə təmin olunması məsələlərinin həlli üçün tədbirlər görsün;
-5.4. Agentliyin 2025-ci ildə saxlanılması xərclərinin bu Fərmanın 1-ci hissəsində qeyd edilən qurumlar üçün cari ildə dövlət büdcəsində nəzərdə tutulmuş vəsait çərçivəsində maliyyələşdirilməsi, növbəti illərdə isə dövlət büdcəsinin mərkəzləşdirilmiş xərclərində ayrıca sətirlə nəzərdə tutulması ilə bağlı tədbirlər görsün;
+5.4. bu Fərmanın 3.2-1-ci bəndi nəzərə alınmaqla, 2026-cı ildən başlayaraq Agentliyin saxlanılması xərclərinin maliyyələşdirilməsi üçün dövlət büdcəsinin mərkəzləşdirilmiş xərclərində ayrıca sətirlə vəsait nəzərdə tutulması ilə bağlı tədbirlər görsün;[^2]
 5.5. bu Fərmandan irəli gələn digər məsələləri həll etsin.
 6. Nazirlik:
 6.1. Agentliyin dövlət qeydiyyatına alınması üçün bu Fərman qüvvəyə mindiyi tarixdən üç gün müddətində “Hüquqi şəxslərin dövlət qeydiyyatı və dövlət reyestri haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq tədbirlər görsün;
@@ -248,3 +249,11 @@ NİZAMNAMƏSİ
 7.4. Agentlik öz fəaliyyətinin müstəqil surətdə yoxlanılması üçün kənar auditor cəlb edir.
 8. Agentliyin ləğvi və yenidən təşkili
 Agentliyin ləğvini və yenidən təşkilini Azərbaycan Respublikasının Prezidenti həyata keçirir.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 23 oktyabr 2025-ci il tarixli 512 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 23 oktyabr 2025-ci il, “Xalq” qəzeti, 24 oktyabr 2025-ci il, № 228, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 909)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 23 oktyabr 2025-ci il tarixli 512 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 3.2-1-ci bənd əlavə edilmişdir.
+[^2]: 23 oktyabr 2025-ci il tarixli 512 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 5.4-cü bənd yeni redaksiyada verilmişdir.
+    əvvəlki redaksiyada deyilirdi:
+    5.4. Agentliyin 2025-ci ildə saxlanılması xərclərinin bu Fərmanın 1-ci hissəsində qeyd edilən qurumlar üçün cari ildə dövlət büdcəsində nəzərdə tutulmuş vəsait çərçivəsində maliyyələşdirilməsi, növbəti illərdə isə dövlət büdcəsinin mərkəzləşdirilmiş xərclərində ayrıca sətirlə nəzərdə tutulması ilə bağlı tədbirlər görsün;
