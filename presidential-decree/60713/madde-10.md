@@ -1,0 +1,5 @@
+Maddə 10
+Bu Anlaşma Memorandumu Tərəflərin diplomatik kanallar vasitəsilə onun qüvvəyə minməsi üçün zəruri olan müvafiq dövlətdaxili prosedurların yerinə yetirilməsini təsdiq edən sonuncu yazılı bildirişi aldığı tarixdən qüvvəyə minir.
+Bu Anlaşma Memorandumu 5 (beş) il müddətinə bağlanılır və Tərəflərdən heç biri onu ləğv etmək niyyəti barədə ən azı 6 (altı) ay əvvəl diplomatik kanallar vasitəsilə digər Tərəfə yazılı şəkildə məlumat vermədikdə, avtomatik olaraq növbəti 5 (beş) illik müddətə uzadılır.
+Bu Anlaşma Memorandumu Bakı şəhərində 2025-ci il 26 sentyabr tarixində, hər biri Azərbaycan, tacik və rus dillərində olmaqla, iki əsl nüsxədə imzalanmışdır və bütün mətnlər bərabər autentikdir. Bu Anlaşma Memorandumunun müddəalarının təfsiri ilə bağlı fərqlilik yarandığı təqdirdə, Tərəflər rus dilində olan mətnə müraciət edirlər.
+Azərbaycan Respublikasının Dövlət Statistika Komitəsi adından Tahir BUDAQOV, sədr | Tacikistan Respublikasının Prezidenti yanında Statistika Agentliyi adından Camşed NURMAXMADZODA, direktor
