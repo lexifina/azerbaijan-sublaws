@@ -1,7 +1,7 @@
-"Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"nın təsdiq edilməsi haqqında
+“Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
-"Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli 146 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
-1. "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası" təsdiq edilsin (əlavə olunur).
+“Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli 146 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
+1. “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası” təsdiq edilsin (əlavə olunur).
 2. Bu qərar imzalandığı gündən qüvvəyə minir.
 Azərbaycan Respublikasının Baş naziri A.RASİZADƏ
 Bakı şəhəri, 25 dekabr 2009-cu il
@@ -10,15 +10,15 @@ Bakı şəhəri, 25 dekabr 2009-cu il
 Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi
 QAYDASI
 1. ÜMUMİ MÜDDƏALAR
-1.1. Bu Qayda "Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi haqqında" Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə" Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli 146 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və qeyri-hökumət təşkilatlarının, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəliklərinin illik maliyyə hesabatlarının formasını, məzmununu və təqdim edilməsi qaydasını müəyyən edir.[^1]
-1.2. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri illik maliyyə hesabatlarını bu Qayda ilə müəyyən edilmiş formaya uyğun tərtib edirlər. [^2]
+1.1. Bu Qayda “Azərbaycan Respublikasının bəzi qanunvericilik aktlarına əlavələr və dəyişikliklər edilməsi haqqında” Azərbaycan Respublikası Qanununun tətbiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2009-cu il 27 avqust tarixli 146 nömrəli Fərmanının 1.3-cü bəndinin icrasını təmin etmək məqsədi ilə hazırlanmışdır və qeyri-hökumət təşkilatlarının, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəliklərinin illik maliyyə hesabatlarının formasını, məzmununu və təqdim edilməsi qaydasını müəyyən edir.[^1]
+1.2. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri illik maliyyə hesabatlarını bu Qayda ilə müəyyən edilmiş formaya uyğun tərtib edirlər.[^2]
 2. ƏSAS ANLAYIŞLAR
 Bu Qaydada istifadə olunmuş anlayışlar aşağıdakı mənaları ifadə edir:
 2.1. Qeyri-hökumət Təşkilatları üçün Milli Mühasibat Uçotu Standartı - Azərbaycan Respublikasının Maliyyə Nazirliyi tərəfindən təsdiq edilən mühasibat uçotu standartlarıdır; [^3]
 2.2. Maliyyə hesabatları – mühasibat uçotu subyektinin maliyyə-təsərrüfat fəaliyyəti, habelə maliyyə vəziyyəti barədə sistemləşdirilmiş məlumatları özündə əks etdirən hesabatlardır.[^4]
-2.3. Maliyyə fəaliyyəti - qeyri-hökumət təşkilatının, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəliklərinin nizamnaməsinə (əsasnaməsinə) uyğun olaraq müəyyən edilmiş məqsədlərə nail olmaq üçün malların satılması, xidmətlərin göstərilməsi və (və ya) işlərin görülməsi nəticəsində pul vəsaitlərinin (və ya onun ekvivalentlərinin) əldə edilməsi, istifadəsi və idarə edilməsi üzrə ilkin uçot sənədləri əsasında əməliyyatların aparılmasıdır.
-2.4. Əsas fondlar - təsərrüfat fəaliyyətində əmək vasitəsi kimi istifadə müddəti bir ildən artıq olan, istismar zamanı öz formasını dəyişməyən, lakin köhnəlməyə məruz qalan malların istehsalı, işlərin görülməsi və xidmətlərin göstərilməsi və ya onun idarə olunması məqsədləri üçün əldə edilmiş, habelə təsərrüfat üsulu ilə yaradılmış aktivlərdir.
-2.5. Hesablama metodu - əməliyyatların, digər hadisə və şərtlərin onların baş verdiyi zaman (pul vəsaitinin və ya onun ekvivalentinin alınması və ya ödənilməsi zamanı deyil) uçota alınmasıdır.[^5]
+2.3. Maliyyə fəaliyyəti – qeyri-hökumət təşkilatının, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəliklərinin nizamnaməsinə (əsasnaməsinə) uyğun olaraq müəyyən edilmiş məqsədlərə nail olmaq üçün malların satılması, xidmətlərin göstərilməsi və (və ya) işlərin görülməsi nəticəsində pul vəsaitlərinin (və ya onun ekvivalentlərinin) əldə edilməsi, istifadəsi və idarə edilməsi üzrə ilkin uçot sənədləri əsasında əməliyyatların aparılmasıdır.
+2.4. Əsas fondlar – təsərrüfat fəaliyyətində əmək vasitəsi kimi istifadə müddəti bir ildən artıq olan, istismar zamanı öz formasını dəyişməyən, lakin köhnəlməyə məruz qalan malların istehsalı, işlərin görülməsi və xidmətlərin göstərilməsi və ya onun idarə olunması məqsədləri üçün əldə edilmiş, habelə təsərrüfat üsulu ilə yaradılmış aktivlərdir.
+2.5. Hesablama metodu – əməliyyatların, digər hadisə və şərtlərin onların baş verdiyi zaman (pul vəsaitinin və ya onun ekvivalentinin alınması və ya ödənilməsi zamanı deyil) uçota alınmasıdır.[^5]
 3. İLLİK MALİYYƏ HESABATLARININ FORMASI
 3.1. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri üzrə illik maliyyə hesabatlarının komponentləri aşağıdakılardan ibarətdir:
 3.1.1. Maliyyə vəziyyəti haqqında hesabat. Forma № 1;
@@ -74,12 +74,12 @@ Pul vəsaitlərinin hərəkəti haqqında hesabatın məzmunu[^10]
 4.6.7. qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən əldə edilmiş hər bir qrant üzrə qrant müqaviləsinin qeydə alınması barədə məlumat, donorun və qrant layihəsinin adı, müddəti, qrant vəsaitinin ümumi məbləği və hesabat dövründə köçürülən hissəsi;
 4.6.8. qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəliklərinin nizamnamə kapitalının ilkin məbləği və nizamnamə kapitalına əlavə edilmiş sonrakı qoyuluşlar barədə məlumatlar (o cümlədən nizamnamə kapitalına qoyuluş edən şəxslər barədə məlumatlar).[^18]
 5. İLLİK MALİYYƏ HESABATLARININ TƏQDİM EDİLMƏSİ QAYDASI
-5.1. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri üzrə illik maliyyə hesabatları hesabat dövrü başa çatdıqdan sonra növbəti ilin aprel ayının 1-dən gec olmayaraq, aşağıdakı qaydada Azərbaycan Respublikasının Maliyyə Nazirliyinə təqdim edilməlidir:[^19]
+5.1. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri üzrə illik maliyyə hesabatları hesabat dövrü başa çatdıqdan sonra növbəti ilin aprel ayının 1-dən gec olmayaraq, aşağıdakı qaydada Azərbaycan Respublikasının Maliyyə Nazirliyinə “e-mühasibat” informasiya sistemi vasitəsilə elektron qaydada təqdim edilməlidir:[^19]
 5.1.1. hesabat dövrü ərzində maliyyə fəaliyyəti olmayan qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən maliyyə vəziyyəti haqqında hesabat üzrə mövcud qalıqların istifadəsinin və maliyyə fəaliyyətinin nəticələri haqqında hesabat üzrə dəyişikliyin olmaması barədə arayış (Forma № 5);
 5.1.2. hesabat dövrü ərzində maliyyə fəaliyyəti olan qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən maliyyə vəziyyəti haqqında hesabat, maliyyə fəaliyyətinin nəticələri haqqında hesabat və əhəmiyyətli uçot siyasəti və izahlı qeydlər.
 5.1-1. Qeyri-hökumət təşkilatı, o cümlədən xarici dövlətlərin qeyri-hökumət təşkilatlarının Azərbaycan Respublikasındakı filial və ya nümayəndəliyi qrant və ianələr, həmçinin onlardan istifadə üzrə təfsilatlı illik maliyyə hesabatını bu Qayda ilə müəyyən edilmiş formalara uyğun tərtib etməli (6 və 7 nömrəli formalar) və hər il aprel ayının 1-dən gec olmayaraq Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim etməlidir.[^20]
 5.2. Qeyri-hökumət təşkilatı, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri illik maliyyə hesabatını müəyyən edilmiş müddətdə təqdim etmədikdə, Azərbaycan Respublikasının Maliyyə Nazirliyi və Azərbaycan Respublikasının Ədliyyə Nazirliyi həmin təşkilata yazılı surətdə xəbərdarlıq etməklə müvafiq hesabatın 30 (otuz) gün müddətində təqdim edilməsinə dair göstəriş verir. Bu müddətdə hesabat təqdim etməyən qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsinə əsasən məsuliyyət daşıyırlar.[^21]
-5.3. Azərbaycan Respublikasının Maliyyə Nazirliyi "Qeyri-hökumət təşkilatları (ictimai birliklər və fondlar) haqqında" Azərbaycan Respublikası Qanununun 29.4-cü maddəsində müəyyən edilmiş müddətdə illik maliyyə hesabatlarını təqdim etməyən və yazılı surətdə xəbərdarlıq edilmiş və ya inzibati məsuliyyətə cəlb olunmuş qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri barədə Azərbaycan Respublikasının Ədliyyə Nazirliyinə hər il avqustun 1-dək məlumat verir. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Qaydanın 5.1.1-ci yarımbəndinə uyğun olaraq təqdim edilmiş arayışlara əsasən hesabat dövrü ərzində maliyyə fəaliyyəti olmayan qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri barədə məlumatları hər il iyunun 1-dək Azərbaycan Respublikasının Ədliyyə Nazirliyinə və Azərbaycan Respublikasının Vergilər Nazirliyinə təqdim etməlidir. Azərbaycan Respublikasının Maliyyə Nazirliyi təqdim olunmuş arayışlara əsasən fəaliyyətini dayandırmış və bərpa etmiş qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri barədə məlumat əldə etdiyi təqdirdə, həmin məlumatları hər il iyunun 1-dək Azərbaycan Respublikasının Ədliyyə Nazirliyinə və Azərbaycan Respublikasının Vergilər Nazirliyinə təqdim etməlidir.[^22]
+5.3. Azərbaycan Respublikasının Maliyyə Nazirliyi “Qeyri-hökumət təşkilatları (ictimai birliklər və fondlar) haqqında” Azərbaycan Respublikası Qanununun 29.4-cü maddəsində müəyyən edilmiş müddətdə illik maliyyə hesabatlarını təqdim etməyən və yazılı surətdə xəbərdarlıq edilmiş və ya inzibati məsuliyyətə cəlb olunmuş qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri barədə Azərbaycan Respublikasının Ədliyyə Nazirliyinə hər il avqustun 1-dək məlumat verir. Azərbaycan Respublikasının Maliyyə Nazirliyi bu Qaydanın 5.1.1-ci yarımbəndinə uyğun olaraq təqdim edilmiş arayışlara əsasən hesabat dövrü ərzində maliyyə fəaliyyəti olmayan qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri barədə məlumatları hər il iyunun 1-dək Azərbaycan Respublikasının Ədliyyə Nazirliyinə və Azərbaycan Respublikasının Vergilər Nazirliyinə təqdim etməlidir. Azərbaycan Respublikasının Maliyyə Nazirliyi təqdim olunmuş arayışlara əsasən fəaliyyətini dayandırmış və bərpa etmiş qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və ya nümayəndəlikləri barədə məlumat əldə etdiyi təqdirdə, həmin məlumatları hər il iyunun 1-dək Azərbaycan Respublikasının Ədliyyə Nazirliyinə və Azərbaycan Respublikasının Vergilər Nazirliyinə təqdim etməlidir.[^22]
 5.4. Azərbaycan Respublikasının Maliyyə Nazirliyi qeyri-hökumət təşkilatı, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən təqdim olunan illik maliyyə hesabatlarında cinayət yolu ilə əldə edilmiş pul vəsaitlərinin və ya digər əmlakın leqallaşdırılmasının və terrorçuluğun maliyyələşdirilməsinin qarşısının alınması haqqında qanunvericiliyin tələblərinin pozulduğu hallarda, bu barədə Azərbaycan Respublikasının Ədliyyə Nazirliyinə məlumat verir.[^23]
 5.5. Azərbaycan Respublikasının Maliyyə Nazirliyi qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən qəbul edilən ianələrin məbləği və ianəni vermiş şəxs barədə məlumatları ildə bir dəfə Azərbaycan Respublikasının Ədliyyə Nazirliyinə təqdim etməlidir.[^24]
 6. QEYRİ-HÖKUMƏT TƏŞKİLATLARININ İLLİK MALİYYƏ HESABATLARI ÜÇÜN HESABAT DÖVRÜ
@@ -89,22 +89,31 @@ Pul vəsaitlərinin hərəkəti haqqında hesabatın məzmunu[^10]
 6.1.3. oktyabr ayının 1-dən sonra yeni yaradılmış qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri üçün isə birinci hesabat dövrü onların qanunvericiliklə müəyyən edilmiş qaydada dövlət qeydiyyatına alındığı tarixdən növbəti ilin dekabr ayının 31-i də daxil olmaqla.
 7. İLLİK MALİYYƏ HESABATLARININ DƏRC EDİLMƏSİ
 Qeyri-hökumət təşkilatları tərəfindən tərtib edilmiş illik maliyyə hesabatları onların internet səhifəsində yerləşdirilir.[^25]
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 27 yanvar tarixli 16 nömrəli qərarına 1 nömrəli əlavə[^26]
-“Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 1 nömrəli əlavə
-Maliyyə vəziyyəti haqqında hesabat 31 dekabr 20____ il tarixə Forma №1
+ | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 1 nömrəli əlavə [^26]
+Maliyyə vəziyyəti haqqında hesabat 31 dekabr 20____ il tarixə Forma № 1
 / VÖEN
-Təşkilatın adı _____________________________________________________________________________ Sahə (fəaliyyət növü)_____________________________________________________________________ Ünvan______________________________________________________________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi ____________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi________________________________________
+Təşkilatın adı ______________________________________________________________ Sahə (fəaliyyət növü)________________________________________________________ Ünvan_____________________________________________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi _____________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi________________________________
  | (manatla)
 / Sıra №-si Maddələrin adı İzahlı qeydlər № Hesabat dövrü üzrə Əvvəlki dövr üzrə / 1 2 3 4 5 / 1. Uzunmüddətli aktivlər / 1.1. qeyri-maddi aktivlər / 1.2. əsas fondlar / 1.3. uzunmüddətli debitor borcları / 1.4. sair uzunmüddətli aktivlər / 1.4.1. verilmiş uzunmüddətli avanslar / 1.4.2. digər uzunmüddətli aktivlər / 2. Qısamüddətli aktivlər / 2.1. ehtiyatlar / 2.2. qısamüddətli debitor borcları / 2.2.1. qrantlar üzrə qısamüddətli debitor borcları / 2.2.2. digər qısamüddətli debitor borcları / 2.3. pul vəsaitləri və onların ekvivalentlərı / 2.4. sair qısamüddətli aktivlər / 2.4.1. verilmiş qısamüddətli avanslar / 2.4.2. təhtəlhesab məbləğlər / 2.4.3. digər qısamüddətli aktivlər / 3. Cəmi aktivlər / 4. Xalis aktivlər (kapital) / 4.1. nizamnamə kapitalı / 4.2. ehtiyat fondu / 4.3. bölüşdürülməmiş mənfəət (ödənilməmiş zərər) / 5. Uzunmüddətli öhdəliklər / 5.1. uzunmüddətli öhdəliklər / 5.1.1. uzunmüddətli bank kreditləri / 5.1.2. digər uzunmüddətli öhdəliklər / 5.2. uzunmüddətli kreditor borcları / 5.3. sair uzunmüddətli öhdəliklər / 6. Qısamüddətli öhdəliklər / 6.1. qısamüddətli öhdəliklər / 6.1.1. qısamüddətli bank kreditləri / 6.1.2. digər qısamüddətli öhdəliklər / 6.2. vergi və sair məcburi ödənişlər üzrə öhdəliklər / 6.3. qısamüddətli kreditor borcları / 6.4. sair qısamüddətli öhdəliklər / 6.4.1. qrantlar üzrə qısamüddətli öhdəliklər / 6.4.2. digər qısamüddətli öhdəliklər / 7. Cəmi öhdəliklər / 8. Cəmi xalis aktivlər (kapital) və öhdəliklər
 Rəhbər Baş mühasib | “___”_____________20____ il
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 27 yanvar tarixli 16 nömrəli qərarına 2 nömrəli əlavə
-“Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 2 nömrəli əlavə
-MALİYYƏ FƏALİYYƏTİNİN NƏTİCƏLƏRİ HAQQINDA HESABAT 31 dekabr 20____ il tarixə Forma №2 / VÖEN Təşkilatın adı _____________________________________________________________________________ Sahə (fəaliyyət növü) _____________________________________________________________________ Ünvan______________________________________________________________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi ____________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi________________________________________
+ | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 2 nömrəli əlavə
+MALİYYƏ FƏALİYYƏTİNİN NƏTİCƏLƏRİ HAQQINDA HESABAT 31 dekabr 20____ il tarixə Forma № 2 / VÖEN Təşkilatın adı ________________________________________________________________ Sahə (fəaliyyət növü) _________________________________________________________ Ünvan______________________________________________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi ______________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi_________________________________
  | (manatla)
 / Sıra №-si Maddələrin adı İzahlı qeydlər № Hesabat dövrü üzrə Əvvəlki dövr üzrə / 1 2 3 4 5 / 1. Cəmi gəlirlər / 1.1. kommersiya fəaliyyətindən gəlirlər / 1.1.1. uzunmüddətli aktivlərin satışından gəlirlər / 1.1.2. digər kommersiya fəaliyyətindən gəlirlər / 1.2. ianələr / 1.3. qrantlar / 1.4. dövlət büdcəsindən verilmiş maliyyə yardımları / 1.5. giriş və üzvlük haqları / 1.6. xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəliklərini yaratmış şəxslər tərəfindən verilmiş vəsaitlər üzrə gəlirlər / 1.7. digər qeyri-kommersiya fəaliyyətindən gəlirlər / 2. Cəmi xərclər / 2.1. pul formasında verilmiş yardımlar / 2.1.1. xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri tərəfindən verilmiş qrantlar / 2.1.2. digər pul formasında verilmiş yardımlar / 2.2. natural formada verilmiş yardımlar / 2.3. amortizasiya xərcləri / 2.4. əməkhaqqı xərcləri / 2.5. istifadə olunmuş ehtiyatlar / 2.6. qrant layihələrinin icrası məqsədi ilə digər subpotratçıların xidmətlərinin ödənişi üzrə xərclər / 2.7. uzunmüddətli aktivlərin xaricolmasından xərclər / 2.8. kreditlərə görə faizlərin ödənişi üzrə xərclər / 2.8-1.[^27] Xaricdən maliyyələşdirilən elmi tədqiqat işləri üzrə xərclər / 2.9. sair xərclər / 3. Ümumi mənfəət (zərər) / 3.1. mənfəət vergisi və ya sadələşdirilmiş vergi / 3.2. hesabat dövrü üzrə xalis mənfəət
 Rəhbər Baş mühasib | “___”_____________20____ il
- |  |  |  |  | "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"na 3 nömrəli ƏLAVƏ
- | XALİS AKTİVLƏRDƏ (KAPİTALDA) DƏYİŞİKLİKLƏR HAQQINDA HESABAT 31 dekabr 20 __ il tarixə | FORMA № 3
+ | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 2-1 nömrəli əlavə
+Maliyyə fəaliyyətinin olmaması barədə arayış 31 dekabr 20____ il tarixə Forma № 5
+/ VÖEN
+Təşkilatın adı _________________________________________________________________ Sahə (fəaliyyət növü)___________________________________________________________ Ünvan _______________________________________________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi _______________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi_________________________________ Hesabat dövrü ərzində təşkilatın maliyyə fəaliyyəti olmadıqda, aşağıda göstərilən şərtlərə tam əməl olunması təsdiqlənir:
+1. | Hesabat dövrü ərzində uzunmüddətli və qısamüddətli aktivlər (o cümlədən binalar, qurğular, maşın və avadanlıqlar, nəqliyyat vasitələri, qeyri-maddi aktivlər, ehtiyatlar, material ehtiyatları, pul vəsaitləri və onların ekvivalentləri) ödənişli, əvəzsiz və ya dəyəri növbəti illərdə ödənilməsi tələb olunan (kreditlə) qaydada əldə edilməmiş və (və ya) verilməmişdir
+2. | Dəyərinin növbəti illərdə ödənilməsi tələb olunan və ya əvəzsiz olaraq digər hüquqi və ya fiziki şəxslərətədbirlər təşkil edilməmiş, işlər görülməmiş və xidmətlər göstərilməmişdir, habelə digər hüquqi və ya fiziki şəxslər tərəfindən təşkil edilmiş tədbirlər, görülmüş işlər və göstərilmiş xidmətlər qəbul edilməmişdir
+3. | Hesabat dövrü ərzində əməkhaqqı, dövlət büdcəsinə vergilər, büdcədənkənar dövlət fondlarına məcburi dövlət sosial sığorta haqları, işsizlikdən sığorta haqları, icbari tibbi sığorta fonduna icbari tibbi sığorta haqları hesablanmamışdır[^28]
+Qeydlər: | 1. Bu arayışda göstərilən tələblər ödənilmədiyi hallarda bu Qaydanın 5.1.2-ci yarımbəndinə uyğun olaraq maliyyə hesabatları tərtib olunur. 2. Hesabat dövrü ərzində maliyyə fəaliyyəti olmayan təşkilat Azərbaycan Respublikasının Vergilər Nazirliyində fəaliyyətini müvəqqəti dayandırmışdırsa, onun fəaliyyətinin dayandırıldığı dövr göstərilir.
+“___” __________ tarixdən | “___”___________ tarixədək
+Rəhbər Baş mühasib | “___”_____________20____ il
+M.Y.
+ |  |  |  |  | "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"na 3 nömrəli əlavə
+ | XALİS AKTİVLƏRDƏ (KAPİTALDA) DƏYİŞİKLİKLƏR HAQQINDA HESABAT 31 dekabr 20 __ il tarixə | Forma № 3
  | VÖEN | /
 Müəssisə, təşkilat _________________________________________________________________________________________________________________
 Sahə (fəaliyyət növü) ______________________________________________________________________________________________________________
@@ -138,27 +147,14 @@ Hesabat dövrünün sonunda qalıq
 Hesabat dövrü üzrə kapitalda dəyişikliklərin cəmi
 Rəhbər
 Baş mühasib | “___” _______ “20__ il
- | Azərbaycan Respublikası Nazirlər Kabinetinin 2015-ci il 27 yanvar tarixli 16 nömrəli qərarına 3 nömrəli əlavə
-“Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 2-1 nömrəli əlavə
-Maliyyə fəaliyyətinin olmaması barədə arayış 31 dekabr 20____ il tarixə Forma №5
-/ VÖEN
-Təşkilatın adı _________________________________________________________________ Sahə (fəaliyyət növü)___________________________________________________________ Ünvan _______________________________________________________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi _______________________________ Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi_________________________________ Hesabat dövrü ərzində təşkilatın maliyyə fəaliyyəti olmadıqda, aşağıda göstərilən şərtlərə tam əməl olunması təsdiqlənir:
-1. | Hesabat dövrü ərzində uzunmüddətli və qısamüddətli aktivlər (o cümlədən binalar, qurğular, maşın və avadanlıqlar, nəqliyyat vasitələri, qeyri-maddi aktivlər, ehtiyatlar, material ehtiyatları, pul vəsaitləri və onların ekvivalentləri) ödənişli, əvəzsiz və ya dəyəri növbəti illərdə ödənilməsi tələb olunan (kreditlə) qaydada əldə edilməmiş və (və ya) verilməmişdir
-2. | Dəyərinin növbəti illərdə ödənilməsi tələb olunan və ya əvəzsiz olaraq digər hüquqi və ya fiziki şəxslərətədbirlər təşkil edilməmiş, işlər görülməmiş və xidmətlər göstərilməmişdir, habelə digər hüquqi və ya fiziki şəxslər tərəfindən təşkil edilmiş tədbirlər, görülmüş işlər və göstərilmiş xidmətlər qəbul edilməmişdir
-3. | Hesabat dövrü ərzində əməkhaqqı, dövlət büdcəsinə vergilər, büdcədənkənar dövlət fondlarına məcburi dövlət sosial sığorta haqları, işsizlikdən sığorta haqları, icbari tibbi sığorta fonduna icbari tibbi sığorta haqları hesablanmamışdır[^28]
-Qeydlər: | 1. Bu arayışda göstərilən tələblər ödənilmədiyi hallarda bu Qaydanın 5.1.2-ci yarımbəndinə uyğun olaraq maliyyə hesabatları tərtib olunur. 2. Hesabat dövrü ərzində maliyyə fəaliyyəti olmayan təşkilat Azərbaycan Respublikasının Vergilər Nazirliyində fəaliyyətini müvəqqəti dayandırmışdırsa, onun fəaliyyətinin dayandırıldığı dövr göstərilir.
-“___” __________ tarixdən | “___”___________ tarixədək
-Rəhbər Baş mühasib | “___”_____________20____ il
-M.Y.
- |  | "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"na 4 nömrəli ƏLAVƏ
+ |  | "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"na 4 nömrəli əlavə
  | Pul vəsaitlərinin hərəkəti haqqında HESABAT 31 dekabr 20 ___ il tarixə
- |  |  | FORMA № 4
+ |  |  | Forma № 4
 VÖEN | /
-Müəssisə, təşkilat __________________________________________________________________
-___________________________________________________________________________________
-Sahə (fəaliyyət növü) _______________________________________________________________
-Mülkiyyətin növü __________________________________________________________________
-Ünvan ____________________________________________________________________________
+___________________________________________________________________________
+Sahə (fəaliyyət növü) _________________________________________________________
+Mülkiyyətin növü ___________________________________________________________
+Ünvan _____________________________________________________________________
  |  |  | Ölçü vahidi: manat
 Göstəricilərin adı | Qeydlər | Hesabat ili | Əvvəlki il
 1 | 2 | 3 | 4
@@ -201,12 +197,12 @@ Rəhbər
 Baş mühasib | “___” _______ “20__ il
  |  | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 5 nömrəli əlavə[^29]
 Qrant və ondan istifadə haqqında hesabat 31 dekabr 20 __ il tarixə Forma № 6
-VÖEN: ____________________________________________________________________
-Təşkilatın adı: ______________________________________________________________
-Sahə (fəaliyyət növü):________________________________________________________
-Ünvan: ____________________________________________________________________
-Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi: ____________________________
-Layihə barədə məlumat (adı, mövzusu, başlanma və bitmə tarixi, müqavilənin (qərarın) qeydə alınmasını təsdiq edən bildirişin tarixi və nömrəsi): __________________________________________________________________
+VÖEN: __________________________________________________________________
+Təşkilatın adı: ____________________________________________________________
+Sahə (fəaliyyət növü):______________________________________________________
+Ünvan: __________________________________________________________________
+Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi: __________________________
+Layihə barədə məlumat (adı, mövzusu, başlanma və bitmə tarixi, müqavilənin (qərarın) qeydə alınmasını təsdiq edən bildirişin tarixi və nömrəsi): ________________________________________________________________
 Sıra №-si | Maddələrin adı | Məbləğ (manatla) | Qeyd
 1. | Layihənin adı
 1.1. | Ayrılmış maliyyə vəsaiti
@@ -259,13 +255,13 @@ Sıra №-si | Maddələrin adı | Məbləğ (manatla) | Qeyd
 Rəhbər Mühasib “___” ___________ 20 __ il
  |  | “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na 6 nömrəli əlavə
 İanə və ondan istifadə haqqında hesabat 31 dekabr 20 ____ il tarixinə Forma № 7
-VÖEN: ___________________________________________________________________________
-Təşkilatın adı: _____________________________________________________________
-Sahə (fəaliyyət növü): ______________________________________________________
-Ünvan: ____________________________________________________________________
-Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi: ____________________________
-Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi: ______________________________
-İanə verənlər barədə məlumat (hüquqi şəxsin adı, fiziki şəxs olduqda adı, soyadı, atasının adı, Ədliyyə Nazirliyi tərəfindən reyestrə daxil edildiyi tarix və nömrə: ______________________________________________________
+VÖEN: ___________________________________________________________________
+Təşkilatın adı: ____________________________________________________________
+Sahə (fəaliyyət növü): _____________________________________________________
+Ünvan: ___________________________________________________________________
+Təşkilatın Ədliyyə Nazirliyində qeydiyyat nömrəsi: ___________________________
+Təşkilatın Ədliyyə Nazirliyində qeydiyyat tarixi: _____________________________
+İanə verənlər barədə məlumat (hüquqi şəxsin adı, fiziki şəxs olduqda adı, soyadı, atasının adı, Ədliyyə Nazirliyi tərəfindən reyestrə daxil edildiyi tarix və nömrə: ________________________________________________________________________
 Sıra №-si | Maddələrin adı | Məbləğ (manatla) | Qeyd
 1. | İanələrin ümumi məbləği:
 1.1. | Xərclənmiş vəsait
@@ -326,6 +322,7 @@ Rəhbər Mühasib “___” __________ 20 ___ il
 8. 16 mart 2022-ci il tarixli 94 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 18 mart 2022-ci il, № 59, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, № 3, maddə 271)
 9. 28 avqust 2023-cü il tarixli 290 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 29 avqust 2023-cü il, “Xalq” qəzeti, 30 avqust 2023-cü il, № 185, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, II kitab, maddə 1273)
 10. 17 iyul 2024-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (“Xalq” qəzeti, 20 iyul 2024-cü il, № 151, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, №7, maddə 904)
+11. 28 oktyabr 2025-ci il tarixli 320 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 oktyabr 2025-ci il, “Xalq” qəzeti, 6 noyabr 2025-ci il, № 237, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 10, maddə 997)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 06 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"nın 1.1-ci, 1.2-ci (birinci halda) və 3.1-ci bəndlərə, 3.1.5-ci yarımbəndin ikinci abzasına, 4.1-ci bəndə, 4.3.3-cü yarımbəndə, 4.6-cı bəndə, 4.6.1-ci və 4.6.6-cı yarımbəndlərə, 5.1-ci bəndə, 5.3-cü bəndə (ikinci halda), 5.5-ci bəndə, 6.1.1-ci - 6.1.3-cü yarımbəndlərə ismin müvafiq hallarında “qeyri-hökumət təşkilatları” sözlərindən sonra ismin müvafiq hallarında “, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri” sözləri, 5.2-ci bəndə “Qeyri-hökumət təşkilatı” sözlərindən sonra və 5.4-cü bəndə “qeyri-hökumət təşkilatı” sözlərindən sonra “, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri” sözləri əlavə edilmişdir.
@@ -374,6 +371,7 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^19]: 27 yanvar 2015-ci il tarixli 16 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 5.1-ci bənd yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     5.1. Qeyri-hökumət təşkilatları, habelə xarici dövlətlərin qeyri-hökumət təşkilatlarının filial və nümayəndəlikləri üzrə illik maliyyə hesabatları hesabat dövrü başa çatdıqdan sonra növbəti ilin aprel ayının 1-dən gec olmayaraq, Azərbaycan Respublikası Maliyyə Nazirliyinə təqdim edilməlidir.
+    28 oktyabr 2025-ci il tarixli 320 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 5.1-ci bəndinə “Maliyyə Nazirliyinə” sözlərindən sonra “e-mühasibat” informasiya sistemi vasitəsilə elektron qaydada” sözləri əlavə edilmişdir.
 [^20]: 17 iyul 2024-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”na yeni məzmunda 5.1-1-ci bənd əlavə edilmişdir.
 [^21]: 06 iyun 2014-cü il tarixli 185 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə "Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası"nın 5.2-ci bəndə yeni məzmunda ikinci cümlə əlavə edilmişdir.
     17 iyul 2024-cü il tarixli 343 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Qeyri-hökumət təşkilatının illik maliyyə hesabatının forması, məzmunu və təqdim edilməsi Qaydası”nın 5.2-ci bəndin birinci cümləsinə “Nazirliyi” sözündən sonra “və Azərbaycan Respublikasının Ədliyyə Nazirliyi” sözləri əlavə edilmişdir.
