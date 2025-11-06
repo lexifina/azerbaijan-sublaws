@@ -161,7 +161,10 @@ Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 17.1. müstəqil şöbələrin müdirləri;
 17.2. Bakı şəhəri üzrə Baş Maliyyə İdarəsinin rəisi;
 17.3. “Bakı Konqres Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətin direktoru.
-18. Azərbaycan Respublikasının Mədəniyyət Nazirliyi üzrə: [^30]
+17-1. Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi üzrə:[^30]
+17-1.1. Aparat rəhbərinin müavini;
+17-1.2. Aparatda şöbə müdirləri.
+18. Azərbaycan Respublikasının Mədəniyyət Nazirliyi üzrə: [^31]
 18.1. Bakı Şəhər Mədəniyyət Baş İdarəsinin rəisi;
 18.2. Azərbaycan Dövlət Akademik Opera və Balet Teatrının direktoru;
 18.3. Azərbaycan Dövlət Akademik Milli Dram Teatrının direktoru;
@@ -175,25 +178,25 @@ Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 18.11. Mirzə Fətəli Axundov adına Azərbaycan Milli Kitabxanasının direktoru;
 18.12. Azərbaycan Dövlət Nəşriyyatı “Azərnəşr”in direktoru;
 18.13. Qobustan Milli Tarix-Bədii Qoruğunun direktoru.
-18.14. Milli Azərbaycan Tarixi Muzeyinin direktoru.[^31]
+18.14. Milli Azərbaycan Tarixi Muzeyinin direktoru.[^32]
 19. Azərbaycan Respublikasının Müdafiə Nazirliyi üzrə:
 19.1. Baş Qərargah rəisinin müavinləri;
 19.2. baş idarə rəisləri və onların müavinləri;
 19.3. müstəqil idarələrin rəisləri, kadrlar idarəsinin rəisi.
-19-1. Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi üzrə:[^32]
+19-1. Azərbaycan Respublikasının Müdafiə Sənayesi Nazirliyi üzrə:[^33]
 19-1.1. müstəqil şöbələrin müdirləri;
 19-1.2. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində “Azərsilah” Müdafiə Sənayesi Holdinqi” Qapalı Səhmdar Cəmiyyətinin baş direktoru və onun müavinləri;
 19-1.3. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin strukturuna daxil olan “Cihaz İstehsalat Birliyi” Məhdud Məsuliyyətli Cəmiyyətinin baş direktoru.
-20. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üzrə:[^33]
+20. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi üzrə:[^34]
 20.1. Dövlət Radiotezliklər İdarəsinin rəisi;
 20.2. “Aztelekom” Məhdud Məsuliyyətli Cəmiyyətin baş direktoru;
 20.3. “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyətin baş direktoru;
 20.4. “Azərpoçt” Məhdud Məsuliyyətli Cəmiyyətin baş direktoru;
-20-1. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi üzrə: [^34]
+20-1. Azərbaycan Respublikasının Elm və Təhsil Nazirliyi üzrə: [^35]
 20-1.1. Geologiya və Geofizika İnstitutunun direktoru;
 20-1.2. Akademik Həsən Əliyev adına Coğrafiya İnstitutunun direktoru.
-20.5. “Milli Nüvə Təhqiqatları Mərkəzi” Qapalı Səhmdar Cəmiyyətinin sədri.[^35]
-21. Azərbaycan Respublikasının Vergilər Nazirliyi üzrə:[^36]
+20.5. “Milli Nüvə Təhqiqatları Mərkəzi” Qapalı Səhmdar Cəmiyyətinin sədri.[^36]
+21. Azərbaycan Respublikasının Vergilər Nazirliyi üzrə:[^37]
 21.1. departament rəisləri və onların müavinləri.
 22. Azərbaycan Respublikasının Dövlət Miqrasiya Xidməti üzrə:
 22.1. baş idarə rəisləri və onların müavinləri;
@@ -209,11 +212,11 @@ Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 25. Azərbaycan Respublikasının Xarici Kəşfiyyat Xidməti üzrə:
 25.1. baş idarə rəisləri və onlann müavinləri;
 25.2. müstəqil idarələrin rəisləri.
-26. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti üzrə:[^37]
+26. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidməti üzrə:[^38]
 26.1. idarə rəislərinin müavinləri;
 26.2. müstəqil şöbələrin rəisləri;
 26.3. Milli Qvardiya komandanının müavinləri.
-26-1. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti üzrə: [^38]
+26-1. Azərbaycan Respublikasının Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidməti üzrə: [^39]
 26-1.1. baş idarə rəislərinin müavinləri;
 26-1.2. idarə rəisləri və onların müavinləri;
 26-1.3. müstəqil şöbələrin rəisləri.
@@ -223,7 +226,7 @@ Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 27. Azərbaycan Respublikasının Səfərbərlik və Hərbi Xidmətə Çağırış üzrə Dövlət Xidməti üzrə:
 27.1. baş idarə rəisləri və onların müavinləri;
 27.2. müstəqil idarələrin rəisləri.
-27.3. “Hərbi Vətənpərvərlik və Mütəxəssis Hazırlığı Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətin sədri. [^39]
+27.3. “Hərbi Vətənpərvərlik və Mütəxəssis Hazırlığı Mərkəzi” Məhdud Məsuliyyətli Cəmiyyətin sədri. [^40]
 28 Azərbaycan Respublikasının Dövlət Gömrük Komitəsi üzrə:
 28.1. baş idarə rəisləri və onların müavinləri;
 28.2. müstəqil idarələrin rəisləri.
@@ -247,12 +250,12 @@ Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 36.2. Aparatda şöbə müdirləri.
 37. Məhkəmələr üzrə:
 37.1. Azərbaycan Respublikası apellyasiya instansiyası məhkəmələrinin sədr müavinləri, Bakı Apellyasiya Məhkəməsinin kollegiya sədrləri;
-37.2. Azərbaycan Respublikası ağır cinayətlər məhkəmələrinin, inzibati məhkəmələrinin, kommersiya məhkəmələrinin sədrləri;[^40]
+37.2. Azərbaycan Respublikası ağır cinayətlər məhkəmələrinin, inzibati məhkəmələrinin, kommersiya məhkəmələrinin sədrləri;[^41]
 37.3. Bakı şəhərinin rayon (şəhər) məhkəmələrinin, Bakı Hərbi Məhkəməsinin, Sumqayıt Şəhər Məhkəməsinin, Abşeron Rayon Məhkəməsinin sədrləri;
 37.4. Bakı Ağır Cinayətlər Məhkəməsi sədrinin müavini.
 38. Azərbaycan Milli Elmlər Akademiyası üzrə:
 38.1. vitse-prezidentlər və akademik katib;
-38.2. Hüquq və İnsan Haqları İnstitutunun direktoru; [^41]
+38.2. Hüquq və İnsan Haqları İnstitutunun direktoru; [^42]
 38.3. Geologiya və Geofizika İnstitutunun direktoru;
 38.4. Respublika Seysmoloji Xidmət Mərkəzinin baş direktoru;
 38.5. Akademik Həsən Əliyev adına Coğrafiya İnstitutunun direktoru;
@@ -268,13 +271,13 @@ Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 45. Azərbaycan Respublikası Əqli Mülkiyyət Agentliyinin İdarə Heyətinin üzvləri.
 46. Azərbaycan Respublikasının Prezidenti yanında Ali Attestasiya Komissiyası Aparatının rəhbəri.
 47. Azərbaycan Respublikası Sahibkarlar (İşəgötürənlər) Təşkilatlan Milli Konfederasiyasının prezidenti.
-48. Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiyanın katibi.[^42]
+48. Azərbaycan Respublikasının Prezidenti yanında Dövlət Sirrinin Mühafizəsi üzrə İdarələrarası Komissiyanın katibi.[^43]
 49. Azərbaycan Respublikasının Korrupsiyaya qarşı Mübarizə üzrə Komissiyasının katibi.
-50. Azərbaycan Respublikası Tarif (qiymət) Şurasının katibi.[^43]
+50. Azərbaycan Respublikası Tarif (qiymət) Şurasının katibi.[^44]
 51. Azərbaycan Respublikası Əsir və itkin düşmüş, girov götürülmüş vətəndaşlarla əlaqədar Dövlət Komissiyası işçi qrupunun rəhbəri.
 52. Azərbaycan Respublikası Narkomanlığa və Narkotik Vasitələrin Qanunsuz Dövriyyəsinə qarşı Mübarizə üzrə Dövlət Komissiyası işçi qrupunun rəhbəri.
 53. Qafqaz Müsəlmanları İdarəsi sədrinin müavinləri və Aparat rəhbəri.
-54. Azərbaycan Respublikası Audiovizual Şurası Aparatının rəhbəri.[^44]
+54. Azərbaycan Respublikası Audiovizual Şurası Aparatının rəhbəri.[^45]
 55. Azərbaycan Respublikasının Dövlət Neft Şirkəti üzrə:
 55.1. Şirkət prezidentinin Katibliyinin rəisi;
 55.2. Sərmayələr İdarəsinin rəisi;
@@ -348,7 +351,7 @@ Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı
 105.1. başçının müavinləri;
 105.2. Bakı Şəhər İcra Hakimiyyəti Aparatının rəhbəri;
 105.3. şöbə müdirləri.
-106. Azərbaycan Respublikası Prezidentinin Administrasiyasının, Nazirlər Kabinetinin, Milli Məclisinin, Baş Prokurorluğun, Daxili İşlər Nazirliyinin, Müdafiə Nazirliyinin, Ekologiya və Təbii Sərvətlər Nazirliyinin, Fövqəladə Hallar Nazirliyinin Böhran Vəziyyətlərində İdarəetmə Mərkəzinin, 112 Çevik reaksiya idarəsinin, Mülki Müdafiə Qoşunlarının, Dövlət Təhlükəsizliyi Xidmətinin, Xarici Kəşfiyyat Xidmətinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin, Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin Milli Qvardiyasının, “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyətinin, “Azərenerji” Açıq Səhmdar Cəmiyyətinin, “Azərişıq” Açıq Səhmdar Cəmiyyətinin, “Azərsu” Açıq Səhmdar Cəmiyyətinin, “Azəriqaz” İstehsalat Birliyinin, “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyətin növbətçiləri. [^45]
+106. Azərbaycan Respublikası Prezidentinin Administrasiyasının, Nazirlər Kabinetinin, Milli Məclisinin, Baş Prokurorluğun, Daxili İşlər Nazirliyinin, Müdafiə Nazirliyinin, Ekologiya və Təbii Sərvətlər Nazirliyinin, Fövqəladə Hallar Nazirliyinin Böhran Vəziyyətlərində İdarəetmə Mərkəzinin, 112 Çevik reaksiya idarəsinin, Mülki Müdafiə Qoşunlarının, Dövlət Təhlükəsizliyi Xidmətinin, Xarici Kəşfiyyat Xidmətinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin, Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin Milli Qvardiyasının, “Azərbaycan Xəzər Dəniz Gəmiçiliyi” Qapalı Səhmdar Cəmiyyətinin, “Azərenerji” Açıq Səhmdar Cəmiyyətinin, “Azərişıq” Açıq Səhmdar Cəmiyyətinin, “Azərsu” Açıq Səhmdar Cəmiyyətinin, “Azəriqaz” İstehsalat Birliyinin, “Bakı Telefon Rabitəsi” Məhdud Məsuliyyətli Cəmiyyətin növbətçiləri. [^46]
 107. Azərbaycan Respublikası Prezidentinin Administrasiyasının, Nazirlər Kabinetinin, Milli Məclisinin qəbul otağı, avtodayanacağı.
 108. Dövlətlərarası hökumət rabitəsinin kommutatoru, beynəlxalq və şəhərlərarası danışıq sifariş masası, xüsusi dövlət rabitəsinin, Dövlət Təhlükəsizliyi Xidmətinin, Heydər Əliyev Beynəlxalq Hava Limanının sorğu xidmətləri.
  | Azərbaycan Respublikası Prezidentinin 2019-cu il 11 aprel tarixli 622 nömrəli Fərmanı ilə TƏSDİQ EDİLMİŞDİR Əlavə 3
@@ -357,16 +360,16 @@ Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siya
 2. Azərbaycan Respublikasının Birinci vitse-prezidenti və vitse-prezidentləri.
 3. Azərbaycan Respublikasının Baş naziri və onun müavinləri.
 4. Azərbaycan Respublikası Milli Məclisinin sədri və onun müavinləri.
-5. Azərbaycan Respublikası Prezidenti Administrasiyasının rəhbəri, Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi, Azərbaycan Respublikası Prezidentinin İşlər müdiri, Azərbaycan Respublikasının Xüsusi Tibb Xidmətinin rəisi, Azərbaycan Respublikası Birinci vitse-prezidentinin Katibliyinin rəisi, Azərbaycan Respublikası Prezidentinin köməkçisi – Azərbaycan Respublikası Prezidentinin Administrasiyasında şöbə müdiri, Azərbaycan Respublikası Prezidentinin köməkçiləri, Azərbaycan Respublikası Prezidentinin Mətbuat katibi, Azərbaycan Respublikası Prezidentinin Protokol xidmətinin rəisi və onun müavinləri, Azərbaycan Respublikası Prezidentinin xüsusi tapşırıqlar üzrə nümayəndəsi, Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsi və onun müavini, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsi və onun müavini, Azərbaycan Respublikası Prezidentinin iqlim məsələləri üzrə nümayəndəsi, Azərbaycan Respublikası Prezidentinin Administrasiyasında şöbə müdirləri və onların müavinləri, Azərbaycan Respublikası Birinci vitse-prezidentinin Katibliyi rəisinin müavinləri, Azərbaycan Respublikası Birinci vitse-prezidentinin və vitse-prezidentlərinin köməkçiləri, Azərbaycan Respublikası Prezidentin İşlər müdirinin və Azərbaycan Respublikasının Xüsusi Tibb Xidməti rəisinin müavinləri, Azərbaycan Respublikası Təhlükəsizlik Şurası katibinin müavini.[^46]
+5. Azərbaycan Respublikası Prezidenti Administrasiyasının rəhbəri, Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi, Azərbaycan Respublikası Prezidentinin İşlər müdiri, Azərbaycan Respublikasının Xüsusi Tibb Xidmətinin rəisi, Azərbaycan Respublikası Birinci vitse-prezidentinin Katibliyinin rəisi, Azərbaycan Respublikası Prezidentinin köməkçisi – Azərbaycan Respublikası Prezidentinin Administrasiyasında şöbə müdiri, Azərbaycan Respublikası Prezidentinin köməkçiləri, Azərbaycan Respublikası Prezidentinin Mətbuat katibi, Azərbaycan Respublikası Prezidentinin Protokol xidmətinin rəisi və onun müavinləri, Azərbaycan Respublikası Prezidentinin xüsusi tapşırıqlar üzrə nümayəndəsi, Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsi və onun müavini, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsi və onun müavini, Azərbaycan Respublikası Prezidentinin iqlim məsələləri üzrə nümayəndəsi, Azərbaycan Respublikası Prezidentinin Administrasiyasında şöbə müdirləri və onların müavinləri, Azərbaycan Respublikası Birinci vitse-prezidentinin Katibliyi rəisinin müavinləri, Azərbaycan Respublikası Birinci vitse-prezidentinin və vitse-prezidentlərinin köməkçiləri, Azərbaycan Respublikası Prezidentin İşlər müdirinin və Azərbaycan Respublikasının Xüsusi Tibb Xidməti rəisinin müavinləri, Azərbaycan Respublikası Təhlükəsizlik Şurası katibinin müavini.[^47]
 6. Naxçıvan Muxtar Respublikası Ali Məclisinin sədri, onun birinci müavini, Naxçıvan Muxtar Respublikasının Baş naziri və onun birinci müavini.
 7. Azərbaycan Respublikası Konstitusiya Məhkəməsinin sədri.
 8. Azərbaycan Respublikası Ali Məhkəməsinin sədri.
-9. Azərbaycan Respublikası Milli Məclisi Aparatının, Azərbaycan Respublikası Nazirlər Kabineti Aparatının rəhbərləri, Azərbaycan Respublikası Baş Nazirinin Katibliyinin rəisi.[^47]
+9. Azərbaycan Respublikası Milli Məclisi Aparatının, Azərbaycan Respublikası Nazirlər Kabineti Aparatının rəhbərləri, Azərbaycan Respublikası Baş Nazirinin Katibliyinin rəisi.[^48]
 10. Mərkəzi icra hakimiyyəti orqanlarının rəhbərləri və onların müavinləri.
 11. Azərbaycan Respublikasının Baş prokuroru və onun müavinləri, Azərbaycan Respublikası Baş Prokurorluğunun idarə rəisləri, Azərbaycan Respublikası Hərbi prokurorunun müavinləri, Bakı şəhər prokuroru.
 12. Azərbaycan Milli Elmlər Akademiyasının prezidenti və vitse-prezidentləri.
 13. Azərbaycan Respublikası Milli Olimpiya Komitəsinin prezidenti və vitse-prezidentləri.
-14. Azərbaycan Respublikasının Audiovizual Şurasının sədri.[^48]
+14. Azərbaycan Respublikasının Audiovizual Şurasının sədri.[^49]
 15. Qafqaz Müsəlmanları İdarəsinin sədri.
 16. Heydər Əliyev Fondunun prezidenti və icraçı direktoru.
 17. Heydər Əliyev Mərkəzinin direktoru və onun müavini.
@@ -377,16 +380,16 @@ Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siya
 22. Azərbaycan Respublikası Dövlət Sərhəd Xidmətinin baş idarə rəisləri.
 23. Azərbaycan Respublikası Dövlət Təhlükəsizliyi Xidmətinin baş idarə rəisləri və onların müavinləri.
 24. Azərbaycan Respublikası Xarici Kəşfiyyat Xidmətinin baş idarə rəisləri və onların müavinləri.
-25. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin idarə rəisləri və onların müavinləri, Xidmətin Milli Qvardiyası komandanının müavinləri.[^49]
-25-1. Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin baş idarə rəisləri, onların müavinləri, idarələrinin və müstəqil şöbələrinin rəisləri.[^50]
+25. Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin idarə rəisləri və onların müavinləri, Xidmətin Milli Qvardiyası komandanının müavinləri.[^50]
+25-1. Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin baş idarə rəisləri, onların müavinləri, idarələrinin və müstəqil şöbələrinin rəisləri.[^51]
 25-2. Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin idarə rəisləri, onların müavinləri və müstəqil şöbələrinin rəisləri.
-26. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin direktoru.[^51]
-27. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin direktoru.[^52]
+26. Azərbaycan Respublikasının Nəqliyyat, Rabitə və Yüksək Texnologiyalar Nazirliyi yanında Dövlət Dəniz Agentliyinin direktoru.[^52]
+27. Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi yanında Dövlət Mülki Aviasiya Agentliyinin direktoru.[^53]
 28. Azərbaycan Respublikası apellyasiya instansiyası məhkəmələrinin sədrləri.
 29. Dövlət mülkiyyətində olan və paylarının (səhmlərinin) nəzarət zərfi dövlətə məxsus olan hüquqi şəxslərin, o cümlədən dövlət adından yaradılan publik hüquqi şəxslərin aşağıdakı rəhbərləri:
 29.1. Azərbaycan Respublikası Mərkəzi Bankının İdarə Heyətinin sədri;
 29.2. Azərbaycan Avtomobil Yolları Dövlət Agentliyinin İdarə Heyətinin sədri;
-29.2-1. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyinin İdarə Heyətinin sədri;[^53]
+29.2-1. Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində Dövlət Mülki Aviasiya Agentliyinin İdarə Heyətinin sədri;[^54]
 29.3. Azərbaycan Respublikası Dövlət Neft Şirkətinin prezidenti;
 29.4. “Azərbaycan Dəmir Yolları” Qapalı Səhmdar Cəmiyyətinin sədri;
 29.5. “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinin prezidenti;
@@ -395,7 +398,7 @@ Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siya
 29.8. “Azərbaycan Televiziya və Radio Verilişləri” Qapalı Səhmdar Cəmiyyətinin sədri;
 29.9. “Azərenerji” Açıq Səhmdar Cəmiyyətinin prezidenti;
 29.10. “Azərişıq” Açıq Səhmdar Cəmiyyətinin sədri;
-29.11. “Azərsilah” Açıq Səhmdar Cəmiyyətinin İdarə Heyətinin sədri;[^54]
+29.11. “Azərsilah” Açıq Səhmdar Cəmiyyətinin İdarə Heyətinin sədri;[^55]
 29.12. “Azərsu” Açıq Səhmdar Cəmiyyətinin sədri;
 29.13. “Bakı Metropoliteni” Qapalı Səhmdar Cəmiyyətinin sədri.
 30. Yerli icra hakimiyyəti orqanlarının başçıları.
@@ -468,43 +471,44 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^27]: 28 dekabr 2023-cü il tarixli 2437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə edilmiş Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 9.4-cü bənddən “, Naxçıvan Muxtar Respublikasının Hərbi prokuroru” sözləri çıxarılmışdır.
 [^28]: 28 dekabr 2023-cü il tarixli 2437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə edilmiş Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 11.5-ci bənddə “və Sumqayıt” sözləri “, Sumqayıt hərbi prokuroru və Naxçıvan” sözləri ilə əvəz edilmişdir.
 [^29]: 2 avqust 2022-ci il tarixli 1788 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”na yeni məzmunda 16.1-1-ci bənd əlavə edilmişdir.
-[^30]: 28 iyul 2025-ci il tarixli 455 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 18-ci hissəsi ləğv edilmişdir.
-[^31]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 18.13-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 18.14-cü bənd əlavə edilmişdir.
-[^32]: 08 noyabr 2024-cü il tarixli 227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 19-1-ci hissə əlavə edilmişdir.
+[^30]: 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”na yeni məzmunda 17-1-ci hissə əlavə edilmişdir.
+[^31]: 28 iyul 2025-ci il tarixli 455 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 18-ci hissəsi ləğv edilmişdir.
+[^32]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 18.13-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz edilmişdir və yeni məzmunda 18.14-cü bənd əlavə edilmişdir.
+[^33]: 08 noyabr 2024-cü il tarixli 227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 19-1-ci hissə əlavə edilmişdir.
     28 iyul 2025-ci il tarixli 455 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 19-1-ci hissəsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     19-1. Azərbaycan Respublikası Müdafiə Sənayesi Nazirliyinin tabeliyində “Azərsilah” Müdafiə Sənayesi Holdinqi” Qapalı Səhmdar Cəmiyyətinin baş direktoru və onun müavinləri.
-[^33]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 20-ci hissənin mətnində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
-[^34]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 20-1-ci hissə əlavə edilmişdir.
-[^35]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 20.5-ci bənd ləğv edilmişdir.
-[^36]: 2 avqust 2022-ci il tarixli 1788 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 21-ci hissəsi ləğv edilmişdir.
-[^37]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 26-cı hissəsi yeni redaksiyada verilmişdir.
+[^34]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 20-ci hissənin mətnində “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^35]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 20-1-ci hissə əlavə edilmişdir.
+[^36]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 20.5-ci bənd ləğv edilmişdir.
+[^37]: 2 avqust 2022-ci il tarixli 1788 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 21-ci hissəsi ləğv edilmişdir.
+[^38]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 26-cı hissəsi yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     26. Azərbaycan Respublikasının Xüsusi Dövlət Mühafizə Xidməti üzrə:
     26.1. idarə rəislərinin müavinləri, müstəqil şöbələrin rəisləri;
     26.2. Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Agentliyinin departament rəislərinin müavinləri;
     26.3. Xüsusi Dövlət Mühafizə Xidmətinin tabeliyində “Hərbi Ovçular İttifaqı” Məhdud Məsuliyyətli Cəmiyyətin direktoru;
     26.4. Azərbaycan Respublikasının xaricdəki diplomatik nümayəndəliklərinin mühafizə qruplarının rəhbərləri.
-[^38]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 26-1-ci və 26-2-ci hissələr əlavə edilmişdir.
-[^39]: 7 iyun 2024-cü il tarixli 91 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 27.2-ci bəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 27.3-cü bəndi ləğv edilmişdir.
-[^40]: 18 iyun 2020-ci il tarixli 1067 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 37.2-ci bəndində “inzibati-iqtisadi” sözləri “inzibati məhkəmələrinin, kommersiya” sözləri ilə əvəz edilmişdir.
-[^41]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 38.2-ci, 38.3-cü, 38.5-ci və 38.8-ci bəndləri ləğv edilmişdir.
-[^42]: 27 may 2024-cü il tarixli 74 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 48-ci hissəsindən “Azərbaycan Respublikasının Prezidenti yanında” sözləri çıxarılmışdır.
-[^43]: 5 aprel 2022-ci il tarixli 1644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 50-ci hissəsi ləğv edilmişdir.
-[^44]: 8 aprel 2023-cü il tarixli 2094 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 54-cü hissəsində “Milli Televiziya və Radio” sözləri “Azərbaycan Respublikası Audiovizual” sözləri ilə əvəz edilmişdir.
-[^45]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 106-cı hissəsində “Xüsusi Dövlət Mühafizə Xidmətinin, Xüsusi Dövlət Mühafizə Xidmətinin Milli Qvardiyasının” sözləri “Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin, Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin Milli Qvardiyasının” sözləri ilə əvəz edilmişdir.
-[^46]: 31 yanvar 2020-ci il tarixli 923 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə əlavə 3 - “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 5-ci hissəsinə “Azərbaycan Respublikası Prezidenti Administrasiyasının rəhbəri,” sözlərindən sonra “Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi,” sözləri əlavə edilsin və həmin hissədə ismin müvafiq hallarında “Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidməti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Xüsusi Tibb Xidməti” sözləri ilə əvəz edilmişdir.
+[^39]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 26-1-ci və 26-2-ci hissələr əlavə edilmişdir.
+[^40]: 7 iyun 2024-cü il tarixli 91 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 27.2-ci bəndinin sonunda nöqtəli vergül işarəsi nöqtə işarəsi ilə əvəz edilmişdir və 27.3-cü bəndi ləğv edilmişdir.
+[^41]: 18 iyun 2020-ci il tarixli 1067 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 37.2-ci bəndində “inzibati-iqtisadi” sözləri “inzibati məhkəmələrinin, kommersiya” sözləri ilə əvəz edilmişdir.
+[^42]: 14 mart 2024-cü il tarixli 22 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 38.2-ci, 38.3-cü, 38.5-ci və 38.8-ci bəndləri ləğv edilmişdir.
+[^43]: 27 may 2024-cü il tarixli 74 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 48-ci hissəsindən “Azərbaycan Respublikasının Prezidenti yanında” sözləri çıxarılmışdır.
+[^44]: 5 aprel 2022-ci il tarixli 1644 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 50-ci hissəsi ləğv edilmişdir.
+[^45]: 8 aprel 2023-cü il tarixli 2094 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 54-cü hissəsində “Milli Televiziya və Radio” sözləri “Azərbaycan Respublikası Audiovizual” sözləri ilə əvəz edilmişdir.
+[^46]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 2 – “Xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 106-cı hissəsində “Xüsusi Dövlət Mühafizə Xidmətinin, Xüsusi Dövlət Mühafizə Xidmətinin Milli Qvardiyasının” sözləri “Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin, Azərbaycan Respublikası Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Xidmətinin, Azərbaycan Respublikası Strateji Obyektlərin Mühafizəsi Dövlət Agentliyinin, Azərbaycan Respublikası Prezidentinin Təhlükəsizlik Xidmətinin Milli Qvardiyasının” sözləri ilə əvəz edilmişdir.
+[^47]: 31 yanvar 2020-ci il tarixli 923 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə əlavə 3 - “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 5-ci hissəsinə “Azərbaycan Respublikası Prezidenti Administrasiyasının rəhbəri,” sözlərindən sonra “Azərbaycan Respublikası Təhlükəsizlik Şurasının katibi,” sözləri əlavə edilsin və həmin hissədə ismin müvafiq hallarında “Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidməti” sözləri ismin müvafiq hallarında “Azərbaycan Respublikasının Xüsusi Tibb Xidməti” sözləri ilə əvəz edilmişdir.
     4 fevral 2021-ci il tarixli 1277 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 - “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 5-ci hissəsinə “Protokol xidmətinin rəisi və onun müavinləri,” sözlərindən sonra “Azərbaycan Respublikası Prezidentinin xüsusi nümayəndələri,” sözləri əlavə edilmişdir.
     28 dekabr 2023-cü il tarixli 2437 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 5-ci hissəsinə “Xidməti rəisinin müavinləri” sözlərindən sonra “, Azərbaycan Respublikası Təhlükəsizlik Şurası katibinin müavini” sözləri əlavə edilmişdir.
     1 may 2025-ci il tarixli 382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 5-ci hissəsinə “Katibliyinin rəisi,” sözlərindən sonra “Azərbaycan Respublikası Prezidentinin köməkçisi – Azərbaycan Respublikası Prezidentinin Administrasiyasında şöbə müdiri,” sözləri, “şöbə müdirləri” sözlərindən sonra “və onların müavinləri” sözləri əlavə edilmişdir və həmin hissədə “nümayəndələri” sözü “tapşırıqlar üzrə nümayəndəsi, Naxçıvan Muxtar Respublikasında Azərbaycan Respublikası Prezidentinin səlahiyyətli nümayəndəsi və onun müavini, Azərbaycan Respublikası Prezidentinin xüsusi nümayəndəsi və onun müavini, Azərbaycan Respublikası Prezidentinin iqlim məsələləri üzrə nümayəndəsi” sözləri ilə əvəz edilmişdir.
-[^47]: 30 aprel 2020-ci il tarixli 1007 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 - “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 9-cu hissəsinə “rəhbərləri” sözündən sonra “, Azərbaycan Respublikası Baş Nazirinin Katibliyinin rəisi” sözləri əlavə edilmişdir.
-[^48]: 8 aprel 2023-cü il tarixli 2094 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 14-cü hissəsində “Milli Televiziya və Radio” sözləri “Azərbaycan Respublikasının Audiovizual” sözləri ilə əvəz edilmişdir.
-[^49]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 − “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nin 25-ci hissəsi yeni redaksiyada verilmişdir.
+[^48]: 30 aprel 2020-ci il tarixli 1007 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 - “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 9-cu hissəsinə “rəhbərləri” sözündən sonra “, Azərbaycan Respublikası Baş Nazirinin Katibliyinin rəisi” sözləri əlavə edilmişdir.
+[^49]: 8 aprel 2023-cü il tarixli 2094 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 14-cü hissəsində “Milli Televiziya və Radio” sözləri “Azərbaycan Respublikasının Audiovizual” sözləri ilə əvəz edilmişdir.
+[^50]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 − “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nin 25-ci hissəsi yeni redaksiyada verilmişdir.
     Əvvəlki redaksiyada deyilirdi:
     25. Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidmətinin idarə rəisləri və onların müavinləri, Azərbaycan Respublikası Xüsusi Dövlət Mühafizə Xidmətinin Xüsusi Rabitə və İnformasiya Təhlükəsizliyi Dövlət Agentliyi rəisinin müavini, departament rəisləri və onların müavinləri.
-[^50]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 − “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 25-1-ci və 25-2-ci hissələr əlavə edilmişdir.
-[^51]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 26-cı hissə ləğv edilmişdir.
-[^52]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 27-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
+[^51]: 30 aprel 2024-cü il tarixli 50 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 − “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 25-1-ci və 25-2-ci hissələr əlavə edilmişdir.
+[^52]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 26-cı hissə ləğv edilmişdir.
+[^53]: 28 dekabr 2022-ci il tarixli 1926 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siyahısı”nın 27-ci hissədə “Nəqliyyat, Rabitə və Yüksək Texnologiyalar” sözləri “Rəqəmsal İnkişaf və Nəqliyyat” sözləri ilə əvəz edilmişdir.
     11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 27-ci hissə ləğv edilmişdir.
-[^53]: 11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 29.2-1-ci bənd əlavə edilmişdir.
-[^54]: 08 noyabr 2024-cü il tarixli 227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 29.11-ci bəndi ləğv edilmişdir.
+[^54]: 11 mart 2025-ci il tarixli 348 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”na yeni məzmunda 29.2-1-ci bənd əlavə edilmişdir.
+[^55]: 08 noyabr 2024-cü il tarixli 227 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə Əlavə 3 – “Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin siyahısı”nın 29.11-ci bəndi ləğv edilmişdir.

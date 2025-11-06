@@ -8,4 +8,5 @@ Standartlaşdırma, Metrologiya və | Komitəsi adından
 Patent üzrə Dövlət Komitəsi adından
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 4 avqust 2022-ci il tarixli 1804 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikası Prezidentinin rəsmi internet saytı, 4 avqust 2022-ci il, “Xalq” qəzeti, 5 avqust 2022-ci il, № 164, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №8, maddə 864)
+2. 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1018)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI

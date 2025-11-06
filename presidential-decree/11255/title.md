@@ -13,7 +13,7 @@ AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 2.1. "İnzibati icraat haqqında" Azərbaycan Respublikası Qanununun 4.3-cü maddəsinin ikinci cümləsində və 67.2-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Prezidenti həyata keçirir;[^3]
 2.2. həmin Qanunun 4.3-cü maddəsinin birinci cümləsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti həyata keçirir;[^4]
 2.3. həmin Qanunun 2.0.1-ci maddəsində nəzərdə tutulmuş müvafiq icra hakimiyyəti orqanlarının səlahiyyətlərini Azərbaycan Respublikasının Nazirlər Kabineti, mərkəzi və yerli icra hakimiyyəti orqanları həyata keçirirlər.
-2.4. həmin Qanunun 67.2-ci maddəsində “orqan (qurum)” dedikdə Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;[^5]
+2.4. həmin Qanunun 67.2-ci maddəsində “orqan (qurum)” dedikdə Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi nəzərdə tutulur;[^5]
 3. Bu Fərman dərc edildiyi gündən qüvvəyə minir.
 İlham ƏLİYEV,
 Azərbaycan Respublikasının Prezidenti
@@ -24,6 +24,7 @@ Bakı şəhəri, 28 dekabr 2005-ci il
 7 fevral 2019-cu il tarixli 516 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 8 fevral 2019-cu il, № 31, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019-cu il, № 2, maddə 215)
 30 iyun 2022-ci il tarixli 1728 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 3 iyul 2022-ci il, № 139, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2022-ci il, №6, maddə 612)
 19 avqust 2023-cü il tarixli 2310 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 avqust 2023-cü il, “Xalq” qəzeti, 20 avqust 2023-cü il, № 177, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2023-cü il, № 8, I kitab, maddə 1177)
+6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1018)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 7 fevral 2019-cu il tarixli 516 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.5-ci bənd ləğv edilmişdir.
@@ -38,4 +39,5 @@ FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 30 iyun 2022-ci il tarixli 1728 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.2-ci bənd yeni redaksiyada verilmişdir.
     əvvəlki redaksiyada deyilirdi:
     2.2. həmin Qanunun 4.3-cü maddəsinin birinci cümləsində nəzərdə tutulmuş komissiyanın səlahiyyətlərini Azərbaycan Respublikasının Prezidenti yanında Apellyasiya Şurası həyata keçirir;
-[^5]: 19 avqust 2023-cü il tarixli 2310 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə2.3-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.4-cü bənd əlavə edilmişdir.
+[^5]: 19 avqust 2023-cü il tarixli 2310 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.3-cü bəndin sonunda nöqtə işarəsi nöqtəli vergül işarəsi ilə əvəz olunmuşdur və yeni məzmunda 2.4-cü bənd əlavə edilmişdir.
+    6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2.4-cü bəndində “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti qismində Azərbaycan Respublikasının İqtisadiyyat Nazirliyi” sözləri “Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri ilə əvəz edilmişdir.

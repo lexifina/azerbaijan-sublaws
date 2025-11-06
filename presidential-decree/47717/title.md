@@ -17,7 +17,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 5.2. 2.6-cı bəndə “orqan” sözündən sonra “(qurum)” sözü və “50-2.2-ci” sözlərindən əvvəl “29.3-cü,” sözləri əlavə edilsin;
 5.3. aşağıdakı məzmunda 2.9-1-ci bənd əlavə edilsin:
 “2.9-1. həmin Qanunun 17.3-cü maddəsinin birinci və ikinci cümlələrində “orqan (qurum)” dedikdə Azərbaycan Respublikasının İqtisadiyyat Nazirliyi nəzərdə tutulur;”.
-6. Azərbaycan Respublikası Prezidentinin 2019-cu il 16 aprel tarixli 647 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 646; 2020, № 2, maddə 99) ilə təsdiq edilmiş “Dövlət satınalmalarının vahid internet portalı haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
+6. Azərbaycan Respublikası Prezidentinin 2019-cu il 16 aprel tarixli 647 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 646; 2020, № 2, maddə 99) ilə təsdiq edilmiş “Dövlət satınalmalarının vahid internet portalı haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin: [^1]
 6.1. 1.2.1-ci yarımbənddə “tender elanının” sözləri “keçiriləcək satınalma barədə elanın” sözləri ilə əvəz edilsin;
 6.2. 1.2.2-ci, 1.2.11-ci, 3.3.3-cü, 5.3.1-ci, 5.3.2-ci yarımbəndlərdə, 5.5-ci və 5.13-cü (birinci halda) bəndlərdə ismin müvafiq hallarında “tender” sözü ismin müvafiq hallarında “satınalma” sözü ilə əvəz edilsin;
 6.3. 1.2.3-cü yarımbənddən “tenderdə” sözü çıxarılsın;
@@ -34,3 +34,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 19-cu və 32-ci
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 22 iyun 2021-ci il
 № 1376
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 6-cı hissə ləğv edilmişdir.

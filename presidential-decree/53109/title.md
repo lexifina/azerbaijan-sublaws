@@ -28,7 +28,7 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 7.3. 7.1.19-cu yarımbəndin “İcraçılar” sütunundan “, Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri çıxarılsın;
 7.4. 7.1.58-ci, 7.1.62-ci, 7.2.17-ci yarımbəndlərin “İcraçılar” sütununda “Əmlak Məsələləri Dövlət Komitəsi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilsin;
 7.5. 7.1.71-ci yarımbəndin “İcraçılar” sütununda “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri “İqtisadiyyat Nazirliyi” sözləri ilə əvəz edilsin.
-8. “Dövlət satınalmalarının vahid internet portalı haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 16 aprel tarixli 647 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 646; 2020, № 2, maddə 99; 2021, № 6 (I kitab), maddə 591) aşağıdakı dəyişikliklər edilsin:
+8. “Dövlət satınalmalarının vahid internet portalı haqqında Əsasnamə”nin təsdiq edilməsi barədə” Azərbaycan Respublikası Prezidentinin 2019-cu il 16 aprel tarixli 647 nömrəli Fərmanında (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2019, № 4, maddə 646; 2020, № 2, maddə 99; 2021, № 6 (I kitab), maddə 591) aşağıdakı dəyişikliklər edilsin: [^2]
 8.1. 2-ci və 4-cü hissələrdə “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri ilə əvəz edilsin;
 8.2. həmin Fərmanla təsdiq edilmiş “Dövlət satınalmalarının vahid internet portalı haqqında Əsasnamə”nin 1.3-cü bəndində “Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyi” sözləri “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidməti” sözləri ilə əvəz edilsin.
 İlham ƏLİYEV,
@@ -37,6 +37,8 @@ Bakı şəhəri, 28 dekabr 2022-ci il
 № 1928
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 27 fevral 2025-ci il tarixli 344 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 fevral 2025-ci il, “Xalq” qəzeti, 28 fevral 2025-ci il, № 45, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 2, maddə 136)
+2. 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 27 fevral 2025-ci il tarixli 344 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə ləğv edilmişdir.
+[^1]: 27 fevral 2025-ci il tarixli 344 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1-ci hissə edilmişdir.
+[^2]: 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 8-ci hissə ləğv edilmişdir.
