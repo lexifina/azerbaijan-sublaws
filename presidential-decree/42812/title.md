@@ -430,6 +430,8 @@ Mobil xüsusi dövlət rabitəsi ilə təmin olunan vəzifəli şəxslərin Siya
 23. 19 mart 2025-ci il tarixli 356 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 mart 2025-ci il, “Xalq” qəzeti, 20 mart 2025-ci il, № 61, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 3, maddə 232)
 24. 1 may 2025-ci il tarixli 382 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 1 may 2025-ci il, “Xalq” qəzeti, 2 may 2025-ci il, № 88, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 444)
 25. 28 iyul 2025-ci il tarixli 455 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 28 iyul 2025-ci il, “Xalq” qəzeti, 29 iyul 2025-ci il, № 155, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 658)
+26. 17 sentyabr 2025-ci il tarixli 495 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 817)
+27. 6 noyabr 2025-ci il tarixli 520 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: [*] Bu siyahı yalnız Fərmanın əslinə əlavə olunur
