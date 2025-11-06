@@ -38,26 +38,28 @@ QAYDASI
 3.3.3. dövlət zəmanəti ilə təmin olunmuş istiqrazlara;
 3.3.4. bu Qaydanın 3.3.1-3.3.3-cü yarımbəndlərində qeyd olunan qiymətli kağızlardan istifadə edilməklə, repo və əks-repo əməliyyatlarına;
 3.3.5. bu Qaydanın 5-ci hissəsinin tələbləri nəzərə alınmaqla, banklarda yerləşdirilən depozitlərə.
-3.4. Agentliyin sərbəst maliyyə vəsaitinin bu Qaydanın 3.3.1 – 3.3.4-cü yarımbəndlərində nəzərdə tutulmuş maliyyə alətlərinə investisiya edilməsini, Agentliyin İdarə Heyətinin qərarına əsasən, “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalma müqaviləsi bağlanmış və “Qiymətli kağızlar bazarı haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş lisenziyalaşdırılan şəxs (bundan sonra – lisenziyalaşdırılan şəxs) həyata keçirir.
+3.4. Agentliyin sərbəst maliyyə vəsaitinin bu Qaydanın 3.3.1 – 3.3.4-cü yarımbəndlərində nəzərdə tutulmuş maliyyə alətlərinə investisiya edilməsini, Agentliyin İdarə Heyətinin qərarına əsasən, “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalma müqaviləsi bağlanmış və “Qiymətli kağızlar bazarı haqqında” Azərbaycan Respublikasının Qanununda nəzərdə tutulmuş lisenziyalaşdırılan şəxs (bundan sonra – lisenziyalaşdırılan şəxs) həyata keçirir.[^1]
 3.5. Bu Qaydanın 3.3-cü bəndində göstərilənlər istisna olmaqla, Agentliyin sərbəst maliyyə vəsaiti səhmlərə, törəmə maliyyə alətlərinə, o cümlədən qiymətli metal və daşlara, daşınmaz əmlakın və malların alınmasına, xarici investisiya bazarlarına və digər istiqamətlərə investisiya edilə bilməz.
 3.6. Sərbəst maliyyə vəsaitinin idarə olunmasından əldə edilən gəlir Agentliyin hesablaşma hesabına köçürülür və investisiya gəliri kimi uçota alınır.
 4. Sərbəst maliyyə vəsaitinin maliyyə alətlərinə investisiya edilməsinin şərtləri
 4.1. Agentlik sərbəst maliyyə vəsaitinin bu Qaydanın 3.3-cü bəndində nəzərdə tutulan maliyyə alətlərinə milli valyutada investisiya edilməsinə üstünlük verir.
-4.2. Agentlik tərəfindən sərbəst maliyyə vəsaitləri üzrə investisiya əməliyyatları həyata keçirilərkən investisiya müddəti bu Qaydanın 3.3.2-ci yarımbəndi üzrə 36 aydan, 3.3.3-cü və 3.3.4-cü yarımbəndləri üzrə isə 12 aydan çox ola bilməz.[^1]
+4.2. Agentlik tərəfindən sərbəst maliyyə vəsaitləri üzrə investisiya əməliyyatları həyata keçirilərkən investisiya müddəti bu Qaydanın 3.3.2-ci yarımbəndi üzrə 36 aydan, 3.3.3-cü və 3.3.4-cü yarımbəndləri üzrə isə 12 aydan çox ola bilməz.[^2]
 5. Sərbəst maliyyə vəsaitinin banklarda depozitə qoyulması şərtləri
 5.1. Agentliyin sərbəst maliyyə vəsaitinin banklarda depozitə qoyulması üçün aşağıdakı tələblər yerinə yetirilməlidir:
 5.1.1. depozit müqaviləsinə əsasən gəlirlər aylıq və ya rüblük əsaslarla ödənilməlidir (bir ay müddətinə qoyulan depozitlərə münasibətdə gəlirlər depozit müddətinin bitdiyi gün ödənilməlidir);
 5.1.2. depozit müqaviləsinə əsasən depozitin (və ya onun hər hansı hissəsinin) vaxtından əvvəl geri götürülməsi hüququ təmin edilməlidir.
 5.2. Bir banka qoyulan depozitin məbləği həmin bankın kapitalının 20 faizindən çox olmamalıdır.
-5.3. Depozit şəklində qoyulmuş investisiya Agentliyin investisiya edilmiş sərbəst maliyyə vəsaitinin ümumi həcminin 5 faizindən artıq olmamalıdır.[^2]
+5.3. Depozit şəklində qoyulmuş investisiya Agentliyin investisiya edilmiş sərbəst maliyyə vəsaitinin ümumi həcminin 5 faizindən artıq olmamalıdır.[^3]
 5.4. Sərbəst maliyyə vəsaiti aşağıdakı meyarlara cavab verən banklarda depozitə qoyulur:
 5.4.1. Azərbaycan Respublikasında fəaliyyət göstərən, aktivlərinin həcminə görə ilk beşlikdə yer alan banklara;
 5.4.2. Agentliyin sərbəst maliyyə vəsaiti hesabına əvvəllər yerləşdirilmiş bank depozitləri üzrə son beş ildə gecikmiş öhdəliyi olmayan banklara.
 6. Yekun müddəa
 Agentlik hər ilin yekunu üzrə aktivlərinin həcmi və investisiya əməliyyatları, o cümlədən həmin əməliyyatların nəticələri barədə martın 31-dək Azərbaycan Respublikasının Prezidentinə hesabat təqdim edir.
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
-13 avqust 2025-ci il tarixli 477 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 avqust 2025-ci il, “Xalq” qəzeti, 14 avqust 2025-ci il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 762)
+1. 13 avqust 2025-ci il tarixli 477 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 avqust 2025-ci il, “Xalq” qəzeti, 14 avqust 2025-ci il, № 169, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 8, maddə 762)
+2. 6 noyabr 2025-ci il tarixli 518 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1016)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 13 avqust 2025-ci il tarixli 477 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin investisiya əməliyyatlarının aparılması Qaydası”nın 4.2-ci bəndində “3.3.1-ci və 3.3.2-ci yarımbəndləri” sözləri “3.3.2-ci yarımbəndi” sözləri ilə əvəz edilmişdir.
-[^2]: 13 avqust 2025-ci il tarixli 477 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin investisiya əməliyyatlarının aparılması Qaydası”nın 5.3-cü bəndində “50” rəqəmləri “5” rəqəmi ilə əvəz edilmişdir.
+[^1]: 6 noyabr 2025-ci il tarixli 518 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin investisiya əməliyyatlarının aparılması Qaydası”nın 3.4-cü bəndindən “, “Dövlət satınalmaları haqqında” Azərbaycan Respublikasının Qanununa uyğun olaraq satınalma müqaviləsi bağlanmış və” sözləri çıxarılmışdır.
+[^2]: 13 avqust 2025-ci il tarixli 477 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin investisiya əməliyyatlarının aparılması Qaydası”nın 4.2-ci bəndində “3.3.1-ci və 3.3.2-ci yarımbəndləri” sözləri “3.3.2-ci yarımbəndi” sözləri ilə əvəz edilmişdir.
+[^3]: 13 avqust 2025-ci il tarixli 477 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə “İcbari Tibbi Sığorta üzrə Dövlət Agentliyinin investisiya əməliyyatlarının aparılması Qaydası”nın 5.3-cü bəndində “50” rəqəmləri “5” rəqəmi ilə əvəz edilmişdir.
