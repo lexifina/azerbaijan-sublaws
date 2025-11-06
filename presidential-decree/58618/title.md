@@ -393,7 +393,8 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 1.10.5 | Meşə təsərrüfatı | 20 116 471.0 | 20 116 471.0
 1.10.5.1 | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Meşələrin İnkişafı Xidməti | 20 116 471.0 | 20 116 471.0
 1.10.6 | Balıqçılıq və ovçuluq | 1 384 537.0 | 1 384 537.0
-1.10.6.1 | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti | 1 384 537.0 | 1 384 537.0
+1.10.6.1 | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi yanında Bioloji Müxtəlifliyin Qorunması Xidməti | 563 681.0 | 563 681.0[^1]
+1.10.6.2[^2] | Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində “Balıqçılıq və Akvakultura Mərkəzi” publik hüquqi şəxs | 820 856.0 | 820 856.0
 1.10.7 | Ərazilərin təmizlənməsi, çirkab suların yığılması və təmizlənməsi | 326 083 862.0 | 55 618 269.0 | 270 465 593.0
 1.10.7.1 | Azərbaycan Respublikasının Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi | 10 848 269.0 | 10 848 269.0
 1.10.7.2 | “Təmiz Şəhər” Açıq Səhmdar Cəmiyyətinə verilən subsidiya | 29 000 000.0 | 29 000 000.0
@@ -411,7 +412,8 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 1.11.1.1 | “Azərbaycan Hava Yolları” Qapalı Səhmdar Cəmiyyətinə verilən subsidiya | 5 944 041.0 | 5 944 041.0
 1.11.1.2 | “Bakı Metropoliteni” Qapalı Səhmdar Cəmiyyətinə verilən subsidiya | 27 662 200.0 | 27 662 200.0
 1.11.1.3 | Azərbaycan Respublikasının Rəqəmsal İnkişaf və Nəqliyyat Nazirliyi | 28 645 519.0 | 28 645 519.0
-1.11.1.4 | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi | 16 850 726.0 | 16 850 726.0
+1.11.1.4 | Azərbaycan Respublikasının Ekologiya və Təbii Sərvətlər Nazirliyi | 16 568 470.0 | 16 568 470.0[^3]
+1.11.1.4-1[^4] | Azərbaycan Respublikası Kənd Təsərrüfatı Nazirliyinin tabeliyində “Balıqçılıq və Akvakultura Mərkəzi” publik hüquqi şəxs | 282 256.0 | 282 256.0
 1.11.1.5 | Azərbaycan Respublikasının Qaçqınların və Məcburi Köçkünlərin İşləri üzrə Dövlət Komitəsi | 1 500 000.0 | 1 500 000.0
 1.11.1.6 | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Azərbaycan Respublikasının Kosmik Agentliyi (Azərkosmos)” publik hüquqi şəxs (nizamnamə kapitalının artırılması yolu ilə borc öhdəliklərinin tənzimlənməsi) | 74 000 000.0 | 74 000 000.0
 1.11.1.7 | Azərbaycan Respublikası Rəqəmsal İnkişaf və Nəqliyyat Nazirliyinin tabeliyində “Azərbaycan Yerüstü Nəqliyyat Agentliyi” publik hüquqi şəxs | 40 000 000.0 | 40 000 000.0
@@ -568,3 +570,11 @@ Mərkəzləşdirilmiş xərclər | Yerli xərclər
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 27 dekabr 2024-cü il
 № 268
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+6 noyabr 2025-ci il tarixli 519 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 6 noyabr 2025-ci il, “Xalq” qəzeti, 7 noyabr 2025-ci il, № 238, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1017)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 6 noyabr 2025-ci il tarixli 519 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.10.6.1-ci abzasda hər iki halda “1 384 537.0” rəqəmləri “563 681.0” rəqəmləri ilə əvəz edilmişdir.
+[^2]: 6 noyabr 2025-ci il tarixli 519 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.10.6.2-ci abzas əlavə edilmişdir.
+[^3]: 6 noyabr 2025-ci il tarixli 519 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 1.11.1.4-cü abzasda hər iki halda “16 850 726.0” rəqəmləri “16 568 470.0” rəqəmləri ilə əvəz edilmişdir.
+[^4]: 6 noyabr 2025-ci il tarixli 519 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə yeni məzmunda 1.11.1.4-1-ci abzas əlavə edilmişdir.
