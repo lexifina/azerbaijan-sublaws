@@ -2,7 +2,7 @@ Azərbaycan Respublikası Prezidentinin “Azərbaycan Respublikasının Milli A
 AZƏRBAYCAN RESPUBLİKASI PREZİDENTİNİN FƏRMANI
 Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini rəhbər tutaraq qərara alıram:
 1. Azərbaycan Respublikası Prezidentinin 2003-cü il 27 sentyabr tarixli 934 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2003, № 9, maddə 485 (Cild I); 2024, № 5 (I kitab), maddə 529) ilə təsdiq edilmiş “Azərbaycan Respublikasının Milli Arxiv İdarəsi haqqında Əsasnamə”nin 4-cü bəndində “qanunla qadağan olunmayan” sözləri “qanunda nəzərdə tutulan” sözləri ilə əvəz edilsin.
-2. Azərbaycan Respublikası Prezidentinin 2006-cı il 13 fevral tarixli 363 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 2, maddə 80 (Cild I) ilə təsdiq edilmiş “Mərkəzi icra hakimiyyəti orqanlarının Nümunəvi Əsasnaməsi”nin 5-ci bəndində “qanunvericiliklə” sözü “qanunda” sözü ilə əvəz edilsin.
+2. Azərbaycan Respublikası Prezidentinin 2006-cı il 13 fevral tarixli 363 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 2, maddə 80 (Cild I) ilə təsdiq edilmiş “Mərkəzi icra hakimiyyəti orqanlarının Nümunəvi Əsasnaməsi”nin 5-ci bəndində “qanunvericiliklə” sözü “qanunda” sözü ilə əvəz edilsin. [^1]
 3. Azərbaycan Respublikası Prezidentinin 2006-cı il 18 aprel tarixli 392 nömrəli Fərmanı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2006, № 4, maddə 324 (Cild I); 2024, № 1, maddə 22, № 5 (I kitab), maddə 529; Azərbaycan Respublikası Prezidentinin 2024-cü il 24 dekabr tarixli 263 nömrəli Fərmanı) ilə təsdiq edilmiş “Azərbaycan Respublikasının Gənclər və İdman Nazirliyi haqqında Əsasnamə”də aşağıdakı dəyişikliklər edilsin:
 3.1. 5-ci bənddə “qanunvericilikdə” sözü “qanunda” sözü ilə əvəz edilsin;
 3.2. aşağıdakı məzmunda 14.3-1-ci, 14.3-2-ci yarımbəndlər və 17-1-ci bənd əlavə edilsin:
@@ -30,3 +30,8 @@ Azərbaycan Respublikası Konstitusiyasının 109-cu maddəsinin 32-ci bəndini 
 Azərbaycan Respublikasının Prezidenti
 Bakı şəhəri, 20 fevral 2025-ci il
 № 337
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 17 noyabr 2025-ci il tarixli 528 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 noyabr 2025-ci il, “Xalq” qəzeti, 18 noyabr 2025-ci il, № 244, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1026)
+FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 17 noyabr 2025-ci il tarixli 528 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissə ləğv edilmişdir.
