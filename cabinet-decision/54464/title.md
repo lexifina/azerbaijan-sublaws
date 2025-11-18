@@ -21,6 +21,8 @@ SİYAHISI
 1.1.7. Azərbaycan Respublikasının Samur-Yalama Milli Parkı;
 1.1.8. Azərbaycan Respublikasının Şahdağ Milli Parkı;
 1.1.9. Azərbaycan Respublikasının Şirvan Milli Parkı;
+1.1.9-1. Azərbaycan Respublikasının Axar-Baxar Milli Parkı;
+1.1.9-2. Azərbaycan Respublikasının İlisu Milli Parkı;[^1]
 1.1.10. Azərbaycan Respublikasının Eldar Şamı Dövlət Təbiət Qoruğu;
 1.1.11. Azərbaycan Respublikasının Korçay Dövlət Təbiət Qoruğu;
 1.1.12. Azərbaycan Respublikasının Qarayazı Dövlət Təbiət Qoruğu;
@@ -30,7 +32,7 @@ SİYAHISI
 1.1.16. Azərbaycan Respublikasının Qaragöl Dövlət Təbiət Qoruğu;
 1.1.17. Azərbaycan Respublikasının Türyançay Dövlət Təbiət Qoruğu;
 1.1.18. Bakı və Abşeron yarımadasının palçıq vulkanları qrupu Dövlət Təbiət Qoruğu;
-1.1.19. Azərbaycan Təcrübəvi Dəniz Balıqartırma Zavodu; [^1]
+1.1.19. Azərbaycan Təcrübəvi Dəniz Balıqartırma Zavodu; [^2]
 1.1.20. C.Cavadov adına Kür-Ağzı Nərə Balıqartırma Zavodu;
 1.1.21. Çaykənd Qızılbalıqartırma Zavodu;
 1.1.22. Şirvan Nərə Balıqartırma Zavodu;
@@ -60,7 +62,7 @@ SİYAHISI
 1.6. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Nəqliyyat İdarəsi.
 1.7. Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin Dövlət Geoloji İnformasiya Fondu.
 2. Təsərrüfathesablı təşkilatlar
-2.1. “Tullantıları İdarəetmə Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.[^2]
+2.1. “Tullantıları İdarəetmə Mərkəzi” Məhdud Məsuliyyətli Cəmiyyəti.[^3]
 3. Publik hüquqi şəxslər
 3.1. Dövlət Mineral Xammal Ehtiyatlarından İstifadə Agentliyi.
 3.2. Dövlət Ekoloji Ekspertiza Agentliyi.
@@ -69,7 +71,9 @@ SİYAHISI
 İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
 1. 20 sentyabr 2024-cü il tarixli 428 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 21 sentyabr 2024-cü il, “Xalq” qəzeti, 22 sentyabr 2024-cü il, № 207, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2024-cü il, № 9, maddə 1091)
 2. 18 sentyabr 2025-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 sentyabr 2025-ci il, “Xalq” qəzeti, 23 sentyabr 2025-ci il, № 203, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 872)
+3. 17 noyabr 2025-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 18 noyabr 2025-ci il, “Xalq” qəzeti, 29 noyabr 2025-ci il, № 251, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1087)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 18 sentyabr 2025-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 1.1.19-cu, 1.1.21-ci, 1.1.23-cü, 1.1.24-cü və 1.1.25-ci yarımbəndlər ləğv edilmişdir.
-[^2]: 20 sentyabr 2024-cü il tarixli 428 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 2.1-ci bəndində “Təhlükəli Tullantılar” sözləri “Tullantıları İdarəetmə Mərkəzi” sözləri ilə əvəz edilmişdir.
+[^1]: 17 noyabr 2025-ci il tarixli 336 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”na yeni məzmunda 1.1.9-1-ci və 1.1.9-2-ci yarımbəndlər əlavə edilmişdir.
+[^2]: 18 sentyabr 2025-ci il tarixli 272 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların siyahısı”nın 1.1.19-cu, 1.1.21-ci, 1.1.23-cü, 1.1.24-cü və 1.1.25-ci yarımbəndlər ləğv edilmişdir.
+[^3]: 20 sentyabr 2024-cü il tarixli 428 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Ekologiya və Təbii Sərvətlər Nazirliyinin strukturuna daxil olmayan tabeliyindəki qurumların Siyahısı”nın 2.1-ci bəndində “Təhlükəli Tullantılar” sözləri “Tullantıları İdarəetmə Mərkəzi” sözləri ilə əvəz edilmişdir.
