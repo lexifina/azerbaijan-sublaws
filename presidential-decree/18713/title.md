@@ -18,8 +18,10 @@ Bakı şəhəri, 23 noyabr 2009-cu il
 1. 1 may 2020-ci il tarixli 1011 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti 2 may 2020-ci il, № 85, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 5, maddə 536)
 2. 7 iyul 2020-ci il tarixli 1091 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Xalq” qəzeti, 8 iyul 2020-ci il, № 130, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2020-ci il, № 7, maddə 871)
 3. 7 may 2021-ci il tarixli 1332 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (“Azərbaycan” qəzeti, 8 may 2021-ci il, № 97, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2021-ci il, № 5 maddə 439)
+4. 19 noyabr 2025-ci il tarixli 531 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 19 noyabr 2025-ci il, “Azərbaycan” qəzeti, 20 noyabr 2025-ci il, № 246, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1029)
 FƏRMANA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 1 may 2020-ci il tarixli 1011 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissəsindən “Notariat haqqında” Azərbaycan Respublikası Qanununun 4-cü maddəsinin dördüncü hissəsində və 14-1-ci maddəsində,” sözləri çıxarılmışdır.
     7 iyul 2020-ci il tarixli 1091 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədən “Dövlət qulluğu haqqında” Azərbaycan Respublikası Qanununun 22-1.9-cu maddəsində,” sözləri çıxarılmışdır.
     7 may 2021-ci il tarixli 1332 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədən “Prokurorluq haqqında” Azərbaycan Respublikası Qanununun 29-cu maddəsinin üçüncü hissəsinin birinci cümləsində,” və “Prokurorluq orqanlarında qulluq keçmə haqqında” Azərbaycan Respublikası Qanununun 4.4-1-ci maddəsində,” sözləri çıxarılmışdır.
+    19 noyabr 2025-ci il tarixli 531 nömrəli Azərbaycan Respublikası Prezidentinin Fərmanı ilə 2-ci hissədən “Vəkillər və vəkillik fəaliyyəti haqqında” Azərbaycan Respublikası Qanununun 8-ci maddəsinin birinci hissəsinin birinci cümləsində və 16-1-ci maddəsində,” sözləri çıxarılmışdır.
