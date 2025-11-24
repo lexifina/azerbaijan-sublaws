@@ -1,0 +1,5 @@
+Maddə 10
+Bu Anlaşma Memorandumu Tərəflərin diplomatik kanallar vasitəsilə onun qüvvəyə minməsi üçün zəruri olan müvafiq dövlətdaxili prosedurların yerinə yetirilməsini təsdiq edən sonuncu yazılı bildirişi aldığı tarixdən qüvvəyə minir.
+Bu Anlaşma Memorandumu 3 (üç) il müddətinə bağlanılır və Tərəflərdən hər hansı biri bu Anlaşma Memorandumunu ləğv etmək niyyəti barədə ən azı 3 (üç) ay əvvəl diplomatik kanallar vasitəsilə digər Tərəfə yazılı şəkildə məlumat verməzsə, onun qüvvəsi avtomatik olaraq növbəti 3 (üç) illik müddətə uzadılır.
+Bu Anlaşma Memorandumu Ankara şəhərində 2025-ci il 3 oktyabr tarixində hər biri Azərbaycan, türk və ingilis dillərində olmaqla iki əsl nüsxədə imzalanmışdır, bütün mətnlər bərabər autentikdir. Təfsirlə bağlı fərqlilik yarandığı təqdirdə, ingilis dilində olan mətnə üstünlük verilir.
+Azərbaycan Respublikası Hökuməti adından Tahir Budaqov, Dövlət Statistika Komitəsinin sədri | Türkiyə Respublikası Hökuməti adından Dr. Erhan Çetinkaya, Türkiyə Statistika İnstitutunun prezidenti

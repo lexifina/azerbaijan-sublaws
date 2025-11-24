@@ -1,0 +1,3 @@
+Maddə 6
+Bu Anlaşma Memorandumu hər hansı bir Tərəfə digər Tərəfin hər hansı bir patent, müəlliflik hüququ, əmtəə nişanları, firma adları və ya xidmət nişanlarından istifadə hüququnu vermir. Digər Tərəfin əqli mülkiyyət hüquqlarından istifadə etmək və ya əqli mülkiyyətin birgə istifadəsi ilə nəticələnən fəaliyyətlər ilə məşğul olmaq üçün Tərəflər arasında ayrıca yazılı saziş imzalanmalıdır.
+Bu Anlaşma Memorandumunun məqsədi üçün əqli mülkiyyət anlayışı 14 iyul 1967-ci il tarixində Stokholm şəhərində imzalanmış Ümumdünya Əqli Mülkiyyət Təşkilatının təsis edilməsi haqqında Konvensiyanın 2-ci maddəsində qeyd olunduğu mənada başa düşülür.
