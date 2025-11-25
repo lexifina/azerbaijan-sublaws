@@ -1,3 +1,4 @@
+y lang=AZ-LATIN link="#0563C1" vlink="#954F72" style='tab-interval:35.4pt'>
 “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın təsdiq edilməsi haqqında
 AZƏRBAYCAN RESPUBLİKASI NAZİRLƏR KABİNETİNİN QƏRARI
 Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abzasını rəhbər tutaraq, Azərbaycan Respublikasının Nazirlər Kabineti qərara alır:
@@ -104,7 +105,7 @@ QAYDASI
 4.1.20.4. vəfat etmiş Azərbaycanın Milli Qəhrəmanının dul arvadının (ərinin) Azərbaycanın Milli Qəhrəmanı ilə nikahı haqqında şəhadətnamə;
 4.1.20.5. Azərbaycanın Milli Qəhrəmanının 23 yaşınadək övladının (övladlarının) peşə təhsili, orta ixtisas təhsili və ya ali təhsil müəssisəsində təhsil alması barədə müvafiq təhsil müəssisəsinin arayışı;
 4.1.20.6. Azərbaycanın Milli Qəhrəmanının 18 yaşına çatmamış (təhsil alanlar təhsilini bitirənədək, lakin ən çoxu 23 yaşına çatanadək), yaxud 18 yaşına çatanadək əlilliyi müəyyən edilmiş 18 yaşından yuxarı əlilliyi olan uşaq evlərində tərbiyə olunan qardaş və bacıları olduqda bu barədə həmin müəssisənin arayışı;
-4.1.20. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:
+4.1.21. 20 Yanvar şəhidinin ailəsi üçün Azərbaycan Respublikası Prezidentinin təqaüdünün təyin edilməsi üçün:
 4.1.21.1. “20 Yanvar şəhidi” fəxri adı ilə təltif olunma haqqında vəsiqənin və ya Azərbaycan Respublikası Prezidentinin müvafiq Sərəncamının surəti;
 4.1.21.2. 20 Yanvar şəhidinin ölüm haqqında şəhadətnaməsinin surəti;
 4.1.21.3. şəxslərin 20 Yanvar şəhidinin təqaüd almaq hüququ olan ailə üzvləri olmasını təsdiq edən sənədlərin (20 Yanvar şəhidinin övladlarına və uşaq evlərində tərbiyə olunan qardaş və bacılarına münasibətdə həmin şəxslərin doğum haqqında şəhadətnamələrinin, valideynlərinə münasibətdə 20 Yanvar şəhidinin doğum haqqında şəhadətnaməsinin, habelə 20 Yanvar şəhidinin vəfat etmiş ailə üzvlərinin ölüm haqqında şəhadətnaməsinin) surəti;
@@ -170,7 +171,7 @@ QAYDASI
 8.2.2.1. sosial ödəniş alan şəxsin ölüm haqqında şəhadətnaməsi;
 8.2.2.2. şəhidin, o cümlədən vəfat etmiş Azərbaycan Respublikasının “Vətən Müharibəsi Qəhrəmanı” və ya “Azərbaycanın Milli Qəhrəmanı” adı verilmiş şəxsin dul arvadının (ərinin) yeni nikaha daxil olması haqqında şəhadətnamə;
 8.2.3. “Elektron məhkəmə” informasiya sistemində övladlığa götürmənin ləğv olunması barədə məhkəmənin qətnaməsi;
-8.2.4. Azərbaycan Respublikası Dövlət İmtahan Mərkəzinin “Şagird-məzun” və “Tələbə-məzun” dövlət elektron məlumat sistemində və Azərbaycan Respublikasının Dövlət Qulluqçuları Reyestrində:
+8.2.4. Azərbaycan Respublikası Dövlət İmtahan Mərkəzinin “Şagird-məzun” və “Tələbə-məzun” dövlət elektron məlumat sistemində və Dövlət qulluqçularının reyestrində: [^7]
 8.2.4.1. təhsil müəssisələrində əyani təhsil alan şəxslərin təhsil müəssisəsindən xaric edilməsi barədə məlumat;
 8.2.4.2. dövlət qulluqçularına ömürlük müavinət növündə müavinət alan şəxsin yenidən dövlət qulluğuna qəbul edilməsi barədə məlumat;
 8.2.5. Azərbaycan Respublikası Dövlət Miqrasiya Xidmətinin vahid miqrasiya məlumat sistemində sosial müavinət alan şəxsin Azərbaycan Respublikasının vətəndaşlığından çıxması barədə məlumat.
@@ -338,6 +339,7 @@ Aşağıdakı sənədlərin 5 (beş) iş günü müddətində kağız daşıyıc
 1. 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 13 may 2025-ci il, “Xalq” qəzeti, 16 may 2025-ci il, № 100, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 5, maddə 507)
 2. 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 11 sentyabr 2025-ci il, “Xalq” qəzeti, 18 sentyabr 2025-ci il, № 199, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 858)
 3. 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 17 sentyabr 2025-ci il, “Xalq” qəzeti, 30 sentyabr 2025-ci il, № 209, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 9, maddə 870)
+4. 24 noyabr 2025-ci il tarixli 342 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 25 noyabr 2025-ci il, “Azərbaycan” qəzeti, 27 noyabr 2025-ci il, № 251, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1093)
 QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
 [^1]: 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 1.2-ci bəndində (hər iki halda) “və ya 18 yaşınadək əlilliyi müəyyən edilmiş şəxslərə” sözləri “əlilliyi müəyyən edilmiş şəxslərə və ya əlilliyi olan uşaqlara” sözləri ilə əvəz edilmişdir.
@@ -348,3 +350,4 @@ QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 [^4]: 17 sentyabr 2025-ci il tarixli 270 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 4.1.3-cü və 4.1.4-cü yarımbəndlərində “əlilliyi müəyyən edilmiş” sözləri “əlilliyi olan” sözləri ilə əvəz edilmişdir.
 [^5]: 10 sentyabr 2025-ci il tarixli 258 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”na yeni məzmunda 5.3-1-ci bənd əlavə edilmişdir.
 [^6]: 12 may 2025-ci il tarixli 157 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 8.2.1.3-cü yarımbəndindən “bildirişi” sözü çıxarılmışdır.
+[^7]: 24 noyabr 2025-ci il tarixli 342 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Sosial ödənişlərin təyin edilməsi, ödənilməsi, ödənişinin dayandırılması və sosial ödəniş işlərinin mühafizəsi Qaydası”nın 8.2.4-cü yarımbəndində “Azərbaycan Respublikasının Dövlət Qulluqçuları Reyestrində” sözləri “Dövlət qulluqçularının reyestrində” sözləri ilə əvəz edilmişdir.
