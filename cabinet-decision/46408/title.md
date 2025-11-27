@@ -7,7 +7,7 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 1.2.1. adında, 1.1-ci, 1.2-ci, 2.1-ci bəndlərdə və 2.5-ci bəndin ikinci cümləsində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin;
 1.2.2. 3.2-ci bənddə “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilsin.
 2. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 18 mart tarixli 50 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 3, maddə 261; 2011, № 9, maddə 858; 2013, № 3, maddə 335, № 10, maddə 1229, № 11, maddə 1464; 2016, № 12, maddə 2239; 2017, № 4, maddə 641; 2018, № 11, maddə 2428; 2019, № 3, maddə 537) ilə təsdiq edilmiş “Rezidentura təhsilinin məzmunu və təşkili Qaydaları”nın 1.3.4-cü yarımbəndində və 2.4-cü bəndinin birinci cümləsində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin.
-3. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 8 iyun tarixli 108 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 6, maddə 553; 2015, № 12, maddə 1570; 2016, № 4, maddə 822) ilə təsdiq edilmiş “Praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan şəxslərin (işçilərin) sertifikasiyası Qaydası”nda aşağıdakı dəyişikliklər edilsin:
+3. Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 8 iyun tarixli 108 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 6, maddə 553; 2015, № 12, maddə 1570; 2016, № 4, maddə 822) ilə təsdiq edilmiş “Praktik tibb və ya əczaçılıq fəaliyyəti ilə məşğul olan şəxslərin (işçilərin) sertifikasiyası Qaydası”nda aşağıdakı dəyişikliklər edilsin:[^1]
 3.1. 1.1-ci, 1.2-ci, 1.4-cü bəndlərdə, 2.1-ci bənddə (hər iki halda), 2.7.1-ci, 2.7.4-cü yarımbəndlərdə, 2.9-cu bənddə (hər iki halda), 2.13-cü bəndin ikinci cümləsində, 2.16-cı bənddə (hər iki halda), 3.2-ci və 3.11-ci bəndlərin birinci cümlələrində və 5.1-ci bənddə “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin;
 3.2. 2-ci hissənin adında, 2.2-ci bənddə (hər iki halda), 2.8-ci bəndin birinci və ikinci cümlələrində, 2.10-cu bənddə və 2.17-ci bəndin birinci cümləsində “Səhiyyə” sözü “Tibb” sözü ilə əvəz edilsin.
 4. “Əhalinin sıx toplaşdığı yerlərdə və obyektlərdə videonəzarət sistemlərinin yaradılması barədə” Azərbaycan Respublikası Nazirlər Kabinetinin 2010-cu il 6 iyul tarixli 131 nömrəli Qərarının (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2010, № 7, maddə 697; 2013, № 6, maddə 770) 1.2.6-cı yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin.
@@ -42,10 +42,15 @@ Azərbaycan Respublikası Konstitusiyasının 119-cu maddəsinin səkkizinci abz
 “1. Azərbaycan Respublikası Prezidentinin Xüsusi Tibb Xidmətinin Gəncə Müalicə Diaqnostika Mərkəzinin işçilərinin aylıq vəzifə maaşları Azərbaycan Respublikası Nazirlər Kabinetinin 2019-cu il 28 fevral tarixli 68 nömrəli Qərarı ilə təsdiq edilmiş “Dövlət büdcəsindən maliyyələşdirilən müəssisələrdə (Azərbaycan Milli Elmlər Akademiyasının (AMEA-nın), AMEA-nın Naxçıvan və Gəncə bölmələrinin tabeliyində olan elmi müəssisə və təşkilatlar istisna olmaqla) çalışan işçilərin əməyinin ödənilməsinin Vahid Tarif Cədvəli”nə müvafiq olaraq müəyyən edilsin.”;
 7.3. 2-ci (hər iki halda) və 3-cü hissələrdə ismin müvafiq hallarında “mərkəzləri” sözü ismin müvafiq hallarında “mərkəzi” sözü ilə əvəz edilsin;
 7.4. 4-cü hissə ləğv edilsin.
-8. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 fevral tarixli 46 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 189; 2019, № 3, maddə 518) ilə təsdiq edilmiş “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 1.5-ci bəndində və 2.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin. [^1]
+8. Azərbaycan Respublikası Nazirlər Kabinetinin 2012-ci il 24 fevral tarixli 46 nömrəli Qərarı (Azərbaycan Respublikasının Qanunvericilik Toplusu, 2012, № 2, maddə 189; 2019, № 3, maddə 518) ilə təsdiq edilmiş “Məişət zorakılığı barədə şikayətdə cinayət tərkibinin əlamətləri olmadıqda, şikayətlərə baxılma Qaydası”nın 1.5-ci bəndində və 2.1.2-ci yarımbəndində “səhiyyə” sözü “tibb” sözü ilə əvəz edilsin. [^2]
 Əli ƏSƏDOV
 Azərbaycan Respublikasının Baş naziri
 Bakı şəhəri, 30 noyabr 2020-ci il
 № 469
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 14 iyul 2025-ci il, “Xalq” qəzeti, 27 iyul 2025-ci il, № 154, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 7, maddə 712)
+2. 26 noyabr 2025-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 noyabr 2025-ci il, “Xalq” qəzeti, 29 noyabr 2025-ci il, № 251, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1095)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
 
-[^1]: 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8-ci bənd ləğv edilmişdir.
+[^1]: 26 noyabr 2025-ci il tarixli 344 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 3-cü bənd ləğv edilmişdir.
+[^2]: 14 iyul 2025-ci il tarixli 208 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə 8-ci bənd ləğv edilmişdir.
