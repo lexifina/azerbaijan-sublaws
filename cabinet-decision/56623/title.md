@@ -105,7 +105,7 @@ Bu Qaydalar “Dövlət-özəl tərəfdaşlığı haqqında” Azərbaycan Respu
 11. Dövlət-özəl tərəfdaşlığı layihəsinin müsabiqə və ya birbaşa danışıqlar vasitəsilə həyata keçirilməsi barədə qərarın qəbul edilməsi
 11.1. Dövlət-özəl tərəfdaşlığı layihələrinin siyahısında olan layihələrin icrası növbəliliyi müəyyən edildikdən sonra səlahiyyətli orqan dövlət-özəl tərəfdaşlığı layihəsinin müsabiqəyə çıxarılması və ya birbaşa danışıqlar əsasında həyata keçirilməsi barədə qərar qəbul edir.
 11.2. Dövlət-özəl tərəfdaşlığı layihəsinin müsabiqə keçirilmədən birbaşa danışıqlar əsasında həyata keçirilməsinə Qanunun 24-cü maddəsi ilə müəyyən edilmiş hallarda yol verilir. Bu zaman dövlət-özəl tərəfdaşlığı layihəsinin birbaşa danışıqlar əsasında həyata keçirilməsi barədə səlahiyyətli orqanın qərarı:
-11.2.1 .Qanunun 24.1.1-ci maddəsində nəzərdə tutulmuş hallarda - Azərbaycan Respublikasının İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin rəyi nəzərə alınmaqla qəbul edilir;
+11.2.1 .Qanunun 24.1.1-ci maddəsində nəzərdə tutulmuş hallarda - Azərbaycan Respublikasının Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin rəyi nəzərə alınmaqla qəbul edilir; [^1]
 11.2.2. Qanunun 24.1.2-ci maddəsində nəzərdə tutulmuş hallarda - aidiyyəti dövlət orqanlarının rəyi nəzərə alınmaqla, habelə “Mülki dövriyyədə olmasına yol verilməyən (mülki dövriyyədən çıxarılmış) əşyaların siyahısı haqqında” və “Mülki dövriyyənin müəyyən iştirakçılarına mənsub ola bilən və dövriyyədə olmasına xüsusi icazə əsasında yol verilən (mülki dövriyyəsi məhdudlaşdırılmış) əşyaların siyahısı haqqında” Azərbaycan Respublikasının qanunları ilə müəyyən edilmiş əşyalardan istifadə etməklə infrastrukturun yaradılması, idarə edilməsi və (və ya) dövlət xidmətlərinin göstərilməsinə dair layihələrə münasibətdə qəbul edilir;
 11.2.3. Qanunun 24.1.3-cü maddəsində nəzərdə tutulmuş hallarda - müvafiq dövlət-özəl tərəfdaşlığı layihəsinin həyata keçiril-məsi zərurətinin təcililiyi nəzərə alınmaqla qəbul edilir;
 11.2.4. Qanunun 10.7-ci maddəsi ilə müəyyən edilmiş hallarda - bu Qaydaların 5.15-ci bəndi ilə müəyyən edilmiş əsaslarla qəbul edilir;
@@ -321,3 +321,8 @@ Bu Qaydalar “Dövlət-özəl tərəfdaşlığı haqqında” Azərbaycan Respu
 29.5. Dövlət-özəl tərəfdaşlığı layihəsinin xüsusiyyətlərindən asılı olaraq səlahiyyətli orqan iddiaçılardan əlavə sənədlər tələb edə bilər.
 30. Şikayət vermək hüququ
 İddiaçılar səlahiyyətli orqanın müsabiqənin təşkili və keçirilməsi ilə bağlı qərarlarından, hərəkətlərindən (və ya hərəkətsizliyindən) inzibati qaydada və məhkəməyə şikayət verə bilərlər.
+İSTİFADƏ OLUNMUŞ MƏNBƏ SƏNƏDLƏRİNİN SİYAHISI
+1. 26 noyabr 2025-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı (Azərbaycan Dövlət İnformasiya Agentliyinin (AZƏRTAC-ın) rəsmi internet saytı, 27 noyabr 2025-ci il, “Azərbaycan” qəzeti, 28 noyabr 2025-ci il, № 252, Azərbaycan Respublikasının Qanunvericilik Toplusu, 2025-ci il, № 11, maddə 1096)
+QƏRARA EDİLMİŞ DƏYİŞİKLİK VƏ ƏLAVƏLƏRİN SİYAHISI
+
+[^1]: 26 noyabr 2025-ci il tarixli 345 nömrəli Azərbaycan Respublikası Nazirlər Kabinetinin Qərarı ilə “Azərbaycan Respublikası Elm və Təhsil Nazirliyinin Yüksək Texnologiyalar Parkında istehsal olunan məhsullar üçün dövlət sifarişlərinin verilməsi Qaydası”nın “Dövlət-özəl tərəfdaşlığı Qaydaları”nın 11.2.1-ci yarımbəndində “İqtisadiyyat Nazirliyi yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Xidmətinin” sözləri “Prezidenti yanında Antiinhisar və İstehlak Bazarına Nəzarət Dövlət Agentliyinin” sözləri ilə əvəz edilmişdir.
